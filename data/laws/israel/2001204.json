@@ -1,0 +1,3120 @@
+{
+ "id": "2001204",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק רשות הנמלים, תשכ\"א-1961",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A8%D7%A9%D7%95%D7%AA_%D7%94%D7%A0%D7%9E%D7%9C%D7%99%D7%9D",
+  "revision": "2991780",
+  "revised_at": "2026-02-23T08:07:25Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "15752"
+ },
+ "preamble": [
+  {
+   "kind": "paragraph",
+   "runs": [
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "מרבית סעיפי החוק בוטלו והוחלפו "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A8%D7%A9%D7%95%D7%AA_%D7%94%D7%A1%D7%A4%D7%A0%D7%95%D7%AA_%D7%95%D7%94%D7%A0%D7%9E%D7%9C%D7%99%D7%9D",
+       "runs": [
+        {
+         "text": "בחוק רשות הספנות והנמלים, התשס\"ד–2004"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "body": [
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ראשון: הקמת הרשות ומבנה "
+    },
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "(בוטל)"
+      }
+     ]
+    }
+   ],
+   "amended_by": "תשס\"ד",
+   "level": 1,
+   "anchor": "part-1"
+  },
+  {
+   "kind": "section",
+   "number": "1.",
+   "amended_by": "תשמ\"ח-2, תשס\"ג, תשס\"ד",
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "1א.",
+   "title": [
+    {
+     "text": "הגדרות"
+    }
+   ],
+   "amended_by": "תשס\"ג",
+   "anchor": "section-1א",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בחוק זה, \"רכבת\" – כהגדרתה "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1%D7%99%D7%9C%D7%95%D7%AA_%D7%94%D7%91%D7%A8%D7%96%D7%9C",
+       "runs": [
+        {
+         "text": "בפקודת מסילות הברזל [נוסח חדש], התשל\"ב-1972"
+        }
+       ]
+      },
+      {
+       "text": " (להלן – פקודת מסילות הברזל)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "amended_by": "תשס\"ד",
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "amended_by": "תשס\"ד",
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "amended_by": "תשמ\"ח-2, תשס\"ג, תשס\"ד",
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "amended_by": "תשמ\"ח-2, תשס\"ג, תשס\"ד",
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "amended_by": "תשל\"ב-2, תשמ\"ח-2, תשס\"ג, תשס\"ד",
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7.",
+   "amended_by": "תשס\"ד",
+   "anchor": "section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "8.",
+   "amended_by": "תשמ\"ח-2, תשס\"ד",
+   "anchor": "section-8",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "9.",
+   "amended_by": "תשמ\"ח-2, תשס\"ד",
+   "anchor": "section-9",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "10.",
+   "amended_by": "תשמ\"ב, תשמ\"ח-2, תשס\"ד",
+   "anchor": "section-10",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "11.",
+   "amended_by": "תשמ\"ח-2, תשס\"ד",
+   "anchor": "section-11",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "12.",
+   "amended_by": "תשמ\"ח-2, תשס\"ד",
+   "anchor": "section-12",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "13.",
+   "amended_by": "תשמ\"ח-2, תשס\"ד",
+   "anchor": "section-13",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "14.",
+   "amended_by": "תשמ\"ח-2, תשס\"ד",
+   "anchor": "section-14",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "15.",
+   "amended_by": "תשמ\"ח-2, תשס\"ג, תשס\"ד",
+   "anchor": "section-15",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "15א.",
+   "amended_by": "תשל\"ב-2, תשמ\"ח-2, תשס\"ד",
+   "anchor": "section-15א",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "15ב.",
+   "amended_by": "תשל\"ב-2, תשמ\"ח-2, תשס\"ד",
+   "anchor": "section-15ב",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "16.",
+   "amended_by": "תשמ\"ח-2, תשס\"ג, תשס\"ד",
+   "anchor": "section-16",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק שני: עובדי הרשות "
+    },
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "(בוטל)"
+      }
+     ]
+    }
+   ],
+   "amended_by": "תשס\"ד",
+   "level": 1,
+   "anchor": "part-2"
+  },
+  {
+   "kind": "section",
+   "number": "17.",
+   "amended_by": "תשמ\"ח-2, תשס\"ג, תשס\"ד",
+   "anchor": "section-17",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "17א.",
+   "amended_by": "תשמ\"ב, תשמ\"ח-2, תשס\"ג, תשס\"ד",
+   "anchor": "section-17א",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "18.",
+   "amended_by": "תשס\"ד",
+   "anchor": "section-18",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "19.",
+   "amended_by": "תשכ\"א, תשמ\"ב, תשס\"ג, תשס\"ד",
+   "anchor": "section-19",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "19א.",
+   "amended_by": "תשמ\"ח-2, תשס\"ג, תשס\"ד",
+   "anchor": "section-19א",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק שלישי: סמכויות הרשות "
+    },
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "(בוטל)"
+      }
+     ]
+    }
+   ],
+   "amended_by": "תשס\"ד",
+   "level": 1,
+   "anchor": "part-3"
+  },
+  {
+   "kind": "section",
+   "number": "20.",
+   "amended_by": "תשס\"ג, תשס\"ד",
+   "anchor": "section-20",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "21.",
+   "amended_by": "תשמ\"ח-2, תשנ\"ט, תשס\"ג, תשס\"ד",
+   "anchor": "section-21",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "22.",
+   "amended_by": "תשל\"ב-2, תשמ\"ח-2, תשס\"ג, תשס\"ד",
+   "anchor": "section-22",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "23.",
+   "amended_by": "תשמ\"ח-2, תשס\"ג, תשס\"ד",
+   "anchor": "section-23",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "24.",
+   "amended_by": "תשמ\"ח-2, תשס\"ג, תשס\"ד",
+   "anchor": "section-24",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "25.",
+   "amended_by": "תשס\"ד",
+   "anchor": "section-25",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "26.",
+   "amended_by": "תשס\"ד",
+   "anchor": "section-26",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "27.",
+   "amended_by": "תשס\"ג, תשס\"ד",
+   "anchor": "section-27",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "28.",
+   "amended_by": "תשמ\"ח-2, תשנ\"ט, תשס\"ג, תשס\"ד",
+   "anchor": "section-28",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק רביעי: ניהול הרשות "
+    },
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "(בוטל)"
+      }
+     ]
+    }
+   ],
+   "amended_by": "תשמ\"ח-2, תשס\"ד",
+   "level": 1,
+   "anchor": "part-4"
+  },
+  {
+   "kind": "section",
+   "number": "29.",
+   "amended_by": "תשל\"ב-2, תשמ\"ח-2, תשס\"ג, תשס\"ד",
+   "anchor": "section-29",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "30.",
+   "amended_by": "תשס\"ג, תשס\"ד",
+   "anchor": "section-30",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "31.",
+   "amended_by": "תשס\"ד",
+   "anchor": "section-31",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "32.",
+   "amended_by": "תשמ\"ח-2, תשס\"ג, תשס\"ד",
+   "anchor": "section-32",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק חמישי: תקציב וכספים "
+    },
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "(בוטל)"
+      }
+     ]
+    }
+   ],
+   "amended_by": "תשמ\"ח-2, תשס\"ד",
+   "level": 1,
+   "anchor": "part-5"
+  },
+  {
+   "kind": "section",
+   "number": "33.",
+   "amended_by": "תשל\"ט, תשמ\"ח-2, תשנ\"א, תשס\"ג, תשס\"ד",
+   "anchor": "section-33",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "34.",
+   "amended_by": "תשמ\"ח-2, תשס\"ג, תשס\"ד",
+   "anchor": "section-34",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "34א.",
+   "amended_by": "תשל\"ב-2, תשס\"ד",
+   "anchor": "section-34א",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "35.",
+   "amended_by": "תשמ\"ח-2, תשס\"ג, תשס\"ד",
+   "anchor": "section-35",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "35א.",
+   "amended_by": "תשמ\"ח, תשנ\"ב, תשנ\"ז, תשס\"ב, תשס\"ב-3, תשס\"ד",
+   "anchor": "section-35א",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "35ב.",
+   "amended_by": "תשמ\"ח, תשמ\"ח-2",
+   "anchor": "section-35ב",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "36.",
+   "amended_by": "תשס\"ד",
+   "anchor": "section-36",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "37.",
+   "amended_by": "תשס\"ד",
+   "anchor": "section-37",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק שישי: העברת נכסים, זכויות והתחיבויות "
+    },
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "(בוטל)"
+      }
+     ]
+    }
+   ],
+   "amended_by": "תשס\"ד",
+   "level": 1,
+   "anchor": "part-6"
+  },
+  {
+   "kind": "section",
+   "number": "38.",
+   "amended_by": "תשס\"ד",
+   "anchor": "section-38",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "39.",
+   "amended_by": "תשס\"ד",
+   "anchor": "section-39",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "40.",
+   "amended_by": "תשס\"ד",
+   "anchor": "section-40",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "41.",
+   "amended_by": "תשס\"ד",
+   "anchor": "section-41",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "41א.",
+   "amended_by": "תשמ\"ח-2, תשס\"ג",
+   "anchor": "section-41א",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק שביעי: מועצות נמל "
+    },
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "(בוטל)"
+      }
+     ]
+    }
+   ],
+   "amended_by": "תשל\"ב-2",
+   "level": 1,
+   "anchor": "part-7"
+  },
+  {
+   "kind": "section",
+   "number": "42.",
+   "amended_by": "תשל\"ב-2",
+   "anchor": "section-42",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "43.",
+   "amended_by": "תשל\"ב-2",
+   "anchor": "section-43",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "44.",
+   "amended_by": "תשל\"ב-2",
+   "anchor": "section-44",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "45.",
+   "amended_by": "תשל\"ב-2",
+   "anchor": "section-45",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "46.",
+   "amended_by": "תשל\"ב-2",
+   "anchor": "section-46",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "47.",
+   "amended_by": "תשל\"ב-2",
+   "anchor": "section-47",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "48.",
+   "amended_by": "תשל\"ב-2",
+   "anchor": "section-48",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "49.",
+   "amended_by": "תשל\"ב-2",
+   "anchor": "section-49",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "50.",
+   "amended_by": "תשל\"ב-2",
+   "anchor": "section-50",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "51.",
+   "amended_by": "תשל\"ב-2",
+   "anchor": "section-51",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "52.",
+   "amended_by": "תשל\"ב-2",
+   "anchor": "section-52",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "53.",
+   "amended_by": "תשל\"ב-2",
+   "anchor": "section-53",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "54.",
+   "amended_by": "תשל\"ב-2",
+   "anchor": "section-54",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "55.",
+   "amended_by": "תשל\"ב-2",
+   "anchor": "section-55",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "56.",
+   "amended_by": "תשל\"ב-2",
+   "anchor": "section-56",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "57.",
+   "amended_by": "תשל\"ב-2",
+   "anchor": "section-57",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק שמיני: הוראות שונות "
+    },
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "(בוטל)"
+      }
+     ]
+    }
+   ],
+   "amended_by": "תשס\"ד",
+   "level": 1,
+   "anchor": "part-8"
+  },
+  {
+   "kind": "section",
+   "number": "58.",
+   "amended_by": "תשמ\"ח-2, תשס\"ג, תשס\"ד",
+   "anchor": "section-58",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "59.",
+   "amended_by": "תשמ\"ח-2, תשס\"ג, תשס\"ד",
+   "anchor": "section-59",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "60.",
+   "amended_by": "תשס\"ד",
+   "anchor": "section-60",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "61.",
+   "amended_by": "תשנ\"ז",
+   "anchor": "section-61",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "62.",
+   "amended_by": "תשמ\"ח-2, תשס\"ג, תשס\"ד",
+   "anchor": "section-62",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "63.",
+   "amended_by": "תשס\"ד",
+   "anchor": "section-63",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "64.",
+   "amended_by": "תשמ\"ח-2, תשס\"ד",
+   "anchor": "section-64",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "65.",
+   "amended_by": "תשכ\"א, תשס\"ד",
+   "anchor": "section-65",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "66.",
+   "amended_by": "תשמ\"ח-2, תשס\"ג, תשס\"ד",
+   "anchor": "section-66",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "67.",
+   "amended_by": "תשמ\"ח-2, תשס\"ד",
+   "anchor": "section-67",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "68.",
+   "amended_by": "תשס\"ד",
+   "anchor": "section-68",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "69.",
+   "amended_by": "תשס\"ד",
+   "anchor": "section-69",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "70.",
+   "amended_by": "תשס\"ד",
+   "anchor": "section-70",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "71.",
+   "title": [
+    {
+     "text": "הוראות מעבר לענין ביטול "
+    },
+    {
+     "kind": "link",
+     "section": "section-61",
+     "runs": [
+      {
+       "text": "סעיף 61"
+      }
+     ]
+    }
+   ],
+   "amended_by": "תשנ\"ז, תש\"ס, תשס\"ב-2, תשס\"ד",
+   "anchor": "section-71",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "על אף הוראות "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+       "runs": [
+        {
+         "text": "פקודת מס הכנסה"
+        }
+       ]
+      },
+      {
+       "text": " (להלן - הפקודה), לגבי הענינים המפורטים בפסקאות (1) עד (5), יחולו ההוראות הבאות:"
+      }
+     ],
+     "children": [
+      {
+       "kind": "paragraph",
+       "number": "(1)",
+       "runs": [
+        {
+         "text": "הוצאה של הרשות, לרבות תשלום, הפרשה, הפקדה או הוצאה של הרשות שעליה לרשמה בספריה (להלן - הוצאה של הרשות), בשל שנת מס הקודמת לשנת המס 1997, לא תותר בניכוי לענין "
+        },
+        {
+         "runs": [
+          {
+           "text": "הפקודה"
+          }
+         ]
+        },
+        {
+         "text": ";"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(2)(א)",
+       "runs": [
+        {
+         "text": "הכנסה של הרשות שהופקה או שנצמחה החל בשנת המס 1997, תתחייב במס אף אם נתקבלה קודם לשנת המס 1997;"
+        }
+       ],
+       "children": [
+        {
+         "kind": "paragraph",
+         "number": "(ב)",
+         "runs": [
+          {
+           "text": "הכנסה של הרשות שהופקה או שנצמחה לפני תחילת שנת המס 1997 לא תתחייב במס אף אם נתקבלה לאחר תחילת שנת המס 1997;"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(3)",
+       "runs": [
+        {
+         "text": "לענין "
+        },
+        {
+         "runs": [
+          {
+           "text": "סעיף 23 לפקודה"
+          }
+         ]
+        },
+        {
+         "text": " ולענין "
+        },
+        {
+         "runs": [
+          {
+           "text": "ההגדרה \"יתרת מחיר מקורי\" שבסעיף 88 לפקודה"
+          }
+         ]
+        },
+        {
+         "text": ", יראו כאילו הותרו ניכויי פחת של נכסי הרשות בשנות המס שבהן היתה הרשות פטורה ממס בגובה הפחת הנצבר המתואם; לענין זה, \"הפחת הנצבר המתואם\" - סך כל הפחת בשל נכס של הרשות שנרשם בספרי הרשות כשהוא מתואם ליום כ\"א בטבת התשנ\"ז (31 בדצמבר 1996), לפי עקרונות חשבונאיים מקובלים;"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(4)",
+       "runs": [
+        {
+         "text": "לענין "
+        },
+        {
+         "runs": [
+          {
+           "text": "סעיף 21 לפקודה"
+          }
+         ]
+        },
+        {
+         "text": " ובמקום "
+        },
+        {
+         "runs": [
+          {
+           "text": "ההגדרה \"מחיר מקורי\" שבסעיף 88 לפקודה"
+          }
+         ]
+        },
+        {
+         "text": " בנוגע לנכס שהגיע לידי הרשות לפני תחילת שנת המס 1997, ייחשב המחיר המקורי של נכס כאמור כעלות המתואמת של הנכס ליום כ\"א בטבת התשנ\"ז (31 בדצמבר 1996), לפי עקרונות חשבונאיים מקובלים; אולם לגבי זכויות במקרקעין כמשמעותן "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%99%D7%A1%D7%95%D7%99_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%A9%D7%91%D7%97_%D7%95%D7%A8%D7%9B%D7%99%D7%A9%D7%94)",
+         "runs": [
+          {
+           "text": "בחוק מס שבח מקרקעין, התשכ\"ג-1963"
+          }
+         ]
+        },
+        {
+         "text": " (להלן - חוק מס שבח), שעל מכירתן מוטל מס שבח או שהיה מוטל אילולא קיומו של פטור לפי "
+        },
+        {
+         "runs": [
+          {
+           "text": "החוק האמור"
+          }
+         ]
+        },
+        {
+         "text": ", יהיה המחיר המקורי - שווין ביום כ\"א בטבת התשנ\"ז (31 בדצמבר 1996);"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(5)",
+     "runs": [
+      {
+       "text": "במקום "
+      },
+      {
+       "runs": [
+        {
+         "text": "ההגדרה \"יום הרכישה\" שבסעיף 88 לפקודה"
+        }
+       ]
+      },
+      {
+       "text": " בנוגע לנכס שהגיע לידי הרשות לפני תחילת שנת המס 1997, יהיה יום הרכישה יום כ\"א בטבת התשנ\"ז (31 בדצמבר 1996)."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "על אף הוראות "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_(%D7%AA%D7%99%D7%90%D7%95%D7%9E%D7%99%D7%9D_%D7%91%D7%A9%D7%9C_%D7%90%D7%99%D7%A0%D7%A4%D7%9C%D7%A6%D7%99%D7%94)",
+       "runs": [
+        {
+         "text": "סעיף 6(ז) לחוק מס הכנסה (תיאומים בשל אינפלציה), התשמ\"ה-1985"
+        }
+       ]
+      },
+      {
+       "text": ", לענין רווח או הפסד ממימוש ניירות ערך שהם נכסים קבועים של הרשות, ההגדרה \"המחיר המקורי המתואם\" תיקרא כאילו במקום \"1991\" נאמר בה \"1996\"."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ג)",
+     "runs": [
+      {
+       "text": "לענין הוראות "
+      },
+      {
+       "runs": [
+        {
+         "text": "חוק מס שבח"
+        }
+       ]
+      },
+      {
+       "text": ", בנוגע לזכויות במקרקעין או באיגוד מקרקעין שרכשה הרשות לפני יום כ\"א בטבת התשנ\"ז (31 בדצמבר 1996) (להלן - היום הקובע), יהיה \"שווי הרכישה\" השווי ביום הקובע, ו\"יום הרכישה\" - היום הקובע."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ד)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק תשיעי: העברת נכסים"
+    }
+   ],
+   "amended_by": "תשס\"ג",
+   "level": 1,
+   "anchor": "part-9"
+  },
+  {
+   "kind": "section",
+   "number": "72.",
+   "title": [
+    {
+     "text": "הגדרות"
+    }
+   ],
+   "amended_by": "תשס\"ג",
+   "anchor": "section-72",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "runs": [
+        {
+         "text": "בפרק זה"
+        }
+       ]
+      },
+      {
+       "text": " -"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"חברת הרכבת\" - חברת רכבת ישראל בע\"מ;"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"יום התחילה\" - יום תחילתו של "
+      },
+      {
+       "kind": "link",
+       "url": "https://fs.knesset.gov.il/15/law/15_lsr_300616.pdf",
+       "runs": [
+        {
+         "text": "חוק רשות הנמלים והרכבות (תיקון מס' 11), התשס\"ג-2002"
+        }
+       ]
+      },
+      {
+       "text": ", לפי הוראות "
+      },
+      {
+       "kind": "link",
+       "url": "https://fs.knesset.gov.il/15/law/15_lsr_300616.pdf",
+       "runs": [
+        {
+         "text": "סעיף 26 לחוק האמור"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"מיזם הרכבת\" - הפעלת מסילת ברזל, רכבת, ופיתוחן, וכל פעילות אחרת הנלווית לכך;"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"מיטלטלין\" - מיטלטלין, כהגדרתם "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%98%D7%9C%D7%98%D7%9C%D7%99%D7%9F",
+       "runs": [
+        {
+         "text": "בחוק המיטלטלין, התשל\"א-1971"
+        }
+       ]
+      },
+      {
+       "text": ", שלרשות היו זכויות בהם ערב יום התחילה, ואשר שימשו או שהיו מיועדים לשמש ערב יום התחילה להפעלת מסילת ברזל או רכבת, ולפיתוחן;"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"מסילת ברזל\" - כמשמעותה "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1%D7%99%D7%9C%D7%95%D7%AA_%D7%94%D7%91%D7%A8%D7%96%D7%9C",
+       "runs": [
+        {
+         "text": "בפקודת מסילות הברזל"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"מסילת ברזל מקומית\" - כהגדרתה "
+      },
+      {
+       "runs": [
+        {
+         "text": "בסעיף 46א(ה) לפקודת מסילות הברזל"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"מקרקעין\" - מקרקעין כהגדרתם "
+      },
+      {
+       "kind": "link",
+       "law": "2000416",
+       "runs": [
+        {
+         "text": "בחוק המקרקעין, התשכ\"ט-1969"
+        }
+       ]
+      },
+      {
+       "text": " ("
+      },
+      {
+       "runs": [
+        {
+         "text": "בפרק זה"
+        }
+       ]
+      },
+      {
+       "text": " - חוק המקרקעין), זכות במקרקעין או זכות לגבי מקרקעין או זכות הקשורה בהם;"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"נכס אחר\" - כל נכס שאינו מקרקעין או מיטלטלין בהגדרתם בסעיף זה, ששימש או שהיה מיוער לשמש להפעלת מסילת ברזל או רכבת, ולפיתוחן, ערב יום התחילה;"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"נמל\" - כהגדרתו "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A0%D7%9E%D7%9C%D7%99%D7%9D",
+       "runs": [
+        {
+         "text": "בפקודת הנמלים [נוסח חדש], התשל\"א-1971"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "73.",
+   "title": [
+    {
+     "text": "העברת זכויות מקרקעין מהרשות למדינה"
+    }
+   ],
+   "amended_by": "תשס\"ג",
+   "anchor": "section-73",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "מקרקעין ששימשו או שהיו מיועדים לשמש להפעלת מסילת ברזל או רכבת, אשר ערב יום התחילה היתה לרשות זכות כלשהי בהם - תהיה הזכות האמורה לקנין המדינה, ביום התחילה."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "כל זכות במקרקעין כאמור בסעיף קטן (א) שתגיע לידי הרשות אחרי יום התחילה, תהיה לקנין המדינה ביום מסירתה לידי הרשות."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "74.",
+   "title": [
+    {
+     "text": "מקרקעין הדרושים לחברת הרכבת"
+    }
+   ],
+   "amended_by": "תשס\"ג",
+   "anchor": "section-74",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "בתוך 60 ימים מיום פרסומו של חוק זה תמסור חברת הרכבת לחשב הכללי במשרד האוצר הודעה ובה פירוט של כל המקרקעין הדרושים לה לצורך מיזם הרכבת, ובלבד שבין מקרקעין אלה לא ייכללו מקרקעין שהם מסילת ברזל מקומית, קרקע למסילת ברזל מקומית או מסילת ברזל בתחומי נמל."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "אין בהוראת סעיף קטן (א) כדי לשלול את זכותה של חברת הרכבת לפנות לחשב הכללי במשרד האוצר, במועד מאוחר מהמועד הקבוע בסעיף קטן (א), בבקשה להעברת זכויות במקרקעין נוספים הדרושים לה לצורך מיזם הרכבת; פנתה חברת הרכבת כאמור, יחליט שר האוצר, בהסכמת שר התחבורה, בדבר העברת הזכויות במקרקעין המנויים בבקשתה של חברת הרכבת כאמור, כולם או מקצתם; החליטו השרים להעביר זכויות כאמור – רשאים הם להתנות את ההעברה בתנאים ולקבוע הוראות אחרות לענין ההעברה כאמור."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "75.",
+   "title": [
+    {
+     "text": "העברת זכויות במקרקעין לפי הסכם"
+    }
+   ],
+   "amended_by": "תשס\"ג",
+   "anchor": "section-75",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "בתוך 120 ימים ממועד מסירת ההודעה של חברת הרכבת כאמור "
+      },
+      {
+       "kind": "link",
+       "section": "section-74",
+       "runs": [
+        {
+         "text": "בסעיף 74(א)"
+        }
+       ]
+      },
+      {
+       "text": " ("
+      },
+      {
+       "runs": [
+        {
+         "text": "בפרק זה"
+        }
+       ]
+      },
+      {
+       "text": " – המועד הקובע) ייחתם הסכם בין המדינה לבין חברת הרכבת לענין כל אלה: העברת זכויות במקרקעין שנמסרה לגביהם הודעת חברת הרכבת לפי "
+      },
+      {
+       "kind": "link",
+       "section": "section-74",
+       "runs": [
+        {
+         "text": "סעיף 74(א)"
+        }
+       ]
+      },
+      {
+       "text": ", כולם או מקצתם, שימוש במקרקעין כאמור, לרבות העברת הזכויות של חברת הרכבת במקרקעין כאמור לאחר, וכן כל ענין אחר הקשור בזכויות במקרקעין כאמור, והכל בתנאים ובהגבלות שייקבעו בהסכם (בסעיף זה – הסכם)."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "נחתם הסכם בתוך המועד הקובע – יחולו הוראותיו."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ג)",
+     "runs": [
+      {
+       "text": "לא נחתם הסכם בתוך המועד הקובע – יחולו הוראות "
+      },
+      {
+       "kind": "link",
+       "section": "section-76",
+       "runs": [
+        {
+         "text": "סעיף 76"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "76.",
+   "title": [
+    {
+     "text": "העברת זכויות במקרקעין שלא לפי הסכם"
+    }
+   ],
+   "amended_by": "תשס\"ג",
+   "anchor": "section-76",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)(1)",
+     "runs": [
+      {
+       "text": "מסרה חברת הרכבת הודעה, לפי הוראות "
+      },
+      {
+       "kind": "link",
+       "section": "section-74",
+       "runs": [
+        {
+         "text": "סעיף 74(א)"
+        }
+       ]
+      },
+      {
+       "text": " לגבי מקרקעין שערב יום התחילה התקיים בהם אחד מהתנאים המפורטים בפסקאות (א) עד (ג) להלן, תעביר המדינה לחברת הרכבת, בתוך 3 ימים מתום המועד הקובע, זכות של חכירה לדורות במקרקעין האמורים:"
+      }
+     ],
+     "children": [
+      {
+       "kind": "paragraph",
+       "number": "(א)",
+       "runs": [
+        {
+         "text": "המקרקעין רשומים בפנקסי רישום המקרקעין כמקרקעי ייעוד למסילת ברזל;"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(ב)",
+       "runs": [
+        {
+         "text": "המקרקעין הופקעו לפי "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%93%D7%A8%D7%9B%D7%99%D7%9D_%D7%95%D7%9E%D7%A1%D7%99%D7%9C%D7%95%D7%AA_%D7%94%D7%91%D7%A8%D7%96%D7%9C_(%D7%94%D7%92%D7%A0%D7%94_%D7%95%D7%A4%D7%99%D7%AA%D7%95%D7%97)",
+         "runs": [
+          {
+           "text": "פקודת הדרכים ומסילות הברזל (הגנה ופיתוח), 1943"
+          }
+         ]
+        },
+        {
+         "text": ", לצורך מסילת ברזל;"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(ג)",
+       "runs": [
+        {
+         "text": "המקרקעין מיועדים למסילת ברזל בהתאם לתכנית מיתאר ארצית תקפה שאושרה לפני יום התחילה."
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(2)",
+       "runs": [
+        {
+         "text": "שר האוצר, בהסכמת שר התחבורה, רשאי לקבוע הוראות אחרות לענין העברת זכויות במקרקעין כאמור בפסקה (1), ובכלל זה לקבוע כי זכויות במקרקעין מסוימים לא יועברו לחברת הרכבת, וכן רשאי הוא לקבוע כאמור את הזכויות שיועברו לחברת הרכבת, לרבות זכויות במקרקעין בתחומי נמל, תקופתן, ותנאים אחרים להעברת הזכויות במקרקעין כאמור, ובלבד שהוראות לפי פסקה זו ייקבעו בתוך 180 ימים מתום המועד הקובע."
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(3)",
+       "runs": [
+        {
+         "text": "שר האוצר ושר התחבורה רשאים לקבוע בצו שזכויות במקרקעין שהועברו לחברת הרכבת כאמור בסעיף זה יוחזרו למדינה; ואולם לא יהיה בצו כאמור כדי לפגוע בזכויותיו של צד שלישי שהועברו אליו זכויות במקרקעין כאמור בסעיף קטן (ב)."
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(4)",
+       "runs": [
+        {
+         "text": "התגלעה מחלוקת בין השרים לענין יישום האמור בפסקאות (2) או (3) – תכריע במחלוקת הממשלה."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)(1)",
+     "runs": [
+      {
+       "text": "חברת הרכבת רשאית להעביר את זכויותיה במקרקעין לאחר, ובלבד שקיבלה לכך את אישורו של שר האוצר כמפורט להלן:"
+      }
+     ],
+     "children": [
+      {
+       "kind": "paragraph",
+       "number": "(א)",
+       "runs": [
+        {
+         "text": "חברת הרכבת מסרה לשר האוצר ולשר התחבורה הודעה בכתב על כוונתה להעביר את זכויותיה במקרקעין לאחר 120 ימים לפחות לפני המועד שבו בכוונתה להעביר את הזכויות כאמור;"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(ב)",
+       "runs": [
+        {
+         "text": "סירב שר האוצר להעברה, שנמסרה לו לגביה הודעה כאמור בפסקה משנה (א), לא תהיה חברת הרכבת רשאית להעביר את זכויותיה כאמור, ובלבד שסירובו של שר האוצר נמסר לה בהודעה בכתב בתוך 60 ימים מיום מסירת הודעתה כאמור בפסקה משנה (א); העתק מהודעת הסירוב של שר האוצר יימסר לשר התחבורה;"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(ג)",
+       "runs": [
+        {
+         "text": "חלק שר התחבורה על סירובו של שר האוצר להעברה – תכריע במחלוקת הממשלה."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ג)",
+     "runs": [
+      {
+       "text": "על אף הוראות "
+      },
+      {
+       "kind": "link",
+       "law": "2000416",
+       "section": "section-111",
+       "runs": [
+        {
+         "text": "סעיף 111 לחוק המקרקעין"
+        }
+       ]
+      },
+      {
+       "text": ", העברת זכויות במקרקעי ייעוד מהמדינה לחברת הרכבת לצורך מיזם הרכבת כאמור בסעיף זה, אינה טעונה אישור לפי "
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיף 111 האמור"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "77.",
+   "title": [
+    {
+     "text": "העברת מיטלטלין"
+    }
+   ],
+   "amended_by": "תשס\"ג",
+   "anchor": "section-77",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "שוכנע המנהל הכללי של חברת הרכבת שמיטלטלין, שהיו לרשות בהם זכויות והתחייבויות ערב התחילה, דרושים לחברת הרכבת להפעלת מסילת ברזל או רכבת, ולפיתוחן – תעביר הרשות, ביום התחילה, את זכויותיה והתחייבויותיה בקשר למיטלטלין כאמור לחברת הרכבת, והמיטלטלין יימסרו לחזקתה של חברת הרכבת ביום התחילה."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "התגלעה מחלוקת בין מנהל חברת הרכבת לרשות בענין העברת זכויות במיטלטלין לחברת הרכבת כאמור בסעיף קטן (א) – יכריע במחלוקת שר התחבורה, בהתייעצות עם שר האוצר; ואולם מסירת החזקה במיטלטלין לחברת הרכבת לא תעוכב בשל המחלוקת עד להכרעה בה כאמור."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ג)",
+     "runs": [
+      {
+       "text": "לענין סעיף קטן (א), \"המנהל הכללי של חברת הרכבת\" – לרבות מי שממלא בפועל תפקיד של מנהל כללי של חברת הרכבת."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "78.",
+   "title": [
+    {
+     "text": "העברת נכסים אחרים"
+    }
+   ],
+   "amended_by": "תשס\"ג",
+   "anchor": "section-78",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שר האוצר בהסכמת שר התחבורה, יקבע הוראות בנוגע לנכסים אחרים שלרשות היו בהם זכויות והתחייבויות ערב יום התחילה, לרבות הוראות לענין העברת הזכויות וההתחייבויות כאמור למדינה או לחברת הרכבת; התגלעה מחלוקת בין השרים – תכריע במחלוקת הממשלה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "79.",
+   "title": [
+    {
+     "text": "הסכם בין המדינה, הרשות וחברת הרכבת לענין תמורה"
+    }
+   ],
+   "amended_by": "תשס\"ג",
+   "anchor": "section-79",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "בתוך חצי שנה מפרסומו של חוק זה, יחתמו המדינה, הרשות וחברת הרכבת על הסכם לענין התמורה שתקבל הרשות בעד העברת הזכויות לפי "
+      },
+      {
+       "runs": [
+        {
+         "text": "פרק זה"
+        }
+       ]
+      },
+      {
+       "text": ", מהמדינה או מחברת הרכבת, לפי הענין, ככל שהיא זכאית לתמורה כאמור, שיעוריה, והדרכים לתשלומה, ובלבד שהתמורה שתיקבע בהסכם כאמור תהיה שניכוי ההתחייבויות וההוצאות של המדינה או של חברת הרכבת, לפי הענין, בקשר למסלת ברזל או לרכבת."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "התגלעה מחלוקת בין המדינה, הרשות וחברת הרכבת בענין חתימתו של הסכם כאמור בסעיף קטן (א) – יובאו הנושאים השנויים במחלוקת, בתום המועד הקבוע בסעיף קטן (א), להכרעת שר האוצר ושר התחבורה, בהתייעצות עם היועץ המשפטי לממשלה; התגלעה מחלוקת בין השרים – תכריע במחלוקת הממשלה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "80.",
+   "title": [
+    {
+     "text": "מיסוי העברת מקרקעין, מיטלטלין או נכס אחר"
+    }
+   ],
+   "amended_by": "תשס\"ג",
+   "anchor": "section-80",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "על אף האמור בכל דין, שר האוצר, באישור ועדת הכספים של הכנסת, רשאי לקבוע הסדרים, הוראות ופטורים לענין המסים שיחולו על העברת מקרקעין, מיטלטלין או נכס אחר, לפי "
+      },
+      {
+       "kind": "link",
+       "section": "section-73",
+       "runs": [
+        {
+         "text": "סעיפים 73"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "runs": [
+        {
+         "text": "75"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "runs": [
+        {
+         "text": "76(א)"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "runs": [
+        {
+         "text": "77"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "runs": [
+        {
+         "text": "ו-78"
+        }
+       ]
+      },
+      {
+       "text": ", או על התמורה לפי "
+      },
+      {
+       "kind": "link",
+       "section": "section-79",
+       "runs": [
+        {
+         "text": "סעיף 79"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "חל מס ערך מוסף בשל עסקה שהיא העברת מקרקעין, מיטלטלין או נכס אחר, כאמור "
+      },
+      {
+       "kind": "link",
+       "section": "section-73",
+       "runs": [
+        {
+         "text": "בסעיפים 73"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "runs": [
+        {
+         "text": "74"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "runs": [
+        {
+         "text": "76(א)"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "runs": [
+        {
+         "text": "77"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "runs": [
+        {
+         "text": "ו-78"
+        }
+       ]
+      },
+      {
+       "text": ", או בשל התמורה כאמור "
+      },
+      {
+       "kind": "link",
+       "section": "section-79",
+       "runs": [
+        {
+         "text": "בסעיף 79"
+        }
+       ]
+      },
+      {
+       "text": ", תישא המדינה בהוצאות המס שחל; שר האוצר רשאי לקבוע הוראות והסדרים לענין זה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "81.",
+   "title": [
+    {
+     "text": "תביעות לפני יום התחילה"
+    }
+   ],
+   "amended_by": "תשס\"ג",
+   "anchor": "section-81",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "כל תובענה שהיתה תלויה ועומדת מטעם הרשות או נגדה ערב יום התחילה בקשר לנכסים, להסכמים, להתקשרויות, לעסקאות או להפעלת מסילת ברזל ורכבת (בסעיף זה - תובענה) וכן כל עילה של תביעה כאמור שהיתה קיימת ערב יום התחילה (בסעיף זה – עילת תביעה) יוסיפו לעמוד בתוקפן כלפי הצדדים לה."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "על אף האמור בסעיף קטן (א), תהיה הרשות זכאית לשיפוי מאת חברת הרכבת על תשלום שתחייבה בו לצד שלישי בשל תובענה או בשל עילת תביעה, שהסתיימו בפסק דין חלוט שהטיל על הרשות תשלום כאמור, והכל אם אין לרשות זכות פיצוי, שיפוי או השתתפות כלפי צד שלישי, לרבות מבטח; שר האוצר, באישור שר התחבורה, רשאי לקבוע הסדרים ותנאים לענין שיפוי כאמור."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ג)(1)",
+     "runs": [
+      {
+       "text": "הרשות תמסור בתוך 60 ימים מיום פרסומו של חוק זה הודעה לחברת הרכבת ובה פירוט של כל התובענות התלויות ועומדות כאמור בסעיף קטן (א)."
+      }
+     ],
+     "children": [
+      {
+       "kind": "paragraph",
+       "number": "(2)",
+       "runs": [
+        {
+         "text": "הוגשה לאחר יום התחילה תובענה שמקורה בעילת תביעה, תמסור על כך הרשות הודעה לחברת הרכבת בתוך 10 ימים מיום שהתובענה הומצאה לה."
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(3)",
+       "runs": [
+        {
+         "text": "חברת הרכבת רשאית להצטרף כתובעת או כנתבעת, לפי הענין, לתובענה כאמור בפסקאות (1) או (2)."
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(4)",
+       "runs": [
+        {
+         "text": "שר המשפטים רשאי להתקין תקנות לביצוע הוראות סעיף קטן זה, לרבות סדרי דין ומועדים מיוחדים."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ד)",
+     "runs": [
+      {
+       "text": "הרשות וחברת הרכבת יסייעו זו לזו, בכל הניתן, בהעברת ידיעות ומסמכים המצויים ברשותן או בשליטתן, אשר קשורים לתובענה כאמור בסעיף קטן (א), ולתובענה שהוגשה לאחר יום התחילה כאמור בסעיף קטן (א), ולתובענה שהוגשה לאחר יום התחילה כאמור בסעיף קטן (ג)(2)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "82.",
+   "title": [
+    {
+     "text": "פתרון מחלוקות"
+    }
+   ],
+   "amended_by": "תשס\"ג",
+   "anchor": "section-82",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "התגלעה מחלוקת בענין יישומו של "
+      },
+      {
+       "runs": [
+        {
+         "text": "פרק זה"
+        }
+       ]
+      },
+      {
+       "text": ", יכריעו בה שר האוצר ושר התחבורה; לא הגיעו השרים להסכמה – תכריע במחלוקת הממשלה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "תוספת "
+    },
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "(בוטלה)"
+      }
+     ]
+    }
+   ],
+   "amended_by": "תשס\"ד",
+   "level": 1,
+   "anchor": "part-10"
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום כ\"ח בסיון תשכ\"א (12 ביוני 1961).",
+ "signatures": [
+  "דוד בן-גוריון, ראש הממשלה",
+  "יצחק בן-אהרן, שר התחבורה",
+  "יצחק בן-צבי, נשיא המדינה"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשכ\"א, 145",
+   "title": "חוק רשות הנמלים",
+   "url": "https://fs.knesset.gov.il/4/law/4_lsr_210349.pdf"
+  },
+  {
+   "citation": "ס\"ח תשכ\"א, 262",
+   "title": "ת\"ט",
+   "url": "https://fs.knesset.gov.il/4/law/4_lsr_ec_317749.pdf"
+  },
+  {
+   "citation": "תשל\"ב, 151",
+   "title": "תיקון",
+   "url": "https://fs.knesset.gov.il/7/law/7_lsr_210343.pdf"
+  },
+  {
+   "citation": "תשל\"ב, 152",
+   "title": "תיקון מס' 2",
+   "url": "https://fs.knesset.gov.il/7/law/7_lsr_210342.pdf"
+  },
+  {
+   "citation": "תשל\"ט, 14",
+   "title": "תיקון מס' 3",
+   "url": "https://fs.knesset.gov.il/9/law/9_lsr_210341.pdf"
+  },
+  {
+   "citation": "תשל\"ט, XII",
+   "title": "ת\"ט"
+  },
+  {
+   "citation": "תשמ\"ב, 198",
+   "title": "תיקון מס' 4",
+   "url": "https://fs.knesset.gov.il/10/law/10_lsr_210340.pdf"
+  },
+  {
+   "citation": "תשמ\"ח, 73",
+   "title": "חוק הסדרים במשק המדינה (תיקוני חקיקה להשגת יעידי התקציב)",
+   "url": "https://fs.knesset.gov.il/11/law/11_lsr_210660.pdf"
+  },
+  {
+   "citation": "תשמ\"ח, 156",
+   "title": "תיקון מס' 5",
+   "url": "https://fs.knesset.gov.il/11/law/11_lsr_211776.pdf"
+  },
+  {
+   "citation": "תשנ\"א, 30",
+   "title": "חוק שנת כספים",
+   "url": "https://fs.knesset.gov.il/12/law/12_lsr_211706.pdf"
+  },
+  {
+   "citation": "תשנ\"ב, 42",
+   "title": "חוק הסדרים במשק המדינה (תיקוני חקיקה) (מס' 2)",
+   "url": "https://fs.knesset.gov.il/12/law/12_lsr_211668.pdf"
+  },
+  {
+   "citation": "תשנ\"ז, 17",
+   "title": "חוק הסדרים במשק המדינה (תיקוני חקיקה להשגת יעדי התקציב)",
+   "url": "https://fs.knesset.gov.il/14/law/14_lsr_211373.pdf"
+  },
+  {
+   "citation": "תשנ\"ט, 112",
+   "title": "חוק ההסדרים במשק המדינה (תיקוני חקיקה להשגת יעדי התקציב והמדיניות הכלכלית לשנת הכספים 1999)",
+   "url": "https://fs.knesset.gov.il/14/law/14_lsr_211661.pdf"
+  },
+  {
+   "citation": "תש\"ס, 278",
+   "title": "חוק רשות שדות התעופה ורשות הנמלים והרכבות (תיקוני חקיקה)",
+   "url": "https://fs.knesset.gov.il/15/law/15_lsr_300258.pdf"
+  },
+  {
+   "citation": "תשס\"ב, 165",
+   "title": "חוק ההסדרים במשק המדינה (תיקוני חקיקה להשגת יעדי התקציב והמדיניות הכלכלית לשנת הכספים 2002)",
+   "url": "https://fs.knesset.gov.il/15/law/15_lsr_300554.pdf"
+  },
+  {
+   "citation": "תשס\"ב, 425",
+   "title": "חוק המסים (פטור ממס על הכנסה של חברת החשמל, של רשות שדות התעופה ושל רשות הנמלים, המיועדת להפקדה בקופת גמל מרכזית לקצבה) (הוראת שעה)",
+   "url": "https://fs.knesset.gov.il/15/law/15_lsr_300498.pdf"
+  },
+  {
+   "citation": "תשס\"ב, 428",
+   "title": "חוק תכנית החירום הכלכלית (תיקוני חקיקה להשגת יעדי התקציב והמדיניות הכלכלית לשנות הכספים 2002 ו-2003)",
+   "url": "https://fs.knesset.gov.il/15/law/15_lsr_300504.pdf"
+  },
+  {
+   "citation": "תשס\"ג, 210",
+   "title": "תיקון מס' 11",
+   "url": "https://fs.knesset.gov.il/15/law/15_lsr_300616.pdf"
+  },
+  {
+   "citation": "תשס\"ד, 465",
+   "title": "חוק רשות הספנות והנמלים",
+   "url": "https://fs.knesset.gov.il/16/law/16_lsr_299597.pdf"
+  }
+ ],
+ "schema_version": 1
+}
