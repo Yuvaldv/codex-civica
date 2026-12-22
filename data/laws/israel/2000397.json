@@ -1,0 +1,739 @@
+{
+ "id": "2000397",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק המעבר, תש\"ט-1949",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%A2%D7%91%D7%A8",
+  "revision": "2935444",
+  "revised_at": "2025-05-27T16:22:01Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "152740"
+ },
+ "body": [
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ראשון: הכנסת"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-1"
+  },
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "שם בית המחוקקים וחבריו"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "לבית המחוקקים במדינת ישראל ייקרא \"הכנסת\". לאסיפה המכוננת ייקרא \"הכנסת הראשונה\". לציר האסיפה המכוננת ייקרא \"חבר הכנסת\"."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "חוקים"
+    }
+   ],
+   "amended_by": "תשכ\"ד, תש\"ן",
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "לדבר חקיקה של הכנסת ייקרא \"חוק\"."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "כל חוק ייחתם בידי יושב ראש הכנסת, ראש הממשלה והשר הממונה על ביצוע החוק."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ג)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ד)",
+     "runs": [
+      {
+       "text": "כל חוק יפורסם ברשומות תוך עשרה ימים מיום קבלתו בכנסת."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק שני: נשיא המדינה"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-2"
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "amended_by": "תשי\"ב",
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "amended_by": "תשי\"ב",
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "amended_by": "תשי\"ב",
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "amended_by": "תשכ\"ד",
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7.",
+   "amended_by": "תשכ\"ד",
+   "anchor": "section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק שלישי: הממשלה"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-3"
+  },
+  {
+   "kind": "section",
+   "number": "8.",
+   "amended_by": "תשכ\"ח",
+   "anchor": "section-8",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "9.",
+   "amended_by": "תשכ\"ב-2, תשכ\"ח",
+   "anchor": "section-9",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "10.",
+   "amended_by": "תשכ\"ח",
+   "anchor": "section-10",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "11.",
+   "title": [
+    {
+     "text": "תיכון הממשלה"
+    }
+   ],
+   "amended_by": "תשי\"ב-2, תשכ\"ב, תשכ\"ה, תשכ\"ח",
+   "anchor": "section-11",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ג)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ד)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ה)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ו)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ז)(1)",
+     "runs": [
+      {
+       "text": "חבר ממשלה ישא בפני הממשלה באחריות להצבעתו במליאת הכנסת וכן להצבעת הסיעה שעליה הוא נמנה, במליאת הכנסת;"
+      }
+     ],
+     "children": [
+      {
+       "kind": "paragraph",
+       "number": "(2)",
+       "runs": [
+        {
+         "text": "חבר ממשלה שהצביע במליאת הכנסת נגד הצעת הממשלה או נמנע מן ההצבעה, שלא בהסכמתה המוקדמת של הממשלה, דינו כדין מי שהתפטר מהממשלה מן היום שהממשלה תמסור על כך הודעה לפני הכנסת, ובלבד שההודעה נמסרה תוך שבועיים מאותה הצבעה;"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(3)",
+       "runs": [
+        {
+         "text": "הצביעה הסיעה שעליה נמנה חבר ממשלה בעד הצעה להביע לממשלה אי-אימון, או נמנעה מן ההצבעה על הצעה כזאת, או הצביעה במליאת הכנסת נגד הצעת הממשלה או נמנעה מן ההצבעה, שלא בהסכמתה המוקדמת של הממשלה, באחד הענינים הבאים:"
+        }
+       ],
+       "children": [
+        {
+         "kind": "paragraph",
+         "number": "(א)",
+         "runs": [
+          {
+           "text": "הצעת תקציב המדינה, חלק מחלקיו או פרט מפרטיו;"
+          }
+         ]
+        },
+        {
+         "kind": "paragraph",
+         "number": "(ב)",
+         "runs": [
+          {
+           "text": "הצעות חוקים והוראות חוק המקטינים את הכנסות המדינה או מגדילים את הוצאותיה - במישרין או בעקיפין;"
+          }
+         ]
+        },
+        {
+         "kind": "paragraph",
+         "number": "(ג)",
+         "runs": [
+          {
+           "text": "הצעות חוקים והוראות חוק והצעות אחרות בענינים בטחוניים, מדיניים ואחרים, שהממשלה החליטה עליהם מראש שתחול אחריות לפי סעיף קטן זה,"
+          }
+         ]
+        },
+        {
+         "kind": "paragraph",
+         "runs": [
+          {
+           "text": "והחליטה הממשלה, תוך שבעה ימים מאותה הצבעה, שהיה בכך משום הפרת האחריות לפי סעיף קטן זה, דינו של אותו חבר ממשלה כדין מי שהתפטר מהממשלה מן היום שהממשלה תמסור על כך הודעה לפני הכנסת; ההודעה תימסר תוך שבועיים מהחלטת הממשלה האמורה;"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(4)",
+       "runs": [
+        {
+         "text": "הוראות פסקאות (2) ו-(3) לא יחולו על ענינים אשר הממשלה החליטה לגביהם על חופש ההצבעה או ההימנעות, הכל בסייגים שתקבע הממשלה בהחלטתה."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ח)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ט)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק רביעי: סגני שרים"
+    }
+   ],
+   "amended_by": "תשי\"א",
+   "level": 1,
+   "anchor": "part-4"
+  },
+  {
+   "kind": "section",
+   "number": "11א.",
+   "amended_by": "תשי\"א, תשט\"ז, תשכ\"ח",
+   "anchor": "section-11א",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק חמישי: הוראות נוספות"
+    }
+   ],
+   "amended_by": "תשי\"א",
+   "level": 1,
+   "anchor": "part-5"
+  },
+  {
+   "kind": "section",
+   "number": "12.",
+   "amended_by": "תשכ\"ח",
+   "anchor": "section-12",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "12א.",
+   "amended_by": "תשי\"ב-3, תשכ\"ח",
+   "anchor": "section-12א",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "13.",
+   "title": [
+    {
+     "text": "רשומות"
+    }
+   ],
+   "anchor": "section-13",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "כל דבר שהחוק דורש את פרסומו בעתון הרשמי יפורסם מעתה ברשומות; כל מקום בו נאמר בחוק \"עתון רשמי\" ייקרא מעתה \"רשומות\"."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "14.",
+   "title": [
+    {
+     "text": "ביטול"
+    }
+   ],
+   "anchor": "section-14",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8%D7%99_%D7%94%D7%A9%D7%9C%D7%98%D7%95%D7%9F_%D7%95%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+         "runs": [
+          {
+           "text": "בפקודת סדרי השלטון והמשפט, תש\"ח-1948"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "15.",
+   "title": [
+    {
+     "text": "תחילת תוקף"
+    }
+   ],
+   "anchor": "section-15",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תקפו של חוק זה הוא מיום קבלתו בכנסת."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום י\"ז בשבט תש\"ט (16 בפברואר 1949)",
+ "signatures": [
+  "דוד בן-גוריון, ראש הממשלה"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תש\"ט, 1",
+   "title": "חוק המעבר",
+   "url": "https://fs.knesset.gov.il/1/law/1_lsr_208911.pdf"
+  },
+  {
+   "citation": "ס\"ח תש\"ט, 8",
+   "title": "הוראת שעה",
+   "url": "https://fs.knesset.gov.il/1/law/1_lsr_208913.pdf"
+  },
+  {
+   "citation": "ס\"ח תש\"ט, 72",
+   "title": "הוראת שעה (מס' 2)",
+   "url": "https://fs.knesset.gov.il/1/law/1_lsr_208914.pdf"
+  },
+  {
+   "citation": "ס\"ח תש\"ט, 160",
+   "title": "הוראות שעה (מס' 2) (תיקון)",
+   "url": "https://fs.knesset.gov.il/1/law/1_lsr_208915.pdf"
+  },
+  {
+   "citation": "תש\"י, 157",
+   "title": "הוראת שעה",
+   "url": "https://fs.knesset.gov.il/1/law/1_lsr_208916.pdf"
+  },
+  {
+   "citation": "תשי\"א, 55",
+   "title": "תיקון",
+   "url": "https://fs.knesset.gov.il/1/law/1_lsr_208918.pdf"
+  },
+  {
+   "citation": "תשי\"ב, 8",
+   "title": "חוק כהונת נשיא המדינה",
+   "url": "https://fs.knesset.gov.il/2/law/2_lsr_210245.pdf"
+  },
+  {
+   "citation": "תשי\"ב, 253",
+   "title": "תיקון מס' 2",
+   "url": "https://fs.knesset.gov.il/2/law/2_lsr_208919.pdf"
+  },
+  {
+   "citation": "תשי\"ב, 276",
+   "title": "תיקון מס' 3",
+   "url": "https://fs.knesset.gov.il/2/law/2_lsr_208920.pdf"
+  },
+  {
+   "citation": "תשט\"ז, 70",
+   "title": "תיקון",
+   "url": "https://fs.knesset.gov.il/3/law/3_lsr_208921.pdf"
+  },
+  {
+   "citation": "תשכ\"ב, 86",
+   "title": "תיקון מס' 6",
+   "url": "https://fs.knesset.gov.il/5/law/5_lsr_208922.pdf"
+  },
+  {
+   "citation": "תשכ\"ב, 110",
+   "title": "תיקון מס' 7",
+   "url": "https://fs.knesset.gov.il/5/law/5_lsr_208923.pdf"
+  },
+  {
+   "citation": "תשכ\"ד, 121",
+   "title": "חוק-יסוד: נשיא המדינה",
+   "url": "https://fs.knesset.gov.il/5/law/5_lsr_528177.pdf"
+  },
+  {
+   "citation": "תשכ\"ה, 205",
+   "title": "תיקון מס' 9",
+   "url": "https://fs.knesset.gov.il/5/law/5_lsr_208924.pdf"
+  },
+  {
+   "citation": "תשכ\"ח, 232",
+   "title": "חוק הממשלה (הוראות מעבר)",
+   "url": "https://fs.knesset.gov.il/6/law/6_lsr_210197.pdf"
+  },
+  {
+   "citation": "תש\"ן, 124",
+   "title": "תיקון מס' 11",
+   "url": "https://fs.knesset.gov.il/12/law/12_lsr_210781.pdf"
+  }
+ ],
+ "schema_version": 1
+}
