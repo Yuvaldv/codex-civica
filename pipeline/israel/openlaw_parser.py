@@ -15,10 +15,12 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass
+from urllib.parse import quote
 
 from common.law_model import Amendment, Law, Node, Run, Source, flatten, walk
 
 HE = "א-ת"
+IMAGE_LABEL = "איור"
 
 
 class Unsupported(ValueError):
@@ -114,6 +116,12 @@ def parse_inline(s: str) -> list[Run]:
             if s[end + 2:end + 3] == "]" and s[i + 2:end + 1].count("[") > s[i + 2:end].count("]"):
                 end += 1
             target, *text = _split_pipes(s[i + 2:end])
+            if m := re.fullmatch(r"(?:קובץ|תמונה|file|image):([^|]+\.(?:png|jpe?g|svg|gif))", target.strip(), re.I):
+                # A picture is linked, never dropped silently.
+                url = "https://he.wikisource.org/wiki/File:" + quote(m.group(1).strip().replace(" ", "_"))
+                runs.append(Run(kind="link", url=url, runs=[Run(IMAGE_LABEL)]))
+                i = end + 2
+                continue
             if re.match(r"(?:קובץ|תמונה|file|image|קטגוריה):", target, re.I):
                 raise Unsupported(f"embedded file or category: {target}")
             label = parse_inline("|".join(text) if text else target)
@@ -172,7 +180,9 @@ def parse_inline(s: str) -> list[Run]:
 _FIX = re.compile(r"\s*\((?:תיקון|תקון|תיקונים):\s*((?:[^()]|\([^()]*\))*)\)")
 _SECTION_NUMBER = re.compile(r"(\d\S*?\.|[^\s.()]+\.|\([^()\s]*\))(?=\s|$)")
 _LINE_NUMBER = re.compile(rf"(\"?(?:\([^()\s]{{1,6}}\))+|\d+(?:\.\d+)*[{HE}]?\.|[{HE}]{{1,2}}\d?\.)(?=\s|$)")
-_CELL_ATTRS = re.compile(r"^\s*(?:[\w-]+=\"[^\"]*\"\s*)+(?:\|(?!\|))?")
+_CELL_ATTRS = re.compile(r"^\s*(?:(?:[\w-]+=\"[^\"]*\"\s*)+(?:\|(?!\|))?"
+                         r"|(?:[\w-]+=(?:\"[^\"]*\"|[\w%]+)\s*)+\|(?!\|))")
+_SPAN = re.compile(r"\b(col|row)span=\"?(\d+)\"?")
 
 
 def _take_fix(s: str) -> tuple[str, str | None]:
@@ -199,12 +209,48 @@ def _parse_table(lines: list[str]) -> Node:
         elif s:
             raise Unsupported(f"table content: {s[:50]}")
     for header, cells in raw:
-        if any(re.search(r"(?:col|row)span", c) for c in cells):
-            raise Unsupported("table with merged cells")
+        for c, cell in enumerate(cells):
+            attrs = _CELL_ATTRS.match(cell)
+            span = {k: int(n) for k, n in _SPAN.findall(attrs.group(0))} if attrs else {}
+            if re.search(r"(?:col|row)span", _CELL_ATTRS.sub("", cell)):
+                raise Unsupported(f"merged cell: {cell[:50]}")
+            if span:
+                node.spans.append([len(node.rows), c, span.get("col", 1), span.get("row", 1)])
         node.rows.append([parse_inline(re.sub(r"^\s*:+\s*", "", _CELL_ATTRS.sub("", c)).strip()) for c in cells])
         if header and node.header_rows == len(node.rows) - 1:
             node.header_rows += 1
+    if node.spans:
+        _check_grid(node)
     return node
+
+
+def _check_grid(node: Node) -> None:
+    """Merged cells must still tile a rectangle, or values would shift to a wrong column."""
+    spans = {(r, c): (cols, rows) for r, c, cols, rows in node.spans}
+    widths = [0] * len(node.rows)
+    for r, row in enumerate(node.rows):
+        for c in range(len(row)):
+            cols, rows = spans.get((r, c), (1, 1))
+            if r + rows > len(node.rows):
+                raise Unsupported("merged cell runs past the end of its table")
+            for k in range(r, r + rows):
+                widths[k] += cols
+    if len(set(widths)) != 1:
+        raise Unsupported(f"merged cells leave uneven rows: {widths}")
+
+
+_COLUMNS_ROW = re.compile(r"(?:@\s*)?(?P<fix>\((?:תיקון|תקון|תיקונים):.*?\)\s*)?:\s*\{\{טורים שווים(?P<head> ממורכז)?\s*\|")
+
+
+def _columns_row(text: str) -> tuple[bool, list[list[Run]]]:
+    """One row of the two-column layout templates. An amendment citation stays with its row."""
+    m = _COLUMNS_ROW.match(text)
+    if not text.endswith("}}"):
+        raise Unsupported(f"text after columns: {text[-50:]}")
+    cells = [parse_inline(re.sub(r"\s*\n:*\s*", "\n", c).strip()) for c in _split_pipes(text[m.end():-2])]
+    if m["fix"]:
+        cells[0].append(Run(kind="note", runs=[Run(" " + m["fix"].strip())]))
+    return bool(m["head"]), cells
 
 
 class _Builder:
@@ -229,6 +275,17 @@ class _Builder:
             self.nodes.append(node)
         self.stack.append((depth, node))
 
+    def attach(self, node: Node) -> None:
+        """An unindented table belongs to the provision above it and does not end it."""
+        while self.stack and self.stack[-1][1].kind == "table":
+            self.stack.pop()
+        if self.stack:
+            self.stack[-1][1].children.append(node)
+        elif self.section:
+            self.section.children.append(node)
+        else:
+            self.nodes.append(node)
+
 
 def _heading(line: str) -> Node:
     m = re.fullmatch(r"(={1,6})\s*(.*?)\s*\1", line)
@@ -251,20 +308,44 @@ def _provision(marks: str, text: str) -> tuple[int, Node]:
 
 def parse_blocks(text: str) -> list[Node]:
     b = _Builder()
+    # {{עמודות|3|a {{ש}} b}} only lays a list out in columns: one provision per item.
+    text = re.sub(r"^(:+)[ \t]*\{\{עמודות\|\d+\|(.*)\}\}[ \t]*$",
+                  lambda m: "\n".join(f"{m[1]} {item.strip()}" for item in m[2].split("{{ש}}")),
+                  text, flags=re.M)
     lines = text.split("\n")
+    columns: Node | None = None
     i = 0
     while i < len(lines):
         line = lines[i].strip()
         i += 1
         if not line or re.fullmatch(r"-{3,}|—", line):
             continue
+        if _COLUMNS_ROW.match(line):
+            while line.count("{{") > line.count("}}") and i < len(lines):
+                line += "\n" + lines[i].strip()
+                i += 1
+            header, cells = _columns_row(line)
+            if columns is None:
+                columns = Node("table", header_rows=int(header))
+                b.attach(columns)
+            elif header:
+                raise Unsupported("second header in a columns table")
+            columns.rows.append(cells)
+            if len(cells) != len(columns.rows[0]):
+                raise Unsupported(f"columns row with {len(cells)} cells: {line[:60]}")
+            continue
+        columns = None
         if m := re.match(r"(:*)\s*\{\|", line):
             start = i
             while i < len(lines) and not lines[i].strip().startswith("|}"):
                 i += 1
             if i == len(lines):
                 raise Unsupported("unclosed table")
-            b.child(len(m.group(1)) or 1, _parse_table(lines[start:i]))
+            table = _parse_table(lines[start:i])
+            if m.group(1):
+                b.child(len(m.group(1)), table)
+            else:
+                b.attach(table)
             i += 1
         elif line.startswith("="):
             b.top(_heading(line))

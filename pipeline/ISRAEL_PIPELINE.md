@@ -48,9 +48,8 @@ What is *not* checked: whether the source's editors consolidated an amendment co
 
 ## Status
 
-111 laws are converted. A dry run over all 121 published laws on 2026-12-22 passed 111. The other 10
-use tables with merged cells (2000017, 2000193, 2000302, 2000355, 2000595, 2000607), column templates
-(2000349, 2000475, 2001111) or an image (2000468).
+All 121 published laws are converted (2026-12-22). Merged table cells are kept in the JSON as `spans`
+and rendered as an HTML table; a table whose merged cells do not add up is refused. Pictures are linked.
 
 ## Adding a country
 

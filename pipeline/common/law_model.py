@@ -39,6 +39,8 @@ class Node:
     anchor: str | None = None
     rows: list[list[list[Run]]] = field(default_factory=list)  # tables only
     header_rows: int = 0
+    # Merged cells only: [row, index in that row, colspan, rowspan]
+    spans: list[list[int]] = field(default_factory=list)
     children: list["Node"] = field(default_factory=list)
 
 

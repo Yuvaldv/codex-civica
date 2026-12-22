@@ -5,9 +5,10 @@ import re
 from collections import Counter
 
 from common.law_model import Law, flatten, walk
-from israel.openlaw_parser import split_page
+from israel.openlaw_parser import IMAGE_LABEL, split_page
 
 _WORD = re.compile(r"\w+")
+_FIX_LABEL = re.compile(r"\((?:תיקון|תקון|תיקונים):")  # stored as a field, not as text
 
 
 def _source_words(content: str) -> Counter:
@@ -15,10 +16,12 @@ def _source_words(content: str) -> Counter:
     code with the parser's inline reader, so that a parser bug cannot hide itself."""
     s = split_page(content)
     t = s.preamble + "\n" + s.body
-    t = re.sub(r"\((?:תיקון|תקון|תיקונים):", " ", t)
+    t = re.sub(r"\[\[(?:קובץ|תמונה|File|Image):[^\[\]]*\]\]", IMAGE_LABEL, t, flags=re.I)
+    t = _FIX_LABEL.sub(" ", t)
     t = re.sub(r"</?s>|<עוגן[^<>]*>|\(\(|\)\)|'{2,3}", "", t)
     t = re.sub(r"<[^<>]*>", " ", t)
-    t = re.sub(r"[\w-]+=\"[^\"]*\"", " ", t)
+    t = re.sub(r"[\w-]+=\"[^\"]*\"|\bwidth=\w+", " ", t)
+    t = re.sub(r"\{\{עמודות\|\d+\|", "", t)
     t = t.replace("{{ש}}", " ").replace("{{ריק}}", "")
     t = re.sub(r"\{\{[^|{}]*\|", "", t)
     t = re.sub(r"(?<!\[)\[https?://\S+ ", "", t)
@@ -31,7 +34,7 @@ def _law_words(law: Law) -> Counter:
     for n in walk(law.preamble + law.body):
         parts = [n.number or "", n.amended_by or "", flatten(n.title), flatten(n.runs)]
         parts += [flatten(c) for row in n.rows for c in row]
-        words.update(_WORD.findall(" \n ".join(parts)))
+        words.update(_WORD.findall(_FIX_LABEL.sub(" ", " \n ".join(parts))))
     return words
 
 

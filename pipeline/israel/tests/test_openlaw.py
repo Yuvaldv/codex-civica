@@ -89,9 +89,72 @@ class Parser(unittest.TestCase):
                          ['ס"ח תש"ס, 10', 'תשס"א, 20', 'תשס"א, 25'])
 
     def test_unknown_constructs_are_refused(self):
-        for bad in ("{{תבנית|x}}", "<math>x</math>", "[[קובץ:a.png]]", "<s>לא נסגר"):
+        for bad in ("{{תבנית|x}}", "<math>x</math>", "[[קובץ:a.pdf]]", "<s>לא נסגר"):
             with self.subTest(bad), self.assertRaises(Unsupported):
                 parse(PAGE.replace("[[תאגיד]]", bad))
+
+
+LAYOUT = """== תוספת שניה ==
+@ 5. מכסות
+: (א) לפי הטבלה:
+:: (1) להלן:
+{|
+! rowspan="2" | הילד !! colspan="2" | השנה
+|-
+! 1994 !! 1995
+|-
+| השלישי || 0.55 || [[סעיף 1|0.35]]
+|}
+:: (2) המשך.
+: {{עמודות|2|1. תפוח {{ש}} 2. אגס}}
+: {|
+| width=30px | תיאור || [[Image:A flag.png|250px]]
+|}
+
+=== טורים ===
+: {{טורים שווים ממורכז | טור א' | טור ב' }}
+@ (תיקון: ק"ת תשע"א) : {{טורים שווים | חוק ראשון |
+: תקנות אלף
+: תקנות בית }}
+@ : {{טורים שווים | חוק שני | }}
+
+<פרסום>"""
+
+
+class Layout(unittest.TestCase):
+    def setUp(self):
+        self.source = PAGE.replace("<פרסום>", LAYOUT)
+        self.law = parse(self.source)
+        self.section = next(n for n in self.law.body if n.number == "5.")
+
+    def test_everything_survives_validation(self):
+        self.assertEqual(validate(self.law, self.source, render(self.law), "42"), [])
+
+    def test_merged_cells(self):
+        first, second = self.section.children[0].children  # the table does not end (א)
+        table = first.children[0]
+        self.assertEqual(second.number, "(2)")
+        self.assertEqual((table.spans, table.header_rows), ([[0, 0, 1, 2], [0, 1, 2, 1]], 2))
+        self.assertIn('<th rowSpan="2">הילד</th><th colSpan="2">השנה</th></tr><tr><th>1994</th>', render(self.law))
+
+    def test_merged_cells_that_shift_columns_are_refused(self):
+        with self.assertRaises(Unsupported):
+            parse(self.source.replace('colspan="2"', 'colspan="3"'))
+
+    def test_column_list_becomes_numbered_items(self):
+        self.assertEqual([(n.number, flatten(n.runs)) for n in self.section.children[1:3]],
+                         [("1.", "תפוח"), ("2.", "אגס")])
+
+    def test_picture_is_linked(self):
+        self.assertIn("[איור](https://he.wikisource.org/wiki/File:A_flag.png)", render(self.law))
+
+    def test_two_column_rows_form_one_table(self):
+        table = self.law.body[-1]
+        self.assertEqual((table.kind, table.header_rows), ("table", 1))
+        self.assertEqual([[flatten(c) for c in row] for row in table.rows],
+                         [["טור א'", "טור ב'"],
+                          ['חוק ראשון (תיקון: ק"ת תשע"א)', "\nתקנות אלף\nתקנות בית".strip()],
+                          ["חוק שני", ""]])
 
 
 class Validation(unittest.TestCase):

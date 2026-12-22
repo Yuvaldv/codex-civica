@@ -60,7 +60,26 @@ def render_body(law: Law, labels: dict[str, str], link: Callable[[Run], str | No
     def runs(rs: list[Run]) -> str:
         return render_runs(rs, link)
 
+    def merged_table(node: Node, indent: str) -> None:
+        """Markdown has no merged cells: one line of HTML, inside which MDX still reads links."""
+        spans = {(r, c): (cols, rows) for r, c, cols, rows in node.spans}
+        html = []
+        for r, row in enumerate(node.rows):
+            tag = "th" if r < node.header_rows else "td"
+            cells = []
+            for c, cell in enumerate(row):
+                cols, rows = spans.get((r, c), (1, 1))
+                attrs = (f' colSpan="{cols}"' if cols > 1 else "") + (f' rowSpan="{rows}"' if rows > 1 else "")
+                cells.append(f"<{tag}{attrs}>{runs(cell).strip()}</{tag}>")
+            html.append(f"<tr>{''.join(cells)}</tr>")
+        head, body = "".join(html[:node.header_rows]), "".join(html[node.header_rows:])
+        out.extend(["", f"{indent}<table>" + (f"<thead>{head}</thead>" if head else "")
+                    + (f"<tbody>{body}</tbody>" if body else "") + "</table>", ""])
+
     def table(node: Node, indent: str) -> None:
+        if node.spans:
+            merged_table(node, indent)
+            return
         width = max(len(r) for r in node.rows)
         rows = [[runs(c).strip() for c in r] + [""] * (width - len(r)) for r in node.rows]
         if not node.header_rows:
