@@ -32,6 +32,19 @@ const CATEGORY_EN = {
   'sports': 'Sports', 'taxation': 'Taxation',
   'tourism': 'Tourism', 'transportation': 'Transportation',
   'welfare': 'Welfare',
+  'elections': 'Elections',
+  'banking-finance': 'Banking & Finance',
+  'science': 'Science',
+  'health-professions': 'Health Professions',
+  'development': 'Development & Investment',
+  'insurance-pensions': 'Insurance & Pensions',
+  'public-service': 'Public Service',
+  'corporations': 'Corporations',
+  'planning': 'Planning & Construction',
+  'culture': 'Culture',
+  'state-loans': 'State Loans',
+  'technology': 'Technology & Cyber',
+  'emergency': 'State of Emergency',
 };
 
 // Category slug -> Hebrew label
@@ -56,42 +69,77 @@ const CATEGORY_HE = {
   'sports': 'ספורט', 'taxation': 'מיסוי',
   'tourism': 'תיירות', 'transportation': 'תחבורה',
   'welfare': 'רווחה',
+  'elections': 'בחירות',
+  'banking-finance': 'בנקאות וכספים',
+  'science': 'מדע',
+  'health-professions': 'מקצועות הבריאות',
+  'development': 'פיתוח והשקעות',
+  'insurance-pensions': 'פנסיה, ביטוח ושוק ההון',
+  'public-service': 'שירות הציבור',
+  'corporations': 'תאגידים',
+  'planning': 'תכנון ובנייה',
+  'culture': 'תרבות',
+  'state-loans': 'מילווה למדינה',
+  'technology': 'טכנולוגיה וסייבר',
+  'emergency': 'מצב חירום',
 };
 
-// Legacy ministry ID (KNS_IsraelLawMinistry range 1-50) -> English name
+// Ministry IDs of KNS_IsraelLawMinistry. The Knesset publishes no name table for them
+// (KNS_GovMinistry uses other IDs), so each name was inferred from the laws carrying the
+// ID, e.g. 16 has the VAT and budget laws. IDs without clear evidence are left out:
+// 3, 12, 25, 33, 36, 45, 48.
 const MINISTRY_EN = {
-  1: 'Prime Minister', 2: 'Finance', 3: 'Foreign Affairs', 4: 'Defense',
-  5: 'Interior', 6: 'Justice', 7: 'Education', 8: 'Health',
-  9: 'Welfare', 10: 'Labor', 11: 'Agriculture', 12: 'Commerce & Industry',
-  13: 'Communications', 14: 'Housing', 15: 'Transport', 16: 'Tourism',
-  17: 'Energy', 18: 'Environment', 19: 'Defense', 20: 'Religious Affairs',
-  21: 'Police', 22: 'Science', 23: 'Culture', 24: 'Knesset',
-  25: 'State Comptroller', 26: 'National Infrastructure', 27: 'Immigration',
-  28: 'Sports', 29: 'Regional Development', 30: 'Intelligence',
-  31: 'Strategic Affairs', 32: 'Diaspora', 33: 'Minorities',
-  34: 'Social Equality', 35: 'Economy', 36: 'Innovation',
-  37: 'Labor & Welfare', 38: 'Interior', 39: 'Justice', 40: 'Finance',
-  41: 'Health', 42: 'Education', 43: 'Agriculture', 44: 'Transport',
-  45: 'Environment', 46: 'Housing', 47: 'Communications',
-  48: 'Foreign Affairs', 49: 'Defense', 50: 'Prime Minister',
+  5: "Public Security",
+  6: "Environmental Protection",
+  13: "Religious Services",
+  15: "Knesset",
+  16: "Finance",
+  17: "Energy",
+  19: "Defense",
+  20: "Housing",
+  21: "Health",
+  26: "Science",
+  27: "Foreign Affairs",
+  28: "Education",
+  29: "Agriculture",
+  31: "Economy",
+  35: "Justice",
+  37: "Labor",
+  38: "Immigration",
+  40: "Interior",
+  42: "Welfare",
+  43: "Transport",
+  44: "Tourism",
+  46: "Communications",
+  47: "Culture & Sport",
+  50: "Prime Minister's Office",
 };
 
-// Legacy ministry ID -> Hebrew name
 const MINISTRY_HE = {
-  1: 'ראש הממשלה', 2: 'שר האוצר', 3: 'שר החוץ', 4: 'שר הביטחון',
-  5: 'שר הפנים', 6: 'שר המשפטים', 7: 'שר החינוך', 8: 'שר הבריאות',
-  9: 'שר הרווחה', 10: 'שר העבודה', 11: 'שר החקלאות', 12: 'שר המסחר והתעשייה',
-  13: 'שר התקשורת', 14: 'שר הבינוי והשיכון', 15: 'שר התחבורה', 16: 'שר התיירות',
-  17: 'שר האנרגיה', 18: 'שר איכות הסביבה', 19: 'שר הביטחון', 20: 'שר לשירותי דת',
-  21: 'שר לביטחון הפנים', 22: 'שר המדע', 23: 'שר התרבות', 24: 'כנסת',
-  25: 'מבקר המדינה', 26: 'שר לתשתיות לאומיות', 27: 'שר הקליטה',
-  28: 'שר הספורט', 29: 'שר לפיתוח הנגב והגליל', 30: 'שר המודיעין',
-  31: 'שר לענינים אסטרטגיים', 32: 'שר לענין התפוצות', 33: 'שר למיעוטים',
-  34: 'שר לשוויון חברתי', 35: 'שר הכלכלה', 36: 'שר החדשנות',
-  37: 'שר העבודה והרווחה', 38: 'שר הפנים', 39: 'שר המשפטים', 40: 'שר האוצר',
-  41: 'שר הבריאות', 42: 'שר החינוך', 43: 'שר החקלאות', 44: 'שר התחבורה',
-  45: 'שר איכות הסביבה', 46: 'שר הבינוי והשיכון', 47: 'שר התקשורת',
-  48: 'שר החוץ', 49: 'שר הביטחון', 50: 'ראש הממשלה',
+  5: 'המשרד לביטחון הפנים',
+  6: 'המשרד להגנת הסביבה',
+  13: 'המשרד לשירותי דת',
+  15: 'הכנסת',
+  16: 'משרד האוצר',
+  17: 'משרד האנרגיה',
+  19: 'משרד הביטחון',
+  20: 'משרד הבינוי והשיכון',
+  21: 'משרד הבריאות',
+  26: 'משרד המדע',
+  27: 'משרד החוץ',
+  28: 'משרד החינוך',
+  29: 'משרד החקלאות',
+  31: 'משרד הכלכלה',
+  35: 'משרד המשפטים',
+  37: 'משרד העבודה',
+  38: 'משרד העלייה והקליטה',
+  40: 'משרד הפנים',
+  42: 'משרד הרווחה',
+  43: 'משרד התחבורה',
+  44: 'משרד התיירות',
+  46: 'משרד התקשורת',
+  47: 'משרד התרבות והספורט',
+  50: 'משרד ראש הממשלה',
 };
 
 function getField(fm, key) {
@@ -143,11 +191,12 @@ for (const fname of fs.readdirSync(LAWS_DIR).sort()) {
 
   const slug = getField(fm, 'category') || '';
   const categoryLabel = CATEGORY_EN[slug] || slug || 'Other';
-  const categoryLabelHe = CATEGORY_HE[slug] || categoryLabel;
+  const categoryLabelHe = CATEGORY_HE[slug] || slug || 'אחר';
 
   const ministryIds = getMinistryIds(text);
   const minister = ministryIds.map(id => MINISTRY_EN[id]).filter(Boolean)[0] || 'Unknown';
   const ministerHe = ministryIds.map(id => MINISTRY_HE[id]).filter(Boolean)[0] || null;
+  const ministerGroupHe = ministerHe || 'ללא שיוך';
 
   const validity = (getField(fm, 'law_validity') || '').trim();
   const status = validity === 'תקף' ? 'In Effect'
@@ -158,7 +207,7 @@ for (const fname of fs.readdirSync(LAWS_DIR).sort()) {
 
   const tags = getTags(text);
 
-  meta[String(lawId)] = { country: 'israel', year, categoryLabel, categoryLabelHe, minister, ministerHe, status, statusHe, tags };
+  meta[String(lawId)] = { country: 'israel', year, categoryLabel, categoryLabelHe, minister, ministerHe, ministerGroupHe, status, statusHe, tags };
   count++;
 }
 

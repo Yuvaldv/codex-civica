@@ -21,7 +21,7 @@ const STATUS_HE = { 'In Effect': 'תקף', 'Cancelled': 'בטל', 'Expired': 'פ
 function groupKey(by, meta) {
   switch (by) {
     case 'category': return meta.categoryLabelHe || meta.categoryLabel || 'Other';
-    case 'minister': return meta.ministerHe || meta.minister || 'Other';
+    case 'minister': return meta.ministerGroupHe || meta.minister || 'Other';
     case 'status':   return meta.statusHe || STATUS_HE[meta.status] || meta.status || 'Other';
     default:         return meta.year ? String(meta.year) : 'Other'; // 'year' + fallback
   }
@@ -36,7 +36,9 @@ function lawIdFromHref(href) {
 
 function makeGroupEl(label, items) {
   const li = document.createElement('li');
-  li.className = 'menu__list-item law-group';
+  // Only the group of the open law starts expanded; a full list is too long to scan.
+  const open = items.some(item => item.querySelector('.menu__link--active'));
+  li.className = 'menu__list-item law-group' + (open ? '' : ' menu__list-item--collapsed');
 
   const wrap = document.createElement('div');
   wrap.className = 'menu__list-item-collapsible';
