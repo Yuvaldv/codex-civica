@@ -66,7 +66,7 @@ BATCH_COUNTS = (1, 5, 25, 100)
 # capture_golden.py whenever the corpus grows again -- these pin a specific
 # corpus snapshot as a regression proof, not a fixed constant of the pipeline.
 EXPECTED_LAW_FILES = 122
-FRONTMATTER_SHA256 = "079caeaedbd27d5be52a16309747941fecb1fc6c4e4dc89b169e9a4e7e284e70"
+FRONTMATTER_SHA256 = "b4fc72da80288fc86f7cf5a142055f305182adfd02e18b4c21fb57dac5913e14"
 
 # The six splitter edge cases enumerated in 07-RESEARCH.md "Code Examples".
 EDGE_CASES = (
