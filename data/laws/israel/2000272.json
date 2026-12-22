@@ -4305,7 +4305,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99_%D7%AA%D7%99%D7%99%D7%A8%D7%95%D7%AA",
+         "law": "2001416",
          "runs": [
           {
            "text": "בחוק שירותי תיירות, התשל\"ו-1976"
@@ -4876,7 +4876,7 @@
    "title": [
     {
      "kind": "link",
-     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9C%D7%95%D7%95%D7%90%D7%95%D7%AA_%D7%9C%D7%93%D7%99%D7%95%D7%A8",
+     "law": "2001353",
      "runs": [
       {
        "text": "חוק הלוואות לדיור"
@@ -4897,7 +4897,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9C%D7%95%D7%95%D7%90%D7%95%D7%AA_%D7%9C%D7%93%D7%99%D7%95%D7%A8",
+       "law": "2001353",
+       "section": "section-6ג",
        "runs": [
         {
          "text": "סעיף 6ג לחוק הלוואות לדיור, התשנ\"ב-1992"

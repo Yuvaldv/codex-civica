@@ -1007,7 +1007,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D",
+         "law": "2001396",
          "runs": [
           {
            "text": "בחוק שירות בטחון [נוסח משולב], התשמ\"ו-1986"
@@ -4332,7 +4332,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D",
+         "law": "2001396",
          "runs": [
           {
            "text": "חוק שירות המילואים, התשס\"ח-2008"
@@ -4396,7 +4396,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D",
+       "law": "2001396",
+       "section": "section-11",
        "runs": [
         {
          "text": "סעיף 11(ב) לחוק שירות המילואים"
@@ -4459,7 +4460,8 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D",
+           "law": "2001396",
+           "section": "section-8",
            "runs": [
             {
              "text": "סעיף 8 לחוק שירות המילואים"
@@ -4491,7 +4493,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%90%D7%95%D7%9E%D7%A0%D7%94_%D7%9C%D7%99%D7%9C%D7%93%D7%99%D7%9D",
+         "law": "2002355",
          "runs": [
           {
            "text": "חוק אומנה לילדים"
@@ -4511,7 +4513,7 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%90%D7%95%D7%9E%D7%A0%D7%94_%D7%9C%D7%99%D7%9C%D7%93%D7%99%D7%9D",
+           "law": "2002355",
            "runs": [
             {
              "text": "בחוק אומנה לילדים"
@@ -4531,7 +4533,7 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%90%D7%95%D7%9E%D7%A0%D7%94_%D7%9C%D7%99%D7%9C%D7%93%D7%99%D7%9D",
+           "law": "2002355",
            "runs": [
             {
              "text": "חוק אומנה לילדים, התשע\"ו-2016"
@@ -5446,7 +5448,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%95%D7%95%D7%99%D7%95%D7%9F_%D7%94%D7%94%D7%96%D7%93%D7%9E%D7%A0%D7%95%D7%99%D7%95%D7%AA_%D7%91%D7%A2%D7%91%D7%95%D7%93%D7%94",
+       "law": "2001217",
+       "section": "section-18",
        "runs": [
         {
          "text": "סעיף 18 לחוק שוויון ההזדמנויות בעבודה, התשמ\"ח-1988"

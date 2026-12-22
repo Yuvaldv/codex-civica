@@ -1,0 +1,281 @@
+{
+ "id": "2001199",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק רמת הגולן, התשמ\"ב-1981",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A8%D7%9E%D7%AA_%D7%94%D7%92%D7%95%D7%9C%D7%9F",
+  "revision": "2934354",
+  "revised_at": "2025-05-27T15:35:39Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "174510"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "החלת המשפט"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "המשפט, השיפוט והמינהל של המדינה יחולו בשטח רמת הגולן כמתואר "
+      },
+      {
+       "runs": [
+        {
+         "text": "בתוספת"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "תחילה"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחילתו של חוק זה ביום קבלתו בכנסת."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "ביצוע ותקנות"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שר הפנים ממונה על ביצוע חוק זה והוא רשאי, בהתייעצות עם שר המשפטים, להתקין תקנות בכל הנוגע לביצועו ולקבוע בתקנות הוראות מעבר והוראות בדבר המשך תקפם של תקנות, צווים, הוראות מינהל וזכויות וחובות אשר היו בתוקף ברמת הגולן ערב תחילתו של חוק זה."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "פורסמו "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%A8%D7%9E%D7%AA_%D7%94%D7%92%D7%95%D7%9C%D7%9F_(%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%9E%D7%A2%D7%91%D7%A8)",
+         "runs": [
+          {
+           "text": "תקנות רמת הגולן (הוראות מעבר), התשמ\"ב-1981"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "פורסמו "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%A8%D7%9E%D7%AA_%D7%94%D7%92%D7%95%D7%9C%D7%9F_(%D7%94%D7%9C%D7%99%D7%9B%D7%99_%D7%9E%D7%A9%D7%A4%D7%98)_(%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%9E%D7%A2%D7%91%D7%A8)",
+         "runs": [
+          {
+           "text": "תקנות רמת הגולן (הליכי משפט) (הוראות מעבר), התשמ\"ב-1981"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "פורסמו "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%A8%D7%9E%D7%AA_%D7%94%D7%92%D7%95%D7%9C%D7%9F_(%D7%A8%D7%A9%D7%95%D7%99%D7%95%D7%AA_%D7%9E%D7%A7%D7%95%D7%9E%D7%99%D7%95%D7%AA)_(%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%9E%D7%A2%D7%91%D7%A8)",
+         "runs": [
+          {
+           "text": "תקנות רמת הגולן (רשויות מקומיות) (הוראות מעבר), התשמ\"ב-1981"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "פורסמו "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%A8%D7%9E%D7%AA_%D7%94%D7%92%D7%95%D7%9C%D7%9F_(%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%9E%D7%A2%D7%91%D7%A8)_(%D7%9E%D7%A1%27_2)",
+         "runs": [
+          {
+           "text": "תקנות רמת הגולן (הוראות מעבר) (מס' 2), התשמ\"ב-1982"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "פורסמו "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%A8%D7%9E%D7%AA_%D7%94%D7%92%D7%95%D7%9C%D7%9F_(%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%9E%D7%A2%D7%91%D7%A8)_(%D7%9E%D7%A1%27_3)",
+         "runs": [
+          {
+           "text": "תקנות רמת הגולן (הוראות מעבר) (מס' 3), התשמ\"ב-1982"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "פורסמו "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%A8%D7%9E%D7%AA_%D7%94%D7%92%D7%95%D7%9C%D7%9F_(%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%9E%D7%A2%D7%91%D7%A8)_(%D7%AA%D7%A9%D7%9E%22%D7%93)",
+         "runs": [
+          {
+           "text": "תקנות רמת הגולן (הוראות מעבר), התשמ\"ד-1984"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "תוספת"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-1"
+  },
+  {
+   "kind": "section",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/File:Golan_map.png",
+       "runs": [
+        {
+         "text": "איור"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום י\"ח בכסלו התשמ\"ב (14 בדצמבר 1981).",
+ "signatures": [
+  "מנחם בגין, ראש הממשלה",
+  "יוסף בורג, שר הפנים",
+  "יצחק נבון, נשיא המדינה"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשמ\"ב, 6",
+   "title": "חוק רמת הגולן",
+   "url": "https://fs.knesset.gov.il/10/law/10_lsr_211778.pdf"
+  }
+ ],
+ "schema_version": 1
+}

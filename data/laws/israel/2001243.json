@@ -1,0 +1,518 @@
+{
+ "id": "2001243",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק שנת הכספים, התשנ\"א-1990",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%A0%D7%AA_%D7%94%D7%9B%D7%A1%D7%A4%D7%99%D7%9D",
+  "revision": "3020990",
+  "revised_at": "2026-06-21T19:07:21Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "174394"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000510",
+         "runs": [
+          {
+           "text": "בחוק הפרשנות, התשמ\"א-1981"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000907",
+         "runs": [
+          {
+           "text": "בפקודת העיריות"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000563",
+         "runs": [
+          {
+           "text": "בחוק הרשויות המקומיות (ריבית והפרשי הצמדה על תשלומי חובה), התש\"ם-1980"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A8%D7%A9%D7%95%D7%AA_%D7%94%D7%A0%D7%9E%D7%9C%D7%99%D7%9D",
+         "runs": [
+          {
+           "text": "בחוק רשות הנמלים והרכבות, התשכ\"א-1961"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2001212",
+         "runs": [
+          {
+           "text": "בחוק רשות שדות התעופה, התשל\"ז-1977"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000347",
+         "runs": [
+          {
+           "text": "בחוק המועצה לייצור ולשיווק של אגוזי אדמה, התשי\"ט-1959"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7.",
+   "anchor": "section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%95%D7%A2%D7%A6%D7%AA_%D7%94%D7%A6%D7%9E%D7%97%D7%99%D7%9D_(%D7%99%D7%99%D7%A6%D7%95%D7%A8_%D7%95%D7%A9%D7%99%D7%95%D7%95%D7%A7)",
+         "runs": [
+          {
+           "text": "בחוק המועצה לייצור ולשיווק של ירקות, התשי\"ט-1959"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "8.",
+   "anchor": "section-8",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000350",
+         "runs": [
+          {
+           "text": "בחוק המועצה לענף הלול (ייצור ושיווק), התשכ\"ד-1963"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "9.",
+   "anchor": "section-9",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%95%D7%A2%D7%A6%D7%AA_%D7%94%D7%A6%D7%9E%D7%97%D7%99%D7%9D_(%D7%99%D7%99%D7%A6%D7%95%D7%A8_%D7%95%D7%A9%D7%99%D7%95%D7%95%D7%A7)",
+         "runs": [
+          {
+           "text": "בחוק מועצת הפירות (ייצור ושיווק), התשל\"ג-1973"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "10.",
+   "anchor": "section-10",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000349",
+         "runs": [
+          {
+           "text": "בחוק המועצות למוצרי פירות וירקות (ייצור וייצוא), התשל\"ג-1973"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "11.",
+   "title": [
+    {
+     "text": "הרחבה לחיקוקים אחרים"
+    }
+   ],
+   "anchor": "section-11",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שר האוצר רשאי, בהסכמת השר הממונה על ביצועו של חיקוק ובאישור ועדת הכספים של הכנסת, לשנות בצו את תקופת שנת הכספים, שנת התקציב, שנת העסקים או מונח כיוצא באלה, המצויינים באותו חיקוק, בהתאם להוראת "
+      },
+      {
+       "kind": "link",
+       "section": "section-1",
+       "runs": [
+        {
+         "text": "סעיף 1"
+        }
+       ]
+      },
+      {
+       "text": ", לרבות התיאומים הנדרשים כאמור "
+      },
+      {
+       "kind": "link",
+       "section": "section-12",
+       "runs": [
+        {
+         "text": "בסעיף 12"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "12.",
+   "title": [
+    {
+     "text": "הוראות מעבר לשנת 1991"
+    }
+   ],
+   "anchor": "section-12",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "על אף האמור "
+      },
+      {
+       "kind": "link",
+       "law": "2000049",
+       "section": "section-3",
+       "runs": [
+        {
+         "text": "בסעיף 3(א)(2) לחוק-יסוד: משק המדינה"
+        }
+       ]
+      },
+      {
+       "text": ", התקציב לשנת הכספים 1991 יהיה לתקופה של תשעה חדשים."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "על אף האמור בכל חיקוק, לרבות חוק זה, הביטוי \"שנת כספים\", לצורך שנת 1991, משמעו התקופה מאחד באפריל 1991 עד שלושים ואחד בדצמבר 1991."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ג)",
+     "runs": [
+      {
+       "text": "שר האוצר רשאי, בהתייעצות עם שר הממונה על ביצועו של חיקוק, לקבוע בתקנות הוראות המתאימות את הוראותיו של אותו חיקוק לשנת הכספים 1991, בהתחשב בתקופתה של שנה זו."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "13.",
+   "title": [
+    {
+     "text": "הארכת תוקף"
+    }
+   ],
+   "anchor": "section-13",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תקפן של תקנות שעת חירום (מיסוי הכנסות פיננסיות מסויימות), התש\"ן-1990, מוארך בזה עד יום כ\"ט בטבת התשנ\"א (15 בינואר 1991)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "14.",
+   "title": [
+    {
+     "text": "תחולה ותחילה"
+    }
+   ],
+   "anchor": "section-14",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "runs": [
+        {
+         "text": "סעיפים 1 עד 11"
+        }
+       ]
+      },
+      {
+       "text": " יחולו החל בשנת 1992."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "תחילתו של "
+      },
+      {
+       "kind": "link",
+       "section": "section-13",
+       "runs": [
+        {
+         "text": "סעיף 13"
+        }
+       ]
+      },
+      {
+       "text": " ביום כ\"ה בכסלו התשנ\"א (12 בדצמבר 1990)."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום כ\"ה בכסלו התשנ\"א (12 בדצמבר 1990).",
+ "signatures": [
+  "יצחק שמיר ראש הממשלה",
+  "יצחק מודעי שר האוצר",
+  "חיים הרצוג נשיא המדינה",
+  "דב שילנסקי יושב ראש הכנסת"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשנ\"א, 30",
+   "title": "חוק שנת הכספים",
+   "url": "https://fs.knesset.gov.il/12/law/12_lsr_211706.pdf"
+  }
+ ],
+ "schema_version": 1
+}

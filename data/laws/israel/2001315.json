@@ -1,0 +1,158 @@
+{
+ "id": "2001315",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "פקודת מאכל כשר לחיילים, תש\"ט-1948",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%90%D7%9B%D7%9C_%D7%9B%D7%A9%D7%A8_%D7%9C%D7%97%D7%99%D7%99%D7%9C%D7%99%D7%9D",
+  "revision": "2936958",
+  "revised_at": "2025-06-09T12:03:57Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "2002118"
+ },
+ "preamble": [
+  {
+   "kind": "paragraph",
+   "runs": [
+    {
+     "text": "מועצת המדינה הזמנית מחוקקת בזה לאמור:"
+    }
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "runs": [
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "לפי "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A4%D7%A7%D7%99%D7%93%D7%99_%D7%94%D7%9E%D7%9E%D7%A9%D7%9C%D7%94_(%D7%A9%D7%99%D7%A0%D7%95%D7%99_%D7%AA%D7%90%D7%A8%D7%99%D7%9D)",
+       "runs": [
+        {
+         "text": "פקודת פקידי ממשלה (שנוי תוארים), 1940"
+        }
+       ]
+      },
+      {
+       "text": ", יראו כאילו במקום ”שר הדתות” בא ”שר לעניני דתות” (ק״ת תשמ״א, 1348). סמכויות השר לעניני דתות הועברו לראש הממשלה (י״פ תשס״ד, 1642) וממנו לשר לשירותי דת (י״פ תשע״ג, 5336)."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "הבטחת מאכל כשר"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "לכל החיילים היהודים בצבא-הגנה לישראל יש להבטיח מאכל כשר."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "ביצוע"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שר הבטחון ושר הדתות "
+      },
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "[קרי: והשר לעניני דתות]"
+        }
+       ]
+      },
+      {
+       "text": " ממונים על ביצוע פקודה זו."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "תוקף הפקודה"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תקפה של פקודה זו הוא מיום ט\"ז בחשון תש\"ט (18 בנובמבר 1948)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "שם"
+    }
+   ],
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "פקודה זו תיקרא בשם \"פקודת מאכל כשר לחיילים, תש\"ט-1948\"."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "כ\"ג בחשון תש\"ט (25 בנובמבר 1948)",
+ "signatures": [
+  "דוד בן-גוריון, ראש הממשלה ושר הבטחון",
+  "פליכס רוזנבליט, שר המשפטים",
+  "הרב יהודה ליב הכהן פישמן, שר הדתות"
+ ],
+ "history": [
+  {
+   "citation": "ע\"ר תש\"ט, תוס' א', 62",
+   "title": "פקודת מאכל כשר לחיילים",
+   "url": "https://fs.knesset.gov.il/0/law/0_lsr_312708.pdf"
+  }
+ ],
+ "schema_version": 1
+}

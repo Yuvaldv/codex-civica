@@ -1,0 +1,601 @@
+{
+ "id": "2001215",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק שהייה שלא כדין (איסור סיוע) (תיקוני חקיקה), התשנ\"ו-1996",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%94%D7%99%D7%99%D7%94_%D7%A9%D7%9C%D7%90_%D7%9B%D7%93%D7%99%D7%9F_(%D7%90%D7%99%D7%A1%D7%95%D7%A8_%D7%A1%D7%99%D7%95%D7%A2)_(%D7%AA%D7%99%D7%A7%D7%95%D7%A0%D7%99_%D7%97%D7%A7%D7%99%D7%A7%D7%94)",
+  "revision": "2934303",
+  "revised_at": "2025-05-27T15:33:20Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "2203907"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "תיקון "
+    },
+    {
+     "kind": "link",
+     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%96%D7%A8%D7%99%D7%9D",
+     "runs": [
+      {
+       "text": "חוק עובדים זרים"
+      }
+     ]
+    },
+    {
+     "text": " ותיקון "
+    },
+    {
+     "kind": "link",
+     "law": "2000324",
+     "runs": [
+      {
+       "text": "חוק הכניסה לישראל"
+      }
+     ]
+    }
+   ],
+   "amended_by": "תשנ\"ז, תשנ\"ח, תשנ\"ח-2, תש\"ס, תשס\"א, תשס\"א-2, תשס\"א-3, תשס\"ה, תשס\"ו, תשס\"ז, תשס\"ח, תשס\"ט, תש\"ע, תשע\"ב",
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(1)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%96%D7%A8%D7%99%D7%9D",
+         "runs": [
+          {
+           "text": "בחוק עובדים זרים, התשנ\"א-1991"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(2)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000324",
+         "runs": [
+          {
+           "text": "בחוק הכניסה לישראל, התשי\"ב-1952"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "amended_by": "תשס\"ז, תשס\"ח, תש\"ע, תשפ\"ב, תשפ\"ג, תשפ\"ד",
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "תוספת"
+    }
+   ],
+   "amended_by": "תשס\"ז",
+   "level": 1,
+   "anchor": "part-1"
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "("
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיף 1(2)"
+        }
+       ]
+      },
+      {
+       "text": ")"
+      }
+     ]
+    }
+   ],
+   "level": 3,
+   "anchor": "part-2"
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "תחולת "
+    },
+    {
+     "kind": "link",
+     "law": "2000324",
+     "section": "section-12א",
+     "runs": [
+      {
+       "text": "סעיף 12א(ד)(3) לחוק הכניסה לישראל, התשי\"ב-1952"
+      }
+     ]
+    }
+   ],
+   "level": 2,
+   "anchor": "part-3"
+  },
+  {
+   "kind": "section",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/File:Israel_Entry_Law_blue_line_map.jpg",
+       "runs": [
+        {
+         "text": "איור"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(1)",
+   "anchor": "schedule-1-section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "כביש מס' 71, בין הגבול עם הממלכה הירדנית ההאשמית לבין צומת נבות;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(2)",
+   "anchor": "schedule-1-section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "כביש מס' 675, בין צומת נבות לבין צומת הסרגל;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(3)",
+   "anchor": "schedule-1-section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "כביש מס' 65, בין צומת הסרגל לבין צומת משמר הגבול;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(4)",
+   "anchor": "schedule-1-section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "כביש מס' 574, בין צומת משמר הגבול לבין כביש מס' 6;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(5)",
+   "anchor": "schedule-1-section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "כביש מס' 6, בין כביש מס' 574 לבין כביש מס' 5714;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(6)",
+   "anchor": "schedule-1-section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "כביש מס' 5714, בין כביש מס' 6 לבין צומת ניצני עוז;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(7)",
+   "anchor": "schedule-1-section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "כביש מס' 57, בין צומת ניצני עוז לבין צומת השרון;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(8)",
+   "anchor": "schedule-1-section-8",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "כביש מס' 4, בין צומת השרון לבין צומת רעננה;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(9)",
+   "anchor": "schedule-1-section-9",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "כביש מס' 402, בין צומת רעננה לבין צומת עדנים;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(10)",
+   "anchor": "schedule-1-section-10",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "כביש מס' 40, בין צומת עדנים לבין מחלף ירקון;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(11)",
+   "anchor": "schedule-1-section-11",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "כביש מס' 5, בין מחלף ירקון לבין מחלף קסם;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(12)",
+   "anchor": "schedule-1-section-12",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "כביש מס' 6, בין מחלף קסם לבין צומת גבעת כ\"ח;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(13)",
+   "anchor": "schedule-1-section-13",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "כביש מס' 444, בין צומת גבעת כ\"ח לבין מחלף בן שמן;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(14)",
+   "anchor": "schedule-1-section-14",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "כביש מס' 6, בין מחלף בן שמן לבין מחלף נשרים;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(15)",
+   "anchor": "schedule-1-section-15",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "כביש מס' 44, בין מחלף נשרים לבין צומת שמשון;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(16)",
+   "anchor": "schedule-1-section-16",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "כביש מס' 38, בין צומת שמשון לבין צומת נחושה;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(17)",
+   "anchor": "schedule-1-section-17",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "כביש מס' 35, בין צומת נחושה לבין צומת פלוגות;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(18)",
+   "anchor": "schedule-1-section-18",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "כביש מס' 40, בין צומת פלוגות לבין צומת להבים;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(19)",
+   "anchor": "schedule-1-section-19",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "כביש מס' 31, בין צומת להבים לבין צומת זוהר;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(20)",
+   "anchor": "schedule-1-section-20",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "כביש מס' 90, בין צומת זוהר לבין הקו הכחול."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום כ\"ב באדר התשנ\"ו (13 במרס 1996).",
+ "signatures": [
+  "אורה נמיר, שרת העבודה והרווחה",
+  "משה שחל, השר לבטחון הפנים",
+  "שמעון פרס, ראש הממשלה",
+  "עזר ויצמן, נשיא המדינה",
+  "שבח וייס, יושב ראש הכנסת"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשנ\"ו, 168",
+   "title": "חוק שהייה שלא כדין (איסור סיוע) (הוראות שעה)",
+   "url": "https://fs.knesset.gov.il/13/law/13_lsr_211312.pdf"
+  },
+  {
+   "citation": "תשנ\"ז, 88",
+   "title": "תיקון",
+   "url": "https://fs.knesset.gov.il/14/law/14_lsr_211389.pdf"
+  },
+  {
+   "citation": "תשנ\"ח, 160",
+   "title": "תיקון מס' 2",
+   "url": "https://fs.knesset.gov.il/14/law/14_lsr_211564.pdf"
+  },
+  {
+   "citation": "תשנ\"ח, 306",
+   "title": "תיקון מס' 3",
+   "url": "https://fs.knesset.gov.il/14/law/14_lsr_211538.pdf"
+  },
+  {
+   "citation": "תש\"ס, 176",
+   "title": "תיקון מס' 4",
+   "url": "https://fs.knesset.gov.il/15/law/15_lsr_300204.pdf"
+  },
+  {
+   "citation": "תשס\"א, 150",
+   "title": "תיקון מס' 5",
+   "url": "https://fs.knesset.gov.il/15/law/15_lsr_300333.pdf"
+  },
+  {
+   "citation": "תשס\"א, 382",
+   "title": "תיקון מס' 6",
+   "url": "https://fs.knesset.gov.il/15/law/15_lsr_300369.pdf"
+  },
+  {
+   "citation": "תשס\"א, 566",
+   "title": "תיקון מס' 7",
+   "url": "https://fs.knesset.gov.il/15/law/15_lsr_300413.pdf"
+  },
+  {
+   "citation": "תשס\"ה, 258",
+   "title": "תיקון מס' 8",
+   "url": "https://fs.knesset.gov.il/16/law/16_lsr_299957.pdf"
+  },
+  {
+   "citation": "תשס\"ו, 256",
+   "title": "תיקון מס' 9",
+   "url": "https://fs.knesset.gov.il/16/law/16_lsr_300022.pdf"
+  },
+  {
+   "citation": "תשס\"ז, 146",
+   "title": "תיקון מס' 10",
+   "url": "https://fs.knesset.gov.il/17/law/17_lsr_300648.pdf"
+  },
+  {
+   "citation": "תשס\"ח, 387",
+   "title": "תיקון מס' 11",
+   "url": "https://fs.knesset.gov.il/17/law/17_lsr_300857.pdf"
+  },
+  {
+   "citation": "תשס\"ט, 138",
+   "title": "תיקון מס' 12",
+   "url": "https://fs.knesset.gov.il/18/law/18_lsr_301041.pdf"
+  },
+  {
+   "citation": "תש\"ע, 446",
+   "title": "תיקון מס' 13",
+   "url": "https://fs.knesset.gov.il/18/law/18_lsr_301164.pdf"
+  },
+  {
+   "citation": "תשע\"ב, 203",
+   "title": "תיקון מס' 14",
+   "url": "https://fs.knesset.gov.il/18/law/18_lsr_301417.pdf"
+  },
+  {
+   "citation": "תשפ\"ב, 6",
+   "title": "חוק לעניין ועדות הכנסת (תיקוני חקיקה והוראת שעה)",
+   "url": "https://fs.knesset.gov.il/24/law/24_lsr_608417.pdf"
+  },
+  {
+   "citation": "תשפ\"ג, 23",
+   "title": "חוק לעניין ועדות הכנסת (תיקוני חקיקה והוראת שעה)",
+   "url": "https://fs.knesset.gov.il/25/law/25_lsr_1783627.pdf"
+  },
+  {
+   "citation": "תשפ\"ד, 796",
+   "title": "תיקון מס' 38 לחוק הכניסה לישראל",
+   "url": "https://fs.knesset.gov.il/25/law/25_lsr_4303107.pdf"
+  }
+ ],
+ "schema_version": 1
+}

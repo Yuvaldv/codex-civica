@@ -593,7 +593,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%9B%D7%A8_%D7%9E%D7%99%D7%A0%D7%99%D7%9E%D7%95%D7%9D",
+         "law": "2001419",
          "runs": [
           {
            "text": "חוק שכר מינימום, התשמ\"ז-1987"
@@ -653,7 +653,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%9B%D7%A8_%D7%9E%D7%99%D7%A0%D7%99%D7%9E%D7%95%D7%9D",
+         "law": "2001419",
          "runs": [
           {
            "text": "חוק שכר מינימום"
@@ -970,7 +970,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%95%D7%95%D7%99%D7%95%D7%9F_%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%9C%D7%90%D7%A0%D7%A9%D7%99%D7%9D_%D7%A2%D7%9D_%D7%9E%D7%95%D7%92%D7%91%D7%9C%D7%95%D7%AA",
+         "law": "2001218",
+         "section": "section-9",
          "runs": [
           {
            "text": "סעיף 9 לחוק שוויון זכויות לאנשים עם מוגבלות, התשנ״ח–1998"
