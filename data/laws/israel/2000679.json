@@ -1,0 +1,180 @@
+{
+ "id": "2000679",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק יום הזיכרון ליצחק רבין, התשנ\"ז-1997",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%95%D7%9D_%D7%94%D7%96%D7%99%D7%9B%D7%A8%D7%95%D7%9F_%D7%9C%D7%99%D7%A6%D7%97%D7%A7_%D7%A8%D7%91%D7%99%D7%9F",
+  "revision": "2934153",
+  "revised_at": "2025-05-27T15:26:00Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "162358"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "יום הזכרון ליצחק רבין"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "י\"ב בחשון, יום הירצחו של ראש הממשלה ושר הביטחון יצחק רבין, יהיה יום זיכרון ממלכתי; יום זה יצוין במוסדות המדינה, במחנות צה\"ל ובבתי הספר."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "חל י\"ב בחשון ביום ששי או בשבת, יקוים יום הזיכרון ביום חמישי שלפניו."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "דגל המדינה"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "הדגלים במוסדות המדינה ובמחנות צה\"ל יורדו לחצי התורן."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "טקס הזיכרון"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "ליד קברו של יצחק רבין, בהר הרצל, יתקיים טקס זיכרון."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "מחנות צה\"ל"
+    }
+   ],
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "במחנות צה\"ל תפורסם פקודת יום של ראש המטה הכללי."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "title": [
+    {
+     "text": "בתי ספר"
+    }
+   ],
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בבתי הספר יצוין יום הזיכרון -"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(1)",
+     "runs": [
+      {
+       "text": "בפעולות שבהן יועלו דמותו ופועלו של יצחק רבין;"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(2)",
+     "runs": [
+      {
+       "text": "בפעולות שיוקדשו לחשיבות הדמוקרטיה בישראל ולסכנת האלימות לחברה ולמדינה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "title": [
+    {
+     "text": "תקנות"
+    }
+   ],
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שר החינוך התרבות והספורט ממונה על ביצוע חוק זה והוא רשאי להתקין תקנות לביצועו."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום ג' בתמוז התשנ\"ז (8 ביולי 1997).",
+ "signatures": [
+  "בנימין נתניהו, ראש הממשלה",
+  "עזר ויצמן, נשיא המדינה",
+  "דן תיכון, יושב ראש הכנסת"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשנ\"ז, 186",
+   "title": "חוק יום הזיכרון ליצחק רבין",
+   "url": "https://fs.knesset.gov.il/14/law/14_lsr_211436.pdf"
+  }
+ ],
+ "schema_version": 1
+}

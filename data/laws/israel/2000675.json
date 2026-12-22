@@ -1,0 +1,241 @@
+{
+ "id": "2000675",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק בשר ומוצריו, התשנ\"ד-1994",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%A9%D7%A8_%D7%95%D7%9E%D7%95%D7%A6%D7%A8%D7%99%D7%95",
+  "revision": "2933939",
+  "revised_at": "2025-05-27T15:16:47Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "157769"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "הגדרות"
+    }
+   ],
+   "amended_by": "תשנ\"ה",
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בחוק זה -"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"בשר\" - כל סוגי בשר ומוצריו הראויים למאכל אדם, לרבות בשר ומוצריו של בעלי כנף לסוגיהם;"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"תעודת הכשר\" - תעודת הכשר לבשר מיובא שנתנה מועצת הרבנות הראשית לישראל או מי שהיא הסמיכה לענין זה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "יבוא בשר"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "על אף האמור בכל דין, ובכפוף לאמור "
+      },
+      {
+       "kind": "link",
+       "section": "section-3",
+       "runs": [
+        {
+         "text": "בסעיף 3"
+        }
+       ]
+      },
+      {
+       "text": ", לא ייבא אדם בשר אלא אם כן קיבל לגביו תעודת הכשר."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "מקרים מיוחדים"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שר התעשיה והמסחר רשאי לאשר מתן רשיונות לייבוא בשר שלא ניתנה לגביו תעודת הכשר, באותה מתכונת ובאותם מקרים כפי שהיה נהוג עד יום י\"ב בתמוז התשנ\"ב (13 ביולי 1992)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "סמכות הממשלה"
+    }
+   ],
+   "amended_by": "תשנ\"ה",
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "אין באמור בחוק זה כדי לגרוע מזכותה של הממשלה לייבא בשר בעצמה או באמצעות אחרים מטעמה, לרבות לצרכי מלאי חירום, ובלבד שניתנה לגביו תעודת הכשר."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4א.",
+   "title": [
+    {
+     "text": "העברת בשר"
+    }
+   ],
+   "amended_by": "תשנ\"ה",
+   "anchor": "section-4א",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "חוק זה יחול גם על העברת בשר משטחי עזה ויריחו; לענין זה, \"שטחי עזה ויריחו\" - כפי שיקבע שר התעשיה והמסחר בתקנות, באישור ועדת הכלכלה של הכנסת."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "title": [
+    {
+     "text": "תוקף"
+    }
+   ],
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תוקפו של חוק זה הוא על אף האמור "
+      },
+      {
+       "kind": "link",
+       "law": "2000044",
+       "runs": [
+        {
+         "text": "בחוק-יסוד: חופש העיסוק"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "title": [
+    {
+     "text": "תוקפו של רשיון שניתן"
+    }
+   ],
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "אין בהוראות חוק זה כדי לגרוע מתוקפו של רשיון לייבוא בשר שניתן לפני קבלתו של חוק זה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7.",
+   "title": [
+    {
+     "text": "ביצוע"
+    }
+   ],
+   "anchor": "section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שר התעשיה והמסחר ממונה על ביצוע חוק זה והוא רשאי להתקין תקנות בכל הנוגע לביצועו."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום כ\"ז בטבת התשנ\"ה (30 בדצמבר 1994).",
+ "signatures": [
+  "יצחק רבין ראש הממשלה",
+  "מיכה חריש שר התעשיה והמסחר",
+  "עזר ויצמן נשיא המדינה",
+  "שבח וייס יושב ראש הכנסת"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשנ\"ד, 104",
+   "title": "חוק יבוא בשר קפוא",
+   "url": "https://fs.knesset.gov.il/13/law/13_lsr_211054.pdf"
+  },
+  {
+   "citation": "תשנ\"ה, 92",
+   "title": "תיקון",
+   "url": "https://fs.knesset.gov.il/13/law/13_lsr_211141.pdf"
+  }
+ ],
+ "schema_version": 1
+}

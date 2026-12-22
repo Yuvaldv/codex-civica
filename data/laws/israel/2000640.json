@@ -839,7 +839,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%98%D7%99%D7%A4%D7%95%D7%9C_%D7%91%D7%97%D7%95%D7%9C%D7%99_%D7%A0%D7%A4%D7%A9",
+         "law": "2000747",
+         "section": "section-15",
          "runs": [
           {
            "text": "סעיף 15(ב) לחוק טיפול בחולי נפש, התשנ״א–1991"
@@ -1830,7 +1831,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+       "law": "2000697",
+       "section": "section-32",
        "runs": [
         {
          "text": "בסעיף 32 לחוק יסודות התקציב, התשמ״ה–1985"
@@ -2223,7 +2225,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%98%D7%99%D7%A4%D7%95%D7%9C_%D7%91%D7%97%D7%95%D7%9C%D7%99_%D7%A0%D7%A4%D7%A9",
+         "law": "2000747",
+         "section": "section-15",
          "runs": [
           {
            "text": "סעיף 15(ב) לחוק טיפול בחולי נפש, התשנ״א–1991"

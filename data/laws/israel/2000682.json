@@ -1,0 +1,194 @@
+{
+ "id": "2000682",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק יום העצמאות, תש\"ט-1949",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%95%D7%9D_%D7%94%D7%A2%D7%A6%D7%9E%D7%90%D7%95%D7%AA",
+  "revision": "2935271",
+  "revised_at": "2025-05-27T16:15:05Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "23023"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "ה' באייר - יום העצמאות"
+    }
+   ],
+   "amended_by": "תש\"י, תשי\"א, תשי\"ד, תשס\"ד",
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "הכנסת מכריזה בזה על יום ה' באייר כעל \"יום העצמאות\" שיוחג מדי שנה בשנה כחג המדינה."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "אם יום ה' באייר יחול בשבת, יוחג יום העצמאות ביום ג' באייר של אותה שנה. אם יום ה' באייר יחול ביום ששי בשבוע, יוחג יום העצמאות ביום ד' באייר של אותה שנה. אם יום ה' באייר יחול בשני בשבוע, יוחג יום העצמאות ביום ו' באייר של אותה שנה."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ג)",
+     "runs": [
+      {
+       "text": "יום העצמאות יהיה יום שבתון."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "הוראות ראש הממשלה"
+    }
+   ],
+   "amended_by": "תשט\"ז",
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "ראש הממשלה מוסמך להורות הוראות בדבר הנפת דגלים וקיום חגיגות-עם ביום העצמאות."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "על אף האמור "
+      },
+      {
+       "kind": "link",
+       "section": "section-1",
+       "runs": [
+        {
+         "text": "בסעיף 1(ג)"
+        }
+       ]
+      },
+      {
+       "text": ", מוסמך ראש הממשלה להורות הוראות בדבר קיום עבודה ושירותים, שלדעתו אין להפסיקם ביום העצמאות, וכן את שעותיהם וסדריהם באותו יום."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "פורסמו "
+        },
+        {
+         "runs": [
+          {
+           "text": "הוראות בדבר הנפת דגלים וקיום עבודה ושירותים ביום העצמאות"
+          }
+         ]
+        },
+        {
+         "text": " (י\"פ תשכ\"א, 1147)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "סמלי יום העצמאות"
+    }
+   ],
+   "amended_by": "תשי\"ח",
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "ראש הממשלה רשאי בתקנות לקבוע סמלי יום העצמאות ולהסדיר את השימוש בהם."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום י\"ג בניסן תש\"ט (12 באפריל 1949).",
+ "history": [
+  {
+   "citation": "ס\"ח תש\"ט, 10",
+   "title": "חוק יום העצמאות",
+   "url": "https://fs.knesset.gov.il/1/law/1_lsr_208424.pdf"
+  },
+  {
+   "citation": "תש\"י, 105",
+   "title": "תיקון",
+   "url": "https://fs.knesset.gov.il/1/law/1_lsr_208425.pdf"
+  },
+  {
+   "citation": "תשי\"א, 109",
+   "title": "תיקון",
+   "url": "https://fs.knesset.gov.il/1/law/1_lsr_208426.pdf"
+  },
+  {
+   "citation": "תשי\"ד, 80",
+   "title": "תיקון",
+   "url": "https://fs.knesset.gov.il/2/law/2_lsr_208427.pdf"
+  },
+  {
+   "citation": "תשי\"ד, VIII",
+   "title": "ת\"ט",
+   "url": "https://fs.knesset.gov.il/2/law/2_lsr_ec_517956.pdf"
+  },
+  {
+   "citation": "תשט\"ז, 35",
+   "title": "תיקון מס' 4",
+   "url": "https://fs.knesset.gov.il/3/law/3_lsr_208428.pdf"
+  },
+  {
+   "citation": "תשי\"ח, 90",
+   "title": "תיקון מס' 5",
+   "url": "https://fs.knesset.gov.il/3/law/3_lsr_210204.pdf"
+  },
+  {
+   "citation": "תשנ\"ח, 180",
+   "title": "יובל לעצמאות ישראל - יום שבתון (הוראת שעה)",
+   "url": "https://fs.knesset.gov.il/14/law/14_lsr_211497.pdf"
+  },
+  {
+   "citation": "תשס\"ד, 312",
+   "title": "חוק יום הזכרון לחללי מערכות ישראל ויום העצמאות (תיקוני חקיקה)",
+   "url": "https://fs.knesset.gov.il/16/law/16_lsr_299641.pdf"
+  }
+ ],
+ "schema_version": 1
+}

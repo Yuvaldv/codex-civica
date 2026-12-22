@@ -1,0 +1,231 @@
+{
+ "id": "2000709",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק לא תעמוד על דם רעך, התשנ\"ח-1998",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%90_%D7%AA%D7%A2%D7%9E%D7%95%D7%93_%D7%A2%D7%9C_%D7%93%D7%9D_%D7%A8%D7%A2%D7%9A",
+  "revision": "2934096",
+  "revised_at": "2025-05-27T15:23:34Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "164216"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "חובת הצלה והושטת עזרה"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "חובה על אדם להושיט עזרה לאדם הנמצא לנגד עיניו, עקב אירוע פתאומי, בסכנה חמורה ומיידית לחייו, לשלמות גופו או לבריאותו, כאשר לאל־ידו להושיט את העזרה, מבלי להסתכן או לסכן את זולתו."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "המודיע לרשויות או המזעיק אדם אחר היכול להושיט את העזרה הנדרשת, יראוהו כמי שהושיט עזרה לענין חוק זה; בסעיף זה, \"רשויות\" - משטרת ישראל, מגן דוד אדום ושירות הכבאות."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "החזר הוצאות ותשלומי נזק"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "הוראות "
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיף 5 לחוק עשיית עושר ולא במשפט, התשל\"ט-1979"
+        }
+       ]
+      },
+      {
+       "text": ", יחולו גם כאשר המזכה פעל מכוח חובתו על פי הוראות "
+      },
+      {
+       "kind": "link",
+       "section": "section-1",
+       "runs": [
+        {
+         "text": "סעיף 1"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "בית המשפט רשאי לחייב את מי שגרם לסכנה שהניצול נקלע אליה, לרבות את הניצול עצמו אם גרם לסכנה זו, לשפות את מי שהושיט עזרה בהתאם לחובתו לפי הוראות "
+      },
+      {
+       "kind": "link",
+       "section": "section-1",
+       "runs": [
+        {
+         "text": "סעיף 1"
+        }
+       ]
+      },
+      {
+       "text": " על ההוצאות והתשלומים הסבירים שהוציא."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "שמירת דינים"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בכפוף להוראות "
+      },
+      {
+       "kind": "link",
+       "section": "section-2",
+       "runs": [
+        {
+         "text": "סעיף 2(א)"
+        }
+       ]
+      },
+      {
+       "text": ", אין בהוראות חוק זה כדי לגרוע מהוראות כל דין."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "עונשין"
+    }
+   ],
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "העובר על הוראות "
+      },
+      {
+       "kind": "link",
+       "section": "section-1",
+       "runs": [
+        {
+         "text": "סעיף 1 לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": ", דינו - קנס."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "title": [
+    {
+     "text": "ביצוע"
+    }
+   ],
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שר המשפטים ממונה על ביצוע חוק זה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "title": [
+    {
+     "text": "תחילה"
+    }
+   ],
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחילתו של חוק זה בתום 90 ימים מפרסומו."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום כ\"ח בסיון התשנ\"ח (22 ביוני 1998).",
+ "signatures": [
+  "בנימין נתניהו, ראש הממשלה",
+  "צחי הנגבי, שר המשפטים",
+  "עזר ויצמן, נשיא המדינה",
+  "דן תיכון, יושב ראש הכנסת"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשנ\"ח, 245",
+   "title": "חוק לא תעמוד על דם רעך",
+   "url": "https://fs.knesset.gov.il/14/law/14_lsr_211515.pdf"
+  }
+ ],
+ "schema_version": 1
+}

@@ -295,7 +295,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+       "law": "2000697",
        "runs": [
         {
          "text": "חוק יסודות התקציב, התשמ\"ה-1985"
@@ -9018,7 +9018,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+         "law": "2000697",
+         "section": "section-29",
          "runs": [
           {
            "text": "סעיף 29 לחוק יסודות התקציב"
@@ -9061,7 +9062,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+         "law": "2000697",
+         "section": "section-29",
          "runs": [
           {
            "text": "סעיף 29 לחוק יסודות התקציב"
@@ -9501,7 +9503,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+       "law": "2000697",
+       "section": "section-31ב",
        "runs": [
         {
          "text": "בסעיף 31ב לחוק יסודות התקציב"
@@ -9757,7 +9760,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+         "law": "2000697",
          "runs": [
           {
            "text": "בחוק יסודות התקציב"
@@ -10356,7 +10359,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA",
+         "law": "2000907",
+         "section": "section-141",
          "runs": [
           {
            "text": "סעיף 141 לפקודת העיריות"
@@ -10368,7 +10372,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%95%D7%AA_%D7%94%D7%9E%D7%A7%D7%95%D7%9E%D7%99%D7%95%D7%AA",
+         "law": "2000878",
+         "section": "section-36",
          "runs": [
           {
            "text": "סעיף 36 לפקודת המועצות המקומיות"
@@ -10889,7 +10894,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+         "law": "2000697",
+         "section": "section-33א",
          "runs": [
           {
            "text": "בסעיף 33א(ד) לחוק יסודות התקציב"
@@ -10960,7 +10966,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+       "law": "2000697",
        "runs": [
         {
          "text": "בחוק יסודות התקציב"

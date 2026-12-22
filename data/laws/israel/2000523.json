@@ -984,6 +984,8 @@
          "text": "הוא סימן כלב בניגוד להוראות לפי "
         },
         {
+         "kind": "link",
+         "law": "2000742",
          "runs": [
           {
            "text": "חוק להסדרת הפיקוח על כלבים, התשס\"ג-2002"
@@ -1785,7 +1787,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+       "law": "2000697",
        "runs": [
         {
          "text": "חוק יסודות התקציב, התשמ\"ה-1985"
@@ -3100,7 +3102,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+       "law": "2000697",
+       "section": "section-32",
        "runs": [
         {
          "text": "בסעיף 32 לחוק יסודות התקציב"
@@ -3221,7 +3224,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+       "law": "2000697",
+       "section": "section-22",
        "runs": [
         {
          "text": "לסעיף 22 לחוק יסודות התקציב"
@@ -3711,7 +3715,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+         "law": "2000697",
+         "section": "section-29",
          "runs": [
           {
            "text": "סעיף 29(א) לחוק יסודות התקציב"

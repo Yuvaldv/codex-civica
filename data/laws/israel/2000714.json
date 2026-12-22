@@ -1,0 +1,387 @@
+{
+ "id": "2000714",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק לביטול חיקוקים שנושנו, תשכ\"ח-1967",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%9C_%D7%97%D7%99%D7%A7%D7%95%D7%A7%D7%99%D7%9D_%D7%A9%D7%A0%D7%95%D7%A9%D7%A0%D7%95",
+  "revision": "2935483",
+  "revised_at": "2025-05-27T16:23:40Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "147417"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "ביטול חיקוקים"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "החיקוקים המנויים "
+      },
+      {
+       "runs": [
+        {
+         "text": "בתוספת"
+        }
+       ]
+      },
+      {
+       "text": " - בטלים."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "התוספת"
+    }
+   ],
+   "level": 2,
+   "anchor": "part-1"
+  },
+  {
+   "kind": "section",
+   "number": "1.",
+   "anchor": "section-1-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "מנשר על גביית מסים מיום 7 במאי 1918."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "הודעה רשמית מס' 114 על מס בתים וקרקעות מיום 15 בנובמבר 1918."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "מנשר על האפוטרופוס הציבורי 144 מיום 21 בדצמבר 1919."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "הודעה על מס הבתים והקרקעות מיום 5 בדצמבר 1921."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "הודעה על מס הבתים והקרקעות מיום 18 בספטמבר 1922."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "מודעה רשמית על מס הבתים והקרקעות מיום 8 בדצמבר 1922."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7.",
+   "anchor": "section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "פקודת יבול (העלמה)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "8.",
+   "anchor": "section-8",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "פקודת נשים (חוזי עבודה)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "9.",
+   "anchor": "section-9",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "פקודת אסירים נכריים (חבישה)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "10.",
+   "anchor": "section-10",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "פקודת חוק המעשר (תיקון)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "11.",
+   "anchor": "section-11",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "פקודת מעשרות (פדיון)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "12.",
+   "anchor": "section-12",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "פקודת המכס (שינוי תעריף), 1936."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "13.",
+   "anchor": "section-13",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "פקודת תשלומי עיריה (גבייתם בעקיפין), 1939."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "14.",
+   "anchor": "section-14",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "פקודת הסכמי מכס בין פלשתינה (א\"י) וסוריה ובין פלשתינה (א\"י) והלבנון (הקנאת תוקף חוקי), 1940."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "15.",
+   "anchor": "section-15",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "פקודת חיל הספר של עבר הירדן מזרחה, 1940."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "16.",
+   "anchor": "section-16",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "פקודת חיל הספר של עבר הירדן מזרחה (קציני מילואים), 1940."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "17.",
+   "anchor": "section-17",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "פקודת חיל הספר של עבר הירדן מזרחה (גדוד מילואים של חיילים), 1940."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "18.",
+   "anchor": "section-18",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "פקודת הביטוח מפני סיכוני מלחמה, 1941."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "19.",
+   "anchor": "section-19",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "פקודת מס בעלי-חיים."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "20.",
+   "anchor": "section-20",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "פקודת מועצת מלאכות, 1945."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "21.",
+   "anchor": "section-21",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "פקודת שירות ציבור (הענקות נוספות), 1947."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום י\"ז בכסלו תשכ\"ח (19 בדצמבר 1968).",
+ "signatures": [
+  "לוי אשכול, ראש הממשלה",
+  "יעקב ש' שפירא, שר המשפטים",
+  "שניאור זלמן שזר, נשיא המדינה"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשכ\"ח, 17",
+   "title": "חוק לביטול חיקוקים שנושנו",
+   "url": "https://fs.knesset.gov.il/6/law/6_lsr_208406.pdf"
+  }
+ ],
+ "schema_version": 1
+}

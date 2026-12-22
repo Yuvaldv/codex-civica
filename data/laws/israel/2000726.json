@@ -1,0 +1,413 @@
+{
+ "id": "2000726",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק להגנה על השקעות הציבור בישראל בנכסים פיננסיים, התשמ\"ד-1984",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%94%D7%92%D7%A0%D7%94_%D7%A2%D7%9C_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8_%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C_%D7%91%D7%A0%D7%9B%D7%A1%D7%99%D7%9D_%D7%A4%D7%99%D7%A0%D7%A0%D7%A1%D7%99%D7%99%D7%9D",
+  "revision": "2934224",
+  "revised_at": "2025-05-27T15:30:01Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "100899"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "הגדרה"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בחוק זה, \"השקעות ציבור\" - הנכסים הפיננסיים המנויים "
+      },
+      {
+       "runs": [
+        {
+         "text": "בתוספת"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "הגנה על השקעות ציבור"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "הממשלה לא תפקיע השקעות ציבור שנוצרו לפני תחילתו של חוק זה ולא תשנה לרעה את התנאים שנקבעו להן לפני תחילתו."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "הממשלה לא תפקיע השקעות ציבור שייווצרו לאחר תחילתו של חוק זה ולא תשנה לרעה את התנאים שיהיו קבועים להן בעת שייווצרו, בין שיהיו זהים לתנאים הקבועים להשקעות ציבור מאותו סוג ערב תחילתו של חוק זה ובין שיהיו שונים."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ג)",
+     "runs": [
+      {
+       "text": "בסעיף זה, \"תנאים\" -"
+      }
+     ],
+     "children": [
+      {
+       "kind": "paragraph",
+       "number": "(1)",
+       "runs": [
+        {
+         "text": "סכום הפרעון או הפדיון;"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(2)",
+       "runs": [
+        {
+         "text": "מועד הפרעון או הפדיון;"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(3)",
+       "runs": [
+        {
+         "text": "שיעור הריבית ומועד תשלומה;"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(4)",
+       "runs": [
+        {
+         "text": "בסיס ההצמדה ושיעורה;"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(5)",
+       "runs": [
+        {
+         "text": "שיעור המס החל;"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "runs": [
+        {
+         "text": "הכל לפי הענין."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "נוקשות החוק"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "אין לשנות חוק זה ואין לגרוע "
+      },
+      {
+       "runs": [
+        {
+         "text": "מהתוספת"
+        }
+       ]
+      },
+      {
+       "text": " אלא ברוב של חברי הכנסת."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "הוספה על "
+    },
+    {
+     "runs": [
+      {
+       "text": "התוספת"
+      }
+     ]
+    }
+   ],
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שר האוצר, באישור ועדת הכספים של הכנסת, רשאי להוסיף על "
+      },
+      {
+       "runs": [
+        {
+         "text": "התוספת"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "תוספת"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-1"
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "("
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיף 1"
+        }
+       ]
+      },
+      {
+       "text": ")"
+      }
+     ]
+    }
+   ],
+   "level": 3,
+   "anchor": "part-2"
+  },
+  {
+   "kind": "section",
+   "number": "1.",
+   "anchor": "schedule-1-section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "פקדון שחל עליו צו לפי "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%99%D7%93%D7%95%D7%93_%D7%94%D7%97%D7%A1%D7%9B%D7%95%D7%9F,_%D7%94%D7%A0%D7%97%D7%95%D7%AA_%D7%9E%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%95%D7%A2%D7%A8%D7%91%D7%95%D7%AA_%D7%9C%D7%9E%D7%99%D7%9C%D7%95%D7%95%D7%AA",
+       "runs": [
+        {
+         "text": "סעיף 5(א)(2) לחוק עידוד החסכון, הנחות ממס הכנסה וערבות למילוות, התשט\"ז-1956"
+        }
+       ]
+      },
+      {
+       "text": " (להלן - חוק עידוד החסכון);"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "anchor": "schedule-1-section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "איגרות חוב סחירות שאינן ניתנות להמרה במניות, שחל עליהן צו לפי "
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיף 5(א)(3) לחוק עידוד החסכון"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "anchor": "schedule-1-section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "איגרות חוב או תעודות מילווה של המדינה, שהוצאו על פי חוק;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "anchor": "schedule-1-section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "ניירות ערך שחלה עליהם הודעה בדבר הסדרים לרכישת ניירות ערך בנקאיים;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "anchor": "schedule-1-section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "פקדון תושב או פקדון תושב (פיצויים) כמשמעותם "
+      },
+      {
+       "runs": [
+        {
+         "text": "בהיתר הפיקוח על המטבע, התשל\"ח-1978"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "amended_by": "תשס\"ה",
+   "anchor": "schedule-1-section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "זכויות עמית בקופת גמל כהגדרתה "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D_%D7%A4%D7%99%D7%A0%D7%A0%D7%A1%D7%99%D7%99%D7%9D_(%D7%A7%D7%95%D7%A4%D7%95%D7%AA_%D7%92%D7%9E%D7%9C)",
+       "runs": [
+        {
+         "text": "בחוק הפיקוח על שירותים פיננסיים (קופות גמל), התשס\"ה-2005"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7.",
+   "anchor": "schedule-1-section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "פוליסת ביטוח חיים שהוצאה בישראל."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום ב' בתמוז התשמ\"ד (2 ביולי 1984).",
+ "signatures": [
+  "יצחק שמיר ראש הממשלה",
+  "יגאל כהן-אורגד שר האוצר",
+  "חיים הרצוג נשיא המדינה"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשמ\"ד, 178",
+   "title": "חוק להגנה על השקעות הציבור בישראל בנכסים פיננסיים",
+   "url": "https://fs.knesset.gov.il/10/law/10_lsr_210216.pdf"
+  },
+  {
+   "citation": "תשס\"ה, 914",
+   "title": "חוק הפיקוח על שירותים פיננסיים (קופות גמל)",
+   "url": "https://fs.knesset.gov.il/16/law/16_lsr_299984.pdf"
+  }
+ ],
+ "schema_version": 1
+}

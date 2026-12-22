@@ -1766,7 +1766,7 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%99%D7%A2%D7%A8%D7%95%D7%AA",
+       "law": "2000870",
        "runs": [
         {
          "text": "פקודת היערות, 1936"
@@ -1790,7 +1790,7 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%94%D7%92%D7%A0%D7%AA_%D7%97%D7%99%D7%99%D7%AA_%D7%94%D7%91%D7%A8",
+       "law": "2000729",
        "runs": [
         {
          "text": "חוק להגנת חיית הבר, התשט״ו–1955"
@@ -1933,6 +1933,8 @@
      "kind": "paragraph",
      "runs": [
       {
+       "kind": "link",
+       "law": "2000744",
        "runs": [
         {
          "text": "חוק להשבחת ייצור חקלאי (בעלי חיים), התשי״ב–1952"

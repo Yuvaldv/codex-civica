@@ -1,0 +1,229 @@
+{
+ "id": "2000691",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק יישום ההסכם בדבר רצועת עזה ואזור יריחו (סמכויות שיפוט והוראות אחרות) (תיקוני חקיקה), התשנ\"ה-1994",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%99%D7%A9%D7%95%D7%9D_%D7%94%D7%94%D7%A1%D7%9B%D7%9D_%D7%91%D7%93%D7%91%D7%A8_%D7%A8%D7%A6%D7%95%D7%A2%D7%AA_%D7%A2%D7%96%D7%94_%D7%95%D7%90%D7%96%D7%95%D7%A8_%D7%99%D7%A8%D7%99%D7%97%D7%95_(%D7%A1%D7%9E%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%A9%D7%99%D7%A4%D7%95%D7%98_%D7%95%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%90%D7%97%D7%A8%D7%95%D7%AA)_(%D7%AA%D7%99%D7%A7%D7%95%D7%A0%D7%99_%D7%97%D7%A7%D7%99%D7%A7%D7%94)",
+  "revision": "2933940",
+  "revised_at": "2025-05-27T15:16:49Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "2001673"
+ },
+ "body": [
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק א': מטרת החוק"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-1"
+  },
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "מטרת החוק"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "חוק זה מטרתו ליישם את ההסכם בדבר רצועת עזה ואזור יריחו, שנחתם בקהיר בין מדינת ישראל לבין ארגון השחרור הפלסטיני, ביום כ\"ג באייר התשנ\"ד (4 במאי 1994) והמסמכים שנלוו אליו, וכן להסדיר עניינים הכרוכים ביישום כאמור."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ב': סמכות שיפוט ועזרה משפטית"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-2"
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "amended_by": "תשנ\"ו-2",
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA-%D7%A9%D7%A2%D7%AA-%D7%97%D7%99%D7%A8%D7%95%D7%9D_(%D7%99%D7%94%D7%95%D7%93%D7%94_%D7%95%D7%94%D7%A9%D7%95%D7%9E%D7%A8%D7%95%D7%9F_%E2%80%93_%D7%A9%D7%99%D7%A4%D7%95%D7%98_%D7%91%D7%A2%D7%91%D7%99%D7%A8%D7%95%D7%AA_%D7%95%D7%A2%D7%96%D7%A8%D7%94_%D7%9E%D7%A9%D7%A4%D7%98%D7%99%D7%AA)",
+         "runs": [
+          {
+           "text": "בתקנות-שעת-חירום (יהודה והשומרון וחבל עזה - שיפוט בעבירות ועזרה משפטית), התשכ\"ח-1967"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ג': שחרור אסירים וחסינות מהעמדה לדין"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-3"
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "amended_by": "תשנ\"ו",
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "amended_by": "תשנ\"ו",
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ד': הוצאה מישראל"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-4"
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000324",
+         "runs": [
+          {
+           "text": "בחוק הכניסה לישראל, התשי\"ב-1952"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "title": [
+    {
+     "text": "תחילה"
+    }
+   ],
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחילתו של חוק זה ביום כ\"ט בטבת התשנ\"ה (1 בינואר 1995)."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום י\"ח בטבת התשנ\"ה (21 בדצמבר 1994).",
+ "signatures": [
+  "יצחק רבין, ראש הממשלה",
+  "עזר ויצמן, נשיא המדינה",
+  "שבח וייס, יושב ראש הכנסת"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשנ\"ה, 58",
+   "title": "חוק יישום ההסכם בדבר רצועת עזה ואזור יריחו (סמכויות שיפוט והוראות אחרות) (תיקוני חקיקה)",
+   "url": "https://fs.knesset.gov.il/13/law/13_lsr_211074.pdf"
+  },
+  {
+   "citation": "תשנ\"ו, 37",
+   "title": "חוק יישום הסכם הביניים בדבר הגדה המערבית ורצועת עזה (סמכויות שיפוט והוראות אחרות) (תיקוני חקיקה)",
+   "url": "https://fs.knesset.gov.il/13/law/13_lsr_211269.pdf"
+  },
+  {
+   "citation": "תשנ\"ו, 384",
+   "title": "ת\"ט",
+   "url": "https://fs.knesset.gov.il/14/law/14_lsr_ec_317843.pdf"
+  }
+ ],
+ "schema_version": 1
+}

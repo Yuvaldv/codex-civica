@@ -1,0 +1,900 @@
+{
+ "id": "2000935",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "פקודת זכות יוצרים, 1924",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%96%D7%9B%D7%95%D7%AA_%D7%99%D7%95%D7%A6%D7%A8%D7%99%D7%9D",
+  "revision": "2991294",
+  "revised_at": "2026-02-20T05:16:39Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "113653"
+ },
+ "preamble": [
+  {
+   "kind": "paragraph",
+   "runs": [
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "לפי "
+      },
+      {
+       "kind": "link",
+       "url": "https://fs.knesset.gov.il/2/law/2_lsr_208339.pdf",
+       "runs": [
+        {
+         "text": "סעיף 1 לחוק לתיקון פקודת זכות יוצרים, תשי\"ג-1953"
+        }
+       ]
+      },
+      {
+       "text": " בכל מקום בו כתוב \"זכות ההעתקה (קופירייט), \"קופירייט\", \"קופירייט (זכות העתקה)\" או \"זכות העתקה (קופירייט)\" יקרא \"זכות יוצרים\"."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "amended_by": "תשי\"ג, תשס\"ח",
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "amended_by": "[1934], תש\"ח, תשי\"ג, תש\"ס",
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2א.",
+   "amended_by": "תשמ\"ח, תש\"ס, תשס\"ח",
+   "anchor": "section-2א",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "amended_by": "תש\"ח, תשי\"ג, תשמ\"א, תשמ\"ח, תשס\"ג, תשס\"ח",
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3א.",
+   "amended_by": "תשמ\"א, [ק\"ת שינוי סכומים], תשס\"ח",
+   "anchor": "section-3א",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3ב.",
+   "title": [
+    {
+     "text": "הגדרות"
+    }
+   ],
+   "amended_by": "תשנ\"ו",
+   "anchor": "section-3ב",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "runs": [
+        {
+         "text": "בסעיפים 3ג עד 3ו"
+        }
+       ]
+      },
+      {
+       "text": " -"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"זכות יוצרים\" - כמשמעותה "
+      },
+      {
+       "kind": "link",
+       "law": "2000641",
+       "section": "section-11",
+       "runs": [
+        {
+         "text": "בסעיף 1(2) לחוק זכות יוצרים, 1911"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"זכות מבצעים\" - כמשמעותה "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%9E%D7%91%D7%A6%D7%A2%D7%99%D7%9D_%D7%95%D7%9E%D7%A9%D7%93%D7%A8%D7%99%D7%9D",
+       "runs": [
+        {
+         "text": "בחוק זכויות מבצעים, התשמ\"ד-1984"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"חברות התמלוגים\" - כל אחד מאלה:"
+      }
+     ],
+     "children": [
+      {
+       "kind": "paragraph",
+       "number": "(1)",
+       "runs": [
+        {
+         "text": "תאגיד המייצג את מרבית בעלי זכויות היוצרים;"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(2)",
+       "runs": [
+        {
+         "text": "תאגיד המייצג את מרבית בעלי זכויות המבצעים;"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(3)",
+       "runs": [
+        {
+         "text": "תאגיד המייצג את מרבית המפיקים הקוליים ותאגיד המייצג את מרבית המפיקים הויזואליים - במאוחד שאושרו לענין חוק זה בידי שר החינוך התרבות והספורט;"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "runs": [
+        {
+         "kind": "note",
+         "runs": [
+          {
+           "text": "פורסמו הודעות על אישור תאגידים מייצגים (י\"פ תשנ\"ח, 3988; י\"פ תשנ\"ט, 5124)."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"טביעה\" - שימור של יצירה בכל אמצעי המאפשר לראות, לשמוע או לשעתק את היצירה;"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"קלטת\" - התקן שאין עליו טביעה ושניתן לטבוע בו טביעה קולית או טביעה ויזואלית, למעט התקן המיועד לשימוש במחשב;"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"שיעתוק\" - העתק של טביעה או של חלקה המהותי."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3ג.",
+   "title": [
+    {
+     "text": "שימוש פרטי וביתי"
+    }
+   ],
+   "amended_by": "תשנ\"ו",
+   "anchor": "section-3ג",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "לא תהיה זו הפרה של זכויות יוצרים ומבצעים לטבוע או לשעתק יצירה על גבי קלטת לשם שימוש פרטי וביתי שלא למטרות מסחריות."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3ד.",
+   "title": [
+    {
+     "text": "תשלום לבעלי זכויות יוצרים ומבצעים"
+    }
+   ],
+   "amended_by": "תשנ\"ו",
+   "anchor": "section-3ד",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "הממשלה תפצה את בעלי זכויות היוצרים ואת בעלי זכויות המבצעים על אבדן הכנסה ופגיעה בזכויות, הנגרמת להם בשל טביעה או שיעתוק על קלטות, לשם שימוש פרטי וביתי, לפי "
+      },
+      {
+       "kind": "link",
+       "section": "section-3ג",
+       "runs": [
+        {
+         "text": "סעיף 3ג"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "הממשלה תעביר לחברות התמלוגים, מדי שנה, סכום בשיעור 5% מהמחיר לצרכן, ללא מס ערך מוסף של סך כל הקלטות שנמכרו בישראל לשימוש פרטי וביתי בשנה שקדמה לשנה הנדונה."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ג)",
+     "runs": [
+      {
+       "text": "הסכום האמור בסעיף קטן (ב) יחולק בחלקים שווים בין שלוש חברות התמלוגים המנויות "
+      },
+      {
+       "runs": [
+        {
+         "text": "בסעיף 3ב בפסקאות (1), (2) ו-(3)"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ד)",
+     "runs": [
+      {
+       "text": "ועדה שתכלול את נציג שר האוצר, נציג שר המשפטים ונציג שר החינוך התרבות והספורט תקבע את הנתונים הדרושים לצורך קביעת הסכום כאמור."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3ה.",
+   "title": [
+    {
+     "text": "חלוקת הגמול"
+    }
+   ],
+   "amended_by": "תשנ\"ו",
+   "anchor": "section-3ה",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "התעוררו חילוקי דעות לגבי חלוקת הגמול, יכריע בענין בית המשפט; לדיון בבית המשפט, יוזמנו, בדרך שתיקבע בתקנות, נציגי חברות התמלוגים, נציג משרד החינוך התרבות והספורט והיוצר או המבצע שלגבי גמולו התעוררו חילוקי הדעות, לפי הענין; החלטת בית המשפט תחייב את כל חברות התמלוגים ואת כל בעלי זכויות היוצרים והמבצעים, אף אם לא היו צד להליך בפני בית המשפט."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3ו.",
+   "amended_by": "תשנ\"ו, תשס\"ח",
+   "anchor": "section-3ו",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3ו1.",
+   "amended_by": "תש\"ס, תשס\"ח",
+   "anchor": "section-3ו1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3ז.",
+   "amended_by": "תשנ\"ו, תשס\"ח",
+   "anchor": "section-3ז",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "amended_by": "תשי\"ג, תשס\"ח",
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4א.",
+   "amended_by": "תשמ\"א, תשס\"ח",
+   "anchor": "section-4א",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "amended_by": "תשי\"ג, תשל\"א, תשס\"ח",
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "amended_by": "תשי\"ג, תשס\"ח",
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7.",
+   "amended_by": "תשי\"ג, תשס\"ח",
+   "anchor": "section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7א.",
+   "amended_by": "תשכ\"ח, תשל\"א",
+   "anchor": "section-7א",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7ב.",
+   "amended_by": "תש\"ס, תשס\"ח",
+   "anchor": "section-7ב",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7ג.",
+   "amended_by": "תש\"ס, תשס\"ח",
+   "anchor": "section-7ג",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7ד.",
+   "amended_by": "תש\"ס, תשס\"ח",
+   "anchor": "section-7ד",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "8.",
+   "amended_by": "תשי\"ג, תשס\"ג, תשס\"ח",
+   "anchor": "section-8",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "9.",
+   "amended_by": "תשס\"ג, תשס\"ח",
+   "anchor": "section-9",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "10.",
+   "amended_by": "תשס\"ג, תשס\"ח",
+   "anchor": "section-10",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "11.",
+   "amended_by": "תשס\"ג, תשס\"ח",
+   "anchor": "section-11",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "12.",
+   "amended_by": "תשס\"ג, תשס\"ח",
+   "anchor": "section-12",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "13.",
+   "amended_by": "תשס\"ג, תשס\"ח",
+   "anchor": "section-13",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "14.",
+   "amended_by": "תשס\"ג, תשס\"ח",
+   "anchor": "section-14",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "15.",
+   "amended_by": "תשס\"ג, תשס\"ח",
+   "anchor": "section-15",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "history": [
+  {
+   "citation": "חא\"י כרך א' פרק כ\"ה, עמ' 364",
+   "title": "פקודת זכות ההעתקה (קופירייט)",
+   "url": "https://fs.knesset.gov.il/0/law/0_lsr_563249.pdf"
+  },
+  {
+   "citation": "ע\"ר תש\"ח, תוס' א', 1",
+   "title": "פקודת סדרי השלטון והמשפט",
+   "url": "https://fs.knesset.gov.il/0/law/0_lsr_312670.pdf"
+  },
+  {
+   "citation": "ס\"ח תשי\"ג, 38",
+   "title": "תיקון",
+   "url": "https://fs.knesset.gov.il/2/law/2_lsr_208339.pdf"
+  },
+  {
+   "citation": "תשכ\"ח, 57",
+   "title": "תיקון מס' 2",
+   "url": "https://fs.knesset.gov.il/6/law/6_lsr_208340.pdf"
+  },
+  {
+   "citation": "תשל\"א, 165",
+   "title": "מתן תוקף ותיקון מס' 3",
+   "url": "https://fs.knesset.gov.il/7/law/7_lsr_208341.pdf"
+  },
+  {
+   "citation": "תשמ\"א, 300",
+   "title": "תיקון מס' 4",
+   "url": "https://fs.knesset.gov.il/9/law/9_lsr_208342.pdf"
+  },
+  {
+   "citation": "תשמ\"ח, 171",
+   "title": "תיקון מס' 5",
+   "url": "https://fs.knesset.gov.il/11/law/11_lsr_210635.pdf"
+  },
+  {
+   "citation": "תשנ\"ו, 244",
+   "title": "חוק זכויות יוצרים ומבצעים (קלטות) (תיקוני חקיקה)",
+   "url": "https://fs.knesset.gov.il/13/law/13_lsr_211289.pdf"
+  },
+  {
+   "citation": "תש\"ס, 44",
+   "title": "חוק לתיקון דיני הקנין הרוחני (התאמה להוראות הסכם הטריפס)",
+   "url": "https://fs.knesset.gov.il/15/law/15_lsr_300176.pdf"
+  },
+  {
+   "citation": "תשס\"ג, 4",
+   "title": "תיקון מס' 8",
+   "url": "https://fs.knesset.gov.il/15/law/15_lsr_300559.pdf"
+  },
+  {
+   "citation": "תשס\"ח, 48ב",
+   "title": "חוק זכות יוצרים",
+   "url": "https://fs.knesset.gov.il/17/law/17_lsr_300007.pdf"
+  },
+  {
+   "citation": "תשס\"ח, 82",
+   "title": "ת\"ט"
+  },
+  {
+   "citation": "ק\"ת תשמ\"ה, 390",
+   "title": "צו זכות יוצרים (פיצויים ללא הוכחת נזק)"
+  },
+  {
+   "citation": "תשמ\"ו, 594",
+   "title": "צו זכות יוצרים (פיצויים ללא הוכחת נזק)"
+  },
+  {
+   "citation": "תש\"ן, 70",
+   "title": "צו זכות יוצרים (פיצויים ללא הוכחת נזק)"
+  }
+ ],
+ "schema_version": 1
+}

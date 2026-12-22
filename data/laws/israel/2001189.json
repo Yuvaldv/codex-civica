@@ -803,7 +803,8 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+           "law": "2000697",
+           "section": "section-3א",
            "runs": [
             {
              "text": "לסעיף 3א לחוק יסודות התקציב, התשמ\"ה-1985"
@@ -824,7 +825,8 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+           "law": "2000697",
+           "section": "section-3א",
            "runs": [
             {
              "text": "סעיף 3א לחוק יסודות התקציב, התשמ\"ה-1985"
@@ -8230,7 +8232,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA",
+       "law": "2000907",
        "runs": [
         {
          "text": "פרק שלושה-עשר לפקודת העיריות"
@@ -8242,7 +8244,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%95%D7%AA_%D7%94%D7%9E%D7%A7%D7%95%D7%9E%D7%99%D7%95%D7%AA",
+       "law": "2000878",
        "runs": [
         {
          "text": "סימן ג' בפרק ב' לפקודת המועצות המקומיות"
@@ -9104,7 +9106,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+       "law": "2000697",
+       "section": "section-32",
        "runs": [
         {
          "text": "בסעיף 32 לחוק יסודות התקציב, התשמ\"ה-1985"
@@ -10416,7 +10419,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%91%D7%96%D7%99%D7%95%D7%9F_%D7%91%D7%99%D7%AA_%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+       "law": "2000833",
        "runs": [
         {
          "text": "פקודת בזיון בית המשפט"

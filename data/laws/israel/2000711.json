@@ -1,0 +1,735 @@
+{
+ "id": "2000711",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק לביטול דינים שנושנו, התשמ\"ד-1984",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%9C_%D7%93%D7%99%D7%A0%D7%99%D7%9D_%D7%A9%D7%A0%D7%95%D7%A9%D7%A0%D7%95",
+  "revision": "3079774",
+  "revised_at": "2026-08-31T08:27:32Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "149854"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "ביטול"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "כל דין או הוראה בדין המנויים "
+      },
+      {
+       "runs": [
+        {
+         "text": "בתוספת"
+        }
+       ]
+      },
+      {
+       "text": " יחדל להיות להם תוקף מיום פרסום חוק זה, ואם צויין לידם "
+      },
+      {
+       "runs": [
+        {
+         "text": "בתוספת"
+        }
+       ]
+      },
+      {
+       "text": " מועד אחר - מאותו מועד."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "פרשנות"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "kind": "link",
+       "section": "section-1",
+       "runs": [
+        {
+         "text": "סעיף 1"
+        }
+       ]
+      },
+      {
+       "text": " לא יתפרש כאילו בא לבטל -"
+      }
+     ],
+     "children": [
+      {
+       "kind": "paragraph",
+       "number": "(1)",
+       "runs": [
+        {
+         "text": "תשריר שניתן למעשה חקיקה בדין שבוטל;"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(2)",
+       "runs": [
+        {
+         "text": "מעשה חקיקה שנעשה מכוח דבר המלך במועצה;"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(3)",
+       "runs": [
+        {
+         "text": "זכויות שהוקנו בדין שבוטל או מכוחו;"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(4)",
+       "runs": [
+        {
+         "text": "פסקי דין והוראות מינהל שניתנו מכוח דין שבוטל."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "kind": "link",
+       "section": "section-1",
+       "runs": [
+        {
+         "text": "סעיף 1"
+        }
+       ]
+      },
+      {
+       "text": " לא ימנע טענה -"
+      }
+     ],
+     "children": [
+      {
+       "kind": "paragraph",
+       "number": "(1)",
+       "runs": [
+        {
+         "text": "שדין שבוטל לא היה לו תוקף או שחדל להיות לו תוקף לפני המועד שנקבע בחוק זה;"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(2)",
+       "runs": [
+        {
+         "text": "שדינים אחרים - לרבות הוראות הכלולות בדינים המנויים "
+        },
+        {
+         "runs": [
+          {
+           "text": "בתוספת"
+          }
+         ]
+        },
+        {
+         "text": " ושלא בוטלו בחוק זה - לא קויים תקפם לפי "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8%D7%99_%D7%94%D7%A9%D7%9C%D7%98%D7%95%D7%9F_%D7%95%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+         "runs": [
+          {
+           "text": "סעיף 11 לפקודת סדרי השלטון והמשפט, התש\"ח-1948"
+          }
+         ]
+        },
+        {
+         "text": ", או שחדל להיות להם תוקף מכוח כל דין אחר."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ג)",
+     "runs": [
+      {
+       "text": "בסעיף זה, \"דין שבוטל\" - דין או הוראה בדין שחדל להיות להם תוקף כאמור "
+      },
+      {
+       "kind": "link",
+       "section": "section-1",
+       "runs": [
+        {
+         "text": "בסעיף 1"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "איון דבר המלך במועצה (הכתל המערבי)"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "דבר המלך במועצה על ארץ ישראל (הכתל המערבי), 1931, אין לו ומעולם לא היה לו כל תוקף."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "תיקונים משלימים"
+    }
+   ],
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "runs": [
+          {
+           "text": "בדברי המלך במועצה על ארץ ישראל, 1922 עד 1947"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "תוספת"
+    }
+   ],
+   "level": 2,
+   "anchor": "part-1"
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "("
+      },
+      {
+       "kind": "link",
+       "section": "section-1",
+       "runs": [
+        {
+         "text": "סעיף 1"
+        }
+       ]
+      },
+      {
+       "text": ")"
+      }
+     ]
+    }
+   ],
+   "level": 3,
+   "anchor": "part-2"
+  },
+  {
+   "kind": "section",
+   "number": "1.",
+   "anchor": "section-1-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "חוק שופטי השלום הזמני, העותמאני, משנת 1329 להג'רה"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "anchor": "section-2-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "חוק הבדיקות הרפואיות בבתי מכס, העותמאני, מיום 29 ברביע אל אוול 1323 (1905)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "anchor": "section-3-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "runs": [
+          {
+           "text": "בדברי המלך במועצה על ארץ ישראל, 1922 עד 1947"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "anchor": "section-4-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "דבר המלך במועצה על ארץ ישראל (ערעורים לפני מועצת המלך), 1924 - מועד הביטול: ה' באייר התש\"ח (14 במאי 1948)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "דבר המלך על הבוררות (פסקי בוררות נכריים), מס' 2, 1931 - מועד הביטול: כ' בתמוז התשל\"ד (10 ביולי 1974)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "פקודת המודעות"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7.",
+   "anchor": "section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A1%D7%A8%D7%A1%D7%95%D7%A8%D7%99%D7%9D",
+       "runs": [
+        {
+         "text": "פקודת הסרסורים"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "8.",
+   "anchor": "section-8",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "פקודת הוצאת פירות לחו\"ל"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "9.",
+   "anchor": "section-9",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "פקודת המלוה הכללית - מועד הביטול: ה' באייר התש\"ח (14 במאי 1948)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "10.",
+   "anchor": "section-10",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%93%D7%A8%D7%9B%D7%99%D7%9D_%D7%95%D7%94%D7%9E%D7%A4%D7%A2%D7%9C%D7%99%D7%9D_%D7%91%D7%9B%D7%A4%D7%A8",
+       "runs": [
+        {
+         "text": "פקודת הדרכים והמפעלים בכפר"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "11.",
+   "anchor": "section-11",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A4%D7%A8%D7%95%D7%A6%D7%93%D7%95%D7%A8%D7%94_%D7%94%D7%90%D7%96%D7%A8%D7%97%D7%99%D7%AA",
+         "runs": [
+          {
+           "text": "בפקודת הפרוצדורה האזרחית, 1938"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "12.",
+   "anchor": "section-12",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "פקודת הבנקים (שעת חירום), 1939"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "13.",
+   "anchor": "section-13",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "פקודת הפרוצדורה האזרחית, 1939"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "14.",
+   "anchor": "section-14",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "פקודות הלואה (חברות מאושרות), 1940"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "15.",
+   "anchor": "section-15",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "פקודת הנהלת כפרים, 1944"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "16.",
+   "anchor": "section-16",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "runs": [
+        {
+         "text": "דבר המלך במועצה על ארץ ישראל, 1948"
+        }
+       ]
+      },
+      {
+       "text": " - מועד הביטול: ה' באייר התש\"ח (14 במאי 1948)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "17.",
+   "anchor": "section-17",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "פקודת המועצה החקלאית הכללית, התש\"ח-1948"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "18.",
+   "anchor": "section-18",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "פקודת מסי עליה, התש\"ח-1948"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "19.",
+   "anchor": "section-19",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%97%D7%99%D7%99%D7%9C_(%D7%93%D7%99%D7%A8%D7%94)",
+         "runs": [
+          {
+           "text": "בחוק הגנת החייל (דירה), התש\"ט-1949"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "20.",
+   "anchor": "section-20",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "חוק הגנת הדייר (שכירות משנה, אירוח וחילופים), התשי\"א-1951"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "21.",
+   "anchor": "section-21",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%AA%D7%A9%D7%9C%D7%95%D7%9D_%D7%A4%D7%99%D7%A6%D7%95%D7%99%D7%99%D7%9D_%D7%9E%D7%90%D7%99%D7%98%D7%9C%D7%99%D7%94",
+       "runs": [
+        {
+         "text": "חוק תשלום פיצויים מאיטליה, התשט\"ו-1955"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "22.",
+   "anchor": "section-22",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA-%D7%A9%D7%A2%D7%AA-%D7%97%D7%99%D7%A8%D7%95%D7%9D_(%D7%90%D7%A0%D7%99%D7%95%D7%AA_%D7%9E%D7%A2%D7%A4%D7%99%D7%9C%D7%99%D7%9D)",
+       "runs": [
+        {
+         "text": "תקנות שעת-חירום (אניות מעפילים), התש\"ח-1948"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "23.",
+   "anchor": "section-23",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA-%D7%A9%D7%A2%D7%AA-%D7%97%D7%99%D7%A8%D7%95%D7%9D_(%D7%A2%D7%99%D7%91%D7%95%D7%93_%D7%90%D7%93%D7%9E%D7%95%D7%AA_%D7%9E%D7%95%D7%91%D7%A8%D7%95%D7%AA)",
+       "runs": [
+        {
+         "text": "תקנות שעת-חירום (עיבוד אדמות מוברות), התש\"ט-1948"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום כ\"ג באדר ב' התשמ\"ד (27 במרס 1984).",
+ "signatures": [
+  "יצחק שמיר, ראש הממשלה",
+  "משה נסים, שר המשפטים",
+  "מנחם סבידור, יושב ראש הכנסת, ממלא מקום נשיא המדינה"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשמ\"ד, 94",
+   "title": "חוק לביטול דינים שנושנו",
+   "url": "https://fs.knesset.gov.il/10/law/10_lsr_210144.pdf"
+  }
+ ],
+ "schema_version": 1
+}

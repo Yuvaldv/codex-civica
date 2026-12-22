@@ -102,7 +102,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA",
+         "law": "2000907",
          "runs": [
           {
            "text": "בפקודת העיריות"
@@ -134,7 +134,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%95%D7%AA_%D7%94%D7%9E%D7%A7%D7%95%D7%9E%D7%99%D7%95%D7%AA",
+         "law": "2000878",
          "runs": [
           {
            "text": "בפקודת המועצות המקומיות"
@@ -2392,7 +2392,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+       "law": "2000697",
+       "section": "section-21",
        "runs": [
         {
          "text": "בסעיף 21 בחוק יסודות התקציב, התשמ\"ה-1985"
@@ -5536,7 +5537,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA",
+         "law": "2000907",
          "runs": [
           {
            "text": "בפקודת העיריות"
@@ -5568,7 +5569,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%95%D7%AA_%D7%94%D7%9E%D7%A7%D7%95%D7%9E%D7%99%D7%95%D7%AA",
+         "law": "2000878",
          "runs": [
           {
            "text": "בפקודת המועצות המקומיות"
@@ -5935,7 +5936,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA",
+       "law": "2000907",
        "runs": [
         {
          "text": "סעיף 143א"
@@ -5959,7 +5960,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%95%D7%AA_%D7%94%D7%9E%D7%A7%D7%95%D7%9E%D7%99%D7%95%D7%AA",
+       "law": "2000878",
        "runs": [
         {
          "text": "סעיף 38א"
@@ -5992,7 +5993,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA",
+       "law": "2000907",
+       "section": "section-269",
        "runs": [
         {
          "text": "סעיף 269 לפקודת העיריות"
@@ -6134,7 +6136,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA",
+       "law": "2000907",
+       "section": "section-167",
        "runs": [
         {
          "text": "סעיף 167(ה) לפקודת העיריות"
@@ -6158,7 +6161,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%95%D7%AA_%D7%94%D7%9E%D7%A7%D7%95%D7%9E%D7%99%D7%95%D7%AA",
+       "law": "2000878",
+       "section": "section-34א",
        "runs": [
         {
          "text": "סעיף 34א לפקודת המועצות המקומיות"
@@ -6182,7 +6186,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA",
+       "law": "2000907",
        "runs": [
         {
          "text": "פקודת העיריות"
@@ -6194,7 +6198,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%95%D7%AA_%D7%94%D7%9E%D7%A7%D7%95%D7%9E%D7%99%D7%95%D7%AA",
+       "law": "2000878",
        "runs": [
         {
          "text": "פקודת המועצות המקומיות"
@@ -6623,6 +6627,8 @@
          "text": "הנוסח שולב "
         },
         {
+         "kind": "link",
+         "law": "2000683",
          "runs": [
           {
            "text": "בחוק יום חינוך ארוך ולימודי העשרה, התשנ\"ז-1997"
@@ -6643,6 +6649,8 @@
    "number": "91.",
    "title": [
     {
+     "kind": "link",
+     "law": "2000683",
      "runs": [
       {
        "text": "חוק יום חינוך ארוך ולימודי העשרה"
@@ -6847,7 +6855,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+         "law": "2000697",
          "runs": [
           {
            "text": "בחוק יסודות התקציב, התשמ\"ה-1985"
@@ -7522,7 +7530,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%AA%D7%99%D7%A7%D7%95%D7%9F_%D7%93%D7%99%D7%A0%D7%99_%D7%94%D7%A8%D7%90%D7%99%D7%95%D7%AA_(%D7%94%D7%92%D7%A0%D7%AA_%D7%99%D7%9C%D7%93%D7%99%D7%9D)",
+         "law": "2000820",
          "runs": [
           {
            "text": "בחוק לתיקון דיני הראיות (הגנת ילדים) (תיקון מס' 9), התשס\"ב-2002"

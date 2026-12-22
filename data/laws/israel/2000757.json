@@ -1,0 +1,158 @@
+{
+ "id": "2000757",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק למניעת הונאה בספרי תורה ובמגילות, בתפילין ובמזוזות, תשל\"ה-1974",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%9E%D7%A0%D7%99%D7%A2%D7%AA_%D7%94%D7%95%D7%A0%D7%90%D7%94_%D7%91%D7%A1%D7%A4%D7%A8%D7%99_%D7%AA%D7%95%D7%A8%D7%94_%D7%95%D7%91%D7%9E%D7%92%D7%99%D7%9C%D7%95%D7%AA,_%D7%91%D7%AA%D7%A4%D7%99%D7%9C%D7%99%D7%9F_%D7%95%D7%91%D7%9E%D7%96%D7%95%D7%96%D7%95%D7%AA",
+  "revision": "2935697",
+  "revised_at": "2025-05-27T16:33:00Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "22345"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "איסור"
+    }
+   ],
+   "amended_by": "תשס\"ה",
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "לא ימכור אדם ולא יפיץ ספרי תורה או מגילות תוך הצגתם ככשרים אלא אם כן הם כשרים לפי דין תורה."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "לא ימכור אדם ולא יפיץ תפילין או מזוזות אם לא אישרה הרבנות הראשית או רבנות מקומית את כשרותם."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "עונשין"
+    }
+   ],
+   "amended_by": "תשס\"ה",
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "העובר על הוראות חוק זה, דינו - מאסר שנה או קנס כאמור "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "runs": [
+        {
+         "text": "בסעיף 61(א)(2) לחוק העונשין, התשל\"ז-1977"
+        }
+       ]
+      },
+      {
+       "text": ", ואולם לענין "
+      },
+      {
+       "kind": "link",
+       "section": "section-1",
+       "runs": [
+        {
+         "text": "סעיף 1(ב)"
+        }
+       ]
+      },
+      {
+       "text": " תהיה זאת הגנה טובה לנאשם אם יוכיח שהתפילין או המזוזות היו כשרים."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "ביצוע ותקנות"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שר הדתות ממונה על ביצוע חוק זה והוא רשאי להתקין תקנות לביצועו, לרבות תקנות בדבר הסימון של אישור הרבנות על תפילין ומזוזות או במצורף אליהם."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "פורסמו "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%9C%D7%9E%D7%A0%D7%99%D7%A2%D7%AA_%D7%94%D7%95%D7%A0%D7%90%D7%94_%D7%91%D7%AA%D7%A4%D7%99%D7%9C%D7%99%D7%9F_%D7%95%D7%91%D7%9E%D7%96%D7%95%D7%96%D7%95%D7%AA_(%D7%A1%D7%99%D7%9E%D7%95%D7%9F)",
+         "runs": [
+          {
+           "text": "תקנות למניעת הונאה בתפילין ובמזוזות (סימון), תשל\"ה-1975"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום ה' בכסלו תשל\"ה (19 בנובמבר 1974).",
+ "signatures": [
+  "אפרים קציר, נשיא המדינה",
+  "יצחק רבין, ראש הממשלה",
+  "יצחק רפאל, שר הדתות"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשל\"ה, 15",
+   "title": "חוק למניעת הונאה בתפילין ובמזוזות",
+   "url": "https://fs.knesset.gov.il/8/law/8_lsr_209752.pdf"
+  },
+  {
+   "citation": "תשס\"ה, 48",
+   "title": "תיקון",
+   "url": "https://fs.knesset.gov.il/16/law/16_lsr_299638.pdf"
+  }
+ ],
+ "schema_version": 1
+}

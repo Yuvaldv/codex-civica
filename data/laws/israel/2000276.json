@@ -70,7 +70,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA",
+         "law": "2000907",
          "runs": [
           {
            "text": "בפקודת העיריות"
@@ -102,7 +102,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%95%D7%AA_%D7%94%D7%9E%D7%A7%D7%95%D7%9E%D7%99%D7%95%D7%AA",
+         "law": "2000878",
          "runs": [
           {
            "text": "בפקודת המועצות המקומיות"
@@ -127,7 +127,7 @@
     },
     {
      "kind": "link",
-     "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA",
+     "law": "2000907",
      "runs": [
       {
        "text": "פקודת העיריות"
@@ -139,7 +139,7 @@
     },
     {
      "kind": "link",
-     "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%95%D7%AA_%D7%94%D7%9E%D7%A7%D7%95%D7%9E%D7%99%D7%95%D7%AA",
+     "law": "2000878",
      "runs": [
       {
        "text": "ופקודת המועצות המקומיות"
@@ -160,7 +160,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA",
+       "law": "2000907",
+       "section": "section-146ב",
        "runs": [
         {
          "text": "סעיפים 146ב עד 146ד לפקודת העיריות"
@@ -184,7 +185,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%95%D7%AA_%D7%94%D7%9E%D7%A7%D7%95%D7%9E%D7%99%D7%95%D7%AA",
+       "law": "2000878",
+       "section": "section-34א",
        "runs": [
         {
          "text": "סעיף 34א לפקודת המועצות המקומיות"
@@ -208,7 +210,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA",
+       "law": "2000907",
+       "section": "section-146ב",
        "runs": [
         {
          "text": "בסעיף 146ב(ב) לפקודת העיריות"
@@ -232,7 +235,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA",
+       "law": "2000907",
+       "section": "section-146ב",
        "runs": [
         {
          "text": "בסעיף 146ב(ב) לפקודת העיריות"
@@ -1283,6 +1287,8 @@
          "text": "הנוסח שולב "
         },
         {
+         "kind": "link",
+         "law": "2000683",
          "runs": [
           {
            "text": "בחוק יום חינוך ארוך ולימודי העשרה, התשנ\"ז-1997"

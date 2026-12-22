@@ -71,7 +71,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%95%D7%AA",
+         "law": "2000884",
          "runs": [
           {
            "text": "בפקודת המכרות"
@@ -128,7 +128,7 @@
     },
     {
      "kind": "link",
-     "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%95%D7%AA",
+     "law": "2000884",
      "runs": [
       {
        "text": "פקודת המכרות"
@@ -161,7 +161,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%95%D7%AA",
+       "law": "2000884",
        "runs": [
         {
          "text": "חלק י\"ד לפקודת המכרות"
@@ -279,7 +279,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%A9%D7%9B%D7%AA_%D7%A2%D7%95%D7%A8%D7%9B%D7%99_%D7%94%D7%93%D7%99%D7%9F",
+         "law": "2000798",
          "runs": [
           {
            "text": "בחוק לשכת עורכי הדין, התשכ\"א-1961"
@@ -330,7 +330,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%A9%D7%9B%D7%AA_%D7%A2%D7%95%D7%A8%D7%9B%D7%99_%D7%94%D7%93%D7%99%D7%9F",
+       "law": "2000798",
+       "section": "section-98ו",
        "runs": [
         {
          "text": "סעיף 98ו(א)(4)(ב) לחוק לשכת עורכי הדין, התשכ\"א-1961"
@@ -382,7 +383,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA",
+         "law": "2000907",
          "runs": [
           {
            "text": "בפקודת העיריות"
@@ -414,7 +415,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%95%D7%AA_%D7%94%D7%9E%D7%A7%D7%95%D7%9E%D7%99%D7%95%D7%AA",
+         "law": "2000878",
          "runs": [
           {
            "text": "בפקודת המועצות המקומיות"
@@ -439,7 +440,7 @@
     },
     {
      "kind": "link",
-     "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA",
+     "law": "2000907",
      "runs": [
       {
        "text": "פקודת העיריות"
@@ -451,7 +452,7 @@
     },
     {
      "kind": "link",
-     "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%95%D7%AA_%D7%94%D7%9E%D7%A7%D7%95%D7%9E%D7%99%D7%95%D7%AA",
+     "law": "2000878",
      "runs": [
       {
        "text": "ופקודת המועצות המקומיות"
@@ -472,7 +473,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA",
+       "law": "2000907",
+       "section": "section-146",
        "runs": [
         {
          "text": "סעיפים 146(א) לפקודת העיריות"
@@ -484,7 +486,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%95%D7%AA_%D7%94%D7%9E%D7%A7%D7%95%D7%9E%D7%99%D7%95%D7%AA",
+       "law": "2000878",
        "runs": [
         {
          "text": "ו-39(א) לפקודת המועצות המקומיות"
@@ -2427,6 +2429,8 @@
          "text": "הנוסח שולב "
         },
         {
+         "kind": "link",
+         "law": "2000683",
          "runs": [
           {
            "text": "בחוק יום חינוך ארוך ולימודי העשרה, התשנ\"ז-1997"
@@ -4389,7 +4393,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA",
+         "law": "2000907",
          "runs": [
           {
            "text": "בפקודת העיריות"
@@ -4421,7 +4425,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%95%D7%AA_%D7%94%D7%9E%D7%A7%D7%95%D7%9E%D7%99%D7%95%D7%AA",
+         "law": "2000878",
          "runs": [
           {
            "text": "בפקודת המועצות המקומיות"
@@ -4478,7 +4482,7 @@
     },
     {
      "kind": "link",
-     "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA",
+     "law": "2000907",
      "runs": [
       {
        "text": "פקודת העיריות"
@@ -4490,7 +4494,7 @@
     },
     {
      "kind": "link",
-     "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%95%D7%AA_%D7%94%D7%9E%D7%A7%D7%95%D7%9E%D7%99%D7%95%D7%AA",
+     "law": "2000878",
      "runs": [
       {
        "text": "פקודת המועצות המקומיות"
@@ -6466,7 +6470,7 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%A4%D7%99%D7%A6%D7%95%D7%99_%D7%A0%D7%A4%D7%92%D7%A2%D7%99_%D7%92%D7%96%D7%96%D7%AA",
+           "law": "2000788",
            "runs": [
             {
              "text": "חוק לפיצוי נפגעי גזזת, התשנ\"ד-1994"
@@ -15687,7 +15691,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+       "law": "2000697",
        "runs": [
         {
          "text": "חוק יסודות התקציב, התשמ\"ה-1985"
@@ -15710,7 +15714,7 @@
     },
     {
      "kind": "link",
-     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+     "law": "2000697",
      "runs": [
       {
        "text": "חוק יסודות התקציב"
@@ -15729,7 +15733,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+       "law": "2000697",
        "runs": [
         {
          "text": "חוק יסודות התקציב"
@@ -15789,7 +15793,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+       "law": "2000697",
+       "section": "section-11",
        "runs": [
         {
          "text": "סעיף 11(ד) לחוק יסודות התקציב"
@@ -15810,7 +15815,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+         "law": "2000697",
+         "section": "section-11",
          "runs": [
           {
            "text": "בסעיף 11(ב) לחוק יסודות התקציב"
@@ -15833,7 +15839,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+       "law": "2000697",
+       "section": "section-13",
        "runs": [
         {
          "text": "סעיף 13 לחוק יסודות התקציב"
@@ -15854,7 +15861,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+         "law": "2000697",
+         "section": "section-13",
          "runs": [
           {
            "text": "סעיף 13 לחוק יסודות התקציב"
@@ -15875,7 +15883,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+         "law": "2000697",
+         "section": "section-13",
          "runs": [
           {
            "text": "סעיף 13 לחוק יסודות התקציב"
@@ -15896,7 +15905,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+         "law": "2000697",
+         "section": "section-13",
          "runs": [
           {
            "text": "סעיף 13 לחוק יסודות התקציב"
@@ -15917,7 +15927,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+         "law": "2000697",
+         "section": "section-14",
          "runs": [
           {
            "text": "סעיף 14 לחוק יסודות התקציב"
@@ -15938,7 +15949,8 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+           "law": "2000697",
+           "section": "section-14",
            "runs": [
             {
              "text": "סעיף 14 לחוק יסודות התקציב"
@@ -15959,7 +15971,8 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+           "law": "2000697",
+           "section": "section-14",
            "runs": [
             {
              "text": "סעיף 14 לחוק יסודות התקציב"
@@ -16004,7 +16017,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+       "law": "2000697",
        "runs": [
         {
          "text": "לחוק יסודות התקציב"
@@ -16045,7 +16058,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+         "law": "2000697",
          "runs": [
           {
            "text": "לחוק יסודות התקציב"
@@ -16086,7 +16099,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+         "law": "2000697",
          "runs": [
           {
            "text": "לחוק יסודות התקציב"
@@ -16107,7 +16120,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+         "law": "2000697",
+         "section": "section-13",
          "runs": [
           {
            "text": "סעיף 13 לחוק יסודות התקציב"
@@ -16130,7 +16144,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+       "law": "2000697",
+       "section": "section-48",
        "runs": [
         {
          "text": "סעיף 48 לחוק יסודות התקציב"
@@ -16201,7 +16216,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+         "law": "2000697",
+         "section": "section-11",
          "runs": [
           {
            "text": "בסעיף 11 לחוק יסודות התקציב"
@@ -16250,7 +16266,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+         "law": "2000697",
+         "section": "section-11",
          "runs": [
           {
            "text": "בסעיף 11 לחוק יסודות התקציב"
@@ -16281,7 +16298,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+       "law": "2000697",
+       "section": "section-11",
        "runs": [
         {
          "text": "בסעיף 11 לחוק יסודות התקציב"
@@ -16302,7 +16320,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+       "law": "2000697",
+       "section": "section-11",
        "runs": [
         {
          "text": "סעיף 11 לחוק יסודות התקציב"
@@ -16348,7 +16367,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+       "law": "2000697",
        "runs": [
         {
          "text": "חוק יסודות התקציב"
@@ -16456,7 +16475,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+       "law": "2000697",
        "runs": [
         {
          "text": "חוק יסודות התקציב"
@@ -16524,7 +16543,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+       "law": "2000697",
        "runs": [
         {
          "text": "חוק יסודות התקציב"

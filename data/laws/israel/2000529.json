@@ -347,7 +347,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA",
+       "law": "2000907",
        "runs": [
         {
          "text": "בפקודת העיריות"
@@ -557,7 +557,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA",
+         "law": "2000907",
+         "section": "section-3",
          "runs": [
           {
            "text": "סעיף 3 לפקודת העיריות"
@@ -608,7 +609,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%95%D7%AA_%D7%94%D7%9E%D7%A7%D7%95%D7%9E%D7%99%D7%95%D7%AA",
+         "law": "2000878",
+         "section": "section-1",
          "runs": [
           {
            "text": "סעיף 1 לפקודת המועצות המקומיות"
@@ -11258,7 +11260,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA",
+       "law": "2000907",
+       "section": "section-125א",
        "runs": [
         {
          "text": "בסעיף 125א(ד) לפקודת העיריות"
@@ -11729,7 +11732,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA",
+         "law": "2000907",
          "runs": [
           {
            "text": "בפקודת העיריות"

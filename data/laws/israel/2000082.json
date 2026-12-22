@@ -91,7 +91,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%A9%D7%A8_%D7%95%D7%9E%D7%95%D7%A6%D7%A8%D7%99%D7%95",
+       "law": "2000675",
        "runs": [
         {
          "text": "בחוק בשר ומוצריו, התשנ\"ד-1994"
@@ -178,7 +178,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+       "law": "2000697",
        "runs": [
         {
          "text": "חוק יסודות התקציב, התשמ\"ה-1985"
@@ -2732,7 +2732,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+         "law": "2000697",
+         "section": "section-29",
          "runs": [
           {
            "text": "סעיף 29 לחוק יסודות התקציב"
@@ -2776,7 +2777,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+       "law": "2000697",
+       "section": "section-32",
        "runs": [
         {
          "text": "בסעיף 32 לחוק יסודות התקציב"
@@ -4492,7 +4494,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+       "law": "2000697",
+       "section": "section-32",
        "runs": [
         {
          "text": "בסעיף 32 לחוק יסודות התקציב"

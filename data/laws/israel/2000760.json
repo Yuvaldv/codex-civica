@@ -1,0 +1,1853 @@
+{
+ "id": "2000760",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק למניעת הסתננות (עבירות ושיפוט), תשי\"ד-1954",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%9E%D7%A0%D7%99%D7%A2%D7%AA_%D7%94%D7%A1%D7%AA%D7%A0%D7%A0%D7%95%D7%AA_(%D7%A2%D7%91%D7%99%D7%A8%D7%95%D7%AA_%D7%95%D7%A9%D7%99%D7%A4%D7%95%D7%98)",
+  "revision": "2935439",
+  "revised_at": "2025-05-27T16:21:50Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "2150216"
+ },
+ "body": [
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק א': הגדרות"
+    }
+   ],
+   "amended_by": "תשע\"ד",
+   "level": 1,
+   "anchor": "part-1"
+  },
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "הגדרות"
+    }
+   ],
+   "amended_by": "תשע\"ב",
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בחוק זה -"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"בן משפחה\" - הורה, הורה הורה, וכן אח או אחות ודוד או דודה שגילם עולה על 21 שנים;"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"חוק הכניסה לישראל\" - "
+      },
+      {
+       "kind": "link",
+       "law": "2000324",
+       "runs": [
+        {
+         "text": "חוק הכניסה לישראל, התשי\"ב-1952"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"חוק המעצרים\" - "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%A1%D7%9E%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%90%D7%9B%D7%99%D7%A4%D7%94_%E2%80%93_%D7%9E%D7%A2%D7%A6%D7%A8%D7%99%D7%9D)",
+       "runs": [
+        {
+         "text": "חוק סדר הדין הפלילי (סמכויות אכיפה - מעצרים), התשנ\"ו-1996"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"מסתנן\" - מי שאינו תושב כמשמעותו "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%A8%D7%A9%D7%9D_%D7%94%D7%90%D7%95%D7%9B%D7%9C%D7%95%D7%A1%D7%99%D7%9F",
+       "runs": [
+        {
+         "text": "בסעיף 1 לחוק מרשם האוכלוסין, התשכ\"ה-1965"
+        }
+       ]
+      },
+      {
+       "text": ", שנכנס לישראל שלא דרך תחנת גבול שקבע שר הפנים לפי "
+      },
+      {
+       "kind": "link",
+       "law": "2000324",
+       "section": "section-7",
+       "runs": [
+        {
+         "text": "סעיף 7 לחוק הכניסה לישראל"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"ראש המטה הכללי\" - "
+      },
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(נמחקה);"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"מזויין\" - לרבות מי שמזויין במכשיר או בחומר העשוי להמית אדם או לגרום לו חבלה חמורה או חבלה מסוכנת, אף שאינו כלי יריה או חומר נפץ או חומר מתלקח;"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"ממונה ביקורת הגבולות\" - כמשמעותו "
+      },
+      {
+       "kind": "link",
+       "law": "2000324",
+       "runs": [
+        {
+         "text": "בחוק הכניסה לישראל"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ב': עבירות"
+    }
+   ],
+   "amended_by": "תשע\"ד",
+   "level": 1,
+   "anchor": "part-2"
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "דין מסתנן"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "המסתנן, דינו - מאסר חמש שנים או קנס חמשת אלפים לירות, או שני הענשים כאחד."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2א.",
+   "title": [
+    {
+     "text": "יציאה שלא כדין"
+    }
+   ],
+   "amended_by": "תש\"ך, תשס\"ז",
+   "anchor": "section-2א",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "היוצא, ביודעין ושלא כדין, מישראל ללבנון, לסוריה, למצרים, לעבר-הירדן, לסעודיה, לעיראק, לתימן, לאיראן או לכל חלק מארץ ישראל שמחוץ לישראל, דינו - מאסר ארבע שנים או קנס חמשת אלפים לירות."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "דין מסתנן לאחר שגורש מן הארץ"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "מי שמסתנן לאחר שגורש מן הארץ, דינו - מאסר שבע שנים או קנס שבעת אלפים לירות, או שני הענשים כאחד."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "דין מסתנן מזויין"
+    }
+   ],
+   "amended_by": "תשע\"ב, תשע\"ג, תשע\"ד-2, תשע\"ה-2, תשע\"ו, תשע\"ח-2, תשע\"ח-4, תשפ\"א, תשפ\"א-3",
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "מי שהסתנן כשהוא מזויין, או בחברת אדם מזויין או נתמך על ידי אדם מזויין, דינו – מאסר חמש עשרה שנה, ואם היה המסתנן או האדם כאמור מזויין בכלי יריה או חומר נפץ, או חומר מתלקח, דינו – מאסר עולם."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "title": [
+    {
+     "text": "דין מסתנן שביצע עבירות מסויימות"
+    }
+   ],
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "מי שהסתנן וביצע פשע או עבירה שיש בה פגיעה ברכוש, שימוש בכוח או הפרת השלום, דינו - מאסר עולם."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "title": [
+    {
+     "text": "דין הנותן מחסה או סעד אחר למסתנן"
+    }
+   ],
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "מי שנתן מחסה למסתנן או נתן לו סעד אחר כדי להקל על הסתננותו או על שהותו שלא כדין בישראל, דינו - מאסר חמש שנים או קנס חמשת אלפים לירות, או שני הענשים כאחד."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7.",
+   "title": [
+    {
+     "text": "דין מי שסוחר עם מסתנן"
+    }
+   ],
+   "anchor": "section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "מי שסוחר עם מסתנן, כל עוד הוא נמצא בישראל שלא כדין, דינו - מאסר חמש שנים או קנס חמשת אלפים לירות או שני הענשים כאחד."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7א.",
+   "amended_by": "תשע\"ג, תשע\"ד-3, תשע\"ה-4, תשע\"ח-3, תשע\"ט, תשפ\"א-2",
+   "anchor": "section-7א",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7ב.",
+   "amended_by": "תשע\"ג, תשע\"ד-3, תשע\"ח-3, תשע\"ט, תשפ\"א-2",
+   "anchor": "section-7ב",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7ג.",
+   "amended_by": "תשע\"ג, תשע\"ד-3, תשע\"ח-3, תשע\"ט, תשפ\"א-2",
+   "anchor": "section-7ג",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "8.",
+   "title": [
+    {
+     "text": "דין מי שדרכו לתת מחסה או סעד אחר למסתנן"
+    }
+   ],
+   "anchor": "section-8",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "מי שנתן מחסה למסתנן, או נתן לו סעד אחר כדי להקל על הסתננותו או כדי להקל על שהותו שלא כדין בישראל ונוכח בית הדין לדעת שהוא כבר נתן מחסה או סעד כאמור, דינו - מאסר חמש עשרה שנה או קנס עשרת אלפים לירות או שני הענשים כאחד."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "9.",
+   "title": [
+    {
+     "text": "חזקת ידיעה"
+    }
+   ],
+   "anchor": "section-9",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "כל עוד לא הוכח היפוכו של דבר -"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(1)",
+     "runs": [
+      {
+       "text": "רואים נאשם לפי "
+      },
+      {
+       "kind": "link",
+       "section": "section-6",
+       "runs": [
+        {
+         "text": "סעיפים 6"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "runs": [
+        {
+         "text": "או 8"
+        }
+       ]
+      },
+      {
+       "text": " כאילו ידע במקבל המחסה או הסעד האחר, שהוא מסתנן ושהוא שוהה בישראל שלא כדין;"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(2)",
+     "runs": [
+      {
+       "text": "רואים נאשם לפי "
+      },
+      {
+       "kind": "link",
+       "section": "section-7",
+       "runs": [
+        {
+         "text": "סעיף 7"
+        }
+       ]
+      },
+      {
+       "text": " כאילו ידע באדם שסחר עמו שהוא מסתנן ושהוא שוהה בישראל שלא כדין."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "9א.",
+   "amended_by": "תשע\"ב, תשע\"ג, תשע\"ד, תשע\"ד-2, תשע\"ד-3, תשע\"ה-2, תשע\"ה-3, תשע\"ו, תשע\"ח-2, תשע\"ח-3, תשע\"ח-4, תשפ\"א, תשפ\"א-3",
+   "anchor": "section-9א",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "10.",
+   "title": [
+    {
+     "text": "חזקת מסתנן"
+    }
+   ],
+   "anchor": "section-10",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "אדם שנכנס לישראל ללא רשות כניסה, או שוהה בישראל שלא כדין, רואים אותו לענין חוק זה כמסתנן, כל עוד לא יוכיח את ההיפך."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "11.",
+   "amended_by": "תשע\"ב",
+   "anchor": "section-11",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "12.",
+   "amended_by": "תשע\"ב",
+   "anchor": "section-12",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "13.",
+   "amended_by": "תשע\"ב",
+   "anchor": "section-13",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "14.",
+   "amended_by": "תשע\"ב",
+   "anchor": "section-14",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "15.",
+   "amended_by": "תשע\"ב",
+   "anchor": "section-15",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "16.",
+   "amended_by": "תשע\"ב",
+   "anchor": "section-16",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "17.",
+   "amended_by": "תשע\"ב",
+   "anchor": "section-17",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "18.",
+   "amended_by": "תשע\"ב",
+   "anchor": "section-18",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "19.",
+   "amended_by": "תשע\"ב",
+   "anchor": "section-19",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "20.",
+   "amended_by": "תשע\"ב",
+   "anchor": "section-20",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "21.",
+   "amended_by": "תשע\"ב",
+   "anchor": "section-21",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "22.",
+   "amended_by": "תשע\"ב",
+   "anchor": "section-22",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "23.",
+   "amended_by": "תשע\"ב",
+   "anchor": "section-23",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "24.",
+   "amended_by": "תשע\"ב",
+   "anchor": "section-24",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "25.",
+   "amended_by": "תשע\"ב",
+   "anchor": "section-25",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "26.",
+   "amended_by": "תשע\"ב",
+   "anchor": "section-26",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "27.",
+   "title": [
+    {
+     "text": "מאסר וחיפוש"
+    }
+   ],
+   "anchor": "section-27",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%9E%D7%A2%D7%A6%D7%A8_%D7%95%D7%97%D7%99%D7%A4%D7%95%D7%A9)",
+       "runs": [
+        {
+         "text": "פקודת הפרוצדורה הפלילית (מאסר וחיפושים)"
+        }
+       ]
+      },
+      {
+       "text": ", חלה על אדם הנאשם בעבירה לפי חוק זה, בשינויים הבאים:"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(1)",
+     "runs": [
+      {
+       "text": "הסמכות לשחרר בערבות לפני האישום תהיה נתונה לדן יחיד;"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(2)",
+     "runs": [
+      {
+       "text": "הסמכות הנתונה בה לשוטר תהיתה נתונה גם לחייל."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "28.",
+   "amended_by": "תשע\"ב",
+   "anchor": "section-28",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "29.",
+   "amended_by": "תשע\"ב",
+   "anchor": "section-29",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ג': גירוש והחזקה במשמורת"
+    }
+   ],
+   "amended_by": "תשע\"ד",
+   "level": 1,
+   "anchor": "part-3"
+  },
+  {
+   "kind": "section",
+   "number": "30.",
+   "title": [
+    {
+     "text": "גירוש"
+    }
+   ],
+   "amended_by": "תשע\"ב, תשע\"ג, תשע\"ד-2, תשע\"ה-2, תשע\"ח-2, תשפ\"א",
+   "anchor": "section-30",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "שר הבטחון, או מי שהוסמך על ידיו, רשאי לצוות בכתב על גירושו של מסתנן בין שהואשם לפי חוק זה ובין שלא הואשם. הצו ישמש אסמכתה חוקית להחזיק את המסתנן במשמורת עד לגירושו."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(א1)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(א2)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "מי שנכנס לישראל ללא רשות כניסה לפני תחילתו של חוק זה ומותר בגלל זה לצוות על גירושו מישראל בין לפי "
+      },
+      {
+       "runs": [
+        {
+         "text": "פקודת העליה, 1941"
+        }
+       ]
+      },
+      {
+       "text": ", ובין לפי "
+      },
+      {
+       "kind": "link",
+       "law": "2000324",
+       "runs": [
+        {
+         "text": "חוק הכניסה לישראל, תשי\"ב-1952"
+        }
+       ]
+      },
+      {
+       "text": ", יחולו עליו הוראות סעיף זה, כאילו נכנס לישראל לאחר תחילתו של חוק זה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "30א.",
+   "amended_by": "תשע\"ב, בג\"ץ 7142/12, תשע\"ד, בג\"ץ 7385/13, תשע\"ה, תשע\"ח-4, תשפ\"א, תשפ\"א-4",
+   "anchor": "section-30א",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "30ב.",
+   "amended_by": "תשע\"ב, תשע\"ד-2, תשע\"ה-2, תשע\"ח-2, תשפ\"א",
+   "anchor": "section-30ב",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "30ג.",
+   "amended_by": "תשע\"ב, תשע\"ד-2, תשע\"ה-2, תשע\"ח-2, תשפ\"א",
+   "anchor": "section-30ג",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "30ד.",
+   "amended_by": "תשע\"ב, תשע\"ד-2, תשע\"ה, תשע\"ה-2, תשע\"ח-2, תשע\"ח-4, תשפ\"א",
+   "anchor": "section-30ד",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "30ה.",
+   "amended_by": "תשע\"ב, תשע\"ד-2, תשע\"ה-2, תשע\"ח-2, תשפ\"א",
+   "anchor": "section-30ה",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "30ו.",
+   "amended_by": "תשע\"ב, תשע\"ד-2, תשע\"ח-2",
+   "anchor": "section-30ו",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "31.",
+   "title": [
+    {
+     "text": "שחרור ממאסר לצורך גירוש"
+    }
+   ],
+   "amended_by": "תשע\"ב, תשע\"ד-2, תשע\"ה-2, תשע\"ח-2, תשפ\"א",
+   "anchor": "section-31",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "ניתן צו לפי "
+      },
+      {
+       "kind": "link",
+       "section": "section-30",
+       "runs": [
+        {
+         "text": "סעיף 30"
+        }
+       ]
+      },
+      {
+       "text": " והמסתנן נמצא מסיבה כל שהיא במאסר, מותר לשחרר את המסתנן ממאסרו לשם ביצוע הצו, אף אם לא תמה תקופת מאסרו."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "32.",
+   "title": [
+    {
+     "text": "כיסוי הוצאות"
+    }
+   ],
+   "anchor": "section-32",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "מי שנתן צו לפי "
+      },
+      {
+       "kind": "link",
+       "section": "section-30",
+       "runs": [
+        {
+         "text": "סעיף 30"
+        }
+       ]
+      },
+      {
+       "text": " רשאי להורות כי ההוצאות שנגרמו לרגל ביצוע צווי גירוש של המסתנן ושל מסתננים אחרים התלויים בו, יכוסו מכספו או מרכושו האחר של המסתנן."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ד': מרכז שהייה למסתננים - הוראת שעה"
+    }
+   ],
+   "amended_by": "תשע\"ד, בג\"ץ 7385/13, תשע\"ה, תשע\"ח-4",
+   "level": 1,
+   "anchor": "part-4"
+  },
+  {
+   "kind": "section",
+   "number": "32א.",
+   "amended_by": "תשע\"ד, תשע\"ה, תשע\"ח-4",
+   "anchor": "section-32א",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "32ב.",
+   "amended_by": "תשע\"ד, תשע\"ה, תשע\"ח-4",
+   "anchor": "section-32ב",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "32ג.",
+   "amended_by": "תשע\"ד, תשע\"ה, תשע\"ח-4",
+   "anchor": "section-32ג",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "32ד.",
+   "amended_by": "תשע\"ד, תשע\"ה, בג\"ץ 8665/14, תשע\"ו, תשע\"ח-4, תשע\"ח-5",
+   "anchor": "section-32ד",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "32ה.",
+   "amended_by": "תשע\"ד, תשע\"ה, תשע\"ח-4",
+   "anchor": "section-32ה",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "32ו.",
+   "amended_by": "תשע\"ד, תשע\"ה, תשע\"ח-4",
+   "anchor": "section-32ו",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "32ז.",
+   "amended_by": "תשע\"ד, תשע\"ה, תשע\"ח-4",
+   "anchor": "section-32ז",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "32ח.",
+   "amended_by": "תשע\"ד, בג\"ץ 7385/13, תשע\"ה, תשע\"ח-4",
+   "anchor": "section-32ח",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "32ט.",
+   "amended_by": "תשע\"ד, תשע\"ה, תשע\"ח-4",
+   "anchor": "section-32ט",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "32י.",
+   "amended_by": "תשע\"ד, תשע\"ה, תשע\"ח-4",
+   "anchor": "section-32י",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "32יא.",
+   "amended_by": "תשע\"ד, תשע\"ה, תשע\"ח-4",
+   "anchor": "section-32יא",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "32יב.",
+   "amended_by": "תשע\"ד, תשע\"ה, תשע\"ח-4",
+   "anchor": "section-32יב",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "32יג.",
+   "amended_by": "תשע\"ד, תשע\"ה, תשע\"ח-4",
+   "anchor": "section-32יג",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "32יד.",
+   "amended_by": "תשע\"ד, תשע\"ה, תשע\"ח-4",
+   "anchor": "section-32יד",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "32טו.",
+   "amended_by": "תשע\"ד, תשע\"ה, תשע\"ח-4",
+   "anchor": "section-32טו",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "32טז.",
+   "amended_by": "תשע\"ד, תשע\"ה, תשע\"ח-4",
+   "anchor": "section-32טז",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "32יז.",
+   "amended_by": "תשע\"ד, תשע\"ה, תשע\"ח-4",
+   "anchor": "section-32יז",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "32יח.",
+   "amended_by": "תשע\"ד, תשע\"ה, תשע\"ח-4",
+   "anchor": "section-32יח",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "32יט.",
+   "amended_by": "תשע\"ד, תשע\"ה, תשע\"ח-4",
+   "anchor": "section-32יט",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "32כ.",
+   "amended_by": "תשע\"ד, בג\"ץ 7385/13, תשע\"ה, תשע\"ח, תשע\"ח-4",
+   "anchor": "section-32כ",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "32כא.",
+   "amended_by": "תשע\"ד, תשע\"ה, בג\"ץ 8665/14, תשע\"ו, תשע\"ח-4, תשע\"ח-5",
+   "anchor": "section-32כא",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "32כב.",
+   "amended_by": "תשע\"ד, תשע\"ה, תשע\"ח-4",
+   "anchor": "section-32כב",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(פקע)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ה': הוראות שונות"
+    }
+   ],
+   "amended_by": "תשע\"ד",
+   "level": 1,
+   "anchor": "part-5"
+  },
+  {
+   "kind": "section",
+   "number": "33.",
+   "title": [
+    {
+     "text": "החוק מוסיף ולא גורע"
+    }
+   ],
+   "anchor": "section-33",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "חוק זה אינו בא לגרוע מאחריותו הפלילית של אדם לפי דין אחר, או מסמכותו של בית משפט אחר לשפוט על עבירה לפי חוק זה, או מסמכותה של כל רשות אחרת."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "34.",
+   "amended_by": "תשע\"ב",
+   "anchor": "section-34",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "35.",
+   "title": [
+    {
+     "text": "ביצוע"
+    }
+   ],
+   "anchor": "section-35",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שר הבטחון ממונה על ביצוע חוק זה, והוא רשאי להתקין תקנות בכל דבר הנוגע לביצועו."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום י\"ז באב תשי\"ד (16 באוגוסט 1954).",
+ "signatures": [
+  "משה שרת, ראש הממשלה",
+  "פנחס לבון, שר הבטחון",
+  "יצחק בן-צבי, נשיא המדינה"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשי\"ד, 160",
+   "title": "חוק למניעת הסתננות (עבירות ושיפוט)",
+   "url": "https://fs.knesset.gov.il/2/law/2_lsr_208313.pdf"
+  },
+  {
+   "citation": "תש\"ך, 64",
+   "title": "תיקון",
+   "url": "https://fs.knesset.gov.il/4/law/4_lsr_208314.pdf"
+  },
+  {
+   "citation": "תשס\"ז, 463",
+   "title": "תיקון מס' 2",
+   "url": "https://fs.knesset.gov.il/17/law/17_lsr_300651.pdf"
+  },
+  {
+   "citation": "תשע\"ב, 119",
+   "title": "תיקון מס' 3 והוראת שעה",
+   "url": "https://fs.knesset.gov.il/18/law/18_lsr_301346.pdf"
+  },
+  {
+   "citation": "תשע\"ג, 78",
+   "title": "הוראת שעה",
+   "url": "https://fs.knesset.gov.il/19/law/19_lsr_301504.pdf"
+  },
+  {
+   "citation": "תשע\"ג, בג\"ץ 7146/12",
+   "title": "בג\"ץ 7146/12 אדם נ' הכנסת"
+  },
+  {
+   "citation": "תשע\"ד, 74, 85, 85",
+   "title": "תיקון מס' 4 והוראת שעה",
+   "url": "https://fs.knesset.gov.il/19/law/19_lsr_301620.pdf"
+  },
+  {
+   "citation": "תשע\"ד, בג\"ץ 7385/13",
+   "title": "בג\"ץ 7385/13 איתן - מדיניות הגירה ישראלית נ' ממשלת ישראל"
+  },
+  {
+   "citation": "תשע\"ה, 84, 95, 95, 102",
+   "title": "חוק למניעת הסתננות ולהבטחת יציאתם של מסתננים מישראל (תיקוני חקיקה והוראות שעה)",
+   "url": "https://fs.knesset.gov.il/19/law/19_lsr_306608.pdf"
+  },
+  {
+   "citation": "תשע\"ה, בג\"ץ 8665/14",
+   "title": "בג\"ץ 8665/14 דטסה נ' הכנסת"
+  },
+  {
+   "citation": "תשע\"ו, 544",
+   "title": "הוראת שעה",
+   "url": "https://fs.knesset.gov.il/20/law/20_lsr_321439.pdf"
+  },
+  {
+   "citation": "תשע\"ח, 60, 60, 60, 61 ,61",
+   "title": "הוראת שעה",
+   "url": "https://fs.knesset.gov.il/20/law/20_lsr_395792.pdf"
+  },
+  {
+   "citation": "תשע\"ט, 74",
+   "title": "הוראת שעה (תיקון מס' 4)",
+   "url": "https://fs.knesset.gov.il/20/law/20_lsr_526453.pdf"
+  },
+  {
+   "citation": "תשפ\"א, 136, 136, 136, 136",
+   "title": "הוראות שעה - הארכת תוקף",
+   "url": "https://fs.knesset.gov.il/23/law/23_lsr_592329.pdf"
+  }
+ ],
+ "schema_version": 1
+}
