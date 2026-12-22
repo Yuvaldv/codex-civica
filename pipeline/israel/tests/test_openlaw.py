@@ -11,7 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from common.frontmatter import split_frontmatter  # noqa: E402
 from common.law_markdown import render_body  # noqa: E402
 from common.law_model import Amendment, flatten, load, to_json  # noqa: E402
-from israel.convert import JSON_DIR, LABELS, PAGES_DIR, linker  # noqa: E402
+from israel.convert import JSON_DIR, LABELS, PAGES_DIR, corpus_of, linker, without_year  # noqa: E402
 from israel.knesset import hebrew_year, pending_amendments  # noqa: E402
 from israel.openlaw_parser import (  # noqa: E402
     RawPage, Unsupported, link_target, parse_page, resolve_links, title_key)
@@ -80,6 +80,16 @@ class Parser(unittest.TestCase):
         self.assertNotIn("[תאגיד]", md)  # unknown target: plain text, never a guess
         self.assertEqual(link_target("סעיף 5", "סעיף 5"), (None, "5"))
         self.assertEqual(link_target("13", "13"), (None, None))
+
+    def test_same_name_other_year_is_not_linked(self):
+        for title, linked in (('חוק אחר, תש"י-1950', True), ('חוק אחר, תשל"ז-1977', False)):
+            law = parse_page(RawPage("חוק לדוגמה", PAGE, "9", "2026-01-01T00:00:00Z"), "https://example.org")
+            resolve_links(law, {title_key("חוק אחר"): "77"}, {}, {"77": title})
+            self.assertEqual("(./77.md#section-3)" in render(law), linked)
+
+    def test_ambiguous_names_are_not_link_targets(self):
+        self.assertEqual(corpus_of({"1": "חוק א", "2": "חוק ב", "3": "חוק ב"}), {title_key("חוק א"): "1"})
+        self.assertEqual(without_year('חוק התקציב לשנת 2004, התשס"ד-2004'), "חוק התקציב לשנת 2004")
 
     def test_mdx_specials_are_escaped(self):
         self.assertIn(r"\{ראשון\}", render(parse()))

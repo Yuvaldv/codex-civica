@@ -3,6 +3,7 @@
 
   python pipeline/israel/convert.py --law-id 2000037 --law-id 2000045
   python pipeline/israel/convert.py --all --dry-run     # test every law, write nothing
+  python pipeline/israel/convert.py --law-id 2000003    # a law not on the site yet: adds it
   python pipeline/israel/convert.py --law-id 2000037 --offline   # re-render from cache
 
 Deterministic: the same cached inputs always give the same files. A law that fails
@@ -15,8 +16,10 @@ import json
 import logging
 import re
 import sys
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import asdict
+from functools import cache
 from pathlib import Path
 
 PIPELINE_DIR = Path(__file__).resolve().parent.parent
@@ -40,12 +43,56 @@ LABELS = {"amended": "תיקונים", "signatures": "חתומים", "history": 
 
 # Frontmatter that comes from the Knesset register and is still true of the new text.
 KEEP = ("law_id", "title_he", "title", "sidebar_label", "hide_table_of_contents", "publication_date",
-        "latest_publication_date", "is_basic_law", "law_validity", "category", "law_tags", "ministry_ids",
+        "latest_publication_date", "is_basic_law", "is_budget_law", "law_validity", "category", "law_tags", "ministry_ids",
         "source_pdf")  # the PDF of the original enactment
 
 
 def existing_frontmatter(law_id: str) -> str:
+    if not (PAGES_DIR / f"{law_id}.md").exists():
+        return new_frontmatter(law_id)
     return split_frontmatter((PAGES_DIR / f"{law_id}.md").read_text(encoding="utf-8"))[0]
+
+
+@cache
+def in_force() -> dict[str, dict]:
+    """The Knesset register of laws in force, cached under data/raw (not committed)."""
+    path = CACHE_DIR / "_laws.json"
+    if not path.exists():
+        CACHE_DIR.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(knesset.laws_in_force(), ensure_ascii=False), encoding="utf-8")
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def without_year(name: str) -> str:
+    return re.sub(r',?\s*ה?תש[א-ת]*["״][א-ת]\s*[-–]\s*\d{4}$', "", name).strip()
+
+
+@cache
+def repeated_names() -> set[str]:
+    """Names that differ only by year, as with annual budget laws; these keep the year."""
+    return {n for n, k in Counter(without_year(e["name"]) for e in in_force().values()).items() if k > 1}
+
+
+def new_frontmatter(law_id: str) -> str:
+    """Metadata of a law that has no page yet, from the Knesset register."""
+    if law_id not in in_force():
+        raise SystemExit(f"{law_id} is not in the Knesset register of laws in force")
+    e = in_force()[law_id]
+    title = without_year(e["name"])
+    title = quote(e["name"] if title in repeated_names() else title)
+    lines = [f"law_id: {law_id}", f"title_he: {title}", f"title: {title}", f"sidebar_label: {title}",
+             "hide_table_of_contents: true", f"publication_date: {e['published'] or '~'}"]
+    if e["latest"] and e["latest"] != e["published"]:
+        lines.append(f"latest_publication_date: {e['latest']}")
+    lines += ["is_basic_law: true"] * e["basic"] + ["is_budget_law: true"] * e["budget"]
+    lines.append(f"law_validity: {quote(e['validity'])}")
+    if e["category"]:
+        lines.append(f"category: {e['category']}")
+    if e["tags"]:
+        lines += ["law_tags:", *(f"  - {quote(t)}" for t in e["tags"])]
+    if e["ministries"]:
+        lines.append(f"ministry_ids: {json.dumps(e['ministries'])}")
+    return render_frontmatter(lines)
 
 
 def field(fm: str, name: str) -> str:
@@ -136,33 +183,50 @@ def linker(anchors: dict[str, set[str]]):
     return link
 
 
+def corpus_of(titles: dict[str, str]) -> dict[str, str]:
+    """title_key -> law id. A key shared by two laws is left out: a wrong link is worse than none."""
+    keys = Counter(title_key(t) for t in titles.values())
+    return {title_key(t): i for i, t in titles.items() if keys[title_key(t)] == 1}
+
+
 def convert(ids: list[str], *, offline: bool = False, dry_run: bool = False) -> int:
-    corpus = {title_key(field(existing_frontmatter(p.stem), "title_he")): p.stem
-              for p in PAGES_DIR.glob("[0-9]*.md")}
     titles = {i: field(existing_frontmatter(i), "title_he") for i in ids}
+    on_site = {p.stem: field(existing_frontmatter(p.stem), "title_he") for p in PAGES_DIR.glob("[0-9]*.md")}
     raw = load_raw(titles, offline)
     failures: dict[str, list[str]] = {i: ["no source page found"] for i in ids if i not in raw}
 
-    laws: dict[str, Law] = {}
-    for law_id, data in raw.items():
-        page = RawPage(**data["page"])
-        try:
-            laws[law_id] = parse_page(page, wikisource.page_url(page.title))
-            laws[law_id].pending = knesset.pending_amendments(data["register"], laws[law_id].history)
-        except Unsupported as e:
-            failures[law_id] = [f"unsupported: {e}"]
-    pages = load_pages(list(laws.values()), corpus, offline)
-    for law in laws.values():
-        resolve_links(law, corpus, pages)
+    def parse_all() -> dict[str, Law]:
+        laws = {}
+        for law_id in raw.keys() - failures.keys():
+            page = RawPage(**raw[law_id]["page"])
+            try:
+                laws[law_id] = parse_page(page, wikisource.page_url(page.title))
+            except Unsupported as e:
+                failures[law_id] = [f"unsupported: {e}"]
+                continue
+            laws[law_id].pending = knesset.pending_amendments(raw[law_id]["register"], laws[law_id].history)
+        return laws
 
-    # Anchors as they will be after this run: new laws from the parse, others from disk.
-    link = linker({i: {n.anchor for n in walk(law.body) if n.anchor} for i, law in laws.items()})
+    # A new law that fails gets no page, so nothing may link to it: go again without it.
+    while True:
+        laws = parse_all()
+        corpus = corpus_of(on_site | {i: titles[i] for i in laws})
+        pages = load_pages(list(laws.values()), corpus, offline)
+        for law in laws.values():
+            resolve_links(law, corpus, pages, {i: x.title for i, x in laws.items()})
+        # Anchors as they will be after this run: new laws from the parse, others from disk.
+        link = linker({i: {n.anchor for n in walk(law.body) if n.anchor} for i, law in laws.items()})
+        bodies = {i: render_body(law, LABELS, link) for i, law in sorted(laws.items())}
+        rejected = {i: errors for i, body in bodies.items()
+                    if (errors := validate(laws[i], raw[i]["page"]["content"], body, i))}
+        failures.update(rejected)
+        if not rejected.keys() - on_site.keys():
+            break
 
-    for law_id, law in sorted(laws.items()):
-        body = render_body(law, LABELS, link)
-        if errors := validate(law, raw[law_id]["page"]["content"], body, law_id):
-            failures[law_id] = errors
+    for law_id, body in bodies.items():
+        if law_id in failures:
             continue
+        law = laws[law_id]
         sections = sum(n.kind == "section" for n in law.body)
         print(f"ok    {law_id}  {sections:>3} sections  {len(law.history):>3} publications  "
               f"{len(law.pending)} pending  {titles[law_id]}")

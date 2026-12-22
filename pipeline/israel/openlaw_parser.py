@@ -38,6 +38,8 @@ class RawPage:
 # ─── Inline text ─────────────────────────────────────────────────────────────
 
 _ANCHOR_TAG = re.compile(r"\s*<עוגן:?[^>]*>")
+# Text that no markup can start in; whitespace before an anchor tag belongs to the tag.
+_PLAIN = re.compile(r"(?:[^(\[{<'\s]|\s(?!\s*<עוגן))+")
 _TRANSPARENT_TEMPLATES = {"מוקטן", "ממורכז"}
 
 
@@ -93,6 +95,10 @@ def parse_inline(s: str) -> list[Run]:
     runs: list[Run] = []
     i = 0
     while i < len(s):
+        if m := _PLAIN.match(s, i):
+            _append_text(runs, m.group(0))
+            i = m.end()
+            continue
         two = s[i:i + 2]
         if two == "((":
             end = _remark_end(s, i)
@@ -454,17 +460,31 @@ def all_runs(nodes: list[Node]):
                 yield node, cell
 
 
-def resolve_links(law: Law, law_ids: dict[str, str], pages: dict[str, str]) -> None:
+def _year(text: str) -> str | None:
+    m = re.search(r"תש[^\s,]*\s*[-–—־]\s*(\d{4})|,\s*(\d{4})$", text)
+    return (m[1] or m[2]) if m else None
+
+
+def _other_law(reference: str, title: str | None) -> bool:
+    """Same name, clearly different year: a predecessor or another annual law."""
+    a, b = _year(reference), _year(title or "")
+    return bool(a and b and abs(int(a) - int(b)) > 1)
+
+
+def resolve_links(law: Law, law_ids: dict[str, str], pages: dict[str, str],
+                  full_titles: dict[str, str] | None = None) -> None:
     """Turn raw targets into law/section/url. Anything uncertain becomes plain text.
 
-    law_ids: title_key -> id of a law in our corpus; pages: title_key -> external URL.
+    law_ids: title_key -> id of a law in our corpus; pages: title_key -> external URL;
+    full_titles: id -> title with its year.
     """
     own = title_key(law.title)
     anchors = {n.anchor for n in walk(law.body) if n.anchor}
     prefix = ""
-    for node in law.preamble + law.body:
+    nodes = law.preamble + law.body
+    for position, node in enumerate(nodes):
         if node.kind == "heading" and node.level <= 1:
-            following = law.body[law.body.index(node) + 1:] if node in law.body else []
+            following = nodes[position + 1:]
             nxt = next((n.anchor for n in following if n.kind == "section" and n.anchor), "")
             prefix = nxt[:nxt.index("section-")] if re.match(r"ה?תוספת", flatten(node.title)) and nxt else ""
         for _, runs in all_runs([node]):
@@ -475,7 +495,10 @@ def resolve_links(law: Law, law_ids: dict[str, str], pages: dict[str, str]) -> N
                     continue
                 title, section = link_target(raw, flatten(run.runs))
                 key = title_key(title) if title else own
-                if title and key != own:
+                known = law.title if key == own else (full_titles or {}).get(law_ids.get(key, ""))
+                if title and _other_law(title, known):
+                    pass
+                elif title and key != own:
                     if key in law_ids:
                         run.law = law_ids[key]
                         run.section = f"section-{section}" if section else None

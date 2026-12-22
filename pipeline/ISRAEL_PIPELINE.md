@@ -18,6 +18,7 @@ Hebrew Wikisource "מקור:" pages   Knesset OData register
 
 ```bash
 python pipeline/israel/convert.py --law-id 2000037          # one law (repeatable)
+python pipeline/israel/convert.py --law-id 2000003          # not on the site yet: adds it
 python pipeline/israel/convert.py --all --dry-run           # test every law, write nothing
 python pipeline/israel/convert.py --law-id 2000037 --offline  # re-render from cached downloads
 python pipeline/israel/tests/test_openlaw.py
@@ -42,13 +43,18 @@ Pages are matched by the Knesset law id inside the source page, never by title.
 - **Freshness.** Amendments in the Knesset register that are newer than everything the text cites are
   listed on the page. Bills are matched by year and gazette page, so this can miss a gap; older
   mismatches are not reported because omnibus bills are cited by a different page in each system.
-- **Links** are made only when the target is known. Otherwise the text stays plain.
+- **Links** are made only when the target is known. Otherwise the text stays plain. A reference whose
+  year differs from the target's (a predecessor, another annual law) is not linked, and neither is a
+  name that two laws share.
+
+Names, dates and subjects come from the Knesset register. Ministry names do not: the Knesset publishes
+only IDs, so `site/scripts/generate-law-meta.js` infers the names and leaves unclear IDs out.
 
 What is *not* checked: whether the source's editors consolidated an amendment correctly.
 
 ## Status
 
-All 121 published laws are converted (2026-12-22). Merged table cells are kept in the JSON as `spans`
+121 laws are converted. Merged table cells are kept in the JSON as `spans`
 and rendered as an HTML table; a table whose merged cells do not add up is refused. Pictures are linked.
 
 ## Adding a country
