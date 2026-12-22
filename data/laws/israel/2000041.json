@@ -1,0 +1,186 @@
+{
+ "id": "2000041",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק-יסוד: הצבא",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7-%D7%99%D7%A1%D7%95%D7%93:_%D7%94%D7%A6%D7%91%D7%90",
+  "revision": "2934251",
+  "revised_at": "2025-05-27T15:31:08Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "2001441"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "מהות"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "צבא-הגנה-לישראל הוא צבאה של המדינה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "כפיפות למרות האזרחית"
+    }
+   ],
+   "amended_by": "תשל\"ו",
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "הצבא נתון למרות הממשלה."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "השר הממונה מטעם הממשלה על הצבא הוא שר הבטחון."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "ראש המטה הכללי"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "הדרג הפיקודי העליון בצבא הוא ראש המטה הכללי."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "ראש המטה הכללי נתון למרות הממשלה וכפוף לשר הבטחון."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ג)",
+     "runs": [
+      {
+       "text": "ראש המטה הכללי יתמנה בידי הממשלה לפי המלצת שר הבטחון."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "חובת שירות וגיוס"
+    }
+   ],
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "החובה לשרת בצבא והגיוס לצבא יהיו כפי שנקבע בחוק או מכוחו."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "title": [
+    {
+     "text": "הוראות ופקודות בצבא"
+    }
+   ],
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "הסמכות להוציא הוראות ופקודות המחייבות בצבא תיקבע בחוק או מכוחו."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "title": [
+    {
+     "text": "כוחות מזויינים אחרים"
+    }
+   ],
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "אין להקים או לקיים כוח מזויין מחוץ לצבא-הגנה-לישראל אלא על פי חוק."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום כ\"ט באדר ב' תשל\"ו (31 במרס 1976).",
+ "signatures": [
+  "יצחק רבין, ראש הממשלה",
+  "אפרים קציר, נשיא המדינה"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשל\"ו, 154",
+   "title": "חוק-יסוד: הצבא",
+   "url": "https://fs.knesset.gov.il/8/law/8_lsr_208450.pdf"
+  },
+  {
+   "citation": "ס\"ח תשל\"ו, 241",
+   "title": "ת\"ט",
+   "url": "https://fs.knesset.gov.il/8/law/8_lsr_ec_317271.pdf"
+  }
+ ],
+ "schema_version": 1
+}

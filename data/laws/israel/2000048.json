@@ -1,0 +1,133 @@
+{
+ "id": "2000048",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק-יסוד: מקרקעי ישראל",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7-%D7%99%D7%A1%D7%95%D7%93:_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99_%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+  "revision": "2934410",
+  "revised_at": "2025-05-27T15:38:26Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "147462"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "איסור העברת בעלות"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "מקרקעי ישראל, והם המקרקעין בישראל של המדינה, של רשות הפיתוח או של הקרן הקיימת לישראל, הבעלות בהם לא תועבר, אם במכר ואם בדרך אחרת."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "היתר על פי חוק"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "section": "section-1",
+       "runs": [
+        {
+         "text": "סעיף 1"
+        }
+       ]
+      },
+      {
+       "text": " לא יחול על סוגי מקרקעין וסוגי עסקאות שנקבעו לענין זה בחוק."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99_%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+         "runs": [
+          {
+           "text": "בסעיף 2 לחוק מקרקעי ישראל, תש\"ך-1960"
+          }
+         ]
+        },
+        {
+         "text": " נקבעו סוגי מקרקעין וסוגי עסקאות שחוק-היסוד לא חל עליהן."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "הגדרה"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "בחוק זה"
+      },
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": ","
+        }
+       ]
+      },
+      {
+       "text": " \"מקרקעין\" - קרקע, בתים, בנינים וכל דבר המחובר לקרקע חיבור קבע."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום כ\"ד בתמוז תש\"ך (19 ביולי 1960).",
+ "signatures": [
+  "דוד בן-גוריון, ראש הממשלה",
+  "יצחק בן-צבי, נשיא המדינה"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תש\"ך, 56",
+   "title": "חוק-יסוד: מקרקעי ישראל",
+   "url": "https://fs.knesset.gov.il/4/law/4_lsr_208449.pdf"
+  }
+ ],
+ "schema_version": 1
+}

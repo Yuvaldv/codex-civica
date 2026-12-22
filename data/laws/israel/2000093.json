@@ -1,0 +1,314 @@
+{
+ "id": "2000093",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק איסור פתיחת בתי עינוגים בתשעה באב (הסמכה מיוחדת), התשנ\"ח-1997",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%90%D7%99%D7%A1%D7%95%D7%A8_%D7%A4%D7%AA%D7%99%D7%97%D7%AA_%D7%91%D7%AA%D7%99_%D7%A2%D7%99%D7%A0%D7%95%D7%92%D7%99%D7%9D_%D7%91%D7%AA%D7%A9%D7%A2%D7%94_%D7%91%D7%90%D7%91_(%D7%94%D7%A1%D7%9E%D7%9B%D7%94_%D7%9E%D7%99%D7%95%D7%97%D7%93%D7%AA)",
+  "revision": "2933980",
+  "revised_at": "2025-05-27T15:18:38Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "173294"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "תשעה באב"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תשעה באב הוא יום אבל לעם היהודי על חורבן בית המקדש."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "תחילת יום האבל וסיומו"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחילתו של יום האבל הוא משקיעת החמה וסיומו עם צאת הכוכבים למחרת; חל יום תשעה באב בשבת, יקוים יום האבל ביום ראשון שלאחריו."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "איסור עינוגים ציבוריים"
+    }
+   ],
+   "amended_by": "תשס\"ב",
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "על אף האמור בכל דין, תהא רשות מקומית מוסמכת להתקין חוק עזר שיאסור קיום עינוגים ציבוריים ביום האבל, או פתיחת בתי אוכל בליל יום האבל, מתחילת האבל ועד לזריחת השמש למחרתו."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "לענין סעיף זה,"
+      }
+     ],
+     "children": [
+      {
+       "kind": "definition",
+       "runs": [
+        {
+         "text": "\"עינוג ציבורי\" - כהגדרתו "
+        },
+        {
+         "runs": [
+          {
+           "text": "בחוק רישוי עסקים, התשכ\"ח-1968, בסעיף 3(ב)"
+          }
+         ]
+        },
+        {
+         "text": ";"
+        }
+       ]
+      },
+      {
+       "kind": "definition",
+       "runs": [
+        {
+         "text": "\"בתי אוכל\" - לרבות בתי קפה, מסעדות, בתי תה, בתי משקה, מזנונים ומוסדות אחרים כיו\"ב, כמשמעותם "
+        },
+        {
+         "runs": [
+          {
+           "text": "סעיף 249(20) לפקודת העיריות"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "תחולת האיסור"
+    }
+   ],
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "רשות מקומית רשאית להטיל איסור כאמור "
+      },
+      {
+       "kind": "link",
+       "section": "section-3",
+       "runs": [
+        {
+         "text": "בסעיף 3"
+        }
+       ]
+      },
+      {
+       "text": " על כל אזור שיפוטה או על חלק מסוים ממנו, ובלבד שיחול על כל האוכלוסיה באותו אזור או באותו חלק ממנו."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "title": [
+    {
+     "text": "ביצוע"
+    }
+   ],
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "רשות מקומית רשאית להסמיך מפקחים לצורך ביצוע הוראות חוק זה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "title": [
+    {
+     "text": "עונשין"
+    }
+   ],
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "עונשו של העובר על חוק עזר שהותקן לפי חוק זה כעונשו של העובר על חוק עזר שהותקן לפי "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA",
+       "runs": [
+        {
+         "text": "פקודת העיריות"
+        }
+       ]
+      },
+      {
+       "text": " או לפי "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%95%D7%AA_%D7%94%D7%9E%D7%A7%D7%95%D7%9E%D7%99%D7%95%D7%AA",
+       "runs": [
+        {
+         "text": "פקודת המועצות המקומיות"
+        }
+       ]
+      },
+      {
+       "text": ", הכל לפי הענין."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7.",
+   "title": [
+    {
+     "text": "בית המשפט המוסמך"
+    }
+   ],
+   "anchor": "section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בית המשפט לענינים מקומיים מוסמך לדון בעבירות לפי חוק זה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "8.",
+   "title": [
+    {
+     "text": "הוראת מעבר"
+    }
+   ],
+   "anchor": "section-8",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "חוק עזר העוסק באיסורים החלים בתשעה באב, שהתקינה רשות מקומית לפני תחילתו של חוק זה, ואשר היה נעשה כדין אילו חוק זה היה בתוקפו אותה שעה, יראוהו מיום תחילתו של חוק זה כאילו הותקן לפיו."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "9.",
+   "anchor": "section-9",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA",
+         "runs": [
+          {
+           "text": "בפקודת העיריות"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום ד' בחשון התשנ\"ח (4 בנובמבר 1997).",
+ "signatures": [
+  "עזר ויצמן, נשיא המדינה",
+  "בנימין נתניהו, ראש הממשלה",
+  "דן תיכון, יושב ראש הכנסת"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשנ\"ח, 8",
+   "title": "חוק איסור פתיחת בתי עינוגים בתשעה באב (הסמכה מיוחדת)",
+   "url": "https://fs.knesset.gov.il/14/law/14_lsr_211446.pdf"
+  },
+  {
+   "citation": "תשס\"ב, 426",
+   "title": "תיקון",
+   "url": "https://fs.knesset.gov.il/15/law/15_lsr_300499.pdf"
+  }
+ ],
+ "schema_version": 1
+}

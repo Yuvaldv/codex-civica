@@ -1,0 +1,220 @@
+{
+ "id": "2000086",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק איסור הקמת מצבות זכרון לזכר מבצעי מעשי טרור, התשנ״ח–1998",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%90%D7%99%D7%A1%D7%95%D7%A8_%D7%94%D7%A7%D7%9E%D7%AA_%D7%9E%D7%A6%D7%91%D7%95%D7%AA_%D7%96%D7%9B%D7%A8%D7%95%D7%9F_%D7%9C%D7%96%D7%9B%D7%A8_%D7%9E%D7%91%D7%A6%D7%A2%D7%99_%D7%9E%D7%A2%D7%A9%D7%99_%D7%98%D7%A8%D7%95%D7%A8",
+  "revision": "2934095",
+  "revised_at": "2025-05-27T15:23:32Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "568876"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "הגדרות"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בחוק זה –"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "”אזור” – כהגדרתו "
+      },
+      {
+       "runs": [
+        {
+         "text": "בתוספת לחוק להארכת תוקפן של תקנות שעת חירום (יהודה והשומרון וחבל עזה – שיפוט בעבירות ועזרה משפטית), התשכ״ח–1967"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "”מצבת זכרון” – למעט הקבר והמצבה שעליו."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "איסור הקמה"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "לא תוקם מצבת זכרון לזכר מבצע מעשה טרור."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "חובת הסרה"
+    }
+   ],
+   "amended_by": "תשע״ו",
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "מצבת זכרון שהקמתה מהווה עבירה לפי "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%90%D7%91%D7%A7_%D7%91%D7%98%D7%A8%D7%95%D7%A8",
+       "runs": [
+        {
+         "text": "סעיף 24 לחוק המאבק בטרור, התשע״ו–2016"
+        }
+       ]
+      },
+      {
+       "text": ", תוסר ממקומה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "ביצוע ותקנות"
+    }
+   ],
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שר הפנים ממונה על ביצוע חוק זה והוא רשאי להתקין תקנות לביצועו."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "title": [
+    {
+     "text": "תחולה"
+    }
+   ],
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "הוראות חוק זה יחולו גם על מצבות זכרון שהוקמו לפני תחילתו של חוק זה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "title": [
+    {
+     "text": "הרחבת תחולה"
+    }
+   ],
+   "amended_by": "תשנ״ט",
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שר הבטחון יורה למפקד כוחות צבא הגנה לישראל באזור, להורות על הסרת מצבות זכרון שהוקמו באזור ושהקמתן מהווה עבירה כאמור "
+      },
+      {
+       "kind": "link",
+       "section": "section-3",
+       "runs": [
+        {
+         "text": "בסעיף 3"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום ח׳ בסיון התשנ״ח (2 ביוני 1998).",
+ "signatures": [
+  "בנימין נתניהו, ראש הממשלה",
+  "אליהו סויסה, שר הפנים",
+  "עזר ויצמן, נשיא המדינה",
+  "דן תיכון, יושב ראש הכנסת"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשנ\"ח, 236א",
+   "title": "חוק איסור הקמת מצבות זכרון לזכר מבצעי מעשי טרור",
+   "url": "https://fs.knesset.gov.il/14/law/14_lsr_211493.pdf"
+  },
+  {
+   "citation": "תשנ\"ט, 26",
+   "title": "ת\"ט",
+   "url": "https://fs.knesset.gov.il/14/law/14_lsr_ec_317274.pdf"
+  },
+  {
+   "citation": "תשנ\"ט, 41",
+   "title": "ת\"ט",
+   "url": "https://fs.knesset.gov.il/14/law/14_lsr_ec_317265.pdf"
+  },
+  {
+   "citation": "תשע\"ו, 927",
+   "title": "חוק המאבק בטרור",
+   "url": "https://fs.knesset.gov.il/20/law/20_lsr_343902.pdf"
+  }
+ ],
+ "schema_version": 1
+}
