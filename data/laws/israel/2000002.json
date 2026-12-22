@@ -303,7 +303,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
        "runs": [
         {
          "text": "חוק החברות, התשנ\"ט-1999"
@@ -455,7 +455,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
        "runs": [
         {
          "text": "בחוק החברות"
@@ -2146,7 +2146,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+         "law": "2000289",
+         "section": "section-346",
          "runs": [
           {
            "text": "סעיף 346 לחוק החברות"
@@ -3078,7 +3079,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+         "law": "2000289",
          "runs": [
           {
            "text": "בחלק שמיני א׳ לחוק החברות"
@@ -3098,7 +3099,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+         "law": "2000289",
          "runs": [
           {
            "text": "בפרק השלישי לחלק התשיעי לחוק החברות"
@@ -9445,7 +9446,7 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%A4%D7%9C%D7%92%D7%95%D7%AA",
+           "law": "2000399",
            "runs": [
             {
              "text": "בחוק המפלגות, התשנ\"ב-1992"
@@ -9784,7 +9785,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+         "law": "2000289",
          "runs": [
           {
            "text": "בחוק החברות, התשנ\"ט-1999"
@@ -10472,7 +10473,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%9E%D7%95%D7%AA%D7%95%D7%AA",
+         "law": "2000485",
          "runs": [
           {
            "text": "חוק העמותות, התש\"ם-1980"
@@ -10484,7 +10485,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+         "law": "2000289",
          "runs": [
           {
            "text": "חוק החברות, התשנ\"ט-1999"
@@ -20213,7 +20214,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%A9%D7%9E%D7%9C",
+         "law": "2000307",
          "runs": [
           {
            "text": "וחוק החשמל, התשי\"ד-1954"
@@ -22157,7 +22158,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%A4%D7%9C%D7%92%D7%95%D7%AA",
+         "law": "2000399",
          "runs": [
           {
            "text": "חוק המפלגות, התשנ\"ב-1992"
@@ -26390,7 +26391,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%97%D7%A9%D7%91%D7%99%D7%9D",
+       "law": "2000357",
        "runs": [
         {
          "text": "בחוק המחשבים, התשנ\"ה-1995"
@@ -26852,7 +26853,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%95%D7%96%D7%99%D7%9D_%D7%94%D7%90%D7%97%D7%99%D7%93%D7%99%D7%9D",
+       "law": "2000295",
        "runs": [
         {
          "text": "חוק החוזים האחידים, התשמ\"ג-1982"
@@ -29146,7 +29147,7 @@
     },
     {
      "kind": "link",
-     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%A9%D7%9E%D7%9C",
+     "law": "2000307",
      "runs": [
       {
        "text": "חוק החשמל"
@@ -29162,7 +29163,8 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%A9%D7%9E%D7%9C",
+       "law": "2000307",
+       "section": "section-6",
        "runs": [
         {
          "text": "סעיף 6(א) לחוק החשמל, התשי״ד–1954"

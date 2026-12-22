@@ -1322,7 +1322,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+         "law": "2000289",
          "runs": [
           {
            "text": "בחוק החברות, התשנ\"ט-1999"
@@ -1347,7 +1347,7 @@
     },
     {
      "kind": "link",
-     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+     "law": "2000289",
      "runs": [
       {
        "text": "חוק החברות"
@@ -1368,7 +1368,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
        "runs": [
         {
          "text": "סימן ג' "
@@ -1460,7 +1460,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
        "runs": [
         {
          "text": "סעיף 362א(ג)(1)(ג)"
@@ -4637,7 +4637,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+         "law": "2000381",
+         "section": "section-124טו",
          "runs": [
           {
            "text": "סעיף 124טו לחוק המים, התשי\"ט-1959"
@@ -4723,7 +4724,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+         "law": "2000381",
+         "section": "section-112",
          "runs": [
           {
            "text": "סעיף 112(א) לחוק המים, התשי\"ט-1959"
@@ -5004,7 +5006,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+         "law": "2000381",
          "runs": [
           {
            "text": "חוק המים, התשי\"ט-1959"
@@ -5024,7 +5026,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+         "law": "2000381",
+         "section": "section-124טו",
          "runs": [
           {
            "text": "סעיף 124טו לחוק המים"
@@ -5110,7 +5113,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+       "law": "2000381",
        "runs": [
         {
          "text": "חוק המים"
@@ -5122,7 +5125,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+       "law": "2000381",
        "runs": [
         {
          "text": "חוק המים"
@@ -5431,7 +5434,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+       "law": "2000381",
        "runs": [
         {
          "text": "חוק המים, התשי\"ט-1959"
@@ -5575,7 +5578,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+       "law": "2000381",
+       "section": "section-124טו",
        "runs": [
         {
          "text": "סעיף 124טו לחוק המים"
@@ -5595,7 +5599,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+       "law": "2000381",
+       "section": "section-124יט",
        "runs": [
         {
          "text": "סעיף 124יט לחוק המים"
@@ -5927,7 +5932,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+       "law": "2000381",
+       "section": "section-23",
        "runs": [
         {
          "text": "בסעיף 23 לחוק המים"
@@ -5947,7 +5953,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+       "law": "2000381",
+       "section": "section-124יא",
        "runs": [
         {
          "text": "סעיף 124יא לחוק המים"
@@ -9521,7 +9528,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+       "law": "2000381",
        "runs": [
         {
          "text": "ו-124יח(ד) לחוק המים"
@@ -11010,7 +11017,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%A1%D7%A7%D7%AA_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%A2%D7%9C_%D7%99%D7%93%D7%99_%D7%A7%D7%91%D7%9C%D7%A0%D7%99_%D7%9B%D7%95%D7%97_%D7%90%D7%93%D7%9D",
+         "law": "2000487",
          "runs": [
           {
            "text": "בחוק העסקת עובדים על ידי קבלני כוח אדם, התשנ\"ו-1996"
@@ -11035,7 +11042,7 @@
     },
     {
      "kind": "link",
-     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%A1%D7%A7%D7%AA_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%A2%D7%9C_%D7%99%D7%93%D7%99_%D7%A7%D7%91%D7%9C%D7%A0%D7%99_%D7%9B%D7%95%D7%97_%D7%90%D7%93%D7%9D",
+     "law": "2000487",
      "runs": [
       {
        "text": "חוק העסקת עובדים על ידי קבלני כוח אדם"
@@ -11086,7 +11093,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%A1%D7%A7%D7%AA_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%A2%D7%9C_%D7%99%D7%93%D7%99_%D7%A7%D7%91%D7%9C%D7%A0%D7%99_%D7%9B%D7%95%D7%97_%D7%90%D7%93%D7%9D",
+       "law": "2000487",
        "runs": [
         {
          "text": "והתוספת השניה לחוק העסקת עובדים על ידי קבלני כוח אדם"

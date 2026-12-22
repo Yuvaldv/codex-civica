@@ -177,7 +177,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
        "runs": [
         {
          "text": "בחוק החברות"
@@ -273,7 +273,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+       "law": "2000381",
+       "section": "section-124יא",
        "runs": [
         {
          "text": "סעיף 124יא לחוק המים"
@@ -311,7 +312,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
        "runs": [
         {
          "text": "חוק החברות"
@@ -481,7 +482,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
        "runs": [
         {
          "text": "חוק החברות, התשנ״ט–1999"
@@ -521,7 +522,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%95%D7%96%D7%99%D7%9D_(%D7%97%D7%9C%D7%A7_%D7%9B%D7%9C%D7%9C%D7%99)",
+       "law": "2000292",
        "runs": [
         {
          "text": "חוק החוזים (חלק כללי), התשל״ג–1973"
@@ -541,7 +542,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+       "law": "2000381",
        "runs": [
         {
          "text": "חוק המים, התשי״ט–1959"
@@ -639,7 +640,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
+       "section": "section-323",
        "runs": [
         {
          "text": "סעיף 323(5) לחוק החברות"
@@ -659,7 +661,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+       "law": "2000381",
+       "section": "section-124טו",
        "runs": [
         {
          "text": "סעיף 124טו לחוק המים"
@@ -695,7 +698,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+       "law": "2000381",
+       "section": "section-124יט",
        "runs": [
         {
          "text": "סעיף 124יט לחוק המים"
@@ -1690,7 +1694,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
        "runs": [
         {
          "text": "חוק החברות"
@@ -2210,7 +2214,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
        "runs": [
         {
          "text": "הפרק הראשון בחלק השמיני לחוק החברות"
@@ -2637,7 +2641,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+         "law": "2000289",
+         "section": "section-323",
          "runs": [
           {
            "text": "סעיף 323 לחוק החברות"
@@ -2750,7 +2755,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+         "law": "2000289",
+         "section": "section-316",
          "runs": [
           {
            "text": "סעיף 316 לחוק החברות"
@@ -3248,7 +3254,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+       "law": "2000381",
        "runs": [
         {
          "text": "חוק המים"
@@ -3612,7 +3618,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+         "law": "2000289",
+         "section": "section-316",
          "runs": [
           {
            "text": "סעיף 316 לחוק החברות"
@@ -3644,7 +3651,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+         "law": "2000289",
          "runs": [
           {
            "text": "בחוק החברות"
@@ -3656,7 +3663,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+         "law": "2000381",
          "runs": [
           {
            "text": "חוק המים"
@@ -4122,7 +4129,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+       "law": "2000381",
        "runs": [
         {
          "text": "חוק המים"
@@ -5216,7 +5223,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+         "law": "2000289",
          "runs": [
           {
            "text": "בחוק החברות"
@@ -5228,7 +5235,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+         "law": "2000289",
          "runs": [
           {
            "text": "חוק החברות"
@@ -5514,7 +5521,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+         "law": "2000381",
          "runs": [
           {
            "text": "וחוק המים"
@@ -5545,7 +5552,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+       "law": "2000381",
        "runs": [
         {
          "text": "סימן א'1 לפרק השני בחוק המים"
@@ -5971,7 +5978,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+       "law": "2000381",
        "runs": [
         {
          "text": "בחוק המים"
@@ -6522,7 +6529,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%95%D7%96%D7%99%D7%9D_(%D7%97%D7%9C%D7%A7_%D7%9B%D7%9C%D7%9C%D7%99)",
+       "law": "2000292",
+       "section": "section-31",
        "runs": [
         {
          "text": "סעיף 31 לחוק החוזים (חלק כללי)"
@@ -6730,7 +6738,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%95%D7%96%D7%99%D7%9D_(%D7%97%D7%9C%D7%A7_%D7%9B%D7%9C%D7%9C%D7%99)",
+       "law": "2000292",
+       "section": "section-31",
        "runs": [
         {
          "text": "סעיף 31 לחוק החוזים (חלק כללי)"
@@ -7769,7 +7778,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+       "law": "2000381",
        "runs": [
         {
          "text": "בחוק המים"
@@ -9241,7 +9250,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
        "runs": [
         {
          "text": "בחוק החברות"
@@ -9815,7 +9824,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
        "runs": [
         {
          "text": "סימן ה׳: דירקטור חיצוני, שבפרק הראשון לחלק השישי בחוק החברות"
@@ -9827,7 +9836,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
        "runs": [
         {
          "text": "בחוק החברות"
@@ -10031,7 +10040,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+         "law": "2000289",
          "runs": [
           {
            "text": "בחוק החברות"
@@ -10376,7 +10385,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A0%D7%A4%D7%98",
+       "law": "2000440",
+       "section": "section-3ד",
        "runs": [
         {
          "text": "סעיפים 3ד עד 3ו לחוק הנפט, התשי״ב–1952"
@@ -10408,7 +10418,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
+       "section": "section-92",
        "runs": [
         {
          "text": "בסעיף 92 לחוק החברות"
@@ -10788,7 +10799,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
        "runs": [
         {
          "text": "פרק רביעי שבחלק הרביעי לחוק החברות"
@@ -10800,7 +10811,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
        "runs": [
         {
          "text": "בחוק החברות"
@@ -11088,7 +11099,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+         "law": "2000289",
+         "section": "section-270",
          "runs": [
           {
            "text": "בסעיף 270(1) לחוק החברות"
@@ -12526,7 +12538,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+         "law": "2000381",
          "runs": [
           {
            "text": "חוק המים"
@@ -12703,7 +12715,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+       "law": "2000381",
        "runs": [
         {
          "text": "חוק המים"
@@ -14101,7 +14113,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+         "law": "2000289",
          "runs": [
           {
            "text": "ו־254 לחוק החברות"
@@ -16699,7 +16711,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+         "law": "2000381",
          "runs": [
           {
            "text": "בחוק המים, התשי״ט–1959"
@@ -17091,7 +17103,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
        "runs": [
         {
          "text": "בחוק החברות"
@@ -17719,7 +17731,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+       "law": "2000381",
+       "section": "section-112א",
        "runs": [
         {
          "text": "בסעיף 112א לחוק המים"

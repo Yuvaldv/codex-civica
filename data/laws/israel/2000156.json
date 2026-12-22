@@ -3562,7 +3562,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+         "law": "2000289",
+         "section": "section-350ב",
          "runs": [
           {
            "text": "בסעיף 350ב לחוק החברות, התשנ\"ט-1999"
@@ -6868,7 +6869,7 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+       "law": "2000381",
        "runs": [
         {
          "text": "חוק המים, התשי\"ט-1959"

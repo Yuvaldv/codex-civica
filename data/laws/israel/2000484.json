@@ -1,0 +1,141 @@
+{
+ "id": "2000484",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק העלאת עצמותיו של הרצל, תש\"ט-1949",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%9C%D7%90%D7%AA_%D7%A2%D7%A6%D7%9E%D7%95%D7%AA%D7%99%D7%95_%D7%A9%D7%9C_%D7%94%D7%A8%D7%A6%D7%9C",
+  "revision": "2935247",
+  "revised_at": "2025-05-27T16:14:07Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "147320"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "העלאת עצמות הרצל לארץ-ישראל"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "צוואתו של חוזה מדינת היהודים "
+      },
+      {
+       "runs": [
+        {
+         "text": "תיאודור (בנימין זאב) הרצל ז\"ל"
+        }
+       ]
+      },
+      {
+       "text": ", להעלות עצמותיו לארץ-ישראל - תקויים בכ\"ב באב תש\"ט (17 באוגוסט 1949) בירושלים, בירת נצח של עם ישראל ועיר קדשו."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "אחוזת קבר"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "הממשלה תעמיד לרשות הקרן הקימת לישראל חלקת שדה בירושלים לאחוזת-קבר, בה יובאו עצמותיו של הרצל למנוחת-עולמים."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "עזרת שירותי המדינה לקיום דבר הצוואה"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "להנהלת ההסתדרות הציונית העולמית, העושה בקיום הצוואה כאמור, תינתן כל עזרה שתהא דרושה לה לשם כך מאת צבא-הגנה לישראל ומאת שירותי המדינה האחרים."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "תקציב"
+    }
+   ],
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "אוצר המדינה וההסתדרות הציונית העולמית, ישאו, חלק כחלק, בהוצאות קיום הצוואה כאמור."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "title": [
+    {
+     "text": "ביצוע"
+    }
+   ],
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "ראש הממשלה ממונה על ביצוע חוק זה."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום ט\"ו באב תש\"ט (10 באוגוסט 1949).",
+ "signatures": [
+  "ד. בן-גוריון, ראש הממשלה",
+  "יוסף שפירנצק, יו\"ר הכנסת, ומ\"מ נשיא המדינה"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תש\"ט, 149",
+   "title": "חוק העלאת עצמותיו של הרצל",
+   "url": "https://fs.knesset.gov.il/1/law/1_lsr_208315.pdf"
+  }
+ ],
+ "schema_version": 1
+}

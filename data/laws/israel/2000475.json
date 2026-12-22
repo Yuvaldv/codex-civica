@@ -3002,7 +3002,7 @@
      [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%98%D7%99%D7%A1",
+       "law": "2000312",
        "runs": [
         {
          "text": "חוק הטיס, התשע\"א-2011"
@@ -3613,7 +3613,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%96%D7%A8%D7%A2%D7%99%D7%9D",
+       "law": "2000287",
        "runs": [
         {
          "text": "חוק הזרעים, התשט\"ז-1956"
@@ -3755,7 +3755,7 @@
      [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+       "law": "2000381",
        "runs": [
         {
          "text": "חוק המים, התשי\"ט-1959"
@@ -4065,6 +4065,8 @@
     [
      [
       {
+       "kind": "link",
+       "law": "2000466",
        "runs": [
         {
          "text": "חוק הספנות (ימאים), התשל\"ג-1973"
@@ -4231,7 +4233,7 @@
      [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%9E%D7%95%D7%AA%D7%95%D7%AA",
+       "law": "2000485",
        "runs": [
         {
          "text": "חוק העמותות, התש\"ם-1980"

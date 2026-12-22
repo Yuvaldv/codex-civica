@@ -2897,7 +2897,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A1%D7%93%D7%A8%D7%AA_%D7%94%D7%A2%D7%99%D7%A1%D7%95%D7%A7_%D7%91%D7%9E%D7%A7%D7%A6%D7%95%D7%A2%D7%95%D7%AA_%D7%94%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA",
+         "law": "2000453",
          "runs": [
           {
            "text": "בחוק הסדרת העיסוק במקצועות הבריאות, התשס\"ח-2008"
@@ -3722,7 +3722,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%A9%D7%9E%D7%9C",
+         "law": "2000307",
          "runs": [
           {
            "text": "חוק החשמל, התשי\"ד-1954"
@@ -3743,7 +3743,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%94%D7%A0%D7%93%D7%A1%D7%99%D7%9D_%D7%95%D7%94%D7%90%D7%93%D7%A8%D7%99%D7%9B%D7%9C%D7%99%D7%9D",
+         "law": "2000338",
          "runs": [
           {
            "text": "בחוק המהנדסים והאדריכלים, התשי\"ח-1958"
@@ -3880,7 +3880,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%A9%D7%9E%D7%9C",
+         "law": "2000307",
          "runs": [
           {
            "text": "וחוק החשמל, התשי\"ד-1954"
@@ -5237,7 +5237,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%A1%D7%A4%D7%A7_%D7%92%D7%96_%D7%94%D7%9E%D7%A1%D7%A4%D7%A7_%D7%92%D7%96_%D7%91%D7%90%D7%9E%D7%A6%D7%A2%D7%95%D7%AA_%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_%D7%92%D7%96_%D7%9E%D7%A8%D7%9B%D7%96%D7%99%D7%AA)",
+       "law": "2000414",
+       "section": "section-1א",
        "runs": [
         {
          "text": "סעיף 1א לחוק המקרקעין (החלפת ספק גז המספק גז באמצעות מערכת גז מרכזית), התשנ״א–1991"
@@ -5810,7 +5811,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%94%D7%97%D7%9C%D7%A4%D7%AA_%D7%A1%D7%A4%D7%A7_%D7%92%D7%96_%D7%94%D7%9E%D7%A1%D7%A4%D7%A7_%D7%92%D7%96_%D7%91%D7%90%D7%9E%D7%A6%D7%A2%D7%95%D7%AA_%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA_%D7%92%D7%96_%D7%9E%D7%A8%D7%9B%D7%96%D7%99%D7%AA)",
+       "law": "2000414",
+       "section": "section-1א",
        "runs": [
         {
          "text": "סעיף 1א לחוק המקרקעין (החלפת ספק גז המספק גז באמצעות מערכת גז מרכזית), התשנ״א–1991"
@@ -6405,7 +6407,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%A9%D7%9B%D7%95%D7%9F",
+       "law": "2000427",
+       "section": "section-13",
        "runs": [
         {
          "text": "סעיף 13(ב) לחוק המשכון, תשכ\"ז-1967"
@@ -6457,7 +6460,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%A9%D7%9B%D7%95%D7%9F",
+       "law": "2000427",
+       "section": "section-18",
        "runs": [
         {
          "text": "בסעיף 18 לחוק המשכון, תשכ\"ז-1967"
@@ -6480,7 +6484,7 @@
     },
     {
      "kind": "link",
-     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%A9%D7%9B%D7%95%D7%9F",
+     "law": "2000427",
      "runs": [
       {
        "text": "חוק המשכון"
@@ -6508,7 +6512,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%A9%D7%9B%D7%95%D7%9F",
+       "law": "2000427",
        "runs": [
         {
          "text": "חוק המשכון, תשכ\"ז-1967"

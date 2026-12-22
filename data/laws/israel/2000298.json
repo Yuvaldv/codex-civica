@@ -1,0 +1,369 @@
+{
+ "id": "2000298",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק החזקת תעודת זהות והצגתה, התשמ\"ג-1982",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%96%D7%A7%D7%AA_%D7%AA%D7%A2%D7%95%D7%93%D7%AA_%D7%96%D7%94%D7%95%D7%AA_%D7%95%D7%94%D7%A6%D7%92%D7%AA%D7%94",
+  "revision": "2934347",
+  "revised_at": "2025-05-27T15:35:20Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "149199"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "הגדרות"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בחוק זה -"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"חייל\" - כמשמעותו "
+      },
+      {
+       "kind": "link",
+       "law": "2000595",
+       "runs": [
+        {
+         "text": "בחוק השיפוט הצבאי, התשט\"ו-1955"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"קצין משטרה בכיר\" ו\"ראש רשות מקומית\" - לרבות אדם שהוסמך על ידי אחד מהם בכתב לצורך חוק זה;"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"תושב\" ו\"תעודת זהות\" - כאמור "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%A8%D7%A9%D7%9D_%D7%94%D7%90%D7%95%D7%9B%D7%9C%D7%95%D7%A1%D7%99%D7%9F",
+       "runs": [
+        {
+         "text": "בחוק מרשם האוכלוסין, התשכ\"ה-1965"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "החזקת תעודת זהות והצגתה"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תושב שמלאו לו 16 שנים חייב לשאת עמו תמיד תעודת זהות ולהציגה בפני קצין משטרה בכיר, ראש רשות מקומית, שוטר או חייל במילוי תפקידם, כשידרשו זאת ממנו."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "תעודה של מי שאינו תושב"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "מי שאינו תושב ומלאו לו 16 שנים ישא עמו תעודה רשמית המעידה על זהותו והנושאת את תצלומו, והוא חייב להציגה לפי דרישה כאמור "
+      },
+      {
+       "kind": "link",
+       "section": "section-2",
+       "runs": [
+        {
+         "text": "בסעיף 2"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "עונשין"
+    }
+   ],
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "העובר על הוראות חוק זה, דינו - קנס 5,000 שקלים, ובלבד שלא יועמד אדם לדין על אי הצגת תעודה אם תוך חמישה ימים לאחר שנדרש לכך הוצגה התעודה לפני מי שדרש את הצגתה, או לפני שוטר בתחנת המשטרה, ונקבעה זהותו של האדם על פיה; נקבעה זהותו כאמור, יינתן לו, על פי דרישתו, אישור בכתב על כך בתחנת המשטרה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%A8%D7%A9%D7%9D_%D7%94%D7%90%D7%95%D7%9B%D7%9C%D7%95%D7%A1%D7%99%D7%9F",
+         "runs": [
+          {
+           "text": "בחוק מרשם האוכלוסין, התשכ\"ה-1965"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "title": [
+    {
+     "text": "ביצוע ותקנות"
+    }
+   ],
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "שר הפנים ממונה על ביצוע חוק זה והוא רשאי להתקין תקנות לביצועו."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "לענין החובה לפי "
+      },
+      {
+       "kind": "link",
+       "section": "section-2",
+       "runs": [
+        {
+         "text": "סעיפים 2"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "runs": [
+        {
+         "text": "ו-3"
+        }
+       ]
+      },
+      {
+       "text": ", רשאי שר הפנים לקבוע בתקנות, באישור ועדת הפנים ואיכות הסביבה של הכנסת, תעודה רשמית אחרת כתעודה מזהה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7.",
+   "title": [
+    {
+     "text": "תחילה"
+    }
+   ],
+   "anchor": "section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחילתו של חוק זה ביום ט\"ז בטבת התשמ\"ג (1 בינואר 1983)."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום ה' בטבת התשמ\"ג (21 בדצמבר 1982).",
+ "signatures": [
+  "יצחק נבון, נשיא המדינה",
+  "מנחם בגין, ראש הממשלה",
+  "יוסף בורג, שר הפנים"
+ ],
+ "history": [
+  {
+   "citation": "ק\"ת תשט\"ז, 685",
+   "title": "תקנות-שעת-חירום (החזקת תעודת זהות והצגתה)"
+  },
+  {
+   "citation": "ס\"ח תשט\"ז, 74",
+   "title": "[תיקון ו]הארכת תוקף",
+   "url": "https://fs.knesset.gov.il/3/law/3_lsr_210045.pdf"
+  },
+  {
+   "citation": "תשי\"ז, 30",
+   "title": "[תיקון ו]הארכת תוקף",
+   "url": "https://fs.knesset.gov.il/3/law/3_lsr_210044.pdf"
+  },
+  {
+   "citation": "תשי\"ח, 35",
+   "title": "הארכת תוקף",
+   "url": "https://fs.knesset.gov.il/3/law/3_lsr_210043.pdf"
+  },
+  {
+   "citation": "תשי\"ט, 6",
+   "title": "[תיקון ו]הארכת תוקף",
+   "url": "https://fs.knesset.gov.il/3/law/3_lsr_210042.pdf"
+  },
+  {
+   "citation": "תש\"ך, 6",
+   "title": "[תיקון ו]הארכת תוקף",
+   "url": "https://fs.knesset.gov.il/4/law/4_lsr_210041.pdf"
+  },
+  {
+   "citation": "תשכ\"א, 20",
+   "title": "[תיקון ו]הארכת תוקף",
+   "url": "https://fs.knesset.gov.il/4/law/4_lsr_210040.pdf"
+  },
+  {
+   "citation": "תשכ\"ב, 22",
+   "title": "הארכת תוקף",
+   "url": "https://fs.knesset.gov.il/5/law/5_lsr_210039.pdf"
+  },
+  {
+   "citation": "תשכ\"ג, 26",
+   "title": "הארכת תוקף",
+   "url": "https://fs.knesset.gov.il/5/law/5_lsr_210037.pdf"
+  },
+  {
+   "citation": "תשכ\"ה, 25",
+   "title": "הארכת תוקף",
+   "url": "https://fs.knesset.gov.il/5/law/5_lsr_210035.pdf"
+  },
+  {
+   "citation": "תשכ\"ז, 18",
+   "title": "הארכת תוקף",
+   "url": "https://fs.knesset.gov.il/6/law/6_lsr_210034.pdf"
+  },
+  {
+   "citation": "תשכ\"ט, 18",
+   "title": "[תיקון ו]הארכת תוקף",
+   "url": "https://fs.knesset.gov.il/6/law/6_lsr_210033.pdf"
+  },
+  {
+   "citation": "ק\"ת תשל\"א, 539",
+   "title": "תקנות-שעת-חירום (החזקת תעודת זהות והצגתה)"
+  },
+  {
+   "citation": "ס\"ח תשל\"א, 109",
+   "title": "[תיקון ו]הארכת תוקף",
+   "url": "https://fs.knesset.gov.il/7/law/7_lsr_210032.pdf"
+  },
+  {
+   "citation": "תשל\"ג, 62",
+   "title": "[תיקון ו]הארכת תוקף",
+   "url": "https://fs.knesset.gov.il/7/law/7_lsr_210031.pdf"
+  },
+  {
+   "citation": "תשל\"ה, 36",
+   "title": "הארכת תוקף",
+   "url": "https://fs.knesset.gov.il/8/law/8_lsr_210036.pdf"
+  },
+  {
+   "citation": "תשל\"ז, 33",
+   "title": "הארכת תוקף",
+   "url": "https://fs.knesset.gov.il/8/law/8_lsr_210038.pdf"
+  },
+  {
+   "citation": "תשל\"ט, 24",
+   "title": "הארכת תוקף",
+   "url": "https://fs.knesset.gov.il/9/law/9_lsr_210030.pdf"
+  },
+  {
+   "citation": "תשמ\"א, 64",
+   "title": "[תיקון ו]הארכת תוקף",
+   "url": "https://fs.knesset.gov.il/9/law/9_lsr_210029.pdf"
+  },
+  {
+   "citation": "ס\"ח תשמ\"ג, 20",
+   "title": "חוק החזקת תעודת זהות והצגתה",
+   "url": "https://fs.knesset.gov.il/10/law/10_lsr_210028.pdf"
+  }
+ ],
+ "schema_version": 1
+}

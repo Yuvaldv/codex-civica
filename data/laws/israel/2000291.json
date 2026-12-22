@@ -129,7 +129,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+         "law": "2000289",
          "runs": [
           {
            "text": "חוק החברות, התשנ\"ט-1999"
@@ -328,7 +328,7 @@
     },
     {
      "kind": "link",
-     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+     "law": "2000289",
      "runs": [
       {
        "text": "פקודת החברות"
@@ -346,7 +346,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
        "runs": [
         {
          "text": "פקודת החברות"
@@ -358,7 +358,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
        "runs": [
         {
          "text": "בפקודת החברות"
@@ -935,7 +935,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
        "runs": [
         {
          "text": "פקודת החברות"
@@ -1426,7 +1426,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
+       "section": "section-240",
        "runs": [
         {
          "text": "סעיף 240 לחוק החברות"
@@ -1523,7 +1524,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+         "law": "2000289",
          "runs": [
           {
            "text": "פקודת החברות [נוסח חדש], התשמ\"ג-1983"
@@ -2876,7 +2877,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
        "runs": [
         {
          "text": "בפרק ד1 לפקודת החברות [נוסח חדש], התשמ\"ג-1983"
@@ -3330,7 +3331,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
        "runs": [
         {
          "text": "בחוק החברות"
@@ -3392,7 +3393,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
        "runs": [
         {
          "text": "בחוק החברות"
@@ -4281,7 +4282,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
        "runs": [
         {
          "text": "פקודת החברות"
@@ -4472,7 +4473,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+         "law": "2000289",
          "runs": [
           {
            "text": "פקודת החברות"
@@ -4967,7 +4968,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
+       "section": "section-239",
        "runs": [
         {
          "text": "בסעיף 96א לפקודת החברות [נוסח חדש], התשמ\"ג-1983"
@@ -5873,7 +5875,7 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+           "law": "2000289",
            "runs": [
             {
              "text": "ו-265 לחוק החברות"
@@ -6366,7 +6368,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+         "law": "2000289",
          "runs": [
           {
            "text": "בפרק השלישי לחלק התשיעי לחוק החברות"
@@ -6642,7 +6644,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
        "runs": [
         {
          "text": "פקודת החברות"
@@ -9302,7 +9304,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+         "law": "2000289",
+         "section": "section-226",
          "runs": [
           {
            "text": "בסעיף 226 לחוק החברות"
@@ -10349,7 +10352,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+         "law": "2000381",
+         "section": "section-46",
          "runs": [
           {
            "text": "בסעיף 46 לחוק המים, תשי\"ט-1959"
@@ -11311,7 +11315,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A0%D7%A4%D7%98",
+       "law": "2000440",
        "runs": [
         {
          "text": "חוק הנפט, התשי״ב–1952"
@@ -11547,7 +11551,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+       "law": "2000381",
        "runs": [
         {
          "text": "חוק המים, התשי״ט–1959"
@@ -11820,7 +11824,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+       "law": "2000381",
        "runs": [
         {
          "text": "חוק המים, התשי״ט–1959"

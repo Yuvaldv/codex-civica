@@ -2097,7 +2097,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
+       "section": "section-346",
        "runs": [
         {
          "text": "סעיף 346 לחוק החברות, התשנ\"ט-1999"
@@ -10808,7 +10809,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+       "law": "2000381",
+       "section": "section-20כג",
        "runs": [
         {
          "text": "סעיף 20כג(ב) עד (ח) לחוק המים, התשי\"ט-1959"

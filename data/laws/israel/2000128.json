@@ -139,6 +139,8 @@
          "text": "מנהל תיקים כהגדרתו "
         },
         {
+         "kind": "link",
+         "law": "2000451",
          "runs": [
           {
            "text": "בחוק הסדרת העיסוק בייעוץ השקעות, בשיווק השקעות ובניהול תיקי השקעות, התשנ\"ה-1995"
@@ -660,7 +662,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
        "runs": [
         {
          "text": "חוק החברות, התשנ\"ט-1999"
@@ -2857,7 +2859,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+         "law": "2000289",
          "runs": [
           {
            "text": "בחוק החברות"
@@ -2905,7 +2907,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+         "law": "2000289",
          "runs": [
           {
            "text": "חוק החברות"
@@ -3731,7 +3733,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%A9%D7%9B%D7%95%D7%9F",
+       "law": "2000427",
+       "section": "section-17",
        "runs": [
         {
          "text": "בסעיף 17 לחוק המשכון, התשכ\"ז-1967"
@@ -3782,7 +3785,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%A9%D7%9B%D7%95%D7%9F",
+       "law": "2000427",
        "runs": [
         {
          "text": "חוק המשכון"
@@ -3802,7 +3805,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
        "runs": [
         {
          "text": "חוק החברות"
@@ -3951,7 +3954,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
        "runs": [
         {
          "text": "חלק שמיני א' לחוק החברות"
@@ -5227,7 +5230,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%97%D7%A9%D7%91%D7%99%D7%9D",
+         "law": "2000357",
          "runs": [
           {
            "text": "בחוק המחשבים, התשנ\"ה-1995"

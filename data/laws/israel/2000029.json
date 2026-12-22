@@ -1872,7 +1872,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
        "runs": [
         {
          "text": "ו־345כ לחוק החברות, התשנ\"ט-1999"
@@ -1893,7 +1893,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
+       "section": "section-345יב",
        "runs": [
         {
          "text": "בסעיף 345יב לחוק החברות"
@@ -1926,7 +1927,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+         "law": "2000289",
+         "section": "section-345יב",
          "runs": [
           {
            "text": "בסעיף 345יב(א)(2) לחוק החברות"
@@ -1957,7 +1959,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+         "law": "2000289",
+         "section": "section-345יב",
          "runs": [
           {
            "text": "בסעיף 345יב(א)(3) לחוק החברות"
@@ -1978,7 +1981,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+         "law": "2000289",
+         "section": "section-345כד",
          "runs": [
           {
            "text": "בסעיף 345כד לחוק החברות"
@@ -2001,7 +2005,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
+       "section": "section-345יח",
        "runs": [
         {
          "text": "בסעיף 345יח לחוק החברות"
@@ -2082,7 +2087,8 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+           "law": "2000289",
+           "section": "section-345יח",
            "runs": [
             {
              "text": "סעיף 345יח לחוק החברות"
@@ -3441,7 +3447,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%97%D7%A9%D7%91%D7%99%D7%9D",
+         "law": "2000357",
          "runs": [
           {
            "text": "בחוק המחשבים, התשנ\"ה-1995"
@@ -3783,7 +3789,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
        "runs": [
         {
          "text": "בחוק החברות"

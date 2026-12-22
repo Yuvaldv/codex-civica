@@ -127,7 +127,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
        "runs": [
         {
          "text": "פקודת החברות [נוסח חדש], התשמ\"ג-1983"
@@ -151,7 +151,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%9E%D7%95%D7%AA%D7%95%D7%AA",
+       "law": "2000485",
        "runs": [
         {
          "text": "בחוק העמותות, התש\"ם-1980"
@@ -6025,7 +6025,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%97%D7%A9%D7%91%D7%99%D7%9D",
+       "law": "2000357",
        "runs": [
         {
          "text": "בחוק המחשבים, התשנ\"ה-1995"
@@ -8677,7 +8677,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000289",
+       "section": "section-262",
        "runs": [
         {
          "text": "סעיפים 262 עד 264 לחוק החברות"

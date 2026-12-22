@@ -264,6 +264,8 @@
          "text": "הנוסח שולב "
         },
         {
+         "kind": "link",
+         "law": "2000336",
          "runs": [
           {
            "text": "בחוק המדיניות הכלכלית לשנת הכספים 2005 (תיקוני חקיקה), התשס\"ה-2005"
@@ -1223,7 +1225,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%95%D7%96%D7%99%D7%9D_%D7%94%D7%90%D7%97%D7%99%D7%93%D7%99%D7%9D",
+         "law": "2000295",
          "runs": [
           {
            "text": "בחוק החוזים האחידים, התשמ\"ג-1982"
@@ -1255,7 +1257,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94_%D7%9C%D7%94%D7%A9%D7%9B%D7%9C%D7%94_%D7%92%D7%91%D7%95%D7%94%D7%94",
+         "law": "2000346",
          "runs": [
           {
            "text": "בחוק המועצה להשכלה גבוהה, התשי\"ח-1958"
@@ -1286,6 +1288,8 @@
          "text": "הנוסח שולב "
         },
         {
+         "kind": "link",
+         "law": "2000428",
          "runs": [
           {
            "text": "בחוק המתווכים במקרקעין, התשנ\"ו-1996"
@@ -2217,7 +2221,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+         "law": "2000381",
          "runs": [
           {
            "text": "בחוק המים, התשי\"ט-1959"
@@ -2239,7 +2243,7 @@
    "title": [
     {
      "kind": "link",
-     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+     "law": "2000381",
      "runs": [
       {
        "text": "חוק המים"
@@ -2260,7 +2264,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+       "law": "2000381",
+       "section": "section-112",
        "runs": [
         {
          "text": "סעיף 112(א) לחוק המים"
@@ -2885,7 +2890,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+       "law": "2000381",
        "runs": [
         {
          "text": "ו-37(ג) לחוק המים"
@@ -2945,7 +2950,8 @@
        "runs": [
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+         "law": "2000381",
+         "section": "section-18",
          "runs": [
           {
            "text": "סעיף 18 לחוק המים"
@@ -2975,7 +2981,8 @@
        "runs": [
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+         "law": "2000381",
+         "section": "section-19",
          "runs": [
           {
            "text": "סעיף 19 לחוק המים"
@@ -3005,7 +3012,8 @@
        "runs": [
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+         "law": "2000381",
+         "section": "section-24",
          "runs": [
           {
            "text": "סעיף 24 לחוק המים"
@@ -3035,7 +3043,8 @@
        "runs": [
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+         "law": "2000381",
+         "section": "section-33",
          "runs": [
           {
            "text": "סעיף 33 לחוק המים"
@@ -3065,7 +3074,8 @@
        "runs": [
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+         "law": "2000381",
+         "section": "section-59",
          "runs": [
           {
            "text": "סעיף 59(א)(2) ו-(ב)(3) לחוק המים"
@@ -3095,7 +3105,8 @@
        "runs": [
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+         "law": "2000381",
+         "section": "section-97",
          "runs": [
           {
            "text": "סעיף 97(ג) לחוק המים"
@@ -3169,7 +3180,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+       "law": "2000381",
        "runs": [
         {
          "text": "ו-37(ג) לחוק המים"
@@ -3336,7 +3347,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+       "law": "2000381",
+       "section": "section-47",
        "runs": [
         {
          "text": "סעיף 47 לחוק המים"
@@ -3425,7 +3437,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+         "law": "2000381",
          "runs": [
           {
            "text": "חוק המים"
@@ -3530,7 +3542,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+         "law": "2000381",
          "runs": [
           {
            "text": "חוק המים"
@@ -3704,6 +3716,8 @@
          "text": "הנוסח שולב "
         },
         {
+         "kind": "link",
+         "law": "2000493",
          "runs": [
           {
            "text": "בחוק הפיקדון על מכלי משקה, התשנ\"ט-1999"
