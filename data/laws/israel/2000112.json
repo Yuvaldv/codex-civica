@@ -1,0 +1,672 @@
+{
+ "id": "2000112",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק ביטוח נפגעי חיסון, התש\"ן-1989",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%A0%D7%A4%D7%92%D7%A2%D7%99_%D7%97%D7%99%D7%A1%D7%95%D7%9F",
+  "revision": "2933979",
+  "revised_at": "2025-05-27T15:18:35Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "2199304"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "הגדרות"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בחוק זה -"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"חיסון\" - חיסון כמפורט "
+      },
+      {
+       "runs": [
+        {
+         "text": "בתוספת"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"ועדת מומחים\" - ועדת המומחים שמונתה לפי "
+      },
+      {
+       "kind": "link",
+       "section": "section-4",
+       "runs": [
+        {
+         "text": "סעיף 4"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"נכות\" - ליקוי גופני, נפשי או שכלי;"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"פגיעה\" - נכות או מוות;"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"השר\" - שר הבריאות."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "חובת ביטוח"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "המדינה תבטח בפוליסה בת-תוקף לפי דרישותיו של חוק זה, את כל מי שמקבל חיסון וכל אדם אחר שבא עמו במגע, מפני פגיעה כתוצאה מחיסון."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "השר, בהסכמת שר האוצר, יקבע בתקנות את סכומי הביטוח ואת יתר תנאי הפוליסה, לרבות הזכאים לתגמולי הביטוח במקרה מוות, והכל ככל שלא נקבעו בחוק זה."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ג)",
+     "runs": [
+      {
+       "text": "לענין הזכאות לתגמולי הביטוח אין נפקה מינה אם היה או לא היה אשם מצד מי שנתן את החיסון, ואם היה או לא היה אשם או אשם תורם של אחר."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "ועדת מומחים"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "השר ימנה ועדת מומחים; חברי הועדה יהיו שופט שימונה בהתייעצות עם נשיא בית המשפט העליון, והוא יהיה היושב ראש, ושני רופאים בעלי תואר מומחה בתחומים הנוגעים לענין העומד לדיון."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "קביעות הועדה"
+    }
+   ],
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "הוגשה תביעה לפי חוק זה, תדון בה ועדת המומחים ותקבע אם קיים קשר סיבתי בין החיסון לבין הפגיעה, וכן תקבע את דרגת הנכות כאמור "
+      },
+      {
+       "kind": "link",
+       "section": "section-6",
+       "runs": [
+        {
+         "text": "בסעיף 6"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "קביעות הועדה יהיו מנומקות ויחייבו את המבטח בתשלום הנובע מהן בהתאם לתנאי הפוליסה."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ג)",
+     "runs": [
+      {
+       "text": "ועדת המומחים רשאית לקבוע את סדרי עבודתה ודיוניה ככל שלא נקבעו לפי חוק זה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "title": [
+    {
+     "text": "ערעור"
+    }
+   ],
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "קביעות ועדת המומחים ניתנות לערעור לפני בית המשפט המחוזי."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "שר המשפטים רשאי לקבוע בתקנות את המועד להגשת ערעור לפי סעיף קטן (א), את אופן הגשתו ואת סדרי הדין בו."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "title": [
+    {
+     "text": "קביעת דרגת נכות"
+    }
+   ],
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "דרגת הנכות לענין חוק זה תיקבע בהתאם למבחנים ולעקרונות שנקבעו לפי "
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיף 61 לחוק הביטוח הלאומי [נוסח משולב], התשכ\"ח-1968"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7.",
+   "title": [
+    {
+     "text": "ברירת תביעה"
+    }
+   ],
+   "anchor": "section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "הגיש אדם תביעה לפי חוק זה, לא יהיה רשאי להגיש תביעה לפי "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A0%D7%96%D7%99%D7%A7%D7%99%D7%9F",
+       "runs": [
+        {
+         "text": "פקודת הנזיקין [נוסח חדש]"
+        }
+       ]
+      },
+      {
+       "text": " בשל אותה פגיעה, וכן להיפך."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "8.",
+   "title": [
+    {
+     "text": "מימון"
+    }
+   ],
+   "anchor": "section-8",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "השר יקבע בתקנות סכום שייגבה לאוצר המדינה בעד חיסון ושישמש למימון דמי הביטוח לפי חוק זה."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "השר רשאי לקבוע בתקנות את דרכי הגביה של הסכום האמור בסעיף קטן (א), לרבות -"
+      }
+     ],
+     "children": [
+      {
+       "kind": "paragraph",
+       "number": "(1)",
+       "runs": [
+        {
+         "text": "גבייתו ממקבל החיסון או ממי שנותן את החיסון או באמצעותו;"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(2)",
+       "runs": [
+        {
+         "text": "גבייתו במסגרת דמי טיפול או אגרת שירותים המשולמים בתחנות לבריאות המשפחה, במרפאות ובבתי הספר."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "9.",
+   "title": [
+    {
+     "text": "שינוי "
+    },
+    {
+     "runs": [
+      {
+       "text": "התוספת"
+      }
+     ]
+    }
+   ],
+   "anchor": "section-9",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "השר רשאי, בהסכמת שר האוצר, ולאחר התייעצות עם ועדת המומחים, לשנות בצו את "
+      },
+      {
+       "runs": [
+        {
+         "text": "התוספת"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "10.",
+   "title": [
+    {
+     "text": "תחולה"
+    }
+   ],
+   "anchor": "section-10",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "חוק זה יחול לענין חיסונים שניתנו החל ביום קבלתו של חוק זה בכנסת."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "11.",
+   "title": [
+    {
+     "text": "ביצוע ותקנות"
+    }
+   ],
+   "amended_by": "תשפ\"ג",
+   "anchor": "section-11",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "השר ממונה על ביצוע חוק זה והוא רשאי להתקין תקנות בכל ענין הנוגע לביצועו."
+      }
+     ],
+     "children": [
+      {
+       "kind": "paragraph",
+       "runs": [
+        {
+         "kind": "note",
+         "runs": [
+          {
+           "text": "פורסמו "
+          },
+          {
+           "kind": "link",
+           "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%A0%D7%A4%D7%92%D7%A2%D7%99_%D7%97%D7%99%D7%A1%D7%95%D7%9F",
+           "runs": [
+            {
+             "text": "תקנות ביטוח נפגעי חיסון, התשנ\"ג-1992"
+            }
+           ]
+          },
+          {
+           "text": "."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "תקנות וצוים שיתקין השר לפי חוק זה טעונים אישור ועדת הבריאות של הכנסת."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "תוספת"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-1"
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "("
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיף 1"
+        }
+       ]
+      },
+      {
+       "text": ")"
+      }
+     ]
+    }
+   ],
+   "level": 3,
+   "anchor": "part-2"
+  },
+  {
+   "kind": "section",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "כל אחד מחיסונים אלה, ובלבד שלא ניתן כחלק מטיפול רפואי:"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(1)",
+   "anchor": "schedule-1-section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "חיסון משולש - קרמת–צפדת–שעלת (DTP) או כל מרכיב שלו בנפרד;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(2)",
+   "anchor": "schedule-1-section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "חיסון שיתוק ילדים;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(3)",
+   "anchor": "schedule-1-section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "חיסון משולב - חצבת–חזרת–אדמת (MMR) או כל מרכיב שלו בנפרד;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(4)",
+   "anchor": "schedule-1-section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "חיסון אחר שניתן בהתאם "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA_%D7%94%D7%A2%D7%9D",
+       "runs": [
+        {
+         "text": "לסעיף 19 לפקודת בריאות העם, 1940"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(5)",
+   "amended_by": "ק\"ת תשנ\"ה",
+   "anchor": "schedule-1-section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "חיסון נגד דלקת קרום המוח הנגרמת על ידי Hemophillus Influenza;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(6)",
+   "amended_by": "ק\"ת תשנ\"ה",
+   "anchor": "schedule-1-section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "חיסון נגד דלקת כבד נגיפית - Hepatitis B.‎;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(7)",
+   "amended_by": "ק\"ת תשפ\"א, ק\"ת תשפ\"ג",
+   "anchor": "schedule-1-section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "חיסון נגד נגיף הקורונה החדש - SARS Corona virus (Severe acute respiratory syndrome coronavirus-2; SARS-CoV-2), הידוע גם בכינוי Novel coronavirus 2019 (nCoV-2019)."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום ז' בכסלו התש\"ן (5 בדצמבר 1989).",
+ "signatures": [
+  "יצחק שמיר ראש הממשלה",
+  "יעקב צור שר הבריאות",
+  "חיים הרצוג נשיא המדינה"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תש\"ן, 17",
+   "title": "חוק ביטוח נפגעי חיסון",
+   "url": "https://fs.knesset.gov.il/12/law/12_lsr_210628.pdf"
+  },
+  {
+   "citation": "תשפ\"ג, 17",
+   "title": "חוק לעניין ועדות הכנסת (תיקוני חקיקה והוראת שעה)",
+   "url": "https://fs.knesset.gov.il/25/law/25_lsr_1783627.pdf"
+  },
+  {
+   "citation": "ק\"ת תשנ\"ה, 657",
+   "title": "שינוי התוספת לחוק"
+  },
+  {
+   "citation": "תשפ\"א, 1825",
+   "title": "שינוי התוספת לחוק"
+  },
+  {
+   "citation": "תשפ\"ג, 1042",
+   "title": "תיקון התוספת לחוק"
+  }
+ ],
+ "pending": [
+  {
+   "citation": "2021-10-12",
+   "title": "חוק לעניין ועדות הכנסת (תיקוני חקיקה והוראת שעה), התשפ\"ב-2021"
+  }
+ ],
+ "schema_version": 1
+}

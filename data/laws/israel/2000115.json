@@ -1,0 +1,170 @@
+{
+ "id": "2000115",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק ביטול עונש מלקות, תש\"י-1950",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%99%D7%98%D7%95%D7%9C_%D7%A2%D7%95%D7%A0%D7%A9_%D7%9E%D7%9C%D7%A7%D7%95%D7%AA",
+  "revision": "2972383",
+  "revised_at": "2026-01-02T08:42:37Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "148268"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "ביטול עונש מלקות"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "לא יהא עונש מלקות במדינה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "ביטולי הוראות חוק"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בטלים -"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A0%D7%95%D7%A2%D7%A8_(%D7%A9%D7%A4%D7%99%D7%98%D7%94,_%D7%A2%D7%A0%D7%99%D7%A9%D7%94_%D7%95%D7%93%D7%A8%D7%9B%D7%99_%D7%98%D7%99%D7%A4%D7%95%D7%9C)",
+         "runs": [
+          {
+           "text": "בפקודת העבריינים הצעירים, 1937"
+          }
+         ]
+        },
+        {
+         "text": ";"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%94%D7%92%D7%A0%D7%94_(%D7%A9%D7%A2%D7%AA_%D7%97%D7%99%D7%A8%D7%95%D7%9D)",
+         "runs": [
+          {
+           "text": "בתקנות ההגנה (שעת חירום), 1945"
+          }
+         ]
+        },
+        {
+         "text": ";"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ג)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%91%D7%AA%D7%99_%D7%94%D7%A1%D7%95%D7%94%D7%A8",
+         "runs": [
+          {
+           "text": "בפקודת בתי-הסוהר, 1946"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "ביצוע"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שר המשפטים ממונה על ביצוע חוק זה."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום י\"א באב תש\"י (25 ביולי 1950).",
+ "signatures": [
+  "דוד בן-גוריון, ראש הממשלה",
+  "פנחס רוזן, שר המשפטים",
+  "יוסף שפרינצק, יושב ראש הכנסת, ממלא מקום נשיא המדינה"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תש\"י, 261",
+   "title": "חוק ביטול עונש מלקות",
+   "url": "https://fs.knesset.gov.il/1/law/1_lsr_209230.pdf"
+  }
+ ],
+ "schema_version": 1
+}

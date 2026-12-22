@@ -1,0 +1,176 @@
+{
+ "id": "2000102",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק אמנת החברה הבינלאומית למימון, תשט״ז–1956",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%90%D7%9E%D7%A0%D7%AA_%D7%94%D7%97%D7%91%D7%A8%D7%94_%D7%94%D7%91%D7%99%D7%A0%D7%9C%D7%90%D7%95%D7%9E%D7%99%D7%AA_%D7%9C%D7%9E%D7%99%D7%9E%D7%95%D7%9F",
+  "revision": "2935186",
+  "revised_at": "2025-05-27T16:11:47Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "2024675"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "הגדרות"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בחוק זה –"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "”אמנת החברה” – פרקי ההסכם לכינון החברה הבינלאומית למימון (להלן – החברה)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "תשלומים לחברה"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שר האוצר מורשה בזה לשלם בשם המדינה לחברה את הסכומים שיש לשלמם על פי אמנת החברה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "ייצוג בפני החברה"
+    }
+   ],
+   "amended_by": "תשע״ח",
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שר האוצר ייצג את המדינה בכל ענין הנוגע לחברוּת המדינה בחברה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "ביצוע ותקנות"
+    }
+   ],
+   "amended_by": "תשט\"ז",
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שר האוצר ממונה על ביצוע חוק זה, והוא יתקין תקנות בכל ענין הנוגע לביצוען של הוראות אמנת החברה ולמילוי התחייבויותיה של המדינה על פיהן; ובמיוחד בדבר מעמדם, חסינויותיהם וזכויות היתר של החברה ושל נגידיה, מנהליה, חליפיהם, פקידיה ועובדיה."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "פורסמו "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%90%D7%9E%D7%A0%D7%AA_%D7%94%D7%97%D7%91%D7%A8%D7%94_%D7%94%D7%91%D7%99%D7%A0%D7%9C%D7%90%D7%95%D7%9E%D7%99%D7%AA_%D7%9C%D7%9E%D7%99%D7%9E%D7%95%D7%9F_(%D7%97%D7%A1%D7%99%D7%A0%D7%95%D7%AA_%D7%95%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA-%D7%99%D7%AA%D7%A8)",
+         "runs": [
+          {
+           "text": "תקנות אמנת החברה הבינלאומית למימון (חסינות וזכויות־יתר), תשי״ז–1956"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "title": [
+    {
+     "text": "תחילה"
+    }
+   ],
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחילתו של חוק זה ביום שאמנת החברה תיחתם בשם מדינת ישראל."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום י\"ז באב תשט״ז (25 ביולי 1956).",
+ "signatures": [
+  "דוד בן-גוריון, ראש הממשלה",
+  "לוי אשכול, שר האוצר",
+  "יצחק בן-צבי, נשיא המדינה"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשט\"ז, 98",
+   "title": "חוק אמנת החברה הבינלאומית למימון",
+   "url": "https://fs.knesset.gov.il/3/law/3_lsr_207912.pdf"
+  },
+  {
+   "citation": "ס\"ח תשט\"ז, VII",
+   "title": "ת\"ט"
+  },
+  {
+   "citation": "תשע\"ח, 664",
+   "title": "חוק אמנות הבנקים הבין-לאומיים לפיתוח (תיקוני חקיקה)",
+   "url": "https://fs.knesset.gov.il/20/law/20_lsr_501303.pdf"
+  }
+ ],
+ "schema_version": 1
+}
