@@ -91,6 +91,29 @@ function LawMetaBubbles() {
   );
 }
 
+// Israeli pages converted from the Knesset PDF of the original enacting bill carry
+// the text as first enacted, NOT the law as it stands today. Say so on every such
+// page until it is replaced by a consolidated text (text_version: consolidated).
+function OriginalTextWarning() {
+  const {frontMatter, metadata} = useDoc();
+  const country = countryForPath(metadata.permalink);
+  if (country?.key !== 'israel' || !frontMatter.law_id) return null;
+  if (frontMatter.text_version === 'consolidated') return null;
+
+  const year = value => (value ? new Date(value).getFullYear() : null);
+  const enacted = year(frontMatter.publication_date);
+  const latest = year(frontMatter.latest_publication_date);
+
+  return (
+    <div className={styles.originalTextWarning} role="note" dir="rtl">
+      <strong>שימו לב: זהו הנוסח המקורי{enacted ? ` משנת ${enacted}` : ''}, ולא הנוסח המעודכן.</strong>{' '}
+      תיקונים שנעשו בחוק מאז חקיקתו אינם כלולים בדף זה
+      {latest && latest !== enacted ? ` (הפרסום האחרון הנוגע לחוק הוא משנת ${latest})` : ''}.
+      {' '}אין להסתמך עליו כעל הדין הקיים.
+    </div>
+  );
+}
+
 function EnglandMetaBubbles() {
   const {metadata} = useDoc();
   const country = countryForPath(metadata.permalink);
@@ -140,6 +163,7 @@ export default function DocItemContentWrapper(props) {
     <>
       <LawSeoHead />
       <LawMetaBubbles />
+      <OriginalTextWarning />
       <EnglandMetaBubbles />
       <Content {...props} />
       <OglAttribution />

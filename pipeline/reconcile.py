@@ -115,7 +115,7 @@ def build_seo_description(title: str, pub_date: str, law_validity: str | None) -
     year_part = f" ({year})" if year else ""
     return (
         f'{title}{year_part} — חוק ישראלי, {status}. '
-        "הטקסט המלא, מסעיף לסעיף עם קישורים פנימיים, לקריאה חינם ב-Codex Civica."
+        "הנוסח המקורי כפי שנחקק, ללא תיקונים מאוחרים, מסעיף לסעיף עם קישורים פנימיים, לקריאה חינם ב-Codex Civica."
     )
 
 
