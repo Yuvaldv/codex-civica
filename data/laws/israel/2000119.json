@@ -197,7 +197,7 @@
        "runs": [
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%92%D7%99%D7%9C_%D7%94%D7%A0%D7%99%D7%A9%D7%95%D7%90%D7%99%D7%9F",
+         "law": "2000145",
          "runs": [
           {
            "text": "חוק גיל הנישואין, התש\"י-1950"
@@ -403,7 +403,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%AA%D7%A8%D7%95%D7%9E%D7%AA_%D7%91%D7%99%D7%A6%D7%99%D7%95%D7%AA",
+       "law": "2000031",
+       "section": "section-36",
        "runs": [
         {
          "text": "סעיף 36 לחוק תרומת ביציות, התש\"ע-2010"
@@ -580,7 +581,7 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%95%D7%A8%D7%A8%D7%95%D7%AA",
+           "law": "2000186",
            "runs": [
             {
              "text": "חוק הבוררות, התשכ\"ח-1968"
@@ -708,7 +709,7 @@
          "runs": [
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%92%D7%99%D7%9C_%D7%94%D7%A0%D7%99%D7%A9%D7%95%D7%90%D7%99%D7%9F",
+           "law": "2000145",
            "runs": [
             {
              "text": "חוק גיל הנישואין, התש\"י-1950"
@@ -780,7 +781,7 @@
          "runs": [
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%94%D7%92%D7%A0%D7%94_%D7%A2%D7%9C_%D7%97%D7%95%D7%A1%D7%99%D7%9D",
+           "law": "2000248",
            "runs": [
             {
              "text": "חוק ההגנה על חוסים, התשכ\"ו-1966"
@@ -1593,7 +1594,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%92%D7%99%D7%9C_%D7%94%D7%A0%D7%99%D7%A9%D7%95%D7%90%D7%99%D7%9F",
+         "law": "2000145",
          "runs": [
           {
            "text": "בחוק גיל הנישואין, התש\"י-1950"

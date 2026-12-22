@@ -485,7 +485,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%90%D7%96%D7%A0%D7%AA_%D7%A1%D7%AA%D7%A8",
+       "law": "2000169",
+       "section": "section-9א",
        "runs": [
         {
          "text": "סעיף 9א(ג) לחוק האזנת סתר, התשל\"ט-1979"
@@ -515,7 +516,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%90%D7%96%D7%A0%D7%AA_%D7%A1%D7%AA%D7%A8",
+       "law": "2000169",
+       "section": "section-9א",
        "runs": [
         {
          "text": "סעיף 9א(ה) לחוק האזנת סתר"
@@ -536,7 +538,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%90%D7%96%D7%A0%D7%AA_%D7%A1%D7%AA%D7%A8",
+       "law": "2000169",
        "runs": [
         {
          "text": "בחוק האזנת סתר"
@@ -557,7 +559,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%90%D7%96%D7%A0%D7%AA_%D7%A1%D7%AA%D7%A8",
+       "law": "2000169",
+       "section": "section-15",
        "runs": [
         {
          "text": "בסעיף 15 לחוק האזנת סתר"

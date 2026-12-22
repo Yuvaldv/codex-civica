@@ -1,0 +1,184 @@
+{
+ "id": "2000099",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק אמנת הבנק האירופי לשיקום ולפיתוח, התשס״ח–2008",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%90%D7%9E%D7%A0%D7%AA_%D7%94%D7%91%D7%A0%D7%A7_%D7%94%D7%90%D7%99%D7%A8%D7%95%D7%A4%D7%99_%D7%9C%D7%A9%D7%99%D7%A7%D7%95%D7%9D_%D7%95%D7%9C%D7%A4%D7%99%D7%AA%D7%95%D7%97",
+  "revision": "2934481",
+  "revised_at": "2025-05-27T15:41:38Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "2024675"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "הגדרות"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בחוק זה –"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "”אמנת הבנק” – "
+      },
+      {
+       "kind": "link",
+       "url": "http://ec.europa.eu/world/agreements/downloadFile.do?fullText=yes&treatyTransId=1357",
+       "runs": [
+        {
+         "text": "פרקי ההסכם בדבר הקמת הבנק אשר נחתמו בפריס ביום ה׳ בסיוון התש״ן (29 במאי 1990)"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "”הבנק” – "
+      },
+      {
+       "kind": "link",
+       "url": "https://www.ebrd.com/home",
+       "runs": [
+        {
+         "text": "הבנק האירופי לשיקום ולפיתוח (European Bank for Reconstruction and Development)"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "האישיות המשפטית של הבנק"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "לבנק תהיה אישיות משפטית בישראל בהתאם להוראות אמנת הבנק."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2א.",
+   "title": [
+    {
+     "text": "ייצוג"
+    }
+   ],
+   "amended_by": "תשע״ח",
+   "anchor": "section-2א",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שר האוצר ייצג את המדינה בכל עניין הנוגע לחברות המדינה בבנק."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "ביצוע ותקנות"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שר האוצר ממונה על ביצוע חוק זה, והוא רשאי להתקין תקנות בכל הנוגע לביצוען של הוראות אמנת הבנק ולמילוי התחייבויותיה של המדינה על פיהן, לרבות בדבר המעמד, החסינויות וזכויות היתר של הבנק, של נגידיו ומנהליו וחליפיהם, של פקידיו ועובדיו ושל מומחים המבצעים משימות מטעם הבנק."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "פורסמו "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%90%D7%9E%D7%A0%D7%AA_%D7%94%D7%91%D7%A0%D7%A7_%D7%94%D7%90%D7%99%D7%A8%D7%95%D7%A4%D7%99_%D7%9C%D7%A9%D7%99%D7%A7%D7%95%D7%9D_%D7%95%D7%9C%D7%A4%D7%99%D7%AA%D7%95%D7%97_(%D7%A4%D7%A8%D7%99%D7%A9%D7%94_%D7%95%D7%94%D7%A9%D7%A2%D7%99%D7%99%D7%AA_%D7%97%D7%91%D7%A8%D7%95%D7%AA,_%D7%94%D7%A9%D7%A2%D7%99%D7%94_%D7%96%D7%9E%D7%A0%D7%99%D7%AA,_%D7%A1%D7%99%D7%95%D7%9D_%D7%A4%D7%A2%D7%99%D7%9C%D7%95%D7%AA,_%D7%97%D7%A1%D7%99%D7%A0%D7%95%D7%99%D7%95%D7%AA,_%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%99%D7%AA%D7%A8_%D7%95%D7%A4%D7%98%D7%95%D7%A8%D7%99%D7%9D)",
+         "runs": [
+          {
+           "text": "תקנות אמנת הבנק האירופי לשיקום ולפיתוח (פרישה והשעיית חברוּת, השעיה זמנית, סיום פעילות, חסינויות, זכויות יתר ופטורים), התשע\"ג-2013"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "התקבל בכנסת ביום כ״א בסיוון התשס״ח (24 ביוני 2008).",
+ "signatures": [
+  "אהוד אולמרט, ראש הממשלה",
+  "רוני בר־און, שר האוצר",
+  "שמעון פרס, נשיא המדינה",
+  "דליה איציק, יושבת ראש הכנסת"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשס\"ח, 604",
+   "title": "חוק אמנת הבנק האירופי לשיקום ולפיתוח",
+   "url": "https://fs.knesset.gov.il/17/law/17_lsr_300874.pdf"
+  },
+  {
+   "citation": "תשע\"ח, 664",
+   "title": "חוק אמנות הבנקים הבין־לאומיים לפיתוח (תיקוני חקיקה)",
+   "url": "https://fs.knesset.gov.il/20/law/20_lsr_501303.pdf"
+  }
+ ],
+ "schema_version": 1
+}

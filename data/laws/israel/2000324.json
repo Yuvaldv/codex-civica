@@ -542,7 +542,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%92%D7%99%D7%9C_%D7%A4%D7%A8%D7%99%D7%A9%D7%94",
+         "law": "2000147",
          "runs": [
           {
            "text": "בחוק גיל פרישה, התשס\"ד-2004"
@@ -1833,7 +1833,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%90%D7%96%D7%A8%D7%97%D7%95%D7%AA",
+       "law": "2000170",
+       "section": "section-11",
        "runs": [
         {
          "text": "סעיף 11(ח) לחוק האזרחות, התשי״ב–1952"
@@ -7381,7 +7382,7 @@
     },
     {
      "kind": "link",
-     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%93%D7%99%D7%9F_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%99%D7%9D",
+     "law": "2000134",
      "runs": [
       {
        "text": "חוק בתי דין מינהליים"
@@ -7401,7 +7402,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%93%D7%99%D7%9F_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%99%D7%9D",
+       "law": "2000134",
        "runs": [
         {
          "text": "חוק בתי דין מינהליים, התשנ\"ב-1992"
@@ -7512,7 +7513,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%93%D7%99%D7%9F_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%99%D7%9D",
+       "law": "2000134",
+       "section": "section-28",
        "runs": [
         {
          "text": "סעיף 28(ד) ו-(ה) לחוק בתי דין מינהליים"
@@ -7563,7 +7565,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%93%D7%99%D7%9F_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%99%D7%9D",
+       "law": "2000134",
        "runs": [
         {
          "text": "ו-12(א) לחוק בתי דין מינהליים"
@@ -7584,7 +7586,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%93%D7%99%D7%9F_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%99%D7%9D",
+       "law": "2000134",
+       "section": "section-25",
        "runs": [
         {
          "text": "סעיף 25 לחוק בתי דין מינהליים"
@@ -7858,7 +7861,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%93%D7%99%D7%9F_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%99%D7%9D",
+       "law": "2000134",
        "runs": [
         {
          "text": "חוק בתי דין מינהליים, התשנ\"ב-1992"
@@ -8121,7 +8124,7 @@
     },
     {
      "kind": "link",
-     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%93%D7%99%D7%9F_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%99%D7%9D",
+     "law": "2000134",
      "runs": [
       {
        "text": "חוק בתי דין מינהליים"
@@ -8140,7 +8143,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%93%D7%99%D7%9F_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%99%D7%9D",
+       "law": "2000134",
        "runs": [
         {
          "text": "חוק בתי דין מינהליים"
@@ -8253,7 +8256,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%93%D7%99%D7%9F_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%99%D7%9D",
+       "law": "2000134",
+       "section": "section-26",
        "runs": [
         {
          "text": "בסעיף 26(ג) לחוק בתי דין מינהליים"
@@ -8265,7 +8269,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%93%D7%99%D7%9F_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%99%D7%9D",
+       "law": "2000134",
+       "section": "section-24",
        "runs": [
         {
          "text": "סעיף 24 לחוק בתי דין מינהליים"
@@ -8536,7 +8541,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%93%D7%99%D7%9F_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%99%D7%9D",
+       "law": "2000134",
+       "section": "section-33",
        "runs": [
         {
          "text": "סעיף 33 לחוק בתי דין מינהליים"
@@ -9853,7 +9859,8 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%90%D7%96%D7%A8%D7%97%D7%95%D7%AA",
+       "law": "2000170",
+       "section": "section-7",
        "runs": [
         {
          "text": "סעיף 7 לחוק האזרחות, התשי״ב–1952"

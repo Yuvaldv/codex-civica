@@ -1,0 +1,1605 @@
+{
+ "id": "2000268",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק ההסדרים במשק מדינת ישראל (תיקוני חקיקה להשגת יעדי התקציב והמדיניות הכלכלית לשנת התקציב 2000), התש\"ס-2000",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%94%D7%A1%D7%93%D7%A8%D7%99%D7%9D_%D7%91%D7%9E%D7%A9%D7%A7_%D7%9E%D7%93%D7%99%D7%A0%D7%AA_%D7%99%D7%A9%D7%A8%D7%90%D7%9C_(%D7%AA%D7%99%D7%A7%D7%95%D7%A0%D7%99_%D7%97%D7%A7%D7%99%D7%A7%D7%94_%D7%9C%D7%94%D7%A9%D7%92%D7%AA_%D7%99%D7%A2%D7%93%D7%99_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91_%D7%95%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA_%D7%94%D7%9B%D7%9C%D7%9B%D7%9C%D7%99%D7%AA_%D7%9C%D7%A9%D7%A0%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91_2000)",
+  "revision": "2969724",
+  "revised_at": "2025-12-24T08:35:04Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "2002240"
+ },
+ "body": [
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק א': מטרת החוק"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-1"
+  },
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "מטרת החוק"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "חוק זה בא לתקן חוקים שונים, ולקבוע הוראות נוספות, במטרה לאפשר הגברת הצמיחה והתעסוקה, השגת יעדי התקציב, עמידה במגבלת הגירעון לשנת הכספים 2000 והשגת יעדי המדיניות הכלכלית."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ב': ביטוח לאומי"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-2"
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99",
+         "runs": [
+          {
+           "text": "בחוק הביטוח הלאומי [נוסח משולב], התשנ\"ה-1995"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "תחולה"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99",
+       "runs": [
+        {
+         "text": "בחוק הביטוח הלאומי [נוסח משולב], התשנ\"ה-1995"
+        }
+       ]
+      },
+      {
+       "text": " -"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(1)",
+     "runs": [
+      {
+       "text": "הוראות "
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיף 171"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחו "
+      },
+      {
+       "kind": "link",
+       "section": "section-2",
+       "runs": [
+        {
+         "text": "בסעיף 2(2) לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": ", יחולו על מי שהתאריך הקובע, כהגדרתו "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99",
+       "runs": [
+        {
+         "text": "בסעיף 158 לחוק הביטוח הלאומי"
+        }
+       ]
+      },
+      {
+       "text": ", חל לגביו ביום כ\"ד בטבת התש\"ס (2 בינואר 2000) ואילך."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(2)",
+     "runs": [
+      {
+       "text": "הוראות "
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיף 171א"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחו "
+      },
+      {
+       "kind": "link",
+       "section": "section-2",
+       "runs": [
+        {
+         "text": "בסעיף 2(3) לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": ", יחולו על דמי אבטלה שבעד יום כ\"ז באייר התש\"ס (1 ביוני 2000) ואילך."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(3)",
+     "runs": [
+      {
+       "text": "הוראות "
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיף 230א(ב)"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחו "
+      },
+      {
+       "kind": "link",
+       "section": "section-2",
+       "runs": [
+        {
+         "text": "בסעיף 2(6) לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": ", יחולו על מי שנקבע לגביו לראשונה שהוא זכאי לגמלת סיעוד ביום ח' באדר ב' התש\"ס (15 במרס 2000) ואילך."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(4)",
+     "runs": [
+      {
+       "runs": [
+        {
+         "text": "סעיפים 337"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "runs": [
+        {
+         "text": "340"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "runs": [
+        {
+         "text": "342(ג)"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "runs": [
+        {
+         "text": "ולוח י\"א"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחם "
+      },
+      {
+       "runs": [
+        {
+         "text": "בסעיף 2(7), (8), (9) ו-(10) לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": ", יחולו על דמי ביטוח המשתלמים בעד יום התחילה ואילף, ואולם דמי הביטוח החלים על הכנסה העולה על השבר הממוצע כפול ארבע בעד התקופה שמיום התחילה ועד ליום כ\"ז בסיון התש\"ס (30 ביוני 2000), המשתלמים על ידי מבוטח שהוא עובר עצמאי ומבוטח שאינו עובד ואינו עובד עצמאי, ישולמו במועד הקבוע לתשלום דמי הביטוח בעד חודש יוני."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ג': בריאות"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-3"
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%94%D7%A1%D7%93%D7%A8%D7%99%D7%9D_%D7%91%D7%9E%D7%A9%D7%A7_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%AA%D7%99%D7%A7%D7%95%D7%A0%D7%99_%D7%97%D7%A7%D7%99%D7%A7%D7%94_%D7%9C%D7%94%D7%A9%D7%92%D7%AA_%D7%99%D7%A2%D7%93%D7%99_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91_%D7%95%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA_%D7%94%D7%9B%D7%9C%D7%9B%D7%9C%D7%99%D7%AA_%D7%9C%D7%A9%D7%A0%D7%AA_%D7%94%D7%9B%D7%A1%D7%A4%D7%99%D7%9D_1999)",
+         "runs": [
+          {
+           "text": "בחוק ההסדרים במשק המדינה (תיקוני חקיקה להשגת יעדי התקציב והמדיניות הכלכלית לשנת הכספים 1999), התשנ\"ט-1999"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ד': מס הכנסה"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-4"
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+         "runs": [
+          {
+           "text": "בפקודת מס הכנסה"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "title": [
+    {
+     "text": "תחולה"
+    }
+   ],
+   "amended_by": "תש\"ס",
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "הוראות "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+       "runs": [
+        {
+         "text": "סעיף 3(ה3) לפקודת מס הכנסה"
+        }
+       ]
+      },
+      {
+       "text": " (להלן - הפקודה), כנוסחן "
+      },
+      {
+       "kind": "link",
+       "section": "section-5",
+       "runs": [
+        {
+         "text": "בסעיף 5(1) לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": ", יחולו על הפקדות של עמית בקופת גמל לקיצבה שבוצעו אחרי יום תחילתו של חוק זה."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "הוראות "
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיף 9(7א)(ז)(2) לפקודה"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחן "
+      },
+      {
+       "kind": "link",
+       "section": "section-5",
+       "runs": [
+        {
+         "text": "בסעיף 5(2) לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": ", יחולו לגבי סכומים שעמדו בקופת גמל לקיצבה לזכותו של עובד שפרש, שלגביהם תינתן הודעת העובד בעת פרישתו כאמור "
+      },
+      {
+       "runs": [
+        {
+         "text": "בסעיף 9(7א)(ז) לפקודה"
+        }
+       ]
+      },
+      {
+       "text": ", לאחר תחילתו של חוק זה."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ג)",
+     "runs": [
+      {
+       "text": "הוראות "
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיף 39א "
+        },
+        {
+         "kind": "note",
+         "runs": [
+          {
+           "text": "לפקודה"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": ","
+        }
+       ]
+      },
+      {
+       "text": " כנוסחן "
+      },
+      {
+       "kind": "link",
+       "section": "section-5",
+       "runs": [
+        {
+         "text": "בסעיף 5(5) לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": ", יחולו גם על חייל משוחרר ששוחרר לפני יום התחילה, החל ביום התחילה ועד תום עשרים וארבעה חודשים מתום החודש שבו סיים את שירותו הסדיר."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ד)",
+     "runs": [
+      {
+       "text": "הוראות "
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיף 87(ב) לפקודה"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחן "
+      },
+      {
+       "kind": "link",
+       "section": "section-5",
+       "runs": [
+        {
+         "text": "בסעיף 5(6) לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": ", יחולו על הפקדות שבוצעו ביום תחילתו של חוק זה ואילך."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ה': רשויות מקומיות"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-5"
+  },
+  {
+   "kind": "section",
+   "number": "7.",
+   "anchor": "section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA",
+         "runs": [
+          {
+           "text": "בפקודת העיריות"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "8.",
+   "anchor": "section-8",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%95%D7%AA_%D7%94%D7%9E%D7%A7%D7%95%D7%9E%D7%99%D7%95%D7%AA",
+         "runs": [
+          {
+           "text": "בפקודת המועצות המקומיות"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "9.",
+   "anchor": "section-9",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+         "runs": [
+          {
+           "text": "בחוק התכנון והבניה, התשכ\"ה-1965"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "10.",
+   "anchor": "section-10",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "runs": [
+          {
+           "text": "בחוק הרשויות המקומיות (ריבית והפרשי הצמדה על תשלומי חובה), התש\"ם-1980"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "11.",
+   "anchor": "section-11",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A1%D7%93%D7%A8%D7%99%D7%9D_%D7%91%D7%9E%D7%A9%D7%A7_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%AA%D7%99%D7%A7%D7%95%D7%A0%D7%99_%D7%97%D7%A7%D7%99%D7%A7%D7%94_%D7%9C%D7%94%D7%A9%D7%92%D7%AA_%D7%99%D7%A2%D7%93%D7%99_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91)",
+         "runs": [
+          {
+           "text": "בחוק ההסדרים במשק המדינה (תיקוני חקיקה להשגת יעדי התקציב), התשנ\"ג-1992"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "12.",
+   "title": [
+    {
+     "text": "תחילה"
+    }
+   ],
+   "anchor": "section-12",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחילתו של "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA",
+       "runs": [
+        {
+         "text": "סעיף 3(ב) לפקודת העיריות"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחו "
+      },
+      {
+       "kind": "link",
+       "section": "section-7",
+       "runs": [
+        {
+         "text": "בסעיף 7(1) לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": ", ושל "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%95%D7%AA_%D7%94%D7%9E%D7%A7%D7%95%D7%9E%D7%99%D7%95%D7%AA",
+       "runs": [
+        {
+         "text": "סעיף 1(ב) לפקודת המועצות המקומיות"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחו "
+      },
+      {
+       "kind": "link",
+       "section": "section-8",
+       "runs": [
+        {
+         "text": "בסעיף 8(1) לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": ", ביום כ\"ז באייר התש\"ס (1 ביוני 2000)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ו': תשתיות תחבורה ומים"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-6"
+  },
+  {
+   "kind": "section",
+   "number": "13.",
+   "anchor": "section-13",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+         "runs": [
+          {
+           "text": "בפקודת התעבורה, התשכ\"א-1961"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "14.",
+   "anchor": "section-14",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+         "runs": [
+          {
+           "text": "בחוק המים, התשי\"ט-1959"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "15.",
+   "title": [
+    {
+     "text": "תחילה"
+    }
+   ],
+   "anchor": "section-15",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחילתו של "
+      },
+      {
+       "kind": "link",
+       "section": "section-13",
+       "runs": [
+        {
+         "text": "סעיף 13"
+        }
+       ]
+      },
+      {
+       "text": " ביום כ\"ה באדר ב' התש\"ס (1 באפריל 2000)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ז': איכות הסביבה"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-7"
+  },
+  {
+   "kind": "section",
+   "number": "16.",
+   "anchor": "section-16",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000017",
+         "runs": [
+          {
+           "text": "בחוק שמירת הניקיון, התשמ\"ד-1984"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ח': תקשורת"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-8"
+  },
+  {
+   "kind": "section",
+   "number": "17.",
+   "anchor": "section-17",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%A7%D7%A9%D7%95%D7%A8%D7%AA_(%D7%91%D7%96%D7%A7_%D7%95%D7%A9%D7%99%D7%93%D7%95%D7%A8%D7%99%D7%9D)",
+         "runs": [
+          {
+           "text": "בחוק הבזק, התשמ\"ב-1982"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "17א.",
+   "amended_by": "תש\"ס-2, תשס\"א",
+   "anchor": "section-17א",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A8%D7%A9%D7%95%D7%AA_%D7%94%D7%A9%D7%A0%D7%99%D7%94_%D7%9C%D7%98%D7%9C%D7%95%D7%99%D7%96%D7%99%D7%94_%D7%95%D7%A8%D7%93%D7%99%D7%95",
+         "runs": [
+          {
+           "text": "בחוק הרשות השניה לטלוויזיה ורדיו, התש\"ן-1990"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "18.",
+   "title": [
+    {
+     "text": "חובה להתקין תקנות"
+    }
+   ],
+   "anchor": "section-18",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שר התקשורת, באישור ועדת הכלכלה של הכנסת, יתקין תקנות לענין "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%A7%D7%A9%D7%95%D7%A8%D7%AA_(%D7%91%D7%96%D7%A7_%D7%95%D7%A9%D7%99%D7%93%D7%95%D7%A8%D7%99%D7%9D)",
+       "runs": [
+        {
+         "text": "סעיף 6מב לחוק הבזק, התשמ\"ב-1982"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחו "
+      },
+      {
+       "kind": "link",
+       "section": "section-17",
+       "runs": [
+        {
+         "text": "בסעיף 17(10) לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": ", עד יום כ\"ד באדר א' התש\"ס (1 במרס 2000)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ט': בלו על דלק"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-9"
+  },
+  {
+   "kind": "section",
+   "number": "19.",
+   "anchor": "section-19",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000200",
+         "runs": [
+          {
+           "text": "בחוק הבלו על דלק, התשי\"ח-1958"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "20.",
+   "anchor": "section-20",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "runs": [
+          {
+           "text": "בחוק הפעלת רכב (מנועים ודלק), התשכ\"א-1961"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק י': עובדים זרים"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-10"
+  },
+  {
+   "kind": "section",
+   "number": "21.",
+   "anchor": "section-21",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%96%D7%A8%D7%99%D7%9D",
+         "runs": [
+          {
+           "text": "בחוק עובדים זרים (העסקה שלא כדין), התשנ\"א-1991"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "22.",
+   "anchor": "section-22",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2001403",
+         "runs": [
+          {
+           "text": "בחוק שירות התעסוקה, התשי\"ט-1959"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "23.",
+   "anchor": "section-23",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000324",
+         "runs": [
+          {
+           "text": "בחוק הכניסה לישראל, התשי\"ב-1952"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "24.",
+   "title": [
+    {
+     "text": "תחילה"
+    }
+   ],
+   "anchor": "section-24",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "תחילתו של "
+      },
+      {
+       "runs": [
+        {
+         "text": "פרק זה"
+        }
+       ]
+      },
+      {
+       "text": ", למעט הוראות "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%96%D7%A8%D7%99%D7%9D",
+       "runs": [
+        {
+         "text": "סעיף 1יא"
+        }
+       ]
+      },
+      {
+       "text": " כנוסחן "
+      },
+      {
+       "kind": "link",
+       "section": "section-21",
+       "runs": [
+        {
+         "text": "בסעיף 21(4)"
+        }
+       ]
+      },
+      {
+       "text": " והוראות "
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיף 2(א)"
+        }
+       ]
+      },
+      {
+       "text": " כנוסחן "
+      },
+      {
+       "kind": "link",
+       "section": "section-21",
+       "runs": [
+        {
+         "text": "בסעיף 21(6)"
+        }
+       ]
+      },
+      {
+       "text": ", ביום כ\"ח בסיון התש\"ס (1 ביולי 2000)."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "תחילתו של "
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיף 1יא"
+        }
+       ]
+      },
+      {
+       "text": ", ביום ו' בטבת התשס\"א (1 בינואר 2001)."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ג)",
+     "runs": [
+      {
+       "text": "תחילתו של "
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיף 2(א)"
+        }
+       ]
+      },
+      {
+       "text": " ביום כ\"ג בטבת התש\"ס (1 בינואר 2000)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק י\"א: שונות"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-11"
+  },
+  {
+   "kind": "section",
+   "number": "25.",
+   "anchor": "section-25",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A8%D7%A9%D7%95%D7%AA_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99_%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+         "runs": [
+          {
+           "text": "בחוק מינהל מקרקעי ישראל, התש\"ך-1960"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "26.",
+   "anchor": "section-26",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%94%D7%92%D7%91%D7%A8%D7%AA_%D7%94%D7%A6%D7%9E%D7%99%D7%97%D7%94_%D7%95%D7%94%D7%AA%D7%A2%D7%A1%D7%95%D7%A7%D7%94_%D7%95%D7%9C%D7%94%D7%A9%D7%92%D7%AA_%D7%99%D7%A2%D7%93%D7%99_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91_%D7%9C%D7%A9%D7%A0%D7%AA_%D7%94%D7%9B%D7%A1%D7%A4%D7%99%D7%9D_1998_(%D7%AA%D7%99%D7%A7%D7%95%D7%A0%D7%99_%D7%97%D7%A7%D7%99%D7%A7%D7%94)",
+         "runs": [
+          {
+           "text": "בחוק להגברת הצמיחה והתעסוקה ולהשגת יעדי התקציב לשנת 1998 (תיקוני חקיקה), התשנ\"ח-1998"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "27.",
+   "anchor": "section-27",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%97%D7%AA%D7%AA_%D7%94%D7%92%D7%A8%D7%A2%D7%95%D7%9F_%D7%95%D7%94%D7%92%D7%91%D7%9C%D7%AA_%D7%94%D7%94%D7%95%D7%A6%D7%90%D7%94_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91%D7%99%D7%AA",
+         "runs": [
+          {
+           "text": "בחוק הפחתת הגרעון, התשנ\"ב-1992"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "28.",
+   "anchor": "section-28",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+         "runs": [
+          {
+           "text": "בחוק יסודות התקציב, התשמ\"ה-1985"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "29.",
+   "anchor": "section-29",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "runs": [
+          {
+           "text": "בחוק הקולנוע, התשנ\"ט-1999"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "30.",
+   "anchor": "section-30",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%A7%D7%A0%D7%99%D7%9D",
+         "runs": [
+          {
+           "text": "בחוק התקנים, התשי\"ג-1953"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "31.",
+   "anchor": "section-31",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2001403",
+         "runs": [
+          {
+           "text": "בחוק שירות התעסוקה, התשי\"ט-1959"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "32.",
+   "title": [
+    {
+     "text": "תחילה"
+    }
+   ],
+   "anchor": "section-32",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחילתו של חוק זה ביום כ\"ג בטבת התש\"ס (1 בינואר 2000), אלא אם כן נקבע אחרת בחוק זה."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום כ\"א בטבת התש\"ס (30 בדצמבר 1999).",
+ "signatures": [
+  "אהוד ברק, ראש הממשלה",
+  "אברהם (בייגה) שוחט, שר האוצר",
+  "עזר ויצמן, נשיא המדינה",
+  "אברהם בורג, יושב ראש הכנסת"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תש\"ס, 66",
+   "title": "חוק ההסדרים במשק מדינת ישראל (תיקוני חקיקה להשגת יעדי התקציב והמדיניות הכלכלית לשנת התקציב 2000)",
+   "url": "https://fs.knesset.gov.il/15/law/15_lsr_300181.pdf"
+  },
+  {
+   "citation": "ס\"ח תש\"ס, 106",
+   "title": "ת\"ט"
+  },
+  {
+   "citation": "ס\"ח תש\"ס, 140",
+   "title": "תיקון",
+   "url": "https://fs.knesset.gov.il/15/law/15_lsr_300190.pdf"
+  },
+  {
+   "citation": "תשס\"א, 5",
+   "title": "ת\"ט"
+  }
+ ],
+ "schema_version": 1
+}

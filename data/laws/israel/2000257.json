@@ -1,0 +1,221 @@
+{
+ "id": "2000257",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק הסדרים במשק המדינה (יצירת תנאים לצמיחה ולקליטת העליה), התשנ\"א-1991",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A1%D7%93%D7%A8%D7%99%D7%9D_%D7%91%D7%9E%D7%A9%D7%A7_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%99%D7%A6%D7%99%D7%A8%D7%AA_%D7%AA%D7%A0%D7%90%D7%99%D7%9D_%D7%9C%D7%A6%D7%9E%D7%99%D7%97%D7%94_%D7%95%D7%9C%D7%A7%D7%9C%D7%99%D7%98%D7%AA_%D7%94%D7%A2%D7%9C%D7%99%D7%94)",
+  "revision": "2934330",
+  "revised_at": "2025-05-27T15:34:36Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "174421"
+ },
+ "body": [
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק א': הסדרים בעניני עבודה"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-1"
+  },
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "תיקון "
+    },
+    {
+     "kind": "link",
+     "law": "2001403",
+     "runs": [
+      {
+       "text": "חוק שירות התעסוקה"
+      }
+     ]
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2001403",
+         "runs": [
+          {
+           "text": "בחוק שירות התעסוקה, התשי\"ט-1959"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "תיקון "
+    },
+    {
+     "kind": "link",
+     "law": "2000019",
+     "runs": [
+      {
+       "text": "חוק שעות עבודה ומנוחה"
+      }
+     ]
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000019",
+         "runs": [
+          {
+           "text": "בחוק שעות עבודה ומנוחה, התשי\"א-1951"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ב': שונות"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-2"
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "תיקון "
+    },
+    {
+     "kind": "link",
+     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+     "runs": [
+      {
+       "text": "חוק יסודות התקציב"
+      }
+     ]
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91",
+         "runs": [
+          {
+           "text": "בחוק יסודות התקציב, התשמ\"ה-1985"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "אין בהוראות סעיף קטן (א)(1) כדי לפגוע בתקפן של המחאות חוב שהוסכם עליהן לפני תחילתו של חוק זה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "ביטול תקנות שעת חירום"
+    }
+   ],
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תקנות שעת חירום (מיסוי הכנסות פיננסיות מסויימות), התש\"ן-1990 - בטלות מיום התקנתן."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום ו' בניסן התשנ\"א (21 במרס 1991).",
+ "signatures": [
+  "יצחק שמיר ראש הממשלה",
+  "יצחק מודעי שר האוצר",
+  "חיים הרצוג נשיא המדינה",
+  "דב שילנסקי יושב ראש הכנסת"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשנ\"א, 128",
+   "title": "חוק הסדרים במשק המדינה (יצירת תנאים לצמיחה ולקליטת העליה)",
+   "url": "https://fs.knesset.gov.il/12/law/12_lsr_211728.pdf"
+  }
+ ],
+ "schema_version": 1
+}

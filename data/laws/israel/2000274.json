@@ -1,0 +1,4150 @@
+{
+ "id": "2000274",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק הסדרים במשק המדינה (תיקוני חקיקה להשגת יעדי התקציב והמדיניות הכלכלית לשנת הכספים 2006), התשס\"ו-2006",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A1%D7%93%D7%A8%D7%99%D7%9D_%D7%91%D7%9E%D7%A9%D7%A7_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%AA%D7%99%D7%A7%D7%95%D7%A0%D7%99_%D7%97%D7%A7%D7%99%D7%A7%D7%94_%D7%9C%D7%94%D7%A9%D7%92%D7%AA_%D7%99%D7%A2%D7%93%D7%99_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91_%D7%95%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA_%D7%94%D7%9B%D7%9C%D7%9B%D7%9C%D7%99%D7%AA_%D7%9C%D7%A9%D7%A0%D7%AA_%D7%94%D7%9B%D7%A1%D7%A4%D7%99%D7%9D_2006)",
+  "revision": "2968657",
+  "revised_at": "2025-12-17T09:32:39Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "326293"
+ },
+ "body": [
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק א': מטרת החוק"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-1"
+  },
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "מטרה"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "חוק זה בא לתקן חוקים שונים, לדחות את תחילתם של חוקים, לבטל חוקים וכן לקבוע הוראות נוספות במטרה להשיג את יעדי התקציב והמדיניות הכלכלית לשנת הכספים 2006."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ב': ביטוח לאומי"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-2"
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99",
+         "runs": [
+          {
+           "text": "בחוק הביטוח הלאומי [נוסח משולב], התשנ\"ה-1995"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "kind": "link",
+     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99",
+     "runs": [
+      {
+       "text": "חוק הביטוח הלאומי"
+      }
+     ]
+    },
+    {
+     "text": " - תחולה"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "runs": [
+        {
+         "text": "סעיפים 160"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "runs": [
+        {
+         "text": "161"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "runs": [
+        {
+         "text": "173"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99",
+       "runs": [
+        {
+         "text": "ו-174 לחוק הביטוח הלאומי"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחם "
+      },
+      {
+       "kind": "link",
+       "section": "section-2",
+       "runs": [
+        {
+         "text": "בסעיף 2(1) עד (4) לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": ", יחולו לגבי מי שהשתחרר משירות סדיר לפי "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%91%D7%98%D7%97%D7%95%D7%9F",
+       "runs": [
+        {
+         "text": "חוק שירות ביטחון [נוסח משולב], התשמ\"ו-1986"
+        }
+       ]
+      },
+      {
+       "text": ", למעט שירות צבאי לפי התחייבות לשירות קבע, מיום ט\"ו בתמוז התשס\"ז (1 ביולי 2007) ואילך."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "runs": [
+        {
+         "text": "סעיפים 197"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "runs": [
+        {
+         "text": "223"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "runs": [
+        {
+         "text": "351"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "runs": [
+        {
+         "text": "378"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99",
+       "runs": [
+        {
+         "text": "ו-406 לחוק הביטוח הלאומי"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחם "
+      },
+      {
+       "kind": "link",
+       "section": "section-2",
+       "runs": [
+        {
+         "text": "בסעיף 2(5) עד (9) לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": ", יחולו לגבי גמלאות ודמי ביטוח המשתלמים בעד יום ה' בתמוז התשס\"ו (1 ביולי 2006) ואילך."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "runs": [
+          {
+           "text": "בחוק המדיניות הכלכלית לשנת הכספים 2005 (תיקוני חקיקה), התשס\"ה-2005"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ג': מסים"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-3"
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+         "runs": [
+          {
+           "text": "בפקודת מס הכנסה"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "title": [
+    {
+     "text": "ביטול "
+    },
+    {
+     "kind": "link",
+     "url": "https://fs.knesset.gov.il/15/law/15_lsr_300304.pdf",
+     "runs": [
+      {
+       "text": "חוק לתיקון פקודת מס הכנסה (הוראת שעה)"
+      }
+     ]
+    }
+   ],
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://fs.knesset.gov.il/15/law/15_lsr_300304.pdf",
+       "runs": [
+        {
+         "text": "חוק לתיקון פקודת מס הכנסה (הוראת שעה), התשס\"א-2000"
+        }
+       ]
+      },
+      {
+       "text": " - בטל."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7.",
+   "anchor": "section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%9B%D7%A1",
+         "runs": [
+          {
+           "text": "בפקודת המכס"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "8.",
+   "title": [
+    {
+     "kind": "link",
+     "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+     "runs": [
+      {
+       "text": "פקודת מס הכנסה"
+      }
+     ]
+    },
+    {
+     "text": " "
+    },
+    {
+     "kind": "link",
+     "url": "https://fs.knesset.gov.il/15/law/15_lsr_300304.pdf",
+     "runs": [
+      {
+       "text": "וחוק לתיקון פקודת מס הכנסה (הוראת שעה)"
+      }
+     ]
+    },
+    {
+     "text": " - תחילה"
+    }
+   ],
+   "anchor": "section-8",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחילתם של "
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיפים 37"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "runs": [
+        {
+         "text": "57(ב)"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+       "runs": [
+        {
+         "text": "ו-66(ה) לפקודת מס הכנסה"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחם "
+      },
+      {
+       "runs": [
+        {
+         "text": "בסעיף 5(2), (4) ו-(5) לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": ", וביטולו של "
+      },
+      {
+       "kind": "link",
+       "url": "https://fs.knesset.gov.il/15/law/15_lsr_300304.pdf",
+       "runs": [
+        {
+         "text": "חוק לתיקון פקודת מס הכנסה (הוראת שעה), התשס\"א-2000"
+        }
+       ]
+      },
+      {
+       "text": ", כאמור "
+      },
+      {
+       "kind": "link",
+       "section": "section-6",
+       "runs": [
+        {
+         "text": "בסעיף 6 לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": ", ביום א' בטבת התשס\"ו (1 בינואר 2006)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ד': חקלאות"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-4"
+  },
+  {
+   "kind": "section",
+   "number": "9.",
+   "anchor": "section-9",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A4%D7%99%D7%A6%D7%95%D7%99_%D7%A0%D7%A4%D7%92%D7%A2%D7%99_%D7%90%D7%A1%D7%95%D7%9F_%D7%98%D7%91%D7%A2_(%D7%A4%D7%99%D7%A6%D7%95%D7%99_%D7%91%D7%A9%D7%9C_%D7%A0%D7%96%D7%A7%D7%99%D7%9D_%D7%9C%D7%AA%D7%A9%D7%AA%D7%99%D7%95%D7%AA_%D7%9C%D7%97%D7%A7%D7%9C%D7%90%D7%95%D7%AA)",
+         "runs": [
+          {
+           "text": "בחוק פיצוי נפגעי אסון טבע, התשמ\"ט-1989"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "10.",
+   "title": [
+    {
+     "kind": "link",
+     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A4%D7%99%D7%A6%D7%95%D7%99_%D7%A0%D7%A4%D7%92%D7%A2%D7%99_%D7%90%D7%A1%D7%95%D7%9F_%D7%98%D7%91%D7%A2_(%D7%A4%D7%99%D7%A6%D7%95%D7%99_%D7%91%D7%A9%D7%9C_%D7%A0%D7%96%D7%A7%D7%99%D7%9D_%D7%9C%D7%AA%D7%A9%D7%AA%D7%99%D7%95%D7%AA_%D7%9C%D7%97%D7%A7%D7%9C%D7%90%D7%95%D7%AA)",
+     "runs": [
+      {
+       "text": "חוק פיצוי נפגעי אסון טבע"
+      }
+     ]
+    },
+    {
+     "text": " - תחולה"
+    }
+   ],
+   "anchor": "section-10",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A4%D7%99%D7%A6%D7%95%D7%99_%D7%A0%D7%A4%D7%92%D7%A2%D7%99_%D7%90%D7%A1%D7%95%D7%9F_%D7%98%D7%91%D7%A2_(%D7%A4%D7%99%D7%A6%D7%95%D7%99_%D7%91%D7%A9%D7%9C_%D7%A0%D7%96%D7%A7%D7%99%D7%9D_%D7%9C%D7%AA%D7%A9%D7%AA%D7%99%D7%95%D7%AA_%D7%9C%D7%97%D7%A7%D7%9C%D7%90%D7%95%D7%AA)",
+       "runs": [
+        {
+         "text": "חוק פיצוי נפגעי אסון טבע, התשמ\"ט-1989"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחו "
+      },
+      {
+       "kind": "link",
+       "section": "section-9",
+       "runs": [
+        {
+         "text": "בסעיף 9 לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": ", יחול על אסון טבע שאירע לאחר תחילתו של חוק זה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ה': מינהל מקרקעי ישראל"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-5"
+  },
+  {
+   "kind": "section",
+   "number": "11.",
+   "anchor": "section-11",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A8%D7%A9%D7%95%D7%AA_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99_%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+         "runs": [
+          {
+           "text": "בחוק מינהל מקרקעי ישראל, התש\"ך-1960"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "12.",
+   "anchor": "section-12",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99_%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+         "runs": [
+          {
+           "text": "בחוק מקרקעי ישראל, התש\"ך-1960"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ו': בריאות"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-6"
+  },
+  {
+   "kind": "section",
+   "number": "13.",
+   "anchor": "section-13",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000111",
+         "runs": [
+          {
+           "text": "בחוק ביטוח בריאות ממלכתי, התשנ\"ד-1994"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "14.",
+   "title": [
+    {
+     "kind": "link",
+     "law": "2000111",
+     "runs": [
+      {
+       "text": "חוק ביטוח בריאות ממלכתי"
+      }
+     ]
+    },
+    {
+     "text": " - תחילה ותחולה"
+    }
+   ],
+   "anchor": "section-14",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחילתו של "
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיף 18 לחוק ביטוח בריאות"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחו "
+      },
+      {
+       "kind": "link",
+       "section": "section-13",
+       "runs": [
+        {
+         "text": "בסעיף 13 לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": ", ביום ז' באב התשס\"ו (1 באוגוסט 2006), והוא יחול על חישוב שיעור מהסכום לחלוקה, מהיום האמור ואילך."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "15.",
+   "anchor": "section-15",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%95%D7%A7%D7%97%D7%99%D7%9D",
+         "runs": [
+          {
+           "text": "בפקודת הרוקחים [נוסח חדש], התשמ\"א-1981"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "16.",
+   "title": [
+    {
+     "kind": "link",
+     "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%95%D7%A7%D7%97%D7%99%D7%9D",
+     "runs": [
+      {
+       "text": "פקודת הרוקחים"
+      }
+     ]
+    },
+    {
+     "text": " - תחילה"
+    }
+   ],
+   "anchor": "section-16",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחילתו של "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%95%D7%A7%D7%97%D7%99%D7%9D",
+       "runs": [
+        {
+         "text": "סעיף 26(א1) לפקודת הרוקחים"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחו "
+      },
+      {
+       "kind": "link",
+       "section": "section-15",
+       "runs": [
+        {
+         "text": "בסעיף 15 לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": ", ביום תחילתן של תקנות ראשונות שיותקנו לפי "
+      },
+      {
+       "kind": "link",
+       "section": "section-26",
+       "runs": [
+        {
+         "text": "סעיף 26(א1)"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ז': רשויות מקומיות"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-7"
+  },
+  {
+   "kind": "section",
+   "number": "17.",
+   "anchor": "section-17",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000262",
+         "runs": [
+          {
+           "text": "בחוק הסדרים במשק המדינה (תיקוני חקיקה להשגת יעדי התקציב), התשנ\"ג-1992"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "18.",
+   "title": [
+    {
+     "kind": "link",
+     "law": "2000262",
+     "runs": [
+      {
+       "text": "חוק הסדרים במשק המדינה (תיקוני חקיקה להשגת יעדי התקציב), התשנ\"ג-1992"
+      }
+     ]
+    },
+    {
+     "text": " - תחולה"
+    }
+   ],
+   "anchor": "section-18",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "הוראות "
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיפים 7"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "runs": [
+        {
+         "text": "9"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "runs": [
+        {
+         "text": "ו-10 לחוק הסדרים 1992"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחם "
+      },
+      {
+       "runs": [
+        {
+         "text": "בסעיף 17(1), (2) ו-(3) לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": ", יחולו משנת הכספים 2007 ואילך."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "19.",
+   "anchor": "section-19",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A1%D7%93%D7%A8%D7%99%D7%9D_%D7%91%D7%9E%D7%A9%D7%A7_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%90%D7%A8%D7%A0%D7%95%D7%A0%D7%94_%D7%9B%D7%9C%D7%9C%D7%99%D7%AA_%D7%91%D7%A8%D7%A9%D7%95%D7%99%D7%95%D7%AA_%D7%94%D7%9E%D7%A7%D7%95%D7%9E%D7%99%D7%95%D7%AA)",
+         "runs": [
+          {
+           "text": "בתקנות הסדרים במשק המדינה (ארנונה כללית ברשויות המקומיות בשנת 2000), התש\"ס-2000"
+          }
+         ]
+        },
+        {
+         "text": " כהוראת שעה לשנת 2006."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "20.",
+   "anchor": "section-20",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1%D7%99_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%94_%D7%95%D7%9E%D7%A1%D7%99_%D7%94%D7%9E%D7%9E%D7%A9%D7%9C%D7%94_(%D7%A4%D7%98%D7%95%D7%A8%D7%99%D7%9F)",
+         "runs": [
+          {
+           "text": "בפקודת מסי העיריה ומסי הממשלה (פטורין), 1938"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "21.",
+   "anchor": "section-21",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%95%D7%AA",
+         "runs": [
+          {
+           "text": "בפקודת העיריות"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "22.",
+   "anchor": "section-22",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%95%D7%AA_%D7%94%D7%9E%D7%A7%D7%95%D7%9E%D7%99%D7%95%D7%AA",
+         "runs": [
+          {
+           "text": "בפקודת המועצות המקומיות"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "23.",
+   "anchor": "section-23",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1%D7%99%D7%9C%D7%95%D7%AA_%D7%94%D7%91%D7%A8%D7%96%D7%9C",
+         "runs": [
+          {
+           "text": "בפקודת מסילות הברזל [נוסח חדש], התשל\"ב-1972"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ח': רישוי שירותי תעופה"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-8"
+  },
+  {
+   "kind": "section",
+   "number": "24.",
+   "anchor": "section-24",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "runs": [
+          {
+           "text": "בחוק רישוי שירותי התעופה, התשכ\"ג-1963"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ט': הגנת הצרכן"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-9"
+  },
+  {
+   "kind": "section",
+   "number": "25.",
+   "anchor": "section-25",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000237",
+         "runs": [
+          {
+           "text": "בחוק הגנת הצרכן, התשמ\"א-1981"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "26.",
+   "anchor": "section-26",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%95%D7%96%D7%99%D7%9D_%D7%94%D7%90%D7%97%D7%99%D7%93%D7%99%D7%9D",
+         "runs": [
+          {
+           "text": "בחוק החוזים האחידים, התשמ\"ג-1982"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "27.",
+   "anchor": "section-27",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94_%D7%9C%D7%94%D7%A9%D7%9B%D7%9C%D7%94_%D7%92%D7%91%D7%95%D7%94%D7%94",
+         "runs": [
+          {
+           "text": "בחוק המועצה להשכלה גבוהה, התשי\"ח-1958"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "28.",
+   "anchor": "section-28",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "runs": [
+          {
+           "text": "בחוק המתווכים במקרקעין, התשנ\"ו-1996"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "29.",
+   "anchor": "section-29",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99_%D7%AA%D7%99%D7%99%D7%A8%D7%95%D7%AA",
+         "runs": [
+          {
+           "text": "בחוק שירותי תיירות, התשל\"ו-1976"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "30.",
+   "anchor": "section-30",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000291",
+         "runs": [
+          {
+           "text": "בחוק החברות הממשלתיות, התשל\"ה-1975"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק י': תקשורת"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-10"
+  },
+  {
+   "kind": "section",
+   "number": "31.",
+   "anchor": "section-31",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A8%D7%A9%D7%95%D7%AA_%D7%94%D7%A9%D7%A0%D7%99%D7%94_%D7%9C%D7%98%D7%9C%D7%95%D7%99%D7%96%D7%99%D7%94_%D7%95%D7%A8%D7%93%D7%99%D7%95",
+         "runs": [
+          {
+           "text": "בחוק הרשות השניה לטלוויזיה ורדיו, התש\"ן-1990"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "32.",
+   "anchor": "section-32",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "runs": [
+          {
+           "text": "בחוק רשות השידור, התשכ\"ה-1965"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "33.",
+   "title": [
+    {
+     "runs": [
+      {
+       "text": "חוק רשות השידור"
+      }
+     ]
+    },
+    {
+     "text": " - תחילה"
+    }
+   ],
+   "anchor": "section-33",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחילתו של "
+      },
+      {
+       "runs": [
+        {
+         "text": "חוק רשות השידור"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחו "
+      },
+      {
+       "kind": "link",
+       "section": "section-32",
+       "runs": [
+        {
+         "text": "בסעיף 32 לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": ", ביום י\"א בטבת התשס\"ז (1 בינואר 2007)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק י\"א: תכנון ובניה"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-11"
+  },
+  {
+   "kind": "section",
+   "number": "34.",
+   "anchor": "section-34",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+         "runs": [
+          {
+           "text": "בחוק התכנון והבניה, התשכ\"ה-1965"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "35.",
+   "anchor": "section-35",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%A9%D7%A7_%D7%94%D7%92%D7%96_%D7%94%D7%98%D7%91%D7%A2%D7%99",
+         "runs": [
+          {
+           "text": "בחוק משק הגז הטבעי, התשס\"ב-2002"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "36.",
+   "anchor": "section-36",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%9E%D7%A9%D7%A4%D7%98_%D7%9C%D7%A2%D7%A0%D7%99%D7%A0%D7%99%D7%9D_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%99%D7%9D",
+         "runs": [
+          {
+           "text": "בחוק בתי משפט לענינים מינהליים (תיקון מס' 15), התשס\"ה-2005"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "37.",
+   "title": [
+    {
+     "text": "תחילה"
+    }
+   ],
+   "amended_by": "תש\"ע",
+   "anchor": "section-37",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "תחילתם של הסעיפים המפורטים להלן 60 ימים מיום פרסומו של חוק זה:"
+      }
+     ],
+     "children": [
+      {
+       "kind": "paragraph",
+       "number": "(1)",
+       "runs": [
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+         "runs": [
+          {
+           "text": "סעיף 2(ב)(3) לחוק התכנון והבניה"
+          }
+         ]
+        },
+        {
+         "text": ", כנוסחו "
+        },
+        {
+         "kind": "link",
+         "section": "section-34",
+         "runs": [
+          {
+           "text": "בסעיף 34(1) לחוק זה"
+          }
+         ]
+        },
+        {
+         "text": ";"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(2)",
+       "runs": [
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+         "runs": [
+          {
+           "text": "סעיף 61א לחוק התכנון והבניה"
+          }
+         ]
+        },
+        {
+         "text": ", כנוסחו "
+        },
+        {
+         "kind": "link",
+         "section": "section-34",
+         "runs": [
+          {
+           "text": "בסעיף 34(5) לחוק זה"
+          }
+         ]
+        },
+        {
+         "text": ";"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(3)",
+       "runs": [
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+         "runs": [
+          {
+           "text": "סעיף 62א לחוק התכנון והבניה"
+          }
+         ]
+        },
+        {
+         "text": ", כנוסחו "
+        },
+        {
+         "kind": "link",
+         "section": "section-34",
+         "runs": [
+          {
+           "text": "בסעיף 34(6) לחוק זה"
+          }
+         ]
+        },
+        {
+         "text": ";"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(4)",
+       "runs": [
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+         "runs": [
+          {
+           "text": "סעיף 62א1 לחוק התכנון והבניה"
+          }
+         ]
+        },
+        {
+         "text": ", כנוסחו "
+        },
+        {
+         "kind": "link",
+         "section": "section-34",
+         "runs": [
+          {
+           "text": "בסעיף 34(7) לחוק זה"
+          }
+         ]
+        },
+        {
+         "text": ";"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(5)",
+       "runs": [
+        {
+         "runs": [
+          {
+           "text": "סעיפים 6"
+          }
+         ]
+        },
+        {
+         "text": " "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+         "runs": [
+          {
+           "text": "ו-9 לתוספת הראשונה בחוק התכנון והבניה"
+          }
+         ]
+        },
+        {
+         "text": ", כנוסחם "
+        },
+        {
+         "kind": "link",
+         "section": "section-34",
+         "runs": [
+          {
+           "text": "בסעיף 34(9) לחוק זה"
+          }
+         ]
+        },
+        {
+         "text": ";"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(6)",
+       "runs": [
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+         "runs": [
+          {
+           "text": "סעיף 19(ב) לתוספת השלישית בחוק התכנון והבניה"
+          }
+         ]
+        },
+        {
+         "text": ", כנוסחו "
+        },
+        {
+         "kind": "link",
+         "section": "section-34",
+         "runs": [
+          {
+           "text": "בסעיף 34(10) לחוק זה"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "תחילתם של הסעיפים המפורטים להלן ביום י\"א בטבת התשס\"ז (1 בינואר 2007):"
+      }
+     ],
+     "children": [
+      {
+       "kind": "paragraph",
+       "number": "(1)",
+       "runs": [
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+         "runs": [
+          {
+           "text": "סעיף 12א לחוק התכנון והבניה"
+          }
+         ]
+        },
+        {
+         "text": ", כנוסחו "
+        },
+        {
+         "kind": "link",
+         "section": "section-34",
+         "runs": [
+          {
+           "text": "בסעיף 34(2) לחוק זה"
+          }
+         ]
+        },
+        {
+         "text": ";"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(2)",
+       "runs": [
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+         "runs": [
+          {
+           "text": "סעיף 12ב(א) לחוק התכנון והבניה"
+          }
+         ]
+        },
+        {
+         "text": ", כנוסחו "
+        },
+        {
+         "kind": "link",
+         "section": "section-34",
+         "runs": [
+          {
+           "text": "בסעיף 34(3) לחוק זה"
+          }
+         ]
+        },
+        {
+         "text": ";"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(3)",
+       "runs": [
+        {
+         "runs": [
+          {
+           "text": "סעיפים 12ו"
+          }
+         ]
+        },
+        {
+         "text": ", "
+        },
+        {
+         "runs": [
+          {
+           "text": "12ז(2) ו-(3)"
+          }
+         ]
+        },
+        {
+         "text": " "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+         "runs": [
+          {
+           "text": "ו-12ח לחוק התכנון והבניה"
+          }
+         ]
+        },
+        {
+         "text": ", כנוסחם "
+        },
+        {
+         "kind": "link",
+         "section": "section-34",
+         "runs": [
+          {
+           "text": "בסעיף 34(4) לחוק זה"
+          }
+         ]
+        },
+        {
+         "text": ";"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(4)",
+       "runs": [
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+         "runs": [
+          {
+           "text": "סעיף 198 לחוק התכנון והבניה"
+          }
+         ]
+        },
+        {
+         "text": ", כנוסחו "
+        },
+        {
+         "kind": "link",
+         "section": "section-34",
+         "runs": [
+          {
+           "text": "בסעיף 34(8) לחוק זה"
+          }
+         ]
+        },
+        {
+         "text": ";"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(5)",
+       "runs": [
+        {
+         "runs": [
+          {
+           "text": "סעיפים 2"
+          }
+         ]
+        },
+        {
+         "text": " "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%A9%D7%A7_%D7%94%D7%92%D7%96_%D7%94%D7%98%D7%91%D7%A2%D7%99",
+         "runs": [
+          {
+           "text": "ו-26(ג) לחוק משק הגז הטבעי, התשס\"ב-2002"
+          }
+         ]
+        },
+        {
+         "text": ", כנוסחם "
+        },
+        {
+         "kind": "link",
+         "section": "section-35",
+         "runs": [
+          {
+           "text": "בסעיף 35 לחוק זה"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ג)",
+     "runs": [
+      {
+       "text": "תחילתו של "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+       "runs": [
+        {
+         "text": "סעיף 12ז(1) לחוק התכנון והבניה"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחו "
+      },
+      {
+       "kind": "link",
+       "section": "section-34",
+       "runs": [
+        {
+         "text": "בסעיף 34(4) לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": ", ביום תחילתן של ההוראות המנויות "
+      },
+      {
+       "kind": "link",
+       "url": "https://fs.knesset.gov.il/17/law/17_lsr_300885.pdf",
+       "runs": [
+        {
+         "text": "בסעיף 10 לחוק התכנון והבניה (תיקון מס' 84 והוראת שעה), התשס\"ח-2008"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "38.",
+   "title": [
+    {
+     "text": "הוראות מעבר"
+    }
+   ],
+   "anchor": "section-38",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "ערר לפי "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+       "runs": [
+        {
+         "text": "חוק התכנון והבניה"
+        }
+       ]
+      },
+      {
+       "text": ", או ערר או תביעה לפי "
+      },
+      {
+       "runs": [
+        {
+         "text": "חוק משק הגז "
+        },
+        {
+         "kind": "note",
+         "runs": [
+          {
+           "text": "הטבעי"
+          }
+         ]
+        },
+        {
+         "text": ", התשס\"ב-2002"
+        }
+       ]
+      },
+      {
+       "text": ", שענינם פיצויים שהוגש לועדת ערר לפי "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+       "runs": [
+        {
+         "text": "סימן ב'1 "
+        },
+        {
+         "kind": "note",
+         "runs": [
+          {
+           "text": "לפרק ב'"
+          }
+         ]
+        },
+        {
+         "text": " לחוק התכנון והבניה"
+        }
+       ]
+      },
+      {
+       "text": " לפני יום י\"א בטבת התשס\"ז (1 בינואר 2007) ימשיך להידון לפני ועדת הערר כאמור."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "הוראות "
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיפים 61א"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "runs": [
+        {
+         "text": "62א"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+       "runs": [
+        {
+         "text": "62א1 לחוק התכנון והבניה"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "runs": [
+        {
+         "text": "וסעיפים 6"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "runs": [
+        {
+         "text": "ו-9 לתוספת הראשונה בחוק האמור"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחם "
+      },
+      {
+       "runs": [
+        {
+         "text": "בסעיפים 34(5), (6), (7) ו-(9) לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": ", לא יחולו על תכנית שהוגשה למוסד תכנון וטרם אושרה לפני כניסתם לתוקף של הסעיפים האמורים."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק י\"ב: מים"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-12"
+  },
+  {
+   "kind": "section",
+   "number": "39.",
+   "amended_by": "תשס\"ז",
+   "anchor": "section-39",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+         "runs": [
+          {
+           "text": "בחוק המים, התשי\"ט-1959"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "40.",
+   "title": [
+    {
+     "kind": "link",
+     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+     "runs": [
+      {
+       "text": "חוק המים"
+      }
+     ]
+    },
+    {
+     "text": " - הוראת שעה"
+    }
+   ],
+   "anchor": "section-40",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "על אף הוראות "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+       "runs": [
+        {
+         "text": "סעיף 112(א) לחוק המים"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחו "
+      },
+      {
+       "kind": "link",
+       "section": "section-39",
+       "runs": [
+        {
+         "text": "בסעיף 39(70) לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": ", בתקופה שמיום י\"א בטבת התשס\"ז (1 בינואר 2007) עד יום כ\"ח בסיון התשע\"א (30 ביוני 2011), כללים לפי "
+      },
+      {
+       "runs": [
+        {
+         "text": "הסעיף האמור"
+        }
+       ]
+      },
+      {
+       "text": " הקובעים תעריפי מים לשימוש בחקלאות, ייקבעו באישור שר החקלאות ופיתוח הכפר, שר התשתיות הלאומיות ושר האוצר."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "41.",
+   "anchor": "section-41",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000021",
+         "runs": [
+          {
+           "text": "בחוק תאגידי מים וביוב, התשס\"א-2001"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "42.",
+   "title": [
+    {
+     "kind": "link",
+     "law": "2000021",
+     "runs": [
+      {
+       "text": "חוק תאגידי מים וביוב"
+      }
+     ]
+    },
+    {
+     "text": " - תחילה והוראות מעבר"
+    }
+   ],
+   "amended_by": "תשס\"ז, תשס\"ט",
+   "anchor": "section-42",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "תחילתו של "
+      },
+      {
+       "kind": "link",
+       "law": "2000021",
+       "runs": [
+        {
+         "text": "חוק תאגידי מים וביוב"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחו "
+      },
+      {
+       "kind": "link",
+       "section": "section-41",
+       "runs": [
+        {
+         "text": "בסעיף 41 לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": ", למעט הסעיפים המפורטים בסעיפים קטנים (ב) ו-(ה), ביום י\"ב בתשרי התש\"ע (30 בספטמבר 2009)."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "תחילתם של "
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיף 103"
+        }
+       ]
+      },
+      {
+       "text": " וביטול "
+      },
+      {
+       "kind": "link",
+       "law": "2000021",
+       "section": "section-148",
+       "runs": [
+        {
+         "text": "סעיף 148 לחוק תאגידי מים וביוב"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחם "
+      },
+      {
+       "kind": "link",
+       "section": "section-41",
+       "runs": [
+        {
+         "text": "בסעיף 41(34) ו-(43) לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": ", ביום ה' בתמוז התשס\"ו (1 ביולי 2006)."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ג)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ד)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ה)",
+     "runs": [
+      {
+       "text": "תחילתם של "
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיפים 2"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "runs": [
+        {
+         "text": "56(א)"
+        }
+       ]
+      },
+      {
+       "text": ", כותרת "
+      },
+      {
+       "runs": [
+        {
+         "text": "פרק ו'"
+        }
+       ]
+      },
+      {
+       "text": " וכותרת "
+      },
+      {
+       "runs": [
+        {
+         "text": "סימן א' לפרק ו'"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיפים 80"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "runs": [
+        {
+         "text": "81(א)"
+        }
+       ]
+      },
+      {
+       "text": " וביטול "
+      },
+      {
+       "runs": [
+        {
+         "text": "סימנים ב' עד ה' לפרק ו', בחוק תאגידי מים וביוב"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחם "
+      },
+      {
+       "runs": [
+        {
+         "text": "בסעיף 41(1), (20) ו-(29) עד (33) לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": ", ביום י\"א בטבת התשס\"ז (1 בינואר 2007)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "43.",
+   "anchor": "section-43",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "runs": [
+          {
+           "text": "בחוק הפיקוח על קידוחי מים, התשט\"ו-1955"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "44.",
+   "anchor": "section-44",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "runs": [
+          {
+           "text": "בחוק מדידת מים, התשט\"ו-1955"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "45.",
+   "anchor": "section-45",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A0%D7%99%D7%A7%D7%95%D7%96_%D7%95%D7%94%D7%94%D7%92%D7%A0%D7%94_%D7%9E%D7%A4%D7%A0%D7%99_%D7%A9%D7%98%D7%A4%D7%95%D7%A0%D7%95%D7%AA",
+         "runs": [
+          {
+           "text": "בחוק הניקוז וההגנה מפני שטפונות, התשי\"ח-1957"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "46.",
+   "anchor": "section-46",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000291",
+         "runs": [
+          {
+           "text": "בחוק החברות הממשלתיות, התשל\"ה-1975"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "47.",
+   "anchor": "section-47",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000280",
+         "runs": [
+          {
+           "text": "בחוק ההתיישבות החקלאית (סייגים לשימוש בקרקע חקלאית ובמים), התשכ\"ז-1967"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "48.",
+   "anchor": "section-48",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "runs": [
+          {
+           "text": "בחוק רשות נאות מרפא, התשל\"ג-1973"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "49.",
+   "anchor": "section-49",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A8%D7%A9%D7%95%D7%99%D7%95%D7%AA_%D7%A0%D7%97%D7%9C%D7%99%D7%9D_%D7%95%D7%9E%D7%A2%D7%99%D7%99%D7%A0%D7%95%D7%AA",
+         "runs": [
+          {
+           "text": "בחוק רשויות נחלים ומעיינות, התשכ\"ה-1965"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "50.",
+   "anchor": "section-50",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A8%D7%A9%D7%95%D7%99%D7%95%D7%AA_%D7%94%D7%9E%D7%A7%D7%95%D7%9E%D7%99%D7%95%D7%AA_(%D7%91%D7%99%D7%95%D7%91)",
+         "runs": [
+          {
+           "text": "בחוק הרשויות המקומיות (ביוב), התשכ\"ב-1962"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "51.",
+   "anchor": "section-51",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "runs": [
+          {
+           "text": "בחוק למניעת מפגעים סביבתיים (תביעות אזרחיות), התשנ\"ב-1992"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "52.",
+   "anchor": "section-52",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA_%D7%94%D7%A2%D7%9D",
+         "runs": [
+          {
+           "text": "בפקודת בריאות העם, 1940"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "53.",
+   "title": [
+    {
+     "text": "חובת התקנת תקנות"
+    }
+   ],
+   "anchor": "section-53",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "שר החקלאות יתקין תקנות ראשונות לפי "
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיפים 25א"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+       "runs": [
+        {
+         "text": "ו-37(ג) לחוק המים"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחם "
+      },
+      {
+       "kind": "link",
+       "section": "section-39",
+       "runs": [
+        {
+         "text": "בסעיף 39(16) ו-(25) לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": ", בהתאמה, עד יום כ\"ז בסיון התשס\"ח (30 ביוני 2008)."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "שר החקלאות, באישור ועדת הכלכלה של הכנסת, רשאי, בצו, לדחות את המועד האמור בסעיף קטן (א), ובלבד שיביא את הצו לאישור הוועדה עד יום כ\"ה בניסן התשס\"ח (30 באפריל 2008); דחיית המועד תהיה לתקופה או לתקופות שלא יעלו במצטבר על שנה אחת."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "54.",
+   "title": [
+    {
+     "text": "חובת קביעת כללים"
+    }
+   ],
+   "anchor": "section-54",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "מועצת הרשות הממשלתית תקבע כללים ראשונים לפי ההוראות המפורטות להלן עד יום כ\"ז בסיון התשס\"ח (30 ביוני 2008):"
+      }
+     ],
+     "children": [
+      {
+       "kind": "paragraph",
+       "number": "(1)",
+       "runs": [
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+         "runs": [
+          {
+           "text": "סעיף 18 לחוק המים"
+          }
+         ]
+        },
+        {
+         "text": ", כנוסחו "
+        },
+        {
+         "kind": "link",
+         "section": "section-39",
+         "runs": [
+          {
+           "text": "בסעיף 39(4) לחוק זה"
+          }
+         ]
+        },
+        {
+         "text": ";"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(2)",
+       "runs": [
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+         "runs": [
+          {
+           "text": "סעיף 19 לחוק המים"
+          }
+         ]
+        },
+        {
+         "text": ", כנוסחו "
+        },
+        {
+         "kind": "link",
+         "section": "section-39",
+         "runs": [
+          {
+           "text": "בסעיף 39(6) לחוק זה"
+          }
+         ]
+        },
+        {
+         "text": ";"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(3)",
+       "runs": [
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+         "runs": [
+          {
+           "text": "סעיף 24 לחוק המים"
+          }
+         ]
+        },
+        {
+         "text": ", כנוסחו "
+        },
+        {
+         "kind": "link",
+         "section": "section-39",
+         "runs": [
+          {
+           "text": "בסעיף 39(14) לחוק זה"
+          }
+         ]
+        },
+        {
+         "text": ";"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(4)",
+       "runs": [
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+         "runs": [
+          {
+           "text": "סעיף 33 לחוק המים"
+          }
+         ]
+        },
+        {
+         "text": ", כנוסחו "
+        },
+        {
+         "kind": "link",
+         "section": "section-39",
+         "runs": [
+          {
+           "text": "בסעיף 39(21) לחוק זה"
+          }
+         ]
+        },
+        {
+         "text": ";"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(5)",
+       "runs": [
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+         "runs": [
+          {
+           "text": "סעיף 59(א)(2) ו-(ב)(3) לחוק המים"
+          }
+         ]
+        },
+        {
+         "text": ", כנוסחו "
+        },
+        {
+         "kind": "link",
+         "section": "section-39",
+         "runs": [
+          {
+           "text": "בסעיף 39(48) לחוק זה"
+          }
+         ]
+        },
+        {
+         "text": ";"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(6)",
+       "runs": [
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+         "runs": [
+          {
+           "text": "סעיף 97(ג) לחוק המים"
+          }
+         ]
+        },
+        {
+         "text": ", כנוסחו "
+        },
+        {
+         "kind": "link",
+         "section": "section-39",
+         "runs": [
+          {
+           "text": "בסעיף 39(61) לחוק זה"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "מועצת הרשות הממשלתית, באישור ועדת הכלכלה של הכנסת, רשאית לדחות את המועד האמור בסעיף קטן (א) לגבי ההוראות המפורטות בו, כולן או חלקן, ובלבד שמועצת הרשות הממשלתית הגישה לוועדת הכלכלה את בקשתה לדחיית המועד, עד יום כ\"ה בניסן התשס\"ח (30 באפריל 2008); דחיית המועד תהיה לתקופה או לתקופות שלא יעלו במצטבר על שנה אחת."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "55.",
+   "title": [
+    {
+     "runs": [
+      {
+       "text": "פרק י\"ב: מים"
+      }
+     ]
+    },
+    {
+     "text": " - הוראות מעבר"
+    }
+   ],
+   "amended_by": "תשס\"ז, תשס\"ט",
+   "anchor": "section-55",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "כל עוד לא הותקנו תקנות לפי "
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיפים 25א"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+       "runs": [
+        {
+         "text": "ו-37(ג) לחוק המים"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחם "
+      },
+      {
+       "kind": "link",
+       "section": "section-39",
+       "runs": [
+        {
+         "text": "בסעיף 39(16) ו-(25) לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": ", בהתאמה, תיקבע הקצאת המים למטרת חקלאות במסגרת היקף הצריכה המרבית הכוללת שקצבה מועצת הרשות הממשלתית למטרת חקלאות, בידי שר החקלאות, לפי תקנות שהיו בתוקף במועד תחילתו של "
+      },
+      {
+       "runs": [
+        {
+         "text": "פרק זה"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "סמכויות של מנהל הרשות הממשלתית, שעליו להפעילן לפי חוקי המים, כנוסחם "
+      },
+      {
+       "runs": [
+        {
+         "text": "בפרק זה"
+        }
+       ]
+      },
+      {
+       "text": ", ובהתאם לכללים שקבעה מועצת הרשות הממשלתית, יופעלו, כל עוד לא נקבעו כללים כאמור, בהתאם לתקנות באותו ענין, שהיו בתוקף ערב תחילתו של "
+      },
+      {
+       "runs": [
+        {
+         "text": "פרק זה"
+        }
+       ]
+      },
+      {
+       "text": " כאמור "
+      },
+      {
+       "kind": "link",
+       "section": "section-56",
+       "runs": [
+        {
+         "text": "בסעיף 56"
+        }
+       ]
+      },
+      {
+       "text": ", ובהעדר תקנות כאמור - על פי שיקול דעתו, במסגרת הנחיות והוראות מועצת הרשות; מנהל הרשות הממשלתית ידווח למועצת הרשות הממשלתית, באופן שוטף, על הפעלת סמכויותיו לפי סעיף קטן זה בהעדר כללים או תקנות."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ג)",
+     "runs": [
+      {
+       "text": "מי שביום י' בטבת התשס\"ז (31 בדצמבר 2006) היה עובד הסגל המקצועי של הרשות לתאגידים ציבוריים - מים וביוב, כאמור "
+      },
+      {
+       "kind": "link",
+       "law": "2000021",
+       "section": "section-96",
+       "runs": [
+        {
+         "text": "בסעיף 96 לחוק תאגידי מים וביוב"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחו במועד האמור, ימשיכו לחול עליו הוראות "
+      },
+      {
+       "runs": [
+        {
+         "text": "אותו סעיף"
+        }
+       ]
+      },
+      {
+       "text": ", עד תום תקופת החוזה המיוחד כאמור "
+      },
+      {
+       "runs": [
+        {
+         "text": "באותו סעיף"
+        }
+       ]
+      },
+      {
+       "text": ", שנחתם עמו, ושהיה בתוקף באותו מועד."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ד)",
+     "runs": [
+      {
+       "text": "על אף הוראות חוקי המים, כנוסחם "
+      },
+      {
+       "runs": [
+        {
+         "text": "בפרק זה"
+        }
+       ]
+      },
+      {
+       "text": ", פעילות שהיתה נתונה למינהל לפיתוח תשתיות ביוב במשרד התשתיות הלאומיות, או למינהל המים ברשויות המקומיות במשרד הפנים, ערב תחילתו של "
+      },
+      {
+       "runs": [
+        {
+         "text": "פרק זה"
+        }
+       ]
+      },
+      {
+       "text": " כאמור "
+      },
+      {
+       "kind": "link",
+       "section": "section-56",
+       "runs": [
+        {
+         "text": "בסעיף 56"
+        }
+       ]
+      },
+      {
+       "text": ", תמשיך ותבוצע בידי הגופים האמורים עד יום י\"ב בתשרי התש\"ע (30 בספטמבר 2009)."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ה)",
+     "runs": [
+      {
+       "text": "החל ביום י\"א בטבת התשס\"ז (1 בינואר 2007), יראו את תזכיר ההתאגדות של רשות המים הארצית, תקנותיה ותקנונה, כאילו שונתה בהם זכות ההכרעה בכל הנוגע להנהלה ולניהולה של רשות המים הארצית, בהתאם להוראות "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+       "runs": [
+        {
+         "text": "סעיף 47 לחוק המים"
+        }
+       ]
+      },
+      {
+       "text": ", כך שהיא נתונה לשר התשתיות הלאומיות."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ו)",
+     "runs": [
+      {
+       "text": "מועצת הרשות הממשלתית תקבע כללים לחישוב עלות ותעריפים, לפי הוראות "
+      },
+      {
+       "kind": "link",
+       "law": "2000021",
+       "runs": [
+        {
+         "text": "חוק תאגידי מים וביוב"
+        }
+       ]
+      },
+      {
+       "text": ", והיא רשאית להסתמך לענין זה על עבודת ההכנה שנעשתה בידי מועצת הרשות לשירותים ציבוריים עד המועד האמור "
+      },
+      {
+       "kind": "link",
+       "section": "section-42",
+       "runs": [
+        {
+         "text": "בסעיף 42(ה)"
+        }
+       ]
+      },
+      {
+       "text": " לשם קביעתם של כללים כאמור, לרבות על הצעות ועמדות שהובאו לפני מועצת הרשות לשירותים ציבוריים בענינים האמורים, ובכלל זה לפי "
+      },
+      {
+       "kind": "link",
+       "law": "2000021",
+       "section": "section-107",
+       "runs": [
+        {
+         "text": "סעיף 107 לחוק תאגידי מים וביוב"
+        }
+       ]
+      },
+      {
+       "text": ", ויראו הצעות ועמדות כאמור שעליהם הסתמכה מועצת הרשות הממשלתית כאילו הובאו לפניה; מועצת הרשות הממשלתית לא תקבע כללים כאמור לפני יום י\"ג בניסן התשס\"ז (1 באפריל 2007)."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ז)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ח)",
+     "runs": [
+      {
+       "text": "בסעיף זה -"
+      }
+     ],
+     "children": [
+      {
+       "kind": "definition",
+       "runs": [
+        {
+         "text": "\"חוקי המים\" - "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+         "runs": [
+          {
+           "text": "חוק המים"
+          }
+         ]
+        },
+        {
+         "text": ", "
+        },
+        {
+         "kind": "link",
+         "law": "2000021",
+         "runs": [
+          {
+           "text": "חוק תאגידי מים וביוב"
+          }
+         ]
+        },
+        {
+         "text": ", "
+        },
+        {
+         "runs": [
+          {
+           "text": "חוק קידוחי מים"
+          }
+         ]
+        },
+        {
+         "text": ", "
+        },
+        {
+         "runs": [
+          {
+           "text": "חוק מדידת מים"
+          }
+         ]
+        },
+        {
+         "text": ", "
+        },
+        {
+         "runs": [
+          {
+           "text": "חוק הניקוז"
+          }
+         ]
+        },
+        {
+         "text": ";"
+        }
+       ]
+      },
+      {
+       "kind": "definition",
+       "runs": [
+        {
+         "text": "\"מועצת הרשות לשירותים ציבוריים\" - מועצת הרשות לשירותים ציבוריים - מים וביוב, שמונתה לפי "
+        },
+        {
+         "kind": "link",
+         "law": "2000021",
+         "section": "section-82",
+         "runs": [
+          {
+           "text": "סעיף 82 לחוק תאגידי מים וביוב"
+          }
+         ]
+        },
+        {
+         "text": ", כנוסחו ערב תחילתו של "
+        },
+        {
+         "runs": [
+          {
+           "text": "פרק זה"
+          }
+         ]
+        },
+        {
+         "text": " כאמור "
+        },
+        {
+         "kind": "link",
+         "section": "section-56",
+         "runs": [
+          {
+           "text": "בסעיף 56"
+          }
+         ]
+        },
+        {
+         "text": ";"
+        }
+       ]
+      },
+      {
+       "kind": "definition",
+       "runs": [
+        {
+         "text": "\"מנהל הרשות הממשלתית\", \"מועצת הרשות הממשלתית\" - כמשמעותם לפי "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%99%D7%9D",
+         "runs": [
+          {
+           "text": "חוק המים"
+          }
+         ]
+        },
+        {
+         "text": ", כנוסחו "
+        },
+        {
+         "runs": [
+          {
+           "text": "בפרק זה"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "56.",
+   "title": [
+    {
+     "runs": [
+      {
+       "text": "פרק י\"ב: מים"
+      }
+     ]
+    },
+    {
+     "text": " - תחילה"
+    }
+   ],
+   "anchor": "section-56",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחילתו של "
+      },
+      {
+       "runs": [
+        {
+         "text": "פרק זה"
+        }
+       ]
+      },
+      {
+       "text": " ביום י\"א בטבת התשס\"ז (1 בינואר 2007), אלא אם כן נקבע בו אחרת."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק י\"ג: שונות"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-13"
+  },
+  {
+   "kind": "section",
+   "number": "57.",
+   "anchor": "section-57",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2001398",
+         "runs": [
+          {
+           "text": "בחוק שירות הציבור (מתנות), התש\"ם-1979"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "58.",
+   "title": [
+    {
+     "kind": "link",
+     "law": "2001398",
+     "runs": [
+      {
+       "text": "חוק שירות הציבור (מתנות)"
+      }
+     ]
+    },
+    {
+     "text": " - תחילה"
+    }
+   ],
+   "anchor": "section-58",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחילתו של "
+      },
+      {
+       "kind": "link",
+       "law": "2001398",
+       "section": "section-4",
+       "runs": [
+        {
+         "text": "סעיף 4 לחוק שירות הציבור (מתנות), התש\"ם-1979"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחו "
+      },
+      {
+       "kind": "link",
+       "section": "section-57",
+       "runs": [
+        {
+         "text": "בסעיף 57 לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": ", ביום ח' באלול התשס\"ו (1 בספטמבר 2006)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "59.",
+   "anchor": "section-59",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "runs": [
+          {
+           "text": "בחוק הפיקדון על מכלי משקה, התשנ\"ט-1999"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "60.",
+   "anchor": "section-60",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
+         "runs": [
+          {
+           "text": "בחוק חובת המכרזים, התשנ\"ב-1992"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "61.",
+   "title": [
+    {
+     "kind": "link",
+     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
+     "runs": [
+      {
+       "text": "חוק חובת המכרזים"
+      }
+     ]
+    },
+    {
+     "text": " - חובת התקנת תקנות"
+    }
+   ],
+   "anchor": "section-61",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תקנות ראשונות לפי "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
+       "runs": [
+        {
+         "text": "חוק חובת המכרזים"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחו "
+      },
+      {
+       "kind": "link",
+       "section": "section-60",
+       "runs": [
+        {
+         "text": "בסעיף 60 לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": ", לענין עסקאות של מוסד להשכלה גבוהה, יובאו לאישור ועדת החינוך התרבות והספורט של הכנסת בתוך חודשים מיום פרסומו של חוק זה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "62.",
+   "title": [
+    {
+     "kind": "link",
+     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
+     "runs": [
+      {
+       "text": "חוק חובת המכרזים"
+      }
+     ]
+    },
+    {
+     "text": " - תחילה"
+    }
+   ],
+   "anchor": "section-62",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחילתו של "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
+       "runs": [
+        {
+         "text": "סעיף 2(א) לחוק חובת המכרזים"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחו "
+      },
+      {
+       "kind": "link",
+       "section": "section-60",
+       "runs": [
+        {
+         "text": "בסעיף 60(2) לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": ", ביום תחילתן של תקנות שיותקנו לפי "
+      },
+      {
+       "kind": "link",
+       "section": "section-61",
+       "runs": [
+        {
+         "text": "סעיף 61 לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "63.",
+   "anchor": "section-63",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "runs": [
+          {
+           "text": "בחוק סדר הדין הפלילי (חקירת חשודים), התשס\"ב-2002"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "64.",
+   "amended_by": "תשס\"ו",
+   "anchor": "section-64",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A8%D7%A9%D7%95%D7%AA_%D7%94%D7%A1%D7%A4%D7%A0%D7%95%D7%AA_%D7%95%D7%94%D7%A0%D7%9E%D7%9C%D7%99%D7%9D",
+         "runs": [
+          {
+           "text": "בחוק רשות הספנות והנמלים, התשס\"ד-2004"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "65.",
+   "title": [
+    {
+     "kind": "link",
+     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A8%D7%A9%D7%95%D7%AA_%D7%94%D7%A1%D7%A4%D7%A0%D7%95%D7%AA_%D7%95%D7%94%D7%A0%D7%9E%D7%9C%D7%99%D7%9D",
+     "runs": [
+      {
+       "text": "חוק רשות הספנות והנמלים"
+      }
+     ]
+    },
+    {
+     "text": " - תחילה ותחולה"
+    }
+   ],
+   "anchor": "section-65",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחילתו של "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A8%D7%A9%D7%95%D7%AA_%D7%94%D7%A1%D7%A4%D7%A0%D7%95%D7%AA_%D7%95%D7%94%D7%A0%D7%9E%D7%9C%D7%99%D7%9D",
+       "runs": [
+        {
+         "text": "סעיף 49(ט) לחוק רשות הספנות והנמלים, התשס\"ה-2005"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחו "
+      },
+      {
+       "kind": "link",
+       "section": "section-64",
+       "runs": [
+        {
+         "text": "בסעיף 64(1)(ב) לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": ", ביום כ\"א באדר ב' התשס\"ה (1 באפריל 2005), והוא יחול על עדכון של קצבה המשולמת לגמלאי רשות הנמלים בפנסיה תקציבית, כאמור "
+      },
+      {
+       "runs": [
+        {
+         "text": "באותו סעיף"
+        }
+       ]
+      },
+      {
+       "text": ", בעד חודש מרס 2005 ואילך."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "66.",
+   "anchor": "section-66",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%93%D7%A8%D7%9B%D7%99%D7%9D_%D7%95%D7%9E%D7%A1%D7%99%D7%9C%D7%95%D7%AA_%D7%94%D7%91%D7%A8%D7%96%D7%9C_(%D7%94%D7%92%D7%A0%D7%94_%D7%95%D7%A4%D7%99%D7%AA%D7%95%D7%97)",
+         "runs": [
+          {
+           "text": "בפקודת הדרכים ומסילות הברזל (הגנה ופיתוח), 1943"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "67.",
+   "anchor": "section-67",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000270",
+         "runs": [
+          {
+           "text": "בחוק ההסדרים במשק המדינה (תיקוני חקיקה להשגת יעדי התקציב והמדיניות הכלכלית לשנת הכספים 2001), התשס\"א-2001"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "68.",
+   "anchor": "section-68",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000271",
+         "runs": [
+          {
+           "text": "בחוק ההסדרים במשק המדינה (תיקוני חקיקה להשגת יעדי התקציב לשנת 2001) (תיקון, ביטול והתליה של חקיקה שמקורה בהצעות חוק פרטיות), התשס\"א-2001"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "69.",
+   "title": [
+    {
+     "text": "תחילה"
+    }
+   ],
+   "anchor": "section-69",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחילתו של חוק זה ביום ה' בתמוז התשס\"ו (1 ביולי 2006), אלא אם כן נקבע בו אחרת."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "התקבל בכנסת ביום י' בסיון התשס\"ו (6 ביוני 2006).",
+ "signatures": [
+  "אהוד אולמרט ראש הממשלה",
+  "אברהם הירשזון שר האוצר",
+  "משה קצב נשיא המדינה",
+  "דליה איציק יושבת ראש הכנסת"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשס\"ו, 306",
+   "title": "חוק הסדרים במשק המדינה (תיקוני חקיקה להשגת יעדי התקציב והמדיניות הכלכלית לשנת הכספים 2006)",
+   "url": "https://fs.knesset.gov.il/17/law/17_lsr_300065.pdf"
+  },
+  {
+   "citation": "ס\"ח תשס\"ו, 394",
+   "title": "ת\"ט",
+   "url": "https://fs.knesset.gov.il/17/law/17_lsr_300039.pdf"
+  },
+  {
+   "citation": "תשס\"ז, 77",
+   "title": "חוק הסדרים במשק המדינה (תיקוני חקיקה להשגת יעדי התקציב והמדיניות הכלכלית לשנת הכספים 2007)",
+   "url": "https://fs.knesset.gov.il/17/law/17_lsr_300638.pdf"
+  },
+  {
+   "citation": "תשס\"ט, 221",
+   "title": "חוק ההתייעלות הכלכלית (תיקוני חקיקה ליישום התכנית הכלכלית לשנים 2009 ו-2010)",
+   "url": "https://fs.knesset.gov.il/18/law/18_lsr_301061.pdf"
+  },
+  {
+   "citation": "תש\"ע, 232",
+   "title": "תיקון מס' 3",
+   "url": "https://fs.knesset.gov.il/18/law/18_lsr_301077.pdf"
+  }
+ ],
+ "schema_version": 1
+}

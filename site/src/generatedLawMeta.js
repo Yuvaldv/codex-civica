@@ -44,6 +44,35 @@ export const GENERATED_LAW_META = {
       "תעסוקה"
     ]
   },
+  "2000014": {
+    "country": "israel",
+    "year": 2011,
+    "categoryLabel": "Knesset",
+    "categoryLabelHe": "כנסת",
+    "minister": "Knesset",
+    "ministerHe": "הכנסת",
+    "ministerGroupHe": "הכנסת",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "כנסת",
+      "משפט פלילי"
+    ]
+  },
+  "2000015": {
+    "country": "israel",
+    "year": 2001,
+    "categoryLabel": "Real Estate",
+    "categoryLabelHe": "מקרקעין",
+    "minister": "Justice",
+    "ministerHe": "משרד המשפטים",
+    "ministerGroupHe": "משרד המשפטים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "מקרקעין"
+    ]
+  },
   "2000017": {
     "country": "israel",
     "year": 1984,
@@ -58,6 +87,21 @@ export const GENERATED_LAW_META = {
       "הגנת הסביבה"
     ]
   },
+  "2000018": {
+    "country": "israel",
+    "year": 2004,
+    "categoryLabel": "Environment",
+    "categoryLabelHe": "איכות הסביבה",
+    "minister": "Environmental Protection",
+    "ministerHe": "המשרד להגנת הסביבה",
+    "ministerGroupHe": "המשרד להגנת הסביבה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "הגנת הסביבה",
+      "תיירות"
+    ]
+  },
   "2000019": {
     "country": "israel",
     "year": 1951,
@@ -70,6 +114,34 @@ export const GENERATED_LAW_META = {
     "statusHe": "תקף",
     "tags": [
       "תעסוקה"
+    ]
+  },
+  "2000020": {
+    "country": "israel",
+    "year": 2001,
+    "categoryLabel": "Citizenship",
+    "categoryLabelHe": "אזרחות",
+    "minister": "Unknown",
+    "ministerHe": null,
+    "ministerGroupHe": "ללא שיוך",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "אזרחות, תושבות וכניסה לישראל"
+    ]
+  },
+  "2000021": {
+    "country": "israel",
+    "year": 2001,
+    "categoryLabel": "Infrastructure",
+    "categoryLabelHe": "תשתיות",
+    "minister": "Energy",
+    "ministerHe": "משרד האנרגיה",
+    "ministerGroupHe": "משרד האנרגיה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "תשתיות"
     ]
   },
   "2000022": {
@@ -105,6 +177,97 @@ export const GENERATED_LAW_META = {
   "2000024": {
     "country": "israel",
     "year": 1988,
+    "categoryLabel": "Defense",
+    "categoryLabelHe": "ביטחון",
+    "minister": "Defense",
+    "ministerHe": "משרד הביטחון",
+    "ministerGroupHe": "משרד הביטחון",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "ביטחון",
+      "רווחה"
+    ]
+  },
+  "2000026": {
+    "country": "israel",
+    "year": 2006,
+    "categoryLabel": "Civil Law",
+    "categoryLabelHe": "משפט אזרחי",
+    "minister": "Justice",
+    "ministerHe": "משרד המשפטים",
+    "ministerGroupHe": "משרד המשפטים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "משפט אזרחי",
+      "צרכנות"
+    ]
+  },
+  "2000029": {
+    "country": "israel",
+    "year": 2011,
+    "categoryLabel": "Agriculture",
+    "categoryLabelHe": "חקלאות",
+    "minister": "Agriculture",
+    "ministerHe": "משרד החקלאות",
+    "ministerGroupHe": "משרד החקלאות",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "חקלאות"
+    ]
+  },
+  "2000030": {
+    "country": "israel",
+    "year": 2002,
+    "categoryLabel": "Economic Arrangements",
+    "categoryLabelHe": "הסדרים כלכליים",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "חוקי הסדרים",
+      "מסחר ותעשייה",
+      "רווחה",
+      "תעסוקה",
+      "תשתיות"
+    ]
+  },
+  "2000031": {
+    "country": "israel",
+    "year": 2010,
+    "categoryLabel": "Health",
+    "categoryLabelHe": "בריאות",
+    "minister": "Health",
+    "ministerHe": "משרד הבריאות",
+    "ministerGroupHe": "משרד הבריאות",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "בריאות"
+    ]
+  },
+  "2000033": {
+    "country": "israel",
+    "year": 2002,
+    "categoryLabel": "Defense",
+    "categoryLabelHe": "ביטחון",
+    "minister": "Defense",
+    "ministerHe": "משרד הביטחון",
+    "ministerGroupHe": "משרד הביטחון",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "ביטחון",
+      "רווחה"
+    ]
+  },
+  "2000034": {
+    "country": "israel",
+    "year": 2005,
     "categoryLabel": "Defense",
     "categoryLabelHe": "ביטחון",
     "minister": "Defense",
@@ -263,6 +426,20 @@ export const GENERATED_LAW_META = {
       "ראשי המדינה"
     ]
   },
+  "2000051": {
+    "country": "israel",
+    "year": 2014,
+    "categoryLabel": "Basic Laws",
+    "categoryLabelHe": "חוקי יסוד",
+    "minister": "Unknown",
+    "ministerHe": null,
+    "ministerGroupHe": "ללא שיוך",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "חוק-יסוד"
+    ]
+  },
   "2000056": {
     "country": "israel",
     "year": 1985,
@@ -366,6 +543,20 @@ export const GENERATED_LAW_META = {
       "הגנת הסביבה"
     ]
   },
+  "2000078": {
+    "country": "israel",
+    "year": 2008,
+    "categoryLabel": "Sports",
+    "categoryLabelHe": "ספורט",
+    "minister": "Culture & Sport",
+    "ministerHe": "משרד התרבות והספורט",
+    "ministerGroupHe": "משרד התרבות והספורט",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "ספורט"
+    ]
+  },
   "2000080": {
     "country": "israel",
     "year": 1993,
@@ -421,6 +612,21 @@ export const GENERATED_LAW_META = {
     "statusHe": "תקף",
     "tags": [
       "משפט פלילי"
+    ]
+  },
+  "2000085": {
+    "country": "israel",
+    "year": 2000,
+    "categoryLabel": "Civil Law",
+    "categoryLabelHe": "משפט אזרחי",
+    "minister": "Justice",
+    "ministerHe": "משרד המשפטים",
+    "ministerGroupHe": "משרד המשפטים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "משפט אזרחי",
+      "צרכנות"
     ]
   },
   "2000086": {
@@ -482,6 +688,21 @@ export const GENERATED_LAW_META = {
       "תחבורה ובטיחות בדרכים"
     ]
   },
+  "2000092": {
+    "country": "israel",
+    "year": 2007,
+    "categoryLabel": "Education",
+    "categoryLabelHe": "חינוך",
+    "minister": "Education",
+    "ministerHe": "משרד החינוך",
+    "ministerGroupHe": "משרד החינוך",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "חינוך",
+      "מסחר ותעשייה"
+    ]
+  },
   "2000093": {
     "country": "israel",
     "year": 1997,
@@ -495,6 +716,20 @@ export const GENERATED_LAW_META = {
     "tags": [
       "דתות",
       "מועדים"
+    ]
+  },
+  "2000094": {
+    "country": "israel",
+    "year": 2012,
+    "categoryLabel": "Employment",
+    "categoryLabelHe": "תעסוקה",
+    "minister": "Labor",
+    "ministerHe": "משרד העבודה",
+    "ministerGroupHe": "משרד העבודה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "תעסוקה"
     ]
   },
   "2000095": {
@@ -559,6 +794,21 @@ export const GENERATED_LAW_META = {
       "חוץ"
     ]
   },
+  "2000099": {
+    "country": "israel",
+    "year": 2008,
+    "categoryLabel": "Banking & Finance",
+    "categoryLabelHe": "בנקאות וכספים",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "בנקאות וכספים",
+      "חוץ"
+    ]
+  },
   "2000100": {
     "country": "israel",
     "year": 1976,
@@ -605,6 +855,22 @@ export const GENERATED_LAW_META = {
       "חוץ"
     ]
   },
+  "2000103": {
+    "country": "israel",
+    "year": 2004,
+    "categoryLabel": "Defense",
+    "categoryLabelHe": "ביטחון",
+    "minister": "Defense",
+    "ministerHe": "משרד הביטחון",
+    "ministerGroupHe": "משרד הביטחון",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "ביטחון",
+      "חוץ",
+      "רווחה"
+    ]
+  },
   "2000104": {
     "country": "israel",
     "year": 1954,
@@ -617,6 +883,20 @@ export const GENERATED_LAW_META = {
     "statusHe": "תקף",
     "tags": [
       "תעסוקה"
+    ]
+  },
+  "2000105": {
+    "country": "israel",
+    "year": 2005,
+    "categoryLabel": "Education",
+    "categoryLabelHe": "חינוך",
+    "minister": "Education",
+    "ministerHe": "משרד החינוך",
+    "ministerGroupHe": "משרד החינוך",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "חינוך"
     ]
   },
   "2000107": {
@@ -794,6 +1074,146 @@ export const GENERATED_LAW_META = {
       "חקלאות"
     ]
   },
+  "2000121": {
+    "country": "israel",
+    "year": 2009,
+    "categoryLabel": "Heads of State",
+    "categoryLabelHe": "ראשי מדינה",
+    "minister": "Prime Minister's Office",
+    "ministerHe": "משרד ראש הממשלה",
+    "ministerGroupHe": "משרד ראש הממשלה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "ראשי המדינה",
+      "תרבות"
+    ]
+  },
+  "2000122": {
+    "country": "israel",
+    "year": 2005,
+    "categoryLabel": "Immigration",
+    "categoryLabelHe": "עלייה וקליטה",
+    "minister": "Culture & Sport",
+    "ministerHe": "משרד התרבות והספורט",
+    "ministerGroupHe": "משרד התרבות והספורט",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "קליטת עלייה",
+      "תרבות"
+    ]
+  },
+  "2000125": {
+    "country": "israel",
+    "year": 2004,
+    "categoryLabel": "Holidays",
+    "categoryLabelHe": "חגים ומועדים",
+    "minister": "Prime Minister's Office",
+    "ministerHe": "משרד ראש הממשלה",
+    "ministerGroupHe": "משרד ראש הממשלה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "מועדים",
+      "ראשי המדינה",
+      "תרבות"
+    ]
+  },
+  "2000128": {
+    "country": "israel",
+    "year": 2010,
+    "categoryLabel": "Banking & Finance",
+    "categoryLabelHe": "בנקאות וכספים",
+    "minister": "Unknown",
+    "ministerHe": null,
+    "ministerGroupHe": "ללא שיוך",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "בנקאות וכספים"
+    ]
+  },
+  "2000129": {
+    "country": "israel",
+    "year": 2010,
+    "categoryLabel": "Religion",
+    "categoryLabelHe": "דת",
+    "minister": "Justice",
+    "ministerHe": "משרד המשפטים",
+    "ministerGroupHe": "משרד המשפטים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "דתות",
+      "מעמד אישי"
+    ]
+  },
+  "2000130": {
+    "country": "israel",
+    "year": 1956,
+    "categoryLabel": "Religion",
+    "categoryLabelHe": "דת",
+    "minister": "Justice",
+    "ministerHe": "משרד המשפטים",
+    "ministerGroupHe": "משרד המשפטים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "דתות",
+      "מעמד אישי",
+      "ערכאות שיפוטיות",
+      "ראיות וסדרי דין"
+    ]
+  },
+  "2000131": {
+    "country": "israel",
+    "year": 2011,
+    "categoryLabel": "Religion",
+    "categoryLabelHe": "דת",
+    "minister": "Justice",
+    "ministerHe": "משרד המשפטים",
+    "ministerGroupHe": "משרד המשפטים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "דתות",
+      "מעמד אישי",
+      "ערכאות שיפוטיות",
+      "ראיות וסדרי דין"
+    ]
+  },
+  "2000134": {
+    "country": "israel",
+    "year": 1992,
+    "categoryLabel": "Administrative Law",
+    "categoryLabelHe": "דיני מינהל",
+    "minister": "Justice",
+    "ministerHe": "משרד המשפטים",
+    "ministerGroupHe": "משרד המשפטים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "משפט מינהלי",
+      "ערכאות שיפוטיות"
+    ]
+  },
+  "2000135": {
+    "country": "israel",
+    "year": 1995,
+    "categoryLabel": "Religion",
+    "categoryLabelHe": "דת",
+    "minister": "Religious Services",
+    "ministerHe": "המשרד לשירותי דת",
+    "ministerGroupHe": "המשרד לשירותי דת",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "דתות",
+      "מעמד אישי",
+      "ערכאות שיפוטיות"
+    ]
+  },
   "2000136": {
     "country": "israel",
     "year": 1963,
@@ -808,6 +1228,95 @@ export const GENERATED_LAW_META = {
       "דתות",
       "מעמד אישי",
       "ערכאות שיפוטיות"
+    ]
+  },
+  "2000138": {
+    "country": "israel",
+    "year": 2007,
+    "categoryLabel": "Culture",
+    "categoryLabelHe": "תרבות",
+    "minister": "Interior",
+    "ministerHe": "משרד הפנים",
+    "ministerGroupHe": "משרד הפנים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "תרבות"
+    ]
+  },
+  "2000142": {
+    "country": "israel",
+    "year": 1950,
+    "categoryLabel": "Defense",
+    "categoryLabelHe": "ביטחון",
+    "minister": "Defense",
+    "ministerHe": "משרד הביטחון",
+    "ministerGroupHe": "משרד הביטחון",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "ביטחון",
+      "דתות"
+    ]
+  },
+  "2000145": {
+    "country": "israel",
+    "year": 1950,
+    "categoryLabel": "Religion",
+    "categoryLabelHe": "דת",
+    "minister": "Justice",
+    "ministerHe": "משרד המשפטים",
+    "ministerGroupHe": "משרד המשפטים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "דתות",
+      "מעמד אישי"
+    ]
+  },
+  "2000147": {
+    "country": "israel",
+    "year": 2004,
+    "categoryLabel": "Insurance & Pensions",
+    "categoryLabelHe": "פנסיה, ביטוח ושוק ההון",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "פנסיה, ביטוח ושוק ההון",
+      "תעסוקה"
+    ]
+  },
+  "2000152": {
+    "country": "israel",
+    "year": 1958,
+    "categoryLabel": "Corporations",
+    "categoryLabelHe": "תאגידים",
+    "minister": "Justice",
+    "ministerHe": "משרד המשפטים",
+    "ministerGroupHe": "משרד המשפטים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "תאגידים",
+      "תיירות"
+    ]
+  },
+  "2000153": {
+    "country": "israel",
+    "year": 2006,
+    "categoryLabel": "Agriculture",
+    "categoryLabelHe": "חקלאות",
+    "minister": "Agriculture",
+    "ministerHe": "משרד החקלאות",
+    "ministerGroupHe": "משרד החקלאות",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "חקלאות",
+      "תיירות"
     ]
   },
   "2000156": {
@@ -825,6 +1334,282 @@ export const GENERATED_LAW_META = {
       "תיירות"
     ]
   },
+  "2000157": {
+    "country": "israel",
+    "year": 1976,
+    "categoryLabel": "Heads of State",
+    "categoryLabelHe": "ראשי מדינה",
+    "minister": "Prime Minister's Office",
+    "ministerHe": "משרד ראש הממשלה",
+    "ministerGroupHe": "משרד ראש הממשלה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "ראשי המדינה",
+      "תרבות"
+    ]
+  },
+  "2000159": {
+    "country": "israel",
+    "year": 2007,
+    "categoryLabel": "Health",
+    "categoryLabelHe": "בריאות",
+    "minister": "Health",
+    "ministerHe": "משרד הבריאות",
+    "ministerGroupHe": "משרד הבריאות",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "בריאות"
+    ]
+  },
+  "2000160": {
+    "country": "israel",
+    "year": 1998,
+    "categoryLabel": "Employment",
+    "categoryLabelHe": "תעסוקה",
+    "minister": "Labor",
+    "ministerHe": "משרד העבודה",
+    "ministerGroupHe": "משרד העבודה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "תעסוקה"
+    ]
+  },
+  "2000161": {
+    "country": "israel",
+    "year": 1993,
+    "categoryLabel": "Employment",
+    "categoryLabelHe": "תעסוקה",
+    "minister": "Labor",
+    "ministerHe": "משרד העבודה",
+    "ministerGroupHe": "משרד העבודה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "תעסוקה"
+    ]
+  },
+  "2000162": {
+    "country": "israel",
+    "year": 1993,
+    "categoryLabel": "Employment",
+    "categoryLabelHe": "תעסוקה",
+    "minister": "Labor",
+    "ministerHe": "משרד העבודה",
+    "ministerGroupHe": "משרד העבודה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "תעסוקה"
+    ]
+  },
+  "2000163": {
+    "country": "israel",
+    "year": 2000,
+    "categoryLabel": "Employment",
+    "categoryLabelHe": "תעסוקה",
+    "minister": "Labor",
+    "ministerHe": "משרד העבודה",
+    "ministerGroupHe": "משרד העבודה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "תעסוקה"
+    ]
+  },
+  "2000164": {
+    "country": "israel",
+    "year": 1976,
+    "categoryLabel": "Employment",
+    "categoryLabelHe": "תעסוקה",
+    "minister": "Labor",
+    "ministerHe": "משרד העבודה",
+    "ministerGroupHe": "משרד העבודה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "תעסוקה"
+    ]
+  },
+  "2000166": {
+    "country": "israel",
+    "year": 2002,
+    "categoryLabel": "Health",
+    "categoryLabelHe": "בריאות",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "בריאות"
+    ]
+  },
+  "2000169": {
+    "country": "israel",
+    "year": 1979,
+    "categoryLabel": "Defense",
+    "categoryLabelHe": "ביטחון",
+    "minister": "Prime Minister's Office",
+    "ministerHe": "משרד ראש הממשלה",
+    "ministerGroupHe": "משרד ראש הממשלה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "ביטחון",
+      "משפט פלילי"
+    ]
+  },
+  "2000170": {
+    "country": "israel",
+    "year": 1952,
+    "categoryLabel": "Citizenship",
+    "categoryLabelHe": "אזרחות",
+    "minister": "Interior",
+    "ministerHe": "משרד הפנים",
+    "ministerGroupHe": "משרד הפנים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "אזרחות, תושבות וכניסה לישראל"
+    ]
+  },
+  "2000173": {
+    "country": "israel",
+    "year": 1980,
+    "categoryLabel": "Civil Law",
+    "categoryLabelHe": "משפט אזרחי",
+    "minister": "Justice",
+    "ministerHe": "משרד המשפטים",
+    "ministerGroupHe": "משרד המשפטים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "משפט אזרחי",
+      "צרכנות"
+    ]
+  },
+  "2000174": {
+    "country": "israel",
+    "year": 2004,
+    "categoryLabel": "Environment",
+    "categoryLabelHe": "איכות הסביבה",
+    "minister": "Transport",
+    "ministerHe": "משרד התחבורה",
+    "ministerGroupHe": "משרד התחבורה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "הגנת הסביבה",
+      "משפט אזרחי"
+    ]
+  },
+  "2000175": {
+    "country": "israel",
+    "year": 1953,
+    "categoryLabel": "Health",
+    "categoryLabelHe": "בריאות",
+    "minister": "Health",
+    "ministerHe": "משרד הבריאות",
+    "ministerGroupHe": "משרד הבריאות",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "בריאות"
+    ]
+  },
+  "2000176": {
+    "country": "israel",
+    "year": 1978,
+    "categoryLabel": "Real Estate",
+    "categoryLabelHe": "מקרקעין",
+    "minister": "Justice",
+    "ministerHe": "משרד המשפטים",
+    "ministerGroupHe": "משרד המשפטים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "מקרקעין",
+      "משפט אזרחי",
+      "ניהול נכסים"
+    ]
+  },
+  "2000177": {
+    "country": "israel",
+    "year": 1961,
+    "categoryLabel": "Education",
+    "categoryLabelHe": "חינוך",
+    "minister": "Science",
+    "ministerHe": "משרד המדע",
+    "ministerGroupHe": "משרד המדע",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "חינוך",
+      "מדע"
+    ]
+  },
+  "2000178": {
+    "country": "israel",
+    "year": 1955,
+    "categoryLabel": "Heads of State",
+    "categoryLabelHe": "ראשי מדינה",
+    "minister": "Prime Minister's Office",
+    "ministerHe": "משרד ראש הממשלה",
+    "ministerGroupHe": "משרד ראש הממשלה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "ראשי המדינה",
+      "תרבות"
+    ]
+  },
+  "2000181": {
+    "country": "israel",
+    "year": 1975,
+    "categoryLabel": "Defense",
+    "categoryLabelHe": "ביטחון",
+    "minister": "Justice",
+    "ministerHe": "משרד המשפטים",
+    "ministerGroupHe": "משרד המשפטים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "ביטחון"
+    ]
+  },
+  "2000186": {
+    "country": "israel",
+    "year": 1968,
+    "categoryLabel": "Civil Law",
+    "categoryLabelHe": "משפט אזרחי",
+    "minister": "Justice",
+    "ministerHe": "משרד המשפטים",
+    "ministerGroupHe": "משרד המשפטים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "משפט אזרחי",
+      "ערכאות שיפוטיות",
+      "ראיות וסדרי דין"
+    ]
+  },
+  "2000188": {
+    "country": "israel",
+    "year": 1959,
+    "categoryLabel": "Elections",
+    "categoryLabelHe": "בחירות",
+    "minister": "Interior",
+    "ministerHe": "משרד הפנים",
+    "ministerGroupHe": "משרד הפנים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "בחירות"
+    ]
+  },
   "2000193": {
     "country": "israel",
     "year": 1980,
@@ -839,6 +1624,271 @@ export const GENERATED_LAW_META = {
       "רווחה"
     ]
   },
+  "2000195": {
+    "country": "israel",
+    "year": 1962,
+    "categoryLabel": "Health",
+    "categoryLabelHe": "בריאות",
+    "minister": "Public Security",
+    "ministerHe": "המשרד לביטחון הפנים",
+    "ministerGroupHe": "המשרד לביטחון הפנים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "בריאות"
+    ]
+  },
+  "2000199": {
+    "country": "israel",
+    "year": 1992,
+    "categoryLabel": "Administrative Law",
+    "categoryLabelHe": "דיני מינהל",
+    "minister": "Justice",
+    "ministerHe": "משרד המשפטים",
+    "ministerGroupHe": "משרד המשפטים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "משפט מינהלי"
+    ]
+  },
+  "2000200": {
+    "country": "israel",
+    "year": 1958,
+    "categoryLabel": "Taxation",
+    "categoryLabelHe": "מיסוי",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "מיסוי"
+    ]
+  },
+  "2000205": {
+    "country": "israel",
+    "year": 1981,
+    "categoryLabel": "Banking & Finance",
+    "categoryLabelHe": "בנקאות וכספים",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "בנקאות וכספים"
+    ]
+  },
+  "2000206": {
+    "country": "israel",
+    "year": 1983,
+    "categoryLabel": "Health",
+    "categoryLabelHe": "בריאות",
+    "minister": "Health",
+    "ministerHe": "משרד הבריאות",
+    "ministerGroupHe": "משרד הבריאות",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "בריאות"
+    ]
+  },
+  "2000207": {
+    "country": "israel",
+    "year": 1983,
+    "categoryLabel": "Health",
+    "categoryLabelHe": "בריאות",
+    "minister": "Health",
+    "ministerHe": "משרד הבריאות",
+    "ministerGroupHe": "משרד הבריאות",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "בריאות"
+    ]
+  },
+  "2000208": {
+    "country": "israel",
+    "year": 2012,
+    "categoryLabel": "Health",
+    "categoryLabelHe": "בריאות",
+    "minister": "Health",
+    "ministerHe": "משרד הבריאות",
+    "ministerGroupHe": "משרד הבריאות",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "בריאות"
+    ]
+  },
+  "2000209": {
+    "country": "israel",
+    "year": 2012,
+    "categoryLabel": "Health",
+    "categoryLabelHe": "בריאות",
+    "minister": "Economy",
+    "ministerHe": "משרד הכלכלה",
+    "ministerGroupHe": "משרד הכלכלה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "בריאות"
+    ]
+  },
+  "2000210": {
+    "country": "israel",
+    "year": 1996,
+    "categoryLabel": "Administrative Law",
+    "categoryLabelHe": "דיני מינהל",
+    "minister": "Justice",
+    "ministerHe": "משרד המשפטים",
+    "ministerGroupHe": "משרד המשפטים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "משפט מינהלי"
+    ]
+  },
+  "2000211": {
+    "country": "israel",
+    "year": 2005,
+    "categoryLabel": "Security",
+    "categoryLabelHe": "ביטחון הציבור",
+    "minister": "Justice",
+    "ministerHe": "משרד המשפטים",
+    "ministerGroupHe": "משרד המשפטים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "ביטחון הפנים",
+      "משפט פלילי"
+    ]
+  },
+  "2000212": {
+    "country": "israel",
+    "year": 2008,
+    "categoryLabel": "Security",
+    "categoryLabelHe": "ביטחון הציבור",
+    "minister": "Public Security",
+    "ministerHe": "המשרד לביטחון הפנים",
+    "ministerGroupHe": "המשרד לביטחון הפנים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "ביטחון הפנים"
+    ]
+  },
+  "2000216": {
+    "country": "israel",
+    "year": 1988,
+    "categoryLabel": "Development & Investment",
+    "categoryLabelHe": "פיתוח והשקעות",
+    "minister": "Agriculture",
+    "ministerHe": "משרד החקלאות",
+    "ministerGroupHe": "משרד החקלאות",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "פיתוח והשקעות"
+    ]
+  },
+  "2000217": {
+    "country": "israel",
+    "year": 2006,
+    "categoryLabel": "Security",
+    "categoryLabelHe": "ביטחון הציבור",
+    "minister": "Public Security",
+    "ministerHe": "המשרד לביטחון הפנים",
+    "ministerGroupHe": "המשרד לביטחון הפנים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "ביטחון הפנים",
+      "משפט פלילי"
+    ]
+  },
+  "2000221": {
+    "country": "israel",
+    "year": 2006,
+    "categoryLabel": "Defense",
+    "categoryLabelHe": "ביטחון",
+    "minister": "Labor",
+    "ministerHe": "משרד העבודה",
+    "ministerGroupHe": "משרד העבודה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "ביטחון",
+      "תעסוקה",
+      "מצב חירום"
+    ]
+  },
+  "2000228": {
+    "country": "israel",
+    "year": 1964,
+    "categoryLabel": "Housing",
+    "categoryLabelHe": "דיור ובנייה",
+    "minister": "Religious Services",
+    "ministerHe": "המשרד לשירותי דת",
+    "ministerGroupHe": "המשרד לשירותי דת",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "בינוי ושיכון",
+      "דתות",
+      "חינוך",
+      "ספורט",
+      "רווחה",
+      "תרבות"
+    ]
+  },
+  "2000232": {
+    "country": "israel",
+    "year": 2011,
+    "categoryLabel": "Environment",
+    "categoryLabelHe": "איכות הסביבה",
+    "minister": "Environmental Protection",
+    "ministerHe": "המשרד להגנת הסביבה",
+    "ministerGroupHe": "המשרד להגנת הסביבה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "הגנת הסביבה",
+      "רשויות מקומיות"
+    ]
+  },
+  "2000235": {
+    "country": "israel",
+    "year": 1956,
+    "categoryLabel": "Environment",
+    "categoryLabelHe": "איכות הסביבה",
+    "minister": "Agriculture",
+    "ministerHe": "משרד החקלאות",
+    "ministerGroupHe": "משרד החקלאות",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "הגנת הסביבה",
+      "חקלאות",
+      "תיירות"
+    ]
+  },
+  "2000237": {
+    "country": "israel",
+    "year": 1981,
+    "categoryLabel": "Commerce & Industry",
+    "categoryLabelHe": "מסחר ותעשייה",
+    "minister": "Economy",
+    "ministerHe": "משרד הכלכלה",
+    "ministerGroupHe": "משרד הכלכלה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "מסחר ותעשייה",
+      "צרכנות"
+    ]
+  },
   "2000238": {
     "country": "israel",
     "year": 1958,
@@ -851,6 +1901,48 @@ export const GENERATED_LAW_META = {
     "statusHe": "תקף",
     "tags": [
       "תעסוקה"
+    ]
+  },
+  "2000239": {
+    "country": "israel",
+    "year": 1974,
+    "categoryLabel": "Culture",
+    "categoryLabelHe": "תרבות",
+    "minister": "Interior",
+    "ministerHe": "משרד הפנים",
+    "ministerGroupHe": "משרד הפנים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "תרבות"
+    ]
+  },
+  "2000240": {
+    "country": "israel",
+    "year": 1949,
+    "categoryLabel": "Culture",
+    "categoryLabelHe": "תרבות",
+    "minister": "Interior",
+    "ministerHe": "משרד הפנים",
+    "ministerGroupHe": "משרד הפנים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "תרבות"
+    ]
+  },
+  "2000241": {
+    "country": "israel",
+    "year": 2012,
+    "categoryLabel": "Welfare",
+    "categoryLabelHe": "רווחה",
+    "minister": "Welfare",
+    "ministerHe": "משרד הרווחה",
+    "ministerGroupHe": "משרד הרווחה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "רווחה"
     ]
   },
   "2000243": {
@@ -869,6 +1961,63 @@ export const GENERATED_LAW_META = {
       "ערכאות שיפוטיות"
     ]
   },
+  "2000244": {
+    "country": "israel",
+    "year": 1952,
+    "categoryLabel": "Citizenship",
+    "categoryLabelHe": "אזרחות",
+    "minister": "Interior",
+    "ministerHe": "משרד הפנים",
+    "ministerGroupHe": "משרד הפנים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "אזרחות, תושבות וכניסה לישראל"
+    ]
+  },
+  "2000245": {
+    "country": "israel",
+    "year": 1966,
+    "categoryLabel": "Environment",
+    "categoryLabelHe": "איכות הסביבה",
+    "minister": "Environmental Protection",
+    "ministerHe": "המשרד להגנת הסביבה",
+    "ministerGroupHe": "המשרד להגנת הסביבה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "הגנת הסביבה",
+      "תחבורה ובטיחות בדרכים"
+    ]
+  },
+  "2000247": {
+    "country": "israel",
+    "year": 1988,
+    "categoryLabel": "Commerce & Industry",
+    "categoryLabelHe": "מסחר ותעשייה",
+    "minister": "Economy",
+    "ministerHe": "משרד הכלכלה",
+    "ministerGroupHe": "משרד הכלכלה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "מסחר ותעשייה"
+    ]
+  },
+  "2000248": {
+    "country": "israel",
+    "year": 1966,
+    "categoryLabel": "Welfare",
+    "categoryLabelHe": "רווחה",
+    "minister": "Welfare",
+    "ministerHe": "משרד הרווחה",
+    "ministerGroupHe": "משרד הרווחה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "רווחה"
+    ]
+  },
   "2000249": {
     "country": "israel",
     "year": 1967,
@@ -884,6 +2033,228 @@ export const GENERATED_LAW_META = {
       "ערכאות שיפוטיות"
     ]
   },
+  "2000251": {
+    "country": "israel",
+    "year": 1999,
+    "categoryLabel": "Banking & Finance",
+    "categoryLabelHe": "בנקאות וכספים",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "בנקאות וכספים"
+    ]
+  },
+  "2000252": {
+    "country": "israel",
+    "year": 2012,
+    "categoryLabel": "Commerce & Industry",
+    "categoryLabelHe": "מסחר ותעשייה",
+    "minister": "Labor",
+    "ministerHe": "משרד העבודה",
+    "ministerGroupHe": "משרד העבודה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "מסחר ותעשייה"
+    ]
+  },
+  "2000253": {
+    "country": "israel",
+    "year": 1954,
+    "categoryLabel": "Foreign Affairs",
+    "categoryLabelHe": "יחסי חוץ",
+    "minister": "Justice",
+    "ministerHe": "משרד המשפטים",
+    "ministerGroupHe": "משרד המשפטים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "חוץ",
+      "משפט פלילי"
+    ]
+  },
+  "2000255": {
+    "country": "israel",
+    "year": 1989,
+    "categoryLabel": "Economic Arrangements",
+    "categoryLabelHe": "הסדרים כלכליים",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "חוקי הסדרים",
+      "תשתיות"
+    ]
+  },
+  "2000257": {
+    "country": "israel",
+    "year": 1991,
+    "categoryLabel": "Economic Arrangements",
+    "categoryLabelHe": "הסדרים כלכליים",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "חוקי הסדרים",
+      "קליטת עלייה"
+    ]
+  },
+  "2000262": {
+    "country": "israel",
+    "year": 1993,
+    "categoryLabel": "Economic Arrangements",
+    "categoryLabelHe": "הסדרים כלכליים",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "חוקי הסדרים",
+      "מיסוי",
+      "רשויות מקומיות"
+    ]
+  },
+  "2000266": {
+    "country": "israel",
+    "year": 1997,
+    "categoryLabel": "Health",
+    "categoryLabelHe": "בריאות",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "בריאות",
+      "חוקי הסדרים"
+    ]
+  },
+  "2000268": {
+    "country": "israel",
+    "year": 2000,
+    "categoryLabel": "Economic Arrangements",
+    "categoryLabelHe": "הסדרים כלכליים",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "חוקי הסדרים"
+    ]
+  },
+  "2000270": {
+    "country": "israel",
+    "year": 2001,
+    "categoryLabel": "Economic Arrangements",
+    "categoryLabelHe": "הסדרים כלכליים",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "חוקי הסדרים",
+      "תשתיות"
+    ]
+  },
+  "2000271": {
+    "country": "israel",
+    "year": 2001,
+    "categoryLabel": "Economic Arrangements",
+    "categoryLabelHe": "הסדרים כלכליים",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "חוקי הסדרים",
+      "רווחה"
+    ]
+  },
+  "2000272": {
+    "country": "israel",
+    "year": 2002,
+    "categoryLabel": "Health",
+    "categoryLabelHe": "בריאות",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "בריאות",
+      "חוקי הסדרים",
+      "תחבורה ובטיחות בדרכים"
+    ]
+  },
+  "2000273": {
+    "country": "israel",
+    "year": 2002,
+    "categoryLabel": "Banking & Finance",
+    "categoryLabelHe": "בנקאות וכספים",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "בנקאות וכספים",
+      "חוקי הסדרים",
+      "מקרקעין"
+    ]
+  },
+  "2000274": {
+    "country": "israel",
+    "year": 2006,
+    "categoryLabel": "Economic Arrangements",
+    "categoryLabelHe": "הסדרים כלכליים",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "חוקי הסדרים"
+    ]
+  },
+  "2000275": {
+    "country": "israel",
+    "year": 2007,
+    "categoryLabel": "Economic Arrangements",
+    "categoryLabelHe": "הסדרים כלכליים",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "חוקי הסדרים"
+    ]
+  },
+  "2000276": {
+    "country": "israel",
+    "year": 2008,
+    "categoryLabel": "Economic Arrangements",
+    "categoryLabelHe": "הסדרים כלכליים",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "חוקי הסדרים"
+    ]
+  },
   "2000278": {
     "country": "israel",
     "year": 1951,
@@ -897,6 +2268,108 @@ export const GENERATED_LAW_META = {
     "tags": [
       "ביטחון",
       "מצב חירום"
+    ]
+  },
+  "2000279": {
+    "country": "israel",
+    "year": 2009,
+    "categoryLabel": "Economic Arrangements",
+    "categoryLabelHe": "הסדרים כלכליים",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "חוקי הסדרים",
+      "מסחר ותעשייה",
+      "פיתוח והשקעות",
+      "תקציב",
+      "תשתיות"
+    ]
+  },
+  "2000280": {
+    "country": "israel",
+    "year": 1967,
+    "categoryLabel": "Agriculture",
+    "categoryLabelHe": "חקלאות",
+    "minister": "Agriculture",
+    "ministerHe": "משרד החקלאות",
+    "ministerGroupHe": "משרד החקלאות",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "חקלאות"
+    ]
+  },
+  "2000281": {
+    "country": "israel",
+    "year": 1958,
+    "categoryLabel": "Civil Law",
+    "categoryLabelHe": "משפט אזרחי",
+    "minister": "Justice",
+    "ministerHe": "משרד המשפטים",
+    "ministerGroupHe": "משרד המשפטים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "משפט אזרחי"
+    ]
+  },
+  "2000282": {
+    "country": "israel",
+    "year": 2002,
+    "categoryLabel": "Employment",
+    "categoryLabelHe": "תעסוקה",
+    "minister": "Labor",
+    "ministerHe": "משרד העבודה",
+    "ministerGroupHe": "משרד העבודה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "תעסוקה"
+    ]
+  },
+  "2000283": {
+    "country": "israel",
+    "year": 2001,
+    "categoryLabel": "Employment",
+    "categoryLabelHe": "תעסוקה",
+    "minister": "Labor",
+    "ministerHe": "משרד העבודה",
+    "ministerGroupHe": "משרד העבודה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "תעסוקה"
+    ]
+  },
+  "2000285": {
+    "country": "israel",
+    "year": 2007,
+    "categoryLabel": "Employment",
+    "categoryLabelHe": "תעסוקה",
+    "minister": "Labor",
+    "ministerHe": "משרד העבודה",
+    "ministerGroupHe": "משרד העבודה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "תעסוקה"
+    ]
+  },
+  "2000286": {
+    "country": "israel",
+    "year": 1996,
+    "categoryLabel": "Religion",
+    "categoryLabelHe": "דת",
+    "minister": "Religious Services",
+    "ministerHe": "המשרד לשירותי דת",
+    "ministerGroupHe": "המשרד לשירותי דת",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "דתות"
     ]
   },
   "2000291": {

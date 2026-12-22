@@ -2882,7 +2882,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%AA%D7%95%D7%91%D7%A2%D7%A0%D7%95%D7%AA_%D7%99%D7%99%D7%A6%D7%95%D7%92%D7%99%D7%95%D7%AA",
+         "law": "2000026",
          "runs": [
           {
            "text": "בחוק תובענות ייצוגיות, התשס\"ו-2006"
@@ -3685,7 +3685,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%93%D7%9E%D7%99_%D7%9E%D7%97%D7%9C%D7%94",
+       "law": "2000164",
+       "section": "section-8",
        "runs": [
         {
          "text": "סעיף 8 לחוק דמי מחלה, התשל\"ו-1976"
