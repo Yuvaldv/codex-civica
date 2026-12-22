@@ -16,10 +16,10 @@ The goal: anyone can find and read any Israeli law in under 30 seconds.
 
 ## Which version of the law is shown
 
-Israeli laws were first converted from the PDF of the original enacting bill, **without later
-amendments**; those pages carry a warning. They are being replaced by consolidated texts from the
-Open Law Book (ספר החוקים הפתוח, CC BY-SA 4.0), see
-[`pipeline/ISRAEL_PIPELINE.md`](pipeline/ISRAEL_PIPELINE.md). UK Acts come from legislation.gov.uk, see
+Israeli laws are consolidated texts, amendments included, from the Open Law Book (ספר החוקים הפתוח,
+CC BY-SA 4.0), see [`pipeline/ISRAEL_PIPELINE.md`](pipeline/ISRAEL_PIPELINE.md). They replaced pages made
+from the PDF of the original enacting bill, which lacked every later amendment; a page made that way
+still gets a warning. UK Acts come from legislation.gov.uk, see
 [`pipeline/UK_PIPELINE.md`](pipeline/UK_PIPELINE.md).
 
 ---

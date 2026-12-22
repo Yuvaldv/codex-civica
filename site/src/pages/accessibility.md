@@ -19,7 +19,7 @@ Codex Civica aims to make legislative text readable and navigable for as many pe
 
 ## Known limitations
 
-- Legal text on this site is reconstructed from scanned/native PDF sources through an automated extraction and OCR pipeline. Some regions of some documents may be marked as uncertain, incompletely structured, or still pending import — this reflects the source material and conversion process, not an accessibility feature.
+- Legal text on this site is converted automatically from the sources credited on each page. Some complex tables may be hard to follow with a screen reader, and pictures in a law are linked rather than shown.
 - Not every law currently on the site has been individually reviewed for reading order, table structure, or alt text on any embedded images.
 - Color contrast and interactive components follow the Docusaurus theme defaults with brand color overrides; these have not been independently audited against WCAG 2.1 AA.
 

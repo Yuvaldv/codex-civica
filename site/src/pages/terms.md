@@ -13,7 +13,7 @@ Codex Civica publishes reformatted, machine-assisted renderings of publicly avai
 
 ## 2. Not legal advice, no guarantee of accuracy
 
-Some texts on this site are derived from public PDF sources through an automated extraction, OCR, and reconciliation pipeline, with conservative but imperfect reconstruction of structure and hierarchy. Israeli laws converted this way show the law as originally enacted, without later amendments, and are marked as such. Other texts are converted from the structured sources credited on each page. Errors, omissions, outdated versions, and regions marked as uncertain may occur.
+The texts on this site are converted automatically from the sources credited on each page. Israeli laws are unofficial consolidated texts, edited by the volunteers of the Open Law Book. Errors, omissions, outdated versions, and regions marked as uncertain may occur.
 
 - Content on this site does **not** constitute legal advice.
 - Content on this site must **not** be relied upon as an authoritative or up-to-date statement of the law.
