@@ -1,0 +1,164 @@
+{
+ "id": "2000594",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק השימוש בתאריך העברי, התשנ\"ח-1998",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A9%D7%99%D7%9E%D7%95%D7%A9_%D7%91%D7%AA%D7%90%D7%A8%D7%99%D7%9A_%D7%94%D7%A2%D7%91%D7%A8%D7%99",
+  "revision": "2934130",
+  "revised_at": "2025-05-27T15:24:57Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "164260"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "הגדרות"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בחוק זה, \"רשות ציבורית\" - המדינה ומוסדותיה, רשות מקומית, מוסד חינוך רשמי כמשמעותו "
+      },
+      {
+       "kind": "link",
+       "law": "2000752",
+       "runs": [
+        {
+         "text": "בחוק לימוד חובה, התש\"ט-1949"
+        }
+       ]
+      },
+      {
+       "text": ", מוסד מוכר להשכלה גבוהה, תאגיד שהוקם בחוק וחברה ממשלתית."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "ציון התאריך העברי"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "התאריך העברי יצוין בכל מכתב רשמי בשפה העברית הנשלח על ידי רשות ציבורית, ובכל הודעה רשמית לציבור בשפה העברית המתפרסמת מטעמה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "ציון התאריך הלועזי"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "התאריך הלועזי יצוין נוסף על התאריך העברי."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "הנחיות מינהליות"
+    }
+   ],
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "רשות ציבורית תקבע הוראות בדבר השימוש בתאריך העברי בהודעות ובמסמכים רשמיים המוצאים על ידה, בהנחיות מינהליות."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "title": [
+    {
+     "text": "תחולה"
+    }
+   ],
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "הוראות חוק זה לא יחולו על רשות מקומית שמרבית תושביה אינם יהודים, ועל מוסד חינוך רשמי ומוסד מוכר להשכלה גבוהה ששפת ההוראה בהם אינה עברית."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "title": [
+    {
+     "text": "תחילה"
+    }
+   ],
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחילתו של חוק זה שישה חודשים מיום פרסומו."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום ה' באב התשנ\"ח (28 ביולי 1998).",
+ "signatures": [
+  "בנימין נתניהו, ראש הממשלה",
+  "עזר וייצמן, נשיא המדינה",
+  "דן תיכון, יושב ראש הכנסת"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשנ\"ח, 312",
+   "title": "חוק השימוש בתאריך העברי",
+   "url": "https://fs.knesset.gov.il/14/law/14_lsr_211542.pdf"
+  }
+ ],
+ "schema_version": 1
+}

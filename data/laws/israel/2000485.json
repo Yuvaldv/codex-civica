@@ -4513,7 +4513,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%A4%D7%A9_%D7%94%D7%9E%D7%99%D7%93%D7%A2",
+         "law": "2000657",
+         "section": "section-9",
          "runs": [
           {
            "text": "בסעיף 9(א) לחוק חופש המידע, התשנ\"ח-1998"
@@ -4525,7 +4526,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%A4%D7%A9_%D7%94%D7%9E%D7%99%D7%93%D7%A2",
+         "law": "2000657",
+         "section": "section-9",
          "runs": [
           {
            "text": "בסעיף 9(ב) לחוק חופש המידע"
@@ -4555,7 +4557,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%A4%D7%A9_%D7%94%D7%9E%D7%99%D7%93%D7%A2",
+         "law": "2000657",
+         "section": "section-9",
          "runs": [
           {
            "text": "סעיף 9 לחוק חופש המידע"
@@ -5114,7 +5117,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%91%D7%AA_%D7%94%D7%9E%D7%9B%D7%A8%D7%96%D7%99%D7%9D",
+       "law": "2000652",
        "runs": [
         {
          "text": "חוק חובת המכרזים, התשנ\"ב-1992"
@@ -7098,6 +7101,9 @@
          "text": "הגשת דוחות רבעוניים כאמור "
         },
         {
+         "kind": "link",
+         "law": "2000650",
+         "section": "section-2",
          "runs": [
           {
            "text": "בסעיף 2 לחוק חובת גילוי לגבי מי שנתמך על ידי ישות מדינית זרה, התשע\"א-2011"

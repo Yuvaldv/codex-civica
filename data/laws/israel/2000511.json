@@ -1,0 +1,878 @@
+{
+ "id": "2000511",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק הצבת מכשירי החייאה במקומות ציבוריים, התשס\"ח-2008",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A6%D7%91%D7%AA_%D7%9E%D7%9B%D7%A9%D7%99%D7%A8%D7%99_%D7%94%D7%97%D7%99%D7%99%D7%90%D7%94_%D7%91%D7%9E%D7%A7%D7%95%D7%9E%D7%95%D7%AA_%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%99%D7%9D",
+  "revision": "2934478",
+  "revised_at": "2025-05-27T15:41:30Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "2199304"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "הגדרות"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בחוק זה -"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"מכשיר החייאה\" - דפיברילטור חיצוני אוטומטי המיועד להסדיר פעילות חשמלית של הלב באמצעות העברת זרם חשמלי ללב, במצבים של הפרעה בתפקוד הלב כתוצאה משיבוש פעילותו, העומד בדרישות שקבע השר, בהסכמת שר הבריאות, ואושר על ידי היחידה לאבזרים ומכשירים רפואיים במשרד הבריאות;"
+      }
+     ],
+     "children": [
+      {
+       "kind": "paragraph",
+       "runs": [
+        {
+         "kind": "note",
+         "runs": [
+          {
+           "text": "פורסמו "
+          },
+          {
+           "kind": "link",
+           "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A6%D7%91%D7%AA_%D7%9E%D7%9B%D7%A9%D7%99%D7%A8%D7%99_%D7%94%D7%97%D7%99%D7%99%D7%90%D7%94_%D7%91%D7%9E%D7%A7%D7%95%D7%9E%D7%95%D7%AA_%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%99%D7%9D",
+           "runs": [
+            {
+             "text": "תקנות הצבת מכשירי החייאה במקומות ציבוריים, התשע\"ד-2014"
+            }
+           ]
+          },
+          {
+           "text": "."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"מקום ציבורי\" - מקום ציבורי המנוי "
+      },
+      {
+       "runs": [
+        {
+         "text": "בתוספת"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"מחזיק מקום ציבורי\" - מי שמחזיק או מפעיל את המקום הציבורי;"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"השר\" - שר התעשיה המסחר והתעסוקה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "הצבת מכשירי החייאה"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "מחזיק מקום ציבורי יציב במקום הציבורי, במקום מרכזי ונגיש, מכשיר החייאה אחד לפחות, וידאג לתקינותו, והכל בהתאם להוראות שקבע השר."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "השר יקבע הוראות לעניין מיקום מכשיר ההחייאה ושילוט במקום הציבורי המפנה למכשיר ההחייאה, והוא רשאי לקבוע לעניין זה הוראות שונות למקומות ציבוריים שונים; כמו כן רשאי השר לקבוע מקומות ציבוריים שלגביהם תהיה חובה להציב יותר ממכשיר החייאה אחד."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "פורסמו "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A6%D7%91%D7%AA_%D7%9E%D7%9B%D7%A9%D7%99%D7%A8%D7%99_%D7%94%D7%97%D7%99%D7%99%D7%90%D7%94_%D7%91%D7%9E%D7%A7%D7%95%D7%9E%D7%95%D7%AA_%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%99%D7%9D",
+         "runs": [
+          {
+           "text": "תקנות הצבת מכשירי החייאה במקומות ציבוריים, התשע\"ד-2014"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "עונשין"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "מחזיק מקום ציבורי שלא הציב מכשיר החייאה או שלא דאג לתקינותו, בניגוד להוראות לפי "
+      },
+      {
+       "kind": "link",
+       "section": "section-2",
+       "runs": [
+        {
+         "text": "סעיף 2"
+        }
+       ]
+      },
+      {
+       "text": ", דינו - קנס כאמור "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "runs": [
+        {
+         "text": "בסעיף 61(א)(1) לחוק העונשין, התשל\"ז-1977"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "דין המדינה"
+    }
+   ],
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "הוראות חוק זה יחולו גם על המדינה, למעט על כוחות הביטחון כמפורט להלן, ואולם הוראות לפי חוק זה ייקבעו בשינויים המחויבים, לעניין -"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(1)",
+     "runs": [
+      {
+       "text": "צבא הגנה לישראל - בפקודות הצבא, כהגדרתן "
+      },
+      {
+       "kind": "link",
+       "law": "2000595",
+       "runs": [
+        {
+         "text": "בחוק השיפוט הצבאי, התשט\"ו-1955"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(2)",
+     "runs": [
+      {
+       "text": "משטרת ישראל - בפקודות משטרת ישראל, כהגדרתן "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94",
+       "runs": [
+        {
+         "text": "בפקודת המשטרה [נוסח חדש], התשל\"א-1971"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(3)",
+     "runs": [
+      {
+       "text": "שירות בתי הסוהר - בפקודות השירות, כהגדרתן "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%91%D7%AA%D7%99_%D7%94%D7%A1%D7%95%D7%94%D7%A8",
+       "runs": [
+        {
+         "text": "בפקודת בתי הסוהר [נוסח חדש], התשל\"ב-1971"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(4)",
+     "runs": [
+      {
+       "text": "יחידות ויחידות סמך של משרד ראש הממשלה או משרד הביטחון, שעיקר פעילותן בתחום ביטחון המדינה - בהוראות פנימיות;"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(5)",
+     "runs": [
+      {
+       "text": "מפעלים הנכללים בצו שהוציא שר הביטחון לפי "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%94%D7%A1%D7%93%D7%A8%D7%AA_%D7%94%D7%91%D7%98%D7%97%D7%95%D7%9F_%D7%91%D7%92%D7%95%D7%A4%D7%99%D7%9D_%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%99%D7%9D",
+       "runs": [
+        {
+         "text": "פרט 3 לתוספת הראשונה בחוק להסדרת הביטחון בגופים ציבוריים, התשנ\"ח-1998"
+        }
+       ]
+      },
+      {
+       "text": " - בהוראות פנימיות."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "title": [
+    {
+     "text": "שינוי "
+    },
+    {
+     "runs": [
+      {
+       "text": "התוספת"
+      }
+     ]
+    }
+   ],
+   "amended_by": "תשפ\"ג",
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "השר, באישור ועדת הבריאות של הכנסת, רשאי, בצו, לשנות את "
+      },
+      {
+       "runs": [
+        {
+         "text": "התוספת"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "title": [
+    {
+     "text": "ביצוע ותקנות"
+    }
+   ],
+   "amended_by": "תשפ\"ג",
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "השר ממונה על ביצוע חוק זה, והוא רשאי, באישור ועדת הבריאות של הכנסת, להתקין תקנות בכל עניין הנוגע לביצועו וכן רשאי הוא למנות מפקחים שיפקחו על ביצועו של חוק זה."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "פורסמו "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A6%D7%91%D7%AA_%D7%9E%D7%9B%D7%A9%D7%99%D7%A8%D7%99_%D7%94%D7%97%D7%99%D7%99%D7%90%D7%94_%D7%91%D7%9E%D7%A7%D7%95%D7%9E%D7%95%D7%AA_%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%99%D7%9D",
+         "runs": [
+          {
+           "text": "תקנות הצבת מכשירי החייאה במקומות ציבוריים, התשע\"ד-2014"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7.",
+   "title": [
+    {
+     "text": "תחילה ותקנות ראשונות"
+    }
+   ],
+   "anchor": "section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "תחילתו של חוק זה ארבעה חודשים מיום תחילתן של התקנות שיותקנו לפי "
+      },
+      {
+       "kind": "link",
+       "section": "section-1",
+       "runs": [
+        {
+         "text": "סעיפים 1"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "runs": [
+        {
+         "text": "ו-2"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "תקנות ראשונות לפי "
+      },
+      {
+       "kind": "link",
+       "section": "section-1",
+       "runs": [
+        {
+         "text": "סעיפים 1"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "runs": [
+        {
+         "text": "ו-2"
+        }
+       ]
+      },
+      {
+       "text": " יובאו לאישור ועדת העבודה הרווחה והבריאות של הכנסת בתוך שישים ימים מיום פרסומו."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "תוספת"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-1"
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "("
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיף 1"
+        }
+       ]
+      },
+      {
+       "text": ")"
+      }
+     ]
+    }
+   ],
+   "level": 3,
+   "anchor": "part-2"
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "ההגדרה \"מקום ציבורי\""
+    }
+   ],
+   "level": 2,
+   "anchor": "part-3"
+  },
+  {
+   "kind": "section",
+   "number": "1.",
+   "anchor": "schedule-1-section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "קניונים הטעונים רישוי לפי "
+      },
+      {
+       "kind": "link",
+       "law": "2001189",
+       "runs": [
+        {
+         "text": "חוק רישוי עסקים, התשכ\"ח-1968"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "anchor": "schedule-1-section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "משרדי ממשלה ורשויות מקומיות שביום שבו מתקיימת בהם קבלת קהל, מבקרים בהם, כרגיל, 500 איש לפחות."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "anchor": "schedule-1-section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שדות תעופה ונמלים."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "anchor": "schedule-1-section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "אוניות המיועדות להשטת 100 נוסעים לפחות ומטוסים שיש בהם 100 מושבים לפחות."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "anchor": "schedule-1-section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחנות מרכזיות כהגדרתן "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+       "runs": [
+        {
+         "text": "בפקודת התעבורה"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "amended_by": "תשפ\"ה",
+   "anchor": "schedule-1-section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "תחנות רכבת שמבקרים בהן, כרגיל, 500 איש לפחות ביום, וכן תחנות רכבת כאמור של רכבת מקומית שנמצאות בתוך מבנה סגור."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "רכבת ארצית המשמשת להסעת נוסעים."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ג)",
+     "runs": [
+      {
+       "text": "בפרט זה, \"רכבת ארצית\" ו\"רכבת מקומית\" - כהגדרתן "
+      },
+      {
+       "runs": [
+        {
+         "text": "בסעיפים 1"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1%D7%99%D7%9C%D7%95%D7%AA_%D7%94%D7%91%D7%A8%D7%96%D7%9C",
+       "runs": [
+        {
+         "text": "ו-46 לפקודת מסילות הברזל [נוסח חדש], התשל\"ב-1972"
+        }
+       ]
+      },
+      {
+       "text": ", בהתאמה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7.",
+   "anchor": "schedule-1-section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "מקומות עבודה שמועסקים בהם, כרגיל, 500 עובדים לפחות."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "8.",
+   "anchor": "schedule-1-section-8",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "אצטדיוני ספורט שיש בהם 500 מושבים לפחות."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "9.",
+   "anchor": "schedule-1-section-9",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "מכון כושר כהגדרתו "
+      },
+      {
+       "runs": [
+        {
+         "text": "בחוק מכוני כושר (רישוי ופיקוח), התשנ\"ד-1994"
+        }
+       ]
+      },
+      {
+       "text": ", שאליו התקבלו 500 מתאמנים קבועים לפחות."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "10.",
+   "amended_by": "תשע\"ב",
+   "anchor": "schedule-1-section-10",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בתי אבות, וכן בתי דיור מוגן כהגדרתם "
+      },
+      {
+       "kind": "link",
+       "law": "2000241",
+       "runs": [
+        {
+         "text": "בחוק הדיור המוגן, התשע\"ב-2012"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "11.",
+   "anchor": "schedule-1-section-11",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בתי סוהר ובתי מעצר."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "12.",
+   "anchor": "schedule-1-section-12",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בתי מלון שיש בהם 250 חדרי אירוח לפחות."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "13.",
+   "anchor": "schedule-1-section-13",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "מקומות רחצה מוכרזים כמשמעותם "
+      },
+      {
+       "kind": "link",
+       "law": "2000455",
+       "runs": [
+        {
+         "text": "בחוק הסדרת מקומות רחצה, התשכ\"ד-1964"
+        }
+       ]
+      },
+      {
+       "text": ", ובריכות שחייה ציבוריות."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "14.",
+   "anchor": "schedule-1-section-14",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "מוסדות להשכלה על-תיכונית שלומדים בהם 500 איש לפחות."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "15.",
+   "anchor": "schedule-1-section-15",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "אולמות שמחה, גני אירועים ומרכזי כנסים, המיועדים לאירוח של 500 איש לפחות."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "התקבל בכנסת ביום י\"ח בתמוז התשס\"ח (21 ביולי 2008).",
+ "signatures": [
+  "אהוד אולמרט, ראש הממשלה",
+  "אליהו ישי, שר התעשיה המסחר והתעסוקה",
+  "שמעון פרס, נשיא המדינה",
+  "דליה איציק, יושבת ראש הכנסת"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשס\"ח, 680",
+   "title": "חוק הצבת מכשירי החייאה במקומות ציבוריים",
+   "url": "https://fs.knesset.gov.il/17/law/17_lsr_300782.pdf"
+  },
+  {
+   "citation": "תשע\"ב, 442",
+   "title": "חוק הדיור המוגן",
+   "url": "https://fs.knesset.gov.il/18/law/18_lsr_301255.pdf"
+  },
+  {
+   "citation": "תשפ\"ג, 18",
+   "title": "חוק לעניין ועדות הכנסת (תיקוני חקיקה והוראת שעה)",
+   "url": "https://fs.knesset.gov.il/25/law/25_lsr_1783627.pdf"
+  },
+  {
+   "citation": "תשפ\"ה, 470",
+   "title": "תיקון מס' 3",
+   "url": "https://fs.knesset.gov.il/25/law/25_lsr_6190929.pdf"
+  }
+ ],
+ "schema_version": 1
+}

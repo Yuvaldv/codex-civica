@@ -1,0 +1,334 @@
+{
+ "id": "2000660",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק חותם המדינה, תש\"י-1949",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%AA%D7%9D_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94",
+  "revision": "2935481",
+  "revised_at": "2025-05-27T16:23:35Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "147413"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "חתימת החותם"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "החתימה של חותם המדינה היא כדמות "
+      },
+      {
+       "runs": [
+        {
+         "text": "בתוספת לחוק זה"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "מסמכים שמטביעים עליהם את חותם המדינה"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "אין להטביע את חותם המדינה על מסמך רשמי, אלא על פי הוראות הממשלה או על פי הוראות חוק."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "דרך ההטבעה"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "חותם המדינה יוטבע באחת משתי הדרכים:"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "על גוף המסמך;"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "על דונג או על כל חומר אחר שיחובר לגוף המסמך."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "הממונה על החותם"
+    }
+   ],
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שר המשפטים ממונה על חותם המדינה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "title": [
+    {
+     "text": "עבירות"
+    }
+   ],
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "מי שזייף חתימה של חותם המדינה או את חותם המדינה - דינו מאסר עד שבע שנים."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "המייצר את חותם המדינה, נותן הזמנה לייצרו, מטביע אותו או משתמש בו שימוש אחר, שלא לפי הוראת שר המשפטים, דינו - מאסר עד שלוש שנים או קנס עד 1000 לירות או שני הענשים כאחד."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ג)",
+     "runs": [
+      {
+       "text": "בסעיף זה, המלה \"זייף\" תפורש מתוך סמוכין "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "runs": [
+        {
+         "text": "לסעיף 332 לפקודת החוק הפלילי, 1936"
+        }
+       ]
+      },
+      {
+       "text": ", ורואים חתימה או חותם כמסמך."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "title": [
+    {
+     "text": "ביטול הוראות"
+    }
+   ],
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "ההוראות בנוגע לחותם הרשמי, כמשמעותו "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A4%D7%A8%D7%A9%D7%A0%D7%95%D7%AA",
+       "runs": [
+        {
+         "text": "בפקודת הפירושים, 1945"
+        }
+       ]
+      },
+      {
+       "text": ", הכלולות בכל חוק שהיה קיים ערב היכנס חוק זה לתקפו - בטלות."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7.",
+   "title": [
+    {
+     "text": "ביצוע ותקנות"
+    }
+   ],
+   "anchor": "section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שר המשפטים ממונה על ביצוע חוק זה והוא רשאי להתקין תקנות בכל ענין הנוגע לביצועו."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "פורסמו "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%97%D7%95%D7%AA%D7%9D_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94",
+         "runs": [
+          {
+           "text": "תקנות חותם המדינה, תשל״ד–1974"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "תוספת"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-1"
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "("
+      },
+      {
+       "kind": "link",
+       "section": "section-1",
+       "runs": [
+        {
+         "text": "סעיף 1"
+        }
+       ]
+      },
+      {
+       "text": ")"
+      }
+     ]
+    }
+   ],
+   "level": 3,
+   "anchor": "part-2"
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "דמות חתימתו של חותם המדינה"
+    }
+   ],
+   "level": 2,
+   "anchor": "part-3"
+  },
+  {
+   "kind": "section",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/File:Israel_seal.png",
+       "runs": [
+        {
+         "text": "איור"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום ז' בכסלו תש\"י (28 בנובמבר 1949).",
+ "signatures": [
+  "דוד בן-גוריון, ראש הממשלה",
+  "פנחס רוזן, שר המשפטים",
+  "חיים ווייצמן, נשיא המדינה"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תש\"י, 15",
+   "title": "חוק חותם המדינה",
+   "url": "https://fs.knesset.gov.il/1/law/1_lsr_208402.pdf"
+  }
+ ],
+ "schema_version": 1
+}

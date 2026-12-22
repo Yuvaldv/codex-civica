@@ -1,0 +1,361 @@
+{
+ "id": "2000647",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק חג המצות (איסורי חמץ), התשמ\"ו-1986",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%92_%D7%94%D7%9E%D7%A6%D7%95%D7%AA_(%D7%90%D7%99%D7%A1%D7%95%D7%A8%D7%99_%D7%97%D7%9E%D7%A5)",
+  "revision": "2933977",
+  "revised_at": "2025-05-27T15:18:31Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "2161465"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "איסור הצגת חמץ"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "מצהרי יום י\"ד בניסן עד עשרים דקות אחרי שקיעת החמה של יום כ\"א בניסן, לא יציג בעל עסק בפומבי מוצר חמץ למכירה או לצריכה; לענין זה, \"מוצר חמץ\" -"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(1)",
+     "runs": [
+      {
+       "text": "לחם;"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(2)",
+     "runs": [
+      {
+       "text": "לחמניה;"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(3)",
+     "runs": [
+      {
+       "text": "פיתה;"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(4)",
+     "runs": [
+      {
+       "text": "כל מוצרי קמח חמץ אחרים."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "סייג לאיסור"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "הוראות "
+      },
+      {
+       "kind": "link",
+       "section": "section-1",
+       "runs": [
+        {
+         "text": "סעיף 1"
+        }
+       ]
+      },
+      {
+       "text": " לא יחולו -"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(1)",
+     "runs": [
+      {
+       "text": "בתחומו של ישוב שבו מרבית התושבים או מרבית חברי מועצת הרשות המקומית אינם יהודים;"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(2)",
+     "runs": [
+      {
+       "text": "בתחומו של ישוב אחר - בחלקיו שבהם מרבית התושבים אינם יהודים או שבהם מרבית בתי-העסק אינם של יהודים;"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(3)",
+     "runs": [
+      {
+       "text": "בתחומו של ישוב שיתופי שבו בתי-העסק מיועדים לצרכי תושביו של המקום בלבד."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "עונשין"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "העובר על הוראות "
+      },
+      {
+       "kind": "link",
+       "section": "section-1",
+       "runs": [
+        {
+         "text": "סעיף 1"
+        }
+       ]
+      },
+      {
+       "text": ", דינו - קנס."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "מפקחים"
+    }
+   ],
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "שר הפנים ימנה מפקחים לענין חוק זה מבין עובדי המדינה ומבין מי שמונה כדין לפקח או למפקח מכוח חיקוק, וכן מתוך רשימת פקחים ומפקחים שהגישו לו רשויות מקומיות."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "למפקח כאמור תהיה סמכות לערוך חקירות על עבירות לפי חוק זה; בהשתמשו בסמכות כאמור -"
+      }
+     ],
+     "children": [
+      {
+       "kind": "paragraph",
+       "number": "(1)",
+       "runs": [
+        {
+         "text": "יהיו למפקח סמכויות שוטר לפי "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%9E%D7%A2%D7%A6%D7%A8_%D7%95%D7%97%D7%99%D7%A4%D7%95%D7%A9)",
+         "runs": [
+          {
+           "text": "סעיף 2 לפקודת סדר הדין הפלילי (מעצר וחיפוש) [נוסח חדש], התשכ\"ט-1969"
+          }
+         ]
+        },
+        {
+         "text": ";"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(2)",
+       "runs": [
+        {
+         "text": "יהיה מפקח רשאי להשתמש בכל הסמכויות הנתונות לקצין משטרה בדרגת מפקח לפי "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A4%D7%A8%D7%95%D7%A6%D7%99%D7%93%D7%95%D7%A8%D7%94_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99%D7%AA_(%D7%A2%D7%93%D7%95%D7%AA)",
+         "runs": [
+          {
+           "text": "סעיף 2 לפקודת הפרוצדורה הפלילית (עדות)"
+          }
+         ]
+        },
+        {
+         "text": ", "
+        },
+        {
+         "runs": [
+          {
+           "text": "וסעיף 3 לפקודה האמורה"
+          }
+         ]
+        },
+        {
+         "text": " יחול על הודעה שרשם מכוח סמכות זו."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "amended_by": "תשמ\"ז",
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+         "runs": [
+          {
+           "text": "בחוק בתי המשפט [נוסח משולב], תשמ\"ד-1984"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "title": [
+    {
+     "text": "ביצוע ותקנות"
+    }
+   ],
+   "amended_by": "תשפ\"ב",
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "שר הפנים ממונה על ביצוע חוק זה והוא רשאי, באישור ועדת הפנים ואיכות הסביבה של הכנסת, להתקין תקנות לביצועו."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "שר הפנים רשאי לקבוע את גבולותיהם של אותם חלקי ישובים שעליהם לא חל "
+      },
+      {
+       "kind": "link",
+       "section": "section-1",
+       "runs": [
+        {
+         "text": "סעיף 1"
+        }
+       ]
+      },
+      {
+       "text": ", מכח האמור "
+      },
+      {
+       "kind": "link",
+       "section": "section-2",
+       "runs": [
+        {
+         "text": "בסעיף 2(2)"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום כ\"ח בתמוז התשמ\"ו (4 באוגוסט 1986).",
+ "signatures": [
+  "שמעון פרס, ראש הממשלה",
+  "יצחק פרץ, שר הפנים",
+  "חיים הרצוג, נשיא המדינה"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשמ\"ו, 220",
+   "title": "חוק חג המצות (איסורי חמץ)",
+   "url": "https://fs.knesset.gov.il/11/law/11_lsr_210517.pdf"
+  },
+  {
+   "citation": "תשמ\"ז, 120",
+   "title": "ת\"ט",
+   "url": "https://fs.knesset.gov.il/11/law/11_lsr_ec_317385.pdf"
+  },
+  {
+   "citation": "תשפ\"ב, 7",
+   "title": "חוק לעניין ועדות הכנסת (תיקוני חקיקה והוראת שעה)",
+   "url": "https://fs.knesset.gov.il/24/law/24_lsr_608417.pdf"
+  }
+ ],
+ "schema_version": 1
+}

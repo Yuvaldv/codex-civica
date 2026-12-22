@@ -814,7 +814,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%A4%D7%A9_%D7%94%D7%9E%D7%99%D7%93%D7%A2",
+         "law": "2000657",
          "runs": [
           {
            "text": "חוק חופש המידע, התשנ\"ח-1998"
@@ -834,7 +834,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%A4%D7%A9_%D7%94%D7%9E%D7%99%D7%93%D7%A2",
+         "law": "2000657",
+         "section": "section-2",
          "runs": [
           {
            "text": "בסעיף 2 לחוק חופש המידע"
@@ -874,7 +875,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%A4%D7%A9_%D7%94%D7%9E%D7%99%D7%93%D7%A2",
+         "law": "2000657",
          "runs": [
           {
            "text": "בסעיף 9(א)(1), (2) או (4) לחוק חופש המידע"
@@ -949,7 +950,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%95%D7%A4%D7%A9_%D7%94%D7%9E%D7%99%D7%93%D7%A2",
+       "law": "2000657",
+       "section": "section-11",
        "runs": [
         {
          "text": "סעיף 11 לחוק חופש המידע"

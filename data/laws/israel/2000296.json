@@ -242,7 +242,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%94%D7%97%D7%95%D7%9C%D7%94",
+       "law": "2000634",
        "runs": [
         {
          "text": "בפרק ד' לחוק זכויות החולה"
@@ -342,7 +342,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%94%D7%97%D7%95%D7%9C%D7%94",
+       "law": "2000634",
        "runs": [
         {
          "text": "חוק זכויות החולה, התשנ\"ו-1996"
@@ -380,7 +380,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%94%D7%97%D7%95%D7%9C%D7%94",
+       "law": "2000634",
        "runs": [
         {
          "text": "בחוק זכויות החולה"
@@ -572,7 +572,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%A1%D7%99%D7%9B%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%9D",
+       "law": "2000506",
        "runs": [
         {
          "text": "חוק הפסיכולוגים, התשל\"ז-1977"
@@ -1113,7 +1113,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%94%D7%97%D7%95%D7%9C%D7%94",
+       "law": "2000634",
+       "section": "section-17",
        "runs": [
         {
          "text": "סעיף 17 לחוק זכויות החולה"
@@ -1554,7 +1555,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%94%D7%97%D7%95%D7%9C%D7%94",
+       "law": "2000634",
+       "section": "section-15",
        "runs": [
         {
          "text": "סעיף 15(3) לחוק זכויות החולה"
@@ -1730,7 +1732,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%94%D7%97%D7%95%D7%9C%D7%94",
+       "law": "2000634",
        "runs": [
         {
          "text": "חוק זכויות החולה"
@@ -2267,7 +2269,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%94%D7%97%D7%95%D7%9C%D7%94",
+         "law": "2000634",
+         "section": "section-13",
          "runs": [
           {
            "text": "סעיף 13(ב) לחוק זכויות החולה"
@@ -2690,7 +2693,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%94%D7%97%D7%95%D7%9C%D7%94",
+       "law": "2000634",
+       "section": "section-13",
        "runs": [
         {
          "text": "סעיף 13(ד) לחוק זכויות החולה"
@@ -3965,7 +3969,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%94%D7%97%D7%95%D7%9C%D7%94",
+       "law": "2000634",
        "runs": [
         {
          "text": "חוק זכויות החולה"
@@ -4101,7 +4105,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%94%D7%97%D7%95%D7%9C%D7%94",
+       "law": "2000634",
        "runs": [
         {
          "text": "בחוק זכויות החולה"
@@ -4133,7 +4137,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%94%D7%97%D7%95%D7%9C%D7%94",
+       "law": "2000634",
        "runs": [
         {
          "text": "חוק זכויות החולה"

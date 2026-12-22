@@ -1,0 +1,71 @@
+{
+ "id": "2000629",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק ועדות הכנסת (ועדת העבודה והרווחה), תשל\"ז-1977",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%95%D7%A2%D7%93%D7%95%D7%AA_%D7%94%D7%9B%D7%A0%D7%A1%D7%AA_(%D7%95%D7%A2%D7%93%D7%AA_%D7%94%D7%A2%D7%91%D7%95%D7%93%D7%94_%D7%95%D7%94%D7%A8%D7%95%D7%95%D7%97%D7%94)",
+  "revision": "3020987",
+  "revised_at": "2026-06-21T19:03:36Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "147342"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "ועדת העבודה והרווחה"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "כל סמכות ותפקיד הנתונים לפי חיקוק לועדת העבודה של הכנסת או לועדת השירותים הציבוריים של הכנסת יהיו נתונים לועדת העבודה והרווחה של הכנסת, אולם הכנסת רשאית, בהחלטה על-פי הצעת ועדת הכנסת, לקבוע כי סמכות או תפקיד כאמור יהיו נתונים לועדה אחרת של הכנסת."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "תחילה"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחילתו של חוק זה ביום י\"ג בתמוז תשל\"ז (28 ביוני 1977)."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום י\"ט באב תשל\"ז (3 באוגוסט 1977).",
+ "signatures": [
+  "מנחם בגין ראש הממשלה",
+  "אפרים קציר נשיא המדינה"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשל\"ז, 310",
+   "title": "חוק ועדות הכנסת (ועדת העבודה והרווחה)",
+   "url": "https://fs.knesset.gov.il/9/law/9_lsr_208337.pdf"
+  }
+ ],
+ "schema_version": 1
+}

@@ -1,0 +1,61 @@
+{
+ "id": "2000592",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק השטחים התת-ימיים, תשי\"ג-1953",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A9%D7%98%D7%97%D7%99%D7%9D_%D7%94%D7%AA%D7%AA-%D7%99%D7%9E%D7%99%D7%99%D7%9D",
+  "revision": "2935484",
+  "revised_at": "2025-05-27T16:23:42Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "147474"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "שטחים תת-ימיים בשטח מדינת ישראל"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "שטח מדינת ישראל יכלול את קרקע הים והתת-קרקע של השטחים התת-ימיים הסמוכים לחופי ישראל, והם מחוצה למים הטריטוריאליים, עד היכן שעומק המים שמעליהם מאפשר את ניצול אוצרות הטבע שבשטחים אלה."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "שום דבר האמור בסעיף קטן (א) לא יפגע באפיים של המים שמעל לשטחים התת-ימיים הללו, ושמחוץ למים הטריטוריאליים של ישראל, כמימי לב ים."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום כ\"ה בשבט תשי\"ג (10 בפברואר 1953).",
+ "signatures": [
+  "דוד בן־גוריון, ראש הממשלה",
+  "יצחק בן-צבי, נשיא המדינה"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשי\"ג, 53",
+   "title": "חוק השטחים התת-ימיים",
+   "url": "https://fs.knesset.gov.il/2/law/2_lsr_208460.pdf"
+  }
+ ],
+ "schema_version": 1
+}

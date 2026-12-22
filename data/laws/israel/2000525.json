@@ -1,0 +1,1266 @@
+{
+ "id": "2000525",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק הריבית (שינוי שיעורים), תשל\"ג-1972",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A8%D7%99%D7%91%D7%99%D7%AA_(%D7%A9%D7%99%D7%A0%D7%95%D7%99_%D7%A9%D7%99%D7%A2%D7%95%D7%A8%D7%99%D7%9D)",
+  "revision": "2935294",
+  "revised_at": "2025-05-27T16:15:58Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "170282"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "שינוי וקביעה של שיעורי ריבית"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "שר האוצר, באישור ועדת הכספים של הכנסת, רשאי בצו -"
+      }
+     ],
+     "children": [
+      {
+       "kind": "paragraph",
+       "number": "(1)",
+       "runs": [
+        {
+         "text": "לשנות את שיעור הריבית הקבוע בהוראה המצויינת "
+        },
+        {
+         "runs": [
+          {
+           "text": "בתוספת הראשונה"
+          }
+         ]
+        },
+        {
+         "text": ";"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(2)",
+       "runs": [
+        {
+         "text": "לקבוע את שיעור הריבית לענין הוראה המצויינת "
+        },
+        {
+         "runs": [
+          {
+           "text": "בתוספת השניה"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "שר האוצר לא ישתמש בסמכותו לפי סעיף קטן (א) לגבי הוראה שבחיקוק שאין הוא ממונה על ביצועו, אלא לאחר התייעצות עם השר הממונה על ביצוע אותו חיקוק."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ג)",
+     "runs": [
+      {
+       "text": "שר האוצר, באישור הכנסת דרך החלטה, רשאי להוסיף לרשימת ההוראות שבתוספ"
+      },
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "ו"
+        }
+       ]
+      },
+      {
+       "text": "ת."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "פורסם "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A6%D7%95_%D7%94%D7%A8%D7%99%D7%91%D7%99%D7%AA_(%D7%A9%D7%99%D7%A0%D7%95%D7%99_%D7%A9%D7%99%D7%A2%D7%95%D7%A8%D7%99%D7%9D)_(%D7%AA%D7%A9%D7%9C%22%D7%92)",
+         "runs": [
+          {
+           "text": "צו הריבית (שינוי שיעורים), תשל\"ג–1973"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "פורסם "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A6%D7%95_%D7%94%D7%A8%D7%99%D7%91%D7%99%D7%AA_(%D7%A9%D7%99%D7%A0%D7%95%D7%99_%D7%A9%D7%99%D7%A2%D7%95%D7%A8%D7%99%D7%9D)_(%D7%AA%D7%A9%D7%9C%22%D7%93)",
+         "runs": [
+          {
+           "text": "צו הריבית (שינוי שיעורים), תשל״ד–1973"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "פורסם "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A6%D7%95_%D7%94%D7%A8%D7%99%D7%91%D7%99%D7%AA_(%D7%A9%D7%99%D7%A0%D7%95%D7%99_%D7%A9%D7%99%D7%A2%D7%95%D7%A8%D7%99%D7%9D)_(%D7%AA%D7%A9%D7%9C%22%D7%95)",
+         "runs": [
+          {
+           "text": "צו הריבית (שינוי שיעורים), תשל״ו–1976"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "פורסם "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A6%D7%95_%D7%94%D7%A8%D7%99%D7%91%D7%99%D7%AA_(%D7%A9%D7%99%D7%A0%D7%95%D7%99_%D7%A9%D7%99%D7%A2%D7%95%D7%A8%D7%99%D7%9D)_(%D7%AA%D7%A9%D7%A0%22%D7%92)",
+         "runs": [
+          {
+           "text": "צו הריבית (שינוי שיעורים), התשנ״ג–1993"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "פורסם "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A6%D7%95_%D7%94%D7%A8%D7%99%D7%91%D7%99%D7%AA_(%D7%A9%D7%99%D7%A0%D7%95%D7%99_%D7%A9%D7%99%D7%A2%D7%95%D7%A8%D7%99%D7%9D)_(%D7%AA%D7%A9%D7%A1%22%D7%91)",
+         "runs": [
+          {
+           "text": "צו הריבית (שינוי שיעורים), התשס״ב–2002"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "פירוש אזכור"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "אזכור של שיעור ריבית שנקבע בהוראה המצויינת בתוספות, יראוהו כאזכור של שיעור שנקבע לענין אותה הוראה בצו לפי "
+      },
+      {
+       "kind": "link",
+       "section": "section-1",
+       "runs": [
+        {
+         "text": "סעיף 1"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000524",
+         "runs": [
+          {
+           "text": "בחוק הריבית, תשי\"ז-1957"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "תוספת ראשונה"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-1"
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "("
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיף 1(א)(1)"
+        }
+       ]
+      },
+      {
+       "text": ")"
+      }
+     ]
+    }
+   ],
+   "level": 3,
+   "anchor": "part-2"
+  },
+  {
+   "kind": "section",
+   "number": "(1)",
+   "amended_by": "ק\"ת תשל\"ו, ק\"ת תשל\"ו-2",
+   "anchor": "schedule-1-section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "runs": [
+        {
+         "text": "סעיפים 178"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "runs": [
+        {
+         "text": "ו-194 לחוק הביטוח הלאומי [נוסח משולב], תשכ\"ח-1968"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(2)",
+   "anchor": "schedule-1-section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "runs": [
+        {
+         "text": "סעיפים 169(2)"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "runs": [
+        {
+         "text": "ו-224 לפקודת החברות"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(3)",
+   "amended_by": "ק\"ת תשל\"ו, ק\"ת תשל\"ו-2",
+   "anchor": "schedule-1-section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "runs": [
+        {
+         "text": "סעיפים 133(2)"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "runs": [
+        {
+         "text": "159א"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "runs": [
+        {
+         "text": "160"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "runs": [
+        {
+         "text": "185"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "runs": [
+        {
+         "text": "186"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+       "runs": [
+        {
+         "text": "ו-187 לפקודת מס הכנסה"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(4)",
+   "amended_by": "ק\"ת תשל\"ו, ק\"ת תשל\"ו-2",
+   "anchor": "schedule-1-section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "runs": [
+        {
+         "text": "סעיפים 25א"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "runs": [
+        {
+         "text": "33"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "runs": [
+        {
+         "text": "33א"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "runs": [
+        {
+         "text": "51"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "runs": [
+        {
+         "text": "56"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "kind": "link",
+       "law": "2001070",
+       "runs": [
+        {
+         "text": "ו-56א לחוק מס רכוש וקרן פיצויים, תשכ\"א-1961"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(5)",
+   "anchor": "schedule-1-section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "runs": [
+        {
+         "text": "סעיף 21 לחוק עידוד התעשיה (מסים), תשכ\"ט-1969"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(6)",
+   "amended_by": "תשמ\"ט, תשס\"א",
+   "anchor": "schedule-1-section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(נמחק)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(7)",
+   "amended_by": "ק\"ת תשל\"ו, ק\"ת תשל\"ו-2, תשמ\"ג",
+   "anchor": "schedule-1-section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(נמחק)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(8)",
+   "amended_by": "תשל\"ה",
+   "anchor": "schedule-1-section-8",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "runs": [
+        {
+         "text": "סעיפים 31"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "runs": [
+        {
+         "text": "49(א)"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "runs": [
+        {
+         "text": "49(ד)"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "runs": [
+        {
+         "text": "ו-50 לפקודת השותפויות"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(9)",
+   "anchor": "schedule-1-section-9",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "runs": [
+        {
+         "text": "תקנה 7 לתקנות-שעת-חירום (תשלומי חובה), תשי\"ח-1958"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(10)",
+   "amended_by": "ק\"ת תשל\"ו, ק\"ת תשל\"ו-2",
+   "anchor": "schedule-1-section-10",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://fs.knesset.gov.il/8/law/8_lsr_208836.pdf",
+       "runs": [
+        {
+         "text": "סעיף 3 לחוק מס שבח מקרקעין (תיקון מס' 5), תשל\"ה-1974"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(11)",
+   "amended_by": "ק\"ת תשל\"ו, ק\"ת תשל\"ו-2",
+   "anchor": "schedule-1-section-11",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "runs": [
+        {
+         "text": "תקנות 80 ו-81(1) לתקנות החברות (פירוק), 1936"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(12)",
+   "amended_by": "ק\"ת תשל\"ח",
+   "anchor": "schedule-1-section-12",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "runs": [
+        {
+         "text": "סעיפים 64"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "kind": "link",
+       "law": "2000780",
+       "runs": [
+        {
+         "text": "ו-64א לחוק לעידוד השקעות הון, תשי\"ט-1959"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(13)",
+   "amended_by": "תש\"ם, תשמ\"ד-3",
+   "anchor": "schedule-1-section-13",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "law": "2000563",
+       "section": "section-4",
+       "runs": [
+        {
+         "text": "סעיף 4(ב) לחוק הרשויות המקומיות (ריבית והפרשי הצמדה על תשלומי חובה), התש\"ם-1980"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(14)",
+   "amended_by": "ק\"ת תשמ\"א",
+   "anchor": "schedule-1-section-14",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "runs": [
+        {
+         "text": "סעיף 11(ג) לחוק לעידוד השקעות (חברות עתירות הון), התשל\"ד-1973"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(15)",
+   "amended_by": "תשמ\"ד",
+   "anchor": "schedule-1-section-15",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "runs": [
+        {
+         "text": "סעיף 184 לחוק הביטוח הלאומי [נוסח משולב], התשכ\"ח-1968"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(16)",
+   "amended_by": "תשמ\"ד-2",
+   "anchor": "schedule-1-section-16",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%99%D7%98%D7%9C_%D7%A2%D7%9C_%D7%A0%D7%A1%D7%99%D7%A2%D7%95%D7%AA_%D7%9C%D7%97%D7%95%D7%A5_%D7%9C%D7%90%D7%A8%D7%A5",
+       "runs": [
+        {
+         "text": "סעיף 4א לחוק היטל על נסיעה לחוץ לארץ, התשמ\"ג-1983"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(17)",
+   "amended_by": "תשנ\"ג",
+   "anchor": "schedule-1-section-17",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "law": "2000381",
+       "section": "section-124ח",
+       "runs": [
+        {
+         "text": "סעיף 124ח לחוק המים, התשי\"ט-1959"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "תוספת שניה"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-3"
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "("
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיף 1(א)(2)"
+        }
+       ]
+      },
+      {
+       "text": ")"
+      }
+     ]
+    }
+   ],
+   "level": 3,
+   "anchor": "part-4"
+  },
+  {
+   "kind": "section",
+   "number": "(1)",
+   "anchor": "schedule-2-section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "runs": [
+        {
+         "text": "סעיף 11א לחוק בול בטחון, תשי\"ז-1956"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(2)",
+   "anchor": "schedule-2-section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "law": "2000288",
+       "section": "section-10",
+       "runs": [
+        {
+         "text": "סעיף 10 לחוק החברה לישראל בע\"מ, תשכ\"ט-1969"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(3)",
+   "anchor": "schedule-2-section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%9B%D7%A1",
+       "runs": [
+        {
+         "text": "סעיף 160ב לפקודת המכס"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(4)",
+   "anchor": "schedule-2-section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "runs": [
+        {
+         "text": "סעיפים 21א"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%A1_%D7%A2%D7%96%D7%91%D7%95%D7%9F",
+       "runs": [
+        {
+         "text": "ו-28 לחוק מס עזבון, תש\"ט-1949"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(5)",
+   "anchor": "schedule-2-section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%A1_%D7%A7%D7%A0%D7%99%D7%94_(%D7%98%D7%95%D7%91%D7%99%D7%9F_%D7%95%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D)",
+       "runs": [
+        {
+         "text": "סעיף 10 לחוק מס קניה (סחורות ושירותים), תשי\"ב-1952"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(6)",
+   "anchor": "schedule-2-section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "runs": [
+        {
+         "text": "סעיפים 15"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A9%D7%A7%D7%90%D7%95%D7%AA_%D7%94%D7%9E%D7%A9%D7%9B%D7%A8%D7%99%D7%9D_(%D7%99%D7%99%D7%A6%D7%95%D7%A8_%D7%95%D7%9E%D7%9B%D7%99%D7%A8%D7%94)",
+       "runs": [
+        {
+         "text": "ו-16 לפקודת המשקאות המשכרים (ייצור ומכירה)"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(7)",
+   "anchor": "schedule-2-section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "runs": [
+        {
+         "text": "סעיפים 28"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "kind": "link",
+       "law": "2000780",
+       "runs": [
+        {
+         "text": "ו-75ב לחוק לעידוד השקעות הון, תשי\"ט-1959"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(8)",
+   "anchor": "schedule-2-section-8",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "runs": [
+        {
+         "text": "סעיף 42 לחוק עידוד התעשיה (מסים), תשכ\"ט-1969"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(9)",
+   "amended_by": "תש\"ם",
+   "anchor": "schedule-2-section-9",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(10)",
+   "anchor": "schedule-2-section-10",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A9%D7%98%D7%A8%D7%95%D7%AA",
+       "runs": [
+        {
+         "text": "סעיף 58 לפקודת השטרות"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום ח' בכסלו תשל\"ג (14 בנובמבר 1972).",
+ "signatures": [
+  "גולדה מאיר ראש הממשלה",
+  "פנחס ספיר שר האוצר",
+  "שניאור זלמן שזר נשיא המדינה"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשל\"ג, 12",
+   "title": "חוק הריבית (שינוי שיעורים)",
+   "url": "https://fs.knesset.gov.il/7/law/7_lsr_209407.pdf"
+  },
+  {
+   "citation": "תשל\"ה, 124",
+   "title": "ת\"ט",
+   "url": "https://fs.knesset.gov.il/8/law/8_lsr_ec_317366.pdf"
+  },
+  {
+   "citation": "תש\"ם, 47",
+   "title": "חוק הרשויות המקומיות (ריבית והפרשי הצמדה על תשלומי חובה)",
+   "url": "https://fs.knesset.gov.il/9/law/9_lsr_209502.pdf"
+  },
+  {
+   "citation": "תשמ\"ג, 77",
+   "title": "תיקון לפקודת פשיטת הרגל",
+   "url": "https://fs.knesset.gov.il/10/law/10_lsr_209339.pdf"
+  },
+  {
+   "citation": "תשמ\"ד, 47",
+   "title": "תיקון מס' 51 לחוק הביטוח הלאומי",
+   "url": "https://fs.knesset.gov.il/10/law/10_lsr_210136.pdf"
+  },
+  {
+   "citation": "תשמ\"ד, 93",
+   "title": "תיקון לחוק היטל על נסיעה לחוץ-לארץ",
+   "url": "https://fs.knesset.gov.il/10/law/10_lsr_210142.pdf"
+  },
+  {
+   "citation": "תשמ\"ד, 190",
+   "title": "תיקון לחוק הרשויות המקומיות (ריבית והפרשי הצמדה על תשלומי חובה)",
+   "url": "https://fs.knesset.gov.il/10/law/10_lsr_210208.pdf"
+  },
+  {
+   "citation": "תשמ\"ט, 52",
+   "title": "תיקון מס' 8 לחוק ההוצאה לפועל",
+   "url": "https://fs.knesset.gov.il/12/law/12_lsr_210693.pdf"
+  },
+  {
+   "citation": "תשנ\"ג, 18",
+   "title": "חוק הסדרים במשק המדינה (תיקוני חקיקה להשגת יעדי התקציב)",
+   "url": "https://fs.knesset.gov.il/13/law/13_lsr_203792.pdf"
+  },
+  {
+   "citation": "תשס\"א, 207",
+   "title": "תיקון מס' 8 לחוק פסיקת ריבית והצמדה",
+   "url": "https://fs.knesset.gov.il/15/law/15_lsr_300351.pdf"
+  },
+  {
+   "citation": "ק\"ת תשל\"ו, 2027",
+   "title": "החלטה בדבר אישור הוספת הוראות לתוספת הראשונה"
+  },
+  {
+   "citation": "ק\"ת תשל\"ו, 2484",
+   "title": "הוספת הוראות בתוספת הראשונה"
+  },
+  {
+   "citation": "תשל\"ח, 492",
+   "title": "הוספת הוראות בתוספת הראשונה"
+  },
+  {
+   "citation": "תשמ\"א, 380",
+   "title": "הוספת הוראות בתוספת הראשונה"
+  }
+ ],
+ "schema_version": 1
+}
