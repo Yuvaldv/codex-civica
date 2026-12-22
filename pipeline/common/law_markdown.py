@@ -1,0 +1,129 @@
+"""Law -> Markdown body. Deterministic, country-blind; callers supply labels.
+
+Provisions below section level are nested lists, so the hierarchy is visible both
+on the site and in the raw file on GitHub.
+"""
+from __future__ import annotations
+
+import re
+from collections.abc import Callable
+
+from common.law_model import Law, Node, Run
+
+_SPECIAL = re.compile(r"([\\`*_{}\[\]<>|~])")
+_LINE_START = re.compile(r"^(\s*)(\d+(?=[.)])|[-+#=](?=\s|$|[-+#=]))")
+
+
+def escape(text: str) -> str:
+    text = _SPECIAL.sub(r"\\\1", text)
+    return text.replace("&", "&amp;")
+
+
+def _guard(line: str) -> str:
+    """Stop source text such as '1. ' or '- ' from starting a Markdown block."""
+    m = _LINE_START.match(line)
+    if not m:
+        return line
+    if m.group(2).isdigit():
+        return line[:m.end()] + "\\" + line[m.end():]
+    return line[:m.start(2)] + "\\" + line[m.start(2):]
+
+
+def _emphasis(mark: str, inner: str) -> str:
+    core = inner.strip()
+    if not core:
+        return inner
+    lead = inner[:len(inner) - len(inner.lstrip())]
+    trail = inner[len(inner.rstrip()):]
+    return f"{lead}<{mark}>{core}</{mark}>{trail}"
+
+
+def render_runs(runs: list[Run], link: Callable[[Run], str | None]) -> str:
+    out = []
+    for r in runs:
+        inner = escape(r.text) + render_runs(r.runs, link)
+        if r.kind == "link":
+            href = link(r)
+            out.append(f"[{inner}]({href})" if href else inner)
+        elif r.kind == "note":
+            out.append(_emphasis("small", inner))
+        elif r.kind == "struck":
+            out.append(_emphasis("del", inner))
+        else:
+            out.append(inner)
+    return "".join(out).replace("\n", "<br/>")
+
+
+def render_body(law: Law, labels: dict[str, str], link: Callable[[Run], str | None]) -> str:
+    out: list[str] = [f"# {escape(law.title)}", ""]
+
+    def runs(rs: list[Run]) -> str:
+        return render_runs(rs, link)
+
+    def table(node: Node, indent: str) -> None:
+        width = max(len(r) for r in node.rows)
+        rows = [[runs(c).strip() for c in r] + [""] * (width - len(r)) for r in node.rows]
+        if not node.header_rows:
+            rows.insert(0, [""] * width)
+        out.append("")
+        for i, row in enumerate(rows):
+            out.append(f"{indent}| " + " | ".join(row) + " |")
+            if i == 0:
+                out.append(f"{indent}|" + " --- |" * width)
+        out.append("")
+
+    def provision(node: Node, depth: int) -> None:
+        indent = "  " * depth
+        if node.kind == "table":
+            table(node, indent)
+            return
+        parts = [f"**{escape(node.number)}**"] if node.number else []
+        text = runs(node.runs).strip()
+        if text:
+            parts.append(text if node.number else _guard(text))
+        out.append(f"{indent}- " + " ".join(parts))
+        for child in node.children:
+            provision(child, depth + 1)
+
+    def block(node: Node) -> None:
+        anchor = f' <span id="{node.anchor}" />' if node.anchor else ""
+        amended = f"\n\n> {labels['amended']}: {escape(node.amended_by)}" if node.amended_by else ""
+        if node.kind in ("heading", "section"):
+            level = min(1 + node.level, 6) if node.kind == "heading" else min(2 + section_depth[0], 6)
+            if node.kind == "heading":
+                section_depth[0] = node.level
+            title = " ".join(x for x in (escape(node.number or ""), runs(node.title).strip()) if x)
+            if title:
+                out.append("#" * level + f" {_guard(title)}{anchor}{amended}")
+            elif anchor or amended:
+                out.append((anchor + amended).strip())
+            out.append("")
+            if node.runs:
+                out.extend([_guard(runs(node.runs).strip()), ""])
+            for child in node.children:
+                provision(child, 0)
+            if node.children:
+                out.append("")
+        elif node.kind == "table":
+            table(node, "")
+        else:
+            provision(node, 0)
+            out.append("")
+
+    section_depth = [0]
+    for node in law.preamble + law.body:
+        block(node)
+
+    if law.adopted:
+        out.extend(["---", "", escape(law.adopted), ""])
+    if law.signatures:
+        out.extend([f"## {labels['signatures']}", ""])
+        out.extend(f"- {_guard(escape(s))}" for s in law.signatures)
+        out.append("")
+    if law.history:
+        out.extend([f"## {labels['history']}", ""])
+        for a in law.history:
+            text = " – ".join(escape(x) for x in (a.citation, a.title) if x)
+            out.append(f"- [{text}]({a.url})" if a.url else f"- {_guard(text)}")
+        out.append("")
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(out)).strip() + "\n"

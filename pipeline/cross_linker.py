@@ -205,6 +205,8 @@ def cross_link_one(md_path: Path, client, manifest: list[dict]) -> list[str]:
     """Cross-link one law file in-place. Returns law_ids in manifest but not yet converted."""
     text = md_path.read_text(encoding='utf-8')
     fm, body = _split_frontmatter(text)
+    if "\ntext_version: consolidated\n" in fm:
+        return []  # rendered from data/laws/israel by israel/convert.py, links included
 
     # Strip footer + Sidenotes before sending to Gemini
     body_for_gemini = re.sub(r'\n+---\n+\[מסמך המקור.*$', '', body, flags=re.DOTALL)

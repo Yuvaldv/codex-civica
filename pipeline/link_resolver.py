@@ -202,6 +202,8 @@ def resolve_one(md_path: Path, pdf_map: dict[str, str] | None = None) -> None:
         pdf_map = build_inter_law_index(md_path.parent)
     text = md_path.read_text(encoding="utf-8")
     fm, body = split_frontmatter(text)
+    if "\ntext_version: consolidated\n" in fm:
+        return  # rendered from data/laws/israel by israel/convert.py, links included
 
     body, section_map = add_section_anchors(body)
     body = linkify_section_refs(body, section_map)

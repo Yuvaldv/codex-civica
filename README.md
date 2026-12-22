@@ -14,7 +14,17 @@ The goal: anyone can find and read any Israeli law in under 30 seconds.
 
 ---
 
-## How the pipeline works
+## Which version of the law is shown
+
+Israeli laws were first converted from the PDF of the original enacting bill, **without later
+amendments**; those pages carry a warning. They are being replaced by consolidated texts from the
+Open Law Book (ספר החוקים הפתוח, CC BY-SA 4.0), see
+[`pipeline/ISRAEL_PIPELINE.md`](pipeline/ISRAEL_PIPELINE.md). UK Acts come from legislation.gov.uk, see
+[`pipeline/UK_PIPELINE.md`](pipeline/UK_PIPELINE.md).
+
+---
+
+## How the original PDF pipeline works
 
 Converting Hebrew legal PDFs faithfully is harder than it sounds. Hebrew is RTL; laws have complex hierarchies (sections, subsections, clauses); margin notes are legally meaningful and must stay attached to the right section; PDFs mix embedded text with scanned pages.
 

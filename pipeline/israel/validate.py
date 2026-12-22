@@ -1,0 +1,63 @@
+"""Checks on a parsed law. An error blocks publication; it is never ignored."""
+from __future__ import annotations
+
+import re
+from collections import Counter
+
+from common.law_model import Law, flatten, walk
+from israel.openlaw_parser import split_page
+
+_WORD = re.compile(r"\w+")
+
+
+def _source_words(content: str) -> Counter:
+    """Words of the source with markup removed by plain regexes, on purpose sharing no
+    code with the parser's inline reader, so that a parser bug cannot hide itself."""
+    s = split_page(content)
+    t = s.preamble + "\n" + s.body
+    t = re.sub(r"\((?:תיקון|תקון|תיקונים):", " ", t)
+    t = re.sub(r"</?s>|<עוגן[^<>]*>|\(\(|\)\)|'{2,3}", "", t)
+    t = re.sub(r"<[^<>]*>", " ", t)
+    t = re.sub(r"[\w-]+=\"[^\"]*\"", " ", t)
+    t = t.replace("{{ש}}", " ").replace("{{ריק}}", "")
+    t = re.sub(r"\{\{[^|{}]*\|", "", t)
+    t = re.sub(r"(?<!\[)\[https?://\S+ ", "", t)
+    t = re.sub(r"\[\[[^\[\]|]*(?:\[[^\[\]|]*\][^\[\]|]*)*\|", "", t).replace("[[", "")
+    return Counter(_WORD.findall(t))
+
+
+def _law_words(law: Law) -> Counter:
+    words: Counter = Counter()
+    for n in walk(law.preamble + law.body):
+        parts = [n.number or "", n.amended_by or "", flatten(n.title), flatten(n.runs)]
+        parts += [flatten(c) for row in n.rows for c in row]
+        words.update(_WORD.findall(" \n ".join(parts)))
+    return words
+
+
+def _markdown_words(md: str) -> Counter:
+    t = re.sub(r"\]\([^()\s]*\)", "]", md)
+    t = re.sub(r"(?<!\\)[\[\]]", "", t)
+    t = re.sub(r"</?(?:small|del)>", "", t)
+    t = re.sub(r"</?[a-z][^>]*>", " ", t).replace("&amp;", "&")
+    return Counter(_WORD.findall(re.sub(r"\\(.)", r"\1", t)))
+
+
+def validate(law: Law, content: str, markdown: str, expected_id: str) -> list[str]:
+    errors = []
+    if law.id != expected_id:
+        errors.append(f"law id {law.id}, expected {expected_id}")
+    src, got = _source_words(content), _law_words(law)
+    if src != got:
+        errors.append(f"round trip: missing {dict((src - got).most_common(8))}, "
+                      f"added {dict((got - src).most_common(8))}")
+    if lost := got - _markdown_words(markdown):
+        errors.append(f"markdown lost {dict(lost.most_common(8))}")
+    anchors = Counter(n.anchor for n in walk(law.body) if n.anchor)
+    if dup := [a for a, n in anchors.items() if n > 1]:
+        errors.append(f"duplicate anchors {dup}")
+    if not any(n.kind == "section" for n in law.body):
+        errors.append("no sections")
+    if not law.history:
+        errors.append("no publication history")
+    return errors
