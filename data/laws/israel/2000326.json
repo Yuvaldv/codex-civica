@@ -612,7 +612,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%93%D7%9B%D7%95%D7%9F_%D7%9B%D7%AA%D7%95%D7%91%D7%AA",
+       "law": "2001136",
        "runs": [
         {
          "text": "בתוספת לחוק עדכון כתובת, התשס\"ה-2005"
@@ -624,7 +624,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%93%D7%9B%D7%95%D7%9F_%D7%9B%D7%AA%D7%95%D7%91%D7%AA",
+       "law": "2001136",
        "runs": [
         {
          "text": "בחוק עדכון כתובת"
@@ -655,7 +655,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%93%D7%9B%D7%95%D7%9F_%D7%9B%D7%AA%D7%95%D7%91%D7%AA",
+         "law": "2001136",
          "runs": [
           {
            "text": "בתוספת לחוק עדכון כתובת"
@@ -678,7 +678,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%93%D7%9B%D7%95%D7%9F_%D7%9B%D7%AA%D7%95%D7%91%D7%AA",
+       "law": "2001136",
+       "section": "section-2א",
        "runs": [
         {
          "text": "בסעיף 2א לחוק עדכון כתובת"
@@ -729,7 +730,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%93%D7%9B%D7%95%D7%9F_%D7%9B%D7%AA%D7%95%D7%91%D7%AA",
+       "law": "2001136",
        "runs": [
         {
          "text": "בחוק עדכון כתובת"
@@ -5791,7 +5792,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%91%D7%A7%D7%A8_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94",
+       "law": "2000976",
+       "section": "section-41",
        "runs": [
         {
          "text": "סעיף 41(ד) לחוק מבקר המדינה, התשי\"ח-1958 [נוסח משולב]"

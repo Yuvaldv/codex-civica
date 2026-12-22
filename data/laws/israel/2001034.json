@@ -1,0 +1,128 @@
+{
+ "id": "2001034",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק מימי חופין, תשי\"ז-1956",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%99%D7%9E%D7%99_%D7%97%D7%95%D7%A4%D7%99%D7%9F",
+  "revision": "2935287",
+  "revised_at": "2025-05-27T16:15:41Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "152820"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "הגדרת מימי חופין"
+    }
+   ],
+   "amended_by": "תש\"ן",
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000510",
+         "runs": [
+          {
+           "text": "בחוק הפרשנות, התשמ\"א-1981"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "על אף האמור "
+      },
+      {
+       "kind": "link",
+       "law": "2000510",
+       "section": "section-1",
+       "runs": [
+        {
+         "text": "בסעיף 1 לחוק הפרשנות, התשמ\"א-1981"
+        }
+       ]
+      },
+      {
+       "text": ", תחול ההגדרה של מימי חופין כאמור בסעיף קטן (א) גם על חיקוקים והוראות מינהל שניתנו לפני תחילת "
+      },
+      {
+       "runs": [
+        {
+         "text": "החוק האמור"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "חלק מן הים של המדינה - מהו"
+    }
+   ],
+   "amended_by": "תש\"ן",
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "כל מקום בדין שנאמר בו, כי חלק מן הים הפתוח שעל חופי המדינה נכלל בתחומיה או חל עליו דין פלוני או סמכות לפי דין פלוני, ותחומו של אותו חלק לא נקבע או שנקבע במרחק שהוא פחות משנים עשר מילים ימיים מנקודת השפל או מנקודה אחרת שבחוף - יהיה תחומו שנים עשר מילים ימיים כאמור."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום י\"ח בחשון תשי\"ז (28 באוקטובר 1956).",
+ "signatures": [
+  "דוד בן-גוריון, ראש הממשלה",
+  "יצחק בן-צבי, נשיא המדינה"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשי\"ז, 2",
+   "title": "חוק מימי חופין",
+   "url": "https://fs.knesset.gov.il/3/law/3_lsr_210201.pdf"
+  },
+  {
+   "citation": "תש\"ן, 90",
+   "title": "תיקון",
+   "url": "https://fs.knesset.gov.il/12/law/12_lsr_210794.pdf"
+  }
+ ],
+ "schema_version": 1
+}

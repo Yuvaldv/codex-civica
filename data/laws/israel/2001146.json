@@ -1,0 +1,2567 @@
+{
+ "id": "2001146",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק עידוד התעשיה (מסים), תשכ\"ט-1969",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%99%D7%93%D7%95%D7%93_%D7%94%D7%AA%D7%A2%D7%A9%D7%99%D7%94_(%D7%9E%D7%A1%D7%99%D7%9D)",
+  "revision": "2966971",
+  "revised_at": "2025-12-09T06:38:09Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "2140118"
+ },
+ "body": [
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק א': הגדרות"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-1"
+  },
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "הגדרות"
+    }
+   ],
+   "amended_by": "תשל\"ח, תשמ\"ז, תשע\"ג",
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בחוק זה -"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(1)",
+     "runs": [
+      {
+       "text": "תהא לכל מונח המשמעות שיש לו "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+       "runs": [
+        {
+         "text": "בפקודת מס הכנסה"
+        }
+       ]
+      },
+      {
+       "text": " (להלן - הפקודה), זולת אם יש בחוק הוראה מפורשת אחרת;"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "number": "(2)",
+     "runs": [
+      {
+       "text": "\"חברה תעשייתית\" - חברה תושבת ישראל שהתאגדה בישראל שלפחות 90% מהכנסותיה, בשנת מס, למעט הכנסות ממילווה בטחון, הם ממפעל תעשייתי שבבעלותה הנמצא בישראל או באזור כהגדרתו "
+      },
+      {
+       "runs": [
+        {
+         "text": "בסעיף 3א לפקודה"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ],
+     "children": [
+      {
+       "kind": "definition",
+       "runs": [
+        {
+         "text": "\"מפעל תעשייתי\" - מפעל תעשייתי שבבעלותה של חברה תעשייתית שעיקר פעילותו בשנת המס היא פעילות ייצורית; לענין זה יראו, בין היתר, את הפעילויות המפורטות "
+        },
+        {
+         "runs": [
+          {
+           "text": "בתוספת"
+          }
+         ]
+        },
+        {
+         "text": " כפעילויות שאינן ייצוריות;"
+        }
+       ],
+       "children": [
+        {
+         "kind": "paragraph",
+         "runs": [
+          {
+           "kind": "note",
+           "runs": [
+            {
+             "text": "לפי תקנות עידוד התעשיה (מסים) (בתי מלון), תשל\"א-1971, לענין החלת הוראות החוק לגבי חברה שהיא בעלת בית מלון, במקום התנאי הקבוע בהגדרה \"מפעל תעשייתי\" יחול תנאי זה: \"אשר הכנסתה מבית מלון, בשנת המס, מפעילות שאינה ייצורית אינה עולה על 25% מסך כל הכנסתה מבית מלון באותה שנה\"."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "kind": "definition",
+       "runs": [
+        {
+         "text": "\"נכס עסקי\" - "
+        },
+        {
+         "kind": "note",
+         "runs": [
+          {
+           "text": "(נמחקה);"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "kind": "definition",
+       "runs": [
+        {
+         "text": "\"מפעלים תעשייתיים בני קו ייצור אחד\" -"
+        }
+       ],
+       "children": [
+        {
+         "kind": "paragraph",
+         "number": "(1)",
+         "runs": [
+          {
+           "text": "מפעלים תעשייתיים, המשתייכים לענף כלכלי אחד, או"
+          }
+         ]
+        },
+        {
+         "kind": "paragraph",
+         "number": "(2)",
+         "runs": [
+          {
+           "text": "קבוצה של מפעלים אשר בכל אחד מהם נתמלאה לפחות אחת מאלה:"
+          }
+         ],
+         "children": [
+          {
+           "kind": "paragraph",
+           "number": "(א)",
+           "runs": [
+            {
+             "text": "75% לפחות מפדיונו הוא ממוצריו המשמשים חומר גלם או מוצר ביניים למוצריו של מפעל אחר מתוך הקבוצה;"
+            }
+           ]
+          },
+          {
+           "kind": "paragraph",
+           "number": "(ב)",
+           "runs": [
+            {
+             "text": "כחומר גלם או מוצר ביניים למוצריו משמשים מוצרים של מפעל אחר מתוך הקבוצה, שמהם מפיק אותו מפעל אחר 75% לפחות מפדיונו;"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "kind": "definition",
+       "runs": [
+        {
+         "text": "\"בעל שליטה\" - כמשמעותו "
+        },
+        {
+         "runs": [
+          {
+           "text": "בסעיף 32(9) לפקודה"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ב': ניכוי הפחתה"
+    }
+   ],
+   "amended_by": "תשמ\"ז",
+   "level": 1,
+   "anchor": "part-2"
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "זכות לניכוי פחת והפחתה לנכסים מסויימים"
+    }
+   ],
+   "amended_by": "תשל\"ה, תשל\"ח, תשמ\"ז",
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "חברה תעשייתית שהוכיחה, להנחת דעתו של פקיד השומה, כי בשנת המס 1968 או לאחריה, רכשה בתום לב פטנט, או זכות לניצול פטנט, או ידע, המשמשים לפיתוחו או לקידומו של המפעל, תהא זכאית להפחתה בשיעור של 12¹⁄₂% מן המחיר המקורי שלהם במשך שמונה שנים, משנת המס שבה החלה להשתמש בהם."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "amended_by": "תשל\"ה, תשל\"ח",
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "סייג לניכוי"
+    }
+   ],
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "סכומים הניתנים לניכוי כהוצאה לפי כל דין, לא יחולו עליהם הוראות "
+      },
+      {
+       "runs": [
+        {
+         "text": "פרק זה"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4א.",
+   "amended_by": "תשל\"ה, תשל\"ח, תשמ\"ז",
+   "anchor": "section-4א",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4ב.",
+   "amended_by": "תשמ\"ב, תשמ\"ג, תשמ\"ז",
+   "anchor": "section-4ב",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "amended_by": "תשל\"ה, תשנ\"ג",
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ב'1: ניכויים מיוחדים"
+    }
+   ],
+   "amended_by": "תשל\"ח",
+   "level": 1,
+   "anchor": "part-3"
+  },
+  {
+   "kind": "section",
+   "number": "5א.",
+   "amended_by": "תשל\"ח, תש\"ם, תשמ\"א, תשמ\"ז",
+   "anchor": "section-5א",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5ב.",
+   "title": [
+    {
+     "text": "ניכוי הוצאות הנפקה"
+    }
+   ],
+   "amended_by": "תשל\"ח",
+   "anchor": "section-5ב",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "חברה תעשייתית שהוכיחה להנחת דעתו של פקיד השומה כי בשנת המס היו לה הוצאות להנפקת מניות הנרשמות למסחר בבורסה תהא זכאית לנכותן בשלושה שיעורים שנתיים שווים החל באותה שנה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ג': ניכוי נוסף "
+    },
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "(בוטל)"
+      }
+     ]
+    }
+   ],
+   "amended_by": "תשמ\"ז",
+   "level": 1,
+   "anchor": "part-4"
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "amended_by": "תשל\"ד-2, תשל\"ו, תשמ\"ז",
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7.",
+   "amended_by": "תשל\"ד-2, תשל\"ו, תשמ\"ז",
+   "anchor": "section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "8.",
+   "amended_by": "תשל\"ד-2, תשל\"ו, תשמ\"ז",
+   "anchor": "section-8",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "8א.",
+   "amended_by": "תשל\"ד-2, תשל\"ו, תשמ\"ז",
+   "anchor": "section-8א",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "9.",
+   "amended_by": "תשמ\"ז",
+   "anchor": "section-9",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "10.",
+   "amended_by": "תשל\"ד-2, תשל\"ו, תשמ\"ז",
+   "anchor": "section-10",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "11.",
+   "amended_by": "תשמ\"ז",
+   "anchor": "section-11",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "12.",
+   "amended_by": "תשמ\"ז",
+   "anchor": "section-12",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ד': ניכוי הפרשי הצמדה "
+    },
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "(בוטל)"
+      }
+     ]
+    }
+   ],
+   "amended_by": "תשמ\"ז",
+   "level": 1,
+   "anchor": "part-5"
+  },
+  {
+   "kind": "section",
+   "number": "13.",
+   "amended_by": "תשל\"ד-2, תשל\"ו, תשמ\"ז",
+   "anchor": "section-13",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "14.",
+   "amended_by": "תשל\"ד-2, תשל\"ו, תשמ\"ז",
+   "anchor": "section-14",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "15.",
+   "amended_by": "תשל\"ד-2, תשמ\"ז",
+   "anchor": "section-15",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "16.",
+   "amended_by": "תשמ\"ז",
+   "anchor": "section-16",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "17.",
+   "amended_by": "תשמ\"ז",
+   "anchor": "section-17",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "18.",
+   "amended_by": "תשמ\"ז",
+   "anchor": "section-18",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ה': מס הכנסה של חברה תעשייתית "
+    },
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "(בוטל)"
+      }
+     ]
+    }
+   ],
+   "amended_by": "תשל\"ה, תשל\"ח, תשמ\"ז",
+   "level": 1,
+   "anchor": "part-6"
+  },
+  {
+   "kind": "section",
+   "number": "19.",
+   "amended_by": "תש\"ל, תשל\"ד, תשל\"ה, תשל\"ח, תשמ\"ו, תשמ\"ז",
+   "anchor": "section-19",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "20.",
+   "amended_by": "תשל\"ה, תשל\"ח, תשמ\"ז",
+   "anchor": "section-20",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "21.",
+   "amended_by": "תשל\"ה, תשל\"ח, תשמ\"ז",
+   "anchor": "section-21",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "21א.",
+   "amended_by": "תשל\"ח, תשנ\"ה",
+   "anchor": "section-21א",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ו': דו\"חות מאוחדים"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-7"
+  },
+  {
+   "kind": "section",
+   "number": "22.",
+   "title": [
+    {
+     "text": "הגדרות"
+    }
+   ],
+   "anchor": "section-22",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "runs": [
+        {
+         "text": "בפרק זה"
+        }
+       ]
+      },
+      {
+       "text": " -"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"שליטה\" - הזכות לשני שלישים לפחות מכוח ההצבעה ומהזכות למנות מנהלים;"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"חברת אם\" -"
+      }
+     ],
+     "children": [
+      {
+       "kind": "paragraph",
+       "number": "(1)",
+       "runs": [
+        {
+         "text": "חברה תעשייתית השולטת בחברה תעשייתית והמפעלים התעשייתיים שבבעלות שתיהן הם בני קו ייצור אחד;"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(2)",
+       "runs": [
+        {
+         "text": "חברה שאינה חברה תעשייתית השולטת בחברה תעשייתית ולפחות 80% מרכושה מושקע, בהון מניות או בהלוואות לשלוש שנים לפחות, בחברות תעשייתיות, שיש לה בהן לפחות 50% מזכות ההצבעה ומהזכות לרווחים;"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"חברת בת\" - חברה תעשייתית הנשלטת על ידי חברת אם."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "23.",
+   "title": [
+    {
+     "text": "זכות להגשת דו\"ח מאוחד"
+    }
+   ],
+   "anchor": "section-23",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "חברת אם כמשמעותה "
+      },
+      {
+       "runs": [
+        {
+         "text": "בפיסקה (1) להגדרת "
+        },
+        {
+         "kind": "note",
+         "runs": [
+          {
+           "text": "\""
+          }
+         ]
+        },
+        {
+         "text": "חברת אם"
+        },
+        {
+         "kind": "note",
+         "runs": [
+          {
+           "text": "\""
+          }
+         ]
+        },
+        {
+         "text": " בסעיף 22"
+        }
+       ]
+      },
+      {
+       "text": " וכן חברת אם כמשמעותה "
+      },
+      {
+       "runs": [
+        {
+         "text": "בפסקה (2) להגדרה האמורה"
+        }
+       ]
+      },
+      {
+       "text": ", שהמפעלים התעשייתיים של כל חברות הבת שבשליטתה הם בני קו ייצור אחד, רשאיות להגיש את הדו\"ח לפי "
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיף 131(א)(3) לפקודה"
+        }
+       ]
+      },
+      {
+       "text": " במאוחד, אם הודיעו לפקיד השומה בכתב תוך שנת המס לגביה מוגש הדו\"ח על כוונתן לעשות כך, ובלבד שאם שליטת חברת האם בחברת הבת הושגה לאחר תחילת חוק זה לא יהיו רשאיות להגיש דו\"ח מאוחד אלא משנת המס השלישית שלאחר השגת השליטה."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "לא היו כל המפעלים התעשייתיים של חברות הבת של חברת אם כמשמעותה "
+      },
+      {
+       "runs": [
+        {
+         "text": "בפסקה (2) להגדרת "
+        },
+        {
+         "kind": "note",
+         "runs": [
+          {
+           "text": "\""
+          }
+         ]
+        },
+        {
+         "text": "חברת אם"
+        },
+        {
+         "kind": "note",
+         "runs": [
+          {
+           "text": "\""
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "text": ", בני קו ייצור אחד, תהיה חברת האם רשאית להגיש דו\"ח מאוחד רק עם חברת בת שבה מושקע הסכום הגדול ביותר מסך כל השקעותיה בחברות בת. לענין זה יראו מספר חברות בת שמפעליהם התעשייתיים הם בני קו ייצור אחד, כחברת בת אחת."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "24.",
+   "title": [
+    {
+     "text": "שומה לפי דו\"ח מאוחד"
+    }
+   ],
+   "anchor": "section-24",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "משהוגש דו\"ח מאוחד, יראו את ההכנסה החייבת או ההפסד המתואם של כל אחת מהחברות, כהכנסתה החייבת או כהפסדה המתואם של חברת האם, והשומה תיערך על שם חברת האם."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "הגשת דו\"ח מאוחד לא תפטור מחובתה של כל אחת מן החברות להגיש דו\"ח נפרד לפי "
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיף 131(א)(3) לפקודה"
+        }
+       ]
+      },
+      {
+       "text": ", ואם יש צורך בדבר אפשר לגבות את המס שחייבת בו חברת האם כאמור גם מחברת הבת, אף על פי שלא נישומה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "25.",
+   "title": [
+    {
+     "text": "אי שינוי שיטה"
+    }
+   ],
+   "anchor": "section-25",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "הוגש דו\"ח מאוחד לשנת מס פלונית, יוגש דו\"ח מאוחד גם לשנות המס שלאחריה אלא אם פקיד השומה הורה אחרת לפי בקשת חברת האם או חברת הבת וקבע את התיאומים שייעשו לפי זה."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "פקיד השומה רשאי להורות כאמור בסעיף קטן (א) אף ביזמתו הוא, אם השתנו התנאים המזכים בהגשת דו\"ח מאוחד, או אם ראה נימוקים מיוחדים למתן הוראה כאמור ופירש נימוקים אלה בכתב."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "26.",
+   "title": [
+    {
+     "text": "קביעת כללים"
+    }
+   ],
+   "anchor": "section-26",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שר האוצר רשאי לקבוע בתקנות כללים לענין "
+      },
+      {
+       "runs": [
+        {
+         "text": "פרק זה"
+        }
+       ]
+      },
+      {
+       "text": " ובמיוחד בדבר -"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(1)",
+     "runs": [
+      {
+       "text": "הגבלת סכום ההפסדים של חברת הבת המותרים לקיזוז כנגד הכנסותיה של חברת האם, עד לסכום ההשקעה של חברת האם בחברת הבת;"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(2)",
+     "runs": [
+      {
+       "text": "חיוב חברת האם בשל חובות שנמחלו לחברת הבת בעת ניתוקה מחברת האם, או בעת פירוקה, וקוזזו בעבר;"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(3)",
+     "runs": [
+      {
+       "text": "הוספת סכום הפסדים של חברת הבת שהותרו לקיזוז כנגד הכנסות חברת האם על סכום התמורה לענין ריווח הון לפי "
+      },
+      {
+       "runs": [
+        {
+         "text": "חלק ה' לפקודה"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(4)",
+     "runs": [
+      {
+       "text": "דחיית שומת המס או גבייתו ודחיית קיזוז ההפסדים בשל עיסקאות שבין החברות שהגישו דו\"ח מאוחד, הכל כפי שיפורט בתקנות;"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(5)",
+     "runs": [
+      {
+       "text": "חישוב המס בהתחשב בחלוקת דיבידנד בין החברות שהגישו דו\"ח מאוחד."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "27.",
+   "title": [
+    {
+     "text": "הפסדים מלפני הגשת דו\"ח מאוחד"
+    }
+   ],
+   "anchor": "section-27",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "על אף האמור "
+      },
+      {
+       "kind": "link",
+       "section": "section-23",
+       "runs": [
+        {
+         "text": "בסעיפים 23"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "runs": [
+        {
+         "text": "ו-24"
+        }
+       ]
+      },
+      {
+       "text": " לא ייכלל בדו\"ח המאוחד הפסד שהיה לחברת האם או לחברת הבת לפני שנת המס שלגביה הוגש דו\"ח מאוחד, ושניתן להעברה לשנים שלאחר מכן לפי "
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיף 28 לפקודה"
+        }
+       ]
+      },
+      {
+       "text": "; הפסד כאמור יותר לקיזוז כנגד ההכנסה של החברה שבה נוצר, ורק יתרת ההכנסה החייבת שנשארה לאחר הקיזוז תיכלל בדו\"ח המאוחד."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ז': מיזוג חברות "
+    },
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "(בוטל)"
+      }
+     ]
+    }
+   ],
+   "amended_by": "תשנ\"ג",
+   "level": 1,
+   "anchor": "part-8"
+  },
+  {
+   "kind": "section",
+   "number": "28.",
+   "amended_by": "תשנ\"ג",
+   "anchor": "section-28",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "29.",
+   "amended_by": "תשנ\"ג",
+   "anchor": "section-29",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "30.",
+   "amended_by": "תשנ\"ג",
+   "anchor": "section-30",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "31.",
+   "amended_by": "תשנ\"ג",
+   "anchor": "section-31",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "32.",
+   "amended_by": "תשנ\"ג",
+   "anchor": "section-32",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "33.",
+   "amended_by": "תשנ\"ג",
+   "anchor": "section-33",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "34.",
+   "amended_by": "תשנ\"ג",
+   "anchor": "section-34",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "35.",
+   "amended_by": "תשנ\"ג",
+   "anchor": "section-35",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "36.",
+   "amended_by": "תשנ\"ג",
+   "anchor": "section-36",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "37.",
+   "amended_by": "תשנ\"ג",
+   "anchor": "section-37",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "38.",
+   "amended_by": "תשנ\"ג",
+   "anchor": "section-38",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "39.",
+   "amended_by": "תשנ\"ג",
+   "anchor": "section-39",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "40.",
+   "amended_by": "תשנ\"ג",
+   "anchor": "section-40",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "41.",
+   "amended_by": "תשנ\"ג",
+   "anchor": "section-41",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "42.",
+   "amended_by": "תשנ\"ג",
+   "anchor": "section-42",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "43.",
+   "amended_by": "תשנ\"ג",
+   "anchor": "section-43",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ח': כללי"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-9"
+  },
+  {
+   "kind": "section",
+   "number": "44.",
+   "amended_by": "תשמ\"ז",
+   "anchor": "section-44",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "45.",
+   "amended_by": "תשמ\"ז",
+   "anchor": "section-45",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "46.",
+   "title": [
+    {
+     "text": "ערר"
+    }
+   ],
+   "amended_by": "תשמ\"ז, תשנ\"ג",
+   "anchor": "section-46",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "הרואה עצמו מקופח על ידי החלטת פקיד השומה כמפורש להלן, רשאי לערור לועדת ערר:"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(1)",
+     "runs": [
+      {
+       "text": "החלטה שלא להתיר לו הטבה לפי חוק זה בשל אחת הסיבות הבאות:"
+      }
+     ],
+     "children": [
+      {
+       "kind": "paragraph",
+       "number": "(א)",
+       "runs": [
+        {
+         "text": "החברה איננה חברה תעשייתית כהגדרתה "
+        },
+        {
+         "kind": "link",
+         "section": "section-1",
+         "runs": [
+          {
+           "text": "בסעיף 1"
+          }
+         ]
+        },
+        {
+         "text": ", או חדלה להיות חברה כאמור;"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(ב)",
+       "runs": [
+        {
+         "text": "הפטנט או הידע אינם דרושים לפיתוחו או קידומו של המפעל התעשייתי כאמור "
+        },
+        {
+         "kind": "link",
+         "section": "section-2",
+         "runs": [
+          {
+           "text": "בסעיף 2(ב)"
+          }
+         ]
+        },
+        {
+         "text": ";"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(ג)",
+       "runs": [
+        {
+         "kind": "note",
+         "runs": [
+          {
+           "text": "(בוטל);"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(ד)",
+       "runs": [
+        {
+         "text": "החברות המבקשות להגיש דו\"ח מאוחד אינן חברות אם ובת כמשמעותן "
+        },
+        {
+         "kind": "link",
+         "section": "section-22",
+         "runs": [
+          {
+           "text": "בסעיף 22"
+          }
+         ]
+        },
+        {
+         "text": ";"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(ה)",
+       "runs": [
+        {
+         "text": "החברות המבקשות להגיש דו\"ח מאוחד לא מילאו אחרי הכללים והתנאים שנקבעו לענין הגשת דו\"ח מאוחד על פי "
+        },
+        {
+         "kind": "link",
+         "section": "section-26",
+         "runs": [
+          {
+           "text": "סעיף 26"
+          }
+         ]
+        },
+        {
+         "text": ";"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(ו)",
+       "runs": [
+        {
+         "text": "החברות המבקשות להגיש דו\"ח מאוחד אינן בעלות מפעלים תעשייתיים בני קו ייצור אחד, כמשמעותו "
+        },
+        {
+         "kind": "link",
+         "section": "section-1",
+         "runs": [
+          {
+           "text": "בסעיף 1"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(2)",
+     "runs": [
+      {
+       "text": "החלטה שלא לאפשר הפסקת הגשת דו\"ח מאוחד על פי "
+      },
+      {
+       "kind": "link",
+       "section": "section-25",
+       "runs": [
+        {
+         "text": "סעיף 25"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "47.",
+   "title": [
+    {
+     "text": "ועדת ערר"
+    }
+   ],
+   "anchor": "section-47",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "שר המשפטים, בהתייעצות עם שר האוצר, ימנה לצורך "
+      },
+      {
+       "kind": "link",
+       "section": "section-46",
+       "runs": [
+        {
+         "text": "סעיף 46"
+        }
+       ]
+      },
+      {
+       "text": ", ועדות ערר של 3 חברים כל אחת; יושב ראש ועדה יהיה שופט בית משפט מחוזי, ולפחות אחד משני החברים האחרים לא יהיה עובד מדינה."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "החלטתה של הועדה תהיה סופית."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ג)",
+     "runs": [
+      {
+       "text": "לועדת הערר יהיו הסמכויות "
+      },
+      {
+       "runs": [
+        {
+         "text": "שבסעיפים 11–9 לחוק ועדות חקירה, תשכ\"ט-1968"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ד)",
+     "runs": [
+      {
+       "text": "הועדה רשאית לחייב את הצדדים בהוצאות הערר, לרבות שכר טרחת עורך דין, הוצאות נסיעה ושכר בטלה של עדים."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ה)",
+     "runs": [
+      {
+       "text": "שר המשפטים רשאי להתקין תקנות בדבר סדרי הדין בועדת ערר, שכר חבריה ואגרת ערר."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "48.",
+   "title": [
+    {
+     "text": "תחולת הוראות "
+    },
+    {
+     "runs": [
+      {
+       "text": "הפקודה"
+      }
+     ]
+    }
+   ],
+   "anchor": "section-48",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "הוראות "
+      },
+      {
+       "runs": [
+        {
+         "text": "הפקודה"
+        }
+       ]
+      },
+      {
+       "text": " יחולו על חוק זה כאילו היה חלק ממנה, בשינויים הנובעים מהוראות חוק זה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "49.",
+   "title": [
+    {
+     "text": "תחולת החוק על הובלה ימית ואווירית ובתי מלון"
+    }
+   ],
+   "amended_by": "תשל\"ה, תשל\"ח, תשמ\"ז",
+   "anchor": "section-49",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "האמור בחוק זה על חברה תעשייתית יחול, בשינויים המחוייבים לפי הענין, גם על חברה תושבת ישראל אשר לפחות 90% מהכנסותיה, למעט הכנסות ממילווה בטחון, הם מאחד מאלה:"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(1)",
+     "runs": [
+      {
+       "text": "הפעלת כלי שיט בהובלה בינלאומית ובלבד שמרביתם של כלי השיט רשומים בישראל או חייבים ברישום בישראל;"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(2)",
+     "runs": [
+      {
+       "text": "הפעלת אווירונים להובלה ציבורית ובלבד שמרביתם של האווירונים רשומים בישראל או חייבים ברישום בישראל;"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(3)",
+     "runs": [
+      {
+       "text": "בית מלון כמשמעותו "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99_%D7%AA%D7%99%D7%99%D7%A8%D7%95%D7%AA_(%D7%91%D7%AA%D7%99_%D7%9E%D7%9C%D7%95%D7%9F)",
+       "runs": [
+        {
+         "text": "בצו הפיקוח על מצרכים ושירותים (בתי מלון), תשכ\"ז-1967"
+        }
+       ]
+      },
+      {
+       "text": ", שלגביו קיבלה החברה אישור כמשמעותו "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99_%D7%AA%D7%99%D7%99%D7%A8%D7%95%D7%AA_(%D7%A2%D7%A1%D7%A7_%D7%9E%D7%90%D7%95%D7%A9%D7%A8_%D7%9C%D7%AA%D7%99%D7%99%D7%A8)",
+       "runs": [
+        {
+         "text": "בצו הפיקוח על מצרכים ושירותים (זיהוי עסקים למכירת טובין ומתן שירותים לתיירים), תשכ\"ז-1967"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "50.",
+   "title": [
+    {
+     "text": "תחולה על מפעלים בבעלות אגודה שיתופית להתיישבות חקלאית"
+    }
+   ],
+   "amended_by": "תשל\"ח, תשל\"ח-2",
+   "anchor": "section-50",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "על אף האמור "
+      },
+      {
+       "kind": "link",
+       "section": "section-1",
+       "runs": [
+        {
+         "text": "בסעיף 1"
+        }
+       ]
+      },
+      {
+       "text": " יראו, לענין "
+      },
+      {
+       "runs": [
+        {
+         "text": "הפרקים ב'"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "runs": [
+        {
+         "text": "ב'1"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "runs": [
+        {
+         "text": "ג'"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "runs": [
+        {
+         "text": "ו"
+        },
+        {
+         "kind": "note",
+         "runs": [
+          {
+           "text": "-"
+          }
+         ]
+        },
+        {
+         "text": "ד'"
+        }
+       ]
+      },
+      {
+       "text": ", אגודה שיתופית שסווגה על-ידי רשם האגודות השיתופיות כאגודה שיתופית להתיישבות חקלאית ושבבעלותה נמצא מפעל העוסק בתעשיה, כחברה תעשייתית ואת המפעל כמפעל תעשייתי, אף כי לא נתמלאו התנאים האמורים בהגדרת \"חברה תעשייתית\" ובלבד שהמפעל מנהל ספרי חשבון נפרדים וממלא אחרי יתר התנאים שבהגדרת \"מפעל תעשייתי\"."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "שר האוצר, באישור ועדת הכספים של הכנסת, יתקין תקנות להפעלת הוראות חוק זה על חברות תעשייתיות ומפעלים תעשייתיים כאמור בסעיף קטן (א)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "51.",
+   "title": [
+    {
+     "text": "תחולה לגבי אגודות שיתופיות"
+    }
+   ],
+   "anchor": "section-51",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בהפעלת חוק זה לגבי חברות תעשייתיות שהן אגודות שיתופיות ולגבי חברות כאמור "
+      },
+      {
+       "kind": "link",
+       "section": "section-49",
+       "runs": [
+        {
+         "text": "בסעיף 49"
+        }
+       ]
+      },
+      {
+       "text": " יחולו הוראותיו, בשינויים המחוייבים לפי הענין, ובתיאומים ששר האוצר, באישור ועדת הכספים של הכנסת, קבע אותם בתקנות."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "52.",
+   "title": [
+    {
+     "text": "תקנות"
+    }
+   ],
+   "amended_by": "תשל\"ח, תשמ\"ז",
+   "anchor": "section-52",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "שר האוצר ממונה על ביצוע חוק זה והוא רשאי להתקין תקנות בכל ענין הנוגע לביצועו, לרבות בדבר -"
+      }
+     ],
+     "children": [
+      {
+       "kind": "paragraph",
+       "number": "(1)",
+       "runs": [
+        {
+         "kind": "note",
+         "runs": [
+          {
+           "text": "(בוטלה);"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(2)",
+       "runs": [
+        {
+         "kind": "note",
+         "runs": [
+          {
+           "text": "(בוטלה);"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(3)",
+       "runs": [
+        {
+         "text": "הנסיבות שבהן ניתן להמשיך ולראות חברה כחברה תעשייתית, אף אם בשנה מסויימת עלה אחוז הכנסותיה, שלא ממפעלה התעשייתי מעל למותר בהגדרת חברה תעשייתית, ובלבד שלא חל שינוי מהותי באופיה ופעולתה של החברה."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "תחילתן של תקנות לפי סעיף זה, מיום תחילתו של חוק זה, אלא אם נקבע אחרת."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "53.",
+   "title": [
+    {
+     "text": "שינוי "
+    },
+    {
+     "runs": [
+      {
+       "text": "התוספת"
+      }
+     ]
+    },
+    {
+     "text": " ושינוי שיעורים"
+    }
+   ],
+   "amended_by": "תשל\"ח",
+   "anchor": "section-53",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שר האוצר, באישור ועדת הכספים של הכנסת, רשאי בצו, להוסיף על "
+      },
+      {
+       "runs": [
+        {
+         "text": "התוספת"
+        }
+       ]
+      },
+      {
+       "text": " או לגרוע ממנה ולשנות את השיעורים הקבועים בהגדרות \"חברה תעשייתית\" או חברה כאמור "
+      },
+      {
+       "kind": "link",
+       "section": "section-49",
+       "runs": [
+        {
+         "text": "בסעיף 49"
+        }
+       ]
+      },
+      {
+       "text": ", לגבי סוגי מפעלים או חברות מסויימים."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "54.",
+   "amended_by": "תשמ\"ז",
+   "anchor": "section-54",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "תוספת"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-10"
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "("
+      },
+      {
+       "kind": "link",
+       "section": "section-1",
+       "runs": [
+        {
+         "text": "סעיף 1"
+        }
+       ]
+      },
+      {
+       "text": ")"
+      }
+     ]
+    }
+   ],
+   "level": 3,
+   "anchor": "part-11"
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פעילויות שאינן ייצוריות"
+    }
+   ],
+   "level": 2,
+   "anchor": "part-12"
+  },
+  {
+   "kind": "section",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "אריזה - למעט אריזה בחישוב הוצאותיו של בית אריזה"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בניה"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "מסחר"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחבורה - למעט תחבורה בחישוב הוצאותיה של חברה כאמור "
+      },
+      {
+       "runs": [
+        {
+         "text": "בסעיף 49(1) ו-(2)"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "החסנה"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תקשורת"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שירותים סניטריים"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שירותים אישיים - למעט שירותים אישיים בחישוב הוצאותיו של בית מלון"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "amended_by": "ק\"ת תשל\"א",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "לגבי בית מלון - שירותים לאורחים שאינם לנים בו"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקסל בכנסת ביום א' באב תשכ\"ט (16 ביולי 1969).",
+ "signatures": [
+  "גולדה מאיר ראש הממשלה",
+  "זאב שרף שר האוצר",
+  "שניאור זלמן שזר נשיא המדינה"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשכ\"ט, 232",
+   "title": "חוק עידוד התעשיה (מסים)",
+   "url": "https://fs.knesset.gov.il/6/law/6_lsr_209106.pdf"
+  },
+  {
+   "citation": "תש\"ל, 152",
+   "title": "תיקון",
+   "url": "https://fs.knesset.gov.il/7/law/7_lsr_209105.pdf"
+  },
+  {
+   "citation": "תשל\"ד, 68",
+   "title": "תיקון מס' 2",
+   "url": "https://fs.knesset.gov.il/8/law/8_lsr_209103.pdf"
+  },
+  {
+   "citation": "תשל\"ד, 76",
+   "title": "תיקון מס' 3",
+   "url": "https://fs.knesset.gov.il/8/law/8_lsr_209104.pdf"
+  },
+  {
+   "citation": "תשל\"ה, 164",
+   "title": "תיקון מס' 4",
+   "url": "https://fs.knesset.gov.il/8/law/8_lsr_209102.pdf"
+  },
+  {
+   "citation": "תשל\"ו, 76",
+   "title": "תיקון מס' 5",
+   "url": "https://fs.knesset.gov.il/8/law/8_lsr_209101.pdf"
+  },
+  {
+   "citation": "תשל\"ח, 164",
+   "title": "תיקון מס' 6",
+   "url": "https://fs.knesset.gov.il/9/law/9_lsr_209100.pdf"
+  },
+  {
+   "citation": "תשל\"ח, 232",
+   "title": "ת\"ט",
+   "url": "https://fs.knesset.gov.il/9/law/9_lsr_ec_317802.pdf"
+  },
+  {
+   "citation": "תש\"ם, 103",
+   "title": "תיקון מס' 7",
+   "url": "https://fs.knesset.gov.il/9/law/9_lsr_209099.pdf"
+  },
+  {
+   "citation": "תשמ\"א, 290",
+   "title": "חוק מס הכנסה (ניכויים מיוחדים בשל אינפלציה) (הוראות שעה ותיקוני חוק)",
+   "url": "https://fs.knesset.gov.il/9/law/9_lsr_208722.pdf"
+  },
+  {
+   "citation": "תשמ\"ב, 258",
+   "title": "תיקון מס' 9",
+   "url": "https://fs.knesset.gov.il/10/law/10_lsr_209098.pdf"
+  },
+  {
+   "citation": "תשמ\"ג, 4",
+   "title": "ת\"ט",
+   "url": "https://fs.knesset.gov.il/10/law/10_lsr_ec_317822.pdf"
+  },
+  {
+   "citation": "תשמ\"ו, 243",
+   "title": "הוראת שעה",
+   "url": "https://fs.knesset.gov.il/11/law/11_lsr_210509.pdf"
+  },
+  {
+   "citation": "תשמ\"ז, 92",
+   "title": "תיקון מס' 72 לפקודת מס הכנסה",
+   "url": "https://fs.knesset.gov.il/11/law/11_lsr_210568.pdf"
+  },
+  {
+   "citation": "תשנ\"ג, 212",
+   "title": "תיקון מס' 94 לפקודת מס הכנסה",
+   "url": "https://fs.knesset.gov.il/13/law/13_lsr_211746.pdf"
+  },
+  {
+   "citation": "תשנ\"ה, 4",
+   "title": "תיקון מס' 12",
+   "url": "https://fs.knesset.gov.il/13/law/13_lsr_211063.pdf"
+  },
+  {
+   "citation": "תשע\"ג, 171",
+   "title": "חוק לשינוי סדרי עדיפויות לאומיים (תיקוני חקיקה להשגת יעדי התקציב לשנים 2013 ו-2014)",
+   "url": "https://fs.knesset.gov.il/19/law/19_lsr_301574.pdf"
+  },
+  {
+   "citation": "ק\"ת תשל\"א, 1325",
+   "title": "תיקון התוספת, בתי מלון"
+  }
+ ],
+ "pending": [
+  {
+   "citation": "2020-07-21",
+   "title": "חוק הארכת תקופות ודחיית מועדים בענייני הליכי מס ומענקי סיוע (נגיף הקורונה החדש – הוראת שעה – תיקוני חקיקה), התש\"ף–2020"
+  }
+ ],
+ "schema_version": 1
+}

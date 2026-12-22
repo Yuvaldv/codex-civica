@@ -1,0 +1,63 @@
+{
+ "id": "2001042",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק מניות בנקאיות בהסדר (הפחתת עמלות), התשמ\"ה-1985",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%A0%D7%99%D7%95%D7%AA_%D7%91%D7%A0%D7%A7%D7%90%D7%99%D7%95%D7%AA_%D7%91%D7%94%D7%A1%D7%93%D7%A8_(%D7%94%D7%A4%D7%97%D7%AA%D7%AA_%D7%A2%D7%9E%D7%9C%D7%95%D7%AA)",
+  "revision": "3020971",
+  "revised_at": "2026-06-21T18:48:29Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "150633"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "הפחתת עמלות"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "לא יחוב אדם בכל עמלה, דמי שמירה או תשלום כיוצא בהם בשל החזקת מניות כמשמעותן בהסדרים לרכישת ניירות ערך בנקאיים שפורסמו "
+      },
+      {
+       "kind": "link",
+       "url": "https://olaw.org.il/yalkut/yalkut-2971.pdf",
+       "runs": [
+        {
+         "text": "בילקוט הפרסומים 2971 מיום ט\"ז בחשון התשמ\"ה (23 באוקטובר 1983)"
+        }
+       ]
+      },
+      {
+       "text": ", שנחסמו בפקדון למשמרת בהתאם להסדר כאמור, אלא בשיעור כולל שאינו עולה על 0.1% לשנה מערכן, ואם חל עליו סעיף 3(ו) להסדר כאמור - יהיה פטור מכולם."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום י\"ג באב התשמ\"ה (31 ביולי 1985).",
+ "signatures": [
+  "שמעון פרס ראש הממשלה",
+  "חיים הרצוג נשיא המדינה"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשמ\"ה, 203",
+   "title": "חוק מניות בנקאיות בהסדר (הפחתת עמלות)",
+   "url": "https://fs.knesset.gov.il/11/law/11_lsr_210443.pdf"
+  }
+ ],
+ "schema_version": 1
+}

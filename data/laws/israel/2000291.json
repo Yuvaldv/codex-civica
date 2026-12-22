@@ -6571,7 +6571,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A0%D7%9B%D7%A1%D7%99_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94",
+       "law": "2001109",
+       "section": "section-5",
        "runs": [
         {
          "text": "סעיף 5(ד)(2) לחוק נכסי המדינה, התשי\"א-1951"
@@ -10077,7 +10078,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%A9%D7%A7_%D7%94%D7%97%D7%A9%D7%9E%D7%9C",
+         "law": "2001102",
          "runs": [
           {
            "text": "חוק משק החשמל, התשנ״ו–1996"
@@ -10550,7 +10551,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%91%D7%A7%D7%A8_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94",
+       "law": "2000976",
        "runs": [
         {
          "text": "חוק מבקר המדינה, תשי\"ח-1958 [נוסח משולב]"
@@ -10573,7 +10574,7 @@
     },
     {
      "kind": "link",
-     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A0%D7%9B%D7%A1%D7%99_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94",
+     "law": "2001109",
      "runs": [
       {
        "text": "חוק נכסי המדינה"
@@ -10591,7 +10592,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A0%D7%9B%D7%A1%D7%99_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94",
+       "law": "2001109",
        "runs": [
         {
          "text": "חוק נכסי המדינה, תשי\"א-1951"
@@ -11371,7 +11372,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%A9%D7%A7_%D7%94%D7%97%D7%A9%D7%9E%D7%9C",
+       "law": "2001102",
        "runs": [
         {
          "text": "חוק משק החשמל, התשנ״ו–1996"

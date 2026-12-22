@@ -1,0 +1,63 @@
+{
+ "id": "2001036",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק מינוי מזכיר הכנסת, תשכ\"ח-1968",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%99%D7%A0%D7%95%D7%99_%D7%9E%D7%96%D7%9B%D7%99%D7%A8_%D7%94%D7%9B%D7%A0%D7%A1%D7%AA",
+  "revision": "2935286",
+  "revised_at": "2025-05-27T16:15:39Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "149913"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "מינוי מזכיר הכנסת"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "על אף האמור "
+      },
+      {
+       "kind": "link",
+       "law": "2001393",
+       "runs": [
+        {
+         "text": "בכל דין אחר"
+        }
+       ]
+      },
+      {
+       "text": " יתמנה מזכיר הכנסת על ידי יושב-ראש הכנסת והסגנים ליושב-ראש."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום י\"ט באדר תשכ\"ח (19 במרס 1968).",
+ "signatures": [
+  "לוי אשכול ראש הממשלה",
+  "שניאור זלמן שזר נשיא המדינה"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשכ\"ח, 40",
+   "title": "חוק מינוי מזכיר הכנסת",
+   "url": "https://fs.knesset.gov.il/6/law/6_lsr_210198.pdf"
+  }
+ ],
+ "schema_version": 1
+}

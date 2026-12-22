@@ -1665,7 +1665,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A0%D7%9B%D7%A1%D7%99_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94",
+       "law": "2001109",
        "runs": [
         {
          "text": "חוק נכסי המדינה, התשי\"א-1951"
@@ -1706,7 +1706,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A0%D7%9B%D7%A1%D7%99_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94",
+       "law": "2001109",
+       "section": "section-5",
        "runs": [
         {
          "text": "בסעיף 5(ד)(2) לחוק נכסי המדינה, התשי\"א-1951"

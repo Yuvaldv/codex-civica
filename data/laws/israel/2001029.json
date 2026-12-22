@@ -1,0 +1,614 @@
+{
+ "id": "2001029",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק מילווה קצר מועד, התשמ\"ד-1984",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%99%D7%9C%D7%95%D7%95%D7%94_%D7%A7%D7%A6%D7%A8_%D7%9E%D7%95%D7%A2%D7%93",
+  "revision": "2991292",
+  "revised_at": "2026-02-20T05:08:59Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "336425"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "הרשאה ללוות"
+    }
+   ],
+   "amended_by": "תשמ\"ה, תשמ\"ה-2, תשמ\"ז, תשנ\"א, תשנ\"ה, תשנ\"ו, תשס\"ב",
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "הממשלה מורשית בזה ללוות, בשם המדינה, מילווה קצר מועד, ולהוציא למטרה זו איגרות חוב."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ג)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ד)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "סדרות של איגרות חוב"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "איגרות חוב יהיו רשומות על שם ויוצאו בסדרות."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "תשלום וערובה"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "הסכומים המשתלמים לפי איגרות החוב וכל ההוצאות הכרוכות בביצוע חוק זה ישולמו מתוך הכנסותיה הכלליות של המדינה ומתוך נכסיה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "מכירה במקור לבנק ישראל"
+    }
+   ],
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "הממשלה תמכור את איגרות החוב לבנק ישראל בלבד."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "title": [
+    {
+     "text": "תמורת איגרות החוב"
+    }
+   ],
+   "amended_by": "תשנ\"ו",
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "הממשלה לא תהיה רשאית להשתמש בתמורת איגרות חוב שנמכרו לבנק ישראל, אלא לשם פירעון המילווה לפי חוק זה או לתשלום הריבית עליו."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "title": [
+    {
+     "text": "פעולות מוניטריות"
+    }
+   ],
+   "amended_by": "תש\"ע",
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בנק ישראל ימכור את איגרות החוב לציבור ויקנה אותן ממנו, כל אימת שהדבר נחוץ לדעת נגיד בנק ישראל כדי להשיג את מטרות בנק ישראל ולמלא את תפקידיו כאמור "
+      },
+      {
+       "runs": [
+        {
+         "text": "בסעיפים 3"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "kind": "link",
+       "law": "2000128",
+       "runs": [
+        {
+         "text": "ו־4 לחוק בנק ישראל, התש\"ע-2010"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7.",
+   "title": [
+    {
+     "text": "קביעת תנאים לסוגי סדרות"
+    }
+   ],
+   "amended_by": "תשנ\"א, תשס\"ג",
+   "anchor": "section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "שר האוצר באישור ועדת הכספים של הכנסת (להלן - הועדה), יקבע בתקנות עניינים אלה לגבי כל סוג סדרות של איגרות חוב -"
+      }
+     ],
+     "children": [
+      {
+       "kind": "paragraph",
+       "number": "(1)",
+       "runs": [
+        {
+         "text": "התקופה אשר לה יוצאו איגרות החוב ודרכי פדיונן;"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(2)",
+       "runs": [
+        {
+         "text": "המחיר שבו יימכרו איגרות החוב לבנק ישראל או שיעור הריבית על איגרות חוב כאמור, או הרשאה לשר האוצר או למי שהוא הסמיך לקבוע את המחיר בתוך טווח מחירים או את שיעור הריבית בתוך טווח שיעורים;"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(3)",
+       "runs": [
+        {
+         "text": "נוסחן של איגרות החוב."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "8.",
+   "title": [
+    {
+     "text": "קביעת תנאים לסדרה"
+    }
+   ],
+   "amended_by": "תשנ\"א",
+   "anchor": "section-8",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שר האוצר או מי שהוא הסמיך יקבע לגבי כל סדרה של איגרות חוב עניינים אלה:"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(1)",
+     "runs": [
+      {
+       "text": "סוג הסדרה;"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(2)",
+     "runs": [
+      {
+       "text": "יום הוצאתה;"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(3)",
+     "runs": [
+      {
+       "text": "השווי הנקוב של איגגרות החוב;"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(4)",
+     "runs": [
+      {
+       "text": "סך כל שוויה הנקוב;"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(5)",
+     "runs": [
+      {
+       "text": "מועדי פדיון איגרות החוב;"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(6)",
+     "runs": [
+      {
+       "text": "אם נקבע מחיר של סדרה בתוך טווח של מחירים - המחיר שנקבע;"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(7)",
+     "runs": [
+      {
+       "text": "אם נקבע שיעור ריבית של סדרה בתוך טווח של שיעורים - השיעור שנקבע."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "9.",
+   "amended_by": "תשמ\"ה, תשמ\"ה-3, תשמ\"ז, תשנ\"א, תשנ\"ה",
+   "anchor": "section-9",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "10.",
+   "title": [
+    {
+     "text": "המינהלה"
+    }
+   ],
+   "anchor": "section-10",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "הנהלת ענייני המילווה תהיה בידי בנק ישראל (להלן - המינהלה)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "11.",
+   "title": [
+    {
+     "text": "פנקס איגרות חוב"
+    }
+   ],
+   "anchor": "section-11",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "המינהלה תנהל פנקס שבו יירשמו שמותיהם ומעניהם של בעלי איגרות החוב ושוויין הנקוב של איגרות החוב שבבעלותם."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "הפנקס ישמש ראיה לכאורה לכל ענין הרשום בו."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "12.",
+   "title": [
+    {
+     "text": "העברת איגרות חוב"
+    }
+   ],
+   "anchor": "section-12",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "איגרות החוב ניתנות להעברה, בכפוף לכל הגבלה שתיקבע לפי "
+      },
+      {
+       "kind": "link",
+       "section": "section-7",
+       "runs": [
+        {
+         "text": "סעיף 7(ב)(1)"
+        }
+       ]
+      },
+      {
+       "text": ", בכתב העברה חתום בידי המעביר והנעבר; כתב ההעברה יימסר למינהלה והיא תרשום בפנקס את ההעברה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "13.",
+   "title": [
+    {
+     "text": "רכישה ללא הוצאת איגרות חוב"
+    }
+   ],
+   "anchor": "section-13",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "המינהלה רשאית, על אף האמור בחוק זה, לנהל רישום של איגרות חוב שנרגו או שהועברו, בלי להוציא את איגרות החוב."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "14.",
+   "title": [
+    {
+     "text": "פטורים"
+    }
+   ],
+   "anchor": "section-14",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "על אף האמור "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%9E%D7%99%D7%9E%D7%95%D7%9F_%D7%9E%D7%91%D7%A6%D7%A2_%D7%A9%D7%9C%D7%95%D7%9D_%D7%94%D7%92%D7%9C%D7%99%D7%9C",
+       "runs": [
+        {
+         "text": "בסעיף 6 לחוק למימון מבצע שלום הגליל, התשמ\"ב-1982"
+        }
+       ]
+      },
+      {
+       "text": ", מכירת איגרות החוב תהיה פטורה מן ההיטל לפי "
+      },
+      {
+       "runs": [
+        {
+         "text": "פרק א' לחוק האמור"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "איגרות החוב והעברתן פטורות ממס בולים."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "15.",
+   "title": [
+    {
+     "text": "ביצוע ותקנות"
+    }
+   ],
+   "anchor": "section-15",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שר האוצר ממונה על ביצוע חוק זה והוא רשאי להתקין תקנות בכל ענין הנוגע לבביצועו."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום י\"א באדר א התשמ\"ד (4 בפברואר 1984).",
+ "signatures": [
+  "יצחק שמיר, ראש הממשלה",
+  "יגאל כהן־אורגד, שר האוצר",
+  "חיים הרצוג, נשיא המדינה"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשמ\"ד, 69",
+   "title": "חוק מילווה קצר מועד",
+   "url": "https://fs.knesset.gov.il/10/law/10_lsr_210160.pdf"
+  },
+  {
+   "citation": "תשמ\"ה, 22",
+   "title": "תיקון",
+   "url": "https://fs.knesset.gov.il/11/law/11_lsr_210256.pdf"
+  },
+  {
+   "citation": "תשמ\"ה, 170",
+   "title": "תיקון מס' 2",
+   "url": "https://fs.knesset.gov.il/11/law/11_lsr_210447.pdf"
+  },
+  {
+   "citation": "תשמ\"ה, 203",
+   "title": "תיקון מס' 3",
+   "url": "https://fs.knesset.gov.il/11/law/11_lsr_210445.pdf"
+  },
+  {
+   "citation": "תשמ\"ז, 138",
+   "title": "תיקון מס' 4",
+   "url": "https://fs.knesset.gov.il/11/law/11_lsr_210577.pdf"
+  },
+  {
+   "citation": "תשנ\"א, 216",
+   "title": "תיקון מס' 5",
+   "url": "https://fs.knesset.gov.il/12/law/12_lsr_210900.pdf"
+  },
+  {
+   "citation": "תשנ\"ה, 196",
+   "title": "תיקון מס' 6",
+   "url": "https://fs.knesset.gov.il/13/law/13_lsr_211166.pdf"
+  },
+  {
+   "citation": "תשנ\"ו, 378",
+   "title": "תיקון מס' 7 והוראת שעה",
+   "url": "https://fs.knesset.gov.il/14/law/14_lsr_211355.pdf"
+  },
+  {
+   "citation": "תשס\"ב, 172",
+   "title": "חוק ההסדרים במשק המדינה (תיקוני חקיקה להשגת יעדי התקציב והמדיניות הכלכלית לשנת הכספים 2002)",
+   "url": "https://fs.knesset.gov.il/15/law/15_lsr_300554.pdf"
+  },
+  {
+   "citation": "תשס\"ג, 142",
+   "title": "תיקון מס' 132 (תיקון) לפקודת מס הכנסה",
+   "url": "https://fs.knesset.gov.il/15/law/15_lsr_300606.pdf"
+  },
+  {
+   "citation": "תש\"ע, 474",
+   "title": "חוק בנק ישראל",
+   "url": "https://fs.knesset.gov.il/18/law/18_lsr_301176.pdf"
+  }
+ ],
+ "schema_version": 1
+}
