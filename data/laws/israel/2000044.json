@@ -1,0 +1,342 @@
+{
+ "id": "2000044",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק-יסוד: חופש העיסוק",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7-%D7%99%D7%A1%D7%95%D7%93:_%D7%97%D7%95%D7%A4%D7%A9_%D7%94%D7%A2%D7%99%D7%A1%D7%95%D7%A7",
+  "revision": "2934216",
+  "revised_at": "2025-05-27T15:29:40Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "163381"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "עקרונות יסוד"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "זכויות היסוד של האדם בישראל מושתתות על ההכרה בערך האדם, בקדושת חייו ובהיותו בן-חורין, והן יכובדו ברוח העקרונות "
+      },
+      {
+       "runs": [
+        {
+         "text": "שבהכרזה על הקמת מדינת ישראל"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "מטרה"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "חוק-יסוד זה מטרתו להגן על חופש העיסוק כדי לעגן בחוק-יסוד את ערכיה של מדינת ישראל כמדינה יהודית ודמוקרטית."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "חופש העיסוק"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "כל אזרח או תושב של המדינה זכאי לעסוק בכל עיסוק, מקצוע או משלח יד."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "פגיעה בחופש העיסוק"
+    }
+   ],
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "אין פוגעים בחופש העיסוק אלא בחוק ההולם את ערכיה של מדינת ישראל, שנועד לתכלית ראויה, ובמידה שאינה עולה על הנדרש, או לפי חוק כאמור מכוח הסמכה מפורשת בו."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "title": [
+    {
+     "text": "תחולה"
+    }
+   ],
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "כל רשות מרשויות השלטון חייבת לכבד את חופש העיסוק של כל אזרח או תושב."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "title": [
+    {
+     "text": "יציבות"
+    }
+   ],
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "אין בכוחן של תקנות שעת חירום לשנות חוק-יסוד זה, להפקיע זמנית את תוקפו או לקבוע בו תנאים."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7.",
+   "title": [
+    {
+     "text": "נוקשות"
+    }
+   ],
+   "anchor": "section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "אין לשנות חוק-יסוד זה אלא בחוק-יסוד שנתקבל ברוב של חברי הכנסת."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "8.",
+   "title": [
+    {
+     "text": "תוקפו של חוק חורג"
+    }
+   ],
+   "amended_by": "תשנ\"ח",
+   "anchor": "section-8",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "הוראת חוק הפוגעת בחופש העיסוק תהיה תקפה אף כשאינה בהתאם "
+      },
+      {
+       "kind": "link",
+       "section": "section-4",
+       "runs": [
+        {
+         "text": "לסעיף 4"
+        }
+       ]
+      },
+      {
+       "text": ", אם נכללה בחוק שנתקבל ברוב של חברי הכנסת ונאמר בו במפורש, שהוא תקף על אף האמור בחוק-יסוד זה; תוקפו של חוק כאמור יפקע בתום ארבע שנים מיום תחילתו, זולת אם נקבע בו מועד מוקדם יותר."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "ההוראה בדבר פקיעת תוקף, כאמור בסעיף קטן (א), לא תחול על חוק שהתקבל לפני תום שנה ממועד תחילתו של חוק-יסוד זה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "9.",
+   "title": [
+    {
+     "text": "ביטול"
+    }
+   ],
+   "anchor": "section-9",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7-%D7%99%D7%A1%D7%95%D7%93:_%D7%97%D7%95%D7%A4%D7%A9_%D7%94%D7%A2%D7%99%D7%A1%D7%95%D7%A7_(1992)",
+       "runs": [
+        {
+         "text": "חוק-יסוד: חופש העיסוק "
+        },
+        {
+         "kind": "note",
+         "runs": [
+          {
+           "text": "(ס\"ח תשנ\"ב, 114)"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "text": " - בטל."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "10.",
+   "title": [
+    {
+     "text": "הוראת שעה"
+    }
+   ],
+   "amended_by": "תשנ\"ז, תשנ\"ח",
+   "anchor": "section-10",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "הוראות חיקוק שאלמלא חוק-יסוד זה או חוק-היסוד שבוטל כאמור "
+      },
+      {
+       "kind": "link",
+       "section": "section-9",
+       "runs": [
+        {
+         "text": "בסעיף 9"
+        }
+       ]
+      },
+      {
+       "text": ", היו תקפות ערב תחילתו של חוק-יסוד זה יעמדו בתוקפן עד יום א' בניסן התשס\"ב (14 במרס 2002), אם לא בוטלו קודם לכן, ואולם פירושן של ההוראות האמורות ייעשה ברוח הוראות חוק-יסוד זה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "11.",
+   "anchor": "section-11",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000046",
+         "runs": [
+          {
+           "text": "בחוק-יסוד: כבוד האדם וחירותו"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום כ\"ו באדר התשנ\"ד (9 במרס 1994).",
+ "signatures": [
+  "יצחק רבין, ראש הממשלה",
+  "עזר וייצמן, נשיא המדינה",
+  "שבח וייס, יושב ראש הכנסת"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשנ\"ב, 114",
+   "title": "חוק-יסוד: חופש העיסוק",
+   "url": "https://fs.knesset.gov.il/12/law/12_lsr_211802.pdf"
+  },
+  {
+   "citation": "ס\"ח תשנ\"ד, 90",
+   "title": "חוק-יסוד: חופש העיסוק",
+   "url": "https://fs.knesset.gov.il/13/law/13_lsr_211049.pdf"
+  },
+  {
+   "citation": "תשנ\"ז, 4",
+   "title": "תיקון",
+   "url": "https://fs.knesset.gov.il/14/law/14_lsr_211361.pdf"
+  },
+  {
+   "citation": "תשנ\"ח, 178",
+   "title": "תיקון מס' 2",
+   "url": "https://fs.knesset.gov.il/14/law/14_lsr_211484.pdf"
+  }
+ ],
+ "schema_version": 1
+}

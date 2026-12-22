@@ -267,3 +267,27 @@ html[dir='rtl'] aside.theme-doc-sidebar-container {
   }
 }
 
+
+/* Consolidated laws: provisions are nested lists that carry their own numbers. */
+.law-consolidated .markdown ul {
+  list-style: none;
+  margin: 0;
+  padding-inline-start: 0;
+}
+
+.law-consolidated .markdown ul ul {
+  padding-inline-start: 1.75rem;
+}
+
+.law-consolidated .markdown li {
+  margin-top: 0.4rem;
+}
+
+.law-consolidated .markdown li > p {
+  margin-bottom: 0.4rem;
+}
+
+/* Editorial notes, as opposed to the words of the law. */
+.law-consolidated .markdown small {
+  color: var(--ifm-color-emphasis-700);
+}

@@ -114,6 +114,46 @@ function OriginalTextWarning() {
   );
 }
 
+// Consolidated Israeli pages: credit the source (CC BY-SA requires it) and name any
+// amendment the Knesset register lists but the source text does not mention yet.
+function PendingAmendments() {
+  const {frontMatter} = useDoc();
+  const pending = frontMatter.pending_amendments;
+  if (!pending?.length) return null;
+
+  return (
+    <div className={styles.originalTextWarning} role="note" dir="rtl">
+      <strong>ייתכן שהנוסח אינו כולל את התיקונים האחרונים.</strong>{' '}
+      במרשם הכנסת מופיעים פרסומים שלא זוהו בנוסח זה:
+      <ul>{pending.map(name => <li key={name}>{name}</li>)}</ul>
+    </div>
+  );
+}
+
+function ConsolidatedAttribution() {
+  const {frontMatter} = useDoc();
+  if (frontMatter.text_version !== 'consolidated') return null;
+
+  const {source_name, source_url, source_revision, source_revised_at, source_licence} = frontMatter;
+  const revised = new Date(source_revised_at).toLocaleDateString('he-IL', {timeZone: 'UTC'});
+  return (
+    <div className={styles.oglAttribution} dir="rtl">
+      <p>
+        נוסח משולב מתוך <a href={source_url} target="_blank" rel="noopener noreferrer">{source_name}</a>{' '}
+        (גרסה {source_revision}, {revised}), ברישיון{' '}
+        <a
+          href="https://creativecommons.org/licenses/by-sa/4.0/deed.he"
+          target="_blank"
+          rel="license noopener noreferrer">
+          {source_licence}
+        </a>
+        . הטקסט הומר למבנה של Codex Civica, והדף מופץ באותו רישיון.
+      </p>
+      <p>זהו אינו נוסח רשמי. הנוסח המחייב הוא זה שפורסם ברשומות.</p>
+    </div>
+  );
+}
+
 function EnglandMetaBubbles() {
   const {metadata} = useDoc();
   const country = countryForPath(metadata.permalink);
@@ -159,14 +199,23 @@ function OglAttribution() {
 }
 
 export default function DocItemContentWrapper(props) {
+  const {frontMatter} = useDoc();
   return (
     <>
       <LawSeoHead />
       <LawMetaBubbles />
       <OriginalTextWarning />
+      <PendingAmendments />
       <EnglandMetaBubbles />
-      <Content {...props} />
+      {frontMatter.text_version === 'consolidated' ? (
+        <div className="law-consolidated">
+          <Content {...props} />
+        </div>
+      ) : (
+        <Content {...props} />
+      )}
       <OglAttribution />
+      <ConsolidatedAttribution />
     </>
   );
 }

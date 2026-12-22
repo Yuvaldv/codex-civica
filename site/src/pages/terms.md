@@ -5,7 +5,7 @@ description: Terms and conditions for using Codex Civica.
 
 # Terms & Conditions
 
-_Last updated: 2026-08-09_
+_Last updated: 2026-12-22_
 
 ## 1. What this site is
 
@@ -13,7 +13,7 @@ Codex Civica publishes reformatted, machine-assisted renderings of publicly avai
 
 ## 2. Not legal advice, no guarantee of accuracy
 
-The texts on this site are derived from public PDF sources through an automated extraction, OCR, and reconciliation pipeline, with conservative but imperfect reconstruction of structure and hierarchy. Errors, omissions, outdated versions, and regions marked as uncertain may occur.
+Some texts on this site are derived from public PDF sources through an automated extraction, OCR, and reconciliation pipeline, with conservative but imperfect reconstruction of structure and hierarchy. Israeli laws converted this way show the law as originally enacted, without later amendments, and are marked as such. Other texts are converted from the structured sources credited on each page. Errors, omissions, outdated versions, and regions marked as uncertain may occur.
 
 - Content on this site does **not** constitute legal advice.
 - Content on this site must **not** be relied upon as an authoritative or up-to-date statement of the law.
@@ -29,7 +29,7 @@ You may browse, read, link to, and share this site's content for personal, educa
 
 ## 4. Intellectual property
 
-The underlying legislative texts are public in nature. The specific compilation, formatting, structural markup, and any original commentary or code on this site are provided by the project maintainers. The source code for the site and conversion pipeline is available at the project's [GitHub repository](https://github.com/Yuvaldv/codex-civica) under the license specified there, where applicable.
+The underlying legislative texts are public in nature. Consolidated Israeli laws are adapted from the Open Law Book on Hebrew Wikisource and are available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), as credited on each page. The specific compilation, formatting, structural markup, and any original commentary or code on this site are provided by the project maintainers. The source code for the site and conversion pipeline is available at the project's [GitHub repository](https://github.com/Yuvaldv/codex-civica) under the license specified there, where applicable.
 
 ## 5. Third-party links
 
