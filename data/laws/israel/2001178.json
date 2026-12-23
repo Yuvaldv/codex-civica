@@ -1,0 +1,290 @@
+{
+ "id": "2001178",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק קרן גרמניה–ישראל למחקר ולפיתוח מדעי, התשנ\"ד-1994",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A7%D7%A8%D7%9F_%D7%92%D7%A8%D7%9E%D7%A0%D7%99%D7%94-%D7%99%D7%A9%D7%A8%D7%90%D7%9C_%D7%9C%D7%9E%D7%97%D7%A7%D7%A8_%D7%95%D7%9C%D7%A4%D7%99%D7%AA%D7%95%D7%97_%D7%9E%D7%93%D7%A2%D7%99",
+  "revision": "2935540",
+  "revised_at": "2025-05-27T16:25:57Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "154878"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "הגדרות"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בחוק זה -"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"הקרן\" - "
+      },
+      {
+       "kind": "link",
+       "url": "http://gif.org.il",
+       "runs": [
+        {
+         "text": "קרן גרמניה–ישראל למחקר ולפיתוח מדעי - German Israel Foundation for Scientific-Research and Development"
+        }
+       ]
+      },
+      {
+       "text": ", שהוקמה על פי הסכם הקרן;"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"הסכם הקרן\" - "
+      },
+      {
+       "kind": "link",
+       "url": "http://www.gif.org.il/SiteAssets/Agreement%20on%20the%20Establishment%20of%20GIF.pdf",
+       "runs": [
+        {
+         "text": "ההסכם שבין שר המדע והטכנולוגיה של ממשלת ישראל לבין השר הפדרלי למחקר ולטכנולוגיה של הרפובליקה הפדרלית של גרמניה"
+        }
+       ]
+      },
+      {
+       "text": ", שנחתם ביום כ\"ז בסיון התשמ\"ו (4 ביולי 1986), ולרבות התיקון להסכם הקרן שנחתם ביום ג' בניסן התשנ\"ג (25 במרס 1993)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "הקרן - תאגיד"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "הקרן היא תאגיד כשר לכל זכות, חובה ופעולה משפטית."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "ניהול הקרן"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "הקרן תנוהל לפי הסכם הקרן והתקנות שהותקנו על-פי חוק זה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "פקדונות בנק ישראל"
+    }
+   ],
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בנק ישראל רשאי לקבל פקדונות מאת הקרן."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "title": [
+    {
+     "text": "שינויים בהסכם הקרן"
+    }
+   ],
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "הממשלה, באישור ועדת הכספים של הכנסת, רשאית להציע שינויים בהסכם הקרן ולהסכים לשינויים בו."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "הודעה על השינויים תפורסם ברשומות."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2001068",
+         "runs": [
+          {
+           "text": "בחוק מס ערך מוסף, התשל\"ו-1976"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7.",
+   "anchor": "section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000445",
+         "runs": [
+          {
+           "text": "בחוק הסדרים במשק המדינה (היטלים וארנונה), התשנ\"א-1991"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "8.",
+   "title": [
+    {
+     "text": "ביצוע ותקנות"
+    }
+   ],
+   "anchor": "section-8",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שר המדע והטכנולוגיה ממונה על ביצוע חוק זה, והוא רשאי להתקין תקנות בכל ענין הנוגע לביצוען של הוראות הסכם הקרן ולמילוי ההתחייבויות של מדינת ישראל על פיהן, ובלבד שתקנות בדבר מתן פטור ממסים ומתשלומי חובה, כאמור בהסכם הקרן, יותקנו בידי שר האוצר."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "פורסמו "
+        },
+        {
+         "runs": [
+          {
+           "text": "תקנות קרן גרמניה–ישראל למחקר ולפיתוח מדעי (פטור ממסים), התשנ\"ה-1995"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום ד' בניסן התשנ\"ד (16 במרס 1994).",
+ "signatures": [
+  "יצחק רבין ראש הממשלה",
+  "שמועון שטרית שר המדע והטכנולוגיה",
+  "עזר וייצמן נשיא המדינה",
+  "שבח וייס יושב ראש הכנסת"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשנ\"ד, 130",
+   "title": "חוק קרן גרמניה–ישראל למחקר ולפיתוח מדעי",
+   "url": "https://fs.knesset.gov.il/13/law/13_lsr_211007.pdf"
+  }
+ ],
+ "schema_version": 1
+}

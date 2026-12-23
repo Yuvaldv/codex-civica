@@ -972,7 +972,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%91%D7%95%D7%93%D7%AA_%D7%A0%D7%A9%D7%99%D7%9D",
+         "law": "2001135",
          "runs": [
           {
            "text": "בחוק עבודת נשים, תשי\"ד-1954"
@@ -1368,7 +1368,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%91%D7%95%D7%93%D7%AA_%D7%A0%D7%A9%D7%99%D7%9D",
+         "law": "2001135",
+         "section": "section-25",
          "runs": [
           {
            "text": "בסעיף 25 לחוק עבודת נשים, תשי\"ד-1954"

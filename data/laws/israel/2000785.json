@@ -286,7 +286,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%91%D7%95%D7%93%D7%AA_%D7%A0%D7%A9%D7%99%D7%9D",
+       "law": "2001135",
+       "section": "section-9",
        "runs": [
         {
          "text": "בסעיף 9(ה)(1) לחוק עבודת נשים"
@@ -363,7 +364,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%91%D7%95%D7%93%D7%AA_%D7%A0%D7%A9%D7%99%D7%9D",
+         "law": "2001135",
          "runs": [
           {
            "text": "חוק עבודת נשים, התשי\"ד-1954"
@@ -423,7 +424,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%91%D7%95%D7%93%D7%AA_%D7%A0%D7%A9%D7%99%D7%9D",
+         "law": "2001135",
+         "section": "section-7",
          "runs": [
           {
            "text": "בסעיף 7(ג)(5) לחוק עבודת נשים"

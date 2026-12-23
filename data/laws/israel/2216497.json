@@ -126,7 +126,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A0%D7%96%D7%99%D7%A7%D7%99%D7%9F",
+       "law": "2000894",
        "runs": [
         {
          "text": "פקודת הנזיקין [נוסח חדש]"
@@ -146,7 +146,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA-%D7%A9%D7%A2%D7%AA-%D7%97%D7%99%D7%A8%D7%95%D7%9D_(%D7%99%D7%94%D7%95%D7%93%D7%94_%D7%95%D7%94%D7%A9%D7%95%D7%9E%D7%A8%D7%95%D7%9F_%E2%80%93_%D7%A9%D7%99%D7%A4%D7%95%D7%98_%D7%91%D7%A2%D7%91%D7%99%D7%A8%D7%95%D7%AA_%D7%95%D7%A2%D7%96%D7%A8%D7%94_%D7%9E%D7%A9%D7%A4%D7%98%D7%99%D7%AA)",
+       "law": "2157502",
        "runs": [
         {
          "text": "בתקנות שעת חירום (יהודה והשומרון - שיפוט בעבירות ועזרה משפטית), התשכ\"ז-1967"
@@ -180,7 +180,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A0%D7%96%D7%99%D7%A7%D7%99%D7%9F",
+       "law": "2000894",
+       "section": "section-12",
        "runs": [
         {
          "text": "סעיפים 12 עד 14 לפקודת הנזיקין"
@@ -211,7 +212,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A0%D7%96%D7%99%D7%A7%D7%99%D7%9F",
+       "law": "2000894",
+       "section": "section-12",
        "runs": [
         {
          "text": "סעיפים 12 עד 14 לפקודת הנזיקין"
@@ -260,7 +262,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A0%D7%96%D7%99%D7%A7%D7%99%D7%9F",
+         "law": "2000894",
+         "section": "section-12",
          "runs": [
           {
            "text": "סעיפים 12 עד 14 לפקודת הנזיקין"

@@ -401,7 +401,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
        "runs": [
         {
          "text": "חוק סדר הדין הפלילי [נוסח משולב], התשמ\"ב-1982"
@@ -1047,7 +1047,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+       "law": "2000933",
        "runs": [
         {
          "text": "בפקודת התעבורה"
@@ -2145,7 +2145,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+       "law": "2000933",
+       "section": "section-77א",
        "runs": [
         {
          "text": "סעיף 77א לפקודת התעבורה"
@@ -9386,7 +9387,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+       "law": "2000933",
        "runs": [
         {
          "text": "פקודת התעבורה"
@@ -9468,7 +9469,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+         "law": "2000933",
          "runs": [
           {
            "text": "פקודת התעבורה"
@@ -9488,7 +9489,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+         "law": "2000933",
          "runs": [
           {
            "text": "פקודת התעבורה"
@@ -10699,7 +10700,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-12",
        "runs": [
         {
          "text": "בסעיף 12 לחוק סדר הדין הפלילי"
@@ -12907,7 +12909,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A0%D7%9E%D7%9C%D7%99%D7%9D",
+       "law": "2000896",
        "runs": [
         {
          "text": "פקודת הנמלים [נוסח חדש], התשל\"א-1971"
@@ -13778,7 +13780,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A0%D7%9E%D7%9C%D7%99%D7%9D",
+       "law": "2000896",
        "runs": [
         {
          "text": "פקודת הנמלים [נוסח חדש], התשל\"א-1971"
@@ -13887,7 +13889,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+       "law": "2000933",
        "runs": [
         {
          "text": "ו-57ז לפקודת התעבורה"
@@ -13919,7 +13921,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-221",
        "runs": [
         {
          "text": "סעיף 221(ב) לחוק סדר הדין הפלילי"
@@ -14008,7 +14011,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-68",
        "runs": [
         {
          "text": "בסעיף 68 לחוק סדר הדין הפלילי"
@@ -14091,7 +14095,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A0%D7%96%D7%99%D7%A7%D7%99%D7%9F",
+       "law": "2000894",
        "runs": [
         {
          "text": "פקודת הנזיקין [נוסח חדש]"
@@ -14340,7 +14344,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%9B%D7%A1",
+       "law": "2000883",
        "runs": [
         {
          "text": "בפקודת המכס"
@@ -14594,7 +14598,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+         "law": "2000933",
          "runs": [
           {
            "text": "בפקודת התעבורה"
@@ -14690,7 +14694,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+         "law": "2001122",
          "runs": [
           {
            "text": "בחוק סדר הדין הפלילי [נוסח משולב], התשמ\"ב-1982"
@@ -18427,7 +18431,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+         "law": "2000933",
          "runs": [
           {
            "text": "בפקודת התעבורה"
@@ -18448,7 +18452,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+         "law": "2000933",
          "runs": [
           {
            "text": "בפקודת התעבורה"
@@ -18477,7 +18481,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1%D7%99%D7%9C%D7%95%D7%AA_%D7%94%D7%91%D7%A8%D7%96%D7%9C",
+       "law": "2000950",
        "runs": [
         {
          "text": "בפקודת מסילות הברזל [נוסח חדש], התשל\"ב-1972"
@@ -18504,7 +18508,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A0%D7%9E%D7%9C%D7%99%D7%9D",
+       "law": "2000896",
        "runs": [
         {
          "text": "בפקודת הנמלים [נוסח חדש], תשל\"א-1971"

@@ -404,7 +404,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A1%D7%97%D7%A8_%D7%A2%D7%9D_%D7%94%D7%90%D7%95%D7%99%D7%91",
+         "law": "2000885",
          "runs": [
           {
            "text": "פקודת המסחר עם האויב, 1939"
@@ -9817,7 +9817,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%90%D7%99%D7%95%D7%AA",
+       "law": "2000920",
+       "section": "section-30",
        "runs": [
         {
          "text": "בסעיף 30 לפקודת הראיות [נוסח חדש], התשל״א–1971"
@@ -10058,7 +10059,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%90%D7%99%D7%95%D7%AA",
+       "law": "2000920",
        "runs": [
         {
          "text": "שבפרק ג׳ לפקודת הראיות [נוסח חדש], התשל״א–1971"
@@ -10398,7 +10399,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+       "law": "2000944",
        "runs": [
         {
          "text": "פקודת מס הכנסה"

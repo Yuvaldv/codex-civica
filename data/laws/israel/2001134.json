@@ -835,7 +835,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%95%D7%A4%D7%90%D7%99%D7%9D",
+         "law": "2000922",
          "runs": [
           {
            "text": "פקודת הרופאים [נוסח חדש], התשל\"ז-1976"
@@ -855,7 +855,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%95%D7%A4%D7%90%D7%99%D7%9D",
+         "law": "2000922",
          "runs": [
           {
            "text": "פקודת הרופאים"
@@ -2393,7 +2393,8 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94",
+           "law": "2000889",
+           "section": "section-90ב",
            "runs": [
             {
              "text": "סעיף 90ב לפקודת המשטרה [נוסח חדש], התשל\"א-1971"
@@ -3626,7 +3627,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+         "law": "2001122",
+         "section": "section-12",
          "runs": [
           {
            "text": "בסעיף 12 לחוק סדר הדין הפלילי [נוסח משולב], התשמ\"ב-1982"

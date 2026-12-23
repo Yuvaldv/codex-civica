@@ -512,7 +512,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%A1%D7%9E%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%90%D7%9B%D7%99%D7%A4%D7%94_%E2%80%93_%D7%9E%D7%A2%D7%A6%D7%A8%D7%99%D7%9D)",
+       "law": "2001118",
        "runs": [
         {
          "text": "חוק סדר הדין הפלילי (סמכויות אכיפה - מעצרים), התשנ\"ו-1996"
@@ -552,7 +552,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
        "runs": [
         {
          "text": "חוק סדר הדין הפלילי [נוסח משולב], התשמ\"ב-1982"
@@ -572,7 +572,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%9E%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%A9%D7%A2%D7%AA-%D7%97%D7%99%D7%A8%D7%95%D7%9D_(%D7%9E%D7%A2%D7%A6%D7%A8%D7%99%D7%9D)",
+       "law": "2001132",
        "runs": [
         {
          "text": "חוק סמכויות שעת חירום (מעצרים), התשל\"ט-1979"
@@ -841,7 +841,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%9E%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%A9%D7%A2%D7%AA-%D7%97%D7%99%D7%A8%D7%95%D7%9D_(%D7%9E%D7%A2%D7%A6%D7%A8%D7%99%D7%9D)",
+         "law": "2001132",
          "runs": [
           {
            "text": "בחוק סמכויות שעת חירום (מעצרים)"
@@ -904,7 +904,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94",
+       "law": "2000889",
        "runs": [
         {
          "text": "פקודת המשטרה [נוסח חדש], התשל\"א-1971"
@@ -1144,7 +1144,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%94%D7%92%D7%A0%D7%94_(%D7%A9%D7%A2%D7%AA_%D7%97%D7%99%D7%A8%D7%95%D7%9D)",
+         "law": "2001267",
          "runs": [
           {
            "text": "או 85 לתקנות ההגנה (שעת חירום), 1945"
@@ -1201,7 +1201,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%94%D7%92%D7%A0%D7%94_(%D7%A9%D7%A2%D7%AA_%D7%97%D7%99%D7%A8%D7%95%D7%9D)",
+         "law": "2001267",
          "runs": [
           {
            "text": "חלק ג' לתקנות ההגנה (שעת חירום), 1945"
@@ -1232,7 +1232,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%94%D7%92%D7%A0%D7%94_(%D7%A9%D7%A2%D7%AA_%D7%97%D7%99%D7%A8%D7%95%D7%9D)",
+         "law": "2001267",
          "runs": [
           {
            "text": "בתקנות ההגנה (שעת חירום), 1945"
@@ -1244,7 +1244,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA-%D7%A9%D7%A2%D7%AA-%D7%97%D7%99%D7%A8%D7%95%D7%9D_(%D7%99%D7%94%D7%95%D7%93%D7%94_%D7%95%D7%94%D7%A9%D7%95%D7%9E%D7%A8%D7%95%D7%9F_%E2%80%93_%D7%A9%D7%99%D7%A4%D7%95%D7%98_%D7%91%D7%A2%D7%91%D7%99%D7%A8%D7%95%D7%AA_%D7%95%D7%A2%D7%96%D7%A8%D7%94_%D7%9E%D7%A9%D7%A4%D7%98%D7%99%D7%AA)",
+         "law": "2157502",
          "runs": [
           {
            "text": "בתקנות שעת חירום (יהודה והשומרון - שיפוט בעבירות ועזרה משפטית), התשכ\"ז-1967"
@@ -1338,7 +1338,8 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94",
+           "law": "2000889",
+           "section": "section-90ב",
            "runs": [
             {
              "text": "סעיף 90ב לפקודת המשטרה"
@@ -1372,7 +1373,8 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94",
+           "law": "2000889",
+           "section": "section-90ד",
            "runs": [
             {
              "text": "סעיף 90ד לפקודת המשטרה"
@@ -1617,7 +1619,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
        "runs": [
         {
          "text": "ובחוק סדר הדין הפלילי"
@@ -1629,7 +1631,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-143",
        "runs": [
         {
          "text": "סעיף 143 לחוק סדר הדין הפלילי"
@@ -1661,7 +1664,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%9E%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%A9%D7%A2%D7%AA-%D7%97%D7%99%D7%A8%D7%95%D7%9D_(%D7%9E%D7%A2%D7%A6%D7%A8%D7%99%D7%9D)",
+       "law": "2001132",
        "runs": [
         {
          "text": "או 7 לחוק סמכויות שעת חירום (מעצרים)"
@@ -1764,7 +1767,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+         "law": "2001122",
          "runs": [
           {
            "text": "סימן ה' לפרק ה' לחוק סדר הדין הפלילי"
@@ -1797,7 +1800,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+         "law": "2001122",
          "runs": [
           {
            "text": "סימן ה' לפרק ה' לחוק סדר הדין הפלילי"
@@ -1879,7 +1882,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+         "law": "2001122",
+         "section": "section-12",
          "runs": [
           {
            "text": "סעיף 12(א)(1)(ב) לחוק סדר הדין הפלילי"
@@ -2372,7 +2376,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+         "law": "2001122",
+         "section": "section-182",
          "runs": [
           {
            "text": "סעיף 182 לחוק סדר הדין הפלילי"
@@ -2393,7 +2398,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+         "law": "2001122",
+         "section": "section-192",
          "runs": [
           {
            "text": "סעיף 192 לחוק סדר הדין הפלילי"
@@ -2414,7 +2420,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+         "law": "2001122",
+         "section": "section-193",
          "runs": [
           {
            "text": "סעיף 193 לחוק סדר הדין הפלילי"
@@ -2511,7 +2518,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
        "runs": [
         {
          "text": "ובחוק סדר הדין הפלילי"
@@ -2523,7 +2530,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-143",
        "runs": [
         {
          "text": "סעיף 143 לחוק סדר הדין הפלילי"
@@ -2637,7 +2645,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
        "runs": [
         {
          "text": "סימן ה' לפרק ה' לחוק סדר הדין הפלילי"
@@ -2703,7 +2711,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+         "law": "2001122",
+         "section": "section-12",
          "runs": [
           {
            "text": "סעיף 12(א)(1)(ב) לחוק סדר הדין הפלילי"
@@ -3388,7 +3397,7 @@
     },
     {
      "kind": "link",
-     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%9E%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%A9%D7%A2%D7%AA-%D7%97%D7%99%D7%A8%D7%95%D7%9D_(%D7%9E%D7%A2%D7%A6%D7%A8%D7%99%D7%9D)",
+     "law": "2001132",
      "runs": [
       {
        "text": "חוק סמכויות שעת חירום (מעצרים)"
@@ -3436,7 +3445,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%9E%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%A9%D7%A2%D7%AA-%D7%97%D7%99%D7%A8%D7%95%D7%9D_(%D7%9E%D7%A2%D7%A6%D7%A8%D7%99%D7%9D)",
+         "law": "2001132",
          "runs": [
           {
            "text": "או 7 לחוק סמכויות שעת חירום (מעצרים)"
@@ -3815,7 +3824,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94",
+         "law": "2000889",
+         "section": "section-90ב",
          "runs": [
           {
            "text": "סעיף 90ב לפקודת המשטרה"
@@ -3849,7 +3859,8 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94",
+           "law": "2000889",
+           "section": "section-90ד",
            "runs": [
             {
              "text": "סעיף 90ד לפקודת המשטרה"
@@ -4774,7 +4785,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+         "law": "2001122",
          "runs": [
           {
            "text": "בחוק סדר הדין הפלילי [נוסח משולב], התשמ\"ב-1982"
@@ -4806,7 +4817,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%A1%D7%9E%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%90%D7%9B%D7%99%D7%A4%D7%94_%E2%80%93_%D7%9E%D7%A2%D7%A6%D7%A8%D7%99%D7%9D)",
+         "law": "2001118",
          "runs": [
           {
            "text": "בחוק סדר הדין הפלילי (סמכויות אכיפה - מעצרים), התשנ\"ו-1996"

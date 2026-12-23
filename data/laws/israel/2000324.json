@@ -140,7 +140,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%96%D7%A8%D7%99%D7%9D",
+       "law": "2001138",
        "runs": [
         {
          "text": "בפרק ד'1 לחוק עובדים זרים, התשנ\"א-1991"
@@ -152,7 +152,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%96%D7%A8%D7%99%D7%9D",
+       "law": "2001138",
+       "section": "section-1יג",
        "runs": [
         {
          "text": "סעיף 1יג לחוק עובדים זרים"
@@ -476,7 +477,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%96%D7%A8%D7%99%D7%9D",
+       "law": "2001138",
+       "section": "section-1יג",
        "runs": [
         {
          "text": "סעיף 1יג לחוק עובדים זרים"
@@ -838,7 +840,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%96%D7%A8%D7%99%D7%9D",
+       "law": "2001138",
        "runs": [
         {
          "text": "בפרק ד'1 לחוק עובדים זרים"
@@ -1631,7 +1633,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%96%D7%A8%D7%99%D7%9D",
+       "law": "2001138",
+       "section": "section-1ב",
        "runs": [
         {
          "text": "בסעיף 1ב לחוק עובדים זרים"
@@ -1756,7 +1759,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%96%D7%A8%D7%99%D7%9D",
+       "law": "2001138",
        "runs": [
         {
          "text": "בפרק ד'1 לחוק עובדים זרים"
@@ -2643,7 +2646,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+         "law": "2000933",
+         "section": "section-1",
          "runs": [
           {
            "text": "בסעיף 1 לפקודת התעבורה"
@@ -2789,7 +2793,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+       "law": "2000933",
        "runs": [
         {
          "text": "פקודת התעבורה"
@@ -3043,7 +3047,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+         "law": "2000933",
          "runs": [
           {
            "text": "ו־48 עד 50 לפקודת התעבורה"
@@ -3064,7 +3068,8 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+           "law": "2000933",
+           "section": "section-47",
            "runs": [
             {
              "text": "סעיף 47(ה) לפקודת התעבורה"
@@ -3110,7 +3115,8 @@
          "runs": [
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+           "law": "2000933",
+           "section": "section-49",
            "runs": [
             {
              "text": "בסעיף 49 לפקודת התעבורה"
@@ -3168,7 +3174,8 @@
          "runs": [
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+           "law": "2000933",
+           "section": "section-50",
            "runs": [
             {
              "text": "בסעיף 50 לפקודת התעבורה"
@@ -3403,7 +3410,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+         "law": "2000933",
+         "section": "section-1",
          "runs": [
           {
            "text": "בסעיף 1 לפקודת התעבורה"
@@ -3415,7 +3423,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+         "law": "2000933",
          "runs": [
           {
            "text": "פקודת התעבורה"
@@ -3510,7 +3518,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%9E%D7%A2%D7%A6%D7%A8_%D7%95%D7%97%D7%99%D7%A4%D7%95%D7%A9)",
+       "law": "2000952",
        "runs": [
         {
          "text": "פרק רביעי לפקודת סדר הדין הפלילי (מעצר וחיפוש) [נוסח חדש], התשכ״ט–1969"
@@ -3642,7 +3650,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%96%D7%A8%D7%99%D7%9D",
+         "law": "2001138",
          "runs": [
           {
            "text": "בחוק עובדים זרים"
@@ -3686,7 +3694,7 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
        "runs": [
         {
          "text": "חוק סדר הדין הפלילי [נוסח משולב], התשמ\"ב-1982"
@@ -3698,7 +3706,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%9E%D7%A2%D7%A6%D7%A8_%D7%95%D7%97%D7%99%D7%A4%D7%95%D7%A9)",
+       "law": "2000952",
        "runs": [
         {
          "text": "ופקודת סדר הדין הפלילי (מעצר וחיפוש) [נוסח חדש], התשכ\"ט-1969"
@@ -3731,7 +3739,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+         "law": "2001122",
+         "section": "section-128",
          "runs": [
           {
            "text": "סעיף 128 לחוק סדר הדין הפלילי"
@@ -3901,7 +3910,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%9B%D7%A1",
+       "law": "2000883",
        "runs": [
         {
          "text": "פקודת המכס"
@@ -3996,7 +4005,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%96%D7%A8%D7%99%D7%9D",
+       "law": "2001138",
        "runs": [
         {
          "text": "בחוק עובדים זרים"
@@ -4024,7 +4033,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-12",
        "runs": [
         {
          "text": "בסעיף 12 לחוק סדר הדין הפלילי"
@@ -5279,7 +5289,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A1%D7%9E%D7%99%D7%9D_%D7%94%D7%9E%D7%A1%D7%95%D7%9B%D7%A0%D7%99%D7%9D",
+       "law": "2000901",
        "runs": [
         {
          "text": "ו-36ט לפקודת הסמים המסוכנים [נוסח חדש], התשל\"ג-1973"
@@ -5344,7 +5354,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%96%D7%A8%D7%99%D7%9D",
+       "law": "2001138",
+       "section": "section-6",
        "runs": [
         {
          "text": "סעיף 6 בחוק עובדים זרים"
@@ -5716,7 +5727,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%96%D7%A8%D7%99%D7%9D",
+         "law": "2001138",
          "runs": [
           {
            "text": "בחוק עובדים זרים"
@@ -5728,7 +5739,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%96%D7%A8%D7%99%D7%9D",
+         "law": "2001138",
          "runs": [
           {
            "text": "פרק ד'1 לחוק עובדים זרים"
@@ -5894,7 +5905,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%A1%D7%9E%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%90%D7%9B%D7%99%D7%A4%D7%94_%E2%80%93_%D7%9E%D7%A2%D7%A6%D7%A8%D7%99%D7%9D)",
+         "law": "2001118",
+         "section": "section-7",
          "runs": [
           {
            "text": "סעיף 7 לחוק סדר הדין הפלילי (סמכויות אכיפה - מעצרים), התשנ\"ו-1996"
@@ -6065,7 +6077,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94",
+       "law": "2000889",
+       "section": "section-5א",
        "runs": [
         {
          "text": "סעיף 5א לפקודת המשטרה [נוסח חדש], התשל\"א-1971"
@@ -6140,7 +6153,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%9E%D7%A2%D7%A6%D7%A8_%D7%95%D7%97%D7%99%D7%A4%D7%95%D7%A9)",
+       "law": "2000952",
+       "section": "section-22",
        "runs": [
         {
          "text": "סעיף 22 לפקודת סדר הדין הפלילי (מעצר וחיפוש) [נוסח חדש], התשכ\"ט-1969"
@@ -7306,7 +7320,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%90%D7%99%D7%95%D7%AA",
+       "law": "2000920",
+       "section": "section-44",
        "runs": [
         {
          "text": "סעיפים 44 עד 46 לפקודת הראיות [נוסח חדש], התשל\"א-1971"
@@ -9126,7 +9141,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%96%D7%A8%D7%99%D7%9D",
+         "law": "2001138",
          "runs": [
           {
            "text": "בפרק ד'1 בחוק עובדים זרים"
@@ -9786,7 +9801,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A1%D7%98%D7%98%D7%99%D7%A1%D7%98%D7%99%D7%A7%D7%94",
+       "law": "2000899",
        "runs": [
         {
          "text": "בפקודת הסטטיסטיקה [נוסח חדש], התשל\"ב-1972"

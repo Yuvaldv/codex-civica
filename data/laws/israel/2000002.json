@@ -2181,7 +2181,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A4%D7%A9%D7%99%D7%98%D7%AA_%D7%94%D7%A8%D7%92%D7%9C",
+         "law": "2000963",
          "runs": [
           {
            "text": "פקודת פשיטת הרגל [נוסח חדש], התש״ם–1980"
@@ -3134,7 +3134,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+         "law": "2000944",
          "runs": [
           {
            "text": "בפקודת מס הכנסה"
@@ -6173,7 +6173,7 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%90%D7%99%D7%95%D7%AA",
+       "law": "2000920",
        "runs": [
         {
          "text": "פקודת הראיות [נוסח חדש], התשל\"א-1971"
@@ -6191,7 +6191,7 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A0%D7%96%D7%99%D7%A7%D7%99%D7%9F",
+       "law": "2000894",
        "runs": [
         {
          "text": "פקודת הנזיקין [נוסח חדש]"
@@ -6281,7 +6281,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%93%D7%95%D7%A8%D7%99_%D7%98%D7%9C%D7%95%D7%99%D7%96%D7%99%D7%94_(%D7%9B%D7%AA%D7%95%D7%91%D7%99%D7%95%D7%AA_%D7%95%D7%A9%D7%A4%D7%AA_%D7%A1%D7%99%D7%9E%D7%A0%D7%99%D7%9D)",
+         "law": "2001226",
          "runs": [
           {
            "text": "חוק שידורי טלוויזיה (כתוביות ושפת סימנים), התשס\"ה-2005"
@@ -11867,7 +11867,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%9E%D7%A2%D7%A6%D7%A8_%D7%95%D7%97%D7%99%D7%A4%D7%95%D7%A9)",
+       "law": "2000952",
+       "section": "section-33",
        "runs": [
         {
          "text": "סעיפים 33 עד 42 לפקודת סדר הדין הפלילי (מעצר וחיפוש) [נוסח חדש], התשכ\"ט-1969"
@@ -15216,7 +15217,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+         "law": "2000944",
+         "section": "section-46",
          "runs": [
           {
            "text": "סעיף 46 לפקודת מס הכנסה"
@@ -15337,7 +15339,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+         "law": "2000944",
+         "section": "section-46",
          "runs": [
           {
            "text": "סעיף 46 לפקודת מס הכנסה"
@@ -15653,7 +15656,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94",
+         "law": "2000889",
+         "section": "section-90א",
          "runs": [
           {
            "text": "בסעיף 90א לפקודת המשטרה"
@@ -15720,7 +15724,8 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94",
+           "law": "2000889",
+           "section": "section-90ב",
            "runs": [
             {
              "text": "סעיף 90ב לפקודת המשטרה"
@@ -15732,7 +15737,8 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94",
+           "law": "2000889",
+           "section": "section-90ד",
            "runs": [
             {
              "text": "סעיף 90ד(ג) לפקודת המשטרה"
@@ -15866,7 +15872,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94",
+         "law": "2000889",
          "runs": [
           {
            "text": "פקודת המשטרה [נוסח חדש], התשל\"א-1971"
@@ -15943,7 +15949,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94",
+       "law": "2000889",
+       "section": "section-90ב",
        "runs": [
         {
          "text": "סעיף 90ב(א) לפקודת המשטרה"
@@ -15955,7 +15962,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94",
+       "law": "2000889",
+       "section": "section-90ד",
        "runs": [
         {
          "text": "סעיף 90ד(ג) לפקודת המשטרה"
@@ -16014,7 +16022,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94",
+       "law": "2000889",
+       "section": "section-90ב",
        "runs": [
         {
          "text": "סעיף 90ב(א) לפקודת המשטרה"
@@ -16026,7 +16035,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94",
+       "law": "2000889",
+       "section": "section-90ד",
        "runs": [
         {
          "text": "סעיף 90ד(ג) לפקודת המשטרה"
@@ -16047,7 +16057,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94",
+         "law": "2000889",
+         "section": "section-90יב",
          "runs": [
           {
            "text": "בסעיף 90יב לפקודת המשטרה"
@@ -16399,7 +16410,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA-%D7%A9%D7%A2%D7%AA-%D7%97%D7%99%D7%A8%D7%95%D7%9D_(%D7%99%D7%94%D7%95%D7%93%D7%94_%D7%95%D7%94%D7%A9%D7%95%D7%9E%D7%A8%D7%95%D7%9F_%E2%80%93_%D7%A9%D7%99%D7%A4%D7%95%D7%98_%D7%91%D7%A2%D7%91%D7%99%D7%A8%D7%95%D7%AA_%D7%95%D7%A2%D7%96%D7%A8%D7%94_%D7%9E%D7%A9%D7%A4%D7%98%D7%99%D7%AA)",
+       "law": "2157502",
        "runs": [
         {
          "text": "בתקנות שעת חירום (יהודה והשומרון - שיפוט בעבירות ועזרה משפטית), התשכ\"ז-1967"
@@ -19295,7 +19306,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%90%D7%99%D7%95%D7%AA",
+       "law": "2000920",
        "runs": [
         {
          "text": "בפרק ג' לפקודת הראיות [נוסח חדש], התשל\"א-1971"
@@ -21222,7 +21233,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%9E%D7%A2%D7%A6%D7%A8_%D7%95%D7%97%D7%99%D7%A4%D7%95%D7%A9)",
+       "law": "2000952",
+       "section": "section-33",
        "runs": [
         {
          "text": "סעיפים 33 עד 42 לפקודת סדר הדין הפלילי (מעצר וחיפוש) [נוסח חדש], התשכ\"ט-1969"
@@ -21298,7 +21310,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%9E%D7%A2%D7%A6%D7%A8_%D7%95%D7%97%D7%99%D7%A4%D7%95%D7%A9)",
+         "law": "2000952",
+         "section": "section-26",
          "runs": [
           {
            "text": "הסעיפים 26 עד 30 לפקודת סדר הדין הפלילי (מעצר וחיפוש) [נוסח חדש], התשכ\"ט-1969"
@@ -22096,7 +22109,7 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94",
+           "law": "2000889",
            "runs": [
             {
              "text": "בפקודת המשטרה [נוסח חדש], התשל\"א-1971"
@@ -22412,7 +22425,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A0%D7%96%D7%99%D7%A7%D7%99%D7%9F",
+       "law": "2000894",
        "runs": [
         {
          "text": "פקודת הנזיקין [נוסח חדש]"
@@ -25027,7 +25040,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A1%D7%99%D7%9D_(%D7%92%D7%91%D7%99%D7%94)",
+       "law": "2000886",
        "runs": [
         {
          "text": "פקודת המסים (גבייה)"
@@ -26209,7 +26222,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-237",
        "runs": [
         {
          "text": "סעיף 237 לחוק סדר הדין הפלילי [נוסח משולב], התשמ\"ב-1982"
@@ -26647,7 +26661,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A0%D7%96%D7%99%D7%A7%D7%99%D7%9F",
+       "law": "2000894",
        "runs": [
         {
          "text": "פקודת הנזיקין [נוסח חדש]"
@@ -26668,7 +26682,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A0%D7%96%D7%99%D7%A7%D7%99%D7%9F",
+       "law": "2000894",
        "runs": [
         {
          "text": "פקודת הנזיקין [נוסח חדש]"

@@ -140,7 +140,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%91%D7%98%D7%97%D7%95%D7%9F",
+         "law": "2001386",
          "runs": [
           {
            "text": "חוק שירות ביטחון [נוסח משולב], התשמ\"ו-1986"
@@ -196,7 +196,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%91%D7%98%D7%97%D7%95%D7%9F",
+         "law": "2001386",
+         "section": "section-50",
          "runs": [
           {
            "text": "סעיף 50 לחוק שירות ביטחון"
@@ -271,7 +272,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%91%D7%98%D7%97%D7%95%D7%9F",
+       "law": "2001386",
        "runs": [
         {
          "text": "בחוק שירות ביטחון"
@@ -361,7 +362,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%91%D7%98%D7%97%D7%95%D7%9F",
+       "law": "2001386",
        "runs": [
         {
          "text": "חוק שירות ביטחון"
@@ -383,7 +384,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%91%D7%98%D7%97%D7%95%D7%9F",
+       "law": "2001386",
        "runs": [
         {
          "text": "או 36א לחוק שירות ביטחון"
@@ -1277,7 +1278,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%91%D7%98%D7%97%D7%95%D7%9F",
+       "law": "2001386",
+       "section": "section-13",
        "runs": [
         {
          "text": "סעיף 13 לחוק שירות ביטחון"
@@ -1501,7 +1503,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94",
+       "law": "2000889",
+       "section": "section-77ח1",
        "runs": [
         {
          "text": "סעיפים 77ח1 עד 77ח25 לפקודת המשטרה [נוסח חדש], התשל\"א-1971"
@@ -1637,7 +1640,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94",
+         "law": "2000889",
+         "section": "section-10",
          "runs": [
           {
            "text": "סעיף 10(2) לפקודת המשטרה"
@@ -1932,7 +1936,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+         "law": "2000944",
          "runs": [
           {
            "text": "פקודת מס הכנסה"
@@ -2120,7 +2124,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+       "law": "2000944",
+       "section": "section-33א",
        "runs": [
         {
          "text": "בסעיף 33א לפקודת מס הכנסה"
@@ -2169,7 +2174,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+         "law": "2000944",
          "runs": [
           {
            "text": "בפקודת מס הכנסה"
@@ -2190,7 +2195,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+         "law": "2000944",
          "runs": [
           {
            "text": "פקודת מס הכנסה"
@@ -2697,7 +2702,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%91%D7%98%D7%97%D7%95%D7%9F",
+       "law": "2001386",
        "runs": [
         {
          "text": "ו-55(ג) עד (ז) לחוק שירות ביטחון"
@@ -2729,7 +2734,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%91%D7%98%D7%97%D7%95%D7%9F",
+       "law": "2001386",
        "runs": [
         {
          "text": "חוק שירות ביטחון"
@@ -2971,7 +2976,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%91%D7%98%D7%97%D7%95%D7%9F",
+         "law": "2001386",
          "runs": [
           {
            "text": "בחוק שירות ביטחון [נוסח משולב], התשמ\"ו-1986"
@@ -3292,7 +3297,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%A2%D7%91%D7%95%D7%93%D7%94_%D7%91%D7%A9%D7%A2%D7%AA-%D7%97%D7%99%D7%A8%D7%95%D7%9D",
+         "law": "2001410",
          "runs": [
           {
            "text": "בחוק שירות עבודה בשעת חירום, התשכ\"ז-1967"
@@ -3452,7 +3457,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%A7%D7%91%D7%A2_%D7%91%D7%A6%D7%91%D7%90-%D7%94%D7%92%D7%A0%D7%94_%D7%9C%D7%99%D7%A9%D7%A8%D7%90%D7%9C_(%D7%92%D7%99%D7%9E%D7%9C%D7%90%D7%95%D7%AA)",
+         "law": "2001400",
          "runs": [
           {
            "text": "בחוק שירות הקבע בצבא הגנה לישראל (גמלאות) [נוסח משולב], התשמ\"ה-1985"
@@ -3550,7 +3555,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%91%D7%98%D7%97%D7%95%D7%9F",
+       "law": "2001386",
        "runs": [
         {
          "text": "פרק ד' לחוק שירות ביטחון"
@@ -3711,7 +3716,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%91%D7%98%D7%97%D7%95%D7%9F",
+       "law": "2001386",
        "runs": [
         {
          "text": "פרק ד' לחוק שירות ביטחון"

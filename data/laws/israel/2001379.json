@@ -117,7 +117,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%90%D7%96%D7%A8%D7%97%D7%99",
+       "law": "2016313",
        "runs": [
         {
          "text": "חוק שירות אזרחי, התשע\"ז-2017"
@@ -137,7 +137,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%91%D7%98%D7%97%D7%95%D7%9F",
+       "law": "2001386",
        "runs": [
         {
          "text": "חוק שירות ביטחון [נוסח משולב], התשמ\"ו-1986"
@@ -157,7 +157,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%91%D7%98%D7%97%D7%95%D7%9F",
+       "law": "2001386",
        "runs": [
         {
          "text": "בחוק שירות ביטחון"
@@ -383,7 +383,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%91%D7%98%D7%97%D7%95%D7%9F",
+       "law": "2001386",
        "runs": [
         {
          "text": "פרק ג'1 לחוק שירות ביטחון"
@@ -453,7 +453,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%91%D7%98%D7%97%D7%95%D7%9F",
+         "law": "2001386",
          "runs": [
           {
            "text": "פרק ג'1 לחוק שירות ביטחון"
@@ -1449,7 +1449,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94",
+       "law": "2000889",
+       "section": "section-49ח1",
        "runs": [
         {
          "text": "סעיף 49ח1 לפקודת המשטרה [נוסח חדש], התשל\"א-1971"
@@ -1839,7 +1840,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%90%D7%96%D7%A8%D7%97%D7%99",
+       "law": "2016313",
+       "section": "section-20",
        "runs": [
         {
          "text": "סעיף 20 לחוק שירות אזרחי"
@@ -1909,7 +1911,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+         "law": "2000944",
+         "section": "section-46",
          "runs": [
           {
            "text": "סעיף 46 לפקודת מס הכנסה"
@@ -2572,7 +2575,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%90%D7%96%D7%A8%D7%97%D7%99",
+       "law": "2016313",
+       "section": "section-23",
        "runs": [
         {
          "text": "סעיפים 23 עד 28 לחוק שירות אזרחי"
@@ -3092,7 +3096,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%91%D7%98%D7%97%D7%95%D7%9F",
+       "law": "2001386",
        "runs": [
         {
          "text": "או 26י(ב) לחוק שירות ביטחון"
@@ -3164,7 +3168,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94",
+         "law": "2000889",
          "runs": [
           {
            "text": "בפקודת המשטרה [נוסח חדש], התשל\"א-1971"

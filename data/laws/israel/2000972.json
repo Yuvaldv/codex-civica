@@ -1,0 +1,530 @@
+{
+ "id": "2000972",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "פקודת תעריף המכס והפיטורין, 1937",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%AA%D7%A2%D7%A8%D7%99%D7%A3_%D7%94%D7%9E%D7%9B%D7%A1_%D7%95%D7%94%D7%A4%D7%99%D7%98%D7%95%D7%A8%D7%99%D7%9F",
+  "revision": "2999096",
+  "revised_at": "2026-03-18T16:55:12Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "151399"
+ },
+ "preamble": [
+  {
+   "kind": "paragraph",
+   "runs": [
+    {
+     "text": "הנציב העליון לפלשתינה (א\"י) מחוקק בזה בעצתה של המועצה הפלשתינאית (א\"י) לאמור:-"
+    }
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "runs": [
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "מכוח האמור "
+      },
+      {
+       "runs": [
+        {
+         "text": "בסעיפים 14"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "kind": "link",
+       "law": "2000953",
+       "runs": [
+        {
+         "text": "ו-15 לפקודת סדרי השלטון והמשפט, תש\"ח-1948"
+        }
+       ]
+      },
+      {
+       "text": ", כל סמכות שהיתה נתונה על פי החוק בידי הנציב העליון תהא נתונה לממשלה, וכל מקום בו נאמר בחוק \"פלשתינה (א\"י)\" ייקרא מעתה \"ישראל\". סמכויות הנציב העליון הועברו לשר האוצר (ע\"ר תש\"ח, 22). לפי "
+      },
+      {
+       "kind": "link",
+       "law": "2000397",
+       "section": "section-13",
+       "runs": [
+        {
+         "text": "סעיף 13 לחוק המעבר, תש\"ט-1949"
+        }
+       ]
+      },
+      {
+       "text": ", כל מקום בו נאמר בחוק \"עתון רשמי\" ייקרא מעתה \"רשומות\"."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "השם הקצר"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "פקודה זו תקרא "
+      },
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "\""
+        }
+       ]
+      },
+      {
+       "text": "פקודת תעריף המכס והפיטורין, 1937"
+      },
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "\""
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "פירוש"
+    }
+   ],
+   "amended_by": "תש\"ח",
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בפקודה זו יהא למונח הבא הפירוש דלקמן, מלבד אם נוסח הכתוב יחייב פירוש אחר -"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"מנהל\" פירושו מנהל המכס והבלו "
+      },
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "[במקור: מנהל מחלקת המכס, האקסייז והמסחר]"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "הטלת מכס"
+    }
+   ],
+   "amended_by": "תשכ\"ה",
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "מכס יוטל על טובין שיובאו, בשיעורים שנקבעו "
+      },
+      {
+       "runs": [
+        {
+         "text": "בתוספת"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "שר האוצר רשאי לקבוע הוראות בדבר סיווג הטובין שנקבעו "
+      },
+      {
+       "runs": [
+        {
+         "text": "בתוספת"
+        }
+       ]
+      },
+      {
+       "text": ", ובמידה שהוראות אלה באות לשם ביצוע אמנה בין-לאומית שישראל הצטרפה אליה, הן יהיו בנות-תוקף, אף אם יש בהן סטיה מהוראות "
+      },
+      {
+       "kind": "link",
+       "law": "2000916",
+       "section": "section-38",
+       "runs": [
+        {
+         "text": "סעיף 38 לפקודת הפרשנות"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "סחורות המפורטות "
+    },
+    {
+     "runs": [
+      {
+       "text": "בתוספת"
+      }
+     ]
+    },
+    {
+     "text": " כסחורות פטורות ממס לא יוטל עליהן מס אימפורט"
+    }
+   ],
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "הסחורות המתוארות "
+      },
+      {
+       "runs": [
+        {
+         "text": "בתוספת לפקודה"
+        }
+       ]
+      },
+      {
+       "text": " כסחורות פטורות מתשלום מסי המכס, תהיינה פטורות ממסי האימפורט."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "title": [
+    {
+     "text": "סמכותו של שר האוצר לשנות את "
+    },
+    {
+     "runs": [
+      {
+       "text": "התוספת"
+      }
+     ]
+    }
+   ],
+   "amended_by": "1938, תש\"ח",
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "רשאי שר האוצר בצו, להוסיף "
+      },
+      {
+       "runs": [
+        {
+         "text": "לתוספת לפקודה זו"
+        }
+       ]
+      },
+      {
+       "text": " או לתקנה, "
+      },
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(התנאי אינו חל)"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "title": [
+    {
+     "text": "תחולת הוראות "
+    },
+    {
+     "runs": [
+      {
+       "text": "מחוק מע\"מ"
+      }
+     ]
+    }
+   ],
+   "amended_by": "תש\"ח, תש\"ט-2, תשמ\"ו",
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "הוראות "
+      },
+      {
+       "kind": "link",
+       "law": "2001068",
+       "section": "section-1א",
+       "runs": [
+        {
+         "text": "סעיף 1א(א) לחוק מס ערך מוסף, התשל\"ו-1975"
+        }
+       ]
+      },
+      {
+       "text": ", יחולו, בשינויים המחוייבים לפי הענין, לענין מכס על פי פקודה זו."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7.",
+   "amended_by": "1939",
+   "anchor": "section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "8.",
+   "amended_by": "1939",
+   "anchor": "section-8",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "9.",
+   "title": [
+    {
+     "text": "מוסדות דת או צדקה יוצאים מכלל הפקודה"
+    }
+   ],
+   "anchor": "section-9",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שום דבר האמור בפקודה זו לא יפגע בפיטורין ממסי מכס שנהנים מהם מוסדות דת או מוסדות צדקה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "10.",
+   "title": [
+    {
+     "text": "בטול"
+    }
+   ],
+   "anchor": "section-10",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "פקודת מסי המכס וכל התקונים שתוקנו בה וכן פקודת הפיטורין ממסי המכס (סוכנים מסחריים), 1935, מבוטלות בזה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "תוספת"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-1"
+  },
+  {
+   "kind": "paragraph",
+   "runs": [
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "(הושמטה)"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "1 בספטמבר, 1937.",
+ "signatures": [
+  "א. ג. ווקאפ, נציב עליון."
+ ],
+ "history": [
+  {
+   "citation": "חא\"י כרך א' פרק מ\"ג, עמ' 547",
+   "title": "פקודת מסי המכס",
+   "url": "https://fs.knesset.gov.il/0/law/0_lsr_563306.pdf"
+  },
+  {
+   "citation": "ע\"ר 1935, תוס' 1, 103",
+   "title": "פקודת הפיטורין ממסי מכס (צירים מסחריים), 1935",
+   "url": "https://fs.knesset.gov.il/0/law/0_lsr_560985.pdf"
+  },
+  {
+   "citation": "ע\"ר 1937, תוס' 1, 183",
+   "title": "פקודת תעריף המכס והפיטורין",
+   "url": "https://fs.knesset.gov.il/0/law/0_lsr_561170.pdf"
+  },
+  {
+   "citation": "1938, תוס' 1, 7",
+   "title": "תיקון",
+   "url": "https://fs.knesset.gov.il/0/law/0_lsr_561252.pdf"
+  },
+  {
+   "citation": "1939, תוס' 1, 20",
+   "title": "תיקון",
+   "url": "https://fs.knesset.gov.il/0/law/0_lsr_561396.pdf"
+  },
+  {
+   "citation": "1941, תוס' 2, 930",
+   "title": "תקנות ההגנה (תיקון חוק המכס והאקסייז)"
+  },
+  {
+   "citation": "1946, תוס' 2, 310",
+   "title": "‏תקנות הגנה (תיקוני חיקוקים מסויימים) (הפקעה)"
+  },
+  {
+   "citation": "תוס' 1, 101",
+   "title": "פקודת תחיקת-הגנה (הכללה בפקודות מסויימות)"
+  },
+  {
+   "citation": "ע\"ר תש\"ח, תוס' א', 1",
+   "title": "פקודת סדרי השלטון והמשפט",
+   "url": "https://fs.knesset.gov.il/0/law/0_lsr_312670.pdf"
+  },
+  {
+   "citation": "ע\"ר תש\"ח, 22",
+   "title": "הודעה בדבר סמכויות השרים"
+  },
+  {
+   "citation": "ע\"ר תש\"ט, תוס' א', 41",
+   "title": "תיקון",
+   "url": "https://fs.knesset.gov.il/0/law/0_lsr_312698.pdf"
+  },
+  {
+   "citation": "ס\"ח תש\"ט, 1",
+   "title": "חוק המעבר",
+   "url": "https://fs.knesset.gov.il/1/law/1_lsr_208911.pdf"
+  },
+  {
+   "citation": "תשכ\"ה, 118",
+   "title": "תיקון",
+   "url": "https://fs.knesset.gov.il/5/law/5_lsr_208871.pdf"
+  },
+  {
+   "citation": "תשמ\"ו, 275",
+   "title": "תיקון מס' 6 לחוק מס ערך מוסף",
+   "url": "https://fs.knesset.gov.il/11/law/11_lsr_210510.pdf"
+  }
+ ],
+ "schema_version": 1
+}

@@ -1052,7 +1052,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+         "law": "2001122",
          "runs": [
           {
            "text": "בחוק סדר הדין הפלילי [נוסח משולב], התשמ\"ב-1982"
@@ -1337,7 +1337,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+         "law": "2000933",
          "runs": [
           {
            "text": "בפקודת התעבורה"
@@ -1380,7 +1380,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+         "law": "2000944",
          "runs": [
           {
            "text": "בפקודת מס הכנסה"
@@ -1412,7 +1412,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+         "law": "2000944",
          "runs": [
           {
            "text": "בפקודת מס הכנסה"
@@ -1594,7 +1594,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+         "law": "2000944",
          "runs": [
           {
            "text": "בפקודת מס הכנסה"
@@ -2356,7 +2356,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%9B%D7%A1",
+         "law": "2000883",
          "runs": [
           {
            "text": "בפקודת המכס"
@@ -2388,7 +2388,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%A1_%D7%94%D7%91%D7%95%D7%9C%D7%99%D7%9D_%D7%A2%D7%9C_%D7%9E%D7%A1%D7%9E%D7%9B%D7%99%D7%9D",
+         "law": "2001046",
          "runs": [
           {
            "text": "בחוק מס הבולים על מסמכים, התשכ\"א-1961"
@@ -5661,7 +5661,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+       "law": "2000944",
        "runs": [
         {
          "text": "ו-45א לפקודת מס הכנסה"
@@ -5812,7 +5812,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+       "law": "2000944",
+       "section": "section-32",
        "runs": [
         {
          "text": "בסעיף 32(9) לפקודת מס הכנסה"
@@ -5844,7 +5845,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%92%D7%9E%D7%9C%D7%90%D7%95%D7%AA)",
+       "law": "2001392",
        "runs": [
         {
          "text": "חוק שירות המדינה (גמלאות) [נוסח משולב], התש\"ל-1970"
@@ -5856,7 +5857,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%A7%D7%91%D7%A2_%D7%91%D7%A6%D7%91%D7%90-%D7%94%D7%92%D7%A0%D7%94_%D7%9C%D7%99%D7%A9%D7%A8%D7%90%D7%9C_(%D7%92%D7%99%D7%9E%D7%9C%D7%90%D7%95%D7%AA)",
+       "law": "2001400",
        "runs": [
         {
          "text": "חוק שירות הקבע בצבא הגנה לישראל (גמלאות) [נוסח משולב], התשמ\"ה-1985"
@@ -5942,7 +5943,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+       "law": "2000944",
+       "section": "section-11",
        "runs": [
         {
          "text": "בסעיף 11 לפקודת מס הכנסה"
@@ -6751,7 +6753,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99_%D7%94%D7%93%D7%AA_%D7%94%D7%99%D7%94%D7%95%D7%93%D7%99%D7%99%D7%9D",
+         "law": "2001411",
+         "section": "section-14",
          "runs": [
           {
            "text": "סעיף 14 לחוק שירותי הדת היהודיים [נוסח משולב], התשל\"א-1971"
@@ -6782,7 +6785,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99_%D7%94%D7%93%D7%AA_%D7%94%D7%99%D7%94%D7%95%D7%93%D7%99%D7%99%D7%9D",
+         "law": "2001411",
+         "section": "section-15",
          "runs": [
           {
            "text": "בסעיף 15 לחוק שירותי הדת היהודיים"
@@ -7550,7 +7554,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%92%D7%9E%D7%9C%D7%90%D7%95%D7%AA)",
+       "law": "2001392",
+       "section": "section-107ג",
        "runs": [
         {
          "text": "בסעיף 107ג לחוק שירות המדינה (גמלאות) [נוסח משולב], התש\"ל-1970"
@@ -7610,7 +7615,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+       "law": "2000944",
+       "section": "section-87",
        "runs": [
         {
          "text": "בסעיף 87 לפקודת מס הכנסה"

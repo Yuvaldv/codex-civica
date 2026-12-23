@@ -143,7 +143,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
        "runs": [
         {
          "text": "חוק סדר הדין הפלילי [נוסח משולב], התשמ\"ב-1982"
@@ -802,7 +802,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%A1%D7%9E%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%90%D7%9B%D7%99%D7%A4%D7%94_%E2%80%93_%D7%9E%D7%A2%D7%A6%D7%A8%D7%99%D7%9D)",
+       "law": "2001118",
+       "section": "section-22ב",
        "runs": [
         {
          "text": "בסעיף 22ב לחוק סדר הדין הפלילי (סמכויות אכיפה - מעצרים), התשנ\"ו-1996"
@@ -971,7 +972,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A1%D7%9E%D7%99%D7%9D_%D7%94%D7%9E%D7%A1%D7%95%D7%9B%D7%A0%D7%99%D7%9D",
+         "law": "2000901",
          "runs": [
           {
            "text": "בפקודת הסמים המסוכנים [נוסח חדש], התשל\"ג-1973"
@@ -2023,7 +2024,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-133א",
        "runs": [
         {
          "text": "בסעיף 133א(א) לחוק סדר הדין הפלילי"
@@ -2055,7 +2057,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
        "runs": [
         {
          "text": "ו-133ד לחוק סדר הדין הפלילי"
@@ -2076,7 +2078,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-133ו",
        "runs": [
         {
          "text": "בסעיף 133ו(א) לחוק סדר הדין הפלילי"
@@ -3531,7 +3534,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-133א",
        "runs": [
         {
          "text": "בסעיף 133א(א) לחוק סדר הדין הפלילי"
@@ -3563,7 +3567,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
        "runs": [
         {
          "text": "ו-133ד לחוק סדר הדין הפלילי"
@@ -3584,7 +3588,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-133ו",
        "runs": [
         {
          "text": "בסעיף 133ו(א) לחוק סדר הדין הפלילי"
@@ -4660,7 +4665,7 @@
     },
     {
      "kind": "link",
-     "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%90%D7%99%D7%95%D7%AA",
+     "law": "2000920",
      "runs": [
       {
        "text": "פקודת הראיות"
@@ -4679,7 +4684,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%90%D7%99%D7%95%D7%AA",
+       "law": "2000920",
+       "section": "section-44",
        "runs": [
         {
          "text": "סעיפים 44 עד 46 לפקודת הראיות [נוסח חדש], התשל\"א-1971"

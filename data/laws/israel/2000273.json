@@ -1898,7 +1898,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%91%D7%98%D7%97%D7%95%D7%9F",
+       "law": "2001386",
        "runs": [
         {
          "text": "חוק שירות ביטחון [נוסח משולב], התשמ\"ו-1986"
@@ -2359,7 +2359,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%96%D7%A8%D7%99%D7%9D",
+       "law": "2001138",
        "runs": [
         {
          "text": "ו-6(א) בחוק עובדים זרים"
@@ -2420,7 +2420,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%96%D7%A8%D7%99%D7%9D",
+       "law": "2001138",
+       "section": "section-2ב",
        "runs": [
         {
          "text": "וסעיף 2ב בחוק עובדים זרים"
@@ -2580,7 +2581,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%96%D7%A8%D7%99%D7%9D",
+       "law": "2001138",
+       "section": "section-1י",
        "runs": [
         {
          "text": "סעיפים 1י(א) ו-(א1) בחוק עובדים זרים"
@@ -2637,7 +2639,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%96%D7%A8%D7%99%D7%9D",
+       "law": "2001138",
+       "section": "section-1יג",
        "runs": [
         {
          "text": "סעיף 1יג בחוק עובדים זרים"
@@ -2670,7 +2673,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%96%D7%A8%D7%99%D7%9D",
+         "law": "2001138",
+         "section": "section-1",
          "runs": [
           {
            "text": "בסעיף 1 בחוק עובדים זרים"
@@ -2718,7 +2722,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%96%D7%A8%D7%99%D7%9D",
+       "law": "2001138",
+       "section": "section-6",
        "runs": [
         {
          "text": "סעיף 6 בחוק עובדים זרים"
@@ -2764,7 +2769,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%96%D7%A8%D7%99%D7%9D",
+       "law": "2001138",
+       "section": "section-6",
        "runs": [
         {
          "text": "סעיף 6 בחוק עובדים זרים"
@@ -3150,7 +3156,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+         "law": "2000944",
          "runs": [
           {
            "text": "בפקודת מס הכנסה"
@@ -3175,7 +3181,7 @@
     },
     {
      "kind": "link",
-     "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+     "law": "2000944",
      "runs": [
       {
        "text": "פקודת מס הכנסה"
@@ -3281,7 +3287,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+       "law": "2000944",
        "runs": [
         {
          "text": "באותו סעיף"
@@ -4012,7 +4018,7 @@
     },
     {
      "kind": "link",
-     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%A7%D7%91%D7%A2_%D7%91%D7%A6%D7%91%D7%90-%D7%94%D7%92%D7%A0%D7%94_%D7%9C%D7%99%D7%A9%D7%A8%D7%90%D7%9C_(%D7%92%D7%99%D7%9E%D7%9C%D7%90%D7%95%D7%AA)",
+     "law": "2001400",
      "runs": [
       {
        "text": "חוק שירות הקבע בצבא הגנה לישראל (גמלאות)"
@@ -4037,7 +4043,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%A7%D7%91%D7%A2_%D7%91%D7%A6%D7%91%D7%90-%D7%94%D7%92%D7%A0%D7%94_%D7%9C%D7%99%D7%A9%D7%A8%D7%90%D7%9C_(%D7%92%D7%99%D7%9E%D7%9C%D7%90%D7%95%D7%AA)",
+         "law": "2001400",
          "runs": [
           {
            "text": "בחוק שירות הקבע בצבא הגנה לישראל (גמלאות) [נוסח משולב], התשמ\"ה-1985"

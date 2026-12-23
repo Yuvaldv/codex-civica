@@ -178,7 +178,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%90%D7%96%D7%A8%D7%97%D7%99",
+       "law": "2016313",
        "runs": [
         {
          "text": "בחוק שירות אזרחי, התשע\"ז-2017"
@@ -198,7 +198,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%91%D7%98%D7%97%D7%95%D7%9F",
+       "law": "2001386",
        "runs": [
         {
          "text": "חוק שירות ביטחון [נוסח משולב], התשמ\"ו-1986"
@@ -290,7 +290,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%90%D7%96%D7%A8%D7%97%D7%99",
+       "law": "2016313",
        "runs": [
         {
          "text": "בחוק שירות אזרחי, התשע\"ז-2017"
@@ -1289,7 +1289,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%90%D7%96%D7%A8%D7%97%D7%99",
+         "law": "2016313",
          "runs": [
           {
            "text": "בחוק שירות אזרחי"
@@ -1497,7 +1497,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%91%D7%98%D7%97%D7%95%D7%9F",
+         "law": "2001386",
          "runs": [
           {
            "text": "בחוק שירות ביטחון"
@@ -1518,7 +1518,7 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%91%D7%98%D7%97%D7%95%D7%9F",
+           "law": "2001386",
            "runs": [
             {
              "text": "חוק שירות ביטחון"
@@ -2424,7 +2424,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%91%D7%98%D7%97%D7%95%D7%9F",
+       "law": "2001386",
        "runs": [
         {
          "text": "חוק שירות ביטחון"
@@ -2467,7 +2467,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%91%D7%98%D7%97%D7%95%D7%9F",
+       "law": "2001386",
        "runs": [
         {
          "text": "חוק שירות ביטחון"
@@ -3735,7 +3735,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+         "law": "2000944",
          "runs": [
           {
            "text": "בפקודת מס הכנסה"

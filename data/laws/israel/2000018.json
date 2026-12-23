@@ -335,7 +335,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A0%D7%9E%D7%9C%D7%99%D7%9D",
+       "law": "2000896",
        "runs": [
         {
          "text": "בפקודת הנמלים [נוסח חדש], התשל\"א-1971"
@@ -533,7 +533,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%94%D7%92%D7%A0%D7%94_(%D7%A9%D7%A2%D7%AA_%D7%97%D7%99%D7%A8%D7%95%D7%9D)",
+       "law": "2001267",
        "runs": [
         {
          "text": "תקנה 125 לתקנות ההגנה (שעת חירום), 1945"
@@ -952,7 +952,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A0%D7%9E%D7%9C%D7%99%D7%9D",
+       "law": "2000896",
        "runs": [
         {
          "text": "בפקודת הנמלים [נוסח חדש], התשל\"א-1971"
@@ -1416,7 +1416,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+       "law": "2000933",
        "runs": [
         {
          "text": "ו-27ב לפקודת התעבורה"
@@ -1437,7 +1437,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-237",
        "runs": [
         {
          "text": "סעיף 237 לחוק סדר הדין הפלילי [נוסח משולב], התשמ\"ב-1982"
@@ -1543,7 +1544,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-221",
        "runs": [
         {
          "text": "סעיף 221(ד) לחוק סדר הדין הפלילי [נוסח משולב], התשמ\"ב-1982"
@@ -1564,7 +1566,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-221",
        "runs": [
         {
          "text": "סעיף 221(ב) לחוק סדר הדין הפלילי"
@@ -1759,7 +1762,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-237",
        "runs": [
         {
          "text": "סעיף 237 לחוק סדר הדין הפלילי [נוסח משולב], התשמ\"ב-1982"
@@ -1924,7 +1928,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+         "law": "2000933",
+         "section": "section-42",
          "runs": [
           {
            "text": "סעיף 42 לפקודת התעבורה"
@@ -1956,7 +1961,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A1%D7%99%D7%9D_(%D7%92%D7%91%D7%99%D7%94)",
+       "law": "2000886",
        "runs": [
         {
          "text": "פקודת המסים (גבייה)"
@@ -2198,7 +2203,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%9E%D7%A2%D7%A6%D7%A8_%D7%95%D7%97%D7%99%D7%A4%D7%95%D7%A9)",
+         "law": "2000952",
          "runs": [
           {
            "text": "ו-24(א)(1) לפקודת סדר הדין הפלילי (מעצר וחיפוש) [נוסח חדש], התשכ\"ט-1969"
@@ -2264,7 +2269,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%A1%D7%9E%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%90%D7%9B%D7%99%D7%A4%D7%94_%E2%80%93_%D7%9E%D7%A2%D7%A6%D7%A8%D7%99%D7%9D)",
+         "law": "2001118",
+         "section": "section-75",
          "runs": [
           {
            "text": "סעיף 75(ב) ו-(ג) לחוק סדר הדין הפלילי (סמכויות אכיפה - מעצרים), התשנ\"ו-1996"
@@ -2285,7 +2291,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+         "law": "2000933",
          "runs": [
           {
            "text": "פקודת התעבורה"

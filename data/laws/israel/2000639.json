@@ -135,7 +135,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
        "runs": [
         {
          "text": "חוק סדר הדין הפלילי [נוסח משולב], התשמ\"ב-1982"
@@ -290,7 +290,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+       "law": "2000933",
+       "section": "section-25",
        "runs": [
         {
          "text": "סעיף 25(א)(1) עד (3) ו-(5) לפקודת התעבורה"
@@ -350,7 +351,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-12",
        "runs": [
         {
          "text": "בסעיף 12(א)(1)(א) או (2) לחוק סדר הדין הפלילי"
@@ -585,7 +587,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+         "law": "2001122",
+         "section": "section-74",
          "runs": [
           {
            "text": "בסעיף 74 לחוק סדר הדין הפלילי"
@@ -728,7 +731,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-74",
        "runs": [
         {
          "text": "סעיף 74(ג) עד (ו) לחוק סדר הדין הפלילי"
@@ -905,7 +909,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
        "runs": [
         {
          "text": "חוק סדר הדין הפלילי"
@@ -938,7 +942,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
        "runs": [
         {
          "text": "בסימן א'1 בפרק ד' לחוק סדר הדין הפלילי"
@@ -1154,7 +1158,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%90%D7%99%D7%95%D7%AA",
+         "law": "2000920",
+         "section": "section-50ב",
          "runs": [
           {
            "text": "בסעיף 50ב(א) לפקודת הראיות"
@@ -1224,7 +1229,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%90%D7%99%D7%95%D7%AA",
+         "law": "2000920",
          "runs": [
           {
            "text": "פקודת הראיות [נוסח חדש], התשל\"א-1971"
@@ -1247,7 +1252,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%90%D7%99%D7%95%D7%AA",
+       "law": "2000920",
+       "section": "section-49",
        "runs": [
         {
          "text": "סעיף 49 לפקודת הראיות"
@@ -1269,7 +1275,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%90%D7%99%D7%95%D7%AA",
+       "law": "2000920",
        "runs": [
         {
          "text": "או 50א לפקודת הראיות"
@@ -1340,7 +1346,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%90%D7%99%D7%95%D7%AA",
+         "law": "2000920",
+         "section": "section-50ב",
          "runs": [
           {
            "text": "סעיף 50ב(ב) לפקודת הראיות"
@@ -1361,7 +1368,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%90%D7%99%D7%95%D7%AA",
+         "law": "2000920",
+         "section": "section-50ב",
          "runs": [
           {
            "text": "סעיף 50ב(ג) לפקודת הראיות"
@@ -1393,7 +1401,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%90%D7%99%D7%95%D7%AA",
+         "law": "2000920",
          "runs": [
           {
            "text": "או 50א(א) לפקודת הראיות"
@@ -1516,7 +1524,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%90%D7%99%D7%95%D7%AA",
+       "law": "2000920",
+       "section": "section-50ב",
        "runs": [
         {
          "text": "סעיף 50ב(ב) לפקודת הראיות"
@@ -1546,7 +1555,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+         "law": "2001122",
+         "section": "section-60",
          "runs": [
           {
            "text": "סעיף 60 לחוק סדר הדין הפלילי [נוסח משולב], התשמ\"ב-1982"
@@ -1569,7 +1579,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%90%D7%99%D7%95%D7%AA",
+       "law": "2000920",
+       "section": "section-50ב",
        "runs": [
         {
          "text": "סעיף 50ב(ג) לפקודת הראיות"
@@ -1800,7 +1811,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-172",
        "runs": [
         {
          "text": "סעיף 172 לחוק סדר הדין הפלילי"
@@ -2064,7 +2076,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-220ד",
        "runs": [
         {
          "text": "בסעיף 220ד לחוק סדר הדין הפלילי"
@@ -2116,7 +2129,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
        "runs": [
         {
          "text": "פרק ה', סימן ז' לחוק סדר הדין הפלילי"
@@ -2147,7 +2160,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-187",
        "runs": [
         {
          "text": "סעיף 187 לחוק סדר הדין הפלילי"
@@ -3042,7 +3056,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+         "law": "2001122",
          "runs": [
           {
            "text": "בחוק סדר הדין הפלילי [נוסח משולב], התשמ\"ב-1982"
@@ -4355,7 +4369,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+       "law": "2000933",
        "runs": [
         {
          "text": "בפקודת התעבורה"
@@ -5019,7 +5033,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+       "law": "2000933",
        "runs": [
         {
          "text": "פקודת התעבורה"
@@ -6009,7 +6023,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-60",
        "runs": [
         {
          "text": "סעיף 60 לחוק סדר הדין הפלילי"
@@ -6118,7 +6133,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-59",
        "runs": [
         {
          "text": "סעיף 59 לחוק סדר הדין הפלילי"
@@ -6130,7 +6146,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-63",
        "runs": [
         {
          "text": "בסעיף 63 לחוק סדר הדין הפלילי"
@@ -6169,7 +6186,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-62",
        "runs": [
         {
          "text": "סעיף 62 לחוק סדר הדין הפלילי"
@@ -6181,7 +6199,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-63",
        "runs": [
         {
          "text": "בסעיף 63 לחוק סדר הדין הפלילי"
@@ -6236,7 +6255,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-62",
        "runs": [
         {
          "text": "סעיף 62 לחוק סדר הדין הפלילי"
@@ -6248,7 +6268,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-63",
        "runs": [
         {
          "text": "בסעיף 63 לחוק סדר הדין הפלילי"
@@ -6327,7 +6348,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
        "runs": [
         {
          "text": "סימן א'1 בפרק ד' לחוק סדר הדין הפלילי"
@@ -6372,7 +6393,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
        "runs": [
         {
          "text": "פרק ו'1 לחוק סדר הדין הפלילי"
@@ -6409,7 +6430,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%A1%D7%9E%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%90%D7%9B%D7%99%D7%A4%D7%94_%E2%80%93_%D7%9E%D7%A2%D7%A6%D7%A8%D7%99%D7%9D)",
+       "law": "2001118",
        "runs": [
         {
          "text": "בסימן ו' לפרק ב' בחוק סדר הדין הפלילי (סמכויות אכיפה - מעצרים), התשנ\"ו-1996"
@@ -6477,7 +6498,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-62",
        "runs": [
         {
          "text": "סעיף 62 לחוק סדר הדין הפלילי"
@@ -6514,7 +6536,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-231",
        "runs": [
         {
          "text": "סעיף 231 לחוק סדר הדין הפלילי"
@@ -6543,7 +6566,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-143",
        "runs": [
         {
          "text": "סעיף 143 לחוק סדר הדין הפלילי"
@@ -6572,7 +6596,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-182",
        "runs": [
         {
          "text": "סעיף 182 לחוק סדר הדין הפלילי"
@@ -6611,7 +6636,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-193",
        "runs": [
         {
          "text": "סעיף 193 לחוק סדר הדין הפלילי"
@@ -6650,7 +6676,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
        "runs": [
         {
          "text": "פרק ז' לחוק סדר הדין הפלילי"
@@ -6781,7 +6807,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%90%D7%99%D7%95%D7%AA",
+       "law": "2000920",
        "runs": [
         {
          "text": "או 50ב לפקודת הראיות [נוסח חדש], התשל\"א-1971"
@@ -6852,7 +6878,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%A1%D7%9E%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%90%D7%9B%D7%99%D7%A4%D7%94_%E2%80%93_%D7%9E%D7%A2%D7%A6%D7%A8%D7%99%D7%9D)",
+       "law": "2001118",
        "runs": [
         {
          "text": "פרק ב' לחוק סדר הדין הפלילי (סמכויות אכיפה - מעצרים), התשנ\"ו-1996"
@@ -6891,7 +6917,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-231",
        "runs": [
         {
          "text": "סעיף 231 לחוק סדר הדין הפלילי"
@@ -6932,7 +6959,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
        "runs": [
         {
          "text": "סימן א'1 בפרק ד' לחוק סדר הדין הפלילי"
@@ -6977,7 +7004,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
        "runs": [
         {
          "text": "פרק ו'1 לחוק סדר הדין הפלילי"

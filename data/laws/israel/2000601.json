@@ -424,7 +424,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%A7%D7%99%D7%93%D7%95%D7%9D_%D7%94%D7%AA%D7%97%D7%A8%D7%95%D7%AA_%D7%95%D7%9C%D7%A6%D7%9E%D7%A6%D7%95%D7%9D_%D7%94%D7%A8%D7%99%D7%9B%D7%95%D7%96%D7%99%D7%95%D7%AA",
+       "law": "2001377",
        "runs": [
         {
          "text": "חוק לקידום התחרות ולצמצום הריכוזיות, התשע\"ד-2013"
@@ -2172,7 +2172,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A0%D7%96%D7%99%D7%A7%D7%99%D7%9F",
+         "law": "2000894",
+         "section": "section-63",
          "runs": [
           {
            "text": "סעיף 63 לפקודת הנזיקין [נוסח חדש]"
@@ -2354,7 +2355,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+         "law": "2000944",
          "runs": [
           {
            "text": "פקודת מס הכנסה"
@@ -2390,7 +2391,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%9B%D7%A1",
+         "law": "2000883",
          "runs": [
           {
            "text": "פקודת המכס"
@@ -3418,7 +3419,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%A7%D7%99%D7%93%D7%95%D7%9D_%D7%94%D7%AA%D7%97%D7%A8%D7%95%D7%AA_%D7%95%D7%9C%D7%A6%D7%9E%D7%A6%D7%95%D7%9D_%D7%94%D7%A8%D7%99%D7%9B%D7%95%D7%96%D7%99%D7%95%D7%AA",
+         "law": "2001377",
+         "section": "section-28",
          "runs": [
           {
            "text": "בסעיף 28 לחוק לקידום התחרות ולצמצום הריכוזיות"
@@ -3438,7 +3440,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%A7%D7%99%D7%93%D7%95%D7%9D_%D7%94%D7%AA%D7%97%D7%A8%D7%95%D7%AA_%D7%95%D7%9C%D7%A6%D7%9E%D7%A6%D7%95%D7%9D_%D7%94%D7%A8%D7%99%D7%9B%D7%95%D7%96%D7%99%D7%95%D7%AA",
+         "law": "2001377",
+         "section": "section-29",
          "runs": [
           {
            "text": "סעיף 29 לחוק לקידום התחרות ולצמצום הריכוזיות"
@@ -3478,7 +3481,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%A7%D7%99%D7%93%D7%95%D7%9D_%D7%94%D7%AA%D7%97%D7%A8%D7%95%D7%AA_%D7%95%D7%9C%D7%A6%D7%9E%D7%A6%D7%95%D7%9D_%D7%94%D7%A8%D7%99%D7%9B%D7%95%D7%96%D7%99%D7%95%D7%AA",
+         "law": "2001377",
+         "section": "section-30",
          "runs": [
           {
            "text": "סעיף 30 לחוק לקידום התחרות ולצמצום הריכוזיות"
@@ -4889,7 +4893,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%A7%D7%99%D7%93%D7%95%D7%9D_%D7%94%D7%AA%D7%97%D7%A8%D7%95%D7%AA_%D7%95%D7%9C%D7%A6%D7%9E%D7%A6%D7%95%D7%9D_%D7%94%D7%A8%D7%99%D7%9B%D7%95%D7%96%D7%99%D7%95%D7%AA",
+         "law": "2001377",
+         "section": "section-28",
          "runs": [
           {
            "text": "בסעיף 28 לחוק לקידום התחרות ולצמצום הריכוזיות"
@@ -4927,7 +4932,8 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%A7%D7%99%D7%93%D7%95%D7%9D_%D7%94%D7%AA%D7%97%D7%A8%D7%95%D7%AA_%D7%95%D7%9C%D7%A6%D7%9E%D7%A6%D7%95%D7%9D_%D7%94%D7%A8%D7%99%D7%9B%D7%95%D7%96%D7%99%D7%95%D7%AA",
+           "law": "2001377",
+           "section": "section-29",
            "runs": [
             {
              "text": "בסעיף 29(א)(1) לחוק לקידום התחרות ולצמצום הריכוזיות"
@@ -4949,7 +4955,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%A7%D7%99%D7%93%D7%95%D7%9D_%D7%94%D7%AA%D7%97%D7%A8%D7%95%D7%AA_%D7%95%D7%9C%D7%A6%D7%9E%D7%A6%D7%95%D7%9D_%D7%94%D7%A8%D7%99%D7%9B%D7%95%D7%96%D7%99%D7%95%D7%AA",
+         "law": "2001377",
+         "section": "section-29",
          "runs": [
           {
            "text": "סעיף 29 לחוק לקידום התחרות ולצמצום הריכוזיות"
@@ -4969,7 +4976,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%A7%D7%99%D7%93%D7%95%D7%9D_%D7%94%D7%AA%D7%97%D7%A8%D7%95%D7%AA_%D7%95%D7%9C%D7%A6%D7%9E%D7%A6%D7%95%D7%9D_%D7%94%D7%A8%D7%99%D7%9B%D7%95%D7%96%D7%99%D7%95%D7%AA",
+         "law": "2001377",
+         "section": "section-30",
          "runs": [
           {
            "text": "סעיף 30 לחוק לקידום התחרות ולצמצום הריכוזיות"
@@ -5027,7 +5035,8 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%A7%D7%99%D7%93%D7%95%D7%9D_%D7%94%D7%AA%D7%97%D7%A8%D7%95%D7%AA_%D7%95%D7%9C%D7%A6%D7%9E%D7%A6%D7%95%D7%9D_%D7%94%D7%A8%D7%99%D7%9B%D7%95%D7%96%D7%99%D7%95%D7%AA",
+           "law": "2001377",
+           "section": "section-30",
            "runs": [
             {
              "text": "בסעיף 30(א)(1) לחוק לקידום התחרות ולצמצום הריכוזיות"
@@ -5058,7 +5067,8 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%A7%D7%99%D7%93%D7%95%D7%9D_%D7%94%D7%AA%D7%97%D7%A8%D7%95%D7%AA_%D7%95%D7%9C%D7%A6%D7%9E%D7%A6%D7%95%D7%9D_%D7%94%D7%A8%D7%99%D7%9B%D7%95%D7%96%D7%99%D7%95%D7%AA",
+           "law": "2001377",
+           "section": "section-30",
            "runs": [
             {
              "text": "בסעיף 30(א)(2) לחוק לקידום התחרות ולצמצום הריכוזיות"
@@ -5102,7 +5112,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%A7%D7%99%D7%93%D7%95%D7%9D_%D7%94%D7%AA%D7%97%D7%A8%D7%95%D7%AA_%D7%95%D7%9C%D7%A6%D7%9E%D7%A6%D7%95%D7%9D_%D7%94%D7%A8%D7%99%D7%9B%D7%95%D7%96%D7%99%D7%95%D7%AA",
+       "law": "2001377",
+       "section": "section-30",
        "runs": [
         {
          "text": "סעיף 30 לחוק לקידום התחרות ולצמצום הריכוזיות"
@@ -5173,7 +5184,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%A7%D7%99%D7%93%D7%95%D7%9D_%D7%94%D7%AA%D7%97%D7%A8%D7%95%D7%AA_%D7%95%D7%9C%D7%A6%D7%9E%D7%A6%D7%95%D7%9D_%D7%94%D7%A8%D7%99%D7%9B%D7%95%D7%96%D7%99%D7%95%D7%AA",
+         "law": "2001377",
+         "section": "section-29",
          "runs": [
           {
            "text": "בסעיף 29(ד) לחוק לקידום התחרות ולצמצום הריכוזיות"
@@ -5206,7 +5218,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%A7%D7%99%D7%93%D7%95%D7%9D_%D7%94%D7%AA%D7%97%D7%A8%D7%95%D7%AA_%D7%95%D7%9C%D7%A6%D7%9E%D7%A6%D7%95%D7%9D_%D7%94%D7%A8%D7%99%D7%9B%D7%95%D7%96%D7%99%D7%95%D7%AA",
+         "law": "2001377",
+         "section": "section-30",
          "runs": [
           {
            "text": "בסעיף 30(ה) לחוק לקידום התחרות ולצמצום הריכוזיות"
@@ -12763,7 +12776,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%90%D7%99%D7%95%D7%AA",
+       "law": "2000920",
        "runs": [
         {
          "text": "ו-42ה לפקודת הראיות [נוסח חדש], התשל\"א-1971"

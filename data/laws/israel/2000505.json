@@ -215,7 +215,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%94%D7%AA%D7%99%D7%99%D7%A2%D7%9C%D7%95%D7%AA_%D7%94%D7%9B%D7%9C%D7%9B%D7%9C%D7%99%D7%AA_(%D7%AA%D7%99%D7%A7%D7%95%D7%A0%D7%99_%D7%97%D7%A7%D7%99%D7%A7%D7%94_%D7%9C%D7%94%D7%A9%D7%92%D7%AA_%D7%99%D7%A2%D7%93%D7%99_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91_%D7%9C%D7%A9%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91_2017_%D7%95-2018)",
+       "law": "2012974",
        "runs": [
         {
          "text": "חוק ההתייעלות הכלכלית (תיקוני חקיקה להשגת יעדי התקציב לשנות התקציב 2017 ו-2018), התשע\"ז-2016"
@@ -441,7 +441,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+       "law": "2000944",
+       "section": "section-61",
        "runs": [
         {
          "text": "סעיף 61 לפקודת מס הכנסה"
@@ -944,7 +945,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+       "law": "2000944",
+       "section": "section-54",
        "runs": [
         {
          "text": "בסעיף 54(א) לפקודת מס הכנסה"
@@ -2663,7 +2665,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+       "law": "2000944",
        "runs": [
         {
          "text": "בפקודת מס הכנסה"
@@ -3198,7 +3200,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+         "law": "2000944",
+         "section": "section-32",
          "runs": [
           {
            "text": "בסעיף 32(14) לפקודת מס הכנסה"
@@ -3743,7 +3746,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+         "law": "2000944",
+         "section": "section-164",
          "runs": [
           {
            "text": "סעיף 164 לפקודת מס הכנסה"
@@ -11038,7 +11042,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+         "law": "2000944",
          "runs": [
           {
            "text": "בפקודת מס הכנסה"
@@ -11134,7 +11138,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%91%D7%95%D7%93%D7%AA_%D7%A0%D7%A9%D7%99%D7%9D",
+         "law": "2001135",
          "runs": [
           {
            "text": "בחוק עבודת נשים, התשי\"ד-1954"
@@ -11198,7 +11202,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%A1_%D7%94%D7%91%D7%95%D7%9C%D7%99%D7%9D_%D7%A2%D7%9C_%D7%9E%D7%A1%D7%9E%D7%9B%D7%99%D7%9D",
+         "law": "2001046",
          "runs": [
           {
            "text": "בחוק מס הבולים על מסמכים, התשכ\"א-1961"
@@ -11358,7 +11362,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%92%D7%9E%D7%9C%D7%90%D7%95%D7%AA)",
+         "law": "2001392",
          "runs": [
           {
            "text": "בחוק שירות המדינה (גמלאות) [נוסח משולב], התש\"ל-1970"
@@ -11486,7 +11490,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A4%D7%A9%D7%99%D7%98%D7%AA_%D7%94%D7%A8%D7%92%D7%9C",
+         "law": "2000963",
          "runs": [
           {
            "text": "בפקודת פשיטת הרגל [נוסח חדש], התש\"ם-1980"
@@ -11947,7 +11951,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%A7%D7%91%D7%A2_%D7%91%D7%A6%D7%91%D7%90-%D7%94%D7%92%D7%A0%D7%94_%D7%9C%D7%99%D7%A9%D7%A8%D7%90%D7%9C_(%D7%92%D7%99%D7%9E%D7%9C%D7%90%D7%95%D7%AA)",
+       "law": "2001400",
+       "section": "section-67א",
        "runs": [
         {
          "text": "שבסעיף 67א בחוק שירות הקבע בצבא הגנה לישראל (גמלאות) [נוסח משולב], התשמ\"ה-1985"

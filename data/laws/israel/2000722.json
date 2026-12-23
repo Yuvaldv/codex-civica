@@ -257,7 +257,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%91%D7%95%D7%93%D7%AA_%D7%A0%D7%A9%D7%99%D7%9D",
+       "law": "2001135",
        "runs": [
         {
          "text": "חוק עבודת נשים, התשי\"ד-1954"
@@ -1207,7 +1207,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A1%D7%99%D7%9D_(%D7%92%D7%91%D7%99%D7%94)",
+       "law": "2000886",
        "runs": [
         {
          "text": "פקודת המסים (גבייה)"
@@ -5389,7 +5389,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%91%D7%95%D7%93%D7%AA_%D7%A0%D7%A9%D7%99%D7%9D",
+       "law": "2001135",
+       "section": "section-10",
        "runs": [
         {
          "text": "סעיף 10(א) ו־(ב) לחוק עבודת נשים"
@@ -5417,7 +5418,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%91%D7%95%D7%93%D7%AA_%D7%A0%D7%A9%D7%99%D7%9D",
+       "law": "2001135",
+       "section": "section-10",
        "runs": [
         {
          "text": "סעיף 10(ג) לחוק עבודת נשים"
@@ -6068,7 +6070,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%91%D7%95%D7%93%D7%AA_%D7%A0%D7%A9%D7%99%D7%9D",
+       "law": "2001135",
+       "section": "section-8",
        "runs": [
         {
          "text": "סעיף 8 לחוק עבודת נשים"
@@ -6134,7 +6137,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%96%D7%A8%D7%99%D7%9D",
+       "law": "2001138",
+       "section": "section-2",
        "runs": [
         {
          "text": "סעיף 2(ב)(9) לחוק עובדים זרים"
@@ -6162,7 +6166,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%96%D7%A8%D7%99%D7%9D",
+       "law": "2001138",
+       "section": "section-2",
        "runs": [
         {
          "text": "סעיף 2(ב)(3) סיפה לחוק עובדים זרים"
@@ -6200,7 +6205,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%96%D7%A8%D7%99%D7%9D",
+       "law": "2001138",
+       "section": "section-2",
        "runs": [
         {
          "text": "סעיף 2(ב)(4) סיפה לחוק עובדים זרים"
@@ -6716,7 +6722,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%90%D7%95%D7%A0%D7%95%D7%AA_%D7%95%D7%9E%D7%97%D7%9C%D7%95%D7%AA_%D7%9E%D7%A9%D7%9C%D7%97-%D7%94%D7%99%D7%93_(%D7%94%D7%95%D7%93%D7%A2%D7%94)",
+       "law": "2001383",
+       "section": "section-3",
        "runs": [
         {
          "text": "סעיף 3 לפקודת תאונות ומחלות משלח-יד (הודעה), 1945"
@@ -7097,7 +7104,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%91%D7%95%D7%93%D7%AA_%D7%A0%D7%A9%D7%99%D7%9D",
+       "law": "2001135",
+       "section": "section-9",
        "runs": [
         {
          "text": "סעיף 9 לחוק עבודת נשים"
@@ -7134,7 +7142,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%91%D7%95%D7%93%D7%AA_%D7%A0%D7%A9%D7%99%D7%9D",
+       "law": "2001135",
+       "section": "section-9א",
        "runs": [
         {
          "text": "סעיף 9א לחוק עבודת נשים"
@@ -7377,7 +7386,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%96%D7%A8%D7%99%D7%9D",
+       "law": "2001138",
+       "section": "section-1ג",
        "runs": [
         {
          "text": "סעיף 1ג(א) ו־(ב) לחוק עובדים זרים"

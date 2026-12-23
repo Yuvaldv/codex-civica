@@ -149,7 +149,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
        "runs": [
         {
          "text": "חוק סדר הדין הפלילי [נוסח משולב], התשמ\"ב-1982"
@@ -209,7 +209,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-12",
        "runs": [
         {
          "text": "בסעיף 12 לחוק סדר הדין הפלילי"
@@ -2039,7 +2040,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-9",
        "runs": [
         {
          "text": "בסעיף 9 לחוק סדר הדין הפלילי"
@@ -2051,7 +2053,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-9",
        "runs": [
         {
          "text": "בסעיף 9 לחוק סדר הדין הפלילי"
@@ -2072,7 +2075,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+       "law": "2001122",
+       "section": "section-10",
        "runs": [
         {
          "text": "בסעיף 10 לחוק סדר הדין הפלילי"
@@ -2488,7 +2492,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%9B%D7%A1",
+         "law": "2000883",
          "runs": [
           {
            "text": "בפקודת המכס"
@@ -3205,7 +3209,7 @@
      [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A9%D7%A7%D7%95%D7%9C%D7%95%D7%AA_%D7%95%D7%94%D7%9E%D7%99%D7%93%D7%95%D7%AA",
+       "law": "2070158",
        "runs": [
         {
          "text": "פקודת המשקלות והמידות, 1947"
@@ -3413,7 +3417,7 @@
      [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%91%D7%95%D7%93%D7%AA_%D7%A0%D7%A9%D7%99%D7%9D",
+       "law": "2001135",
        "runs": [
         {
          "text": "חוק עבודת נשים, התשי\"ד-1954"
@@ -3451,7 +3455,7 @@
      [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%9B%D7%A1",
+       "law": "2000883",
        "runs": [
         {
          "text": "פקודת המכס"
@@ -3814,7 +3818,7 @@
      [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+       "law": "2000944",
        "runs": [
         {
          "text": "פקודת מס הכנסה [נוסח חדש]"
@@ -3943,7 +3947,7 @@
      [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%A2%D7%91%D7%95%D7%93%D7%94_%D7%91%D7%A9%D7%A2%D7%AA-%D7%97%D7%99%D7%A8%D7%95%D7%9D",
+       "law": "2001410",
        "runs": [
         {
          "text": "חוק שירות עבודה בשעת חירום, התשכ\"ז-1967"
@@ -4002,7 +4006,7 @@
      [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A0%D7%9E%D7%9C%D7%99%D7%9D",
+       "law": "2000896",
        "runs": [
         {
          "text": "פקודת הנמלים [נוסח חדש], התשל\"א-1971"
@@ -4165,7 +4169,7 @@
      [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%95%D7%A4%D7%90%D7%99%D7%9D",
+       "law": "2000922",
        "runs": [
         {
          "text": "פקודת הרופאים [נוסח חדש], התשל\"ז-1976"
@@ -4235,7 +4239,7 @@
      [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A8%D7%95%D7%A4%D7%90%D7%99_%D7%94%D7%A9%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+       "law": "2000966",
        "runs": [
         {
          "text": "פקודת רופאי השיניים [נוסח חדש], התשל\"ט-1979"
@@ -4448,7 +4452,7 @@
      [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%97%D7%9C%D7%95%D7%AA_%D7%91%D7%A2%D7%9C%D7%99_%D7%97%D7%99%D7%99%D7%9D",
+       "law": "2000938",
        "runs": [
         {
          "text": "פקודת מחלות בעלי חיים [נוסח חדש], התשמ\"ה-1985"
@@ -5156,7 +5160,7 @@
      [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%94%D7%AA%D7%99%D7%99%D7%A2%D7%9C%D7%95%D7%AA_%D7%94%D7%9B%D7%9C%D7%9B%D7%9C%D7%99%D7%AA_(%D7%AA%D7%99%D7%A7%D7%95%D7%A0%D7%99_%D7%97%D7%A7%D7%99%D7%A7%D7%94_%D7%9C%D7%94%D7%A9%D7%92%D7%AA_%D7%99%D7%A2%D7%93%D7%99_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91_%D7%9C%D7%A9%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91_2017_%D7%95-2018)",
+       "law": "2012974",
        "runs": [
         {
          "text": "פרק ב' לחוק ההתייעלות הכלכלית (תיקוני חקיקה להשגת יעדי התקציב לשנות התקציב 2017 ו-2018), התשע\"ז-2016"
@@ -5328,7 +5332,7 @@
      [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A1%D7%9E%D7%99%D7%9D_%D7%94%D7%9E%D7%A1%D7%95%D7%9B%D7%A0%D7%99%D7%9D",
+       "law": "2000901",
        "runs": [
         {
          "text": "פקודת הסמים המסוכנים [נוסח חדש], התשל\"ג-1973"

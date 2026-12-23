@@ -151,7 +151,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A1%D7%97%D7%A8_%D7%A2%D7%9D_%D7%94%D7%90%D7%95%D7%99%D7%91",
+         "law": "2000885",
          "runs": [
           {
            "text": "פקודת המסחר עם האויב, 1939"
@@ -291,7 +291,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%9B%D7%A1",
+         "law": "2000883",
          "runs": [
           {
            "text": "בפקודת המכס"
@@ -2025,7 +2025,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%9B%D7%A1",
+         "law": "2000883",
          "runs": [
           {
            "text": "פקודת המכס"
@@ -2037,7 +2037,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%9B%D7%A1",
+         "law": "2000883",
+         "section": "section-65",
          "runs": [
           {
            "text": "סעיף 65 לפקודת המכס"
@@ -5072,7 +5073,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%9B%D7%A1",
+         "law": "2000883",
          "runs": [
           {
            "text": "פקודת המכס"
@@ -6847,7 +6848,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A1%D7%97%D7%A8_%D7%A2%D7%9D_%D7%94%D7%90%D7%95%D7%99%D7%91",
+       "law": "2000885",
        "runs": [
         {
          "text": "לחוק החל על המסחר עם האויב"
@@ -6910,7 +6911,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A1%D7%97%D7%A8_%D7%A2%D7%9D_%D7%94%D7%90%D7%95%D7%99%D7%91",
+       "law": "2000885",
        "runs": [
         {
          "text": "החוק החל על המסחר עם האויב"
@@ -7120,7 +7121,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%9B%D7%A1",
+       "law": "2000883",
        "runs": [
         {
          "text": "פקודת המכס"
@@ -7132,7 +7133,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%9B%D7%A1",
+       "law": "2000883",
        "runs": [
         {
          "text": "פקודת המכס"
@@ -10163,7 +10164,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%9B%D7%A1",
+       "law": "2000883",
        "runs": [
         {
          "text": "בפקודת המכס"
@@ -10184,7 +10185,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%9B%D7%A1",
+       "law": "2000883",
+       "section": "section-18",
        "runs": [
         {
          "text": "בסעיף 18 לפקודת המכס"

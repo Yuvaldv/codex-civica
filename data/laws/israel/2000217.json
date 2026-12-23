@@ -894,7 +894,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+         "law": "2001122",
          "runs": [
           {
            "text": "חוק סדר הדין הפלילי [נוסח משולב], התשמ\"ב-1982"
@@ -1113,7 +1113,8 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+           "law": "2001122",
+           "section": "section-187",
            "runs": [
             {
              "text": "בסעיף 187 לחוק סדר הדין הפלילי"
@@ -1134,7 +1135,8 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+           "law": "2001122",
+           "section": "section-187",
            "runs": [
             {
              "text": "בסעיף 187 לחוק סדר הדין הפלילי"
@@ -1381,7 +1383,7 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%91%D7%98%D7%97%D7%95%D7%9F",
+           "law": "2001386",
            "runs": [
             {
              "text": "חוק שירות ביטחון [נוסח משולב], התשמ\"ו-1986"
@@ -2103,7 +2105,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%90%D7%99%D7%95%D7%AA",
+       "law": "2000920",
+       "section": "section-26",
        "runs": [
         {
          "text": "סעיף 26(א) לפקודת הראיות [נוסח חדש], התשל\"א-1971"
@@ -2564,7 +2567,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A1%D7%9E%D7%99%D7%9D_%D7%94%D7%9E%D7%A1%D7%95%D7%9B%D7%A0%D7%99%D7%9D",
+         "law": "2000901",
          "runs": [
           {
            "text": "בפקודת הסמים המסוכנים [נוסח חדש], התשל\"ג-1973"
@@ -3150,7 +3153,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%9E%D7%A2%D7%A6%D7%A8_%D7%95%D7%97%D7%99%D7%A4%D7%95%D7%A9)",
+         "law": "2000952",
          "runs": [
           {
            "text": "בפקודת סדר הדין הפלילי (מעצר וחיפוש) [נוסח חדש], התשכ\"ט-1969"
@@ -3212,7 +3215,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+         "law": "2000933",
+         "section": "section-64ב",
          "runs": [
           {
            "text": "בסעיף 64ב(א1) לפקודת התעבורה"
@@ -3448,7 +3452,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94",
+         "law": "2000889",
          "runs": [
           {
            "text": "בפקודת המשטרה [נוסח חדש], התשל\"א-1971"

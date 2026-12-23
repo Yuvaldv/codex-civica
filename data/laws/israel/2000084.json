@@ -841,7 +841,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A1%D7%9E%D7%99%D7%9D_%D7%94%D7%9E%D7%A1%D7%95%D7%9B%D7%A0%D7%99%D7%9D",
+       "law": "2000901",
        "runs": [
         {
          "text": "פקודת הסמים המסוכנים [נוסח חדש], התשל\"ג-1973"
@@ -861,7 +861,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%9E%D7%A2%D7%A6%D7%A8_%D7%95%D7%97%D7%99%D7%A4%D7%95%D7%A9)",
+       "law": "2000952",
        "runs": [
         {
          "text": "פקודת סדר הדין הפלילי (מעצר וחיפוש) [נוסח חדש], התשכ\"ט-1969"
@@ -881,7 +881,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+       "law": "2000944",
        "runs": [
         {
          "text": "בפקודת מס הכנסה"
@@ -2848,7 +2848,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%90%D7%99%D7%95%D7%AA",
+       "law": "2000920",
+       "section": "section-48",
        "runs": [
         {
          "text": "סעיף 48 לפקודת הראיות [נוסח חדש], התשל\"א-1971"
@@ -3242,7 +3243,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A1%D7%9E%D7%99%D7%9D_%D7%94%D7%9E%D7%A1%D7%95%D7%9B%D7%A0%D7%99%D7%9D",
+       "law": "2000901",
+       "section": "section-36ח",
        "runs": [
         {
          "text": "סעיף 36ח לפקודת הסמים המסוכנים"
@@ -4095,7 +4097,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+       "law": "2000944",
+       "section": "section-235א",
        "runs": [
         {
          "text": "סעיפים 235א עד 235ד לפקודת מס הכנסה"
@@ -4341,7 +4344,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+         "law": "2000944",
          "runs": [
           {
            "text": "בפקודת מס הכנסה"
@@ -5311,7 +5314,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A1%D7%9E%D7%99%D7%9D_%D7%94%D7%9E%D7%A1%D7%95%D7%9B%D7%A0%D7%99%D7%9D",
+       "law": "2000901",
+       "section": "section-36ג",
        "runs": [
         {
          "text": "סעיפים 36ג עד 36י לפקודת הסמים המסוכנים"
@@ -5504,8 +5508,6 @@
        "text": ", לא ייחשב כחומר חקירה לפי "
       },
       {
-       "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
        "runs": [
         {
          "text": "סעיף 74 לחוק סדר הדין הפלילי [נוסח משולב], התשנ\"ב-1992"
@@ -5609,7 +5611,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%9B%D7%A1",
+       "law": "2000883",
        "runs": [
         {
          "text": "ו־185 לפקודת המכס"
@@ -5630,7 +5632,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A1%D7%9E%D7%99%D7%9D_%D7%94%D7%9E%D7%A1%D7%95%D7%9B%D7%A0%D7%99%D7%9D",
+       "law": "2000901",
+       "section": "section-28",
        "runs": [
         {
          "text": "בסעיף 28(ב)(4) לפקודת הסמים המסוכנים"
@@ -5930,7 +5933,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%A1%D7%9E%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%90%D7%9B%D7%99%D7%A4%D7%94_%E2%80%93_%D7%9E%D7%A2%D7%A6%D7%A8%D7%99%D7%9D)",
+       "law": "2001118",
        "runs": [
         {
          "text": "חוק סדר הדין הפלילי (סמכויות אכיפה - מעצרים), התשנ\"ו-1996"
@@ -6277,7 +6280,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A1%D7%97%D7%A8_%D7%A2%D7%9D_%D7%94%D7%90%D7%95%D7%99%D7%91",
+       "law": "2000885",
        "runs": [
         {
          "text": "פקודת המסחר עם האויב"
@@ -6475,7 +6478,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A1%D7%97%D7%A8_%D7%A2%D7%9D_%D7%94%D7%90%D7%95%D7%99%D7%91",
+       "law": "2000885",
        "runs": [
         {
          "text": "פקודת המסחר עם האויב"
@@ -6884,7 +6887,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A1%D7%97%D7%A8_%D7%A2%D7%9D_%D7%94%D7%90%D7%95%D7%99%D7%91",
+       "law": "2000885",
        "runs": [
         {
          "text": "פקודת המסחר עם האויב"
@@ -6975,7 +6978,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A1%D7%97%D7%A8_%D7%A2%D7%9D_%D7%94%D7%90%D7%95%D7%99%D7%91",
+       "law": "2000885",
        "runs": [
         {
          "text": "פקודת המסחר עם האויב"
@@ -7023,7 +7026,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%96%D7%A8%D7%94_%D7%9E%D7%A9%D7%A4%D7%98%D7%99%D7%AA_%D7%91%D7%99%D7%9F_%D7%9E%D7%93%D7%99%D7%A0%D7%95%D7%AA",
+       "law": "2001142",
        "runs": [
         {
          "text": "חוק עזרה משפטית בין מדינות, התשנ״ח–1998"
@@ -7056,7 +7059,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A1%D7%97%D7%A8_%D7%A2%D7%9D_%D7%94%D7%90%D7%95%D7%99%D7%91",
+       "law": "2000885",
        "runs": [
         {
          "text": "פקודת המסחר עם האויב"
@@ -7229,7 +7232,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A1%D7%97%D7%A8_%D7%A2%D7%9D_%D7%94%D7%90%D7%95%D7%99%D7%91",
+       "law": "2000885",
        "runs": [
         {
          "text": "פקודת המסחר עם האויב"
@@ -7479,7 +7482,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A1%D7%97%D7%A8_%D7%A2%D7%9D_%D7%94%D7%90%D7%95%D7%99%D7%91",
+         "law": "2000885",
          "runs": [
           {
            "text": "פקודת המסחר עם האויב, 1939"
@@ -7682,7 +7685,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+       "law": "2000944",
+       "section": "section-135ב",
        "runs": [
         {
          "text": "בסעיף 135ב לפקודת מס הכנסה"
@@ -7704,7 +7708,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+       "law": "2000944",
+       "section": "section-135ב",
        "runs": [
         {
          "text": "בסעיף 135ב לפקודת מס הכנסה"
@@ -7745,7 +7750,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+         "law": "2000944",
+         "section": "section-214ב",
          "runs": [
           {
            "text": "בסעיף 214ב לפקודת מס הכנסה"
@@ -8086,7 +8092,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A1%D7%9E%D7%99%D7%9D_%D7%94%D7%9E%D7%A1%D7%95%D7%9B%D7%A0%D7%99%D7%9D",
+         "law": "2000901",
+         "section": "section-36ו",
          "runs": [
           {
            "text": "סעיף 36ו לפקודת הסמים המסוכנים"
@@ -8795,7 +8802,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A1%D7%9E%D7%99%D7%9D_%D7%94%D7%9E%D7%A1%D7%95%D7%9B%D7%A0%D7%99%D7%9D",
+         "law": "2000901",
          "runs": [
           {
            "text": "בפקודת הסמים המסוכנים [נוסח חדש], התשל\"ג-1973"
@@ -8827,7 +8834,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%96%D7%A8%D7%94_%D7%9E%D7%A9%D7%A4%D7%98%D7%99%D7%AA_%D7%91%D7%99%D7%9F_%D7%9E%D7%93%D7%99%D7%A0%D7%95%D7%AA",
+         "law": "2001142",
          "runs": [
           {
            "text": "בחוק עזרה משפטית בין מדינות, התשנ\"ח-1998"
@@ -8946,7 +8953,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A1%D7%9E%D7%99%D7%9D_%D7%94%D7%9E%D7%A1%D7%95%D7%9B%D7%A0%D7%99%D7%9D",
+       "law": "2000901",
        "runs": [
         {
          "text": "פקודת הסמים המסוכנים"
@@ -9710,7 +9717,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%9B%D7%A1",
+       "law": "2000883",
        "runs": [
         {
          "text": "ו־212 לפקודת המכס"
@@ -9774,7 +9781,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%99%D7%9E%D7%A0%D7%99_%D7%9E%D7%A1%D7%97%D7%A8",
+       "law": "2000955",
        "runs": [
         {
          "text": "פקודת סימני מסחר [נוסח חדש], התשל\"ב-1972"
@@ -10020,7 +10027,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+       "law": "2000944",
+       "section": "section-220",
        "runs": [
         {
          "text": "סעיף 220 לפקודת מס הכנסה"
@@ -10310,7 +10318,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%94%D7%92%D7%A0%D7%94_(%D7%A9%D7%A2%D7%AA_%D7%97%D7%99%D7%A8%D7%95%D7%9D)",
+       "law": "2001267",
        "runs": [
         {
          "text": "תקנות ההגנה (שעת חירום), 1945"
@@ -10623,7 +10631,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A1%D7%97%D7%A8_%D7%A2%D7%9D_%D7%94%D7%90%D7%95%D7%99%D7%91",
+       "law": "2000885",
+       "section": "section-3",
        "runs": [
         {
          "text": "סעיף 3 לפקודת המסחר עם האויב, 1939"

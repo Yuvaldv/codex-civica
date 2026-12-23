@@ -789,7 +789,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1%D7%99%D7%9C%D7%95%D7%AA_%D7%94%D7%91%D7%A8%D7%96%D7%9C",
+         "law": "2000950",
          "runs": [
           {
            "text": "בפקודת מסילות הברזל [נוסח חדש], התשל\"ב-1972"
@@ -810,7 +810,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+         "law": "2000933",
          "runs": [
           {
            "text": "בפקודת התעבורה"
@@ -841,7 +841,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A0%D7%9E%D7%9C%D7%99%D7%9D",
+         "law": "2000896",
+         "section": "section-2",
          "runs": [
           {
            "text": "סעיף 2 לפקודת הנמלים [נוסח חדש], התשל\"א-1971"
@@ -4220,7 +4221,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+       "law": "2000933",
        "runs": [
         {
          "text": "פקודת התעבורה"
@@ -4972,7 +4973,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A7%D7%A8%D7%A7%D7%A2%D7%95%D7%AA_(%D7%A8%D7%9B%D7%99%D7%A9%D7%94_%D7%9C%D7%A6%D7%A8%D7%9B%D7%99_%D7%A6%D7%91%D7%95%D7%A8)",
+         "law": "2000919",
          "runs": [
           {
            "text": "פקודת הקרקעות (רכישה לצורכי ציבור), 1943"
@@ -6029,7 +6030,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%A9%D7%A7_%D7%94%D7%92%D7%96_%D7%94%D7%98%D7%91%D7%A2%D7%99",
+         "law": "2001099",
          "runs": [
           {
            "text": "בחוק משק הגז הטבעי, התשס\"ב-2002"
@@ -6092,7 +6093,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A0%D7%9E%D7%9C%D7%99%D7%9D",
+         "law": "2000896",
+         "section": "section-2",
          "runs": [
           {
            "text": "לסעיף 2 לפקודת הנמלים [נוסח חדש], התשל\"א-1971"
@@ -6116,7 +6118,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1%D7%99%D7%9C%D7%95%D7%AA_%D7%94%D7%91%D7%A8%D7%96%D7%9C",
+         "law": "2000950",
+         "section": "section-2",
          "runs": [
           {
            "text": "בסעיף 2 לפקודת מסילות הברזל [נוסח חדש], התשל\"ב-1972"
@@ -6161,7 +6164,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+         "law": "2000933",
          "runs": [
           {
            "text": "בפקודת התעבורה"
@@ -6190,7 +6193,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+         "law": "2000933",
          "runs": [
           {
            "text": "פקודת התעבורה"

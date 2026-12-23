@@ -1,0 +1,246 @@
+{
+ "id": "2001303",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "פקודת צבא-הגנה לישראל, תש\"ח-1948",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A6%D7%91%D7%90-%D7%94%D7%92%D7%A0%D7%94_%D7%9C%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+  "revision": "2936670",
+  "revised_at": "2025-06-05T07:12:25Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "2002304"
+ },
+ "preamble": [
+  {
+   "kind": "paragraph",
+   "runs": [
+    {
+     "text": "לפי "
+    },
+    {
+     "runs": [
+      {
+       "text": "סעיף 18"
+      }
+     ]
+    },
+    {
+     "text": " "
+    },
+    {
+     "kind": "link",
+     "law": "2000953",
+     "runs": [
+      {
+       "text": "לפקודת סדרי השלטון והמשפט, תש\"ח-1948"
+      }
+     ]
+    },
+    {
+     "text": ", ניתנת בזה הפקודה הבאה:"
+    }
+   ]
+  }
+ ],
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "הקמת צבא-הגנה"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "מוקם בזה צבא-הגנה לישראל מורכב מחילות יבשה, מחיל ים ומחיל אויר."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "גיוס חובה"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "במצב חרום יונהג גיוס חובה לצבא-הגנה לישראל על כל שרותיו."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "גיל חייבי הגיוס יהיה כפי שייקבע על ידי הממשלה הזמנית."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "חובת שבועת אמונים"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "כל אדם המשרת בצבא-הגנה לישראל חייב להשבע שבועת אמונים למדינת ישראל, לחוקתה ולשלטונותיה המוסמכים."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "אסורים"
+    }
+   ],
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "אסור להקים או לקיים כל כוח מזוין מחוץ לצבא-הגנה לישראל."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "title": [
+    {
+     "text": "הקניית תוקף"
+    }
+   ],
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "צווים, הכרזות, תקנות וכל הוראות אחרות בעניני השרות הלאומי שנתפרסמו בין ט\"ז בכסלו תש\"ח (29 בנובמבר 1947) לבין יום פרסום פקודה זו, על ידי הסוכנות היהודית לארץ-ישראל, הועד הלאומי לכנסת ישראל בארץ-ישראל, מנהלת העם, הממשלה הזמנית או אחת ממחלקותיהם, יעמדו בתקפם כל עוד לא ישונו, יתוקנו או יבוטלו."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "title": [
+    {
+     "text": "פעולות בהתאם לחוק"
+    }
+   ],
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "כל פעולה הנעשית בהתאם להוראות פקודה זו תהא חוקית אף אם היא עומדת בסתירה לכל הוראה אחרת בחוק הקיים."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7.",
+   "title": [
+    {
+     "text": "ממונה על ביצוע הפקודה"
+    }
+   ],
+   "anchor": "section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שר הבטחון ממונה על ביצוע פקודה זו."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "8.",
+   "title": [
+    {
+     "text": "שם קצר"
+    }
+   ],
+   "anchor": "section-8",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "פקודה זו תיקרא בשם \"פקודת צבא-הגנה לישראל"
+      },
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": ","
+        }
+       ]
+      },
+      {
+       "text": " תש\"ח-1948\"."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "י\"ז אייר תש\"ח (26 במאי 1948)",
+ "signatures": [
+  "הממשלה הזמנית \n דוד בן-גוריון, ראש הממשלה"
+ ],
+ "history": [
+  {
+   "citation": "ע\"ר תש\"ח, תוס' א', 9",
+   "title": "פקודת צבא הגנה לישראל",
+   "url": "https://fs.knesset.gov.il/0/law/0_lsr_312673.pdf"
+  },
+  {
+   "citation": "ע\"ר תש\"ח, 21",
+   "title": "פקודת סדרי השלטון והמשפט (הוראות נוספות)",
+   "url": "https://fs.knesset.gov.il/0/law/0_lsr_312682.pdf"
+  }
+ ],
+ "schema_version": 1
+}

@@ -51,7 +51,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%97%D7%9C%D7%95%D7%AA_%D7%91%D7%A2%D7%9C%D7%99_%D7%97%D7%99%D7%99%D7%9D",
+       "law": "2000938",
        "runs": [
         {
          "text": "בפקודת מחלות בעלי חיים [נוסח חדש], התשמ\"ה-1985"
@@ -1140,7 +1140,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%90%D7%99%D7%95%D7%AA",
+         "law": "2000920",
+         "section": "section-13",
          "runs": [
           {
            "text": "סעיף 13 לפקודת הראיות [נוסח חדש], התשל\"א-1971"
@@ -1893,7 +1894,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%97%D7%9C%D7%95%D7%AA_%D7%91%D7%A2%D7%9C%D7%99_%D7%97%D7%99%D7%99%D7%9D",
+       "law": "2000938",
        "runs": [
         {
          "text": "פקודת מחלות בעלי חיים [נוסח חדש], התשמ\"ה-1985"
@@ -2323,7 +2324,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%97%D7%9C%D7%95%D7%AA_%D7%91%D7%A2%D7%9C%D7%99_%D7%97%D7%99%D7%99%D7%9D",
+         "law": "2000938",
          "runs": [
           {
            "text": "פקודת מחלות בעלי חיים"
@@ -3936,7 +3937,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A0%D7%96%D7%99%D7%A7%D7%99%D7%9F",
+       "law": "2000894",
        "runs": [
         {
          "text": "ו-36 לפקודת הנזיקין [נוסח חדש]"
@@ -4511,7 +4512,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%97%D7%9C%D7%95%D7%AA_%D7%91%D7%A2%D7%9C%D7%99_%D7%97%D7%99%D7%99%D7%9D",
+       "law": "2000938",
        "runs": [
         {
          "text": "פקודת מחלות בעלי חיים"
@@ -4844,7 +4845,7 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%90%D7%99%D7%95%D7%AA",
+       "law": "2000920",
        "runs": [
         {
          "text": "פקודת הראיות [נוסח חדש], התשל\"א-1971"
@@ -5551,7 +5552,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%97%D7%9C%D7%95%D7%AA_%D7%91%D7%A2%D7%9C%D7%99_%D7%97%D7%99%D7%99%D7%9D",
+         "law": "2000938",
          "runs": [
           {
            "text": "בפקודת מחלות בעלי חיים [נוסח חדש], התשמ\"ה-1985"
@@ -5699,7 +5700,7 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%97%D7%9C%D7%95%D7%AA_%D7%91%D7%A2%D7%9C%D7%99_%D7%97%D7%99%D7%99%D7%9D",
+       "law": "2000938",
        "runs": [
         {
          "text": "פקודת מחלות בעלי חיים"
@@ -6023,7 +6024,8 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%97%D7%9C%D7%95%D7%AA_%D7%91%D7%A2%D7%9C%D7%99_%D7%97%D7%99%D7%99%D7%9D",
+       "law": "2000938",
+       "section": "section-23",
        "runs": [
         {
          "text": "סעיף 23(א) לפקודת מחלות בעלי חיים"

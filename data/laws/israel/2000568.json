@@ -396,7 +396,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%92%D7%9E%D7%9C%D7%90%D7%95%D7%AA)",
+       "law": "2001392",
        "runs": [
         {
          "text": "חוק שירות המדינה (גמלאות) [נוסח משולב], התש\"ל-1970"
@@ -664,7 +664,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%90%D7%96%D7%A8%D7%97%D7%99",
+       "law": "2016313",
        "runs": [
         {
          "text": "בחוק שירות אזרחי, התשע\"ז-2017"
@@ -728,7 +728,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94",
+       "law": "2000889",
        "runs": [
         {
          "text": "פקודת המשטרה [נוסח חדש], התשל\"א-1971"
@@ -3174,7 +3174,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94",
+         "law": "2000889",
+         "section": "section-90א",
          "runs": [
           {
            "text": "בסעיף 90א לפקודת המשטרה"
@@ -4013,7 +4014,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94",
+       "law": "2000889",
+       "section": "section-83",
        "runs": [
         {
          "text": "בסעיף 83 לפקודת המשטרה"
@@ -6131,7 +6133,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%9E%D7%A2%D7%A6%D7%A8_%D7%95%D7%97%D7%99%D7%A4%D7%95%D7%A9)",
+         "law": "2000952",
+         "section": "section-23א",
          "runs": [
           {
            "text": "סעיף 23א לפקודת סדר הדין הפלילי (מעצר וחיפוש) [נוסח חדש], התשכ\"ט-1969"
@@ -9015,7 +9018,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%92%D7%9E%D7%9C%D7%90%D7%95%D7%AA)",
+         "law": "2001392",
          "runs": [
           {
            "text": "ו־107ג לחוק שירות המדינה (גמלאות)"
@@ -9059,7 +9062,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%92%D7%9E%D7%9C%D7%90%D7%95%D7%AA)",
+         "law": "2001392",
          "runs": [
           {
            "text": "ו־107ג לחוק שירות המדינה (גמלאות)"
@@ -10078,7 +10081,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A7%D7%A8%D7%A7%D7%A2%D7%95%D7%AA_(%D7%A8%D7%9B%D7%99%D7%A9%D7%94_%D7%9C%D7%A6%D7%A8%D7%9B%D7%99_%D7%A6%D7%91%D7%95%D7%A8)",
+         "law": "2000919",
+         "section": "section-9א",
          "runs": [
           {
            "text": "סעיף 9א לפקודת הקרקעות (רכישה לצורכי ציבור), 1943"
@@ -10201,7 +10205,7 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+           "law": "2000933",
            "runs": [
             {
              "text": "לפקודת התעבורה"
@@ -11146,7 +11150,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A1%D7%99%D7%9D_(%D7%92%D7%91%D7%99%D7%94)",
+       "law": "2000886",
        "runs": [
         {
          "text": "פקודת המסים (גבייה)"
@@ -13117,7 +13121,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%92%D7%9E%D7%9C%D7%90%D7%95%D7%AA)",
+         "law": "2001392",
          "runs": [
           {
            "text": "בחוק שירות המדינה (גמלאות) [נוסח משולב], התש\"ל-1970"
@@ -13149,7 +13153,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94",
+         "law": "2000889",
          "runs": [
           {
            "text": "בפקודת המשטרה [נוסח חדש], התשל\"א-1971"

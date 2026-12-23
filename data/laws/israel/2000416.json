@@ -79,7 +79,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A1%D7%93%D7%A8_%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%91%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F",
+       "law": "2001254",
        "runs": [
         {
          "text": "פקודת הסדר זכויות במקרקעין [נוסח חדש], תשכ\"ט-1969"
@@ -776,7 +776,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A7%D7%A8%D7%A7%D7%A2%D7%95%D7%AA_(%D7%A8%D7%9B%D7%99%D7%A9%D7%94_%D7%9C%D7%A6%D7%A8%D7%9B%D7%99_%D7%A6%D7%91%D7%95%D7%A8)",
+       "law": "2000919",
        "runs": [
         {
          "text": "פקודת הקרקעות (רכישה לצורכי ציבור), 1943"
@@ -2939,7 +2939,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%95%D7%A4%D7%90%D7%99%D7%9D",
+         "law": "2000922",
          "runs": [
           {
            "text": "פקודת הרופאים [נוסח חדש], התשל\"ז-1976"
@@ -7911,7 +7911,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A1%D7%93%D7%A8_%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%91%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F",
+       "law": "2001254",
+       "section": "section-93",
        "runs": [
         {
          "text": "סעיפים 93 עד 97 לפקודת הסדר זכויות במקרקעין [נוסח חדש], תשכ\"ט-1969"
@@ -8086,7 +8087,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%90%D7%99%D7%95%D7%AA",
+       "law": "2000920",
+       "section": "section-29",
        "runs": [
         {
          "text": "בסעיף 20 לפקודת העדות"
@@ -8539,7 +8541,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A1%D7%93%D7%A8_%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%91%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F",
+       "law": "2001254",
        "runs": [
         {
          "text": "פקודת הסדר זכויות במקרקעין [נוסח חדש], תשכ\"ט-1969"
@@ -8582,7 +8584,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A1%D7%93%D7%A8_%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%91%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F",
+       "law": "2001254",
+       "section": "section-35",
        "runs": [
         {
          "text": "לסעיף 35 לפקודת הסדר זכויות במקרקעין [נוסח חדש], תשכ\"ט-1969"
@@ -9762,7 +9765,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A0%D7%96%D7%99%D7%A7%D7%99%D7%9F",
+         "law": "2000894",
          "runs": [
           {
            "text": "בפקודת הנזיקין [נוסח חדש]"

@@ -329,7 +329,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A1%D7%99%D7%9D_(%D7%92%D7%91%D7%99%D7%94)",
+       "law": "2000886",
        "runs": [
         {
          "text": "פקודת המסים (גבייה)"
@@ -928,7 +928,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A9%D7%95%D7%AA%D7%A4%D7%95%D7%99%D7%95%D7%AA",
+         "law": "2000929",
          "runs": [
           {
            "text": "פקודת השותפויות"
@@ -1124,7 +1124,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A4%D7%A9%D7%99%D7%98%D7%AA_%D7%94%D7%A8%D7%92%D7%9C",
+       "law": "2000963",
        "runs": [
         {
          "text": "פקודת פשיטת הרגל [נוסח חדש], התש\"ם-1980"
@@ -1144,7 +1144,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A9%D7%95%D7%AA%D7%A4%D7%95%D7%99%D7%95%D7%AA",
+       "law": "2000929",
        "runs": [
         {
          "text": "פקודת השותפויות [נוסח חדש], התשל\"ה-1975"
@@ -1288,7 +1288,7 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A9%D7%95%D7%AA%D7%A4%D7%95%D7%99%D7%95%D7%AA",
+           "law": "2000929",
            "runs": [
             {
              "text": "ו-65א לפקודת השותפויות"
@@ -1349,7 +1349,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A9%D7%95%D7%AA%D7%A4%D7%95%D7%99%D7%95%D7%AA",
+       "law": "2000929",
        "runs": [
         {
          "text": "פקודת השותפויות"
@@ -1369,7 +1369,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A9%D7%95%D7%AA%D7%A4%D7%95%D7%99%D7%95%D7%AA",
+       "law": "2000929",
        "runs": [
         {
          "text": "בפקודת השותפויות"
@@ -1991,7 +1991,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A1%D7%99%D7%9D_(%D7%92%D7%91%D7%99%D7%94)",
+         "law": "2000886",
+         "section": "section-4",
          "runs": [
           {
            "text": "סעיף 4 לפקודת המסים (גבייה)"
@@ -3137,7 +3138,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A1%D7%99%D7%9D_(%D7%92%D7%91%D7%99%D7%94)",
+       "law": "2000886",
+       "section": "section-12א",
        "runs": [
         {
          "text": "סעיף 12א לפקודת המסים (גבייה)"
@@ -7919,7 +7921,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A1%D7%99%D7%9D_(%D7%92%D7%91%D7%99%D7%94)",
+         "law": "2000886",
+         "section": "section-4",
          "runs": [
           {
            "text": "סעיף 4 לפקודת המסים (גבייה)"
@@ -8657,7 +8660,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+         "law": "2001122",
+         "section": "section-129א",
          "runs": [
           {
            "text": "סעיף 129א לחוק סדר הדין הפלילי [נוסח משולב], התשמ\"ב-1982"
@@ -10847,7 +10851,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%90%D7%99%D7%95%D7%AA",
+       "law": "2000920",
+       "section": "section-47",
        "runs": [
         {
          "text": "סעיף 47 לפקודת הראיות [נוסח חדש], התשל\"א-1971"
@@ -13901,7 +13906,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A1%D7%99%D7%9D_(%D7%92%D7%91%D7%99%D7%94)",
+       "law": "2000886",
        "runs": [
         {
          "text": "פקודת המסים (גבייה)"
@@ -17308,7 +17313,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+         "law": "2000944",
          "runs": [
           {
            "text": "או 170 לפקודת מס הכנסה"
@@ -18629,7 +18634,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A9%D7%98%D7%A8%D7%95%D7%AA",
+       "law": "2000931",
        "runs": [
         {
          "text": "בפקודת השטרות"
@@ -19917,7 +19922,7 @@
        "runs": [
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%90%D7%99%D7%95%D7%AA",
+         "law": "2000920",
          "runs": [
           {
            "text": "פקודת הראיות [נוסח חדש], התשל\"א-1971"
@@ -20135,7 +20140,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%90%D7%99%D7%95%D7%AA",
+       "law": "2000920",
+       "section": "section-47",
        "runs": [
         {
          "text": "סעיף 47 לפקודת הראיות [נוסח חדש], התשל\"א-1971"
@@ -26816,7 +26822,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A9%D7%95%D7%AA%D7%A4%D7%95%D7%99%D7%95%D7%AA",
+       "law": "2000929",
        "runs": [
         {
          "text": "בפקודת השותפויות"
@@ -27801,7 +27807,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%9E%D7%A2%D7%A6%D7%A8_%D7%95%D7%97%D7%99%D7%A4%D7%95%D7%A9)",
+         "law": "2000952",
          "runs": [
           {
            "text": "הפרק הרביעי לפקודת סדר הדין הפלילי (מעצר וחיפוש) [נוסח חדש], התשכ\"ט-1969"
@@ -28928,7 +28934,7 @@
     },
     {
      "kind": "link",
-     "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A4%D7%A9%D7%99%D7%98%D7%AA_%D7%94%D7%A8%D7%92%D7%9C",
+     "law": "2000963",
      "runs": [
       {
        "text": "פקודת פשיטת הרגל"
@@ -28943,7 +28949,7 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A4%D7%A9%D7%99%D7%98%D7%AA_%D7%94%D7%A8%D7%92%D7%9C",
+       "law": "2000963",
        "runs": [
         {
          "text": "פקודת פשיטת הרגל [נוסח חדש], התש\"ם-1980"
@@ -29144,7 +29150,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A0%D7%96%D7%99%D7%A7%D7%99%D7%9F",
+         "law": "2000894",
          "runs": [
           {
            "text": "בפקודת הנזיקין [נוסח חדש]"
@@ -29492,7 +29498,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A4%D7%A9%D7%99%D7%98%D7%AA_%D7%94%D7%A8%D7%92%D7%9C",
+       "law": "2000963",
        "runs": [
         {
          "text": "פקודת פשיטת הרגל"
@@ -29600,7 +29606,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A4%D7%A9%D7%99%D7%98%D7%AA_%D7%94%D7%A8%D7%92%D7%9C",
+       "law": "2000963",
        "runs": [
         {
          "text": "פקודת פשיטת הרגל"
@@ -29621,7 +29627,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A4%D7%A9%D7%99%D7%98%D7%AA_%D7%94%D7%A8%D7%92%D7%9C",
+       "law": "2000963",
        "runs": [
         {
          "text": "פקודת פשיטת הרגל"
@@ -30069,7 +30075,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A4%D7%A9%D7%99%D7%98%D7%AA_%D7%94%D7%A8%D7%92%D7%9C",
+       "law": "2000963",
        "runs": [
         {
          "text": "פקודת פשיטת הרגל"

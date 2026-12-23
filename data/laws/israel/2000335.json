@@ -315,7 +315,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A4%D7%A9%D7%99%D7%98%D7%AA_%D7%94%D7%A8%D7%92%D7%9C",
+         "law": "2000963",
          "runs": [
           {
            "text": "בפקודת פשיטת הרגל [נוסח חדש], התש\"ם-1980"
@@ -954,7 +954,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%92%D7%9E%D7%9C%D7%90%D7%95%D7%AA)",
+       "law": "2001392",
        "runs": [
         {
          "text": "חוק שירות המדינה (גמלאות) [נוסח משולב], התש\"ל-1970"
@@ -4691,7 +4691,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+         "law": "2000944",
          "runs": [
           {
            "text": "בפקודת מס הכנסה"
@@ -4734,7 +4734,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+         "law": "2000944",
          "runs": [
           {
            "text": "בפקודת מס הכנסה"
@@ -4848,7 +4848,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+       "law": "2000944",
+       "section": "section-66",
        "runs": [
         {
          "text": "בסעיף 66(ה)(2)(ג) לפקודת מס הכנסה"
@@ -4892,7 +4893,7 @@
    "title": [
     {
      "kind": "link",
-     "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+     "law": "2000944",
      "runs": [
       {
        "text": "פקודת מס הכנסה"
@@ -4929,7 +4930,7 @@
          "runs": [
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%92%D7%9E%D7%9C%D7%90%D7%95%D7%AA)",
+           "law": "2001392",
            "runs": [
             {
              "text": "חוק שירות המדינה (גמלאות) [נוסח משולב], התש\"ל-1970"
@@ -5513,7 +5514,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%9B%D7%A1",
+         "law": "2000883",
          "runs": [
           {
            "text": "בפקודת המכס"
@@ -6254,7 +6255,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%92%D7%9E%D7%9C%D7%90%D7%95%D7%AA)",
+         "law": "2001392",
          "runs": [
           {
            "text": "בחוק שירות המדינה (גמלאות) [נוסח משולב], התש\"ל-1970"
@@ -6286,7 +6287,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%A7%D7%91%D7%A2_%D7%91%D7%A6%D7%91%D7%90-%D7%94%D7%92%D7%A0%D7%94_%D7%9C%D7%99%D7%A9%D7%A8%D7%90%D7%9C_(%D7%92%D7%99%D7%9E%D7%9C%D7%90%D7%95%D7%AA)",
+         "law": "2001400",
          "runs": [
           {
            "text": "בחוק שירות הקבע בצבא הגנה לישראל (גמלאות) [נוסח משולב], התשמ\"ה-1985"
@@ -6308,7 +6309,7 @@
    "title": [
     {
      "kind": "link",
-     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%92%D7%9E%D7%9C%D7%90%D7%95%D7%AA)",
+     "law": "2001392",
      "runs": [
       {
        "text": "חוק שירות המדינה (גמלאות)"
@@ -6330,7 +6331,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%92%D7%9E%D7%9C%D7%90%D7%95%D7%AA)",
+       "law": "2001392",
+       "section": "section-108ה",
        "runs": [
         {
          "text": "סעיף 108ה(ג)(2) לחוק שירות המדינה (גמלאות) [נוסח משולב], התש\"ל-1970"
@@ -6354,7 +6356,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%92%D7%9E%D7%9C%D7%90%D7%95%D7%AA)",
+       "law": "2001392",
        "runs": [
         {
          "text": "שחוק שירות המדינה (גמלאות)"
@@ -6375,7 +6377,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%92%D7%9E%D7%9C%D7%90%D7%95%D7%AA)",
+       "law": "2001392",
+       "section": "section-108ז",
        "runs": [
         {
          "text": "סעיף 108ז לחוק שירות המדינה (גמלאות)"
@@ -6411,7 +6414,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%92%D7%9E%D7%9C%D7%90%D7%95%D7%AA)",
+       "law": "2001392",
        "runs": [
         {
          "text": "פרק ה' בחוק שירות המדינה (גמלאות)"
@@ -6442,7 +6445,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%92%D7%9E%D7%9C%D7%90%D7%95%D7%AA)",
+       "law": "2001392",
+       "section": "section-108ו",
        "runs": [
         {
          "text": "סעיף 108ו לחוק שירות המדינה (גמלאות)"
@@ -6466,7 +6470,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%A7%D7%91%D7%A2_%D7%91%D7%A6%D7%91%D7%90-%D7%94%D7%92%D7%A0%D7%94_%D7%9C%D7%99%D7%A9%D7%A8%D7%90%D7%9C_(%D7%92%D7%99%D7%9E%D7%9C%D7%90%D7%95%D7%AA)",
+       "law": "2001400",
+       "section": "section-67ה",
        "runs": [
         {
          "text": "סעיף 67ה בחוק שירות הקבע בצבא הגנה לישראל (גמלאות) [נוסח משולב], התשמ\"ה-1985"
@@ -6499,7 +6504,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%92%D7%9E%D7%9C%D7%90%D7%95%D7%AA)",
+       "law": "2001392",
        "runs": [
         {
          "text": "חוק שירות המדינה (גמלאות)"
@@ -6538,7 +6543,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%92%D7%9E%D7%9C%D7%90%D7%95%D7%AA)",
+         "law": "2001392",
+         "section": "section-108ה",
          "runs": [
           {
            "text": "בסעיף 108ה(ג) לחוק שירות המדינה (גמלאות)"
@@ -6570,7 +6576,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%92%D7%9E%D7%9C%D7%90%D7%95%D7%AA)",
+         "law": "2001392",
+         "section": "section-63א1",
          "runs": [
           {
            "text": "בסעיף 63א1 לחוק שירות המדינה (גמלאות)"
@@ -6590,7 +6597,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%92%D7%9E%D7%9C%D7%90%D7%95%D7%AA)",
+         "law": "2001392",
+         "section": "section-108ב",
          "runs": [
           {
            "text": "בסעיף 108ב לחוק שירות המדינה (גמלאות)"
@@ -7320,7 +7328,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99_%D7%94%D7%93%D7%AA_%D7%94%D7%99%D7%94%D7%95%D7%93%D7%99%D7%99%D7%9D",
+         "law": "2001411",
          "runs": [
           {
            "text": "בחוק שירותי הדת היהודיים [נוסח משולב], התשל\"א-1971"
@@ -7342,7 +7350,7 @@
    "title": [
     {
      "kind": "link",
-     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99_%D7%94%D7%93%D7%AA_%D7%94%D7%99%D7%94%D7%95%D7%93%D7%99%D7%99%D7%9D",
+     "law": "2001411",
      "runs": [
       {
        "text": "חוק שירותי הדת היהודיים"
@@ -7363,7 +7371,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99_%D7%94%D7%93%D7%AA_%D7%94%D7%99%D7%94%D7%95%D7%93%D7%99%D7%99%D7%9D",
+       "law": "2001411",
+       "section": "section-6",
        "runs": [
         {
          "text": "סעיף 6 לחוק שירותי הדת היהודיים"
@@ -7411,7 +7420,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99_%D7%94%D7%93%D7%AA_%D7%94%D7%99%D7%94%D7%95%D7%93%D7%99%D7%99%D7%9D",
+       "law": "2001411",
        "runs": [
         {
          "text": "סעיף 6"

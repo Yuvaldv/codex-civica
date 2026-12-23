@@ -54,7 +54,7 @@ What is *not* checked: whether the source's editors consolidated an amendment co
 
 ## Status
 
-966 laws are converted. Merged table cells are kept in the JSON as `spans`
+1067 laws are converted. Merged table cells are kept in the JSON as `spans`
 and rendered as an HTML table; a table whose merged cells do not add up is refused. Pictures are linked.
 Subpages of the source (drafts, variants) are never used.
 

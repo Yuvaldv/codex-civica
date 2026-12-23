@@ -1,0 +1,533 @@
+{
+ "id": "2023224",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק ייצוג גופים ציבוריים שענינם בשמירת איכות הסביבה (תיקוני חקיקה), התשס\"ג-2002",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%99%D7%A6%D7%95%D7%92_%D7%92%D7%95%D7%A4%D7%99%D7%9D_%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%99%D7%9D_%D7%A9%D7%A2%D7%A0%D7%99%D7%A0%D7%9D_%D7%91%D7%A9%D7%9E%D7%99%D7%A8%D7%AA_%D7%90%D7%99%D7%9B%D7%95%D7%AA_%D7%94%D7%A1%D7%91%D7%99%D7%91%D7%94_(%D7%AA%D7%99%D7%A7%D7%95%D7%A0%D7%99_%D7%97%D7%A7%D7%99%D7%A7%D7%94)",
+  "revision": "2935467",
+  "revised_at": "2025-05-27T16:22:55Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "174376"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "מטרה"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "חוק זה בא להוסיף נציגים של גופים ציבוריים שענינם בשמירת איכות הסביבה לועדות שהוקמו על פי חוק, במטרה לתת דגש בועדות אלה לשיקולים סביבתיים, וזאת כדי להגן ולשמור על איכות נאותה של הסביבה ולמנוע פגיעה בסביבה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2001044",
+         "runs": [
+          {
+           "text": "בחוק מניעת זיהום הים (הטלת פסולת), התשמ\"ג-1983"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2001045",
+         "runs": [
+          {
+           "text": "בחוק מניעת זיהום הים ממקורות יבשתיים, התשמ\"ח-1988"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "amended_by": "תשס\"ג",
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+         "runs": [
+          {
+           "text": "בחוק התכנון והבניה, התשכ\"ה-1965"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "amended_by": "תשס\"ט",
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2001035",
+         "runs": [
+          {
+           "text": "בחוק רשות מקרקעי ישראל, התש\"ך-1960"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000381",
+         "runs": [
+          {
+           "text": "בחוק המים, התשי\"ט-1959"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7.",
+   "anchor": "section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000765",
+         "runs": [
+          {
+           "text": "בחוק למניעת מפגעים סביבתיים (תביעות אזרחיות), התשנ\"ב-1992"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "8.",
+   "anchor": "section-8",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2001202",
+         "runs": [
+          {
+           "text": "בחוק רשויות נחלים ומעיינות, התשכ\"ה-1965"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "9.",
+   "anchor": "section-9",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000058",
+         "runs": [
+          {
+           "text": "בחוק אזורים חופשיים לייצור בישראל, התשנ\"ד-1994"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "10.",
+   "anchor": "section-10",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "runs": [
+          {
+           "text": "בחוק גנים לאומיים, שמורות טבע, אתרים לאומיים ואתרי הנצחה, התשנ\"ח-1988"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "11.",
+   "title": [
+    {
+     "text": "שינוי "
+    },
+    {
+     "runs": [
+      {
+       "text": "התוספת"
+      }
+     ]
+    }
+   ],
+   "anchor": "section-11",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "השר לאיכות הסביבה רשאי, בצו, באישור ועדת הפנים ואיכות הסביבה של הכנסת, לשנות את "
+      },
+      {
+       "runs": [
+        {
+         "text": "התוספת"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "12.",
+   "title": [
+    {
+     "text": "תחילה"
+    }
+   ],
+   "anchor": "section-12",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחילתו של חוק זה בתום שישים ימים מיום פרסומו."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "תוספת"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-1"
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "חלק א'"
+    }
+   ],
+   "level": 2,
+   "anchor": "part-2"
+  },
+  {
+   "kind": "section",
+   "number": "1.",
+   "anchor": "schedule-1-section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "http://adamteva.org.il",
+       "runs": [
+        {
+         "text": "אדם טבע ודין - אגודה ישראלית להגנת הסביבה"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "anchor": "schedule-1-section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "http://teva.org.il",
+       "runs": [
+        {
+         "text": "החברה להגנת הטבע"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "anchor": "schedule-1-section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "http://sviva.net",
+       "runs": [
+        {
+         "text": "חיים וסביבה - ארגון הגג לשוחרי איכות הסביבה"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "חלק ב'"
+    }
+   ],
+   "level": 2,
+   "anchor": "part-3"
+  },
+  {
+   "kind": "section",
+   "number": "1.",
+   "anchor": "schedule-1-section-1-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "http://kkl.org.il",
+       "runs": [
+        {
+         "text": "הקרן הקיימת לישראל"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום ח' בכסלו התשס\"ג (13 בנובמבר 2002).",
+ "signatures": [
+  "אריאל שרון, ראש הממשלה",
+  "משה קצב, נשיא המדינה",
+  "אברהם בורג, יושב ראש הכנסת"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשס\"ג, 118",
+   "title": "חוק ייצוג גופים ציבוריים שענינם בשמירת איכות הסביבה (תיקוני חקיקה)",
+   "url": "https://fs.knesset.gov.il/15/law/15_lsr_300615.pdf"
+  },
+  {
+   "citation": "ס\"ח תשס\"ג, 208",
+   "title": "ת\"ט",
+   "url": "https://fs.knesset.gov.il/15/law/15_lsr_300614.pdf"
+  },
+  {
+   "citation": "תשס\"ט, 331",
+   "title": "תיקון מס' 7 לחוק מינהל מקרקעי ישראל",
+   "url": "https://fs.knesset.gov.il/18/law/18_lsr_301074.pdf"
+  }
+ ],
+ "schema_version": 1
+}

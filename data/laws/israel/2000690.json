@@ -137,7 +137,7 @@
        "runs": [
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%9B%D7%A1",
+         "law": "2000883",
          "runs": [
           {
            "text": "פקודת המכס"
@@ -155,7 +155,7 @@
        "runs": [
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%AA%D7%A2%D7%A8%D7%99%D7%A3_%D7%94%D7%9E%D7%9B%D7%A1_%D7%95%D7%94%D7%A4%D7%99%D7%98%D7%95%D7%A8%D7%99%D7%9F",
+         "law": "2000972",
          "runs": [
           {
            "text": "פקודת תעריף המכס והפטורים, 1937"
@@ -347,7 +347,7 @@
        "runs": [
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%97%D7%9C%D7%95%D7%AA_%D7%91%D7%A2%D7%9C%D7%99_%D7%97%D7%99%D7%99%D7%9D",
+         "law": "2000938",
          "runs": [
           {
            "text": "פקודת מחלות בעלי חיים [נוסח חדש], התשמ\"ה-1985"
@@ -574,7 +574,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%9B%D7%A1",
+       "law": "2000883",
        "runs": [
         {
          "text": "הפרק השלושה עשר לפקודת המכס"
@@ -719,7 +719,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+         "law": "2000944",
          "runs": [
           {
            "text": "בפקודת מס הכנסה"
@@ -994,7 +994,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+       "law": "2000944",
+       "section": "section-3א",
        "runs": [
         {
          "text": "בסעיף 3א לפקודת מס הכנסה"
@@ -1345,7 +1346,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%96%D7%A8%D7%99%D7%9D",
+       "law": "2001138",
+       "section": "section-1",
        "runs": [
         {
          "text": "בסעיף 1 בחוק עובדים זרים"
@@ -1379,7 +1381,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+       "law": "2000944",
+       "section": "section-3א",
        "runs": [
         {
          "text": "בסעיף 3א לפקודת מס הכנסה"
@@ -1710,7 +1713,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%96%D7%A8%D7%99%D7%9D",
+       "law": "2001138",
        "runs": [
         {
          "text": "בפרק ד'2 בחוק עובדים זרים"
@@ -1860,7 +1863,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%96%D7%A8%D7%99%D7%9D",
+       "law": "2001138",
        "runs": [
         {
          "text": "ו-6 בחוק עובדים זרים"
@@ -2667,7 +2670,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%97%D7%9C%D7%95%D7%AA_%D7%91%D7%A2%D7%9C%D7%99_%D7%97%D7%99%D7%99%D7%9D",
+       "law": "2000938",
        "runs": [
         {
          "text": "פקודת מחלות בעלי חיים [נוסח חדש], התשמ\"ה-1985"
@@ -2882,7 +2885,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%97%D7%9C%D7%95%D7%AA_%D7%91%D7%A2%D7%9C%D7%99_%D7%97%D7%99%D7%99%D7%9D",
+         "law": "2000938",
          "runs": [
           {
            "text": "בפקודת מחלות בעלי חיים [נוסח חדש], התשמ\"ה-1985"

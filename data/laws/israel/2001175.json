@@ -1,0 +1,300 @@
+{
+ "id": "2001175",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק קופת-חולים (איסורי הגבלות ואפליה), התשנ\"ג-1993",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A7%D7%95%D7%A4%D7%AA-%D7%97%D7%95%D7%9C%D7%99%D7%9D_(%D7%90%D7%99%D7%A1%D7%95%D7%A8%D7%99_%D7%94%D7%92%D7%91%D7%9C%D7%95%D7%AA_%D7%95%D7%90%D7%A4%D7%9C%D7%99%D7%94)",
+  "revision": "2935718",
+  "revised_at": "2025-05-27T16:33:51Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "154271"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "הגדרות"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בחוק זה -"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"קופת-חולים\" - תאגיד המנוי "
+      },
+      {
+       "runs": [
+        {
+         "text": "בתוספת"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "איסור הפסקת חברות"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "לא תפסיק קופת-חולים חברותו של אדם בקופה מחמת מצב בריאותו; הוראה זו לא תחול על מי שבעת קבלתו כחבר, מסר הצהרה על מצב בריאותו שלא בתום לב."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "איסור הגבלות לנפגעי אלימות"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "לא תסרב קופת-חולים לתת עזרה רפואית לחבריה, בהיקף הנהוג אצלה, במחלה או בפגיעה שנגרמו עקב מעשה אלימות במשפחה, תקיפה מינית, או תקיפה אחרת, ולא תתנה קופת-החולים מתן עזרה רפואית כאמור בתשלום מיוחד, בתשלום נוסף או בתנאי אחר כלשהו."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3א.",
+   "title": [
+    {
+     "text": "איסור אפליה מטעמי מין"
+    }
+   ],
+   "amended_by": "תשנ\"ד",
+   "anchor": "section-3א",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "קופת חולים לא תפלה מטעמי מין בכל אחד מאלה:"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(1)",
+     "runs": [
+      {
+       "text": "קבלה לקופת חולים כחבר, כמבוטח שאינו חבר או כבן משפחה מבוטח;"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(2)",
+     "runs": [
+      {
+       "text": "תנאי החברות בקופת חולים;"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(3)",
+     "runs": [
+      {
+       "text": "תנאי הביטוח הרפואי."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3ב.",
+   "title": [
+    {
+     "text": "מקור האפליה"
+    }
+   ],
+   "amended_by": "תשנ\"ד",
+   "anchor": "section-3ב",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "לענין "
+      },
+      {
+       "kind": "link",
+       "section": "section-3א",
+       "runs": [
+        {
+         "text": "סעיף 3א"
+        }
+       ]
+      },
+      {
+       "text": " אין נפקה מינה אם האפליה מקורה בתקנון קופת חולים, בנהלים והוראות שהקופה פועלת על פיהם, או בהסכם שהקופה היא צד לו."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "עדיפות החוק"
+    }
+   ],
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "כל הוראה בתקנון קופת-חולים הסותרת הוראה מהוראות חוק זה - בטלה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "title": [
+    {
+     "text": "ביצוע"
+    }
+   ],
+   "amended_by": "תשנ\"ד",
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שר הבריאות ממונה על ביצוע חוק זה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "תוספת"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-1"
+  },
+  {
+   "kind": "section",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "קופת-חולים של ההסתדרות הכללית של העובדים בא\"י;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "קופת-חולים לעובדים לאומיים;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "קופת-חולים מאוחדת (מרכזית–עממית);"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "קופת-חולים מכבי, כוללת קופת חולים אסף."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום כ\"ד בתמוז התשנ\"ג (13 ביולי 1993).",
+ "signatures": [
+  "יצחק רבין ראש הממשלה",
+  "חיים רמון שר הבריאות",
+  "עזר וייצמן נשיא המדינה",
+  "שבח וייס יושב ראש הכנסת"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשנ\"ג, 135",
+   "title": "חוק קופות החולים (איסור הגבלות)",
+   "url": "https://fs.knesset.gov.il/13/law/13_lsr_211127.pdf"
+  },
+  {
+   "citation": "תשנ\"ד, 22",
+   "title": "תיקון",
+   "url": "https://fs.knesset.gov.il/13/law/13_lsr_210959.pdf"
+  }
+ ],
+ "schema_version": 1
+}
