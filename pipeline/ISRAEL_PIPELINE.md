@@ -56,6 +56,10 @@ What is *not* checked: whether the source's editors consolidated an amendment co
 
 865 laws are converted. Merged table cells are kept in the JSON as `spans`
 and rendered as an HTML table; a table whose merged cells do not add up is refused. Pictures are linked.
+Subpages of the source (drafts, variants) are never used.
+
+Of 1,085 laws in force (2026-12-23), 18 are not on the site. 14 have no source page. Four use markup that is
+not supported: 2000297 and 2238756 (formulas), 2000839 (a table inside a table) and 2000924 (uneven table).
 
 ## Adding a country
 

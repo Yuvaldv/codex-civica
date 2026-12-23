@@ -49,6 +49,8 @@ def render_runs(runs: list[Run], link: Callable[[Run], str | None]) -> str:
             out.append(_emphasis("small", inner))
         elif r.kind == "struck":
             out.append(_emphasis("del", inner))
+        elif r.kind in ("sub", "sup"):
+            out.append(f"<{r.kind}>{inner}</{r.kind}>")
         else:
             out.append(inner)
     return "".join(out).replace("\n", "<br/>")

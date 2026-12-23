@@ -99,7 +99,7 @@ class Parser(unittest.TestCase):
                          ['ס"ח תש"ס, 10', 'תשס"א, 20', 'תשס"א, 25'])
 
     def test_unknown_constructs_are_refused(self):
-        for bad in ("{{תבנית|x}}", "<math>x</math>", "[[קובץ:a.pdf]]", "<s>לא נסגר"):
+        for bad in ("{{תבנית|x}}", "<math>\\sqrt{x}</math>", "[[קובץ:a.pdf]]", "<s>לא נסגר"):
             with self.subTest(bad), self.assertRaises(Unsupported):
                 parse(PAGE.replace("[[תאגיד]]", bad))
 
@@ -165,6 +165,45 @@ class Layout(unittest.TestCase):
                          [["טור א'", "טור ב'"],
                           ['חוק ראשון (תיקון: ק"ת תשע"א)', "\nתקנות אלף\nתקנות בית".strip()],
                           ["חוק שני", ""]])
+
+
+class MoreLayout(unittest.TestCase):
+    def check(self, block: str):
+        source = PAGE.replace("<פרסום>", block + "\n\n<פרסום>")
+        law = parse(source)
+        self.assertEqual(validate(law, source, render(law), "42"), [])
+        return law, render(law)
+
+    def test_chemistry_units_and_formula(self):
+        _, md = self.check('@ 9. : CO<sub>2</sub> עד <span dir="ltr">3×10<sup>-8</sup> W</span>\n'
+                           ": <math>\\left( B - A \\right) \\times \\frac{A}{B}</math>\n"
+                           ": {{שבר | כיוון=rtl | שעות {{ש}} בחודש | {{בלוק | ימים}} }}")
+        self.assertIn("CO<sub>2</sub>", md)
+        self.assertIn("10<sup>-8</sup>", md)
+        self.assertIn("( B − A ) × (A ÷ B)", md)
+        self.assertIn("(שעות בחודש) ÷ ((ימים))", md)
+
+    def test_numbered_column_rows_get_a_number_column(self):
+        law, _ = self.check("@ : {{טורים שווים ממורכז | <u>הגוף</u> | המידע}}\n"
+                            "@ 1. : {{טורים שווים | איגוד | שם}}\n@ 2. : {{טורים שווים | חברה | מען}}")
+        self.assertEqual([[flatten(c) for c in row] for row in law.body[-1].rows],
+                         [["", "הגוף", "המידע"], ["1.", "איגוד", "שם"], ["2.", "חברה", "מען"]])
+
+    def test_table_after_a_provision_number(self):
+        law, _ = self.check("@ 9. : כך:\n:: (2) {| width=\"100%\"\n! א !! ב\n|-\n| : 1 || 2\n|}\n: (ב) המשך")
+        section = law.body[-1]
+        self.assertEqual(section.children[0].children[0].children[0].kind, "table")
+        self.assertEqual(section.children[1].number, "(ב)")
+
+    def test_terms_glossary_and_comparison_table(self):
+        _, md = self.check("== מונחים ==\n{{עמודות|2|{{דוכיווני|אָבֵד|Perishable}}\n{{דוכיווני|ערר|Appeal}}}}\n"
+                           "@ 9. :\n<לוח_השוואה>\n1 | הושמט\n2 | ((14))\n</>")
+        self.assertIn("- אָבֵד – Perishable", md)
+        self.assertIn("| 2 | <small>14</small> |", md)
+
+    def test_link_the_source_forgot_to_close(self):
+        _, md = self.check("@ 9. : לפי [[סעיפים 10 עד 12], [[סעיף 1א]] ו[[סעיף 26, [[סעיף 1א]]")
+        self.assertIn("לפי סעיפים 10 עד 12, [סעיף 1א](#section-1א) וסעיף 26, [סעיף 1א](#section-1א)", md)
 
 
 class Validation(unittest.TestCase):

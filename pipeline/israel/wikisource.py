@@ -24,6 +24,13 @@ def page_url(title: str) -> str:
     return "https://he.wikisource.org/wiki/" + urllib.parse.quote(title.replace(" ", "_"), safe=":()_-,")
 
 
+def search_title(title: str) -> str:
+    """'חוק X [נוסח משולב], התשכ"ט-1969' -> page name 'חוק X'."""
+    t = re.sub(r"\s*\[[^\]]*\]", "", title)
+    t = re.sub(r",\s*(?:ה?תש|\d{4}|מס['׳]).*$", "", t)
+    return re.sub(r"[־–—]", "-", t).strip(" ,.")
+
+
 def page_law_id(content: str) -> str | None:
     m = re.search(r"^<מאגר (\d+)", content, re.M)
     return m.group(1) if m else None
@@ -48,7 +55,7 @@ def _pages(titles: list[str]) -> list[RawPage]:
 def fetch_sources(wanted: dict[str, str]) -> dict[str, RawPage]:
     """law id -> source page, for {law id: title}. The id inside the page decides, not the title."""
     found: dict[str, RawPage] = {}
-    for chunk in _chunks(list(wanted.values())):
+    for chunk in _chunks(sorted({search_title(t) for t in wanted.values()})):
         for page in _pages([SOURCE_NS + t for t in chunk]):
             law_id = page_law_id(page.content)
             if law_id in wanted:
@@ -58,7 +65,8 @@ def fetch_sources(wanted: dict[str, str]) -> dict[str, RawPage]:
     for law_id in missing:  # renamed laws: look the id up
         hits = _query(list="search", srnamespace="*", srlimit=5,
                       srsearch=f'insource:"מאגר {int(law_id)}"')["query"]["search"]
-        titles += [h["title"] for h in hits if h["title"].startswith(SOURCE_NS)]
+        titles += [h["title"] for h in hits if h["title"].startswith(SOURCE_NS)
+                   and "/" not in h["title"]]  # subpages hold drafts and variants
     for chunk in _chunks(titles):
         for page in _pages(chunk):
             law_id = page_law_id(page.content)

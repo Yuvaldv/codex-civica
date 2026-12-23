@@ -11,7 +11,7 @@ from pathlib import Path
 
 SCHEMA_VERSION = 1
 
-RUN_KINDS = {"text", "link", "note", "struck"}
+RUN_KINDS = {"text", "link", "note", "struck", "sub", "sup"}
 NODE_KINDS = {"heading", "section", "paragraph", "definition", "table"}
 
 

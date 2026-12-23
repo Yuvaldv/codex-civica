@@ -18,14 +18,17 @@ def _source_words(content: str) -> Counter:
     t = s.preamble + "\n" + s.body
     t = re.sub(r"\[\[(?:קובץ|תמונה|File|Image):[^\[\]]*\]\]", IMAGE_LABEL, t, flags=re.I)
     t = _FIX_LABEL.sub(" ", t)
-    t = re.sub(r"</?s>|<עוגן[^<>]*>|\(\(|\)\)|'{2,3}", "", t)
+    t = re.sub(r"</?(?:s|sub|sup)>|<עוגן[^<>]*>|\(\(|\)\)|'{2,3}", "", t)
     t = re.sub(r"<[^<>]*>", " ", t)
-    t = re.sub(r"[\w-]+=\"[^\"]*\"|\bwidth=\w+", " ", t)
+    t = re.sub(r"\{\|.*", " ", t)  # table attributes
+    t = re.sub(r"[\w-]+=\"[^\"]*\"", " ", t)
+    t = re.sub(r"\bwidth=\w+(?=[ \t]*\|)", " ", t)
     t = re.sub(r"\{\{עמודות\|\d+\|", "", t)
+    t = t.replace("לוח_השוואה", " ")
     t = t.replace("{{ש}}", " ").replace("{{ריק}}", "")
     t = re.sub(r"\{\{[^|{}]*\|", "", t)
     t = re.sub(r"(?<!\[)\[https?://\S+ ", "", t)
-    t = re.sub(r"\[\[[^\[\]|]*(?:\[[^\[\]|]*\][^\[\]|]*)*\|", "", t).replace("[[", "")
+    t = re.sub(r"\[\[[^\[\]|]*(?:\[[^\[\]|]*\][^\[\]|]*)*\|", "", t).replace("[[", "").replace("]]", "")
     return Counter(_WORD.findall(t))
 
 
@@ -41,7 +44,7 @@ def _law_words(law: Law) -> Counter:
 def _markdown_words(md: str) -> Counter:
     t = re.sub(r"\]\([^()\s]*\)", "]", md)
     t = re.sub(r"(?<!\\)[\[\]]", "", t)
-    t = re.sub(r"</?(?:small|del)>", "", t)
+    t = re.sub(r"</?(?:small|del|sub|sup)>", "", t)
     t = re.sub(r"</?[a-z][^>]*>", " ", t).replace("&amp;", "&")
     return Counter(_WORD.findall(re.sub(r"\\(.)", r"\1", t)))
 

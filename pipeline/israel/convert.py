@@ -145,18 +145,11 @@ def load_raw(ids: dict[str, str], offline: bool) -> dict[str, dict]:
             for i in ids if (p := CACHE_DIR / f"{i}.json").exists()}
 
 
-def search_title(title: str) -> str:
-    """'חוק X [נוסח משולב], התשכ"ט-1969' -> page name 'חוק X'."""
-    t = re.sub(r"\s*\[[^\]]*\]", "", title)
-    t = re.sub(r",\s*(?:ה?תש|\d{4}|מס['׳]).*$", "", t)
-    return re.sub(r"[־–—]", "-", t).strip(" ,.")
-
-
 def load_pages(laws: list[Law], corpus: dict[str, str], offline: bool) -> dict[str, str]:
     """title_key -> URL of referenced laws outside our corpus that really exist."""
     cache = CACHE_DIR / "_pages.json"
     known: dict[str, str | None] = json.loads(cache.read_text(encoding="utf-8")) if cache.exists() else {}
-    wanted = {search_title(t) for law in laws for t in referenced_titles(law) if title_key(t) not in corpus}
+    wanted = {wikisource.search_title(t) for law in laws for t in referenced_titles(law) if title_key(t) not in corpus}
     wanted = {t for t in wanted if t and len(t.encode()) < 250 and not re.search(r"[|\[\]{}<>#\n]", t)}
     if new := (wanted - known.keys() if not offline else set()):
         live = wikisource.existing_pages(new)
