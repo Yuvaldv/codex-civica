@@ -50,6 +50,29 @@
   color: var(--brand-gold);
 }
 
+/* The navbar is navy in both colour modes */
+.navbar__toggle,
+.navbar [class*='colorModeToggle'] button {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* The theme pins the search box to the right, where RTL pages have the menu button */
+@media (max-width: 996px) {
+  html[dir='rtl'] .navbar [class*='navbarSearchContainer'] {
+    right: auto;
+    left: var(--ifm-navbar-padding-horizontal);
+  }
+
+  .navbar__brand {
+    margin-inline-end: 0;
+  }
+}
+
+/* In RTL the second panel of the mobile menu waits on the left, so slide right to it */
+html[dir='rtl'] .navbar-sidebar__items--show-secondary {
+  transform: translate3d(var(--ifm-navbar-sidebar-width), 0, 0);
+}
+
 /* Footer */
 .footer {
   background-color: #0a1440;
@@ -151,72 +174,49 @@ html[dir='rtl'] .markdown ul {
   text-decoration: none;
 }
 
-/* Order-by dropdown in navbar */
-.navbar-sortby {
-  align-items: center;
-  gap: 0.4rem;
-  margin-left: 0.5rem;
-}
-
-.navbar-sortby__label {
-  color: rgba(255, 255, 255, 0.7);
-  font-size: 0.8rem;
-  white-space: nowrap;
-}
-
-.navbar-sortby__select {
-  background: rgba(255, 255, 255, 0.1);
-  border: 1px solid rgba(254, 203, 64, 0.4);
-  border-radius: 4px;
-  color: #fff;
-  font-size: 0.8rem;
-  padding: 2px 6px;
-  cursor: pointer;
-  outline: none;
-}
-
-.navbar-sortby__select:hover,
-.navbar-sortby__select:focus {
-  border-color: var(--brand-gold);
-  background: rgba(255, 255, 255, 0.15);
-}
-
-.navbar-sortby__select option {
-  background: var(--brand-navy);
-  color: #fff;
-}
-
-/* State / Municipal top-level category headers — gold, uppercase, clickable */
-ul.menu__list > li.menu__list-item:not(.law-group) > .menu__list-item-collapsible > .menu__link {
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--brand-gold) !important;
-}
-
-/* Inner law-group sub-categories — normal size, collapsible */
-li.law-group > .menu__list-item-collapsible > .menu__link {
+/* Shared law list in the sidebar, and the full index page */
+.law-list__by {
+  display: block;
+  padding: 0.5rem 0.75rem;
   font-size: 0.85rem;
+}
+
+.law-list,
+.law-index {
+  list-style: none;
+}
+
+.law-list summary,
+.law-index summary {
+  padding: 0.4rem 0.75rem;
+  border-radius: 4px;
   font-weight: 600;
-  text-transform: none;
-  letter-spacing: 0;
+  cursor: pointer;
 }
 
-/* Collapse inner group list when toggled */
-li.law-group.menu__list-item--collapsed > ul.menu__list {
-  display: none;
+.law-list summary {
+  font-size: 0.85rem;
 }
 
-/* Municipal placeholder header in sidebar */
-.sidebar-section-header {
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--brand-gold);
-  padding: 0.6rem 0.75rem 0.3rem;
-  margin-top: 0.5rem;
+.law-list summary:hover,
+.law-index summary:hover {
+  background: var(--ifm-hover-overlay);
+}
+
+.law-list small,
+.law-index small {
+  color: var(--ifm-color-emphasis-700);
+  font-weight: 400;
+}
+
+.law-list .menu__link {
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.law-breadcrumbs {
+  margin-bottom: 0.8rem;
+  font-size: 0.85rem;
 }
 
 /* Doc layout: TOC removed everywhere; sidebar side follows text direction */
@@ -235,25 +235,6 @@ html[dir='rtl'] aside.theme-doc-sidebar-container {
 .theme-doc-toc-desktop,
 .theme-doc-toc-mobile {
   display: none !important;
-}
-
-/* Group-by on mobile: keep in the top navbar bar, NOT in the hamburger */
-@media (max-width: 996px) {
-  /* Force the top-navbar copy visible (Docusaurus hides it on mobile by default) */
-  .navbar__inner .navbar-groupby-item {
-    display: flex !important;
-    align-items: center;
-  }
-
-  /* Reset desktop spacing so it sits tight next to the hamburger */
-  .navbar__inner .navbar-sortby {
-    margin-left: 0;
-  }
-
-  /* Hide the duplicate copy that Docusaurus injects into the hamburger menu */
-  .navbar-sidebar .navbar-groupby-item {
-    display: none !important;
-  }
 }
 
 /* Pull RTL law text closer to the right sidebar — remove right-side padding */

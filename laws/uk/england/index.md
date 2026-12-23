@@ -1,14 +1,21 @@
 ---
 id: index
-title: Reading Guide
-sidebar_label: Reading Guide
+title: Laws of England
+sidebar_label: All Acts and reading guide
+description: Acts of Parliament that apply in England, in full and as amended, converted from legislation.gov.uk. Free to read.
 hide_table_of_contents: true
 slug: /
 ---
 
+import LawIndex from '@site/src/components/LawIndex';
+
 England-applicable Acts of Parliament — source: [legislation.gov.uk](https://www.legislation.gov.uk), the official UK legislation database, reused under the Open Government Licence v3.0.
 
 ---
+
+## All Acts
+
+<LawIndex country="england" />
 
 ## How to read a law on this site
 

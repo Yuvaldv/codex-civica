@@ -1,0 +1,132 @@
+.box {
+  position: relative;
+  width: 100%;
+  text-align: start;
+}
+
+.input {
+  width: 100%;
+  padding: 0.45rem 0.8rem;
+  border: 1px solid var(--ifm-color-emphasis-400);
+  border-radius: 6px;
+  background: var(--ifm-background-surface-color);
+  color: var(--ifm-font-color-base);
+  font: inherit;
+  text-overflow: ellipsis;
+}
+
+.input:focus-visible {
+  outline: 2px solid var(--brand-gold);
+  outline-offset: 1px;
+}
+
+.suggestions {
+  position: absolute;
+  z-index: 10;
+  inset-inline-start: 0;
+  top: calc(100% + 4px);
+  width: max(100%, min(26rem, calc(100vw - 2rem)));
+  max-height: 70vh;
+  overflow-y: auto;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 6px;
+  background: var(--ifm-background-surface-color);
+  box-shadow: var(--ifm-global-shadow-md);
+}
+
+.suggestions ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.suggestions a,
+.suggestions button {
+  display: block;
+  width: 100%;
+  padding: 0.5rem 0.8rem;
+  border: 0;
+  background: none;
+  color: var(--ifm-font-color-base);
+  font: inherit;
+  line-height: 1.4;
+  text-align: start;
+  cursor: pointer;
+}
+
+.suggestions button {
+  border-top: 1px solid var(--ifm-color-emphasis-200);
+  font-weight: 600;
+}
+
+.suggestions a:hover,
+.suggestions button:hover,
+.suggestions li[aria-selected='true'] a {
+  background: var(--ifm-hover-overlay);
+  text-decoration: none;
+}
+
+.navbarBox {
+  width: 15rem;
+}
+
+@media (max-width: 996px) {
+  .navbarBox {
+    position: static;
+    width: 9.5rem;
+  }
+
+  .navbarBox .suggestions {
+    position: fixed;
+    top: var(--ifm-navbar-height);
+    inset-inline: 0.5rem;
+    width: auto;
+  }
+}
+
+.page {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 2rem 1rem 4rem;
+}
+
+.page h2 {
+  margin-top: 2rem;
+  font-size: 1.2rem;
+}
+
+.results {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.results > li {
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--ifm-color-emphasis-200);
+}
+
+.results > li > a {
+  font-weight: 600;
+}
+
+.excerpt {
+  margin: 0.3rem 0 0;
+  color: var(--ifm-color-emphasis-800);
+  font-size: 0.95rem;
+}
+
+.excerpt mark {
+  background: rgba(254, 203, 64, 0.45);
+  color: inherit;
+}
+
+.sections {
+  margin: 0.4rem 0 0;
+  padding-inline-start: 1.2rem;
+  font-size: 0.92rem;
+}
+
+.more {
+  margin-top: 1rem;
+}

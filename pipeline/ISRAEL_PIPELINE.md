@@ -48,7 +48,7 @@ Pages are matched by the Knesset law id inside the source page, never by title.
   name that two laws share.
 
 Names, dates and subjects come from the Knesset register. Ministry names do not: the Knesset publishes
-only IDs, so `site/scripts/generate-law-meta.js` infers the names and leaves unclear IDs out.
+only IDs, so `site/scripts/law-meta.js` infers the names and leaves unclear IDs out.
 
 What is *not* checked: whether the source's editors consolidated an amendment correctly.
 

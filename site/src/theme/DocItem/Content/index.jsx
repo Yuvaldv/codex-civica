@@ -3,7 +3,6 @@ import Head from '@docusaurus/Head';
 import Content from '@theme-original/DocItem/Content';
 import {useDoc} from '@docusaurus/plugin-content-docs/client';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
-import {GENERATED_LAW_META} from '../../../generatedLawMeta';
 import {countryForPath} from '../../../countryConfig';
 import styles from './styles.module.css';
 
@@ -17,76 +16,62 @@ const PUBLISHER_ATTRIBUTIONS = {
   'British History Online': 'British History Online derived from Crown Copyright material and contributed to legislation.gov.uk.',
 };
 
+const isoDate = value => (value ? new Date(value).toISOString().slice(0, 10) : undefined);
+
 function LawSeoHead() {
   const {siteConfig} = useDocusaurusContext();
   const {frontMatter, metadata} = useDoc();
   const country = countryForPath(metadata.permalink);
   if (!country) return null;
 
-  const url = siteConfig.url + metadata.permalink;
-  let jsonLd;
-
-  if (country.key === 'israel') {
-    const {bill_id, law_id, publication_date, law_validity, title_he} = frontMatter;
-    const id = String(bill_id || law_id || '');
-    jsonLd = {
-      '@context': 'https://schema.org',
-      '@type': 'Legislation',
-      name: title_he || metadata.title,
-      ...(id && {legislationIdentifier: id}),
-      ...(publication_date && {legislationDate: publication_date}),
-      legislationJurisdiction: {'@type': 'Country', name: country.jsonLdCountryName},
-      legislationStatus: law_validity === 'תקף' ? 'InForce' : law_validity || undefined,
-      inLanguage: country.lang,
-      url,
-    };
-  } else {
-    const {enactment_date} = frontMatter;
-    jsonLd = {
-      '@context': 'https://schema.org',
-      '@type': 'Legislation',
-      name: metadata.title,
-      legislationIdentifier: metadata.id,
-      ...(enactment_date && {legislationDate: enactment_date}),
-      legislationJurisdiction: {'@type': 'Country', name: country.jsonLdCountryName},
-      inLanguage: country.lang,
-      url,
-    };
-  }
+  const {law, law_id, title_he, long_title, publication_date, enactment_date, source_url,
+    source_revised_at, source_licence} = frontMatter;
+  // JSON.stringify leaves out whatever is undefined.
+  const jsonLd = law && {
+    '@context': 'https://schema.org',
+    '@type': 'Legislation',
+    name: law.name,
+    alternateName: (title_he !== law.name && title_he) || long_title,
+    description: law.description,
+    legislationIdentifier: String(law_id || metadata.id),
+    legislationDate: isoDate(publication_date || enactment_date),
+    legislationJurisdiction: {'@type': 'Country', name: country.jsonLdCountryName},
+    legislationLegalForce: law.status === 'תקף' ? 'https://schema.org/InForce' : undefined,
+    about: law.category || undefined,
+    dateModified: isoDate(source_revised_at),
+    isBasedOn: source_url,
+    license: source_licence === 'CC BY-SA 4.0'
+      ? 'https://creativecommons.org/licenses/by-sa/4.0/'
+      : country.key === 'england'
+        ? 'https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/'
+        : undefined,
+    isAccessibleForFree: true,
+    inLanguage: country.lang,
+    url: siteConfig.url + metadata.permalink,
+  };
 
   return (
     <Head>
       <html lang={country.lang} dir={country.dir} />
       <meta property="og:locale" content={country.locale} />
-      <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
+      <meta property="og:type" content={law ? 'article' : 'website'} />
+      {jsonLd && <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>}
     </Head>
   );
 }
 
 function LawMetaBubbles() {
-  const {frontMatter, metadata} = useDoc();
-  const country = countryForPath(metadata.permalink);
-  if (country?.key !== 'israel') return null;
+  const {frontMatter: {law}, metadata} = useDoc();
+  if (!law) return null;
 
-  const {bill_id, law_id, publication_date} = frontMatter;
-  const id = String(bill_id || law_id || '');
-  if (!id) return null;
-
-  const meta = GENERATED_LAW_META[id] || {};
-  const year = publication_date ? new Date(publication_date).getFullYear() : meta.year || null;
-  const categoryHe = meta.categoryLabelHe || null;
-  const ministerHe = meta.ministerHe || null;
-  const statusHe = meta.statusHe || 'תקף';
-  const isActive = statusHe === 'תקף';
-
+  const isRtl = countryForPath(metadata.permalink)?.dir === 'rtl';
+  const tone = {'תקף': styles.active, 'בטל': styles.cancelled, 'פקע': styles.cancelled}[law.status] ?? '';
   return (
-    <div className={`${styles.lawMeta} ${styles.lawMetaRtl}`}>
-      {year && <span className={styles.bubble}>{year}</span>}
-      {categoryHe && <span className={styles.bubble}>{categoryHe}</span>}
-      {ministerHe && <span className={styles.bubble}>{ministerHe}</span>}
-      <span className={`${styles.bubble} ${isActive ? styles.active : styles.cancelled}`}>
-        {statusHe}
-      </span>
+    <div className={`${styles.lawMeta} ${isRtl ? styles.lawMetaRtl : ''}`}>
+      {[law.year, law.category, law.ministry].filter(Boolean).map(text => (
+        <span key={text} className={styles.bubble}>{text}</span>
+      ))}
+      {law.status && <span className={`${styles.bubble} ${tone}`}>{law.status}</span>}
     </div>
   );
 }
@@ -154,22 +139,6 @@ function ConsolidatedAttribution() {
   );
 }
 
-function EnglandMetaBubbles() {
-  const {metadata} = useDoc();
-  const country = countryForPath(metadata.permalink);
-  if (country?.key !== 'england') return null;
-
-  const meta = GENERATED_LAW_META[metadata.id] || {};
-  if (!meta.year && !meta.status) return null;
-
-  return (
-    <div className={styles.lawMeta}>
-      {meta.year && <span className={styles.bubble}>{meta.year}</span>}
-      {meta.status && <span className={styles.bubble}>{meta.status}</span>}
-    </div>
-  );
-}
-
 function OglAttribution() {
   const {frontMatter, metadata} = useDoc();
   const country = countryForPath(metadata.permalink);
@@ -206,14 +175,12 @@ export default function DocItemContentWrapper(props) {
       <LawMetaBubbles />
       <OriginalTextWarning />
       <PendingAmendments />
-      <EnglandMetaBubbles />
-      {frontMatter.text_version === 'consolidated' ? (
-        <div className="law-consolidated">
-          <Content {...props} />
-        </div>
-      ) : (
+      {/* Only the law itself is searched, not the notices around it. */}
+      <div
+        className={frontMatter.text_version === 'consolidated' ? 'law-consolidated' : undefined}
+        data-pagefind-body={frontMatter.law ? '' : undefined}>
         <Content {...props} />
-      )}
+      </div>
       <OglAttribution />
       <ConsolidatedAttribution />
     </>

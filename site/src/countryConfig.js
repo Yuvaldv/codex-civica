@@ -11,6 +11,7 @@ export const COUNTRIES = [
     jsonLdCountryName: 'Israel',
     flag: '🇮🇱',
     label: 'Israel',
+    indexLabel: 'חוקי ישראל',
   },
   {
     key: 'england',
@@ -21,6 +22,7 @@ export const COUNTRIES = [
     jsonLdCountryName: 'United Kingdom',
     flag: '🏴󠁧󠁢󠁥󠁮󠁧󠁿',
     label: 'England',
+    indexLabel: 'Laws of England',
   },
 ];
 

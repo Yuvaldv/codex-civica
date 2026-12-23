@@ -2,7 +2,7 @@
 
 Israeli laws as clean, readable Hebrew markdown — fetched directly from the Knesset, converted with high fidelity, and published as a searchable public site.
 
-> **Status:** Pipeline complete. Site in development.
+> **Status:** Live at https://yuvaldv.github.io/codex-civica/
 
 ---
 
@@ -140,7 +140,7 @@ data/raw/israel/    Source PDFs + extraction outputs (gitignored)
 laws/israel/        Final markdown (committed)
   <bill_id>.md
 
-site/               Docusaurus site (in development)
+site/               Docusaurus site; search is a static Pagefind index made at the end of the build
 ```
 
 ---

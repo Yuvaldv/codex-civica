@@ -1,16 +1,23 @@
 ---
 id: index
-title: מדריך קריאה
-sidebar_label: מדריך קריאה
+title: ספר החוקים של מדינת ישראל
+sidebar_label: כל החוקים ומדריך קריאה
+description: כל חוקי מדינת ישראל התקפים בנוסח משולב, לפי נושא, עם חיפוש בשם החוק ובתוך הסעיפים. חינם ובלי הרשמה.
 hide_table_of_contents: true
 slug: /
 ---
+
+import LawIndex from '@site/src/components/LawIndex';
 
 ספריית החוקים של מדינת ישראל, בנוסח משולב הכולל תיקונים.
 
 **זהו אינו נוסח רשמי.** הטקסט מבוסס על [ספר החוקים הפתוח](https://he.wikisource.org/wiki/ויקיטקסט:ספר_החוקים_הפתוח) בוויקיטקסט, ברישיון [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.he). הנוסח המחייב הוא זה שפורסם ברשומות.
 
 ---
+
+## כל החוקים לפי נושא
+
+<LawIndex country="israel" />
 
 ## כך קוראים חוק
 

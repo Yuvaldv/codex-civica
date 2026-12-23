@@ -1,0 +1,105 @@
+// What the site knows about a law beyond its text: labels, the full name and the year.
+// Used by docusaurus.config.ts (per page) and generate-law-index.js (search and lists).
+'use strict';
+
+// Category slug -> Hebrew label
+const CATEGORY_HE = {
+  'administrative-law': 'דיני מינהל', 'agriculture': 'חקלאות',
+  'asset-management': 'ניהול נכסים', 'aviation': 'תעופה',
+  'basic-laws': 'חוקי יסוד', 'budget': 'תקציב',
+  'citizenship': 'אזרחות', 'civil-law': 'משפט אזרחי',
+  'commerce-industry': 'מסחר ותעשייה', 'communications': 'תקשורת',
+  'consumer-protection': 'הגנת הצרכן', 'criminal-law': 'משפט פלילי',
+  'defense': 'ביטחון', 'economic-arrangements': 'הסדרים כלכליים',
+  'education': 'חינוך', 'employment': 'תעסוקה',
+  'environment': 'איכות הסביבה', 'evidence-procedure': 'ראיות וסדר דין',
+  'foreign-affairs': 'יחסי חוץ', 'heads-of-state': 'ראשי מדינה',
+  'health': 'בריאות', 'holidays': 'חגים ומועדים',
+  'housing-construction': 'דיור ובנייה', 'immigration': 'עלייה וקליטה',
+  'infrastructure': 'תשתיות', 'judiciary': 'שפיטה',
+  'knesset': 'כנסת', 'labor': 'עבודה',
+  'local-authorities': 'רשויות מקומיות', 'maritime': 'ים ומשפט ימי',
+  'personal-status': 'מעמד אישי', 'public-security': 'ביטחון הציבור',
+  'real-estate': 'מקרקעין', 'religion': 'דת',
+  'sports': 'ספורט', 'taxation': 'מיסוי',
+  'tourism': 'תיירות', 'transportation': 'תחבורה',
+  'welfare': 'רווחה',
+  'elections': 'בחירות',
+  'banking-finance': 'בנקאות וכספים',
+  'science': 'מדע',
+  'health-professions': 'מקצועות הבריאות',
+  'development': 'פיתוח והשקעות',
+  'insurance-pensions': 'פנסיה, ביטוח ושוק ההון',
+  'public-service': 'שירות הציבור',
+  'corporations': 'תאגידים',
+  'planning': 'תכנון ובנייה',
+  'culture': 'תרבות',
+  'state-loans': 'מילווה למדינה',
+  'technology': 'טכנולוגיה וסייבר',
+  'emergency': 'מצב חירום',
+};
+
+// Ministry IDs of KNS_IsraelLawMinistry. The Knesset publishes no name table for them
+// (KNS_GovMinistry uses other IDs), so each name was inferred from the laws carrying the
+// ID, e.g. 16 has the VAT and budget laws. IDs without clear evidence are left out:
+// 3, 12, 25, 33, 36, 45, 48.
+const MINISTRY_HE = {
+  5: 'המשרד לביטחון הפנים',
+  6: 'המשרד להגנת הסביבה',
+  13: 'המשרד לשירותי דת',
+  15: 'הכנסת',
+  16: 'משרד האוצר',
+  17: 'משרד האנרגיה',
+  19: 'משרד הביטחון',
+  20: 'משרד הבינוי והשיכון',
+  21: 'משרד הבריאות',
+  26: 'משרד המדע',
+  27: 'משרד החוץ',
+  28: 'משרד החינוך',
+  29: 'משרד החקלאות',
+  31: 'משרד הכלכלה',
+  35: 'משרד המשפטים',
+  37: 'משרד העבודה',
+  38: 'משרד העלייה והקליטה',
+  40: 'משרד הפנים',
+  42: 'משרד הרווחה',
+  43: 'משרד התחבורה',
+  44: 'משרד התיירות',
+  46: 'משרד התקשורת',
+  47: 'משרד התרבות והספורט',
+  50: 'משרד ראש הממשלה',
+};
+
+const year = date => (date ? new Date(date).getFullYear() : null);
+
+// Search results cut long descriptions; cut at a word instead.
+function shorten(text, max = 160) {
+  return text.length <= max ? text : text.slice(0, max).replace(/\s+\S*$/, '') + '…';
+}
+
+function describeLaw(country, frontMatter, content) {
+  if (country === 'israel') {
+    // The heading carries the Hebrew and civil year, which the front matter title leaves out.
+    const heading = content.match(/^\s*# (.+)$/m);
+    const ministry = (frontMatter.ministry_ids || []).map(id => MINISTRY_HE[id]).find(Boolean);
+    return {
+      name: heading ? heading[1].replace(/\s*<[^>]*>/g, '').replace(/\\(.)/g, '$1').trim() : frontMatter.title,
+      year: year(frontMatter.publication_date),
+      category: CATEGORY_HE[frontMatter.category] || 'אחר',
+      ministry: ministry || null,
+      status: frontMatter.law_validity || null,
+      description: frontMatter.description,
+    };
+  }
+  const status = frontMatter.document_status;
+  return {
+    name: frontMatter.title,
+    year: frontMatter.year || null,
+    category: null,
+    ministry: null,
+    status: status ? status[0].toUpperCase() + status.slice(1) : null,
+    description: shorten(`${frontMatter.title}: ${frontMatter.long_title || 'full text of the Act'}`),
+  };
+}
+
+module.exports = {describeLaw};

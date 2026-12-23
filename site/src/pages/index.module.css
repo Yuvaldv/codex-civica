@@ -29,6 +29,10 @@
   font-weight: 400;
 }
 
+.search {
+  margin-bottom: 3rem;
+}
+
 .pickSection {
   display: flex;
   flex-direction: column;

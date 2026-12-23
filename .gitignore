@@ -12,6 +12,7 @@ __pycache__/
 node_modules/
 site/.docusaurus/
 site/build/
+site/src/generated/
 
 # OS
 .DS_Store

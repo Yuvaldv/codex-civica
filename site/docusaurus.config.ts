@@ -1,11 +1,22 @@
 import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
+import fs from 'fs';
+import path from 'path';
+import {describeLaw} from './scripts/law-meta';
+import singleH1 from './scripts/remark-single-h1';
+
+function textDate(url: string): string | null {
+  const id = url.match(/\/laws\/israel\/(\d+)$/)?.[1];
+  if (!id) return null;
+  const text = fs.readFileSync(path.join(__dirname, '../laws/israel', `${id}.md`), 'utf8');
+  return text.match(/^source_revised_at: "(\d{4}-\d\d-\d\d)/m)?.[1] ?? null;
+}
 
 const config: Config = {
   title: 'Codex Civica',
   tagline: 'Civic legislation, made readable.',
-  favicon: 'img/favicon.ico',
+  favicon: 'img/favicon.png',
 
   future: {
     v4: true,
@@ -22,6 +33,19 @@ const config: Config = {
   onBrokenAnchors: 'ignore',
 
   markdown: {
+    // Law files stay as the pipeline wrote them; what the page needs on top is added here.
+    parseFrontMatter: async params => {
+      const result = await params.defaultParseFrontMatter(params);
+      const {filePath} = params;
+      if (!filePath.includes(`${path.sep}laws${path.sep}`)) return result;
+      if (path.basename(filePath) === 'index.md') return result;
+      const law = describeLaw(filePath.includes(`${path.sep}israel${path.sep}`) ? 'israel' : 'england',
+        result.frontMatter, result.content);
+      Object.assign(result.frontMatter, {
+        law, title: law.name, description: law.description, displayed_sidebar: 'lawsSidebar',
+      });
+      return result;
+    },
     hooks: {
       onBrokenMarkdownLinks: 'warn',
     },
@@ -32,8 +56,6 @@ const config: Config = {
     locales: ['en'],
   },
 
-  clientModules: ['./src/clientModules/lawSort.js'],
-
   presets: [
     [
       'classic',
@@ -43,8 +65,19 @@ const config: Config = {
           routeBasePath: 'laws/israel',
           sidebarPath: './sidebars.ts',
           showLastUpdateTime: false,
+          beforeDefaultRemarkPlugins: [singleH1],
         },
         blog: false,
+        sitemap: {
+          changefreq: null,
+          priority: null,
+          // The date the text itself last changed, not the date of the build.
+          createSitemapItems: async ({defaultCreateSitemapItems, ...params}) =>
+            (await defaultCreateSitemapItems(params)).map(item => ({
+              ...item,
+              lastmod: textDate(item.url),
+            })),
+        },
         theme: {
           customCss: './src/css/custom.css',
         },
@@ -61,6 +94,7 @@ const config: Config = {
         routeBasePath: 'laws/england',
         sidebarPath: './sidebars.ts',
         showLastUpdateTime: false,
+        beforeDefaultRemarkPlugins: [singleH1],
       },
     ],
     [
@@ -91,18 +125,12 @@ const config: Config = {
         {
           type: 'html',
           position: 'left',
-          value: '<a href="/codex-civica/laws/israel" class="navbar__link navbar-flag" title="Israel">🇮🇱</a>',
+          value: '<a href="/codex-civica/laws/israel" class="navbar__link navbar-flag" title="חוקי ישראל" aria-label="חוקי ישראל">🇮🇱</a>',
         },
         {
           type: 'html',
           position: 'left',
-          value: '<a href="/codex-civica/laws/england" class="navbar__link navbar-flag" title="England">🏴󠁧󠁢󠁥󠁮󠁧󠁿</a>',
-        },
-        {
-          type: 'html',
-          position: 'right',
-          className: 'navbar-groupby-item',
-          value: '<div class="navbar-sortby" id="navbar-sortby" style="display:none"><span class="navbar-sortby__label">Group by</span><select id="law-sort-select" class="navbar-sortby__select"><option value="year">Year</option><option value="category">Category</option><option value="minister">Ministry</option><option value="status">Status</option></select></div>',
+          value: '<a href="/codex-civica/laws/england" class="navbar__link navbar-flag" title="Laws of England" aria-label="Laws of England">🏴󠁧󠁢󠁥󠁮󠁧󠁿</a>',
         },
         {
           href: 'https://justsocial.io',

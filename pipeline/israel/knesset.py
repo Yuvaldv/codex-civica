@@ -26,7 +26,7 @@ def _all(entity: str, flt: str) -> list[dict]:
             return rows
 
 
-# Classification -> category slug (site/scripts/generate-law-meta.js holds the labels).
+# Classification -> category slug (site/scripts/law-meta.js holds the labels).
 CATEGORIES = {
     1: "citizenship", 3: "defense", 4: "public-security", 5: "housing-construction", 7: "health",
     9: "religion", 10: "environment", 11: "foreign-affairs", 12: "economic-arrangements",
