@@ -1,0 +1,278 @@
+{
+ "id": "2000167",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק בתי המשפט (עבירות שענשן מוות), תשכ\"א-1961",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%94%D7%9E%D7%A9%D7%A4%D7%98_(%D7%A2%D7%91%D7%99%D7%A8%D7%95%D7%AA_%D7%A9%D7%A2%D7%A0%D7%A9%D7%9F_%D7%9E%D7%95%D7%95%D7%AA)",
+  "revision": "2973242",
+  "revised_at": "2026-01-06T07:31:58Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "174462"
+ },
+ "preamble": [
+  {
+   "kind": "paragraph",
+   "runs": [
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "לפי "
+      },
+      {
+       "kind": "link",
+       "url": "https://fs.knesset.gov.il/10/law/10_lsr_210153.pdf",
+       "runs": [
+        {
+         "text": "סעיף 2(2) לחוק השפיטה (הוראות מעבר), התשמ\"ד-1984"
+        }
+       ]
+      },
+      {
+       "text": ", כל מקום בו נאמר בחוק \"נשיא תורן של בית משפט מחוזי\" ייקרא מעתה \"סגן נשיא בית משפט מחוזי\"."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "תחולה"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "חוק זה יחול, על אף האמור בכל דין אחר, על משפטים בבית משפט מחוזי בשל עבירות שענשן מוות, בין שנקבע עונש זה כעונש חובה ובין שלא נקבע כך, בין שבכתב האישום נכללו עבירות כאלה בלבד ובין שנכללו בו גם עבירות אחרות."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "הרכב"
+    }
+   ],
+   "amended_by": "תשמ\"ד",
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "במשפט שחוק זה חל עליו ידון בית המשפט המחוזי בשלושה, שהם שופט בית המשפט העליון, והוא אב בית הדין, ושני שופטי בית משפט מחוזי. אב בית הדין ייקבע על ידי נשיא בית המשפט העליון. שני השופטים האחרים ייקבעו על ידי נשיא בית המשפט המחוזי או סגן נשיא על פי הוראות "
+      },
+      {
+       "runs": [
+        {
+         "text": "חוק בתי המשפט, תשי\"ז-1957"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "amended_by": "תשכ\"ה",
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "amended_by": "תשכ\"ה",
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "title": [
+    {
+     "text": "עדות הנאשם"
+    }
+   ],
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "במשפט שחוק זה חל עליו רשאי אב בית הדין להורות שנאשם אשר בחר להעיד, יתן עדותו מתא הנאשמים."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "amended_by": "תשכ\"ה",
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7.",
+   "title": [
+    {
+     "text": "החזרת הוראה"
+    }
+   ],
+   "anchor": "section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "על אף האמור "
+      },
+      {
+       "kind": "link",
+       "url": "https://fs.knesset.gov.il/2/law/2_lsr_203726.pdf",
+       "runs": [
+        {
+         "text": "בסעיף 40(1) לחוק לתיקון דיני העונשין (דרכי ענישה), תשי\"ד-1954"
+        }
+       ]
+      },
+      {
+       "text": ", יעמוד בתקפו סעיף 38 לפקודת החוק הפלילי, 1936, כאילו לא בוטל."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "להלן נוסח סעיף 38 לפקודת החוק הפלילי, 1936, טרם ביטולו:"
+        }
+       ]
+      }
+     ],
+     "children": [
+      {
+       "kind": "paragraph",
+       "runs": [
+        {
+         "text": "עונש מיתה יוטל ע\"י תלית העברין בצוארו עד יציאת נשמתו."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "8.",
+   "title": [
+    {
+     "text": "ביצוע ותקנות"
+    }
+   ],
+   "anchor": "section-8",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שר המשפטים ממונה על ביצוע חוק זה והוא רשאי להתקין תקנות לביצועו."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום י\"ד בשבט תשכ\"א (31 בינואר 1961).",
+ "signatures": [
+  "דוד בן-גוריון ראש הממשלה",
+  "פנחס רוזן שר המשפטים",
+  "יצחק בן-צבי נשיא המדינה"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשכ\"א, 24",
+   "title": "חוק בתי המשפט (עבירות שעונשן מוות)",
+   "url": "https://fs.knesset.gov.il/4/law/4_lsr_208144.pdf"
+  },
+  {
+   "citation": "תשכ\"ה, 183",
+   "title": "חוק סדר הדין הפלילי",
+   "url": "https://fs.knesset.gov.il/5/law/5_lsr_211740.pdf"
+  },
+  {
+   "citation": "תשמ\"ד, 82",
+   "title": "חוק השפיטה (הוראות מעבר)",
+   "url": "https://fs.knesset.gov.il/10/law/10_lsr_210153.pdf"
+  }
+ ],
+ "schema_version": 1
+}

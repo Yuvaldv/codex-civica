@@ -1,0 +1,1094 @@
+{
+ "id": "2000263",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק הסדרים במשק המדינה (תיקוני חקיקה להשגת יעדי התקציב), התשנ\"ד-1994",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A1%D7%93%D7%A8%D7%99%D7%9D_%D7%91%D7%9E%D7%A9%D7%A7_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%AA%D7%99%D7%A7%D7%95%D7%A0%D7%99_%D7%97%D7%A7%D7%99%D7%A7%D7%94_%D7%9C%D7%94%D7%A9%D7%92%D7%AA_%D7%99%D7%A2%D7%93%D7%99_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91)_(1994)",
+  "revision": "2969715",
+  "revised_at": "2025-12-24T08:25:28Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "0"
+ },
+ "body": [
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק א': מטרת החוק"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-1"
+  },
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "מטרת החוק"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "חוק זה בא לתקן חוקים שונים, לדחות תחילתם של חוקים או להאריך את תקפם ולקבוע הוראות נוספות, במטרה לאפשר השגת יעדי התקציב ועמידה במגבלת הגרעון לשנת הכספים 1994 והשגת יעדי המדיניות הכלכלית."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ב': הפחתת הגרעון"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-2"
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%97%D7%AA%D7%AA_%D7%94%D7%92%D7%A8%D7%A2%D7%95%D7%9F_%D7%95%D7%94%D7%92%D7%91%D7%9C%D7%AA_%D7%94%D7%94%D7%95%D7%A6%D7%90%D7%94_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91%D7%99%D7%AA",
+         "runs": [
+          {
+           "text": "בחוק הפחתת הגרעון, התשנ\"ב-1991"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ג': מסים"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-3"
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "amended_by": "תשנ\"ד, תשנ\"ו",
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+         "runs": [
+          {
+           "text": "בפקודת מס הכנסה"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%99%D7%A1%D7%95%D7%99_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%A9%D7%91%D7%97_%D7%95%D7%A8%D7%9B%D7%99%D7%A9%D7%94)",
+         "runs": [
+          {
+           "text": "בחוק מס שבח מקרקעין, התשכ\"ג-1963"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2001177",
+         "runs": [
+          {
+           "text": "בחוק מס הכנסה (הטבות לחיילים משוחררים) (הוראת שעה), התשמ\"א-1981"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2001059",
+         "runs": [
+          {
+           "text": "בחוק מס הכנסה (תיאומים בשל אינפלציה), התשמ\"ה-1985"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7.",
+   "anchor": "section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "runs": [
+          {
+           "text": "בחוק לעידוד השקעות הון, התשי\"ט-1959"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "8.",
+   "anchor": "section-8",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%90%D7%96%D7%95%D7%A8_%D7%A1%D7%97%D7%A8_%D7%97%D7%A4%D7%A9%D7%99_%D7%91%D7%90%D7%99%D7%9C%D7%AA_(%D7%A4%D7%98%D7%95%D7%A8%D7%99%D7%9D_%D7%95%D7%94%D7%A0%D7%97%D7%95%D7%AA_%D7%9E%D7%9E%D7%A1%D7%99%D7%9D)",
+         "runs": [
+          {
+           "text": "בחוק אזור סחר חפשי באילת (פטורים והנחות ממסים), התשמ\"ה-1985"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "9.",
+   "title": [
+    {
+     "text": "תחילה ותחולה"
+    }
+   ],
+   "anchor": "section-9",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "תחולתו של "
+      },
+      {
+       "kind": "link",
+       "section": "section-5",
+       "runs": [
+        {
+         "text": "סעיף 5"
+        }
+       ]
+      },
+      {
+       "text": " לגבי חייל משוחרר ששוחרר בשנת המס 1994 ואילך."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "תחילתם של יתר הסעיפים "
+      },
+      {
+       "runs": [
+        {
+         "text": "בפרק זה"
+        }
+       ]
+      },
+      {
+       "text": " ביום י\"ח בטבת התשנ\"ד (1 בינואר 1994)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ד': קיצבאות ילדים"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-4"
+  },
+  {
+   "kind": "section",
+   "number": "10.",
+   "anchor": "section-10",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%99%D7%99%D7%9C%D7%99%D7%9D_%D7%94%D7%9E%D7%A9%D7%95%D7%97%D7%A8%D7%A8%D7%99%D7%9D_(%D7%94%D7%97%D7%96%D7%A8%D7%94_%D7%9C%D7%A2%D7%91%D7%95%D7%93%D7%94)",
+         "runs": [
+          {
+           "text": "בחוק חיילים משוחררים (החזרה לעבודה), התש\"ט-1949"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "11.",
+   "anchor": "section-11",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "runs": [
+          {
+           "text": "בחוק הביטוח הלאומי [נוסח משולב], התשכ\"ח-1968"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ה': טלגרף אלחוטי"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-5"
+  },
+  {
+   "kind": "section",
+   "number": "12.",
+   "anchor": "section-12",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000867",
+         "runs": [
+          {
+           "text": "בפקודת הטלגרף האלחוטי [נוסח חדש], התשל\"ב-1972"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ו': הגבלים עסקיים"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-6"
+  },
+  {
+   "kind": "section",
+   "number": "13.",
+   "anchor": "section-13",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%97%D7%A8%D7%95%D7%AA_%D7%94%D7%9B%D7%9C%D7%9B%D7%9C%D7%99%D7%AA",
+         "runs": [
+          {
+           "text": "בחוק ההגבלים העסקיים, התשמ\"ח-1988"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "14.",
+   "anchor": "section-14",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000140",
+         "runs": [
+          {
+           "text": "בחוק בתי המשפט [נוסח משולב], התשמ\"ד-1984"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "15.",
+   "anchor": "section-15",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99",
+         "runs": [
+          {
+           "text": "בחוק סדר הדין הפלילי [נוסח משולב], התשמ\"ב-1982"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ז': ענף הלול"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-7"
+  },
+  {
+   "kind": "section",
+   "number": "16.",
+   "anchor": "section-16",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000350",
+         "runs": [
+          {
+           "text": "בחוק המועצה לענף הלול (ייצור ושיווק), התשכ\"ד-1963"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "17.",
+   "title": [
+    {
+     "text": "תחילה והוראות מעבר"
+    }
+   ],
+   "anchor": "section-17",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "תחילתו של "
+      },
+      {
+       "runs": [
+        {
+         "text": "פרק זה"
+        }
+       ]
+      },
+      {
+       "text": " ביום י\"ח בטבת התשנ\"ד (1 בינואר 1994)."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)(1)",
+     "runs": [
+      {
+       "text": "ועדת מכסות תקבע לחברי אגודה שיתופית שנקבעה לה מכסה משותפת לייצור ולשיווק של מין מסויים של תוצרת לול לפני תחילתו של "
+      },
+      {
+       "runs": [
+        {
+         "text": "פרק זה"
+        }
+       ]
+      },
+      {
+       "text": ", מכסה אישית נפרדת לאותו מין, ומכסת האגודה תבוטל."
+      }
+     ],
+     "children": [
+      {
+       "kind": "paragraph",
+       "number": "(2)",
+       "runs": [
+        {
+         "text": "קביעת המכסות האישיות למגדלים כאמור בפסקה (1), תיעשה לפי כללים שתקבע המועצה."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ח': תיקונים שונים"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-8"
+  },
+  {
+   "kind": "section",
+   "number": "18.",
+   "anchor": "section-18",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000752",
+         "runs": [
+          {
+           "text": "בחוק לימוד חובה (תיקון מס' 16), התשמ\"ד-1984"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "19.",
+   "anchor": "section-19",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1%D7%99_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%94_%D7%95%D7%9E%D7%A1%D7%99_%D7%94%D7%9E%D7%9E%D7%A9%D7%9C%D7%94_(%D7%A4%D7%98%D7%95%D7%A8%D7%99%D7%9F)",
+         "runs": [
+          {
+           "text": "בחוק לתיקון פקודת מסי העיריה ומסי הממשלה (פטורין) (מס' 6), התשנ\"ב-1992"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "20.",
+   "anchor": "section-20",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%A8%D7%99_%D7%95%D7%90%D7%96%D7%95%D7%A8%D7%99_%D7%A4%D7%99%D7%AA%D7%95%D7%97",
+         "runs": [
+          {
+           "text": "בחוק ערי ואזורי פיתוח, התשמ\"ח-1988"
+          }
+         ]
+        },
+        {
+         "text": " (בסעיף זה – החוק העיקרי)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "תחילתו של סעיף זה ביום תחילת "
+      },
+      {
+       "runs": [
+        {
+         "text": "החוק העיקרי"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "21.",
+   "anchor": "section-21",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A6%D7%99%D7%91%D7%95%D7%AA_%D7%9E%D7%97%D7%99%D7%A8%D7%99%D7%9D_%D7%91%D7%9E%D7%A6%D7%A8%D7%9B%D7%99%D7%9D_%D7%95%D7%91%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D_(%D7%94%D7%95%D7%A8%D7%90%D7%AA_%D7%A9%D7%A2%D7%94)",
+         "runs": [
+          {
+           "text": "בחוק יציבות מחירים במצרכים ובשירותים (הוראת שעה), התשמ\"ו-1985"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "22.",
+   "anchor": "section-22",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "runs": [
+          {
+           "text": "בחוק לעידוד השקעות הון, התשי\"ט-1959"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "runs": [
+          {
+           "text": "בחוק לעידוד השקעות הון (תיקון מס' 39), התשנ\"א-1990"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "23.",
+   "anchor": "section-23",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000582",
+         "runs": [
+          {
+           "text": "בחוק הרשות לפיתוח ירושלים, התשמ\"ח-1988"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "24.",
+   "anchor": "section-24",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A1%D7%93%D7%A8%D7%99%D7%9D_%D7%91%D7%9E%D7%A9%D7%A7_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%AA%D7%99%D7%A7%D7%95%D7%A0%D7%99_%D7%97%D7%A7%D7%99%D7%A7%D7%94)",
+         "runs": [
+          {
+           "text": "בחוק הסדרים במשק המדינה (תיקוני חקיקה), התשמ\"ט-1989"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "25.",
+   "title": [
+    {
+     "text": "תוקף תקנות"
+    }
+   ],
+   "anchor": "section-25",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "על אף האמור "
+      },
+      {
+       "runs": [
+        {
+         "text": "בסעיף 9(ב) לחוק הסדרים במשק המדינה (תיקוני חקיקה להשגת יעדי התקציב), התשנ\"ג-1992"
+        }
+       ]
+      },
+      {
+       "text": ", לא ייגרע מתקפן של תקנות הסדרים במשק המדינה (ארנונה כללית ברשויות המקומיות בשנת 1994), התשנ\"ד-1993, בשל האיחור שבהתקנתן בלבד."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "26.",
+   "anchor": "section-26",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000381",
+         "runs": [
+          {
+           "text": "בחוק המים, התשי\"ט-1959"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "27.",
+   "anchor": "section-27",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2001059",
+         "runs": [
+          {
+           "text": "בחוק מס הכנסה (תיאומים בשל אינפלציה), התשמ\"ה-1985"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "28.",
+   "anchor": "section-28",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000445",
+         "runs": [
+          {
+           "text": "בחוק הסדרים במשק המדינה (היטלים וארנונה), התשנ\"א-1991"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום ט\"ז בטבת התשנ\"ד (30 בדצמבר 1993).",
+ "signatures": [
+  "יצחק רבין ראש הממשלה",
+  "אברהם (בייגה) שוחט שר האוצר",
+  "עזר וייצמן נשיא המדינה",
+  "שבח וייס יושב ראש הכנסת"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשנ\"ד, 42",
+   "title": "חוק הסדרים במשק המדינה (תיקוני חקיקה להשגת יעדי התקציב)",
+   "url": "https://fs.knesset.gov.il/13/law/13_lsr_211692.pdf"
+  },
+  {
+   "citation": "ס\"ח תשנ\"ד, 142",
+   "title": "ת\"ט",
+   "url": "https://fs.knesset.gov.il/13/law/13_lsr_203768.pdf"
+  },
+  {
+   "citation": "תשנ\"ו, 386",
+   "title": "ת\"ט",
+   "url": "https://fs.knesset.gov.il/14/law/14_lsr_ec_317855.pdf"
+  }
+ ],
+ "schema_version": 1
+}

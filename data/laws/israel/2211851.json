@@ -280,7 +280,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
        "runs": [
         {
          "text": "חוק העונשין, התשל\"ז-1977"
@@ -366,7 +366,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+         "law": "2000479",
+         "section": "section-66",
          "runs": [
           {
            "text": "סעיף 66 לחוק העונשין"
@@ -450,7 +451,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+         "law": "2000479",
+         "section": "section-76",
          "runs": [
           {
            "text": "סעיף 76 לחוק העונשין"
@@ -1771,7 +1773,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000862",
+       "section": "section-319",
        "runs": [
         {
          "text": "סעיף 319 לפקודת החברות [נוסח חדש], התשמ\"ג-1983"
@@ -1950,7 +1953,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%90%D7%92%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%A9%D7%99%D7%AA%D7%95%D7%A4%D7%99%D7%95%D7%AA",
+       "law": "2000846",
+       "section": "section-65",
        "runs": [
         {
          "text": "סעיף 65 לפקודת האגודות השיתופיות"
@@ -1998,7 +2002,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%90%D7%92%D7%95%D7%93%D7%95%D7%AA_%D7%94%D7%A9%D7%99%D7%AA%D7%95%D7%A4%D7%99%D7%95%D7%AA",
+         "law": "2000846",
          "runs": [
           {
            "text": "פקודת האגודות השיתופיות"
@@ -2757,7 +2761,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%9E%D7%A9%D7%A4%D7%98_%D7%9C%D7%A2%D7%A0%D7%99%D7%A0%D7%99%D7%9D_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%99%D7%9D",
+         "law": "2000141",
          "runs": [
           {
            "text": "בחוק בתי משפט לעניינים מינהליים, התש\"ס-2000"
@@ -3072,7 +3076,7 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
        "runs": [
         {
          "text": "חוק העונשין, התשל\"ז-1977"
@@ -3543,7 +3547,7 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%9B%D7%99%D7%A0%D7%95%D7%99%D7%99_%D7%9E%D7%A7%D7%95%D7%A8_%D7%95%D7%A6%D7%99%D7%95%D7%A0%D7%99%D7%9D_%D7%92%D7%99%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%99%D7%9D",
+       "law": "2000730",
        "runs": [
         {
          "text": "חוק הגנת כינויי מקור וציונים גאוגרפיים, התשכ\"ה-1965"
@@ -3663,7 +3667,7 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA_%D7%91%D7%A2%D7%91%D7%95%D7%93%D7%94",
+       "law": "2000850",
        "runs": [
         {
          "text": "פקודת הבטיחות בעבודה [נוסח חדש], התש\"ל-1970"
@@ -3867,8 +3871,6 @@
        "text": ", "
       },
       {
-       "kind": "link",
-       "law": "2000780",
        "runs": [
         {
          "text": "חוק לעידוד השקעות הון, התשי\"ט-1959"
@@ -4322,7 +4324,8 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9B%D7%9C%D7%91%D7%AA",
+       "law": "2000872",
+       "section": "section-4",
        "runs": [
         {
          "text": "סעיף 4(3) לפקודת הכלבת"
@@ -4380,7 +4383,8 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A7%D7%A8%D7%99%D7%A0%D7%94_%D7%94%D7%91%D7%9C%D7%AA%D7%99_%D7%9E%D7%99%D7%99%D7%A0%D7%A0%D7%AA",
+       "law": "2000519",
+       "section": "section-7",
        "runs": [
         {
          "text": "סעיף 7(ב)(2) לחוק הקרינה הבלתי מייננת, התשס\"ו-2006"
@@ -4428,7 +4432,8 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%90%D7%95%D7%95%D7%99%D7%A8_%D7%A0%D7%A7%D7%99",
+       "law": "2000055",
+       "section": "section-25א",
        "runs": [
         {
          "text": "סעיף 25א לחוק אוויר נקי, התשס\"ח-2008"
@@ -4626,7 +4631,7 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%99%D7%91%D7%95%D7%90_%D7%95%D7%94%D7%99%D7%A6%D7%95%D7%90",
+       "law": "2000868",
        "runs": [
         {
          "text": "פקודת היבוא והיצוא [נוסח חדש], התשל\"ט-1979"
@@ -5046,7 +5051,7 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+       "law": "2000613",
        "runs": [
         {
          "text": "חוק התכנון והבנייה, התשכ\"ה-1965"
@@ -5118,7 +5123,7 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%96_(%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA_%D7%95%D7%A8%D7%99%D7%A9%D7%95%D7%99)",
+       "law": "2000213",
        "runs": [
         {
          "text": "חוק הגז (בטיחות ורישוי), התשמ\"ט-1989"
@@ -5359,7 +5364,7 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%97%D7%99%D7%A8%D7%95%D7%AA_%D7%9C%D7%9B%D7%A0%D7%A1%D7%AA",
+       "law": "2000191",
        "runs": [
         {
          "text": "חוק הבחירות לכנסת [נוסח משולב], התשכ\"ט-1969"
@@ -5536,7 +5541,8 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9B%D7%9C%D7%99_%D7%94%D7%99%D7%A8%D7%99%D7%94",
+       "law": "2000706",
+       "section": "section-12",
        "runs": [
         {
          "text": "סעיף 12(ג1)(3) לחוק כלי הירייה, התש\"ט-1949"
@@ -5663,7 +5669,8 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%97%D7%99%D7%A8%D7%95%D7%AA_%D7%9C%D7%9B%D7%A0%D7%A1%D7%AA",
+       "law": "2000191",
+       "section": "section-79א",
        "runs": [
         {
          "text": "סעיף 79א(א1) לחוק הבחירות לכנסת [נוסח משולב], התשכ\"ט-1969"
@@ -5747,7 +5754,7 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%90%D7%99%D7%A1%D7%95%D7%A8_%D7%94%D7%9C%D7%91%D7%A0%D7%AA_%D7%94%D7%95%D7%9F",
+       "law": "2000084",
        "runs": [
         {
          "text": "חוק איסור הלבנת הון, התש\"ס-2000"
@@ -5843,7 +5850,7 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D_%D7%A4%D7%99%D7%A0%D7%A0%D7%A1%D7%99%D7%99%D7%9D_(%D7%A7%D7%95%D7%A4%D7%95%D7%AA_%D7%92%D7%9E%D7%9C)",
+       "law": "2000505",
        "runs": [
         {
          "text": "חוק הפיקוח על שירותים פיננסיים (קופות גמל), התשס\"ה-2005"
@@ -5915,7 +5922,7 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%A8%D7%9B%D7%91_%D7%9E%D7%A0%D7%95%D7%A2%D7%99",
+       "law": "2000835",
        "runs": [
         {
          "text": "פקודת ביטוח רכב מנועי [נוסח חדש], התש\"ל-1970"
@@ -6556,7 +6563,7 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%9E%D7%A9%D7%95%D7%AA%D7%A4%D7%95%D7%AA_%D7%91%D7%A0%D7%90%D7%9E%D7%A0%D7%95%D7%AA",
+       "law": "2000601",
        "runs": [
         {
          "text": "חוק השקעות משותפות בנאמנות, התשנ\"ד-1994"
@@ -6712,8 +6719,6 @@
        "text": ", "
       },
       {
-       "kind": "link",
-       "law": "2000780",
        "runs": [
         {
          "text": "חוק לעידוד השקעות הון, התשי\"ט-1959"
@@ -6973,7 +6978,7 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA",
+       "law": "2000851",
        "runs": [
         {
          "text": "פקודת הבנקאות, 1941"
@@ -6997,7 +7002,7 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA_(%D7%A8%D7%99%D7%A9%D7%95%D7%99)",
+       "law": "2000204",
        "runs": [
         {
          "text": "חוק הבנקאות (רישוי), התשמ\"א-1981"
@@ -7164,7 +7169,7 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%96_(%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA_%D7%95%D7%A8%D7%99%D7%A9%D7%95%D7%99)",
+       "law": "2000213",
        "runs": [
         {
          "text": "חוק הגז (בטיחות ורישוי), התשמ\"ט-1989"
@@ -7586,7 +7591,7 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%9B%D7%99%D7%A0%D7%95%D7%99%D7%99_%D7%9E%D7%A7%D7%95%D7%A8_%D7%95%D7%A6%D7%99%D7%95%D7%A0%D7%99%D7%9D_%D7%92%D7%99%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%99%D7%9D",
+       "law": "2000730",
        "runs": [
         {
          "text": "חוק הגנת כינויי מקור וציונים גאוגרפיים, התשכ\"ה-1965"
@@ -7873,7 +7878,7 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA_%D7%91%D7%A2%D7%91%D7%95%D7%93%D7%94",
+       "law": "2000850",
        "runs": [
         {
          "text": "פקודת הבטיחות בעבודה [נוסח חדש], התש\"ל-1970"
@@ -7921,7 +7926,7 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%9E%D7%A8%D7%99_%D7%A0%D7%A4%D7%A5",
+       "law": "2000656",
        "runs": [
         {
          "text": "חוק חומרי נפץ, התשי\"ד-1954"
@@ -8412,7 +8417,8 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9B%D7%9C%D7%91%D7%AA",
+       "law": "2000872",
+       "section": "section-4",
        "runs": [
         {
          "text": "סעיף 4(1) לפקודת הכלבת"
@@ -9002,7 +9008,8 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%90%D7%95%D7%95%D7%99%D7%A8_%D7%A0%D7%A7%D7%99",
+       "law": "2000055",
+       "section": "section-25א",
        "runs": [
         {
          "text": "סעיף 25א לחוק אוויר נקי, התשס\"ח-2008"
@@ -9300,7 +9307,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000862",
        "runs": [
         {
          "text": "ו-188(א) לפקודת החברות [נוסח חדש], התשמ\"ג-1983"
@@ -9996,7 +10003,7 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+       "law": "2000613",
        "runs": [
         {
          "text": "חוק התכנון והבנייה, התשכ\"ה-1965"
@@ -10429,7 +10436,7 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%97%D7%99%D7%A8%D7%95%D7%AA_%D7%9C%D7%9B%D7%A0%D7%A1%D7%AA",
+       "law": "2000191",
        "runs": [
         {
          "text": "חוק הבחירות לכנסת [נוסח משולב], התשכ\"ט-1969"
@@ -10605,7 +10612,8 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A1%D7%91%D7%99%D7%91%D7%94_(%D7%A4%D7%9C%D7%99%D7%98%D7%95%D7%AA_%D7%95%D7%94%D7%A2%D7%91%D7%A8%D7%95%D7%AA_%D7%9C%D7%A1%D7%91%D7%99%D7%91%D7%94_%E2%80%93_%D7%97%D7%95%D7%91%D7%95%D7%AA_%D7%93%D7%99%D7%95%D7%95%D7%97_%D7%95%D7%9E%D7%A8%D7%A9%D7%9D)",
+       "law": "2000233",
+       "section": "section-3",
        "runs": [
         {
          "text": "סעיף 3(ב) לחוק הגנת הסביבה (פליטות והעברות לסביבה - חובות דיווח ומרשם), התשע\"ב-2012"
@@ -10677,7 +10685,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A0%D7%9B%D7%99%D7%9D_(%D7%AA%D7%92%D7%9E%D7%95%D7%9C%D7%99%D7%9D_%D7%95%D7%A9%D7%99%D7%A7%D7%95%D7%9D)",
+       "law": "2000439",
+       "section": "section-26",
        "runs": [
         {
          "text": "סעיף 26 לחוק הנכים (תגמולים ושיקום), התשי\"ט-1959 [נוסח משולב]"

@@ -676,7 +676,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%96_(%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA_%D7%95%D7%A8%D7%99%D7%A9%D7%95%D7%99)",
+         "law": "2000213",
          "runs": [
           {
            "text": "בחוק הגז (בטיחות ורישוי), התשמ״ט–1989"
@@ -708,7 +708,7 @@
         },
         {
          "kind": "link",
-         "law": "2000255",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A1%D7%93%D7%A8%D7%99%D7%9D_%D7%91%D7%9E%D7%A9%D7%A7_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%AA%D7%99%D7%A7%D7%95%D7%A0%D7%99_%D7%97%D7%A7%D7%99%D7%A7%D7%94)",
          "runs": [
           {
            "text": "בחוק הסדרים במשק המדינה (תיקוני חקיקה), התשמ״ט–1989"
@@ -804,7 +804,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%9E%D7%A9%D7%A4%D7%98_%D7%9C%D7%A2%D7%A0%D7%99%D7%A0%D7%99%D7%9D_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%99%D7%9D",
+         "law": "2000141",
          "runs": [
           {
            "text": "בחוק בתי משפט לעניינים מינהליים"
@@ -975,7 +975,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+         "law": "2000613",
          "runs": [
           {
            "text": "בחוק התכנון והבנייה, התשכ״ה–1965"
@@ -997,7 +997,7 @@
    "title": [
     {
      "kind": "link",
-     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+     "law": "2000613",
      "runs": [
       {
        "text": "חוק התכנון והבנייה"
@@ -1019,7 +1019,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+       "law": "2000613",
+       "section": "section-145ה",
        "runs": [
         {
          "text": "סעיף 145ה לחוק התכנון והבנייה"
@@ -1052,7 +1053,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+       "law": "2000613",
+       "section": "section-145ה",
        "runs": [
         {
          "text": "סעיף 145ה(ה) לחוק התכנון והבנייה"
@@ -2036,7 +2038,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A8%D7%A9%D7%95%D7%AA_%D7%94%D7%A9%D7%A0%D7%99%D7%94_%D7%9C%D7%98%D7%9C%D7%95%D7%99%D7%96%D7%99%D7%94_%D7%95%D7%A8%D7%93%D7%99%D7%95",
+         "law": "2000577",
          "runs": [
           {
            "text": "בחוק הרשות השנייה לטלוויזיה ורדיו, התש״ן–1990"
@@ -2068,7 +2070,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%9E%D7%A9%D7%A4%D7%98_%D7%9C%D7%A2%D7%A0%D7%99%D7%A0%D7%99%D7%9D_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%99%D7%9D",
+         "law": "2000141",
          "runs": [
           {
            "text": "בחוק בתי משפט לעניינים מינהליים, התש״ס–2000"
@@ -2461,7 +2463,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+         "law": "2000613",
          "runs": [
           {
            "text": "בחוק התכנון והבנייה, התשכ״ה–1965"
@@ -2537,7 +2539,7 @@
     },
     {
      "kind": "link",
-     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+     "law": "2000613",
      "runs": [
       {
        "text": "חוק התכנון והבנייה"
@@ -2564,7 +2566,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+         "law": "2000613",
          "runs": [
           {
            "text": "בחוק התכנון והבנייה, התשכ״ה–1965"
@@ -3628,7 +3630,7 @@
    "title": [
     {
      "kind": "link",
-     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+     "law": "2000613",
      "runs": [
       {
        "text": "חוק התכנון והבנייה"
@@ -3650,7 +3652,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+       "law": "2000613",
        "runs": [
         {
          "text": "ההגדרה ”מיתקני דרך” שבסעיף 1 לחוק התכנון והבנייה, התשכ״ה–1965"
@@ -3745,7 +3747,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+       "law": "2000613",
        "runs": [
         {
          "text": "חוק התכנון והבנייה, התשכ״ה–1965"
@@ -3785,7 +3787,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+         "law": "2000613",
          "runs": [
           {
            "text": "בחוק התכנון והבנייה, התשכ״ה–1965"
@@ -3827,7 +3829,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%A7%D7%A0%D7%99%D7%9D",
+         "law": "2000626",
          "runs": [
           {
            "text": "בחוק התקנים, התשי״ג–1953"
@@ -3852,7 +3854,7 @@
     },
     {
      "kind": "link",
-     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%A7%D7%A0%D7%99%D7%9D",
+     "law": "2000626",
      "runs": [
       {
        "text": "חוק התקנים"
@@ -3874,7 +3876,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%A7%D7%A0%D7%99%D7%9D",
+       "law": "2000626",
        "runs": [
         {
          "text": "חוק התקנים"
@@ -3907,7 +3909,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%A7%D7%A0%D7%99%D7%9D",
+         "law": "2000626",
+         "section": "section-3ו",
          "runs": [
           {
            "text": "סעיף 3ו לחוק התקנים"
@@ -4000,7 +4003,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%A7%D7%A0%D7%99%D7%9D",
+       "law": "2000626",
        "runs": [
         {
          "text": "ו־3יח לחוק התקנים"
@@ -4033,7 +4036,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%A7%D7%A0%D7%99%D7%9D",
+       "law": "2000626",
+       "section": "section-8ב",
        "runs": [
         {
          "text": "סעיף 8ב(ב)(2) לחוק התקנים"
@@ -4045,7 +4049,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%A7%D7%A0%D7%99%D7%9D",
+       "law": "2000626",
+       "section": "section-8ב",
        "runs": [
         {
          "text": "בסעיף 8ב(ב)(2) ו־(3א) לחוק התקנים"
@@ -4107,7 +4112,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%A7%D7%A0%D7%99%D7%9D",
+       "law": "2000626",
        "runs": [
         {
          "text": "חוק התקנים"
@@ -4140,7 +4145,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%A7%D7%A0%D7%99%D7%9D",
+         "law": "2000626",
+         "section": "section-5",
          "runs": [
           {
            "text": "בסעיף 5 לחוק התקנים"
@@ -4152,7 +4158,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%A7%D7%A0%D7%99%D7%9D",
+         "law": "2000626",
+         "section": "section-12",
          "runs": [
           {
            "text": "סעיף 12 לחוק התקנים"
@@ -4173,7 +4180,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%A7%D7%A0%D7%99%D7%9D",
+         "law": "2000626",
+         "section": "section-12",
          "runs": [
           {
            "text": "סעיף 12 לחוק התקנים"
@@ -4185,7 +4193,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%A7%D7%A0%D7%99%D7%9D",
+         "law": "2000626",
          "runs": [
           {
            "text": "חוק התקנים"
@@ -4217,7 +4225,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%99%D7%91%D7%95%D7%90_%D7%95%D7%94%D7%99%D7%A6%D7%95%D7%90",
+         "law": "2000868",
          "runs": [
           {
            "text": "בפקודת היבוא והיצוא [נוסח חדש], התשל״ט–1979"
@@ -4242,7 +4250,7 @@
     },
     {
      "kind": "link",
-     "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%99%D7%91%D7%95%D7%90_%D7%95%D7%94%D7%99%D7%A6%D7%95%D7%90",
+     "law": "2000868",
      "runs": [
       {
        "text": "פקודת היבוא והיצוא"
@@ -4300,7 +4308,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%99%D7%91%D7%95%D7%90_%D7%95%D7%94%D7%99%D7%A6%D7%95%D7%90",
+       "law": "2000868",
+       "section": "section-14א",
        "runs": [
         {
          "text": "סעיפים 14א עד 14יז לפקודת היבוא והיצוא"
@@ -4324,7 +4333,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%99%D7%91%D7%95%D7%90_%D7%95%D7%94%D7%99%D7%A6%D7%95%D7%90",
+       "law": "2000868",
+       "section": "section-14ו",
        "runs": [
         {
          "text": "סעיף 14ו לפקודת היבוא והיצוא"
@@ -4382,7 +4392,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%99%D7%91%D7%95%D7%90_%D7%95%D7%94%D7%99%D7%A6%D7%95%D7%90",
+       "law": "2000868",
+       "section": "section-2י",
        "runs": [
         {
          "text": "סעיף 2י לפקודת היבוא והיצוא"
@@ -4464,7 +4475,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%99%D7%91%D7%95%D7%90_%D7%95%D7%94%D7%99%D7%A6%D7%95%D7%90",
+       "law": "2000868",
+       "section": "section-2",
        "runs": [
         {
          "text": "סעיף 2 לפקודת היבוא והיצוא"
@@ -4583,7 +4595,7 @@
     },
     {
      "kind": "link",
-     "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%99%D7%91%D7%95%D7%90_%D7%95%D7%94%D7%99%D7%A6%D7%95%D7%90",
+     "law": "2000868",
      "runs": [
       {
        "text": "פקודת היבוא והיצוא"
@@ -4604,7 +4616,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%99%D7%91%D7%95%D7%90_%D7%95%D7%94%D7%99%D7%A6%D7%95%D7%90",
+       "law": "2000868",
+       "section": "section-2ז",
        "runs": [
         {
          "text": "סעיף 2ז לפקודת היבוא והיצוא"

@@ -247,7 +247,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%97%D7%99%D7%A8%D7%95%D7%AA_%D7%9C%D7%9B%D7%A0%D7%A1%D7%AA",
+         "law": "2000191",
+         "section": "section-79א",
          "runs": [
           {
            "text": "בסעיף 79א לחוק הבחירות לכנסת [נוסח משולב], התשכ\"ט-1969"
@@ -352,7 +353,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A1%D7%A4%D7%95%D7%A8%D7%98",
+         "law": "2000464",
+         "section": "section-9ב",
          "runs": [
           {
            "text": "בסעיף 9ב לחוק הספורט, התשמ\"ח-1988"
@@ -1021,7 +1023,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA",
+         "law": "2000234",
          "runs": [
           {
            "text": "בחוק הגנת הפרטיות, התשמ\"א-1981"
@@ -1708,7 +1710,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%94%D7%A1%D7%93%D7%A8%D7%AA_%D7%94%D7%91%D7%98%D7%97%D7%95%D7%9F_%D7%91%D7%92%D7%95%D7%A4%D7%99%D7%9D_%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%99%D7%9D",
+         "law": "2000740",
          "runs": [
           {
            "text": "בחוק להסדרת הביטחון בגופים ציבוריים, התשנ\"ח-1998"
@@ -1865,7 +1867,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA",
+       "law": "2000234",
        "runs": [
         {
          "text": "ו-15 לחוק הגנת הפרטיות"

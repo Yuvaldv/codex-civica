@@ -158,7 +158,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
        "runs": [
         {
          "text": "חוק העונשין, התשל\"ז-1977"
@@ -178,7 +178,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
+       "section": "section-368א",
        "runs": [
         {
          "text": "בסעיף 368א לחוק העונשין"
@@ -344,7 +345,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+         "law": "2000479",
+         "section": "section-428",
          "runs": [
           {
            "text": "בסעיף 428 לחוק העונשין"
@@ -375,7 +377,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+         "law": "2000479",
          "runs": [
           {
            "text": "ו־349 לחוק העונשין"
@@ -487,7 +489,8 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+           "law": "2000479",
+           "section": "section-347א",
            "runs": [
             {
              "text": "בסעיף 347א לחוק העונשין"
@@ -558,7 +561,8 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+           "law": "2000479",
+           "section": "section-34כד",
            "runs": [
             {
              "text": "בסעיף 34כד לחוק העונשין"
@@ -656,7 +660,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA",
+       "law": "2000234",
+       "section": "section-5",
        "runs": [
         {
          "text": "בסעיף 5 לחוק הגנת הפרטיות, התשמ\"א-1981"
@@ -738,7 +743,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
+       "section": "section-352",
        "runs": [
         {
          "text": "סעיף 352 לחוק העונשין"
@@ -793,7 +799,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
+       "section": "section-144ו",
        "runs": [
         {
          "text": "בסעיף 144ו לחוק העונשין"
@@ -1190,7 +1197,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
+       "section": "section-61",
        "runs": [
         {
          "text": "בסעיף 61(ג) לחוק העונשין"
@@ -1625,7 +1633,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+         "law": "2000140",
          "runs": [
           {
            "text": "בחוק בתי המשפט [נוסח משולב], תשמ\"ד-1984"

@@ -282,7 +282,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%99%D7%91%D7%95%D7%90_%D7%95%D7%94%D7%99%D7%A6%D7%95%D7%90",
+       "law": "2000868",
        "runs": [
         {
          "text": "פקודת היבוא והיצוא [נוסח חדש], התשל\"ט-1979"
@@ -1105,7 +1105,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
+       "section": "section-61",
        "runs": [
         {
          "text": "בסעיף 61(א)(2) לחוק העונשין, התשל\"ז-1977"
@@ -1160,7 +1161,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
+       "section": "section-61",
        "runs": [
         {
          "text": "בסעיף 61(א)(2) לחוק העונשין"

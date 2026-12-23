@@ -41,7 +41,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA_(%D7%A8%D7%99%D7%A9%D7%95%D7%99)",
+       "law": "2000204",
        "runs": [
         {
          "text": "בחוק הבנקאות (רישוי), התשמ\"א-1981"
@@ -255,7 +255,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA",
+       "law": "2000851",
        "runs": [
         {
          "text": "פקודת הבנקאות, 1941"
@@ -698,7 +698,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%A8%D7%9B%D7%96_%D7%9C%D7%92%D7%91%D7%99%D7%99%D7%AA_%D7%A7%D7%A0%D7%A1%D7%95%D7%AA,_%D7%90%D7%92%D7%A8%D7%95%D7%AA_%D7%95%D7%94%D7%95%D7%A6%D7%90%D7%95%D7%AA",
+         "law": "2000418",
+         "section": "section-6א",
          "runs": [
           {
            "text": "בסעיף 6א(א) לחוק המרכז לגביית קנסות, אגרות והוצאות, התשנ\"ה-1995"
@@ -1887,7 +1888,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
+       "section": "section-61",
        "runs": [
         {
          "text": "בסעיף 61(א)(4) לחוק העונשין, התשל\"ז-1977"
@@ -2033,7 +2035,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA",
+       "law": "2000851",
        "runs": [
         {
          "text": "ו־8ג לפקודת הבנקאות, 1941"
@@ -2067,7 +2069,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
        "runs": [
         {
          "text": "סימן ו' של פרק י\"א לחוק העונשין, התשל\"ז-1977"
@@ -2165,7 +2167,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
+       "section": "section-436",
        "runs": [
         {
          "text": "סעיף 436 לחוק העונשין, התשל\"ז-1977"
@@ -2442,7 +2445,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA",
+       "law": "2000851",
+       "section": "section-5",
        "runs": [
         {
          "text": "בסעיף 5(א) לפקודת הבנקאות, 1941"

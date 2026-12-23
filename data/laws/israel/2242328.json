@@ -40,7 +40,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA_(%D7%A8%D7%99%D7%A9%D7%95%D7%99)",
+         "law": "2000204",
          "runs": [
           {
            "text": "בחוק הבנקאות (רישוי), התשמ\"א-1981"
@@ -146,7 +146,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA",
+         "law": "2000851",
          "runs": [
           {
            "text": "בפקודת הבנקאות, 1941"
@@ -426,7 +426,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA_(%D7%A8%D7%99%D7%A9%D7%95%D7%99)",
+       "law": "2000204",
        "runs": [
         {
          "text": "בחוק הבנקאות (רישוי)"
@@ -533,7 +533,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA_(%D7%A8%D7%99%D7%A9%D7%95%D7%99)",
+       "law": "2000204",
+       "section": "section-27ו",
        "runs": [
         {
          "text": "בסעיף 27ו לחוק הבנקאות (רישוי)"
@@ -633,7 +634,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA_(%D7%A8%D7%99%D7%A9%D7%95%D7%99)",
+       "law": "2000204",
+       "section": "section-27ו1",
        "runs": [
         {
          "text": "בסעיף 27ו1(ד) לחוק הבנקאות (רישוי)"
@@ -645,7 +647,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA",
+       "law": "2000234",
+       "section": "section-3",
        "runs": [
         {
          "text": "בסעיף 3 לחוק הגנת הפרטיות, התשמ\"א-1981"
@@ -783,7 +786,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA_(%D7%A8%D7%99%D7%A9%D7%95%D7%99)",
+       "law": "2000204",
        "runs": [
         {
          "text": "בחוק הבנקאות (רישוי)"
@@ -852,7 +855,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA_(%D7%A8%D7%99%D7%A9%D7%95%D7%99)",
+         "law": "2000204",
          "runs": [
           {
            "text": "בחוק הבנקאות (רישוי)"
@@ -976,7 +979,8 @@
             },
             {
              "kind": "link",
-             "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA_(%D7%A8%D7%99%D7%A9%D7%95%D7%99)",
+             "law": "2000204",
+             "section": "section-27ה",
              "runs": [
               {
                "text": "בסעיף 27ה(ב) לחוק הבנקאות (רישוי)"

@@ -1,0 +1,393 @@
+{
+ "id": "2000477",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק העברת סמכויות (ממונים על מחוזות וקציני מחוז), תשכ\"ד-1964",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%91%D7%A8%D7%AA_%D7%A1%D7%9E%D7%9B%D7%95%D7%99%D7%95%D7%AA_(%D7%9E%D7%9E%D7%95%D7%A0%D7%99%D7%9D_%D7%A2%D7%9C_%D7%9E%D7%97%D7%95%D7%96%D7%95%D7%AA_%D7%95%D7%A7%D7%A6%D7%99%D7%A0%D7%99_%D7%9E%D7%97%D7%95%D7%96)",
+  "revision": "2935363",
+  "revised_at": "2025-05-27T16:18:44Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "147939"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "שינוי תואר"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בכל מקום בחיקוק שמדובר בו ב\"פקיד מחוז\" קרי \"קצין מחוז\"."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "העברת סמכויות בפקודות מסויימות"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "הסמכויות והתפקידים שנתייחדו לממונה על המחוז או לקצין מחוז בפקודה מן המפורטות "
+      },
+      {
+       "runs": [
+        {
+         "text": "בתוספת"
+        }
+       ]
+      },
+      {
+       "text": " יהיו מעתה נתונים לאדם שימנה לכך השר הממונה על ביצוע אותה פקודה מבין עובדי משרדו והוא יבוא במקומם לכל ענין שבפקודות אלה; אולם רשאי השר הממונה בהסכמת שר הפנים, לקבוע כי הסמכויות והתפקידים האמורים יהיו נתונים לממונה על המחוז."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "amended_by": "תשל\"ג",
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "אצילת סמכויות הממונה על המחוז לסגניו בחיקוקים מסויימים"
+    }
+   ],
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "סמכויות ותפקידים שנתייחדו לממונה על המחוז לפי כל חיקוק שלא פורט "
+      },
+      {
+       "runs": [
+        {
+         "text": "בתוספת"
+        }
+       ]
+      },
+      {
+       "text": " יהיו מעתה נתונים גם לסגניו, במידה שיקבע זאת שר הפנים."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "title": [
+    {
+     "text": "תשריר"
+    }
+   ],
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שום דבר האמור בחוק זה אינו גורע מתקפה של כל פעולה שנעשתה לפני תחילתו של חוק זה והיתה כדין אילו היה חוק זה בתקפו אותה שעה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "title": [
+    {
+     "text": "תחילה"
+    }
+   ],
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחילתו של חוק זה כתום שלושים יום מיום פרסומו ברשומות."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "תוספת"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-1"
+  },
+  {
+   "kind": "section",
+   "amended_by": "תשל\"ג",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "law": "2000846",
+       "runs": [
+        {
+         "text": "פקודת האגודות השיתופיות"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "law": "2000848",
+       "runs": [
+        {
+         "text": "פקודת האריסים (הגנה)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "law": "2000837",
+       "runs": [
+        {
+         "text": "פקודת בריאות העם, 1940"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "law": "2000854",
+       "runs": [
+        {
+         "text": "פקודת הדיג, 1937"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "law": "2000874",
+       "runs": [
+        {
+         "text": "פקודת המדידות"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%95%D7%A2%D7%99%D7%9D_(%D7%9E%D7%AA%D7%9F_%D7%A8%D7%A9%D7%99%D7%95%D7%A0%D7%95%D7%AA)",
+       "runs": [
+        {
+         "text": "פקודת הרועים (מתן רשיונות)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "runs": [
+        {
+         "text": "פקודת השמדת ארבה"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "law": "2000884",
+       "runs": [
+        {
+         "text": "פקודת המכרות"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "runs": [
+        {
+         "text": "פקודת מורי הדרך"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%97%D7%9C%D7%95%D7%AA_%D7%91%D7%A2%D7%9C%D7%99_%D7%97%D7%99%D7%99%D7%9D",
+       "runs": [
+        {
+         "text": "פקודת מחלות בעלי חיים, 1945"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "runs": [
+        {
+         "text": "פקודת מסי ממשלה ומסי עיריה (פטורין), 1938"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94",
+       "runs": [
+        {
+         "text": "פקודת המשטרה"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "runs": [
+        {
+         "text": "פקודת הנישואין והגרושין (רישום)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "runs": [
+        {
+         "text": "פקודת העדות הדתיות (המרה)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A1%D7%93%D7%A8_%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%91%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F",
+       "runs": [
+        {
+         "text": "פקודת הקרקעות (סידור זכות הקנין)"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום י' בניסן תשכ\"ד (23 במרס 1963).",
+ "signatures": [
+  "לוי אשכול, ראש הממשלה",
+  "שניאור זלמן שזר, נשיא המדינה"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשכ\"ד, 80",
+   "title": "חוק העברת סמכויות (ממונים על מחוזות ופקידי מחוז)",
+   "url": "https://fs.knesset.gov.il/5/law/5_lsr_210391.pdf"
+  },
+  {
+   "citation": "תשל\"ג, 49",
+   "title": "תיקון לפקודת המסים (גביה)",
+   "url": "https://fs.knesset.gov.il/7/law/7_lsr_208909.pdf"
+  }
+ ],
+ "schema_version": 1
+}

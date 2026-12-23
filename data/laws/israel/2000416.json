@@ -51,7 +51,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+       "law": "2000613",
        "runs": [
         {
          "text": "חוק התכנון והבנייה, התשכ\"ה-1965"
@@ -712,7 +712,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+       "law": "2000613",
+       "section": "section-143",
        "runs": [
         {
          "text": "סעיף 143 לחוק התכנון והבנייה"
@@ -733,7 +734,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+       "law": "2000613",
        "runs": [
         {
          "text": "סימן ז' לפרק ג' לחוק התכנון והבנייה"
@@ -754,7 +755,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+       "law": "2000613",
        "runs": [
         {
          "text": "פרק ד' לחוק התכנון והבנייה"
@@ -1753,7 +1754,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+       "law": "2000613",
        "runs": [
         {
          "text": "חוק התכנון והבנייה"
@@ -1908,7 +1909,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%93%D7%99%D7%99%D7%A8",
+       "law": "2000230",
+       "section": "section-33",
        "runs": [
         {
          "text": "סעיף 33 לחוק הגנת הדייר [נוסח משולב], תשל\"ב-1972"
@@ -2684,7 +2686,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+         "law": "2000613",
          "runs": [
           {
            "text": "חוק התכנון והבנייה"
@@ -2979,7 +2981,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+         "law": "2000613",
          "runs": [
           {
            "text": "חוק התכנון והבנייה"
@@ -3262,7 +3264,7 @@
         },
         {
          "kind": "link",
-         "law": "2000255",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A1%D7%93%D7%A8%D7%99%D7%9D_%D7%91%D7%9E%D7%A9%D7%A7_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%AA%D7%99%D7%A7%D7%95%D7%A0%D7%99_%D7%97%D7%A7%D7%99%D7%A7%D7%94)",
          "runs": [
           {
            "text": "בחוק הסדרים במשק המדינה (תיקוני חקיקה), התשמ״ט–1989"
@@ -3315,7 +3317,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+         "law": "2000613",
          "runs": [
           {
            "text": "חוק התכנון והבנייה"
@@ -3868,7 +3870,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+         "law": "2000613",
          "runs": [
           {
            "text": "חוק התכנון והבנייה"
@@ -3901,7 +3903,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A7%D7%A8%D7%99%D7%A0%D7%94_%D7%94%D7%91%D7%9C%D7%AA%D7%99_%D7%9E%D7%99%D7%99%D7%A0%D7%A0%D7%AA",
+         "law": "2000519",
          "runs": [
           {
            "text": "לחוק הקרינה הבלתי מייננת, התשס\"ו-2006"
@@ -4046,7 +4048,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+       "law": "2000613",
+       "section": "section-62א",
        "runs": [
         {
          "text": "בסעיף 62א(ח)(1) לחוק התכנון והבנייה"
@@ -4772,7 +4775,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+       "law": "2000613",
        "runs": [
         {
          "text": "בפרק ג' לחוק התכנון והבנייה"
@@ -5250,7 +5253,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%97%D7%99%D7%96%D7%95%D7%A7_%D7%91%D7%AA%D7%99%D7%9D_%D7%9E%D7%A9%D7%95%D7%AA%D7%A4%D7%99%D7%9D_%D7%9E%D7%A4%D7%A0%D7%99_%D7%A8%D7%A2%D7%99%D7%93%D7%95%D7%AA_%D7%90%D7%93%D7%9E%D7%94)",
+       "law": "2000415",
        "runs": [
         {
          "text": "חוק המקרקעין (חיזוק בתים משותפים מפני רעידות אדמה), התשס״ח–2008"
@@ -7251,7 +7254,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+         "law": "2000613",
          "runs": [
           {
            "text": "חוק התכנון והבנייה"
@@ -8031,7 +8034,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+       "law": "2000613",
        "runs": [
         {
          "text": "חוק התכנון והבנייה"

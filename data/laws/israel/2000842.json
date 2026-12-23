@@ -1,0 +1,881 @@
+{
+ "id": "2000842",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "פקודת בתי-המשפט, 1940",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%91%D7%AA%D7%99_%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+  "revision": "2972484",
+  "revised_at": "2026-01-02T12:20:19Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "147254"
+ },
+ "preamble": [
+  {
+   "kind": "paragraph",
+   "runs": [
+    {
+     "text": "הנציב העליון לפלשתינה (א\"י) מחוקק בזה בעצתה של המועצה הפלשתינאית (א\"י) לאמור:-"
+    }
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "runs": [
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "מכוח האמור "
+      },
+      {
+       "runs": [
+        {
+         "text": "בסעיפים 14"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "kind": "link",
+       "law": "2000953",
+       "runs": [
+        {
+         "text": "ו-15 לפקודת סדרי השלטון והמשפט, תש\"ח-1948"
+        }
+       ]
+      },
+      {
+       "text": ", כל סמכות שהיתה נתונה על פי החוק בידי הנציב העליון תהא נתונה לממשלה, וכל מקום בו נאמר בחוק \"פלשתינה (א\"י)\" ייקרא מעתה \"ישראל\". פורסמה הודעה על הענקת סמכויות הנציב העליון לשר המשפטים (ע\"ר תש\"ח, 22). לפי "
+      },
+      {
+       "kind": "link",
+       "url": "https://fs.knesset.gov.il/0/law/0_lsr_312680.pdf",
+       "runs": [
+        {
+         "text": "סעיף 8 לפקודת בתי משפט (הוראות מעבר), תש\"ח-1948"
+        }
+       ]
+      },
+      {
+       "text": ", בית המשפט לקרקעות בטל וכל סמכות שניתנה לבית המשפט לקרקעות תהא נתונה מעתה לבית המשפט המחוזי. לפי "
+      },
+      {
+       "kind": "link",
+       "law": "2000140",
+       "section": "section-107",
+       "runs": [
+        {
+         "text": "סעיף 10(א) לפקודת בתי משפט (הוראות מעבר), תש\"ח-1948 וסעיף 45(א) לחוק בתי המשפט, תשי\"ז-1957"
+        }
+       ]
+      },
+      {
+       "text": ", כל סמכות מינהלית וכל סמכות להתקין תקנות סדרי דין שהוענקו לזקן השופטים, נתונות לשר המשפטים. "
+      },
+      {
+       "kind": "link",
+       "url": "https://fs.knesset.gov.il/3/law/3_lsr_208115.pdf",
+       "runs": [
+        {
+         "text": "סעיף 48 לחוק בתי המשפט, תשי\"ז-1957"
+        }
+       ]
+      },
+      {
+       "text": " ביטל את מרבית הפקודה."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "amended_by": "תשי\"ז",
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "amended_by": "תש\"ח-3, תשי\"ז",
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "amended_by": "1942, 1942-2, 1948, תש\"ח-3, תשי\"ז",
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "amended_by": "תש\"ח-3, תשי\"ז",
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "amended_by": "1942, 1942-2, 1946, 1948, תש\"ח-3, תשי\"ז",
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "amended_by": "תשי\"ב, תשי\"ז",
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7.",
+   "amended_by": "תשי\"ז",
+   "anchor": "section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "8.",
+   "amended_by": "תש\"ח-3, תשי\"ז",
+   "anchor": "section-8",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "9.",
+   "title": [
+    {
+     "text": "בית-המשפט המיוחד עפ\"י "
+    },
+    {
+     "runs": [
+      {
+       "text": "סעיף 55 מדבר המלך במועצה על ארץ-ישראל, 1922"
+      }
+     ]
+    }
+   ],
+   "amended_by": "1948, תש\"ח",
+   "anchor": "section-9",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(1)",
+     "runs": [
+      {
+       "text": "בית-המשפט המיוחד הנזכר "
+      },
+      {
+       "runs": [
+        {
+         "text": "בסעיף 55 מדבר המלך במועצה על ארץ-ישראל, 1922"
+        }
+       ]
+      },
+      {
+       "text": ", יהא מורכב משני שופטים של בית המשפט העליון ומהנשיא של בית הדין הגבוה ביותר בישראל של כל עדה דתית אשר לפי טענת צד מן הצדדים למשפט יש לו לאותו בית-דין השיפוט היחיד בדבר, או מדיין שימונה ע\"י אותו נשיא."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(2)",
+     "runs": [
+      {
+       "text": "השופט הראשון במעלה המשתתף במשפט ישמש נשיא בית המשפט המיוחד."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(3)",
+     "runs": [
+      {
+       "text": "אם הוזמן דיין המיצג בית-דין של עדה דתית לישיבת בית משפט מיוחד ולא בא בזמן ובמקום שנועד לבירור הענין, רשאי בית המשפט המיוחד לגשת לברור הענין בהעדרו."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "10.",
+   "amended_by": "1942, 1942-2, 1947, 1948, תש\"ח-2, תשי\"ז",
+   "anchor": "section-10",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "11.",
+   "amended_by": "תש\"ח-2, תש\"ח-3, תשי\"ז",
+   "anchor": "section-11",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "12.",
+   "amended_by": "1942, 1942-2, 1946, 1947, 1947-2, תש\"ח-2, תשי\"ז",
+   "anchor": "section-12",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "13.",
+   "amended_by": "תש\"ח, תש\"ח-2, תשי\"ז",
+   "anchor": "section-13",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "14.",
+   "amended_by": "1946, 1948, תש\"ח-3, תשי\"ז",
+   "anchor": "section-14",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "15.",
+   "amended_by": "1944, 1948, תש\"ח-2, תשי\"ז",
+   "anchor": "section-15",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "16.",
+   "amended_by": "תש\"ח, תש\"ח-2 תשי\"ז",
+   "anchor": "section-16",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "17.",
+   "amended_by": "תשי\"ז",
+   "anchor": "section-17",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "18.",
+   "amended_by": "תש\"ח, תשי\"ז",
+   "anchor": "section-18",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "19.",
+   "amended_by": "1943, תש\"ח, תשכ\"ז",
+   "anchor": "section-19",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "20.",
+   "amended_by": "תש\"ח-2, תשי\"ז",
+   "anchor": "section-20",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "21.",
+   "amended_by": "תש\"ח-3, תשי\"ז",
+   "anchor": "section-21",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "22.",
+   "amended_by": "1945, תש\"ח, תש\"ח-2, תשי\"ז",
+   "anchor": "section-22",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "23.",
+   "amended_by": "תש\"ח, תש\"ח-3, תשי\"ז",
+   "anchor": "section-23",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "24.",
+   "title": [
+    {
+     "text": "תקנות לבתי-דין של שבטים"
+    }
+   ],
+   "amended_by": "תש\"ח, תש\"ח-2, תשי\"ז",
+   "anchor": "section-24",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "רשאי שר המשפטים, לאחר שנמלך בדעת הממונה על מחוז הדרום "
+      },
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "[במקור: מושל מחוז עזה]"
+        }
+       ]
+      },
+      {
+       "text": ", להתקין תקנות הקובעות את הפרוצדורה של בית הדין של השבטים ואת המסים שישולמו בעד משפטים המתנהלים בהם."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "פורסמו "
+        },
+        {
+         "runs": [
+          {
+           "text": "תקנות בתי המשפט השבטיים, 1937"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "25.",
+   "amended_by": "תש\"ח, תשי\"ז",
+   "anchor": "section-25",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "26.",
+   "amended_by": "תשי\"ז",
+   "anchor": "section-26",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "27.",
+   "amended_by": "תשי\"ז",
+   "anchor": "section-27",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטל)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "התוספת הראשונה "
+    },
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "(בוטלה)"
+      }
+     ]
+    }
+   ],
+   "amended_by": "תשי\"ז",
+   "level": 1,
+   "anchor": "part-1"
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "התוספת השניה "
+    },
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "(בוטלה)"
+      }
+     ]
+    }
+   ],
+   "amended_by": "תשי\"ז",
+   "level": 1,
+   "anchor": "part-2"
+  }
+ ],
+ "adopted": "22 ביולי, 1940.",
+ "signatures": [
+  "הרולד מק-מיכאל, נציב עליון."
+ ],
+ "history": [
+  {
+   "citation": "חא\"י כרך א' פרק כ\"ח, עמ' 372",
+   "title": "פקודת בתי המשפט",
+   "url": "https://fs.knesset.gov.il/0/law/0_lsr_563260.pdf"
+  },
+  {
+   "citation": "ע\"ר 1937, תוס' 1, 27",
+   "title": "פקודת ההוצאה המתוקנת של החוקים (תקונים)",
+   "url": "https://fs.knesset.gov.il/0/law/0_lsr_561094.pdf"
+  },
+  {
+   "citation": "1939, תוס' 1, 93",
+   "title": "תקון"
+  },
+  {
+   "citation": "ע\"ר 1940, תוס' 1, 155",
+   "title": "פקודת בתי המשפט",
+   "url": "https://fs.knesset.gov.il/0/law/0_lsr_561629.pdf"
+  },
+  {
+   "citation": "1942, תוס' 2, 891",
+   "title": "תקנות ההגנה (בתי-משפט)"
+  },
+  {
+   "citation": "975",
+   "title": "תקנות ההגנה (בתי משפט) (מס' 2)"
+  },
+  {
+   "citation": "1943, תוס' 1, 12",
+   "title": "תקון"
+  },
+  {
+   "citation": "1944, תוס' 1, 32",
+   "title": "תיקון"
+  },
+  {
+   "citation": "1945, תוס' 1, 137",
+   "title": "תיקון"
+  },
+  {
+   "citation": "1946, תוס' 1, 93",
+   "title": "תיקון"
+  },
+  {
+   "citation": "1947, תוס' 1, 223",
+   "title": "תיקון"
+  },
+  {
+   "citation": "244",
+   "title": "תיקון מס' 2"
+  },
+  {
+   "citation": "1948, תוס' 2, 393 {{מוקטן|(א)}}",
+   "title": "צו בתי משפט"
+  },
+  {
+   "citation": "ע\"ר תש\"ח, תוס' א', 1",
+   "title": "פקודת סדרי השלטון והמשפט",
+   "url": "https://fs.knesset.gov.il/0/law/0_lsr_312670.pdf"
+  },
+  {
+   "citation": "ע\"ר תש\"ח, 17",
+   "title": "פקודת בתי משפט (הוראות מעבר)",
+   "url": "https://fs.knesset.gov.il/0/law/0_lsr_312680.pdf"
+  },
+  {
+   "citation": "ע\"ר תש\"ח, 31",
+   "title": "תיקון לפקודת בתי משפט (הוראות מעבר)",
+   "url": "https://fs.knesset.gov.il/0/law/0_lsr_312684.pdf"
+  },
+  {
+   "citation": "ע\"ר תש\"ח, 22",
+   "title": "הודעה בדבר סמכויות השרים"
+  },
+  {
+   "citation": "ס\"ח תשי\"ב, 232",
+   "title": "חוק בית המשפט לימאות",
+   "url": "https://fs.knesset.gov.il/2/law/2_lsr_208141.pdf"
+  },
+  {
+   "citation": "תשי\"ז, 154",
+   "title": "חוק בתי המשפט",
+   "url": "https://fs.knesset.gov.il/3/law/3_lsr_208115.pdf"
+  },
+  {
+   "citation": "תשכ\"ז, 128",
+   "title": "חוק ההוצאה לפועל",
+   "url": "https://fs.knesset.gov.il/6/law/6_lsr_208253.pdf"
+  }
+ ],
+ "pending": [
+  {
+   "citation": "1953-08-28",
+   "title": "חוק השופטים, התשי\"ג-1953"
+  },
+  {
+   "citation": "1954-02-16",
+   "title": "חוק לתיקון פקודת בתי המשפט, התשי\"ד-1954"
+  }
+ ],
+ "schema_version": 1
+}

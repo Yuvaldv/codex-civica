@@ -344,7 +344,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+         "law": "2000140",
          "runs": [
           {
            "text": "חוק בתי המשפט [נוסח משולב], התשמ\"ד-1984"
@@ -763,7 +763,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%91%D7%AA%D7%99_%D7%94%D7%A1%D7%95%D7%94%D7%A8",
+       "law": "2000845",
        "runs": [
         {
          "text": "פקודת בתי הסוהר [נוסח חדש], התשל\"ב-1971"
@@ -1126,7 +1126,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%91%D7%AA%D7%99_%D7%94%D7%A1%D7%95%D7%94%D7%A8",
+         "law": "2000845",
          "runs": [
           {
            "text": "בפקודת בתי הסוהר [נוסח חדש], התשל\"ב-1971"
@@ -1191,7 +1191,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+         "law": "2000140",
          "runs": [
           {
            "text": "בחוק בתי המשפט [נוסח משולב], התשמ\"ד-1984"
@@ -1581,7 +1581,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%90%D7%99%D7%A1%D7%95%D7%A8_%D7%94%D7%9C%D7%91%D7%A0%D7%AA_%D7%94%D7%95%D7%9F",
+       "law": "2000084",
+       "section": "section-7",
        "runs": [
         {
          "text": "בסעיף 7(א)(1)(א) לחוק איסור הלבנת הון, התש\"ס-2000"
@@ -1751,7 +1752,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%9E%D7%A9%D7%95%D7%AA%D7%A4%D7%95%D7%AA_%D7%91%D7%A0%D7%90%D7%9E%D7%A0%D7%95%D7%AA",
+       "law": "2000601",
+       "section": "section-64",
        "runs": [
         {
          "text": "בסעיף 64 לחוק השקעות משותפות בנאמנות, התשנ\"ד-1994"

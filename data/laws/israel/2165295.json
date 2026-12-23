@@ -51,7 +51,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA",
+       "law": "2000234",
        "runs": [
         {
          "text": "בחוק הגנת הפרטיות"
@@ -117,7 +117,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA_(%D7%A8%D7%99%D7%A9%D7%95%D7%99)",
+       "law": "2000204",
        "runs": [
         {
          "text": "בחוק הבנקאות (רישוי)"
@@ -209,7 +209,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA_(%D7%A8%D7%99%D7%A9%D7%95%D7%99)",
+       "law": "2000204",
+       "section": "section-36ט",
        "runs": [
         {
          "text": "בסעיף 36ט לחוק הבנקאות (רישוי)"
@@ -221,7 +222,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA_(%D7%A8%D7%99%D7%A9%D7%95%D7%99)",
+       "law": "2000204",
        "runs": [
         {
          "text": "בחוק הבנקאות (רישוי)"
@@ -401,7 +402,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA",
+         "law": "2000851",
+         "section": "section-5",
          "runs": [
           {
            "text": "סעיף 5(ג1) לפקודת הבנקאות"
@@ -907,7 +909,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA_(%D7%A8%D7%99%D7%A9%D7%95%D7%99)",
+       "law": "2000204",
        "runs": [
         {
          "text": "חוק הבנקאות (רישוי), התשמ\"א-1981"
@@ -947,7 +949,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA",
+       "law": "2000234",
        "runs": [
         {
          "text": "חוק הגנת הפרטיות, התשמ\"א-1981"
@@ -1047,7 +1049,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
        "runs": [
         {
          "text": "חוק העונשין, התשל\"ז-1977"
@@ -1087,7 +1089,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D_%D7%A4%D7%99%D7%A0%D7%A0%D7%A1%D7%99%D7%99%D7%9D_(%D7%A7%D7%95%D7%A4%D7%95%D7%AA_%D7%92%D7%9E%D7%9C)",
+       "law": "2000505",
        "runs": [
         {
          "text": "חוק הפיקוח על שירותים פיננסיים (קופות גמל), התשס\"ה-2005"
@@ -1747,7 +1749,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA",
+       "law": "2000851",
+       "section": "section-5",
        "runs": [
         {
          "text": "סעיף 5 לפקודת הבנקאות"
@@ -2014,7 +2017,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA",
+       "law": "2000851",
        "runs": [
         {
          "text": "פקודת הבנקאות, 1941"
@@ -2127,7 +2130,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA_(%D7%A8%D7%99%D7%A9%D7%95%D7%99)",
+       "law": "2000204",
        "runs": [
         {
          "text": "בחוק הבנקאות (רישוי)"
@@ -4918,7 +4921,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA",
+       "law": "2000234",
+       "section": "section-36",
        "runs": [
         {
          "text": "סעיף 36 לחוק הגנת הפרטיות"
@@ -4942,7 +4946,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA",
+       "law": "2000234",
        "runs": [
         {
          "text": "בחוק הגנת הפרטיות"
@@ -6132,7 +6136,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA_(%D7%A8%D7%99%D7%A9%D7%95%D7%99)",
+         "law": "2000204",
          "runs": [
           {
            "text": "בחוק הבנקאות (רישוי)"
@@ -7022,7 +7026,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA",
+       "law": "2000851",
+       "section": "section-14ט",
        "runs": [
         {
          "text": "סעיפים 14ט עד 14טו לפקודת הבנקאות"
@@ -7625,7 +7630,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
+       "section": "section-61",
        "runs": [
         {
          "text": "בסעיף 61(א)(4) לחוק העונשין"
@@ -7733,7 +7739,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
+       "section": "section-61",
        "runs": [
         {
          "text": "בסעיף 61(א)(4) לחוק העונשין"
@@ -8392,7 +8399,7 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+           "law": "2000479",
            "runs": [
             {
              "text": "ו-425 לחוק העונשין"
@@ -8423,7 +8430,7 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%90%D7%99%D7%A1%D7%95%D7%A8_%D7%94%D7%9C%D7%91%D7%A0%D7%AA_%D7%94%D7%95%D7%9F",
+           "law": "2000084",
            "runs": [
             {
              "text": "ו-4 לחוק איסור הלבנת הון, התש\"ס-2000"
@@ -8484,7 +8491,7 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+           "law": "2000479",
            "runs": [
             {
              "text": "או 246 לחוק העונשין"
@@ -11725,7 +11732,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA_(%D7%A8%D7%99%D7%A9%D7%95%D7%99)",
+       "law": "2000204",
+       "section": "section-11ב",
        "runs": [
         {
          "text": "בסעיף 11ב לחוק הבנקאות (רישוי)"
@@ -11753,7 +11761,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA_(%D7%A8%D7%99%D7%A9%D7%95%D7%99)",
+       "law": "2000204",
+       "section": "section-11ב",
        "runs": [
         {
          "text": "בסעיף 11ב(א) לחוק הבנקאות (רישוי)"

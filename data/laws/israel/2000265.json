@@ -1,0 +1,792 @@
+{
+ "id": "2000265",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק הסדרים במשק המדינה (תיקוני חקיקה להשגת יעדי התקציב), התשנ\"ו-1995",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A1%D7%93%D7%A8%D7%99%D7%9D_%D7%91%D7%9E%D7%A9%D7%A7_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%AA%D7%99%D7%A7%D7%95%D7%A0%D7%99_%D7%97%D7%A7%D7%99%D7%A7%D7%94_%D7%9C%D7%94%D7%A9%D7%92%D7%AA_%D7%99%D7%A2%D7%93%D7%99_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91)_(1996)",
+  "revision": "2959416",
+  "revised_at": "2025-09-28T10:26:08Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "159527"
+ },
+ "body": [
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק א': מטרת החוק"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-1"
+  },
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "מטרה"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "חוק זה בא לתקן חוקים שונים, לדחות תחילתם של חוקים או להאריך את תוקפם ולקבוע הוראת נוספות, במטרה לאפשר השגת יעדי התקציב ועמידה במגבלות הגרעון לשנת הכספים 1996, והשגת יעדי המדיניות הכלכלית."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ב': ארנונה"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-2"
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1%D7%99_%D7%94%D7%A2%D7%99%D7%A8%D7%99%D7%94_%D7%95%D7%9E%D7%A1%D7%99_%D7%94%D7%9E%D7%9E%D7%A9%D7%9C%D7%94_(%D7%A4%D7%98%D7%95%D7%A8%D7%99%D7%9F)",
+         "runs": [
+          {
+           "text": "בחוק לתיקון פקודת מסי העיריה ומס הממשלה (פטורין) (מס' 6), התשנ\"ב-1992"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "runs": [
+          {
+           "text": "בחוק הסדרים במשק המדינה (תיקוני חקיקה), התשנ\"ה-1995"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000907",
+         "runs": [
+          {
+           "text": "בפקודת העיריות [נוסח חדש]"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "title": [
+    {
+     "text": "תחולה על מועצות מקומיות"
+    }
+   ],
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "הוראות "
+      },
+      {
+       "kind": "link",
+       "section": "section-4",
+       "runs": [
+        {
+         "text": "סעיף 4(2)"
+        }
+       ]
+      },
+      {
+       "text": " יחולו גם על מועצות מקומיות, "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A6%D7%95_%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%95%D7%AA_%D7%94%D7%9E%D7%A7%D7%95%D7%9E%D7%99%D7%95%D7%AA",
+       "runs": [
+        {
+         "text": "וצו המועצות המקומיות (א), התשי\"א-1950"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A6%D7%95_%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%95%D7%AA_%D7%94%D7%9E%D7%A7%D7%95%D7%9E%D7%99%D7%95%D7%AA_(%D7%91)",
+       "runs": [
+        {
+         "text": "צו המועצות המקומיות (ב), התשי\"ג-1953"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A6%D7%95_%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%95%D7%AA_%D7%94%D7%9E%D7%A7%D7%95%D7%9E%D7%99%D7%95%D7%AA_(%D7%9E%D7%95%D7%A2%D7%A6%D7%95%D7%AA_%D7%90%D7%96%D7%95%D7%A8%D7%99%D7%95%D7%AA)",
+       "runs": [
+        {
+         "text": "וצו המועצות המקומיות (מועצות אזוריות), התשי\"ח-1958"
+        }
+       ]
+      },
+      {
+       "text": ", יתוקנו בהתאם."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "runs": [
+          {
+           "text": "בחוק הסדרים במשק המדינה (תיקוני חקיקה להשגת יעדי התקציב), התשנ\"ג-1993"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7.",
+   "title": [
+    {
+     "text": "תוקף תקנות וצווי ארנונה"
+    }
+   ],
+   "amended_by": "תשנ\"ו",
+   "anchor": "section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "על אף הוראת "
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיף 9(ב) לחוק הסדרים במשק המדינה (תיקוני חקיקה להשגת יעדי התקציב), התשנ\"ג-1992"
+        }
+       ]
+      },
+      {
+       "text": ", לא ייגרע מתוקפן של תקנות הסדרים במשק המדינה (ארנונה כללית ברשויות המקומיות בשנת 1996), התשנ\"ו-1995, והתיקונים לתקנות אלה (להלן - תקנות הארנונה) בשל האיחור שבהתקנתן בלבד."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "על אף האמור בכל דין, רשאית מועצת רשות מקומית לקבל החלטה בדבר הטלת ארנונה לשנת הכספים 1996, או לתקן החלטה שקיבלה, ככל שיידרש להתאמתה לתקנות הארנונה, עד ליום ט' באדר התשנ\"ו (29 בפברואר 1996); התקבלה החלטה כאמור, יהיה תחילת תוקפה ביום ט' בטבת התשנ\"ו (1 בינואר 1996)."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ג)",
+     "runs": [
+      {
+       "text": "החלטה כאמור בסעיף קטן (ב) תפורסם, על אף האמור בכל דין, לא יאוחר מיום ט' באדר התשנ\"ו (29 בפברואר 1996)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ג': מסים"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-3"
+  },
+  {
+   "kind": "section",
+   "number": "8.",
+   "amended_by": "תשנ\"ו-2",
+   "anchor": "section-8",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+         "runs": [
+          {
+           "text": "בפקודת מס הכנסה"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "9.",
+   "title": [
+    {
+     "text": "תחילה, תחולה והוראות מעבר"
+    }
+   ],
+   "anchor": "section-9",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "תחילתו של "
+      },
+      {
+       "kind": "link",
+       "section": "section-8",
+       "runs": [
+        {
+         "text": "סעיף 8"
+        }
+       ]
+      },
+      {
+       "text": ", למעט "
+      },
+      {
+       "runs": [
+        {
+         "text": "פסקאות (1), (2)(ג), (3), (4), (8) ו-(9) שבו"
+        }
+       ]
+      },
+      {
+       "text": ", ביום ט' בטבת התשנ\"ו (1 בינואר 1996)."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "תחילתו של "
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיף 8, פסקאות (1), (2)(ג), (3), (4), ו-(8)"
+        }
+       ]
+      },
+      {
+       "text": ", בשיעורים הקבועים בהן, בשנת המס 1998."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ג)(1)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+         "runs": [
+          {
+           "text": "בפקודת מס הכנסה"
+          }
+         ]
+        },
+        {
+         "text": " כהוראת שעה לשנת המס 1996."
+        }
+       ]
+      }
+     ],
+     "children": [
+      {
+       "kind": "paragraph",
+       "number": "(2)",
+       "runs": [
+        {
+         "kind": "note",
+         "runs": [
+          {
+           "text": "הנוסח שולב "
+          },
+          {
+           "kind": "link",
+           "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+           "runs": [
+            {
+             "text": "בפקודת מס הכנסה"
+            }
+           ]
+          },
+          {
+           "text": " כהוראת שעה לשנת המס 1997."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ד)",
+     "runs": [
+      {
+       "text": "תחולתו של "
+      },
+      {
+       "kind": "link",
+       "section": "section-8",
+       "runs": [
+        {
+         "text": "סעיף 8(9)"
+        }
+       ]
+      },
+      {
+       "text": " תהיה לגבי בן זוג רשום לשנת המס 1996 ואילך."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "10.",
+   "anchor": "section-10",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A1%D7%93%D7%A8%D7%99%D7%9D_%D7%91%D7%9E%D7%A9%D7%A7_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%AA%D7%99%D7%A7%D7%95%D7%A0%D7%99_%D7%97%D7%A7%D7%99%D7%A7%D7%94)",
+         "runs": [
+          {
+           "text": "בחוק הסדרים במשק המדינה (תיקוני חקיקה), התשמ\"ט-1989"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "11.",
+   "anchor": "section-11",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "runs": [
+          {
+           "text": "בחוק מס הכנסה (פטור ממס על הכנסה מהשכרת דירות מגורים) (הוראות שעה), התש\"ן-1990"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ד': תיקונים שונים"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-4"
+  },
+  {
+   "kind": "section",
+   "number": "12.",
+   "anchor": "section-12",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%A8%D7%99_%D7%95%D7%90%D7%96%D7%95%D7%A8%D7%99_%D7%A4%D7%99%D7%AA%D7%95%D7%97",
+         "runs": [
+          {
+           "text": "בחוק ערי ואזורי פיתוח, התשמ\"ח-1988"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "13.",
+   "anchor": "section-13",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000350",
+         "runs": [
+          {
+           "text": "בחוק המועצה לענף הלול (ייצור ושיווק), התשכ\"ד-1963"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "14.",
+   "anchor": "section-14",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A6%D7%99%D7%91%D7%95%D7%AA_%D7%9E%D7%97%D7%99%D7%A8%D7%99%D7%9D_%D7%91%D7%9E%D7%A6%D7%A8%D7%9B%D7%99%D7%9D_%D7%95%D7%91%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D_(%D7%94%D7%95%D7%A8%D7%90%D7%AA_%D7%A9%D7%A2%D7%94)",
+         "runs": [
+          {
+           "text": "בחוק יציבות מחירים במצרכים ובשירותים (הוראות שעה), התשמ\"ו-1985"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "15.",
+   "anchor": "section-15",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000444",
+         "runs": [
+          {
+           "text": "בחוק ההסדרים במגזר החקלאי המשפחתי, התשנ\"ב-1992"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "15א.",
+   "amended_by": "תשנ\"ו",
+   "anchor": "section-15א",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%A7%D7%A9%D7%95%D7%A8%D7%AA_(%D7%91%D7%96%D7%A7_%D7%95%D7%A9%D7%99%D7%93%D7%95%D7%A8%D7%99%D7%9D)",
+         "runs": [
+          {
+           "text": "בחוק הבזק, התשמ\"ב-1982"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "16.",
+   "title": [
+    {
+     "text": "תחילה"
+    }
+   ],
+   "anchor": "section-16",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "תחילתו של חוק זה, למעט "
+      },
+      {
+       "kind": "link",
+       "section": "section-13",
+       "runs": [
+        {
+         "text": "סעיף 13"
+        }
+       ]
+      },
+      {
+       "text": ", ביום ט' בטבת התשנ\"ו (1 בינואר 1996)."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "תחילתו של "
+      },
+      {
+       "kind": "link",
+       "section": "section-13",
+       "runs": [
+        {
+         "text": "סעיף 13"
+        }
+       ]
+      },
+      {
+       "text": " ביום י\"ד בתמוז התשנ\"ו (1 ביולי 1996)."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום ו' בטבת התשנ\"ו (30 באוקטובר 1995).",
+ "signatures": [
+  "שמעון פרס ראש הממשלה",
+  "אברהם (בייגה) שוחט שר האוצר",
+  "עזר ויצמן נשיא המדינה",
+  "שבח וייס יושב ראש הכנסת"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשנ\"ו, 22",
+   "title": "חוק הסדרים במשק המדינה (תיקוני חקיקה להשגת יעדי התקציב)",
+   "url": "https://fs.knesset.gov.il/13/law/13_lsr_211272.pdf"
+  },
+  {
+   "citation": "ס\"ח תשנ\"ו, 55",
+   "title": "תיקון",
+   "url": "https://fs.knesset.gov.il/13/law/13_lsr_211266.pdf"
+  },
+  {
+   "citation": "ס\"ח תשנ\"ו, 385",
+   "title": "ת\"ט",
+   "url": "https://fs.knesset.gov.il/14/law/14_lsr_ec_317856.pdf"
+  }
+ ],
+ "schema_version": 1
+}

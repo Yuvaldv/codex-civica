@@ -130,7 +130,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%97%D7%99%D7%A8%D7%95%D7%AA_%D7%9C%D7%9B%D7%A0%D7%A1%D7%AA",
+       "law": "2000191",
        "runs": [
         {
          "text": "בחוק הבחירות לכנסת"
@@ -150,7 +150,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%9E%D7%A9%D7%A4%D7%98_%D7%9C%D7%A2%D7%A0%D7%99%D7%A0%D7%99%D7%9D_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%99%D7%9D",
+       "law": "2000141",
        "runs": [
         {
          "text": "בחוק בתי משפט לעניינים מינהליים"
@@ -170,7 +170,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%9E%D7%A9%D7%A4%D7%98_%D7%9C%D7%A2%D7%A0%D7%99%D7%A0%D7%99%D7%9D_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%99%D7%9D",
+       "law": "2000141",
        "runs": [
         {
          "text": "חוק בתי משפט לעניינים מינהליים, התש״ס–2000"
@@ -190,7 +190,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%97%D7%99%D7%A8%D7%95%D7%AA_%D7%9C%D7%9B%D7%A0%D7%A1%D7%AA",
+       "law": "2000191",
        "runs": [
         {
          "text": "חוק הבחירות לכנסת [נוסח משולב], התשכ״ט–1969"
@@ -1362,7 +1362,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%97%D7%99%D7%A8%D7%95%D7%AA_%D7%9C%D7%9B%D7%A0%D7%A1%D7%AA",
+       "law": "2000191",
        "runs": [
         {
          "text": "בפרק ג׳ בחוק הבחירות לכנסת"
@@ -1804,7 +1804,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%97%D7%99%D7%A8%D7%95%D7%AA_%D7%9C%D7%9B%D7%A0%D7%A1%D7%AA",
+         "law": "2000191",
+         "section": "section-25",
          "runs": [
           {
            "text": "סעיף 25 לחוק הבחירות לכנסת"
@@ -1836,7 +1837,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA",
+       "law": "2000234",
        "runs": [
         {
          "text": "בחוק הגנת הפרטיות, התשמ\"א-1981"
@@ -3362,7 +3363,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%97%D7%99%D7%A8%D7%95%D7%AA_%D7%9C%D7%9B%D7%A0%D7%A1%D7%AA",
+       "law": "2000191",
+       "section": "section-11",
        "runs": [
         {
          "text": "בסעיף 11 לחוק הבחירות לכנסת"
@@ -3404,7 +3406,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%97%D7%99%D7%A8%D7%95%D7%AA_%D7%9C%D7%9B%D7%A0%D7%A1%D7%AA",
+       "law": "2000191",
+       "section": "section-70",
        "runs": [
         {
          "text": "סעיף 70(ב) לחוק הבחירות לכנסת"
@@ -3574,7 +3577,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%97%D7%99%D7%A8%D7%95%D7%AA_%D7%9C%D7%9B%D7%A0%D7%A1%D7%AA",
+       "law": "2000191",
        "runs": [
         {
          "text": "חוק הבחירות לכנסת"
@@ -4070,8 +4073,6 @@
        "text": "שמות הסיעות של הכנסת יהיו, לענין חוק זה, כפי שנקבעו לפי "
       },
       {
-       "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%97%D7%99%D7%A8%D7%95%D7%AA_%D7%9C%D7%9B%D7%A0%D7%A1%D7%AA",
        "runs": [
         {
          "text": "חוק הבחירות לכנסת, תשי\"ט-1959"
@@ -6371,7 +6372,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%97%D7%99%D7%A8%D7%95%D7%AA_%D7%9C%D7%9B%D7%A0%D7%A1%D7%AA",
+       "law": "2000191",
+       "section": "section-74",
        "runs": [
         {
          "text": "בסעיף 74(ב)(5) לחוק הבחירות לכנסת"
@@ -8673,7 +8675,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%91%D7%AA%D7%99_%D7%94%D7%A1%D7%95%D7%94%D7%A8",
+       "law": "2000845",
        "runs": [
         {
          "text": "בפקודת בתי הסוהר"
@@ -8713,7 +8715,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%91%D7%AA%D7%99_%D7%94%D7%A1%D7%95%D7%94%D7%A8",
+       "law": "2000845",
        "runs": [
         {
          "text": "בפקודת בתי הסוהר"
@@ -8741,7 +8743,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%91%D7%AA%D7%99_%D7%94%D7%A1%D7%95%D7%94%D7%A8",
+       "law": "2000845",
        "runs": [
         {
          "text": "פקודת בתי הסוהר [נוסח חדש], התשל״ב–1971"
@@ -9738,7 +9740,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%97%D7%99%D7%A8%D7%95%D7%AA_%D7%9C%D7%9B%D7%A0%D7%A1%D7%AA",
+       "law": "2000191",
+       "section": "section-116יב",
        "runs": [
         {
          "text": "בסעיף 116יב לחוק הבחירות לכנסת"
@@ -10335,7 +10338,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%97%D7%99%D7%A8%D7%95%D7%AA_%D7%9C%D7%9B%D7%A0%D7%A1%D7%AA",
+       "law": "2000191",
+       "section": "section-68ב",
        "runs": [
         {
          "text": "בסעיף 68ב לחוק הבחירות לכנסת"
@@ -10606,7 +10610,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%97%D7%99%D7%A8%D7%95%D7%AA_%D7%9C%D7%9B%D7%A0%D7%A1%D7%AA",
+       "law": "2000191",
        "runs": [
         {
          "text": "או 41 לחוק הבחירות לכנסת [נוסח משולב], התשכ\"ט-1969"
@@ -10664,7 +10668,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
+       "section": "section-61",
        "runs": [
         {
          "text": "בסעיף 61(א)(4) לחוק העונשין, התשל\"ז-1977"
@@ -11557,7 +11562,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%97%D7%99%D7%A8%D7%95%D7%AA_%D7%9C%D7%9B%D7%A0%D7%A1%D7%AA",
+       "law": "2000191",
+       "section": "section-136א",
        "runs": [
         {
          "text": "סעיף 136א לחוק הבחירות לכנסת"

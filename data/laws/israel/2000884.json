@@ -152,7 +152,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+       "law": "2000140",
+       "section": "section-107",
        "runs": [
         {
          "text": "סעיף 10(א) לפקודת בתי משפט (הוראות מעבר), תש\"ח-1948 וסעיף 45(א) לחוק בתי המשפט, תשי\"ז-1957"
@@ -6308,7 +6309,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
+       "section": "section-61",
        "runs": [
         {
          "text": "בסעיף 61(א)(4) לחוק העונשין, התשל\"ז-1977"
@@ -6347,7 +6349,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+         "law": "2000479",
+         "section": "section-63",
          "runs": [
           {
            "text": "סעיף 63 לחוק העונשין"
@@ -6391,7 +6394,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
+       "section": "section-61",
        "runs": [
         {
          "text": "בסעיף 61(א)(3) לחוק העונשין"
@@ -6447,7 +6451,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
+       "section": "section-61",
        "runs": [
         {
          "text": "בסעיף 61(א)(4) לחוק העונשין"
@@ -6471,7 +6476,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
+       "section": "section-61",
        "runs": [
         {
          "text": "בסעיף 61(א)(3) לחוק העונשין"
@@ -6548,7 +6554,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
+       "section": "section-61",
        "runs": [
         {
          "text": "בסעיף 61(א)(4) לחוק העונשין"
@@ -6590,7 +6597,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
        "runs": [
         {
          "text": "פרק ה' סימן ב', לחוק העונשין"
@@ -6955,7 +6962,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+         "law": "2000479",
+         "section": "section-384",
          "runs": [
           {
            "text": "סעיף 384 לחוק העונשין"
@@ -7022,7 +7030,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+         "law": "2000479",
+         "section": "section-384",
          "runs": [
           {
            "text": "סעיף 384 לחוק העונשין"
@@ -7455,7 +7464,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A0%D7%99%D7%A7%D7%95%D7%96_%D7%95%D7%94%D7%94%D7%92%D7%A0%D7%94_%D7%9E%D7%A4%D7%A0%D7%99_%D7%A9%D7%98%D7%A4%D7%95%D7%A0%D7%95%D7%AA",
+       "law": "2000437",
        "runs": [
         {
          "text": "חוק הניקוז וההגנה מפני שיטפונות, התשי\"ח-1957"
@@ -7475,7 +7484,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+       "law": "2000613",
        "runs": [
         {
          "text": "חוק התכנון והבנייה, התשכ\"ה-1965"
@@ -9917,7 +9926,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
+       "section": "section-61",
        "runs": [
         {
          "text": "בסעיף 61(א)(4) לחוק העונשין"
@@ -9980,7 +9990,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
+       "section": "section-61",
        "runs": [
         {
          "text": "בסעיף 61(א)(4) לחוק העונשין"

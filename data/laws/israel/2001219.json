@@ -163,7 +163,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
        "runs": [
         {
          "text": "חוק העונשין, התשל\"ז-1977"
@@ -203,7 +203,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%91%D7%AA%D7%99_%D7%94%D7%A1%D7%95%D7%94%D7%A8",
+       "law": "2000845",
        "runs": [
         {
          "text": "פקודת בתי הסוהר [נוסח חדש], התשל\"ב-1971"
@@ -223,7 +223,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%91%D7%97%D7%9F",
+       "law": "2000873",
        "runs": [
         {
          "text": "פקודת המבחן [נוסח חדש], התשכ\"ט-1969"
@@ -243,7 +243,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%91%D7%97%D7%9F",
+       "law": "2000873",
        "runs": [
         {
          "text": "בפרק ד' לפקודת המבחן"
@@ -367,7 +367,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%91%D7%AA%D7%99_%D7%94%D7%A1%D7%95%D7%94%D7%A8",
+         "law": "2000845",
          "runs": [
           {
            "text": "בפקודת בתי הסוהר"
@@ -729,7 +729,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+         "law": "2000479",
          "runs": [
           {
            "text": "סימן ב'1 בפרק ו' לחוק העונשין"
@@ -886,7 +886,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
+       "section": "section-77",
        "runs": [
         {
          "text": "סעיף 77 לחוק העונשין"
@@ -1085,7 +1086,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%91%D7%97%D7%9F",
+       "law": "2000873",
        "runs": [
         {
          "text": "פקודת המבחן"
@@ -1115,7 +1116,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%A0%D7%A4%D7%92%D7%A2%D7%99_%D7%A2%D7%91%D7%99%D7%A8%D7%94",
+       "law": "2000639",
+       "section": "section-19",
        "runs": [
         {
          "text": "סעיף 19 לחוק זכויות נפגעי עבירה, התשס\"א-2001"
@@ -2797,7 +2799,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+         "law": "2000479",
          "runs": [
           {
            "text": "סימן ב'1 בפרק ו לחוק העונשין"
@@ -3145,7 +3147,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+         "law": "2000479",
+         "section": "section-51י",
          "runs": [
           {
            "text": "סעיף 51י לחוק העונשין"
@@ -3167,7 +3170,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%91%D7%97%D7%9F",
+         "law": "2000873",
          "runs": [
           {
            "text": "או 17 לפקודת המבחן [נוסח חדש], התשכ\"ט-1969"
@@ -3179,7 +3182,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+         "law": "2000479",
+         "section": "section-71ד",
          "runs": [
           {
            "text": "סעיף 71ד לחוק העונשין"
@@ -3214,7 +3218,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
+       "section": "section-45",
        "runs": [
         {
          "text": "סעיף 45 לחוק העונשין"
@@ -3358,7 +3363,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+       "law": "2000140",
        "runs": [
         {
          "text": "ו־73ב לחוק בתי המשפט [נוסח משולב], התשמ\"ד-1984"
@@ -4307,7 +4312,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%91%D7%AA%D7%99_%D7%94%D7%A1%D7%95%D7%94%D7%A8",
+       "law": "2000845",
        "runs": [
         {
          "text": "בפקודת בתי הסוהר"
@@ -4760,7 +4765,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+         "law": "2000479",
          "runs": [
           {
            "text": "בחוק העונשין, התשל\"ז-1977"
@@ -4792,7 +4797,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%91%D7%AA%D7%99_%D7%94%D7%A1%D7%95%D7%94%D7%A8",
+         "law": "2000845",
          "runs": [
           {
            "text": "בפקודת בתי הסוהר [נוסח חדש], התשל\"ב-1971"
@@ -5227,7 +5232,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
+       "section": "section-49",
        "runs": [
         {
          "text": "סעיף 49(א) ו־(ב) לחוק העונשין"
@@ -5239,7 +5245,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%91%D7%AA%D7%99_%D7%94%D7%A1%D7%95%D7%94%D7%A8",
+       "law": "2000845",
+       "section": "section-28",
        "runs": [
         {
          "text": "וסעיף 28 לפקודת בתי הסוהר"
@@ -5272,7 +5279,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%91%D7%AA%D7%99_%D7%94%D7%A1%D7%95%D7%94%D7%A8",
+       "law": "2000845",
+       "section": "section-28",
        "runs": [
         {
          "text": "סעיף 28 לפקודת בתי הסוהר"
@@ -5325,7 +5333,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
        "runs": [
         {
          "text": "בתוספת הראשונה לחוק העונשין"
@@ -5457,7 +5465,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
        "runs": [
         {
          "text": "סימן י', בפרק ח' לחוק העונשין"
@@ -5484,7 +5492,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
        "runs": [
         {
          "text": "סימן ה' בפרק י' לחוק העונשין"

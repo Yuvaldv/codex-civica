@@ -2429,7 +2429,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+         "law": "2000479",
          "runs": [
           {
            "text": "ו-414 עד 438 לחוק העונשין, התשל\"ז-1977"
@@ -4992,7 +4992,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
        "runs": [
         {
          "text": "בחוק העונשין, התשל\"ז-1977"
@@ -6245,7 +6245,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000862",
        "runs": [
         {
          "text": "ו-373 עד 378 לפקודת החברות [נוסח חדש], התשמ\"ג-1983"
@@ -6493,7 +6493,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000862",
+       "section": "section-368",
        "runs": [
         {
          "text": "סעיף 368 לפקודת החברות"
@@ -6514,7 +6515,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000862",
+       "section": "section-369",
        "runs": [
         {
          "text": "סעיף 369 לפקודת החברות"
@@ -6535,7 +6537,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000862",
+       "section": "section-367",
        "runs": [
         {
          "text": "סעיף 367 לפקודת החברות"
@@ -6793,7 +6796,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000862",
        "runs": [
         {
          "text": "ו-369 לפקודת החברות"
@@ -6911,7 +6914,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
+       "section": "section-61",
        "runs": [
         {
          "text": "בסעיף 61(א)(2) לחוק העונשין, התשל\"ז-1977"

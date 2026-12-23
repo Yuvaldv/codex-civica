@@ -41,7 +41,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000862",
        "runs": [
         {
          "text": "פקודת החברות"
@@ -140,7 +140,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000862",
        "runs": [
         {
          "text": "פקודת החברות"
@@ -217,7 +217,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%9E%D7%A9%D7%95%D7%AA%D7%A4%D7%95%D7%AA_%D7%91%D7%A0%D7%90%D7%9E%D7%A0%D7%95%D7%AA",
+       "law": "2000601",
        "runs": [
         {
          "text": "חוק השקעות משותפות בנאמנות, התשנ״ד–1994"
@@ -306,7 +306,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA_(%D7%A8%D7%99%D7%A9%D7%95%D7%99)",
+         "law": "2000204",
          "runs": [
           {
            "text": "בחוק הבנקאות (רישוי), התשמ״א–1981"
@@ -398,7 +398,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D_%D7%A4%D7%99%D7%A0%D7%A0%D7%A1%D7%99%D7%99%D7%9D_(%D7%A7%D7%95%D7%A4%D7%95%D7%AA_%D7%92%D7%9E%D7%9C)",
+         "law": "2000505",
          "runs": [
           {
            "text": "בחוק הפיקוח על שירותים פיננסיים (קופות גמל), התשס״ה–2005"
@@ -419,7 +419,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%9E%D7%A9%D7%95%D7%AA%D7%A4%D7%95%D7%AA_%D7%91%D7%A0%D7%90%D7%9E%D7%A0%D7%95%D7%AA",
+         "law": "2000601",
          "runs": [
           {
            "text": "בחוק השקעות משותפות בנאמנות"
@@ -487,7 +487,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%9E%D7%A9%D7%95%D7%AA%D7%A4%D7%95%D7%AA_%D7%91%D7%A0%D7%90%D7%9E%D7%A0%D7%95%D7%AA",
+       "law": "2000601",
+       "section": "section-64",
        "runs": [
         {
          "text": "בסעיף 64(ב) לחוק השקעות משותפות בנאמנות"
@@ -604,7 +605,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%97%D7%91%D7%A8%D7%95%D7%AA",
+       "law": "2000862",
        "runs": [
         {
          "text": "פקודת החברות [נוסח חדש], התשמ״ג–1983"

@@ -40,7 +40,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA_(%D7%A8%D7%99%D7%A9%D7%95%D7%99)",
+       "law": "2000204",
        "runs": [
         {
          "text": "בחוק הבנקאות (רישוי)"
@@ -109,7 +109,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%9E%D7%A9%D7%95%D7%AA%D7%A4%D7%95%D7%AA_%D7%91%D7%A0%D7%90%D7%9E%D7%A0%D7%95%D7%AA",
+         "law": "2000601",
          "runs": [
           {
            "text": "בחוק השקעות משותפות בנאמנות, התשנ\"ד-1994"
@@ -149,7 +149,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA_(%D7%A8%D7%99%D7%A9%D7%95%D7%99)",
+         "law": "2000204",
          "runs": [
           {
            "text": "בחוק הבנקאות (רישוי)"
@@ -161,7 +161,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA_(%D7%A8%D7%99%D7%A9%D7%95%D7%99)",
+         "law": "2000204",
          "runs": [
           {
            "text": "בחוק הבנקאות (רישוי), התשמ\"א-1981"
@@ -214,7 +214,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA_(%D7%A8%D7%99%D7%A9%D7%95%D7%99)",
+       "law": "2000204",
        "runs": [
         {
          "text": "חוק הבנקאות (רישוי), התשמ\"א-1981"
@@ -340,7 +340,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA_(%D7%A8%D7%99%D7%A9%D7%95%D7%99)",
+         "law": "2000204",
+         "section": "section-4",
          "runs": [
           {
            "text": "סעיף 4(א)(2) לחוק הבנקאות (רישוי)"
@@ -401,7 +402,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%9E%D7%A9%D7%95%D7%AA%D7%A4%D7%95%D7%AA_%D7%91%D7%A0%D7%90%D7%9E%D7%A0%D7%95%D7%AA",
+         "law": "2000601",
+         "section": "section-113א",
          "runs": [
           {
            "text": "בסעיף 113א לחוק השקעות משותפות בנאמנות, התשנ\"ד-1994"

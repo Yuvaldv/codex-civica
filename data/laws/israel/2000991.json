@@ -190,7 +190,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA_(%D7%A8%D7%99%D7%A9%D7%95%D7%99)",
+       "law": "2000204",
        "runs": [
         {
          "text": "בחוק הבנקאות (רישוי), התשמ\"א-1981"
@@ -253,7 +253,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA",
+       "law": "2000851",
+       "section": "section-8יז",
        "runs": [
         {
          "text": "סעיפים 8יז עד 8כא לפקודת הבנקאות, 1941"
@@ -324,7 +325,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA_(%D7%A8%D7%99%D7%A9%D7%95%D7%99)",
+         "law": "2000204",
          "runs": [
           {
            "text": "בחוק הבנקאות (רישוי), התשמ\"א-1981"

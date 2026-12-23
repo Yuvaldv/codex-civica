@@ -195,7 +195,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
        "runs": [
         {
          "text": "חוק העונשין, התשל\"ז-1977"
@@ -327,7 +327,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A4%D7%A8%D7%95%D7%A6%D7%99%D7%93%D7%95%D7%A8%D7%94_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99%D7%AA_(%D7%A2%D7%93%D7%95%D7%AA)",
+       "law": "2000011",
        "runs": [
         {
          "text": "פקודת הפרוצדורה הפלילית (עדות), 1927"
@@ -443,7 +443,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A4%D7%A8%D7%95%D7%A6%D7%99%D7%93%D7%95%D7%A8%D7%94_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99%D7%AA_(%D7%A2%D7%93%D7%95%D7%AA)",
+       "law": "2000011",
        "runs": [
         {
          "text": "פקודת הפרוצדורה הפלילית (עדות)"
@@ -2583,7 +2583,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+         "law": "2000479",
+         "section": "section-338",
          "runs": [
           {
            "text": "סעיף 338(א)(1) לחוק העונשין"
@@ -3124,7 +3125,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
+       "section": "section-413יב",
        "runs": [
         {
          "text": "סעיף 413יב לחוק העונשין"
@@ -3148,7 +3150,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
        "runs": [
         {
          "text": "סעיף 35(א) לחוק האמור"
@@ -3190,7 +3192,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%A0%D7%A4%D7%92%D7%A2%D7%99_%D7%A2%D7%91%D7%99%D7%A8%D7%94",
+         "law": "2000639",
          "runs": [
           {
            "text": "בחוק זכויות נפגעי עבירה, התשס\"א-2001"
@@ -3511,7 +3513,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%A0%D7%A4%D7%92%D7%A2%D7%99_%D7%A2%D7%91%D7%99%D7%A8%D7%94",
+       "law": "2000639",
        "runs": [
         {
          "text": "בחוק זכויות נפגעי עבירה, התשס\"א-2001"
@@ -3775,7 +3777,7 @@
          "runs": [
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+           "law": "2000479",
            "runs": [
             {
              "text": "פרק ז' לחוק העונשין"
@@ -3816,7 +3818,7 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+           "law": "2000479",
            "runs": [
             {
              "text": "ו-351 לחוק העונשין"
@@ -4171,7 +4173,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%97%D7%99%D7%A8%D7%95%D7%AA_%D7%9C%D7%9B%D7%A0%D7%A1%D7%AA",
+       "law": "2000191",
+       "section": "section-15",
        "runs": [
         {
          "text": "סעיף 15 לחוק הבחירות לכנסת [נוסח משולב], התשכ\"ט-1969"
@@ -6602,7 +6605,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A4%D7%A8%D7%95%D7%A6%D7%99%D7%93%D7%95%D7%A8%D7%94_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99%D7%AA_(%D7%A2%D7%93%D7%95%D7%AA)",
+       "law": "2000011",
+       "section": "section-2",
        "runs": [
         {
          "text": "סעיף 2 לפקודת הפרוצדורה הפלילית (עדות)"
@@ -6623,7 +6627,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A4%D7%A8%D7%95%D7%A6%D7%99%D7%93%D7%95%D7%A8%D7%94_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99%D7%AA_(%D7%A2%D7%93%D7%95%D7%AA)",
+       "law": "2000011",
+       "section": "section-2",
        "runs": [
         {
          "text": "סעיף 2 לפקודת הפרוצדורה הפלילית (עדות)"
@@ -6653,7 +6658,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%90%D7%99%D7%A1%D7%95%D7%A8_%D7%94%D7%9C%D7%91%D7%A0%D7%AA_%D7%94%D7%95%D7%9F",
+       "law": "2000084",
+       "section": "section-29",
        "runs": [
         {
          "text": "בסעיף 29(א) לחוק איסור הלבנת הון, התש\"ס-2000"
@@ -6774,7 +6780,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%91%D7%AA%D7%99_%D7%94%D7%A1%D7%95%D7%94%D7%A8",
+       "law": "2000845",
        "runs": [
         {
          "text": "פקודת בתי הסוהר [נוסח חדש], התשל\"ב-1971"
@@ -7079,7 +7085,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
+       "section": "section-51יא",
        "runs": [
         {
          "text": "בסעיף 51יא לחוק העונשין"
@@ -7340,7 +7347,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%94%D7%A1%D7%93%D7%A8%D7%AA_%D7%94%D7%91%D7%98%D7%97%D7%95%D7%9F_%D7%91%D7%92%D7%95%D7%A4%D7%99%D7%9D_%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%99%D7%9D",
+       "law": "2000740",
        "runs": [
         {
          "text": "חוק להסדרת הביטחון בגופים ציבוריים, התשנ\"ח-1998"
@@ -7374,7 +7381,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%94%D7%A1%D7%93%D7%A8%D7%AA_%D7%94%D7%91%D7%98%D7%97%D7%95%D7%9F_%D7%91%D7%92%D7%95%D7%A4%D7%99%D7%9D_%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%99%D7%9D",
+       "law": "2000740",
        "runs": [
         {
          "text": "חוק להסדרת הביטחון בגופים ציבוריים"
@@ -7451,7 +7458,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+       "law": "2000140",
        "runs": [
         {
          "text": "חוק בתי המשפט [נוסח משולב], התשמ\"ד-1984"
@@ -7929,7 +7936,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9B%D7%9C%D7%99_%D7%94%D7%99%D7%A8%D7%99%D7%94",
+       "law": "2000706",
        "runs": [
         {
          "text": "חוק כלי הירייה, התש\"ט-1949"
@@ -7950,7 +7957,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%9E%D7%A8%D7%99_%D7%A0%D7%A4%D7%A5",
+       "law": "2000656",
        "runs": [
         {
          "text": "חוק חומרי נפץ"
@@ -7980,7 +7987,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%9E%D7%A8%D7%99_%D7%A0%D7%A4%D7%A5",
+         "law": "2000656",
          "runs": [
           {
            "text": "חוק חומרי נפץ, התשי\"ד-1954"
@@ -8012,7 +8019,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%9E%D7%A8%D7%99_%D7%A0%D7%A4%D7%A5",
+         "law": "2000656",
          "runs": [
           {
            "text": "חוק חומרי נפץ"
@@ -8059,7 +8066,7 @@
        "runs": [
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A1%D7%A2%D7%93_(%D7%A1%D7%93%D7%A8%D7%99_%D7%93%D7%99%D7%9F_%D7%91%D7%A2%D7%A0%D7%99%D7%A0%D7%99_%D7%A7%D7%98%D7%99%D7%A0%D7%99%D7%9D,_%D7%97%D7%95%D7%9C%D7%99_%D7%A0%D7%A4%D7%A9_%D7%95%D7%A0%D7%A2%D7%93%D7%A8%D7%99%D7%9D)",
+         "law": "2000462",
          "runs": [
           {
            "text": "חוק הסעד (סדרי דין בענייני קטינים, חולי נפש ונעדרים), התשט\"ו-1955"
@@ -8250,7 +8257,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA_(%D7%A8%D7%99%D7%A9%D7%95%D7%99)",
+       "law": "2000204",
        "runs": [
         {
          "text": "ו-36יג לחוק הבנקאות (רישוי), התשמ\"א-1981"
@@ -8304,7 +8311,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA",
+       "law": "2000851",
        "runs": [
         {
          "text": "ו-15ג(ב) לפקודת הבנקאות, 1941"
@@ -8392,7 +8399,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA_(%D7%A8%D7%99%D7%A9%D7%95%D7%99)",
+         "law": "2000204",
          "runs": [
           {
            "text": "ו-36יג לחוק הבנקאות (רישוי), התשמ\"א-1981"
@@ -8466,7 +8473,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%91%D7%A0%D7%A7%D7%90%D7%95%D7%AA",
+         "law": "2000851",
          "runs": [
           {
            "text": "ו-15ג(ב) לפקודת הבנקאות, 1941"
@@ -8575,7 +8582,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D_%D7%A4%D7%99%D7%A0%D7%A0%D7%A1%D7%99%D7%99%D7%9D_(%D7%A7%D7%95%D7%A4%D7%95%D7%AA_%D7%92%D7%9E%D7%9C)",
+       "law": "2000505",
        "runs": [
         {
          "text": "ו-10 לחוק הפיקוח על שירותים פיננסיים (קופות גמל), התשס\"ה-2005"
@@ -9012,7 +9019,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%9E%D7%A9%D7%95%D7%AA%D7%A4%D7%95%D7%AA_%D7%91%D7%A0%D7%90%D7%9E%D7%A0%D7%95%D7%AA",
+       "law": "2000601",
+       "section": "section-12א",
        "runs": [
         {
          "text": "סעיף 12א לחוק השקעות משותפות בנאמנות, התשנ\"ד-1994"
@@ -9293,7 +9301,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99",
+       "law": "2000198",
        "runs": [
         {
          "text": "ו-326א לחוק הביטוח הלאומי [נוסח משולב], התשנ\"ה-1995"
@@ -9770,7 +9778,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
        "runs": [
         {
          "text": "ו-414 עד 438 לחוק העונשין"
@@ -9842,7 +9850,7 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%90%D7%99%D7%A1%D7%95%D7%A8_%D7%94%D7%9C%D7%91%D7%A0%D7%AA_%D7%94%D7%95%D7%9F",
+       "law": "2000084",
        "runs": [
         {
          "text": "חוק איסור הלבנת הון"
@@ -10335,7 +10343,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%9E%D7%A8%D7%99_%D7%A0%D7%A4%D7%A5",
+       "law": "2000656",
        "runs": [
         {
          "text": "חוק חומרי נפץ"
@@ -10355,7 +10363,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%9E%D7%A8%D7%99_%D7%A0%D7%A4%D7%A5",
+       "law": "2000656",
        "runs": [
         {
          "text": "חוק חומרי נפץ, התשי\"ד-1954"
@@ -10387,7 +10395,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%9E%D7%A8%D7%99_%D7%A0%D7%A4%D7%A5",
+       "law": "2000656",
        "runs": [
         {
          "text": "חוק חומרי נפץ"

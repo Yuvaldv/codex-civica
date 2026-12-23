@@ -90,7 +90,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%91%D7%97%D7%9F",
+       "law": "2000873",
+       "section": "section-1",
        "runs": [
         {
          "text": "סעיף 1 לפקודת המבחן [נוסח חדש], התשכ\"ט-1969"
@@ -102,7 +103,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
+       "section": "section-71א",
        "runs": [
         {
          "text": "סעיף 71א(ב) לחוק העונשין, התשל\"ז-1977"
@@ -176,7 +178,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
        "runs": [
         {
          "text": "סימן ב1 בפרק ו' לחוק העונשין"
@@ -233,7 +235,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+         "law": "2000479",
          "runs": [
           {
            "text": "בסימן ה', בפרק י' לחוק העונשין"
@@ -352,7 +354,7 @@
        "runs": [
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A1%D7%A2%D7%93_(%D7%A1%D7%93%D7%A8%D7%99_%D7%93%D7%99%D7%9F_%D7%91%D7%A2%D7%A0%D7%99%D7%A0%D7%99_%D7%A7%D7%98%D7%99%D7%A0%D7%99%D7%9D,_%D7%97%D7%95%D7%9C%D7%99_%D7%A0%D7%A4%D7%A9_%D7%95%D7%A0%D7%A2%D7%93%D7%A8%D7%99%D7%9D)",
+         "law": "2000462",
          "runs": [
           {
            "text": "חוק הסעד (סדרי דין בענייני קטינים, חולי נפש ונעדרים), התשט\"ו-1955"

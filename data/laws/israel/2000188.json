@@ -938,7 +938,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
+       "section": "section-184",
        "runs": [
         {
          "text": "בסעיף 184 לחוק העונשין, התשל\"ז-1977"
@@ -2895,7 +2896,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A2%D7%95%D7%A0%D7%A9%D7%99%D7%9F",
+       "law": "2000479",
+       "section": "section-61",
        "runs": [
         {
          "text": "בסעיף 61(א)(2) לחוק העונשין, התשל\"ז-1977"
@@ -2950,7 +2952,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%97%D7%99%D7%A8%D7%95%D7%AA_%D7%9C%D7%9B%D7%A0%D7%A1%D7%AA",
+       "law": "2000191",
        "runs": [
         {
          "text": "פרק י״א לחוק הבחירות לכנסת [נוסח משולב], התשכ״ט–1969"
@@ -2987,7 +2989,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%97%D7%99%D7%A8%D7%95%D7%AA_%D7%9C%D7%9B%D7%A0%D7%A1%D7%AA",
+       "law": "2000191",
+       "section": "section-59",
        "runs": [
         {
          "text": "סעיף 59 לחוק הבחירות לכנסת [נוסח משולב], תשכ״ט–1969"
@@ -3242,7 +3245,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%97%D7%99%D7%A8%D7%95%D7%AA_%D7%9C%D7%9B%D7%A0%D7%A1%D7%AA",
+         "law": "2000191",
+         "section": "section-20",
          "runs": [
           {
            "text": "סעיף 20 לחוק הבחירות לכנסת [נוסח משולב], התשכ\"ט-1969"
@@ -3262,7 +3266,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+         "law": "2000140",
+         "section": "section-33",
          "runs": [
           {
            "text": "סעיף 33 לחוק בתי המשפט [נוסח משולב], התשמ\"ד-1984"
@@ -3442,7 +3447,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%94%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA",
+         "law": "2000234",
          "runs": [
           {
            "text": "חוק הגנת הפרטיות, התשמ\"א-1981"
@@ -3607,7 +3612,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%97%D7%99%D7%A8%D7%95%D7%AA_%D7%9C%D7%9B%D7%A0%D7%A1%D7%AA",
+       "law": "2000191",
+       "section": "section-57",
        "runs": [
         {
          "text": "בסעיף 57 לחוק הבחירות לכנסת [נוסח משולב], התשכ\"ט-1969"
@@ -3628,7 +3634,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+       "law": "2000140",
+       "section": "section-77א",
        "runs": [
         {
          "text": "סעיף 77א לחוק בתי המשפט [נוסח משולב], התשמ\"ד-1984"
@@ -3839,7 +3846,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%97%D7%99%D7%A8%D7%95%D7%AA_%D7%9C%D7%9B%D7%A0%D7%A1%D7%AA",
+       "law": "2000191",
+       "section": "section-137",
        "runs": [
         {
          "text": "סעיף 137 לחוק הבחירות לכנסת [נוסח משולב], תשכ\"ט-1969"

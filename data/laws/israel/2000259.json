@@ -1,0 +1,227 @@
+{
+ "id": "2000259",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק הסדרים במשק המדינה (תיקוני חקיקה), התשנ\"ב-1992",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A1%D7%93%D7%A8%D7%99%D7%9D_%D7%91%D7%9E%D7%A9%D7%A7_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%AA%D7%99%D7%A7%D7%95%D7%A0%D7%99_%D7%97%D7%A7%D7%99%D7%A7%D7%94)_(1992)",
+  "revision": "2934243",
+  "revised_at": "2025-05-27T15:30:46Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "174395"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "תיקון "
+    },
+    {
+     "kind": "link",
+     "law": "2000697",
+     "runs": [
+      {
+       "text": "חוק יסודות התקציב"
+      }
+     ]
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000697",
+         "runs": [
+          {
+           "text": "בחוק יסודות התקציב, התשמ\"ה-1985"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "תחולתו של סעיף קטן (א) על סכומי ההוצאה שבתקציב לשנת הכספים 1992 ואילך."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "תיקון "
+    },
+    {
+     "kind": "link",
+     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%A1_%D7%9E%D7%A7%D7%91%D7%99%D7%9C",
+     "runs": [
+      {
+       "text": "חוק מס מקביל"
+      }
+     ]
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%A1_%D7%9E%D7%A7%D7%91%D7%99%D7%9C",
+         "runs": [
+          {
+           "text": "בחוק מס מקביל, התשל\"ג-1973"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "תיקון "
+    },
+    {
+     "kind": "link",
+     "law": "2001059",
+     "runs": [
+      {
+       "text": "חוק מס הכנסה (תיאומים בשל אינפלציה)"
+      }
+     ]
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2001059",
+         "runs": [
+          {
+           "text": "בחוק מס הכנסה (תיאומים בשל אינפלציה), התשמ\"ה-1985"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "תיקון "
+    },
+    {
+     "kind": "link",
+     "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+     "runs": [
+      {
+       "text": "פקודת מס הכנסה"
+      }
+     ]
+    }
+   ],
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+         "runs": [
+          {
+           "text": "בפקודת מס הכנסה"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום י\"ח בטבת התשנ\"ב (25 בדצמבר 1991).",
+ "signatures": [
+  "יצחק שמיר ראש הממשלה",
+  "יצחק מודעי שר האוצר",
+  "חיים הרצוג נשיא המדינה",
+  "דב שילנסקי יושב ראש הכנסת"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשנ\"ב, 34",
+   "title": "חוק הסדרים במשק המדינה (תיקוני חקיקה)",
+   "url": "https://fs.knesset.gov.il/12/law/12_lsr_211707.pdf"
+  }
+ ],
+ "schema_version": 1
+}

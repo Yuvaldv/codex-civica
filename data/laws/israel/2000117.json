@@ -73,7 +73,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+       "law": "2000140",
        "runs": [
         {
          "text": "חוק בתי המשפט [נוסח משולב], התשמ\"ד-1984"
@@ -106,7 +106,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+       "law": "2000140",
+       "section": "section-7א",
        "runs": [
         {
          "text": "סעיף 7א לחוק בתי המשפט"
@@ -278,7 +279,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+       "law": "2000140",
+       "section": "section-13",
        "runs": [
         {
          "text": "סעיף 13(א)(1) לחוק בתי המשפט"
@@ -345,7 +347,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+       "law": "2000140",
        "runs": [
         {
          "text": "סעיף 13(א)(1), (ב) או (ג) לחוק בתי המשפט"
@@ -548,7 +550,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+       "law": "2000140",
        "runs": [
         {
          "text": "ו-46 לחוק בתי המשפט"
@@ -1233,7 +1235,8 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+       "law": "2000140",
+       "section": "section-21א",
        "runs": [
         {
          "text": "סעיפים 21א עד 21ח לחוק בתי המשפט"
@@ -1677,7 +1680,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+       "law": "2000140",
        "runs": [
         {
          "text": "ו-36 לחוק בתי המשפט"
@@ -1928,8 +1931,6 @@
          "text": "בכל ענין שמוענקת לבתי הדין האזוריים סמכות בו על פי התיקונים "
         },
         {
-         "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99",
          "runs": [
           {
            "text": "לחוק הביטוח הלאומי [נוסח משולב], התשכ\"ח-1968"
@@ -2323,7 +2324,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+       "law": "2000140",
        "runs": [
         {
          "text": "ו-105ג לחוק בתי המשפט"
@@ -2991,7 +2992,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+       "law": "2000140",
        "runs": [
         {
          "text": "ו-82א לחוק בתי המשפט"
@@ -3054,7 +3055,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+       "law": "2000140",
+       "section": "section-77א",
        "runs": [
         {
          "text": "סעיף 77א לחוק בתי המשפט"
@@ -3097,7 +3099,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+       "law": "2000140",
        "runs": [
         {
          "text": "פרק ג'1 לחוק בתי המשפט"
@@ -3427,7 +3429,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+         "law": "2000140",
          "runs": [
           {
            "text": "סעיף 70(ד1)(2)(א), (ה) או (ה1) לחוק בתי המשפט"
@@ -3439,7 +3441,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+         "law": "2000140",
+         "section": "section-70א",
          "runs": [
           {
            "text": "בסעיף 70א(א) ו-(ב) לחוק בתי המשפט"
@@ -3741,8 +3744,6 @@
          "text": "הנוסח שולב "
         },
         {
-         "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99",
          "runs": [
           {
            "text": "בחוק הביטוח הלאומי [נוסח משולב], תשכ\"ח-1968"
@@ -4192,8 +4193,6 @@
      "kind": "paragraph",
      "runs": [
       {
-       "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA_%D7%91%D7%A2%D7%91%D7%95%D7%93%D7%94",
        "runs": [
         {
          "text": "פקודת הבטיחות בעבודה, 1946"
@@ -4477,8 +4476,6 @@
      "kind": "paragraph",
      "runs": [
       {
-       "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99",
        "runs": [
         {
          "text": "חוק הביטוח הלאומי [נוסח משולב], תשכ\"ח-1967"
@@ -4851,7 +4848,8 @@
      "runs": [
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%94_%D7%A2%D7%9C_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_(%D7%97%D7%A9%D7%99%D7%A4%D7%AA_%D7%A2%D7%91%D7%99%D7%A8%D7%95%D7%AA_%D7%95%D7%A4%D7%92%D7%99%D7%A2%D7%94_%D7%91%D7%98%D7%95%D7%94%D7%A8_%D7%94%D7%9E%D7%99%D7%93%D7%95%D7%AA_%D7%90%D7%95_%D7%91%D7%9E%D7%A0%D7%94%D7%9C_%D7%94%D7%AA%D7%A7%D7%99%D7%9F)",
+       "law": "2000219",
+       "section": "section-5א",
        "runs": [
         {
          "text": "סעיף 5א לחוק הגנה על עובדים (חשיפת עבירות ופגיעה בטוהר המידות או במינהל התקין), התשנ\"ז-1997"
@@ -5041,7 +5039,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99",
+       "law": "2000198",
        "runs": [
         {
          "text": "חוק הביטוח הלאומי [נוסח משולב], התשנ\"ה-1995"
@@ -5062,7 +5060,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99",
+       "law": "2000198",
+       "section": "section-9",
        "runs": [
         {
          "text": "סעיף 9 לחוק הביטוח הלאומי"
@@ -5083,7 +5082,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99",
+       "law": "2000198",
+       "section": "section-123",
        "runs": [
         {
          "text": "סעיף 123 לחוק הביטוח הלאומי"
@@ -5104,7 +5104,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99",
+       "law": "2000198",
+       "section": "section-213",
        "runs": [
         {
          "text": "סעיף 213 לחוק הביטוח הלאומי"
@@ -5125,7 +5126,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99",
+       "law": "2000198",
+       "section": "section-222",
        "runs": [
         {
          "text": "סעיף 222(ד) לחוק הביטוח הלאומי"
@@ -5146,7 +5148,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99",
+       "law": "2000198",
+       "section": "section-230ב",
        "runs": [
         {
          "text": "סעיף 230ב לחוק הביטוח הלאומי"
@@ -5285,7 +5288,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%97%D7%9E%D7%A8%D7%99_%D7%A0%D7%A4%D7%A5",
+       "law": "2000656",
+       "section": "section-17",
        "runs": [
         {
          "text": "סעיף 17(ה) לחוק חומרי נפץ, התשי\"ד-1954"
