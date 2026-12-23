@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunksite=self.webpackChunksite||[]).push([["85349"],{68990(s){s.exports=JSON.parse('{"name":"docusaurus-plugin-content-docs","id":"israel-regulations"}')}}]);
