@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunksite=self.webpackChunksite||[]).push([["91505"],{85496(e){e.exports=JSON.parse('{"name":"docusaurus-plugin-content-docs","id":"israel-extension-orders"}')}}]);
