@@ -1,10 +1,10 @@
-import React, {useEffect, useState} from 'react';
+import React, {useEffect, useMemo, useState} from 'react';
 import Link from '@docusaurus/Link';
 import {useLocation} from '@docusaurus/router';
 import {collectionOf, countryForPath} from '../countryConfig';
 import {LawBadge} from './ForceStatus';
 import {
-  GROUPINGS, MUNICIPAL_GROUPINGS, REGULATION_GROUPINGS, groupLaws, lawPath, loadLaws, loadMunicipal, loadRegulations,
+  GROUPINGS, MUNICIPAL_GROUPINGS, REGULATION_GROUPINGS, groupLaws, lawPath, loadLaws, loadMunicipal, loadRegulations, matchText,
 } from '../lawIndex';
 
 // The sidebar. Its lists are loaded once and shared, instead of being repeated in every page.
@@ -36,7 +36,7 @@ export default function LawList({onNavigate}) {
       <Section title="תקנות" load={loadRegulations} groupings={REGULATION_GROUPINGS} store="regulation-group" {...section('regulations')}>
         {link('/regulations/israel', 'על אוסף התקנות')}
       </Section>
-      <Section title="מוניציפלי" load={loadMunicipal} groupings={MUNICIPAL_GROUPINGS} store="municipal-group" {...section('municipal')}>
+      <Section title="מוניציפלי" load={loadMunicipal} groupings={MUNICIPAL_GROUPINGS} store="municipal-group" find={{authority: 'מצא רשות', category: 'מצא נושא'}} {...section('municipal')}>
         {link('/municipal/israel', 'חיפוש וסינון חוקי עזר')}
       </Section>
     </li>
@@ -52,9 +52,10 @@ function Loaded({load, keep = all, children}) {
 }
 
 // The list is loaded, and its groups are drawn, only once the section is open.
-function Section({title, load, keep, open, groupings, store, current, onNavigate, children}) {
+function Section({title, load, keep, open, groupings, store, find, current, onNavigate, children}) {
   const [by, setBy] = useState(Object.keys(groupings)[0]);
   const [opened, setOpened] = useState(open);
+  const [query, setQuery] = useState('');
   useEffect(() => {
     try {
       const saved = localStorage.getItem(store);
@@ -64,6 +65,7 @@ function Section({title, load, keep, open, groupings, store, current, onNavigate
 
   const choose = value => {
     setBy(value);
+    setQuery('');
     try { localStorage.setItem(store, value); } catch {}
   };
 
@@ -80,17 +82,23 @@ function Section({title, load, keep, open, groupings, store, current, onNavigate
           {Object.entries(groupings).map(([key, label]) => <option key={key} value={key}>{label}</option>)}
         </select>
       </label>
+      {find?.[by] && (
+        <input type="search" className="law-list__find" aria-label={find[by]} placeholder={find[by]}
+          value={query} onChange={e => setQuery(e.target.value)} />
+      )}
       {(opened || open) && (
         <Loaded load={load} keep={keep}>
-          {laws => <Groups laws={laws} by={by} current={current} onNavigate={onNavigate} />}
+          {laws => <Groups laws={laws} by={by} query={query} current={current} onNavigate={onNavigate} />}
         </Loaded>
       )}
     </details>
   );
 }
 
-function Groups({laws, by, current, onNavigate}) {
-  const groups = groupLaws(laws, by);
+function Groups({laws, by, query, current, onNavigate}) {
+  const every = useMemo(() => groupLaws(laws, by), [laws, by]);
+  const groups = query?.trim() ? every.filter(([label]) => matchText(label, query)) : every;
+  if (laws.length && !groups.length) return <p className="law-list__by">לא נמצא</p>;
   return groups.map(([label, list]) => (
     <Group key={by + label} label={label} laws={list} current={current} onNavigate={onNavigate}
       open={groups.length === 1 || list.some(l => l.id === current)} />

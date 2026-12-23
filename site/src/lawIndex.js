@@ -55,10 +55,13 @@ export function groupLaws(laws, by) {
 export const lawPath = law => `/${law.municipal ? 'municipal' : law.regulation ? 'regulations' : 'laws'}/${law.country}/${law.id}`;
 
 // Vowel points and quote marks are dropped, so תשל"ז, תשל״ז and תשלז are one word.
+// A doubled yod or vav counts as one: קריית and קרית, תקווה and תקוה.
 export function words(text) {
   return text
     .toLowerCase()
     .replace(/[\u0591-\u05bd\u05bf-\u05c7"'`׳״”“’‘]/g, '')
+    .replace(/י{2,}/g, 'י')
+    .replace(/ו{2,}/g, 'ו')
     .split(/[^\p{L}\p{N}]+/u)
     .filter(Boolean);
 }
@@ -73,12 +76,26 @@ function matchWord(nameWord, wanted) {
   return 0;
 }
 
+// What people call a subject, when it is not the ministry's name for it.
+const ALSO = {
+  'בעלי חיים': 'כלבים חתולים',
+  'הוצאת אשפה': 'זבל פסולת',
+  'מודעות ושלטים': 'שילוט',
+  'חניה': 'חניית רכב',
+  'פתיחת בתי עסק וסגירתם': 'שעות פתיחה עסקים',
+  'שמירת הסדר והנקיון': 'ניקיון',
+};
+export const subjectText = category => `${category} ${ALSO[category] ?? ''}`;
+
+// A parking bylaw may not say "חניה", and one of a union of towns may not name the town.
+const lawText = law => (law.municipal ? `${law.name} ${subjectText(law.category)} ${law.authority}` : law.name);
+
 export function findByName(laws, query) {
   const wanted = words(query);
   if (!wanted.length) return [];
   const found = [];
   for (const law of laws) {
-    const name = (law.words ||= words(law.municipal ? `${law.name} ${law.category}` : law.name)); // a parking bylaw may not say "חניה"
+    const name = (law.words ||= words(lawText(law)));
     let score = 0;
     const all = wanted.every(w => {
       const best = Math.max(...name.map(n => matchWord(n, w)));
@@ -89,4 +106,12 @@ export function findByName(laws, query) {
     if (all) found.push({law, score: score - name.length / 10});
   }
   return found.sort((a, b) => b.score - a.score).map(f => f.law);
+}
+
+// Whether each word of the query begins a word of the text. Whole-word matches first.
+export function matchText(text, query) {
+  const own = words(text);
+  const wanted = words(query);
+  if (!wanted.length || !wanted.every(w => own.some(n => matchWord(n, w)))) return 0;
+  return 1 + (own[0].startsWith(wanted[0]) ? 1 : 0) + (wanted.every(w => own.includes(w)) ? 1 : 0);
 }

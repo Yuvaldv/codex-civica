@@ -1,6 +1,6 @@
 .filters {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+  display: flex;
+  flex-direction: column;
   gap: 0.75rem;
   padding: 1rem;
   border: 1px solid var(--ifm-toc-border-color);
@@ -15,10 +15,6 @@
   font-weight: 600;
 }
 
-.filters .name {
-  grid-column: 1 / -1;
-}
-
 .filters input,
 .filters select {
   width: 100%;
@@ -30,6 +26,112 @@
   color: inherit;
   font: inherit;
   font-weight: 400;
+}
+
+.filters summary {
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.finder {
+  position: relative;
+}
+
+.finder input {
+  margin-top: 0.25rem;
+  padding: 0.65rem 0.75rem;
+  font-size: 1rem;
+}
+
+.suggestions {
+  position: absolute;
+  inset-inline: 0;
+  top: 100%;
+  z-index: 5;
+  max-height: 24rem;
+  overflow-y: auto;
+  padding-block: 0.25rem;
+  border: 1px solid var(--ifm-color-emphasis-400);
+  border-radius: 4px;
+  background: var(--ifm-background-surface-color);
+  box-shadow: var(--ifm-global-shadow-md);
+}
+
+.kind {
+  padding: 0.4rem 0.75rem 0.1rem;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.option {
+  padding: 0.45rem 0.75rem;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+.option:hover,
+.option[aria-selected='true'] {
+  background: var(--ifm-color-emphasis-200);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+}
+
+.tag,
+.topic {
+  padding: 0.3rem 0.75rem;
+  border: 1px solid var(--ifm-color-emphasis-400);
+  border-radius: 999px;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.tag {
+  background: var(--ifm-color-emphasis-200);
+  font-weight: 600;
+}
+
+.topic:hover,
+.tag:hover {
+  border-color: var(--ifm-link-color);
+}
+
+.more {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.towns {
+  max-height: 20rem;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  overflow-y: auto;
+  columns: 9rem;
+  list-style: none;
+}
+
+.towns button {
+  padding: 0.25rem 0;
+  border: 0;
+  background: none;
+  color: var(--ifm-link-color);
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+
+.towns button[aria-pressed='true'] {
+  font-weight: 700;
 }
 
 .count {

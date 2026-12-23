@@ -181,6 +181,19 @@ html[dir='rtl'] .markdown ul {
   font-size: 0.85rem;
 }
 
+.law-list__find {
+  display: block;
+  width: calc(100% - 1.5rem);
+  margin: 0 0.75rem 0.5rem;
+  padding: 0.35rem 0.5rem;
+  border: 1px solid var(--ifm-color-emphasis-400);
+  border-radius: 4px;
+  background: var(--ifm-background-surface-color);
+  color: inherit;
+  font: inherit;
+  font-size: 0.85rem;
+}
+
 .law-list,
 .law-index {
   list-style: none;
