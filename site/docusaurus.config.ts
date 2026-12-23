@@ -4,7 +4,9 @@ import type * as Preset from '@docusaurus/preset-classic';
 import fs from 'fs';
 import path from 'path';
 import {describeLaw, describeRegulation} from './scripts/law-meta';
+import COUNTRIES from './src/countries.json';
 import crossLinks from './scripts/remark-cross-links';
+import bylawPages, {MOULD_ROUTE, bylawIds} from './scripts/bylaw-pages';
 import singleH1 from './scripts/remark-single-h1';
 import {remarkFutureNotes} from './scripts/future-notes';
 
@@ -18,11 +20,31 @@ const getLists = () => (lists ||= {
   regulations: generated('regulationIndex'),
 });
 
+const READY = COUNTRIES.filter(country => country.ready);
+const isDraft = (url: string) =>
+  COUNTRIES.some(({ready, pathPrefix}) => !ready && `${url}/`.includes(pathPrefix));
+
 function textDate(url: string): string | null {
-  const [, folder, id] = url.match(/\/((?:laws|regulations)\/israel)\/(\d+)$/) ?? [];
+  const [, folder, id] = url.match(/\/((?:laws|regulations|municipal)\/israel)\/(\d+)$/) ?? [];
   if (!id) return null;
   const text = fs.readFileSync(path.join(__dirname, '..', folder, `${id}.md`), 'utf8');
   return text.match(/^source_revised_at: "(\d{4}-\d\d-\d\d)/m)?.[1] ?? null;
+}
+
+// By default the minifier writes every Hebrew letter as \u05d0: six bytes in place of two,
+// which made the scripts of the law pages more than twice as big.
+function hebrewAsText() {
+  return {
+    name: 'hebrew-as-text',
+    configureWebpack(webpackConfig: any) {
+      for (const minimizer of webpackConfig.optimization?.minimizer ?? []) {
+        const format = minimizer?._args?.[0]?.minimizerOptions?.format;
+        if (!format?.ascii_only) continue;
+        format.ascii_only = false;
+      }
+      return {};
+    },
+  };
 }
 
 const config: Config = {
@@ -49,7 +71,7 @@ const config: Config = {
     parseFrontMatter: async params => {
       const result = await params.defaultParseFrontMatter(params);
       const {filePath} = params;
-      if (path.basename(filePath) === 'index.md') {
+      if (path.basename(filePath) === 'index.md' || filePath.includes(`${path.sep}municipal${path.sep}`)) {
         result.frontMatter.displayed_sidebar = 'lawsSidebar';
         return result;
       }
@@ -99,10 +121,12 @@ const config: Config = {
           priority: null,
           // The date the text itself last changed, not the date of the build.
           createSitemapItems: async ({defaultCreateSitemapItems, ...params}) =>
-            (await defaultCreateSitemapItems(params)).map(item => ({
-              ...item,
-              lastmod: textDate(item.url),
-            })),
+            (await defaultCreateSitemapItems(params))
+              .filter(item => !isDraft(item.url))
+              .flatMap(item => item.url.endsWith(MOULD_ROUTE)
+                ? bylawIds().map(id => ({...item, url: item.url.replace(':id', id)}))
+                : [item])
+              .map(item => ({...item, lastmod: textDate(item.url)})),
         },
         theme: {
           customCss: './src/css/custom.css',
@@ -135,6 +159,20 @@ const config: Config = {
       },
     ],
     [
+      '@docusaurus/plugin-content-docs',
+      {
+        id: 'israel-municipal',
+        path: '../municipal/israel',
+        include: ['index.md', 'page.md'], // the bylaws themselves: scripts/bylaw-pages.js
+        routeBasePath: 'municipal/israel',
+        sidebarPath: './sidebars.ts',
+        showLastUpdateTime: false,
+        beforeDefaultRemarkPlugins: [singleH1],
+      },
+    ],
+    hebrewAsText,
+    bylawPages,
+    [
       '@docusaurus/plugin-client-redirects',
       {
         // Every previously indexed /laws/<id> URL (111 laws, indexed before the
@@ -159,16 +197,11 @@ const config: Config = {
     navbar: {
       title: 'Codex Civica',
       items: [
-        {
-          type: 'html',
-          position: 'left',
-          value: '<a href="/codex-civica/laws/israel" class="navbar__link navbar-flag" title="חוקי ישראל" aria-label="חוקי ישראל">🇮🇱</a>',
-        },
-        {
-          type: 'html',
-          position: 'left',
-          value: '<a href="/codex-civica/laws/england" class="navbar__link navbar-flag" title="Laws of England" aria-label="Laws of England">🏴󠁧󠁢󠁥󠁮󠁧󠁿</a>',
-        },
+        ...READY.map(({pathPrefix, indexLabel, flag}) => ({
+          type: 'html' as const,
+          position: 'left' as const,
+          value: `<a href="/codex-civica${pathPrefix.slice(0, -1)}" class="navbar__link navbar-flag" title="${indexLabel}" aria-label="${indexLabel}">${flag}</a>`,
+        })),
         {
           href: 'https://justsocial.io',
           label: 'by JustSocial',
@@ -193,7 +226,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Codex Civica — content derived from public legislation of the State of Israel and the United Kingdom`,
+      copyright: `Codex Civica — content derived from public legislation of ${READY.map(country => country.jsonLdCountryName).join(', ')}`,
     },
     prism: {
       theme: prismThemes.github,

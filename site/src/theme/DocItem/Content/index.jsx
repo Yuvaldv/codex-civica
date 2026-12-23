@@ -1,10 +1,9 @@
 import React from 'react';
-import Head from '@docusaurus/Head';
 import Content from '@theme-original/DocItem/Content';
 import {useDoc} from '@docusaurus/plugin-content-docs/client';
-import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import {countryForPath} from '../../../countryConfig';
-import {EndedBadge, EndedNotice, LawBadge, NotYetBadge, NotYetNotice, useNotYet} from '../../../components/ForceStatus';
+import {EndedNotice, NotYetNotice} from '../../../components/ForceStatus';
+import {LawMetaBubbles, LawSeoHead, hebrewDate} from '../../../components/LawPage';
 import {EnabledBy, RegulationsOfLaw} from '../../../components/Regulations';
 import styles from './styles.module.css';
 
@@ -17,70 +16,6 @@ const PUBLISHER_ATTRIBUTIONS = {
   'Westlaw UK': 'Westlaw UK derived from Crown Copyright material and contributed to legislation.gov.uk.',
   'British History Online': 'British History Online derived from Crown Copyright material and contributed to legislation.gov.uk.',
 };
-
-const isoDate = value => (value ? new Date(value).toISOString().slice(0, 10) : undefined);
-
-function LawSeoHead() {
-  const {siteConfig} = useDocusaurusContext();
-  const {frontMatter, metadata} = useDoc();
-  const country = countryForPath(metadata.permalink);
-  if (!country) return null;
-
-  const {law, law_id, register_id, title_he, long_title, publication_date, enactment_date, source_url,
-    source_revised_at, source_licence} = frontMatter;
-  // JSON.stringify leaves out whatever is undefined.
-  const jsonLd = law && {
-    '@context': 'https://schema.org',
-    '@type': 'Legislation',
-    name: law.name,
-    alternateName: (title_he !== law.name && title_he) || long_title,
-    description: law.description,
-    legislationIdentifier: String(law_id || register_id || metadata.id),
-    legislationType: law.kind,
-    legislationDate: isoDate(publication_date || enactment_date),
-    legislationJurisdiction: {'@type': 'Country', name: country.jsonLdCountryName},
-    legislationLegalForce: law.ended ? 'https://schema.org/NotInForce' : law.notYet
-      ? `https://schema.org/${law.notYet.partly ? 'PartiallyInForce' : 'NotInForce'}`
-      : law.status === 'תקף' ? 'https://schema.org/InForce' : undefined,
-    about: law.category || undefined,
-    dateModified: isoDate(source_revised_at),
-    isBasedOn: source_url,
-    license: source_licence === 'CC BY-SA 4.0'
-      ? 'https://creativecommons.org/licenses/by-sa/4.0/'
-      : country.key === 'england'
-        ? 'https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/'
-        : undefined,
-    isAccessibleForFree: true,
-    inLanguage: country.lang,
-    url: siteConfig.url + metadata.permalink,
-  };
-
-  return (
-    <Head>
-      <html lang={country.lang} dir={country.dir} />
-      <meta property="og:locale" content={country.locale} />
-      <meta property="og:type" content={law ? 'article' : 'website'} />
-      {jsonLd && <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>}
-    </Head>
-  );
-}
-
-function LawMetaBubbles() {
-  const {frontMatter: {law}, metadata} = useDoc();
-  const stillAhead = useNotYet(law?.notYet?.from);
-  if (!law) return null;
-
-  const isRtl = countryForPath(metadata.permalink)?.dir === 'rtl';
-  const tone = {'תקף': styles.active, 'בטל': styles.cancelled, 'פקע': styles.cancelled}[law.status] ?? '';
-  return (
-    <div className={`${styles.lawMeta} ${isRtl ? styles.lawMetaRtl : ''}`}>
-      {[law.kind, law.year, law.category, law.ministry].filter(Boolean).map(text => (
-        <span key={text} className={styles.bubble}>{text}</span>
-      ))}
-      {law.ended ? <EndedBadge label={law.ended.label} /> : law.notYet && stillAhead ? <NotYetBadge from={law.notYet.from} /> : law.temporary ? <LawBadge law={law} /> : law.status && <span className={`${styles.bubble} ${tone}`}>{law.status}</span>}
-    </div>
-  );
-}
 
 // Israeli pages converted from the Knesset PDF of the original enacting bill carry
 // the text as first enacted, NOT the law as it stands today. Say so on every such
@@ -126,7 +61,7 @@ function ConsolidatedAttribution() {
   if (frontMatter.text_version !== 'consolidated') return null;
 
   const {source_name, source_url, source_revision, source_revised_at, source_licence} = frontMatter;
-  const revised = new Date(source_revised_at).toLocaleDateString('he-IL', {timeZone: 'UTC'});
+  const revised = hebrewDate(source_revised_at);
   return (
     <div className={styles.oglAttribution} dir="rtl">
       <p>
@@ -174,18 +109,25 @@ function OglAttribution() {
 }
 
 export default function DocItemContentWrapper(props) {
-  const {frontMatter} = useDoc();
+  const {frontMatter, metadata} = useDoc();
+  if (metadata.id === 'page') return <Content {...props} />; // the mould of the bylaw pages
+  const ready = countryForPath(metadata.permalink)?.ready;
   return (
     <>
-      <LawSeoHead />
-      <LawMetaBubbles />
+      {ready === false && (
+        <div className={styles.originalTextWarning} role="note" dir="ltr">
+          <strong>Draft.</strong> This country is still being prepared. Its laws may be missing or incomplete.
+        </div>
+      )}
+      <LawSeoHead frontMatter={frontMatter} metadata={metadata} />
+      <LawMetaBubbles frontMatter={frontMatter} metadata={metadata} />
       {frontMatter.law?.notYet && <NotYetNotice {...frontMatter.law.notYet} />}
       {frontMatter.law?.ended && <EndedNotice {...frontMatter.law.ended} />}
       {frontMatter.law?.kind && (
         <EnabledBy
           kind={frontMatter.law.kind}
           laws={frontMatter.law.enabling}
-          asOf={new Date(frontMatter.source_revised_at).toLocaleDateString('he-IL', {timeZone: 'UTC'})}
+          asOf={hebrewDate(frontMatter.source_revised_at)}
         />
       )}
       {frontMatter.regulations && <RegulationsOfLaw regulations={frontMatter.regulations} />}
@@ -194,8 +136,8 @@ export default function DocItemContentWrapper(props) {
       {/* Only the law itself is searched, not the notices around it. */}
       <div
         className={frontMatter.text_version === 'consolidated' ? 'law-consolidated' : undefined}
-        data-pagefind-filter={frontMatter.law ? `type:${frontMatter.law.kind ? 'regulation' : 'law'}` : undefined}
-        data-pagefind-body={frontMatter.law ? '' : undefined}>
+        data-pagefind-filter={frontMatter.law ? `type:${frontMatter.law.type ?? 'law'}` : undefined}
+        data-pagefind-body={frontMatter.law && ready ? '' : undefined}>
         <Content {...props} />
       </div>
       <OglAttribution />

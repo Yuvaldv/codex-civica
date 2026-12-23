@@ -1,15 +1,34 @@
 // Law names: loading the shared list, grouping it, and finding a law by name.
 
+import COUNTRIES from './countries.json';
+
 let index;
 export function loadLaws() {
   index ||= import('./generated/lawIndex.json').then(m => m.default);
   return index;
 }
 
+// The laws of the countries that are published; see countries.json.
+const ready = new Set(COUNTRIES.filter(country => country.ready).map(country => country.key));
+export const loadReadyLaws = () => loadLaws().then(laws => laws.filter(law => ready.has(law.country)));
+
 let regulations;
 export function loadRegulations() {
   regulations ||= import('./generated/regulationIndex.json').then(m => m.default);
   return regulations;
+}
+
+let municipal;
+export function loadMunicipal() {
+  municipal ||= import('./generated/municipalIndex.json').then(({default: {authorities, categories, laws}}) =>
+    laws.map(([id, name, year, a, c, temporary]) => {
+      const [authority, authorityType, district] = authorities[a];
+      return {
+        id, country: 'israel', municipal: true, name, year, category: categories[c],
+        authority, authorityType, district, temporary: Boolean(temporary),
+      };
+    }));
+  return municipal;
 }
 
 export const GROUPINGS = {
@@ -19,6 +38,8 @@ export const GROUPINGS = {
 
 // The register names no ministry for a regulation.
 export const REGULATION_GROUPINGS = {category: 'נושא', year: 'שנה'};
+
+export const MUNICIPAL_GROUPINGS = {authority: 'רשות מקומית', category: 'נושא', year: 'שנה', district: 'מחוז'};
 
 export function groupLaws(laws, by) {
   const groups = new Map();
@@ -31,7 +52,7 @@ export function groupLaws(laws, by) {
   return [...groups].sort(([a], [b]) => (by === 'year' ? b - a : a.localeCompare(b, 'he')));
 }
 
-export const lawPath = law => `/${law.regulation ? 'regulations' : 'laws'}/${law.country}/${law.id}`;
+export const lawPath = law => `/${law.municipal ? 'municipal' : law.regulation ? 'regulations' : 'laws'}/${law.country}/${law.id}`;
 
 // Vowel points and quote marks are dropped, so תשל"ז, תשל״ז and תשלז are one word.
 export function words(text) {
@@ -57,7 +78,7 @@ export function findByName(laws, query) {
   if (!wanted.length) return [];
   const found = [];
   for (const law of laws) {
-    const name = (law.words ||= words(law.name));
+    const name = (law.words ||= words(law.municipal ? `${law.name} ${law.category}` : law.name)); // a parking bylaw may not say "חניה"
     let score = 0;
     const all = wanted.every(w => {
       const best = Math.max(...name.map(n => matchWord(n, w)));

@@ -6,14 +6,14 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 import Layout from '@theme/Layout';
 import {LawBadge} from '../components/ForceStatus';
 import SearchBox from '../components/SearchBox';
-import {findByName, lawPath, loadLaws, loadRegulations} from '../lawIndex';
+import {findByName, lawPath, loadReadyLaws, loadMunicipal, loadRegulations} from '../lawIndex';
 import {searchText} from '../textSearch';
 import styles from '../components/search.module.css';
 
 const PAGE = 10;
 
 // "/laws/israel/2000234.html#7-title" -> the route the site uses
-const route = url => url.replace(/^.*?(\/(?:laws|regulations)\/)/, '$1').replace('.html', '');
+const route = url => url.replace(/^.*?(\/(?:laws|regulations|municipal)\/)/, '$1').replace('.html', '');
 const clean = title => title.replace(/\u200b/g, '').trim();
 
 function TextResult({result}) {
@@ -43,8 +43,9 @@ function TextResult({result}) {
 }
 
 const TYPES = {
-  law: {label: 'חוקים', load: loadLaws, byName: 'חוקים לפי שם', inText: 'בתוך החוקים', more: 'עוד חוקים'},
+  law: {label: 'חוקים', load: loadReadyLaws, byName: 'חוקים לפי שם', inText: 'בתוך החוקים', more: 'עוד חוקים'},
   regulation: {label: 'תקנות', load: loadRegulations, byName: 'תקנות לפי שם', inText: 'בתוך התקנות', more: 'עוד תקנות'},
+  municipal: {label: 'חוקי עזר', load: loadMunicipal, byName: 'חוקי עזר לפי שם', inText: 'בתוך חוקי העזר', more: 'עוד חוקי עזר'},
 };
 
 function ByName({query, type}) {

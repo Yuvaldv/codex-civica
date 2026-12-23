@@ -4,14 +4,15 @@ import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Head from '@docusaurus/Head';
 import Layout from '@theme/Layout';
 import SearchBox from '../components/SearchBox';
+import COUNTRIES from '../countries.json';
 import styles from './index.module.css';
 
 export default function Home(): ReactNode {
   const {siteConfig} = useDocusaurusContext();
   return (
     <Layout
-      title="ספר החוקים – Laws of Israel and England in full text"
-      description="כל חוקי מדינת ישראל התקפים בנוסח משולב, עם חיפוש בתוך הסעיפים. The laws of Israel and England, readable, searchable and free.">
+      title="ספר החוקים – Laws of Israel in full text"
+      description="כל חוקי מדינת ישראל התקפים בנוסח משולב, תקנות וחוקי עזר עירוניים, עם חיפוש בתוך הסעיפים. The laws of Israel, readable, searchable and free.">
       <Head>
         <script type="application/ld+json">
           {JSON.stringify({
@@ -32,14 +33,12 @@ export default function Home(): ReactNode {
           <div className={styles.pickSection}>
             <h2 className={styles.pickTitle}>Pick a country</h2>
             <div className={styles.countryGrid}>
-              <Link className={styles.countryCard} to="/laws/israel">
-                <span className={styles.countryFlag}>🇮🇱</span>
-                <span className={styles.countryName}>Israel</span>
-              </Link>
-              <Link className={styles.countryCard} to="/laws/england">
-                <span className={styles.countryFlag}>🏴󠁧󠁢󠁥󠁮󠁧󠁿</span>
-                <span className={styles.countryName}>England</span>
-              </Link>
+              {COUNTRIES.filter(country => country.ready).map(({key, pathPrefix, flag, label}) => (
+                <Link key={key} className={styles.countryCard} to={pathPrefix.slice(0, -1)}>
+                  <span className={styles.countryFlag}>{flag}</span>
+                  <span className={styles.countryName}>{label}</span>
+                </Link>
+              ))}
             </div>
           </div>
         </div>

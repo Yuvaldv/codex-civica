@@ -1,0 +1,341 @@
+"""Interior Ministry bylaw (.docx) -> `Law`. Stdlib only.
+
+The ministry's files name every paragraph's role in its Word style ("#מספר סעיף",
+"#כותרתסעיף", "#רמה1"…), so the structure is read, not guessed. Anything that
+would lose text (automatic numbering, pictures, tracked changes) raises Unsupported.
+"""
+from __future__ import annotations
+
+import re
+import zipfile
+from collections import Counter
+from pathlib import Path
+from xml.etree import ElementTree
+
+from common.law_model import Amendment, Law, Node, Run, Source
+from israel.openlaw_parser import Unsupported
+
+W = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
+LOSSY = ("drawing", "pict", "object", "ins", "del", "txbxContent", "sym", "strike", "dstrike", "fldChar", "vanish")
+
+TITLES = {"heading 1", "Normal1", "Normal2", "Normal3"}
+HISTORY = {"#איזכור", "#איזכור1", "#"}
+SECTION_TITLE = {"#כותרתסעיף"}
+CHAPTERS = {"#-פרק": 1, "#-סימן": 1, "#-1": 1, "KoteretPerek": 1, "כותרת סימן": 2, "#כותרת סימן": 2,
+            "סימן 1": 2, "#סימן 1": 2, "סימן 2": 2, "#סימן 2": 2}
+LEVELS = {"#הגדרות": 1, "#רמה1": 1, "#רמה1-א": 1, "#רמה1-א-1": 1, "#רמה2": 2, "#רמה2-א": 2, "#רמה2-א-1": 2,
+          "#רמה3": 3, "#רמה3-א": 3, "#רמה4": 4, "#רמה4-א": 4, "#רמה5": 5}
+NOTES = {"#הערתשוליים"}
+
+_SECTION = re.compile(r"\s*(\d+[א-ת]{0,2}\d*)\s*\.\s*")
+_SUB = re.compile(r"\s*(\((?:[א-ת]{1,3}\d{0,2}|\d{1,3}[א-ת]?)\))\s*")
+_AMENDED = re.compile(r"\s*\(?\s*(?:תיקון|תיקונים|ת\"ט)\b\s*:?\s*(.*?)\)?\s*$", re.S)
+_YEAR = re.compile(r"(?<=[א-ת])(\d{4})-(?!\d)")
+_PREFIXED = re.compile(r"(?<![א-ת])([ובלמהכש]{1,3})(\d[\d.,/]*)-(?=[\s,;.)]|$)")
+
+
+def _balanced(marks: str) -> bool:
+    depth = 0
+    for c in marks:
+        depth += 1 if c == "(" else -1
+        if depth < 0:
+            return False
+    return depth == 0
+
+
+def mend(text: str) -> str:
+    """Files typed in old Word keep some brackets and hyphens in display order: ")1(", "תשי"ח1958-".
+
+    Brackets are turned only if that leaves every bracket of the paragraph paired.
+    """
+    marks = [i for i, c in enumerate(text) if c in "()"]
+    seq = "".join(text[i] for i in marks)
+    if seq and not _balanced(seq):
+        turned = seq.translate(str.maketrans("()", ")("))
+        if not _balanced(turned):
+            out, depth, i = [], 0, 0
+            while i < len(seq):
+                if seq[i] == ")" and depth == 0 and seq[i + 1:i + 2] == "(":
+                    out += "()"
+                    i += 2
+                    continue
+                depth += 1 if seq[i] == "(" else -1
+                out.append(seq[i])
+                i += 1
+            turned = "".join(out)
+        if _balanced(turned):
+            chars = list(text)
+            for i, c in zip(marks, turned):
+                chars[i] = c
+            text = "".join(chars)
+    text = _YEAR.sub(r"-\1", text)
+    return _PREFIXED.sub(r"\1-\2", text)
+
+
+def words(text: str) -> Counter:
+    return Counter(re.findall(r"[^\W\d_]+|\d+", text))
+
+
+class _File:
+    def __init__(self, path: Path):
+        with zipfile.ZipFile(path) as z:
+            self.root = ElementTree.fromstring(z.read("word/document.xml"))
+            names = set(z.namelist())
+            self.styles, self.numbered = self._styles(z.read("word/styles.xml")) if "word/styles.xml" in names else ({}, set())
+            self.notes = {kind: self._notes(z.read(f"word/{kind}s.xml"), kind)
+                          for kind in ("endnote", "footnote") if f"word/{kind}s.xml" in names}
+        for tag in LOSSY:
+            for el in self.root.iter(W + tag):
+                if el.get(W + "val") not in ("0", "false"):
+                    raise Unsupported(f"<w:{tag}>")
+        self.raw: list[str] = []
+
+    @staticmethod
+    def _styles(data: bytes) -> tuple[dict[str, str], set[str]]:
+        names, numbered = {}, set()
+        for s in ElementTree.fromstring(data).iter(W + "style"):
+            key, name = s.get(W + "styleId"), s.find(W + "name")
+            names[key] = name.get(W + "val") if name is not None else ""
+            if s.find(f"{W}pPr/{W}numPr") is not None:
+                numbered.add(key)
+        return names, numbered
+
+    @staticmethod
+    def _notes(data: bytes, kind: str) -> dict[str, str]:
+        return {n.get(W + "id"): "\n".join("".join(t.text or "" for t in p.iter(W + "t")) for p in n.iter(W + "p")).strip()
+                for n in ElementTree.fromstring(data).iter(W + kind)}
+
+    def paragraph(self, p) -> tuple[str, list[Run]]:
+        style = p.find(f"{W}pPr/{W}pStyle")
+        key = style.get(W + "val") if style is not None else ""
+        pieces: list[tuple[str, str]] = []  # (kind, text)
+        for run in p.iter(W + "r"):
+            align = run.find(f"{W}rPr/{W}vertAlign")
+            kind = {"subscript": "sub", "superscript": "sup"}.get(align.get(W + "val") if align is not None else "", "text")
+            for el in run:
+                if el.tag == W + "t":
+                    pieces.append((kind, el.text or ""))
+                elif el.tag == W + "tab":
+                    pieces.append(("text", " "))
+                elif el.tag in (W + "br", W + "cr"):
+                    pieces.append(("text", "\n"))
+                elif el.tag == W + "noBreakHyphen":
+                    pieces.append(("text", "-"))
+                elif el.tag in (W + "endnoteReference", W + "footnoteReference"):
+                    note = self.notes.get(el.tag.removeprefix(W).removesuffix("Reference"), {}).get(el.get(W + "id"), "")
+                    if note:
+                        pieces.append(("note", note))
+        text = "".join(t for _, t in pieces)
+        number = p.find(f"{W}pPr/{W}numPr")
+        number_id = number.find(W + "numId") if number is not None else None
+        if text.strip() and (key in self.numbered and number is None or number_id is not None and number_id.get(W + "val") != "0"):
+            raise Unsupported("automatic numbering, which is not in the text")
+        self.raw.append("".join(f" {t} " if k == "note" else t for k, t in pieces))
+        runs: list[Run] = []
+        if any(k != "text" for k, _ in pieces):
+            for kind, t in pieces:
+                if kind == "note":
+                    runs.append(Run(kind="note", runs=[Run(f" [{mend(t)}]")]))
+                elif runs and runs[-1].kind == kind:
+                    runs[-1].text += t
+                elif t:
+                    runs.append(Run(t, kind))
+            for r in runs:
+                r.text = mend(r.text)
+        elif text.strip():
+            runs = [Run(mend(text))]
+        for r in runs:
+            r.text = re.sub(r"[ \t\u00a0]+", " ", r.text)
+        while runs and runs[0].kind == "text" and not runs[0].text.strip():
+            runs.pop(0)
+        if runs:
+            runs[0].text = runs[0].text.lstrip() if runs[0].kind == "text" else runs[0].text
+        return self.styles.get(key, key), runs
+
+    def table(self, tbl) -> Node:
+        rows, spans, open_cells = [], [], {}
+        for r, tr in enumerate(tbl.findall(W + "tr")):
+            row, col = [], 0
+            for tc in tr.findall(W + "tc"):
+                if tc.find(f".//{W}tbl") is not None:
+                    raise Unsupported("table in a table")
+                grid = tc.find(f"{W}tcPr/{W}gridSpan")
+                width = int(grid.get(W + "val")) if grid is not None else 1
+                merge = tc.find(f"{W}tcPr/{W}vMerge")
+                cell: list[Run] = []
+                for p in tc.iter(W + "p"):
+                    runs = self.paragraph(p)[1]
+                    if runs:
+                        cell += ([Run("\n")] if cell else []) + runs
+                if merge is not None and merge.get(W + "val") != "restart" and col in open_cells and not cell:
+                    open_cells[col][3] += 1
+                else:
+                    span = [r, len(row), width, 1]
+                    spans.append(span)
+                    open_cells.pop(col, None)
+                    if merge is not None:
+                        open_cells[col] = span
+                    row.append(cell)
+                col += width
+            rows.append(row)
+        return Node("table", rows=rows, spans=[s for s in spans if s[2] > 1 or s[3] > 1])
+
+
+def _text(runs: list[Run]) -> str:
+    return "".join(r.text for r in runs)
+
+
+def _cut(runs: list[Run], length: int) -> list[Run]:
+    rest = Run(runs[0].text[length:].lstrip(), runs[0].kind)
+    return ([rest] if rest.text else []) + runs[1:]
+
+
+def parse(path: Path, doc_id: str, source: Source) -> tuple[Law, list[str]]:
+    """The law, and the raw text of its paragraphs for the check in `verify`."""
+    file = _File(path)
+    law = Law(id=doc_id, jurisdiction="israel", language="he", title="", text_version="consolidated", source=source)
+    section: Node | None = None
+    title: list[Run] = []
+    amended: list[str] = []
+    stack: list[tuple[int, Node]] = []
+    anchors: Counter = Counter()
+
+    def flush_title() -> None:
+        """A section title no section followed: keep it as a heading of its own."""
+        nonlocal title, section
+        if title or amended:
+            law.body.append(Node("heading", title=title, level=2, amended_by=", ".join(amended) or None))
+            title, section = [], None
+            amended.clear()
+
+    def add(rank: int, runs: list[Run]) -> None:
+        """A provision under the nearest one of a higher rank; "(א) (1) text" is two of them."""
+        nonlocal stack
+        first = True
+        while True:
+            m = _SUB.match(runs[0].text) if runs and runs[0].kind == "text" else None
+            if not m and not first:
+                break
+            node = Node("paragraph", number=m[1] if m else None)
+            if m:
+                runs = _cut(runs, m.end())
+            else:
+                node.runs, runs = runs, []
+            stack = [s for s in stack if s[0] < rank]
+            if stack:
+                stack[-1][1].children.append(node)
+            elif section is not None:
+                section.children.append(node)
+            else:
+                law.body.append(node)
+            stack.append((rank, node))
+            first = False
+            if not (runs and runs[0].kind == "text" and _SUB.match(runs[0].text)):
+                node.runs = node.runs or runs
+                break
+            rank += 1
+
+    def start(runs: list[Run], number: str) -> None:
+        nonlocal section, title, stack
+        anchors[number] += 1
+        anchor = f"section-{number}" + (f"-{anchors[number]}" if anchors[number] > 1 else "")
+        section = Node("section", number=f"{number}.", title=title, anchor=anchor, amended_by=", ".join(amended) or None)
+        title, stack = [], []
+        amended.clear()
+        law.body.append(section)
+        if runs:
+            add(1, runs)
+            if section.children and not section.children[0].number:
+                stack = []  # an opening line governs what follows, it does not contain it
+
+    def paragraph(style: str, runs: list[Run]) -> None:
+        nonlocal section, title, stack
+        text = _text(runs).strip()
+        plain = runs[0].kind == "text"
+        number = _SECTION.match(runs[0].text) if plain else None
+        if not law.title:
+            if style not in TITLES or any(r.kind not in ("text", "note") for r in runs):
+                raise Unsupported(f"no title: {style!r}: {text[:60]}")
+            law.title = re.sub(r"\s+", " ", text)
+            if notes := [r for r in runs if r.kind == "note"]:
+                law.preamble.append(Node("paragraph", runs=notes))
+        elif style in HISTORY and not law.body:
+            law.history.append(Amendment(re.sub(r"\s+", " ", text)))
+        elif style in HISTORY or style in NOTES:
+            flush_title()
+            law.body.append(Node("paragraph", runs=[Run(kind="note", runs=runs)]))
+            section, stack = None, []
+        elif style.startswith("#תיקונים") and (m := _AMENDED.match(text)) and all(r.kind == "text" for r in runs):
+            amended.append(re.sub(r"\s+", " ", m[1]).strip() or text)
+        elif number and (style in ("#מספר סעיף", "#תיקונים") or style in SECTION_TITLE or style in CHAPTERS):
+            start(_cut(runs, number.end()), number[1])
+        elif style in SECTION_TITLE or style.startswith("#תיקונים") and not number:
+            if title:
+                title.append(Run(" "))
+            title.extend(runs)
+        elif style in ("#מספר סעיף",):
+            if title:
+                law.body.append(Node("section", title=title, amended_by=", ".join(amended) or None))
+                section, title, stack = law.body[-1], [], []
+                amended.clear()
+            add(1, runs)
+        elif style in CHAPTERS:
+            flush_title()
+            law.body.append(Node("heading", title=runs, level=CHAPTERS[style]))
+            section, stack = None, []
+        elif style in LEVELS:
+            if title:
+                law.body.append(Node("section", title=title, amended_by=", ".join(amended) or None))
+                section, title, stack = law.body[-1], [], []
+                amended.clear()
+            add(LEVELS[style], runs)
+        else:  # enactment words, dates, signatures, free text
+            flush_title()
+            node = Node("paragraph", runs=runs)
+            (law.body if law.body else law.preamble).append(node)
+            section, stack = None, []
+
+    body = file.root.find(W + "body")
+
+    def blocks(parent):
+        for el in parent:
+            if el.tag in (W + "p", W + "tbl"):
+                yield el
+            elif el.tag in (W + "sdt", W + "sdtContent", W + "customXml", W + "smartTag"):
+                yield from blocks(el)
+            elif el.tag not in (W + "sectPr", W + "bookmarkStart", W + "bookmarkEnd", W + "proofErr", W + "sdtPr",
+                                W + "permStart", W + "permEnd"):
+                raise Unsupported(f"block {el.tag.removeprefix(W)}")
+
+    for el in blocks(body):
+        if el.tag == W + "tbl":
+            table = file.table(el)
+            if any(cell for row in table.rows for cell in row):
+                flush_title()
+                law.body.append(table)
+                section, stack = None, []
+        else:
+            style, runs = file.paragraph(el)
+            if runs:
+                paragraph(style, runs)
+    flush_title()
+    if not law.title:
+        raise Unsupported("empty file")
+    if not any(n.kind == "section" for n in law.body) and not law.preamble and len(law.body) < 1:
+        raise Unsupported("no text after the title")
+    return law, file.raw
+
+
+def verify(raw: list[str], markdown: str) -> list[str]:
+    """Every word of the file is on the page, and no other."""
+    page = re.sub(r"^(#+ .*?)? ?<span id=\"[^\"]*\" />", r"\1", markdown, flags=re.M)
+    page = re.sub(r"<br/>", "\n", page)
+    page = re.sub(r"</?(?:small|del|sub|sup|table|thead|tbody|tr|t[dh])(?: \w+=\"\d+\")*>", lambda m: "" if m[0][1:4] in ("sub", "sup") or m[0][2:5] in ("sub", "sup") else " ", page)
+    page = re.sub(r"^## פרסומים ותיקונים$|^> תיקונים:", "", page, flags=re.M)
+    page = re.sub(r"\\(.)", r"\1", page).replace("&amp;", "&")
+    want, got = words("\n".join(raw)), words(page)
+    # The label "תיקון:" of a marginal note becomes the page's own label.
+    dropped = {w: n for w, n in (want - got).items() if w not in ("תיקון", "תיקונים")}
+    added = got - want
+    return ([f"missing words: {dict(list(dropped.items())[:6])}"] if dropped else []) + \
+           ([f"added words: {dict(list(added.items())[:6])}"] if added else [])

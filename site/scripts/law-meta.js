@@ -95,6 +95,7 @@ function describeRegulation(frontMatter, content) {
   const inName = name.match(/(\d{4})$/);
   return {
     name,
+    type: 'regulation',
     kind: frontMatter.kind,
     year: year(frontMatter.publication_date) || (inName ? Number(inName[1]) : null),
     category: CATEGORY_HE[frontMatter.category] || 'אחר',
@@ -106,6 +107,20 @@ function describeRegulation(frontMatter, content) {
         ? {label: 'פקע', on: frontMatter.expired_on ? isoDay(frontMatter.expired_on) : null, note: null}
         : null,
     description: shorten(frontMatter.description),
+  };
+}
+
+// The ministry marks repealed bylaws, which are not on the site; nothing says the others are in force.
+function describeBylaw(frontMatter) {
+  const inName = frontMatter.title.match(/(\d{4})$/);
+  const {title: name, authority, authority_type: authorityType, district, subject: category} = frontMatter;
+  return {
+    name,
+    type: 'municipal',
+    year: year(frontMatter.publication_date) || (inName ? Number(inName[1]) : null),
+    category, authority, authorityType, district,
+    temporary: Boolean(frontMatter.temporary),
+    description: shorten(`${name}: נוסח משולב של חוק העזר של ${authority} בנושא ${category}, לקריאה חינם ב-Codex Civica.`),
   };
 }
 
@@ -139,4 +154,4 @@ function describeLaw(country, frontMatter, content) {
   };
 }
 
-module.exports = {describeLaw, describeRegulation};
+module.exports = {describeLaw, describeRegulation, describeBylaw};

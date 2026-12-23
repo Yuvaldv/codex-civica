@@ -70,7 +70,8 @@ repealed or expired are left out. A few it still calls in force are over by thei
 
 Write a fetcher and a parser that return a `Law` (`common/law_model.py`). The JSON format and the
 Markdown renderer are shared; the caller passes labels in its own language. The UK pipeline still has
-its own model (`uk/ir.py`) and has not been moved yet.
+its own model (`uk/ir.py`) and has not been moved yet. Stages and the publishing switch:
+[`ADDING_A_COUNTRY.md`](ADDING_A_COUNTRY.md).
 
 ## Regulations
 
@@ -83,3 +84,21 @@ its own model (`uk/ir.py`) and has not been moved yet.
 - **Validity**: no register field says what is in force, so no page claims it. `repealed` comes from the
   register, `expired` only from a stated last day or an editor's note about the whole text.
 - Not supported yet: formulas with powers (3 of the 100 in the sample).
+
+## Municipal bylaws
+
+`pipeline/israel/municipal.py` converts the bylaws (חוקי עזר) of the Interior Ministry's database, from the
+`.docx` copies kept by over.org.il. `--fetch` downloads what is missing from `data/raw/israel/municipal/`,
+`--dry-run` only counts. Pages go to `municipal/israel/<document id>.md`. There is no JSON copy: it would
+double the size of the repository, and the pages can be made again from the `.docx` files.
+
+Of 7,791 listed bylaws, 1,287 are marked repealed and left out, and 203 are listed twice (same authority and
+title; the last updated is kept). 5,970 are on the site. The other 331 are not: 176 have something the parser
+does not support (131 of them automatic numbering), 57 files hold another bylaw than the one listed, 20 failed
+the word check, and 78 have no `.docx`.
+
+- **Checks**: every word of the file is on the page, and no other. `docx_bylaw.mend` only puts back brackets
+  and hyphens that old Word files store in display order.
+- **Validity**: the database marks repealed bylaws only, and is known to be incomplete. Pages say it was not checked.
+- **Site**: too many pages for Docusaurus to compile. It builds one, and `site/scripts/bylaw-pages.js` makes a
+  copy for each bylaw. In `npm start` only the list works; use `npm run build` and `npm run serve` for the pages.

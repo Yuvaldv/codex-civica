@@ -1,0 +1,34 @@
+[
+  {
+    "key": "israel",
+    "ready": true,
+    "pathPrefix": "/laws/israel/",
+    "regulations": {
+      "pathPrefix": "/regulations/israel/",
+      "indexLabel": "תקנות, צווים וכללים"
+    },
+    "municipal": {
+      "pathPrefix": "/municipal/israel/",
+      "indexLabel": "חוקי עזר עירוניים"
+    },
+    "lang": "he",
+    "dir": "rtl",
+    "locale": "he_IL",
+    "jsonLdCountryName": "Israel",
+    "flag": "🇮🇱",
+    "label": "Israel",
+    "indexLabel": "חוקי ישראל"
+  },
+  {
+    "key": "england",
+    "ready": false,
+    "pathPrefix": "/laws/england/",
+    "lang": "en",
+    "dir": "ltr",
+    "locale": "en_GB",
+    "jsonLdCountryName": "United Kingdom",
+    "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "label": "England",
+    "indexLabel": "Laws of England"
+  }
+]

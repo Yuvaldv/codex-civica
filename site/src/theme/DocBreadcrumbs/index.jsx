@@ -3,15 +3,19 @@ import Head from '@docusaurus/Head';
 import Link from '@docusaurus/Link';
 import {useDoc} from '@docusaurus/plugin-content-docs/client';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
-import {countryForPath, isRegulation} from '../../countryConfig';
+import {countryForPath, collectionOf} from '../../countryConfig';
 
-export default function DocBreadcrumbs() {
+export default function DocBreadcrumbsOfDoc(props) {
+  const doc = useDoc();
+  return props.metadata || doc.metadata.id !== 'page' ? <Trail metadata={props.metadata ?? doc.metadata} /> : null;
+}
+
+function Trail({metadata}) {
   const {siteConfig} = useDocusaurusContext();
-  const {metadata} = useDoc();
   const country = countryForPath(metadata.permalink);
   if (!country || metadata.id === 'index') return null;
 
-  const {pathPrefix, indexLabel} = isRegulation(metadata.permalink, country) ? country.regulations : country;
+  const {pathPrefix, indexLabel} = country[collectionOf(metadata.permalink, country)] ?? country;
   const root = pathPrefix.slice(0, -1);
   const trail = [
     {name: siteConfig.title, path: siteConfig.baseUrl},

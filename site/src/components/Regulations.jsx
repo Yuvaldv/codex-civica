@@ -31,3 +31,14 @@ export function RegulationsOfLaw({regulations}) {
     </details>
   );
 }
+
+// On a municipal bylaw: whose it is, and the way to that town's other bylaws.
+export function BylawOf({authority, authorityType, district, asOf}) {
+  return (
+    <div className={styles.enabledBy} role="note" dir="rtl">
+      <strong>חוק עזר</strong> של {authority} ({authorityType}, מחוז {district}).{' '}
+      <Link to={`/municipal/israel?authority=${encodeURIComponent(authority)}`}>כל חוקי העזר של {authority}</Link>.
+      {' '}עודכן במאגר משרד הפנים ביום {asOf}. לא נבדק אם הוא בתוקף היום.
+    </div>
+  );
+}

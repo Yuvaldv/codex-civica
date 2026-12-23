@@ -21,6 +21,8 @@ import LawIndex from '@site/src/components/LawIndex';
 
 תקנות, צווים וכללים מופיעים [באוסף נפרד](/regulations/israel), וגם בראש הדף של החוק שמכוחו נקבעו.
 
+חוקי עזר של עיריות ומועצות מופיעים [באוסף המוניציפלי](/municipal/israel), עם סינון לפי רשות, נושא ושנה.
+
 <LawIndex country="israel" />
 
 ## כך קוראים חוק
