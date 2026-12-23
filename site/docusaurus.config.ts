@@ -49,7 +49,10 @@ const config: Config = {
     parseFrontMatter: async params => {
       const result = await params.defaultParseFrontMatter(params);
       const {filePath} = params;
-      if (path.basename(filePath) === 'index.md') return result;
+      if (path.basename(filePath) === 'index.md') {
+        result.frontMatter.displayed_sidebar = 'lawsSidebar';
+        return result;
+      }
       if (filePath.includes(`${path.sep}regulations${path.sep}`)) {
         const law = describeRegulation(result.frontMatter, result.content);
         Object.assign(result.frontMatter, {

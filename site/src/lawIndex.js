@@ -17,6 +17,9 @@ export const GROUPINGS = {
   england: {}, // few enough for one list
 };
 
+// The register names no ministry for a regulation.
+export const REGULATION_GROUPINGS = {category: 'נושא', year: 'שנה'};
+
 export function groupLaws(laws, by) {
   const groups = new Map();
   for (const law of laws) {

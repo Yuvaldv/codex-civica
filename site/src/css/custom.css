@@ -175,16 +175,9 @@ html[dir='rtl'] .markdown ul {
 }
 
 /* Shared law list in the sidebar, and the full index page */
-.law-list__title {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-top: 0.75rem;
-  padding: 0.9rem 0.75rem 0.5rem;
-  border-top: 1px solid var(--ifm-toc-border-color);
-}
-
-.law-list__title select {
+.law-list__by {
+  display: block;
+  padding: 0.5rem 0.75rem;
   font-size: 0.85rem;
 }
 
@@ -203,6 +196,31 @@ html[dir='rtl'] .markdown ul {
 
 .law-list summary {
   font-size: 0.85rem;
+}
+
+.law-list__section {
+  padding-block: 0.5rem;
+}
+
+.law-list__section + .law-list__section {
+  border-top: 1px solid var(--ifm-toc-border-color);
+}
+
+/* A closed section stays in view under a long open one. */
+.law-list__section:not([open]) {
+  position: sticky;
+  bottom: -0.5rem; /* the menu's own padding */
+  z-index: 1;
+  background: var(--ifm-background-surface-color);
+}
+
+.law-list .law-list__section > summary {
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.law-list__section > details {
+  padding-inline-start: 0.75rem;
 }
 
 .law-list summary:hover,
