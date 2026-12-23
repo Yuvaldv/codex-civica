@@ -32,6 +32,7 @@ _GLYPHS = {
     "HadasaMFOMedium": {15: ".", 10: ")", 11: "(", 60: "]", 62: "["},
     "HadasaMFOBold": {10: ")", 11: "("},
     "David": {**_DAVID, 11: ")", 12: "("},
+    "Times New Roman": {19 + n: str(n) for n in range(10)},
     "David-Bold": {40: ")", 41: "(", 12: ")", 13: "("},
 }
 
@@ -232,7 +233,16 @@ def _repaired(c: dict) -> dict:
         raise Unsupported("characters without text")
     if c["text"] == "\uf0b7":  # the bullet of the Symbol font
         return {**c, "text": "•"}
+    if c["text"] == "\uf02d":
+        return {**c, "text": "-"}
+    if "\uf020" <= c["text"] <= "\uf0fa" and "Symbol" not in c["fontname"] and "dings" not in c["fontname"]:
+        return {**c, "text": old_hebrew(c["text"])}
     return c
+
+
+def old_hebrew(text: str) -> str:
+    """Old Hebrew fonts keep their letters at F0E0 to F0FA, and the common signs at F020 to F07E."""
+    return re.sub("[\uf020-\uf07e\uf0e0-\uf0fa]", lambda m: chr(ord(m[0]) - 0xF000 + (0x4F0 if m[0] >= "\uf0e0" else 0)), text)
 
 
 def _page(page, chars: list[dict], body: float, columns: bool) -> list:

@@ -175,6 +175,18 @@ const config: Config = {
         beforeDefaultRemarkPlugins: [singleH1],
       },
     ],
+    [
+      '@docusaurus/plugin-content-docs',
+      {
+        id: 'israel-treaties',
+        path: '../treaties/israel',
+        include: ['index.md', 'page.md'],
+        routeBasePath: 'treaties/israel',
+        sidebarPath: './sidebars.ts',
+        showLastUpdateTime: false,
+        beforeDefaultRemarkPlugins: [singleH1],
+      },
+    ],
     hebrewAsText,
     textPages,
     [

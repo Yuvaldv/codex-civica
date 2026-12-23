@@ -4,7 +4,7 @@ import {useLocation} from '@docusaurus/router';
 import {collectionOf, countryForPath} from '../countryConfig';
 import {LawBadge} from './ForceStatus';
 import {
-  EXTENSION_ORDER_GROUPINGS, GROUPINGS, MUNICIPAL_GROUPINGS, REGULATION_GROUPINGS, groupLaws, lawPath, loadExtensionOrders, loadLaws, loadMunicipal, loadRegulations, matchText,
+  EXTENSION_ORDER_GROUPINGS, GROUPINGS, MUNICIPAL_GROUPINGS, REGULATION_GROUPINGS, TREATY_GROUPINGS, groupLaws, lawPath, loadExtensionOrders, loadLaws, loadMunicipal, loadRegulations, loadTreaties, matchText,
 } from '../lawIndex';
 
 // The sidebar. Its lists are loaded once and shared, instead of being repeated in every page.
@@ -39,6 +39,9 @@ export default function LawList({onNavigate}) {
       </Section>
       <Section title="צווי הרחבה" load={loadExtensionOrders} groupings={EXTENSION_ORDER_GROUPINGS} store="extension-order-group" {...section('extension-orders')}>
         {link('/extension-orders/israel', 'חיפוש וסינון צווי הרחבה')}
+      </Section>
+      <Section title="אמנות בינלאומיות" load={loadTreaties} groupings={TREATY_GROUPINGS} store="treaty-group" find={{party: 'מצא מדינה או ארגון', category: 'מצא נושא'}} {...section('treaties')}>
+        {link('/treaties/israel', 'חיפוש וסינון אמנות')}
       </Section>
       <Section title="מוניציפלי" load={loadMunicipal} groupings={MUNICIPAL_GROUPINGS} store="municipal-group" find={{authority: 'מצא רשות', category: 'מצא נושא'}} {...section('municipal')}>
         {link('/municipal/israel', 'חיפוש וסינון חוקי עזר')}

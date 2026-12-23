@@ -15,6 +15,10 @@
       "pathPrefix": "/extension-orders/israel/",
       "indexLabel": "צווי הרחבה"
     },
+    "treaties": {
+      "pathPrefix": "/treaties/israel/",
+      "indexLabel": "אמנות בינלאומיות"
+    },
     "lang": "he",
     "dir": "rtl",
     "locale": "he_IL",

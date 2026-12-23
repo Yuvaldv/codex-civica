@@ -44,6 +44,13 @@ export function loadExtensionOrders() {
   return extensionOrders;
 }
 
+// Most treaties are scans: their `url` leads to the official file.
+let treaties;
+export function loadTreaties() {
+  treaties ||= import('./generated/treatyIndex.json').then(m => m.default);
+  return treaties;
+}
+
 export const GROUPINGS = {
   israel: {category: 'נושא', year: 'שנה', ministry: 'משרד'},
   england: {}, // few enough for one list
@@ -53,6 +60,8 @@ export const GROUPINGS = {
 export const REGULATION_GROUPINGS = {category: 'נושא', year: 'שנה'};
 
 export const EXTENSION_ORDER_GROUPINGS = {category: 'נושא', year: 'שנה'};
+
+export const TREATY_GROUPINGS = {party: 'מדינה או ארגון', category: 'נושא', year: 'שנת חתימה'};
 
 export const MUNICIPAL_GROUPINGS = {authority: 'רשות מקומית', category: 'נושא', year: 'שנה', district: 'מחוז'};
 

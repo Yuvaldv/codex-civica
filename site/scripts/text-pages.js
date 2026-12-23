@@ -12,7 +12,7 @@
 const fs = require('fs');
 const path = require('path');
 const matter = require('gray-matter');
-const {describeBylaw, describeExtensionOrder, describeRegulation} = require('./law-meta');
+const {describeBylaw, describeExtensionOrder, describeRegulation, describeTreaty} = require('./law-meta');
 const {futureStart} = require('./future-notes');
 const lawJsonLd = require('./law-json-ld');
 const COUNTRIES = require('../src/countries.json');
@@ -22,6 +22,7 @@ const COLLECTIONS = [
   {folder: 'regulations/israel', country: 'israel', describe: describeRegulation},
   {folder: 'municipal/israel', country: 'israel', describe: describeBylaw},
   {folder: 'extension-orders/israel', country: 'israel', describe: describeExtensionOrder},
+  {folder: 'treaties/israel', country: 'israel', describe: describeTreaty},
 ];
 
 const escapeHtml = text => text.replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#x27;'}[c]));

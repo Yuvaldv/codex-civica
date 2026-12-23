@@ -138,6 +138,25 @@ function describeExtensionOrder({title: name, year: signed, subjects, repealed})
   };
 }
 
+const hebrewDay = value => value && new Date(value).toLocaleDateString('he-IL', {timeZone: 'UTC'});
+
+// The dates, the subject and the party are those of the ministry's index, where it has them.
+function describeTreaty({title: name, year, number, subject, party, signed, in_force: inForce}) {
+  return {
+    name,
+    type: 'treaty',
+    kind: 'כתב אמנה',
+    year: year || null,
+    number: number || null,
+    subject: subject || null,
+    party: party || null,
+    category: subject || null,
+    signedDay: hebrewDay(signed) || null,
+    inForceDay: hebrewDay(inForce) || null,
+    description: shorten(`${name}: הנוסח העברי המלא של האמנה, לקריאה חינם ב-Codex Civica.`),
+  };
+}
+
 function describeLaw(country, frontMatter, content) {
   if (country === 'israel') {
     // The heading carries the Hebrew and civil year, which the front matter title leaves out.
@@ -168,4 +187,4 @@ function describeLaw(country, frontMatter, content) {
   };
 }
 
-module.exports = {describeLaw, describeRegulation, describeBylaw, describeExtensionOrder};
+module.exports = {describeLaw, describeRegulation, describeBylaw, describeExtensionOrder, describeTreaty};

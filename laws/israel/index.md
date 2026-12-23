@@ -23,6 +23,8 @@ import LawIndex from '@site/src/components/LawIndex';
 
 [צווי הרחבה](/extension-orders/israel) מחילים הוראות מהסכמים קיבוציים על עובדים ומעסיקים נוספים.
 
+[אמנות והסכמים בינלאומיים](/treaties/israel) שישראל צד להם מופיעים באוסף נפרד, עם סינון לפי מדינה, נושא ושנה.
+
 חוקי עזר של עיריות ומועצות מופיעים [באוסף המוניציפלי](/municipal/israel), עם סינון לפי רשות, נושא ושנה.
 
 <LawIndex country="israel" />

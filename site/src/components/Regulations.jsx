@@ -44,3 +44,12 @@ export function ExtensionOrder() {
     </div>
   );
 }
+
+export function Treaty({signed, inForce}) {
+  return (
+    <div className={styles.enabledBy} role="note" dir="rtl">
+      <strong>כתב אמנה</strong>, הנוסח העברי.{signed}{inForce}
+      {' '}לא נבדק אם האמנה בתוקף היום, ואם תוקנה מאז.
+    </div>
+  );
+}

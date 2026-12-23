@@ -60,12 +60,12 @@ export function MinistryAttribution({sourceUrl, sourceName}) {
   );
 }
 
-export function FileAttribution({sourceUrl, sourceName}) {
+export function FileAttribution({sourceUrl, sourceName, children}) {
   return (
     <div className={styles.oglAttribution} dir="rtl">
       <p>
         הנוסח מתוך <a href={sourceUrl} target="_blank" rel="noopener noreferrer">הקובץ הרשמי</a> ({sourceName}).
-        הטקסט הומר למבנה של Codex Civica.
+        הטקסט הומר למבנה של Codex Civica.{children}
       </p>
       <p>זהו אינו נוסח רשמי. הנוסח המחייב הוא זה שפורסם ברשומות.</p>
     </div>

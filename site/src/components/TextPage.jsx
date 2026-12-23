@@ -7,7 +7,7 @@ import DocBreadcrumbs from '@theme/DocBreadcrumbs';
 import {countryForPath} from '../countryConfig';
 import {EndedBadge, EndedNotice, LawBadge, NotYetBadge} from './ForceStatus';
 import {Bubble, Bubbles, FileAttribution, MinistryAttribution, WikisourceAttribution} from './LawPage';
-import {BylawOf, EnabledBy, ExtensionOrder} from './Regulations';
+import {BylawOf, EnabledBy, ExtensionOrder, Treaty} from './Regulations';
 
 // The page of one text in a collection too large to compile text by text. It is rendered once, with
 // marks in place of the text, and scripts/text-pages.js writes a copy of it for each text; the marks
@@ -69,6 +69,28 @@ PAGES['extension-order'] = {
     </>
   ),
   Bottom: () => <FileAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} />,
+};
+
+PAGES.treaty = {
+  Top: () => (
+    <>
+      <Bubbles>
+        <Bubble>{mark('kind')}<If name="number"> {mark('number')}</If></Bubble>
+        <If name="year"><Bubble>{mark('year')}</Bubble></If>
+        <If name="party"><Bubble>{mark('party')}</Bubble></If>
+        <If name="subject"><Bubble>{mark('subject')}</Bubble></If>
+      </Bubbles>
+      <Treaty
+        signed={<If name="signedDay"> נחתם ביום {mark('signedDay')}.</If>}
+        inForce={<If name="inForceDay"> נכנס לתוקף לגבי ישראל ביום {mark('inForceDay')}, לפי האינדקס של משרד המשפטים.</If>}
+      />
+    </>
+  ),
+  Bottom: () => (
+    <FileAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')}>
+      {' '}הנוסח בשפות האחרות, אם פורסם, נמצא בקובץ.
+    </FileAttribution>
+  ),
 };
 
 const PARTS = ['page-top', 'page-text', 'page-bottom'];

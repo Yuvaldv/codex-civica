@@ -2,7 +2,7 @@ import React, {useEffect, useId, useState} from 'react';
 import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import {useHistory} from '@docusaurus/router';
-import {findByName, lawPath, loadExtensionOrders, loadReadyLaws, loadMunicipal, loadRegulations} from '../lawIndex';
+import {findByName, lawPath, loadExtensionOrders, loadReadyLaws, loadMunicipal, loadRegulations, loadTreaties} from '../lawIndex';
 import styles from './search.module.css';
 
 // Suggests laws by name while typing; Enter searches inside the laws as well.
@@ -11,6 +11,7 @@ export default function SearchBox({initial = '', className = '', autoFocus = fal
   const [laws, setLaws] = useState([]);
   const [regulations, setRegulations] = useState([]);
   const [orders, setOrders] = useState([]);
+  const [treaties, setTreaties] = useState([]);
   const [municipal, setMunicipal] = useState([]);
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(-1);
@@ -20,7 +21,7 @@ export default function SearchBox({initial = '', className = '', autoFocus = fal
 
   useEffect(() => setQuery(initial), [initial]);
 
-  const matches = open ? [laws, regulations, orders, municipal].flatMap(list => findByName(list, query)).slice(0, 8) : [];
+  const matches = open ? [laws, regulations, orders, treaties, municipal].flatMap(list => findByName(list, query)).slice(0, 8) : [];
   const shown = open && query.trim() !== '';
 
   const go = path => {
@@ -61,7 +62,7 @@ export default function SearchBox({initial = '', className = '', autoFocus = fal
         autoFocus={autoFocus}
         className={styles.input}
         value={query}
-        onFocus={() => { loadReadyLaws().then(setLaws); loadRegulations().then(setRegulations); loadExtensionOrders().then(setOrders); loadMunicipal().then(setMunicipal); setOpen(true); }}
+        onFocus={() => { loadReadyLaws().then(setLaws); loadRegulations().then(setRegulations); loadExtensionOrders().then(setOrders); loadTreaties().then(setTreaties); loadMunicipal().then(setMunicipal); setOpen(true); }}
         onChange={e => { setQuery(e.target.value); setOpen(true); setActive(-1); }}
         onKeyDown={onKeyDown}
       />

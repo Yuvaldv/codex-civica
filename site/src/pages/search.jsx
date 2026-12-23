@@ -6,14 +6,14 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 import Layout from '@theme/Layout';
 import {LawBadge} from '../components/ForceStatus';
 import SearchBox from '../components/SearchBox';
-import {findByName, lawPath, loadExtensionOrders, loadReadyLaws, loadMunicipal, loadRegulations} from '../lawIndex';
+import {findByName, lawPath, loadExtensionOrders, loadReadyLaws, loadMunicipal, loadRegulations, loadTreaties} from '../lawIndex';
 import {searchText} from '../textSearch';
 import styles from '../components/search.module.css';
 
 const PAGE = 10;
 
 // "/laws/israel/2000234.html#7-title" -> the route the site uses
-const route = url => url.replace(/^.*?(\/(?:laws|regulations|municipal|extension-orders)\/)/, '$1').replace('.html', '');
+const route = url => url.replace(/^.*?(\/(?:laws|regulations|municipal|extension-orders|treaties)\/)/, '$1').replace('.html', '');
 const clean = title => title.replace(/\u200b/g, '').trim();
 
 function TextResult({result}) {
@@ -48,6 +48,7 @@ const TYPES = {
   'extension-order': {
     label: 'צווי הרחבה', load: loadExtensionOrders, byName: 'צווי הרחבה לפי שם', inText: 'בתוך צווי ההרחבה', more: 'עוד צווי הרחבה',
   },
+  treaty: {label: 'אמנות', load: loadTreaties, byName: 'אמנות לפי שם', inText: 'בתוך האמנות', more: 'עוד אמנות'},
   municipal: {label: 'חוקי עזר', load: loadMunicipal, byName: 'חוקי עזר לפי שם', inText: 'בתוך חוקי העזר', more: 'עוד חוקי עזר'},
 };
 

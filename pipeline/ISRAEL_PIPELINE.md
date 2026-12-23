@@ -124,3 +124,18 @@ writes nothing. It needs `pip install pdfplumber` and poppler (`pdfinfo`, `pdffo
 - Some files name a character wrongly, such as a dot that is stored as a space. `_GLYPHS` in `pdf_text.py` holds
   the right names, taken from other files with the same font.
 - The list does not say which orders are in force. "בוטל" is shown only where the ministry wrote מבוטל.
+
+## Treaties
+
+`pipeline/israel/treaties.py` works from the Ministry of Justice's collection of treaties (כתבי אמנה) on gov.il.
+`--fetch` downloads about 2.5 GB to `data/raw/israel/treaties/` and keeps only the files made from text; scans are
+noted in `info.jsonl` and deleted. It needs pdfplumber, poppler and LibreOffice (`soffice`), for the `.doc` files.
+
+- The files hold two columns, Hebrew and English. The page has the Hebrew one; the file has the others.
+- `treaties/israel/without-text.json` holds the treaties that have only a link: scans, and files that could not be
+  read with certainty. Each run prints the reason for every file made from text that was not converted.
+- PDF: every word of the Hebrew column must also be found by `pdftotext`, and the other way round. Word: the same
+  against LibreOffice's plain text, which also supplies the automatic numbers.
+- Subject, party and dates come from the collection's index (a PDF of 2017). A few numbers in the list belong to
+  another treaty, so a row is used only if its name agrees; a date that is not clear is left out.
+- `_SAME` joins the names that the index writes in several ways.

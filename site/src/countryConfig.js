@@ -24,5 +24,5 @@ const isUnder = (pathname, prefix) => pathname.endsWith(prefix.slice(0, -1)) || 
 
 // Which of a country's collections a page is in: 'laws', or the name of another one in countries.json.
 export function collectionOf(pathname, country) {
-  return ['regulations', 'extension-orders', 'municipal'].find(c => country?.[c] && isUnder(pathname, country[c].pathPrefix)) ?? 'laws';
+  return ['regulations', 'extension-orders', 'treaties', 'municipal'].find(c => country?.[c] && isUnder(pathname, country[c].pathPrefix)) ?? 'laws';
 }

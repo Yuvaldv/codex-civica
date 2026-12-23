@@ -236,6 +236,10 @@ html[dir='rtl'] .markdown ul {
   bottom: calc(7rem - 0.5rem);
 }
 
+.law-list__section:not([open]):has(~ .law-list__section:not([open]) ~ .law-list__section:not([open]) ~ .law-list__section:not([open])) {
+  bottom: calc(10.5rem - 0.5rem);
+}
+
 .law-list__section:not([open]) {
   height: 3.5rem;
 }
