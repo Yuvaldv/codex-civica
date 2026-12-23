@@ -33,6 +33,12 @@
   cursor: pointer;
 }
 
+.fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 0.75rem;
+}
+
 .finder {
   position: relative;
 }
@@ -58,7 +64,7 @@
 }
 
 .kind {
-  padding: 0.4rem 0.75rem 0.1rem;
+  padding: 0.4rem 0.75rem;
   color: var(--ifm-color-emphasis-700);
   font-size: 0.75rem;
   font-weight: 600;

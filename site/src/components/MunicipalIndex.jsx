@@ -1,9 +1,8 @@
-import React, {useDeferredValue, useEffect, useId, useMemo, useRef, useState} from 'react';
+import React, {useDeferredValue, useEffect, useId, useMemo, useState} from 'react';
 import Link from '@docusaurus/Link';
-import useBaseUrl from '@docusaurus/useBaseUrl';
-import {useHistory, useLocation} from '@docusaurus/router';
+import {useLocation} from '@docusaurus/router';
 import {LawBadge} from './ForceStatus';
-import {findByName, lawPath, loadMunicipal, matchText, subjectText, words} from '../lawIndex';
+import {findByName, lawPath, loadMunicipal, matchText, subjectText} from '../lawIndex';
 import styles from './municipal.module.css';
 
 const PAGE = 50;
@@ -28,108 +27,68 @@ const best = (counts, query, textOf = value => value) => counts
   .filter(m => m.score)
   .sort((a, b) => b.score - a.score || b.n - a.n);
 
-// What the typed words may mean: a town, a subject, both ("חיפה חניה"), or the name of a bylaw.
-function suggest(laws, chosen, query) {
-  const typed = words(query);
-  if (!typed.length) return [];
-  const towns = chosen.authority ? [] : count(laws, 'authority');
-  const subjects = chosen.category ? [] : count(laws, 'category');
-
-  const both = new Map();
-  for (let i = 1; i < typed.length && towns.length && subjects.length; i++) {
-    const [start, end] = [typed.slice(0, i).join(' '), typed.slice(i).join(' ')];
-    for (const [town, subject] of [[start, end], [end, start]]) {
-      for (const {value: authority} of best(towns, town).slice(0, 3)) {
-        for (const {value: category} of best(subjects, subject, subjectText).slice(0, 3)) {
-          const n = laws.filter(law => law.authority === authority && law.category === category).length;
-          if (n) both.set(`${authority} · ${category}`, {pick: {authority, category}, label: `${authority} · ${category}`, n});
-        }
-      }
-    }
-  }
-  return [
-    ['רשות ונושא', [...both.values()].slice(0, 4)],
-    ['רשויות', best(towns, query).slice(0, 5).map(({value, n}) => ({pick: {authority: value}, label: value, n}))],
-    ['נושאים', best(subjects, query, subjectText).slice(0, 4).map(({value, n}) => ({pick: {category: value}, label: value, n}))],
-    ['חוקי עזר', findByName(laws, query).slice(0, 4).map(law => ({law, label: law.name}))],
-  ].filter(([, options]) => options.length);
-}
-
-function Finder({laws, chosen, change}) {
+// A field that suggests while typing. Only a value from the list can be chosen.
+function Field({label, example, missing, value, counts, textOf, onChoose}) {
+  const [text, setText] = useState(value);
   const [open, setOpen] = useState(false);
-  const [active, setActive] = useState(-1);
-  const input = useRef(null);
-  const history = useHistory();
-  const base = useBaseUrl('/');
+  const [active, setActive] = useState(0);
   const listId = useId();
-  const query = useDeferredValue(chosen.q);
-  const groups = useMemo(() => (open ? suggest(laws, chosen, query) : []), [laws, chosen, query, open]);
-  const options = groups.flatMap(([, list]) => list);
+  useEffect(() => setText(value), [value]);
+
+  const shown = open && text.trim() !== '' && text !== value;
+  const options = useMemo(() => (shown ? best(counts, text, textOf).slice(0, 8) : []), [shown, counts, text, textOf]);
 
   const take = option => {
     setOpen(false);
-    setActive(-1);
-    if (option.law) history.push(base + lawPath(option.law).slice(1));
-    else change({...option.pick, q: ''});
-    input.current?.focus();
+    setText(option.value);
+    onChoose(option.value);
   };
   const onKeyDown = e => {
+    if (!shown) return;
     if (e.key === 'Escape') setOpen(false);
-    if (e.key === 'Enter') {
+    if (e.key === 'Enter' && options[active]) {
       e.preventDefault();
-      if (options[active]) take(options[active]);
-      else setOpen(false); // the words themselves already narrow the list below
-    }
-    if (e.key === 'Backspace' && !chosen.q) {
-      const last = ['category', 'authority'].find(key => chosen[key]);
-      if (last) change({[last]: ''});
+      take(options[active]);
     }
     const step = {ArrowDown: 1, ArrowUp: -1}[e.key];
     if (!step || !options.length) return;
     e.preventDefault();
-    setActive(a => Math.max(-1, Math.min(options.length - 1, a + step)));
+    setActive(a => Math.max(0, Math.min(options.length - 1, a + step)));
   };
-  useEffect(() => {
-    if (active >= 0) document.getElementById(`${listId}-${active}`)?.scrollIntoView({block: 'nearest'});
-  }, [active, listId]);
 
-  let at = -1;
   return (
     <div className={styles.finder}>
-      <label htmlFor={`${listId}-input`}>חיפוש לפי רשות, נושא או שם</label>
+      <label htmlFor={`${listId}-input`}>{label}</label>
       <input
         id={`${listId}-input`}
-        ref={input}
         type="search"
         role="combobox"
         aria-autocomplete="list"
-        aria-expanded={groups.length > 0}
+        aria-expanded={shown}
         aria-controls={listId}
-        aria-activedescendant={active >= 0 ? `${listId}-${active}` : undefined}
+        aria-activedescendant={options.length ? `${listId}-${active}` : undefined}
         autoComplete="off"
-        placeholder={chosen.authority ? 'למשל: חניה' : chosen.category ? 'למשל: חיפה' : 'למשל: חיפה חניה'}
-        value={chosen.q}
-        onChange={e => { change({q: e.target.value}); setOpen(true); setActive(-1); }}
-        onFocus={() => setOpen(true)}
-        onBlur={() => setOpen(false)}
+        placeholder={example}
+        value={text}
+        onChange={e => {
+          setText(e.target.value);
+          setOpen(true);
+          setActive(0);
+          if (!e.target.value && value) onChoose('');
+        }}
+        onFocus={e => e.target.select()}
+        onBlur={() => { setOpen(false); setText(value); }}
         onKeyDown={onKeyDown}
       />
-      {groups.length > 0 && (
-        <div id={listId} role="listbox" aria-label="הצעות" className={styles.suggestions}>
-          {groups.map(([title, list]) => (
-            <div key={title} role="group" aria-label={title}>
-              <div className={styles.kind} aria-hidden="true">{title}</div>
-              {list.map(option => {
-                const i = ++at;
-                return (
-                  <div key={option.law?.id ?? option.label} id={`${listId}-${i}`} role="option" aria-selected={i === active}
-                    className={styles.option} onMouseDown={e => e.preventDefault()} onClick={() => take(option)}>
-                    {option.label}{option.n && <small> ({option.n})</small>}
-                  </div>
-                );
-              })}
+      {shown && (
+        <div id={listId} role="listbox" aria-label={label} className={styles.suggestions}>
+          {options.map((option, i) => (
+            <div key={option.value} id={`${listId}-${i}`} role="option" aria-selected={i === active}
+              className={styles.option} onMouseDown={e => e.preventDefault()} onClick={() => take(option)}>
+              {option.value} <small>({option.n})</small>
             </div>
           ))}
+          {!options.length && <div className={styles.kind}>{missing}</div>}
         </div>
       )}
     </div>
@@ -152,7 +111,7 @@ export default function MunicipalIndex() {
     const next = Object.fromEntries(Object.keys(EMPTY).map(key => [key, params.get(key) ?? '']));
     setChosen(next);
     setShown(PAGE);
-    if (next.authorityType || next.district || next.from || next.to) setMore(true);
+    if (next.q || next.authorityType || next.district || next.from || next.to) setMore(true);
   }, [location.key]);
 
   const change = part => {
@@ -166,13 +125,17 @@ export default function MunicipalIndex() {
   const kept = useMemo(() => (laws ?? []).filter(law => matches(law, chosen)), [laws, chosen]);
   const found = useMemo(() => (query.trim() ? findByName(kept, query) : kept), [kept, query]);
   const towns = useMemo(() => count(laws ?? [], 'authority'), [laws]);
+  // Each field offers only what the other choices leave.
+  const offered = key => count((laws ?? []).filter(law => matches(law, {...chosen, [key]: ''})), key);
+  const offeredTowns = useMemo(() => offered('authority'), [laws, chosen]);
+  const offeredSubjects = useMemo(() => offered('category'), [laws, chosen]);
   const common = useMemo(() => {
     const left = new Set(kept.map(law => law.category));
     return COMMON.filter(category => left.has(category));
   }, [kept]);
 
   const tags = Object.entries({
-    authority: chosen.authority, category: chosen.category, authorityType: chosen.authorityType,
+    q: chosen.q.trim() && `״${chosen.q.trim()}״`, authorityType: chosen.authorityType,
     district: chosen.district && `מחוז ${chosen.district}`,
     from: isYear(chosen.from) && `משנת ${chosen.from}`, to: isYear(chosen.to) && `עד ${chosen.to}`,
   }).filter(([, label]) => label);
@@ -196,7 +159,12 @@ export default function MunicipalIndex() {
   return (
     <section aria-label="חיפוש חוקי עזר">
       <div className={styles.filters}>
-        <Finder laws={kept} chosen={chosen} change={change} />
+        <div className={styles.fields}>
+          <Field label="רשות" example="למשל: חיפה" missing="לא נמצאה רשות מתאימה"
+            value={chosen.authority} counts={offeredTowns} onChoose={authority => change({authority})} />
+          <Field label="נושא" example="למשל: חניה" missing="לא נמצא נושא מתאים" textOf={subjectText}
+            value={chosen.category} counts={offeredSubjects} onChoose={category => change({category})} />
+        </div>
         {tags.length > 0 && (
           <div className={styles.tags}>
             {tags.map(([key, label]) => (
@@ -205,7 +173,7 @@ export default function MunicipalIndex() {
             ))}
           </div>
         )}
-        {!chosen.category && !chosen.q && common.length > 0 && (
+        {!chosen.category && common.length > 0 && (
           <div className={styles.tags} role="group" aria-label="נושאים נפוצים">
             <span>נושאים נפוצים:</span>
             {common.map(category => (
@@ -216,6 +184,10 @@ export default function MunicipalIndex() {
         <details open={more} onToggle={e => setMore(e.currentTarget.open)}>
           <summary>עוד סינון</summary>
           <div className={styles.more}>
+            <label>
+              מילים מהשם
+              <input type="search" value={chosen.q} onChange={e => change({q: e.target.value})} />
+            </label>
             {select('authorityType', 'סוג רשות')}
             {select('district', 'מחוז')}
             {year('from', 'משנה', '1990')}
@@ -227,7 +199,7 @@ export default function MunicipalIndex() {
           <ul className={styles.towns}>
             {towns.map(([authority, n]) => (
               <li key={authority}>
-                <button type="button" aria-pressed={chosen.authority === authority} onClick={() => change({authority, q: ''})}>
+                <button type="button" aria-pressed={chosen.authority === authority} onClick={() => change({authority})}>
                   {authority} <small>{n}</small>
                 </button>
               </li>
