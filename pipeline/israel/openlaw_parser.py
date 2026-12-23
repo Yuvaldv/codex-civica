@@ -655,6 +655,7 @@ def parse_history(text: str) -> list[Amendment]:
         if end is None:
             raise Unsupported(f"history entry: {text[i:i + 60]}")
         citation, *rest = [p.strip() for p in _split_pipes(text[i + 2:end - 2])]
+        citation = flatten(parse_inline(citation))
         if m := re.match(r"[^,]*תש[^,\s]*", citation):
             volume = m.group(0)
         elif volume:

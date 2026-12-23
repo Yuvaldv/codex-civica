@@ -2,6 +2,7 @@ import React, {useEffect, useState} from 'react';
 import Link from '@docusaurus/Link';
 import {useLocation} from '@docusaurus/router';
 import {countryForPath} from '../countryConfig';
+import {LawBadge} from './ForceStatus';
 import {GROUPINGS, groupLaws, lawPath, loadLaws} from '../lawIndex';
 
 const STORE = 'law-group';
@@ -32,6 +33,9 @@ export default function LawList({onNavigate}) {
 
   return (
     <li className="law-list">
+      {country?.key === 'israel' && (
+        <Link to="/upcoming" className="menu__link" onClick={onNavigate}>מה צפוי להיכנס לתוקף</Link>
+      )}
       {Object.keys(groupings).length > 1 && (
         <label className="law-list__by">
           סידור לפי{' '}
@@ -51,7 +55,7 @@ export default function LawList({onNavigate}) {
                   className={`menu__link${law.id === current ? ' menu__link--active' : ''}`}
                   aria-current={law.id === current ? 'page' : undefined}
                   onClick={onNavigate}>
-                  {law.name}
+                  <span>{law.name} <LawBadge law={law} /></span>
                 </Link>
               </li>
             ))}

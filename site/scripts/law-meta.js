@@ -72,6 +72,13 @@ const MINISTRY_HE = {
 
 const year = date => (date ? new Date(date).getFullYear() : null);
 
+const isoDay = date => new Date(date).toISOString().slice(0, 10);
+
+// A law that was passed but has not started: {from, partly}, or null.
+function starts({in_force_from: from, in_force_partly: partly}) {
+  return from ? {from: isoDay(from), partly: Boolean(partly)} : null;
+}
+
 // Search results cut long descriptions; cut at a word instead.
 function shorten(text, max = 160) {
   return text.length <= max ? text : text.slice(0, max).replace(/\s+\S*$/, '') + '…';
@@ -87,16 +94,22 @@ function describeLaw(country, frontMatter, content) {
       year: year(frontMatter.publication_date),
       category: CATEGORY_HE[frontMatter.category] || 'אחר',
       ministry: ministry || null,
+      notYet: starts(frontMatter),
+      ended: frontMatter.expired_on
+        ? {label: 'פקע', on: isoDay(frontMatter.expired_on), note: frontMatter.expired_note || null}
+        : null,
       status: frontMatter.law_validity || null,
       description: frontMatter.description,
     };
   }
   const status = frontMatter.document_status;
+  const repealed = /\(repealed\)$/.test(frontMatter.title); // legislation.gov.uk marks it in the title
   return {
     name: frontMatter.title,
     year: frontMatter.year || null,
     category: null,
     ministry: null,
+    ended: repealed ? {label: 'Repealed', on: null, note: null} : null,
     status: status ? status[0].toUpperCase() + status.slice(1) : null,
     description: shorten(`${frontMatter.title}: ${frontMatter.long_title || 'full text of the Act'}`),
   };

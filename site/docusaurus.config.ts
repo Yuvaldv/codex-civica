@@ -5,6 +5,7 @@ import fs from 'fs';
 import path from 'path';
 import {describeLaw} from './scripts/law-meta';
 import singleH1 from './scripts/remark-single-h1';
+import {remarkFutureNotes} from './scripts/future-notes';
 
 function textDate(url: string): string | null {
   const id = url.match(/\/laws\/israel\/(\d+)$/)?.[1];
@@ -65,7 +66,7 @@ const config: Config = {
           routeBasePath: 'laws/israel',
           sidebarPath: './sidebars.ts',
           showLastUpdateTime: false,
-          beforeDefaultRemarkPlugins: [singleH1],
+          beforeDefaultRemarkPlugins: [singleH1, remarkFutureNotes],
         },
         blog: false,
         sitemap: {

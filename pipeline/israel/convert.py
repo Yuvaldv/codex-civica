@@ -19,6 +19,7 @@ import sys
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import asdict
+from datetime import date
 from functools import cache
 from pathlib import Path
 
@@ -55,7 +56,7 @@ def existing_frontmatter(law_id: str) -> str:
 
 @cache
 def in_force() -> dict[str, dict]:
-    """The Knesset register of laws in force, cached under data/raw (not committed)."""
+    """The Knesset register of laws in force or yet to start, cached under data/raw (not committed)."""
     path = CACHE_DIR / "_laws.json"
     if not path.exists():
         CACHE_DIR.mkdir(parents=True, exist_ok=True)
@@ -76,7 +77,7 @@ def repeated_names() -> set[str]:
 def new_frontmatter(law_id: str) -> str:
     """Metadata of a law that has no page yet, from the Knesset register."""
     if law_id not in in_force():
-        raise SystemExit(f"{law_id} is not in the Knesset register of laws in force")
+        raise SystemExit(f"{law_id} is not in force in the Knesset register, now or later")
     e = in_force()[law_id]
     title = without_year(e["name"])
     title = quote(e["name"] if title in repeated_names() else title)
@@ -114,6 +115,16 @@ def kept_lines(fm: str) -> list[str]:
 def frontmatter(law: Law, fm: str) -> str:
     title, year = field(fm, "title_he"), field(fm, "publication_date")[:4]
     lines = kept_lines(fm)
+    entry = in_force().get(law.id, {})
+    if entry.get("starts", "") > date.today().isoformat():
+        lines.append(f"in_force_from: {entry['starts']}")
+        if entry["starts_note"]:  # some of its sections start on another day
+            lines.append("in_force_partly: true")
+    if entry.get("ended"):
+        last_day, note = entry["ended"]
+        lines.append(f"expired_on: {last_day}")
+        if note:
+            lines.append(f"expired_note: {quote(note)}")
     lines += [
         "description: " + quote(f"{title}{f' ({year})' if year else ''} — נוסח משולב הכולל תיקונים, "
                                 "מסעיף לסעיף עם קישורים פנימיים, לקריאה חינם ב-Codex Civica."),

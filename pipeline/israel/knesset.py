@@ -42,22 +42,36 @@ CATEGORIES = {
     49: "culture", 51: "state-loans", 52: "technology", 53: "emergency",
 }
 IN_FORCE = 6079
+NOT_YET_IN_FORCE = 6083
+# Still "in force" in the register, but over by their own text (checked 2026-12-23): last day, note.
+ENDED = {
+    2211363: ("2025-11-07", ""),  # section 4: at most 12 months of extensions, all used
+    2212578: ("2025-11-18", ""),  # section 38
+    2001379: ("2026-08-31", "הוראותיו ממשיכות לחול על מי שהחל לשרת לפני כן, עד תום שירותו."),
+}
 
 
 def laws_in_force() -> dict[str, dict]:
-    """Register entry of every law in force: name, dates, subjects, ministries."""
+    """Register entry of every law in force or yet to come into force.
+
+    The register calls a law in force from the day it is published, even when it starts
+    later, so the start date is kept as well."""
     subjects, ministries = {}, {}
     for r in _all("KNS_IsraelLawClassificiation", "IsraelLawID gt 0"):
         subjects.setdefault(r["IsraelLawID"], []).append((r["ClassificiationID"], r["ClassificiationDesc"]))
     for r in _all("KNS_IsraelLawMinistry", "IsraelLawID gt 0"):
         ministries.setdefault(r["IsraelLawID"], []).append(r["GovMinistryID"])
     out = {}
-    for law in _all("KNS_IsraelLaw", f"LawValidityID eq {IN_FORCE}"):
+    for law in _all("KNS_IsraelLaw", f"LawValidityID eq {IN_FORCE} or LawValidityID eq {NOT_YET_IN_FORCE}"):
         i = law["IsraelLawID"]
+        if law["LawValidityID"] == NOT_YET_IN_FORCE and not law["ValidityStartDate"]:
+            continue
         slugs = [CATEGORIES[n] for n, _ in subjects.get(i, []) if n in CATEGORIES]
         out[str(i)] = {
             "name": law["Name"].strip(), "validity": law["LawValidityDesc"],
             "published": (law["PublicationDate"] or "")[:10], "latest": (law["LatestPublicationDate"] or "")[:10],
+            "starts": (law["ValidityStartDate"] or "")[:10], "starts_note": law["ValidityStartDateNotes"] or "",
+            "ended": ENDED.get(i),
             "basic": bool(law["IsBasicLaw"]), "budget": bool(law["IsBudgetLaw"]),
             "category": "basic-laws" if law["IsBasicLaw"] else slugs[0] if slugs else "",
             "tags": [d for _, d in subjects.get(i, []) if d], "ministries": ministries.get(i, []),

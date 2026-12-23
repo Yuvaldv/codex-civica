@@ -4,6 +4,7 @@ import Content from '@theme-original/DocItem/Content';
 import {useDoc} from '@docusaurus/plugin-content-docs/client';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import {countryForPath} from '../../../countryConfig';
+import {EndedBadge, EndedNotice, NotYetBadge, NotYetNotice, useNotYet} from '../../../components/ForceStatus';
 import styles from './styles.module.css';
 
 // Sourced verbatim from https://www.legislation.gov.uk/contributors — additional
@@ -36,7 +37,9 @@ function LawSeoHead() {
     legislationIdentifier: String(law_id || metadata.id),
     legislationDate: isoDate(publication_date || enactment_date),
     legislationJurisdiction: {'@type': 'Country', name: country.jsonLdCountryName},
-    legislationLegalForce: law.status === 'תקף' ? 'https://schema.org/InForce' : undefined,
+    legislationLegalForce: law.ended ? 'https://schema.org/NotInForce' : law.notYet
+      ? `https://schema.org/${law.notYet.partly ? 'PartiallyInForce' : 'NotInForce'}`
+      : law.status === 'תקף' ? 'https://schema.org/InForce' : undefined,
     about: law.category || undefined,
     dateModified: isoDate(source_revised_at),
     isBasedOn: source_url,
@@ -62,6 +65,7 @@ function LawSeoHead() {
 
 function LawMetaBubbles() {
   const {frontMatter: {law}, metadata} = useDoc();
+  const stillAhead = useNotYet(law?.notYet?.from);
   if (!law) return null;
 
   const isRtl = countryForPath(metadata.permalink)?.dir === 'rtl';
@@ -71,7 +75,7 @@ function LawMetaBubbles() {
       {[law.year, law.category, law.ministry].filter(Boolean).map(text => (
         <span key={text} className={styles.bubble}>{text}</span>
       ))}
-      {law.status && <span className={`${styles.bubble} ${tone}`}>{law.status}</span>}
+      {law.ended ? <EndedBadge label={law.ended.label} /> : law.notYet && stillAhead ? <NotYetBadge from={law.notYet.from} /> : law.status && <span className={`${styles.bubble} ${tone}`}>{law.status}</span>}
     </div>
   );
 }
@@ -173,6 +177,8 @@ export default function DocItemContentWrapper(props) {
     <>
       <LawSeoHead />
       <LawMetaBubbles />
+      {frontMatter.law?.notYet && <NotYetNotice {...frontMatter.law.notYet} />}
+      {frontMatter.law?.ended && <EndedNotice {...frontMatter.law.ended} />}
       <OriginalTextWarning />
       <PendingAmendments />
       {/* Only the law itself is searched, not the notices around it. */}

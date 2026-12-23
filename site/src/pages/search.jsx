@@ -4,6 +4,7 @@ import Link from '@docusaurus/Link';
 import {useLocation} from '@docusaurus/router';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import Layout from '@theme/Layout';
+import {LawBadge} from '../components/ForceStatus';
 import SearchBox from '../components/SearchBox';
 import {findByName, lawPath, loadLaws} from '../lawIndex';
 import {searchText} from '../textSearch';
@@ -63,7 +64,7 @@ function Results({query}) {
           <h2>לפי שם החוק ({names.length})</h2>
           <ul className={styles.results}>
             {names.slice(0, namesShown).map(law => (
-              <li key={law.id} dir="auto"><Link to={lawPath(law)}>{law.name}</Link></li>
+              <li key={law.id} dir="auto"><Link to={lawPath(law)}>{law.name}</Link> <LawBadge law={law} /></li>
             ))}
           </ul>
           {names.length > namesShown && (
