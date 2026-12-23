@@ -1,0 +1,2403 @@
+{
+ "id": "2242329",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק התוכנית הכלכלית (תיקוני חקיקה ליישום המדיניות הכלכלית לשנת התקציב 2026), התשפ\"ו-2026",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA_%D7%94%D7%9B%D7%9C%D7%9B%D7%9C%D7%99%D7%AA_(%D7%AA%D7%99%D7%A7%D7%95%D7%A0%D7%99_%D7%97%D7%A7%D7%99%D7%A7%D7%94_%D7%9C%D7%99%D7%99%D7%A9%D7%95%D7%9D_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA_%D7%94%D7%9B%D7%9C%D7%9B%D7%9C%D7%99%D7%AA_%D7%9C%D7%A9%D7%A0%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91_2026)",
+  "revision": "3002793",
+  "revised_at": "2026-04-03T03:00:17Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "0"
+ },
+ "body": [
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק א': ייעול הליכי התכנון והבנייה"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-1"
+  },
+  {
+   "kind": "section",
+   "number": "1.",
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+         "runs": [
+          {
+           "text": "בחוק התכנון והבנייה, התשכ״ה–1965"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "kind": "link",
+     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+     "runs": [
+      {
+       "text": "חוק התכנון והבנייה"
+      }
+     ]
+    },
+    {
+     "text": " - תחילה"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחילתן של "
+      },
+      {
+       "runs": [
+        {
+         "text": "פסקאות (1) עד (3), (7)(ב) ו-(8) לסעיף 1"
+        }
+       ]
+      },
+      {
+       "text": ", ביום כ\"ב בטבת התשפ\"ז (1 בינואר 2027)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "ביטול "
+    },
+    {
+     "kind": "link",
+     "url": "https://fs.knesset.gov.il/25/law/25_lsr_4769219.pdf",
+     "runs": [
+      {
+       "text": "חוק התכנון והבנייה (תיקון מס' 156 - הוראת שעה)"
+      }
+     ]
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://fs.knesset.gov.il/25/law/25_lsr_4769219.pdf",
+       "runs": [
+        {
+         "text": "חוק התכנון והבנייה (תיקון מס' 156 - הוראת שעה), התשפ\"ד-2024"
+        }
+       ]
+      },
+      {
+       "text": " - בטל."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ב': גיוון שיטות העסקה במשטרת ישראל"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-2"
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94",
+         "runs": [
+          {
+           "text": "בפקודת המשטרה [נוסח חדש], התשל\"א-1970"
+          }
+         ]
+        },
+        {
+         "text": " ("
+        },
+        {
+         "runs": [
+          {
+           "text": "בפרק זה"
+          }
+         ]
+        },
+        {
+         "text": " - פקודת המשטרה)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%92%D7%9E%D7%9C%D7%90%D7%95%D7%AA)",
+         "runs": [
+          {
+           "text": "בחוק שירות המדינה (גמלאות) [נוסח משולב], התש\"ל-1970"
+          }
+         ]
+        },
+        {
+         "text": " ("
+        },
+        {
+         "runs": [
+          {
+           "text": "בפרק זה"
+          }
+         ]
+        },
+        {
+         "text": " - חוק שירות המדינה (גמלאות))."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "title": [
+    {
+     "kind": "link",
+     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%92%D7%9E%D7%9C%D7%90%D7%95%D7%AA)",
+     "runs": [
+      {
+       "text": "חוק שירות המדינה (גמלאות)"
+      }
+     ]
+    },
+    {
+     "text": " - תחילה"
+    }
+   ],
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחילתו של "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%92%D7%9E%D7%9C%D7%90%D7%95%D7%AA)",
+       "runs": [
+        {
+         "text": "סעיף 108ז(א1) לחוק שירות המדינה (גמלאות)"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחו בחוק זה, במועד שקבע השר לביטחון לאומי, בצו, בהתאם למועד המאוחר מאלה:"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(1)",
+     "runs": [
+      {
+       "text": "מועד כניסתן לתוקף של תקנות בעניין תשלום גמלאות לשוטר חדש שפרש לגמלאות לפני גיל פרישת חובה, לפי "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%92%D7%9E%D7%9C%D7%90%D7%95%D7%AA)",
+       "runs": [
+        {
+         "text": "סעיף 108ז(א) לחוק שירות המדינה (גמלאות)"
+        }
+       ]
+      },
+      {
+       "text": " כנוסחו בחוק זה;"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(2)",
+     "runs": [
+      {
+       "text": "שנתיים ממועד כניסתן לתוקף של תקנות לפי "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A9%D7%98%D7%A8%D7%94",
+       "runs": [
+        {
+         "text": "סעיף 10(1) לפקודת המשטרה"
+        }
+       ]
+      },
+      {
+       "text": " כנוסחו בחוק זה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ג': טיוב האסדרה בתחום בטיחות אש"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-3"
+  },
+  {
+   "kind": "section",
+   "number": "7.",
+   "anchor": "section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000568",
+         "runs": [
+          {
+           "text": "בחוק הרשות הארצית לכבאות והצלה, התשע\"ב-2012"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ד': חברות ממשלתיות ביטחוניות–תחרותיות"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-4"
+  },
+  {
+   "kind": "section",
+   "number": "8.",
+   "anchor": "section-8",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000291",
+         "runs": [
+          {
+           "text": "בחוק החברות הממשלתיות, התשל\"ה-1975"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ה': ייעול וקיצור הליכי הניהול של נכסים עזובים והעברתם לקניין המדינה"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-5"
+  },
+  {
+   "kind": "section",
+   "number": "9.",
+   "anchor": "section-9",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000176",
+         "runs": [
+          {
+           "text": "בחוק האפוטרופוס הכללי, התשל\"ח-1978"
+          }
+         ]
+        },
+        {
+         "text": " ("
+        },
+        {
+         "runs": [
+          {
+           "text": "בפרק זה"
+          }
+         ]
+        },
+        {
+         "text": " - חוק האפוטרופוס הכללי)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "10.",
+   "title": [
+    {
+     "kind": "link",
+     "law": "2000176",
+     "runs": [
+      {
+       "text": "חוק האפוטרופוס הכללי"
+      }
+     ]
+    },
+    {
+     "text": " - הוראת שעה"
+    }
+   ],
+   "anchor": "section-10",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000176",
+         "runs": [
+          {
+           "text": "בחוק האפוטרופוס הכללי, התשל\"ח-1978"
+          }
+         ]
+        },
+        {
+         "text": " כהוראת שעה לתקופה שעד תום שבע שנים מיום 31.3.2026 (בסעיף זה - תקופת הוראת השעה)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "שר המשפטים רשאי, בצו, להאריך את תקופת הוראת השעה בתקופות נוספות שלא יעלו על שלוש שנים במצטבר."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "11.",
+   "title": [
+    {
+     "kind": "link",
+     "law": "2000176",
+     "runs": [
+      {
+       "text": "חוק האפוטרופוס הכללי"
+      }
+     ]
+    },
+    {
+     "text": " - הוראת מעבר"
+    }
+   ],
+   "anchor": "section-11",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "על אף האמור "
+      },
+      {
+       "kind": "link",
+       "law": "2000176",
+       "runs": [
+        {
+         "text": "בסעיפים קטנים (ג1), (ג2) או (ג3) של סעיף 15 לחוק האפוטרופוס הכללי"
+        }
+       ]
+      },
+      {
+       "text": " כנוסחם בחוק זה, ניהל האפוטרופוס הכללי נכס ערב יום תחילתו של חוק זה, במשך תקופה העולה על התקופה המפורטת "
+      },
+      {
+       "runs": [
+        {
+         "text": "באותם סעיפים קטנים"
+        }
+       ]
+      },
+      {
+       "text": ", וטרם התחיל בביצוע הפעולות המנויות "
+      },
+      {
+       "runs": [
+        {
+         "text": "בסעיפים הקטנים האמורים"
+        }
+       ]
+      },
+      {
+       "text": " הנדרשות לשם העברת הנכס לקניין המדינה, יתחיל בביצוע אותן פעולות בתוך שנתיים מיום תחילתו של חוק זה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ו': קידום התחרות בשוק מתן הערבויות"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-6"
+  },
+  {
+   "kind": "section",
+   "number": "12.",
+   "anchor": "section-12",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2007081",
+         "runs": [
+          {
+           "text": "בחוק הפיקוח על שירותים פיננסיים (שירותים פיננסיים מוסדרים), התשע\"ו-2016"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "13.",
+   "anchor": "section-13",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+         "runs": [
+          {
+           "text": "בחוק התכנון והבנייה, התשכ\"ה-1965"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "14.",
+   "anchor": "section-14",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000553",
+         "runs": [
+          {
+           "text": "בחוק הרשויות המקומיות (מימון בחירות), התשנ\"ג-1993"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "15.",
+   "anchor": "section-15",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%9E%D7%A9%D7%95%D7%AA%D7%A4%D7%95%D7%AA_%D7%91%D7%A0%D7%90%D7%9E%D7%A0%D7%95%D7%AA",
+         "runs": [
+          {
+           "text": "בחוק השקעות משותפות בנאמנות, התשנ\"ד-1994"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "16.",
+   "anchor": "section-16",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000451",
+         "runs": [
+          {
+           "text": "בחוק הסדרת העיסוק בייעוץ השקעות, בשיווק השקעות ובניהול תיקי השקעות, התשנ\"ה-1995"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "17.",
+   "anchor": "section-17",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2206732",
+         "runs": [
+          {
+           "text": "בחוק הסדרת העיסוק בשירותי תשלום וייזום תשלום, התשפ\"ג-2023"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "18.",
+   "anchor": "section-18",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2001070",
+         "runs": [
+          {
+           "text": "בחוק מס רכוש וקרן פיצויים, התשכ\"א-1961"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "19.",
+   "anchor": "section-19",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2001072",
+         "runs": [
+          {
+           "text": "בחוק מיסוי מקרקעין (שבח ורכישה), התשכ\"ג-1963"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "20.",
+   "anchor": "section-20",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2006522",
+         "runs": [
+          {
+           "text": "בחוק רישוי שירותים ומקצועות בענף הרכב, התשע\"ו-2016"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "21.",
+   "anchor": "section-21",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
+         "runs": [
+          {
+           "text": "בפקודת התעבורה"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "22.",
+   "anchor": "section-22",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000468",
+         "runs": [
+          {
+           "text": "בחוק הספנות (כלי שיט), התש\"ך-1960"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "23.",
+   "anchor": "section-23",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%9B%D7%A1",
+         "runs": [
+          {
+           "text": "בפקודת המכס"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "24.",
+   "anchor": "section-24",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000596",
+         "runs": [
+          {
+           "text": "בחוק השכירות והשאילה, התשל\"א-1971"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "25.",
+   "anchor": "section-25",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000249",
+         "runs": [
+          {
+           "text": "בחוק ההוצאה לפועל, התשכ\"ז-1967"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "26.",
+   "anchor": "section-26",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000399",
+         "runs": [
+          {
+           "text": "בחוק המפלגות, התשנ\"ב-1992"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "27.",
+   "anchor": "section-27",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2001139",
+         "runs": [
+          {
+           "text": "בחוק עוולות מסחריות, התשנ\"ט-1999"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "28.",
+   "anchor": "section-28",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000659",
+         "runs": [
+          {
+           "text": "בחוק חוקרים פרטיים ושירותי שמירה, התשל\"ב-1972"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "29.",
+   "anchor": "section-29",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000673",
+         "runs": [
+          {
+           "text": "בחוק חתימה אלקטרונית, התשס\"א-2001"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "30.",
+   "anchor": "section-30",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2001033",
+         "runs": [
+          {
+           "text": "בחוק מימון מפלגות, התשל\"ג-1973"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "31.",
+   "anchor": "section-31",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000385",
+         "runs": [
+          {
+           "text": "בחוק המכר (דירות) (הבטחת השקעות של רוכשי דירות), התשל\"ה-1974"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "32.",
+   "anchor": "section-32",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000241",
+         "runs": [
+          {
+           "text": "בחוק הדיור המוגן, התשע\"ב-2012"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "33.",
+   "anchor": "section-33",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000237",
+         "runs": [
+          {
+           "text": "בחוק הגנת הצרכן, התשמ\"א-1981"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "34.",
+   "anchor": "section-34",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000907",
+         "runs": [
+          {
+           "text": "בפקודת העיריות"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "35.",
+   "anchor": "section-35",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000878",
+         "runs": [
+          {
+           "text": "בפקודת המועצות המקומיות"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "36.",
+   "title": [
+    {
+     "text": "התאמת הוראות לפי חוקים אחרים לשם קידום התחרות בשוק הערבויות"
+    }
+   ],
+   "anchor": "section-36",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "לשם קידום התחרות בין הגופים המספקים שירותי מתן ערבות, כל משרד ממשרדי הממשלה יבחן את החיקוקים שבתחום הפעילות שבאחריותו הקובעים חובת הפקדת ערבות בנקאית בלבד, ויעביר לשר האוצר, בתוך שישה חודשים מיום תחילתו של חוק זה (בסעיף זה - יום התחילה), רשימה של חיקוקים שבתחום הפעילות שבאחריותו הקובעים חובת הפקדת ערבות בנקאית בלבד, ואת עמדת השר המוסמך לגביהם בעניין הצורך לתקן את אותם חיקוקים ולאפשר גם הפקדת ערבות על ידי נותן ערבות אחר, כהגדרתו "
+      },
+      {
+       "kind": "link",
+       "law": "2007081",
+       "runs": [
+        {
+         "text": "בחוק הפיקוח על שירותים פיננסיים (שירותים פיננסיים מוסדרים), התשע\"ו-2016"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחו בחוק זה."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "שר האוצר ידווח לוועדת הכלכלה של הכנסת, בתום שישה חודשים מיום התחילה, בדבר החיקוקים שקיבל לפי סעיף קטן (א) וההמלצות לתיקונם, ככל שניתנו."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "37.",
+   "title": [
+    {
+     "text": "תחילה - "
+    },
+    {
+     "runs": [
+      {
+       "text": "פרק ו'"
+      }
+     ]
+    }
+   ],
+   "anchor": "section-37",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחילתו של "
+      },
+      {
+       "runs": [
+        {
+         "text": "פרק זה"
+        }
+       ]
+      },
+      {
+       "text": " שישה חודשים מיום התחילה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ז': האצת מיזמי תשתית לאומיים"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-7"
+  },
+  {
+   "kind": "section",
+   "number": "38.",
+   "anchor": "section-38",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2206721",
+         "runs": [
+          {
+           "text": "בחוק לקידום תשתיות לאומיות, התשפ\"ג-2023"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "39.",
+   "anchor": "section-39",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2206721",
+         "runs": [
+          {
+           "text": "בחוק לקידום תשתיות לאומיות, התשפ\"ג-2023"
+          }
+         ]
+        },
+        {
+         "text": " כהוראת שעה בתקופה של ארבע שנים מיום 31.3.2026."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "40.",
+   "anchor": "section-40",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2165189",
+         "runs": [
+          {
+           "text": "בחוק רכבת תחתית (מטרו), התשפ\"ב-2021"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "41.",
+   "anchor": "section-41",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%9E%D7%A9%D7%A4%D7%98_%D7%9C%D7%A2%D7%A0%D7%99%D7%A0%D7%99%D7%9D_%D7%9E%D7%99%D7%A0%D7%94%D7%9C%D7%99%D7%99%D7%9D",
+         "runs": [
+          {
+           "text": "בחוק בתי משפט לעניינים מינהליים, התש\"ס-2000"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "42.",
+   "anchor": "section-42",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
+         "runs": [
+          {
+           "text": "בחוק התכנון והבנייה, התשכ\"ה-1965"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "43.",
+   "anchor": "section-43",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1%D7%99%D7%9C%D7%95%D7%AA_%D7%94%D7%91%D7%A8%D7%96%D7%9C",
+         "runs": [
+          {
+           "text": "בפקודת מסילות הברזל [נוסח חדש], התשל\"ב-1972"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "44.",
+   "anchor": "section-44",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%A9%D7%A7_%D7%94%D7%92%D7%96_%D7%94%D7%98%D7%91%D7%A2%D7%99",
+         "runs": [
+          {
+           "text": "בחוק משק הגז הטבעי, התשס\"ב-2002"
+          }
+         ]
+        },
+        {
+         "text": " (להלן - "
+        },
+        {
+         "runs": [
+          {
+           "text": "חוק משק הגז"
+          }
+         ]
+        },
+        {
+         "text": ")."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "45.",
+   "anchor": "section-45",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%99%D7%AA_%D7%94%D7%9B%D7%9C%D7%9B%D7%9C%D7%99%D7%AA_(%D7%AA%D7%99%D7%A7%D7%95%D7%A0%D7%99_%D7%97%D7%A7%D7%99%D7%A7%D7%94_%D7%9C%D7%99%D7%99%D7%A9%D7%95%D7%9D_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA_%D7%94%D7%9B%D7%9C%D7%9B%D7%9C%D7%99%D7%AA_%D7%9C%D7%A9%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A7%D7%A6%D7%99%D7%91_2017_%D7%95-2018)",
+         "runs": [
+          {
+           "text": "בחוק התוכנית הכלכלית (תיקוני חקיקה ליישום המדיניות הכלכלית לשנות התקציב 2017 ו-2018), התשע\"ז-2016"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "46.",
+   "title": [
+    {
+     "runs": [
+      {
+       "text": "חוק משק הגז"
+      }
+     ]
+    },
+    {
+     "text": " - הוראות מעבר"
+    }
+   ],
+   "anchor": "section-46",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "חבר הוועדה לתיאום תשתיות כאמור "
+      },
+      {
+       "runs": [
+        {
+         "text": "בסעיף 55ג לחוק משק הגז"
+        }
+       ]
+      },
+      {
+       "text": ", שמונה כדין לפי הוראות "
+      },
+      {
+       "runs": [
+        {
+         "text": "הסעיף האמור"
+        }
+       ]
+      },
+      {
+       "text": " כנוסחו ערב תחילתו של חוק זה, ימשיך לכהן בתפקידו עד תום תקופת כהונתו לפי הוראות "
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיף 55ג לחוק משק הגז"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחו ערב תחילתו של חוק זה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ח': ביטוח לאומי"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-8"
+  },
+  {
+   "kind": "section",
+   "number": "47.",
+   "anchor": "section-47",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99",
+         "runs": [
+          {
+           "text": "בחוק הביטוח הלאומי [נוסח משולב], התשנ\"ה-1995"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "48.",
+   "title": [
+    {
+     "kind": "link",
+     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99",
+     "runs": [
+      {
+       "text": "חוק הביטוח הלאומי"
+      }
+     ]
+    },
+    {
+     "text": " - תחילה והוראות מעבר"
+    }
+   ],
+   "anchor": "section-48",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "תחילתם של "
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיפים 355ב"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99",
+       "runs": [
+        {
+         "text": "ו-356 לחוק הביטוח הלאומי"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחם בחוק זה, ביום כ\"ו בטבת התש\"ץ (1 בינואר 2030) ("
+      },
+      {
+       "runs": [
+        {
+         "text": "בפרק זה"
+        }
+       ]
+      },
+      {
+       "text": " - יום התחילה), אולם לא תחול על מעסיק חובת דיווח כאמור "
+      },
+      {
+       "runs": [
+        {
+         "text": "בסעיף 355ב"
+        }
+       ]
+      },
+      {
+       "text": ", אלא בהתקיים כל אלה:"
+      }
+     ],
+     "children": [
+      {
+       "kind": "paragraph",
+       "number": "(1)",
+       "runs": [
+        {
+         "text": "פורסם הסיווג האחיד של העיסוקים בישראל שמפרסמת הלשכה המרכזית לסטטיסטיקה;"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(2)",
+       "runs": [
+        {
+         "text": "הלשכה המרכזית לסטטיסטיקה השלימה את ההיערכות ליישום השימוש בסיווג האחיד של העיסוקים בישראל, ובכלל זה הקימה מערכת מקוונת לסיווג עיסוקים שתסייע למעסיק לסווג את עיסוקו של עובד באופן פשוט ונוח, ומרכז שירות ותמיכה במעסיקים, והודיעה על כך לוועדת העבודה והרווחה של הכנסת ולמוסד לביטוח לאומי;"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(3)",
+       "runs": [
+        {
+         "text": "לאחר שהתקיימו התנאים המנויים בפסקאות (1) ו-(2), המוסד לביטוח לאומי הודיע למעסיקים ופרסם באתר האינטרנט שלו, שנה מראש לפחות, את המועד שממנו תחול על מעסיק חובת הדיווח."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "בתקופה שמיום כ\"ב בטבת התשפ\"ז (1 בינואר 2027) ועד ערב יום התחילה, המוסד לביטוח לאומי רשאי לבקש ממעסיק דיווח כאמור "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99",
+       "runs": [
+        {
+         "text": "בסעיף 355ב לחוק הביטוח הלאומי"
+        }
+       ]
+      },
+      {
+       "text": " כנוסחו בחוק זה, לשם היערכות ליישום הוראות "
+      },
+      {
+       "runs": [
+        {
+         "text": "הסעיף האמור"
+        }
+       ]
+      },
+      {
+       "text": ", ובלבד שלא תחול חובה על המעסיק להגיש דיווח כאמור."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "49.",
+   "title": [
+    {
+     "text": "דיווח לכנסת - הוראת שעה"
+    }
+   ],
+   "anchor": "section-49",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "החל מינואר 2027 ועד ינואר 2030, ידווח משרד האוצר לוועדת העבודה והרווחה של הכנסת, אחת לשנה, על כל אלה:"
+      }
+     ],
+     "children": [
+      {
+       "kind": "paragraph",
+       "number": "(1)",
+       "runs": [
+        {
+         "text": "עבודת צוות היישום הבין-משרדי שהוקם על פי "
+        },
+        {
+         "runs": [
+          {
+           "text": "החלטת הממשלה מס' 3589 מיום י\"ד בכסלו התשפ\"ו (4 בדצמבר 2025)"
+          }
+         ]
+        },
+        {
+         "text": ";"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(2)",
+       "runs": [
+        {
+         "text": "ההיערכות ליישום הוראות "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99",
+         "runs": [
+          {
+           "text": "סעיף 355ב לחוק הביטוח הלאומי"
+          }
+         ]
+        },
+        {
+         "text": " כנוסחו בחוק זה, ובכלל זה הקמת מערכת מקוונת לסיווג עיסוקים ומרכז שירות ותמיכה במעסיקים, כאמור "
+        },
+        {
+         "kind": "link",
+         "section": "section-48",
+         "runs": [
+          {
+           "text": "בסעיף 48(א)(2)"
+          }
+         ]
+        },
+        {
+         "text": " וניסיונות שנעשו עם מעסיקים לדיווח הנתונים לפי "
+        },
+        {
+         "runs": [
+          {
+           "text": "סעיף 355ב האמור"
+          }
+         ]
+        },
+        {
+         "text": ";"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(3)",
+       "runs": [
+        {
+         "text": "נתונים על שיעור המעסיקים מכלל המעסיקים שדיווחו לפי "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99",
+         "runs": [
+          {
+           "text": "סעיף 355(א1)(1א)(א)(2) לחוק הביטוח הלאומי"
+          }
+         ]
+        },
+        {
+         "text": ", במסגרת הדיווח על נתוני השכר, על מספר השעות המשולמות לעובד."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "בתום שנה מיום התחילה ימסור המוסד לביטוח לאומי לוועדת העבודה והרווחה של הכנסת דיווח על יישום "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99",
+       "runs": [
+        {
+         "text": "סעיף 355ב לחוק הביטוח הלאומי"
+        }
+       ]
+      },
+      {
+       "text": " כנוסחו בחוק זה, ובכלל זה נתונים על שיעור המעסיקים מכלל המעסיקים שדיווחו לפי סעיפים אלה:"
+      }
+     ],
+     "children": [
+      {
+       "kind": "paragraph",
+       "number": "(1)",
+       "runs": [
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99",
+         "runs": [
+          {
+           "text": "סעיף 355ב לחוק הביטוח הלאומי"
+          }
+         ]
+        },
+        {
+         "text": " כנוסחו בחוק זה, בפילוח לפי דיווח על עיסוק העובד ויישוב עבודתו העיקרי;"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(2)",
+       "runs": [
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99",
+         "runs": [
+          {
+           "text": "סעיף 355(א1)(1א)(א)(2) לחוק הביטוח הלאומי"
+          }
+         ]
+        },
+        {
+         "text": ", במסגרת הדיווח על נתוני השכר, על מספר השעות המשולמות לעובד."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק ט': מים"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-9"
+  },
+  {
+   "kind": "section",
+   "number": "50.",
+   "anchor": "section-50",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000381",
+         "runs": [
+          {
+           "text": "בחוק המים, התשי\"ט-1959"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "51.",
+   "title": [
+    {
+     "kind": "link",
+     "law": "2000381",
+     "runs": [
+      {
+       "text": "חוק המים"
+      }
+     ]
+    },
+    {
+     "text": " - הוראות מעבר"
+    }
+   ],
+   "anchor": "section-51",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בתקופה של שנתיים מיום תחילתו של חוק זה, לא יהיה ניתן להפעיל סמכויות לפי "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%A1%D7%99%D7%9D_(%D7%92%D7%91%D7%99%D7%94)",
+       "runs": [
+        {
+         "text": "פקודת המסים (גבייה)"
+        }
+       ]
+      },
+      {
+       "text": ", כאמור "
+      },
+      {
+       "kind": "link",
+       "law": "2000381",
+       "section": "section-48",
+       "runs": [
+        {
+         "text": "בסעיף 48(ג) לחוק המים, התשי\"ט-1959"
+        }
+       ]
+      },
+      {
+       "text": ", כנוסחו בחוק זה, לגבי גבייה של תעריפים שהמועד לגבייתם חלף לפני תחילתו של חוק זה, כלפי מי שערב תחילתו של חוק זה לא היה ניתן להפעיל לגביו את הסמכויות לפי "
+      },
+      {
+       "runs": [
+        {
+         "text": "הסעיף האמור"
+        }
+       ]
+      },
+      {
+       "text": " כנוסחו ערב תחילתו של חוק זה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק י': עידוד ותמרוץ של מחקר ופיתוח"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-10"
+  },
+  {
+   "kind": "section",
+   "number": "52.",
+   "title": [
+    {
+     "text": "השם"
+    }
+   ],
+   "anchor": "section-52",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "runs": [
+        {
+         "text": "פרק זה"
+        }
+       ]
+      },
+      {
+       "text": " יהיה \""
+      },
+      {
+       "kind": "link",
+       "law": "2242327",
+       "runs": [
+        {
+         "text": "חוק לעידוד ולתמרוץ מחקר ופיתוח, התשפ\"ו-2026"
+        }
+       ]
+      },
+      {
+       "text": "\"."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "53.",
+   "title": [
+    {
+     "text": "סעיפי "
+    },
+    {
+     "runs": [
+      {
+       "text": "החוק"
+      }
+     ]
+    }
+   ],
+   "anchor": "section-53",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2242327",
+         "runs": [
+          {
+           "text": "בחוק לעידוד ולתמרוץ מחקר ופיתוח, התשפ\"ו-2026"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "פרק י\"א: קידום התחרות בשוק הבנקאות"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-11"
+  },
+  {
+   "kind": "section",
+   "number": "54.",
+   "title": [
+    {
+     "text": "השם"
+    }
+   ],
+   "anchor": "section-54",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "runs": [
+        {
+         "text": "פרק זה"
+        }
+       ]
+      },
+      {
+       "text": " יהיה \""
+      },
+      {
+       "kind": "link",
+       "law": "2242328",
+       "runs": [
+        {
+         "text": "חוק לקידום התחרות בשוק הבנקאות (תיקוני חקיקה), התשפ\"ו-2026"
+        }
+       ]
+      },
+      {
+       "text": "\"."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "55.",
+   "title": [
+    {
+     "text": "סעיפי "
+    },
+    {
+     "runs": [
+      {
+       "text": "החוק"
+      }
+     ]
+    }
+   ],
+   "anchor": "section-55",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2242328",
+         "runs": [
+          {
+           "text": "בחוק לקידום התחרות בשוק הבנקאות (תיקוני חקיקה), התשפ\"ו-2026"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "התקבל בכנסת ביום י\"ב בניסן התשפ\"ו (30 במרץ 2026).",
+ "signatures": [
+  "בנימין נתניהו ראש הממשלה",
+  "בצלאל סמוטריץ' שר האוצר",
+  "יצחק הרצוג נשיא המדינה",
+  "אמיר אוחנה יושב ראש הכנסת"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשפ\"ו, 350",
+   "title": "חוק התוכנית הכלכלית (תיקוני חקיקה ליישום המדיניות הכלכלית לשנת התקציב 2026)",
+   "url": "https://fs.knesset.gov.il/25/law/25_lsr_12224370.pdf"
+  }
+ ],
+ "schema_version": 1
+}

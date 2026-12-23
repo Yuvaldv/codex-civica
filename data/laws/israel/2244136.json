@@ -1,0 +1,161 @@
+{
+ "id": "2244136",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק הכרה בשפת הסימנים הישראלית, התשפ\"ו-2026",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9B%D7%A8%D7%94_%D7%91%D7%A9%D7%A4%D7%AA_%D7%94%D7%A1%D7%99%D7%9E%D7%A0%D7%99%D7%9D_%D7%94%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%AA",
+  "revision": "3019531",
+  "revised_at": "2026-06-11T09:20:07Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "2229413"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "מטרה"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "מטרתו של חוק זה היא להכיר בשפת הסימנים הישראלית על ידי קביעת הסדר לעניין שימורה, פיתוחה וקידומה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "הגדרות"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בחוק זה -"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"האקדמיה ללשון העברית\" - המוסד העליון למדע הלשון העברית, כמשמעותו "
+      },
+      {
+       "kind": "link",
+       "law": "2000340",
+       "runs": [
+        {
+         "text": "בחוק המוסד העליון ללשון העברית, התשי\"ג-1953"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"שפת הסימנים הישראלית\" - שפת הסימנים בעלת הדקדוק העצמאי המשמשת את החירשים בישראל."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "שימור, פיתוח וקידום השפה"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "מדינת ישראל תפעל באמצעות האקדמיה ללשון העברית כדי לשמר, לפתח ולקדם את שפת הסימנים הישראלית."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "שמירת מעמדן של שפות סימנים אחרות"
+    }
+   ],
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "אין בהוראות חוק זה כדי לפגוע במעמדן של שפות סימנים אחרות."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "title": [
+    {
+     "text": "ביצוע"
+    }
+   ],
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שר התרבות והספורט ממונה על ביצוע חוק זה."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "התקבל בכנסת ביום כ\"ג בסיוון התשפ\"ו (8 ביוני 2026).",
+ "signatures": [
+  "בנימין נתניהו ראש הממשלה",
+  "מכלוף מיקי זוהר שר התרבות והספורט",
+  "יצחק הרצוג נשיא המדינה",
+  "אמיר אוחנה יושב ראש הכנסת"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשפ\"ו, 612",
+   "title": "חוק הכרה בשפת הסימנים הישראלית",
+   "url": "https://fs.knesset.gov.il/25/law/25_lsr_13459465.pdf"
+  }
+ ],
+ "schema_version": 1
+}

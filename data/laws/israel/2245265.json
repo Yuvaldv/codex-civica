@@ -1,0 +1,52 @@
+{
+ "id": "2245265",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק-יסוד: לימוד תורה",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7-%D7%99%D7%A1%D7%95%D7%93:_%D7%9C%D7%99%D7%9E%D7%95%D7%93_%D7%AA%D7%95%D7%A8%D7%94",
+  "revision": "3025818",
+  "revised_at": "2026-07-21T15:34:00Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "2198907"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "לימוד תורה"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "לימוד התורה הוא ערך יסוד במורשת העם היהודי ובמדינת ישראל."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "התקבל בכנסת ביום כ\"ח בתמוז התשפ\"ו (13 ביולי 2026).",
+ "signatures": [
+  "בנימין נתניהו, ראש הממשלה",
+  "יצחק הרצוג, נשיא המדינה",
+  "אמיר אוחנה, יושב ראש הכנסת"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשפ\"ו, 3543",
+   "title": "חוק-יסוד: לימוד תורה",
+   "url": "https://fs.knesset.gov.il/25/law/25_lsr_14112739.pdf"
+  }
+ ],
+ "schema_version": 1
+}
