@@ -1,12 +1,15 @@
-"""Interior Ministry bylaw (.docx) -> `Law`. Stdlib only.
+"""Interior Ministry bylaw (.docx) -> `Law`. Stdlib, and `soffice` for automatic numbers.
 
 The ministry's files name every paragraph's role in its Word style ("#מספר סעיף",
 "#כותרתסעיף", "#רמה1"…), so the structure is read, not guessed. Anything that
-would lose text (automatic numbering, pictures, tracked changes) raises Unsupported.
+would lose text (pictures, tracked changes) raises Unsupported. Automatic numbers are
+not in the file's text: LibreOffice works them out, only for the files that have them.
 """
 from __future__ import annotations
 
 import re
+import subprocess
+import tempfile
 import zipfile
 from collections import Counter
 from pathlib import Path
@@ -16,7 +19,10 @@ from common.law_model import Amendment, Law, Node, Run, Source
 from israel.openlaw_parser import Unsupported
 
 W = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
-LOSSY = ("drawing", "pict", "object", "ins", "del", "txbxContent", "sym", "strike", "dstrike", "fldChar", "vanish")
+LOSSY = ("drawing", "pict", "object", "ins", "del", "txbxContent", "strike", "dstrike", "fldChar", "vanish")
+
+SYMBOLS = {("Wingdings", "F06F"): "☐", ("Wingdings 2", "F0A3"): "☐", ("Symbol", "F0B0"): "°"}
+_DP = "{http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing}docPr"
 
 TITLES = {"heading 1", "Normal1", "Normal2", "Normal3"}
 HISTORY = {"#איזכור", "#איזכור1", "#"}
@@ -29,7 +35,8 @@ NOTES = {"#הערתשוליים"}
 
 _SECTION = re.compile(r"\s*(\d+[א-ת]{0,2}\d*)\s*\.\s*")
 _SUB = re.compile(r"\s*(\((?:[א-ת]{1,3}\d{0,2}|\d{1,3}[א-ת]?)\))\s*")
-_AMENDED = re.compile(r"\s*\(?\s*(?:תיקון|תיקונים|ת\"ט)\b\s*:?\s*(.*?)\)?\s*$", re.S)
+_NUMBER = re.compile(r"\(?(?:\d{1,3}(?:\.\d{1,3})*|[א-ת]{1,3}\d{0,2})[.)]{0,2}|[-–•·\uf0b7]")  # one that is generated
+_AMENDED = re.compile(r"\s*\(?\s*(?:(?:תיקון|תיקונים)\b\s*:?\s*(.*?)|(ת\"ט\b.*?))\)?\s*$", re.S)
 _YEAR = re.compile(r"(?<=[א-ת])(\d{4})-(?!\d)")
 _PREFIXED = re.compile(r"(?<![א-ת])([ובלמהכש]{1,3})(\d[\d.,/]*)-(?=[\s,;.)]|$)")
 
@@ -76,8 +83,22 @@ def words(text: str) -> Counter:
     return Counter(re.findall(r"[^\W\d_]+|\d+", text))
 
 
+def _squeeze(text: str) -> str:
+    return re.sub(r"[\s\u200e\u200f\u202a-\u202e\u00ad]", "", text)
+
+
+def plain_text(path: Path) -> str:
+    """The file as LibreOffice prints it, with the automatic numbers."""
+    with tempfile.TemporaryDirectory() as folder:
+        subprocess.run(["soffice", f"-env:UserInstallation=file://{folder}/profile", "--headless", "--convert-to",
+                        "txt:Text (encoded):UTF8", "--outdir", folder, str(path)], check=True, capture_output=True, timeout=180)
+        return (Path(folder) / f"{path.stem}.txt").read_text(encoding="utf-8-sig")
+
+
 class _File:
     def __init__(self, path: Path):
+        self.path = path
+        self.labels: dict | None = None  # paragraph -> its automatic number
         with zipfile.ZipFile(path) as z:
             self.root = ElementTree.fromstring(z.read("word/document.xml"))
             names = set(z.namelist())
@@ -86,9 +107,20 @@ class _File:
                           for kind in ("endnote", "footnote") if f"word/{kind}s.xml" in names}
         for tag in LOSSY:
             for el in self.root.iter(W + tag):
-                if el.get(W + "val") not in ("0", "false"):
+                if el.get(W + "val") not in ("0", "false") and not self._empty(el):
                     raise Unsupported(f"<w:{tag}>")
         self.raw: list[str] = []
+
+    def _empty(self, el) -> bool:
+        """A tracked change of a paragraph mark or a space, a drawn line, or the ministry's logo: no text is lost."""
+        if any((t.text or "").strip() for name in ("t", "delText") for t in el.iter(W + name)):
+            return False
+        if el.tag in (W + "ins", W + "del"):
+            return not any(e.tag in (W + "sym", W + "drawing", W + "pict", W + "object") for e in el.iter())
+        if el.tag == W + "drawing":
+            names = list(el.iter(_DP))
+            return bool(names) and all(d.get("title") == "wecotemp" or d.get("name", "").startswith("Line ") for d in names)
+        return False
 
     @staticmethod
     def _styles(data: bytes) -> tuple[dict[str, str], set[str]]:
@@ -105,6 +137,36 @@ class _File:
         return {n.get(W + "id"): "\n".join("".join(t.text or "" for t in p.iter(W + "t")) for p in n.iter(W + "p")).strip()
                 for n in ElementTree.fromstring(data).iter(W + kind)}
 
+    def _automatic(self, p) -> bool:
+        style = p.find(f"{W}pPr/{W}pStyle")
+        number = p.find(f"{W}pPr/{W}numPr/{W}numId")
+        if number is not None:
+            return number.get(W + "val") != "0"
+        return style is not None and style.get(W + "val") in self.numbered
+
+    def label(self, p) -> str:
+        """The automatic number of a paragraph. Every paragraph must be found in LibreOffice's text, in order."""
+        if self.labels is None:
+            self.labels, at = {}, 0
+            lines = [x for x in map(_squeeze, plain_text(self.path).split("\n")) if x]
+            for q in self.root.iter(W + "p"):
+                text = "".join("\n" if e.tag in (W + "br", W + "cr") else "-" if e.tag == W + "noBreakHyphen" else e.text or ""
+                               for r in q.iter(W + "r") for e in r if e.tag in (W + "t", W + "br", W + "cr", W + "noBreakHyphen"))
+                for i, part in enumerate(x for x in map(_squeeze, text.split("\n")) if x):
+                    if at >= len(lines) or not lines[at].endswith(part):
+                        raise Unsupported("automatic numbering that LibreOffice reads differently")
+                    before = lines[at][:-len(part)]
+                    if before and (i or not self._automatic(q)):
+                        raise Unsupported("automatic numbering that LibreOffice reads differently")
+                    if before:
+                        self.labels[q] = before
+                    at += 1
+                if not text.strip() and self._automatic(q) and at < len(lines) and _NUMBER.fullmatch(lines[at]):
+                    raise Unsupported("an automatic number without text")
+            if any(re.search(r"\w", x) for x in lines[at:] if not self.notes):
+                raise Unsupported("automatic numbering that LibreOffice reads differently")
+        return self.labels.get(p, "")
+
     def paragraph(self, p) -> tuple[str, list[Run]]:
         style = p.find(f"{W}pPr/{W}pStyle")
         key = style.get(W + "val") if style is not None else ""
@@ -119,6 +181,10 @@ class _File:
                     pieces.append(("text", " "))
                 elif el.tag in (W + "br", W + "cr"):
                     pieces.append(("text", "\n"))
+                elif el.tag == W + "sym":
+                    if (symbol := SYMBOLS.get((el.get(W + "font"), el.get(W + "char", "").upper()))) is None:
+                        raise Unsupported(f"<w:sym> {el.get(W + 'font')} {el.get(W + 'char')}")
+                    pieces.append(("text", symbol))
                 elif el.tag == W + "noBreakHyphen":
                     pieces.append(("text", "-"))
                 elif el.tag in (W + "endnoteReference", W + "footnoteReference"):
@@ -126,10 +192,11 @@ class _File:
                     if note:
                         pieces.append(("note", note))
         text = "".join(t for _, t in pieces)
-        number = p.find(f"{W}pPr/{W}numPr")
-        number_id = number.find(W + "numId") if number is not None else None
-        if text.strip() and (key in self.numbered and number is None or number_id is not None and number_id.get(W + "val") != "0"):
-            raise Unsupported("automatic numbering, which is not in the text")
+        if text.strip() and self._automatic(p) and (label := self.label(p)):
+            if not _NUMBER.fullmatch(label):
+                raise Unsupported("automatic numbering of another kind")
+            pieces.insert(0, ("text", label + " "))
+            text = label + " " + text
         self.raw.append("".join(f" {t} " if k == "note" else t for k, t in pieces))
         runs: list[Run] = []
         if any(k != "text" for k, _ in pieces):
@@ -260,13 +327,14 @@ def parse(path: Path, doc_id: str, source: Source) -> tuple[Law, list[str]]:
             if notes := [r for r in runs if r.kind == "note"]:
                 law.preamble.append(Node("paragraph", runs=notes))
         elif style in HISTORY and not law.body:
-            law.history.append(Amendment(re.sub(r"\s+", " ", text)))
+            whole = "".join(r.text + _text(r.runs or []) for r in runs)
+            law.history.append(Amendment(re.sub(r"\s+", " ", whole).strip()))
         elif style in HISTORY or style in NOTES:
             flush_title()
             law.body.append(Node("paragraph", runs=[Run(kind="note", runs=runs)]))
             section, stack = None, []
         elif style.startswith("#תיקונים") and (m := _AMENDED.match(text)) and all(r.kind == "text" for r in runs):
-            amended.append(re.sub(r"\s+", " ", m[1]).strip() or text)
+            amended.append(re.sub(r"\s+", " ", m[1] or m[2] or "").strip() or text)
         elif number and (style in ("#מספר סעיף", "#תיקונים") or style in SECTION_TITLE or style in CHAPTERS):
             start(_cut(runs, number.end()), number[1])
         elif style in SECTION_TITLE or style.startswith("#תיקונים") and not number:

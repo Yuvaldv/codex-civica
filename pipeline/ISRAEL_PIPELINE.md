@@ -96,11 +96,13 @@ table with inconsistent merged cells or another slip in the source.
 `--dry-run` only counts. Pages go to `municipal/israel/<document id>.md`. There is no JSON copy: it would
 double the size of the repository, and the pages can be made again from the `.docx` files.
 
-Of 7,791 listed bylaws, 1,287 are marked repealed and left out, and 203 are listed twice (same authority and
-title; the last updated is kept). 5,970 are on the site. The other 331 are not: 176 have something the parser
-does not support (131 of them automatic numbering), 57 files hold another bylaw than the one listed, 20 failed
-the word check, and 78 have no `.docx`.
+Of 7,791 listed bylaws, 1,287 are marked repealed and left out, and 213 are listed twice (same authority and
+title; the last updated is kept). 6,111 are on the site. The other 180 are not: 78 have no `.docx`, 58 files hold
+another bylaw than the one listed, and 44 have something the parser does not support (numbers that LibreOffice
+reads differently, pictures, struck-out text).
 
+- **Automatic numbers** are not in a file's text. LibreOffice (`soffice`) works them out, and is used only for the
+  files that have them; every paragraph must then be found in its output, in order.
 - **Checks**: every word of the file is on the page, and no other. `docx_bylaw.mend` only puts back brackets
   and hyphens that old Word files store in display order.
 - **Validity**: the database marks repealed bylaws only, and is known to be incomplete. Pages say it was not checked.

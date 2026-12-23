@@ -7,6 +7,7 @@ import tempfile
 import unittest
 import zipfile
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
@@ -61,9 +62,31 @@ class Parse(unittest.TestCase):
     def test_what_would_lose_text_is_refused(self):
         with self.assertRaises(Unsupported):
             parse(docx(*BYLAW, extra="<w:p><w:r><w:drawing/></w:r></w:p>"), "1", Source("", "", "", "", "", ""))
-        numbered = '<w:p><w:pPr><w:numPr><w:numId w:val="3"/></w:numPr></w:pPr><w:r><w:t>טקסט</w:t></w:r></w:p>'
+        with self.assertRaises(Unsupported):  # a number LibreOffice does not print
+            numbered = '<w:p><w:pPr><w:numPr><w:numId w:val="3"/></w:numPr></w:pPr><w:r><w:t>טקסט</w:t></w:r></w:p>'
+            with mock.patch("israel.docx_bylaw.plain_text", return_value=""):
+                parse(docx(*BYLAW, extra=numbered), "1", Source("", "", "", "", "", ""))
+
+    def test_automatic_numbers(self):
+        def p(text: str, automatic: bool) -> str:
+            number = '<w:numPr><w:ilvl w:val="0"/><w:numId w:val="1"/></w:numPr>' if automatic else ""
+            return f'<w:p><w:pPr><w:pStyle w:val="s5"/>{number}</w:pPr><w:r><w:t>{text}</w:t></w:r></w:p>'
+        path = docx(BYLAW[0], extra=p("לא יחנה אדם.", True) + p("(ב) פטור לנכה.", False) + p("ישלם אגרה.", True))
+        printed = 'חוק עזר לדוגמה (חניה), תשכ"ד1964-\n1. לא יחנה אדם.\n(ב) פטור לנכה.\n2. ישלם אגרה.\n'
+        with mock.patch("israel.docx_bylaw.plain_text", return_value=printed):
+            law, raw = parse(path, "1", Source("", "", "", "", "", ""))
+        self.assertEqual([n.number for n in law.body], ["1.", "2."])
+        self.assertEqual(verify(raw, render_body(law, municipal.LABELS, lambda r: None)), [])
+        for other in (printed.replace("ישלם", "לא ישלם"), printed + "3. עוד שורה\n", printed.replace("(ב) פטור", "3. (ב) פטור")):
+            with mock.patch("israel.docx_bylaw.plain_text", return_value=other), self.assertRaises(Unsupported):
+                parse(path, "1", Source("", "", "", "", "", ""))
+
+    def test_a_tracked_change_with_text_is_refused_and_an_empty_one_is_not(self):
+        change = '<w:p><w:pPr><w:rPr><w:ins w:id="1"/></w:rPr></w:pPr><w:r><w:t>סוף</w:t></w:r></w:p>'
+        parse(docx(*BYLAW, extra=change), "1", Source("", "", "", "", "", ""))
+        change = '<w:p><w:ins w:id="1"><w:r><w:t>נוסף</w:t></w:r></w:ins></w:p>'
         with self.assertRaises(Unsupported):
-            parse(docx(*BYLAW, extra=numbered), "1", Source("", "", "", "", "", ""))
+            parse(docx(*BYLAW, extra=change), "1", Source("", "", "", "", "", ""))
 
 
 class Mend(unittest.TestCase):
