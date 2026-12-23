@@ -193,9 +193,20 @@ def corpus_of(titles: dict[str, str]) -> dict[str, str]:
     return {title_key(t): i for i, t in titles.items() if keys[title_key(t)] == 1}
 
 
+def published_titles() -> dict[str, str]:
+    """law id -> title with its year, for the laws a partial run does not read."""
+    titles = {}
+    for path in JSON_DIR.glob("*.json"):
+        with path.open(encoding="utf-8") as f:
+            line = next(x for x in f if x.startswith(' "title": '))
+        titles[path.stem] = json.loads(line.split(": ", 1)[1].rstrip().rstrip(","))
+    return titles
+
+
 def convert(ids: list[str], *, offline: bool = False, dry_run: bool = False) -> int:
     titles = {i: field(existing_frontmatter(i), "title_he") for i in ids}
     on_site = {p.stem: field(existing_frontmatter(p.stem), "title_he") for p in PAGES_DIR.glob("[0-9]*.md")}
+    full_titles = published_titles()
     raw = load_raw(titles, offline)
     failures: dict[str, list[str]] = {i: ["no source page found"] for i in ids if i not in raw}
 
@@ -217,7 +228,7 @@ def convert(ids: list[str], *, offline: bool = False, dry_run: bool = False) -> 
         corpus = corpus_of(on_site | {i: titles[i] for i in laws})
         pages = load_pages(list(laws.values()), corpus, offline)
         for law in laws.values():
-            resolve_links(law, corpus, pages, {i: x.title for i, x in laws.items()})
+            resolve_links(law, corpus, pages, full_titles | {i: x.title for i, x in laws.items()})
         # Anchors as they will be after this run: new laws from the parse, others from disk.
         link = linker({i: {n.anchor for n in walk(law.body) if n.anchor} for i, law in laws.items()})
         bodies = {i: render_body(law, LABELS, link) for i, law in sorted(laws.items())}

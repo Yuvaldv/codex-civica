@@ -6283,7 +6283,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%95%D7%A7%D7%97%D7%99%D7%9D",
+         "law": "2000924",
          "runs": [
           {
            "text": "בפקודת הרוקחים [נוסח חדש], התשמ״א–1981"
@@ -6305,7 +6305,7 @@
    "title": [
     {
      "kind": "link",
-     "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%95%D7%A7%D7%97%D7%99%D7%9D",
+     "law": "2000924",
      "runs": [
       {
        "text": "פקודת הרוקחים"
@@ -6361,7 +6361,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%95%D7%A7%D7%97%D7%99%D7%9D",
+         "law": "2000924",
          "runs": [
           {
            "text": "ו־55ג1 לפקודת הרוקחים"
@@ -6381,7 +6381,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%95%D7%A7%D7%97%D7%99%D7%9D",
+         "law": "2000924",
+         "section": "section-55א",
          "runs": [
           {
            "text": "בסעיף 55א לפקודת הרוקחים"
@@ -6431,7 +6432,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%95%D7%A7%D7%97%D7%99%D7%9D",
+       "law": "2000924",
        "runs": [
         {
          "text": "פקודת הרוקחים"
@@ -6443,7 +6444,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%95%D7%A7%D7%97%D7%99%D7%9D",
+       "law": "2000924",
        "runs": [
         {
          "text": "פקודת הרוקחים"
@@ -6484,7 +6485,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%95%D7%A7%D7%97%D7%99%D7%9D",
+       "law": "2000924",
        "runs": [
         {
          "text": "ו־55ז1 לפקודת הרוקחים"
@@ -6525,7 +6526,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%95%D7%A7%D7%97%D7%99%D7%9D",
+       "law": "2000924",
+       "section": "section-55א1",
        "runs": [
         {
          "text": "סעיף 55א1 לפקודת הרוקחים"
@@ -6563,7 +6565,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%95%D7%A7%D7%97%D7%99%D7%9D",
+       "law": "2000924",
+       "section": "section-55ג1",
        "runs": [
         {
          "text": "סעיף 55ג1(ז) לפקודת הרוקחים"
@@ -6595,7 +6598,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%95%D7%A7%D7%97%D7%99%D7%9D",
+       "law": "2000924",
+       "section": "section-55א11",
        "runs": [
         {
          "text": "סעיף 55א11(ב) ו־(ב1) לפקודת הרוקחים"
@@ -6661,7 +6665,8 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%95%D7%A7%D7%97%D7%99%D7%9D",
+           "law": "2000924",
+           "section": "section-55א",
            "runs": [
             {
              "text": "בסעיף 55א לפקודת הרוקחים"
@@ -6682,7 +6687,8 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%95%D7%A7%D7%97%D7%99%D7%9D",
+           "law": "2000924",
+           "section": "section-55א12ד",
            "runs": [
             {
              "text": "בסעיף 55א12ד(א) לפקודת הרוקחים"
@@ -6703,7 +6709,8 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%95%D7%A7%D7%97%D7%99%D7%9D",
+           "law": "2000924",
+           "section": "section-55א",
            "runs": [
             {
              "text": "בסעיף 55א לפקודת הרוקחים"
@@ -6715,7 +6722,7 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%95%D7%A7%D7%97%D7%99%D7%9D",
+           "law": "2000924",
            "runs": [
             {
              "text": "בתוספת רביעית ב'1 לפקודת הרוקחים"
@@ -6749,7 +6756,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%95%D7%A7%D7%97%D7%99%D7%9D",
+       "law": "2000924",
+       "section": "section-55ג1",
        "runs": [
         {
          "text": "סעיף 55ג1(ז) לפקודת הרוקחים"
@@ -6761,7 +6769,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%95%D7%A7%D7%97%D7%99%D7%9D",
+       "law": "2000924",
        "runs": [
         {
          "text": "בתוספת רביעית ב'1 לפקודת הרוקחים"
@@ -6792,7 +6800,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%95%D7%A7%D7%97%D7%99%D7%9D",
+       "law": "2000924",
+       "section": "section-55ב",
        "runs": [
         {
          "text": "סעיף 55ב(ב)(2) לפקודת הרוקחים"
@@ -6813,7 +6822,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%95%D7%A7%D7%97%D7%99%D7%9D",
+       "law": "2000924",
        "runs": [
         {
          "text": "להגדרה ”מעבדה מוכרת” בסעיף 55א לפקודת הרוקחים"
@@ -6834,7 +6843,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%95%D7%A7%D7%97%D7%99%D7%9D",
+       "law": "2000924",
+       "section": "section-55א10",
        "runs": [
         {
          "text": "סעיף 55א10(א) לפקודת הרוקחים"
@@ -6856,7 +6866,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%95%D7%A7%D7%97%D7%99%D7%9D",
+       "law": "2000924",
+       "section": "section-55א",
        "runs": [
         {
          "text": "בסעיף 55א לפקודת הרוקחים"
@@ -6877,7 +6888,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%95%D7%A7%D7%97%D7%99%D7%9D",
+       "law": "2000924",
        "runs": [
         {
          "text": "לתוספת הרביעית ב׳1 לפקודת הרוקחים"
@@ -6889,7 +6900,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%95%D7%A7%D7%97%D7%99%D7%9D",
+       "law": "2000924",
+       "section": "section-55א12ד",
        "runs": [
         {
          "text": "בסעיף 55א12ד(ב) לפקודת הרוקחים"
@@ -6920,7 +6932,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%95%D7%A7%D7%97%D7%99%D7%9D",
+       "law": "2000924",
        "runs": [
         {
          "text": "פקודת הרוקחים"
@@ -6961,7 +6973,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%94_%D7%A2%D7%9C_%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA_%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8_(%D7%9E%D7%96%D7%95%D7%9F)",
+         "law": "2000839",
          "runs": [
           {
            "text": "בחוק הגנה על בריאות הציבור (מזון), התשע״ו–2015"
@@ -7078,7 +7090,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%94_%D7%A2%D7%9C_%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA_%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8_(%D7%9E%D7%96%D7%95%D7%9F)",
+       "law": "2000839",
        "runs": [
         {
          "text": "חוק הגנה על בריאות הציבור (מזון)"
@@ -7128,7 +7140,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%94_%D7%A2%D7%9C_%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA_%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8_(%D7%9E%D7%96%D7%95%D7%9F)",
+         "law": "2000839",
+         "section": "section-52",
          "runs": [
           {
            "text": "וסעיף 52 לחוק הגנה על בריאות הציבור (מזון)"
@@ -7219,7 +7232,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%94_%D7%A2%D7%9C_%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA_%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8_(%D7%9E%D7%96%D7%95%D7%9F)",
+         "law": "2000839",
          "runs": [
           {
            "text": "ו־321 לחוק הגנה על בריאות הציבור (מזון)"
@@ -7240,7 +7253,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%94_%D7%A2%D7%9C_%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA_%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8_(%D7%9E%D7%96%D7%95%D7%9F)",
+         "law": "2000839",
+         "section": "section-67",
          "runs": [
           {
            "text": "סעיף 67 לחוק הגנה על בריאות הציבור (מזון)"
@@ -7261,7 +7275,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%94_%D7%A2%D7%9C_%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA_%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8_(%D7%9E%D7%96%D7%95%D7%9F)",
+         "law": "2000839",
+         "section": "section-115",
          "runs": [
           {
            "text": "סעיף 115 לחוק הגנה על בריאות הציבור (מזון)"
@@ -7282,7 +7297,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%94_%D7%A2%D7%9C_%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA_%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8_(%D7%9E%D7%96%D7%95%D7%9F)",
+         "law": "2000839",
+         "section": "section-313ב",
          "runs": [
           {
            "text": "סעיף 313ב לחוק הגנה על בריאות הציבור (מזון)"
@@ -7345,7 +7361,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%94_%D7%A2%D7%9C_%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA_%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8_(%D7%9E%D7%96%D7%95%D7%9F)",
+         "law": "2000839",
          "runs": [
           {
            "text": "ו-41(ב) לחוק הגנה על בריאות הציבור (מזון)"
@@ -7368,7 +7384,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%94_%D7%A2%D7%9C_%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA_%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8_(%D7%9E%D7%96%D7%95%D7%9F)",
+       "law": "2000839",
+       "section": "section-3א",
        "runs": [
         {
          "text": "סעיף 3א(א) לחוק הגנה על בריאות הציבור (מזון)"

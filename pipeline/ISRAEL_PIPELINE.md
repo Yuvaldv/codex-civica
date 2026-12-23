@@ -54,7 +54,7 @@ What is *not* checked: whether the source's editors consolidated an amendment co
 
 ## Status
 
-1,067 laws are converted. Merged table cells are kept in the JSON as `spans`
+1,071 laws are converted. Merged table cells are kept in the JSON as `spans`
 and rendered as an HTML table; a table whose merged cells do not add up is refused. Pictures are linked.
 Subpages of the source (drafts, variants) are never used.
 
@@ -62,8 +62,7 @@ The register marks a law "in force" from the day it is published. If it starts l
 `in_force_from`, plus `in_force_partly` when some sections start on another day, and the site shows it as not
 yet in force. Provisions that start later are found by the source's own notes, see `site/scripts/future-notes.js`.
 
-Of 1,085 laws the register lists as in force (2026-12-23), 18 are not on the site. 14 have no source page. Four use markup that is not supported: 2000297 and 2238756
-(formulas), 2000839 (a table inside a table) and 2000924 (uneven table). Laws the register calls
+Of 1,085 laws the register lists as in force (2026-12-23), 14 are not on the site: they have no source page. Laws the register calls
 repealed or expired are left out. A few it still calls in force are over by their own text: `ENDED` in
 `knesset.py` lists them, and their pages say so (`expired_on`).
 

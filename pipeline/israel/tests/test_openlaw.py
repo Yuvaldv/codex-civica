@@ -10,7 +10,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
 from common.frontmatter import split_frontmatter  # noqa: E402
 from common.law_markdown import render_body  # noqa: E402
-from common.law_model import Amendment, flatten, load, to_json  # noqa: E402
+from common.law_model import Amendment, flatten, from_json, load, to_json  # noqa: E402
 from israel.convert import JSON_DIR, LABELS, PAGES_DIR, corpus_of, linker, without_year  # noqa: E402
 from israel.knesset import hebrew_year, pending_amendments  # noqa: E402
 from israel.openlaw_parser import (  # noqa: E402
@@ -188,6 +188,27 @@ class MoreLayout(unittest.TestCase):
                             "@ 1. : {{טורים שווים | איגוד | שם}}\n@ 2. : {{טורים שווים | חברה | מען}}")
         self.assertEqual([[flatten(c) for c in row] for row in law.body[-1].rows],
                          [["", "הגוף", "המידע"], ["1.", "איגוד", "שם"], ["2.", "חברה", "מען"]])
+
+    def test_formula_with_subscripts_and_fractions(self):
+        _, md = self.check("@ 9. : <math>\\frac{\\mathrm{q}_1}{\\mathrm{Qu}_{1}} + \\cdots</math>\n"
+                           ": {{משמאל לימין|50% × {{sfrac|גודל=100%|{{מוקטן|a b}}|c}}}}")
+        self.assertIn("\u2066(q<sub>1</sub> ÷ Qu<sub>1</sub>) + ⋯\u2069", md)
+        self.assertIn("\u206650% × (a b) ÷ (c)\u2069", md)
+
+    def test_struck_publication_and_indented_cells(self):
+        source = PAGE.replace("((25|תיקון מס' 2))", "((<s>25 {{מוקטן|(אנגלית)}}</s>|ביטול))").replace(
+            "<פרסום>", "@ 9. : כך:\n{|\n| <עוגן פרט 1> : א || :: ב {{ש}} : ג\n|}\n\n<פרסום>")
+        law = parse(source)
+        self.assertEqual(validate(law, source, render(law), "42"), [])
+        self.assertIn("- <del>תשס\"א, 25 (אנגלית)</del> – ביטול", render(law))
+        self.assertIn("| א | ב <br/> ג |", render(law))
+
+    def test_table_inside_a_cell(self):
+        law, md = self.check("@ 9. : כך:\n{|\n! א !! ב\n|-\n| ראשון || שני:\n: {| dir=\"ltr\"\n! X !! Y\n|-\n"
+                             "| 1 || [[חוק אחר|קישור]]\n|}\n: (2) המשך\n|-\n| סוף || תא\n|}")
+        self.assertIn("<td>שני:<table><thead><tr><th>X</th><th>Y</th></tr></thead><tbody><tr><td>1</td>"
+                      "<td>[קישור](./77.md)</td></tr></tbody></table>(2) המשך</td></tr><tr><td>סוף</td>", md)
+        self.assertEqual(to_json(from_json(to_json(law))), to_json(law))
 
     def test_table_after_a_provision_number(self):
         law, _ = self.check("@ 9. : כך:\n:: (2) {| width=\"100%\"\n! א !! ב\n|-\n| : 1 || 2\n|}\n: (ב) המשך")

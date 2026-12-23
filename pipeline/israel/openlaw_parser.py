@@ -40,7 +40,7 @@ class RawPage:
 _ANCHOR_TAG = re.compile(r"\s*<עוגן:?[^>]*>")
 # Text that no markup can start in; whitespace before an anchor tag belongs to the tag.
 _PLAIN = re.compile(r"(?:[^(\[{<'\s]|\s(?!\s*<עוגן))+")
-_TRANSPARENT_TEMPLATES = {"מוקטן", "מוגדל", "מוגדל2", "ממורכז", "ממוכז", "שמאל", "משמאל לימין"}
+_TRANSPARENT_TEMPLATES = {"מוקטן", "מוגדל", "מוגדל2", "ממורכז", "ממוכז", "שמאל", "מימין לשמאל"}
 
 
 def _template_end(s: str, i: int) -> int | None:
@@ -63,6 +63,19 @@ def _wrapped(text: str) -> list[Run]:
     return [Run("("), *runs, Run(")")]
 
 
+def _unindented(text: str) -> str:
+    """Colons that open a cell only indent it."""
+    return re.sub(r"^:+\s+", "", text.strip())
+
+
+def _left_to_right(runs: list[Run]) -> list[Run]:
+    """A formula without Hebrew reads left to right, also inside a Hebrew line."""
+    text = flatten(runs)
+    if re.search(f"[{HE}]", text) or not re.search(r"\s", text.strip()):
+        return runs
+    return [Run("\u2066"), *runs, Run("\u2069")]
+
+
 def _template(name: str, args: list[str]) -> list[Run]:
     """Inline meaning of a template; every argument that holds text is kept."""
     name = name.strip()
@@ -72,23 +85,25 @@ def _template(name: str, args: list[str]) -> list[Run]:
         return [Run("\n")]
     if name in _TRANSPARENT_TEMPLATES and len(args) == 1:
         return parse_inline(args[0])
+    if name == "משמאל לימין" and len(args) == 1:
+        return _left_to_right(parse_inline(args[0].strip()))
     if name == "=" and not args:
         return [Run("=")]
     if name in ("דוכיווני", "דוכיווני שווה", "דוכיווני ממורכז") and len(args) in (2, 3):
         out: list[Run] = []  # term, foreign term, remark
-        for part in filter(None, (a.strip() for a in args)):
+        for part in filter(None, (_unindented(a) for a in args)):
             out += [Run(" " if part[0] == "(" else " – ")] * bool(out) + parse_inline(part)
         return out
     if name == "טקסט תחתי" and len(args) == 2:  # caption under a line to fill in
         return [*parse_inline(args[0].strip()), Run("\n"), *parse_inline(args[1].strip())]
-    if name == "שבר" and len(args) == 2:
+    if name in ("שבר", "sfrac") and len(args) == 2:
         return [*_wrapped(args[0]), Run(" ÷ "), *_wrapped(args[1])]
     if name == "בלוק" and len(args) == 1:
         return _wrapped(args[0])
     if name == "עמודות" and len(args) == 2:
         return parse_inline(args[1].strip())
     if name in ("טורים שווים", "טורים שווים ממורכז") and args:
-        cells = [parse_inline(a.strip()) for a in args]
+        cells = [parse_inline(_unindented(a)) for a in args]
         return [Run("\n"), *(x for k, c in enumerate(cells) for x in ([Run(" – ")] if k else []) + c)]
     raise Unsupported(f"template: {name}")
 
@@ -232,6 +247,7 @@ _SECTION_NUMBER = re.compile(r"(\d\S*?\.|[^\s.()]+\.|\([^()\s]*\))(?=\s|$)")
 _LINE_NUMBER = re.compile(rf"(\"?(?:\([^()\s]{{1,6}}\))+|\d+(?:\.\d+)*[{HE}]?\.|[{HE}]{{1,2}}\d?\.)(?=\s|$)")
 _CELL_ATTRS = re.compile(r"^\s*(?:(?:[\w-]+=\"[^\"]*\"\s*)+(?:\|(?!\|))?"
                          r"|(?:[\w-]+=(?:\"[^\"]*\"|[\w%]+)\s*)+\|(?!\|))")
+_NESTED = "\ue000"  # stands for a table inside a cell while the cell is read
 _SPAN = re.compile(r"\b(col|row)span=\"?(\d+)\"?")
 
 
@@ -240,13 +256,42 @@ def _take_fix(s: str) -> tuple[str, str | None]:
     return _FIX.sub("", s).strip(), ", ".join(fixes) or None
 
 
+def _table_end(lines: list[str], i: int) -> int:
+    """Index of the line that closes the table whose content starts at line i."""
+    depth = 1
+    for k in range(i, len(lines)):
+        s = lines[k].strip()
+        depth += bool(re.match(r":*\s*\{\|", s)) - s.startswith("|}")
+        if not depth:
+            return k
+    raise Unsupported("unclosed table")
+
+
+def _cell(text: str, nested: list[Node]) -> list[Run]:
+    first, *rest = re.sub(r"(^|\{\{ש\}\})((?:\s*<עוגן[^>]*>)*\s*):+\s*", r"\1\2", text).split(_NESTED)
+    runs = parse_inline(first)
+    for part in rest:
+        runs += [Run(kind="table", table=nested.pop(0)), *parse_inline(re.sub(r"^(?:\{\{ש\}\})+", "", part))]
+    return runs
+
+
 def _parse_table(lines: list[str]) -> Node:
     node = Node("table")
     row: list[str] | None = None
     raw: list[tuple[bool, list[str]]] = []
-    for line in lines:
-        s = line.strip()
-        if m := re.match(r"\|-+\s*(?=\|\|)", s):  # cells typed on the separator line itself
+    nested: list[Node] = []  # in the order of their marks in the text
+    i = 0
+    while i < len(lines):
+        s = lines[i].strip()
+        i += 1
+        if re.match(r":*\s*\{\|", s):
+            end = _table_end(lines, i)
+            if not row:
+                raise Unsupported(f"nested table: {s[:50]}")
+            nested.append(_parse_table(lines[i:end]))
+            row[-1] += _NESTED
+            i = end + 1
+        elif m := re.match(r"\|-+\s*(?=\|\|)", s):  # cells typed on the separator line itself
             row = [""]
             raw.append((False, row))
             row.extend(s[m.end() + 2:].split("||"))
@@ -259,7 +304,7 @@ def _parse_table(lines: list[str]) -> Node:
                 raw.append((header, row))
             row.extend(re.split(r"!!|\|\|", s[1:]) if header else s[1:].split("||"))
         elif s and row:
-            row[-1] += "{{ש}}" + s
+            row[-1] += "{{ש}}" + re.sub(r"^:+\s*", "", s)
         elif s:
             raise Unsupported(f"table content: {s[:50]}")
     for header, cells in raw:
@@ -270,7 +315,7 @@ def _parse_table(lines: list[str]) -> Node:
                 raise Unsupported(f"merged cell: {cell[:50]}")
             if span:
                 node.spans.append([len(node.rows), c, span.get("col", 1), span.get("row", 1)])
-        node.rows.append([parse_inline(re.sub(r"^\s*:+\s*", "", _CELL_ATTRS.sub("", c)).strip()) for c in cells])
+        node.rows.append([_cell(_CELL_ATTRS.sub("", c).strip(), nested) for c in cells])
         if header and node.header_rows == len(node.rows) - 1:
             node.header_rows += 1
     if node.spans:
@@ -316,7 +361,7 @@ def _columns_row(text: str) -> _Row | None:
     m = _COLUMNS_ROW.match(text)
     if not m or _template_end(text, text.index("{{")) != len(text):
         return None
-    cells = [parse_inline(re.sub(r"\s*\n:*\s*", "\n", c).strip()) for c in _split_pipes(text[m.end() + 1:-2])]
+    cells = [parse_inline(_unindented(re.sub(r"\s*\n:*\s*", "\n", c))) for c in _split_pipes(text[m.end() + 1:-2])]
     if m["fix"]:
         cells[0].append(Run(kind="note", runs=[Run(" " + m["fix"].strip())]))
     is_form = re.search(r"\.{5}|_{5}", text)  # dotted lines to sign on, not a header
@@ -464,10 +509,7 @@ def parse_blocks(text: str) -> list[Node]:
             line = re.sub(r"(\{\{[^{}|]*\||\{\{ש\}\}\|)\s*:+\s*", r"\1", line)
         if m := re.match(r"(:*)\s*\{\|", line):
             start = i
-            while i < len(lines) and not lines[i].strip().startswith("|}"):
-                i += 1
-            if i == len(lines):
-                raise Unsupported("unclosed table")
+            i = _table_end(lines, i)
             table = _parse_table(lines[start:i])
             if m.group(1):
                 b.child(len(m.group(1)), table)
@@ -571,6 +613,8 @@ def link_runs(runs: list[Run]):
         if r.kind == "link":
             yield r
         yield from link_runs(r.runs)
+        for cell in (c for row in r.table.rows for c in row) if r.table else ():
+            yield from link_runs(cell)
 
 
 def all_runs(nodes: list[Node]):
@@ -655,13 +699,15 @@ def parse_history(text: str) -> list[Amendment]:
         if end is None:
             raise Unsupported(f"history entry: {text[i:i + 60]}")
         citation, *rest = [p.strip() for p in _split_pipes(text[i + 2:end - 2])]
-        citation = flatten(parse_inline(citation))
+        runs = parse_inline(citation)
+        citation = flatten(runs)
         if m := re.match(r"[^,]*תש[^,\s]*", citation):
             volume = m.group(0)
         elif volume:
             citation = f"{volume}, {citation}"
         title = flatten(parse_inline(rest[0])) if rest else None
-        out.append(Amendment(citation, title, reshumot_url(rest[1]) if len(rest) > 1 else None))
+        out.append(Amendment(citation, title, reshumot_url(rest[1]) if len(rest) > 1 else None,
+                             struck=bool(runs) and all(r.kind == "struck" for r in runs)))
         i = end
     return out
 
@@ -680,11 +726,14 @@ class Sections:
 
 def _formula(tex: str) -> str:
     """The few TeX commands the laws use, as plain text."""
-    out = re.sub(r"\\frac\{([^{}]*)\}\{([^{}]*)\}", r"(\1 ÷ \2)", tex)
+    out = re.sub(r"\\mathrm\{(\w+)\}", r"\1", tex)
+    out = re.sub(r"_(?:(\w)|\{(\w+)\})", lambda m: f"<sub>{m[1] or m[2]}</sub>", out)
+    out = re.sub(r"\\frac\{([^{}]*)\}\{([^{}]*)\}", r"(\1 ÷ \2)", out).replace("\\cdots", "⋯")
     out = re.sub(r"\\(?:left|right)\b\s*", "", out).replace("\\times", "×").replace(" - ", " − ")
     if re.search(r"[\\{}^_]", out):
         raise Unsupported(f"formula: {tex}")
-    return re.sub(r"\s+", " ", out).strip()
+    # Written as the template with the same meaning, which parse_inline() reads.
+    return "{{משמאל לימין|" + re.sub(r"\s+", " ", out).strip() + "}}"
 
 
 def split_page(content: str) -> Sections:
@@ -694,7 +743,7 @@ def split_page(content: str) -> Sections:
     text = re.sub(r"^\{\{חוקי [^{}]*\}\}\s*$", "", text, flags=re.M)  # navigation box
     text = re.sub(r"<math>(.*?)</math>", lambda m: _formula(m[1]), text)
     text = re.sub(r"<span dir=\"?ltr\"?>(.*?)</span>", "\u2066\\1\u2069", text)  # keeps 3×10 W/cm in order
-    text = re.sub(r"</?(?:div|span|u|i|b)\b[^>]*>|<nowiki */>|\|\s*כיוון=rtl\s*(?=\|)", "", text)
+    text = re.sub(r"</?(?:div|span|u|i|b)\b[^>]*>|<nowiki */>|\|\s*(?:כיוון=rtl|גודל=\d+%)\s*(?=\|)", "", text)
     text = re.sub(r"[ \t]*\[---\][ \t]*", " ", text)  # dot leaders
     text = re.sub(r"^\[\[קטגוריה:[^\]]*\]\]\s*$", "", text, flags=re.M)
 

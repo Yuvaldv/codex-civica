@@ -11,14 +11,15 @@ from pathlib import Path
 
 SCHEMA_VERSION = 1
 
-RUN_KINDS = {"text", "link", "note", "struck", "sub", "sup"}
+RUN_KINDS = {"text", "link", "note", "struck", "sub", "sup", "table"}
 NODE_KINDS = {"heading", "section", "paragraph", "definition", "table"}
 
 
 @dataclass
 class Run:
     """A stretch of inline text. `note` is editorial, i.e. not the legislator's words;
-    `struck` is text the source marks as no longer operative."""
+    `struck` is text the source marks as no longer operative; `table` is a table inside
+    a table cell."""
 
     text: str = ""
     kind: str = "text"
@@ -26,6 +27,7 @@ class Run:
     section: str | None = None  # link target: section number
     url: str | None = None      # link target: external
     runs: list["Run"] = field(default_factory=list)  # children of note/struck
+    table: "Node | None" = None  # kind "table" only
 
 
 @dataclass
@@ -49,6 +51,7 @@ class Amendment:
     citation: str
     title: str | None = None
     url: str | None = None
+    struck: bool = False  # the source marks it as no longer in effect
 
 
 @dataclass
@@ -87,7 +90,11 @@ def walk(nodes: list[Node]):
 
 
 def flatten(runs: list[Run]) -> str:
-    return "".join(r.text + flatten(r.runs) for r in runs)
+    return "".join(r.text + flatten(r.runs) + _flatten_table(r.table) for r in runs)
+
+
+def _flatten_table(table: Node | None) -> str:
+    return "".join("\n" + " ".join(flatten(c) for c in row) for row in table.rows) if table else ""
 
 
 def _prune(value):
@@ -105,7 +112,8 @@ def to_json(law: Law) -> str:
 
 
 def _run(d: dict) -> Run:
-    return Run(**{**d, "runs": [_run(r) for r in d.get("runs", [])]})
+    table = _node(d["table"]) if "table" in d else None
+    return Run(**{**d, "runs": [_run(r) for r in d.get("runs", [])], "table": table})
 
 
 def _node(d: dict) -> Node:

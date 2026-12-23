@@ -51,9 +51,28 @@ def render_runs(runs: list[Run], link: Callable[[Run], str | None]) -> str:
             out.append(_emphasis("del", inner))
         elif r.kind in ("sub", "sup"):
             out.append(f"<{r.kind}>{inner}</{r.kind}>")
+        elif r.kind == "table":
+            out.append(_html_table(r.table, link))
         else:
             out.append(inner)
     return "".join(out).replace("\n", "<br/>")
+
+
+def _html_table(node: Node, link: Callable[[Run], str | None]) -> str:
+    """Markdown has no merged cells and no table in a cell: one line of HTML, in which MDX still reads links."""
+    spans = {(r, c): (cols, rows) for r, c, cols, rows in node.spans}
+    html = []
+    for r, row in enumerate(node.rows):
+        tag = "th" if r < node.header_rows else "td"
+        cells = []
+        for c, cell in enumerate(row):
+            cols, rows = spans.get((r, c), (1, 1))
+            attrs = (f' colSpan="{cols}"' if cols > 1 else "") + (f' rowSpan="{rows}"' if rows > 1 else "")
+            cells.append(f"<{tag}{attrs}>{render_runs(cell, link).strip()}</{tag}>")
+        html.append(f"<tr>{''.join(cells)}</tr>")
+    head, body = "".join(html[:node.header_rows]), "".join(html[node.header_rows:])
+    return ("<table>" + (f"<thead>{head}</thead>" if head else "")
+            + (f"<tbody>{body}</tbody>" if body else "") + "</table>")
 
 
 def render_body(law: Law, labels: dict[str, str], link: Callable[[Run], str | None]) -> str:
@@ -62,25 +81,9 @@ def render_body(law: Law, labels: dict[str, str], link: Callable[[Run], str | No
     def runs(rs: list[Run]) -> str:
         return render_runs(rs, link)
 
-    def merged_table(node: Node, indent: str) -> None:
-        """Markdown has no merged cells: one line of HTML, inside which MDX still reads links."""
-        spans = {(r, c): (cols, rows) for r, c, cols, rows in node.spans}
-        html = []
-        for r, row in enumerate(node.rows):
-            tag = "th" if r < node.header_rows else "td"
-            cells = []
-            for c, cell in enumerate(row):
-                cols, rows = spans.get((r, c), (1, 1))
-                attrs = (f' colSpan="{cols}"' if cols > 1 else "") + (f' rowSpan="{rows}"' if rows > 1 else "")
-                cells.append(f"<{tag}{attrs}>{runs(cell).strip()}</{tag}>")
-            html.append(f"<tr>{''.join(cells)}</tr>")
-        head, body = "".join(html[:node.header_rows]), "".join(html[node.header_rows:])
-        out.extend(["", f"{indent}<table>" + (f"<thead>{head}</thead>" if head else "")
-                    + (f"<tbody>{body}</tbody>" if body else "") + "</table>", ""])
-
     def table(node: Node, indent: str) -> None:
-        if node.spans:
-            merged_table(node, indent)
+        if node.spans or any(r.kind == "table" for row in node.rows for cell in row for r in cell):
+            out.extend(["", indent + _html_table(node, link), ""])
             return
         width = max(len(r) for r in node.rows)
         rows = [[runs(c).strip() for c in r] + [""] * (width - len(r)) for r in node.rows]
@@ -144,7 +147,8 @@ def render_body(law: Law, labels: dict[str, str], link: Callable[[Run], str | No
     if law.history:
         out.extend([f"## {labels['history']}", ""])
         for a in law.history:
-            text = " – ".join(escape(x) for x in (a.citation, a.title) if x)
+            citation = f"<del>{escape(a.citation)}</del>" if a.struck else escape(a.citation)
+            text = " – ".join(x for x in (citation, escape(a.title or "")) if x)
             out.append(f"- [{text}]({a.url})" if a.url else f"- {_guard(text)}")
         out.append("")
     return re.sub(r"\n{3,}", "\n\n", "\n".join(out)).strip() + "\n"
