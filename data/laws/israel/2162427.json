@@ -1,0 +1,249 @@
+{
+ "id": "2162427",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק השפיטה (הוראות מעבר), התשמ\"ד-1984",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A9%D7%A4%D7%99%D7%98%D7%94_(%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA_%D7%9E%D7%A2%D7%91%D7%A8)",
+  "revision": "2862339",
+  "revised_at": "2024-05-31T00:00:19Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "149863"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "הוראות מעבר"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בית משפט ובית דין שהוקמו לפני תחילתו של "
+      },
+      {
+       "kind": "link",
+       "law": "2000042",
+       "runs": [
+        {
+         "text": "חוק-יסוד: השפיטה"
+        }
+       ]
+      },
+      {
+       "text": ", רואים אותם ואת הסמכויות שניתנו להם כאילו הוקמו וניתנו על פיו."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "שינוי תארים"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בכל מקום בחיקוק שנאמר בו -"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(1)",
+     "runs": [
+      {
+       "text": "\"ממלא מקום קבוע של נשיא בית המשפט העליון\", יבוא במקומו \"המשנה לנשיא בית המשפט העליון\";"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(2)",
+     "runs": [
+      {
+       "text": "\"נשיא תורן של בית משפט מחוזי\""
+      },
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": ","
+        }
+       ]
+      },
+      {
+       "text": " יבוא במקומו \"סגן נשיא בית משפט מחוזי\";"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(3)",
+     "runs": [
+      {
+       "text": "\"נשיא תורן של בית משפט שלום\", יבוא במקומו \"סגן נשיא בית משפט שלום\"."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+         "runs": [
+          {
+           "text": "בחוק בתי המשפט, התשי\"ז-1957"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%94%D7%9E%D7%A9%D7%A4%D7%98",
+         "runs": [
+          {
+           "text": "בחוק השופטים, התשי\"ג-1953"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "הנוסח שולב "
+        },
+        {
+         "kind": "link",
+         "law": "2000117",
+         "runs": [
+          {
+           "text": "בחוק בית הדין לעבודה, התשכ\"ט-1969"
+          }
+         ]
+        },
+        {
+         "text": "."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "title": [
+    {
+     "text": "תחילה"
+    }
+   ],
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחילתו של חוק זה ביום תחילת "
+      },
+      {
+       "kind": "link",
+       "law": "2000042",
+       "runs": [
+        {
+         "text": "חוק-יסוד: השפיטה"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "נתקבל בכנסת ביום כ\"ה באדר א' התשמ\"ד (28 בפברואר 1984).",
+ "signatures": [
+  "יצחק שמיר ראש הממשלה",
+  "חיים הרצוג נשיא המדינה"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשמ\"ד, 82",
+   "title": "חוק השפיטה (הוראות מעבר)",
+   "url": "https://fs.knesset.gov.il/10/law/10_lsr_210153.pdf"
+  }
+ ],
+ "schema_version": 1
+}

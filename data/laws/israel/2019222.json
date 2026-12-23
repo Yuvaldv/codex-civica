@@ -1,0 +1,1067 @@
+{
+ "id": "2019222",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק הקלה באמצעי משמעת המוטלים על בעלי מקצועות מוסדרים, התשע״ז–2017",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A7%D7%9C%D7%94_%D7%91%D7%90%D7%9E%D7%A6%D7%A2%D7%99_%D7%9E%D7%A9%D7%9E%D7%A2%D7%AA_%D7%94%D7%9E%D7%95%D7%98%D7%9C%D7%99%D7%9D_%D7%A2%D7%9C_%D7%91%D7%A2%D7%9C%D7%99_%D7%9E%D7%A7%D7%A6%D7%95%D7%A2%D7%95%D7%AA_%D7%9E%D7%95%D7%A1%D7%93%D7%A8%D7%99%D7%9D",
+  "revision": "2934319",
+  "revised_at": "2025-05-27T15:34:07Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "2005775"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "הגדרות"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בחוק זה –"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "”התליית רישיון” – התליית רישיון לתקופה קצובה, לרבות בדרך של הפסקה זמנית של רישום בפנקס בעלי מקצוע מוסדר, השעיה מעיסוק במקצוע מוסדר וכיוצא באלה;"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "”חיקוק מסדיר” – חיקוק מהחיקוקים המפורטים "
+      },
+      {
+       "runs": [
+        {
+         "text": "בתוספת"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "”מקצוע מוסדר” – מקצוע המוסדר לפי חיקוק מסדיר;"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "”רישיון” – רישיון לעסוק במקצוע מוסדר, לרבות רישום בפנקס בעלי המקצוע המוסדר, הרשאה לשמש בעל מקצוע מוסדר וכיוצא באלה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "סמכות נשיא המדינה להקל באמצעי משמעת"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "הוטל על בעל מקצוע מוסדר, בתום הליך משמעתי בהתאם להוראות החיקוק המסדיר, אמצעי משמעת של התליית רישיון, רשאי נשיא המדינה לבקשת בעל המקצוע המוסדר, לקצר את תקופת תוקפה של התליית הרישיון כאמור או להמיר את אמצעי המשמעת כאמור באמצעי משמעת אחר הקבוע בחיקוק המסדיר; לעניין זה, ”התליית רישיון” – לרבות הפעלה של אמצעי משמעת של התליית רישיון על תנאי שהוטל על בעל המקצוע המוסדר בהליך משמעתי קודם."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "הוטל על בעל מקצוע מוסדר, בתום הליך משמעתי בהתאם להוראות החיקוק המסדיר, אמצעי משמעת של ביטול רישיון, ונקבעה בחיקוק המסדיר הוראה המתנה את הליכי חידוש הרישיון לאחר הטלת אמצעי משמעת כאמור בחלוף תקופה מסוימת, רשאי נשיא המדינה לבקשת בעל המקצוע המוסדר, לקצר את התקופה האמורה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "בקשה לנשיא המדינה ובחינתה"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "בקשה לנשיא המדינה לפי "
+      },
+      {
+       "kind": "link",
+       "section": "section-2",
+       "runs": [
+        {
+         "text": "סעיף 2"
+        }
+       ]
+      },
+      {
+       "text": " תוגש רק בהתקיים שניים אלה:"
+      }
+     ],
+     "children": [
+      {
+       "kind": "paragraph",
+       "number": "(1)",
+       "runs": [
+        {
+         "text": "חלפו עשרה חודשים לפחות מיום כניסתם לתוקף של התליית הרישיון או של ביטול הרישיון, לפי העניין;"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(2)",
+       "runs": [
+        {
+         "text": "ההחלטה בהליך המשמעתי שבה הותלה הרישיון או בוטל הרישיון, הפכה סופית."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "לצורך בחינת בקשה להקלה כאמור בסעיף קטן (א) תובא לפני נשיא המדינה, חוות דעת מאת מי שהוסמך לכך בידי השר הממונה על ביצוע החיקוק המסדיר מבין גורמי המקצוע הממלאים תפקיד בהליכי הרישוי או השיפוט המשמעתי במסגרת החיקוק המסדיר, ולעניין אמצעי משמעת שהוטל על עורך דין לפי "
+      },
+      {
+       "kind": "link",
+       "law": "2000798",
+       "runs": [
+        {
+         "text": "חוק לשכת עורכי הדין, התשכ״א–1961"
+        }
+       ]
+      },
+      {
+       "text": " – מאת ועדת האתיקה הארצית של לשכת עורכי הדין; חוות דעת כאמור תובא לפני הנשיא בתוך פרק זמן סביר בנסיבות העניין ולא יאוחר מ־30 ימים מיום שנתבקשה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "תיקון "
+    },
+    {
+     "runs": [
+      {
+       "text": "התוספת"
+      }
+     ]
+    }
+   ],
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שר המשפטים, באישור ועדת החוקה, חוק ומשפט של הכנסת, רשאי לשנות, בצו, את "
+      },
+      {
+       "runs": [
+        {
+         "text": "התוספת"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "title": [
+    {
+     "text": "ביצוע ותקנות"
+    }
+   ],
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "שר המשפטים ממונה על ביצוע חוק זה והוא רשאי להתקין תקנות לביצועו."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "תקנות לפי חוק זה טעונות אישור של ועדת החוקה, חוק ומשפט של הכנסת."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "title": [
+    {
+     "text": "תחילה"
+    }
+   ],
+   "anchor": "section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחילתו של חוק זה 90 ימים מיום פרסומו."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7.",
+   "title": [
+    {
+     "text": "תחולה"
+    }
+   ],
+   "anchor": "section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "הוראות "
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיפים 1 עד 3"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "runs": [
+        {
+         "text": "ו־5"
+        }
+       ]
+      },
+      {
+       "text": " יחולו גם על אמצעי משמעת של התליית רישיון או של ביטול רישיון שהוטלו לפני יום תחילתו של חוק זה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "תוספת"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-1"
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "("
+      },
+      {
+       "runs": [
+        {
+         "text": "סעיף 1, להגדרה ”חיקוק מסדיר”"
+        }
+       ]
+      },
+      {
+       "text": ")"
+      }
+     ]
+    }
+   ],
+   "level": 3,
+   "anchor": "part-2"
+  },
+  {
+   "kind": "section",
+   "number": "1.",
+   "anchor": "schedule-1-section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%9E%D7%99%D7%9C%D7%93%D7%95%D7%AA",
+       "runs": [
+        {
+         "text": "פקודת המיילדות"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "anchor": "schedule-1-section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "law": "2000874",
+       "runs": [
+        {
+         "text": "פקודת המדידות"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "anchor": "schedule-1-section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "law": "2001186",
+       "runs": [
+        {
+         "text": "חוק רואי חשבון, התשט״ו–1955"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "anchor": "schedule-1-section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "law": "2000338",
+       "runs": [
+        {
+         "text": "חוק המהנדסים והאדריכלים, התשי״ח–1958"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "anchor": "schedule-1-section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "law": "2000798",
+       "runs": [
+        {
+         "text": "חוק לשכת עורכי הדין, התשכ״א–1961"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "6.",
+   "anchor": "schedule-1-section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "law": "2000492",
+       "runs": [
+        {
+         "text": "חוק הפטנטים, התשכ״ז–1967"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "7.",
+   "anchor": "schedule-1-section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "law": "2000659",
+       "runs": [
+        {
+         "text": "חוק חוקרים פרטיים ושירותי שמירה, התשל״ב–1972"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "8.",
+   "anchor": "schedule-1-section-8",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "law": "2000466",
+       "runs": [
+        {
+         "text": "חוק הספנות (ימאים), התשל״ג–1973"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "9.",
+   "anchor": "schedule-1-section-9",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "law": "2000433",
+       "runs": [
+        {
+         "text": "חוק הנוטריונים, התשל״ו–1976"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "10.",
+   "anchor": "schedule-1-section-10",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%95%D7%A4%D7%90%D7%99%D7%9D",
+       "runs": [
+        {
+         "text": "פקודת הרופאים [נוסח חדש], התשל״ז–1976"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "11.",
+   "anchor": "schedule-1-section-11",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "law": "2000506",
+       "runs": [
+        {
+         "text": "חוק הפסיכולוגים, התשל״ז–1977"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "12.",
+   "anchor": "schedule-1-section-12",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A8%D7%95%D7%A4%D7%90%D7%99_%D7%94%D7%A9%D7%99%D7%A0%D7%99%D7%99%D7%9D",
+       "runs": [
+        {
+         "text": "פקודת רופאי השיניים [נוסח חדש], התשל״ט–1979"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "13.",
+   "anchor": "schedule-1-section-13",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A8%D7%95%D7%A7%D7%97%D7%99%D7%9D",
+       "runs": [
+        {
+         "text": "פקודת הרוקחים [נוסח חדש], התשמ״א–1981"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "14.",
+   "anchor": "schedule-1-section-14",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "law": "2000593",
+       "runs": [
+        {
+         "text": "חוק השימוש בהיפנוזה, התשמ״ד–1984"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "15.",
+   "anchor": "schedule-1-section-15",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "law": "2000483",
+       "runs": [
+        {
+         "text": "חוק העיסוק באופטומטריה, התשנ״א–1991"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "16.",
+   "anchor": "schedule-1-section-16",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "law": "2000523",
+       "runs": [
+        {
+         "text": "חוק הרופאים הווטרינרים, התשנ״א–1991"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "17.",
+   "anchor": "schedule-1-section-17",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "law": "2000478",
+       "runs": [
+        {
+         "text": "חוק העובדים הסוציאליים, התשנ״ו–1996"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "18.",
+   "anchor": "schedule-1-section-18",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "law": "2000428",
+       "runs": [
+        {
+         "text": "חוק המתווכים במקרקעין, התשנ״ו–1996"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "19.",
+   "anchor": "schedule-1-section-19",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "law": "2000015",
+       "runs": [
+        {
+         "text": "חוק שמאי מקרקעין, התשס״א–2001"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "20.",
+   "anchor": "schedule-1-section-20",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A1%D7%93%D7%A8%D7%AA_%D7%94%D7%A2%D7%99%D7%A1%D7%95%D7%A7_%D7%91%D7%99%D7%99%D7%A6%D7%95%D7%92_%D7%A2%D7%9C_%D7%99%D7%93%D7%99_%D7%99%D7%95%D7%A2%D7%A6%D7%99_%D7%9E%D7%A1",
+       "runs": [
+        {
+         "text": "חוק הסדרת העיסוק בייצוג על ידי יועצי מס, התשס״ה–2005"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "21.",
+   "anchor": "schedule-1-section-21",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "law": "2000453",
+       "runs": [
+        {
+         "text": "חוק הסדרת העיסוק במקצועות הבריאות, התשס״ח–2008"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "22.",
+   "anchor": "schedule-1-section-22",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "law": "2000252",
+       "runs": [
+        {
+         "text": "חוק ההנדסאים והטכנאים המוסמכים, התשע״ג–2012"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "23.",
+   "anchor": "schedule-1-section-23",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "law": "2006522",
+       "runs": [
+        {
+         "text": "חוק רישוי שירותים ומקצועות בענף הרכב, התשע״ו–2016"
+        }
+       ]
+      },
+      {
+       "text": " – "
+      },
+      {
+       "runs": [
+        {
+         "text": "פרק ט׳: שמאות רכב"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "24.",
+   "anchor": "schedule-1-section-24",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%98%D7%95%D7%A2%D7%A0%D7%99%D7%9D_%D7%94%D7%A9%D7%A8%D7%A2%D7%99%D7%99%D7%9D",
+       "runs": [
+        {
+         "text": "תקנות הטוענים השרעיים, התשכ״ג–1963"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "25.",
+   "anchor": "schedule-1-section-25",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%A8%D7%95%D7%A4%D7%90%D7%99_%D7%A9%D7%99%D7%A0%D7%99%D7%99%D7%9D_(%D7%A9%D7%99%D7%A0%D7%A0%D7%99%D7%95%D7%AA)",
+       "runs": [
+        {
+         "text": "תקנות רופאי שיניים (שינניות), התשל״ח–1978"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "26.",
+   "anchor": "schedule-1-section-26",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA_%D7%94%D7%A2%D7%9D_(%D7%A6%D7%95%D7%95%D7%AA_%D7%A1%D7%99%D7%A2%D7%95%D7%93%D7%99_%D7%91%D7%9E%D7%A8%D7%A4%D7%90%D7%95%D7%AA)",
+       "runs": [
+        {
+         "text": "תקנות בריאות העם (צוות סיעודי במרפאות), התשמ״א–1981"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "27.",
+   "anchor": "schedule-1-section-27",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%A8%D7%95%D7%A4%D7%90%D7%99_%D7%94%D7%A9%D7%99%D7%A0%D7%99%D7%99%D7%9D_(%D7%94%D7%92%D7%93%D7%A8%D7%AA_%D7%AA%D7%97%D7%95%D7%9D_%D7%A2%D7%91%D7%95%D7%93%D7%AA%D7%9D_%D7%A9%D7%9C_%D7%98%D7%9B%D7%A0%D7%90%D7%99_%D7%94%D7%A9%D7%99%D7%A0%D7%99%D7%99%D7%9D_%D7%95%D7%94%D7%A1%D7%93%D7%A8%D7%AA%D7%94)",
+       "runs": [
+        {
+         "text": "תקנות רופאי השיניים (הגדרת תחום עבודתם של טכנאי השיניים והסדרתה), התשמ״ו–1986"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "28.",
+   "anchor": "schedule-1-section-28",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA_%D7%94%D7%A2%D7%9D_(%D7%A2%D7%95%D7%A1%D7%A7%D7%99%D7%9D_%D7%91%D7%A1%D7%99%D7%A2%D7%95%D7%93_%D7%91%D7%91%D7%AA%D7%99_%D7%97%D7%95%D7%9C%D7%99%D7%9D)",
+       "runs": [
+        {
+         "text": "תקנות בריאות העם (עוסקים בסיעוד בבתי חולים), התשמ״ט–1988"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "29.",
+   "anchor": "schedule-1-section-29",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%98%D7%95%D7%A2%D7%A0%D7%99%D7%9D_%D7%94%D7%A8%D7%91%D7%A0%D7%99%D7%99%D7%9D",
+       "runs": [
+        {
+         "text": "תקנות הטוענים הרבניים, התשס״א–2001"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "התקבל בכנסת ביום כ״ה בסיוון התשע״ז (19 ביוני 2017).",
+ "signatures": [
+  "בנימין נתניהו, ראש הממשלה",
+  "איילת שקד, שרת המשפטים",
+  "ראובן ריבלין, נשיא המדינה",
+  "יולי יואל אדלשטיין, יושב ראש הכנסת"
+ ],
+ "history": [
+  {
+   "citation": "ס״ח תשע\"ז, 992",
+   "title": "חוק הקלה באמצעי משמעת המוטלים על בעלי מקצועות מוסדרים",
+   "url": "https://fs.knesset.gov.il/20/law/20_lsr_387466.pdf"
+  }
+ ],
+ "schema_version": 1
+}

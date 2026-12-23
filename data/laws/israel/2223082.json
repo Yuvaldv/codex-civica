@@ -1,0 +1,125 @@
+{
+ "id": "2223082",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "חוק להפסקת פעילות אונר\"א בשטח מדינת ישראל, התשפ\"ה-2024",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%94%D7%A4%D7%A1%D7%A7%D7%AA_%D7%A4%D7%A2%D7%99%D7%9C%D7%95%D7%AA_%D7%90%D7%95%D7%A0%D7%A8%22%D7%90_%D7%91%D7%A9%D7%98%D7%97_%D7%9E%D7%93%D7%99%D7%A0%D7%AA_%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+  "revision": "2890971",
+  "revised_at": "2024-10-31T14:57:24Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he",
+  "last_amendment_id": "0"
+ },
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "מטרה"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "מטרתו של חוק זה למנוע כל פעילות של אונר\"א בשטח מדינת ישראל."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "איסור פעילות בשטח מדינת ישראל"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "אונר\"א (UNRWA - United Nations Relief and Works Agency) לא תפעיל כל נציגות, לא תספק כל שירות ולא תקיים כל פעילות, במישרין או בעקיפין, בשטחה הריבוני של מדינת ישראל."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "תחילה"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחילתו של חוק זה שלושה חודשים מיום פרסומו."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "החוק פורסם ביום 30.10.2024."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "דיווח לכנסת"
+    }
+   ],
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "ראש המטה לביטחון לאומי או נציגו ידווח לוועדת החוץ והביטחון של הכנסת, אחת לשישה חודשים, ובשנה הראשונה מיום תחילתו של חוק זה - אחת לחודשיים, על יישום הוראות חוק זה."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "התקבל בכנסת ביום כ\"ו בתשרי התשפ\"ה (28 באוקטובר 2024).",
+ "signatures": [
+  "בנימין נתניהו ראש הממשלה",
+  "יצחק הרצוג נשיא המדינה",
+  "אמיר אוחנה יושב ראש הכנסת"
+ ],
+ "history": [
+  {
+   "citation": "ס\"ח תשפ\"ה, 2",
+   "title": "חוק להפסקת פעילות אונר\"א בשטח מדינת ישראל",
+   "url": "https://fs.knesset.gov.il/25/law/25_lsr_5106937.pdf"
+  }
+ ],
+ "schema_version": 1
+}

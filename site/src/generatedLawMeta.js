@@ -10581,6 +10581,1546 @@ export const GENERATED_LAW_META = {
       "מקרקעין"
     ]
   },
+  "2017881": {
+    "country": "israel",
+    "year": 2017,
+    "categoryLabel": "Culture",
+    "categoryLabelHe": "תרבות",
+    "minister": "Unknown",
+    "ministerHe": null,
+    "ministerGroupHe": "ללא שיוך",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "תרבות",
+      "חינוך",
+      "ביטחון"
+    ]
+  },
+  "2019218": {
+    "country": "israel",
+    "year": 2017,
+    "categoryLabel": "Consumer Protection",
+    "categoryLabelHe": "הגנת הצרכן",
+    "minister": "Interior",
+    "ministerHe": "משרד הפנים",
+    "ministerGroupHe": "משרד הפנים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "צרכנות",
+      "חינוך"
+    ]
+  },
+  "2019222": {
+    "country": "israel",
+    "year": 2017,
+    "categoryLabel": "Judiciary",
+    "categoryLabelHe": "שפיטה",
+    "minister": "Justice",
+    "ministerHe": "משרד המשפטים",
+    "ministerGroupHe": "משרד המשפטים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "ערכאות שיפוטיות"
+    ]
+  },
+  "2020878": {
+    "country": "israel",
+    "year": 2017,
+    "categoryLabel": "Communications",
+    "categoryLabelHe": "תקשורת",
+    "minister": "Justice",
+    "ministerHe": "משרד המשפטים",
+    "ministerGroupHe": "משרד המשפטים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "תקשורת",
+      "משפט פלילי",
+      "ביטחון הפנים",
+      "טכנולוגיה וסייבר"
+    ]
+  },
+  "2020889": {
+    "country": "israel",
+    "year": 2017,
+    "categoryLabel": "Taxation",
+    "categoryLabelHe": "מיסוי",
+    "minister": "Foreign Affairs",
+    "ministerHe": "משרד החוץ",
+    "ministerGroupHe": "משרד החוץ",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "מיסוי",
+      "חינוך",
+      "חוץ"
+    ]
+  },
+  "2020892": {
+    "country": "israel",
+    "year": 2017,
+    "categoryLabel": "Health",
+    "categoryLabelHe": "בריאות",
+    "minister": "Economy",
+    "ministerHe": "משרד הכלכלה",
+    "ministerGroupHe": "משרד הכלכלה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "בריאות",
+      "רשויות מקומיות",
+      "מסחר ותעשייה"
+    ]
+  },
+  "2020917": {
+    "country": "israel",
+    "year": 2017,
+    "categoryLabel": "Local Government",
+    "categoryLabelHe": "רשויות מקומיות",
+    "minister": "Education",
+    "ministerHe": "משרד החינוך",
+    "ministerGroupHe": "משרד החינוך",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "רשויות מקומיות",
+      "בריאות",
+      "חינוך"
+    ]
+  },
+  "2020918": {
+    "country": "israel",
+    "year": 2017,
+    "categoryLabel": "Welfare",
+    "categoryLabelHe": "רווחה",
+    "minister": "Education",
+    "ministerHe": "משרד החינוך",
+    "ministerGroupHe": "משרד החינוך",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "רווחה",
+      "חינוך",
+      "בריאות"
+    ]
+  },
+  "2020919": {
+    "country": "israel",
+    "year": 2017,
+    "categoryLabel": "Health",
+    "categoryLabelHe": "בריאות",
+    "minister": "Public Security",
+    "ministerHe": "המשרד לביטחון הפנים",
+    "ministerGroupHe": "המשרד לביטחון הפנים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "בריאות",
+      "ביטחון הפנים"
+    ]
+  },
+  "2020920": {
+    "country": "israel",
+    "year": 2017,
+    "categoryLabel": "Holidays",
+    "categoryLabelHe": "חגים ומועדים",
+    "minister": "Immigration",
+    "ministerHe": "משרד העלייה והקליטה",
+    "ministerGroupHe": "משרד העלייה והקליטה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "מועדים"
+    ]
+  },
+  "2020940": {
+    "country": "israel",
+    "year": 2017,
+    "categoryLabel": "Civil Law",
+    "categoryLabelHe": "משפט אזרחי",
+    "minister": "Justice",
+    "ministerHe": "משרד המשפטים",
+    "ministerGroupHe": "משרד המשפטים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "משפט אזרחי"
+    ]
+  },
+  "2024869": {
+    "country": "israel",
+    "year": 2017,
+    "categoryLabel": "Foreign Affairs",
+    "categoryLabelHe": "יחסי חוץ",
+    "minister": "Defense",
+    "ministerHe": "משרד הביטחון",
+    "ministerGroupHe": "משרד הביטחון",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "חוץ",
+      "ביטחון"
+    ]
+  },
+  "2025411": {
+    "country": "israel",
+    "year": 2017,
+    "categoryLabel": "Employment",
+    "categoryLabelHe": "תעסוקה",
+    "minister": "Unknown",
+    "ministerHe": null,
+    "ministerGroupHe": "ללא שיוך",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "תעסוקה",
+      "פנסיה, ביטוח ושוק ההון"
+    ]
+  },
+  "2064029": {
+    "country": "israel",
+    "year": 2018,
+    "categoryLabel": "Taxation",
+    "categoryLabelHe": "מיסוי",
+    "minister": "Unknown",
+    "ministerHe": null,
+    "ministerGroupHe": "ללא שיוך",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "מיסוי"
+    ]
+  },
+  "2068024": {
+    "country": "israel",
+    "year": 2018,
+    "categoryLabel": "Defense",
+    "categoryLabelHe": "ביטחון",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "ביטחון"
+    ]
+  },
+  "2068051": {
+    "country": "israel",
+    "year": 2018,
+    "categoryLabel": "Taxation",
+    "categoryLabelHe": "מיסוי",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "מיסוי",
+      "בנקאות וכספים"
+    ]
+  },
+  "2068052": {
+    "country": "israel",
+    "year": 2018,
+    "categoryLabel": "Communications",
+    "categoryLabelHe": "תקשורת",
+    "minister": "Public Security",
+    "ministerHe": "המשרד לביטחון הפנים",
+    "ministerGroupHe": "המשרד לביטחון הפנים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "תקשורת",
+      "משפט פלילי",
+      "ביטחון הפנים"
+    ]
+  },
+  "2068070": {
+    "country": "israel",
+    "year": 2018,
+    "categoryLabel": "Education",
+    "categoryLabelHe": "חינוך",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "חינוך",
+      "תעסוקה",
+      "רווחה",
+      "ספורט",
+      "מיסוי",
+      "תעופה",
+      "חוקי הסדרים"
+    ]
+  },
+  "2068071": {
+    "country": "israel",
+    "year": 2018,
+    "categoryLabel": "Corporations",
+    "categoryLabelHe": "תאגידים",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "תאגידים",
+      "ביטחון הפנים",
+      "תכנון ובנייה",
+      "תחבורה ובטיחות בדרכים",
+      "תקשורת",
+      "מסחר ותעשייה",
+      "בנקאות וכספים",
+      "חוקי הסדרים"
+    ]
+  },
+  "2068072": {
+    "country": "israel",
+    "year": 2018,
+    "categoryLabel": "Banking & Finance",
+    "categoryLabelHe": "בנקאות וכספים",
+    "minister": "Justice",
+    "ministerHe": "משרד המשפטים",
+    "ministerGroupHe": "משרד המשפטים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "בנקאות וכספים",
+      "תאגידים",
+      "ניהול נכסים"
+    ]
+  },
+  "2069958": {
+    "country": "israel",
+    "year": 1933,
+    "categoryLabel": "Religion",
+    "categoryLabelHe": "דת",
+    "minister": "Religious Services",
+    "ministerHe": "המשרד לשירותי דת",
+    "ministerGroupHe": "המשרד לשירותי דת",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "דתות",
+      "מעמד אישי"
+    ]
+  },
+  "2069976": {
+    "country": "israel",
+    "year": 1933,
+    "categoryLabel": "Agriculture",
+    "categoryLabelHe": "חקלאות",
+    "minister": "Agriculture",
+    "ministerHe": "משרד החקלאות",
+    "ministerGroupHe": "משרד החקלאות",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "חקלאות"
+    ]
+  },
+  "2072501": {
+    "country": "israel",
+    "year": 2018,
+    "categoryLabel": "Holidays",
+    "categoryLabelHe": "חגים ומועדים",
+    "minister": "Religious Services",
+    "ministerHe": "המשרד לשירותי דת",
+    "ministerGroupHe": "המשרד לשירותי דת",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "מועדים"
+    ]
+  },
+  "2072516": {
+    "country": "israel",
+    "year": 2018,
+    "categoryLabel": "Holidays",
+    "categoryLabelHe": "חגים ומועדים",
+    "minister": "Defense",
+    "ministerHe": "משרד הביטחון",
+    "ministerGroupHe": "משרד הביטחון",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "מועדים"
+    ]
+  },
+  "2073356": {
+    "country": "israel",
+    "year": 2018,
+    "categoryLabel": "Security",
+    "categoryLabelHe": "ביטחון הציבור",
+    "minister": "Defense",
+    "ministerHe": "משרד הביטחון",
+    "ministerGroupHe": "משרד הביטחון",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "ביטחון הפנים",
+      "ביטחון"
+    ]
+  },
+  "2073919": {
+    "country": "israel",
+    "year": 2018,
+    "categoryLabel": "Education",
+    "categoryLabelHe": "חינוך",
+    "minister": "Education",
+    "ministerHe": "משרד החינוך",
+    "ministerGroupHe": "משרד החינוך",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "חינוך"
+    ]
+  },
+  "2073979": {
+    "country": "israel",
+    "year": 2018,
+    "categoryLabel": "Education",
+    "categoryLabelHe": "חינוך",
+    "minister": "Health",
+    "ministerHe": "משרד הבריאות",
+    "ministerGroupHe": "משרד הבריאות",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "חינוך",
+      "בריאות"
+    ]
+  },
+  "2073986": {
+    "country": "israel",
+    "year": 2018,
+    "categoryLabel": "Basic Laws",
+    "categoryLabelHe": "חוקי יסוד",
+    "minister": "Unknown",
+    "ministerHe": null,
+    "ministerGroupHe": "ללא שיוך",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "חוק-יסוד",
+      "משפט מינהלי"
+    ]
+  },
+  "2073988": {
+    "country": "israel",
+    "year": 2018,
+    "categoryLabel": "Employment",
+    "categoryLabelHe": "תעסוקה",
+    "minister": "Unknown",
+    "ministerHe": null,
+    "ministerGroupHe": "ללא שיוך",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "תעסוקה",
+      "משפט פלילי"
+    ]
+  },
+  "2074014": {
+    "country": "israel",
+    "year": 2018,
+    "categoryLabel": "Tourism",
+    "categoryLabelHe": "תיירות",
+    "minister": "Health",
+    "ministerHe": "משרד הבריאות",
+    "ministerGroupHe": "משרד הבריאות",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "תיירות",
+      "בריאות"
+    ]
+  },
+  "2075529": {
+    "country": "israel",
+    "year": 2018,
+    "categoryLabel": "Health",
+    "categoryLabelHe": "בריאות",
+    "minister": "Health",
+    "ministerHe": "משרד הבריאות",
+    "ministerGroupHe": "משרד הבריאות",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "בריאות"
+    ]
+  },
+  "2075532": {
+    "country": "israel",
+    "year": 2018,
+    "categoryLabel": "Welfare",
+    "categoryLabelHe": "רווחה",
+    "minister": "Education",
+    "ministerHe": "משרד החינוך",
+    "ministerGroupHe": "משרד החינוך",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "רווחה",
+      "חינוך",
+      "בריאות"
+    ]
+  },
+  "2078321": {
+    "country": "israel",
+    "year": 2018,
+    "categoryLabel": "Welfare",
+    "categoryLabelHe": "רווחה",
+    "minister": "Education",
+    "ministerHe": "משרד החינוך",
+    "ministerGroupHe": "משרד החינוך",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "רווחה",
+      "ביטחון הפנים"
+    ]
+  },
+  "2078352": {
+    "country": "israel",
+    "year": 2019,
+    "categoryLabel": "Consumer Protection",
+    "categoryLabelHe": "הגנת הצרכן",
+    "minister": "Justice",
+    "ministerHe": "משרד המשפטים",
+    "ministerGroupHe": "משרד המשפטים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "צרכנות",
+      "בנקאות וכספים"
+    ]
+  },
+  "2078354": {
+    "country": "israel",
+    "year": 2019,
+    "categoryLabel": "Banking & Finance",
+    "categoryLabelHe": "בנקאות וכספים",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "בנקאות וכספים"
+    ]
+  },
+  "2078360": {
+    "country": "israel",
+    "year": 2019,
+    "categoryLabel": "Criminal Law",
+    "categoryLabelHe": "משפט פלילי",
+    "minister": "Public Security",
+    "ministerHe": "המשרד לביטחון הפנים",
+    "ministerGroupHe": "המשרד לביטחון הפנים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "משפט פלילי"
+    ]
+  },
+  "2078364": {
+    "country": "israel",
+    "year": 2019,
+    "categoryLabel": "Welfare",
+    "categoryLabelHe": "רווחה",
+    "minister": "Justice",
+    "ministerHe": "משרד המשפטים",
+    "ministerGroupHe": "משרד המשפטים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "רווחה",
+      "משפט פלילי"
+    ]
+  },
+  "2078511": {
+    "country": "israel",
+    "year": 1980,
+    "categoryLabel": "Aviation",
+    "categoryLabelHe": "תעופה",
+    "minister": "Transport",
+    "ministerHe": "משרד התחבורה",
+    "ministerGroupHe": "משרד התחבורה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "תעופה"
+    ]
+  },
+  "2142072": {
+    "country": "israel",
+    "year": 2020,
+    "categoryLabel": "Health",
+    "categoryLabelHe": "בריאות",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "בריאות",
+      "רווחה"
+    ]
+  },
+  "2143534": {
+    "country": "israel",
+    "year": 2020,
+    "categoryLabel": "Taxation",
+    "categoryLabelHe": "מיסוי",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "מיסוי",
+      "בריאות"
+    ]
+  },
+  "2149841": {
+    "country": "israel",
+    "year": 2020,
+    "categoryLabel": "Knesset",
+    "categoryLabelHe": "כנסת",
+    "minister": "Knesset",
+    "ministerHe": "הכנסת",
+    "ministerGroupHe": "הכנסת",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "כנסת"
+    ]
+  },
+  "2151346": {
+    "country": "israel",
+    "year": 2020,
+    "categoryLabel": "Infrastructure",
+    "categoryLabelHe": "תשתיות",
+    "minister": "Energy",
+    "ministerHe": "משרד האנרגיה",
+    "ministerGroupHe": "משרד האנרגיה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "תשתיות"
+    ]
+  },
+  "2151695": {
+    "country": "israel",
+    "year": 2020,
+    "categoryLabel": "Elections",
+    "categoryLabelHe": "בחירות",
+    "minister": "Unknown",
+    "ministerHe": null,
+    "ministerGroupHe": "ללא שיוך",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "בחירות"
+    ]
+  },
+  "2162427": {
+    "country": "israel",
+    "year": 1984,
+    "categoryLabel": "Judiciary",
+    "categoryLabelHe": "שפיטה",
+    "minister": "Unknown",
+    "ministerHe": null,
+    "ministerGroupHe": "ללא שיוך",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "ערכאות שיפוטיות"
+    ]
+  },
+  "2164882": {
+    "country": "israel",
+    "year": 2021,
+    "categoryLabel": "Employment",
+    "categoryLabelHe": "תעסוקה",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "תעסוקה",
+      "בריאות",
+      "חוקי הסדרים",
+      "רווחה",
+      "פיתוח והשקעות",
+      "מיסוי"
+    ]
+  },
+  "2164883": {
+    "country": "israel",
+    "year": 2021,
+    "categoryLabel": "Health",
+    "categoryLabelHe": "בריאות",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "בריאות",
+      "חוקי הסדרים"
+    ]
+  },
+  "2165156": {
+    "country": "israel",
+    "year": 2021,
+    "categoryLabel": "Economic Arrangements",
+    "categoryLabelHe": "הסדרים כלכליים",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "חוקי הסדרים",
+      "מסחר ותעשייה",
+      "מקרקעין",
+      "פיתוח והשקעות",
+      "תעסוקה",
+      "מיסוי",
+      "רווחה",
+      "תחבורה ובטיחות בדרכים",
+      "תכנון ובנייה",
+      "תשתיות",
+      "בנקאות וכספים",
+      "ביטחון הפנים",
+      "חקלאות",
+      "תקשורת",
+      "משפט פלילי"
+    ]
+  },
+  "2165189": {
+    "country": "israel",
+    "year": 2021,
+    "categoryLabel": "Economic Arrangements",
+    "categoryLabelHe": "הסדרים כלכליים",
+    "minister": "Transport",
+    "ministerHe": "משרד התחבורה",
+    "ministerGroupHe": "משרד התחבורה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "חוקי הסדרים",
+      "תשתיות",
+      "תחבורה ובטיחות בדרכים"
+    ]
+  },
+  "2165203": {
+    "country": "israel",
+    "year": 2021,
+    "categoryLabel": "Economic Arrangements",
+    "categoryLabelHe": "הסדרים כלכליים",
+    "minister": "Prime Minister's Office",
+    "ministerHe": "משרד ראש הממשלה",
+    "ministerGroupHe": "משרד ראש הממשלה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "חוקי הסדרים"
+    ]
+  },
+  "2165280": {
+    "country": "israel",
+    "year": 2021,
+    "categoryLabel": "Economic Arrangements",
+    "categoryLabelHe": "הסדרים כלכליים",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "חוקי הסדרים",
+      "מיסוי",
+      "תחבורה ובטיחות בדרכים"
+    ]
+  },
+  "2165295": {
+    "country": "israel",
+    "year": 2021,
+    "categoryLabel": "Banking & Finance",
+    "categoryLabelHe": "בנקאות וכספים",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "בנקאות וכספים",
+      "חוקי הסדרים"
+    ]
+  },
+  "2191134": {
+    "country": "israel",
+    "year": 2022,
+    "categoryLabel": "Citizenship",
+    "categoryLabelHe": "אזרחות",
+    "minister": "Interior",
+    "ministerHe": "משרד הפנים",
+    "ministerGroupHe": "משרד הפנים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "אזרחות, תושבות וכניסה לישראל"
+    ]
+  },
+  "2194860": {
+    "country": "israel",
+    "year": 2022,
+    "categoryLabel": "Knesset",
+    "categoryLabelHe": "כנסת",
+    "minister": "Unknown",
+    "ministerHe": null,
+    "ministerGroupHe": "ללא שיוך",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "כנסת",
+      "בחירות"
+    ]
+  },
+  "2194869": {
+    "country": "israel",
+    "year": 2022,
+    "categoryLabel": "Knesset",
+    "categoryLabelHe": "כנסת",
+    "minister": "Unknown",
+    "ministerHe": null,
+    "ministerGroupHe": "ללא שיוך",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "כנסת",
+      "בחירות"
+    ]
+  },
+  "2194899": {
+    "country": "israel",
+    "year": 2022,
+    "categoryLabel": "Welfare",
+    "categoryLabelHe": "רווחה",
+    "minister": "Welfare",
+    "ministerHe": "משרד הרווחה",
+    "ministerGroupHe": "משרד הרווחה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "רווחה"
+    ]
+  },
+  "2194944": {
+    "country": "israel",
+    "year": 2022,
+    "categoryLabel": "Civil Law",
+    "categoryLabelHe": "משפט אזרחי",
+    "minister": "Justice",
+    "ministerHe": "משרד המשפטים",
+    "ministerGroupHe": "משרד המשפטים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "משפט אזרחי"
+    ]
+  },
+  "2205031": {
+    "country": "israel",
+    "year": 2023,
+    "categoryLabel": "Knesset",
+    "categoryLabelHe": "כנסת",
+    "minister": "Unknown",
+    "ministerHe": null,
+    "ministerGroupHe": "ללא שיוך",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "כנסת"
+    ]
+  },
+  "2206107": {
+    "country": "israel",
+    "year": 2023,
+    "categoryLabel": "Budget",
+    "categoryLabelHe": "תקציב",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "תקציב"
+    ]
+  },
+  "2206321": {
+    "country": "israel",
+    "year": 2023,
+    "categoryLabel": "Employment",
+    "categoryLabelHe": "תעסוקה",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "תעסוקה",
+      "רווחה",
+      "פנסיה, ביטוח ושוק ההון",
+      "מקרקעין",
+      "מיסוי",
+      "חוקי הסדרים"
+    ]
+  },
+  "2206711": {
+    "country": "israel",
+    "year": 2023,
+    "categoryLabel": "Transportation",
+    "categoryLabelHe": "תחבורה",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "תחבורה ובטיחות בדרכים",
+      "חוקי הסדרים",
+      "רווחה",
+      "צרכנות",
+      "פנסיה, ביטוח ושוק ההון",
+      "חקלאות",
+      "בנקאות וכספים",
+      "בינוי ושיכון",
+      "תשתיות",
+      "תכנון ובנייה",
+      "רשויות מקומיות"
+    ]
+  },
+  "2206721": {
+    "country": "israel",
+    "year": 2023,
+    "categoryLabel": "Transportation",
+    "categoryLabelHe": "תחבורה",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "תחבורה ובטיחות בדרכים",
+      "תקשורת",
+      "תשתיות",
+      "חוקי הסדרים"
+    ]
+  },
+  "2206732": {
+    "country": "israel",
+    "year": 2023,
+    "categoryLabel": "Banking & Finance",
+    "categoryLabelHe": "בנקאות וכספים",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "בנקאות וכספים",
+      "חוקי הסדרים"
+    ]
+  },
+  "2206762": {
+    "country": "israel",
+    "year": 2023,
+    "categoryLabel": "Housing",
+    "categoryLabelHe": "דיור ובנייה",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "בינוי ושיכון",
+      "רשויות מקומיות",
+      "חוקי הסדרים"
+    ]
+  },
+  "2209817": {
+    "country": "israel",
+    "year": 2023,
+    "categoryLabel": "Taxation",
+    "categoryLabelHe": "מיסוי",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "מיסוי",
+      "מסחר ותעשייה",
+      "פיתוח והשקעות"
+    ]
+  },
+  "2209849": {
+    "country": "israel",
+    "year": 2023,
+    "categoryLabel": "Criminal Law",
+    "categoryLabelHe": "משפט פלילי",
+    "minister": "Public Security",
+    "ministerHe": "המשרד לביטחון הפנים",
+    "ministerGroupHe": "המשרד לביטחון הפנים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "משפט פלילי",
+      "ביטחון הפנים"
+    ]
+  },
+  "2210693": {
+    "country": "israel",
+    "year": 2023,
+    "categoryLabel": "State of Emergency",
+    "categoryLabelHe": "מצב חירום",
+    "minister": "Justice",
+    "ministerHe": "משרד המשפטים",
+    "ministerGroupHe": "משרד המשפטים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "מצב חירום",
+      "ביטחון"
+    ]
+  },
+  "2210812": {
+    "country": "israel",
+    "year": 2023,
+    "categoryLabel": "Development & Investment",
+    "categoryLabelHe": "פיתוח והשקעות",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "פיתוח והשקעות",
+      "חוץ",
+      "בנקאות וכספים"
+    ]
+  },
+  "2210815": {
+    "country": "israel",
+    "year": 2023,
+    "categoryLabel": "Local Government",
+    "categoryLabelHe": "רשויות מקומיות",
+    "minister": "Interior",
+    "ministerHe": "משרד הפנים",
+    "ministerGroupHe": "משרד הפנים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "רשויות מקומיות",
+      "בחירות"
+    ]
+  },
+  "2210880": {
+    "country": "israel",
+    "year": 2023,
+    "categoryLabel": "Defense",
+    "categoryLabelHe": "ביטחון",
+    "minister": "Prime Minister's Office",
+    "ministerHe": "משרד ראש הממשלה",
+    "ministerGroupHe": "משרד ראש הממשלה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "ביטחון",
+      "מצב חירום"
+    ]
+  },
+  "2211134": {
+    "country": "israel",
+    "year": 2023,
+    "categoryLabel": "Welfare",
+    "categoryLabelHe": "רווחה",
+    "minister": "Unknown",
+    "ministerHe": null,
+    "ministerGroupHe": "ללא שיוך",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "רווחה",
+      "מצב חירום"
+    ]
+  },
+  "2211288": {
+    "country": "israel",
+    "year": 2023,
+    "categoryLabel": "Welfare",
+    "categoryLabelHe": "רווחה",
+    "minister": "Defense",
+    "ministerHe": "משרד הביטחון",
+    "ministerGroupHe": "משרד הביטחון",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "רווחה",
+      "ביטחון"
+    ]
+  },
+  "2211537": {
+    "country": "israel",
+    "year": 2023,
+    "categoryLabel": "Defense",
+    "categoryLabelHe": "ביטחון",
+    "minister": "Welfare",
+    "ministerHe": "משרד הרווחה",
+    "ministerGroupHe": "משרד הרווחה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "ביטחון",
+      "רווחה"
+    ]
+  },
+  "2211611": {
+    "country": "israel",
+    "year": 2023,
+    "categoryLabel": "Defense",
+    "categoryLabelHe": "ביטחון",
+    "minister": "Education",
+    "ministerHe": "משרד החינוך",
+    "ministerGroupHe": "משרד החינוך",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "ביטחון",
+      "חינוך"
+    ]
+  },
+  "2211626": {
+    "country": "israel",
+    "year": 2023,
+    "categoryLabel": "Citizenship",
+    "categoryLabelHe": "אזרחות",
+    "minister": "Interior",
+    "ministerHe": "משרד הפנים",
+    "ministerGroupHe": "משרד הפנים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "אזרחות, תושבות וכניסה לישראל",
+      "ביטחון"
+    ]
+  },
+  "2211627": {
+    "country": "israel",
+    "year": 2023,
+    "categoryLabel": "State of Emergency",
+    "categoryLabelHe": "מצב חירום",
+    "minister": "Interior",
+    "ministerHe": "משרד הפנים",
+    "ministerGroupHe": "משרד הפנים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "מצב חירום",
+      "תכנון ובנייה"
+    ]
+  },
+  "2211851": {
+    "country": "israel",
+    "year": 2023,
+    "categoryLabel": "Administrative Law",
+    "categoryLabelHe": "דיני מינהל",
+    "minister": "Justice",
+    "ministerHe": "משרד המשפטים",
+    "ministerGroupHe": "משרד המשפטים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "משפט מינהלי",
+      "מצב חירום"
+    ]
+  },
+  "2212050": {
+    "country": "israel",
+    "year": 2023,
+    "categoryLabel": "Defense",
+    "categoryLabelHe": "ביטחון",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "ביטחון",
+      "מיסוי"
+    ]
+  },
+  "2212281": {
+    "country": "israel",
+    "year": 2023,
+    "categoryLabel": "State of Emergency",
+    "categoryLabelHe": "מצב חירום",
+    "minister": "Unknown",
+    "ministerHe": null,
+    "ministerGroupHe": "ללא שיוך",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "מצב חירום",
+      "ביטחון",
+      "טכנולוגיה וסייבר"
+    ]
+  },
+  "2212578": {
+    "country": "israel",
+    "year": 2023,
+    "categoryLabel": "Security",
+    "categoryLabelHe": "ביטחון הציבור",
+    "minister": "Justice",
+    "ministerHe": "משרד המשפטים",
+    "ministerGroupHe": "משרד המשפטים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "ביטחון הפנים",
+      "משפט פלילי",
+      "טכנולוגיה וסייבר",
+      "ביטחון"
+    ]
+  },
+  "2213979": {
+    "country": "israel",
+    "year": 2023,
+    "categoryLabel": "Criminal Law",
+    "categoryLabelHe": "משפט פלילי",
+    "minister": "Unknown",
+    "ministerHe": null,
+    "ministerGroupHe": "ללא שיוך",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "משפט פלילי",
+      "ביטחון הפנים",
+      "ביטחון"
+    ]
+  },
+  "2214780": {
+    "country": "israel",
+    "year": 2023,
+    "categoryLabel": "Criminal Law",
+    "categoryLabelHe": "משפט פלילי",
+    "minister": "Unknown",
+    "ministerHe": null,
+    "ministerGroupHe": "ללא שיוך",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "משפט פלילי",
+      "מצב חירום",
+      "ביטחון",
+      "ביטחון הפנים"
+    ]
+  },
+  "2215271": {
+    "country": "israel",
+    "year": 2024,
+    "categoryLabel": "Judiciary",
+    "categoryLabelHe": "שפיטה",
+    "minister": "Justice",
+    "ministerHe": "משרד המשפטים",
+    "ministerGroupHe": "משרד המשפטים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "ערכאות שיפוטיות",
+      "מסחר ותעשייה",
+      "משפט אזרחי"
+    ]
+  },
+  "2215833": {
+    "country": "israel",
+    "year": 2024,
+    "categoryLabel": "Real Estate",
+    "categoryLabelHe": "מקרקעין",
+    "minister": "Housing",
+    "ministerHe": "משרד הבינוי והשיכון",
+    "ministerGroupHe": "משרד הבינוי והשיכון",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "מקרקעין",
+      "ביטחון",
+      "בינוי ושיכון"
+    ]
+  },
+  "2216497": {
+    "country": "israel",
+    "year": 2024,
+    "categoryLabel": "Civil Law",
+    "categoryLabelHe": "משפט אזרחי",
+    "minister": "Unknown",
+    "ministerHe": null,
+    "ministerGroupHe": "ללא שיוך",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "משפט אזרחי",
+      "ביטחון"
+    ]
+  },
+  "2216511": {
+    "country": "israel",
+    "year": 2024,
+    "categoryLabel": "Banking & Finance",
+    "categoryLabelHe": "בנקאות וכספים",
+    "minister": "Finance",
+    "ministerHe": "משרד האוצר",
+    "ministerGroupHe": "משרד האוצר",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "בנקאות וכספים",
+      "ביטחון"
+    ]
+  },
+  "2216821": {
+    "country": "israel",
+    "year": 2024,
+    "categoryLabel": "Holidays",
+    "categoryLabelHe": "חגים ומועדים",
+    "minister": "Culture & Sport",
+    "ministerHe": "משרד התרבות והספורט",
+    "ministerGroupHe": "משרד התרבות והספורט",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "מועדים"
+    ]
+  },
+  "2217455": {
+    "country": "israel",
+    "year": 2024,
+    "categoryLabel": "Criminal Law",
+    "categoryLabelHe": "משפט פלילי",
+    "minister": "Justice",
+    "ministerHe": "משרד המשפטים",
+    "ministerGroupHe": "משרד המשפטים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "משפט פלילי",
+      "ביטחון הפנים"
+    ]
+  },
+  "2219234": {
+    "country": "israel",
+    "year": 2024,
+    "categoryLabel": "Holidays",
+    "categoryLabelHe": "חגים ומועדים",
+    "minister": "Education",
+    "ministerHe": "משרד החינוך",
+    "ministerGroupHe": "משרד החינוך",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "מועדים",
+      "חינוך"
+    ]
+  },
+  "2220343": {
+    "country": "israel",
+    "year": 2024,
+    "categoryLabel": "Aviation",
+    "categoryLabelHe": "תעופה",
+    "minister": "Transport",
+    "ministerHe": "משרד התחבורה",
+    "ministerGroupHe": "משרד התחבורה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "תעופה"
+    ]
+  },
+  "2220348": {
+    "country": "israel",
+    "year": 2024,
+    "categoryLabel": "Education",
+    "categoryLabelHe": "חינוך",
+    "minister": "Education",
+    "ministerHe": "משרד החינוך",
+    "ministerGroupHe": "משרד החינוך",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "חינוך",
+      "מועדים"
+    ]
+  },
+  "2221053": {
+    "country": "israel",
+    "year": 2024,
+    "categoryLabel": "Civil Law",
+    "categoryLabelHe": "משפט אזרחי",
+    "minister": "Justice",
+    "ministerHe": "משרד המשפטים",
+    "ministerGroupHe": "משרד המשפטים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "משפט אזרחי",
+      "משפט פלילי",
+      "ניהול נכסים"
+    ]
+  },
+  "2221054": {
+    "country": "israel",
+    "year": 2024,
+    "categoryLabel": "Criminal Law",
+    "categoryLabelHe": "משפט פלילי",
+    "minister": "Public Security",
+    "ministerHe": "המשרד לביטחון הפנים",
+    "ministerGroupHe": "המשרד לביטחון הפנים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "משפט פלילי"
+    ]
+  },
+  "2221270": {
+    "country": "israel",
+    "year": 2024,
+    "categoryLabel": "Personal Status",
+    "categoryLabelHe": "מעמד אישי",
+    "minister": "Justice",
+    "ministerHe": "משרד המשפטים",
+    "ministerGroupHe": "משרד המשפטים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "מעמד אישי",
+      "טכנולוגיה וסייבר"
+    ]
+  },
+  "2221380": {
+    "country": "israel",
+    "year": 2024,
+    "categoryLabel": "Technology & Cyber",
+    "categoryLabelHe": "טכנולוגיה וסייבר",
+    "minister": "Health",
+    "ministerHe": "משרד הבריאות",
+    "ministerGroupHe": "משרד הבריאות",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "טכנולוגיה וסייבר",
+      "בריאות"
+    ]
+  },
+  "2221490": {
+    "country": "israel",
+    "year": 2024,
+    "categoryLabel": "Holidays",
+    "categoryLabelHe": "חגים ומועדים",
+    "minister": "Health",
+    "ministerHe": "משרד הבריאות",
+    "ministerGroupHe": "משרד הבריאות",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "מועדים",
+      "בריאות"
+    ]
+  },
+  "2221495": {
+    "country": "israel",
+    "year": 2024,
+    "categoryLabel": "Technology & Cyber",
+    "categoryLabelHe": "טכנולוגיה וסייבר",
+    "minister": "Unknown",
+    "ministerHe": null,
+    "ministerGroupHe": "ללא שיוך",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "טכנולוגיה וסייבר",
+      "חקלאות"
+    ]
+  },
+  "2221501": {
+    "country": "israel",
+    "year": 2024,
+    "categoryLabel": "Technology & Cyber",
+    "categoryLabelHe": "טכנולוגיה וסייבר",
+    "minister": "Interior",
+    "ministerHe": "משרד הפנים",
+    "ministerGroupHe": "משרד הפנים",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "טכנולוגיה וסייבר",
+      "אזרחות, תושבות וכניסה לישראל"
+    ]
+  },
+  "2221520": {
+    "country": "israel",
+    "year": 2024,
+    "categoryLabel": "Culture",
+    "categoryLabelHe": "תרבות",
+    "minister": "Culture & Sport",
+    "ministerHe": "משרד התרבות והספורט",
+    "ministerGroupHe": "משרד התרבות והספורט",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "תרבות"
+    ]
+  },
+  "2223082": {
+    "country": "israel",
+    "year": 2024,
+    "categoryLabel": "Defense",
+    "categoryLabelHe": "ביטחון",
+    "minister": "Prime Minister's Office",
+    "ministerHe": "משרד ראש הממשלה",
+    "ministerGroupHe": "משרד ראש הממשלה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "ביטחון",
+      "חוץ"
+    ]
+  },
+  "2223084": {
+    "country": "israel",
+    "year": 2024,
+    "categoryLabel": "Defense",
+    "categoryLabelHe": "ביטחון",
+    "minister": "Prime Minister's Office",
+    "ministerHe": "משרד ראש הממשלה",
+    "ministerGroupHe": "משרד ראש הממשלה",
+    "status": "In Effect",
+    "statusHe": "תקף",
+    "tags": [
+      "ביטחון",
+      "חוץ"
+    ]
+  },
   "aep-1297-9": {
     "country": "england",
     "year": 1297,
