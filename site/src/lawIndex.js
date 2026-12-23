@@ -85,7 +85,7 @@ const ALSO = {
   'פתיחת בתי עסק וסגירתם': 'שעות פתיחה עסקים',
   'שמירת הסדר והנקיון': 'ניקיון',
 };
-export const subjectText = category => `${category} ${ALSO[category] ?? ''}`;
+const subjectText = category => `${category} ${ALSO[category] ?? ''}`;
 
 // A parking bylaw may not say "חניה", and one of a union of towns may not name the town.
 const lawText = law => (law.municipal ? `${law.name} ${subjectText(law.category)} ${law.authority}` : law.name);
