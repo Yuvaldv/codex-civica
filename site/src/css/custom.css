@@ -175,9 +175,16 @@ html[dir='rtl'] .markdown ul {
 }
 
 /* Shared law list in the sidebar, and the full index page */
-.law-list__by {
-  display: block;
-  padding: 0.5rem 0.75rem;
+.law-list__title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 0.75rem;
+  padding: 0.9rem 0.75rem 0.5rem;
+  border-top: 1px solid var(--ifm-toc-border-color);
+}
+
+.law-list__title select {
   font-size: 0.85rem;
 }
 

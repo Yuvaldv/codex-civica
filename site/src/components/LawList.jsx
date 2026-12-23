@@ -30,7 +30,8 @@ export default function LawList({onNavigate}) {
   };
   const onRegulation = isRegulation(pathname, country);
   const current = onRegulation ? null : pathname.split('/').pop();
-  const groups = groupLaws(laws.filter(l => l.country === country?.key), by);
+  const own = laws.filter(l => l.country === country?.key);
+  const groups = groupLaws(own, by);
 
   return (
     <li className="law-list">
@@ -43,12 +44,12 @@ export default function LawList({onNavigate}) {
         </>
       )}
       {Object.keys(groupings).length > 1 && (
-        <label className="law-list__by">
-          סידור לפי{' '}
-          <select value={by} onChange={e => choose(e.target.value)}>
-            {Object.entries(groupings).map(([key, label]) => <option key={key} value={key}>{label}</option>)}
+        <div className="law-list__title">
+          <strong>חוקים {own.length > 0 && <small>{own.length.toLocaleString('he-IL')}</small>}</strong>
+          <select aria-label="סידור החוקים" value={by} onChange={e => choose(e.target.value)}>
+            {Object.entries(groupings).map(([key, label]) => <option key={key} value={key}>לפי {label}</option>)}
           </select>
-        </label>
+        </div>
       )}
       {groups.map(([label, list]) => (
         <details key={by + label} open={groups.length === 1 || list.some(l => l.id === current)}>
