@@ -1400,6 +1400,8 @@
          "text": "הוא בעל רשיון לנשיאת כלי יריה לפי "
         },
         {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9B%D7%9C%D7%99_%D7%94%D7%99%D7%A8%D7%99%D7%94",
          "runs": [
           {
            "text": "חוק כלי יריה, התש\"ט-1949"
@@ -1420,6 +1422,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9B%D7%9C%D7%99_%D7%94%D7%99%D7%A8%D7%99%D7%94",
          "runs": [
           {
            "text": "או 11ב לחוק כלי יריה"

@@ -14,10 +14,11 @@ independent, strict reader of it: any construct it does not know raises
 from __future__ import annotations
 
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from urllib.parse import quote
 
 from common.law_model import Amendment, Law, Node, Run, Source, flatten, walk
+from israel.tex import linear
 
 HE = "א-ת"
 IMAGE_LABEL = "איור"
@@ -41,7 +42,7 @@ class RawPage:
 _ANCHOR_TAG = re.compile(r"\s*<עוגן:?[^>]*>")
 # Text that no markup can start in; whitespace before an anchor tag belongs to the tag.
 _PLAIN = re.compile(r"(?:[^(\[{<'\s]|\s(?!\s*<עוגן))+")
-_TRANSPARENT_TEMPLATES = {"מוקטן", "מוגדל", "מוגדל2", "ממורכז", "ממוכז", "שמאל", "מימין לשמאל"}
+_TRANSPARENT_TEMPLATES = {"מוקטן", "מוגדל", "מוגדל2", "ממורכז", "ממוכז", "ממרכז", "ממורעז", "שמאל", "לשמאל", "מימין לשמאל", "rtl"}
 
 
 def _template_end(s: str, i: int) -> int | None:
@@ -74,7 +75,9 @@ def _left_to_right(runs: list[Run]) -> list[Run]:
     text = flatten(runs)
     if re.search(f"[{HE}]", text) or not re.search(r"\s", text.strip()):
         return runs
-    return [Run("\u2066"), *runs, Run("\u2069")]
+    # Such a mark does not reach beyond the end of a line.
+    lines = [replace(r, text=r.text.replace("\n", "\u2069\n\u2066")) if r.kind == "text" else r for r in runs]
+    return [Run("\u2066"), *lines, Run("\u2069")]
 
 
 def _template(name: str, args: list[str]) -> list[Run]:
@@ -84,20 +87,22 @@ def _template(name: str, args: list[str]) -> list[Run]:
         return []
     if name == "ש" and not args:
         return [Run("\n")]
-    if name in _TRANSPARENT_TEMPLATES and len(args) == 1:
-        return parse_inline(args[0])
-    if name == "משמאל לימין" and len(args) == 1:
+    if name in _TRANSPARENT_TEMPLATES and args:
+        return parse_inline(" ".join(args))
+    if name == "@" and not args:
+        return [Run("@")]
+    if name in ("טקסט תחתי", "טקסט עילי ותחתי") and args:  # captions of a line to fill in
+        return [*parse_inline("\n".join(a.strip() for a in args if a.strip())), Run(" ")]
+    if name in ("משמאל לימין", "ltr", "לועזית") and len(args) == 1:
         return _left_to_right(parse_inline(args[0].strip()))
     if name == "=" and not args:
         return [Run("=")]
-    if name in ("דוכיווני", "דוכיווני שווה", "דוכיווני ממורכז") and len(args) in (2, 3):
+    if name in ("דוכיווני", "דוכיווני שווה", "דוכיווני ממורכז", "דוכיווני משולש") and args:
         out: list[Run] = []  # term, foreign term, remark
         for part in filter(None, (_unindented(a) for a in args)):
             out += [Run(" " if part[0] == "(" else " – ")] * bool(out) + parse_inline(part)
         return out
-    if name == "טקסט תחתי" and len(args) == 2:  # caption under a line to fill in
-        return [*parse_inline(args[0].strip()), Run("\n"), *parse_inline(args[1].strip())]
-    if name in ("שבר", "sfrac") and len(args) == 2:
+    if name in ("שבר", "sfrac") and len(args) == 2 and all(a.strip() for a in args):
         return [*_wrapped(args[0]), Run(" ÷ "), *_wrapped(args[1])]
     if name == "בלוק" and len(args) == 1:
         return _wrapped(args[0])
@@ -191,7 +196,9 @@ def parse_inline(s: str) -> list[Run]:
                     i += 2
                 continue
             if end < 0:
-                raise Unsupported(f"unclosed link: {s[i:i + 60]}")
+                # Never closed: keep its words, unlinked.
+                i += re.compile(r"\[\[(?:[^\[\]|\n]*\|)?").match(s, i).end() - i
+                continue
             if s[end + 2:end + 3] == "]" and s[i + 2:end + 1].count("[") > s[i + 2:end].count("]"):
                 end += 1
             target, *text = _split_pipes(s[i + 2:end])
@@ -221,14 +228,14 @@ def parse_inline(s: str) -> list[Run]:
             runs.append(Run(kind="struck", runs=parse_inline(s[i + 3:end])))
             i = end + 4
         elif m := re.compile(r"<(sub|sup)>([^<>]*)</\1>").match(s, i):
-            runs.append(Run(m.group(2), kind=m.group(1)))
+            runs.append(Run(flatten(parse_inline(m.group(2))), kind=m.group(1)))
             i = m.end()
         elif m := _ANCHOR_TAG.match(s, i):
             i = m.end()
         elif m := re.compile(r"<br ?/?>").match(s, i):
             _append_text(runs, "\n")
             i = m.end()
-        elif m := re.compile(r"</?[^\W\d]").match(s, i):
+        elif m := re.compile(r"</?[^\W\d][^<>\n]*>").match(s, i):
             raise Unsupported(f"tag: {s[i:i + 40]}")
         elif m := re.compile(r"'{2,3}").match(s, i):
             i = m.end()  # bold/italic: presentation only
@@ -327,7 +334,7 @@ def _parse_table(lines: list[str]) -> Node:
 
 
 def _check_grid(node: Node) -> None:
-    """Merged cells must still tile a rectangle, or values would shift to a wrong column."""
+    """Merged cells must still fit the columns, or values would shift to a wrong one."""
     spans = {(r, c): (cols, rows) for r, c, cols, rows in node.spans}
     widths = [0] * len(node.rows)
     for r, row in enumerate(node.rows):
@@ -336,9 +343,13 @@ def _check_grid(node: Node) -> None:
             for k in range(r, r + rows):
                 widths[k] += cols
     usual = max(set(widths), key=widths.count)
-    # One cell missing at the end of a stray row shifts nothing; HTML shows it blank.
-    if max(widths) > usual or sum(usual - w for w in widths) > 1:
-        raise Unsupported(f"merged cells leave uneven rows: {widths}")
+    for r, row in enumerate(node.rows):
+        # HTML shows cells missing at the end of a row as blank. A last cell that reaches too far
+        # moves nothing either, but over a heading it would leave the columns below it unclear.
+        excess = widths[r] - usual
+        reaches_out = 0 < excess < spans.get((r, len(row) - 1), (1, 1))[0]
+        if r < node.header_rows and len(row) > 1 and excess or excess > 0 and not reaches_out:
+            raise Unsupported(f"merged cells leave uneven rows: {widths}")
 
 
 _COLUMNS_ROW = re.compile(
@@ -730,10 +741,14 @@ def referenced_titles(law: Law) -> set[str]:
 def parse_history(text: str) -> list[Amendment]:
     """((ס"ח תשי"ח, 69|title|3:208441)); ((158|title|..)) -- a bare page repeats the volume."""
     out: list[Amendment] = []
+    if "((" not in text:  # ק"ת תשע"א, 1287; תשע"ג, 374
+        return [Amendment(c) for part in text.split(";") if (c := flatten(parse_inline(part)).strip(" .\n"))]
     volume = ""
     i = 0
     while (i := text.find("((", i)) >= 0:
         end = _remark_end(text, i)
+        if end is None and (m := re.compile(r"\)\)(?=[.,;\s]|$)").search(text, i)):
+            end = m.end()  # a bracket inside the title was never closed
         if end is None:
             raise Unsupported(f"history entry: {text[i:i + 60]}")
         citation, *rest = [p.strip() for p in _split_pipes(text[i + 2:end - 2])]
@@ -763,23 +778,54 @@ class Sections:
 
 
 def _formula(tex: str) -> str:
-    """The few TeX commands the laws use, as plain text."""
-    out = re.sub(r"\\mathrm\{(\w+)\}", r"\1", tex)
-    out = re.sub(r"_(?:(\w)|\{(\w+)\})", lambda m: f"<sub>{m[1] or m[2]}</sub>", out)
-    out = re.sub(r"\\frac\{([^{}]*)\}\{([^{}]*)\}", r"(\1 ÷ \2)", out).replace("\\cdots", "⋯")
-    out = re.sub(r"\\(?:left|right)\b\s*", "", out).replace("\\times", "×").replace(" - ", " − ")
-    if re.search(r"[\\{}^_]", out):
+    """A TeX formula as plain text, marked to read from left to right."""
+    try:
+        # The source has "\times" typed as a tab and "imes".
+        out = linear(re.sub(r"\t(?=imes|ext|frac)", r"\\t", tex)).replace("|", "∣")
+    except ValueError as e:
+        raise Unsupported(f"formula: {tex} ({e})") from None
+    if "{{" in out or "}}" in out:
         raise Unsupported(f"formula: {tex}")
-    # Written as the template with the same meaning, which parse_inline() reads.
-    return "{{משמאל לימין|" + re.sub(r"\s+", " ", out).strip() + "}}"
+    # "((" and "[[" would read as a note and a link.
+    out = re.sub(r"\(\(", lambda m: "((" if _remark_end(out, m.start()) is None else "( (", out.replace("[[", "[ ["))
+    return f"\u2066{out}\u2069" if re.search(r"\s", out) else out
+
+
+def _tidy(text: str) -> str:
+    """Remove marks that carry no text, and mend slips of the source."""
+    text = re.sub(r"<wbr ?/?>|<nowiki></nowiki>|\{\{(?:עמודות-(?:התחלה|סוף)(?:\|[^{}]*)?|סוף|-)\}\}", "", text)
+    text = re.sub(r"^<br ?/?>[ \t]*$", "", text, flags=re.M).replace("</br>", "<br>").replace("&nbsp;", " ")
+    text = re.sub(r"\|\s*(?:רוחב|יישור|גודל|כיוון)=[^|{}\n]*(?=\||\}\})", "", text)
+    text = re.sub(r"(\{\{[^{}|\n]+\|)1=", r"\1", text.replace("{{טור לשמאל", "{{טורים שווים"))
+    text = re.sub(r"</?(?:center|big)>", "", text)
+    text = re.sub(r"^(?!.*<s>)(.*)</s>", r"\1", text, flags=re.M)
+    text = re.sub(r"</sup>(\w+)<sup>(?=\}\})", r"<sup>\1</sup>", text)
+    text = re.sub(r"[ \t]*<hr ?/?>[ \t]*", "{{ש}}", text)
+    text = re.sub(r"^<מידע נוסף[^>]*>\s*$", "", text, flags=re.M)
+    text = re.sub(r"(\{\{עמודות\|\d+\|)\s*style=[^|{}\n]*\|", r"\1", text)
+    text = re.sub(r'\b((?:width|colspan|rowspan)="\d+%?)(?=\s*\|)', r'\1"', text)
+    text = re.sub(r"\{\{עמודות\|\d+\|\s*(\{\|(?:(?!\{\|).)*?\n\|\})\s*\}\}", r"\1", text, flags=re.S)
+    text = re.sub(r"^\|-+[^|\n]*$", "|-", text, flags=re.M)  # style of a row
+    text = re.sub(r"^(@ ?\d+)\(\((\w+)\)\)\.", r"\1\2.", text, flags=re.M)
+    text = re.sub(r"\(\((\w+) \)\)(?=\w)", r"((\1)) ", text)
+    text = re.sub(r"\{\{טורים2\|\s*תוכן=", "{{עמודות|2|", text)
+    text = re.sub(r"\(\((מוקטן\|[^{}\n]{0,40}\}\})", r"{{\1", text)
+    text = re.sub(r"\b((?:col|row)span=\"\d+):\s*\|", r'\1" |', text)
+    text = re.sub(r"(<su[bp]>[^<>\n]*</su[bp])(?!>)", r"\1>", text)
+    text = text.replace("\u200b", "").replace("{{כ}}", "")
+    text = re.sub(r"\b((?:col|row)span)=”(\d+)”", r'\1="\2"', text)
+    text = re.sub(r"\{\{\s*width=\"[^\"]*\"\s*\|\s*", "{{", text)
+    text = re.sub(r"\b((?:col|row)span)=(\d+)\"", r'\1="\2"', text)
+    return re.sub(r"(\|\||!!)\s*!\s*(?=(?:col|row)span=)", r"\1 ", text)
 
 
 def split_page(content: str) -> Sections:
-    text = re.sub(r"[ \t]*<!--.*?-->", "", content.replace("\r", ""), flags=re.S)
+    text = re.sub(r"[ \t]*<!(?:--)?.*?-->", "", content.replace("\r", ""), flags=re.S)
+    text = _tidy(text)
     text = re.sub(r"<ויקי>.*?</ויקי>", "", text, flags=re.S)
     text = re.sub(r"[ \t]*__(?:TOC|NOTOC|NOSUB)__", "", text)
     text = re.sub(r"^\{\{חוקי [^{}]*\}\}\s*$", "", text, flags=re.M)  # navigation box
-    text = re.sub(r"<math>(.*?)</math>", lambda m: _formula(m[1]), text)
+    text = re.sub(r"<math[^>]*>(.*?)</math>", lambda m: _formula(m[1]), text, flags=re.S)
     text = re.sub(r"<span dir=\"?ltr\"?>(.*?)</span>", "\u2066\\1\u2069", text)  # keeps 3×10 W/cm in order
     text = re.sub(r"</?(?:div|span|u|i|b)\b[^>]*>|<nowiki */>|\|\s*(?:כיוון=rtl|גודל=\d+%)\s*(?=\|)", "", text)
     text = re.sub(r"[ \t]*\[---\][ \t]*", " ", text)  # dot leaders
@@ -799,12 +845,14 @@ def split_page(content: str) -> Sections:
     history, rest = rest[:start.start()], rest[start.start():]
 
     adopted = signatures = None
-    if m := re.search(r"^<חתימ(?:ות|ה)>(.*)\Z", rest, re.M | re.S):
+    if m := re.search(r"^<חתימ(?:ות|ה) *>(.*)\Z", rest, re.M | re.S):
         # A glossary may follow the signatures; it belongs to the body.
-        signatures, *after = re.split(r"^(?==)", m.group(1), maxsplit=1, flags=re.M)
+        signatures, *after = re.split(r"^(?==)", m.group(1).replace("<פרסום>", ""), maxsplit=1, flags=re.M)
         rest = rest[:m.start()] + "\n".join(after)
     if m := re.search(r"^<פרסום>[ \t]*\n?(.*)$", rest, re.M):
         adopted, rest = m.group(1).strip(), rest[:m.start()] + rest[m.end():]
+        if m := re.search(r"^<פרסום>(.*)$", rest, re.M):  # the signature, under the wrong mark
+            signatures, rest = f"{m[1]}\n{signatures or ''}", rest[:m.start()] + rest[m.end():]
     preamble = ""
     if m := re.match(r"<(?:מבוא|הקדמה)>(.*?)(?=^(?:@|=)|\Z)", rest, re.M | re.S):
         preamble, rest = m.group(1), rest[m.end():]

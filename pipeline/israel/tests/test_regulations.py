@@ -2,6 +2,7 @@
 """Offline tests: python pipeline/israel/tests/test_regulations.py  (stdlib only)"""
 from __future__ import annotations
 
+import re
 import sys
 import unittest
 from pathlib import Path
@@ -9,10 +10,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
 from common.frontmatter import split_frontmatter  # noqa: E402
-from common.law_markdown import render_body  # noqa: E402
-from common.law_model import load, to_json  # noqa: E402
 from israel import regulations as regs  # noqa: E402
-from israel.convert import LABELS  # noqa: E402
 from israel.openlaw_parser import RawPage, all_runs, link_runs, parse_page, resolve_links, spell_out_references  # noqa: E402
 
 PAGE = """<שם> תקנות לדוגמה, התש"ס-2000
@@ -59,16 +57,18 @@ class Expiry(unittest.TestCase):
 
 
 class Published(unittest.TestCase):
-    def test_pages_match_their_json(self):
-        files = sorted(regs.JSON_DIR.glob("*.json"))
-        self.assertTrue(files)
-        link = regs.linker()
-        for path in files:
-            with self.subTest(path.stem):
-                law = load(path)
-                self.assertEqual(to_json(law), path.read_text(encoding="utf-8"))
-                page = (regs.PAGES_DIR / f"{path.stem}.md").read_text(encoding="utf-8")
-                self.assertEqual(split_frontmatter(page)[1], render_body(law, LABELS, link))
+    def test_links_between_pages_lead_somewhere(self):
+        root = regs.laws.ROOT
+        there = {f"{d}/{p.stem}" for d in ("laws/israel", "regulations/israel") for p in (root / d).glob("[0-9]*.md")}
+        self.assertGreater(len(there), 5000)
+        broken = []
+        for page in there:
+            text = (root / f"{page}.md").read_text(encoding="utf-8")
+            links = {m[1] or f"{page.rsplit('/', 1)[0]}/{m[2]}"
+                     for m in re.finditer(r"\]\((?:\.\./\.\./([a-z]+/israel/\d+)|\./(\d+))\.md", text)}
+            links |= {f"laws/israel/{i}" for i in re.findall(r'^  - "(\d+)"$', split_frontmatter(text)[0], re.M)}
+            broken += [(page, link) for link in links - there]
+        self.assertEqual(broken, [])
 
 
 if __name__ == "__main__":

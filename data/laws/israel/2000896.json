@@ -2224,6 +2224,8 @@
          "text": "ראו "
         },
         {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A0%D7%9E%D7%9C%D7%99%D7%9D",
          "runs": [
           {
            "text": "תקנות הנמלים, תשל\"א-1971"
@@ -3357,6 +3359,8 @@
        "text": "\"תעודת הסמכה\" - תעודת הסמכה לביצוע מקצוע ימי או תפקיד בכלי שיט שניתנה לפי "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A1%D7%A4%D7%A0%D7%95%D7%AA",
        "runs": [
         {
          "text": "חוק הספנות"
@@ -3375,6 +3379,8 @@
        "text": "\"תעודת משיט\" - תעודה שניתנה בהתאם להוראות לפי "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A1%D7%A4%D7%A0%D7%95%D7%AA",
        "runs": [
         {
          "text": "חוק הספנות"
@@ -5648,6 +5654,8 @@
          "text": "פורסמו "
         },
         {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A0%D7%9E%D7%9C%D7%99%D7%9D,_1943",
          "runs": [
           {
            "text": "תקנות הנמלים, 1943"
@@ -5717,6 +5725,8 @@
          "text": "פורסמו "
         },
         {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%A0%D7%9E%D7%9C%D7%99%D7%9D",
          "runs": [
           {
            "text": "תקנות הנמלים, תשל״א–1971"

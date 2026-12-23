@@ -94,7 +94,7 @@ def flatten(runs: list[Run]) -> str:
 
 
 def _flatten_table(table: Node | None) -> str:
-    return "".join("\n" + " ".join(flatten(c) for c in row) for row in table.rows) if table else ""
+    return "".join("\n" + " ".join(flatten(c) for c in row) for row in table.rows) + "\n" if table else ""
 
 
 def _prune(value):

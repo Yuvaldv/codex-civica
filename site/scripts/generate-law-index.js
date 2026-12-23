@@ -49,24 +49,32 @@ for (const [country, dir] of Object.entries(SOURCES)) {
 const regulations = [];
 const regulationsDir = path.resolve(__dirname, '../../regulations/israel');
 for (const file of fs.readdirSync(regulationsDir).sort()) {
-  if (!file.endsWith('.md') || file === 'index.md') continue;
+  if (!/^\d+\.md$/.test(file)) continue;
   const {data, content} = matter(fs.readFileSync(path.join(regulationsDir, file), 'utf8'));
-  const {name, year, category, enabling, temporary, ended} = describeRegulation(data, content);
+  const {name, year, kind, category, enabling, temporary, ended} = describeRegulation(data, content);
   regulations.push({
-    id: file.slice(0, -3), country: 'israel', regulation: true, name, year, category, enabling,
+    id: file.slice(0, -3), country: 'israel', regulation: true, name, year, kind, category, enabling,
     ...(temporary && {temporary}), ...(ended && {ended: ended.label}),
   });
 }
 regulations.sort((a, b) => a.name.localeCompare(b.name, 'he'));
 
-// There are thousands of these: each town and subject is written once, and entries point to it.
-// src/lawIndex.js turns them back into full entries.
-const municipal = {authorities: [], categories: [], laws: []};
+// There are thousands of these and of the bylaws: each subject and town is written once, and
+// entries point to it. src/lawIndex.js turns them back into full entries.
 const place = (list, value) => {
   const key = JSON.stringify(value);
   const at = list.findIndex(v => JSON.stringify(v) === key);
   return at >= 0 ? at : list.push(value) - 1;
 };
+const compact = {categories: [], kinds: [], ended: [], laws: []};
+for (const {id, name, year, kind, category, enabling, temporary, ended} of regulations) {
+  compact.laws.push([
+    id, name, year, place(compact.categories, category), place(compact.kinds, kind), enabling.join(' '), temporary ? 1 : 0,
+    ended ? place(compact.ended, ended) : -1,
+  ]);
+}
+
+const municipal = {authorities: [], categories: [], laws: []};
 const municipalDir = path.resolve(__dirname, '../../municipal/israel');
 for (const file of fs.readdirSync(municipalDir).sort()) {
   if (!/^\d+\.md$/.test(file)) continue;
@@ -82,7 +90,7 @@ municipal.laws.sort((a, b) => a[1].localeCompare(b[1], 'he'));
 upcoming.sort((a, b) => a.day.localeCompare(b.day) || a.name.localeCompare(b.name, 'he'));
 fs.mkdirSync(OUT, {recursive: true});
 fs.writeFileSync(path.join(OUT, 'lawIndex.json'), JSON.stringify(laws));
-fs.writeFileSync(path.join(OUT, 'regulationIndex.json'), JSON.stringify(regulations));
+fs.writeFileSync(path.join(OUT, 'regulationIndex.json'), JSON.stringify(compact));
 fs.writeFileSync(path.join(OUT, 'municipalIndex.json'), JSON.stringify(municipal));
 fs.writeFileSync(path.join(OUT, 'upcoming.json'), JSON.stringify(upcoming));
 console.log(`[generate-law-index] ${laws.length} laws, ${regulations.length} regulations, ${municipal.laws.length} bylaws, ${upcoming.length} upcoming entries`);

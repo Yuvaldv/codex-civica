@@ -3,8 +3,8 @@ import Content from '@theme-original/DocItem/Content';
 import {useDoc} from '@docusaurus/plugin-content-docs/client';
 import {countryForPath} from '../../../countryConfig';
 import {EndedNotice, NotYetNotice} from '../../../components/ForceStatus';
-import {LawMetaBubbles, LawSeoHead, hebrewDate} from '../../../components/LawPage';
-import {EnabledBy, RegulationsOfLaw} from '../../../components/Regulations';
+import {LawMetaBubbles, LawSeoHead, WikisourceAttribution, hebrewDate} from '../../../components/LawPage';
+import {RegulationsOfLaw} from '../../../components/Regulations';
 import styles from './styles.module.css';
 
 // Sourced verbatim from https://www.legislation.gov.uk/contributors — additional
@@ -60,24 +60,9 @@ function ConsolidatedAttribution() {
   const {frontMatter} = useDoc();
   if (frontMatter.text_version !== 'consolidated') return null;
 
-  const {source_name, source_url, source_revision, source_revised_at, source_licence} = frontMatter;
-  const revised = hebrewDate(source_revised_at);
-  return (
-    <div className={styles.oglAttribution} dir="rtl">
-      <p>
-        נוסח משולב מתוך <a href={source_url} target="_blank" rel="noopener noreferrer">{source_name}</a>{' '}
-        (גרסה {source_revision}, {revised}), ברישיון{' '}
-        <a
-          href="https://creativecommons.org/licenses/by-sa/4.0/deed.he"
-          target="_blank"
-          rel="license noopener noreferrer">
-          {source_licence}
-        </a>
-        . הטקסט הומר למבנה של Codex Civica, והדף מופץ באותו רישיון.
-      </p>
-      <p>זהו אינו נוסח רשמי. הנוסח המחייב הוא זה שפורסם ברשומות.</p>
-    </div>
-  );
+  const {source_name, source_url, source_revision, source_revised_at} = frontMatter;
+  return <WikisourceAttribution sourceName={source_name} sourceUrl={source_url} revision={source_revision}
+    revised={hebrewDate(source_revised_at)} />;
 }
 
 function OglAttribution() {
@@ -110,7 +95,7 @@ function OglAttribution() {
 
 export default function DocItemContentWrapper(props) {
   const {frontMatter, metadata} = useDoc();
-  if (metadata.id === 'page') return <Content {...props} />; // the mould of the bylaw pages
+  if (metadata.id === 'page') return <Content {...props} />; // the mould of TextPage.jsx
   const ready = countryForPath(metadata.permalink)?.ready;
   return (
     <>
@@ -123,20 +108,13 @@ export default function DocItemContentWrapper(props) {
       <LawMetaBubbles frontMatter={frontMatter} metadata={metadata} />
       {frontMatter.law?.notYet && <NotYetNotice {...frontMatter.law.notYet} />}
       {frontMatter.law?.ended && <EndedNotice {...frontMatter.law.ended} />}
-      {frontMatter.law?.kind && (
-        <EnabledBy
-          kind={frontMatter.law.kind}
-          laws={frontMatter.law.enabling}
-          asOf={hebrewDate(frontMatter.source_revised_at)}
-        />
-      )}
       {frontMatter.regulations && <RegulationsOfLaw regulations={frontMatter.regulations} />}
       <OriginalTextWarning />
       <PendingAmendments />
       {/* Only the law itself is searched, not the notices around it. */}
       <div
         className={frontMatter.text_version === 'consolidated' ? 'law-consolidated' : undefined}
-        data-pagefind-filter={frontMatter.law ? `type:${frontMatter.law.type ?? 'law'}` : undefined}
+        data-pagefind-filter={frontMatter.law ? 'type:law' : undefined}
         data-pagefind-body={frontMatter.law && ready ? '' : undefined}>
         <Content {...props} />
       </div>

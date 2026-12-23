@@ -14,9 +14,15 @@ export const loadReadyLaws = () => loadLaws().then(laws => laws.filter(law => re
 
 let regulations;
 export function loadRegulations() {
-  regulations ||= import('./generated/regulationIndex.json').then(m => m.default);
+  regulations ||= import('./generated/regulationIndex.json').then(m => fullRegulations(m.default));
   return regulations;
 }
+
+export const fullRegulations = ({categories, kinds, ended, laws}) =>
+  laws.map(([id, name, year, category, kind, enabling, temporary, end]) => ({
+    id, country: 'israel', regulation: true, name, year, category: categories[category], kind: kinds[kind],
+    enabling: enabling ? enabling.split(' ') : [], temporary: Boolean(temporary), ended: ended[end],
+  }));
 
 let municipal;
 export function loadMunicipal() {

@@ -1,14 +1,12 @@
 import React from 'react';
 import Head from '@docusaurus/Head';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
+import lawJsonLd from '../../scripts/law-json-ld';
 import {countryForPath} from '../countryConfig';
 import {EndedBadge, LawBadge, NotYetBadge, useNotYet} from './ForceStatus';
 import styles from '../theme/DocItem/Content/styles.module.css';
 
-// Parts shared by the pages Docusaurus builds (theme/DocItem/Content) and those of Bylaw.jsx.
-
-// Marks such as @@published@@ stand for a date in the mould of the bylaw pages.
-const isoDate = value => (String(value).startsWith('@@') ? value : value ? new Date(value).toISOString().slice(0, 10) : undefined);
+// Parts shared by the pages Docusaurus builds (theme/DocItem/Content) and those of TextPage.jsx.
 
 export const hebrewDate = value => new Date(value).toLocaleDateString('he-IL', {timeZone: 'UTC'});
 
@@ -17,36 +15,8 @@ export function LawSeoHead({frontMatter, metadata}) {
   const country = countryForPath(metadata.permalink);
   if (!country) return null;
 
-  const {law, law_id, register_id, title_he, long_title, publication_date, enactment_date, source_url,
-    source_revised_at, source_licence} = frontMatter;
-  // JSON.stringify leaves out whatever is undefined.
-  const jsonLd = law && {
-    '@context': 'https://schema.org',
-    '@type': 'Legislation',
-    name: law.name,
-    alternateName: (title_he !== law.name && title_he) || long_title,
-    description: law.description,
-    legislationIdentifier: String(law_id || register_id || metadata.id),
-    legislationType: law.kind,
-    legislationDate: isoDate(publication_date || enactment_date),
-    legislationJurisdiction: law.authority
-      ? {'@type': 'AdministrativeArea', name: law.authority, containedInPlace: {'@type': 'Country', name: country.jsonLdCountryName}}
-      : {'@type': 'Country', name: country.jsonLdCountryName},
-    legislationLegalForce: law.ended ? 'https://schema.org/NotInForce' : law.notYet
-      ? `https://schema.org/${law.notYet.partly ? 'PartiallyInForce' : 'NotInForce'}`
-      : law.status === 'תקף' ? 'https://schema.org/InForce' : undefined,
-    about: law.category || undefined,
-    dateModified: isoDate(source_revised_at),
-    isBasedOn: source_url,
-    license: source_licence === 'CC BY-SA 4.0'
-      ? 'https://creativecommons.org/licenses/by-sa/4.0/'
-      : country.key === 'england'
-        ? 'https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/'
-        : undefined,
-    isAccessibleForFree: true,
-    inLanguage: country.lang,
-    url: siteConfig.url + metadata.permalink,
-  };
+  const {law} = frontMatter;
+  const jsonLd = law && lawJsonLd({law, frontMatter, country, id: metadata.id, url: siteConfig.url + metadata.permalink});
 
   return (
     <Head>
@@ -58,6 +28,9 @@ export function LawSeoHead({frontMatter, metadata}) {
     </Head>
   );
 }
+
+export const Bubble = ({children}) => <span className={styles.bubble}>{children}</span>;
+export const Bubbles = ({children}) => <div className={`${styles.lawMeta} ${styles.lawMetaRtl}`}>{children}</div>;
 
 export function LawMetaBubbles({frontMatter: {law}, metadata}) {
   const stillAhead = useNotYet(law?.notYet?.from);
@@ -75,12 +48,28 @@ export function LawMetaBubbles({frontMatter: {law}, metadata}) {
   );
 }
 
-export function MinistryAttribution({frontMatter}) {
+export function MinistryAttribution({sourceUrl, sourceName}) {
   return (
     <div className={styles.oglAttribution} dir="rtl">
       <p>
-        הנוסח מתוך <a href={frontMatter.source_url} target="_blank" rel="noopener noreferrer">{frontMatter.source_name}</a>,
+        הנוסח מתוך <a href={sourceUrl} target="_blank" rel="noopener noreferrer">{sourceName}</a>,
         כפי שנשמר ב<a href="https://www.over.org.il" target="_blank" rel="noopener noreferrer">גרסאות לעם</a>. הטקסט הומר למבנה של Codex Civica.
+      </p>
+      <p>זהו אינו נוסח רשמי. הנוסח המחייב הוא זה שפורסם ברשומות.</p>
+    </div>
+  );
+}
+
+export function WikisourceAttribution({sourceUrl, sourceName, revision, revised}) {
+  return (
+    <div className={styles.oglAttribution} dir="rtl">
+      <p>
+        נוסח משולב מתוך <a href={sourceUrl} target="_blank" rel="noopener noreferrer">{sourceName}</a>{' '}
+        (גרסה {revision}, {revised}), ברישיון{' '}
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.he" target="_blank" rel="license noopener noreferrer">
+          CC BY-SA 4.0
+        </a>
+        . הטקסט הומר למבנה של Codex Civica, והדף מופץ באותו רישיון.
       </p>
       <p>זהו אינו נוסח רשמי. הנוסח המחייב הוא זה שפורסם ברשומות.</p>
     </div>

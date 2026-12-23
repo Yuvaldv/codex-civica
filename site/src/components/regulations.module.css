@@ -7,6 +7,18 @@
   color: #134e4a;
 }
 
+/* The laws, in one sentence: א, ב, ג */
+.enabledBy ul,
+.enabledBy li {
+  display: inline;
+  margin: 0;
+  padding: 0 !important; /* the site indents every list */
+}
+
+.enabledBy li + li::before {
+  content: ', ';
+}
+
 .ofLaw {
   margin: 0 0 1rem;
   padding: 0.6rem 1rem;

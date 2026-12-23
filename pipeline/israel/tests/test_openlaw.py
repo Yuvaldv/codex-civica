@@ -15,6 +15,7 @@ from israel.convert import JSON_DIR, LABELS, PAGES_DIR, corpus_of, linker, witho
 from israel.knesset import hebrew_year, pending_amendments  # noqa: E402
 from israel.openlaw_parser import (  # noqa: E402
     RawPage, Unsupported, link_target, parse_page, resolve_links, title_key)
+from israel.tex import linear  # noqa: E402
 from israel.validate import validate  # noqa: E402
 
 PAGE = """<שם> חוק לדוגמה, תש"ס-2000
@@ -99,7 +100,7 @@ class Parser(unittest.TestCase):
                          ['ס"ח תש"ס, 10', 'תשס"א, 20', 'תשס"א, 25'])
 
     def test_unknown_constructs_are_refused(self):
-        for bad in ("{{תבנית|x}}", "<math>\\sqrt{x}</math>", "[[קובץ:a.pdf]]", "<s>לא נסגר"):
+        for bad in ("{{תבנית|x}}", "<math>\\vec{x}</math>", "[[קובץ:a.pdf]]", "<s>לא נסגר"):
             with self.subTest(bad), self.assertRaises(Unsupported):
                 parse(PAGE.replace("[[תאגיד]]", bad))
 
@@ -180,8 +181,24 @@ class MoreLayout(unittest.TestCase):
                            ": {{שבר | כיוון=rtl | שעות {{ש}} בחודש | {{בלוק | ימים}} }}")
         self.assertIn("CO<sub>2</sub>", md)
         self.assertIn("10<sup>-8</sup>", md)
-        self.assertIn("( B − A ) × (A ÷ B)", md)
+        self.assertIn("(B − A) × (A ÷ B)", md)
         self.assertIn("(שעות בחודש) ÷ ((ימים))", md)
+
+    def test_formula_in_one_line(self):
+        for tex, text in {r"\frac{a+b}{c_{t}^{2}}": "(a+b) ÷ c<sub>t</sub><sup>2</sup>", r"\sqrt{x}": "√", r"3 \times 4": "×"}.items():
+            with self.subTest(tex):
+                self.assertIn(text.replace(" ", ""), linear(tex).replace(" ", "").replace("\u2066", "").replace("\u2069", ""))
+        with self.assertRaises(ValueError):
+            linear(r"\vec{x}")
+
+    def test_slips_of_the_source_are_mended(self):
+        _, md = self.check('@ 9. : חדש{{כ}}</s> סוף\u200b\n'
+                             '@ 10. : {|\n! colspan=”2” | מספרים\n|-\n| 200<span dir="ltr">≤t</span> || ב\n|}')
+        self.assertIn('<th colSpan="2">', md)
+
+    def test_less_than_sign_is_text(self):
+        _, md = self.check('@ 9. : {|\n! א !! <span dir="ltr">200<t≤500</span>\n|-\n| 1 || 2\n|}')
+        self.assertIn(r"200\<t≤500", md)
 
     def test_numbered_column_rows_get_a_number_column(self):
         law, _ = self.check("@ : {{טורים שווים ממורכז | <u>הגוף</u> | המידע}}\n"

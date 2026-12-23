@@ -1,0 +1,112 @@
+import React, {useEffect, useRef, useState} from 'react';
+import Head from '@docusaurus/Head';
+import Link from '@docusaurus/Link';
+import {PageMetadata} from '@docusaurus/theme-common';
+import {useLocation} from '@docusaurus/router';
+import DocBreadcrumbs from '@theme/DocBreadcrumbs';
+import {countryForPath} from '../countryConfig';
+import {EndedBadge, EndedNotice, LawBadge, NotYetBadge} from './ForceStatus';
+import {Bubble, Bubbles, MinistryAttribution, WikisourceAttribution} from './LawPage';
+import {BylawOf, EnabledBy} from './Regulations';
+
+// The page of one text in a collection too large to compile text by text. It is rendered once, with
+// marks in place of the text, and scripts/text-pages.js writes a copy of it for each text; the marks
+// are described there. In the browser everything is read back from the page itself.
+const mark = name => `@@${name}@@`;
+const If = ({name, children}) => <>{`@@if ${name}@@`}{children}{`@@end ${name}@@`}</>;
+
+const PAGES = {
+  regulation: {
+    Top: () => (
+      <>
+        <Bubbles>
+          <Bubble>{mark('kind')}</Bubble>
+          <If name="year"><Bubble>{mark('year')}</Bubble></If>
+          <Bubble>{mark('category')}</Bubble>
+          <If name="ended"><EndedBadge label={mark('endedLabel')} /></If>
+          <If name="temporaryOnly"><LawBadge law={{temporary: true}} /></If>
+        </Bubbles>
+        <If name="repealed"><EndedNotice label="בוטל" /></If>
+        <If name="lapsed"><EndedNotice label="פקע" /></If>
+        <If name="endedOn"><EndedNotice label="פקע" on={mark('endedDay')} /></If>
+        <EnabledBy kind={mark('kind')} asOf={mark('updatedOn')}>
+          <If name="enabled">
+            {' '}מכוח <ul>{'@@each enabling@@'}<li><Link to={`/laws/israel/${mark('item.id')}`}>{mark('item.name')}</Link></li>{'@@end enabling@@'}</ul>
+          </If>
+        </EnabledBy>
+        {'@@piece notYet@@'}<NotYetBadge from="9999-12-31" />{'@@end notYet@@'}
+      </>
+    ),
+    Bottom: () => <WikisourceAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')}
+      revision={mark('revision')} revised={mark('updatedOn')} />,
+  },
+  municipal: {
+    Top: () => (
+      <>
+        <Bubbles>
+          <Bubble>{mark('authority')}</Bubble>
+          <If name="year"><Bubble>{mark('year')}</Bubble></If>
+          <Bubble>{mark('category')}</Bubble>
+          <If name="temporary"><LawBadge law={{temporary: true}} /></If>
+        </Bubbles>
+        <BylawOf authority={mark('authority')} authorityQuery={mark('authorityQuery')} authorityType={mark('authorityType')} district={mark('district')} asOf={mark('updatedOn')} />
+      </>
+    ),
+    Bottom: () => <MinistryAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} />,
+  },
+};
+
+const PARTS = ['page-top', 'page-text', 'page-bottom'];
+const MOULD = {name: mark('name'), description: mark('description'), jsonLd: mark('jsonLd')};
+
+function read() {
+  if (typeof document === 'undefined') return MOULD;
+  const data = document.getElementById('page-data');
+  return data && {
+    ...JSON.parse(data.textContent),
+    parts: Object.fromEntries(PARTS.map(id => [id, document.getElementById(id).innerHTML])),
+    jsonLd: [...document.querySelectorAll('script[type="application/ld+json"]')]
+      .map(script => script.textContent).find(text => text.includes('"@type":"Legislation"')),
+  };
+}
+
+// The build writes the children; the browser keeps what it finds.
+const Part = ({id, page, children}) => (page.parts
+  ? <div id={id} dangerouslySetInnerHTML={{__html: page.parts[id]}} />
+  : <div id={id}>{children}</div>);
+
+export default function TextPage({type}) {
+  const [page] = useState(read);
+  const {pathname} = useLocation();
+  const text = useRef(null);
+  useEffect(() => {
+    // Reached without loading the page's own file: load it.
+    if (!page) window.location.reload();
+    // The page was written earlier; a provision may have started since.
+    const today = new Date().toISOString().slice(0, 10);
+    text.current?.querySelectorAll('[data-from]').forEach(badge => { if (badge.dataset.from <= today) badge.remove(); });
+  }, [page]);
+  if (!page) return null;
+
+  const {Top, Bottom} = PAGES[type];
+  const {lang, dir, locale} = countryForPath(pathname);
+  return (
+    <>
+      <PageMetadata title={page.name} description={page.description} />
+      <Head>
+        <html lang={lang} dir={dir} />
+        <meta property="og:locale" content={locale} />
+        <meta property="og:type" content="article" />
+        <script type="application/ld+json">{page.jsonLd}</script>
+      </Head>
+      <DocBreadcrumbs metadata={{id: 'text', permalink: pathname, title: page.name}} />
+      <Part id="page-top" page={page}><Top /></Part>
+      <div className="law-consolidated" data-pagefind-filter={`type:${type}`} data-pagefind-body="" ref={text}>
+        <div className="markdown" id="page-text" dangerouslySetInnerHTML={{__html: page.parts?.['page-text'] ?? mark('html')}} />
+      </div>
+      <Part id="page-bottom" page={page}><Bottom /></Part>
+      <script type="application/json" id="page-data"
+        dangerouslySetInnerHTML={{__html: page.parts ? JSON.stringify({name: page.name, description: page.description}) : mark('data')}} />
+    </>
+  );
+}

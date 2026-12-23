@@ -3,22 +3,21 @@ import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import fs from 'fs';
 import path from 'path';
-import {describeLaw, describeRegulation} from './scripts/law-meta';
+import {describeLaw} from './scripts/law-meta';
+import {fullRegulations} from './src/lawIndex';
 import COUNTRIES from './src/countries.json';
 import crossLinks from './scripts/remark-cross-links';
-import bylawPages, {MOULD_ROUTE, bylawIds} from './scripts/bylaw-pages';
+import textPages, {pagesOf} from './scripts/text-pages';
 import singleH1 from './scripts/remark-single-h1';
 import {remarkFutureNotes} from './scripts/future-notes';
 
 // Written by scripts/generate-law-index.js before every build.
-type Entry = {id: string; name: string; enabling?: string[]};
-const generated = (name: string): Entry[] =>
+type Entry = {id: string; name: string; enabling: string[]};
+const generated = (name: string) =>
   JSON.parse(fs.readFileSync(path.join(__dirname, 'src/generated', `${name}.json`), 'utf8'));
-let lists: {laws: Map<string, Entry>; regulations: Entry[]} | undefined;
-const getLists = () => (lists ||= {
-  laws: new Map(generated('lawIndex').map(law => [law.id, law])),
-  regulations: generated('regulationIndex'),
-});
+let regulations: Entry[] | undefined;
+const madeUnder = (id: string) =>
+  (regulations ||= fullRegulations(generated('regulationIndex')) as Entry[]).filter(r => r.enabling.includes(id));
 
 const READY = COUNTRIES.filter(country => country.ready);
 const isDraft = (url: string) =>
@@ -71,16 +70,8 @@ const config: Config = {
     parseFrontMatter: async params => {
       const result = await params.defaultParseFrontMatter(params);
       const {filePath} = params;
-      if (path.basename(filePath) === 'index.md' || filePath.includes(`${path.sep}municipal${path.sep}`)) {
+      if (path.basename(filePath) === 'index.md' || path.basename(filePath) === 'page.md') {
         result.frontMatter.displayed_sidebar = 'lawsSidebar';
-        return result;
-      }
-      if (filePath.includes(`${path.sep}regulations${path.sep}`)) {
-        const law = describeRegulation(result.frontMatter, result.content);
-        Object.assign(result.frontMatter, {
-          law: {...law, enabling: law.enabling.flatMap(id => getLists().laws.get(id) ?? []).map(({id, name}) => ({id, name}))},
-          title: law.name, description: law.description, displayed_sidebar: 'lawsSidebar',
-        });
         return result;
       }
       if (!filePath.includes(`${path.sep}laws${path.sep}`)) return result;
@@ -89,9 +80,12 @@ const config: Config = {
       Object.assign(result.frontMatter, {
         law, title: law.name, description: law.description, displayed_sidebar: 'lawsSidebar',
       });
-      const id = path.basename(filePath, '.md');
-      const regulations = getLists().regulations.filter(r => r.enabling?.includes(id));
-      if (regulations.length) result.frontMatter.regulations = regulations;
+      const made = filePath.includes(`${path.sep}israel${path.sep}`) ? madeUnder(path.basename(filePath, '.md')) : [];
+      if (made.length) {
+        // Only what the list shows: this goes into the script of the page.
+        result.frontMatter.regulations = made.map(({id, name, ended, temporary}: any) =>
+          ({id, name, ...(ended && {ended}), ...(temporary && {temporary})}));
+      }
       return result;
     },
     hooks: {
@@ -113,7 +107,7 @@ const config: Config = {
           routeBasePath: 'laws/israel',
           sidebarPath: './sidebars.ts',
           showLastUpdateTime: false,
-          beforeDefaultRemarkPlugins: [singleH1, remarkFutureNotes],
+          beforeDefaultRemarkPlugins: [singleH1, remarkFutureNotes, crossLinks],
         },
         blog: false,
         sitemap: {
@@ -123,9 +117,7 @@ const config: Config = {
           createSitemapItems: async ({defaultCreateSitemapItems, ...params}) =>
             (await defaultCreateSitemapItems(params))
               .filter(item => !isDraft(item.url))
-              .flatMap(item => item.url.endsWith(MOULD_ROUTE)
-                ? bylawIds().map(id => ({...item, url: item.url.replace(':id', id)}))
-                : [item])
+              .flatMap(item => pagesOf(item.url)?.map((url: string) => ({...item, url})) ?? [item])
               .map(item => ({...item, lastmod: textDate(item.url)})),
         },
         theme: {
@@ -152,10 +144,11 @@ const config: Config = {
       {
         id: 'israel-regulations',
         path: '../regulations/israel',
+        include: ['index.md', 'page.md'], // the texts themselves: scripts/text-pages.js
         routeBasePath: 'regulations/israel',
         sidebarPath: './sidebars.ts',
         showLastUpdateTime: false,
-        beforeDefaultRemarkPlugins: [singleH1, remarkFutureNotes, crossLinks],
+        beforeDefaultRemarkPlugins: [singleH1],
       },
     ],
     [
@@ -163,7 +156,7 @@ const config: Config = {
       {
         id: 'israel-municipal',
         path: '../municipal/israel',
-        include: ['index.md', 'page.md'], // the bylaws themselves: scripts/bylaw-pages.js
+        include: ['index.md', 'page.md'],
         routeBasePath: 'municipal/israel',
         sidebarPath: './sidebars.ts',
         showLastUpdateTime: false,
@@ -171,7 +164,7 @@ const config: Config = {
       },
     ],
     hebrewAsText,
-    bylawPages,
+    textPages,
     [
       '@docusaurus/plugin-client-redirects',
       {

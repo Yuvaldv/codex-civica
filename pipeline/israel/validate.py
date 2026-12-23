@@ -18,16 +18,19 @@ def _source_words(content: str) -> Counter:
     t = s.preamble + "\n" + s.body
     t = re.sub(r"\[\[(?:קובץ|תמונה|File|Image):[^\[\]]*\]\]", IMAGE_LABEL, t, flags=re.I)
     t = _FIX_LABEL.sub(" ", t)
+    # In a formula "((" is not a note.
+    t = re.sub("\u2066[^\u2069\n]*\u2069", lambda m: re.sub(r"[()]", " ", m[0]), t)
     t = re.sub(r"</?(?:s|sub|sup)>|<עוגן[^<>]*>|\(\(|\)\)|'{2,3}", "", t)
-    t = re.sub(r"<[^<>]*>", " ", t)
+    t = re.sub(r"</?(?:עוגן|[a-zA-Z]+)(?:[\s:][^<>]*|/)?>", " ", t)  # not "10<t≤25"
     t = re.sub(r"\{\|.*", " ", t)  # table attributes
     t = re.sub(r"[\w-]+=\"[^\"]*\"", " ", t)
-    t = re.sub(r"\bwidth=\w+(?=[ \t]*\|)", " ", t)
-    t = re.sub(r"\{\{עמודות\|\d+\|", "", t)
+    t = re.sub(r"\b(?:width|colspan|rowspan)=[\w%]+(?=[ \t]*\|)", " ", t)
+    t = re.sub(r"\{\{\s*עמודות\s*\|\s*\d+\s*\|", "", t)
     t = t.replace("לוח_השוואה", " ")
     t = t.replace("{{ש}}", " ").replace("{{ריק}}", "")
+    t = re.sub(r"\{\{מוקטן\|([^|{}]*)\}\}(?=\w)", r"\1", t)
     t = re.sub(r"\{\{[^|{}]*\|", "", t)
-    t = re.sub(r"(?<!\[)\[https?://\S+ ", "", t)
+    t = re.sub(r"(?<!\[)\[https?://[^\s\]]+ ", "", t)
     t = re.sub(r"\[\[[^\[\]|]*(?:\[[^\[\]|]*\][^\[\]|]*)*\|", "", t).replace("[[", "").replace("]]", "")
     return Counter(_WORD.findall(t))
 
@@ -45,11 +48,12 @@ def _markdown_words(md: str) -> Counter:
     t = re.sub(r"\]\([^()\s]*\)", "]", md)
     t = re.sub(r"(?<!\\)[\[\]]", "", t)
     t = re.sub(r"</?(?:small|del|sub|sup)>", "", t)
-    t = re.sub(r"</?[a-z][^>]*>", " ", t).replace("&amp;", "&")
+    t = re.sub(r"(?<!\\)</?[a-z][^>]*>", " ", t).replace("&amp;", "&")
     return Counter(_WORD.findall(re.sub(r"\\(.)", r"\1", t)))
 
 
-def validate(law: Law, content: str, markdown: str, expected_id: str) -> list[str]:
+def validate(law: Law, content: str, markdown: str, expected_id: str, *,
+             needs_sections: bool = True) -> list[str]:
     errors = []
     if law.id != expected_id:
         errors.append(f"law id {law.id}, expected {expected_id}")
@@ -62,8 +66,10 @@ def validate(law: Law, content: str, markdown: str, expected_id: str) -> list[st
     anchors = Counter(n.anchor for n in walk(law.body) if n.anchor)
     if dup := [a for a, n in anchors.items() if n > 1]:
         errors.append(f"duplicate anchors {dup}")
-    if not any(n.kind == "section" for n in law.body):
+    if needs_sections and not any(n.kind == "section" for n in law.body):
         errors.append("no sections")
+    if not got:
+        errors.append("no text")
     if not law.history:
         errors.append("no publication history")
     return errors

@@ -163,9 +163,10 @@ def load_pages(laws: list[Law], corpus: dict[str, str], offline: bool) -> dict[s
     wanted = {wikisource.search_title(t) for law in laws for t in referenced_titles(law) if title_key(t) not in corpus}
     wanted = {t for t in wanted if t and len(t.encode()) < 250 and not re.search(r"[|\[\]{}<>#\n]", t)}
     if new := (wanted - known.keys() if not offline else set()):
-        live = wikisource.existing_pages(new)
-        known.update({t: live.get(t) for t in new})
-        cache.write_text(json.dumps(known, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
+        for chunk in wikisource._chunks(sorted(new), 500):  # saved as it goes: the server may stop us
+            live = wikisource.existing_pages(set(chunk))
+            known.update({t: live.get(t) for t in chunk})
+            cache.write_text(json.dumps(known, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
     return {title_key(t): url for t, url in known.items() if url}
 
 
@@ -174,11 +175,18 @@ def anchors_on(law_id: str) -> set[str]:
     return set(re.findall(r'<span id="([^"]+)"', page.read_text(encoding="utf-8"))) if page.exists() else set()
 
 
+@cache
+def on_this_site() -> dict[str, str]:
+    """Address of a source page -> its page here: laws and regulations."""
+    return {field(split_frontmatter(p.read_text(encoding="utf-8"))[0], "source_url"): f"{folder}/{p.stem}"
+            for folder in ("laws/israel", "regulations/israel") for p in (ROOT / folder).glob("[0-9]*.md")}
+
+
 def linker(anchors: dict[str, set[str]]):
     """Link renderer. A section missing from the target page degrades to a page link."""
     def link(run: Run) -> str | None:
         if run.url:
-            return run.url
+            return f"../../{here}.md" if (here := on_this_site().get(run.url)) else run.url
         if not run.law:
             return f"#{run.section}" if run.section else None
         if run.law not in anchors:

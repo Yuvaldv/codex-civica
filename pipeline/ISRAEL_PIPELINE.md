@@ -76,14 +76,18 @@ its own model (`uk/ir.py`) and has not been moved yet. Stages and the publishing
 ## Regulations
 
 `pipeline/israel/regulations.py` converts regulations, orders and rules with the same parser and checks:
-`--title`, `--titles-file` or `--all`. Pages go to `regulations/israel/<Wikisource page id>.md` and JSON to
-`data/regulations/israel/`. The source holds about 4,950; the first 96 are a random sample of 100 plus one.
+`--title`, `--titles-file` or `--all`. Pages go to `regulations/israel/<Wikisource page id>.md`. As with the
+bylaws there is no JSON copy. The source has 4,956 titles that are not laws (2026-12-23), and 4,934 are on the
+site. The other 22 are not: about 14 are guidelines or lists of links and not legislation, and the rest have a
+table with inconsistent merged cells or another slip in the source.
 
 - **Enabling laws** come from the opening words, up to the approvals, and otherwise from the register
   (`KNS_SecLawAuthorizingLaw`, OData v4). If neither gives a law on the site, none is shown.
 - **Validity**: no register field says what is in force, so no page claims it. `repealed` comes from the
   register, `expired` only from a stated last day or an editor's note about the whole text.
-- Not supported yet: formulas with powers (3 of the 100 in the sample).
+- **Formulas** (TeX) become one line of text, `tex.py`; an unknown command stops the conversion.
+- **Slips of the source**, such as an unclosed bracket or a tag inside a tag, are mended in `openlaw_parser._tidy`.
+- Laws and regulations link to each other's pages. Convert the regulations first, then the laws (`--all --offline`).
 
 ## Municipal bylaws
 
@@ -100,5 +104,6 @@ the word check, and 78 have no `.docx`.
 - **Checks**: every word of the file is on the page, and no other. `docx_bylaw.mend` only puts back brackets
   and hyphens that old Word files store in display order.
 - **Validity**: the database marks repealed bylaws only, and is known to be incomplete. Pages say it was not checked.
-- **Site**: too many pages for Docusaurus to compile. It builds one, and `site/scripts/bylaw-pages.js` makes a
-  copy for each bylaw. In `npm start` only the list works; use `npm run build` and `npm run serve` for the pages.
+- **Site** (regulations too): too many pages for Docusaurus to compile. It builds one per collection, and
+  `site/scripts/text-pages.js` makes a copy for each text. In `npm start` only the lists work; use
+  `npm run build` and `npm run serve` for the pages.

@@ -6,15 +6,18 @@ import {findByName, lawPath, matchText} from '../lawIndex';
 import styles from './lawFilter.module.css';
 
 const PAGE = 50;
+// Most fields hold one value; the laws a regulation was made under may be several.
+const valuesOf = (law, key) => [law[key] ?? []].flat().filter(Boolean).map(String);
+
 // `chosen` has the typed words as q, and a value or '' for each field.
 const matches = (law, chosen, except) =>
-  Object.keys(chosen).every(key => key === 'q' || key === except || !chosen[key] || String(law[key]) === chosen[key]);
+  Object.keys(chosen).every(key => key === 'q' || key === except || !chosen[key] || valuesOf(law, key).includes(chosen[key]));
 
 // The choices of one filter, given the others, with how many laws each leaves.
 function choices(laws, chosen, key) {
   const counts = new Map();
   for (const law of laws) {
-    if (law[key] && matches(law, chosen, key)) counts.set(String(law[key]), (counts.get(String(law[key])) ?? 0) + 1);
+    if (matches(law, chosen, key)) for (const value of valuesOf(law, key)) counts.set(value, (counts.get(value) ?? 0) + 1);
   }
   return [...counts].sort(([a], [b]) => (key === 'year' ? b - a : a.localeCompare(b, 'he')));
 }

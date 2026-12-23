@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Regulations, orders and rules -> data/regulations/israel/<id>.json -> regulations/israel/<id>.md
+"""Regulations, orders and rules -> regulations/israel/<id>.md
 
   python pipeline/israel/regulations.py --title "תקנות הגנת הצרכן (ביטול עסקה)"
   python pipeline/israel/regulations.py --titles-file titles.txt     # one page name per line
@@ -28,19 +28,19 @@ if str(PIPELINE_DIR) not in sys.path:
 
 from common.frontmatter import quote, render_frontmatter, split_frontmatter  # noqa: E402
 from common.law_markdown import render_body  # noqa: E402
-from common.law_model import Law, to_json  # noqa: E402
+from common.law_model import Law  # noqa: E402
 from israel import convert as laws, knesset, wikisource  # noqa: E402
 from israel.openlaw_parser import (  # noqa: E402
     RawPage, Unsupported, all_runs, link_runs, parse_page, resolve_links, spell_out_references)
 from israel.validate import validate  # noqa: E402
 
 PAGES_DIR = laws.ROOT / "regulations" / "israel"
-JSON_DIR = laws.ROOT / "data" / "regulations" / "israel"
 CACHE_DIR = laws.ROOT / "data" / "raw" / "israel" / "regulations"
 PREFIX = "regulations/"  # marks a link target that is a regulation, not a law
 
-KINDS = (("תקנ", "תקנות"), ("צו", "צו"), ("כלל", "כללים"), ("אכרז", "אכרזה"), ("הכרז", "אכרזה"),
-         ("הודע", "הודעה"), ("הורא", "הוראות"), ("הסכ", "הסכם"), ("היתר", "היתר"), ("הנחי", "הנחיות"))
+KINDS = (("תקנות", "תקנות"), ("צו", "צו"), ("כלל", "כללים"), ("אכרז", "אכרזה"), ("הכרז", "אכרזה"),
+         ("הודע", "הודעה"), ("הורא", "הוראות"), ("הסכ", "הסכם"), ("היתר", "היתר"), ("הנחי", "הנחיות"), ("תקנון", "תקנון"),
+         ("נוהל", "נוהל"), ("החלט", "החלטה"), ("מנשר", "מנשר"), ("קביע", "קביעה"), ("רשיון", "רישיון"), ("רשימ", "רשימה"))
 _MONTHS = {m: i for i, m in enumerate(
     "ינואר פברואר מרץ אפריל מאי יוני יולי אוגוסט ספטמבר אוקטובר נובמבר דצמבר".split(), 1)}
 _CONSENT = re.compile(r"\bו?(?:באישור|בהסכמ|בהתייעצות|לאחר)")
@@ -178,7 +178,8 @@ def convert(ids: list[str], *, offline: bool = False, dry_run: bool = False) -> 
         link = linker()
         bodies = {i: render_body(law, laws.LABELS, link) for i, law in parsed.items()}
         rejected = {i: errors for i, body in bodies.items()
-                    if (errors := validate(parsed[i], records[i]["page"]["content"], body, i))}
+                    if (errors := validate(parsed[i], records[i]["page"]["content"], body, i,
+                                               needs_sections=False))}  # a short order may have none
         failures.update(rejected)
         if not rejected.keys() - on_site.keys():
             break
@@ -190,9 +191,7 @@ def convert(ids: list[str], *, offline: bool = False, dry_run: bool = False) -> 
         fm = frontmatter(parsed[i], records[i]["page"]["title"], records[i], enabling)
         print(f"ok    {i}  {','.join(enabling) or '-':<16}  {parsed[i].title}")
         if not dry_run:
-            for folder in (PAGES_DIR, JSON_DIR):
-                folder.mkdir(parents=True, exist_ok=True)
-            (JSON_DIR / f"{i}.json").write_text(to_json(parsed[i]), encoding="utf-8")
+            PAGES_DIR.mkdir(parents=True, exist_ok=True)
             (PAGES_DIR / f"{i}.md").write_text(fm + body, encoding="utf-8")
     for i, errors in sorted(failures.items()):
         print(f"FAIL  {i}  {records[i]['page']['title']}", *errors, sep="\n        ")

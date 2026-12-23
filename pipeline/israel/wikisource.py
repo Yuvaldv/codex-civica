@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import re
+import time
 import urllib.parse
 
 from israel.web import get_json
@@ -82,7 +83,8 @@ def fetch_sources(wanted: dict[str, str]) -> dict[str, RawPage]:
 def existing_pages(titles: set[str]) -> dict[str, str]:
     """title -> URL for those titles that exist as pages."""
     out: dict[str, str] = {}
-    for chunk in _chunks(sorted(titles)):
+    for n, chunk in enumerate(_chunks(sorted(titles))):
+        time.sleep(bool(n))
         q = _query(titles="|".join(chunk), redirects=1)["query"]
         alias = {t: t for t in chunk}
         for step in ("normalized", "redirects"):

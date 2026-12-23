@@ -1,7 +1,8 @@
 import React, {useEffect, useState} from 'react';
 import styles from './forceStatus.module.css';
 
-export const hebrewDay = day => day.split('-').map(Number).reverse().join('.');
+// In the mould of TextPage.jsx a mark stands for the day.
+export const hebrewDay = day => day.startsWith('@@') ? day : day.split('-').map(Number).reverse().join('.');
 
 // The page is built once and read later, so the day is checked again in the browser.
 export function useNotYet(from) {

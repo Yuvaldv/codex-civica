@@ -12,7 +12,7 @@ USER_AGENT = "codex-civica/0.2 (law import; low volume)"
 MAX_WAIT = 120
 
 
-def get_json(url: str, params: dict | None = None, *, post: bool = False, attempts: int = 5) -> dict:
+def get_json(url: str, params: dict | None = None, *, post: bool = False, attempts: int = 8) -> dict:
     query = urllib.parse.urlencode(params or {}, quote_via=urllib.parse.quote)
     data = query.encode() if post else None
     full = url if post or not query else f"{url}?{query}"
