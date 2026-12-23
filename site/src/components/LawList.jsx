@@ -1,7 +1,7 @@
 import React, {useEffect, useState} from 'react';
 import Link from '@docusaurus/Link';
 import {useLocation} from '@docusaurus/router';
-import {countryForPath} from '../countryConfig';
+import {countryForPath, isRegulation} from '../countryConfig';
 import {LawBadge} from './ForceStatus';
 import {GROUPINGS, groupLaws, lawPath, loadLaws} from '../lawIndex';
 
@@ -28,13 +28,19 @@ export default function LawList({onNavigate}) {
     setBy(value);
     try { localStorage.setItem(STORE, value); } catch {}
   };
-  const current = pathname.split('/').pop();
+  const onRegulation = isRegulation(pathname, country);
+  const current = onRegulation ? null : pathname.split('/').pop();
   const groups = groupLaws(laws.filter(l => l.country === country?.key), by);
 
   return (
     <li className="law-list">
       {country?.key === 'israel' && (
-        <Link to="/upcoming" className="menu__link" onClick={onNavigate}>מה צפוי להיכנס לתוקף</Link>
+        <>
+          {onRegulation
+            ? <Link to="/laws/israel" className="menu__link" onClick={onNavigate}>כל החוקים ומדריך קריאה</Link>
+            : <Link to="/regulations/israel" className="menu__link" onClick={onNavigate}>תקנות, צווים וכללים</Link>}
+          <Link to="/upcoming" className="menu__link" onClick={onNavigate}>מה צפוי להיכנס לתוקף</Link>
+        </>
       )}
       {Object.keys(groupings).length > 1 && (
         <label className="law-list__by">

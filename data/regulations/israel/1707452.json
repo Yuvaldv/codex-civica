@@ -1,0 +1,206 @@
+{
+ "id": "1707452",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "תקנות בתי הסוהר (תקן יחידות בשירות בתי הסוהר), התשמ\"ב-1982",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%91%D7%AA%D7%99_%D7%94%D7%A1%D7%95%D7%94%D7%A8_(%D7%AA%D7%A7%D7%9F_%D7%99%D7%97%D7%99%D7%93%D7%95%D7%AA_%D7%91%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%91%D7%AA%D7%99_%D7%94%D7%A1%D7%95%D7%94%D7%A8)",
+  "revision": "2931671",
+  "revised_at": "2025-05-27T13:48:59Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he"
+ },
+ "preamble": [
+  {
+   "kind": "paragraph",
+   "runs": [
+    {
+     "text": "בתוקף סמכותי לפי "
+    },
+    {
+     "kind": "link",
+     "law": "2000845",
+     "section": "section-77",
+     "runs": [
+      {
+       "text": "סעיפים 77"
+      }
+     ]
+    },
+    {
+     "text": " "
+    },
+    {
+     "kind": "link",
+     "law": "2000845",
+     "section": "section-132",
+     "runs": [
+      {
+       "text": "ו-132"
+      }
+     ]
+    },
+    {
+     "text": " "
+    },
+    {
+     "kind": "link",
+     "law": "2000845",
+     "runs": [
+      {
+       "text": "לפקודת בתי הסוהר [נוסח חדש], התשל\"ב-1971"
+      }
+     ]
+    },
+    {
+     "text": " (להלן - הפקודה), אני מתקין תקנות אלה:"
+    }
+   ]
+  }
+ ],
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "הגדרות"
+    }
+   ],
+   "amended_by": "תשמ\"ה",
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בתקנות אלה -"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"השר\" - שר המשטרה או אדם שהוא הסמיכו לענין תקנות אלה;"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"הנציב\" - כמשמעותו "
+      },
+      {
+       "kind": "link",
+       "law": "2000845",
+       "section": "section-1",
+       "runs": [
+        {
+         "text": "בסעיף 1 לפקודה"
+        }
+       ]
+      },
+      {
+       "text": " או אדם שהנציב הסמיכו לענין תקנות אלה;"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"תקן\" - רשימת משרות של היחידות בשירות בתי הסוהר, לרבות במטה השירות, והדרגות הצמודות להן;"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"שינויים בתקן\" - לרבות הסבת משרות ושינויים בדרגות הצמודות להן."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "הצעת תקן"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "הנציב יגיש לאישור השר, מדי שנה, הצעת תקן ורשאי הוא להגיש לאישורו הצעה לשינויים בתקן כל אימת שיראה לנחוץ לעשות כן."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "אישור התקן"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "אישורו של השר יינתן בכתב, בשינויים בתקן או בלא שינויים כפי שיורה השר."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "תחילה"
+    }
+   ],
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחילתן של תקנות אלה שלושים ימים מיום פרסומן."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "כ\"א באייר התשמ\"ב (14 במאי 1982)",
+ "signatures": [
+  "יוסף בורג שר הפנים"
+ ],
+ "history": [
+  {
+   "citation": "ק\"ת תשמ\"ב, 1387",
+   "title": "תקנות בתי הסוהר (תקן יחידות בשירות בתי הסוהר)"
+  },
+  {
+   "citation": "תשמ\"ה, 417",
+   "title": "תיקון"
+  }
+ ],
+ "schema_version": 1
+}

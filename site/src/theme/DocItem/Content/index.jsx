@@ -4,7 +4,8 @@ import Content from '@theme-original/DocItem/Content';
 import {useDoc} from '@docusaurus/plugin-content-docs/client';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import {countryForPath} from '../../../countryConfig';
-import {EndedBadge, EndedNotice, NotYetBadge, NotYetNotice, useNotYet} from '../../../components/ForceStatus';
+import {EndedBadge, EndedNotice, LawBadge, NotYetBadge, NotYetNotice, useNotYet} from '../../../components/ForceStatus';
+import {EnabledBy, RegulationsOfLaw} from '../../../components/Regulations';
 import styles from './styles.module.css';
 
 // Sourced verbatim from https://www.legislation.gov.uk/contributors — additional
@@ -25,7 +26,7 @@ function LawSeoHead() {
   const country = countryForPath(metadata.permalink);
   if (!country) return null;
 
-  const {law, law_id, title_he, long_title, publication_date, enactment_date, source_url,
+  const {law, law_id, register_id, title_he, long_title, publication_date, enactment_date, source_url,
     source_revised_at, source_licence} = frontMatter;
   // JSON.stringify leaves out whatever is undefined.
   const jsonLd = law && {
@@ -34,7 +35,8 @@ function LawSeoHead() {
     name: law.name,
     alternateName: (title_he !== law.name && title_he) || long_title,
     description: law.description,
-    legislationIdentifier: String(law_id || metadata.id),
+    legislationIdentifier: String(law_id || register_id || metadata.id),
+    legislationType: law.kind,
     legislationDate: isoDate(publication_date || enactment_date),
     legislationJurisdiction: {'@type': 'Country', name: country.jsonLdCountryName},
     legislationLegalForce: law.ended ? 'https://schema.org/NotInForce' : law.notYet
@@ -72,10 +74,10 @@ function LawMetaBubbles() {
   const tone = {'תקף': styles.active, 'בטל': styles.cancelled, 'פקע': styles.cancelled}[law.status] ?? '';
   return (
     <div className={`${styles.lawMeta} ${isRtl ? styles.lawMetaRtl : ''}`}>
-      {[law.year, law.category, law.ministry].filter(Boolean).map(text => (
+      {[law.kind, law.year, law.category, law.ministry].filter(Boolean).map(text => (
         <span key={text} className={styles.bubble}>{text}</span>
       ))}
-      {law.ended ? <EndedBadge label={law.ended.label} /> : law.notYet && stillAhead ? <NotYetBadge from={law.notYet.from} /> : law.status && <span className={`${styles.bubble} ${tone}`}>{law.status}</span>}
+      {law.ended ? <EndedBadge label={law.ended.label} /> : law.notYet && stillAhead ? <NotYetBadge from={law.notYet.from} /> : law.temporary ? <LawBadge law={law} /> : law.status && <span className={`${styles.bubble} ${tone}`}>{law.status}</span>}
     </div>
   );
 }
@@ -179,11 +181,20 @@ export default function DocItemContentWrapper(props) {
       <LawMetaBubbles />
       {frontMatter.law?.notYet && <NotYetNotice {...frontMatter.law.notYet} />}
       {frontMatter.law?.ended && <EndedNotice {...frontMatter.law.ended} />}
+      {frontMatter.law?.kind && (
+        <EnabledBy
+          kind={frontMatter.law.kind}
+          laws={frontMatter.law.enabling}
+          asOf={new Date(frontMatter.source_revised_at).toLocaleDateString('he-IL', {timeZone: 'UTC'})}
+        />
+      )}
+      {frontMatter.regulations && <RegulationsOfLaw regulations={frontMatter.regulations} />}
       <OriginalTextWarning />
       <PendingAmendments />
       {/* Only the law itself is searched, not the notices around it. */}
       <div
         className={frontMatter.text_version === 'consolidated' ? 'law-consolidated' : undefined}
+        data-pagefind-filter={frontMatter.law ? `type:${frontMatter.law.kind ? 'regulation' : 'law'}` : undefined}
         data-pagefind-body={frontMatter.law ? '' : undefined}>
         <Content {...props} />
       </div>

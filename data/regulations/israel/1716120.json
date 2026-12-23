@@ -1,0 +1,137 @@
+{
+ "id": "1716120",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "צו פיקוח על מחירי מצרכים ושירותים (קביעת רמת פיקוח) (הוראת שעה), התשפ\"ד-2024",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%A6%D7%95_%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%9E%D7%97%D7%99%D7%A8%D7%99_%D7%9E%D7%A6%D7%A8%D7%9B%D7%99%D7%9D_%D7%95%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D_(%D7%A7%D7%91%D7%99%D7%A2%D7%AA_%D7%A8%D7%9E%D7%AA_%D7%A4%D7%99%D7%A7%D7%95%D7%97)_(%D7%94%D7%95%D7%A8%D7%90%D7%AA_%D7%A9%D7%A2%D7%94)_(%D7%AA%D7%A9%D7%A4%22%D7%93)",
+  "revision": "2848899",
+  "revised_at": "2024-04-08T14:42:31Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he"
+ },
+ "preamble": [
+  {
+   "kind": "paragraph",
+   "runs": [
+    {
+     "text": "בתוקף סמכותנו לפי "
+    },
+    {
+     "kind": "link",
+     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%9E%D7%97%D7%99%D7%A8%D7%99_%D7%9E%D7%A6%D7%A8%D7%9B%D7%99%D7%9D_%D7%95%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D",
+     "runs": [
+      {
+       "text": "סעיף 7"
+      }
+     ]
+    },
+    {
+     "text": " "
+    },
+    {
+     "kind": "link",
+     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%9E%D7%97%D7%99%D7%A8%D7%99_%D7%9E%D7%A6%D7%A8%D7%9B%D7%99%D7%9D_%D7%95%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D",
+     "runs": [
+      {
+       "text": "לחוק הפיקוח על מחירי מצרכים ושירותים, התשנ\"ו-1996"
+      }
+     ]
+    },
+    {
+     "text": " (להלן - החוק), אנו מצווים לאמור:"
+    }
+   ]
+  }
+ ],
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "הוראת שעה"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "על אף האמור בצו פיקוח על מחירי מצרכים ושירותים (קביעת רמת פיקוח), התשס\"ו-2005, תהיה רמת הפיקוח של קמח החיטה הכשר לפסח, ביום ו' בניסן התשפ\"ד (14 באפריל 2024), לפי "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%9E%D7%97%D7%99%D7%A8%D7%99_%D7%9E%D7%A6%D7%A8%D7%9B%D7%99%D7%9D_%D7%95%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D",
+       "runs": [
+        {
+         "text": "פרק ה' לחוק"
+        }
+       ]
+      },
+      {
+       "text": " במקום לפי "
+      },
+      {
+       "runs": [
+        {
+         "text": "פרק ו'"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "תחולה"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "האמור "
+      },
+      {
+       "kind": "link",
+       "section": "section-1",
+       "runs": [
+        {
+         "text": "בסעיף 1"
+        }
+       ]
+      },
+      {
+       "text": " יחול ביום ו' בניסן התשפ\"ד (14 באפריל 2024) בלבד."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "כ\"ט באדר ב' התשפ\"ד (8 באפריל 2024)",
+ "signatures": [
+  "בצלאל סמוטריץ' שר האוצר",
+  "ניר ברקת שר הכלכלה והתעשייה"
+ ],
+ "history": [
+  {
+   "citation": "ק\"ת תשפ\"ד, 2294",
+   "title": "צו פיקוח על מחירי מצרכים ושירותים (קביעת רמת פיקוח) (הוראת שעה)"
+  }
+ ],
+ "schema_version": 1
+}

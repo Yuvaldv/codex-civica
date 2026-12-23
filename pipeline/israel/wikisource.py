@@ -46,10 +46,14 @@ def _pages(titles: list[str]) -> list[RawPage]:
         for p in data.get("query", {}).get("pages", []):
             for r in p.get("revisions", []):
                 out[p["title"]] = RawPage(p["title"].removeprefix(SOURCE_NS), r["slots"]["main"]["content"],
-                                          str(r["revid"]), r["timestamp"])
+                                          str(r["revid"]), r["timestamp"], str(p["pageid"]))
         if "continue" not in data:
             return list(out.values())
         cont = data["continue"]
+
+
+def fetch_titles(titles: list[str]) -> list[RawPage]:
+    return [p for chunk in _chunks(sorted(set(titles))) for p in _pages([SOURCE_NS + t for t in chunk])]
 
 
 def fetch_sources(wanted: dict[str, str]) -> dict[str, RawPage]:

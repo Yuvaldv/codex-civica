@@ -6,6 +6,12 @@ export function loadLaws() {
   return index;
 }
 
+let regulations;
+export function loadRegulations() {
+  regulations ||= import('./generated/regulationIndex.json').then(m => m.default);
+  return regulations;
+}
+
 export const GROUPINGS = {
   israel: {category: 'נושא', year: 'שנה', ministry: 'משרד'},
   england: {}, // few enough for one list
@@ -22,7 +28,7 @@ export function groupLaws(laws, by) {
   return [...groups].sort(([a], [b]) => (by === 'year' ? b - a : a.localeCompare(b, 'he')));
 }
 
-export const lawPath = law => `/laws/${law.country}/${law.id}`;
+export const lawPath = law => `/${law.regulation ? 'regulations' : 'laws'}/${law.country}/${law.id}`;
 
 // Vowel points and quote marks are dropped, so תשל"ז, תשל״ז and תשלז are one word.
 export function words(text) {

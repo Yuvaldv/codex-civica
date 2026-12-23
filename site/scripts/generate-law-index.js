@@ -1,11 +1,12 @@
 #!/usr/bin/env node
-// Writes src/generated/lawIndex.json: one entry per law, for the law lists and search by name.
+// Writes src/generated/: lawIndex.json and regulationIndex.json (one entry per page, for the lists
+// and search by name) and upcoming.json.
 'use strict';
 
 const fs = require('fs');
 const path = require('path');
 const matter = require('gray-matter');
-const {describeLaw} = require('./law-meta');
+const {describeLaw, describeRegulation} = require('./law-meta');
 const {futureStart} = require('./future-notes');
 
 const SOURCES = {israel: '../../laws/israel', england: '../../laws/uk/england'};
@@ -44,8 +45,23 @@ for (const [country, dir] of Object.entries(SOURCES)) {
     }
   }
 }
+
+const regulations = [];
+const regulationsDir = path.resolve(__dirname, '../../regulations/israel');
+for (const file of fs.readdirSync(regulationsDir).sort()) {
+  if (!file.endsWith('.md') || file === 'index.md') continue;
+  const {data, content} = matter(fs.readFileSync(path.join(regulationsDir, file), 'utf8'));
+  const {name, year, category, enabling, temporary, ended} = describeRegulation(data, content);
+  regulations.push({
+    id: file.slice(0, -3), country: 'israel', regulation: true, name, year, category, enabling,
+    ...(temporary && {temporary}), ...(ended && {ended: ended.label}),
+  });
+}
+regulations.sort((a, b) => a.name.localeCompare(b.name, 'he'));
+
 upcoming.sort((a, b) => a.day.localeCompare(b.day) || a.name.localeCompare(b.name, 'he'));
 fs.mkdirSync(OUT, {recursive: true});
 fs.writeFileSync(path.join(OUT, 'lawIndex.json'), JSON.stringify(laws));
+fs.writeFileSync(path.join(OUT, 'regulationIndex.json'), JSON.stringify(regulations));
 fs.writeFileSync(path.join(OUT, 'upcoming.json'), JSON.stringify(upcoming));
-console.log(`[generate-law-index] ${laws.length} laws, ${upcoming.length} upcoming entries`);
+console.log(`[generate-law-index] ${laws.length} laws, ${regulations.length} regulations, ${upcoming.length} upcoming entries`);

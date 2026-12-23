@@ -1,0 +1,357 @@
+{
+ "id": "1717455",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "צו הריבית (שינוי שיעורים), תשל\"ג-1973",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%A6%D7%95_%D7%94%D7%A8%D7%99%D7%91%D7%99%D7%AA_(%D7%A9%D7%99%D7%A0%D7%95%D7%99_%D7%A9%D7%99%D7%A2%D7%95%D7%A8%D7%99%D7%9D)_(%D7%AA%D7%A9%D7%9C%22%D7%92)",
+  "revision": "2883541",
+  "revised_at": "2024-09-23T07:41:25Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he"
+ },
+ "preamble": [
+  {
+   "kind": "paragraph",
+   "runs": [
+    {
+     "text": "בתוקף סמכותי לפי "
+    },
+    {
+     "kind": "link",
+     "law": "2000525",
+     "section": "section-1",
+     "runs": [
+      {
+       "text": "סעיף 1"
+      }
+     ]
+    },
+    {
+     "text": " "
+    },
+    {
+     "kind": "link",
+     "law": "2000525",
+     "runs": [
+      {
+       "text": "לחוק הריבית (שינוי שיעורים), תשל\"ג-1972"
+      }
+     ]
+    },
+    {
+     "text": ", ובאישור ועדת הכספים של הכנסת, אני מצווה לאמור:"
+    }
+   ]
+  }
+ ],
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "קביעת שיעור ריבית"
+    }
+   ],
+   "amended_by": "תשל\"ו",
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "שיעור הריבית לענין הוראות החיקוקים המפורטים להלן יהיה 15% לשנה:"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(1)",
+     "runs": [
+      {
+       "kind": "link",
+       "law": "2000944",
+       "section": "section-133",
+       "runs": [
+        {
+         "text": "סעיפים 133(2)"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "kind": "link",
+       "law": "2000944",
+       "section": "section-160",
+       "runs": [
+        {
+         "text": "160"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "kind": "link",
+       "law": "2000944",
+       "section": "section-185",
+       "runs": [
+        {
+         "text": "185"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "kind": "link",
+       "law": "2000944",
+       "section": "section-186",
+       "runs": [
+        {
+         "text": "186"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "kind": "link",
+       "law": "2000944",
+       "runs": [
+        {
+         "text": "ו-187 לפקודת מס הכנסה"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(2)",
+     "runs": [
+      {
+       "kind": "link",
+       "law": "2001070",
+       "section": "section-25א",
+       "runs": [
+        {
+         "text": "סעיפים 25א"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "kind": "link",
+       "law": "2001070",
+       "section": "section-33א",
+       "runs": [
+        {
+         "text": "33א"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "kind": "link",
+       "law": "2001070",
+       "section": "section-51",
+       "runs": [
+        {
+         "text": "51"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "kind": "link",
+       "law": "2001070",
+       "runs": [
+        {
+         "text": "ו-56א לחוק מס רכוש וקרן פיצויים, תשכ\"א-1961"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(3)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטלה);"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(4)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטלה);"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(5)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטלה);"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(6)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטלה);"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(7)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטלה);"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(8)",
+     "runs": [
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%A1_%D7%A7%D7%A0%D7%99%D7%94_(%D7%98%D7%95%D7%91%D7%99%D7%9F_%D7%95%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D)",
+       "runs": [
+        {
+         "text": "סעיף 10 לחוק מס קניה (סחורות ושירותים), תשי\"ב-1952"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(9)",
+     "runs": [
+      {
+       "kind": "note",
+       "runs": [
+        {
+         "text": "(בוטלה)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "תחילה"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחילתו של צו זה ביום החמישה-עשר לאחר פרסומו."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "השם"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "לצו זה ייקרא \"צו הריבית (שינוי שיעורים), תשל\"ג-1973\"."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "ו' בניסן תשל\"ג (8 באפריל 1973).",
+ "signatures": [
+  "פנחס ספיר שר האוצר"
+ ],
+ "history": [
+  {
+   "citation": "ק\"ת תשל\"ג, 1263",
+   "title": "צו הריבית (שינוי שיעורים)"
+  },
+  {
+   "citation": "תשל\"ו, 1759",
+   "title": "צו הריבית (שינוי שיעורים)"
+  }
+ ],
+ "schema_version": 1
+}

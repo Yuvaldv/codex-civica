@@ -1,0 +1,256 @@
+{
+ "id": "405874",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "תקנות מס רכוש וקרן פיצויים (שוויו של מלאי במעבר), תש\"ל-1969",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%9E%D7%A1_%D7%A8%D7%9B%D7%95%D7%A9_%D7%95%D7%A7%D7%A8%D7%9F_%D7%A4%D7%99%D7%A6%D7%95%D7%99%D7%99%D7%9D_(%D7%A9%D7%95%D7%95%D7%99%D7%95_%D7%A9%D7%9C_%D7%9E%D7%9C%D7%90%D7%99_%D7%91%D7%9E%D7%A2%D7%91%D7%A8)",
+  "revision": "2932333",
+  "revised_at": "2025-05-27T14:14:51Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he"
+ },
+ "preamble": [
+  {
+   "kind": "paragraph",
+   "runs": [
+    {
+     "text": "בתוקף סמכותי לפי "
+    },
+    {
+     "kind": "link",
+     "law": "2001070",
+     "section": "section-15",
+     "runs": [
+      {
+       "text": "סעיפים 15(ב)"
+      }
+     ]
+    },
+    {
+     "text": ", "
+    },
+    {
+     "kind": "link",
+     "law": "2001070",
+     "section": "section-18",
+     "runs": [
+      {
+       "text": "18(א)(2)"
+      }
+     ]
+    },
+    {
+     "text": " "
+    },
+    {
+     "kind": "link",
+     "law": "2001070",
+     "section": "section-65",
+     "runs": [
+      {
+       "text": "ו-65"
+      }
+     ]
+    },
+    {
+     "text": " "
+    },
+    {
+     "kind": "link",
+     "law": "2001070",
+     "runs": [
+      {
+       "text": "לחוק מס רכוש וקרן פיצויים, תשכ\"א-1961"
+      }
+     ]
+    },
+    {
+     "text": ", ובאישור ועדת הכספים של הכנסת "
+    },
+    {
+     "kind": "link",
+     "section": "section-1",
+     "runs": [
+      {
+       "text": "לתקנות 1"
+      }
+     ]
+    },
+    {
+     "text": ", "
+    },
+    {
+     "kind": "link",
+     "section": "section-2",
+     "runs": [
+      {
+       "text": "2"
+      }
+     ]
+    },
+    {
+     "text": " "
+    },
+    {
+     "kind": "link",
+     "section": "section-4",
+     "runs": [
+      {
+       "text": "ו-4"
+      }
+     ]
+    },
+    {
+     "text": ", אני מתקין תקנות אלה:"
+    }
+   ]
+  }
+ ],
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "הגדרות"
+    }
+   ],
+   "amended_by": "תשל\"ו",
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בתקנות אלה -"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"מלאי במעבר\" - מלאי שיובא לישראל רק לשם העברתו דרכה על מנת ליצאו למקום אחר, או מלאי שיובא לישראל לתקופה שאינה עולה על שנים עשר חדשים, לצורך תצוגה בתערוכה או ביריד בינלאומי;"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"חודש\" - לרבות חלק מחודש."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "שווי מלאי במעבר"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "השווי של מלאי במעבר יהיה החלק השנים עשר ממחירו ביום שיובא לישראל כפול מספר החדשים שיהיה בה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "הצהרה על מלאי במעבר"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "בעל מלאי במעבר חייב למסור למנהל הצהרה על אותו מלאי לא יאוחר מיום יבואו לישראל."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "התברר לבעל המלאי כי המלאי ישהה בישראל תקופה ארוכה יותר מזו שעליה הוצהר, ימסור למנהל הצהרה נוספת לא יאוחר מהיום האחרון של התקופה האמורה."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "תחילה"
+    }
+   ],
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחילתן של תקנות אלה היא ביום ג' בתשרי תש\"ל (15 בספטמבר 1969)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "title": [
+    {
+     "text": "השם"
+    }
+   ],
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "לתקנות אלה ייקרא \"תקנות מס רכוש וקרן פיצויים (שוויו של מלאי במעבר), תש\"ל-1969\"."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "י\"ח בתשרי תש\"ל (30 בספטמבר 1969)",
+ "signatures": [
+  "זאב שרף שר האוצר"
+ ],
+ "history": [
+  {
+   "citation": "ק\"ת תש\"ל, 279",
+   "title": "תקנות מס רכוש וקרן פיצויים (שוויו של מלאי במעבר)"
+  },
+  {
+   "citation": "תשל\"ו, 1682",
+   "title": "תיקון"
+  }
+ ],
+ "schema_version": 1
+}

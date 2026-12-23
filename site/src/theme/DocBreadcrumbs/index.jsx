@@ -3,7 +3,7 @@ import Head from '@docusaurus/Head';
 import Link from '@docusaurus/Link';
 import {useDoc} from '@docusaurus/plugin-content-docs/client';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
-import {countryForPath} from '../../countryConfig';
+import {countryForPath, isRegulation} from '../../countryConfig';
 
 export default function DocBreadcrumbs() {
   const {siteConfig} = useDocusaurusContext();
@@ -11,10 +11,11 @@ export default function DocBreadcrumbs() {
   const country = countryForPath(metadata.permalink);
   if (!country || metadata.id === 'index') return null;
 
-  const root = country.pathPrefix.slice(0, -1);
+  const {pathPrefix, indexLabel} = isRegulation(metadata.permalink, country) ? country.regulations : country;
+  const root = pathPrefix.slice(0, -1);
   const trail = [
     {name: siteConfig.title, path: siteConfig.baseUrl},
-    {name: country.indexLabel, path: siteConfig.baseUrl.replace(/\/$/, '') + root},
+    {name: indexLabel, path: siteConfig.baseUrl.replace(/\/$/, '') + root},
     {name: metadata.title, path: metadata.permalink},
   ];
   const jsonLd = {
@@ -27,7 +28,7 @@ export default function DocBreadcrumbs() {
   return (
     <nav className="law-breadcrumbs" aria-label="Breadcrumbs">
       <Head><script type="application/ld+json">{JSON.stringify(jsonLd)}</script></Head>
-      <Link to="/">{siteConfig.title}</Link> / <Link to={root}>{country.indexLabel}</Link>
+      <Link to="/">{siteConfig.title}</Link> / <Link to={root}>{indexLabel}</Link>
     </nav>
   );
 }

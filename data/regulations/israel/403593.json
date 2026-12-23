@@ -1,0 +1,277 @@
+{
+ "id": "403593",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "תקנות בריאות הציבור (מזון) (תכולת כספית בדגים), תשל\"ט-1979",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA_%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8_(%D7%9E%D7%96%D7%95%D7%9F)_(%D7%AA%D7%9B%D7%95%D7%9C%D7%AA_%D7%9B%D7%A1%D7%A4%D7%99%D7%AA_%D7%91%D7%93%D7%92%D7%99%D7%9D)",
+  "revision": "2931784",
+  "revised_at": "2025-05-27T13:53:47Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he"
+ },
+ "preamble": [
+  {
+   "kind": "paragraph",
+   "runs": [
+    {
+     "text": "בתוקף סמכותי לפי "
+    },
+    {
+     "kind": "link",
+     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%94_%D7%A2%D7%9C_%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA_%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8_(%D7%9E%D7%96%D7%95%D7%9F)",
+     "runs": [
+      {
+       "text": "סעיף 3"
+      }
+     ]
+    },
+    {
+     "text": " "
+    },
+    {
+     "kind": "link",
+     "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%94_%D7%A2%D7%9C_%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA_%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8_(%D7%9E%D7%96%D7%95%D7%9F)",
+     "runs": [
+      {
+       "text": "לפקודת בריאות הציבור (מזון), 1935"
+      }
+     ]
+    },
+    {
+     "text": ", שנטלתי לעצמי לפי "
+    },
+    {
+     "runs": [
+      {
+       "text": "סעיף 32 לחוק-יסוד: הממשלה"
+      }
+     ]
+    },
+    {
+     "text": ", "
+    },
+    {
+     "kind": "link",
+     "law": "2000040",
+     "section": "section-37",
+     "runs": [
+      {
+       "text": "וסעיף 8 לפקודת סדרי השלטון והמשפט, תש\"ח-1948"
+      }
+     ]
+    },
+    {
+     "text": ", "
+    },
+    {
+     "kind": "link",
+     "law": "2000499",
+     "section": "section-5",
+     "runs": [
+      {
+       "text": "וסעיפים 5"
+      }
+     ]
+    },
+    {
+     "text": " "
+    },
+    {
+     "kind": "link",
+     "law": "2000499",
+     "section": "section-15",
+     "runs": [
+      {
+       "text": "ו-15"
+      }
+     ]
+    },
+    {
+     "text": " "
+    },
+    {
+     "kind": "link",
+     "law": "2000499",
+     "runs": [
+      {
+       "text": "לחוק הפיקוח על מצרכים ושירותים, תשי\"ח-1957"
+      }
+     ]
+    },
+    {
+     "text": ", אני מתקין תקנות אלה:"
+    }
+   ]
+  },
+  {
+   "kind": "paragraph",
+   "runs": [
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "פקודת בריאות הציבור (מזון), 1935 הוחלפה "
+      },
+      {
+       "runs": [
+        {
+         "text": "בפקודת בריאות הציבור (מזון) [נוסח חדש], התשמ״ג–1983"
+        }
+       ]
+      },
+      {
+       "text": "; לפי "
+      },
+      {
+       "kind": "link",
+       "law": "2000839",
+       "section": "section-325",
+       "runs": [
+        {
+         "text": "סעיף 325(ב)(5) לחוק הגנה על בריאות הציבור (מזון), התשע״ו–2015"
+        }
+       ]
+      },
+      {
+       "text": ", תקנות אלו יעמדו בתוקפן ויראו כאילו הותקנו לפי "
+      },
+      {
+       "runs": [
+        {
+         "text": "החוק האמור"
+        }
+       ]
+      },
+      {
+       "text": " בלבד."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "הגדרות"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בתקנות אלה -"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"דגים\" - כמשמעותם "
+      },
+      {
+       "kind": "link",
+       "law": "2000854",
+       "runs": [
+        {
+         "text": "בפקודת הדיג, 1937"
+        }
+       ]
+      },
+      {
+       "text": ", לרבות בשרם, מוצריהם ושימוריהם;"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"שיטת בדיקה\" - שיטת הבדיקה המפורטת בפרק 25, סעיפים 103–107, של: Official Methods of Analysis of the Association of Official Analytical Chemists, ed. 12, 1975, Washington D.C.‎, או כל מהדורה מאוחרת יותר."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "רמה מירבית מותרת של כספית בדגים"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "לא ייצר אדם לשם מכירה, לא ישווק ולא יעביר בכל דרך מדרכי ההעברה ולא יציע למאכל אדם, דגים שתכולת הכספית בהם, בהתאם לשיטת הבדיקה, עולה על חלק אחד למיליון."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "שמירת דינים"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תקנות אלה באות להוסיף על כל דין."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "תחילה"
+    }
+   ],
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחילתן של תקנות אלה שלושים יום מיום פרסומן."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "ט\"ז באדר תשל\"ט (15 במרס 1979)",
+ "signatures": [
+  "אליעזר שוסטק שר הבריאות"
+ ],
+ "history": [
+  {
+   "citation": "ק\"ת תשל\"ט, 1004",
+   "title": "תקנות בריאות הציבור (מזון) (תכולת כספית בדגים)"
+  }
+ ],
+ "schema_version": 1
+}

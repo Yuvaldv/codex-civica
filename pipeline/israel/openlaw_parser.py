@@ -33,6 +33,7 @@ class RawPage:
     content: str
     revision: str
     timestamp: str
+    page_id: str = ""
 
 
 # ─── Inline text ─────────────────────────────────────────────────────────────
@@ -637,6 +638,43 @@ def _other_law(reference: str, title: str | None) -> bool:
     return bool(a and b and abs(int(a) - int(b)) > 1)
 
 
+_OWN_REF = re.compile(rf"(?:[ובלמכשה]*(?:תקנה|תקנות|כלל|כללים|סעיף|סעיפים)\s+|ו-)?(\d+[{HE}]*\d*)(?:\([^()]*\))*")
+_NAMED_REF = re.compile(r"(.*?)\s*ל(חוק|פקודה)$")
+_NAMING = re.compile(r"\s*\((?:להלן|בתקנות אלה|בצו זה)\s*[-–—]?\s*\"?(החוק|הפקודה)\"?\)")
+
+
+def spell_out_references(law: Law) -> None:
+    """Regulations cite their law by a short name. Rewrite such raw targets in full.
+
+    "[[+|סעיף 14ו]] [[=החוק|לחוק X]]" and later "[[בסעיף 14ה לחוק]]" all mean law X.
+    """
+    names: dict[str, str] = {}
+    for _, runs in all_runs(law.preamble + law.body):
+        following = None  # the law named by the next link of the sentence
+        for i in range(len(runs) - 1, -1, -1):
+            run = runs[i]
+            if run.kind != "link":
+                continue
+            raw, label = (run.url or "").strip(), flatten(run.runs)
+            if re.match(r"\+(?:#|$)", raw):
+                if following and (m := _OWN_REF.fullmatch(re.sub(r"^ה(?=סעי)", "", label.strip()))):
+                    run.url = f"סעיף {m[1]} ל{following}"
+                continue
+            title = link_target(raw, label)[0]
+            following = title
+            tail = runs[i + 1].text if i + 1 < len(runs) else ""
+            name = raw[1:].strip() if raw.startswith("=") else m[1] if (m := _NAMING.match(tail)) else None
+            if title and name:
+                names.setdefault(name, title)
+    for _, runs in all_runs(law.preamble + law.body):
+        for run in link_runs(runs):
+            raw = (run.url or "").strip()
+            if m := _OWN_REF.fullmatch(raw):
+                run.url = f"סעיף {m[1]}"
+            elif (m := _NAMED_REF.fullmatch(raw)) and f"ה{m[2]}" in names:
+                run.url = f"{m[1]} ל{names['ה' + m[2]]}".strip()
+
+
 def resolve_links(law: Law, law_ids: dict[str, str], pages: dict[str, str],
                   full_titles: dict[str, str] | None = None) -> None:
     """Turn raw targets into law/section/url. Anything uncertain becomes plain text.
@@ -748,9 +786,9 @@ def split_page(content: str) -> Sections:
     text = re.sub(r"^\[\[קטגוריה:[^\]]*\]\]\s*$", "", text, flags=re.M)
 
     title = re.search(r"^<שם>[ \t]*\n?(.+)$", text, re.M)
-    ident = re.search(r"^<מאגר (\d+)(?: תיקון (\d+))?[^>]*>$", text, re.M)
-    if not title or not ident:
-        raise Unsupported("missing <שם> or <מאגר>")
+    ident = re.search(r"^<מאגר (\d+)(?: תיקון (\d+))?[^>]*>$", text, re.M)  # laws only
+    if not title:
+        raise Unsupported("missing <שם>")
     source = re.search(r"^<מקור>", text, re.M)
     if not source:
         raise Unsupported("missing <מקור>")
@@ -770,7 +808,8 @@ def split_page(content: str) -> Sections:
     preamble = ""
     if m := re.match(r"<(?:מבוא|הקדמה)>(.*?)(?=^(?:@|=)|\Z)", rest, re.M | re.S):
         preamble, rest = m.group(1), rest[m.end():]
-    return Sections(title.group(1).strip(), ident.group(1), ident.group(2), history, preamble,
+    law_id, amendment = ident.groups() if ident else ("", None)
+    return Sections(title.group(1).strip(), law_id, amendment, history, preamble,
                     rest, adopted, signatures or "")
 
 

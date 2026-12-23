@@ -19,6 +19,8 @@ import LawIndex from '@site/src/components/LawIndex';
 
 חוקים וסעיפים שהתקבלו וטרם התחילו מסומנים **טרם בתוקף**, ומרוכזים בדף [מה צפוי להיכנס לתוקף](/upcoming).
 
+תקנות, צווים וכללים מופיעים [באוסף נפרד](/regulations/israel), וגם בראש הדף של החוק שמכוחו נקבעו.
+
 <LawIndex country="israel" />
 
 ## כך קוראים חוק

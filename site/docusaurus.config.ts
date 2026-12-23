@@ -3,14 +3,25 @@ import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import fs from 'fs';
 import path from 'path';
-import {describeLaw} from './scripts/law-meta';
+import {describeLaw, describeRegulation} from './scripts/law-meta';
+import crossLinks from './scripts/remark-cross-links';
 import singleH1 from './scripts/remark-single-h1';
 import {remarkFutureNotes} from './scripts/future-notes';
 
+// Written by scripts/generate-law-index.js before every build.
+type Entry = {id: string; name: string; enabling?: string[]};
+const generated = (name: string): Entry[] =>
+  JSON.parse(fs.readFileSync(path.join(__dirname, 'src/generated', `${name}.json`), 'utf8'));
+let lists: {laws: Map<string, Entry>; regulations: Entry[]} | undefined;
+const getLists = () => (lists ||= {
+  laws: new Map(generated('lawIndex').map(law => [law.id, law])),
+  regulations: generated('regulationIndex'),
+});
+
 function textDate(url: string): string | null {
-  const id = url.match(/\/laws\/israel\/(\d+)$/)?.[1];
+  const [, folder, id] = url.match(/\/((?:laws|regulations)\/israel)\/(\d+)$/) ?? [];
   if (!id) return null;
-  const text = fs.readFileSync(path.join(__dirname, '../laws/israel', `${id}.md`), 'utf8');
+  const text = fs.readFileSync(path.join(__dirname, '..', folder, `${id}.md`), 'utf8');
   return text.match(/^source_revised_at: "(\d{4}-\d\d-\d\d)/m)?.[1] ?? null;
 }
 
@@ -38,13 +49,24 @@ const config: Config = {
     parseFrontMatter: async params => {
       const result = await params.defaultParseFrontMatter(params);
       const {filePath} = params;
-      if (!filePath.includes(`${path.sep}laws${path.sep}`)) return result;
       if (path.basename(filePath) === 'index.md') return result;
+      if (filePath.includes(`${path.sep}regulations${path.sep}`)) {
+        const law = describeRegulation(result.frontMatter, result.content);
+        Object.assign(result.frontMatter, {
+          law: {...law, enabling: law.enabling.flatMap(id => getLists().laws.get(id) ?? []).map(({id, name}) => ({id, name}))},
+          title: law.name, description: law.description, displayed_sidebar: 'lawsSidebar',
+        });
+        return result;
+      }
+      if (!filePath.includes(`${path.sep}laws${path.sep}`)) return result;
       const law = describeLaw(filePath.includes(`${path.sep}israel${path.sep}`) ? 'israel' : 'england',
         result.frontMatter, result.content);
       Object.assign(result.frontMatter, {
         law, title: law.name, description: law.description, displayed_sidebar: 'lawsSidebar',
       });
+      const id = path.basename(filePath, '.md');
+      const regulations = getLists().regulations.filter(r => r.enabling?.includes(id));
+      if (regulations.length) result.frontMatter.regulations = regulations;
       return result;
     },
     hooks: {
@@ -96,6 +118,17 @@ const config: Config = {
         sidebarPath: './sidebars.ts',
         showLastUpdateTime: false,
         beforeDefaultRemarkPlugins: [singleH1],
+      },
+    ],
+    [
+      '@docusaurus/plugin-content-docs',
+      {
+        id: 'israel-regulations',
+        path: '../regulations/israel',
+        routeBasePath: 'regulations/israel',
+        sidebarPath: './sidebars.ts',
+        showLastUpdateTime: false,
+        beforeDefaultRemarkPlugins: [singleH1, remarkFutureNotes, crossLinks],
       },
     ],
     [

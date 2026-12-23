@@ -1,0 +1,235 @@
+{
+ "id": "471746",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "תקנות המים (איסור דטרגנטים קשים), תשל\"ד-1974",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%9E%D7%99%D7%9D_(%D7%90%D7%99%D7%A1%D7%95%D7%A8_%D7%93%D7%98%D7%A8%D7%92%D7%A0%D7%98%D7%99%D7%9D_%D7%A7%D7%A9%D7%99%D7%9D)",
+  "revision": "2931906",
+  "revised_at": "2025-05-27T13:58:17Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he"
+ },
+ "preamble": [
+  {
+   "kind": "paragraph",
+   "runs": [
+    {
+     "text": "בתוקף סמכותי לפי "
+    },
+    {
+     "kind": "link",
+     "law": "2000381",
+     "section": "section-20ד",
+     "runs": [
+      {
+       "text": "סעיפים 20ד(א)(3)"
+      }
+     ]
+    },
+    {
+     "text": " "
+    },
+    {
+     "kind": "link",
+     "law": "2000381",
+     "section": "section-159",
+     "runs": [
+      {
+       "text": "ו-159"
+      }
+     ]
+    },
+    {
+     "text": " "
+    },
+    {
+     "kind": "link",
+     "law": "2000381",
+     "runs": [
+      {
+       "text": "לחוק המים, תשי\"ט-1959"
+      }
+     ]
+    },
+    {
+     "text": ", לאחר התייעצות עם שר המסחר והתעשיה ועם מועצת המים ובידיעתה המוקדמת של ועדת הכלכלה של הכנסת, אני מתקין תקנות אלה:"
+    }
+   ]
+  }
+ ],
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "איסור דטרגנטים קשים"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "לא ייצר אדם, לא ייבא, לא יפיץ ולא ישווק כל מוצר או תכשיר המשמש לכביסה או לניקוי."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "בתקנה זו, \"מוצר או תכשיר\" - כל מוצר או תכשיר, המכיל חומר מוריד מתח פנים המיוצר מאלקיל-בנזן בעל שרשרת מסועפת."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "סייגים"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "kind": "link",
+       "section": "section-1",
+       "runs": [
+        {
+         "text": "תקנה 1"
+        }
+       ]
+      },
+      {
+       "text": " לא תחול על מוצר או תכשיר -"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(1)",
+     "runs": [
+      {
+       "text": "המיועד ליצוא והמיוצא;"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(2)",
+     "runs": [
+      {
+       "text": "המשמש לייצור מוצרים או תכשירים אחרים, המיועדים ליצוא והמיוצאים."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "היתרים"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "נציב המים ומי ששר המסחר והתעשיה הסמיכו לכך, רשאים יחדיו, לאחר שהוגשה להם בקשה לכך, להתיר לייצר, לייבא, להפיץ או לשווק כל מוצר או תכשיר, "
+      },
+      {
+       "kind": "link",
+       "section": "section-1",
+       "runs": [
+        {
+         "text": "שתקנה 1"
+        }
+       ]
+      },
+      {
+       "text": " חלה עליו, במצב מוצק, למעט אבקה ומשחה, וכן מוצר או תכשיר כאמור שאושר על ידם מראש."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "היתר לפי תקנה זו יכול שיהיה מותנה בתנאים."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "4.",
+   "title": [
+    {
+     "text": "תחילה"
+    }
+   ],
+   "anchor": "section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "תחילתן של תקנות אלה בתום שמונה חדשים לאחר פרסומן."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "5.",
+   "title": [
+    {
+     "text": "השם"
+    }
+   ],
+   "anchor": "section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "לתקנות אלה ייקרא \"תקנות המים (איסור דטרגנטים קשים), תשל\"ד-1974\"."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "כ\"ב בתמוז תשל\"ד (12 ביולי 1974)",
+ "signatures": [
+  "אהרון אוזן שר החקלאות"
+ ],
+ "history": [
+  {
+   "citation": "ק\"ת תשל\"ד, 1621",
+   "title": "תקנות המים (איסור דטרגנטים קשים)"
+  }
+ ],
+ "schema_version": 1
+}

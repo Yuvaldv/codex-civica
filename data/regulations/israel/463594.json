@@ -1,0 +1,639 @@
+{
+ "id": "463594",
+ "jurisdiction": "il",
+ "language": "he",
+ "title": "תקנות רישוי עסקים (קיום ביקורת בעסקים מורכבים לעניין שמירה על איכות נאותה של הסביבה ומניעת מפגעים או מטרדים), התש\"ף-2019",
+ "text_version": "consolidated",
+ "source": {
+  "name": "ספר החוקים הפתוח, ויקיטקסט",
+  "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%A8%D7%99%D7%A9%D7%95%D7%99_%D7%A2%D7%A1%D7%A7%D7%99%D7%9D_(%D7%A7%D7%99%D7%95%D7%9D_%D7%91%D7%99%D7%A7%D7%95%D7%A8%D7%AA_%D7%91%D7%A2%D7%A1%D7%A7%D7%99%D7%9D_%D7%9E%D7%95%D7%A8%D7%9B%D7%91%D7%99%D7%9D_%D7%9C%D7%A2%D7%A0%D7%99%D7%99%D7%9F_%D7%A9%D7%9E%D7%99%D7%A8%D7%94_%D7%A2%D7%9C_%D7%90%D7%99%D7%9B%D7%95%D7%AA_%D7%A0%D7%90%D7%95%D7%AA%D7%94_%D7%A9%D7%9C_%D7%94%D7%A1%D7%91%D7%99%D7%91%D7%94_%D7%95%D7%9E%D7%A0%D7%99%D7%A2%D7%AA_%D7%9E%D7%A4%D7%92%D7%A2%D7%99%D7%9D_%D7%90%D7%95_%D7%9E%D7%98%D7%A8%D7%93%D7%99%D7%9D)",
+  "revision": "2931884",
+  "revised_at": "2025-05-27T13:57:29Z",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.he"
+ },
+ "preamble": [
+  {
+   "kind": "paragraph",
+   "runs": [
+    {
+     "text": "בתוקף סמכותי לפי "
+    },
+    {
+     "runs": [
+      {
+       "text": "סעיף 8ד(ב)(1) ו-(ד)"
+      }
+     ]
+    },
+    {
+     "text": " "
+    },
+    {
+     "kind": "link",
+     "law": "2001189",
+     "runs": [
+      {
+       "text": "לחוק רישוי עסקים, התשכ\"ח-1968"
+      }
+     ]
+    },
+    {
+     "text": " (להלן - החוק), אני מתקין תקנות אלה:"
+    }
+   ]
+  }
+ ],
+ "body": [
+  {
+   "kind": "section",
+   "number": "1.",
+   "title": [
+    {
+     "text": "הגדרות"
+    }
+   ],
+   "anchor": "section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בתקנות אלה -"
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"עסק מורכב\" - עסק טעון רישוי שהוא כל אחד מאלה:"
+      }
+     ],
+     "children": [
+      {
+       "kind": "paragraph",
+       "number": "(1)",
+       "runs": [
+        {
+         "text": "הוא מסוגי העסקים המסומנים ב-\"+\" "
+        },
+        {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94:%D7%A4%D7%A8%D7%A9%D7%AA_%D7%A6%D7%95",
+         "runs": [
+          {
+           "text": "בעמודה 1 בטור ג' לתוספת לצו"
+          }
+         ]
+        },
+        {
+         "text": " ובמספר \"1\" "
+        },
+        {
+         "runs": [
+          {
+           "text": "בטור ה' לאותה תוספת"
+          }
+         ]
+        },
+        {
+         "text": ";"
+        }
+       ]
+      },
+      {
+       "kind": "paragraph",
+       "number": "(2)",
+       "runs": [
+        {
+         "text": "הוא מסוגי העסקים המנויים "
+        },
+        {
+         "runs": [
+          {
+           "text": "בתוספת"
+          }
+         ]
+        },
+        {
+         "text": ";"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "definition",
+     "runs": [
+      {
+       "text": "\"הצו\" - "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A6%D7%95_%D7%A8%D7%99%D7%A9%D7%95%D7%99_%D7%A2%D7%A1%D7%A7%D7%99%D7%9D_(%D7%A2%D7%A1%D7%A7%D7%99%D7%9D_%D7%98%D7%A2%D7%95%D7%A0%D7%99_%D7%A8%D7%99%D7%A9%D7%95%D7%99)",
+       "runs": [
+        {
+         "text": "צו רישוי עסקים (עסקים טעוני רישוי), התשע\"ג-2013"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "2.",
+   "title": [
+    {
+     "text": "מועד למסירת דוח תיקון ליקויים"
+    }
+   ],
+   "anchor": "section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "דוח ליקויים כאמור "
+      },
+      {
+       "kind": "link",
+       "law": "2001189",
+       "section": "section-8ד",
+       "runs": [
+        {
+         "text": "בסעיף 8ד(א) לחוק"
+        }
+       ]
+      },
+      {
+       "text": ", לעניין תנאים והוראות לפי "
+      },
+      {
+       "runs": [
+        {
+         "text": "החוק"
+        }
+       ]
+      },
+      {
+       "text": " שעניינם שמירה על איכות נאותה של הסביבה ומניעת מפגעים או מטרדים, יימסר לבעל עסק מורכב במועדים אלה:"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(1)",
+     "runs": [
+      {
+       "text": "לעניין עריכת ביקורת בעסק לקביעת תנאים למתן רישיון או היתר לעסק או לשם בדיקת עמידתו בתנאים הנדרשים למתן רישיון או היתר לפי "
+      },
+      {
+       "runs": [
+        {
+         "text": "החוק"
+        }
+       ]
+      },
+      {
+       "text": " - בתוך 75 ימים מהמועד הראשון שבו נערך ביקור בעסק לשם עריכת הביקורת;"
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(2)",
+     "runs": [
+      {
+       "text": "לעניין עריכת ביקורת לשם פיקוח על הוראות לפי "
+      },
+      {
+       "runs": [
+        {
+         "text": "החוק"
+        }
+       ]
+      },
+      {
+       "text": " - בתוך 90 ימים מהמועד שבו נערך הביקור בעסק לשם פיקוח כאמור."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "3.",
+   "title": [
+    {
+     "text": "עריכת ביקורת חוזרת והסתמכות על הצהרה"
+    }
+   ],
+   "anchor": "section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "number": "(א)",
+     "runs": [
+      {
+       "text": "ניתנה הוראה בדוח ליקויים שנמסר לפי "
+      },
+      {
+       "kind": "link",
+       "section": "section-2",
+       "runs": [
+        {
+         "text": "תקנה 2"
+        }
+       ]
+      },
+      {
+       "text": ", כי הוכחת תיקון ליקויים תיעשה באמצעות עריכת ביקורת חוזרת, יהיה ניתן לבצע את הביקורת בתוך 60 ימים מיום שהודיע בעל העסק על תיקון הליקויים."
+      }
+     ]
+    },
+    {
+     "kind": "paragraph",
+     "number": "(ב)",
+     "runs": [
+      {
+       "text": "ניתנה הוראה כאמור בתקנת משנה (א), לא יהיה אפשר להסתמך על הצהרה במקום עריכת ביקורת חוזרת לעניין הוכחת תיקון הליקוי."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "text": "תוספת"
+    }
+   ],
+   "level": 1,
+   "anchor": "part-1"
+  },
+  {
+   "kind": "heading",
+   "title": [
+    {
+     "kind": "note",
+     "runs": [
+      {
+       "text": "("
+      },
+      {
+       "runs": [
+        {
+         "text": "תקנה 1"
+        }
+       ]
+      },
+      {
+       "text": ")"
+      }
+     ]
+    }
+   ],
+   "level": 3,
+   "anchor": "part-2"
+  },
+  {
+   "kind": "section",
+   "number": "(1)",
+   "anchor": "schedule-1-section-1",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "דלק לסוגיו - תחנת דלק ותדלוק, המסומן "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94:%D7%A4%D7%A8%D7%A9%D7%AA_%D7%A6%D7%95",
+       "runs": [
+        {
+         "text": "כפרט 2.2א בתוספת לצו"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(2)",
+   "anchor": "schedule-1-section-2",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "דלק לסוגיו - אחסונו בכמויות המפורטות "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%A8%D7%99%D7%A9%D7%95%D7%99_%D7%A2%D7%A1%D7%A7%D7%99%D7%9D_(%D7%90%D7%97%D7%A1%D7%A0%D7%AA_%D7%A0%D7%A4%D7%98)",
+       "runs": [
+        {
+         "text": "בתקנות רישוי עסקים (אחסנת נפט), התשל\"ז-1976"
+        }
+       ]
+      },
+      {
+       "text": ", המסומן "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94:%D7%A4%D7%A8%D7%A9%D7%AA_%D7%A6%D7%95",
+       "runs": [
+        {
+         "text": "כפרט 2.2ד בתוספת לצו"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(3)",
+   "anchor": "schedule-1-section-3",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "דלק לסוגיו - מסופי דלק, המסומן "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94:%D7%A4%D7%A8%D7%A9%D7%AA_%D7%A6%D7%95",
+       "runs": [
+        {
+         "text": "כפרט 2.2ה בתוספת לצו"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(4)",
+   "anchor": "schedule-1-section-4",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בית מטבחיים, בית נחירה, בית שחיטה, המסומן "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94:%D7%A4%D7%A8%D7%A9%D7%AA_%D7%A6%D7%95",
+       "runs": [
+        {
+         "text": "כפרט 3.1 בתוספת לצו"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(5)",
+   "anchor": "schedule-1-section-5",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "הדברה - הדברה חקלאית בין בכלי טיס ובין בכלים אחרים וניקוים, המסומן "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94:%D7%A4%D7%A8%D7%A9%D7%AA_%D7%A6%D7%95",
+       "runs": [
+        {
+         "text": "כפרט 3.3ב בתוספת לצו"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(6)",
+   "anchor": "schedule-1-section-6",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "בשר, עופות, דגים, בעלי חיים ימיים או חלקיהם - טיפול בבשר גולמי - ביכולת הייצור העולה על 5 טונות ליום, המסומן "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94:%D7%A4%D7%A8%D7%A9%D7%AA_%D7%A6%D7%95",
+       "runs": [
+        {
+         "text": "כפרט 4.4ב בתוספת לצו"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(7)",
+   "anchor": "schedule-1-section-7",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "אשפה ופסולת - תחנת מעבר ומיון, המסומן "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94:%D7%A4%D7%A8%D7%A9%D7%AA_%D7%A6%D7%95",
+       "runs": [
+        {
+         "text": "כפרט 5.1א בתוספת לצו"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(8)",
+   "anchor": "schedule-1-section-8",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "אשפה ופסולת - אתר לסילוק פסולת מעורבת, לרבות פסדים, המסומן "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94:%D7%A4%D7%A8%D7%A9%D7%AA_%D7%A6%D7%95",
+       "runs": [
+        {
+         "text": "כפרט 5.1ה בתוספת לצו"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(9)",
+   "anchor": "schedule-1-section-9",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "כלי שיט - מעגנה, המסומן "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94:%D7%A4%D7%A8%D7%A9%D7%AA_%D7%A6%D7%95",
+       "runs": [
+        {
+         "text": "כפרט 8.8ג בתוספת לצו"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(10)",
+   "anchor": "schedule-1-section-10",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "כלי שיט - ייצורם, תיקונם, שיפוצם, המסומן "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94:%D7%A4%D7%A8%D7%A9%D7%AA_%D7%A6%D7%95",
+       "runs": [
+        {
+         "text": "כפרט 8.8ד בתוספת לצו"
+        }
+       ]
+      },
+      {
+       "text": ";"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "section",
+   "number": "(11)",
+   "anchor": "schedule-1-section-11",
+   "children": [
+    {
+     "kind": "paragraph",
+     "runs": [
+      {
+       "text": "חומרים מסוכנים, כהגדרתם "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%9E%D7%A8%D7%99%D7%9D_%D7%94%D7%9E%D7%A1%D7%95%D7%9B%D7%A0%D7%99%D7%9D",
+       "runs": [
+        {
+         "text": "בחוק חומרים מסוכנים, התשנ\"ג-1993"
+        }
+       ]
+      },
+      {
+       "text": ", לרבות חומרים רדיואקטיביים ופסולת חומרים מסוכנים - תחנת מעבר לפסולת חומרים מסוכנים, המסומן "
+      },
+      {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A7%D7%98%D7%92%D7%95%D7%A8%D7%99%D7%94:%D7%A4%D7%A8%D7%A9%D7%AA_%D7%A6%D7%95",
+       "runs": [
+        {
+         "text": "כפרט 10.10ז בתוספת לצו"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adopted": "ז' בתשרי התש\"ף (6 באוקטובר 2019)",
+ "signatures": [
+  "זאב אלקין השר להגנת הסביבה"
+ ],
+ "history": [
+  {
+   "citation": "ק\"ת תש\"ף, 36",
+   "title": "תקנות רישוי עסקים (קיום ביקורת בעסקים מורכבים לעניין שמירה על איכות נאותה של הסביבה ומניעת מפגעים או מטרדים)"
+  }
+ ],
+ "schema_version": 1
+}

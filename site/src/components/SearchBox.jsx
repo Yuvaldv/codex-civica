@@ -2,13 +2,14 @@ import React, {useEffect, useId, useState} from 'react';
 import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import {useHistory} from '@docusaurus/router';
-import {findByName, lawPath, loadLaws} from '../lawIndex';
+import {findByName, lawPath, loadLaws, loadRegulations} from '../lawIndex';
 import styles from './search.module.css';
 
 // Suggests laws by name while typing; Enter searches inside the laws as well.
 export default function SearchBox({initial = '', className = '', autoFocus = false}) {
   const [query, setQuery] = useState(initial);
   const [laws, setLaws] = useState([]);
+  const [regulations, setRegulations] = useState([]);
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(-1);
   const history = useHistory();
@@ -17,7 +18,7 @@ export default function SearchBox({initial = '', className = '', autoFocus = fal
 
   useEffect(() => setQuery(initial), [initial]);
 
-  const matches = open ? findByName(laws, query).slice(0, 8) : [];
+  const matches = open ? [...findByName(laws, query), ...findByName(regulations, query)].slice(0, 8) : [];
   const shown = open && query.trim() !== '';
 
   const go = path => {
@@ -57,7 +58,7 @@ export default function SearchBox({initial = '', className = '', autoFocus = fal
         autoFocus={autoFocus}
         className={styles.input}
         value={query}
-        onFocus={() => { loadLaws().then(setLaws); setOpen(true); }}
+        onFocus={() => { loadLaws().then(setLaws); loadRegulations().then(setRegulations); setOpen(true); }}
         onChange={e => { setQuery(e.target.value); setOpen(true); setActive(-1); }}
         onKeyDown={onKeyDown}
       />
@@ -65,12 +66,12 @@ export default function SearchBox({initial = '', className = '', autoFocus = fal
         <div className={styles.suggestions}>
           <ul id={listId} role="listbox" aria-label="חוקים לפי שם">
             {matches.map((law, i) => (
-              <li key={law.id} id={`${listId}-${i}`} role="option" aria-selected={i === active}>
+              <li key={lawPath(law)} id={`${listId}-${i}`} role="option" aria-selected={i === active}>
                 <Link to={lawPath(law)} dir="auto" tabIndex={-1} onClick={() => setOpen(false)}>{law.name}</Link>
               </li>
             ))}
           </ul>
-          <button type="submit">חיפוש ״{query.trim()}״ בתוך החוקים</button>
+          <button type="submit">חיפוש ״{query.trim()}״ בתוך הטקסט</button>
         </div>
       )}
     </form>

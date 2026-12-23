@@ -5,6 +5,7 @@ export const COUNTRIES = [
   {
     key: 'israel',
     pathPrefix: '/laws/israel/',
+    regulations: {pathPrefix: '/regulations/israel/', indexLabel: 'תקנות, צווים וכללים'},
     lang: 'he',
     dir: 'rtl',
     locale: 'he_IL',
@@ -35,7 +36,11 @@ export const COUNTRIES = [
 // not .../laws/israel/) -- match that with endsWith.
 export function countryForPath(pathname) {
   if (!pathname) return null;
-  return COUNTRIES.find(
-    c => pathname.endsWith(c.pathPrefix.slice(0, -1)) || pathname.includes(c.pathPrefix)
-  ) || null;
+  return COUNTRIES.find(c => isUnder(pathname, c.pathPrefix) || isRegulation(pathname, c)) || null;
+}
+
+const isUnder = (pathname, prefix) => pathname.endsWith(prefix.slice(0, -1)) || pathname.includes(prefix);
+
+export function isRegulation(pathname, country) {
+  return Boolean(country?.regulations) && isUnder(pathname, country.regulations.pathPrefix);
 }

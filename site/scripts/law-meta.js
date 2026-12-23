@@ -84,13 +84,37 @@ function shorten(text, max = 160) {
   return text.length <= max ? text : text.slice(0, max).replace(/\s+\S*$/, '') + '…';
 }
 
+const headingName = (frontMatter, content) => {
+  const heading = content.match(/^\s*# (.+)$/m);
+  return heading ? heading[1].replace(/\s*<[^>]*>/g, '').replace(/\\(.)/g, '$1').trim() : frontMatter.title;
+};
+
+// No register says which regulations are in force, so `status` is never set here.
+function describeRegulation(frontMatter, content) {
+  const name = headingName(frontMatter, content);
+  const inName = name.match(/(\d{4})$/);
+  return {
+    name,
+    kind: frontMatter.kind,
+    year: year(frontMatter.publication_date) || (inName ? Number(inName[1]) : null),
+    category: CATEGORY_HE[frontMatter.category] || 'אחר',
+    enabling: frontMatter.enabling_laws || [],
+    temporary: Boolean(frontMatter.temporary),
+    ended: frontMatter.repealed
+      ? {label: 'בוטל', on: null, note: null}
+      : frontMatter.expired
+        ? {label: 'פקע', on: frontMatter.expired_on ? isoDay(frontMatter.expired_on) : null, note: null}
+        : null,
+    description: shorten(frontMatter.description),
+  };
+}
+
 function describeLaw(country, frontMatter, content) {
   if (country === 'israel') {
     // The heading carries the Hebrew and civil year, which the front matter title leaves out.
-    const heading = content.match(/^\s*# (.+)$/m);
     const ministry = (frontMatter.ministry_ids || []).map(id => MINISTRY_HE[id]).find(Boolean);
     return {
-      name: heading ? heading[1].replace(/\s*<[^>]*>/g, '').replace(/\\(.)/g, '$1').trim() : frontMatter.title,
+      name: headingName(frontMatter, content),
       year: year(frontMatter.publication_date),
       category: CATEGORY_HE[frontMatter.category] || 'אחר',
       ministry: ministry || null,
@@ -115,4 +139,4 @@ function describeLaw(country, frontMatter, content) {
   };
 }
 
-module.exports = {describeLaw};
+module.exports = {describeLaw, describeRegulation};

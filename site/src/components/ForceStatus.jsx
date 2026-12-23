@@ -36,11 +36,19 @@ export function EndedBadge({label}) {
   return <span className={`${styles.badge} ${styles.ended}`} data-pagefind-ignore="">{label}</span>;
 }
 
-export function EndedNotice({on, note}) {
+export function EndedNotice({label, on, note}) {
+  if (!on && label !== 'Repealed') {
+    return (
+      <div className={`${styles.notice} ${styles.ended}`} role="note" dir="rtl">
+        <strong>{label === 'בוטל' ? 'בוטל.' : 'פקע.'}</strong>{' '}
+        {label === 'בוטל' ? 'במרשם הכנסת רשום שהנוסח הזה בוטל.' : 'לפי הערת העריכה במקור, תוקפו הסתיים.'}
+      </div>
+    );
+  }
   if (!on) return <div className={`${styles.notice} ${styles.ended}`} role="note"><strong>This Act has been repealed.</strong></div>;
   return (
     <div className={`${styles.notice} ${styles.ended}`} role="note" dir="rtl">
-      <strong>חוק זה פקע.</strong> לפי נוסח החוק וההארכות הידועות, תוקפו הסתיים ביום {hebrewDay(on)}.{note && ` ${note}`}
+      <strong>פקע.</strong> לפי הנוסח וההארכות הידועות, תוקפו הסתיים ביום {hebrewDay(on)}.{note && ` ${note}`}
     </div>
   );
 }
@@ -48,5 +56,6 @@ export function EndedNotice({on, note}) {
 // The mark next to a law's name in lists.
 export function LawBadge({law}) {
   if (law.ended) return <EndedBadge label={law.ended} />;
+  if (law.temporary) return <span className={styles.badge} data-pagefind-ignore="">הוראת שעה</span>;
   return law.notYet ? <NotYetBadge from={law.notYet.from} /> : null;
 }

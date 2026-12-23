@@ -18,10 +18,10 @@ const forms = word => (/^[א-ת]/.test(word) ? [word, ...PREFIXES.map(p => p + w
 
 // For a word it does not hold, Pagefind quietly searches for a shorter one ("מ" for a word
 // starting with מ). Only results for the word itself, or for words starting with it, count.
-async function searchWord(pf, form, isTyped) {
-  const known = (await pf.search(`"${form}"`)).results.length > 0;
+async function searchWord(pf, form, isTyped, options) {
+  const known = (await pf.search(`"${form}"`, options)).results.length > 0;
   if (!known && !isTyped) return [];
-  const {results} = await pf.search(form);
+  const {results} = await pf.search(form, options);
   if (known || !results.length) return results;
   const {excerpt} = await results[0].data();
   const marked = [...excerpt.matchAll(/<mark>(.*?)<\/mark>/g)].flatMap(m => words(m[1]));
@@ -29,9 +29,9 @@ async function searchWord(pf, form, isTyped) {
   return marked.some(w => w.startsWith(wanted)) ? results : [];
 }
 
-async function findWord(pf, word) {
+async function findWord(pf, word, options) {
   const byPage = new Map();
-  const searches = await Promise.all(forms(word).map(form => searchWord(pf, form, form === word)));
+  const searches = await Promise.all(forms(word).map(form => searchWord(pf, form, form === word, options)));
   for (const results of searches) {
     for (const r of results) {
       const known = byPage.get(r.id);
@@ -44,13 +44,15 @@ async function findWord(pf, word) {
   return byPage;
 }
 
-// Pages holding every word, best first. A query in quotes is matched as typed.
-export async function searchText(baseUrl, query) {
+// Pages of one type ("law" or "regulation") holding every word, best first.
+// A query in quotes is matched as typed.
+export async function searchText(baseUrl, query, type) {
   const pf = await load(baseUrl);
-  const exact = (await pf.search(query)).results;
+  const options = {filters: {type}};
+  const exact = (await pf.search(query, options)).results;
   if (/^["״”“].*["״”“]$/.test(query.trim())) return exact;
 
-  const perWord = await Promise.all(query.replace(/["״“”]/g, '').split(/\s+/).filter(Boolean).map(w => findWord(pf, w)));
+  const perWord = await Promise.all(query.replace(/["״“”]/g, '').split(/\s+/).filter(Boolean).map(w => findWord(pf, w, options)));
   if (!perWord.length) return [];
   perWord.sort((a, b) => a.size - b.size); // the rarest word gives the most telling excerpt
   const asTyped = new Map(exact.map(r => [r.id, r]));

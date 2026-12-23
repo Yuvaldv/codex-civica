@@ -1,0 +1,39 @@
+.enabledBy {
+  margin: 0 0 1rem;
+  padding: 0.7rem 1rem;
+  border-inline-start: 4px solid #0f766e;
+  border-radius: 4px;
+  background: #ecfdf5;
+  color: #134e4a;
+}
+
+.ofLaw {
+  margin: 0 0 1rem;
+  padding: 0.6rem 1rem;
+  border: 1px solid #0f766e;
+  border-radius: 4px;
+}
+
+.ofLaw summary {
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ofLaw ul {
+  margin: 0.5rem 0;
+}
+
+.ofLaw p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+[data-theme='dark'] .enabledBy {
+  background: #134e4a;
+  color: #ecfdf5;
+}
+
+[data-theme='dark'] .enabledBy a {
+  color: #fff;
+  text-decoration: underline;
+}

@@ -71,3 +71,15 @@ repealed or expired are left out. A few it still calls in force are over by thei
 Write a fetcher and a parser that return a `Law` (`common/law_model.py`). The JSON format and the
 Markdown renderer are shared; the caller passes labels in its own language. The UK pipeline still has
 its own model (`uk/ir.py`) and has not been moved yet.
+
+## Regulations
+
+`pipeline/israel/regulations.py` converts regulations, orders and rules with the same parser and checks:
+`--title`, `--titles-file` or `--all`. Pages go to `regulations/israel/<Wikisource page id>.md` and JSON to
+`data/regulations/israel/`. The source holds about 4,950; the first 96 are a random sample of 100 plus one.
+
+- **Enabling laws** come from the opening words, up to the approvals, and otherwise from the register
+  (`KNS_SecLawAuthorizingLaw`, OData v4). If neither gives a law on the site, none is shown.
+- **Validity**: no register field says what is in force, so no page claims it. `repealed` comes from the
+  register, `expired` only from a stated last day or an editor's note about the whole text.
+- Not supported yet: formulas with powers (3 of the 100 in the sample).

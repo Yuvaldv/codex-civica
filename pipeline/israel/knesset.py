@@ -117,3 +117,34 @@ def pending_amendments(registered: list[dict], history: list[Amendment]) -> list
     newest = max((date for date, year, page, _ in bills if (year, page) in cited), default="")
     return [Amendment(citation=date, title=name) for date, year, page, name in sorted(bills)
             if date > newest and not any(y == year and page <= p <= page + OMNIBUS_SPAN for y, p in cited)]
+
+
+ODATA_V4 = "https://knesset.gov.il/OdataV4/ParliamentInfo"  # the only one that lists regulations
+
+
+def secondary(numbers: list[str]) -> dict[str, dict]:
+    """Register record of each regulation: publication day, enabling laws, whether it was repealed.
+
+    The register has no "in force" field, and lists only some of the repeals."""
+    def rows(entity: str, flt: str) -> list[dict]:
+        out: list[dict] = []
+        while True:
+            page = get_json(f"{ODATA_V4}/{entity}", {"$filter": flt, "$orderby": "Id",
+                                                     "$top": 100, "$skip": len(out)})["value"]
+            out += page
+            if len(page) < 100:
+                return out
+
+    def about(entity: str, key: str) -> list[dict]:
+        return [r for i in range(0, len(numbers), 20)
+                for r in rows(entity, " or ".join(f"{key} eq {n}" for n in numbers[i:i + 20]))]
+
+    out = {str(r["Id"]): {"id": r["Id"], "published": (r["PublicationDate"] or "")[:10], "laws": [], "repealed": False}
+           for r in about("KNS_SecondaryLaw", "Id")}
+    for r in about("KNS_SecLawAuthorizingLaw", "SecondaryLawID"):
+        if (entry := out.get(str(r["SecondaryLawID"]))) and str(r["AuthorizingLawID"]) not in entry["laws"]:
+            entry["laws"].append(str(r["AuthorizingLawID"]))
+    for r in rows("KNS_SecToSecBinding", "BindingTypeDesc eq 'מבטל'"):  # a few hundred in all
+        if entry := out.get(str(r["SecParentID"])):
+            entry["repealed"] = True
+    return out
