@@ -227,6 +227,15 @@ html[dir='rtl'] .markdown ul {
   background: var(--ifm-background-surface-color);
 }
 
+/* Two closed sections: the first stays above the second, not behind it. */
+.law-list__section:not([open]):has(~ .law-list__section:not([open])) {
+  bottom: calc(3.5rem - 0.5rem);
+}
+
+.law-list__section:not([open]) {
+  height: 3.5rem;
+}
+
 .law-list .law-list__section > summary {
   font-size: 1.05rem;
   font-weight: 700;
