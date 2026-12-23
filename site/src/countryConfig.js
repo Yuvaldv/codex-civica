@@ -22,7 +22,7 @@ export function countryForPath(pathname) {
 
 const isUnder = (pathname, prefix) => pathname.endsWith(prefix.slice(0, -1)) || pathname.includes(prefix);
 
-// Which of a country's collections a page is in: 'laws', 'regulations' or 'municipal'.
+// Which of a country's collections a page is in: 'laws', or the name of another one in countries.json.
 export function collectionOf(pathname, country) {
-  return ['regulations', 'municipal'].find(c => country?.[c] && isUnder(pathname, country[c].pathPrefix)) ?? 'laws';
+  return ['regulations', 'extension-orders', 'municipal'].find(c => country?.[c] && isUnder(pathname, country[c].pathPrefix)) ?? 'laws';
 }

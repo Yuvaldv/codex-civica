@@ -46,6 +46,7 @@ _MONTHS = {m: i for i, m in enumerate(
 _CONSENT = re.compile(r"\bו?(?:באישור|בהסכמ|בהתייעצות|לאחר)")
 NEVER_ENABLING = ("2000037", "2000953", "2001297")  # approval by the Knesset; powers inherited in 1948 (two laws)
 RARELY_ENABLING = ("2000479", "2000040")  # Penal Law: approval of penalties; Basic Law: The Government: moved powers
+ENABLED_BY = {"316500": ["2000037"]}  # the Knesset's rules are made under Basic Law: The Knesset, section 19
 _LIMIT = re.compile(r"(?:תוקפ[םןו]\s+של\s+(?:תקנות|צו|כללים|הוראות)\s+(?:אלה|אלו|זה)"
                     r"|(?:תקנות|צו|כללים|הוראות)\s+(?:אלה|אלו|זה)\s+(?:י?עמדו|יעמוד)\s+בתוק\w+)[^\n]*?\bעד\b[^\n]*")
 
@@ -187,7 +188,7 @@ def convert(ids: list[str], *, offline: bool = False, dry_run: bool = False) -> 
     for i, body in bodies.items():
         if i in failures:
             continue
-        enabling = enabling_laws(parsed[i], records[i]["register"])
+        enabling = ENABLED_BY.get(i) or enabling_laws(parsed[i], records[i]["register"])
         fm = frontmatter(parsed[i], records[i]["page"]["title"], records[i], enabling)
         print(f"ok    {i}  {','.join(enabling) or '-':<16}  {parsed[i].title}")
         if not dry_run:

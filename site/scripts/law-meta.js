@@ -124,6 +124,20 @@ function describeBylaw(frontMatter) {
   };
 }
 
+// The ministry's list names no force either, but it marks the orders that were cancelled.
+function describeExtensionOrder({title: name, year: signed, subjects, repealed}) {
+  return {
+    name,
+    type: 'extension-order',
+    kind: 'צו הרחבה',
+    year: signed || null,
+    category: subjects.join(' · '),
+    subjects,
+    ended: repealed ? {label: 'בוטל', on: null, note: null} : null,
+    description: shorten(`${name}: הטקסט המלא של צו ההרחבה לפי חוק הסכמים קיבוציים, לקריאה חינם ב-Codex Civica.`),
+  };
+}
+
 function describeLaw(country, frontMatter, content) {
   if (country === 'israel') {
     // The heading carries the Hebrew and civil year, which the front matter title leaves out.
@@ -154,4 +168,4 @@ function describeLaw(country, frontMatter, content) {
   };
 }
 
-module.exports = {describeLaw, describeRegulation, describeBylaw};
+module.exports = {describeLaw, describeRegulation, describeBylaw, describeExtensionOrder};

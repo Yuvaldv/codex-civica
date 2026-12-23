@@ -6,8 +6,8 @@ import {useLocation} from '@docusaurus/router';
 import DocBreadcrumbs from '@theme/DocBreadcrumbs';
 import {countryForPath} from '../countryConfig';
 import {EndedBadge, EndedNotice, LawBadge, NotYetBadge} from './ForceStatus';
-import {Bubble, Bubbles, MinistryAttribution, WikisourceAttribution} from './LawPage';
-import {BylawOf, EnabledBy} from './Regulations';
+import {Bubble, Bubbles, FileAttribution, MinistryAttribution, WikisourceAttribution} from './LawPage';
+import {BylawOf, EnabledBy, ExtensionOrder} from './Regulations';
 
 // The page of one text in a collection too large to compile text by text. It is rendered once, with
 // marks in place of the text, and scripts/text-pages.js writes a copy of it for each text; the marks
@@ -54,6 +54,21 @@ const PAGES = {
     ),
     Bottom: () => <MinistryAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} />,
   },
+};
+
+PAGES['extension-order'] = {
+  Top: () => (
+    <>
+      <Bubbles>
+        <Bubble>{mark('kind')}</Bubble>
+        <If name="year"><Bubble>{mark('year')}</Bubble></If>
+        <Bubble>{mark('category')}</Bubble>
+        <If name="ended"><EndedBadge label={mark('endedLabel')} /></If>
+      </Bubbles>
+      <ExtensionOrder />
+    </>
+  ),
+  Bottom: () => <FileAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} />,
 };
 
 const PARTS = ['page-top', 'page-text', 'page-bottom'];

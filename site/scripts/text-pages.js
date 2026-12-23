@@ -12,7 +12,7 @@
 const fs = require('fs');
 const path = require('path');
 const matter = require('gray-matter');
-const {describeBylaw, describeRegulation} = require('./law-meta');
+const {describeBylaw, describeExtensionOrder, describeRegulation} = require('./law-meta');
 const {futureStart} = require('./future-notes');
 const lawJsonLd = require('./law-json-ld');
 const COUNTRIES = require('../src/countries.json');
@@ -21,13 +21,15 @@ const ROOT = path.resolve(__dirname, '../..');
 const COLLECTIONS = [
   {folder: 'regulations/israel', country: 'israel', describe: describeRegulation},
   {folder: 'municipal/israel', country: 'israel', describe: describeBylaw},
+  {folder: 'extension-orders/israel', country: 'israel', describe: describeExtensionOrder},
 ];
 
 const escapeHtml = text => text.replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#x27;'}[c]));
 const inScript = value => JSON.stringify(value).replace(/</g, '\\u003c');
 const hebrewDay = value => new Date(value).toLocaleDateString('he-IL', {timeZone: 'UTC'});
 
-const idsIn = folder => fs.readdirSync(path.join(ROOT, folder)).filter(f => /^\d+\.md$/.test(f)).map(f => f.slice(0, -3));
+const idsIn = folder => fs.readdirSync(path.join(ROOT, folder))
+  .filter(f => f.endsWith('.md') && f !== 'index.md' && f !== 'page.md').map(f => f.slice(0, -3));
 
 /** The addresses that a built route such as …/regulations/israel/:id stands for; null for other routes. */
 function pagesOf(url) {
@@ -139,7 +141,7 @@ module.exports = function textPages({siteConfig, baseUrl}) {
             authorityQuery: encodeURIComponent(law.authority ?? ''),
             temporaryOnly: law.temporary && !law.ended,
             sourceUrl: data.source_url, sourceName: data.source_name, revision: data.source_revision ?? null,
-            updatedOn: hebrewDay(data.source_revised_at),
+            updatedOn: data.source_revised_at ? hebrewDay(data.source_revised_at) : null,
             html: pieces.notYet ? futureNotes(text, fill(pieces.notYet, {})) : text,
             data: inScript({name: law.name, description: law.description}),
             jsonLd: inScript(lawJsonLd({

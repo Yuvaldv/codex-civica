@@ -37,6 +37,13 @@ export function loadMunicipal() {
   return municipal;
 }
 
+// Orders whose file has no reliable text have no page here: `url` leads to the official file.
+let extensionOrders;
+export function loadExtensionOrders() {
+  extensionOrders ||= import('./generated/extensionOrderIndex.json').then(m => m.default);
+  return extensionOrders;
+}
+
 export const GROUPINGS = {
   israel: {category: 'נושא', year: 'שנה', ministry: 'משרד'},
   england: {}, // few enough for one list
@@ -45,20 +52,25 @@ export const GROUPINGS = {
 // The register names no ministry for a regulation.
 export const REGULATION_GROUPINGS = {category: 'נושא', year: 'שנה'};
 
+export const EXTENSION_ORDER_GROUPINGS = {category: 'נושא', year: 'שנה'};
+
 export const MUNICIPAL_GROUPINGS = {authority: 'רשות מקומית', category: 'נושא', year: 'שנה', district: 'מחוז'};
 
 export function groupLaws(laws, by) {
   const groups = new Map();
   for (const law of laws) {
-    const key = by ? String(law[by] ?? 'ללא שיוך') : 'All Acts';
-    if (!groups.has(key)) groups.set(key, []);
-    groups.get(key).push(law);
+    // An extension order may have several subjects.
+    for (const key of [by ? law[by] ?? 'ללא שיוך' : 'All Acts'].flat().map(String)) {
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(law);
+    }
   }
   for (const list of groups.values()) list.sort((a, b) => a.name.localeCompare(b.name, 'he'));
   return [...groups].sort(([a], [b]) => (by === 'year' ? b - a : a.localeCompare(b, 'he')));
 }
 
-export const lawPath = law => `/${law.municipal ? 'municipal' : law.regulation ? 'regulations' : 'laws'}/${law.country}/${law.id}`;
+export const lawPath = law =>
+  law.url ?? `/${law.collection ?? (law.municipal ? 'municipal' : law.regulation ? 'regulations' : 'laws')}/${law.country}/${law.id}`;
 
 // Vowel points and quote marks are dropped, so תשל"ז, תשל״ז and תשלז are one word.
 // A doubled yod or vav counts as one: קריית and קרית, תקווה and תקוה.

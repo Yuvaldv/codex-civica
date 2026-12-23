@@ -11,6 +11,10 @@
       "pathPrefix": "/municipal/israel/",
       "indexLabel": "חוקי עזר עירוניים"
     },
+    "extension-orders": {
+      "pathPrefix": "/extension-orders/israel/",
+      "indexLabel": "צווי הרחבה"
+    },
     "lang": "he",
     "dir": "rtl",
     "locale": "he_IL",

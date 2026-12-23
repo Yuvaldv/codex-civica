@@ -107,3 +107,20 @@ the word check, and 78 have no `.docx`.
 - **Site** (regulations too): too many pages for Docusaurus to compile. It builds one per collection, and
   `site/scripts/text-pages.js` makes a copy for each text. In `npm start` only the lists work; use
   `npm run build` and `npm run serve` for the pages.
+
+## Extension orders
+
+`pipeline/israel/extension_orders.py` works from the Ministry of Labor's list of extension orders (צווי הרחבה)
+on gov.il. `--fetch` downloads the list and the PDF files to `data/raw/israel/extension-orders/`, `--dry-run`
+writes nothing. It needs `pip install pdfplumber` and poppler (`pdfinfo`, `pdffonts`, `pdfimages`, `pdftotext`).
+
+- Files made from text go to `extension-orders/israel/<name>.md`, where the name is that of gov.il. `pdf_text.py`
+  works out the order of reading from the place of each character: columns, tables, footnotes, raised numbers.
+- `without-text.json` holds all the others, which the site lists with a link to the official file: scans, files
+  with recognised text (it has mistakes), and files that could not be read with certainty.
+- Every word and number of a page must also be found by `pdftotext`, which reads the files in its own way. If one
+  is not, there is no page. `SEEN` lists the few places where `pdftotext` is the one that errs, each compared
+  with the image of the page.
+- Some files name a character wrongly, such as a dot that is stored as a space. `_GLYPHS` in `pdf_text.py` holds
+  the right names, taken from other files with the same font.
+- The list does not say which orders are in force. "בוטל" is shown only where the ministry wrote מבוטל.

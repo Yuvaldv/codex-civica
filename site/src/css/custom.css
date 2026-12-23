@@ -227,9 +227,13 @@ html[dir='rtl'] .markdown ul {
   background: var(--ifm-background-surface-color);
 }
 
-/* Two closed sections: the first stays above the second, not behind it. */
+/* Several closed sections: each stays above the ones after it, not behind them. */
 .law-list__section:not([open]):has(~ .law-list__section:not([open])) {
   bottom: calc(3.5rem - 0.5rem);
+}
+
+.law-list__section:not([open]):has(~ .law-list__section:not([open]) ~ .law-list__section:not([open])) {
+  bottom: calc(7rem - 0.5rem);
 }
 
 .law-list__section:not([open]) {

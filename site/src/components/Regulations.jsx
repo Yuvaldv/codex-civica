@@ -35,3 +35,12 @@ export function BylawOf({authority, authorityQuery, authorityType, district, asO
     </div>
   );
 }
+
+export function ExtensionOrder() {
+  return (
+    <div className={styles.enabledBy} role="note" dir="rtl">
+      <strong>צו הרחבה</strong> מכוח <Link to="/laws/israel/2000459">חוק הסכמים קיבוציים</Link>.
+      {' '}הנוסח כפי שפורסם, בלי תיקונים מאוחרים. לא נבדק אם הוא בתוקף היום.
+    </div>
+  );
+}

@@ -1,12 +1,12 @@
 #!/usr/bin/env node
-// Writes src/generated/: lawIndex.json, regulationIndex.json and municipalIndex.json (one entry per page, for the lists
-// and search by name) and upcoming.json.
+// Writes src/generated/: lawIndex.json, regulationIndex.json, municipalIndex.json and extensionOrderIndex.json (one entry
+// per text, for the lists and search by name) and upcoming.json.
 'use strict';
 
 const fs = require('fs');
 const path = require('path');
 const matter = require('gray-matter');
-const {describeLaw, describeRegulation, describeBylaw} = require('./law-meta');
+const {describeLaw, describeRegulation, describeBylaw, describeExtensionOrder} = require('./law-meta');
 const {futureStart} = require('./future-notes');
 
 const SOURCES = {israel: '../../laws/israel', england: '../../laws/uk/england'};
@@ -87,10 +87,27 @@ for (const file of fs.readdirSync(municipalDir).sort()) {
 }
 municipal.laws.sort((a, b) => a[1].localeCompare(b[1], 'he'));
 
+const orders = [];
+const ordersDir = path.resolve(__dirname, '../../extension-orders/israel');
+const addOrder = (id, data, url) => {
+  const {name, year, subjects, ended} = describeExtensionOrder(data);
+  orders.push({
+    id, country: 'israel', collection: 'extension-orders', name, year, category: subjects,
+    ...(ended && {ended: ended.label}), ...(url && {url}),
+  });
+};
+for (const file of fs.readdirSync(ordersDir)) {
+  if (!file.endsWith('.md') || file === 'index.md' || file === 'page.md') continue;
+  addOrder(file.slice(0, -3), matter(fs.readFileSync(path.join(ordersDir, file), 'utf8')).data);
+}
+for (const order of JSON.parse(fs.readFileSync(path.join(ordersDir, 'without-text.json'), 'utf8'))) addOrder(order.id, order, order.url);
+orders.sort((a, b) => (b.year ?? 0) - (a.year ?? 0) || a.name.localeCompare(b.name, 'he'));
+
 upcoming.sort((a, b) => a.day.localeCompare(b.day) || a.name.localeCompare(b.name, 'he'));
 fs.mkdirSync(OUT, {recursive: true});
 fs.writeFileSync(path.join(OUT, 'lawIndex.json'), JSON.stringify(laws));
 fs.writeFileSync(path.join(OUT, 'regulationIndex.json'), JSON.stringify(compact));
 fs.writeFileSync(path.join(OUT, 'municipalIndex.json'), JSON.stringify(municipal));
+fs.writeFileSync(path.join(OUT, 'extensionOrderIndex.json'), JSON.stringify(orders));
 fs.writeFileSync(path.join(OUT, 'upcoming.json'), JSON.stringify(upcoming));
-console.log(`[generate-law-index] ${laws.length} laws, ${regulations.length} regulations, ${municipal.laws.length} bylaws, ${upcoming.length} upcoming entries`);
+console.log(`[generate-law-index] ${laws.length} laws, ${regulations.length} regulations, ${municipal.laws.length} bylaws, ${orders.length} extension orders, ${upcoming.length} upcoming entries`);

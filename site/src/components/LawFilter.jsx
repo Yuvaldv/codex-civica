@@ -174,7 +174,7 @@ export default function LawFilter({load, fields, suggest, example, one, many, de
             {found.slice(0, shown).map(law => (
               <li key={law.id}>
                 <Link to={lawPath(law)}>{law.name}</Link> <LawBadge law={law} />
-                <small>{details.map(key => law[key]).filter(Boolean).join(' · ')}</small>
+                <small>{details.flatMap(key => law[key]).filter(Boolean).join(' · ')}</small>
               </li>
             ))}
           </ul>

@@ -60,6 +60,18 @@ export function MinistryAttribution({sourceUrl, sourceName}) {
   );
 }
 
+export function FileAttribution({sourceUrl, sourceName}) {
+  return (
+    <div className={styles.oglAttribution} dir="rtl">
+      <p>
+        הנוסח מתוך <a href={sourceUrl} target="_blank" rel="noopener noreferrer">הקובץ הרשמי</a> ({sourceName}).
+        הטקסט הומר למבנה של Codex Civica.
+      </p>
+      <p>זהו אינו נוסח רשמי. הנוסח המחייב הוא זה שפורסם ברשומות.</p>
+    </div>
+  );
+}
+
 export function WikisourceAttribution({sourceUrl, sourceName, revision, revised}) {
   return (
     <div className={styles.oglAttribution} dir="rtl">

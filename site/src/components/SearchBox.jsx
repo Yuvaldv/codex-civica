@@ -2,7 +2,7 @@ import React, {useEffect, useId, useState} from 'react';
 import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import {useHistory} from '@docusaurus/router';
-import {findByName, lawPath, loadReadyLaws, loadMunicipal, loadRegulations} from '../lawIndex';
+import {findByName, lawPath, loadExtensionOrders, loadReadyLaws, loadMunicipal, loadRegulations} from '../lawIndex';
 import styles from './search.module.css';
 
 // Suggests laws by name while typing; Enter searches inside the laws as well.
@@ -10,6 +10,7 @@ export default function SearchBox({initial = '', className = '', autoFocus = fal
   const [query, setQuery] = useState(initial);
   const [laws, setLaws] = useState([]);
   const [regulations, setRegulations] = useState([]);
+  const [orders, setOrders] = useState([]);
   const [municipal, setMunicipal] = useState([]);
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(-1);
@@ -19,13 +20,14 @@ export default function SearchBox({initial = '', className = '', autoFocus = fal
 
   useEffect(() => setQuery(initial), [initial]);
 
-  const matches = open ? [...findByName(laws, query), ...findByName(regulations, query), ...findByName(municipal, query)].slice(0, 8) : [];
+  const matches = open ? [laws, regulations, orders, municipal].flatMap(list => findByName(list, query)).slice(0, 8) : [];
   const shown = open && query.trim() !== '';
 
   const go = path => {
     setOpen(false);
     setActive(-1);
-    history.push(base + path.replace(/^\//, ''));
+    if (/^https:/.test(path)) window.open(path, '_blank', 'noopener');
+    else history.push(base + path.replace(/^\//, ''));
   };
   const submit = e => {
     e.preventDefault();
@@ -59,7 +61,7 @@ export default function SearchBox({initial = '', className = '', autoFocus = fal
         autoFocus={autoFocus}
         className={styles.input}
         value={query}
-        onFocus={() => { loadReadyLaws().then(setLaws); loadRegulations().then(setRegulations); loadMunicipal().then(setMunicipal); setOpen(true); }}
+        onFocus={() => { loadReadyLaws().then(setLaws); loadRegulations().then(setRegulations); loadExtensionOrders().then(setOrders); loadMunicipal().then(setMunicipal); setOpen(true); }}
         onChange={e => { setQuery(e.target.value); setOpen(true); setActive(-1); }}
         onKeyDown={onKeyDown}
       />
