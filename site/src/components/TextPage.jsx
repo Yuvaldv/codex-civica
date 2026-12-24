@@ -4,6 +4,7 @@ import Link from '@docusaurus/Link';
 import {PageMetadata} from '@docusaurus/theme-common';
 import {useLocation} from '@docusaurus/router';
 import DocBreadcrumbs from '@theme/DocBreadcrumbs';
+import NotFoundContent from '@theme/NotFound/Content';
 import {countryForPath} from '../countryConfig';
 import {EndedBadge, EndedNotice, LawBadge, NotYetBadge} from './ForceStatus';
 import {Bubble, Bubbles, FileAttribution, MinistryAttribution, WikisourceAttribution} from './LawPage';
@@ -94,13 +95,19 @@ PAGES.treaty = {
 };
 
 const PARTS = ['page-top', 'page-text', 'page-bottom'];
-const MOULD = {name: mark('name'), description: mark('description'), jsonLd: mark('jsonLd')};
+const MOULD = {id: mark('id'), name: mark('name'), description: mark('description'), jsonLd: mark('jsonLd')};
 
-function read() {
+const idIn = pathname => pathname.replace(/\/$/, '').split('/').pop().replace(/\.html$/, '');
+
+/** The text at this address, or null when the document in the browser is not its file. */
+function read(pathname) {
   if (typeof document === 'undefined') return MOULD;
-  const data = document.getElementById('page-data');
-  return data && {
-    ...JSON.parse(data.textContent),
+  const element = document.getElementById('page-data');
+  const data = element && JSON.parse(element.textContent);
+  // After a click on a link, the text that was open before may still be in the document.
+  if (data?.id !== idIn(pathname)) return null;
+  return {
+    ...data,
     parts: Object.fromEntries(PARTS.map(id => [id, document.getElementById(id).innerHTML])),
     jsonLd: [...document.querySelectorAll('script[type="application/ld+json"]')]
       .map(script => script.textContent).find(text => text.includes('"@type":"Legislation"')),
@@ -112,18 +119,41 @@ const Part = ({id, page, children}) => (page.parts
   ? <div id={id} dangerouslySetInnerHTML={{__html: page.parts[id]}} />
   : <div id={id}>{children}</div>);
 
+const LOADING = 'text-page-loading';
+
+/** Loads the page's own file, once: an address that has no file would be loaded for ever. */
+function loadFile(pathname) {
+  try {
+    if (sessionStorage.getItem(LOADING) === pathname) return false;
+    sessionStorage.setItem(LOADING, pathname);
+  } catch {
+    return false;
+  }
+  window.location.reload();
+  return true;
+}
+
+// All the texts of a collection share one route, so the key is what makes a new page of each.
 export default function TextPage({type}) {
-  const [page] = useState(read);
   const {pathname} = useLocation();
+  return <Text key={pathname} type={type} pathname={pathname} />;
+}
+
+function Text({type, pathname}) {
+  const [page] = useState(() => read(pathname));
+  const [missing, setMissing] = useState(false);
   const text = useRef(null);
   useEffect(() => {
-    // Reached without loading the page's own file: load it.
-    if (!page) window.location.reload();
+    if (!page) {
+      if (!loadFile(pathname)) setMissing(true);
+      return;
+    }
+    try { sessionStorage.removeItem(LOADING); } catch {}
     // The page was written earlier; a provision may have started since.
     const today = new Date().toISOString().slice(0, 10);
     text.current?.querySelectorAll('[data-from]').forEach(badge => { if (badge.dataset.from <= today) badge.remove(); });
-  }, [page]);
-  if (!page) return null;
+  }, [page, pathname]);
+  if (!page) return missing ? <NotFoundContent /> : null;
 
   const {Top, Bottom} = PAGES[type];
   const {lang, dir, locale} = countryForPath(pathname);
@@ -143,7 +173,7 @@ export default function TextPage({type}) {
       </div>
       <Part id="page-bottom" page={page}><Bottom /></Part>
       <script type="application/json" id="page-data"
-        dangerouslySetInnerHTML={{__html: page.parts ? JSON.stringify({name: page.name, description: page.description}) : mark('data')}} />
+        dangerouslySetInnerHTML={{__html: page.parts ? JSON.stringify({id: page.id, name: page.name, description: page.description}) : mark('data')}} />
     </>
   );
 }
