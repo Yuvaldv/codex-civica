@@ -9,7 +9,7 @@ html[data-a11y-size='200'] { font-size: 200%; }
 /* The bar at the top has one line: its words grow less, so that all of them stay in it. */
 html[data-a11y-size] .navbar :is(.navbar__title, .navbar__link) { font-size: min(1rem, 20px); }
 @media (max-width: 996px) {
-  html[data-a11y-size] .navbar input { max-width: 42vw; height: 44px; font-size: min(1rem, 20px); }
+  html[data-a11y-size] .navbar input { height: 44px; font-size: min(1rem, 20px); }
 }
 
 html[data-a11y-spacing] main :is(p, li, td, h1, h2, h3, h4, small) {

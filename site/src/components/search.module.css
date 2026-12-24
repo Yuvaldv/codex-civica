@@ -73,7 +73,7 @@
 @media (max-width: 996px) {
   .navbarBox {
     position: static;
-    width: 9.5rem;
+    width: min(9.5rem, 42vw);
   }
 
   .navbarBox .suggestions {
