@@ -12,6 +12,19 @@ A country is either a draft or published. The switch is `ready` in `site/src/cou
 Today: Israel is published, England is a draft. Drafts are public to anyone who has the address, so nothing
 that must stay private belongs in one.
 
+## What every country gets
+
+- **An interface in its own language**: menu, filters, search, labels, notices, dates, accessibility menu, page titles
+  and descriptions. A country with several official languages is decided case by case.
+- **Its own collections**: laws, regulations and municipal law, and whatever else its legal system has. Israel, for
+  example, also has extension orders and treaties. A collection takes the name it has in that country, and one for
+  which no free and reliable source exists is left out, and the index page says so.
+- **Text verbatim**, in the original language, without translation or paraphrase.
+
+Today the words of the interface stand in Hebrew inside the components (`site/src`, `site/scripts`). Before the second
+country, move them to one file for each language, chosen by `lang` in `countries.json`, with no change to the pages of
+Israel; then a new country is a file of words and its collections.
+
 ## Stages
 
 1. **Source.** Official or reliable, machine-readable, and free to republish. Write down the licence, the
@@ -30,7 +43,8 @@ that must stay private belongs in one.
 - [ ] The laws in force are all there, or the index page says what is missing
 - [ ] Laws that are repealed or not yet in force are left out or labelled
 - [ ] Source, licence and "not an official version" are on every page
-- [ ] Interface, dates and text direction are in the country's language
+- [ ] Interface, dates and text direction are in the country's language, read by someone who speaks it
+- [ ] Laws, regulations, municipal law and the country's other collections are there, or the index page says which are not
 - [ ] A few pages compared by eye with the official text
 - [ ] Phone, dark mode, search and menu checked
 - [ ] The site stays under GitHub Pages' 1 GB
