@@ -1,7 +1,7 @@
 import React from 'react';
 import Link from '@docusaurus/Link';
-import {LawBadge} from './ForceStatus';
-import styles from './regulations.module.css';
+import {LawBadge} from '../../components/ForceStatus';
+import styles from '../../components/regulations.module.css';
 
 // On a regulation: what it is and, as children, which laws it was made under.
 export function EnabledBy({kind, asOf, children}) {

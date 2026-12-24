@@ -1,108 +1,18 @@
 import React, {useEffect, useRef, useState} from 'react';
 import Head from '@docusaurus/Head';
-import Link from '@docusaurus/Link';
 import {PageMetadata} from '@docusaurus/theme-common';
 import {useLocation} from '@docusaurus/router';
 import DocBreadcrumbs from '@theme/DocBreadcrumbs';
 import NotFoundContent from '@theme/NotFound/Content';
-import {countryForPath} from '../countryConfig';
-import {NotCompared} from './CrossCheck';
-import {EndedBadge, EndedNotice, LawBadge, NotYetBadge} from './ForceStatus';
-import {Bubble, Bubbles, FileAttribution, OriginalWarning, MinistryAttribution, WikisourceAttribution} from './LawPage';
-import {BylawOf, EnabledBy, ExtensionOrder, Treaty} from './Regulations';
+import {placeOf, useWords} from '../countryConfig';
+import {pageOf} from '../countries/pages';
+import {mark} from './mould';
+import styles from '../theme/DocItem/Content/styles.module.css';
 
 // The page of one text in a collection too large to compile text by text. It is rendered once, with
 // marks in place of the text, and scripts/text-pages.js writes a copy of it for each text; the marks
 // are described there. In the browser everything is read back from the page itself.
-const mark = name => `@@${name}@@`;
-const If = ({name, children}) => <>{`@@if ${name}@@`}{children}{`@@end ${name}@@`}</>;
-
-const PAGES = {
-  regulation: {
-    Top: () => (
-      <>
-        <Bubbles>
-          <Bubble>{mark('kind')}</Bubble>
-          <If name="year"><Bubble>{mark('year')}</Bubble></If>
-          <Bubble>{mark('category')}</Bubble>
-          <If name="ended"><EndedBadge label={mark('endedLabel')} /></If>
-          <If name="temporaryOnly"><LawBadge law={{temporary: true}} /></If>
-          <If name="consolidated"><NotCompared /></If>
-        </Bubbles>
-        <If name="warning"><OriginalWarning title={mark('warning')} note={mark('warningNote')} /></If>
-        <If name="repealed"><EndedNotice label="בוטל" /></If>
-        <If name="lapsed"><EndedNotice label="פקע" /></If>
-        <If name="endedOn"><EndedNotice label="פקע" on={mark('endedDay')} /></If>
-        <EnabledBy kind={mark('kind')} asOf={<If name="consolidated"> הנוסח כפי שהופיע במקור ביום {mark('updatedOn')}.</If>}>
-          <If name="enabled">
-            {' '}מכוח <ul>{'@@each enabling@@'}<li><Link to={`/laws/israel/${mark('item.id')}`}>{mark('item.name')}</Link></li>{'@@end enabling@@'}</ul>
-          </If>
-        </EnabledBy>
-        {'@@piece notYet@@'}<NotYetBadge from="9999-12-31" />{'@@end notYet@@'}
-      </>
-    ),
-    Bottom: () => <><If name="warning"><FileAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} /></If>
-      <If name="consolidated"><WikisourceAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')}
-      revision={mark('revision')} revised={mark('updatedOn')}>
-      {' '}לא השווינו את הנוסח לחוברות הרשמיות.
-      <If name="booklet">
-        {' '}הפרסום המקורי, בלי תיקונים מאוחרים:{' '}
-        <a href={mark('gazetteUrl')} target="_blank" rel="noopener noreferrer">חוברת {mark('booklet')}</a>.
-      </If>
-    </WikisourceAttribution></If></>,
-  },
-  municipal: {
-    Top: () => (
-      <>
-        <Bubbles>
-          <Bubble>{mark('authority')}</Bubble>
-          <If name="year"><Bubble>{mark('year')}</Bubble></If>
-          <Bubble>{mark('category')}</Bubble>
-          <If name="temporary"><LawBadge law={{temporary: true}} /></If>
-        </Bubbles>
-        <BylawOf authority={mark('authority')} authorityQuery={mark('authorityQuery')} authorityType={mark('authorityType')} district={mark('district')} asOf={mark('updatedOn')} />
-      </>
-    ),
-    Bottom: () => <MinistryAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} />,
-  },
-};
-
-PAGES['extension-order'] = {
-  Top: () => (
-    <>
-      <Bubbles>
-        <Bubble>{mark('kind')}</Bubble>
-        <If name="year"><Bubble>{mark('year')}</Bubble></If>
-        <Bubble>{mark('category')}</Bubble>
-        <If name="ended"><EndedBadge label={mark('endedLabel')} /></If>
-      </Bubbles>
-      <ExtensionOrder />
-    </>
-  ),
-  Bottom: () => <FileAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} />,
-};
-
-PAGES.treaty = {
-  Top: () => (
-    <>
-      <Bubbles>
-        <Bubble>{mark('kind')}<If name="number"> {mark('number')}</If></Bubble>
-        <If name="year"><Bubble>{mark('year')}</Bubble></If>
-        <If name="party"><Bubble>{mark('party')}</Bubble></If>
-        <If name="subject"><Bubble>{mark('subject')}</Bubble></If>
-      </Bubbles>
-      <Treaty
-        signed={<If name="signedDay"> נחתם ביום {mark('signedDay')}.</If>}
-        inForce={<If name="inForceDay"> נכנס לתוקף לגבי ישראל ביום {mark('inForceDay')}, לפי האינדקס של משרד המשפטים.</If>}
-      />
-    </>
-  ),
-  Bottom: () => (
-    <FileAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')}>
-      {' '}הנוסח בשפות האחרות, אם פורסם, נמצא בקובץ.
-    </FileAttribution>
-  ),
-};
+// What stands around the text is in ../countries.
 
 const PARTS = ['page-top', 'page-text', 'page-bottom'];
 const MOULD = {id: mark('id'), name: mark('name'), description: mark('description'), jsonLd: mark('jsonLd')};
@@ -144,15 +54,16 @@ function loadFile(pathname) {
 }
 
 // All the texts of a collection share one route, so the key is what makes a new page of each.
-export default function TextPage({type}) {
+export default function TextPage() {
   const {pathname} = useLocation();
-  return <Text key={pathname} type={type} pathname={pathname} />;
+  return <Text key={pathname} pathname={pathname} />;
 }
 
-function Text({type, pathname}) {
+function Text({pathname}) {
   const [page] = useState(() => read(pathname));
   const [missing, setMissing] = useState(false);
   const text = useRef(null);
+  const {notices} = useWords();
   useEffect(() => {
     if (!page) {
       if (!loadFile(pathname)) setMissing(true);
@@ -165,8 +76,9 @@ function Text({type, pathname}) {
   }, [page, pathname]);
   if (!page) return missing ? <NotFoundContent /> : null;
 
-  const {Top, Bottom} = PAGES[type];
-  const {lang, dir, locale} = countryForPath(pathname);
+  const place = placeOf(pathname);
+  const {Top, Bottom} = pageOf(place);
+  const {ready, lang, dir, locale} = place.country;
   return (
     <>
       <PageMetadata title={page.name} description={page.description} />
@@ -174,11 +86,17 @@ function Text({type, pathname}) {
         <html lang={lang} dir={dir} />
         <meta property="og:locale" content={locale} />
         <meta property="og:type" content="article" />
+        {!ready && <meta name="robots" content="noindex" />}
         <script type="application/ld+json">{page.jsonLd}</script>
       </Head>
       <DocBreadcrumbs metadata={{id: 'text', permalink: pathname, title: page.name}} />
+      {!ready && (
+        <div className={styles.originalTextWarning} role="note" dir={dir}>
+          <strong>{notices.draftTitle}</strong> {notices.draft}
+        </div>
+      )}
       <Part id="page-top" page={page}><Top /></Part>
-      <div className="law-consolidated" data-pagefind-filter={`type:${type}`} data-pagefind-body="" ref={text}>
+      <div className="law-consolidated" data-pagefind-filter={`type:${place.collection.type}`} data-pagefind-body={ready ? '' : undefined} ref={text}>
         <div className="markdown" id="page-text" dangerouslySetInnerHTML={{__html: page.parts?.['page-text'] ?? mark('html')}} />
       </div>
       <Part id="page-bottom" page={page}><Bottom /></Part>

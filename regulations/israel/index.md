@@ -7,7 +7,7 @@ hide_table_of_contents: true
 slug: /
 ---
 
-import RegulationIndex from '@site/src/components/RegulationIndex';
+import CollectionIndex from '@site/src/components/CollectionIndex';
 
 חוק נחקק בכנסת. תקנות, צווים וכללים נקבעים בידי שר או רשות אחרת שהחוק הסמיך, ומפרטים איך החוק פועל. בראש כל דף כתוב מכוח איזה חוק הם נקבעו, ובדף של כל חוק מופיעות התקנות שלפיו.
 
@@ -17,4 +17,4 @@ import RegulationIndex from '@site/src/components/RegulationIndex';
 
 **הנוסח לא הוצלב מול הפרסום הרשמי,** שנמצא רק באתר הרשומות. ארבעה צווים לקוחים מהקבצים של המשרדים עצמם, ומופיעה בהם אזהרה שהנוסח אינו מעודכן: [צו יבוא חופשי](/regulations/israel/free-import-order-2014), [צו ייבוא אישי](/regulations/israel/personal-import-order-2019), [שכר טרחה לפי חוק הטבות לניצולי שואה](/regulations/israel/holocaust-survivors-lawyer-fees-2008) ו[קביעת דואר ישראל כרשות ציבורית](/regulations/israel/israel-post-public-authority-2012).
 
-<RegulationIndex />
+<CollectionIndex />

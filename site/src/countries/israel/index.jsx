@@ -1,0 +1,110 @@
+import React from 'react';
+import Link from '@docusaurus/Link';
+import {EndedBadge, EndedNotice, LawBadge, NotYetBadge} from '../../components/ForceStatus';
+import {Bubble, Bubbles} from '../../components/LawPage';
+import {If, mark} from '../../components/mould';
+import {CrossCheck, CrossCheckBubble, NotCompared} from './CrossCheck';
+import {ConsolidatedAttribution, FileAttribution, MinistryAttribution, OriginalTextWarning, OriginalWarning, PendingAmendments, WikisourceAttribution} from './Notices';
+import {BylawOf, EnabledBy, ExtensionOrder, RegulationsOfLaw, Treaty} from './Regulations';
+
+// What stands around the text on the pages of Israel; see ../pages.jsx.
+export default {
+  laws: {
+    Labels: ({frontMatter}) => frontMatter.crosscheck !== undefined && <CrossCheckBubble result={frontMatter.crosscheck} />,
+    Top: ({frontMatter}) => (
+      <>
+        {frontMatter.regulations && <RegulationsOfLaw regulations={frontMatter.regulations} />}
+        <OriginalTextWarning frontMatter={frontMatter} />
+        <PendingAmendments frontMatter={frontMatter} />
+      </>
+    ),
+    Bottom: ({frontMatter}) => (
+      <>
+        {frontMatter.crosscheck !== undefined && <CrossCheck result={frontMatter.crosscheck} />}
+        <ConsolidatedAttribution frontMatter={frontMatter} />
+      </>
+    ),
+  },
+  regulations: {
+    Top: () => (
+      <>
+        <Bubbles>
+          <Bubble>{mark('kind')}</Bubble>
+          <If name="year"><Bubble>{mark('year')}</Bubble></If>
+          <Bubble>{mark('category')}</Bubble>
+          <If name="ended"><EndedBadge label={mark('endedLabel')} /></If>
+          <If name="temporaryOnly"><LawBadge law={{temporary: true}} /></If>
+          <If name="consolidated"><NotCompared /></If>
+        </Bubbles>
+        <If name="warning"><OriginalWarning title={mark('warning')} note={mark('warningNote')} /></If>
+        <If name="repealed"><EndedNotice kind="repealed" /></If>
+        <If name="lapsed"><EndedNotice kind="expired" /></If>
+        <If name="endedOn"><EndedNotice kind="expired" on={mark('endedDay')} /></If>
+        <EnabledBy kind={mark('kind')} asOf={<If name="consolidated"> הנוסח כפי שהופיע במקור ביום {mark('updatedOn')}.</If>}>
+          <If name="enabled">
+            {' '}מכוח <ul>{'@@each enabling@@'}<li><Link to={`/laws/israel/${mark('item.id')}`}>{mark('item.name')}</Link></li>{'@@end enabling@@'}</ul>
+          </If>
+        </EnabledBy>
+        {'@@piece notYet@@'}<NotYetBadge from="9999-12-31" />{'@@end notYet@@'}
+      </>
+    ),
+    Bottom: () => <><If name="warning"><FileAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} /></If>
+      <If name="consolidated"><WikisourceAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')}
+      revision={mark('revision')} revised={mark('updatedOn')}>
+      {' '}לא השווינו את הנוסח לחוברות הרשמיות.
+      <If name="booklet">
+        {' '}הפרסום המקורי, בלי תיקונים מאוחרים:{' '}
+        <a href={mark('gazetteUrl')} target="_blank" rel="noopener noreferrer">חוברת {mark('booklet')}</a>.
+      </If>
+    </WikisourceAttribution></If></>,
+  },
+  municipal: {
+    Top: () => (
+      <>
+        <Bubbles>
+          <Bubble>{mark('authority')}</Bubble>
+          <If name="year"><Bubble>{mark('year')}</Bubble></If>
+          <Bubble>{mark('category')}</Bubble>
+          <If name="temporary"><LawBadge law={{temporary: true}} /></If>
+        </Bubbles>
+        <BylawOf authority={mark('authority')} authorityQuery={mark('authorityQuery')} authorityType={mark('authorityType')} district={mark('district')} asOf={mark('updatedOn')} />
+      </>
+    ),
+    Bottom: () => <MinistryAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} />,
+  },
+  'extension-orders': {
+    Top: () => (
+      <>
+        <Bubbles>
+          <Bubble>{mark('kind')}</Bubble>
+          <If name="year"><Bubble>{mark('year')}</Bubble></If>
+          <Bubble>{mark('category')}</Bubble>
+          <If name="ended"><EndedBadge label={mark('endedLabel')} /></If>
+        </Bubbles>
+        <ExtensionOrder />
+      </>
+    ),
+    Bottom: () => <FileAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} />,
+  },
+  treaties: {
+    Top: () => (
+      <>
+        <Bubbles>
+          <Bubble>{mark('kind')}<If name="number"> {mark('number')}</If></Bubble>
+          <If name="year"><Bubble>{mark('year')}</Bubble></If>
+          <If name="party"><Bubble>{mark('party')}</Bubble></If>
+          <If name="subject"><Bubble>{mark('subject')}</Bubble></If>
+        </Bubbles>
+        <Treaty
+          signed={<If name="signedDay"> נחתם ביום {mark('signedDay')}.</If>}
+          inForce={<If name="inForceDay"> נכנס לתוקף לגבי ישראל ביום {mark('inForceDay')}, לפי האינדקס של משרד המשפטים.</If>}
+        />
+      </>
+    ),
+    Bottom: () => (
+      <FileAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')}>
+        {' '}הנוסח בשפות האחרות, אם פורסם, נמצא בקובץ.
+      </FileAttribution>
+    ),
+  },
+};

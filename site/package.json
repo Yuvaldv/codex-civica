@@ -5,7 +5,7 @@
   "scripts": {
     "docusaurus": "docusaurus",
     "start": "docusaurus start",
-    "prebuild": "node scripts/generate-law-index.js",
+    "prebuild": "node scripts/check-words.js && node scripts/generate-law-index.js",
     "build": "docusaurus build",
     "swizzle": "docusaurus swizzle",
     "deploy": "docusaurus deploy",
@@ -14,8 +14,8 @@
     "write-translations": "docusaurus write-translations",
     "write-heading-ids": "docusaurus write-heading-ids",
     "typecheck": "tsc",
-    "prestart": "node scripts/generate-law-index.js",
-    "postbuild": "pagefind --site build --glob \"{laws,regulations,municipal,extension-orders,treaties}/*/*.html\" --force-language he"
+    "prestart": "node scripts/check-words.js && node scripts/generate-law-index.js",
+    "postbuild": "node scripts/search-index.js"
   },
   "dependencies": {
     "@docusaurus/core": "3.10.1",

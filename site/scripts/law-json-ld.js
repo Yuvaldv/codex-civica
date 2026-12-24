@@ -21,15 +21,13 @@ module.exports = function lawJsonLd({law, frontMatter, country, id, url}) {
       : {'@type': 'Country', name: country.jsonLdCountryName},
     legislationLegalForce: law.ended ? 'https://schema.org/NotInForce' : law.notYet
       ? `https://schema.org/${law.notYet.partly ? 'PartiallyInForce' : 'NotInForce'}`
-      : law.status === 'תקף' ? 'https://schema.org/InForce' : undefined,
+      : law.force === 'in' ? 'https://schema.org/InForce' : undefined,
     about: law.category || undefined,
     dateModified: day(source_revised_at),
     isBasedOn: source_url,
     license: source_licence === 'CC BY-SA 4.0'
       ? 'https://creativecommons.org/licenses/by-sa/4.0/'
-      : country.key === 'england'
-        ? 'https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/'
-        : undefined,
+      : country.licenceUrl,
     isAccessibleForFree: true,
     inLanguage: country.lang,
     url,

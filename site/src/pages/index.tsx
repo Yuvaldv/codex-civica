@@ -4,7 +4,7 @@ import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Head from '@docusaurus/Head';
 import Layout from '@theme/Layout';
 import SearchBox from '../components/SearchBox';
-import COUNTRIES from '../countries.json';
+import {READY} from '../countryConfig';
 import styles from './index.module.css';
 
 export default function Home(): ReactNode {
@@ -20,7 +20,7 @@ export default function Home(): ReactNode {
             '@type': 'WebSite',
             name: siteConfig.title,
             url: siteConfig.url + siteConfig.baseUrl,
-            inLanguage: ['he', 'en'],
+            inLanguage: [...new Set([...READY.map(({lang}) => lang), 'en'])],
           })}
         </script>
       </Head>
@@ -33,8 +33,8 @@ export default function Home(): ReactNode {
           <div className={styles.pickSection}>
             <h2 className={styles.pickTitle}>Pick a country</h2>
             <div className={styles.countryGrid}>
-              {COUNTRIES.filter(country => country.ready).map(({key, pathPrefix, flag, label}) => (
-                <Link key={key} className={styles.countryCard} to={pathPrefix.slice(0, -1)}>
+              {READY.map(({key, collections, flag, label}) => (
+                <Link key={key} className={styles.countryCard} to={`/${collections.laws.path}`}>
                   <span className={styles.countryFlag}>{flag}</span>
                   <span className={styles.countryName}>{label}</span>
                 </Link>

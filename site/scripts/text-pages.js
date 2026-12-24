@@ -12,22 +12,19 @@
 const fs = require('fs');
 const path = require('path');
 const matter = require('gray-matter');
-const {describeBylaw, describeExtensionOrder, describeRegulation, describeTreaty} = require('./law-meta');
 const {futureStart} = require('./future-notes');
 const lawJsonLd = require('./law-json-ld');
-const COUNTRIES = require('../src/countries.json');
+const COUNTRIES = require('../src/countries');
 
 const ROOT = path.resolve(__dirname, '../..');
-const COLLECTIONS = [
-  {folder: 'regulations/israel', country: 'israel', describe: describeRegulation},
-  {folder: 'municipal/israel', country: 'israel', describe: describeBylaw},
-  {folder: 'extension-orders/israel', country: 'israel', describe: describeExtensionOrder},
-  {folder: 'treaties/israel', country: 'israel', describe: describeTreaty},
-];
+// The collections whose pages are written here: those with `mould` in src/countries/<country>.json.
+const COLLECTIONS = COUNTRIES.flatMap(country => Object.entries(country.collections)
+  .filter(([, collection]) => collection.mould)
+  .map(([name, {path: folder, files}]) => ({folder, files: files ?? folder, country, ...require(`./countries/${country.key}`)[name]})));
 
 const escapeHtml = text => text.replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#x27;'}[c]));
 const inScript = value => JSON.stringify(value).replace(/</g, '\\u003c');
-const hebrewDay = value => new Date(value).toLocaleDateString('he-IL', {timeZone: 'UTC'});
+const dayIn = ({locale}) => value => (value ? new Date(value).toLocaleDateString(locale.replace('_', '-'), {timeZone: 'UTC'}) : null);
 
 const idsIn = folder => fs.readdirSync(path.join(ROOT, folder))
   .filter(f => f.endsWith('.md') && f !== 'index.md' && f !== 'page.md').map(f => f.slice(0, -3));
@@ -35,7 +32,7 @@ const idsIn = folder => fs.readdirSync(path.join(ROOT, folder))
 /** The addresses that a built route such as …/regulations/israel/:id stands for; null for other routes. */
 function pagesOf(url) {
   const collection = COLLECTIONS.find(c => url.endsWith(`/${c.folder}/:id`));
-  return collection ? idsIn(collection.folder).map(id => url.replace(':id', id)) : null;
+  return collection ? idsIn(collection.files).map(id => url.replace(':id', id)) : null;
 }
 
 // ─── The page ───────────────────────────────────────────────────────────────
@@ -107,32 +104,8 @@ async function markdown() {
 
 /** Links between the files of the repository -> links between the pages of the site. */
 const siteLinks = (html, baseUrl, folder) => html
-  .replace(/href="\.\.\/\.\.\/((?:laws|regulations)\/israel\/\d+)\.md/g, `href="${baseUrl}$1`)
-  .replace(/href="\.\/(\d+)\.md/g, `href="${baseUrl}${folder}/$1`);
-
-// The search of the official gazette. It also finds numbers that contain the one asked for, so 29 finds
-// 12529 as well; the years around the publication leave only the right booklet.
-const GAZETTE = 'https://www.gov.il/he/departments/dynamiccollectors/gazette-official?skip=0';
-function gazetteUrl({gazette_booklet: booklet, publication_date: published}) {
-  if (!booklet) return GAZETTE;
-  const year = new Date(published).getUTCFullYear();
-  return `${GAZETTE}&FolderType=3&BookletNum=${booklet}&PublishDate_from=${year - 1}-01-01&PublishDate_to=${year + 1}-12-31`;
-}
-
-const OMITTED = /\((?:הטופס|הטפסים|התרשים|התרשימים|המפה|המפות)(?: הושמט[הו]?)\)/;
-const FORM = /^\s*- טופס (?:מס' ?)?[\dא-ת][^\s:.]{0,8}(?:\s*[:.]|\s+[-–]|\s*<|\s*$)/;
-
-/** Adds a link to the booklet after each form that the source names and leaves out. */
-function linkForms(markdown, data) {
-  if (!data.gazette_booklet) return markdown;
-  const link = ` <small class="site-note" data-pagefind-ignore>[לחוברת המקורית ברשומות](${gazetteUrl(data)})</small>`;
-  const lines = markdown.split('\n');
-  const next = i => lines.slice(i + 1).find(line => line.trim()) ?? '';
-  return lines.map((line, i) => {
-    const bare = FORM.test(line) && !/בוטל|נמחק/.test(line) && (/^(?:---|## |$)/.test(next(i)) || FORM.test(next(i)));
-    return bare || OMITTED.test(line) ? line + link : line;
-  }).join('\n');
-}
+  .replace(/href="\.\.\/\.\.\/((?:laws|regulations)\/[a-z-]+\/[\w-]+)\.md/g, `href="${baseUrl}$1`)
+  .replace(/href="\.\/([\w-]+)\.md/g, `href="${baseUrl}${folder}/$1`);
 
 /** Marks the notes on provisions that start on a later day; see future-notes.js. */
 const futureNotes = (html, badge) => html.replace(/<small>([\s\S]*?)<\/small>/g, (note, inner) => {
@@ -147,34 +120,34 @@ module.exports = function textPages({siteConfig, baseUrl}) {
     name: 'text-pages',
     async postBuild({outDir}) {
       const toHtml = await markdown();
-      const names = new Map(JSON.parse(fs.readFileSync(path.resolve(__dirname, '../src/generated/lawIndex.json'), 'utf8'))
-        .map(({id, name}) => [id, name]));
-      for (const {folder, country, describe} of COLLECTIONS) {
+      for (const {folder, files, country, describe, editText, values} of COLLECTIONS) {
+        const day = dayIn(country);
+        const {lists} = require('./generate-law-index');
+        const names = new Map(lists(country).laws.map(({id, name}) => [id, name]));
         const mouldFile = path.join(outDir, folder, ':id.html');
         const {root, pieces} = cut(fs.readFileSync(mouldFile, 'utf8'));
         fs.unlinkSync(mouldFile);
-        for (const id of idsIn(folder)) {
-          const {data, content} = matter(fs.readFileSync(path.join(ROOT, folder, `${id}.md`), 'utf8'));
+        for (const id of idsIn(files)) {
+          const {data, content} = matter(fs.readFileSync(path.join(ROOT, files, `${id}.md`), 'utf8'));
           const law = describe(data, content);
+          const {ended} = law;
           const enabling = (law.enabling ?? []).filter(i => names.has(i)).map(i => ({id: i, name: names.get(i)}));
-          const text = siteLinks(toHtml(linkForms(content, data)), baseUrl, folder);
+          const text = siteLinks(toHtml(editText ? editText(content, data) : content), baseUrl, folder);
+          const blank = Object.fromEntries(['kind', 'category', 'status', 'notYet', 'temporary'].map(key => [key, null]));
           fs.writeFileSync(path.join(outDir, folder, `${id}.html`), fill(root, {
-            ...law, id, enabling, enabled: enabling.length > 0,
-            endedLabel: law.ended?.label, endedOn: law.ended?.on, repealed: law.ended?.label === 'בוטל',
-            lapsed: law.ended?.label === 'פקע' && !law.ended.on,
-            endedDay: law.ended?.on ? hebrewDay(law.ended.on) : null,
-            authorityQuery: encodeURIComponent(law.authority ?? ''),
-            temporaryOnly: law.temporary && !law.ended,
+            ...blank, ...law, id, enabling, enabled: enabling.length > 0,
+            endedLabel: ended?.label, endedOn: ended?.on, endedDay: day(ended?.on),
+            repealed: ended?.kind === 'repealed', lapsed: ended?.kind === 'expired' && !ended.on,
+            startsOn: day(law.notYet?.from), partly: law.notYet?.partly,
+            temporaryOnly: law.temporary && !ended,
             sourceUrl: data.source_url, sourceName: data.source_name, revision: data.source_revision ?? null,
-            updatedOn: data.source_revised_at ? hebrewDay(data.source_revised_at) : null,
-            consolidated: data.text_version === 'consolidated', warning: data.warning ?? null, warningNote: data.warning_note ?? null,
-            booklet: data.gazette_booklet ?? null, gazetteUrl: gazetteUrl(data),
+            licence: data.source_licence ?? null, licenceUrl: country.licenceUrl ?? null,
+            updatedOn: day(data.source_revised_at),
+            consolidated: data.text_version === 'consolidated',
+            ...values?.(data),
             html: pieces.notYet ? futureNotes(text, fill(pieces.notYet, {})) : text,
             data: inScript({id, name: law.name, description: law.description}),
-            jsonLd: inScript(lawJsonLd({
-              law, frontMatter: data, id, country: COUNTRIES.find(c => c.key === country),
-              url: `${siteConfig.url}${baseUrl}${folder}/${id}`,
-            })),
+            jsonLd: inScript(lawJsonLd({law, frontMatter: data, id, country, url: `${siteConfig.url}${baseUrl}${folder}/${id}`})),
           }));
         }
       }
@@ -186,4 +159,3 @@ module.exports.pagesOf = pagesOf;
 module.exports.cut = cut;
 module.exports.fill = fill;
 module.exports.markdown = markdown;
-module.exports.linkForms = linkForms;

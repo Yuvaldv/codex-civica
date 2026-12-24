@@ -1,8 +1,7 @@
 import React, {useEffect, useState} from 'react';
+import {countryOf, useCountry, useWords} from '../countryConfig';
+import {formatDay, say, wordsFor} from '../words';
 import styles from './forceStatus.module.css';
-
-// In the mould of TextPage.jsx a mark stands for the day.
-export const hebrewDay = day => day.startsWith('@@') ? day : day.split('-').map(Number).reverse().join('.');
 
 // The page is built once and read later, so the day is checked again in the browser.
 export function useNotYet(from) {
@@ -13,8 +12,13 @@ export function useNotYet(from) {
   return notYet;
 }
 
-export function NotYetBadge({from}) {
-  return useNotYet(from) ? <span className={styles.badge} data-pagefind-ignore="">טרם בתוקף</span> : null;
+const Badge = ({ended, children}) => (
+  <span className={ended ? `${styles.badge} ${styles.ended}` : styles.badge} data-pagefind-ignore="">{children}</span>
+);
+
+export function NotYetBadge({from, words}) {
+  const own = useWords();
+  return useNotYet(from) ? <Badge>{(words ?? own).status.notYet}</Badge> : null;
 }
 
 // Replaces <small> on a note such as "(החל מיום 27.1.2028):", see scripts/future-notes.js.
@@ -22,41 +26,43 @@ export function FutureNote({from, children}) {
   return <><NotYetBadge from={from} /> <small>{children}</small></>;
 }
 
+function Notice({ended, title, children}) {
+  return (
+    <div className={ended ? `${styles.notice} ${styles.ended}` : styles.notice} role="note" dir={useCountry()?.dir}>
+      <strong>{title}</strong>{' '}{children}
+    </div>
+  );
+}
+
 export function NotYetNotice({from, partly}) {
+  const country = useCountry();
+  const {notices} = useWords();
   if (!useNotYet(from)) return null;
   return (
-    <div className={styles.notice} role="note" dir="rtl">
-      <strong>חוק זה טרם נכנס לתוקף.</strong>{' '}
-      יום התחילה: {hebrewDay(from)}.
-      {partly && ' חלק מהסעיפים נכנסים לתוקף במועד אחר. הפירוט נמצא בסעיף התחילה של החוק.'}
-    </div>
+    <Notice title={notices.notYetTitle}>
+      {say(notices.notYet, {day: formatDay(from, country)})}{partly && ` ${notices.partly}`}
+    </Notice>
   );
 }
 
-export function EndedBadge({label}) {
-  return <span className={`${styles.badge} ${styles.ended}`} data-pagefind-ignore="">{label}</span>;
-}
+export const EndedBadge = ({label}) => <Badge ended>{label}</Badge>;
 
-export function EndedNotice({label, on, note}) {
-  if (!on && label !== 'Repealed') {
-    return (
-      <div className={`${styles.notice} ${styles.ended}`} role="note" dir="rtl">
-        <strong>{label === 'בוטל' ? 'בוטל.' : 'פקע.'}</strong>{' '}
-        {label === 'בוטל' ? 'במרשם הכנסת רשום שהנוסח הזה בוטל.' : 'לפי הערת העריכה במקור, תוקפו הסתיים.'}
-      </div>
-    );
-  }
-  if (!on) return <div className={`${styles.notice} ${styles.ended}`} role="note"><strong>This Act has been repealed.</strong></div>;
+/** kind: 'repealed' or 'expired', on the day `on` if it is known. */
+export function EndedNotice({kind, on, note}) {
+  const country = useCountry();
+  const {notices} = useWords();
   return (
-    <div className={`${styles.notice} ${styles.ended}`} role="note" dir="rtl">
-      <strong>פקע.</strong> לפי הנוסח וההארכות הידועות, תוקפו הסתיים ביום {hebrewDay(on)}.{note && ` ${note}`}
-    </div>
+    <Notice ended title={notices[`${kind}Title`]}>
+      {on ? say(notices.expiredOn, {day: formatDay(on, country)}) : notices[kind]}{note && ` ${note}`}
+    </Notice>
   );
 }
 
-// The mark next to a law's name in lists.
+// The mark next to a law's name in lists, which may be of another country than the page.
 export function LawBadge({law}) {
+  const own = useWords();
+  const words = law.country ? wordsFor(countryOf(law.country)) : own;
   if (law.ended) return <EndedBadge label={law.ended} />;
-  if (law.temporary) return <span className={styles.badge} data-pagefind-ignore="">הוראת שעה</span>;
-  return law.notYet ? <NotYetBadge from={law.notYet.from} /> : null;
+  if (law.temporary) return <Badge>{words.status.temporary}</Badge>;
+  return law.notYet ? <NotYetBadge from={law.notYet.from} words={words} /> : null;
 }

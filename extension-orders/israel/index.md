@@ -7,11 +7,11 @@ hide_table_of_contents: true
 slug: /
 ---
 
-import ExtensionOrderIndex from '@site/src/components/ExtensionOrderIndex';
+import CollectionIndex from '@site/src/components/CollectionIndex';
 
 הסכם קיבוצי חל רק על מי שהוא צד לו. בצו הרחבה שר העבודה מחיל הוראות מההסכם גם על עובדים ומעסיקים אחרים, בענף מסוים או בכל המשק. כך נקבעים למשל דמי הבראה, החזר נסיעות ופנסיה חובה.
 
-<ExtensionOrderIndex />
+<CollectionIndex />
 
 ## על האוסף
 

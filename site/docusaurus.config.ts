@@ -3,37 +3,32 @@ import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import fs from 'fs';
 import path from 'path';
-import {describeLaw} from './scripts/law-meta';
-import {fullRegulations} from './src/lawIndex';
-import COUNTRIES from './src/countries.json';
+import COUNTRIES from './src/countries';
 import crossLinks from './scripts/remark-cross-links';
 import textPages, {pagesOf} from './scripts/text-pages';
 import {EARLY as a11yEarly} from './src/a11ySettings';
 import singleH1 from './scripts/remark-single-h1';
 import {remarkFutureNotes} from './scripts/future-notes';
 
-// Written by scripts/generate-law-index.js before every build.
-type Entry = {id: string; name: string; enabling: string[]};
-const generated = (name: string) =>
-  JSON.parse(fs.readFileSync(path.join(__dirname, 'src/generated', `${name}.json`), 'utf8'));
-let regulations: Entry[] | undefined;
-const madeUnder = (id: string) =>
-  (regulations ||= fullRegulations(generated('regulationIndex')) as Entry[]).filter(r => r.enabling.includes(id));
+const ROOT = path.join(__dirname, '..');
 
-// How each law compared with the files of its official publications; see pipeline/israel/crosscheck.py.
-const crosschecks = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/crosscheck/israel.json'), 'utf8'));
-
-// The words that find each law in the search of the official gazette; see pipeline/israel/gazette_search.js.
-const gazette = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/gazette/israel.json'), 'utf8'));
+// Every collection of every country, with the folder of its files; see src/countries.
+const COLLECTIONS = COUNTRIES.flatMap(country => Object.entries(country.collections as Record<string, any>)
+  .map(([name, collection]) => ({
+    country, name, ...collection, files: collection.files ?? collection.path,
+    about: require(`./scripts/countries/${country.key}`)[name],
+  })));
+const collectionOfFile = (file: string) => COLLECTIONS.find(({files}) => path.dirname(file) === path.join(ROOT, files));
 
 const READY = COUNTRIES.filter(country => country.ready);
 const isDraft = (url: string) =>
-  COUNTRIES.some(({ready, pathPrefix}) => !ready && `${url}/`.includes(pathPrefix));
+  COLLECTIONS.some(({country, path: route}) => !country.ready && `${url}/`.includes(`/${route}/`));
 
 function textDate(url: string): string | null {
-  const [, folder, id] = url.match(/\/((?:laws|regulations|municipal)\/israel)\/(\d+)$/) ?? [];
-  if (!id) return null;
-  const text = fs.readFileSync(path.join(__dirname, '..', folder, `${id}.md`), 'utf8');
+  const collection = COLLECTIONS.find(({path: route}) => url.includes(`/${route}/`));
+  const file = collection && path.join(ROOT, collection.files, `${url.split('/').pop()}.md`);
+  if (!file || !fs.existsSync(file)) return null;
+  const text = fs.readFileSync(file, 'utf8');
   return text.match(/^source_revised_at: "(\d{4}-\d\d-\d\d)/m)?.[1] ?? null;
 }
 
@@ -52,6 +47,16 @@ function hebrewAsText() {
     },
   };
 }
+
+// The first collection belongs to the preset; each of the others is an instance of the plugin.
+const docsOf = ({files, path: route, mould}: any) => ({
+  path: `../${files}`,
+  routeBasePath: route,
+  ...(mould && {include: ['index.md', 'page.md']}), // the texts themselves: scripts/text-pages.js
+  sidebarPath: './sidebars.ts',
+  showLastUpdateTime: false,
+  beforeDefaultRemarkPlugins: [singleH1, remarkFutureNotes, crossLinks],
+});
 
 const config: Config = {
   title: 'Codex Civica',
@@ -81,22 +86,13 @@ const config: Config = {
         result.frontMatter.displayed_sidebar = 'lawsSidebar';
         return result;
       }
-      if (!filePath.includes(`${path.sep}laws${path.sep}`)) return result;
-      const law = describeLaw(filePath.includes(`${path.sep}israel${path.sep}`) ? 'israel' : 'england',
-        result.frontMatter, result.content);
+      const collection = collectionOfFile(filePath);
+      if (!collection) return result;
+      const law = collection.about.describe(result.frontMatter, result.content);
       Object.assign(result.frontMatter, {
         law, title: law.name, description: law.description, displayed_sidebar: 'lawsSidebar',
+        ...collection.about.page?.(path.basename(filePath, '.md')),
       });
-      if (filePath.includes(`${path.sep}israel${path.sep}`)) {
-        result.frontMatter.crosscheck = crosschecks[path.basename(filePath, '.md')] ?? null;
-        result.frontMatter.gazette = gazette[path.basename(filePath, '.md')] ?? null;
-      }
-      const made = filePath.includes(`${path.sep}israel${path.sep}`) ? madeUnder(path.basename(filePath, '.md')) : [];
-      if (made.length) {
-        // Only what the list shows: this goes into the script of the page.
-        result.frontMatter.regulations = made.map(({id, name, ended, temporary}: any) =>
-          ({id, name, ...(ended && {ended}), ...(temporary && {temporary})}));
-      }
       return result;
     },
     hooks: {
@@ -114,11 +110,7 @@ const config: Config = {
       'classic',
       {
         docs: {
-          path: '../laws/israel',
-          routeBasePath: 'laws/israel',
-          sidebarPath: './sidebars.ts',
-          showLastUpdateTime: false,
-          beforeDefaultRemarkPlugins: [singleH1, remarkFutureNotes, crossLinks],
+          ...docsOf(COLLECTIONS[0]),
         },
         blog: false,
         sitemap: {
@@ -139,65 +131,8 @@ const config: Config = {
   ],
 
   plugins: [
-    [
-      '@docusaurus/plugin-content-docs',
-      {
-        id: 'england',
-        path: '../laws/uk/england',
-        routeBasePath: 'laws/england',
-        sidebarPath: './sidebars.ts',
-        showLastUpdateTime: false,
-        beforeDefaultRemarkPlugins: [singleH1],
-      },
-    ],
-    [
-      '@docusaurus/plugin-content-docs',
-      {
-        id: 'israel-regulations',
-        path: '../regulations/israel',
-        include: ['index.md', 'page.md'], // the texts themselves: scripts/text-pages.js
-        routeBasePath: 'regulations/israel',
-        sidebarPath: './sidebars.ts',
-        showLastUpdateTime: false,
-        beforeDefaultRemarkPlugins: [singleH1],
-      },
-    ],
-    [
-      '@docusaurus/plugin-content-docs',
-      {
-        id: 'israel-municipal',
-        path: '../municipal/israel',
-        include: ['index.md', 'page.md'],
-        routeBasePath: 'municipal/israel',
-        sidebarPath: './sidebars.ts',
-        showLastUpdateTime: false,
-        beforeDefaultRemarkPlugins: [singleH1],
-      },
-    ],
-    [
-      '@docusaurus/plugin-content-docs',
-      {
-        id: 'israel-extension-orders',
-        path: '../extension-orders/israel',
-        include: ['index.md', 'page.md'],
-        routeBasePath: 'extension-orders/israel',
-        sidebarPath: './sidebars.ts',
-        showLastUpdateTime: false,
-        beforeDefaultRemarkPlugins: [singleH1],
-      },
-    ],
-    [
-      '@docusaurus/plugin-content-docs',
-      {
-        id: 'israel-treaties',
-        path: '../treaties/israel',
-        include: ['index.md', 'page.md'],
-        routeBasePath: 'treaties/israel',
-        sidebarPath: './sidebars.ts',
-        showLastUpdateTime: false,
-        beforeDefaultRemarkPlugins: [singleH1],
-      },
-    ],
+    ...COLLECTIONS.slice(1).map(collection =>
+      ['@docusaurus/plugin-content-docs', {id: `${collection.country.key}-${collection.name}`, ...docsOf(collection)}] as [string, any]),
     hebrewAsText,
     textPages,
     [
@@ -227,10 +162,10 @@ const config: Config = {
     navbar: {
       title: 'Codex Civica',
       items: [
-        ...READY.map(({pathPrefix, indexLabel, flag}) => ({
+        ...READY.map(({collections: {laws}, flag}) => ({
           type: 'html' as const,
           position: 'left' as const,
-          value: `<a href="/codex-civica${pathPrefix.slice(0, -1)}" class="navbar__link navbar-flag" title="${indexLabel}" aria-label="${indexLabel}">${flag}</a>`,
+          value: `<a href="/codex-civica/${laws.path}" class="navbar__link navbar-flag" title="${laws.indexLabel}" aria-label="${laws.indexLabel}">${flag}</a>`,
         })),
         {
           href: 'https://justsocial.io',

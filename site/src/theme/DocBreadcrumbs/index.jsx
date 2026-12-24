@@ -3,7 +3,7 @@ import Head from '@docusaurus/Head';
 import Link from '@docusaurus/Link';
 import {useDoc} from '@docusaurus/plugin-content-docs/client';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
-import {countryForPath, collectionOf} from '../../countryConfig';
+import {placeOf} from '../../countryConfig';
 
 export default function DocBreadcrumbsOfDoc(props) {
   const doc = useDoc();
@@ -12,11 +12,11 @@ export default function DocBreadcrumbsOfDoc(props) {
 
 function Trail({metadata}) {
   const {siteConfig} = useDocusaurusContext();
-  const country = countryForPath(metadata.permalink);
-  if (!country || metadata.id === 'index') return null;
+  const place = placeOf(metadata.permalink);
+  if (!place || metadata.id === 'index') return null;
 
-  const {pathPrefix, indexLabel} = country[collectionOf(metadata.permalink, country)] ?? country;
-  const root = pathPrefix.slice(0, -1);
+  const {path, indexLabel} = place.collection;
+  const root = `/${path}`;
   const trail = [
     {name: siteConfig.title, path: siteConfig.baseUrl},
     {name: indexLabel, path: siteConfig.baseUrl.replace(/\/$/, '') + root},

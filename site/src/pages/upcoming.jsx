@@ -2,10 +2,13 @@ import React, {useEffect, useState} from 'react';
 import Head from '@docusaurus/Head';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
-import {hebrewDay} from '../components/ForceStatus';
-import upcoming from '../generated/upcoming.json';
+import {countryOf} from '../countryConfig';
+import upcoming from '../generated/israel/upcoming.json';
+import {formatDay} from '../words';
 import styles from '../components/search.module.css';
 
+// A page of Israel only, linked from its menu: its sources say which provisions start later.
+const israel = countryOf('israel');
 const days = [...new Set(upcoming.map(u => u.day))];
 
 export default function Upcoming() {
@@ -25,7 +28,7 @@ export default function Upcoming() {
         </p>
         {days.filter(day => day > today).map(day => (
           <section key={day}>
-            <h2>{hebrewDay(day)}</h2>
+            <h2>{formatDay(day, israel)}</h2>
             <ul className={styles.results}>
               {upcoming.filter(u => u.day === day).map(({id, name, sections, partly}) => (
                 <li key={id + Boolean(sections)}>

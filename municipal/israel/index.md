@@ -7,11 +7,11 @@ hide_table_of_contents: true
 slug: /
 ---
 
-import MunicipalIndex from '@site/src/components/MunicipalIndex';
+import CollectionIndex from '@site/src/components/CollectionIndex';
 
 חוק עזר הוא חוק מקומי: עירייה או מועצה קובעת אותו, והוא חל רק בתחומה. כך נקבעים למשל כללי חניה, שילוט, רוכלות, החזקת בעלי חיים, והיטלי ביוב וסלילת רחובות.
 
-<MunicipalIndex />
+<CollectionIndex />
 
 ## על האוסף
 

@@ -1,0 +1,59 @@
+{
+  "dir": "ltr",
+  "status": {"notYet": "Not yet in force", "temporary": "Temporary", "repealed": "Repealed", "expired": "Expired"},
+  "notices": {
+    "notYetTitle": "This law is not yet in force.",
+    "notYet": "It starts on {day}.",
+    "partly": "Some of its provisions start on another day; see its commencement provision.",
+    "repealedTitle": "This law has been repealed.",
+    "repealed": "",
+    "expiredTitle": "Expired.",
+    "expired": "According to the source, it is no longer in force.",
+    "expiredOn": "According to the source, it ceased to have effect on {day}.",
+    "draftTitle": "Draft.",
+    "draft": "This country is still being prepared. Its laws may be missing or incomplete."
+  },
+  "source": {
+    "from": "Text from",
+    "asOf": "as of {day}.",
+    "licence": "Licence:",
+    "converted": "Converted to the layout of Codex Civica.",
+    "unofficial": "This is not an official version."
+  },
+  "list": {
+    "sortBy": "Sort by",
+    "sortListBy": "Sort {title} by",
+    "notFound": "Nothing found",
+    "none": "Unassigned",
+    "searchIn": "Search {many}",
+    "wordsOf": "Words of the name or subject",
+    "all": "All",
+    "loading": "Loading…",
+    "clear": "Clear filters",
+    "more": "More {many}"
+  },
+  "search": {
+    "box": "Search laws",
+    "suggestions": "Laws by name",
+    "inside": "Search for “{query}” inside the text",
+    "pageTitle": "Search laws",
+    "title": "Search laws",
+    "hint": "For an exact phrase, put it in quotation marks.",
+    "country": "Country",
+    "kinds": "Kind of document",
+    "byName": "{many} by name",
+    "failed": "The search inside the text did not load. Refresh the page to try again.",
+    "searching": "Searching…",
+    "nothing": "No text holds all of these words. Try fewer words.",
+    "moreResults": "More results"
+  },
+  "accessibility": {
+    "title": "Accessibility", "close": "Close", "reset": "Reset settings", "statement": "Accessibility policy",
+    "size": "Text size", "smaller": "Smaller text", "larger": "Larger text",
+    "spacing": "Spacing", "normal": "Normal", "wide": "Wide", "wider": "Wider",
+    "contrast": "Contrast", "none": "Normal", "dark": "Black background", "light": "White background",
+    "font": "Readable font", "links": "Highlight links", "headings": "Highlight headings", "gray": "Grayscale",
+    "cursor": "Large cursor", "still": "Stop motion", "ruler": "Reading ruler", "mask": "Reading window", "bold": "Bold text",
+    "read": "Read page aloud", "stop": "Stop reading", "readHint": "Select a passage to hear only that."
+  }
+}

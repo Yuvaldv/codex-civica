@@ -48,7 +48,7 @@ Pages are matched by the Knesset law id inside the source page, never by title.
   name that two laws share.
 
 Names, dates and subjects come from the Knesset register. Ministry names do not: the Knesset publishes
-only IDs, so `site/scripts/law-meta.js` infers the names and leaves unclear IDs out.
+only IDs, so `site/scripts/countries/israel.js` infers the names and leaves unclear IDs out.
 
 What is *not* checked: whether the source's editors consolidated an amendment correctly.
 
@@ -88,7 +88,7 @@ table with inconsistent merged cells or another slip in the source.
 - **Formulas** (TeX) become one line of text, `tex.py`; an unknown command stops the conversion.
 - **The official gazette.** `gazette_booklet` is the number of the booklet (קובץ התקנות) in the Knesset register: 3,428
   pages have one. The page links to that booklet in the Ministry of Justice's search, at the end and beside each
-  form that the source names and leaves out (`linkForms` in `site/scripts/text-pages.js`). The booklet has the original
+  form that the source names and leaves out (`linkForms` in `site/scripts/countries/israel.js`). The booklet has the original
   text, without later amendments; a form that was added or replaced later is in another booklet.
 - **Slips of the source**, such as an unclosed bracket or a tag inside a tag, are mended in `openlaw_parser._tidy`.
 - Laws and regulations link to each other's pages. Convert the regulations first, then the laws (`--all --offline`).

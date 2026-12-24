@@ -1,65 +1,39 @@
 import React, {useEffect, useMemo, useState} from 'react';
 import Link from '@docusaurus/Link';
 import {useLocation} from '@docusaurus/router';
-import {collectionOf, countryForPath} from '../countryConfig';
+import {placeOf} from '../countryConfig';
+import {say, wordsFor} from '../words';
 import {LawBadge} from './ForceStatus';
-import {
-  EXTENSION_ORDER_GROUPINGS, GROUPINGS, MUNICIPAL_GROUPINGS, REGULATION_GROUPINGS, TREATY_GROUPINGS, groupLaws, lawPath, loadExtensionOrders, loadLaws, loadMunicipal, loadRegulations, loadTreaties, matchText,
-} from '../lawIndex';
+import {groupLaws, lawPath, loadCollection, matchText} from '../lawIndex';
 
 // The sidebar. Its lists are loaded once and shared, instead of being repeated in every page.
 export default function LawList({onNavigate}) {
   const {pathname} = useLocation();
-  const country = countryForPath(pathname);
-  if (!country) return null;
+  const place = placeOf(pathname);
+  if (!place) return null;
 
-  const collection = collectionOf(pathname, country);
   const current = pathname.split('/').pop();
-  const own = laws => laws.filter(l => l.country === country.key);
-  const link = (to, text) => <Link to={to} className="menu__link" onClick={onNavigate}>{text}</Link>;
-
-  if (!country.regulations) {
-    return (
-      <li className="law-list">
-        {link(country.pathPrefix.slice(0, -1), country.indexLabel)}
-        <Loaded load={loadLaws} keep={own}>{laws => <Groups laws={laws} current={current} onNavigate={onNavigate} />}</Loaded>
-      </li>
-    );
-  }
-  const section = name => ({open: collection === name, current: collection === name ? current : null, onNavigate});
   return (
     <li className="law-list">
-      <Section title="חוקים" load={loadLaws} keep={own} groupings={GROUPINGS[country.key]} store="law-group" {...section('laws')}>
-        {link('/laws/israel', 'כל החוקים ומדריך קריאה')}
-        {link('/regulations/israel/316500', 'תקנון הכנסת')}
-        {link('/upcoming', 'מה צפוי להיכנס לתוקף')}
-      </Section>
-      <Section title="תקנות" load={loadRegulations} groupings={REGULATION_GROUPINGS} store="regulation-group" {...section('regulations')}>
-        {link('/regulations/israel', 'על אוסף התקנות')}
-      </Section>
-      <Section title="צווי הרחבה" load={loadExtensionOrders} groupings={EXTENSION_ORDER_GROUPINGS} store="extension-order-group" {...section('extension-orders')}>
-        {link('/extension-orders/israel', 'חיפוש וסינון צווי הרחבה')}
-      </Section>
-      <Section title="אמנות בינלאומיות" load={loadTreaties} groupings={TREATY_GROUPINGS} store="treaty-group" find={{party: 'מצא מדינה או ארגון', category: 'מצא נושא'}} {...section('treaties')}>
-        {link('/treaties/israel', 'חיפוש וסינון אמנות')}
-      </Section>
-      <Section title="מוניציפלי" load={loadMunicipal} groupings={MUNICIPAL_GROUPINGS} store="municipal-group" find={{authority: 'מצא רשות', category: 'מצא נושא'}} {...section('municipal')}>
-        {link('/municipal/israel', 'חיפוש וסינון חוקי עזר')}
-      </Section>
+      {Object.entries(place.country.collections).map(([name, collection]) => (
+        <Section key={collection.path} country={place.country} name={name} collection={collection} open={name === place.name}
+          current={name === place.name ? current : null} onNavigate={onNavigate} />
+      ))}
     </li>
   );
 }
 
-const all = laws => laws;
-
-function Loaded({load, keep = all, children}) {
+function Loaded({country, name, children}) {
   const [laws, setLaws] = useState([]);
-  useEffect(() => { load().then(setLaws); }, [load]);
-  return children(keep(laws));
+  useEffect(() => { loadCollection(country.key, name).then(setLaws); }, [country, name]);
+  return children(laws);
 }
 
 // The list is loaded, and its groups are drawn, only once the section is open.
-function Section({title, load, keep, open, groupings, store, find, current, onNavigate, children}) {
+function Section({country, name, collection, open, current, onNavigate}) {
+  const {title, type, menu: {by: groupings, find, links}} = collection;
+  const {list: words} = wordsFor(country);
+  const store = `${type}-group`;
   const [by, setBy] = useState(Object.keys(groupings)[0]);
   const [opened, setOpened] = useState(open);
   const [query, setQuery] = useState('');
@@ -82,10 +56,10 @@ function Section({title, load, keep, open, groupings, store, find, current, onNa
       if (e.target === e.currentTarget && e.currentTarget.open) setOpened(true);
     }}>
       <summary>{title}</summary>
-      {children}
+      {Object.entries(links).map(([to, text]) => <Link key={to} to={to} className="menu__link" onClick={onNavigate}>{text}</Link>)}
       <label className="law-list__by">
-        סידור לפי{' '}
-        <select aria-label={`סידור ה${title} לפי`} value={by} onChange={e => choose(e.target.value)}>
+        {words.sortBy}{' '}
+        <select aria-label={say(words.sortListBy, {title})} value={by} onChange={e => choose(e.target.value)}>
           {Object.entries(groupings).map(([key, label]) => <option key={key} value={key}>{label}</option>)}
         </select>
       </label>
@@ -94,18 +68,18 @@ function Section({title, load, keep, open, groupings, store, find, current, onNa
           value={query} onChange={e => setQuery(e.target.value)} />
       )}
       {(opened || open) && (
-        <Loaded load={load} keep={keep}>
-          {laws => <Groups laws={laws} by={by} query={query} current={current} onNavigate={onNavigate} />}
+        <Loaded country={country} name={name}>
+          {laws => <Groups country={country} laws={laws} by={by} query={query} current={current} onNavigate={onNavigate} />}
         </Loaded>
       )}
     </details>
   );
 }
 
-function Groups({laws, by, query, current, onNavigate}) {
-  const every = useMemo(() => groupLaws(laws, by), [laws, by]);
+function Groups({country, laws, by, query, current, onNavigate}) {
+  const every = useMemo(() => groupLaws(laws, by, country), [laws, by, country]);
   const groups = query?.trim() ? every.filter(([label]) => matchText(label, query)) : every;
-  if (laws.length && !groups.length) return <p className="law-list__by">לא נמצא</p>;
+  if (laws.length && !groups.length) return <p className="law-list__by">{wordsFor(country).list.notFound}</p>;
   return groups.map(([label, list]) => (
     <Group key={by + label} label={label} laws={list} current={current} onNavigate={onNavigate}
       open={groups.length === 1 || list.some(l => l.id === current)} />

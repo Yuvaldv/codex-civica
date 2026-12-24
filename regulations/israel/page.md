@@ -10,4 +10,4 @@ hide_table_of_contents: true
 
 import TextPage from '@site/src/components/TextPage';
 
-<TextPage type="regulation" />
+<TextPage />

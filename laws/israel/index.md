@@ -7,7 +7,8 @@ hide_table_of_contents: true
 slug: /
 ---
 
-import LawIndex from '@site/src/components/LawIndex';
+import CollectionIndex from '@site/src/components/CollectionIndex';
+import laws from '@site/src/generated/israel/laws.json';
 
 החוקים התקפים של מדינת ישראל, בנוסח משולב הכולל תיקונים. חוקים שבוטלו אינם מופיעים כאן, וחוקים בודדים שתוקפם הסתיים מסומנים **פקע**.
 
@@ -27,7 +28,7 @@ import LawIndex from '@site/src/components/LawIndex';
 
 חוקי עזר של עיריות ומועצות מופיעים [באוסף המוניציפלי](/municipal/israel), עם סינון לפי רשות, נושא ושנה.
 
-<LawIndex country="israel" />
+<CollectionIndex list={laws} />
 
 ## כך קוראים חוק
 

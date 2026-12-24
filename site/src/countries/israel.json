@@ -1,0 +1,120 @@
+{
+  "key": "israel",
+  "ready": true,
+  "lang": "he",
+  "dir": "rtl",
+  "locale": "he_IL",
+  "jsonLdCountryName": "Israel",
+  "flag": "🇮🇱",
+  "label": "Israel",
+  "words": {
+    "notices": {
+      "repealed": "במרשם הכנסת רשום שהנוסח הזה בוטל.",
+      "expired": "לפי הערת העריכה במקור, תוקפו הסתיים."
+    }
+  },
+  "collections": {
+    "laws": {
+      "type": "law",
+      "path": "laws/israel",
+      "indexLabel": "חוקי ישראל",
+      "title": "חוקים", "one": "חוק אחד", "many": "חוקים", "inText": "בתוך החוקים",
+      "menu": {
+        "by": {"category": "נושא", "year": "שנה", "ministry": "משרד"},
+        "links": {
+          "/laws/israel": "כל החוקים ומדריך קריאה",
+          "/regulations/israel/316500": "תקנון הכנסת",
+          "/upcoming": "מה צפוי להיכנס לתוקף"
+        }
+      },
+      "filter": {
+        "example": "למשל: שכר מינימום",
+        "fields": {"category": "נושא", "ministry": "משרד", "year": "שנה", "status": "מצב"},
+        "details": ["category", "ministry", "year"],
+        "orNone": ["ministry"],
+        "searchIn": ["name", "category"],
+        "byName": true
+      }
+    },
+    "regulations": {
+      "type": "regulation",
+      "path": "regulations/israel",
+      "mould": true,
+      "indexLabel": "תקנות, צווים וכללים",
+      "title": "תקנות", "one": "תקנה אחת", "many": "תקנות", "inText": "בתוך התקנות",
+      "menu": {
+        "by": {"category": "נושא", "year": "שנה"},
+        "links": {"/regulations/israel": "על אוסף התקנות"}
+      },
+      "filter": {
+        "example": "למשל: ביטול עסקה",
+        "fields": {"law": "מכוח חוק", "category": "נושא", "kind": "סוג", "year": "שנת פרסום", "status": "מצב"},
+        "suggest": {"key": "law", "example": "למשל: הגנת הצרכן", "missing": "לא נמצא חוק מתאים"},
+        "details": ["kind", "category", "year"]
+      }
+    },
+    "extension-orders": {
+      "type": "extension-order",
+      "path": "extension-orders/israel",
+      "mould": true,
+      "indexLabel": "צווי הרחבה",
+      "title": "צווי הרחבה", "one": "צו הרחבה אחד", "many": "צווי הרחבה", "inText": "בתוך צווי ההרחבה",
+      "menu": {
+        "by": {"category": "נושא", "year": "שנה"},
+        "links": {"/extension-orders/israel": "חיפוש וסינון צווי הרחבה"}
+      },
+      "filter": {
+        "example": "למשל: דמי הבראה",
+        "fields": {"category": "נושא", "year": "שנה", "text": "נוסח", "status": "מצב"},
+        "details": ["category", "year", "text"],
+        "text": {"here": "טקסט מלא", "file": "קובץ PDF רשמי"}
+      }
+    },
+    "treaties": {
+      "type": "treaty",
+      "path": "treaties/israel",
+      "mould": true,
+      "indexLabel": "אמנות בינלאומיות",
+      "title": "אמנות בינלאומיות", "one": "אמנה אחת", "many": "אמנות", "inText": "בתוך האמנות",
+      "menu": {
+        "by": {"party": "מדינה או ארגון", "category": "נושא", "year": "שנת חתימה"},
+        "find": {"party": "מצא מדינה או ארגון", "category": "מצא נושא"},
+        "links": {"/treaties/israel": "חיפוש וסינון אמנות"}
+      },
+      "filter": {
+        "example": "למשל: מסי כפל",
+        "fields": {"party": "מדינה או ארגון", "category": "נושא", "year": "שנת חתימה", "text": "נוסח"},
+        "suggest": {"key": "party", "example": "למשל: צרפת", "missing": "אין אמנות עם השם הזה"},
+        "details": ["party", "category", "year", "text"],
+        "text": {"here": "טקסט מלא", "file": "קובץ רשמי"}
+      }
+    },
+    "municipal": {
+      "type": "municipal",
+      "path": "municipal/israel",
+      "mould": true,
+      "indexLabel": "חוקי עזר עירוניים",
+      "title": "מוניציפלי", "one": "חוק עזר אחד", "many": "חוקי עזר", "inText": "בתוך חוקי העזר",
+      "menu": {
+        "by": {"authority": "רשות מקומית", "category": "נושא", "year": "שנה", "district": "מחוז"},
+        "find": {"authority": "מצא רשות", "category": "מצא נושא"},
+        "links": {"/municipal/israel": "חיפוש וסינון חוקי עזר"}
+      },
+      "filter": {
+        "example": "למשל: חניה",
+        "fields": {"authority": "רשות מקומית", "category": "נושא", "year": "שנת פרסום", "authorityType": "סוג רשות", "district": "מחוז"},
+        "suggest": {"key": "authority", "example": "למשל: חיפה", "missing": "לא נמצאה רשות מתאימה"},
+        "details": ["authority", "category", "year"]
+      },
+      "alsoFind": ["category", "authority"],
+      "synonyms": {
+        "בעלי חיים": "כלבים חתולים",
+        "הוצאת אשפה": "זבל פסולת",
+        "מודעות ושלטים": "שילוט",
+        "חניה": "חניית רכב",
+        "פתיחת בתי עסק וסגירתם": "שעות פתיחה עסקים",
+        "שמירת הסדר והנקיון": "ניקיון"
+      }
+    }
+  }
+}

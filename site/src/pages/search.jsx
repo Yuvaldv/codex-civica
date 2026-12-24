@@ -6,14 +6,17 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 import Layout from '@theme/Layout';
 import {LawBadge} from '../components/ForceStatus';
 import SearchBox from '../components/SearchBox';
-import {findByName, lawPath, loadExtensionOrders, loadReadyLaws, loadMunicipal, loadRegulations, loadTreaties} from '../lawIndex';
+import {COUNTRIES, READY} from '../countryConfig';
+import {findByName, lawPath, loadCollection} from '../lawIndex';
 import {searchText} from '../textSearch';
+import {say, wordsFor} from '../words';
 import styles from '../components/search.module.css';
 
 const PAGE = 10;
 
 // "/laws/israel/2000234.html#7-title" -> the route the site uses
-const route = url => url.replace(/^.*?(\/(?:laws|regulations|municipal|extension-orders|treaties)\/)/, '$1').replace('.html', '');
+const PATHS = COUNTRIES.flatMap(country => Object.values(country.collections).map(({path}) => path)).join('|');
+const route = url => url.replace(new RegExp(`^.*?(/(?:${PATHS})/)`), '$1').replace('.html', '');
 const clean = title => title.replace(/\u200b/g, '').trim();
 
 function TextResult({result}) {
@@ -42,30 +45,21 @@ function TextResult({result}) {
   );
 }
 
-const TYPES = {
-  law: {label: 'חוקים', load: loadReadyLaws, byName: 'חוקים לפי שם', inText: 'בתוך החוקים', more: 'עוד חוקים'},
-  regulation: {label: 'תקנות', load: loadRegulations, byName: 'תקנות לפי שם', inText: 'בתוך התקנות', more: 'עוד תקנות'},
-  'extension-order': {
-    label: 'צווי הרחבה', load: loadExtensionOrders, byName: 'צווי הרחבה לפי שם', inText: 'בתוך צווי ההרחבה', more: 'עוד צווי הרחבה',
-  },
-  treaty: {label: 'אמנות', load: loadTreaties, byName: 'אמנות לפי שם', inText: 'בתוך האמנות', more: 'עוד אמנות'},
-  municipal: {label: 'חוקי עזר', load: loadMunicipal, byName: 'חוקי עזר לפי שם', inText: 'בתוך חוקי העזר', more: 'עוד חוקי עזר'},
-};
-
-function ByName({query, type}) {
-  const {load, byName, more} = TYPES[type];
+function ByName({query, country, name}) {
+  const {many} = country.collections[name];
+  const words = wordsFor(country);
   const [names, setNames] = useState([]);
   const [shown, setShown] = useState(PAGE);
   useEffect(() => {
     let live = true;
-    load().then(laws => live && setNames(findByName(laws, query)));
+    loadCollection(country.key, name).then(laws => live && setNames(findByName(laws, query)));
     return () => { live = false; };
-  }, [load, query]);
+  }, [country, name, query]);
   if (!names.length) return null;
 
   return (
     <section>
-      <h2>{byName} ({names.length})</h2>
+      <h2>{say(words.search.byName, {many})} ({names.length})</h2>
       <ul className={styles.results}>
         {names.slice(0, shown).map(law => (
           <li key={law.id} dir="auto"><Link to={lawPath(law)}>{law.name}</Link> <LawBadge law={law} /></li>
@@ -73,36 +67,38 @@ function ByName({query, type}) {
       </ul>
       {names.length > shown && (
         <button type="button" className={`button button--secondary ${styles.more}`} onClick={() => setShown(n => n + 50)}>
-          {more}
+          {say(words.list.more, {many})}
         </button>
       )}
     </section>
   );
 }
 
-function InText({query, type}) {
+function InText({query, country, name}) {
+  const {type, inText} = country.collections[name];
+  const {search: words} = wordsFor(country);
   const baseUrl = useBaseUrl('/');
   const [text, setText] = useState(null);
   const [failed, setFailed] = useState(false);
   const [shown, setShown] = useState(PAGE);
   useEffect(() => {
     let live = true;
-    searchText(baseUrl, query, type).then(r => live && setText(r), () => live && setFailed(true));
+    searchText(baseUrl, country, query, type).then(r => live && setText(r), () => live && setFailed(true));
     return () => { live = false; };
-  }, [baseUrl, query, type]);
+  }, [baseUrl, country, query, type]);
 
   return (
     <section aria-live="polite">
-      <h2>{TYPES[type].inText}{text ? ` (${text.length})` : ''}</h2>
-      {failed && <p>החיפוש בתוך הטקסט לא נטען. אפשר לרענן את הדף ולנסות שוב.</p>}
-      {!text && !failed && <p>מחפש…</p>}
-      {text?.length === 0 && <p>לא נמצא טקסט שכולל את כל המילים. אפשר לנסות פחות מילים.</p>}
+      <h2>{inText}{text ? ` (${text.length})` : ''}</h2>
+      {failed && <p>{words.failed}</p>}
+      {!text && !failed && <p>{words.searching}</p>}
+      {text?.length === 0 && <p>{words.nothing}</p>}
       <ul className={styles.results}>
         {text?.slice(0, shown).map(r => <TextResult key={r.id} result={r} />)}
       </ul>
       {text?.length > shown && (
         <button type="button" className={`button button--secondary ${styles.more}`} onClick={() => setShown(n => n + PAGE)}>
-          עוד תוצאות
+          {words.moreResults}
         </button>
       )}
     </section>
@@ -111,29 +107,46 @@ function InText({query, type}) {
 
 export default function Search() {
   const {search} = useLocation();
-  // The address is only known in the browser, so the first render has no query.
+  // The address is only known in the browser, so the first render has no query and the first country.
   const [query, setQuery] = useState('');
+  const [country, setCountry] = useState(READY[0]);
   const [shown, setShown] = useState('all');
-  const types = Object.keys(TYPES).filter(t => shown === 'all' || shown === t);
-  useEffect(() => setQuery(new URLSearchParams(search).get('q')?.trim() ?? ''), [search]);
+  useEffect(() => {
+    const params = new URLSearchParams(search);
+    setQuery(params.get('q')?.trim() ?? '');
+    setCountry(READY.find(({key}) => key === params.get('country')) ?? READY[0]);
+    setShown('all');
+  }, [search]);
 
+  const {search: words, list} = wordsFor(country);
+  const names = Object.keys(country.collections);
+  const kept = names.filter(name => shown === 'all' || shown === name);
+  const choose = ([key, label]) => (
+    <button key={key} type="button" aria-pressed={shown === key} onClick={() => setShown(key)}>{label}</button>
+  );
   return (
-    <Layout title="חיפוש חוקים ותקנות · Search laws">
+    <Layout title={words.pageTitle}>
       <Head>
-        <html lang="he" dir="rtl" />
+        <html lang={country.lang} dir={country.dir} />
         <meta name="robots" content="noindex, follow" />
       </Head>
       <main className={styles.page}>
-        <h1>חיפוש חוקים ותקנות</h1>
-        <SearchBox initial={query} />
-        <p>לביטוי מדויק, כתבו אותו בין מרכאות: "לשון הרע".</p>
-        <div className={styles.types} role="group" aria-label="סוג המסמכים">
-          {Object.entries({all: {label: 'הכול'}, ...TYPES}).map(([key, {label}]) => (
-            <button key={key} type="button" aria-pressed={shown === key} onClick={() => setShown(key)}>{label}</button>
-          ))}
+        <h1>{words.title}</h1>
+        <SearchBox country={country} initial={query} />
+        <p>{words.hint}</p>
+        {READY.length > 1 && (
+          <nav className={styles.types} aria-label={words.country}>
+            {READY.map(({key, flag, label}) => (
+              <Link key={key} to={`/search?${new URLSearchParams({q: query, country: key})}`}
+                aria-current={key === country.key ? 'page' : undefined}>{flag} {label}</Link>
+            ))}
+          </nav>
+        )}
+        <div className={styles.types} role="group" aria-label={words.kinds}>
+          {[['all', list.all], ...names.map(name => [name, country.collections[name].many])].map(choose)}
         </div>
-        {query && types.map(t => <ByName key={t + query} query={query} type={t} />)}
-        {query && types.map(t => <InText key={t + query} query={query} type={t} />)}
+        {query && kept.map(name => <ByName key={country.key + name + query} query={query} country={country} name={name} />)}
+        {query && kept.map(name => <InText key={country.key + name + query} query={query} country={country} name={name} />)}
       </main>
     </Layout>
   );

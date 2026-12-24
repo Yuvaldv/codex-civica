@@ -1,6 +1,6 @@
 # Adding a country while the site is live
 
-A country is either a draft or published. The switch is `ready` in `site/src/countries.json`.
+A country is either a draft or published. The switch is `ready` in the country's file, `site/src/countries/<country>.json`.
 
 | | `ready: false` | `ready: true` |
 |---|---|---|
@@ -21,9 +21,25 @@ that must stay private belongs in one.
   which no free and reliable source exists is left out, and the index page says so.
 - **Text verbatim**, in the original language, without translation or paraphrase.
 
-Today the words of the interface stand in Hebrew inside the components (`site/src`, `site/scripts`). Before the second
-country, move them to one file for each language, chosen by `lang` in `countries.json`, with no change to the pages of
-Israel; then a new country is a file of words and its collections.
+## What a country is made of
+
+| File | What is in it |
+|---|---|
+| `site/src/countries/<country>.json` | Language, direction, flag, `ready`, and the collections: names, menu, filters. List it in `countries/index.js` |
+| `site/src/words/<language>.json` | The words of the interface, shared by all countries of one language. A country can word some differently under `words` in its own file |
+| `site/scripts/countries/<country>.js` | `describe` for each collection: name, year, subject, state and description of a text, from its front matter |
+| `site/src/countries/<country>/` | Optional: notices and credits of its own around the text, listed in `countries/pages.jsx`. Without it a page has the labels, the source, the licence and "not an official version" |
+| `<collection>/<country>/` | The texts, with `index.md` (the words of the index page, `<CollectionIndex />`) and `page.md` (copy Israel's) |
+
+The menus, filters, search, addresses and sitemap follow from these files. `scripts/check-words.js` runs before every
+build and stops it if a language lacks a word or a country lacks a file.
+
+- **Give every collection of a new country `"mould": true`.** Its pages are then written in seconds after the build.
+  Without it Docusaurus compiles each text, which is slow for thousands of them; only the laws of Israel and England do.
+- Each country has its own lists and its own search index, in its language, so readers do not load other countries.
+- Search handles Hebrew prefixes, and drops accents in Latin letters (Bürger, burger). Japanese, which has no spaces
+  between words, needs work before its turn.
+- Still in English on every page: the bar and the footer, and a few labels of Docusaurus for screen readers.
 
 ## Stages
 
@@ -31,9 +47,7 @@ Israel; then a new country is a file of words and its collections.
    credit it asks for, and how repealed and future laws are marked. No such source: stop here.
 2. **Sample.** Fetcher and parser for about 20 laws, short and long, old and new, returning a `Law`
    (`common/law_model.py`). Whatever the parser does not know is refused, never guessed.
-3. **Draft.** Add the country to `countries.json` with `ready: false`, and its folder to
-   `site/docusaurus.config.ts` and `site/scripts/generate-law-index.js`. Push to `main` as usual: the
-   published countries do not change.
+3. **Draft.** Add the files above, with `ready: false`. Push to `main` as usual: the published countries do not change.
 4. **Fill.** Convert in batches, each a commit. Count what is missing and why.
 5. **Publish.** When the list below is done, set `ready: true` and push. Setting it back hides the country again.
 

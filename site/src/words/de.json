@@ -1,0 +1,59 @@
+{
+  "dir": "ltr",
+  "status": {"notYet": "Noch nicht in Kraft", "temporary": "Befristet", "repealed": "Aufgehoben", "expired": "Außer Kraft"},
+  "notices": {
+    "notYetTitle": "Dieses Gesetz ist noch nicht in Kraft.",
+    "notYet": "Inkrafttreten: {day}.",
+    "partly": "Einzelne Vorschriften treten zu einem anderen Zeitpunkt in Kraft. Näheres steht in der Vorschrift zum Inkrafttreten.",
+    "repealedTitle": "Aufgehoben.",
+    "repealed": "Nach Angabe der Quelle ist diese Fassung aufgehoben.",
+    "expiredTitle": "Außer Kraft.",
+    "expired": "Nach Angabe der Quelle ist diese Fassung nicht mehr in Kraft.",
+    "expiredOn": "Nach Angabe der Quelle am {day} außer Kraft getreten.",
+    "draftTitle": "Entwurf.",
+    "draft": "Dieses Land ist noch in Vorbereitung. Gesetze können fehlen oder unvollständig sein."
+  },
+  "source": {
+    "from": "Text aus",
+    "asOf": "Stand: {day}.",
+    "licence": "Lizenz:",
+    "converted": "Der Text wurde in das Format von Codex Civica übertragen.",
+    "unofficial": "Dies ist keine amtliche Fassung."
+  },
+  "list": {
+    "sortBy": "Sortieren nach",
+    "sortListBy": "{title} sortieren nach",
+    "notFound": "Nichts gefunden",
+    "none": "Ohne Zuordnung",
+    "searchIn": "{many} durchsuchen",
+    "wordsOf": "Wörter aus Titel oder Sachgebiet",
+    "all": "Alle",
+    "loading": "Wird geladen…",
+    "clear": "Filter zurücksetzen",
+    "more": "Weitere {many}"
+  },
+  "search": {
+    "box": "Gesetze suchen",
+    "suggestions": "Gesetze nach Titel",
+    "inside": "Im Text nach „{query}“ suchen",
+    "pageTitle": "Gesetze suchen",
+    "title": "Gesetze suchen",
+    "hint": "Für eine genaue Wortfolge Anführungszeichen verwenden.",
+    "country": "Land",
+    "kinds": "Art der Dokumente",
+    "byName": "{many} nach Titel",
+    "failed": "Die Textsuche konnte nicht geladen werden. Bitte die Seite neu laden.",
+    "searching": "Suche läuft…",
+    "nothing": "Kein Text enthält alle diese Wörter. Versuchen Sie es mit weniger Wörtern.",
+    "moreResults": "Weitere Ergebnisse"
+  },
+  "accessibility": {
+    "title": "Barrierefreiheit", "close": "Schließen", "reset": "Einstellungen zurücksetzen", "statement": "Erklärung zur Barrierefreiheit (Englisch)",
+    "size": "Textgröße", "smaller": "Text verkleinern", "larger": "Text vergrößern",
+    "spacing": "Abstände", "normal": "Normal", "wide": "Weit", "wider": "Sehr weit",
+    "contrast": "Kontrast", "none": "Normal", "dark": "Schwarzer Hintergrund", "light": "Weißer Hintergrund",
+    "font": "Gut lesbare Schrift", "links": "Links hervorheben", "headings": "Überschriften hervorheben", "gray": "Graustufen",
+    "cursor": "Großer Mauszeiger", "still": "Bewegung anhalten", "ruler": "Leselineal", "mask": "Lesefenster", "bold": "Fetter Text",
+    "read": "Seite vorlesen", "stop": "Vorlesen beenden", "readHint": "Markieren Sie eine Stelle, um nur diese zu hören."
+  }
+}

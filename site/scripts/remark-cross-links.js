@@ -4,7 +4,7 @@
 
 module.exports = function crossLinks() {
   const visit = node => {
-    if (node.type === 'link') node.url = node.url.replace(/^\.\.\/\.\.\/((?:laws|regulations)\/israel\/\d+)\.md/, '/$1');
+    if (node.type === 'link') node.url = node.url.replace(/^\.\.\/\.\.\/((?:laws|regulations)\/[a-z-]+\/[\w-]+)\.md/, '/$1');
     node.children?.forEach(visit);
   };
   return visit;

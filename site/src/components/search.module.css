@@ -132,6 +132,7 @@
 }
 
 .types {
+  flex-wrap: wrap;
   display: flex;
   gap: 0.5rem;
   margin-block: 0.5rem 1rem;
@@ -148,6 +149,20 @@
 }
 
 .types button[aria-pressed='true'] {
+  border-color: #0f766e;
+  background: #0f766e;
+  color: #fff;
+}
+
+/* The countries, on the search page. */
+.types a {
+  padding: 0.25rem 0.9rem;
+  border: 1px solid var(--ifm-color-emphasis-400);
+  border-radius: 999px;
+  color: inherit;
+}
+
+.types a[aria-current='page'] {
   border-color: #0f766e;
   background: #0f766e;
   color: #fff;

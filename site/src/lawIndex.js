@@ -1,91 +1,73 @@
-// Law names: loading the shared list, grouping it, and finding a law by name.
+// The lists of texts: loading them, grouping them, and finding a text by name.
 
-import COUNTRIES from './countries.json';
+import {countryOf} from './countryConfig';
+import {unpack} from './entries';
+import {wordsFor} from './words';
 
-let index;
-export function loadLaws() {
-  index ||= import('./generated/lawIndex.json').then(m => m.default);
-  return index;
-}
-
-// The laws of the countries that are published; see countries.json.
-const ready = new Set(COUNTRIES.filter(country => country.ready).map(country => country.key));
-export const loadReadyLaws = () => loadLaws().then(laws => laws.filter(law => ready.has(law.country)));
-
-let regulations;
-export function loadRegulations() {
-  regulations ||= import('./generated/regulationIndex.json').then(m => fullRegulations(m.default));
-  return regulations;
-}
-
-export const fullRegulations = ({categories, kinds, ended, laws}) =>
-  laws.map(([id, name, year, category, kind, enabling, temporary, end]) => ({
-    id, country: 'israel', regulation: true, name, year, category: categories[category], kind: kinds[kind],
-    enabling: enabling ? enabling.split(' ') : [], temporary: Boolean(temporary), ended: ended[end],
+const place = (country, name, entries) => {
+  const {path, alsoFind, synonyms} = country.collections[name];
+  return entries.map(entry => ({
+    ...entry, country: country.key, path: `/${path}/${entry.id}`,
+    // A parking bylaw may not say "חניה", and one of a union of towns may not name the town. A subject
+    // is also found by what people call it.
+    ...(alsoFind && {also: alsoFind.map(key => `${entry[key] ?? ''} ${synonyms?.[entry[key]] ?? ''}`).join(' ')}),
   }));
-
-let municipal;
-export function loadMunicipal() {
-  municipal ||= import('./generated/municipalIndex.json').then(({default: {authorities, categories, laws}}) =>
-    laws.map(([id, name, year, a, c, temporary]) => {
-      const [authority, authorityType, district] = authorities[a];
-      return {
-        id, country: 'israel', municipal: true, name, year, category: categories[c],
-        authority, authorityType, district, temporary: Boolean(temporary),
-      };
-    }));
-  return municipal;
-}
-
-// Orders whose file has no reliable text have no page here: `url` leads to the official file.
-let extensionOrders;
-export function loadExtensionOrders() {
-  extensionOrders ||= import('./generated/extensionOrderIndex.json').then(m => m.default);
-  return extensionOrders;
-}
-
-// Most treaties are scans: their `url` leads to the official file.
-let treaties;
-export function loadTreaties() {
-  treaties ||= import('./generated/treatyIndex.json').then(m => m.default);
-  return treaties;
-}
-
-export const GROUPINGS = {
-  israel: {category: 'נושא', year: 'שנה', ministry: 'משרד'},
-  england: {}, // few enough for one list
 };
 
-// The register names no ministry for a regulation.
-export const REGULATION_GROUPINGS = {category: 'נושא', year: 'שנה'};
+const loaded = {};
+/** The list of one collection, such as ('israel', 'laws'). Loaded once. */
+export function loadCollection(key, name) {
+  return (loaded[`${key}/${name}`] ||= import(`./generated/${key}/${name}.json`).then(m => entriesOf(key, name, m.default)));
+}
 
-export const EXTENSION_ORDER_GROUPINGS = {category: 'נושא', year: 'שנה'};
+/** The same, from a file of src/generated that the page already holds. */
+export const entriesOf = (key, name, file) => place(countryOf(key), name, unpack(file));
 
-export const TREATY_GROUPINGS = {party: 'מדינה או ארגון', category: 'נושא', year: 'שנת חתימה'};
+/** The entries with the fields of the filter that are worked out here: the state, the enabling law, the kind of text. */
+export async function loadForFilter(key, name) {
+  const country = countryOf(key);
+  const {filter} = country.collections[name];
+  const {list, status} = wordsFor(country);
+  const [entries, laws] = await Promise.all([loadCollection(key, name), 'law' in filter.fields ? loadCollection(key, 'laws') : []]);
+  const names = new Map(laws.map(({id, name: law}) => [id, law]));
+  const today = new Date().toISOString().slice(0, 10);
+  const full = entries.map(entry => ({
+    ...entry,
+    ...Object.fromEntries((filter.orNone ?? []).map(field => [field, entry[field] ?? list.none])),
+    status: entry.ended ?? (entry.notYet?.from > today ? status.notYet : entry.temporary ? status.temporary : undefined),
+    ...(filter.text && {text: entry.url ? filter.text.file : filter.text.here}),
+    ...(laws.length && {law: (entry.enabling ?? []).map(id => names.get(id))}),
+    ...(filter.searchIn && {words: words(filter.searchIn.map(field => entry[field]).join(' '))}),
+  }));
+  return filter.byName ? full.sort((a, b) => a.name.localeCompare(b.name, country.lang)) : full;
+}
 
-export const MUNICIPAL_GROUPINGS = {authority: 'רשות מקומית', category: 'נושא', year: 'שנה', district: 'מחוז'};
-
-export function groupLaws(laws, by) {
+export function groupLaws(laws, by, country) {
+  const {none} = wordsFor(country).list;
   const groups = new Map();
   for (const law of laws) {
     // An extension order may have several subjects.
-    for (const key of [by ? law[by] ?? 'ללא שיוך' : 'All Acts'].flat().map(String)) {
+    for (const key of [law[by] ?? none].flat().map(String)) {
       if (!groups.has(key)) groups.set(key, []);
       groups.get(key).push(law);
     }
   }
-  for (const list of groups.values()) list.sort((a, b) => a.name.localeCompare(b.name, 'he'));
-  return [...groups].sort(([a], [b]) => (by === 'year' ? b - a : a.localeCompare(b, 'he')));
+  for (const list of groups.values()) list.sort((a, b) => a.name.localeCompare(b.name, country.lang));
+  return [...groups].sort(([a], [b]) => (by === 'year' ? b - a : a.localeCompare(b, country.lang)));
 }
 
-export const lawPath = law =>
-  law.url ?? `/${law.collection ?? (law.municipal ? 'municipal' : law.regulation ? 'regulations' : 'laws')}/${law.country}/${law.id}`;
+/** Where a text is read: its page here, or the official file when there is none. */
+export const lawPath = law => law.url ?? law.path;
 
 // Vowel points and quote marks are dropped, so תשל"ז, תשל״ז and תשלז are one word.
-// A doubled yod or vav counts as one: קריית and קרית, תקווה and תקוה.
+// A doubled yod or vav counts as one: קריית and קרית, תקווה and תקוה. In Latin letters accents are dropped,
+// so Bürger and burger are one word.
 export function words(text) {
   return text
     .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/ß/g, 'ss')
     .replace(/[\u0591-\u05bd\u05bf-\u05c7"'`׳״”“’‘]/g, '')
     .replace(/י{2,}/g, 'י')
     .replace(/ו{2,}/g, 'ו')
@@ -103,26 +85,12 @@ function matchWord(nameWord, wanted) {
   return 0;
 }
 
-// What people call a subject, when it is not the ministry's name for it.
-const ALSO = {
-  'בעלי חיים': 'כלבים חתולים',
-  'הוצאת אשפה': 'זבל פסולת',
-  'מודעות ושלטים': 'שילוט',
-  'חניה': 'חניית רכב',
-  'פתיחת בתי עסק וסגירתם': 'שעות פתיחה עסקים',
-  'שמירת הסדר והנקיון': 'ניקיון',
-};
-const subjectText = category => `${category} ${ALSO[category] ?? ''}`;
-
-// A parking bylaw may not say "חניה", and one of a union of towns may not name the town.
-const lawText = law => (law.municipal ? `${law.name} ${subjectText(law.category)} ${law.authority}` : law.name);
-
 export function findByName(laws, query) {
   const wanted = words(query);
   if (!wanted.length) return [];
   const found = [];
   for (const law of laws) {
-    const name = (law.words ||= words(lawText(law)));
+    const name = (law.words ||= words(`${law.name} ${law.also ?? ''}`));
     let score = 0;
     const all = wanted.every(w => {
       const best = Math.max(...name.map(n => matchWord(n, w)));

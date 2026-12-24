@@ -1,134 +1,84 @@
 #!/usr/bin/env node
-// Writes src/generated/: lawIndex.json, regulationIndex.json, municipalIndex.json, extensionOrderIndex.json and
-// treatyIndex.json (one entry per text, for the lists and search by name) and upcoming.json.
+// Writes src/generated/<country>/: a list of the texts of each collection, for the menus, the filters and the
+// search by name, and upcoming.json where the sources say which provisions start later.
 'use strict';
 
 const fs = require('fs');
 const path = require('path');
 const matter = require('gray-matter');
-const {describeLaw, describeRegulation, describeBylaw, describeExtensionOrder, describeTreaty} = require('./law-meta');
-const {futureStart} = require('./future-notes');
+const COUNTRIES = require('../src/countries');
+const {pack} = require('../src/entries');
 
-const SOURCES = {israel: '../../laws/israel', england: '../../laws/uk/england'};
+const ROOT = path.resolve(__dirname, '../..');
 const OUT = path.resolve(__dirname, '../src/generated');
 
-// Provisions of a law that start on a later day: {day: [{title, anchor}]}
-function futureSections(content) {
-  const days = {};
-  let section = {title: null, anchor: null};
-  for (const line of content.split('\n')) {
-    const heading = line.match(/^#+ (.*?)\s*<span id="([^"]+)" \/>/);
-    if (heading) section = {title: heading[1].replace(/<[^>]*>|\*\*/g, '').replace(/\[(.*?)\]\([^)]*\)/g, '$1').replace(/\\(.)/g, '$1').trim(), anchor: heading[2]};
-    for (const [, note] of line.matchAll(/<small>(.*?)<\/small>/g)) {
-      const day = futureStart(note.replace(/\[((?:\\.|[^\]\\])*)\]\([^)]*\)/g, '$1'));
-      if (!day) continue;
-      days[day] ||= [];
-      if (!days[day].some(s => s.anchor === section.anchor)) days[day].push(section);
+const textsIn = folder => fs.readdirSync(folder).sort()
+  .filter(file => file.endsWith('.md') && file !== 'index.md' && file !== 'page.md')
+  .map(file => ({id: file.slice(0, -3), ...matter(fs.readFileSync(path.join(folder, file), 'utf8'))}));
+
+// Texts that have no page here because no reliable text was found; their links lead to the official file.
+// One in several files is listed once for each.
+function withoutText(folder, partOf) {
+  const file = path.join(folder, 'without-text.json');
+  if (!fs.existsSync(file)) return [];
+  return JSON.parse(fs.readFileSync(file, 'utf8')).flatMap(data => (data.files ?? [data.url]).map((url, i, all) => (
+    {id: all.length > 1 ? `${data.id}-${i + 1}` : data.id, data, content: '', url, part: all.length > 1 ? partOf(i + 1, all.length) : ''})));
+}
+
+/** What the lists of a collection show or look for, and nothing else: the browser loads all of it. */
+function shownKeys({menu, filter, alsoFind = []}) {
+  const keys = [...Object.keys(menu.by), ...Object.keys(filter.fields), ...filter.details, ...alsoFind];
+  if ('law' in filter.fields) keys.push('enabling');
+  return ['year', ...keys].filter(key => !['law', 'status', 'text'].includes(key)); // worked out in src/lawIndex.js
+}
+
+function listOf(country, name) {
+  const collection = country.collections[name];
+  const {describe, sort, partOf} = require(`./countries/${country.key}`)[name];
+  const folder = path.join(ROOT, collection.files ?? collection.path);
+  const texts = [...textsIn(folder), ...withoutText(folder, partOf)].map(text => ({text, law: describe(text.data, text.content)}));
+  if (sort) texts.sort((a, b) => sort({...a.law, name: a.law.name + (a.text.part ?? '')}, {...b.law, name: b.law.name + (b.text.part ?? '')}));
+  return texts.map(({text: {id, url, part = ''}, law}) => {
+    const entry = {id, name: law.name + part};
+    for (const key of shownKeys(collection)) {
+      const value = key === 'category' && law.subjects ? law.subjects : law[key];
+      if (value !== null && value !== undefined && value !== '') entry[key] = value;
     }
+    if (law.temporary) entry.temporary = true;
+    if (law.notYet) entry.notYet = law.notYet;
+    if (law.ended) entry.ended = law.ended.label;
+    if (url) entry.url = url;
+    return entry;
+  });
+}
+
+const made = {};
+/** The lists of a country: {laws: [...], regulations: [...]} */
+const lists = country => (made[country.key] ||= Object.fromEntries(Object.keys(country.collections).map(name => [name, listOf(country, name)])));
+
+function upcomingIn(country) {
+  const {describe, futureSections} = require(`./countries/${country.key}`).laws;
+  if (!futureSections) return null;
+  const upcoming = [];
+  for (const {id, data, content} of textsIn(path.join(ROOT, country.collections.laws.files ?? country.collections.laws.path))) {
+    const {name, notYet} = describe(data, content);
+    if (notYet) upcoming.push({day: notYet.from, id, name, partly: notYet.partly, sections: null});
+    for (const [day, sections] of Object.entries(futureSections(content))) upcoming.push({day, id, name, sections});
   }
-  return days;
+  return upcoming.sort((a, b) => a.day.localeCompare(b.day) || a.name.localeCompare(b.name, country.lang));
 }
 
-const laws = [];
-const upcoming = [];
-for (const [country, dir] of Object.entries(SOURCES)) {
-  const root = path.resolve(__dirname, dir);
-  for (const file of fs.readdirSync(root).sort()) {
-    if (!file.endsWith('.md') || file === 'index.md') continue;
-    const {data, content} = matter(fs.readFileSync(path.join(root, file), 'utf8'));
-    const {name, year, category, ministry, notYet, ended} = describeLaw(country, data, content);
-    laws.push({id: file.slice(0, -3), country, name, year, category, ministry, ...(notYet && {notYet}), ...(ended && {ended: ended.label})});
-    if (country !== 'israel') continue;
-    if (notYet) upcoming.push({day: notYet.from, id: file.slice(0, -3), name, partly: notYet.partly, sections: null});
-    for (const [day, sections] of Object.entries(futureSections(content))) {
-      upcoming.push({day, id: file.slice(0, -3), name, sections});
-    }
+module.exports = {lists};
+
+if (require.main === module) {
+  fs.rmSync(OUT, {recursive: true, force: true});
+  for (const country of COUNTRIES) {
+    const folder = path.join(OUT, country.key);
+    fs.mkdirSync(folder, {recursive: true});
+    const all = lists(country);
+    for (const [name, entries] of Object.entries(all)) fs.writeFileSync(path.join(folder, `${name}.json`), JSON.stringify(pack(entries)));
+    const upcoming = upcomingIn(country);
+    if (upcoming) fs.writeFileSync(path.join(folder, 'upcoming.json'), JSON.stringify(upcoming));
+    console.log(`[generate-law-index] ${country.key}: ${Object.entries(all).map(([name, {length}]) => `${length} ${name}`).join(', ')}${upcoming ? `, ${upcoming.length} upcoming entries` : ''}`);
   }
 }
-
-const regulations = [];
-const regulationsDir = path.resolve(__dirname, '../../regulations/israel');
-for (const file of fs.readdirSync(regulationsDir).sort()) {
-  if (!file.endsWith('.md') || file === 'index.md' || file === 'page.md') continue;
-  const {data, content} = matter(fs.readFileSync(path.join(regulationsDir, file), 'utf8'));
-  const {name, year, kind, category, enabling, temporary, ended} = describeRegulation(data, content);
-  regulations.push({
-    id: file.slice(0, -3), country: 'israel', regulation: true, name, year, kind, category, enabling,
-    ...(temporary && {temporary}), ...(ended && {ended: ended.label}),
-  });
-}
-regulations.sort((a, b) => a.name.localeCompare(b.name, 'he'));
-
-// There are thousands of these and of the bylaws: each subject and town is written once, and
-// entries point to it. src/lawIndex.js turns them back into full entries.
-const place = (list, value) => {
-  const key = JSON.stringify(value);
-  const at = list.findIndex(v => JSON.stringify(v) === key);
-  return at >= 0 ? at : list.push(value) - 1;
-};
-const compact = {categories: [], kinds: [], ended: [], laws: []};
-for (const {id, name, year, kind, category, enabling, temporary, ended} of regulations) {
-  compact.laws.push([
-    id, name, year, place(compact.categories, category), place(compact.kinds, kind), enabling.join(' '), temporary ? 1 : 0,
-    ended ? place(compact.ended, ended) : -1,
-  ]);
-}
-
-const municipal = {authorities: [], categories: [], laws: []};
-const municipalDir = path.resolve(__dirname, '../../municipal/israel');
-for (const file of fs.readdirSync(municipalDir).sort()) {
-  if (!/^\d+\.md$/.test(file)) continue;
-  const law = describeBylaw(matter(fs.readFileSync(path.join(municipalDir, file), 'utf8')).data);
-  municipal.laws.push([
-    file.slice(0, -3), law.name, law.year,
-    place(municipal.authorities, [law.authority, law.authorityType, law.district]),
-    place(municipal.categories, law.category), law.temporary ? 1 : 0,
-  ]);
-}
-municipal.laws.sort((a, b) => a[1].localeCompare(b[1], 'he'));
-
-const orders = [];
-const ordersDir = path.resolve(__dirname, '../../extension-orders/israel');
-const addOrder = (id, data, url) => {
-  const {name, year, subjects, ended} = describeExtensionOrder(data);
-  orders.push({
-    id, country: 'israel', collection: 'extension-orders', name, year, category: subjects,
-    ...(ended && {ended: ended.label}), ...(url && {url}),
-  });
-};
-for (const file of fs.readdirSync(ordersDir)) {
-  if (!file.endsWith('.md') || file === 'index.md' || file === 'page.md') continue;
-  addOrder(file.slice(0, -3), matter(fs.readFileSync(path.join(ordersDir, file), 'utf8')).data);
-}
-for (const order of JSON.parse(fs.readFileSync(path.join(ordersDir, 'without-text.json'), 'utf8'))) addOrder(order.id, order, order.url);
-orders.sort((a, b) => (b.year ?? 0) - (a.year ?? 0) || a.name.localeCompare(b.name, 'he'));
-
-// A treaty in several scans is listed once for each file.
-const treaties = [];
-const treatiesDir = path.resolve(__dirname, '../../treaties/israel');
-const addTreaty = (id, data, url, part = '') => {
-  const {name, year, subject, party, number} = describeTreaty(data);
-  treaties.push({
-    id, country: 'israel', collection: 'treaties', name: name + part, year,
-    ...(subject && {category: subject}), ...(party && {party}), ...(number && {number}), ...(url && {url}),
-  });
-};
-for (const file of fs.readdirSync(treatiesDir)) {
-  if (!file.endsWith('.md') || file === 'index.md' || file === 'page.md') continue;
-  addTreaty(file.slice(0, -3), matter(fs.readFileSync(path.join(treatiesDir, file), 'utf8')).data);
-}
-for (const treaty of JSON.parse(fs.readFileSync(path.join(treatiesDir, 'without-text.json'), 'utf8'))) {
-  treaty.files.forEach((url, i, all) => addTreaty(all.length > 1 ? `${treaty.id}-${i + 1}` : treaty.id, treaty, url,
-    all.length > 1 ? ` (קובץ ${i + 1} מתוך ${all.length})` : ''));
-}
-treaties.sort((a, b) => (b.number ?? 0) - (a.number ?? 0) || a.name.localeCompare(b.name, 'he', {numeric: true}));
-
-upcoming.sort((a, b) => a.day.localeCompare(b.day) || a.name.localeCompare(b.name, 'he'));
-fs.mkdirSync(OUT, {recursive: true});
-fs.writeFileSync(path.join(OUT, 'lawIndex.json'), JSON.stringify(laws));
-fs.writeFileSync(path.join(OUT, 'regulationIndex.json'), JSON.stringify(compact));
-fs.writeFileSync(path.join(OUT, 'municipalIndex.json'), JSON.stringify(municipal));
-fs.writeFileSync(path.join(OUT, 'extensionOrderIndex.json'), JSON.stringify(orders));
-fs.writeFileSync(path.join(OUT, 'treatyIndex.json'), JSON.stringify(treaties));
-fs.writeFileSync(path.join(OUT, 'upcoming.json'), JSON.stringify(upcoming));
-console.log(`[generate-law-index] ${laws.length} laws, ${regulations.length} regulations, ${municipal.laws.length} bylaws, ${orders.length} extension orders, ${treaties.length} treaty files, ${upcoming.length} upcoming entries`);

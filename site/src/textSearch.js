@@ -1,15 +1,15 @@
-// Search inside the laws, over the static Pagefind index built after `docusaurus build`.
+// Search inside the laws of a country, over its static Pagefind index (scripts/search-index.js).
 
 import {words} from './lawIndex';
 
-let pagefind;
-function load(baseUrl) {
-  pagefind ||= import(/* webpackIgnore: true */ `${baseUrl}pagefind/pagefind.js`).then(async pf => {
+const loaded = {};
+function load(baseUrl, country) {
+  loaded[country] ||= import(/* webpackIgnore: true */ `${baseUrl}pagefind/${country}/pagefind.js`).then(async pf => {
     await pf.options({excerptLength: 30});
     return pf;
   });
-  pagefind.catch(() => { pagefind = null; });
-  return pagefind;
+  loaded[country].catch(() => { delete loaded[country]; });
+  return loaded[country];
 }
 
 // Pagefind has no Hebrew stemming, so a word is also looked up behind its prefix letters.
@@ -44,13 +44,14 @@ async function findWord(pf, word, options) {
   return byPage;
 }
 
-// Pages of one type ("law" or "regulation") holding every word, best first.
+// Pages of one type ("law", "regulation"; see `type` in the country file) holding every word, best first.
 // A query in quotes is matched as typed.
-export async function searchText(baseUrl, query, type) {
-  const pf = await load(baseUrl);
+export async function searchText(baseUrl, country, query, type) {
+  const pf = await load(baseUrl, country.key);
   const options = {filters: {type}};
   const exact = (await pf.search(query, options)).results;
   if (/^["״”“].*["״”“]$/.test(query.trim())) return exact;
+  if (country.lang !== 'he') return exact; // Pagefind knows the forms of words in other languages
 
   const perWord = await Promise.all(query.replace(/["״“”]/g, '').split(/\s+/).filter(Boolean).map(w => findWord(pf, w, options)));
   if (!perWord.length) return [];

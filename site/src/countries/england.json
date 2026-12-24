@@ -1,0 +1,30 @@
+{
+  "key": "england",
+  "ready": false,
+  "lang": "en",
+  "dir": "ltr",
+  "locale": "en_GB",
+  "jsonLdCountryName": "United Kingdom",
+  "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+  "label": "England",
+  "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "collections": {
+    "laws": {
+      "type": "law",
+      "path": "laws/england",
+      "files": "laws/uk/england",
+      "indexLabel": "Laws of England",
+      "title": "Acts", "one": "One Act", "many": "Acts", "inText": "Inside the Acts",
+      "menu": {
+        "by": {"year": "Year"},
+        "links": {"/laws/england": "All Acts and reading guide"}
+      },
+      "filter": {
+        "example": "e.g. theft",
+        "fields": {"year": "Year", "status": "Status"},
+        "details": ["year"],
+        "byName": true
+      }
+    }
+  }
+}

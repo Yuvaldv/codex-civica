@@ -3,7 +3,7 @@
 Acquisition + conversion for England-applicable UK legislation, sourced as CLML XML from
 legislation.gov.uk. No LLM anywhere in this path — CLML is a single authoritative witness, not a
 noisy one, so there is nothing to reconcile. Site integration (Phases 10/11) is live at
-`/laws/england` on the Docusaurus site; see `site/src/countryConfig.js`.
+`/laws/england` on the Docusaurus site; see `site/src/countries/england.json`.
 
 ```
 legislation.gov.uk (CLML XML)

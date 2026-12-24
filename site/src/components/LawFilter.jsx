@@ -1,8 +1,9 @@
 import React, {useDeferredValue, useEffect, useId, useMemo, useState} from 'react';
 import Link from '@docusaurus/Link';
 import {useLocation} from '@docusaurus/router';
+import {say, wordsFor} from '../words';
 import {LawBadge} from './ForceStatus';
-import {findByName, lawPath, matchText} from '../lawIndex';
+import {findByName, lawPath, loadForFilter, matchText} from '../lawIndex';
 import styles from './lawFilter.module.css';
 
 const PAGE = 50;
@@ -14,12 +15,12 @@ const matches = (law, chosen, except) =>
   Object.keys(chosen).every(key => key === 'q' || key === except || !chosen[key] || valuesOf(law, key).includes(chosen[key]));
 
 // The choices of one filter, given the others, with how many laws each leaves.
-function choices(laws, chosen, key) {
+function choices(laws, chosen, key, lang) {
   const counts = new Map();
   for (const law of laws) {
     if (matches(law, chosen, key)) for (const value of valuesOf(law, key)) counts.set(value, (counts.get(value) ?? 0) + 1);
   }
-  return [...counts].sort(([a], [b]) => (key === 'year' ? b - a : a.localeCompare(b, 'he')));
+  return [...counts].sort(([a], [b]) => (key === 'year' ? b - a : a.localeCompare(b, lang)));
 }
 
 const best = (counts, query) => counts
@@ -95,13 +96,16 @@ function Field({label, example, missing, value, counts, onChoose}) {
   );
 }
 
-// A list of laws, narrowed by words and fields. The choice is kept in the address, so it can be shared.
-//   load      gives the laws; fields are read from them by key
-//   fields    {key: label}, each a list to choose from
-//   suggest   {key, example, missing}: a field with too many values for a list, which suggests while typing
+// A collection, narrowed by words and fields. The choice is kept in the address, so it can be shared.
+// The country file describes it:
 //   one, many the name of what is listed: חוק אחד, חוקים
+//   filter    fields    {key: label}, each a list to choose from
+//             suggest   {key, example, missing}: a field with too many values for a list, which suggests while typing
+//             details   the fields shown beside each name
 //   children  shown in place of the results as long as nothing is chosen
-export default function LawFilter({load, fields, suggest, example, one, many, details, children}) {
+export default function LawFilter({country, name, children}) {
+  const {one, many, filter: {fields, suggest, example, details}} = country.collections[name];
+  const {list: terms} = wordsFor(country);
   const empty = useMemo(() => Object.fromEntries(['q', ...Object.keys(fields)].map(key => [key, ''])), [fields]);
   const [laws, setLaws] = useState(null);
   const [chosen, setChosen] = useState(empty);
@@ -109,7 +113,7 @@ export default function LawFilter({load, fields, suggest, example, one, many, de
   const location = useLocation();
   const query = useDeferredValue(chosen.q);
 
-  useEffect(() => { load().then(setLaws); }, [load]);
+  useEffect(() => { loadForFilter(country.key, name).then(setLaws); }, [country, name]);
   // On arrival, and when a link leads here again with another choice.
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
@@ -126,8 +130,8 @@ export default function LawFilter({load, fields, suggest, example, one, many, de
   };
 
   const options = useMemo(
-    () => Object.fromEntries(Object.keys(fields).map(key => [key, choices(laws ?? [], chosen, key)])),
-    [laws, chosen, fields],
+    () => Object.fromEntries(Object.keys(fields).map(key => [key, choices(laws ?? [], chosen, key, country.lang)])),
+    [laws, chosen, fields, country],
   );
   const found = useMemo(() => {
     const kept = (laws ?? []).filter(law => matches(law, chosen));
@@ -137,10 +141,10 @@ export default function LawFilter({load, fields, suggest, example, one, many, de
   const idle = children && !Object.values(chosen).some(Boolean);
 
   return (
-    <section aria-label={`חיפוש ${many}`}>
+    <section aria-label={say(terms.searchIn, {many})}>
       <div className={styles.filters}>
         <label className={styles.name}>
-          מילים מהשם או מהנושא
+          {terms.wordsOf}
           <input type="search" value={chosen.q} onChange={e => choose('q', e.target.value)} placeholder={example} />
         </label>
         {suggest && (
@@ -151,7 +155,7 @@ export default function LawFilter({load, fields, suggest, example, one, many, de
           <label key={key}>
             {label}
             <select value={chosen[key]} onChange={e => choose(key, e.target.value)}>
-              <option value="">הכול</option>
+              <option value="">{terms.all}</option>
               {chosen[key] && !options[key].some(([v]) => v === chosen[key]) && <option>{chosen[key]}</option>}
               {options[key].map(([value, count]) => <option key={value} value={value}>{value} ({count})</option>)}
             </select>
@@ -161,13 +165,13 @@ export default function LawFilter({load, fields, suggest, example, one, many, de
       {idle ? children : (
         <>
           <p className={styles.count} aria-live="polite">
-            {laws ? <strong>{found.length === 1 ? one : `${found.length.toLocaleString('he-IL')} ${many}`}</strong> : 'טוען…'}
+            {laws ? <strong>{found.length === 1 ? one : `${found.length.toLocaleString(country.locale.replace('_', '-'))} ${many}`}</strong> : terms.loading}
             {Object.values(chosen).some(Boolean) && (
               <button type="button" className={styles.clear} onClick={() => {
                 setChosen(empty);
                 setShown(PAGE);
                 window.history.replaceState(window.history.state, '', window.location.pathname);
-              }}>ניקוי הסינון</button>
+              }}>{terms.clear}</button>
             )}
           </p>
           <ul className={styles.list}>
@@ -179,7 +183,7 @@ export default function LawFilter({load, fields, suggest, example, one, many, de
             ))}
           </ul>
           {found.length > shown && (
-            <button type="button" className="button button--secondary" onClick={() => setShown(n => n + PAGE)}>עוד {many}</button>
+            <button type="button" className="button button--secondary" onClick={() => setShown(n => n + PAGE)}>{say(terms.more, {many})}</button>
           )}
         </>
       )}

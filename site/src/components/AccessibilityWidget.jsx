@@ -2,28 +2,9 @@ import React, {useCallback, useEffect, useRef, useState} from 'react';
 import Link from '@docusaurus/Link';
 import {useLocation} from '@docusaurus/router';
 import {KEY, SIZES, SPACINGS} from '../a11ySettings';
+import {WORDS} from '../words';
 import styles from './accessibility.module.css';
 
-const TEXT = {
-  he: {
-    title: 'נגישות', close: 'סגירה', reset: 'איפוס ההגדרות', statement: 'הצהרת נגישות (באנגלית)',
-    size: 'גודל טקסט', smaller: 'הקטנת הטקסט', larger: 'הגדלת הטקסט',
-    spacing: 'ריווח', normal: 'רגיל', wide: 'מרווח', wider: 'מרווח מאוד',
-    contrast: 'ניגודיות', none: 'רגילה', dark: 'רקע שחור', light: 'רקע לבן',
-    font: 'גופן קריא', links: 'הדגשת קישורים', headings: 'הדגשת כותרות', gray: 'גווני אפור',
-    cursor: 'סמן גדול', still: 'עצירת תנועה', ruler: 'סרגל קריאה', mask: 'חלון קריאה', bold: 'טקסט מודגש',
-    read: 'הקראת הדף', stop: 'עצירת ההקראה', readHint: 'אפשר לסמן קטע כדי להקריא רק אותו.',
-  },
-  en: {
-    title: 'Accessibility', close: 'Close', reset: 'Reset settings', statement: 'Accessibility policy',
-    size: 'Text size', smaller: 'Smaller text', larger: 'Larger text',
-    spacing: 'Spacing', normal: 'Normal', wide: 'Wide', wider: 'Wider',
-    contrast: 'Contrast', none: 'Normal', dark: 'Black background', light: 'White background',
-    font: 'Readable font', links: 'Highlight links', headings: 'Highlight headings', gray: 'Grayscale',
-    cursor: 'Large cursor', still: 'Stop motion', ruler: 'Reading ruler', mask: 'Reading window', bold: 'Bold text',
-    read: 'Read page aloud', stop: 'Stop reading', readHint: 'Select a passage to hear only that.',
-  },
-};
 const SWITCHES = ['font', 'bold', 'links', 'headings', 'ruler', 'mask', 'cursor', 'still', 'gray'];
 
 function stored() {
@@ -43,7 +24,7 @@ function useReader(lang) {
   const [reading, setReading] = useState(false);
   const run = useRef(0);
   const voiceFor = useCallback(() => window.speechSynthesis?.getVoices()
-    .find(v => (lang === 'he' ? /^(he|iw)\b/i : /^en\b/i).test(v.lang)), [lang]);
+    .find(v => (lang === 'he' ? /^(he|iw)\b/i : new RegExp(`^${lang}\\b`, 'i')).test(v.lang)), [lang]);
 
   useEffect(() => {
     const synth = window.speechSynthesis;
@@ -115,14 +96,14 @@ export default function AccessibilityWidget() {
   const button = useRef(null);
   const panel = useRef(null);
   const selection = useRef('');
-  const t = TEXT[lang];
+  const t = WORDS[lang].accessibility;
   const {available, reading, start, stop} = useReader(lang);
 
   useEffect(() => { setSettings(stored()); }, []);
   useEffect(() => stop(), [pathname, stop]);
   useEffect(() => { // the menu speaks the language of the page
     const html = document.documentElement;
-    const look = () => setLang(html.lang.startsWith('he') ? 'he' : 'en');
+    const look = () => { const own = html.lang.slice(0, 2); setLang(own in WORDS ? own : 'en'); };
     look();
     const observer = new MutationObserver(look);
     observer.observe(html, {attributes: true, attributeFilter: ['lang']});
@@ -169,7 +150,7 @@ export default function AccessibilityWidget() {
   );
 
   return (
-    <div className={styles.widget} dir={lang === 'he' ? 'rtl' : 'ltr'} lang={lang} data-pagefind-ignore="all">
+    <div className={styles.widget} dir={WORDS[lang].dir} lang={lang} data-pagefind-ignore="all">
       {settings.ruler && <Ruler />}
       {settings.mask && <Ruler mask />}
       <button ref={button} type="button" className={styles.launcher} aria-expanded={open} aria-controls="a11y-panel"

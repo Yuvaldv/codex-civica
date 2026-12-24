@@ -7,11 +7,11 @@ hide_table_of_contents: true
 slug: /
 ---
 
-import TreatyIndex from '@site/src/components/TreatyIndex';
+import CollectionIndex from '@site/src/components/CollectionIndex';
 
 אמנות והסכמים שמדינת ישראל חתמה עליהם עם מדינות אחרות ועם ארגונים בינלאומיים, למשל בנושאי מס, הסגרה, סחר, תעופה, ביטול אשרות וזכויות אדם.
 
-<TreatyIndex />
+<CollectionIndex />
 
 ## על האוסף
 
