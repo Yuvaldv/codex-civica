@@ -17,6 +17,18 @@ Codex Civica aims to make legislative text readable and navigable for as many pe
 - Added descriptive, per-page titles and meta descriptions so pages are distinguishable when browsing with a screen reader or in search results.
 - Preserved the numbering and hierarchical structure of legal text (sections, subsections, clauses) using semantic markdown headings, so the structure is conveyed to assistive technology, not just visually.
 
+## Accessibility menu
+
+The round button at the bottom left of every page opens a menu that works with the keyboard and with a screen reader. It can:
+
+- enlarge the text up to 200% and widen the spacing;
+- switch to a high-contrast black or white background, or to grayscale;
+- use a plain, readable font or bold text, and highlight links and headings;
+- enlarge the cursor, stop motion, and show a reading ruler or a reading window that darkens the rest of the page;
+- read the page or a selected passage aloud, where your device has a voice for the language of the page.
+
+Your choices are kept in your own browser and apply to the whole site. The menu is our own code and loads nothing from other companies. It adds to the accessibility of the pages and does not replace it.
+
 ## Known limitations
 
 - Legal text on this site is converted automatically from the sources credited on each page. Some complex tables may be hard to follow with a screen reader, and pictures in a law are linked rather than shown.

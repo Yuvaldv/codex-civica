@@ -8,6 +8,7 @@ import {fullRegulations} from './src/lawIndex';
 import COUNTRIES from './src/countries.json';
 import crossLinks from './scripts/remark-cross-links';
 import textPages, {pagesOf} from './scripts/text-pages';
+import {EARLY as a11yEarly} from './src/a11ySettings';
 import singleH1 from './scripts/remark-single-h1';
 import {remarkFutureNotes} from './scripts/future-notes';
 
@@ -131,7 +132,7 @@ const config: Config = {
               .map(item => ({...item, lastmod: textDate(item.url)})),
         },
         theme: {
-          customCss: './src/css/custom.css',
+          customCss: ['./src/css/custom.css', './src/css/accessibility.css'],
         },
       } satisfies Preset.Options,
     ],
@@ -215,6 +216,8 @@ const config: Config = {
       },
     ],
   ],
+
+  headTags: [{tagName: 'script', attributes: {}, innerHTML: a11yEarly}],
 
   themeConfig: {
     image: 'img/social-card.jpg',

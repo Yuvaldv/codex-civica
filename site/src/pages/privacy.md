@@ -19,6 +19,10 @@ We do not operate our own tracking, analytics, or advertising scripts on this si
 
 Search runs in your browser, over index files stored on this site. What you search for is not sent to a search provider. Your choice of how to arrange the law list is kept in your browser's local storage.
 
+## Accessibility menu
+
+The display settings you choose in the accessibility menu are kept in your browser's local storage and are not sent to us. Reading aloud uses the voices of your browser or device; some browsers produce certain voices through their own online service, under their own privacy terms.
+
 ## Hosting
 
 This site is hosted on GitHub Pages. Requests to load the site pass through GitHub's infrastructure, which may log standard web request data (such as IP address, browser type, and request time) as part of its own hosting operations. That processing is governed by [GitHub's Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement), not by us.

@@ -1,0 +1,70 @@
+/* What the accessibility menu changes; see src/a11ySettings.js and components/AccessibilityWidget.jsx. */
+
+html[data-a11y-size='110'] { font-size: 110%; }
+html[data-a11y-size='125'] { font-size: 125%; }
+html[data-a11y-size='150'] { font-size: 150%; }
+html[data-a11y-size='175'] { font-size: 175%; }
+html[data-a11y-size='200'] { font-size: 200%; }
+
+html[data-a11y-spacing] main :is(p, li, td, h1, h2, h3, h4, small) {
+  line-height: 2.1 !important;
+  word-spacing: 0.12em;
+  letter-spacing: 0.03em;
+}
+html[data-a11y-spacing='wider'] main :is(p, li, td, h1, h2, h3, h4, small) {
+  line-height: 2.5 !important;
+  word-spacing: 0.24em;
+  letter-spacing: 0.08em;
+}
+
+html[data-a11y-font] body :not(code, pre, svg *) {
+  font-family: Arial, Verdana, sans-serif !important;
+  font-style: normal !important;
+}
+
+html[data-a11y-bold] main :is(p, li, td, small, span, a) { font-weight: 700 !important; }
+
+html[data-a11y-links] main a {
+  text-decoration: underline !important;
+  text-decoration-thickness: 2px !important;
+  outline: 1px dashed currentColor;
+  outline-offset: 2px;
+}
+
+html[data-a11y-headings] main :is(h1, h2, h3, h4) {
+  padding-inline-start: 0.6rem;
+  border-inline-start: 5px solid currentColor;
+  text-decoration: underline;
+}
+
+/* On <html> itself a filter does not move what is fixed to the window. */
+html[data-a11y-gray] { filter: grayscale(1); }
+
+html[data-a11y-cursor], html[data-a11y-cursor] * {
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 24 24'%3E%3Cpath d='M3 1v18l5-4.5 3.2 7.5 3.3-1.4-3.2-7.300H18z' fill='%23000' stroke='%23fff' stroke-width='1.5'/%3E%3C/svg%3E") 6 2, auto !important;
+}
+
+html[data-a11y-still], html[data-a11y-still] *, html[data-a11y-still] *::before, html[data-a11y-still] *::after {
+  animation: none !important;
+  transition: none !important;
+  scroll-behavior: auto !important;
+}
+
+html[data-a11y-contrast='dark'] { --a11y-back: #000; --a11y-text: #fff; --a11y-link: #ff0; color-scheme: dark; }
+html[data-a11y-contrast='light'] { --a11y-back: #fff; --a11y-text: #000; --a11y-link: #00c; color-scheme: light; }
+html[data-a11y-contrast] body, html[data-a11y-contrast] body :not(svg, svg *, img) {
+  background-color: var(--a11y-back) !important;
+  color: var(--a11y-text) !important;
+  border-color: var(--a11y-text) !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+html[data-a11y-contrast] body :is(a, a *):not(svg, svg *) { color: var(--a11y-link) !important; }
+html[data-a11y-contrast] main a { text-decoration: underline; }
+html[data-a11y-contrast] body mark { outline: 2px solid var(--a11y-link); }
+html[data-a11y-contrast] body :focus-visible { outline: 3px solid var(--a11y-link) !important; outline-offset: 2px; }
+/* The reading ruler and window and the shade behind the mobile menu stay see-through. */
+html[data-a11y-contrast] body :is([data-a11y-guide], .navbar-sidebar__backdrop) { background-color: transparent !important; }
+html[data-a11y-contrast] body [data-a11y-guide='mask'] { box-shadow: 0 0 0 200vmax rgba(110, 110, 110, 0.75) !important; }
+
+[data-a11y-reading] { outline: 3px solid #d97706; outline-offset: 4px; }
