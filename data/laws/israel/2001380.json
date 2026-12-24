@@ -2018,6 +2018,8 @@
          "text": "מנהל תיקים כהגדרתו "
         },
         {
+         "kind": "link",
+         "law": "2000451",
          "runs": [
           {
            "text": "בחוק הייעוץ"
@@ -4588,6 +4590,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "4(3)"
@@ -4598,6 +4602,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-45",
        "runs": [
         {
          "text": "45(ג)"
@@ -4608,6 +4614,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-52",
        "runs": [
         {
          "text": "ו-52"
@@ -4727,6 +4735,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-38",
        "runs": [
         {
          "text": "ו-38"
@@ -5292,6 +5302,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-38",
        "runs": [
         {
          "text": "ו-38"
@@ -5521,6 +5533,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-42",
        "runs": [
         {
          "text": "ו-42"

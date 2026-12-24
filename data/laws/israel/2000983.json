@@ -2078,6 +2078,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-19",
        "runs": [
         {
          "text": "19"
@@ -2088,6 +2090,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-21",
        "runs": [
         {
          "text": "21(ב)"
@@ -2098,6 +2102,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-25",
        "runs": [
         {
          "text": "25(ב)"
@@ -2108,6 +2114,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-29",
        "runs": [
         {
          "text": "29"

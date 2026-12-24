@@ -404,6 +404,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-2ב",
        "runs": [
         {
          "text": "2ב"
@@ -414,6 +416,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "4"

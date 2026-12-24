@@ -1235,6 +1235,9 @@
        "text": " כדי לגרוע מזכויותיו של עצור לפי "
       },
       {
+       "kind": "link",
+       "law": "2001118",
+       "section": "section-9",
        "runs": [
         {
          "text": "סעיף 9 לחוק המעצרים"
@@ -2162,6 +2165,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-19ו",
        "runs": [
         {
          "text": "19ו"
@@ -2243,6 +2248,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-19ו",
        "runs": [
         {
          "text": "19ו"
@@ -2350,6 +2357,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-19ג",
        "runs": [
         {
          "text": "19ג"
@@ -2360,6 +2369,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-19ד",
        "runs": [
         {
          "text": "19ד"
@@ -2649,6 +2660,9 @@
        "text": "על אף הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000634",
+       "section": "section-13",
        "runs": [
         {
          "text": "סעיפים 13"
@@ -4405,6 +4419,9 @@
            "text": "הוא הורשע בעבירה לפי "
           },
           {
+           "kind": "link",
+           "law": "2000479",
+           "section": "section-300",
            "runs": [
             {
              "text": "סעיפים 300"
@@ -4415,6 +4432,9 @@
            "text": ", "
           },
           {
+           "kind": "link",
+           "law": "2000479",
+           "section": "section-301א",
            "runs": [
             {
              "text": "301א"
@@ -4425,6 +4445,9 @@
            "text": ", "
           },
           {
+           "kind": "link",
+           "law": "2000479",
+           "section": "section-301ב",
            "runs": [
             {
              "text": "301ב"
@@ -4435,6 +4458,9 @@
            "text": ", "
           },
           {
+           "kind": "link",
+           "law": "2000479",
+           "section": "section-302",
            "runs": [
             {
              "text": "302"
@@ -4466,6 +4492,9 @@
            "text": "הוא הורשע בעבירה לפי "
           },
           {
+           "kind": "link",
+           "law": "2000479",
+           "section": "section-406",
            "runs": [
             {
              "text": "סעיפים 406"
@@ -4476,6 +4505,9 @@
            "text": ", "
           },
           {
+           "kind": "link",
+           "law": "2000479",
+           "section": "section-407",
            "runs": [
             {
              "text": "407"
@@ -4486,6 +4518,9 @@
            "text": ", "
           },
           {
+           "kind": "link",
+           "law": "2000479",
+           "section": "section-413ב",
            "runs": [
             {
              "text": "413ב"
@@ -5355,6 +5390,8 @@
          "text": "הוראות "
         },
         {
+         "kind": "link",
+         "law": "2001118",
          "runs": [
           {
            "text": "סעיף 35(ז), (ט) ו־(י) לחוק המעצרים"
@@ -5415,6 +5452,9 @@
          "text": "\"אסיר\" - למעט עצור שטרם הוגש נגדו כתב אישום או נאשם העצור עד תום ההליכים המשפטיים לפי "
         },
         {
+         "kind": "link",
+         "law": "2001118",
+         "section": "section-21",
          "runs": [
           {
            "text": "סעיף 21 לחוק המעצרים"
@@ -5642,6 +5682,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-45א",
        "runs": [
         {
          "text": "45א"
@@ -6007,6 +6049,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-47ב",
        "runs": [
         {
          "text": "47ב(ד)"
@@ -6933,6 +6977,9 @@
        "text": "אין בהוראות סעיף זה כדי לגרוע מסמכות שר לפי "
       },
       {
+       "kind": "link",
+       "law": "2000920",
+       "section": "section-44",
        "runs": [
         {
          "text": "סעיפים 44"
@@ -8025,6 +8072,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001122",
+       "section": "section-133ג",
        "runs": [
         {
          "text": "133ג"
@@ -8814,6 +8864,9 @@
          "text": "הוא הורשע בעבירות לפי "
         },
         {
+         "kind": "link",
+         "law": "2000479",
+         "section": "section-144ו",
          "runs": [
           {
            "text": "סעיפים 144ו"
@@ -8824,6 +8877,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000479",
+         "section": "section-329",
          "runs": [
           {
            "text": "329"
@@ -8834,6 +8890,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000479",
+         "section": "section-333",
          "runs": [
           {
            "text": "333"
@@ -8844,6 +8903,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000479",
+         "section": "section-335",
          "runs": [
           {
            "text": "335"
@@ -8854,6 +8916,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000479",
+         "section": "section-368ב",
          "runs": [
           {
            "text": "368ב"
@@ -9187,6 +9252,9 @@
          "text": ", או לפי "
         },
         {
+         "kind": "link",
+         "law": "2001267",
+         "section": "section-84",
          "runs": [
           {
            "text": "תקנה 84"
@@ -11521,6 +11589,9 @@
        "text": "הסמכויות המסורות לשוטר לפי "
       },
       {
+       "kind": "link",
+       "law": "2001118",
+       "section": "section-23",
        "runs": [
         {
          "text": "סעיפים 23"
@@ -11531,6 +11602,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "law": "2001118",
        "runs": [
         {
          "text": "ו־67 לחוק המעצרים"
@@ -11758,6 +11831,9 @@
        "text": "סוהר המעכב או עוצר אדם שאינו אסיר, יעבירו ללא דיחוי לשוטר או לתחנת המשטרה הקרובה ויחולו עליו ההוראות החלות על שוטר לפי "
       },
       {
+       "kind": "link",
+       "law": "2001118",
+       "section": "section-24",
        "runs": [
         {
          "text": "סעיפים 24 עד 26 לחוק המעצרים"
@@ -18040,6 +18116,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-115",
          "runs": [
           {
            "text": "115"
@@ -18415,6 +18493,9 @@
        "text": " לא תכלול ולא תגלה חומר או ידיעה אשר גילוים נאסר על פי הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000920",
+       "section": "section-44",
        "runs": [
         {
          "text": "סעיפים 44"
@@ -19147,6 +19228,9 @@
          "text": "על עיכוב לפי סעיף זה יחולו הוראות "
         },
         {
+         "kind": "link",
+         "law": "2001118",
+         "section": "section-72",
          "runs": [
           {
            "text": "סעיפים 72 עד 74 לחוק המעצרים"
@@ -23393,6 +23477,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-1",
        "runs": [
         {
          "text": "1"
@@ -23403,6 +23489,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-76",
        "runs": [
         {
          "text": "76"
@@ -23413,6 +23501,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-78",
        "runs": [
         {
          "text": "78"
@@ -23423,6 +23513,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-100",
        "runs": [
         {
          "text": "100"
@@ -23439,6 +23531,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-69",
        "runs": [
         {
          "text": "69"
@@ -23467,6 +23561,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-70",
        "runs": [
         {
          "text": "70"
@@ -23483,6 +23579,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-71",
        "runs": [
         {
          "text": "71"
@@ -23499,6 +23597,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-72",
        "runs": [
         {
          "text": "72"
@@ -23515,6 +23615,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-73",
        "runs": [
         {
          "text": "73"
@@ -23531,6 +23633,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-74",
        "runs": [
         {
          "text": "74"
@@ -23547,6 +23651,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-75",
        "runs": [
         {
          "text": "75"
@@ -23575,6 +23681,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-76",
        "runs": [
         {
          "text": "76"
@@ -23591,6 +23699,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-77",
        "runs": [
         {
          "text": "77"
@@ -23607,6 +23717,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-78",
        "runs": [
         {
          "text": "78"
@@ -23623,6 +23735,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-79",
        "runs": [
         {
          "text": "79"
@@ -23655,6 +23769,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-133",
        "runs": [
         {
          "text": "114(ב)"
@@ -23671,6 +23787,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-80",
        "runs": [
         {
          "text": "80(ב)"
@@ -23687,6 +23805,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-81",
        "runs": [
         {
          "text": "81"
@@ -23703,6 +23823,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-82",
        "runs": [
         {
          "text": "82"
@@ -23719,6 +23841,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-88",
        "runs": [
         {
          "text": "88"
@@ -23735,6 +23859,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-90",
        "runs": [
         {
          "text": "90"
@@ -23751,6 +23877,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-89",
        "runs": [
         {
          "text": "89"
@@ -23767,6 +23895,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-91",
        "runs": [
         {
          "text": "91"
@@ -23783,6 +23913,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-92",
        "runs": [
         {
          "text": "92"
@@ -23799,6 +23931,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-83",
        "runs": [
         {
          "text": "83(א)"
@@ -23815,6 +23949,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-83",
        "runs": [
         {
          "text": "83(ב)"
@@ -23831,6 +23967,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-85",
        "runs": [
         {
          "text": "85"
@@ -23847,6 +23985,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-84",
        "runs": [
         {
          "text": "84"
@@ -23863,6 +24003,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-86",
        "runs": [
         {
          "text": "86"
@@ -23879,6 +24021,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-87",
        "runs": [
         {
          "text": "87"
@@ -23895,6 +24039,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-93",
        "runs": [
         {
          "text": "93"
@@ -23911,6 +24057,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-96",
        "runs": [
         {
          "text": "96"
@@ -23927,6 +24075,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-87",
        "runs": [
         {
          "text": "87"
@@ -23943,6 +24093,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-95",
        "runs": [
         {
          "text": "95"
@@ -23959,6 +24111,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-97",
        "runs": [
         {
          "text": "97"
@@ -23975,6 +24129,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-98",
        "runs": [
         {
          "text": "98"
@@ -23991,6 +24147,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-99",
        "runs": [
         {
          "text": "99"
@@ -24007,6 +24165,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-100",
        "runs": [
         {
          "text": "100"
@@ -24290,6 +24450,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-2",
        "runs": [
         {
          "text": "2"
@@ -24306,6 +24468,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-3",
        "runs": [
         {
          "text": "3"
@@ -24322,6 +24486,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-5",
        "runs": [
         {
          "text": "5"
@@ -24332,6 +24498,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-40",
        "runs": [
         {
          "text": "40(ב)"
@@ -24348,6 +24516,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-130",
        "runs": [
         {
          "text": "111"
@@ -24364,6 +24534,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "4"
@@ -24380,6 +24552,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "7"
@@ -24390,6 +24564,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-39",
        "runs": [
         {
          "text": "39"
@@ -24406,6 +24582,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-8",
        "runs": [
         {
          "text": "8"
@@ -24422,6 +24600,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-67",
        "runs": [
         {
          "text": "67"
@@ -24438,6 +24618,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-9",
        "runs": [
         {
          "text": "9"
@@ -24454,6 +24636,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-10",
        "runs": [
         {
          "text": "10(א)"
@@ -24470,6 +24654,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-10",
        "runs": [
         {
          "text": "10(ב)"
@@ -24486,6 +24672,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-11",
        "runs": [
         {
          "text": "11"
@@ -24502,6 +24690,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-14",
        "runs": [
         {
          "text": "14(א)"
@@ -24518,6 +24708,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-13",
        "runs": [
         {
          "text": "13"
@@ -24534,6 +24726,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-14",
        "runs": [
         {
          "text": "14"
@@ -24550,6 +24744,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-15",
        "runs": [
         {
          "text": "15"
@@ -24566,6 +24762,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-16",
        "runs": [
         {
          "text": "16(א) רישה"
@@ -24582,6 +24780,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-16",
        "runs": [
         {
          "text": "16(א) סיפה"
@@ -24598,6 +24798,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-16",
        "runs": [
         {
          "text": "16(ב)"
@@ -24614,6 +24816,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-17",
        "runs": [
         {
          "text": "17"
@@ -24630,6 +24834,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-18",
        "runs": [
         {
          "text": "18"
@@ -24646,6 +24852,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-19",
        "runs": [
         {
          "text": "19"
@@ -24662,6 +24870,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-25",
        "runs": [
         {
          "text": "25"
@@ -24690,6 +24900,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-26",
        "runs": [
         {
          "text": "26"
@@ -24706,6 +24918,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-27",
        "runs": [
         {
          "text": "27"
@@ -24722,6 +24936,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-28",
        "runs": [
         {
          "text": "28"
@@ -24738,6 +24954,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-29",
        "runs": [
         {
          "text": "29"
@@ -24754,6 +24972,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-28",
        "runs": [
         {
          "text": "28 סיפה"
@@ -24770,6 +24990,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-30",
        "runs": [
         {
          "text": "30"
@@ -24786,6 +25008,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-31",
        "runs": [
         {
          "text": "31"
@@ -24802,6 +25026,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-32",
        "runs": [
         {
          "text": "32 רישה"
@@ -24818,6 +25044,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-34",
        "runs": [
         {
          "text": "34 רישה"
@@ -24834,6 +25062,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-35",
        "runs": [
         {
          "text": "35"
@@ -24850,6 +25080,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-34",
        "runs": [
         {
          "text": "34 סיפה"
@@ -24860,6 +25092,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-35",
        "runs": [
         {
          "text": "35"
@@ -24876,6 +25110,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-37",
        "runs": [
         {
          "text": "37"
@@ -24892,6 +25128,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-33",
        "runs": [
         {
          "text": "33"
@@ -24908,6 +25146,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-32",
        "runs": [
         {
          "text": "32 סיפה"
@@ -24924,6 +25164,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-36",
        "runs": [
         {
          "text": "36"
@@ -24940,6 +25182,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-46",
        "runs": [
         {
          "text": "46"
@@ -24956,6 +25200,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-8",
        "runs": [
         {
          "text": "8"
@@ -24972,6 +25218,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-41",
        "runs": [
         {
          "text": "41(א)"
@@ -24982,6 +25230,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-1",
        "runs": [
         {
          "text": "1"
@@ -24998,6 +25248,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-38",
        "runs": [
         {
          "text": "38"
@@ -25008,6 +25260,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-1",
        "runs": [
         {
          "text": "1"
@@ -25024,6 +25278,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-40",
        "runs": [
         {
          "text": "40(ב)"
@@ -25040,6 +25296,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-44",
        "runs": [
         {
          "text": "44(ב)"
@@ -25066,6 +25324,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-44",
        "runs": [
         {
          "text": "44(א)"
@@ -25082,6 +25342,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-44",
        "runs": [
         {
          "text": "44(ג)"
@@ -25114,6 +25376,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-51",
        "runs": [
         {
          "text": "51"
@@ -25130,6 +25394,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-52",
        "runs": [
         {
          "text": "52"
@@ -25146,6 +25412,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-47",
        "runs": [
         {
          "text": "47"
@@ -25162,6 +25430,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-48",
        "runs": [
         {
          "text": "48"
@@ -25178,6 +25448,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-45",
        "runs": [
         {
          "text": "45"
@@ -25194,6 +25466,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-49",
        "runs": [
         {
          "text": "49"
@@ -25210,6 +25484,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-50",
        "runs": [
         {
          "text": "50"
@@ -25220,6 +25496,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-130",
        "runs": [
         {
          "text": "111"
@@ -25236,6 +25514,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-53",
        "runs": [
         {
          "text": "53"
@@ -25252,6 +25532,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-54",
        "runs": [
         {
          "text": "54"
@@ -25268,6 +25550,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-55",
        "runs": [
         {
          "text": "55"
@@ -25284,6 +25568,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-56",
        "runs": [
         {
          "text": " 56 רישה"
@@ -25348,6 +25634,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-56",
        "runs": [
         {
          "text": "56(40)"
@@ -25364,6 +25652,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-56",
        "runs": [
         {
          "text": "56(41)"
@@ -25380,6 +25670,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-57",
        "runs": [
         {
          "text": "57"
@@ -25396,6 +25688,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-58",
        "runs": [
         {
          "text": "58"
@@ -25412,6 +25706,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-59",
        "runs": [
         {
          "text": "59"
@@ -25428,6 +25724,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-60",
        "runs": [
         {
          "text": "60"
@@ -25444,6 +25742,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-61",
        "runs": [
         {
          "text": "61"
@@ -25460,6 +25760,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-62",
        "runs": [
         {
          "text": "62"
@@ -25476,6 +25778,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-63",
        "runs": [
         {
          "text": "63"
@@ -25492,6 +25796,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-64",
        "runs": [
         {
          "text": "64"
@@ -25508,6 +25814,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-68",
        "runs": [
         {
          "text": "68"
@@ -25524,6 +25832,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-12",
        "runs": [
         {
          "text": "12(ב)"
@@ -25534,6 +25844,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-15",
        "runs": [
         {
          "text": "15(א)"
@@ -25544,6 +25856,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-65",
        "runs": [
         {
          "text": "65"
@@ -25560,6 +25874,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-66",
        "runs": [
         {
          "text": "66"
@@ -25576,6 +25892,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-132",
        "runs": [
         {
          "text": "113(1)-(6)"
@@ -25604,6 +25922,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-132",
        "runs": [
         {
          "text": "113(7)-(15)"
@@ -25632,6 +25952,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-132",
        "runs": [
         {
          "text": "113(8) סיפה"
@@ -25648,6 +25970,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-133",
        "runs": [
         {
          "text": "114(א)"
@@ -25664,6 +25988,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-22",
        "runs": [
         {
          "text": "22"
@@ -25680,6 +26006,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-23",
        "runs": [
         {
          "text": "23"
@@ -25696,6 +26024,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-24",
        "runs": [
         {
          "text": "24"
@@ -25712,6 +26042,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-21",
        "runs": [
         {
          "text": "21"
@@ -25728,6 +26060,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-20",
        "runs": [
         {
          "text": "20"
@@ -25744,6 +26078,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-131",
        "runs": [
         {
          "text": "112"

@@ -1778,6 +1778,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-17",
        "runs": [
         {
          "text": "ו-17(א)"
@@ -2338,6 +2340,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-9",
        "runs": [
         {
          "text": "9"
@@ -2348,6 +2352,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-10",
        "runs": [
         {
          "text": "ו-10"

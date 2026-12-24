@@ -726,6 +726,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-14",
        "runs": [
         {
          "text": "ו-14"
@@ -959,6 +961,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-23",
        "runs": [
         {
          "text": "23"
@@ -969,6 +973,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-23א",
        "runs": [
         {
          "text": "ו-23א"
@@ -1013,6 +1019,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-23",
        "runs": [
         {
          "text": "23"
@@ -1023,6 +1031,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-23א",
        "runs": [
         {
          "text": "ו-23א"
@@ -1095,6 +1105,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-21ב",
        "runs": [
         {
          "text": "ו-21ב"

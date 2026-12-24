@@ -1274,6 +1274,8 @@
            "text": " "
           },
           {
+           "kind": "link",
+           "section": "section-8",
            "runs": [
             {
              "text": "ו-8(ב)(1)"
@@ -1305,6 +1307,8 @@
            "text": ", "
           },
           {
+           "kind": "link",
+           "section": "section-8",
            "runs": [
             {
              "text": "8(ב)(1)"

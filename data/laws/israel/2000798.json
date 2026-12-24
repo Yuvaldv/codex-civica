@@ -972,6 +972,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-29",
          "runs": [
           {
            "text": "29"
@@ -982,6 +984,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-30",
          "runs": [
           {
            "text": "30"
@@ -992,6 +996,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-34",
          "runs": [
           {
            "text": "34"
@@ -1002,6 +1008,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-35",
          "runs": [
           {
            "text": "35(ב)"
@@ -1012,6 +1020,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-44",
          "runs": [
           {
            "text": "ו-44"
@@ -1043,6 +1053,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-89",
          "runs": [
           {
            "text": "ו-89"
@@ -3316,6 +3328,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-69",
        "runs": [
         {
          "text": "69(ג)"
@@ -3326,6 +3340,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-93",
        "runs": [
         {
          "text": "ו-93(ב)"
@@ -3799,6 +3815,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-19ד",
        "runs": [
         {
          "text": "19ד(ג)"
@@ -3809,6 +3827,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-19ה",
        "runs": [
         {
          "text": "19ה(ג)"
@@ -3819,6 +3839,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-19ו",
        "runs": [
         {
          "text": "ו-19ו(ח)"
@@ -3919,6 +3941,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-19ט",
        "runs": [
         {
          "text": "ו-19ט"
@@ -4532,6 +4556,9 @@
        "text": "בוגר בלימודי משפט, במוסד בישראל בעל רשיון לפי "
       },
       {
+       "kind": "link",
+       "law": "2000346",
+       "section": "section-25ד",
        "runs": [
         {
          "text": "סעיף 25ד"
@@ -4717,6 +4744,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-35",
        "runs": [
         {
          "text": "35(ב)"
@@ -4727,6 +4756,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-38",
        "runs": [
         {
          "text": "ו-38(א)"
@@ -4865,6 +4896,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-38",
        "runs": [
         {
          "text": "ו-38(א)"
@@ -5658,6 +5691,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-37א",
        "runs": [
         {
          "text": "37א"
@@ -5668,6 +5703,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-38",
        "runs": [
         {
          "text": "38"
@@ -9564,6 +9601,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-84",
        "runs": [
         {
          "text": "84"
@@ -11502,6 +11541,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-51",
        "runs": [
         {
          "text": "51"
@@ -12211,6 +12252,8 @@
          "text": " - למשך התקופות המפורטות "
         },
         {
+         "kind": "link",
+         "section": "section-49",
          "runs": [
           {
            "text": "באותה פסקה"
@@ -14629,6 +14672,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-8א",
        "runs": [
         {
          "text": "8א"
@@ -14639,6 +14684,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-9",
        "runs": [
         {
          "text": "9"
@@ -14649,6 +14696,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-13",
        "runs": [
         {
          "text": "ו-13"
@@ -14686,6 +14735,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-84",
        "runs": [
         {
          "text": "84(ב)"
@@ -14696,6 +14747,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-89",
        "runs": [
         {
          "text": "ו-89"

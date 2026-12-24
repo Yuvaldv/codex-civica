@@ -511,6 +511,9 @@
          "text": "תחילתם של "
         },
         {
+         "kind": "link",
+         "law": "2000205",
+         "section": "section-7ו",
          "runs": [
           {
            "text": "סעיפים 7ו"
@@ -1918,6 +1921,9 @@
          "text": ", ועל מינויו, יחולו הוראות "
         },
         {
+         "kind": "link",
+         "law": "2000289",
+         "section": "section-239",
          "runs": [
           {
            "text": "סעיפים 239(ד)"
@@ -1928,6 +1934,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000289",
+         "section": "section-241",
          "runs": [
           {
            "text": "241"
@@ -1938,6 +1947,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000289",
+         "section": "section-244",
          "runs": [
           {
            "text": "244"
@@ -1948,6 +1960,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000289",
+         "section": "section-245",
          "runs": [
           {
            "text": "245(א)"
@@ -1958,6 +1973,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000289",
+         "section": "section-245",
          "runs": [
           {
            "text": "245(א3)"
@@ -1968,6 +1986,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000289",
+         "section": "section-245",
          "runs": [
           {
            "text": "245(ב)"
@@ -1978,6 +1999,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000289",
+         "section": "section-246",
          "runs": [
           {
            "text": "246"
@@ -1988,6 +2012,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000289",
+         "section": "section-247",
          "runs": [
           {
            "text": "247"

@@ -357,6 +357,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "4"
@@ -407,6 +409,9 @@
        "text": "הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000944",
+       "section": "section-11",
        "runs": [
         {
          "text": "סעיף 11"
@@ -450,6 +455,9 @@
        "text": "הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000944",
+       "section": "section-11",
        "runs": [
         {
          "text": "סעיף 11"
@@ -493,6 +501,9 @@
        "text": "שר האוצר, באישור ועדת הכספים של הכנסת, רשאי להאריך את הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000944",
+       "section": "section-11",
        "runs": [
         {
          "text": "סעיף 11"
@@ -610,6 +621,8 @@
        "text": ", כנוסחו "
       },
       {
+       "kind": "link",
+       "section": "section-5",
        "runs": [
         {
          "text": "בסעיף האמור"

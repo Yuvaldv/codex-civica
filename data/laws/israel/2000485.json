@@ -351,6 +351,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-3",
        "runs": [
         {
          "text": "3"
@@ -426,6 +428,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-3",
        "runs": [
         {
          "text": "3"
@@ -436,6 +440,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "ו-4"
@@ -893,6 +899,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-10",
        "runs": [
         {
          "text": "ו-10"
@@ -1011,6 +1019,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-11",
        "runs": [
         {
          "text": "ו-11"
@@ -1043,6 +1053,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-23",
        "runs": [
         {
          "text": "23"
@@ -1558,6 +1570,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-36",
        "runs": [
         {
          "text": "36"
@@ -1568,6 +1582,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-43",
        "runs": [
         {
          "text": "ו-43(א)"
@@ -2310,6 +2326,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-31ד",
        "runs": [
         {
          "text": "31ד"
@@ -3150,6 +3168,9 @@
        "text": "תאגיד מתמזג שהוא עמותה, ימסור מסמכים או הודעות כאמור "
       },
       {
+       "kind": "link",
+       "law": "2000289",
+       "section": "section-317",
        "runs": [
         {
          "text": "בסעיפים 317"
@@ -3218,6 +3239,9 @@
      "number": "(8)",
      "runs": [
       {
+       "kind": "link",
+       "law": "2000289",
+       "section": "section-320",
        "runs": [
         {
          "text": "סעיפים 320"
@@ -3907,6 +3931,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-38א",
        "runs": [
         {
          "text": "38א"
@@ -3917,6 +3943,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-39",
        "runs": [
         {
          "text": "ו-39"
@@ -4347,6 +4375,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-10",
          "runs": [
           {
            "text": "10"
@@ -6105,6 +6135,9 @@
        "text": "על פירוק עמותה לפי צו בית המשפט יחולו, בשינויים המחויבים, ובשינויים הנובעים מאופייה של העמותה כתאגיד שלא למטרות רווח ובכפוף להוראות חוק זה, הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000862",
+       "section": "section-258",
        "runs": [
         {
          "text": "סעיפים 258"
@@ -6115,6 +6148,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000862",
+       "section": "section-263",
        "runs": [
         {
          "text": "263"
@@ -6125,6 +6161,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000862",
+       "section": "section-264",
        "runs": [
         {
          "text": "264"
@@ -6135,6 +6174,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000862",
+       "section": "section-267",
        "runs": [
         {
          "text": "267"
@@ -6145,6 +6187,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000862",
+       "section": "section-270",
        "runs": [
         {
          "text": "270"
@@ -6155,6 +6200,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000862",
+       "section": "section-276",
        "runs": [
         {
          "text": "276"
@@ -6165,6 +6213,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000862",
+       "section": "section-281",
        "runs": [
         {
          "text": "281"
@@ -6175,6 +6226,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000862",
+       "section": "section-285",
        "runs": [
         {
          "text": "285"
@@ -6195,6 +6249,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000862",
+       "section": "section-307",
        "runs": [
         {
          "text": "307"
@@ -6205,6 +6262,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000862",
+       "section": "section-312",
        "runs": [
         {
          "text": "312"
@@ -6215,6 +6275,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000862",
+       "section": "section-313",
        "runs": [
         {
          "text": "313"
@@ -6235,6 +6298,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000862",
+       "section": "section-336",
        "runs": [
         {
          "text": "336"
@@ -6669,6 +6735,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-3",
        "runs": [
         {
          "text": "3"
@@ -6701,6 +6769,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "ו-7"
@@ -6786,6 +6856,9 @@
        "text": "אגודה קיימת שלא ביקשה להירשם כעמותה, רשאי הרשם למחוק אותה; על הליך המחיקה ועל החיאת האגודה לאחר מחיקתה יחולו הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000862",
+       "section": "section-368",
        "runs": [
         {
          "text": "סעיפים 368"
@@ -7129,6 +7202,9 @@
          "text": "ציון היותה נתמך שעיקר מימונו מתרומות מישויות מדיניות זרות או ציון כי שמות הישויות המדיניות הזרות שמהן קיבל את התרומות כאמור מפורטים באתר האינטרנט של הרשם, לפי "
         },
         {
+         "kind": "link",
+         "law": "2000650",
+         "section": "section-5א",
          "runs": [
           {
            "text": "סעיפים 5א(א) עד (ג) לחוק חובת גילוי"

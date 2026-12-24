@@ -712,6 +712,9 @@
          "text": "על אף האמור "
         },
         {
+         "kind": "link",
+         "law": "2000931",
+         "section": "section-3",
          "runs": [
           {
            "text": "בסעיפים 3"

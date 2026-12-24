@@ -2124,6 +2124,9 @@
        "text": " ולהעבירם לפי הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000839",
+       "section": "section-218",
        "runs": [
         {
          "text": "סעיפים 218"
@@ -2335,6 +2338,8 @@
          "text": " או לפי "
         },
         {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%99%D7%A6%D7%95%D7%90_%D7%A9%D7%9C_%D7%91%D7%A2%D7%9C%D7%99_%D7%97%D7%99%D7%99%D7%9D_%D7%95%D7%A9%D7%9C_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%9E%D7%9F_%D7%94%D7%97%D7%99",
          "runs": [
           {
            "text": "חוק לפיקוח על ייצוא"
@@ -2446,6 +2451,9 @@
      "kind": "paragraph",
      "runs": [
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-25",
        "runs": [
         {
          "text": "סעיפים 25"
@@ -2456,6 +2464,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-34",
        "runs": [
         {
          "text": "34"
@@ -2686,6 +2697,9 @@
            "text": "הוראות "
           },
           {
+           "kind": "link",
+           "law": "2000289",
+           "section": "section-171",
            "runs": [
             {
              "text": "סעיפים 171"
@@ -2763,6 +2777,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-32ט",
        "runs": [
         {
          "text": "ו-32ט(א)(5)(א)"
@@ -3632,6 +3648,9 @@
        "text": "על כהונתו של המנהל הכללי, השעייתה ופקיעתה יחולו הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-42",
        "runs": [
         {
          "text": "סעיפים 42"
@@ -3926,6 +3945,9 @@
        "text": "נושא משרה בתאגיד חב כלפי התאגיד חובת זהירות כאמור "
       },
       {
+       "kind": "link",
+       "law": "2000894",
+       "section": "section-35",
        "runs": [
         {
          "text": "בסעיפים 35"
@@ -4240,6 +4262,9 @@
        "text": " והוראות "
       },
       {
+       "kind": "link",
+       "law": "2000289",
+       "section": "section-160",
        "runs": [
         {
          "text": "סעיפים 160"
@@ -4344,6 +4369,9 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "law": "2000289",
+       "section": "section-146",
        "runs": [
         {
          "text": "וסעיפים 146(ב)"
@@ -4354,6 +4382,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000289",
+       "section": "section-147",
        "runs": [
         {
          "text": "147"
@@ -4364,6 +4395,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000289",
+       "section": "section-150",
        "runs": [
         {
          "text": "150"
@@ -4374,6 +4408,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000289",
+       "section": "section-151",
        "runs": [
         {
          "text": "151"
@@ -5724,6 +5761,8 @@
      "kind": "paragraph",
      "runs": [
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%99%D7%A6%D7%95%D7%90_%D7%A9%D7%9C_%D7%91%D7%A2%D7%9C%D7%99_%D7%97%D7%99%D7%99%D7%9D_%D7%95%D7%A9%D7%9C_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%9E%D7%9F_%D7%94%D7%97%D7%99",
        "runs": [
         {
          "text": "חוק לפיקוח על ייצוא"
@@ -5990,6 +6029,9 @@
      "kind": "paragraph",
      "runs": [
       {
+       "kind": "link",
+       "law": "2000839",
+       "section": "section-214",
        "runs": [
         {
          "text": "סעיפים 214"
@@ -6049,6 +6091,8 @@
      "kind": "paragraph",
      "runs": [
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%99%D7%A6%D7%95%D7%90_%D7%A9%D7%9C_%D7%91%D7%A2%D7%9C%D7%99_%D7%97%D7%99%D7%99%D7%9D_%D7%95%D7%A9%D7%9C_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%9E%D7%9F_%D7%94%D7%97%D7%99",
        "runs": [
         {
          "text": "סעיף 15 לחוק לפיקוח על ייצוא"

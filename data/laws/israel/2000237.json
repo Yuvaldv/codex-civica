@@ -2771,6 +2771,9 @@
          "text": ", למעט עסקה במקרקעין או התחייבות לעשות עסקה, כמשמעותן "
         },
         {
+         "kind": "link",
+         "law": "2000416",
+         "section": "section-6",
          "runs": [
           {
            "text": "בסעיפים 6"
@@ -3102,6 +3105,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-14א",
        "runs": [
         {
          "text": "14א"
@@ -3112,6 +3117,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-14ג",
        "runs": [
         {
          "text": "14ג"
@@ -3122,6 +3129,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-14ג1",
        "runs": [
         {
          "text": "14ג1"
@@ -3132,6 +3141,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-14ו",
        "runs": [
         {
          "text": "ו-14ו"
@@ -3558,6 +3569,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-14ג",
        "runs": [
         {
          "text": "ו-14ג"
@@ -4265,6 +4278,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-14ט",
        "runs": [
         {
          "text": "ו-14ט"
@@ -5584,6 +5599,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-14ג",
        "runs": [
         {
          "text": "ו-14ג"
@@ -5628,6 +5645,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-14ה",
        "runs": [
         {
          "text": "ו-14ה"
@@ -5659,6 +5678,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-14ה",
          "runs": [
           {
            "text": "ו-14ה"
@@ -5843,6 +5864,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-14ג",
        "runs": [
         {
          "text": "14ג(ג)"
@@ -5924,6 +5947,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-14ג",
        "runs": [
         {
          "text": "14ג(ג)"
@@ -8258,6 +8283,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-17ג",
        "runs": [
         {
          "text": "17ג"
@@ -8268,6 +8295,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-17ד",
        "runs": [
         {
          "text": "ו-17ד"
@@ -9279,6 +9308,9 @@
        "text": "לצורך ביצוע הוראות חוק זה, מורשה הממונה, יחד עם חשב הרשות, לייצג את הממשלה בעסקאות כאמור "
       },
       {
+       "kind": "link",
+       "law": "2001109",
+       "section": "section-4",
        "runs": [
         {
          "text": "בסעיפים 4"
@@ -10014,6 +10046,9 @@
          "text": "לחקור כל אדם הקשור לעבירה או שעשויות להיות לו ידיעות הנוגעות לביצוע העבירה; על חקירה לפי פסקה זו יחולו הוראות "
         },
         {
+         "kind": "link",
+         "law": "2000011",
+         "section": "section-2",
          "runs": [
           {
            "text": "סעיפים 2"
@@ -10046,7 +10081,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%9E%D7%A2%D7%A6%D7%A8_%D7%95%D7%97%D7%99%D7%A4%D7%95%D7%A9)",
+         "law": "2000952",
+         "section": "section-23",
          "runs": [
           {
            "text": "סעיף 23 לפקודת מעצר וחיפוש"
@@ -10057,6 +10093,9 @@
          "text": " ולבצעו; על חיפוש לפי פסקה זו יחולו הוראות "
         },
         {
+         "kind": "link",
+         "law": "2000952",
+         "section": "section-24",
          "runs": [
           {
            "text": "סעיפים 24(א)(1)"
@@ -10078,7 +10117,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%9E%D7%A2%D7%A6%D7%A8_%D7%95%D7%97%D7%99%D7%A4%D7%95%D7%A9)",
+         "law": "2000952",
          "runs": [
           {
            "text": "ו-45 לפקודת מעצר וחיפוש"
@@ -10099,7 +10138,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%9E%D7%A2%D7%A6%D7%A8_%D7%95%D7%97%D7%99%D7%A4%D7%95%D7%A9)",
+         "law": "2000952",
          "runs": [
           {
            "text": "הפרק הרביעי לפקודת מעצר וחיפוש"
@@ -10146,7 +10185,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%9E%D7%A2%D7%A6%D7%A8_%D7%95%D7%97%D7%99%D7%A4%D7%95%D7%A9)",
+       "law": "2000952",
+       "section": "section-23א",
        "runs": [
         {
          "text": "סעיף 23א לפקודת מעצר וחיפוש"
@@ -13886,6 +13926,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-22ז",
        "runs": [
         {
          "text": "ו-22ז"
@@ -13949,6 +13991,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-22ז",
        "runs": [
         {
          "text": "ו-22ז"
@@ -14793,6 +14837,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-22יג",
        "runs": [
         {
          "text": "22יג"
@@ -14803,6 +14849,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-22טז",
        "runs": [
         {
          "text": "22טז"
@@ -14813,6 +14861,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-22לו",
        "runs": [
         {
          "text": "ו-22לו"
@@ -14876,6 +14926,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-22יג",
        "runs": [
         {
          "text": "22יג"
@@ -14886,6 +14938,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-22טז",
        "runs": [
         {
          "text": "ו-22טז"
@@ -16536,6 +16590,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-22",
          "runs": [
           {
            "text": "ו-22"
@@ -16977,6 +17033,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-17ב",
          "runs": [
           {
            "text": "17ב(ד)"
@@ -16987,6 +17045,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-17ג",
          "runs": [
           {
            "text": "17ג"
@@ -16997,6 +17057,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-17ד",
          "runs": [
           {
            "text": "17ד"
@@ -17694,6 +17756,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "4"
@@ -17704,6 +17768,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-6",
        "runs": [
         {
          "text": "6"
@@ -17714,6 +17780,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "ו-7"
@@ -18449,6 +18517,8 @@
        "text": ", למעט "
       },
       {
+       "kind": "link",
+       "section": "section-14ט",
        "runs": [
         {
          "text": "פסקה (1) שבו"
@@ -18471,6 +18541,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-14ג",
        "runs": [
         {
          "text": "14ג(ג)"
@@ -18740,6 +18812,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-3",
        "runs": [
         {
          "text": "ו-3"
@@ -18886,6 +18960,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-17",
        "runs": [
         {
          "text": "ו-17"
@@ -19576,6 +19652,8 @@
        "text": "("
       },
       {
+       "kind": "link",
+       "section": "section-17ז",
        "runs": [
         {
          "text": "סעיף קטן (א)(3)"
@@ -19718,6 +19796,8 @@
        "text": "("
       },
       {
+       "kind": "link",
+       "section": "section-17ז",
        "runs": [
         {
          "text": "סעיף קטן (ב)"
@@ -19992,6 +20072,8 @@
        "text": "בעל רישיון כללי לשידורי כבלים לפי "
       },
       {
+       "kind": "link",
+       "law": "2000002",
        "runs": [
         {
          "text": "חוק התקשורת"
@@ -20017,6 +20099,8 @@
        "text": "בעל רישיון לשידורי לוויין לפי "
       },
       {
+       "kind": "link",
+       "law": "2000002",
        "runs": [
         {
          "text": "חוק התקשורת"
@@ -20146,6 +20230,8 @@
        "text": "עוסק העושה עם צרכן עסקה מתמשכת בעניין שירותי רפואה כמשמעותה "
       },
       {
+       "kind": "link",
+       "section": "section-13ה",
        "runs": [
         {
          "text": "בסעיף 13ה לחוק"
@@ -20210,6 +20296,8 @@
        "text": "שירות טלפוניה כהגדרתו "
       },
       {
+       "kind": "link",
+       "law": "2000002",
        "runs": [
         {
          "text": "בחוק התקשורת"
@@ -20968,6 +21056,8 @@
        "text": "1. "
       },
       {
+       "kind": "link",
+       "section": "section-22ג",
        "runs": [
         {
          "text": "22ג(א)(2)"
@@ -20995,6 +21085,8 @@
        "text": "2. "
       },
       {
+       "kind": "link",
+       "section": "section-22ג",
        "runs": [
         {
          "text": "22ג(א)(7)"
@@ -21022,6 +21114,8 @@
        "text": "3. "
       },
       {
+       "kind": "link",
+       "section": "section-22ג",
        "runs": [
         {
          "text": "22ג(א)(25א)(ב)"
@@ -21073,6 +21167,8 @@
        "text": "4. "
       },
       {
+       "kind": "link",
+       "section": "section-22ג",
        "runs": [
         {
          "text": "22ג(א)(26)"
@@ -21102,6 +21198,8 @@
        "text": "5. "
       },
       {
+       "kind": "link",
+       "section": "section-22ג",
        "runs": [
         {
          "text": "22ג(א)(27)"
@@ -21132,6 +21230,8 @@
        "text": "6. "
       },
       {
+       "kind": "link",
+       "section": "section-22ג",
        "runs": [
         {
          "text": "22ג(א)(31א)"
@@ -21169,6 +21269,8 @@
        "text": "7. "
       },
       {
+       "kind": "link",
+       "section": "section-22ג",
        "runs": [
         {
          "text": "22ג(ב)(1)"
@@ -21217,6 +21319,8 @@
        "text": "8. "
       },
       {
+       "kind": "link",
+       "section": "section-22ג",
        "runs": [
         {
          "text": "22ג(ב)(3)"
@@ -21254,6 +21358,8 @@
        "text": "9. "
       },
       {
+       "kind": "link",
+       "section": "section-22ג",
        "runs": [
         {
          "text": "22ג(ב)(8)"
@@ -21283,6 +21389,8 @@
        "text": "10. "
       },
       {
+       "kind": "link",
+       "section": "section-22ג",
        "runs": [
         {
          "text": "22ג(ב)(9)"
@@ -21334,6 +21442,8 @@
        "text": "11. "
       },
       {
+       "kind": "link",
+       "section": "section-22ג",
        "runs": [
         {
          "text": "22ג(ב)(10)"
@@ -21363,6 +21473,8 @@
        "text": "12. "
       },
       {
+       "kind": "link",
+       "section": "section-22ג",
        "runs": [
         {
          "text": "22ג(ב)(13)"
@@ -21390,6 +21502,8 @@
        "text": "13. "
       },
       {
+       "kind": "link",
+       "section": "section-22ג",
        "runs": [
         {
          "text": "22ג(ב)(14)"
@@ -21419,6 +21533,8 @@
        "text": "14. "
       },
       {
+       "kind": "link",
+       "section": "section-22ג",
        "runs": [
         {
          "text": "22ג(ב)(15)"
@@ -21448,6 +21564,8 @@
        "text": "15. "
       },
       {
+       "kind": "link",
+       "section": "section-22ג",
        "runs": [
         {
          "text": "22ג(ב)(16)"
@@ -21752,6 +21870,8 @@
        "text": "כל אחת מהעסקאות המפורטות להלן, לרבות מכירה של ציוד או ציוד קצה כהגדרתו "
       },
       {
+       "kind": "link",
+       "law": "2000002",
        "runs": [
         {
          "text": "בחוק התקשורת"
@@ -21771,6 +21891,8 @@
        "text": "עסקה למתן שירותי טלפוניה או שירות גישה לאינטרנט לפי "
       },
       {
+       "kind": "link",
+       "law": "2000002",
        "runs": [
         {
          "text": "חוק התקשורת"
@@ -21790,6 +21912,8 @@
        "text": "עסקה בעניין שידורים כהגדרתם "
       },
       {
+       "kind": "link",
+       "law": "2000002",
        "runs": [
         {
          "text": "בחוק התקשורת"

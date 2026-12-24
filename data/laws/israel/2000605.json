@@ -100,6 +100,9 @@
        "text": "”ילד” – כהגדרתו "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-1",
        "runs": [
         {
          "text": "בסעיפים 1"
@@ -199,6 +202,9 @@
        "text": "על תגמול לפי חוק זה יחולו, בשינויים המחויבים, הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-141",
        "runs": [
         {
          "text": "סעיפים 141"
@@ -209,6 +215,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-142",
        "runs": [
         {
          "text": "142"
@@ -219,6 +228,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-143",
        "runs": [
         {
          "text": "143"
@@ -229,6 +241,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-392",
        "runs": [
         {
          "text": "392"
@@ -239,6 +254,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-396",
        "runs": [
         {
          "text": "396"

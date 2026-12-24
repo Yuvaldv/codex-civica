@@ -2760,6 +2760,9 @@
        "text": "נושא משרה חב כלפי הרשות חובת זהירות כאמור "
       },
       {
+       "kind": "link",
+       "law": "2000894",
+       "section": "section-35",
        "runs": [
         {
          "text": "בסעיפים 35"
@@ -3687,6 +3690,9 @@
        "text": " וההוראות לפי "
       },
       {
+       "kind": "link",
+       "law": "2000289",
+       "section": "section-160",
        "runs": [
         {
          "text": "סעיפים 160"
@@ -3748,6 +3754,9 @@
        "text": "המועצה תמנה לרשות מבקר פנימי; הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-48",
        "runs": [
         {
          "text": "סעיפים 48"
@@ -4213,6 +4222,9 @@
        "text": "הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000289",
+       "section": "section-171",
        "runs": [
         {
          "text": "סעיפים 171"
@@ -7727,6 +7739,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-47ה",
        "runs": [
         {
          "text": "ו-47ה"
@@ -8024,6 +8038,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-5ב",
        "runs": [
         {
          "text": "ו-5ב"
@@ -8046,6 +8062,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-8א",
        "runs": [
         {
          "text": "8א"
@@ -8056,6 +8074,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-15לה",
        "runs": [
         {
          "text": "15לה"
@@ -8066,6 +8086,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-15לז",
        "runs": [
         {
          "text": "15לז"

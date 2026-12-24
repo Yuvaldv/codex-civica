@@ -471,6 +471,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-6",
        "runs": [
         {
          "text": "6"
@@ -481,6 +483,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "7"
@@ -491,6 +495,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-8",
        "runs": [
         {
          "text": "8"
@@ -501,6 +507,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-9",
        "runs": [
         {
          "text": "9(א)"
@@ -521,6 +529,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-13",
        "runs": [
         {
          "text": "ו-13"
@@ -1698,6 +1708,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-9",
        "runs": [
         {
          "text": "9(א)(1)"
@@ -1708,6 +1720,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-13",
        "runs": [
         {
          "text": "13(ג)"
@@ -1718,6 +1732,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-20",
        "runs": [
         {
          "text": "20"
@@ -1728,6 +1744,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-21",
        "runs": [
         {
          "text": "21"
@@ -1738,6 +1756,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-22",
        "runs": [
         {
          "text": "ו-22"

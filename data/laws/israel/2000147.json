@@ -1748,6 +1748,9 @@
        "text": "הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-158",
        "runs": [
         {
          "text": "סעיפים 158"
@@ -1758,6 +1761,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-160",
        "runs": [
         {
          "text": "160"

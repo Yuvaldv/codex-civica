@@ -228,6 +228,9 @@
          "text": "עבירה לפי "
         },
         {
+         "kind": "link",
+         "law": "2000479",
+         "section": "section-337",
          "runs": [
           {
            "text": "סעיפים 337"
@@ -333,6 +336,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000479",
+         "section": "section-249",
          "runs": [
           {
            "text": "249"
@@ -3383,6 +3389,8 @@
        "text": ", ראש הממשלה, או השר כאמור "
       },
       {
+       "kind": "link",
+       "section": "section-44",
        "runs": [
         {
          "text": "באותם סעיפים"
@@ -3845,6 +3853,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-50",
          "runs": [
           {
            "text": "50"
@@ -3960,6 +3970,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-50",
        "runs": [
         {
          "text": "50"
@@ -3970,6 +3982,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-50א",
        "runs": [
         {
          "text": "ו-50א"
@@ -4010,6 +4024,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-50",
          "runs": [
           {
            "text": "50(א)"
@@ -4030,6 +4046,8 @@
          "text": ", או שנפגע העבירה ויתר על החיסיון - עם הגשת כתב האישום יחול על הראיה חיסיון כאמור "
         },
         {
+         "kind": "link",
+         "section": "section-49",
          "runs": [
           {
            "text": "באותם סעיפים"
@@ -4090,6 +4108,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-50",
          "runs": [
           {
            "text": "50(א)"

@@ -270,6 +270,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-5",
        "runs": [
         {
          "text": "ו-5"
@@ -2509,6 +2511,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-34יא",
        "runs": [
         {
          "text": "34יא"
@@ -2519,6 +2523,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-34יב",
        "runs": [
         {
          "text": "ו-34יב"
@@ -2595,6 +2601,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-34יב",
        "runs": [
         {
          "text": "ו-34יב"
@@ -2638,6 +2646,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-34יא",
        "runs": [
         {
          "text": "34יא"
@@ -2648,6 +2658,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-34יב",
        "runs": [
         {
          "text": "ו-34יב"
@@ -3926,6 +3938,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-40ה",
        "runs": [
         {
          "text": "ו-40ה"
@@ -4485,6 +4499,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-40יא",
        "runs": [
         {
          "text": "ו-40יא"
@@ -5672,6 +5688,9 @@
        "text": " ויתרת תקופת המאסר שעל האסיר לשאת בעקבות הפסקה זו עולה על שלושה חודשים, יחול "
       },
       {
+       "kind": "link",
+       "law": "2001219",
+       "section": "section-2",
        "runs": [
         {
          "text": "סעיף 2 לחוק שחרור על-תנאי"
@@ -5698,6 +5717,9 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "law": "2001219",
+         "section": "section-2",
          "runs": [
           {
            "text": "סעיפים 2"
@@ -5742,6 +5764,9 @@
          "text": " ויתרת תקופת המאסר שעל האסיר לשאת בעקבות הפסקה זו עולה על שלושה חודשים, יחולו "
         },
         {
+         "kind": "link",
+         "law": "2001219",
+         "section": "section-2",
          "runs": [
           {
            "text": "סעיפים 2"
@@ -5752,6 +5777,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "law": "2001219",
          "runs": [
           {
            "text": "ו-3 לחוק שחרור על-תנאי"
@@ -9185,6 +9212,9 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "law": "2001118",
+       "section": "section-40",
        "runs": [
         {
          "text": "40"
@@ -9743,6 +9773,8 @@
        "text": "ההגנה לפי "
       },
       {
+       "kind": "link",
+       "section": "section-34יב",
        "runs": [
         {
          "text": "סעיפים 21"
@@ -9753,6 +9785,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-34יא",
        "runs": [
         {
          "text": "או 22"
@@ -9775,6 +9809,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-98",
        "runs": [
         {
          "text": "98"
@@ -9785,6 +9821,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-99",
        "runs": [
         {
          "text": "99"
@@ -9795,6 +9833,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-107",
        "runs": [
         {
          "text": "107"
@@ -9805,6 +9845,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-112",
        "runs": [
         {
          "text": "112"
@@ -10068,6 +10110,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-98",
        "runs": [
         {
          "text": "98"
@@ -11522,6 +11566,8 @@
        "text": " או שעומדים לעבור עבירה לפי אחד "
       },
       {
+       "kind": "link",
+       "section": "section-111",
        "runs": [
         {
          "text": "הסעיפים האלה"
@@ -11576,6 +11622,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-112",
        "runs": [
         {
          "text": "112"
@@ -11827,6 +11875,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-98",
        "runs": [
         {
          "text": "98"
@@ -11837,6 +11887,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-100",
        "runs": [
         {
          "text": "100"
@@ -11847,6 +11899,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-103",
        "runs": [
         {
          "text": "103"
@@ -15995,6 +16049,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-201",
        "runs": [
         {
          "text": "201"
@@ -16005,6 +16061,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-202",
        "runs": [
         {
          "text": "202"
@@ -16084,6 +16142,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-201",
        "runs": [
         {
          "text": "201"
@@ -16094,6 +16154,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-202",
        "runs": [
         {
          "text": "202"
@@ -16711,6 +16773,9 @@
        "text": "בית המשפט הדן בעבירה לפי סעיף זה שנעברה בידי בעל עסק במהלך עסקיו, רשאי להפעיל גם את הסמכויות לפי "
       },
       {
+       "kind": "link",
+       "law": "2001189",
+       "section": "section-16",
        "runs": [
         {
          "text": "סעיפים 16"
@@ -16895,6 +16960,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-205ג",
        "runs": [
         {
          "text": "205ג"
@@ -16905,6 +16972,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-205ד",
        "runs": [
         {
          "text": "205ד"
@@ -16915,6 +16984,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-214",
        "runs": [
         {
          "text": "ו-214"
@@ -18383,6 +18454,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-246",
        "runs": [
         {
          "text": "ו-246(א)"
@@ -18490,6 +18563,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-246",
        "runs": [
         {
          "text": "246"
@@ -19766,6 +19841,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-274",
        "runs": [
         {
          "text": "274"
@@ -19776,6 +19853,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-275",
        "runs": [
         {
          "text": "275"
@@ -19796,6 +19875,8 @@
        "text": ", בשינויים המחויבים, דינו - העונש הקבוע "
       },
       {
+       "kind": "link",
+       "section": "section-273",
        "runs": [
         {
          "text": "לאותם סעיפים"
@@ -21457,6 +21538,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-301א",
        "runs": [
         {
          "text": "ו-301א"
@@ -21488,6 +21571,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-301א",
        "runs": [
         {
          "text": "ו-301א"
@@ -21589,6 +21674,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-34יא",
          "runs": [
           {
            "text": "34יא"
@@ -21632,6 +21719,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-301א",
        "runs": [
         {
          "text": "ו-301א"
@@ -21654,6 +21743,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-34ט",
        "runs": [
         {
          "text": "34ט(ב)"
@@ -22505,6 +22596,8 @@
      "kind": "paragraph",
      "runs": [
       {
+       "kind": "link",
+       "section": "section-34יא",
        "runs": [
         {
          "text": "סעיף 22"
@@ -26097,6 +26190,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-346",
        "runs": [
         {
          "text": "346"
@@ -26107,6 +26202,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-348",
        "runs": [
         {
          "text": "348"
@@ -26117,6 +26214,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-351",
        "runs": [
         {
          "text": "ו-351"
@@ -26158,6 +26257,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-346",
        "runs": [
         {
          "text": "346"
@@ -26168,6 +26269,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-348",
        "runs": [
         {
          "text": "348"
@@ -26178,6 +26281,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-351",
        "runs": [
         {
          "text": "ו-351"
@@ -26209,6 +26314,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-346",
        "runs": [
         {
          "text": "346"
@@ -26219,6 +26326,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-348",
        "runs": [
         {
          "text": "348"
@@ -26229,6 +26338,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-351",
        "runs": [
         {
          "text": "ו-351"
@@ -26339,6 +26450,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-201",
          "runs": [
           {
            "text": "201"
@@ -26349,6 +26462,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-202",
          "runs": [
           {
            "text": "202"
@@ -26359,6 +26474,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-203",
          "runs": [
           {
            "text": "203"
@@ -26369,6 +26486,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-203ב",
          "runs": [
           {
            "text": "203ב"
@@ -26379,6 +26498,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-203ג",
          "runs": [
           {
            "text": "203ג"
@@ -26389,6 +26510,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-205א",
          "runs": [
           {
            "text": "205א"
@@ -26399,6 +26522,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-214",
          "runs": [
           {
            "text": "ו-214(ב1)"
@@ -26451,6 +26576,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-346",
          "runs": [
           {
            "text": "346"
@@ -26461,6 +26588,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-347א",
          "runs": [
           {
            "text": "347א"
@@ -26471,6 +26600,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-348",
          "runs": [
           {
            "text": "348"
@@ -26481,6 +26612,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-351",
          "runs": [
           {
            "text": "ו-351"
@@ -26512,6 +26645,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-362",
          "runs": [
           {
            "text": "ו-362"
@@ -26543,6 +26678,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-368ג",
          "runs": [
           {
            "text": "ו-368ג"
@@ -30003,6 +30140,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-425",
        "runs": [
         {
          "text": "ו-425"
@@ -34107,6 +34246,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-34כד",
            "runs": [
             {
              "text": "2"
@@ -34521,6 +34662,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-260",
            "runs": [
             {
              "text": "260(א)"
@@ -34537,6 +34680,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-261",
            "runs": [
             {
              "text": "261"
@@ -34553,6 +34698,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-260",
            "runs": [
             {
              "text": "260(ב)"
@@ -34637,6 +34784,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-497",
            "runs": [
             {
              "text": "497"
@@ -34653,6 +34802,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-262",
            "runs": [
             {
              "text": "262"
@@ -34669,6 +34820,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-498",
            "runs": [
             {
              "text": "498"
@@ -34685,6 +34838,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-499",
            "runs": [
             {
              "text": "499"
@@ -34701,6 +34856,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-499",
            "runs": [
             {
              "text": "499"
@@ -34717,6 +34874,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-500",
            "runs": [
             {
              "text": "500"
@@ -34745,6 +34904,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-133",
            "runs": [
             {
              "text": "133"
@@ -34761,6 +34922,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-134",
            "runs": [
             {
              "text": "134(א-ב)"
@@ -34777,6 +34940,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-134",
            "runs": [
             {
              "text": "134(ג)"
@@ -34793,6 +34958,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-135",
            "runs": [
             {
              "text": "135"
@@ -34809,6 +34976,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-136",
            "runs": [
             {
              "text": "136"
@@ -34849,6 +35018,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-137",
            "runs": [
             {
              "text": "137"
@@ -34865,6 +35036,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-138",
            "runs": [
             {
              "text": "138"
@@ -34881,6 +35054,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-139",
            "runs": [
             {
              "text": "139"
@@ -34897,6 +35072,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-159",
            "runs": [
             {
              "text": "159"
@@ -34913,6 +35090,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-140",
            "runs": [
             {
              "text": "140"
@@ -34929,6 +35108,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-141",
            "runs": [
             {
              "text": "141"
@@ -34945,6 +35126,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-142",
            "runs": [
             {
              "text": "142"
@@ -34961,6 +35144,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-143",
            "runs": [
             {
              "text": "143"
@@ -34977,6 +35162,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-144",
            "runs": [
             {
              "text": "144"
@@ -34993,6 +35180,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-501",
            "runs": [
             {
              "text": "501"
@@ -35009,6 +35198,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-144",
            "runs": [
             {
              "text": "144"
@@ -35025,6 +35216,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-165",
            "runs": [
             {
              "text": "165"
@@ -35041,6 +35234,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-166",
            "runs": [
             {
              "text": "166"
@@ -35057,6 +35252,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-167",
            "runs": [
             {
              "text": "167"
@@ -35073,6 +35270,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-145",
            "runs": [
             {
              "text": "145"
@@ -35089,6 +35288,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-147",
            "runs": [
             {
              "text": "147"
@@ -35105,6 +35306,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-146",
            "runs": [
             {
              "text": "146"
@@ -35121,6 +35324,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-148",
            "runs": [
             {
              "text": "148"
@@ -35137,6 +35342,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-149",
            "runs": [
             {
              "text": "149"
@@ -35153,6 +35360,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-160",
            "runs": [
             {
              "text": "160"
@@ -35169,6 +35378,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-161",
            "runs": [
             {
              "text": "161"
@@ -35185,6 +35396,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-150",
            "runs": [
             {
              "text": "150"
@@ -35195,6 +35408,8 @@
            "text": ", "
           },
           {
+           "kind": "link",
+           "section": "section-162",
            "runs": [
             {
              "text": "162"
@@ -35211,6 +35426,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-168",
            "runs": [
             {
              "text": "168"
@@ -35227,6 +35444,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-169",
            "runs": [
             {
              "text": "169"
@@ -35307,6 +35526,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-153",
            "runs": [
             {
              "text": "153"
@@ -35323,6 +35544,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-154",
            "runs": [
             {
              "text": "154"
@@ -35339,6 +35562,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-155",
            "runs": [
             {
              "text": "155"
@@ -35355,6 +35580,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-156",
            "runs": [
             {
              "text": "156"
@@ -35403,6 +35630,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-158",
            "runs": [
             {
              "text": "158"
@@ -35419,6 +35648,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-185",
            "runs": [
             {
              "text": "185"
@@ -35435,6 +35666,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-186",
            "runs": [
             {
              "text": "186"
@@ -35451,6 +35684,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-187",
            "runs": [
             {
              "text": "187"
@@ -35483,6 +35718,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-188",
            "runs": [
             {
              "text": "188"
@@ -35511,6 +35748,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-184",
            "runs": [
             {
              "text": "184"
@@ -35527,6 +35766,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-189",
            "runs": [
             {
              "text": "189"
@@ -35543,6 +35784,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-190",
            "runs": [
             {
              "text": "190"
@@ -35559,6 +35802,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-191",
            "runs": [
             {
              "text": "191"
@@ -35575,6 +35820,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-192",
            "runs": [
             {
              "text": "192"
@@ -35591,6 +35838,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-193",
            "runs": [
             {
              "text": "193"
@@ -35607,6 +35856,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-194",
            "runs": [
             {
              "text": "194"
@@ -35623,6 +35874,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-195",
            "runs": [
             {
              "text": "195"
@@ -35639,6 +35892,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-196",
            "runs": [
             {
              "text": "196"
@@ -35655,6 +35910,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-197",
            "runs": [
             {
              "text": "197"
@@ -35671,6 +35928,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-198",
            "runs": [
             {
              "text": "198"
@@ -35687,6 +35946,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-277",
            "runs": [
             {
              "text": "277"
@@ -35703,6 +35964,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-278",
            "runs": [
             {
              "text": "278"
@@ -35719,6 +35982,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-279",
            "runs": [
             {
              "text": "279"
@@ -35735,6 +36000,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-280",
            "runs": [
             {
              "text": "280"
@@ -35751,6 +36018,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-281",
            "runs": [
             {
              "text": "281"
@@ -35767,6 +36036,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-282",
            "runs": [
             {
              "text": "282"
@@ -35783,6 +36054,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-283",
            "runs": [
             {
              "text": "283"
@@ -35799,6 +36072,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-236",
            "runs": [
             {
              "text": "236"
@@ -35815,6 +36090,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-237",
            "runs": [
             {
              "text": "237"
@@ -35831,6 +36108,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-237",
            "runs": [
             {
              "text": "237"
@@ -35847,6 +36126,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-238",
            "runs": [
             {
              "text": "238"
@@ -35863,6 +36144,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-239",
            "runs": [
             {
              "text": "239"
@@ -35879,6 +36162,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-240",
            "runs": [
             {
              "text": "240"
@@ -35895,6 +36180,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-241",
            "runs": [
             {
              "text": "241"
@@ -35911,6 +36198,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-242",
            "runs": [
             {
              "text": "242"
@@ -35927,6 +36216,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-243",
            "runs": [
             {
              "text": "243"
@@ -35943,6 +36234,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-244",
            "runs": [
             {
              "text": "244"
@@ -35959,6 +36252,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-245",
            "runs": [
             {
              "text": "245"
@@ -35975,6 +36270,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-246",
            "runs": [
             {
              "text": "246"
@@ -35991,6 +36288,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-249",
            "runs": [
             {
              "text": "249"
@@ -36007,6 +36306,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-247",
            "runs": [
             {
              "text": "247"
@@ -36023,6 +36324,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-248",
            "runs": [
             {
              "text": "248"
@@ -36039,6 +36342,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-250",
            "runs": [
             {
              "text": "250"
@@ -36055,6 +36360,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-251",
            "runs": [
             {
              "text": "251"
@@ -36071,6 +36378,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-252",
            "runs": [
             {
              "text": "252"
@@ -36087,6 +36396,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-253",
            "runs": [
             {
              "text": "253"
@@ -36103,6 +36414,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-254",
            "runs": [
             {
              "text": "254"
@@ -36119,6 +36432,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-255",
            "runs": [
             {
              "text": "255"
@@ -36135,6 +36450,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-256",
            "runs": [
             {
              "text": "256"
@@ -36151,6 +36468,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-259",
            "runs": [
             {
              "text": "259"
@@ -36167,6 +36486,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-257",
            "runs": [
             {
              "text": "257"
@@ -36183,6 +36504,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-258",
            "runs": [
             {
              "text": "258"
@@ -36199,6 +36522,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-263",
            "runs": [
             {
              "text": "263"
@@ -36215,6 +36540,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-264",
            "runs": [
             {
              "text": "264"
@@ -36231,6 +36558,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-265",
            "runs": [
             {
              "text": "265"
@@ -36247,6 +36576,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-266",
            "runs": [
             {
              "text": "266"
@@ -36263,6 +36594,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-267",
            "runs": [
             {
              "text": "267"
@@ -36279,6 +36612,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-284",
            "runs": [
             {
              "text": "284"
@@ -36295,6 +36630,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-285",
            "runs": [
             {
              "text": "285"
@@ -36311,6 +36648,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-286",
            "runs": [
             {
              "text": "286"
@@ -36327,6 +36666,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-287",
            "runs": [
             {
              "text": "287"
@@ -36343,6 +36684,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-288",
            "runs": [
             {
              "text": "288"
@@ -36359,6 +36702,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-289",
            "runs": [
             {
              "text": "289"
@@ -36375,6 +36720,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-170",
            "runs": [
             {
              "text": "170"
@@ -36391,6 +36738,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-171",
            "runs": [
             {
              "text": "171"
@@ -36407,6 +36756,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-172",
            "runs": [
             {
              "text": "172"
@@ -36423,6 +36774,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-173",
            "runs": [
             {
              "text": "173"
@@ -36439,6 +36792,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-174",
            "runs": [
             {
              "text": "174"
@@ -36738,6 +37093,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-208",
            "runs": [
             {
              "text": "208"
@@ -36754,6 +37111,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-209",
            "runs": [
             {
              "text": "209"
@@ -36770,6 +37129,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-210",
            "runs": [
             {
              "text": "210"
@@ -36786,6 +37147,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-211",
            "runs": [
             {
              "text": "211"
@@ -36802,6 +37165,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-212",
            "runs": [
             {
              "text": "212"
@@ -36818,6 +37183,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-213",
            "runs": [
             {
              "text": "213"
@@ -36868,6 +37235,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-214",
            "runs": [
             {
              "text": "214"
@@ -36901,6 +37270,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-361",
            "runs": [
             {
              "text": "361"
@@ -36917,6 +37288,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-362",
            "runs": [
             {
              "text": "362"
@@ -36933,6 +37306,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-363",
            "runs": [
             {
              "text": "363"
@@ -36949,6 +37324,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-364",
            "runs": [
             {
              "text": "364"
@@ -36965,6 +37342,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-365",
            "runs": [
             {
              "text": "365"
@@ -36981,6 +37360,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-366",
            "runs": [
             {
              "text": "366"
@@ -36997,6 +37378,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-367",
            "runs": [
             {
              "text": "367"
@@ -37013,6 +37396,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-368",
            "runs": [
             {
              "text": "368"
@@ -37029,6 +37414,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-215",
            "runs": [
             {
              "text": "215"
@@ -37045,6 +37432,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-216",
            "runs": [
             {
              "text": "216"
@@ -37061,6 +37450,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-217",
            "runs": [
             {
              "text": "217"
@@ -37077,6 +37468,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-218",
            "runs": [
             {
              "text": "218"
@@ -37093,6 +37486,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-219",
            "runs": [
             {
              "text": "219"
@@ -37109,6 +37504,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-220",
            "runs": [
             {
              "text": "220"
@@ -37125,6 +37522,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-221",
            "runs": [
             {
              "text": "221"
@@ -37141,6 +37540,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-222",
            "runs": [
             {
              "text": "222"
@@ -37157,6 +37558,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-223",
            "runs": [
             {
              "text": "223"
@@ -37173,6 +37576,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-429",
            "runs": [
             {
              "text": "429"
@@ -37189,6 +37594,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-164",
            "runs": [
             {
              "text": "164"
@@ -37205,6 +37612,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-164",
            "runs": [
             {
              "text": "164"
@@ -37215,6 +37624,8 @@
            "text": ", "
           },
           {
+           "kind": "link",
+           "section": "section-163",
            "runs": [
             {
              "text": "163"
@@ -37231,6 +37642,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-298",
            "runs": [
             {
              "text": "298"
@@ -37247,6 +37660,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-298",
            "runs": [
             {
              "text": "298"
@@ -37263,6 +37678,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-300",
            "runs": [
             {
              "text": "300"
@@ -37279,6 +37696,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-300",
            "runs": [
             {
              "text": "300"
@@ -37295,6 +37714,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-301",
            "runs": [
             {
              "text": "301"
@@ -37311,6 +37732,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-299",
            "runs": [
             {
              "text": "299"
@@ -37327,6 +37750,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-304",
            "runs": [
             {
              "text": "304"
@@ -37343,6 +37768,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-309",
            "runs": [
             {
              "text": "309"
@@ -37359,6 +37786,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-308",
            "runs": [
             {
              "text": "308"
@@ -37375,6 +37804,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-310",
            "runs": [
             {
              "text": "310"
@@ -37391,6 +37822,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-305",
            "runs": [
             {
              "text": "305"
@@ -37407,6 +37840,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-306",
            "runs": [
             {
              "text": "306"
@@ -37423,6 +37858,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-307",
            "runs": [
             {
              "text": "307"
@@ -37439,6 +37876,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-302",
            "runs": [
             {
              "text": "302"
@@ -37455,6 +37894,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-303",
            "runs": [
             {
              "text": "303"
@@ -37483,6 +37924,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-311",
            "runs": [
             {
              "text": "311"
@@ -37499,6 +37942,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-322",
            "runs": [
             {
              "text": "322"
@@ -37515,6 +37960,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-323",
            "runs": [
             {
              "text": "323"
@@ -37531,6 +37978,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-324",
            "runs": [
             {
              "text": "324"
@@ -37547,6 +37996,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-325",
            "runs": [
             {
              "text": "325"
@@ -37563,6 +38014,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-326",
            "runs": [
             {
              "text": "326"
@@ -37579,6 +38032,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-327",
            "runs": [
             {
              "text": "327"
@@ -37595,6 +38050,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-328",
            "runs": [
             {
              "text": "328"
@@ -37611,6 +38068,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-329",
            "runs": [
             {
              "text": "329"
@@ -37627,6 +38086,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-331",
            "runs": [
             {
              "text": "331"
@@ -37643,6 +38104,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-332",
            "runs": [
             {
              "text": "332"
@@ -37659,6 +38122,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-333",
            "runs": [
             {
              "text": "333"
@@ -37675,6 +38140,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-330",
            "runs": [
             {
              "text": "330"
@@ -37707,6 +38174,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-334",
            "runs": [
             {
              "text": "334"
@@ -37739,6 +38208,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-337",
            "runs": [
             {
              "text": "337"
@@ -37755,6 +38226,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-338",
            "runs": [
             {
              "text": "338"
@@ -37771,6 +38244,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-339",
            "runs": [
             {
              "text": "339"
@@ -37787,6 +38262,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-340",
            "runs": [
             {
              "text": "340"
@@ -37803,6 +38280,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-341",
            "runs": [
             {
              "text": "341"
@@ -37819,6 +38298,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-342",
            "runs": [
             {
              "text": "342"
@@ -37835,6 +38316,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-343",
            "runs": [
             {
              "text": "343"
@@ -37851,6 +38334,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-344",
            "runs": [
             {
              "text": "344"
@@ -37867,6 +38352,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-378",
            "runs": [
             {
              "text": "378"
@@ -37883,6 +38370,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-379",
            "runs": [
             {
              "text": "379"
@@ -37899,6 +38388,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-380",
            "runs": [
             {
              "text": "380"
@@ -37915,6 +38406,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-381",
            "runs": [
             {
              "text": "381"
@@ -37931,6 +38424,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-354",
            "runs": [
             {
              "text": "354"
@@ -37941,6 +38436,8 @@
            "text": ", "
           },
           {
+           "kind": "link",
+           "section": "section-335",
            "runs": [
             {
              "text": "335(ב)"
@@ -37951,6 +38448,8 @@
            "text": ", "
           },
           {
+           "kind": "link",
+           "section": "section-382",
            "runs": [
             {
              "text": "382"
@@ -37967,6 +38466,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-369",
            "runs": [
             {
              "text": "369"
@@ -37983,6 +38484,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-369",
            "runs": [
             {
              "text": "369"
@@ -37999,6 +38502,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-370",
            "runs": [
             {
              "text": "370"
@@ -38031,6 +38536,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-371",
            "runs": [
             {
              "text": "371"
@@ -38047,6 +38554,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-372",
            "runs": [
             {
              "text": "372"
@@ -38063,6 +38572,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-374",
            "runs": [
             {
              "text": "374"
@@ -38079,6 +38590,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-375",
            "runs": [
             {
              "text": "375"
@@ -38095,6 +38608,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-373",
            "runs": [
             {
              "text": "373"
@@ -38111,6 +38626,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-376",
            "runs": [
             {
              "text": "376"
@@ -38127,6 +38644,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-377",
            "runs": [
             {
              "text": "377"
@@ -38159,6 +38678,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-385",
            "runs": [
             {
              "text": "385"
@@ -38175,6 +38696,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-386",
            "runs": [
             {
              "text": "386"
@@ -38191,6 +38714,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-388",
            "runs": [
             {
              "text": "388"
@@ -38207,6 +38732,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-387",
            "runs": [
             {
              "text": "387"
@@ -38223,6 +38750,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-383",
            "runs": [
             {
              "text": "383(ב)"
@@ -38239,6 +38768,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-389",
            "runs": [
             {
              "text": "389"
@@ -38255,6 +38786,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-384",
            "runs": [
             {
              "text": "384"
@@ -38271,6 +38804,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-390",
            "runs": [
             {
              "text": "390"
@@ -38287,6 +38822,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-391",
            "runs": [
             {
              "text": "391"
@@ -38303,6 +38840,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-392",
            "runs": [
             {
              "text": "392"
@@ -38319,6 +38858,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-393",
            "runs": [
             {
              "text": "393"
@@ -38335,6 +38876,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-394",
            "runs": [
             {
              "text": "394"
@@ -38351,6 +38894,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-395",
            "runs": [
             {
              "text": "395"
@@ -38367,6 +38912,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-396",
            "runs": [
             {
              "text": "396"
@@ -38383,6 +38930,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-397",
            "runs": [
             {
              "text": "397"
@@ -38399,6 +38948,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-398",
            "runs": [
             {
              "text": "398"
@@ -38415,6 +38966,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-399",
            "runs": [
             {
              "text": "399"
@@ -38431,6 +38984,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-400",
            "runs": [
             {
              "text": "400"
@@ -38447,6 +39002,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-447",
            "runs": [
             {
              "text": "447"
@@ -38463,6 +39020,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-402",
            "runs": [
             {
              "text": "402(א)"
@@ -38479,6 +39038,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-402",
            "runs": [
             {
              "text": "402(א)"
@@ -38495,6 +39056,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-402",
            "runs": [
             {
              "text": "402(ב)"
@@ -38511,6 +39074,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-403",
            "runs": [
             {
              "text": "403"
@@ -38527,6 +39092,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-381",
            "runs": [
             {
              "text": "381(2)"
@@ -38543,6 +39110,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-404",
            "runs": [
             {
              "text": "404"
@@ -38559,6 +39128,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-405",
            "runs": [
             {
              "text": "405"
@@ -38575,6 +39146,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-408",
            "runs": [
             {
              "text": "408"
@@ -38585,6 +39158,8 @@
            "text": ", "
           },
           {
+           "kind": "link",
+           "section": "section-406",
            "runs": [
             {
              "text": "406"
@@ -38601,6 +39176,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-408",
            "runs": [
             {
              "text": "408"
@@ -38611,6 +39188,8 @@
            "text": ", "
           },
           {
+           "kind": "link",
+           "section": "section-406",
            "runs": [
             {
              "text": "406"
@@ -38627,6 +39206,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-408",
            "runs": [
             {
              "text": "408"
@@ -38637,6 +39218,8 @@
            "text": ", "
           },
           {
+           "kind": "link",
+           "section": "section-407",
            "runs": [
             {
              "text": "407"
@@ -38653,6 +39236,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-408",
            "runs": [
             {
              "text": "408"
@@ -38663,6 +39248,8 @@
            "text": ", "
           },
           {
+           "kind": "link",
+           "section": "section-407",
            "runs": [
             {
              "text": "407"
@@ -38679,6 +39266,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-410",
            "runs": [
             {
              "text": "410"
@@ -38695,6 +39284,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-409",
            "runs": [
             {
              "text": "409"
@@ -38711,6 +39302,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-439",
            "runs": [
             {
              "text": "439"
@@ -38727,6 +39320,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-440",
            "runs": [
             {
              "text": "440"
@@ -38743,6 +39338,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-411",
            "runs": [
             {
              "text": "411"
@@ -38759,6 +39356,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-412",
            "runs": [
             {
              "text": "412"
@@ -38775,6 +39374,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-413",
            "runs": [
             {
              "text": "413"
@@ -38791,6 +39392,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-448",
            "runs": [
             {
              "text": "448(1–6)"
@@ -38807,6 +39410,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-449",
            "runs": [
             {
              "text": "449"
@@ -38823,6 +39428,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-448",
            "runs": [
             {
              "text": "448(7–8)"
@@ -38839,6 +39446,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-449",
            "runs": [
             {
              "text": "449"
@@ -38855,6 +39464,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-448",
            "runs": [
             {
              "text": "448(9)"
@@ -38871,6 +39482,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-449",
            "runs": [
             {
              "text": "449"
@@ -38887,6 +39500,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-450",
            "runs": [
             {
              "text": "450(א)"
@@ -38903,6 +39518,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-450",
            "runs": [
             {
              "text": "450(ב)"
@@ -38919,6 +39536,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-451",
            "runs": [
             {
              "text": "451"
@@ -38935,6 +39554,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-452",
            "runs": [
             {
              "text": "452"
@@ -38951,6 +39572,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-453",
            "runs": [
             {
              "text": "453"
@@ -38967,6 +39590,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-454",
            "runs": [
             {
              "text": "454"
@@ -38983,6 +39608,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-455",
            "runs": [
             {
              "text": "455"
@@ -38999,6 +39626,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-456",
            "runs": [
             {
              "text": "456"
@@ -39015,6 +39644,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-457",
            "runs": [
             {
              "text": "457"
@@ -39031,6 +39662,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-458",
            "runs": [
             {
              "text": "458"
@@ -39047,6 +39680,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-459",
            "runs": [
             {
              "text": "459"
@@ -39063,6 +39698,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-460",
            "runs": [
             {
              "text": "460"
@@ -39079,6 +39716,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-461",
            "runs": [
             {
              "text": "461"
@@ -39095,6 +39734,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-462",
            "runs": [
             {
              "text": "462"
@@ -39111,6 +39752,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-463",
            "runs": [
             {
              "text": "463"
@@ -39127,6 +39770,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-464",
            "runs": [
             {
              "text": "464"
@@ -39143,6 +39788,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-465",
            "runs": [
             {
              "text": "465"
@@ -39159,6 +39806,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-466",
            "runs": [
             {
              "text": "466"
@@ -39175,6 +39824,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-467",
            "runs": [
             {
              "text": "467"
@@ -39191,6 +39842,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-468",
            "runs": [
             {
              "text": "468"
@@ -39207,6 +39860,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-469",
            "runs": [
             {
              "text": "469"
@@ -39223,6 +39878,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-470",
            "runs": [
             {
              "text": "470"
@@ -39239,6 +39896,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-471",
            "runs": [
             {
              "text": "471"
@@ -39255,6 +39914,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-472",
            "runs": [
             {
              "text": "472"
@@ -39271,6 +39932,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-475",
            "runs": [
             {
              "text": "475"
@@ -39287,6 +39950,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-476",
            "runs": [
             {
              "text": "476"
@@ -39303,6 +39968,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-473",
            "runs": [
             {
              "text": "473"
@@ -39319,6 +39986,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-478",
            "runs": [
             {
              "text": "478"
@@ -39335,6 +40004,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-474",
            "runs": [
             {
              "text": "474"
@@ -39351,6 +40022,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-479",
            "runs": [
             {
              "text": "479(1)"
@@ -39367,6 +40040,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-479",
            "runs": [
             {
              "text": "479(2)"
@@ -39383,6 +40058,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-477",
            "runs": [
             {
              "text": "477"
@@ -39399,6 +40076,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-479",
            "runs": [
             {
              "text": "479"
@@ -39415,6 +40094,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-480",
            "runs": [
             {
              "text": "480"
@@ -39431,6 +40112,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-481",
            "runs": [
             {
              "text": "481"
@@ -39447,6 +40130,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-482",
            "runs": [
             {
              "text": "482"
@@ -39463,6 +40148,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-483",
            "runs": [
             {
              "text": "483"
@@ -39479,6 +40166,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-484",
            "runs": [
             {
              "text": "484"
@@ -39495,6 +40184,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-489",
            "runs": [
             {
              "text": "489"
@@ -39511,6 +40202,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-486",
            "runs": [
             {
              "text": "486"
@@ -39521,6 +40214,8 @@
            "text": ", "
           },
           {
+           "kind": "link",
+           "section": "section-485",
            "runs": [
             {
              "text": "485"
@@ -39537,6 +40232,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-487",
            "runs": [
             {
              "text": "487"
@@ -39553,6 +40250,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-488",
            "runs": [
             {
              "text": "488"
@@ -39563,6 +40262,8 @@
            "text": ", "
           },
           {
+           "kind": "link",
+           "section": "section-485",
            "runs": [
             {
              "text": "485"
@@ -39579,6 +40280,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-441",
            "runs": [
             {
              "text": "441"
@@ -39595,6 +40298,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-442",
            "runs": [
             {
              "text": "442"
@@ -39611,6 +40316,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-443",
            "runs": [
             {
              "text": "443"
@@ -39627,6 +40334,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-444",
            "runs": [
             {
              "text": "444"
@@ -39643,6 +40352,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-445",
            "runs": [
             {
              "text": "445"
@@ -39659,6 +40370,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-446",
            "runs": [
             {
              "text": "446"
@@ -39675,6 +40388,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-490",
            "runs": [
             {
              "text": "490"
@@ -39691,6 +40406,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-491",
            "runs": [
             {
              "text": "491"
@@ -39707,6 +40424,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-492",
            "runs": [
             {
              "text": "492"
@@ -39723,6 +40442,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-493",
            "runs": [
             {
              "text": "493"
@@ -39739,6 +40460,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-494",
            "runs": [
             {
              "text": "494(א)"
@@ -39755,6 +40478,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-494",
            "runs": [
             {
              "text": "494(ב)"
@@ -39771,6 +40496,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-495",
            "runs": [
             {
              "text": "495"
@@ -39787,6 +40514,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-496",
            "runs": [
             {
              "text": "496"
@@ -39803,6 +40532,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-502",
            "runs": [
             {
              "text": "502"
@@ -39819,6 +40550,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-503",
            "runs": [
             {
              "text": "503"
@@ -39908,6 +40641,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-501",
            "runs": [
             {
              "text": "501"
@@ -39946,6 +40681,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-290",
            "runs": [
             {
              "text": "290"
@@ -39962,6 +40699,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-291",
            "runs": [
             {
              "text": "291"
@@ -39978,6 +40717,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-292",
            "runs": [
             {
              "text": "292"
@@ -39994,6 +40735,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-293",
            "runs": [
             {
              "text": "293"
@@ -40010,6 +40753,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-294",
            "runs": [
             {
              "text": "294"
@@ -40026,6 +40771,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-295",
            "runs": [
             {
              "text": "295"
@@ -40042,6 +40789,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-296",
            "runs": [
             {
              "text": "296"
@@ -40058,6 +40807,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-297",
            "runs": [
             {
              "text": "297"
@@ -40108,6 +40859,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-273",
            "runs": [
             {
              "text": "273"
@@ -40124,6 +40877,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-274",
            "runs": [
             {
              "text": "274"
@@ -40140,6 +40895,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-275",
            "runs": [
             {
              "text": "275"
@@ -40156,6 +40913,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-276",
            "runs": [
             {
              "text": "276"
@@ -40206,6 +40965,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-91",
            "runs": [
             {
              "text": "91"
@@ -40222,6 +40983,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-92",
            "runs": [
             {
              "text": "92"
@@ -40238,6 +41001,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-93",
            "runs": [
             {
              "text": "93"
@@ -40254,6 +41019,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-94",
            "runs": [
             {
              "text": "94"
@@ -40270,6 +41037,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-95",
            "runs": [
             {
              "text": "95"
@@ -40286,6 +41055,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-96",
            "runs": [
             {
              "text": "96"
@@ -40302,6 +41073,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-97",
            "runs": [
             {
              "text": "97"
@@ -40318,6 +41091,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-98",
            "runs": [
             {
              "text": "98"
@@ -40334,6 +41109,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-99",
            "runs": [
             {
              "text": "99"
@@ -40350,6 +41127,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-100",
            "runs": [
             {
              "text": "100"
@@ -40366,6 +41145,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-101",
            "runs": [
             {
              "text": "101"
@@ -40382,6 +41163,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-102",
            "runs": [
             {
              "text": "102"
@@ -40398,6 +41181,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-103",
            "runs": [
             {
              "text": "103"
@@ -40414,6 +41199,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-104",
            "runs": [
             {
              "text": "104"
@@ -40430,6 +41217,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-105",
            "runs": [
             {
              "text": "105"
@@ -40446,6 +41235,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-106",
            "runs": [
             {
              "text": "106"
@@ -40462,6 +41253,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-107",
            "runs": [
             {
              "text": "107"
@@ -40478,6 +41271,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-108",
            "runs": [
             {
              "text": "108"
@@ -40494,6 +41289,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-109",
            "runs": [
             {
              "text": "109"
@@ -40510,6 +41307,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-110",
            "runs": [
             {
              "text": "110"
@@ -40526,6 +41325,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-111",
            "runs": [
             {
              "text": "111"
@@ -40542,6 +41343,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-112",
            "runs": [
             {
              "text": "112"
@@ -40558,6 +41361,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-113",
            "runs": [
             {
              "text": "113"
@@ -40574,6 +41379,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-114",
            "runs": [
             {
              "text": "114"
@@ -40590,6 +41397,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-115",
            "runs": [
             {
              "text": "115"
@@ -40606,6 +41415,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-116",
            "runs": [
             {
              "text": "116"
@@ -40622,6 +41433,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-117",
            "runs": [
             {
              "text": "117"
@@ -40638,6 +41451,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-118",
            "runs": [
             {
              "text": "118"
@@ -40654,6 +41469,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-119",
            "runs": [
             {
              "text": "119"
@@ -40670,6 +41487,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-120",
            "runs": [
             {
              "text": "120"
@@ -40686,6 +41505,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-121",
            "runs": [
             {
              "text": "121"
@@ -40702,6 +41523,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-122",
            "runs": [
             {
              "text": "122"
@@ -40718,6 +41541,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-123",
            "runs": [
             {
              "text": "123"
@@ -40734,6 +41559,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-124",
            "runs": [
             {
              "text": "124"
@@ -40750,6 +41577,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-125",
            "runs": [
             {
              "text": "125"
@@ -40766,6 +41595,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-126",
            "runs": [
             {
              "text": "126"
@@ -40782,6 +41613,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-127",
            "runs": [
             {
              "text": "127"
@@ -40798,6 +41631,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-128",
            "runs": [
             {
              "text": "128"
@@ -40814,6 +41649,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-129",
            "runs": [
             {
              "text": "129"
@@ -40830,6 +41667,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-130",
            "runs": [
             {
              "text": "130"
@@ -40846,6 +41685,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-131",
            "runs": [
             {
              "text": "131"
@@ -40874,6 +41715,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-132",
            "runs": [
             {
              "text": "132"
@@ -40912,6 +41755,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-175",
            "runs": [
             {
              "text": "175"
@@ -40928,6 +41773,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-176",
            "runs": [
             {
              "text": "176"
@@ -40944,6 +41791,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-177",
            "runs": [
             {
              "text": "177"
@@ -40960,6 +41809,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-178",
            "runs": [
             {
              "text": "178"
@@ -40976,6 +41827,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-179",
            "runs": [
             {
              "text": "179"
@@ -40992,6 +41845,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-180",
            "runs": [
             {
              "text": "180"
@@ -41008,6 +41863,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-181",
            "runs": [
             {
              "text": "181"
@@ -41024,6 +41881,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-182",
            "runs": [
             {
              "text": "182"
@@ -41040,6 +41899,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-183",
            "runs": [
             {
              "text": "183"
@@ -41090,6 +41951,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-269",
            "runs": [
             {
              "text": "269"
@@ -41100,6 +41963,8 @@
            "text": ", "
           },
           {
+           "kind": "link",
+           "section": "section-268",
            "runs": [
             {
              "text": "268"
@@ -41116,6 +41981,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-270",
            "runs": [
             {
              "text": "270"
@@ -41132,6 +41999,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-271",
            "runs": [
             {
              "text": "271"
@@ -41148,6 +42017,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-272",
            "runs": [
             {
              "text": "272"
@@ -41164,6 +42035,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-268",
            "runs": [
             {
              "text": "268"
@@ -41202,6 +42075,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-199",
            "runs": [
             {
              "text": "199"
@@ -41218,6 +42093,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-200",
            "runs": [
             {
              "text": "200"
@@ -41234,6 +42111,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-201",
            "runs": [
             {
              "text": "201"
@@ -41250,6 +42129,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-202",
            "runs": [
             {
              "text": "202"
@@ -41266,6 +42147,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-203",
            "runs": [
             {
              "text": "203"
@@ -41282,6 +42165,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-204",
            "runs": [
             {
              "text": "204"
@@ -41298,6 +42183,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-205",
            "runs": [
             {
              "text": "205"
@@ -41314,6 +42201,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-205",
            "runs": [
             {
              "text": "205"
@@ -41324,6 +42213,8 @@
            "text": ", "
           },
           {
+           "kind": "link",
+           "section": "section-204",
            "runs": [
             {
              "text": "204"
@@ -41340,6 +42231,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-206",
            "runs": [
             {
              "text": "206"
@@ -41356,6 +42249,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-207",
            "runs": [
             {
              "text": "207"
@@ -41418,6 +42313,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-414",
            "runs": [
             {
              "text": "414"
@@ -41434,6 +42331,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-415",
            "runs": [
             {
              "text": "415"
@@ -41450,6 +42349,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-416",
            "runs": [
             {
              "text": "416"
@@ -41466,6 +42367,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-417",
            "runs": [
             {
              "text": "417"
@@ -41482,6 +42385,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-418",
            "runs": [
             {
              "text": "418"
@@ -41498,6 +42403,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-419",
            "runs": [
             {
              "text": "419"
@@ -41514,6 +42421,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-420",
            "runs": [
             {
              "text": "420"
@@ -41530,6 +42439,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-421",
            "runs": [
             {
              "text": "421"
@@ -41546,6 +42457,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-422",
            "runs": [
             {
              "text": "422"
@@ -41562,6 +42475,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-423",
            "runs": [
             {
              "text": "423"
@@ -41578,6 +42493,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-424",
            "runs": [
             {
              "text": "424"
@@ -41594,6 +42511,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-425",
            "runs": [
             {
              "text": "425"
@@ -41610,6 +42529,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-426",
            "runs": [
             {
              "text": "426"
@@ -41626,6 +42547,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-427",
            "runs": [
             {
              "text": "427"
@@ -41642,6 +42565,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-428",
            "runs": [
             {
              "text": "428"
@@ -41658,6 +42583,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-430",
            "runs": [
             {
              "text": "430"
@@ -41674,6 +42601,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-431",
            "runs": [
             {
              "text": "431"
@@ -41690,6 +42619,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-432",
            "runs": [
             {
              "text": "432"
@@ -41706,6 +42637,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-433",
            "runs": [
             {
              "text": "433"
@@ -41722,6 +42655,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-434",
            "runs": [
             {
              "text": "434"
@@ -41738,6 +42673,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-435",
            "runs": [
             {
              "text": "435"
@@ -41754,6 +42691,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-436",
            "runs": [
             {
              "text": "436"
@@ -41770,6 +42709,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-437",
            "runs": [
             {
              "text": "437"
@@ -41786,6 +42727,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-438",
            "runs": [
             {
              "text": "438"
@@ -41802,6 +42745,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-501",
            "runs": [
             {
              "text": "501"
@@ -41852,6 +42797,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-224",
            "runs": [
             {
              "text": "224"
@@ -41868,6 +42815,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-225",
            "runs": [
             {
              "text": "225"
@@ -41884,6 +42833,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-226",
            "runs": [
             {
              "text": "226"
@@ -41900,6 +42851,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-227",
            "runs": [
             {
              "text": "227"
@@ -41916,6 +42869,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-228",
            "runs": [
             {
              "text": "228"
@@ -41932,6 +42887,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-229",
            "runs": [
             {
              "text": "229"
@@ -41948,6 +42905,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-230",
            "runs": [
             {
              "text": "230"
@@ -41964,6 +42923,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-231",
            "runs": [
             {
              "text": "231"
@@ -41980,6 +42941,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-232",
            "runs": [
             {
              "text": "232"
@@ -41996,6 +42959,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-233",
            "runs": [
             {
              "text": "233"
@@ -42012,6 +42977,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-234",
            "runs": [
             {
              "text": "234"
@@ -42028,6 +42995,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-235",
            "runs": [
             {
              "text": "235"
@@ -42090,6 +43059,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-401",
            "runs": [
             {
              "text": "401"
@@ -42140,6 +43111,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-35",
            "runs": [
             {
              "text": "35"
@@ -42156,6 +43129,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-36",
            "runs": [
             {
              "text": "36"
@@ -42172,6 +43147,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-37",
            "runs": [
             {
              "text": "37"
@@ -42188,6 +43165,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-38",
            "runs": [
             {
              "text": "38"
@@ -42204,6 +43183,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-39",
            "runs": [
             {
              "text": "39"
@@ -42220,6 +43201,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-40",
            "runs": [
             {
              "text": "40"
@@ -42236,6 +43219,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-41",
            "runs": [
             {
              "text": "41"
@@ -42252,6 +43237,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-42",
            "runs": [
             {
              "text": "42"
@@ -42268,6 +43255,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-43",
            "runs": [
             {
              "text": "43"
@@ -42284,6 +43273,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-44",
            "runs": [
             {
              "text": "44"
@@ -42300,6 +43291,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-45",
            "runs": [
             {
              "text": "45"
@@ -42316,6 +43309,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-46",
            "runs": [
             {
              "text": "46"
@@ -42332,6 +43327,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-47",
            "runs": [
             {
              "text": "47"
@@ -42348,6 +43345,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-48",
            "runs": [
             {
              "text": "48"
@@ -42364,6 +43363,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-49",
            "runs": [
             {
              "text": "49"
@@ -42380,6 +43381,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-50",
            "runs": [
             {
              "text": "50"
@@ -42396,6 +43399,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-51",
            "runs": [
             {
              "text": "51"
@@ -42412,6 +43417,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-52",
            "runs": [
             {
              "text": "52"
@@ -42428,6 +43435,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-53",
            "runs": [
             {
              "text": "53"
@@ -42444,6 +43453,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-54",
            "runs": [
             {
              "text": "54"
@@ -42460,6 +43471,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-55",
            "runs": [
             {
              "text": "55"
@@ -42476,6 +43489,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-56",
            "runs": [
             {
              "text": "56"
@@ -42492,6 +43507,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-57",
            "runs": [
             {
              "text": "57"
@@ -42508,6 +43525,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-58",
            "runs": [
             {
              "text": "58"
@@ -42524,6 +43543,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-59",
            "runs": [
             {
              "text": "59"
@@ -42540,6 +43561,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-60",
            "runs": [
             {
              "text": "60"
@@ -42556,6 +43579,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-61",
            "runs": [
             {
              "text": "61"
@@ -42572,6 +43597,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-62",
            "runs": [
             {
              "text": "62"
@@ -42588,6 +43615,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-63",
            "runs": [
             {
              "text": "63"
@@ -42604,6 +43633,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-64",
            "runs": [
             {
              "text": "64"
@@ -42620,6 +43651,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-65",
            "runs": [
             {
              "text": "65"
@@ -42636,6 +43669,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-66",
            "runs": [
             {
              "text": "66"
@@ -42652,6 +43687,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-67",
            "runs": [
             {
              "text": "67"
@@ -42668,6 +43705,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-68",
            "runs": [
             {
              "text": "68"
@@ -42684,6 +43723,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-69",
            "runs": [
             {
              "text": "69"
@@ -42700,6 +43741,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-70",
            "runs": [
             {
              "text": "70"
@@ -42716,6 +43759,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-71",
            "runs": [
             {
              "text": "71"
@@ -42732,6 +43777,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-72",
            "runs": [
             {
              "text": "72"
@@ -42748,6 +43795,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-73",
            "runs": [
             {
              "text": "73"
@@ -42764,6 +43813,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-74",
            "runs": [
             {
              "text": "74"
@@ -42780,6 +43831,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-75",
            "runs": [
             {
              "text": "75"
@@ -42796,6 +43849,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-76",
            "runs": [
             {
              "text": "76"
@@ -42812,6 +43867,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-77",
            "runs": [
             {
              "text": "77"
@@ -42828,6 +43885,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-78",
            "runs": [
             {
              "text": "78"
@@ -42844,6 +43903,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-79",
            "runs": [
             {
              "text": "79"
@@ -42860,6 +43921,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-80",
            "runs": [
             {
              "text": "80"
@@ -42876,6 +43939,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-81",
            "runs": [
             {
              "text": "81"
@@ -42977,6 +44042,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-87",
            "runs": [
             {
              "text": "87"
@@ -42993,6 +44060,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-88",
            "runs": [
             {
              "text": "88"
@@ -43021,6 +44090,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-89",
            "runs": [
             {
              "text": "89"
@@ -43037,6 +44108,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-90",
            "runs": [
             {
              "text": "90"
@@ -43279,6 +44352,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-312",
            "runs": [
             {
              "text": "312"
@@ -43295,6 +44370,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-313",
            "runs": [
             {
              "text": "313"
@@ -43311,6 +44388,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-314",
            "runs": [
             {
              "text": "314"
@@ -43327,6 +44406,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-315",
            "runs": [
             {
              "text": "315"
@@ -43343,6 +44424,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-316",
            "runs": [
             {
              "text": "316"
@@ -43359,6 +44442,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-317",
            "runs": [
             {
              "text": "317"
@@ -43375,6 +44460,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-318",
            "runs": [
             {
              "text": "318"
@@ -43391,6 +44478,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-319",
            "runs": [
             {
              "text": "319"
@@ -43407,6 +44496,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-320",
            "runs": [
             {
              "text": "320"
@@ -43435,6 +44526,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-321",
            "runs": [
             {
              "text": "321"
@@ -43451,6 +44544,8 @@
          ],
          [
           {
+           "kind": "link",
+           "section": "section-505",
            "runs": [
             {
              "text": "505"
@@ -43508,6 +44603,8 @@
        "text": "חוק לתיקון דיני העונשין (עובדי ציבור), תשי\"ז-1957: "
       },
       {
+       "kind": "link",
+       "section": "section-34כד",
        "runs": [
         {
          "text": "בהגדרת \"עובד ציבור\" שבסעיף 2"

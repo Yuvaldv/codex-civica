@@ -1697,6 +1697,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-17",
        "runs": [
         {
          "text": "ו-17"
@@ -2219,6 +2221,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-8",
          "runs": [
           {
            "text": "8"
@@ -2229,6 +2233,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-17",
          "runs": [
           {
            "text": "ו-17"

@@ -471,6 +471,9 @@
      "kind": "paragraph",
      "runs": [
       {
+       "kind": "link",
+       "law": "2000193",
+       "section": "section-9א",
        "runs": [
         {
          "text": "סעיפים 9א"
@@ -481,6 +484,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000193",
+       "section": "section-12ב",
        "runs": [
         {
          "text": "12ב"
@@ -594,6 +600,9 @@
        "text": "הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000193",
+       "section": "section-12",
        "runs": [
         {
          "text": "סעיפים 12(א)(2)"
@@ -604,6 +613,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000193",
+       "section": "section-12א",
        "runs": [
         {
          "text": "12א(א)(2)"
@@ -772,6 +784,9 @@
        "text": "המוסד לביטוח לאומי יבחן את יישומם של "
       },
       {
+       "kind": "link",
+       "law": "2000193",
+       "section": "section-12",
        "runs": [
         {
          "text": "סעיפים 12(א)(2)"
@@ -782,6 +797,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000193",
+       "section": "section-12א",
        "runs": [
         {
          "text": "12א(א)(2)"
@@ -816,6 +834,8 @@
        "text": " או לתשלום לפי "
       },
       {
+       "kind": "link",
+       "law": "2000355",
        "runs": [
         {
          "text": "חוק המזונות"
@@ -1304,6 +1324,9 @@
        "text": "תחילתם של "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-315א",
        "runs": [
         {
          "text": "סעיפים 315א"

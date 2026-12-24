@@ -348,6 +348,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-3ג",
        "runs": [
         {
          "text": "3ג"
@@ -358,6 +360,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-3ד",
        "runs": [
         {
          "text": "ו-3ד"
@@ -827,6 +831,9 @@
        "text": "על המבקר של מוסד מוכר יחולו הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000199",
+       "section": "section-3",
        "runs": [
         {
          "text": "סעיפים 3"
@@ -837,6 +844,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000199",
+       "section": "section-4",
        "runs": [
         {
          "text": "4"
@@ -857,6 +867,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000199",
+       "section": "section-12",
        "runs": [
         {
          "text": "12"
@@ -2377,6 +2390,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-25ז",
        "runs": [
         {
          "text": "25ז"
@@ -2775,6 +2790,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-15",
        "runs": [
         {
          "text": "15"
@@ -2785,6 +2802,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-17",
        "runs": [
         {
          "text": "17"
@@ -2795,6 +2814,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-17א",
        "runs": [
         {
          "text": "ו-17א"

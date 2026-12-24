@@ -567,6 +567,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-10",
        "runs": [
         {
          "text": "10"
@@ -577,6 +579,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-11",
        "runs": [
         {
          "text": "11"

@@ -2866,6 +2866,9 @@
          "text": "על גביית האגרות לפי סעיף קטן זה יחולו הוראות "
         },
         {
+         "kind": "link",
+         "law": "2000839",
+         "section": "section-217",
          "runs": [
           {
            "text": "סעיפים 217"
@@ -3538,6 +3541,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-3",
        "runs": [
         {
          "text": "3"
@@ -3548,6 +3553,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-20",
        "runs": [
         {
          "text": "20(ג)"
@@ -3558,6 +3565,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-22",
        "runs": [
         {
          "text": "22"
@@ -3568,6 +3577,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-23",
        "runs": [
         {
          "text": "ו-23"
@@ -5604,6 +5615,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-1",
        "runs": [
         {
          "text": "1"
@@ -5614,6 +5627,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-16",
        "runs": [
         {
          "text": "16(א)"
@@ -5650,6 +5665,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-2",
        "runs": [
         {
          "text": "2"
@@ -5666,6 +5683,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-3",
        "runs": [
         {
          "text": "3"
@@ -5682,6 +5701,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "4"
@@ -5698,6 +5719,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-5",
        "runs": [
         {
          "text": "5"
@@ -5714,6 +5737,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-6",
        "runs": [
         {
          "text": "6"
@@ -5730,6 +5755,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "7"
@@ -5746,6 +5773,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-8",
        "runs": [
         {
          "text": "8"
@@ -5762,6 +5791,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-9",
        "runs": [
         {
          "text": "9"
@@ -5778,6 +5809,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-10",
        "runs": [
         {
          "text": "10"
@@ -5794,6 +5827,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-11",
        "runs": [
         {
          "text": "11"
@@ -5810,6 +5845,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-12",
        "runs": [
         {
          "text": "12"
@@ -5826,6 +5863,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-13",
        "runs": [
         {
          "text": "13"
@@ -5842,6 +5881,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-14",
        "runs": [
         {
          "text": "14"
@@ -5858,6 +5899,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-15",
        "runs": [
         {
          "text": "15"
@@ -5874,6 +5917,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-16",
        "runs": [
         {
          "text": "16"
@@ -5890,6 +5935,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-17",
        "runs": [
         {
          "text": "17"
@@ -5906,6 +5953,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-19",
        "runs": [
         {
          "text": "19"
@@ -5922,6 +5971,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-20",
        "runs": [
         {
          "text": "20"
@@ -5938,6 +5989,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-20",
        "runs": [
         {
          "text": "20"
@@ -5954,6 +6007,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-21",
        "runs": [
         {
          "text": "21"
@@ -5970,6 +6025,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-22",
        "runs": [
         {
          "text": "22"
@@ -5986,6 +6043,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-23",
        "runs": [
         {
          "text": "23"
@@ -6002,6 +6061,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-24",
        "runs": [
         {
          "text": "24"
@@ -6018,6 +6079,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-25",
        "runs": [
         {
          "text": "25"
@@ -6034,6 +6097,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-26",
        "runs": [
         {
          "text": "26(א)"
@@ -6050,6 +6115,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-28",
        "runs": [
         {
          "text": "28"
@@ -6066,6 +6133,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-27",
        "runs": [
         {
          "text": "27"
@@ -6082,6 +6151,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-26",
        "runs": [
         {
          "text": "26(ב)"
@@ -6098,6 +6169,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-29",
        "runs": [
         {
          "text": "29"
@@ -6114,6 +6187,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-30",
        "runs": [
         {
          "text": "30"
@@ -6130,6 +6205,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-31",
        "runs": [
         {
          "text": "31"
@@ -6146,6 +6223,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-32",
        "runs": [
         {
          "text": "32"
@@ -6162,6 +6241,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-33",
        "runs": [
         {
          "text": "33"

@@ -365,6 +365,8 @@
          "text": ", ולעניין תוכנית מועדפת לפי "
         },
         {
+         "kind": "link",
+         "law": "2002320",
          "runs": [
           {
            "text": "חוק לקידום הבנייה במתחמים מועדפים"
@@ -616,6 +618,9 @@
        "number": "(1)",
        "runs": [
         {
+         "kind": "link",
+         "law": "2000613",
+         "section": "section-217",
          "runs": [
           {
            "text": "סעיפים 217"
@@ -636,6 +641,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000613",
+         "section": "section-235",
          "runs": [
           {
            "text": "235"
@@ -686,6 +694,9 @@
        "number": "(2)",
        "runs": [
         {
+         "kind": "link",
+         "law": "2001092",
+         "section": "section-4",
          "runs": [
           {
            "text": "סעיפים 4"
@@ -696,6 +707,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2001092",
+         "section": "section-5",
          "runs": [
           {
            "text": "5"
@@ -724,6 +738,9 @@
        "number": "(3)",
        "runs": [
         {
+         "kind": "link",
+         "law": "2002320",
+         "section": "section-29ה",
          "runs": [
           {
            "text": "סעיפים 29ה"
@@ -734,6 +751,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "law": "2002320",
          "runs": [
           {
            "text": "ו-29ו לחוק לקידום הבנייה במתחמים מועדפים"
@@ -2603,6 +2622,9 @@
      "kind": "paragraph",
      "runs": [
       {
+       "kind": "link",
+       "law": "2000613",
+       "section": "section-3",
        "runs": [
         {
          "text": "סעיפים 3(ג)"
@@ -2637,6 +2659,9 @@
      "kind": "paragraph",
      "runs": [
       {
+       "kind": "link",
+       "law": "2002320",
+       "section": "section-18",
        "runs": [
         {
          "text": "סעיף 18(ב) לחוק לקידום הבנייה במתחמים מועדפים"
@@ -2683,6 +2708,8 @@
      "kind": "paragraph",
      "runs": [
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%99%D7%94_(%D7%A8%D7%99%D7%A9%D7%95%D7%99_%D7%91%D7%A0%D7%99%D7%99%D7%94)",
        "runs": [
         {
          "text": "תקנות 15(ד)"
@@ -2751,6 +2778,8 @@
      "kind": "paragraph",
      "runs": [
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94_(%D7%A1%D7%93%D7%A8%D7%99_%D7%94%D7%93%D7%99%D7%9F_%D7%91%D7%95%D7%A2%D7%93%D7%95%D7%AA_%D7%A2%D7%A8%D7%A8)",
        "runs": [
         {
          "text": "תקנות 6(א)(1)"
@@ -2894,6 +2923,9 @@
      "kind": "paragraph",
      "runs": [
       {
+       "kind": "link",
+       "law": "2001099",
+       "section": "section-25",
        "runs": [
         {
          "text": "סעיפים 25"
@@ -2904,6 +2936,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001099",
+       "section": "section-25א",
        "runs": [
         {
          "text": "25א"
@@ -2914,6 +2949,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001099",
+       "section": "section-26",
        "runs": [
         {
          "text": "26"

@@ -187,6 +187,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-2א1",
        "runs": [
         {
          "text": "2א1"
@@ -197,6 +199,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "4"
@@ -207,6 +211,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-12",
        "runs": [
         {
          "text": "12"
@@ -255,6 +261,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-2א1",
        "runs": [
         {
          "text": "2א1"
@@ -265,6 +273,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-2א2",
        "runs": [
         {
          "text": "2א2"
@@ -275,6 +285,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "4"
@@ -285,6 +297,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-12",
        "runs": [
         {
          "text": "12"
@@ -842,6 +856,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-15א",
        "runs": [
         {
          "text": "15א"
@@ -1364,6 +1380,9 @@
            "text": "בבחירות מיוחדות לראש רשות מקומית – תקופה שתחילתה ביום הגשת הצעת המועמד לפי "
           },
           {
+           "kind": "link",
+           "law": "2000530",
+           "section": "section-7",
            "runs": [
             {
              "text": "סעיפים 7(ב)"
@@ -1411,6 +1430,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-10",
        "runs": [
         {
          "text": "10(א)"
@@ -1614,6 +1635,9 @@
          "text": ", או לפי "
         },
         {
+         "kind": "link",
+         "law": "2000530",
+         "section": "section-7",
          "runs": [
           {
            "text": "סעיפים 7(ב)"
@@ -1668,6 +1692,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-10",
        "runs": [
         {
          "text": "10(א)"
@@ -1721,6 +1747,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-10",
        "runs": [
         {
          "text": "10"
@@ -1731,6 +1759,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-10א",
        "runs": [
         {
          "text": "10א"
@@ -2081,6 +2111,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-15ב",
        "runs": [
         {
          "text": "15ב"
@@ -2091,6 +2123,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-16",
        "runs": [
         {
          "text": "16"
@@ -2101,6 +2135,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-16א",
        "runs": [
         {
          "text": "16א"
@@ -2844,6 +2880,8 @@
          "text": ", ויחולו לענין זה הוראות "
         },
         {
+         "kind": "link",
+         "section": "section-10ב",
          "runs": [
           {
            "text": "פסקה (4) של אותו סעיף קטן"
@@ -3424,6 +3462,9 @@
          "text": ", וכן בבקשות לפי "
         },
         {
+         "kind": "link",
+         "law": "2000399",
+         "section": "section-17א",
          "runs": [
           {
            "text": "סעיפים 17א(ג)"
@@ -3816,6 +3857,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-15א",
        "runs": [
         {
          "text": "15א"
@@ -3826,6 +3869,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-16",
        "runs": [
         {
          "text": "16"
@@ -4060,6 +4105,9 @@
        "text": ", \"התעריף הקובע\" – שמונה פעמים יחידת החישוב המעודכנת לפי "
       },
       {
+       "kind": "link",
+       "law": "2000553",
+       "section": "section-3",
        "runs": [
         {
          "text": "סעיפים 3"

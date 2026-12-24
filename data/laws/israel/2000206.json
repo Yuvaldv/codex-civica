@@ -359,6 +359,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-2ב",
        "runs": [
         {
          "text": "ו-2ב"
@@ -403,6 +405,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-2א",
        "runs": [
         {
          "text": "ו-2א"
@@ -460,6 +464,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-2א",
        "runs": [
         {
          "text": "2א"
@@ -470,6 +476,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-2ב",
        "runs": [
         {
          "text": "ו-2ב"
@@ -514,6 +522,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-2א",
        "runs": [
         {
          "text": "2א"
@@ -1143,6 +1153,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-2א",
        "runs": [
         {
          "text": "2א"
@@ -1153,6 +1165,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-2ב",
        "runs": [
         {
          "text": "ו-2ב"
@@ -1163,6 +1177,8 @@
        "text": " יחולו גם על המדינה, למעט על כוחות הביטחון כמפורט להלן, ואולם הוראות לפי "
       },
       {
+       "kind": "link",
+       "section": "section-2",
        "runs": [
         {
          "text": "הסעיפים האמורים"
@@ -1305,6 +1321,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-8",
        "runs": [
         {
          "text": "8"
@@ -1315,6 +1333,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-9",
        "runs": [
         {
          "text": "ו-9"
@@ -1337,6 +1357,8 @@
        "text": " במקום ציבורי כאמור, ייקבעו לעניין כוחות הביטחון כאמור באופן המפורט בהתאמה "
       },
       {
+       "kind": "link",
+       "section": "section-11",
        "runs": [
         {
          "text": "באותן פסקאות"
@@ -1706,6 +1728,9 @@
        "text": " \"רכבת\" ו\"רכבת מקומית\" - כהגדרתן "
       },
       {
+       "kind": "link",
+       "law": "2000950",
+       "section": "section-1",
        "runs": [
         {
          "text": "בסעיפים 1"

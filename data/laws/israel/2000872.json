@@ -1909,6 +1909,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-4א",
          "runs": [
           {
            "text": "ו-4א"
@@ -2660,6 +2662,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-16",
        "runs": [
         {
          "text": "16(ה)(3)"

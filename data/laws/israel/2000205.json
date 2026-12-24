@@ -948,6 +948,8 @@
      "text": " "
     },
     {
+     "kind": "link",
+     "section": "section-2ב",
      "runs": [
       {
        "text": "ו-2ב"
@@ -987,6 +989,8 @@
        "text": " יפרסם באתר האינטרנט שלו הודעה בדבר תחולת הוראות "
       },
       {
+       "kind": "link",
+       "section": "section-2א",
        "runs": [
         {
          "text": "הסעיפים האמורים"
@@ -2754,6 +2758,9 @@
          "text": "\"שיק\", \"שרטוט\" - כמשמעותם "
         },
         {
+         "kind": "link",
+         "law": "2000931",
+         "section": "section-73",
          "runs": [
           {
            "text": "בסעיפים 73"
@@ -3189,6 +3196,8 @@
          "text": " חברת תשלומים כהגדרתה "
         },
         {
+         "kind": "link",
+         "law": "2206732",
          "runs": [
           {
            "text": "בחוק הסדרת העיסוק בשירותי תשלום"
@@ -3207,6 +3216,8 @@
          "text": "\"סולק כרטיסי חיוב גדול\" - כהגדרתו "
         },
         {
+         "kind": "link",
+         "law": "2206732",
          "runs": [
           {
            "text": "בחוק הסדרת העיסוק בשירותי תשלום"
@@ -4954,6 +4965,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-9י",
        "runs": [
         {
          "text": "ו-9י"
@@ -5539,6 +5552,8 @@
        "text": ", וכן לא יעלה את הסכום או את השיעור של עמלה שהוא גובה בעד שירות כאמור שלא נקבעה לגביו הוראה בצו לפי "
       },
       {
+       "kind": "link",
+       "section": "section-9יב",
        "runs": [
         {
          "text": "אותו סעיף"
@@ -5757,6 +5772,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-5",
        "runs": [
         {
          "text": "5"
@@ -5767,6 +5784,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-5א",
        "runs": [
         {
          "text": "5א"
@@ -5787,6 +5806,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-5א2",
        "runs": [
         {
          "text": "5א2"
@@ -5797,6 +5818,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-5א3",
        "runs": [
         {
          "text": "5א3"
@@ -5807,6 +5830,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-5ב2",
        "runs": [
         {
          "text": "5ב2"
@@ -5817,6 +5842,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-5א4",
        "runs": [
         {
          "text": "5א4"
@@ -5827,6 +5854,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-5ב",
        "runs": [
         {
          "text": "5ב(ב)"
@@ -5837,6 +5866,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-5ב1",
        "runs": [
         {
          "text": "5ב1"
@@ -5847,6 +5878,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-5ג",
        "runs": [
         {
          "text": "5ג"
@@ -5867,6 +5900,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-7ו",
        "runs": [
         {
          "text": "7ו"
@@ -5877,6 +5912,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-7ח",
        "runs": [
         {
          "text": "ו-7ח"
@@ -5943,6 +5980,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-5",
          "runs": [
           {
            "text": "5"
@@ -5953,6 +5992,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-5א",
          "runs": [
           {
            "text": "5א"
@@ -5973,6 +6014,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-5א2",
          "runs": [
           {
            "text": "5א2"
@@ -5983,6 +6026,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-5א3",
          "runs": [
           {
            "text": "5א3"
@@ -5993,6 +6038,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-5ב2",
          "runs": [
           {
            "text": "5ב2"
@@ -6003,6 +6050,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-5א4",
          "runs": [
           {
            "text": "5א4"
@@ -6013,6 +6062,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-5א5",
          "runs": [
           {
            "text": "5א5"
@@ -6023,6 +6074,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-5ב",
          "runs": [
           {
            "text": "5ב(ב)"
@@ -6033,6 +6086,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-5ב1",
          "runs": [
           {
            "text": "5ב1"
@@ -6043,6 +6098,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-5ג",
          "runs": [
           {
            "text": "5ג"
@@ -6063,6 +6120,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-7ו",
          "runs": [
           {
            "text": "7ו"
@@ -6073,6 +6132,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-7ח",
          "runs": [
           {
            "text": "ו-7ח"
@@ -6797,6 +6858,8 @@
          "text": " בניגוד להוראות "
         },
         {
+         "kind": "link",
+         "section": "section-9ז",
          "runs": [
           {
            "text": "אותו סעיף"

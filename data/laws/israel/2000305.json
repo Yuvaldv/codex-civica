@@ -2139,6 +2139,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "4(ב)"
@@ -2149,6 +2151,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "4(ג)"
@@ -2159,6 +2163,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "7"
@@ -2672,6 +2678,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-6",
        "runs": [
         {
          "text": "6"

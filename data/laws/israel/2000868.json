@@ -2154,6 +2154,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-2טו",
        "runs": [
         {
          "text": "ו-2טו(א3)(3)"
@@ -3908,6 +3910,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-2א",
        "runs": [
         {
          "text": "ו-2א(ב)"
@@ -4713,6 +4717,9 @@
            "text": ", ובהתאם להנחיות הממונה על התקינה, הטובין מהווים סכנה לציבור, תודיע על כך לממונה על התקינה בלא דיחוי, כדי שישקול להפעיל את סמכויותיו לפי "
           },
           {
+           "kind": "link",
+           "law": "2000626",
+           "section": "section-10א",
            "runs": [
             {
              "text": "סעיף 10א"
@@ -4744,6 +4751,9 @@
            "text": "החליט הממונה על התקינה להפעיל את סמכויותיו לפי "
           },
           {
+           "kind": "link",
+           "law": "2000626",
+           "section": "section-10א",
            "runs": [
             {
              "text": "סעיף 10א"
@@ -4801,6 +4811,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-2ז",
        "runs": [
         {
          "text": "ו-2ז"
@@ -4921,6 +4933,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-2טז",
        "runs": [
         {
          "text": "ו-2טז"
@@ -5906,6 +5920,9 @@
          "text": "פנייה של שר ממונה לוועדת החריגים לפי "
         },
         {
+         "kind": "link",
+         "law": "2000626",
+         "section": "section-9א3",
          "runs": [
           {
            "text": "סעיף 9א3(א)"
@@ -6368,6 +6385,9 @@
        "text": " לעניין פניית שר הכלכלה והתעשייה או שר ממונה לפי "
       },
       {
+       "kind": "link",
+       "law": "2000626",
+       "section": "section-9א2",
        "runs": [
         {
          "text": "סעיפים 9א2(ב)"
@@ -6612,6 +6632,9 @@
        "text": " לעניין פניית שר הכלכלה והתעשייה או שר ממונה לפי "
       },
       {
+       "kind": "link",
+       "law": "2000626",
+       "section": "section-9א8",
        "runs": [
         {
          "text": "סעיפים 9א8(ב)"
@@ -7271,6 +7294,8 @@
            "text": " "
           },
           {
+           "kind": "link",
+           "section": "section-2ז",
            "runs": [
             {
              "text": "ו-2ז(א)"
@@ -7811,6 +7836,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-2ז",
          "runs": [
           {
            "text": "2ז"
@@ -7821,6 +7848,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-2ח",
          "runs": [
           {
            "text": "2ח"
@@ -7831,6 +7860,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-2ט",
          "runs": [
           {
            "text": "2ט"
@@ -8884,6 +8915,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-14ד",
        "runs": [
         {
          "text": "ו-14ד"
@@ -8951,6 +8984,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-14ד",
        "runs": [
         {
          "text": "ו-14ד"
@@ -9657,6 +9692,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-2ז",
          "runs": [
           {
            "text": "2ז"
@@ -9667,6 +9704,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-2ח",
          "runs": [
           {
            "text": "2ח"
@@ -9677,6 +9716,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-2ט",
          "runs": [
           {
            "text": "2ט"
@@ -9841,6 +9882,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-2ט",
        "runs": [
         {
          "text": "ו-2ט"

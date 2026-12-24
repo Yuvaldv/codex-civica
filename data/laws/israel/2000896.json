@@ -1417,6 +1417,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-22",
        "runs": [
         {
          "text": "ו-22"
@@ -1784,6 +1786,8 @@
        "text": " יעמוד לקנין הקונה כשהוא נקי מכל משכנתה, שעבוד ועיקול שהיו רובצים עליו ערב המכירה; ולאחר שכל ההוצאות שהוציא הממונה על הנמלים, בשימוש בסמכויותיו לפי "
       },
       {
+       "kind": "link",
+       "section": "section-30",
        "runs": [
         {
          "text": "הסעיפים האמורים"
@@ -3360,7 +3364,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A1%D7%A4%D7%A0%D7%95%D7%AA",
+       "law": "2000466",
        "runs": [
         {
          "text": "חוק הספנות"
@@ -3380,7 +3384,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A1%D7%A4%D7%A0%D7%95%D7%AA",
+       "law": "2000466",
        "runs": [
         {
          "text": "חוק הספנות"
@@ -3577,6 +3581,9 @@
        "text": "לשם נטילת דגימה לפי סעיף זה, מוסמך שוטר לעכב את האדם העומד למלא תפקיד בכלי שיט, הממלא תפקיד בכלי השיט או שסיים זה עתה למלא תפקיד בכלי שיט, שממנו נדרשת הדגימה, לפרק זמן כאמור "
       },
       {
+       "kind": "link",
+       "law": "2001118",
+       "section": "section-73",
        "runs": [
         {
          "text": "בסעיף 73(ב) לחוק המעצרים"
@@ -3697,6 +3704,8 @@
          "text": "\"בעל מקצוע רפואי\" - כהגדרתו "
         },
         {
+         "kind": "link",
+         "law": "2001117",
          "runs": [
           {
            "text": "בחוק חיפוש בגוף"
@@ -3812,6 +3821,8 @@
        "text": "הוראות "
       },
       {
+       "kind": "link",
+       "law": "2001117",
        "runs": [
         {
          "text": "חוק חיפוש בגוף"
@@ -4636,6 +4647,8 @@
        "text": " ניתנת לעיון חוזר ולערר בדרך הקבועה "
       },
       {
+       "kind": "link",
+       "law": "2001118",
        "runs": [
         {
          "text": "בחוק המעצרים"
@@ -5198,6 +5211,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-59כא",
        "runs": [
         {
          "text": "ו-59כא"
@@ -6234,6 +6249,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-1",
        "runs": [
         {
          "text": "1"
@@ -6250,6 +6267,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-2",
        "runs": [
         {
          "text": "2"
@@ -6266,6 +6285,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-3",
        "runs": [
         {
          "text": "3"
@@ -6282,6 +6303,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "4"
@@ -6298,6 +6321,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-5",
        "runs": [
         {
          "text": "5"
@@ -6314,6 +6339,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-6",
        "runs": [
         {
          "text": "6"
@@ -6330,6 +6357,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "7"
@@ -6346,6 +6375,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-38",
        "runs": [
         {
          "text": "38"
@@ -6362,6 +6393,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-39",
        "runs": [
         {
          "text": "39"
@@ -6378,6 +6411,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-40",
        "runs": [
         {
          "text": "40"
@@ -6394,6 +6429,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-41",
        "runs": [
         {
          "text": "41"
@@ -6410,6 +6447,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-9",
        "runs": [
         {
          "text": "9"
@@ -6426,6 +6465,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-10",
        "runs": [
         {
          "text": "10"
@@ -6442,6 +6483,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-11",
        "runs": [
         {
          "text": "11"
@@ -6458,6 +6501,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-12",
        "runs": [
         {
          "text": "12"
@@ -6474,6 +6519,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-42",
        "runs": [
         {
          "text": "42"
@@ -6490,6 +6537,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-13",
        "runs": [
         {
          "text": "13"
@@ -6506,6 +6555,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-36",
        "runs": [
         {
          "text": "36"
@@ -6522,6 +6573,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-27",
        "runs": [
         {
          "text": "27(א)(ב)(ד)"
@@ -6538,6 +6591,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-28",
        "runs": [
         {
          "text": "28"
@@ -6554,6 +6609,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-29",
        "runs": [
         {
          "text": "29"
@@ -6570,6 +6627,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-30",
        "runs": [
         {
          "text": "30"
@@ -6586,6 +6645,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-31",
        "runs": [
         {
          "text": "31"
@@ -6602,6 +6663,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-32",
        "runs": [
         {
          "text": "32"
@@ -6618,6 +6681,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-33",
        "runs": [
         {
          "text": "33"
@@ -6634,6 +6699,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-26",
        "runs": [
         {
          "text": "26"
@@ -6650,6 +6717,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-34",
        "runs": [
         {
          "text": "34"
@@ -6666,6 +6735,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-37",
        "runs": [
         {
          "text": "37"
@@ -6682,6 +6753,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-35",
        "runs": [
         {
          "text": "35"
@@ -6698,6 +6771,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-14",
        "runs": [
         {
          "text": "14"
@@ -6714,6 +6789,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-15",
        "runs": [
         {
          "text": "15"
@@ -6730,6 +6807,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-16",
        "runs": [
         {
          "text": "16"
@@ -6746,6 +6825,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-17",
        "runs": [
         {
          "text": "17"
@@ -6762,6 +6843,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-18",
        "runs": [
         {
          "text": "18"
@@ -6778,6 +6861,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-19",
        "runs": [
         {
          "text": "19"
@@ -6794,6 +6879,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-20",
        "runs": [
         {
          "text": "20"
@@ -6810,6 +6897,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-21",
        "runs": [
         {
          "text": "21"
@@ -6826,6 +6915,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-22",
        "runs": [
         {
          "text": "22"
@@ -6842,6 +6933,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-23",
        "runs": [
         {
          "text": "23"
@@ -6858,6 +6951,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-24",
        "runs": [
         {
          "text": "24"
@@ -6874,6 +6969,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-43",
        "runs": [
         {
          "text": "43"
@@ -6890,6 +6987,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-44",
        "runs": [
         {
          "text": "44"
@@ -6906,6 +7005,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-45",
        "runs": [
         {
          "text": "45"
@@ -6922,6 +7023,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-46",
        "runs": [
         {
          "text": "46"
@@ -6938,6 +7041,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-47",
        "runs": [
         {
          "text": "47"
@@ -6954,6 +7059,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-49",
        "runs": [
         {
          "text": "49"
@@ -6970,6 +7077,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-48",
        "runs": [
         {
          "text": "48"
@@ -6986,6 +7095,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-50",
        "runs": [
         {
          "text": "50"
@@ -7002,6 +7113,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-51",
        "runs": [
         {
          "text": "51"
@@ -7018,6 +7131,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-52",
        "runs": [
         {
          "text": "52"
@@ -7034,6 +7149,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-53",
        "runs": [
         {
          "text": "53"
@@ -7050,6 +7167,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-58",
        "runs": [
         {
          "text": "58"
@@ -7066,6 +7185,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-54",
        "runs": [
         {
          "text": "54"
@@ -7082,6 +7203,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-55",
        "runs": [
         {
          "text": "55"
@@ -7098,6 +7221,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-56",
        "runs": [
         {
          "text": "56"
@@ -7114,6 +7239,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-57",
        "runs": [
         {
          "text": "57"
@@ -7130,6 +7257,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-59",
        "runs": [
         {
          "text": "59"
@@ -7146,6 +7275,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-60",
        "runs": [
         {
          "text": "60"
@@ -7162,6 +7293,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-61",
        "runs": [
         {
          "text": "61"
@@ -7178,6 +7311,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-62",
        "runs": [
         {
          "text": "62"
@@ -7194,6 +7329,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-25",
        "runs": [
         {
          "text": "25"
@@ -7210,6 +7347,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-8",
        "runs": [
         {
          "text": " 8"
@@ -7254,6 +7393,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-27",
        "runs": [
         {
          "text": "27(ג)"

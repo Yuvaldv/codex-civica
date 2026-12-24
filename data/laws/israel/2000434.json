@@ -1835,6 +1835,9 @@
            "text": "הקטין חשוד, נאשם או עד במשפט פלילי או שהוא בעל דין או עד במשפט אחר הקשור בעבירה לפי "
           },
           {
+           "kind": "link",
+           "law": "2000479",
+           "section": "section-208",
            "runs": [
             {
              "text": "סעיפים 208"
@@ -1845,6 +1848,9 @@
            "text": ", "
           },
           {
+           "kind": "link",
+           "law": "2000479",
+           "section": "section-214",
            "runs": [
             {
              "text": "214"
@@ -1865,6 +1871,9 @@
            "text": ", "
           },
           {
+           "kind": "link",
+           "law": "2000479",
+           "section": "section-368ג",
            "runs": [
             {
              "text": "368ג"
@@ -1875,6 +1884,9 @@
            "text": ", "
           },
           {
+           "kind": "link",
+           "law": "2000479",
+           "section": "section-374א",
            "runs": [
             {
              "text": "374א"
@@ -2055,6 +2067,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-24א",
        "runs": [
         {
          "text": "ו-24א"

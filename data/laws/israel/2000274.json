@@ -110,6 +110,9 @@
      "number": "(א)",
      "runs": [
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-160",
        "runs": [
         {
          "text": "סעיפים 160"
@@ -120,6 +123,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-161",
        "runs": [
         {
          "text": "161"
@@ -130,6 +136,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-173",
        "runs": [
         {
          "text": "173"
@@ -182,6 +191,9 @@
      "number": "(ב)",
      "runs": [
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-197",
        "runs": [
         {
          "text": "סעיפים 197"
@@ -192,6 +204,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-223",
        "runs": [
         {
          "text": "223"
@@ -202,6 +217,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-351",
        "runs": [
         {
          "text": "351"
@@ -212,6 +230,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-378",
        "runs": [
         {
          "text": "378"
@@ -431,6 +452,9 @@
        "text": "תחילתם של "
       },
       {
+       "kind": "link",
+       "law": "2000944",
+       "section": "section-37",
        "runs": [
         {
          "text": "סעיפים 37"
@@ -441,6 +465,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000944",
+       "section": "section-57",
        "runs": [
         {
          "text": "57(ב)"
@@ -1750,6 +1777,8 @@
        "number": "(5)",
        "runs": [
         {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
          "runs": [
           {
            "text": "סעיפים 6"
@@ -1891,6 +1920,8 @@
        "number": "(3)",
        "runs": [
         {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
          "runs": [
           {
            "text": "סעיפים 12ו"
@@ -1971,6 +2002,9 @@
        "number": "(5)",
        "runs": [
         {
+         "kind": "link",
+         "law": "2001099",
+         "section": "section-2",
          "runs": [
           {
            "text": "סעיפים 2"
@@ -2138,6 +2172,8 @@
        "text": "הוראות "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
        "runs": [
         {
          "text": "סעיפים 61א"
@@ -2148,6 +2184,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
        "runs": [
         {
          "text": "62א"
@@ -2403,6 +2441,9 @@
        "text": "תחילתם של "
       },
       {
+       "kind": "link",
+       "law": "2000021",
+       "section": "section-103",
        "runs": [
         {
          "text": "סעיף 103"
@@ -2896,6 +2937,9 @@
        "text": "שר החקלאות יתקין תקנות ראשונות לפי "
       },
       {
+       "kind": "link",
+       "law": "2000381",
+       "section": "section-25א",
        "runs": [
         {
          "text": "סעיפים 25א"
@@ -3186,6 +3230,9 @@
        "text": "כל עוד לא הותקנו תקנות לפי "
       },
       {
+       "kind": "link",
+       "law": "2000381",
+       "section": "section-25א",
        "runs": [
         {
          "text": "סעיפים 25א"

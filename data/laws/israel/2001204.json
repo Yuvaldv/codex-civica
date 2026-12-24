@@ -1952,6 +1952,9 @@
          "text": "לענין "
         },
         {
+         "kind": "link",
+         "law": "2000944",
+         "section": "section-23",
          "runs": [
           {
            "text": "סעיף 23 לפקודה"
@@ -1962,6 +1965,8 @@
          "text": " ולענין "
         },
         {
+         "kind": "link",
+         "law": "2000944",
          "runs": [
           {
            "text": "ההגדרה \"יתרת מחיר מקורי\" שבסעיף 88 לפקודה"
@@ -1981,6 +1986,9 @@
          "text": "לענין "
         },
         {
+         "kind": "link",
+         "law": "2000944",
+         "section": "section-21",
          "runs": [
           {
            "text": "סעיף 21 לפקודה"
@@ -1991,6 +1999,8 @@
          "text": " ובמקום "
         },
         {
+         "kind": "link",
+         "law": "2000944",
          "runs": [
           {
            "text": "ההגדרה \"מחיר מקורי\" שבסעיף 88 לפקודה"
@@ -2034,6 +2044,8 @@
        "text": "במקום "
       },
       {
+       "kind": "link",
+       "law": "2000944",
        "runs": [
         {
          "text": "ההגדרה \"יום הרכישה\" שבסעיף 88 לפקודה"
@@ -2075,6 +2087,8 @@
        "text": "לענין הוראות "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%99%D7%A1%D7%95%D7%99_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%A9%D7%91%D7%97_%D7%95%D7%A8%D7%9B%D7%99%D7%A9%D7%94)",
        "runs": [
         {
          "text": "חוק מס שבח"
@@ -2758,6 +2772,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-75",
        "runs": [
         {
          "text": "75"
@@ -2768,6 +2784,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-76",
        "runs": [
         {
          "text": "76(א)"
@@ -2778,6 +2796,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-77",
        "runs": [
         {
          "text": "77"
@@ -2788,6 +2808,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-78",
        "runs": [
         {
          "text": "ו-78"
@@ -2831,6 +2853,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-74",
        "runs": [
         {
          "text": "74"
@@ -2841,6 +2865,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-76",
        "runs": [
         {
          "text": "76(א)"
@@ -2851,6 +2877,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-77",
        "runs": [
         {
          "text": "77"
@@ -2861,6 +2889,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-78",
        "runs": [
         {
          "text": "ו-78"

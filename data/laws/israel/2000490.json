@@ -2152,6 +2152,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-9",
        "runs": [
         {
          "text": "9(א)"
@@ -2206,6 +2208,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-15",
        "runs": [
         {
          "text": "15"
@@ -2216,6 +2220,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-19",
        "runs": [
         {
          "text": "19(ג)(1)"
@@ -2226,6 +2232,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-20א",
        "runs": [
         {
          "text": "20א"
@@ -2236,6 +2244,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-21",
        "runs": [
         {
          "text": "21"
@@ -2246,6 +2256,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-22א",
        "runs": [
         {
          "text": "22א"
@@ -2398,6 +2410,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-13",
        "runs": [
         {
          "text": "13"
@@ -2408,6 +2422,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-14",
        "runs": [
         {
          "text": "ו-14"

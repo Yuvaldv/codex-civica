@@ -1590,6 +1590,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-20",
        "runs": [
         {
          "text": "20"
@@ -1600,6 +1602,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-22",
        "runs": [
         {
          "text": "22"
@@ -2903,6 +2907,9 @@
        "text": "במזונות שהזכאי יכול לקבל על פי "
       },
       {
+       "kind": "link",
+       "law": "2000800",
+       "section": "section-2",
        "runs": [
         {
          "text": "הסעיפים 2"
@@ -4411,6 +4418,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-85",
        "runs": [
         {
          "text": "85"
@@ -4421,6 +4430,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-86",
        "runs": [
         {
          "text": "ו-86"
@@ -7366,6 +7377,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-128",
        "runs": [
         {
          "text": "ו-128"
@@ -8183,6 +8196,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-151",
        "runs": [
         {
          "text": "ו-151"
@@ -8275,6 +8290,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-106",
        "runs": [
         {
          "text": "ו-106"

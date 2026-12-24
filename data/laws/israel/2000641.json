@@ -1349,6 +1349,8 @@
        "text": " מותרת בתנאים המפורטים "
       },
       {
+       "kind": "link",
+       "section": "section-19",
        "runs": [
         {
          "text": "באותם סעיפים"
@@ -1952,6 +1954,9 @@
          "text": "\"אדם עם מוגבלות\" ו\"הנציב\" - כהגדרתם "
         },
         {
+         "kind": "link",
+         "law": "2001218",
+         "section": "section-5",
          "runs": [
           {
            "text": "בסעיף 5 לחוק שוויון זכויות"
@@ -2547,6 +2552,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-30",
        "runs": [
         {
          "text": "ו-30"
@@ -6405,6 +6412,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-29",
        "runs": [
         {
          "text": "29"
@@ -6425,6 +6434,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-31",
        "runs": [
         {
          "text": "31"
@@ -6435,6 +6446,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-56א",
        "runs": [
         {
          "text": "ו-56א(ג)"
@@ -6549,6 +6562,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-9",
        "runs": [
         {
          "text": "9"
@@ -6559,6 +6574,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-17",
        "runs": [
         {
          "text": "17"
@@ -6569,6 +6586,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-19",
        "runs": [
         {
          "text": "19"
@@ -6579,6 +6598,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-30",
        "runs": [
         {
          "text": "30(ג)"
@@ -6589,6 +6610,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-31",
        "runs": [
         {
          "text": "31"
@@ -6599,6 +6622,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-56",
        "runs": [
         {
          "text": "ו-56(ד)"

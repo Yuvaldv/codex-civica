@@ -1885,6 +1885,8 @@
        "text": ", יעביר פקיד ההסדר את הענין לבית המשפט, ובית המשפט רשאי לצוות על רישום המחזיק כבעל המקרקעין אם מצא שנתקיימו התנאים האמורים לענין זה "
       },
       {
+       "kind": "link",
+       "section": "section-51",
        "runs": [
         {
          "text": "באותם סעיפים"
@@ -3042,6 +3044,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-43",
        "runs": [
         {
          "text": "43"
@@ -3052,6 +3056,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-47",
        "runs": [
         {
          "text": "47"
@@ -3062,6 +3068,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-53",
        "runs": [
         {
          "text": "53"
@@ -3072,6 +3080,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-59",
        "runs": [
         {
          "text": "59"
@@ -3768,6 +3778,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-8",
        "runs": [
         {
          "text": "8"

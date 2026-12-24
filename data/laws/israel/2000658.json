@@ -2215,6 +2215,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-21",
        "runs": [
         {
          "text": "21"
@@ -2225,6 +2227,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-23",
        "runs": [
         {
          "text": "23(א)"
@@ -2235,6 +2239,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-26",
        "runs": [
         {
          "text": "26(ב)"
@@ -2245,6 +2251,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-32",
        "runs": [
         {
          "text": "ו-32"

@@ -699,6 +699,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-10",
        "runs": [
         {
          "text": "ו-10"
@@ -1323,6 +1325,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-4ג",
        "runs": [
         {
          "text": "ו-4ג"
@@ -1445,6 +1449,9 @@
        "text": "הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000837",
+       "section": "section-7",
        "runs": [
         {
          "text": "הסעיפים 7(2)"

@@ -576,6 +576,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-92",
        "runs": [
         {
          "text": "92"
@@ -586,6 +588,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-98",
        "runs": [
         {
          "text": "98"
@@ -745,6 +749,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-76",
        "runs": [
         {
          "text": "76(ג)"
@@ -755,6 +761,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-78",
        "runs": [
         {
          "text": "78"
@@ -765,6 +773,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-79",
        "runs": [
         {
          "text": "79"
@@ -775,6 +785,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-80",
        "runs": [
         {
          "text": "80"
@@ -785,6 +797,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-85",
        "runs": [
         {
          "text": "85"
@@ -1027,6 +1041,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-94א",
          "runs": [
           {
            "text": "94א"
@@ -1037,6 +1053,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-99",
          "runs": [
           {
            "text": "99"
@@ -1047,6 +1065,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-100",
          "runs": [
           {
            "text": "100"
@@ -1057,6 +1077,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-101",
          "runs": [
           {
            "text": "101"
@@ -1067,6 +1089,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-102",
          "runs": [
           {
            "text": "102"
@@ -1077,6 +1101,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-104",
          "runs": [
           {
            "text": "104"
@@ -1087,6 +1113,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-109",
          "runs": [
           {
            "text": "109(א)(1)"
@@ -1290,6 +1318,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-11",
        "runs": [
         {
          "text": "ו-11"
@@ -1393,6 +1423,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-67",
          "runs": [
           {
            "text": "67"
@@ -1403,6 +1435,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-71",
          "runs": [
           {
            "text": "71"
@@ -1413,6 +1447,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-95",
          "runs": [
           {
            "text": "95"
@@ -1423,6 +1459,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-96",
          "runs": [
           {
            "text": "96"
@@ -1433,6 +1471,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-98",
          "runs": [
           {
            "text": "98"
@@ -1443,6 +1483,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-99",
          "runs": [
           {
            "text": "99"
@@ -1453,6 +1495,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-129",
          "runs": [
           {
            "text": "129"
@@ -1463,6 +1507,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-130",
          "runs": [
           {
            "text": "ו-130"
@@ -1494,6 +1540,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-127",
          "runs": [
           {
            "text": "127"
@@ -1504,6 +1552,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-128",
          "runs": [
           {
            "text": "ו-128"
@@ -1558,6 +1608,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-92",
          "runs": [
           {
            "text": "92"
@@ -1568,6 +1620,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-94",
          "runs": [
           {
            "text": "94"
@@ -1578,6 +1632,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-100",
          "runs": [
           {
            "text": "100"
@@ -1588,6 +1644,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-101",
          "runs": [
           {
            "text": "101"
@@ -1598,6 +1656,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-102",
          "runs": [
           {
            "text": "102"
@@ -1608,6 +1668,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-108",
          "runs": [
           {
            "text": "108(3)"
@@ -1618,6 +1680,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-128",
          "runs": [
           {
            "text": "128"
@@ -1628,6 +1692,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-132",
          "runs": [
           {
            "text": "ו-132"
@@ -1680,6 +1746,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-111",
          "runs": [
           {
            "text": "111"
@@ -1690,6 +1758,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-112",
          "runs": [
           {
            "text": "112"
@@ -1700,6 +1770,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-113",
          "runs": [
           {
            "text": "ו-113"
@@ -1826,6 +1898,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-14",
        "runs": [
         {
          "text": "14"
@@ -1836,6 +1910,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-15",
        "runs": [
         {
          "text": "ו-15"
@@ -2294,6 +2370,8 @@
        "text": " אם קבוע לעבירה עונש מאסר, "
       },
       {
+       "kind": "link",
+       "section": "section-21",
        "runs": [
         {
          "text": "ו-(4)"
@@ -2690,6 +2768,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-442",
        "runs": [
         {
          "text": "442(ב)"
@@ -2730,6 +2810,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-57",
        "runs": [
         {
          "text": "57"
@@ -2750,6 +2832,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-82",
        "runs": [
         {
          "text": "82"
@@ -2800,6 +2884,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-131",
        "runs": [
         {
          "text": "131"
@@ -2841,6 +2927,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-165",
        "runs": [
         {
          "text": "165(א)"
@@ -2851,6 +2939,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-167",
        "runs": [
         {
          "text": "167"
@@ -2861,6 +2951,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-442",
        "runs": [
         {
          "text": "442"
@@ -3156,6 +3248,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-8",
        "runs": [
         {
          "text": "8(2)"
@@ -3166,6 +3260,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-8",
        "runs": [
         {
          "text": "8(3)"
@@ -3302,6 +3398,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-154",
        "runs": [
         {
          "text": "או 39"
@@ -3760,6 +3858,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-77",
          "runs": [
           {
            "text": "77(א)(1)"
@@ -3770,6 +3870,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-105",
          "runs": [
           {
            "text": "ו-105"
@@ -4360,6 +4462,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-54",
        "runs": [
         {
          "text": "ו-54"
@@ -5881,6 +5985,8 @@
        "text": ", \"בית דין\" - לרבות שופט-חוקר, ולענין "
       },
       {
+       "kind": "link",
+       "section": "section-109",
        "runs": [
         {
          "text": "פסקאות (1), (3) ו-(4) לסעיף קטן (א) שבו"
@@ -5891,6 +5997,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-109",
        "runs": [
         {
          "text": "וסעיף קטן (ב) שבו"
@@ -6239,6 +6347,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-123",
        "runs": [
         {
          "text": "123"
@@ -6249,6 +6359,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-124",
        "runs": [
         {
          "text": "ו-124"
@@ -7763,6 +7875,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-153",
        "runs": [
         {
          "text": "ו-153"
@@ -8153,6 +8267,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-281",
        "runs": [
         {
          "text": "281(3)"
@@ -9519,6 +9635,8 @@
        "text": "הפרקליט הצבאי הראשי רשאי לאצול לסגנו מסמכויותיו לפי "
       },
       {
+       "kind": "link",
+       "section": "section-1",
        "runs": [
         {
          "text": "סעיפים 1 - הגדרת "
@@ -9548,6 +9666,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-163",
        "runs": [
         {
          "text": "163(ב1)"
@@ -9558,6 +9678,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-168",
        "runs": [
         {
          "text": "168"
@@ -9568,6 +9690,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-169",
        "runs": [
         {
          "text": "169"
@@ -9578,6 +9702,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-215ב",
        "runs": [
         {
          "text": "215ב"
@@ -9588,6 +9714,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-238",
        "runs": [
         {
          "text": "238(ב)"
@@ -9598,6 +9726,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-241",
        "runs": [
         {
          "text": "241"
@@ -9608,6 +9738,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-252",
        "runs": [
         {
          "text": "252"
@@ -9618,6 +9750,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-279",
        "runs": [
         {
          "text": "279"
@@ -9628,6 +9762,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-282",
        "runs": [
         {
          "text": "282"
@@ -9638,6 +9774,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-282א",
        "runs": [
         {
          "text": "282א"
@@ -9648,6 +9786,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-308",
        "runs": [
         {
          "text": "308"
@@ -9658,6 +9798,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-443",
        "runs": [
         {
          "text": "443(א)"
@@ -11941,6 +12083,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-202",
        "runs": [
         {
          "text": "ו-202"
@@ -11972,6 +12116,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-94א",
          "runs": [
           {
            "text": "94א"
@@ -11982,6 +12128,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-121",
          "runs": [
           {
            "text": "121"
@@ -11992,6 +12140,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-127א",
          "runs": [
           {
            "text": "ו-127א"
@@ -12055,6 +12205,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-130",
          "runs": [
           {
            "text": "130"
@@ -12231,6 +12383,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-202",
        "runs": [
         {
          "text": "ו-202"
@@ -12752,6 +12906,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-215א",
        "runs": [
         {
          "text": "ו-215א"
@@ -13042,6 +13198,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-8",
        "runs": [
         {
          "text": "ו-8"
@@ -13266,6 +13424,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "7"
@@ -13276,6 +13436,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-8",
        "runs": [
         {
          "text": "8"
@@ -13286,6 +13448,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-10",
        "runs": [
         {
          "text": "10"
@@ -13296,6 +13460,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-11",
        "runs": [
         {
          "text": "ו-11"
@@ -13435,6 +13601,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-237א",
        "runs": [
         {
          "text": "ו-237א"
@@ -13544,6 +13712,9 @@
        "text": ", יחולו הוראות "
       },
       {
+       "kind": "link",
+       "law": "2001118",
+       "section": "section-34",
        "runs": [
         {
          "text": "סעיפים 34"
@@ -13554,6 +13725,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "law": "2001118",
        "runs": [
         {
          "text": "ו-35 לחוק סמכויות אכיפה - מעצרים"
@@ -13660,6 +13833,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-229",
        "runs": [
         {
          "text": "ו-229"
@@ -13670,6 +13845,8 @@
        "text": " בא לגרוע מהוראות "
       },
       {
+       "kind": "link",
+       "law": "2001118",
        "runs": [
         {
          "text": "פקודת סדר הדין הפלילי (מעצר וחיפוש) [נוסח משולב], התשכ\"ט-1969"
@@ -13767,6 +13944,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-229",
        "runs": [
         {
          "text": "ו-229"
@@ -14264,6 +14443,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-237א",
        "runs": [
         {
          "text": "ו-237א"
@@ -14689,6 +14870,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-241",
        "runs": [
         {
          "text": "241"
@@ -14699,6 +14882,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-243",
        "runs": [
         {
          "text": "ו-243(ג)"
@@ -14918,6 +15103,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "7"
@@ -14928,6 +15115,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-8",
        "runs": [
         {
          "text": "8(2)"
@@ -14938,6 +15127,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-8",
        "runs": [
         {
          "text": "8(3)"
@@ -14967,6 +15158,9 @@
        "text": "על שחרור בערבות לפי סעיף זה יחולו "
       },
       {
+       "kind": "link",
+       "law": "2001118",
+       "section": "section-41",
        "runs": [
         {
          "text": "סעיפים 41"
@@ -15121,6 +15315,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-94",
        "runs": [
         {
          "text": "94"
@@ -15234,6 +15430,9 @@
        "text": "לבית דין צבאי, לשופט-חוקר ולקצין שיפוט בכיר יהיו לגבי מקום צבאי הסמכויות הנתונות לשופט שלום לפי "
       },
       {
+       "kind": "link",
+       "law": "2000952",
+       "section": "section-23",
        "runs": [
         {
          "text": "סעיפים 23"
@@ -15370,6 +15569,8 @@
        "text": "לענין חיפוש בגופו של חייל יהיו הסמכויות שהוענקו "
       },
       {
+       "kind": "link",
+       "law": "2001117",
        "runs": [
         {
          "text": "חוק החיפוש"
@@ -15439,6 +15640,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-250ב",
        "runs": [
         {
          "text": "ו-250ב"
@@ -15471,6 +15674,8 @@
        "text": "הסמכויות שהוענקו לפי הוראות "
       },
       {
+       "kind": "link",
+       "law": "2001117",
        "runs": [
         {
          "text": "סימן ב' לפרק ג' בחוק החיפוש"
@@ -15521,6 +15726,9 @@
          "text": " יהיו הסמכויות שהוענקו לקצין משטרה לפי "
         },
         {
+         "kind": "link",
+         "law": "2001117",
+         "section": "section-11ז",
          "runs": [
           {
            "text": "סעיף 11ז(ג) בחוק החיפוש"
@@ -15550,6 +15758,9 @@
          "text": "למשטרה צבאית תהא הסמכות להוענקה למשטרת ישראל ולשירות בתי הסוהר לפי "
         },
         {
+         "kind": "link",
+         "law": "2001117",
+         "section": "section-11יא",
          "runs": [
           {
            "text": "סעיף 11יא(א) בחוק החיפוש"
@@ -15560,6 +15771,8 @@
          "text": ", ביחס לנתוני זיהוי שהופקו מאמצעי זיהוי שניטלו לפי הוראות "
         },
         {
+         "kind": "link",
+         "law": "2001117",
          "runs": [
           {
            "text": "סימן ג' לפרק ג' בחוק החיפוש"
@@ -15579,6 +15792,9 @@
          "text": "לקצין בכיר שימונה בדרך שתיקבע בפקודות הצבא, או לעורך דין שהוא הסמיכו לכך, תהא הסמכות שהוענקה לקצין משטרה בכיר לפי "
         },
         {
+         "kind": "link",
+         "law": "2001117",
+         "section": "section-11ג",
          "runs": [
           {
            "text": "סעיף 11ג בחוק החיפוש"
@@ -15600,6 +15816,8 @@
        "text": "ההוראות לפי "
       },
       {
+       "kind": "link",
+       "law": "2001117",
        "runs": [
         {
          "text": "סימנים א' עד ג' של פרק ג' בחוק החיפוש"
@@ -15619,6 +15837,9 @@
          "text": "לענין "
         },
         {
+         "kind": "link",
+         "law": "2001117",
+         "section": "section-11ב",
          "runs": [
           {
            "text": "סעיף 11ב(ה) בחוק החיפוש"
@@ -15638,6 +15859,9 @@
          "text": "לענין "
         },
         {
+         "kind": "link",
+         "law": "2001117",
+         "section": "section-11ו",
          "runs": [
           {
            "text": "סעיף 11ו בחוק החיפוש"
@@ -15667,6 +15891,9 @@
          "text": "לענין "
         },
         {
+         "kind": "link",
+         "law": "2001117",
+         "section": "section-11י",
          "runs": [
           {
            "text": "סעיף 11י בחוק החיפוש"
@@ -15687,6 +15914,9 @@
          "text": " תהא מכלוא המתקבל למשמורת בבית סוהר צבאי או במחנה מעצר; הוראות לענין נטילת אמצעי זיהוי תוך שימוש בכוח סביר כאמור "
         },
         {
+         "kind": "link",
+         "law": "2001117",
+         "section": "section-11י",
          "runs": [
           {
            "text": "בסעיף 11י(ג) בחוק החיפוש"
@@ -15727,6 +15957,9 @@
          "text": "הליווי או הזימון לשם ביצוע סקירה כאמור "
         },
         {
+         "kind": "link",
+         "law": "2001117",
+         "section": "section-11יב",
          "runs": [
           {
            "text": "בסעיף 11יב(ב) בחוק החיפוש"
@@ -15746,6 +15979,9 @@
          "text": "הוראות לענין ביצוע הסריקה תוך שימוש בכוח סביר, כאמור "
         },
         {
+         "kind": "link",
+         "law": "2001117",
+         "section": "section-11יב",
          "runs": [
           {
            "text": "בסעיף 11יב(ד) בחוק החיפוש"
@@ -15767,6 +16003,9 @@
        "text": "הסמכויות שהוענקו לפי הוראות "
       },
       {
+       "kind": "link",
+       "law": "2001117",
+       "section": "section-11יז",
        "runs": [
         {
          "text": "סעיפים 11יז"
@@ -15777,6 +16016,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "law": "2001117",
        "runs": [
         {
          "text": "ו-11יח בחוק החיפוש"
@@ -15816,6 +16057,9 @@
        "text": "בפקודות הצבא ייקבעו הענינים שיש לקובעם בפקודות משטרת ישראל לפי "
       },
       {
+       "kind": "link",
+       "law": "2001117",
+       "section": "section-11יז",
        "runs": [
         {
          "text": "סעיפים 11יז"
@@ -15826,6 +16070,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "law": "2001117",
        "runs": [
         {
          "text": "ו-11יח בחוק החיפוש"
@@ -15868,6 +16114,8 @@
        "text": "אמצעי זיהוי שניטלו מחייל מכוח סמכות כאמור "
       },
       {
+       "kind": "link",
+       "law": "2001117",
        "runs": [
         {
          "text": "בסימן ב' לפרק ג' בחוק החיפוש"
@@ -15878,6 +16126,9 @@
        "text": ", שהוענקה לשוטר צבאי לפי הוראות סעיף קטן (א), יועברו מיידית לידי משטרת ישראל וישמשו לצרכים האמורים "
       },
       {
+       "kind": "link",
+       "law": "2001117",
+       "section": "section-11ד",
        "runs": [
         {
          "text": "בסעיף 11ד בחוק החיפוש"
@@ -15905,6 +16156,8 @@
          "text": "\"אמצעי זיהוי\", \"נתוני זיהוי\" - כהגדרתם "
         },
         {
+         "kind": "link",
+         "law": "2001117",
          "runs": [
           {
            "text": "בחוק החיפוש"
@@ -15970,6 +16223,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-248א",
        "runs": [
         {
          "text": "ו-248א"
@@ -16108,7 +16363,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%9E%D7%A2%D7%A6%D7%A8_%D7%95%D7%97%D7%99%D7%A4%D7%95%D7%A9)",
+       "law": "2000952",
+       "section": "section-25",
        "runs": [
         {
          "text": "סעיף 25(ג) לפקודת מעצר וחיפוש"
@@ -16160,7 +16416,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%9E%D7%A2%D7%A6%D7%A8_%D7%95%D7%97%D7%99%D7%A4%D7%95%D7%A9)",
+         "law": "2000952",
+         "section": "section-25",
          "runs": [
           {
            "text": "סעיף 25(א)(5) לפקודת מעצר וחיפוש"
@@ -16190,7 +16447,8 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%9E%D7%A2%D7%A6%D7%A8_%D7%95%D7%97%D7%99%D7%A4%D7%95%D7%A9)",
+           "law": "2000952",
+           "section": "section-25",
            "runs": [
             {
              "text": "סעיף 25(א)(5) לפקודת מעצר וחיפוש"
@@ -16211,7 +16469,8 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%9E%D7%A2%D7%A6%D7%A8_%D7%95%D7%97%D7%99%D7%A4%D7%95%D7%A9)",
+           "law": "2000952",
+           "section": "section-25",
            "runs": [
             {
              "text": "סעיף 25(א)(5) לפקודת מעצר וחיפוש"
@@ -16234,7 +16493,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%9E%D7%A2%D7%A6%D7%A8_%D7%95%D7%97%D7%99%D7%A4%D7%95%D7%A9)",
+         "law": "2000952",
+         "section": "section-25",
          "runs": [
           {
            "text": "סעיף 25(א)(5) לפקודת מעצר וחיפוש"
@@ -16269,7 +16529,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%9E%D7%A2%D7%A6%D7%A8_%D7%95%D7%97%D7%99%D7%A4%D7%95%D7%A9)",
+       "law": "2000952",
        "runs": [
         {
          "text": "סעיף 22 לפקודת סדר הדין הפלילי (מעצר וחיפושים) [נוסח חדש], התשכ\"ט-1969"
@@ -16441,6 +16701,9 @@
      "kind": "paragraph",
      "runs": [
       {
+       "kind": "link",
+       "law": "2000952",
+       "section": "section-19",
        "runs": [
         {
          "text": "סעיפים 19"
@@ -16451,6 +16714,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000952",
+       "section": "section-27",
        "runs": [
         {
          "text": "27"
@@ -16461,6 +16727,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000952",
+       "section": "section-29",
        "runs": [
         {
          "text": "29"
@@ -16471,6 +16740,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000952",
+       "section": "section-45",
        "runs": [
         {
          "text": "45"
@@ -16481,6 +16753,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000952",
+       "section": "section-46",
        "runs": [
         {
          "text": "46"
@@ -16647,6 +16922,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-250ב",
        "runs": [
         {
          "text": "ו-250ב"
@@ -17720,6 +17997,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-279",
        "runs": [
         {
          "text": "279"
@@ -18110,6 +18389,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-288",
        "runs": [
         {
          "text": "ו-288"
@@ -18942,6 +19223,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-11",
        "runs": [
         {
          "text": "ו-11"
@@ -19055,6 +19338,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-281",
        "runs": [
         {
          "text": "281"
@@ -19065,6 +19350,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-282",
        "runs": [
         {
          "text": "282"
@@ -19075,6 +19362,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-282א",
        "runs": [
         {
          "text": "282א"
@@ -19085,6 +19374,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-298ט",
        "runs": [
         {
          "text": "298ט"
@@ -19137,6 +19428,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-281",
        "runs": [
         {
          "text": "281"
@@ -19147,6 +19440,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-282",
        "runs": [
         {
          "text": "282"
@@ -19209,6 +19504,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-277",
        "runs": [
         {
          "text": "ו-277"
@@ -19542,6 +19839,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-44",
          "runs": [
           {
            "text": "44"
@@ -19552,6 +19851,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-45",
          "runs": [
           {
            "text": "45"
@@ -19562,6 +19863,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-46",
          "runs": [
           {
            "text": "46"
@@ -19572,6 +19875,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-47",
          "runs": [
           {
            "text": "47"
@@ -19582,6 +19887,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-51",
          "runs": [
           {
            "text": "51"
@@ -19592,6 +19899,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-52",
          "runs": [
           {
            "text": "52"
@@ -19602,6 +19911,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-56",
          "runs": [
           {
            "text": "56"
@@ -19612,6 +19923,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-57",
          "runs": [
           {
            "text": "57"
@@ -19622,6 +19935,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-58",
          "runs": [
           {
            "text": "58"
@@ -21552,6 +21867,8 @@
        "text": " פרט "
       },
       {
+       "kind": "link",
+       "section": "section-109",
        "runs": [
         {
          "text": "לפסקה (1) לסעיף קטן (א) שבו"
@@ -21574,6 +21891,8 @@
        "text": " פרט "
       },
       {
+       "kind": "link",
+       "section": "section-514",
        "runs": [
         {
          "text": "לפסקה (1) לסעיף קטן (א) שבו"
@@ -23675,6 +23994,9 @@
        "text": ", שהנאשם אינו מסוגל לעמוד בדין, יחולו הוראות "
       },
       {
+       "kind": "link",
+       "law": "2001122",
+       "section": "section-170",
        "runs": [
         {
          "text": "סעיפים 170"
@@ -24168,6 +24490,9 @@
        "text": ", לא יימסר מידע מהמרשם הפלילי על פרט רישום בשל העבירה כאמור אלא לגופים כאמור "
       },
       {
+       "kind": "link",
+       "law": "2078360",
+       "section": "section-17",
        "runs": [
         {
          "text": "בסעיף 17(א) לחוק המידע הפלילי"
@@ -24317,6 +24642,9 @@
        "text": "תקופת המחיקה כאמור "
       },
       {
+       "kind": "link",
+       "law": "2078360",
+       "section": "section-21",
        "runs": [
         {
          "text": "בסעיף 21 לחוק המידע הפלילי"
@@ -24441,6 +24769,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-362",
          "runs": [
           {
            "text": "362"
@@ -24451,6 +24781,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-368",
          "runs": [
           {
            "text": "368(א)"
@@ -24461,6 +24793,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-386",
          "runs": [
           {
            "text": "386"
@@ -24497,6 +24831,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-369",
          "runs": [
           {
            "text": "369"
@@ -24507,6 +24843,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-370",
          "runs": [
           {
            "text": "370"
@@ -24543,6 +24881,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-403",
          "runs": [
           {
            "text": "ו-403"
@@ -25326,6 +25666,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-386",
        "runs": [
         {
          "text": "ו-386"
@@ -25980,6 +26322,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-425",
        "runs": [
         {
          "text": "ו-425"
@@ -26467,6 +26811,8 @@
        "text": "פסק-דין של בית משפט צבאי ניתן לערעור לפני בית הדין הצבאי לערעורים, וזאת על אף האמור "
       },
       {
+       "kind": "link",
+       "law": "2001267",
        "runs": [
         {
          "text": "בתקנות ההגנה"
@@ -26557,6 +26903,9 @@
        "text": "הוראות "
       },
       {
+       "kind": "link",
+       "law": "2001118",
+       "section": "section-59",
        "runs": [
         {
          "text": "סעיפים 59 עד 62 לחוק סמכויות אכיפה - מעצרים"
@@ -26579,6 +26928,9 @@
        "text": ", אולם במקום \"שופט של בית המשפט העליון\", כאמור "
       },
       {
+       "kind": "link",
+       "law": "2001118",
+       "section": "section-62",
        "runs": [
         {
          "text": "בסעיף 62 לחוק האמור"
@@ -26762,6 +27114,9 @@
        "text": "הוראות "
       },
       {
+       "kind": "link",
+       "law": "2001267",
+       "section": "section-27",
        "runs": [
         {
          "text": "תקנות 27"
@@ -26772,6 +27127,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001267",
+       "section": "section-33א",
        "runs": [
         {
          "text": "33א"
@@ -26782,6 +27140,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "law": "2001267",
        "runs": [
         {
          "text": "ו-46 לתקנות ההגנה"
@@ -26851,6 +27211,8 @@
        "text": "על ענין שסעיף זה חל עליו יחולו הוראות "
       },
       {
+       "kind": "link",
+       "law": "2001118",
        "runs": [
         {
          "text": "סעיפים 33 עד 49 לחוק סדר הדין הפלילי [נוסח משולב], התשמ\"ב-1982"
@@ -26883,6 +27245,8 @@
        "text": "הרשעה וגזר דין של בית משפט צבאי לא יובאו לאישור לפי "
       },
       {
+       "kind": "link",
+       "law": "2001267",
        "runs": [
         {
          "text": "תקנה 47 לתקנות ההגנה"
@@ -26912,6 +27276,9 @@
        "text": ", יוגשו לאישור לפי "
       },
       {
+       "kind": "link",
+       "law": "2001267",
+       "section": "section-47",
        "runs": [
         {
          "text": "תקנה 47"
@@ -26922,6 +27289,8 @@
        "text": " כאמור ההרשעה וגזר הדין שניתנו בערעור, ולענין זה יהיו לרמטכ\"ל כל הסמכויות לפי "
       },
       {
+       "kind": "link",
+       "law": "2001267",
        "runs": [
         {
          "text": "הפסקאות (א), (ב) ו-(ג) לתקנה 48 לתקנות ההגנה"
@@ -26967,6 +27336,8 @@
      "number": "(ד)",
      "runs": [
       {
+       "kind": "link",
+       "law": "2001267",
        "runs": [
         {
          "text": "תקנה 46 לתקנות ההגנה"
@@ -29226,6 +29597,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-441",
        "runs": [
         {
          "text": "ו-441(א2)"
@@ -29254,6 +29627,9 @@
      "kind": "paragraph",
      "runs": [
       {
+       "kind": "link",
+       "law": "2000933",
+       "section": "section-42",
        "runs": [
         {
          "text": "סעיפים 42"
@@ -29637,6 +30013,9 @@
        "text": "הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-66",
        "runs": [
         {
          "text": "סעיפים 66(א)"
@@ -30355,6 +30734,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-8",
        "runs": [
         {
          "text": "8(2)"
@@ -30365,6 +30746,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-8",
        "runs": [
         {
          "text": "8(3)"
@@ -31665,6 +32048,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-513יח",
          "runs": [
           {
            "text": "ו-513יח"
@@ -31769,6 +32154,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-513כא",
        "runs": [
         {
          "text": "ו-513כא"
@@ -31999,6 +32386,9 @@
        "text": ", לעניין טיפול נפשי, או לשירות שקיבל לפי "
       },
       {
+       "kind": "link",
+       "law": "2000920",
+       "section": "section-50",
        "runs": [
         {
          "text": "סעיף 50"
@@ -32115,6 +32505,9 @@
          "text": " ולפי סעיף קטן (ו), אם הגוף החוקר יבקש מבית המשפט או מבית הדין הצבאי להסיר את החיסיון כאמור "
         },
         {
+         "kind": "link",
+         "law": "2000920",
+         "section": "section-49",
          "runs": [
           {
            "text": "בסעיפים 49(א)"
@@ -32125,6 +32518,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000920",
+         "section": "section-50",
          "runs": [
           {
            "text": "50(א)"
@@ -32185,6 +32581,9 @@
          "text": "נודע לחוקר כי בעניינו של קטין נפגע עבירה מתקיים הליך לפי "
         },
         {
+         "kind": "link",
+         "law": "2000434",
+         "section": "section-2",
          "runs": [
           {
            "text": "סעיפים 2"
@@ -32195,6 +32594,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000434",
+         "section": "section-3",
          "runs": [
           {
            "text": "3"
@@ -33490,6 +33892,8 @@
        "text": "לענין "
       },
       {
+       "kind": "link",
+       "section": "section-514",
        "runs": [
         {
          "text": "פסקאות (1), (3) ו-(4) לסעיף קטן (א) שבו"
@@ -33509,6 +33913,8 @@
        "text": "לענין "
       },
       {
+       "kind": "link",
+       "section": "section-514",
        "runs": [
         {
          "text": "פסקאות (3) ו-(4) לסעיף קטן (א) שבו"
@@ -33856,6 +34262,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-326",
          "runs": [
           {
            "text": "326"
@@ -34094,6 +34502,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-524",
        "runs": [
         {
          "text": "524"
@@ -34104,6 +34514,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-525",
        "runs": [
         {
          "text": "ו-525"
@@ -34114,6 +34526,8 @@
        "text": " בא לגרוע מזכותו של אדם שלא נתחייב בדין, לתבוע לעצמו מידי המדינה רכוש שהוחרם לפי "
       },
       {
+       "kind": "link",
+       "section": "section-523",
        "runs": [
         {
          "text": "סעיפים אלה"
@@ -35149,6 +35563,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-177",
        "runs": [
         {
          "text": "177(ג)"
@@ -35159,6 +35575,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-185",
        "runs": [
         {
          "text": "185"
@@ -35169,6 +35587,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-186",
        "runs": [
         {
          "text": "186"
@@ -35179,6 +35599,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-187",
        "runs": [
         {
          "text": "187"
@@ -35189,6 +35611,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-192",
        "runs": [
         {
          "text": "192"
@@ -35199,6 +35623,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-198",
        "runs": [
         {
          "text": "198"
@@ -35209,6 +35635,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-212",
        "runs": [
         {
          "text": "212"
@@ -35219,6 +35647,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-441",
        "runs": [
         {
          "text": "441(ג)(2)"
@@ -35229,6 +35659,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-462",
        "runs": [
         {
          "text": "462"
@@ -35239,6 +35671,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-504",
        "runs": [
         {
          "text": "ו-504"
@@ -35533,6 +35967,9 @@
          "text": " תהיה נתונה לנשיאו של בית הדין הצבאי המחוזי, והסמכות הנתונה לבית המשפט בערעור על החלטות לפי "
         },
         {
+         "kind": "link",
+         "law": "2000479",
+         "section": "section-51ט",
          "runs": [
           {
            "text": "סעיפים 51ט(ג)"
@@ -37085,6 +37522,8 @@
        "text": "מי שעבר עבירה על תקנות 80 או 94 לחוקה, והמעשה מהווה עבירה גם לפי חוק זה והוא לא חזר לשירות עד התאריך הקובע, יוסיפו לחול עליו התקנות האמורות, כאילו לא בוטלו לפי "
       },
       {
+       "kind": "link",
+       "section": "section-560",
        "runs": [
         {
          "text": "סעיף 543"
@@ -37331,6 +37770,8 @@
        "text": "בגידה, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-43",
        "runs": [
         {
          "text": "סעיף 43(1) לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -37361,6 +37802,8 @@
        "text": "עזרה לאויב, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-44",
        "runs": [
         {
          "text": "סעיף 44, לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -37391,6 +37834,8 @@
        "text": "התנהגות מחפירה בקשר לפעולות צבאיות, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-45",
        "runs": [
         {
          "text": "סעיף 45(3) לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -37421,6 +37866,8 @@
        "text": "מרידה, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-46",
        "runs": [
         {
          "text": "סעיף 46 לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -37451,6 +37898,8 @@
        "text": "מרי, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-48",
        "runs": [
         {
          "text": "סעיף 48 לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -37481,6 +37930,8 @@
        "text": "זריעת בהלה בין חיילים, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-51",
        "runs": [
         {
          "text": "סעיף 51 לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -37511,6 +37962,8 @@
        "text": "זריעת בהלה, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-52",
        "runs": [
         {
          "text": "סעיף 52 לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -37541,6 +37994,8 @@
        "text": "תעמולה המערערת את המשמעת בצבא, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-53",
        "runs": [
         {
          "text": "סעיף 53 לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -37571,6 +38026,8 @@
        "text": "תעמולה הפוגעת בסדר הטוב בצבא, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-54",
        "runs": [
         {
          "text": "סעיף 54 לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -37601,6 +38058,8 @@
        "text": "עבירות בקשר לשבי, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-56",
        "runs": [
         {
          "text": "סעיף 56 לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -37631,6 +38090,8 @@
        "text": "גילוי סודות, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-57",
        "runs": [
         {
          "text": "סעיף 57(1) לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -37661,6 +38122,8 @@
        "text": "נטישת משמרת לפי "
       },
       {
+       "kind": "link",
+       "section": "section-58",
        "runs": [
         {
          "text": "סעיף 58(ב) לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -37691,6 +38154,8 @@
        "text": "אלימות כלפי מפקד, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-59",
        "runs": [
         {
          "text": "סעיף 59 לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -37721,6 +38186,8 @@
        "text": "איום, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-62",
        "runs": [
         {
          "text": "סעיף 62 לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -37751,6 +38218,8 @@
        "text": "התנגדות לפעולה חוקית, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-64",
        "runs": [
         {
          "text": "סעיף 64 לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -37781,6 +38250,8 @@
        "text": "התעללות, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-65",
        "runs": [
         {
          "text": "סעיף 65 לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -37811,6 +38282,8 @@
        "text": "עיכוב רכוש ללא הצדקה, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-66",
        "runs": [
         {
          "text": "סעיף 66 לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -37841,6 +38314,8 @@
        "text": "שררה כלפי פקודים, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-67",
        "runs": [
         {
          "text": "סעיף 67 לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -37871,6 +38346,8 @@
        "text": "חריגה מסמכות, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-68",
        "runs": [
         {
          "text": "סעיף 68 לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -37901,6 +38378,8 @@
        "text": "ביזה, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-74",
        "runs": [
         {
          "text": "סעיף 74 לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -37931,6 +38410,8 @@
        "text": "השמדת רכוש, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-76",
        "runs": [
         {
          "text": "סעיף 76 לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -37961,6 +38442,8 @@
        "text": "הוצאת רכוש מרשות הצבא, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-77",
        "runs": [
         {
          "text": "סעיף 77 לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -37991,6 +38474,8 @@
        "text": "אי שמירתו של רכוש צבאי, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-80",
        "runs": [
         {
          "text": "סעיף 80(ב) לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -38021,6 +38506,8 @@
        "text": "שימוש בלתי חוקי בנשק, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-85",
        "runs": [
         {
          "text": "סעיף 85 לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -38051,6 +38538,8 @@
        "text": "טיסה אסורה, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-90",
        "runs": [
         {
          "text": "סעיף 90 לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -38081,6 +38570,8 @@
        "text": "עריקה, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-92",
        "runs": [
         {
          "text": "סעיף 92 לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -38111,6 +38602,8 @@
        "text": "העדר מן השירות שלא ברשות, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-94",
        "runs": [
         {
          "text": "סעיף 94 לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -38141,6 +38634,8 @@
        "text": "התחלות, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-101",
        "runs": [
         {
          "text": "סעיף 101 לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -38171,6 +38666,8 @@
        "text": "עבירה במסמכים צבאיים, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-105",
        "runs": [
         {
          "text": "סעיף 105(1) לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -38201,6 +38698,8 @@
        "text": "מעצר שלא כדין, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-114",
        "runs": [
         {
          "text": "סעיף 114 לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -38231,6 +38730,8 @@
        "text": "שימוש באמצעים בלתי כשרים לצורך חקירה, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-119",
        "runs": [
         {
          "text": "סעיף 119 לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -38261,6 +38762,8 @@
        "text": "סירוב לקיים פקודה, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-122",
        "runs": [
         {
          "text": "סעיף 122 לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -38291,6 +38794,8 @@
        "text": "אי קיום פקודה, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-123",
        "runs": [
         {
          "text": "סעיף 123 לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -38321,6 +38826,8 @@
        "text": "התרשלות, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-124",
        "runs": [
         {
          "text": "סעיף 124 לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -38351,6 +38858,8 @@
        "text": "התנהגות מבישה, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-129",
        "runs": [
         {
          "text": "סעיף 129 לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -38381,6 +38890,8 @@
        "text": "התנהגות שאינה הולמת, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-130",
        "runs": [
         {
          "text": "סעיף 130 לחוק השיפוט הצבאי, תשט\"ו-1955"
@@ -38466,6 +38977,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-49",
        "runs": [
         {
          "text": "49"
@@ -38476,6 +38989,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-53",
        "runs": [
         {
          "text": "53"
@@ -38486,6 +39001,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-54",
        "runs": [
         {
          "text": "54"
@@ -38506,6 +39023,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-62",
        "runs": [
         {
          "text": "62"
@@ -38516,6 +39035,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-64",
        "runs": [
         {
          "text": "64"
@@ -38536,6 +39057,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-68",
        "runs": [
         {
          "text": "68"
@@ -38546,6 +39069,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-70",
        "runs": [
         {
          "text": "70"
@@ -38556,6 +39081,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-71",
        "runs": [
         {
          "text": "71"
@@ -38576,6 +39103,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-82",
        "runs": [
         {
          "text": "82"
@@ -38586,6 +39115,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-89",
        "runs": [
         {
          "text": "89"
@@ -38596,6 +39127,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-90",
        "runs": [
         {
          "text": "90"
@@ -38606,6 +39139,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-91",
        "runs": [
         {
          "text": "91"
@@ -38616,6 +39151,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-96",
        "runs": [
         {
          "text": "96"
@@ -38626,6 +39163,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-106",
        "runs": [
         {
          "text": "106"
@@ -38636,6 +39175,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-109",
        "runs": [
         {
          "text": "109(א)"
@@ -38646,6 +39187,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-116",
        "runs": [
         {
          "text": "116"
@@ -38656,6 +39199,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-117",
        "runs": [
         {
          "text": "117"
@@ -38686,6 +39231,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-124",
        "runs": [
         {
          "text": "124"
@@ -38696,6 +39243,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-127",
        "runs": [
         {
          "text": "127"
@@ -38706,6 +39255,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-128",
        "runs": [
         {
          "text": "128"
@@ -38716,6 +39267,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-129",
        "runs": [
         {
          "text": "129"
@@ -38726,6 +39279,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-130",
        "runs": [
         {
          "text": "130"
@@ -38736,6 +39291,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-131",
        "runs": [
         {
          "text": "131"
@@ -38746,6 +39303,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-132",
        "runs": [
         {
          "text": "132"
@@ -38756,6 +39315,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-133",
        "runs": [
         {
          "text": "133"
@@ -39804,6 +40365,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-85",
        "runs": [
         {
          "text": "85"
@@ -39814,6 +40377,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-118",
        "runs": [
         {
          "text": "118"
@@ -39824,6 +40389,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-119",
        "runs": [
         {
          "text": "ו-119"
@@ -39974,6 +40541,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-513ח",
        "runs": [
         {
          "text": "513ח(ג)(2)"
@@ -39984,6 +40553,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-513יז",
        "runs": [
         {
          "text": "513יז"
@@ -40477,6 +41048,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-513יז",
        "runs": [
         {
          "text": "513יז"
@@ -41719,6 +42292,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000456",
+         "section": "section-11",
          "runs": [
           {
            "text": "11"
@@ -42066,6 +42642,9 @@
          "text": "בקשה להסרת חיסיון על ראיה לפי "
         },
         {
+         "kind": "link",
+         "law": "2000920",
+         "section": "section-49",
          "runs": [
           {
            "text": "סעיף 49(א)"
@@ -42076,6 +42655,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000920",
+         "section": "section-50",
          "runs": [
           {
            "text": "50(א)"
@@ -42086,6 +42668,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000920",
+         "section": "section-50א",
          "runs": [
           {
            "text": "50א(א)"

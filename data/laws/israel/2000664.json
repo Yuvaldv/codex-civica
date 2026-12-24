@@ -1611,6 +1611,8 @@
        "text": "קביעה כאמור בסעיפים קטנים (א) ו־(ב), לגבי מוסד לחינוך מיוחד הנמצא במעון המשמש מקום מגורים כמשמעותו "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%9E%D7%A2%D7%95%D7%A0%D7%95%D7%AA",
        "runs": [
         {
          "text": "בחוק הפיקוח"
@@ -2289,6 +2291,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-11",
        "runs": [
         {
          "text": "ו-11"
@@ -2659,6 +2663,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-15",
        "runs": [
         {
          "text": "15"
@@ -2669,6 +2675,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-17",
        "runs": [
         {
          "text": "17"
@@ -2753,6 +2761,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-20ד",
        "runs": [
         {
          "text": "ו-20ד(א)"
@@ -3019,6 +3029,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-20ד",
        "runs": [
         {
          "text": "ו-20ד(א)"

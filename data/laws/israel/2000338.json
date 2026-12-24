@@ -1309,6 +1309,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-11",
        "runs": [
         {
          "text": "11(ד)"
@@ -2258,6 +2260,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-16ט",
        "runs": [
         {
          "text": "ו-16ט"
@@ -2667,6 +2671,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-18",
        "runs": [
         {
          "text": "18"

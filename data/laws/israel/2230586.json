@@ -668,6 +668,9 @@
        "text": "תחילתם של "
       },
       {
+       "kind": "link",
+       "law": "2001068",
+       "section": "section-38",
        "runs": [
         {
          "text": "סעיפים 38(ג)(2)"
@@ -678,6 +681,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001068",
+       "section": "section-47",
        "runs": [
         {
          "text": "47(ב)(2)"

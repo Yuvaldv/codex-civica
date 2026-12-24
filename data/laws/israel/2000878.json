@@ -1215,6 +1215,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-13א",
        "runs": [
         {
          "text": "ו-13א"
@@ -1392,6 +1394,9 @@
        "text": "הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-149ג",
        "runs": [
         {
          "text": "סעיפים 149ג"
@@ -1402,6 +1407,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-149ה",
        "runs": [
         {
          "text": "149ה"
@@ -1412,6 +1420,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-149ח",
        "runs": [
         {
          "text": "149ח"
@@ -1422,6 +1433,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-149י",
        "runs": [
         {
          "text": "149י"
@@ -1432,6 +1446,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-149יא",
        "runs": [
         {
          "text": "149יא"
@@ -1554,6 +1571,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-167א",
        "runs": [
         {
          "text": "167א"
@@ -1574,6 +1594,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-170ב",
        "runs": [
         {
          "text": "170ב"
@@ -1584,6 +1607,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-170ג",
        "runs": [
         {
          "text": "170ג"
@@ -1594,6 +1620,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-170ג1",
        "runs": [
         {
          "text": "170ג1"
@@ -2479,6 +2508,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-249",
        "runs": [
         {
          "text": "249(12א)"
@@ -2499,6 +2531,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-251",
        "runs": [
         {
          "text": "251"
@@ -2509,6 +2544,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-251ד",
        "runs": [
         {
          "text": "251ד"
@@ -2519,6 +2557,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-252א",
        "runs": [
         {
          "text": "252א"
@@ -2529,6 +2570,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-258א",
        "runs": [
         {
          "text": "258א"
@@ -2539,6 +2583,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-268א",
        "runs": [
         {
          "text": "268א"
@@ -2549,6 +2596,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-274ב",
        "runs": [
         {
          "text": "274ב"
@@ -3220,6 +3270,9 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-10א",
        "runs": [
         {
          "text": "וסעיפים 10א"
@@ -3326,6 +3379,9 @@
        "text": "הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-9ב",
        "runs": [
         {
          "text": "סעיף 9ב"
@@ -3336,6 +3392,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-120",
        "runs": [
         {
          "text": "סעיפים 120(10)"
@@ -3346,6 +3405,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-123א",
        "runs": [
         {
          "text": "123א"
@@ -3356,6 +3418,9 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-123ב",
        "runs": [
         {
          "text": "ו-123ב"
@@ -3376,6 +3441,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-167",
        "runs": [
         {
          "text": "167(ה)"
@@ -3386,6 +3454,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-167ב",
        "runs": [
         {
          "text": "167ב"
@@ -3406,6 +3477,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-170ג2",
        "runs": [
         {
          "text": "170ג2"
@@ -3416,6 +3490,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-170ג3",
        "runs": [
         {
          "text": "170ג3"
@@ -3426,6 +3503,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-171",
        "runs": [
         {
          "text": "171"
@@ -3436,6 +3516,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-171א",
        "runs": [
         {
          "text": "171א"
@@ -3446,6 +3529,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-173ב",
        "runs": [
         {
          "text": "173ב"
@@ -3456,6 +3542,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-188",
        "runs": [
         {
          "text": "188"
@@ -3466,6 +3555,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-191",
        "runs": [
         {
          "text": "191"
@@ -3476,6 +3568,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-192",
        "runs": [
         {
          "text": "192"
@@ -3486,6 +3581,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-196",
        "runs": [
         {
          "text": "196"
@@ -3496,6 +3594,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-198א",
        "runs": [
         {
          "text": "198א"
@@ -3506,6 +3607,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-198ב",
        "runs": [
         {
          "text": "198ב"
@@ -3516,6 +3620,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-203",
        "runs": [
         {
          "text": "203"
@@ -3526,6 +3633,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-206",
        "runs": [
         {
          "text": "206"
@@ -3536,6 +3646,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-208",
        "runs": [
         {
          "text": "208"
@@ -3546,6 +3659,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-208א",
        "runs": [
         {
          "text": "208א"
@@ -3566,6 +3682,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-233א",
        "runs": [
         {
          "text": "233א"
@@ -3576,6 +3695,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-249",
        "runs": [
         {
          "text": "249(5א)"
@@ -3586,6 +3708,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-249ב",
        "runs": [
         {
          "text": "249ב"
@@ -3596,6 +3721,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-276",
        "runs": [
         {
          "text": "276"
@@ -3606,6 +3734,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-277",
        "runs": [
         {
          "text": "277"
@@ -3626,6 +3757,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-338",
        "runs": [
         {
          "text": "338"
@@ -3636,6 +3770,9 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-339",
        "runs": [
         {
          "text": "ו-339"
@@ -3658,6 +3795,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-341א",
        "runs": [
         {
          "text": "341א"
@@ -5067,6 +5207,9 @@
        "text": " תהיה עד המועד הקרוב שבו יתקיימו בחירות לרשויות המקומיות לפי "
       },
       {
+       "kind": "link",
+       "law": "2000529",
+       "section": "section-4",
        "runs": [
         {
          "text": "סעיף 4 לחוק הבחירות"

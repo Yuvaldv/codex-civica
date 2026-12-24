@@ -326,6 +326,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-5",
        "runs": [
         {
          "text": "5"
@@ -336,6 +338,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-6",
        "runs": [
         {
          "text": "ו-6(א)"

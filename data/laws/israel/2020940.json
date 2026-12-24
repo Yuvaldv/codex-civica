@@ -494,6 +494,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-34",
          "runs": [
           {
            "text": "34(ב)"
@@ -514,6 +516,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-98",
          "runs": [
           {
            "text": "98"
@@ -1508,6 +1512,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "7"
@@ -5568,6 +5574,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-41",
        "runs": [
         {
          "text": "41"
@@ -6045,6 +6053,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-25",
        "runs": [
         {
          "text": "25"
@@ -6055,6 +6065,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-34",
        "runs": [
         {
          "text": "34(ב)"
@@ -6065,6 +6077,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-43",
        "runs": [
         {
          "text": "43"
@@ -6085,6 +6099,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-96",
        "runs": [
         {
          "text": "96"
@@ -6105,6 +6121,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-99",
        "runs": [
         {
          "text": "99"
@@ -6219,6 +6237,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-25",
        "runs": [
         {
          "text": "25"
@@ -6229,6 +6249,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-34",
        "runs": [
         {
          "text": "34"
@@ -6239,6 +6261,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-43",
        "runs": [
         {
          "text": "43"
@@ -6370,6 +6394,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-40",
        "runs": [
         {
          "text": "40"
@@ -6380,6 +6406,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-41",
        "runs": [
         {
          "text": "41"
@@ -7868,6 +7896,8 @@
          "text": "תחילתם של "
         },
         {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%A4%D7%98%D7%A0%D7%98%D7%99%D7%9D_%D7%95%D7%A1%D7%99%D7%9E%D7%A0%D7%99_%D7%94%D7%90%D7%9E%D7%A6%D7%90%D7%94",
          "runs": [
           {
            "text": "סעיפים 33"
@@ -7900,6 +7930,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%9B%D7%99%D7%A0%D7%95%D7%99%D7%99_%D7%9E%D7%A7%D7%95%D7%A8_%D7%95%D7%A6%D7%99%D7%95%D7%A0%D7%99%D7%9D_%D7%92%D7%99%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%99%D7%9D",
          "runs": [
           {
            "text": "סעיפים 21א"
@@ -7910,6 +7942,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%92%D7%A0%D7%AA_%D7%9B%D7%99%D7%A0%D7%95%D7%99%D7%99_%D7%9E%D7%A7%D7%95%D7%A8_%D7%95%D7%A6%D7%99%D7%95%D7%A0%D7%99%D7%9D_%D7%92%D7%99%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%99%D7%9D",
          "runs": [
           {
            "text": "21ב(א)"
@@ -8290,6 +8324,8 @@
        "text": "בלי לגרוע מכלליות האמור בסעיף קטן (א)(2) ו־(3), "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%A1%D7%99%D7%9E%D7%A0%D7%99_%D7%94%D7%90%D7%9E%D7%A6%D7%90%D7%94",
        "runs": [
         {
          "text": "תקנות 4"
@@ -8300,6 +8336,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%A1%D7%99%D7%9E%D7%A0%D7%99_%D7%94%D7%90%D7%9E%D7%A6%D7%90%D7%94",
        "runs": [
         {
          "text": "5"
@@ -8310,6 +8348,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%A1%D7%99%D7%9E%D7%A0%D7%99_%D7%94%D7%90%D7%9E%D7%A6%D7%90%D7%94",
        "runs": [
         {
          "text": "12"
@@ -8330,6 +8370,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%A1%D7%99%D7%9E%D7%A0%D7%99_%D7%94%D7%90%D7%9E%D7%A6%D7%90%D7%94",
        "runs": [
         {
          "text": "18"
@@ -8340,6 +8382,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%A1%D7%99%D7%9E%D7%A0%D7%99_%D7%94%D7%90%D7%9E%D7%A6%D7%90%D7%94",
        "runs": [
         {
          "text": "29"
@@ -8390,6 +8434,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%A1%D7%99%D7%9E%D7%A0%D7%99_%D7%94%D7%90%D7%9E%D7%A6%D7%90%D7%94",
        "runs": [
         {
          "text": "70(2)"

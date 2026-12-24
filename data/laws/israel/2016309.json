@@ -862,6 +862,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "ו-4"
@@ -916,6 +918,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "ו-4"
@@ -1100,6 +1104,8 @@
        "text": ", ארבעה חודשים מיום פרסומו, ואולם השרים רשאים לדחות, בצו, את מועד תחילתם של "
       },
       {
+       "kind": "link",
+       "section": "section-3",
        "runs": [
         {
          "text": "הסעיפים הקטנים האמורים"
@@ -1129,6 +1135,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "ו-4"
@@ -1139,6 +1147,8 @@
        "text": " על הגופים המנויים "
       },
       {
+       "kind": "link",
+       "section": "section-3",
        "runs": [
         {
          "text": "באותם סעיפים"

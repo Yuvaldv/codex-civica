@@ -432,6 +432,9 @@
        "text": " ושל "
       },
       {
+       "kind": "link",
+       "law": "2000613",
+       "section": "section-12ז",
        "runs": [
         {
          "text": "סעיפים 12ז"
@@ -1510,6 +1513,9 @@
        "number": "(3)",
        "runs": [
         {
+         "kind": "link",
+         "law": "2000613",
+         "section": "section-152",
          "runs": [
           {
            "text": "סעיפים 152(א)(3)(ב)"
@@ -1804,6 +1810,9 @@
        "text": "תחילתם של "
       },
       {
+       "kind": "link",
+       "law": "2000205",
+       "section": "section-2",
        "runs": [
         {
          "text": "סעיפים 2(ה)"
@@ -1814,6 +1823,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000205",
+       "section": "section-7ד",
        "runs": [
         {
          "text": "7ד"
@@ -1824,6 +1836,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000205",
+       "section": "section-9ט",
        "runs": [
         {
          "text": "9ט(ג1)"
@@ -3541,6 +3556,9 @@
        "text": " ושל "
       },
       {
+       "kind": "link",
+       "law": "2000111",
+       "section": "section-9",
        "runs": [
         {
          "text": "סעיפים 9"

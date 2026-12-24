@@ -57,6 +57,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-2א",
        "runs": [
         {
          "text": "2א"
@@ -67,6 +69,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-3",
        "runs": [
         {
          "text": "3"
@@ -77,6 +81,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-3א",
        "runs": [
         {
          "text": "3א"
@@ -87,6 +93,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-3ב",
        "runs": [
         {
          "text": "3ב"
@@ -573,6 +581,9 @@
            "text": "להשתחרר שחרור על-תנאי מנשיאת יתרת תקופת המאסר לפי "
           },
           {
+           "kind": "link",
+           "law": "2001219",
+           "section": "section-2",
            "runs": [
             {
              "text": "סעיפים 2"
@@ -604,6 +615,8 @@
            "text": "להשתחרר שחרור מינהלי לפי "
           },
           {
+           "kind": "link",
+           "law": "2000845",
            "runs": [
             {
              "text": "סימן ט'1 בפרק ב' לפקודה"
@@ -1376,6 +1389,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-3",
        "runs": [
         {
          "text": "3"
@@ -1386,6 +1401,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-3א",
        "runs": [
         {
          "text": "3א"
@@ -1396,6 +1413,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-3ב",
        "runs": [
         {
          "text": "3ב"
@@ -1406,6 +1425,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-3ג",
        "runs": [
         {
          "text": "3ג"
@@ -1416,6 +1437,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "4"
@@ -1426,6 +1449,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-4א",
        "runs": [
         {
          "text": "ו-4א"

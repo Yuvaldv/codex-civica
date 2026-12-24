@@ -2032,6 +2032,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-16ט",
        "runs": [
         {
          "text": "16ט"
@@ -2092,6 +2094,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-167",
        "runs": [
         {
          "text": "167(ה)"
@@ -2102,6 +2107,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-167ב",
        "runs": [
         {
          "text": "167ב"
@@ -2112,6 +2120,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-170",
        "runs": [
         {
          "text": "170(ב)"
@@ -2122,6 +2133,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-170ג2",
        "runs": [
         {
          "text": "170ג2"
@@ -2132,6 +2146,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-170ג3",
        "runs": [
         {
          "text": "170ג3"
@@ -2142,6 +2159,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-171",
        "runs": [
         {
          "text": "171"
@@ -2152,6 +2172,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-191",
        "runs": [
         {
          "text": "191"
@@ -2162,6 +2185,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-192",
        "runs": [
         {
          "text": "192"
@@ -2172,6 +2198,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-203",
        "runs": [
         {
          "text": "203"
@@ -2182,6 +2211,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-210",
        "runs": [
         {
          "text": "210"
@@ -2192,6 +2224,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000907",
+       "section": "section-213",
        "runs": [
         {
          "text": "213"

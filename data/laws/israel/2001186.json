@@ -3783,6 +3783,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-12כח",
        "runs": [
         {
          "text": "12כח"
@@ -3793,6 +3795,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-12כט",
        "runs": [
         {
          "text": "ו-12כט"

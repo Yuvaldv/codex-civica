@@ -419,6 +419,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-10",
        "runs": [
         {
          "text": "10(ג)"
@@ -1435,6 +1437,9 @@
        "text": "לענין "
       },
       {
+       "kind": "link",
+       "law": "2000829",
+       "section": "section-8",
        "runs": [
         {
          "text": "סעיפים 8"
@@ -1467,6 +1472,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000436",
+       "section": "section-8",
        "runs": [
         {
          "text": "8"
@@ -1539,6 +1547,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-14",
        "runs": [
         {
          "text": "14"
@@ -1549,6 +1559,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-16",
        "runs": [
         {
          "text": "16"
@@ -1559,6 +1571,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-17",
        "runs": [
         {
          "text": "17"
@@ -1569,6 +1583,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-19",
        "runs": [
         {
          "text": "19"

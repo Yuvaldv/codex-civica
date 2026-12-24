@@ -2653,6 +2653,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-33",
        "runs": [
         {
          "text": "ו-33"
@@ -3338,6 +3340,8 @@
        "text": " או בידי עובד סוציאלי לפי "
       },
       {
+       "kind": "link",
+       "law": "2000075",
        "runs": [
         {
          "text": "חוק האימוץ"
@@ -5200,6 +5204,9 @@
        "text": "הסמכויות הנתונות לנציב תלונות הציבור "
       },
       {
+       "kind": "link",
+       "law": "2000976",
+       "section": "section-41",
        "runs": [
         {
          "text": "בסעיפים 41"
@@ -6878,6 +6885,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-39",
        "runs": [
         {
          "text": "39"
@@ -6888,6 +6897,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-40",
        "runs": [
         {
          "text": "40"
@@ -6898,6 +6909,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-41",
        "runs": [
         {
          "text": "41"
@@ -6908,6 +6921,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-43",
        "runs": [
         {
          "text": "43(ב)"
@@ -6918,6 +6933,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-44",
        "runs": [
         {
          "text": "44"
@@ -6928,6 +6945,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-45",
        "runs": [
         {
          "text": "45"
@@ -6938,6 +6957,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-48",
        "runs": [
         {
          "text": "48"
@@ -6948,6 +6969,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-49",
        "runs": [
         {
          "text": "49"
@@ -6958,6 +6981,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-65",
        "runs": [
         {
          "text": "ו-65"
@@ -7045,6 +7070,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-49",
        "runs": [
         {
          "text": "49(ה)"
@@ -7055,6 +7082,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-56",
        "runs": [
         {
          "text": "56(ט)"
@@ -7065,6 +7094,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-58",
        "runs": [
         {
          "text": "ו-58(ב)"
@@ -7534,6 +7565,9 @@
        "text": "שינוי שם לפי "
       },
       {
+       "kind": "link",
+       "law": "2000598",
+       "section": "section-13",
        "runs": [
         {
          "text": "סעיפים 13"

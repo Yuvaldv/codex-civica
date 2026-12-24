@@ -1882,6 +1882,8 @@
          "text": ", סעיף זה ימשיך לעמוד בתוקפו לגבי חברות שקיבלו פטור לפי "
         },
         {
+         "kind": "link",
+         "section": "section-32",
          "runs": [
           {
            "text": "סעיף 32 (היתר לחבר-בני-אדם להירשם כחברה מוגבלת בלי תוספת \"בע\"מ\" לשמה)"
@@ -13471,6 +13473,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-350",
        "runs": [
         {
          "text": "ו-350"
@@ -13552,6 +13556,8 @@
        "text": ", ואילו הסמכות הנתונה לפיה לקבוע שכרו של מפרק והסמכות לפי "
       },
       {
+       "kind": "link",
+       "section": "section-330",
        "runs": [
         {
          "text": "פסקה (3) לאותו סעיף"
@@ -13646,6 +13652,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-339",
        "runs": [
         {
          "text": "ו-339"
@@ -14451,6 +14459,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-289",
        "runs": [
         {
          "text": "289"
@@ -14481,6 +14491,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-301",
        "runs": [
         {
          "text": "301"
@@ -14491,6 +14503,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-303",
        "runs": [
         {
          "text": "303"
@@ -14501,6 +14515,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-304",
        "runs": [
         {
          "text": "304"
@@ -14521,6 +14537,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-316",
        "runs": [
         {
          "text": "316"
@@ -14531,6 +14549,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-318",
        "runs": [
         {
          "text": "318"
@@ -14541,6 +14561,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-348",
        "runs": [
         {
          "text": "348(ב)"
@@ -15195,6 +15217,8 @@
        "text": "לענין סעיף זה "
       },
       {
+       "kind": "link",
+       "section": "section-358",
        "runs": [
         {
          "text": "והסעיף הבא"

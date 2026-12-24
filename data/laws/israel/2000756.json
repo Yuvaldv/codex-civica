@@ -586,6 +586,9 @@
        "text": " עבירה לפי "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-192",
        "runs": [
         {
          "text": "סעיפים 192"
@@ -596,6 +599,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-245",
        "runs": [
         {
          "text": "245"
@@ -606,6 +612,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-246",
        "runs": [
         {
          "text": "246"
@@ -626,6 +635,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-305",
        "runs": [
         {
          "text": "305"
@@ -636,6 +648,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-329",
        "runs": [
         {
          "text": "329"
@@ -666,6 +681,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-351",
        "runs": [
         {
          "text": "351"
@@ -676,6 +694,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-368ב",
        "runs": [
         {
          "text": "368ב"
@@ -686,6 +707,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-368ג",
        "runs": [
         {
          "text": "368ג"
@@ -706,6 +730,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-377",
        "runs": [
         {
          "text": "377"
@@ -716,6 +743,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-380",
        "runs": [
         {
          "text": "380"
@@ -726,6 +756,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-382",
        "runs": [
         {
          "text": "382(ג)"
@@ -736,6 +769,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-427",
        "runs": [
         {
          "text": "427"
@@ -4539,6 +4575,9 @@
        "text": "בהליך על פי חוק זה לא יחולו הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000920",
+       "section": "section-3",
        "runs": [
         {
          "text": "סעיפים 3"
@@ -4711,6 +4750,9 @@
          "text": "”עבירה” – עבירה לפי "
         },
         {
+         "kind": "link",
+         "law": "2000479",
+         "section": "section-329",
          "runs": [
           {
            "text": "סעיפים 329"
@@ -4741,6 +4783,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000479",
+         "section": "section-377",
          "runs": [
           {
            "text": "377"
@@ -4751,6 +4796,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000479",
+         "section": "section-380",
          "runs": [
           {
            "text": "380"
@@ -5167,6 +5215,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-3ט",
          "runs": [
           {
            "text": "ו-3ט"

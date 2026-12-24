@@ -174,6 +174,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "ו-4"
@@ -214,6 +216,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "ו-4"
@@ -513,6 +517,9 @@
        "text": "לאדם שנעברה נגדו עבירה לפי "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-375א",
        "runs": [
         {
          "text": "סעיף 375א"
@@ -609,6 +616,9 @@
        "text": " לנפגע עבירה לפי "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-374א",
        "runs": [
         {
          "text": "סעיפים 374א"
@@ -619,6 +629,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-375א",
        "runs": [
         {
          "text": "375א"
@@ -629,6 +642,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-376",
        "runs": [
         {
          "text": "376"
@@ -639,6 +655,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-376ב",
        "runs": [
         {
          "text": "376ב"
@@ -1393,6 +1412,9 @@
          "text": "החזרת סכום שנגבה כשכר טרחה בעילה לפי "
         },
         {
+         "kind": "link",
+         "law": "2000292",
+         "section": "section-14",
          "runs": [
           {
            "text": "סעיפים 14"
@@ -1403,6 +1425,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000292",
+         "section": "section-15",
          "runs": [
           {
            "text": "15"
@@ -1413,6 +1438,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000292",
+         "section": "section-17",
          "runs": [
           {
            "text": "17"
@@ -1859,6 +1887,9 @@
        "text": "לנפגע עבירת מין לפי "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-345",
        "runs": [
         {
          "text": "סעיפים 345"
@@ -1869,6 +1900,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-346",
        "runs": [
         {
          "text": "346"
@@ -1879,6 +1913,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-347א",
        "runs": [
         {
          "text": "347א"
@@ -1889,6 +1926,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-347ב",
        "runs": [
         {
          "text": "347ב"
@@ -1899,6 +1939,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-348",
        "runs": [
         {
          "text": "348"
@@ -1957,6 +2000,9 @@
          "text": " לנפגע עבירת מין לפי "
         },
         {
+         "kind": "link",
+         "law": "2000479",
+         "section": "section-345",
          "runs": [
           {
            "text": "סעיפים 345"
@@ -1967,6 +2013,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000479",
+         "section": "section-346",
          "runs": [
           {
            "text": "346"
@@ -1977,6 +2026,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000479",
+         "section": "section-347א",
          "runs": [
           {
            "text": "347א"
@@ -1987,6 +2039,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000479",
+         "section": "section-347ב",
          "runs": [
           {
            "text": "347ב"
@@ -1997,6 +2052,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000479",
+         "section": "section-348",
          "runs": [
           {
            "text": "348"
@@ -2462,6 +2520,9 @@
        "text": "לבן משפחה של מי שהעבירה גרמה למותו לפי "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-300",
        "runs": [
         {
          "text": "סעיפים 300"
@@ -2472,6 +2533,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-301א",
        "runs": [
         {
          "text": "301א"
@@ -2482,6 +2546,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-301ב",
        "runs": [
         {
          "text": "301ב"
@@ -2626,6 +2693,9 @@
        "text": "לייצוג בהליך כנגד מעסיקו בבית הדין לעבודה או בוועדת תעסוקה לפי הוראות "
       },
       {
+       "kind": "link",
+       "law": "2001098",
+       "section": "section-32ב",
        "runs": [
         {
          "text": "סעיף 32ב לחוק משפחות חיילים"
@@ -2722,6 +2792,9 @@
          "text": "טעות, הטעיה, כפייה או עושק כמשמעותם "
         },
         {
+         "kind": "link",
+         "law": "2000292",
+         "section": "section-14",
          "runs": [
           {
            "text": "בסעיפים 14"
@@ -2732,6 +2805,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000292",
+         "section": "section-15",
          "runs": [
           {
            "text": "15"
@@ -2742,6 +2818,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000292",
+         "section": "section-17",
          "runs": [
           {
            "text": "17"
@@ -2773,6 +2852,9 @@
          "text": "הטעיה, הפעלת השפעה בלתי הוגנת או ביטול עסקה כמשמעותם "
         },
         {
+         "kind": "link",
+         "law": "2000237",
+         "section": "section-2",
          "runs": [
           {
            "text": "בסעיפים 2"
@@ -2783,6 +2865,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000237",
+         "section": "section-3",
          "runs": [
           {
            "text": "3"
@@ -2814,6 +2899,9 @@
          "text": "גזל או תרמית כמשמעותם "
         },
         {
+         "kind": "link",
+         "law": "2000894",
+         "section": "section-52",
          "runs": [
           {
            "text": "בסעיפים 52"

@@ -2791,6 +2791,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-41",
        "runs": [
         {
          "text": "41"
@@ -2811,6 +2813,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-49",
        "runs": [
         {
          "text": "49"
@@ -2821,6 +2825,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-50",
        "runs": [
         {
          "text": "50"
@@ -2963,6 +2969,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "4"
@@ -2973,6 +2981,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-18",
        "runs": [
         {
          "text": "18"
@@ -2983,6 +2993,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-19",
        "runs": [
         {
          "text": "ו-19"
@@ -3316,6 +3328,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-33",
        "runs": [
         {
          "text": "ו-33"
@@ -4454,6 +4468,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-44ב",
        "runs": [
         {
          "text": "44ב"
@@ -5922,6 +5938,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-17",
        "runs": [
         {
          "text": "17"

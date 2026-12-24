@@ -554,6 +554,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-12",
        "runs": [
         {
          "text": "12"
@@ -564,6 +566,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-13",
        "runs": [
         {
          "text": "ו-13"

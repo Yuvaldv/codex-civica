@@ -1582,6 +1582,8 @@
        "text": "פרט לגבי "
       },
       {
+       "kind": "link",
+       "section": "section-21",
        "runs": [
         {
          "text": "פסקה (3)"
@@ -3941,6 +3943,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-36ב",
        "runs": [
         {
          "text": "ו-36ב"
@@ -4505,6 +4509,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-9",
        "runs": [
         {
          "text": "9"
@@ -4811,6 +4817,8 @@
        "text": "להסדיר מתן מרשמים לסמים מסוכנים מאת רופאים, רופאי שיניים, רופאים וטרינרים, עמיתי רופא המנויים "
       },
       {
+       "kind": "link",
+       "section": "section-1",
        "runs": [
         {
          "text": "בפסקה (2) להגדרה \"עמית רופא\""
@@ -5062,6 +5070,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-11",
        "runs": [
         {
          "text": "11"
@@ -5072,6 +5082,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-41",
        "runs": [
         {
          "text": "ו-41"
@@ -21415,6 +21427,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-41",
        "runs": [
         {
          "text": "ו-41"

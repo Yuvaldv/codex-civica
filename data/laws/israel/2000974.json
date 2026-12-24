@@ -115,6 +115,9 @@
        "text": "”עובד הציבור” – כהגדרתו "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-34כד",
        "runs": [
         {
          "text": "בסעיפים 34כד"
@@ -362,6 +365,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-3",
        "runs": [
         {
          "text": "3"
@@ -474,6 +479,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-3",
        "runs": [
         {
          "text": "3"
@@ -1019,6 +1026,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-6",
        "runs": [
         {
          "text": "6"
@@ -1029,6 +1038,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "7"
@@ -1039,6 +1050,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-8",
        "runs": [
         {
          "text": "8"
@@ -1080,6 +1093,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-8",
          "runs": [
           {
            "text": "8"
@@ -1121,6 +1136,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-7",
          "runs": [
           {
            "text": "7"
@@ -1742,6 +1759,8 @@
        "text": "לצורך הוכחת התבנית המתמשכת והשיטתית שבה פועל ארגון כאמור "
       },
       {
+       "kind": "link",
+       "section": "section-1",
        "runs": [
         {
          "text": "בהגדרה ”ארגון פשיעה” שבסעיף 1"
@@ -2467,6 +2486,9 @@
        "text": "עבירות הברחה לפי "
       },
       {
+       "kind": "link",
+       "law": "2000883",
+       "section": "section-211",
        "runs": [
         {
          "text": "סעיפים 211"

@@ -1860,6 +1860,9 @@
        "text": " ויחולו עליו הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-303",
        "runs": [
         {
          "text": "סעיפים 303"
@@ -1959,6 +1962,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "4"

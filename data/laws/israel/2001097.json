@@ -231,6 +231,8 @@
        "text": "הורה עצמאי, למעט הורה עצמאי כאמור "
       },
       {
+       "kind": "link",
+       "section": "section-1",
        "runs": [
         {
          "text": "בפסקה (4) "
@@ -364,6 +366,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-3",
        "runs": [
         {
          "text": "3"

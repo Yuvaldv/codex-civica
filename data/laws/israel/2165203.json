@@ -1297,6 +1297,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-27",
        "runs": [
         {
          "text": "ו-27(ה)"
@@ -1785,6 +1787,9 @@
        "text": "לשם ביצוע הוראות חוק זה מורשה מנהל הרשות, יחד עם חשב הרשות, לייצג את הממשלה בעסקאות כאמור "
       },
       {
+       "kind": "link",
+       "law": "2001109",
+       "section": "section-4",
        "runs": [
         {
          "text": "בסעיפים 4"
@@ -3333,6 +3338,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-26",
        "runs": [
         {
          "text": "26(א)"
@@ -3343,6 +3350,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-27",
        "runs": [
         {
          "text": "27(ה)"
@@ -3353,6 +3362,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-38",
        "runs": [
         {
          "text": "ו-38"
@@ -3411,6 +3422,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-28",
        "runs": [
         {
          "text": "ו-28"
@@ -4249,6 +4262,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-20",
        "runs": [
         {
          "text": "20"
@@ -4269,6 +4284,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-37",
        "runs": [
         {
          "text": "ו-37"
@@ -4516,6 +4533,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-36",
        "runs": [
         {
          "text": "ו-36"

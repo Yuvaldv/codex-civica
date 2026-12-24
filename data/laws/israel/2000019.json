@@ -535,6 +535,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-3",
        "runs": [
         {
          "text": "ו-3"
@@ -1135,6 +1137,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-9ד",
        "runs": [
         {
          "text": "ו-9ד(א)"
@@ -1298,6 +1302,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-9ד",
        "runs": [
         {
          "text": "9ד"
@@ -1383,6 +1389,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-9ד",
        "runs": [
         {
          "text": "ו-9ד"
@@ -1450,6 +1458,8 @@
          "text": ", באישור ועדת העבודה והרווחה של הכנסת, אם לדעת ועדת השרים תחולת "
         },
         {
+         "kind": "link",
+         "section": "section-9ג",
          "runs": [
           {
            "text": "הסעיפים האמורים"
@@ -2329,6 +2339,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-17",
        "runs": [
         {
          "text": "ו-17"
@@ -2379,6 +2391,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-17",
        "runs": [
         {
          "text": "ו-17"
@@ -2657,6 +2671,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-22",
        "runs": [
         {
          "text": "ו-22"
@@ -2709,6 +2725,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-15",
        "runs": [
         {
          "text": "ו-15"
@@ -3257,6 +3275,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-8",
        "runs": [
         {
          "text": "8"
@@ -3289,6 +3309,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-12",
        "runs": [
         {
          "text": "12"
@@ -3389,6 +3411,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-12",
        "runs": [
         {
          "text": "12"
@@ -3399,6 +3423,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-23",
        "runs": [
         {
          "text": "ו-23"

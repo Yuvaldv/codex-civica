@@ -778,6 +778,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-8ח",
          "runs": [
           {
            "text": "8ח"
@@ -788,6 +790,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-8יא",
          "runs": [
           {
            "text": "8יא"
@@ -2062,6 +2066,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-8ד",
        "runs": [
         {
          "text": "8ד"

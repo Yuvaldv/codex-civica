@@ -6799,6 +6799,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-3א",
        "runs": [
         {
          "text": "3א"
@@ -7254,6 +7256,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-35",
        "runs": [
         {
          "text": "35"
@@ -7374,6 +7378,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-35",
        "runs": [
         {
          "text": "35"
@@ -7384,6 +7390,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-36",
        "runs": [
         {
          "text": "36"
@@ -7434,6 +7442,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-36",
        "runs": [
         {
          "text": "36"
@@ -7932,6 +7942,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-33",
        "runs": [
         {
          "text": "ו-33"
@@ -8669,6 +8681,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-54",
        "runs": [
         {
          "text": "ו-54"
@@ -8829,6 +8843,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-79ד",
          "runs": [
           {
            "text": "79ד"
@@ -8839,6 +8855,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-84",
          "runs": [
           {
            "text": "84"
@@ -8880,6 +8898,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-135",
          "runs": [
           {
            "text": "ו-135"
@@ -9256,6 +9276,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-84",
          "runs": [
           {
            "text": "ו-84(ב1)"
@@ -9351,6 +9373,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-166",
          "runs": [
           {
            "text": "166"
@@ -9931,6 +9955,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-156",
        "runs": [
         {
          "text": "ו-156(א)"
@@ -10339,6 +10365,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-69",
        "runs": [
         {
          "text": "69"
@@ -10349,6 +10377,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-70",
        "runs": [
         {
          "text": "70"
@@ -10922,6 +10952,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-79ד",
        "runs": [
         {
          "text": "ו-79ד"
@@ -12010,6 +12042,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-75",
        "runs": [
         {
          "text": "75"
@@ -12020,6 +12054,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-79ב",
        "runs": [
         {
          "text": "ו-79ב"
@@ -12073,6 +12109,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-95",
          "runs": [
           {
            "text": "95"
@@ -14608,6 +14646,8 @@
        "text": " לא יחולו על תוצרת חקלאית טרייה ועל מזון מן החי ואין בהן כדי לגרוע מהוראות "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%99%D7%A6%D7%95%D7%90_%D7%A9%D7%9C_%D7%91%D7%A2%D7%9C%D7%99_%D7%97%D7%99%D7%99%D7%9D_%D7%95%D7%A9%D7%9C_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%9E%D7%9F_%D7%94%D7%97%D7%99",
        "runs": [
         {
          "text": "חוק לפיקוח על ייצוא של בעלי חיים"
@@ -15160,6 +15200,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-6",
        "runs": [
         {
          "text": "6"
@@ -15170,6 +15212,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "7"
@@ -15180,6 +15224,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-8",
        "runs": [
         {
          "text": "8"
@@ -15200,6 +15246,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-14",
        "runs": [
         {
          "text": "14(ג)(2)"
@@ -15658,6 +15706,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-135",
        "runs": [
         {
          "text": "135"
@@ -16297,6 +16347,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-84",
          "runs": [
           {
            "text": "ו-84(ג)"
@@ -18560,6 +18612,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-165",
          "runs": [
           {
            "text": "165"
@@ -18789,6 +18843,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-26",
          "runs": [
           {
            "text": "26"
@@ -18954,6 +19010,8 @@
        "text": "\"מפעל שאושר לייצוא\" - מפעל שקיבל אישור לייצוא לפי "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%99%D7%A6%D7%95%D7%90_%D7%A9%D7%9C_%D7%91%D7%A2%D7%9C%D7%99_%D7%97%D7%99%D7%99%D7%9D_%D7%95%D7%A9%D7%9C_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%9E%D7%9F_%D7%94%D7%97%D7%99",
        "runs": [
         {
          "text": "חוק לפיקוח על ייצוא של בעלי חיים"
@@ -20457,6 +20515,8 @@
        "text": ", התיר השר כאמור בסעיף קטן (א), תשולם האגרה כאמור "
       },
       {
+       "kind": "link",
+       "section": "section-214",
        "runs": [
         {
          "text": "באותם סעיפים"
@@ -21020,6 +21080,9 @@
          "text": "ניתן לגבי אתר המכירה צו הפסקה לפי "
         },
         {
+         "kind": "link",
+         "law": "2001189",
+         "section": "section-16",
          "runs": [
           {
            "text": "סעיפים 16"
@@ -21030,6 +21093,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2001189",
+         "section": "section-17",
          "runs": [
           {
            "text": "17"
@@ -22298,6 +22364,8 @@
        "text": ", לפי "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%99%D7%A6%D7%95%D7%90_%D7%A9%D7%9C_%D7%91%D7%A2%D7%9C%D7%99_%D7%97%D7%99%D7%99%D7%9D_%D7%95%D7%A9%D7%9C_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%9E%D7%9F_%D7%94%D7%97%D7%99",
        "runs": [
         {
          "text": "החוק לפיקוח על ייצוא של בעלי חיים"
@@ -23432,6 +23500,8 @@
        "text": ", או שיופחת התשלום המגיע לה לפי "
       },
       {
+       "kind": "link",
+       "section": "section-218",
        "runs": [
         {
          "text": "הסעיפים האמורים"
@@ -23948,6 +24018,9 @@
        "text": "לחקור כל אדם שלדעתו קשור לעבירה כאמור, או שעשויות להיות לו ידיעות הנוגעות לעבירה כאמור; על חקירה לפי פסקה זו יחולו הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000011",
+       "section": "section-2",
        "runs": [
         {
          "text": "סעיפים 2"
@@ -24001,7 +24074,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%9E%D7%A2%D7%A6%D7%A8_%D7%95%D7%97%D7%99%D7%A4%D7%95%D7%A9)",
+       "law": "2000952",
+       "section": "section-23",
        "runs": [
         {
          "text": "סעיף 23 לפקודת מעצר וחיפוש"
@@ -24012,6 +24086,9 @@
        "text": " ולבצעו; על חיפוש לפי פסקה זו יחולו הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000952",
+       "section": "section-24",
        "runs": [
         {
          "text": "סעיפים 24(א)(1)"
@@ -24033,7 +24110,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%9E%D7%A2%D7%A6%D7%A8_%D7%95%D7%97%D7%99%D7%A4%D7%95%D7%A9)",
+       "law": "2000952",
        "runs": [
         {
          "text": "ו־45 לפקודת מעצר וחיפוש"
@@ -24112,6 +24189,9 @@
        "text": " לעניין הוראות לפי "
       },
       {
+       "kind": "link",
+       "law": "2000237",
+       "section": "section-17",
        "runs": [
         {
          "text": "סעיפים 17"
@@ -24197,6 +24277,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-248",
        "runs": [
         {
          "text": "248"
@@ -24728,6 +24810,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-94",
          "runs": [
           {
            "text": "94"
@@ -24738,6 +24822,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-128",
          "runs": [
           {
            "text": "128"
@@ -24779,6 +24865,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-65",
          "runs": [
           {
            "text": "65"
@@ -27521,6 +27609,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-65",
        "runs": [
         {
          "text": "65"
@@ -27803,6 +27893,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-135",
        "runs": [
         {
          "text": "135"
@@ -27937,6 +28029,8 @@
        "text": " - למעט לעניין מזהם ביולוגי, "
       },
       {
+       "kind": "link",
+       "section": "section-5",
        "runs": [
         {
          "text": "(6) או (7)(א) עד (ג)"
@@ -29253,6 +29347,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-94",
        "runs": [
         {
          "text": "94"
@@ -29263,6 +29359,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-128",
        "runs": [
         {
          "text": "128"
@@ -29901,6 +29999,8 @@
        "text": ", בהפרות לפי "
       },
       {
+       "kind": "link",
+       "section": "section-260",
        "runs": [
         {
          "text": "הסעיפים האמורים"
@@ -30072,6 +30172,8 @@
        "text": ", בניגוד לסעיפים המנויים "
       },
       {
+       "kind": "link",
+       "section": "section-261",
        "runs": [
         {
          "text": "בסעיפים האמורים"
@@ -30150,6 +30252,8 @@
        "text": ", רשאי הממונה להטיל על המפר עיצום כספי בשיעור הקבוע "
       },
       {
+       "kind": "link",
+       "section": "section-263",
        "runs": [
         {
          "text": "באותם סעיפים"
@@ -30170,6 +30274,8 @@
        "text": ", למעט "
       },
       {
+       "kind": "link",
+       "section": "section-263",
        "runs": [
         {
          "text": "הסעיפים האמורים"
@@ -30180,6 +30286,8 @@
        "text": ", כאילו היתה הפרה לפי "
       },
       {
+       "kind": "link",
+       "section": "section-263",
        "runs": [
         {
          "text": "אותם סעיפים"
@@ -30360,6 +30468,8 @@
        "text": " - המפר), ובכוונתו להטיל עליו עיצום כספי לפי "
       },
       {
+       "kind": "link",
+       "section": "section-261",
        "runs": [
         {
          "text": "אותם סעיפים"
@@ -30618,6 +30728,8 @@
        "text": " בתוך התקופה האמורה "
       },
       {
+       "kind": "link",
+       "section": "section-269",
        "runs": [
         {
          "text": "באותו סעיף"
@@ -34443,6 +34555,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-215",
        "runs": [
         {
          "text": "ו-215(א)"
@@ -35214,6 +35328,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-196",
          "runs": [
           {
            "text": "196(ג)"
@@ -35430,6 +35546,8 @@
        "text": " ושל "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%99%D7%A6%D7%95%D7%90_%D7%A9%D7%9C_%D7%91%D7%A2%D7%9C%D7%99_%D7%97%D7%99%D7%99%D7%9D_%D7%95%D7%A9%D7%9C_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%9E%D7%9F_%D7%94%D7%97%D7%99",
        "runs": [
         {
          "text": "חוק לפיקוח על ייצוא בעלי חיים"
@@ -35452,6 +35570,8 @@
        "text": " ושל "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%99%D7%A6%D7%95%D7%90_%D7%A9%D7%9C_%D7%91%D7%A2%D7%9C%D7%99_%D7%97%D7%99%D7%99%D7%9D_%D7%95%D7%A9%D7%9C_%D7%AA%D7%95%D7%A6%D7%A8%D7%AA_%D7%9E%D7%9F_%D7%94%D7%97%D7%99",
        "runs": [
         {
          "text": "סעיף 15(ב) לחוק האמור"
@@ -37919,6 +38039,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-261",
        "runs": [
         {
          "text": "261(1)"
@@ -41989,6 +42111,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-4א",
        "runs": [
         {
          "text": "ו-4א"
@@ -45348,6 +45472,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-52",
        "runs": [
         {
          "text": "ו-52"

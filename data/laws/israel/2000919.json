@@ -2193,6 +2193,8 @@
          "text": " עד תום התקופה לפרסומה כאמור "
         },
         {
+         "kind": "link",
+         "section": "section-7",
          "runs": [
           {
            "text": "בסעיף "
@@ -2570,6 +2572,9 @@
          "text": "; הוראות "
         },
         {
+         "kind": "link",
+         "law": "2001072",
+         "section": "section-102",
          "runs": [
           {
            "text": "סעיפים 102"
@@ -2782,6 +2787,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-14ב",
        "runs": [
         {
          "text": "ו-14ב"
@@ -4199,6 +4206,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "ו-7"

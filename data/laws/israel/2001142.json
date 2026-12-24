@@ -4174,6 +4174,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-55",
        "runs": [
         {
          "text": "ו-55"
@@ -4229,6 +4231,9 @@
        "text": "עבירות לפי "
       },
       {
+       "kind": "link",
+       "law": "2000084",
+       "section": "section-3",
        "runs": [
         {
          "text": "סעיפים 3"
@@ -4287,6 +4292,9 @@
        "text": "עבירות לפי "
       },
       {
+       "kind": "link",
+       "law": "2000974",
+       "section": "section-2",
        "runs": [
         {
          "text": "סעיפים 2"
@@ -4297,6 +4305,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000974",
+       "section": "section-3",
        "runs": [
         {
          "text": "3"
@@ -4335,6 +4346,8 @@
        "text": "עבירות לפי "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%90%D7%99%D7%A1%D7%95%D7%A8_%D7%9E%D7%99%D7%9E%D7%95%D7%9F_%D7%98%D7%A8%D7%95%D7%A8",
        "runs": [
         {
          "text": "סעיפים 8"
@@ -5325,6 +5338,9 @@
      "kind": "paragraph",
      "runs": [
       {
+       "kind": "link",
+       "law": "2001267",
+       "section": "section-84",
        "runs": [
         {
          "text": "תקנות 84"
@@ -5360,6 +5376,8 @@
      "kind": "paragraph",
      "runs": [
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A0%D7%99%D7%A2%D7%AA_%D7%98%D7%A8%D7%95%D7%A8",
        "runs": [
         {
          "text": "סעיפים 2"
@@ -5370,6 +5388,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A0%D7%99%D7%A2%D7%AA_%D7%98%D7%A8%D7%95%D7%A8",
        "runs": [
         {
          "text": "3"
@@ -5431,6 +5451,9 @@
      "kind": "paragraph",
      "runs": [
       {
+       "kind": "link",
+       "law": "2000310",
+       "section": "section-17",
        "runs": [
         {
          "text": "סעיפים 17"
@@ -5441,6 +5464,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000310",
+       "section": "section-18",
        "runs": [
         {
          "text": "18"
@@ -5451,6 +5477,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000310",
+       "section": "section-18א",
        "runs": [
         {
          "text": "18א"
@@ -5461,6 +5490,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000310",
+       "section": "section-19",
        "runs": [
         {
          "text": "19"
@@ -5551,6 +5583,9 @@
        "text": "עבירות לפי "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-375א",
        "runs": [
         {
          "text": "סעיפים 375א"
@@ -5589,6 +5624,9 @@
        "text": "עבירות לפי "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-284",
        "runs": [
         {
          "text": "סעיפים 284"

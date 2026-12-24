@@ -110,6 +110,9 @@
      "number": "(א)",
      "runs": [
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-165",
        "runs": [
         {
          "text": "סעיפים 165(ד)"
@@ -120,6 +123,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-167",
        "runs": [
         {
          "text": "167(א)"
@@ -130,6 +136,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-171",
        "runs": [
         {
          "text": "171(א)"
@@ -140,6 +149,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-174",
        "runs": [
         {
          "text": "174(א)"
@@ -1020,7 +1032,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D_%D7%A4%D7%99%D7%A0%D7%A0%D7%A1%D7%99%D7%99%D7%9D_(%D7%91%D7%99%D7%98%D7%95%D7%97)",
+         "law": "2000503",
+         "section": "section-2",
          "runs": [
           {
            "text": "בסעיף 2 לחוק הפיקוח על הביטוח"
@@ -1060,7 +1073,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D_%D7%A4%D7%99%D7%A0%D7%A0%D7%A1%D7%99%D7%99%D7%9D_(%D7%91%D7%99%D7%98%D7%95%D7%97)",
+         "law": "2000503",
+         "section": "section-15",
          "runs": [
           {
            "text": "סעיף 15(א)(1) לחוק הפיקוח על הביטוח"
@@ -1645,6 +1659,9 @@
      "number": "(2)",
      "runs": [
       {
+       "kind": "link",
+       "law": "2001138",
+       "section": "section-1י",
        "runs": [
         {
          "text": "סעיפים 1י(ה)"

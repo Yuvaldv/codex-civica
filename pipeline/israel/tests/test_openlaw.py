@@ -10,11 +10,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
 from common.frontmatter import split_frontmatter  # noqa: E402
 from common.law_markdown import render_body  # noqa: E402
-from common.law_model import Amendment, flatten, from_json, load, to_json  # noqa: E402
+from common.law_model import Amendment, flatten, from_json, load, to_json, walk  # noqa: E402
 from israel.convert import JSON_DIR, LABELS, PAGES_DIR, corpus_of, linker, without_year  # noqa: E402
 from israel.knesset import hebrew_year, pending_amendments  # noqa: E402
 from israel.openlaw_parser import (  # noqa: E402
-    RawPage, Unsupported, link_target, parse_page, resolve_links, title_key)
+    RawPage, Unsupported, link_target, parse_page, resolve_links, spell_out_references, title_key)
 from israel.tex import linear  # noqa: E402
 from israel.validate import validate  # noqa: E402
 
@@ -87,6 +87,23 @@ class Parser(unittest.TestCase):
             law = parse_page(RawPage("חוק לדוגמה", PAGE, "9", "2026-01-01T00:00:00Z"), "https://example.org")
             resolve_links(law, {title_key("חוק אחר"): "77"}, {}, {"77": title})
             self.assertEqual("(./77.md#section-3)" in render(law), linked)
+
+    def test_short_names_that_the_law_defines(self):
+        """[text of the law, the target of its last link]"""
+        funding, other = "חוק מימון מפלגות, התשל\"ג-1973", "חוק אחר, תש\"י-1950"
+        for text, url in (
+            (f"לפי [[=חוק המימון|סעיף 7ג ל{funding}]] וכן [[בסעיף 4(ב)(1) לחוק המימון]].", f"סעיף 4 ל{funding}"),
+            (f"לפי [[{funding}]] (להלן - חוק המימון) וכן [[חוק המימון]].", funding),
+            (f"לפי [[+|סעיף 5]] [[ל{funding}]].", "ל" + funding),
+            # a name that is given again, two laws with one name, and a name for a law that is not the one linked
+            (f"[[=חוק המימון|{funding}]] [[=חוק המימון|{other}]] [[סעיף 4 לחוק המימון]]", f"סעיף 4 ל{other}"),
+            (f"[[{funding}]] (להלן - החוק) [[{other}]] (להלן - החוק) [[סעיף 4 לחוק]]", "סעיף 4 לחוק"),
+            (f"[[{other}|{funding}]] (להלן - חוק המימון) [[סעיף 4 לחוק המימון]]", "סעיף 4 לחוק המימון"),
+        ):
+            law = parse_page(RawPage("חוק לדוגמה", PAGE.replace("לא יעשה אדם אחת מאלה:", text), "9", ""), "")
+            spell_out_references(law)
+            runs = next(n.runs for n in walk(law.body) if "מימון" in flatten(n.runs))
+            self.assertEqual([r.url for r in runs if r.kind == "link"][-1], url)
 
     def test_ambiguous_names_are_not_link_targets(self):
         self.assertEqual(corpus_of({"1": "חוק א", "2": "חוק ב", "3": "חוק ב"}), {title_key("חוק א"): "1"})

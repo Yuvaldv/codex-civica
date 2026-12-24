@@ -1100,6 +1100,9 @@
        "text": "הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000837",
+       "section": "section-29",
        "runs": [
         {
          "text": "סעיפים 29"
@@ -1110,6 +1113,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000837",
+       "section": "section-29א",
        "runs": [
         {
          "text": "29א"

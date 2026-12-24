@@ -1597,6 +1597,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-16",
          "runs": [
           {
            "text": "ו-16(א)"
@@ -2732,6 +2734,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000289",
+       "section": "section-99",
        "runs": [
         {
          "text": "99(3)"
@@ -6018,6 +6023,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-23",
          "runs": [
           {
            "text": "23(ב)(2)"
@@ -6066,6 +6073,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-25",
          "runs": [
           {
            "text": "25(ב)"
@@ -6076,6 +6085,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-26",
          "runs": [
           {
            "text": "26"
@@ -6086,6 +6097,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-31",
          "runs": [
           {
            "text": "31(א)(2)"
@@ -6096,6 +6109,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-34",
          "runs": [
           {
            "text": "ו-34(א)(5)"

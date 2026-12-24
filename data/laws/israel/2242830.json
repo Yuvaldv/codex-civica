@@ -1679,6 +1679,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-13",
        "runs": [
         {
          "text": "ו-13"
@@ -2021,6 +2023,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-3",
        "runs": [
         {
          "text": "3"
@@ -2031,6 +2035,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "ו-4"

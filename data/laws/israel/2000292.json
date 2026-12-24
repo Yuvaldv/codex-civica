@@ -192,6 +192,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "ו-4(2)"
@@ -363,6 +365,9 @@
        "text": "צד שלא נהג בדרך מקובלת ולא בתום-לב חייב לצד השני פיצויים בעד הנזק שנגרם לו עקב המשא ומתן או עקב כריתת החוזה, והוראות "
       },
       {
+       "kind": "link",
+       "law": "2000293",
+       "section": "section-10",
        "runs": [
         {
          "text": "סעיפים 10"
@@ -373,6 +378,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000293",
+       "section": "section-13",
        "runs": [
         {
          "text": "13"
@@ -908,6 +916,9 @@
      "number": "(ד)",
      "runs": [
       {
+       "kind": "link",
+       "law": "2000510",
+       "section": "section-2",
        "runs": [
         {
          "text": "סעיפים 2"
@@ -918,6 +929,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000510",
+       "section": "section-4",
        "runs": [
         {
          "text": "4"
@@ -928,6 +942,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000510",
+       "section": "section-5",
        "runs": [
         {
          "text": "5"
@@ -938,6 +955,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000510",
+       "section": "section-6",
        "runs": [
         {
          "text": "6"
@@ -948,6 +968,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000510",
+       "section": "section-7",
        "runs": [
         {
          "text": "7"
@@ -958,6 +981,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000510",
+       "section": "section-8",
        "runs": [
         {
          "text": "8"
@@ -1163,6 +1189,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-21",
        "runs": [
         {
          "text": "ו-21"
@@ -1777,6 +1805,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-50",
        "runs": [
         {
          "text": "ו-50"

@@ -508,6 +508,8 @@
        "text": " (בסעיף זה - התוספת השלישית), כנוסחו "
       },
       {
+       "kind": "link",
+       "section": "section-15",
        "runs": [
         {
          "text": "בסעיף 16 "
@@ -562,6 +564,8 @@
        "text": ", כנוסחו "
       },
       {
+       "kind": "link",
+       "section": "section-15",
        "runs": [
         {
          "text": "בסעיף 16 "

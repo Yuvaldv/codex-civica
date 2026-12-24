@@ -2254,6 +2254,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "7"
@@ -2264,6 +2266,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-8",
        "runs": [
         {
          "text": "ו-8"

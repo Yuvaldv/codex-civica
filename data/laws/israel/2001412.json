@@ -943,6 +943,9 @@
        "text": "הוראות חוק זה לא יחולו על שירות הובלה שמטרתו היחידה היא הובלת מטען למדינת ישראל וממנה, הנעשית ברכב מסחרי הפטור מחובת רישום ורשיון רכב לפי "
       },
       {
+       "kind": "link",
+       "law": "2000933",
+       "section": "section-2",
        "runs": [
         {
          "text": "סעיף 2 לפקודה"
@@ -2037,6 +2040,8 @@
        "text": "עבירות לפי "
       },
       {
+       "kind": "link",
+       "law": "2000933",
        "runs": [
         {
          "text": "התוספת הרביעית לפקודה"
@@ -2062,6 +2067,8 @@
        "text": "עבירות לפי "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
        "runs": [
         {
          "text": "תקנות 85"
@@ -2072,6 +2079,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
        "runs": [
         {
          "text": "168"
@@ -2082,6 +2091,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
        "runs": [
         {
          "text": "306"
@@ -2092,6 +2103,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
        "runs": [
         {
          "text": "308(ד)"
@@ -2165,6 +2178,8 @@
        "text": "עבירות לפי "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
        "runs": [
         {
          "text": "תקנות 26(2)"
@@ -2175,6 +2190,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
        "runs": [
         {
          "text": "27(א)"
@@ -2185,6 +2202,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
        "runs": [
         {
          "text": "85"
@@ -2195,6 +2214,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
        "runs": [
         {
          "text": "87"
@@ -2205,6 +2226,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
        "runs": [
         {
          "text": "168"
@@ -2215,6 +2238,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
        "runs": [
         {
          "text": "306"
@@ -2225,6 +2250,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
        "runs": [
         {
          "text": "308(ד)"

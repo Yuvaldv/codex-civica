@@ -1381,6 +1381,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "ו-7"
@@ -1410,6 +1412,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-26",
        "runs": [
         {
          "text": "ו-26"

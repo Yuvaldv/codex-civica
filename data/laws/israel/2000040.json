@@ -1053,6 +1053,9 @@
        "text": "הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000037",
+       "section": "section-42א",
        "runs": [
         {
          "text": "סעיפים 42א"
@@ -1721,6 +1724,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-19",
        "runs": [
         {
          "text": "19"
@@ -1731,6 +1736,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-20",
        "runs": [
         {
          "text": "20"
@@ -1784,6 +1791,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-19",
        "runs": [
         {
          "text": "19"
@@ -1794,6 +1803,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-20",
        "runs": [
         {
          "text": "20"
@@ -1804,6 +1815,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-21",
        "runs": [
         {
          "text": "21"
@@ -1886,6 +1899,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-13",
        "runs": [
         {
          "text": "13"
@@ -1965,6 +1980,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-16",
        "runs": [
         {
          "text": "16(ג)"
@@ -1975,6 +1992,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-30",
        "runs": [
         {
          "text": "ו-30(ג)"
@@ -2726,6 +2745,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-29",
        "runs": [
         {
          "text": "ו-29"
@@ -2988,6 +3009,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-46",
        "runs": [
         {
          "text": "ו-46"

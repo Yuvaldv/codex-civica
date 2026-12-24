@@ -652,16 +652,22 @@ def _other_law(reference: str, title: str | None) -> bool:
 
 _OWN_REF = re.compile(rf"(?:[ובלמכשה]*(?:תקנה|תקנות|כלל|כללים|סעיף|סעיפים)\s+|ו-)?(\d+[{HE}]*\d*)(?:\([^()]*\))*")
 _NAMED_REF = re.compile(r"(.*?)\s*ל(חוק|פקודה)$")
-_NAMING = re.compile(r"\s*\((?:להלן|בתקנות אלה|בצו זה)\s*[-–—]?\s*\"?(החוק|הפקודה)\"?\)")
+_NAMING = re.compile(r"\s*\((?:להלן|בתקנות אלה|בצו זה|בחוק זה)\s*[-–—:]?\s*[\"״]?([^\"״()]+?)[\"״]?\)")
 
 
 def spell_out_references(law: Law) -> None:
-    """Regulations cite their law by a short name. Rewrite such raw targets in full.
+    """A text cites a law by a short name it has defined. Rewrite such raw targets in full.
 
-    "[[+|סעיף 14ו]] [[=החוק|לחוק X]]" and later "[[בסעיף 14ה לחוק]]" all mean law X.
+    "[[+|סעיף 14ו]] [[=החוק|לחוק X]]" and later "[[בסעיף 14ה לחוק]]" all mean law X, and so does
+    "[[סעיף 7ג לחוק המימון]]" after "[[=חוק המימון|לחוק מימון מפלגות]]" or "[[לחוק מימון מפלגות]] (להלן - חוק המימון)".
+    A name that is given again, to another law, has its new meaning from there on. That holds for the names marked in
+    the source ("="). They go before names in the text alone, which are often those of a form and its own terms; such
+    a name is not used if it was given to two laws.
     """
-    names: dict[str, str] = {}
-    for _, runs in all_runs(law.preamble + law.body):
+    marked: dict[str, list[tuple[tuple[int, int], str]]] = {}  # short name -> [(place, law)]
+    in_text: dict[str, dict[str, str]] = {}
+    texts = [runs for _, runs in all_runs(law.preamble + law.body)]
+    for number, runs in enumerate(texts):
         following = None  # the law named by the next link of the sentence
         for i in range(len(runs) - 1, -1, -1):
             run = runs[i]
@@ -675,16 +681,34 @@ def spell_out_references(law: Law) -> None:
             title = link_target(raw, label)[0]
             following = title
             tail = runs[i + 1].text if i + 1 < len(runs) else ""
-            name = raw[1:].strip() if raw.startswith("=") else m[1] if (m := _NAMING.match(tail)) else None
-            if title and name:
-                names.setdefault(name, title)
-    for _, runs in all_runs(law.preamble + law.body):
-        for run in link_runs(runs):
-            raw = (run.url or "").strip()
-            if m := _OWN_REF.fullmatch(raw):
-                run.url = f"סעיף {m[1]}"
-            elif (m := _NAMED_REF.fullmatch(raw)) and f"ה{m[2]}" in names:
-                run.url = f"{m[1]} ל{names['ה' + m[2]]}".strip()
+            # A link that leads to another law than the one it names, such as its later version, defines nothing.
+            said = link_target("", label)[0]
+            if not title or said and not raw.startswith("=") and title_key(said) != title_key(title):
+                continue
+            if raw.startswith("="):
+                marked.setdefault(title_key(raw[1:]), []).append(((number, i), title))
+            if m := _NAMING.match(tail):
+                in_text.setdefault(title_key(m[1]), {}).setdefault(title_key(title), title)
+
+    def meaning(name: str, place: tuple[int, int]) -> str | None:
+        if given := sorted(marked.get(name, [])):
+            return next((title for at, title in reversed(given) if at <= place), given[0][1])
+        laws = list(in_text.get(name, {}).values())
+        return laws[0] if len(laws) == 1 else None
+
+    for number, runs in enumerate(texts):
+        for i, top in enumerate(runs):
+            for run in link_runs([top]):
+                raw = (run.url or "").strip()
+                if m := _OWN_REF.fullmatch(raw):
+                    run.url = f"סעיף {m[1]}"
+                elif (m := _NAMED_REF.fullmatch(raw)) and (full := meaning(f"ה{m[2]}", (number, i))):
+                    run.url = f"{m[1]} ל{full}".strip()
+                elif not raw.startswith(("=", "+")):
+                    title, section = link_target(raw, flatten(run.runs))
+                    full = title and meaning(title_key(title), (number, i))
+                    if full and title_key(full) != title_key(title):
+                        run.url = f"סעיף {section} ל{full}" if section else full
 
 
 def resolve_links(law: Law, law_ids: dict[str, str], pages: dict[str, str],

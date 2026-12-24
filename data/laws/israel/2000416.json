@@ -471,6 +471,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-12",
        "runs": [
         {
          "text": "ו-12"
@@ -5209,6 +5211,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-59",
        "runs": [
         {
          "text": "59"
@@ -5274,6 +5278,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%A7%D7%A9%D7%95%D7%A8%D7%AA_(%D7%91%D7%96%D7%A7_%D7%95%D7%A9%D7%99%D7%93%D7%95%D7%A8%D7%99%D7%9D)",
        "runs": [
         {
          "text": "21ב"
@@ -5284,6 +5290,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%A7%D7%A9%D7%95%D7%A8%D7%AA_(%D7%91%D7%96%D7%A7_%D7%95%D7%A9%D7%99%D7%93%D7%95%D7%A8%D7%99%D7%9D)",
        "runs": [
         {
          "text": "21ד"
@@ -5704,6 +5712,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-57",
        "runs": [
         {
          "text": "57"
@@ -5714,6 +5724,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-58",
        "runs": [
         {
          "text": "58"
@@ -5724,6 +5736,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-59",
        "runs": [
         {
          "text": "59"
@@ -5754,6 +5768,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-62",
        "runs": [
         {
          "text": "62(א)"
@@ -5764,6 +5780,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-65",
        "runs": [
         {
          "text": "65"
@@ -5784,6 +5802,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-71",
        "runs": [
         {
          "text": "71"
@@ -6098,6 +6118,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-8",
        "runs": [
         {
          "text": "ו-8"
@@ -8151,6 +8173,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-129",
        "runs": [
         {
          "text": "129"
@@ -8205,6 +8229,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-128",
        "runs": [
         {
          "text": "128"
@@ -9061,6 +9087,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-122",
        "runs": [
         {
          "text": "ו-122"
@@ -9258,6 +9286,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-154",
        "runs": [
         {
          "text": "154"

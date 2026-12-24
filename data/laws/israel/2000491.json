@@ -713,6 +713,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-6",
        "runs": [
         {
          "text": "ו-6"
@@ -824,6 +826,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-6א",
        "runs": [
         {
          "text": "ו-6א"
@@ -945,6 +949,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-6א",
        "runs": [
         {
          "text": "ו-6א"
@@ -1406,6 +1412,9 @@
        "text": ", והוראות "
       },
       {
+       "kind": "link",
+       "law": "2007164",
+       "section": "section-3",
        "runs": [
         {
          "text": "סעיפים 3(א)"

@@ -403,6 +403,9 @@
      "kind": "paragraph",
      "runs": [
       {
+       "kind": "link",
+       "law": "2000944",
+       "section": "section-133",
        "runs": [
         {
          "text": "סעיפים 133(2)"
@@ -413,6 +416,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000944",
+       "section": "section-159א",
        "runs": [
         {
          "text": "159א"
@@ -423,6 +429,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000944",
+       "section": "section-160",
        "runs": [
         {
          "text": "160"
@@ -433,6 +442,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000944",
+       "section": "section-185",
        "runs": [
         {
          "text": "185"
@@ -443,6 +455,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000944",
+       "section": "section-186",
        "runs": [
         {
          "text": "186"
@@ -478,6 +493,9 @@
      "kind": "paragraph",
      "runs": [
       {
+       "kind": "link",
+       "law": "2001070",
+       "section": "section-25א",
        "runs": [
         {
          "text": "סעיפים 25א"
@@ -488,6 +506,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001070",
+       "section": "section-33",
        "runs": [
         {
          "text": "33"
@@ -498,6 +519,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001070",
+       "section": "section-33א",
        "runs": [
         {
          "text": "33א"
@@ -508,6 +532,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001070",
+       "section": "section-51",
        "runs": [
         {
          "text": "51"
@@ -518,6 +545,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001070",
+       "section": "section-56",
        "runs": [
         {
          "text": "56"
@@ -743,6 +773,8 @@
      "kind": "paragraph",
      "runs": [
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%A2%D7%99%D7%93%D7%95%D7%93_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%94%D7%95%D7%9F",
        "runs": [
         {
          "text": "סעיפים 64"
@@ -1007,6 +1039,8 @@
      "kind": "paragraph",
      "runs": [
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%A1_%D7%A2%D7%96%D7%91%D7%95%D7%9F",
        "runs": [
         {
          "text": "סעיפים 21א"
@@ -1065,6 +1099,9 @@
      "kind": "paragraph",
      "runs": [
       {
+       "kind": "link",
+       "law": "2000827",
+       "section": "section-15",
        "runs": [
         {
          "text": "סעיפים 15"
@@ -1099,6 +1136,8 @@
      "kind": "paragraph",
      "runs": [
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%A2%D7%99%D7%93%D7%95%D7%93_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%94%D7%95%D7%9F",
        "runs": [
         {
          "text": "סעיפים 28"

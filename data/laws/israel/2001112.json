@@ -2479,6 +2479,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-21",
        "runs": [
         {
          "text": "21"
@@ -3569,6 +3571,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-37",
        "runs": [
         {
          "text": "37"
@@ -4657,6 +4661,9 @@
        "text": " ותמלא כל תפקיד אחר שיוחד לה לפי חוק זה; חבריה יפעלו בנאמנות במילוי תפקידים אלה, ובלי לגרוע מכלליות האמור, יחולו עליהם בפעולתם הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000430",
+       "section": "section-10",
        "runs": [
         {
          "text": "סעיפים 10"
@@ -5191,6 +5198,9 @@
        "text": "חברי הדירקטוריון, יושב ראש הדירקטוריון והמנהל הכללי של החברה יפעלו בנאמנות למימוש מטרות החברה, לביצוע תפקידיה ולקיום הוראות חוק זה; בלי לגרוע מכלליות האמור, יחולו עליהם בפעולתם, נוסף על הוראות כל דין, הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000430",
+       "section": "section-10",
        "runs": [
         {
          "text": "סעיפים 10"
@@ -5763,6 +5773,9 @@
        "text": "על אף האמור "
       },
       {
+       "kind": "link",
+       "law": "2000289",
+       "section": "section-114",
        "runs": [
         {
          "text": "בסעיפים 114"
@@ -5773,6 +5786,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000289",
+       "section": "section-115",
        "runs": [
         {
          "text": "115"
@@ -5783,6 +5799,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000289",
+       "section": "section-117",
        "runs": [
         {
          "text": "117"
@@ -6749,6 +6768,9 @@
        "text": "נוסף על האמור "
       },
       {
+       "kind": "link",
+       "law": "2000862",
+       "section": "section-262",
        "runs": [
         {
          "text": "בסעיפים 262"
@@ -7594,6 +7616,9 @@
        "text": "הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000289",
+       "section": "section-255",
        "runs": [
         {
          "text": "סעיפים 255"
@@ -7654,6 +7679,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000289",
+         "section": "section-273",
          "runs": [
           {
            "text": "273(ב)"
@@ -7664,6 +7692,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000289",
+         "section": "section-275",
          "runs": [
           {
            "text": "275(ג1)"
@@ -7706,6 +7737,9 @@
        "text": "אין בהוראות סעיף קטן (ד) כדי לגרוע מתחולת הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000430",
+       "section": "section-10",
        "runs": [
         {
          "text": "סעיפים 10"
@@ -8448,6 +8482,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-33",
        "runs": [
         {
          "text": "33"
@@ -8458,6 +8494,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-37א",
        "runs": [
         {
          "text": "ו-37א"
@@ -8480,6 +8518,9 @@
        "text": ", יחושבו הפירות, הרווחים, ההפסדים וההוצאות שייזקפו לזכותו או לחובתו של הנכס, בהתאם להוראות "
       },
       {
+       "kind": "link",
+       "law": "2000176",
+       "section": "section-10",
        "runs": [
         {
          "text": "סעיפים 10"
@@ -8711,6 +8752,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000176",
+       "section": "section-14",
        "runs": [
         {
          "text": "14"
@@ -8721,6 +8765,9 @@
        "text": " – לעניין הוראות בכל הנוגע למילוי תפקידו, "
       },
       {
+       "kind": "link",
+       "law": "2000176",
+       "section": "section-16",
        "runs": [
         {
          "text": "16"
@@ -8731,6 +8778,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000176",
+       "section": "section-17",
        "runs": [
         {
          "text": "17"
@@ -8741,6 +8791,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000176",
+       "section": "section-19",
        "runs": [
         {
          "text": "19"
@@ -8839,6 +8892,9 @@
        "text": ", יחולו ההוראות לפי "
       },
       {
+       "kind": "link",
+       "law": "2000176",
+       "section": "section-12",
        "runs": [
         {
          "text": "סעיפים 12"
@@ -8849,6 +8905,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000176",
+       "section": "section-13",
        "runs": [
         {
          "text": "13"
@@ -8859,6 +8918,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000176",
+       "section": "section-14",
        "runs": [
         {
          "text": "14"
@@ -8869,6 +8931,9 @@
        "text": " – לעניין הוראות בכל הנוגע למילוי תפקידו, "
       },
       {
+       "kind": "link",
+       "law": "2000176",
+       "section": "section-17",
        "runs": [
         {
          "text": "17"
@@ -8879,6 +8944,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000176",
+       "section": "section-19",
        "runs": [
         {
          "text": "19"
@@ -9995,6 +10063,8 @@
        "text": "לענין "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A0%D7%96%D7%99%D7%A7%D7%99%D7%9D_%D7%94%D7%90%D7%96%D7%A8%D7%97%D7%99%D7%99%D7%9D_(%D7%90%D7%97%D7%A8%D7%99%D7%95%D7%AA_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94)",
        "runs": [
         {
          "text": "סעיפים 3"
@@ -10005,6 +10075,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A0%D7%96%D7%99%D7%A7%D7%99%D7%9D_%D7%94%D7%90%D7%96%D7%A8%D7%97%D7%99%D7%99%D7%9D_(%D7%90%D7%97%D7%A8%D7%99%D7%95%D7%AA_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94)",
        "runs": [
         {
          "text": "4"
@@ -10015,6 +10087,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A0%D7%96%D7%99%D7%A7%D7%99%D7%9D_%D7%94%D7%90%D7%96%D7%A8%D7%97%D7%99%D7%99%D7%9D_(%D7%90%D7%97%D7%A8%D7%99%D7%95%D7%AA_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94)",
        "runs": [
         {
          "text": "8"
@@ -10246,7 +10320,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%99%D7%A1%D7%95%D7%99_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%A9%D7%91%D7%97_%D7%95%D7%A8%D7%9B%D7%99%D7%A9%D7%94)",
+         "law": "2001072",
+         "section": "section-85",
          "runs": [
           {
            "text": "בסעיף 85 לחוק מיסוי מקרקעין"
@@ -11378,6 +11453,9 @@
        "text": "על החברה יחולו הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-2",
        "runs": [
         {
          "text": "סעיפים 2"
@@ -11388,6 +11466,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-3",
        "runs": [
         {
          "text": "3"
@@ -11398,6 +11479,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-10",
        "runs": [
         {
          "text": "10"
@@ -11408,6 +11492,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-11",
        "runs": [
         {
          "text": "11"
@@ -11418,6 +11505,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-13",
        "runs": [
         {
          "text": "13(א)"
@@ -11428,6 +11518,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-16א",
        "runs": [
         {
          "text": "16א"
@@ -11448,6 +11541,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-17א",
        "runs": [
         {
          "text": "17א"
@@ -11468,6 +11564,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-18א",
        "runs": [
         {
          "text": "18א"
@@ -11478,6 +11577,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-18ב",
        "runs": [
         {
          "text": "18ב"
@@ -11518,6 +11620,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-23",
        "runs": [
         {
          "text": "23"
@@ -11528,6 +11633,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-24",
        "runs": [
         {
          "text": "24(ב)"
@@ -11588,6 +11696,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-35",
        "runs": [
         {
          "text": "35"
@@ -11598,6 +11709,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-36",
        "runs": [
         {
          "text": "36"
@@ -11648,6 +11762,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-50",
        "runs": [
         {
          "text": "50(ב)"
@@ -11658,6 +11775,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-54",
        "runs": [
         {
          "text": "54"
@@ -11668,6 +11788,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-55",
        "runs": [
         {
          "text": "55"
@@ -11678,6 +11801,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-60",
        "runs": [
         {
          "text": "60"
@@ -11825,6 +11951,9 @@
        "text": "לענין "
       },
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-18",
        "runs": [
         {
          "text": "סעיפים 18(ב)"
@@ -11835,6 +11964,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-18א",
        "runs": [
         {
          "text": "18א(ב)"
@@ -11855,6 +11987,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-23",
        "runs": [
         {
          "text": "23"
@@ -11865,6 +12000,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-25",
        "runs": [
         {
          "text": "25"
@@ -11875,6 +12013,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-26",
        "runs": [
         {
          "text": "26(א)"
@@ -11885,6 +12026,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-35",
        "runs": [
         {
          "text": "35(א)"
@@ -12255,6 +12399,9 @@
        "text": "לענין "
       },
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-44",
        "runs": [
         {
          "text": "סעיפים 44(א)"
@@ -12286,6 +12433,9 @@
        "text": "לענין "
       },
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-45",
        "runs": [
         {
          "text": "סעיפים 45"

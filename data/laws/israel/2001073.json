@@ -78,6 +78,8 @@
        "text": "; וכן רשאי הוא, על אף האמור "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%99%D7%A1%D7%95%D7%99_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%A9%D7%91%D7%97_%D7%95%D7%A8%D7%9B%D7%99%D7%A9%D7%94)",
        "runs": [
         {
          "text": "בסעיף 16(א)(2) לחוק מס שבח"
@@ -163,6 +165,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-2",
        "runs": [
         {
          "text": "ו-2"

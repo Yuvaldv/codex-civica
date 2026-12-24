@@ -228,6 +228,8 @@
          "text": " וראש מועצה דתית אשר חל עליו "
         },
         {
+         "kind": "link",
+         "law": "2000537",
          "runs": [
           {
            "text": "חוק גמלאות לראש רשות"
@@ -1175,6 +1177,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-3",
        "runs": [
         {
          "text": "3"
@@ -1270,6 +1274,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-3",
        "runs": [
         {
          "text": "ו-3"
@@ -1280,6 +1286,8 @@
        "text": ", הפחתת משכורתו של שוטר או סוהר כאמור "
       },
       {
+       "kind": "link",
+       "section": "section-2",
        "runs": [
         {
          "text": "באותם סעיפים"
@@ -1361,6 +1369,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-3",
        "runs": [
         {
          "text": "ו-3"
@@ -1442,6 +1452,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-6",
        "runs": [
         {
          "text": "6"
@@ -1452,6 +1464,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "ו-7"
@@ -1501,6 +1515,9 @@
        "text": "ההכנסה לצורך חישוב תשלומים ששולמו לקופת גמל לקצבה, או החיוב במס או הפטור ממנו בשל תשלומים כאמור, לפי העניין, לפי הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000944",
+       "section": "section-3",
        "runs": [
         {
          "text": "סעיפים 3(ה3)"
@@ -1511,6 +1528,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000944",
+       "section": "section-9",
        "runs": [
         {
          "text": "9(7א)"
@@ -1521,6 +1541,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000944",
+       "section": "section-45א",
        "runs": [
         {
          "text": "45א"
@@ -1869,6 +1892,9 @@
        "text": "הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000697",
+       "section": "section-29א",
        "runs": [
         {
          "text": "סעיפים 29א"
@@ -1879,6 +1905,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000697",
+       "section": "section-29ב",
        "runs": [
         {
          "text": "29ב"
@@ -1909,6 +1938,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000697",
+       "section": "section-35",
        "runs": [
         {
          "text": "35"
@@ -1919,6 +1951,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000697",
+       "section": "section-35א",
        "runs": [
         {
          "text": "35א"
@@ -1929,6 +1964,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000697",
+       "section": "section-36",
        "runs": [
         {
          "text": "36"
@@ -1980,6 +2018,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000697",
+       "section": "section-35",
        "runs": [
         {
          "text": "35"
@@ -1990,6 +2031,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000697",
+       "section": "section-35א",
        "runs": [
         {
          "text": "35א"
@@ -2000,6 +2044,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000697",
+       "section": "section-36",
        "runs": [
         {
          "text": "36"

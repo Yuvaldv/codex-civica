@@ -2166,6 +2166,9 @@
          "text": "הפרשי הצמדה, ריבית שקלית ודמי פיגורים כהגדרתם "
         },
         {
+         "kind": "link",
+         "law": "2000701",
+         "section": "section-12ג",
          "runs": [
           {
            "text": "בסעיף 12ג(א) לחוק כביש אגרה"
@@ -2197,6 +2200,9 @@
          "text": "תוספת פיגור כמשמעותה "
         },
         {
+         "kind": "link",
+         "law": "2000701",
+         "section": "section-12ג",
          "runs": [
           {
            "text": "בסעיף 12ג(ג) לחוק כביש אגרה"
@@ -2411,6 +2417,8 @@
        "text": "הוראות "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%94%D7%AA%D7%A2%D7%91%D7%95%D7%A8%D7%94",
        "runs": [
         {
          "text": "תקנות 23"
@@ -2804,6 +2812,9 @@
        "text": "הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000701",
+       "section": "section-8",
        "runs": [
         {
          "text": "סעיפים 8"
@@ -2824,6 +2835,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000701",
+       "section": "section-10",
        "runs": [
         {
          "text": "10"
@@ -2834,6 +2848,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000701",
+       "section": "section-12ג",
        "runs": [
         {
          "text": "12ג"
@@ -2844,6 +2861,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000701",
+       "section": "section-14",
        "runs": [
         {
          "text": "14"
@@ -2854,6 +2874,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000701",
+       "section": "section-15",
        "runs": [
         {
          "text": "15"
@@ -2864,6 +2887,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "law": "2000701",
        "runs": [
         {
          "text": "ו-17 לחוק כביש אגרה"
@@ -2997,6 +3022,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-2ג6",
        "runs": [
         {
          "text": "2ג6"
@@ -3007,6 +3034,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-2ג7",
        "runs": [
         {
          "text": "2ג7"
@@ -3017,6 +3046,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-3ב",
        "runs": [
         {
          "text": "3ב(ב)(2)"
@@ -3027,6 +3058,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-3ד",
        "runs": [
         {
          "text": "3ד(ב1)"
@@ -3037,6 +3070,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-3ה",
        "runs": [
         {
          "text": "3ה(א)"
@@ -3047,6 +3082,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-4א1",
        "runs": [
         {
          "text": "4א1"

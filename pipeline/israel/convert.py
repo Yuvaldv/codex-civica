@@ -32,7 +32,7 @@ from common.law_markdown import render_body  # noqa: E402
 from common.law_model import Law, Run, to_json, walk  # noqa: E402
 from israel import knesset, wikisource  # noqa: E402
 from israel.openlaw_parser import (  # noqa: E402
-    RawPage, Unsupported, parse_page, referenced_titles, resolve_links, title_key)
+    RawPage, Unsupported, parse_page, referenced_titles, resolve_links, spell_out_references, title_key)
 from israel.validate import validate  # noqa: E402
 
 ROOT = PIPELINE_DIR.parent
@@ -224,6 +224,7 @@ def convert(ids: list[str], *, offline: bool = False, dry_run: bool = False) -> 
             page = RawPage(**raw[law_id]["page"])
             try:
                 laws[law_id] = parse_page(page, wikisource.page_url(page.title))
+                spell_out_references(laws[law_id])
             except Unsupported as e:
                 failures[law_id] = [f"unsupported: {e}"]
                 continue

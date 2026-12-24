@@ -1496,6 +1496,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-7ג",
        "runs": [
         {
          "text": "7ג"
@@ -1506,6 +1508,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-7ו",
        "runs": [
         {
          "text": "7ו"

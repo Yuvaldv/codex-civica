@@ -450,6 +450,8 @@
        "text": "על שופט יחולו הוראות "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7-%D7%99%D7%A1%D7%95%D7%93:_%D7%94%D7%A9%D7%A4%D7%99%D7%98%D7%94",
        "runs": [
         {
          "text": "סעיפים 5"
@@ -529,6 +531,9 @@
      "number": "(ב)",
      "runs": [
       {
+       "kind": "link",
+       "law": "2000140",
+       "section": "section-5",
        "runs": [
         {
          "text": "סעיף 5"
@@ -1669,6 +1674,9 @@
        "text": "שר המשפטים, לאחר התייעצות עם שר התעשייה המסחר והתעסוקה, יקים, בצו, את בתי הדין האזוריים ויקבע בו את מקום מושבם, אזור שיפוטם ומספר השופטים בכל אחד מהם; "
       },
       {
+       "kind": "link",
+       "law": "2000140",
+       "section": "section-34",
        "runs": [
         {
          "text": "סעיפים 34"
@@ -1777,6 +1785,9 @@
          "text": "תובענה שעילתה "
         },
         {
+         "kind": "link",
+         "law": "2000894",
+         "section": "section-29",
          "runs": [
           {
            "text": "בסעיפים 29"
@@ -1787,6 +1798,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000894",
+         "section": "section-31",
          "runs": [
           {
            "text": "31"
@@ -1797,6 +1811,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000894",
+         "section": "section-62",
          "runs": [
           {
            "text": "62"
@@ -1828,6 +1845,9 @@
          "text": "תובענה שבין מעסיק לעובדיו, בקשר לסכסוך עבודה, שעילתה "
         },
         {
+         "kind": "link",
+         "law": "2000416",
+         "section": "section-16",
          "runs": [
           {
            "text": "בסעיפים 16"
@@ -2031,7 +2051,7 @@
       },
       {
        "kind": "link",
-       "law": "2000459",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A1%D7%9B%D7%9E%D7%99%D7%9D_%D7%A7%D7%99%D7%91%D7%95%D7%A6%D7%99%D7%99%D7%9D",
        "runs": [
         {
          "text": "בחוק הסכמים קיבוציים"
@@ -2173,6 +2193,9 @@
        "text": "סמכויותיו ותפקידיו של הרשם וערעור על החלטותיו יהיו בהתאם "
       },
       {
+       "kind": "link",
+       "law": "2000140",
+       "section": "section-86",
        "runs": [
         {
          "text": "לסעיפים 86"
@@ -2183,6 +2206,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000140",
+       "section": "section-87",
        "runs": [
         {
          "text": "87"
@@ -2193,6 +2219,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000140",
+       "section": "section-88",
        "runs": [
         {
          "text": "88"
@@ -2203,6 +2232,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000140",
+       "section": "section-89",
        "runs": [
         {
          "text": "89"
@@ -2223,6 +2255,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000140",
+       "section": "section-91",
        "runs": [
         {
          "text": "91"
@@ -2233,6 +2268,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000140",
+       "section": "section-95",
        "runs": [
         {
          "text": "95"
@@ -2243,6 +2281,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000140",
+       "section": "section-96",
        "runs": [
         {
          "text": "96"
@@ -2253,6 +2294,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000140",
+       "section": "section-98",
        "runs": [
         {
          "text": "98"
@@ -2263,6 +2307,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000140",
+       "section": "section-99",
        "runs": [
         {
          "text": "99"
@@ -2273,6 +2320,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000140",
+       "section": "section-100",
        "runs": [
         {
          "text": "100"
@@ -2283,6 +2333,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000140",
+       "section": "section-101",
        "runs": [
         {
          "text": "101"
@@ -2293,6 +2346,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000140",
+       "section": "section-102",
        "runs": [
         {
          "text": "102"
@@ -2303,6 +2359,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000140",
+       "section": "section-103",
        "runs": [
         {
          "text": "103"
@@ -2313,6 +2372,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000140",
+       "section": "section-105א",
        "runs": [
         {
          "text": "105א"
@@ -2367,7 +2429,7 @@
       },
       {
        "kind": "link",
-       "law": "2000459",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A1%D7%9B%D7%9E%D7%99%D7%9D_%D7%A7%D7%99%D7%91%D7%95%D7%A6%D7%99%D7%99%D7%9D",
        "runs": [
         {
          "text": "בחוק הסכמים קיבוציים"
@@ -2787,6 +2849,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-26",
        "runs": [
         {
          "text": "ו-26(ב)"
@@ -2981,6 +3045,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000140",
+       "section": "section-82",
        "runs": [
         {
          "text": "82(ב)"
@@ -4536,7 +4603,7 @@
      "runs": [
       {
        "kind": "link",
-       "law": "2000459",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A1%D7%9B%D7%9E%D7%99%D7%9D_%D7%A7%D7%99%D7%91%D7%95%D7%A6%D7%99%D7%99%D7%9D",
        "runs": [
         {
          "text": "חוק הסכמים קיבוציים, תשי\"ז-1957"
@@ -4728,7 +4795,7 @@
       },
       {
        "kind": "link",
-       "law": "2000459",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A1%D7%9B%D7%9E%D7%99%D7%9D_%D7%A7%D7%99%D7%91%D7%95%D7%A6%D7%99%D7%99%D7%9D",
        "runs": [
         {
          "text": "חוק הסכמים קיבוציים, התשי\"ז-1957"
@@ -4868,6 +4935,9 @@
      "kind": "paragraph",
      "runs": [
       {
+       "kind": "link",
+       "law": "2000722",
+       "section": "section-24",
        "runs": [
         {
          "text": "סעיפים 24"
@@ -4878,6 +4948,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000722",
+       "section": "section-31",
        "runs": [
         {
          "text": "31"
@@ -4888,6 +4961,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000722",
+       "section": "section-32",
        "runs": [
         {
          "text": "32"
@@ -4898,6 +4974,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000722",
+       "section": "section-33",
        "runs": [
         {
          "text": "33"
@@ -4908,6 +4987,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000722",
+       "section": "section-35",
        "runs": [
         {
          "text": "35"
@@ -4918,6 +5000,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000722",
+       "section": "section-36",
        "runs": [
         {
          "text": "36"
@@ -5011,6 +5096,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-20",
        "runs": [
         {
          "text": "ו-20(א1)(1)"
@@ -5391,6 +5478,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-20",
        "runs": [
         {
          "text": "ו-20(ב)"

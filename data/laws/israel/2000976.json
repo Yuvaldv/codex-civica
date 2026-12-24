@@ -80,6 +80,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-3",
        "runs": [
         {
          "text": "ו-3"
@@ -852,6 +854,8 @@
          "text": ", אם אין בחוק, בהחלטה, או בהסכם האמורים "
         },
         {
+         "kind": "link",
+         "section": "section-9",
          "runs": [
           {
            "text": "באותה פסקה"
@@ -1116,6 +1120,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-20",
        "runs": [
         {
          "text": "ו-20"
@@ -1170,6 +1176,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-20",
        "runs": [
         {
          "text": "ו-20"
@@ -3366,6 +3374,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-39",
        "runs": [
         {
          "text": "ו-39"
@@ -3838,6 +3848,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-38",
        "runs": [
         {
          "text": "ו-38(8)"
@@ -4239,6 +4251,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-23",
        "runs": [
         {
          "text": "23"
@@ -4249,6 +4263,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-26",
        "runs": [
         {
          "text": "26"
@@ -4259,6 +4275,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-28",
        "runs": [
         {
          "text": "28"
@@ -4269,6 +4287,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-30",
        "runs": [
         {
          "text": "ו-30"

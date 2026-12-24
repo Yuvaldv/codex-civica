@@ -475,6 +475,9 @@
        ],
        [
         {
+         "kind": "link",
+         "law": "2000338",
+         "section": "section-16",
          "runs": [
           {
            "text": "סעיפים 16"

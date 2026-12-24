@@ -389,6 +389,9 @@
        "text": "הורים של ילד בגיל 6 ומעלה או של נער בגיל לימוד חובה חייבים, כל אחד מהם, לרשום את הילד או את הנער, כמפורט בסעיף-קטן (ב), במוסד חינוך או ברשות חינוך מקומית כאמור "
       },
       {
+       "kind": "link",
+       "law": "2000665",
+       "section": "section-20",
        "runs": [
         {
          "text": "בסעיפים 20"
@@ -1182,6 +1185,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-7",
          "runs": [
           {
            "text": "7"
@@ -1192,6 +1197,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-10",
          "runs": [
           {
            "text": "ו-10"
@@ -2730,6 +2737,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-5",
        "runs": [
         {
          "text": "ו-5(ב)"
@@ -2792,6 +2801,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "4(ו)"
@@ -2802,6 +2813,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-5",
        "runs": [
         {
          "text": "5(ב)"
@@ -2812,6 +2825,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-6",
        "runs": [
         {
          "text": "6(ג)"
@@ -2822,6 +2837,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "7(ב)"
@@ -2832,6 +2849,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-8",
        "runs": [
         {
          "text": "8"
@@ -2842,6 +2861,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-13",
        "runs": [
         {
          "text": "ו-13"

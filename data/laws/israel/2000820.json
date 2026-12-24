@@ -744,6 +744,8 @@
        "text": " - למעט לעניין קבלתה של הודעה, "
       },
       {
+       "kind": "link",
+       "section": "section-2",
        "runs": [
         {
          "text": "(ה), (ו), (ח) ו-(ט)"
@@ -754,6 +756,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-2ב",
        "runs": [
         {
          "text": "2ב"
@@ -764,6 +768,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-2ג",
        "runs": [
         {
          "text": "2ג"
@@ -774,6 +780,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-6",
        "runs": [
         {
          "text": "6"
@@ -784,6 +792,8 @@
        "text": " - לעניין פרסום דבר שיש בו כדי לגלות את זהותו של הקטין בעבירה שהעיד עליה, "
       },
       {
+       "kind": "link",
+       "section": "section-6א",
        "runs": [
         {
          "text": "6א"
@@ -794,6 +804,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-10א",
        "runs": [
         {
          "text": "ו-10א"
@@ -1952,6 +1964,9 @@
        "text": "הוראות "
       },
       {
+       "kind": "link",
+       "law": "2001122",
+       "section": "section-74",
        "runs": [
         {
          "text": "סעיפים 74"
@@ -3416,6 +3431,9 @@
        "text": "עבירה לפי "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-329",
        "runs": [
         {
          "text": "סעיפים 329(א)(1)"
@@ -3426,6 +3444,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-333",
        "runs": [
         {
          "text": "333"
@@ -3436,6 +3457,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-334",
        "runs": [
         {
          "text": "334"
@@ -3446,6 +3470,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-335",
        "runs": [
         {
          "text": "335"
@@ -3456,6 +3483,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-361",
        "runs": [
         {
          "text": "361"
@@ -3466,6 +3496,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-362",
        "runs": [
         {
          "text": "362"
@@ -3476,6 +3509,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-363",
        "runs": [
         {
          "text": "363"
@@ -3486,6 +3522,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-364",
        "runs": [
         {
          "text": "364"
@@ -3496,6 +3535,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-365",
        "runs": [
         {
          "text": "365"
@@ -3506,6 +3548,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-367",
        "runs": [
         {
          "text": "367"
@@ -3516,6 +3561,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-372",
        "runs": [
         {
          "text": "372"
@@ -3526,6 +3574,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-373",
        "runs": [
         {
          "text": "373"
@@ -3536,6 +3587,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-374",
        "runs": [
         {
          "text": "374"
@@ -3546,6 +3600,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-377",
        "runs": [
         {
          "text": "377"
@@ -3556,6 +3613,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-380",
        "runs": [
         {
          "text": "380"
@@ -3566,6 +3626,9 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-382",
        "runs": [
         {
          "text": "ו-382"
@@ -3671,6 +3734,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-305",
        "runs": [
         {
          "text": "305"
@@ -3691,6 +3757,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-372",
        "runs": [
         {
          "text": "372"
@@ -3701,6 +3770,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-373",
        "runs": [
         {
          "text": "373"

@@ -2290,6 +2290,8 @@
        "text": " או לפי "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7-%D7%99%D7%A1%D7%95%D7%93:_%D7%94%D7%9E%D7%9E%D7%A9%D7%9C%D7%94",
        "runs": [
         {
          "text": "סעיף 11(ב)"
@@ -2501,6 +2503,8 @@
      "number": "(ז)",
      "runs": [
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7-%D7%99%D7%A1%D7%95%D7%93:_%D7%94%D7%9E%D7%9E%D7%A9%D7%9C%D7%94",
        "runs": [
         {
          "text": "סעיף 22(ב)"
@@ -2814,6 +2818,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-9א",
        "runs": [
         {
          "text": "9א"
@@ -2824,6 +2830,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-34",
        "runs": [
         {
          "text": "34"
@@ -2834,6 +2842,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-44",
        "runs": [
         {
          "text": "44"

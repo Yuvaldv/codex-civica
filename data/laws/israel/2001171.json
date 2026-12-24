@@ -653,6 +653,9 @@
        "text": "לחקור כל אדם הקשור לעבירה כאמור או שעשויות להיות לו ידיעות הנוגעות לעבירה כאמור; על חקירה לפי פסקה זו יחולו הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000011",
+       "section": "section-2",
        "runs": [
         {
          "text": "סעיפים 2"
@@ -728,7 +731,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%9E%D7%A2%D7%A6%D7%A8_%D7%95%D7%97%D7%99%D7%A4%D7%95%D7%A9)",
+       "law": "2000952",
+       "section": "section-23",
        "runs": [
         {
          "text": "סעיף 23 לפקודת מעצר וחיפוש"
@@ -739,6 +743,9 @@
        "text": " ולבצעו; על חיפוש לפי פסקה זו יחולו הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000952",
+       "section": "section-24",
        "runs": [
         {
          "text": "סעיפים 24(א)(1)"
@@ -760,7 +767,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%9E%D7%A2%D7%A6%D7%A8_%D7%95%D7%97%D7%99%D7%A4%D7%95%D7%A9)",
+       "law": "2000952",
        "runs": [
         {
          "text": "ו־45 לפקודת מעצר וחיפוש"
@@ -1766,6 +1773,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-6",
        "runs": [
         {
          "text": "6"
@@ -2067,6 +2076,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-2א1",
        "runs": [
         {
          "text": "2א1"
@@ -2077,6 +2088,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-2ב",
        "runs": [
         {
          "text": "2ב(א)"
@@ -2368,6 +2381,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-2ב",
        "runs": [
         {
          "text": "2ב"
@@ -2378,6 +2393,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "ו-4"
@@ -2452,6 +2469,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-2ב",
        "runs": [
         {
          "text": "2ב"

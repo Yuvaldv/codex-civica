@@ -1054,6 +1054,9 @@
          "text": "מענק לנכה עבודה לפי "
         },
         {
+         "kind": "link",
+         "law": "2000198",
+         "section": "section-107",
          "runs": [
           {
            "text": "סעיפים 107"
@@ -1192,6 +1195,9 @@
        "text": "נוצרה זכאות למענק כאמור "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-107",
        "runs": [
         {
          "text": "בסעיף 107"
@@ -1289,6 +1295,9 @@
        "text": "לענין היוון קצבה כאמור "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-113",
        "runs": [
         {
          "text": "בסעיפים 113"
@@ -1299,6 +1308,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-333",
        "runs": [
         {
          "text": "333"
@@ -1852,6 +1864,8 @@
            "text": " "
           },
           {
+           "kind": "link",
+           "law": "2000944",
            "runs": [
             {
              "text": "ו-166 לפקודה"
@@ -1949,6 +1963,9 @@
          "text": "לענין פסקה (2), \"בעל שליטה\" ו\"קרוב\" - כמשמעותם "
         },
         {
+         "kind": "link",
+         "law": "2000944",
+         "section": "section-32",
          "runs": [
           {
            "text": "בסעיף 32(9) לפקודה"
@@ -2589,6 +2606,9 @@
        "text": ", לפי הענין, וזאת כל עוד התעריפים האמורים לא שונו לפי "
       },
       {
+       "kind": "link",
+       "law": "2000381",
+       "section": "section-112",
        "runs": [
         {
          "text": "סעיפים 112(א)"
@@ -3001,6 +3021,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-27א",
        "runs": [
         {
          "text": "27א"
@@ -3011,6 +3033,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-29",
        "runs": [
         {
          "text": "ו-29"
@@ -3227,6 +3251,9 @@
        "text": "הוראות "
       },
       {
+       "kind": "link",
+       "law": "2001353",
+       "section": "section-2",
        "runs": [
         {
          "text": "סעיפים 2(א)"
@@ -3237,6 +3264,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001353",
+       "section": "section-6ג",
        "runs": [
         {
          "text": "6ג(א)"
@@ -3504,6 +3534,9 @@
        "text": "הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-28ב",
        "runs": [
         {
          "text": "סעיפים 28ב"
@@ -3514,6 +3547,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-32",
        "runs": [
         {
          "text": "32"
@@ -3524,6 +3560,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-33",
        "runs": [
         {
          "text": "33"
@@ -3534,6 +3573,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-68",
        "runs": [
         {
          "text": "68"
@@ -3544,6 +3586,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-337",
        "runs": [
         {
          "text": "337"
@@ -3594,6 +3639,9 @@
      "number": "(ג)",
      "runs": [
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-338",
        "runs": [
         {
          "text": "סעיפים 338"
@@ -3625,6 +3673,9 @@
        "text": "הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-161",
        "runs": [
         {
          "text": "סעיפים 161"
@@ -3635,6 +3686,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-162",
        "runs": [
         {
          "text": "162"
@@ -3758,6 +3812,9 @@
        "text": "הוראות "
       },
       {
+       "kind": "link",
+       "law": "2001353",
+       "section": "section-2",
        "runs": [
         {
          "text": "סעיפים 2(א)"
@@ -3768,6 +3825,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001353",
+       "section": "section-6ג",
        "runs": [
         {
          "text": "6ג(א)"

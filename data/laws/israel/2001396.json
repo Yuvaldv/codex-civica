@@ -373,6 +373,9 @@
        "text": " ושאינו בשירות סדיר, יימנה עם מערך המילואים, אלא אם כן קיבל פטור משירות ביטחון לפי הוראות "
       },
       {
+       "kind": "link",
+       "law": "2001386",
+       "section": "section-36",
        "runs": [
         {
          "text": "סעיפים 36"
@@ -871,6 +874,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "ו-7"
@@ -963,6 +968,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "ו-7"
@@ -2206,6 +2213,9 @@
          "text": "; על ניכוי המס המיוחד יחולו הוראות לפי "
         },
         {
+         "kind": "link",
+         "law": "2000944",
+         "section": "section-164",
          "runs": [
           {
            "text": "סעיף 164 לפקודה"
@@ -2259,6 +2269,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-19",
        "runs": [
         {
          "text": "ו-19"
@@ -2508,6 +2520,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-15",
        "runs": [
         {
          "text": "15"
@@ -2518,6 +2532,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-17",
        "runs": [
         {
          "text": "ו-17"
@@ -2569,6 +2585,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-8",
        "runs": [
         {
          "text": "8(א)"
@@ -2579,6 +2597,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-9",
        "runs": [
         {
          "text": "9"
@@ -2691,6 +2711,9 @@
      "number": "(ב)",
      "runs": [
       {
+       "kind": "link",
+       "law": "2001386",
+       "section": "section-49",
        "runs": [
         {
          "text": "סעיפים 49"
@@ -2822,6 +2845,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-19",
        "runs": [
         {
          "text": "ו-19"

@@ -1102,6 +1102,9 @@
        "text": " אשר מידע העוסק בהם באופן בלעדי אינו ידיעה סודית לעניין בעל זיכיון המשנה, תחשב ידיעה סודית לעניין "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-113",
        "runs": [
         {
          "text": "סעיפים 113"
@@ -1574,6 +1577,8 @@
          "text": ", למעט "
         },
         {
+         "kind": "link",
+         "section": "section-11",
          "runs": [
           {
            "text": "פסקאות (8), (9) ו־(12) שבו"
@@ -2619,6 +2624,9 @@
        "text": "הוראות "
       },
       {
+       "kind": "link",
+       "law": "2001205",
+       "section": "section-8",
        "runs": [
         {
          "text": "סעיפים 8"
@@ -2629,6 +2637,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001205",
+       "section": "section-10",
        "runs": [
         {
          "text": "10"
@@ -2639,6 +2650,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001205",
+       "section": "section-13",
        "runs": [
         {
          "text": "13"
@@ -2649,6 +2663,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001205",
+       "section": "section-14",
        "runs": [
         {
          "text": "14"
@@ -2659,6 +2676,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001205",
+       "section": "section-16",
        "runs": [
         {
          "text": "16"
@@ -2669,6 +2689,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001205",
+       "section": "section-19",
        "runs": [
         {
          "text": "19"
@@ -2679,6 +2702,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001205",
+       "section": "section-21",
        "runs": [
         {
          "text": "21"
@@ -2689,6 +2715,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001205",
+       "section": "section-22",
        "runs": [
         {
          "text": "22"
@@ -2699,6 +2728,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001205",
+       "section": "section-24",
        "runs": [
         {
          "text": "24"
@@ -2709,6 +2741,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001205",
+       "section": "section-29",
        "runs": [
         {
          "text": "29"
@@ -2719,6 +2754,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001205",
+       "section": "section-32",
        "runs": [
         {
          "text": "32(ב)"
@@ -2729,6 +2767,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001205",
+       "section": "section-33",
        "runs": [
         {
          "text": "33"
@@ -2924,6 +2965,9 @@
        "text": "אין בהוראות "
       },
       {
+       "kind": "link",
+       "law": "2001205",
+       "section": "section-8",
        "runs": [
         {
          "text": "סעיפים 8"
@@ -2934,6 +2978,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001205",
+       "section": "section-24",
        "runs": [
         {
          "text": "24"
@@ -3369,6 +3416,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-22",
        "runs": [
         {
          "text": "22"
@@ -3660,6 +3709,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-25",
          "runs": [
           {
            "text": "25"
@@ -3670,6 +3721,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-31",
          "runs": [
           {
            "text": "31"

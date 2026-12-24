@@ -275,6 +275,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000894",
+       "section": "section-55ב",
        "runs": [
         {
          "text": "55ב"
@@ -1455,6 +1458,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-9",
          "runs": [
           {
            "text": "9(א)(2)"
@@ -1465,6 +1470,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-10",
          "runs": [
           {
            "text": "10"
@@ -1485,6 +1492,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-12",
          "runs": [
           {
            "text": "12"
@@ -1495,6 +1504,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-23",
          "runs": [
           {
            "text": "23"
@@ -1505,6 +1516,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-25",
          "runs": [
           {
            "text": "ו-25"

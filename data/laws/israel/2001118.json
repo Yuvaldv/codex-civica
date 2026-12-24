@@ -869,6 +869,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-9",
        "runs": [
         {
          "text": "ו-9"
@@ -1365,6 +1367,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-57",
        "runs": [
         {
          "text": "ו-57"
@@ -1387,6 +1391,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-17",
        "runs": [
         {
          "text": "17"
@@ -1397,6 +1403,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-21",
        "runs": [
         {
          "text": "21"
@@ -1407,6 +1415,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-47",
        "runs": [
         {
          "text": "47"
@@ -1417,6 +1427,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-52",
        "runs": [
         {
          "text": "52"
@@ -1427,6 +1439,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-53",
        "runs": [
         {
          "text": "53"
@@ -1437,6 +1451,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-62",
        "runs": [
         {
          "text": "62"
@@ -1447,6 +1463,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-62א",
        "runs": [
         {
          "text": "ו-62א"
@@ -1763,6 +1781,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-35",
        "runs": [
         {
          "text": "ו-35"
@@ -2587,6 +2607,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-21",
        "runs": [
         {
          "text": "ו-21"
@@ -2896,6 +2918,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001219",
+       "section": "section-13",
        "runs": [
         {
          "text": "13"
@@ -3184,6 +3209,9 @@
          "text": "עבירה לפי "
         },
         {
+         "kind": "link",
+         "law": "2000479",
+         "section": "section-257",
          "runs": [
           {
            "text": "סעיף 257"
@@ -3194,6 +3222,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000479",
+         "section": "section-258",
          "runs": [
           {
            "text": "258"
@@ -3247,6 +3278,9 @@
          "text": "עבירה לפי "
         },
         {
+         "kind": "link",
+         "law": "2000974",
+         "section": "section-2",
          "runs": [
           {
            "text": "סעיף 2"
@@ -3257,6 +3291,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000974",
+         "section": "section-3",
          "runs": [
           {
            "text": "3"
@@ -3465,6 +3502,9 @@
        "text": "אין בהוראות סעיף זה כדי לפגוע "
       },
       {
+       "kind": "link",
+       "law": "2000435",
+       "section": "section-10ז",
        "runs": [
         {
          "text": "בסעיף 10ז(ב) לחוק הנוער"
@@ -3596,6 +3636,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-48",
          "runs": [
           {
            "text": "ו-48(א)"
@@ -3606,6 +3648,8 @@
          "text": " למעט "
         },
         {
+         "kind": "link",
+         "section": "section-48",
          "runs": [
           {
            "text": "פסקה (1) המובאת בו"
@@ -3680,6 +3724,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-55",
        "runs": [
         {
          "text": "ו-55"
@@ -4037,6 +4083,8 @@
        "text": "; בסעיף זה, \"בית המשפט\" - בית המשפט שהורה על מעצרו של הנאשם בפיקוח אלקטרוני, ולעניין קטין - בית משפט לנוער או שופט נוער, כהגדרתם "
       },
       {
+       "kind": "link",
+       "law": "2000435",
        "runs": [
         {
          "text": "בחוק הנוער"
@@ -5099,6 +5147,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-35",
        "runs": [
         {
          "text": "ו-35"
@@ -5741,6 +5791,9 @@
        "number": "(2)",
        "runs": [
         {
+         "kind": "link",
+         "law": "2001267",
+         "section": "section-58",
          "runs": [
           {
            "text": "תקנות 58"
@@ -5751,6 +5804,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2001267",
+         "section": "section-59",
          "runs": [
           {
            "text": "59"
@@ -5761,6 +5817,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2001267",
+         "section": "section-62",
          "runs": [
           {
            "text": "62"
@@ -6179,6 +6238,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-35",
        "runs": [
         {
          "text": "ו-35"
@@ -6299,6 +6360,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-33",
        "runs": [
         {
          "text": "ו-33"
@@ -6619,6 +6682,9 @@
        "text": " יחולו החובות החלות על שוטר המבצע מעצר לפי חוק זה, וכן יחולו על המעצר "
       },
       {
+       "kind": "link",
+       "law": "2000952",
+       "section": "section-44",
        "runs": [
         {
          "text": "סעיפים 44"
@@ -7028,6 +7094,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-427",
        "runs": [
         {
          "text": "427"
@@ -7989,6 +8058,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-52",
        "runs": [
         {
          "text": "52"
@@ -7999,6 +8070,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-53",
        "runs": [
         {
          "text": "53"
@@ -8009,6 +8082,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-58",
        "runs": [
         {
          "text": "ו-58"
@@ -8416,6 +8491,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-53",
        "runs": [
         {
          "text": "ו-53"

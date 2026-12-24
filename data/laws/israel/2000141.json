@@ -1774,6 +1774,9 @@
        "text": "החלטה של השר לשירותי דת לפי "
       },
       {
+       "kind": "link",
+       "law": "2001411",
+       "section": "section-2",
        "runs": [
         {
          "text": "סעיפים 2"
@@ -2579,6 +2582,9 @@
        "text": "החלטה של רשות לפי "
       },
       {
+       "kind": "link",
+       "law": "2001131",
+       "section": "section-7",
        "runs": [
         {
          "text": "סעיפים 7"
@@ -2986,6 +2992,9 @@
        "text": "החלטה של המנהל לפי "
       },
       {
+       "kind": "link",
+       "law": "2001133",
+       "section": "section-2",
        "runs": [
         {
          "text": "סעיפים 2"
@@ -3949,6 +3958,9 @@
        "text": "החלטה לפי "
       },
       {
+       "kind": "link",
+       "law": "2000640",
+       "section": "section-7",
        "runs": [
         {
          "text": "סעיפים 7"
@@ -3959,6 +3971,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000640",
+       "section": "section-8",
        "runs": [
         {
          "text": "8"
@@ -4140,6 +4155,9 @@
        "text": ", החלטה של הנציב לפי "
       },
       {
+       "kind": "link",
+       "law": "2001218",
+       "section": "section-19יג",
        "runs": [
         {
          "text": "סעיף 19יג"
@@ -4150,6 +4168,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001218",
+       "section": "section-19יג1",
        "runs": [
         {
          "text": "19יג1"
@@ -4160,6 +4181,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001218",
+       "section": "section-19יד1",
        "runs": [
         {
          "text": "19יד1"
@@ -4170,6 +4194,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001218",
+       "section": "section-19כט1",
        "runs": [
         {
          "text": "19כט1"
@@ -4180,6 +4207,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001218",
+       "section": "section-19מג",
        "runs": [
         {
          "text": "ו-19מג"
@@ -5098,6 +5128,9 @@
        "text": "החלטה של רשות לפי "
       },
       {
+       "kind": "link",
+       "law": "2001099",
+       "section": "section-18",
        "runs": [
         {
          "text": "סעיפים 18(ב)"
@@ -5108,6 +5141,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001099",
+       "section": "section-21",
        "runs": [
         {
          "text": "21"
@@ -5118,6 +5154,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001099",
+       "section": "section-30",
        "runs": [
         {
          "text": "30(ג)"
@@ -6047,6 +6086,9 @@
        "text": "החלטה לפי "
       },
       {
+       "kind": "link",
+       "law": "2001392",
+       "section": "section-73",
        "runs": [
         {
          "text": "סעיפים 73"
@@ -6194,6 +6236,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000846",
+       "section": "section-7",
        "runs": [
         {
          "text": "7"
@@ -6204,6 +6249,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000846",
+       "section": "section-9",
        "runs": [
         {
          "text": "9"
@@ -6467,6 +6515,9 @@
        "text": "החלטה של רשות לפי "
       },
       {
+       "kind": "link",
+       "law": "2000280",
+       "section": "section-2",
        "runs": [
         {
          "text": "סעיפים 2"
@@ -6477,6 +6528,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000280",
+       "section": "section-3",
        "runs": [
         {
          "text": "3"
@@ -6571,6 +6625,9 @@
      "number": "(1)",
      "runs": [
       {
+       "kind": "link",
+       "law": "2000464",
+       "section": "section-10ב",
        "runs": [
         {
          "text": "סעיפים 10ב"
@@ -7072,6 +7129,9 @@
        "text": "קידום התחרות בענפי המזון והפארם - החלטת הממונה על התחרות לפי "
       },
       {
+       "kind": "link",
+       "law": "2001381",
+       "section": "section-7",
        "runs": [
         {
          "text": "סעיפים 7(ב)"
@@ -7823,6 +7883,9 @@
        "text": "החלטות המועצה המאסדרת לפי "
       },
       {
+       "kind": "link",
+       "law": "2165189",
+       "section": "section-8ז",
        "runs": [
         {
          "text": "סעיפים 8ז(ו)"
@@ -7914,6 +7977,9 @@
        "text": ", כפי שהוחלו "
       },
       {
+       "kind": "link",
+       "law": "2230588",
+       "section": "section-12",
        "runs": [
         {
          "text": "בסעיף 12 לחוק להפחתת שכר בשירות הציבורי"
@@ -7924,6 +7990,9 @@
        "text": ", למעט "
       },
       {
+       "kind": "link",
+       "law": "2000697",
+       "section": "section-29א",
        "runs": [
         {
          "text": "סעיפים 29א"
@@ -8038,6 +8107,9 @@
        "text": "ערעור לפי "
       },
       {
+       "kind": "link",
+       "law": "2000933",
+       "section": "section-14ו",
        "runs": [
         {
          "text": "סעיף 14ו"
@@ -8191,6 +8263,8 @@
        "text": "ערעור לפי "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
        "runs": [
         {
          "text": "סעיפים 198(ז)"
@@ -8440,6 +8514,9 @@
        "text": "ערעור לפי "
       },
       {
+       "kind": "link",
+       "law": "2000324",
+       "section": "section-13כא",
        "runs": [
         {
          "text": "סעיפים 13כא"
@@ -8450,6 +8527,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000324",
+       "section": "section-13לא",
        "runs": [
         {
          "text": "13לא"
@@ -8603,6 +8683,9 @@
        "text": "ערעור לפי "
       },
       {
+       "kind": "link",
+       "law": "2000983",
+       "section": "section-3",
        "runs": [
         {
          "text": "סעיפים 3(ו)"
@@ -8613,6 +8696,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000983",
+       "section": "section-4",
        "runs": [
         {
          "text": "4"
@@ -8787,6 +8873,9 @@
        "text": "ערעור לפי "
       },
       {
+       "kind": "link",
+       "law": "2000312",
+       "section": "section-7",
        "runs": [
         {
          "text": "סעיפים 7(ה)"
@@ -8935,6 +9024,9 @@
        "text": "ערעור לפי "
       },
       {
+       "kind": "link",
+       "law": "2000568",
+       "section": "section-38",
        "runs": [
         {
          "text": "סעיפים 38(ו)"
@@ -9272,6 +9364,9 @@
        "text": "ערעור לפי "
       },
       {
+       "kind": "link",
+       "law": "2165189",
+       "section": "section-69",
        "runs": [
         {
          "text": "סעיף 69(ג)"
@@ -9535,6 +9630,8 @@
        "text": "החלטה שעניינה עבירות ועונשין, ובכלל זה החלטה לפי "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%A2%D7%A8%D7%99%D7%9D,_%D7%9B%D7%A4%D7%A8%D7%99%D7%9D_%D7%95%D7%91%D7%A0%D7%99%D7%A0%D7%99%D7%9D",
        "runs": [
         {
          "text": "סעיף 37ב לחוק תכנון ערים"
@@ -9554,6 +9651,8 @@
        "text": "החלטה שעניינה תכנית תכנון אזורית או תכנית תכנון מתארית כמשמעותן "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%A2%D7%A8%D7%99%D7%9D,_%D7%9B%D7%A4%D7%A8%D7%99%D7%9D_%D7%95%D7%91%D7%A0%D7%99%D7%A0%D7%99%D7%9D",
        "runs": [
         {
          "text": "בפרק שלישי לחוק תכנון ערים"
@@ -9573,6 +9672,8 @@
        "text": "החלטה של מפקד כוחות צבא הגנה לישראל באזור, למעט החלטה לפי "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%A2%D7%A8%D7%99%D7%9D,_%D7%9B%D7%A4%D7%A8%D7%99%D7%9D_%D7%95%D7%91%D7%A0%D7%99%D7%A0%D7%99%D7%9D",
        "runs": [
         {
          "text": "סעיף 38 לחוק תכנון ערים"
@@ -9621,6 +9722,8 @@
        "text": "; לעניין זה, \"מועצת התכנון העליונה\" - המועצה כהגדרתה "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%A2%D7%A8%D7%99%D7%9D,_%D7%9B%D7%A4%D7%A8%D7%99%D7%9D_%D7%95%D7%91%D7%A0%D7%99%D7%A0%D7%99%D7%9D",
        "runs": [
         {
          "text": "בסעיף 2 לחוק תכנון ערים"

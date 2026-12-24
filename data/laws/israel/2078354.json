@@ -910,6 +910,8 @@
        "text": "הממונה כהגדרתו "
       },
       {
+       "kind": "link",
+       "law": "2000505",
        "runs": [
         {
          "text": "בחוק הפיקוח על קופות גמל"
@@ -1621,6 +1623,9 @@
        "text": "על אף הוראות סעיף קטן (א) והוראות "
       },
       {
+       "kind": "link",
+       "law": "2000204",
+       "section": "section-21",
        "runs": [
         {
          "text": "סעיפים 21"
@@ -1742,7 +1747,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D_%D7%A4%D7%99%D7%A0%D7%A0%D7%A1%D7%99%D7%99%D7%9D_(%D7%91%D7%99%D7%98%D7%95%D7%97)",
+         "law": "2000503",
          "runs": [
           {
            "text": "בחוק הפיקוח על הביטוח"
@@ -1762,6 +1767,8 @@
          "text": "חברה מנהלת כהגדרתה "
         },
         {
+         "kind": "link",
+         "law": "2000505",
          "runs": [
           {
            "text": "בחוק הפיקוח על קופות גמל"
@@ -1947,6 +1954,9 @@
              "text": "עבירה לפי "
             },
             {
+             "kind": "link",
+             "law": "2000084",
+             "section": "section-3",
              "runs": [
               {
                "text": "סעיף 3"
@@ -2066,6 +2076,9 @@
              "text": "עבירה לפי "
             },
             {
+             "kind": "link",
+             "law": "2000479",
+             "section": "section-415",
              "runs": [
               {
                "text": "סעיפים 415"
@@ -2086,6 +2099,9 @@
              "text": ", "
             },
             {
+             "kind": "link",
+             "law": "2000479",
+             "section": "section-422",
              "runs": [
               {
                "text": "422"
@@ -2096,6 +2112,9 @@
              "text": ", "
             },
             {
+             "kind": "link",
+             "law": "2000479",
+             "section": "section-423",
              "runs": [
               {
                "text": "423"
@@ -2591,6 +2610,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-37",
        "runs": [
         {
          "text": "ו-37"
@@ -4028,6 +4049,9 @@
          "text": "אישור פעולות או עסקאות הטעונות אישור של האסיפה הכללית לפי הוראות "
         },
         {
+         "kind": "link",
+         "law": "2000289",
+         "section": "section-255",
          "runs": [
           {
            "text": "סעיפים 255"
@@ -5298,7 +5322,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%9E%D7%A2%D7%A6%D7%A8_%D7%95%D7%97%D7%99%D7%A4%D7%95%D7%A9)",
+       "law": "2000952",
        "runs": [
         {
          "text": "בפקודת מעצר וחיפוש"
@@ -5402,6 +5426,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-66",
        "runs": [
         {
          "text": "ו-66"
@@ -5461,6 +5487,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-66",
          "runs": [
           {
            "text": "ו-66"
@@ -5552,7 +5580,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%A1%D7%93%D7%A8_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_(%D7%9E%D7%A2%D7%A6%D7%A8_%D7%95%D7%97%D7%99%D7%A4%D7%95%D7%A9)",
+       "law": "2000952",
        "runs": [
         {
          "text": "הפרק הרביעי לפקודת מעצר וחיפוש"
@@ -5686,6 +5714,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-66",
        "runs": [
         {
          "text": "ו-66"
@@ -7571,6 +7601,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-70",
        "runs": [
         {
          "text": "ו-70"
@@ -9121,6 +9153,9 @@
          "text": "מצא המפקח כי מוסד לגמילות חסדים פועל בניגוד "
         },
         {
+         "kind": "link",
+         "law": "2000204",
+         "section": "section-21",
          "runs": [
           {
            "text": "לסעיפים 21"
@@ -9267,6 +9302,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-87",
        "runs": [
         {
          "text": "ו-87(א)"
@@ -9580,6 +9617,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-104",
          "runs": [
           {
            "text": "104"
@@ -9590,6 +9629,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-106",
          "runs": [
           {
            "text": "ו-106"
@@ -9621,6 +9662,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-108",
          "runs": [
           {
            "text": "ו-108"

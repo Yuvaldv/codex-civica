@@ -690,6 +690,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-5",
        "runs": [
         {
          "text": "5"
@@ -700,6 +702,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-6",
        "runs": [
         {
          "text": "6(2)"
@@ -710,6 +714,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "7"
@@ -730,6 +736,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-15",
        "runs": [
         {
          "text": "ו-15(א)(2)"
@@ -974,6 +982,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-6",
        "runs": [
         {
          "text": "6(1)"
@@ -984,6 +994,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "7(א)(1)"
@@ -994,6 +1006,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-9",
        "runs": [
         {
          "text": "ו-9"
@@ -1035,6 +1049,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-6",
        "runs": [
         {
          "text": "6(2)"
@@ -1045,6 +1061,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "7(א)(2)"
@@ -1055,6 +1073,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-9",
        "runs": [
         {
          "text": "ו-9"
@@ -1406,6 +1426,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "7"
@@ -1416,6 +1438,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-9",
        "runs": [
         {
          "text": "9"
@@ -1426,6 +1450,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-14",
        "runs": [
         {
          "text": "ו-14"

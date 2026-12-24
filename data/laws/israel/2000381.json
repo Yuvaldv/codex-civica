@@ -1445,6 +1445,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-20ג",
        "runs": [
         {
          "text": "ו-20ג"
@@ -4549,6 +4551,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-112",
        "runs": [
         {
          "text": "ו-112"
@@ -5963,6 +5967,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-44ה",
        "runs": [
         {
          "text": "ו-44ה"
@@ -6134,6 +6140,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-113",
        "runs": [
         {
          "text": "ו-113(ב)"
@@ -6751,6 +6759,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-112",
          "runs": [
           {
            "text": "ו-112"
@@ -7651,6 +7661,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-85",
        "runs": [
         {
          "text": "ו-85"
@@ -8219,6 +8231,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-75",
        "runs": [
         {
          "text": "ו-75"
@@ -9547,6 +9561,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-105",
        "runs": [
         {
          "text": "ו-105"
@@ -9590,6 +9606,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-105",
        "runs": [
         {
          "text": "ו-105"
@@ -11565,6 +11583,9 @@
        "text": "מנהל הרשות הממשלתית מורשה, יחד עם חשב הרשות הממשלתית, לייצג את הממשלה בעסקאות כאמור "
       },
       {
+       "kind": "link",
+       "law": "2001109",
+       "section": "section-4",
        "runs": [
         {
          "text": "בסעיפים 4"
@@ -15232,6 +15253,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-150כב",
        "runs": [
         {
          "text": "ו-150כב"
@@ -15284,6 +15307,9 @@
          "text": "בלי לגרוע מהוראות "
         },
         {
+         "kind": "link",
+         "law": "2001394",
+         "section": "section-17",
          "runs": [
           {
            "text": "סעיף 17 לחוק המשמעת"
@@ -15312,6 +15338,8 @@
          "text": "הליך משמעתי לפי סעיף קטן זה ייעשה בהתאם להוראות הקבועות "
         },
         {
+         "kind": "link",
+         "law": "2001394",
          "runs": [
           {
            "text": "בפרק השישי של חוק המשמעת"
@@ -15370,6 +15398,9 @@
          "text": "דן יחיד יודיע לתובע כמשמעותו "
         },
         {
+         "kind": "link",
+         "law": "2001394",
+         "section": "section-14",
          "runs": [
           {
            "text": "בסעיף 14 לחוק המשמעת"
@@ -15389,6 +15420,8 @@
          "text": "אין בהוראות סעיף קטן זה או בנקיטת אמצעי משמעת לפיו כדי למנוע העמדה לדין משמעתי של עובד שסעיף קטן זה חל עליו לפי "
         },
         {
+         "kind": "link",
+         "law": "2001394",
          "runs": [
           {
            "text": "חוק המשמעת"
@@ -15399,6 +15432,8 @@
          "text": ", ובלבד שאם הועמד לדין כאמור, יבוטלו אמצעי המשמעת שהוטלו עליו לפי סעיף קטן זה; הוראות "
         },
         {
+         "kind": "link",
+         "law": "2001394",
          "runs": [
           {
            "text": "חוק המשמעת"
@@ -15690,6 +15725,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-9א",
          "runs": [
           {
            "text": "9א"
@@ -15700,6 +15737,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-15",
          "runs": [
           {
            "text": "15"
@@ -15710,6 +15749,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-21",
          "runs": [
           {
            "text": "ו-21"
@@ -15762,6 +15803,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-85",
          "runs": [
           {
            "text": "85"
@@ -15772,6 +15815,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-96",
          "runs": [
           {
            "text": "96"
@@ -15782,6 +15827,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-110",
          "runs": [
           {
            "text": "110"
@@ -15792,6 +15839,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-114",
          "runs": [
           {
            "text": "114(א)"
@@ -15802,6 +15851,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-122",
          "runs": [
           {
            "text": "ו-122"
@@ -16452,6 +16503,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-112",
        "runs": [
         {
          "text": "ו-112"

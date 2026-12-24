@@ -1090,6 +1090,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-5ב",
        "runs": [
         {
          "text": "ו-5ב"
@@ -1121,6 +1123,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-5ב",
        "runs": [
         {
          "text": "ו-5ב"
@@ -1140,6 +1144,8 @@
          "text": "אופי המשרה או התפקיד שמילא הפורש ברשות ושבשלהם מוחלים עליו הגבלות או איסורים בהתאם להוראות לפי "
         },
         {
+         "kind": "link",
+         "section": "section-5א",
          "runs": [
           {
            "text": "אותם סעיפים"
@@ -2249,6 +2255,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-5א",
        "runs": [
         {
          "text": "5א(א)"
@@ -2259,6 +2267,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-5ב",
        "runs": [
         {
          "text": "5ב(א)"
@@ -2269,6 +2279,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-5ד",
        "runs": [
         {
          "text": "5ד(א)"
@@ -2279,6 +2291,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-17",
        "runs": [
         {
          "text": "ו-17"

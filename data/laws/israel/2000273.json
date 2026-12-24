@@ -705,6 +705,9 @@
      "number": "(א)",
      "runs": [
       {
+       "kind": "link",
+       "law": "2000193",
+       "section": "section-1",
        "runs": [
         {
          "text": "סעיפים 1"
@@ -715,6 +718,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000193",
+       "section": "section-2",
        "runs": [
         {
          "text": "2"
@@ -735,6 +741,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000193",
+       "section": "section-12",
        "runs": [
         {
          "text": "12"
@@ -745,6 +754,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000193",
+       "section": "section-12א",
        "runs": [
         {
          "text": "12א"
@@ -755,6 +767,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000193",
+       "section": "section-14א",
        "runs": [
         {
          "text": "14א(ב)(1)"
@@ -765,6 +780,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000193",
+       "section": "section-15",
        "runs": [
         {
          "text": "15"
@@ -775,6 +793,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000193",
+       "section": "section-23",
        "runs": [
         {
          "text": "23"
@@ -785,6 +806,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000193",
+       "section": "section-30א",
        "runs": [
         {
          "text": "30א"
@@ -795,6 +819,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000193",
+       "section": "section-31",
        "runs": [
         {
          "text": "31"
@@ -1420,6 +1447,9 @@
          "text": "יראו הכנסה ככוללת גם הכנסה המחושבת לפי "
         },
         {
+         "kind": "link",
+         "law": "2000193",
+         "section": "section-12א",
          "runs": [
           {
            "text": "סעיפים 12א"
@@ -1589,6 +1619,9 @@
      "number": "(א)",
      "runs": [
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-1",
        "runs": [
         {
          "text": "סעיפים 1"
@@ -1599,6 +1632,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-2א",
        "runs": [
         {
          "text": "2א"
@@ -1609,6 +1645,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-18",
        "runs": [
         {
          "text": "18"
@@ -1619,6 +1658,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-23א",
        "runs": [
         {
          "text": "23א"
@@ -1629,6 +1671,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-74",
        "runs": [
         {
          "text": "74"
@@ -1649,6 +1694,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-247",
        "runs": [
         {
          "text": "247"
@@ -1659,6 +1707,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-307",
        "runs": [
         {
          "text": "307"
@@ -1669,6 +1720,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-310",
        "runs": [
         {
          "text": "310"
@@ -1679,6 +1733,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-378",
        "runs": [
         {
          "text": "378"
@@ -1804,6 +1861,9 @@
      "number": "(ד)",
      "runs": [
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-107",
        "runs": [
         {
          "text": "סעיפים 107"
@@ -1814,6 +1874,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-195",
        "runs": [
         {
          "text": "195"
@@ -1824,6 +1887,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-214",
        "runs": [
         {
          "text": "214"
@@ -1865,6 +1931,9 @@
        "text": "תחילתם של "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-174",
        "runs": [
         {
          "text": "סעיף 174"
@@ -2338,6 +2407,9 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "law": "2001138",
+       "section": "section-2",
        "runs": [
         {
          "text": "וסעיפים 2(א)(2)"
@@ -2348,6 +2420,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001138",
+       "section": "section-3א",
        "runs": [
         {
          "text": "3א"
@@ -2389,6 +2464,9 @@
        "text": "תחילתם של "
       },
       {
+       "kind": "link",
+       "law": "2001138",
+       "section": "section-1ט",
        "runs": [
         {
          "text": "סעיף 1ט"
@@ -2409,6 +2487,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001138",
+       "section": "section-2",
        "runs": [
         {
          "text": "סעיף 2(ב)"
@@ -2999,6 +3080,9 @@
        "text": "תחילתם של "
       },
       {
+       "kind": "link",
+       "law": "2000324",
+       "section": "section-2",
        "runs": [
         {
          "text": "סעיפים 2"
@@ -3009,6 +3093,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000324",
+       "section": "section-12ג",
        "runs": [
         {
          "text": "12ג"
@@ -3986,6 +4073,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-47",
        "runs": [
         {
          "text": "ו-47"

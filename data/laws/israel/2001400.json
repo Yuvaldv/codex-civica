@@ -669,6 +669,9 @@
        "text": "\"שירות חובה\" - שירות צבאי שלא לפי התחייבות לשירות קבע, למעט שירות מילואים לפי "
       },
       {
+       "kind": "link",
+       "law": "2001396",
+       "section": "section-6",
        "runs": [
         {
          "text": "סעיפים 6"
@@ -2737,6 +2740,8 @@
        "text": ", 23(ד) ו-(ה), "
       },
       {
+       "kind": "link",
+       "section": "section-23א",
        "runs": [
         {
          "text": "23א"
@@ -2747,6 +2752,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-28",
        "runs": [
         {
          "text": "28"
@@ -2757,6 +2764,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-29",
        "runs": [
         {
          "text": "29"
@@ -2777,6 +2786,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-54",
        "runs": [
         {
          "text": "54"
@@ -2787,6 +2798,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-55",
        "runs": [
         {
          "text": "55"
@@ -2797,6 +2810,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-61",
        "runs": [
         {
          "text": "61"
@@ -2839,6 +2854,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-19",
        "runs": [
         {
          "text": "19"
@@ -2849,6 +2866,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-32",
        "runs": [
         {
          "text": "32"
@@ -2859,6 +2878,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-35",
        "runs": [
         {
          "text": "35"
@@ -2869,6 +2890,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-42א",
        "runs": [
         {
          "text": "42א"
@@ -2879,6 +2902,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-43",
        "runs": [
         {
          "text": "43"
@@ -2889,6 +2914,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-47",
        "runs": [
         {
          "text": "47"
@@ -2899,6 +2926,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-53",
        "runs": [
         {
          "text": "53"
@@ -3236,6 +3265,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-12א",
          "runs": [
           {
            "text": "12א"
@@ -3265,6 +3296,8 @@
          "text": "מי שפוטר משירות קבע מחמת נכות כמשמעותה "
         },
         {
+         "kind": "link",
+         "law": "2000439",
          "runs": [
           {
            "text": "בחוק הנכים"
@@ -3285,7 +3318,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%91%D7%98%D7%97%D7%95%D7%9F",
+         "law": "2001386",
+         "section": "section-51",
          "runs": [
           {
            "text": "סעיף 51 לחוק שירות בטחון"
@@ -3481,7 +3515,8 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%91%D7%98%D7%97%D7%95%D7%9F",
+       "law": "2001386",
+       "section": "section-5",
        "runs": [
         {
          "text": "סעיף 5(ב) לחוק שירות בטחון"
@@ -3820,6 +3855,8 @@
        "text": "הזכאי לקיצבת פרישה בשל פיטוריו מחמת נכות, כמשמעותה "
       },
       {
+       "kind": "link",
+       "law": "2000439",
        "runs": [
         {
          "text": "בחוק הנכים"
@@ -3849,6 +3886,8 @@
          "text": " - גם מלוא התגמולים והזכויות לפי "
         },
         {
+         "kind": "link",
+         "law": "2000439",
          "runs": [
           {
            "text": "חוק הנכים"
@@ -3876,6 +3915,8 @@
          "text": "ובלבד שלגבי זכאי כאמור שדרגת נכותו היא ששים אחוזים או יותר, קיצבתו ביחד עם התגמולים המגיעים לו לפי "
         },
         {
+         "kind": "link",
+         "law": "2000439",
          "runs": [
           {
            "text": "חוק הנכים"
@@ -3943,6 +3984,8 @@
          "text": "תופחת קצבת הפרישה המגיעה לזכאי לקצבת פרישה (בסעיף זה - הקצבה המלאה) בסכום השווה למכפלת הקצבה המלאה בשיעור הקבוע, בהתאם למינו של בן הזוג לשעבר, "
         },
         {
+         "kind": "link",
+         "law": "2002319",
          "runs": [
           {
            "text": "בתוספת לחוק לחלוקת חיסכון פנסיוני"
@@ -4218,6 +4261,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-7",
          "runs": [
           {
            "text": "ו-7(3)"
@@ -4289,6 +4334,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-7",
          "runs": [
           {
            "text": "7(3)"
@@ -4299,6 +4346,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-8",
          "runs": [
           {
            "text": "ו-8"
@@ -5721,6 +5770,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-33",
        "runs": [
         {
          "text": "33"
@@ -5774,6 +5825,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-59",
        "runs": [
         {
          "text": "59"
@@ -5784,6 +5837,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-64",
        "runs": [
         {
          "text": "64(ב)"
@@ -5956,6 +6011,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-23",
        "runs": [
         {
          "text": "23"
@@ -6544,6 +6601,8 @@
          "text": "\"חוקי השיקום\" - "
         },
         {
+         "kind": "link",
+         "law": "2000439",
          "runs": [
           {
            "text": "חוק הנכים"
@@ -6554,6 +6613,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%A9%D7%A4%D7%97%D7%95%D7%AA_%D7%97%D7%99%D7%99%D7%9C%D7%99%D7%9D_%D7%A9%D7%A0%D7%A1%D7%A4%D7%95_%D7%91%D7%9E%D7%A2%D7%A8%D7%9B%D7%94_(%D7%AA%D7%92%D7%9E%D7%95%D7%9C%D7%99%D7%9D_%D7%95%D7%A9%D7%99%D7%A7%D7%95%D7%9D)",
          "runs": [
           {
            "text": "חוק משפחות החיילים"
@@ -6695,6 +6756,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-23",
        "runs": [
         {
          "text": "23"
@@ -6878,6 +6941,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-12א",
        "runs": [
         {
          "text": "12א"
@@ -6888,6 +6953,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-19",
        "runs": [
         {
          "text": "19"
@@ -6898,6 +6965,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-28",
        "runs": [
         {
          "text": "28"
@@ -6908,6 +6977,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-33",
        "runs": [
         {
          "text": "33"
@@ -6928,6 +6999,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-57",
        "runs": [
         {
          "text": "57"
@@ -6938,6 +7011,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-60",
        "runs": [
         {
          "text": "60"
@@ -6948,6 +7023,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-61",
        "runs": [
         {
          "text": "61"
@@ -6958,6 +7035,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-64",
        "runs": [
         {
          "text": "64(ב)"
@@ -6968,6 +7047,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-64",
        "runs": [
         {
          "text": "64(ג)"
@@ -7283,7 +7364,7 @@
           },
           {
            "kind": "link",
-           "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%91%D7%98%D7%97%D7%95%D7%9F",
+           "law": "2001386",
            "runs": [
             {
              "text": "חוק שירות בטחון [נוסח משולב], התשמ\"ו-1986"
@@ -8659,6 +8740,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-48",
        "runs": [
         {
          "text": "48"
@@ -8669,6 +8752,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-49",
        "runs": [
         {
          "text": "49"
@@ -9674,6 +9759,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-31",
        "runs": [
         {
          "text": "31"
@@ -9684,6 +9771,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-32",
        "runs": [
         {
          "text": "32"
@@ -9694,6 +9783,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-33",
        "runs": [
         {
          "text": "33"
@@ -9704,6 +9795,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-35",
        "runs": [
         {
          "text": "35"
@@ -9714,6 +9807,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-55",
        "runs": [
         {
          "text": "55"
@@ -9724,6 +9819,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-57",
        "runs": [
         {
          "text": "57"
@@ -9734,6 +9831,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-58",
        "runs": [
         {
          "text": "58"
@@ -9744,6 +9843,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-60",
        "runs": [
         {
          "text": "60"
@@ -9754,6 +9855,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-61",
        "runs": [
         {
          "text": "61"
@@ -9764,6 +9867,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-64",
        "runs": [
         {
          "text": "64(ב)"
@@ -10018,6 +10123,8 @@
          "text": "קופת גמל לקצבה כהגדרתה "
         },
         {
+         "kind": "link",
+         "law": "2000505",
          "runs": [
           {
            "text": "בחוק הפיקוח על קופות גמל"
@@ -10758,6 +10865,8 @@
        "text": "שר הביטחון יבחר עד יום ט\"ו באב התשע\"ז (7 באוגוסט 2017) קופת ביטוח, כהגדרתה "
       },
       {
+       "kind": "link",
+       "law": "2000505",
        "runs": [
         {
          "text": "בחוק הפיקוח על קופות גמל"
@@ -11012,6 +11121,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-22",
        "runs": [
         {
          "text": "22"
@@ -11022,6 +11133,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-23",
        "runs": [
         {
          "text": "23"
@@ -11032,6 +11145,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-23א",
        "runs": [
         {
          "text": "23א"
@@ -15398,6 +15513,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-23א",
        "runs": [
         {
          "text": "23א(ג)"
@@ -15408,6 +15525,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-33",
        "runs": [
         {
          "text": "33"
@@ -15418,6 +15537,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-34",
        "runs": [
         {
          "text": "34(ה)(1)"
@@ -15621,6 +15742,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-33",
        "runs": [
         {
          "text": "33"
@@ -15631,6 +15754,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-34",
        "runs": [
         {
          "text": "34(ה)(1)"
@@ -16367,6 +16492,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-1",
        "runs": [
         {
          "text": "1"
@@ -16383,6 +16510,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-2",
        "runs": [
         {
          "text": "2"
@@ -16399,6 +16528,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-3",
        "runs": [
         {
          "text": "3"
@@ -16415,6 +16546,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-21",
        "runs": [
         {
          "text": "21"
@@ -16431,6 +16564,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-5",
        "runs": [
         {
          "text": "5"
@@ -16447,6 +16582,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "4"
@@ -16463,6 +16600,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-43",
        "runs": [
         {
          "text": "43"
@@ -16479,6 +16618,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-44",
        "runs": [
         {
          "text": "44"
@@ -16495,6 +16636,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-45",
        "runs": [
         {
          "text": "45"
@@ -16511,6 +16654,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-46",
        "runs": [
         {
          "text": "46"
@@ -16527,6 +16672,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-5",
        "runs": [
         {
          "text": "5"
@@ -16543,6 +16690,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-6",
        "runs": [
         {
          "text": "6"
@@ -16559,6 +16708,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "7"
@@ -16575,6 +16726,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-8",
        "runs": [
         {
          "text": "8"
@@ -16591,6 +16744,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-9",
        "runs": [
         {
          "text": "9"
@@ -16607,6 +16762,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-10",
        "runs": [
         {
          "text": "10"
@@ -16623,6 +16780,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-11",
        "runs": [
         {
          "text": "11"
@@ -16639,6 +16798,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-12",
        "runs": [
         {
          "text": "12"
@@ -16655,6 +16816,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-13",
        "runs": [
         {
          "text": "13"
@@ -16671,6 +16834,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-14",
        "runs": [
         {
          "text": "14"
@@ -16687,6 +16852,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-15",
        "runs": [
         {
          "text": "15"
@@ -16703,6 +16870,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-16",
        "runs": [
         {
          "text": "16"
@@ -16719,6 +16888,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-17",
        "runs": [
         {
          "text": "17"
@@ -16735,6 +16906,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-19",
        "runs": [
         {
          "text": "19"
@@ -16751,6 +16924,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-20",
        "runs": [
         {
          "text": "20"
@@ -16767,6 +16942,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-22",
        "runs": [
         {
          "text": "22"
@@ -16783,6 +16960,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-23",
        "runs": [
         {
          "text": "23"
@@ -16799,6 +16978,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-24",
        "runs": [
         {
          "text": "24"
@@ -16815,6 +16996,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-25",
        "runs": [
         {
          "text": "25"
@@ -16831,6 +17014,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-26",
        "runs": [
         {
          "text": "26"
@@ -16847,6 +17032,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-27",
        "runs": [
         {
          "text": "27"
@@ -16863,6 +17050,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-31",
        "runs": [
         {
          "text": "31"
@@ -16879,6 +17068,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-32",
        "runs": [
         {
          "text": "32"
@@ -16895,6 +17086,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-33",
        "runs": [
         {
          "text": "33"
@@ -16911,6 +17104,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-28",
        "runs": [
         {
          "text": "28"
@@ -16927,6 +17122,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-29",
        "runs": [
         {
          "text": "29"
@@ -16943,6 +17140,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-30",
        "runs": [
         {
          "text": "30"
@@ -16959,6 +17158,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-34",
        "runs": [
         {
          "text": "34"
@@ -16975,6 +17176,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-35",
        "runs": [
         {
          "text": "35"
@@ -16991,6 +17194,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-47",
        "runs": [
         {
          "text": "47"
@@ -17007,6 +17212,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-48",
        "runs": [
         {
          "text": "48"
@@ -17023,6 +17230,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-49",
        "runs": [
         {
          "text": "49"
@@ -17039,6 +17248,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-50",
        "runs": [
         {
          "text": "50"
@@ -17055,6 +17266,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-53",
        "runs": [
         {
          "text": "53"
@@ -17071,6 +17284,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-54",
        "runs": [
         {
          "text": "54"
@@ -17087,6 +17302,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-55",
        "runs": [
         {
          "text": "55"
@@ -17103,6 +17320,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-56",
        "runs": [
         {
          "text": "56"
@@ -17119,6 +17338,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-57",
        "runs": [
         {
          "text": "57"
@@ -17135,6 +17356,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-58",
        "runs": [
         {
          "text": "58"
@@ -17151,6 +17374,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-59",
        "runs": [
         {
          "text": "59"
@@ -17167,6 +17392,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-60",
        "runs": [
         {
          "text": "60"
@@ -17183,6 +17410,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-61",
        "runs": [
         {
          "text": "61"
@@ -17199,6 +17428,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-62",
        "runs": [
         {
          "text": "62"
@@ -17215,6 +17446,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-63",
        "runs": [
         {
          "text": "63"
@@ -17231,6 +17464,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-64",
        "runs": [
         {
          "text": "64"
@@ -17247,6 +17482,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-67",
        "runs": [
         {
          "text": "67"
@@ -17263,6 +17500,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-65",
        "runs": [
         {
          "text": "65"
@@ -17279,6 +17518,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-66",
        "runs": [
         {
          "text": "66"
@@ -17295,6 +17536,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-52",
        "runs": [
         {
          "text": "52"
@@ -17311,6 +17554,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-36",
        "runs": [
         {
          "text": "36"
@@ -17327,6 +17572,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-37",
        "runs": [
         {
          "text": "37"
@@ -17343,6 +17590,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-38",
        "runs": [
         {
          "text": "38"
@@ -17359,6 +17608,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-39",
        "runs": [
         {
          "text": "39"
@@ -17375,6 +17626,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-40",
        "runs": [
         {
          "text": "40"
@@ -17391,6 +17644,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-41",
        "runs": [
         {
          "text": "41"
@@ -17407,6 +17662,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-42",
        "runs": [
         {
          "text": "42"
@@ -17423,6 +17680,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-18",
        "runs": [
         {
          "text": "18"
@@ -17439,6 +17698,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-51",
        "runs": [
         {
          "text": "51"
@@ -17455,6 +17716,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-68",
        "runs": [
         {
          "text": "68"
@@ -17471,6 +17734,8 @@
      ],
      [
       {
+       "kind": "link",
+       "section": "section-69",
        "runs": [
         {
          "text": "69"

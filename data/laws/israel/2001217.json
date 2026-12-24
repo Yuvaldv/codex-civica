@@ -1309,6 +1309,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-2א",
        "runs": [
         {
          "text": "2א"
@@ -1319,6 +1321,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-6",
        "runs": [
         {
          "text": "6"
@@ -1959,6 +1963,9 @@
        "text": "לצורך ביצוע סמכויותיו לפי חוק זה, מורשה הנציב הארצי, יחד עם חשב הנציבות, לייצג את הממשלה בעסקאות כאמור "
       },
       {
+       "kind": "link",
+       "law": "2001109",
+       "section": "section-4",
        "runs": [
         {
          "text": "בסעיפים 4"
@@ -3050,6 +3057,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-5",
        "runs": [
         {
          "text": "5"
@@ -3060,6 +3069,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-6",
        "runs": [
         {
          "text": "6"
@@ -3070,6 +3081,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-9",
        "runs": [
         {
          "text": "ו-9"
@@ -3197,6 +3210,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-15",
        "runs": [
         {
          "text": "ו-15(ד)"
@@ -3228,6 +3243,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-18יא",
          "runs": [
           {
            "text": "ו-18יא"
@@ -3490,6 +3507,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-18ז",
        "runs": [
         {
          "text": "18ז(ב)"
@@ -3500,6 +3519,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-18ח",
        "runs": [
         {
          "text": "18ח"
@@ -3510,6 +3531,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-18יא",
        "runs": [
         {
          "text": "18יא"
@@ -3520,6 +3543,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-18יב",
        "runs": [
         {
          "text": "18יב"
@@ -3530,6 +3555,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-18טו",
        "runs": [
         {
          "text": "ו-18טו"
@@ -3652,6 +3679,8 @@
      "kind": "paragraph",
      "runs": [
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%99%D7%99%D7%9C%D7%99%D7%9D_%D7%94%D7%9E%D7%A9%D7%95%D7%97%D7%A8%D7%A8%D7%99%D7%9D_(%D7%94%D7%97%D7%96%D7%A8%D7%94_%D7%9C%D7%A2%D7%91%D7%95%D7%93%D7%94)",
        "runs": [
         {
          "text": "סעיפים 41"
@@ -3662,6 +3691,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%99%D7%99%D7%9C%D7%99%D7%9D_%D7%94%D7%9E%D7%A9%D7%95%D7%97%D7%A8%D7%A8%D7%99%D7%9D_(%D7%94%D7%97%D7%96%D7%A8%D7%94_%D7%9C%D7%A2%D7%91%D7%95%D7%93%D7%94)",
        "runs": [
         {
          "text": "41א"
@@ -3672,6 +3703,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%97%D7%99%D7%99%D7%9C%D7%99%D7%9D_%D7%94%D7%9E%D7%A9%D7%95%D7%97%D7%A8%D7%A8%D7%99%D7%9D_(%D7%94%D7%97%D7%96%D7%A8%D7%94_%D7%9C%D7%A2%D7%91%D7%95%D7%93%D7%94)",
        "runs": [
         {
          "text": "41א2"
@@ -3755,6 +3788,9 @@
      "kind": "paragraph",
      "runs": [
       {
+       "kind": "link",
+       "law": "2001403",
+       "section": "section-42",
        "runs": [
         {
          "text": "סעיפים 42"
@@ -3847,6 +3883,9 @@
      "kind": "paragraph",
      "runs": [
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-50א",
        "runs": [
         {
          "text": "סעיפים 50א"
@@ -3857,6 +3896,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-50ב",
        "runs": [
         {
          "text": "50ב"

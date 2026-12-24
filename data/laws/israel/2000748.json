@@ -1718,6 +1718,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "4"
@@ -1728,6 +1730,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-5",
        "runs": [
         {
          "text": "5"
@@ -1738,6 +1742,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "7"
@@ -3567,6 +3573,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000289",
+       "section": "section-99",
        "runs": [
         {
          "text": "99(3)"
@@ -4996,6 +5005,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-12",
          "runs": [
           {
            "text": "12"
@@ -5006,6 +5017,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-21",
          "runs": [
           {
            "text": "21"
@@ -5131,6 +5144,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-22",
          "runs": [
           {
            "text": "22"
@@ -5141,6 +5156,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-33",
          "runs": [
           {
            "text": "33"
@@ -8340,6 +8357,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-2",
        "runs": [
         {
          "text": "2"
@@ -8360,6 +8379,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-23",
        "runs": [
         {
          "text": "23"
@@ -8370,6 +8391,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-24",
        "runs": [
         {
          "text": "24"

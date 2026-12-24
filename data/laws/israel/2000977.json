@@ -894,6 +894,9 @@
        "text": "על אף הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000595",
+       "section": "section-201",
        "runs": [
         {
          "text": "סעיפים 201"

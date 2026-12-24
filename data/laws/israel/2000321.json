@@ -721,6 +721,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-3",
        "runs": [
         {
          "text": "3"
@@ -1570,6 +1572,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-32",
        "runs": [
         {
          "text": "32"
@@ -1580,6 +1584,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-32א",
        "runs": [
         {
          "text": "32א"
@@ -1590,6 +1596,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-32ב",
        "runs": [
         {
          "text": "32ב"
@@ -1600,6 +1608,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-32ג",
        "runs": [
         {
          "text": "ו-32ג(א)"
@@ -2764,6 +2774,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-3יט",
        "runs": [
         {
          "text": "ו-3יט"
@@ -2875,6 +2887,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-32לה",
        "runs": [
         {
          "text": "32לה"
@@ -2885,6 +2899,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-32לו",
        "runs": [
         {
          "text": "32לו"
@@ -2895,6 +2911,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-32לז",
        "runs": [
         {
          "text": "ו-32לז"
@@ -3214,6 +3232,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-13",
        "runs": [
         {
          "text": "ו-13"
@@ -6585,6 +6605,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-32א",
        "runs": [
         {
          "text": "32א"
@@ -6595,6 +6617,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-32ב",
        "runs": [
         {
          "text": "32ב"
@@ -7778,6 +7802,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-32ח",
        "runs": [
         {
          "text": "32ח"
@@ -7788,6 +7814,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-32יא",
        "runs": [
         {
          "text": "ו-32יא"
@@ -8095,6 +8123,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-32כו",
        "runs": [
         {
          "text": "32כו"
@@ -8605,6 +8635,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-32כו",
          "runs": [
           {
            "text": "32כו"
@@ -9521,6 +9553,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001068",
+       "section": "section-114",
        "runs": [
         {
          "text": "114"
@@ -9837,6 +9872,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000883",
+       "section": "section-39א",
        "runs": [
         {
          "text": "39א"
@@ -9857,6 +9895,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000883",
+       "section": "section-136",
        "runs": [
         {
          "text": "136"
@@ -9867,6 +9908,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000883",
+       "section": "section-145",
        "runs": [
         {
          "text": "145"
@@ -9877,6 +9921,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000883",
+       "section": "section-148",
        "runs": [
         {
          "text": "148"
@@ -9887,6 +9934,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000883",
+       "section": "section-150",
        "runs": [
         {
          "text": "150"
@@ -9907,6 +9957,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000883",
+       "section": "section-152",
        "runs": [
         {
          "text": "152"
@@ -9917,6 +9970,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000883",
+       "section": "section-156",
        "runs": [
         {
          "text": "156"
@@ -9927,6 +9983,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000883",
+       "section": "section-158",
        "runs": [
         {
          "text": "158"
@@ -9937,6 +9996,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000883",
+       "section": "section-159",
        "runs": [
         {
          "text": "159"
@@ -9947,6 +10009,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000883",
+       "section": "section-160ב",
        "runs": [
         {
          "text": "160ב"

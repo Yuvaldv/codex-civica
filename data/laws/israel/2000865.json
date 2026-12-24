@@ -696,6 +696,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-17",
        "runs": [
         {
          "text": "ו-17"
@@ -1959,6 +1961,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-50",
        "runs": [
         {
          "text": "ו-50"
@@ -2051,6 +2055,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-52",
        "runs": [
         {
          "text": "ו-52"
@@ -3070,6 +3076,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-29",
        "runs": [
         {
          "text": "29"
@@ -3080,6 +3088,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-48",
        "runs": [
         {
          "text": "48"
@@ -3090,6 +3100,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-50",
        "runs": [
         {
          "text": "50"

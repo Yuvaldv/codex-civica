@@ -1926,6 +1926,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-6א2",
          "runs": [
           {
            "text": "6א2"
@@ -1936,6 +1938,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-7ב1",
          "runs": [
           {
            "text": "7ב1(ה)"
@@ -1946,6 +1950,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-7ג",
          "runs": [
           {
            "text": "ו-7ג(ד1)"
@@ -2082,6 +2088,8 @@
        "text": " כטעון רישוי בצו לפי סעיף קטן (א), טעונה גם הסכמת כל אחד מהשרים שמתן רישיון או היתר זמני לעסק מאותו סוג טעון אישור מטעמו לפי "
       },
       {
+       "kind": "link",
+       "section": "section-2",
        "runs": [
         {
          "text": "סעיפים אלה"
@@ -2092,6 +2100,8 @@
        "text": ", ויחולו לגבי אותו עסק הוראות "
       },
       {
+       "kind": "link",
+       "section": "section-2",
        "runs": [
         {
          "text": "הסעיפים האמורים"
@@ -2568,6 +2578,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "ו-7"
@@ -2588,6 +2600,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-8ד",
        "runs": [
         {
          "text": "ו-8ד"
@@ -2900,6 +2914,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-6א",
          "runs": [
           {
            "text": "6א(א1)(2)"
@@ -2910,6 +2926,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-6א3",
          "runs": [
           {
            "text": "6א3(ה)"
@@ -2941,6 +2959,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-6א",
          "runs": [
           {
            "text": "6א(א1)(2)"
@@ -2951,6 +2971,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-6א3",
          "runs": [
           {
            "text": "6א3(ה)"
@@ -3083,6 +3105,8 @@
        "text": " כטעון רישוי, בצו לפי סעיף קטן (א), טעונה גם הסכמת כל אחד מהשרים שמתן רישיון לעסק מאותו סוג טעון אישור מטעמו לפי "
       },
       {
+       "kind": "link",
+       "section": "section-2",
        "runs": [
         {
          "text": "סעיפים אלה"
@@ -3093,6 +3117,8 @@
        "text": ", ויחולו לגבי אותו עסק הוראות "
       },
       {
+       "kind": "link",
+       "section": "section-2",
        "runs": [
         {
          "text": "הסעיפים האמורים"
@@ -3173,6 +3199,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-7ב1",
        "runs": [
         {
          "text": "7ב1(ה)"
@@ -3183,6 +3211,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-7ג",
        "runs": [
         {
          "text": "ו-7ג(ד1)"
@@ -3235,6 +3265,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "ו-7"
@@ -3255,6 +3287,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-8ד",
        "runs": [
         {
          "text": "ו-8ד"
@@ -3542,6 +3576,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-7ג3",
        "runs": [
         {
          "text": "ו-7ג3"
@@ -3683,6 +3719,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-7ג3",
        "runs": [
         {
          "text": "ו-7ג3"
@@ -3878,6 +3916,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-7ג3",
        "runs": [
         {
          "text": "ו-7ג3"
@@ -4442,6 +4482,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "ו-7"
@@ -4462,6 +4504,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-8ד",
        "runs": [
         {
          "text": "ו-8ד"
@@ -4772,6 +4816,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-17",
        "runs": [
         {
          "text": "17"
@@ -4844,6 +4890,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "ו-7"
@@ -5221,6 +5269,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-8",
        "runs": [
         {
          "text": "8"
@@ -5231,6 +5281,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-8א",
        "runs": [
         {
          "text": "ו-8א"
@@ -6531,6 +6583,8 @@
            "text": ", "
           },
           {
+           "kind": "link",
+           "section": "section-7ב1",
            "runs": [
             {
              "text": "7ב1"
@@ -6541,6 +6595,8 @@
            "text": " "
           },
           {
+           "kind": "link",
+           "section": "section-7ג",
            "runs": [
             {
              "text": "ו-7ג(ד1)"
@@ -9682,6 +9738,8 @@
        "text": ", רשאים לקבוע בתקנות לפי "
       },
       {
+       "kind": "link",
+       "section": "section-9",
        "runs": [
         {
          "text": "אותם סעיפים"
@@ -10348,6 +10406,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-17",
        "runs": [
         {
          "text": "17"
@@ -10358,6 +10418,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-22א",
        "runs": [
         {
          "text": "22א"
@@ -11370,6 +11432,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-17",
        "runs": [
         {
          "text": "17"
@@ -11380,6 +11444,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-20",
        "runs": [
         {
          "text": "20"
@@ -11398,6 +11464,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-22א",
        "runs": [
         {
          "text": "22א"
@@ -12749,6 +12817,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "7"
@@ -12759,6 +12829,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-7א",
        "runs": [
         {
          "text": "ו-7א"
@@ -12844,6 +12916,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "7"
@@ -12854,6 +12928,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-7א",
        "runs": [
         {
          "text": "ו-7א"
@@ -12885,6 +12961,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "7"
@@ -12895,6 +12973,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-7א",
        "runs": [
         {
          "text": "ו-7א"
@@ -13706,6 +13786,8 @@
        "text": " - המפר), ובכוונתו להטיל עליו עיצום כספי לפי "
       },
       {
+       "kind": "link",
+       "section": "section-29יג",
        "runs": [
         {
          "text": "אותם סעיפים"
@@ -14221,6 +14303,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-29כח",
        "runs": [
         {
          "text": "ו-29כח(ג)"
@@ -15548,6 +15632,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-6א3",
        "runs": [
         {
          "text": "ו-6א3"
@@ -15582,6 +15668,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-6א1",
        "runs": [
         {
          "text": "6א1(ט)"
@@ -15592,6 +15680,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-6א3",
        "runs": [
         {
          "text": "ו-6א3(ו)"
@@ -15647,6 +15737,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-6א1",
        "runs": [
         {
          "text": "6א1"

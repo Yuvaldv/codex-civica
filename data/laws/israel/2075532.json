@@ -1477,6 +1477,9 @@
          "text": "בעל הרישיון הוכרז פסול דין או מונה לו אפוטרופוס לפי "
         },
         {
+         "kind": "link",
+         "law": "2000326",
+         "section": "section-33",
          "runs": [
           {
            "text": "סעיף 33(א) לחוק הכשרות המשפטית"
@@ -1759,6 +1762,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-9",
        "runs": [
         {
          "text": "9"
@@ -1769,6 +1774,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-13",
        "runs": [
         {
          "text": "13(א)"
@@ -1822,6 +1829,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-9",
        "runs": [
         {
          "text": "9"
@@ -1988,6 +1997,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-8",
        "runs": [
         {
          "text": "8(3)"
@@ -1998,6 +2009,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-11",
        "runs": [
         {
          "text": "11"
@@ -2008,6 +2021,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-12",
        "runs": [
         {
          "text": "12"
@@ -2038,6 +2053,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-17",
        "runs": [
         {
          "text": "ו-17"
@@ -6674,6 +6691,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-77",
        "runs": [
         {
          "text": "ו-77"
@@ -6771,6 +6790,8 @@
          "text": ", למעט "
         },
         {
+         "kind": "link",
+         "section": "section-6",
          "runs": [
           {
            "text": "פסקה (4) שבו"
@@ -6990,6 +7011,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "ו-7(א)"
@@ -7170,6 +7193,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-65",
        "runs": [
         {
          "text": "ו-65(ב)"
@@ -7287,6 +7312,8 @@
          "text": "מפעיל מעון יום לפעוטות שהמשיך בהעסקת מחנך–מטפל שלא השלים את תוכנית ההכשרה הפדגוגית כאמור "
         },
         {
+         "kind": "link",
+         "section": "section-6",
          "runs": [
           {
            "text": "בתקנה 6(א)"

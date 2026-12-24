@@ -3222,6 +3222,8 @@
      "text": ", "
     },
     {
+     "kind": "link",
+     "section": "section-29ד",
      "runs": [
       {
        "text": "29ד"
@@ -3232,6 +3234,8 @@
      "text": " "
     },
     {
+     "kind": "link",
+     "section": "section-29ו",
      "runs": [
       {
        "text": "ו-29ו"
@@ -3261,6 +3265,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-29ד",
        "runs": [
         {
          "text": "29ד"
@@ -3271,6 +3277,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-29ו",
        "runs": [
         {
          "text": "ו-29ו"

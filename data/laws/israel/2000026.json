@@ -360,6 +360,8 @@
        "text": "\"חברה מנהלת\", \"עמית\" - כהגדרתם "
       },
       {
+       "kind": "link",
+       "law": "2000505",
        "runs": [
         {
          "text": "בחוק הפיקוח על קופות גמל"
@@ -379,7 +381,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%A4%D7%99%D7%A7%D7%95%D7%97_%D7%A2%D7%9C_%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%D7%9D_%D7%A4%D7%99%D7%A0%D7%A0%D7%A1%D7%99%D7%99%D7%9D_(%D7%91%D7%99%D7%98%D7%95%D7%97)",
+       "law": "2000503",
        "runs": [
         {
          "text": "בחוק הפיקוח על הביטוח"
@@ -544,6 +546,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-9",
        "runs": [
         {
          "text": "9"
@@ -554,6 +558,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-21",
        "runs": [
         {
          "text": "ו-21"
@@ -1260,6 +1266,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-11",
        "runs": [
         {
          "text": "ו-11"
@@ -1787,6 +1795,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "4"
@@ -1797,6 +1807,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-8",
        "runs": [
         {
          "text": "ו-8(א)"
@@ -2717,6 +2729,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-22",
          "runs": [
           {
            "text": "22"
@@ -2727,6 +2741,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-23",
          "runs": [
           {
            "text": "ו-23"
@@ -3118,6 +3134,8 @@
          "text": "נציג הממונה כהגדרתו "
         },
         {
+         "kind": "link",
+         "law": "2000505",
          "runs": [
           {
            "text": "בחוק הפיקוח על קופות גמל"
@@ -3593,6 +3611,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-10",
        "runs": [
         {
          "text": "10(ב)"
@@ -3603,6 +3623,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-14",
        "runs": [
         {
          "text": "14(ב)"
@@ -3613,6 +3635,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-16",
        "runs": [
         {
          "text": "16(ד)(3)"
@@ -3623,6 +3647,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-18",
        "runs": [
         {
          "text": "18(ג)"
@@ -3633,6 +3659,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-19",
        "runs": [
         {
          "text": "19(ה)"
@@ -3643,6 +3671,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-25",
        "runs": [
         {
          "text": "ו-25(ז)"
@@ -4238,6 +4268,9 @@
        "text": "השר יביא תקנות לפי "
       },
       {
+       "kind": "link",
+       "law": "2000140",
+       "section": "section-83",
        "runs": [
         {
          "text": "סעיפים 83(א)(3)"
@@ -4293,6 +4326,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-6",
        "runs": [
         {
          "text": "6(א)"
@@ -4303,6 +4338,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-10",
        "runs": [
         {
          "text": "10(ב)"
@@ -4313,6 +4350,8 @@
        "text": " לענין משלוח הודעה למנהל בתי המשפט בדבר צירוף אדם לקבוצה, "
       },
       {
+       "kind": "link",
+       "section": "section-14",
        "runs": [
         {
          "text": "14(ב)"
@@ -4323,6 +4362,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-16",
        "runs": [
         {
          "text": "16(ד)(3)"
@@ -4333,6 +4374,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-18",
        "runs": [
         {
          "text": "18(ג)"
@@ -4343,6 +4386,8 @@
        "text": " לענין משלוח הודעה למנהל בתי המשפט בדבר הגשת בקשה לאישור הסדר פשרה, "
       },
       {
+       "kind": "link",
+       "section": "section-19",
        "runs": [
         {
          "text": "19(ה)"
@@ -4353,6 +4398,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-25",
        "runs": [
         {
          "text": "25(ד)"
@@ -4363,6 +4410,8 @@
        "text": " לענין הפניה לפנקס, "
       },
       {
+       "kind": "link",
+       "section": "section-25",
        "runs": [
         {
          "text": "ו-25(ז)"
@@ -5005,6 +5054,8 @@
        "text": "תביעה בקשר למפגע סביבתי נגד גורם המפגע; לענין זה, \"גורם המפגע\", \"מפגע סביבתי\" - כמשמעותם "
       },
       {
+       "kind": "link",
+       "law": "2000765",
        "runs": [
         {
          "text": "בחוק למניעת מפגעים סביבתיים"
@@ -5221,6 +5272,9 @@
        "text": ", ובלבד שלא נדרש במסגרתה סעד של פיצויי הלנת קצבה, פיצויי הלנת שכר או פיצויי הלנת פיצויי פיטורים לפי הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000238",
+       "section": "section-16",
        "runs": [
         {
          "text": "סעיפים 16"
@@ -5231,6 +5285,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000238",
+       "section": "section-17",
        "runs": [
         {
          "text": "17"
@@ -5241,6 +5298,9 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "law": "2000238",
+       "section": "section-20",
        "runs": [
         {
          "text": "ו-20"

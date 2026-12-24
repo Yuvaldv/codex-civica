@@ -1043,6 +1043,9 @@
        "text": "הוראות "
       },
       {
+       "kind": "link",
+       "law": "2001118",
+       "section": "section-24",
        "runs": [
         {
          "text": "סעיפים 24 עד 26 לחוק המעצרים"
@@ -1339,6 +1342,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-12א",
        "runs": [
         {
          "text": "12א"
@@ -1349,6 +1354,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-12ב",
        "runs": [
         {
          "text": "12ב"
@@ -1359,6 +1366,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-14",
        "runs": [
         {
          "text": "14"
@@ -1369,6 +1378,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-14א",
        "runs": [
         {
          "text": "14א"
@@ -1379,6 +1390,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-14ב",
        "runs": [
         {
          "text": "14ב"
@@ -1389,6 +1402,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-14ג",
        "runs": [
         {
          "text": "14ג"
@@ -2645,6 +2660,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "7(ג)"
@@ -2937,6 +2954,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "4"
@@ -2947,6 +2966,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-6",
        "runs": [
         {
          "text": "6"

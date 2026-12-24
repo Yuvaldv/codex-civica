@@ -1047,6 +1047,9 @@
        "text": "עבירה לפי "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-345",
        "runs": [
         {
          "text": "סעיפים 345"
@@ -1057,6 +1060,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000479",
+       "section": "section-346",
        "runs": [
         {
          "text": "346(א)"

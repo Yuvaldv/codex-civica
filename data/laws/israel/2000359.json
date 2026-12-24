@@ -353,6 +353,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000416",
+       "section": "section-34",
        "runs": [
         {
          "text": "34(א)"
@@ -363,6 +366,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000416",
+       "section": "section-35",
        "runs": [
         {
          "text": "35"

@@ -81,6 +81,9 @@
        "text": "”השכר הממוצע\" - כמשמעותו "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-1",
        "runs": [
         {
          "text": "בסעיפים 1"
@@ -1000,6 +1003,9 @@
      "kind": "paragraph",
      "runs": [
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-297א",
        "runs": [
         {
          "text": "סעיפים 297א"
@@ -1010,6 +1016,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-297ב",
        "runs": [
         {
          "text": "297ב"
@@ -1020,6 +1029,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-298",
        "runs": [
         {
          "text": "298"
@@ -1030,6 +1042,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-302",
        "runs": [
         {
          "text": "302"
@@ -1040,6 +1055,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-304",
        "runs": [
         {
          "text": "304"
@@ -1050,6 +1068,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-308",
        "runs": [
         {
          "text": "308"
@@ -1060,6 +1081,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-311",
        "runs": [
         {
          "text": "311"
@@ -1070,6 +1094,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-315",
        "runs": [
         {
          "text": "315"

@@ -204,6 +204,9 @@
        "text": "”מחשב”, ”חומר מחשב”, ”פלט” ו”חדירה לחומר מחשב” – כהגדרתם "
       },
       {
+       "kind": "link",
+       "law": "2000357",
+       "section": "section-1",
        "runs": [
         {
          "text": "בסעיפים 1"
@@ -2874,6 +2877,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-15",
          "runs": [
           {
            "text": "ו-15(ב)"
@@ -2926,6 +2931,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-18",
          "runs": [
           {
            "text": "18"
@@ -2936,6 +2943,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-20",
          "runs": [
           {
            "text": "ו-20"
@@ -2997,6 +3006,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-15",
          "runs": [
           {
            "text": "15"
@@ -3007,6 +3018,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-18",
          "runs": [
           {
            "text": "ו-18"
@@ -3159,6 +3172,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-6",
        "runs": [
         {
          "text": "ו-6(ב)"
@@ -3298,6 +3313,9 @@
        "text": "1. צוואה לפי "
       },
       {
+       "kind": "link",
+       "law": "2000322",
+       "section": "section-20",
        "runs": [
         {
          "text": "סעיף 20"

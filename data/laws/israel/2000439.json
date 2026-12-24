@@ -1633,6 +1633,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-5א",
        "runs": [
         {
          "text": "ו-5א"
@@ -1892,6 +1894,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-5א",
        "runs": [
         {
          "text": "5א"
@@ -1902,6 +1906,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-6",
        "runs": [
         {
          "text": "ו-6"
@@ -2107,6 +2113,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-5א",
          "runs": [
           {
            "text": "ו-5א"
@@ -2516,6 +2524,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-7ד",
        "runs": [
         {
          "text": "ו-7ד"
@@ -2649,6 +2659,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "7"
@@ -2659,6 +2671,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-7ד",
        "runs": [
         {
          "text": "ו-7ד"
@@ -2948,6 +2962,8 @@
        "text": " ולפי הוראות "
       },
       {
+       "kind": "link",
+       "law": "2001098",
        "runs": [
         {
          "text": "חוק משפחות חיילים שנספו במערכה"
@@ -2988,6 +3004,8 @@
        "text": ", הדומה בעיקרה לזכות שהנכה זכאי לה לפי "
       },
       {
+       "kind": "link",
+       "law": "2001098",
        "runs": [
         {
          "text": "חוק משפחות חיילים שנספו במערכה"
@@ -4454,6 +4472,8 @@
        "text": ", לא יינתן לו סיוע לפי סעיף זה, אלא אם כן המעלון נדרש בשל החמרה במצבו הרפואי הנובעת מהנכות, שאירעה לאחר הרכישה, הבנייה או חידוש חוזה החכירה של הדירה שלגביה ניתן הסיוע לפי "
       },
       {
+       "kind": "link",
+       "section": "section-9ו",
        "runs": [
         {
          "text": "אותם סעיפים"
@@ -4744,6 +4764,8 @@
        "text": "החל נכה בהליך לקבלת סיוע לפי סעיף זה, ונפטר לפני שמימש את זכאותו לסיוע כאמור, יהיו אלמנתו וילדיו הקטינים זכאים לסיוע לפי סעיף זה במקום הסיוע בדיור לפי "
       },
       {
+       "kind": "link",
+       "law": "2001098",
        "runs": [
         {
          "text": "חוק משפחות חיילים שנספו במערכה"
@@ -5103,6 +5125,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-9ה",
        "runs": [
         {
          "text": "9ה"
@@ -5113,6 +5137,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-9ו",
        "runs": [
         {
          "text": "9ו"
@@ -5123,6 +5149,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-9ז",
        "runs": [
         {
          "text": "9ז"
@@ -5133,6 +5161,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-9ח",
        "runs": [
         {
          "text": "9ח"
@@ -5143,6 +5173,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-9ט",
        "runs": [
         {
          "text": "9ט"
@@ -5153,6 +5185,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-9יא",
        "runs": [
         {
          "text": "9יא"
@@ -5163,6 +5197,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-9יב",
        "runs": [
         {
          "text": "9יב"
@@ -5173,6 +5209,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-9טו",
        "runs": [
         {
          "text": "9טו"
@@ -5183,6 +5221,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-9טז",
        "runs": [
         {
          "text": "9טז"
@@ -5244,6 +5284,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-9ז",
        "runs": [
         {
          "text": "9ז"
@@ -5254,6 +5296,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-9ח",
        "runs": [
         {
          "text": "9ח"
@@ -5264,6 +5308,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-9ט",
        "runs": [
         {
          "text": "ו-9ט"
@@ -5452,6 +5498,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-9יב",
          "runs": [
           {
            "text": "9יב(א)"
@@ -5553,6 +5601,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-9ז",
          "runs": [
           {
            "text": "9ז"
@@ -6434,6 +6484,8 @@
          "text": "(3) "
         },
         {
+         "kind": "link",
+         "section": "section-9כב",
          "runs": [
           {
            "text": "9כב(1)(ד)"
@@ -6454,6 +6506,8 @@
          "text": "(4) "
         },
         {
+         "kind": "link",
+         "section": "section-9כב",
          "runs": [
           {
            "text": "9כב(4)(א)"
@@ -6498,6 +6552,8 @@
          "text": "(6) "
         },
         {
+         "kind": "link",
+         "section": "section-9כב",
          "runs": [
           {
            "text": "9כב(4)(ג)"
@@ -6518,6 +6574,8 @@
          "text": "(7) "
         },
         {
+         "kind": "link",
+         "section": "section-9כב",
          "runs": [
           {
            "text": "9כב(4)(א)"
@@ -6542,6 +6600,8 @@
          "text": "(8) "
         },
         {
+         "kind": "link",
+         "section": "section-9כב",
          "runs": [
           {
            "text": "9כב(4)(ג)"
@@ -6562,6 +6622,8 @@
          "text": "(9) "
         },
         {
+         "kind": "link",
+         "section": "section-9כב",
          "runs": [
           {
            "text": "9כב(4)(ד)"
@@ -6582,6 +6644,8 @@
          "text": "(10) "
         },
         {
+         "kind": "link",
+         "section": "section-9כב",
          "runs": [
           {
            "text": "9כב"
@@ -7359,6 +7423,8 @@
        "text": " ולא הוכר לפי "
       },
       {
+       "kind": "link",
+       "law": "2001098",
        "runs": [
         {
          "text": "חוק משפחות חיילים שנספו במערכה"
@@ -9285,6 +9351,8 @@
        "text": "נפטר נכה שהיה זכאי לתגמולים בשעת פטירתו, ולפי "
       },
       {
+       "kind": "link",
+       "law": "2001098",
        "runs": [
         {
          "text": "חוק משפחות חיילים שנספו במערכה"
@@ -9328,6 +9396,9 @@
        "text": ", ישולמו לבן זוגו, בתום התקופה הקבועה בסעיף קטן (א), תגמולים בשיעור המשתלם לאלמנה לפי "
       },
       {
+       "kind": "link",
+       "law": "2001098",
+       "section": "section-7",
        "runs": [
         {
          "text": "סעיף 7"
@@ -9338,6 +9409,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "law": "2001098",
        "runs": [
         {
          "text": "או 8 לחוק משפחות חיילים שנספו במערכה"
@@ -9865,6 +9938,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-7",
          "runs": [
           {
            "text": "7"
@@ -9875,6 +9950,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-7ד",
          "runs": [
           {
            "text": "7ד"
@@ -10769,6 +10846,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-34",
        "runs": [
         {
          "text": "34"
@@ -11246,6 +11325,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-32א",
        "runs": [
         {
          "text": "ו-32א"
@@ -11290,6 +11371,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-18א",
        "runs": [
         {
          "text": "ו-18א"
@@ -11312,6 +11395,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-4א",
        "runs": [
         {
          "text": "4א"
@@ -11322,6 +11407,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-5",
        "runs": [
         {
          "text": "5"
@@ -11354,6 +11441,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-7ב",
        "runs": [
         {
          "text": "7ב"
@@ -13184,6 +13273,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-44ג",
        "runs": [
         {
          "text": "ו-44ג(ו)"
@@ -13297,6 +13388,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-7",
          "runs": [
           {
            "text": "7"
@@ -13307,6 +13400,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-7ד",
          "runs": [
           {
            "text": "ו-7ד"
@@ -13338,6 +13433,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-7ד",
          "runs": [
           {
            "text": "7ד"
@@ -13348,6 +13445,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-43",
          "runs": [
           {
            "text": "43(ב)(1)"
@@ -13500,6 +13599,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-9יד",
        "runs": [
         {
          "text": "ו-9יד(ב)"
@@ -13577,6 +13678,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-9לג",
        "runs": [
         {
          "text": "ו-9לג(א)"
@@ -13634,6 +13737,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-9לג",
        "runs": [
         {
          "text": "ו-9לג(ה)"
@@ -13712,6 +13817,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-50",
        "runs": [
         {
          "text": "ו-50"

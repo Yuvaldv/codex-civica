@@ -1002,6 +1002,9 @@
        "number": "(5)",
        "runs": [
         {
+         "kind": "link",
+         "law": "2001394",
+         "section": "section-32",
          "runs": [
           {
            "text": "בסעיף 32 לחוק המשמעת"
@@ -1018,6 +1021,9 @@
        "number": "(6)",
        "runs": [
         {
+         "kind": "link",
+         "law": "2001394",
+         "section": "section-49",
          "runs": [
           {
            "text": "בסעיף 49(ב) לחוק המשמעת"
@@ -1034,6 +1040,9 @@
        "number": "(7)",
        "runs": [
         {
+         "kind": "link",
+         "law": "2001394",
+         "section": "section-64",
          "runs": [
           {
            "text": "בסעיף 64 לחוק המשמעת"

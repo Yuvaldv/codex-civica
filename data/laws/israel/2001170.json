@@ -1988,6 +1988,8 @@
            "text": "לעניין הגופים המנויים "
           },
           {
+           "kind": "link",
+           "section": "section-13",
            "runs": [
             {
              "text": "בפסקאות (1) ו־(3) להגדרה ”מערכת הביטחון”"
@@ -2007,6 +2009,8 @@
            "text": "לעניין הגופים המנויים "
           },
           {
+           "kind": "link",
+           "section": "section-13",
            "runs": [
             {
              "text": "בפסקה (2) להגדרה ”מערכת הביטחון”"
@@ -2026,6 +2030,8 @@
            "text": "לעניין הגופים המנויים "
           },
           {
+           "kind": "link",
+           "section": "section-13",
            "runs": [
             {
              "text": "בפסקה (4) להגדרה ”מערכת הביטחון”"
@@ -2162,6 +2168,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "4"
@@ -2172,6 +2180,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-6",
        "runs": [
         {
          "text": "6"
@@ -2213,6 +2223,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-15",
        "runs": [
         {
          "text": "15"

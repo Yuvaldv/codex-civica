@@ -438,6 +438,9 @@
        "text": "על אף האמור "
       },
       {
+       "kind": "link",
+       "law": "2000186",
+       "section": "section-2",
        "runs": [
         {
          "text": "בסעיפים 2"
@@ -469,6 +472,9 @@
        "text": "בלי לגרוע מהוראות "
       },
       {
+       "kind": "link",
+       "law": "2000186",
+       "section": "section-21א",
        "runs": [
         {
          "text": "סעיפים 21א(ג)(1)"
@@ -808,6 +814,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-6",
        "runs": [
         {
          "text": "ו-6(1)"
@@ -875,6 +883,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-5",
        "runs": [
         {
          "text": "5"
@@ -885,6 +895,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-6",
        "runs": [
         {
          "text": "ו-6"
@@ -952,6 +964,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-5",
        "runs": [
         {
          "text": "5"
@@ -962,6 +976,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-6",
        "runs": [
         {
          "text": "ו-6"

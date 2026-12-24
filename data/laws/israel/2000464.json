@@ -2307,6 +2307,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-4ד",
        "runs": [
         {
          "text": "ו-4ד"
@@ -3795,6 +3797,8 @@
        "text": ", ובהתאם להוראות שנקבעו בתקנון לפי "
       },
       {
+       "kind": "link",
+       "section": "section-10",
        "runs": [
         {
          "text": "אותו סעיף"
@@ -3841,6 +3845,9 @@
        "text": "הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000134",
+       "section": "section-9",
        "runs": [
         {
          "text": "סעיפים 9"
@@ -3851,6 +3858,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000134",
+       "section": "section-10",
        "runs": [
         {
          "text": "10"
@@ -4849,6 +4859,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-14ג",
        "runs": [
         {
          "text": "ו-14ג"
@@ -5949,6 +5961,8 @@
        "text": " - המפר), ובכוונתו להטיל עליו עיצום כספי לפי "
       },
       {
+       "kind": "link",
+       "section": "section-14יג",
        "runs": [
         {
          "text": "אותו סעיף"
@@ -8153,6 +8167,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-3",
        "runs": [
         {
          "text": "3"
@@ -8163,6 +8179,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-8",
        "runs": [
         {
          "text": "ו-8"
@@ -8213,6 +8231,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-8",
          "runs": [
           {
            "text": "ו-8"
@@ -8936,6 +8956,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-17ד",
        "runs": [
         {
          "text": "17ד"
@@ -8946,6 +8968,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-17ה",
        "runs": [
         {
          "text": "ו-17ה"

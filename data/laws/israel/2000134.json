@@ -1178,6 +1178,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-28",
        "runs": [
         {
          "text": "28(א)"
@@ -1188,6 +1190,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-29",
        "runs": [
         {
          "text": "29"
@@ -1198,6 +1202,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-30",
        "runs": [
         {
          "text": "30"
@@ -1208,6 +1214,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-33",
        "runs": [
         {
          "text": "33"
@@ -1218,6 +1226,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-36",
        "runs": [
         {
          "text": "36"
@@ -1228,6 +1238,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-46",
        "runs": [
         {
          "text": "ו-46"

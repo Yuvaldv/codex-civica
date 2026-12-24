@@ -586,6 +586,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "ו-4"
@@ -596,6 +598,8 @@
        "text": ", חמש שנים נוספות מראשית שנת הכספים שלאחר תום חמש שנות הפטור הראשונות על פי "
       },
       {
+       "kind": "link",
+       "section": "section-3",
        "runs": [
         {
          "text": "אותם סעיפים"
@@ -638,6 +642,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "4"
@@ -648,6 +654,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-5",
        "runs": [
         {
          "text": "ו-5"

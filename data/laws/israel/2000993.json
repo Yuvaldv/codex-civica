@@ -210,6 +210,8 @@
        "text": "\"ועדה מייעצת\" - ועדת הלסינקי עליונה שמונתה לפי "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA_%D7%94%D7%A2%D7%9D_(%D7%A0%D7%99%D7%A1%D7%95%D7%99%D7%99%D7%9D_%D7%A8%D7%A4%D7%95%D7%90%D7%99%D7%99%D7%9D_%D7%91%D7%91%D7%A0%D7%99_%D7%90%D7%93%D7%9D)",
        "runs": [
         {
          "text": "תקנות ניסויים רפואיים"
@@ -1368,6 +1370,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-12",
        "runs": [
         {
          "text": "12(א)"
@@ -1378,6 +1382,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-25",
        "runs": [
         {
          "text": "ו-25"
@@ -1472,6 +1478,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-12",
        "runs": [
         {
          "text": "ו-12"
@@ -2576,6 +2584,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-28ד",
        "runs": [
         {
          "text": "28ד"
@@ -2888,6 +2898,9 @@
        "text": "בלי לגרוע מהוראות "
       },
       {
+       "kind": "link",
+       "law": "2000140",
+       "section": "section-68",
        "runs": [
         {
          "text": "סעיפים 68(ה)"
@@ -3375,6 +3388,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-28טו",
        "runs": [
         {
          "text": "ו-28טו"
@@ -4232,6 +4247,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-20",
          "runs": [
           {
            "text": "20"
@@ -4242,6 +4259,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-21",
          "runs": [
           {
            "text": "21"
@@ -4252,6 +4271,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-22",
          "runs": [
           {
            "text": "22"
@@ -4314,6 +4335,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-26",
          "runs": [
           {
            "text": "ו-26"
@@ -4345,6 +4368,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-26",
          "runs": [
           {
            "text": "ו-26"
@@ -4547,6 +4572,8 @@
          "text": " או מוסר תוצאות כאמור בניגוד להוראות "
         },
         {
+         "kind": "link",
+         "section": "section-14",
          "runs": [
           {
            "text": "אותם סעיפים קטנים"
@@ -4578,6 +4605,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-14",
          "runs": [
           {
            "text": "ו-14(ג)"

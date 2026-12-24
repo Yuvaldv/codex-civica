@@ -4113,6 +4113,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-104",
          "runs": [
           {
            "text": "ו-104"
@@ -5490,6 +5492,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-160ב",
        "runs": [
         {
          "text": "ו-160ב"
@@ -5917,6 +5921,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-133ג",
        "runs": [
         {
          "text": "ו-133ג"
@@ -5948,6 +5954,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-133ג",
        "runs": [
         {
          "text": "ו-133ג"
@@ -8260,6 +8268,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-157",
        "runs": [
         {
          "text": "ו-157"
@@ -8303,6 +8313,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-157",
        "runs": [
         {
          "text": "ו-157"
@@ -12263,6 +12275,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-53",
        "runs": [
         {
          "text": "53(א)(2)"
@@ -12273,6 +12287,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-53",
        "runs": [
         {
          "text": "53(א)(3)"
@@ -12356,7 +12372,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%99%D7%91%D7%95%D7%90_%D7%95%D7%94%D7%99%D7%A6%D7%95%D7%90",
+         "law": "2000868",
          "runs": [
           {
            "text": "פקודת הייבוא והייצוא"
@@ -12401,7 +12417,7 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%99%D7%91%D7%95%D7%90_%D7%95%D7%94%D7%99%D7%A6%D7%95%D7%90",
+         "law": "2000868",
          "runs": [
           {
            "text": "פקודת הייבוא והייצוא"
@@ -14730,7 +14746,7 @@
       },
       {
        "kind": "link",
-       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%99%D7%91%D7%95%D7%90_%D7%95%D7%94%D7%99%D7%A6%D7%95%D7%90",
+       "law": "2000868",
        "runs": [
         {
          "text": "פקודת הייבוא והייצוא"
@@ -14769,6 +14785,9 @@
        "text": "הוראות "
       },
       {
+       "kind": "link",
+       "law": "2001068",
+       "section": "section-1א",
        "runs": [
         {
          "text": "סעיפים 1א(א)"
@@ -14779,6 +14798,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001068",
+       "section": "section-100",
        "runs": [
         {
          "text": "100"
@@ -14789,6 +14811,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001068",
+       "section": "section-102א",
        "runs": [
         {
          "text": "102א"
@@ -14799,6 +14824,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001068",
+       "section": "section-103",
        "runs": [
         {
          "text": "103"
@@ -14809,6 +14837,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001068",
+       "section": "section-106",
        "runs": [
         {
          "text": "106"
@@ -14819,6 +14850,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001068",
+       "section": "section-106ב",
        "runs": [
         {
          "text": "106ב"
@@ -14829,6 +14863,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001068",
+       "section": "section-108",
        "runs": [
         {
          "text": "108"
@@ -14839,6 +14876,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001068",
+       "section": "section-135",
        "runs": [
         {
          "text": "135"
@@ -14904,6 +14944,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-84",
        "runs": [
         {
          "text": "84"
@@ -14914,6 +14956,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-203",
        "runs": [
         {
          "text": "203(ב)"
@@ -14924,6 +14968,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-203א",
        "runs": [
         {
          "text": "203א(ב)"
@@ -14934,6 +14980,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-231ג",
        "runs": [
         {
          "text": "ו-231ג"
@@ -14953,6 +15001,9 @@
        "text": "הוראות "
       },
       {
+       "kind": "link",
+       "law": "2001068",
+       "section": "section-102",
        "runs": [
         {
          "text": "סעיפים 102(ב)"
@@ -15529,7 +15580,8 @@
             },
             {
              "kind": "link",
-             "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%99%D7%91%D7%95%D7%90_%D7%95%D7%94%D7%99%D7%A6%D7%95%D7%90",
+             "law": "2000868",
+             "section": "section-12",
              "runs": [
               {
                "text": "סעיף 12 לפקודת הייבוא והייצוא [נוסח חדש], התשל\"ט-1979"
@@ -15541,7 +15593,8 @@
             },
             {
              "kind": "link",
-             "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%99%D7%91%D7%95%D7%90_%D7%95%D7%94%D7%99%D7%A6%D7%95%D7%90",
+             "law": "2000868",
+             "section": "section-14",
              "runs": [
               {
                "text": "סעיף 14 לפקודת הייבוא והייצוא"
@@ -15713,7 +15766,8 @@
         },
         {
          "kind": "link",
-         "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%94%D7%99%D7%91%D7%95%D7%90_%D7%95%D7%94%D7%99%D7%A6%D7%95%D7%90",
+         "law": "2000868",
+         "section": "section-2ב",
          "runs": [
           {
            "text": "בסעיף 2ב(א) לפקודת הייבוא והייצוא"

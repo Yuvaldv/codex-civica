@@ -570,6 +570,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-6",
        "runs": [
         {
          "text": "ו-6"
@@ -1000,6 +1002,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-8",
        "runs": [
         {
          "text": "8"
@@ -1010,6 +1014,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-11",
        "runs": [
         {
          "text": "11"
@@ -1992,6 +1998,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-24",
          "runs": [
           {
            "text": "24(ג)"
@@ -2024,6 +2032,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-17א",
          "runs": [
           {
            "text": "ו-17א"
@@ -5606,6 +5616,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-17",
        "runs": [
         {
          "text": "17"
@@ -5616,6 +5628,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-17א",
        "runs": [
         {
          "text": "17א"
@@ -5728,6 +5742,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-6",
          "runs": [
           {
            "text": "ו-6"
@@ -5865,6 +5881,9 @@
            "text": ", "
           },
           {
+           "kind": "link",
+           "law": "2000289",
+           "section": "section-99",
            "runs": [
             {
              "text": "99(3)"
@@ -5929,6 +5948,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-54",
          "runs": [
           {
            "text": "54(7א)"
@@ -5939,6 +5960,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-56",
          "runs": [
           {
            "text": "ו-56(ב)"
@@ -5980,6 +6003,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-59ה",
          "runs": [
           {
            "text": "ו-59ה"
@@ -6053,6 +6078,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-6",
          "runs": [
           {
            "text": "ו-6"
@@ -6124,6 +6151,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-17א",
          "runs": [
           {
            "text": "17א"
@@ -6144,6 +6173,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-57",
          "runs": [
           {
            "text": "ו-57(3)"
@@ -6501,6 +6532,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-15א",
        "runs": [
         {
          "text": "15א(ב)"
@@ -6511,6 +6544,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-50",
        "runs": [
         {
          "text": "ו-50"
@@ -6533,6 +6568,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-15א",
        "runs": [
         {
          "text": "ו-15א(ב)"
@@ -6766,6 +6803,8 @@
          "text": " "
         },
         {
+         "kind": "link",
+         "section": "section-9",
          "runs": [
           {
            "text": "ו-9"
@@ -6871,6 +6910,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-59ה",
        "runs": [
         {
          "text": "ו-59ה"
@@ -7925,6 +7966,9 @@
        "text": ", רשאים השרים לקבוע בצו כי על אף האמור בכל דין ובכפוף להוראות "
       },
       {
+       "kind": "link",
+       "law": "2001104",
+       "section": "section-19",
        "runs": [
         {
          "text": "סעיפים 19(א)(2)"
@@ -7976,6 +8020,9 @@
        "text": "קבעו השרים מגבלות לפי סעיף קטן (א) על מסירת מידע לבעלי מניות או לנושאי משרה, יהיו בעלי המניות או נושאי המשרה האמורים, על אף האמור בכל דין, פטורים במקרה של הפרה, מאחריות המוטלת עליהם לפי כל דין, אם הפרה זו נגרמה אך ורק בשל אי קבלת המידע, שנמנע מהם כאמור, ולא יראו באי מסירת המידע כאמור הפרת חובה לפי כל דין, והכל בכפוף להוראות "
       },
       {
+       "kind": "link",
+       "law": "2001104",
+       "section": "section-19",
        "runs": [
         {
          "text": "סעיפים 19(א)(2)"
@@ -8146,6 +8193,8 @@
        "text": ", וחדלה החברה לקיים פעילות חיונית או לתת שירות חיוני כאמור "
       },
       {
+       "kind": "link",
+       "section": "section-59ח",
        "runs": [
         {
          "text": "באותה פסקה"
@@ -9956,6 +10005,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-17",
        "runs": [
         {
          "text": "17"
@@ -9966,6 +10017,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-17א",
        "runs": [
         {
          "text": "17א"
@@ -10234,6 +10287,8 @@
        "number": "(1)",
        "runs": [
         {
+         "kind": "link",
+         "section": "section-50א",
          "runs": [
           {
            "text": "בסעיף 5א(ב) "

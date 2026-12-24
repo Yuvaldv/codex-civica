@@ -1370,6 +1370,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-24",
        "runs": [
         {
          "text": "24"
@@ -1380,6 +1382,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-30",
        "runs": [
         {
          "text": "ו-30"

@@ -898,6 +898,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-17",
        "runs": [
         {
          "text": "ו-17"
@@ -3405,6 +3407,9 @@
            "text": "אי חידוש רישיון, ביטולו או סיוגו לפי הוראות "
           },
           {
+           "kind": "link",
+           "law": "2000487",
+           "section": "section-2",
            "runs": [
             {
              "text": "סעיפים 2(ג)"
@@ -3738,6 +3743,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-44",
        "runs": [
         {
          "text": "ו-44"
@@ -5590,6 +5597,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-75",
        "runs": [
         {
          "text": "ו-75"
@@ -6497,6 +6506,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-84",
        "runs": [
         {
          "text": "ו-84"
@@ -6697,6 +6708,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-36",
        "runs": [
         {
          "text": "36(ד)"
@@ -6707,6 +6720,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-52",
        "runs": [
         {
          "text": "ו-52"
@@ -6750,6 +6765,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-26",
        "runs": [
         {
          "text": "26"
@@ -6760,6 +6777,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-45",
        "runs": [
         {
          "text": "ו-45"

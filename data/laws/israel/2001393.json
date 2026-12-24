@@ -2254,6 +2254,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-31",
        "runs": [
         {
          "text": "31"
@@ -2284,6 +2286,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%94_(%D7%92%D7%9E%D7%9C%D7%90%D7%95%D7%AA)",
        "runs": [
         {
          "text": "94"
@@ -3160,6 +3164,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-16",
        "runs": [
         {
          "text": "16"
@@ -3170,6 +3176,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-19",
        "runs": [
         {
          "text": "19"
@@ -3180,6 +3188,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-29",
        "runs": [
         {
          "text": "29"
@@ -3573,6 +3583,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-20",
          "runs": [
           {
            "text": "20"
@@ -3583,6 +3595,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-21",
          "runs": [
           {
            "text": "21"
@@ -3593,6 +3607,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-25",
          "runs": [
           {
            "text": "25"
@@ -3603,6 +3619,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-26",
          "runs": [
           {
            "text": "26"
@@ -3623,6 +3641,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-35",
          "runs": [
           {
            "text": "35"
@@ -3931,6 +3951,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-19",
        "runs": [
         {
          "text": "19"
@@ -3941,6 +3963,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-25",
        "runs": [
         {
          "text": "25"
@@ -3951,6 +3975,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-37",
        "runs": [
         {
          "text": "37"
@@ -3961,6 +3987,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-38",
        "runs": [
         {
          "text": "38"
@@ -3971,6 +3999,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-39א",
        "runs": [
         {
          "text": "39א"

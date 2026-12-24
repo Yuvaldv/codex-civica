@@ -464,6 +464,9 @@
          "text": ", או לפי "
         },
         {
+         "kind": "link",
+         "law": "2000479",
+         "section": "section-338",
          "runs": [
           {
            "text": "סעיפים 338(6)"
@@ -2138,6 +2141,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-11",
        "runs": [
         {
          "text": "11(א)"

@@ -814,6 +814,9 @@
      "number": "(ג)",
      "runs": [
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-97",
        "runs": [
         {
          "text": "סעיפים 97(ד)"
@@ -824,6 +827,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-170",
        "runs": [
         {
          "text": "170"
@@ -834,6 +840,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000198",
+       "section": "section-274א",
        "runs": [
         {
          "text": "274א"

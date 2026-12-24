@@ -186,6 +186,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "4"
@@ -566,6 +568,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-3ב",
        "runs": [
         {
          "text": "3ב"
@@ -576,6 +580,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "4"
@@ -617,6 +623,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-3ב",
        "runs": [
         {
          "text": "3ב"
@@ -627,6 +635,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "4"
@@ -1044,6 +1054,9 @@
        "text": "הוראות סעיף קטן (ג) לא יחולו על מי שזכאי לתגמול המשולם לפי הוראות "
       },
       {
+       "kind": "link",
+       "law": "2001107",
+       "section": "section-4א",
        "runs": [
         {
          "text": "סעיפים 4א"
@@ -1580,6 +1593,9 @@
        "text": "סדרי הדין שנקבעו לפי "
       },
       {
+       "kind": "link",
+       "law": "2001107",
+       "section": "section-17",
        "runs": [
         {
          "text": "סעיפים 17"
@@ -1648,6 +1664,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "4"

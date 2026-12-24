@@ -335,6 +335,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-3",
        "runs": [
         {
          "text": "3"
@@ -345,6 +347,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-5",
        "runs": [
         {
          "text": "5"
@@ -355,6 +359,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-6",
        "runs": [
         {
          "text": "6"
@@ -1052,6 +1058,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-6",
        "runs": [
         {
          "text": "6"
@@ -1182,6 +1190,8 @@
        "text": ", במועדים שנקבעו לכך "
       },
       {
+       "kind": "link",
+       "section": "section-6ז",
        "runs": [
         {
          "text": "באותן פסקאות"
@@ -1538,6 +1548,9 @@
        "text": "הוקמה חברה לפי סעיף זה, והפעילות שהועברה לביצועה היתה עיקר תפקידיו וסמכויותיו של האיגוד, רשאית מועצת האיגוד להחליט על פירוק האיגוד; בצו המפרק יקבע שר הפנים הוראות בדבר הקניה לרשויות המקומיות של אמצעי השליטה בחברה ושל יתרת רכוש האיגוד שלא הועברה לחברה, והוראות "
       },
       {
+       "kind": "link",
+       "law": "2000059",
+       "section": "section-17ב",
        "runs": [
         {
          "text": "סעיפים 17ב"
@@ -3498,6 +3511,9 @@
        "text": "לענין "
       },
       {
+       "kind": "link",
+       "law": "2000944",
+       "section": "section-21",
        "runs": [
         {
          "text": "סעיפים 21"
@@ -4640,6 +4656,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-124",
        "runs": [
         {
          "text": "ו-124"
@@ -4680,6 +4698,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-112",
          "runs": [
           {
            "text": "112"
@@ -4741,6 +4761,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-13א",
          "runs": [
           {
            "text": "13א"
@@ -4751,6 +4773,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-13ו",
          "runs": [
           {
            "text": "13ו"
@@ -4781,6 +4805,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-26",
          "runs": [
           {
            "text": "26"
@@ -4791,6 +4817,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-26א",
          "runs": [
           {
            "text": "26א"
@@ -4801,6 +4829,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-28",
          "runs": [
           {
            "text": "28"
@@ -4811,6 +4841,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-54",
          "runs": [
           {
            "text": "54"
@@ -4821,6 +4853,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-104",
          "runs": [
           {
            "text": "104"
@@ -4831,6 +4865,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-116",
          "runs": [
           {
            "text": "116(א)(2)"
@@ -4841,6 +4877,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-152",
          "runs": [
           {
            "text": "152"
@@ -5023,6 +5061,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-22",
        "runs": [
         {
          "text": "ו-22(ג)"
@@ -5342,6 +5382,8 @@
          "text": "הממונה ייתן רישיון לפעילות נוספת כאמור "
         },
         {
+         "kind": "link",
+         "section": "section-2",
          "runs": [
           {
            "text": "בפסקאות (3) ו־(4) להגדרה ”פעילות נוספת”"
@@ -5371,6 +5413,8 @@
        "text": " נתן הממונה לחברה רישיון לפעילות נוספת כאמור "
       },
       {
+       "kind": "link",
+       "section": "section-2",
        "runs": [
         {
          "text": "בפסקה (7) להגדרה \"פעילות נוספת\""
@@ -7398,6 +7442,9 @@
        "text": "הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000531",
+       "section": "section-10",
        "runs": [
         {
          "text": "סעיפים 10"
@@ -7408,6 +7455,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000531",
+       "section": "section-14",
        "runs": [
         {
          "text": "14"
@@ -9158,6 +9208,9 @@
        "text": "הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000697",
+       "section": "section-45",
        "runs": [
         {
          "text": "סעיפים 45"
@@ -9168,6 +9221,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000697",
+       "section": "section-46",
        "runs": [
         {
          "text": "46"
@@ -9488,6 +9544,9 @@
        "text": "על דירקטורים בחברה יחולו הוראות "
       },
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-17א",
        "runs": [
         {
          "text": "סעיפים 17א"
@@ -9498,6 +9557,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-19",
        "runs": [
         {
          "text": "19"
@@ -9508,6 +9570,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-20",
        "runs": [
         {
          "text": "20"
@@ -9518,6 +9583,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000291",
+       "section": "section-21",
        "runs": [
         {
          "text": "21"
@@ -11648,6 +11716,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-75",
          "runs": [
           {
            "text": "75"
@@ -13208,6 +13278,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-101",
        "runs": [
         {
          "text": "101"
@@ -13469,6 +13541,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-10",
        "runs": [
         {
          "text": "10"
@@ -13479,6 +13553,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-13ז",
        "runs": [
         {
          "text": "13ז"
@@ -14109,6 +14185,9 @@
          "text": "חבים כלפי החברה חובת זהירות וחובת אמונים כאמור "
         },
         {
+         "kind": "link",
+         "law": "2000289",
+         "section": "section-252",
          "runs": [
           {
            "text": "בסעיפים 252"
@@ -15167,6 +15246,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-75",
          "runs": [
           {
            "text": "75"
@@ -15177,6 +15258,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-76",
          "runs": [
           {
            "text": "76"
@@ -15187,6 +15270,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-78",
          "runs": [
           {
            "text": "78"
@@ -15297,6 +15382,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-56",
          "runs": [
           {
            "text": "56"
@@ -15307,6 +15394,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-105",
          "runs": [
           {
            "text": "105"
@@ -15317,6 +15406,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-112",
          "runs": [
           {
            "text": "112"
@@ -15327,6 +15418,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "section": "section-116",
          "runs": [
           {
            "text": "116"
@@ -16524,6 +16617,9 @@
        "number": "(1)",
        "runs": [
         {
+         "kind": "link",
+         "law": "2000907",
+         "section": "section-235",
          "runs": [
           {
            "text": "סעיפים 235(2)"
@@ -16534,6 +16630,9 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "law": "2000907",
+         "section": "section-237",
          "runs": [
           {
            "text": "237"
@@ -16969,6 +17068,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-43",
        "runs": [
         {
          "text": "43"
@@ -16979,6 +17080,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-48",
        "runs": [
         {
          "text": "48"
@@ -17374,6 +17477,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-20",
        "runs": [
         {
          "text": "20"
@@ -17384,6 +17489,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-21",
        "runs": [
         {
          "text": "21"
@@ -17394,6 +17501,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-21א",
        "runs": [
         {
          "text": "21א(א)"
@@ -17404,6 +17513,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-23",
        "runs": [
         {
          "text": "23"
@@ -17414,6 +17525,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-33",
        "runs": [
         {
          "text": "33"
@@ -17424,6 +17537,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-56",
        "runs": [
         {
          "text": "56"
@@ -17444,6 +17559,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-99",
        "runs": [
         {
          "text": "99(ב)"
@@ -17464,6 +17581,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-111",
        "runs": [
         {
          "text": "111"
@@ -17484,6 +17603,8 @@
        "text": " וכן "
       },
       {
+       "kind": "link",
+       "section": "section-55",
        "runs": [
         {
          "text": "55"
@@ -17525,6 +17646,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-21א",
        "runs": [
         {
          "text": "21א(א)"
@@ -17535,6 +17658,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-23",
        "runs": [
         {
          "text": "23"
@@ -17545,6 +17670,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-33",
        "runs": [
         {
          "text": "33"
@@ -17555,6 +17682,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-56",
        "runs": [
         {
          "text": "56"
@@ -17575,6 +17704,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-99",
        "runs": [
         {
          "text": "99(ב)"
@@ -17595,6 +17726,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "section": "section-111",
        "runs": [
         {
          "text": "111"
@@ -17615,6 +17748,8 @@
        "text": " וכן "
       },
       {
+       "kind": "link",
+       "section": "section-55",
        "runs": [
         {
          "text": "55"

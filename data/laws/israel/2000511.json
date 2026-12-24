@@ -430,6 +430,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-2",
        "runs": [
         {
          "text": "ו-2"
@@ -461,6 +463,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-2",
        "runs": [
         {
          "text": "ו-2"
@@ -650,6 +654,9 @@
        "text": "בפרט זה, \"רכבת ארצית\" ו\"רכבת מקומית\" - כהגדרתן "
       },
       {
+       "kind": "link",
+       "law": "2000950",
+       "section": "section-1",
        "runs": [
         {
          "text": "בסעיפים 1"
