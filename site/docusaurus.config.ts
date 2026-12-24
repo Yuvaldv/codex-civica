@@ -55,7 +55,7 @@ function hebrewAsText() {
 
 const config: Config = {
   title: 'Codex Civica',
-  tagline: 'Civic legislation, made readable.',
+  tagline: 'The laws of the world, made readable.',
   favicon: 'img/favicon.png',
 
   future: {

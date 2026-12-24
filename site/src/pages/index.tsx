@@ -11,8 +11,8 @@ export default function Home(): ReactNode {
   const {siteConfig} = useDocusaurusContext();
   return (
     <Layout
-      title="ספר החוקים – Laws of Israel in full text"
-      description="כל חוקי מדינת ישראל התקפים בנוסח משולב, תקנות וחוקי עזר עירוניים, עם חיפוש בתוך הסעיפים. The laws of Israel, readable, searchable and free.">
+      title="Laws of the world in full text – ספר החוקים"
+      description="The laws of the world, readable, searchable and free, each in its original language. Starting with Israel: חוקי מדינת ישראל, תקנות וחוקי עזר עירוניים, עם חיפוש בתוך הסעיפים.">
       <Head>
         <script type="application/ld+json">
           {JSON.stringify({
@@ -40,6 +40,7 @@ export default function Home(): ReactNode {
                 </Link>
               ))}
             </div>
+            <p className={styles.more}>We start with Israel. More countries are on the way, until the whole world is here.</p>
           </div>
         </div>
       </main>
