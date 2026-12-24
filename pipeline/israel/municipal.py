@@ -30,6 +30,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from common.frontmatter import quote, render_frontmatter  # noqa: E402
 from common.law_markdown import render_body  # noqa: E402
 from common.law_model import Law, Source  # noqa: E402
+from israel import remarks  # noqa: E402
 from israel.docx_bylaw import parse, verify  # noqa: E402
 from israel.openlaw_parser import Unsupported  # noqa: E402
 from israel.web import USER_AGENT, get_json  # noqa: E402
@@ -41,7 +42,7 @@ ARCHIVE = "https://www.over.org.il/api"
 MINISTRY = "https://mabat-pnim.moin.gov.il/results/DocumentSearch/2/3#/subject/"
 SUBJECTS = "מבט פנים לרשויות — חוקי עזר: "
 AUTHORITIES = "מבט פנים לרשויות — מידע כללי: גופים מוניציפליים"
-LABELS = {"amended": "תיקונים", "signatures": "חתומים", "history": "פרסומים ותיקונים"}
+LABELS = {"amended": "תיקונים", "signatures": "חתומים", "history": "פרסומים ותיקונים", "asides": remarks.HEADING}
 _REPEALED = re.compile(r"בוטל|החוק בחש")
 
 
@@ -167,6 +168,8 @@ def convert_one(job: tuple[dict, dict]) -> tuple[str, str, str]:
     body = render_body(law, LABELS, lambda run: None)
     if errors := verify(raw, body):
         return doc_id, "", "; ".join(errors)
+    # As checked, but with the editor's remarks on the wording at the end.
+    body = render_body(law, LABELS, lambda run: None, aside=remarks.is_remark)
     return doc_id, frontmatter(law, row, authority) + body, ""
 
 

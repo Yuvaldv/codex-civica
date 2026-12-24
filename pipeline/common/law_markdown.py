@@ -8,6 +8,7 @@ from __future__ import annotations
 import re
 from collections.abc import Callable
 
+from common.asides import set_aside
 from common.law_model import Law, Node, Run
 
 _SPECIAL = re.compile(r"([\\`*_{}\[\]<>|~])")
@@ -84,7 +85,11 @@ def _starts_with_original(law: Law) -> bool:
 
 
 def render_body(law: Law, labels: dict[str, str], link: Callable[[Run], str | None], *,
-                nest_history: bool = False) -> str:
+                nest_history: bool = False, aside: Callable[[str], bool] | None = None) -> str:
+    """aside: which notes stand in a list at the end, under labels["asides"], and not in the text."""
+    asides = []
+    if aside:
+        law, asides = set_aside(law, aside)
     out: list[str] = [f"# {escape(law.title)}", ""]
 
     def runs(rs: list[Run]) -> str:
@@ -162,4 +167,15 @@ def render_body(law: Law, labels: dict[str, str], link: Callable[[Run], str | No
             indent = "  " if nested and i else ""
             out.append(f"{indent}- [{text}]({a.url})" if a.url else f"{indent}- {_guard(text)}")
         out.append("")
+    if asides:
+        out.extend([f"## {labels['asides']}", ""])
+        lines = []
+        for a in asides:
+            words = a.title.split()
+            title = escape(" ".join(words[:10]) + ("…" if len(words) > 10 else ""))
+            place = f"[{title}](#{a.anchor})" if a.anchor and title else title
+            note = re.sub(r"^(?:\\\[|\()(.*?)(?:\\\]|\))[.:,]?$", r"\1", runs([a.note]).strip())
+            quoted = f"\"{escape(a.context)}\"" if a.context else ""
+            lines.append("- " + _guard(" - ".join(x for x in (": ".join(x for x in (place, quoted) if x), note) if x)))
+        out.extend([*dict.fromkeys(lines), ""])
     return re.sub(r"\n{3,}", "\n\n", "\n".join(out)).strip() + "\n"

@@ -66,6 +66,13 @@ Of 1,085 laws the register lists as in force (2026-12-23), 14 have no source pag
 repealed or expired are left out. A few it still calls in force are over by their own text: `ENDED` in
 `knesset.py` lists them, and their pages say so (`expired_on`).
 
+## The editor's remarks on the wording
+
+Notes such as `[במקור: מושל המחוז]`, `[צ"ל: פרק ב']` or `[כך נכתב במקור.]` interrupt the reading. The pages leave
+them out of the text and list them at the end, each with a link to its section and the words beside it
+(`common/asides.py`; `israel/remarks.py` says which notes these are). The JSON keeps them in their place. Other notes,
+on validity, updated sums or orders made under a provision, stay in the text.
+
 ## Missing texts
 
 `pipeline/israel/missing.py` writes a page for each law, regulation and bylaw that is known and has no text here:

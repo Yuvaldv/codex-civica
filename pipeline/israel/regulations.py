@@ -195,7 +195,7 @@ def convert(ids: list[str], *, offline: bool = False, dry_run: bool = False) -> 
         print(f"ok    {i}  {','.join(enabling) or '-':<16}  {parsed[i].title}")
         if not dry_run:
             PAGES_DIR.mkdir(parents=True, exist_ok=True)
-            (PAGES_DIR / f"{i}.md").write_text(fm + body, encoding="utf-8")
+            (PAGES_DIR / f"{i}.md").write_text(fm + laws.page_body(parsed[i], link), encoding="utf-8")
     for i, errors in sorted(failures.items()):
         print(f"FAIL  {i}  {records[i]['page']['title']}", *errors, sep="\n        ")
     print(f"{len(ids) - len(failures)} converted, {len(failures)} failed")

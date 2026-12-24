@@ -11,7 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from common.frontmatter import split_frontmatter  # noqa: E402
 from common.law_markdown import render_body  # noqa: E402
 from common.law_model import Amendment, flatten, from_json, load, to_json, walk  # noqa: E402
-from israel.convert import JSON_DIR, LABELS, PAGES_DIR, corpus_of, linker, without_year  # noqa: E402
+from israel.convert import JSON_DIR, LABELS, PAGES_DIR, corpus_of, linker, page_body, without_year  # noqa: E402
 from israel.knesset import hebrew_year, pending_amendments  # noqa: E402
 from israel.openlaw_parser import (  # noqa: E402
     RawPage, Unsupported, link_target, parse_page, resolve_links, spell_out_references, title_key)
@@ -300,7 +300,7 @@ class Published(unittest.TestCase):
                 law = load(path)
                 self.assertEqual(to_json(law), path.read_text(encoding="utf-8"))
                 page = (PAGES_DIR / f"{path.stem}.md").read_text(encoding="utf-8")
-                self.assertEqual(split_frontmatter(page)[1], render_body(law, LABELS, linker({}), nest_history=True))
+                self.assertEqual(split_frontmatter(page)[1], page_body(law, linker({})))
 
 
 if __name__ == "__main__":

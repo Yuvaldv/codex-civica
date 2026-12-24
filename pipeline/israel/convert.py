@@ -30,7 +30,7 @@ if str(PIPELINE_DIR) not in sys.path:
 from common.frontmatter import quote, render_frontmatter, split_frontmatter  # noqa: E402
 from common.law_markdown import render_body  # noqa: E402
 from common.law_model import Law, Run, to_json, walk  # noqa: E402
-from israel import knesset, wikisource  # noqa: E402
+from israel import knesset, remarks, wikisource  # noqa: E402
 from israel.openlaw_parser import (  # noqa: E402
     RawPage, Unsupported, parse_page, referenced_titles, resolve_links, spell_out_references, title_key)
 from israel.validate import validate  # noqa: E402
@@ -40,7 +40,8 @@ PAGES_DIR = ROOT / "laws" / "israel"
 JSON_DIR = ROOT / "data" / "laws" / "israel"
 CACHE_DIR = ROOT / "data" / "raw" / "israel" / "openlaw"
 
-LABELS = {"amended": "תיקונים", "signatures": "חתומים", "history": "מקורות רשמיים: הפרסום המקורי והתיקונים"}
+LABELS = {"amended": "תיקונים", "signatures": "חתומים", "history": "מקורות רשמיים: הפרסום המקורי והתיקונים",
+          "asides": remarks.HEADING}
 
 # Frontmatter that comes from the Knesset register and is still true of the new text.
 KEEP = ("law_id", "title_he", "title", "sidebar_label", "hide_table_of_contents", "publication_date",
@@ -140,6 +141,11 @@ def frontmatter(law: Law, fm: str) -> str:
         lines.append("pending_amendments:")
         lines += [f"  - {quote(f'{a.title} ({a.citation})')}" for a in law.pending]
     return render_frontmatter(lines)
+
+
+def page_body(law: Law, link) -> str:
+    """As it is checked, but with the editor's remarks on the wording at the end."""
+    return render_body(law, LABELS, link, nest_history=True, aside=remarks.is_remark)
 
 
 def load_raw(ids: dict[str, str], offline: bool) -> dict[str, dict]:
@@ -259,7 +265,7 @@ def convert(ids: list[str], *, offline: bool = False, dry_run: bool = False) -> 
             JSON_DIR.mkdir(parents=True, exist_ok=True)
             (JSON_DIR / f"{law_id}.json").write_text(to_json(law), encoding="utf-8")
             (PAGES_DIR / f"{law_id}.md").write_text(
-                frontmatter(law, existing_frontmatter(law_id)) + body, encoding="utf-8")
+                frontmatter(law, existing_frontmatter(law_id)) + page_body(law, link), encoding="utf-8")
 
     for law_id, errors in sorted(failures.items()):
         print(f"FAIL  {law_id}  {titles[law_id]}", *errors, sep="\n        ")
