@@ -60,7 +60,7 @@ const docsOf = ({files, path: route, mould}: any) => ({
 
 const config: Config = {
   title: 'Codex Civica',
-  tagline: 'The laws of the world, made readable.',
+  tagline: 'Civic legislation, made readable.',
   favicon: 'img/favicon.png',
 
   future: {
