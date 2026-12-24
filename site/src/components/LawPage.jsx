@@ -48,6 +48,16 @@ export function LawMetaBubbles({frontMatter: {law}, metadata}) {
   );
 }
 
+// The search of the official gazette, on the site of the Ministry of Justice.
+const GAZETTE = 'https://www.gov.il/he/departments/dynamiccollectors/gazette-official?skip=0';
+
+const Official = ({children}) => (
+  <p>
+    זהו אינו נוסח רשמי. הנוסח המחייב הוא זה שפורסם{' '}
+    <a href={GAZETTE} target="_blank" rel="noopener noreferrer">ברשומות</a>.{children}
+  </p>
+);
+
 export function MinistryAttribution({sourceUrl, sourceName}) {
   return (
     <div className={styles.oglAttribution} dir="rtl">
@@ -55,7 +65,7 @@ export function MinistryAttribution({sourceUrl, sourceName}) {
         הנוסח מתוך <a href={sourceUrl} target="_blank" rel="noopener noreferrer">{sourceName}</a>,
         כפי שנשמר ב<a href="https://www.over.org.il" target="_blank" rel="noopener noreferrer">גרסאות לעם</a>. הטקסט הומר למבנה של Codex Civica.
       </p>
-      <p>זהו אינו נוסח רשמי. הנוסח המחייב הוא זה שפורסם ברשומות.</p>
+      <Official />
     </div>
   );
 }
@@ -67,12 +77,12 @@ export function FileAttribution({sourceUrl, sourceName, children}) {
         הנוסח מתוך <a href={sourceUrl} target="_blank" rel="noopener noreferrer">הקובץ הרשמי</a> ({sourceName}).
         הטקסט הומר למבנה של Codex Civica.{children}
       </p>
-      <p>זהו אינו נוסח רשמי. הנוסח המחייב הוא זה שפורסם ברשומות.</p>
+      <Official />
     </div>
   );
 }
 
-export function WikisourceAttribution({sourceUrl, sourceName, revision, revised}) {
+export function WikisourceAttribution({sourceUrl, sourceName, revision, revised, children}) {
   return (
     <div className={styles.oglAttribution} dir="rtl">
       <p>
@@ -83,7 +93,7 @@ export function WikisourceAttribution({sourceUrl, sourceName, revision, revised}
         </a>
         . הטקסט הומר למבנה של Codex Civica, והדף מופץ באותו רישיון.
       </p>
-      <p>זהו אינו נוסח רשמי. הנוסח המחייב הוא זה שפורסם ברשומות.</p>
+      <Official>{children}</Official>
     </div>
   );
 }

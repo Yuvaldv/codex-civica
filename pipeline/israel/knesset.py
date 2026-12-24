@@ -122,6 +122,15 @@ def pending_amendments(registered: list[dict], history: list[Amendment]) -> list
 ODATA_V4 = "https://knesset.gov.il/OdataV4/ParliamentInfo"  # the only one that lists regulations
 
 
+REGULATIONS_SERIES = 370  # קובץ התקנות; the gazette's own search does not find the older booklets of the others
+
+
+def booklet(row: dict) -> str:
+    """The number of the gazette booklet that a regulation was published in."""
+    number = row.get("MagazineNumber") or ""
+    return number if row.get("PublicationSeriesID") == REGULATIONS_SERIES and number.isdigit() else ""
+
+
 def secondary(numbers: list[str]) -> dict[str, dict]:
     """Register record of each regulation: publication day, enabling laws, whether it was repealed.
 
@@ -139,7 +148,8 @@ def secondary(numbers: list[str]) -> dict[str, dict]:
         return [r for i in range(0, len(numbers), 20)
                 for r in rows(entity, " or ".join(f"{key} eq {n}" for n in numbers[i:i + 20]))]
 
-    out = {str(r["Id"]): {"id": r["Id"], "published": (r["PublicationDate"] or "")[:10], "laws": [], "repealed": False}
+    out = {str(r["Id"]): {"id": r["Id"], "published": (r["PublicationDate"] or "")[:10], "laws": [], "repealed": False,
+                          "booklet": booklet(r)}
            for r in about("KNS_SecondaryLaw", "Id")}
     for r in about("KNS_SecLawAuthorizingLaw", "SecondaryLawID"):
         if (entry := out.get(str(r["SecondaryLawID"]))) and str(r["AuthorizingLawID"]) not in entry["laws"]:

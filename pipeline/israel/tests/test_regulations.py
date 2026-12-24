@@ -11,6 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
 from common.frontmatter import split_frontmatter  # noqa: E402
 from israel import regulations as regs  # noqa: E402
+from israel.knesset import booklet  # noqa: E402
 from israel.openlaw_parser import RawPage, all_runs, link_runs, parse_page, resolve_links, spell_out_references  # noqa: E402
 
 PAGE = """<שם> תקנות לדוגמה, התש"ס-2000
@@ -69,6 +70,13 @@ class Published(unittest.TestCase):
             links |= {f"laws/israel/{i}" for i in re.findall(r'^  - "(\d+)"$', split_frontmatter(text)[0], re.M)}
             broken += [(page, link) for link in links - there]
         self.assertEqual(broken, [])
+
+
+class Booklet(unittest.TestCase):
+    def test_only_the_series_that_the_gazette_search_finds(self):
+        self.assertEqual(booklet({"PublicationSeriesID": 370, "MagazineNumber": "5898"}), "5898")
+        self.assertEqual(booklet({"PublicationSeriesID": 375, "MagazineNumber": "1129"}), "")
+        self.assertEqual(booklet({"PublicationSeriesID": 370, "MagazineNumber": None}), "")
 
 
 if __name__ == "__main__":

@@ -127,6 +127,8 @@ def frontmatter(law: Law, name: str, record: dict, enabling: list[str]) -> str:
         lines.append(f"register_id: {register['id']}")
     if register.get("published"):
         lines.append(f"publication_date: {register['published']}")
+    if register.get("booklet"):
+        lines.append(f"gazette_booklet: {quote(register['booklet'])}")
     if category:
         lines.append(f"category: {category}")
     if enabling:

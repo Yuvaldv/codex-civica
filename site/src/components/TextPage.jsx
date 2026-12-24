@@ -39,7 +39,12 @@ const PAGES = {
       </>
     ),
     Bottom: () => <WikisourceAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')}
-      revision={mark('revision')} revised={mark('updatedOn')} />,
+      revision={mark('revision')} revised={mark('updatedOn')}>
+      <If name="booklet">
+        {' '}הפרסום המקורי, בלי תיקונים מאוחרים:{' '}
+        <a href={mark('gazetteUrl')} target="_blank" rel="noopener noreferrer">חוברת {mark('booklet')}</a>.
+      </If>
+    </WikisourceAttribution>,
   },
   municipal: {
     Top: () => (

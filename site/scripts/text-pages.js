@@ -110,6 +110,30 @@ const siteLinks = (html, baseUrl, folder) => html
   .replace(/href="\.\.\/\.\.\/((?:laws|regulations)\/israel\/\d+)\.md/g, `href="${baseUrl}$1`)
   .replace(/href="\.\/(\d+)\.md/g, `href="${baseUrl}${folder}/$1`);
 
+// The search of the official gazette. It also finds numbers that contain the one asked for, so 29 finds
+// 12529 as well; the years around the publication leave only the right booklet.
+const GAZETTE = 'https://www.gov.il/he/departments/dynamiccollectors/gazette-official?skip=0';
+function gazetteUrl({gazette_booklet: booklet, publication_date: published}) {
+  if (!booklet) return GAZETTE;
+  const year = new Date(published).getUTCFullYear();
+  return `${GAZETTE}&FolderType=3&BookletNum=${booklet}&PublishDate_from=${year - 1}-01-01&PublishDate_to=${year + 1}-12-31`;
+}
+
+const OMITTED = /\((?:הטופס|הטפסים|התרשים|התרשימים|המפה|המפות)(?: הושמט[הו]?)\)/;
+const FORM = /^\s*- טופס (?:מס' ?)?[\dא-ת][^\s:.]{0,8}(?:\s*[:.]|\s+[-–]|\s*<|\s*$)/;
+
+/** Adds a link to the booklet after each form that the source names and leaves out. */
+function linkForms(markdown, data) {
+  if (!data.gazette_booklet) return markdown;
+  const link = ` <small class="site-note" data-pagefind-ignore>[לחוברת המקורית ברשומות](${gazetteUrl(data)})</small>`;
+  const lines = markdown.split('\n');
+  const next = i => lines.slice(i + 1).find(line => line.trim()) ?? '';
+  return lines.map((line, i) => {
+    const bare = FORM.test(line) && !/בוטל|נמחק/.test(line) && (/^(?:---|## |$)/.test(next(i)) || FORM.test(next(i)));
+    return bare || OMITTED.test(line) ? line + link : line;
+  }).join('\n');
+}
+
 /** Marks the notes on provisions that start on a later day; see future-notes.js. */
 const futureNotes = (html, badge) => html.replace(/<small>([\s\S]*?)<\/small>/g, (note, inner) => {
   const from = futureStart(inner.replace(/<[^>]*>/g, '').replace(/&quot;/g, '"'));
@@ -133,7 +157,7 @@ module.exports = function textPages({siteConfig, baseUrl}) {
           const {data, content} = matter(fs.readFileSync(path.join(ROOT, folder, `${id}.md`), 'utf8'));
           const law = describe(data, content);
           const enabling = (law.enabling ?? []).filter(i => names.has(i)).map(i => ({id: i, name: names.get(i)}));
-          const text = siteLinks(toHtml(content), baseUrl, folder);
+          const text = siteLinks(toHtml(linkForms(content, data)), baseUrl, folder);
           fs.writeFileSync(path.join(outDir, folder, `${id}.html`), fill(root, {
             ...law, id, enabling, enabled: enabling.length > 0,
             endedLabel: law.ended?.label, endedOn: law.ended?.on, repealed: law.ended?.label === 'בוטל',
@@ -143,6 +167,7 @@ module.exports = function textPages({siteConfig, baseUrl}) {
             temporaryOnly: law.temporary && !law.ended,
             sourceUrl: data.source_url, sourceName: data.source_name, revision: data.source_revision ?? null,
             updatedOn: data.source_revised_at ? hebrewDay(data.source_revised_at) : null,
+            booklet: data.gazette_booklet ?? null, gazetteUrl: gazetteUrl(data),
             html: pieces.notYet ? futureNotes(text, fill(pieces.notYet, {})) : text,
             data: inScript({id, name: law.name, description: law.description}),
             jsonLd: inScript(lawJsonLd({
@@ -160,3 +185,4 @@ module.exports.pagesOf = pagesOf;
 module.exports.cut = cut;
 module.exports.fill = fill;
 module.exports.markdown = markdown;
+module.exports.linkForms = linkForms;
