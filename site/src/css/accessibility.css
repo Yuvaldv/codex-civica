@@ -74,3 +74,16 @@ html[data-a11y-contrast] body :is([data-a11y-guide], .navbar-sidebar__backdrop) 
 html[data-a11y-contrast] body [data-a11y-guide='mask'] { box-shadow: 0 0 0 200vmax rgba(110, 110, 110, 0.75) !important; }
 
 [data-a11y-reading] { outline: 3px solid #d97706; outline-offset: 4px; }
+
+@media (max-width: 996px) {
+  html:is([data-a11y-size='150'], [data-a11y-size='175'], [data-a11y-size='200']) .navbar {
+    --ifm-navbar-padding-horizontal: 10px;
+  }
+  html:is([data-a11y-size='150'], [data-a11y-size='175'], [data-a11y-size='200']) .navbar__title { font-size: 17px; }
+  html:is([data-a11y-size='150'], [data-a11y-size='175'], [data-a11y-size='200']) .navbar__toggle { margin-inline-end: 6px; }
+  html:is([data-a11y-size='150'], [data-a11y-size='175'], [data-a11y-size='200']) .navbar__brand { margin-inline-end: 0; }
+}
+
+/* Room for the round button beside the links. */
+.footer { padding-inline: 80px; }
+.footer .footer__link-item { max-width: 100%; }
