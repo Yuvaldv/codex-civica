@@ -22,6 +22,9 @@ const madeUnder = (id: string) =>
 // How each law compared with the files of its official publications; see pipeline/israel/crosscheck.py.
 const crosschecks = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/crosscheck/israel.json'), 'utf8'));
 
+// The words that find each law in the search of the official gazette; see pipeline/israel/gazette_search.js.
+const gazette = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/gazette/israel.json'), 'utf8'));
+
 const READY = COUNTRIES.filter(country => country.ready);
 const isDraft = (url: string) =>
   COUNTRIES.some(({ready, pathPrefix}) => !ready && `${url}/`.includes(pathPrefix));
@@ -85,6 +88,7 @@ const config: Config = {
       });
       if (filePath.includes(`${path.sep}israel${path.sep}`)) {
         result.frontMatter.crosscheck = crosschecks[path.basename(filePath, '.md')] ?? null;
+        result.frontMatter.gazette = gazette[path.basename(filePath, '.md')] ?? null;
       }
       const made = filePath.includes(`${path.sep}israel${path.sep}`) ? madeUnder(path.basename(filePath, '.md')) : [];
       if (made.length) {

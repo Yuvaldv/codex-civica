@@ -100,6 +100,10 @@ amendments under it (`render_body(nest_history=True)`; flat where the first one 
 the Knesset's files. A publication that only has a booklet number links to the search of the official gazette, limited
 to the booklet and its years (`gazette.py`). A publication without either stands without a link.
 
+At the very bottom each law also links to its page on the Knesset's site and to the gazette's search for its name in the
+tables of contents of ספר החוקים. `gazette_search.js` tried the names beforehand (`data/gazette/israel.json`); a law
+that the search does not find links to the empty search form.
+
 ## Cross-check with the official files
 
 ```

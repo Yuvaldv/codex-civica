@@ -53,10 +53,13 @@ export function LawMetaBubbles({frontMatter: {law, crosscheck}, metadata}) {
 // The search of the official gazette, on the site of the Ministry of Justice.
 const GAZETTE = 'https://www.gov.il/he/departments/dynamiccollectors/gazette-official?skip=0';
 
-const Official = ({children}) => (
+// search: words of the tables of contents of the booklets of ספר החוקים.
+const Official = ({search, children}) => (
   <p>
     זהו אינו נוסח רשמי. הנוסח המחייב הוא זה שפורסם{' '}
-    <a href={GAZETTE} target="_blank" rel="noopener noreferrer">ברשומות</a>.{children}
+    <a href={search ? `${GAZETTE}&FolderType=1&DocSummary=${encodeURIComponent(search)}` : GAZETTE} target="_blank" rel="noopener noreferrer">
+      {search ? 'ברשומות (החוברות של חוק זה)' : 'ברשומות'}
+    </a>.{children}
   </p>
 );
 
@@ -93,7 +96,7 @@ export function FileAttribution({sourceUrl, sourceName, children}) {
   );
 }
 
-export function WikisourceAttribution({sourceUrl, sourceName, revision, revised, children}) {
+export function WikisourceAttribution({sourceUrl, sourceName, revision, revised, search, children}) {
   return (
     <div className={styles.oglAttribution} dir="rtl">
       <p>
@@ -104,7 +107,7 @@ export function WikisourceAttribution({sourceUrl, sourceName, revision, revised,
         </a>
         . הטקסט הומר למבנה של Codex Civica, והדף מופץ באותו רישיון.
       </p>
-      <Official>{children}</Official>
+      <Official search={search}>{children}</Official>
     </div>
   );
 }

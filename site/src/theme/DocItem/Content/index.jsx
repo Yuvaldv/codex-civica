@@ -61,9 +61,14 @@ function ConsolidatedAttribution() {
   const {frontMatter} = useDoc();
   if (frontMatter.text_version !== 'consolidated') return null;
 
-  const {source_name, source_url, source_revision, source_revised_at} = frontMatter;
+  const {law_id, gazette, source_name, source_url, source_revision, source_revised_at} = frontMatter;
   return <WikisourceAttribution sourceName={source_name} sourceUrl={source_url} revision={source_revision}
-    revised={hebrewDate(source_revised_at)} />;
+    revised={hebrewDate(source_revised_at)} search={gazette}>
+    {law_id && <>
+      {' '}כל הפרסומים והליכי החקיקה:{' '}
+      <a href={`https://main.knesset.gov.il/apps/legislation/main/laws/${law_id}`} target="_blank" rel="noopener noreferrer">דף החוק באתר הכנסת</a>.
+    </>}
+  </WikisourceAttribution>;
 }
 
 function OglAttribution() {
