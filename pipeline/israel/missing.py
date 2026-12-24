@@ -180,17 +180,16 @@ def bylaw_page(row: dict, authority: dict, reason: str, datasets: dict[str, str]
              f"authority_type: {quote(authority['סוג גוף'])}", f"district: {quote(authority['מחוז'])}", f"subject: {quote(row['נושא'])}",
              "description: " + quote(f"{title}: הנוסח חסר באתר. קישור למאגר משרד הפנים ופרטי קשר של {town}."),
              f"source_url: {quote(ministry)}", f"source_revised_at: {quote(row['תאריך עדכון'])}"]
-    files = [link("הקובץ במאגר משרד הפנים", row["קישור לקובץ"])]
+    # The ministry's direct addresses of files do not open in a browser, even for files that are known to exist.
+    archive = f"https://www.over.org.il/archive/{datasets[municipal.SUBJECTS + row['נושא']]}"
+    files = [f"{link(f'חוקי העזר בנושא {row["נושא"]} במאגר משרד הפנים', ministry)}. לאיתור, חפשו שם את {town}",
+             f"{link('הרשומה בארכיון "גרסאות לעם"', archive)}. לאיתור, חפשו שם {row['מזהה מסמך']}"]
     if reason == "the file holds another bylaw":
         gap = ["הקובץ שמשרד הפנים צירף לרשומה הזאת הוא של חוק עזר אחר, או שכותרתו שונה מהשם שברשימה."]
-        files[0] += " (כנראה של חוק עזר אחר)"
     elif reason.startswith("no .docx"):
         # The archive's download of this subject stopped midway (84 files in a row), so the file itself may be sound.
         gap = ["הטקסטים כאן נלקחים מהארכיון הציבורי \"גרסאות לעם\", ששומר עותק של מאגר משרד הפנים. "
-               "הקובץ של חוק העזר הזה חסר בארכיון."]
-        files[0] += ". אם הקישור לא נפתח, אפשר לבקש את הקובץ מהרשות"
-        archive = f"https://www.over.org.il/archive/{datasets[municipal.SUBJECTS + row['נושא']]}"
-        files.append(link("הרשומה בארכיון \"גרסאות לעם\"", archive) + f", בלי הקובץ. לאיתור, חפשו שם {row['מזהה מסמך']}")
+               "הקובץ של חוק העזר הזה חסר בארכיון. אפשר לבקש אותו מהרשות."]
     elif "<w:ins>" in reason:
         gap = ["בקובץ נשארו תיקונים שלא אושרו או נדחו, ולא ברור מהו הנוסח הסופי."]
     else:
@@ -203,7 +202,7 @@ def bylaw_page(row: dict, authority: dict, reason: str, datasets: dict[str, str]
         contact.append(link("אתר הרשות", site))
     if phone:
         contact.append(f"טלפון {phone}")
-    return page(front, title, gap, [*files, link(f"כל חוקי העזר בנושא {row['נושא']} במאגר", ministry)],
+    return page(front, title, gap, files,
                 [", ".join(contact) + " (לפי מאגר משרד הפנים)", mail(INTERIOR)])
 
 
