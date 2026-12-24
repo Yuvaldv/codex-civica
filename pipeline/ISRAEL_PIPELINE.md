@@ -148,7 +148,7 @@ top. gov.il gives the list of files only to its own page, so `gov_page.js` opens
 double the size of the repository, and the pages can be made again from the `.docx` files.
 
 Of 7,791 listed bylaws, 1,287 are marked repealed and left out, and 217 are listed twice (same authority and
-title; the last updated is kept). 6,148 are on the site. The other 139 are not (see Missing texts): 78 have no `.docx`, 58 files hold
+title; the last updated is kept). 6,148 are on the site. The other 139 are not (see Missing texts): 78 have no `.docx` (the archive's download of one subject, איכות הסביבה, stopped midway), 58 files hold
 another bylaw than the one listed, and 3 cannot be read (a scan, tracked changes, no title). A picture, a diagram or
 a drawn formula is replaced by a note that says so.
 

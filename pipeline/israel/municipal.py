@@ -54,8 +54,8 @@ def _rows(dataset: str) -> list[dict]:
             return rows
 
 
-def fetch() -> None:
-    CACHE_DIR.mkdir(parents=True, exist_ok=True)
+def list_datasets() -> dict[str, str]:
+    """Title -> id of the archive's lists of the ministry's database. Kept in datasets.json."""
     datasets: dict[str, str] = {}
     page = 1
     while True:
@@ -64,6 +64,13 @@ def fetch() -> None:
         if page * found["page_size"] >= found["total"]:
             break
         page += 1
+    CACHE_DIR.mkdir(parents=True, exist_ok=True)
+    (CACHE_DIR / "datasets.json").write_text(json.dumps(datasets, ensure_ascii=False), encoding="utf-8")
+    return datasets
+
+
+def fetch() -> None:
+    datasets = list_datasets()
     rows = []
     for title, dataset in sorted(datasets.items()):
         if not title.startswith(SUBJECTS):

@@ -173,7 +173,7 @@ def home_page(address: str | None) -> str | None:
     return (m[1] or "http://") + m[2] if m and m[2] not in SHARED_SITES else None
 
 
-def bylaw_page(row: dict, authority: dict, reason: str) -> str:
+def bylaw_page(row: dict, authority: dict, reason: str, datasets: dict[str, str]) -> str:
     title, town = " ".join(row["שם חוק"].split()), row["גוף מוניציפלי"]
     ministry = municipal.MINISTRY + row["מזהה נושא"]
     front = [f"title: {quote(title)}", "hide_table_of_contents: true", f"authority: {quote(town)}",
@@ -185,8 +185,12 @@ def bylaw_page(row: dict, authority: dict, reason: str) -> str:
         gap = ["הקובץ שמשרד הפנים צירף לרשומה הזאת הוא של חוק עזר אחר, או שכותרתו שונה מהשם שברשימה."]
         files[0] += " (כנראה של חוק עזר אחר)"
     elif reason.startswith("no .docx"):
-        gap = ["המאגר של משרד הפנים מפרט את חוק העזר, אבל הקובץ שלו לא נמצא. כדאי לבקש אותו מהרשות."]
-        files = []  # the archive could not download it from the ministry either: the address does not open
+        # The archive's download of this subject stopped midway (84 files in a row), so the file itself may be sound.
+        gap = ["הטקסטים כאן נלקחים מהארכיון הציבורי \"גרסאות לעם\", ששומר עותק של מאגר משרד הפנים. "
+               "הקובץ של חוק העזר הזה חסר בארכיון."]
+        files[0] += ". אם הקישור לא נפתח, אפשר לבקש את הקובץ מהרשות"
+        archive = f"https://www.over.org.il/archive/{datasets[municipal.SUBJECTS + row['נושא']]}"
+        files.append(link("הרשומה בארכיון \"גרסאות לעם\"", archive) + f", בלי הקובץ. לאיתור, חפשו שם {row['מזהה מסמך']}")
     elif "<w:ins>" in reason:
         gap = ["בקובץ נשארו תיקונים שלא אושרו או נדחו, ולא ברור מהו הנוסח הסופי."]
     else:
@@ -206,6 +210,8 @@ def bylaw_page(row: dict, authority: dict, reason: str) -> str:
 def missing_bylaws() -> dict[str, str]:
     rows = json.loads((municipal.CACHE_DIR / "bylaws.json").read_text(encoding="utf-8"))
     bodies = json.loads((municipal.CACHE_DIR / "authorities.json").read_text(encoding="utf-8"))
+    lists = municipal.CACHE_DIR / "datasets.json"
+    datasets = json.loads(lists.read_text(encoding="utf-8")) if lists.exists() else municipal.list_datasets()
     authorities = {a["גוף מוניציפלי"]: a for a in bodies if a["קוד סוג ארגון"] == "4"}
     here = {p.stem for p in municipal.PAGES_DIR.glob("[0-9]*.md") if not is_missing(p)}
     key = lambda r: (r["גוף מוניציפלי"], municipal._letters(r["שם חוק"]))  # noqa: E731
@@ -218,7 +224,7 @@ def missing_bylaws() -> dict[str, str]:
         reason = municipal.convert_one((row, authorities[row["גוף מוניציפלי"]]))[2]
         if reason and reason != "repealed" and key(row) not in known:
             known.add(key(row))
-            out[doc_id] = bylaw_page(row, authorities[row["גוף מוניציפלי"]], reason)
+            out[doc_id] = bylaw_page(row, authorities[row["גוף מוניציפלי"]], reason, datasets)
     return out
 
 
