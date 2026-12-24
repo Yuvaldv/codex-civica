@@ -7,7 +7,7 @@ import styles from './regulations.module.css';
 export function EnabledBy({kind, asOf, children}) {
   return (
     <div className={styles.enabledBy} role="note" dir="rtl">
-      <strong>{kind}</strong>{children}. הנוסח כפי שהופיע במקור ביום {asOf}. לא נבדק אם הוא בתוקף היום.
+      <strong>{kind}</strong>{children}.{asOf} לא נבדק אם הוא בתוקף היום.
     </div>
   );
 }

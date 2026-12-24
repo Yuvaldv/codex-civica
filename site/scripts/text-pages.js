@@ -167,6 +167,7 @@ module.exports = function textPages({siteConfig, baseUrl}) {
             temporaryOnly: law.temporary && !law.ended,
             sourceUrl: data.source_url, sourceName: data.source_name, revision: data.source_revision ?? null,
             updatedOn: data.source_revised_at ? hebrewDay(data.source_revised_at) : null,
+            consolidated: data.text_version === 'consolidated', warning: data.warning ?? null, warningNote: data.warning_note ?? null,
             booklet: data.gazette_booklet ?? null, gazetteUrl: gazetteUrl(data),
             html: pieces.notYet ? futureNotes(text, fill(pieces.notYet, {})) : text,
             data: inScript({id, name: law.name, description: law.description}),

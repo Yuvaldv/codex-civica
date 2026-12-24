@@ -75,7 +75,16 @@ def _html_table(node: Node, link: Callable[[Run], str | None]) -> str:
             + (f"<tbody>{body}</tbody>" if body else "") + "</table>")
 
 
-def render_body(law: Law, labels: dict[str, str], link: Callable[[Run], str | None]) -> str:
+def _starts_with_original(law: Law) -> bool:
+    """Whether the first publication is the law itself, so that the others can stand under it."""
+    def words(text: str) -> set[str]:
+        return set(re.findall(r"[^\W\d_]{2,}", text))
+    first = words(law.history[0].title or "")
+    return len(law.history) > 1 and bool(first) and len(first - words(law.title)) <= len(first) // 4
+
+
+def render_body(law: Law, labels: dict[str, str], link: Callable[[Run], str | None], *,
+                nest_history: bool = False) -> str:
     out: list[str] = [f"# {escape(law.title)}", ""]
 
     def runs(rs: list[Run]) -> str:
@@ -146,9 +155,11 @@ def render_body(law: Law, labels: dict[str, str], link: Callable[[Run], str | No
         out.append("")
     if law.history:
         out.extend([f"## {labels['history']}", ""])
-        for a in law.history:
+        nested = nest_history and _starts_with_original(law)
+        for i, a in enumerate(law.history):
             citation = f"<del>{escape(a.citation)}</del>" if a.struck else escape(a.citation)
             text = " – ".join(x for x in (citation, escape(a.title or "")) if x)
-            out.append(f"- [{text}]({a.url})" if a.url else f"- {_guard(text)}")
+            indent = "  " if nested and i else ""
+            out.append(f"{indent}- [{text}]({a.url})" if a.url else f"{indent}- {_guard(text)}")
         out.append("")
     return re.sub(r"\n{3,}", "\n\n", "\n".join(out)).strip() + "\n"

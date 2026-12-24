@@ -6,8 +6,9 @@ import {useLocation} from '@docusaurus/router';
 import DocBreadcrumbs from '@theme/DocBreadcrumbs';
 import NotFoundContent from '@theme/NotFound/Content';
 import {countryForPath} from '../countryConfig';
+import {NotCompared} from './CrossCheck';
 import {EndedBadge, EndedNotice, LawBadge, NotYetBadge} from './ForceStatus';
-import {Bubble, Bubbles, FileAttribution, MinistryAttribution, WikisourceAttribution} from './LawPage';
+import {Bubble, Bubbles, FileAttribution, OriginalWarning, MinistryAttribution, WikisourceAttribution} from './LawPage';
 import {BylawOf, EnabledBy, ExtensionOrder, Treaty} from './Regulations';
 
 // The page of one text in a collection too large to compile text by text. It is rendered once, with
@@ -26,11 +27,13 @@ const PAGES = {
           <Bubble>{mark('category')}</Bubble>
           <If name="ended"><EndedBadge label={mark('endedLabel')} /></If>
           <If name="temporaryOnly"><LawBadge law={{temporary: true}} /></If>
+          <If name="consolidated"><NotCompared /></If>
         </Bubbles>
+        <If name="warning"><OriginalWarning title={mark('warning')} note={mark('warningNote')} /></If>
         <If name="repealed"><EndedNotice label="בוטל" /></If>
         <If name="lapsed"><EndedNotice label="פקע" /></If>
         <If name="endedOn"><EndedNotice label="פקע" on={mark('endedDay')} /></If>
-        <EnabledBy kind={mark('kind')} asOf={mark('updatedOn')}>
+        <EnabledBy kind={mark('kind')} asOf={<If name="consolidated"> הנוסח כפי שהופיע במקור ביום {mark('updatedOn')}.</If>}>
           <If name="enabled">
             {' '}מכוח <ul>{'@@each enabling@@'}<li><Link to={`/laws/israel/${mark('item.id')}`}>{mark('item.name')}</Link></li>{'@@end enabling@@'}</ul>
           </If>
@@ -38,13 +41,15 @@ const PAGES = {
         {'@@piece notYet@@'}<NotYetBadge from="9999-12-31" />{'@@end notYet@@'}
       </>
     ),
-    Bottom: () => <WikisourceAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')}
+    Bottom: () => <><If name="warning"><FileAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} /></If>
+      <If name="consolidated"><WikisourceAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')}
       revision={mark('revision')} revised={mark('updatedOn')}>
+      {' '}לא השווינו את הנוסח לחוברות הרשמיות.
       <If name="booklet">
         {' '}הפרסום המקורי, בלי תיקונים מאוחרים:{' '}
         <a href={mark('gazetteUrl')} target="_blank" rel="noopener noreferrer">חוברת {mark('booklet')}</a>.
       </If>
-    </WikisourceAttribution>,
+    </WikisourceAttribution></If></>,
   },
   municipal: {
     Top: () => (

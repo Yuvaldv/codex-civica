@@ -19,6 +19,9 @@ let regulations: Entry[] | undefined;
 const madeUnder = (id: string) =>
   (regulations ||= fullRegulations(generated('regulationIndex')) as Entry[]).filter(r => r.enabling.includes(id));
 
+// How each law compared with the files of its official publications; see pipeline/israel/crosscheck.py.
+const crosschecks = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/crosscheck/israel.json'), 'utf8'));
+
 const READY = COUNTRIES.filter(country => country.ready);
 const isDraft = (url: string) =>
   COUNTRIES.some(({ready, pathPrefix}) => !ready && `${url}/`.includes(pathPrefix));
@@ -80,6 +83,9 @@ const config: Config = {
       Object.assign(result.frontMatter, {
         law, title: law.name, description: law.description, displayed_sidebar: 'lawsSidebar',
       });
+      if (filePath.includes(`${path.sep}israel${path.sep}`)) {
+        result.frontMatter.crosscheck = crosschecks[path.basename(filePath, '.md')] ?? null;
+      }
       const made = filePath.includes(`${path.sep}israel${path.sep}`) ? madeUnder(path.basename(filePath, '.md')) : [];
       if (made.length) {
         // Only what the list shows: this goes into the script of the page.

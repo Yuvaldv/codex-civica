@@ -93,6 +93,40 @@ table with inconsistent merged cells or another slip in the source.
 - **Slips of the source**, such as an unclosed bracket or a tag inside a tag, are mended in `openlaw_parser._tidy`.
 - Laws and regulations link to each other's pages. Convert the regulations first, then the laws (`--all --offline`).
 
+## Official publications
+
+At the bottom of every law and regulation stands the list of its official publications, the original first and its
+amendments under it (`render_body(nest_history=True)`; flat where the first one is not the law itself). A law links to
+the Knesset's files. A publication that only has a booklet number links to the search of the official gazette, limited
+to the booklet and its years (`gazette.py`). A publication without either stands without a link.
+
+## Cross-check with the official files
+
+```
+python3 pipeline/israel/official.py       # text of every official file of the Knesset -> data/raw/israel/official/
+python3 pipeline/israel/crosscheck.py     # ~5 minutes; writes data/crosscheck/israel.json, which the site reads
+```
+
+Every word of a law is looked for, in its place, in the files of the law and its amendments. The page shows the result:
+
+| Label | Meaning |
+|---|---|
+| הוצלב מול מקור רשמי | every publication has a file, and every word was found |
+| נמצא הבדל | words or numbers that are not as in the files; the page lists them |
+| הוצלב חלקית | nothing differs, but some publications have no file |
+| לא הוצלב | no file at all; and every regulation, whose booklets are only on the gazette's site |
+
+A finding is never corrected by the script: it can be a mistake of the text, of the scan, or an amendment made in
+another law. The check finds words that were not published. It cannot see an amendment that the text left out.
+
+## Orders published as files
+
+`import_orders.py --fetch` makes four pages in `regulations/israel/` from the ministries' own files: the free import
+order (2014) and the personal import order (2019), read from PDF, and two short orders whose text stands in the script.
+The last run compares each page with its file, letter for letter or word for word, and writes nothing that differs. No
+official consolidated text of these orders exists, so the pages carry `text_version: as_enacted` and a warning at the
+top. gov.il gives the list of files only to its own page, so `gov_page.js` opens the page in a browser.
+
 ## Municipal bylaws
 
 `pipeline/israel/municipal.py` converts the bylaws (חוקי עזר) of the Interior Ministry's database, from the

@@ -49,7 +49,7 @@ for (const [country, dir] of Object.entries(SOURCES)) {
 const regulations = [];
 const regulationsDir = path.resolve(__dirname, '../../regulations/israel');
 for (const file of fs.readdirSync(regulationsDir).sort()) {
-  if (!/^\d+\.md$/.test(file)) continue;
+  if (!file.endsWith('.md') || file === 'index.md' || file === 'page.md') continue;
   const {data, content} = matter(fs.readFileSync(path.join(regulationsDir, file), 'utf8'));
   const {name, year, kind, category, enabling, temporary, ended} = describeRegulation(data, content);
   regulations.push({

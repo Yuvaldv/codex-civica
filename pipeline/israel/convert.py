@@ -40,7 +40,7 @@ PAGES_DIR = ROOT / "laws" / "israel"
 JSON_DIR = ROOT / "data" / "laws" / "israel"
 CACHE_DIR = ROOT / "data" / "raw" / "israel" / "openlaw"
 
-LABELS = {"amended": "תיקונים", "signatures": "חתומים", "history": "פרסומים ותיקונים"}
+LABELS = {"amended": "תיקונים", "signatures": "חתומים", "history": "מקורות רשמיים: הפרסום המקורי והתיקונים"}
 
 # Frontmatter that comes from the Knesset register and is still true of the new text.
 KEEP = ("law_id", "title_he", "title", "sidebar_label", "hide_table_of_contents", "publication_date",
@@ -239,7 +239,7 @@ def convert(ids: list[str], *, offline: bool = False, dry_run: bool = False) -> 
             resolve_links(law, corpus, pages, full_titles | {i: x.title for i, x in laws.items()})
         # Anchors as they will be after this run: new laws from the parse, others from disk.
         link = linker({i: {n.anchor for n in walk(law.body) if n.anchor} for i, law in laws.items()})
-        bodies = {i: render_body(law, LABELS, link) for i, law in sorted(laws.items())}
+        bodies = {i: render_body(law, LABELS, link, nest_history=True) for i, law in sorted(laws.items())}
         rejected = {i: errors for i, body in bodies.items()
                     if (errors := validate(laws[i], raw[i]["page"]["content"], body, i))}
         failures.update(rejected)

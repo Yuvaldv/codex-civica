@@ -179,7 +179,7 @@ def convert(ids: list[str], *, offline: bool = False, dry_run: bool = False) -> 
         for law in parsed.values():
             resolve_links(law, corpus, external, full)
         link = linker()
-        bodies = {i: render_body(law, laws.LABELS, link) for i, law in parsed.items()}
+        bodies = {i: render_body(law, laws.LABELS, link, nest_history=True) for i, law in parsed.items()}
         rejected = {i: errors for i, body in bodies.items()
                     if (errors := validate(parsed[i], records[i]["page"]["content"], body, i,
                                                needs_sections=False))}  # a short order may have none

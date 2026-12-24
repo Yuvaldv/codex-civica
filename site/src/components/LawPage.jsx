@@ -3,6 +3,7 @@ import Head from '@docusaurus/Head';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import lawJsonLd from '../../scripts/law-json-ld';
 import {countryForPath} from '../countryConfig';
+import {CrossCheckBubble} from './CrossCheck';
 import {EndedBadge, LawBadge, NotYetBadge, useNotYet} from './ForceStatus';
 import styles from '../theme/DocItem/Content/styles.module.css';
 
@@ -32,7 +33,7 @@ export function LawSeoHead({frontMatter, metadata}) {
 export const Bubble = ({children}) => <span className={styles.bubble}>{children}</span>;
 export const Bubbles = ({children}) => <div className={`${styles.lawMeta} ${styles.lawMetaRtl}`}>{children}</div>;
 
-export function LawMetaBubbles({frontMatter: {law}, metadata}) {
+export function LawMetaBubbles({frontMatter: {law, crosscheck}, metadata}) {
   const stillAhead = useNotYet(law?.notYet?.from);
   if (!law) return null;
 
@@ -44,6 +45,7 @@ export function LawMetaBubbles({frontMatter: {law}, metadata}) {
         <span key={text} className={styles.bubble}>{text}</span>
       ))}
       {law.ended ? <EndedBadge label={law.ended.label} /> : law.notYet && stillAhead ? <NotYetBadge from={law.notYet.from} /> : law.temporary ? <LawBadge law={law} /> : law.status && <span className={`${styles.bubble} ${tone}`}>{law.status}</span>}
+      {crosscheck !== undefined && <CrossCheckBubble result={crosscheck} />}
     </div>
   );
 }
@@ -57,6 +59,15 @@ const Official = ({children}) => (
     <a href={GAZETTE} target="_blank" rel="noopener noreferrer">ברשומות</a>.{children}
   </p>
 );
+
+// On a page that holds the text as published, without later amendments.
+export function OriginalWarning({title, note}) {
+  return (
+    <div className={styles.originalTextWarning} role="note" dir="rtl">
+      <strong>שימו לב: {title}</strong> {note} אין להסתמך על דף זה כעל הדין הקיים.
+    </div>
+  );
+}
 
 export function MinistryAttribution({sourceUrl, sourceName}) {
   return (

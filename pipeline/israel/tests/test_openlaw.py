@@ -283,7 +283,7 @@ class Published(unittest.TestCase):
                 law = load(path)
                 self.assertEqual(to_json(law), path.read_text(encoding="utf-8"))
                 page = (PAGES_DIR / f"{path.stem}.md").read_text(encoding="utf-8")
-                self.assertEqual(split_frontmatter(page)[1], render_body(law, LABELS, linker({})))
+                self.assertEqual(split_frontmatter(page)[1], render_body(law, LABELS, linker({}), nest_history=True))
 
 
 if __name__ == "__main__":

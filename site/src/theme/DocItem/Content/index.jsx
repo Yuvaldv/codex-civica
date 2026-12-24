@@ -4,6 +4,7 @@ import {useDoc} from '@docusaurus/plugin-content-docs/client';
 import {countryForPath} from '../../../countryConfig';
 import {EndedNotice, NotYetNotice} from '../../../components/ForceStatus';
 import {LawMetaBubbles, LawSeoHead, WikisourceAttribution, hebrewDate} from '../../../components/LawPage';
+import {CrossCheck} from '../../../components/CrossCheck';
 import {RegulationsOfLaw} from '../../../components/Regulations';
 import styles from './styles.module.css';
 
@@ -118,6 +119,7 @@ export default function DocItemContentWrapper(props) {
         data-pagefind-body={frontMatter.law && ready ? '' : undefined}>
         <Content {...props} />
       </div>
+      {frontMatter.crosscheck !== undefined && <CrossCheck result={frontMatter.crosscheck} />}
       <OglAttribution />
       <ConsolidatedAttribution />
     </>

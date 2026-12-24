@@ -18,6 +18,7 @@ from dataclasses import dataclass, replace
 from urllib.parse import quote
 
 from common.law_model import Amendment, Law, Node, Run, Source, flatten, walk
+from israel.gazette import booklet_url
 from israel.tex import linear
 
 HE = "א-ת"
@@ -743,7 +744,7 @@ def parse_history(text: str) -> list[Amendment]:
     out: list[Amendment] = []
     if "((" not in text:  # ק"ת תשע"א, 1287; תשע"ג, 374
         return [Amendment(c) for part in text.split(";") if (c := flatten(parse_inline(part)).strip(" .\n"))]
-    volume = ""
+    volume = series = ""
     i = 0
     while (i := text.find("((", i)) >= 0:
         end = _remark_end(text, i)
@@ -756,10 +757,15 @@ def parse_history(text: str) -> list[Amendment]:
         citation = flatten(runs)
         if m := re.match(r"[^,]*תש[^,\s]*", citation):
             volume = m.group(0)
+            series = re.match(r"(.*?)\s*תש", volume).group(1) or series  # a year alone continues the series
+        elif re.match(r"\D+\d{4},", citation):
+            volume = series = ""  # the gazette of the Mandate
         elif volume:
             citation = f"{volume}, {citation}"
         title = flatten(parse_inline(rest[0])) if rest else None
-        out.append(Amendment(citation, title, reshumot_url(rest[1]) if len(rest) > 1 else None,
+        year = re.search(r"תש\S*$", volume)
+        url = reshumot_url(rest[1]) or (year and booklet_url(f"{series} {year[0]}", rest[1])) if len(rest) > 1 else None
+        out.append(Amendment(citation, title, url or None,
                              struck=bool(runs) and all(r.kind == "struck" for r in runs)))
         i = end
     return out

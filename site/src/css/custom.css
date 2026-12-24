@@ -327,3 +327,21 @@ html[dir='rtl'] aside.theme-doc-sidebar-container {
 .law-consolidated .markdown small {
   color: var(--ifm-color-emphasis-700);
 }
+
+/* The official files in the list of publications: a PDF of the Knesset, a booklet of the gazette. */
+.law-consolidated .markdown li > a:is([href^='https://fs.knesset.gov.il/'], [href^='https://www.gov.il/BlobFolder/'])::before,
+.law-consolidated .markdown li > a[href*='/dynamiccollectors/gazette-official']::before {
+  content: '';
+  display: inline-block;
+  width: 1.15em;
+  height: 1.35em;
+  margin-inline-end: 0.45em;
+  vertical-align: -0.3em;
+  background: no-repeat center / contain;
+}
+.law-consolidated .markdown li > a:is([href^='https://fs.knesset.gov.il/'], [href^='https://www.gov.il/BlobFolder/'])::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 23 27'%3E%3Cpath d='M3 0h12l8 8v16a3 3 0 0 1-3 3H3a3 3 0 0 1-3-3V3a3 3 0 0 1 3-3z' fill='%23c62828'/%3E%3Cpath d='M15 0l8 8h-6a2 2 0 0 1-2-2z' fill='%23ef9a9a'/%3E%3Ctext x='11.5' y='20.5' font-family='Arial,sans-serif' font-size='8.6' font-weight='700' text-anchor='middle' fill='%23fff'%3EPDF%3C/text%3E%3C/svg%3E");
+}
+.law-consolidated .markdown li > a[href*='/dynamiccollectors/gazette-official']::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 23 27'%3E%3Cpath d='M3 0h12l8 8v16a3 3 0 0 1-3 3H3a3 3 0 0 1-3-3V3a3 3 0 0 1 3-3z' fill='%231565c0'/%3E%3Cpath d='M15 0l8 8h-6a2 2 0 0 1-2-2z' fill='%2390caf9'/%3E%3Cpath d='M5 13h13M5 17h13M5 21h8' stroke='%23fff' stroke-width='1.8'/%3E%3C/svg%3E");
+}
