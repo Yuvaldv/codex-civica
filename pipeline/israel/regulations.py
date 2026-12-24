@@ -156,8 +156,8 @@ def convert(ids: list[str], *, offline: bool = False, dry_run: bool = False) -> 
     failures: dict[str, list[str]] = {}
     law_names = {p.stem: laws.field(laws.existing_frontmatter(p.stem), "title_he")
                  for p in laws.PAGES_DIR.glob("[0-9]*.md")}
-    on_site = {p.stem: laws.field(split_frontmatter(p.read_text(encoding="utf-8"))[0], "title_he")
-               for p in PAGES_DIR.glob("[0-9]*.md")}
+    fronts = {p.stem: split_frontmatter(p.read_text(encoding="utf-8"))[0] for p in PAGES_DIR.glob("[0-9]*.md")}
+    on_site = {i: laws.field(fm, "title_he") for i, fm in fronts.items() if not laws.field(fm, "missing_text")}
     # A new regulation that fails gets no page, so nothing may link to it: go again without it.
     while True:
         parsed: dict[str, Law] = {}

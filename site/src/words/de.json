@@ -1,6 +1,6 @@
 {
   "dir": "ltr",
-  "status": {"notYet": "Noch nicht in Kraft", "temporary": "Befristet", "repealed": "Aufgehoben", "expired": "Außer Kraft"},
+  "status": {"notYet": "Noch nicht in Kraft", "temporary": "Befristet", "repealed": "Aufgehoben", "expired": "Außer Kraft", "missing": "Text fehlt"},
   "notices": {
     "notYetTitle": "Dieses Gesetz ist noch nicht in Kraft.",
     "notYet": "Inkrafttreten: {day}.",

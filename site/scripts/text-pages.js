@@ -134,8 +134,9 @@ module.exports = function textPages({siteConfig, baseUrl}) {
           const enabling = (law.enabling ?? []).filter(i => names.has(i)).map(i => ({id: i, name: names.get(i)}));
           const text = siteLinks(toHtml(editText ? editText(content, data) : content), baseUrl, folder);
           const blank = Object.fromEntries(['kind', 'category', 'status', 'notYet', 'temporary'].map(key => [key, null]));
-          fs.writeFileSync(path.join(outDir, folder, `${id}.html`), fill(root, {
-            ...blank, ...law, id, enabling, enabled: enabling.length > 0,
+          const missing = Boolean(data.missing_text);
+          const page = fill(root, {
+            ...blank, ...law, missing, found: !missing, id, enabling, enabled: enabling.length > 0,
             endedLabel: ended?.label, endedOn: ended?.on, endedDay: day(ended?.on),
             repealed: ended?.kind === 'repealed', lapsed: ended?.kind === 'expired' && !ended.on,
             startsOn: day(law.notYet?.from), partly: law.notYet?.partly,
@@ -148,7 +149,10 @@ module.exports = function textPages({siteConfig, baseUrl}) {
             html: pieces.notYet ? futureNotes(text, fill(pieces.notYet, {})) : text,
             data: inScript({id, name: law.name, description: law.description}),
             jsonLd: inScript(lawJsonLd({law, frontMatter: data, id, country, url: `${siteConfig.url}${baseUrl}${folder}/${id}`})),
-          }));
+          });
+          // A page that only says that the text is missing is kept from search engines and from the search here.
+          fs.writeFileSync(path.join(outDir, folder, `${id}.html`), missing
+            ? page.replace('</head>', '<meta name="robots" content="noindex"></head>').replace(/ data-pagefind-body(?:="[^"]*")?/, '') : page);
         }
       }
     },

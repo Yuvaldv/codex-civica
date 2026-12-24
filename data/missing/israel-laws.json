@@ -1,0 +1,574 @@
+{
+ "2000254": [
+  {
+   "name": "חוק הסדרים במשק המדינה (תיקוני חקיקה להשגת יעדי התקציב), התשמ\"ח-1988",
+   "date": "1988-04-17",
+   "original": true,
+   "files": [
+    "https://fs.knesset.gov.il/11/law/11_lsr_210660.PDF"
+   ]
+  }
+ ],
+ "2000256": [
+  {
+   "name": "חוק הסדרים במשק המדינה (תיקוני חקיקה), התש\"ן-1990",
+   "date": "1990-04-06",
+   "original": true,
+   "files": [
+    "https://fs.knesset.gov.il/12/law/12_lsr_210812.PDF"
+   ]
+  }
+ ],
+ "2000258": [
+  {
+   "name": "חוק הסדרים במשק המדינה (תיקוני חקיקה), התשנ\"א-1991",
+   "date": "1991-03-27",
+   "original": true,
+   "files": [
+    "https://fs.knesset.gov.il/12/law/12_lsr_211727.PDF"
+   ]
+  }
+ ],
+ "2000822": [
+  {
+   "name": "חוק לתיקון דיני הרשויות המקומיות (אישור חוקי עזר ופרסומם), התשמ\"ח-1988",
+   "date": "1988-06-01",
+   "original": true,
+   "files": [
+    "https://fs.knesset.gov.il/11/law/11_lsr_210652.PDF"
+   ]
+  }
+ ],
+ "2000863": [
+  {
+   "name": "חוק גיל הנישואין, התש\"י-1950",
+   "date": "1950-08-09",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/1/law/1_lsr_208167.PDF"
+   ]
+  },
+  {
+   "name": "חוק שיווי זכויות האישה, התשי\"א-1951",
+   "date": "1951-07-26",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/1/law/1_lsr_209710.PDF"
+   ]
+  },
+  {
+   "name": "חוק לתיקון דיני העונשין (עבירות שוחד), התשי\"ב-1952",
+   "date": "1952-03-06",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/1/law/1_lsr_203718.PDF"
+   ]
+  },
+  {
+   "name": "חוק לתיקון דיני עונשין (תקיפת שוטרים), התשי\"ב-1952",
+   "date": "1952-04-03",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/2/law/2_lsr_209206.PDF"
+   ]
+  },
+  {
+   "name": "חוק לתיקון פקודת העמדת עבריינים במבחן, התשי\"ד-1953",
+   "date": "1953-12-31",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/2/law/2_lsr_209028.PDF"
+   ]
+  },
+  {
+   "name": "חוק לתיקון פקודת החוק הפלילי (שילוח אש בכלי רכב ובכלי טיס), התשי\"ד-1953",
+   "date": "1954-01-06",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/2/law/2_lsr_209291.PDF"
+   ]
+  },
+  {
+   "name": "חוק לתיקון דיני העונשין (דרכי ענישה), התשי\"ד-1954",
+   "date": "1954-09-17",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/2/law/2_lsr_203726.PDF"
+   ]
+  },
+  {
+   "name": "חוק לתיקון פקודת החוק הפלילי (פריצה לבנינים), התשט\"ו-1955",
+   "date": "1955-05-25",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/2/law/2_lsr_203727.PDF"
+   ]
+  },
+  {
+   "name": "חוק לתיקון פקודת החוק הפלילי (השחתת פניהם של מקרקעין), התשי\"ז-1957",
+   "date": "1957-01-24",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/3/law/3_lsr_209290.PDF"
+   ]
+  },
+  {
+   "name": "חוק לתיקון דיני העונשין (עובדי הציבור), התשי\"ז-1957",
+   "date": "1957-04-11",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/3/law/3_lsr_209205.PDF"
+   ]
+  },
+  {
+   "name": "חוק בתי המשפט, התשי\"ז-1957",
+   "date": "1957-08-01",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/3/law/3_lsr_208115.PDF"
+   ]
+  },
+  {
+   "name": "חוק לתיקון דיני העונשין (ביטחון המדינה), התשי\"ז-1957",
+   "date": "1957-08-09",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/3/law/3_lsr_209199.PDF"
+   ]
+  },
+  {
+   "name": "חוק לתיקון דיני עונשין (ריבוי נישואין), התשי\"ט-1959",
+   "date": "1959-07-30",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/3/law/3_lsr_209203.PDF"
+   ]
+  },
+  {
+   "name": "חוק הנוער (טיפול והשגחה), התש\"ך-1960",
+   "date": "1960-07-14",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/4/law/4_lsr_210372.PDF"
+   ]
+  },
+  {
+   "name": "חוק בתי המשפט (עבירות שעונשן מוות), התשכ\"א-1961",
+   "date": "1961-02-06",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/4/law/4_lsr_208144.PDF"
+   ]
+  },
+  {
+   "name": "חוק לתיקון פקודת החוק הפלילי (מס' 17), התשכ\"ב-1962",
+   "date": "1962-02-07",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/5/law/5_lsr_209289.PDF"
+   ]
+  },
+  {
+   "name": "חוק לתיקון דיני העונשין (עבירות זנות), התשכ\"ב-1962",
+   "date": "1962-05-23",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/5/law/5_lsr_209201.PDF"
+   ]
+  },
+  {
+   "name": "חוק לתיקון דיני העונשין (דרכי ענישה) (תיקון מס' 5), התשכ\"ג-1963",
+   "date": "1963-06-13",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/5/law/5_lsr_209216.PDF"
+   ]
+  },
+  {
+   "name": "חוק לתיקון דיני העונשין (עבירות מרמה, סחיטה ועושק), התשכ\"ג-1963",
+   "date": "1963-08-15",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/5/law/5_lsr_209195.PDF"
+   ]
+  },
+  {
+   "name": "חוק לתיקון דיני העונשין (משחקים אסורים, הגרלות והימורים), התשכ\"ד-1964",
+   "date": "1964-01-29",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/5/law/5_lsr_209193.PDF"
+   ]
+  },
+  {
+   "name": "חוק לתיקון פקודת החוק הפלילי, התשכ\"ד-1964",
+   "date": "1964-02-13",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/5/law/5_lsr_209287.PDF"
+   ]
+  },
+  {
+   "name": "חוק לתיקון פקודת הפרוצדורה הפלילית (מעצר וחיפושים), התשכ\"ה-1964",
+   "date": "1964-12-03",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/5/law/5_lsr_209288.PDF"
+   ]
+  },
+  {
+   "name": "חוק לתיקון פקודת החוק הפלילי (מס' 24), התשכ\"ה-1965",
+   "date": "1965-01-21",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/5/law/5_lsr_209286.PDF"
+   ]
+  },
+  {
+   "name": "חוק הכשרות המשפטית והאפוטרופסות (תיקון), התשכ\"ה-1965",
+   "date": "1965-03-18",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/5/law/5_lsr_208474.PDF"
+   ]
+  },
+  {
+   "name": "חוק סדר הדין הפלילי, התשכ\"ה-1965",
+   "date": "1965-07-15",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/5/law/5_lsr_211740.PDF"
+   ]
+  },
+  {
+   "name": "חוק לשון הרע, התשכ\"ה-1965",
+   "date": "1965-07-30",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/5/law/5_lsr_208497.PDF"
+   ]
+  },
+  {
+   "name": "חוק לתיקון פקודת החוק הפלילי (מס' 28), התשכ\"ו-1966",
+   "date": "1966-07-29",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/6/law/6_lsr_209285.PDF"
+   ]
+  },
+  {
+   "name": "חוק לתיקון דיני הראיות, התשכ\"ח-1968",
+   "date": "1968-08-09",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/6/law/6_lsr_209380.PDF"
+   ]
+  },
+  {
+   "name": "חוק ועדות חקירה, התשכ\"ט-1968",
+   "date": "1969-01-08",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/6/law/6_lsr_208334.PDF"
+   ]
+  },
+  {
+   "name": "חוק לתיקון פקודת החוק הפלילי (מס' 32), התשל\"א-1971",
+   "date": "1971-04-02",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/7/law/7_lsr_209283.PDF"
+   ]
+  },
+  {
+   "name": "חוק לתיקון פקודת החוק הפלילי (מס' 31), התשל\"א-1971",
+   "date": "1971-04-02",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/7/law/7_lsr_209284.PDF"
+   ]
+  },
+  {
+   "name": "חוק לתיקון פקודת החוק הפלילי (מס' 34), התשל\"ב-1972",
+   "date": "1972-08-01",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/7/law/7_lsr_209282.PDF"
+   ]
+  },
+  {
+   "name": "חוק לתיקון פקודת החוק הפלילי (מס' 35), התשל\"ג-1973",
+   "date": "1973-04-20",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/7/law/7_lsr_209281.PDF"
+   ]
+  },
+  {
+   "name": "חוק לתיקון פקודת החוק הפלילי (מס' 36), התשל\"ה-1975",
+   "date": "1975-02-13",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/8/law/8_lsr_209280.PDF"
+   ]
+  },
+  {
+   "name": "חוק לתיקון פקודת החוק הפלילי (תיקון מס' 37), התשל\"ה-1975",
+   "date": "1975-06-05",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/8/law/8_lsr_209279.PDF"
+   ]
+  },
+  {
+   "name": "חוק לתיקון דיני העונשין (הפסקת הריון), התשל\"ז-1977",
+   "date": "1977-02-09",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/8/law/8_lsr_209189.PDF"
+   ]
+  }
+ ],
+ "2000911": [
+  {
+   "name": "חוק לתיקון פקודת הפטנטים והמדגמים, התשי\"א-1951",
+   "date": "1951-01-18",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/1/law/1_lsr_209314.PDF"
+   ]
+  },
+  {
+   "name": "חוק לתיקון פקודת הפטנטים והמדגמים, התשי\"ב-1952",
+   "date": "1952-06-12",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/2/law/2_lsr_209313.PDF"
+   ]
+  },
+  {
+   "name": "חוק לתיקון פקודת הפטנטים והמדגמים, התשכ\"א-1960",
+   "date": "1961-01-04",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/4/law/4_lsr_209312.PDF"
+   ]
+  },
+  {
+   "name": "חוק הפטנטים, התשכ\"ז-1967",
+   "date": "1967-08-17",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/6/law/6_lsr_209311.PDF"
+   ]
+  },
+  {
+   "name": "חוק לתיקון דיני הקניין הרוחני (התאמה להוראות הסכם הטריפס), התש\"ס-1999",
+   "date": "1999-12-30",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/15/law/15_lsr_300176.pdf"
+   ]
+  },
+  {
+   "name": "חוק לתיקון דיני הקניין הרוחני (הטלת סמכות הרשם על אחרים), התשס\"א-2000",
+   "date": "2000-11-23",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/15/law/15_lsr_300272.pdf"
+   ]
+  },
+  {
+   "name": "חוק לתיקון דיני הקניין הרוחני (תיקוני חקיקה), התשס\"ב-2002",
+   "date": "2002-06-13",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/15/law/15_lsr_300497.pdf"
+   ]
+  },
+  {
+   "name": "חוק זכות יוצרים, התשס\"ח-2007",
+   "date": "2007-11-25",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/17/law/17_lsr_300007.pdf"
+   ]
+  },
+  {
+   "name": "חוק לתיקון פקודת הפטנטים והמדגמים (מס' 9), התשס\"ח-2008",
+   "date": "2008-06-16",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/17/law/17_lsr_299920.pdf"
+   ]
+  },
+  {
+   "name": "חוק העיצובים, התשע\"ז-2017",
+   "date": "2017-08-07",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/20/law/20_lsr_390481.pdf"
+   ]
+  }
+ ],
+ "2001140": [
+  {
+   "name": "חוק עונש מאסר שגזר בית משפט צבאי בחבל עזה (הוראות מעבר), התשס\"ז-2007",
+   "date": "2007-03-28",
+   "original": true,
+   "files": [
+    "https://fs.knesset.gov.il/17/law/17_lsr_300018.pdf"
+   ]
+  }
+ ],
+ "2001275": [
+  {
+   "name": "חוק להארכת תוקף של תקנות שעת חירום (פיקוח על כלי שיט) (תיקון), התשל\"ה-1974",
+   "date": "1975-01-09",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/8/law/8_lsr_209966.PDF"
+   ]
+  },
+  {
+   "name": "חוק לתיקון תקנות שעת חירום (פיקוח על כלי שיט) (מס' 3), התשל\"ז-1977",
+   "date": "1977-03-11",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/8/law/8_lsr_209965.PDF"
+   ]
+  },
+  {
+   "name": "חוק רשות הספנות והנמלים, התשס\"ד-2004",
+   "date": "2004-07-22",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/16/law/16_lsr_299597.pdf"
+   ]
+  },
+  {
+   "name": "חוק הספנות (כלי שיט זר בשליטה של גורם ישראלי), התשס\"ה-2005",
+   "date": "2005-08-21",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/16/law/16_lsr_299883.pdf"
+   ]
+  },
+  {
+   "name": "חוק הספנות (עבירות נגד ביטחון השיט הבין-לאומי ומתקנים ימיים), התשס\"ח-2008",
+   "date": "2008-09-02",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/17/law/17_lsr_300003.pdf"
+   ]
+  }
+ ],
+ "2001345": [
+  {
+   "name": "חוק ההתיישנות, התשי\"ח-1958",
+   "date": "1958-04-06",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/3/law/3_lsr_208303.PDF"
+   ]
+  },
+  {
+   "name": "חוק הספנות (כלי שיט), התש\"ך-1960",
+   "date": "1960-08-14",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/4/law/4_lsr_209011.PDF"
+   ]
+  },
+  {
+   "name": "חוק הספנות (הגבלת אחריותם של בעלי כלי שיט), התשכ\"ה-1965",
+   "date": "1965-07-29",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/5/law/5_lsr_209010.PDF"
+   ]
+  },
+  {
+   "name": "חוק הספנות (ימאים), התשל\"ג-1973",
+   "date": "1973-08-24",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/7/law/7_lsr_209012.PDF"
+   ]
+  }
+ ],
+ "2001420": [
+  {
+   "name": "חוק מס הכנסה (ניכויים מיוחדים בשל אינפלציה) (הוראת שעה ותיקוני חוק), התשמ\"ב-1982",
+   "date": "1982-08-18",
+   "original": true,
+   "files": [
+    "https://fs.knesset.gov.il/10/law/10_lsr_208723.PDF"
+   ]
+  }
+ ],
+ "2142135": [
+  {
+   "name": "חוק הסמכת שירות הביטחון הכללי לסייע במאמץ הלאומי לצמצום התפשטות נגיף הקורונה החדש (הוראת שעה), התש\"ף-2020",
+   "date": "2020-07-01",
+   "original": true,
+   "files": [
+    "https://fs.knesset.gov.il/23/law/23_lsr_575397.pdf"
+   ]
+  },
+  {
+   "name": "חוק הסמכת שירות הביטחון הכללי לסייע במאמץ הלאומי לצמצום התפשטות נגיף הקורונה החדש (הוראת שעה) (תיקון), התש\"ף-2020",
+   "date": "2020-07-21",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/23/law/23_lsr_577453.pdf"
+   ]
+  }
+ ],
+ "2160254": [
+  {
+   "name": "חוק הכשרות המשפטית והאפוטרופסות, התשכ\"ב-1962",
+   "date": "1962-08-17",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/5/law/5_lsr_208473.PDF"
+   ]
+  },
+  {
+   "name": "חוק העמותות, התש\"ם-1980",
+   "date": "1980-08-12",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/9/law/9_lsr_209222.PDF"
+   ]
+  }
+ ],
+ "2222476": [
+  {
+   "name": "חוק תקציב נוסף לשנת הכספים 2024 (מס' 2), התשפ\"ד-2024",
+   "date": "2024-09-30",
+   "original": true,
+   "files": [
+    "https://fs.knesset.gov.il/25/law/25_lsr_5000471.pdf"
+   ]
+  },
+  {
+   "name": "חוק תקציב נוסף לשנת הכספים 2024 (מס' 3), התשפ\"ה-2024",
+   "date": "2024-12-25",
+   "original": false,
+   "files": [
+    "https://fs.knesset.gov.il/25/law/25_lsr_5358265.pdf"
+   ]
+  }
+ ],
+ "2245145": [
+  {
+   "name": "חוק התקציב לשנת הכספים 2026, התשפ\"ו-2026",
+   "date": "2026-06-16",
+   "original": true,
+   "files": [
+    "https://fs.knesset.gov.il/25/law/25_lsr_14001342.pdf"
+   ]
+  }
+ ]
+}

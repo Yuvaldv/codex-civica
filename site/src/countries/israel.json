@@ -102,7 +102,7 @@
       },
       "filter": {
         "example": "למשל: חניה",
-        "fields": {"authority": "רשות מקומית", "category": "נושא", "year": "שנת פרסום", "authorityType": "סוג רשות", "district": "מחוז"},
+        "fields": {"authority": "רשות מקומית", "category": "נושא", "year": "שנת פרסום", "authorityType": "סוג רשות", "district": "מחוז", "status": "מצב"},
         "suggest": {"key": "authority", "example": "למשל: חיפה", "missing": "לא נמצאה רשות מתאימה"},
         "details": ["authority", "category", "year"]
       },

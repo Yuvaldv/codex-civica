@@ -27,7 +27,7 @@ export default function DocItemContentWrapper(props) {
         </div>
       )}
       <LawSeoHead frontMatter={frontMatter} metadata={metadata} />
-      <LawMetaBubbles law={law}>{Labels && <Labels frontMatter={frontMatter} />}</LawMetaBubbles>
+      <LawMetaBubbles law={law} missing={frontMatter.missing_text}>{Labels && <Labels frontMatter={frontMatter} />}</LawMetaBubbles>
       {law?.notYet && <NotYetNotice {...law.notYet} />}
       {law?.ended && <EndedNotice {...law.ended} />}
       {Top && <Top frontMatter={frontMatter} />}
@@ -35,7 +35,7 @@ export default function DocItemContentWrapper(props) {
       <div
         className={frontMatter.text_version === 'consolidated' ? 'law-consolidated' : undefined}
         data-pagefind-filter={law ? `type:${place.collection.type}` : undefined}
-        data-pagefind-body={law && country.ready ? '' : undefined}>
+        data-pagefind-body={law && country.ready && !frontMatter.missing_text ? '' : undefined}>
         <Content {...props} />
       </div>
       {Bottom && <Bottom frontMatter={frontMatter} />}

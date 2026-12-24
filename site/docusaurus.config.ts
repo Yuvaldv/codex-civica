@@ -24,12 +24,16 @@ const READY = COUNTRIES.filter(country => country.ready);
 const isDraft = (url: string) =>
   COLLECTIONS.some(({country, path: route}) => !country.ready && `${url}/`.includes(`/${route}/`));
 
-function textDate(url: string): string | null {
+function textAt(url: string): string {
   const collection = COLLECTIONS.find(({path: route}) => url.includes(`/${route}/`));
   const file = collection && path.join(ROOT, collection.files, `${url.split('/').pop()}.md`);
-  if (!file || !fs.existsSync(file)) return null;
-  const text = fs.readFileSync(file, 'utf8');
-  return text.match(/^source_revised_at: "(\d{4}-\d\d-\d\d)/m)?.[1] ?? null;
+  return file && fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';
+}
+
+const isMissing = (url: string) => /^missing_text: true$/m.test(textAt(url).split('\n---', 1)[0]);
+
+function textDate(url: string): string | null {
+  return textAt(url).match(/^source_revised_at: "(\d{4}-\d\d-\d\d)/m)?.[1] ?? null;
 }
 
 // By default the minifier writes every Hebrew letter as \u05d0: six bytes in place of two,
@@ -121,6 +125,7 @@ const config: Config = {
             (await defaultCreateSitemapItems(params))
               .filter(item => !isDraft(item.url))
               .flatMap(item => pagesOf(item.url)?.map((url: string) => ({...item, url})) ?? [item])
+              .filter(item => !isMissing(item.url)) // only says that the text is missing
               .map(item => ({...item, lastmod: textDate(item.url)})),
         },
         theme: {

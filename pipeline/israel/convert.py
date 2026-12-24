@@ -177,9 +177,10 @@ def anchors_on(law_id: str) -> set[str]:
 
 @cache
 def on_this_site() -> dict[str, str]:
-    """Address of a source page -> its page here: laws and regulations."""
-    return {field(split_frontmatter(p.read_text(encoding="utf-8"))[0], "source_url"): f"{folder}/{p.stem}"
-            for folder in ("laws/israel", "regulations/israel") for p in (ROOT / folder).glob("[0-9]*.md")}
+    """Address of a source page -> its page here: laws and regulations. Not where the text is missing here."""
+    pages = {f"{folder}/{p.stem}": split_frontmatter(p.read_text(encoding="utf-8"))[0]
+             for folder in ("laws/israel", "regulations/israel") for p in (ROOT / folder).glob("[0-9]*.md")}
+    return {field(fm, "source_url"): page for page, fm in pages.items() if not field(fm, "missing_text")}
 
 
 def linker(anchors: dict[str, set[str]]):
@@ -275,7 +276,8 @@ def main() -> int:
     parser.add_argument("--dry-run", action="store_true", help="parse and validate, write no laws")
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(message)s")
-    ids = args.law_id or sorted(p.stem for p in PAGES_DIR.glob("[0-9]*.md"))
+    ids = args.law_id or sorted(p.stem for p in PAGES_DIR.glob("[0-9]*.md")
+                                if not field(existing_frontmatter(p.stem), "missing_text"))  # see missing.py
     return convert(ids, offline=args.offline, dry_run=args.dry_run)
 
 

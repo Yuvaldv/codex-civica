@@ -3,7 +3,7 @@ import Head from '@docusaurus/Head';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import lawJsonLd from '../../scripts/law-json-ld';
 import {countryForPath, useCountry} from '../countryConfig';
-import {EndedBadge, LawBadge, NotYetBadge, useNotYet} from './ForceStatus';
+import {EndedBadge, LawBadge, MissingBadge, NotYetBadge, useNotYet} from './ForceStatus';
 import styles from '../theme/DocItem/Content/styles.module.css';
 
 // Parts shared by the pages Docusaurus builds (theme/DocItem/Content) and those of TextPage.jsx.
@@ -21,7 +21,7 @@ export function LawSeoHead({frontMatter, metadata}) {
       <html lang={country.lang} dir={country.dir} />
       <meta property="og:locale" content={country.locale} />
       <meta property="og:type" content={law ? 'article' : 'website'} />
-      {!country.ready && <meta name="robots" content="noindex" />}
+      {(!country.ready || frontMatter.missing_text) && <meta name="robots" content="noindex" />}
       {jsonLd && <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>}
     </Head>
   );
@@ -34,7 +34,7 @@ export const Bubbles = ({children}) => {
 };
 
 /** children: labels that only this country has. */
-export function LawMetaBubbles({law, children}) {
+export function LawMetaBubbles({law, missing, children}) {
   const stillAhead = useNotYet(law?.notYet?.from);
   if (!law) return null;
 
@@ -43,6 +43,7 @@ export function LawMetaBubbles({law, children}) {
     <Bubbles>
       {[law.kind, law.authority, law.year, law.category, law.ministry].filter(Boolean).map(text => <Bubble key={text}>{text}</Bubble>)}
       {law.ended ? <EndedBadge label={law.ended.label} /> : law.notYet && stillAhead ? <NotYetBadge from={law.notYet.from} /> : law.temporary ? <LawBadge law={law} /> : law.status && <span className={`${styles.bubble} ${tone}`}>{law.status}</span>}
+      {missing && <MissingBadge />}
       {children}
     </Bubbles>
   );

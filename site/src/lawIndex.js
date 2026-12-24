@@ -34,7 +34,7 @@ export async function loadForFilter(key, name) {
   const full = entries.map(entry => ({
     ...entry,
     ...Object.fromEntries((filter.orNone ?? []).map(field => [field, entry[field] ?? list.none])),
-    status: entry.ended ?? (entry.notYet?.from > today ? status.notYet : entry.temporary ? status.temporary : undefined),
+    status: entry.missing ? status.missing : entry.ended ?? (entry.notYet?.from > today ? status.notYet : entry.temporary ? status.temporary : undefined),
     ...(filter.text && {text: entry.url ? filter.text.file : filter.text.here}),
     ...(laws.length && {law: (entry.enabling ?? []).map(id => names.get(id))}),
     ...(filter.searchIn && {words: words(filter.searchIn.map(field => entry[field]).join(' '))}),

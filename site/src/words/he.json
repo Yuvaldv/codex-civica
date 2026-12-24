@@ -1,6 +1,6 @@
 {
   "dir": "rtl",
-  "status": {"notYet": "טרם בתוקף", "temporary": "הוראת שעה", "repealed": "בוטל", "expired": "פקע"},
+  "status": {"notYet": "טרם בתוקף", "temporary": "הוראת שעה", "repealed": "בוטל", "expired": "פקע", "missing": "נוסח חסר"},
   "notices": {
     "notYetTitle": "חוק זה טרם נכנס לתוקף.",
     "notYet": "יום התחילה: {day}.",

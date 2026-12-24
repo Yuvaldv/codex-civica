@@ -1,5 +1,6 @@
 .badge {
   display: inline-block;
+  align-self: center; /* beside the taller bubbles */
   padding: 0 0.45rem;
   border: 1px solid #b45309;
   border-radius: 4px;

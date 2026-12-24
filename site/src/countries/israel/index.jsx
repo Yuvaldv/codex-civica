@@ -1,6 +1,6 @@
 import React from 'react';
 import Link from '@docusaurus/Link';
-import {EndedBadge, EndedNotice, LawBadge, NotYetBadge} from '../../components/ForceStatus';
+import {EndedBadge, EndedNotice, LawBadge, MissingBadge, NotYetBadge} from '../../components/ForceStatus';
 import {Bubble, Bubbles} from '../../components/LawPage';
 import {If, mark} from '../../components/mould';
 import {CrossCheck, CrossCheckBubble, NotCompared} from './CrossCheck';
@@ -10,15 +10,15 @@ import {BylawOf, EnabledBy, ExtensionOrder, RegulationsOfLaw, Treaty} from './Re
 // What stands around the text on the pages of Israel; see ../pages.jsx.
 export default {
   laws: {
-    Labels: ({frontMatter}) => frontMatter.crosscheck !== undefined && <CrossCheckBubble result={frontMatter.crosscheck} />,
+    Labels: ({frontMatter}) => frontMatter.crosscheck !== undefined && !frontMatter.missing_text && <CrossCheckBubble result={frontMatter.crosscheck} />,
     Top: ({frontMatter}) => (
       <>
         {frontMatter.regulations && <RegulationsOfLaw regulations={frontMatter.regulations} />}
-        <OriginalTextWarning frontMatter={frontMatter} />
+        {!frontMatter.missing_text && <OriginalTextWarning frontMatter={frontMatter} />}
         <PendingAmendments frontMatter={frontMatter} />
       </>
     ),
-    Bottom: ({frontMatter}) => (
+    Bottom: ({frontMatter}) => !frontMatter.missing_text && (
       <>
         {frontMatter.crosscheck !== undefined && <CrossCheck result={frontMatter.crosscheck} />}
         <ConsolidatedAttribution frontMatter={frontMatter} />
@@ -35,6 +35,7 @@ export default {
           <If name="ended"><EndedBadge label={mark('endedLabel')} /></If>
           <If name="temporaryOnly"><LawBadge law={{temporary: true}} /></If>
           <If name="consolidated"><NotCompared /></If>
+          <If name="missing"><MissingBadge /></If>
         </Bubbles>
         <If name="warning"><OriginalWarning title={mark('warning')} note={mark('warningNote')} /></If>
         <If name="repealed"><EndedNotice kind="repealed" /></If>
@@ -66,11 +67,12 @@ export default {
           <If name="year"><Bubble>{mark('year')}</Bubble></If>
           <Bubble>{mark('category')}</Bubble>
           <If name="temporary"><LawBadge law={{temporary: true}} /></If>
+          <If name="missing"><MissingBadge /></If>
         </Bubbles>
         <BylawOf authority={mark('authority')} authorityQuery={mark('authorityQuery')} authorityType={mark('authorityType')} district={mark('district')} asOf={mark('updatedOn')} />
       </>
     ),
-    Bottom: () => <MinistryAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} />,
+    Bottom: () => <If name="found"><MinistryAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} /></If>,
   },
   'extension-orders': {
     Top: () => (

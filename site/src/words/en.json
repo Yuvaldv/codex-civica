@@ -1,6 +1,6 @@
 {
   "dir": "ltr",
-  "status": {"notYet": "Not yet in force", "temporary": "Temporary", "repealed": "Repealed", "expired": "Expired"},
+  "status": {"notYet": "Not yet in force", "temporary": "Temporary", "repealed": "Repealed", "expired": "Expired", "missing": "Text missing"},
   "notices": {
     "notYetTitle": "This law is not yet in force.",
     "notYet": "It starts on {day}.",

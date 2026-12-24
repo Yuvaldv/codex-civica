@@ -111,7 +111,7 @@ function describeBylaw(frontMatter) {
     year: year(frontMatter.publication_date) || (inName ? Number(inName[1]) : null),
     category, authority, authorityType, district,
     temporary: Boolean(frontMatter.temporary),
-    description: shorten(`${name}: נוסח משולב של חוק העזר של ${authority} בנושא ${category}, לקריאה חינם ב-Codex Civica.`),
+    description: frontMatter.missing_text ? frontMatter.description : shorten(`${name}: נוסח משולב של חוק העזר של ${authority} בנושא ${category}, לקריאה חינם ב-Codex Civica.`),
   };
 }
 
@@ -222,8 +222,8 @@ function lawPage(id) {
     crosscheck: json('data/crosscheck/israel.json')[id] ?? null, // pipeline/israel/crosscheck.py
     gazette: json('data/gazette/israel.json')[id] ?? null, // pipeline/israel/gazette_search.js
     // Only what the list shows: this goes into the script of the page.
-    ...(made.length && {regulations: made.map(({id: regulation, name, ended, temporary}) =>
-      ({id: regulation, name, ...(ended && {ended}), ...(temporary && {temporary})}))}),
+    ...(made.length && {regulations: made.map(({id: regulation, name, ended, temporary, missing}) =>
+      ({id: regulation, name, ...(ended && {ended}), ...(temporary && {temporary}), ...(missing && {missing})}))}),
   };
 }
 

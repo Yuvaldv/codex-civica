@@ -58,11 +58,19 @@ export function EndedNotice({kind, on, note}) {
   );
 }
 
+/** On a text that the site knows of and does not have. */
+export function MissingBadge({words}) {
+  const own = useWords();
+  return <Badge>{(words ?? own).status.missing}</Badge>;
+}
+
 // The mark next to a law's name in lists, which may be of another country than the page.
 export function LawBadge({law}) {
   const own = useWords();
   const words = law.country ? wordsFor(countryOf(law.country)) : own;
-  if (law.ended) return <EndedBadge label={law.ended} />;
-  if (law.temporary) return <Badge>{words.status.temporary}</Badge>;
-  return law.notYet ? <NotYetBadge from={law.notYet.from} words={words} /> : null;
+  const state = law.ended ? <EndedBadge label={law.ended} />
+    : law.temporary ? <Badge>{words.status.temporary}</Badge>
+      : law.notYet ? <NotYetBadge from={law.notYet.from} words={words} /> : null;
+  // One with a `url` has no page here, only the official file.
+  return law.missing || law.url ? <>{state} <MissingBadge words={words} /></> : state;
 }

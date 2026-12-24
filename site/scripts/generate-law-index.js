@@ -38,7 +38,7 @@ function listOf(country, name) {
   const folder = path.join(ROOT, collection.files ?? collection.path);
   const texts = [...textsIn(folder), ...withoutText(folder, partOf)].map(text => ({text, law: describe(text.data, text.content)}));
   if (sort) texts.sort((a, b) => sort({...a.law, name: a.law.name + (a.text.part ?? '')}, {...b.law, name: b.law.name + (b.text.part ?? '')}));
-  return texts.map(({text: {id, url, part = ''}, law}) => {
+  return texts.map(({text: {id, data, url, part = ''}, law}) => {
     const entry = {id, name: law.name + part};
     for (const key of shownKeys(collection)) {
       const value = key === 'category' && law.subjects ? law.subjects : law[key];
@@ -47,6 +47,7 @@ function listOf(country, name) {
     if (law.temporary) entry.temporary = true;
     if (law.notYet) entry.notYet = law.notYet;
     if (law.ended) entry.ended = law.ended.label;
+    if (data.missing_text) entry.missing = true;
     if (url) entry.url = url;
     return entry;
   });

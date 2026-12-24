@@ -62,9 +62,18 @@ The register marks a law "in force" from the day it is published. If it starts l
 `in_force_from`, plus `in_force_partly` when some sections start on another day, and the site shows it as not
 yet in force. Provisions that start later are found by the source's own notes, see `site/scripts/future-notes.js`.
 
-Of 1,085 laws the register lists as in force (2026-12-23), 14 are not on the site: they have no source page. Laws the register calls
+Of 1,085 laws the register lists as in force (2026-12-23), 14 have no source page, and get a page that says so (see Missing texts). Laws the register calls
 repealed or expired are left out. A few it still calls in force are over by their own text: `ENDED` in
 `knesset.py` lists them, and their pages say so (`expired_on`).
+
+## Missing texts
+
+`pipeline/israel/missing.py` writes a page for each law, regulation and bylaw that is known and has no text here:
+what is missing, the official files and whom to ask. Run it after the scripts of these collections. The pages
+have `missing_text: true`: the site labels them נוסח חסר, and keeps them from search engines, from the sitemap and
+from the search inside texts. 14 laws, 8 regulations and 134 bylaws (2026-12-24; five more bylaws are listed twice).
+The Knesset's files of the laws are in `data/missing/israel-laws.json`. Scanned treaties and extension orders carry
+the label in the lists, which link to their files.
 
 ## Adding a country
 
@@ -78,8 +87,8 @@ its own model (`uk/ir.py`) and has not been moved yet. Stages and the publishing
 `pipeline/israel/regulations.py` converts regulations, orders and rules with the same parser and checks:
 `--title`, `--titles-file` or `--all`. Pages go to `regulations/israel/<Wikisource page id>.md`. As with the
 bylaws there is no JSON copy. The source has 4,956 titles that are not laws (2026-12-23), and 4,934 are on the
-site. The other 22 are not: about 14 are guidelines or lists of links and not legislation, and the rest have a
-table with inconsistent merged cells or another slip in the source.
+site. About 14 of the others are guidelines or lists of links and not legislation; 8 have a table with
+inconsistent merged cells or another slip in the source (see Missing texts).
 
 - **Enabling laws** come from the opening words, up to the approvals, and otherwise from the register
   (`KNS_SecLawAuthorizingLaw`, OData v4). If neither gives a law on the site, none is shown.
@@ -139,7 +148,7 @@ top. gov.il gives the list of files only to its own page, so `gov_page.js` opens
 double the size of the repository, and the pages can be made again from the `.docx` files.
 
 Of 7,791 listed bylaws, 1,287 are marked repealed and left out, and 217 are listed twice (same authority and
-title; the last updated is kept). 6,148 are on the site. The other 139 are not: 78 have no `.docx`, 58 files hold
+title; the last updated is kept). 6,148 are on the site. The other 139 are not (see Missing texts): 78 have no `.docx`, 58 files hold
 another bylaw than the one listed, and 3 cannot be read (a scan, tracked changes, no title). A picture, a diagram or
 a drawn formula is replaced by a note that says so.
 
