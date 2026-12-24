@@ -5,7 +5,7 @@ description: Terms and conditions for using Codex Civica.
 
 # Terms & Conditions
 
-_Last updated: 2026-12-22_
+_Last updated: 2026-12-24_
 
 ## 1. What this site is
 
@@ -45,4 +45,4 @@ These terms may be updated from time to time as the project evolves. Continued u
 
 ## 8. Contact
 
-Questions, corrections, or issues can be raised via [GitHub Issues](https://github.com/Yuvaldv/codex-civica/issues).
+Questions, corrections, or issues can be raised by email at [contact@justsocial.io](mailto:contact@justsocial.io) or via [GitHub Issues](https://github.com/Yuvaldv/codex-civica/issues).

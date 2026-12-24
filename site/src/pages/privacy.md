@@ -5,7 +5,7 @@ description: Privacy policy for Codex Civica.
 
 # Privacy Policy
 
-_Last updated: 2026-12-23_
+_Last updated: 2026-12-24_
 
 ## Overview
 
@@ -37,4 +37,4 @@ If the site's data practices change (for example, if analytics are introduced in
 
 ## Contact
 
-Questions about this policy can be raised via [GitHub Issues](https://github.com/Yuvaldv/codex-civica/issues).
+Questions about this policy can be raised by email at [contact@justsocial.io](mailto:contact@justsocial.io) or via [GitHub Issues](https://github.com/Yuvaldv/codex-civica/issues).

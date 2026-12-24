@@ -5,7 +5,7 @@ description: Accessibility commitment and known limitations for Codex Civica.
 
 # Accessibility Policy
 
-_Last updated: 2026-08-09_
+_Last updated: 2026-12-24_
 
 ## Our commitment
 
@@ -25,4 +25,4 @@ Codex Civica aims to make legislative text readable and navigable for as many pe
 
 ## Reporting an issue
 
-If you encounter an accessibility barrier on this site — content that isn't reachable by keyboard, isn't announced correctly by a screen reader, or is otherwise hard to use — please let us know via [GitHub Issues](https://github.com/Yuvaldv/codex-civica/issues). Include the page URL and, if possible, the assistive technology and browser you were using. We treat accessibility reports as bugs and prioritize fixes accordingly.
+If you encounter an accessibility barrier on this site — content that isn't reachable by keyboard, isn't announced correctly by a screen reader, or is otherwise hard to use — please let us know by email at [contact@justsocial.io](mailto:contact@justsocial.io) or via [GitHub Issues](https://github.com/Yuvaldv/codex-civica/issues). Include the page URL and, if possible, the assistive technology and browser you were using. We treat accessibility reports as bugs and prioritize fixes accordingly.
