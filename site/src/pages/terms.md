@@ -9,15 +9,15 @@ _Last updated: 2026-12-24_
 
 ## 1. What this site is
 
-Codex Civica publishes reformatted, machine-assisted renderings of publicly available legislation of the State of Israel. It is an independent, unofficial reference project produced by JustSocial. It is **not** a government publication, is **not** affiliated with the Knesset, the Israeli government, or any ministry, and has no official standing.
+Codex Civica publishes reformatted, machine-assisted renderings of publicly available legislation from different countries. It starts with Israel, and the aim is to add countries over time until it covers the whole world. It is an independent, unofficial reference project produced by JustSocial. It is **not** a government publication, is **not** affiliated with any parliament, government, ministry, or other public authority, in any country, and has no official standing.
 
 ## 2. Not legal advice, no guarantee of accuracy
 
-The texts on this site are converted automatically from the sources credited on each page. Israeli laws are unofficial consolidated texts, edited by the volunteers of the Open Law Book. Errors, omissions, outdated versions, and regions marked as uncertain may occur.
+The texts on this site are converted automatically from the sources credited on each page. Many are unofficial consolidated texts, some of them edited by volunteers. Countries and collections differ in how complete and how current they are. Errors, omissions, outdated versions, and regions marked as uncertain may occur.
 
 - Content on this site does **not** constitute legal advice.
 - Content on this site must **not** be relied upon as an authoritative or up-to-date statement of the law.
-- For any legal, professional, or official purpose, always consult the official publication (Reshumot / the relevant government gazette) or a qualified legal professional.
+- For any legal, professional, or official purpose, always consult the official publication of the country concerned, such as its government gazette, or a qualified legal professional.
 
 ## 3. Acceptable use
 
@@ -29,7 +29,7 @@ You may browse, read, link to, and share this site's content for personal, educa
 
 ## 4. Intellectual property
 
-The underlying legislative texts are public in nature. Consolidated Israeli laws are adapted from the Open Law Book on Hebrew Wikisource and are available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), as credited on each page. The specific compilation, formatting, structural markup, and any original commentary or code on this site are provided by the project maintainers. The source code for the site and conversion pipeline is available at the project's [GitHub repository](https://github.com/Yuvaldv/codex-civica) under the license specified there, where applicable.
+The underlying legislative texts are public in nature. The source and licence of each text are credited on its page, and they differ from country to country. For example, consolidated Israeli laws are adapted from the Open Law Book on Hebrew Wikisource and are available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The specific compilation, formatting, structural markup, and any original commentary or code on this site are provided by the project maintainers. The source code for the site and conversion pipeline is available at the project's [GitHub repository](https://github.com/Yuvaldv/codex-civica) under the license specified there, where applicable.
 
 ## 5. Third-party links
 

@@ -13,7 +13,7 @@ Codex Civica aims to make legislative text readable and navigable for as many pe
 
 ## What we've done
 
-- Set correct page language (`lang`) and text direction (`dir`) attributes on law pages, since the underlying legislation is in Hebrew and rendered right-to-left, while the site's own interface is in English.
+- Set correct page language (`lang`) and text direction (`dir`) attributes on law pages, since each country's legislation is shown in its own language. Hebrew, for example, is rendered right-to-left.
 - Added descriptive, per-page titles and meta descriptions so pages are distinguishable when browsing with a screen reader or in search results.
 - Preserved the numbering and hierarchical structure of legal text (sections, subsections, clauses) using semantic markdown headings, so the structure is conveyed to assistive technology, not just visually.
 
