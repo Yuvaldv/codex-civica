@@ -25,6 +25,12 @@ class Missing(unittest.TestCase):
                 self.assertRegex(text, r"\]\(mailto:[\w.]+@[\w.]+\.gov\.il\)")
                 self.assertNotRegex(text, r"\bNone\b|\]\(\)")
 
+    def test_home_page(self):
+        for given, home in (("http://www.dimona.muni.il/Pages/default.aspx", "http://www.dimona.muni.il"),
+                            ("www.kadimazoran.org.il/", "http://www.kadimazoran.org.il"), ("https://rahat-muni.com/?lang=he", "https://rahat-muni.com"),
+                            ("http://www.shimi.co.il/bustan1/", None), ("", None), (None, None)):
+            self.assertEqual(missing.home_page(given), home)
+
     def test_no_law_with_a_text_is_marked(self):
         with_text = {p.stem for p in missing.laws.JSON_DIR.glob("*.json")}
         self.assertFalse(with_text & {p.stem for p in PAGES if p.parent == missing.laws.PAGES_DIR})

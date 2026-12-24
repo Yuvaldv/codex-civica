@@ -162,32 +162,44 @@ def regulation_page(page_id: str, reason: str) -> str:
 
 # ─── Bylaws ─────────────────────────────────────────────────────────────────
 
+# Sites of others that held an authority's page: their home page is not the authority's.
+SHARED_SITES = {"www.golan.org.il", "www.rishonim.org.il", "www.negev-net.org.il", "www.romgalil.org.il",
+                "muni.tik-tak.co.il", "www.myesha.org.il", "www.shimi.co.il"}
+
+
+def home_page(address: str | None) -> str | None:
+    """The home page of the authority's site. The ministry often lists an inner page, and many of these are gone."""
+    m = re.match(r"(https?://)?([\w-]+(?:\.[\w-]+)+)(?=[/?#]|$)", (address or "").strip())
+    return (m[1] or "http://") + m[2] if m and m[2] not in SHARED_SITES else None
+
+
 def bylaw_page(row: dict, authority: dict, reason: str) -> str:
     title, town = " ".join(row["שם חוק"].split()), row["גוף מוניציפלי"]
     ministry = municipal.MINISTRY + row["מזהה נושא"]
     front = [f"title: {quote(title)}", "hide_table_of_contents: true", f"authority: {quote(town)}",
              f"authority_type: {quote(authority['סוג גוף'])}", f"district: {quote(authority['מחוז'])}", f"subject: {quote(row['נושא'])}",
-             "description: " + quote(f"{title}: הנוסח חסר באתר. קישור לקובץ במשרד הפנים ופרטי קשר של {town}."),
+             "description: " + quote(f"{title}: הנוסח חסר באתר. קישור למאגר משרד הפנים ופרטי קשר של {town}."),
              f"source_url: {quote(ministry)}", f"source_revised_at: {quote(row['תאריך עדכון'])}"]
-    file = link("הקובץ במאגר משרד הפנים", row["קישור לקובץ"])
+    files = [link("הקובץ במאגר משרד הפנים", row["קישור לקובץ"])]
     if reason == "the file holds another bylaw":
         gap = ["הקובץ שמשרד הפנים צירף לרשומה הזאת הוא של חוק עזר אחר, או שכותרתו שונה מהשם שברשימה."]
-        file += " (כנראה של חוק עזר אחר)"
+        files[0] += " (כנראה של חוק עזר אחר)"
     elif reason.startswith("no .docx"):
-        gap = ["המאגר של משרד הפנים מפרט את חוק העזר, אבל בעותק שממנו נלקחים הטקסטים אין הקובץ שלו."]
+        gap = ["המאגר של משרד הפנים מפרט את חוק העזר, אבל הקובץ שלו לא נמצא. כדאי לבקש אותו מהרשות."]
+        files = []  # the archive could not download it from the ministry either: the address does not open
     elif "<w:ins>" in reason:
         gap = ["בקובץ נשארו תיקונים שלא אושרו או נדחו, ולא ברור מהו הנוסח הסופי."]
     else:
         gap = ["הקובץ אינו במבנה שהממיר שלנו קורא, או שהוא סריקה."]
     gap.append("השם כאן הוא כפי שנרשם במאגר, ולא אומת.")
-    site, phone = (authority.get("אתר אינטרנט") or "").strip(), (authority.get("טלפון") or "").strip()
+    site, phone = home_page(authority.get("אתר אינטרנט")), (authority.get("טלפון") or "").strip()
     kind = {"עירייה": "עיריית", "מועצה מקומית": "המועצה המקומית", "מועצה אזורית": "המועצה האזורית"}
     contact = [f"{kind.get(authority['סוג גוף'], authority['סוג גוף'])} {town}"]
-    if re.fullmatch(r"(?:https?://)?[\w-]+(?:\.[\w-]+)+(?:/\S*)?", site):
-        contact.append(link("אתר הרשות", site if site.startswith("http") else f"http://{site}"))
+    if site:
+        contact.append(link("אתר הרשות", site))
     if phone:
         contact.append(f"טלפון {phone}")
-    return page(front, title, gap, [file, link(f"כל חוקי העזר בנושא {row['נושא']} במאגר", ministry)],
+    return page(front, title, gap, [*files, link(f"כל חוקי העזר בנושא {row['נושא']} במאגר", ministry)],
                 [", ".join(contact) + " (לפי מאגר משרד הפנים)", mail(INTERIOR)])
 
 
