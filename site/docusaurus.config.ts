@@ -162,16 +162,17 @@ const config: Config = {
     navbar: {
       title: 'Codex Civica',
       items: [
+        {
+          href: 'https://justsocial.io',
+          label: 'by JustSocial',
+          position: 'left',
+          className: 'by-justsocial',
+        },
         ...READY.map(({collections: {laws}, flag}) => ({
           type: 'html' as const,
           position: 'left' as const,
           value: `<a href="/codex-civica/${laws.path}" class="navbar__link navbar-flag" title="${laws.indexLabel}" aria-label="${laws.indexLabel}">${flag}</a>`,
         })),
-        {
-          href: 'https://justsocial.io',
-          label: 'by JustSocial',
-          position: 'left',
-        },
         {
           href: 'https://github.com/Yuvaldv/codex-civica',
           label: 'GitHub',

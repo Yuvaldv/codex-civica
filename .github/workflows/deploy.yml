@@ -5,6 +5,10 @@ on:
     branches: [main]
   workflow_dispatch:
 
+# One at a time: two that finish together both push to gh-pages, and one of them fails.
+concurrency:
+  group: deploy
+
 jobs:
   deploy:
     runs-on: ubuntu-latest

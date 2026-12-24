@@ -15,6 +15,8 @@ export default function LawList({onNavigate}) {
   const current = pathname.split('/').pop();
   return (
     <li className="law-list">
+      {/* As at the top of the main menu; see navbar in docusaurus.config.ts. */}
+      <Link to="https://justsocial.io" className="menu__link by-justsocial" dir="ltr">by JustSocial</Link>
       {Object.entries(place.country.collections).map(([name, collection]) => (
         <Section key={collection.path} country={place.country} name={name} collection={collection} open={name === place.name}
           current={name === place.name ? current : null} onNavigate={onNavigate} />
