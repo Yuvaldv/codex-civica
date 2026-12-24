@@ -19,12 +19,17 @@ from common.law_model import Amendment, Law, Node, Run, Source
 from israel.openlaw_parser import Unsupported
 
 W = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
-LOSSY = ("drawing", "pict", "object", "ins", "del", "txbxContent", "strike", "dstrike", "fldChar", "vanish")
+LOSSY = ("ins", "del", "fldChar", "vanish")
+PICTURES = ("drawing", "pict", "object")
+PICTURE = "[תמונה, תרשים או נוסחה שבקובץ המקורי ואינם מוצגים כאן]"
 
 SYMBOLS = {("Wingdings", "F06F"): "☐", ("Wingdings 2", "F0A3"): "☐", ("Symbol", "F0B0"): "°"}
 _DP = "{http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing}docPr"
+_ALTERNATE = "{http://schemas.openxmlformats.org/markup-compatibility/2006}AlternateContent"  # a drawing, given twice
+_IMAGES = ("blip", "imagedata", "OLEObject")
 
 TITLES = {"heading 1", "Normal1", "Normal2", "Normal3"}
+_TITLE = re.compile(r"חוק עזר ל\S.*\d{4}$", re.S)  # in any style
 HISTORY = {"#איזכור", "#איזכור1", "#"}
 SECTION_TITLE = {"#כותרתסעיף"}
 CHAPTERS = {"#-פרק": 1, "#-סימן": 1, "#-1": 1, "KoteretPerek": 1, "כותרת סימן": 2, "#כותרת סימן": 2,
@@ -35,10 +40,13 @@ NOTES = {"#הערתשוליים"}
 
 _SECTION = re.compile(r"\s*(\d+[א-ת]{0,2}\d*)\s*\.\s*")
 _SUB = re.compile(r"\s*(\((?:[א-ת]{1,3}\d{0,2}|\d{1,3}[א-ת]?)\))\s*")
-_NUMBER = re.compile(r"\(?(?:\d{1,3}(?:\.\d{1,3})*|[א-ת]{1,3}\d{0,2})[.)]{0,2}|[-–•·\uf0b7]")  # one that is generated
+_NUMBER = re.compile(r"\(?(?:\d{1,3}(?:\.\d{1,3})*|[א-ת]{1,3}\d{0,2})[.)]{0,2}|[-–•·\uf0b7]|\([IVX]{1,5}\)")  # one that is generated
 _AMENDED = re.compile(r"\s*\(?\s*(?:(?:תיקון|תיקונים)\b\s*:?\s*(.*?)|(ת\"ט\b.*?))\)?\s*$", re.S)
 _YEAR = re.compile(r"(?<=[א-ת])(\d{4})-(?!\d)")
 _PREFIXED = re.compile(r"(?<![א-ת])([ובלמהכש]{1,3})(\d[\d.,/]*)-(?=[\s,;.)]|$)")
+
+
+_NOTE, _SYMBOL = "\ue000", "\ue001"  # they stand for a reference to a note, and for a letter of a symbols font
 
 
 def _balanced(marks: str) -> bool:
@@ -109,7 +117,18 @@ class _File:
             for el in self.root.iter(W + tag):
                 if el.get(W + "val") not in ("0", "false") and not self._empty(el):
                     raise Unsupported(f"<w:{tag}>")
+        self._pictures()
         self.raw: list[str] = []
+
+    def _pictures(self) -> None:
+        """A mark in place of each picture; the frames, lines and logos that say nothing are removed."""
+        for parent in list(self.root.iter()):
+            for i, el in enumerate(list(parent)):
+                inner = [el] if el.tag in [W + t for t in PICTURES] else []
+                if el.tag == _ALTERNATE:
+                    inner = [e for e in el.iter() if e.tag in [W + t for t in PICTURES]]
+                if inner:
+                    parent[i] = ElementTree.Element(W + ("space" if all(map(self._empty, inner)) else "picture"))
 
     def _empty(self, el) -> bool:
         """A tracked change of a paragraph mark or a space, a drawn line, or the ministry's logo: no text is lost."""
@@ -119,17 +138,22 @@ class _File:
             return not any(e.tag in (W + "sym", W + "drawing", W + "pict", W + "object") for e in el.iter())
         if el.tag == W + "drawing":
             names = list(el.iter(_DP))
-            return bool(names) and all(d.get("title") == "wecotemp" or d.get("name", "").startswith("Line ") for d in names)
-        return False
+            if names and all(d.get("title") == "wecotemp" for d in names):
+                return True
+        return el.tag in [W + t for t in PICTURES] and not any(e.tag.rsplit("}")[-1] in _IMAGES for e in el.iter())
 
     @staticmethod
     def _styles(data: bytes) -> tuple[dict[str, str], set[str]]:
-        names, numbered = {}, set()
+        names, numbered, based = {}, set(), {}
         for s in ElementTree.fromstring(data).iter(W + "style"):
             key, name = s.get(W + "styleId"), s.find(W + "name")
             names[key] = name.get(W + "val") if name is not None else ""
             if s.find(f"{W}pPr/{W}numPr") is not None:
                 numbered.add(key)
+            elif (base := s.find(W + "basedOn")) is not None:
+                based[key] = base.get(W + "val")
+        while more := {k for k, base in based.items() if base in numbered} - numbered:
+            numbered |= more
         return names, numbered
 
     @staticmethod
@@ -150,19 +174,24 @@ class _File:
             self.labels, at = {}, 0
             lines = [x for x in map(_squeeze, plain_text(self.path).split("\n")) if x]
             for q in self.root.iter(W + "p"):
-                text = "".join("\n" if e.tag in (W + "br", W + "cr") else "-" if e.tag == W + "noBreakHyphen" else e.text or ""
-                               for r in q.iter(W + "r") for e in r if e.tag in (W + "t", W + "br", W + "cr", W + "noBreakHyphen"))
-                for i, part in enumerate(x for x in map(_squeeze, text.split("\n")) if x):
-                    if at >= len(lines) or not lines[at].endswith(part):
+                marks = {W + "br": "\n", W + "cr": "\n", W + "noBreakHyphen": "-", W + "t": "",
+                         W + "footnoteReference": _NOTE, W + "endnoteReference": _NOTE, W + "sym": _SYMBOL}
+                text = "".join(marks[e.tag] or e.text or "" for r in q.iter(W + "r") for e in r if e.tag in marks)
+                for i, part in enumerate(x for x in map(_squeeze, text.split("\n")) if x.strip(_NOTE + _SYMBOL)):
+                    # LibreOffice prints the number of a note where it is referred to.
+                    end = re.compile(re.escape(part).replace(_NOTE, r"(?:\d{1,3}|[ivxl]{1,7}|\*)?")
+                                     .replace(_SYMBOL, r"[^\w\s]?") + r"$")
+                    if at >= len(lines) or not (m := end.search(lines[at])):
                         raise Unsupported("automatic numbering that LibreOffice reads differently")
-                    before = lines[at][:-len(part)]
+                    before = lines[at][:m.start()]
                     if before and (i or not self._automatic(q)):
                         raise Unsupported("automatic numbering that LibreOffice reads differently")
                     if before:
                         self.labels[q] = before
                     at += 1
                 if not text.strip() and self._automatic(q) and at < len(lines) and _NUMBER.fullmatch(lines[at]):
-                    raise Unsupported("an automatic number without text")
+                    self.labels[q] = lines[at]  # it numbers the table that follows
+                    at += 1
             if any(re.search(r"\w", x) for x in lines[at:] if not self.notes):
                 raise Unsupported("automatic numbering that LibreOffice reads differently")
         return self.labels.get(p, "")
@@ -174,6 +203,9 @@ class _File:
         for run in p.iter(W + "r"):
             align = run.find(f"{W}rPr/{W}vertAlign")
             kind = {"subscript": "sub", "superscript": "sup"}.get(align.get(W + "val") if align is not None else "", "text")
+            if any((e := run.find(f"{W}rPr/{W}{t}")) is not None and e.get(W + "val") not in ("0", "false")
+                   for t in ("strike", "dstrike")):
+                kind = "struck"
             for el in run:
                 if el.tag == W + "t":
                     pieces.append((kind, el.text or ""))
@@ -185,6 +217,8 @@ class _File:
                     if (symbol := SYMBOLS.get((el.get(W + "font"), el.get(W + "char", "").upper()))) is None:
                         raise Unsupported(f"<w:sym> {el.get(W + 'font')} {el.get(W + 'char')}")
                     pieces.append(("text", symbol))
+                elif el.tag == W + "picture":
+                    pieces.append(("note", PICTURE))
                 elif el.tag == W + "noBreakHyphen":
                     pieces.append(("text", "-"))
                 elif el.tag in (W + "endnoteReference", W + "footnoteReference"):
@@ -192,7 +226,7 @@ class _File:
                     if note:
                         pieces.append(("note", note))
         text = "".join(t for _, t in pieces)
-        if text.strip() and self._automatic(p) and (label := self.label(p)):
+        if self._automatic(p) and (label := self.label(p)):
             if not _NUMBER.fullmatch(label):
                 raise Unsupported("automatic numbering of another kind")
             pieces.insert(0, ("text", label + " "))
@@ -202,7 +236,7 @@ class _File:
         if any(k != "text" for k, _ in pieces):
             for kind, t in pieces:
                 if kind == "note":
-                    runs.append(Run(kind="note", runs=[Run(f" [{mend(t)}]")]))
+                    runs.append(Run(kind="note", runs=[Run(f" {t}" if t == PICTURE else f" [{mend(t)}]")]))
                 elif runs and runs[-1].kind == kind:
                     runs[-1].text += t
                 elif t:
@@ -321,7 +355,8 @@ def parse(path: Path, doc_id: str, source: Source) -> tuple[Law, list[str]]:
         plain = runs[0].kind == "text"
         number = _SECTION.match(runs[0].text) if plain else None
         if not law.title:
-            if style not in TITLES or any(r.kind not in ("text", "note") for r in runs):
+            named = style in TITLES or _TITLE.fullmatch(text)
+            if not named or any(r.kind not in ("text", "note") and r.text.strip(" *") for r in runs):
                 raise Unsupported(f"no title: {style!r}: {text[:60]}")
             law.title = re.sub(r"\s+", " ", text)
             if notes := [r for r in runs if r.kind == "note"]:
