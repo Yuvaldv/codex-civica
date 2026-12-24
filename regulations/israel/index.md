@@ -15,6 +15,6 @@ import RegulationIndex from '@site/src/components/RegulationIndex';
 
 **זהו אינו נוסח רשמי, והתוקף לא אומת.** לא מצאנו מרשם שמציין אילו תקנות בתוקף היום. תקנות שלפי מרשם הכנסת בוטלו מסומנות **בוטל**, ותקנות שלפי הטקסט שלהן תוקפן הסתיים מסומנות **פקע**. הטקסט מבוסס על [ספר החוקים הפתוח](https://he.wikisource.org/wiki/ויקיטקסט:ספר_החוקים_הפתוח) בוויקיטקסט, ברישיון [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.he).
 
-**הנוסח לא הוצלב מול הפרסום הרשמי,** שנמצא רק באתר הרשומות. ארבעה צווים לקוחים מהקבצים של המשרדים עצמם, ומופיעה בהם אזהרה שהנוסח אינו מעודכן: [צו יבוא חופשי](./free-import-order-2014.md), [צו ייבוא אישי](./personal-import-order-2019.md), [שכר טרחה לפי חוק הטבות לניצולי שואה](./holocaust-survivors-lawyer-fees-2008.md) ו[קביעת דואר ישראל כרשות ציבורית](./israel-post-public-authority-2012.md).
+**הנוסח לא הוצלב מול הפרסום הרשמי,** שנמצא רק באתר הרשומות. ארבעה צווים לקוחים מהקבצים של המשרדים עצמם, ומופיעה בהם אזהרה שהנוסח אינו מעודכן: [צו יבוא חופשי](/regulations/israel/free-import-order-2014), [צו ייבוא אישי](/regulations/israel/personal-import-order-2019), [שכר טרחה לפי חוק הטבות לניצולי שואה](/regulations/israel/holocaust-survivors-lawyer-fees-2008) ו[קביעת דואר ישראל כרשות ציבורית](/regulations/israel/israel-post-public-authority-2012).
 
 <RegulationIndex />
