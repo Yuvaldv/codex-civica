@@ -69,7 +69,7 @@ function cut(html) {
   return {root, pieces};
 }
 
-const RAW = new Set(['html', 'jsonLd', 'data']); // ready to be put in the page as they are
+const RAW = new Set(['html', 'remarks', 'jsonLd', 'data']); // ready to be put in the page as they are
 
 function fill(nodes, values) {
   return nodes.map(node => {
@@ -120,7 +120,7 @@ module.exports = function textPages({siteConfig, baseUrl}) {
     name: 'text-pages',
     async postBuild({outDir}) {
       const toHtml = await markdown();
-      for (const {folder, files, country, describe, editText, values} of COLLECTIONS) {
+      for (const {folder, files, country, describe, editText, takeRemarks, values} of COLLECTIONS) {
         const day = dayIn(country);
         const {lists} = require('./generate-law-index');
         const names = new Map(lists(country).laws.map(({id, name}) => [id, name]));
@@ -128,7 +128,9 @@ module.exports = function textPages({siteConfig, baseUrl}) {
         const {root, pieces} = cut(fs.readFileSync(mouldFile, 'utf8'));
         fs.unlinkSync(mouldFile);
         for (const id of idsIn(files)) {
-          const {data, content} = matter(fs.readFileSync(path.join(ROOT, files, `${id}.md`), 'utf8'));
+          const {data, content: whole} = matter(fs.readFileSync(path.join(ROOT, files, `${id}.md`), 'utf8'));
+          // Remarks at the end of the file that the page shows below the text.
+          const {text: content, list, count: remarksCount} = takeRemarks?.(whole) ?? {text: whole};
           const law = describe(data, content);
           const {ended} = law;
           const enabling = (law.enabling ?? []).filter(i => names.has(i)).map(i => ({id: i, name: names.get(i)}));
@@ -146,6 +148,7 @@ module.exports = function textPages({siteConfig, baseUrl}) {
             updatedOn: day(data.source_revised_at),
             consolidated: data.text_version === 'consolidated',
             ...values?.(data),
+            remarks: list ? siteLinks(toHtml(list), baseUrl, folder) : null, remarksCount,
             html: pieces.notYet ? futureNotes(text, fill(pieces.notYet, {})) : text,
             data: inScript({id, name: law.name, description: law.description}),
             jsonLd: inScript(lawJsonLd({law, frontMatter: data, id, country, url: `${siteConfig.url}${baseUrl}${folder}/${id}`})),

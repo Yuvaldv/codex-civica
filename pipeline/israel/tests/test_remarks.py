@@ -9,7 +9,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from common import law_model  # noqa: E402
 from common.asides import plain, set_aside  # noqa: E402
 from common.law_model import Law, Node, Run, Source  # noqa: E402
-from israel.convert import JSON_DIR, page_body  # noqa: E402
+from israel import convert  # noqa: E402
+from israel.convert import JSON_DIR  # noqa: E402
+from israel.regulations import page_body  # noqa: E402
 from israel.remarks import HEADING, is_remark  # noqa: E402
 
 
@@ -52,6 +54,11 @@ class Remarks(unittest.TestCase):
         self.assertIn('- [2. רישום](#section-2): "יודיע לממונה על המחוז" - במקור: מושל המחוז\n', end)
         self.assertIn('"(ח) הוגשה בקשה" - במקור לא קיים ס"ק (ז).', end)
         self.assertIn("- [2. רישום](#section-2) - במקור חסר סעיף\n", end)
+
+    def test_a_law_has_no_such_list(self):
+        law = Law("1", "IL", "he", "חוק", "consolidated", Source("", "", "", "", "", ""),
+                  body=[Node("paragraph", runs=[Run("לממונה "), note("[במקור: מושל]"), Run(", ביום")])])
+        self.assertEqual(convert.page_body(law, lambda r: None), "# חוק\n\n- לממונה, ביום\n")
 
     def test_no_word_of_the_laws_is_lost(self):
         for path in JSON_DIR.glob("*.json"):

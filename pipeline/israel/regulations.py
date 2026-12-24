@@ -29,7 +29,7 @@ if str(PIPELINE_DIR) not in sys.path:
 from common.frontmatter import quote, render_frontmatter, split_frontmatter  # noqa: E402
 from common.law_markdown import render_body  # noqa: E402
 from common.law_model import Law  # noqa: E402
-from israel import convert as laws, knesset, wikisource  # noqa: E402
+from israel import convert as laws, knesset, remarks, wikisource  # noqa: E402
 from israel.openlaw_parser import (  # noqa: E402
     RawPage, Unsupported, all_runs, link_runs, parse_page, resolve_links, spell_out_references)
 from israel.validate import validate  # noqa: E402
@@ -151,6 +151,12 @@ def frontmatter(law: Law, name: str, record: dict, enabling: list[str]) -> str:
     return render_frontmatter(lines)
 
 
+def page_body(law: Law, link) -> str:
+    """As it is checked, but with the editor's remarks on the wording at the end."""
+    labels = laws.LABELS | {"asides": remarks.HEADING}
+    return render_body(law, labels, link, nest_history=True, aside=remarks.is_remark)
+
+
 def convert(ids: list[str], *, offline: bool = False, dry_run: bool = False) -> int:
     records = {i: json.loads((CACHE_DIR / f"{i}.json").read_text(encoding="utf-8")) for i in ids}
     failures: dict[str, list[str]] = {}
@@ -195,7 +201,7 @@ def convert(ids: list[str], *, offline: bool = False, dry_run: bool = False) -> 
         print(f"ok    {i}  {','.join(enabling) or '-':<16}  {parsed[i].title}")
         if not dry_run:
             PAGES_DIR.mkdir(parents=True, exist_ok=True)
-            (PAGES_DIR / f"{i}.md").write_text(fm + laws.page_body(parsed[i], link), encoding="utf-8")
+            (PAGES_DIR / f"{i}.md").write_text(fm + page_body(parsed[i], link), encoding="utf-8")
     for i, errors in sorted(failures.items()):
         print(f"FAIL  {i}  {records[i]['page']['title']}", *errors, sep="\n        ")
     print(f"{len(ids) - len(failures)} converted, {len(failures)} failed")

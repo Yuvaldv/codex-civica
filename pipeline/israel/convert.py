@@ -40,8 +40,7 @@ PAGES_DIR = ROOT / "laws" / "israel"
 JSON_DIR = ROOT / "data" / "laws" / "israel"
 CACHE_DIR = ROOT / "data" / "raw" / "israel" / "openlaw"
 
-LABELS = {"amended": "תיקונים", "signatures": "חתומים", "history": "מקורות רשמיים: הפרסום המקורי והתיקונים",
-          "asides": remarks.HEADING}
+LABELS = {"amended": "תיקונים", "signatures": "חתומים", "history": "מקורות רשמיים: הפרסום המקורי והתיקונים"}
 
 # Frontmatter that comes from the Knesset register and is still true of the new text.
 KEEP = ("law_id", "title_he", "title", "sidebar_label", "hide_table_of_contents", "publication_date",
@@ -144,7 +143,8 @@ def frontmatter(law: Law, fm: str) -> str:
 
 
 def page_body(law: Law, link) -> str:
-    """As it is checked, but with the editor's remarks on the wording at the end."""
+    """As it is checked, but without the editor's remarks on the wording: the page has the comparison with the
+    official files (crosscheck.py), and one list of differences is enough. The JSON keeps the remarks."""
     return render_body(law, LABELS, link, nest_history=True, aside=remarks.is_remark)
 
 

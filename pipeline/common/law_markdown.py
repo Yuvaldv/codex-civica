@@ -86,7 +86,7 @@ def _starts_with_original(law: Law) -> bool:
 
 def render_body(law: Law, labels: dict[str, str], link: Callable[[Run], str | None], *,
                 nest_history: bool = False, aside: Callable[[str], bool] | None = None) -> str:
-    """aside: which notes stand in a list at the end, under labels["asides"], and not in the text."""
+    """aside: which notes are left out of the text. They are listed at the end if there is a label "asides"."""
     asides = []
     if aside:
         law, asides = set_aside(law, aside)
@@ -167,7 +167,7 @@ def render_body(law: Law, labels: dict[str, str], link: Callable[[Run], str | No
             indent = "  " if nested and i else ""
             out.append(f"{indent}- [{text}]({a.url})" if a.url else f"{indent}- {_guard(text)}")
         out.append("")
-    if asides:
+    if asides and "asides" in labels:
         out.extend([f"## {labels['asides']}", ""])
         lines = []
         for a in asides:

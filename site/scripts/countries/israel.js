@@ -190,6 +190,14 @@ function linkForms(markdown, data) {
   }).join('\n');
 }
 
+// The list that the pipeline puts at the end of a page (pipeline/israel/remarks.py) stands folded in the box below the text.
+const REMARKS = '\n## הבדלים מהנוסח המקורי והערות\n';
+function takeRemarks(content) {
+  const [text, list] = content.split(REMARKS);
+  const count = list?.match(/^- /gm)?.length;
+  return {text, list, count: count === 1 ? 'הערה אחת' : `${count} הערות`};
+}
+
 // Provisions of a law that start on a later day: {day: [{title, anchor}]}
 function futureSections(content) {
   const days = {};
@@ -237,6 +245,7 @@ module.exports = {
     describe: describeRegulation,
     sort: (a, b) => a.name.localeCompare(b.name, 'he'),
     editText: linkForms,
+    takeRemarks,
     values: data => ({
       warning: data.warning ?? null, warningNote: data.warning_note ?? null,
       booklet: data.gazette_booklet ?? null, gazetteUrl: gazetteUrl(data),
@@ -245,6 +254,7 @@ module.exports = {
   municipal: {
     describe: describeBylaw,
     sort: (a, b) => a.name.localeCompare(b.name, 'he'),
+    takeRemarks,
     values: data => ({authorityQuery: encodeURIComponent(data.authority ?? '')}),
   },
   'extension-orders': {

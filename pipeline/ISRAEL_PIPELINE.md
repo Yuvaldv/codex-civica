@@ -69,7 +69,9 @@ repealed or expired are left out. A few it still calls in force are over by thei
 ## The editor's remarks on the wording
 
 Notes such as `[במקור: מושל המחוז]`, `[צ"ל: פרק ב']` or `[כך נכתב במקור.]` interrupt the reading. The pages leave
-them out of the text and list them at the end, each with a link to its section and the words beside it
+them out of the text. In the files of regulations and bylaws they are a list at the end, which the site shows folded in
+the box below the text; each has a link to its section and the words
+beside it; laws do not, as their pages already have the comparison with the official files
 (`common/asides.py`; `israel/remarks.py` says which notes these are). The JSON keeps them in their place. Other notes,
 on validity, updated sums or orders made under a provision, stay in the text.
 

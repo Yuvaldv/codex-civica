@@ -3,7 +3,7 @@ import Link from '@docusaurus/Link';
 import {EndedBadge, EndedNotice, LawBadge, MissingBadge, NotYetBadge} from '../../components/ForceStatus';
 import {Bubble, Bubbles} from '../../components/LawPage';
 import {If, mark} from '../../components/mould';
-import {CrossCheck, CrossCheckBubble, NotCompared} from './CrossCheck';
+import {CrossCheck, CrossCheckBubble, NotCompared, SourceRemarks} from './CrossCheck';
 import {ConsolidatedAttribution, FileAttribution, MinistryAttribution, OriginalTextWarning, OriginalWarning, PendingAmendments, WikisourceAttribution} from './Notices';
 import {BylawOf, EnabledBy, ExtensionOrder, RegulationsOfLaw, Treaty} from './Regulations';
 
@@ -49,10 +49,11 @@ export default {
         {'@@piece notYet@@'}<NotYetBadge from="9999-12-31" />{'@@end notYet@@'}
       </>
     ),
-    Bottom: () => <><If name="warning"><FileAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} /></If>
+    Bottom: () => <><If name="found"><SourceRemarks>
+      לא השווינו את הנוסח לחוברות הרשמיות של קובץ התקנות. ייתכן שיש בו טעויות או תיקונים חסרים.
+    </SourceRemarks></If><If name="warning"><FileAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} /></If>
       <If name="consolidated"><WikisourceAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')}
       revision={mark('revision')} revised={mark('updatedOn')}>
-      {' '}לא השווינו את הנוסח לחוברות הרשמיות.
       <If name="booklet">
         {' '}הפרסום המקורי, בלי תיקונים מאוחרים:{' '}
         <a href={mark('gazetteUrl')} target="_blank" rel="noopener noreferrer">חוברת {mark('booklet')}</a>.
@@ -72,7 +73,9 @@ export default {
         <BylawOf authority={mark('authority')} authorityQuery={mark('authorityQuery')} authorityType={mark('authorityType')} district={mark('district')} asOf={mark('updatedOn')} />
       </>
     ),
-    Bottom: () => <If name="found"><MinistryAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} /></If>,
+    Bottom: () => <If name="found"><SourceRemarks>
+      הנוסח נלקח מהקובץ של משרד הפנים, ולא השווינו אותו לפרסום ברשומות. ייתכן שיש בו טעויות או תיקונים חסרים.
+    </SourceRemarks><MinistryAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} /></If>,
   },
   'extension-orders': {
     Top: () => (

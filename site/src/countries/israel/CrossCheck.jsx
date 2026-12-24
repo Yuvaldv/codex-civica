@@ -1,4 +1,5 @@
 import React from 'react';
+import {If, mark} from '../../components/mould';
 import styles from './crosscheck.module.css';
 
 // How the text of a law compared, word for word, with the files of its official publications
@@ -16,7 +17,7 @@ export function CrossCheckBubble({result}) {
   return <a className={`${styles.bubble} ${tone}`} href="#crosscheck">{label}</a>;
 }
 
-export const NotCompared = () => <span className={`${styles.bubble} ${styles.none}`}>לא הוצלב</span>;
+export const NotCompared = () => <a className={`${styles.bubble} ${styles.none}`} href="#crosscheck">לא הוצלב</a>;
 
 /** …words [the words that differ] words… */
 function Quote({text}) {
@@ -54,3 +55,17 @@ export function CrossCheck({result}) {
     </section>
   );
 }
+
+/** The same box where there is no comparison. children: why. Folded in it, the remarks that the source has on its wording. */
+export const SourceRemarks = ({children}) => (
+  <section className={styles.box} id="crosscheck" dir="rtl">
+    <strong>לא הוצלב</strong>{' '}{children}
+    <If name="remarks">
+      <details>
+        <summary>{mark('remarksCount')} על הנוסח</summary>
+        <p>כך ציינו עורכי המקור: היכן המילים שונות מאלה שפורסמו, והיכן כנראה נפלה טעות בפרסום.</p>
+        <div dangerouslySetInnerHTML={{__html: mark('remarks')}} />
+      </details>
+    </If>
+  </section>
+);
