@@ -1527,6 +1527,7 @@
         },
         {
          "kind": "link",
+         "section": "section-128",
          "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F_%D7%94%D7%9B%D7%A0%D7%A1%D7%AA",
          "runs": [
           {
@@ -1864,6 +1865,7 @@
       },
       {
        "kind": "link",
+       "section": "section-30",
        "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7-%D7%99%D7%A1%D7%95%D7%93:_%D7%94%D7%9E%D7%9E%D7%A9%D7%9C%D7%94",
        "runs": [
         {
@@ -1876,6 +1878,7 @@
       },
       {
        "kind": "link",
+       "section": "section-28",
        "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7-%D7%99%D7%A1%D7%95%D7%93:_%D7%94%D7%9E%D7%9E%D7%A9%D7%9C%D7%94",
        "runs": [
         {
@@ -2047,6 +2050,7 @@
         },
         {
          "kind": "link",
+         "section": "section-15",
          "url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F_%D7%94%D7%9B%D7%A0%D7%A1%D7%AA",
          "runs": [
           {
@@ -2358,6 +2362,7 @@
       },
       {
        "kind": "link",
+       "section": "section-11_ב",
        "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7-%D7%99%D7%A1%D7%95%D7%93:_%D7%94%D7%9E%D7%9E%D7%A9%D7%9C%D7%94",
        "runs": [
         {
@@ -2370,6 +2375,7 @@
       },
       {
        "kind": "link",
+       "section": "section-29_ו",
        "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7-%D7%99%D7%A1%D7%95%D7%93:_%D7%94%D7%9E%D7%9E%D7%A9%D7%9C%D7%94",
        "runs": [
         {
@@ -2538,6 +2544,7 @@
       },
       {
        "kind": "link",
+       "section": "section-26_2",
        "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7-%D7%99%D7%A1%D7%95%D7%93:_%D7%94%D7%9E%D7%9E%D7%A9%D7%9C%D7%94",
        "runs": [
         {
@@ -2589,6 +2596,7 @@
      "runs": [
       {
        "kind": "link",
+       "section": "section-22_ב",
        "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7-%D7%99%D7%A1%D7%95%D7%93:_%D7%94%D7%9E%D7%9E%D7%A9%D7%9C%D7%94",
        "runs": [
         {
@@ -2601,6 +2609,7 @@
       },
       {
        "kind": "link",
+       "section": "section-26_3",
        "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7-%D7%99%D7%A1%D7%95%D7%93:_%D7%94%D7%9E%D7%9E%D7%A9%D7%9C%D7%94",
        "runs": [
         {

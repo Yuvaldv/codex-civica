@@ -114,8 +114,10 @@ def enabling_laws(law: Law, register: dict | None) -> list[str]:
     """Laws cited as the source of power: those before the approvals and consultations."""
     cited = []
     for run in (r for _, runs in all_runs(law.preamble) for r in runs):
-        if run.kind == "link" and run.law and not run.law.startswith((PREFIX, *NEVER_ENABLING)):
-            cited.append(run.law)
+        # A law that has got a new name since is known by the address of its source.
+        cites = run.law or laws.on_this_site().get(run.url or "", PREFIX).removeprefix("laws/israel/")
+        if run.kind == "link" and not cites.startswith((PREFIX, "regulations/", *NEVER_ENABLING)):
+            cited.append(cites)
         elif cited and run.kind == "text" and _CONSENT.search(run.text):
             break
     known = [i for i in (register or {}).get("laws", []) if (laws.PAGES_DIR / f"{i}.md").exists()]
@@ -190,7 +192,7 @@ def convert(ids: list[str], *, offline: bool = False, dry_run: bool = False) -> 
         external = laws.load_pages(list(parsed.values()), corpus, offline)
         full = laws.published_titles() | {PREFIX + i: x.title for i, x in parsed.items()}
         for law in parsed.values():
-            resolve_links(law, corpus, external, full, headings_of)
+            resolve_links(law, corpus, external, full, headings_of, laws.page_on_site)
         link = linker({i: {n.anchor for n in walk(law.body) if n.anchor} for i, law in parsed.items()})
         bodies = {i: render_body(law, laws.LABELS, link, nest_history=True) for i, law in parsed.items()}
         rejected = {i: errors for i, body in bodies.items()

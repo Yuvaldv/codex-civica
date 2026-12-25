@@ -709,6 +709,12 @@ def _spelled(section: str) -> str:
     return number + "".join(f"({p})" for p in pieces)
 
 
+def _same_text(reference: str, title: str) -> bool:
+    """Whether section 5 of the one is section 5 of the other: a new name, not a new law."""
+    kinds = [re.split(r"[\s־-]", t.strip())[0] for t in (reference, title)]
+    return kinds[0] == kinds[1] and not _other_law(reference, title)
+
+
 def _part(raw: str, label: str) -> str | None:
     """The part of a law in "[[+#פרק ז סימן ב|סימן ב']]" or "[[+|פרק ז']]"."""
     return next((t for t in (raw[1:].lstrip("#").strip(), label.strip()) if parts.reference(t)), None)
@@ -797,11 +803,13 @@ def own_headings(law: Law) -> list[parts.Heading]:
 
 def resolve_links(law: Law, law_ids: dict[str, str], pages: dict[str, str],
                   full_titles: dict[str, str] | None = None,
-                  headings_of: Callable[[str], list[parts.Heading]] = lambda law_id: []) -> None:
+                  headings_of: Callable[[str], list[parts.Heading]] = lambda law_id: [],
+                  on_site: Callable[[str], tuple[str, list[parts.Heading]] | None] = lambda url: None) -> None:
     """Turn raw targets into law/section/url. Anything uncertain becomes plain text.
 
     law_ids: title_key -> id of a law in our corpus; pages: title_key -> external URL;
-    full_titles: id -> title with its year; headings_of: id -> the headings of that law.
+    full_titles: id -> title with its year; headings_of: id -> the headings of that law;
+    on_site: external URL -> title and headings of the page that has this text here, such as a law with a new name.
     """
     own = title_key(law.title)
     anchors = {n.anchor for n in walk(law.body) if n.anchor}
@@ -837,6 +845,8 @@ def resolve_links(law: Law, law_ids: dict[str, str], pages: dict[str, str],
                             part and parts.find(part, headings_of(run.law))
                     else:
                         run.url = pages.get(key)
+                        if run.url and (page := on_site(run.url)) and _same_text(title, page[0]):
+                            run.section = f"section-{section}" if section else part and parts.find(part, page[1])
                 elif section and f"section-{(number := section.split('_')[0])}" in anchors \
                         and not (prefix and f"{prefix}section-{number}" in anchors):
                     run.section = nearest_anchor(f"section-{section}", anchors)

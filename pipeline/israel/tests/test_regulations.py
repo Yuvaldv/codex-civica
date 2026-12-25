@@ -41,6 +41,16 @@ class Links(unittest.TestCase):
         self.assertEqual(got[:3], [("1", "section-14ו"), ("1", "section-37"), ("1", None)])
         self.assertEqual(got[-2:], [("1", "section-14ה_ד"), (None, "section-2_א")])
 
+    def test_a_law_with_a_new_name(self):
+        """The old name leads to the address of the new one: the section counts, but not that of another law."""
+        for title, section in (("חוק הוגן, התש\"ן-1990", "section-14ו"), ("חוק הוגן, התשס\"ה-2005", None),
+                               ("פקודה הוגנת", None)):
+            law = parse_page(RawPage("x", PAGE, "1", "t"), "u")
+            spell_out_references(law)
+            resolve_links(law, {}, {"חוק ראשון": "https://a"}, on_site=lambda url: (title, []))
+            run = next(r for _, runs in all_runs(law.preamble) for r in link_runs(runs))
+            self.assertEqual((run.url, run.section), ("https://a", section))
+
     def test_enabling_laws_stop_at_the_approvals(self):
         self.assertNotIn("3", regs.enabling_laws(self.law, {"laws": []}))
         self.assertEqual(regs.enabling_laws(self.law, None)[0], "1")

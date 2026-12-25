@@ -91,6 +91,7 @@
       },
       {
        "kind": "link",
+       "section": "section-1",
        "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%A7%D7%A9%D7%95%D7%A8%D7%AA_(%D7%91%D7%96%D7%A7_%D7%95%D7%A9%D7%99%D7%93%D7%95%D7%A8%D7%99%D7%9D)",
        "runs": [
         {
@@ -749,6 +750,7 @@
         },
         {
          "kind": "link",
+         "section": "part-1",
          "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%99%D7%A6%D7%95%D7%92_%D7%92%D7%95%D7%A4%D7%99%D7%9D_%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99%D7%99%D7%9D_%D7%A9%D7%A2%D7%A0%D7%99%D7%A0%D7%9D_%D7%91%D7%A9%D7%9E%D7%99%D7%A8%D7%AA_%D7%90%D7%99%D7%9B%D7%95%D7%AA_%D7%94%D7%A1%D7%91%D7%99%D7%91%D7%94_(%D7%AA%D7%99%D7%A7%D7%95%D7%A0%D7%99_%D7%97%D7%A7%D7%99%D7%A7%D7%94)",
          "runs": [
           {
@@ -1988,6 +1990,7 @@
       },
       {
        "kind": "link",
+       "section": "section-40ד",
        "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%A2%D7%99%D7%93%D7%95%D7%93_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%94%D7%95%D7%9F",
        "runs": [
         {
@@ -2197,6 +2200,7 @@
       },
       {
        "kind": "link",
+       "section": "section-1א",
        "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
        "runs": [
         {
@@ -4117,6 +4121,7 @@
       },
       {
        "kind": "link",
+       "section": "section-51_ח",
        "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%A2%D7%99%D7%93%D7%95%D7%93_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%94%D7%95%D7%9F",
        "runs": [
         {
@@ -5142,6 +5147,7 @@
         },
         {
          "kind": "link",
+         "section": "section-8_א",
          "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
          "runs": [
           {
@@ -5264,6 +5270,7 @@
       },
       {
        "kind": "link",
+       "section": "section-12",
        "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
        "runs": [
         {
@@ -5505,6 +5512,7 @@
       },
       {
        "kind": "link",
+       "section": "part-42",
        "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
        "runs": [
         {
@@ -5571,6 +5579,7 @@
       },
       {
        "kind": "link",
+       "section": "section-23",
        "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
        "runs": [
         {
@@ -5593,6 +5602,7 @@
       },
       {
        "kind": "link",
+       "section": "section-77",
        "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
        "runs": [
         {
@@ -5615,6 +5625,7 @@
       },
       {
        "kind": "link",
+       "section": "section-1א_א",
        "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
        "runs": [
         {
@@ -5637,6 +5648,7 @@
       },
       {
        "kind": "link",
+       "section": "section-102",
        "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
        "runs": [
         {
@@ -5659,6 +5671,7 @@
       },
       {
        "kind": "link",
+       "section": "section-106_א",
        "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
        "runs": [
         {
@@ -5681,6 +5694,7 @@
       },
       {
        "kind": "link",
+       "section": "section-107א",
        "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
        "runs": [
         {
@@ -5713,6 +5727,7 @@
       },
       {
        "kind": "link",
+       "section": "section-108_ג",
        "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
        "runs": [
         {
@@ -5725,6 +5740,7 @@
       },
       {
        "kind": "link",
+       "section": "section-109",
        "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
        "runs": [
         {
@@ -5757,6 +5773,7 @@
       },
       {
        "kind": "link",
+       "section": "section-109_א",
        "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
        "runs": [
         {
@@ -5769,6 +5786,7 @@
       },
       {
        "kind": "link",
+       "section": "section-109_ב",
        "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
        "runs": [
         {
@@ -5791,6 +5809,7 @@
       },
       {
        "kind": "link",
+       "section": "section-110",
        "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
        "runs": [
         {
@@ -5803,6 +5822,7 @@
       },
       {
        "kind": "link",
+       "section": "section-111",
        "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
        "runs": [
         {
@@ -5815,6 +5835,7 @@
       },
       {
        "kind": "link",
+       "section": "section-114",
        "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
        "runs": [
         {
@@ -5827,6 +5848,7 @@
       },
       {
        "kind": "link",
+       "section": "section-115",
        "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
        "runs": [
         {
@@ -5871,6 +5893,7 @@
       },
       {
        "kind": "link",
+       "section": "section-197_ב",
        "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
        "runs": [
         {
@@ -5893,6 +5916,7 @@
       },
       {
        "kind": "link",
+       "section": "part-27",
        "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
        "runs": [
         {
@@ -5945,6 +5969,7 @@
         },
         {
          "kind": "link",
+         "section": "section-104",
          "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
          "runs": [
           {
@@ -5979,6 +6004,7 @@
         },
         {
          "kind": "link",
+         "section": "section-162",
          "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
          "runs": [
           {
@@ -5991,6 +6017,7 @@
         },
         {
          "kind": "link",
+         "section": "section-170",
          "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
          "runs": [
           {
@@ -6003,6 +6030,7 @@
         },
         {
          "kind": "link",
+         "section": "section-171",
          "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
          "runs": [
           {
@@ -6037,6 +6065,7 @@
       },
       {
        "kind": "link",
+       "section": "part-46",
        "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
        "runs": [
         {
@@ -6414,6 +6443,7 @@
       },
       {
        "kind": "link",
+       "section": "section-1",
        "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%95%D7%91%D7%93%D7%99%D7%9D_%D7%96%D7%A8%D7%99%D7%9D",
        "runs": [
         {
@@ -6686,6 +6716,7 @@
         },
         {
          "kind": "link",
+         "section": "section-4_ב_2",
          "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%A7%D7%A9%D7%95%D7%A8%D7%AA_(%D7%91%D7%96%D7%A7_%D7%95%D7%A9%D7%99%D7%93%D7%95%D7%A8%D7%99%D7%9D)",
          "runs": [
           {
@@ -6698,6 +6729,7 @@
         },
         {
          "kind": "link",
+         "section": "section-4_ד",
          "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%A7%D7%A9%D7%95%D7%A8%D7%AA_(%D7%91%D7%96%D7%A7_%D7%95%D7%A9%D7%99%D7%93%D7%95%D7%A8%D7%99%D7%9D)",
          "runs": [
           {
@@ -6742,6 +6774,7 @@
         },
         {
          "kind": "link",
+         "section": "section-4",
          "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%A7%D7%A9%D7%95%D7%A8%D7%AA_(%D7%91%D7%96%D7%A7_%D7%95%D7%A9%D7%99%D7%93%D7%95%D7%A8%D7%99%D7%9D)",
          "runs": [
           {
@@ -6786,6 +6819,7 @@
         },
         {
          "kind": "link",
+         "section": "section-5",
          "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%A7%D7%A9%D7%95%D7%A8%D7%AA_(%D7%91%D7%96%D7%A7_%D7%95%D7%A9%D7%99%D7%93%D7%95%D7%A8%D7%99%D7%9D)",
          "runs": [
           {

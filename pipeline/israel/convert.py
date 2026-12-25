@@ -197,11 +197,26 @@ def on_this_site() -> dict[str, str]:
     return {field(fm, "source_url"): page for page, fm in pages.items() if not field(fm, "missing_text")}
 
 
+@cache
+def page_on_site(url: str) -> tuple[str, list[parts.Heading]] | None:
+    """Title with its year, and headings, of the page here that has the text of this address."""
+    if not (here := on_this_site().get(url)):
+        return None
+    page = ROOT / f"{here}.md"
+    title = re.search(r"^# (.*)", page.read_text(encoding="utf-8"), re.M)
+    return title[1].replace("\\", "") if title else "", headings_on(page)
+
+
 def linker(anchors: dict[str, set[str]]):
     """Link renderer. A section missing from the target page degrades to a page link."""
     def link(run: Run) -> str | None:
         if run.url:
-            return f"../../{here}.md" if (here := on_this_site().get(run.url)) else run.url
+            if not (here := on_this_site().get(run.url)):
+                return run.url
+            if here not in anchors:
+                anchors[here] = set(re.findall(r'<span id="([^"]+)"', (ROOT / f"{here}.md").read_text(encoding="utf-8")))
+            section = nearest_anchor(run.section, anchors[here])
+            return f"../../{here}.md" + (f"#{section}" if section else "")
         if not run.law:
             return f"#{run.section}" if run.section else None
         if run.law not in anchors:
@@ -254,7 +269,7 @@ def convert(ids: list[str], *, offline: bool = False, dry_run: bool = False) -> 
         pages = load_pages(list(laws.values()), corpus, offline)
         for law in laws.values():
             resolve_links(law, corpus, pages, full_titles | {i: x.title for i, x in laws.items()},
-                          lambda i: headings_on(PAGES_DIR / f"{i}.md"))
+                          lambda i: headings_on(PAGES_DIR / f"{i}.md"), page_on_site)
         # Anchors as they will be after this run: new laws from the parse, others from disk.
         link = linker({i: {n.anchor for n in walk(law.body) if n.anchor} for i, law in laws.items()})
         bodies = {i: render_body(law, LABELS, link, nest_history=True) for i, law in sorted(laws.items())}

@@ -881,6 +881,7 @@
          "runs": [
           {
            "kind": "link",
+           "section": "section-51ד",
            "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%A2%D7%99%D7%93%D7%95%D7%93_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%94%D7%95%D7%9F",
            "runs": [
             {
@@ -900,6 +901,7 @@
          "runs": [
           {
            "kind": "link",
+           "section": "section-51ט_א",
            "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%A2%D7%99%D7%93%D7%95%D7%93_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%94%D7%95%D7%9F",
            "runs": [
             {
@@ -933,6 +935,7 @@
         },
         {
          "kind": "link",
+         "section": "section-23_א",
          "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%99%D7%93%D7%95%D7%93_%D7%94%D7%AA%D7%A2%D7%A9%D7%99%D7%94_(%D7%9E%D7%A1%D7%99%D7%9D)",
          "runs": [
           {

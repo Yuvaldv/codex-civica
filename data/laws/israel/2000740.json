@@ -1496,6 +1496,7 @@
         },
         {
          "kind": "link",
+         "section": "section-11א",
          "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9B%D7%9C%D7%99_%D7%94%D7%99%D7%A8%D7%99%D7%94",
          "runs": [
           {
@@ -1508,6 +1509,7 @@
         },
         {
          "kind": "link",
+         "section": "section-11ב",
          "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9B%D7%9C%D7%99_%D7%94%D7%99%D7%A8%D7%99%D7%94",
          "runs": [
           {
@@ -3545,6 +3547,7 @@
         },
         {
          "kind": "link",
+         "section": "section-4",
          "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9B%D7%9C%D7%99_%D7%94%D7%99%D7%A8%D7%99%D7%94",
          "runs": [
           {
