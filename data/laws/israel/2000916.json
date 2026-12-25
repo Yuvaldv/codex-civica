@@ -48,6 +48,7 @@
       {
        "kind": "link",
        "law": "2000510",
+       "section": "section-3",
        "runs": [
         {
          "text": "ו-3 לחוק הפרשנות"
@@ -60,7 +61,7 @@
       {
        "kind": "link",
        "law": "2001034",
-       "section": "section-1",
+       "section": "section-1_ב",
        "runs": [
         {
          "text": "וסעיף 1(ב) לחוק מימי חופין, תשי\"ז–1956"
@@ -184,6 +185,7 @@
         {
          "kind": "link",
          "law": "2000510",
+         "section": "section-3",
          "runs": [
           {
            "text": "ו-3 לחוק הפרשנות"
@@ -196,7 +198,7 @@
         {
          "kind": "link",
          "law": "2001034",
-         "section": "section-1",
+         "section": "section-1_ב",
          "runs": [
           {
            "text": "וסעיף 1(ב) לחוק מימי חופין, תשי\"ז–1956"
@@ -636,7 +638,7 @@
           {
            "kind": "link",
            "law": "2001034",
-           "section": "section-1",
+           "section": "section-1_ב",
            "runs": [
             {
              "text": "סעיף 1(ב) לחוק מימי חופין, תשי\"ז–1956"
@@ -1619,7 +1621,8 @@
         }
        ]
       }
-     ]
+     ],
+     "anchor": "section-16_1"
     },
     {
      "kind": "paragraph",
@@ -1633,7 +1636,8 @@
         }
        ]
       }
-     ]
+     ],
+     "anchor": "section-16_2"
     },
     {
      "kind": "paragraph",
@@ -1647,7 +1651,8 @@
         }
        ]
       }
-     ]
+     ],
+     "anchor": "section-16_3"
     },
     {
      "kind": "paragraph",
@@ -1656,7 +1661,8 @@
       {
        "text": "לא תהא תקנה סותרת הוראותיו של כל חוק;"
       }
-     ]
+     ],
+     "anchor": "section-16_4"
     },
     {
      "kind": "paragraph",
@@ -1670,7 +1676,8 @@
         }
        ]
       }
-     ]
+     ],
+     "anchor": "section-16_5"
     }
    ]
   },

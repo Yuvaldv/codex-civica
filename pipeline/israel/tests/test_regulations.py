@@ -39,7 +39,7 @@ class Links(unittest.TestCase):
     def test_short_names_and_continued_references(self):
         got = [(r.law, r.section) for _, runs in all_runs(self.law.preamble + self.law.body) for r in link_runs(runs)]
         self.assertEqual(got[:3], [("1", "section-14ו"), ("1", "section-37"), ("1", None)])
-        self.assertEqual(got[-2:], [("1", "section-14ה"), (None, "section-2")])
+        self.assertEqual(got[-2:], [("1", "section-14ה_ד"), (None, "section-2_א")])
 
     def test_enabling_laws_stop_at_the_approvals(self):
         self.assertNotIn("3", regs.enabling_laws(self.law, {"laws": []}))

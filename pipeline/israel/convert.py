@@ -30,9 +30,9 @@ if str(PIPELINE_DIR) not in sys.path:
 from common.frontmatter import quote, render_frontmatter, split_frontmatter  # noqa: E402
 from common.law_markdown import render_body  # noqa: E402
 from common.law_model import Law, Run, to_json, walk  # noqa: E402
-from israel import knesset, remarks, wikisource  # noqa: E402
+from israel import knesset, parts, remarks, wikisource  # noqa: E402
 from israel.openlaw_parser import (  # noqa: E402
-    RawPage, Unsupported, parse_page, referenced_titles, resolve_links, spell_out_references, title_key)
+    RawPage, Unsupported, nearest_anchor, parse_page, referenced_titles, resolve_links, spell_out_references, title_key)
 from israel.validate import validate  # noqa: E402
 
 ROOT = PIPELINE_DIR.parent
@@ -182,6 +182,14 @@ def anchors_on(law_id: str) -> set[str]:
 
 
 @cache
+def headings_on(page: Path) -> list[parts.Heading]:
+    """The headings of a law or regulation that is already on the site."""
+    text = page.read_text(encoding="utf-8") if page.exists() else ""
+    return parts.headings([(len(m[1]), re.sub(r"<[^>]*>|\]\([^)]*\)|[\\\[]", "", m[2]), m[3])
+                           for m in re.finditer(r'^(#+) (.*?) ?<span id="(part-\d+)"', text, re.M)])
+
+
+@cache
 def on_this_site() -> dict[str, str]:
     """Address of a source page -> its page here: laws and regulations. Not where the text is missing here."""
     pages = {f"{folder}/{p.stem}": split_frontmatter(p.read_text(encoding="utf-8"))[0]
@@ -198,7 +206,8 @@ def linker(anchors: dict[str, set[str]]):
             return f"#{run.section}" if run.section else None
         if run.law not in anchors:
             anchors[run.law] = anchors_on(run.law)
-        return f"./{run.law}.md" + (f"#{run.section}" if run.section in anchors[run.law] else "")
+        section = nearest_anchor(run.section, anchors[run.law])
+        return f"./{run.law}.md" + (f"#{section}" if section else "")
     return link
 
 
@@ -244,7 +253,8 @@ def convert(ids: list[str], *, offline: bool = False, dry_run: bool = False) -> 
         corpus = corpus_of(on_site | {i: titles[i] for i in laws})
         pages = load_pages(list(laws.values()), corpus, offline)
         for law in laws.values():
-            resolve_links(law, corpus, pages, full_titles | {i: x.title for i, x in laws.items()})
+            resolve_links(law, corpus, pages, full_titles | {i: x.title for i, x in laws.items()},
+                          lambda i: headings_on(PAGES_DIR / f"{i}.md"))
         # Anchors as they will be after this run: new laws from the parse, others from disk.
         link = linker({i: {n.anchor for n in walk(law.body) if n.anchor} for i, law in laws.items()})
         bodies = {i: render_body(law, LABELS, link, nest_history=True) for i, law in sorted(laws.items())}

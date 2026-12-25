@@ -70,7 +70,8 @@
         }
        ]
       }
-     ]
+     ],
+     "anchor": "section-1_1"
     },
     {
      "kind": "paragraph",
@@ -96,7 +97,8 @@
         }
        ]
       }
-     ]
+     ],
+     "anchor": "section-1_2"
     }
    ]
   },
@@ -166,7 +168,7 @@
     {
      "kind": "link",
      "law": "2000324",
-     "section": "section-12א",
+     "section": "section-12א_ד_3",
      "runs": [
       {
        "text": "סעיף 12א(ד)(3) לחוק הכניסה לישראל, התשי\"ב-1952"

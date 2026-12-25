@@ -76,6 +76,7 @@
        "text": "בחישוב התקופות שנקבעו בהוראות החיקוקים המפורטים בסעיף קטן (ב), התקופה הקובעת לא תבוא במניין, אם התקיימו שני אלה:"
       }
      ],
+     "anchor": "section-2_א",
      "children": [
       {
        "kind": "paragraph",
@@ -84,7 +85,8 @@
         {
          "text": "מועדי תחילתן של התקופות חלים לפני תום התקופה הקובעת;"
         }
-       ]
+       ],
+       "anchor": "section-2_א_1"
       },
       {
        "kind": "paragraph",
@@ -93,7 +95,8 @@
         {
          "text": "מועדי סיומן של התקופות חלים בתקופה הקובעת או בחודשיים שאחריה."
         }
-       ]
+       ],
+       "anchor": "section-2_א_2"
       }
      ]
     },
@@ -105,6 +108,7 @@
        "text": "אלה התקופות שעליהן תחול הוראת סעיף קטן (א):"
       }
      ],
+     "anchor": "section-2_ב",
      "children": [
       {
        "kind": "paragraph",
@@ -123,12 +127,16 @@
          "text": ":"
         }
        ],
+       "anchor": "section-2_ב_1",
        "children": [
         {
          "kind": "paragraph",
          "number": "(א)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2000944",
+           "section": "section-66א_א_2",
            "runs": [
             {
              "text": "סעיף 66א(א)(2)"
@@ -138,13 +146,17 @@
           {
            "text": " - לעניין הגשת השגה;"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_1_א"
         },
         {
          "kind": "paragraph",
          "number": "(ב)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2000944",
+           "section": "section-119א_ו",
            "runs": [
             {
              "text": "סעיף 119א(ו) רישה"
@@ -154,13 +166,17 @@
           {
            "text": " - לעניין תקופת 21 הימים הקבועה בו;"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_1_ב"
         },
         {
          "kind": "paragraph",
          "number": "(ג)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2000944",
+           "section": "section-130_א_2",
            "runs": [
             {
              "text": "סעיף 130(א)(2), (ד)(1) ו-(יא)(2)"
@@ -170,13 +186,17 @@
           {
            "text": ";"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_1_ג"
         },
         {
          "kind": "paragraph",
          "number": "(ד)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2000944",
+           "section": "section-145_א_2",
            "runs": [
             {
              "text": "סעיף 145(א)(2)"
@@ -186,13 +206,17 @@
           {
            "text": ";"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_1_ד"
         },
         {
          "kind": "paragraph",
          "number": "(ה)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2000944",
+           "section": "section-145ב_א_1",
            "runs": [
             {
              "text": "סעיף 145ב(א)(1) רישה"
@@ -202,13 +226,17 @@
           {
            "text": " - לעניין תקופת 30 הימים הקבועה בו;"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_1_ה"
         },
         {
          "kind": "paragraph",
          "number": "(ו)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2000944",
+           "section": "section-147_א_2",
            "runs": [
             {
              "text": "סעיף 147(א)(2)"
@@ -218,13 +246,17 @@
           {
            "text": ";"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_1_ו"
         },
         {
          "kind": "paragraph",
          "number": "(ז)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2000944",
+           "section": "section-150_א",
            "runs": [
             {
              "text": "סעיף 150(א)"
@@ -234,13 +266,17 @@
           {
            "text": ";"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_1_ז"
         },
         {
          "kind": "paragraph",
          "number": "(ח)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2000944",
+           "section": "section-152_ג",
            "runs": [
             {
              "text": "סעיף 152(ג)"
@@ -250,13 +286,17 @@
           {
            "text": ";"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_1_ח"
         },
         {
          "kind": "paragraph",
          "number": "(ט)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2000944",
+           "section": "section-167_א",
            "runs": [
             {
              "text": "סעיף 167(א)"
@@ -266,13 +306,17 @@
           {
            "text": ";"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_1_ט"
         },
         {
          "kind": "paragraph",
          "number": "(י)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2000944",
+           "section": "section-168",
            "runs": [
             {
              "text": "סעיף 168 רישה"
@@ -282,7 +326,8 @@
           {
            "text": " - לעניין תקופת השבועיים הקבועה בו;"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_1_י"
         }
        ]
       },
@@ -303,12 +348,16 @@
          "text": ":"
         }
        ],
+       "anchor": "section-2_ב_2",
        "children": [
         {
          "kind": "paragraph",
          "number": "(א)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2001068",
+           "section": "section-39_א_1",
            "runs": [
             {
              "text": "סעיף 39(א)(1)"
@@ -318,13 +367,17 @@
           {
            "text": " - לעניין תקופת 90 הימים הקבועה בו;"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_2_א"
         },
         {
          "kind": "paragraph",
          "number": "(ב)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2001068",
+           "section": "section-39_א_2",
            "runs": [
             {
              "text": "סעיף 39(א)(2)"
@@ -334,13 +387,17 @@
           {
            "text": " - לעניין תקופת 180 הימים הקבועה בו;"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_2_ב"
         },
         {
          "kind": "paragraph",
          "number": "(ג)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2001068",
+           "section": "section-64_ב",
            "runs": [
             {
              "text": "סעיף 64(ב)"
@@ -350,13 +407,17 @@
           {
            "text": ";"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_2_ג"
         },
         {
          "kind": "paragraph",
          "number": "(ד)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2001068",
+           "section": "section-77_ב",
            "runs": [
             {
              "text": "סעיף 77(ב)"
@@ -366,13 +427,17 @@
           {
            "text": ";"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_2_ד"
         },
         {
          "kind": "paragraph",
          "number": "(ה)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2001068",
+           "section": "section-79_א",
            "runs": [
             {
              "text": "סעיף 79(א) ו-(ב)"
@@ -382,13 +447,17 @@
           {
            "text": ";"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_2_ה"
         },
         {
          "kind": "paragraph",
          "number": "(ו)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2001068",
+           "section": "section-82_א",
            "runs": [
             {
              "text": "סעיף 82(א) ו-(ד)"
@@ -398,13 +467,17 @@
           {
            "text": ";"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_2_ו"
         },
         {
          "kind": "paragraph",
          "number": "(ז)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2001068",
+           "section": "section-95_ב",
            "runs": [
             {
              "text": "סעיף 95(ב)"
@@ -414,13 +487,17 @@
           {
            "text": ", למעט ערעור על החלטת המנהל שניתנה בשל ניהול פנקסי חשבונות או רשומות בסטייה מהותית;"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_2_ז"
         },
         {
          "kind": "paragraph",
          "number": "(ח)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2001068",
+           "section": "section-113",
            "runs": [
             {
              "text": "סעיף 113"
@@ -430,7 +507,8 @@
           {
            "text": ";"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_2_ח"
         }
        ]
       },
@@ -451,12 +529,16 @@
          "text": ":"
         }
        ],
+       "anchor": "section-2_ב_3",
        "children": [
         {
          "kind": "paragraph",
          "number": "(א)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2000883",
+           "section": "section-190",
            "runs": [
             {
              "text": "סעיף 190"
@@ -466,13 +548,17 @@
           {
            "text": ";"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_3_א"
         },
         {
          "kind": "paragraph",
          "number": "(ב)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2000883",
+           "section": "section-192_א_1",
            "runs": [
             {
              "text": "סעיף 192(א)(1)"
@@ -482,7 +568,8 @@
           {
            "text": ";"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_3_ב"
         }
        ]
       },
@@ -503,6 +590,9 @@
          "text": " - "
         },
         {
+         "kind": "link",
+         "law": "2001078",
+         "section": "section-1",
          "runs": [
           {
            "text": "בהגדרה \"התקופה הקובעת\" שבסעיף 1"
@@ -512,7 +602,8 @@
         {
          "text": ";"
         }
-       ]
+       ],
+       "anchor": "section-2_ב_4"
       },
       {
        "kind": "paragraph",
@@ -531,12 +622,16 @@
          "text": " (להלן - חוק מיסוי מקרקעין):"
         }
        ],
+       "anchor": "section-2_ב_5",
        "children": [
         {
          "kind": "paragraph",
          "number": "(א)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2001072",
+           "section": "section-15_ה_1",
            "runs": [
             {
              "text": "סעיף 15(ה)(1)"
@@ -556,13 +651,17 @@
           {
            "text": ";"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_5_א"
         },
         {
          "kind": "paragraph",
          "number": "(ב)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2001072",
+           "section": "section-15_ה_2",
            "runs": [
             {
              "text": "סעיף 15(ה)(2) ו-(ו)(1)"
@@ -572,13 +671,17 @@
           {
            "text": ";"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_5_ב"
         },
         {
          "kind": "paragraph",
          "number": "(ג)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2001072",
+           "section": "section-49י_א_7",
            "runs": [
             {
              "text": "סעיף 49י(א)(7)"
@@ -588,13 +691,17 @@
           {
            "text": ";"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_5_ג"
         },
         {
          "kind": "paragraph",
          "number": "(ד)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2001072",
+           "section": "section-49כא_א",
            "runs": [
             {
              "text": "סעיף 49כא(א)"
@@ -604,13 +711,17 @@
           {
            "text": ";"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_5_ד"
         },
         {
          "kind": "paragraph",
          "number": "(ה)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2001072",
+           "section": "section-49לב2_א",
            "runs": [
             {
              "text": "סעיף 49לב2(א)"
@@ -620,13 +731,17 @@
           {
            "text": ";"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_5_ה"
         },
         {
          "kind": "paragraph",
          "number": "(ו)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2001072",
+           "section": "section-75א",
            "runs": [
             {
              "text": "סעיף 75א"
@@ -636,13 +751,17 @@
           {
            "text": ";"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_5_ו"
         },
         {
          "kind": "paragraph",
          "number": "(ז)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2001072",
+           "section": "section-78",
            "runs": [
             {
              "text": "סעיף 78"
@@ -652,13 +771,17 @@
           {
            "text": ";"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_5_ז"
         },
         {
          "kind": "paragraph",
          "number": "(ח)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2001072",
+           "section": "section-85",
            "runs": [
             {
              "text": "סעיף 85"
@@ -668,13 +791,17 @@
           {
            "text": ";"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_5_ח"
         },
         {
          "kind": "paragraph",
          "number": "(ט)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2001072",
+           "section": "section-85א",
            "runs": [
             {
              "text": "סעיף 85א"
@@ -684,13 +811,17 @@
           {
            "text": ";"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_5_ט"
         },
         {
          "kind": "paragraph",
          "number": "(י)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2001072",
+           "section": "section-87",
            "runs": [
             {
              "text": "סעיף 87"
@@ -700,13 +831,17 @@
           {
            "text": ";"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_5_י"
         },
         {
          "kind": "paragraph",
          "number": "(יא)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2001072",
+           "section": "section-88",
            "runs": [
             {
              "text": "סעיף 88"
@@ -716,7 +851,8 @@
           {
            "text": ";"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_5_יא"
         }
        ]
       },
@@ -737,12 +873,15 @@
          "text": ":"
         }
        ],
+       "anchor": "section-2_ב_6",
        "children": [
         {
          "kind": "paragraph",
          "number": "(א)",
          "runs": [
           {
+           "kind": "link",
+           "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%A2%D7%99%D7%93%D7%95%D7%93_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%94%D7%95%D7%9F",
            "runs": [
             {
              "text": "סעיף 51ד רישה"
@@ -752,13 +891,16 @@
           {
            "text": " - לעניין תקופת 12 החודשים הקבועה בו;"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_6_א"
         },
         {
          "kind": "paragraph",
          "number": "(ב)",
          "runs": [
           {
+           "kind": "link",
+           "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9C%D7%A2%D7%99%D7%93%D7%95%D7%93_%D7%94%D7%A9%D7%A7%D7%A2%D7%95%D7%AA_%D7%94%D7%95%D7%9F",
            "runs": [
             {
              "text": "סעיף 51ט(א)"
@@ -768,7 +910,8 @@
           {
            "text": ";"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_6_ב"
         }
        ]
       },
@@ -789,6 +932,8 @@
          "text": ", "
         },
         {
+         "kind": "link",
+         "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A2%D7%99%D7%93%D7%95%D7%93_%D7%94%D7%AA%D7%A2%D7%A9%D7%99%D7%94_(%D7%9E%D7%A1%D7%99%D7%9D)",
          "runs": [
           {
            "text": "בסעיף 23(א)"
@@ -798,7 +943,8 @@
         {
          "text": " - לעניין תקופת שנת המס הנדרשת להגשת דוח במאוחד;"
         }
-       ]
+       ],
+       "anchor": "section-2_ב_7"
       },
       {
        "kind": "paragraph",
@@ -817,12 +963,16 @@
          "text": ":"
         }
        ],
+       "anchor": "section-2_ב_8",
        "children": [
         {
          "kind": "paragraph",
          "number": "(א)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2001063",
+           "section": "section-5ג_ב",
            "runs": [
             {
              "text": "סעיף 5ג(ב)"
@@ -832,13 +982,17 @@
           {
            "text": ";"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_8_א"
         },
         {
          "kind": "paragraph",
          "number": "(ב)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2001063",
+           "section": "section-5ה_א",
            "runs": [
             {
              "text": "סעיף 5ה(א) ו-(ב)"
@@ -848,7 +1002,8 @@
           {
            "text": ";"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_8_ב"
         }
        ]
       },
@@ -869,12 +1024,16 @@
          "text": " -"
         }
        ],
+       "anchor": "section-2_ב_9",
        "children": [
         {
          "kind": "paragraph",
          "number": "(א)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2000200",
+           "section": "section-9_ד",
            "runs": [
             {
              "text": "סעיף 9(ד)"
@@ -884,13 +1043,17 @@
           {
            "text": ";"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_9_א"
         },
         {
          "kind": "paragraph",
          "number": "(ב)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2000200",
+           "section": "section-10",
            "runs": [
             {
              "text": "סעיף 10"
@@ -900,13 +1063,17 @@
           {
            "text": ";"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_9_ב"
         },
         {
          "kind": "paragraph",
          "number": "(ג)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2000200",
+           "section": "section-15_ג",
            "runs": [
             {
              "text": "סעיף 15(ג)"
@@ -916,7 +1083,8 @@
           {
            "text": ";"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_9_ג"
         }
        ]
       },
@@ -937,6 +1105,9 @@
          "text": " - "
         },
         {
+         "kind": "link",
+         "law": "2001070",
+         "section": "section-36א_ב",
          "runs": [
           {
            "text": "סעיף 36א(ב)"
@@ -946,7 +1117,8 @@
         {
          "text": ";"
         }
-       ]
+       ],
+       "anchor": "section-2_ב_10"
       },
       {
        "kind": "paragraph",
@@ -965,12 +1137,16 @@
          "text": ":"
         }
        ],
+       "anchor": "section-2_ב_11",
        "children": [
         {
          "kind": "paragraph",
          "number": "(א)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2001037",
+           "section": "section-14_ב",
            "runs": [
             {
              "text": "סעיף 14(ב)"
@@ -980,13 +1156,17 @@
           {
            "text": ";"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_11_א"
         },
         {
          "kind": "paragraph",
          "number": "(ב)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2001037",
+           "section": "section-15_א",
            "runs": [
             {
              "text": "סעיף 15(א) ו-(ד)"
@@ -996,13 +1176,17 @@
           {
            "text": ";"
           }
-         ]
+         ],
+         "anchor": "section-2_ב_11_ב"
         },
         {
          "kind": "paragraph",
          "number": "(ג)",
          "runs": [
           {
+           "kind": "link",
+           "law": "2001037",
+           "section": "section-20טז_א",
            "runs": [
             {
              "text": "סעיף 20טז(א)"
@@ -1012,7 +1196,8 @@
           {
            "text": "."
           }
-         ]
+         ],
+         "anchor": "section-2_ב_11_ג"
         }
        ]
       }
@@ -1056,6 +1241,9 @@
      "number": "(1)",
      "runs": [
       {
+       "kind": "link",
+       "law": "2001072",
+       "section": "section-9_ג1ג_2_ב",
        "runs": [
         {
          "text": "סעיף 9(ג1ג)(2)(ב), (ג1ג)(2)(ב1)(2)(ב) ו-(ג1ג)(4)(ב)"
@@ -1065,13 +1253,17 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "section-3_1"
     },
     {
      "kind": "paragraph",
      "number": "(2)",
      "runs": [
       {
+       "kind": "link",
+       "law": "2001072",
+       "section": "section-49ג_1",
        "runs": [
         {
          "text": "סעיף 49ג(1)"
@@ -1081,13 +1273,17 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "section-3_2"
     },
     {
      "kind": "paragraph",
      "number": "(3)",
      "runs": [
       {
+       "kind": "link",
+       "law": "2001072",
+       "section": "section-49ה",
        "runs": [
         {
          "text": "סעיף 49ה"
@@ -1097,7 +1293,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "section-3_3"
     }
    ]
   },

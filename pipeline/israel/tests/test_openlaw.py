@@ -11,6 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from common.frontmatter import split_frontmatter  # noqa: E402
 from common.law_markdown import render_body  # noqa: E402
 from common.law_model import Amendment, flatten, from_json, load, to_json, walk  # noqa: E402
+from israel import parts  # noqa: E402
 from israel.convert import JSON_DIR, LABELS, PAGES_DIR, corpus_of, linker, page_body, without_year  # noqa: E402
 from israel.knesset import hebrew_year, pending_amendments  # noqa: E402
 from israel.openlaw_parser import (  # noqa: E402
@@ -92,7 +93,7 @@ class Parser(unittest.TestCase):
         """[text of the law, the target of its last link]"""
         funding, other = "חוק מימון מפלגות, התשל\"ג-1973", "חוק אחר, תש\"י-1950"
         for text, url in (
-            (f"לפי [[=חוק המימון|סעיף 7ג ל{funding}]] וכן [[בסעיף 4(ב)(1) לחוק המימון]].", f"סעיף 4 ל{funding}"),
+            (f"לפי [[=חוק המימון|סעיף 7ג ל{funding}]] וכן [[בסעיף 4(ב)(1) לחוק המימון]].", f"סעיף 4(ב)(1) ל{funding}"),
             (f"לפי [[{funding}]] (להלן - חוק המימון) וכן [[חוק המימון]].", funding),
             (f"לפי [[+|סעיף 5]] [[ל{funding}]].", "ל" + funding),
             # a name that is given again, two laws with one name, and a name for a law that is not the one linked
@@ -104,6 +105,43 @@ class Parser(unittest.TestCase):
             spell_out_references(law)
             runs = next(n.runs for n in walk(law.body) if "מימון" in flatten(n.runs))
             self.assertEqual([r.url for r in runs if r.kind == "link"][-1], url)
+
+    def test_lists_and_ranges(self):
+        """[text of the law, the target of its last link]"""
+        other = "חוק אחר, תש\"י-1950"
+        for text, target in (
+            ("לפי [[סעיפים 1]] [[או 1א]]", "#section-1א"),
+            ("לפי [[סעיף 1א(א)(2) או (ב)]]", "#section-1א_א_2"),
+            ("לפי [[סעיף 1א(א)(9)]]", "#section-1א_א"),  # no such paragraph: the closest
+            (f"לפי [[סעיף 3(ב)(1) ל{other}]]", "./77.md#section-3_ב"),
+            ("לפי [[סעיפים 1]] [[ו־1א עד 9]]", "#section-1א"),
+            ('לפי [[בפסקה (1) או (2) להגדרה "תאגיד" שבסעיף 1א]]', "#section-1א"),
+            ("לפי [[או 8]]", None),  # there is no such section
+            (f"לפי [[+|3 עד 5]] [[ו־3 ל{other}]]", "./77.md#section-3"),
+            (f"לפי [[{other}]], למעט [[-|סעיפים 3(ב) סיפה]]", "./77.md#section-3_ב"),
+            (f"לפי [[{other}]] או [[חוק עלום]], למעט [[-|סעיף 3]]", "./77.md"),  # section 3 of the unknown law
+            ("לפי [[התוספת]]", "#part-2"),
+            ("לפי [[פרק זה]]", None),
+        ):
+            law = parse_page(RawPage("חוק לדוגמה", PAGE.replace("לא יעשה אדם אחת מאלה:", "אדם " + text), "9", ""), "")
+            spell_out_references(law)
+            resolve_links(law, {title_key("חוק אחר"): "77"}, {})
+            runs = next(n.runs for n in walk(law.body) if flatten(n.runs).startswith("אדם לפי"))
+            links = [linker({"77": {"section-3", "section-3_ב"}})(r) for r in runs if r.kind == "link"]
+            self.assertEqual(links[-1] if links else None, target, text)
+
+    def test_parts(self):
+        items = [(1, "פרק א': כללי", "p1"), (2, "סימן א': מטרה", "p2"), (1, "פרק שני: רישוי", "p3"),
+                 (2, "סימן א': בקשה", "p4"), (2, "סימן ב'", "p5"), (1, "תוספת ראשונה", "p6"), (2, "טופס 5", "p7"),
+                 (1, "תוספת שנייה", "p8"), (2, "פרק ג'", "p9")]
+        found = parts.headings(items)
+        for text, target in (("בפרק ב'", "p3"), ("סימן א' לפרק א'", "p2"), ("פרק ב סימן א", "p4"), ("סימן א'", None),
+                             ("התוספת השניה", "p8"), ("טופס 5 שבתוספת הראשונה", "p7"), ("בתוספת", None),
+                             ("פרק ג'", None), ("פרק ד'", None)):
+            self.assertEqual(parts.find(parts.reference(text), found), target, text)
+        self.assertEqual(parts.find(parts.reference("סימן א'"), found, (("סימן", "2"), ("פרק", "2"))), "p4")
+        for text in ("סימנים א' ו-ב'", "פרק ד לכללים האחרים", "אותו סעיף"):
+            self.assertIsNone(parts.reference(text), text)
 
     def test_ambiguous_names_are_not_link_targets(self):
         self.assertEqual(corpus_of({"1": "חוק א", "2": "חוק ב", "3": "חוק ב"}), {title_key("חוק א"): "1"})

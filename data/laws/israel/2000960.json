@@ -44,6 +44,7 @@
       {
        "kind": "link",
        "law": "2000953",
+       "section": "section-15",
        "runs": [
         {
          "text": "ו-15 לפקודת סדרי השלטון והמשפט, תש\"ח-1948"
@@ -132,6 +133,8 @@
        "text": "כל אימת שאחד התוארים של פקידי ממשלה המפורטים "
       },
       {
+       "kind": "link",
+       "section": "part-1",
        "runs": [
         {
          "text": "בטור הראשון של התוספת המצורפת לזה"
@@ -155,6 +158,8 @@
        "text": ", רואין אותו תואר כאילו הוחלף בתואר המקביל לו המפורט "
       },
       {
+       "kind": "link",
+       "section": "part-1",
        "runs": [
         {
          "text": "בטור השני של התוספת"
@@ -186,6 +191,8 @@
        "text": "כל אימת שיחול בעתיד כל שנוי בתארו של פקיד ממשלה, רשאי ראש הממשלה, אם הענין ידרוש זאת, לפרסם במודעה ברשומות כל החלפת תואר "
       },
       {
+       "kind": "link",
+       "section": "part-1",
        "runs": [
         {
          "text": "בתוספת"
@@ -196,6 +203,8 @@
        "text": " או כל הוספה "
       },
       {
+       "kind": "link",
+       "section": "part-1",
        "runs": [
         {
          "text": "בתוספת"
@@ -1356,6 +1365,9 @@
        "text": " - "
       },
       {
+       "kind": "link",
+       "law": "2000837",
+       "section": "section-62א_2",
        "runs": [
         {
          "text": "סעיף 62א(2) ו-(3)"
@@ -1378,6 +1390,9 @@
        "text": " - "
       },
       {
+       "kind": "link",
+       "law": "2000933",
+       "section": "section-76א_ב",
        "runs": [
         {
          "text": "סעיף 76א(ב)"
@@ -1400,6 +1415,9 @@
        "text": " - "
       },
       {
+       "kind": "link",
+       "law": "2000245",
+       "section": "section-4_3",
        "runs": [
         {
          "text": "סעיף 4(3)"
@@ -1422,6 +1440,9 @@
        "text": " - "
       },
       {
+       "kind": "link",
+       "law": "2000889",
+       "section": "section-91ב_א",
        "runs": [
         {
          "text": "סעיף 91ב(א)"
@@ -1444,6 +1465,9 @@
        "text": " - "
       },
       {
+       "kind": "link",
+       "law": "2000845",
+       "section": "section-112_א",
        "runs": [
         {
          "text": "סעיף 112(א)"
@@ -1466,6 +1490,9 @@
        "text": " - "
       },
       {
+       "kind": "link",
+       "law": "2001132",
+       "section": "section-3",
        "runs": [
         {
          "text": "סעיף 3"
@@ -1488,6 +1515,9 @@
        "text": " - "
       },
       {
+       "kind": "link",
+       "law": "2000169",
+       "section": "section-6",
        "runs": [
         {
          "text": "סעיפים 6"
@@ -1498,6 +1528,9 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "law": "2000169",
+       "section": "section-7",
        "runs": [
         {
          "text": "ו-7"
@@ -1520,6 +1553,8 @@
        "text": " - "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A0%D7%99%D7%A2%D7%AA_%D7%96%D7%99%D7%94%D7%95%D7%9D_%D7%9E%D7%99-%D7%99%D7%9D_%D7%91%D7%A9%D7%9E%D7%9F",
        "runs": [
         {
          "text": "סעיף 9"
@@ -1542,6 +1577,8 @@
        "text": " - "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%A8%D7%A9%D7%9D_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_%D7%95%D7%AA%D7%A7%D7%A0%D7%AA_%D7%94%D7%A9%D7%91%D7%99%D7%9D",
        "runs": [
         {
          "text": "סעיפים 2(5)"
@@ -1552,6 +1589,8 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%A8%D7%A9%D7%9D_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_%D7%95%D7%AA%D7%A7%D7%A0%D7%AA_%D7%94%D7%A9%D7%91%D7%99%D7%9D",
        "runs": [
         {
          "text": "25"
@@ -1562,6 +1601,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%9E%D7%A8%D7%A9%D7%9D_%D7%94%D7%A4%D7%9C%D7%99%D7%9C%D7%99_%D7%95%D7%AA%D7%A7%D7%A0%D7%AA_%D7%94%D7%A9%D7%91%D7%99%D7%9D",
        "runs": [
         {
          "text": "ו-26"
@@ -1584,6 +1625,9 @@
        "text": " - "
       },
       {
+       "kind": "link",
+       "law": "2001388",
+       "section": "section-7",
        "runs": [
         {
          "text": "סעיף 7"
@@ -1606,6 +1650,9 @@
        "text": " - "
       },
       {
+       "kind": "link",
+       "law": "2000426",
+       "section": "section-7",
        "runs": [
         {
          "text": "סעיף 7"
@@ -1628,6 +1675,9 @@
        "text": " - "
       },
       {
+       "kind": "link",
+       "law": "2000990",
+       "section": "section-6",
        "runs": [
         {
          "text": "סעיף 6"
@@ -1650,6 +1700,9 @@
        "text": " - "
       },
       {
+       "kind": "link",
+       "law": "2001122",
+       "section": "section-12_א_2",
        "runs": [
         {
          "text": "סעיפים 12(א)(2)"
@@ -1660,6 +1713,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001122",
+       "section": "section-12_ב",
        "runs": [
         {
          "text": "12(ב)"
@@ -1670,6 +1726,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001122",
+       "section": "section-222",
        "runs": [
         {
          "text": "222"
@@ -1680,6 +1739,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2001122",
+       "section": "section-228_א",
        "runs": [
         {
          "text": "228(א)"
@@ -1690,6 +1752,9 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "law": "2001122",
+       "section": "section-244_ב",
        "runs": [
         {
          "text": "ו-244(ב)"
@@ -1712,6 +1777,9 @@
        "text": " - "
       },
       {
+       "kind": "link",
+       "law": "2001044",
+       "section": "section-5_ג",
        "runs": [
         {
          "text": "סעיף 5(ג)"
@@ -1734,6 +1802,9 @@
        "text": " - "
       },
       {
+       "kind": "link",
+       "law": "2000584",
+       "section": "section-10_ב_1",
        "runs": [
         {
          "text": "סעיפים 10(ב)(1)"
@@ -1744,6 +1815,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000584",
+       "section": "section-11_א",
        "runs": [
         {
          "text": "11(א)"
@@ -1754,6 +1828,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000584",
+       "section": "section-13",
        "runs": [
         {
          "text": "13"
@@ -1764,6 +1841,9 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "law": "2000584",
+       "section": "section-29_ב",
        "runs": [
         {
          "text": "ו-29(ב)"
@@ -1786,6 +1866,8 @@
        "text": " - "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%A9%D7%9E%D7%99%D7%A8%D7%AA_%D7%94%D7%A0%D7%A7%D7%99%D7%95%D7%9F",
        "runs": [
         {
          "text": "סעיף 12(א)"

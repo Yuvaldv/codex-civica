@@ -14,10 +14,12 @@ independent, strict reader of it: any construct it does not know raises
 from __future__ import annotations
 
 import re
+from collections.abc import Callable
 from dataclasses import dataclass, replace
 from urllib.parse import quote
 
 from common.law_model import Amendment, Law, Node, Run, Source, flatten, walk
+from israel import parts
 from israel.gazette import booklet_url
 from israel.tex import linear
 
@@ -579,6 +581,43 @@ def assign_anchors(nodes: list[Node]) -> None:
             anchor = f"{prefix}section-{_bare(node.number)}"
             seen[anchor] = seen.get(anchor, 0) + 1
             node.anchor = anchor if seen[anchor] == 1 else f"{anchor}-{seen[anchor]}"
+            _anchor_provisions(node.children, node.anchor, [], set())
+
+
+_PIECES = re.compile(r"\(([^()\s]{1,6})\)")
+
+
+def _anchor_provisions(nodes: list[Node], section: str, around: list[str], seen: set[str]) -> None:
+    """section-7א_ב_1 for section 7א(ב)(1). Not inside a definition, whose paragraphs are cited by its name."""
+    for node in nodes:
+        if node.kind == "definition":
+            continue
+        path = around
+        if node.number and re.fullmatch(r"\"?(?:\([^()\s]{1,6}\))+", node.number):
+            pieces = _PIECES.findall(node.number)
+            path = around + pieces
+            anchor = "_".join([section, *path])
+            if anchor not in seen and re.fullmatch(r"[\w.-]+", anchor):
+                seen.add(anchor)
+                node.anchor = anchor
+            # "(ב)(1)" opens (ב): the (2) that stands under it is (ב)(2).
+            if len(pieces) > 1 and any(c.number and c.number[1:2].isdigit() == pieces[-1][0].isdigit()
+                                       for c in node.children):
+                path = path[:-1]
+        _anchor_provisions(node.children, section, path, seen)
+
+
+def nearest_anchor(wanted: str | None, anchors: set[str]) -> str | None:
+    """The provision itself, or else the first one in it ("(ב)(1)" for (ב)), or else the closest one around it."""
+    while wanted:
+        if wanted in anchors:
+            return wanted
+        if "_" in wanted and f"{wanted}_1" in anchors:
+            return f"{wanted}_1"
+        if "_" in wanted and f"{wanted}_א" in anchors:
+            return f"{wanted}_א"
+        wanted = wanted.rpartition("_")[0]
+    return None
 
 
 def title_key(title: str) -> str:
@@ -590,23 +629,32 @@ def title_key(title: str) -> str:
     return re.sub(r"\s+", " ", t).strip(" ,.")
 
 
-_SECTION_REF = re.compile(rf"^(?:[ובלמכשה]*)סעי(?:ף|פים|פי)\s+(\d+[{HE}]*\d*[{HE}]*)(?:\([^()]*\))*(?=\s|$)")
+_NUM = rf"\d++(?:[{HE}]++\d*+[{HE}]*+)?+(?:\.\d++[{HE}]?+)*+"
+_ITEMS = r"(?:\s*\([^()]*\))*+"
+# "2(א) או (ב)", "111 עד 113", "103 סיפה": it leads to the first section.
+_REST = rf"(?:\s*(?:או|עד|,|ו?[-–—־]|ו(?=\())\s*(?={_NUM}|\()(?:{_NUM})?{_ITEMS}|,?\s+[רס]י[שפ][הא])*"
+_JOINED = r"(?:או\s+|ו[-–—־]\s*)?"
+# 'בפסקה (1) להגדרה "פעיל טרור" שבסעיף 2א'
+_TERM = r"(?:(?:\S+ (?:\([^()\s]*\)(?: (?:או|עד) | ו-)?)+ )?[ובלמכשה]*הגדר(?:ה|ת|ות) [\"״”][^\"״”]{1,60}[\"״”] (?=[ובלמכשה]*(?:סעיף|תקנה) ))?"
+_SECTION_REF = re.compile(rf"^{_JOINED}{_TERM}[ובלמכשה]*סעי(?:ף|פים|פי)\s+({_NUM}{_ITEMS})(?=\s|$)")
+_NUMBER_REF = re.compile(rf"^{_JOINED}({_NUM}{_ITEMS}){_REST}\s+(?=ל(?:חוק|פקוד|תקנו|צו\b|כללי))")
 _LAW_REF = re.compile(r"(?:^|\s)[ובלמכשה]*?((?:חוק|פקודת|תקנות|צו|תקנון|כללי|נוהל)(?:[\s:־-].*)?)$")
 
 
 def link_target(raw: str, label: str) -> tuple[str | None, str | None]:
-    """(law title or None for 'this law', section number or None); (None, None) = unknown."""
+    """(law title or None for 'this law', section or None); (None, None) = unknown. Section 7(ב)(1) is "7_ב_1"."""
     ref = raw
     if raw in ("", "+") or raw.startswith("=") or raw.endswith("="):
         ref = "" if raw == "+" else label
-    section = _SECTION_REF.match(ref)
+    section = _SECTION_REF.match(ref) or _NUMBER_REF.match(ref)
+    number = section and "_".join([re.match(_NUM, section[1])[0], *_PIECES.findall(section[1])])
     law = _LAW_REF.search(ref)
     if law and re.fullmatch(r"(?:חוק|חוק[־-]יסוד|פקודה)(?: זה| זו)?", law.group(1).strip()):
-        return None, section.group(1) if section and law.group(1).endswith("זה") else None
+        return None, number if section and law.group(1).endswith("זה") else None
     if law:
-        return law.group(1).strip(), section.group(1) if section else None
+        return law.group(1).strip(), number
     if section and section.end() == len(ref):
-        return None, section.group(1)
+        return None, number
     return None, None
 
 
@@ -650,9 +698,38 @@ def _other_law(reference: str, title: str | None) -> bool:
     return bool(a and b and abs(int(a) - int(b)) > 1)
 
 
-_OWN_REF = re.compile(rf"(?:[ובלמכשה]*(?:תקנה|תקנות|כלל|כללים|סעיף|סעיפים)\s+|ו-)?(\d+[{HE}]*\d*)(?:\([^()]*\))*")
+_OWN_REF = re.compile(rf"{_JOINED}{_TERM}(?:[ובלמכשה]*(?:תקנה|תקנות|כלל|כללים|סעיף|סעיפים|אמת מידה|אמות מידה)\s+)?"
+                      rf"({_NUM}{_ITEMS}){_REST}")
 _NAMED_REF = re.compile(r"(.*?)\s*ל(חוק|פקודה)$")
 _NAMING = re.compile(r"\s*\((?:להלן|בתקנות אלה|בצו זה|בחוק זה)\s*[-–—:]?\s*[\"״]?([^\"״()]+?)[\"״]?\)")
+
+
+def _spelled(section: str) -> str:
+    number, *pieces = section.split("_")
+    return number + "".join(f"({p})" for p in pieces)
+
+
+def _part(raw: str, label: str) -> str | None:
+    """The part of a law in "[[+#פרק ז סימן ב|סימן ב']]" or "[[+|פרק ז']]"."""
+    return next((t for t in (raw[1:].lstrip("#").strip(), label.strip()) if parts.reference(t)), None)
+
+
+def _name_the_previous_law(texts: list[list[Run]]) -> None:
+    """[[-|סעיף 5]] is section 5 of the law that was cited last."""
+    previous = None
+    for run in (r for runs in texts for r in link_runs(runs)):
+        raw, label = (run.url or "").strip(), flatten(run.runs)
+        if re.match(r"-(?:#|$)", raw):
+            own = re.sub(r"^ה(?=סעי)", "", label.strip())
+            if previous and (m := _OWN_REF.fullmatch(own)):
+                run.url = f"סעיף {m[1]} ל{previous}"
+            elif previous and (part := _part(raw, label)):
+                run.url = f"{part} ל{previous}"
+        elif not raw.startswith("+"):
+            title = link_target(raw, label)[0]
+            named = re.search(r"(?:^|[\s=])[ובלמכשה]*(?:חוק|פקודה|תקנות)(?!\s+(?:זה|זו|אלה))", raw or label)
+            if title or named:  # a law that is only called "the law" is not known here
+                previous = title
 
 
 def spell_out_references(law: Law) -> None:
@@ -667,6 +744,7 @@ def spell_out_references(law: Law) -> None:
     marked: dict[str, list[tuple[tuple[int, int], str]]] = {}  # short name -> [(place, law)]
     in_text: dict[str, dict[str, str]] = {}
     texts = [runs for _, runs in all_runs(law.preamble + law.body)]
+    _name_the_previous_law(texts)
     for number, runs in enumerate(texts):
         following = None  # the law named by the next link of the sentence
         for i in range(len(runs) - 1, -1, -1):
@@ -677,6 +755,8 @@ def spell_out_references(law: Law) -> None:
             if re.match(r"\+(?:#|$)", raw):
                 if following and (m := _OWN_REF.fullmatch(re.sub(r"^ה(?=סעי)", "", label.strip()))):
                     run.url = f"סעיף {m[1]} ל{following}"
+                elif following and (part := _part(raw, label)):
+                    run.url = f"{part} ל{following}"
                 continue
             title = link_target(raw, label)[0]
             following = title
@@ -708,21 +788,31 @@ def spell_out_references(law: Law) -> None:
                     title, section = link_target(raw, flatten(run.runs))
                     full = title and meaning(title_key(title), (number, i))
                     if full and title_key(full) != title_key(title):
-                        run.url = f"סעיף {section} ל{full}" if section else full
+                        run.url = f"סעיף {_spelled(section)} ל{full}" if section else full
+
+
+def own_headings(law: Law) -> list[parts.Heading]:
+    return parts.headings([(n.level, flatten(n.title), n.anchor or "") for n in law.body if n.kind == "heading"])
 
 
 def resolve_links(law: Law, law_ids: dict[str, str], pages: dict[str, str],
-                  full_titles: dict[str, str] | None = None) -> None:
+                  full_titles: dict[str, str] | None = None,
+                  headings_of: Callable[[str], list[parts.Heading]] = lambda law_id: []) -> None:
     """Turn raw targets into law/section/url. Anything uncertain becomes plain text.
 
     law_ids: title_key -> id of a law in our corpus; pages: title_key -> external URL;
-    full_titles: id -> title with its year.
+    full_titles: id -> title with its year; headings_of: id -> the headings of that law.
     """
     own = title_key(law.title)
     anchors = {n.anchor for n in walk(law.body) if n.anchor}
     prefix = ""
+    mine = own_headings(law)
+    paths = {h.anchor: h.path for h in mine}
+    here: list[tuple[int, tuple, str | None]] = []  # the open headings
     nodes = law.preamble + law.body
     for position, node in enumerate(nodes):
+        if node.kind == "heading":
+            here = [h for h in here if h[0] < node.level] + [(node.level, paths.get(node.anchor or "", ()), node.anchor)]
         if node.kind == "heading" and node.level <= 1:
             following = nodes[position + 1:]
             nxt = next((n.anchor for n in following if n.kind == "section" and n.anchor), "")
@@ -733,7 +823,9 @@ def resolve_links(law: Law, law_ids: dict[str, str], pages: dict[str, str],
                 if url := reshumot_url(raw):
                     run.url = url
                     continue
-                title, section = link_target(raw, flatten(run.runs))
+                label = flatten(run.runs)
+                title, section = link_target(raw, label)
+                part = None if section else _cited_part(raw, label, title)
                 key = title_key(title) if title else own
                 known = law.title if key == own else (full_titles or {}).get(law_ids.get(key, ""))
                 if title and _other_law(title, known):
@@ -741,14 +833,28 @@ def resolve_links(law: Law, law_ids: dict[str, str], pages: dict[str, str],
                 elif title and key != own:
                     if key in law_ids:
                         run.law = law_ids[key]
-                        run.section = f"section-{section}" if section else None
+                        run.section = f"section-{section}" if section else \
+                            part and parts.find(part, headings_of(run.law))
                     else:
                         run.url = pages.get(key)
-                elif section and f"section-{section}" in anchors \
-                        and not (prefix and f"{prefix}section-{section}" in anchors):
-                    run.section = f"section-{section}"
+                elif section and f"section-{(number := section.split('_')[0])}" in anchors \
+                        and not (prefix and f"{prefix}section-{number}" in anchors):
+                    run.section = nearest_anchor(f"section-{section}", anchors)
+                elif part:
+                    found = parts.find(part, mine, next((p for _, p, _ in reversed(here) if p), ()))
+                    run.section = found if found not in {h[2] for h in here} else None  # the reader is there
                 if not (run.url or run.law or run.section):
                     run.kind = "text"
+
+
+def _cited_part(raw: str, label: str, title: str | None) -> list | None:
+    text = label if raw.startswith("=") or raw.endswith("=") else raw or label
+    if title:
+        text = text[:text.rfind(title)] if title in text else ""
+        text = re.sub(r"\s[ובלמכשה]*$", "", text)
+    else:
+        text = re.sub(r"\s+ל?(?:חוק|פקודה|תקנות|צו)\s+(?:זה|זו|אלה)$", "", text)
+    return parts.reference(text)
 
 
 def referenced_titles(law: Law) -> set[str]:

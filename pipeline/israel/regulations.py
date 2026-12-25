@@ -28,10 +28,10 @@ if str(PIPELINE_DIR) not in sys.path:
 
 from common.frontmatter import quote, render_frontmatter, split_frontmatter  # noqa: E402
 from common.law_markdown import render_body  # noqa: E402
-from common.law_model import Law  # noqa: E402
+from common.law_model import Law, walk  # noqa: E402
 from israel import convert as laws, knesset, remarks, wikisource  # noqa: E402
 from israel.openlaw_parser import (  # noqa: E402
-    RawPage, Unsupported, all_runs, link_runs, parse_page, resolve_links, spell_out_references)
+    RawPage, Unsupported, all_runs, link_runs, nearest_anchor, parse_page, resolve_links, spell_out_references)
 from israel.validate import validate  # noqa: E402
 
 PAGES_DIR = laws.ROOT / "regulations" / "israel"
@@ -87,9 +87,15 @@ def fetch(titles: list[str]) -> list[str]:
     return [p.page_id for p in pages]
 
 
-def linker():
+def headings_of(law_id: str) -> list:
+    if law_id.startswith(PREFIX):
+        return laws.headings_on(PAGES_DIR / f"{law_id.removeprefix(PREFIX)}.md")
+    return laws.headings_on(laws.PAGES_DIR / f"{law_id}.md")
+
+
+def linker(anchors: dict[str, set[str]]):
+    """anchors: id of a regulation -> its anchors as they will be after this run. Others are read from the site."""
     to_law = laws.linker({})
-    anchors: dict[str, set[str]] = {}
 
     def link(run):
         if run.law and run.law.startswith(PREFIX):
@@ -97,7 +103,8 @@ def linker():
             if i not in anchors:
                 page = PAGES_DIR / f"{i}.md"
                 anchors[i] = set(re.findall(r'<span id="([^"]+)"', page.read_text(encoding="utf-8"))) if page.exists() else set()
-            return f"./{i}.md" + (f"#{run.section}" if run.section in anchors[i] else "")
+            section = nearest_anchor(run.section, anchors[i])
+            return f"./{i}.md" + (f"#{section}" if section else "")
         href = to_law(run)
         return "../../laws/israel/" + href[2:] if run.law and href else href
     return link
@@ -183,8 +190,8 @@ def convert(ids: list[str], *, offline: bool = False, dry_run: bool = False) -> 
         external = laws.load_pages(list(parsed.values()), corpus, offline)
         full = laws.published_titles() | {PREFIX + i: x.title for i, x in parsed.items()}
         for law in parsed.values():
-            resolve_links(law, corpus, external, full)
-        link = linker()
+            resolve_links(law, corpus, external, full, headings_of)
+        link = linker({i: {n.anchor for n in walk(law.body) if n.anchor} for i, law in parsed.items()})
         bodies = {i: render_body(law, laws.LABELS, link, nest_history=True) for i, law in parsed.items()}
         rejected = {i: errors for i, body in bodies.items()
                     if (errors := validate(parsed[i], records[i]["page"]["content"], body, i,

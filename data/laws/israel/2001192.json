@@ -203,6 +203,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "או 4"
@@ -269,6 +271,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-7",
        "runs": [
         {
          "text": "ו־7"
@@ -302,6 +306,7 @@
       {
        "kind": "link",
        "law": "2000933",
+       "section": "part-28",
        "runs": [
         {
          "text": "בתוספת החמישית לפקודת התעבורה"
@@ -326,6 +331,7 @@
       {
        "kind": "link",
        "law": "2000933",
+       "section": "part-28",
        "runs": [
         {
          "text": "בתוספת האמורה"
@@ -468,6 +474,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-9",
        "runs": [
         {
          "text": "או 9"
@@ -518,7 +526,8 @@
       {
        "text": "שהוא לא ידע על ביצוע העבירה;"
       }
-     ]
+     ],
+     "anchor": "section-12_1"
     },
     {
      "kind": "paragraph",
@@ -527,7 +536,8 @@
       {
        "text": "שהוא נקט כל האמצעים הסבירים כדי למנוע את ביצוע העבירה."
       }
-     ]
+     ],
+     "anchor": "section-12_2"
     }
    ]
   },
@@ -560,6 +570,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-4",
        "runs": [
         {
          "text": "או 4"

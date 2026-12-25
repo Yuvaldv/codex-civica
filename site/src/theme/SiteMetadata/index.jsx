@@ -3,6 +3,7 @@ import Head from '@docusaurus/Head';
 import {useLocation} from '@docusaurus/router';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import {PageMetadata, useThemeConfig} from '@docusaurus/theme-common';
+import {countryForPath} from '../../countryConfig';
 
 // Replaces the theme's version, which declares every page English (hreflang="en") although
 // most of the site is Hebrew. No page here has a translation, so none are declared.
@@ -10,9 +11,13 @@ export default function SiteMetadata() {
   const {siteConfig: {url}} = useDocusaurusContext();
   const {image} = useThemeConfig();
   const {pathname} = useLocation();
+  const country = countryForPath(pathname);
   const canonical = url + pathname.replace(/(.)\/index$/, '$1/');
   return (
     <>
+      {/* The page itself says this too, but only once it is loaded: until then a Hebrew text would turn to the left for a
+          moment, get another height, and a link to a section in it would end up elsewhere. */}
+      {country && <Head><html lang={country.lang} dir={country.dir} /></Head>}
       <Head>
         <meta name="twitter:card" content="summary_large_image" />
         <meta property="og:site_name" content="Codex Civica" />

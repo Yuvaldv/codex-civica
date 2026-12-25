@@ -97,7 +97,8 @@
       {
        "text": "בית משפט מחוזי ישב כבית משפט לענינים מינהליים בהתאם להוראות חוק זה (להלן - בית משפט לענינים מינהליים)."
       }
-     ]
+     ],
+     "anchor": "section-3_א"
     },
     {
      "kind": "paragraph",
@@ -106,7 +107,8 @@
       {
        "text": "שופטי בית משפט לענינים מינהליים יהיו נשיא בית המשפט המחוזי ושופטים אחרים של בית המשפט המחוזי, שיקבע נשיא בית המשפט המחוזי, על פי הנחיות שקבע נשיא בית המשפט העליון לענין זה; תקופת הכהונה של שופט בית משפט לענינים מינהליים תהא ארבע שנים וניתן להאריכה לתקופות כהונה נוספות של ארבע שנים כל אחת; ואולם ניתן לקבוע תקופת כהונה קצרה יותר בהתאם לצורכי בית המשפט."
       }
-     ]
+     ],
+     "anchor": "section-3_ב"
     },
     {
      "kind": "paragraph",
@@ -128,7 +130,8 @@
       {
        "text": ", ואולם כהונתו של סגן הנשיא תיפסק אם חדל לכהן כשופט של בית משפט לענינים מינהליים."
       }
-     ]
+     ],
+     "anchor": "section-3_ג"
     }
    ]
   },
@@ -149,7 +152,8 @@
       {
        "text": "בית משפט לענינים מינהליים ידון בשופט אחד, ואולם רשאי נשיא בית המשפט המחוזי או סגן הנשיא לקבוע כי ענין מסוים יידון בשלושה."
       }
-     ]
+     ],
+     "anchor": "section-4_א"
     },
     {
      "kind": "paragraph",
@@ -158,7 +162,8 @@
       {
        "text": "נשיא בית המשפט העליון רשאי לקבוע סוגי ענינים שיידונו בשלושה; הודעה על סוגי ענינים שנקבעו לפי סעיף קטן זה תפורסם ברשומות."
       }
-     ]
+     ],
+     "anchor": "section-4_ב"
     }
    ]
   },
@@ -189,6 +194,8 @@
        "text": "עתירה נגד החלטה של רשות או של גוף המנוי "
       },
       {
+       "kind": "link",
+       "section": "part-1",
        "runs": [
         {
          "text": "בתוספת הראשונה"
@@ -199,6 +206,8 @@
        "text": " בענין המנוי "
       },
       {
+       "kind": "link",
+       "section": "part-1",
        "runs": [
         {
          "text": "בתוספת הראשונה"
@@ -208,7 +217,8 @@
       {
        "text": " ולמעט עתירה שהסעד העיקרי המבוקש בה ענינו התקנת תקנות, לרבות ביטול תקנות, הכרזה על בטלותן או מתן צו להתקין תקנות (להלן - עתירה מינהלית);"
       }
-     ]
+     ],
+     "anchor": "section-5_1"
     },
     {
      "kind": "paragraph",
@@ -218,6 +228,8 @@
        "text": "ערעור המנוי "
       },
       {
+       "kind": "link",
+       "section": "part-3",
        "runs": [
         {
          "text": "בתוספת השניה"
@@ -227,7 +239,8 @@
       {
        "text": " (להלן - ערעור מינהלי);"
       }
-     ]
+     ],
+     "anchor": "section-5_2"
     },
     {
      "kind": "paragraph",
@@ -237,6 +250,8 @@
        "text": "תובענה המנויה "
       },
       {
+       "kind": "link",
+       "section": "part-5",
        "runs": [
         {
          "text": "בתוספת השלישית"
@@ -246,7 +261,8 @@
       {
        "text": " (להלן - תובענה מינהלית);"
       }
-     ]
+     ],
+     "anchor": "section-5_3"
     },
     {
      "kind": "paragraph",
@@ -255,7 +271,8 @@
       {
        "text": "ענין מינהלי או ענין אחר שנקבע בחוק אחר כי בית משפט לענינים מינהליים ידון בו, ובכפוף להוראות אותו חוק."
       }
-     ]
+     ],
+     "anchor": "section-5_4"
     }
    ]
   },
@@ -290,6 +307,7 @@
        "text": ", גם באלה:"
       }
      ],
+     "anchor": "section-5א_א",
      "children": [
       {
        "kind": "paragraph",
@@ -299,6 +317,8 @@
          "text": "עתירה נגד החלטה של רשות או של גוף המנוי "
         },
         {
+         "kind": "link",
+         "section": "part-7",
          "runs": [
           {
            "text": "בתוספת הרביעית"
@@ -309,6 +329,8 @@
          "text": ", הפועלים ביהודה והשומרון (להלן - האזור), בעניין המנוי "
         },
         {
+         "kind": "link",
+         "section": "part-7",
          "runs": [
           {
            "text": "בתוספת הרביעית"
@@ -318,7 +340,8 @@
         {
          "text": ", ולמעט עתירה שהסעד העיקרי המבוקש בה עניינו התקנת תחיקת הביטחון לרבות ביטולה, הכרזה על בטלותה או מתן צו להתקנתה (להלן - עתירה מינהלית בענייני האזור);"
         }
-       ]
+       ],
+       "anchor": "section-5א_א_1"
       },
       {
        "kind": "paragraph",
@@ -328,6 +351,8 @@
          "text": "ערעור המנוי "
         },
         {
+         "kind": "link",
+         "section": "part-10",
          "runs": [
           {
            "text": "בתוספת החמישית"
@@ -337,7 +362,8 @@
         {
          "text": " (להלן - ערעור מינהלי בענייני האזור)."
         }
-       ]
+       ],
+       "anchor": "section-5א_א_2"
       }
      ]
     },
@@ -350,7 +376,7 @@
       },
       {
        "kind": "link",
-       "section": "section-5",
+       "section": "section-5_1",
        "runs": [
         {
          "text": "סעיף 5(1)"
@@ -361,6 +387,7 @@
        "text": "."
       }
      ],
+     "anchor": "section-5א_ב_1",
      "children": [
       {
        "kind": "paragraph",
@@ -371,7 +398,7 @@
         },
         {
          "kind": "link",
-         "section": "section-5",
+         "section": "section-5_2",
          "runs": [
           {
            "text": "סעיף 5(2)"
@@ -381,7 +408,8 @@
         {
          "text": "."
         }
-       ]
+       ],
+       "anchor": "section-5א_ב_2"
       }
      ]
     },
@@ -393,6 +421,7 @@
        "text": "בסעיף זה -"
       }
      ],
+     "anchor": "section-5א_ג",
      "children": [
       {
        "kind": "definition",
@@ -550,7 +579,8 @@
       {
        "text": "רשם של בית משפט מחוזי יכהן גם כרשם של בית משפט לענינים מינהליים (להלן - הרשם)."
       }
-     ]
+     ],
+     "anchor": "section-10_א"
     },
     {
      "kind": "paragraph",
@@ -559,7 +589,8 @@
       {
        "text": "פסק דין של הרשם דינו, לענין ערעור, כדין פסק דין של בית משפט לענינים מינהליים."
       }
-     ]
+     ],
+     "anchor": "section-10_ב"
     },
     {
      "kind": "paragraph",
@@ -568,7 +599,8 @@
       {
        "text": "ערעור על החלטה של הרשם יידון לפני שופט בית משפט לענינים מינהליים."
       }
-     ]
+     ],
+     "anchor": "section-10_ג"
     }
    ]
   },
@@ -610,7 +642,8 @@
       {
        "text": "פסק דין של בית משפט לענינים מינהליים בערעור מינהלי ובערעור על החלטת הרשם, והחלטה אחרת של בית משפט לענינים מינהליים יהיו נתונים לערעור לפני בית המשפט העליון אם ניתנה רשות לכך מאת שופט של בית המשפט העליון שנשיא בית המשפט העליון קבע לכך."
       }
-     ]
+     ],
+     "anchor": "section-12_א"
     },
     {
      "kind": "paragraph",
@@ -620,6 +653,7 @@
        "text": "לענין סעיף זה, \"החלטה אחרת\" -"
       }
      ],
+     "anchor": "section-12_ב",
      "children": [
       {
        "kind": "paragraph",
@@ -628,7 +662,8 @@
         {
          "text": "החלטה בבקשה למתן צו ביניים בעתירה מינהלית;"
         }
-       ]
+       ],
+       "anchor": "section-12_ב_1"
       },
       {
        "kind": "paragraph",
@@ -637,7 +672,8 @@
         {
          "text": "החלטה בבקשה למתן סעד זמני בערעור מינהלי ובתובענה מינהלית;"
         }
-       ]
+       ],
+       "anchor": "section-12_ב_1א"
       },
       {
        "kind": "paragraph",
@@ -646,7 +682,8 @@
         {
          "text": "החלטה שניתנה לאחר פסק הדין ואינה נבלעת בו;"
         }
-       ]
+       ],
+       "anchor": "section-12_ב_2"
       },
       {
        "kind": "paragraph",
@@ -655,7 +692,8 @@
         {
          "text": "החלטה בענין חיסיון;"
         }
-       ]
+       ],
+       "anchor": "section-12_ב_3"
       },
       {
        "kind": "paragraph",
@@ -667,7 +705,7 @@
         {
          "kind": "link",
          "law": "2000140",
-         "section": "section-41",
+         "section": "section-41_ג_2",
          "runs": [
           {
            "text": "בסעיף 41(ג)(2) לחוק בתי המשפט [נוסח משולב], התשמ\"ד-1984"
@@ -677,7 +715,8 @@
         {
          "text": ";"
         }
-       ]
+       ],
+       "anchor": "section-12_ב_3א"
       },
       {
        "kind": "paragraph",
@@ -686,7 +725,8 @@
         {
          "text": "החלטה בעניין התיישנות בתובענה מינהלית;"
         }
-       ]
+       ],
+       "anchor": "section-12_ב_3ב"
       },
       {
        "kind": "paragraph",
@@ -695,7 +735,8 @@
         {
          "text": "החלטה בעניין אגרה, עירבון או ערובה;"
         }
-       ]
+       ],
+       "anchor": "section-12_ב_3ג"
       },
       {
        "kind": "paragraph",
@@ -704,7 +745,8 @@
         {
          "text": "החלטה בעניין מינוי או פסילת מומחה בתובענה מינהלית;"
         }
-       ]
+       ],
+       "anchor": "section-12_ב_3ד"
       },
       {
        "kind": "paragraph",
@@ -713,7 +755,8 @@
         {
          "text": "החלטה בעניין בקשה לצירוף בעל דין או החלטה בעניין בקשה להגיש הודעת צד שלישי;"
         }
-       ]
+       ],
+       "anchor": "section-12_ב_3ה"
       },
       {
        "kind": "paragraph",
@@ -744,7 +787,8 @@
         {
          "text": ";"
         }
-       ]
+       ],
+       "anchor": "section-12_ב_3ו"
       },
       {
        "kind": "paragraph",
@@ -753,7 +797,8 @@
         {
          "text": "דחיית בקשה להארכת מועד שמשמעותה שלילת האפשרות לפתוח בהליך;"
         }
-       ]
+       ],
+       "anchor": "section-12_ב_3ז"
       },
       {
        "kind": "paragraph",
@@ -762,7 +807,8 @@
         {
          "text": "דחיית בקשה לדחות תובענה מינהלית על הסף מחמת מעשה בית דין;"
         }
-       ]
+       ],
+       "anchor": "section-12_ב_3ח"
       },
       {
        "kind": "paragraph",
@@ -771,7 +817,8 @@
         {
          "text": "דחיית בקשה לעיכוב הליכים בשל הסכם בוררות, תניית שיפוט, פורום לא נאות או הליכים המתקיימים בערכאה אחרת;"
         }
-       ]
+       ],
+       "anchor": "section-12_ב_3ט"
       },
       {
        "kind": "paragraph",
@@ -780,7 +827,8 @@
         {
          "text": "החלטה בעניין תיקון כתב טענות בתובענה מינהלית;"
         }
-       ]
+       ],
+       "anchor": "section-12_ב_3י"
       },
       {
        "kind": "paragraph",
@@ -789,7 +837,8 @@
         {
          "text": "ענינים נוספים שקבע שר המשפטים בצו, באישור ועדת החוקה חוק ומשפט של הכנסת."
         }
-       ]
+       ],
+       "anchor": "section-12_ב_4"
       }
      ]
     }
@@ -820,7 +869,8 @@
       {
        "text": "קביעת אגרות באישור ועדת החוקה חוק ומשפט של הכנסת;"
       }
-     ]
+     ],
+     "anchor": "section-13_1"
     },
     {
      "kind": "paragraph",
@@ -829,7 +879,8 @@
       {
        "text": "סדרי הדין בעתירה מינהלית, בערעור מינהלי ובתובענה מינהלית, לרבות לענין המועד להגשת עתירה, מועדים אחרים, צו ביניים וקביעת ערובה למתן צו ביניים; סדרי הדין בעתירה מינהלית יהיו במתכונת דומה לסדרי הדין הנהוגים בבית המשפט העליון בשבתו כבית משפט גבוה לצדק, בשינויים שיקבע שר המשפטים, באופן שיבטיחו סעד מהיר ויעיל תוך אפשרות לקיום בירור עובדתי ככל שהדבר דרוש;"
       }
-     ]
+     ],
+     "anchor": "section-13_2"
     },
     {
      "kind": "paragraph",
@@ -838,7 +889,8 @@
       {
        "text": "הוצאה לפועל של פסקי דין והחלטות לפי חוק זה."
       }
-     ]
+     ],
+     "anchor": "section-13_3"
     },
     {
      "kind": "paragraph",
@@ -1423,6 +1475,8 @@
        "text": "הוראות חוק זה לא יחולו על עתירה נגד החלטה של רשות בענין המנוי "
       },
       {
+       "kind": "link",
+       "section": "part-1",
        "runs": [
         {
          "text": "בתוספת הראשונה"
@@ -1433,6 +1487,8 @@
        "text": ", ערעור המנוי "
       },
       {
+       "kind": "link",
+       "section": "part-3",
        "runs": [
         {
          "text": "בתוספת השניה"
@@ -1443,6 +1499,8 @@
        "text": " ותובענה המנויה "
       },
       {
+       "kind": "link",
+       "section": "part-5",
        "runs": [
         {
          "text": "בתוספת השלישית"
@@ -1512,7 +1570,8 @@
       {
        "text": "עניני ארנונה לפי כל דין, למעט החלטות שר הפנים, שר האוצר או שניהם יחד."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-1_א"
     },
     {
      "kind": "paragraph",
@@ -1544,6 +1603,7 @@
        "text": "; ולמעט -"
       }
      ],
+     "anchor": "schedule-1-section-1_ב",
      "children": [
       {
        "kind": "paragraph",
@@ -1572,7 +1632,8 @@
         {
          "text": ";"
         }
-       ]
+       ],
+       "anchor": "schedule-1-section-1_ב_1"
       },
       {
        "kind": "paragraph",
@@ -1591,7 +1652,8 @@
         {
          "text": "."
         }
-       ]
+       ],
+       "anchor": "schedule-1-section-1_ב_2"
       }
      ]
     }
@@ -1647,6 +1709,7 @@
        "text": "החלטה בעלת תחולה ארצית או מגזרית הקובעת כללים או הנחיות בענינים האלה:"
       }
      ],
+     "anchor": "schedule-1-section-3_1",
      "children": [
       {
        "kind": "paragraph",
@@ -1655,7 +1718,8 @@
         {
          "text": "תקצוב;"
         }
-       ]
+       ],
+       "anchor": "schedule-1-section-3_1_א"
       },
       {
        "kind": "paragraph",
@@ -1664,7 +1728,8 @@
         {
          "text": "תכניות לימודים;"
         }
-       ]
+       ],
+       "anchor": "schedule-1-section-3_1_ב"
       },
       {
        "kind": "paragraph",
@@ -1673,7 +1738,8 @@
         {
          "text": "הכשרת עובדי הוראה;"
         }
-       ]
+       ],
+       "anchor": "schedule-1-section-3_1_ג"
       }
      ]
     },
@@ -1689,7 +1755,8 @@
         }
        ]
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-3_2"
     },
     {
      "kind": "paragraph",
@@ -1698,7 +1765,8 @@
       {
        "text": "החלטה בעניני השכלה גבוהה."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-3_3"
     }
    ]
   },
@@ -1723,7 +1791,8 @@
       {
        "text": "החלטה של מועצה דתית או של נושא משרה או תפקיד בה, למעט רב מקומי, ולמעט החלטה כאמור הטעונה אישור הממשלה או אישור שר; לענין זה, \"אישור\" - בכל דרך ולרבות החלטה שלא לאשר."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-4_א"
     },
     {
      "kind": "paragraph",
@@ -1764,7 +1833,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-4_ב"
     },
     {
      "kind": "paragraph",
@@ -1789,6 +1859,7 @@
       {
        "kind": "link",
        "law": "2001411",
+       "section": "section-6_א",
        "runs": [
         {
          "text": "ו-6(א) לחוק שירותי הדת היהודיים [נוסח משולב], התשל\"א-1971"
@@ -1818,7 +1889,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-4_ג"
     }
    ]
   },
@@ -1894,7 +1966,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-6_1"
     },
     {
      "kind": "paragraph",
@@ -1945,7 +2018,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-6_2"
     }
    ]
   },
@@ -1982,7 +2056,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-7_1"
     },
     {
      "kind": "paragraph",
@@ -1994,6 +2069,7 @@
       {
        "kind": "link",
        "law": "2206721",
+       "section": "part-12",
        "runs": [
         {
          "text": "סימן ב' לפרק ז' לחוק לקידום תשתיות לאומיות, התשפ\"ג-2023"
@@ -2003,7 +2079,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-7_2"
     }
    ]
   },
@@ -2037,7 +2114,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-7א_1"
     },
     {
      "kind": "paragraph",
@@ -2058,7 +2136,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-7א_2"
     }
    ]
   },
@@ -2083,7 +2162,8 @@
       {
        "text": "החלטה של רשות מקומית או של נושא משרה או תפקיד בה, למעט החלטה הטעונה אישור של שר הפנים לפי דין, שעניינה העיקרי של העתירה הוא החלטת שר הפנים."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-8_א"
     },
     {
      "kind": "paragraph",
@@ -2128,7 +2208,8 @@
       {
        "text": "; לענין זה \"מועצת רשות מקומית\" - לרבות מועצה ממונה או ועדה ממונה."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-8_ב"
     }
    ]
   },
@@ -2221,6 +2302,8 @@
        "text": ", למעט לפי "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%AA%D7%9B%D7%A0%D7%95%D7%9F_%D7%95%D7%94%D7%91%D7%A0%D7%99%D7%94",
        "runs": [
         {
          "text": "פרק י': פיקוח, אכיפה ועונשין"
@@ -2242,7 +2325,8 @@
       {
        "text": ", ולמעט החלטות שענינן תכנית מיתאר ארצית או מחוזית והחלטות שר הפנים או שר האוצר."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-10_א"
     },
     {
      "kind": "paragraph",
@@ -2263,7 +2347,8 @@
       {
        "text": ", למעט החלטות שר הפנים."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-10_א1"
     },
     {
      "kind": "paragraph",
@@ -2273,6 +2358,7 @@
        "text": "החלטה של רשות בעניני תכנון ובניה אחרים, למעט החלטות שר, לפי הוראות החיקוקים המפורטים בזה:"
       }
      ],
+     "anchor": "schedule-1-section-10_ב",
      "children": [
       {
        "kind": "paragraph",
@@ -2291,7 +2377,8 @@
         {
          "text": ";"
         }
-       ]
+       ],
+       "anchor": "schedule-1-section-10_ב_1"
       },
       {
        "kind": "paragraph",
@@ -2300,6 +2387,7 @@
         {
          "kind": "link",
          "law": "2000116",
+         "section": "part-3",
          "runs": [
           {
            "text": "פרק ג' לחוק בינוי ופינוי של אזורי שיקום, התשכ\"ה-1965"
@@ -2309,7 +2397,8 @@
         {
          "text": ";"
         }
-       ]
+       ],
+       "anchor": "schedule-1-section-10_ב_2"
       },
       {
        "kind": "paragraph",
@@ -2327,7 +2416,8 @@
         {
          "text": ";"
         }
-       ]
+       ],
+       "anchor": "schedule-1-section-10_ב_3"
       },
       {
        "kind": "paragraph",
@@ -2346,7 +2436,8 @@
         {
          "text": ";"
         }
-       ]
+       ],
+       "anchor": "schedule-1-section-10_ב_4"
       },
       {
        "kind": "paragraph",
@@ -2364,7 +2455,8 @@
         {
          "text": ";"
         }
-       ]
+       ],
+       "anchor": "schedule-1-section-10_ב_5"
       },
       {
        "kind": "paragraph",
@@ -2373,6 +2465,7 @@
         {
          "kind": "link",
          "law": "2000058",
+         "section": "part-12",
          "runs": [
           {
            "text": "סימן ה' בפרק ז' לחוק אזורים חופשיים לייצור בישראל, התשנ\"ד-1994"
@@ -2382,7 +2475,8 @@
         {
          "text": ";"
         }
-       ]
+       ],
+       "anchor": "schedule-1-section-10_ב_6"
       },
       {
        "kind": "paragraph",
@@ -2398,7 +2492,8 @@
         {
          "text": ";"
         }
-       ]
+       ],
+       "anchor": "schedule-1-section-10_ב_7"
       },
       {
        "kind": "paragraph",
@@ -2417,7 +2512,8 @@
         {
          "text": "."
         }
-       ]
+       ],
+       "anchor": "schedule-1-section-10_ב_8"
       }
      ]
     },
@@ -2440,7 +2536,8 @@
       {
        "text": ", למעט החלטה של הממשלה או של שר."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-10_ג"
     },
     {
      "kind": "paragraph",
@@ -2472,7 +2569,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-10_ד"
     },
     {
      "kind": "paragraph",
@@ -2503,7 +2601,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-10_ה"
     }
    ]
   },
@@ -2540,7 +2639,8 @@
       {
        "text": ", למעט החלטות של הממשלה או של שר."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-11_א"
     },
     {
      "kind": "paragraph",
@@ -2572,7 +2672,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-11_ב"
     },
     {
      "kind": "paragraph",
@@ -2597,6 +2698,7 @@
       {
        "kind": "link",
        "law": "2001131",
+       "section": "section-8",
        "runs": [
         {
          "text": "ו-8 לחוק סמכויות לשם שמירה על ביטחון הציבור, התשס\"ה-2005"
@@ -2606,7 +2708,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-11_ג"
     }
    ]
   },
@@ -2652,7 +2755,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-12_1"
     },
     {
      "kind": "paragraph",
@@ -2670,7 +2774,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-12_2"
     },
     {
      "kind": "paragraph",
@@ -2686,7 +2791,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-12_3"
     },
     {
      "kind": "paragraph",
@@ -2727,7 +2833,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-12_3א"
     },
     {
      "kind": "paragraph",
@@ -2765,7 +2872,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-12_4"
     },
     {
      "kind": "paragraph",
@@ -2783,7 +2891,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-12_5"
     },
     {
      "kind": "paragraph",
@@ -2801,7 +2910,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-12_6"
     },
     {
      "kind": "paragraph",
@@ -2819,7 +2929,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-12_7"
     },
     {
      "kind": "paragraph",
@@ -2837,7 +2948,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-12_8"
     },
     {
      "kind": "paragraph",
@@ -2855,7 +2967,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-12_9"
     },
     {
      "kind": "paragraph",
@@ -2873,7 +2986,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-12_10"
     }
    ]
   },
@@ -2902,6 +3016,8 @@
        "text": ", למעט "
       },
       {
+       "kind": "link",
+       "url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%94%D7%93%D7%99%D7%95%D7%A8_%D7%94%D7%A6%D7%99%D7%91%D7%95%D7%A8%D7%99_(%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA_%D7%A8%D7%9B%D7%99%D7%A9%D7%94)",
        "runs": [
         {
          "text": "סעיף 12"
@@ -2960,7 +3076,8 @@
       {
        "text": ", לרבות החלטה בעניני רישוי ובטיחות של נהגים, רכב, שירותי אוטובוסים, שירותי מוניות והוראת נהיגה, למעט החלטות שר, ולמעט כל ענין שבסמכות בית משפט לתעבורה."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-14_א"
     },
     {
      "kind": "paragraph",
@@ -2982,7 +3099,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-14_ב"
     },
     {
      "kind": "paragraph",
@@ -3007,6 +3125,7 @@
       {
        "kind": "link",
        "law": "2001133",
+       "section": "section-6",
        "runs": [
         {
          "text": "ו-6 עד 9 לחוק ספנות חופית (היתר לכלי שיט זר), התשס\"ו-2005"
@@ -3016,7 +3135,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-14_ג"
     },
     {
      "kind": "paragraph",
@@ -3037,7 +3157,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-14_ד"
     },
     {
      "kind": "paragraph",
@@ -3058,7 +3179,8 @@
       {
        "text": ", למעט החלטות הממשלה והחלטות הטעונות אישור של הממשלה."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-14_ד1"
     },
     {
      "kind": "paragraph",
@@ -3079,7 +3201,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-14_ד2"
     },
     {
      "kind": "paragraph",
@@ -3110,7 +3233,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-14_ד3"
     },
     {
      "kind": "paragraph",
@@ -3122,6 +3246,7 @@
       {
        "kind": "link",
        "law": "2000950",
+       "section": "part-5",
        "runs": [
         {
          "text": "סימן ב' לפרק ב' לפקודת מסילות הברזל [נוסח חדש], התשל\"ב-1972"
@@ -3141,7 +3266,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-14_ה"
     },
     {
      "kind": "paragraph",
@@ -3163,7 +3289,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-14_ו"
     },
     {
      "kind": "paragraph",
@@ -3184,7 +3311,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-14_ז"
     }
    ]
   },
@@ -3231,7 +3359,7 @@
       {
        "kind": "link",
        "law": "2000399",
-       "section": "section-8",
+       "section": "section-8_ב",
        "runs": [
         {
          "text": "סעיף 8(ב) לחוק המפלגות, התשנ\"ב-1992"
@@ -3328,7 +3456,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-19_1"
     },
     {
      "kind": "paragraph",
@@ -3349,7 +3478,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-19_2"
     }
    ]
   },
@@ -3368,7 +3498,7 @@
       {
        "kind": "link",
        "law": "2001101",
-       "section": "section-3",
+       "section": "section-3_ג",
        "runs": [
         {
          "text": "סעיף 3(ג) לחוק משק הדלק (איסור מכירת דלק לתחנות תדלוק מסוימות), התשס\"ה-2005"
@@ -3453,7 +3583,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-21_1"
     },
     {
      "kind": "paragraph",
@@ -3467,7 +3598,8 @@
         }
        ]
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-21_2"
     },
     {
      "kind": "paragraph",
@@ -3481,7 +3613,8 @@
         }
        ]
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-21_2א"
     },
     {
      "kind": "paragraph",
@@ -3499,7 +3632,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-21_2ב"
     },
     {
      "kind": "paragraph",
@@ -3517,7 +3651,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-21_3"
     },
     {
      "kind": "paragraph",
@@ -3535,7 +3670,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-21_4"
     },
     {
      "kind": "paragraph",
@@ -3563,7 +3699,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-21_5"
     },
     {
      "kind": "paragraph",
@@ -3581,7 +3718,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-21_6"
     },
     {
      "kind": "paragraph",
@@ -3600,6 +3738,9 @@
        "text": " - "
       },
       {
+       "kind": "link",
+       "law": "2000492",
+       "section": "part-28",
        "runs": [
         {
          "text": "פרק ט'"
@@ -3609,7 +3750,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-21_7"
     },
     {
      "kind": "paragraph",
@@ -3631,7 +3773,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-21_8"
     },
     {
      "kind": "paragraph",
@@ -3649,7 +3792,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-21_9"
     },
     {
      "kind": "paragraph",
@@ -3667,7 +3811,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-21_10"
     },
     {
      "kind": "paragraph",
@@ -3685,7 +3830,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-21_11"
     },
     {
      "kind": "paragraph",
@@ -3703,7 +3849,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-21_12"
     },
     {
      "kind": "paragraph",
@@ -3721,7 +3868,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-21_13"
     },
     {
      "kind": "paragraph",
@@ -3740,6 +3888,9 @@
        "text": ", למעט החלטה לפי "
       },
       {
+       "kind": "link",
+       "law": "2000924",
+       "section": "section-44",
        "runs": [
         {
          "text": "סעיפים 44"
@@ -3750,6 +3901,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000924",
+       "section": "section-47א",
        "runs": [
         {
          "text": "47א עד 47ג"
@@ -3769,7 +3923,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-21_14"
     },
     {
      "kind": "paragraph",
@@ -3787,7 +3942,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-21_15"
     },
     {
      "kind": "paragraph",
@@ -3805,7 +3961,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-21_16"
     },
     {
      "kind": "paragraph",
@@ -3823,7 +3980,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-21_17"
     },
     {
      "kind": "paragraph",
@@ -3837,7 +3995,8 @@
         }
        ]
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-21_18"
     },
     {
      "kind": "paragraph",
@@ -3855,7 +4014,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-21_19"
     },
     {
      "kind": "paragraph",
@@ -3873,7 +4033,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-21_20"
     },
     {
      "kind": "paragraph",
@@ -3891,7 +4052,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-21_21"
     },
     {
      "kind": "paragraph",
@@ -3909,7 +4071,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-21_22"
     },
     {
      "kind": "paragraph",
@@ -3927,7 +4090,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-21_23"
     },
     {
      "kind": "paragraph",
@@ -3948,7 +4112,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-21_24"
     },
     {
      "kind": "paragraph",
@@ -3986,6 +4151,7 @@
       {
        "kind": "link",
        "law": "2000640",
+       "section": "section-16",
        "runs": [
         {
          "text": "ו-16 לחוק זכויות תלמידים עם לקות למידה במוסדות על-תיכוניים, התשס\"ח-2008"
@@ -3995,7 +4161,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-21_25"
     },
     {
      "kind": "paragraph",
@@ -4016,7 +4183,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-21_26"
     },
     {
      "kind": "paragraph",
@@ -4037,7 +4205,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-21_27"
     },
     {
      "kind": "paragraph",
@@ -4055,7 +4224,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-21_28"
     },
     {
      "kind": "paragraph",
@@ -4083,7 +4253,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-21_29"
     },
     {
      "kind": "paragraph",
@@ -4101,7 +4272,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-21_30"
     },
     {
      "kind": "paragraph",
@@ -4119,7 +4291,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-21_31"
     }
    ]
   },
@@ -4145,6 +4318,9 @@
        "text": "החלטה של מהנדס רשות מקומית ומתכנן מחוז לפי "
       },
       {
+       "kind": "link",
+       "law": "2001218",
+       "section": "section-19לט_ז",
        "runs": [
         {
          "text": "סעיף 19לט(ז) או (ח)"
@@ -4242,7 +4418,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-22_1"
     },
     {
      "kind": "paragraph",
@@ -4254,7 +4431,7 @@
       {
        "kind": "link",
        "law": "2001226",
-       "section": "section-10",
+       "section": "section-10_א",
        "runs": [
         {
          "text": "סעיף 10(א) לחוק שידורי טלוויזיה (כתוביות ושפת סימנים), התשס\"ה-2005"
@@ -4264,7 +4441,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-22_2"
     }
    ]
   },
@@ -4299,7 +4477,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-23_1"
     },
     {
      "kind": "paragraph",
@@ -4311,6 +4490,7 @@
       {
        "kind": "link",
        "law": "2000519",
+       "section": "part-3",
        "runs": [
         {
          "text": "פרק ג' לחוק הקרינה הבלתי מייננת, התשס\"ו-2005"
@@ -4320,7 +4500,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-23_2"
     },
     {
      "kind": "paragraph",
@@ -4341,7 +4522,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-23_3"
     },
     {
      "kind": "paragraph",
@@ -4382,7 +4564,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-23_4"
     },
     {
      "kind": "paragraph",
@@ -4396,7 +4579,8 @@
         }
        ]
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-23_5"
     },
     {
      "kind": "paragraph",
@@ -4408,6 +4592,7 @@
       {
        "kind": "link",
        "law": "2000884",
+       "section": "part-26",
        "runs": [
         {
          "text": "חלק י\"ד לפקודת המכרות"
@@ -4418,6 +4603,9 @@
        "text": ", למעט לפי "
       },
       {
+       "kind": "link",
+       "law": "2000884",
+       "section": "part-30",
        "runs": [
         {
          "text": "פרק ד' לחלק האמור"
@@ -4427,7 +4615,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-23_6"
     },
     {
      "kind": "paragraph",
@@ -4448,7 +4637,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-23_7"
     },
     {
      "kind": "paragraph",
@@ -4469,7 +4659,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-23_8"
     },
     {
      "kind": "paragraph",
@@ -4492,6 +4683,7 @@
        "text": ";"
       }
      ],
+     "anchor": "schedule-1-section-23_9",
      "children": [
       {
        "kind": "paragraph",
@@ -4542,7 +4734,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-23_10"
     },
     {
      "kind": "paragraph",
@@ -4563,7 +4756,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-23_11"
     },
     {
      "kind": "paragraph",
@@ -4584,7 +4778,8 @@
       {
        "text": ", למעט החלטה בעניין עיצום כספי;"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-23_12"
     },
     {
      "kind": "paragraph",
@@ -4605,7 +4800,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-23_13"
     },
     {
      "kind": "paragraph",
@@ -4626,7 +4822,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-23_14"
     },
     {
      "kind": "paragraph",
@@ -4647,7 +4844,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-23_15"
     }
    ]
   },
@@ -4684,7 +4882,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-24_א"
     },
     {
      "kind": "paragraph",
@@ -4693,7 +4892,8 @@
       {
        "text": "החלטה פרטנית של רשות שעניינה ייבוא לפי כל דין ובכלל זה החלטה פרטנית של רשות שעניינה רישיון ייבוא לפי כל דין."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-24_ב"
     }
    ]
   },
@@ -4731,7 +4931,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-25_1"
     },
     {
      "kind": "paragraph",
@@ -4753,7 +4954,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-25_2"
     }
    ]
   },
@@ -4778,7 +4980,8 @@
       {
        "text": "החלטה של רשות בעניני הטבות וסיוע הניתנים מכוח נוהלי אגף שיקום נכים במשרד הביטחון;"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-26_1"
     },
     {
      "kind": "paragraph",
@@ -4788,6 +4991,7 @@
        "text": "החלטה של רשות לפי החיקוקים המפורטים בזה:"
       }
      ],
+     "anchor": "schedule-1-section-26_2",
      "children": [
       {
        "kind": "paragraph",
@@ -4808,7 +5012,8 @@
         {
          "text": ";"
         }
-       ]
+       ],
+       "anchor": "schedule-1-section-26_2_1"
       },
       {
        "kind": "paragraph",
@@ -4826,7 +5031,8 @@
         {
          "text": ";"
         }
-       ]
+       ],
+       "anchor": "schedule-1-section-26_2_2"
       },
       {
        "kind": "paragraph",
@@ -4844,7 +5050,8 @@
         {
          "text": ";"
         }
-       ]
+       ],
+       "anchor": "schedule-1-section-26_2_3"
       },
       {
        "kind": "paragraph",
@@ -4860,7 +5067,8 @@
         {
          "text": ";"
         }
-       ]
+       ],
+       "anchor": "schedule-1-section-26_2_4"
       },
       {
        "kind": "paragraph",
@@ -4876,7 +5084,8 @@
         {
          "text": ";"
         }
-       ]
+       ],
+       "anchor": "schedule-1-section-26_2_5"
       }
      ]
     },
@@ -4900,6 +5109,7 @@
        "text": ", כמפורט להלן:"
       }
      ],
+     "anchor": "schedule-1-section-26_3",
      "children": [
       {
        "kind": "paragraph",
@@ -4909,6 +5119,9 @@
          "text": "החלטה של העובד הסוציאלי הראשי לפי "
         },
         {
+         "kind": "link",
+         "law": "2001098",
+         "section": "section-15ז",
          "runs": [
           {
            "text": "סעיף 15ז"
@@ -4918,7 +5131,8 @@
         {
          "text": ";"
         }
-       ]
+       ],
+       "anchor": "schedule-1-section-26_3_1"
       },
       {
        "kind": "paragraph",
@@ -4928,6 +5142,9 @@
          "text": "החלטה של ועדת חריגים להטבות לפי "
         },
         {
+         "kind": "link",
+         "law": "2001098",
+         "section": "section-15ט",
          "runs": [
           {
            "text": "סעיף 15ט"
@@ -4937,7 +5154,8 @@
         {
          "text": ";"
         }
-       ]
+       ],
+       "anchor": "schedule-1-section-26_3_2"
       },
       {
        "kind": "paragraph",
@@ -4947,6 +5165,9 @@
          "text": "החלטה של הוועדה למתן סיוע לפנים משורת הדין לפי "
         },
         {
+         "kind": "link",
+         "law": "2001098",
+         "section": "section-35א",
          "runs": [
           {
            "text": "סעיף 35א"
@@ -4956,7 +5177,8 @@
         {
          "text": ";"
         }
-       ]
+       ],
+       "anchor": "schedule-1-section-26_3_3"
       },
       {
        "kind": "paragraph",
@@ -4988,7 +5210,8 @@
         {
          "text": "."
         }
-       ]
+       ],
+       "anchor": "schedule-1-section-26_3_4"
       }
      ]
     }
@@ -5058,7 +5281,7 @@
       {
        "kind": "link",
        "law": "2000907",
-       "section": "section-330יג",
+       "section": "section-330יג_א_3",
        "runs": [
         {
          "text": "סעיף 330יג(א)(3) לפקודת העיריות"
@@ -5080,7 +5303,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-28_1"
     },
     {
      "kind": "paragraph",
@@ -5092,7 +5316,7 @@
       {
        "kind": "link",
        "law": "2204306",
-       "section": "section-19",
+       "section": "section-19_ה",
        "runs": [
         {
          "text": "בסעיף 19(ה) לחוק סמכויות לאיסוף ואבחון של נתוני נוסעים הנכנסים לישראל או היוצאים ממנה, התשפ\"ג–2023"
@@ -5102,7 +5326,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-28_2"
     }
    ]
   },
@@ -5130,7 +5355,7 @@
       {
        "kind": "link",
        "law": "2001099",
-       "section": "section-18",
+       "section": "section-18_ב",
        "runs": [
         {
          "text": "סעיפים 18(ב)"
@@ -5156,7 +5381,7 @@
       {
        "kind": "link",
        "law": "2001099",
-       "section": "section-30",
+       "section": "section-30_ג",
        "runs": [
         {
          "text": "30(ג)"
@@ -5169,6 +5394,7 @@
       {
        "kind": "link",
        "law": "2001099",
+       "section": "section-74",
        "runs": [
         {
          "text": "ו-74 לחוק משק הגז הטבעי, התשס\"ב-2002"
@@ -5178,7 +5404,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-29_1"
     },
     {
      "kind": "paragraph",
@@ -5190,6 +5417,7 @@
       {
        "kind": "link",
        "law": "2001099",
+       "section": "part-18",
        "runs": [
         {
          "text": "סימן ד' בפרק ה' לחוק משק הגז הטבעי, התשס\"ב-2002"
@@ -5199,7 +5427,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-29_2"
     },
     {
      "kind": "paragraph",
@@ -5211,6 +5440,7 @@
       {
        "kind": "link",
        "law": "2000213",
+       "section": "part-3",
        "runs": [
         {
          "text": "פרק ב'1 לחוק הגז (בטיחות ורישוי), התשמ\"ט-1989"
@@ -5220,7 +5450,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-29_3"
     }
    ]
   },
@@ -5267,7 +5498,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-30_א"
     },
     {
      "kind": "paragraph",
@@ -5288,7 +5520,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-30_ב"
     },
     {
      "kind": "paragraph",
@@ -5318,6 +5551,9 @@
        "text": ", למעט החלטה לפי "
       },
       {
+       "kind": "link",
+       "law": "2000464",
+       "section": "part-9",
        "runs": [
         {
          "text": "סימנים ז'"
@@ -5328,6 +5564,9 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "law": "2000464",
+       "section": "part-14",
        "runs": [
         {
          "text": "ו-ח' לפרק ב'"
@@ -5347,7 +5586,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-30_ג"
     }
    ]
   },
@@ -5403,6 +5643,7 @@
       {
        "kind": "link",
        "law": "2000002",
+       "section": "part-30",
        "runs": [
         {
          "text": "פרק ז'1 לחוק התקשורת (בזק ושידורים), התשמ\"ב-1982"
@@ -5412,7 +5653,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-32_1"
     },
     {
      "kind": "paragraph",
@@ -5424,6 +5666,7 @@
       {
        "kind": "link",
        "law": "2000509",
+       "section": "part-5",
        "runs": [
         {
          "text": "פרק ד'1 לחוק הפצת שידורים באמצעות תחנות שידור ספרתיות, התשע\"ב-2012"
@@ -5433,7 +5676,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-32_1א"
     },
     {
      "kind": "paragraph",
@@ -5455,7 +5699,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-32_2"
     },
     {
      "kind": "paragraph",
@@ -5469,7 +5714,8 @@
         }
        ]
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-32_3"
     },
     {
      "kind": "paragraph",
@@ -5481,6 +5727,7 @@
       {
        "kind": "link",
        "law": "2000495",
+       "section": "part-11",
        "runs": [
         {
          "text": "פרק ט' לחוק הפיקוח על יצוא ביטחוני, התשס\"ז-2007"
@@ -5490,7 +5737,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-32_4"
     },
     {
      "kind": "paragraph",
@@ -5522,7 +5770,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-32_5"
     },
     {
      "kind": "paragraph",
@@ -5556,7 +5805,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-32_6"
     },
     {
      "kind": "paragraph",
@@ -5568,6 +5818,7 @@
       {
        "kind": "link",
        "law": "2000055",
+       "section": "part-19",
        "runs": [
         {
          "text": "סימן ג' בפרק ח' לחוק אוויר נקי, התשס\"ח-2008"
@@ -5577,7 +5828,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-32_7"
     },
     {
      "kind": "paragraph",
@@ -5596,7 +5848,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-32_8"
     },
     {
      "kind": "paragraph",
@@ -5617,7 +5870,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-32_9"
     },
     {
      "kind": "paragraph",
@@ -5639,7 +5893,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-32_10"
     },
     {
      "kind": "paragraph",
@@ -5651,6 +5906,7 @@
       {
        "kind": "link",
        "law": "2000884",
+       "section": "part-30",
        "runs": [
         {
          "text": "פרק ד' בחלק י\"ד לפקודת המכרות"
@@ -5660,7 +5916,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-32_11"
     },
     {
      "kind": "paragraph",
@@ -5672,6 +5929,7 @@
       {
        "kind": "link",
        "law": "2238756",
+       "section": "part-6",
        "runs": [
         {
          "text": "פרק ו' לחוק מס חברות מזערי בקבוצה רב-לאומית, התשפ\"ו-2025"
@@ -5681,7 +5939,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-32_12"
     },
     {
      "kind": "paragraph",
@@ -5701,6 +5960,7 @@
       {
        "kind": "link",
        "law": "2000017",
+       "section": "part-17",
        "runs": [
         {
          "text": "פרק ז'2 לחוק שמירת הניקיון, התשמ\"ד-1984"
@@ -5710,7 +5970,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-32_13"
     }
    ]
   },
@@ -5738,6 +5999,7 @@
       {
        "kind": "link",
        "law": "2000602",
+       "section": "part-4",
        "runs": [
         {
          "text": "פרק ד' לחוק השתלת אברים, התשס\"ח-2008"
@@ -5748,6 +6010,7 @@
        "text": ";"
       }
      ],
+     "anchor": "schedule-1-section-33_1_א",
      "children": [
       {
        "kind": "paragraph",
@@ -5766,7 +6029,8 @@
         {
          "text": ";"
         }
-       ]
+       ],
+       "anchor": "schedule-1-section-33_1_ב"
       }
      ]
     },
@@ -5818,6 +6082,7 @@
        ]
       }
      ],
+     "anchor": "schedule-1-section-33_2",
      "children": [
       {
        "kind": "paragraph",
@@ -5937,6 +6202,7 @@
        "text": " (להלן - חוק שירות הקבע):"
       }
      ],
+     "anchor": "schedule-1-section-36_א",
      "children": [
       {
        "kind": "paragraph",
@@ -5946,6 +6212,7 @@
          "text": "סיום שירות הקבע בשל כל אחד מאלה:"
         }
        ],
+       "anchor": "schedule-1-section-36_א_1",
        "children": [
         {
          "kind": "paragraph",
@@ -5954,7 +6221,8 @@
           {
            "text": "התנהגות החורגת מאמות המידה הנדרשות מחייל בשירות קבע בדרגתו או במעמדו;"
           }
-         ]
+         ],
+         "anchor": "schedule-1-section-36_א_1_א"
         },
         {
          "kind": "paragraph",
@@ -5963,7 +6231,8 @@
           {
            "text": "הרשעה בבית דין צבאי או בבית משפט בביצוע עבירה פלילית;"
           }
-         ]
+         ],
+         "anchor": "schedule-1-section-36_א_1_ב"
         }
        ]
       },
@@ -5974,7 +6243,8 @@
         {
          "text": "הדחה או השעיה של חייל בשירות קבע;"
         }
-       ]
+       ],
+       "anchor": "schedule-1-section-36_א_2"
       },
       {
        "kind": "paragraph",
@@ -5983,7 +6253,8 @@
         {
          "text": "אי-קידומו בדרגה של חייל בשירות קבע;"
         }
-       ]
+       ],
+       "anchor": "schedule-1-section-36_א_3"
       },
       {
        "kind": "paragraph",
@@ -5992,7 +6263,8 @@
         {
          "text": "אי-מינויו של חייל בשירות קבע לתפקיד או הפסקת מינויו כאמור;"
         }
-       ]
+       ],
+       "anchor": "schedule-1-section-36_א_4"
       }
      ]
     },
@@ -6016,7 +6288,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-36_ב"
     }
    ]
   },
@@ -6054,7 +6327,8 @@
       {
        "text": " למעט כל החלטה הנוגעת למינוי המפקח הכללי של המשטרה;"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-37_1"
     },
     {
      "kind": "paragraph",
@@ -6076,7 +6350,8 @@
       {
        "text": " למעט כל החלטה הנוגעת למינוי נציב בתי הסוהר;"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-37_2"
     },
     {
      "kind": "paragraph",
@@ -6101,6 +6376,7 @@
       {
        "kind": "link",
        "law": "2001392",
+       "section": "section-81",
        "runs": [
         {
          "text": "ו-81 לחוק שירות המדינה (גמלאות) [נוסח משולב], התש\"ל-1970"
@@ -6110,7 +6386,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-37_3"
     }
    ]
   },
@@ -6216,7 +6493,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-39_א"
     },
     {
      "kind": "paragraph",
@@ -6226,6 +6504,9 @@
        "text": "החלטה של רשות לפי "
       },
       {
+       "kind": "link",
+       "law": "2000846",
+       "section": "section-6_1",
        "runs": [
         {
          "text": "סעיפים 6(1) ו-(2)"
@@ -6264,6 +6545,7 @@
       {
        "kind": "link",
        "law": "2000846",
+       "section": "section-12",
        "runs": [
         {
          "text": "ו-12 עד 14 לפקודת האגודות השיתופיות"
@@ -6283,7 +6565,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-39_ב"
     },
     {
      "kind": "paragraph",
@@ -6305,7 +6588,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-39_ג"
     }
    ]
   },
@@ -6353,7 +6637,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-40_א"
     },
     {
      "kind": "paragraph",
@@ -6362,7 +6647,8 @@
       {
        "text": "החלטה פרטנית של רשות שעניינה מתן תמיכה לגוף אחר לפי הוראות החשב הכללי למעט החלטה שעניינה קביעת מבחן תמיכה לפי הוראות אלה; בפרט זה, \"גוף אחר\" - כהגדרתו בהוראות החשב הכללי שעניינן תמיכות מתקציב המדינה בגופים אחרים;"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-40_ב"
     },
     {
      "kind": "paragraph",
@@ -6384,7 +6670,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-40_ג"
     }
    ]
   },
@@ -6421,7 +6708,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-41_1"
     },
     {
      "kind": "paragraph",
@@ -6442,7 +6730,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-41_2"
     },
     {
      "kind": "paragraph",
@@ -6463,7 +6752,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-41_3"
     },
     {
      "kind": "paragraph",
@@ -6484,7 +6774,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-41_4"
     },
     {
      "kind": "paragraph",
@@ -6505,7 +6796,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-41_5"
     },
     {
      "kind": "paragraph",
@@ -6543,6 +6835,7 @@
       {
        "kind": "link",
        "law": "2000280",
+       "section": "section-10",
        "runs": [
         {
          "text": "ו-10 לחוק ההתיישבות החקלאית (סייגים לשימוש בקרקע חקלאית ובמים), התשכ\"ז-1967"
@@ -6552,7 +6845,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-41_6"
     },
     {
      "kind": "paragraph",
@@ -6573,7 +6867,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-41_7"
     },
     {
      "kind": "paragraph",
@@ -6594,7 +6889,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-41_8"
     }
    ]
   },
@@ -6640,6 +6936,7 @@
       {
        "kind": "link",
        "law": "2000464",
+       "section": "section-11_ב",
        "runs": [
         {
          "text": "ו-11(ב) עד (ד) לחוק הספורט, התשמ\"ח-1988"
@@ -6649,7 +6946,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-42_1"
     }
    ]
   },
@@ -6744,7 +7042,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-44_1"
     },
     {
      "kind": "paragraph",
@@ -6779,7 +7078,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-44_2"
     }
    ]
   },
@@ -6826,7 +7126,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-45_1"
     },
     {
      "kind": "paragraph",
@@ -6835,7 +7136,8 @@
       {
        "text": "החלטה בעניין מינוי נציב כבאות והצלה, הפסקת כהונתו של הנציב או השעייתו;"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-45_2"
     },
     {
      "kind": "paragraph",
@@ -6854,7 +7156,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-45_3"
     },
     {
      "kind": "paragraph",
@@ -6873,7 +7176,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-45_4"
     }
    ]
   },
@@ -6901,7 +7205,7 @@
       {
        "kind": "link",
        "law": "2000021",
-       "section": "section-6ט",
+       "section": "section-6ט_ד",
        "runs": [
         {
          "text": "סעיף 6ט(ד) לחוק תאגידי מים וביוב, התשס\"א-2001"
@@ -6911,7 +7215,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-46_1"
     },
     {
      "kind": "paragraph",
@@ -6923,7 +7228,7 @@
       {
        "kind": "link",
        "law": "2000381",
-       "section": "section-48",
+       "section": "section-48_ה",
        "runs": [
         {
          "text": "סעיף 48(ה) לחוק המים, התשי\"ט-1959"
@@ -6933,7 +7238,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-46_2"
     }
    ]
   },
@@ -7051,7 +7357,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-48_1"
     },
     {
      "kind": "paragraph",
@@ -7072,7 +7379,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-48_2"
     }
    ]
   },
@@ -7131,7 +7439,7 @@
       {
        "kind": "link",
        "law": "2001381",
-       "section": "section-7",
+       "section": "section-7_ב",
        "runs": [
         {
          "text": "סעיפים 7(ב)"
@@ -7144,6 +7452,7 @@
       {
        "kind": "link",
        "law": "2001381",
+       "section": "section-16_ד",
        "runs": [
         {
          "text": "ו-16(ד) לחוק קידום התחרות בענפי המזון והפארם, התשע\"ד-2014"
@@ -7313,6 +7622,7 @@
       {
        "kind": "link",
        "law": "2004623",
+       "section": "part-11",
        "runs": [
         {
          "text": "פרק ה' לחוק המאבק בטרור, התשע\"ו-2016"
@@ -7322,7 +7632,8 @@
       {
        "text": " (להלן - חוק המאבק בטרור);"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-55_1"
     },
     {
      "kind": "paragraph",
@@ -7334,6 +7645,7 @@
       {
        "kind": "link",
        "law": "2004623",
+       "section": "part-15",
        "runs": [
         {
          "text": "פרק ו' לחוק המאבק בטרור"
@@ -7343,7 +7655,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-55_2"
     },
     {
      "kind": "paragraph",
@@ -7355,7 +7668,7 @@
       {
        "kind": "link",
        "law": "2004623",
-       "section": "section-70א",
+       "section": "section-70א_ה",
        "runs": [
         {
          "text": "סעיף 70א(ה) או (ו) לחוק המאבק בטרור"
@@ -7365,7 +7678,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-55_3"
     }
    ]
   },
@@ -7409,7 +7723,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-56_1"
     },
     {
      "kind": "paragraph",
@@ -7427,7 +7742,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-56_2"
     },
     {
      "kind": "paragraph",
@@ -7445,7 +7761,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-56_3"
     }
    ]
   },
@@ -7482,7 +7799,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-57_1"
     },
     {
      "kind": "paragraph",
@@ -7496,7 +7814,8 @@
         }
        ]
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-57_2"
     },
     {
      "kind": "paragraph",
@@ -7518,7 +7837,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-57_3"
     }
    ]
   },
@@ -7548,7 +7868,8 @@
         }
        ]
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-58_1"
     },
     {
      "kind": "paragraph",
@@ -7562,7 +7883,8 @@
         }
        ]
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-58_2"
     },
     {
      "kind": "paragraph",
@@ -7583,7 +7905,8 @@
       {
        "text": ", למעט החלטה שעניינה הועדת תדרים או הקצאת תדרים."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-58_3"
     }
    ]
   },
@@ -7608,7 +7931,8 @@
       {
        "text": "החלטה של רשות מקרקעי ישראל שעניינה הקצאה ראשונית של מקרקעין לפי כל דין או לפי החלטת הממשלה;"
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-59_1"
     },
     {
      "kind": "paragraph",
@@ -7620,7 +7944,7 @@
       {
        "kind": "link",
        "law": "2000580",
-       "section": "section-6",
+       "section": "section-6_8",
        "runs": [
         {
          "text": "סעיף 6(8) לחוק הרשות לפיתוח הנגב, התשנ\"ב-1991"
@@ -7631,6 +7955,7 @@
        "text": ";"
       }
      ],
+     "anchor": "schedule-1-section-59_2_א",
      "children": [
       {
        "kind": "paragraph",
@@ -7651,7 +7976,8 @@
         {
          "text": ";"
         }
-       ]
+       ],
+       "anchor": "schedule-1-section-59_2_ב"
       },
       {
        "kind": "paragraph",
@@ -7672,7 +7998,8 @@
         {
          "text": ";"
         }
-       ]
+       ],
+       "anchor": "schedule-1-section-59_2_ג"
       }
      ]
     },
@@ -7683,7 +8010,8 @@
       {
        "text": "החלטה של ועדת ההשגות הפועלת לפי החלטות מועצת מקרקעי ישראל שעניינה השגה על שומת מקרקעין שנערכה במסגרת עסקה עם רשות מקרקעי ישראל."
       }
-     ]
+     ],
+     "anchor": "schedule-1-section-59_3"
     }
    ]
   },
@@ -7885,7 +8213,7 @@
       {
        "kind": "link",
        "law": "2165189",
-       "section": "section-8ז",
+       "section": "section-8ז_ו",
        "runs": [
         {
          "text": "סעיפים 8ז(ו)"
@@ -7898,6 +8226,7 @@
       {
        "kind": "link",
        "law": "2165189",
+       "section": "section-78_ד",
        "runs": [
         {
          "text": "ו-78(ד) לחוק רכבת תחתית (מטרו), התשפ\"ב-2021"
@@ -7926,6 +8255,7 @@
       {
        "kind": "link",
        "law": "2221731",
+       "section": "part-7",
        "runs": [
         {
          "text": "פרק ז' לחוק הפרות תעבורה מינהליות, התשפ\"ד-2024"
@@ -8005,6 +8335,7 @@
       {
        "kind": "link",
        "law": "2000697",
+       "section": "section-29ב",
        "runs": [
         {
          "text": "ו-29ב לחוק יסודות התקציב, התשמ\"ה-1985"
@@ -8080,7 +8411,7 @@
       {
        "kind": "link",
        "law": "2211851",
-       "section": "section-15",
+       "section": "section-15_ד",
        "runs": [
         {
          "text": "סעיף 15(ד) לחוק הארכת תקופות ודחיית מועדים (הוראת שעה - חרבות ברזל) (סדרי מינהל, תקופות כהונה ותאגידים), התשפ\"ד-2023"
@@ -8122,7 +8453,7 @@
       {
        "kind": "link",
        "law": "2000933",
-       "section": "section-55",
+       "section": "section-55_א1",
        "runs": [
         {
          "text": "סעיף 55(א1) לפקודת התעבורה"
@@ -8151,7 +8482,7 @@
       {
        "kind": "link",
        "law": "2000924",
-       "section": "section-64",
+       "section": "section-64_ג1",
        "runs": [
         {
          "text": "סעיף 64(ג1) לפקודת הרוקחים [נוסח חדש], התשמ\"א-1981"
@@ -8325,7 +8656,7 @@
       {
        "kind": "link",
        "law": "2000613",
-       "section": "section-6",
+       "section": "section-6_ג",
        "runs": [
         {
          "text": "סעיף 6(ג) לחוק התכנון והבנייה, התשכ\"ה-1965"
@@ -8402,7 +8733,7 @@
       {
        "kind": "link",
        "law": "2001194",
-       "section": "section-11",
+       "section": "section-11_ג",
        "runs": [
         {
          "text": "סעיף 11(ג) לחוק רישום קבלנים לעבודות הנדסה בנאיות, התשכ\"ט-1969"
@@ -8487,7 +8818,7 @@
       {
        "kind": "link",
        "law": "2000740",
-       "section": "section-8",
+       "section": "section-8_ו",
        "runs": [
         {
          "text": "סעיף 8(ו) לחוק להסדרת הביטחון בגופים ציבוריים, התשנ\"ח-1998"
@@ -8599,7 +8930,7 @@
       {
        "kind": "link",
        "law": "2001099",
-       "section": "section-28",
+       "section": "section-28_ב_7",
        "runs": [
         {
          "text": "סעיף 28(ב)(7) לחוק משק הגז הטבעי, התשס\"ב-2002"
@@ -8685,7 +9016,7 @@
       {
        "kind": "link",
        "law": "2000983",
-       "section": "section-3",
+       "section": "section-3_ו",
        "runs": [
         {
          "text": "סעיפים 3(ו)"
@@ -8711,6 +9042,7 @@
       {
        "kind": "link",
        "law": "2000983",
+       "section": "section-17_ו",
        "runs": [
         {
          "text": "ו-17(ו) לחוק מוסדות חינוך תרבותיים ייחודיים, התשס\"ח-2008"
@@ -8768,7 +9100,7 @@
       {
        "kind": "link",
        "law": "2000134",
-       "section": "section-28",
+       "section": "section-28_ד",
        "runs": [
         {
          "text": "סעיף 28(ד) לחוק בתי דין מינהליים"
@@ -8817,7 +9149,7 @@
       {
        "kind": "link",
        "law": "2001386",
-       "section": "section-5ב",
+       "section": "section-5ב_א",
        "runs": [
         {
          "text": "סעיף 5ב(א) לחוק שירות ביטחון [נוסח משולב], התשמ\"ו-1986"
@@ -8846,7 +9178,7 @@
       {
        "kind": "link",
        "law": "2000029",
-       "section": "section-11",
+       "section": "section-11_ד",
        "runs": [
         {
          "text": "סעיף 11(ד) לחוק תכנון משק החלב, התשע\"א-2011"
@@ -8875,7 +9207,7 @@
       {
        "kind": "link",
        "law": "2000312",
-       "section": "section-7",
+       "section": "section-7_ה",
        "runs": [
         {
          "text": "סעיפים 7(ה)"
@@ -8888,6 +9220,7 @@
       {
        "kind": "link",
        "law": "2000312",
+       "section": "section-39_ה",
        "runs": [
         {
          "text": "ו-39(ה) לחוק הטיס, התשע\"א-2011"
@@ -8916,7 +9249,7 @@
       {
        "kind": "link",
        "law": "2000790",
-       "section": "section-16",
+       "section": "section-16_ד",
        "runs": [
         {
          "text": "סעיף 16(ד) לחוק לפיקוח על ייצור הצמח ושיווקו, התשע\"א-2011"
@@ -8974,7 +9307,7 @@
       {
        "kind": "link",
        "law": "2001414",
-       "section": "section-2",
+       "section": "section-2_ט",
        "runs": [
         {
          "text": "סעיף 2(ט) לחוק שירותי הסעד, התשי\"ח-1958"
@@ -9026,7 +9359,7 @@
       {
        "kind": "link",
        "law": "2000568",
-       "section": "section-38",
+       "section": "section-38_ו",
        "runs": [
         {
          "text": "סעיפים 38(ו)"
@@ -9039,6 +9372,7 @@
       {
        "kind": "link",
        "law": "2000568",
+       "section": "section-110_ג_5",
        "runs": [
         {
          "text": "ו-110(ג)(5) לחוק הרשות הארצית לכבאות והצלה, התשע\"ב-2012"
@@ -9067,7 +9401,7 @@
       {
        "kind": "link",
        "law": "2000950",
-       "section": "section-46טז6",
+       "section": "section-46טז6_ג",
        "runs": [
         {
          "text": "סעיף 46טז6(ג) לפקודת מסילות הברזל [נוסח חדש], התשל\"ב-1972"
@@ -9117,7 +9451,7 @@
       {
        "kind": "link",
        "law": "2075532",
-       "section": "section-56",
+       "section": "section-56_ב_2",
        "runs": [
         {
          "text": "סעיף 56(ב)(2) לחוק הפיקוח על מעונות יום לפעוטות, התשע\"ט-2018"
@@ -9174,7 +9508,7 @@
       {
        "kind": "link",
        "law": "2143895",
-       "section": "section-21",
+       "section": "section-21_ה_2",
        "runs": [
         {
          "text": "סעיף 21(ה)(2) לחוק התכנית לסיוע כלכלי (נגיף הקורונה החדש) (הוראת שעה), התש\"ף-2020"
@@ -9225,7 +9559,7 @@
       {
        "kind": "link",
        "law": "2143895",
-       "section": "section-21",
+       "section": "section-21_ה_2",
        "runs": [
         {
          "text": "סעיף 21(ה)(2) לחוק התכנית לסיוע כלכלי (נגיף הקורונה החדש) (הוראת שעה), התש\"ף-2020"
@@ -9302,7 +9636,7 @@
       {
        "kind": "link",
        "law": "2143895",
-       "section": "section-21",
+       "section": "section-21_ה_2",
        "runs": [
         {
          "text": "סעיף 21(ה)(2) לחוק התכנית לסיוע כלכלי (נגיף הקורונה החדש) (הוראת שעה), התש\"ף-2020"
@@ -9366,7 +9700,7 @@
       {
        "kind": "link",
        "law": "2165189",
-       "section": "section-69",
+       "section": "section-69_ג",
        "runs": [
         {
          "text": "סעיף 69(ג)"
@@ -9379,6 +9713,7 @@
       {
        "kind": "link",
        "law": "2165189",
+       "section": "section-98_ה",
        "runs": [
         {
          "text": "או 98(ה) לחוק רכבת תחתית (מטרו), התשפ\"ב-2021"
@@ -9407,7 +9742,7 @@
       {
        "kind": "link",
        "law": "2229119",
-       "section": "section-30",
+       "section": "section-30_ה",
        "runs": [
         {
          "text": "סעיף 30(ה) לחוק להסדרה של הצבת כוורות, האבקה וייצור דבש, התשפ\"ה-2025"
@@ -9442,7 +9777,7 @@
       },
       {
        "kind": "link",
-       "section": "section-5",
+       "section": "section-5_3",
        "runs": [
         {
          "text": "סעיף 5(3)"
@@ -9498,7 +9833,7 @@
       {
        "kind": "link",
        "law": "2000026",
-       "section": "section-5",
+       "section": "section-5_ב_2",
        "runs": [
         {
          "text": "בסעיף 5(ב)(2) לחוק תובענות ייצוגיות, התשס\"ו-2006"
@@ -9534,7 +9869,7 @@
       },
       {
        "kind": "link",
-       "section": "section-5א",
+       "section": "section-5א_א_1",
        "runs": [
         {
          "text": "סעיף 5א(א)(1)"
@@ -9641,7 +9976,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-4-section-2_1"
     },
     {
      "kind": "paragraph",
@@ -9662,7 +9998,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-4-section-2_2"
     },
     {
      "kind": "paragraph",
@@ -9683,7 +10020,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-4-section-2_3"
     },
     {
      "kind": "paragraph",
@@ -9702,7 +10040,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-4-section-2_4"
     },
     {
      "kind": "paragraph",
@@ -9733,7 +10072,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "schedule-4-section-2_5"
     }
    ]
   },
@@ -9769,7 +10109,8 @@
       {
        "text": ", לעניין אדם מסוים;"
       }
-     ]
+     ],
+     "anchor": "schedule-4-section-3_א"
     },
     {
      "kind": "paragraph",
@@ -9788,7 +10129,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-4-section-3_ב"
     },
     {
      "kind": "paragraph",
@@ -9809,7 +10151,8 @@
       {
        "text": ", כפי שהוארך תוקפן ותוקן נוסחן בחוק;"
       }
-     ]
+     ],
+     "anchor": "schedule-4-section-3_ג"
     },
     {
      "kind": "paragraph",
@@ -9838,7 +10181,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-4-section-3_ד"
     },
     {
      "kind": "paragraph",
@@ -9859,7 +10203,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "schedule-4-section-3_ה"
     },
     {
      "kind": "paragraph",
@@ -9868,7 +10213,8 @@
       {
        "text": "החלטה פרטנית של רשות שעניינה יציאת תושב אזור מהאזור לפי נוהלי המִינהל האזרחי."
       }
-     ]
+     ],
+     "anchor": "schedule-4-section-3_ו"
     }
    ]
   },
@@ -9894,7 +10240,7 @@
       },
       {
        "kind": "link",
-       "section": "section-5א",
+       "section": "section-5א_א_2",
        "runs": [
         {
          "text": "סעיף 5א(א)(2)"

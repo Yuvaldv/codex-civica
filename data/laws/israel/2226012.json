@@ -76,6 +76,7 @@
         {
          "kind": "link",
          "law": "2000149",
+         "section": "part-1",
          "runs": [
           {
            "text": "בתוספת לחוק גמלאות לנושאי משרה ברשויות השלטון, התשכ\"ט-1969"
@@ -259,6 +260,8 @@
        "text": "לעניין נושא משרה כאמור "
       },
       {
+       "kind": "link",
+       "section": "section-1",
        "runs": [
         {
          "text": "בפסקאות (1) ו-(2) להגדרה \"נושא משרה\" שבסעיף 1"
@@ -268,7 +271,8 @@
       {
        "text": " - השכר הממוצע המעודכן ביום כ' בטבת התשפ\"ד (1 בינואר 2024);"
       }
-     ]
+     ],
+     "anchor": "section-3_1"
     },
     {
      "kind": "paragraph",
@@ -278,6 +282,8 @@
        "text": "לעניין נושא משרה כאמור "
       },
       {
+       "kind": "link",
+       "section": "section-1",
        "runs": [
         {
          "text": "בפסקאות (3) ו-(4) להגדרה \"נושא משרה\" שבסעיף 1"
@@ -287,7 +293,8 @@
       {
        "text": " - המדד שפורסם ביום י\"ד בכסלו התשפ\"ה (15 בדצמבר 2024)."
       }
-     ]
+     ],
+     "anchor": "section-3_2"
     }
    ]
   },
@@ -349,7 +356,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "section-4_1"
     },
     {
      "kind": "paragraph",
@@ -367,7 +375,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "section-4_2"
     },
     {
      "kind": "paragraph",
@@ -385,7 +394,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "section-4_3"
     },
     {
      "kind": "paragraph",
@@ -403,7 +413,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "section-4_4"
     },
     {
      "kind": "paragraph",
@@ -421,7 +432,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "section-4_5"
     },
     {
      "kind": "paragraph",
@@ -439,7 +451,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "section-4_6"
     },
     {
      "kind": "paragraph",
@@ -457,7 +470,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "section-4_7"
     },
     {
      "kind": "paragraph",
@@ -475,7 +489,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "section-4_8"
     },
     {
      "kind": "paragraph",
@@ -493,7 +508,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "section-4_9"
     },
     {
      "kind": "paragraph",
@@ -511,7 +527,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "section-4_10"
     },
     {
      "kind": "paragraph",
@@ -529,7 +546,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "section-4_11"
     },
     {
      "kind": "paragraph",
@@ -547,7 +565,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "section-4_12"
     }
    ]
   },

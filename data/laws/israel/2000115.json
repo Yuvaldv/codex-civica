@@ -76,7 +76,8 @@
         }
        ]
       }
-     ]
+     ],
+     "anchor": "section-2_א"
     },
     {
      "kind": "paragraph",
@@ -102,7 +103,8 @@
         }
        ]
       }
-     ]
+     ],
+     "anchor": "section-2_ב"
     },
     {
      "kind": "paragraph",
@@ -128,7 +130,8 @@
         }
        ]
       }
-     ]
+     ],
+     "anchor": "section-2_ג"
     }
    ]
   },

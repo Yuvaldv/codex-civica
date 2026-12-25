@@ -116,6 +116,8 @@ def render_body(law: Law, labels: dict[str, str], link: Callable[[Run], str | No
             table(node, indent)
             return
         parts = [f"**{escape(node.number)}**"] if node.number else []
+        if node.anchor:
+            parts.append(f'<span id="{node.anchor}" />')
         text = runs(node.runs).strip()
         if text:
             parts.append(text if node.number else _guard(text))

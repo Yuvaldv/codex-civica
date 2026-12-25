@@ -124,7 +124,7 @@
         {
          "kind": "link",
          "law": "2001411",
-         "section": "section-6",
+         "section": "section-6_ב2",
          "runs": [
           {
            "text": "סעיף 6(ב2) לחוק שירותי הדת היהודיים"
@@ -669,6 +669,7 @@
         {
          "kind": "link",
          "law": "2000149",
+         "section": "part-1",
          "runs": [
           {
            "text": "בתוספת לחוק גמלאות לנושאי משרה ברשויות השלטון, התשכ\"ט-1969"
@@ -745,7 +746,7 @@
         {
          "kind": "link",
          "law": "2001411",
-         "section": "section-15",
+         "section": "section-15_א_2",
          "runs": [
           {
            "text": "בסעיף 15(א)(2) לחוק שירותי הדת היהודיים"
@@ -968,6 +969,8 @@
        "text": " "
       },
       {
+       "kind": "link",
+       "section": "section-6",
        "runs": [
         {
          "text": "או 6"
@@ -1032,6 +1035,8 @@
        "text": "לעניין חישוב של כל אחד מהמפורטים להלן, לא יובאו בחשבון דחיית מועד הזכאות להעלאה במשכורת או הפחתת המשכורת של עובד או של נושא משרה או ההפחתה של התשלום המשולם לבעל תפקיד מקופת המעסיק, לפי "
       },
       {
+       "kind": "link",
+       "section": "section-3",
        "runs": [
         {
          "text": "סעיפים 3 עד 7א"
@@ -1050,7 +1055,8 @@
       {
        "text": "הסכום המשולם לקופת גמל לקצבה, בעד העובד, נושא המשרה או בעל התפקיד;"
       }
-     ]
+     ],
+     "anchor": "section-8_1"
     },
     {
      "kind": "paragraph",
@@ -1083,7 +1089,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "section-8_2"
     },
     {
      "kind": "paragraph",
@@ -1095,7 +1102,7 @@
       {
        "kind": "link",
        "law": "2000944",
-       "section": "section-3",
+       "section": "section-3_ה3",
        "runs": [
         {
          "text": "סעיפים 3(ה3)"
@@ -1108,7 +1115,7 @@
       {
        "kind": "link",
        "law": "2000944",
-       "section": "section-9",
+       "section": "section-9_7א",
        "runs": [
         {
          "text": "9(7א)"
@@ -1134,6 +1141,7 @@
       {
        "kind": "link",
        "law": "2000944",
+       "section": "section-47",
        "runs": [
         {
          "text": "ו-47 לפקודת מס הכנסה"
@@ -1143,7 +1151,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "section-8_3"
     },
     {
      "kind": "paragraph",
@@ -1152,7 +1161,8 @@
       {
        "text": "תשלומי פנסיה תקציבית;"
       }
-     ]
+     ],
+     "anchor": "section-8_4"
     },
     {
      "kind": "paragraph",
@@ -1161,7 +1171,8 @@
       {
        "text": "תשלום חד-פעמי המשולם לעובד, לנושא המשרה, לבעל התפקיד או לשאיריהם, לפי דין או הסכם, עקב סיום עבודה, כהונה או תפקיד, לפי העניין;"
       }
-     ]
+     ],
+     "anchor": "section-8_5"
     },
     {
      "kind": "paragraph",
@@ -1173,6 +1184,7 @@
       {
        "kind": "link",
        "law": "2000653",
+       "section": "part-10",
        "runs": [
         {
          "text": "בפרק ג' לחוק חוזה הביטוח, התשמ\"א-1981"
@@ -1182,7 +1194,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "section-8_6"
     },
     {
      "kind": "paragraph",
@@ -1191,7 +1204,8 @@
       {
        "text": "לעניין עובד - תשלומי גישור, או סכום תוספת לקצבה הנרכש מקופת גמל לקצבה או ממבטח בעד העובד במימון מלא של המעסיק;"
       }
-     ]
+     ],
+     "anchor": "section-8_7"
     },
     {
      "kind": "paragraph",
@@ -1222,7 +1236,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "section-8_8"
     }
    ]
   },
@@ -1272,7 +1287,8 @@
       {
        "text": "רשות מקומית;"
       }
-     ]
+     ],
+     "anchor": "section-10_1"
     },
     {
      "kind": "paragraph",
@@ -1293,7 +1309,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "section-10_2"
     },
     {
      "kind": "paragraph",
@@ -1302,7 +1319,8 @@
       {
        "text": "תאגיד בריאות;"
       }
-     ]
+     ],
+     "anchor": "section-10_3"
     },
     {
      "kind": "paragraph",
@@ -1334,7 +1352,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "section-10_4"
     },
     {
      "kind": "paragraph",
@@ -1343,7 +1362,8 @@
       {
        "text": "מוסד חינוך."
       }
-     ]
+     ],
+     "anchor": "section-10_5"
     },
     {
      "kind": "paragraph",
@@ -1489,6 +1509,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000697",
+       "section": "section-34_א_1",
        "runs": [
         {
          "text": "34(א)(1) ו-(ב)"
@@ -1538,6 +1561,9 @@
        "text": ", "
       },
       {
+       "kind": "link",
+       "law": "2000697",
+       "section": "section-37_ד",
        "runs": [
         {
          "text": "37(ד) עד (ו)"
@@ -1550,6 +1576,7 @@
       {
        "kind": "link",
        "law": "2000697",
+       "section": "section-39",
        "runs": [
         {
          "text": "ו-39 לחוק יסודות התקציב"
@@ -1609,7 +1636,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "section-13_1"
     },
     {
      "kind": "paragraph",
@@ -1627,7 +1655,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "section-13_2"
     },
     {
      "kind": "paragraph",
@@ -1645,7 +1674,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "section-13_3"
     },
     {
      "kind": "paragraph",
@@ -1663,7 +1693,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "section-13_4"
     },
     {
      "kind": "paragraph",
@@ -1681,7 +1712,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "section-13_5"
     },
     {
      "kind": "paragraph",
@@ -1699,7 +1731,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "section-13_6"
     },
     {
      "kind": "paragraph",
@@ -1717,7 +1750,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "section-13_7"
     },
     {
      "kind": "paragraph",
@@ -1735,7 +1769,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "section-13_8"
     },
     {
      "kind": "paragraph",
@@ -1753,7 +1788,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "section-13_9"
     },
     {
      "kind": "paragraph",
@@ -1771,7 +1807,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "section-13_10"
     }
    ]
   },
@@ -1809,7 +1846,8 @@
       {
        "text": ";"
       }
-     ]
+     ],
+     "anchor": "section-14_1"
     },
     {
      "kind": "paragraph",
@@ -1837,7 +1875,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "section-14_2"
     }
    ]
   },

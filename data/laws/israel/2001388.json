@@ -303,6 +303,7 @@
        "text": " לבחור באחד מאלה:"
       }
      ],
+     "anchor": "section-4_א",
      "children": [
       {
        "kind": "paragraph",
@@ -314,7 +315,7 @@
         {
          "kind": "link",
          "law": "2001392",
-         "section": "section-77",
+         "section": "section-77_ד_1",
          "runs": [
           {
            "text": "בסעיף 77(ד)(1) לחוק הגמלאות"
@@ -324,7 +325,8 @@
         {
          "text": ";"
         }
-       ]
+       ],
+       "anchor": "section-4_א_1"
       },
       {
        "kind": "paragraph",
@@ -336,7 +338,7 @@
         {
          "kind": "link",
          "law": "2001392",
-         "section": "section-77",
+         "section": "section-77_ד_2",
          "runs": [
           {
            "text": "בסעיף 77(ד)(2) לחוק הגמלאות"
@@ -346,7 +348,8 @@
         {
          "text": ";"
         }
-       ]
+       ],
+       "anchor": "section-4_א_2"
       },
       {
        "kind": "paragraph",
@@ -370,7 +373,7 @@
         {
          "kind": "link",
          "law": "2001392",
-         "section": "section-78",
+         "section": "section-78_ג",
          "runs": [
           {
            "text": "בסעיף 78(ג) לחוק הגמלאות"
@@ -380,7 +383,8 @@
         {
          "text": ";"
         }
-       ]
+       ],
+       "anchor": "section-4_א_3"
       },
       {
        "kind": "paragraph",
@@ -417,6 +421,7 @@
         {
          "kind": "link",
          "law": "2001392",
+         "section": "section-40",
          "runs": [
           {
            "text": "או 40 לחוק הגמלאות"
@@ -429,7 +434,7 @@
         {
          "kind": "link",
          "law": "2001392",
-         "section": "section-78",
+         "section": "section-78_ג",
          "runs": [
           {
            "text": "סעיף 78(ג) לחוק הגמלאות"
@@ -439,7 +444,8 @@
         {
          "text": "."
         }
-       ]
+       ],
+       "anchor": "section-4_א_4"
       }
      ]
     },
@@ -453,7 +459,7 @@
       {
        "kind": "link",
        "law": "2001392",
-       "section": "section-77",
+       "section": "section-77_ה",
        "runs": [
         {
          "text": "סעיף 77(ה) לחוק הגמלאות"
@@ -487,7 +493,8 @@
       {
        "text": "."
       }
-     ]
+     ],
+     "anchor": "section-4_ב"
     },
     {
      "kind": "paragraph",
@@ -496,7 +503,7 @@
       {
        "kind": "link",
        "law": "2001392",
-       "section": "section-77",
+       "section": "section-77_ו",
        "runs": [
         {
          "text": "סעיף 77(ו) לחוק הגמלאות"
@@ -518,7 +525,8 @@
       {
        "text": " המשתלמות לפי סעיף זה."
       }
-     ]
+     ],
+     "anchor": "section-4_ג"
     }
    ]
   },
@@ -700,7 +708,8 @@
       {
        "text": "מי שהגיש בקשה לפי סעיף 4 לחוק שירות בתי הסוהר (נכים ונספים), התש\"ך-1960, והיא נדחתה;"
       }
-     ]
+     ],
+     "anchor": "section-9_1"
     },
     {
      "kind": "paragraph",
@@ -709,7 +718,8 @@
       {
        "text": "מי שהגיש בקשה כאמור, או בקשה לקצין התגמולים, אחרי שעברה תקופת ההתיישנות החלה לגביו לפי סעיף 8 לחוק האמור."
       }
-     ]
+     ],
+     "anchor": "section-9_2"
     }
    ]
   }

@@ -46,6 +46,9 @@ Pages are matched by the Knesset law id inside the source page, never by title.
 - **Links** are made only when the target is known. Otherwise the text stays plain. A reference whose
   year differs from the target's (a predecessor, another annual law) is not linked, and neither is a
   name that two laws share.
+  A reference leads to the provision itself (`section-7_ב_1` for 7(ב)(1)), or to the closest one around it if there
+  is none. A range or a list in one link ("5 עד 7") leads to the first. References to a chapter or schedule go through
+  `parts.py`. "סעיף קטן (א)" and "פרק זה" are not linked: the reader is already there.
 
 Names, dates and subjects come from the Knesset register. Ministry names do not: the Knesset publishes
 only IDs, so `site/scripts/countries/israel.js` infers the names and leaves unclear IDs out.
@@ -109,7 +112,8 @@ inconsistent merged cells or another slip in the source (see Missing texts).
   form that the source names and leaves out (`linkForms` in `site/scripts/countries/israel.js`). The booklet has the original
   text, without later amendments; a form that was added or replaced later is in another booklet.
 - **Slips of the source**, such as an unclosed bracket or a tag inside a tag, are mended in `openlaw_parser._tidy`.
-- Laws and regulations link to each other's pages. Convert the regulations first, then the laws (`--all --offline`).
+- Laws and regulations link to each other's pages. After a change of anchors convert the laws first, then
+  the regulations; for new regulations, the regulations first (`--all --offline`).
 
 ## Official publications
 
