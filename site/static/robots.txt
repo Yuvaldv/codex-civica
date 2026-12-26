@@ -1,4 +1,3 @@
+# Every page says "noindex" for now. Crawlers must be let in to read that.
 User-agent: *
 Allow: /
-
-Sitemap: https://yuvaldv.github.io/codex-civica/sitemap.xml

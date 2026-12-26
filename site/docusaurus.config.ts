@@ -74,6 +74,11 @@ const config: Config = {
   url: 'https://yuvaldv.github.io',
   baseUrl: '/codex-civica/',
 
+  // Until Israel is complete, search engines are told not to list any page, and there is no sitemap.
+  // To open the site to them: remove this line, and add the sitemap to static/robots.txt again:
+  // Sitemap: <address of the site>/sitemap.xml
+  noIndex: true,
+
   organizationName: 'Yuvaldv',
   projectName: 'codex-civica',
   trailingSlash: false,
