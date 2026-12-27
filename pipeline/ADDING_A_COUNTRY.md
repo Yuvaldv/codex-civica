@@ -62,3 +62,14 @@ build and stops it if a language lacks a word or a country lacks a file.
 - [ ] A few pages compared by eye with the official text
 - [ ] Phone, dark mode, search and menu checked
 - [ ] The site stays under GitHub Pages' 1 GB
+
+## To do: build each country separately
+
+The whole site is built at once today: about 12,500 pages for Israel, in a few minutes. With more large countries that
+becomes slow, and a change in one country rebuilds them all. Build and publish each country on its own, and only the
+one that changed. The pages stay static, with no server-side rendering.
+
+- Best done with the move to AWS, and at the latest before the second large country: each country then has its own
+  folder in the bucket.
+- To work out: what the countries share (home page, menu, styles, the list of laws for the search by name), the
+  full-text search, whose index is one for the whole site now, and links and redirects between countries.
