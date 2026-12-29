@@ -17,7 +17,26 @@ export function CrossCheckBubble({result, rebuilt}) {
   return <a className={`${styles.bubble} ${tone}`} href="#crosscheck">{label}</a>;
 }
 
-export const NotCompared = () => <a className={`${styles.bubble} ${styles.none}`} href="#crosscheck">לא הוצלב</a>;
+const COMPARED = {matched: 'הוצלב מול מקור רשמי', partlyCompared: 'הוצלב חלקית', notCompared: 'לא הוצלב'};
+
+/** The same for a regulation; its page is filled from a mould (site/scripts/text-pages.js). */
+export const RegulationBubble = () => Object.entries(COMPARED).map(([name, label]) => (
+  <If key={name} name={name}><a className={`${styles.bubble} ${name === 'matched' ? styles.same : styles.none}`} href="#crosscheck">{label}</a></If>
+));
+
+export const RegulationRemarks = () => (
+  <SourceRemarks label={Object.entries(COMPARED).map(([name, label]) => <If key={name} name={name}>{label}</If>)}>
+    <If name="notCompared">לא נמצא טקסט קריא של החוברות הרשמיות של תקנות אלה, ולכן הנוסח לא הושווה אליהן. ייתכן שיש בו טעויות או תיקונים חסרים.</If>
+    <If name="compared">
+      השווינו כל מילה בנוסח שבדף לטקסט של החוברות הרשמיות שבהן פורסם.
+      <If name="matched"> כל המילים נמצאו בהן.</If>
+      <If name="onePlace"> מקום אחד עדיין לא תואם ולא נבדק. ייתכן שהטעות בנוסח שבדף, וייתכן שהיא בזיהוי האוטומטי של הטקסט בחוברת הסרוקה.</If>
+      <If name="places"> {mark('open')} מקומות עדיין לא תואמים ולא נבדקו. ייתכן שהטעות בנוסח שבדף, וייתכן שהיא בזיהוי האוטומטי של הטקסט בחוברת הסרוקה.</If>
+      <If name="unread"> ל־{mark('unread')} מתוך {mark('publications')} הפרסומים אין טקסט קריא, ולכן מה שנקבע בהם לא נבדק.</If>
+      {' '}הבדיקה אינה מוכיחה שכל תיקון שולב בנוסח.
+    </If>
+  </SourceRemarks>
+);
 
 /** …words [the words that differ] words… */
 function Quote({text}) {
@@ -61,9 +80,9 @@ export function CrossCheck({result, rebuilt}) {
 }
 
 /** The same box where there is no comparison. children: why. Folded in it, the remarks that the source has on its wording. */
-export const SourceRemarks = ({children}) => (
+export const SourceRemarks = ({children, label = COMPARED.notCompared}) => (
   <section className={styles.box} id="crosscheck" dir="rtl">
-    <strong>לא הוצלב</strong>{' '}{children}
+    <strong>{label}</strong>{' '}{children}
     <If name="remarks">
       <details>
         <summary>{mark('remarksCount')} על הנוסח</summary>

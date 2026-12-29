@@ -3,8 +3,8 @@ import Link from '@docusaurus/Link';
 import {EndedBadge, EndedNotice, LawBadge, MissingBadge, NotYetBadge} from '../../components/ForceStatus';
 import {Bubble, Bubbles} from '../../components/LawPage';
 import {If, mark} from '../../components/mould';
-import {CrossCheck, CrossCheckBubble, NotCompared, SourceRemarks} from './CrossCheck';
-import {ConsolidatedAttribution, FileAttribution, MinistryAttribution, OriginalTextAttribution, OriginalTextWarning, OriginalWarning, PendingAmendments, WikisourceAttribution} from './Notices';
+import {CrossCheck, CrossCheckBubble, RegulationBubble, RegulationRemarks, SourceRemarks} from './CrossCheck';
+import {ConsolidatedAttribution, FileAttribution, MinistryAttribution, OriginalBylawWarning, OriginalTextAttribution, OriginalTextWarning, OriginalWarning, PendingAmendments, WikisourceAttribution} from './Notices';
 import {BylawOf, EnabledBy, ExtensionOrder, Recognised, RegulationsOfLaw, Treaty} from './Regulations';
 
 // What stands around the text on the pages of Israel; see ../pages.jsx.
@@ -41,7 +41,7 @@ export default {
           <Bubble>{mark('category')}</Bubble>
           <If name="ended"><EndedBadge label={mark('endedLabel')} /></If>
           <If name="temporaryOnly"><LawBadge law={{temporary: true}} /></If>
-          <If name="consolidated"><NotCompared /></If>
+          <If name="consolidated"><RegulationBubble /></If>
           <If name="missing"><MissingBadge /></If>
         </Bubbles>
         <If name="warning"><OriginalWarning title={mark('warning')} note={mark('warningNote')} /></If>
@@ -56,9 +56,7 @@ export default {
         {'@@piece notYet@@'}<NotYetBadge from="9999-12-31" />{'@@end notYet@@'}
       </>
     ),
-    Bottom: () => <><If name="found"><SourceRemarks>
-      לא השווינו את הנוסח לחוברות הרשמיות של קובץ התקנות. ייתכן שיש בו טעויות או תיקונים חסרים.
-    </SourceRemarks></If><If name="warning"><FileAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} /></If>
+    Bottom: () => <><If name="found"><If name="consolidated"><RegulationRemarks /></If></If><If name="warning"><FileAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} /></If>
       <If name="consolidated"><WikisourceAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')}
       revision={mark('revision')} revised={mark('updatedOn')}>
       <If name="booklet">
@@ -77,15 +75,18 @@ export default {
           <If name="ended"><EndedBadge label={mark('endedLabel')} /></If>
           <If name="temporaryOnly"><LawBadge law={{temporary: true}} /></If>
           <If name="missing"><MissingBadge /></If>
+          <If name="asEnacted"><Bubble>נוסח מקורי</Bubble></If>
         </Bubbles>
         <If name="repealed"><EndedNotice kind="repealed" text="לפי הרשימה של משרד הפנים, חוק העזר הזה בוטל." note={mark('endedNote')} /></If>
-        <BylawOf authority={mark('authority')} authorityQuery={mark('authorityQuery')} authorityType={mark('authorityType')} district={mark('district')} asOf={mark('updatedOn')}
+        <BylawOf authority={mark('authority')} authorityQuery={mark('authorityQuery')} authorityType={mark('authorityType')} district={mark('district')}
+          asOf={<If name="fromMinistry"> עודכן במאגר משרד הפנים ביום {mark('updatedOn')}.</If>}
           unchecked={<If name="unchecked"> לא נבדק אם הוא בתוקף היום.</If>} />
+        <If name="asEnacted"><OriginalBylawWarning later={<If name="later"> נמצאו פרסומים מאוחרים יותר, והקישורים אליהם נמצאים בתחתית הדף.</If>} day={mark('updatedOn')} /></If>
       </>
     ),
-    Bottom: () => <If name="found"><SourceRemarks>
+    Bottom: () => <If name="found"><If name="asEnacted"><FileAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} /></If><If name="fromMinistry"><SourceRemarks>
       הנוסח נלקח מהקובץ של משרד הפנים, ולא השווינו אותו לפרסום ברשומות. ייתכן שיש בו טעויות או תיקונים חסרים.
-    </SourceRemarks><MinistryAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} /></If>,
+    </SourceRemarks><MinistryAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} /></If></If>,
   },
   'extension-orders': {
     Top: () => (

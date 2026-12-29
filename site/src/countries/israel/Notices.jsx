@@ -87,6 +87,16 @@ export function OriginalTextWarning({frontMatter}) {
   );
 }
 
+// On a bylaw taken from its booklet (pipeline/israel/municipal_gazette.py).
+export function OriginalBylawWarning({day, later}) {
+  return (
+    <div className={styles.originalTextWarning} role="note" dir="rtl">
+      <strong>שימו לב: זהו הנוסח המקורי, כפי שפורסם ברשומות ביום {day}.</strong>{' '}
+      תיקונים שנעשו מאז אינם כלולים בדף זה.{later}
+    </div>
+  );
+}
+
 export function OriginalTextAttribution({frontMatter}) {
   if (frontMatter.text_version !== 'as_enacted') return null;
   return (

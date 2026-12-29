@@ -112,7 +112,7 @@ function describeBylaw(frontMatter) {
     category, authority, authorityType, district,
     temporary: Boolean(frontMatter.temporary),
     ended: frontMatter.repealed ? {kind: 'repealed', label: 'בוטל', on: null, note: frontMatter.repealed_note ?? null} : null,
-    description: frontMatter.missing_text ? frontMatter.description : shorten(`${name}: נוסח משולב של חוק העזר של ${authority} בנושא ${category}, לקריאה חינם ב-Codex Civica.`),
+    description: frontMatter.missing_text ? frontMatter.description : shorten(`${name}: ${frontMatter.text_version === 'as_enacted' ? 'הנוסח המקורי' : 'נוסח משולב'} של חוק העזר של ${authority} בנושא ${category}, לקריאה חינם ב-Codex Civica.`),
   };
 }
 
@@ -172,9 +172,12 @@ function describeLaw(frontMatter, content) {
 // The search of the official gazette. It also finds numbers that contain the one asked for, so 29 finds
 // 12529 as well; the years around the publication leave only the right booklet.
 const GAZETTE = 'https://www.gov.il/he/departments/dynamiccollectors/gazette-official?skip=0';
+const GAZETTE_FILES = 'https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/';
 function gazetteUrl({gazette_booklet: booklet, publication_date: published}) {
   if (!booklet) return GAZETTE;
   const year = new Date(published).getUTCFullYear();
+  const [listed, file] = json('data/gazette/booklets.json')[3]?.[booklet] ?? []; // pipeline/israel/gazette.py
+  if (Math.abs(listed - year) <= 1) return GAZETTE_FILES + file;
   return `${GAZETTE}&FolderType=3&BookletNum=${booklet}&PublishDate_from=${year - 1}-01-01&PublishDate_to=${year + 1}-12-31`;
 }
 
@@ -239,6 +242,16 @@ function lawPage(id) {
   };
 }
 
+/** How a regulation compared with its booklets (pipeline/israel/crosscheck_regulations.py): its publications, those without a text, the open places. */
+function compared(id) {
+  const [publications, unread, open] = json('data/crosscheck/israel-regulations.json')[id] ?? [];
+  return {
+    publications, unread, open,
+    notCompared: publications === undefined, compared: publications !== undefined,
+    matched: unread === 0 && open === 0, partlyCompared: Boolean(unread || open), onePlace: open === 1, places: open > 1,
+  };
+}
+
 // ─── The collections ────────────────────────────────────────────────────────
 
 const byName = (a, b) => a.name.localeCompare(b.name, 'he', {numeric: true});
@@ -250,7 +263,8 @@ module.exports = {
     sort: (a, b) => a.name.localeCompare(b.name, 'he'),
     editText: linkForms,
     takeRemarks,
-    values: data => ({
+    values: (data, id) => ({
+      ...compared(id),
       warning: data.warning ?? null, warningNote: data.warning_note ?? null,
       booklet: data.gazette_booklet ?? null, gazetteUrl: gazetteUrl(data),
     }),
@@ -259,7 +273,10 @@ module.exports = {
     describe: describeBylaw,
     sort: (a, b) => a.name.localeCompare(b.name, 'he'),
     takeRemarks,
-    values: data => ({authorityQuery: encodeURIComponent(data.authority ?? '')}),
+    values: data => ({
+      authorityQuery: encodeURIComponent(data.authority ?? ''),
+      asEnacted: data.text_version === 'as_enacted', fromMinistry: data.text_version !== 'as_enacted', later: Boolean(data.changed_later),
+    }),
   },
   'extension-orders': {
     describe: describeExtensionOrder,

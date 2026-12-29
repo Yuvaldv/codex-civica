@@ -21,7 +21,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from common.frontmatter import quote, render_frontmatter, split_frontmatter  # noqa: E402
 from israel import convert as laws, knesset, municipal, regulations  # noqa: E402
-from israel.gazette import SEARCH, booklet_url  # noqa: E402
+from israel.gazette import SEARCH, address, booklet_url  # noqa: E402
 
 LAW_FILES = laws.ROOT / "data" / "missing" / "israel-laws.json"
 
@@ -153,8 +153,7 @@ def regulation_page(page_id: str, reason: str) -> str:
             files.append(f"{link(f'קובץ התקנות {booklet}', url)}, {year}, עמוד {start}{' (תיקון)' if what.startswith('תיקון') else ''}")
     if not files and register.get("booklet") and register.get("published"):
         year = int(register["published"][:4])
-        files.append(link(f"קובץ התקנות {register['booklet']}", f"{SEARCH}&FolderType=3&BookletNum={register['booklet']}"
-                          f"&PublishDate_from={year - 1}-01-01&PublishDate_to={year + 1}-12-31"))
+        files.append(link(f"קובץ התקנות {register['booklet']}", address(3, int(register["booklet"]), year - 1, year + 1)))
     files = files or [link("חיפוש ברשומות, משרד המשפטים", SEARCH)]
     gap = [reason, f"עד שנתקן, אפשר לקרוא את הנוסח המשולב {link('בספר החוקים הפתוח', source)} (לא רשמי)."]
     return page(front, title, gap, files, [gazette_office()])

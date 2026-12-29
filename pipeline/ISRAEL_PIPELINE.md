@@ -83,7 +83,7 @@ on validity, updated sums or orders made under a provision, stay in the text.
 `pipeline/israel/missing.py` writes a page for each law, regulation and bylaw that is known and has no text here:
 what is missing, the official files and whom to ask. Run it after the scripts of these collections. The pages
 have `missing_text: true`: the site labels them נוסח חסר, and keeps them from search engines, from the sitemap and
-from the search inside texts. 14 laws, 8 regulations and 103 bylaws (2026-12-29).
+from the search inside texts. 5 laws, 8 regulations and 60 bylaws (2026-12-29).
 The Knesset's files of the laws are in `data/missing/israel-laws.json`. Nine laws without a consolidated text show the
 text as published (`text_version: as_enacted`, labelled נוסח מקורי): `data/missing/laws/<id>.md` holds the texts, read from
 the official files and compared with them by eye, and `pipeline/israel/original_laws.py` makes the pages; run it before
@@ -130,10 +130,12 @@ At the very bottom each law also links to its page on the Knesset's site and to 
 tables of contents of ספר החוקים. `gazette_search.js` tried the names beforehand (`data/gazette/israel.json`); a law
 that the search does not find links to the empty search form.
 
-**To do: booklets that have no file here.** Publications in קובץ התקנות and ילקוט הפרסומים (blue icon) lead to a
-search and not to a file: 2,586 in 277 laws, for example 4 of 12 in 2000450, and 29,391 in 4,750 regulations; about
-11,000 booklets in all. The gazette's index has them. Find the PDF of each booklet, link to it, download it, recognise
-its text and cross-check with it. Not before the pilot of Google Vision.
+**Booklets of קובץ התקנות and ילקוט הפרסומים.** `data/gazette/booklets.json` holds the address of the PDF, on the ministry's
+own site, of about 10,760 of the 11,070 booklets that the pages cite, taken from the gazette's index (2026-12-29).
+`pipeline/israel/gazette.py` puts these addresses in the pages. The rest keep a link to a search: booklets that the index
+does not list, citations with a year that does not fit the number, and 24 numbers whose file in the index is the next
+booklet. The number printed in the file was compared with the citation wherever the file has a text layer.
+We host no copies.
 
 ## Cross-check with the official files
 
@@ -149,10 +151,17 @@ Every word of a law is looked for, in its place, in the files of the law and its
 | הוצלב מול מקור רשמי | every publication has a file, and every word was found |
 | נמצא הבדל | words or numbers that are not as in the files; the page lists them |
 | הוצלב חלקית | nothing differs, but some publications have no file |
-| לא הוצלב | no file at all; and every regulation, whose booklets are only on the gazette's site |
+| לא הוצלב | no file at all |
 
 A slip that a person has checked against the official file is mended through `data/corrections/israel.json`, which
 `convert.py` applies to the text of the source and which names the file.
+
+Regulations are compared with their booklets in the same way (`crosscheck_regulations.py`, ~7 minutes; it needs the texts of
+the booklets in `data/raw/israel/gazette/text` and writes `data/crosscheck/israel-regulations.json`: publications, those
+without a readable text, open places). Their pages never say "נמצא הבדל": the hidden text of a scanned booklet is often itself
+wrong. Of twelve numbers that differed inside the very same sentence, the printed page agreed with ours in eleven.
+A slip of ours that was read in its sentence and confirmed by the booklet goes into `data/corrections/israel-regulations.json`,
+in the form of `israel.json`; `regulations.py` applies it before it reads the text.
 
 `data/crosscheck/israel-rebuilt.json` lists laws that were put together anew from the original and every amendment, read
 with `digital.py`, and compared with the page (first twenty: 2026-12-29); their page says so. The drafts and the steps are
@@ -177,10 +186,15 @@ top. gov.il gives the list of files only to its own page, so `gov_page.js` opens
 double the size of the repository, and the pages can be made again from the `.docx` files.
 
 Of 7,791 listed bylaws, 1,287 rows are marked repealed and left out, and 218 are listed twice (same authority and
-title; the last updated is kept). 6,177 are on the site. The other 109 are not (see Missing texts): 48 have no `.docx` (the archive's download of one subject, איכות הסביבה, stopped midway), 58 files hold
+title; the last updated is kept). 6,177 are on the site from these files. The other 109 are not: 48 have no `.docx` (the archive's download of one subject, איכות הסביבה, stopped midway), 58 files hold
 another bylaw than the one listed, and 3 cannot be read (a scan, tracked changes, no title). A picture, a diagram or
 a drawn formula is replaced by a note that says so.
 
+- **From the gazette**: `pipeline/israel/municipal_gazette.py` writes 43 of the 109 from their booklets (קובץ התקנות, חיקוקי
+  שלטון מקומי), named in `data/missing/municipal.json`. The pages carry `text_version: as_enacted`, and link to later
+  booklets with an amendment or a bylaw of the same name (looked for in the lists of contents of the 1,339 booklets, 2026-12-29).
+  The schedules are tables and forms, and stay in the PDF. `glyphs.py` reads the letters by their shape, because
+  the character tables of some of these files are wrong. Run it after `municipal.py` and before `missing.py`.
 - **Automatic numbers** are not in a file's text. LibreOffice (`soffice`) works them out, and is used only for the
   files that have them; every paragraph must then be found in its output, in order.
 - **Checks**: every word of the file is on the page, and no other. `docx_bylaw.mend` only puts back brackets

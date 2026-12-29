@@ -35,6 +35,7 @@ from israel.openlaw_parser import (  # noqa: E402
 from israel.validate import validate  # noqa: E402
 
 PAGES_DIR = laws.ROOT / "regulations" / "israel"
+CORRECTIONS = laws.ROOT / "data" / "corrections" / "israel-regulations.json"
 CACHE_DIR = laws.ROOT / "data" / "raw" / "israel" / "regulations"
 PREFIX = "regulations/"  # marks a link target that is a regulation, not a law
 
@@ -168,6 +169,8 @@ def page_body(law: Law, link) -> str:
 
 def convert(ids: list[str], *, offline: bool = False, dry_run: bool = False) -> int:
     records = {i: json.loads((CACHE_DIR / f"{i}.json").read_text(encoding="utf-8")) for i in ids}
+    for i, record in records.items():
+        record["page"]["content"] = laws.corrected(i, record["page"]["content"], CORRECTIONS)
     failures: dict[str, list[str]] = {}
     law_names = {p.stem: laws.field(laws.existing_frontmatter(p.stem), "title_he")
                  for p in laws.PAGES_DIR.glob("[0-9]*.md")}

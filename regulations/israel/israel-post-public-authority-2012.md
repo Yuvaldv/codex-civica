@@ -34,4 +34,4 @@ generated_by: pipeline/israel/import_orders.py
 
 ## מקורות רשמיים: הפרסום המקורי והתיקונים
 
-- [ק"ת תשע"ג, 295 – צו שוויון זכויות לאנשים עם מוגבלות (קביעת רשות ציבורית)](https://www.gov.il/he/departments/dynamiccollectors/gazette-official?skip=0&FolderType=3&BookletNum=7190&PublishDate_from=2012-01-01&PublishDate_to=2013-12-31)
+- [ק"ת תשע"ג, 295 – צו שוויון זכויות לאנשים עם מוגבלות (קביעת רשות ציבורית)](https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/SR97yUyP2jSKVKeFojNZ654X5QJ3W~qNMM0TVsjBcCw=)
