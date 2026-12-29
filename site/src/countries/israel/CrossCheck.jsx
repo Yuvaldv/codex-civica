@@ -5,15 +5,15 @@ import styles from './crosscheck.module.css';
 // How the text of a law compared, word for word, with the files of its official publications
 // (pipeline/israel/crosscheck.py). Nothing is corrected by it: a difference waits for a person to look at it.
 
-function verdict(result) {
+function verdict(result, rebuilt) {
   if (!result?.files) return {label: 'לא הוצלב', tone: styles.none};
   if (result.findings.length) return {label: 'נמצא הבדל', tone: styles.differs};
   if (result.without_file) return {label: 'הוצלב חלקית', tone: styles.none};
-  return {label: 'הוצלב מול מקור רשמי', tone: styles.same};
+  return {label: rebuilt ? 'נבדק במלואו מול מקור רשמי' : 'הוצלב מול מקור רשמי', tone: styles.same};
 }
 
-export function CrossCheckBubble({result}) {
-  const {label, tone} = verdict(result);
+export function CrossCheckBubble({result, rebuilt}) {
+  const {label, tone} = verdict(result, rebuilt);
   return <a className={`${styles.bubble} ${tone}`} href="#crosscheck">{label}</a>;
 }
 
@@ -25,8 +25,10 @@ function Quote({text}) {
   return <>…{before}<mark>{ours || '—'}</mark>{after}…</>;
 }
 
-export function CrossCheck({result}) {
-  const {label} = verdict(result);
+// rebuilt: the day on which the law was put together anew from its official files, original and every amendment,
+// and compared with this page (data/crosscheck/israel-rebuilt.json).
+export function CrossCheck({result, rebuilt}) {
+  const {label} = verdict(result, rebuilt);
   const found = result?.findings ?? [];
   return (
     <section className={styles.box} id="crosscheck" dir="rtl">
@@ -35,7 +37,9 @@ export function CrossCheck({result}) {
         השווינו כל מילה בנוסח שבדף לקבצים הרשמיים של החוק ותיקוניו באתר הכנסת.
         {found.length ? null : result.without_file ? ' לא נמצאו הבדלים במה שניתן היה להשוות.' : ' כל המילים נמצאו בהם.'}
         {result.without_file > 0 && ` ל־${result.without_file} מתוך ${result.publications} הפרסומים אין קובץ, ולכן מה שנקבע בהם לא נבדק.`}
-        {' '}הבדיקה אינה מוכיחה שכל תיקון שולב בנוסח.
+        {' '}{rebuilt
+          ? `בנוסף, ב־${rebuilt.split('-').reverse().join('.')} הרכבנו את החוק מחדש מהפרסום המקורי ומכל תיקוניו, והשווינו אותו לנוסח שבדף. טעויות שנמצאו תוקנו לפי הקובץ הרשמי.`
+          : 'הבדיקה אינה מוכיחה שכל תיקון שולב בנוסח.'}
       </>}
       {found.length > 0 && (
         <details>

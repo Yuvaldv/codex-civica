@@ -6,5 +6,1325 @@
       "official": "https://fs.knesset.gov.il/25/law/25_lsr_7490369.pdf",
       "checked": "2026-12-29"
     }
+  ],
+  "2001415": [
+    {
+      "find": "בעבור כל ילד, אך לא יותר משני ילדים.",
+      "replace": "בעבור כל ילד.",
+      "official": "https://fs.knesset.gov.il/25/law/25_lsr_4166096.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000343": [
+    {
+      "find": "התפטר חבר דירקטורין",
+      "replace": "התפטר חבר דירקטוריון",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_299923.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000285": [
+    {
+      "find": "לפי חוקי העבודה, רשאי בית הדין להתחשב",
+      "replace": "לפי חוקי העבודה, רשאי בית הדין לעבודה להתחשב",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_300963.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000755": [
+    {
+      "find": "איש צוות המוסד רפואי",
+      "replace": "איש צוות במוסד רפואי",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_319733.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000131": [
+    {
+      "find": "(טיפול והשגחה), תש\"ך-1960",
+      "replace": "(טיפול והשגחה), התש\"ך-1960",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_301294.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000002": [
+    {
+      "find": "״ר” – הנקודת הפיזי",
+      "replace": "״ר” – הנקודה הפיזי",
+      "official": "https://fs.knesset.gov.il/24/law/24_lsr_644019.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "קודות בקצה של רש",
+      "replace": "קודות הקצה של רש",
+      "official": "https://fs.knesset.gov.il/23/law/23_lsr_593573.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "אספקת שירוי הבזק ",
+      "replace": "אספקת שירותי הבזק ",
+      "official": "https://fs.knesset.gov.il/24/law/24_lsr_644019.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": " סיום קשת, באמצ",
+      "replace": " סיום רשת, באמצ",
+      "official": "https://fs.knesset.gov.il/24/law/24_lsr_644019.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": " סוג, הניגוד להורא",
+      "replace": " סוג, בניגוד להורא",
+      "official": "https://fs.knesset.gov.il/24/law/24_lsr_644019.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000014": [
+    {
+      "find": "בר אי־התייצבות כאמור",
+      "replace": "בר אי־ההתייצבות כאמור",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_301225.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000031": [
+    {
+      "find": "י לשם החדרה ביציו",
+      "replace": "י לשם החדרת ביציו",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_300729.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "לה רק בתורמת שקיבל",
+      "replace": "לה רק מתורמת שקיבל",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_300729.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "כרוכה בסיכומים לתורמ",
+      "replace": "כרוכה בסיכונים לתורמ",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_300729.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "שה לא יורצו למטרת",
+      "replace": "שה לא יוקצו למטרת",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_300729.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000040": [
+    {
+      "find": "לה כי מהפעלת הסמכו",
+      "replace": "לה כי הפעלת הסמכו",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_499367.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000055": [
+    {
+      "find": "05]], עבור גוף ה",
+      "replace": "05]], בעבור גוף ה",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_299971.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "תכנית בפני הוועד",
+      "replace": "תכנית לפני הוועד",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_299971.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "דמנות לטעון טענותיו, אם ",
+      "replace": "דמנות לטעון את טענותיו, אם ",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_299971.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": " הגיש טענותי",
+      "replace": " הגיש את טענותי",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_299971.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000075": [
+    {
+      "find": "סיבות מיוחות המצדי",
+      "replace": "סיבות מיוחדות המצדי",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_369787.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000105": [
+    {
+      "find": "נית - מתקיים בהם ש",
+      "replace": "נית - שמתקיים בהם ש",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_301061.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000129": [
+    {
+      "find": "י אחד משני הזוג ",
+      "replace": "י אחד מבני הזוג ",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_301092.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "ליכים הקשורות לאפוט",
+      "replace": "ליכים הקשורים לאפוט",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_301092.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000140": [
+    {
+      "find": "הנאמר והמתרחב בדיון",
+      "replace": "הנאמר והמתרחש בדיון",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_300110.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "פגיעה בצפויה בבעלי",
+      "replace": "פגיעה הצפויה בבעלי",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_301339.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000205": [
+    {
+      "find": "ננסית הנתנהלת בהם ל",
+      "replace": "ננסית המתנהלת בהם ל",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_491979.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "שאושר התאם להורא",
+      "replace": "שאושר בהתאם להורא",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_300135.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000211": [
+    {
+      "find": "ד מתן ההחלטלה.\n\n@ 5",
+      "replace": "ד מתן ההחלטה.\n\n@ 5",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_344458.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "אר את השיקולי האמור",
+      "replace": "אר את השיקולים האמור",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_344458.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000247": [
+    {
+      "find": "יפרסם בציור את הפ",
+      "replace": "יפרסם בציבור את הפ",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_301424.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "מנועה מלסור לפי [",
+      "replace": "מנועה מלמסור לפי [",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_301424.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000249": [
+    {
+      "find": "ון או משכנתא, ניתן",
+      "replace": "ון או משכנתה, ניתן",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_300665.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "תקופה שעבורה ניתן ",
+      "replace": "תקופה שבעבורה ניתן ",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_300665.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000252": [
+    {
+      "find": "בפי שנקבעה בתקנות",
+      "replace": "כפי שנקבעה בתקנות",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_301169.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "חלקה, באמור באותו",
+      "replace": "חלקה, כאמור באותו",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_301169.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000262": [
+    {
+      "find": " דרך, אולם אם קבעה ",
+      "replace": " דרך, אלא אם כן קבעה ",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_390423.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "שב את שטחחם של נכ",
+      "replace": "שב את שטחם של נכ",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_390423.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "שטח הנסכים שבתחומה",
+      "replace": "שטח הנכסים שבתחומה",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_390423.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000329": [
+    {
+      "find": "העונש בציד חמור ",
+      "replace": "העונש בצידה חמור ",
+      "official": "https://fs.knesset.gov.il/25/law/25_lsr_14310224.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000331": [
+    {
+      "find": ", ועל יתר התשלו",
+      "replace": ", ועל שאר התשלו",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_301380.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000333": [
+    {
+      "find": "הובאה בפניה עמדת ",
+      "replace": "הובאה לפניה עמדת ",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_301490.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000350": [
+    {
+      "find": " 76]] יגדלו מלכהן",
+      "replace": " 76]] יחדלו מלכהן",
+      "official": "https://fs.knesset.gov.il/16/law/16_lsr_299931.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000353": [
+    {
+      "find": "ף קטן הזה כדי ל",
+      "replace": "ף קטן זה כדי ל",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_301416.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000386": [
+    {
+      "find": "לשהי, מעט בשל א",
+      "replace": "לשהי, למעט בשל א",
+      "official": "https://fs.knesset.gov.il/24/law/24_lsr_628987.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000399": [
+    {
+      "find": "נק או בהלווה שקיבל",
+      "replace": "נק או בהלוואה שקיבל",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_457919.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000414": [
+    {
+      "find": "א כוח שנתמנה בהתאם",
+      "replace": "א כוח שהתמנה בהתאם",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_366409.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": " כוחו נתמנה בהתאם",
+      "replace": " כוחו התמנה בהתאם",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_366409.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000453": [
+    {
+      "find": "כינוי שמשתמש מהם ש",
+      "replace": "כינוי שמשתמע מהם ש",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_300058.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "לת אם הקבע אחרת ",
+      "replace": "לת אם נקבע אחרת ",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_300058.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "שפועל במטעמו, לפי ",
+      "replace": "שפועל מטעמו, לפי ",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_300058.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "ה (1) להגדרת \"תואר",
+      "replace": "ה (1) להגדרה \"תואר",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_301146.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "ם י\"ט בשבת התשע\"",
+      "replace": "ם י\"ט בשבט התשע\"",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_301146.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": " (א), אך בטרם ",
+      "replace": " (א), אף בטרם ",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_300058.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000469": [
+    {
+      "find": "השטח אותה מדינה",
+      "replace": "בשטח אותה מדינה",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_300003.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000472": [
+    {
+      "find": "– גוף ללא כוונת",
+      "replace": "– גוף בלא כוונת",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_299676.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": ", בין היתר, באמצ",
+      "replace": ", בין השאר, באמצ",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_299676.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": ": (4) להציג בפני הציבו",
+      "replace": ": (4) להציג לפני הציבו",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_299676.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "אמורה הוצגה בפניה עמדת המועצה",
+      "replace": "אמורה הוצגה לפניה עמדת המועצה",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_299676.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "בפניה עמדת החברה",
+      "replace": "לפניה עמדת החברה",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_299676.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": " אותו כחבר מועצה",
+      "replace": " אותו לחבר מועצה",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_299676.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": ", בין היתר בשים ",
+      "replace": ", בין השאר בשים ",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_299676.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "בפני המנהל הכללי",
+      "replace": "לפני המנהל הכללי",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_299676.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": ", בין היתר, בהשפ",
+      "replace": ", בין השאר, בהשפ",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_299676.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "ר קבלת מידע אודות סיווג ",
+      "replace": "ר קבלת מידע על אודות סיווג ",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_299676.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": " החברה מידע אודות סיווגו",
+      "replace": " החברה מידע על אודות סיווגו",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_299676.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "לומים עבור שירות",
+      "replace": "לומים בעבור שירות",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_299676.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "מניות ללא תמורה",
+      "replace": "מניות בלא תמורה",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_299676.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": ", בין היתר, פריט",
+      "replace": ", בין השאר, פריט",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_299676.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000487": [
+    {
+      "find": "ל מתן שירותתי כוח א",
+      "replace": "ל מתן שירותי כוח א",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_366894.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000495": [
+    {
+      "find": "ובלבד שנפרד מכלי ",
+      "replace": "ובלבד שנפרק מכלי ",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_300679.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "המוסד למודיעים ולתפק",
+      "replace": "המוסד למודיעין ולתפק",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_300679.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000508": [
+    {
+      "find": "דיקות לי ההתקש",
+      "replace": "דיקות לפי ההתקש",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_299913.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "ר בעל התחנת דלק מ",
+      "replace": "ר בעל התחנה דלק מ",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_299913.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000509": [
+    {
+      "find": "ירבון בנוסף להטלת העיצו",
+      "replace": "ירבון נוסף על הטלת העיצו",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_366409.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000530": [
+    {
+      "find": " מפאת חוברת האישו",
+      "replace": " מפאת חומרת האישו",
+      "official": "https://fs.knesset.gov.il/19/law/19_lsr_301622.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "אמור, לפח הוראו",
+      "replace": "אמור, לפי הוראו",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_501335.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000555": [
+    {
+      "find": "יבור, בתוך הליך ",
+      "replace": "יבור, בתום הליך ",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_308166.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000577": [
+    {
+      "find": " בדבר היחידת השידו",
+      "replace": " בדבר יחידת השידו",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_301514.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000613": [
+    {
+      "find": "קריות המותקים לבניי",
+      "replace": "קריות המותרים לבניי",
+      "official": "https://fs.knesset.gov.il/19/law/19_lsr_301600.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "כאמור בנימוקים שיפור",
+      "replace": "כאמור מנימוקים שיפור",
+      "official": "https://fs.knesset.gov.il/16/law/16_lsr_299916.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000615": [
+    {
+      "find": "רה או בכל תפקיד",
+      "replace": "רה או בעל תפקיד",
+      "official": "https://fs.knesset.gov.il/16/law/16_lsr_300987.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": " האחת לנושר משרה ",
+      "replace": " האחת לנושא משרה ",
+      "official": "https://fs.knesset.gov.il/16/law/16_lsr_300987.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "ן אלא לנושר משרה ",
+      "replace": "ן אלא לנושא משרה ",
+      "official": "https://fs.knesset.gov.il/16/law/16_lsr_300987.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "ליום י\"א בסיון התשס\"ג (31",
+      "replace": "ליום י\"א בסיון התשס\"ד (31",
+      "official": "https://fs.knesset.gov.il/16/law/16_lsr_300987.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000626": [
+    {
+      "find": "יים - אופיינים ושיטו",
+      "replace": "יים - מאפיינים ושיטו",
+      "official": "https://fs.knesset.gov.il/24/law/24_lsr_611801.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000635": [
+    {
+      "find": "בוצות אוכלוסיות מסוימ",
+      "replace": "בוצות אוכלוסיה מסוימ",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_300141.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "מודים להקבלה למוסד",
+      "replace": "מודים והקבלה למוסד",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_300141.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "תנאים שבהתקיימותם יראו ",
+      "replace": "תנאים שבהתקיימם יראו ",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_301103.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000664": [
+    {
+      "find": "ב)(1) אתהצוות הרב-מ",
+      "replace": "ב)(1) הצוות הרב-מ",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_504077.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000666": [
+    {
+      "find": "וור”, יבואר ”עיוו",
+      "replace": "וור”, יבוא ”עיוו",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_391009.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000697": [
+    {
+      "find": "פיתוח שמהקצבות המדינ",
+      "replace": "פיתוח מהקצבות המדינ",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_316719.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000725": [
+    {
+      "find": " גמלה לששמירת היריו",
+      "replace": " גמלה לשמירת היריו",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_301421.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000730": [
+    {
+      "find": "ר שלו הפקת פלט מ",
+      "replace": "ר שלו והפקת פלט מ",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_390481.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000737": [
+    {
+      "find": "תעביר הממועצה למדינ",
+      "replace": "תעביר המועצה למדינ",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_366872.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000792": [
+    {
+      "find": "כותו, לקול שיקול",
+      "replace": "כותו, לשקול שיקול",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_318726.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000820": [
+    {
+      "find": "ים או בורהו של הי",
+      "replace": "ים או הורהו של הי",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_390362.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000845": [
+    {
+      "find": "שלושה חושים אחרי ",
+      "replace": "שלושה חודשים אחרי ",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_301311.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "יחידת ההערבות והליו",
+      "replace": "יחידת ההתערבות והליו",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_300744.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000846": [
+    {
+      "find": "ותקו, לחוסרו ולאופ",
+      "replace": "ותקו, לחוסנו ולאופ",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_491139.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000886": [
+    {
+      "find": " כסף מזומן או חוב שהגיד מועד פירעונו, שלא",
+      "replace": " כסף מזומן או חוב שהגיע מועד פירעונו, שלא",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_301268.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": " כסף מזומן או חוב שהגיד מועד פירעונו, שני",
+      "replace": " כסף מזומן או חוב שהגיע מועד פירעונו, שני",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_301268.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000919": [
+    {
+      "find": "אריכה הנחלטה מנומק",
+      "replace": "אריכה בהחלטה מנומק",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_300106.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "רכישת הקרקעי היא ב",
+      "replace": "רכישת הקרקע היא ב",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_300106.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "ית בת-תוקך כמשמע",
+      "replace": "ית בת-תוקף כמשמע",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_300106.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "טיחות בדרגים שימנה",
+      "replace": "טיחות בדרכים שימנה",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_300106.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000920": [
+    {
+      "find": "ראיה, בתוכנו או הי",
+      "replace": "ראיה, תוכנו או הי",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_348255.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000924": [
+    {
+      "find": "מדינת ההסתמכות או מק",
+      "replace": "מדינת הסתמכות או מק",
+      "official": "https://fs.knesset.gov.il/25/law/25_lsr_4743624.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000929": [
+    {
+      "find": "קראו \"מחזיקי יחידת",
+      "replace": "קראו \"מחזיק יחידת",
+      "official": "https://fs.knesset.gov.il/19/law/19_lsr_306653.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "ל שני אחוזי מכלל ",
+      "replace": "ל שני אחוזים מכלל ",
+      "official": "https://fs.knesset.gov.il/19/law/19_lsr_306653.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "עומדת להתבצעא פעולה",
+      "replace": "עומדת להתבצע פעולה",
+      "official": "https://fs.knesset.gov.il/19/law/19_lsr_306653.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "תתפים בצבעה; במני",
+      "replace": "תתפים בהצבעה; במני",
+      "official": "https://fs.knesset.gov.il/19/law/19_lsr_306653.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "בעסקה באינה חריגה.\n\n@ 6",
+      "replace": "בעסקה שאינה חריגה.\n\n@ 6",
+      "official": "https://fs.knesset.gov.il/19/law/19_lsr_306653.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000950": [
+    {
+      "find": "חבורה בציבורית לפי [",
+      "replace": "חבורה הציבורית לפי [",
+      "official": "https://fs.knesset.gov.il/16/law/16_lsr_301004.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2001033": [
+    {
+      "find": "למבקר הנמדינה דוח ע",
+      "replace": "למבקר המדינה דוח ע",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_382388.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2001035": [
+    {
+      "find": "כויות הנכסי מקרקע",
+      "replace": "כויות בנכסי מקרקע",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_301074.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "ר, לא יקנה המינהל בעלות",
+      "replace": "ר, לא תקנה הרשות בעלות",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_301074.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "אלא לאחר שתימסר לו הסכמה כאמור",
+      "replace": "אלא לאחר שתימסר לה הסכמה כאמור",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_301074.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2001063": [
+    {
+      "find": "בחובת סוגיות לגבי ",
+      "replace": "בחובת סודיות לגבי ",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_318394.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2001068": [
+    {
+      "find": "נמכרת בפטורה ממס ב",
+      "replace": "נמכרת הפטורה ממס ב",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_300788.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2001091": [
+    {
+      "find": "ות או העביר בעלות",
+      "replace": "ות או להעביר בעלות",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_300971.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2001094": [
+    {
+      "find": "ייב - מסור, לפקי",
+      "replace": "ייב - ימסור, לפקי",
+      "official": "https://fs.knesset.gov.il/24/law/24_lsr_628378.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2001096": [
+    {
+      "find": "פגיעה המזכה לפי ח",
+      "replace": "פגיעה מזכה לפי ח",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_366872.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2001098": [
+    {
+      "find": "מלווה בשיקום\" - מל",
+      "replace": "מלווה שיקום\" - מל",
+      "official": "https://fs.knesset.gov.il/19/law/19_lsr_301489.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2001117": [
+    {
+      "find": "לערוך השוורה חד-פע",
+      "replace": "לערוך השוואה חד-פע",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_301200.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2001118": [
+    {
+      "find": "וכחות הצדיים; ניתנ",
+      "replace": "וכחות הצדדים; ניתנ",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_301254.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2001122": [
+    {
+      "find": "כאמור בנעברה בחסר ",
+      "replace": "כאמור שנעברה בחסר ",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_301286.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "קירה, שכם מדובר",
+      "replace": "קירה, שכן מדובר",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_491147.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2001135": [
+    {
+      "find": "; דין היעדררות לפי פ",
+      "replace": "; דין היעדרות לפי פ",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_300029.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": " ימים לאחרר מועד ",
+      "replace": " ימים לאחר מועד ",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_300946.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2001149": [
+    {
+      "find": ", הוא מצהיר על הת",
+      "replace": ", הוא הצהיר על הת",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_348681.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "של משרד העבודה והרווחה והשירותים החברתייים",
+      "replace": "של משרד העבודה הרווחה והשירותים החברתיים",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_348681.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2001162": [
+    {
+      "find": "מסוים ההתקשורת",
+      "replace": "סיום ההתקשרות",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_518870.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "\n::- ״מזמין זירות״ - מי",
+      "replace": "\n::- ״מזמין שירות״ - מי",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_518870.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2001186": [
+    {
+      "find": "שליטה״ - כהגדרתו",
+      "replace": "שליטה״ - כהגדרתה",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_499373.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2001189": [
+    {
+      "find": "וגיות משמשות בו, ה",
+      "replace": "וגיות המשמשות בו, ה",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_301067.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2001193": [
+    {
+      "find": "תקופה לוועדה החוץ ",
+      "replace": "תקופה לוועדת החוץ ",
+      "official": "https://fs.knesset.gov.il/17/law/17_lsr_300631.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2001228": [
+    {
+      "find": "ויזיה ובים אם לא",
+      "replace": "ויזיה ובין אם לא",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_348528.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "עבודה פרלמנטרית, ובכל",
+      "replace": "עבודה הפרלמנטרית, ובכל",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_348528.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "ועדות המתקיימות במשכן",
+      "replace": "ועדות המתקיימים במשכן",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_348528.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2001379": [
+    {
+      "find": "זונות הגיעים מהזכא",
+      "replace": "זונות המגיעים מהזכא",
+      "official": "https://fs.knesset.gov.il/19/law/19_lsr_303833.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2001403": [
+    {
+      "find": ", בין השארף להפעל",
+      "replace": ", בין השאר להפעל",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_301268.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2002319": [
+    {
+      "find": "ולב זוגו לשעבר",
+      "replace": "ולבן זוגו לשעבר",
+      "official": "https://fs.knesset.gov.il/19/law/19_lsr_303844.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2002363": [
+    {
+      "find": "ללים, בדר האמור",
+      "replace": "ללים, בדרך האמור",
+      "official": "https://fs.knesset.gov.il/25/law/25_lsr_14253576.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2006522": [
+    {
+      "find": "מייבא המוצא ביקש ",
+      "replace": "מייבא המוצר ביקש ",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_491979.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "תקינה אירופי, אמרי",
+      "replace": "תקינה אירופית, אמרי",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_491979.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "המוצר ביקרש להעבי",
+      "replace": "המוצר ביקש להעבי",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_491979.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "קיימם יירראו מוצרי",
+      "replace": "קיימם יראו מוצרי",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_491979.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2007161": [
+    {
+      "find": "ת לפי הדין, ויצר",
+      "replace": "ת לפי דין, ויצר",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_348526.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": " מידע שהעברו לנציב",
+      "replace": " מידע שהעברתו לנציב",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_348526.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "וי של מתלונן, הניל",
+      "replace": "וי של המתלונן, הניל",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_348526.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "תלונה מסוימם יימסר",
+      "replace": "תלונה מסוימת יימסר",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_348526.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": ", שלא היה להם ל",
+      "replace": ", שלא היו להם ל",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_348526.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": ": (3) על אף אמור בפסקה",
+      "replace": ": (3) על אף האמור בפסקה",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_348526.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": " לגבי למעשה כאמור",
+      "replace": " לגבי מעשה כאמור",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_348526.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2007164": [
+    {
+      "find": " הותר באמור, יראו",
+      "replace": " הותר כאמור, יראו",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_348533.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "תחזית הוצאה הממשל",
+      "replace": "תחזית ההוצאה הממשל",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_348533.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2010821": [
+    {
+      "find": "שהציג בפניו את הר",
+      "replace": "שהציג לפניו את הר",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_364208.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": ", בין היתר, בסוג",
+      "replace": ", בין השאר, בסוג",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_364208.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": " מבנה עבור צהרון",
+      "replace": " מבנה בעבור צהרון",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_364208.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "רונים עמם התקשר",
+      "replace": "רונים שעמם התקשר",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_364208.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2012974": [
+    {
+      "find": "ורשאי המנהל ליתן הוראות כאמו",
+      "replace": "ורשאי המנהל לתת הוראות כאמו",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_366872.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "], לא יהא רשאי ",
+      "replace": "], לא יהיה רשאי ",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_366872.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2017881": [
+    {
+      "find": " מחמת שנתפנה מקומו",
+      "replace": " מחמת שהתפנה מקומו",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_385256.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": " לשמש כמנהל המרכז",
+      "replace": " לשמש מנהל המרכז",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_385256.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "ק זה, אולם יראו ",
+      "replace": "ק זה, ואולם יראו ",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_385256.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2020878": [
+    {
+      "find": "לגביו נתבקש הצו א",
+      "replace": "לגביו התבקש הצו א",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_390328.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "הרואה עצמו נ",
+      "replace": "הרואה את עצמו נ",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_390328.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2020917": [
+    {
+      "find": " ובין היתר פרטים",
+      "replace": " ובין השאר פרטים",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_390425.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "השמיע טענותי",
+      "replace": "השמיע את טענותי",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_390425.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "בצהרון, בין היתר על בסיס עלו",
+      "replace": "בצהרון, בין השאר על בסיס עלו",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_390425.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "ע בין היתר בהתחש",
+      "replace": "ע בין השאר בהתחש",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_390425.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": " שונים, בין היתר על בסיס אמו",
+      "replace": " שונים, בין השאר על בסיס אמו",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_390425.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "לטעון טענותי",
+      "replace": "לטעון את טענותי",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_390425.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2020918": [
+    {
+      "find": " מחמת שנתפנה מקומו",
+      "replace": " מחמת שהתפנה מקומו",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_390426.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "מו באותה הדרך שבה נתמנה אותו חבר ולמשך ית",
+      "replace": "מו באותה הדרך שבה התמנה אותו חבר ולמשך ית",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_390426.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "ום באותה הדרך שבה נתמנה אותו חבר ולמשך הת",
+      "replace": "ום באותה הדרך שבה התמנה אותו חבר ולמשך הת",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_390426.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2020940": [
+    {
+      "find": " מסרו ליתר השותפ",
+      "replace": " מסרו לשאר השותפ",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_390481.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2024869": [
+    {
+      "find": "לויות התבאיות, הסגל",
+      "replace": "לויות הצבאיות, הסגל",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_395594.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2025411": [
+    {
+      "find": "בד לא תהא צודקת",
+      "replace": "בד לא תהיה צודקת",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_396275.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2143895": [
+    {
+      "find": " עובד שמתקיימחם בו כל",
+      "replace": " עובד שמתקיימים בו כל",
+      "official": "https://fs.knesset.gov.il/24/law/24_lsr_606259.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000213": [
+    {
+      "find": "בדיקה, בפלכלה שינוי",
+      "replace": "בדיקה, תחזוקה, שינוי",
+      "official": "https://fs.knesset.gov.il/23/law/23_lsr_592903.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000325": [
+    {
+      "find": " בדבר השייכותו הסיעת",
+      "replace": " בדבר השתייכותו הסיעת",
+      "official": "https://fs.knesset.gov.il/23/law/23_lsr_573907.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000636": [
+    {
+      "find": "ודיים במשמעותה [[בסע",
+      "replace": "ודיים כמשמעותה [[בסע",
+      "official": "https://fs.knesset.gov.il/18/law/18_lsr_301086.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2019222": [
+    {
+      "find": " מיום שנתבקשה.\n\n@ 4",
+      "replace": " מיום שהתבקשה.\n\n@ 4",
+      "official": "https://fs.knesset.gov.il/20/law/20_lsr_387466.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2212973": [
+    {
+      "find": "לחוק להסדרת הביטחון]]ן, יגיש",
+      "replace": "לחוק להסדרת הביטחון]], יגיש",
+      "official": "https://fs.knesset.gov.il/25/law/25_lsr_3815292.pdf",
+      "checked": "2026-12-29"
+    }
+  ],
+  "2000985": [
+    {
+      "find": "זמנית מאוחדת לפיפסקה (4)",
+      "replace": "זמנית מאוחדת לפי פסקה (4)",
+      "official": "https://fs.knesset.gov.il/16/law/16_lsr_299931.pdf",
+      "checked": "2026-12-29"
+    }
   ]
 }

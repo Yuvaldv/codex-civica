@@ -66,7 +66,8 @@ def _once(chars: list[dict]) -> list[dict]:
     again = set()
     for i in range(len(text) - size):
         j = first[text[i:i + size]]
-        if i - j > size and shifts[i - j] >= 5:
+        same_line = abs(chars[i]["bottom"] - chars[j]["bottom"]) < 3 and shifts[i - j] >= 2
+        if i - j > size and (shifts[i - j] >= 60 or same_line):  # elsewhere it can be the law that repeats itself
             again.update(range(i, i + size))
     return [c for i, c in enumerate(chars) if i not in again]
 

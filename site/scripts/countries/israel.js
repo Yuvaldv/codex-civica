@@ -231,6 +231,7 @@ function lawPage(id) {
   const made = files.regulations.filter(r => r.enabling?.includes(id));
   return {
     crosscheck: json('data/crosscheck/israel.json')[id] ?? null, // pipeline/israel/crosscheck.py
+    ...(json('data/crosscheck/israel-rebuilt.json')[id] && {rebuilt: json('data/crosscheck/israel-rebuilt.json')[id]}),
     gazette: json('data/gazette/israel.json')[id] ?? null, // pipeline/israel/gazette_search.js
     // Only what the list shows: this goes into the script of the page.
     ...(made.length && {regulations: made.map(({id: regulation, name, ended, temporary, missing}) =>

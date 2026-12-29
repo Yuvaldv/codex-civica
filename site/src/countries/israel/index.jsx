@@ -12,7 +12,7 @@ export default {
   laws: {
     Labels: ({frontMatter}) => (
       <>
-        {frontMatter.crosscheck !== undefined && !frontMatter.missing_text && <CrossCheckBubble result={frontMatter.crosscheck} />}
+        {frontMatter.crosscheck !== undefined && !frontMatter.missing_text && <CrossCheckBubble result={frontMatter.crosscheck} rebuilt={frontMatter.rebuilt} />}
         {frontMatter.text_version === 'as_enacted' && <Bubble>נוסח מקורי</Bubble>}
         {frontMatter.scanned && <Bubble>זוהה אוטומטית</Bubble>}
       </>
@@ -26,7 +26,7 @@ export default {
     ),
     Bottom: ({frontMatter}) => !frontMatter.missing_text && (
       <>
-        {frontMatter.crosscheck !== undefined && <CrossCheck result={frontMatter.crosscheck} />}
+        {frontMatter.crosscheck !== undefined && <CrossCheck result={frontMatter.crosscheck} rebuilt={frontMatter.rebuilt} />}
         <ConsolidatedAttribution frontMatter={frontMatter} />
         <OriginalTextAttribution frontMatter={frontMatter} />
       </>
