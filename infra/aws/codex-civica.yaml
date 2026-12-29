@@ -1,0 +1,280 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: >-
+  Codex Civica - a static site. Private storage (S3), delivery with https (CloudFront), the domain (Route 53), and
+  permission for the GitHub repository to publish. Create it in the region us-east-1 (N. Virginia).
+
+Metadata:
+  AWS::CloudFormation::Interface:
+    ParameterGroups:
+      - Label: {default: The domain (leave both empty to start on a temporary address)}
+        Parameters: [DomainName, HostedZoneId]
+      - Label: {default: Publishing from GitHub (leave as they are)}
+        Parameters: [CreateGitHubProvider]
+    ParameterLabels:
+      DomainName: {default: Domain name}
+      HostedZoneId: {default: Hosted zone ID}
+      CreateGitHubProvider: {default: Create the connection to GitHub}
+
+Parameters:
+  DomainName:
+    Type: String
+    Default: ""
+    Description: For example codexcivica.org, without www and without https. Can be added later.
+    AllowedPattern: "^$|^(?!www\\.)([a-z0-9]([a-z0-9-]*[a-z0-9])?\\.)+[a-z]{2,}$"
+    ConstraintDescription: Only the name, in small letters, without www, https or a slash.
+  HostedZoneId:
+    Type: String
+    Default: ""
+    Description: The ID that Route 53 shows for the domain under Hosted zones. It begins with Z.
+    AllowedPattern: "^$|^Z[A-Z0-9]+$"
+    ConstraintDescription: The ID begins with Z and has only capital letters and digits.
+  CreateGitHubProvider:
+    Type: String
+    Default: "yes"
+    AllowedValues: ["yes", "no"]
+    Description: >-
+      Choose "no" only if IAM - Identity providers already lists token.actions.githubusercontent.com.
+      An account can have only one.
+
+Rules:
+  DomainAndZoneTogether:
+    Assertions:
+      - Assert: !Or
+          - !And [!Equals [!Ref DomainName, ""], !Equals [!Ref HostedZoneId, ""]]
+          - !And [!Not [!Equals [!Ref DomainName, ""]], !Not [!Equals [!Ref HostedZoneId, ""]]]
+        AssertDescription: Fill in both the domain name and the hosted zone ID, or leave both empty.
+
+Conditions:
+  HasDomain: !Not [!Equals [!Ref DomainName, ""]]
+  NewGitHubProvider: !Equals [!Ref CreateGitHubProvider, "yes"]
+
+Resources:
+  # The files of the site. Nobody can open the bucket directly, only CloudFront reads it.
+  # It stays if the stack is deleted.
+  SiteBucket:
+    Type: AWS::S3::Bucket
+    DeletionPolicy: RetainExceptOnCreate
+    UpdateReplacePolicy: Retain
+    Properties:
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+      OwnershipControls:
+        Rules: [{ObjectOwnership: BucketOwnerEnforced}]
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault: {SSEAlgorithm: AES256}
+      LifecycleConfiguration:
+        Rules:
+          - Id: remove-unfinished-uploads
+            Status: Enabled
+            AbortIncompleteMultipartUpload: {DaysAfterInitiation: 7}
+
+  SiteBucketPolicy:
+    Type: AWS::S3::BucketPolicy
+    Properties:
+      Bucket: !Ref SiteBucket
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Sid: CloudFrontReads
+            Effect: Allow
+            Principal: {Service: cloudfront.amazonaws.com}
+            Action: s3:GetObject
+            Resource: !Sub "${SiteBucket.Arn}/*"
+            Condition:
+              StringEquals:
+                AWS:SourceArn: !Sub "arn:${AWS::Partition}:cloudfront::${AWS::AccountId}:distribution/${Distribution}"
+          # Without this a page that does not exist is answered with 403 and not with 404.
+          - Sid: CloudFrontSeesWhatIsMissing
+            Effect: Allow
+            Principal: {Service: cloudfront.amazonaws.com}
+            Action: s3:ListBucket
+            Resource: !GetAtt SiteBucket.Arn
+            Condition:
+              StringEquals:
+                AWS:SourceArn: !Sub "arn:${AWS::Partition}:cloudfront::${AWS::AccountId}:distribution/${Distribution}"
+          - Sid: OnlyHttps
+            Effect: Deny
+            Principal: "*"
+            Action: s3:*
+            Resource: [!GetAtt SiteBucket.Arn, !Sub "${SiteBucket.Arn}/*"]
+            Condition:
+              Bool: {aws:SecureTransport: "false"}
+
+  OriginAccess:
+    Type: AWS::CloudFront::OriginAccessControl
+    Properties:
+      OriginAccessControlConfig:
+        Name: !Sub "${AWS::StackName}-s3"
+        OriginAccessControlOriginType: s3
+        SigningBehavior: always
+        SigningProtocol: sigv4
+
+  # The pages are files such as laws/israel/2000450.html, and their addresses have no .html.
+  Addresses:
+    Type: AWS::CloudFront::Function
+    Properties:
+      Name: !Sub "${AWS::StackName}-addresses"
+      AutoPublish: true
+      FunctionConfig:
+        Comment: Page addresses, www and the old /codex-civica path
+        Runtime: cloudfront-js-2.0
+      FunctionCode: |
+        function query(q) {
+          var parts = [];
+          for (var name in q) {
+            var values = q[name].multiValue || [q[name]];
+            for (var i = 0; i < values.length; i++) {
+              parts.push(values[i].value === '' ? name : name + '=' + values[i].value);
+            }
+          }
+          return parts.length ? '?' + parts.join('&') : '';
+        }
+
+        function handler(event) {
+          var request = event.request;
+          var host = request.headers.host ? request.headers.host.value : '';
+          var uri = request.uri;
+          var path = uri;
+
+          // The site was at /codex-civica/ before it had an address of its own.
+          if (path === '/codex-civica' || path.indexOf('/codex-civica/') === 0) {
+            path = path.slice('/codex-civica'.length) || '/';
+          }
+          // One address for each page: without a slash at the end. Never "//", which leads to another site.
+          path = path.replace(/^\/+/, '/');
+          if (path.length > 1) path = path.replace(/\/+$/, '');
+
+          var www = host.indexOf('www.') === 0;
+          if (www || path !== uri) {
+            return {
+              statusCode: 301,
+              statusDescription: 'Moved Permanently',
+              headers: {location: {value: (www ? 'https://' + host.slice(4) : '') + path + query(request.querystring)}}
+            };
+          }
+
+          if (path === '/') request.uri = '/index.html';
+          else if (path.slice(path.lastIndexOf('/')).indexOf('.') < 0) request.uri = path + '.html';
+          return request;
+        }
+
+  Certificate:
+    Type: AWS::CertificateManager::Certificate
+    Condition: HasDomain
+    Properties:
+      DomainName: !Ref DomainName
+      SubjectAlternativeNames: [!Sub "www.${DomainName}"]
+      ValidationMethod: DNS
+      DomainValidationOptions:
+        - {DomainName: !Ref DomainName, HostedZoneId: !Ref HostedZoneId}
+        - {DomainName: !Sub "www.${DomainName}", HostedZoneId: !Ref HostedZoneId}
+
+  Distribution:
+    Type: AWS::CloudFront::Distribution
+    Properties:
+      DistributionConfig:
+        Enabled: true
+        Comment: Codex Civica
+        HttpVersion: http2and3
+        IPV6Enabled: true
+        PriceClass: PriceClass_100
+        DefaultRootObject: index.html
+        Aliases: !If [HasDomain, [!Ref DomainName, !Sub "www.${DomainName}"], !Ref "AWS::NoValue"]
+        ViewerCertificate: !If
+          - HasDomain
+          - AcmCertificateArn: !Ref Certificate
+            SslSupportMethod: sni-only
+            MinimumProtocolVersion: TLSv1.2_2021
+          - CloudFrontDefaultCertificate: true
+        Origins:
+          - Id: site
+            DomainName: !GetAtt SiteBucket.RegionalDomainName
+            OriginAccessControlId: !GetAtt OriginAccess.Id
+            S3OriginConfig: {OriginAccessIdentity: ""}
+        DefaultCacheBehavior:
+          TargetOriginId: site
+          ViewerProtocolPolicy: redirect-to-https
+          AllowedMethods: [GET, HEAD]
+          Compress: true
+          CachePolicyId: 658327ea-f89d-4fab-a63d-7e88639e58f6 # AWS's CachingOptimized
+          ResponseHeadersPolicyId: 67f7725c-6f97-4210-82d7-5512b31e9d03 # AWS's SecurityHeadersPolicy
+          FunctionAssociations:
+            - {EventType: viewer-request, FunctionARN: !GetAtt Addresses.FunctionMetadata.FunctionARN}
+        CustomErrorResponses:
+          - {ErrorCode: 404, ResponseCode: 404, ResponsePagePath: /404.html, ErrorCachingMinTTL: 60}
+
+  # Z2FDTNDATAQYW2 is the zone of CloudFront itself, the same for everybody.
+  DomainRecords:
+    Type: AWS::Route53::RecordSetGroup
+    Condition: HasDomain
+    Properties:
+      HostedZoneId: !Ref HostedZoneId
+      RecordSets:
+        - {Name: !Ref DomainName, Type: A, AliasTarget: {DNSName: !GetAtt Distribution.DomainName, HostedZoneId: Z2FDTNDATAQYW2}}
+        - {Name: !Ref DomainName, Type: AAAA, AliasTarget: {DNSName: !GetAtt Distribution.DomainName, HostedZoneId: Z2FDTNDATAQYW2}}
+        - {Name: !Sub "www.${DomainName}", Type: A, AliasTarget: {DNSName: !GetAtt Distribution.DomainName, HostedZoneId: Z2FDTNDATAQYW2}}
+        - {Name: !Sub "www.${DomainName}", Type: AAAA, AliasTarget: {DNSName: !GetAtt Distribution.DomainName, HostedZoneId: Z2FDTNDATAQYW2}}
+
+  # GitHub proves who it is at each publication, so no password or key is kept anywhere.
+  # Other projects may come to use the connection, so it stays if the stack is deleted.
+  GitHubProvider:
+    Type: AWS::IAM::OIDCProvider
+    Condition: NewGitHubProvider
+    DeletionPolicy: RetainExceptOnCreate
+    UpdateReplacePolicy: Retain
+    Properties:
+      Url: https://token.actions.githubusercontent.com
+      ClientIdList: [sts.amazonaws.com]
+
+  # Only the main branch of the repository, and only to change the files of the site.
+  PublishRole:
+    Type: AWS::IAM::Role
+    Properties:
+      Description: Lets GitHub Actions publish Codex Civica
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal:
+              Federated: !If
+                - NewGitHubProvider
+                - !Ref GitHubProvider
+                - !Sub "arn:${AWS::Partition}:iam::${AWS::AccountId}:oidc-provider/token.actions.githubusercontent.com"
+            Action: sts:AssumeRoleWithWebIdentity
+            Condition:
+              StringEquals:
+                token.actions.githubusercontent.com:aud: sts.amazonaws.com
+                token.actions.githubusercontent.com:sub: # the same branch, as GitHub wrote it until 2026 and since
+                  - repo:Yuvaldv/codex-civica:ref:refs/heads/main
+                  - repo:Yuvaldv@6911254/codex-civica@1232888586:ref:refs/heads/main
+      Policies:
+        - PolicyName: publish-the-site
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - {Effect: Allow, Action: s3:ListBucket, Resource: !GetAtt SiteBucket.Arn}
+              - {Effect: Allow, Action: [s3:GetObject, s3:PutObject, s3:DeleteObject], Resource: !Sub "${SiteBucket.Arn}/*"}
+              - Effect: Allow
+                Action: [cloudfront:CreateInvalidation, cloudfront:GetInvalidation]
+                Resource: !Sub "arn:${AWS::Partition}:cloudfront::${AWS::AccountId}:distribution/${Distribution}"
+
+Outputs:
+  SiteAddress:
+    Description: Where the site will be
+    Value: !If [HasDomain, !Sub "https://${DomainName}", !Sub "https://${Distribution.DomainName}"]
+  CloudFrontAddress:
+    Description: The temporary address, which always works
+    Value: !Sub "https://${Distribution.DomainName}"
+  BucketName:
+    Description: Where the files are kept
+    Value: !Ref SiteBucket
+  DistributionId:
+    Description: The CloudFront distribution
+    Value: !Ref Distribution
+  PublishRoleArn:
+    Description: What GitHub uses to publish
+    Value: !GetAtt PublishRole.Arn
