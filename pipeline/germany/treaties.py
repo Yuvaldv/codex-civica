@@ -76,7 +76,18 @@ def plain(text: str) -> str:
     return re.sub(r"[^a-zäöüß0-9]", "", text.lower()).translate({ord("l"): "i", ord("1"): "i"})  # "Anlage l" in the index
 
 
-ADVERT = re.compile(r"Format DIN A ?4|Einzelstücke können zum Preis|Einbanddecken|Voreinsendung des Betrages")
+ADVERT = re.compile(r"Format DIN A ?4|Einzelstücke können zum Preis|Einbanddecke|Voreinsendung des Betrages")
+
+
+def placed(items: list, entry: dict, issue: list[dict], page: int) -> int | None:
+    """Where an entry begins whose title differs in the index: the third notice of the index on this page is the third on the page.
+
+    Only if the index and the page have the same number of them."""
+    here = [x["id"] for x in issue if x["pdf_page"] == page]
+    starts = [i for i, x in enumerate(items) if isinstance(x, Line) and x.leaf == page and x.sheet and (x.centre or x.bold)
+              and re.match(r"(?:\w+ )?(?:Bekanntmachung|Gesetz|Verordnung|Berichtigung)\b", x.text.strip()) and len(x.text) < 90
+              and not (i and isinstance(items[i - 1], Line) and items[i - 1].leaf == page and x.top - items[i - 1].top < 1.5 * x.size)]
+    return starts[here.index(entry["id"])] if entry["id"] in here and len(starts) == len(here) else None
 
 
 def order(items: list, raw: str) -> list[str]:
@@ -84,6 +95,12 @@ def order(items: list, raw: str) -> list[str]:
     whole = plain(raw)
     lines = [x.text for x in items if isinstance(x, Line) and len(plain(x.text)) > 12 and not x.wide_gap]
     apart = [x for x in lines if plain(x) not in whole]
+    # In tables every word must be one there: lines that are no table's cut words in two.
+    known = set(re.findall(r"[^\W\d_]+", raw))
+    words = [w for x in items if not isinstance(x, Line) for w in re.findall(r"[^\W\d_]{3,}", _text(x))]
+    cut = [w for w in words if w not in known and (len(w) < 9 or plain(w) not in whole)]
+    if len(cut) > max(5, 0.06 * len(words)):
+        return [f"{len(cut)} of {len(words)} words in tables are cut: {cut[:6]}"]
     return [f"{len(apart)} of {len(lines)} lines stand otherwise in the second reading: “{apart[0][:70]}”"] if len(apart) > max(3, 0.04 * len(lines)) else []
 
 
@@ -116,10 +133,21 @@ def convert(entry: dict, issue: list[dict]) -> tuple[str, str, dict, list[str]]:
     path = RAW / f"bgbl2_{entry['year']}_{entry['number']}.pdf"
     here = issue.index(next(x for x in issue if x["id"] == ident))
     after = next((x for x in issue[here + 1:] if (x["pdf_page"] or 0) > 0), None)
+    length = pages(path)
+    if any((x["pdf_page"] or 0) > length for x in issue):  # the printed page number instead of that of the PDF
+        steps = Counter(x["page"] - x["pdf_page"] for x in issue if x["page"] and 0 < (x["pdf_page"] or 0) <= length)
+        steps = steps or Counter([min(x["page"] for x in issue if x["page"]) - 2])  # the first entry stands on the second page
+        if not steps:
+            return ident, "", {}, ["the index has wrong page numbers"]
+        issue = [{**x, "pdf_page": x["page"] - steps.most_common(1)[0][0]} if (x["pdf_page"] or 0) > length else x for x in issue]
+        issue.sort(key=lambda x: (x["pdf_page"] or 0, int(x["id"].rsplit("-", 1)[1])))
+        entry = next(x for x in issue if x["id"] == ident)
+        here = issue.index(entry)
+        after = next((x for x in issue[here + 1:] if (x["pdf_page"] or 0) > 0), None)
     first = entry["pdf_page"]
     # The number of pages in the index is wrong where a supplement follows, so the last entry goes to the end of the issue.
-    last = after["pdf_page"] if after else pages(path)
-    if last - first > 160:
+    last = after["pdf_page"] if after else length
+    if last - first > 400:
         return ident, "", {}, [f"{last - first + 1} pages: not tried"]
     reader = Reader(str(path), first, last, FRAME, columns=True)
     if reader.scanned:
@@ -135,9 +163,15 @@ def convert(entry: dict, issue: list[dict]) -> tuple[str, str, dict, list[str]]:
             if at is None:
                 break
     if begin is None:
+        begin = placed(reader.items, entry, issue, first)
+    if begin is None:
+        if "Anlageband zum" in pdf_text(path, "-l", "1")[:400]:
+            return ident, "", {}, ["the source has only the supplement of this issue, not the issue"]
         return ident, "", {}, [f"the beginning was not found on PDF page {first}"]
     end = find(reader.items, after["title"], begin + 1) if after else None
     if after and end is None:
+        end = placed(reader.items, after, issue, last)
+    if after and (end is None or end <= begin):
         return ident, "", {}, [f"the end was not found: “{after['title'][:60]}” on PDF page {last}"]
     raw = pdf_text(path, "-raw", "-f", str(first), "-l", str(last))
     whole = letters("".join(_text(x) for x in reader.items) + "".join(reader.dropped))
@@ -145,11 +179,14 @@ def convert(entry: dict, issue: list[dict]) -> tuple[str, str, dict, list[str]]:
     if "\ufffd" in whole:  # letters that the PDF does not name, as a rule in the other language
         common = re.compile(r"[A-Za-z0-9ÄÖÜäöüß§]")
         whole, printed = (Counter({k: n for k, n in c.items() if common.match(k)}) for c in (whole, printed))
-    if not printed - whole and set(whole - printed) == {"€"}:  # pdftotext leaves this sign out in some fonts
+    if not printed - whole and set(whole - printed) <= {"€", "„"} and whole != printed:  # pdftotext leaves these signs out in some fonts
         printed = whole
     if whole != printed:
         errors.append(f"letters lost {dict((printed - whole).most_common(8))}, added {dict((whole - printed).most_common(8))}")
     reader.items = reader.items[begin:end]
+    leaf = [x for x in reader.items if getattr(x, "leaf", 0) == length]
+    if not after and any(ADVERT.search(_text(x)) for x in leaf) and not any(re.match(r"\s*(?:Artikel|Geschehen|§|Für die|Im Auftrag)", _text(x)) for x in leaf):
+        reader.items = [x for x in reader.items if getattr(x, "leaf", 0) != length]  # the last page has only advertisements of the publisher
     if not after and (adverts := next((i for i, x in enumerate(reader.items) if ADVERT.search(_text(x))), None)):
         errors.append(f"an advertisement of the publisher: “{_text(reader.items[adverts])[:60]}”")
     errors += order(reader.items, raw)

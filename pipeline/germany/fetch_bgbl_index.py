@@ -21,8 +21,16 @@ def main() -> int:
     state = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {"page": 0, "titles": {}}
     while True:
         page = state["page"] + 1
-        with urllib.request.urlopen(urllib.request.Request(URL.format(page), headers={"User-Agent": "Mozilla/5.0"}), timeout=60) as r:
-            text = r.read().decode("utf-8")
+        for attempt in range(5):
+            try:
+                with urllib.request.urlopen(urllib.request.Request(URL.format(page), headers={"User-Agent": "Mozilla/5.0"}), timeout=60) as r:
+                    text = r.read().decode("utf-8")
+                break
+            except OSError as error:
+                print(page, repr(error), flush=True)
+                if attempt == 4:
+                    return 1
+                time.sleep(60 * (attempt + 1))
         found = {}
         for number, label in re.findall(r'<a[^>]*href="[^"]*bgbl/2/(\d{4}/\d+)/[^"]*"[^>]*>([\s\S]*?)</a>', text):
             title = " ".join(html.unescape(re.sub(r"<[^>]*>", " ", label)).split())

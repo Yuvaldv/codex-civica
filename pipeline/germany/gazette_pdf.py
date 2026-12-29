@@ -113,6 +113,28 @@ def _join(a: list[Run], b: list[Run], space: str = " ") -> list[Run]:
     return a + b
 
 
+def _is_frame(page, table) -> bool:
+    """Lines around columns or notices: they cut words, or are a few big boxes on a page with hardly any ruled line."""
+    cells = [c for c in table.cells if c]
+    if len(cells) > 20:
+        return False
+    return _cuts_words(page, table) or (len(cells) <= 9 and len(page.lines) <= 2 and any(sum(_within(k, c) for k in page.chars) > 500 for c in cells))
+
+
+def _cuts_words(page, table) -> bool:
+    """Whether the lines run through words: then they stand around columns or notices, and are no table's."""
+    x0, top, x1, bottom = table.bbox
+    chars = sorted((c for c in page.chars if c.get("upright", True) and x0 <= c["x0"] <= x1 and top <= c["top"] <= bottom), key=lambda c: (round(c["bottom"]), c["x0"]))
+    cells = [c for c in table.cells if c]
+    where = lambda c: next((i for i, cell in enumerate(cells) if _within(c, cell)), None)
+    cut = 0
+    for a, b in zip(chars, chars[1:]):
+        if (a["text"].isalpha() and b["text"].isalpha() and abs(a["bottom"] - b["bottom"]) < 1 and -1 < b["x0"] - a["x1"] < 0.08 * a["size"]
+                and any(a["x0"] < edge < b["x1"] for cell in cells for edge in (cell[0], cell[2])) and where(a) != where(b)):
+            cut += 1
+    return cut > 2
+
+
 def _within(char, box) -> bool:
     x, y = (char["x0"] + char["x1"]) / 2, (char["top"] + char["bottom"]) / 2
     return box[0] <= x < box[2] and box[1] <= y < box[3]
@@ -292,7 +314,8 @@ class Reader:
                   # Lines around the page, its columns or two notices on it are no table.
                   and not (self.columns and re.search(r"^\s*(?:Bekanntmachung|Gesetz|Verordnung|Berichtigung)\s*$", page.crop(t.bbox, strict=False).extract_text(), re.M))
                   and not (self.columns and len([c for c in t.cells if c]) <= 4 and t.bbox[2] - t.bbox[0] > 400 and any(c[3] - c[1] > 130 for c in t.cells if c))
-                  and not (self.columns and any(c[3] - c[1] > 0.3 * page.height and c[2] - c[0] > 0.3 * page.width for c in t.cells if c))]
+                  and not (self.columns and any(c[3] - c[1] > 0.28 * page.height for c in t.cells if c))
+                  and not (self.columns and _is_frame(page, t))]
         cells = [c for t in tables for c in _cells(t)]
         chars = [c for c in page.chars if c.get("upright", True)]
         turned = "".join(c["text"] for c in page.chars if not c.get("upright", True))
@@ -445,6 +468,8 @@ class Reader:
                 for x in part:
                     x.page = zone
                 found += [(top + column * 0.01 + k * 0.0001, x) for k, x in enumerate(part)]
+        for _, item in found:
+            item.leaf = number
         self.items += [item for _, item in sorted(found, key=lambda f: f[0])]
 
     def only_german(self) -> None:
