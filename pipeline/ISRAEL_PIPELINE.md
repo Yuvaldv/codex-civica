@@ -158,7 +158,7 @@ A slip that a person has checked against the official file is mended through `da
 
 Regulations are compared with their booklets in the same way (`crosscheck_regulations.py`, ~7 minutes; it needs the texts of
 the booklets in `data/raw/israel/gazette/text` and writes `data/crosscheck/israel-regulations.json`: publications, those
-without a readable text, open places). The hidden text of 423 booklets was missing or unreadable; they were read with Google Vision (`data/ocr/israel/gazette` on the branch `ocr`). Their pages never say "נמצא הבדל": the hidden text of a scanned booklet is often itself
+without a readable text, open places). The hidden text of 423 booklets was missing or unreadable; they were read with Google Vision (`data/ocr/israel/gazette` on the branch `ocr`). Vision errs too: compare a finding with the image of the page. The list of dangerous materials (335081) is too long for the comparison and is left out. Their pages never say "נמצא הבדל": the hidden text of a scanned booklet is often itself
 wrong. Of twelve numbers that differed inside the very same sentence, the printed page agreed with ours in eleven.
 A slip of ours that was read in its sentence and confirmed by the booklet goes into `data/corrections/israel-regulations.json`,
 in the form of `israel.json`; `regulations.py` applies it before it reads the text.
