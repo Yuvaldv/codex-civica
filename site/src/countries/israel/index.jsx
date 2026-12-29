@@ -71,7 +71,7 @@ export default {
           <If name="temporaryOnly"><LawBadge law={{temporary: true}} /></If>
           <If name="missing"><MissingBadge /></If>
         </Bubbles>
-        <If name="repealed"><EndedNotice kind="repealed" note={mark('endedNote')} /></If>
+        <If name="repealed"><EndedNotice kind="repealed" text="לפי הרשימה של משרד הפנים, חוק העזר הזה בוטל." note={mark('endedNote')} /></If>
         <BylawOf authority={mark('authority')} authorityQuery={mark('authorityQuery')} authorityType={mark('authorityType')} district={mark('district')} asOf={mark('updatedOn')}
           unchecked={<If name="unchecked"> לא נבדק אם הוא בתוקף היום.</If>} />
       </>

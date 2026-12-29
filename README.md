@@ -20,7 +20,7 @@ It is an independent project by [JustSocial](https://justsocial.io), not an offi
 
 | Country | Status | What is there |
 |---|---|---|
-| Israel | Published | About 1,070 laws, 4,900 regulations and orders, 6,100 municipal bylaws, extension orders and treaties |
+| Israel | Published | About 1,070 laws, 4,900 regulations and orders, 6,200 municipal bylaws, 60 extension orders and 800 treaties |
 | United Kingdom | Draft: not in the menu, not indexed by search engines | A first batch of Acts |
 | More countries | Planned | |
 

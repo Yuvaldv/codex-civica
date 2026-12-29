@@ -47,13 +47,13 @@ export function NotYetNotice({from, partly}) {
 
 export const EndedBadge = ({label}) => <Badge ended>{label}</Badge>;
 
-/** kind: 'repealed' or 'expired', on the day `on` if it is known. */
-export function EndedNotice({kind, on, note}) {
+/** kind: 'repealed' or 'expired', on the day `on` if it is known. `text`: other words than those of the country. */
+export function EndedNotice({kind, on, note, text}) {
   const country = useCountry();
   const {notices} = useWords();
   return (
     <Notice ended title={notices[`${kind}Title`]}>
-      {on ? say(notices.expiredOn, {day: formatDay(on, country)}) : notices[kind]}{note && ` ${note}`}
+      {on ? say(notices.expiredOn, {day: formatDay(on, country)}) : text ?? notices[kind]}{note && ` ${note}`}
     </Notice>
   );
 }
