@@ -172,9 +172,12 @@ function describeLaw(frontMatter, content) {
 // The search of the official gazette. It also finds numbers that contain the one asked for, so 29 finds
 // 12529 as well; the years around the publication leave only the right booklet.
 const GAZETTE = 'https://www.gov.il/he/departments/dynamiccollectors/gazette-official?skip=0';
+const GAZETTE_FILES = 'https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/';
 function gazetteUrl({gazette_booklet: booklet, publication_date: published}) {
   if (!booklet) return GAZETTE;
   const year = new Date(published).getUTCFullYear();
+  const [listed, file] = json('data/gazette/booklets.json')[3]?.[booklet] ?? []; // pipeline/israel/gazette.py
+  if (Math.abs(listed - year) <= 1) return GAZETTE_FILES + file;
   return `${GAZETTE}&FolderType=3&BookletNum=${booklet}&PublishDate_from=${year - 1}-01-01&PublishDate_to=${year + 1}-12-31`;
 }
 
