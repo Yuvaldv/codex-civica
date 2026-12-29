@@ -25,7 +25,7 @@ The display settings you choose in the accessibility menu are kept in your brows
 
 ## Hosting
 
-This site is hosted on GitHub Pages. Requests to load the site pass through GitHub's infrastructure, which may log standard web request data (such as IP address, browser type, and request time) as part of its own hosting operations. That processing is governed by [GitHub's Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement), not by us.
+This site is hosted on Amazon Web Services (AWS). Requests to load the site pass through AWS's infrastructure, which processes standard web request data (such as IP address, browser type, and request time) in order to deliver the pages. That processing is governed by the [AWS Privacy Notice](https://aws.amazon.com/privacy/). Links to the site's former address, on GitHub Pages, pass through GitHub first and are governed by [GitHub's Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 ## Third-party links
 
