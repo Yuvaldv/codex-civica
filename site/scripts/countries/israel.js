@@ -116,7 +116,7 @@ function describeBylaw(frontMatter) {
 }
 
 // The ministry's list names no force either, but it marks the orders that were cancelled.
-function describeExtensionOrder({title: name, year: signed, subjects, repealed}) {
+function describeExtensionOrder({title: name, year: signed, subjects, repealed, recognised}) {
   return {
     name,
     type: 'extension-order',
@@ -124,6 +124,7 @@ function describeExtensionOrder({title: name, year: signed, subjects, repealed})
     year: signed || null,
     category: subjects.join(' · '),
     subjects,
+    recognised: Boolean(recognised),
     ended: repealed ? {kind: 'repealed', label: 'בוטל', on: null, note: null} : null,
     description: shorten(`${name}: הטקסט המלא של צו ההרחבה לפי חוק הסכמים קיבוציים, לקריאה חינם ב-Codex Civica.`),
   };
@@ -132,7 +133,7 @@ function describeExtensionOrder({title: name, year: signed, subjects, repealed})
 const hebrewDay = value => value && new Date(value).toLocaleDateString('he-IL', {timeZone: 'UTC'});
 
 // The dates, the subject and the party are those of the ministry's index, where it has them.
-function describeTreaty({title: name, year, number, subject, party, signed, in_force: inForce}) {
+function describeTreaty({title: name, year, number, subject, party, signed, in_force: inForce, recognised}) {
   return {
     name,
     type: 'treaty',
@@ -141,6 +142,7 @@ function describeTreaty({title: name, year, number, subject, party, signed, in_f
     number: number || null,
     subject: subject || null,
     party: party || null,
+    recognised: Boolean(recognised),
     category: subject || null,
     signedDay: hebrewDay(signed) || null,
     inForceDay: hebrewDay(inForce) || null,

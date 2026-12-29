@@ -1,5 +1,7 @@
 # Pipeline runtime output (never commit)
 data/raw/
+# What Google Vision read; kept on the branch "ocr" (see pipeline/ISRAEL_PIPELINE.md)
+data/ocr/
 *.pdf
 
 # Python

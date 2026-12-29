@@ -5,7 +5,7 @@ import {Bubble, Bubbles} from '../../components/LawPage';
 import {If, mark} from '../../components/mould';
 import {CrossCheck, CrossCheckBubble, NotCompared, SourceRemarks} from './CrossCheck';
 import {ConsolidatedAttribution, FileAttribution, MinistryAttribution, OriginalTextWarning, OriginalWarning, PendingAmendments, WikisourceAttribution} from './Notices';
-import {BylawOf, EnabledBy, ExtensionOrder, RegulationsOfLaw, Treaty} from './Regulations';
+import {BylawOf, EnabledBy, ExtensionOrder, Recognised, RegulationsOfLaw, Treaty} from './Regulations';
 
 // What stands around the text on the pages of Israel; see ../pages.jsx.
 export default {
@@ -85,8 +85,10 @@ export default {
           <If name="year"><Bubble>{mark('year')}</Bubble></If>
           <Bubble>{mark('category')}</Bubble>
           <If name="ended"><EndedBadge label={mark('endedLabel')} /></If>
+          <If name="recognised"><Bubble>זוהה אוטומטית</Bubble></If>
         </Bubbles>
         <ExtensionOrder />
+        <If name="recognised"><Recognised sourceUrl={mark('sourceUrl')} /></If>
       </>
     ),
     Bottom: () => <FileAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} />,
@@ -99,11 +101,13 @@ export default {
           <If name="year"><Bubble>{mark('year')}</Bubble></If>
           <If name="party"><Bubble>{mark('party')}</Bubble></If>
           <If name="subject"><Bubble>{mark('subject')}</Bubble></If>
+          <If name="recognised"><Bubble>זוהה אוטומטית</Bubble></If>
         </Bubbles>
         <Treaty
           signed={<If name="signedDay"> נחתם ביום {mark('signedDay')}.</If>}
           inForce={<If name="inForceDay"> נכנס לתוקף לגבי ישראל ביום {mark('inForceDay')}, לפי האינדקס של משרד המשפטים.</If>}
         />
+        <If name="recognised"><Recognised sourceUrl={mark('sourceUrl')} /></If>
       </>
     ),
     Bottom: () => (

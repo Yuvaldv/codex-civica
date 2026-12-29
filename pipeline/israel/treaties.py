@@ -6,7 +6,8 @@
 
 The collection is the Ministry of Justice's, on gov.il. The official files hold the treaty in Hebrew and
 in English side by side; the page has the Hebrew text as it is, and links to the file. Most files are scans:
-those are listed with a link and no text. Subject, party and dates come from the collection's own index.
+their text comes from Google Vision (`scan.py`, `scanned.py`) and the page says so; where something speaks against
+what was read, there is a link and no text. Subject, party and dates come from the collection's own index.
 Needs pdfplumber, poppler and LibreOffice (for the files in the old .doc format).
 """
 from __future__ import annotations
@@ -26,6 +27,7 @@ from collections import Counter
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from dataclasses import dataclass, field
 from functools import partial
+from multiprocessing import get_context
 from pathlib import Path
 
 import pdfplumber
@@ -35,7 +37,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from common.frontmatter import quote, render_frontmatter  # noqa: E402
 from common.law_markdown import render_body  # noqa: E402
 from common.law_model import Law, Node, Run, Source  # noqa: E402
-from israel import pdf_text  # noqa: E402
+from israel import pdf_text, scanned  # noqa: E402
 from israel.extension_orders import LABELS, NOTES, Reader, plain  # noqa: E402
 from israel.pdf_text import GAP, SUP, Unsupported, lines_of, logical  # noqa: E402
 from israel.web import USER_AGENT, get_json  # noqa: E402
@@ -650,20 +652,37 @@ def describe(entry: dict, rows: dict[int, list[dict]]) -> dict:
     }
 
 
-def frontmatter(t: dict) -> str:
+def frontmatter(t: dict, recognised: bool = False) -> str:
     lines = [f"title: {quote(t['title'])}", "hide_table_of_contents: true"]
     lines += [f"{k}: {t[k]}" for k in ("number", "year", "signed", "in_force") if t[k]]
     lines += [f"{k}: {quote(t[k])}" for k in ("subject", "party") if t[k]]
     lines += [f"source_name: {quote('משרד המשפטים, מאגר כתבי אמנה, gov.il')}", f"source_url: {quote(t['files'][0])}",
-              "generated_by: pipeline/israel/treaties.py"]
+              *([scanned.MARK] if recognised else []), "generated_by: pipeline/israel/treaties.py"]
     return render_frontmatter(lines)
+
+
+def convert_scan(t: dict) -> tuple[str, str]:
+    if len(t["files"]) > 1:
+        return "", "in several files"
+    if not (pages := scanned.read("treaties", f"{t['id']}__0")):
+        return "", "scan"
+    law = Law("x", "israel", "he", t["title"], "as_enacted", Source("", "", "", "", "", ""))
+
+    def render(items: list[Para]) -> str:
+        law.body = build([split_mark(p) for p in items])
+        return render_body(law, LABELS, lambda run: None)
+
+    try:
+        return frontmatter(t, recognised=True) + scanned.body_of(pages, Para, render), ""
+    except Unsupported as e:
+        return "", f"scan: {e}"
 
 
 def convert_one(t: dict) -> tuple[str, str]:
     """(page, reason there is none)"""
     files = sorted((CACHE_DIR / "files").glob(f"{t['id']}__*"))
     if len(files) != len(t["files"]):
-        return "", "scan"
+        return convert_scan(t)
     if len(files) > 1:
         return "", "in several files"
     try:
@@ -683,8 +702,9 @@ def main() -> int:
     entries = json.loads((CACHE_DIR / "list.json").read_text(encoding="utf-8"))
     rows = index(CACHE_DIR / "files" / f"{INDEX}__0.pdf")
     listed = [describe(e, rows) for e in entries if e["Data"].get("file") and e["UrlName"] != INDEX and "ימת מונחים" not in e["Data"]["nameamana"]]
-    with ProcessPoolExecutor() as pool:
-        results = list(pool.map(convert_one, listed))
+    scanned.vocabulary()  # once, for all the processes
+    with ProcessPoolExecutor(mp_context=get_context("fork")) as pool:
+        results = list(pool.map(convert_one, listed, chunksize=4))
     pages = {t["id"]: page for t, (page, _) in zip(listed, results) if page}
     others = [t for t in listed if t["id"] not in pages]
     if not args.dry_run:
@@ -696,10 +716,12 @@ def main() -> int:
             (PAGES_DIR / f"{i}.md").write_text(page, encoding="utf-8")
         (PAGES_DIR / "without-text.json").write_text(json.dumps(others, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     for t, (_, reason) in zip(listed, results):
-        if reason and reason != "scan":
+        if reason and not reason.startswith("scan"):
             print(f"FAIL  {t['id']}  {t['title'][:90]}\n        {reason[:200]}")
-    print(f"{len(listed)} listed, {len(pages)} converted, {sum(r == 'scan' for _, r in results)} scans, "
+    print(f"{len(listed)} listed, {len(pages)} converted, {sum(scanned.MARK in p[:3000] for p in pages.values())} of them from scans, "
           f"{sum(bool(t['subject']) for t in listed)} found in the index")
+    for reason, n in Counter(re.sub(r"[\d.]+%?", "…", r) for _, r in results if r.startswith("scan")).most_common():
+        print(f"  {n:5} {reason}")
     return 0
 
 

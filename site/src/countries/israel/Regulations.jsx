@@ -45,6 +45,16 @@ export function ExtensionOrder() {
   );
 }
 
+// The text was read by a machine from a scan.
+export function Recognised({sourceUrl}) {
+  return (
+    <div className={styles.recognised} role="note" dir="rtl">
+      <strong>זוהה אוטומטית.</strong> הטקסט נקרא במחשב מתוך סריקה, וייתכנו בו טעויות, בעיקר במספרים, בשמות ובטבלאות.
+      {' '}לפני שמסתמכים עליו יש להשוות ל<a href={sourceUrl}>קובץ המקורי</a>.
+    </div>
+  );
+}
+
 export function Treaty({signed, inForce}) {
   return (
     <div className={styles.enabledBy} role="note" dir="rtl">
