@@ -393,6 +393,14 @@
       "checked": "2026-12-29"
     }
   ],
+  "317941": [
+    {
+      "find": "{|\n! !! אזורי נסיעה !! כרטיס",
+      "replace": "{|\n! אזורי נסיעה !! כרטיס",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/gRgDbpbTd5Bm~7BgimFx213wZEHZVZWhLlOeQ8xm~XU=",
+      "checked": "2026-12-29"
+    }
+  ],
   "321008": [
     {
       "find": "חלקיקית חמסוגלת לייצר",
@@ -460,6 +468,14 @@
       "find": "התש״ל–1970]] (הלן בתקנה",
       "replace": "התש״ל–1970]] (להלן בתקנה",
       "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/8OfazOM9J2n~VjyzV5AWsJMglY0gc+Lm0kuurSFii10=",
+      "checked": "2026-12-29"
+    }
+  ],
+  "335081": [
+    {
+      "find": "טריס(2((</s>'<s>))-מתוקסי",
+      "replace": "טריס(2'-מתוקסי",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/bOhpX3zmr6Zqjtl1VX8WJggq3BCkAzQJHypLDudhNUI=",
       "checked": "2026-12-29"
     }
   ],
@@ -1091,6 +1107,14 @@
       "checked": "2026-12-29"
     }
   ],
+  "401565": [
+    {
+      "find": "| סכום בשקלים חדשים\n! שם !! כתובת",
+      "replace": "| סכום בשקלים חדשים\n|-\n! שם !! כתובת",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/RATI4pBLty7qGIwDdx4vQ76xgLtvef8GWsh+T2ihhU0=",
+      "checked": "2026-12-29"
+    }
+  ],
   "403599": [
     {
       "find": "קרינת רנטנן ובלבד",
@@ -1310,6 +1334,14 @@
       "find": "- בקשה לבכתב להשלמת",
       "replace": "- בקשה בכתב להשלמת",
       "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/eoe4vDYzpfM5D9J9SFlkgoIw6e~vGHcjHuVEyzgZXxo=",
+      "checked": "2026-12-29"
+    }
+  ],
+  "460976": [
+    {
+      "find": "<מאגר תקן 2136733 קוד a163Y00000DuVxhQAF>",
+      "replace": "<מאגר תקן 2136733 קוד a163Y00000DuVxhQAF>\n\n<מקור> ((ק\"ת תשע\"ב, 258|תקנות למניעת מפגעי אסבסט ואבק מזיק (הפחתה של סכום עיצום כספי ופריסת תשלומים)|7058)).",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/DzPczTmtrnGUHE0weL5DGzkJvYK~XBIA+CWm51FxtkY=",
       "checked": "2026-12-29"
     }
   ],

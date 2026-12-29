@@ -20,6 +20,9 @@ def _source_words(content: str) -> Counter:
     t = _FIX_LABEL.sub(" ", t)
     # In a formula "((" is not a note.
     t = re.sub("\u2066[^\u2069\n]*\u2069", lambda m: re.sub(r"[()]", " ", m[0]), t)
+    # Nor in the name of a chemical in a table, where the two sides do not match: 2-((אתוקסי((1-מתיל)-אמינו)
+    t = re.sub(r"(?m)^\|.*", lambda line: re.sub(r"[^|{}]+", lambda m: re.sub(r"[()]", " ", m[0])
+               if m[0].count("((") != m[0].count("))") else m[0], line[0]), t)
     t = re.sub(r"</?(?:s|sub|sup)>|<עוגן[^<>]*>|\(\(|\)\)|'{2,3}", "", t)
     t = re.sub(r"</?(?:עוגן|[a-zA-Z]+)(?:[\s:][^<>]*|/)?>", " ", t)  # not "10<t≤25"
     t = re.sub(r"\{\|.*", " ", t)  # table attributes

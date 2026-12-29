@@ -21,14 +21,15 @@ from israel import convert as laws  # noqa: E402
 
 TEXTS = laws.ROOT / "data" / "missing" / "laws"
 FILES = laws.ROOT / "data" / "missing" / "israel-laws.json"
-SCANNED = {"2000254", "2000256", "2000258", "2000822", "2001420"}  # the others are files with text
+SCANNED = {"2000254", "2000256", "2000258", "2000822", "2001420", "2000863", "2001275"}  # the others are files with text
 
 
 def page(law_id: str, body: str, publications: list[dict]) -> str:
     name = laws.in_force()[law_id]["name"]
+    gazette = "בעתון הרשמי" if laws.in_force()[law_id]["published"] < "1948" else "בספר החוקים"
     original = next(p for p in publications if p["original"] and p["files"])
     front = laws.new_frontmatter(law_id).strip().strip("-").strip("\n").split("\n")
-    front += ["description: " + quote(f"{name}: הנוסח המקורי כפי שפורסם בספר החוקים, לקריאה חינם ב-Codex Civica."),
+    front += ["description: " + quote(f"{name}: הנוסח המקורי כפי שפורסם {gazette}, לקריאה חינם ב-Codex Civica."),
               "text_version: as_enacted", f"source_url: {quote(original['files'][0])}",
               *["scanned: true"] * (law_id in SCANNED), "generated_by: pipeline/israel/original_laws.py"]
     if amendments := [p for p in publications if not p["original"]]:

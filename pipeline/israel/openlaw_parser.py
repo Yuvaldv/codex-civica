@@ -329,7 +329,8 @@ def _parse_table(lines: list[str]) -> Node:
         node.rows.append([_cell(_CELL_ATTRS.sub("", c).strip(), nested) for c in cells])
         if header and node.header_rows == len(node.rows) - 1:
             node.header_rows += 1
-    if node.spans:
+    ragged = not node.header_rows and all(down == 1 for *_, down in node.spans)
+    if node.spans and not ragged:  # rows that only end at different places move no value
         for span in node.spans:  # as in HTML, a cell cannot reach below its table
             span[3] = min(span[3], len(node.rows) - span[0])
         _check_grid(node)
@@ -346,7 +347,12 @@ def _check_grid(node: Node) -> None:
             for k in range(r, r + rows):
                 widths[k] += cols
     usual = max(set(widths), key=widths.count)
+    if node.header_rows and node.header_rows < len(widths) and all(not c for w, row in zip(widths, node.rows) if w > widths[node.header_rows - 1] for c in row[-1:]):
+        usual = widths[node.header_rows - 1]
     for r, row in enumerate(node.rows):
+        while widths[r] > usual and row and not row[-1] and (r, len(row) - 1) not in spans:  # blank, and beyond the table
+            row.pop()
+            widths[r] -= 1
         # HTML shows cells missing at the end of a row as blank. A last cell that reaches too far
         # moves nothing either, but over a heading it would leave the columns below it unclear.
         excess = widths[r] - usual
@@ -549,6 +555,8 @@ def parse_blocks(text: str) -> list[Node]:
                 b.child(*_provision(*inline))
         elif m := re.match(r"(:+-?)(.*)", line):
             b.child(*_provision(m.group(1), m.group(2)))
+        elif m := re.match(r"\*\s+(.+)", line):  # an item of a list in a form
+            b.child(*_provision(":", "• " + m.group(1)))
         elif line[0] in "|!*#;<{" and not line.startswith("{{"):
             raise Unsupported(f"line: {line[:60]}")
         else:

@@ -30,14 +30,8 @@ GAZETTE_PAGE = "https://www.gov.il/he/departments/official_gazette"  # gives a t
 KNESSET = ("הכנסת", "feedback@knesset.gov.il")  # its report under the Freedom of Information Law, 2025
 INTERIOR = ("פניות הציבור, משרד הפנים", "pniotzibur@moin.gov.il")  # gov.il/he/departments/Units/1-dovrut
 
-# Legislation that the source has and the converter refuses: Wikisource page id -> what is wrong there.
-_TABLE = "במקור יש טבלה ששורותיה אינן באותו אורך, ולא ברור איזה תא שייך לאיזו עמודה."
-_LIST = "במקור יש טופס עם רשימה שהממיר שלנו עדיין אינו קורא."
-REGULATIONS = {
-    "358606": _TABLE, "317941": _TABLE, "1708594": _TABLE, "401565": _TABLE, "1705069": _LIST, "379996": _LIST,
-    "335081": "במקור יש סימון שגוי של טקסט מחוק, ולא ברור מה בדיוק נמחק.",
-    "460976": "במקור חסר ציון הפרסום הרשמי.",
-}
+# Legislation that the source has and the converter refuses: Wikisource page id -> what is wrong there. None now.
+REGULATIONS: dict[str, str] = {}
 
 
 def is_missing(page: Path) -> bool:
