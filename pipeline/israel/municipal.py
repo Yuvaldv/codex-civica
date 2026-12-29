@@ -37,6 +37,7 @@ from israel.web import USER_AGENT, get_json  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 PAGES_DIR = ROOT / "municipal" / "israel"
+FROM_GAZETTE = json.loads((ROOT / "data" / "missing" / "municipal.json").read_text(encoding="utf-8"))  # see municipal_gazette.py
 CACHE_DIR = ROOT / "data" / "raw" / "israel" / "municipal"
 BY_HAND = ROOT / "data" / "missing" / "bylaws"  # files that the archive lacks, downloaded from the ministry's site
 ARCHIVE = "https://www.over.org.il/api"
@@ -239,7 +240,7 @@ def main() -> int:
         for i, page in pages.items():
             (PAGES_DIR / f"{i}.md").write_text(page, encoding="utf-8")
         for old in PAGES_DIR.glob("[0-9]*.md"):  # repealed since, or no longer convertible
-            if old.stem not in pages:
+            if old.stem not in pages and old.stem not in FROM_GAZETTE:
                 old.unlink()
     names = {r["מזהה מסמך"]: r["שם חוק"] for r in rows}
     for i, _, reason in results:

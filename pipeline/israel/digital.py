@@ -21,7 +21,9 @@ import pdfplumber
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from israel import booklet  # noqa: E402
+from israel import booklet, glyphs  # noqa: E402
+
+glyphs.use()
 
 UNKNOWN = "�"  # a digit that the file does not name; to be read from the image
 SCALE = 2306 / 481.89  # the size of a page as Vision gave it
@@ -84,7 +86,8 @@ def _add_words(r: dict, words: list, swap: bool) -> None:
         if run[0].get("note"):
             s = f"<sup>{s}</sup>"
         x0, x1 = min(c["x0"] for c in run), max(c["x1"] for c in run)
-        words.append([s, x0 * SCALE, (r["y"] - height) * SCALE, x1 * SCALE, r["y"] * SCALE, 100 if "Bold" in run[0]["fontname"] or run[0]["size"] > 11.4 else 99, "", 0])
+        words.append([s, x0 * SCALE, (r["y"] - height) * SCALE, x1 * SCALE, r["y"] * SCALE, 100 if "Bold" in run[0]["fontname"] or run[0]["size"] > 11.4 else 99, "",
+                      0 if run[0].get("note") else statistics.median(c["size"] for c in run)])
         run.clear()
 
     for c in sorted(r["chars"], key=lambda c: -(c["x0"] + c["x1"])):
@@ -127,7 +130,8 @@ def page(pdf_page) -> dict:
     words = []
     for r in lines:
         if statistics.median([c["size"] for c in r["chars"] if inside(c)] or [0]) > 9.5:  # a title of the other copy
-            r["chars"] = [c for c in r["chars"] if not inside(c) or c["size"] > 9.2 or c.get("note")]
+            within = lambda c: left + 1 < (c["x0"] + c["x1"]) / 2 < right - 1  # noqa: E731  (a title in the margin comes close)
+            r["chars"] = [c for c in r["chars"] if not within(c) or c["size"] > 9.2 or c.get("note")]
         _add_words(r, words, swap)
     return {"column": (left * SCALE, right * SCALE), "w": pdf_page.width * SCALE, "h": pdf_page.height * SCALE, "words": words}
 
@@ -138,35 +142,58 @@ def pages(file: str | Path) -> list[dict]:
 
 
 _SECTION = re.compile(r'"?(\d{1,3}(?: ?[א-ת�]{1,2}\d?)?)\. ?(?=[(א-ת"])')
+_LOOSE = re.compile(r"(\d ?\d{0,2})(?:\. ?| (?=[א-ת])|(?=\([א-ת]\)))(?=[(א-ת\"])")
 _MARK = booklet._MARK
 _SIGNED = re.compile(r"(?:<sup>.{1,3}</sup> ?)?(?:בנימין נתניהו|אהוד אולמרט|אריאל שרון|נפתלי בנט|יאיר לפיד)")
-_RUNNING = re.compile(r"ספר ה?חוקים –? ?\d{4}|^\d{3,4}$|ISSN|הודפס במדפיס|^_{5,}")
+_RUNNING = re.compile(r"ק\"ת[-– ]{1,2}חש\"?ם \d+, |ספר ה?חוקים –? ?\d{4}|^\d{3,4}$|^(?!.*[;,] ?$).{0,60}\d{1,2}\.\d{1,2}\.(?:19|20)\d\d(?: \d{1,4})?$|דוקסנטר|מחלקת רשומות|ISSN|הודפס במדפיס|^_{5,}")
 
 
 def paragraphs(pages: list[dict]) -> list[dict]:
     """{page, indent, text, section, title}: `section` is the number of the section that begins here."""
     out: list[dict] = []
+    number = 0  # of the last section
     for n, p in enumerate(pages, 1):
         left, right = p["column"]
         titles: list[tuple[float, str]] = []
         body = []
-        for r in booklet.lines(p):
-            margin = [w for w in r["w"] if (w[1] + w[3]) / 2 > right or w[3] < left - 8]
-            inside = [w for w in r["w"] if w not in margin]
+        usual = statistics.median([w[7] for w in p["words"] if w[7] and left < (w[1] + w[3]) / 2 < right for _ in w[0]] or [0])
+        rows = booklet.lines(p)
+        small = lambda w: 0 < w[7] < 0.88 * usual  # noqa: E731
+        within = lambda r: [w for w in r["w"] if left < (w[1] + w[3]) / 2 < right]  # noqa: E731
+        # The footnotes are the lines in small letters at the end of the page.
+        foot = 9e9
+        for r in reversed(rows):
+            if not within(r) or _RUNNING.search(booklet.clean(r["w"])):
+                continue
+            if not any(small(w) for w in within(r)) or sum(small(w) for w in within(r)) < 0.5 * sum(w[7] > 0 for w in within(r)):
+                break
+            foot = r["y"]
+        for r in rows:
+            margin = [w for w in r["w"] if not left < (w[1] + w[3]) / 2 < right]
+            # small letters above the footnotes are what is left of another copy of the page
+            inside = [w for w in within(r) if not small(w)]
             if margin:
                 titles.append((r["y"], booklet.clean(margin)))
-            if inside:
-                body.append({"page": n, "y": r["y"], "indent": round(right - inside[0][3]), "end": round(inside[-1][1] - left), "text": booklet.clean(inside),
+            if inside and r["y"] < foot - 1:
+                text = booklet.clean(inside)
+                if body and re.fullmatch(r"\d{1,3}\.?", text) and r["y"] - body[-1]["y"] < 26:  # the number stands a little lower than its text
+                    body[-1]["text"], body[-1]["indent"] = f"{text.rstrip('.')}. {body[-1]['text']}", round(right - inside[0][3])
+                    continue
+                body.append({"page": n, "y": r["y"], "indent": round(right - inside[0][3]), "end": round(inside[-1][1] - left), "text": text,
                              "bold": sum(w[5] == 100 for w in inside) > len(inside) / 2})
         body.sort(key=lambda b: b["y"])
         starts, notes = [], False
-        foot = 9e9  # where the footnotes begin
         for b in body:
             if _RUNNING.search(b["text"]):
                 continue
             m = _SECTION.match(b["text"]) if b["indent"] < 60 else None
+            loose = None
+            if not m and b["indent"] < 60 and (loose := _LOOSE.match(b["text"])) and (given := loose[1].replace(" ", "")) and str(number + 1) in (given, given[::-1]):
+                m = loose  # the file can give its digits the wrong way round
+            if m:
+                number = number + 1 if m is loose else int(re.match(r"\d+", m[1])[0])
             last = out[-1] if out else None
-            b["section"] = m[1].replace(" ", "") if m else None
+            b["section"] = str(number) if m and m is loose else m[1].replace(" ", "") if m else None
             if m:
                 b["text"] = b["text"][m.end():]
                 starts.append(b)
@@ -189,12 +216,17 @@ def paragraphs(pages: list[dict]) -> list[dict]:
                 last["text"] += " " + b["text"]
                 last["end"], last["rest"] = b["end"], b["indent"]
                 last["lines"] += 1
+        above, held = -99, None  # the line of the margin above this one, and the section that it belongs to
         for y, text in titles:
             text = re.sub(r" ?(?<!\d)\d{3,4}$| ?המחיר .*| ?ספר החוקים \d+.*", "", text)
             if text.startswith("<sup>") or y > foot + 20:
                 continue
-            if beside := [b for b in starts if b["y"] <= y + 25]:
-                beside[-1]["title"] = f"{beside[-1]['title']} {text}".strip()
+            level = next((b for b in starts if abs(b["y"] - y) <= 25), None)
+            if level or y - above > 60:  # a title can also begin a line above its section
+                held = level or next((b for b in starts if 0 < b["y"] - y <= 90), None) or next((b for b in reversed(starts) if b["y"] < y), None)
+            above = y
+            if held:
+                held["title"] = f"{held['title']} {text}".strip()
     return out
 
 

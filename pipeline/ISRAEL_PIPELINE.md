@@ -83,7 +83,7 @@ on validity, updated sums or orders made under a provision, stay in the text.
 `pipeline/israel/missing.py` writes a page for each law, regulation and bylaw that is known and has no text here:
 what is missing, the official files and whom to ask. Run it after the scripts of these collections. The pages
 have `missing_text: true`: the site labels them נוסח חסר, and keeps them from search engines, from the sitemap and
-from the search inside texts. 14 laws, 8 regulations and 103 bylaws (2026-12-29).
+from the search inside texts. 5 laws, 8 regulations and 60 bylaws (2026-12-29).
 The Knesset's files of the laws are in `data/missing/israel-laws.json`. Nine laws without a consolidated text show the
 text as published (`text_version: as_enacted`, labelled נוסח מקורי): `data/missing/laws/<id>.md` holds the texts, read from
 the official files and compared with them by eye, and `pipeline/israel/original_laws.py` makes the pages; run it before
@@ -177,10 +177,15 @@ top. gov.il gives the list of files only to its own page, so `gov_page.js` opens
 double the size of the repository, and the pages can be made again from the `.docx` files.
 
 Of 7,791 listed bylaws, 1,287 rows are marked repealed and left out, and 218 are listed twice (same authority and
-title; the last updated is kept). 6,177 are on the site. The other 109 are not (see Missing texts): 48 have no `.docx` (the archive's download of one subject, איכות הסביבה, stopped midway), 58 files hold
+title; the last updated is kept). 6,177 are on the site from these files. The other 109 are not: 48 have no `.docx` (the archive's download of one subject, איכות הסביבה, stopped midway), 58 files hold
 another bylaw than the one listed, and 3 cannot be read (a scan, tracked changes, no title). A picture, a diagram or
 a drawn formula is replaced by a note that says so.
 
+- **From the gazette**: `pipeline/israel/municipal_gazette.py` writes 43 of the 109 from their booklets (קובץ התקנות, חיקוקי
+  שלטון מקומי), named in `data/missing/municipal.json`. The pages carry `text_version: as_enacted`, and link to later
+  booklets with an amendment or a bylaw of the same name (looked for in the lists of contents of the 1,339 booklets, 2026-12-29).
+  The schedules are tables and forms, and stay in the PDF. `glyphs.py` reads the letters by their shape, because
+  the character tables of some of these files are wrong. Run it after `municipal.py` and before `missing.py`.
 - **Automatic numbers** are not in a file's text. LibreOffice (`soffice`) works them out, and is used only for the
   files that have them; every paragraph must then be found in its output, in order.
 - **Checks**: every word of the file is on the page, and no other. `docx_bylaw.mend` only puts back brackets

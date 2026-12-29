@@ -31,7 +31,7 @@ export function BylawOf({authority, authorityQuery, authorityType, district, asO
     <div className={styles.enabledBy} role="note" dir="rtl">
       <strong>חוק עזר</strong> של {authority} ({authorityType}, מחוז {district}).{' '}
       <Link to={`/municipal/israel?authority=${authorityQuery}`}>כל חוקי העזר של {authority}</Link>.
-      {' '}עודכן במאגר משרד הפנים ביום {asOf}.{unchecked}
+      {asOf}{unchecked}
     </div>
   );
 }

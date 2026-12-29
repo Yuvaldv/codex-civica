@@ -112,7 +112,7 @@ function describeBylaw(frontMatter) {
     category, authority, authorityType, district,
     temporary: Boolean(frontMatter.temporary),
     ended: frontMatter.repealed ? {kind: 'repealed', label: 'בוטל', on: null, note: frontMatter.repealed_note ?? null} : null,
-    description: frontMatter.missing_text ? frontMatter.description : shorten(`${name}: נוסח משולב של חוק העזר של ${authority} בנושא ${category}, לקריאה חינם ב-Codex Civica.`),
+    description: frontMatter.missing_text ? frontMatter.description : shorten(`${name}: ${frontMatter.text_version === 'as_enacted' ? 'הנוסח המקורי' : 'נוסח משולב'} של חוק העזר של ${authority} בנושא ${category}, לקריאה חינם ב-Codex Civica.`),
   };
 }
 
@@ -262,7 +262,10 @@ module.exports = {
     describe: describeBylaw,
     sort: (a, b) => a.name.localeCompare(b.name, 'he'),
     takeRemarks,
-    values: data => ({authorityQuery: encodeURIComponent(data.authority ?? '')}),
+    values: data => ({
+      authorityQuery: encodeURIComponent(data.authority ?? ''),
+      asEnacted: data.text_version === 'as_enacted', fromMinistry: data.text_version !== 'as_enacted', later: Boolean(data.changed_later),
+    }),
   },
   'extension-orders': {
     describe: describeExtensionOrder,
