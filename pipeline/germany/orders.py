@@ -38,6 +38,10 @@ def pdf_text(path: Path, *options: str) -> str:
     return run.stdout.decode("utf-8", "replace")
 
 
+# Wrong numbers in the list of the ministry: the notice under the number is about something else, and this one fits in title and day.
+CORRECTED = {"BAnz AT 04.10.2023 B1": "BAnz AT 04.10.2023 B11"}
+
+
 def the_list() -> tuple[dict[str, str], str]:
     """Number of a notice -> its branch of the economy, and the day of the list."""
     text = pdf_text(RAW / "orders/list.pdf", "-layout")
@@ -48,7 +52,8 @@ def the_list() -> tuple[dict[str, str], str]:
         if m[1]:
             branch = " ".join(re.split(r"\s{3,}|\sBezeichnung des Tarifvertrags", m[1])[0].split())
         else:
-            out.setdefault(f"BAnz AT {m[2]} {m[4]}", branch)
+            number = f"BAnz AT {m[2]} {m[4]}"
+            out.setdefault(CORRECTED.get(number, number), branch)
     return out, day
 
 
@@ -57,10 +62,14 @@ def letters(text: str) -> Counter:
     return Counter(re.sub(r"[\s\-\u00ad\u2010\u2011]", "", text))
 
 
+def unsealed(text: str) -> str:
+    """The electronic seal prints a sentence into the margin; it is not part of the page."""
+    return re.sub(r"Die PDF-Datei der amtlichen Veröffentlichung ist mit eine[^\f]*?Hinweis auf Infoseite\.", "", text)
+
+
 def differences(path: Path, reader: Reader, body: str) -> list[str]:
     """The letters of the page against a second reading of the PDF by another program."""
-    # The electronic seal prints a sentence into the margin; it is not part of the page.
-    printed = letters(re.sub(r"Die PDF-Datei der amtlichen Veröffentlichung ist mit eine[^\f]*?Hinweis auf Infoseite\.", "", pdf_text(path, "-raw")))
+    printed = letters(unsealed(pdf_text(path, "-raw")))
     ours = letters("".join(check.page_words(body)) + "".join(reader.dropped))
     lost, more = printed - ours, ours - printed
     return [f"letters lost {dict(lost.most_common(8))}, added {dict(more.most_common(8))}"] if lost or more else []
@@ -126,6 +135,9 @@ def main() -> int:
     with ProcessPoolExecutor(6) as pool:
         results = list(pool.map(safe, [n for n in wanted if n not in missing]))
     failed = {n: e for n, _, _, e in results if e} | {n: ["not downloaded: " + known.get(n, {}).get("error", "")] for n in missing}
+    failed |= {n: ["the notice is about something else: " + known[n]["title"][:90]] for n in wanted
+               if n not in failed and not re.search(r"[Aa]llgemeinverbindlich", known[n]["title"])}
+    results = [r for r in results if r[0] not in failed]
     for number, errors in failed.items():
         print(f"FAIL  {number}: {'; '.join(errors)[:300]}")
     for number, body, facts, errors in results:
@@ -133,7 +145,7 @@ def main() -> int:
             continue
         title = known[number]["title"]
         fields = {
-            "title": title, "kind": "Allgemeinverbindlicherklärung", "issuer": facts["issuer"], "category": branches[number],
+            "title": title, "kind": next((k for k in ("Außerkrafttreten", "Änderung") if re.search(rf"über (?:das|die) {k} ", title)), "Allgemeinverbindlicherklärung"), "issuer": facts["issuer"], "category": branches[number],
             "publication_date": facts["date"], "published_in": [number], "listed_on": day, "pictures_left_out": facts["pictures"] or None,
             "text_version": "as_enacted", "source_name": "Bundesanzeiger (Amtlicher Teil)",
             "source_url": known[number]["url"],

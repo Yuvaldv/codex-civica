@@ -56,6 +56,11 @@ function Top({children}) {
         <Notice title="Diese Änderungen sind laut Quelle im Text noch nicht berücksichtigt"><Notes of="notIncluded" /></Notice>
       </If>
       <If name="missing"><Notice title={status.missing}><p>Die Quelle enthält nur die Überschrift, nicht den Text.</p></Notice></If>
+      <If name="wordingFrom">
+        <Notice title="Text vom Tag der Veröffentlichung">
+          <p>Gesetze im Internet enthält hier nur die Überschrift. Der Text stammt aus {mark('wordingName')} ({mark('wordingFrom')}). Spätere Änderungen sind nicht eingearbeitet.</p>
+        </Notice>
+      </If>
       <If name="notShown">
         <Notice title="Nicht alles ist darstellbar">
           <p>Die Quelle vermerkt im Text, dass sie einzelne Zeichen oder Teile nicht darstellen kann. Diese Vermerke stehen unverändert an ihrer Stelle.</p>
@@ -84,7 +89,7 @@ function Bottom() {
   return (
     <>
       <p className={styles.original}>
-        <a href={mark('sourceUrl')} target="_blank" rel="noopener noreferrer">Zum Original bei Gesetze im Internet</a>
+        <a href={mark('originalUrl')} target="_blank" rel="noopener noreferrer">Zum Original: {mark('originalName')}</a>
       </p>
       <div className={layout.oglAttribution}>
         <p>
@@ -97,7 +102,96 @@ function Bottom() {
   );
 }
 
+// Guidelines, agreement orders and treaties come from other sources than the laws, each with its own dates.
+const Fact = ({name, title, children}) => <If name={name}><div><dt>{title}</dt><dd>{children ?? mark(name)}</dd></div></If>;
+
+const topOf = ({notice, facts, original}) => function OtherTop() {
+  return (
+    <>
+      <Bubbles>
+        <Bubble>{mark('kind')}</Bubble>
+        <If name="year"><Bubble>{mark('year')}</Bubble></If>
+      </Bubbles>
+      {notice}
+      <If name="annexes">
+        <Notice title="Anlagen als PDF"><p>{mark('annexes')} zu diesem Text gibt es nur als PDF. Die Links im Text führen zur Quelle.</p></Notice>
+      </If>
+      <If name="pictures">
+        <Notice title="Nicht alles ist darstellbar"><p>{mark('pictures')} fehlen hier. {original}</p></Notice>
+      </If>
+      <dl className={styles.facts}>
+        {facts}
+        <div>
+          <dt>Quelle</dt>
+          <dd><a href={mark('sourceUrl')} target="_blank" rel="noopener noreferrer">{mark('sourceName')}</a>, abgerufen am {mark('retrieved')}</dd>
+        </div>
+      </dl>
+    </>
+  );
+};
+
+const bottomOf = original => function OtherBottom() {
+  const {source} = useWords();
+  return (
+    <>
+      <p className={styles.original}><a href={mark('sourceUrl')} target="_blank" rel="noopener noreferrer">{original}</a></p>
+      <div className={layout.oglAttribution}>
+        <p>
+          {source.from} <a href={mark('sourceUrl')} target="_blank" rel="noopener noreferrer">{mark('sourceName')}</a>, abgerufen
+          am {mark('retrieved')}. {source.converted}
+        </p>
+        <p>{source.unofficial} Ob der Text heute gilt, haben wir nicht geprüft.</p>
+      </div>
+    </>
+  );
+};
+
+const AsPublished = ({children}) => (
+  <Notice title="Text vom Tag der Veröffentlichung"><p>Spätere Änderungen sind nicht eingearbeitet. {children}</p></Notice>
+);
+const InGazette = 'Sie stehen im Original.';
+
+const guidelines = {
+  Top: topOf({
+    original: 'Die Quelle liefert sie nicht.',
+    facts: <><Fact name="issued" title="Datum laut Quelle" /><Fact name="issuer" title="Herausgeber" /><Fact name="publishedIn" title="Fundstelle" /></>,
+  }),
+  Bottom: bottomOf('Zum Original: Verwaltungsvorschriften im Internet'),
+};
+
+const extensionOrders = {
+  Top: topOf({
+    original: InGazette,
+    notice: <AsPublished>Ob der Tarifvertrag noch allgemeinverbindlich ist, zeigt das aktuelle Verzeichnis des Bundesministeriums für Arbeit und Soziales.</AsPublished>,
+    facts: (
+      <>
+        <Fact name="issued" title="Datum der Bekanntmachung" /><Fact name="issuer" title="Herausgeber" />
+        <Fact name="branch" title="Wirtschaftszweig" /><Fact name="publishedIn" title="Fundstelle" />
+        <Fact name="listedOn" title="Verzeichnis">Aufgeführt im Verzeichnis der allgemeinverbindlichen Tarifverträge, Stand {mark('listedOn')}</Fact>
+      </>
+    ),
+  }),
+  Bottom: bottomOf('Zum Original im Bundesanzeiger (PDF)'),
+};
+
+const treaties = {
+  Top: topOf({
+    original: InGazette,
+    notice: <AsPublished>Ob und für welche Staaten der Vertrag heute gilt, steht nicht auf dieser Seite.</AsPublished>,
+    facts: (
+      <>
+        <Fact name="issued" title="Datum" /><Fact name="published" title="Veröffentlicht am" /><Fact name="publishedIn" title="Fundstelle" />
+        <Fact name="languages" title="Weiterer Wortlaut im Original" />
+      </>
+    ),
+  }),
+  Bottom: bottomOf('Zum Original im Bundesgesetzblatt (PDF)'),
+};
+
 export default {
+  guidelines,
+  'extension-orders': extensionOrders,
+  treaties,
   laws: {Top: () => <Top><RegulationsNaming /></Top>, Bottom},
   regulations: {Top: () => <Top><LawsNamed /></Top>, Bottom},
   notices: {Top, Bottom},

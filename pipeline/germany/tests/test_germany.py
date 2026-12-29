@@ -2,6 +2,7 @@
 """Offline tests: python pipeline/germany/tests/test_germany.py  (stdlib only)"""
 from __future__ import annotations
 
+import importlib.util
 import sys
 import unittest
 from pathlib import Path
@@ -120,6 +121,27 @@ class Statements(unittest.TestCase):
         self.assertEqual(kind_of("x", "Bekanntmachung zu § 8 des Markengesetzes"), ("notices", "Bekanntmachung"))
         self.assertEqual(kind_of("x", "Verordnung zur Durchführung des Gesetzes über Zölle"), ("regulations", "Verordnung"))
         self.assertEqual(kind_of("zpo", "Zivilprozessordnung"), ("laws", "Gesetz"))
+
+
+@unittest.skipUnless(importlib.util.find_spec("pdfplumber"), "needs pdfplumber")
+class Gazette(unittest.TestCase):
+    def test_which_entries_hold_a_treaty(self):
+        from germany.treaties import kind_of as holds
+        self.assertEqual(holds("Gesetz zu dem Abkommen vom 3. Mai 1999 mit Benin"), "Vertragsgesetz")
+        self.assertEqual(holds("Bekanntmachung des deutsch-beninischen Abkommens über Finanzielle Zusammenarbeit"), "Bekanntmachung eines Vertrags")
+        self.assertIsNone(holds("Bekanntmachung über den Geltungsbereich des Übereinkommens über das Recht der Verträge"))
+        self.assertIsNone(holds("Bekanntmachung über das Inkrafttreten des deutsch-laotischen Abkommens"))
+
+    def test_language_of_a_column(self):
+        from germany.gazette_pdf import language
+        self.assertEqual(language("Die Regierung der Bundesrepublik Deutschland und die Regierung der Republik Benin sind wie folgt übereingekommen")[0], "Deutsch")
+        self.assertEqual(language("The Government of the Republic and the Government of Benin have agreed that this Agreement shall enter into force")[0], "Englisch")
+        self.assertIsNone(language("Artikel 1")[0])  # too short to say
+
+    def test_a_double_line_is_one_cell(self):
+        from types import SimpleNamespace
+        from germany.gazette_pdf import _cells
+        self.assertEqual(_cells(SimpleNamespace(cells=[(0, 0, 50, 20), (0, 5, 45, 20), (50, 0, 90, 20)])), [(0, 0, 50, 20), (50, 0, 90, 20)])
 
 
 if __name__ == "__main__":

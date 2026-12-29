@@ -1,0 +1,250 @@
+#!/usr/bin/env python3
+"""International treaties from Bundesgesetzblatt Teil II -> Markdown. Needs pdfplumber and pdftotext.
+
+  python pipeline/germany/fetch_treaties.py --index            first: what there is
+  python pipeline/germany/treaties.py --list                   which entries hold a treaty, and in which issues
+  python pipeline/germany/treaties.py [--year 2015] [--id bgbl2-2015-35-2] [--dry-run]
+
+Only issues with digital text (since 1999). Older ones are scans: see pipeline/germany/VISION.md. The text is the one
+published on that day; later changes and terminations are not in it. If the gazette prints the treaty in several
+languages side by side, the page has the German wording and says which others the original holds.
+"""
+from __future__ import annotations
+
+import argparse
+import difflib
+import datetime
+import json
+import re
+import sys
+from collections import Counter
+from concurrent.futures import ProcessPoolExecutor
+from pathlib import Path
+
+import pdfplumber
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "pipeline"))
+
+from common.frontmatter import render_frontmatter  # noqa: E402
+from common.law_markdown import render_body  # noqa: E402
+from common.law_model import Law, Source  # noqa: E402
+from germany import check  # noqa: E402
+from germany.fetch_treaties import RAW  # noqa: E402
+from germany.gazette_pdf import Line, Reader, wrap  # noqa: E402
+from germany.orders import letters, pdf_text  # noqa: E402
+
+OUT = ROOT / "treaties/germany"
+FIRST_DIGITAL = 1999
+FRAME = re.compile(r"(?:\d+\s*)?Bundesgesetzblatt\s?,?\s?Jahrgang\s?\d{4},?\s?Teil\s?II?,?\s?Nr\.|Seite \d+ von \d+|Bundesgesetzblatt$|Teil II?$|\d{4}\s+Ausgegeben zu|\d{4}$|Nr\. ?\d+$|Das Bundesgesetzblatt im Internet")
+TREATY = r"(?:[Aa]bkommen|[Üü]bereinkommen|[Üü]bereinkunft|[Vv]ertrag|[Vv]ereinbarung|[Pp]rotokoll|[Kk]onvention|[Nn]otenwechsel|[Cc]harta|[Ss]atzung|[Aa]bmachung|[Rr]egierungsabkommen|[Vv]erwaltungsabkommen|[Aa]kte|[Aa]bsprache|[Ss]tatut|[Rr]egelung)"
+# Notices about the state of a treaty: who has joined, when it starts or ends. They do not hold its text.
+STATE = re.compile(r"Geltungsbereich|Inkrafttreten|Außerkrafttreten|Kündigung|Wiederanwendung|Weiteranwendung|Weitergeltung|Rechtsnachfolge|Berichtigung|Ausdehnung|Erlöschen|Suspendierung|Beendigung|Beitritt\b.*?\bzu[mr]?\b(?!.*Gesetz)")
+
+
+def kind_of(title: str) -> str | None:
+    """What the entry is, by its title; None if it holds no treaty."""
+    if re.match(r"(?:\w+ )?(?:Gesetz|Vertragsgesetz)\b", title) and re.search(TREATY, title):
+        return "Vertragsgesetz"
+    if STATE.search(title.split(" (")[0]):
+        return None
+    if re.match(r"(?:\w+ )?Verordnung (?:zu|über) ", title) and re.search(TREATY, title):
+        return "Verordnung zu einem Vertrag"
+    if re.match(r"Bekanntmachung (?:der|des|von) ", title) and re.search(TREATY, title):
+        return "Bekanntmachung eines Vertrags"
+    return None
+
+
+def subject(title: str) -> str:
+    """The kind of agreement in the words of its title."""
+    m = re.search(TREATY, title)
+    return m[0][0].upper() + m[0][1:] if m else "Sonstiges"
+
+
+def entries() -> tuple[list[dict], dict[tuple[int, int], list[dict]]]:
+    items = json.loads((RAW / "index.json").read_text(encoding="utf-8"))
+    issues: dict[tuple[int, int], list[dict]] = {}
+    for x in items:
+        x["title"] = " ".join((x["title"] or "").split())
+        issues.setdefault((x["year"], x["number"]), []).append(x)
+    for found in issues.values():
+        found.sort(key=lambda x: (x["pdf_page"] or 0, int(x["id"].rsplit("-", 1)[1])))
+    return [x for x in items if x["year"] >= FIRST_DIGITAL and x["pdf_page"] and kind_of(x["title"])], issues
+
+
+def plain(text: str) -> str:
+    return re.sub(r"[^a-zäöüß0-9]", "", text.lower()).translate({ord("l"): "i", ord("1"): "i"})  # "Anlage l" in the index
+
+
+ADVERT = re.compile(r"Format DIN A ?4|Einzelstücke können zum Preis|Einbanddecken|Voreinsendung des Betrages")
+
+
+def order(items: list, raw: str) -> list[str]:
+    """Every line must stand in one piece in the second reading too: two columns read as one line would not."""
+    whole = plain(raw)
+    lines = [x.text for x in items if isinstance(x, Line) and len(plain(x.text)) > 12 and not x.wide_gap]
+    apart = [x for x in lines if plain(x) not in whole]
+    return [f"{len(apart)} of {len(lines)} lines stand otherwise in the second reading: “{apart[0][:70]}”"] if len(apart) > max(3, 0.04 * len(lines)) else []
+
+
+def pages(path: Path) -> int:
+    with pdfplumber.open(path) as pdf:
+        return len(pdf.pages)
+
+
+def find(items: list, title: str, start: int = 0) -> int | None:
+    """The line with which an entry begins: the letters of its title follow from there."""
+    want = plain(title.split(" (")[0])[:60]
+    lines = [plain(x.text) if isinstance(x, Line) else "" for x in items]
+    for i in range(start, len(items)):
+        if lines[i] and (want.startswith(lines[i][:60]) or lines[i].startswith(want)):
+            run = ""
+            for x in lines[i:i + 12]:
+                run += x
+                if len(run) >= len(want):
+                    break
+            if run.startswith(want):
+                return i
+    # A slip in the index ("Vereibarung"): the one place where nearly all letters agree.
+    near = [i for i in range(start, len(items)) if lines[i] and want.startswith(lines[i][:8])
+            and difflib.SequenceMatcher(None, "".join(lines[i:i + 8])[:len(want)], want, autojunk=False).ratio() > 0.93]
+    return near[0] if len(near) == 1 else None
+
+
+def convert(entry: dict, issue: list[dict]) -> tuple[str, str, dict, list[str]]:
+    ident = entry["id"]
+    path = RAW / f"bgbl2_{entry['year']}_{entry['number']}.pdf"
+    here = issue.index(next(x for x in issue if x["id"] == ident))
+    after = next((x for x in issue[here + 1:] if (x["pdf_page"] or 0) > 0), None)
+    first = entry["pdf_page"]
+    # The number of pages in the index is wrong where a supplement follows, so the last entry goes to the end of the issue.
+    last = after["pdf_page"] if after else pages(path)
+    if last - first > 160:
+        return ident, "", {}, [f"{last - first + 1} pages: not tried"]
+    reader = Reader(str(path), first, last, FRAME, columns=True)
+    if reader.scanned:
+        return ident, "", {}, ["a scan"]
+    errors = []
+    begin = None
+    for x in issue[:here + 1]:  # notices with the same beginning can follow each other on a page
+        if x["pdf_page"] == first:
+            at = find(reader.items, x["title"], 0 if begin is None else begin + 1)
+            if at is None and x is not issue[here] and plain(x["title"])[:60] != plain(entry["title"])[:60]:
+                continue
+            begin = at
+            if at is None:
+                break
+    if begin is None:
+        return ident, "", {}, [f"the beginning was not found on PDF page {first}"]
+    end = find(reader.items, after["title"], begin + 1) if after else None
+    if after and end is None:
+        return ident, "", {}, [f"the end was not found: “{after['title'][:60]}” on PDF page {last}"]
+    raw = pdf_text(path, "-raw", "-f", str(first), "-l", str(last))
+    whole = letters("".join(_text(x) for x in reader.items) + "".join(reader.dropped))
+    printed = letters(raw)
+    if "\ufffd" in whole:  # letters that the PDF does not name, as a rule in the other language
+        common = re.compile(r"[A-Za-z0-9ÄÖÜäöüß§]")
+        whole, printed = (Counter({k: n for k, n in c.items() if common.match(k)}) for c in (whole, printed))
+    if not printed - whole and set(whole - printed) == {"€"}:  # pdftotext leaves this sign out in some fonts
+        printed = whole
+    if whole != printed:
+        errors.append(f"letters lost {dict((printed - whole).most_common(8))}, added {dict((whole - printed).most_common(8))}")
+    reader.items = reader.items[begin:end]
+    if not after and (adverts := next((i for i, x in enumerate(reader.items) if ADVERT.search(_text(x))), None)):
+        errors.append(f"an advertisement of the publisher: “{_text(reader.items[adverts])[:60]}”")
+    errors += order(reader.items, raw)
+    reader.dropped = []
+    before = letters("".join(_text(x) for x in reader.items))
+    reader.only_german()
+    pictures = reader.pictures
+    nodes = wrap(reader.nodes())
+    body = render_body(Law(ident, "germany", "de", "", "as_enacted", Source("", "", "", "", "", ""), body=nodes), {}, lambda run: None).split("\n", 1)[1].lstrip("\n")
+    ours = letters("".join(check.page_words(body)) + "".join(reader.dropped))
+    if ours != before:
+        errors.append(f"page: letters lost {dict((before - ours).most_common(8))}, added {dict((ours - before).most_common(8))}")
+    opening = re.match(r"## (.*?) <span[^>]*>\n+", body)
+    if opening and plain(re.sub(r"<[^>]*>", "", opening[1])) == plain(entry["title"]):
+        body = body[opening.end():]  # the title of the page
+    errors += [n for n in reader.notes if "turned" in n]
+    notice = re.search(r"nachstehend[^.]{0,160}?veröffentlicht|veröffentlicht[^.]{0,40}?nachstehend", re.sub(r"\s+", " ", body))
+    if notice and len(re.sub(r"\s+", " ", body)) - notice.end() < 500:
+        errors.append("the notice speaks of a treaty that does not follow")
+    if "\ufffd" in body:
+        errors.append("letters that the PDF does not name")
+    german = sum(n for lang, n in ((language_of(x), len(_text(x).split())) for x in reader.items) if lang == "Deutsch")
+    facts = {"foreign": [lang for lang, n in reader.foreign.most_common() if n > 30], "pictures": pictures, "german": german, "size": len(body)}
+    return ident, body, facts, errors
+
+
+def language_of(item) -> str | None:
+    from germany.gazette_pdf import language
+    return language(_text(item))[0] or "Deutsch"
+
+
+def _text(item) -> str:
+    if isinstance(item, Line):
+        return item.text
+    from common.law_model import flatten
+    return " ".join(flatten(c) for row in item.rows for c in row)
+
+
+def safe(job):
+    try:
+        return convert(*job)
+    except Exception as error:  # noqa: BLE001 - every entry that fails is reported
+        return job[0]["id"], "", {}, [repr(error)[:300]]
+
+
+def main() -> int:
+    sys.stdout.reconfigure(encoding="utf-8")
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--id", action="append")
+    parser.add_argument("--year", type=int, action="append")
+    parser.add_argument("--list", action="store_true")
+    parser.add_argument("--every", type=int, default=1, help="a sample: every n-th entry")
+    parser.add_argument("--max-pages", type=int, default=1000, help="a sample: only entries of at most so many pages")
+    parser.add_argument("--dry-run", action="store_true")
+    args = parser.parse_args()
+    wanted, issues = entries()
+    if args.list:
+        print(len(wanted), "entries with a treaty since", FIRST_DIGITAL, "in", len({(x["year"], x["number"]) for x in wanted}), "issues")
+        print(Counter(kind_of(x["title"]) for x in wanted), sorted(Counter(x["year"] for x in wanted).items()))
+        return 0
+    wanted = [x for x in wanted if (not args.id or x["id"] in args.id) and (not args.year or x["year"] in args.year)]
+    wanted = [x for x in wanted if (x["num_pages"] or 1) <= args.max_pages][::args.every]
+    ready = [x for x in wanted if (RAW / f"bgbl2_{x['year']}_{x['number']}.pdf").exists()]
+    with ProcessPoolExecutor(10) as pool:
+        results = list(pool.map(safe, [(x, issues[x["year"], x["number"]]) for x in ready], chunksize=2))
+    by_id = {x["id"]: x for x in ready}
+    failed = {i: e for i, _, _, e in results if e}
+    report = RAW / "failed.json"
+    known = json.loads(report.read_text(encoding="utf-8")) if report.exists() else {}
+    known = {i: e for i, e in known.items() if i not in by_id} | failed
+    report.write_text(json.dumps(known, ensure_ascii=False, indent=1), encoding="utf-8")
+    for ident, body, facts, errors in results:
+        if errors and not args.dry_run:
+            (OUT / f"{ident}.md").unlink(missing_ok=True)
+        if errors or args.dry_run:
+            continue
+        x = by_id[ident]
+        fields = {
+            "title": x["title"], "kind": kind_of(x["title"]), "category": subject(x["title"]),
+            "publication_date": (x["law_date"] or x["date"] or "")[:10], "published_on": (x["date"] or "")[:10],
+            "published_in": [f"BGBl. {x['year']} II Nr. {x['number']}, S. {x['page']}"], "other_languages": facts["foreign"],
+            "pictures_left_out": facts["pictures"] or None, "text_version": "as_enacted", "source_name": "Bundesgesetzblatt Teil II",
+            "source_url": f"https://media.offenegesetze.de/bgbl2/{x['year']}/bgbl2_{x['year']}_{x['number']}.pdf#page={x['pdf_page']}",
+            "source_retrieved_at": datetime.date.fromtimestamp((RAW / f"bgbl2_{x['year']}_{x['number']}.pdf").stat().st_mtime).isoformat(),
+            "generated_by": "pipeline/germany/treaties.py",
+        }
+        OUT.mkdir(parents=True, exist_ok=True)
+        head = render_frontmatter([f"{k}: {json.dumps(v, ensure_ascii=False)}" for k, v in fields.items() if v not in (None, "", [])])
+        (OUT / f"{ident}.md").write_text(f"{head}# {x['title']}\n\n{body}", encoding="utf-8", newline="\n")
+    print(f"{len(results) - len(failed)} of {len(ready)} passed ({len(wanted) - len(ready)} not downloaded)")
+    print(Counter(re.sub(r"[\d“”].*|\{.*", "", e[0])[:50] for e in failed.values()))
+    for i, e in list(failed.items())[:25]:
+        print("FAIL", i, by_id[i]["title"][:70], "|", "; ".join(e)[:230])
+    return 1 if failed else 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

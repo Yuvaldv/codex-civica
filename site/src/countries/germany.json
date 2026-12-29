@@ -122,6 +122,103 @@
       "alsoFind": [
         "abbreviations"
       ]
+    },
+    "guidelines": {
+      "type": "guideline",
+      "path": "guidelines/germany",
+      "mould": true,
+      "indexLabel": "Verwaltungsvorschriften des Bundes",
+      "title": "Verwaltungsvorschriften",
+      "one": "Eine Verwaltungsvorschrift",
+      "many": "Verwaltungsvorschriften",
+      "inText": "In den Verwaltungsvorschriften",
+      "menu": {
+        "by": {
+          "category": "Herausgeber",
+          "year": "Jahr"
+        },
+        "links": {
+          "/guidelines/germany": "Alle Verwaltungsvorschriften des Bundes"
+        }
+      },
+      "filter": {
+        "example": "z. B. Beihilfe",
+        "fields": {
+          "category": "Herausgeber",
+          "year": "Jahr"
+        },
+        "details": [
+          "category",
+          "year"
+        ],
+        "byName": true
+      }
+    },
+    "extension-orders": {
+      "type": "extension-order",
+      "path": "extension-orders/germany",
+      "mould": true,
+      "indexLabel": "Allgemeinverbindlicherklärungen von Tarifverträgen",
+      "title": "Tarifverträge",
+      "one": "Eine Bekanntmachung",
+      "many": "Bekanntmachungen",
+      "inText": "In den Bekanntmachungen",
+      "menu": {
+        "by": {
+          "category": "Wirtschaftszweig",
+          "kind": "Art",
+          "year": "Jahr"
+        },
+        "links": {
+          "/extension-orders/germany": "Alle Allgemeinverbindlicherklärungen"
+        }
+      },
+      "filter": {
+        "example": "z. B. Gebäudereinigung",
+        "fields": {
+          "kind": "Art",
+          "category": "Wirtschaftszweig",
+          "year": "Jahr"
+        },
+        "details": [
+          "kind",
+          "category",
+          "year"
+        ],
+        "byName": true
+      }
+    },
+    "treaties": {
+      "type": "treaty",
+      "path": "treaties/germany",
+      "mould": true,
+      "indexLabel": "Völkerrechtliche Verträge",
+      "title": "Völkerrechtliche Verträge",
+      "one": "Ein Vertrag",
+      "many": "Verträge",
+      "inText": "In den Verträgen",
+      "menu": {
+        "by": {
+          "kind": "Art",
+          "year": "Jahr"
+        },
+        "links": {
+          "/treaties/germany": "Alle völkerrechtlichen Verträge"
+        }
+      },
+      "filter": {
+        "example": "z. B. Doppelbesteuerung",
+        "fields": {
+          "category": "Bezeichnung",
+          "kind": "Art",
+          "year": "Jahr"
+        },
+        "details": [
+          "category",
+          "year"
+        ],
+        "byName": true
+      }
     }
   }
 }

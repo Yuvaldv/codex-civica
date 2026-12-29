@@ -45,9 +45,9 @@ function describe(data) {
     name: data.title,
     kind: data.kind,
     year: data.publication_date ? new Date(data.publication_date).getUTCFullYear() : null,
-    category: null,
+    category: data.category ?? null,
     letter: letterOf(data),
-    abbreviations: [data.abbreviation, ...data.abbreviations].filter(Boolean).join(' '),
+    abbreviations: [data.abbreviation, ...(data.abbreviations ?? [])].filter(Boolean).join(' '),
     ended: endOf(data),
     notYet: from && from > iso(Date.now()) ? {from, partly: false} : null,
     description: shorten(`${data.title}: Volltext mit Angaben zum Stand und Link zur Quelle.`),
@@ -67,6 +67,11 @@ function values(data) {
     ending: items(data.ending),
     retrieved: day(data.source_retrieved_at),
     notShown: data.not_shown ?? null,
+    // The gazette whose wording fills a text of which the source has only the heading.
+    wordingFrom: data.wording_from ?? null,
+    wordingName: data.wording_source_name ?? null,
+    originalUrl: data.wording_source_url ?? data.source_url,
+    originalName: data.wording_source_name ?? 'Gesetze im Internet',
   };
   return {
     ...marks,
@@ -76,6 +81,24 @@ function values(data) {
     anyEnding: marks.ending.length > 0,
   };
 }
+
+/** Guidelines, agreement orders and treaties: each from its own source. */
+const count = (n, one, many) => (n ? `${n} ${n === 1 ? one : many}` : null);
+const languages = list => (list ?? []).map(name => (/^andere/.test(name) ? 'eine weitere Sprache' : name));
+const listed = list => (list.length > 1 ? `${list.slice(0, -1).join(', ')} und ${list.at(-1)}` : list[0] ?? null);
+
+const valuesOfOther = data => ({
+  issued: data.publication_date ? day(data.publication_date) : null,
+  published: data.published_on ? day(data.published_on) : null,
+  publishedIn: (data.published_in ?? []).join('; '),
+  issuer: data.issuer ?? null,
+  branch: data.category ?? null,
+  listedOn: data.listed_on ?? null,
+  annexes: count(data.annex_files, 'Anlage', 'Anlagen'),
+  pictures: count(data.pictures_missing ?? data.pictures_left_out, 'Abbildung', 'Abbildungen'),
+  languages: listed(languages(data.other_languages)),
+  retrieved: day(data.source_retrieved_at),
+});
 
 const collection = {describe, values, sort: (a, b) => a.name.localeCompare(b.name, 'de')};
 
@@ -89,4 +112,7 @@ module.exports = {
   },
   regulations: {...collection, describe: (data, content) => ({...describe(data), enabling: lawsInOpening(content)})},
   notices: collection,
+  guidelines: {...collection, values: valuesOfOther, describe: data => ({...describe(data), category: data.issuer ?? 'Ohne Angabe'})},
+  'extension-orders': {...collection, values: valuesOfOther},
+  treaties: {...collection, values: valuesOfOther},
 };

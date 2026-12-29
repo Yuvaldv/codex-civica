@@ -54,3 +54,30 @@ Within a text only when the sentence names no other text. A link takes in what g
 The site reads the links in a regulation's opening words ("Eingangsformel") to name those laws at its top, to list the
 regulation on the pages of those laws, and for the filter by law (`site/scripts/countries/germany.js`). It says only that the
 law is named there, not that it is the legal basis. Where a law could not be linked for certain, nothing is shown.
+
+## Guidelines, agreement orders, treaties, and texts from the gazettes
+
+These come from other sources. They need `pdfplumber` (`pip install pdfplumber`) and `pdftotext`:
+
+```
+python pipeline/germany/fetch_guidelines.py           # Verwaltungsvorschriften im Internet, with annexes and pictures
+python pipeline/germany/guidelines.py                 # → guidelines/germany
+python pipeline/germany/fetch_gazette.py --orders     # the list of the ministry of labour, and its notices in the Bundesanzeiger
+python pipeline/germany/orders.py                     # → extension-orders/germany
+python pipeline/germany/fetch_treaties.py --index     # Bundesgesetzblatt Teil II, 1951–2022, from OffeneGesetze.de
+python pipeline/germany/treaties.py --list            # which entries hold a treaty; then fetch_treaties.py --issues 2015/35 …
+python pipeline/germany/treaties.py --year 2015       # → treaties/germany; about two minutes for a year
+python pipeline/germany/fetch_bgbl.py 1/2024/144 …    # issues since 2023, from recht.bund.de, 30 seconds apart
+python pipeline/germany/gazette_texts.py              # after convert.py --all: fills pages that had only a heading
+python pipeline/germany/gaps_more.py                  # last: what is missing → data/germany/gaps-more.md
+```
+
+- `gazette_pdf.py` reads a digital PDF: headings, items, tables with and without lines, footnotes, and with `columns=True` the two
+  or three parallel columns of a treaty. It reads no scans; they are refused.
+- Every page is compared letter for letter with a second reading of the PDF by `pdftotext`. Hyphens and spaces are left out of
+  that comparison, because words divided at the end of a line are joined. A text that differs is not written, and is listed.
+- A treaty printed in several languages is shown in German. The page names the other languages (`other_languages`). If the gazette
+  has no German wording, the page has what is printed.
+- Titles that speak of the state of a treaty (Geltungsbereich, Inkrafttreten, Kündigung …) hold no treaty and are left out.
+- These texts are as published on their day (`text_version: "as_enacted"`), and the page says so. The guidelines are as the portal has them.
+- A page filled from a gazette names it: `wording_from`, `wording_source_name`, `wording_source_url`.
