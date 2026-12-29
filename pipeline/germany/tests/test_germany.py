@@ -1,0 +1,109 @@
+#!/usr/bin/env python3
+"""Offline tests: python pipeline/germany/tests/test_germany.py  (stdlib only)"""
+from __future__ import annotations
+
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+
+from common.law_markdown import render_body  # noqa: E402
+from germany import check  # noqa: E402
+from germany.gii_parser import Parser, Unknown  # noqa: E402
+from germany.kinds import kind_of  # noqa: E402
+from germany.references import References, Target  # noqa: E402
+from germany.validity import validity  # noqa: E402
+
+HEAD = """<dokumente builddate="1"><norm><metadaten><jurabk>BspG</jurabk><ausfertigung-datum>2020-01-02</ausfertigung-datum>
+<langue>Beispielgesetz</langue></metadaten><textdaten/></norm>"""
+
+
+def provision(content: str, notes: str = "") -> bytes:
+    return (HEAD + f"""<norm><metadaten><enbez>§ 1</enbez><titel>Zweck</titel></metadaten><textdaten><text><Content>{content}</Content>
+    <Footnotes>{notes}</Footnotes></text></textdaten></norm></dokumente>""").encode()
+
+
+def body(xml: bytes) -> str:
+    return render_body(Parser("bspg", xml).parse().law, {"amended": ""}, lambda r: r.url or f"#{r.section}")
+
+
+class Parsing(unittest.TestCase):
+    def test_paragraphs_lists_and_the_end_of_the_sentence(self):
+        xml = provision("<P>(1) Wenn<DL><DT>1.</DT><DD><LA>rot oder</LA></DD><DT>2.</DT><DD><LA>blau</LA></DD></DL>ist, gilt es.</P>")
+        text = body(xml)
+        self.assertIn("- **(1)** Wenn\n  - **1.** rot oder\n  - **2.** blau\n  - ist, gilt es.", text)
+        self.assertEqual(check.compare(xml, text), [])
+
+    def test_unknown_markup_is_refused(self):
+        with self.assertRaises(Unknown):
+            body(provision("<P>Text <neu>mehr</neu></P>"))
+
+    def test_merged_cells_and_places_without_a_cell(self):
+        xml = provision("""<table><tgroup cols="3"><colspec colname="a"/><colspec colname="b"/><colspec colname="c"/><tbody>
+            <row><entry colname="a" morerows="1">x</entry><entry namest="b" nameend="c">y</entry></row>
+            <row><entry colname="c">z</entry></row></tbody></tgroup></table>""")
+        self.assertIn('<tr><td rowSpan="2">x</td><td colSpan="2">y</td></tr><tr><td></td><td>z</td></tr>', body(xml))
+
+    def test_empty_rows_only_make_room(self):
+        rows = "<row><entry>a</entry></row><row><entry> </entry></row><row><entry>b</entry></row>"
+        self.assertIn("<table><tbody><tr><td>a</td></tr><tr><td>b</td></tr></tbody></table>",
+                      body(provision(f'<table><tgroup cols="1"><tbody>{rows}</tbody></tgroup></table>')))
+
+    def test_a_picture_as_a_label_is_kept(self):
+        self.assertIn("/img/germany/bspg/a.jpg", body(provision('<P><DL><DT><IMG SRC="a.jpg"/></DT><DD><LA>Kraft</LA></DD></DL></P>')))
+
+    def test_footnotes_have_a_target(self):
+        text = body(provision('<P>Wert<FnR ID="F1"/></P>', '<Footnote ID="F1" FnZ="1" Postfix=")">Nur netto.</Footnote>'))
+        self.assertIn("<sup>[1)](#fn-f1)</sup>", text)
+        self.assertEqual(check.broken_links(text), [])
+
+
+class Checking(unittest.TestCase):
+    def test_a_lost_or_changed_word_is_found(self):
+        xml = provision("<P>Der Käufer zahlt den Preis.</P>")
+        text = body(xml)
+        self.assertEqual(check.compare(xml, text), [])
+        self.assertTrue(check.compare(xml, text.replace("den ", "")))
+        self.assertTrue(check.compare(xml, text.replace("zahlt", "schuldet")))
+
+    def test_jumps(self):
+        self.assertEqual(len(check.gaps("## § 1\n- **(1)** a\n- **(2)** b\n- **(4)** d")), 1)
+
+
+class Links(unittest.TestCase):
+    refs = References({"Bürgerlichen Gesetzbuchs": "bgb"}, {"bgb": Target("laws", "1896-08-18", {"paragraf-433"})}, {"laws"})
+    own = Target("laws", None, {"paragraf-2", "paragraf-433"})
+
+    def linked(self, text):
+        return [(r.law, r.text) for r in self.refs.split(text, self.own) if r.kind == "link"]
+
+    def test_certain(self):
+        self.assertEqual(self.linked("nach § 433 Absatz 1 des Bürgerlichen Gesetzbuchs gilt"), [("bgb", "§ 433 Absatz 1")])
+        self.assertEqual(self.linked("§ 2 Abs. 3 gilt entsprechend."), [(None, "§ 2 Abs. 3")])
+
+    def test_not_certain(self):
+        for text in ("nach § 999 des Bürgerlichen Gesetzbuchs", "§ 2 des Handelsgesetzbuchs gilt.", "die §§ 2, 433 gelten.",
+                     "§ 2 in der am 1. Januar 2016 geltenden Fassung gilt.", "§ 433 des Bürgerlichen Gesetzbuchs in der Fassung von 1990",
+                     "§ 2 und § 433 des Zehnten Buches gelten."):
+            self.assertEqual(self.linked(text), [], text)
+
+
+class Statements(unittest.TestCase):
+    def test_last_day(self):
+        self.assertEqual(validity(["G aufgeh. durch Art. 11 G v. 21.12.2026 I Nr. 412 mWv 1.1.2027"])["last_day"], "2026-12-31")
+        self.assertEqual(validity(["Die V tritt gem. § 3 mit Ablauf des 31.12.2026 außer Kraft"])["last_day"], "2026-12-31")
+
+    def test_no_day_when_only_a_part_ends(self):
+        for text in ("Die V tritt mit Ausnahme von § 3 Abs. 2 am 31.7.2007 außer Kraft",
+                     "§§ 1 bis 47 aufgeh. durch Art. 3 G v. 19.10.1994 I 2978 mWv 1.11.1994"):
+            self.assertNotIn("last_day", validity([text]))
+
+    def test_kinds(self):
+        self.assertEqual(kind_of("x", "Bekanntmachung zu § 8 des Markengesetzes"), ("notices", "Bekanntmachung"))
+        self.assertEqual(kind_of("x", "Verordnung zur Durchführung des Gesetzes über Zölle"), ("regulations", "Verordnung"))
+        self.assertEqual(kind_of("zpo", "Zivilprozessordnung"), ("laws", "Gesetz"))
+
+
+if __name__ == "__main__":
+    unittest.main()

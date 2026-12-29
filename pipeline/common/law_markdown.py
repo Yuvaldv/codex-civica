@@ -50,8 +50,10 @@ def render_runs(runs: list[Run], link: Callable[[Run], str | None]) -> str:
             out.append(_emphasis("small", inner))
         elif r.kind == "struck":
             out.append(_emphasis("del", inner))
-        elif r.kind in ("sub", "sup"):
+        elif r.kind in ("sub", "sup", "b", "i", "u"):
             out.append(f"<{r.kind}>{inner}</{r.kind}>")
+        elif r.kind == "image":
+            out.append(f'<img src="{r.url}" alt="{inner}" />')
         elif r.kind == "table":
             out.append(_html_table(r.table, link))
         else:

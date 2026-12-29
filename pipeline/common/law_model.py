@@ -11,7 +11,7 @@ from pathlib import Path
 
 SCHEMA_VERSION = 1
 
-RUN_KINDS = {"text", "link", "note", "struck", "sub", "sup", "table"}
+RUN_KINDS = {"text", "link", "note", "struck", "sub", "sup", "b", "i", "u", "table", "image"}
 NODE_KINDS = {"heading", "section", "paragraph", "definition", "table"}
 
 
@@ -19,7 +19,7 @@ NODE_KINDS = {"heading", "section", "paragraph", "definition", "table"}
 class Run:
     """A stretch of inline text. `note` is editorial, i.e. not the legislator's words;
     `struck` is text the source marks as no longer operative; `table` is a table inside
-    a table cell."""
+    a table cell; `image` is a picture at `url`, and its text says what the picture is."""
 
     text: str = ""
     kind: str = "text"

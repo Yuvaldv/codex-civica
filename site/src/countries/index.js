@@ -11,4 +11,5 @@
 module.exports = [
   require('./israel.json'),
   require('./england.json'),
+  require('./germany.json'),
 ];

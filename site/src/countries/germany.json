@@ -1,0 +1,116 @@
+{
+  "key": "germany",
+  "ready": false,
+  "lang": "de",
+  "dir": "ltr",
+  "locale": "de_DE",
+  "jsonLdCountryName": "Germany",
+  "flag": "🇩🇪",
+  "label": "Deutschland",
+  "words": {
+    "list": {
+      "wordsOf": "Wörter aus Titel oder Abkürzung"
+    }
+  },
+  "collections": {
+    "laws": {
+      "type": "law",
+      "path": "laws/germany",
+      "mould": true,
+      "indexLabel": "Gesetze des Bundes",
+      "title": "Gesetze",
+      "one": "Ein Gesetz",
+      "many": "Gesetze",
+      "inText": "In den Gesetzen",
+      "menu": {
+        "by": {
+          "year": "Jahr"
+        },
+        "links": {
+          "/laws/germany": "Alle Gesetze des Bundes"
+        }
+      },
+      "filter": {
+        "example": "z. B. Kündigungsschutz",
+        "fields": {
+          "year": "Jahr",
+          "status": "Geltung"
+        },
+        "details": [
+          "year"
+        ],
+        "byName": true
+      },
+      "alsoFind": [
+        "abbreviations"
+      ]
+    },
+    "regulations": {
+      "type": "regulation",
+      "path": "regulations/germany",
+      "mould": true,
+      "indexLabel": "Rechtsverordnungen des Bundes",
+      "title": "Rechtsverordnungen",
+      "one": "Eine Rechtsverordnung",
+      "many": "Rechtsverordnungen",
+      "inText": "In den Rechtsverordnungen",
+      "menu": {
+        "by": {
+          "year": "Jahr"
+        },
+        "links": {
+          "/regulations/germany": "Alle Rechtsverordnungen des Bundes"
+        }
+      },
+      "filter": {
+        "example": "z. B. Straßenverkehr",
+        "fields": {
+          "year": "Jahr",
+          "status": "Geltung"
+        },
+        "details": [
+          "year"
+        ],
+        "byName": true
+      },
+      "alsoFind": [
+        "abbreviations"
+      ]
+    },
+    "notices": {
+      "type": "notice",
+      "path": "notices/germany",
+      "mould": true,
+      "indexLabel": "Bekanntmachungen, Anordnungen und weitere Texte des Bundes",
+      "title": "Weitere Vorschriften",
+      "one": "Ein Text",
+      "many": "Texte",
+      "inText": "In den weiteren Vorschriften",
+      "menu": {
+        "by": {
+          "kind": "Art",
+          "year": "Jahr"
+        },
+        "links": {
+          "/notices/germany": "Alle weiteren Vorschriften des Bundes"
+        }
+      },
+      "filter": {
+        "example": "z. B. Gedenkmünze",
+        "fields": {
+          "kind": "Art",
+          "year": "Jahr",
+          "status": "Geltung"
+        },
+        "details": [
+          "kind",
+          "year"
+        ],
+        "byName": true
+      },
+      "alsoFind": [
+        "abbreviations"
+      ]
+    }
+  }
+}

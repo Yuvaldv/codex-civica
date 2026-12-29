@@ -1,0 +1,44 @@
+.facts {
+  margin: 0 0 2rem;
+  padding: 0.75rem 0;
+  border-block: 1px solid var(--ifm-toc-border-color);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.facts > div {
+  display: grid;
+  grid-template-columns: 10.5rem 1fr;
+  gap: 0 1rem;
+  padding: 0.2rem 0;
+}
+
+.facts dt {
+  font-weight: 600;
+}
+
+.facts dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.facts ul,
+.notice ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.notice p {
+  margin: 0;
+}
+
+.notice > strong {
+  display: block;
+}
+
+@media (max-width: 600px) {
+  .facts > div {
+    grid-template-columns: 1fr;
+  }
+}

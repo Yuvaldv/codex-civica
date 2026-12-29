@@ -6,6 +6,7 @@ import {If, mark} from '../components/mould';
 import {say} from '../words';
 import styles from '../theme/DocItem/Content/styles.module.css';
 import england from './england/index.jsx'; // the folder: ./england would be england.json
+import germany from './germany/index.jsx';
 import israel from './israel/index.jsx';
 
 // What stands around the text on a page: {country: {collection: {Top, Bottom}}}.
@@ -13,7 +14,7 @@ import israel from './israel/index.jsx';
 // In a collection with `mould` (TextPage.jsx) they hold marks and take no properties, and one that a country does
 // not have here gets DEFAULT. In a collection that Docusaurus builds they get {frontMatter} and are added to what
 // every law page has, and Labels stands beside the labels at the top.
-const PAGES = {england, israel};
+const PAGES = {england, germany, israel};
 
 const DEFAULT = {
   Top: () => {
