@@ -154,6 +154,10 @@ Every word of a law is looked for, in its place, in the files of the law and its
 A slip that a person has checked against the official file is mended through `data/corrections/israel.json`, which
 `convert.py` applies to the text of the source and which names the file.
 
+`data/crosscheck/israel-rebuilt.json` lists laws that were put together anew from the original and every amendment, read
+with `digital.py`, and compared with the page (first twenty: 2026-12-29); their page says so. The drafts and the steps are
+on the branch `rebuilt-laws`.
+
 A finding is never corrected by the script: it can be a mistake of the text, of the scan, or an amendment made in
 another law. The check finds words that were not published. It cannot see an amendment that the text left out.
 
