@@ -966,7 +966,8 @@ def _tidy(text: str) -> str:
 
 
 def split_page(content: str) -> Sections:
-    text = re.sub(r"[ \t]*<!(?:--)?.*?-->", "", content.replace("\r", ""), flags=re.S)
+    # A comment can stand around a link inside a sentence: the blank before it stays when a word follows.
+    text = re.sub(r"([ \t]*)<!(?:--)?.*?-->(?=([א-ת\w])?)", lambda m: " " if m[1] and m[2] else "", content.replace("\r", ""), flags=re.S)
     text = _tidy(text)
     text = re.sub(r"<ויקי>.*?</ויקי>", "", text, flags=re.S)
     text = re.sub(r"[ \t]*__(?:TOC|NOTOC|NOSUB)__", "", text)

@@ -148,7 +148,7 @@ module.exports = function textPages({siteConfig, baseUrl}) {
             licence: data.source_licence ?? null, licenceUrl: country.licenceUrl ?? null,
             updatedOn: day(data.source_revised_at),
             consolidated: data.text_version === 'consolidated',
-            ...values?.(data),
+            ...values?.(data, id),
             remarks: list ? siteLinks(toHtml(list), baseUrl, folder) : null, remarksCount,
             html: pieces.notYet ? futureNotes(text, fill(pieces.notYet, {})) : text,
             data: inScript({id, name: law.name, description: law.description}),

@@ -151,10 +151,17 @@ Every word of a law is looked for, in its place, in the files of the law and its
 | הוצלב מול מקור רשמי | every publication has a file, and every word was found |
 | נמצא הבדל | words or numbers that are not as in the files; the page lists them |
 | הוצלב חלקית | nothing differs, but some publications have no file |
-| לא הוצלב | no file at all; and every regulation, whose booklets are only on the gazette's site |
+| לא הוצלב | no file at all |
 
 A slip that a person has checked against the official file is mended through `data/corrections/israel.json`, which
 `convert.py` applies to the text of the source and which names the file.
+
+Regulations are compared with their booklets in the same way (`crosscheck_regulations.py`, ~7 minutes; it needs the texts of
+the booklets in `data/raw/israel/gazette/text` and writes `data/crosscheck/israel-regulations.json`: publications, those
+without a readable text, open places). Their pages never say "נמצא הבדל": the hidden text of a scanned booklet is often itself
+wrong. Of twelve numbers that differed inside the very same sentence, the printed page agreed with ours in eleven.
+A slip of ours that was read in its sentence and confirmed by the booklet goes into `data/corrections/israel-regulations.json`,
+in the form of `israel.json`; `regulations.py` applies it before it reads the text.
 
 `data/crosscheck/israel-rebuilt.json` lists laws that were put together anew from the original and every amendment, read
 with `digital.py`, and compared with the page (first twenty: 2026-12-29); their page says so. The drafts and the steps are

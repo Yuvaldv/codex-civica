@@ -149,10 +149,10 @@ def page_body(law: Law, link) -> str:
     return render_body(law, LABELS, link, nest_history=True, aside=remarks.is_remark)
 
 
-def corrected(law_id: str, content: str) -> str:
+def corrected(law_id: str, content: str, corrections: Path = CORRECTIONS) -> str:
     """Slips of the source that a person has checked against the official file (`data/corrections/israel.json`).
     When the source has mended one itself, its line no longer applies and is left alone."""
-    known = json.loads(CORRECTIONS.read_text(encoding="utf-8")) if CORRECTIONS.exists() else {}
+    known = json.loads(corrections.read_text(encoding="utf-8")) if corrections.exists() else {}
     for c in known.get(law_id, []):
         if content.count(c["find"]) == 1:
             content = content.replace(c["find"], c["replace"])

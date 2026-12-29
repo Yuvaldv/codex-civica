@@ -242,6 +242,16 @@ function lawPage(id) {
   };
 }
 
+/** How a regulation compared with its booklets (pipeline/israel/crosscheck_regulations.py): its publications, those without a text, the open places. */
+function compared(id) {
+  const [publications, unread, open] = json('data/crosscheck/israel-regulations.json')[id] ?? [];
+  return {
+    publications, unread, open,
+    notCompared: publications === undefined, compared: publications !== undefined,
+    matched: unread === 0 && open === 0, partlyCompared: Boolean(unread || open), onePlace: open === 1, places: open > 1,
+  };
+}
+
 // ─── The collections ────────────────────────────────────────────────────────
 
 const byName = (a, b) => a.name.localeCompare(b.name, 'he', {numeric: true});
@@ -253,7 +263,8 @@ module.exports = {
     sort: (a, b) => a.name.localeCompare(b.name, 'he'),
     editText: linkForms,
     takeRemarks,
-    values: data => ({
+    values: (data, id) => ({
+      ...compared(id),
       warning: data.warning ?? null, warningNote: data.warning_note ?? null,
       booklet: data.gazette_booklet ?? null, gazetteUrl: gazetteUrl(data),
     }),
