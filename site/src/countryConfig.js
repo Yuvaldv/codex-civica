@@ -6,7 +6,7 @@ import {wordsFor} from './words';
 export {COUNTRIES};
 export const READY = COUNTRIES.filter(country => country.ready);
 
-// Not anchored to the start: the address may include the site's baseUrl (/codex-civica/laws/israel/2000001).
+// Not anchored to the start: the address may include the site's baseUrl.
 const isUnder = (pathname, path) => pathname.endsWith(`/${path}`) || pathname.includes(`/${path}/`);
 
 /** {country, name, collection} of a page of a collection, or null. */

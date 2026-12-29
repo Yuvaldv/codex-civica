@@ -5,7 +5,7 @@ on:
     branches: [main]
   workflow_dispatch:
 
-# One at a time: two that finish together both push to gh-pages, and one of them fails.
+# One at a time: two that finish together would mix their files.
 concurrency:
   group: deploy
 
@@ -13,7 +13,8 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     permissions:
-      contents: write
+      contents: read
+      id-token: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -27,8 +28,22 @@ jobs:
       - name: Build site
         run: npm run build
         working-directory: site
-      - name: Deploy to GitHub Pages
-        uses: peaceiris/actions-gh-pages@v4
+      # infra/aws/codex-civica.yaml made the bucket, the distribution and the role. There is no key: GitHub proves
+      # who it is, and AWS lets in only the main branch of this repository.
+      - uses: aws-actions/configure-aws-credentials@v4
         with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./site/build
+          role-to-assume: arn:aws:iam::214584445213:role/codex-civica-PublishRole-WFaeT15PDx1E
+          aws-region: us-east-1
+      - name: Publish to AWS
+        working-directory: site
+        env:
+          BUCKET: s3://codex-civica-sitebucket-gm0mueamjnk6
+          DISTRIBUTION: EMI395SO6AFIB
+        # First what the pages need, then the pages, and only then remove what is no longer in use.
+        # The names in assets/ change with their content. CloudFront keeps the rest until the invalidation.
+        run: |
+          aws configure set default.s3.max_concurrent_requests 50
+          aws s3 sync build/assets $BUCKET/assets --only-show-errors --cache-control "public, max-age=31536000, immutable"
+          aws s3 sync build $BUCKET --exclude "assets/*" --only-show-errors --delete --cache-control "public, max-age=300, s-maxage=31536000"
+          aws cloudfront create-invalidation --distribution-id $DISTRIBUTION --paths "/*" --query Invalidation.Status
+          aws s3 sync build/assets $BUCKET/assets --only-show-errors --delete --size-only

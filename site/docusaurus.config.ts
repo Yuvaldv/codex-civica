@@ -71,8 +71,8 @@ const config: Config = {
     v4: true,
   },
 
-  url: 'https://yuvaldv.github.io',
-  baseUrl: '/codex-civica/',
+  url: 'https://codexcivica.org',
+  baseUrl: '/',
 
   // Until Israel is complete, search engines are told not to list any page, and there is no sitemap.
   // To open the site to them: remove this line, and add the sitemap to static/robots.txt again:
@@ -181,7 +181,7 @@ const config: Config = {
         ...READY.map(({collections: {laws}, flag}) => ({
           type: 'html' as const,
           position: 'left' as const,
-          value: `<a href="/codex-civica/${laws.path}" class="navbar__link navbar-flag" title="${laws.indexLabel}" aria-label="${laws.indexLabel}">${flag}</a>`,
+          value: `<a href="/${laws.path}" class="navbar__link navbar-flag" title="${laws.indexLabel}" aria-label="${laws.indexLabel}">${flag}</a>`,
         })),
         {
           href: 'https://github.com/Yuvaldv/codex-civica',

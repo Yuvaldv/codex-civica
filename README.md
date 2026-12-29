@@ -2,7 +2,7 @@
 
 The laws of the world as clean, readable, searchable text. Free, with no sign-up.
 
-> **Live:** https://yuvaldv.github.io/codex-civica/
+> **Live:** https://codexcivica.org
 
 ## What this is
 
