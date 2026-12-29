@@ -5,6 +5,8 @@
 // `ready: false` keeps a country's pages reachable by address, for review, but out of the
 // menus, the home page, the search and the sitemap, and tells search engines not to list them.
 //
+// `noindex: true` publishes a country, but still tells search engines not to list it.
+//
 // Read by the browser code, docusaurus.config.ts and the scripts, so it is CommonJS.
 'use strict';
 

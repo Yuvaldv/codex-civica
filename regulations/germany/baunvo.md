@@ -59,7 +59,7 @@ generated_by: "pipeline/germany/convert.py"
 - **(6)** Im Bebauungsplan kann festgesetzt werden, dass alle oder einzelne Ausnahmen, die in den Baugebieten nach den §§ 2 bis 9 vorgesehen sind,
   - **1.** nicht Bestandteil des Bebauungsplans werden oder
   - **2.** in dem Baugebiet allgemein zulässig sind, sofern die allgemeine Zweckbestimmung des Baugebiets gewahrt bleibt.
-- **(7)** In Bebauungsplänen für Baugebiete nach den §§ 4 bis 9 kann, wenn besondere städtebauliche Gründe dies rechtfertigen (§ 9 Absatz 3 des Baugesetzbuchs), festgesetzt werden, dass in bestimmten Geschossen, Ebenen oder sonstigen Teilen baulicher Anlagen
+- **(7)** In Bebauungsplänen für Baugebiete nach den §§ 4 bis 9 kann, wenn besondere städtebauliche Gründe dies rechtfertigen ([§ 9 Absatz 3](../../laws/germany/bbaug.md#paragraf-9) des Baugesetzbuchs), festgesetzt werden, dass in bestimmten Geschossen, Ebenen oder sonstigen Teilen baulicher Anlagen
   - **1.** nur einzelne oder mehrere der in dem Baugebiet allgemein zulässigen Nutzungen zulässig sind,
   - **2.** einzelne oder mehrere der in dem Baugebiet allgemein zulässigen Nutzungen unzulässig sind oder als Ausnahme zugelassen werden können oder
   - **3.** alle oder einzelne Ausnahmen, die in den Baugebieten nach den §§ 4 bis 9 vorgesehen sind, nicht zulässig oder, sofern die allgemeine Zweckbestimmung des Baugebiets gewahrt bleibt, allgemein zulässig sind.
@@ -117,7 +117,7 @@ generated_by: "pipeline/germany/convert.py"
   - **1.** Anlagen für zentrale Einrichtungen der Verwaltung,
   - **2.** Vergnügungsstätten, soweit sie nicht wegen ihrer Zweckbestimmung oder ihres Umfangs nur in Kerngebieten allgemein zulässig sind,
   - **3.** Tankstellen.
-- **(4)** Für besondere Wohngebiete oder Teile solcher Gebiete kann, wenn besondere städtebauliche Gründe dies rechtfertigen (§ 9 Absatz 3 des Baugesetzbuchs), festgesetzt werden, dass
+- **(4)** Für besondere Wohngebiete oder Teile solcher Gebiete kann, wenn besondere städtebauliche Gründe dies rechtfertigen ([§ 9 Absatz 3](../../laws/germany/bbaug.md#paragraf-9) des Baugesetzbuchs), festgesetzt werden, dass
   - **1.** oberhalb eines im Bebauungsplan bestimmten Geschosses nur Wohnungen zulässig sind oder
   - **2.** in Gebäuden ein im Bebauungsplan bestimmter Anteil der zulässigen Geschossfläche oder eine bestimmte Größe der Geschossfläche für Wohnungen zu verwenden ist.
 
@@ -199,7 +199,7 @@ generated_by: "pipeline/germany/convert.py"
 - **(3)** Ausnahmsweise können zugelassen werden
   - **1.** Tankstellen, die nicht unter Absatz 2 Nummer 5 fallen,
   - **2.** Wohnungen, die nicht unter Absatz 2 Nummer 6 und 7 fallen.
-- **(4)** Für Teile eines Kerngebiets kann, wenn besondere städtebauliche Gründe dies rechtfertigen (§ 9 Absatz 3 des Baugesetzbuchs), festgesetzt werden, dass
+- **(4)** Für Teile eines Kerngebiets kann, wenn besondere städtebauliche Gründe dies rechtfertigen ([§ 9 Absatz 3](../../laws/germany/bbaug.md#paragraf-9) des Baugesetzbuchs), festgesetzt werden, dass
   - **1.** oberhalb eines im Bebauungsplan bestimmten Geschosses nur Wohnungen zulässig sind oder
   - **2.** in Gebäuden ein im Bebauungsplan bestimmter Anteil der zulässigen Geschossfläche oder eine bestimmte Größe der Geschossfläche für Wohnungen zu verwenden ist.
   - Dies gilt auch, wenn durch solche Festsetzungen dieser Teil des Kerngebiets nicht vorwiegend der Unterbringung von Handelsbetrieben sowie der zentralen Einrichtungen der Wirtschaft, der Verwaltung und der Kultur dient.
@@ -243,7 +243,7 @@ generated_by: "pipeline/germany/convert.py"
   - **1.** Einkaufszentren,
   - **2.** großflächige Einzelhandelsbetriebe, die sich nach Art, Lage oder Umfang auf die Verwirklichung der Ziele der Raumordnung und Landesplanung oder auf die städtebauliche Entwicklung und Ordnung nicht nur unwesentlich auswirken können,
   - **3.** sonstige großflächige Handelsbetriebe, die im Hinblick auf den Verkauf an letzte Verbraucher und auf die Auswirkungen den in Nummer 2 bezeichneten Einzelhandelsbetrieben vergleichbar sind,
-  - sind außer in Kerngebieten nur in für sie festgesetzten Sondergebieten zulässig. Auswirkungen im Sinne des Satzes 1 Nummer 2 und 3 sind insbesondere schädliche Umwelteinwirkungen im Sinne des § 3 des Bundes-Immissionsschutzgesetzes sowie Auswirkungen auf die infrastrukturelle Ausstattung, auf den Verkehr, auf die Versorgung der Bevölkerung im Einzugsbereich der in Satz 1 bezeichneten Betriebe, auf die Entwicklung zentraler Versorgungsbereiche in der Gemeinde oder in anderen Gemeinden, auf das Orts- und Landschaftsbild und auf den Naturhaushalt. Auswirkungen im Sinne des Satzes 2 sind bei Betrieben nach Satz 1 Nummer 2 und 3 in der Regel anzunehmen, wenn die Geschossfläche 1 200 m<sup>2</sup> überschreitet. Die Regel des Satzes 3 gilt nicht, wenn Anhaltspunkte dafür bestehen, dass Auswirkungen bereits bei weniger als 1 200 m<sup>2</sup> Geschossfläche vorliegen oder bei mehr als 1 200 m<sup>2</sup> Geschossfläche nicht vorliegen; dabei sind in Bezug auf die in Satz 2 bezeichneten Auswirkungen insbesondere die Gliederung und Größe der Gemeinde und ihrer Ortsteile, die Sicherung der verbrauchernahen Versorgung der Bevölkerung und das Warenangebot des Betriebs zu berücksichtigen.
+  - sind außer in Kerngebieten nur in für sie festgesetzten Sondergebieten zulässig. Auswirkungen im Sinne des Satzes 1 Nummer 2 und 3 sind insbesondere schädliche Umwelteinwirkungen im Sinne des [§ 3](../../laws/germany/bimschg.md#paragraf-3) des Bundes-Immissionsschutzgesetzes sowie Auswirkungen auf die infrastrukturelle Ausstattung, auf den Verkehr, auf die Versorgung der Bevölkerung im Einzugsbereich der in Satz 1 bezeichneten Betriebe, auf die Entwicklung zentraler Versorgungsbereiche in der Gemeinde oder in anderen Gemeinden, auf das Orts- und Landschaftsbild und auf den Naturhaushalt. Auswirkungen im Sinne des Satzes 2 sind bei Betrieben nach Satz 1 Nummer 2 und 3 in der Regel anzunehmen, wenn die Geschossfläche 1 200 m<sup>2</sup> überschreitet. Die Regel des Satzes 3 gilt nicht, wenn Anhaltspunkte dafür bestehen, dass Auswirkungen bereits bei weniger als 1 200 m<sup>2</sup> Geschossfläche vorliegen oder bei mehr als 1 200 m<sup>2</sup> Geschossfläche nicht vorliegen; dabei sind in Bezug auf die in Satz 2 bezeichneten Auswirkungen insbesondere die Gliederung und Größe der Gemeinde und ihrer Ortsteile, die Sicherung der verbrauchernahen Versorgung der Bevölkerung und das Warenangebot des Betriebs zu berücksichtigen.
 
 ### § 12 Stellplätze und Garagen <span id="paragraf-12" />
 
@@ -252,8 +252,8 @@ generated_by: "pipeline/germany/convert.py"
 - **(3)** Unzulässig sind
   - **1.** Stellplätze und Garagen für Lastkraftwagen und Kraftomnibusse sowie für Anhänger dieser Kraftfahrzeuge in reinen Wohngebieten,
   - **2.** Stellplätze und Garagen für Kraftfahrzeuge mit einem Eigengewicht über 3,5 Tonnen sowie für Anhänger dieser Kraftfahrzeuge in Kleinsiedlungsgebieten und allgemeinen Wohngebieten.
-- **(4)** Im Bebauungsplan kann, wenn besondere städtebauliche Gründe dies rechtfertigen (§ 9 Absatz 3 des Baugesetzbuchs), festgesetzt werden, dass in bestimmten Geschossen nur Stellplätze oder Garagen und zugehörige Nebeneinrichtungen (Garagengeschosse) zulässig sind. Eine Festsetzung nach Satz 1 kann auch für Geschosse unterhalb der Geländeoberfläche getroffen werden. Bei Festsetzungen nach den Sätzen 1 und 2 sind Stellplätze und Garagen auf dem Grundstück nur in den festgesetzten Geschossen zulässig, soweit der Bebauungsplan nichts anderes bestimmt.
-- **(5)** Im Bebauungsplan kann, wenn besondere städtebauliche Gründe dies rechtfertigen (§ 9 Absatz 3 des Baugesetzbuchs), festgesetzt werden, dass in Teilen von Geschossen nur Stellplätze und Garagen zulässig sind. Absatz 4 Satz 2 und 3 gilt entsprechend.
+- **(4)** Im Bebauungsplan kann, wenn besondere städtebauliche Gründe dies rechtfertigen ([§ 9 Absatz 3](../../laws/germany/bbaug.md#paragraf-9) des Baugesetzbuchs), festgesetzt werden, dass in bestimmten Geschossen nur Stellplätze oder Garagen und zugehörige Nebeneinrichtungen (Garagengeschosse) zulässig sind. Eine Festsetzung nach Satz 1 kann auch für Geschosse unterhalb der Geländeoberfläche getroffen werden. Bei Festsetzungen nach den Sätzen 1 und 2 sind Stellplätze und Garagen auf dem Grundstück nur in den festgesetzten Geschossen zulässig, soweit der Bebauungsplan nichts anderes bestimmt.
+- **(5)** Im Bebauungsplan kann, wenn besondere städtebauliche Gründe dies rechtfertigen ([§ 9 Absatz 3](../../laws/germany/bbaug.md#paragraf-9) des Baugesetzbuchs), festgesetzt werden, dass in Teilen von Geschossen nur Stellplätze und Garagen zulässig sind. Absatz 4 Satz 2 und 3 gilt entsprechend.
 - **(6)** Im Bebauungsplan kann festgesetzt werden, dass in Baugebieten oder bestimmten Teilen von Baugebieten Stellplätze und Garagen unzulässig oder nur in beschränktem Umfang zulässig sind, soweit landesrechtliche Vorschriften nicht entgegenstehen.
 - **(7)** Die landesrechtlichen Vorschriften über die Ablösung der Verpflichtung zur Herstellung von Stellplätzen und Garagen sowie die Verpflichtung zur Herstellung von Stellplätzen und Garagen außerhalb der im Bebauungsplan festgesetzten Bereiche bleiben bei Festsetzungen nach den Absätzen 4 bis 6 unberührt.
 
@@ -276,7 +276,7 @@ generated_by: "pipeline/germany/convert.py"
 ### § 15 Allgemeine Voraussetzungen für die Zulässigkeit baulicher und sonstiger Anlagen <span id="paragraf-15" />
 
 - **(1)** Die in den §§ 2 bis 14 aufgeführten baulichen und sonstigen Anlagen sind im Einzelfall unzulässig, wenn sie nach Anzahl, Lage, Umfang oder Zweckbestimmung der Eigenart des Baugebiets widersprechen. Sie sind auch unzulässig, wenn von ihnen Belästigungen oder Störungen ausgehen können, die nach der Eigenart des Baugebiets im Baugebiet selbst oder in dessen Umgebung unzumutbar sind, oder wenn sie solchen Belästigungen oder Störungen ausgesetzt werden.
-- **(2)** Die Anwendung des Absatzes 1 hat nach den städtebaulichen Zielen und Grundsätzen des § 1 Absatz 5 des Baugesetzbuchs zu erfolgen.
+- **(2)** Die Anwendung des Absatzes 1 hat nach den städtebaulichen Zielen und Grundsätzen des [§ 1 Absatz 5](../../laws/germany/bbaug.md#paragraf-1) des Baugesetzbuchs zu erfolgen.
 - **(3)** Die Zulässigkeit der Anlagen in den Baugebieten ist nicht allein nach den verfahrensrechtlichen Einordnungen des Bundes-Immissionsschutzgesetzes und der auf seiner Grundlage erlassenen Verordnungen zu beurteilen.
 
 ## Zweiter Abschnitt Maß der baulichen Nutzung <span id="gliederung-020" />
@@ -340,10 +340,10 @@ generated_by: "pipeline/germany/convert.py"
 ### § 21a Stellplätze, Garagen und Gemeinschaftsanlagen <span id="paragraf-21a" />
 
 - **(1)** Garagengeschosse oder ihre Baumasse sind in sonst anders genutzten Gebäuden auf die Zahl der zulässigen Vollgeschosse oder auf die zulässige Baumasse nicht anzurechnen, wenn der Bebauungsplan dies festsetzt oder als Ausnahme vorsieht.
-- **(2)** Der Grundstücksfläche im Sinne des § 19 Absatz 3 sind Flächenanteile an außerhalb des Baugrundstücks festgesetzten Gemeinschaftsanlagen im Sinne des § 9 Absatz 1 Nummer 22 des Baugesetzbuchs hinzuzurechnen, wenn der Bebauungsplan dies festsetzt oder als Ausnahme vorsieht.
+- **(2)** Der Grundstücksfläche im Sinne des § 19 Absatz 3 sind Flächenanteile an außerhalb des Baugrundstücks festgesetzten Gemeinschaftsanlagen im Sinne des [§ 9 Absatz 1 Nummer 22](../../laws/germany/bbaug.md#paragraf-9) des Baugesetzbuchs hinzuzurechnen, wenn der Bebauungsplan dies festsetzt oder als Ausnahme vorsieht.
 - **(3)** Soweit § 19 Absatz 4 nicht entgegensteht, ist eine Überschreitung der zulässigen Grundfläche durch überdachte Stellplätze und Garagen bis zu 0,1 der Fläche des Baugrundstücks zulässig; eine weitergehende Überschreitung kann ausnahmsweise zugelassen werden
   - **1.** in Kerngebieten, Gewerbegebieten und Industriegebieten,
-  - **2.** in anderen Baugebieten, soweit solche Anlagen nach § 9 Absatz 1 Nummer 4 des Baugesetzbuchs im Bebauungsplan festgesetzt sind.
+  - **2.** in anderen Baugebieten, soweit solche Anlagen nach [§ 9 Absatz 1 Nummer 4](../../laws/germany/bbaug.md#paragraf-9) des Baugesetzbuchs im Bebauungsplan festgesetzt sind.
 - **(4)** Bei der Ermittlung der Geschossfläche oder der Baumasse bleiben unberücksichtigt die Flächen oder Baumassen von
   - **1.** Garagengeschossen, die nach Absatz 1 nicht angerechnet werden,
   - **2.** Stellplätzen und Garagen, deren Grundflächen die zulässige Grundfläche unter den Voraussetzungen des Absatzes 3 überschreiten,
@@ -390,19 +390,19 @@ generated_by: "pipeline/germany/convert.py"
 
 ### § 25c Überleitungsvorschrift aus Anlass der vierten Änderungsverordnung <span id="paragraf-25c" />
 
-- Ist der Entwurf eines Bauleitplans vor dem 27. Januar 1990 nach § 3 Absatz 2 des Baugesetzbuchs öffentlich ausgelegt worden, ist auf ihn diese Verordnung in der bis zum 26. Januar 1990 geltenden Fassung anzuwenden. Das Recht der Gemeinde, das Verfahren zur Aufstellung des Bauleitplans erneut einzuleiten, bleibt unberührt.
+- Ist der Entwurf eines Bauleitplans vor dem 27. Januar 1990 nach [§ 3 Absatz 2](../../laws/germany/bbaug.md#paragraf-3) des Baugesetzbuchs öffentlich ausgelegt worden, ist auf ihn diese Verordnung in der bis zum 26. Januar 1990 geltenden Fassung anzuwenden. Das Recht der Gemeinde, das Verfahren zur Aufstellung des Bauleitplans erneut einzuleiten, bleibt unberührt.
 
 ### § 25d Überleitungsvorschrift aus Anlass des Gesetzes zur Stärkung der Innenentwicklung in den Städten und Gemeinden und weiteren Fortentwicklung des Städtebaurechts <span id="paragraf-25d" />
 
-- Ist der Entwurf eines Bauleitplans vor dem 20. September 2013 nach § 3 Absatz 2 des Baugesetzbuchs öffentlich ausgelegt worden, ist auf ihn diese Verordnung in der bis zum 20. September 2013 geltenden Fassung anzuwenden. Das Recht der Gemeinde, das Verfahren zur Aufstellung des Bauleitplans erneut einzuleiten, bleibt unberührt.
+- Ist der Entwurf eines Bauleitplans vor dem 20. September 2013 nach [§ 3 Absatz 2](../../laws/germany/bbaug.md#paragraf-3) des Baugesetzbuchs öffentlich ausgelegt worden, ist auf ihn diese Verordnung in der bis zum 20. September 2013 geltenden Fassung anzuwenden. Das Recht der Gemeinde, das Verfahren zur Aufstellung des Bauleitplans erneut einzuleiten, bleibt unberührt.
 
 ### § 25e Überleitungsvorschrift aus Anlass des Gesetzes zur Mobilisierung von Bauland <span id="paragraf-25e" />
 
-- Ist der Entwurf eines Bauleitplans vor dem 23. Juni 2021 nach § 3 Absatz 2 des Baugesetzbuchs oder nach dem Planungssicherstellungsgesetz öffentlich ausgelegt worden, ist auf ihn diese Verordnung in der bis zum 23. Juni 2021 geltenden Fassung anzuwenden. Das Recht der Gemeinde, das Verfahren zur Aufstellung des Bauleitplans erneut einzuleiten, bleibt unberührt.
+- Ist der Entwurf eines Bauleitplans vor dem 23. Juni 2021 nach [§ 3 Absatz 2](../../laws/germany/bbaug.md#paragraf-3) des Baugesetzbuchs oder nach dem Planungssicherstellungsgesetz öffentlich ausgelegt worden, ist auf ihn diese Verordnung in der bis zum 23. Juni 2021 geltenden Fassung anzuwenden. Das Recht der Gemeinde, das Verfahren zur Aufstellung des Bauleitplans erneut einzuleiten, bleibt unberührt.
 
 ### § 25f Überleitungsvorschrift aus Anlass des Gesetzes zur sofortigen Verbesserung der Rahmenbedingungen für die erneuerbaren Energien im Städtebaurecht <span id="paragraf-25f" />
 
-- Ist der Entwurf eines Bauleitplans vor dem 1. Januar 2023 nach § 3 Absatz 2 des Baugesetzbuchs öffentlich ausgelegt oder nach § 3 Absatz 1 des Planungssicherstellungsgesetzes im Internet veröffentlicht worden, ist auf ihn diese Verordnung in der bis zum 1. Januar 2023 geltenden Fassung anzuwenden. Das Recht der Gemeinde, das Verfahren zur Aufstellung des Bauleitplans erneut einzuleiten, bleibt unberührt.
+- Ist der Entwurf eines Bauleitplans vor dem 1. Januar 2023 nach [§ 3 Absatz 2](../../laws/germany/bbaug.md#paragraf-3) des Baugesetzbuchs öffentlich ausgelegt oder nach § 3 Absatz 1 des Planungssicherstellungsgesetzes im Internet veröffentlicht worden, ist auf ihn diese Verordnung in der bis zum 1. Januar 2023 geltenden Fassung anzuwenden. Das Recht der Gemeinde, das Verfahren zur Aufstellung des Bauleitplans erneut einzuleiten, bleibt unberührt.
 
 ### § 25g Überleitungsvorschrift aus Anlass des Gesetzes zur Stärkung der Digitalisierung im Bauleitplanverfahren und zur Änderung weiterer Vorschriften <span id="paragraf-25g" />
 

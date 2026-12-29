@@ -1,0 +1,31 @@
+---
+title: "Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 10 Euro (Gedenkmünze \"200. Geburtstag des Chemikers Justus von Liebig\")"
+long_title: "Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 10 Euro (Gedenkmünze \"200. Geburtstag des Chemikers Justus von Liebig\")"
+abbreviations: ["Münz10EuroBek 2003-03"]
+kind: "Bekanntmachung"
+publication_date: "2003-03-13"
+published_in: ["BGBl I 2003, 403"]
+text_from: "2003-03-27"
+text_version: "consolidated"
+source_name: "Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz)"
+source_url: "https://www.gesetze-im-internet.de/m_nz10eurobek_2003-03/"
+source_retrieved_at: "2026-12-29"
+generated_by: "pipeline/germany/convert.py"
+---
+# Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 10 Euro (Gedenkmünze "200. Geburtstag des Chemikers Justus von Liebig")
+
+<span id="text" />
+
+- Gemäß den §§ 2, 4 und 5 des Münzgesetzes vom 16. Dezember 1999 (BGBl. I S. 2402) hat die Bundesregierung beschlossen, zum Thema "200. Geburtstag des Chemikers Justus von Liebig" eine deutsche Euro-Gedenkmünze im Nennwert von 10 Euro prägen zu lassen.<br/>Die Auflage der Münze beträgt 2400000 Stück, darunter 350000 Stück in Spiegelglanzausführung. Die Prägung erfolgt durch die Hamburgische Münze. Die Münze wird ab dem 8. Mai 2003 in den Verkehr gebracht. Sie besteht aus einer Legierung von 925 Tausendteilen Silber und 75 Tausendteilen Kupfer, hat einen Durchmesser von 32,5 Millimetern und eine Masse von 18 Gramm. Das Gepräge auf beiden Seiten ist erhaben und wird von einem schützenden, glatten Randstab umgeben.<br/>Die Bildseite kombiniert in besonders gelungener Weise ein einprägsames Portrait Liebigs mit den Symbolen seiner wichtigsten Leistungen. Die Ähren stehen für Liebig als Begründer der Agrikulturchemie, das Laboratoriumsgebäude symbolisiert das durch ihn eingeführte Lernen durch Forschung und der Ausschnitt aus dem Periodensystem der Elemente würdigt Liebigs revolutionären Beitrag zur Analytik organischer Stoffe.<br/>Die Wertseite harmoniert in ihrer Klarheit und Prägnanz mit der klar strukturierten Bildseite. Wertziffer, Adler, Jahreszahl, Münzzeichen ("J") und der Schriftzug "Bundesrepublik Deutschland" bilden eine ausgewogene Komposition, die durch die zwölf Europasterne ergänzt wird.<br/>Der glatte Münzrand enthält in vertiefter Prägung die Inschrift:<br/>"FORSCHEN () LEHREN () ANWENDEN () ()".<br/>Der Entwurf der Münze stammt von Bodo Broschat, Berlin.
+
+## Schlussformel <span id="schlussformel" />
+
+- Der Bundesminister der Finanzen
+
+<span id="text-2" />
+
+- <small><br/>(Fundstelle: BGBl. I 2003, 403)</small><br/><br/><img src="/img/germany/m_nz10eurobek_2003-03/bgbl1_2003_j0403_0010.jpg" alt="Abbildung" />
+
+## Hinweise der Quelle <span id="hinweise-der-quelle" />
+
+- <small>(+++ Textnachweis ab: 27. 3.2003 +++)</small>

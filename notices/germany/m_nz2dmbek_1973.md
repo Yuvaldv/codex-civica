@@ -1,0 +1,40 @@
+---
+title: "Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 2 Deutschen Mark"
+long_title: "Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 2 Deutschen Mark"
+abbreviations: ["Münz2DMBek 1973"]
+kind: "Bekanntmachung"
+publication_date: "1973-06-15"
+published_in: ["BGBl I 1973, 602"]
+not_shown: 1
+text_version: "consolidated"
+source_name: "Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz)"
+source_url: "https://www.gesetze-im-internet.de/m_nz2dmbek_1973/"
+source_retrieved_at: "2026-12-29"
+generated_by: "pipeline/germany/convert.py"
+---
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 2 Deutschen Mark
+
+<span id="text" />
+
+- **(1)** Auf Grund des Gesetzes über die Ausprägung von Scheidemünzen vom 8. Juli 1950 (Bundesgesetzbl. S. 323) gibt der Bund nachfolgend beschriebene, für den Zahlungsverkehr bestimmte Bundesmünze im Nennwert von 2 Deutschen Mark heraus. Die Münze wird in hoher Auflage geprägt und soll - ebenso wie die Adenauer-Münze - die Max-Planck-Münze zu 2 Deutsche Mark ersetzen, die in Kürze außer Kurs gesetzt wird. Mit der Ausgabe der neuen Münze wird am 1. Juli 1973 begonnen.
+- **(2)** Die Bildseite der Münze zeigt das Kopfbild des ersten Bundespräsidenten Professor Dr. Theodor Heuss im Profil mit der Umschrift:
+  - BUNDESREPUBLIK DEUTSCHLAND . 1949-1969.
+- **(3)** Die Wertseite der Münze zeigt in der Mitte den Bundesadler. Das Adlerbild ist von der Umschrift:
+  - BUNDESREPUBLIK DEUTSCHLAND
+    - 2 DEUTSCH MARK
+  - umschlossen. Dabei steht die Wertziffer 2 in der Mitte unter dem Adler. Oberhalb des Adlerkopfes ist die jeweilige Jahreszahl, beginnend mit 1970, unterhalb der rechten Kralle eines der Münzzeichen (D, F, G oder J) angebracht.
+- **(4)** Die Prägung auf beiden Seiten der Münze ist erhaben und wird von einem schützenden glatten Randstab umgeben.
+- **(5)** Der glatte Münzrand ist mit der vertieften Inschrift:
+  - EINIGKEIT UND RECHT UND FREIHEIT
+  - versehen. Zwischen jedem der Worte ist ein Ornament, am Schluß der Inschrift sind zwei Ornamente angebracht.
+- **(6)** Die Münze hat ein Gewicht von 7 Gramm und einen Durchmesser von 26,75 Millimeter und entspricht somit in Gewicht und Abmessungen der Max-Planck- und der Adenauer-Münze. Sie besteht überwiegend aus einer Kupfer-Nickel-Legierung (75 Prozent Kupfer und 25 Prozent Nickel) und hat einen Reinnickelkern.
+- **(7)** Der Entwurf der Münze stammt von dem Bildhauer Karl-Ulrich Nuss, 7051 Strümpfelbach.
+- **(8)** Dies wird namens der Bundesregierung bekanntgemacht.
+
+## Schlußformel <span id="schlussformel" />
+
+- Der Bundesminister der Finanzen
+
+## Abbildung der Münze <span id="text-2" />
+
+- (Inhalt: nicht darstellbare Abbildung)<br/><small>Fundstelle: BGBl I 1973, 602</small>

@@ -1,0 +1,45 @@
+---
+title: "Dritte Verordnung zur Änderung der Approbationsordnung für Ärzte"
+long_title: "Dritte Verordnung zur Änderung der Approbationsordnung für Ärzte"
+abbreviations: ["ÄApprOÄndV 3"]
+kind: "Verordnung"
+publication_date: "1981-07-15"
+published_in: ["BGBl I 1981, 660"]
+text_from: "1981-08-01"
+text_version: "consolidated"
+source_name: "Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz)"
+source_url: "https://www.gesetze-im-internet.de/_appro_ndv_3/"
+source_retrieved_at: "2026-12-29"
+generated_by: "pipeline/germany/convert.py"
+---
+# Dritte Verordnung zur Änderung der Approbationsordnung für Ärzte
+
+## Eingangsformel <span id="eingangsformel" />
+
+- Auf Grund des § 4 der Bundesärzteordnung in der Fassung der Bekanntmachung vom 14. Oktober 1977 (BGBl. I S. 1885) wird mit Zustimmung des Bundesrates verordnet:
+
+## Art 1 <span id="art-1" />
+
+- \-
+
+## Art 2 Ausnahmeregelung <span id="art-2" />
+
+- **(1)** Abweichend von § 1 Abs. 2 Nr. 2 und 3 der Approbationsordnung für Ärzte können Studierende der Medizin, die im März 1981 erfolglos an der vollständigen Ärztlichen Vorprüfung teilgenommen haben, den Ersten Abschnitt der Ärztlichen Prüfung nach einem Studium der Medizin von einem halben Jahr, den Zweiten Abschnitt der Ärztlichen Prüfung nach einem Studium der Medizin von zweieinhalb Jahren nach Bestehen der Ärztlichen Vorprüfung ablegen, soweit sie bereits im Sommersemester 1981 Unterrichtsveranstaltungen gemäß Anlage 2 zur Approbationsordnung für Ärzte regelmäßig und mit Erfolg besucht haben.
+- **(2)** In den Fällen des Absatzes 1 können bei Meldung zum Ersten Abschnitt der Ärztlichen Prüfung abweichend von § 10 Abs. 5 der Approbationsordnung für Ärzte die Bescheinigungen über Veranstaltungen nach Anlage 2 zur Approbationsordnung für Ärzte, die die Studenten im Sommersemester 1981 regelmäßig und mit Erfolg besucht haben, anerkannt werden.
+- **(3)** Studierende nach Absatz 1 können abweichend von § 20 Abs. 1 der Approbationsordnung für Ärzte zu einer weiteren Wiederholung der Ärztlichen Vorprüfung zugelassen werden.
+
+## Art 3 <span id="art-3" />
+
+- Diese Verordnung gilt nach § 13 des Dritten Überleitungsgesetzes in Verbindung mit [§ 15](../../laws/germany/b_o.md#paragraf-15) der Bundesärzteordnung auch im Land Berlin.
+
+## Art 4 <span id="art-4" />
+
+- Diese Verordnung tritt am 1. August 1981 in Kraft.
+
+## Schlußformel <span id="schlussformel" />
+
+- Der Bundesminister für Jugend, Familie und Gesundheit
+
+## Hinweise der Quelle <span id="hinweise-der-quelle" />
+
+- <small>(+++ Textnachweis ab: 1. 8.1981 +++)</small>

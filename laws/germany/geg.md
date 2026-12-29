@@ -206,7 +206,7 @@ generated_by: "pipeline/germany/convert.py"
   - **6.** die aus grünem Wasserstoff oder den daraus hergestellten Derivaten erzeugte Wärme oder
   - **7.** die dem Erdboden oder dem Wasser entnommene und technisch nutzbar gemachte oder aus Wärme nach den Nummern 1 bis 6 technisch nutzbar gemachte Kälte.
 - **(3)** Biomasse im Sinne des Absatzes 1 Nummer 4a ist oder sind
-  - **1.** Anbaubiomasse nach § 2 Absatz 24 der Biomassestrom-Nachhaltigkeitsverordnung,
+  - **1.** Anbaubiomasse nach [§ 2 Absatz 24](../../regulations/germany/biost-nachv_2021.md#paragraf-2) der Biomassestrom-Nachhaltigkeitsverordnung,
   - **2.** Rohstoffe nach Anhang IX der Richtlinie (EU) 2018/2001,
   - **3.** sonstige Bioabfälle, die nicht in Anhang IX der Richtlinie (EU) 2018/2001 aufgeführt sind.
   - Satz 1 ist jeweils mit der Maßgabe anzuwenden, dass
@@ -217,7 +217,7 @@ generated_by: "pipeline/germany/convert.py"
     - **c)** gasförmige Biomasse in einer Anlage zur Erzeugung von Wärme oder Kälte mit einer Gesamtfeuerungswärmeleistung von 2 Megawatt oder mehr.
 - **(4)** Biomasse im Sinne des Absatzes 2 Nummer 5 ist oder sind
   - **1.** Biomasse im Sinne der Biomasseverordnung vom 21. Juni 2001 (BGBl. I S. 1234), die zuletzt durch Artikel 8 des Gesetzes vom 13. Oktober 2016 (BGBl. I S. 2258) geändert worden ist,
-  - **2.** Altholz der Kategorien A I und A II nach § 2 Nummer 4 Buchstabe a und b der Altholzverordnung vom 15. August 2002 (BGBl. I S. 3302), die zuletzt durch Artikel 120 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist,
+  - **2.** Altholz der Kategorien A I und A II nach [§ 2 Nummer 4 Buchstabe a und b](../../regulations/germany/altholzv.md#paragraf-2) der Altholzverordnung vom 15. August 2002 (BGBl. I S. 3302), die zuletzt durch Artikel 120 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist,
   - **3.** biologisch abbaubare Anteile von Abfällen aus Haushalten und Industrie,
   - **4.** Deponiegas,
   - **5.** Klärgas,
@@ -236,7 +236,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ### § 4 Vorbildfunktion der öffentlichen Hand <span id="paragraf-4" />
 
-- **(1)** Einem Nichtwohngebäude, das sich im Eigentum der öffentlichen Hand befindet und von einer Behörde genutzt wird, kommt eine Vorbildfunktion zu. § 13 Absatz 2 des Bundes-Klimaschutzgesetzes vom 12. Dezember 2019 (BGBl. I S. 2513) bleibt unberührt.
+- **(1)** Einem Nichtwohngebäude, das sich im Eigentum der öffentlichen Hand befindet und von einer Behörde genutzt wird, kommt eine Vorbildfunktion zu. [§ 13 Absatz 2](./ksg.md#paragraf-13) des Bundes-Klimaschutzgesetzes vom 12. Dezember 2019 (BGBl. I S. 2513) bleibt unberührt.
 - **(2)** Wenn die öffentliche Hand ein Nichtwohngebäude im Sinne des Absatzes 1 Satz 1 errichtet oder einer größeren Renovierung gemäß [§ 3 Absatz 1 Nummer 13a](#paragraf-3) unterzieht, muss sie prüfen, ob und in welchem Umfang Erträge durch die Errichtung einer im unmittelbaren räumlichen Zusammenhang mit dem Gebäude stehenden Anlage zur Erzeugung von Strom aus solarer Strahlungsenergie oder durch solarthermische Anlagen zur Wärme- und Kälteerzeugung erzielt und genutzt werden können.
 - **(3)** Die öffentliche Hand informiert über die Erfüllung der Vorbildfunktion im Internet oder auf sonstige geeignete Weise; dies kann im Rahmen der Information der Öffentlichkeit nach den Bestimmungen des Bundes und der Länder über den Zugang zu Umweltinformationen geschehen. Der Bund berichtet über die Erfüllung der Vorbildfunktion im Klimaschutzbericht der Bundesregierung.
 - **(4)** Die Länder können durch Landesrecht für öffentliche Gebäude, mit Ausnahme der öffentlichen Gebäude des Bundes, eigene Regelungen zur Erfüllung der Vorbildfunktion treffen und zu diesem Zweck über die Vorschriften dieses Gesetzes hinausgehen. Hiervon ausgenommen sind Vorgaben für die Berechnungsgrundlagen und -verfahren nach Teil 2 Abschnitt 3.
@@ -392,14 +392,14 @@ generated_by: "pipeline/germany/convert.py"
     - **b)** diese Gebäude unmittelbar mit der flüssigen oder gasförmigen Biomasse versorgt werden; mehrere Gebäude müssen gemeinsam versorgt werden,
   - **2.** für gasförmige Biomasse, die aufbereitet und in das Erdgasnetz eingespeist worden ist (Biomethan) und in zu errichtenden Gebäuden eingesetzt wird, kann abweichend von Anlage 4 Nummer 6 für den nicht erneuerbaren Anteil
     - **a)** der Wert 0,7 verwendet werden, wenn die Nutzung des Biomethans in einem Brennwertkessel erfolgt, oder
-    - **b)** der Wert 0,5 verwendet werden, wenn die Nutzung des Biomethans in einer hocheffizienten KWK-Anlage im Sinne des § 2 Nummer 8a des Kraft-Wärme-Kopplungsgesetzes vom 21. Dezember 2015 (BGBl. I S. 2498), das zuletzt durch Artikel 266 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, erfolgt, und wenn
+    - **b)** der Wert 0,5 verwendet werden, wenn die Nutzung des Biomethans in einer hocheffizienten KWK-Anlage im Sinne des [§ 2 Nummer 8a](./kwkg_2016.md#paragraf-2) des Kraft-Wärme-Kopplungsgesetzes vom 21. Dezember 2015 (BGBl. I S. 2498), das zuletzt durch Artikel 266 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, erfolgt, und wenn
     - **c)** bei der Aufbereitung und Einspeisung des Biomethans die Voraussetzungen nach Anlage 1 Nummer 1 Buchstabe a bis c des Erneuerbare-Energien-Gesetzes vom 25. Oktober 2008 (BGBl. I S. 2074) in der am 31. Juli 2014 geltenden Fassung erfüllt worden sind, und
     - **d)** die Menge des entnommenen Biomethans im Wärmeäquivalent am Ende eines Kalenderjahres der Menge von Gas aus Biomasse entspricht, das an anderer Stelle in das Gasnetz eingespeist worden ist, und Massenbilanzsysteme für den gesamten Transport und Vertrieb des Biomethans von seiner Herstellung über seine Einspeisung in das Erdgasnetz und seinen Transport im Erdgasnetz bis zu seiner Entnahme aus dem Erdgasnetz verwendet worden sind,
   - **3.** für gasförmige Biomasse, die unter Druck verflüssigt worden ist (biogenes Flüssiggas) und in zu errichtenden Gebäuden eingesetzt wird, kann abweichend von Anlage 4 Nummer 6 für den nicht erneuerbaren Anteil
     - **a)** der Wert 0,7 verwendet werden, wenn die Nutzung des biogenen Flüssiggases in einem Brennwertkessel erfolgt, oder
-    - **b)** der Wert 0,5 verwendet werden, wenn die Nutzung des biogenen Flüssiggases in einer hocheffizienten KWK-Anlage im Sinne des § 2 Nummer 8a des Kraft-Wärme-Kopplungsgesetzes erfolgt, und wenn
+    - **b)** der Wert 0,5 verwendet werden, wenn die Nutzung des biogenen Flüssiggases in einer hocheffizienten KWK-Anlage im Sinne des [§ 2 Nummer 8a](./kwkg_2016.md#paragraf-2) des Kraft-Wärme-Kopplungsgesetzes erfolgt, und wenn
     - **c)** die Menge des entnommenen Gases am Ende eines Kalenderjahres der Menge von Gas aus Biomasse entspricht, das an anderer Stelle hergestellt worden ist, und Massenbilanzsysteme für den gesamten Transport und Vertrieb des biogenen Flüssiggases von seiner Herstellung über seine Zwischenlagerung und seinen Transport bis zu seiner Einlagerung in den Verbrauchstank verwendet worden sind,
-  - **4.** für die Versorgung eines neu zu errichtenden Gebäudes mit aus Erdgas oder Flüssiggas erzeugter Wärme darf abweichend von Anlage 4 Nummer 15 für die in einer hocheffizienten KWK-Anlage im Sinne des § 2 Nummer 8a des Kraft-Wärme-Kopplungsgesetzes erzeugte Wärme für den nicht erneuerbaren Anteil der Wert 0,6 verwendet werden, wenn
+  - **4.** für die Versorgung eines neu zu errichtenden Gebäudes mit aus Erdgas oder Flüssiggas erzeugter Wärme darf abweichend von Anlage 4 Nummer 15 für die in einer hocheffizienten KWK-Anlage im Sinne des [§ 2 Nummer 8a](./kwkg_2016.md#paragraf-2) des Kraft-Wärme-Kopplungsgesetzes erzeugte Wärme für den nicht erneuerbaren Anteil der Wert 0,6 verwendet werden, wenn
     - **a)** die Wärmerzeugungsanlage das zu errichtende Gebäude und ein oder mehrere bestehende Gebäude, die mit dem zu errichtenden Gebäude in einem räumlichen Zusammenhang stehen, dauerhaft mit Wärme versorgt und
     - **b)** vorhandene mit fossilen Brennstoffen beschickte Heizkessel des oder der mitversorgten bestehenden Gebäude außer Betrieb genommen werden.
   - Durch eine Maßnahme nach Satz 2 Nummer 4 darf die Wärmeversorgung des oder der mitversorgten bestehenden Gebäude nicht in der Weise verändert werden, dass die energetische Qualität dieses oder dieser Gebäude verschlechtert wird. Bei Verwendung eines Gemisches aus Erdgas und gasförmiger Biomasse wird der Wert nach Satz 2 Nummer 2 Buchstabe a und b nur auf den energetischen Anteil der gasförmigen Biomasse angewendet. Bei Verwendung eines Gemisches aus biogenem Flüssiggas und Flüssiggas wird der Wert nach Satz 2 Nummer 3 Buchstabe a und b nur auf den energetischen Anteil des biogenen Flüssiggases angewendet.
@@ -579,7 +579,7 @@ generated_by: "pipeline/germany/convert.py"
   - **4.** eine Heizungsanlage zur Nutzung von Biomasse oder grünem, blauem, orangenem oder türkisem Wasserstoff einschließlich daraus hergestellter Derivate,
   - **5.** eine Wärmepumpen-Hybridheizung bestehend aus einer elektrisch angetriebenen Wärmepumpe in Kombination mit einer Gas-, Heizöl-, Flüssiggas- oder Biomassefeuerung,
   - **6.** eine Solarthermie-Hybridheizung bestehend aus einer solarthermischen Anlage in Kombination mit einer Gas-, Heizöl-, Flüssiggas- oder Biomassefeuerung,
-  - **7.** eine hocheffiziente KWK-Anlage im Sinne des § 2 Nummer 8a des Kraft-Wärme-Kopplungsgesetzes vom 21. Dezember 2015 (BGBl. I S. 2498), das zuletzt durch Artikel 24 des Gesetzes vom 18. Dezember 2025 (BGBl. 2025 I Nr. 347) geändert worden ist, in der jeweils geltenden Fassung, gebäudeintegriert oder gebäudenah und netzintegriert,
+  - **7.** eine hocheffiziente KWK-Anlage im Sinne des [§ 2 Nummer 8a](./kwkg_2016.md#paragraf-2) des Kraft-Wärme-Kopplungsgesetzes vom 21. Dezember 2015 (BGBl. I S. 2498), das zuletzt durch Artikel 24 des Gesetzes vom 18. Dezember 2025 (BGBl. 2025 I Nr. 347) geändert worden ist, in der jeweils geltenden Fassung, gebäudeintegriert oder gebäudenah und netzintegriert,
   - **8.** eine Stromdirektheizung,
   - **9.** eine Hausübergabestation zum Anschluss an ein Wärmenetz oder
   - **10.** eine andere innovative Heizungslösung.
@@ -587,7 +587,7 @@ generated_by: "pipeline/germany/convert.py"
 
 #### § 42a Grüngas-/Grünheizölquote <span id="paragraf-42a" />
 
-- In einem bis zum 1. Dezember 2026 durch die Bundesregierung vorzulegenden Gesetz wird eine Grüngas-/Grünheizölquote eingeführt. Dieses Gesetz wird die Inverkehrbringer von Gas, Öl und Flüssiggas verpflichten, die zur Wärmeversorgung von Gebäuden in Verkehr zu bringenden Brennstoffe ab dem Jahr 2045 vollständig auf klimaneutrale Brennstoffe umzustellen, um den angemessenen Beitrag des Gebäudesektors zur Einhaltung der Ziele nach § 3 Absatz 2 des Bundes-Klimaschutzgesetzes sicherzustellen.
+- In einem bis zum 1. Dezember 2026 durch die Bundesregierung vorzulegenden Gesetz wird eine Grüngas-/Grünheizölquote eingeführt. Dieses Gesetz wird die Inverkehrbringer von Gas, Öl und Flüssiggas verpflichten, die zur Wärmeversorgung von Gebäuden in Verkehr zu bringenden Brennstoffe ab dem Jahr 2045 vollständig auf klimaneutrale Brennstoffe umzustellen, um den angemessenen Beitrag des Gebäudesektors zur Einhaltung der Ziele nach [§ 3 Absatz 2](./ksg.md#paragraf-3) des Bundes-Klimaschutzgesetzes sicherzustellen.
 
 #### § 43 Einbau einer Heizungsanlage, die mit Gas, Heizöl oder Flüssiggas beschickt wird <span id="paragraf-43" />
 
@@ -1112,7 +1112,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ### § 97 Aufgaben des bevollmächtigten Bezirksschornsteinfegers <span id="paragraf-97" />
 
-- **(1)** Bei einer heizungstechnischen Anlage prüft der bevollmächtigte Bezirksschornsteinfeger als Beliehener im Rahmen der Feuerstättenschau nach § 14 des Schornsteinfeger-Handwerksgesetzes vom 26. November 2008 (BGBl. I S. 2242) in der jeweils geltenden Fassung, ob
+- **(1)** Bei einer heizungstechnischen Anlage prüft der bevollmächtigte Bezirksschornsteinfeger als Beliehener im Rahmen der Feuerstättenschau nach [§ 14](./schfhwg.md#paragraf-14) des Schornsteinfeger-Handwerksgesetzes vom 26. November 2008 (BGBl. I S. 2242) in der jeweils geltenden Fassung, ob
   - **1.** Wärmeverteilungs- und Warmwasserleitungen, die nach § 69 Absatz 2, auch in Verbindung mit § 69 Absatz 3 und 4, gedämmt werden mussten, weiterhin ungedämmt sind und
   - **2.** die Abrechnungen und Bestätigungen nach § 96 Absatz 5 vorliegen.
 - **(2)** Bei einer heizungstechnischen Anlage, die in ein bestehendes Gebäude eingebaut wird, prüft der bevollmächtigte Bezirksschornsteinfeger im Rahmen der bauordnungsrechtlichen Abnahme der Anlage oder, wenn eine solche Abnahme nicht vorgesehen ist, als Beliehener im Rahmen der ersten Feuerstättenschau nach dem Einbau außerdem, ob
@@ -1296,7 +1296,7 @@ generated_by: "pipeline/germany/convert.py"
 
 - **(1)** Zur Ausstellung von Energieausweisen für bestehende Wohngebäude nach [§ 80 Absatz 3](#paragraf-80) sind ergänzend zu [§ 88](#paragraf-88) auch Personen berechtigt, die vor dem 25. April 2007 nach Maßgabe der Richtlinie des Bundesministeriums für Wirtschaft und Technologie über die Förderung der Beratung zur sparsamen und rationellen Energieverwendung in Wohngebäuden vor Ort vom 7. September 2006 (BAnz S. 6379) als Antragsberechtigte beim Bundesamt für Wirtschaft und Ausfuhrkontrolle registriert worden sind.
 - **(2)** Zur Ausstellung von Energieausweisen für bestehende Wohngebäude nach [§ 80 Absatz 3](#paragraf-80) sind ergänzend zu [§ 88](#paragraf-88) auch Personen berechtigt, die am 25. April 2007 über eine abgeschlossene Berufsausbildung im Baustoff-Fachhandel oder in der Baustoffindustrie und eine erfolgreich abgeschlossene Weiterbildung zum Energiefachberater im Baustoff-Fachhandel oder in der Baustoffindustrie verfügt haben. Satz 1 ist entsprechend auf Personen anzuwenden, die eine solche Weiterbildung vor dem 25. April 2007 begonnen haben, nach erfolgreichem Abschluss der Weiterbildung.
-- **(3)** Zur Ausstellung von Energieausweisen für bestehende Wohngebäude nach [§ 80 Absatz 3](#paragraf-80) sind ergänzend zu [§ 88](#paragraf-88) auch Personen berechtigt, die am 25. April 2007 über eine abgeschlossene Fortbildung auf der Grundlage des § 42a der Handwerksordnung für Energieberatung im Handwerk verfügt haben. Satz 1 ist entsprechend auf Personen anzuwenden, die eine solche Fortbildung vor dem 25. April 2007 begonnen haben, nach erfolgreichem Abschluss der Fortbildung.
+- **(3)** Zur Ausstellung von Energieausweisen für bestehende Wohngebäude nach [§ 80 Absatz 3](#paragraf-80) sind ergänzend zu [§ 88](#paragraf-88) auch Personen berechtigt, die am 25. April 2007 über eine abgeschlossene Fortbildung auf der Grundlage des [§ 42a](./hwo.md#paragraf-42a) der Handwerksordnung für Energieberatung im Handwerk verfügt haben. Satz 1 ist entsprechend auf Personen anzuwenden, die eine solche Fortbildung vor dem 25. April 2007 begonnen haben, nach erfolgreichem Abschluss der Fortbildung.
 
 ### § 114 Übergangsvorschrift über die vorläufige Wahrnehmung von Vollzugsaufgaben der Länder durch das Deutsche Institut für Bautechnik <span id="paragraf-114" />
 

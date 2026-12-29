@@ -393,7 +393,11 @@ class Parser:
                 body += nodes
                 after = remarks
                 continue
-            if unit is not None:
+            if unit is not None and label:
+                # Only says which part the provision belongs to; the official site does not show it either.
+                if plain(unit.find("gliederungstitel")):
+                    raise Unknown("a provision with the title of a part")
+            elif unit is not None:
                 number = squeeze(unit.findtext("gliederungsbez") or "").strip() or None
                 level = max(1, len(unit.findtext("gliederungskennzahl") or "") // 3)
                 heading = Node("heading", number=number, level=level,
@@ -411,6 +415,7 @@ class Parser:
                 raise Unknown("a title without a provision")
             else:
                 body += nodes + remarks
+        empty = not body  # a title, and at most the notes of the source
         if after:
             body.append(Node("heading", title=[Run("Hinweise der Quelle")], level=1, anchor="hinweise-der-quelle", children=after))
         law = Law(
@@ -422,7 +427,7 @@ class Parser:
             "abbreviations": list(dict.fromkeys(plain(x) for x in head.findall("jurabk"))),
             "date": get("ausfertigung-datum"), "statements": statements,
             "published_in": [f"{squeeze(f.findtext('periodikum') or '')} {squeeze(f.findtext('zitstelle') or '')}".strip() for f in head.findall("fundstelle")],
-            "empty": len(norms) == 1 and not after and not body,
+            "empty": empty,
             "text_from": self.text_from(norms[0]),
         }
         return Parsed(law, meta, self.pictures, exact)

@@ -78,7 +78,7 @@ function Text({pathname}) {
 
   const place = placeOf(pathname);
   const {Top, Bottom} = pageOf(place);
-  const {ready, lang, dir, locale} = place.country;
+  const {ready, noindex, lang, dir, locale} = place.country;
   return (
     <>
       <PageMetadata title={page.name} description={page.description} />
@@ -86,7 +86,7 @@ function Text({pathname}) {
         <html lang={lang} dir={dir} />
         <meta property="og:locale" content={locale} />
         <meta property="og:type" content="article" />
-        {!ready && <meta name="robots" content="noindex" />}
+        {(!ready || noindex) && <meta name="robots" content="noindex" />}
         <script type="application/ld+json">{page.jsonLd}</script>
       </Head>
       <DocBreadcrumbs metadata={{id: 'text', permalink: pathname, title: page.name}} />

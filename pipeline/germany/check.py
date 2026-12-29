@@ -54,6 +54,9 @@ def source_words(xml: bytes) -> list[str]:
         else:
             for tag in ("gliederungseinheit/gliederungsbez", "gliederungseinheit/gliederungstitel", "enbez", "titel"):
                 part = data.find(tag)
+                if tag.endswith("gliederungsbez") and data.findtext("enbez") \
+                        and not "".join("".join(t.itertext()) for t in data.findall("gliederungseinheit/gliederungstitel")).strip():
+                    continue  # which part a provision belongs to: not shown on the official site
                 if part is not None:
                     if tag == "enbez":
                         out.append(f" {(part.text or '').replace('(XXXX)', '')} ")

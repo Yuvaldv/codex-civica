@@ -21,8 +21,8 @@ const COLLECTIONS = COUNTRIES.flatMap(country => Object.entries(country.collecti
 const collectionOfFile = (file: string) => COLLECTIONS.find(({files}) => path.dirname(file) === path.join(ROOT, files));
 
 const READY = COUNTRIES.filter(country => country.ready);
-const isDraft = (url: string) =>
-  COLLECTIONS.some(({country, path: route}) => !country.ready && `${url}/`.includes(`/${route}/`));
+const isUnlisted = (url: string) =>
+  COLLECTIONS.some(({country, path: route}) => (!country.ready || (country as any).noindex) && `${url}/`.includes(`/${route}/`));
 
 function textAt(url: string): string {
   const collection = COLLECTIONS.find(({path: route}) => url.includes(`/${route}/`));
@@ -128,7 +128,7 @@ const config: Config = {
           // The date the text itself last changed, not the date of the build.
           createSitemapItems: async ({defaultCreateSitemapItems, ...params}) =>
             (await defaultCreateSitemapItems(params))
-              .filter(item => !isDraft(item.url))
+              .filter(item => !isUnlisted(item.url))
               .flatMap(item => pagesOf(item.url)?.map((url: string) => ({...item, url})) ?? [item])
               .filter(item => !isMissing(item.url)) // only says that the text is missing
               .map(item => ({...item, lastmod: textDate(item.url)})),

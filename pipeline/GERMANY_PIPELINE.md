@@ -2,13 +2,14 @@
 
 Federal law from [Gesetze im Internet](https://www.gesetze-im-internet.de/), the site of the Federal Ministry of Justice and
 the Federal Office of Justice: one XML file for each text (`gii-norm.dtd` 1.01). State and municipal law are not included.
-Germany is a draft (`"ready": false` in `site/src/countries/germany.json`).
+Published, but search engines are told not to list it (`"ready": true, "noindex": true` in `site/src/countries/germany.json`).
 
 ## Running it
 
 ```
 python pipeline/germany/convert.py --fetch            # download what changed (about 325 MB the first time)
 python pipeline/germany/convert.py --all --dry-run    # test every text, write nothing (half a minute)
+python pipeline/germany/convert.py --all              # write every page, and what is missing to data/germany/gaps.md
 python pipeline/germany/convert.py --sample           # the texts of sample.txt
 python pipeline/germany/tests/test_germany.py
 ```
@@ -38,6 +39,8 @@ Bekanntmachungen, Anordnungen, Erlasse, Verträge …). Pictures and PDF files: 
   in the text yet), `remarks`, `ending` (Aufhebung, Außerkrafttreten).
 - `builddate` in the XML is the day the file was made, not the state of the text. It is not shown.
 - Footnotes stand after their provision. Where the source prints them inside a table, their numbers stand there as links.
+- A provision's own metadata name the part it belongs to ("Art 224"). That is not a heading, and the official site does not show it.
+- Where the source has only the heading of a text, the page says so (`missing_text`).
 - "nicht darstellbar" is a note of the source for characters or pictures it could not show; the page says so at the top.
 - A jump in the numbers of paragraphs, such as (3) → (5), is reported by `convert.py`. In the texts looked at, the source has it too.
 

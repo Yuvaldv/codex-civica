@@ -94,7 +94,7 @@ generated_by: "pipeline/germany/convert.py"
   - **16.** Bestechlichkeit und Bestechung von Mandatsträgern ([§ 108e](#paragraf-108e)) und unzulässige Interessenwahrnehmung ([§ 108f](#paragraf-108f)), wenn
     - **a)** der Täter zur Zeit der Tat Mitglied einer deutschen Volksvertretung oder Deutscher ist oder
     - **b)** die Tat gegenüber einem Mitglied einer deutschen Volksvertretung oder einer Person, die zur Zeit der Tat Deutsche ist, begangen wird;
-  - **17.** Organ- und Gewebehandel (§ 18 des Transplantationsgesetzes), wenn der Täter zur Zeit der Tat Deutscher ist.
+  - **17.** Organ- und Gewebehandel ([§ 18](./tpg.md#paragraf-18) des Transplantationsgesetzes), wenn der Täter zur Zeit der Tat Deutscher ist.
 
 ##### § 6 Auslandstaten gegen international geschützte Rechtsgüter <span id="paragraf-6" />
 
@@ -442,7 +442,7 @@ generated_by: "pipeline/germany/convert.py"
 - **(2)** Wird eine rechtskräftig verhängte Strafe in einem späteren Verfahren durch eine andere Strafe ersetzt, so wird auf diese die frühere Strafe angerechnet, soweit sie vollstreckt oder durch Anrechnung erledigt ist.
 - **(3)** Ist der Verurteilte wegen derselben Tat im Ausland bestraft worden, so wird auf die neue Strafe die ausländische angerechnet, soweit sie vollstreckt ist. Für eine andere im Ausland erlittene Freiheitsentziehung gilt Absatz 1 entsprechend.
 - **(4)** Bei der Anrechnung von Geldstrafe oder auf Geldstrafe entspricht ein Tag Freiheitsentziehung einem Tagessatz. Wird eine ausländische Strafe oder Freiheitsentziehung angerechnet, so bestimmt das Gericht den Maßstab nach seinem Ermessen.
-- **(5)** Für die Anrechnung der Dauer einer vorläufigen Entziehung der Fahrerlaubnis (§ 111a der Strafprozeßordnung) auf das Fahrverbot nach § 44 gilt Absatz 1 entsprechend. In diesem Sinne steht der vorläufigen Entziehung der Fahrerlaubnis die Verwahrung, Sicherstellung oder Beschlagnahme des Führerscheins (§ 94 der Strafprozeßordnung) gleich.
+- **(5)** Für die Anrechnung der Dauer einer vorläufigen Entziehung der Fahrerlaubnis ([§ 111a](./stpo.md#paragraf-111a) der Strafprozeßordnung) auf das Fahrverbot nach § 44 gilt Absatz 1 entsprechend. In diesem Sinne steht der vorläufigen Entziehung der Fahrerlaubnis die Verwahrung, Sicherstellung oder Beschlagnahme des Führerscheins ([§ 94](./stpo.md#paragraf-94) der Strafprozeßordnung) gleich.
 
 #### Dritter Titel Strafbemessung bei mehreren Gesetzesverletzungen <span id="gliederung-010030030" />
 
@@ -878,9 +878,9 @@ generated_by: "pipeline/germany/convert.py"
 - **(1)** Entzieht das Gericht die Fahrerlaubnis, so bestimmt es zugleich, daß für die Dauer von sechs Monaten bis zu fünf Jahren keine neue Fahrerlaubnis erteilt werden darf (Sperre). Die Sperre kann für immer angeordnet werden, wenn zu erwarten ist, daß die gesetzliche Höchstfrist zur Abwehr der von dem Täter drohenden Gefahr nicht ausreicht. Hat der Täter keine Fahrerlaubnis, so wird nur die Sperre angeordnet.
 - **(2)** Das Gericht kann von der Sperre bestimmte Arten von Kraftfahrzeugen ausnehmen, wenn besondere Umstände die Annahme rechtfertigen, daß der Zweck der Maßregel dadurch nicht gefährdet wird.
 - **(3)** Das Mindestmaß der Sperre beträgt ein Jahr, wenn gegen den Täter in den letzten drei Jahren vor der Tat bereits einmal eine Sperre angeordnet worden ist.
-- **(4)** War dem Täter die Fahrerlaubnis wegen der Tat vorläufig entzogen (§ 111a der Strafprozeßordnung), so verkürzt sich das Mindestmaß der Sperre um die Zeit, in der die vorläufige Entziehung wirksam war. Es darf jedoch drei Monate nicht unterschreiten.
+- **(4)** War dem Täter die Fahrerlaubnis wegen der Tat vorläufig entzogen ([§ 111a](./stpo.md#paragraf-111a) der Strafprozeßordnung), so verkürzt sich das Mindestmaß der Sperre um die Zeit, in der die vorläufige Entziehung wirksam war. Es darf jedoch drei Monate nicht unterschreiten.
 - **(5)** Die Sperre beginnt mit der Rechtskraft des Urteils. In die Frist wird die Zeit einer wegen der Tat angeordneten vorläufigen Entziehung eingerechnet, soweit sie nach Verkündung des Urteils verstrichen ist, in dem die der Maßregel zugrunde liegenden tatsächlichen Feststellungen letztmals geprüft werden konnten.
-- **(6)** Im Sinne der Absätze 4 und 5 steht der vorläufigen Entziehung der Fahrerlaubnis die Verwahrung, Sicherstellung oder Beschlagnahme des Führerscheins (§ 94 der Strafprozeßordnung) gleich.
+- **(6)** Im Sinne der Absätze 4 und 5 steht der vorläufigen Entziehung der Fahrerlaubnis die Verwahrung, Sicherstellung oder Beschlagnahme des Führerscheins ([§ 94](./stpo.md#paragraf-94) der Strafprozeßordnung) gleich.
 - **(7)** Ergibt sich Grund zu der Annahme, daß der Täter zum Führen von Kraftfahrzeugen nicht mehr ungeeignet ist, so kann das Gericht die Sperre vorzeitig aufheben. Die Aufhebung ist frühestens zulässig, wenn die Sperre drei Monate, in den Fällen des Absatzes 3 ein Jahr gedauert hat; Absatz 5 Satz 2 und Absatz 6 gelten entsprechend.
 
 ###### § 69b Wirkung der Entziehung bei einer ausländischen Fahrerlaubnis <span id="paragraf-69b" />
@@ -893,7 +893,7 @@ generated_by: "pipeline/germany/convert.py"
 ###### § 70 Anordnung des Berufsverbots <span id="paragraf-70" />
 
 - **(1)** Wird jemand wegen einer rechtswidrigen Tat, die er unter Mißbrauch seines Berufs oder Gewerbes oder unter grober Verletzung der mit ihnen verbundenen Pflichten begangen hat, verurteilt oder nur deshalb nicht verurteilt, weil seine Schuldunfähigkeit erwiesen oder nicht auszuschließen ist, so kann ihm das Gericht die Ausübung des Berufs, Berufszweiges, Gewerbes oder Gewerbezweiges für die Dauer von einem Jahr bis zu fünf Jahren verbieten, wenn die Gesamtwürdigung des Täters und der Tat die Gefahr erkennen läßt, daß er bei weiterer Ausübung des Berufs, Berufszweiges, Gewerbes oder Gewerbezweiges erhebliche rechtswidrige Taten der bezeichneten Art begehen wird. Das Berufsverbot kann für immer angeordnet werden, wenn zu erwarten ist, daß die gesetzliche Höchstfrist zur Abwehr der von dem Täter drohenden Gefahr nicht ausreicht.
-- **(2)** War dem Täter die Ausübung des Berufs, Berufszweiges, Gewerbes oder Gewerbezweiges vorläufig verboten (§ 132a der Strafprozeßordnung), so verkürzt sich das Mindestmaß der Verbotsfrist um die Zeit, in der das vorläufige Berufsverbot wirksam war. Es darf jedoch drei Monate nicht unterschreiten.
+- **(2)** War dem Täter die Ausübung des Berufs, Berufszweiges, Gewerbes oder Gewerbezweiges vorläufig verboten ([§ 132a](./stpo.md#paragraf-132a) der Strafprozeßordnung), so verkürzt sich das Mindestmaß der Verbotsfrist um die Zeit, in der das vorläufige Berufsverbot wirksam war. Es darf jedoch drei Monate nicht unterschreiten.
 - **(3)** Solange das Verbot wirksam ist, darf der Täter den Beruf, den Berufszweig, das Gewerbe oder den Gewerbezweig auch nicht für einen anderen ausüben oder durch eine von seinen Weisungen abhängige Person für sich ausüben lassen.
 - **(4)** Das Berufsverbot wird mit der Rechtskraft des Urteils wirksam. In die Verbotsfrist wird die Zeit eines wegen der Tat angeordneten vorläufigen Berufsverbots eingerechnet, soweit sie nach Verkündung des Urteils verstrichen ist, in dem die der Maßregel zugrunde liegenden tatsächlichen Feststellungen letztmals geprüft werden konnten. Die Zeit, in welcher der Täter auf behördliche Anordnung in einer Anstalt verwahrt worden ist, wird nicht eingerechnet.
 
@@ -1045,7 +1045,7 @@ generated_by: "pipeline/germany/convert.py"
   - **1.** wenigstens leichtfertig dazu beigetragen hat, dass der Gegenstand als Tatmittel verwendet worden oder Tatobjekt gewesen ist, oder
   - **2.** das Recht an dem Gegenstand in Kenntnis der Umstände, welche die Einziehung zulassen, in verwerflicher Weise erworben hat.
 - **(3)** Bis zum Übergang des Eigentums an der Sache oder des Rechts wirkt die Anordnung der Einziehung oder die Anordnung des Vorbehalts der Einziehung als Veräußerungsverbot im Sinne des [§ 136](./bgb.md#paragraf-136) des Bürgerlichen Gesetzbuchs.
-- **(4)** In den Fällen des § 111d Absatz 1 Satz 2 der Strafprozessordnung findet § 91 der Insolvenzordnung keine Anwendung.
+- **(4)** In den Fällen des § 111d Absatz 1 Satz 2 der Strafprozessordnung findet [§ 91](./inso.md#paragraf-91) der Insolvenzordnung keine Anwendung.
 
 ##### § 76 Nachträgliche Anordnung der Einziehung des Wertersatzes <span id="paragraf-76" />
 
@@ -1095,7 +1095,7 @@ generated_by: "pipeline/germany/convert.py"
 ##### § 76b Verjährung der Einziehung von Taterträgen und des Wertes von Taterträgen <span id="paragraf-76b" />
 
 - **(1)** Die erweiterte und die selbständige Einziehung des Tatertrages oder des Wertes des Tatertrages nach den §§ 73a und 76a verjähren in 30 Jahren. Die Verjährung beginnt mit der Beendigung der rechtswidrigen Tat, durch oder für die der Täter oder Teilnehmer oder der andere im Sinne des [§ 73b](#paragraf-73b) etwas erlangt hat. Die §§ 78b und 78c gelten entsprechend.
-- **(2)** In den Fällen des § 78 Absatz 2 und des § 5 des Völkerstrafgesetzbuches verjähren die erweiterte und die selbständige Einziehung des Tatertrages oder des Wertes des Tatertrages nach den §§ 73a und 76a nicht.
+- **(2)** In den Fällen des § 78 Absatz 2 und des [§ 5](./vstgb.md#paragraf-5) des Völkerstrafgesetzbuches verjähren die erweiterte und die selbständige Einziehung des Tatertrages oder des Wertes des Tatertrages nach den §§ 73a und 76a nicht.
 
 ### Vierter Abschnitt Strafantrag, Ermächtigung, Strafverlangen <span id="gliederung-010040" />
 
@@ -1119,7 +1119,7 @@ generated_by: "pipeline/germany/convert.py"
 - **(2)** Die Frist beginnt mit Ablauf des Tages, an dem der Berechtigte von der Tat und der Person des Täters Kenntnis erlangt. Für den Antrag des gesetzlichen Vertreters und des Sorgeberechtigten kommt es auf dessen Kenntnis an.
 - **(3)** Sind mehrere antragsberechtigt oder mehrere an der Tat beteiligt, so läuft die Frist für und gegen jeden gesondert.
 - **(4)** Ist durch Tod des Verletzten das Antragsrecht auf Angehörige übergegangen, so endet die Frist frühestens drei Monate und spätestens sechs Monate nach dem Tod des Verletzten.
-- **(5)** Der Lauf der Frist ruht, wenn ein Antrag auf Durchführung eines Sühneversuchs gemäß § 380 der Strafprozeßordnung bei der Vergleichsbehörde eingeht, bis zur Ausstellung der Bescheinigung nach § 380 Abs. 1 Satz 3 der Strafprozeßordnung.
+- **(5)** Der Lauf der Frist ruht, wenn ein Antrag auf Durchführung eines Sühneversuchs gemäß [§ 380](./stpo.md#paragraf-380) der Strafprozeßordnung bei der Vergleichsbehörde eingeht, bis zur Ausstellung der Bescheinigung nach [§ 380 Abs. 1 Satz 3](./stpo.md#paragraf-380) der Strafprozeßordnung.
 
 #### § 77c Wechselseitig begangene Taten <span id="paragraf-77c" />
 
@@ -1161,7 +1161,7 @@ generated_by: "pipeline/germany/convert.py"
   - **2.** solange nach dem Gesetz die Verfolgung nicht begonnen oder nicht fortgesetzt werden kann; dies gilt nicht, wenn die Tat nur deshalb nicht verfolgt werden kann, weil Antrag, Ermächtigung oder Strafverlangen fehlen.
 - **(2)** Steht der Verfolgung entgegen, daß der Täter Mitglied des Bundestages oder eines Gesetzgebungsorgans eines Landes ist, so beginnt die Verjährung erst mit Ablauf des Tages zu ruhen, an dem
   - **1.** die Staatsanwaltschaft oder eine Behörde oder ein Beamter des Polizeidienstes von der Tat und der Person des Täters Kenntnis erlangt oder
-  - **2.** eine Strafanzeige oder ein Strafantrag gegen den Täter angebracht wird (§ 158 der Strafprozeßordnung).
+  - **2.** eine Strafanzeige oder ein Strafantrag gegen den Täter angebracht wird ([§ 158](./stpo.md#paragraf-158) der Strafprozeßordnung).
 - **(3)** Ist vor Ablauf der Verjährungsfrist ein Urteil des ersten Rechtszuges ergangen, so läuft die Verjährungsfrist nicht vor dem Zeitpunkt ab, in dem das Verfahren rechtskräftig abgeschlossen ist.
 - **(4)** Droht das Gesetz strafschärfend für besonders schwere Fälle Freiheitsstrafe von mehr als fünf Jahren an und ist das Hauptverfahren vor dem Landgericht eröffnet worden, so ruht die Verjährung in den Fällen des § 78 Abs. 3 Nr. 4 ab Eröffnung des Hauptverfahrens, höchstens jedoch für einen Zeitraum von fünf Jahren; Absatz 3 bleibt unberührt.
 - **(5)** Hält sich der Täter in einem ausländischen Staat auf und stellt die zuständige Behörde ein förmliches Auslieferungsersuchen an diesen Staat, ruht die Verjährung ab dem Zeitpunkt des Zugangs des Ersuchens beim ausländischen Staat
@@ -1237,7 +1237,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ##### § 80a Aufstacheln zum Verbrechen der Aggression <span id="paragraf-80a" />
 
-- Wer im räumlichen Geltungsbereich dieses Gesetzes öffentlich, in einer Versammlung oder durch Verbreiten eines Inhalts (§ 11 Absatz 3) zum Verbrechen der Aggression (§ 13 des Völkerstrafgesetzbuches) aufstachelt, wird mit Freiheitsstrafe von drei Monaten bis zu fünf Jahren bestraft.
+- Wer im räumlichen Geltungsbereich dieses Gesetzes öffentlich, in einer Versammlung oder durch Verbreiten eines Inhalts (§ 11 Absatz 3) zum Verbrechen der Aggression ([§ 13](./vstgb.md#paragraf-13) des Völkerstrafgesetzbuches) aufstachelt, wird mit Freiheitsstrafe von drei Monaten bis zu fünf Jahren bestraft.
 
 #### Zweiter Titel Hochverrat <span id="gliederung-020010020" />
 
@@ -1350,13 +1350,13 @@ generated_by: "pipeline/germany/convert.py"
 ##### § 89a Vorbereitung einer terroristischen Straftat; Versuch der Anstiftung und Androhung <span id="paragraf-89a" />
 
 - **(1)** Wer eine terroristische Straftat nach Satz 2 Nummer 1 bis 8 vorbereitet und dabei in den Fällen des Absatzes 2 Nummer 1 bis 3 in der Absicht handelt, diese terroristische Straftat selbst zu begehen oder in dem Wissen oder der Absicht handelt, dass seine Vorbereitungshandlung einen wirksamen Beitrag zu einer terroristischen Straftat eines anderen leisten soll, wird mit Freiheitsstrafe von sechs Monaten bis zu zehn Jahren bestraft. Terroristische Straftaten sind
-  - **1.** Mord (§ 211), Totschlag (§ 212), Völkermord (§ 6 des Völkerstrafgesetzbuches), Verbrechen gegen die Menschlichkeit (§ 7 des Völkerstrafgesetzbuches) und Kriegsverbrechen (§§ 8 bis 12 des Völkerstrafgesetzbuches),
+  - **1.** Mord (§ 211), Totschlag (§ 212), Völkermord ([§ 6](./vstgb.md#paragraf-6) des Völkerstrafgesetzbuches), Verbrechen gegen die Menschlichkeit ([§ 7](./vstgb.md#paragraf-7) des Völkerstrafgesetzbuches) und Kriegsverbrechen (§§ 8 bis 12 des Völkerstrafgesetzbuches),
   - **2.** Körperverletzungen nach [§ 224](#paragraf-224) und Körperverletzungen, die einem anderen Menschen schwere körperliche oder seelische Schäden, insbesondere der in [§ 226](#paragraf-226) bezeichneten Art, zufügen,
   - **3.** erpresserischer Menschenraub ([§ 239a](#paragraf-239a)) und Geiselnahme ([§ 239b](#paragraf-239b)),
   - **4.** Straftaten nach den §§ 303b, 305, 305a und gemeingefährliche Straftaten in den Fällen der §§ 306 bis 306c und 307 Absatz 1 bis 3, des [§ 308 Absatz 1 bis 5](#paragraf-308), des [§ 309 Absatz 1 bis 5](#paragraf-309), der §§ 313, 314 und 315 Absatz 1, 3 und 4, des [§ 316b Absatz 1 und 3](#paragraf-316b), des [§ 316c Absatz 1 bis 3](#paragraf-316c) und des [§ 317 Absatz 1](#paragraf-317),
   - **5.** Straftaten gegen die Umwelt in den Fällen des [§ 330a Absatz 1 bis 3](#paragraf-330a),
   - **6.** Straftaten nach § 19 Absatz 1 bis 3, § 20 Absatz 1 und 2 und § 20a Absatz 1 bis 3, jeweils auch in Verbindung mit § 21, und nach § 22a Absatz 1 bis 3 des Gesetzes über die Kontrolle von Kriegswaffen,
-  - **7.** Straftaten nach § 51 Absatz 1 bis 3 und § 52 Absatz 1, 3, 5 und 6 des Waffengesetzes,
+  - **7.** Straftaten nach § 51 Absatz 1 bis 3 und [§ 52 Absatz 1, 3, 5 und 6](./waffg_2002.md#paragraf-52) des Waffengesetzes,
   - **8.** Straftaten nach [§ 310 Absatz 1 und 2](#paragraf-310) und [§ 328 Absatz 1 und 2](#paragraf-328),
   - **9.** die Androhung, eine in den Nummern 1 bis 8 bezeichnete Tat zu begehen,
   - wenn die Tat bestimmt ist, die Bevölkerung auf erhebliche Weise einzuschüchtern, eine Behörde oder eine internationale Organisation rechtswidrig mit Gewalt oder durch Drohung mit Gewalt zu nötigen oder die politischen, verfassungsrechtlichen, wirtschaftlichen oder sozialen Grundstrukturen eines Staates oder einer internationalen Organisation zu beseitigen oder erheblich zu beeinträchtigen und durch die Art ihrer Begehung oder ihre Auswirkungen einen Staat oder eine internationale Organisation erheblich schädigen kann.
@@ -1843,7 +1843,7 @@ generated_by: "pipeline/germany/convert.py"
 - **(1)** Wer in einer Weise, die geeignet ist, den öffentlichen Frieden zu stören,
   - **1.** einen der in [§ 125a Satz 2 Nr. 1 bis 4](#paragraf-125a) bezeichneten Fälle des Landfriedensbruchs,
   - **2.** eine Straftat gegen die sexuelle Selbstbestimmung in den Fällen des [§ 177 Absatz 4 bis 8](#paragraf-177) oder des [§ 178](#paragraf-178),
-  - **3.** einen Mord (§ 211), Totschlag (§ 212) oder Völkermord (§ 6 des Völkerstrafgesetzbuches) oder ein Verbrechen gegen die Menschlichkeit (§ 7 des Völkerstrafgesetzbuches) oder ein Kriegsverbrechen (§§ 8, 9, 10, 11 oder 12 des Völkerstrafgesetzbuches),
+  - **3.** einen Mord (§ 211), Totschlag (§ 212) oder Völkermord ([§ 6](./vstgb.md#paragraf-6) des Völkerstrafgesetzbuches) oder ein Verbrechen gegen die Menschlichkeit ([§ 7](./vstgb.md#paragraf-7) des Völkerstrafgesetzbuches) oder ein Kriegsverbrechen (§§ 8, 9, 10, 11 oder 12 des Völkerstrafgesetzbuches),
   - **4.** eine gefährliche Körperverletzung ([§ 224](#paragraf-224)) oder eine schwere Körperverletzung ([§ 226](#paragraf-226)),
   - **5.** eine Straftat gegen die persönliche Freiheit in den Fällen des [§ 232 Absatz 3 Satz 2](#paragraf-232), des [§ 232a Absatz 3, 4 oder 5](#paragraf-232a), des [§ 232b Absatz 3 oder 4](#paragraf-232b), des [§ 233a Absatz 3 oder 4](#paragraf-233a), jeweils soweit es sich um Verbrechen handelt, der §§ 234 bis 234b, 239a oder 239b,
   - **6.** einen Raub oder eine räuberische Erpressung (§§ 249 bis 251 oder 255),
@@ -1871,11 +1871,11 @@ generated_by: "pipeline/germany/convert.py"
     - **c)** § 29 Absatz 1 Satz 1 Nummer 1, auch in Verbindung mit Absatz 6, sowie Absatz 2 und 3 des Betäubungsmittelgesetzes,
     - **d)** § 19 Absatz 1 bis 3 des Grundstoffüberwachungsgesetzes,
     - **e)** § 4 Absatz 1 und 2 des Neue-psychoaktive-Stoffe-Gesetzes,
-    - **f)** § 95 Absatz 1 bis 3 des Arzneimittelgesetzes,
-    - **g)** § 52 Absatz 1 Nummer 1 und 2 Buchstabe b und c, Absatz 2 und 3 Nummer 1 und 7 sowie Absatz 5 und 6 des Waffengesetzes,
-    - **h)** § 40 Absatz 1 bis 3 des Sprengstoffgesetzes,
-    - **i)** § 13 des Ausgangsstoffgesetzes,
-    - **j)** § 83 Absatz 1 Nummer 4 und 5 sowie Absatz 4 des Kulturgutschutzgesetzes,
+    - **f)** [§ 95 Absatz 1 bis 3](./amg_1976.md#paragraf-95) des Arzneimittelgesetzes,
+    - **g)** [§ 52 Absatz 1 Nummer 1 und 2 Buchstabe b und c, Absatz 2 und 3 Nummer 1 und 7 sowie Absatz 5 und 6](./waffg_2002.md#paragraf-52) des Waffengesetzes,
+    - **h)** [§ 40 Absatz 1 bis 3](./sprengg_1976.md#paragraf-40) des Sprengstoffgesetzes,
+    - **i)** [§ 13](./ausgstg.md#paragraf-13) des Ausgangsstoffgesetzes,
+    - **j)** [§ 83 Absatz 1 Nummer 4 und 5 sowie Absatz 4](./kgsg.md#paragraf-83) des Kulturgutschutzgesetzes,
     - **k)** den §§ 143 und 144 des Markengesetzes sowie
     - **l)** den §§ 51 und 65 des Designgesetzes.
 - **(2)** Handelsplattform im Internet im Sinne dieser Vorschrift ist jede virtuelle Infrastruktur im frei zugänglichen wie im durch technische Vorkehrungen zugangsbeschränkten Bereich des Internets, die Gelegenheit bietet, Menschen, Waren, Dienstleistungen oder Inhalte ([§ 11 Absatz 3](#paragraf-11)) anzubieten oder auszutauschen.
@@ -1905,7 +1905,7 @@ generated_by: "pipeline/germany/convert.py"
 #### § 129a Bildung terroristischer Vereinigungen <span id="paragraf-129a" />
 
 - **(1)** Wer eine Vereinigung (§ 129 Absatz 2) gründet, deren Zwecke oder deren Tätigkeit darauf gerichtet sind,
-  - **1.** Mord (§ 211) oder Totschlag (§ 212) oder Völkermord (§ 6 des Völkerstrafgesetzbuches) oder Verbrechen gegen die Menschlichkeit (§ 7 des Völkerstrafgesetzbuches) oder Kriegsverbrechen (§§ 8, 9, 10, 11 oder § 12 des Völkerstrafgesetzbuches) oder
+  - **1.** Mord (§ 211) oder Totschlag (§ 212) oder Völkermord ([§ 6](./vstgb.md#paragraf-6) des Völkerstrafgesetzbuches) oder Verbrechen gegen die Menschlichkeit ([§ 7](./vstgb.md#paragraf-7) des Völkerstrafgesetzbuches) oder Kriegsverbrechen (§§ 8, 9, 10, 11 oder [§ 12](./vstgb.md#paragraf-12) des Völkerstrafgesetzbuches) oder
   - **2.** Straftaten gegen die persönliche Freiheit in den Fällen des [§ 239a](#paragraf-239a) oder des [§ 239b](#paragraf-239b)
   - **3.** (weggefallen)
   - zu begehen, oder wer sich an einer solchen Vereinigung als Mitglied beteiligt, wird mit Freiheitsstrafe von einem Jahr bis zu zehn Jahren bestraft.
@@ -1914,7 +1914,7 @@ generated_by: "pipeline/germany/convert.py"
   - **2.** Straftaten nach den §§ 303b, 305, 305a oder gemeingefährliche Straftaten in den Fällen der §§ 306 bis 306c oder 307 Abs. 1 bis 3, des [§ 308 Absatz 1 bis 5](#paragraf-308), des [§ 309 Abs. 1 bis 5](#paragraf-309), der §§ 313, 314 oder 315 Abs. 1, 3 oder 4, des [§ 316b Abs. 1 oder 3](#paragraf-316b) oder des [§ 316c Abs. 1 bis 3](#paragraf-316c) oder des [§ 317 Abs. 1](#paragraf-317),
   - **3.** Straftaten gegen die Umwelt in den Fällen des [§ 330a Abs. 1 bis 3](#paragraf-330a),
   - **4.** Straftaten nach § 19 Absatz 1 bis 3, § 20 Absatz 1 oder 2, § 20a Absatz 1 bis 3, jeweils auch in Verbindung mit § 21, oder nach § 22a Absatz 1 bis 3 des Gesetzes über die Kontrolle von Kriegswaffen,
-  - **5.** Straftaten nach § 51 Absatz 1 bis 3 oder § 52 Absatz 1, 3, 5 oder 6 des Waffengesetzes oder
+  - **5.** Straftaten nach § 51 Absatz 1 bis 3 oder [§ 52 Absatz 1, 3, 5 oder 6](./waffg_2002.md#paragraf-52) des Waffengesetzes oder
   - **6.** Straftaten nach [§ 310 Absatz 1 oder 2](#paragraf-310) oder [§ 328 Absatz 1 oder 2](#paragraf-328)
   - zu begehen, oder wer sich an einer solchen Vereinigung als Mitglied beteiligt, wenn eine der in den Nummern 1 bis 6 bezeichneten Taten bestimmt ist, die Bevölkerung auf erhebliche Weise einzuschüchtern, eine Behörde oder eine internationale Organisation rechtswidrig mit Gewalt oder durch Drohung mit Gewalt zu nötigen oder die politischen, verfassungsrechtlichen, wirtschaftlichen oder sozialen Grundstrukturen eines Staates oder einer internationalen Organisation zu beseitigen oder erheblich zu beeinträchtigen, und durch die Art ihrer Begehung oder ihre Auswirkungen einen Staat oder eine internationale Organisation erheblich schädigen kann.
 - **(3)** Sind die Zwecke oder die Tätigkeit der Vereinigung darauf gerichtet, eine der in Absatz 1 und 2 bezeichneten Straftaten anzudrohen, ist auf Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu erkennen.
@@ -1942,7 +1942,7 @@ generated_by: "pipeline/germany/convert.py"
     - **b)** zu Gewalt- oder Willkürmaßnahmen gegen in Buchstabe a genannte Personen oder Personenmehrheiten auffordert oder
     - **c)** die Menschenwürde von in Buchstabe a genannten Personen oder Personenmehrheiten dadurch angreift, dass diese beschimpft, böswillig verächtlich gemacht oder verleumdet werden oder
   - **2.** einen in Nummer 1 Buchstabe a bis c bezeichneten Inhalt ([§ 11 Absatz 3](#paragraf-11)) herstellt, bezieht, liefert, vorrätig hält, anbietet, bewirbt oder es unternimmt, diesen ein- oder auszuführen, um ihn im Sinne der Nummer 1 zu verwenden oder einer anderen Person eine solche Verwendung zu ermöglichen.
-- **(3)** Mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe wird bestraft, wer eine unter der Herrschaft des Nationalsozialismus begangene Handlung der in § 6 Abs. 1 des Völkerstrafgesetzbuches bezeichneten Art in einer Weise, die geeignet ist, den öffentlichen Frieden zu stören, öffentlich oder in einer Versammlung billigt, leugnet oder verharmlost.
+- **(3)** Mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe wird bestraft, wer eine unter der Herrschaft des Nationalsozialismus begangene Handlung der in [§ 6 Abs. 1](./vstgb.md#paragraf-6) des Völkerstrafgesetzbuches bezeichneten Art in einer Weise, die geeignet ist, den öffentlichen Frieden zu stören, öffentlich oder in einer Versammlung billigt, leugnet oder verharmlost.
 - **(4)** Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer öffentlich oder in einer Versammlung den öffentlichen Frieden in einer die Würde der Opfer verletzenden Weise dadurch stört, dass er die nationalsozialistische Gewalt- und Willkürherrschaft billigt, verherrlicht oder rechtfertigt.
 - **(5)** Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer eine Handlung der in den §§ 6 bis 12 des Völkerstrafgesetzbuches bezeichneten Art gegen eine der in Absatz 1 Nummer 1 bezeichneten Personenmehrheiten oder gegen einen Einzelnen wegen dessen Zugehörigkeit zu einer dieser Personenmehrheiten öffentlich oder in einer Versammlung in einer Weise billigt, leugnet oder gröblich verharmlost, die geeignet ist, zu Hass oder Gewalt gegen eine solche Person oder Personenmehrheit aufzustacheln und den öffentlichen Frieden zu stören.
 - **(6)** Absatz 2 gilt auch für einen in den Absätzen 3 bis 5 bezeichneten Inhalt ([§ 11 Absatz 3](#paragraf-11)).
@@ -2017,7 +2017,7 @@ generated_by: "pipeline/germany/convert.py"
   - **2.** eines Hochverrats in den Fällen der §§ 81 bis 83 Abs. 1,
   - **3.** eines Landesverrats oder einer Gefährdung der äußeren Sicherheit in den Fällen der §§ 94 bis 96, 97a oder 100,
   - **4.** einer Geld- oder Wertpapierfälschung in den Fällen der §§ 146, 151, 152 oder einer Fälschung von Zahlungskarten mit Garantiefunktion in den Fällen des [§ 152b Abs. 1 bis 3](#paragraf-152b),
-  - **5.** eines Mordes (§ 211) oder Totschlags (§ 212) oder eines Völkermordes (§ 6 des Völkerstrafgesetzbuches) oder eines Verbrechens gegen die Menschlichkeit (§ 7 des Völkerstrafgesetzbuches) oder eines Kriegsverbrechens (§§ 8, 9, 10, 11 oder 12 des Völkerstrafgesetzbuches) oder eines Verbrechens der Aggression (§ 13 des Völkerstrafgesetzbuches),
+  - **5.** eines Mordes (§ 211) oder Totschlags (§ 212) oder eines Völkermordes ([§ 6](./vstgb.md#paragraf-6) des Völkerstrafgesetzbuches) oder eines Verbrechens gegen die Menschlichkeit ([§ 7](./vstgb.md#paragraf-7) des Völkerstrafgesetzbuches) oder eines Kriegsverbrechens (§§ 8, 9, 10, 11 oder 12 des Völkerstrafgesetzbuches) oder eines Verbrechens der Aggression ([§ 13](./vstgb.md#paragraf-13) des Völkerstrafgesetzbuches),
   - **6.** einer Straftat gegen die persönliche Freiheit in den Fällen des [§ 232 Absatz 3 Satz 2](#paragraf-232), des [§ 232a Absatz 3, 4 oder 5](#paragraf-232a), des [§ 232b Absatz 3 oder 4](#paragraf-232b), des [§ 233a Absatz 3 oder 4](#paragraf-233a), jeweils soweit es sich um Verbrechen handelt, der §§ 234 bis 234b, 239a oder 239b,
   - **7.** eines Raubes oder einer räuberischen Erpressung (§§ 249 bis 251 oder 255) oder
   - **8.** einer gemeingefährlichen Straftat in den Fällen der §§ 306 bis 306c oder 307 Abs. 1 bis 3, des [§ 308 Absatz 1 bis 5](#paragraf-308), des [§ 309 Abs. 1 bis 5](#paragraf-309), der §§ 310, 313, 314 oder 315 Abs. 3, des [§ 315b Abs. 3](#paragraf-315b) oder der §§ 316a oder 316c
@@ -2034,7 +2034,7 @@ generated_by: "pipeline/germany/convert.py"
 - **(2)** Ein Geistlicher ist nicht verpflichtet anzuzeigen, was ihm in seiner Eigenschaft als Seelsorger anvertraut worden ist.
 - **(3)** Wer eine Anzeige unterläßt, die er gegen einen Angehörigen erstatten müßte, ist straffrei, wenn er sich ernsthaft bemüht hat, ihn von der Tat abzuhalten oder den Erfolg abzuwenden, es sei denn, daß es sich um
   - **1.** einen Mord oder Totschlag (§§ 211 oder 212),
-  - **2.** einen Völkermord in den Fällen des § 6 Abs. 1 Nr. 1 des Völkerstrafgesetzbuches oder ein Verbrechen gegen die Menschlichkeit in den Fällen des § 7 Abs. 1 Nr. 1 des Völkerstrafgesetzbuches oder ein Kriegsverbrechen in den Fällen des § 8 Abs. 1 Nr. 1 des Völkerstrafgesetzbuches oder
+  - **2.** einen Völkermord in den Fällen des [§ 6 Abs. 1 Nr. 1](./vstgb.md#paragraf-6) des Völkerstrafgesetzbuches oder ein Verbrechen gegen die Menschlichkeit in den Fällen des [§ 7 Abs. 1 Nr. 1](./vstgb.md#paragraf-7) des Völkerstrafgesetzbuches oder ein Kriegsverbrechen in den Fällen des [§ 8 Abs. 1 Nr. 1](./vstgb.md#paragraf-8) des Völkerstrafgesetzbuches oder
   - **3.** einen erpresserischen Menschenraub ([§ 239a Abs. 1](#paragraf-239a)), eine Geiselnahme ([§ 239b Abs. 1](#paragraf-239b)) oder einen Angriff auf den Luft- und Seeverkehr ([§ 316c Abs. 1](#paragraf-316c)) durch eine terroristische Vereinigung ([§ 129a](#paragraf-129a), auch in Verbindung mit [§ 129b Abs. 1](#paragraf-129b))
   - handelt. Unter denselben Voraussetzungen ist ein Rechtsanwalt, Verteidiger, Arzt, Psychotherapeut, Psychologischer Psychotherapeut oder Kinder- und Jugendlichenpsychotherapeut nicht verpflichtet anzuzeigen, was ihm in dieser Eigenschaft anvertraut worden ist. Die berufsmäßigen Gehilfen der in Satz 2 genannten Personen und die Personen, die bei diesen zur Vorbereitung auf den Beruf tätig sind, sind nicht verpflichtet mitzuteilen, was ihnen in ihrer beruflichen Eigenschaft bekannt geworden ist.
 - **(4)** Straffrei ist, wer die Ausführung oder den Erfolg der Tat anders als durch Anzeige abwendet. Unterbleibt die Ausführung oder der Erfolg der Tat ohne Zutun des zur Anzeige Verpflichteten, so genügt zu seiner Straflosigkeit sein ernsthaftes Bemühen, den Erfolg abzuwenden.
@@ -2107,9 +2107,9 @@ generated_by: "pipeline/germany/convert.py"
   - zu täuschen sucht.
 - **(3)** Mit Freiheitsstrafe von drei Monaten bis zu fünf Jahren wird bestraft, wer
   - **1.** eine Tat nach Absatz 1 Nr. 1 oder Absatz 2 Nr. 1 begeht oder
-  - **2.** wider besseres Wissen einer der in Absatz 1 bezeichneten Stellen vortäuscht, dass die Verwirklichung einer der in § 46b Abs. 1 Satz 1 Nr. 2 dieses Gesetzes, in § 31 Satz 1 Nummer 2 des Betäubungsmittelgesetzes, in § 4a Satz 1 Nummer 2 des Anti-Doping-Gesetzes, in § 35 Satz 1 Nummer 2 des Konsumcannabisgesetzes oder in § 26 Satz 1 Nummer 2 des Medizinal-Cannabisgesetzes genannten rechtswidrigen Taten bevorstehe, oder
+  - **2.** wider besseres Wissen einer der in Absatz 1 bezeichneten Stellen vortäuscht, dass die Verwirklichung einer der in § 46b Abs. 1 Satz 1 Nr. 2 dieses Gesetzes, in [§ 31 Satz 1 Nummer 2](./btmg_1981.md#paragraf-31) des Betäubungsmittelgesetzes, in § 4a Satz 1 Nummer 2 des Anti-Doping-Gesetzes, in [§ 35 Satz 1 Nummer 2](./kcang.md#paragraf-35) des Konsumcannabisgesetzes oder in [§ 26 Satz 1 Nummer 2](./medcang.md#paragraf-26) des Medizinal-Cannabisgesetzes genannten rechtswidrigen Taten bevorstehe, oder
   - **3.** wider besseres Wissen eine dieser Stellen über den Beteiligten an einer bevorstehenden Tat nach Nummer 2 zu täuschen sucht,
-  - um eine Strafmilderung oder ein Absehen von Strafe nach § 46b dieses Gesetzes, § 31 des Betäubungsmittelgesetzes, § 4a des Anti-Doping-Gesetzes, § 35 des Konsumcannabisgesetzes oder § 26 des Medizinal-Cannabisgesetzes zu erlangen.
+  - um eine Strafmilderung oder ein Absehen von Strafe nach § 46b dieses Gesetzes, [§ 31](./btmg_1981.md#paragraf-31) des Betäubungsmittelgesetzes, § 4a des Anti-Doping-Gesetzes, [§ 35](./kcang.md#paragraf-35) des Konsumcannabisgesetzes oder [§ 26](./medcang.md#paragraf-26) des Medizinal-Cannabisgesetzes zu erlangen.
 - **(4)** In minder schweren Fällen des Absatzes 3 ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.
 
 ### Achter Abschnitt Geld- und Wertzeichenfälschung <span id="gliederung-020080" />
@@ -2257,7 +2257,7 @@ generated_by: "pipeline/germany/convert.py"
 
 - **(1)** Wer einen anderen bei einer Behörde oder einem zur Entgegennahme von Anzeigen zuständigen Amtsträger oder militärischen Vorgesetzten oder öffentlich wider besseres Wissen einer rechtswidrigen Tat oder der Verletzung einer Dienstpflicht in der Absicht verdächtigt, ein behördliches Verfahren oder andere behördliche Maßnahmen gegen ihn herbeizuführen oder fortdauern zu lassen, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.
 - **(2)** Ebenso wird bestraft, wer in gleicher Absicht bei einer der in Absatz 1 bezeichneten Stellen oder öffentlich über einen anderen wider besseres Wissen eine sonstige Behauptung tatsächlicher Art aufstellt, die geeignet ist, ein behördliches Verfahren oder andere behördliche Maßnahmen gegen ihn herbeizuführen oder fortdauern zu lassen.
-- **(3)** Mit Freiheitsstrafe von sechs Monaten bis zu zehn Jahren wird bestraft, wer die falsche Verdächtigung begeht, um eine Strafmilderung oder ein Absehen von Strafe nach § 46b dieses Gesetzes, § 31 des Betäubungsmittelgesetzes, § 4a des Anti-Doping-Gesetzes, § 35 des Konsumcannabisgesetzes oder § 26 des Medizinal-Cannabisgesetzes zu erlangen. In minder schweren Fällen ist die Strafe Freiheitsstrafe von drei Monaten bis zu fünf Jahren.
+- **(3)** Mit Freiheitsstrafe von sechs Monaten bis zu zehn Jahren wird bestraft, wer die falsche Verdächtigung begeht, um eine Strafmilderung oder ein Absehen von Strafe nach § 46b dieses Gesetzes, [§ 31](./btmg_1981.md#paragraf-31) des Betäubungsmittelgesetzes, § 4a des Anti-Doping-Gesetzes, [§ 35](./kcang.md#paragraf-35) des Konsumcannabisgesetzes oder [§ 26](./medcang.md#paragraf-26) des Medizinal-Cannabisgesetzes zu erlangen. In minder schweren Fällen ist die Strafe Freiheitsstrafe von drei Monaten bis zu fünf Jahren.
 
 #### § 165 Bekanntgabe der Verurteilung <span id="paragraf-165" />
 
@@ -2310,8 +2310,8 @@ generated_by: "pipeline/germany/convert.py"
 
 - Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer verheiratet ist oder eine Lebenspartnerschaft führt und
   - **1.** mit einer dritten Person eine Ehe schließt oder
-  - **2.** gemäß § 1 Absatz 1 des Lebenspartnerschaftsgesetzes gegenüber der für die Begründung der Lebenspartnerschaft zuständigen Stelle erklärt, mit einer dritten Person eine Lebenspartnerschaft führen zu wollen.
-  - Ebenso wird bestraft, wer mit einer dritten Person, die verheiratet ist oder eine Lebenspartnerschaft führt, die Ehe schließt oder gemäß § 1 Absatz 1 des Lebenspartnerschaftsgesetzes gegenüber der für die Begründung der Lebenspartnerschaft zuständigen Stelle erklärt, mit dieser dritten Person eine Lebenspartnerschaft führen zu wollen.
+  - **2.** gemäß [§ 1 Absatz 1](./lpartg.md#paragraf-1) des Lebenspartnerschaftsgesetzes gegenüber der für die Begründung der Lebenspartnerschaft zuständigen Stelle erklärt, mit einer dritten Person eine Lebenspartnerschaft führen zu wollen.
+  - Ebenso wird bestraft, wer mit einer dritten Person, die verheiratet ist oder eine Lebenspartnerschaft führt, die Ehe schließt oder gemäß [§ 1 Absatz 1](./lpartg.md#paragraf-1) des Lebenspartnerschaftsgesetzes gegenüber der für die Begründung der Lebenspartnerschaft zuständigen Stelle erklärt, mit dieser dritten Person eine Lebenspartnerschaft führen zu wollen.
 
 #### § 173 Beischlaf zwischen Verwandten <span id="paragraf-173" />
 
@@ -3395,7 +3395,7 @@ generated_by: "pipeline/germany/convert.py"
   - wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft. In den Fällen des Satzes 1 Nummer 3 und 4 gilt dies nicht in Bezug auf einen Gegenstand, den ein Dritter zuvor erlangt hat, ohne hierdurch eine rechtswidrige Tat zu begehen. Wer als Strafverteidiger ein Honorar für seine Tätigkeit annimmt, handelt in den Fällen des Satzes 1 Nummer 3 und 4 nur dann vorsätzlich, wenn er zu dem Zeitpunkt der Annahme des Honorars sichere Kenntnis von dessen Herkunft hatte.
 - **(2)** Ebenso wird bestraft, wer Tatsachen, die für das Auffinden, die Einziehung oder die Ermittlung der Herkunft eines Gegenstands nach Absatz 1 von Bedeutung sein können, verheimlicht oder verschleiert.
 - **(3)** Der Versuch ist strafbar.
-- **(4)** Wer eine Tat nach Absatz 1 oder Absatz 2 als Verpflichteter nach § 2 des Geldwäschegesetzes begeht, wird mit Freiheitsstrafe von drei Monaten bis zu fünf Jahren bestraft.
+- **(4)** Wer eine Tat nach Absatz 1 oder Absatz 2 als Verpflichteter nach [§ 2](./gwg_2017.md#paragraf-2) des Geldwäschegesetzes begeht, wird mit Freiheitsstrafe von drei Monaten bis zu fünf Jahren bestraft.
 - **(5)** In besonders schweren Fällen ist die Strafe Freiheitsstrafe von sechs Monaten bis zu zehn Jahren. Ein besonders schwerer Fall liegt in der Regel vor, wenn der Täter gewerbsmäßig handelt oder als Mitglied einer Bande, die sich zur fortgesetzten Begehung von Geldwäsche verbunden hat.
 - **(6)** Wer in den Fällen des Absatzes 1 oder 2 leichtfertig nicht erkennt, dass es sich um einen Gegenstand nach Absatz 1 handelt, wird mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bestraft. Satz 1 gilt in den Fällen des Absatzes 1 Satz 1 Nummer 3 und 4 nicht für einen Strafverteidiger, der ein Honorar für seine Tätigkeit annimmt.
 - **(7)** Wer wegen Beteiligung an der Vortat strafbar ist, wird nach den Absätzen 1 bis 6 nur dann bestraft, wenn er den Gegenstand in den Verkehr bringt und dabei dessen rechtswidrige Herkunft verschleiert.
@@ -3802,7 +3802,7 @@ generated_by: "pipeline/germany/convert.py"
   - **2.** zur Nachtzeit, in der Schonzeit, unter Anwendung von Schlingen oder in anderer nicht weidmännischer Weise oder
   - **3.** von mehreren mit Schußwaffen ausgerüsteten Beteiligten gemeinschaftlich
   - begangen wird.
-- **(3)** Die Absätze 1 und 2 gelten nicht für die in einem Jagdbezirk zur Ausübung der Jagd befugten Personen hinsichtlich des Jagdrechts auf den zu diesem Jagdbezirk gehörenden nach § 6a des Bundesjagdgesetzes für befriedet erklärten Grundflächen.
+- **(3)** Die Absätze 1 und 2 gelten nicht für die in einem Jagdbezirk zur Ausübung der Jagd befugten Personen hinsichtlich des Jagdrechts auf den zu diesem Jagdbezirk gehörenden nach [§ 6a](./bjagdg.md#paragraf-6a) des Bundesjagdgesetzes für befriedet erklärten Grundflächen.
 
 #### § 293 Fischwilderei <span id="paragraf-293" />
 
@@ -4353,7 +4353,7 @@ generated_by: "pipeline/germany/convert.py"
   - **1.** eine genehmigungsbedürftige Anlage oder eine sonstige Anlage im Sinne des Bundes-Immissionsschutzgesetzes, deren Betrieb zum Schutz vor Gefahren untersagt worden ist,
   - **2.** eine genehmigungsbedürftige Rohrleitungsanlage zum Befördern wassergefährdender Stoffe im Sinne des Gesetzes über die Umweltverträglichkeitsprüfung,
   - **3.** eine Abfallentsorgungsanlage im Sinne des Kreislaufwirtschaftsgesetzes oder
-  - **4.** eine Abwasserbehandlungsanlage nach § 60 Absatz 3 des Wasserhaushaltsgesetzes
+  - **4.** eine Abwasserbehandlungsanlage nach [§ 60 Absatz 3](./whg_2009.md#paragraf-60) des Wasserhaushaltsgesetzes
   - ohne die nach dem jeweiligen Gesetz erforderliche Genehmigung oder Planfeststellung oder entgegen einer auf dem jeweiligen Gesetz beruhenden vollziehbaren Untersagung betreibt. Ebenso wird bestraft, wer ohne die erforderliche Genehmigung oder Planfeststellung oder entgegen einer vollziehbaren Untersagung eine Anlage, in der gefährliche Stoffe oder Gemische gelagert oder verwendet oder gefährliche Tätigkeiten ausgeübt werden, in einem anderen Mitgliedstaat der Europäischen Union in einer Weise betreibt, die geeignet ist, außerhalb der Anlage Leib oder Leben eines anderen Menschen zu schädigen oder erhebliche Schäden an Tieren oder Pflanzen, Gewässern, der Luft oder dem Boden herbeizuführen.
 - **(3)** Handelt der Täter fahrlässig, so ist die Strafe
   - **1.** in den Fällen des Absatzes 1 Freiheitsstrafe bis zu drei Jahren oder Geldstrafe,
@@ -4657,7 +4657,7 @@ generated_by: "pipeline/germany/convert.py"
   - **1.** personenbezogene Daten eines anderen, die ihm als Amtsträger
     - **a)** in einem Verwaltungsverfahren, einem Rechnungsprüfungsverfahren oder einem gerichtlichen Verfahren in Steuersachen,
     - **b)** in einem Strafverfahren wegen einer Steuerstraftat oder in einem Bußgeldverfahren wegen einer Steuerordnungswidrigkeit,
-    - **c)** im Rahmen einer Weiterverarbeitung nach § 29c Absatz 1 Satz 1 Nummer 4, 5 oder 6 der Abgabenordnung oder aus anderem dienstlichen Anlass, insbesondere durch Mitteilung einer Finanzbehörde oder durch die gesetzlich vorgeschriebene Vorlage eines Steuerbescheids oder einer Bescheinigung über die bei der Besteuerung getroffenen Feststellungen
+    - **c)** im Rahmen einer Weiterverarbeitung nach [§ 29c Absatz 1 Satz 1 Nummer 4, 5 oder 6](./ao_1977.md#paragraf-29c) der Abgabenordnung oder aus anderem dienstlichen Anlass, insbesondere durch Mitteilung einer Finanzbehörde oder durch die gesetzlich vorgeschriebene Vorlage eines Steuerbescheids oder einer Bescheinigung über die bei der Besteuerung getroffenen Feststellungen
     - bekannt geworden sind, oder
   - **2.** ein fremdes Betriebs- oder Geschäftsgeheimnis, das ihm als Amtsträger in einem der in Nummer 1 genannten Verfahren bekannt geworden ist,
   - offenbart oder verwertet, wird mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bestraft. Personenbezogene Daten eines anderen oder fremde Betriebs- oder Geschäftsgeheimnisse sind dem Täter auch dann als Amtsträger in einem in Satz 1 Nummer 1 genannten Verfahren bekannt geworden, wenn sie sich aus Daten ergeben, zu denen er Zugang hatte und die er unbefugt abgerufen hat. Informationen, die sich auf identifizierte oder identifizierbare verstorbene natürliche Personen oder Körperschaften, rechtsfähige oder nicht rechtsfähige Personenvereinigungen oder Vermögensmassen beziehen, stehen personenbezogenen Daten eines anderen gleich.

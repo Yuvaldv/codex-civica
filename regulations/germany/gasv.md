@@ -1,0 +1,56 @@
+---
+title: "Verordnung zur Bestimmung von weiteren grundlegenden Anforderungen an Geräte sowie zur Bestimmung von Äquivalenzen nationaler Schnittstellen und Geräteklassenkennungen auf dem Gebiet der Funkanlagen und Telekommunikationsendeinrichtungen (Grundlegende Anforderungen- und Schnittstellen-Verordnung - GASV)"
+long_title: "Verordnung zur Bestimmung von weiteren grundlegenden Anforderungen an Geräte sowie zur Bestimmung von Äquivalenzen nationaler Schnittstellen und Geräteklassenkennungen auf dem Gebiet der Funkanlagen und Telekommunikationsendeinrichtungen"
+short_title: "Grundlegende Anforderungen- und Schnittstellen-Verordnung"
+abbreviation: "GASV"
+abbreviations: ["GASV"]
+kind: "Verordnung"
+publication_date: "2002-01-08"
+published_in: ["BGBl I 2002, 398"]
+amended: ["Zuletzt geändert durch Art. 1 V v. 31.3.2014 I 313"]
+text_from: "2002-01-12"
+text_version: "consolidated"
+source_name: "Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz)"
+source_url: "https://www.gesetze-im-internet.de/gasv/"
+source_retrieved_at: "2026-12-29"
+generated_by: "pipeline/germany/convert.py"
+---
+# Verordnung zur Bestimmung von weiteren grundlegenden Anforderungen an Geräte sowie zur Bestimmung von Äquivalenzen nationaler Schnittstellen und Geräteklassenkennungen auf dem Gebiet der Funkanlagen und Telekommunikationsendeinrichtungen (Grundlegende Anforderungen- und Schnittstellen-Verordnung - GASV)
+
+## Eingangsformel <span id="eingangsformel" />
+
+- Auf Grund des § 3 Abs. 3 und des § 4 Abs. 2 des Gesetzes über Funkanlagen und Telekommunikationsendeinrichtungen vom 31. Januar 2001 (BGBl. I S. 170) verordnet das Bundesministerium für Wirtschaft und Technologie:
+
+## § 1 Weitere grundlegende Anforderungen <span id="paragraf-1" />
+
+- Als weitere grundlegende Anforderungen werden die von der Europäischen Kommission festgestellten und in Anlage 1 aufgeführten Anforderungen bestimmt.
+
+## § 2 Äquivalenzen von Schnittstellen und Geräteklassenkennungen <span id="paragraf-2" />
+
+- Die von der Europäischen Kommission festgestellten Äquivalenzen nationaler Schnittstellen sowie die von ihr vergebenen Geräteklassenkennungen werden nach Anlage 2 bestimmt.
+
+## § 3 Inkrafttreten <span id="paragraf-3" />
+
+- Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
+
+## Anlage 1 <span id="anlage-1" />
+
+- <small>(Fundstelle: BGBl. I 2014, 313)</small>
+
+  | Lfd.<br/>Nr. | Entscheidung der Kommission | Fundstelle |
+  | --- | --- | --- |
+  | 1 | Entscheidung der Kommission vom 22. September 2000 über die Anwendung von Artikel 3 Absatz 3 Buchstabe e) der Richtlinie 1999/5/EG auf Funkanlagen, die der Regionalen Vereinbarung über den Binnenschifffahrtsfunk unterliegen (2000/637/EG) | ABl. L 269 vom 21.10.2000, S. 50 |
+  | 2 | Entscheidung der Kommission vom 21. Februar 2001 über die Anwendung von Artikel 3 Absatz 3 Buchstabe e) der Richtlinie 1999/5/EG auf Lawinenverschüttetensuchgeräte (2001/148/EG) | ABl. L 55 vom 24.2.2001, S. 65 |
+  | 3 | Entscheidung der Kommission vom 25. Januar 2005 über die Anwendung von Artikel 3 Absatz 3 Buch-stabe e) der Richtlinie 1999/5/EG des Europäischen Parlaments und des Rates auf Funkanlagen des automatischen Schiffsidentifizierungssystems (AIS) (2005/53/EG) | ABl. L 22 vom 26.1.2005, S. 14 |
+  | 4 | Entscheidung der Kommission vom 29. August 2005 über grundlegende Anforderungen in Sinne der Richtlinie 1999/5/EG des Europäischen Parlaments und des Rates zur Sicherstellung des Zugangs von Cospas-Sarsat-Ortungsbaken zu Notfalldiensten (2005/631/EG) | ABl. L 225 vom 31.8.2005, S. 28 |
+  | 5 | Beschluss der Kommission vom 12. August 2013 über grundlegende Anforderungen an Seefunkanlagen, die auf nicht dem SOLAS-Übereinkommen unterliegenden Schiffen eingesetzt werden und am weltweiten Seenot- und Sicherheitsfunksystem (GMDSS) teilnehmen sollen (2013/638/EU) | ABl. L 296 vom 7.11.2013, S. 22 |
+
+## Anlage 2 <span id="anlage-2" />
+
+- <small>(Fundstelle: BGBl. I 2006, 1435)</small>
+
+  <table><tbody><tr><td>Lfd.<br/>Nr.</td><td>Entscheidung der Kommission</td><td>Fundstelle</td></tr><tr><td>1</td><td>Entscheidung der Kommission vom 6. April 2000 über die Festlegung einer vorläufigen Einstufung von Funkanlagen und Telekommunikationsendeinrichtungen sowie der entsprechenden Kennungen (2000/299/EG)</td><td>Amtsblatt der Europäischen Gemeinschaften vom 19. April 2000, Nr. L 97 S. 13</td></tr></tbody></table>
+
+## Hinweise der Quelle <span id="hinweise-der-quelle" />
+
+- <small>(+++ Textnachweis ab: 12.1.2002 +++)</small>

@@ -5,6 +5,7 @@ abbreviations: ["FamNamV BY 3"]
 kind: "Verordnung"
 publication_date: "1948-01-29"
 published_in: ["GVBl BY 1948, 15"]
+missing_text: true
 text_version: "consolidated"
 source_name: "Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz)"
 source_url: "https://www.gesetze-im-internet.de/famnamv_by_3/"

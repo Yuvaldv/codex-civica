@@ -16,7 +16,7 @@ generated_by: "pipeline/germany/convert.py"
 
 <span id="text" />
 
-- Auf Grund des § 158 Absatz 4 des Sechsten Buches Sozialgesetzbuch, der zuletzt durch Artikel 259 Nummer 1 der Verordnung vom 31. Oktober 2006 (BGBl. I S. 2407) geändert worden ist, wird bekannt gemacht:
+- Auf Grund des [§ 158 Absatz 4](../../laws/germany/sgb_6.md#paragraf-158) des Sechsten Buches Sozialgesetzbuch, der zuletzt durch Artikel 259 Nummer 1 der Verordnung vom 31. Oktober 2006 (BGBl. I S. 2407) geändert worden ist, wird bekannt gemacht:
 - Der Beitragssatz für das Jahr 2027 beträgt weiterhin in der allgemeinen Rentenversicherung 18,6 Prozent und in der knappschaftlichen Rentenversicherung 24,7 Prozent.
 
 ## Schlussformel <span id="schlussformel" />

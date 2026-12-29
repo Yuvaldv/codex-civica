@@ -1,6 +1,7 @@
 {
   "key": "germany",
-  "ready": false,
+  "ready": true,
+  "noindex": true,
   "lang": "de",
   "dir": "ltr",
   "locale": "de_DE",

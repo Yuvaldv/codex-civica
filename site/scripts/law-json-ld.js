@@ -19,7 +19,7 @@ module.exports = function lawJsonLd({law, frontMatter, country, id, url}) {
     legislationJurisdiction: law.authority
       ? {'@type': 'AdministrativeArea', name: law.authority, containedInPlace: {'@type': 'Country', name: country.jsonLdCountryName}}
       : {'@type': 'Country', name: country.jsonLdCountryName},
-    legislationLegalForce: law.ended ? 'https://schema.org/NotInForce' : law.notYet
+    legislationLegalForce: law.ended && !law.ended.later ? 'https://schema.org/NotInForce' : law.notYet
       ? `https://schema.org/${law.notYet.partly ? 'PartiallyInForce' : 'NotInForce'}`
       : law.force === 'in' ? 'https://schema.org/InForce' : undefined,
     about: law.category || undefined,

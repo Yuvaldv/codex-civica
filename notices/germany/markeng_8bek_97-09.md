@@ -17,7 +17,7 @@ generated_by: "pipeline/germany/convert.py"
 
 <span id="text" />
 
-- Auf Grund des § 8 Abs. 2 Nr. 8 des Markengesetzes vom 25. Oktober 1994 (BGBl. I S. 3082; 1995 I S. 156) wird bekanntgemacht, daß die folgenden Kennzeichen
+- Auf Grund des [§ 8 Abs. 2 Nr. 8](../../laws/germany/markeng.md#paragraf-8) des Markengesetzes vom 25. Oktober 1994 (BGBl. I S. 3082; 1995 I S. 156) wird bekanntgemacht, daß die folgenden Kennzeichen
   - **1.** Emblem der Eurasischen Patentorganisation (Anlage 1),
   - **2.** Name, Abkürzung, Emblem und Flagge des Internationalen Tierseuchenamts (Anlage 2),
   - **3.** Name, Abkürzung und Emblem des Gemeinsamen Programms der Vereinten Nationen gegen Aids (Anlage 3),

@@ -1,0 +1,62 @@
+---
+title: "Raumordnungsverordnung (RoV)"
+long_title: "Raumordnungsverordnung"
+abbreviation: "RoV"
+abbreviations: ["RoV"]
+kind: "Verordnung"
+publication_date: "1990-12-13"
+published_in: ["BGBl I 1990, 2766"]
+amended: ["Zuletzt geändert durch Art. 12 G v. 22.3.2023 I Nr. 88"]
+text_from: "1990-12-20"
+text_version: "consolidated"
+source_name: "Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz)"
+source_url: "https://www.gesetze-im-internet.de/rov/"
+source_retrieved_at: "2026-12-29"
+generated_by: "pipeline/germany/convert.py"
+---
+# Raumordnungsverordnung (RoV)
+
+## Eingangsformel <span id="eingangsformel" />
+
+- Auf Grund des § 6a Abs. 2 Satz 1 des Raumordnungsgesetzes in der Fassung der Bekanntmachung vom 19. Juli 1989 (BGBl. I S. 1461) verordnet die Bundesregierung:
+
+## § 1 Anwendungsbereich <span id="paragraf-1" />
+
+- Die Durchführung einer Raumverträglichkeitsprüfung erfolgt nur auf Grundlage eines Antrags nach [§ 15 Absatz 4 Satz 1](../../laws/germany/rog_2008.md#paragraf-15) des Raumordnungsgesetzes oder auf Grundlage einer Entscheidung nach [§ 15 Absatz 4 Satz 4](../../laws/germany/rog_2008.md#paragraf-15) des Raumordnungsgesetzes für die nachfolgend aufgeführten Planungen und Maßnahmen, wenn sie im Einzelfall raumbedeutsam sind und überörtliche Bedeutung haben:
+  - **1.** Errichtung einer Anlage im Außenbereich im Sinne des [§ 35](../../laws/germany/bbaug.md#paragraf-35) des Baugesetzbuchs, die der Genehmigung in einem Verfahren unter Einbeziehung der Öffentlichkeit nach [§ 4](../../laws/germany/bimschg.md#paragraf-4) des Bundes-Immissionsschutzgesetzes bedarf und die in den Nummern 1 bis 10 der Anlage 1 des Gesetzes über die Umweltverträglichkeitsprüfung aufgeführt ist; sachlich und räumlich miteinander im Verbund stehende Anlagen sind dabei als Einheit anzusehen;
+  - **2.** Errichtung einer ortsfesten kerntechnischen Anlage, die der Genehmigung in einem Verfahren unter Einbeziehung der Öffentlichkeit nach [§ 7](../../laws/germany/atg.md#paragraf-7) des Atomgesetzes bedarf;
+  - **3.** Errichtung einer Anlage zur Sicherstellung und zur Endlagerung radioaktiver Abfälle, die einer Planfeststellung nach [§ 9b](../../laws/germany/atg.md#paragraf-9b) des Atomgesetzes bedarf;
+  - **4.** Errichtung einer Anlage zur Ablagerung von Abfällen (Deponie), die der Planfeststellung nach [§ 35 Absatz 2](../../laws/germany/krwg.md#paragraf-35) des Kreislaufwirtschaftsgesetzes bedarf;
+  - **5.** Bau einer Abwasserbehandlungsanlage, die einer Genehmigung nach [§ 60 Absatz 3 Satz 1](../../laws/germany/whg_2009.md#paragraf-60) des Wasserhaushaltsgesetzes bedarf;
+  - **6.** Errichtung und wesentliche Trassenänderung einer Rohrleitungsanlage zum Befördern wassergefährdender Stoffe, die der Genehmigung nach § 65 in Verbindung mit § 1 Absatz 1 Nummer 1 und Nummer 19.3 der Anlage 1 des Gesetzes über die Umweltverträglichkeitsprüfung bedarf;
+  - **7.** Herstellung, Beseitigung und wesentliche Umgestaltung eines Gewässers oder seiner Ufer, die einer Planfeststellung nach [§ 68 Absatz 1](../../laws/germany/whg_2009.md#paragraf-68) des Wasserhaushaltsgesetzes bedürfen, sowie von Häfen ab einer Größe von 100 Hektar, Deich- und Dammbauten und Anlagen zur Landgewinnung am Meer;
+  - **8.** Bau einer Bundesfernstraße, die der Entscheidung nach [§ 16](../../laws/germany/fstrg.md#paragraf-16) des Bundesfernstraßengesetzes bedarf;
+  - **9.** Neubau und wesentliche Trassenänderung von Schienenstrecken der Eisenbahnen des Bundes sowie Neubau von Rangierbahnhöfen und von Umschlagseinrichtungen für den kombinierten Verkehr;
+  - **10.** Errichtung einer Versuchsanlage nach dem Gesetz über den Bau und den Betrieb von Versuchsanlagen zur Erprobung von Techniken für den spurgeführten Verkehr;
+  - **11.** Ausbau, Neubau und Beseitigung einer Bundeswasserstraße, die der Bestimmung der Planung und Linienführung nach [§ 13](../../laws/germany/wastrg.md#paragraf-13) des Bundeswasserstraßengesetzes bedürfen;
+  - **12.** Anlage und wesentliche Änderung eines Flugplatzes, die einer Planfeststellung nach [§ 8](../../laws/germany/luftvg.md#paragraf-8) des Luftverkehrsgesetzes bedürfen;
+  - **13.** (weggefallen)
+  - **14.** Errichtung von Hochspannungsfreileitungen mit einer Nennspannung von 110 Kilovolt oder mehr, ausgenommen Errichtungen in Bestandstrassen, unmittelbar neben Bestandstrassen oder unter weit überwiegender Nutzung von Bestandstrassen, und von Gasleitungen mit einem Durchmesser von mehr als 300 Millimetern;
+  - **15.** Errichtung von Feriendörfern, Hotelkomplexen und sonstigen großen Einrichtungen für die Ferien- und Fremdenbeherbergung sowie von großen Freizeitanlagen;
+  - **16.** bergbauliche Vorhaben, soweit sie der Planfeststellung nach [§ 52 Absatz 2a bis 2c](../../laws/germany/bbergg.md#paragraf-52) des Bundesberggesetzes bedürfen;
+  - **17.** andere als bergbauliche Vorhaben zum Abbau von oberflächennahen Rohstoffen mit einer vom Vorhaben beanspruchten Gesamtfläche von 10 Hektar oder mehr;
+  - **18.** Neubau und wesentliche Trassenänderung von Magnetschwebebahnen;
+  - **19.** Errichtung von Einkaufszentren, großflächigen Einzelhandelsbetrieben und sonstigen großflächigen Handelsbetrieben.
+  - Die Befugnis der für die Raumordnung zuständigen Landesbehörden, bei weiteren raumbedeutsamen Planungen und Maßnahmen von überörtlicher Bedeutung nach landesrechtlichen Vorschriften eine Raumverträglichkeitsprüfung durchzuführen, bleibt unberührt.
+
+## § 2 <span id="paragraf-2" />
+
+- (weggefallen)
+
+## § 3 Inkrafttreten <span id="paragraf-3" />
+
+- Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
+
+## Schlußformel <span id="schlussformel" />
+
+- Der Bundesrat hat zugestimmt.
+
+## Hinweise der Quelle <span id="hinweise-der-quelle" />
+
+- <small>(+++ Textnachweis ab: 20.12.1990 +++)</small>
+  - <small>Überschrift: IdF d. Art. 22a Nr. 1 G v. 27.7.2001 I 1950 mWv 3.8.2001</small>

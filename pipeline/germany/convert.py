@@ -132,7 +132,29 @@ def write(job: tuple[str, str, bool]) -> tuple[str, list[str], list[str], int]:
     return ident, errors, check.gaps(body), references.made
 
 
-def convert(idents: list[str], dry_run: bool) -> int:
+def gaps_report(jumps: dict[str, list[str]], failed: dict[str, list[str]]) -> str:
+    """What the pages lack or leave open, text by text."""
+    found: dict[str, list[str]] = {k: [] for k in ("missing_text", "not_shown", "not_included", "ending")}
+    for collection in COLLECTIONS:
+        for file in sorted((ROOT / collection / "germany").glob("*.md")):
+            head = file.read_text(encoding="utf-8").split("\n---\n", 1)[0]
+            values = {k: json.loads(v) for k, v in re.findall(r"^(\w+): (.*)$", head, re.M) if v.startswith(('"', "[", "t")) or v.isdigit()}
+            name = f"- [{values.get('long_title')}](../../{collection}/germany/{file.name})"
+            for key, lines in found.items():
+                if key in values and not (key == "ending" and "last_day" in values):
+                    more = {"not_shown": f": {values[key]}×", "missing_text": ""}.get(key) if key in ("not_shown", "missing_text") else ": " + "; ".join(values[key])
+                    lines.append(name + more)
+    parts = [("Not converted", [f"- {i}: {'; '.join(e)}" for i, e in sorted(failed.items())]),
+             ("Only the heading: the source has no text", found["missing_text"]),
+             ("The source notes \"nicht darstellbar\" (cannot be shown) in the text", found["not_shown"]),
+             ("Changes that the source has not put into the text yet", found["not_included"]),
+             ("The source speaks of an end, but not of one certain day for the whole text", found["ending"]),
+             ("A jump in the numbers of paragraphs", [f"- {i}: {'; '.join(g)}" for i, g in sorted(jumps.items())])]
+    return "# Germany: what is missing or uncertain\n\nWritten by `pipeline/germany/convert.py --all`.\n" + "".join(
+        f"\n## {title} ({len(lines)})\n\n" + ("\n".join(lines) or "None.") + "\n" for title, lines in parts)
+
+
+def convert(idents: list[str], dry_run: bool, everything: bool = False) -> int:
     names = names_of(index())
     workers = min(len(idents), max(1, (os.cpu_count() or 2) - 2), 8)
     failed, jumps, links = {}, {}, 0
@@ -156,6 +178,10 @@ def convert(idents: list[str], dry_run: bool) -> int:
     count = {c: sum(t.collection == c and i not in failed for i, t in targets.items()) for c in COLLECTIONS}
     print(f"{len(idents) - len(failed)} of {len(idents)} passed{' (nothing written)' if dry_run else ''}; {count}; {links} links; "
           f"{len(jumps)} with a jump in their numbers")
+    if everything and not dry_run:
+        report = ROOT / "data/germany/gaps.md"
+        report.parent.mkdir(parents=True, exist_ok=True)
+        report.write_text(gaps_report(jumps, failed), encoding="utf-8", newline="\n")
     for ident, found in jumps.items():
         print(f"jump  {ident}", *found[:4], sep="\n        ")
     return 1 if failed else 0
@@ -178,7 +204,7 @@ def main() -> int:
         idents = [line.split("#")[0].strip() for line in (Path(__file__).parent / "sample.txt").read_text(encoding="utf-8").splitlines()]
     else:
         idents = args.id or (sorted(p.stem for p in (RAW / "xml").glob("*.zip")) if args.all else [])
-    return convert([i for i in idents if i], args.dry_run) if any(idents) else 0
+    return convert([i for i in idents if i], args.dry_run, args.all) if any(idents) else 0
 
 
 if __name__ == "__main__":

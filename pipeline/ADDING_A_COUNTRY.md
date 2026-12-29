@@ -9,7 +9,9 @@ A country is either a draft or published. The switch is `ready` in the country's
 | Sitemap | no | yes |
 | Search engines | `noindex` | listed |
 
-Today: Israel is published, England is a draft. Drafts are public to anyone who has the address, so nothing
+With `noindex: true` next to `ready: true` a country is published, but stays out of the sitemap and search engines.
+
+Today: Israel is published, Germany is published with `noindex`, England is a draft. Drafts are public to anyone who has the address, so nothing
 that must stay private belongs in one.
 
 ## What every country gets

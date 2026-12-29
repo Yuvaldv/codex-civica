@@ -1,0 +1,36 @@
+---
+title: "Gesetz über die Freigabe der stillgelegten Mittel aus der Steuer für den Selbstverbrauch sowie über die Aufhebung der Stillegungspflicht für künftig aufkommende Beträge"
+long_title: "Gesetz über die Freigabe der stillgelegten Mittel aus der Steuer für den Selbstverbrauch sowie über die Aufhebung der Stillegungspflicht für künftig aufkommende Beträge"
+abbreviations: ["SVStFreigG"]
+kind: "Gesetz"
+publication_date: "1974-12-23"
+published_in: ["BGBl I 1974, 3676, 3679"]
+text_from: "1974-12-25"
+text_version: "consolidated"
+source_name: "Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz)"
+source_url: "https://www.gesetze-im-internet.de/svstfreigg/"
+source_retrieved_at: "2026-12-29"
+generated_by: "pipeline/germany/convert.py"
+---
+# Gesetz über die Freigabe der stillgelegten Mittel aus der Steuer für den Selbstverbrauch sowie über die Aufhebung der Stillegungspflicht für künftig aufkommende Beträge
+
+## § 1 Freigabe der stillgelegten Mittel <span id="paragraf-1" />
+
+- Die nach Artikel 6 § 2 des Steueränderungsgesetzes 1973 vom 26. Juni 1973 (Bundesgesetzbl. I S. 676) als Konjunkturausgleichsrücklagen auf Sonderkonten bei der Deutschen Bundesbank angesammelten und noch nicht freigegebenen Mittel aus der Steuer für den Selbstverbrauch nach § 30 des Umsatzsteuergesetzes in der Fassung der Bekanntmachung vom 16. November 1973 (Bundesgesetzbl. I S. 1681) werden zur Entnahme freigegeben.
+
+## § 2 Aufhebung der Stillegungspflicht für künftig aufkommende Beträge <span id="paragraf-2" />
+
+- Künftig aufkommende Beträge aus dieser Steuer für den Selbstverbrauch sind nicht mehr als Konjunkturausgleichsrücklage auf Sonderkonten bei der Deutschen Bundesbank anzusammeln, sondern werden bei der Umsatzsteuer vereinnahmt. Zu leistende Erstattungen an Steuern für den Selbstverbrauch sind dem Umsatzsteueraufkommen zu entnehmen.
+
+## § 3 Berlin-Klausel <span id="paragraf-3" />
+
+- Dieses Gesetz gilt nach § 12 Abs. 1 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1) auch im Land Berlin.
+
+## § 4 Inkrafttreten <span id="paragraf-4" />
+
+- Dieses Gesetz tritt am Tage nach der Verkündung in Kraft.
+
+## Hinweise der Quelle <span id="hinweise-der-quelle" />
+
+- <small>(+++ Textnachweis ab: 25.12.1974 +++)</small>
+- <small>Das G wurde als Artikel 8 des G v. 23.12.1974 I 3676 vom Bundestag mit Zustimmung des Bundesrates beschlossen. Es ist gem. Art. 10 dieses G am 25.12.1974 in Kraft getreten.</small>

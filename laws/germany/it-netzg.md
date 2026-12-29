@@ -1,0 +1,72 @@
+---
+title: "Gesetz über die Verbindung der informationstechnischen Netze des Bundes und der Länder – Gesetz zur Ausführung von Artikel 91c Absatz 4 des Grundgesetzes – (IT-NetzG)"
+long_title: "Gesetz über die Verbindung der informationstechnischen Netze des Bundes und der Länder – Gesetz zur Ausführung von Artikel 91c Absatz 4 des Grundgesetzes –"
+abbreviation: "IT-NetzG"
+abbreviations: ["IT-NetzG"]
+kind: "Gesetz"
+publication_date: "2009-08-10"
+published_in: ["BGBl I 2009, 2702, 2706"]
+amended: ["Zuletzt geändert durch Art. 3 G v. 19.7.2024 I Nr. 245"]
+text_from: "2009-08-18"
+text_version: "consolidated"
+source_name: "Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz)"
+source_url: "https://www.gesetze-im-internet.de/it-netzg/"
+source_retrieved_at: "2026-12-29"
+generated_by: "pipeline/germany/convert.py"
+---
+# Gesetz über die Verbindung der informationstechnischen Netze des Bundes und der Länder – Gesetz zur Ausführung von Artikel 91c Absatz 4 des Grundgesetzes – (IT-NetzG)
+
+## § 1 Gegenstand der Zusammenarbeit; Koordinierungsgremium <span id="paragraf-1" />
+
+- **(1)** Der Bund errichtet zur Verbindung der informationstechnischen Netze des Bundes und der Länder ein Verbindungsnetz. Bund und Länder wirken hierfür nach Maßgabe dieses Gesetzes zusammen; insbesondere treffen sie die notwendigen gemeinsamen Festlegungen für das Verbindungsnetz.
+- **(2)** Die Zusammenarbeit erfolgt im Koordinierungsgremium für das Verbindungsnetz (Koordinierungsgremium). Dem Koordinierungsgremium gehören als stimmberechtigte Mitglieder an:
+  - **1.** die oder der Beauftragte der Bundesregierung für Informationstechnik als Vertreter des Bundes,
+  - **2.** die zuständigen Vertreterinnen oder Vertreter der Länder.
+- **(3)** Besteht aufgrund einer für den Bund und alle Länder wirksamen Vereinbarung nach [Artikel 91c Absatz 2](./gg.md#art-91c) des Grundgesetzes über die Zusammenarbeit ein Gremium, das entsprechend den Vorgaben des Absatzes 2 Satz 2 besetzt ist (IT-Planungsrat), übernimmt dieses Gremium auch die Aufgaben des Koordinierungsgremiums nach Maßgabe dieses Gesetzes. Die in der Vereinbarung getroffenen Regelungen finden in diesem Fall ergänzend Anwendung, soweit sie diesem Gesetz nicht widersprechen.
+
+## § 2 Begriffsbestimmungen <span id="paragraf-2" />
+
+- **(1)** Informationstechnische Netze im Sinne dieses Gesetzes sind die Gesamtheit von Übertragungssystemen und gegebenenfalls Vermittlungs- und Leitwegeinrichtungen sowie anderweitigen Ressourcen, die die Übertragung von Signalen ermöglichen. Ausgenommen sind digitale Dienste nach § 1 Absatz 4 Nummer 1 des Digitale-Dienste-Gesetzes, Rundfunk sowie Sprechfunk- und Telefonnetze.
+- **(2)** Verbindungsnetz im Sinne dieses Gesetzes ist das informationstechnische Netz, welches die informationstechnischen Netze des Bundes und der Länder verbindet. Die Übergabepunkte zu den jeweils verbundenen Netzen werden gemeinsam vereinbart.
+
+## § 3 Datenaustausch; Verordnungsermächtigung <span id="paragraf-3" />
+
+- **(1)** Der Datenaustausch zwischen dem Bund und den Ländern erfolgt über das Verbindungsnetz. Im Anwendungsbereich des Onlinezugangsgesetzes kann der Datenaustausch auch über andere Netze des Bundes, die einen dem beabsichtigten Datenaustausch entsprechenden IT-Sicherheitsstandard aufweisen, erfolgen.
+- **(2)** Das Bundesministerium des Innern und für Heimat wird ermächtigt, nach Prüfung durch das Bundesamt für Sicherheit in der Informationstechnik und im Benehmen mit dem Koordinierungsgremium durch Rechtsverordnung ohne Zustimmung des Bundesrates andere Netze nach Absatz 1 sowie deren Anschlussklassen und IT-Sicherheitsstandards festzulegen.
+
+## § 4 Beschlüsse über das Verbindungsnetz <span id="paragraf-4" />
+
+- **(1)** Der Bund und die Länder beschließen gemeinsam im Koordinierungsgremium für das Verbindungsnetz die folgenden Festlegungen:
+  - **1.** die vom Verbindungsnetz zu erfüllenden Anforderungen,
+  - **2.** die anzubietenden Anschlussklassen,
+  - **3.** das Minimum anzubietender Dienste,
+  - **4.** die Anschlussbedingungen,
+  - **5.** die Höhe der Anschlusskosten sowie das Verfahren zu ihrer Ermittlung,
+  - **6.** das Verfahren bei Eilentscheidungen.
+- **(2)** Über Beschlüsse nach Absatz 1 entscheidet das Koordinierungsgremium auf Antrag des Bundes oder eines Viertels seiner Mitglieder.
+- **(3)** Beschlüsse nach Absatz 1 kommen mit Zustimmung des Bundes und einer Mehrheit von elf Ländern zustande, welche mindestens zwei Drittel ihrer Finanzierungsanteile nach dem Königsteiner Schlüssel abbildet.
+
+## § 5 Vergabe <span id="paragraf-5" />
+
+- **(1)** Hinsichtlich des Verbindungsnetzes ist gemeinsame Vergabestelle des Bundes und der Länder einschließlich der mittelbaren Bundes- und Landesverwaltung eine vom Bundesministerium des Innern, für Bau und Heimat zu bestimmende Bundesbehörde. Der Bund kann Unternehmen mit dem Aufbau und dem Betrieb des Verbindungsnetzes beauftragen.
+- **(2)** Der Bund stellt die Vergabeunterlagen im Benehmen mit einem vom Koordinierungsgremium eingesetzten Arbeitsgremium aus drei Ländervertretern fertig. Den Ländern wird zu ihrer Beteiligung rechtzeitig vor der Veröffentlichung der Vergabeunterlagen Einsicht in die Entwürfe der Vergabeunterlagen gewährt; dabei ist der Schutz vertraulicher Dokumente durch geeignete Maßnahmen sicherzustellen.
+
+## § 6 Betrieb <span id="paragraf-6" />
+
+- **(1)** Der Bund betreibt das Verbindungsnetz. Er setzt dabei die gemeinsamen Festlegungen nach [§ 4 Absatz 1](#paragraf-4) um.
+- **(2)** Das Koordinierungsgremium überwacht die Umsetzung der gemeinsamen Festlegungen und beauftragt hierzu ein von ihm eingesetztes Arbeitsgremium aus drei Ländervertretern, bei der Steuerung des Betriebs des Verbindungsnetzes die Interessen der Länder einzubringen.
+
+## § 7 Kosten <span id="paragraf-7" />
+
+- **(1)** Der Bund trägt die Kosten der Errichtung und des Betriebs des Verbindungsnetzes.
+- **(2)** Der Bund und die Länder sowie gegebenenfalls angeschlossene weitere öffentliche Stellen tragen jeweils die Kosten für den jeweiligen Anschluss ihres Netzes an das Verbindungsnetz.
+- **(3)** Entstehen durch Anforderungen des Bundes, die über die gemeinsamen Festlegungen hinausgehen, zusätzliche Anschlusskosten, sind diese vom Bund zu tragen.
+- **(4)** Für andere Netze des Bundes nach [§ 3 Absatz 1 Satz 2](#paragraf-3) gelten die Absätze 2 und 3 entsprechend.
+
+## § 8 Übergangsregelung <span id="paragraf-8" />
+
+- Den Übergang der gegenwärtig vom Deutschland Online Infrastruktur e. V. (DOI-Netz e. V.) wahrgenommenen Aufgaben auf den Bund nach diesem Gesetz einschließlich des Zeitpunkts des Übergangs legen Bund und Länder im DOI-Netz e. V. gemeinsam fest.
+
+## Hinweise der Quelle <span id="hinweise-der-quelle" />
+
+- <small>(+++ Textnachweis ab: 18.8.2009 +++)<br/><br/>Das G wurde als Art. 4 des G v. 10.8.2009 I 2702 vom Bundestag mit Zustimmung<br/>des Bundesrates beschlossen. Es ist gem. Art. 13 Abs. 1 dieses G mWv 18.8.2009<br/>in Kraft getreten. § 3 tritt gem. Art. 13 Abs. 3 am 1.1.2015 in Kraft.</small>

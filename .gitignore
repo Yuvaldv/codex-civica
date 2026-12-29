@@ -3,6 +3,8 @@ data/raw/
 # What Google Vision read; kept on the branch "ocr" (see pipeline/ISRAEL_PIPELINE.md)
 data/ocr/
 *.pdf
+# Pages of German law that the source has only as a PDF
+!site/static/img/germany/**/*.pdf
 
 # Python
 .venv/

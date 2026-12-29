@@ -21,7 +21,7 @@ export function LawSeoHead({frontMatter, metadata}) {
       <html lang={country.lang} dir={country.dir} />
       <meta property="og:locale" content={country.locale} />
       <meta property="og:type" content={law ? 'article' : 'website'} />
-      {(!country.ready || frontMatter.missing_text) && <meta name="robots" content="noindex" />}
+      {(!country.ready || country.noindex || frontMatter.missing_text) && <meta name="robots" content="noindex" />}
       {jsonLd && <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>}
     </Head>
   );

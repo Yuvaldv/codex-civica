@@ -68,7 +68,7 @@ generated_by: "pipeline/germany/convert.py"
   - **3.** die Besonderheiten des Schienenverkehrs durch Auf- oder Abschläge
     - **a)** für die Lästigkeit von Geräuschen infolge ihres zeitlichen Verlaufs, ihrer Dauer, ihrer Häufigkeit und ihrer Frequenz sowie
     - **b)** für die Lästigkeit ton- oder impulshaltiger Geräusche.
-- **(3)** Abweichend von Absatz 1 Satz 1 ist für Abschnitte von Vorhaben, für die bis zum 31. Dezember 2014 das Planfeststellungsverfahren bereits eröffnet und die Auslegung des Plans öffentlich bekannt gemacht worden ist, § 3 in Verbindung mit Anlage 2 in der bis zum 31. Dezember 2014 geltenden Fassung weiter anzuwenden. § 43 Absatz 1 Satz 3 des Bundes-Immissionsschutzgesetzes bleibt unberührt.
+- **(3)** Abweichend von Absatz 1 Satz 1 ist für Abschnitte von Vorhaben, für die bis zum 31. Dezember 2014 das Planfeststellungsverfahren bereits eröffnet und die Auslegung des Plans öffentlich bekannt gemacht worden ist, § 3 in Verbindung mit Anlage 2 in der bis zum 31. Dezember 2014 geltenden Fassung weiter anzuwenden. [§ 43 Absatz 1 Satz 3](../../laws/germany/bimschg.md#paragraf-43) des Bundes-Immissionsschutzgesetzes bleibt unberührt.
 
 ## § 5 Festlegung akustischer Kennwerte für abweichende Bahntechnik und schalltechnische Innovationen <span id="paragraf-5" />
 
@@ -153,7 +153,7 @@ generated_by: "pipeline/germany/convert.py"
     - **2.1.10** Straßenbündiger Bahnkörper
       - Gleise, die in Straßenfahrbahnen oder Gehwegflächen eingebettet sind
     - **2.1.11** U-Bahnen
-      - Bahnen mit Stromschienen, die als unabhängige Bahnen durch ihre Bauart oder Lage auf der gesamten Streckenlänge von anderen öffentlichen Verkehren unabhängig sind und keine Bahnübergänge (§ 1 Absatz 2 des Eisenbahnkreuzungsgesetzes) aufweisen
+      - Bahnen mit Stromschienen, die als unabhängige Bahnen durch ihre Bauart oder Lage auf der gesamten Streckenlänge von anderen öffentlichen Verkehren unabhängig sind und keine Bahnübergänge ([§ 1 Absatz 2](../../laws/germany/ebkrg.md#paragraf-1) des Eisenbahnkreuzungsgesetzes) aufweisen
     - **2.1.12** Umschlagbahnhöfe
       - Anlagen des kombinierten Verkehrs als Teil des öffentlichen Eisenbahnverkehrs mit Gleisen für an- und abfahrende Güterzüge, mit Lademitteln und Ladestraßen, die an das öffentliche Straßennetz anbinden, ggf. mit Abstell- oder Zwischenlagerflächen
     - **2.1.13** Verbundstoff-Klotzbremse
@@ -242,7 +242,7 @@ generated_by: "pipeline/germany/convert.py"
     - **2.2.18** Pegelkorrektur Straße – Schiene
       - <i>K<sub>S</sub></i>
       - Pegelkorrektur zur Berücksichtigung der geringeren Störwirkung von Schienenverkehrsgeräuschen gegenüber Straßenverkehrsgeräuschen
-      - Anmerkung 1: Die Anwendung der Pegelkorrektur wurde in § 3 in Verbindung mit Anlage 2 der Verkehrslärmschutzverordnung vom 12. Juni 1990 (BGBl. I S. 1036) festgelegt und durch das Elfte Gesetz zur Änderung des Bundes-Immissionsschutzgesetzes vom 2. Juli 2013 (BGBl. I S. 1943) mit Wirkung zum 1. Januar 2015 für Eisenbahnen und zum 1. Januar 2019 für Straßenbahnen abgeschafft (vgl. § 43 Absatz 2 Satz 2 und 3 des Bundes-Immissionsschutzgesetzes).
+      - Anmerkung 1: Die Anwendung der Pegelkorrektur wurde in § 3 in Verbindung mit Anlage 2 der Verkehrslärmschutzverordnung vom 12. Juni 1990 (BGBl. I S. 1036) festgelegt und durch das Elfte Gesetz zur Änderung des Bundes-Immissionsschutzgesetzes vom 2. Juli 2013 (BGBl. I S. 1943) mit Wirkung zum 1. Januar 2015 für Eisenbahnen und zum 1. Januar 2019 für Straßenbahnen abgeschafft (vgl. [§ 43 Absatz 2 Satz 2 und 3](../../laws/germany/bimschg.md#paragraf-43) des Bundes-Immissionsschutzgesetzes).
       - Anmerkung 2: Die Pegelkorrektur Straße – Schiene wird in Dezibel, dB, angegeben.
     - **2.2.19** Richtwirkungsmaß
       - <i>D<sub>I</sub></i>
@@ -916,7 +916,7 @@ generated_by: "pipeline/germany/convert.py"
     - **9.1.7** Bahnspezifische Schallschutzmaßnahme im Ausbreitungsweg
       - Abschirmeinrichtungen und ähnliche Maßnahmen, deren Wirkung nicht nach Nummer 6.5 berechenbar ist, sind als abweichende Bahntechnik in Zuordnung zu den bestehenden Regelungen zu beschreiben. Zur Nachweisführung von Veränderungen sind Messergebnisse in den acht Oktavbändern mit Mittenfrequenzen von 63 Hz bis 8 000 Hz als Pegeldifferenzen zum berechneten Abschirmmaß nach Nummer 6.5 anzugeben.
     - **9.1.8** Anerkannte Messstelle
-      - Der Antragsteller hat die Nachweismessungen nach den Nummern 9.1.1 bis 9.1.7 durch eine anerkannte Messstelle durchführen zu lassen. Anerkannte Messstellen sind die nach § 29b Absatz 2 des Bundes-Immissionsschutzgesetzes bekannt gegebenen Stellen.
+      - Der Antragsteller hat die Nachweismessungen nach den Nummern 9.1.1 bis 9.1.7 durch eine anerkannte Messstelle durchführen zu lassen. Anerkannte Messstellen sind die nach [§ 29b Absatz 2](../../laws/germany/bimschg.md#paragraf-29b) des Bundes-Immissionsschutzgesetzes bekannt gegebenen Stellen.
   - **9.2** <b>Bewertung der Messergebnisse für abweichende Bahntechnik und für schalltechnische Innovationen</b>
     - **9.2.1** Abweichende Bahntechnik
       - Die anerkannte Messstelle hat auf der Grundlage der Messungen nach Nummer 9.1 festzustellen, welche schalltechnischen Abweichungen zu bekannter und in der Anlage 2 aufgeführter Bahntechnik mit ähnlicher Bauart vorliegen. Bei Fahrbahnen nach Nummer 9.1.4 wird das Ergebnis als Pegelkorrektur gegenüber der Fahrbahn ähnlicher Bauart in den Oktavbändern um 500 Hz, 1 000 Hz und 2 000 Hz angegeben. Die übrigen Oktavbänder bleiben unberücksichtigt; für sie wird keine Pegelkorrektur angegeben. Bei Schallminderungsmaßnahmen am Gleis oder am Rad nach Nummer 9.1.6 sind zum Nachweis von Veränderungen die Messergebnisse als Gesamtpegel der A-bewerteten Schallleistung und als Pegeldifferenzen in den acht Oktavbändern mit Mittenfrequenzen von 63 Hz bis 8 000 Hz anzugeben.

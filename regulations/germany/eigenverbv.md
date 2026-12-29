@@ -1,0 +1,81 @@
+---
+title: "Verordnung über das Verfahren zur Ermittlung des Wertes der von Eigenerzeugern selbst verbrauchten Elektrizität (Eigenverbrauchsverordnung)"
+long_title: "Verordnung über das Verfahren zur Ermittlung des Wertes der von Eigenerzeugern selbst verbrauchten Elektrizität"
+short_title: "Eigenverbrauchsverordnung"
+abbreviations: ["EigenVerbV"]
+kind: "Verordnung"
+publication_date: "1974-12-18"
+published_in: ["BGBl I 1974, 3701"]
+amended: ["Zuletzt geändert durch Art. 323 V v. 31.8.2015 I 1474"]
+text_from: "1974-12-29"
+text_version: "consolidated"
+source_name: "Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz)"
+source_url: "https://www.gesetze-im-internet.de/eigenverbv/"
+source_retrieved_at: "2026-12-29"
+generated_by: "pipeline/germany/convert.py"
+---
+# Verordnung über das Verfahren zur Ermittlung des Wertes der von Eigenerzeugern selbst verbrauchten Elektrizität (Eigenverbrauchsverordnung)
+
+## Eingangsformel <span id="eingangsformel" />
+
+- Auf Grund des § 4 Abs. 3 Satz 2 Nr. 2 des Dritten Verstromungsgesetzes vom 13. Dezember 1974 (Bundesgesetzbl. I S. 3473) wird verordnet:
+
+## § 1 <span id="paragraf-1" />
+
+- **(1)** Die nach § 8 Abs. 2 des Dritten Verstromungsgesetzes abgabepflichtigen Eigenerzeuger von Elektrizität haben den Wert der von ihnen selbst erzeugten und verbrauchten Elektrizität nach dem in den §§ 2 bis 7 festgelegten Verfahren für jeden Kalendermonat zu berechnen.
+- **(2)** Bei der Berechnung bleiben der Kraftwerkseigenbedarf und der Teil des Betriebsverbrauchs, der zur Aufrechterhaltung der Elektrizitätserzeugung und -verteilung erforderlich ist, außer Betracht.
+
+## § 2 <span id="paragraf-2" />
+
+- **(1)** Der Wert jeder selbst erzeugten und verbrauchten Kilowattstunde bestimmt sich nach dem Durchschnittserlös, den die Elektrizitätsversorgungsunternehmen aus der Lieferung von Elektrizität an letztverbrauchende Sondervertragskunden im Geltungsbereich des Dritten Verstromungsgesetzes je Kilowattstunde erzielt haben, vermindert um die in den §§ 3 bis 7 genannten Abschläge. Maßgebend ist jeweils der Durchschnittserlös des vorletzten Kalenderjahres.
+- **(2)** Der Durchschnittserlös je Kilowattstunde nach Absatz 1 wird durch das Bundesministerium für Wirtschaft und Energie jeweils für ein Kalenderjahr ermittelt und im Bundesanzeiger veröffentlicht. Bei der Berechnung des Durchschnittserlöses bleibt die Lieferung von Einphasen-Fahrstrom an Eisenbahnen des Bundes außer Betracht.
+
+## § 3 <span id="paragraf-3" />
+
+- **(1)** Der nach [§ 2](#paragraf-2) maßgebende Durchschnittserlös ist um einen Abschlag zu vermindern, dessen Höhe sich nach der in Megawatt gemessenen Engpaßleistung der jeweiligen Elektrizitätserzeugungsanlage des Abgabeschuldners richtet.
+- **(2)** Der Vomhundertsatz des Abschlages ergibt sich aus der Anlage zu dieser Verordnung.
+
+## § 4 <span id="paragraf-4" />
+
+- Der nach den §§ 2 und 3 ermittelte Wert ist um einen Abschlag von 25 vom Hundert zu vermindern.
+
+## § 5 <span id="paragraf-5" />
+
+- Für die in Gegendruck- oder Entnahmekondensationsanlagen erzeugte Elektrizität ist der nach den §§ 2 bis 4 ermittelte Wert zusätzlich um 35 vom Hundert herabzusetzen. Bei Entnahmekondensationsanlagen gilt dies nur, wenn im Kondensationsteil
+  - **1.** nicht mehr als 50 vom Hundert der der Schluckfähigkeit der Turbinen entsprechenden Frischdampfmenge ausgenutzt werden können oder
+  - **2.** nachweislich im Kalendermonat nicht mehr als 50 vom Hundert der beim Eintritt in die Turbinen gemessenen Frischdampfmenge ausgenutzt worden sind.
+  - Im Falle des Satzes 2 Nr. 2 ist der monatliche Nachweis auch bei jährlicher Ermittlung und Zahlung der Ausgleichsabgabe zu führen.
+
+## § 6 <span id="paragraf-6" />
+
+- **(1)** Für die durch erneuerbare Energien oder die Verbrennung von Müll und sonstigen Abfällen erzeugte Elektrizität ist der sich nach den §§ 2 bis 4 ergebende Wert um 50 vom Hundert herabzusetzen.
+- **(2)** Werden in einer Anlage neben Müll und sonstigen Abfällen auch andere Brennstoffe eingesetzt, so darf der Wert nur bei der Elektrizitätsmenge herabgesetzt werden, die auf den Einsatz von Müll und sonstigen Abfällen entfällt. Dies gilt nicht, soweit die anderen Brennstoffe lediglich aus technischen Gründen zu Zündzwecken oder zur Stützfeuerung eingesetzt werden müssen.
+- **(3)** Müll und sonstige Abfälle im Sinne dieser Rechtsverordnung sind insbesondere Abfallstoffe in fester Form sowie Alt- und Abfallöle, Rückstandslösungen, Sulfitablaugen, Klärschlamm, flüssige Abfallstoffe aus Chemieproduktionen und Destillationsrückstände (außer Benzin, Dieselkraftstoffen und Heizölen) sowie Gichtgas, Grubengas und Restgase aus Chemieproduktionen (außer Raffineriegas).
+
+## § 7 <span id="paragraf-7" />
+
+- Für Elektrizitätserzeugungsanlagen, bei denen die Voraussetzungen der §§ 5 und 6 vorliegen, ist der sich nach den §§ 2 bis 4 ergebende Wert höchstens um 50 vom Hundert herabzusetzen.
+
+## § 8 <span id="paragraf-8" />
+
+- **(1)** Das Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA) kann auf Antrag des Abgabeschuldners eine von dem Verfahren nach den §§ 2 bis 7 abweichende Wertermittlung zulassen, wenn der Abgabeschuldner nachweist, daß der Wert der von ihm selbst erzeugten und verbrauchten Elektrizität unter Berücksichtigung der Elektrizitätspreise, die vergleichbare Unternehmen zu zahlen haben, sowie seiner Selbstkosten nicht unerheblich niedriger ist als der sich nach den §§ 2 bis 7 ergebende Wert.
+- **(2)** Der Antrag kann jeweils nur für das abgelaufene Kalenderjahr gestellt werden. Er muß bis zum 30. Juni des darauf folgenden Kalenderjahres beim Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA) eingegangen sein.
+- **(3)** Liegen die Voraussetzungen der Absätze 1 und 2 vor, wird der Unterschiedsbetrag zwischen der tatsächlich gezahlten Ausgleichsabgabe und dem nach Absatz 1 ermittelten Betrag an den Abgabeschuldner zurückgezahlt.
+
+## § 9 <span id="paragraf-9" />
+
+- Diese Verordnung tritt am Tage nach ihrer Verkündung in Kraft.
+
+## Schlußformel <span id="schlussformel" />
+
+- Der Bundesminister für Wirtschaft
+
+## Anlage <span id="anlage" />
+
+- <small>Fundstelle des Originaltextes: BGBl. I 1974, 3702</small> <br/><br/>Der Abschlag nach § 3 beträgt bei einer Engpaßleistung bis zu
+
+  <table><tbody><tr><td>Megawatt</td><td>vom Hundert</td><td>Megawatt</td><td>vom Hundert</td></tr><tr><td>1,00</td><td>0,0</td><td>14,00</td><td>11,2</td></tr><tr><td>1,25</td><td>0,8</td><td>15,00</td><td>11,5</td></tr><tr><td>1,50</td><td>1,2</td><td>16,00</td><td>11,8</td></tr><tr><td>1,75</td><td>1,9</td><td>17,00</td><td>12,1</td></tr><tr><td>2,00</td><td>2,4</td><td>18,00</td><td>12,4</td></tr><tr><td>2,50</td><td>3,3</td><td>19,00</td><td>12,7</td></tr><tr><td>3,00</td><td>4,2</td><td>20,00</td><td>13,0</td></tr><tr><td>3,50</td><td>5,0</td><td>25,00</td><td>14,4</td></tr><tr><td>4,00</td><td>5,7</td><td>30,00</td><td>15,5</td></tr><tr><td>4,50</td><td>6,4</td><td>35,00</td><td>16,4</td></tr><tr><td>5,00</td><td>7,0</td><td>40,00</td><td>17,3</td></tr><tr><td>5,50</td><td>7,4</td><td>45,00</td><td>18,0</td></tr><tr><td>6,00</td><td>7,8</td><td>50,00</td><td>18,6</td></tr><tr><td>6,50</td><td>8,3</td><td>75,00</td><td>21,0</td></tr><tr><td>7,00</td><td>8,7</td><td>100,00</td><td>22,6</td></tr><tr><td>7,50</td><td>9,0</td><td>150,00</td><td>24,6</td></tr><tr><td>8,00</td><td>9,2</td><td>200,00</td><td>25,8</td></tr><tr><td>8,50</td><td>9,4</td><td>250,00</td><td>26,7</td></tr><tr><td>9,00</td><td>9,6</td><td>300,00</td><td>27,4</td></tr><tr><td>9,50</td><td>9,8</td><td>350,00</td><td>27,8</td></tr><tr><td>10,00</td><td>10,0</td><td>400,00</td><td>28,2</td></tr><tr><td>11,00</td><td>10,3</td><td>450,00</td><td>28,4</td></tr><tr><td>12,00</td><td>10,6</td><td>über 450,00</td><td>28,6</td></tr><tr><td>13,00</td><td>10,9</td><td></td><td></td></tr></tbody></table>
+
+## Hinweise der Quelle <span id="hinweise-der-quelle" />
+
+- <small>(+++ Textnachweis ab: 29.12.1974 +++)</small>

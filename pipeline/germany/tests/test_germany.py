@@ -35,6 +35,14 @@ class Parsing(unittest.TestCase):
         self.assertIn("- **(1)** Wenn\n  - **1.** rot oder\n  - **2.** blau\n  - ist, gilt es.", text)
         self.assertEqual(check.compare(xml, text), [])
 
+    def test_the_part_that_a_provision_belongs_to_is_not_a_heading(self):
+        unit = lambda title: f"<gliederungseinheit><gliederungskennzahl>010</gliederungskennzahl><gliederungsbez>Art 1</gliederungsbez>{title}</gliederungseinheit>"  # noqa: E731
+        part = f"<norm><metadaten>{unit('<gliederungstitel>Anfang</gliederungstitel>')}</metadaten><textdaten/></norm>"
+        for empty in ("", "<gliederungstitel/>"):
+            xml = provision("<P>Text</P>").replace(b"<norm><metadaten><enbez>", (part + "<norm><metadaten>" + unit(empty) + "<enbez>").encode())
+            self.assertEqual(body(xml).count("Art 1"), 1)
+            self.assertEqual(check.compare(xml, body(xml)), [])
+
     def test_unknown_markup_is_refused(self):
         with self.assertRaises(Unknown):
             body(provision("<P>Text <neu>mehr</neu></P>"))

@@ -1,0 +1,217 @@
+---
+title: "Vertrauensdienstegesetz (VDG)"
+long_title: "Vertrauensdienstegesetz"
+abbreviation: "VDG"
+abbreviations: ["VDG"]
+kind: "Gesetz"
+publication_date: "2017-07-18"
+published_in: ["BGBl I 2017, 2745"]
+amended: ["Zuletzt geändert durch Art. 15 Abs. 14 G v. 3.7.2026 I Nr. 199"]
+remarks: ["Änderung durch Art. 3 G v. 8.12.2026 I Nr. 372 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet"]
+text_from: "2017-07-29"
+text_version: "consolidated"
+source_name: "Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz)"
+source_url: "https://www.gesetze-im-internet.de/vdg/"
+source_retrieved_at: "2026-12-29"
+generated_by: "pipeline/germany/convert.py"
+---
+# Vertrauensdienstegesetz (VDG)
+
+## Inhaltsübersicht <span id="inhaltsuebersicht" />
+
+- <b>Teil 1 Allgemeine Bestimmungen</b>
+
+<table><tbody><tr><td>§  1</td><td>Anwendungsbereich</td></tr><tr><td>§  2</td><td>Zuständigkeiten</td></tr><tr><td>§  3</td><td>Verfahren über eine einheitliche Stelle</td></tr><tr><td>§  4</td><td>Aufsichtsmaßnahmen; Untersagung des Betriebs</td></tr><tr><td>§  5</td><td>Mitwirkungspflichten der Vertrauensdiensteanbieter</td></tr><tr><td>§  6</td><td>Haftung</td></tr><tr><td>§  7</td><td>Barrierefreie Dienste</td></tr><tr><td>§  8</td><td>Datenschutz</td></tr></tbody></table>
+
+- <b>Teil 2 Allgemeine Vorschriften<br/>für qualifizierte Vertrauensdienste</b>
+
+<table><tbody><tr><td>§  9</td><td>Deckungsvorsorge</td></tr><tr><td>§ 10</td><td>Attribute in qualifizierten Zertifikaten für elektronische Signaturen und Siegel</td></tr><tr><td>§ 11</td><td>Unterrichtung über Sicherheitsmaßnahmen und Rechtswirkungen</td></tr><tr><td>§ 12</td><td>Widerruf qualifizierter Zertifikate</td></tr><tr><td>§ 13</td><td>Langfristige Beweiserhaltung</td></tr></tbody></table>
+
+- <b>Teil 3 Qualifizierte elektronische Signaturen und Siegel</b>
+
+<table><tbody><tr><td>§ 14</td><td>Benannte Stellen nach Artikel 30 Absatz 1 der Verordnung (EU) Nr. 910/2014</td></tr></tbody></table>
+
+- <b>Teil 4 Elektronische Attributsbescheinigungen</b>
+
+<table><tbody><tr><td>§ 15</td><td>Zentrale Anlaufstelle für öffentliche Stellen</td></tr></tbody></table>
+
+- <b>Teil 5 Schlussvorschriften</b>
+
+<table><tbody><tr><td>§ 16</td><td>Bußgeldvorschriften</td></tr><tr><td>§ 17</td><td>Verordnungsermächtigung</td></tr><tr><td>§ 18</td><td>Übergangsvorschrift</td></tr></tbody></table>
+
+## Teil 1 Allgemeine Bestimmungen <span id="gliederung-010" />
+
+### § 1 Anwendungsbereich <span id="paragraf-1" />
+
+- **(1)** Dieses Gesetz regelt die wirksame Durchführung der Vorschriften über Vertrauensdienste in der Verordnung (EU) Nr. 910/2014.
+- **(2)** Unberührt bleiben Rechtsvorschriften, die die Nutzung bestimmter Vertrauensdienste und die hierfür zu verwendenden Produkte regeln.
+
+### § 2 Zuständigkeiten <span id="paragraf-2" />
+
+- **(1)** Die Bundesnetzagentur ist vorbehaltlich des Absatzes 2 zuständig für
+  - **1.** die Aufgaben der Aufsichtsstelle gemäß Artikel 46b Absatz 1 der Verordnung (EU) Nr. 910/2014 und nach diesem Gesetz sowie nach der Rechtsverordnung gemäß § 17,
+  - **2.** die Aufstellung, Führung und Veröffentlichung der Vertrauenslisten gemäß Artikel 22 Absatz 1 der Verordnung (EU) Nr. 910/2014,
+  - **3.** die Mitteilungen der benannten öffentlichen oder privaten Stellen gemäß Artikel 30 Absatz 2 Satz 1 der Verordnung (EU) Nr. 910/2014 und gemäß [§ 14](#paragraf-14),
+  - **4.** die Aufgaben der zentralen Anlaufstelle für öffentliche Stellen gemäß [§ 15](#paragraf-15),
+  - **5.** die Mitteilungen bezüglich der Aufnahme oder der Änderung von Eintragungen in den Katalog der Attribute gemäß Artikel 45e Absatz 2 der Verordnung (EU) Nr. 910/2014 und Artikel 7 der Durchführungsverordnung (EU) 2025/1569, sofern Attribute aus authentischen Quellen des öffentlichen Sektors stammen,
+  - **6.** die Mitteilungen der öffentlichen Stellen gemäß Artikel 45f Absatz 3 Satz 1 der Verordnung (EU) Nr. 910/2014,
+  - **7.** die Wahrnehmung der Aufgaben der einheitlichen Anlaufstelle gemäß Artikel 46c Absatz 1 der Verordnung (EU) Nr. 910/2014 und
+  - **8.** die Erhebung der Statistiken über das Funktionieren von qualifizierten Vertrauensdiensten gemäß Artikel 48a Absatz 1 der Verordnung (EU) Nr. 910/2014.
+- **(2)** Von der Aufgabenzuweisung an die Bundesnetzagentur unberührt bleiben die Aufgaben des Bundesamtes für Sicherheit in der Informationstechnik nach dem BSI-Gesetz und nach weiteren Fachgesetzen, insbesondere
+  - **1.** bei der Erstellung technischer Standards in nationalen, europäischen und internationalen Gremien in Abstimmung mit der Bundesnetzagentur,
+  - **2.** die Bewertung von Algorithmen und zugehörigen Parametern sowie
+  - **3.** die Erstellung technischer Vorgaben und die Bewertung technischer Standards für den Einsatz von Vertrauensdiensten in Digitalisierungsvorhaben nach Maßgabe der entsprechenden Fachgesetze.
+- **(3)** Die Akkreditierungsstelle gemäß Akkreditierungsstellengesetz ist zuständig für die Akkreditierung im Sinne des Artikels 3 Nummer 18 der Verordnung (EU) Nr. 910/2014.
+
+### § 3 Verfahren über eine einheitliche Stelle <span id="paragraf-3" />
+
+- Verwaltungsverfahren nach diesem Gesetz oder nach der Rechtsverordnung nach § 17 können über eine einheitliche Stelle im Sinne des Verwaltungsverfahrensgesetzes abgewickelt werden.
+
+### § 4 Aufsichtsmaßnahmen; Untersagung des Betriebs <span id="paragraf-4" />
+
+- **(1)** Ergänzend zu den Aufgaben aus der Verordnung (EU) Nr. 910/2014 obliegt der Aufsichtsstelle auch die Aufsicht über die Einhaltung dieses Gesetzes sowie der Rechtsverordnung nach § 17.
+- **(2)** Die Aufsichtsstelle kann gegenüber Vertrauensdiensteanbietern die erforderlichen Maßnahmen zur Einhaltung dieses Gesetzes sowie der Rechtsverordnung nach § 17 treffen. Zur Einhaltung dieses Gesetzes sowie der Rechtsverordnung nach § 17 kann sie von Vertrauensdiensteanbietern Nachweise anfordern und selbst Überprüfungen vornehmen. Im Übrigen stehen der Aufsichtsstelle die Maßnahmen nach der Verordnung (EU) Nr. 910/2014, insbesondere nach Artikel 46b Absatz 4, auch zur Durchsetzung dieses Gesetzes sowie der Rechtsverordnung nach § 17 zur Verfügung.
+- **(3)** Die Aufsichtsstelle kann einem Vertrauensdiensteanbieter den Betrieb vorübergehend, teilweise oder ganz untersagen, wenn
+  - **1.** Maßnahmen nach Artikel 46b Absatz 4 Buchstabe j der Verordnung (EU) Nr. 910/2014 keinen Erfolg versprechen und
+  - **2.** Tatsachen die Annahme rechtfertigen, dass der Anbieter die Voraussetzungen für den Betrieb eines Vertrauensdienstes nach der Verordnung (EU) Nr. 910/2014 sowie nach diesem Gesetz und nach der Rechtsverordnung nach § 17 nicht erfüllt.
+
+### § 5 Mitwirkungspflichten der Vertrauensdiensteanbieter <span id="paragraf-5" />
+
+- **(1)** Zur Prüfung der Einhaltung ihrer Verpflichtungen haben der Vertrauensdiensteanbieter und die für ihn tätigen Dritten den Bediensteten und Beauftragten
+  - **1.** der Aufsichtsstelle das Betreten der Geschäfts- und Betriebsräume während der üblichen Betriebszeiten zu gestatten,
+  - **2.** der Aufsichtsstelle auf Verlangen die in Betracht kommenden Bücher, Aufzeichnungen, Belege, Schriftstücke und sonstigen Unterlagen zur Einsicht vorzulegen, auch soweit sie in elektronischer Form geführt werden,
+  - **3.** der Aufsichtsstelle Auskunft zu erteilen und
+  - **4.** der Aufsichtsstelle die erforderliche Unterstützung zu gewähren.
+- **(2)** Die zur Erteilung einer Auskunft verpflichtete natürliche Person kann die Auskunft auf solche Fragen verweigern, deren Beantwortung sie selbst oder einen der in § 52 Absatz 1 der Strafprozessordnung bezeichneten Angehörigen der Gefahr der Verfolgung wegen einer Straftat oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde. Hierüber ist die Person zu belehren. Die Vorschriften über die Glaubhaftmachung des Verweigerungsgrundes nach § 56 der Strafprozessordnung sind entsprechend anzuwenden. Die Sätze 1 und 2 gelten für die Vorlage von Unterlagen entsprechend.
+
+### § 6 Haftung <span id="paragraf-6" />
+
+- Ein Vertrauensdiensteanbieter haftet für Dritte, die er mit Aufgaben nach der Verordnung (EU) Nr. 910/2014, nach diesem Gesetz und nach der Rechtsverordnung nach § 17 beauftragt hat, wie für eigenes Handeln. Die Vorschrift zum Nichteintritt der Ersatzpflicht nach [§ 831 Absatz 1 Satz 2](./bgb.md#paragraf-831) des Bürgerlichen Gesetzbuchs ist nicht anzuwenden.
+
+### § 7 Barrierefreie Dienste <span id="paragraf-7" />
+
+- **(1)** Auf Vertrauensdienste und zur Erbringung solcher Dienste verwendete Endnutzerprodukte, die gemäß Artikel 15 der Verordnung (EU) Nr. 910/2014 barrierefrei zugänglich zu machen sind, sind die §§ 3 bis 5 des Barrierefreiheitsstärkungsgesetzes vom 16. Juli 2021 (BGBl. I S. 2970), das zuletzt durch Artikel 32 des Gesetzes vom 6. Mai 2024 (BGBl. 2024 I Nr. 149) geändert worden ist, in der jeweils geltenden Fassung und die Verordnung zum Barrierefreiheitsstärkungsgesetz vom 15. Juni 2022 (BGBl. I S. 928), die durch Artikel 23 des Gesetzes vom 2. Dezember 2025 (BGBl. 2025 I Nr. 301) geändert worden ist, entsprechend anzuwenden. Weitergehende Regelungen zur Barrierefreiheit aus anderen Rechtsvorschriften bleiben hiervon unberührt.
+- **(2)** Die Vertrauensdiensteanbieter haben auf ihrer Internetseite über die von ihnen vorgenommenen Maßnahmen zur Barrierefreiheit der Vertrauensdienste und der zur Erbringung solcher Dienste verwendeten Endnutzerprodukte zu informieren. Außerdem haben sie dort Hinweise zu geben, die die Nutzung der von ihnen angebotenen Vertrauensdienste und der hierbei verwendeten Endnutzerprodukte durch Menschen mit Behinderungen erleichtern. Diese Informationen und Hinweise sowie die Informationen, die sich an alle Verbraucher richten, müssen barrierefrei zugänglich und nutzbar sein. Die §§ 3 bis 5 des Barrierefreiheitsstärkungsgesetzes und die Verordnung zum Barrierefreiheitsstärkungsgesetz sind entsprechend anzuwenden.
+- **(3)** Barrieren können von jedermann der Aufsichtsstelle gemeldet werden.
+
+### § 8 Datenschutz <span id="paragraf-8" />
+
+- **(1)** Unbeschadet anderer Rechtsgrundlagen dürfen Vertrauensdiensteanbieter auch bei Dritten personenbezogene Daten verarbeiten, soweit dies für die Erbringung, einschließlich der Prüfung und Sicherstellung der rechtlichen Gültigkeit, des jeweiligen Vertrauensdienstes erforderlich ist.
+- **(2)** Der Vertrauensdiensteanbieter darf personenbezogene Daten einer Person, die Vertrauensdienste nutzt, den zuständigen Stellen übermitteln,
+  - **1.** soweit die zuständigen Stellen die Übermittlung nach Maßgabe der hierfür geltenden Bestimmungen verlangen, da die Übermittlung erforderlich ist
+    - **a)** für die Verfolgung von Straftaten oder Ordnungswidrigkeiten,
+    - **b)** zur Abwehr von Gefahren für die öffentliche Sicherheit oder Ordnung oder
+    - **c)** für die Erfüllung der gesetzlichen Aufgaben der Verfassungsschutzbehörden des Bundes und der Länder, des Bundesnachrichtendienstes, des Militärischen Abschirmdienstes oder der Finanzbehörden, oder
+  - **2.** soweit Gerichte die Übermittlung im Rahmen anhängiger Verfahren nach Maßgabe der hierfür geltenden Bestimmungen anordnen.
+  - Die Berechtigung zur Datenübermittlung nach Satz 1 Nummer 1 gilt nicht, soweit sie durch andere Gesetze ausdrücklich ausgeschlossen ist.
+- **(3)** Die Vertrauensdiensteanbieter haben die Übermittlung zu dokumentieren. Die Dokumentation ist zwölf Monate aufzubewahren.
+- **(4)** Hat die zuständige Stelle ein Verlangen nach Datenübermittlung nach Absatz 2 Nummer 1 gestellt, so unterrichtet sie die betroffene Person über die erfolgte Übermittlung der Daten. Von der Unterrichtung kann abgesehen werden, solange die Wahrnehmung der gesetzlichen Aufgaben gefährdet würde und solange das Interesse der betroffenen Person an der Unterrichtung nicht überwiegt. Fünf Jahre nach der Übermittlung kann endgültig von der Benachrichtigung abgesehen werden, wenn die Voraussetzungen für die Benachrichtigung mit an Sicherheit grenzender Wahrscheinlichkeit auch in Zukunft nicht eintreten werden.
+- **(5)** Die allgemeinen Datenschutzanforderungen bleiben unberührt.
+
+## Teil 2 Allgemeine Vorschriften für qualifizierte Vertrauensdienste <span id="gliederung-020" />
+
+### § 9 Deckungsvorsorge <span id="paragraf-9" />
+
+- Die Mindestsumme für die gemäß Artikel 24 Absatz 2 Buchstabe c der Verordnung (EU) Nr. 910/2014 erforderliche angemessene Deckungsvorsorge beträgt jeweils 250 000 Euro für einen Schaden, der durch ein haftungsauslösendes Ereignis gemäß Artikel 13 der Verordnung (EU) Nr. 910/2014 verursacht worden ist.
+
+### § 10 Attribute in qualifizierten Zertifikaten für elektronische Signaturen und Siegel <span id="paragraf-10" />
+
+- **(1)** Ein qualifiziertes Zertifikat für elektronische Signaturen kann auf Verlangen eines Antragstellers folgende Attribute enthalten:
+  - **1.** Angaben über die Vertretungsmacht des Antragstellers für eine dritte Person,
+  - **2.** amts- und berufsbezogene oder sonstige Angaben zur Person des Antragstellers und
+  - **3.** weitere personenbezogene Angaben.
+  - Angaben über die Vertretungsmacht dürfen nur dann in das qualifizierte Zertifikat aufgenommen werden, wenn dem qualifizierten Vertrauensdiensteanbieter die Einwilligung der dritten Person nachgewiesen wird. Amts- und berufsbezogene oder sonstige Angaben zur Person des Antragstellers dürfen nur dann in das qualifizierte Zertifikat aufgenommen werden, wenn die jeweils zuständige Stelle die Angaben bestätigt hat. Weitere personenbezogene Angaben dürfen in ein qualifiziertes Zertifikat nur mit Einwilligung des Betroffenen aufgenommen werden.
+- **(2)** Soll in das qualifizierte Zertifikat anstelle des Namens ein Pseudonym eingetragen werden, so sind Angaben über eine Vertretungsmacht für eine dritte Person oder amts- und berufsbezogene oder sonstige Angaben zur Person nur zulässig, wenn eine Einwilligung der dritten Person oder der jeweils zuständigen Stelle zur Verwendung des Pseudonyms vorliegt.
+- **(3)** Die Absätze 1 und 2 gelten entsprechend für qualifizierte Zertifikate für elektronische Siegel. Attribute in qualifizierten Zertifikaten für elektronische Siegel können auch die Vertretungsverhältnisse innerhalb der antragstellenden juristischen Person enthalten, sofern diese Vertretungsverhältnisse dem qualifizierten Vertrauensdiensteanbieter nachgewiesen werden.
+
+### § 11 Unterrichtung über Sicherheitsmaßnahmen und Rechtswirkungen <span id="paragraf-11" />
+
+- **(1)** Der qualifizierte Vertrauensdiensteanbieter hat die Personen, die er nach Artikel 24 Absatz 2 Buchstabe d der Verordnung (EU) Nr. 910/2014 über die Nutzungsbedingungen zu unterrichten hat, weil sie einen qualifizierten Vertrauensdienst nutzen wollen, auch
+  - **1.** über die Maßnahmen zu unterrichten, die erforderlich sind, um zur Sicherheit der angebotenen qualifizierten Vertrauensdienste und deren zuverlässiger Nutzung beizutragen, und dabei auf entsprechende Informationsmöglichkeiten hinzuweisen, insbesondere auf Informationsangebote der Hersteller von Produkten für qualifizierte Vertrauensdienste und auf Informationsangebote der Aufsichtsstellen,
+  - **2.** darauf hinzuweisen, dass entsprechend § 13 qualifiziert elektronisch signierte, gesiegelte oder zeitgestempelte Daten bei Bedarf durch geeignete Maßnahmen neu zu schützen sind, bevor der Sicherheitswert der vorhandenen Signaturen, Siegel oder Zeitstempel durch Zeitablauf geringer wird, und
+  - **3.** über die Rechtswirkungen der angebotenen qualifizierten Vertrauensdienste zu unterrichten.
+- **(2)** Soweit eine Person, die einen qualifizierten Vertrauensdienst nutzen will, bereits zu einem früheren Zeitpunkt nach Artikel 24 Absatz 2 Buchstabe d der Verordnung (EU) Nr. 910/2014 sowie nach Absatz 1 unterrichtet worden ist und sich keine Änderungen ergeben haben, kann eine erneute Unterrichtung unterbleiben.
+
+### § 12 Widerruf qualifizierter Zertifikate <span id="paragraf-12" />
+
+- **(1)** Der qualifizierte Vertrauensdiensteanbieter hat ein noch gültiges qualifiziertes Zertifikat insbesondere dann unverzüglich zu widerrufen, wenn
+  - **1.** die Person, der das qualifizierte Zertifikat ausgestellt wurde, es verlangt,
+  - **2.** das qualifizierte Zertifikat auf Grund falscher Angaben zu den Anhängen I, III und IV der Verordnung (EU) Nr. 910/2014 ausgestellt wurde,
+  - **3.** er seine Tätigkeit beendet und diese nicht von einem anderen qualifizierten Vertrauensdiensteanbieter fortgeführt wird oder
+  - **4.** Tatsachen die Annahme rechtfertigen, dass
+    - **a)** das qualifizierte Zertifikat gefälscht oder nicht hinreichend fälschungssicher ist oder
+    - **b)** die verwendeten qualifizierten elektronischen Signaturerstellungseinheiten oder qualifizierten elektronischen Siegelerstellungseinheiten Sicherheitsmängel aufweisen.
+  - Weitere Widerrufsgründe können vertraglich vereinbart werden. Wurde ein qualifiziertes Zertifikat mit falschen Angaben ausgestellt, so kann der qualifizierte Vertrauensdiensteanbieter dies zusätzlich kenntlich machen.
+- **(2)** Enthält ein qualifiziertes Zertifikat Attribute nach [§ 10 Absatz 1](#paragraf-10) oder [§ 10 Absatz 3 Satz 2](#paragraf-10), so kann auch die dritte Person oder die für die amts- und berufsbezogenen oder sonstigen Angaben zur Person zuständige Stelle einen Widerruf des Zertifikats verlangen, wenn
+  - **1.** die Vertretungsmacht entfällt oder
+  - **2.** die Voraussetzungen für die amts- und berufsbezogenen oder sonstigen Angaben zur Person nach Aufnahme in das qualifizierte Zertifikat entfallen.
+- **(3)** Liegen die in Absatz 1 Satz 1 Nummer 3 oder eine der in Absatz 1 Satz 1 Nummer 4 genannten Voraussetzungen vor, so kann die Aufsichtsstelle den Widerruf eines qualifizierten Zertifikats anordnen.
+
+### § 13 Langfristige Beweiserhaltung <span id="paragraf-13" />
+
+- Sofern hierfür Bedarf besteht, sind qualifiziert elektronisch signierte, gesiegelte oder zeitgestempelte Daten durch geeignete Maßnahmen neu zu schützen, bevor der Sicherheitswert der vorhandenen Signaturen, Siegel oder Zeitstempel durch Zeitablauf geringer wird. Die neue Sicherung muss nach dem Stand der Technik erfolgen.
+
+## Teil 3 Qualifizierte elektronische Signaturen und Siegel <span id="gliederung-030" />
+
+### § 14 Benannte Stellen nach Artikel 30 Absatz 1 der Verordnung (EU) Nr. 910/2014 <span id="paragraf-14" />
+
+- **(1)** Die Bundesnetzagentur benennt auf Antrag eine Organisation als private Stelle gemäß Artikel 30 Absatz 1 der Verordnung (EU) Nr. 910/2014 sowie gemäß Artikel 39 Absatz 2 in Verbindung mit Artikel 30 Absatz 1 der Verordnung (EU) Nr. 910/2014, sofern die Akkreditierungsstelle nach [§ 1 Absatz 1](./akkstelleg.md#paragraf-1) des Akkreditierungsstellengesetzes durch Akkreditierung festgestellt hat, dass die private Stelle die erforderlichen Anforderungen erfüllt. Die Benennung kann
+  - **1.** inhaltlich beschränkt werden, vorläufig erteilt werden oder mit einer Befristung versehen erteilt werden und
+  - **2.** mit Auflagen verbunden sein.
+- **(2)** Solange die Europäische Kommission keine delegierten Rechtsakte nach Artikel 30 Absatz 4 der Verordnung (EU) Nr. 910/2014 erlassen hat, erstellt und veröffentlicht
+  - **1.** die Akkreditierungsstelle die fachlichen Kriterien, die für die Akkreditierung zu erfüllen sind, und
+  - **2.** die Bundesnetzagentur die fachlichen Kriterien, die für die Benennung als private Stelle nach Artikel 30 Absatz 1 der Verordnung (EU) Nr. 910/2014 zu erfüllen sind.
+  - Die Erstellung der fachlichen Kriterien erfolgt unter maßgeblicher Berücksichtigung der Entscheidung der Kommission vom 6. November 2000 über die Mindestkriterien, die von den Mitgliedstaaten bei der Benennung der Stellen gemäß Artikel 3 Absatz 4 der Richtlinie 1999/93/EG des Europäischen Parlaments und des Rates über gemeinschaftliche Rahmenbedingungen für elektronische Signaturen zu berücksichtigen sind (ABl. L 289 vom 16.11.2000, S. 42).
+- **(3)** Das Bundesamt für Sicherheit in der Informationstechnik ist die öffentliche Stelle gemäß Artikel 30 Absatz 1 der Verordnung (EU) Nr. 910/2014 sowie gemäß Artikel 39 Absatz 2 in Verbindung mit Artikel 30 Absatz 1 der Verordnung (EU) Nr. 910/2014.
+
+## Teil 4 Elektronische Attributsbescheinigungen <span id="gliederung-040" />
+
+### § 15 Zentrale Anlaufstelle für öffentliche Stellen <span id="paragraf-15" />
+
+- **(1)** Die zentrale Anlaufstelle dient als Auskunfts- und Kontaktstelle für öffentliche Stellen, die elektronische Attributsbescheinigungen nach Artikel 3 Nummer 46 der Verordnung (EU) Nr. 910/2014 ausstellen oder auszustellen beabsichtigen. Sie nimmt folgende Aufgaben wahr:
+  - **1.** Auskunft zu den Anforderungen an die Ausstellung elektronischer Attributsbescheinigungen nach Artikel 3 Nummer 46 der Verordnung (EU) Nr. 910/2014 sowie zu dem Zulassungsverfahren für öffentliche Stellen nach Artikel 45f der Verordnung (EU) Nr. 910/2014 und der Durchführungsverordnung (EU) 2025/1569, insbesondere hinsichtlich der Sicherstellung, dass nach Artikel 46f Absatz 2 der Verordnung (EU) Nr. 910/2014 dauerhaft ein Maß an Verlässlichkeit und Vertrauenswürdigkeit erfüllt wird, das den qualifizierten Vertrauensdiensteanbietern entspricht, und
+  - **2.** Herstellung der erforderlichen Kontakte zu anderen zuständigen Behörden zur Unterstützung der Ausstellung elektronischer Attributsbescheinigungen nach Artikel 3 Nummer 46 der Verordnung (EU) Nr. 910/2014.
+- **(2)** Die zentrale Anlaufstelle stellt wesentliche Informationen auf ihrer Internetseite bereit.
+
+## Teil 5 Schlussvorschriften <span id="gliederung-050" />
+
+### § 16 Bußgeldvorschriften <span id="paragraf-16" />
+
+- **(1)** Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
+  - **1.** entgegen § 10 Absatz 1 Satz 2, 3 oder 4 oder Absatz 2, jeweils auch in Verbindung mit Absatz 3 Satz 1 oder einer Rechtsverordnung nach § 17 Nummer 1, eine Angabe in ein qualifiziertes Zertifikat aufnimmt oder
+  - **2.** entgegen [§ 12 Absatz 1 Satz 1](#paragraf-12) ein Zertifikat nicht oder nicht rechtzeitig widerruft.
+- **(2)** Ordnungswidrig handelt, wer gegen die Verordnung (EU) Nr. 910/2014 in der Fassung vom 11. April 2024 verstößt, indem er vorsätzlich oder fahrlässig
+  - **1.** entgegen Artikel 19a Absatz 1 Buchstabe b oder Artikel 24 Absatz 2 Buchstabe fb eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
+  - **2.** entgegen Artikel 20 Absatz 1a eine Unterrichtung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vornimmt,
+  - **3.** entgegen Artikel 21 Absatz 1 eine Mitteilung nicht, nicht richtig oder nicht rechtzeitig vorlegt,
+  - **4.** entgegen Artikel 24 Absatz 1 in Verbindung mit Absatz 1a die Identität einer Person nicht oder nicht rechtzeitig überprüft,
+  - **5.** entgegen Artikel 24 Absatz 2 Buchstabe c in Verbindung mit § 9 in Verbindung mit einer Rechtsverordnung nach § 17 Nummer 3 eine Haftpflichtversicherung nicht oder nicht rechtzeitig abschließt,
+  - **6.** entgegen Artikel 24 Absatz 2 Buchstabe e oder f ein vertrauenswürdiges System oder Produkt nicht verwendet,
+  - **7.** entgegen Artikel 24 Absatz 2 Buchstabe fa oder g, jeweils in Verbindung mit einer Rechtsverordnung nach § 17 Nummer 1, eine dort genannte Maßnahme nicht oder nicht rechtzeitig trifft,
+  - **8.** entgegen Artikel 24 Absatz 2 Buchstabe h Satz 1 eine Information nicht richtig aufzeichnet oder nicht oder nicht mindestens drei Jahre aufbewahrt,
+  - **9.** entgegen Artikel 24 Absatz 3 Satz 1, auch in Verbindung mit Absatz 4a, einen Widerruf nicht oder nicht rechtzeitig veröffentlicht oder
+  - **10.** entgegen Artikel 24 Absatz 4 Satz 1 in Verbindung mit Satz 2, jeweils auch in Verbindung mit Absatz 4a, eine Information nicht, nicht richtig, nicht vollständig oder nicht in der vorgeschriebenen Weise zur Verfügung stellt.
+- **(3)** Die Ordnungswidrigkeit kann geahndet werden
+  - **1.** in den Fällen des Absatzes 2 mit einer Geldbuße bis zu fünf Millionen Euro und
+  - **2.** in den Fällen des Absatzes 1 mit einer Geldbuße bis zu zwanzigtausend Euro.
+- **(4)** Gegenüber einer juristischen Person oder Personenvereinigung mit einem Gesamtumsatz von mehr als 500 Millionen Euro kann abweichend von Absatz 3 Nummer 1 in Verbindung mit § 30 Absatz 2 Satz 2 des Gesetzes über Ordnungswidrigkeiten eine Ordnungswidrigkeit nach Absatz 2 mit einer Geldbuße bis zu 1 Prozent des Gesamtumsatzes geahndet werden. Gesamtumsatz im Sinne des Satzes 1 ist die Summe aller Umsatzerlöse, die die juristische Person oder Personenvereinigung in dem der Tat vorausgegangenen Geschäftsjahr weltweit erzielt hat. Der Gesamtumsatz kann geschätzt werden.
+- **(5)** Verwaltungsbehörden im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten sind die Bundesnetzagentur und das Bundesamt für Sicherheit in der Informationstechnik jeweils im Rahmen ihrer Zuständigkeit nach § 2 Absatz 1.
+
+### § 17 Verordnungsermächtigung <span id="paragraf-17" />
+
+- Die Bundesregierung wird ermächtigt, durch Rechtsverordnung die zur Durchführung der Verordnung (EU) Nr. 910/2014 und dieses Gesetzes erforderlichen Rechtsvorschriften zu erlassen über
+  - **1.** die Ausgestaltung der Pflichten der Vertrauensdiensteanbieter bei der Betriebsaufnahme, während des Betriebs und bei der Einstellung des Betriebs nach den Artikel 19 bis 24 und Artikel 46b der Verordnung (EU) Nr. 910/2014 und nach den §§ 4 und 5, 9 bis 15,
+  - **2.** die Vorkehrungen und Verfahren für gemeinsame Tätigkeiten nach Artikel 46d Absatz 2 Unterabsatz 1 der Verordnung (EU) Nr. 910/2014,
+  - **3.** die zur Erfüllung der Verpflichtung zur Deckungsvorsorge nach § 9 zulässigen Sicherheitsleistungen sowie über deren Umfang, Höhe und inhaltliche Ausgestaltung,
+  - **4.** die Einzelheiten des Verfahrens der Anerkennung und der Tätigkeit von Zertifizierungsstellen nach § 14.
+
+### § 18 Übergangsvorschrift <span id="paragraf-18" />
+
+- **(1)** Zertifizierungsdiensteanbieter, die qualifizierte Zertifikate im Sinne von § 2 Nummer 3 des Signaturgesetzes ausgestellt haben, dürfen diese qualifizierten Zertifikate als qualifizierte Vertrauensdiensteanbieter für qualifizierte Zertifikate nach der Verordnung (EU) Nr. 910/2014 weiterhin in ihrem Zertifikatsverzeichnis führen. Sie dürfen weiter alle in diesem Zusammenhang mit ihren Kunden vereinbarten Dienste anbieten, insbesondere einen Widerrufsdienst.
+- **(2)** Qualifizierte Vertrauensdiensteanbieter, die gemäß § 16 Absatz 1 Nummer 2 des Vertrauensdienstegesetzes in der Fassung vom 18. Juli 2017 (BGBl. I S. 2745) in ihren Beendigungsplänen vorsehen, dass im Beendigungsfall alle von ihnen ausgegebenen qualifizierten Zertifikate von der Bundesnetzagentur in die Vertrauensinfrastruktur nach § 16 Absatz 5 des Vertrauensdienstegesetzes in der Fassung vom 18. Juli 2017 (BGBl. I S. 2745) übertragen werden, haben ihre Beendigungspläne spätestens innerhalb von zwei Jahren nach Inkrafttreten dieses Gesetzes anzupassen.
+- **(3)** Die Vertrauensinfrastruktur gemäß § 16 Absatz 5 des Vertrauensdienstegesetzes in der Fassung vom 18. Juli 2017 (BGBl. I S. 2745) wird bis zum 7. November 2028 von der Bundesnetzagentur fortgeführt. Aus den gemäß § 13 Absatz 2 Satz 2 des Gesetzes über Rahmenbedingungen für elektronische Signaturen vom 16. Mai 2001 (BGBl. I S. 876), das durch Artikel 11 des Gesetzes vom 18. Juli 2017 (BGBl. I S. 2745) aufgehoben worden ist, und § 16 Absatz 1 Satz 3 des Vertrauensdienstegesetzes in der Fassung vom 18. Juli 2017 (BGBl. I S. 2745) an die Bundesnetzagentur übermittelten Aufzeichnungen erteilt die Bundesnetzagentur bis zum 31. Dezember 2035 bei Vorliegen eines berechtigten Interesses weiterhin Auskunft zu den Aufzeichnungen, soweit dies technisch und ohne unverhältnismäßig großen Aufwand möglich ist. Nach Ablauf des 31. Dezember 2035 werden bei der Bundesnetzagentur noch vorhandene Aufzeichnungen datenschutzkonform vernichtet. Ein darüberhinausgehendes Auskunftsrecht nach Artikel 15 der Verordnung (EU) 2016/679 bleibt hiervon unberührt.
+
+## Hinweise der Quelle <span id="hinweise-der-quelle" />
+
+- <small>(+++ Textnachweis ab: 29.7.2017 +++)<br/><br/>(+++ Zur Anwendung vgl. § 21 +++)</small>
+  - <small>Das G wurde als Artikel 1 des G v. 18.7.2017 I 2745 vom Bundestag mit Zustimmung des Bundesrates beschlossen. Es ist gem. Art. 12 Abs. 1 Satz 1 dieses G am 29.7.2017 in Kraft getreten.</small>

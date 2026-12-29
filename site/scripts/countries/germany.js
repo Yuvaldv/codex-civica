@@ -10,7 +10,8 @@ const dayAfter = date => iso(new Date(date).getTime() + 86400000);
 /** The label says from which day the source counts the text out, so it stays true whenever the page is read. */
 function endOf(data) {
   if (!data.last_day) return null;
-  return {kind: data.ending_kind, label: `Außer Kraft ab ${day(dayAfter(data.last_day))}`, on: null, note: null};
+  return {kind: data.ending_kind, label: `Außer Kraft ab ${day(dayAfter(data.last_day))}`, on: null, note: null,
+    later: iso(data.last_day) >= iso(Date.now())}; // still counted in on the day of the build
 }
 
 function describe(data) {
