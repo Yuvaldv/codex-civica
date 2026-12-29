@@ -83,7 +83,7 @@ on validity, updated sums or orders made under a provision, stay in the text.
 `pipeline/israel/missing.py` writes a page for each law, regulation and bylaw that is known and has no text here:
 what is missing, the official files and whom to ask. Run it after the scripts of these collections. The pages
 have `missing_text: true`: the site labels them נוסח חסר, and keeps them from search engines, from the sitemap and
-from the search inside texts. 14 laws, 8 regulations and 134 bylaws (2026-12-24; five more bylaws are listed twice).
+from the search inside texts. 14 laws, 8 regulations and 103 bylaws (2026-12-29).
 The Knesset's files of the laws are in `data/missing/israel-laws.json`. Scanned treaties and extension orders carry
 the label in the lists, which link to their files.
 
@@ -165,8 +165,8 @@ top. gov.il gives the list of files only to its own page, so `gov_page.js` opens
 `--dry-run` only counts. Pages go to `municipal/israel/<document id>.md`. There is no JSON copy: it would
 double the size of the repository, and the pages can be made again from the `.docx` files.
 
-Of 7,791 listed bylaws, 1,287 are marked repealed and left out, and 217 are listed twice (same authority and
-title; the last updated is kept). 6,148 are on the site. The other 139 are not (see Missing texts): 78 have no `.docx` (the archive's download of one subject, איכות הסביבה, stopped midway), 58 files hold
+Of 7,791 listed bylaws, 1,287 rows are marked repealed and left out, and 218 are listed twice (same authority and
+title; the last updated is kept). 6,177 are on the site. The other 109 are not (see Missing texts): 48 have no `.docx` (the archive's download of one subject, איכות הסביבה, stopped midway), 58 files hold
 another bylaw than the one listed, and 3 cannot be read (a scan, tracked changes, no title). A picture, a diagram or
 a drawn formula is replaced by a note that says so.
 
@@ -175,6 +175,11 @@ a drawn formula is replaced by a note that says so.
 - **Checks**: every word of the file is on the page, and no other. `docx_bylaw.mend` only puts back brackets
   and hyphens that old Word files store in display order.
 - **Validity**: the database marks repealed bylaws only, and is known to be incomplete. Pages say it was not checked.
+  A repealed bylaw often has two rows, an old one without the mark and a new one with it. `repeal_note` carries the
+  mark and the booklet over to the page of the old row (616 pages, `repealed: true`). It does not if the bylaw was
+  published again after that day or its row is newer: then the note is about an amendment.
+- **Files by hand**: `data/missing/bylaws/<document id>.docx` holds files that the archive lacks and that were
+  downloaded from the ministry's site, which cannot be reached from abroad.
 - **Site** (regulations too): too many pages for Docusaurus to compile. It builds one per collection, and
   `site/scripts/text-pages.js` makes a copy for each text. In `npm start` only the lists work; use
   `npm run build` and `npm run serve` for the pages.

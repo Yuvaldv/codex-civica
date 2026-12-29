@@ -140,6 +140,7 @@ module.exports = function textPages({siteConfig, baseUrl}) {
           const page = fill(root, {
             ...blank, ...law, missing, found: !missing, id, enabling, enabled: enabling.length > 0,
             endedLabel: ended?.label, endedOn: ended?.on, endedDay: day(ended?.on),
+            endedNote: ended?.note ?? '', unchecked: !ended,
             repealed: ended?.kind === 'repealed', lapsed: ended?.kind === 'expired' && !ended.on,
             startsOn: day(law.notYet?.from), partly: law.notYet?.partly,
             temporaryOnly: law.temporary && !ended,

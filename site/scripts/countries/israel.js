@@ -101,7 +101,7 @@ function describeRegulation(frontMatter, content) {
   };
 }
 
-// The ministry marks repealed bylaws, which are not on the site; nothing says the others are in force.
+// The ministry marks repealed bylaws; nothing says the others are in force.
 function describeBylaw(frontMatter) {
   const inName = frontMatter.title.match(/(\d{4})$/);
   const {title: name, authority, authority_type: authorityType, district, subject: category} = frontMatter;
@@ -111,6 +111,7 @@ function describeBylaw(frontMatter) {
     year: year(frontMatter.publication_date) || (inName ? Number(inName[1]) : null),
     category, authority, authorityType, district,
     temporary: Boolean(frontMatter.temporary),
+    ended: frontMatter.repealed ? {kind: 'repealed', label: 'בוטל', on: null, note: frontMatter.repealed_note ?? null} : null,
     description: frontMatter.missing_text ? frontMatter.description : shorten(`${name}: נוסח משולב של חוק העזר של ${authority} בנושא ${category}, לקריאה חינם ב-Codex Civica.`),
   };
 }

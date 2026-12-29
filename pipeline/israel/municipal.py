@@ -38,12 +38,53 @@ from israel.web import USER_AGENT, get_json  # noqa: E402
 ROOT = Path(__file__).resolve().parents[2]
 PAGES_DIR = ROOT / "municipal" / "israel"
 CACHE_DIR = ROOT / "data" / "raw" / "israel" / "municipal"
+BY_HAND = ROOT / "data" / "missing" / "bylaws"  # files that the archive lacks, downloaded from the ministry's site
 ARCHIVE = "https://www.over.org.il/api"
 MINISTRY = "https://mabat-pnim.moin.gov.il/results/DocumentSearch/2/3#/subject/"
 SUBJECTS = "מבט פנים לרשויות — חוקי עזר: "
 AUTHORITIES = "מבט פנים לרשויות — מידע כללי: גופים מוניציפליים"
 LABELS = {"amended": "תיקונים", "signatures": "חתומים", "history": "פרסומים ותיקונים", "asides": remarks.HEADING}
 _REPEALED = re.compile(r"בוטל|החוק בחש")
+
+
+def _key(row: dict) -> tuple[str, str]:
+    """A bylaw is often listed twice, and only the later row says that it was repealed. Names differ in small ways:
+    "חוק עוד", "תשכב" for "התשכ"ב"."""
+    name = re.split(r"\W*ה?חוק בחש|\W*ה?חוק בוטל|בוטל", row["שם חוק"])[0]
+    return row["גוף מוניציפלי"], re.sub(r"ה?(תש[א-ת]{1,2})$", r"\1", re.sub(r"^חו[קר]ע(?:זר|וד)", "", _letters(name)))
+
+
+def repeals(rows: list[dict]) -> dict[tuple[str, str], dict]:
+    """The rows that say a bylaw was repealed, by the key of the bylaw; the last one of each."""
+    return {_key(r): r for r in sorted(rows, key=lambda r: r["תאריך עדכון"]) if _REPEALED.search(r["שם חוק"])}
+
+
+def _day(text: str) -> date | None:
+    m = re.search(r"(\d{1,2})[./-](\d{1,2})[./-](\d{4})", text)
+    try:
+        return date(int(m[3]), int(m[2]), int(m[1])) if m else None
+    except ValueError:
+        return None
+
+
+def repeal_note(row: dict, repeal: dict | None, law: Law) -> str | None:
+    """How the bylaw was repealed, as the ministry's list says; None if it does not, or if it contradicts itself:
+    some notes name a booklet that only amended the bylaw."""
+    if not repeal or repeal["תאריך עדכון"] < row["תאריך עדכון"]:
+        return None
+    text = repeal["שם חוק"]
+    text = re.sub(r"\s+", " ", text[_REPEALED.search(text).start():])
+    day = _day(text)
+    if day and any((d := _day(a.citation)) and d > day for a in law.history):
+        return None
+    if m := re.search(r"(?:על[ -]ידי|ע\"י|באמצעות) (חוק עזר [^)(]*[)(][^)]*\)(?:, ה?תש\S+ ?-? ?\d{4})?)", text):
+        by = re.sub(r" ?- ?(\d{4})$", r"-\1", m[1].replace(" )", " ("))
+        return f"הוא בוטל על ידי {by}."
+    where = re.search(r"(חש\"[מם]|ק\"ת) *(\d+)\D{1,3}ב?עמוד *(\d+)", text)
+    if not where:
+        return ""
+    gazette = 'חש"ם' if where[1].startswith("חש") else 'ק"ת'
+    return f"הביטול פורסם ב{gazette} {where[2]}, עמ' {where[3]}" + (f" ({day.day}.{day.month}.{day.year})." if day else ".")
 
 
 def _rows(dataset: str) -> list[dict]:
@@ -127,7 +168,7 @@ def published(law: Law) -> str | None:
     return None
 
 
-def frontmatter(law: Law, row: dict, authority: dict) -> str:
+def frontmatter(law: Law, row: dict, authority: dict, note: str | None = None) -> str:
     lines = [f"title: {quote(law.title)}", "hide_table_of_contents: true",
              f"authority: {quote(row['גוף מוניציפלי'])}", f"authority_type: {quote(authority['סוג גוף'])}",
              f"district: {quote(authority['מחוז'])}", f"subject: {quote(row['נושא'])}"]
@@ -135,6 +176,8 @@ def frontmatter(law: Law, row: dict, authority: dict) -> str:
         lines.append(f"publication_date: {day}")
     if "הוראת שעה" in law.title:
         lines.append("temporary: true")
+    if note is not None:
+        lines += ["repealed: true"] + [f"repealed_note: {quote(note)}"] * bool(note)
     lines += [f"source_name: {quote(law.source.name)}", f"source_url: {quote(law.source.url)}",
               f"source_revised_at: {quote(law.source.revised_at)}", "generated_by: pipeline/israel/municipal.py"]
     return render_frontmatter(lines)
@@ -149,11 +192,13 @@ def newest(pages: dict[str, str], rows: list[dict]) -> dict[str, str]:
     return {i: pages[i] for i in kept.values()}
 
 
-def convert_one(job: tuple[dict, dict]) -> tuple[str, str, str]:
-    """(id, page, reason there is none)."""
-    row, authority = job
+def convert_one(job: tuple) -> tuple[str, str, str]:
+    """(id, page, reason there is none). A job is a row, its authority and the row that says it was repealed."""
+    row, authority, repeal = job
     doc_id = row["מזהה מסמך"]
     path = CACHE_DIR / f"{doc_id}.docx"
+    if not path.exists():
+        path = BY_HAND / path.name
     if not path.exists():
         return doc_id, "", "no .docx file in the archive"
     source = Source("משרד הפנים, מבט פנים לרשויות", MINISTRY + row["מזהה נושא"], doc_id, row["תאריך עדכון"], "", "")
@@ -170,7 +215,7 @@ def convert_one(job: tuple[dict, dict]) -> tuple[str, str, str]:
         return doc_id, "", "; ".join(errors)
     # As checked, but with the editor's remarks on the wording at the end.
     body = render_body(law, LABELS, lambda run: None, aside=remarks.is_remark)
-    return doc_id, frontmatter(law, row, authority) + body, ""
+    return doc_id, frontmatter(law, row, authority, repeal_note(row, repeal, law)) + body, ""
 
 
 def main() -> int:
@@ -184,7 +229,8 @@ def main() -> int:
     rows = json.loads((CACHE_DIR / "bylaws.json").read_text(encoding="utf-8"))
     bodies = json.loads((CACHE_DIR / "authorities.json").read_text(encoding="utf-8"))
     authorities = {a["גוף מוניציפלי"]: a for a in bodies if a["קוד סוג ארגון"] == "4"}  # not companies
-    jobs = [(r, authorities[r["גוף מוניציפלי"]]) for r in rows if not _REPEALED.search(r["שם חוק"])]
+    over = repeals(rows)
+    jobs = [(r, authorities[r["גוף מוניציפלי"]], over.get(_key(r))) for r in rows if not _REPEALED.search(r["שם חוק"])]
     with ProcessPoolExecutor() as pool:
         results = list(pool.map(convert_one, jobs, chunksize=50))
     pages = newest({i: page for i, page, _ in results if page}, rows)
@@ -200,7 +246,8 @@ def main() -> int:
         if reason and reason != "repealed":
             print(f"FAIL  {i}  {names[i]}\n        {reason}")
     print(f"{len(rows)} listed, {len(rows) - len(jobs) + sum(r == 'repealed' for *_, r in results)} repealed, "
-          f"{sum(bool(page) for _, page, _ in results) - len(pages)} listed twice, {len(pages)} converted; not converted:",
+          f"{sum(bool(page) for _, page, _ in results) - len(pages)} listed twice, {len(pages)} converted, "
+          f"{sum(chr(10) + 'repealed: true' in p[:3000] for p in pages.values())} of them marked repealed; not converted:",
           dict(Counter(re.split(r"[:<]", r)[0] for *_, r in results if r and r != "repealed")))
     return 0
 

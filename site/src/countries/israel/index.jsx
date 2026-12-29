@@ -67,10 +67,13 @@ export default {
           <Bubble>{mark('authority')}</Bubble>
           <If name="year"><Bubble>{mark('year')}</Bubble></If>
           <Bubble>{mark('category')}</Bubble>
-          <If name="temporary"><LawBadge law={{temporary: true}} /></If>
+          <If name="ended"><EndedBadge label={mark('endedLabel')} /></If>
+          <If name="temporaryOnly"><LawBadge law={{temporary: true}} /></If>
           <If name="missing"><MissingBadge /></If>
         </Bubbles>
-        <BylawOf authority={mark('authority')} authorityQuery={mark('authorityQuery')} authorityType={mark('authorityType')} district={mark('district')} asOf={mark('updatedOn')} />
+        <If name="repealed"><EndedNotice kind="repealed" note={mark('endedNote')} /></If>
+        <BylawOf authority={mark('authority')} authorityQuery={mark('authorityQuery')} authorityType={mark('authorityType')} district={mark('district')} asOf={mark('updatedOn')}
+          unchecked={<If name="unchecked"> לא נבדק אם הוא בתוקף היום.</If>} />
       </>
     ),
     Bottom: () => <If name="found"><SourceRemarks>

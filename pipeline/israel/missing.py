@@ -215,12 +215,13 @@ def missing_bylaws() -> dict[str, str]:
     here = {p.stem for p in municipal.PAGES_DIR.glob("[0-9]*.md") if not is_missing(p)}
     key = lambda r: (r["גוף מוניציפלי"], municipal._letters(r["שם חוק"]))  # noqa: E731
     known = {key(r) for r in rows if r["מזהה מסמך"] in here}  # listed twice, and one of them is on the site
+    over = municipal.repeals(rows)
     out = {}
     for row in sorted(rows, key=lambda r: r["תאריך עדכון"], reverse=True):
         doc_id = row["מזהה מסמך"]
-        if doc_id in here or municipal._REPEALED.search(row["שם חוק"]):
+        if doc_id in here or municipal._key(row) in over:
             continue
-        reason = municipal.convert_one((row, authorities[row["גוף מוניציפלי"]]))[2]
+        reason = municipal.convert_one((row, authorities[row["גוף מוניציפלי"]], None))[2]
         if reason and reason != "repealed" and key(row) not in known:
             known.add(key(row))
             out[doc_id] = bylaw_page(row, authorities[row["גוף מוניציפלי"]], reason, datasets)
