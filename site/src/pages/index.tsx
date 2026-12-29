@@ -33,10 +33,10 @@ export default function Home(): ReactNode {
           <div className={styles.pickSection}>
             <h2 className={styles.pickTitle}>Pick a country</h2>
             <div className={styles.countryGrid}>
-              {READY.map(({key, collections, flag, label}) => (
+              {READY.map(({key, collections, flag, jsonLdCountryName}) => (
                 <Link key={key} className={styles.countryCard} to={`/${collections.laws.path}`}>
                   <span className={styles.countryFlag}>{flag}</span>
-                  <span className={styles.countryName}>{label}</span>
+                  <span className={styles.countryName}>{jsonLdCountryName}</span>
                 </Link>
               ))}
             </div>
