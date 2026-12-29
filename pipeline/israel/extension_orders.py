@@ -4,9 +4,9 @@
     python pipeline/israel/extension_orders.py --fetch     # download, then convert
     python pipeline/israel/extension_orders.py             # convert what was downloaded
 
-The list and the files are the Ministry of Labor's, on gov.il, all of them PDF. Only files made
-from text are converted. Scans, with or without a layer of recognised text, are listed with a link
-to the official file and no text, because recognised text has mistakes. Needs pdfplumber.
+The list and the files are the Ministry of Labor's, on gov.il, all of them PDF. Scans that are one order and
+nothing else are read by Google Vision (`scan.py`, `scanned.py`), and their pages say so. The other files that cannot be
+read with certainty are listed with a link to the official file and no text. Needs pdfplumber.
 """
 from __future__ import annotations
 
@@ -20,6 +20,7 @@ import urllib.parse
 import urllib.request
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
+from multiprocessing import get_context
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -320,7 +321,7 @@ def describe(entry: dict) -> dict:
     }
 
 
-def frontmatter(order: dict, body: str) -> str:
+def frontmatter(order: dict, body: str, recognised: bool = False) -> str:
     if not order["year"] and (signed := re.findall(r"\(\d{1,2} ב\w+ (\d{4})\)", body.split(NOTES)[0])):
         order = {**order, "year": int(signed[-1])}
     lines = [f"title: {quote(order['title'])}", "hide_table_of_contents: true"]
@@ -330,8 +331,34 @@ def frontmatter(order: dict, body: str) -> str:
     if order["repealed"]:
         lines.append("repealed: true")
     lines += [f"source_name: {quote('משרד העבודה, gov.il')}", f"source_url: {quote(order['url'])}",
-              "generated_by: pipeline/israel/extension_orders.py"]
+              *(["recognised: true"] if recognised else []), "generated_by: pipeline/israel/extension_orders.py"]
     return render_frontmatter(lines)
+
+
+_OPENS = re.compile(r"\W{0,3}צו ?ה?רחבה")
+
+
+def convert_scan(order: dict) -> tuple[str, str]:
+    """From what Google Vision read (`scan.py`). Only a file that is one order from its first line: in a cutting
+    from the gazette other notices stand around it, and in a scan nothing sure tells where it ends."""
+    from israel import scanned, treaties  # they use this module
+
+    if not (pages := scanned.read("extension-orders", order["id"])):
+        return "", "scan"
+    law = Law("x", "israel", "he", order["title"], "as_enacted", Source("", "", "", "", "", ""))
+
+    def render(items: list) -> str:
+        opens = [i for i, p in enumerate(items) if _OPENS.match(p.text) and len(p.text) < 160]
+        if len(opens) != 1 or opens[0] > 1:
+            raise Unsupported("not one order from its first line")
+        law.body = treaties.build([treaties.split_mark(p) for p in items[opens[0]:]])
+        return render_body(law, LABELS, lambda run: None)
+
+    try:
+        body = scanned.body_of(pages, treaties.Para, render)
+    except Unsupported as e:
+        return "", f"scan: {e}"
+    return frontmatter(order, body, recognised=True) + body, ""
 
 
 def convert_one(order: dict) -> tuple[str, str]:
@@ -340,7 +367,7 @@ def convert_one(order: dict) -> tuple[str, str]:
     fonts = subprocess.run(["pdffonts", path], capture_output=True, text=True).stdout.splitlines()[2:]
     images = subprocess.run(["pdfimages", "-list", path], capture_output=True, text=True).stdout.splitlines()[2:]
     if not fonts or any(int(x.split()[3]) > 1000 and int(x.split()[4]) > 1000 for x in images):
-        return "", "scan"
+        return convert_scan(order)
     if "צו" not in order["title"]:
         return "", "not an order"
     try:
@@ -360,7 +387,9 @@ def main() -> int:
     if args.fetch:
         fetch()
     listed = [describe(e) for e in json.loads((CACHE_DIR / "orders.json").read_text(encoding="utf-8"))]
-    with ProcessPoolExecutor() as pool:
+    from israel import scanned
+    scanned.vocabulary()  # once, for all the processes
+    with ProcessPoolExecutor(mp_context=get_context("fork")) as pool:
         results = list(pool.map(convert_one, listed))
     pages = {o["id"]: page for o, (page, _) in zip(listed, results) if page}
     named = {re.sub(r"\W", "", o["title"]) for o in listed if o["id"] in pages}
@@ -375,10 +404,12 @@ def main() -> int:
         (PAGES_DIR / "without-text.json").write_text(
             json.dumps(others, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     for order, (_, reason) in zip(listed, results):
-        if reason and reason != "scan":
+        if reason and not reason.startswith("scan"):
             print(f"FAIL  {order['id']}  {order['title']}\n        {reason}")
-    print(f"{len(listed)} listed, {len(pages)} converted, {sum(r == 'scan' for _, r in results)} scans, "
+    print(f"{len(listed)} listed, {len(pages)} converted, {sum(chr(10) + scanned.MARK in p[:3000] for p in pages.values())} of them from scans, "
           f"{len(others)} with a link only")
+    for reason, n in Counter(re.sub(r"[\d.]+%?", "…", r) for _, r in results if r.startswith("scan")).most_common():
+        print(f"  {n:5} {reason}")
     return 0
 
 

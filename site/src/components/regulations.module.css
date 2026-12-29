@@ -49,3 +49,23 @@
   color: #fff;
   text-decoration: underline;
 }
+
+/* The text was read by a machine from a scan. */
+.recognised {
+  margin: 0 0 1rem;
+  padding: 0.7rem 1rem;
+  border-inline-start: 4px solid #b45309;
+  border-radius: 4px;
+  background: #fffbeb;
+  color: #78350f;
+}
+
+.recognised a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+[data-theme='dark'] .recognised {
+  background: #78350f;
+  color: #fffbeb;
+}

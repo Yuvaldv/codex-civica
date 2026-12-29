@@ -84,8 +84,8 @@ on validity, updated sums or orders made under a provision, stay in the text.
 what is missing, the official files and whom to ask. Run it after the scripts of these collections. The pages
 have `missing_text: true`: the site labels them נוסח חסר, and keeps them from search engines, from the sitemap and
 from the search inside texts. 14 laws, 8 regulations and 103 bylaws (2026-12-29).
-The Knesset's files of the laws are in `data/missing/israel-laws.json`. Scanned treaties and extension orders carry
-the label in the lists, which link to their files.
+The Knesset's files of the laws are in `data/missing/israel-laws.json`. Treaties and extension
+orders without text carry the label in the lists, which link to their files.
 
 ## Adding a country
 
@@ -192,14 +192,34 @@ writes nothing. It needs `pip install pdfplumber` and poppler (`pdfinfo`, `pdffo
 
 - Files made from text go to `extension-orders/israel/<name>.md`, where the name is that of gov.il. `pdf_text.py`
   works out the order of reading from the place of each character: columns, tables, footnotes, raised numbers.
-- `without-text.json` holds all the others, which the site lists with a link to the official file: scans, files
-  with recognised text (it has mistakes), and files that could not be read with certainty.
+- `without-text.json` holds all the others, which the site lists with a link to the official file: files that
+  could not be read with certainty, and most scans. Of the scans only a file that is one order from its first line
+  gets a page: in a cutting from the gazette other notices stand around the order.
 - Every word and number of a page must also be found by `pdftotext`, which reads the files in its own way. If one
   is not, there is no page. `SEEN` lists the few places where `pdftotext` is the one that errs, each compared
   with the image of the page.
 - Some files name a character wrongly, such as a dot that is stored as a space. `_GLYPHS` in `pdf_text.py` holds
   the right names, taken from other files with the same font.
 - The list does not say which orders are in force. "בוטל" is shown only where the ministry wrote מבוטל.
+
+## Scans read by Google Vision
+
+`pipeline/israel/scan.py treaties` (or `extension-orders`) sends every scanned file to Google Vision and keeps what
+it read, word by word with the place of each word, in `data/ocr/israel/<collection>/<name>.json.gz`. That costs money
+($1.50 per 1,000 pages; the scan of December 2026 was 20,400 pages), so the folder is kept on the branch `ocr` of this
+repository and not on `main`. Get it back with `git fetch origin ocr && git archive origin/ocr data | tar x`. A file that
+was read is never sent again, and `--max-pages` stops the script over all its runs (`pages-read.txt`).
+
+`scanned.py` makes the text. The letters come from Vision; the order is worked out from the places of the words: the
+strip of the facing page is cut off, the columns are read from right to left, the other language, page numbers and
+running heads are left out, and words cut at the end of a line are joined. Words are not corrected. The exceptions are
+the words "סעיף" and "סימן" before a number in a heading, and gershayim that were read as "יי". `[?]%` marks a number that was not read.
+
+A text is shown only when nothing speaks against it (`against`): the share of doubtful and unknown words, words that
+do not join, columns read as one, words of the other language, tables, article numbers that jump, or a strip that may
+be a column. The limits were set by comparing pages with the scans by eye. The pages carry `recognised: true`, and the
+site says on them "זוהה אוטומטית" with a link to the file. `pipeline/tests/test_scanned.py` holds the cases that went wrong.
+It needs numpy.
 
 ## Treaties
 
@@ -208,8 +228,8 @@ writes nothing. It needs `pip install pdfplumber` and poppler (`pdfinfo`, `pdffo
 noted in `info.jsonl` and deleted. It needs pdfplumber, poppler and LibreOffice (`soffice`), for the `.doc` files.
 
 - The files hold two columns, Hebrew and English. The page has the Hebrew one; the file has the others.
-- `treaties/israel/without-text.json` holds the treaties that have only a link: scans, and files that could not be
-  read with certainty. Each run prints the reason for every file made from text that was not converted.
+- `treaties/israel/without-text.json` holds the treaties that have only a link: files, scanned or not, that could not
+  be read with certainty. Each run prints the reasons.
 - PDF: every word of the Hebrew column must also be found by `pdftotext`, and the other way round. Word: the same
   against LibreOffice's plain text, which also supplies the automatic numbers.
 - Subject, party and dates come from the collection's index (a PDF of 2017). A few numbers in the list belong to
