@@ -151,6 +151,9 @@ Every word of a law is looked for, in its place, in the files of the law and its
 | הוצלב חלקית | nothing differs, but some publications have no file |
 | לא הוצלב | no file at all; and every regulation, whose booklets are only on the gazette's site |
 
+A slip that a person has checked against the official file is mended through `data/corrections/israel.json`, which
+`convert.py` applies to the text of the source and which names the file.
+
 A finding is never corrected by the script: it can be a mistake of the text, of the scan, or an amendment made in
 another law. The check finds words that were not published. It cannot see an amendment that the text left out.
 

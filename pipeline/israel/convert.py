@@ -39,6 +39,7 @@ ROOT = PIPELINE_DIR.parent
 PAGES_DIR = ROOT / "laws" / "israel"
 JSON_DIR = ROOT / "data" / "laws" / "israel"
 CACHE_DIR = ROOT / "data" / "raw" / "israel" / "openlaw"
+CORRECTIONS = ROOT / "data" / "corrections" / "israel.json"
 
 LABELS = {"amended": "תיקונים", "signatures": "חתומים", "history": "מקורות רשמיים: הפרסום המקורי והתיקונים"}
 
@@ -148,6 +149,16 @@ def page_body(law: Law, link) -> str:
     return render_body(law, LABELS, link, nest_history=True, aside=remarks.is_remark)
 
 
+def corrected(law_id: str, content: str) -> str:
+    """Slips of the source that a person has checked against the official file (`data/corrections/israel.json`).
+    When the source has mended one itself, its line no longer applies and is left alone."""
+    known = json.loads(CORRECTIONS.read_text(encoding="utf-8")) if CORRECTIONS.exists() else {}
+    for c in known.get(law_id, []):
+        if content.count(c["find"]) == 1:
+            content = content.replace(c["find"], c["replace"])
+    return content
+
+
 def load_raw(ids: dict[str, str], offline: bool) -> dict[str, dict]:
     """Source page + register for each law, cached under data/raw (not committed)."""
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
@@ -252,6 +263,7 @@ def convert(ids: list[str], *, offline: bool = False, dry_run: bool = False) -> 
     def parse_all() -> dict[str, Law]:
         laws = {}
         for law_id in raw.keys() - failures.keys():
+            raw[law_id]["page"]["content"] = corrected(law_id, raw[law_id]["page"]["content"])
             page = RawPage(**raw[law_id]["page"])
             try:
                 laws[law_id] = parse_page(page, wikisource.page_url(page.title))

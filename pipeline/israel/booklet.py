@@ -70,6 +70,8 @@ def straight(page: dict) -> dict:
 
 def column(page: dict, rows: list[dict]) -> tuple[float, float]:
     """The left and right edge of the text: most full lines end at the one and most sections begin at the other."""
+    if "column" in page:
+        return page["column"]
     runs = []
     for r in rows:
         run = [r["w"][0]]
@@ -130,15 +132,19 @@ def read(pages: list[dict]) -> list[dict]:
     return out
 
 
-def draft(law_id: str) -> None:
-    for b in read(json.loads(gzip.decompress((OCR / f"{law_id}.json.gz").read_bytes()))):
+def scan(law_id: str) -> list[dict]:
+    return json.loads(gzip.decompress((OCR / f"{law_id}.json.gz").read_bytes()))
+
+
+def draft_of(pages: list[dict]) -> None:
+    for b in read(pages):
         print(("\n" if b["gap"] else "") + f"{b['page']}/{b['y']:.0f} {b['indent']:5d} {b['text']}"
               + (f"   [[{b['title']}]]" if "title" in b else "") + (f"   STRAY {b['stray']}" if "stray" in b else ""))
 
 
-def body_of(law_id: str, first: str, after: str | None, page: int) -> str:
+def body(pages: list[dict], first: str, after: str | None, page: int) -> str:
     """The text from the line that begins with `first`, on `page` or later, up to the one that begins with `after`."""
-    rows = read(json.loads(gzip.decompress((OCR / f"{law_id}.json.gz").read_bytes())))
+    rows = read(pages)
     rows = [r for r in rows if r["text"] and not re.search(r"ספר ה?חוקים ?\d{3,4},", r["text"] + r.get("title", ""))]
     start = next(i for i, r in enumerate(rows) if r["page"] >= page and r["text"].startswith(first))
     stop = next((i for i, r in enumerate(rows) if i > start and after and r["text"].startswith(after)), len(rows))
@@ -202,6 +208,6 @@ if __name__ == "__main__":
     parser.add_argument("--lines", action="store_true")
     args = parser.parse_args()
     if args.lines:
-        draft(args.law)
+        draft_of(scan(args.law))
     else:
-        print(body_of(args.law, args.first, args.after, args.page))
+        print(body(scan(args.law), args.first, args.after, args.page))
