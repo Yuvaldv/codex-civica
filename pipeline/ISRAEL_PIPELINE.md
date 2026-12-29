@@ -130,10 +130,12 @@ At the very bottom each law also links to its page on the Knesset's site and to 
 tables of contents of ספר החוקים. `gazette_search.js` tried the names beforehand (`data/gazette/israel.json`); a law
 that the search does not find links to the empty search form.
 
-**To do: booklets that have no file here.** Publications in קובץ התקנות and ילקוט הפרסומים (blue icon) lead to a
-search and not to a file: 2,586 in 277 laws, for example 4 of 12 in 2000450, and 29,391 in 4,750 regulations; about
-11,000 booklets in all. The gazette's index has them. Find the PDF of each booklet, link to it, download it, recognise
-its text and cross-check with it. Not before the pilot of Google Vision.
+**Booklets of קובץ התקנות and ילקוט הפרסומים.** `data/gazette/booklets.json` holds the address of the PDF, on the ministry's
+own site, of about 10,760 of the 11,070 booklets that the pages cite, taken from the gazette's index (2026-12-29).
+`pipeline/israel/gazette.py` puts these addresses in the pages. The rest keep a link to a search: booklets that the index
+does not list, citations with a year that does not fit the number, and 24 numbers whose file in the index is the next
+booklet. The number printed in the file was compared with the citation wherever the file has a text layer.
+We host no copies.
 
 ## Cross-check with the official files
 

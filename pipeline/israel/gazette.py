@@ -2,6 +2,7 @@
 
 data/gazette/booklets.json names the PDF of every booklet that our pages cite and the gazette's index lists:
 {series: {number: [year, document]}}. A booklet that is not in it gets the address of a search that finds it.
+Left out are 23 booklets for which the index holds the file of the next one (found by the number printed in the file).
 
   python pipeline/israel/gazette.py    # after the list has grown: turns searches in our pages into links to the PDF
 """

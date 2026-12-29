@@ -58,5 +58,5 @@ generated_by: pipeline/israel/import_orders.py
 
 ## מקורות רשמיים: הפרסום המקורי והתיקונים
 
-- [ק"ת תשס"ח, 1122 – צו הטבות לניצולי שואה (שיעורי שכר טרחת עורך דין מרביים)](https://www.gov.il/he/departments/dynamiccollectors/gazette-official?skip=0&FolderType=3&BookletNum=6690&PublishDate_from=2007-01-01&PublishDate_to=2008-12-31)
-  - [ק"ת תשע"א, 506 – הודעה](https://www.gov.il/he/departments/dynamiccollectors/gazette-official?skip=0&FolderType=3&BookletNum=6964&PublishDate_from=2010-01-01&PublishDate_to=2011-12-31)
+- [ק"ת תשס"ח, 1122 – צו הטבות לניצולי שואה (שיעורי שכר טרחת עורך דין מרביים)](https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/X8UPttnXEhbMHtFNZ65fozwMAXmrt4iG91EeYGQRN8c=)
+  - [ק"ת תשע"א, 506 – הודעה](https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/+6vPh9kRoYSdgYZxPfwILqDqFFEGptt3uwG1OwTxUI0=)
