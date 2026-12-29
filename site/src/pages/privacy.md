@@ -5,7 +5,7 @@ description: Privacy policy for Codex Civica.
 
 # Privacy Policy
 
-_Last updated: 2026-12-24_
+_Last updated: 2026-12-29_
 
 ## Overview
 
