@@ -106,11 +106,11 @@ generated_by: "pipeline/germany/convert.py"
 
 ### § 6 Preisangaben bei Fernabsatzverträgen <span id="paragraf-6" />
 
-- **(1)** Wer als Unternehmer Verbrauchern Waren oder Leistungen zum Abschluss eines Fernabsatzvertrages anbietet, hat zusätzlich zu den nach [§ 3 Absatz 1](#paragraf-3) und 2 und [§ 4 Absatz 1](#paragraf-4) und 2 verlangten Angaben anzugeben,
+- **(1)** Wer als Unternehmer Verbrauchern Waren oder Leistungen zum Abschluss eines Fernabsatzvertrages anbietet, hat zusätzlich zu den nach [§ 3 Absatz 1 und 2](#paragraf-3) und [§ 4 Absatz 1 und 2](#paragraf-4) verlangten Angaben anzugeben,
   - **1.** dass die für Waren oder Leistungen geforderten Preise die Umsatzsteuer und sonstige Preisbestandteile enthalten und
   - **2.** ob zusätzlich Fracht-, Liefer- oder Versandkosten oder sonstige Kosten anfallen.
 - **(2)** Fallen zusätzliche Fracht-, Liefer- oder Versandkosten oder sonstige Kosten an, so ist deren Höhe anzugeben, soweit diese Kosten vernünftigerweise im Voraus berechnet werden können.
-- **(3)** Die Absätze 1 und 2 sind nicht anzuwenden auf die in § 312 Absatz 2 Nummer 2, 3, 6, 9 und 10 und Absatz 4 des Bürgerlichen Gesetzbuchs genannten Verträge.
+- **(3)** Die Absätze 1 und 2 sind nicht anzuwenden auf die in [§ 312 Absatz 2 Nummer 2, 3, 6, 9 und 10 und Absatz 4](../../laws/germany/bgb.md#paragraf-312) des Bürgerlichen Gesetzbuchs genannten Verträge.
 
 ### § 7 Rückerstattbare Sicherheit <span id="paragraf-7" />
 
@@ -139,7 +139,7 @@ generated_by: "pipeline/germany/convert.py"
 - **(2)** Wer Verbrauchern Waren nicht unter den in Absatz 1 genannten Voraussetzungen im Verkaufsraum anbietet, hat diese Waren durch Preisschilder, Beschriftung der Ware, Anbringung oder Auslage von Preisverzeichnissen oder Beschriftung der Behältnisse oder Regale, in denen sich die Waren befinden, auszuzeichnen.
 - **(3)** Wer Waren nach Musterbüchern anbietet, hat diese Waren durch Angabe der Preise für die Verkaufseinheit auf den Mustern oder damit verbundenen Preisschildern oder in Preisverzeichnissen auszuzeichnen.
 - **(4)** Wer Waren nach Katalogen oder Warenlisten oder auf Bildschirmen anbietet, hat diese Waren durch unmittelbare Angabe der Preise bei den Abbildungen oder Beschreibungen der Waren oder in Preisverzeichnissen, die mit den Katalogen oder Warenlisten im Zusammenhang stehen, auszuzeichnen.
-- **(5)** Wer Waren anbietet, deren Preise üblicherweise auf Grund von Tarifen oder Gebührenregelungen bemessen werden, hat Preisverzeichnisse nach Maßgabe des [§ 12 Absatz 1](#paragraf-12) und 2 aufzustellen und bekannt zu machen.
+- **(5)** Wer Waren anbietet, deren Preise üblicherweise auf Grund von Tarifen oder Gebührenregelungen bemessen werden, hat Preisverzeichnisse nach Maßgabe des [§ 12 Absatz 1 und 2](#paragraf-12) aufzustellen und bekannt zu machen.
 - **(6)** Die Absätze 1 bis 5 sind nicht anzuwenden auf
   - **1.** Kunstgegenstände, Sammlungsstücke und Antiquitäten im Sinne des Kapitels 97 des Anhangs I der Verordnung (EWG) Nr. 2658/87 des Rates vom 23. Juli 1987 über die zolltarifliche und statistische Nomenklatur sowie den Gemeinsamen Zolltarif (ABl. L 256 vom 7.9.1987, S. 1), die zuletzt durch die Durchführungsverordnung (EU) 2020/2159 (ABl. L 431 vom 21.12.2020, S. 34) geändert worden ist;
   - **2.** Waren, die in Werbevorführungen angeboten werden, sofern der Preis der jeweiligen Ware bei deren Vorführung und unmittelbar vor Abschluss des Kaufvertrags genannt wird;

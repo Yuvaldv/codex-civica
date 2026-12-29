@@ -125,7 +125,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ### Art 15 <span id="art-15" />
 
-- Grund und Boden, Naturschätze und Produktionsmittel können zum Zwecke der Vergesellschaftung durch ein Gesetz, das Art und Ausmaß der Entschädigung regelt, in Gemeineigentum oder in andere Formen der Gemeinwirtschaft überführt werden. Für die Entschädigung gilt [Artikel 14 Abs. 3 Satz 3](#art-14) und 4 entsprechend.
+- Grund und Boden, Naturschätze und Produktionsmittel können zum Zwecke der Vergesellschaftung durch ein Gesetz, das Art und Ausmaß der Entschädigung regelt, in Gemeineigentum oder in andere Formen der Gemeinwirtschaft überführt werden. Für die Entschädigung gilt [Artikel 14 Abs. 3 Satz 3 und 4](#art-14) entsprechend.
 
 ### Art 16 <span id="art-16" />
 
@@ -779,7 +779,7 @@ generated_by: "pipeline/germany/convert.py"
   - **2a.** bei Meinungsverschiedenheiten, ob ein Gesetz den Voraussetzungen des Artikels 72 Absatz 2 entspricht, auf Antrag des Bundesrates, einer Landesregierung oder der Volksvertretung eines Landes;
   - **3.** bei Meinungsverschiedenheiten über Rechte und Pflichten des Bundes und der Länder, insbesondere bei der Ausführung von Bundesrecht durch die Länder und bei der Ausübung der Bundesaufsicht;
   - **4.** in anderen öffentlich-rechtlichen Streitigkeiten zwischen dem Bund und den Ländern, zwischen verschiedenen Ländern oder innerhalb eines Landes, soweit nicht ein anderer Rechtsweg gegeben ist;
-  - **4a.** über Verfassungsbeschwerden, die von jedermann mit der Behauptung erhoben werden können, durch die öffentliche Gewalt in einem seiner Grundrechte oder in einem seiner in [Artikel 20 Absatz 4](#art-20), 33, 38, 101, 103 und 104 enthaltenen Rechte verletzt zu sein;
+  - **4a.** über Verfassungsbeschwerden, die von jedermann mit der Behauptung erhoben werden können, durch die öffentliche Gewalt in einem seiner Grundrechte oder in einem seiner in [Artikel 20 Absatz 4, 33, 38, 101, 103 und 104](#art-20) enthaltenen Rechte verletzt zu sein;
   - **4b.** über Verfassungsbeschwerden von Gemeinden und Gemeindeverbänden wegen Verletzung des Rechts auf Selbstverwaltung nach Artikel 28 durch ein Gesetz, bei Landesgesetzen jedoch nur, soweit nicht Beschwerde beim Landesverfassungsgericht erhoben werden kann;
   - **4c.** über Beschwerden von Vereinigungen gegen ihre Nichtanerkennung als Partei für die Wahl zum Bundestag;
   - **5.** in den übrigen in diesem Grundgesetz vorgesehenen Fällen.
@@ -875,11 +875,11 @@ generated_by: "pipeline/germany/convert.py"
 
 ### Art 104c <span id="art-104c" />
 
-- Der Bund kann den Ländern Finanzhilfen für gesamtstaatlich bedeutsame Investitionen sowie besondere, mit diesen unmittelbar verbundene, befristete Ausgaben der Länder und Gemeinden (Gemeindeverbände) zur Steigerung der Leistungsfähigkeit der kommunalen Bildungsinfrastruktur gewähren. [Artikel 104b Absatz 2 Satz 1](#art-104b) bis 3, 5, 6 und Absatz 3 gilt entsprechend. Zur Gewährleistung der zweckentsprechenden Mittelverwendung kann die Bundesregierung Berichte und anlassbezogen die Vorlage von Akten verlangen.
+- Der Bund kann den Ländern Finanzhilfen für gesamtstaatlich bedeutsame Investitionen sowie besondere, mit diesen unmittelbar verbundene, befristete Ausgaben der Länder und Gemeinden (Gemeindeverbände) zur Steigerung der Leistungsfähigkeit der kommunalen Bildungsinfrastruktur gewähren. [Artikel 104b Absatz 2 Satz 1 bis 3, 5, 6 und Absatz 3](#art-104b) gilt entsprechend. Zur Gewährleistung der zweckentsprechenden Mittelverwendung kann die Bundesregierung Berichte und anlassbezogen die Vorlage von Akten verlangen.
 
 ### Art 104d <span id="art-104d" />
 
-- Der Bund kann den Ländern Finanzhilfen für gesamtstaatlich bedeutsame Investitionen der Länder und Gemeinden (Gemeindeverbände) im Bereich des sozialen Wohnungsbaus gewähren. [Artikel 104b Absatz 2 Satz 1](#art-104b) bis 5 sowie Absatz 3 gilt entsprechend.
+- Der Bund kann den Ländern Finanzhilfen für gesamtstaatlich bedeutsame Investitionen der Länder und Gemeinden (Gemeindeverbände) im Bereich des sozialen Wohnungsbaus gewähren. [Artikel 104b Absatz 2 Satz 1 bis 5 sowie Absatz 3](#art-104b) gilt entsprechend.
 
 ### Art 105 <span id="art-105" />
 
@@ -934,7 +934,7 @@ generated_by: "pipeline/germany/convert.py"
 
 - **(1)** Zölle, Finanzmonopole, die bundesgesetzlich geregelten Verbrauchsteuern einschließlich der Einfuhrumsatzsteuer, die Kraftfahrzeugsteuer und sonstige auf motorisierte Verkehrsmittel bezogene Verkehrsteuern ab dem 1. Juli 2009 sowie die Abgaben im Rahmen der Europäischen Gemeinschaften werden durch Bundesfinanzbehörden verwaltet. Der Aufbau dieser Behörden wird durch Bundesgesetz geregelt. Soweit Mittelbehörden eingerichtet sind, werden deren Leiter im Benehmen mit den Landesregierungen bestellt.
 - **(2)** Die übrigen Steuern werden durch Landesfinanzbehörden verwaltet. Der Aufbau dieser Behörden und die einheitliche Ausbildung der Beamten können durch Bundesgesetz mit Zustimmung des Bundesrates geregelt werden. Soweit Mittelbehörden eingerichtet sind, werden deren Leiter im Einvernehmen mit der Bundesregierung bestellt.
-- **(3)** Verwalten die Landesfinanzbehörden Steuern, die ganz oder zum Teil dem Bund zufließen, so werden sie im Auftrage des Bundes tätig. [Artikel 85 Abs. 3](#art-85) und 4 gilt mit der Maßgabe, daß an die Stelle der Bundesregierung der Bundesminister der Finanzen tritt.
+- **(3)** Verwalten die Landesfinanzbehörden Steuern, die ganz oder zum Teil dem Bund zufließen, so werden sie im Auftrage des Bundes tätig. [Artikel 85 Abs. 3 und 4](#art-85) gilt mit der Maßgabe, daß an die Stelle der Bundesregierung der Bundesminister der Finanzen tritt.
 - **(4)** Durch Bundesgesetz, das der Zustimmung des Bundesrates bedarf, kann bei der Verwaltung von Steuern ein Zusammenwirken von Bundes- und Landesfinanzbehörden sowie für Steuern, die unter Absatz 1 fallen, die Verwaltung durch Landesfinanzbehörden und für andere Steuern die Verwaltung durch Bundesfinanzbehörden vorgesehen werden, wenn und soweit dadurch der Vollzug der Steuergesetze erheblich verbessert oder erleichtert wird. Für die den Gemeinden (Gemeindeverbänden) allein zufließenden Steuern kann die den Landesfinanzbehörden zustehende Verwaltung durch die Länder ganz oder zum Teil den Gemeinden (Gemeindeverbänden) übertragen werden. Das Bundesgesetz nach Satz 1 kann für ein Zusammenwirken von Bund und Ländern bestimmen, dass bei Zustimmung einer im Gesetz genannten Mehrheit Regelungen für den Vollzug von Steuergesetzen für alle Länder verbindlich werden.
 - **(4a)** Durch Bundesgesetz, das der Zustimmung des Bundesrates bedarf, können bei der Verwaltung von Steuern, die unter Absatz 2 fallen, ein Zusammenwirken von Landesfinanzbehörden und eine länderübergreifende Übertragung von Zuständigkeiten auf Landesfinanzbehörden eines oder mehrerer Länder im Einvernehmen mit den betroffenen Ländern vorgesehen werden, wenn und soweit dadurch der Vollzug der Steuergesetze erheblich verbessert oder erleichtert wird. Die Kostentragung kann durch Bundesgesetz geregelt werden.
 - **(5)** Das von den Bundesfinanzbehörden anzuwendende Verfahren wird durch Bundesgesetz geregelt. Das von den Landesfinanzbehörden und in den Fällen des Absatzes 4 Satz 2 von den Gemeinden (Gemeindeverbänden) anzuwendende Verfahren kann durch Bundesgesetz mit Zustimmung des Bundesrates geregelt werden.
@@ -1018,7 +1018,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ### Art 115d <span id="art-115d" />
 
-- **(1)** Für die Gesetzgebung des Bundes gilt im Verteidigungsfalle abweichend von [Artikel 76 Abs. 2](#art-76), [Artikel 77 Abs. 1 Satz 2](#art-77) und Abs. 2 bis 4, [Artikel 78](#art-78) und [Artikel 82 Abs. 1](#art-82) die Regelung der Absätze 2 und 3.
+- **(1)** Für die Gesetzgebung des Bundes gilt im Verteidigungsfalle abweichend von [Artikel 76 Abs. 2](#art-76), [Artikel 77 Abs. 1 Satz 2 und Abs. 2 bis 4](#art-77), [Artikel 78](#art-78) und [Artikel 82 Abs. 1](#art-82) die Regelung der Absätze 2 und 3.
 - **(2)** Gesetzesvorlagen der Bundesregierung, die sie als dringlich bezeichnet, sind gleichzeitig mit der Einbringung beim Bundestage dem Bundesrate zuzuleiten. Bundestag und Bundesrat beraten diese Vorlagen unverzüglich gemeinsam. Soweit zu einem Gesetze die Zustimmung des Bundesrates erforderlich ist, bedarf es zum Zustandekommen des Gesetzes der Zustimmung der Mehrheit seiner Stimmen. Das Nähere regelt eine Geschäftsordnung, die vom Bundestage beschlossen wird und der Zustimmung des Bundesrates bedarf.
 - **(3)** Für die Verkündung der Gesetze gilt Artikel 115a Abs. 3 Satz 2 entsprechend.
 

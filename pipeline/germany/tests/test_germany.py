@@ -82,6 +82,15 @@ class Links(unittest.TestCase):
         self.assertEqual(self.linked("nach § 433 Absatz 1 des Bürgerlichen Gesetzbuchs gilt"), [("bgb", "§ 433 Absatz 1")])
         self.assertEqual(self.linked("§ 2 Abs. 3 gilt entsprechend."), [(None, "§ 2 Abs. 3")])
 
+    def test_a_reference_that_goes_on(self):
+        for text, whole in {"§ 2 Absatz 1 Satz 3 oder Satz 4 gilt.": "§ 2 Absatz 1 Satz 3 oder Satz 4",
+                            "§ 2 Absatz 1 Satz 2 und Absatz 3 Satz 1 und 4 gilt.": "§ 2 Absatz 1 Satz 2 und Absatz 3 Satz 1 und 4",
+                            "§ 2 Abs. 1 bis 3. Die": "§ 2 Abs. 1 bis 3", "§ 2 Absatz 7 oder Nummer 3 gilt.": "§ 2 Absatz 7",
+                            "nach § 2 Absatz 1 bis 31. Dezember 2025 und": "§ 2 Absatz 1", "§ 2 Absatz 1, 3 Monate nach": "§ 2 Absatz 1",
+                            "§ 2 Nummer 1 Buchstabe a und b gilt.": "§ 2 Nummer 1 Buchstabe a und b", "§ 2 und Satz 2 gilt.": "§ 2"}.items():
+            self.assertEqual(self.linked(text), [(None, whole)], text)
+        self.assertEqual(self.linked("§ 433 Absatz 1 und 2 des Bürgerlichen Gesetzbuchs"), [("bgb", "§ 433 Absatz 1 und 2")])
+
     def test_not_certain(self):
         for text in ("nach § 999 des Bürgerlichen Gesetzbuchs", "§ 2 des Handelsgesetzbuchs gilt.", "die §§ 2, 433 gelten.",
                      "§ 2 in der am 1. Januar 2016 geltenden Fassung gilt.", "§ 433 des Bürgerlichen Gesetzbuchs in der Fassung von 1990",

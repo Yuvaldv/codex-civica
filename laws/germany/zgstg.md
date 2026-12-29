@@ -118,7 +118,7 @@ generated_by: "pipeline/germany/convert.py"
   - **3.** die Anordnung vorläufiger Maßnahmen nach § 21 der Insolvenzordnung unter Beifügung des gerichtlichen Beschlusses,
   - **4.** jede Änderung, die zur Eintragung ins Handels-, Genossenschafts-, Vereins- oder Partnerschaftsregister anzumelden ist.
 - **(9)** Bevor der Betrieb eines Steuerlagers eingestellt wird oder mehr als sechs Wochen ruht, hat der Steuerlagerinhaber dies der zuständigen Zolldirektion schriftlich anzuzeigen. Die Wiederaufnahme des Betriebs hat der Steuerlagerinhaber spätestens eine Woche vorher schriftlich anzuzeigen. Die zuständige Zolldirektion kann im Einzelfall zu den Anzeigepflichten Anordnungen treffen oder Ausnahmen zulassen. Wird der Betrieb eines Steuerlagers eingestellt, widerruft die zuständige Zolldirektion die Steuerlagererlaubnis. Sofern die Erlaubnis mehrere Steuerlager umfasst, wird sie geändert.
-- **(10)** In den Fällen des [§ 5 Absatz 1 Nummer 2](#paragraf-5), 4, 6 und 7 ist der zuständigen Zolldirektion durch folgende Personen unverzüglich Folgendes schriftlich anzuzeigen:
+- **(10)** In den Fällen des [§ 5 Absatz 1 Nummer 2, 4, 6 und 7](#paragraf-5) ist der zuständigen Zolldirektion durch folgende Personen unverzüglich Folgendes schriftlich anzuzeigen:
   - **1.** der Tod des Erlaubnisinhabers von den Erben des Erlaubnisinhabers, dem Testamentsvollstrecker oder dem Nachlasspfleger,
   - **2.** die Übernahme des Unternehmens vom neuen Inhaber oder
   - **3.** die Eröffnung des Insolvenzverfahrens oder die Abweisung der Eröffnung des Insolvenzverfahrens vom Insolvenzverwalter oder, im Fall der angeordneten Eigenverwaltung, vom Erlaubnisinhaber; der gerichtliche Beschluss ist beizufügen.
@@ -289,12 +289,12 @@ generated_by: "pipeline/germany/convert.py"
 
 ### § 16 Unregelmäßigkeiten während der Beförderung nach § 14 Absatz 1 und 2 oder nach § 15 Absatz 2 <span id="paragraf-16" />
 
-- **(1)** Treten während der Beförderung von gezuckerten Getränken nach [§ 14 Absatz 1](#paragraf-14) und 2 oder nach [§ 15 Absatz 2](#paragraf-15) im Steuergebiet Unregelmäßigkeiten ein, entsteht die Steuer.
-- **(2)** [§ 12 Absatz 1](#paragraf-12) und 2 Satz 2 bis 4 gilt entsprechend.
+- **(1)** Treten während der Beförderung von gezuckerten Getränken nach [§ 14 Absatz 1 und 2](#paragraf-14) oder nach [§ 15 Absatz 2](#paragraf-15) im Steuergebiet Unregelmäßigkeiten ein, entsteht die Steuer.
+- **(2)** [§ 12 Absatz 1 und 2 Satz 2 bis 4](#paragraf-12) gilt entsprechend.
 - **(3)** Steuerschuldner ist
   - **1.** derjenige, der die Sicherheit geleistet hat,
   - **2.** jede Person, die an der Unregelmäßigkeit beteiligt war,
-  - **3.** bei Unregelmäßigkeiten in den Fällen des [§ 14 Absatz 2 Satz 3 Nummer 2](#paragraf-14) und 3 die Person, die die gezuckerten Getränke in Besitz hält. Schulden mehrere Personen die Steuer, so sind diese gesamtschuldnerisch zur Erfüllung dieser Schuld verpflichtet.
+  - **3.** bei Unregelmäßigkeiten in den Fällen des [§ 14 Absatz 2 Satz 3 Nummer 2 und 3](#paragraf-14) die Person, die die gezuckerten Getränke in Besitz hält. Schulden mehrere Personen die Steuer, so sind diese gesamtschuldnerisch zur Erfüllung dieser Schuld verpflichtet.
 - **(4)** Der Steuerschuldner hat für gezuckerte Getränke, für die die Steuer entstanden ist, unverzüglich eine Steueranmeldung abzugeben. Die Steuer ist sofort fällig.
 
 ## Abschnitt 4 Einfuhr oder unrechtmäßiger Eingang von gezuckerten Getränken aus Drittländern oder Drittgebieten <span id="gliederung-040" />

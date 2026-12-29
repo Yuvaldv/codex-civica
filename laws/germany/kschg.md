@@ -41,7 +41,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ### § 2 Änderungskündigung <span id="paragraf-2" />
 
-- Kündigt der Arbeitgeber das Arbeitsverhältnis und bietet er dem Arbeitnehmer im Zusammenhang mit der Kündigung die Fortsetzung des Arbeitsverhältnisses zu geänderten Arbeitsbedingungen an, so kann der Arbeitnehmer dieses Angebot unter dem Vorbehalt annehmen, daß die Änderung der Arbeitsbedingungen nicht sozial ungerechtfertigt ist ([§ 1 Abs. 2 Satz 1](#paragraf-1) bis 3, Abs. 3 Satz 1 und 2). Diesen Vorbehalt muß der Arbeitnehmer dem Arbeitgeber innerhalb der Kündigungsfrist, spätestens jedoch innerhalb von drei Wochen nach Zugang der Kündigung erklären.
+- Kündigt der Arbeitgeber das Arbeitsverhältnis und bietet er dem Arbeitnehmer im Zusammenhang mit der Kündigung die Fortsetzung des Arbeitsverhältnisses zu geänderten Arbeitsbedingungen an, so kann der Arbeitnehmer dieses Angebot unter dem Vorbehalt annehmen, daß die Änderung der Arbeitsbedingungen nicht sozial ungerechtfertigt ist ([§ 1 Abs. 2 Satz 1 bis 3, Abs. 3 Satz 1 und 2](#paragraf-1)). Diesen Vorbehalt muß der Arbeitnehmer dem Arbeitgeber innerhalb der Kündigungsfrist, spätestens jedoch innerhalb von drei Wochen nach Zugang der Kündigung erklären.
 
 ### § 3 Kündigungseinspruch <span id="paragraf-3" />
 
@@ -96,8 +96,8 @@ generated_by: "pipeline/germany/convert.py"
 ### § 13 Außerordentliche, sittenwidrige und sonstige Kündigungen <span id="paragraf-13" />
 
 - **(1)** Die Vorschriften über das Recht zur außerordentlichen Kündigung eines Arbeitsverhältnisses werden durch das vorliegende Gesetz nicht berührt. Die Rechtsunwirksamkeit einer außerordentlichen Kündigung kann jedoch nur nach Maßgabe des [§ 4 Satz 1](#paragraf-4) und der §§ 5 bis 7 geltend gemacht werden. Stellt das Gericht fest, dass die außerordentliche Kündigung unbegründet ist, ist jedoch dem Arbeitnehmer die Fortsetzung des Arbeitsverhältnisses nicht zuzumuten, so hat auf seinen Antrag das Gericht das Arbeitsverhältnis aufzulösen und den Arbeitgeber zur Zahlung einer angemessenen Abfindung zu verurteilen. Das Gericht hat für die Auflösung des Arbeitsverhältnisses den Zeitpunkt festzulegen, zu dem die außerordentliche Kündigung ausgesprochen wurde. Die Vorschriften der §§ 10 bis 12 gelten entsprechend.
-- **(2)** Verstößt eine Kündigung gegen die guten Sitten, so finden die Vorschriften des [§ 9 Abs. 1 Satz 1](#paragraf-9) und Abs. 2 und der §§ 10 bis 12 entsprechende Anwendung.
-- **(3)** Im Übrigen finden die Vorschriften dieses Abschnitts mit Ausnahme der §§ 4 bis 7 auf eine Kündigung, die bereits aus anderen als den in [§ 1 Abs. 2](#paragraf-1) und 3 bezeichneten Gründen rechtsunwirksam ist, keine Anwendung.
+- **(2)** Verstößt eine Kündigung gegen die guten Sitten, so finden die Vorschriften des [§ 9 Abs. 1 Satz 1 und Abs. 2](#paragraf-9) und der §§ 10 bis 12 entsprechende Anwendung.
+- **(3)** Im Übrigen finden die Vorschriften dieses Abschnitts mit Ausnahme der §§ 4 bis 7 auf eine Kündigung, die bereits aus anderen als den in [§ 1 Abs. 2 und 3](#paragraf-1) bezeichneten Gründen rechtsunwirksam ist, keine Anwendung.
 
 ### § 14 Angestellte in leitender Stellung <span id="paragraf-14" />
 
@@ -120,7 +120,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ### § 16 Neues Arbeitsverhältnis, Auflösung des alten Arbeitsverhältnisses <span id="paragraf-16" />
 
-- Stellt das Gericht die Unwirksamkeit der Kündigung einer der in [§ 15 Absatz 1](#paragraf-15) bis 3b genannten Personen fest, so kann diese Person, falls sie inzwischen ein neues Arbeitsverhältnis eingegangen ist, binnen einer Woche nach Rechtskraft des Urteils durch Erklärung gegenüber dem alten Arbeitgeber die Weiterbeschäftigung bei diesem verweigern. Im übrigen finden die Vorschriften des [§ 11](#paragraf-11) und des [§ 12 Satz 2](#paragraf-12) bis 4 entsprechende Anwendung.
+- Stellt das Gericht die Unwirksamkeit der Kündigung einer der in [§ 15 Absatz 1 bis 3b](#paragraf-15) genannten Personen fest, so kann diese Person, falls sie inzwischen ein neues Arbeitsverhältnis eingegangen ist, binnen einer Woche nach Rechtskraft des Urteils durch Erklärung gegenüber dem alten Arbeitgeber die Weiterbeschäftigung bei diesem verweigern. Im übrigen finden die Vorschriften des [§ 11](#paragraf-11) und des [§ 12 Satz 2 bis 4](#paragraf-12) entsprechende Anwendung.
 
 ## Dritter Abschnitt Anzeigepflichtige Entlassungen <span id="gliederung-030" />
 
@@ -156,20 +156,20 @@ generated_by: "pipeline/germany/convert.py"
 
 ### § 19 Zulässigkeit von Kurzarbeit <span id="paragraf-19" />
 
-- **(1)** Ist der Arbeitgeber nicht in der Lage, die Arbeitnehmer bis zu dem in [§ 18 Abs. 1](#paragraf-18) und 2 bezeichneten Zeitpunkt voll zu beschäftigen, so kann die Bundesagentur für Arbeit zulassen, daß der Arbeitgeber für die Zwischenzeit Kurzarbeit einführt.
+- **(1)** Ist der Arbeitgeber nicht in der Lage, die Arbeitnehmer bis zu dem in [§ 18 Abs. 1 und 2](#paragraf-18) bezeichneten Zeitpunkt voll zu beschäftigen, so kann die Bundesagentur für Arbeit zulassen, daß der Arbeitgeber für die Zwischenzeit Kurzarbeit einführt.
 - **(2)** Der Arbeitgeber ist im Falle der Kurzarbeit berechtigt, Lohn oder Gehalt der mit verkürzter Arbeitszeit beschäftigten Arbeitnehmer entsprechend zu kürzen; die Kürzung des Arbeitsentgelts wird jedoch erst von dem Zeitpunkt an wirksam, an dem das Arbeitsverhältnis nach den allgemeinen gesetzlichen oder den vereinbarten Bestimmungen enden würde.
 - **(3)** Tarifvertragliche Bestimmungen über die Einführung, das Ausmaß und die Bezahlung von Kurzarbeit werden durch die Absätze 1 und 2 nicht berührt.
 
 ### § 20 Entscheidungen der Agentur für Arbeit <span id="paragraf-20" />
 
-- **(1)** Die Entscheidungen der Agentur für Arbeit nach [§ 18 Abs. 1](#paragraf-18) und 2 trifft deren Geschäftsführung oder ein Ausschuß (Entscheidungsträger). Die Geschäftsführung darf nur dann entscheiden, wenn die Zahl der Entlassungen weniger als 50 beträgt.
+- **(1)** Die Entscheidungen der Agentur für Arbeit nach [§ 18 Abs. 1 und 2](#paragraf-18) trifft deren Geschäftsführung oder ein Ausschuß (Entscheidungsträger). Die Geschäftsführung darf nur dann entscheiden, wenn die Zahl der Entlassungen weniger als 50 beträgt.
 - **(2)** Der Ausschuß setzt sich aus dem Geschäftsführer, der Geschäftsführerin oder dem oder der Vorsitzenden der Geschäftsführung der Agentur für Arbeit oder einem von ihm oder ihr beauftragten Angehörigen der Agentur für Arbeit als Vorsitzenden und je zwei Vertretern der Arbeitnehmer, der Arbeitgeber und der öffentlichen Körperschaften zusammen, die von dem Verwaltungsausschuss der Agentur für Arbeit benannt werden. Er trifft seine Entscheidungen mit Stimmenmehrheit.
 - **(3)** Der Entscheidungsträger hat vor seiner Entscheidung von Arbeitgeber und den Betriebsrat anzuhören. Dem Entscheidungsträger sind, insbesondere vom Arbeitgeber und Betriebsrat, die von ihm für die Beurteilung des Falles erforderlich gehaltenen Auskünfte zu erteilen.
 - **(4)** Der Entscheidungsträger hat sowohl das Interesse des Arbeitgebers als auch das der zu entlassenden Arbeitnehmer, das öffentliche Interesse und die Lage des gesamten Arbeitsmarktes unter besonderer Beachtung des Wirtschaftszweiges, dem der Betrieb angehört, zu berücksichtigen.
 
 ### § 21 Entscheidungen der Zentrale der Bundesagentur für Arbeit <span id="paragraf-21" />
 
-- Für Betriebe, die zum Geschäftsbereich des Bundesministers für Verkehr oder des Bundesministers für Post und Telekommunikation gehören, trifft, wenn mehr als 500 Arbeitnehmer entlassen werden sollen, ein gemäß [§ 20 Abs. 1](#paragraf-20) bei der Zentrale der Bundesagentur für Arbeit zu bildender Ausschuß die Entscheidungen nach [§ 18 Abs. 1](#paragraf-18) und 2. Der zuständige Bundesminister kann zwei Vertreter mit beratender Stimme in den Ausschuß entsenden. Die Anzeigen nach [§ 17](#paragraf-17) sind in diesem Falle an die Zentrale der Bundesagentur für Arbeit zu erstatten. Im übrigen gilt [§ 20 Abs. 1](#paragraf-20) bis 3 entsprechend.
+- Für Betriebe, die zum Geschäftsbereich des Bundesministers für Verkehr oder des Bundesministers für Post und Telekommunikation gehören, trifft, wenn mehr als 500 Arbeitnehmer entlassen werden sollen, ein gemäß [§ 20 Abs. 1](#paragraf-20) bei der Zentrale der Bundesagentur für Arbeit zu bildender Ausschuß die Entscheidungen nach [§ 18 Abs. 1 und 2](#paragraf-18). Der zuständige Bundesminister kann zwei Vertreter mit beratender Stimme in den Ausschuß entsenden. Die Anzeigen nach [§ 17](#paragraf-17) sind in diesem Falle an die Zentrale der Bundesagentur für Arbeit zu erstatten. Im übrigen gilt [§ 20 Abs. 1 bis 3](#paragraf-20) entsprechend.
 
 ### § 22 Ausnahmebetriebe <span id="paragraf-22" />
 
@@ -180,7 +180,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ### § 23 Geltungsbereich <span id="paragraf-23" />
 
-- **(1)** Die Vorschriften des Ersten und Zweiten Abschnitts gelten für Betriebe und Verwaltungen des privaten und des öffentlichen Rechts, vorbehaltlich der Vorschriften des [§ 24](#paragraf-24) für die Seeschiffahrts-, Binnenschiffahrts- und Luftverkehrsbetriebe. Die Vorschriften des Ersten Abschnitts gelten mit Ausnahme der §§ 4 bis 7 und des [§ 13 Abs. 1 Satz 1](#paragraf-13) und 2 nicht für Betriebe und Verwaltungen, in denen in der Regel fünf oder weniger Arbeitnehmer ausschließlich der zu ihrer Berufsbildung Beschäftigten beschäftigt werden. In Betrieben und Verwaltungen, in denen in der Regel zehn oder weniger Arbeitnehmer ausschließlich der zu ihrer Berufsbildung Beschäftigten beschäftigt werden, gelten die Vorschriften des Ersten Abschnitts mit Ausnahme der §§ 4 bis 7 und des [§ 13 Abs. 1 Satz 1](#paragraf-13) und 2 nicht für Arbeitnehmer, deren Arbeitsverhältnis nach dem 31. Dezember 2003 begonnen hat; diese Arbeitnehmer sind bei der Feststellung der Zahl der beschäftigten Arbeitnehmer nach Satz 2 bis zur Beschäftigung von in der Regel zehn Arbeitnehmern nicht zu berücksichtigen. Bei der Feststellung der Zahl der beschäftigten Arbeitnehmer nach den Sätzen 2 und 3 sind teilzeitbeschäftigte Arbeitnehmer mit einer regelmäßigen wöchentlichen Arbeitszeit von nicht mehr als 20 Stunden mit 0,5 und nicht mehr als 30 Stunden mit 0,75 zu berücksichtigen.
+- **(1)** Die Vorschriften des Ersten und Zweiten Abschnitts gelten für Betriebe und Verwaltungen des privaten und des öffentlichen Rechts, vorbehaltlich der Vorschriften des [§ 24](#paragraf-24) für die Seeschiffahrts-, Binnenschiffahrts- und Luftverkehrsbetriebe. Die Vorschriften des Ersten Abschnitts gelten mit Ausnahme der §§ 4 bis 7 und des [§ 13 Abs. 1 Satz 1 und 2](#paragraf-13) nicht für Betriebe und Verwaltungen, in denen in der Regel fünf oder weniger Arbeitnehmer ausschließlich der zu ihrer Berufsbildung Beschäftigten beschäftigt werden. In Betrieben und Verwaltungen, in denen in der Regel zehn oder weniger Arbeitnehmer ausschließlich der zu ihrer Berufsbildung Beschäftigten beschäftigt werden, gelten die Vorschriften des Ersten Abschnitts mit Ausnahme der §§ 4 bis 7 und des [§ 13 Abs. 1 Satz 1 und 2](#paragraf-13) nicht für Arbeitnehmer, deren Arbeitsverhältnis nach dem 31. Dezember 2003 begonnen hat; diese Arbeitnehmer sind bei der Feststellung der Zahl der beschäftigten Arbeitnehmer nach Satz 2 bis zur Beschäftigung von in der Regel zehn Arbeitnehmern nicht zu berücksichtigen. Bei der Feststellung der Zahl der beschäftigten Arbeitnehmer nach den Sätzen 2 und 3 sind teilzeitbeschäftigte Arbeitnehmer mit einer regelmäßigen wöchentlichen Arbeitszeit von nicht mehr als 20 Stunden mit 0,5 und nicht mehr als 30 Stunden mit 0,75 zu berücksichtigen.
 - **(2)** Die Vorschriften des Dritten Abschnitts gelten für Betriebe und Verwaltungen des privaten Rechts sowie für Betriebe, die von einer öffentlichen Verwaltung geführt werden, soweit sie wirtschaftliche Zwecke verfolgen.
 
 ### § 24 Anwendung des Gesetzes auf Betriebe der Schifffahrt und des Luftverkehrs <span id="paragraf-24" />

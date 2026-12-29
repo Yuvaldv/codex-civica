@@ -44,5 +44,6 @@ Bekanntmachungen, Anordnungen, Erlasse, Verträge …). Pictures and PDF files: 
 ## Links
 
 To another text only by its full name, which must belong to one text of the source, and to a provision that exists there.
-Within a text only when the sentence names no other text. Left plain: "§§ 119, 120", annexes, tables, older versions
+Within a text only when the sentence names no other text. A link takes in what goes on from it with the same kind of unit
+("§ 266 Absatz 1 Satz 3 oder Satz 4"); it leads to the whole provision. Left plain: "§§ 119, 120", annexes, tables, older versions
 ("in der am 1. Januar 2016 geltenden Fassung"), and targets in `notices`, whose addresses `text-pages.js` does not rewrite.

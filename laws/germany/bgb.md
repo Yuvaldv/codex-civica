@@ -712,7 +712,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ###### § 82 Anerkennung der Stiftung <span id="paragraf-82" />
 
-- Die Stiftung ist anzuerkennen, wenn das Stiftungsgeschäft den Anforderungen des [§ 81 Absatz 1](#paragraf-81) bis 3 genügt und die dauernde und nachhaltige Erfüllung des Stiftungszwecks gesichert erscheint, es sei denn, die Stiftung würde das Gemeinwohl gefährden. Bei einer Verbrauchsstiftung erscheint die dauernde Erfüllung des Stiftungszwecks gesichert, wenn die in der Satzung für die Stiftung bestimmte Zeit mindestens zehn Jahre umfasst.
+- Die Stiftung ist anzuerkennen, wenn das Stiftungsgeschäft den Anforderungen des [§ 81 Absatz 1 bis 3](#paragraf-81) genügt und die dauernde und nachhaltige Erfüllung des Stiftungszwecks gesichert erscheint, es sei denn, die Stiftung würde das Gemeinwohl gefährden. Bei einer Verbrauchsstiftung erscheint die dauernde Erfüllung des Stiftungszwecks gesichert, wenn die in der Satzung für die Stiftung bestimmte Zeit mindestens zehn Jahre umfasst.
 
 ###### § 82a Übertragung und Übergang des gewidmeten Vermögens <span id="paragraf-82a" />
 
@@ -785,7 +785,7 @@ generated_by: "pipeline/germany/convert.py"
 ###### § 86 Voraussetzungen für die Zulegung <span id="paragraf-86" />
 
 - Durch Übertragung ihres Stiftungsvermögens als Ganzes kann die übertragende Stiftung einer übernehmenden Stiftung zugelegt werden, wenn
-  - **1.** sich die Verhältnisse nach Errichtung der übertragenden Stiftung wesentlich verändert haben und eine Satzungsänderung nach [§ 85 Absatz 2](#paragraf-85) bis 4 nicht ausreicht, um die übertragende Stiftung an die veränderten Verhältnisse anzupassen, oder wenn schon seit Errichtung der Stiftung die Voraussetzungen für eine Auflösung nach [§ 87 Absatz 1 Satz 1](#paragraf-87) vorlagen,
+  - **1.** sich die Verhältnisse nach Errichtung der übertragenden Stiftung wesentlich verändert haben und eine Satzungsänderung nach [§ 85 Absatz 2 bis 4](#paragraf-85) nicht ausreicht, um die übertragende Stiftung an die veränderten Verhältnisse anzupassen, oder wenn schon seit Errichtung der Stiftung die Voraussetzungen für eine Auflösung nach [§ 87 Absatz 1 Satz 1](#paragraf-87) vorlagen,
   - **2.** der Zweck der übertragenden Stiftung im Wesentlichen mit einem Zweck der übernehmenden Stiftung übereinstimmt,
   - **3.** gesichert erscheint, dass die übernehmende Stiftung ihren Zweck auch nach der Zulegung im Wesentlichen in gleicher Weise dauernd und nachhaltig erfüllen kann, und
   - **4.** die Rechte von Personen gewahrt werden, für die in der Satzung der übertragenden Stiftung Ansprüche auf Stiftungsleistungen begründet sind.
@@ -793,7 +793,7 @@ generated_by: "pipeline/germany/convert.py"
 ###### § 86a Voraussetzungen für die Zusammenlegung <span id="paragraf-86a" />
 
 - Mindestens zwei übertragende Stiftungen können durch Errichtung einer neuen Stiftung und Übertragung ihres jeweiligen Stiftungsvermögens als Ganzes auf die neue übernehmende Stiftung zusammengelegt werden, wenn
-  - **1.** sich die Verhältnisse nach Errichtung der übertragenden Stiftungen wesentlich verändert haben und eine Satzungsänderung nach [§ 85 Absatz 2](#paragraf-85) bis 4 nicht ausreicht, um die übertragenden Stiftungen an die veränderten Verhältnisse anzupassen, oder wenn schon seit Errichtung der Stiftung die Voraussetzungen für eine Auflösung nach [§ 87 Absatz 1 Satz 1](#paragraf-87) vorlagen,
+  - **1.** sich die Verhältnisse nach Errichtung der übertragenden Stiftungen wesentlich verändert haben und eine Satzungsänderung nach [§ 85 Absatz 2 bis 4](#paragraf-85) nicht ausreicht, um die übertragenden Stiftungen an die veränderten Verhältnisse anzupassen, oder wenn schon seit Errichtung der Stiftung die Voraussetzungen für eine Auflösung nach [§ 87 Absatz 1 Satz 1](#paragraf-87) vorlagen,
   - **2.** gesichert erscheint, dass die neue übernehmende Stiftung die Zwecke der übertragenden Stiftungen im Wesentlichen in gleicher Weise dauernd und nachhaltig erfüllen kann, und
   - **3.** die Rechte von Personen gewahrt werden, für die in den Satzungen der übertragenden Stiftungen Ansprüche auf Stiftungsleistungen begründet sind.
 
@@ -814,11 +814,11 @@ generated_by: "pipeline/germany/convert.py"
 
 ###### § 86d Form des Zulegungsvertrags und des Zusammenlegungsvertrags <span id="paragraf-86d" />
 
-- Zulegungsverträge und Zusammenlegungsverträge bedürfen nur der schriftlichen Form, insbesondere [§ 311b Absatz 1](#paragraf-311b) bis 3 ist nicht anzuwenden.
+- Zulegungsverträge und Zusammenlegungsverträge bedürfen nur der schriftlichen Form, insbesondere [§ 311b Absatz 1 bis 3](#paragraf-311b) ist nicht anzuwenden.
 
 ###### § 86e Behördliche Zulegungsentscheidung und Zusammenlegungsentscheidung <span id="paragraf-86e" />
 
-- **(1)** Auf den Inhalt der Entscheidungen über die Zulegung oder Zusammenlegung von Stiftungen durch die nach Landesrecht zuständige Behörde ist [§ 86c Absatz 1](#paragraf-86c) und 2 entsprechend anzuwenden.
+- **(1)** Auf den Inhalt der Entscheidungen über die Zulegung oder Zusammenlegung von Stiftungen durch die nach Landesrecht zuständige Behörde ist [§ 86c Absatz 1 und 2](#paragraf-86c) entsprechend anzuwenden.
 - **(2)** Die Behörde hat Personen nach [§ 86c Absatz 1 Satz 2](#paragraf-86c) mindestens einen Monat vor der Entscheidung über die Zulegung oder Zusammenlegung anzuhören und auf die möglichen Folgen der Zulegung oder Zusammenlegung für deren Ansprüche gegen eine übertragende Stiftung hinzuweisen.
 
 ###### § 86f Wirkungen der Zulegung und der Zusammenlegung <span id="paragraf-86f" />
@@ -829,11 +829,11 @@ generated_by: "pipeline/germany/convert.py"
 
 ###### § 86g Bekanntmachung der Zulegung und der Zusammenlegung <span id="paragraf-86g" />
 
-- Die übernehmende Stiftung hat die Zulegung oder die Zusammenlegung innerhalb eines Monats nach dem Zeitpunkt, zu dem die Wirkungen der Zulegung oder Zusammenlegung nach [§ 86f Absatz 1](#paragraf-86f) oder Absatz 2 eingetreten sind, durch Veröffentlichung im Bundesanzeiger bekannt zu machen. In der Bekanntmachung sind die Gläubiger der an der Zulegung oder Zusammenlegung beteiligten Stiftungen auf ihr Recht nach [§ 86h](#paragraf-86h) hinzuweisen. Die Bekanntmachung gilt mit dem Ablauf des zweiten Tages nach der Veröffentlichung im Bundesanzeiger als bewirkt.
+- Die übernehmende Stiftung hat die Zulegung oder die Zusammenlegung innerhalb eines Monats nach dem Zeitpunkt, zu dem die Wirkungen der Zulegung oder Zusammenlegung nach [§ 86f Absatz 1 oder Absatz 2](#paragraf-86f) eingetreten sind, durch Veröffentlichung im Bundesanzeiger bekannt zu machen. In der Bekanntmachung sind die Gläubiger der an der Zulegung oder Zusammenlegung beteiligten Stiftungen auf ihr Recht nach [§ 86h](#paragraf-86h) hinzuweisen. Die Bekanntmachung gilt mit dem Ablauf des zweiten Tages nach der Veröffentlichung im Bundesanzeiger als bewirkt.
 
 ###### § 86h Gläubigerschutz <span id="paragraf-86h" />
 
-- Die übernehmende Stiftung hat einem Gläubiger nach [§ 86g Satz 2](#paragraf-86g) für einen Anspruch, der vor dem Zeitpunkt entstanden ist, zu dem die Wirkungen der Zulegung oder Zusammenlegung nach [§ 86f Absatz 1](#paragraf-86f) oder Absatz 2 eingetreten sind, und dessen Erfüllung noch nicht verlangt werden kann, Sicherheit zu leisten, wenn der Gläubiger
+- Die übernehmende Stiftung hat einem Gläubiger nach [§ 86g Satz 2](#paragraf-86g) für einen Anspruch, der vor dem Zeitpunkt entstanden ist, zu dem die Wirkungen der Zulegung oder Zusammenlegung nach [§ 86f Absatz 1 oder Absatz 2](#paragraf-86f) eingetreten sind, und dessen Erfüllung noch nicht verlangt werden kann, Sicherheit zu leisten, wenn der Gläubiger
   - **1.** den Anspruch nach Grund und Höhe binnen sechs Monaten nach dem Tag, an dem die Zulegung oder Zusammenlegung bekanntgemacht wurde, bei der Stiftung schriftlich anmeldet und
   - **2.** mit der Anmeldung glaubhaft macht, dass die Erfüllung des Anspruchs aufgrund der Zulegung oder Zusammenlegung gefährdet ist.
 
@@ -1347,7 +1347,7 @@ generated_by: "pipeline/germany/convert.py"
 
 - **(1)** Hängt die Wirksamkeit eines Vertrags oder eines einseitigen Rechtsgeschäfts, das einem anderen gegenüber vorzunehmen ist, von der Zustimmung eines Dritten ab, so kann die Erteilung sowie die Verweigerung der Zustimmung sowohl dem einen als dem anderen Teil gegenüber erklärt werden.
 - **(2)** Die Zustimmung bedarf nicht der für das Rechtsgeschäft bestimmten Form.
-- **(3)** Wird ein einseitiges Rechtsgeschäft, dessen Wirksamkeit von der Zustimmung eines Dritten abhängt, mit Einwilligung des Dritten vorgenommen, so finden die Vorschriften des [§ 111 Satz 2](#paragraf-111), 3 entsprechende Anwendung.
+- **(3)** Wird ein einseitiges Rechtsgeschäft, dessen Wirksamkeit von der Zustimmung eines Dritten abhängt, mit Einwilligung des Dritten vorgenommen, so finden die Vorschriften des [§ 111 Satz 2, 3](#paragraf-111) entsprechende Anwendung.
 
 ##### § 183 Widerruflichkeit der Einwilligung <span id="paragraf-183" />
 
@@ -1457,7 +1457,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ##### § 201 Beginn der Verjährungsfrist von festgestellten Ansprüchen <span id="paragraf-201" />
 
-- Die Verjährung von Ansprüchen der in [§ 197 Abs. 1 Nr. 3](#paragraf-197) bis 6 bezeichneten Art beginnt mit der Rechtskraft der Entscheidung, der Errichtung des vollstreckbaren Titels oder der Feststellung im Insolvenzverfahren, nicht jedoch vor der Entstehung des Anspruchs. [§ 199 Abs. 5](#paragraf-199) findet entsprechende Anwendung.
+- Die Verjährung von Ansprüchen der in [§ 197 Abs. 1 Nr. 3 bis 6](#paragraf-197) bezeichneten Art beginnt mit der Rechtskraft der Entscheidung, der Errichtung des vollstreckbaren Titels oder der Feststellung im Insolvenzverfahren, nicht jedoch vor der Entstehung des Anspruchs. [§ 199 Abs. 5](#paragraf-199) findet entsprechende Anwendung.
 
 ##### § 202 Unzulässigkeit von Vereinbarungen über die Verjährung <span id="paragraf-202" />
 
@@ -1596,7 +1596,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ##### § 218 Unwirksamkeit des Rücktritts <span id="paragraf-218" />
 
-- **(1)** Der Rücktritt wegen nicht oder nicht vertragsgemäß erbrachter Leistung ist unwirksam, wenn der Anspruch auf die Leistung oder der Nacherfüllungsanspruch verjährt ist und der Schuldner sich hierauf beruft. Dies gilt auch, wenn der Schuldner nach [§ 275 Absatz 1](#paragraf-275) bis 3, [§ 439 Absatz 4](#paragraf-439) oder [§ 635 Absatz 3](#paragraf-635) nicht zu leisten braucht und der Anspruch auf die Leistung oder der Nacherfüllungsanspruch verjährt wäre. [§ 216 Abs. 2 Satz 2](#paragraf-216) bleibt unberührt.
+- **(1)** Der Rücktritt wegen nicht oder nicht vertragsgemäß erbrachter Leistung ist unwirksam, wenn der Anspruch auf die Leistung oder der Nacherfüllungsanspruch verjährt ist und der Schuldner sich hierauf beruft. Dies gilt auch, wenn der Schuldner nach [§ 275 Absatz 1 bis 3](#paragraf-275), [§ 439 Absatz 4](#paragraf-439) oder [§ 635 Absatz 3](#paragraf-635) nicht zu leisten braucht und der Anspruch auf die Leistung oder der Nacherfüllungsanspruch verjährt wäre. [§ 216 Abs. 2 Satz 2](#paragraf-216) bleibt unberührt.
 - **(2)** [§ 214 Abs. 2](#paragraf-214) findet entsprechende Anwendung.
 
 ##### §§ 219 bis 225 (weggefallen) <span id="paragraf-219-bis-225" />
@@ -1928,7 +1928,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ##### § 283 Schadensersatz statt der Leistung bei Ausschluss der Leistungspflicht <span id="paragraf-283" />
 
-- Braucht der Schuldner nach [§ 275 Abs. 1](#paragraf-275) bis 3 nicht zu leisten, kann der Gläubiger unter den Voraussetzungen des [§ 280 Abs. 1](#paragraf-280) Schadensersatz statt der Leistung verlangen. [§ 281 Abs. 1 Satz 2](#paragraf-281) und 3 und Abs. 5 findet entsprechende Anwendung.
+- Braucht der Schuldner nach [§ 275 Abs. 1 bis 3](#paragraf-275) nicht zu leisten, kann der Gläubiger unter den Voraussetzungen des [§ 280 Abs. 1](#paragraf-280) Schadensersatz statt der Leistung verlangen. [§ 281 Abs. 1 Satz 2 und 3 und Abs. 5](#paragraf-281) findet entsprechende Anwendung.
 
 ##### § 284 Ersatz vergeblicher Aufwendungen <span id="paragraf-284" />
 
@@ -1936,7 +1936,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ##### § 285 Herausgabe des Ersatzes <span id="paragraf-285" />
 
-- **(1)** Erlangt der Schuldner infolge des Umstands, auf Grund dessen er die Leistung nach [§ 275 Abs. 1](#paragraf-275) bis 3 nicht zu erbringen braucht, für den geschuldeten Gegenstand einen Ersatz oder einen Ersatzanspruch, so kann der Gläubiger Herausgabe des als Ersatz Empfangenen oder Abtretung des Ersatzanspruchs verlangen.
+- **(1)** Erlangt der Schuldner infolge des Umstands, auf Grund dessen er die Leistung nach [§ 275 Abs. 1 bis 3](#paragraf-275) nicht zu erbringen braucht, für den geschuldeten Gegenstand einen Ersatz oder einen Ersatzanspruch, so kann der Gläubiger Herausgabe des als Ersatz Empfangenen oder Abtretung des Ersatzanspruchs verlangen.
 - **(2)** Kann der Gläubiger statt der Leistung Schadensersatz verlangen, so mindert sich dieser, wenn er von dem in Absatz 1 bestimmten Recht Gebrauch macht, um den Wert des erlangten Ersatzes oder Ersatzanspruchs.
 
 ##### § 286 Verzug des Schuldners <span id="paragraf-286" />
@@ -1950,7 +1950,7 @@ generated_by: "pipeline/germany/convert.py"
   - **4.** aus besonderen Gründen unter Abwägung der beiderseitigen Interessen der sofortige Eintritt des Verzugs gerechtfertigt ist.
 - **(3)** Der Schuldner einer Entgeltforderung kommt spätestens in Verzug, wenn er nicht innerhalb von 30 Tagen nach Fälligkeit und Zugang einer Rechnung oder gleichwertigen Zahlungsaufstellung leistet; dies gilt gegenüber einem Schuldner, der Verbraucher ist, nur, wenn auf diese Folgen in der Rechnung oder Zahlungsaufstellung besonders hingewiesen worden ist. Wenn der Zeitpunkt des Zugangs der Rechnung oder Zahlungsaufstellung unsicher ist, kommt der Schuldner, der nicht Verbraucher ist, spätestens 30 Tage nach Fälligkeit und Empfang der Gegenleistung in Verzug.
 - **(4)** Der Schuldner kommt nicht in Verzug, solange die Leistung infolge eines Umstands unterbleibt, den er nicht zu vertreten hat.
-- **(5)** Für eine von den Absätzen 1 bis 3 abweichende Vereinbarung über den Eintritt des Verzugs gilt [§ 271a Absatz 1](#paragraf-271a) bis 5 entsprechend.
+- **(5)** Für eine von den Absätzen 1 bis 3 abweichende Vereinbarung über den Eintritt des Verzugs gilt [§ 271a Absatz 1 bis 5](#paragraf-271a) entsprechend.
 - **\*)** <span id="fn-bjnr001950896bjne027902377-bjnr001950896bjne027903360" /> <b>Amtlicher Hinweis:</b><br/>Diese Vorschrift dient zum Teil auch der Umsetzung der Richtlinie 2000/35/EG des Europäischen Parlaments und des Rates vom 29. Juni 2000 zur Bekämpfung von Zahlungsverzug im Geschäftsverkehr (ABl. EG Nr. L 200 S. 35).
 - <small>(+++ § 286: Zur Anwendung vgl. § 34 BGBEG +++)</small>
 
@@ -1980,7 +1980,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ##### § 291 Prozesszinsen <span id="paragraf-291" />
 
-- Eine Geldschuld hat der Schuldner von dem Eintritt der Rechtshängigkeit an zu verzinsen, auch wenn er nicht im Verzug ist; wird die Schuld erst später fällig, so ist sie von der Fälligkeit an zu verzinsen. Die Vorschriften des [§ 288 Abs. 1 Satz 2](#paragraf-288), Abs. 2, Abs. 3 und des [§ 289 Satz 1](#paragraf-289) finden entsprechende Anwendung.
+- Eine Geldschuld hat der Schuldner von dem Eintritt der Rechtshängigkeit an zu verzinsen, auch wenn er nicht im Verzug ist; wird die Schuld erst später fällig, so ist sie von der Fälligkeit an zu verzinsen. Die Vorschriften des [§ 288 Abs. 1 Satz 2, Abs. 2, Abs. 3](#paragraf-288) und des [§ 289 Satz 1](#paragraf-289) finden entsprechende Anwendung.
 
 ##### § 292 Haftung bei Herausgabepflicht <span id="paragraf-292" />
 
@@ -2091,7 +2091,7 @@ generated_by: "pipeline/germany/convert.py"
 
 - In Allgemeinen Geschäftsbedingungen ist insbesondere unwirksam
   - **1.** (Annahme- und Leistungsfrist)
-    - eine Bestimmung, durch die sich der Verwender unangemessen lange oder nicht hinreichend bestimmte Fristen für die Annahme oder Ablehnung eines Angebots oder die Erbringung einer Leistung vorbehält; ausgenommen hiervon ist der Vorbehalt, erst nach Ablauf der Widerrufsfrist nach [§ 355 Absatz 1](#paragraf-355) und 2 zu leisten;
+    - eine Bestimmung, durch die sich der Verwender unangemessen lange oder nicht hinreichend bestimmte Fristen für die Annahme oder Ablehnung eines Angebots oder die Erbringung einer Leistung vorbehält; ausgenommen hiervon ist der Vorbehalt, erst nach Ablauf der Widerrufsfrist nach [§ 355 Absatz 1 und 2](#paragraf-355) zu leisten;
   - **1a.** (Zahlungsfrist)
     - eine Bestimmung, durch die sich der Verwender eine unangemessen lange Zeit für die Erfüllung einer Entgeltforderung des Vertragspartners vorbehält; ist der Verwender kein Verbraucher, ist im Zweifel anzunehmen, dass eine Zeit von mehr als 30 Tagen nach Empfang der Gegenleistung oder, wenn dem Schuldner nach Empfang der Gegenleistung eine Rechnung oder gleichwertige Zahlungsaufstellung zugeht, von mehr als 30 Tagen nach Zugang dieser Rechnung oder Zahlungsaufstellung unangemessen lang ist;
   - **1b.** (Überprüfungs- und Abnahmefrist)
@@ -2160,7 +2160,7 @@ generated_by: "pipeline/germany/convert.py"
       - **bb)** (Beschränkung auf Nacherfüllung)
         - die Ansprüche gegen den Verwender insgesamt oder bezüglich einzelner Teile auf ein Recht auf Nacherfüllung beschränkt werden, sofern dem anderen Vertragsteil nicht ausdrücklich das Recht vorbehalten wird, bei Fehlschlagen der Nacherfüllung zu mindern oder, wenn nicht eine Bauleistung Gegenstand der Mängelhaftung ist, nach seiner Wahl vom Vertrag zurückzutreten;
       - **cc)** (Aufwendungen bei Nacherfüllung)
-        - die Verpflichtung des Verwenders ausgeschlossen oder beschränkt wird, die zum Zweck der Nacherfüllung erforderlichen Aufwendungen nach [§ 439 Absatz 2](#paragraf-439) und 3 oder [§ 635 Absatz 2](#paragraf-635) zu tragen oder zu ersetzen;
+        - die Verpflichtung des Verwenders ausgeschlossen oder beschränkt wird, die zum Zweck der Nacherfüllung erforderlichen Aufwendungen nach [§ 439 Absatz 2 und 3](#paragraf-439) oder [§ 635 Absatz 2](#paragraf-635) zu tragen oder zu ersetzen;
       - **dd)** (Vorenthalten der Nacherfüllung)
         - der Verwender die Nacherfüllung von der vorherigen Zahlung des vollständigen Entgelts oder eines unter Berücksichtigung des Mangels unverhältnismäßig hohen Teils des Entgelts abhängig macht;
       - **ee)** (Ausschlussfrist für Mängelanzeige)
@@ -2200,7 +2200,7 @@ generated_by: "pipeline/germany/convert.py"
 
 #### § 310 Anwendungsbereich <span id="paragraf-310" />
 
-- **(1)** [§ 305 Absatz 2](#paragraf-305) und 3, [§ 308 Nummer 1](#paragraf-308), 2 bis 9 und [§ 309](#paragraf-309) finden keine Anwendung auf Allgemeine Geschäftsbedingungen, die gegenüber einem Unternehmer, einer juristischen Person des öffentlichen Rechts oder einem öffentlich-rechtlichen Sondervermögen verwendet werden. [§ 307 Abs. 1](#paragraf-307) und 2 findet in den Fällen des Satzes 1 auch insoweit Anwendung, als dies zur Unwirksamkeit von in [§ 308 Nummer 1](#paragraf-308), 2 bis 9 und [§ 309](#paragraf-309) genannten Vertragsbestimmungen führt; auf die im Handelsverkehr geltenden Gewohnheiten und Gebräuche ist angemessen Rücksicht zu nehmen. In den Fällen des Satzes 1 finden § 307 Absatz 1 und 2 sowie § 308 Nummer 1a und 1b auf Verträge, in die die Vergabe- und Vertragsordnung für Bauleistungen Teil B (VOB/B) in der jeweils zum Zeitpunkt des Vertragsschlusses geltenden Fassung ohne inhaltliche Abweichungen insgesamt einbezogen ist, in Bezug auf eine Inhaltskontrolle einzelner Bestimmungen keine Anwendung.
+- **(1)** [§ 305 Absatz 2 und 3](#paragraf-305), [§ 308 Nummer 1, 2 bis 9](#paragraf-308) und [§ 309](#paragraf-309) finden keine Anwendung auf Allgemeine Geschäftsbedingungen, die gegenüber einem Unternehmer, einer juristischen Person des öffentlichen Rechts oder einem öffentlich-rechtlichen Sondervermögen verwendet werden. [§ 307 Abs. 1 und 2](#paragraf-307) findet in den Fällen des Satzes 1 auch insoweit Anwendung, als dies zur Unwirksamkeit von in [§ 308 Nummer 1, 2 bis 9](#paragraf-308) und [§ 309](#paragraf-309) genannten Vertragsbestimmungen führt; auf die im Handelsverkehr geltenden Gewohnheiten und Gebräuche ist angemessen Rücksicht zu nehmen. In den Fällen des Satzes 1 finden § 307 Absatz 1 und 2 sowie § 308 Nummer 1a und 1b auf Verträge, in die die Vergabe- und Vertragsordnung für Bauleistungen Teil B (VOB/B) in der jeweils zum Zeitpunkt des Vertragsschlusses geltenden Fassung ohne inhaltliche Abweichungen insgesamt einbezogen ist, in Bezug auf eine Inhaltskontrolle einzelner Bestimmungen keine Anwendung.
 - **(1a)** Die §§ 307 und 308 Nummer 1a und 1b sind nicht anzuwenden auf Verträge über Geschäfte nach Satz 2, wenn ein Unternehmer das Geschäft, das Gegenstand des Vertrages ist, rechtmäßig gewerbsmäßig tätigt und den Vertrag geschlossen hat mit
   - **1.** einem Unternehmer, der solche Geschäfte am Ort seines Sitzes oder einer Niederlassung auch als Erbringer der vertragstypischen Leistung rechtmäßig gewerbsmäßig tätigen kann,
   - **2.** einem großen Unternehmer im Sinne des Satzes 3, der Geschäfte nach Satz 2 am Ort seines Sitzes oder einer Niederlassung auch als Erbringer der vertragstypischen Leistung rechtmäßig gewerbsmäßig tätigen kann.
@@ -2225,8 +2225,8 @@ generated_by: "pipeline/germany/convert.py"
 - **(3)** Bei Verträgen zwischen einem Unternehmer und einem Verbraucher (Verbraucherverträge) finden die Vorschriften dieses Abschnitts mit folgenden Maßgaben Anwendung:
   - **1.** Allgemeine Geschäftsbedingungen gelten als vom Unternehmer gestellt, es sei denn, dass sie durch den Verbraucher in den Vertrag eingeführt wurden;
   - **2.** § 305c Abs. 2 und die §§ 306 und 307 bis 309 dieses Gesetzes sowie Artikel 46b des Einführungsgesetzes zum Bürgerlichen Gesetzbuche finden auf vorformulierte Vertragsbedingungen auch dann Anwendung, wenn diese nur zur einmaligen Verwendung bestimmt sind und soweit der Verbraucher auf Grund der Vorformulierung auf ihren Inhalt keinen Einfluss nehmen konnte;
-  - **3.** bei der Beurteilung der unangemessenen Benachteiligung nach [§ 307 Abs. 1](#paragraf-307) und 2 sind auch die den Vertragsschluss begleitenden Umstände zu berücksichtigen.
-- **(4)** Dieser Abschnitt findet keine Anwendung bei Verträgen auf dem Gebiet des Erb-, Familien- und Gesellschaftsrechts sowie auf Tarifverträge, Betriebs- und Dienstvereinbarungen. Bei der Anwendung auf Arbeitsverträge sind die im Arbeitsrecht geltenden Besonderheiten angemessen zu berücksichtigen; [§ 305 Abs. 2](#paragraf-305) und 3 ist nicht anzuwenden. Tarifverträge, Betriebs- und Dienstvereinbarungen stehen Rechtsvorschriften im Sinne von [§ 307 Abs. 3](#paragraf-307) gleich.
+  - **3.** bei der Beurteilung der unangemessenen Benachteiligung nach [§ 307 Abs. 1 und 2](#paragraf-307) sind auch die den Vertragsschluss begleitenden Umstände zu berücksichtigen.
+- **(4)** Dieser Abschnitt findet keine Anwendung bei Verträgen auf dem Gebiet des Erb-, Familien- und Gesellschaftsrechts sowie auf Tarifverträge, Betriebs- und Dienstvereinbarungen. Bei der Anwendung auf Arbeitsverträge sind die im Arbeitsrecht geltenden Besonderheiten angemessen zu berücksichtigen; [§ 305 Abs. 2 und 3](#paragraf-305) ist nicht anzuwenden. Tarifverträge, Betriebs- und Dienstvereinbarungen stehen Rechtsvorschriften im Sinne von [§ 307 Abs. 3](#paragraf-307) gleich.
 - <small>(+++ § 310: Zur Anwendung vgl. § 34 BGBEG +++)</small>
 
 ### Abschnitt 3 Schuldverhältnisse aus Verträgen <span id="gliederung-020030" />
@@ -2246,8 +2246,8 @@ generated_by: "pipeline/germany/convert.py"
 
 ###### § 311a Leistungshindernis bei Vertragsschluss <span id="paragraf-311a" />
 
-- **(1)** Der Wirksamkeit eines Vertrags steht es nicht entgegen, dass der Schuldner nach [§ 275 Abs. 1](#paragraf-275) bis 3 nicht zu leisten braucht und das Leistungshindernis schon bei Vertragsschluss vorliegt.
-- **(2)** Der Gläubiger kann nach seiner Wahl Schadensersatz statt der Leistung oder Ersatz seiner Aufwendungen in dem in [§ 284](#paragraf-284) bestimmten Umfang verlangen. Dies gilt nicht, wenn der Schuldner das Leistungshindernis bei Vertragsschluss nicht kannte und seine Unkenntnis auch nicht zu vertreten hat. [§ 281 Abs. 1 Satz 2](#paragraf-281) und 3 und Abs. 5 findet entsprechende Anwendung.
+- **(1)** Der Wirksamkeit eines Vertrags steht es nicht entgegen, dass der Schuldner nach [§ 275 Abs. 1 bis 3](#paragraf-275) nicht zu leisten braucht und das Leistungshindernis schon bei Vertragsschluss vorliegt.
+- **(2)** Der Gläubiger kann nach seiner Wahl Schadensersatz statt der Leistung oder Ersatz seiner Aufwendungen in dem in [§ 284](#paragraf-284) bestimmten Umfang verlangen. Dies gilt nicht, wenn der Schuldner das Leistungshindernis bei Vertragsschluss nicht kannte und seine Unkenntnis auch nicht zu vertreten hat. [§ 281 Abs. 1 Satz 2 und 3 und Abs. 5](#paragraf-281) findet entsprechende Anwendung.
 
 ###### § 311b Verträge über Grundstücke, das Vermögen und den Nachlass <span id="paragraf-311b" />
 
@@ -2290,9 +2290,9 @@ generated_by: "pipeline/germany/convert.py"
   - **2.** § 312d Absatz 1 in Verbindung mit Artikel 246a § 1 Absatz 2 und 3 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche über die Pflicht zur Information über das Widerrufsrecht,
   - **3.** [§ 312g](#paragraf-312g) über das Widerrufsrecht.
   - Die in Satz 1 Nummer 1 bis 3 genannten Bestimmungen sind jedoch nicht auf die Begründung eines Mietverhältnisses über Wohnraum anzuwenden, wenn der Mieter die Wohnung zuvor besichtigt hat.
-- **(4)** Auf Verträge über Versicherungen sowie auf Verträge über deren Vermittlung ist von den Vorschriften der Kapitel 1 und 2 dieses Untertitels nur [§ 312a Absatz 3](#paragraf-312a) bis 6 anzuwenden.
+- **(4)** Auf Verträge über Versicherungen sowie auf Verträge über deren Vermittlung ist von den Vorschriften der Kapitel 1 und 2 dieses Untertitels nur [§ 312a Absatz 3 bis 6](#paragraf-312a) anzuwenden.
 - **(5)** Bei Vertragsverhältnissen über Finanzdienstleistungen, die eine erstmalige Vereinbarung mit daran anschließenden aufeinanderfolgenden Vorgängen oder eine daran anschließende Reihe getrennter, in einem zeitlichen Zusammenhang stehender Vorgänge gleicher Art umfassen, sind die Vorschriften der Kapitel 1 und 2 dieses Untertitels nur auf die erste Vereinbarung anzuwenden. [§ 312a Absatz 5](#paragraf-312a) ist daneben auf jeden Vorgang anzuwenden. Wenn die in Satz 1 genannten Vorgänge ohne eine solche Vereinbarung aufeinanderfolgen, gelten die Vorschriften über Informationspflichten des Unternehmers nur für den ersten Vorgang. Findet jedoch länger als ein Jahr kein Vorgang der gleichen Art mehr statt, so gilt der nächste Vorgang als der erste Vorgang einer neuen Reihe im Sinne von Satz 3.
-- **(6)** Auf Pauschalreiseverträge nach den §§ 651a und 651c sind von den Vorschriften dieses Untertitels nur [§ 312a Absatz 3](#paragraf-312a) bis 6, die §§ 312i, 312j Absatz 2 bis 5 und [§ 312m](#paragraf-312m) anzuwenden; diese Vorschriften finden auch Anwendung, wenn der Reisende kein Verbraucher ist. Ist der Reisende ein Verbraucher, ist auf Pauschalreiseverträge nach [§ 651a](#paragraf-651a), die außerhalb von Geschäftsräumen geschlossen worden sind, auch [§ 312g Absatz 1](#paragraf-312g) anzuwenden, es sei denn, die mündlichen Verhandlungen, auf denen der Vertragsschluss beruht, sind auf vorhergehende Bestellung des Verbrauchers geführt worden.
+- **(6)** Auf Pauschalreiseverträge nach den §§ 651a und 651c sind von den Vorschriften dieses Untertitels nur [§ 312a Absatz 3 bis 6](#paragraf-312a), die §§ 312i, 312j Absatz 2 bis 5 und [§ 312m](#paragraf-312m) anzuwenden; diese Vorschriften finden auch Anwendung, wenn der Reisende kein Verbraucher ist. Ist der Reisende ein Verbraucher, ist auf Pauschalreiseverträge nach [§ 651a](#paragraf-651a), die außerhalb von Geschäftsräumen geschlossen worden sind, auch [§ 312g Absatz 1](#paragraf-312g) anzuwenden, es sei denn, die mündlichen Verhandlungen, auf denen der Vertragsschluss beruht, sind auf vorhergehende Bestellung des Verbrauchers geführt worden.
 - <small>(+++ § 312 Abs. 2 Nr. 12 Kursivdruck: Auf Grund offensichtlicher Unrichtigkeit wird die Angabe "Außerhalb" durch die Angabe "außerhalb" ersetzt +++)</small>
 
 ###### § 312a Allgemeine Pflichten und Grundsätze bei Verbraucherverträgen; Grenzen der Vereinbarung von Entgelten <span id="paragraf-312a" />
@@ -2438,7 +2438,7 @@ generated_by: "pipeline/germany/convert.py"
 ###### § 314 Kündigung von Dauerschuldverhältnissen aus wichtigem Grund <span id="paragraf-314" />
 
 - **(1)** Dauerschuldverhältnisse kann jeder Vertragsteil aus wichtigem Grund ohne Einhaltung einer Kündigungsfrist kündigen. Ein wichtiger Grund liegt vor, wenn dem kündigenden Teil unter Berücksichtigung aller Umstände des Einzelfalls und unter Abwägung der beiderseitigen Interessen die Fortsetzung des Vertragsverhältnisses bis zur vereinbarten Beendigung oder bis zum Ablauf einer Kündigungsfrist nicht zugemutet werden kann.
-- **(2)** Besteht der wichtige Grund in der Verletzung einer Pflicht aus dem Vertrag, ist die Kündigung erst nach erfolglosem Ablauf einer zur Abhilfe bestimmten Frist oder nach erfolgloser Abmahnung zulässig. Für die Entbehrlichkeit der Bestimmung einer Frist zur Abhilfe und für die Entbehrlichkeit einer Abmahnung findet [§ 323 Absatz 2 Nummer 1](#paragraf-323) und 2 entsprechende Anwendung. Die Bestimmung einer Frist zur Abhilfe und eine Abmahnung sind auch entbehrlich, wenn besondere Umstände vorliegen, die unter Abwägung der beiderseitigen Interessen die sofortige Kündigung rechtfertigen.
+- **(2)** Besteht der wichtige Grund in der Verletzung einer Pflicht aus dem Vertrag, ist die Kündigung erst nach erfolglosem Ablauf einer zur Abhilfe bestimmten Frist oder nach erfolgloser Abmahnung zulässig. Für die Entbehrlichkeit der Bestimmung einer Frist zur Abhilfe und für die Entbehrlichkeit einer Abmahnung findet [§ 323 Absatz 2 Nummer 1 und 2](#paragraf-323) entsprechende Anwendung. Die Bestimmung einer Frist zur Abhilfe und eine Abmahnung sind auch entbehrlich, wenn besondere Umstände vorliegen, die unter Abwägung der beiderseitigen Interessen die sofortige Kündigung rechtfertigen.
 - **(3)** Der Berechtigte kann nur innerhalb einer angemessenen Frist kündigen, nachdem er vom Kündigungsgrund Kenntnis erlangt hat.
 - **(4)** Die Berechtigung, Schadensersatz zu verlangen, wird durch die Kündigung nicht ausgeschlossen.
 - <small>(+++ § 314: Zur Nichtanwendung vgl. § 10 Abs. 5 KredWG +++)</small>
@@ -2513,11 +2513,11 @@ generated_by: "pipeline/germany/convert.py"
 ##### § 326 Befreiung von der Gegenleistung und Rücktritt beim Ausschluss der Leistungspflicht <span id="paragraf-326" />
 
 - <sup>[\*)](#fn-bjnr001950896bjne031902377)</sup>
-- **(1)** Braucht der Schuldner nach [§ 275 Abs. 1](#paragraf-275) bis 3 nicht zu leisten, entfällt der Anspruch auf die Gegenleistung; bei einer Teilleistung findet [§ 441 Abs. 3](#paragraf-441) entsprechende Anwendung. Satz 1 gilt nicht, wenn der Schuldner im Falle der nicht vertragsgemäßen Leistung die Nacherfüllung nach [§ 275 Abs. 1](#paragraf-275) bis 3 nicht zu erbringen braucht.
-- **(2)** Ist der Gläubiger für den Umstand, auf Grund dessen der Schuldner nach [§ 275 Abs. 1](#paragraf-275) bis 3 nicht zu leisten braucht, allein oder weit überwiegend verantwortlich oder tritt dieser vom Schuldner nicht zu vertretende Umstand zu einer Zeit ein, zu welcher der Gläubiger im Verzug der Annahme ist, so behält der Schuldner den Anspruch auf die Gegenleistung. Er muss sich jedoch dasjenige anrechnen lassen, was er infolge der Befreiung von der Leistung erspart oder durch anderweitige Verwendung seiner Arbeitskraft erwirbt oder zu erwerben böswillig unterlässt.
+- **(1)** Braucht der Schuldner nach [§ 275 Abs. 1 bis 3](#paragraf-275) nicht zu leisten, entfällt der Anspruch auf die Gegenleistung; bei einer Teilleistung findet [§ 441 Abs. 3](#paragraf-441) entsprechende Anwendung. Satz 1 gilt nicht, wenn der Schuldner im Falle der nicht vertragsgemäßen Leistung die Nacherfüllung nach [§ 275 Abs. 1 bis 3](#paragraf-275) nicht zu erbringen braucht.
+- **(2)** Ist der Gläubiger für den Umstand, auf Grund dessen der Schuldner nach [§ 275 Abs. 1 bis 3](#paragraf-275) nicht zu leisten braucht, allein oder weit überwiegend verantwortlich oder tritt dieser vom Schuldner nicht zu vertretende Umstand zu einer Zeit ein, zu welcher der Gläubiger im Verzug der Annahme ist, so behält der Schuldner den Anspruch auf die Gegenleistung. Er muss sich jedoch dasjenige anrechnen lassen, was er infolge der Befreiung von der Leistung erspart oder durch anderweitige Verwendung seiner Arbeitskraft erwirbt oder zu erwerben böswillig unterlässt.
 - **(3)** Verlangt der Gläubiger nach [§ 285](#paragraf-285) Herausgabe des für den geschuldeten Gegenstand erlangten Ersatzes oder Abtretung des Ersatzanspruchs, so bleibt er zur Gegenleistung verpflichtet. Diese mindert sich jedoch nach Maßgabe des [§ 441 Abs. 3](#paragraf-441) insoweit, als der Wert des Ersatzes oder des Ersatzanspruchs hinter dem Wert der geschuldeten Leistung zurückbleibt.
 - **(4)** Soweit die nach dieser Vorschrift nicht geschuldete Gegenleistung bewirkt ist, kann das Geleistete nach den §§ 346 bis 348 zurückgefordert werden.
-- **(5)** Braucht der Schuldner nach [§ 275 Abs. 1](#paragraf-275) bis 3 nicht zu leisten, kann der Gläubiger zurücktreten; auf den Rücktritt findet [§ 323](#paragraf-323) mit der Maßgabe entsprechende Anwendung, dass die Fristsetzung entbehrlich ist.
+- **(5)** Braucht der Schuldner nach [§ 275 Abs. 1 bis 3](#paragraf-275) nicht zu leisten, kann der Gläubiger zurücktreten; auf den Rücktritt findet [§ 323](#paragraf-323) mit der Maßgabe entsprechende Anwendung, dass die Fristsetzung entbehrlich ist.
 - **\*)** <span id="fn-bjnr001950896bjne031902377" /> <b>Amtlicher Hinweis:</b><br/>Diese Vorschrift dient auch der Umsetzung der Richtlinie 1999/44/EG des Europäischen Parlaments und des Rates vom 25. Mai 1999 zu bestimmten Aspekten des Verbrauchsgüterkaufs und der Garantien für Verbrauchsgüter (ABl. EG Nr. L 171 S. 12).
 
 #### Titel 2a Verträge über digitale Produkte <span id="gliederung-020030021" />
@@ -2611,22 +2611,22 @@ generated_by: "pipeline/germany/convert.py"
 
 ###### § 327g Rechtsmangel <span id="paragraf-327g" />
 
-- Das digitale Produkt ist frei von Rechtsmängeln, wenn der Verbraucher es gemäß den subjektiven oder objektiven Anforderungen nach [§ 327e Absatz 2](#paragraf-327e) und 3 nutzen kann, ohne Rechte Dritter zu verletzen.
+- Das digitale Produkt ist frei von Rechtsmängeln, wenn der Verbraucher es gemäß den subjektiven oder objektiven Anforderungen nach [§ 327e Absatz 2 und 3](#paragraf-327e) nutzen kann, ohne Rechte Dritter zu verletzen.
 
 ###### § 327h Abweichende Vereinbarungen über Produktmerkmale <span id="paragraf-327h" />
 
-- Von den objektiven Anforderungen nach [§ 327e Absatz 3 Satz 1 Nummer 1](#paragraf-327e) bis 5 und Satz 2, [§ 327f Absatz 1](#paragraf-327f) und [§ 327g](#paragraf-327g) kann nur abgewichen werden, wenn der Verbraucher vor Abgabe seiner Vertragserklärung eigens davon in Kenntnis gesetzt wurde, dass ein bestimmtes Merkmal des digitalen Produkts von diesen objektiven Anforderungen abweicht, und diese Abweichung im Vertrag ausdrücklich und gesondert vereinbart wurde.
+- Von den objektiven Anforderungen nach [§ 327e Absatz 3 Satz 1 Nummer 1 bis 5 und Satz 2](#paragraf-327e), [§ 327f Absatz 1](#paragraf-327f) und [§ 327g](#paragraf-327g) kann nur abgewichen werden, wenn der Verbraucher vor Abgabe seiner Vertragserklärung eigens davon in Kenntnis gesetzt wurde, dass ein bestimmtes Merkmal des digitalen Produkts von diesen objektiven Anforderungen abweicht, und diese Abweichung im Vertrag ausdrücklich und gesondert vereinbart wurde.
 
 ###### § 327i Rechte des Verbrauchers bei Mängeln <span id="paragraf-327i" />
 
 - Ist das digitale Produkt mangelhaft, kann der Verbraucher, wenn die Voraussetzungen der folgenden Vorschriften vorliegen,
   - **1.** nach [§ 327l](#paragraf-327l) Nacherfüllung verlangen,
-  - **2.** nach [§ 327m Absatz 1](#paragraf-327m), 2, 4 und 5 den Vertrag beenden oder nach [§ 327n](#paragraf-327n) den Preis mindern und
+  - **2.** nach [§ 327m Absatz 1, 2, 4 und 5](#paragraf-327m) den Vertrag beenden oder nach [§ 327n](#paragraf-327n) den Preis mindern und
   - **3.** nach [§ 280 Absatz 1](#paragraf-280) oder [§ 327m Absatz 3](#paragraf-327m) Schadensersatz oder nach [§ 284](#paragraf-284) Ersatz vergeblicher Aufwendungen verlangen.
 
 ###### § 327j Verjährung <span id="paragraf-327j" />
 
-- **(1)** Die in [§ 327i Nummer 1](#paragraf-327i) und 3 bezeichneten Ansprüche verjähren in zwei Jahren. Die Verjährung beginnt mit der Bereitstellung.
+- **(1)** Die in [§ 327i Nummer 1 und 3](#paragraf-327i) bezeichneten Ansprüche verjähren in zwei Jahren. Die Verjährung beginnt mit der Bereitstellung.
 - **(2)** Im Fall der dauerhaften Bereitstellung verjähren die Ansprüche nicht vor Ablauf von zwölf Monaten nach dem Ende des Bereitstellungszeitraums.
 - **(3)** Ansprüche wegen einer Verletzung der Aktualisierungspflicht verjähren nicht vor Ablauf von zwölf Monaten nach dem Ende des für die Aktualisierungspflicht maßgeblichen Zeitraums.
 - **(4)** Hat sich ein Mangel innerhalb der Verjährungsfrist gezeigt, so tritt die Verjährung nicht vor dem Ablauf von vier Monaten nach dem Zeitpunkt ein, in dem sich der Mangel erstmals gezeigt hat.
@@ -2646,7 +2646,7 @@ generated_by: "pipeline/germany/convert.py"
 ###### § 327l Nacherfüllung <span id="paragraf-327l" />
 
 - **(1)** Verlangt der Verbraucher vom Unternehmer Nacherfüllung, so hat dieser den vertragsgemäßen Zustand herzustellen und die zum Zwecke der Nacherfüllung erforderlichen Aufwendungen zu tragen. Der Unternehmer hat die Nacherfüllung innerhalb einer angemessenen Frist ab dem Zeitpunkt, zu dem der Verbraucher ihn über den Mangel informiert hat, und ohne erhebliche Unannehmlichkeiten für den Verbraucher durchzuführen.
-- **(2)** Der Anspruch nach Absatz 1 ist ausgeschlossen, wenn die Nacherfüllung unmöglich oder für den Unternehmer nur mit unverhältnismäßigen Kosten möglich ist. Dabei sind insbesondere der Wert des digitalen Produkts in mangelfreiem Zustand sowie die Bedeutung des Mangels zu berücksichtigen. [§ 275 Absatz 2](#paragraf-275) und 3 findet keine Anwendung.
+- **(2)** Der Anspruch nach Absatz 1 ist ausgeschlossen, wenn die Nacherfüllung unmöglich oder für den Unternehmer nur mit unverhältnismäßigen Kosten möglich ist. Dabei sind insbesondere der Wert des digitalen Produkts in mangelfreiem Zustand sowie die Bedeutung des Mangels zu berücksichtigen. [§ 275 Absatz 2 und 3](#paragraf-275) findet keine Anwendung.
 
 ###### § 327m Vertragsbeendigung und Schadensersatz <span id="paragraf-327m" />
 
@@ -2658,7 +2658,7 @@ generated_by: "pipeline/germany/convert.py"
   - **5.** der Unternehmer die gemäß [§ 327l Absatz 1 Satz 2](#paragraf-327l) ordnungsgemäße Nacherfüllung verweigert hat, oder
   - **6.** es nach den Umständen offensichtlich ist, dass der Unternehmer nicht gemäß [§ 327l Absatz 1 Satz 2](#paragraf-327l) ordnungsgemäß nacherfüllen wird.
 - **(2)** Eine Beendigung des Vertrags nach Absatz 1 ist ausgeschlossen, wenn der Mangel unerheblich ist. Dies gilt nicht für Verbraucherverträge im Sinne des [§ 327 Absatz 3](#paragraf-327).
-- **(3)** In den Fällen des Absatzes 1 Nummer 1 bis 6 kann der Verbraucher unter den Voraussetzungen des [§ 280 Absatz 1](#paragraf-280) Schadensersatz statt der Leistung verlangen. [§ 281 Absatz 1 Satz 3](#paragraf-281) und Absatz 4 sind entsprechend anzuwenden. Verlangt der Verbraucher Schadensersatz statt der ganzen Leistung, so ist der Unternehmer zur Rückforderung des Geleisteten nach den §§ 327o und 327p berechtigt. [§ 325](#paragraf-325) gilt entsprechend.
+- **(3)** In den Fällen des Absatzes 1 Nummer 1 bis 6 kann der Verbraucher unter den Voraussetzungen des [§ 280 Absatz 1](#paragraf-280) Schadensersatz statt der Leistung verlangen. [§ 281 Absatz 1 Satz 3 und Absatz 4](#paragraf-281) sind entsprechend anzuwenden. Verlangt der Verbraucher Schadensersatz statt der ganzen Leistung, so ist der Unternehmer zur Rückforderung des Geleisteten nach den §§ 327o und 327p berechtigt. [§ 325](#paragraf-325) gilt entsprechend.
 - **(4)** Sofern der Verbraucher den Vertrag nach Absatz 1 beenden kann, kann er sich im Hinblick auf alle Bestandteile des Paketvertrags vom Vertrag lösen, wenn er an dem anderen Teil des Paketvertrags ohne das mangelhafte digitale Produkt kein Interesse hat. Satz 1 ist nicht auf Paketverträge anzuwenden, bei denen der andere Bestandteil ein Telekommunikationsdienst im Sinne des § 3 Nummer 61 des Telekommunikationsgesetzes ist.
 - **(5)** Sofern der Verbraucher den Vertrag nach Absatz 1 beenden kann, kann er sich im Hinblick auf alle Bestandteile eines Vertrags nach [§ 327a Absatz 2](#paragraf-327a) vom Vertrag lösen, wenn aufgrund des Mangels des digitalen Produkts sich die Sache nicht zur gewöhnlichen Verwendung eignet.
 
@@ -2674,7 +2674,7 @@ generated_by: "pipeline/germany/convert.py"
 - **(1)** Die Beendigung des Vertrags erfolgt durch Erklärung gegenüber dem Unternehmer, in welcher der Entschluss des Verbrauchers zur Beendigung zum Ausdruck kommt. [§ 351](#paragraf-351) ist entsprechend anzuwenden.
 - **(2)** Im Fall der Vertragsbeendigung hat der Unternehmer dem Verbraucher die Zahlungen zu erstatten, die der Verbraucher zur Erfüllung des Vertrags geleistet hat. Für Leistungen, die der Unternehmer aufgrund der Vertragsbeendigung nicht mehr zu erbringen hat, erlischt sein Anspruch auf Zahlung des vereinbarten Preises.
 - **(3)** Abweichend von Absatz 2 Satz 2 erlischt bei Verträgen über die dauerhafte Bereitstellung eines digitalen Produkts der Anspruch des Unternehmers auch für bereits erbrachte Leistungen, jedoch nur für denjenigen Teil des Bereitstellungszeitraums, in dem das digitale Produkt mangelhaft war. Der gezahlte Preis für den Zeitraum, für den der Anspruch nach Satz 1 entfallen ist, ist dem Verbraucher zu erstatten.
-- **(4)** Für die Erstattungen nach den Absätzen 2 und 3 ist [§ 327n Absatz 4 Satz 2](#paragraf-327n) bis 5 entsprechend anzuwenden.
+- **(4)** Für die Erstattungen nach den Absätzen 2 und 3 ist [§ 327n Absatz 4 Satz 2 bis 5](#paragraf-327n) entsprechend anzuwenden.
 - **(5)** Der Verbraucher ist verpflichtet, einen vom Unternehmer bereitgestellten körperlichen Datenträger an diesen unverzüglich zurückzusenden, wenn der Unternehmer dies spätestens 14 Tage nach Vertragsbeendigung verlangt. Der Unternehmer trägt die Kosten der Rücksendung. [§ 348](#paragraf-348) ist entsprechend anzuwenden.
 
 ###### § 327p Weitere Nutzung nach Vertragsbeendigung <span id="paragraf-327p" />
@@ -2695,7 +2695,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ###### § 327r Änderungen an digitalen Produkten <span id="paragraf-327r" />
 
-- **(1)** Bei einer dauerhaften Bereitstellung darf der Unternehmer Änderungen des digitalen Produkts, die über das zur Aufrechterhaltung der Vertragsmäßigkeit nach [§ 327e Absatz 2](#paragraf-327e) und 3 und [§ 327f](#paragraf-327f) erforderliche Maß hinausgehen, nur vornehmen, wenn
+- **(1)** Bei einer dauerhaften Bereitstellung darf der Unternehmer Änderungen des digitalen Produkts, die über das zur Aufrechterhaltung der Vertragsmäßigkeit nach [§ 327e Absatz 2 und 3](#paragraf-327e) und [§ 327f](#paragraf-327f) erforderliche Maß hinausgehen, nur vornehmen, wenn
   - **1.** der Vertrag diese Möglichkeit vorsieht und einen triftigen Grund dafür enthält,
   - **2.** dem Verbraucher durch die Änderung keine zusätzlichen Kosten entstehen und
   - **3.** der Verbraucher klar und verständlich über die Änderung informiert wird.
@@ -2730,7 +2730,7 @@ generated_by: "pipeline/germany/convert.py"
 - **(2)** Die Aufwendungsersatzansprüche nach Absatz 1 verjähren in sechs Monaten. Die Verjährung beginnt
   - **1.** im Fall des Absatzes 1 Satz 1 mit dem Zeitpunkt, zu dem der Verbraucher sein Recht ausgeübt hat,
   - **2.** im Fall des Absatzes 1 Satz 2 mit dem Zeitpunkt, zu dem der Unternehmer die Ansprüche des Verbrauchers nach [§ 327l Absatz 1](#paragraf-327l) erfüllt hat.
-- **(3)** [§ 327k Absatz 1](#paragraf-327k) und 2 ist mit der Maßgabe entsprechend anzuwenden, dass die Frist mit der Bereitstellung an den Verbraucher beginnt.
+- **(3)** [§ 327k Absatz 1 und 2](#paragraf-327k) ist mit der Maßgabe entsprechend anzuwenden, dass die Frist mit der Bereitstellung an den Verbraucher beginnt.
 - **(4)** Der Vertriebspartner kann sich nicht auf eine Vereinbarung berufen, die er vor Geltendmachung der in Absatz 1 bezeichneten Aufwendungsersatzansprüche mit dem Unternehmer getroffen hat und die zum Nachteil des Unternehmers von den Absätzen 1 bis 3 abweicht. Satz 1 ist auch anzuwenden, wenn die Absätze 1 bis 3 durch anderweitige Gestaltungen umgangen werden.
 - **(5)** [§ 377](./hgb.md#paragraf-377) des Handelsgesetzbuchs bleibt unberührt.
 - **(6)** Die vorstehenden Absätze sind auf die Ansprüche des Vertriebspartners und der übrigen Vertragspartner in der Vertriebskette gegen die jeweiligen zur Bereitstellung verpflichteten Vertragspartner entsprechend anzuwenden, wenn die Schuldner Unternehmer sind.
@@ -2845,7 +2845,7 @@ generated_by: "pipeline/germany/convert.py"
 ###### § 347 Nutzungen und Verwendungen nach Rücktritt <span id="paragraf-347" />
 
 - **(1)** Zieht der Schuldner Nutzungen entgegen den Regeln einer ordnungsmäßigen Wirtschaft nicht, obwohl ihm das möglich gewesen wäre, so ist er dem Gläubiger zum Wertersatz verpflichtet. Im Falle eines gesetzlichen Rücktrittsrechts hat der Berechtigte hinsichtlich der Nutzungen nur für diejenige Sorgfalt einzustehen, die er in eigenen Angelegenheiten anzuwenden pflegt.
-- **(2)** Gibt der Schuldner den Gegenstand zurück, leistet er Wertersatz oder ist seine Wertersatzpflicht gemäß [§ 346 Abs. 3 Nr. 1](#paragraf-346) oder 2 ausgeschlossen, so sind ihm notwendige Verwendungen zu ersetzen. Andere Aufwendungen sind zu ersetzen, soweit der Gläubiger durch diese bereichert wird.
+- **(2)** Gibt der Schuldner den Gegenstand zurück, leistet er Wertersatz oder ist seine Wertersatzpflicht gemäß [§ 346 Abs. 3 Nr. 1 oder 2](#paragraf-346) ausgeschlossen, so sind ihm notwendige Verwendungen zu ersetzen. Andere Aufwendungen sind zu ersetzen, soweit der Gläubiger durch diese bereichert wird.
 
 ###### § 348 Erfüllung Zug-um-Zug <span id="paragraf-348" />
 
@@ -2989,7 +2989,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ###### § 357d Rechtsfolgen des Widerrufs von weder im Fernabsatz noch außerhalb von Geschäftsräumen geschlossenen Ratenlieferungsverträgen <span id="paragraf-357d" />
 
-- Für die Rückgewähr der empfangenen Leistungen gilt [§ 357 Absatz 1](#paragraf-357) bis 4 und 6 entsprechend. Der Verbraucher trägt die unmittelbaren Kosten der Rücksendung der empfangenen Sachen, es sei denn, der Unternehmer hat sich bereit erklärt, diese Kosten zu tragen. § 357a Absatz 1 ist mit der Maßgabe entsprechend anzuwenden, dass an die Stelle der Unterrichtung nach Artikel 246a § 1 Absatz 2 Satz 1 Nummer 1 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche die Unterrichtung nach Artikel 246 Absatz 3 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche tritt.
+- Für die Rückgewähr der empfangenen Leistungen gilt [§ 357 Absatz 1 bis 4 und 6](#paragraf-357) entsprechend. Der Verbraucher trägt die unmittelbaren Kosten der Rücksendung der empfangenen Sachen, es sei denn, der Unternehmer hat sich bereit erklärt, diese Kosten zu tragen. § 357a Absatz 1 ist mit der Maßgabe entsprechend anzuwenden, dass an die Stelle der Unterrichtung nach Artikel 246a § 1 Absatz 2 Satz 1 Nummer 1 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche die Unterrichtung nach Artikel 246 Absatz 3 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche tritt.
 
 ###### § 357e Rechtsfolgen des Widerrufs bei Verbraucherbauverträgen <span id="paragraf-357e" />
 
@@ -3001,7 +3001,7 @@ generated_by: "pipeline/germany/convert.py"
 - **(2)** Hat der Verbraucher seine auf den Abschluss eines Darlehensvertrags gerichtete Willenserklärung auf Grund des § 495 Absatz 1 widerrufen, so ist er auch nicht mehr an diejenige Willenserklärung gebunden, die auf den Abschluss eines mit diesem Darlehensvertrag verbundenen Vertrags über die Lieferung einer Ware oder die Erbringung einer anderen Leistung gerichtet ist.
 - **(2a)** Im Falle eines Allgemein-Verbraucherdarlehensvertrags, der verbunden ist mit einem Vertrag über den Erwerb einer Ware mit Rückgaberecht, der für einen bestimmten Zeitraum von mehr als 14 Tagen die vollständige Rückerstattung des Entgelts einräumt, verlängert sich die Frist für die Erklärung des Widerrufs des Darlehensvertrags bis zum Ablauf der Frist für die Rückgabe der Ware.
 - **(3)** Ein Vertrag über die Lieferung einer Ware oder über die Erbringung einer anderen Leistung und ein Darlehensvertrag nach den Absätzen 1 oder 2 sind verbunden, wenn das Darlehen ganz oder teilweise der Finanzierung des anderen Vertrags dient und beide Verträge eine wirtschaftliche Einheit bilden. Eine wirtschaftliche Einheit ist insbesondere anzunehmen, wenn der Unternehmer selbst die Gegenleistung des Verbrauchers finanziert, oder im Falle der Finanzierung durch einen Dritten, wenn sich der Darlehensgeber bei dem Marketing, der Vorbereitung oder dem Abschluss des Darlehensvertrags der Mitwirkung des Unternehmers bedient. Bei einem finanzierten Erwerb eines Grundstücks oder eines grundstücksgleichen Rechts ist eine wirtschaftliche Einheit nur anzunehmen, wenn der Darlehensgeber selbst dem Verbraucher das Grundstück oder das grundstücksgleiche Recht verschafft oder wenn er über die Zurverfügungstellung von Darlehen hinaus den Erwerb des Grundstücks oder grundstücksgleichen Rechts durch Zusammenwirken mit dem Unternehmer fördert, indem er sich dessen Veräußerungsinteressen ganz oder teilweise zu Eigen macht, bei der Planung, Werbung oder Durchführung des Projekts Funktionen des Veräußerers übernimmt oder den Veräußerer einseitig begünstigt.
-- **(4)** Auf die Rückabwicklung des verbundenen Vertrags sind unabhängig von der Vertriebsform [§ 355 Absatz 3](#paragraf-355) und, je nach Art des verbundenen Vertrags, [§ 357 Absatz 1](#paragraf-357) bis 3 sowie 5 bis 8 und die §§ 357a bis 357c entsprechend anzuwenden. Ist der verbundene Vertrag ein Vertrag über die Lieferung von nicht auf einem körperlichen Datenträger befindlichen digitalen Inhalten, hat der Verbraucher abweichend von § 357a Absatz 3 unter den Voraussetzungen des § 356 Absatz 6 Nummer 2 Wertersatz für die bis zum Widerruf gelieferten digitalen Inhalte zu leisten. Ist der verbundene Vertrag ein im Fernabsatz oder außerhalb von Geschäftsräumen geschlossener Ratenlieferungsvertrag, so sind neben [§ 355 Absatz 3](#paragraf-355) auch [§ 357 Absatz 1](#paragraf-357) bis 3 sowie 5 bis 8 und [§ 357a](#paragraf-357a) entsprechend anzuwenden; im Übrigen gelten für verbundene Ratenlieferungsverträge [§ 355 Absatz 3](#paragraf-355), [§ 357 Absatz 1](#paragraf-357) bis 3 und 6 sowie [§ 357d Satz 2](#paragraf-357d) und 3 entsprechend. Im Falle des Absatzes 1 sind jedoch Ansprüche auf Zahlung von Zinsen und Kosten aus der Rückabwicklung des Darlehensvertrags gegen den Verbraucher ausgeschlossen. Der Darlehensgeber tritt im Verhältnis zum Verbraucher hinsichtlich der Rechtsfolgen des Widerrufs in die Rechte und Pflichten des Unternehmers aus dem verbundenen Vertrag ein, wenn das Darlehen dem Unternehmer bei Wirksamwerden des Widerrufs bereits zugeflossen ist.
+- **(4)** Auf die Rückabwicklung des verbundenen Vertrags sind unabhängig von der Vertriebsform [§ 355 Absatz 3](#paragraf-355) und, je nach Art des verbundenen Vertrags, [§ 357 Absatz 1 bis 3 sowie 5 bis 8](#paragraf-357) und die §§ 357a bis 357c entsprechend anzuwenden. Ist der verbundene Vertrag ein Vertrag über die Lieferung von nicht auf einem körperlichen Datenträger befindlichen digitalen Inhalten, hat der Verbraucher abweichend von § 357a Absatz 3 unter den Voraussetzungen des § 356 Absatz 6 Nummer 2 Wertersatz für die bis zum Widerruf gelieferten digitalen Inhalte zu leisten. Ist der verbundene Vertrag ein im Fernabsatz oder außerhalb von Geschäftsräumen geschlossener Ratenlieferungsvertrag, so sind neben [§ 355 Absatz 3](#paragraf-355) auch [§ 357 Absatz 1 bis 3 sowie 5 bis 8](#paragraf-357) und [§ 357a](#paragraf-357a) entsprechend anzuwenden; im Übrigen gelten für verbundene Ratenlieferungsverträge [§ 355 Absatz 3](#paragraf-355), [§ 357 Absatz 1 bis 3 und 6](#paragraf-357) sowie [§ 357d Satz 2 und 3](#paragraf-357d) entsprechend. Im Falle des Absatzes 1 sind jedoch Ansprüche auf Zahlung von Zinsen und Kosten aus der Rückabwicklung des Darlehensvertrags gegen den Verbraucher ausgeschlossen. Der Darlehensgeber tritt im Verhältnis zum Verbraucher hinsichtlich der Rechtsfolgen des Widerrufs in die Rechte und Pflichten des Unternehmers aus dem verbundenen Vertrag ein, wenn das Darlehen dem Unternehmer bei Wirksamwerden des Widerrufs bereits zugeflossen ist.
 - **(5)** Die Absätze 2 und 4 sind nicht anzuwenden auf Darlehensverträge, die der Finanzierung des Erwerbs von Finanzinstrumenten dienen.
 
 ###### § 359 Einwendungen bei verbundenen Verträgen <span id="paragraf-359" />
@@ -3011,7 +3011,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ###### § 360 Zusammenhängende Verträge <span id="paragraf-360" />
 
-- **(1)** Hat der Verbraucher seine auf den Abschluss eines Vertrags gerichtete Willenserklärung wirksam widerrufen und liegen die Voraussetzungen für einen verbundenen Vertrag nicht vor, so ist er auch an seine auf den Abschluss eines damit zusammenhängenden Vertrags gerichtete Willenserklärung nicht mehr gebunden. Auf die Rückabwicklung des zusammenhängenden Vertrags ist [§ 358 Absatz 4 Satz 1](#paragraf-358) bis 3 entsprechend anzuwenden. Widerruft der Verbraucher einen Teilzeit-Wohnrechtevertrag oder einen Vertrag über ein langfristiges Urlaubsprodukt, hat er auch für den zusammenhängenden Vertrag keine Kosten zu tragen; § 357c Absatz 1 Satz 2 und 3 gilt entsprechend.
+- **(1)** Hat der Verbraucher seine auf den Abschluss eines Vertrags gerichtete Willenserklärung wirksam widerrufen und liegen die Voraussetzungen für einen verbundenen Vertrag nicht vor, so ist er auch an seine auf den Abschluss eines damit zusammenhängenden Vertrags gerichtete Willenserklärung nicht mehr gebunden. Auf die Rückabwicklung des zusammenhängenden Vertrags ist [§ 358 Absatz 4 Satz 1 bis 3](#paragraf-358) entsprechend anzuwenden. Widerruft der Verbraucher einen Teilzeit-Wohnrechtevertrag oder einen Vertrag über ein langfristiges Urlaubsprodukt, hat er auch für den zusammenhängenden Vertrag keine Kosten zu tragen; § 357c Absatz 1 Satz 2 und 3 gilt entsprechend.
 - **(2)** Ein zusammenhängender Vertrag liegt vor, wenn er einen Bezug zu dem widerrufenen Vertrag aufweist und eine Leistung betrifft, die von dem Unternehmer des widerrufenen Vertrags oder einem Dritten auf der Grundlage einer Vereinbarung zwischen dem Dritten und dem Unternehmer des widerrufenen Vertrags erbracht wird. Ein Darlehensvertrag ist auch dann ein zusammenhängender Vertrag, wenn das Darlehen, das ein Unternehmer einem Verbraucher gewährt, ausschließlich der Finanzierung des widerrufenen Vertrags dient und die Leistung des Unternehmers aus dem widerrufenen Vertrag in dem Darlehensvertrag genau angegeben ist.
 
 ###### § 361 Weitere Ansprüche, abweichende Vereinbarungen und Beweislast <span id="paragraf-361" />
@@ -3439,7 +3439,7 @@ generated_by: "pipeline/germany/convert.py"
 - **(1)** Der Käufer kann als Nacherfüllung nach seiner Wahl die Beseitigung des Mangels oder die Lieferung einer mangelfreien Sache verlangen.
 - **(2)** Der Verkäufer hat die zum Zwecke der Nacherfüllung erforderlichen Aufwendungen, insbesondere Transport-, Wege-, Arbeits- und Materialkosten zu tragen.
 - **(3)** Hat der Käufer die mangelhafte Sache gemäß ihrer Art und ihrem Verwendungszweck in eine andere Sache eingebaut oder an eine andere Sache angebracht, bevor der Mangel offenbar wurde, ist der Verkäufer im Rahmen der Nacherfüllung verpflichtet, dem Käufer die erforderlichen Aufwendungen für das Entfernen der mangelhaften und den Einbau oder das Anbringen der nachgebesserten oder gelieferten mangelfreien Sache zu ersetzen.
-- **(4)** Der Verkäufer kann die vom Käufer gewählte Art der Nacherfüllung unbeschadet des [§ 275 Abs. 2](#paragraf-275) und 3 verweigern, wenn sie nur mit unverhältnismäßigen Kosten möglich ist. Dabei sind insbesondere der Wert der Sache in mangelfreiem Zustand, die Bedeutung des Mangels und die Frage zu berücksichtigen, ob auf die andere Art der Nacherfüllung ohne erhebliche Nachteile für den Käufer zurückgegriffen werden könnte. Der Anspruch des Käufers beschränkt sich in diesem Fall auf die andere Art der Nacherfüllung; das Recht des Verkäufers, auch diese unter den Voraussetzungen des Satzes 1 zu verweigern, bleibt unberührt.
+- **(4)** Der Verkäufer kann die vom Käufer gewählte Art der Nacherfüllung unbeschadet des [§ 275 Abs. 2 und 3](#paragraf-275) verweigern, wenn sie nur mit unverhältnismäßigen Kosten möglich ist. Dabei sind insbesondere der Wert der Sache in mangelfreiem Zustand, die Bedeutung des Mangels und die Frage zu berücksichtigen, ob auf die andere Art der Nacherfüllung ohne erhebliche Nachteile für den Käufer zurückgegriffen werden könnte. Der Anspruch des Käufers beschränkt sich in diesem Fall auf die andere Art der Nacherfüllung; das Recht des Verkäufers, auch diese unter den Voraussetzungen des Satzes 1 zu verweigern, bleibt unberührt.
 - **(5)** Der Käufer hat dem Verkäufer die Sache zum Zweck der Nacherfüllung zur Verfügung zu stellen.
 - **(6)** Liefert der Verkäufer zum Zwecke der Nacherfüllung eine mangelfreie Sache, so kann er vom Käufer Rückgewähr der mangelhaften Sache nach Maßgabe der §§ 346 bis 348 verlangen. Der Verkäufer hat die ersetzte Sache auf seine Kosten zurückzunehmen.
 
@@ -3474,7 +3474,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ###### § 445a Rückgriff des Verkäufers <span id="paragraf-445a" />
 
-- **(1)** Der Verkäufer kann beim Verkauf einer neu hergestellten Sache von dem Verkäufer, der ihm die Sache verkauft hatte (Lieferant), Ersatz der Aufwendungen verlangen, die er im Verhältnis zum Käufer nach [§ 439 Absatz 2](#paragraf-439), 3 und 6 Satz 2 sowie nach [§ 475 Absatz 5](#paragraf-475) zu tragen hatte, wenn der vom Käufer geltend gemachte Mangel bereits beim Übergang der Gefahr auf den Verkäufer vorhanden war oder auf einer Verletzung der Aktualisierungspflicht gemäß [§ 475b Absatz 4](#paragraf-475b) beruht.
+- **(1)** Der Verkäufer kann beim Verkauf einer neu hergestellten Sache von dem Verkäufer, der ihm die Sache verkauft hatte (Lieferant), Ersatz der Aufwendungen verlangen, die er im Verhältnis zum Käufer nach [§ 439 Absatz 2, 3 und 6 Satz 2](#paragraf-439) sowie nach [§ 475 Absatz 5](#paragraf-475) zu tragen hatte, wenn der vom Käufer geltend gemachte Mangel bereits beim Übergang der Gefahr auf den Verkäufer vorhanden war oder auf einer Verletzung der Aktualisierungspflicht gemäß [§ 475b Absatz 4](#paragraf-475b) beruht.
 - **(2)** Für die in [§ 437](#paragraf-437) bezeichneten Rechte des Verkäufers gegen seinen Lieferanten bedarf es wegen des vom Käufer geltend gemachten Mangels der sonst erforderlichen Fristsetzung nicht, wenn der Verkäufer die verkaufte neu hergestellte Sache als Folge ihrer Mangelhaftigkeit zurücknehmen musste oder der Käufer den Kaufpreis gemindert hat.
 - **(3)** Die Absätze 1 und 2 finden auf die Ansprüche des Lieferanten und der übrigen Käufer in der Lieferkette gegen die jeweiligen Verkäufer entsprechende Anwendung, wenn die Schuldner Unternehmer sind.
 - **(4)** [§ 377](./hgb.md#paragraf-377) des Handelsgesetzbuchs bleibt unberührt.
@@ -3641,7 +3641,7 @@ generated_by: "pipeline/germany/convert.py"
 - **(4)** Bevor der Unternehmer die Nacherfüllung gemäß [§ 439](#paragraf-439) durchführt, hat er den Verbraucher darüber zu informieren,
   - **1.** dass er das Wahlrecht nach [§ 439 Absatz 1](#paragraf-439) hat und
   - **2.** dass sich bei einer Nacherfüllung durch Nachbesserung die ursprüngliche Verjährungsfrist von Ansprüchen wegen eines Mangels nach [§ 475e Absatz 5](#paragraf-475e) einmalig um zwölf Monate verlängert.
-- **(5)** Der Verbraucher kann von dem Unternehmer für Aufwendungen, die ihm im Rahmen der Nacherfüllung gemäß [§ 439 Absatz 2](#paragraf-439) und 3 entstehen und die vom Unternehmer zu tragen sind, Vorschuss verlangen.
+- **(5)** Der Verbraucher kann von dem Unternehmer für Aufwendungen, die ihm im Rahmen der Nacherfüllung gemäß [§ 439 Absatz 2 und 3](#paragraf-439) entstehen und die vom Unternehmer zu tragen sind, Vorschuss verlangen.
 - **(6)** Der Unternehmer hat die Nacherfüllung innerhalb einer angemessenen Frist ab dem Zeitpunkt, zu dem der Verbraucher ihn über den Mangel unterrichtet hat, und ohne erhebliche Unannehmlichkeiten für den Verbraucher durchzuführen, wobei die Art der Ware sowie der Zweck, für den der Verbraucher die Ware benötigt, zu berücksichtigen sind. Der Unternehmer kann dem Verbraucher für die Dauer der Nachbesserung unentgeltlich eine Ersatzware zur Verfügung stellen. Dabei kann es sich auch um eine überholte Ware handeln. Bei der Nachlieferung darf der Unternehmer eine überholte Ware liefern, wenn der Verbraucher dies ausdrücklich verlangt hat.
 - **(7)** Im Fall des Rücktritts oder des Schadensersatzes statt der ganzen Leistung wegen eines Mangels der Ware ist [§ 346](#paragraf-346) mit der Maßgabe anzuwenden, dass der Unternehmer die Kosten der Rückgabe der Ware trägt. [§ 348](#paragraf-348) ist mit der Maßgabe anzuwenden, dass der Nachweis des Verbrauchers über die Rücksendung der Rückgewähr der Ware gleichsteht.
 
@@ -3683,14 +3683,14 @@ generated_by: "pipeline/germany/convert.py"
   - **1.** der Unternehmer die Nacherfüllung trotz Ablaufs einer angemessenen Frist ab dem Zeitpunkt, zu dem der Verbraucher ihn über den Mangel unterrichtet hat, nicht vorgenommen hat,
   - **2.** sich trotz der vom Unternehmer versuchten Nacherfüllung ein Mangel zeigt,
   - **3.** der Mangel derart schwerwiegend ist, dass der sofortige Rücktritt gerechtfertigt ist,
-  - **4.** der Unternehmer die gemäß [§ 439 Absatz 1](#paragraf-439) oder 2 oder [§ 475 Absatz 6](#paragraf-475) ordnungsgemäße Nacherfüllung verweigert hat oder
-  - **5.** es nach den Umständen offensichtlich ist, dass der Unternehmer nicht gemäß [§ 439 Absatz 1](#paragraf-439) oder 2 oder [§ 475 Absatz 6](#paragraf-475) ordnungsgemäß nacherfüllen wird.
+  - **4.** der Unternehmer die gemäß [§ 439 Absatz 1 oder 2](#paragraf-439) oder [§ 475 Absatz 6](#paragraf-475) ordnungsgemäße Nacherfüllung verweigert hat oder
+  - **5.** es nach den Umständen offensichtlich ist, dass der Unternehmer nicht gemäß [§ 439 Absatz 1 oder 2](#paragraf-439) oder [§ 475 Absatz 6](#paragraf-475) ordnungsgemäß nacherfüllen wird.
 - **(2)** Für einen Anspruch auf Schadensersatz wegen eines Mangels der Ware bedarf es der in [§ 281 Absatz 1](#paragraf-281) bestimmten Fristsetzung in den in Absatz 1 bestimmten Fällen nicht. [§ 281 Absatz 2](#paragraf-281) und [§ 440](#paragraf-440) sind nicht anzuwenden.
 
 ###### § 475e Sonderbestimmungen für die Verjährung <span id="paragraf-475e" />
 
 - **(1)** Im Fall der dauerhaften Bereitstellung digitaler Elemente nach [§ 475c Absatz 1 Satz 1](#paragraf-475c) verjähren Ansprüche wegen eines Mangels an den digitalen Elementen nicht vor dem Ablauf von zwölf Monaten nach dem Ende des Bereitstellungszeitraums.
-- **(2)** Ansprüche wegen einer Verletzung der Aktualisierungspflicht nach [§ 475b Absatz 3](#paragraf-475b) oder 4 verjähren nicht vor dem Ablauf von zwölf Monaten nach dem Ende des Zeitraums der Aktualisierungspflicht.
+- **(2)** Ansprüche wegen einer Verletzung der Aktualisierungspflicht nach [§ 475b Absatz 3 oder 4](#paragraf-475b) verjähren nicht vor dem Ablauf von zwölf Monaten nach dem Ende des Zeitraums der Aktualisierungspflicht.
 - **(3)** Hat sich ein Mangel innerhalb der Verjährungsfrist gezeigt, so tritt die Verjährung nicht vor dem Ablauf von vier Monaten nach dem Zeitpunkt ein, in dem sich der Mangel erstmals gezeigt hat.
 - **(4)** Hat der Verbraucher zur Nacherfüllung oder zur Erfüllung von Ansprüchen aus einer Garantie die Ware dem Unternehmer oder auf Veranlassung des Unternehmers einem Dritten übergeben, so tritt die Verjährung von Ansprüchen wegen des geltend gemachten Mangels nicht vor dem Ablauf von zwei Monaten nach dem Zeitpunkt ein, in dem die nachgebesserte oder ersetzte Ware dem Verbraucher übergeben wurde.
 - **(5)** Wird Nacherfüllung gemäß [§ 439](#paragraf-439) durch Nachbesserung geleistet, verlängert sich die ursprüngliche Verjährungsfrist von Ansprüchen wegen eines Mangels einmalig um zwölf Monate.
@@ -3713,7 +3713,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ###### § 478 Sonderbestimmungen für den Rückgriff des Unternehmers <span id="paragraf-478" />
 
-- **(1)** Ist der letzte Vertrag in der Lieferkette ein Verbrauchsgüterkauf ([§ 474](#paragraf-474)), findet [§ 477](#paragraf-477) in den Fällen des [§ 445a Absatz 1](#paragraf-445a) und 2 mit der Maßgabe Anwendung, dass die Frist mit dem Übergang der Gefahr auf den Verbraucher beginnt.
+- **(1)** Ist der letzte Vertrag in der Lieferkette ein Verbrauchsgüterkauf ([§ 474](#paragraf-474)), findet [§ 477](#paragraf-477) in den Fällen des [§ 445a Absatz 1 und 2](#paragraf-445a) mit der Maßgabe Anwendung, dass die Frist mit dem Übergang der Gefahr auf den Verbraucher beginnt.
 - **(2)** Auf eine vor Mitteilung eines Mangels an den Lieferanten getroffene Vereinbarung, die zum Nachteil des Unternehmers von Absatz 1 sowie von den §§ 433 bis 435, 437, 439 bis 443, 445a Absatz 1 und 2 sowie den §§ 445b, 475b und 475c abweicht, kann sich der Lieferant nicht berufen, wenn dem Rückgriffsgläubiger kein gleichwertiger Ausgleich eingeräumt wird. Satz 1 gilt unbeschadet des [§ 307](#paragraf-307) nicht für den Ausschluss oder die Beschränkung des Anspruchs auf Schadensersatz. Die in Satz 1 bezeichneten Vorschriften finden auch Anwendung, wenn sie durch anderweitige Gestaltungen umgangen werden.
 - **(3)** Die Absätze 1 und 2 finden auf die Ansprüche des Lieferanten und der übrigen Käufer in der Lieferkette gegen die jeweiligen Verkäufer entsprechende Anwendung, wenn die Schuldner Unternehmer sind.
 
@@ -3726,7 +3726,7 @@ generated_by: "pipeline/germany/convert.py"
   - **4.** die Nennung der Ware, auf die sich die Garantie bezieht, und
   - **5.** die Bestimmungen der Garantie, insbesondere die Dauer und den räumlichen Geltungsbereich des Garantieschutzes.
 - **(2)** Die Garantieerklärung ist dem Verbraucher spätestens zum Zeitpunkt der Lieferung der Ware auf einem dauerhaften Datenträger zur Verfügung zu stellen.
-- **(3)** Hat der Hersteller gegenüber dem Verbraucher eine Haltbarkeitsgarantie übernommen, so hat der Verbraucher gegen den Hersteller während des Zeitraums der Garantie mindestens einen Anspruch auf Nacherfüllung gemäß [§ 439 Absatz 2](#paragraf-439), 3, 5 und 6 Satz 2 und [§ 475 Absatz 3 Satz 1](#paragraf-475) und Absatz 6.
+- **(3)** Hat der Hersteller gegenüber dem Verbraucher eine Haltbarkeitsgarantie übernommen, so hat der Verbraucher gegen den Hersteller während des Zeitraums der Garantie mindestens einen Anspruch auf Nacherfüllung gemäß [§ 439 Absatz 2, 3, 5 und 6 Satz 2](#paragraf-439) und [§ 475 Absatz 3 Satz 1 und Absatz 6](#paragraf-475).
 - **(4)** Die Wirksamkeit der Garantieverpflichtung wird nicht dadurch berührt, dass eine der vorstehenden Anforderungen nicht erfüllt wird.
 
 ##### Untertitel 4 Reparaturverpflichtung des Herstellers <span id="gliederung-020080010040" />
@@ -3906,8 +3906,8 @@ generated_by: "pipeline/germany/convert.py"
 - **(2)** Der Vertrag muss die für den Verbraucherdarlehensvertrag vorgeschriebenen Angaben nach Artikel 247 §§ 6 bis 13 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche enthalten.
 - **(3)** Nach Vertragsschluss stellt der Darlehensgeber dem Darlehensnehmer eine Abschrift des Vertrags zur Verfügung. Ist ein Zeitpunkt für die Rückzahlung des Darlehens bestimmt, kann der Darlehensnehmer vom Darlehensgeber jederzeit einen Tilgungsplan nach Artikel 247 § 14 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche verlangen.
 - **(4)** Die Absätze 1 und 2 gelten auch für die Vollmacht, die ein Darlehensnehmer zum Abschluss eines Verbraucherdarlehensvertrags erteilt. Satz 1 gilt nicht für die Prozessvollmacht und eine Vollmacht, die notariell beurkundet ist.
-- **(5)** Erklärungen des Darlehensgebers, die dem Darlehensnehmer gegenüber nach Vertragsabschluss abzugeben sind, müssen auf einem dauerhaften Datenträger erfolgen. Abweichend von Satz 1 müssen Erklärungen des Darlehensgebers eines Allgemein-Verbraucherdarlehensvertrags im Sinne von [§ 493 Absatz 3](#paragraf-493) und 7, [§ 499 Absatz 1](#paragraf-499) und 2, ebenso wie [§ 504 Absatz 1 Satz 1](#paragraf-504) und 3 auf Papier oder auf einem anderen im Darlehensvertrag benannten dauerhaften Datenträger abgegeben werden.
-- **(6)** Enthält der Vertrag die Angaben nach Absatz 2 nicht oder nicht vollständig, können sie nach wirksamem Vertragsschluss oder in den Fällen des [§ 494 Absatz 2 Satz 1](#paragraf-494) nach Gültigwerden des Vertrags auf einem dauerhaften Datenträger nachgeholt werden. Hat das Fehlen von Angaben nach Absatz 2 zu Änderungen der Vertragsbedingungen gemäß [§ 494 Absatz 2 Satz 2](#paragraf-494) bis Absatz 6 geführt, kann die Nachholung der Angaben nur dadurch erfolgen, dass der Darlehensnehmer die nach [§ 494 Absatz 7](#paragraf-494) erforderliche Abschrift des Vertrags erhält. In den sonstigen Fällen muss der Darlehensnehmer spätestens im Zeitpunkt der Nachholung der Angaben eine der in [§ 356b Absatz 1](#paragraf-356b) genannten Unterlagen erhalten. Mit der Nachholung der Angaben nach Absatz 2 ist der Darlehensnehmer auf einem dauerhaften Datenträger darauf hinzuweisen, dass die Widerrufsfrist von einem Monat nach Erhalt der nachgeholten Angaben beginnt.
+- **(5)** Erklärungen des Darlehensgebers, die dem Darlehensnehmer gegenüber nach Vertragsabschluss abzugeben sind, müssen auf einem dauerhaften Datenträger erfolgen. Abweichend von Satz 1 müssen Erklärungen des Darlehensgebers eines Allgemein-Verbraucherdarlehensvertrags im Sinne von [§ 493 Absatz 3 und 7](#paragraf-493), [§ 499 Absatz 1 und 2](#paragraf-499), ebenso wie [§ 504 Absatz 1 Satz 1 und 3](#paragraf-504) auf Papier oder auf einem anderen im Darlehensvertrag benannten dauerhaften Datenträger abgegeben werden.
+- **(6)** Enthält der Vertrag die Angaben nach Absatz 2 nicht oder nicht vollständig, können sie nach wirksamem Vertragsschluss oder in den Fällen des [§ 494 Absatz 2 Satz 1](#paragraf-494) nach Gültigwerden des Vertrags auf einem dauerhaften Datenträger nachgeholt werden. Hat das Fehlen von Angaben nach Absatz 2 zu Änderungen der Vertragsbedingungen gemäß [§ 494 Absatz 2 Satz 2 bis Absatz 6](#paragraf-494) geführt, kann die Nachholung der Angaben nur dadurch erfolgen, dass der Darlehensnehmer die nach [§ 494 Absatz 7](#paragraf-494) erforderliche Abschrift des Vertrags erhält. In den sonstigen Fällen muss der Darlehensnehmer spätestens im Zeitpunkt der Nachholung der Angaben eine der in [§ 356b Absatz 1](#paragraf-356b) genannten Unterlagen erhalten. Mit der Nachholung der Angaben nach Absatz 2 ist der Darlehensnehmer auf einem dauerhaften Datenträger darauf hinzuweisen, dass die Widerrufsfrist von einem Monat nach Erhalt der nachgeholten Angaben beginnt.
 - **(7)** Die Vereinbarung eines veränderlichen Sollzinssatzes, der sich nach einem Index oder Referenzzinssatz richtet, ist nur wirksam, wenn der Index oder Referenzzinssatz objektiv, eindeutig bestimmt und für Darlehensgeber und Darlehensnehmer verfügbar und überprüfbar ist.
 - **(8)** Ein Unternehmer darf dem Verbraucher nicht, ohne dass der Verbraucher die Gewährung vorher angefordert und ihrer Erbringung ausdrücklich zugestimmt hat, Geldmittel zum Zwecke der Vereinbarung eines Allgemein-Verbraucherdarlehens zur Verfügung stellen. Erfolgt dennoch eine solche Gewährung, wird kein Anspruch gegen den Verbraucher als Leistungsempfänger begründet. Gesetzliche Ansprüche sind nicht ausgeschlossen, wenn die Leistung nicht für den Empfänger bestimmt war oder in der irrigen Vorstellung einer Anforderung und ausdrücklichen Zustimmung erfolgte und der Empfänger dies erkannt hat oder bei Anwendung der im Verkehr erforderlichen Sorgfalt hätte erkennen können.
 - **(9)** Ein Allgemein-Verbraucherdarlehensvertrag ist nichtig, wenn zwischen dem vertraglichen effektiven Jahreszinssatz und dem zum Zeitpunkt der Zinsvereinbarung für vergleichbare Darlehen marktüblichen effektiven Jahreszinssatz ein auffälliges Missverhältnis besteht. Ein auffälliges Missverhältnis liegt in der Regel vor, wenn der vertragliche effektive Jahreszinssatz diesen marktüblichen effektiven Jahreszinssatz um 100 Prozent oder um zwölf Prozentpunkte überschreitet. Die zur Besicherung eines nach Satz 1 nichtigen Allgemein-Verbraucherdarlehensvertrages abgeschlossenen Sicherungsgeschäfte sind gleichfalls nichtig.
@@ -3972,7 +3972,7 @@ generated_by: "pipeline/germany/convert.py"
 - **(1)** Dem Darlehensnehmer steht bei einem Verbraucherdarlehensvertrag ein Widerrufsrecht nach [§ 355](#paragraf-355) zu.
 - **(2)** Ein Widerrufsrecht besteht nicht bei Darlehensverträgen,
   - **1.** die einen Immobiliar-Verbraucherdarlehensvertrag, zu dessen Kündigung der Darlehensgeber wegen Zahlungsverzugs des Darlehensnehmers berechtigt ist, durch Rückzahlungsvereinbarungen ergänzen oder ersetzen, wenn dadurch ein gerichtliches Verfahren vermieden wird und wenn der Gesamtbetrag (Artikel 247 § 3 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche) geringer ist als die Restschuld des ursprünglichen Vertrags,
-  - **2.** die notariell zu beurkunden sind, wenn der Notar bestätigt, dass die Rechte des Darlehensnehmers aus [§ 491a Absatz 1](#paragraf-491a) und 2 sowie aus [§ 492 Absatz 1](#paragraf-492), 2 und 3 gewahrt sind, oder
+  - **2.** die notariell zu beurkunden sind, wenn der Notar bestätigt, dass die Rechte des Darlehensnehmers aus [§ 491a Absatz 1 und 2](#paragraf-491a) sowie aus [§ 492 Absatz 1, 2 und 3](#paragraf-492) gewahrt sind, oder
   - **3.** die [§ 505](#paragraf-505) entsprechen.
 - **(3)** Bei Immobiliar-Verbraucherdarlehensverträgen ist dem Darlehensnehmer in den Fällen des Absatzes 2 vor Vertragsschluss eine Bedenkzeit von zumindest sieben Tagen einzuräumen. Während des Laufs der Frist ist der Darlehensgeber an sein Angebot gebunden. Die Bedenkzeit beginnt mit der Aushändigung des Vertragsangebots an den Darlehensnehmer.
 - **(4)** Bei Immobiliar-Verbraucherdarlehensverträgen entsprechend [§ 491 Absatz 2 Satz 2 Nummer 3](#paragraf-491), die im Fernabsatz oder außerhalb von Geschäftsräumen abgeschlossen werden, richtet sich das Widerrufsrecht nach [§ 312g](#paragraf-312g). Die Widerrufsfrist beginnt nicht, bevor der Unternehmer den Verbraucher über die Merkmale gemäß den Abschnitten 3, 4 und 13 des in Artikel 247 § 1 Absatz 2 Satz 2 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche genannten Musters und entsprechend Artikel 246b § 1 Absatz 1 Nummer 16 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche unterrichtet hat.
@@ -3988,7 +3988,7 @@ generated_by: "pipeline/germany/convert.py"
 
 - **(1)** Soweit der Darlehensnehmer mit Zahlungen, die er auf Grund des Verbraucherdarlehensvertrags schuldet, in Verzug kommt, hat er den geschuldeten Betrag nach [§ 288 Abs. 1](#paragraf-288) zu verzinsen. Im Einzelfall kann der Darlehensgeber einen höheren oder der Darlehensnehmer einen niedrigeren Schaden nachweisen.
 - **(2)** Die nach Eintritt des Verzugs anfallenden Zinsen sind auf einem gesonderten Konto zu verbuchen und dürfen nicht in ein Kontokorrent mit dem geschuldeten Betrag oder anderen Forderungen des Darlehensgebers eingestellt werden. Hinsichtlich dieser Zinsen gilt [§ 289 Satz 2](#paragraf-289) mit der Maßgabe, dass der Darlehensgeber Schadensersatz nur bis zur Höhe des gesetzlichen Zinssatzes ([§ 246](#paragraf-246)) verlangen kann.
-- **(3)** Zahlungen des Darlehensnehmers, die zur Tilgung der gesamten fälligen Schuld nicht ausreichen, werden abweichend von [§ 367 Abs. 1](#paragraf-367) zunächst auf die Kosten der Rechtsverfolgung, dann auf den übrigen geschuldeten Betrag (Absatz 1) und zuletzt auf die Zinsen (Absatz 2) angerechnet. Der Darlehensgeber darf Teilzahlungen nicht zurückweisen. Die Verjährung der Ansprüche auf Darlehensrückzahlung und Zinsen ist vom Eintritt des Verzugs nach Absatz 1 an bis zu ihrer Feststellung in einer in [§ 197 Abs. 1 Nr. 3](#paragraf-197) bis 5 bezeichneten Art gehemmt, jedoch nicht länger als zehn Jahre von ihrer Entstehung an. Auf die Ansprüche auf Zinsen findet [§ 197 Abs. 2](#paragraf-197) keine Anwendung. Die Sätze 1 bis 4 finden keine Anwendung, soweit Zahlungen auf Vollstreckungstitel geleistet werden, deren Hauptforderung auf Zinsen lautet.
+- **(3)** Zahlungen des Darlehensnehmers, die zur Tilgung der gesamten fälligen Schuld nicht ausreichen, werden abweichend von [§ 367 Abs. 1](#paragraf-367) zunächst auf die Kosten der Rechtsverfolgung, dann auf den übrigen geschuldeten Betrag (Absatz 1) und zuletzt auf die Zinsen (Absatz 2) angerechnet. Der Darlehensgeber darf Teilzahlungen nicht zurückweisen. Die Verjährung der Ansprüche auf Darlehensrückzahlung und Zinsen ist vom Eintritt des Verzugs nach Absatz 1 an bis zu ihrer Feststellung in einer in [§ 197 Abs. 1 Nr. 3 bis 5](#paragraf-197) bezeichneten Art gehemmt, jedoch nicht länger als zehn Jahre von ihrer Entstehung an. Auf die Ansprüche auf Zinsen findet [§ 197 Abs. 2](#paragraf-197) keine Anwendung. Die Sätze 1 bis 4 finden keine Anwendung, soweit Zahlungen auf Vollstreckungstitel geleistet werden, deren Hauptforderung auf Zinsen lautet.
 - **(4)** Bei Immobiliar-Verbraucherdarlehensverträgen beträgt der Verzugszinssatz abweichend von Absatz 1 für das Jahr 2,5 Prozentpunkte über dem Basiszinssatz. Die Absätze 2 und 3 Satz 1, 2, 4 und 5 sind auf Immobiliar-Verbraucherdarlehensverträge nicht anzuwenden.
 
 ###### § 497a Zahlungsrückstände und Nachsichtsmaßnahmen bei Allgemein-Verbraucherdarlehen <span id="paragraf-497a" />
@@ -4013,7 +4013,7 @@ generated_by: "pipeline/germany/convert.py"
     - **a)** mit mindestens zwei aufeinander folgenden Teilzahlungen ganz oder teilweise in Verzug ist,
     - **b)** bei einer Vertragslaufzeit bis zu drei Jahren mit mindestens 10 Prozent oder bei einer Vertragslaufzeit von mehr als drei Jahren mit mindestens 5 Prozent des Nennbetrags des Darlehens in Verzug ist und
   - **2.** der Darlehensgeber dem Darlehensnehmer erfolglos eine zweiwöchige Frist zur Zahlung des rückständigen Betrags mit der Erklärung gesetzt hat, dass er bei Nichtzahlung innerhalb der Frist die gesamte Restschuld verlange.
-  - Der Darlehensgeber soll dem Darlehensnehmer spätestens mit der Fristsetzung ein Gespräch über die Möglichkeiten einer einverständlichen Regelung anbieten. Ist der Darlehensgeber dem Darlehensnehmer nach [§ 497a Absatz 2](#paragraf-497a) bis 4 zur Nachsicht verpflichtet, hat er die Nachsichtsmaßnahme spätestens mit der Fristsetzung anzubieten.
+  - Der Darlehensgeber soll dem Darlehensnehmer spätestens mit der Fristsetzung ein Gespräch über die Möglichkeiten einer einverständlichen Regelung anbieten. Ist der Darlehensgeber dem Darlehensnehmer nach [§ 497a Absatz 2 bis 4](#paragraf-497a) zur Nachsicht verpflichtet, hat er die Nachsichtsmaßnahme spätestens mit der Fristsetzung anzubieten.
 - **(2)** Bei einem Immobiliar-Verbraucherdarlehensvertrag muss der Darlehensnehmer abweichend von Absatz 1 Satz 1 Nummer 1 Buchstabe b mit mindestens 2,5 Prozent des Nennbetrags des Darlehens in Verzug sein.
 
 ###### § 499 Kündigungsrecht des Darlehensgebers; Leistungsverweigerung <span id="paragraf-499" />
@@ -4061,7 +4061,7 @@ generated_by: "pipeline/germany/convert.py"
 ###### § 505 Geduldete Überziehung <span id="paragraf-505" />
 
 - **(1)** Vereinbart ein Unternehmer in einem Vertrag mit einem Verbraucher über ein laufendes Konto ohne eingeräumte Überziehungsmöglichkeit ein Entgelt für den Fall, dass er eine Überziehung des Kontos duldet, müssen die Angaben nach Artikel 247 § 17 Absatz 1 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche in diesem Vertrag auf Papier oder auf einem anderen dauerhaften Datenträger enthalten sein und dem Verbraucher in regelmäßigen Zeitabständen auf Papier oder auf einem anderen im Vertrag über die Eröffnung des Kontos benannten dauerhaften Datenträger nach Wahl des Verbrauchers mitgeteilt werden. Satz 1 gilt entsprechend, wenn ein Darlehensgeber mit einem Darlehensnehmer in einem Vertrag über ein laufendes Konto mit eingeräumter Überziehungsmöglichkeit ein Entgelt für den Fall vereinbart, dass er eine Überziehung des Kontos über die vertraglich bestimmte Höhe hinaus duldet.
-- **(2)** Kommt es im Fall des Absatzes 1 zu einer erheblichen Überziehung von mehr als einem Monat, unterrichtet der Darlehensgeber den Darlehensnehmer unverzüglich auf Papier oder auf einem anderen im Vertrag über die Eröffnung des Kontos benannten dauerhaften Datenträger nach Wahl des Darlehensnehmers über die sich aus Artikel 247 § 17 Absatz 2 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche ergebenden Einzelheiten. Wenn es im Fall des Absatzes 1 zu einer regelmäßigen Überziehung gekommen ist, gilt [§ 504a Absatz 1](#paragraf-504a), 2 und Absatz 3 Satz 1 entsprechend.
+- **(2)** Kommt es im Fall des Absatzes 1 zu einer erheblichen Überziehung von mehr als einem Monat, unterrichtet der Darlehensgeber den Darlehensnehmer unverzüglich auf Papier oder auf einem anderen im Vertrag über die Eröffnung des Kontos benannten dauerhaften Datenträger nach Wahl des Darlehensnehmers über die sich aus Artikel 247 § 17 Absatz 2 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche ergebenden Einzelheiten. Wenn es im Fall des Absatzes 1 zu einer regelmäßigen Überziehung gekommen ist, gilt [§ 504a Absatz 1, 2 und Absatz 3 Satz 1](#paragraf-504a) entsprechend.
 - **(3)** Verstößt der Unternehmer gegen Absatz 1 oder Absatz 2, kann der Darlehensgeber über die Rückzahlung des Darlehens hinaus Kosten und Zinsen nicht verlangen.
 - **(4)** Die §§ 491a, 492 Absatz 1 bis 7, die §§ 492a bis 495, 499 bis 502 und 511 dieses Gesetzes sowie Artikel 247a § 2 und 3 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche sind auf Allgemein-Verbraucherdarlehensverträge, die unter den in Absatz 1 genannten Voraussetzungen zustande kommen, nicht anzuwenden. [§ 505a](#paragraf-505a) ist mit der Maßgabe anzuwenden, dass die Kreditwürdigkeitsprüfung vor Vereinbarung eines Entgelts zu erfolgen hat, das der Unternehmer für die Duldung der Überziehung eines laufenden Kontos ohne eingeräumte Überziehungsmöglichkeit oder für die Überziehung über die vertraglich bestimmte Höhe hinaus erhebt.
 - **(5)** [§ 504 Absatz 2](#paragraf-504) gilt entsprechend.
@@ -4097,7 +4097,7 @@ generated_by: "pipeline/germany/convert.py"
   - **2.** ein im Darlehensvertrag vereinbarter veränderlicher Sollzins auf den marktüblichen Zinssatz, zu dem europäische Banken einander Anleihen in Euro mit einer Laufzeit von drei Monaten gewähren.
   - Maßgeblicher Zeitpunkt für die Bestimmung des marktüblichen Zinssatzes gemäß Satz 1 ist der Zeitpunkt des Vertragsschlusses sowie gegebenenfalls jeweils der Zeitpunkt vertraglich vereinbarter Zinsanpassungen. Der Darlehensnehmer kann den Darlehensvertrag jederzeit fristlos kündigen; ein Anspruch auf eine Vorfälligkeitsentschädigung besteht nicht. Der Darlehensgeber stellt dem Darlehensnehmer eine Abschrift des Vertrags zur Verfügung, in der die Vertragsänderungen berücksichtigt sind, die sich aus den Sätzen 1 bis 3 ergeben. Die Sätze 1 bis 4 finden keine Anwendung, wenn bei einer ordnungsgemäßen Kreditwürdigkeitsprüfung der Darlehensvertrag hätte geschlossen werden dürfen.
 - **(2)** Kann der Darlehensnehmer Pflichten, die im Zusammenhang mit dem Darlehensvertrag stehen, nicht vertragsgemäß erfüllen, so kann der Darlehensgeber keine Ansprüche wegen Pflichtverletzung geltend machen, wenn die Pflichtverletzung auf einem Umstand beruht, der bei ordnungsgemäßer Kreditwürdigkeitsprüfung dazu geführt hätte, dass der Darlehensvertrag nicht hätte geschlossen werden dürfen.
-- **(3)** Die Absätze 1 und 2 finden keine Anwendung, soweit der Mangel der Kreditwürdigkeitsprüfung darauf beruht, dass der Darlehensnehmer dem Darlehensgeber vorsätzlich oder grob fahrlässig Informationen im Sinne des [§ 505b Absatz 2](#paragraf-505b) und 3 unrichtig erteilt oder vorenthalten hat.
+- **(3)** Die Absätze 1 und 2 finden keine Anwendung, soweit der Mangel der Kreditwürdigkeitsprüfung darauf beruht, dass der Darlehensnehmer dem Darlehensgeber vorsätzlich oder grob fahrlässig Informationen im Sinne des [§ 505b Absatz 2 und 3](#paragraf-505b) unrichtig erteilt oder vorenthalten hat.
 
 ###### § 505e Verordnungsermächtigung <span id="paragraf-505e" />
 
@@ -4124,12 +4124,12 @@ generated_by: "pipeline/germany/convert.py"
   - **3.** der Verbraucher bei Beendigung des Vertrags für einen bestimmten Wert des Gegenstandes einzustehen hat.
   - Auf Verträge gemäß Satz 1 Nummer 3 sind [§ 500 Absatz 2](#paragraf-500), [§ 501 Absatz 1](#paragraf-501) und [§ 502](#paragraf-502) nicht anzuwenden.
 - **(3)** Für Verträge, die die Lieferung einer bestimmten Sache oder die Erbringung einer bestimmten anderen Leistung gegen Teilzahlungen zum Gegenstand haben (Teilzahlungsgeschäfte), gelten vorbehaltlich des Absatzes 4 zusätzlich die in den §§ 507 und 508 geregelten Besonderheiten.
-- **(4)** Die Vorschriften dieses Untertitels sind in dem in [§ 491 Absatz 2 Satz 2 Nummer 1](#paragraf-491) bis 3, Absatz 3 Satz 2 und Absatz 4 bestimmten Umfang nicht anzuwenden.
+- **(4)** Die Vorschriften dieses Untertitels sind in dem in [§ 491 Absatz 2 Satz 2 Nummer 1 bis 3, Absatz 3 Satz 2 und Absatz 4](#paragraf-491) bestimmten Umfang nicht anzuwenden.
 - **(5)** Soweit nach der Vertragsart ein Nettodarlehensbetrag nicht vorhanden ist, tritt an seine Stelle der Barzahlungspreis oder, wenn der Unternehmer den Gegenstand für den Verbraucher erworben hat, der Anschaffungspreis.
 
 ###### § 507 Teilzahlungsgeschäfte <span id="paragraf-507" />
 
-- **(1)** [§ 494 Abs. 1](#paragraf-494) bis 3 und 6 Satz 2 zweiter Halbsatz ist auf Teilzahlungsgeschäfte nicht anzuwenden.
+- **(1)** [§ 494 Abs. 1 bis 3 und 6 Satz 2](#paragraf-494) zweiter Halbsatz ist auf Teilzahlungsgeschäfte nicht anzuwenden.
 - **(2)** Das Teilzahlungsgeschäft ist nichtig, wenn die vorgeschriebene Form des § 492 Abs. 1 nicht eingehalten ist oder im Vertrag eine der in Artikel 247 §§ 6, 12 und 13 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche vorgeschriebenen Angaben fehlt. Ungeachtet eines Mangels nach Satz 1 wird das Teilzahlungsgeschäft gültig, wenn dem Verbraucher die Sache übergeben oder die Leistung erbracht wird. Jedoch ist der Barzahlungspreis höchstens mit dem gesetzlichen Zinssatz zu verzinsen, wenn die Angabe des Gesamtbetrags oder des effektiven Jahreszinses fehlt. Ist ein Barzahlungspreis nicht genannt, so gilt im Zweifel der Marktpreis als Barzahlungspreis. Ist der effektive Jahreszins zu niedrig angegeben, so vermindert sich der Gesamtbetrag um den Prozentsatz, um den der effektive Jahreszins zu niedrig angegeben ist.
 - **(3)** (weggefallen)
 
@@ -4149,7 +4149,7 @@ generated_by: "pipeline/germany/convert.py"
   - **3.** die Verpflichtung zum wiederkehrenden Erwerb oder Bezug von Sachen zum Gegenstand hat.
   - Dies gilt nicht, wenn dem Verbraucher die Möglichkeit verschafft wird, die Vertragsbestimmungen einschließlich der Allgemeinen Geschäftsbedingungen bei Vertragsschluss abzurufen und in wiedergabefähiger Form zu speichern. Der Unternehmer hat dem Verbraucher den Vertragsinhalt in Textform mitzuteilen.
 - **(2)** Dem Verbraucher steht vorbehaltlich des Absatzes 3 bei Verträgen nach Absatz 1, die weder im Fernabsatz noch außerhalb von Geschäftsräumen geschlossen werden, ein Widerrufsrecht nach [§ 355](#paragraf-355) zu.
-- **(3)** Das Widerrufsrecht nach Absatz 2 gilt nicht in dem in [§ 491 Absatz 2 Satz 2 Nummer 1](#paragraf-491) bis 3 und Absatz 4 bestimmten Umfang.
+- **(3)** Das Widerrufsrecht nach Absatz 2 gilt nicht in dem in [§ 491 Absatz 2 Satz 2 Nummer 1 bis 3 und Absatz 4](#paragraf-491) bestimmten Umfang.
 
 ##### Untertitel 4 Beratungsleistungen bei Verbraucherdarlehensverträgen <span id="gliederung-020080030040" />
 
@@ -4463,14 +4463,14 @@ generated_by: "pipeline/germany/convert.py"
   - **2.** den voraussichtlichen Beginn und die voraussichtliche Dauer der Modernisierungsmaßnahme,
   - **3.** den Betrag der zu erwartenden Mieterhöhung, sofern eine Erhöhung nach [§ 559](#paragraf-559) oder [§ 559c](#paragraf-559c) verlangt werden soll, sowie die voraussichtlichen künftigen Betriebskosten.
 - **(2)** Der Vermieter soll den Mieter in der Modernisierungsankündigung auf die Form und die Frist des Härteeinwands nach [§ 555d Absatz 3 Satz 1](#paragraf-555d) hinweisen.
-- **(3)** In der Modernisierungsankündigung für eine Modernisierungsmaßnahme nach [§ 555b Nummer 1](#paragraf-555b) und 2 kann der Vermieter insbesondere hinsichtlich der energetischen Qualität von Bauteilen auf allgemein anerkannte Pauschalwerte Bezug nehmen.
+- **(3)** In der Modernisierungsankündigung für eine Modernisierungsmaßnahme nach [§ 555b Nummer 1 und 2](#paragraf-555b) kann der Vermieter insbesondere hinsichtlich der energetischen Qualität von Bauteilen auf allgemein anerkannte Pauschalwerte Bezug nehmen.
 - **(4)** Die Absätze 1 bis 3 gelten nicht für Modernisierungsmaßnahmen, die nur mit einer unerheblichen Einwirkung auf die Mietsache verbunden sind und nur zu einer unerheblichen Mieterhöhung führen.
 - **(5)** Eine zum Nachteil des Mieters abweichende Vereinbarung ist unwirksam.
 
 ###### § 555d Duldung von Modernisierungsmaßnahmen, Ausschlussfrist <span id="paragraf-555d" />
 
 - **(1)** Der Mieter hat eine Modernisierungsmaßnahme zu dulden.
-- **(2)** Eine Duldungspflicht nach Absatz 1 besteht nicht, wenn die Modernisierungsmaßnahme für den Mieter, seine Familie oder einen Angehörigen seines Haushalts eine Härte bedeuten würde, die auch unter Würdigung der berechtigten Interessen sowohl des Vermieters als auch anderer Mieter in dem Gebäude sowie von Belangen der Energieeinsparung und des Klimaschutzes nicht zu rechtfertigen ist. Die zu erwartende Mieterhöhung sowie die voraussichtlichen künftigen Betriebskosten bleiben bei der Abwägung im Rahmen der Duldungspflicht außer Betracht; sie sind nur nach [§ 559 Absatz 4](#paragraf-559) und 5 bei einer Mieterhöhung zu berücksichtigen.
+- **(2)** Eine Duldungspflicht nach Absatz 1 besteht nicht, wenn die Modernisierungsmaßnahme für den Mieter, seine Familie oder einen Angehörigen seines Haushalts eine Härte bedeuten würde, die auch unter Würdigung der berechtigten Interessen sowohl des Vermieters als auch anderer Mieter in dem Gebäude sowie von Belangen der Energieeinsparung und des Klimaschutzes nicht zu rechtfertigen ist. Die zu erwartende Mieterhöhung sowie die voraussichtlichen künftigen Betriebskosten bleiben bei der Abwägung im Rahmen der Duldungspflicht außer Betracht; sie sind nur nach [§ 559 Absatz 4 und 5](#paragraf-559) bei einer Mieterhöhung zu berücksichtigen.
 - **(3)** Der Mieter hat dem Vermieter Umstände, die eine Härte im Hinblick auf die Duldung oder die Mieterhöhung begründen, bis zum Ablauf des Monats, der auf den Zugang der Modernisierungsankündigung folgt, in Textform mitzuteilen. Der Lauf der Frist beginnt nur, wenn die Modernisierungsankündigung den Vorschriften des [§ 555c](#paragraf-555c) entspricht.
 - **(4)** Nach Ablauf der Frist sind Umstände, die eine Härte im Hinblick auf die Duldung oder die Mieterhöhung begründen, noch zu berücksichtigen, wenn der Mieter ohne Verschulden an der Einhaltung der Frist gehindert war und er dem Vermieter die Umstände sowie die Gründe der Verzögerung unverzüglich in Textform mitteilt. Umstände, die eine Härte im Hinblick auf die Mieterhöhung begründen, sind nur zu berücksichtigen, wenn sie spätestens bis zum Beginn der Modernisierungsmaßnahme mitgeteilt werden.
 - **(5)** Hat der Vermieter in der Modernisierungsankündigung nicht auf die Form und die Frist des Härteeinwands hingewiesen ([§ 555c Absatz 2](#paragraf-555c)), so bedarf die Mitteilung des Mieters nach Absatz 3 Satz 1 nicht der dort bestimmten Form und Frist. Absatz 4 Satz 2 gilt entsprechend.
@@ -4541,7 +4541,7 @@ generated_by: "pipeline/germany/convert.py"
 ###### § 556e Berücksichtigung der Vormiete oder einer durchgeführten Modernisierung <span id="paragraf-556e" />
 
 - **(1)** Ist die Miete, die der vorherige Mieter zuletzt schuldete (Vormiete), höher als die nach [§ 556d Absatz 1](#paragraf-556d) zulässige Miete, so darf eine Miete bis zur Höhe der Vormiete vereinbart werden. Bei der Ermittlung der Vormiete unberücksichtigt bleiben Mietminderungen sowie solche Mieterhöhungen, die mit dem vorherigen Mieter innerhalb des letzten Jahres vor Beendigung des Mietverhältnisses vereinbart worden sind.
-- **(2)** Hat der Vermieter in den letzten drei Jahren vor Beginn des Mietverhältnisses Modernisierungsmaßnahmen im Sinne des [§ 555b](#paragraf-555b) durchgeführt, so darf die nach [§ 556d Absatz 1](#paragraf-556d) zulässige Miete um den Betrag überschritten werden, der sich bei einer Mieterhöhung nach [§ 559 Absatz 1](#paragraf-559) bis 3a und [§ 559a Absatz 1](#paragraf-559a) bis 4 ergäbe. Bei der Berechnung nach Satz 1 ist von der ortsüblichen Vergleichsmiete ([§ 558 Absatz 2](#paragraf-558)) auszugehen, die bei Beginn des Mietverhältnisses ohne Berücksichtigung der Modernisierung anzusetzen wäre.
+- **(2)** Hat der Vermieter in den letzten drei Jahren vor Beginn des Mietverhältnisses Modernisierungsmaßnahmen im Sinne des [§ 555b](#paragraf-555b) durchgeführt, so darf die nach [§ 556d Absatz 1](#paragraf-556d) zulässige Miete um den Betrag überschritten werden, der sich bei einer Mieterhöhung nach [§ 559 Absatz 1 bis 3a](#paragraf-559) und [§ 559a Absatz 1 bis 4](#paragraf-559a) ergäbe. Bei der Berechnung nach Satz 1 ist von der ortsüblichen Vergleichsmiete ([§ 558 Absatz 2](#paragraf-558)) auszugehen, die bei Beginn des Mietverhältnisses ohne Berücksichtigung der Modernisierung anzusetzen wäre.
 - <small>(+++ § 556e: Zur Nichtanwendung vgl. § 556f +++)<br/>(+++ § 556e: Zur Anwendung vgl. §§ 557a, 557b +++)<br/>(+++ § 556e: Zur Nichtanwendung vgl. Art. 229 § 35 BGBEG +++)</small>
 
 ###### § 556f Ausnahmen <span id="paragraf-556f" />
@@ -4559,7 +4559,7 @@ generated_by: "pipeline/germany/convert.py"
   - **4.** im Fall des [§ 556f Satz 2](#paragraf-556f) darüber, dass es sich um die erste Vermietung nach umfassender Modernisierung handelt.
   - Soweit der Vermieter die Auskunft nicht erteilt hat, kann er sich nicht auf eine nach [§ 556e](#paragraf-556e) oder [§ 556f](#paragraf-556f) zulässige Miete berufen. Hat der Vermieter die Auskunft nicht erteilt und hat er diese in der vorgeschriebenen Form nachgeholt, kann er sich erst zwei Jahre nach Nachholung der Auskunft auf eine nach [§ 556e](#paragraf-556e) oder [§ 556f](#paragraf-556f) zulässige Miete berufen. Hat der Vermieter die Auskunft nicht in der vorgeschriebenen Form erteilt, so kann er sich auf eine nach [§ 556e](#paragraf-556e) oder [§ 556f](#paragraf-556f) zulässige Miete erst dann berufen, wenn er die Auskunft in der vorgeschriebenen Form nachgeholt hat.
 - **(2)** Der Mieter kann von dem Vermieter eine nach den §§ 556d und 556e nicht geschuldete Miete nur zurückverlangen, wenn er einen Verstoß gegen die Vorschriften dieses Unterkapitels gerügt hat. Hat der Vermieter eine Auskunft nach Absatz 1a Satz 1 erteilt, so muss die Rüge sich auf diese Auskunft beziehen. Rügt der Mieter den Verstoß mehr als 30 Monate nach Beginn des Mietverhältnisses oder war das Mietverhältnis bei Zugang der Rüge bereits beendet, kann er nur die nach Zugang der Rüge fällig gewordene Miete zurückverlangen.
-- **(3)** Der Vermieter ist auf Verlangen des Mieters verpflichtet, Auskunft über diejenigen Tatsachen zu erteilen, die für die Zulässigkeit der vereinbarten Miete nach den Vorschriften dieses Unterkapitels maßgeblich sind, soweit diese Tatsachen nicht allgemein zugänglich sind und der Vermieter hierüber unschwer Auskunft geben kann. Für die Auskunft über Modernisierungsmaßnahmen ([§ 556e Absatz 2](#paragraf-556e)) gilt [§ 559b Absatz 1 Satz 2](#paragraf-559b) und 3 entsprechend.
+- **(3)** Der Vermieter ist auf Verlangen des Mieters verpflichtet, Auskunft über diejenigen Tatsachen zu erteilen, die für die Zulässigkeit der vereinbarten Miete nach den Vorschriften dieses Unterkapitels maßgeblich sind, soweit diese Tatsachen nicht allgemein zugänglich sind und der Vermieter hierüber unschwer Auskunft geben kann. Für die Auskunft über Modernisierungsmaßnahmen ([§ 556e Absatz 2](#paragraf-556e)) gilt [§ 559b Absatz 1 Satz 2 und 3](#paragraf-559b) entsprechend.
 - **(4)** Sämtliche Erklärungen nach den Absätzen 1a bis 3 bedürfen der Textform.
 - <small>(+++ § 556g: Zur Anwendung vgl. §§ 557a, 557b +++)<br/>(+++ § 556g: Zur Nichtanwendung vgl. Art. 229 § 35 BGBEG +++)<br/>(+++ § 556g: Zur Anwendung vgl. Art. 229 § 49 Abs. 2 BGBEG u. Art. 229 § 51 BGBEG +++)</small>
 
@@ -4643,14 +4643,14 @@ generated_by: "pipeline/germany/convert.py"
 
 ###### § 559 Mieterhöhung nach Modernisierungsmaßnahmen <span id="paragraf-559" />
 
-- **(1)** Hat der Vermieter Modernisierungsmaßnahmen im Sinne des [§ 555b Nummer 1](#paragraf-555b), 3, 4, 5 oder 6 durchgeführt, so kann er die jährliche Miete um 8 Prozent der für die Wohnung aufgewendeten Kosten erhöhen. Im Fall des § 555b Nummer 4a ist die Erhöhung nur zulässig, wenn der Mieter seinen Anbieter von öffentlich zugänglichen Telekommunikationsdiensten über den errichteten Anschluss frei wählen kann und der Vermieter kein Bereitstellungsentgelt gemäß § 72 des Telekommunikationsgesetzes als Betriebskosten umlegt oder umgelegt hat.
+- **(1)** Hat der Vermieter Modernisierungsmaßnahmen im Sinne des [§ 555b Nummer 1, 3, 4, 5 oder 6](#paragraf-555b) durchgeführt, so kann er die jährliche Miete um 8 Prozent der für die Wohnung aufgewendeten Kosten erhöhen. Im Fall des § 555b Nummer 4a ist die Erhöhung nur zulässig, wenn der Mieter seinen Anbieter von öffentlich zugänglichen Telekommunikationsdiensten über den errichteten Anschluss frei wählen kann und der Vermieter kein Bereitstellungsentgelt gemäß § 72 des Telekommunikationsgesetzes als Betriebskosten umlegt oder umgelegt hat.
 - **(2)** Kosten, die für Erhaltungsmaßnahmen erforderlich gewesen wären, gehören nicht zu den aufgewendeten Kosten nach Absatz 1; sie sind, soweit erforderlich, durch Schätzung zu ermitteln. Dabei ist der Abnutzungsgrad der Bauteile und Einrichtungen, die von einer modernisierenden Erneuerung erfasst werden, angemessen zu berücksichtigen.
 - **(3)** Werden Modernisierungsmaßnahmen für mehrere Wohnungen durchgeführt, so sind die Kosten angemessen auf die einzelnen Wohnungen aufzuteilen.
-- **(3a)** Bei Erhöhungen der jährlichen Miete nach Absatz 1 darf sich die monatliche Miete innerhalb von sechs Jahren, von Erhöhungen nach [§ 558](#paragraf-558) oder [§ 560](#paragraf-560) abgesehen, nicht um mehr als 3 Euro je Quadratmeter Wohnfläche erhöhen. Beträgt die monatliche Miete vor der Mieterhöhung weniger als 7 Euro pro Quadratmeter Wohnfläche, so darf sie sich abweichend von Satz 1 nicht um mehr als 2 Euro je Quadratmeter Wohnfläche erhöhen. Sind bei einer Modernisierungsmaßnahme, die mittels Einbaus oder Aufstellung einer Heizungsanlage zum Zwecke der Inbetriebnahme in einem Gebäude durchgeführt wird und die zu einer Erhöhung der jährlichen Miete nach Absatz 1 berechtigt, zugleich die Voraussetzungen des [§ 555b Nummer 1](#paragraf-555b) oder Nummer 1a erfüllt, so darf sich die monatliche Miete insoweit um nicht mehr als 0,50 Euro je Quadratmeter Wohnfläche innerhalb von sechs Jahren erhöhen; die Sätze 1 und 2 bleiben unberührt.
+- **(3a)** Bei Erhöhungen der jährlichen Miete nach Absatz 1 darf sich die monatliche Miete innerhalb von sechs Jahren, von Erhöhungen nach [§ 558](#paragraf-558) oder [§ 560](#paragraf-560) abgesehen, nicht um mehr als 3 Euro je Quadratmeter Wohnfläche erhöhen. Beträgt die monatliche Miete vor der Mieterhöhung weniger als 7 Euro pro Quadratmeter Wohnfläche, so darf sie sich abweichend von Satz 1 nicht um mehr als 2 Euro je Quadratmeter Wohnfläche erhöhen. Sind bei einer Modernisierungsmaßnahme, die mittels Einbaus oder Aufstellung einer Heizungsanlage zum Zwecke der Inbetriebnahme in einem Gebäude durchgeführt wird und die zu einer Erhöhung der jährlichen Miete nach Absatz 1 berechtigt, zugleich die Voraussetzungen des [§ 555b Nummer 1 oder Nummer 1a](#paragraf-555b) erfüllt, so darf sich die monatliche Miete insoweit um nicht mehr als 0,50 Euro je Quadratmeter Wohnfläche innerhalb von sechs Jahren erhöhen; die Sätze 1 und 2 bleiben unberührt.
 - **(4)** Die Mieterhöhung ist ausgeschlossen, soweit sie auch unter Berücksichtigung der voraussichtlichen künftigen Betriebskosten für den Mieter eine Härte bedeuten würde, die auch unter Würdigung der berechtigten Interessen des Vermieters nicht zu rechtfertigen ist. Eine Abwägung nach Satz 1 findet nicht statt, wenn
   - **1.** die Mietsache lediglich in einen Zustand versetzt wurde, der allgemein üblich ist, oder
-  - **2.** die Modernisierungsmaßnahme auf Grund von Umständen durchgeführt wurde, die der Vermieter nicht zu vertreten hatte, es sei denn, die Modernisierungsmaßnahme erfüllt auch die Voraussetzungen des [§ 555b Nummer 1](#paragraf-555b) oder Nummer 1a und wurde mittels Einbaus oder Aufstellung einer Heizungsanlage zum Zwecke der Inbetriebnahme in einem Gebäude durchgeführt.
-- **(5)** Umstände, die eine Härte nach Absatz 4 Satz 1 begründen, sind nur zu berücksichtigen, wenn sie nach [§ 555d Absatz 3](#paragraf-555d) bis 5 rechtzeitig mitgeteilt worden sind. Die Bestimmungen über die Ausschlussfrist nach Satz 1 sind nicht anzuwenden, wenn die tatsächliche Mieterhöhung die angekündigte um mehr als 10 Prozent übersteigt.
+  - **2.** die Modernisierungsmaßnahme auf Grund von Umständen durchgeführt wurde, die der Vermieter nicht zu vertreten hatte, es sei denn, die Modernisierungsmaßnahme erfüllt auch die Voraussetzungen des [§ 555b Nummer 1 oder Nummer 1a](#paragraf-555b) und wurde mittels Einbaus oder Aufstellung einer Heizungsanlage zum Zwecke der Inbetriebnahme in einem Gebäude durchgeführt.
+- **(5)** Umstände, die eine Härte nach Absatz 4 Satz 1 begründen, sind nur zu berücksichtigen, wenn sie nach [§ 555d Absatz 3 bis 5](#paragraf-555d) rechtzeitig mitgeteilt worden sind. Die Bestimmungen über die Ausschlussfrist nach Satz 1 sind nicht anzuwenden, wenn die tatsächliche Mieterhöhung die angekündigte um mehr als 10 Prozent übersteigt.
 - **(6)** Eine zum Nachteil des Mieters abweichende Vereinbarung ist unwirksam.
 - <small>(+++ § 559: Zur Anwendung vgl. § 578 Abs. 3 Satz 1 +++)<br/>(+++ § 559 Abs. 4: Zur Nichtanwendung vgl. § 559c Abs. 1 Satz 3 +++)</small>
 
@@ -4667,14 +4667,14 @@ generated_by: "pipeline/germany/convert.py"
 
 - **(1)** Die Mieterhöhung nach [§ 559](#paragraf-559) ist dem Mieter in Textform zu erklären. Die Erklärung ist nur wirksam, wenn in ihr die Erhöhung auf Grund der entstandenen Kosten berechnet und entsprechend den Voraussetzungen der §§ 559 und 559a erläutert wird. [§ 555c Absatz 3](#paragraf-555c) gilt entsprechend.
 - **(2)** Der Mieter schuldet die erhöhte Miete mit Beginn des dritten Monats nach dem Zugang der Erklärung. Die Frist verlängert sich um sechs Monate, wenn
-  - **1.** der Vermieter dem Mieter die Modernisierungsmaßnahme nicht nach den Vorschriften des [§ 555c Absatz 1](#paragraf-555c) und 3 bis 5 angekündigt hat oder
+  - **1.** der Vermieter dem Mieter die Modernisierungsmaßnahme nicht nach den Vorschriften des [§ 555c Absatz 1 und 3 bis 5](#paragraf-555c) angekündigt hat oder
   - **2.** die tatsächliche Mieterhöhung die angekündigte um mehr als 10 Prozent übersteigt.
 - **(3)** Eine zum Nachteil des Mieters abweichende Vereinbarung ist unwirksam.
 - <small>(+++ § 559b: Zur Anwendung vgl. § 578 Abs. 3 Satz 1 +++)</small>
 
 ###### § 559c Vereinfachtes Verfahren <span id="paragraf-559c" />
 
-- **(1)** Übersteigen die für die Modernisierungsmaßnahme geltend gemachten Kosten für die Wohnung vor Abzug der Pauschale nach Satz 2 10 000 Euro nicht, so kann der Vermieter die Mieterhöhung nach einem vereinfachten Verfahren berechnen. Als Kosten, die für Erhaltungsmaßnahmen erforderlich gewesen wären ([§ 559 Absatz 2](#paragraf-559)), werden pauschal 30 Prozent der nach Satz 1 geltend gemachten Kosten abgezogen. [§ 559 Absatz 4](#paragraf-559) und [§ 559a Absatz 2 Satz 1](#paragraf-559a) bis 3 finden keine Anwendung; dies gilt im Hinblick auf [§ 559 Absatz 4](#paragraf-559) nicht, wenn die Modernisierungsmaßnahme auch die Voraussetzungen des [§ 555b Nummer 1](#paragraf-555b) oder Nummer 1a erfüllt und mittels Einbaus oder Aufstellung einer Heizungsanlage zum Zwecke der Inbetriebnahme in einem Gebäude durchgeführt wurde.
+- **(1)** Übersteigen die für die Modernisierungsmaßnahme geltend gemachten Kosten für die Wohnung vor Abzug der Pauschale nach Satz 2 10 000 Euro nicht, so kann der Vermieter die Mieterhöhung nach einem vereinfachten Verfahren berechnen. Als Kosten, die für Erhaltungsmaßnahmen erforderlich gewesen wären ([§ 559 Absatz 2](#paragraf-559)), werden pauschal 30 Prozent der nach Satz 1 geltend gemachten Kosten abgezogen. [§ 559 Absatz 4](#paragraf-559) und [§ 559a Absatz 2 Satz 1 bis 3](#paragraf-559a) finden keine Anwendung; dies gilt im Hinblick auf [§ 559 Absatz 4](#paragraf-559) nicht, wenn die Modernisierungsmaßnahme auch die Voraussetzungen des [§ 555b Nummer 1 oder Nummer 1a](#paragraf-555b) erfüllt und mittels Einbaus oder Aufstellung einer Heizungsanlage zum Zwecke der Inbetriebnahme in einem Gebäude durchgeführt wurde.
 - **(2)** Hat der Vermieter die Miete in den letzten fünf Jahren bereits nach Absatz 1 oder nach [§ 559](#paragraf-559) oder [§ 559e](#paragraf-559e) erhöht, so mindern sich die Kosten, die nach Absatz 1 Satz 1 für die weitere Modernisierungsmaßnahme geltend gemacht werden können, um die Kosten, die in diesen früheren Verfahren für Modernisierungsmaßnahmen geltend gemacht wurden.
 - **(3)** [§ 559b](#paragraf-559b) gilt für das vereinfachte Verfahren entsprechend. Der Vermieter muss in der Mieterhöhungserklärung angeben, dass er die Mieterhöhung nach dem vereinfachten Verfahren berechnet hat.
 - **(4)** Hat der Vermieter eine Mieterhöhung im vereinfachten Verfahren geltend gemacht, so kann er innerhalb von fünf Jahren nach Zugang der Mieterhöhungserklärung beim Mieter keine Mieterhöhungen nach [§ 559](#paragraf-559) oder [§ 559e](#paragraf-559e) geltend machen. Dies gilt nicht,
@@ -4699,8 +4699,8 @@ generated_by: "pipeline/germany/convert.py"
 
 - **(1)** Hat der Vermieter Modernisierungsmaßnahmen nach [§ 555b Nummer 1a](#paragraf-555b) durchgeführt, welche die Voraussetzungen für Zuschüsse aus öffentlichen Haushalten dem Grunde nach erfüllen, und dabei Drittmittel nach [§ 559a](#paragraf-559a) in Anspruch genommen, so kann er die jährliche Miete um 10 Prozent der für die Wohnung aufgewendeten Kosten abzüglich der in Anspruch genommenen Drittmittel erhöhen. Wenn eine Förderung nicht erfolgt, obwohl die Voraussetzungen für eine Förderung dem Grunde nach erfüllt sind, kann der Vermieter die jährliche Miete nach Maßgabe des [§ 559](#paragraf-559) erhöhen.
 - **(2)** [§ 559 Absatz 2 Satz 1](#paragraf-559) ist mit der Maßgabe anwendbar, dass Kosten, die für Erhaltungsmaßnahmen erforderlich gewesen wären, pauschal in Höhe von 15 Prozent nicht zu den aufgewendeten Kosten gehören. Dies gilt nicht, soweit Kosten durch den Einbau einer Heizungsanlage im Sinne des [§ 43](./geg.md#paragraf-43) des Gebäudemodernisierungsgesetzes entstanden sind.
-- **(3)** [§ 559 Absatz 3a Satz 1](#paragraf-559) ist mit der Maßgabe anwendbar, dass sich im Hinblick auf eine Modernisierungsmaßnahme nach [§ 555b Nummer 1a](#paragraf-555b) die monatliche Miete um nicht mehr als 0,50 Euro je Quadratmeter Wohnfläche innerhalb von sechs Jahren erhöhen darf. Ist der Vermieter daneben zu Mieterhöhungen nach [§ 559 Absatz 1](#paragraf-559) berechtigt, so dürfen die in [§ 559 Absatz 3a Satz 1](#paragraf-559) und 2 genannten Grenzen nicht überschritten werden.
-- **(4)** [§ 559 Absatz 3](#paragraf-559), 4 und 5 sowie die §§ 559b bis 559d gelten entsprechend.
+- **(3)** [§ 559 Absatz 3a Satz 1](#paragraf-559) ist mit der Maßgabe anwendbar, dass sich im Hinblick auf eine Modernisierungsmaßnahme nach [§ 555b Nummer 1a](#paragraf-555b) die monatliche Miete um nicht mehr als 0,50 Euro je Quadratmeter Wohnfläche innerhalb von sechs Jahren erhöhen darf. Ist der Vermieter daneben zu Mieterhöhungen nach [§ 559 Absatz 1](#paragraf-559) berechtigt, so dürfen die in [§ 559 Absatz 3a Satz 1 und 2](#paragraf-559) genannten Grenzen nicht überschritten werden.
+- **(4)** [§ 559 Absatz 3, 4 und 5](#paragraf-559) sowie die §§ 559b bis 559d gelten entsprechend.
 - **(5)** Eine zum Nachteil des Mieters abweichende Vereinbarung ist unwirksam.
 
 ###### § 559f Mieterhöhung nach Einbau oder Aufstellung einer Wärmepumpe <span id="paragraf-559f" />
@@ -4984,19 +4984,19 @@ generated_by: "pipeline/germany/convert.py"
 - **(1)** Werden vermietete Wohnräume, an denen nach der Überlassung an den Mieter Wohnungseigentum begründet worden ist oder begründet werden soll, an einen Dritten verkauft, so ist der Mieter zum Vorkauf berechtigt. Dies gilt nicht, wenn der Vermieter die Wohnräume an einen Familienangehörigen oder an einen Angehörigen seines Haushalts verkauft. Soweit sich nicht aus den nachfolgenden Absätzen etwas anderes ergibt, finden auf das Vorkaufsrecht die Vorschriften über den Vorkauf Anwendung.
 - **(2)** Die Mitteilung des Verkäufers oder des Dritten über den Inhalt des Kaufvertrags ist mit einer Unterrichtung des Mieters über sein Vorkaufsrecht zu verbinden.
 - **(3)** Die Ausübung des Vorkaufsrechts erfolgt durch schriftliche Erklärung des Mieters gegenüber dem Verkäufer.
-- **(4)** Stirbt der Mieter, so geht das Vorkaufsrecht auf diejenigen über, die in das Mietverhältnis nach [§ 563 Abs. 1](#paragraf-563) oder 2 eintreten.
+- **(4)** Stirbt der Mieter, so geht das Vorkaufsrecht auf diejenigen über, die in das Mietverhältnis nach [§ 563 Abs. 1 oder 2](#paragraf-563) eintreten.
 - **(5)** Eine zum Nachteil des Mieters abweichende Vereinbarung ist unwirksam.
 - <small>(+++ § 577: Zur Anwendung vgl. § 578 Abs. 3 Satz 1 +++)</small>
 
 ###### § 577a Kündigungsbeschränkung bei Wohnungsumwandlung <span id="paragraf-577a" />
 
-- **(1)** Ist an vermieteten Wohnräumen nach der Überlassung an den Mieter Wohnungseigentum begründet und das Wohnungseigentum veräußert worden, so kann sich ein Erwerber auf berechtigte Interessen im Sinne des [§ 573 Abs. 2 Nr. 2](#paragraf-573) oder 3 erst nach Ablauf von drei Jahren seit der Veräußerung berufen.
+- **(1)** Ist an vermieteten Wohnräumen nach der Überlassung an den Mieter Wohnungseigentum begründet und das Wohnungseigentum veräußert worden, so kann sich ein Erwerber auf berechtigte Interessen im Sinne des [§ 573 Abs. 2 Nr. 2 oder 3](#paragraf-573) erst nach Ablauf von drei Jahren seit der Veräußerung berufen.
 - **(1a)** Die Kündigungsbeschränkung nach Absatz 1 gilt entsprechend, wenn vermieteter Wohnraum nach der Überlassung an den Mieter
   - **1.** an eine Personengesellschaft oder an mehrere Erwerber veräußert worden ist oder
   - **2.** zu Gunsten einer Personengesellschaft oder mehrerer Erwerber mit einem Recht belastet worden ist, durch dessen Ausübung dem Mieter der vertragsgemäße Gebrauch entzogen wird.
   - Satz 1 ist nicht anzuwenden, wenn die Gesellschafter oder Erwerber derselben Familie oder demselben Haushalt angehören oder vor Überlassung des Wohnraums an den Mieter Wohnungseigentum begründet worden ist.
 - **(2)** Die Frist nach Absatz 1 oder nach Absatz 1a beträgt bis zu zehn Jahre, wenn die ausreichende Versorgung der Bevölkerung mit Mietwohnungen zu angemessenen Bedingungen in einer Gemeinde oder einem Teil einer Gemeinde besonders gefährdet ist und diese Gebiete nach Satz 2 bestimmt sind. Die Landesregierungen werden ermächtigt, diese Gebiete und die Frist nach Satz 1 durch Rechtsverordnung für die Dauer von jeweils höchstens zehn Jahren zu bestimmen.
-- **(2a)** Wird nach einer Veräußerung oder Belastung im Sinne des Absatzes 1a Wohnungseigentum begründet, so beginnt die Frist, innerhalb der eine Kündigung nach [§ 573 Absatz 2 Nummer 2](#paragraf-573) oder 3 ausgeschlossen ist, bereits mit der Veräußerung oder Belastung nach Absatz 1a.
+- **(2a)** Wird nach einer Veräußerung oder Belastung im Sinne des Absatzes 1a Wohnungseigentum begründet, so beginnt die Frist, innerhalb der eine Kündigung nach [§ 573 Absatz 2 Nummer 2 oder 3](#paragraf-573) ausgeschlossen ist, bereits mit der Veräußerung oder Belastung nach Absatz 1a.
 - **(3)** Eine zum Nachteil des Mieters abweichende Vereinbarung ist unwirksam.
 - <small>(+++ § 577a: Zur Anwendung vgl. § 578 Abs. 3 Satz 1 +++)</small>
 
@@ -5018,9 +5018,9 @@ generated_by: "pipeline/germany/convert.py"
 
 - **(1)** Auf einen Verbrauchervertrag, bei dem der Unternehmer sich verpflichtet, dem Verbraucher digitale Produkte zu vermieten, sind die folgenden Vorschriften nicht anzuwenden:
   - **1.** [§ 535 Absatz 1 Satz 2](#paragraf-535) und die §§ 536 bis 536d über die Rechte bei Mängeln und
-  - **2.** [§ 543 Absatz 2 Satz 1 Nummer 1](#paragraf-543) und Absatz 4 über die Rechte bei unterbliebener Bereitstellung.
+  - **2.** [§ 543 Absatz 2 Satz 1 Nummer 1 und Absatz 4](#paragraf-543) über die Rechte bei unterbliebener Bereitstellung.
   - An die Stelle der nach Satz 1 nicht anzuwendenden Vorschriften treten die Vorschriften des Abschnitts 3 Titel 2a. Der Anwendungsausschluss nach Satz 1 Nummer 2 gilt nicht, wenn der Vertrag die Bereitstellung eines körperlichen Datenträgers zum Gegenstand hat, der ausschließlich als Träger digitaler Inhalte dient.
-- **(2)** Wenn der Verbraucher einen Verbrauchervertrag nach Absatz 1 wegen unterbliebener Bereitstellung ([§ 327c](#paragraf-327c)), Mangelhaftigkeit ([§ 327m](#paragraf-327m)) oder Änderung ([§ 327r Absatz 3](#paragraf-327r) und 4) des digitalen Produkts beendet, sind die §§ 546 bis 548 nicht anzuwenden. An die Stelle der nach Satz 1 nicht anzuwendenden Vorschriften treten die Vorschriften des Abschnitts 3 Titel 2a.
+- **(2)** Wenn der Verbraucher einen Verbrauchervertrag nach Absatz 1 wegen unterbliebener Bereitstellung ([§ 327c](#paragraf-327c)), Mangelhaftigkeit ([§ 327m](#paragraf-327m)) oder Änderung ([§ 327r Absatz 3 und 4](#paragraf-327r)) des digitalen Produkts beendet, sind die §§ 546 bis 548 nicht anzuwenden. An die Stelle der nach Satz 1 nicht anzuwendenden Vorschriften treten die Vorschriften des Abschnitts 3 Titel 2a.
 - **(3)** Für einen Verbrauchervertrag, bei dem der Unternehmer sich verpflichtet, dem Verbraucher eine Sache zu vermieten, die ein digitales Produkt enthält oder mit ihm verbunden ist, gelten die Anwendungsausschlüsse nach den Absätzen 1 und 2 entsprechend für diejenigen Bestandteile des Vertrags, die das digitale Produkt betreffen.
 - **(4)** Auf einen Vertrag zwischen Unternehmern, der der Bereitstellung digitaler Produkte gemäß eines Verbrauchervertrags nach Absatz 1 oder Absatz 3 dient, ist [§ 536a Absatz 2](#paragraf-536a) über den Anspruch des Unternehmers gegen den Vertriebspartner auf Ersatz von denjenigen Aufwendungen nicht anzuwenden, die er im Verhältnis zum Verbraucher nach [§ 327l](#paragraf-327l) zu tragen hatte. An die Stelle des nach Satz 1 nicht anzuwendenden [§ 536a Absatz 2](#paragraf-536a) treten die Vorschriften des Abschnitts 3 Titel 2a Untertitel 2.
 
@@ -5109,7 +5109,7 @@ generated_by: "pipeline/germany/convert.py"
 ###### § 586 Vertragstypische Pflichten beim Landpachtvertrag <span id="paragraf-586" />
 
 - **(1)** Der Verpächter hat die Pachtsache dem Pächter in einem zu der vertragsmäßigen Nutzung geeigneten Zustand zu überlassen und sie während der Pachtzeit in diesem Zustand zu erhalten. Der Pächter hat jedoch die gewöhnlichen Ausbesserungen der Pachtsache, insbesondere die der Wohn- und Wirtschaftsgebäude, der Wege, Gräben, Dränungen und Einfriedigungen, auf seine Kosten durchzuführen. Er ist zur ordnungsmäßigen Bewirtschaftung der Pachtsache verpflichtet.
-- **(2)** Für die Haftung des Verpächters für Sach- und Rechtsmängel der Pachtsache sowie für die Rechte und Pflichten des Pächters wegen solcher Mängel gelten die Vorschriften des [§ 536 Abs. 1](#paragraf-536) bis 3 und der §§ 536a bis 536d entsprechend.
+- **(2)** Für die Haftung des Verpächters für Sach- und Rechtsmängel der Pachtsache sowie für die Rechte und Pflichten des Pächters wegen solcher Mängel gelten die Vorschriften des [§ 536 Abs. 1 bis 3](#paragraf-536) und der §§ 536a bis 536d entsprechend.
 
 ###### § 586a Lasten der Pachtsache <span id="paragraf-586a" />
 
@@ -5118,7 +5118,7 @@ generated_by: "pipeline/germany/convert.py"
 ###### § 587 Fälligkeit der Pacht; Entrichtung der Pacht bei persönlicher Verhinderung des Pächters <span id="paragraf-587" />
 
 - **(1)** Die Pacht ist am Ende der Pachtzeit zu entrichten. Ist die Pacht nach Zeitabschnitten bemessen, so ist sie am ersten Werktag nach dem Ablauf der einzelnen Zeitabschnitte zu entrichten.
-- **(2)** Der Pächter wird von der Entrichtung der Pacht nicht dadurch befreit, dass er durch einen in seiner Person liegenden Grund an der Ausübung des ihm zustehenden Nutzungsrechts verhindert ist. [§ 537 Abs. 1 Satz 2](#paragraf-537) und Abs. 2 gilt entsprechend.
+- **(2)** Der Pächter wird von der Entrichtung der Pacht nicht dadurch befreit, dass er durch einen in seiner Person liegenden Grund an der Ausübung des ihm zustehenden Nutzungsrechts verhindert ist. [§ 537 Abs. 1 Satz 2 und Abs. 2](#paragraf-537) gilt entsprechend.
 
 ###### § 588 Maßnahmen zur Erhaltung oder Verbesserung <span id="paragraf-588" />
 
@@ -5305,7 +5305,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ##### § 606 Kurze Verjährung <span id="paragraf-606" />
 
-- Die Ersatzansprüche des Verleihers wegen Veränderungen oder Verschlechterungen der verliehenen Sache sowie die Ansprüche des Entleihers auf Ersatz von Verwendungen oder auf Gestattung der Wegnahme einer Einrichtung verjähren in sechs Monaten. Die Vorschriften des [§ 548 Abs. 1 Satz 2](#paragraf-548) und 3, Abs. 2 finden entsprechende Anwendung.
+- Die Ersatzansprüche des Verleihers wegen Veränderungen oder Verschlechterungen der verliehenen Sache sowie die Ansprüche des Entleihers auf Ersatz von Verwendungen oder auf Gestattung der Wegnahme einer Einrichtung verjähren in sechs Monaten. Die Vorschriften des [§ 548 Abs. 1 Satz 2 und 3, Abs. 2](#paragraf-548) finden entsprechende Anwendung.
 
 #### Titel 7 Sachdarlehensvertrag <span id="gliederung-020080070" />
 
@@ -5499,7 +5499,7 @@ generated_by: "pipeline/germany/convert.py"
 ###### § 630d Einwilligung <span id="paragraf-630d" />
 
 - **(1)** Vor Durchführung einer medizinischen Maßnahme, insbesondere eines Eingriffs in den Körper oder die Gesundheit, ist der Behandelnde verpflichtet, die Einwilligung des Patienten einzuholen. Ist der Patient einwilligungsunfähig, ist die Einwilligung eines hierzu Berechtigten einzuholen, soweit nicht eine Patientenverfügung nach [§ 1827 Absatz 1 Satz 1](#paragraf-1827) die Maßnahme gestattet oder untersagt. Weitergehende Anforderungen an die Einwilligung aus anderen Vorschriften bleiben unberührt. Kann eine Einwilligung für eine unaufschiebbare Maßnahme nicht rechtzeitig eingeholt werden, darf sie ohne Einwilligung durchgeführt werden, wenn sie dem mutmaßlichen Willen des Patienten entspricht.
-- **(2)** Die Wirksamkeit der Einwilligung setzt voraus, dass der Patient oder im Fall des Absatzes 1 Satz 2 der zur Einwilligung Berechtigte vor der Einwilligung nach Maßgabe von [§ 630e Absatz 1](#paragraf-630e) bis 4 aufgeklärt worden ist.
+- **(2)** Die Wirksamkeit der Einwilligung setzt voraus, dass der Patient oder im Fall des Absatzes 1 Satz 2 der zur Einwilligung Berechtigte vor der Einwilligung nach Maßgabe von [§ 630e Absatz 1 bis 4](#paragraf-630e) aufgeklärt worden ist.
 - **(3)** Die Einwilligung kann jederzeit und ohne Angabe von Gründen formlos widerrufen werden.
 
 ###### § 630e Aufklärungspflichten <span id="paragraf-630e" />
@@ -5531,7 +5531,7 @@ generated_by: "pipeline/germany/convert.py"
 
 - **(1)** Ein Fehler des Behandelnden wird vermutet, wenn sich ein allgemeines Behandlungsrisiko verwirklicht hat, das für den Behandelnden voll beherrschbar war und das zur Verletzung des Lebens, des Körpers oder der Gesundheit des Patienten geführt hat.
 - **(2)** Der Behandelnde hat zu beweisen, dass er eine Einwilligung gemäß [§ 630d](#paragraf-630d) eingeholt und entsprechend den Anforderungen des [§ 630e](#paragraf-630e) aufgeklärt hat. Genügt die Aufklärung nicht den Anforderungen des [§ 630e](#paragraf-630e), kann der Behandelnde sich darauf berufen, dass der Patient auch im Fall einer ordnungsgemäßen Aufklärung in die Maßnahme eingewilligt hätte.
-- **(3)** Hat der Behandelnde eine medizinisch gebotene wesentliche Maßnahme und ihr Ergebnis entgegen [§ 630f Absatz 1](#paragraf-630f) oder Absatz 2 nicht in der Behandlungsakte aufgezeichnet oder hat er die Behandlungsakte entgegen [§ 630f Absatz 3](#paragraf-630f) nicht aufbewahrt, wird vermutet, dass er diese Maßnahme nicht getroffen hat.
+- **(3)** Hat der Behandelnde eine medizinisch gebotene wesentliche Maßnahme und ihr Ergebnis entgegen [§ 630f Absatz 1 oder Absatz 2](#paragraf-630f) nicht in der Behandlungsakte aufgezeichnet oder hat er die Behandlungsakte entgegen [§ 630f Absatz 3](#paragraf-630f) nicht aufbewahrt, wird vermutet, dass er diese Maßnahme nicht getroffen hat.
 - **(4)** War ein Behandelnder für die von ihm vorgenommene Behandlung nicht befähigt, wird vermutet, dass die mangelnde Befähigung für den Eintritt der Verletzung des Lebens, des Körpers oder der Gesundheit ursächlich war.
 - **(5)** Liegt ein grober Behandlungsfehler vor und ist dieser grundsätzlich geeignet, eine Verletzung des Lebens, des Körpers oder der Gesundheit der tatsächlich eingetretenen Art herbeizuführen, wird vermutet, dass der Behandlungsfehler für diese Verletzung ursächlich war. Dies gilt auch dann, wenn es der Behandelnde unterlassen hat, einen medizinisch gebotenen Befund rechtzeitig zu erheben oder zu sichern, soweit der Befund mit hinreichender Wahrscheinlichkeit ein Ergebnis erbracht hätte, das Anlass zu weiteren Maßnahmen gegeben hätte, und wenn das Unterlassen solcher Maßnahmen grob fehlerhaft gewesen wäre.
 
@@ -5576,7 +5576,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ###### § 634a Verjährung der Mängelansprüche <span id="paragraf-634a" />
 
-- **(1)** Die in [§ 634 Nr. 1](#paragraf-634), 2 und 4 bezeichneten Ansprüche verjähren
+- **(1)** Die in [§ 634 Nr. 1, 2 und 4](#paragraf-634) bezeichneten Ansprüche verjähren
   - **1.** vorbehaltlich der Nummer 2 in zwei Jahren bei einem Werk, dessen Erfolg in der Herstellung, Wartung oder Veränderung einer Sache oder in der Erbringung von Planungs- oder Überwachungsleistungen hierfür besteht,
   - **2.** in fünf Jahren bei einem Bauwerk und einem Werk, dessen Erfolg in der Erbringung von Planungs- oder Überwachungsleistungen hierfür besteht, und
   - **3.** im Übrigen in der regelmäßigen Verjährungsfrist.
@@ -5589,7 +5589,7 @@ generated_by: "pipeline/germany/convert.py"
 
 - **(1)** Verlangt der Besteller Nacherfüllung, so kann der Unternehmer nach seiner Wahl den Mangel beseitigen oder ein neues Werk herstellen.
 - **(2)** Der Unternehmer hat die zum Zwecke der Nacherfüllung erforderlichen Aufwendungen, insbesondere Transport-, Wege-, Arbeits- und Materialkosten zu tragen.
-- **(3)** Der Unternehmer kann die Nacherfüllung unbeschadet des [§ 275 Abs. 2](#paragraf-275) und 3 verweigern, wenn sie nur mit unverhältnismäßigen Kosten möglich ist.
+- **(3)** Der Unternehmer kann die Nacherfüllung unbeschadet des [§ 275 Abs. 2 und 3](#paragraf-275) verweigern, wenn sie nur mit unverhältnismäßigen Kosten möglich ist.
 - **(4)** Stellt der Unternehmer ein neues Werk her, so kann er vom Besteller Rückgewähr des mangelhaften Werkes nach Maßgabe der §§ 346 bis 348 verlangen.
 
 ###### § 636 Besondere Bestimmungen für Rücktritt und Schadensersatz <span id="paragraf-636" />
@@ -5617,7 +5617,7 @@ generated_by: "pipeline/germany/convert.py"
 
 - **(1)** Der Besteller ist verpflichtet, das vertragsmäßig hergestellte Werk abzunehmen, sofern nicht nach der Beschaffenheit des Werkes die Abnahme ausgeschlossen ist. Wegen unwesentlicher Mängel kann die Abnahme nicht verweigert werden.
 - **(2)** Als abgenommen gilt ein Werk auch, wenn der Unternehmer dem Besteller nach Fertigstellung des Werks eine angemessene Frist zur Abnahme gesetzt hat und der Besteller die Abnahme nicht innerhalb dieser Frist unter Angabe mindestens eines Mangels verweigert hat. Ist der Besteller ein Verbraucher, so treten die Rechtsfolgen des Satzes 1 nur dann ein, wenn der Unternehmer den Besteller zusammen mit der Aufforderung zur Abnahme auf die Folgen einer nicht erklärten oder ohne Angabe von Mängeln verweigerten Abnahme hingewiesen hat; der Hinweis muss in Textform erfolgen.
-- **(3)** Nimmt der Besteller ein mangelhaftes Werk gemäß Absatz 1 Satz 1 ab, obschon er den Mangel kennt, so stehen ihm die in [§ 634 Nr. 1](#paragraf-634) bis 3 bezeichneten Rechte nur zu, wenn er sich seine Rechte wegen des Mangels bei der Abnahme vorbehält.
+- **(3)** Nimmt der Besteller ein mangelhaftes Werk gemäß Absatz 1 Satz 1 ab, obschon er den Mangel kennt, so stehen ihm die in [§ 634 Nr. 1 bis 3](#paragraf-634) bezeichneten Rechte nur zu, wenn er sich seine Rechte wegen des Mangels bei der Abnahme vorbehält.
 
 ###### § 641 Fälligkeit der Vergütung <span id="paragraf-641" />
 
@@ -5673,7 +5673,7 @@ generated_by: "pipeline/germany/convert.py"
 
 - **(1)** Beide Vertragsparteien können den Vertrag aus wichtigem Grund ohne Einhaltung einer Kündigungsfrist kündigen. Ein wichtiger Grund liegt vor, wenn dem kündigenden Teil unter Berücksichtigung aller Umstände des Einzelfalls und unter Abwägung der beiderseitigen Interessen die Fortsetzung des Vertragsverhältnisses bis zur Fertigstellung des Werks nicht zugemutet werden kann.
 - **(2)** Eine Teilkündigung ist möglich; sie muss sich auf einen abgrenzbaren Teil des geschuldeten Werks beziehen.
-- **(3)** [§ 314 Absatz 2](#paragraf-314) und 3 gilt entsprechend.
+- **(3)** [§ 314 Absatz 2 und 3](#paragraf-314) gilt entsprechend.
 - **(4)** Nach der Kündigung kann jede Vertragspartei von der anderen verlangen, dass sie an einer gemeinsamen Feststellung des Leistungsstandes mitwirkt. Verweigert eine Vertragspartei die Mitwirkung oder bleibt sie einem vereinbarten oder einem von der anderen Vertragspartei innerhalb einer angemessenen Frist bestimmten Termin zur Leistungsstandfeststellung fern, trifft sie die Beweislast für den Leistungsstand zum Zeitpunkt der Kündigung. Dies gilt nicht, wenn die Vertragspartei infolge eines Umstands fernbleibt, den sie nicht zu vertreten hat und den sie der anderen Vertragspartei unverzüglich mitgeteilt hat.
 - **(5)** Kündigt eine Vertragspartei aus wichtigem Grund, ist der Unternehmer nur berechtigt, die Vergütung zu verlangen, die auf den bis zur Kündigung erbrachten Teil des Werks entfällt.
 - **(6)** Die Berechtigung, Schadensersatz zu verlangen, wird durch die Kündigung nicht ausgeschlossen.
@@ -5690,7 +5690,7 @@ generated_by: "pipeline/germany/convert.py"
   - **1.** digitale Inhalte herzustellen,
   - **2.** einen Erfolg durch eine digitale Dienstleistung herbeizuführen oder
   - **3.** einen körperlichen Datenträger herzustellen, der ausschließlich als Träger digitaler Inhalte dient,
-  - sind die §§ 633 bis 639 über die Rechte bei Mängeln sowie [§ 640](#paragraf-640) über die Abnahme nicht anzuwenden. An die Stelle der nach Satz 1 nicht anzuwendenden Vorschriften treten die Vorschriften des Abschnitts 3 Titel 2a. Die §§ 641, 644 und 645 sind mit der Maßgabe anzuwenden, dass an die Stelle der Abnahme die Bereitstellung des digitalen Produkts ([§ 327b Absatz 3](#paragraf-327b) bis 5) tritt.
+  - sind die §§ 633 bis 639 über die Rechte bei Mängeln sowie [§ 640](#paragraf-640) über die Abnahme nicht anzuwenden. An die Stelle der nach Satz 1 nicht anzuwendenden Vorschriften treten die Vorschriften des Abschnitts 3 Titel 2a. Die §§ 641, 644 und 645 sind mit der Maßgabe anzuwenden, dass an die Stelle der Abnahme die Bereitstellung des digitalen Produkts ([§ 327b Absatz 3 bis 5](#paragraf-327b)) tritt.
 - **(3)** Abweichend von Absatz 1 Satz 1 und 2 sind auf einen Verbrauchervertrag, bei dem der Unternehmer sich verpflichtet, einen herzustellenden körperlichen Datenträger zu liefern, der ausschließlich als Träger digitaler Inhalte dient, [§ 433 Absatz 1 Satz 2](#paragraf-433), die §§ 434 bis 442, 475 Absatz 3 Satz 1 und Absatz 5 bis 7 sowie die §§ 476 und 477 über die Rechte bei Mängeln nicht anzuwenden. An die Stelle der nach Satz 1 nicht anzuwendenden Vorschriften treten die Vorschriften des Abschnitts 3 Titel 2a.
 - **(4)** Für einen Verbrauchervertrag, bei dem der Unternehmer sich verpflichtet, eine Sache herzustellen, die ein digitales Produkt enthält oder mit digitalen Produkten verbunden ist, gilt der Anwendungsausschluss nach Absatz 2 entsprechend für diejenigen Bestandteile des Vertrags, welche die digitalen Produkte betreffen. Für einen Verbrauchervertrag, bei dem der Unternehmer sich verpflichtet, eine herzustellende Sache zu liefern, die ein digitales Produkt enthält oder mit digitalen Produkten verbunden ist, gilt der Anwendungsausschluss nach Absatz 3 entsprechend für diejenigen Bestandteile des Vertrags, welche die digitalen Produkte betreffen.
 
@@ -5713,7 +5713,7 @@ generated_by: "pipeline/germany/convert.py"
 
 - **(1)** Die Höhe des Vergütungsanspruchs für den infolge einer Anordnung des Bestellers nach § 650b Absatz 2 vermehrten oder verminderten Aufwand ist nach den tatsächlich erforderlichen Kosten mit angemessenen Zuschlägen für allgemeine Geschäftskosten, Wagnis und Gewinn zu ermitteln. Umfasst die Leistungspflicht des Unternehmers auch die Planung des Bauwerks oder der Außenanlage, steht diesem im Fall des [§ 650b Absatz 1 Satz 1 Nummer 2](#paragraf-650b) kein Anspruch auf Vergütung für vermehrten Aufwand zu.
 - **(2)** Der Unternehmer kann zur Berechnung der Vergütung für den Nachtrag auf die Ansätze in einer vereinbarungsgemäß hinterlegten Urkalkulation zurückgreifen. Es wird vermutet, dass die auf Basis der Urkalkulation fortgeschriebene Vergütung der Vergütung nach Absatz 1 entspricht.
-- **(3)** Bei der Berechnung von vereinbarten oder gemäß [§ 632a](#paragraf-632a) geschuldeten Abschlagszahlungen kann der Unternehmer 80 Prozent einer in einem Angebot nach [§ 650b Absatz 1 Satz 2](#paragraf-650b) genannten Mehrvergütung ansetzen, wenn sich die Parteien nicht über die Höhe geeinigt haben oder keine anderslautende gerichtliche Entscheidung ergeht. Wählt der Unternehmer diesen Weg und ergeht keine anderslautende gerichtliche Entscheidung, wird die nach den Absätzen 1 und 2 geschuldete Mehrvergütung erst nach der Abnahme des Werks fällig. Zahlungen nach Satz 1, die die nach den Absätzen 1 und 2 geschuldete Mehrvergütung übersteigen, sind dem Besteller zurückzugewähren und ab ihrem Eingang beim Unternehmer zu verzinsen. [§ 288 Absatz 1 Satz 2](#paragraf-288), Absatz 2 und [§ 289 Satz 1](#paragraf-289) gelten entsprechend.
+- **(3)** Bei der Berechnung von vereinbarten oder gemäß [§ 632a](#paragraf-632a) geschuldeten Abschlagszahlungen kann der Unternehmer 80 Prozent einer in einem Angebot nach [§ 650b Absatz 1 Satz 2](#paragraf-650b) genannten Mehrvergütung ansetzen, wenn sich die Parteien nicht über die Höhe geeinigt haben oder keine anderslautende gerichtliche Entscheidung ergeht. Wählt der Unternehmer diesen Weg und ergeht keine anderslautende gerichtliche Entscheidung, wird die nach den Absätzen 1 und 2 geschuldete Mehrvergütung erst nach der Abnahme des Werks fällig. Zahlungen nach Satz 1, die die nach den Absätzen 1 und 2 geschuldete Mehrvergütung übersteigen, sind dem Besteller zurückzugewähren und ab ihrem Eingang beim Unternehmer zu verzinsen. [§ 288 Absatz 1 Satz 2, Absatz 2](#paragraf-288) und [§ 289 Satz 1](#paragraf-289) gelten entsprechend.
 
 ###### § 650d Einstweilige Verfügung <span id="paragraf-650d" />
 
@@ -5914,7 +5914,7 @@ generated_by: "pipeline/germany/convert.py"
   - **2.** seinen Rücktritt vom Vertrag erklärt.
   - Satz 2 gilt für andere Vertragsänderungen als Preiserhöhungen entsprechend, wenn der Reiseveranstalter die Pauschalreise aus einem nach Vertragsschluss eingetretenen Umstand nur unter erheblicher Änderung einer der wesentlichen Eigenschaften der Reiseleistungen (Artikel 250 § 3 Nummer 1 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche) oder nur unter Abweichung von besonderen Vorgaben des Reisenden, die Inhalt des Vertrags geworden sind, verschaffen kann. Das Angebot zu einer Preiserhöhung kann nicht später als 20 Tage vor Reisebeginn, das Angebot zu sonstigen Vertragsänderungen nicht nach Reisebeginn unterbreitet werden.
 - **(2)** Der Reiseveranstalter kann dem Reisenden in einem Angebot zu einer Preiserhöhung oder sonstigen Vertragsänderung nach Absatz 1 wahlweise auch die Teilnahme an einer anderen Pauschalreise (Ersatzreise) anbieten. Der Reiseveranstalter hat den Reisenden nach Maßgabe des Artikels 250 § 10 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche zu informieren. Nach dem Ablauf der vom Reiseveranstalter bestimmten Frist gilt das Angebot zur Preiserhöhung oder sonstigen Vertragsänderung als angenommen.
-- **(3)** Tritt der Reisende vom Vertrag zurück, findet [§ 651h Absatz 1 Satz 2](#paragraf-651h) und Absatz 5 entsprechende Anwendung; Ansprüche des Reisenden nach [§ 651i Absatz 3 Nummer 7](#paragraf-651i) bleiben unberührt. Nimmt er das Angebot zur Vertragsänderung oder zur Teilnahme an einer Ersatzreise an und ist die Pauschalreise im Vergleich zur ursprünglich geschuldeten nicht von mindestens gleichwertiger Beschaffenheit, gilt [§ 651m](#paragraf-651m) entsprechend; ist sie von gleichwertiger Beschaffenheit, aber für den Reiseveranstalter mit geringeren Kosten verbunden, ist im Hinblick auf den Unterschiedsbetrag [§ 651m Absatz 2](#paragraf-651m) entsprechend anzuwenden.
+- **(3)** Tritt der Reisende vom Vertrag zurück, findet [§ 651h Absatz 1 Satz 2 und Absatz 5](#paragraf-651h) entsprechende Anwendung; Ansprüche des Reisenden nach [§ 651i Absatz 3 Nummer 7](#paragraf-651i) bleiben unberührt. Nimmt er das Angebot zur Vertragsänderung oder zur Teilnahme an einer Ersatzreise an und ist die Pauschalreise im Vergleich zur ursprünglich geschuldeten nicht von mindestens gleichwertiger Beschaffenheit, gilt [§ 651m](#paragraf-651m) entsprechend; ist sie von gleichwertiger Beschaffenheit, aber für den Reiseveranstalter mit geringeren Kosten verbunden, ist im Hinblick auf den Unterschiedsbetrag [§ 651m Absatz 2](#paragraf-651m) entsprechend anzuwenden.
 
 ###### § 651h Rücktritt vor Reisebeginn <span id="paragraf-651h" />
 
@@ -5960,7 +5960,7 @@ generated_by: "pipeline/germany/convert.py"
   - **1.** unmöglich ist oder
   - **2.** unter Berücksichtigung des Ausmaßes des Reisemangels und des Werts der betroffenen Reiseleistung mit unverhältnismäßigen Kosten verbunden ist.
 - **(2)** Leistet der Reiseveranstalter vorbehaltlich der Ausnahmen des Absatzes 1 Satz 2 nicht innerhalb einer vom Reisenden bestimmten angemessenen Frist Abhilfe, kann der Reisende selbst Abhilfe schaffen und Ersatz der erforderlichen Aufwendungen verlangen. Der Bestimmung einer Frist bedarf es nicht, wenn die Abhilfe vom Reiseveranstalter verweigert wird oder wenn sofortige Abhilfe notwendig ist.
-- **(3)** Kann der Reiseveranstalter die Beseitigung des Reisemangels nach Absatz 1 Satz 2 verweigern und betrifft der Reisemangel einen erheblichen Teil der Reiseleistungen, hat der Reiseveranstalter Abhilfe durch angemessene Ersatzleistungen anzubieten. Haben die Ersatzleistungen zur Folge, dass die Pauschalreise im Vergleich zur ursprünglich geschuldeten nicht von mindestens gleichwertiger Beschaffenheit ist, hat der Reiseveranstalter dem Reisenden eine angemessene Herabsetzung des Reisepreises zu gewähren; die Angemessenheit richtet sich nach [§ 651m Absatz 1 Satz 2](#paragraf-651m). Sind die Ersatzleistungen nicht mit den im Vertrag vereinbarten Leistungen vergleichbar oder ist die vom Reiseveranstalter angebotene Herabsetzung des Reisepreises nicht angemessen, kann der Reisende die Ersatzleistungen ablehnen. In diesem Fall oder wenn der Reiseveranstalter außerstande ist, Ersatzleistungen anzubieten, ist [§ 651l Absatz 2](#paragraf-651l) und 3 mit der Maßgabe anzuwenden, dass es auf eine Kündigung des Reisenden nicht ankommt.
+- **(3)** Kann der Reiseveranstalter die Beseitigung des Reisemangels nach Absatz 1 Satz 2 verweigern und betrifft der Reisemangel einen erheblichen Teil der Reiseleistungen, hat der Reiseveranstalter Abhilfe durch angemessene Ersatzleistungen anzubieten. Haben die Ersatzleistungen zur Folge, dass die Pauschalreise im Vergleich zur ursprünglich geschuldeten nicht von mindestens gleichwertiger Beschaffenheit ist, hat der Reiseveranstalter dem Reisenden eine angemessene Herabsetzung des Reisepreises zu gewähren; die Angemessenheit richtet sich nach [§ 651m Absatz 1 Satz 2](#paragraf-651m). Sind die Ersatzleistungen nicht mit den im Vertrag vereinbarten Leistungen vergleichbar oder ist die vom Reiseveranstalter angebotene Herabsetzung des Reisepreises nicht angemessen, kann der Reisende die Ersatzleistungen ablehnen. In diesem Fall oder wenn der Reiseveranstalter außerstande ist, Ersatzleistungen anzubieten, ist [§ 651l Absatz 2 und 3](#paragraf-651l) mit der Maßgabe anzuwenden, dass es auf eine Kündigung des Reisenden nicht ankommt.
 - **(4)** Ist die Beförderung des Reisenden an den Ort der Abreise oder an einen anderen Ort, auf den sich die Parteien geeinigt haben (Rückbeförderung), vom Vertrag umfasst und aufgrund unvermeidbarer, außergewöhnlicher Umstände nicht möglich, hat der Reiseveranstalter die Kosten für eine notwendige Beherbergung des Reisenden für einen höchstens drei Nächte umfassenden Zeitraum zu tragen, und zwar möglichst in einer Unterkunft, die der im Vertrag vereinbarten gleichwertig ist.
 - **(5)** Der Reiseveranstalter kann sich auf die Begrenzung des Zeitraums auf höchstens drei Nächte gemäß Absatz 4 in folgenden Fällen nicht berufen:
   - **1.** der Leistungserbringer hat nach unmittelbar anwendbaren Regelungen der Europäischen Union dem Reisenden die Beherbergung für einen längeren Zeitraum anzubieten oder die Kosten hierfür zu tragen,
@@ -5973,7 +5973,7 @@ generated_by: "pipeline/germany/convert.py"
 ###### § 651l Kündigung <span id="paragraf-651l" />
 
 - **(1)** Wird die Pauschalreise durch den Reisemangel erheblich beeinträchtigt, kann der Reisende den Vertrag kündigen. Die Kündigung ist erst zulässig, wenn der Reiseveranstalter eine ihm vom Reisenden bestimmte angemessene Frist hat verstreichen lassen, ohne Abhilfe zu leisten; [§ 651k Absatz 2 Satz 2](#paragraf-651k) gilt entsprechend.
-- **(2)** Wird der Vertrag gekündigt, so behält der Reiseveranstalter hinsichtlich der erbrachten und nach Absatz 3 zur Beendigung der Pauschalreise noch zu erbringenden Reiseleistungen den Anspruch auf den vereinbarten Reisepreis; Ansprüche des Reisenden nach [§ 651i Absatz 3 Nummer 6](#paragraf-651i) und 7 bleiben unberührt. Hinsichtlich der nicht mehr zu erbringenden Reiseleistungen entfällt der Anspruch des Reiseveranstalters auf den vereinbarten Reisepreis; insoweit bereits geleistete Zahlungen sind dem Reisenden vom Reiseveranstalter zu erstatten.
+- **(2)** Wird der Vertrag gekündigt, so behält der Reiseveranstalter hinsichtlich der erbrachten und nach Absatz 3 zur Beendigung der Pauschalreise noch zu erbringenden Reiseleistungen den Anspruch auf den vereinbarten Reisepreis; Ansprüche des Reisenden nach [§ 651i Absatz 3 Nummer 6 und 7](#paragraf-651i) bleiben unberührt. Hinsichtlich der nicht mehr zu erbringenden Reiseleistungen entfällt der Anspruch des Reiseveranstalters auf den vereinbarten Reisepreis; insoweit bereits geleistete Zahlungen sind dem Reisenden vom Reiseveranstalter zu erstatten.
 - **(3)** Der Reiseveranstalter ist verpflichtet, die infolge der Aufhebung des Vertrags notwendigen Maßnahmen zu treffen, insbesondere, falls der Vertrag die Beförderung des Reisenden umfasste, unverzüglich für dessen Rückbeförderung zu sorgen; das hierfür eingesetzte Beförderungsmittel muss dem im Vertrag vereinbarten gleichwertig sein. Die Mehrkosten für die Rückbeförderung fallen dem Reiseveranstalter zur Last.
 
 ###### § 651m Minderung <span id="paragraf-651m" />
@@ -6044,11 +6044,11 @@ generated_by: "pipeline/germany/convert.py"
 
 ###### § 651u Gastschulaufenthalte <span id="paragraf-651u" />
 
-- **(1)** Für einen Vertrag, der einen mindestens drei Monate andauernden und mit dem geregelten Besuch einer Schule verbundenen Aufenthalt des Gastschülers bei einer Gastfamilie in einem anderen Staat (Aufnahmeland) zum Gegenstand hat, gelten [§ 651a Absatz 1](#paragraf-651a), 2 und 5, die §§ 651b, 651d Absatz 1 bis 4 und die §§ 651e bis 651t entsprechend sowie die nachfolgenden Absätze. Für einen Vertrag, der einen kürzeren Gastschulaufenthalt (Satz 1) oder einen mit der geregelten Durchführung eines Praktikums verbundenen Aufenthalt bei einer Gastfamilie im Aufnahmeland zum Gegenstand hat, gelten diese Vorschriften nur, wenn dies vereinbart ist.
+- **(1)** Für einen Vertrag, der einen mindestens drei Monate andauernden und mit dem geregelten Besuch einer Schule verbundenen Aufenthalt des Gastschülers bei einer Gastfamilie in einem anderen Staat (Aufnahmeland) zum Gegenstand hat, gelten [§ 651a Absatz 1, 2 und 5](#paragraf-651a), die §§ 651b, 651d Absatz 1 bis 4 und die §§ 651e bis 651t entsprechend sowie die nachfolgenden Absätze. Für einen Vertrag, der einen kürzeren Gastschulaufenthalt (Satz 1) oder einen mit der geregelten Durchführung eines Praktikums verbundenen Aufenthalt bei einer Gastfamilie im Aufnahmeland zum Gegenstand hat, gelten diese Vorschriften nur, wenn dies vereinbart ist.
 - **(2)** Der Anbieter des Gastschulaufenthalts ist als Reiseveranstalter bei Mitwirkung des Gastschülers verpflichtet,
   - **1.** für eine nach den Verhältnissen des Aufnahmelands angemessene Unterkunft, Beaufsichtigung und Betreuung des Gastschülers in einer Gastfamilie zu sorgen und
   - **2.** die Voraussetzungen für einen geregelten Schulbesuch des Gastschülers im Aufnahmeland zu schaffen.
-- **(3)** Tritt der Reisende vor Reisebeginn vom Vertrag zurück, findet [§ 651h Absatz 1 Satz 3](#paragraf-651h), Absatz 2 nur Anwendung, wenn der Reiseveranstalter den Reisenden auf den Aufenthalt angemessen vorbereitet und spätestens zwei Wochen vor Antritt der Reise jedenfalls über Folgendes informiert hat:
+- **(3)** Tritt der Reisende vor Reisebeginn vom Vertrag zurück, findet [§ 651h Absatz 1 Satz 3, Absatz 2](#paragraf-651h) nur Anwendung, wenn der Reiseveranstalter den Reisenden auf den Aufenthalt angemessen vorbereitet und spätestens zwei Wochen vor Antritt der Reise jedenfalls über Folgendes informiert hat:
   - **1.** Name und Anschrift der für den Gastschüler nach Ankunft bestimmten Gastfamilie und
   - **2.** Name und Erreichbarkeit eines Ansprechpartners im Aufnahmeland, bei dem auch Abhilfe verlangt werden kann.
 - **(4)** Der Reisende kann den Vertrag bis zur Beendigung der Reise jederzeit kündigen. Kündigt der Reisende, ist der Reiseveranstalter berechtigt, den vereinbarten Reisepreis abzüglich der ersparten Aufwendungen zu verlangen. Der Reiseveranstalter ist verpflichtet, die infolge der Kündigung notwendigen Maßnahmen zu treffen, insbesondere, falls der Vertrag die Beförderung des Gastschülers umfasste, für dessen Rückbeförderung zu sorgen. Die Mehrkosten fallen dem Reisenden zur Last. Die vorstehenden Sätze gelten nicht, wenn der Reisende nach [§ 651l](#paragraf-651l) kündigen kann.
@@ -6067,12 +6067,12 @@ generated_by: "pipeline/germany/convert.py"
     - **a)** getrennt bezahlt oder
     - **b)** sich bezüglich jeder Leistung getrennt zur Zahlung verpflichtet oder
   - **2.** dem Reisenden, mit dem er einen Vertrag über eine Reiseleistung geschlossen hat oder dem er einen solchen Vertrag vermittelt hat, in gezielter Weise mindestens einen Vertrag mit einem anderen Unternehmer über eine andere Art von Reiseleistung vermittelt und der weitere Vertrag spätestens 24 Stunden nach der Bestätigung des Vertragsschlusses über die erste Reiseleistung geschlossen wird.
-  - Eine Vermittlung in gezielter Weise im Sinne des Satzes 1 Nummer 2 liegt insbesondere dann nicht vor, wenn der Unternehmer den Reisenden lediglich mit einem anderen Unternehmer in Kontakt bringt. Im Übrigen findet auf Satz 1 [§ 651a Absatz 4 Satz 1 Nummer 1](#paragraf-651a), Satz 2 und Absatz 5 Nummer 1 und 3 entsprechende Anwendung. [§ 651a Absatz 5 Nummer 2](#paragraf-651a) ist unabhängig von der Höhe des Reisepreises entsprechend anzuwenden.
+  - Eine Vermittlung in gezielter Weise im Sinne des Satzes 1 Nummer 2 liegt insbesondere dann nicht vor, wenn der Unternehmer den Reisenden lediglich mit einem anderen Unternehmer in Kontakt bringt. Im Übrigen findet auf Satz 1 [§ 651a Absatz 4 Satz 1 Nummer 1, Satz 2 und Absatz 5 Nummer 1 und 3](#paragraf-651a) entsprechende Anwendung. [§ 651a Absatz 5 Nummer 2](#paragraf-651a) ist unabhängig von der Höhe des Reisepreises entsprechend anzuwenden.
 - **(2)** Der Vermittler verbundener Reiseleistungen ist verpflichtet, den Reisenden nach Maßgabe des Artikels 251 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche zu informieren.
 - **(3)** Nimmt der Vermittler verbundener Reiseleistungen Zahlungen des Reisenden auf Vergütungen für Reiseleistungen entgegen, hat er sicherzustellen, dass diese dem Reisenden erstattet werden, soweit Reiseleistungen von dem Vermittler verbundener Reiseleistungen selbst zu erbringen sind oder Entgeltforderungen anderer Unternehmer im Sinne des Absatzes 1 Satz 1 noch zu erfüllen sind und im Fall der Zahlungsunfähigkeit des Vermittlers verbundener Reiseleistungen
   - **1.** Reiseleistungen ausfallen oder
   - **2.** der Reisende im Hinblick auf erbrachte Reiseleistungen Zahlungsaufforderungen nicht befriedigter anderer Unternehmer im Sinne des Absatzes 1 Satz 1 nachkommt.
-  - Hat sich der Vermittler verbundener Reiseleistungen selbst zur Beförderung des Reisenden verpflichtet, hat er zudem die vereinbarte Rückbeförderung und die Beherbergung bis zum Zeitpunkt der Rückbeförderung sicherzustellen. Der Zahlungsunfähigkeit stehen die Eröffnung des Insolvenzverfahrens über das Vermögen des Vermittlers verbundener Reiseleistungen und die Abweisung eines Eröffnungsantrags mangels Masse gleich. [§ 651r Absatz 2](#paragraf-651r) bis 4 sowie die §§ 651s und 651t sind entsprechend anzuwenden.
+  - Hat sich der Vermittler verbundener Reiseleistungen selbst zur Beförderung des Reisenden verpflichtet, hat er zudem die vereinbarte Rückbeförderung und die Beherbergung bis zum Zeitpunkt der Rückbeförderung sicherzustellen. Der Zahlungsunfähigkeit stehen die Eröffnung des Insolvenzverfahrens über das Vermögen des Vermittlers verbundener Reiseleistungen und die Abweisung eines Eröffnungsantrags mangels Masse gleich. [§ 651r Absatz 2 bis 4](#paragraf-651r) sowie die §§ 651s und 651t sind entsprechend anzuwenden.
 - **(4)** Erfüllt der Vermittler verbundener Reiseleistungen seine Pflichten aus den Absätzen 2 und 3 nicht, finden auf das Rechtsverhältnis zwischen ihm und dem Reisenden [§ 312 Absatz 6 Satz 2](#paragraf-312) sowie die §§ 651e, 651h bis 651q und 651v Absatz 4 entsprechende Anwendung.
 - **(5)** Kommen infolge der Vermittlung nach Absatz 1 ein oder mehrere Verträge über Reiseleistungen mit dem Reisenden zustande, hat der jeweilige andere Unternehmer den Vermittler verbundener Reiseleistungen über den Umstand des Vertragsschlusses zu unterrichten. Die Pflicht nach Satz 1 besteht nicht, wenn der Vermittler verbundener Reiseleistungen den Vertrag als Vertreter des anderen Unternehmers geschlossen hat.
 
@@ -6116,8 +6116,8 @@ generated_by: "pipeline/germany/convert.py"
   - **1.** gegen eine vom Verbraucher oder einem Dritten zu leistende Vergütung einen Verbraucherdarlehensvertrag oder eine Finanzierungshilfe nach [§ 506](#paragraf-506) zu vermitteln,
   - **2.** die Gelegenheit zum Abschluss eines Vertrags nach Nummer 1 nachzuweisen oder
   - **3.** auf andere Weise beim Abschluss eines Vertrags nach Nummer 1 behilflich zu sein,
-  - gelten vorbehaltlich des Satzes 2 die folgenden Vorschriften dieses Untertitels. Bei Finanzierungshilfen nach [§ 506](#paragraf-506), die den Ausnahmen des [§ 491 Absatz 2 Satz 2 Nummer 1](#paragraf-491) bis 3 und Absatz 3 Satz 2 entsprechen, gelten die Vorschriften dieses Untertitels nicht.
-- **(2)** Der Darlehensvermittler ist verpflichtet, den Verbraucher nach Maßgabe des Artikels 247 § 13 Absatz 2 und § 13b Absatz 1 und des Artikels 247a § 2 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche zu informieren. Der Darlehensvermittler ist gegenüber dem Verbraucher zusätzlich wie ein Darlehensgeber gemäß [§ 491a](#paragraf-491a) verpflichtet. Satz 2 gilt hinsichtlich [§ 491a Absatz 1](#paragraf-491a) und 2 nicht für Warenlieferanten oder Dienstleistungserbringer, die in lediglich untergeordneter Funktion als Darlehensvermittler von Allgemein-Verbraucherdarlehen oder von entsprechenden Finanzierungshilfen tätig werden, etwa indem sie als Nebenleistung den Abschluss eines verbundenen Verbraucherdarlehensvertrags vermitteln.
+  - gelten vorbehaltlich des Satzes 2 die folgenden Vorschriften dieses Untertitels. Bei Finanzierungshilfen nach [§ 506](#paragraf-506), die den Ausnahmen des [§ 491 Absatz 2 Satz 2 Nummer 1 bis 3 und Absatz 3 Satz 2](#paragraf-491) entsprechen, gelten die Vorschriften dieses Untertitels nicht.
+- **(2)** Der Darlehensvermittler ist verpflichtet, den Verbraucher nach Maßgabe des Artikels 247 § 13 Absatz 2 und § 13b Absatz 1 und des Artikels 247a § 2 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche zu informieren. Der Darlehensvermittler ist gegenüber dem Verbraucher zusätzlich wie ein Darlehensgeber gemäß [§ 491a](#paragraf-491a) verpflichtet. Satz 2 gilt hinsichtlich [§ 491a Absatz 1 und 2](#paragraf-491a) nicht für Warenlieferanten oder Dienstleistungserbringer, die in lediglich untergeordneter Funktion als Darlehensvermittler von Allgemein-Verbraucherdarlehen oder von entsprechenden Finanzierungshilfen tätig werden, etwa indem sie als Nebenleistung den Abschluss eines verbundenen Verbraucherdarlehensvertrags vermitteln.
 - **(3)** Bietet der Darlehensvermittler im Zusammenhang mit der Vermittlung eines Verbraucherdarlehensvertrags oder einer entsprechenden Finanzierungshilfe nach [§ 506](#paragraf-506) Beratungsleistungen gemäß [§ 511 Absatz 1](#paragraf-511) an, so gilt [§ 511](#paragraf-511) entsprechend. [§ 511 Absatz 2 Satz 2](#paragraf-511) gilt bei der Vermittlung eines Immobiliar-Verbraucherdarlehensvertrages oder einer entsprechenden Finanzierungshilfe entsprechend mit der Maßgabe, dass der Darlehensvermittler eine ausreichende Zahl von am Markt verfügbaren Darlehensverträgen zu prüfen hat. Ist der Darlehensvermittler nur im Namen und unter der unbeschränkten und vorbehaltlosen Verantwortung nur eines Darlehensgebers oder einer begrenzten Zahl von Darlehensgebern tätig, die am Markt keine Mehrheit darstellt, so braucht der Darlehensvermittler abweichend von Satz 2 nur Darlehensverträge aus der Produktpalette dieser Darlehensgeber zu berücksichtigen.
 
 ###### § 655b Textform bei einem Vertrag mit einem Verbraucher <span id="paragraf-655b" />
@@ -6163,7 +6163,7 @@ generated_by: "pipeline/germany/convert.py"
 ###### § 656d Vereinbarungen über die Maklerkosten <span id="paragraf-656d" />
 
 - **(1)** Hat nur eine Partei des Kaufvertrags über eine Wohnung oder ein Einfamilienhaus einen Maklervertrag abgeschlossen, ist eine Vereinbarung, die die andere Partei zur Zahlung oder Erstattung von Maklerlohn verpflichtet, nur wirksam, wenn die Partei, die den Maklervertrag abgeschlossen hat, zur Zahlung des Maklerlohns mindestens in gleicher Höhe verpflichtet bleibt. Der Anspruch gegen die andere Partei wird erst fällig, wenn die Partei, die den Maklervertrag abgeschlossen hat, ihrer Verpflichtung zur Zahlung des Maklerlohns nachgekommen ist und sie oder der Makler einen Nachweis hierüber erbringt.
-- **(2)** [§ 656c Absatz 1 Satz 3](#paragraf-656c) und 4 gilt entsprechend.
+- **(2)** [§ 656c Absatz 1 Satz 3 und 4](#paragraf-656c) gilt entsprechend.
 
 #### Titel 11 Auslobung <span id="gliederung-020080110" />
 
@@ -6311,11 +6311,11 @@ generated_by: "pipeline/germany/convert.py"
 ###### § 675e Abweichende Vereinbarungen <span id="paragraf-675e" />
 
 - **(1)** Soweit nichts anderes bestimmt ist, darf von den Vorschriften dieses Untertitels nicht zum Nachteil des Zahlungsdienstnutzers abgewichen werden.
-- **(2)** In den Fällen des [§ 675d Absatz 6 Satz 1 Nummer 1](#paragraf-675d) und 2
-  - **1.** sind [§ 675s Absatz 1](#paragraf-675s), [§ 675t Absatz 2](#paragraf-675t), [§ 675x Absatz 1](#paragraf-675x), [§ 675y Absatz 1](#paragraf-675y) bis 4 sowie [§ 675z Satz 3](#paragraf-675z) nicht anzuwenden;
+- **(2)** In den Fällen des [§ 675d Absatz 6 Satz 1 Nummer 1 und 2](#paragraf-675d)
+  - **1.** sind [§ 675s Absatz 1](#paragraf-675s), [§ 675t Absatz 2](#paragraf-675t), [§ 675x Absatz 1](#paragraf-675x), [§ 675y Absatz 1 bis 4](#paragraf-675y) sowie [§ 675z Satz 3](#paragraf-675z) nicht anzuwenden;
   - **2.** darf im Übrigen zum Nachteil des Zahlungsdienstnutzers von den Vorschriften dieses Untertitels abgewichen werden.
-- **(3)** Für Zahlungsvorgänge, die nicht in Euro erfolgen, können der Zahlungsdienstnutzer und sein Zahlungsdienstleister vereinbaren, dass [§ 675t Abs. 1 Satz 3](#paragraf-675t) und Abs. 2 ganz oder teilweise nicht anzuwenden ist.
-- **(4)** Handelt es sich bei dem Zahlungsdienstnutzer nicht um einen Verbraucher, so können die Parteien vereinbaren, dass [§ 675d Absatz 1](#paragraf-675d) bis 5, [§ 675f Absatz 5 Satz 2](#paragraf-675f), die §§ 675g, 675h, 675j Absatz 2, die §§ 675p sowie 675v bis 676 ganz oder teilweise nicht anzuwenden sind; sie können auch andere als die in [§ 676b Absatz 2](#paragraf-676b) und 4 vorgesehenen Fristen vereinbaren.
+- **(3)** Für Zahlungsvorgänge, die nicht in Euro erfolgen, können der Zahlungsdienstnutzer und sein Zahlungsdienstleister vereinbaren, dass [§ 675t Abs. 1 Satz 3 und Abs. 2](#paragraf-675t) ganz oder teilweise nicht anzuwenden ist.
+- **(4)** Handelt es sich bei dem Zahlungsdienstnutzer nicht um einen Verbraucher, so können die Parteien vereinbaren, dass [§ 675d Absatz 1 bis 5](#paragraf-675d), [§ 675f Absatz 5 Satz 2](#paragraf-675f), die §§ 675g, 675h, 675j Absatz 2, die §§ 675p sowie 675v bis 676 ganz oder teilweise nicht anzuwenden sind; sie können auch andere als die in [§ 676b Absatz 2 und 4](#paragraf-676b) vorgesehenen Fristen vereinbaren.
 
 ###### Kapitel 2 Zahlungsdienstevertrag <span id="gliederung-020080120030020" />
 
@@ -6351,7 +6351,7 @@ generated_by: "pipeline/germany/convert.py"
   - In den Fällen der Nummern 2 und 3 erhöht sich die Betragsgrenze auf 200 Euro, wenn das Kleinbetragsinstrument nur für inländische Zahlungsvorgänge genutzt werden kann.
 - **(2)** Im Fall des Absatzes 1 können die Parteien vereinbaren, dass
   - **1.** der Zahlungsdienstleister Änderungen der Vertragsbedingungen nicht in der in [§ 675g Abs. 1](#paragraf-675g) vorgesehenen Form anbieten muss,
-  - **2.** [§ 675l Absatz 1 Satz 2](#paragraf-675l), [§ 675m Absatz 1 Satz 1 Nummer 3](#paragraf-675m) und 5 sowie Satz 2 und [§ 675v Absatz 5](#paragraf-675v) nicht anzuwenden sind, wenn das Kleinbetragsinstrument nicht gesperrt oder eine weitere Nutzung nicht verhindert werden kann,
+  - **2.** [§ 675l Absatz 1 Satz 2](#paragraf-675l), [§ 675m Absatz 1 Satz 1 Nummer 3 und 5 sowie Satz 2](#paragraf-675m) und [§ 675v Absatz 5](#paragraf-675v) nicht anzuwenden sind, wenn das Kleinbetragsinstrument nicht gesperrt oder eine weitere Nutzung nicht verhindert werden kann,
   - **3.** die §§ 675u, 675v Absatz 1 bis 3 und 5, die §§ 675w und 676 nicht anzuwenden sind, wenn die Nutzung des Kleinbetragsinstruments keinem Zahlungsdienstnutzer zugeordnet werden kann oder der Zahlungsdienstleister aus anderen Gründen, die in dem Kleinbetragsinstrument selbst angelegt sind, nicht nachweisen kann, dass ein Zahlungsvorgang autorisiert war,
   - **4.** der Zahlungsdienstleister abweichend von [§ 675o Abs. 1](#paragraf-675o) nicht verpflichtet ist, den Zahlungsdienstnutzer von einer Ablehnung des Zahlungsauftrags zu unterrichten, wenn die Nichtausführung aus dem Zusammenhang hervorgeht,
   - **5.** der Zahler abweichend von [§ 675p](#paragraf-675p) den Zahlungsauftrag nach dessen Übermittlung oder nachdem er dem Zahlungsempfänger seine Zustimmung zum Zahlungsauftrag erteilt hat, nicht widerrufen kann, oder
@@ -6434,7 +6434,7 @@ generated_by: "pipeline/germany/convert.py"
 
 - **(1)** Der Zahlungsdienstleister des Zahlers ist verpflichtet sicherzustellen, dass der Zahlungsbetrag spätestens am Ende des auf den Zugangszeitpunkt des Zahlungsauftrags folgenden Geschäftstags beim Zahlungsdienstleister des Zahlungsempfängers eingeht. Für Zahlungsvorgänge innerhalb des Europäischen Wirtschaftsraums, die nicht in Euro erfolgen, können ein Zahler und sein Zahlungsdienstleister eine Frist von maximal vier Geschäftstagen vereinbaren. Für in Papierform ausgelöste Zahlungsvorgänge können die Fristen nach Satz 1 um einen weiteren Geschäftstag verlängert werden.
 - **(2)** Bei einem vom oder über den Zahlungsempfänger ausgelösten Zahlungsvorgang ist der Zahlungsdienstleister des Zahlungsempfängers verpflichtet, den Zahlungsauftrag dem Zahlungsdienstleister des Zahlers innerhalb der zwischen dem Zahlungsempfänger und seinem Zahlungsdienstleister vereinbarten Fristen zu übermitteln. Im Fall einer Lastschrift ist der Zahlungsauftrag so rechtzeitig zu übermitteln, dass die Verrechnung an dem vom Zahlungsempfänger mitgeteilten Fälligkeitstag ermöglicht wird.
-- **(3)** Wenn einer der Fälle des [§ 675d Absatz 6 Satz 1 Nummer 1](#paragraf-675d) vorliegt, ist [§ 675s Absatz 1 Satz 1](#paragraf-675s) und 3 auf die innerhalb des Europäischen Wirtschaftsraums getätigten Bestandteile des Zahlungsvorgangs nicht anzuwenden. Wenn ein Fall des [§ 675d Absatz 6 Satz 1 Nummer 1 Buchstabe a](#paragraf-675d) vorliegt,
+- **(3)** Wenn einer der Fälle des [§ 675d Absatz 6 Satz 1 Nummer 1](#paragraf-675d) vorliegt, ist [§ 675s Absatz 1 Satz 1 und 3](#paragraf-675s) auf die innerhalb des Europäischen Wirtschaftsraums getätigten Bestandteile des Zahlungsvorgangs nicht anzuwenden. Wenn ein Fall des [§ 675d Absatz 6 Satz 1 Nummer 1 Buchstabe a](#paragraf-675d) vorliegt,
   - **1.** ist auch [§ 675s Absatz 1 Satz 2](#paragraf-675s) auf die innerhalb des Europäischen Wirtschaftsraums getätigten Bestandteile des Zahlungsvorgangs nicht anzuwenden und
   - **2.** kann von [§ 675s Absatz 2](#paragraf-675s) für die innerhalb des Europäischen Wirtschaftsraums getätigten Bestandteile des Zahlungsvorgangs abgewichen werden.
 
@@ -6498,7 +6498,7 @@ generated_by: "pipeline/germany/convert.py"
 - **(5)** Der Zahlungsdienstleister ist verpflichtet, innerhalb von zehn Geschäftstagen nach Zugang eines Erstattungsverlangens entweder den vollständigen Betrag des Zahlungsvorgangs zu erstatten oder dem Zahler die Gründe für die Ablehnung der Erstattung mitzuteilen. Im Fall der Ablehnung hat der Zahlungsdienstleister auf die Beschwerdemöglichkeiten gemäß den §§ 60 bis 62 des Zahlungsdiensteaufsichtsgesetzes und auf die Möglichkeit, eine Schlichtungsstelle gemäß § 14 des Unterlassungsklagengesetzes anzurufen, hinzuweisen. Das Recht des Zahlungsdienstleisters, eine innerhalb der Frist nach Absatz 4 geltend gemachte Erstattung abzulehnen, erstreckt sich nicht auf den Fall nach Absatz 2.
 - **(6)** Wenn ein Fall des [§ 675d Absatz 6 Satz 1 Nummer 1 Buchstabe b](#paragraf-675d) vorliegt,
   - **1.** ist [§ 675x Absatz 1](#paragraf-675x) auf die innerhalb des Europäischen Wirtschaftsraums getätigten Bestandteile des Zahlungsvorgangs nicht anzuwenden und
-  - **2.** kann von [§ 675x Absatz 2](#paragraf-675x) bis 5 für die innerhalb des Europäischen Wirtschaftsraums getätigten Bestandteile des Zahlungsvorgangs abgewichen werden.
+  - **2.** kann von [§ 675x Absatz 2 bis 5](#paragraf-675x) für die innerhalb des Europäischen Wirtschaftsraums getätigten Bestandteile des Zahlungsvorgangs abgewichen werden.
 
 ###### § 675y Haftung der Zahlungsdienstleister bei nicht erfolgter, fehlerhafter oder verspäteter Ausführung eines Zahlungsauftrags; Nachforschungspflicht <span id="paragraf-675y" />
 
@@ -6509,7 +6509,7 @@ generated_by: "pipeline/germany/convert.py"
 - **(5)** Ansprüche des Zahlungsdienstnutzers gegen seinen Zahlungsdienstleister nach Absatz 1 Satz 1 und 2 sowie Absatz 2 Satz 2 bestehen nicht, soweit der Zahlungsauftrag in Übereinstimmung mit der vom Zahlungsdienstnutzer angegebenen fehlerhaften Kundenkennung ausgeführt wurde. In diesem Fall kann der Zahler von seinem Zahlungsdienstleister jedoch verlangen, dass dieser sich im Rahmen seiner Möglichkeiten darum bemüht, den Zahlungsbetrag wiederzuerlangen. Der Zahlungsdienstleister des Zahlungsempfängers ist verpflichtet, dem Zahlungsdienstleister des Zahlers alle für die Wiedererlangung des Zahlungsbetrags erforderlichen Informationen mitzuteilen. Ist die Wiedererlangung des Zahlungsbetrags nach den Sätzen 2 und 3 nicht möglich, so ist der Zahlungsdienstleister des Zahlers verpflichtet, dem Zahler auf schriftlichen Antrag alle verfügbaren Informationen mitzuteilen, damit der Zahler einen Anspruch auf Erstattung des Zahlungsbetrags geltend machen kann. Der Zahlungsdienstleister kann mit dem Zahlungsdienstnutzer im Zahlungsdiensterahmenvertrag ein Entgelt für Tätigkeiten nach den Sätzen 2 bis 4 vereinbaren.
 - **(6)** Ein Zahlungsdienstnutzer kann von seinem Zahlungsdienstleister über die Ansprüche nach den Absätzen 1 und 2 hinaus die Erstattung der Entgelte und Zinsen verlangen, die der Zahlungsdienstleister ihm im Zusammenhang mit der nicht erfolgten oder fehlerhaften Ausführung des Zahlungsvorgangs in Rechnung gestellt oder mit denen er dessen Zahlungskonto belastet hat.
 - **(7)** Wurde ein Zahlungsauftrag nicht oder fehlerhaft ausgeführt, hat der Zahlungsdienstleister desjenigen Zahlungsdienstnutzers, der einen Zahlungsvorgang ausgelöst hat oder über den ein Zahlungsvorgang ausgelöst wurde, auf Verlangen seines Zahlungsdienstnutzers den Zahlungsvorgang nachzuvollziehen und seinen Zahlungsdienstnutzer über das Ergebnis zu unterrichten.
-- **(8)** Wenn ein Fall des [§ 675d Absatz 6 Satz 1 Nummer 1 Buchstabe b](#paragraf-675d) vorliegt, ist [§ 675y Absatz 1](#paragraf-675y) bis 4 auf die innerhalb des Europäischen Wirtschaftsraums getätigten Bestandteile des Zahlungsvorgangs nicht anzuwenden.
+- **(8)** Wenn ein Fall des [§ 675d Absatz 6 Satz 1 Nummer 1 Buchstabe b](#paragraf-675d) vorliegt, ist [§ 675y Absatz 1 bis 4](#paragraf-675y) auf die innerhalb des Europäischen Wirtschaftsraums getätigten Bestandteile des Zahlungsvorgangs nicht anzuwenden.
 
 ###### § 675z Sonstige Ansprüche bei nicht erfolgter, fehlerhafter oder verspäteter Ausführung eines Zahlungsauftrags oder bei einem nicht autorisierten Zahlungsvorgang <span id="paragraf-675z" />
 
@@ -6716,7 +6716,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ###### § 707a Inhalt und Wirkungen der Eintragung im Gesellschaftsregister <span id="paragraf-707a" />
 
-- **(1)** Die Eintragung im Gesellschaftsregister hat die in [§ 707 Absatz 2 Nummer 1](#paragraf-707) bis 3 genannten Angaben zu enthalten. Eine Gesellschaft soll als Gesellschafter nur eingetragen werden, wenn sie im Gesellschaftsregister eingetragen ist.
+- **(1)** Die Eintragung im Gesellschaftsregister hat die in [§ 707 Absatz 2 Nummer 1 bis 3](#paragraf-707) genannten Angaben zu enthalten. Eine Gesellschaft soll als Gesellschafter nur eingetragen werden, wenn sie im Gesellschaftsregister eingetragen ist.
 - **(2)** Mit der Eintragung ist die Gesellschaft verpflichtet, als Namenszusatz die Bezeichnungen „eingetragene Gesellschaft bürgerlichen Rechts“ oder „eGbR“ zu führen. Wenn in einer eingetragenen Gesellschaft keine natürliche Person als Gesellschafter haftet, muss der Name eine Bezeichnung enthalten, welche die Haftungsbeschränkung kennzeichnet.
 - **(3)** Die Eintragung bewirkt, dass [§ 15](./hgb.md#paragraf-15) des Handelsgesetzbuchs mit der Maßgabe entsprechend anzuwenden ist, dass das Fehlen der Kaufmannseigenschaft nicht an der Publizität des Gesellschaftsregisters teilnimmt. Die Eintragung lässt die Pflicht, die Gesellschaft zur Eintragung in das Handelsregister anzumelden ([§ 106 Absatz 1](./hgb.md#paragraf-106) des Handelsgesetzbuchs), unberührt.
 - **(4)** Nach Eintragung der Gesellschaft findet die Löschung der Gesellschaft nur nach den allgemeinen Vorschriften statt.
@@ -6802,7 +6802,7 @@ generated_by: "pipeline/germany/convert.py"
 - **(3)** Die Geschäftsführung steht allen Gesellschaftern in der Art zu, dass sie nur gemeinsam zu handeln berechtigt sind, es sei denn, dass mit dem Aufschub eines Geschäfts Gefahr für die Gesellschaft oder das Gesellschaftsvermögen verbunden ist. Dies gilt im Zweifel entsprechend, wenn nach dem Gesellschaftsvertrag die Geschäftsführung mehreren Gesellschaftern zusteht.
 - **(4)** Steht nach dem Gesellschaftsvertrag die Geschäftsführung allen oder mehreren Gesellschaftern in der Art zu, dass jeder allein zu handeln berechtigt ist, kann jeder andere geschäftsführungsbefugte Gesellschafter der Vornahme des Geschäfts widersprechen. Im Fall des Widerspruchs muss das Geschäft unterbleiben.
 - **(5)** Die Befugnis zur Geschäftsführung kann einem Gesellschafter durch Beschluss der anderen Gesellschafter ganz oder teilweise entzogen werden, wenn ein wichtiger Grund vorliegt. Ein wichtiger Grund ist insbesondere eine grobe Pflichtverletzung des Gesellschafters oder die Unfähigkeit des Gesellschafters zur ordnungsgemäßen Geschäftsführung.
-- **(6)** Der Gesellschafter kann seinerseits die Geschäftsführung ganz oder teilweise kündigen, wenn ein wichtiger Grund vorliegt. [§ 671 Absatz 2](#paragraf-671) und 3 ist entsprechend anzuwenden.
+- **(6)** Der Gesellschafter kann seinerseits die Geschäftsführung ganz oder teilweise kündigen, wenn ein wichtiger Grund vorliegt. [§ 671 Absatz 2 und 3](#paragraf-671) ist entsprechend anzuwenden.
 - <small>(+++ § 715: Zur Anwendung vgl. § 740 +++)</small>
 
 ###### § 715a Notgeschäftsführungsbefugnis <span id="paragraf-715a" />
@@ -6925,10 +6925,10 @@ generated_by: "pipeline/germany/convert.py"
 ###### § 728b Nachhaftung des ausgeschiedenen Gesellschafters <span id="paragraf-728b" />
 
 - **(1)** Scheidet ein Gesellschafter aus der Gesellschaft aus, so haftet er für deren bis dahin begründete Verbindlichkeiten, wenn sie vor Ablauf von fünf Jahren nach seinem Ausscheiden fällig sind und
-  - **1.** daraus Ansprüche gegen ihn in einer in [§ 197 Absatz 1 Nummer 3](#paragraf-197) bis 5 bezeichneten Art festgestellt sind oder
+  - **1.** daraus Ansprüche gegen ihn in einer in [§ 197 Absatz 1 Nummer 3 bis 5](#paragraf-197) bezeichneten Art festgestellt sind oder
   - **2.** eine gerichtliche oder behördliche Vollstreckungshandlung vorgenommen oder beantragt wird; bei öffentlich-rechtlichen Verbindlichkeiten genügt der Erlass eines Verwaltungsakts.
   - Ist die Verbindlichkeit auf Schadensersatz gerichtet, haftet der ausgeschiedene Gesellschafter nach Satz 1 nur, wenn auch die zum Schadensersatz führende Verletzung vertraglicher oder gesetzlicher Pflichten vor dem Ausscheiden des Gesellschafters eingetreten ist. Die Frist beginnt, sobald der Gläubiger von dem Ausscheiden des Gesellschafters Kenntnis erlangt hat oder das Ausscheiden des Gesellschafters im Gesellschaftsregister eingetragen worden ist. Die §§ 204, 206, 210, 211 und 212 Absatz 2 und 3 sind entsprechend anzuwenden.
-- **(2)** Einer Feststellung in einer in [§ 197 Absatz 1 Nummer 3](#paragraf-197) bis 5 bezeichneten Art bedarf es nicht, soweit der Gesellschafter den Anspruch schriftlich anerkannt hat.
+- **(2)** Einer Feststellung in einer in [§ 197 Absatz 1 Nummer 3 bis 5](#paragraf-197) bezeichneten Art bedarf es nicht, soweit der Gesellschafter den Anspruch schriftlich anerkannt hat.
 - <small>(+++ § 728b: Zur Anwendung vgl. § 712a +++)</small>
 
 ###### Kapitel 5 Auflösung der Gesellschaft <span id="gliederung-020080160020050" />
@@ -6965,7 +6965,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ###### § 733 Anmeldung der Auflösung <span id="paragraf-733" />
 
-- **(1)** Ist die Gesellschaft im Gesellschaftsregister eingetragen, ist ihre Auflösung von sämtlichen Gesellschaftern zur Eintragung in das Gesellschaftsregister anzumelden. Dies gilt nicht in den Fällen der Eröffnung oder der Ablehnung der Eröffnung des Insolvenzverfahrens über das Vermögen der Gesellschaft ([§ 729 Absatz 1 Nummer 2](#paragraf-729) und Absatz 3 Satz 1 Nummer 1); dann hat das Gericht die Auflösung und ihren Grund von Amts wegen einzutragen. Im Fall der Löschung der Gesellschaft ([§ 729 Absatz 3 Satz 1 Nummer 2](#paragraf-729)) entfällt die Eintragung der Auflösung.
+- **(1)** Ist die Gesellschaft im Gesellschaftsregister eingetragen, ist ihre Auflösung von sämtlichen Gesellschaftern zur Eintragung in das Gesellschaftsregister anzumelden. Dies gilt nicht in den Fällen der Eröffnung oder der Ablehnung der Eröffnung des Insolvenzverfahrens über das Vermögen der Gesellschaft ([§ 729 Absatz 1 Nummer 2 und Absatz 3 Satz 1 Nummer 1](#paragraf-729)); dann hat das Gericht die Auflösung und ihren Grund von Amts wegen einzutragen. Im Fall der Löschung der Gesellschaft ([§ 729 Absatz 3 Satz 1 Nummer 2](#paragraf-729)) entfällt die Eintragung der Auflösung.
 - **(2)** Ist aufgrund einer Vereinbarung im Gesellschaftsvertrag die Gesellschaft durch den Tod eines Gesellschafters aufgelöst, kann die Anmeldung der Auflösung der Gesellschaft ohne Mitwirkung der Erben erfolgen, sofern einer solchen Mitwirkung besondere Hindernisse entgegenstehen.
 
 ###### § 734 Fortsetzung der Gesellschaft <span id="paragraf-734" />
@@ -7013,7 +7013,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ###### § 736d Rechtstellung der Liquidatoren <span id="paragraf-736d" />
 
-- **(1)** Die Liquidatoren haben, auch wenn sie vom Gericht berufen sind, den Weisungen Folge zu leisten, welche die Beteiligten in Bezug auf die Geschäftsführung beschließen. Hat nach dem Gesellschaftsvertrag die Mehrheit der Stimmen zu entscheiden, bedarf der Beschluss der Zustimmung der Beteiligten nach [§ 736a Absatz 2 Nummer 2](#paragraf-736a) und 4.
+- **(1)** Die Liquidatoren haben, auch wenn sie vom Gericht berufen sind, den Weisungen Folge zu leisten, welche die Beteiligten in Bezug auf die Geschäftsführung beschließen. Hat nach dem Gesellschaftsvertrag die Mehrheit der Stimmen zu entscheiden, bedarf der Beschluss der Zustimmung der Beteiligten nach [§ 736a Absatz 2 Nummer 2 und 4](#paragraf-736a).
 - **(2)** Die Liquidatoren haben die laufenden Geschäfte zu beendigen, die Forderungen der Gesellschaft einzuziehen und das übrige Vermögen in Geld umzusetzen. Zur Beendigung der laufenden Geschäfte können die Liquidatoren auch neue Geschäfte eingehen.
 - **(3)** Ist die Gesellschaft im Gesellschaftsregister eingetragen, haben die Liquidatoren bei Abgabe ihrer Unterschrift dem Namen der Gesellschaft einen Liquidationszusatz beizufügen.
 - **(4)** Aus dem Vermögen der Gesellschaft sind zunächst die Gläubiger der Gesellschaft zu befriedigen. Ist eine Verbindlichkeit noch nicht fällig oder ist sie streitig, ist das zur Berichtigung der Verbindlichkeit Erforderliche zurückzubehalten.
@@ -7058,11 +7058,11 @@ generated_by: "pipeline/germany/convert.py"
 ###### § 740b Auseinandersetzung <span id="paragraf-740b" />
 
 - **(1)** Nach der Beendigung der nicht rechtsfähigen Gesellschaft findet die Auseinandersetzung unter den Gesellschaftern statt.
-- **(2)** Auf die Auseinandersetzung sind [§ 736d Absatz 2](#paragraf-736d), 4, 5 und 6 und [§ 737](#paragraf-737) entsprechend anzuwenden.
+- **(2)** Auf die Auseinandersetzung sind [§ 736d Absatz 2, 4, 5 und 6](#paragraf-736d) und [§ 737](#paragraf-737) entsprechend anzuwenden.
 
 ###### § 740c Ausscheiden eines Gesellschafters <span id="paragraf-740c" />
 
-- **(1)** Ist im Gesellschaftsvertrag vereinbart, dass abweichend von den in [§ 740a Absatz 1 Nummer 3](#paragraf-740a) bis 6 genannten Beendigungsgründen die Gesellschaft fortbestehen soll, so tritt mangels abweichender Vereinbarung an die Stelle der Beendigung der Gesellschaft das Ausscheiden des Gesellschafters, in dessen Person der Ausscheidensgrund eintritt.
+- **(1)** Ist im Gesellschaftsvertrag vereinbart, dass abweichend von den in [§ 740a Absatz 1 Nummer 3 bis 6](#paragraf-740a) genannten Beendigungsgründen die Gesellschaft fortbestehen soll, so tritt mangels abweichender Vereinbarung an die Stelle der Beendigung der Gesellschaft das Ausscheiden des Gesellschafters, in dessen Person der Ausscheidensgrund eintritt.
 - **(2)** Auf das Ausscheiden eines Gesellschafters sind die §§ 727, 728 und 728a entsprechend anzuwenden.
 
 #### Titel 17 Gemeinschaft <span id="gliederung-020080170" />
@@ -7138,7 +7138,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ##### § 756 Berichtigung einer Teilhaberschuld <span id="paragraf-756" />
 
-- Hat ein Teilhaber gegen einen anderen Teilhaber eine Forderung, die sich auf die Gemeinschaft gründet, so kann er bei der Aufhebung der Gemeinschaft die Berichtigung seiner Forderung aus dem auf den Schuldner entfallenden Teil des gemeinschaftlichen Gegenstands verlangen. Die Vorschrift des [§ 755 Abs. 2](#paragraf-755), 3 findet Anwendung.
+- Hat ein Teilhaber gegen einen anderen Teilhaber eine Forderung, die sich auf die Gemeinschaft gründet, so kann er bei der Aufhebung der Gemeinschaft die Berichtigung seiner Forderung aus dem auf den Schuldner entfallenden Teil des gemeinschaftlichen Gegenstands verlangen. Die Vorschrift des [§ 755 Abs. 2, 3](#paragraf-755) findet Anwendung.
 
 ##### § 757 Gewährleistung bei Zuteilung an einen Teilhaber <span id="paragraf-757" />
 
@@ -7580,7 +7580,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ##### § 845 Ersatzansprüche wegen entgangener Dienste <span id="paragraf-845" />
 
-- Im Falle der Tötung, der Verletzung des Körpers oder der Gesundheit sowie im Falle der Freiheitsentziehung hat der Ersatzpflichtige, wenn der Verletzte kraft Gesetzes einem Dritten zur Leistung von Diensten in dessen Hauswesen oder Gewerbe verpflichtet war, dem Dritten für die entgehenden Dienste durch Entrichtung einer Geldrente Ersatz zu leisten. Die Vorschrift des [§ 843 Abs. 2](#paragraf-843) bis 4 findet entsprechende Anwendung.
+- Im Falle der Tötung, der Verletzung des Körpers oder der Gesundheit sowie im Falle der Freiheitsentziehung hat der Ersatzpflichtige, wenn der Verletzte kraft Gesetzes einem Dritten zur Leistung von Diensten in dessen Hauswesen oder Gewerbe verpflichtet war, dem Dritten für die entgehenden Dienste durch Entrichtung einer Geldrente Ersatz zu leisten. Die Vorschrift des [§ 843 Abs. 2 bis 4](#paragraf-843) findet entsprechende Anwendung.
 
 ##### § 846 Mitverschulden des Verletzten <span id="paragraf-846" />
 
@@ -8053,7 +8053,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ###### § 941 Unterbrechung durch Vollstreckungshandlung <span id="paragraf-941" />
 
-- Die Ersitzung wird durch Vornahme oder Beantragung einer gerichtlichen oder behördlichen Vollstreckungshandlung unterbrochen. [§ 212 Abs. 2](#paragraf-212) und 3 gilt entsprechend.
+- Die Ersitzung wird durch Vornahme oder Beantragung einer gerichtlichen oder behördlichen Vollstreckungshandlung unterbrochen. [§ 212 Abs. 2 und 3](#paragraf-212) gilt entsprechend.
 
 ###### § 942 Wirkung der Unterbrechung <span id="paragraf-942" />
 
@@ -8226,7 +8226,7 @@ generated_by: "pipeline/germany/convert.py"
 ###### § 978 Fund in öffentlicher Behörde oder Verkehrsanstalt <span id="paragraf-978" />
 
 - **(1)** Wer eine Sache in den Geschäftsräumen oder den Beförderungsmitteln einer öffentlichen Behörde oder einer dem öffentlichen Verkehr dienenden Verkehrsanstalt findet und an sich nimmt, hat die Sache unverzüglich an die Behörde oder die Verkehrsanstalt oder an einen ihrer Angestellten abzuliefern. Die Vorschriften der §§ 965 bis 967 und 969 bis 977 finden keine Anwendung.
-- **(2)** Ist die Sache nicht weniger als 50 Euro wert, so kann der Finder von dem Empfangsberechtigten einen Finderlohn verlangen. Der Finderlohn besteht in der Hälfte des Betrags, der sich bei Anwendung des [§ 971 Abs. 1 Satz 2](#paragraf-971), 3 ergeben würde. Der Anspruch ist ausgeschlossen, wenn der Finder Bediensteter der Behörde oder der Verkehrsanstalt ist oder der Finder die Ablieferungspflicht verletzt. Die für die Ansprüche des Besitzers gegen den Eigentümer wegen Verwendungen geltende Vorschrift des [§ 1001](#paragraf-1001) findet auf den Finderlohnanspruch entsprechende Anwendung. Besteht ein Anspruch auf Finderlohn, so hat die Behörde oder die Verkehrsanstalt dem Finder die Herausgabe der Sache an einen Empfangsberechtigten anzuzeigen.
+- **(2)** Ist die Sache nicht weniger als 50 Euro wert, so kann der Finder von dem Empfangsberechtigten einen Finderlohn verlangen. Der Finderlohn besteht in der Hälfte des Betrags, der sich bei Anwendung des [§ 971 Abs. 1 Satz 2, 3](#paragraf-971) ergeben würde. Der Anspruch ist ausgeschlossen, wenn der Finder Bediensteter der Behörde oder der Verkehrsanstalt ist oder der Finder die Ablieferungspflicht verletzt. Die für die Ansprüche des Besitzers gegen den Eigentümer wegen Verwendungen geltende Vorschrift des [§ 1001](#paragraf-1001) findet auf den Finderlohnanspruch entsprechende Anwendung. Besteht ein Anspruch auf Finderlohn, so hat die Behörde oder die Verkehrsanstalt dem Finder die Herausgabe der Sache an einen Empfangsberechtigten anzuzeigen.
 - **(3)** Fällt der Versteigerungserlös oder gefundenes Geld an den nach [§ 981 Abs. 1](#paragraf-981) Berechtigten, so besteht ein Anspruch auf Finderlohn nach Absatz 2 Satz 1 bis 3 gegen diesen. Der Anspruch erlischt mit dem Ablauf von drei Jahren nach seiner Entstehung gegen den in Satz 1 bezeichneten Berechtigten.
 
 ###### § 979 Verwertung; Verordnungsermächtigung <span id="paragraf-979" />
@@ -8573,7 +8573,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ###### § 1057 Verjährung der Ersatzansprüche <span id="paragraf-1057" />
 
-- Die Ersatzansprüche des Eigentümers wegen Veränderungen oder Verschlechterungen der Sache sowie die Ansprüche des Nießbrauchers auf Ersatz von Verwendungen oder auf Gestattung der Wegnahme einer Einrichtung verjähren in sechs Monaten. Die Vorschrift des [§ 548 Abs. 1 Satz 2](#paragraf-548) und 3, Abs. 2 findet entsprechende Anwendung.
+- Die Ersatzansprüche des Eigentümers wegen Veränderungen oder Verschlechterungen der Sache sowie die Ansprüche des Nießbrauchers auf Ersatz von Verwendungen oder auf Gestattung der Wegnahme einer Einrichtung verjähren in sechs Monaten. Die Vorschrift des [§ 548 Abs. 1 Satz 2 und 3, Abs. 2](#paragraf-548) findet entsprechende Anwendung.
 
 ###### § 1058 Besteller als Eigentümer <span id="paragraf-1058" />
 
@@ -8937,7 +8937,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ##### § 1126 Erstreckung auf wiederkehrende Leistungen <span id="paragraf-1126" />
 
-- Ist mit dem Eigentum an dem Grundstück ein Recht auf wiederkehrende Leistungen verbunden, so erstreckt sich die Hypothek auf die Ansprüche auf diese Leistungen. Die Vorschriften des [§ 1123 Abs. 2 Satz 1](#paragraf-1123), des [§ 1124 Abs. 1](#paragraf-1124), 3 und des [§ 1125](#paragraf-1125) finden entsprechende Anwendung. Eine vor der Beschlagnahme erfolgte Verfügung über den Anspruch auf eine Leistung, die erst drei Monate nach der Beschlagnahme fällig wird, ist dem Hypothekengläubiger gegenüber unwirksam.
+- Ist mit dem Eigentum an dem Grundstück ein Recht auf wiederkehrende Leistungen verbunden, so erstreckt sich die Hypothek auf die Ansprüche auf diese Leistungen. Die Vorschriften des [§ 1123 Abs. 2 Satz 1](#paragraf-1123), des [§ 1124 Abs. 1, 3](#paragraf-1124) und des [§ 1125](#paragraf-1125) finden entsprechende Anwendung. Eine vor der Beschlagnahme erfolgte Verfügung über den Anspruch auf eine Leistung, die erst drei Monate nach der Beschlagnahme fällig wird, ist dem Hypothekengläubiger gegenüber unwirksam.
 
 ##### § 1127 Erstreckung auf die Versicherungsforderung <span id="paragraf-1127" />
 
@@ -8952,7 +8952,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ##### § 1129 Sonstige Schadensversicherung <span id="paragraf-1129" />
 
-- Ist ein anderer Gegenstand als ein Gebäude versichert, so bestimmt sich die Haftung der Forderung gegen den Versicherer nach den Vorschriften des [§ 1123 Abs. 2 Satz 1](#paragraf-1123) und des [§ 1124 Abs. 1](#paragraf-1124), 3.
+- Ist ein anderer Gegenstand als ein Gebäude versichert, so bestimmt sich die Haftung der Forderung gegen den Versicherer nach den Vorschriften des [§ 1123 Abs. 2 Satz 1](#paragraf-1123) und des [§ 1124 Abs. 1, 3](#paragraf-1124).
 
 ##### § 1130 Wiederherstellungsklausel <span id="paragraf-1130" />
 
@@ -9193,7 +9193,7 @@ generated_by: "pipeline/germany/convert.py"
 ##### § 1179b Löschungsanspruch bei eigenem Recht <span id="paragraf-1179b" />
 
 - **(1)** Wer als Gläubiger einer Hypothek im Grundbuch eingetragen oder nach Maßgabe des § 1155 als Gläubiger ausgewiesen ist, kann von dem Eigentümer die Löschung dieser Hypothek verlangen, wenn sie im Zeitpunkt ihrer Eintragung mit dem Eigentum in einer Person vereinigt ist oder eine solche Vereinigung später eintritt.
-- **(2)** [§ 1179a Abs. 1 Satz 2](#paragraf-1179a), 3, Abs. 2, 5 ist entsprechend anzuwenden.
+- **(2)** [§ 1179a Abs. 1 Satz 2, 3, Abs. 2, 5](#paragraf-1179a) ist entsprechend anzuwenden.
 
 ##### § 1180 Auswechslung der Forderung <span id="paragraf-1180" />
 
@@ -9426,7 +9426,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ##### § 1226 Verjährung der Ersatzansprüche <span id="paragraf-1226" />
 
-- Die Ersatzansprüche des Verpfänders wegen Veränderungen oder Verschlechterungen des Pfandes sowie die Ansprüche des Pfandgläubigers auf Ersatz von Verwendungen oder auf Gestattung der Wegnahme einer Einrichtung verjähren in sechs Monaten. Die Vorschrift des [§ 548 Abs. 1 Satz 2](#paragraf-548) und 3, Abs. 2 findet entsprechende Anwendung.
+- Die Ersatzansprüche des Verpfänders wegen Veränderungen oder Verschlechterungen des Pfandes sowie die Ansprüche des Pfandgläubigers auf Ersatz von Verwendungen oder auf Gestattung der Wegnahme einer Einrichtung verjähren in sechs Monaten. Die Vorschrift des [§ 548 Abs. 1 Satz 2 und 3, Abs. 2](#paragraf-548) findet entsprechende Anwendung.
 
 ##### § 1227 Schutz des Pfandrechts <span id="paragraf-1227" />
 
@@ -9470,7 +9470,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ##### § 1236 Durchführung der Versteigerung <span id="paragraf-1236" />
 
-- Für die Durchführung der Versteigerung ist [§ 383 Absatz 2 Satz 2](#paragraf-383) und 3 anzuwenden.
+- Für die Durchführung der Versteigerung ist [§ 383 Absatz 2 Satz 2 und 3](#paragraf-383) anzuwenden.
 
 ##### § 1237 Öffentliche Bekanntmachung <span id="paragraf-1237" />
 
@@ -9529,7 +9529,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ##### § 1249 Ablösungsrecht <span id="paragraf-1249" />
 
-- Wer durch die Veräußerung des Pfandes ein Recht an dem Pfande verlieren würde, kann den Pfandgläubiger befriedigen, sobald der Schuldner zur Leistung berechtigt ist. Die Vorschrift des [§ 268 Abs. 2](#paragraf-268), 3 findet entsprechende Anwendung.
+- Wer durch die Veräußerung des Pfandes ein Recht an dem Pfande verlieren würde, kann den Pfandgläubiger befriedigen, sobald der Schuldner zur Leistung berechtigt ist. Die Vorschrift des [§ 268 Abs. 2, 3](#paragraf-268) findet entsprechende Anwendung.
 
 ##### § 1250 Übertragung der Forderung <span id="paragraf-1250" />
 
@@ -9706,7 +9706,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ##### § 1299 Rücktritt aus Verschulden des anderen Teils <span id="paragraf-1299" />
 
-- Veranlasst ein Verlobter den Rücktritt des anderen durch ein Verschulden, das einen wichtigen Grund für den Rücktritt bildet, so ist er nach Maßgabe des [§ 1298 Abs. 1](#paragraf-1298), 2 zum Schadensersatz verpflichtet.
+- Veranlasst ein Verlobter den Rücktritt des anderen durch ein Verschulden, das einen wichtigen Grund für den Rücktritt bildet, so ist er nach Maßgabe des [§ 1298 Abs. 1, 2](#paragraf-1298) zum Schadensersatz verpflichtet.
 
 ##### § 1300 <span id="paragraf-1300" />
 
@@ -9818,7 +9818,7 @@ generated_by: "pipeline/germany/convert.py"
     - **b)** auf Grund außergewöhnlicher Umstände die Aufhebung der Ehe eine so schwere Härte für den minderjährigen Ehegatten darstellen würde, dass die Aufrechterhaltung der Ehe ausnahmsweise geboten erscheint;
   - **2.** bei Verstoß gegen [§ 1304](#paragraf-1304), wenn der Ehegatte nach Wegfall der Geschäftsunfähigkeit zu erkennen gegeben hat, dass er die Ehe fortsetzen will (Bestätigung),
   - **3.** im Falle des [§ 1314 Abs. 2 Nr. 1](#paragraf-1314), wenn der Ehegatte nach Wegfall der Bewusstlosigkeit oder der Störung der Geistestätigkeit zu erkennen gegeben hat, dass er die Ehe fortsetzen will (Bestätigung),
-  - **4.** in den Fällen des [§ 1314 Abs. 2 Nr. 2](#paragraf-1314) bis 4, wenn der Ehegatte nach Entdeckung des Irrtums oder der Täuschung oder nach Aufhören der Zwangslage zu erkennen gegeben hat, dass er die Ehe fortsetzen will (Bestätigung),
+  - **4.** in den Fällen des [§ 1314 Abs. 2 Nr. 2 bis 4](#paragraf-1314), wenn der Ehegatte nach Entdeckung des Irrtums oder der Täuschung oder nach Aufhören der Zwangslage zu erkennen gegeben hat, dass er die Ehe fortsetzen will (Bestätigung),
   - **5.** in den Fällen des [§ 1314 Abs. 2 Nr. 5](#paragraf-1314), wenn die Ehegatten nach der Eheschließung als Ehegatten miteinander gelebt haben.
   - Die Bestätigung eines Geschäftsunfähigen ist unwirksam.
 - **(2)** Eine Aufhebung der Ehe ist ferner ausgeschlossen
@@ -9828,14 +9828,14 @@ generated_by: "pipeline/germany/convert.py"
 ##### § 1316 Antragsberechtigung <span id="paragraf-1316" />
 
 - **(1)** Antragsberechtigt
-  - **1.** sind bei Verstoß gegen [§ 1303 Satz 1](#paragraf-1303), die §§ 1304, 1306, 1307, 1311 sowie in den Fällen des [§ 1314 Abs. 2 Nr. 1](#paragraf-1314) und 5 jeder Ehegatte, die zuständige Verwaltungsbehörde und in den Fällen des [§ 1306](#paragraf-1306) auch die dritte Person. Die zuständige Verwaltungsbehörde wird durch Rechtsverordnung der Landesregierungen bestimmt. Die Landesregierungen können die Ermächtigung nach Satz 2 durch Rechtsverordnung auf die zuständigen obersten Landesbehörden übertragen;
-  - **2.** ist in den Fällen des [§ 1314 Abs. 2 Nr. 2](#paragraf-1314) bis 4 der dort genannte Ehegatte.
+  - **1.** sind bei Verstoß gegen [§ 1303 Satz 1](#paragraf-1303), die §§ 1304, 1306, 1307, 1311 sowie in den Fällen des [§ 1314 Abs. 2 Nr. 1 und 5](#paragraf-1314) jeder Ehegatte, die zuständige Verwaltungsbehörde und in den Fällen des [§ 1306](#paragraf-1306) auch die dritte Person. Die zuständige Verwaltungsbehörde wird durch Rechtsverordnung der Landesregierungen bestimmt. Die Landesregierungen können die Ermächtigung nach Satz 2 durch Rechtsverordnung auf die zuständigen obersten Landesbehörden übertragen;
+  - **2.** ist in den Fällen des § 1314 Abs. 2 Nr. 2 bis 4 der dort genannte Ehegatte.
 - **(2)** Der Antrag kann für einen geschäftsunfähigen Ehegatten nur von seinem gesetzlichen Vertreter gestellt werden. Bei einem Verstoß gegen [§ 1303 Satz 1](#paragraf-1303) kann ein minderjähriger Ehegatte den Antrag nur selbst stellen; er bedarf dazu nicht der Zustimmung seines gesetzlichen Vertreters.
-- **(3)** Bei Verstoß gegen die §§ 1304, 1306, 1307 sowie in den Fällen des [§ 1314 Abs. 2 Nr. 1](#paragraf-1314) und 5 soll die zuständige Verwaltungsbehörde den Antrag stellen, wenn nicht die Aufhebung der Ehe für einen Ehegatten oder für die aus der Ehe hervorgegangenen Kinder eine so schwere Härte darstellen würde, dass die Aufrechterhaltung der Ehe ausnahmsweise geboten erscheint. Bei einem Verstoß gegen [§ 1303 Satz 1](#paragraf-1303) muss die zuständige Behörde den Antrag stellen, es sei denn, der minderjährige Ehegatte ist zwischenzeitlich volljährig geworden und hat zu erkennen gegeben, dass er die Ehe fortsetzen will.
+- **(3)** Bei Verstoß gegen die §§ 1304, 1306, 1307 sowie in den Fällen des [§ 1314 Abs. 2 Nr. 1 und 5](#paragraf-1314) soll die zuständige Verwaltungsbehörde den Antrag stellen, wenn nicht die Aufhebung der Ehe für einen Ehegatten oder für die aus der Ehe hervorgegangenen Kinder eine so schwere Härte darstellen würde, dass die Aufrechterhaltung der Ehe ausnahmsweise geboten erscheint. Bei einem Verstoß gegen [§ 1303 Satz 1](#paragraf-1303) muss die zuständige Behörde den Antrag stellen, es sei denn, der minderjährige Ehegatte ist zwischenzeitlich volljährig geworden und hat zu erkennen gegeben, dass er die Ehe fortsetzen will.
 
 ##### § 1317 Antragsfrist <span id="paragraf-1317" />
 
-- **(1)** Der Antrag kann in den Fällen des [§ 1314 Absatz 2 Nummer 2](#paragraf-1314) und 3 nur binnen eines Jahres, im Falle des [§ 1314 Absatz 2 Nummer 4](#paragraf-1314) nur binnen drei Jahren gestellt werden. Die Frist beginnt mit der Entdeckung des Irrtums oder der Täuschung oder mit dem Aufhören der Zwangslage; für den gesetzlichen Vertreter eines geschäftsunfähigen Ehegatten beginnt die Frist jedoch nicht vor dem Zeitpunkt, in welchem ihm die den Fristbeginn begründenden Umstände bekannt werden. Auf den Lauf der Frist sind die §§ 206, 210 Abs. 1 Satz 1 entsprechend anzuwenden.
+- **(1)** Der Antrag kann in den Fällen des [§ 1314 Absatz 2 Nummer 2 und 3](#paragraf-1314) nur binnen eines Jahres, im Falle des [§ 1314 Absatz 2 Nummer 4](#paragraf-1314) nur binnen drei Jahren gestellt werden. Die Frist beginnt mit der Entdeckung des Irrtums oder der Täuschung oder mit dem Aufhören der Zwangslage; für den gesetzlichen Vertreter eines geschäftsunfähigen Ehegatten beginnt die Frist jedoch nicht vor dem Zeitpunkt, in welchem ihm die den Fristbeginn begründenden Umstände bekannt werden. Auf den Lauf der Frist sind die §§ 206, 210 Abs. 1 Satz 1 entsprechend anzuwenden.
 - **(2)** Hat der gesetzliche Vertreter eines geschäftsunfähigen Ehegatten den Antrag nicht rechtzeitig gestellt, so kann der Ehegatte selbst innerhalb von sechs Monaten nach dem Wegfall der Geschäftsunfähigkeit den Antrag stellen.
 - **(3)** Ist die Ehe bereits aufgelöst, so kann der Antrag nicht mehr gestellt werden.
 
@@ -9843,7 +9843,7 @@ generated_by: "pipeline/germany/convert.py"
 
 - **(1)** Die Folgen der Aufhebung einer Ehe bestimmen sich nur in den nachfolgend genannten Fällen nach den Vorschriften über die Scheidung.
 - **(2)** Die §§ 1569 bis 1586b finden entsprechende Anwendung
-  - **1.** zugunsten eines Ehegatten, der bei Verstoß gegen die §§ 1303, 1304, 1306, 1307 oder [§ 1311](#paragraf-1311) oder in den Fällen des [§ 1314 Abs. 2 Nr. 1](#paragraf-1314) oder 2 die Aufhebbarkeit der Ehe bei der Eheschließung nicht gekannt hat oder der in den Fällen des [§ 1314 Abs. 2 Nr. 3](#paragraf-1314) oder 4 von dem anderen Ehegatten oder mit dessen Wissen getäuscht oder bedroht worden ist;
+  - **1.** zugunsten eines Ehegatten, der bei Verstoß gegen die §§ 1303, 1304, 1306, 1307 oder [§ 1311](#paragraf-1311) oder in den Fällen des [§ 1314 Abs. 2 Nr. 1 oder 2](#paragraf-1314) die Aufhebbarkeit der Ehe bei der Eheschließung nicht gekannt hat oder der in den Fällen des [§ 1314 Abs. 2 Nr. 3 oder 4](#paragraf-1314) von dem anderen Ehegatten oder mit dessen Wissen getäuscht oder bedroht worden ist;
   - **2.** zugunsten beider Ehegatten bei Verstoß gegen die §§ 1306, 1307 oder [§ 1311](#paragraf-1311), wenn beide Ehegatten die Aufhebbarkeit kannten; dies gilt nicht bei Verstoß gegen [§ 1306](#paragraf-1306), soweit der Anspruch eines Ehegatten auf Unterhalt einen entsprechenden Anspruch der dritten Person beeinträchtigen würde.
   - Die Vorschriften über den Unterhalt wegen der Pflege oder Erziehung eines gemeinschaftlichen Kindes finden auch insoweit entsprechende Anwendung, als eine Versagung des Unterhalts im Hinblick auf die Belange des Kindes grob unbillig wäre.
 - **(3)** Die §§ 1363 bis 1390 und 1587 finden entsprechende Anwendung, soweit dies nicht im Hinblick auf die Umstände bei der Eheschließung oder bei Verstoß gegen [§ 1306](#paragraf-1306) im Hinblick auf die Belange der dritten Person grob unbillig wäre.
@@ -9859,7 +9859,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ##### § 1320 Aufhebung der neuen Ehe <span id="paragraf-1320" />
 
-- **(1)** Lebt der für tot erklärte Ehegatte noch, so kann unbeschadet des [§ 1319](#paragraf-1319) sein früherer Ehegatte die Aufhebung der neuen Ehe begehren, es sei denn, dass er bei der Eheschließung wusste, dass der für tot erklärte Ehegatte zum Zeitpunkt der Todeserklärung noch gelebt hat. Die Aufhebung kann nur binnen eines Jahres begehrt werden. Die Frist beginnt mit dem Zeitpunkt, in dem der Ehegatte aus der früheren Ehe Kenntnis davon erlangt hat, dass der für tot erklärte Ehegatte noch lebt. [§ 1317 Abs. 1 Satz 3](#paragraf-1317), Abs. 2 gilt entsprechend.
+- **(1)** Lebt der für tot erklärte Ehegatte noch, so kann unbeschadet des [§ 1319](#paragraf-1319) sein früherer Ehegatte die Aufhebung der neuen Ehe begehren, es sei denn, dass er bei der Eheschließung wusste, dass der für tot erklärte Ehegatte zum Zeitpunkt der Todeserklärung noch gelebt hat. Die Aufhebung kann nur binnen eines Jahres begehrt werden. Die Frist beginnt mit dem Zeitpunkt, in dem der Ehegatte aus der früheren Ehe Kenntnis davon erlangt hat, dass der für tot erklärte Ehegatte noch lebt. [§ 1317 Abs. 1 Satz 3, Abs. 2](#paragraf-1317) gilt entsprechend.
 - **(2)** Für die Folgen der Aufhebung gilt [§ 1318](#paragraf-1318) entsprechend.
 
 ##### §§ 1321 bis 1352 (weggefallen) <span id="paragraf-1321-bis-1352" />
@@ -9947,7 +9947,7 @@ generated_by: "pipeline/germany/convert.py"
     - **b)** kein Ausschlussgrund des Absatzes 3 vorliegt.
   - Das Dokument mit der Bestätigung nach Satz 1 Nummer 1 und der Versicherung nach Satz 1 Nummer 3 ist dem vertretenden Ehegatten für die weitere Ausübung des Vertretungsrechts auszuhändigen.
 - **(5)** Das Vertretungsrecht darf ab der Bestellung eines Betreuers, dessen Aufgabenkreis die in Absatz 1 Nummer 1 bis 4 bezeichneten Angelegenheiten umfasst, nicht mehr ausgeübt werden.
-- **(6)** [§ 1821 Absatz 2](#paragraf-1821) bis 4, [§ 1827 Absatz 1](#paragraf-1827) bis 3, [§ 1828 Absatz 1](#paragraf-1828) und 2, [§ 1829 Absatz 1](#paragraf-1829) bis 4 sowie [§ 1831 Absatz 4](#paragraf-1831) in Verbindung mit Absatz 2 gelten entsprechend.
+- **(6)** [§ 1821 Absatz 2 bis 4](#paragraf-1821), [§ 1827 Absatz 1 bis 3](#paragraf-1827), [§ 1828 Absatz 1 und 2](#paragraf-1828), [§ 1829 Absatz 1 bis 4](#paragraf-1829) sowie [§ 1831 Absatz 4](#paragraf-1831) in Verbindung mit Absatz 2 gelten entsprechend.
 
 ##### § 1359 Umfang der Sorgfaltspflicht <span id="paragraf-1359" />
 
@@ -9972,8 +9972,8 @@ generated_by: "pipeline/germany/convert.py"
 
 - **(1)** Leben die Ehegatten getrennt, so kann ein Ehegatte von dem anderen den nach den Lebensverhältnissen und den Erwerbs- und Vermögensverhältnissen der Ehegatten angemessenen Unterhalt verlangen; für Aufwendungen infolge eines Körper- oder Gesundheitsschadens gilt [§ 1610a](#paragraf-1610a). Ist zwischen den getrennt lebenden Ehegatten ein Scheidungsverfahren rechtshängig, so gehören zum Unterhalt vom Eintritt der Rechtshängigkeit an auch die Kosten einer angemessenen Versicherung für den Fall des Alters sowie der verminderten Erwerbsfähigkeit.
 - **(2)** Der nicht erwerbstätige Ehegatte kann nur dann darauf verwiesen werden, seinen Unterhalt durch eine Erwerbstätigkeit selbst zu verdienen, wenn dies von ihm nach seinen persönlichen Verhältnissen, insbesondere wegen einer früheren Erwerbstätigkeit unter Berücksichtigung der Dauer der Ehe, und nach den wirtschaftlichen Verhältnissen beider Ehegatten erwartet werden kann.
-- **(3)** Die Vorschrift des [§ 1579 Nr. 2](#paragraf-1579) bis 8 über die Beschränkung oder Versagung des Unterhalts wegen grober Unbilligkeit ist entsprechend anzuwenden.
-- **(4)** Der laufende Unterhalt ist durch Zahlung einer Geldrente zu gewähren. Die Rente ist monatlich im Voraus zu zahlen. Der Verpflichtete schuldet den vollen Monatsbetrag auch dann, wenn der Berechtigte im Laufe des Monats stirbt. [§ 1360a Abs. 3](#paragraf-1360a), 4 und die §§ 1360b, 1605 sind entsprechend anzuwenden.
+- **(3)** Die Vorschrift des [§ 1579 Nr. 2 bis 8](#paragraf-1579) über die Beschränkung oder Versagung des Unterhalts wegen grober Unbilligkeit ist entsprechend anzuwenden.
+- **(4)** Der laufende Unterhalt ist durch Zahlung einer Geldrente zu gewähren. Die Rente ist monatlich im Voraus zu zahlen. Der Verpflichtete schuldet den vollen Monatsbetrag auch dann, wenn der Berechtigte im Laufe des Monats stirbt. [§ 1360a Abs. 3, 4](#paragraf-1360a) und die §§ 1360b, 1605 sind entsprechend anzuwenden.
 
 ##### § 1361a Verteilung der Haushaltsgegenstände bei Getrenntleben <span id="paragraf-1361a" />
 
@@ -10268,7 +10268,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ###### § 1427 Rechtsfolgen fehlender Einwilligung <span id="paragraf-1427" />
 
-- **(1)** Nimmt der Ehegatte, der das Gesamtgut verwaltet, ein Rechtsgeschäft ohne die erforderliche Einwilligung des anderen Ehegatten vor, so gelten die Vorschriften des [§ 1366 Abs. 1](#paragraf-1366), 3, 4 und des [§ 1367](#paragraf-1367) entsprechend.
+- **(1)** Nimmt der Ehegatte, der das Gesamtgut verwaltet, ein Rechtsgeschäft ohne die erforderliche Einwilligung des anderen Ehegatten vor, so gelten die Vorschriften des [§ 1366 Abs. 1, 3, 4](#paragraf-1366) und des [§ 1367](#paragraf-1367) entsprechend.
 - **(2)** Einen Vertrag kann der Dritte bis zur Genehmigung widerrufen. Hat er gewusst, dass der Ehegatte in Gütergemeinschaft lebt, so kann er nur widerrufen, wenn dieser wahrheitswidrig behauptet hat, der andere Ehegatte habe eingewilligt; er kann auch in diesem Falle nicht widerrufen, wenn ihm beim Abschluss des Vertrags bekannt war, dass der andere Ehegatte nicht eingewilligt hatte.
 
 ###### § 1428 Verfügungen ohne Zustimmung <span id="paragraf-1428" />
@@ -10337,7 +10337,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ###### § 1442 Verbindlichkeiten des Sonderguts und eines Erwerbsgeschäfts <span id="paragraf-1442" />
 
-- Die Vorschrift des [§ 1441 Nr. 2](#paragraf-1441), 3 gilt nicht, wenn die Verbindlichkeiten zu den Lasten des Sonderguts gehören, die aus den Einkünften beglichen zu werden pflegen. Die Vorschrift gilt auch dann nicht, wenn die Verbindlichkeiten durch den Betrieb eines für Rechnung des Gesamtguts geführten Erwerbsgeschäfts oder infolge eines zu einem solchen Erwerbsgeschäft gehörenden Rechts oder des Besitzes einer dazu gehörenden Sache entstehen.
+- Die Vorschrift des [§ 1441 Nr. 2, 3](#paragraf-1441) gilt nicht, wenn die Verbindlichkeiten zu den Lasten des Sonderguts gehören, die aus den Einkünften beglichen zu werden pflegen. Die Vorschrift gilt auch dann nicht, wenn die Verbindlichkeiten durch den Betrieb eines für Rechnung des Gesamtguts geführten Erwerbsgeschäfts oder infolge eines zu einem solchen Erwerbsgeschäft gehörenden Rechts oder des Besitzes einer dazu gehörenden Sache entstehen.
 
 ###### § 1443 Prozesskosten <span id="paragraf-1443" />
 
@@ -10394,7 +10394,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ###### § 1453 Verfügung ohne Einwilligung <span id="paragraf-1453" />
 
-- **(1)** Verfügt ein Ehegatte ohne die erforderliche Einwilligung des anderen Ehegatten über das Gesamtgut, so gelten die Vorschriften des [§ 1366 Abs. 1](#paragraf-1366), 3, 4 und des [§ 1367](#paragraf-1367) entsprechend.
+- **(1)** Verfügt ein Ehegatte ohne die erforderliche Einwilligung des anderen Ehegatten über das Gesamtgut, so gelten die Vorschriften des [§ 1366 Abs. 1, 3, 4](#paragraf-1366) und des [§ 1367](#paragraf-1367) entsprechend.
 - **(2)** Einen Vertrag kann der Dritte bis zur Genehmigung widerrufen. Hat er gewusst, dass der Ehegatte in Gütergemeinschaft lebt, so kann er nur widerrufen, wenn dieser wahrheitswidrig behauptet hat, der andere Ehegatte habe eingewilligt; er kann auch in diesem Falle nicht widerrufen, wenn ihm beim Abschluss des Vertrags bekannt war, dass der andere Ehegatte nicht eingewilligt hatte.
 
 ###### § 1454 Notverwaltungsrecht <span id="paragraf-1454" />
@@ -10454,7 +10454,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ###### § 1464 Verbindlichkeiten des Sonderguts und eines Erwerbsgeschäfts <span id="paragraf-1464" />
 
-- Die Vorschrift des [§ 1463 Nr. 2](#paragraf-1463), 3 gilt nicht, wenn die Verbindlichkeiten zu den Lasten des Sonderguts gehören, die aus den Einkünften beglichen zu werden pflegen. Die Vorschrift gilt auch dann nicht, wenn die Verbindlichkeiten durch den Betrieb eines für Rechnung des Gesamtguts geführten Erwerbsgeschäfts oder infolge eines zu einem solchen Erwerbsgeschäft gehörenden Rechts oder des Besitzes einer dazu gehörenden Sache entstehen.
+- Die Vorschrift des [§ 1463 Nr. 2, 3](#paragraf-1463) gilt nicht, wenn die Verbindlichkeiten zu den Lasten des Sonderguts gehören, die aus den Einkünften beglichen zu werden pflegen. Die Vorschrift gilt auch dann nicht, wenn die Verbindlichkeiten durch den Betrieb eines für Rechnung des Gesamtguts geführten Erwerbsgeschäfts oder infolge eines zu einem solchen Erwerbsgeschäft gehörenden Rechts oder des Besitzes einer dazu gehörenden Sache entstehen.
 
 ###### § 1465 Prozesskosten <span id="paragraf-1465" />
 
@@ -10571,16 +10571,16 @@ generated_by: "pipeline/germany/convert.py"
 
 - **(1)** Das Gesamtgut der fortgesetzten Gütergemeinschaft besteht aus dem ehelichen Gesamtgut, soweit es nicht nach [§ 1483 Abs. 2](#paragraf-1483) einem nicht anteilsberechtigten Abkömmling zufällt, und aus dem Vermögen, das der überlebende Ehegatte aus dem Nachlass des verstorbenen Ehegatten oder nach dem Eintritt der fortgesetzten Gütergemeinschaft erwirbt.
 - **(2)** Das Vermögen, das ein gemeinschaftlicher Abkömmling zur Zeit des Eintritts der fortgesetzten Gütergemeinschaft hat oder später erwirbt, gehört nicht zu dem Gesamtgut.
-- **(3)** Auf das Gesamtgut findet die für die eheliche Gütergemeinschaft geltende Vorschrift des [§ 1416 Abs. 2](#paragraf-1416) und 3 entsprechende Anwendung.
+- **(3)** Auf das Gesamtgut findet die für die eheliche Gütergemeinschaft geltende Vorschrift des [§ 1416 Abs. 2 und 3](#paragraf-1416) entsprechende Anwendung.
 
 ###### § 1486 Vorbehaltsgut; Sondergut <span id="paragraf-1486" />
 
-- **(1)** Vorbehaltsgut des überlebenden Ehegatten ist, was er bisher als Vorbehaltsgut gehabt hat oder was er nach [§ 1418 Abs. 2 Nr. 2](#paragraf-1418), 3 als Vorbehaltsgut erwirbt.
+- **(1)** Vorbehaltsgut des überlebenden Ehegatten ist, was er bisher als Vorbehaltsgut gehabt hat oder was er nach [§ 1418 Abs. 2 Nr. 2, 3](#paragraf-1418) als Vorbehaltsgut erwirbt.
 - **(2)** Sondergut des überlebenden Ehegatten ist, was er bisher als Sondergut gehabt hat oder was er als Sondergut erwirbt.
 
 ###### § 1487 Rechtsstellung des Ehegatten und der Abkömmlinge <span id="paragraf-1487" />
 
-- **(1)** Die Rechte und Verbindlichkeiten des überlebenden Ehegatten sowie der anteilsberechtigten Abkömmlinge in Ansehung des Gesamtguts der fortgesetzten Gütergemeinschaft bestimmen sich nach den für die eheliche Gütergemeinschaft geltenden Vorschriften der §§ 1419, 1422 bis 1428, 1434, des [§ 1435 Satz 1](#paragraf-1435), 3 und der §§ 1436, 1445; der überlebende Ehegatte hat die rechtliche Stellung des Ehegatten, der das Gesamtgut allein verwaltet, die anteilsberechtigten Abkömmlinge haben die rechtliche Stellung des anderen Ehegatten.
+- **(1)** Die Rechte und Verbindlichkeiten des überlebenden Ehegatten sowie der anteilsberechtigten Abkömmlinge in Ansehung des Gesamtguts der fortgesetzten Gütergemeinschaft bestimmen sich nach den für die eheliche Gütergemeinschaft geltenden Vorschriften der §§ 1419, 1422 bis 1428, 1434, des [§ 1435 Satz 1, 3](#paragraf-1435) und der §§ 1436, 1445; der überlebende Ehegatte hat die rechtliche Stellung des Ehegatten, der das Gesamtgut allein verwaltet, die anteilsberechtigten Abkömmlinge haben die rechtliche Stellung des anderen Ehegatten.
 - **(2)** Was der überlebende Ehegatte zu dem Gesamtgut schuldet oder aus dem Gesamtgut zu fordern hat, ist erst nach der Beendigung der fortgesetzten Gütergemeinschaft zu leisten.
 
 ###### § 1488 Gesamtgutsverbindlichkeiten <span id="paragraf-1488" />
@@ -10640,7 +10640,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ###### § 1498 Durchführung der Auseinandersetzung <span id="paragraf-1498" />
 
-- Auf die Auseinandersetzung sind die Vorschriften der §§ 1475, 1476, des [§ 1477 Abs. 1](#paragraf-1477), der §§ 1479, 1480 und des [§ 1481 Abs. 1](#paragraf-1481), 3 anzuwenden; an die Stelle des Ehegatten, der das Gesamtgut allein verwaltet hat, tritt der überlebende Ehegatte, an die Stelle des anderen Ehegatten treten die anteilsberechtigten Abkömmlinge. Die in [§ 1476 Abs. 2 Satz 2](#paragraf-1476) bezeichnete Verpflichtung besteht nur für den überlebenden Ehegatten.
+- Auf die Auseinandersetzung sind die Vorschriften der §§ 1475, 1476, des [§ 1477 Abs. 1](#paragraf-1477), der §§ 1479, 1480 und des [§ 1481 Abs. 1, 3](#paragraf-1481) anzuwenden; an die Stelle des Ehegatten, der das Gesamtgut allein verwaltet hat, tritt der überlebende Ehegatte, an die Stelle des anderen Ehegatten treten die anteilsberechtigten Abkömmlinge. Die in [§ 1476 Abs. 2 Satz 2](#paragraf-1476) bezeichnete Verpflichtung besteht nur für den überlebenden Ehegatten.
 
 ###### § 1499 Verbindlichkeiten zu Lasten des überlebenden Ehegatten <span id="paragraf-1499" />
 
@@ -10710,7 +10710,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ###### § 1513 Entziehung des Anteils <span id="paragraf-1513" />
 
-- **(1)** Jeder Ehegatte kann für den Fall, dass mit seinem Tode die fortgesetzte Gütergemeinschaft eintritt, einem anteilsberechtigten Abkömmling den diesem nach der Beendigung der fortgesetzten Gütergemeinschaft gebührenden Anteil an dem Gesamtgut durch letztwillige Verfügung entziehen, wenn er berechtigt ist, dem Abkömmling den Pflichtteil zu entziehen. Die Vorschrift des [§ 2336 Abs. 2](#paragraf-2336) und 3 findet entsprechende Anwendung.
+- **(1)** Jeder Ehegatte kann für den Fall, dass mit seinem Tode die fortgesetzte Gütergemeinschaft eintritt, einem anteilsberechtigten Abkömmling den diesem nach der Beendigung der fortgesetzten Gütergemeinschaft gebührenden Anteil an dem Gesamtgut durch letztwillige Verfügung entziehen, wenn er berechtigt ist, dem Abkömmling den Pflichtteil zu entziehen. Die Vorschrift des [§ 2336 Abs. 2 und 3](#paragraf-2336) findet entsprechende Anwendung.
 - **(2)** Der Ehegatte kann, wenn er nach [§ 2338](#paragraf-2338) berechtigt ist, das Pflichtteilsrecht des Abkömmlings zu beschränken, den Anteil des Abkömmlings am Gesamtgut einer entsprechenden Beschränkung unterwerfen.
 
 ###### § 1514 Zuwendung des entzogenen Betrags <span id="paragraf-1514" />
@@ -10731,7 +10731,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ###### § 1517 Verzicht eines Abkömmlings auf seinen Anteil <span id="paragraf-1517" />
 
-- **(1)** Zur Wirksamkeit eines Vertrags, durch den ein gemeinschaftlicher Abkömmling einem der Ehegatten gegenüber für den Fall, dass die Ehe durch dessen Tod aufgelöst wird, auf seinen Anteil am Gesamtgut der fortgesetzten Gütergemeinschaft verzichtet oder durch den ein solcher Verzicht aufgehoben wird, ist die Zustimmung des anderen Ehegatten erforderlich. Für die Zustimmung gilt die Vorschrift des [§ 1516 Abs. 2 Absatz 2 Satz 2](#paragraf-1516) und 3 entsprechend.
+- **(1)** Zur Wirksamkeit eines Vertrags, durch den ein gemeinschaftlicher Abkömmling einem der Ehegatten gegenüber für den Fall, dass die Ehe durch dessen Tod aufgelöst wird, auf seinen Anteil am Gesamtgut der fortgesetzten Gütergemeinschaft verzichtet oder durch den ein solcher Verzicht aufgehoben wird, ist die Zustimmung des anderen Ehegatten erforderlich. Für die Zustimmung gilt die Vorschrift des [§ 1516 Abs. 2 Absatz 2 Satz 2 und 3](#paragraf-1516) entsprechend.
 - **(2)** Die für den Erbverzicht geltenden Vorschriften finden entsprechende Anwendung.
 
 ###### § 1518 Zwingendes Recht <span id="paragraf-1518" />
@@ -10910,7 +10910,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ###### § 1584 Rangverhältnisse mehrerer Unterhaltsverpflichteter <span id="paragraf-1584" />
 
-- Der unterhaltspflichtige geschiedene Ehegatte haftet vor den Verwandten des Berechtigten. Soweit jedoch der Verpflichtete nicht leistungsfähig ist, haften die Verwandten vor dem geschiedenen Ehegatten. [§ 1607 Abs. 2](#paragraf-1607) und 4 gilt entsprechend.
+- Der unterhaltspflichtige geschiedene Ehegatte haftet vor den Verwandten des Berechtigten. Soweit jedoch der Verpflichtete nicht leistungsfähig ist, haften die Verwandten vor dem geschiedenen Ehegatten. [§ 1607 Abs. 2 und 4](#paragraf-1607) gilt entsprechend.
 
 ###### Kapitel 4 Gestaltung des Unterhaltsanspruchs <span id="gliederung-040010070020040" />
 
@@ -11006,15 +11006,15 @@ generated_by: "pipeline/germany/convert.py"
 
 - **(1)** Die Anerkennung bedarf der Zustimmung der Mutter. Satz 1 gilt nicht, wenn die Mutter verstorben ist.
 - **(2)** Die Anerkennung bedarf auch der Zustimmung des Kindes.
-- **(3)** Für die Zustimmungen nach den Absätzen 1 und 2 gilt [§ 1594 Absatz 3](#paragraf-1594) und 4 entsprechend.
+- **(3)** Für die Zustimmungen nach den Absätzen 1 und 2 gilt [§ 1594 Absatz 3 und 4](#paragraf-1594) entsprechend.
 
 ##### § 1595a Anerkennung trotz bestehender Vaterschaft <span id="paragraf-1595a" />
 
 - **(1)** Die Anerkennung der Vaterschaft durch den leiblichen Vater ist entgegen [§ 1594 Absatz 2](#paragraf-1594) wirksam, wenn
-  - **1.** die Vaterschaft des anderen Mannes nach [§ 1592 Nummer 1](#paragraf-1592) oder 2 oder nach [§ 1593](#paragraf-1593) besteht und
+  - **1.** die Vaterschaft des anderen Mannes nach [§ 1592 Nummer 1 oder 2](#paragraf-1592) oder nach [§ 1593](#paragraf-1593) besteht und
   - **2.** der andere Mann der Anerkennung des leiblichen Vaters zustimmt.
 - **(2)** Wird die Anerkennung des leiblichen Vaters nach Absatz 1 wirksam, ist dieser statt des anderen Mannes rückwirkend ab Geburt des Kindes dessen Vater.
-- **(3)** Für die Zustimmung nach Absatz 1 Nummer 2 gilt [§ 1594 Absatz 3](#paragraf-1594) und 4 entsprechend. Die Zustimmung ist nicht erforderlich, wenn der andere Mann verstorben ist.
+- **(3)** Für die Zustimmung nach Absatz 1 Nummer 2 gilt [§ 1594 Absatz 3 und 4](#paragraf-1594) entsprechend. Die Zustimmung ist nicht erforderlich, wenn der andere Mann verstorben ist.
 
 ##### § 1596 Anerkennung und Zustimmung als persönliche Erklärungen <span id="paragraf-1596" />
 
@@ -11031,7 +11031,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ##### § 1598 Unwirksamkeit von Anerkennung und Zustimmung; sorgerechtliche Begleitregelung <span id="paragraf-1598" />
 
-- **(1)** Anerkennung und Zustimmung sind nur dann unwirksam, wenn sie den Erfordernissen nach [§ 1594 Absatz 2](#paragraf-1594), 3 und 5 und den §§ 1595 bis 1597 nicht genügen. Anerkennung und Zustimmung sind auch unwirksam, wenn die nach § 85a des Aufenthaltsgesetzes erforderliche Zustimmung der Ausländerbehörde nicht erteilt ist.
+- **(1)** Anerkennung und Zustimmung sind nur dann unwirksam, wenn sie den Erfordernissen nach [§ 1594 Absatz 2, 3 und 5](#paragraf-1594) und den §§ 1595 bis 1597 nicht genügen. Anerkennung und Zustimmung sind auch unwirksam, wenn die nach § 85a des Aufenthaltsgesetzes erforderliche Zustimmung der Ausländerbehörde nicht erteilt ist.
 - **(2)** Sind seit der Eintragung in ein deutsches Personenstandsregister fünf Jahre verstrichen, so ist die Anerkennung wirksam, auch wenn sie den Erfordernissen der vorstehenden Vorschriften nicht genügt. Wird die Zustimmung der Ausländerbehörde nach § 85d des Aufenthaltsgesetzes zurückgenommen und die Eintragung in einem deutschen Personenstandsregister dadurch unrichtig, wird die Frist nach Satz 1 gehemmt. Die Hemmung gilt nicht, solange die aufschiebende Wirkung eines Rechtsbehelfs gegen die Rücknahme nach § 80 Absatz 5 der Verwaltungsgerichtsordnung angeordnet ist. Existiert noch kein Eintrag in einem deutschen Personenstandsregister und wird die Anerkennung der Vaterschaft oder die Zustimmung der Mutter zur Anerkennung der Vaterschaft in einer deutschen Auslandsvertretung beurkundet, so beginnt die Frist nach Satz 1 mit der Beurkundung, wenn
   - **1.** in der Urkunde fehlerhaft vermerkt ist, dass die Zustimmung der Ausländerbehörde zur Anerkennung der Vaterschaft erteilt wurde oder
   - **2.** der oder die Beteiligte über die Erforderlichkeit dieser Zustimmung nicht von der Ausländerbehörde belehrt wurde; die Sätze 2 und 3 gelten entsprechend.
@@ -11050,27 +11050,27 @@ generated_by: "pipeline/germany/convert.py"
 
 ##### § 1599 Anfechtbarkeit der Vaterschaft; Unanfechtbarkeit der Mutterschaft <span id="paragraf-1599" />
 
-- **(1)** Stellt das Familiengericht auf Grund einer Anfechtung rechtskräftig fest, dass der dem Kind nach [§ 1592 Nummer 1](#paragraf-1592) oder 2 oder nach [§ 1593](#paragraf-1593) als Vater zugeordnete Mann nicht der leibliche Vater des Kindes ist, entfällt die Vaterschaft rückwirkend ab Geburt des Kindes.
+- **(1)** Stellt das Familiengericht auf Grund einer Anfechtung rechtskräftig fest, dass der dem Kind nach [§ 1592 Nummer 1 oder 2](#paragraf-1592) oder nach [§ 1593](#paragraf-1593) als Vater zugeordnete Mann nicht der leibliche Vater des Kindes ist, entfällt die Vaterschaft rückwirkend ab Geburt des Kindes.
 - **(2)** Die Mutterschaft ist unanfechtbar.
 
 ##### § 1600 Anfechtungsberechtigte; Ausschluss der Anfechtung <span id="paragraf-1600" />
 
 - **(1)** Berechtigt, die Vaterschaft anzufechten, sind:
-  - **1.** der Mann, dessen Vaterschaft nach [§ 1592 Nummer 1](#paragraf-1592) oder 2 oder [§ 1593](#paragraf-1593) besteht,
+  - **1.** der Mann, dessen Vaterschaft nach [§ 1592 Nummer 1 oder 2](#paragraf-1592) oder [§ 1593](#paragraf-1593) besteht,
   - **2.** der Mann, der an Eides statt versichert, der Mutter des Kindes während der Empfängniszeit beigewohnt zu haben,
   - **3.** die Mutter und
   - **4.** das Kind.
   - Die Anfechtung nach Satz 1 Nummer 2 setzt voraus, dass der Anfechtende der leibliche Vater des Kindes ist.
 - **(2)** Ist das Kind volljährig, ist die Anfechtung nach Absatz 1 Satz 1 Nummer 2 ausgeschlossen, wenn das Kind der Anfechtung widerspricht.
-- **(3)** Ist das Kind minderjährig, ist die Anfechtung nach Absatz 1 Satz 1 Nummer 2 ausgeschlossen, wenn zwischen dem Kind und dem Mann, dessen Vaterschaft nach [§ 1592 Nummer 1](#paragraf-1592) oder 2 oder [§ 1593](#paragraf-1593) besteht, eine sozial-familiäre Beziehung besteht. Dies gilt nicht, wenn
+- **(3)** Ist das Kind minderjährig, ist die Anfechtung nach Absatz 1 Satz 1 Nummer 2 ausgeschlossen, wenn zwischen dem Kind und dem Mann, dessen Vaterschaft nach [§ 1592 Nummer 1 oder 2](#paragraf-1592) oder [§ 1593](#paragraf-1593) besteht, eine sozial-familiäre Beziehung besteht. Dies gilt nicht, wenn
   - **1.** zwischen dem Kind und dem Anfechtungsberechtigten ebenfalls eine sozial-familiäre Beziehung besteht,
   - **2.** zwischen dem Kind und dem Anfechtungsberechtigten früher eine sozial-familiäre Beziehung bestanden hat, die aus von dem Anfechtungsberechtigten nicht zu vertretenden Gründen nicht mehr andauert,
   - **3.** der Anfechtungsberechtigte sich ernsthaft um eine sozial-familiäre Beziehung mit dem Kind bemüht hat, damit aber aus von dem Anfechtungsberechtigten nicht zu vertretenden Gründen keinen Erfolg hatte oder
   - **4.** der Ausschluss der Anfechtung aus anderen Gründen, die der Anfechtungsberechtigte nicht zu vertreten hat, grob unbillig wäre.
-  - Satz 2 gilt nicht, wenn der Fortbestand der Vaterschaft nach [§ 1592 Nummer 1](#paragraf-1592) oder 2 oder [§ 1593](#paragraf-1593) unter Berücksichtigung der berechtigten Interessen der Beteiligten für das Wohl des Kindes erforderlich ist.
+  - Satz 2 gilt nicht, wenn der Fortbestand der Vaterschaft nach [§ 1592 Nummer 1 oder 2](#paragraf-1592) oder [§ 1593](#paragraf-1593) unter Berücksichtigung der berechtigten Interessen der Beteiligten für das Wohl des Kindes erforderlich ist.
 - **(4)** Wird ein Verfahren auf Grund eines Restitutionsantrags nach § 185a des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit wiederaufgenommen und ist die sozial-familiäre Beziehung zwischen dem minderjährigen Kind und dem Mann, dessen Vaterschaft nach § 1592 Nummer 1 oder 2 oder § 1593 besteht, beendet, ist die Anfechtung ausgeschlossen, wenn der Fortbestand der Vaterschaft unter Berücksichtigung der berechtigten Interessen der Beteiligten für das Wohl des Kindes erforderlich ist.
-- **(5)** Eine sozial-familiäre Beziehung nach Absatz 3 oder 4 besteht, wenn der Mann für das Kind tatsächliche Verantwortung trägt. Eine Übernahme tatsächlicher Verantwortung liegt in der Regel vor, wenn der Mann mit dem Kind längere Zeit in häuslicher Gemeinschaft zusammengelebt hat. In der Regel liegt noch keine sozial-familiäre Beziehung nach Absatz 3 Satz 1 vor, wenn die Vaterschaft nach [§ 1592 Nummer 1](#paragraf-1592) oder 2 oder [§ 1593](#paragraf-1593) vor weniger als einem Jahr begründet wurde.
-- **(6)** Die Anfechtung des Mannes, dessen Vaterschaft nach [§ 1592 Nummer 1](#paragraf-1592) oder 2 oder [§ 1593](#paragraf-1593) besteht, ist ausgeschlossen, wenn der Mann bei Anerkennung der Vaterschaft wusste, dass das Kind nicht von ihm abstammt, oder wenn das Kind mit Einwilligung des Mannes und der Mutter durch künstliche Befruchtung mittels Samenspende eines Dritten gezeugt worden ist. Die Anfechtung durch die Mutter ist ausgeschlossen, wenn sie bei Zustimmung zur Anerkennung der Vaterschaft wusste, dass das Kind nicht von dem Anerkennenden abstammt oder wenn das Kind mit Einwilligung des Mannes und der Mutter durch künstliche Befruchtung mittels Samenspende eines Dritten gezeugt worden ist. Kann die Mutter nach Satz 2 nicht anfechten, kann sie das Kind bei der Anfechtung der Vaterschaft auch nicht vertreten.
+- **(5)** Eine sozial-familiäre Beziehung nach Absatz 3 oder 4 besteht, wenn der Mann für das Kind tatsächliche Verantwortung trägt. Eine Übernahme tatsächlicher Verantwortung liegt in der Regel vor, wenn der Mann mit dem Kind längere Zeit in häuslicher Gemeinschaft zusammengelebt hat. In der Regel liegt noch keine sozial-familiäre Beziehung nach Absatz 3 Satz 1 vor, wenn die Vaterschaft nach [§ 1592 Nummer 1 oder 2](#paragraf-1592) oder [§ 1593](#paragraf-1593) vor weniger als einem Jahr begründet wurde.
+- **(6)** Die Anfechtung des Mannes, dessen Vaterschaft nach [§ 1592 Nummer 1 oder 2](#paragraf-1592) oder [§ 1593](#paragraf-1593) besteht, ist ausgeschlossen, wenn der Mann bei Anerkennung der Vaterschaft wusste, dass das Kind nicht von ihm abstammt, oder wenn das Kind mit Einwilligung des Mannes und der Mutter durch künstliche Befruchtung mittels Samenspende eines Dritten gezeugt worden ist. Die Anfechtung durch die Mutter ist ausgeschlossen, wenn sie bei Zustimmung zur Anerkennung der Vaterschaft wusste, dass das Kind nicht von dem Anerkennenden abstammt oder wenn das Kind mit Einwilligung des Mannes und der Mutter durch künstliche Befruchtung mittels Samenspende eines Dritten gezeugt worden ist. Kann die Mutter nach Satz 2 nicht anfechten, kann sie das Kind bei der Anfechtung der Vaterschaft auch nicht vertreten.
 
 ##### § 1600a Persönliche Anfechtung; Anfechtung bei fehlender oder beschränkter Geschäftsfähigkeit <span id="paragraf-1600a" />
 
@@ -11086,17 +11086,17 @@ generated_by: "pipeline/germany/convert.py"
 - **(1a)** (weggefallen)
 - **(2)** Die Frist beginnt nicht vor der Geburt des Kindes und nicht, bevor die Anerkennung wirksam geworden ist. Ist der Anfechtungsberechtigte minderjährig, beginnt die Frist außerdem nicht vor dem Eintritt der Volljährigkeit des Anfechtungsberechtigten und nicht vor dem Zeitpunkt, in dem dieser selbst von den Umständen erfährt, die gegen die Vaterschaft sprechen. Sie endet nicht vor der Vollendung des 21. Lebensjahres. Satz 2 gilt nicht, wenn der gesetzliche Vertreter eines minderjährigen Anfechtungsberechtigten die Vaterschaft anficht.
 - **(3)** Hat der gesetzliche Vertreter eines geschäftsunfähigen Anfechtungsberechtigten die Vaterschaft nicht rechtzeitig angefochten, so kann der Anfechtungsberechtigte die Vaterschaft nach dem Wegfall seiner Geschäftsunfähigkeit selbst anfechten. Die Frist beginnt nicht vor dem Wegfall der Geschäftsunfähigkeit und nicht vor dem Zeitpunkt, in dem der Anfechtungsberechtigte selbst von den Umständen erfährt, die gegen die Vaterschaft sprechen.
-- **(4)** Die Frist wird durch die Einleitung eines Verfahrens nach [§ 1598a Absatz 2](#paragraf-1598a) oder [§ 1600](#paragraf-1600) gehemmt; [§ 204 Absatz 2](#paragraf-204) gilt entsprechend. Die Frist ist auch gehemmt, solange der Anfechtungsberechtigte widerrechtlich durch Drohung an der Anfechtung gehindert wird. Im Übrigen sind [§ 204 Absatz 1 Nummer 4](#paragraf-204), 8, 13, 14 und Absatz 2 sowie die §§ 206 und 210 entsprechend anzuwenden.
+- **(4)** Die Frist wird durch die Einleitung eines Verfahrens nach [§ 1598a Absatz 2](#paragraf-1598a) oder [§ 1600](#paragraf-1600) gehemmt; [§ 204 Absatz 2](#paragraf-204) gilt entsprechend. Die Frist ist auch gehemmt, solange der Anfechtungsberechtigte widerrechtlich durch Drohung an der Anfechtung gehindert wird. Im Übrigen sind [§ 204 Absatz 1 Nummer 4, 8, 13, 14 und Absatz 2](#paragraf-204) sowie die §§ 206 und 210 entsprechend anzuwenden.
 - **(5)** Erlangt ein Kind Kenntnis von Umständen, auf Grund derer die Folgen der Vaterschaft für es unzumutbar werden, so beginnt für das Kind mit diesem Zeitpunkt die Frist des Absatzes 1 Satz 1 erneut.
 
 ##### § 1600c Vaterschaftsvermutung im Anfechtungsverfahren <span id="paragraf-1600c" />
 
-- **(1)** In dem Verfahren auf Anfechtung der Vaterschaft wird vermutet, dass das Kind von dem Mann abstammt, dessen Vaterschaft nach [§ 1592 Nr. 1](#paragraf-1592) und 2, [§ 1593](#paragraf-1593) besteht.
-- **(2)** Die Vermutung nach Absatz 1 gilt nicht, wenn der Mann, der die Vaterschaft anerkannt hat, die Vaterschaft anficht und seine Anerkennung unter einem Willensmangel nach [§ 119 Abs. 1](#paragraf-119), [§ 123](#paragraf-123) leidet; in diesem Falle ist [§ 1600d Abs. 2](#paragraf-1600d) und 3 entsprechend anzuwenden.
+- **(1)** In dem Verfahren auf Anfechtung der Vaterschaft wird vermutet, dass das Kind von dem Mann abstammt, dessen Vaterschaft nach [§ 1592 Nr. 1 und 2](#paragraf-1592), [§ 1593](#paragraf-1593) besteht.
+- **(2)** Die Vermutung nach Absatz 1 gilt nicht, wenn der Mann, der die Vaterschaft anerkannt hat, die Vaterschaft anficht und seine Anerkennung unter einem Willensmangel nach [§ 119 Abs. 1](#paragraf-119), [§ 123](#paragraf-123) leidet; in diesem Falle ist [§ 1600d Abs. 2 und 3](#paragraf-1600d) entsprechend anzuwenden.
 
 ##### § 1600d Gerichtliche Feststellung der Vaterschaft <span id="paragraf-1600d" />
 
-- **(1)** Besteht keine Vaterschaft nach [§ 1592 Nr. 1](#paragraf-1592) und 2, [§ 1593](#paragraf-1593), so ist die Vaterschaft gerichtlich festzustellen.
+- **(1)** Besteht keine Vaterschaft nach [§ 1592 Nr. 1 und 2](#paragraf-1592), [§ 1593](#paragraf-1593), so ist die Vaterschaft gerichtlich festzustellen.
 - **(2)** Im Verfahren auf gerichtliche Feststellung der Vaterschaft wird als Vater vermutet, wer der Mutter während der Empfängniszeit beigewohnt hat. Die Vermutung gilt nicht, wenn schwerwiegende Zweifel an der Vaterschaft bestehen.
 - **(3)** Als Empfängniszeit gilt die Zeit von dem 300. bis zu dem 181. Tage vor der Geburt des Kindes, mit Einschluss sowohl des 300. als auch des 181. Tages. Steht fest, dass das Kind außerhalb des Zeitraums des Satzes 1 empfangen worden ist, so gilt dieser abweichende Zeitraum als Empfängniszeit.
 - **(4)** Ist das Kind durch eine ärztlich unterstützte künstliche Befruchtung in einer Einrichtung der medizinischen Versorgung im Sinne von § 1a Nummer 13 des Transplantationsgesetzes unter heterologer Verwendung von Samen gezeugt worden, der vom Spender einer Entnahmeeinrichtung im Sinne von § 2 Absatz 1 Satz 1 des Samenspenderregistergesetzes zur Verfügung gestellt wurde, so kann der Samenspender nicht als Vater dieses Kindes festgestellt werden.
@@ -11144,14 +11144,14 @@ generated_by: "pipeline/germany/convert.py"
 
 ###### § 1608 Haftung des Ehegatten oder Lebenspartners <span id="paragraf-1608" />
 
-- **(1)** Der Ehegatte des Bedürftigen haftet vor dessen Verwandten. Soweit jedoch der Ehegatte bei Berücksichtigung seiner sonstigen Verpflichtungen außerstande ist, ohne Gefährdung seines angemessenen Unterhalts den Unterhalt zu gewähren, haften die Verwandten vor dem Ehegatten. [§ 1607 Abs. 2](#paragraf-1607) und 4 gilt entsprechend. Der Lebenspartner des Bedürftigen haftet in gleicher Weise wie ein Ehegatte.
+- **(1)** Der Ehegatte des Bedürftigen haftet vor dessen Verwandten. Soweit jedoch der Ehegatte bei Berücksichtigung seiner sonstigen Verpflichtungen außerstande ist, ohne Gefährdung seines angemessenen Unterhalts den Unterhalt zu gewähren, haften die Verwandten vor dem Ehegatten. [§ 1607 Abs. 2 und 4](#paragraf-1607) gilt entsprechend. Der Lebenspartner des Bedürftigen haftet in gleicher Weise wie ein Ehegatte.
 - **(2)** (weggefallen)
 
 ###### § 1609 Rangfolge mehrerer Unterhaltsberechtigter <span id="paragraf-1609" />
 
 - Sind mehrere Unterhaltsberechtigte vorhanden und ist der Unterhaltspflichtige außerstande, allen Unterhalt zu gewähren, gilt folgende Rangfolge:
   - **1.** minderjährige Kinder und Kinder im Sinne des [§ 1603 Abs. 2 Satz 2](#paragraf-1603),
-  - **2.** Elternteile, die wegen der Betreuung eines Kindes unterhaltsberechtigt sind oder im Fall einer Scheidung wären, sowie Ehegatten und geschiedene Ehegatten bei einer Ehe von langer Dauer; bei der Feststellung einer Ehe von langer Dauer sind auch Nachteile im Sinne des [§ 1578b Abs. 1 Satz 2](#paragraf-1578b) und 3 zu berücksichtigen,
+  - **2.** Elternteile, die wegen der Betreuung eines Kindes unterhaltsberechtigt sind oder im Fall einer Scheidung wären, sowie Ehegatten und geschiedene Ehegatten bei einer Ehe von langer Dauer; bei der Feststellung einer Ehe von langer Dauer sind auch Nachteile im Sinne des [§ 1578b Abs. 1 Satz 2 und 3](#paragraf-1578b) zu berücksichtigen,
   - **3.** Ehegatten und geschiedene Ehegatten, die nicht unter Nummer 2 fallen,
   - **4.** Kinder, die nicht unter Nummer 1 fallen,
   - **5.** Enkelkinder und weitere Abkömmlinge,
@@ -11270,14 +11270,14 @@ generated_by: "pipeline/germany/convert.py"
 
 - **(1)** Führen die Eltern keinen Ehenamen und steht die elterliche Sorge nur einem Elternteil zu, so erhält das Kind den Familiennamen, den dieser Elternteil im Zeitpunkt der Geburt des Kindes führt, als Geburtsnamen.
 - **(2)** Besteht der Name des Elternteils, dessen Name nach Absatz 1 der Geburtsname des Kindes geworden ist und dem die elterliche Sorge für das Kind allein zusteht, aus mehreren Namen, so kann dieser Elternteil dem Kind durch Erklärung gegenüber dem Standesamt nur einen oder einige der Namen, aus denen der Name besteht, erteilen.
-- **(3)** Der Elternteil, dessen Name nach Absatz 1 oder 2 der Geburtsname des Kindes geworden ist und dem die elterliche Sorge für das Kind allein zusteht, kann dem Kind durch Erklärung gegenüber dem Standesamt den Familiennamen des anderen Elternteils oder einen aus den Familiennamen beider Elternteile gebildeten Doppelnamen erteilen. [§ 1617 Absatz 1 Satz 2](#paragraf-1617) und Absatz 2 gilt entsprechend.
+- **(3)** Der Elternteil, dessen Name nach Absatz 1 oder 2 der Geburtsname des Kindes geworden ist und dem die elterliche Sorge für das Kind allein zusteht, kann dem Kind durch Erklärung gegenüber dem Standesamt den Familiennamen des anderen Elternteils oder einen aus den Familiennamen beider Elternteile gebildeten Doppelnamen erteilen. [§ 1617 Absatz 1 Satz 2 und Absatz 2](#paragraf-1617) gilt entsprechend.
 - **(4)** Die Erteilung des Namens nach den Absätzen 2 und 3 bedarf, wenn das Kind das fünfte Lebensjahr vollendet hat, der Einwilligung des Kindes und in den Fällen des Absatzes 3 auch der Einwilligung des anderen Elternteils, es sei denn, dieser ist bereits verstorben. Die Erklärungen müssen öffentlich beglaubigt werden, die Erklärung nach Absatz 2 jedoch nur, wenn sie nach der Beurkundung der Geburt abgegeben wird. Für die Einwilligung des Kindes gilt [§ 1617c Absatz 1 Satz 2](#paragraf-1617c) entsprechend.
 
 ##### § 1617b Name bei nachträglicher gemeinsamer Sorge oder Scheinvaterschaft <span id="paragraf-1617b" />
 
-- **(1)** Wird eine gemeinsame Sorge der Eltern erst begründet, wenn das Kind bereits einen Geburtsnamen führt, so kann dieser neu bestimmt werden. Hat das Kind das fünfte Lebensjahr vollendet, so ist die Bestimmung nur wirksam, wenn es sich der Bestimmung anschließt. [§ 1617 Absatz 1](#paragraf-1617) bis 3 und 5 sowie [§ 1617c Absatz 1 Satz 2](#paragraf-1617c) gelten entsprechend.
-- **(2)** Wird rechtskräftig festgestellt, dass ein Mann, dessen Familienname Geburtsname des Kindes geworden ist, nicht der Vater des Kindes ist, so erhält das Kind auf seinen Antrag oder, wenn das Kind das fünfte Lebensjahr noch nicht vollendet hat, auch auf Antrag des Mannes den Familiennamen, den die Mutter im Zeitpunkt der Geburt des Kindes führt, als Geburtsnamen. Der Antrag erfolgt durch Erklärung gegenüber dem Standesamt, die öffentlich beglaubigt werden muss. Für den Antrag des Kindes gilt [§ 1617c Absatz 1 Satz 2](#paragraf-1617c) und Absatz 3 entsprechend.
-- **(3)** Erhält das Kind nach Absatz 2 den Familiennamen der Mutter als Geburtsnamen, so gilt [§ 1617a Absatz 2](#paragraf-1617a) und 4 entsprechend, wenn ihr Name aus mehreren Namen besteht.
+- **(1)** Wird eine gemeinsame Sorge der Eltern erst begründet, wenn das Kind bereits einen Geburtsnamen führt, so kann dieser neu bestimmt werden. Hat das Kind das fünfte Lebensjahr vollendet, so ist die Bestimmung nur wirksam, wenn es sich der Bestimmung anschließt. [§ 1617 Absatz 1 bis 3 und 5](#paragraf-1617) sowie [§ 1617c Absatz 1 Satz 2](#paragraf-1617c) gelten entsprechend.
+- **(2)** Wird rechtskräftig festgestellt, dass ein Mann, dessen Familienname Geburtsname des Kindes geworden ist, nicht der Vater des Kindes ist, so erhält das Kind auf seinen Antrag oder, wenn das Kind das fünfte Lebensjahr noch nicht vollendet hat, auch auf Antrag des Mannes den Familiennamen, den die Mutter im Zeitpunkt der Geburt des Kindes führt, als Geburtsnamen. Der Antrag erfolgt durch Erklärung gegenüber dem Standesamt, die öffentlich beglaubigt werden muss. Für den Antrag des Kindes gilt [§ 1617c Absatz 1 Satz 2 und Absatz 3](#paragraf-1617c) entsprechend.
+- **(3)** Erhält das Kind nach Absatz 2 den Familiennamen der Mutter als Geburtsnamen, so gilt [§ 1617a Absatz 2 und 4](#paragraf-1617a) entsprechend, wenn ihr Name aus mehreren Namen besteht.
 
 ##### § 1617c Name bei Namensänderung der Eltern <span id="paragraf-1617c" />
 
@@ -11290,9 +11290,9 @@ generated_by: "pipeline/germany/convert.py"
 ##### § 1617d Name nach Scheidung der Eltern oder Tod eines Elternteils <span id="paragraf-1617d" />
 
 - **(1)** Derjenige Elternteil, dessen Name nicht Ehename geworden ist, dem die elterliche Sorge für ein Kind nach der Scheidung der Eltern allein oder gemeinsam mit dem anderen Elternteil oder nach dem Tod des anderen Elternteils allein zusteht und der das Kind in seinen Haushalt aufgenommen hat, kann durch Erklärung gegenüber dem Standesamt dem Kind einen der folgenden Namen als Geburtsnamen erteilen:
-  - **1.** seinen gemäß [§ 1355 Absatz 5 Satz 2 Nummer 1](#paragraf-1355) und 2 wieder angenommenen Namen oder
+  - **1.** seinen gemäß [§ 1355 Absatz 5 Satz 2 Nummer 1 und 2](#paragraf-1355) wieder angenommenen Namen oder
   - **2.** einen aus seinem wieder angenommenen Namen (Nummer 1) und dem von dem Kind zur Zeit der Erklärung geführten Geburtsnamen gebildeten Doppelnamen.
-  - [§ 1617 Absatz 1 Satz 2](#paragraf-1617) und Absatz 2 gilt entsprechend.
+  - [§ 1617 Absatz 1 Satz 2 und Absatz 2](#paragraf-1617) gilt entsprechend.
 - **(2)** Wenn das Kind das fünfte Lebensjahr vollendet hat, bedarf die Erteilung des Geburtsnamens nach Absatz 1 seiner Einwilligung; [§ 1617c Absatz 1 Satz 2](#paragraf-1617c) gilt entsprechend. Im Fall der Scheidung der Eltern bedarf die Erteilung des Geburtsnamens nach Absatz 1 auch der Einwilligung des anderen Elternteils, wenn das Kind dessen Namen führt oder diesem Elternteil die elterliche Sorge gemeinsam mit dem den Namen erteilenden Elternteil zusteht. Das Familiengericht kann die Einwilligung des anderen Elternteils ersetzen, wenn die Erteilung dem Wohl des Kindes dient.
 - **(3)** Ein volljähriges Kind, dessen einer Elternteil nach Scheidung der Eltern oder Tod des anderen Elternteils einen früheren Namen wieder angenommen hat ([§ 1355 Absatz 5 Satz 2](#paragraf-1355)), kann durch Erklärung gegenüber dem Standesamt seinen Geburtsnamen neu bestimmen, indem es
   - **1.** sich der Namensänderung dieses Elternteils anschließt oder
@@ -11305,14 +11305,14 @@ generated_by: "pipeline/germany/convert.py"
 - **(1)** Der Elternteil, dem die elterliche Sorge für ein Kind allein oder gemeinsam mit dem anderen Elternteil zusteht, und sein Ehegatte, der nicht Elternteil des Kindes ist, können dem Kind, das sie in ihren gemeinsamen Haushalt aufgenommen haben, durch Erklärung gegenüber dem Standesamt einen der folgenden Namen als Geburtsnamen erteilen (Einbenennung):
   - **1.** ihren Ehenamen oder
   - **2.** einen aus ihrem Ehenamen und dem von dem Kind zur Zeit der Erklärung geführten Geburtsnamen gebildeten Doppelnamen.
-  - Im Fall des Satzes 1 Nummer 2 gilt [§ 1617 Absatz 1 Satz 2](#paragraf-1617) und Absatz 2 Nummer 2 entsprechend.
+  - Im Fall des Satzes 1 Nummer 2 gilt [§ 1617 Absatz 1 Satz 2 und Absatz 2 Nummer 2](#paragraf-1617) entsprechend.
 - **(2)** Die Einbenennung bedarf der Einwilligung des anderen Elternteils, wenn das Kind dessen Namen führt oder diesem Elternteil die elterliche Sorge gemeinsam mit dem einbenennenden Elternteil zusteht. Das Familiengericht kann die Einwilligung des anderen Elternteils ersetzen, wenn die Einbenennung dem Wohl des Kindes dient. Wenn das Kind das fünfte Lebensjahr vollendet hat, bedarf die Einbenennung auch seiner Einwilligung.
 - **(3)** Ein volljähriges Kind kann sich entsprechend Absatz 1, auch wenn es nicht im gemeinsamen Haushalt eines Elternteils und des Ehegatten dieses Elternteils lebt, mit deren Einwilligung durch Erklärung gegenüber dem Standesamt selbst einbenennen.
 - **(4)** Wird die Ehe zwischen dem Elternteil und seinem Ehegatten, der nicht Elternteil des Kindes ist, aufgelöst oder scheidet das Kind aus dem gemeinsamen Haushalt aus, so können die Einbenennung durch Erklärung gegenüber dem Standesamt rückgängig machen (Rückbenennung):
   - **1.** jeder Elternteil, dem die elterliche Sorge für das Kind allein oder gemeinsam mit dem anderen Elternteil zusteht, sowie
   - **2.** das Kind selbst, sobald es volljährig ist.
   - In den Fällen des Satzes 1 Nummer 1 gilt Absatz 2 entsprechend.
-- **(5)** Die Erklärungen müssen öffentlich beglaubigt werden. [§ 1617c Absatz 1 Satz 2](#paragraf-1617c) und Absatz 3 gilt entsprechend.
+- **(5)** Die Erklärungen müssen öffentlich beglaubigt werden. [§ 1617c Absatz 1 Satz 2 und Absatz 3](#paragraf-1617c) gilt entsprechend.
 
 ##### § 1617f Geschlechtsangepasste Form des Geburtsnamens nach sorbischer Tradition und ausländischen Rechtsordnungen <span id="paragraf-1617f" />
 
@@ -11330,7 +11330,7 @@ generated_by: "pipeline/germany/convert.py"
 - **(1)** Abweichend von [§ 1616](#paragraf-1616) und ergänzend zu den in den §§ 1617 bis 1617b genannten Möglichkeiten kann zum Geburtsnamen eines minderjährigen Kindes, das der friesischen Volksgruppe angehört, bestimmt werden:
   - **1.** ein gemäß der friesischen Tradition von einem Vornamen eines Elternteils abgeleiteter Name oder
   - **2.** ein nicht durch Bindestrich verbundener Doppelname, der sich aus einem Namen nach Nummer 1 und dem Familiennamen eines Elternteils zusammensetzt; [§ 1617 Absatz 2 Nummer 2](#paragraf-1617) gilt entsprechend.
-- **(2)** Im Fall des [§ 1616](#paragraf-1616) können die gemeinsam sorgeberechtigten Eltern oder der alleinsorgeberechtigte Elternteil den Geburtsnamen des Kindes durch Erklärung gegenüber dem Standesamt, die öffentlich zu beglaubigen ist, nach Absatz 1 neu bestimmen. Die Bestimmung des Geburtsnamens durch einen Elternteil bedarf der Einwilligung des anderen Elternteils. Wenn das Kind das fünfte Lebensjahr vollendet hat, bedarf die Bestimmung auch seiner Einwilligung. Für die Einwilligung des Kindes gilt [§ 1617c Absatz 1 Satz 2](#paragraf-1617c) und 3 entsprechend.
+- **(2)** Im Fall des [§ 1616](#paragraf-1616) können die gemeinsam sorgeberechtigten Eltern oder der alleinsorgeberechtigte Elternteil den Geburtsnamen des Kindes durch Erklärung gegenüber dem Standesamt, die öffentlich zu beglaubigen ist, nach Absatz 1 neu bestimmen. Die Bestimmung des Geburtsnamens durch einen Elternteil bedarf der Einwilligung des anderen Elternteils. Wenn das Kind das fünfte Lebensjahr vollendet hat, bedarf die Bestimmung auch seiner Einwilligung. Für die Einwilligung des Kindes gilt [§ 1617c Absatz 1 Satz 2 und 3](#paragraf-1617c) entsprechend.
 - **(3)** Der nach [§ 1617a Absatz 4](#paragraf-1617a) erforderlichen Einwilligung des anderen Elternteils bedarf es auch dann, wenn das Kind einen Namen erhalten soll, der sich von einem Vornamen dieses Elternteils ableitet. [§ 1617b Absatz 2](#paragraf-1617b) gilt auch, wenn ein von einem Vornamen dieses Mannes abgeleiteter Name Geburtsname des Kindes geworden ist.
 - **(4)** Ändert sich der Vorname des Elternteils, von dem der Geburtsname des Kindes abgeleitet wurde, gilt [§ 1617c Absatz 1](#paragraf-1617c) entsprechend.
 - **(5)** Für die Änderung einer geschlechtsspezifischen Endung des Geburtsnamens des Kindes gilt [§ 1617f](#paragraf-1617f) entsprechend.
@@ -11341,7 +11341,7 @@ generated_by: "pipeline/germany/convert.py"
   - **1.** dem Familiennamen eines nahen Angehörigen an erster Stelle des Doppelnamens und
   - **2.** dem Familiennamen eines Elternteils an zweiter Stelle des Doppelnamens.
   - [§ 1617 Absatz 2 Nummer 2](#paragraf-1617) gilt entsprechend.
-- **(2)** Im Fall des [§ 1616](#paragraf-1616) können die gemeinsam sorgeberechtigten Eltern oder der alleinsorgeberechtigte Elternteil dem Geburtsnamen des Kindes durch Erklärung gegenüber dem Standesamt, die öffentlich zu beglaubigen ist, den Familiennamen eines nahen Angehörigen nach Absatz 1 voranstellen. [§ 1617g Absatz 2 Satz 2](#paragraf-1617g) bis 4 gilt entsprechend.
+- **(2)** Im Fall des [§ 1616](#paragraf-1616) können die gemeinsam sorgeberechtigten Eltern oder der alleinsorgeberechtigte Elternteil dem Geburtsnamen des Kindes durch Erklärung gegenüber dem Standesamt, die öffentlich zu beglaubigen ist, den Familiennamen eines nahen Angehörigen nach Absatz 1 voranstellen. [§ 1617g Absatz 2 Satz 2 bis 4](#paragraf-1617g) gilt entsprechend.
 - **(3)** Die Bestimmung nach Absatz 1 und die Voranstellung nach Absatz 2 bedürfen der Einwilligung des nahen Angehörigen, es sei denn, dieser ist bereits verstorben. Die Einwilligung ist gegenüber dem Standesamt zu erklären; sie muss öffentlich beglaubigt werden.
 
 ##### § 1617i Neubestimmung des Familiennamens durch volljährige Personen <span id="paragraf-1617i" />
@@ -11351,9 +11351,9 @@ generated_by: "pipeline/germany/convert.py"
   - **2.** wenn sie den Familiennamen nur eines Elternteils als Geburtsnamen erhalten hat: indem sie
     - **a)** diesen durch den Familiennamen des anderen Elternteils ersetzt oder
     - **b)** diesem den Familiennamen des anderen Elternteils voranstellt oder anfügt.
-  - In den Fällen des Satzes 1 Nummer 2 Buchstabe a gilt [§ 1617 Absatz 2 Nummer 1](#paragraf-1617) entsprechend, in den Fällen des Satzes 1 Nummer 2 Buchstabe b gilt [§ 1617 Absatz 1 Satz 2](#paragraf-1617) und Absatz 2 Nummer 2 entsprechend. Die Neubestimmung bedarf der Einwilligung desjenigen Elternteils, dessen Name zum neuen Geburtsnamen bestimmt oder dem bisherigen Geburtsnamen vorangestellt oder angefügt wird, es sei denn, der Elternteil ist bereits verstorben.
+  - In den Fällen des Satzes 1 Nummer 2 Buchstabe a gilt [§ 1617 Absatz 2 Nummer 1](#paragraf-1617) entsprechend, in den Fällen des Satzes 1 Nummer 2 Buchstabe b gilt [§ 1617 Absatz 1 Satz 2 und Absatz 2 Nummer 2](#paragraf-1617) entsprechend. Die Neubestimmung bedarf der Einwilligung desjenigen Elternteils, dessen Name zum neuen Geburtsnamen bestimmt oder dem bisherigen Geburtsnamen vorangestellt oder angefügt wird, es sei denn, der Elternteil ist bereits verstorben.
 - **(2)** Gehört eine volljährige Person der friesischen Volksgruppe oder der dänischen Minderheit an und hat sie einen Geburtsnamen nach [§ 1617g](#paragraf-1617g) oder [§ 1617h](#paragraf-1617h) erhalten, so gilt für die Neubestimmung des Geburtsnamens Absatz 1 sinngemäß. Hat eine volljährige Person, die der friesischen Volksgruppe oder der dänischen Minderheit angehört, keinen Geburtsnamen nach [§ 1617g](#paragraf-1617g) oder [§ 1617h](#paragraf-1617h) erhalten, so kann sie ihren Geburtsnamen entsprechend diesen Vorschriften einmalig neu bestimmen.
-- **(3)** Hinsichtlich der nach den Absätzen 1 und 2 wählbaren Namen ist auf den Zeitpunkt der Geburt oder der Annahme als Kind abzustellen; [§ 1617c Absatz 2 Nummer 2](#paragraf-1617c) und Absatz 3 gilt entsprechend.
+- **(3)** Hinsichtlich der nach den Absätzen 1 und 2 wählbaren Namen ist auf den Zeitpunkt der Geburt oder der Annahme als Kind abzustellen; [§ 1617c Absatz 2 Nummer 2 und Absatz 3](#paragraf-1617c) gilt entsprechend.
 - **(4)** Führt eine volljährige Person einen Doppelnamen, so kann sie außer in den Fällen des Absatzes 2 bestimmen, dass
   - **1.** ein vorhandener Bindestrich wegfällt oder
   - **2.** ein Bindestrich hinzugefügt wird, wenn der Doppelname ohne einen Bindestrich gebildet wurde.
@@ -11409,7 +11409,7 @@ generated_by: "pipeline/germany/convert.py"
 ##### § 1626c Persönliche Abgabe; beschränkt geschäftsfähiger Elternteil <span id="paragraf-1626c" />
 
 - **(1)** Die Eltern können die Sorgeerklärungen nur selbst abgeben.
-- **(2)** Die Sorgeerklärung eines beschränkt geschäftsfähigen Elternteils bedarf der Zustimmung seines gesetzlichen Vertreters. Die Zustimmung kann nur von diesem selbst abgegeben werden; [§ 1626b Abs. 1](#paragraf-1626b) und 2 gilt entsprechend. Das Familiengericht hat die Zustimmung auf Antrag des beschränkt geschäftsfähigen Elternteils zu ersetzen, wenn die Sorgeerklärung dem Wohl dieses Elternteils nicht widerspricht.
+- **(2)** Die Sorgeerklärung eines beschränkt geschäftsfähigen Elternteils bedarf der Zustimmung seines gesetzlichen Vertreters. Die Zustimmung kann nur von diesem selbst abgegeben werden; [§ 1626b Abs. 1 und 2](#paragraf-1626b) gilt entsprechend. Das Familiengericht hat die Zustimmung auf Antrag des beschränkt geschäftsfähigen Elternteils zu ersetzen, wenn die Sorgeerklärung dem Wohl dieses Elternteils nicht widerspricht.
 
 ##### § 1626d Form; Mitteilungspflicht <span id="paragraf-1626d" />
 
@@ -11431,7 +11431,7 @@ generated_by: "pipeline/germany/convert.py"
 ##### § 1629 Vertretung des Kindes <span id="paragraf-1629" />
 
 - **(1)** Die elterliche Sorge umfasst die Vertretung des Kindes. Die Eltern vertreten das Kind gemeinschaftlich; ist eine Willenserklärung gegenüber dem Kind abzugeben, so genügt die Abgabe gegenüber einem Elternteil. Ein Elternteil vertritt das Kind allein, soweit er die elterliche Sorge allein ausübt oder ihm die Entscheidung nach [§ 1628](#paragraf-1628) übertragen ist. Bei Gefahr im Verzug ist jeder Elternteil dazu berechtigt, alle Rechtshandlungen vorzunehmen, die zum Wohl des Kindes notwendig sind; der andere Elternteil ist unverzüglich zu unterrichten.
-- **(2)** Der Vater und die Mutter können das Kind insoweit nicht vertreten, als nach [§ 1824](#paragraf-1824) ein Betreuer von der Vertretung des Betreuten ausgeschlossen ist. Steht die elterliche Sorge für ein Kind den Eltern gemeinsam zu, so kann der Elternteil, in dessen Obhut sich das Kind befindet, Unterhaltsansprüche des Kindes gegen den anderen Elternteil geltend machen. Das Familiengericht kann dem Vater und der Mutter nach [§ 1789 Absatz 2 Satz 3](#paragraf-1789) und 4 die Vertretung entziehen; dies gilt nicht für die Feststellung der Vaterschaft.
+- **(2)** Der Vater und die Mutter können das Kind insoweit nicht vertreten, als nach [§ 1824](#paragraf-1824) ein Betreuer von der Vertretung des Betreuten ausgeschlossen ist. Steht die elterliche Sorge für ein Kind den Eltern gemeinsam zu, so kann der Elternteil, in dessen Obhut sich das Kind befindet, Unterhaltsansprüche des Kindes gegen den anderen Elternteil geltend machen. Das Familiengericht kann dem Vater und der Mutter nach [§ 1789 Absatz 2 Satz 3 und 4](#paragraf-1789) die Vertretung entziehen; dies gilt nicht für die Feststellung der Vaterschaft.
 - **(2a)** Der Vater und die Mutter können das Kind in einem gerichtlichen Verfahren nach [§ 1598a Abs. 2](#paragraf-1598a) nicht vertreten.
 - **(3)** Sind die Eltern des Kindes miteinander verheiratet oder besteht zwischen ihnen eine Lebenspartnerschaft, so kann ein Elternteil Unterhaltsansprüche des Kindes gegen den anderen Elternteil nur im eigenen Namen geltend machen, solange
   - **1.** die Eltern getrennt leben oder
@@ -11548,7 +11548,7 @@ generated_by: "pipeline/germany/convert.py"
   - **2.** der Vertrag geringe wirtschaftliche Bedeutung für das Kind hat oder
   - **3.** das Vertragsverhältnis von dem Kind nach Eintritt der Volljährigkeit spätestens zum Ablauf des 19. Lebensjahres ohne eigene Nachteile gekündigt werden kann.
   - [§ 1853 Satz 1 Nummer 2](#paragraf-1853) ist nicht anzuwenden.
-- **(5)** [§ 1854 Nummer 6](#paragraf-1854) bis 8 ist nicht anzuwenden.
+- **(5)** [§ 1854 Nummer 6 bis 8](#paragraf-1854) ist nicht anzuwenden.
 
 ##### § 1644 Ergänzende Vorschriften für genehmigungsbedürftige Rechtsgeschäfte <span id="paragraf-1644" />
 
@@ -11694,7 +11694,7 @@ generated_by: "pipeline/germany/convert.py"
 
 - **(1)** Großeltern und Geschwister haben ein Recht auf Umgang mit dem Kind, wenn dieser dem Wohl des Kindes dient.
 - **(2)** Gleiches gilt für enge Bezugspersonen des Kindes, wenn diese für das Kind tatsächliche Verantwortung tragen oder getragen haben (sozial-familiäre Beziehung). Eine Übernahme tatsächlicher Verantwortung ist in der Regel anzunehmen, wenn die Person mit dem Kind längere Zeit in häuslicher Gemeinschaft zusammengelebt hat.
-- **(3)** [§ 1684 Abs. 2](#paragraf-1684) bis 4 gilt entsprechend. Eine Umgangspflegschaft nach [§ 1684 Abs. 3 Satz 3](#paragraf-1684) bis 5 kann das Familiengericht nur anordnen, wenn die Voraussetzungen des [§ 1666 Abs. 1](#paragraf-1666) erfüllt sind.
+- **(3)** [§ 1684 Abs. 2 bis 4](#paragraf-1684) gilt entsprechend. Eine Umgangspflegschaft nach [§ 1684 Abs. 3 Satz 3 bis 5](#paragraf-1684) kann das Familiengericht nur anordnen, wenn die Voraussetzungen des [§ 1666 Abs. 1](#paragraf-1666) erfüllt sind.
 
 ##### § 1686 Auskunft über die persönlichen Verhältnisse des Kindes <span id="paragraf-1686" />
 
@@ -11705,7 +11705,7 @@ generated_by: "pipeline/germany/convert.py"
 - **(1)** Solange die Vaterschaft eines anderen Mannes besteht, hat der leibliche Vater, der ernsthaftes Interesse an dem Kind gezeigt hat,
   - **1.** ein Recht auf Umgang mit dem Kind, wenn der Umgang dem Kindeswohl dient, und
   - **2.** ein Recht auf Auskunft von jedem Elternteil über die persönlichen Verhältnisse des Kindes, soweit er ein berechtigtes Interesse hat und dies dem Wohl des Kindes nicht widerspricht.
-- **(2)** Hinsichtlich des Rechts auf Umgang mit dem Kind nach Absatz 1 Nummer 1 gilt [§ 1684 Absatz 2](#paragraf-1684) bis 4 entsprechend. Eine Umgangspflegschaft nach [§ 1684 Absatz 3 Satz 3](#paragraf-1684) bis 5 kann das Familiengericht nur anordnen, wenn die Voraussetzungen des [§ 1666 Absatz 1](#paragraf-1666) erfüllt sind.
+- **(2)** Hinsichtlich des Rechts auf Umgang mit dem Kind nach Absatz 1 Nummer 1 gilt [§ 1684 Absatz 2 bis 4](#paragraf-1684) entsprechend. Eine Umgangspflegschaft nach [§ 1684 Absatz 3 Satz 3 bis 5](#paragraf-1684) kann das Familiengericht nur anordnen, wenn die Voraussetzungen des [§ 1666 Absatz 1](#paragraf-1666) erfüllt sind.
 
 ##### § 1687 Ausübung der gemeinsamen Sorge bei Getrenntleben <span id="paragraf-1687" />
 
@@ -11714,7 +11714,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ##### § 1687a Entscheidungsbefugnisse des nicht sorgeberechtigten Elternteils <span id="paragraf-1687a" />
 
-- Für jeden Elternteil, der nicht Inhaber der elterlichen Sorge ist und bei dem sich das Kind mit Einwilligung des anderen Elternteils oder eines sonstigen Inhabers der Sorge oder auf Grund einer gerichtlichen Entscheidung aufhält, gilt [§ 1687 Abs. 1 Satz 4](#paragraf-1687) und 5 und Abs. 2 entsprechend.
+- Für jeden Elternteil, der nicht Inhaber der elterlichen Sorge ist und bei dem sich das Kind mit Einwilligung des anderen Elternteils oder eines sonstigen Inhabers der Sorge oder auf Grund einer gerichtlichen Entscheidung aufhält, gilt [§ 1687 Abs. 1 Satz 4 und 5 und Abs. 2](#paragraf-1687) entsprechend.
 
 ##### § 1687b Sorgerechtliche Befugnisse des Ehegatten <span id="paragraf-1687b" />
 
@@ -11740,7 +11740,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ##### § 1696 Abänderung gerichtlicher Entscheidungen und gerichtlich gebilligter Vergleiche <span id="paragraf-1696" />
 
-- **(1)** Eine Entscheidung zum Sorge- oder Umgangsrecht oder ein gerichtlich gebilligter Vergleich ist zu ändern, wenn dies aus triftigen, das Wohl des Kindes nachhaltig berührenden Gründen angezeigt ist. Entscheidungen nach [§ 1626a Absatz 2](#paragraf-1626a) können gemäß [§ 1671 Absatz 1](#paragraf-1671) geändert werden; [§ 1671 Absatz 4](#paragraf-1671) gilt entsprechend. [§ 1678 Absatz 2](#paragraf-1678), [§ 1680 Absatz 2](#paragraf-1680) sowie [§ 1681 Absatz 1](#paragraf-1681) und 2 bleiben unberührt.
+- **(1)** Eine Entscheidung zum Sorge- oder Umgangsrecht oder ein gerichtlich gebilligter Vergleich ist zu ändern, wenn dies aus triftigen, das Wohl des Kindes nachhaltig berührenden Gründen angezeigt ist. Entscheidungen nach [§ 1626a Absatz 2](#paragraf-1626a) können gemäß [§ 1671 Absatz 1](#paragraf-1671) geändert werden; [§ 1671 Absatz 4](#paragraf-1671) gilt entsprechend. [§ 1678 Absatz 2](#paragraf-1678), [§ 1680 Absatz 2](#paragraf-1680) sowie [§ 1681 Absatz 1 und 2](#paragraf-1681) bleiben unberührt.
 - **(2)** Eine Maßnahme nach den §§ 1666 bis 1667 oder einer anderen Vorschrift des Bürgerlichen Gesetzbuchs, die nur ergriffen werden darf, wenn dies zur Abwendung einer Kindeswohlgefährdung oder zum Wohl des Kindes erforderlich ist (kindesschutzrechtliche Maßnahme), ist aufzuheben, wenn eine Gefahr für das Wohl des Kindes nicht mehr besteht oder die Erforderlichkeit der Maßnahme entfallen ist.
 - **(3)** Eine Anordnung nach § 1632 Absatz 4 ist auf Antrag der Eltern aufzuheben, wenn die Wegnahme des Kindes von der Pflegeperson das Kindeswohl nicht gefährdet.
 
@@ -11859,12 +11859,12 @@ generated_by: "pipeline/germany/convert.py"
 
 - **(1)** Die Einwilligung nach §§ 1746, 1747 und 1749 ist dem Familiengericht gegenüber zu erklären. Die Erklärung bedarf der notariellen Beurkundung. Die Einwilligung wird in dem Zeitpunkt wirksam, in dem sie dem Familiengericht zugeht.
 - **(2)** Die Einwilligung kann nicht unter einer Bedingung oder einer Zeitbestimmung erteilt werden. Sie ist unwiderruflich; die Vorschrift des [§ 1746 Abs. 2](#paragraf-1746) bleibt unberührt.
-- **(3)** Die Einwilligung kann nicht durch einen Vertreter erteilt werden. Ist der Einwilligende in der Geschäftsfähigkeit beschränkt, so bedarf seine Einwilligung nicht der Zustimmung seines gesetzlichen Vertreters. Die Vorschrift des [§ 1746 Abs. 1 Satz 2](#paragraf-1746), 3 bleibt unberührt.
+- **(3)** Die Einwilligung kann nicht durch einen Vertreter erteilt werden. Ist der Einwilligende in der Geschäftsfähigkeit beschränkt, so bedarf seine Einwilligung nicht der Zustimmung seines gesetzlichen Vertreters. Die Vorschrift des [§ 1746 Abs. 1 Satz 2, 3](#paragraf-1746) bleibt unberührt.
 - **(4)** Die Einwilligung verliert ihre Kraft, wenn der Antrag zurückgenommen oder die Annahme versagt wird. Die Einwilligung eines Elternteils verliert ferner ihre Kraft, wenn das Kind nicht innerhalb von drei Jahren seit dem Wirksamwerden der Einwilligung angenommen wird.
 
 ###### § 1751 Wirkung der elterlichen Einwilligung, Verpflichtung zum Unterhalt <span id="paragraf-1751" />
 
-- **(1)** Mit der Einwilligung eines Elternteils in die Annahme ruht die elterliche Sorge dieses Elternteils; die Befugnis zum persönlichen Umgang mit dem Kind darf nicht ausgeübt werden. Das Jugendamt wird Vormund; dies gilt nicht, wenn der andere Elternteil die elterliche Sorge allein ausübt oder wenn bereits ein Vormund bestellt ist. Eine bestehende Pflegschaft bleibt unberührt. Für den Annehmenden gilt während der Zeit der Adoptionspflege [§ 1688 Abs. 1](#paragraf-1688) und 3 entsprechend.
+- **(1)** Mit der Einwilligung eines Elternteils in die Annahme ruht die elterliche Sorge dieses Elternteils; die Befugnis zum persönlichen Umgang mit dem Kind darf nicht ausgeübt werden. Das Jugendamt wird Vormund; dies gilt nicht, wenn der andere Elternteil die elterliche Sorge allein ausübt oder wenn bereits ein Vormund bestellt ist. Eine bestehende Pflegschaft bleibt unberührt. Für den Annehmenden gilt während der Zeit der Adoptionspflege [§ 1688 Abs. 1 und 3](#paragraf-1688) entsprechend.
 - **(2)** Absatz 1 ist nicht anzuwenden auf einen Ehegatten, dessen Kind vom anderen Ehegatten angenommen wird.
 - **(3)** Hat die Einwilligung eines Elternteils ihre Kraft verloren, so hat das Familiengericht die elterliche Sorge dem Elternteil zu übertragen, wenn und soweit dies dem Wohl des Kindes nicht widerspricht.
 - **(4)** Der Annehmende ist dem Kind vor den Verwandten des Kindes zur Gewährung des Unterhalts verpflichtet, sobald die Eltern des Kindes die erforderliche Einwilligung erteilt haben und das Kind in die Obhut des Annehmenden mit dem Ziel der Annahme aufgenommen ist. Will ein Ehegatte ein Kind seines Ehegatten annehmen, so sind die Ehegatten dem Kind vor den anderen Verwandten des Kindes zur Gewährung des Unterhalts verpflichtet, sobald die erforderliche Einwilligung der Eltern des Kindes erteilt und das Kind in die Obhut der Ehegatten aufgenommen ist.
@@ -11900,12 +11900,12 @@ generated_by: "pipeline/germany/convert.py"
 
 ###### § 1757 Name des Kindes <span id="paragraf-1757" />
 
-- **(1)** Das Kind erhält als Geburtsnamen den Familiennamen des Annehmenden. [§ 1617a Absatz 2](#paragraf-1617a) und 4 gilt entsprechend, wobei die Erklärungen vor dem Ausspruch der Annahme gegenüber dem Familiengericht zu erfolgen haben.
-- **(2)** Nimmt ein Ehepaar ein Kind an oder nimmt ein Ehegatte ein Kind des anderen Ehegatten an und führen die Ehegatten keinen Ehenamen, so bestimmen sie den Geburtsnamen des Kindes vor dem Ausspruch der Annahme durch Erklärung gegenüber dem Familiengericht; [§ 1617 Absatz 1](#paragraf-1617) bis 3 und 5 gilt entsprechend. Hat das Kind das fünfte Lebensjahr vollendet, so ist die Bestimmung nur wirksam, wenn es sich der Bestimmung vor dem Ausspruch der Annahme durch Erklärung gegenüber dem Familiengericht anschließt; [§ 1617c Abs. 1 Satz 2](#paragraf-1617c) gilt entsprechend.
+- **(1)** Das Kind erhält als Geburtsnamen den Familiennamen des Annehmenden. [§ 1617a Absatz 2 und 4](#paragraf-1617a) gilt entsprechend, wobei die Erklärungen vor dem Ausspruch der Annahme gegenüber dem Familiengericht zu erfolgen haben.
+- **(2)** Nimmt ein Ehepaar ein Kind an oder nimmt ein Ehegatte ein Kind des anderen Ehegatten an und führen die Ehegatten keinen Ehenamen, so bestimmen sie den Geburtsnamen des Kindes vor dem Ausspruch der Annahme durch Erklärung gegenüber dem Familiengericht; [§ 1617 Absatz 1 bis 3 und 5](#paragraf-1617) gilt entsprechend. Hat das Kind das fünfte Lebensjahr vollendet, so ist die Bestimmung nur wirksam, wenn es sich der Bestimmung vor dem Ausspruch der Annahme durch Erklärung gegenüber dem Familiengericht anschließt; [§ 1617c Abs. 1 Satz 2](#paragraf-1617c) gilt entsprechend.
 - **(3)** Das Familiengericht kann auf Antrag des Annehmenden mit Einwilligung des Kindes mit dem Ausspruch der Annahme
   - **1.** Vornamen des Kindes ändern oder ihm einen oder mehrere neue Vornamen beigeben, wenn dies dem Wohl des Kindes entspricht;
   - **2.** dem neuen Familiennamen des Kindes den bisherigen Familiennamen voranstellen oder anfügen, wenn dies aus schwerwiegenden Gründen zum Wohl des Kindes erforderlich ist.
-  - [§ 1746 Abs. 1 Satz 2](#paragraf-1746), 3, Abs. 3 erster Halbsatz ist entsprechend anzuwenden.
+  - [§ 1746 Abs. 1 Satz 2, 3, Abs. 3](#paragraf-1746) erster Halbsatz ist entsprechend anzuwenden.
 - **(4)** Die §§ 1617f bis 1617h gelten entsprechend.
 
 ###### § 1758 Offenbarungs- und Ausforschungsverbot <span id="paragraf-1758" />
@@ -11926,9 +11926,9 @@ generated_by: "pipeline/germany/convert.py"
   - **c)** durch arglistige Täuschung über wesentliche Umstände zur Erklärung bestimmt worden ist,
   - **d)** widerrechtlich durch Drohung zur Erklärung bestimmt worden ist,
   - **e)** die Einwilligung vor Ablauf der in [§ 1747 Abs. 2 Satz 1](#paragraf-1747) bestimmten Frist erteilt hat.
-- **(3)** Die Aufhebung ist ausgeschlossen, wenn der Erklärende nach Wegfall der Geschäftsunfähigkeit, der Bewusstlosigkeit, der Störung der Geistestätigkeit, der durch die Drohung bestimmten Zwangslage, nach der Entdeckung des Irrtums oder nach Ablauf der in [§ 1747 Abs. 2 Satz 1](#paragraf-1747) bestimmten Frist den Antrag oder die Einwilligung nachgeholt oder sonst zu erkennen gegeben hat, dass das Annahmeverhältnis aufrechterhalten werden soll. Die Vorschriften des [§ 1746 Abs. 1 Satz 2](#paragraf-1746), 3 und des [§ 1750 Abs. 3 Satz 1](#paragraf-1750), 2 sind entsprechend anzuwenden.
+- **(3)** Die Aufhebung ist ausgeschlossen, wenn der Erklärende nach Wegfall der Geschäftsunfähigkeit, der Bewusstlosigkeit, der Störung der Geistestätigkeit, der durch die Drohung bestimmten Zwangslage, nach der Entdeckung des Irrtums oder nach Ablauf der in [§ 1747 Abs. 2 Satz 1](#paragraf-1747) bestimmten Frist den Antrag oder die Einwilligung nachgeholt oder sonst zu erkennen gegeben hat, dass das Annahmeverhältnis aufrechterhalten werden soll. Die Vorschriften des [§ 1746 Abs. 1 Satz 2, 3](#paragraf-1746) und des [§ 1750 Abs. 3 Satz 1, 2](#paragraf-1750) sind entsprechend anzuwenden.
 - **(4)** Die Aufhebung wegen arglistiger Täuschung über wesentliche Umstände ist ferner ausgeschlossen, wenn über Vermögensverhältnisse des Annehmenden oder des Kindes getäuscht worden ist oder wenn die Täuschung ohne Wissen eines Antrags- oder Einwilligungsberechtigten von jemand verübt worden ist, der weder antrags- noch einwilligungsberechtigt noch zur Vermittlung der Annahme befugt war.
-- **(5)** Ist beim Ausspruch der Annahme zu Unrecht angenommen worden, dass ein Elternteil zur Abgabe der Erklärung dauernd außerstande oder sein Aufenthalt dauernd unbekannt sei, so ist die Aufhebung ausgeschlossen, wenn der Elternteil die Einwilligung nachgeholt oder sonst zu erkennen gegeben hat, dass das Annahmeverhältnis aufrechterhalten werden soll. Die Vorschrift des [§ 1750 Abs. 3 Satz 1](#paragraf-1750), 2 ist entsprechend anzuwenden.
+- **(5)** Ist beim Ausspruch der Annahme zu Unrecht angenommen worden, dass ein Elternteil zur Abgabe der Erklärung dauernd außerstande oder sein Aufenthalt dauernd unbekannt sei, so ist die Aufhebung ausgeschlossen, wenn der Elternteil die Einwilligung nachgeholt oder sonst zu erkennen gegeben hat, dass das Annahmeverhältnis aufrechterhalten werden soll. Die Vorschrift des [§ 1750 Abs. 3 Satz 1, 2](#paragraf-1750) ist entsprechend anzuwenden.
 
 ###### § 1761 Aufhebungshindernisse <span id="paragraf-1761" />
 
@@ -11940,7 +11940,7 @@ generated_by: "pipeline/germany/convert.py"
 - **(1)** Antragsberechtigt ist nur derjenige, ohne dessen Antrag oder Einwilligung das Kind angenommen worden ist. Für ein Kind, das geschäftsunfähig oder noch nicht 14 Jahre alt ist, und für den Annehmenden, der geschäftsunfähig ist, können die gesetzlichen Vertreter den Antrag stellen. Im Übrigen kann der Antrag nicht durch einen Vertreter gestellt werden. Ist der Antragsberechtigte in der Geschäftsfähigkeit beschränkt, so ist die Zustimmung des gesetzlichen Vertreters nicht erforderlich.
 - **(2)** Der Antrag kann nur innerhalb eines Jahres gestellt werden, wenn seit der Annahme noch keine drei Jahre verstrichen sind. Die Frist beginnt
   - **a)** in den Fällen des [§ 1760 Abs. 2 Buchstabe a](#paragraf-1760) mit dem Zeitpunkt, in dem der Erklärende zumindest die beschränkte Geschäftsfähigkeit erlangt hat oder in dem dem gesetzlichen Vertreter des geschäftsunfähigen Annehmenden oder des noch nicht 14 Jahre alten oder geschäftsunfähigen Kindes die Erklärung bekannt wird;
-  - **b)** in den Fällen des [§ 1760 Abs. 2 Buchstabe b](#paragraf-1760), c mit dem Zeitpunkt, in dem der Erklärende den Irrtum oder die Täuschung entdeckt;
+  - **b)** in den Fällen des [§ 1760 Abs. 2 Buchstabe b, c](#paragraf-1760) mit dem Zeitpunkt, in dem der Erklärende den Irrtum oder die Täuschung entdeckt;
   - **c)** in dem Falle des [§ 1760 Abs. 2 Buchstabe d](#paragraf-1760) mit dem Zeitpunkt, in dem die Zwangslage aufhört;
   - **d)** in dem Falle des [§ 1760 Abs. 2 Buchstabe e](#paragraf-1760) nach Ablauf der in [§ 1747 Abs. 2 Satz 1](#paragraf-1747) bestimmten Frist;
   - **e)** in den Fällen des [§ 1760 Abs. 5](#paragraf-1760) mit dem Zeitpunkt, in dem dem Elternteil bekannt wird, dass die Annahme ohne seine Einwilligung erfolgt ist.
@@ -11966,7 +11966,7 @@ generated_by: "pipeline/germany/convert.py"
 ###### § 1765 Name des Kindes nach der Aufhebung <span id="paragraf-1765" />
 
 - **(1)** Mit der Aufhebung der Annahme als Kind verliert das Kind das Recht, den Familiennamen des Annehmenden als Geburtsnamen zu führen. Satz 1 ist in den Fällen des [§ 1754 Abs. 1](#paragraf-1754) nicht anzuwenden, wenn das Kind einen Geburtsnamen nach [§ 1757 Abs. 1](#paragraf-1757) führt und das Annahmeverhältnis zu einem Ehegatten allein aufgehoben wird. Ist der Geburtsname zum Ehenamen des Kindes geworden, so bleibt dieser unberührt.
-- **(2)** Auf Antrag des Kindes kann das Familiengericht mit der Aufhebung anordnen, dass das Kind den Familiennamen behält, den es durch die Annahme erworben hat, wenn das Kind ein berechtigtes Interesse an der Führung dieses Namens hat. [§ 1746 Abs. 1 Satz 2](#paragraf-1746), 3 ist entsprechend anzuwenden.
+- **(2)** Auf Antrag des Kindes kann das Familiengericht mit der Aufhebung anordnen, dass das Kind den Familiennamen behält, den es durch die Annahme erworben hat, wenn das Kind ein berechtigtes Interesse an der Führung dieses Namens hat. [§ 1746 Abs. 1 Satz 2, 3](#paragraf-1746) ist entsprechend anzuwenden.
 - **(3)** Ist der durch die Annahme erworbene Name zum Ehenamen geworden, so hat das Familiengericht auf gemeinsamen Antrag der Ehegatten mit der Aufhebung anzuordnen, dass die Ehegatten als Ehenamen den Geburtsnamen führen, den das Kind vor der Annahme geführt hat.
 
 ###### § 1766 Ehe zwischen Annehmendem und Kind <span id="paragraf-1766" />
@@ -11980,7 +11980,7 @@ generated_by: "pipeline/germany/convert.py"
   - **1.** seit mindestens vier Jahren oder
   - **2.** als Eltern eines gemeinschaftlichen Kindes mit diesem
   - eheähnlich zusammenleben. Sie liegt in der Regel nicht vor, wenn ein Partner mit einem Dritten verheiratet ist.
-- **(3)** Ist der Annehmende mit einem Dritten verheiratet, so kann er das Kind seines Partners nur allein annehmen. Die Einwilligung des Dritten in die Annahme ist erforderlich. [§ 1749 Absatz 1 Satz 2](#paragraf-1749) und 3 und Absatz 2 gilt entsprechend.
+- **(3)** Ist der Annehmende mit einem Dritten verheiratet, so kann er das Kind seines Partners nur allein annehmen. Die Einwilligung des Dritten in die Annahme ist erforderlich. [§ 1749 Absatz 1 Satz 2 und 3 und Absatz 2](#paragraf-1749) gilt entsprechend.
 
 ##### Untertitel 2 Annahme Volljähriger <span id="gliederung-040020070020" />
 
@@ -11990,7 +11990,7 @@ generated_by: "pipeline/germany/convert.py"
 - **(2)** Für die Annahme Volljähriger gelten die Vorschriften über die Annahme Minderjähriger sinngemäß, soweit sich aus den folgenden Vorschriften nichts anderes ergibt.
 - **(3)** [§ 1757](#paragraf-1757) ist mit der Maßgabe anzuwenden, dass
   - **1.** der Angenommene den Familiennamen des Annehmenden nach Absatz 1 nicht erhält, wenn er der Namensänderung widerspricht,
-  - **2.** zusätzlich die Möglichkeit besteht, einen aus dem bisherigen Familiennamen des Angenommenen und dem Familiennamen des Annehmenden gebildeten Doppelnamen zum Geburtsnamen zu bestimmen; [§ 1617 Absatz 1 Satz 2](#paragraf-1617) und Absatz 2 Nummer 2 gilt entsprechend.
+  - **2.** zusätzlich die Möglichkeit besteht, einen aus dem bisherigen Familiennamen des Angenommenen und dem Familiennamen des Annehmenden gebildeten Doppelnamen zum Geburtsnamen zu bestimmen; [§ 1617 Absatz 1 Satz 2 und Absatz 2 Nummer 2](#paragraf-1617) gilt entsprechend.
   - [§ 1757 Absatz 3 Satz 1 Nummer 2](#paragraf-1757) ist nicht anzuwenden.
 - **(4)** Zur Annahme eines Verheirateten als Kind ist die Einwilligung seines Ehegatten erforderlich. Die Änderung des Geburtsnamens erstreckt sich auf den Ehenamen des Angenommenen nur dann, wenn sich auch der Ehegatte der Namensänderung anschließt.
 - **(5)** Die Erklärungen nach den Absätzen 3 und 4 müssen öffentlich beglaubigt und vor dem Ausspruch der Annahme gegenüber dem Familiengericht abgegeben werden.
@@ -12013,7 +12013,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ###### § 1771 Aufhebung des Annahmeverhältnisses <span id="paragraf-1771" />
 
-- Das Familiengericht kann das Annahmeverhältnis, das zu einem Volljährigen begründet worden ist, auf Antrag des Annehmenden und des Angenommenen aufheben, wenn ein wichtiger Grund vorliegt. Im Übrigen kann das Annahmeverhältnis nur in sinngemäßer Anwendung der Vorschrift des [§ 1760 Abs. 1](#paragraf-1760) bis 5 aufgehoben werden. An die Stelle der Einwilligung des Kindes tritt der Antrag des Anzunehmenden.
+- Das Familiengericht kann das Annahmeverhältnis, das zu einem Volljährigen begründet worden ist, auf Antrag des Annehmenden und des Angenommenen aufheben, wenn ein wichtiger Grund vorliegt. Im Übrigen kann das Annahmeverhältnis nur in sinngemäßer Anwendung der Vorschrift des [§ 1760 Abs. 1 bis 5](#paragraf-1760) aufgehoben werden. An die Stelle der Einwilligung des Kindes tritt der Antrag des Anzunehmenden.
 
 ###### § 1772 Annahme mit den Wirkungen der Minderjährigenannahme <span id="paragraf-1772" />
 
@@ -12023,7 +12023,7 @@ generated_by: "pipeline/germany/convert.py"
   - **c)** der Annehmende das Kind seines Ehegatten annimmt oder
   - **d)** der Anzunehmende in dem Zeitpunkt, in dem der Antrag auf Annahme bei dem Familiengericht eingereicht wird, noch nicht volljährig ist.
   - Eine solche Bestimmung darf nicht getroffen werden, wenn ihr überwiegende Interessen der Eltern des Anzunehmenden entgegenstehen.
-- **(2)** Das Annahmeverhältnis kann in den Fällen des Absatzes 1 nur in sinngemäßer Anwendung der Vorschrift des [§ 1760 Abs. 1](#paragraf-1760) bis 5 aufgehoben werden. An die Stelle der Einwilligung des Kindes tritt der Antrag des Anzunehmenden.
+- **(2)** Das Annahmeverhältnis kann in den Fällen des Absatzes 1 nur in sinngemäßer Anwendung der Vorschrift des [§ 1760 Abs. 1 bis 5](#paragraf-1760) aufgehoben werden. An die Stelle der Einwilligung des Kindes tritt der Antrag des Anzunehmenden.
 
 ### Abschnitt 3 Vormundschaft, Pflegschaft für Minderjährige, rechtliche Betreuung, sonstige Pflegschaft <span id="gliederung-040030" />
 
@@ -12098,7 +12098,7 @@ generated_by: "pipeline/germany/convert.py"
   - **3.** ihren persönlichen Verhältnissen und ihrer Vermögenslage sowie
   - **4.** ihrer Fähigkeit und Bereitschaft zur Zusammenarbeit mit den anderen an der Erziehung des Mündels beteiligten Personen
   - geeignet sein, die Vormundschaft so zu führen, wie es das Wohl des Mündels erfordert.
-- **(2)** Eine natürliche Person, die geeignet und bereit ist, die Vormundschaft ehrenamtlich zu führen, hat gegenüber den in [§ 1774 Absatz 1 Nummer 2](#paragraf-1774) bis 4 genannten Vormündern Vorrang. Von ihrer Eignung ist auch dann auszugehen, wenn ein zusätzlicher Pfleger nach [§ 1776](#paragraf-1776) bestellt wird.
+- **(2)** Eine natürliche Person, die geeignet und bereit ist, die Vormundschaft ehrenamtlich zu führen, hat gegenüber den in [§ 1774 Absatz 1 Nummer 2 bis 4](#paragraf-1774) genannten Vormündern Vorrang. Von ihrer Eignung ist auch dann auszugehen, wenn ein zusätzlicher Pfleger nach [§ 1776](#paragraf-1776) bestellt wird.
 
 ###### § 1780 Berücksichtigung der beruflichen Belastung des Berufs- und Vereinsvormunds <span id="paragraf-1780" />
 
@@ -12149,7 +12149,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ###### § 1786 Amtsvormundschaft bei Fehlen eines sorgeberechtigten Elternteils <span id="paragraf-1786" />
 
-- Mit der Geburt eines Kindes, dessen Eltern nicht miteinander verheiratet sind und das eines Vormunds bedarf, wird das Jugendamt Vormund, wenn das Kind seinen gewöhnlichen Aufenthalt im Inland hat. Dies gilt nicht, wenn bereits vor der Geburt des Kindes ein Vormund bestellt ist. Wurde die Vaterschaft nach [§ 1592 Nummer 1](#paragraf-1592) oder 2 durch Anfechtung beseitigt und bedarf das Kind eines Vormunds, so wird das Jugendamt in dem Zeitpunkt Vormund, in dem die Entscheidung rechtskräftig wird.
+- Mit der Geburt eines Kindes, dessen Eltern nicht miteinander verheiratet sind und das eines Vormunds bedarf, wird das Jugendamt Vormund, wenn das Kind seinen gewöhnlichen Aufenthalt im Inland hat. Dies gilt nicht, wenn bereits vor der Geburt des Kindes ein Vormund bestellt ist. Wurde die Vaterschaft nach [§ 1592 Nummer 1 oder 2](#paragraf-1592) durch Anfechtung beseitigt und bedarf das Kind eines Vormunds, so wird das Jugendamt in dem Zeitpunkt Vormund, in dem die Entscheidung rechtskräftig wird.
 
 ###### § 1787 Amtsvormundschaft bei vertraulicher Geburt <span id="paragraf-1787" />
 
@@ -12192,7 +12192,7 @@ generated_by: "pipeline/germany/convert.py"
 - **(2)** Vormünder und Pfleger sind zur gegenseitigen Information und Zusammenarbeit im Interesse des Mündels zu dessen Wohl verpflichtet.
 - **(3)** Der nach [§ 1776](#paragraf-1776) bestellte Pfleger hat bei seinen Entscheidungen die Auffassung des Vormunds einzubeziehen.
 - **(4)** Der nach [§ 1777](#paragraf-1777) bestellte Pfleger und der Vormund entscheiden in Angelegenheiten, für die ihnen die Sorge gemeinsam zusteht, in gegenseitigem Einvernehmen.
-- **(5)** In den Fällen der Absätze 1 und 4 gilt [§ 1629 Absatz 1 Satz 2](#paragraf-1629) und 4 entsprechend.
+- **(5)** In den Fällen der Absätze 1 und 4 gilt [§ 1629 Absatz 1 Satz 2 und 4](#paragraf-1629) entsprechend.
 
 ###### § 1793 Entscheidung bei Meinungsverschiedenheiten <span id="paragraf-1793" />
 
@@ -12241,7 +12241,7 @@ generated_by: "pipeline/germany/convert.py"
 ###### § 1798 Grundsätze und Pflichten des Vormunds in der Vermögenssorge <span id="paragraf-1798" />
 
 - **(1)** Der Vormund hat die Vermögenssorge zum Wohl des Mündels unter Berücksichtigung der Grundsätze einer wirtschaftlichen Vermögensverwaltung und der wachsenden Bedürfnisse des Mündels zu selbständigem und verantwortungsbewusstem Handeln wahrzunehmen. Er ist dabei zum Schutz und Erhalt des Mündelvermögens verpflichtet.
-- **(2)** Für die Pflichten des Vormunds bei der Vermögenssorge gelten im Übrigen [§ 1835 Absatz 1](#paragraf-1835) bis 5 sowie die §§ 1836, 1837 und 1839 bis 1847 entsprechend. Das Vermögensverzeichnis soll das bei Anordnung der Vormundschaft vorhandene Vermögen erfassen. Das Familiengericht hat das Vermögensverzeichnis dem Mündel zur Kenntnis zu geben, soweit dies dem Wohl des Mündels nicht widerspricht und der Mündel aufgrund seines Entwicklungsstands in der Lage ist, das Verzeichnis zur Kenntnis zu nehmen.
+- **(2)** Für die Pflichten des Vormunds bei der Vermögenssorge gelten im Übrigen [§ 1835 Absatz 1 bis 5](#paragraf-1835) sowie die §§ 1836, 1837 und 1839 bis 1847 entsprechend. Das Vermögensverzeichnis soll das bei Anordnung der Vormundschaft vorhandene Vermögen erfassen. Das Familiengericht hat das Vermögensverzeichnis dem Mündel zur Kenntnis zu geben, soweit dies dem Wohl des Mündels nicht widerspricht und der Mündel aufgrund seines Entwicklungsstands in der Lage ist, das Verzeichnis zur Kenntnis zu nehmen.
 - **(3)** Der Vormund kann nicht in Vertretung des Mündels Schenkungen machen. Ausgenommen sind Schenkungen, durch die einer sittlichen Pflicht oder einer auf den Anstand zu nehmenden Rücksicht entsprochen wird.
 
 ###### § 1799 Genehmigungsbedürftige Rechtsgeschäfte <span id="paragraf-1799" />
@@ -12259,8 +12259,8 @@ generated_by: "pipeline/germany/convert.py"
 ###### § 1801 Befreite Vormundschaft <span id="paragraf-1801" />
 
 - **(1)** Für das Jugendamt, den Vereinsvormund und den Vormundschaftsverein als Vormund gilt [§ 1859 Absatz 1](#paragraf-1859) entsprechend.
-- **(2)** Das Familiengericht kann auf Antrag Vormünder von den Beschränkungen bei der Vermögenssorge befreien, wenn eine Gefährdung des Mündelvermögens nicht zu besorgen ist. [§ 1860 Absatz 1](#paragraf-1860) bis 3 gilt entsprechend.
-- **(3)** Eltern können unter Beachtung der Voraussetzungen des [§ 1782](#paragraf-1782) einen von ihnen benannten Vormund von den Beschränkungen nach den §§ 1845, 1848 und 1849 Absatz 1 Satz 1 Nummer 1 und 2, Satz 2 sowie [§ 1865 Absatz 1](#paragraf-1865) befreien. [§ 1859 Absatz 1 Satz 2](#paragraf-1859) und 3 gilt entsprechend.
+- **(2)** Das Familiengericht kann auf Antrag Vormünder von den Beschränkungen bei der Vermögenssorge befreien, wenn eine Gefährdung des Mündelvermögens nicht zu besorgen ist. [§ 1860 Absatz 1 bis 3](#paragraf-1860) gilt entsprechend.
+- **(3)** Eltern können unter Beachtung der Voraussetzungen des [§ 1782](#paragraf-1782) einen von ihnen benannten Vormund von den Beschränkungen nach den §§ 1845, 1848 und 1849 Absatz 1 Satz 1 Nummer 1 und 2, Satz 2 sowie [§ 1865 Absatz 1](#paragraf-1865) befreien. [§ 1859 Absatz 1 Satz 2 und 3](#paragraf-1859) gilt entsprechend.
 - **(4)** Das Familiengericht hat die Befreiungen aufzuheben, wenn ihre Voraussetzungen nicht mehr vorliegen oder bei ihrer Fortgeltung eine Gefährdung des Mündelvermögens zu besorgen wäre.
 
 ##### Untertitel 3 Beratung und Aufsicht durch das Familiengericht <span id="gliederung-040030010030" />
@@ -12268,7 +12268,7 @@ generated_by: "pipeline/germany/convert.py"
 ###### § 1802 Allgemeine Vorschriften <span id="paragraf-1802" />
 
 - **(1)** Das Familiengericht unterstützt den Vormund und berät ihn über seine Rechte und Pflichten bei der Wahrnehmung seiner Aufgaben. [§ 1861 Absatz 2](#paragraf-1861) gilt entsprechend.
-- **(2)** Das Familiengericht führt über die gesamte Tätigkeit des Vormunds die Aufsicht. Es hat dabei insbesondere auf die Einhaltung der Pflichten der Amtsführung des Vormunds unter Berücksichtigung der Rechte des Mündels sowie der Grundsätze und Pflichten des Vormunds in der Personen- und Vermögenssorge zu achten. [§ 1862 Absatz 3](#paragraf-1862) und 4 sowie die §§ 1863 bis 1867, 1666, 1666a und 1696 gelten entsprechend. Das Familiengericht kann dem Vormund aufgeben, eine Versicherung gegen Schäden, die er dem Mündel zufügen kann, einzugehen.
+- **(2)** Das Familiengericht führt über die gesamte Tätigkeit des Vormunds die Aufsicht. Es hat dabei insbesondere auf die Einhaltung der Pflichten der Amtsführung des Vormunds unter Berücksichtigung der Rechte des Mündels sowie der Grundsätze und Pflichten des Vormunds in der Personen- und Vermögenssorge zu achten. [§ 1862 Absatz 3 und 4](#paragraf-1862) sowie die §§ 1863 bis 1867, 1666, 1666a und 1696 gelten entsprechend. Das Familiengericht kann dem Vormund aufgeben, eine Versicherung gegen Schäden, die er dem Mündel zufügen kann, einzugehen.
 
 ###### § 1803 Persönliche Anhörung; Besprechung mit dem Mündel <span id="paragraf-1803" />
 
@@ -12282,7 +12282,7 @@ generated_by: "pipeline/germany/convert.py"
 
 - **(1)** Das Familiengericht hat den Vormund zu entlassen, wenn
   - **1.** die Fortführung des Amtes durch ihn, insbesondere wegen Verletzung seiner Pflichten, das Interesse oder Wohl des Mündels gefährden würde,
-  - **2.** er als Vormund gemäß [§ 1774 Absatz 1 Nummer 2](#paragraf-1774) bis 4 bestellt wurde und jetzt eine andere Person geeignet und bereit ist, die Vormundschaft ehrenamtlich zu führen, es sei denn, die Entlassung widerspricht dem Wohl des Mündels,
+  - **2.** er als Vormund gemäß [§ 1774 Absatz 1 Nummer 2 bis 4](#paragraf-1774) bestellt wurde und jetzt eine andere Person geeignet und bereit ist, die Vormundschaft ehrenamtlich zu führen, es sei denn, die Entlassung widerspricht dem Wohl des Mündels,
   - **3.** er als Vereinsvormund bestellt wurde und aus dem Arbeitsverhältnis mit dem Verein ausscheidet,
   - **4.** nach seiner Bestellung Umstände bekannt werden oder eintreten, die seiner Bestellung gemäß [§ 1784](#paragraf-1784) entgegenstehen oder
   - **5.** ein sonstiger wichtiger Grund für die Entlassung vorliegt.
@@ -12298,7 +12298,7 @@ generated_by: "pipeline/germany/convert.py"
 ###### § 1805 Bestellung eines neuen Vormunds <span id="paragraf-1805" />
 
 - **(1)** Wird der Vormund entlassen oder verstirbt er, hat das Familiengericht unverzüglich einen neuen Vormund zu bestellen. Die §§ 1778 bis 1785 gelten entsprechend.
-- **(2)** Wird der Vereinsvormund gemäß [§ 1804 Absatz 1 Nummer 3](#paragraf-1804) oder Absatz 2 Nummer 2 entlassen, kann das Familiengericht statt der Entlassung des Vereinsvormunds feststellen, dass dieser die Vormundschaft künftig als Privatperson weiterführt, wenn dies dem Wohl des Mündels dient.
+- **(2)** Wird der Vereinsvormund gemäß [§ 1804 Absatz 1 Nummer 3 oder Absatz 2 Nummer 2](#paragraf-1804) entlassen, kann das Familiengericht statt der Entlassung des Vereinsvormunds feststellen, dass dieser die Vormundschaft künftig als Privatperson weiterführt, wenn dies dem Wohl des Mündels dient.
 
 ###### § 1806 Ende der Vormundschaft <span id="paragraf-1806" />
 
@@ -12306,7 +12306,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ###### § 1807 Vermögensherausgabe, Schlussrechnungslegung und Fortführung der Geschäfte <span id="paragraf-1807" />
 
-- Bei Beendigung der Vormundschaft finden die §§ 1872 bis 1874 mit der Maßgabe entsprechende Anwendung, dass [§ 1872 Absatz 4](#paragraf-1872) für Vormünder gilt, die bei Beendigung ihres Amtes gemäß [§ 1801 Absatz 1](#paragraf-1801) und 3 befreit waren.
+- Bei Beendigung der Vormundschaft finden die §§ 1872 bis 1874 mit der Maßgabe entsprechende Anwendung, dass [§ 1872 Absatz 4](#paragraf-1872) für Vormünder gilt, die bei Beendigung ihres Amtes gemäß [§ 1801 Absatz 1 und 3](#paragraf-1801) befreit waren.
 
 ##### Untertitel 5 Vergütung und Aufwendungsersatz <span id="gliederung-040030010050" />
 
@@ -12335,7 +12335,7 @@ generated_by: "pipeline/germany/convert.py"
 - **(2)** Der Erblasser kann durch letztwillige Verfügung, der Zuwendende bei der Zuwendung
   - **1.** einen Zuwendungspfleger benennen,
   - **2.** den Zuwendungspfleger von den Beschränkungen gemäß den §§ 1843, 1845, 1846, 1848, 1849 Absatz 1 Satz 1 Nummer 1 und 2 und Satz 2 sowie [§ 1865](#paragraf-1865) befreien.
-  - In den Fällen des Satzes 1 Nummer 1 gilt [§ 1783](#paragraf-1783) entsprechend. In den Fällen des Satzes 1 Nummer 2 gilt [§ 1859 Absatz 1 Satz 2](#paragraf-1859) und 3 entsprechend.
+  - In den Fällen des Satzes 1 Nummer 1 gilt [§ 1783](#paragraf-1783) entsprechend. In den Fällen des Satzes 1 Nummer 2 gilt [§ 1859 Absatz 1 Satz 2 und 3](#paragraf-1859) entsprechend.
 - **(3)** Das Familiengericht hat die Befreiungen nach Absatz 2 Satz 1 Nummer 2 aufzuheben, wenn sie das Vermögen des Pfleglings erheblich gefährden. Solange der Zuwendende lebt, ist zu einer Abweichung der von ihm erteilten Befreiungen seine Zustimmung erforderlich und genügend. Ist er zur Abgabe einer Erklärung dauerhaft außerstande oder ist sein Aufenthalt dauerhaft unbekannt, so hat das Familiengericht unter Beachtung der Voraussetzung des Satzes 1 die Zustimmung zu ersetzen.
 - **(4)** Sofern der Pflegling nicht mittellos ist, bestimmt sich die Höhe des Stundensatzes des Zuwendungspflegers nach seinen für die Führung der Pflegschaftsgeschäfte nutzbaren Fachkenntnissen sowie nach dem Umfang und der Schwierigkeit der Pflegschaftsgeschäfte. [§ 1881](#paragraf-1881) gilt entsprechend.
 
@@ -12410,7 +12410,7 @@ generated_by: "pipeline/germany/convert.py"
 
 - **(1)** Wer von der Einleitung eines Verfahrens über die Bestellung eines Betreuers für einen Volljährigen Kenntnis erlangt und ein Dokument besitzt, in dem der Volljährige eine andere Person mit der Wahrnehmung seiner Angelegenheiten bevollmächtigt hat, hat das Betreuungsgericht hierüber unverzüglich zu unterrichten. Das Betreuungsgericht kann die Vorlage einer Abschrift verlangen.
 - **(2)** Folgende Maßnahmen eines Bevollmächtigten setzen voraus, dass die Vollmacht schriftlich erteilt ist und diese Maßnahmen ausdrücklich umfasst:
-  - **1.** die Einwilligung sowie ihr Widerruf oder die Nichteinwilligung in Maßnahmen nach [§ 1829 Absatz 1 Satz 1](#paragraf-1829) und Absatz 2,
+  - **1.** die Einwilligung sowie ihr Widerruf oder die Nichteinwilligung in Maßnahmen nach [§ 1829 Absatz 1 Satz 1 und Absatz 2](#paragraf-1829),
   - **2.** die Unterbringung nach [§ 1831](#paragraf-1831) und die Einwilligung in Maßnahmen nach [§ 1831 Absatz 4](#paragraf-1831),
   - **3.** die Einwilligung in eine ärztliche Zwangsmaßnahme nach [§ 1832](#paragraf-1832) und die Verbringung nach [§ 1832 Absatz 5](#paragraf-1832).
 - **(3)** Das Betreuungsgericht bestellt einen Kontrollbetreuer, wenn die Bestellung erforderlich ist, weil
@@ -12439,7 +12439,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ###### § 1822 Auskunftspflicht gegenüber nahestehenden Angehörigen <span id="paragraf-1822" />
 
-- Der Betreuer hat nahestehenden Angehörigen und sonstigen Vertrauenspersonen des Betreuten auf Verlangen Auskunft über dessen persönliche Lebensumstände zu erteilen, soweit dies einem nach [§ 1821 Absatz 2](#paragraf-1821) bis 4 zu beachtenden Wunsch oder dem mutmaßlichen Willen des Betreuten entspricht und dem Betreuer zuzumuten ist.
+- Der Betreuer hat nahestehenden Angehörigen und sonstigen Vertrauenspersonen des Betreuten auf Verlangen Auskunft über dessen persönliche Lebensumstände zu erteilen, soweit dies einem nach [§ 1821 Absatz 2 bis 4](#paragraf-1821) zu beachtenden Wunsch oder dem mutmaßlichen Willen des Betreuten entspricht und dem Betreuer zuzumuten ist.
 
 ###### § 1823 Vertretungsmacht des Betreuers <span id="paragraf-1823" />
 
@@ -12536,12 +12536,12 @@ generated_by: "pipeline/germany/convert.py"
   - **5.** die Durchführung der ärztlichen Zwangsmaßnahme außerhalb des Krankenhauses dem nach [§ 1827](#paragraf-1827) zu beachtenden und nach [§ 1828](#paragraf-1828) festgestellten Willen des Betreuten entspricht.
 - **(3)** Die Einwilligung in die ärztliche Zwangsmaßnahme bedarf der Genehmigung des Betreuungsgerichts. Der Betreuer soll dem Gericht die Dokumentation nach [§ 1828 Absatz 3](#paragraf-1828) sowie konkrete Angaben dazu übermitteln, wie, von wem und in welchem zeitlichen Rahmen nach Absatz 1 Satz 1 Nummer 4 versucht wurde, den Betreuten von der Notwendigkeit der ärztlichen Maßnahme zu überzeugen, und welche anderen den Betreuten weniger belastenden Maßnahmen nach Absatz 1 Satz 1 Nummer 5 geprüft wurden und welche dieser Maßnahmen mit welchem Ergebnis angewendet wurden.
 - **(4)** Der Betreuer hat die Einwilligung in die ärztliche Zwangsmaßnahme zu widerrufen, wenn ihre Voraussetzungen weggefallen sind. Er hat den Widerruf dem Betreuungsgericht unverzüglich anzuzeigen.
-- **(5)** Kommt eine ärztliche Zwangsmaßnahme in Betracht, so gilt für die Verbringung des Betreuten gegen seinen natürlichen Willen zu einem Aufenthalt in ein Krankenhaus oder zu einem anderen Ort der Durchführung der ärztlichen Zwangsmaßnahme [§ 1831 Absatz 1 Nummer 2](#paragraf-1831), Absatz 2 und 3 Satz 1 entsprechend.
+- **(5)** Kommt eine ärztliche Zwangsmaßnahme in Betracht, so gilt für die Verbringung des Betreuten gegen seinen natürlichen Willen zu einem Aufenthalt in ein Krankenhaus oder zu einem anderen Ort der Durchführung der ärztlichen Zwangsmaßnahme [§ 1831 Absatz 1 Nummer 2, Absatz 2 und 3 Satz 1](#paragraf-1831) entsprechend.
 - **(6)** Die Absätze 1 bis 5 gelten nach Maßgabe des [§ 1820 Absatz 2 Nummer 3](#paragraf-1820) für einen Bevollmächtigten entsprechend.
 
 ###### § 1833 Aufgabe von Wohnraum des Betreuten <span id="paragraf-1833" />
 
-- **(1)** Eine Aufgabe von Wohnraum, der vom Betreuten selbst genutzt wird, durch den Betreuer ist nur nach Maßgabe des [§ 1821 Absatz 2](#paragraf-1821) bis 4 zulässig. Eine Gefährdung im Sinne des [§ 1821 Absatz 3 Nummer 1](#paragraf-1821) liegt insbesondere dann vor, wenn eine Finanzierung des Wohnraums trotz Ausschöpfung aller dem Betreuten zur Verfügung stehenden Ressourcen nicht möglich ist oder eine häusliche Versorgung trotz umfassender Zuhilfenahme aller ambulanten Dienste zu einer erheblichen gesundheitlichen Gefährdung des Betreuten führen würde.
+- **(1)** Eine Aufgabe von Wohnraum, der vom Betreuten selbst genutzt wird, durch den Betreuer ist nur nach Maßgabe des [§ 1821 Absatz 2 bis 4](#paragraf-1821) zulässig. Eine Gefährdung im Sinne des [§ 1821 Absatz 3 Nummer 1](#paragraf-1821) liegt insbesondere dann vor, wenn eine Finanzierung des Wohnraums trotz Ausschöpfung aller dem Betreuten zur Verfügung stehenden Ressourcen nicht möglich ist oder eine häusliche Versorgung trotz umfassender Zuhilfenahme aller ambulanten Dienste zu einer erheblichen gesundheitlichen Gefährdung des Betreuten führen würde.
 - **(2)** Beabsichtigt der Betreuer, vom Betreuten selbst genutzten Wohnraum aufzugeben, so hat er dies unter Angabe der Gründe und der Sichtweise des Betreuten dem Betreuungsgericht unverzüglich anzuzeigen. Ist mit einer Aufgabe des Wohnraums aus anderen Gründen zu rechnen, so hat der Betreuer auch dies sowie die von ihm beabsichtigten Maßnahmen dem Betreuungsgericht unverzüglich anzuzeigen, wenn sein Aufgabenkreis die entsprechende Angelegenheit umfasst.
 - **(3)** Der Betreuer bedarf bei vom Betreuten selbst genutzten Wohnraum der Genehmigung des Betreuungsgerichts
   - **1.** zur Kündigung des Mietverhältnisses,
@@ -12752,7 +12752,7 @@ generated_by: "pipeline/germany/convert.py"
 
 - **(1)** Befreite Betreuer sind entbunden
   - **1.** von der Pflicht zur Sperrvereinbarung nach [§ 1845](#paragraf-1845),
-  - **2.** von den Beschränkungen nach [§ 1849 Absatz 1 Satz 1 Nummer 1](#paragraf-1849) und 2, Satz 2 und
+  - **2.** von den Beschränkungen nach [§ 1849 Absatz 1 Satz 1 Nummer 1 und 2, Satz 2](#paragraf-1849) und
   - **3.** von der Pflicht zur Rechnungslegung nach [§ 1865](#paragraf-1865).
   - Sie haben dem Betreuungsgericht jährlich eine Übersicht über den Bestand des ihrer Verwaltung unterliegenden Vermögens des Betreuten (Vermögensübersicht) einzureichen. Das Betreuungsgericht kann anordnen, dass die Vermögensübersicht in längeren, höchstens fünfjährigen Zeiträumen einzureichen ist.
 - **(2)** Befreite Betreuer sind
@@ -12767,7 +12767,7 @@ generated_by: "pipeline/germany/convert.py"
 ###### § 1860 Befreiungen auf Anordnung des Gerichts <span id="paragraf-1860" />
 
 - **(1)** Das Betreuungsgericht kann den Betreuer auf dessen Antrag von den Beschränkungen nach den §§ 1841, 1845, 1848 und 1849 Absatz 1 Satz 1 Nummer 1 und 2 sowie Satz 2 ganz oder teilweise befreien, wenn der Wert des Vermögens des Betreuten ohne Berücksichtigung von Immobilien und Verbindlichkeiten 6 000 Euro nicht übersteigt.
-- **(2)** Das Betreuungsgericht kann den Betreuer auf dessen Antrag von den Beschränkungen nach den §§ 1848, 1849 Absatz 1 Satz 1 Nummer 1 und 2 sowie Satz 2 und nach [§ 1854 Nummer 2](#paragraf-1854) bis 5 befreien, soweit mit der Vermögensverwaltung der Betrieb eines Erwerbsgeschäfts verbunden ist oder besondere Gründe der Vermögensverwaltung dies erfordern.
+- **(2)** Das Betreuungsgericht kann den Betreuer auf dessen Antrag von den Beschränkungen nach den §§ 1848, 1849 Absatz 1 Satz 1 Nummer 1 und 2 sowie Satz 2 und nach [§ 1854 Nummer 2 bis 5](#paragraf-1854) befreien, soweit mit der Vermögensverwaltung der Betrieb eines Erwerbsgeschäfts verbunden ist oder besondere Gründe der Vermögensverwaltung dies erfordern.
 - **(3)** Das Betreuungsgericht kann den Betreuer auf dessen Antrag von den Beschränkungen nach [§ 1845 Absatz 2](#paragraf-1845), den §§ 1848 und 1849 Absatz 1 Satz 1 Nummer 1 und 2 sowie Satz 2 befreien, wenn ein Wertpapierdepot des Betreuten häufige Wertpapiergeschäfte erfordert und der Betreuer über hinreichende Kapitalmarktkenntnis und Erfahrung verfügt.
 - **(4)** Eine Befreiung gemäß den Absätzen 1 bis 3 kann das Betreuungsgericht nur anordnen, wenn eine Gefährdung im Sinne des [§ 1821 Absatz 3 Nummer 1](#paragraf-1821) nicht zu besorgen ist.
 - **(5)** Das Betreuungsgericht hat eine Befreiung aufzuheben, wenn ihre Voraussetzungen nicht mehr vorliegen.
@@ -12902,7 +12902,7 @@ generated_by: "pipeline/germany/convert.py"
 - **(1)** Zur Abgeltung seines Anspruchs auf Aufwendungsersatz kann der Betreuer für die Führung jeder Betreuung, für die er keine Vergütung erhält, vom Betreuten einen pauschalen Geldbetrag verlangen (Aufwandspauschale). Dieser entspricht für ein Jahr dem 18fachen dessen, was einem Zeugen als Höchstbetrag der Entschädigung für eine Stunde versäumter Arbeitszeit (§ 22 des Justizvergütungs- und -entschädigungsgesetzes) gewährt werden kann. Hat der Betreuer für solche Aufwendungen bereits Vorschuss oder Ersatz erhalten, so verringert sich die Aufwandspauschale entsprechend.
 - **(2)** Sind mehrere Betreuer bestellt, kann jeder Betreuer den Anspruch auf Aufwandspauschale geltend machen. In den Fällen der Bestellung eines Verhinderungsbetreuers nach [§ 1817 Absatz 4](#paragraf-1817) kann dieser den Anspruch auf Aufwandspauschale nur für den Zeitraum geltend machen, in dem er tatsächlich tätig geworden ist.
 - **(3)** Die Aufwandspauschale ist jährlich zu zahlen, erstmals ein Jahr nach Bestellung des Betreuers. Endet das Amt des Betreuers, ist die Aufwandspauschale anteilig nach den Monaten des bis zur Beendigung des Amtes laufenden Betreuungsjahres zu zahlen; ein angefangener Monat gilt als voller Monat.
-- **(4)** Der Anspruch erlischt, wenn er nicht binnen sechs Monaten nach Ablauf des Jahres, in dem der Anspruch entstanden ist, gerichtlich geltend gemacht wird. [§ 1877 Absatz 4 Satz 2](#paragraf-1877) und 3 gilt entsprechend. Ist der Anspruch einmalig ausdrücklich gerichtlich geltend gemacht worden, so gilt in den Folgejahren die Einreichung des Jahresberichts jeweils als Antrag, es sei denn, der Betreuer verzichtet ausdrücklich auf eine weitere Geltendmachung.
+- **(4)** Der Anspruch erlischt, wenn er nicht binnen sechs Monaten nach Ablauf des Jahres, in dem der Anspruch entstanden ist, gerichtlich geltend gemacht wird. [§ 1877 Absatz 4 Satz 2 und 3](#paragraf-1877) gilt entsprechend. Ist der Anspruch einmalig ausdrücklich gerichtlich geltend gemacht worden, so gilt in den Folgejahren die Einreichung des Jahresberichts jeweils als Antrag, es sei denn, der Betreuer verzichtet ausdrücklich auf eine weitere Geltendmachung.
 
 ###### § 1879 Zahlung aus der Staatskasse <span id="paragraf-1879" />
 
@@ -13004,7 +13004,7 @@ generated_by: "pipeline/germany/convert.py"
 #### § 1929 Fernere Ordnungen <span id="paragraf-1929" />
 
 - **(1)** Gesetzliche Erben der fünften Ordnung und der ferneren Ordnungen sind die entfernteren Voreltern des Erblassers und deren Abkömmlinge.
-- **(2)** Die Vorschrift des [§ 1928 Abs. 2](#paragraf-1928), 3 findet entsprechende Anwendung.
+- **(2)** Die Vorschrift des [§ 1928 Abs. 2, 3](#paragraf-1928) findet entsprechende Anwendung.
 
 #### § 1930 Rangfolge der Ordnungen <span id="paragraf-1930" />
 
@@ -13559,7 +13559,7 @@ generated_by: "pipeline/germany/convert.py"
 ###### § 2042 Auseinandersetzung <span id="paragraf-2042" />
 
 - **(1)** Jeder Miterbe kann jederzeit die Auseinandersetzung verlangen, soweit sich nicht aus den §§ 2043 bis 2045 ein anderes ergibt.
-- **(2)** Die Vorschriften des [§ 749 Abs. 2](#paragraf-749), 3 und der §§ 750 bis 758 finden Anwendung.
+- **(2)** Die Vorschriften des [§ 749 Abs. 2, 3](#paragraf-749) und der §§ 750 bis 758 finden Anwendung.
 
 ###### § 2043 Aufschub der Auseinandersetzung <span id="paragraf-2043" />
 
@@ -13568,7 +13568,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ###### § 2044 Ausschluss der Auseinandersetzung <span id="paragraf-2044" />
 
-- **(1)** Der Erblasser kann durch letztwillige Verfügung die Auseinandersetzung in Ansehung des Nachlasses oder einzelner Nachlassgegenstände ausschließen oder von der Einhaltung einer Kündigungsfrist abhängig machen. Die Vorschriften des [§ 749 Abs. 2](#paragraf-749), 3, der §§ 750, 751 und des [§ 1010 Abs. 1](#paragraf-1010) finden entsprechende Anwendung.
+- **(1)** Der Erblasser kann durch letztwillige Verfügung die Auseinandersetzung in Ansehung des Nachlasses oder einzelner Nachlassgegenstände ausschließen oder von der Einhaltung einer Kündigungsfrist abhängig machen. Die Vorschriften des [§ 749 Abs. 2, 3](#paragraf-749), der §§ 750, 751 und des [§ 1010 Abs. 1](#paragraf-1010) finden entsprechende Anwendung.
 - **(2)** Die Verfügung wird unwirksam, wenn 30 Jahre seit dem Eintritt des Erbfalls verstrichen sind. Der Erblasser kann jedoch anordnen, dass die Verfügung bis zum Eintritt eines bestimmten Ereignisses in der Person eines Miterben oder, falls er eine Nacherbfolge oder ein Vermächtnis anordnet, bis zum Eintritt der Nacherbfolge oder bis zum Anfall des Vermächtnisses gelten soll. Ist der Miterbe, in dessen Person das Ereignis eintreten soll, eine juristische Person, so bewendet es bei der dreißigjährigen Frist.
 
 ###### § 2045 Aufschub der Auseinandersetzung <span id="paragraf-2045" />
@@ -14223,7 +14223,7 @@ generated_by: "pipeline/germany/convert.py"
 
 - **(1)** Der Vermächtnisnehmer kann das Vermächtnis nicht mehr ausschlagen, wenn er es angenommen hat.
 - **(2)** Die Annahme sowie die Ausschlagung des Vermächtnisses erfolgt durch Erklärung gegenüber dem Beschwerten. Die Erklärung kann erst nach dem Eintritt des Erbfalls abgegeben werden; sie ist unwirksam, wenn sie unter einer Bedingung oder einer Zeitbestimmung abgegeben wird.
-- **(3)** Die für die Annahme und die Ausschlagung einer Erbschaft geltenden Vorschriften des [§ 1950](#paragraf-1950), des [§ 1952 Abs. 1](#paragraf-1952), 3 und des [§ 1953 Abs. 1](#paragraf-1953), 2 finden entsprechende Anwendung.
+- **(3)** Die für die Annahme und die Ausschlagung einer Erbschaft geltenden Vorschriften des [§ 1950](#paragraf-1950), des [§ 1952 Abs. 1, 3](#paragraf-1952) und des [§ 1953 Abs. 1, 2](#paragraf-1953) finden entsprechende Anwendung.
 
 ##### § 2181 Fälligkeit bei Beliebigkeit <span id="paragraf-2181" />
 
@@ -14441,7 +14441,7 @@ generated_by: "pipeline/germany/convert.py"
 
 ##### § 2226 Kündigung durch den Testamentsvollstrecker <span id="paragraf-2226" />
 
-- Der Testamentsvollstrecker kann das Amt jederzeit kündigen. Die Kündigung erfolgt durch Erklärung gegenüber dem Nachlassgericht. Die Vorschrift des [§ 671 Abs. 2](#paragraf-671), 3 findet entsprechende Anwendung.
+- Der Testamentsvollstrecker kann das Amt jederzeit kündigen. Die Kündigung erfolgt durch Erklärung gegenüber dem Nachlassgericht. Die Vorschrift des [§ 671 Abs. 2, 3](#paragraf-671) findet entsprechende Anwendung.
 
 ##### § 2227 Entlassung des Testamentsvollstreckers <span id="paragraf-2227" />
 
@@ -14497,7 +14497,7 @@ generated_by: "pipeline/germany/convert.py"
 
 - **(1)** Ist zu besorgen, dass der Erblasser früher sterben werde, als die Errichtung eines Testaments vor einem Notar möglich ist, so kann er das Testament zur Niederschrift des Bürgermeisters der Gemeinde, in der er sich aufhält, errichten. Der Bürgermeister muss zu der Beurkundung zwei Zeugen zuziehen. Als Zeuge kann nicht zugezogen werden, wer in dem zu beurkundenden Testament bedacht oder zum Testamentsvollstrecker ernannt wird; die Vorschriften der §§ 7 und 27 des Beurkundungsgesetzes gelten entsprechend. Für die Errichtung gelten die Vorschriften der §§ 2232, 2233 sowie die Vorschriften der §§ 2, 4, 5 Abs. 1, der §§ 6 bis 8 Absatz 1, der §§ 9, 10, 11 Abs. 1 Satz 2, Abs. 2, § 13 Abs. 1, 3, §§ 16, 17, 23, 24, 26 Abs. 1 Nr. 3, 4, Abs. 2, §§ 27, 28, 30, 32, 34, 35 des Beurkundungsgesetzes; der Bürgermeister tritt an die Stelle des Notars. Die Niederschrift muss auch von den Zeugen unterschrieben werden. Vermag der Erblasser nach seinen Angaben oder nach der Überzeugung des Bürgermeisters seinen Namen nicht zu schreiben, so wird die Unterschrift des Erblassers durch die Feststellung dieser Angabe oder Überzeugung in der Niederschrift ersetzt.
 - **(2)** Die Besorgnis, dass die Errichtung eines Testaments vor einem Notar nicht mehr möglich sein werde, soll in der Niederschrift festgestellt werden. Der Gültigkeit des Testaments steht nicht entgegen, dass die Besorgnis nicht begründet war.
-- **(3)** Der Bürgermeister soll den Erblasser darauf hinweisen, dass das Testament seine Gültigkeit verliert, wenn der Erblasser den Ablauf der in [§ 2252 Abs. 1](#paragraf-2252), 2 vorgesehenen Frist überlebt. Er soll in der Niederschrift feststellen, dass dieser Hinweis gegeben ist.
+- **(3)** Der Bürgermeister soll den Erblasser darauf hinweisen, dass das Testament seine Gültigkeit verliert, wenn der Erblasser den Ablauf der in [§ 2252 Abs. 1, 2](#paragraf-2252) vorgesehenen Frist überlebt. Er soll in der Niederschrift feststellen, dass dieser Hinweis gegeben ist.
 - **(4)** (weggefallen)
 - **(5)** Das Testament kann auch vor demjenigen errichtet werden, der nach den gesetzlichen Vorschriften zur Vertretung des Bürgermeisters befugt ist. Der Vertreter soll in der Niederschrift angeben, worauf sich seine Vertretungsbefugnis stützt.
 - **(6)** Sind bei Abfassung der Niederschrift über die Errichtung des in den vorstehenden Absätzen vorgesehenen Testaments Formfehler unterlaufen, ist aber dennoch mit Sicherheit anzunehmen, dass das Testament eine zuverlässige Wiedergabe der Erklärung des Erblassers enthält, so steht der Formverstoß der Wirksamkeit der Beurkundung nicht entgegen.
@@ -14590,7 +14590,7 @@ generated_by: "pipeline/germany/convert.py"
 ##### § 2268 Wirkung der Ehenichtigkeit oder -auflösung <span id="paragraf-2268" />
 
 - **(1)** Ein gemeinschaftliches Testament ist in den Fällen des [§ 2077](#paragraf-2077) seinem ganzen Inhalt nach unwirksam.
-- **(2)** Wird die Ehe vor dem Tode eines der Ehegatten aufgelöst oder liegen die Voraussetzungen des [§ 2077 Abs. 1 Satz 2](#paragraf-2077) oder 3 vor, so bleiben die Verfügungen insoweit wirksam, als anzunehmen ist, dass sie auch für diesen Fall getroffen sein würden.
+- **(2)** Wird die Ehe vor dem Tode eines der Ehegatten aufgelöst oder liegen die Voraussetzungen des [§ 2077 Abs. 1 Satz 2 oder 3](#paragraf-2077) vor, so bleiben die Verfügungen insoweit wirksam, als anzunehmen ist, dass sie auch für diesen Fall getroffen sein würden.
 
 ##### § 2269 Gegenseitige Einsetzung <span id="paragraf-2269" />
 
@@ -14728,7 +14728,7 @@ generated_by: "pipeline/germany/convert.py"
 
 #### § 2297 Rücktritt durch Testament <span id="paragraf-2297" />
 
-- Soweit der Erblasser zum Rücktritt berechtigt ist, kann er nach dem Tode des anderen Vertragschließenden die vertragsmäßige Verfügung durch Testament aufheben. In den Fällen des [§ 2294](#paragraf-2294) findet die Vorschrift des [§ 2336 Abs. 2](#paragraf-2336) und 3 entsprechende Anwendung.
+- Soweit der Erblasser zum Rücktritt berechtigt ist, kann er nach dem Tode des anderen Vertragschließenden die vertragsmäßige Verfügung durch Testament aufheben. In den Fällen des [§ 2294](#paragraf-2294) findet die Vorschrift des [§ 2336 Abs. 2 und 3](#paragraf-2336) entsprechende Anwendung.
 
 #### § 2298 Gegenseitiger Erbvertrag <span id="paragraf-2298" />
 
@@ -14745,7 +14745,7 @@ generated_by: "pipeline/germany/convert.py"
 #### § 2300 Anwendung der §§ 2259 und 2263; Rücknahme aus der amtlichen oder notariellen Verwahrung <span id="paragraf-2300" />
 
 - **(1)** Die §§ 2259 und 2263 sind auf den Erbvertrag entsprechend anzuwenden.
-- **(2)** Ein Erbvertrag, der nur Verfügungen von Todes wegen enthält, kann aus der amtlichen oder notariellen Verwahrung zurückgenommen und den Vertragsschließenden zurückgegeben werden. Die Rückgabe kann nur an alle Vertragsschließenden gemeinschaftlich erfolgen; [§ 2290 Absatz 1 Satz 2](#paragraf-2290) und Absatz 2 gilt entsprechend. Wird ein Erbvertrag nach den Sätzen 1 und 2 zurückgenommen, gilt [§ 2256 Abs. 1](#paragraf-2256) entsprechend.
+- **(2)** Ein Erbvertrag, der nur Verfügungen von Todes wegen enthält, kann aus der amtlichen oder notariellen Verwahrung zurückgenommen und den Vertragsschließenden zurückgegeben werden. Die Rückgabe kann nur an alle Vertragsschließenden gemeinschaftlich erfolgen; [§ 2290 Absatz 1 Satz 2 und Absatz 2](#paragraf-2290) gilt entsprechend. Wird ein Erbvertrag nach den Sätzen 1 und 2 zurückgenommen, gilt [§ 2256 Abs. 1](#paragraf-2256) entsprechend.
 
 #### § 2301 Schenkungsversprechen von Todes wegen <span id="paragraf-2301" />
 
@@ -14901,7 +14901,7 @@ generated_by: "pipeline/germany/convert.py"
 #### § 2331a Stundung <span id="paragraf-2331a" />
 
 - **(1)** Der Erbe kann Stundung des Pflichtteils verlangen, wenn die sofortige Erfüllung des gesamten Anspruchs für den Erben wegen der Art der Nachlassgegenstände eine unbillige Härte wäre, insbesondere wenn sie ihn zur Aufgabe des Familienheims oder zur Veräußerung eines Wirtschaftsguts zwingen würde, das für den Erben und seine Familie die wirtschaftliche Lebensgrundlage bildet. Die Interessen des Pflichtteilsberechtigten sind angemessen zu berücksichtigen.
-- **(2)** Für die Entscheidung über eine Stundung ist, wenn der Anspruch nicht bestritten wird, das Nachlassgericht zuständig. [§ 1382 Abs. 2](#paragraf-1382) bis 6 gilt entsprechend; an die Stelle des Familiengerichts tritt das Nachlassgericht.
+- **(2)** Für die Entscheidung über eine Stundung ist, wenn der Anspruch nicht bestritten wird, das Nachlassgericht zuständig. [§ 1382 Abs. 2 bis 6](#paragraf-1382) gilt entsprechend; an die Stelle des Familiengerichts tritt das Nachlassgericht.
 
 #### § 2332 Verjährung <span id="paragraf-2332" />
 

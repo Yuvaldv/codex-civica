@@ -83,7 +83,7 @@ generated_by: "pipeline/germany/convert.py"
 #### § 6 Vorsitz <span id="paragraf-6" />
 
 - **(1)** Die Bundesregierung beruft die Vorsitzende oder den Vorsitzenden auf gemeinsamen Vorschlag der Spitzenorganisationen der Arbeitgeber und der Arbeitnehmer.
-- **(2)** Wird von den Spitzenorganisationen kein gemeinsamer Vorschlag unterbreitet, beruft die Bundesregierung jeweils eine Vorsitzende oder einen Vorsitzenden auf Vorschlag der Spitzenorganisationen der Arbeitgeber und der Arbeitnehmer. Der Vorsitz wechselt zwischen den Vorsitzenden nach jeder Beschlussfassung nach [§ 9](#paragraf-9). Über den erstmaligen Vorsitz entscheidet das Los. [§ 5 Absatz 1 Satz 3](#paragraf-5) und 4 gilt entsprechend.
+- **(2)** Wird von den Spitzenorganisationen kein gemeinsamer Vorschlag unterbreitet, beruft die Bundesregierung jeweils eine Vorsitzende oder einen Vorsitzenden auf Vorschlag der Spitzenorganisationen der Arbeitgeber und der Arbeitnehmer. Der Vorsitz wechselt zwischen den Vorsitzenden nach jeder Beschlussfassung nach [§ 9](#paragraf-9). Über den erstmaligen Vorsitz entscheidet das Los. [§ 5 Absatz 1 Satz 3 und 4](#paragraf-5) gilt entsprechend.
 - **(3)** Scheidet die Vorsitzende oder der Vorsitzende aus, wird nach Maßgabe der Absätze 1 und 2 eine neue Vorsitzende oder ein neuer Vorsitzender berufen.
 
 #### § 7 Beratende Mitglieder <span id="paragraf-7" />
@@ -92,7 +92,7 @@ generated_by: "pipeline/germany/convert.py"
   - **1.** einer Spitzenorganisation der Arbeitgeber oder Arbeitnehmer,
   - **2.** einer Vereinigung der Arbeitgeber oder einer Gewerkschaft oder
   - **3.** einer Einrichtung, die von den in der Nummer 1 oder Nummer 2 genannten Vereinigungen getragen wird.
-  - [§ 5 Absatz 1 Satz 3](#paragraf-5) und 4 und Absatz 2 gilt entsprechend.
+  - [§ 5 Absatz 1 Satz 3 und 4 und Absatz 2](#paragraf-5) gilt entsprechend.
 - **(2)** Die beratenden Mitglieder unterstützen die Mindestlohnkommission insbesondere bei der Prüfung nach [§ 9 Absatz 2](#paragraf-9) durch die Einbringung wissenschaftlichen Sachverstands. Sie haben das Recht, an den Beratungen der Mindestlohnkommission teilzunehmen.
 
 #### § 8 Rechtsstellung der Mitglieder <span id="paragraf-8" />
@@ -208,15 +208,15 @@ generated_by: "pipeline/germany/convert.py"
 
 ### § 18 Zusammenarbeit der in- und ausländischen Behörden <span id="paragraf-18" />
 
-- **(1)** Die Behörden der Zollverwaltung unterrichten die zuständigen örtlichen Landesfinanzbehörden über Meldungen nach [§ 16 Absatz 1](#paragraf-16) und 3. Auf die Informationen zu den Meldungen nach [§ 16 Absatz 2](#paragraf-16) können die Landesfinanzbehörden über das Binnenmarkt-Informationssystem zugreifen.
+- **(1)** Die Behörden der Zollverwaltung unterrichten die zuständigen örtlichen Landesfinanzbehörden über Meldungen nach [§ 16 Absatz 1 und 3](#paragraf-16). Auf die Informationen zu den Meldungen nach [§ 16 Absatz 2](#paragraf-16) können die Landesfinanzbehörden über das Binnenmarkt-Informationssystem zugreifen.
 - **(2)** Die Behörden der Zollverwaltung und die übrigen in § 2 des Schwarzarbeitsbekämpfungsgesetzes genannten Behörden dürfen nach Maßgabe der datenschutzrechtlichen Vorschriften auch mit Behörden anderer Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum zusammenarbeiten, die diesem Gesetz entsprechende Aufgaben durchführen oder für die Bekämpfung illegaler Beschäftigung zuständig sind oder Auskünfte geben können, ob ein Arbeitgeber seine Verpflichtungen nach § 20 erfüllt. Die Regelungen über die internationale Rechtshilfe in Strafsachen bleiben hiervon unberührt.
-- **(3)** Die Behörden der Zollverwaltung unterrichten das Gewerbezentralregister über rechtskräftige Bußgeldentscheidungen nach [§ 21 Absatz 1](#paragraf-21) bis 3, sofern die Geldbuße mehr als zweihundert Euro beträgt.
+- **(3)** Die Behörden der Zollverwaltung unterrichten das Gewerbezentralregister über rechtskräftige Bußgeldentscheidungen nach [§ 21 Absatz 1 bis 3](#paragraf-21), sofern die Geldbuße mehr als zweihundert Euro beträgt.
 
 ### § 19 Ausschluss von der Vergabe öffentlicher Aufträge <span id="paragraf-19" />
 
 - **(1)** Von der Teilnahme an einem Wettbewerb um einen Liefer-, Bau- oder Dienstleistungsauftrag der in §§ 99 und 100 des Gesetzes gegen Wettbewerbsbeschränkungen genannten Auftraggeber sollen Bewerberinnen oder Bewerber für eine angemessene Zeit bis zur nachgewiesenen Wiederherstellung ihrer Zuverlässigkeit ausgeschlossen werden, die wegen eines Verstoßes nach § 21 Absatz 1 Nummer 1 bis 10, 12 und 13 oder Absatz 2 mit einer Geldbuße von wenigstens zweitausendfünfhundert Euro belegt worden sind.
 - **(2)** Die für die Verfolgung oder Ahndung der Ordnungswidrigkeiten nach § 21 Absatz 1 Nummer 1 bis 10, 12 und 13 oder Absatz 2 zuständigen Behörden dürfen öffentlichen Auftraggebern nach § 99 des Gesetzes gegen Wettbewerbsbeschränkungen und solchen Stellen, die von öffentlichen Auftraggebern zugelassene Präqualifikationsverzeichnisse oder Unternehmer- und Lieferantenverzeichnisse führen, auf Verlangen die erforderlichen Auskünfte geben.
-- **(3)** Öffentliche Auftraggeber nach Absatz 2 fordern im Rahmen ihrer Tätigkeit beim Wettbewerbsregister Auskünfte über rechtskräftige Bußgeldentscheidungen wegen einer Ordnungswidrigkeit nach [§ 21 Absatz 1 Nummer 1](#paragraf-21) bis 10, 12 und 13 oder Absatz 2 an oder verlangen von Bewerberinnen oder Bewerbern eine Erklärung, dass die Voraussetzungen für einen Ausschluss nach Absatz 1 nicht vorliegen. Im Falle einer Erklärung der Bewerberin oder des Bewerbers können öffentliche Auftraggeber nach Absatz 2 jederzeit zusätzlich Auskünfte des Wettbewerbsregisters anfordern.
+- **(3)** Öffentliche Auftraggeber nach Absatz 2 fordern im Rahmen ihrer Tätigkeit beim Wettbewerbsregister Auskünfte über rechtskräftige Bußgeldentscheidungen wegen einer Ordnungswidrigkeit nach [§ 21 Absatz 1 Nummer 1 bis 10, 12 und 13 oder Absatz 2](#paragraf-21) an oder verlangen von Bewerberinnen oder Bewerbern eine Erklärung, dass die Voraussetzungen für einen Ausschluss nach Absatz 1 nicht vorliegen. Im Falle einer Erklärung der Bewerberin oder des Bewerbers können öffentliche Auftraggeber nach Absatz 2 jederzeit zusätzlich Auskünfte des Wettbewerbsregisters anfordern.
 - **(4)** Bei Aufträgen mit einem geschätzten Auftragswert ab 50 000 Euro ohne Umsatzsteuer fordert der öffentliche Auftraggeber nach Absatz 2 für die Bewerberin oder den Bewerber, die oder der den Zuschlag erhalten soll, vor der Zuschlagserteilung eine Auskunft aus dem Wettbewerbsregisters an.
 - **(5)** Vor der Entscheidung über den Ausschluss ist die Bewerberin oder der Bewerber zu hören.
 
@@ -232,13 +232,13 @@ generated_by: "pipeline/germany/convert.py"
   - **3.** entgegen § 15 in Verbindung mit § 5 Absatz 1 Satz 1 Nummer 3 Buchstabe a des Schwarzarbeitsbekämpfungsgesetzes eine dort genannte Auskunft nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig erteilt,
   - **4.** entgegen § 15 in Verbindung mit § 5 Absatz 1 Satz 1 Nummer 3 Buchstabe b des Schwarzarbeitsbekämpfungsgesetzes eine dort genannte Unterlage nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig bereitstellt oder nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vorlegt,
   - **5.** entgegen § 15 in Verbindung mit § 5 Absatz 1 Satz 1 Nummer 4 des Schwarzarbeitsbekämpfungsgesetzes die Einsicht in eine dort genannte Unterlage nicht, nicht richtig oder nicht rechtzeitig ermöglicht,
-  - **6.** entgegen [§ 16 Absatz 1 Satz 1](#paragraf-16), Absatz 2 Satz 1 oder Absatz 3 Satz 1 eine Anmeldung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig vorlegt oder nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig zuleitet,
+  - **6.** entgegen [§ 16 Absatz 1 Satz 1, Absatz 2 Satz 1 oder Absatz 3 Satz 1](#paragraf-16) eine Anmeldung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig vorlegt oder nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig zuleitet,
   - **7.** entgegen [§ 16 Absatz 1 Satz 3](#paragraf-16), auch in Verbindung mit Absatz 2 Satz 2 oder Absatz 3 Satz 2, eine Änderungsmeldung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig macht,
   - **8.** entgegen [§ 17 Absatz 1 Satz 1](#paragraf-17), auch in Verbindung mit Satz 2, eine Aufzeichnung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstellt oder nicht oder nicht mindestens zwei Jahre aufbewahrt,
   - **9.** entgegen [§ 17 Absatz 2](#paragraf-17) eine Unterlage nicht, nicht richtig, nicht vollständig oder nicht in der vorgeschriebenen Weise bereithält,
   - **10.** entgegen [§ 17 Absatz 2a Satz 1](#paragraf-17) nicht sicherstellt, dass die dort genannten Unterlagen zur Verfügung stehen,
   - **11.** entgegen [§ 17 Absatz 2a Satz 2](#paragraf-17) eine Unterlage nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig vorlegt,
-  - **12.** entgegen [§ 17 Absatz 2b Satz 1](#paragraf-17) oder 3 eine Unterlage nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig übermittelt oder
+  - **12.** entgegen [§ 17 Absatz 2b Satz 1 oder 3](#paragraf-17) eine Unterlage nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig übermittelt oder
   - **13.** entgegen [§ 20](#paragraf-20) das dort genannte Arbeitsentgelt nicht oder nicht rechtzeitig zahlt.
 - **(2)** Ordnungswidrig handelt, wer Werk- oder Dienstleistungen in erheblichem Umfang ausführen lässt, indem er als Unternehmer einen anderen Unternehmer beauftragt, von dem er weiß oder fahrlässig nicht weiß, dass dieser bei der Erfüllung dieses Auftrags
   - **1.** entgegen [§ 20](#paragraf-20) das dort genannte Arbeitsentgelt nicht oder nicht rechtzeitig zahlt oder
