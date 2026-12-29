@@ -91,7 +91,7 @@ def page_words(markdown: str) -> list[str]:
         lines.append(line)
     text = "\n".join(lines).replace(f" {EXTRA} ", " ", 1) if f" {EXTRA} " in "\n".join(lines) else "\n".join(lines)
     text = re.sub(r"<br/>|</?(?:table|thead|tbody|tr|t[dh])(?: [^>]*)?>|<img [^>]*>|<span [^>]*/>", " ", text)
-    text = re.sub(r"</?(?:sub|sup|b|i|u|small)>|(?<!\\)\*\*", "", text)
+    text = re.sub(r"</?(?:sub|sup|b|i|u|small|del)>|(?<!\\)\*\*", "", text)
     text = re.sub(r"(?<!\\)\[((?:\\.|[^\]\\])*)\]\([^)]*\)", r"\1", text)
     return html.unescape(re.sub(r"\\(.)", r"\1", text)).split()
 

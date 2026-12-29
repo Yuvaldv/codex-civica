@@ -94,6 +94,13 @@ def read(ident: str):
         return ident, None, repr(error)
 
 
+def targets_of() -> dict[str, Target]:
+    """Where links can lead to, for the texts of other sources."""
+    idents = sorted(p.stem for p in (RAW / "xml").glob("*.zip"))
+    with ProcessPoolExecutor(min(max(1, (os.cpu_count() or 2) - 2), 8)) as pool:
+        return {i: found[0] for i, found, error in pool.map(read, idents, chunksize=16) if not error}
+
+
 _shared: dict = {}
 
 
