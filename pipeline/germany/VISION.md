@@ -10,8 +10,8 @@ regulations that a digital gazette could fill. What is left exists only as scans
 - a few scanned issues since 1999 ("a scan" in `data/germany/gaps-more.md`).
 
 **Rules.** Text stays verbatim German: no corrections, no guesses, list what is uncertain. Never print or look for the key,
-never put it in the chat or the repo. Start from `origin/germany`, work on a branch `germany-vision` and push only that.
-Never push or merge to `main` (every push there publishes the site) or `germany`. No pull request.
+never put it in the chat or the repo. Work on the branch `germany` and push only that.
+Never push or merge to `main` (every push there publishes the site). No pull request.
 The user is not technical: report in short, plain English, and call things laws, regulations or treaties, not "texts".
 
 ## Part 1: a test of at most 60 pages
@@ -46,4 +46,4 @@ when the user has said yes to that price.
    `Line`s that `gazette_pdf.Reader` works with, so that columns, languages, headings and items are treated as for digital PDFs.
 3. Set a budget for each run that the user has agreed to, keep every answer, and be able to go on after a stop.
 4. Every page made from a scan says so (`recognised: true`; the site already has this for Israel), with the uncertain places listed.
-5. Commit and push in portions to `germany-vision`, and finish with what is done, what is missing and what is uncertain.
+5. Commit and push in portions to `germany`, and finish with what is done, what is missing and what is uncertain.

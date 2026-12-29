@@ -70,6 +70,7 @@ python pipeline/germany/treaties.py --year 2015       # → treaties/germany; ab
 python pipeline/germany/fetch_bgbl.py 1/2024/144 …    # issues since 2023, from recht.bund.de, 30 seconds apart
 python pipeline/germany/gazette_texts.py              # after convert.py --all: fills pages that had only a heading
 python pipeline/germany/gaps_more.py                  # last: what is missing → data/germany/gaps-more.md
+python pipeline/germany/check_site.py                 # after "npm run build" in site/: links, leftover marks, noindex
 ```
 
 - `gazette_pdf.py` reads a digital PDF: headings, items, tables with and without lines, footnotes, and with `columns=True` the two
@@ -79,5 +80,8 @@ python pipeline/germany/gaps_more.py                  # last: what is missing �
 - A treaty printed in several languages is shown in German. The page names the other languages (`other_languages`). If the gazette
   has no German wording, the page has what is printed.
 - Titles that speak of the state of a treaty (Geltungsbereich, Inkrafttreten, Kündigung …) hold no treaty and are left out.
+- Treaties since 2023 are not done. `fetch_bgbl_index.py` lists the titles of all issues; `data/germany/treaty-gazette-since-2023.json`
+  is that list up to page 140 of about 150. Copied to `data/raw/germany/bgbl/teil2.json`, the script goes on from there.
+  `treaties.py` reads only the issues of OffeneGesetze.de so far; since 2023 each PDF holds one text.
 - These texts are as published on their day (`text_version: "as_enacted"`), and the page says so. The guidelines are as the portal has them.
 - A page filled from a gazette names it: `wording_from`, `wording_source_name`, `wording_source_url`.
