@@ -57,7 +57,7 @@ What is *not* checked: whether the source's editors consolidated an amendment co
 
 ## Status
 
-1,071 laws are converted. Merged table cells are kept in the JSON as `spans`
+1,073 laws are converted. Merged table cells are kept in the JSON as `spans`
 and rendered as an HTML table; a table whose merged cells do not add up is refused. Pictures are linked.
 Subpages of the source (drafts, variants) are never used.
 
@@ -83,8 +83,8 @@ on validity, updated sums or orders made under a provision, stay in the text.
 `pipeline/israel/missing.py` writes a page for each law, regulation and bylaw that is known and has no text here:
 what is missing, the official files and whom to ask. Run it after the scripts of these collections. The pages
 have `missing_text: true`: the site labels them נוסח חסר, and keeps them from search engines, from the sitemap and
-from the search inside texts. 5 laws, 8 regulations and 60 bylaws (2026-12-29).
-The Knesset's files of the laws are in `data/missing/israel-laws.json`. Nine laws without a consolidated text show the
+from the search inside texts. 1 law and 60 bylaws (2026-12-29).
+The Knesset's files of the laws are in `data/missing/israel-laws.json`. Eleven laws without a consolidated text show the
 text as published (`text_version: as_enacted`, labelled נוסח מקורי): `data/missing/laws/<id>.md` holds the texts, read from
 the official files and compared with them by eye, and `pipeline/israel/original_laws.py` makes the pages; run it before
 `missing.py`. `booklet.py` makes the first draft of such a text from the reading of a scan. The tables of the two budget
@@ -102,7 +102,7 @@ its own model (`uk/ir.py`) and has not been moved yet. Stages and the publishing
 
 `pipeline/israel/regulations.py` converts regulations, orders and rules with the same parser and checks:
 `--title`, `--titles-file` or `--all`. Pages go to `regulations/israel/<Wikisource page id>.md`. As with the
-bylaws there is no JSON copy. The source has 4,956 titles that are not laws (2026-12-23), and 4,934 are on the
+bylaws there is no JSON copy. The source has 4,956 titles that are not laws (2026-12-23), and 4,942 are on the
 site. About 14 of the others are guidelines or lists of links and not legislation; 8 have a table with
 inconsistent merged cells or another slip in the source (see Missing texts).
 
@@ -158,7 +158,7 @@ A slip that a person has checked against the official file is mended through `da
 
 Regulations are compared with their booklets in the same way (`crosscheck_regulations.py`, ~7 minutes; it needs the texts of
 the booklets in `data/raw/israel/gazette/text` and writes `data/crosscheck/israel-regulations.json`: publications, those
-without a readable text, open places). Their pages never say "נמצא הבדל": the hidden text of a scanned booklet is often itself
+without a readable text, open places). The hidden text of 423 booklets was missing or unreadable; they were read with Google Vision (`data/ocr/israel/gazette` on the branch `ocr`). Vision errs too: compare a finding with the image of the page. The list of dangerous materials (335081) is too long for the comparison and is left out. Their pages never say "נמצא הבדל": the hidden text of a scanned booklet is often itself
 wrong. Of twelve numbers that differed inside the very same sentence, the printed page agreed with ours in eleven.
 A slip of ours that was read in its sentence and confirmed by the booklet goes into `data/corrections/israel-regulations.json`,
 in the form of `israel.json`; `regulations.py` applies it before it reads the text.

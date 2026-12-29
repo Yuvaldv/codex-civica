@@ -359,6 +359,12 @@
       "replace": "שירות או בנסיעה מיוחדת",
       "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/1BP7idetzbpcpN+p3eXWqaNise5tEo8wZGGh24WuKcg=",
       "checked": "2026-12-29"
+    },
+    {
+      "find": "מכולה אשר אחת",
+      "replace": "מכולה כאשר אחת",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/EjCxZFwPgIjGu~bmKrvNbp4wZxtQTuq30JEF11GUI+c=",
+      "checked": "2026-12-29"
     }
   ],
   "288847": [
@@ -390,6 +396,14 @@
       "find": "שהה במחוץ לישראל",
       "replace": "שהה מחוץ לישראל",
       "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/qp4kOfn567Y9SVzCZ9fztjoTlFrjdJmkI~F7htyp+Ls=",
+      "checked": "2026-12-29"
+    }
+  ],
+  "317941": [
+    {
+      "find": "{|\n! !! אזורי נסיעה !! כרטיס",
+      "replace": "{|\n! אזורי נסיעה !! כרטיס",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/gRgDbpbTd5Bm~7BgimFx213wZEHZVZWhLlOeQ8xm~XU=",
       "checked": "2026-12-29"
     }
   ],
@@ -460,6 +474,14 @@
       "find": "התש״ל–1970]] (הלן בתקנה",
       "replace": "התש״ל–1970]] (להלן בתקנה",
       "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/8OfazOM9J2n~VjyzV5AWsJMglY0gc+Lm0kuurSFii10=",
+      "checked": "2026-12-29"
+    }
+  ],
+  "335081": [
+    {
+      "find": "טריס(2((</s>'<s>))-מתוקסי",
+      "replace": "טריס(2'-מתוקסי",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/bOhpX3zmr6Zqjtl1VX8WJggq3BCkAzQJHypLDudhNUI=",
       "checked": "2026-12-29"
     }
   ],
@@ -1091,6 +1113,14 @@
       "checked": "2026-12-29"
     }
   ],
+  "401565": [
+    {
+      "find": "| סכום בשקלים חדשים\n! שם !! כתובת",
+      "replace": "| סכום בשקלים חדשים\n|-\n! שם !! כתובת",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/RATI4pBLty7qGIwDdx4vQ76xgLtvef8GWsh+T2ihhU0=",
+      "checked": "2026-12-29"
+    }
+  ],
   "403599": [
     {
       "find": "קרינת רנטנן ובלבד",
@@ -1313,6 +1343,14 @@
       "checked": "2026-12-29"
     }
   ],
+  "460976": [
+    {
+      "find": "<מאגר תקן 2136733 קוד a163Y00000DuVxhQAF>",
+      "replace": "<מאגר תקן 2136733 קוד a163Y00000DuVxhQAF>\n\n<מקור> ((ק\"ת תשע\"ב, 258|תקנות למניעת מפגעי אסבסט ואבק מזיק (הפחתה של סכום עיצום כספי ופריסת תשלומים)|7058)).",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/DzPczTmtrnGUHE0weL5DGzkJvYK~XBIA+CWm51FxtkY=",
+      "checked": "2026-12-29"
+    }
+  ],
   "466307": [
     {
       "find": "| רכו פרי הדר 55°",
@@ -1380,6 +1418,182 @@
       "find": "\"המנהלי\" - המנהל",
       "replace": "\"המנהל\" - המנהל",
       "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/bHC0OhJFG5a1V9IBCdyMWnENwKKqohFniw2oYnIHwPI=",
+      "checked": "2026-12-29"
+    }
+  ],
+  "1707533": [
+    {
+      "find": "האמנה מבודדת",
+      "replace": "האמנה מבוססת",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/sAUO0ERmQp5mlad4ZOAEECGoF7GMWXhSdtlfEbniAyY=",
+      "checked": "2026-12-29"
+    }
+  ],
+  "1725892": [
+    {
+      "find": "זה שאי להצהיר",
+      "replace": "זה רשאי להצהיר",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/lkVbUOsDnXEYj9LVgihX3h~4iIjX7BFM0tuCiok~UXE=",
+      "checked": "2026-12-29"
+    }
+  ],
+  "286726": [
+    {
+      "find": "עת תחילתה וסיומה",
+      "replace": "שעת תחילתה וסיומה",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/43zByJyZwGHeflihVEJDfxtq5xXRk0w6YxvKSSFe7nM=",
+      "checked": "2026-12-29"
+    }
+  ],
+  "294752": [
+    {
+      "find": "חייב תשלומה",
+      "replace": "חייב בתשלומה",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/fEUkyU3+Ej0c+JC8+HPfRNN23nf3MFA72gkD3e8qoJI=",
+      "checked": "2026-12-29"
+    }
+  ],
+  "332321": [
+    {
+      "find": "שתציע המנותם",
+      "replace": "שתציע למנותם",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/lkVbUOsDnXEYj9LVgihX3jkbI4VpYQIu~ImLe~2HXAM=",
+      "checked": "2026-12-29"
+    }
+  ],
+  "332521": [
+    {
+      "find": "השר למינד",
+      "replace": "השר למינוי",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LpnZEMtZ6H0IVzYSt64ImYShpIJ5uEHbHoxufKgqv08=",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "את האריך בו",
+      "replace": "את התאריך בו",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LpnZEMtZ6H0IVzYSt64ImYShpIJ5uEHbHoxufKgqv08=",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "הפעלת הצעת התבנית הנוספת",
+      "replace": "הפעלת הצעת התכנית הנוספת",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LpnZEMtZ6H0IVzYSt64ImYShpIJ5uEHbHoxufKgqv08=",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "לאשר את הצעת התבנית הנוספת",
+      "replace": "לאשר את הצעת התכנית הנוספת",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LpnZEMtZ6H0IVzYSt64ImYShpIJ5uEHbHoxufKgqv08=",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "לאשר הצעת תבנית נוספת",
+      "replace": "לאשר הצעת תכנית נוספת",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LpnZEMtZ6H0IVzYSt64ImYShpIJ5uEHbHoxufKgqv08=",
+      "checked": "2026-12-29"
+    }
+  ],
+  "332525": [
+    {
+      "find": "משרד החיבור",
+      "replace": "משרד החינוך",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LpnZEMtZ6H0IVzYSt64ImYShpIJ5uEHbHoxufKgqv08=",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "מורה לאתר תום",
+      "replace": "מורה לאחר תום",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LpnZEMtZ6H0IVzYSt64ImYShpIJ5uEHbHoxufKgqv08=",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "המוסד בי עליו",
+      "replace": "המוסד כי עליו",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LpnZEMtZ6H0IVzYSt64ImYShpIJ5uEHbHoxufKgqv08=",
+      "checked": "2026-12-29"
+    }
+  ],
+  "380611": [
+    {
+      "find": "שיש לזדקק",
+      "replace": "שיש להזדקק",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LpnZEMtZ6H0IVzYSt64Imb3CGo5cxAJRvIddOxEwk6w=",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "המבקשת שהמסמכים",
+      "replace": "המבקשת שמסמכים",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LpnZEMtZ6H0IVzYSt64Imb3CGo5cxAJRvIddOxEwk6w=",
+      "checked": "2026-12-29"
+    }
+  ],
+  "382622": [
+    {
+      "find": "יבוצע באשר המטוס",
+      "replace": "יבוצע כאשר המטוס",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/bOhpX3zmr6Zqjtl1VX8WJovrAqZJ5wDFhtcn5b6+x10=",
+      "checked": "2026-12-29"
+    }
+  ],
+  "382779": [
+    {
+      "find": "הכרוכות בהפקתם",
+      "replace": "הכרוכות בהספקתם",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/lkVbUOsDnXEYj9LVgihX3tYq8q7LoPYhpXBxkMaelP4=",
+      "checked": "2026-12-29"
+    }
+  ],
+  "464185": [
+    {
+      "find": "באותה ההודעה",
+      "replace": "באותה הודעה",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/fEUkyU3+Ej0c+JC8+HPfRGT4B1ZQTS994MYZqwqYDMk=",
+      "checked": "2026-12-29"
+    }
+  ],
+  "464711": [
+    {
+      "find": "מיכל אחד שאושר",
+      "replace": "מיכל אחר שאושר",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/7WtcfIBM66C+1Kb3pvEUTuXfYDy3~3xiI48tPmF2mXE=",
+      "checked": "2026-12-29"
+    }
+  ],
+  "469929": [
+    {
+      "find": "בגבולות שטומנו",
+      "replace": "בגבולות שסומנו",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/fEUkyU3+Ej0c+JC8+HPfRJSrLFhfd~nxB5mwnqsqMNo=",
+      "checked": "2026-12-29"
+    }
+  ],
+  "1725920": [
+    {
+      "find": "מילא בזמן את",
+      "replace": "מילא במועדו את",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/sAUO0ERmQp5mlad4ZOAEEIZ+GfjyYWdr+xpC0LkghAg=",
+      "checked": "2026-12-29"
+    }
+  ],
+  "464176": [
+    {
+      "find": "לקצין התשלומים",
+      "replace": "לקצין התגמולים",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/lkVbUOsDnXEYj9LVgihX3kphHoOHyUx8T34KUSWYZCU=",
+      "checked": "2026-12-29"
+    }
+  ],
+  "1708594": [
+    {
+      "find": "מתחייב להחזיק לאלתר",
+      "replace": "מתחייב להחזיר לאלתר",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/HiehF7UL8gSftjhlpLxrKIXI6xX5ex67dk7GpL7zPYg=",
+      "checked": "2026-12-29"
+    },
+    {
+      "find": "להתייצב מקום ובמועד",
+      "replace": "להתייצב במקום ובמועד",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/w80f~Prs3AmfZxwdABtI7Qsh3YIwVCeQnb+K90u8lcM=",
       "checked": "2026-12-29"
     }
   ]

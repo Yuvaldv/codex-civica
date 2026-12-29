@@ -67,6 +67,9 @@ export function WikisourceAttribution({sourceUrl, sourceName, revision, revised,
   );
 }
 
+// Before the state was founded the laws came out in the gazette of the Mandate.
+const gazetteOf = ({publication_date}) => (new Date(publication_date).getFullYear() < 1948 ? 'בעתון הרשמי' : 'בספר החוקים');
+
 // On the page of a law that holds the text as first enacted, NOT the law as it stands today
 // (text_version: as_enacted; pipeline/israel/original_laws.py).
 export function OriginalTextWarning({frontMatter}) {
@@ -76,7 +79,7 @@ export function OriginalTextWarning({frontMatter}) {
 
   return (
     <div className={styles.originalTextWarning} role="note" dir="rtl">
-      <strong>שימו לב: זהו הנוסח המקורי{year}, כפי שפורסם בספר החוקים.</strong>{' '}
+      <strong>שימו לב: זהו הנוסח המקורי{year}, כפי שפורסם {gazetteOf(frontMatter)}.</strong>{' '}
       {amendments ? (
         <>
           תיקונים שנעשו בחוק מאז אינם כלולים בדף זה, ואין להסתמך עליו כעל הדין הקיים. התיקונים:
@@ -100,7 +103,7 @@ export function OriginalBylawWarning({day, later}) {
 export function OriginalTextAttribution({frontMatter}) {
   if (frontMatter.text_version !== 'as_enacted') return null;
   return (
-    <FileAttribution sourceUrl={frontMatter.source_url} sourceName="ספר החוקים, מאתר הכנסת">
+    <FileAttribution sourceUrl={frontMatter.source_url} sourceName={gazetteOf(frontMatter) === 'בעתון הרשמי' ? 'העתון הרשמי, מאתר הכנסת' : 'ספר החוקים, מאתר הכנסת'}>
       {frontMatter.scanned && ' הטקסט זוהה אוטומטית מתוך סריקה והושווה לה, וייתכן שנותרו בו טעויות.'}{' '}
       כל הפרסומים והליכי החקיקה:{' '}
       <a href={`https://main.knesset.gov.il/apps/legislation/main/laws/${frontMatter.law_id}`} target="_blank" rel="noopener noreferrer">דף החוק באתר הכנסת</a>.
