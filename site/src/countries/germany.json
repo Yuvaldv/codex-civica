@@ -25,10 +25,12 @@
       "inText": "In den Gesetzen",
       "menu": {
         "by": {
+          "letter": "Abkürzung",
           "year": "Jahr"
         },
         "links": {
-          "/laws/germany": "Alle Gesetze des Bundes"
+          "/laws/germany": "Alle Gesetze und Lesehilfe",
+          "/laws/germany/gg": "Grundgesetz"
         }
       },
       "filter": {
@@ -57,6 +59,7 @@
       "inText": "In den Rechtsverordnungen",
       "menu": {
         "by": {
+          "letter": "Abkürzung",
           "year": "Jahr"
         },
         "links": {
@@ -66,8 +69,14 @@
       "filter": {
         "example": "z. B. Straßenverkehr",
         "fields": {
+          "law": "Gesetz in der Eingangsformel",
           "year": "Jahr",
           "status": "Geltung"
+        },
+        "suggest": {
+          "key": "law",
+          "example": "z. B. Berufsbildungsgesetz",
+          "missing": "Kein passendes Gesetz gefunden"
         },
         "details": [
           "year"
@@ -93,7 +102,8 @@
           "year": "Jahr"
         },
         "links": {
-          "/notices/germany": "Alle weiteren Vorschriften des Bundes"
+          "/notices/germany": "Alle weiteren Vorschriften des Bundes",
+          "/notices/germany/btgo_2025": "Geschäftsordnung des Bundestages"
         }
       },
       "filter": {

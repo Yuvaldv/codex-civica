@@ -14,6 +14,31 @@ function endOf(data) {
     later: iso(data.last_day) >= iso(Date.now())}; // still counted in on the day of the build
 }
 
+/** Where the official site lists a text: by the first letter of its abbreviation. */
+function letterOf({abbreviation, abbreviations = [], title}) {
+  const first = (abbreviation ?? abbreviations[0] ?? title).normalize('NFD').match(/[\p{L}\p{N}]/u)?.[0] ?? '';
+  return /\p{N}/u.test(first) ? '0–9' : first.toUpperCase();
+}
+
+/** The laws that the opening words of a regulation name. Only those that the pipeline could link for certain. */
+function lawsInOpening(content) {
+  const opening = content.match(/^#+ [^\n]*<span id="eingangsformel" \/>\n([\s\S]*?)(?=^#|(?![\s\S]))/m)?.[1] ?? '';
+  return [...new Set([...opening.matchAll(/\]\(\.\.\/\.\.\/laws\/germany\/([\w-]+)\.md/g)].map(m => m[1]))];
+}
+
+let byLaw;
+/** The other way round: the regulations whose opening words name this law. */
+function regulationsNaming(id) {
+  if (!byLaw) {
+    byLaw = new Map();
+    const {lists} = require('../generate-law-index');
+    for (const {id: regulation, name, enabling = []} of lists(require('../../src/countries/germany.json')).regulations) {
+      for (const law of enabling) byLaw.set(law, [...(byLaw.get(law) ?? []), {id: regulation, name}]);
+    }
+  }
+  return byLaw.get(id) ?? [];
+}
+
 function describe(data) {
   const from = data.text_from && iso(data.text_from);
   return {
@@ -21,6 +46,7 @@ function describe(data) {
     kind: data.kind,
     year: data.publication_date ? new Date(data.publication_date).getUTCFullYear() : null,
     category: null,
+    letter: letterOf(data),
     abbreviations: [data.abbreviation, ...data.abbreviations].filter(Boolean).join(' '),
     ended: endOf(data),
     notYet: from && from > iso(Date.now()) ? {from, partly: false} : null,
@@ -53,4 +79,14 @@ function values(data) {
 
 const collection = {describe, values, sort: (a, b) => a.name.localeCompare(b.name, 'de')};
 
-module.exports = {laws: collection, regulations: collection, notices: collection};
+module.exports = {
+  laws: {
+    ...collection,
+    values: data => {
+      const named = regulationsNaming(new URL(data.source_url).pathname.split('/')[1]);
+      return {...values(data), regulations: named, regulationsCount: named.length, anyRegulations: named.length > 0};
+    },
+  },
+  regulations: {...collection, describe: (data, content) => ({...describe(data), enabling: lawsInOpening(content)})},
+  notices: collection,
+};

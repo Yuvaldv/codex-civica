@@ -50,3 +50,7 @@ To another text only by its full name, which must belong to one text of the sour
 Within a text only when the sentence names no other text. A link takes in what goes on from it with the same kind of unit
 ("§ 266 Absatz 1 Satz 3 oder Satz 4"); it leads to the whole provision. Left plain: "§§ 119, 120", annexes, tables, older versions
 ("in der am 1. Januar 2016 geltenden Fassung"), and targets in `notices`, whose addresses `text-pages.js` does not rewrite.
+
+The site reads the links in a regulation's opening words ("Eingangsformel") to name those laws at its top, to list the
+regulation on the pages of those laws, and for the filter by law (`site/scripts/countries/germany.js`). It says only that the
+law is named there, not that it is the legal basis. Where a law could not be linked for certain, nothing is shown.

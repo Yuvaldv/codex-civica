@@ -1,9 +1,11 @@
 import React from 'react';
+import Link from '@docusaurus/Link';
 import {useWords} from '../../countryConfig';
 import {EndedBadge, MissingBadge} from '../../components/ForceStatus';
 import {Bubble, Bubbles} from '../../components/LawPage';
 import {If, mark} from '../../components/mould';
 import {say} from '../../words';
+import related from '../../components/regulations.module.css';
 import layout from '../../theme/DocItem/Content/styles.module.css';
 import styles from './germany.module.css';
 
@@ -16,7 +18,28 @@ const Notice = ({title, children}) => (
   <div className={`${layout.originalTextWarning} ${styles.notice}`} role="note"><strong>{title}</strong>{children}</div>
 );
 
-function Top() {
+// On a regulation: the laws that its opening words name.
+const LawsNamed = () => (
+  <If name="enabled">
+    <div className={related.enabledBy} role="note">
+      <strong>In der Eingangsformel genannt:</strong>{' '}
+      <ul>{'@@each enabling@@'}<li><Link to={`/laws/germany/${mark('item.id')}`}>{mark('item.name')}</Link></li>{'@@end enabling@@'}</ul>
+    </div>
+  </If>
+);
+
+// On a law: the regulations whose opening words name it.
+const RegulationsNaming = () => (
+  <If name="anyRegulations">
+    <details className={related.ofLaw}>
+      <summary>Rechtsverordnungen, die dieses Gesetz in der Eingangsformel nennen <small>{mark('regulationsCount')}</small></summary>
+      <ul>{'@@each regulations@@'}<li><Link to={`/regulations/germany/${mark('item.id')}`}>{mark('item.name')}</Link></li>{'@@end regulations@@'}</ul>
+      <p>Die Liste kann unvollständig sein: Aufgenommen sind nur eindeutige Verweise. <Link to="/regulations/germany">Alle Rechtsverordnungen</Link></p>
+    </details>
+  </If>
+);
+
+function Top({children}) {
   const {status, notices} = useWords();
   return (
     <>
@@ -38,6 +61,7 @@ function Top() {
           <p>Die Quelle vermerkt im Text, dass sie einzelne Zeichen oder Teile nicht darstellen kann. Diese Vermerke stehen unverändert an ihrer Stelle.</p>
         </Notice>
       </If>
+      {children}
       <dl className={styles.facts}>
         <If name="issued"><div><dt>Ausfertigungsdatum</dt><dd>{mark('issued')}</dd></div></If>
         <If name="publishedIn"><div><dt>Fundstelle</dt><dd>{mark('publishedIn')}</dd></div></If>
@@ -58,15 +82,23 @@ function Top() {
 function Bottom() {
   const {source} = useWords();
   return (
-    <div className={layout.oglAttribution}>
-      <p>
-        {source.from} <a href={mark('sourceUrl')} target="_blank" rel="noopener noreferrer">{mark('sourceName')}</a>, abgerufen
-        am {mark('retrieved')}. {source.converted}
+    <>
+      <p className={styles.original}>
+        <a href={mark('sourceUrl')} target="_blank" rel="noopener noreferrer">Zum Original bei Gesetze im Internet</a>
       </p>
-      <p>{source.unofficial} Ob der Text heute gilt, haben wir nicht geprüft.</p>
-    </div>
+      <div className={layout.oglAttribution}>
+        <p>
+          {source.from} <a href={mark('sourceUrl')} target="_blank" rel="noopener noreferrer">{mark('sourceName')}</a>, abgerufen
+          am {mark('retrieved')}. {source.converted}
+        </p>
+        <p>{source.unofficial} Ob der Text heute gilt, haben wir nicht geprüft.</p>
+      </div>
+    </>
   );
 }
 
-const page = {Top, Bottom};
-export default {laws: page, regulations: page, notices: page};
+export default {
+  laws: {Top: () => <Top><RegulationsNaming /></Top>, Bottom},
+  regulations: {Top: () => <Top><LawsNamed /></Top>, Bottom},
+  notices: {Top, Bottom},
+};
