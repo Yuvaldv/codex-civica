@@ -84,7 +84,11 @@ on validity, updated sums or orders made under a provision, stay in the text.
 what is missing, the official files and whom to ask. Run it after the scripts of these collections. The pages
 have `missing_text: true`: the site labels them נוסח חסר, and keeps them from search engines, from the sitemap and
 from the search inside texts. 14 laws, 8 regulations and 103 bylaws (2026-12-29).
-The Knesset's files of the laws are in `data/missing/israel-laws.json`. Treaties and extension
+The Knesset's files of the laws are in `data/missing/israel-laws.json`. Nine laws without a consolidated text show the
+text as published (`text_version: as_enacted`, labelled נוסח מקורי): `data/missing/laws/<id>.md` holds the texts, read from
+the official files and compared with them by eye, and `pipeline/israel/original_laws.py` makes the pages; run it before
+`missing.py`. `booklet.py` makes the first draft of such a text from the reading of a scan. The tables of the two budget
+laws are not on their pages, only a link to the file. Treaties and extension
 orders without text carry the label in the lists, which link to their files.
 
 ## Adding a country

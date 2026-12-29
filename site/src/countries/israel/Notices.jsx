@@ -67,24 +67,34 @@ export function WikisourceAttribution({sourceUrl, sourceName, revision, revised,
   );
 }
 
-// Israeli pages converted from the Knesset PDF of the original enacting bill carry
-// the text as first enacted, NOT the law as it stands today. Say so on every such
-// page until it is replaced by a consolidated text (text_version: consolidated).
+// On the page of a law that holds the text as first enacted, NOT the law as it stands today
+// (text_version: as_enacted; pipeline/israel/original_laws.py).
 export function OriginalTextWarning({frontMatter}) {
-  if (!frontMatter.law_id) return null;
-  if (frontMatter.text_version === 'consolidated') return null;
-
-  const year = value => (value ? new Date(value).getFullYear() : null);
-  const enacted = year(frontMatter.publication_date);
-  const latest = year(frontMatter.latest_publication_date);
+  if (frontMatter.text_version !== 'as_enacted') return null;
+  const {publication_date, amendments} = frontMatter;
+  const year = publication_date ? ` משנת ${new Date(publication_date).getFullYear()}` : '';
 
   return (
     <div className={styles.originalTextWarning} role="note" dir="rtl">
-      <strong>שימו לב: זהו הנוסח המקורי{enacted ? ` משנת ${enacted}` : ''}, ולא הנוסח המעודכן.</strong>{' '}
-      תיקונים שנעשו בחוק מאז חקיקתו אינם כלולים בדף זה
-      {latest && latest !== enacted ? ` (הפרסום האחרון הנוגע לחוק הוא משנת ${latest})` : ''}.
-      {' '}אין להסתמך עליו כעל הדין הקיים.
+      <strong>שימו לב: זהו הנוסח המקורי{year}, כפי שפורסם בספר החוקים.</strong>{' '}
+      {amendments ? (
+        <>
+          תיקונים שנעשו בחוק מאז אינם כלולים בדף זה, ואין להסתמך עליו כעל הדין הקיים. התיקונים:
+          <ul>{amendments.map(({name, url}) => <li key={name}>{url ? <a href={url} target="_blank" rel="noopener noreferrer">{name}</a> : name}</li>)}</ul>
+        </>
+      ) : 'במרשם הכנסת לא רשומים תיקונים לחוק זה, אבל לא בדקנו זאת במקור נוסף.'}
     </div>
+  );
+}
+
+export function OriginalTextAttribution({frontMatter}) {
+  if (frontMatter.text_version !== 'as_enacted') return null;
+  return (
+    <FileAttribution sourceUrl={frontMatter.source_url} sourceName="ספר החוקים, מאתר הכנסת">
+      {frontMatter.scanned && ' הטקסט זוהה אוטומטית מתוך סריקה והושווה לה, וייתכן שנותרו בו טעויות.'}{' '}
+      כל הפרסומים והליכי החקיקה:{' '}
+      <a href={`https://main.knesset.gov.il/apps/legislation/main/laws/${frontMatter.law_id}`} target="_blank" rel="noopener noreferrer">דף החוק באתר הכנסת</a>.
+    </FileAttribution>
   );
 }
 

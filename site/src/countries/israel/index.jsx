@@ -4,17 +4,23 @@ import {EndedBadge, EndedNotice, LawBadge, MissingBadge, NotYetBadge} from '../.
 import {Bubble, Bubbles} from '../../components/LawPage';
 import {If, mark} from '../../components/mould';
 import {CrossCheck, CrossCheckBubble, NotCompared, SourceRemarks} from './CrossCheck';
-import {ConsolidatedAttribution, FileAttribution, MinistryAttribution, OriginalTextWarning, OriginalWarning, PendingAmendments, WikisourceAttribution} from './Notices';
+import {ConsolidatedAttribution, FileAttribution, MinistryAttribution, OriginalTextAttribution, OriginalTextWarning, OriginalWarning, PendingAmendments, WikisourceAttribution} from './Notices';
 import {BylawOf, EnabledBy, ExtensionOrder, Recognised, RegulationsOfLaw, Treaty} from './Regulations';
 
 // What stands around the text on the pages of Israel; see ../pages.jsx.
 export default {
   laws: {
-    Labels: ({frontMatter}) => frontMatter.crosscheck !== undefined && !frontMatter.missing_text && <CrossCheckBubble result={frontMatter.crosscheck} />,
+    Labels: ({frontMatter}) => (
+      <>
+        {frontMatter.crosscheck !== undefined && !frontMatter.missing_text && <CrossCheckBubble result={frontMatter.crosscheck} />}
+        {frontMatter.text_version === 'as_enacted' && <Bubble>נוסח מקורי</Bubble>}
+        {frontMatter.scanned && <Bubble>זוהה אוטומטית</Bubble>}
+      </>
+    ),
     Top: ({frontMatter}) => (
       <>
         {frontMatter.regulations && <RegulationsOfLaw regulations={frontMatter.regulations} />}
-        {!frontMatter.missing_text && <OriginalTextWarning frontMatter={frontMatter} />}
+        <OriginalTextWarning frontMatter={frontMatter} />
         <PendingAmendments frontMatter={frontMatter} />
       </>
     ),
@@ -22,6 +28,7 @@ export default {
       <>
         {frontMatter.crosscheck !== undefined && <CrossCheck result={frontMatter.crosscheck} />}
         <ConsolidatedAttribution frontMatter={frontMatter} />
+        <OriginalTextAttribution frontMatter={frontMatter} />
       </>
     ),
   },

@@ -33,7 +33,7 @@ export default function DocItemContentWrapper(props) {
       {Top && <Top frontMatter={frontMatter} />}
       {/* Only the law itself is searched, not the notices around it. */}
       <div
-        className={frontMatter.text_version === 'consolidated' ? 'law-consolidated' : undefined}
+        className={['consolidated', 'as_enacted'].includes(frontMatter.text_version) ? 'law-consolidated' : undefined}
         data-pagefind-filter={law ? `type:${place.collection.type}` : undefined}
         data-pagefind-body={law && country.ready && !frontMatter.missing_text ? '' : undefined}>
         <Content {...props} />
