@@ -17,6 +17,7 @@ import datetime
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
@@ -134,6 +135,14 @@ def compared(reader: Reader, raw: str) -> list[str]:
     """Every letter of the pages against the second reading."""
     whole = letters("".join(_text(x) for x in reader.items) + "".join(reader.dropped))
     printed = letters(raw)
+    for sign in "ﬀﬁﬂﬃﬄ":  # joined letters: some versions of pdftotext write them as two or three
+        for counted in (whole, printed):
+            if n := counted.pop(sign, 0):
+                counted.update({x: n * k for x, k in Counter(unicodedata.normalize("NFKC", sign)).items()})
+    for sign in "´¸˝˘¨ˇ˙˚˛˜¯":  # an accent that stands alone: some versions write the sign that joins the letter before it
+        for counted in (whole, printed):
+            if n := counted.pop(sign, 0):
+                counted[unicodedata.normalize("NFKD", sign).strip()] += n
     if "\ufffd" in whole:  # letters that the PDF does not name, as a rule in the other language
         common = re.compile(r"[A-Za-z0-9ÄÖÜäöüß§]")
         whole, printed = (Counter({k: n for k, n in c.items() if common.match(k)}) for c in (whole, printed))
@@ -225,7 +234,7 @@ def page_of(reader: Reader, ident: str, title: str, raw: str) -> tuple[str, dict
     if "\ufffd" in body:
         errors.append("letters that the PDF does not name")
     german = sum(n for lang, n in ((language_of(x), len(_text(x).split())) for x in reader.items) if lang == "Deutsch")
-    facts = {"foreign": [lang for lang, n in reader.foreign.most_common() if n > 30], "pictures": pictures, "german": german, "size": len(body)}
+    facts = {"foreign": [lang for lang, n in reader.foreign.most_common() if n > 30], "pictures": pictures, "alone": reader.alone, "german": german, "size": len(body)}
     return body, facts, errors
 
 

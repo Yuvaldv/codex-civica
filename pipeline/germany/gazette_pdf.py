@@ -298,6 +298,7 @@ class Reader:
         self.before: dict[tuple[int, int], str | None] = {}
         self.foreign: Counter = Counter()  # words in other languages that were left to the original
         self.scanned = 0
+        self.alone = 0  # words left to the original where no German stands on that page or next to it
         self.notes: list[str] = []
         self.pictures = 0
         self.items: list = []  # Line or Node(table), in the order of the page
@@ -481,16 +482,21 @@ class Reader:
         others = {lang: n for lang, n in total.items() if lang not in (None, "Deutsch")}
         if not others or total["Deutsch"] < 0.5 * max(others.values()):
             return
-        kept = []
+        # A list of names or substances is no language: only what stands beside the German wording throughout is another version.
+        lists = {x for x in ("andere Sprache", "andere Schrift") if total[x] < 0.25 * total["Deutsch"]}
+        kept, left_out, german = [], Counter(), set()
         for item in self.items:
             lang = self.zones[item.page][0] if isinstance(item, Line) else language(flatten([r for row in item.rows for c in row for r in c]))[0]
-            if lang in (None, "Deutsch"):
+            german |= {item.leaf} if lang == "Deutsch" else set()
+            if lang in (None, "Deutsch") or lang in lists:
                 kept.append(item)
             else:
                 text = item.text if isinstance(item, Line) else flatten([r for row in item.rows for c in row for r in c])
                 self.dropped.append(text)
                 self.foreign[lang] += len(text.split())
+                left_out[item.leaf] += len(text.split())
         self.items = kept
+        self.alone = sum(n for leaf, n in left_out.items() if not german & {leaf - 1, leaf, leaf + 1})
 
     def nodes(self) -> list[Node]:
         sizes = Counter()
@@ -529,11 +535,11 @@ class Reader:
             # Columns without rules.
             if item.wide_gap and not item.bold and not (MARK.match(item.text) and not (i + 1 < len(items) and isinstance(items[i + 1], Line) and items[i + 1].wide_gap)):
                 j = i
-                while j < len(items) and isinstance(items[j], Line) and (items[j].page == item.page or item.sheet and items[j].sheet == item.sheet
-                                                                            and items[j].wide_gap and 0 < items[j].top - items[j - 1].top < 2 * item.size) and (
+                while j < len(items) and isinstance(items[j], Line) and items[j].page == item.page and (
                         items[j].wide_gap or items[j].gap > 0.8 and j + 1 < len(items) and isinstance(items[j + 1], Line) and items[j + 1].wide_gap
                         and abs(items[j].x0 - items[j - 1].x0) < 2):
                     j += 1
+                j = max(j, self._rows_apart(items, i))
                 if j - i > 1:
                     table = _columns(items[i:j])
                     if table:
@@ -627,6 +633,18 @@ class Reader:
                 r.kind = "text" if r.kind == "b" else r.kind
                 r.text = r.text.replace("\n", " ")
         return [n for n in out if n.title or n.children]
+
+    @staticmethod
+    def _rows_apart(items: list, i: int) -> int:
+        """The end of a table without rules whose rows stand further apart: at least three, each on one line."""
+        j = i + 1
+        while j < len(items) and isinstance(items[j], Line) and items[j].wide_gap and items[i].sheet and items[j].sheet == items[i].sheet \
+                and 1.31 * items[i].size < items[j].top - items[j - 1].top < 2 * items[i].size:
+            j += 1
+        after = items[j] if j < len(items) and isinstance(items[j], Line) and items[j].sheet == items[i].sheet else None
+        if j - i < 3 or any(MARK.match(x.text.strip()) for x in items[i:j]) or after and 0 < after.top - items[j - 1].top < 1.31 * items[i].size:
+            return i
+        return j
 
     def _last_on_page(self, item: Line, main: float) -> bool:
         after = [i for i in self.items if isinstance(i, Line) and i.page == item.page and i.top > item.top]
