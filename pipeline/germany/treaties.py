@@ -82,8 +82,9 @@ def moved(issue: list[dict], path: Path) -> None:
 def entries() -> tuple[list[dict], dict[tuple[int, int], list[dict]]]:
     items = json.loads((RAW / "index.json").read_text(encoding="utf-8"))
     issues: dict[tuple[int, int], list[dict]] = {}
+    items = [x for x in items if x["id"] != "bgbl2-1990-35-1"]  # the Einigungsvertrag, which the index has twice
     for x in items:
-        x["title"] = " ".join((x["title"] or "").split())
+        x["title"] = re.sub(r" -- \d+ MB-Version .*--$", "", " ".join((x["title"] or "").split()))  # a remark of the index
         issues.setdefault((x["year"], x["number"]), []).append(x)
     for (year, number), found in issues.items():
         moved(found, RAW / f"bgbl2_{year}_{number}.pdf")
