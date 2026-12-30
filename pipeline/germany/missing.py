@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "pipeline"))
 
 from common.frontmatter import render_frontmatter  # noqa: E402
-from germany import recent_treaties  # noqa: E402
+from germany import archive, recent_treaties  # noqa: E402
 from germany.scan_treaties import cut_off, file_of  # noqa: E402
 from germany.treaties import FIRST_DIGITAL, entries, kind_of, subject  # noqa: E402
 
@@ -231,7 +231,8 @@ UNSURE = "Unser Programm konnte den Text dieses Heftes nicht sicher lesen. Einen
 
 def why(x: dict, issue: list[dict], failed: list[str]) -> tuple[list[str], bool]:
     """The reasons, and whether the file of the gazette is whole."""
-    if x["year"] < FIRST_DIGITAL and (any("has only" in e for e in failed) or x["pdf_page"] and file_of(x).exists() and cut_off(x, issue)):
+    ours = file_of(x).parent == archive.FOLDER  # the archive of the publisher has it whole
+    if not ours and x["year"] < FIRST_DIGITAL and (any("has only" in e for e in failed) or x["pdf_page"] and file_of(x).exists() and cut_off(x, issue)):
         return ["Das Heft gibt es nur als Scan, und in der Datei, die uns vorliegt, fehlen Seiten dieses Vertrags."], False
     if any("empty in the source" in e for e in failed):
         return ["Das Heft gibt es nur als Scan, und darin fehlt eine Seite dieses Vertrags."], False
@@ -258,6 +259,8 @@ def write_treaties(only_new: bool = False) -> int:
                 facts = {"publication_date": (x["law_date"] or x["date"] or "")[:10], "published_on": (x["date"] or "")[:10], "source_retrieved_at": listed_on}
                 cited = f"BGBl. {x['year']} II Nr. {x['number']}" + (f", S. {x['page']}" if x["page"] else "")
                 url = f"https://media.offenegesetze.de/bgbl2/{x['year']}/bgbl2_{x['year']}_{x['number']}.pdf{place}"
+                if file_of(x).parent == archive.FOLDER:
+                    url = archive.LINK + archive.name(x)
                 want[x["id"]] = lambda x=x, issue=issue, facts=facts, cited=cited, url=url: treaty_page(x["id"], x["title"], facts, cited, url, *why(x, issue, failed.get(x["id"], [])), tuple(same(x, issue, texts.get(x["year"], []))))
     for number, title in recent_treaties.entries().items():
         year, issue = number.split("/")

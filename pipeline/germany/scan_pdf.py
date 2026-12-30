@@ -57,7 +57,7 @@ worden zeitlicher zolitarifvorschriften zolltarifverordnungen zolltarifvorschrif
 zweigbetrieb zweigniederlassung öffentlicht über übereinkünfte
 """.split())
 PRINTER = re.compile(r"\W*Bundesanzeiger Verlags.{0,20}Postfach .{0,30}$|\W*Postvertriebsst.ck\b.{0,40}$")
-IMPRINT = re.compile(r"Herausgeber\s?[:.]|Herausgegeben vom Bundesminister|Das Bundesgesetzblatt erscheint")
+IMPRINT = re.compile(r"Herausgeber(?:\s?[:.]| Der Bundesminister)|Herausgegeben vom Bundesminister|Das Bundesgesetzblatt erscheint")
 HEAD = re.compile(r"(?:\d+\s*)?Bundesgesetzblatt,?\s*Jahrgang\s*\d{4}(?:,?\s*Teil\s*II?)?(?:\s*Nr\. ?\d+.*)?(?:\s*\d+)?$|(?:\d+\s*)?Nr\. ?\d+[\s_—–-]*Tag der Ausgabe.*|\d{1,4}$|Bundesgesetzblatt$|Teil II?$"
                   r"|(?:\d+\s*)?Bayerisches Gesetz- und Verordnungsblatt Nr\. ?\d+/\d{4}(?:\s*\d+)?$")
 
