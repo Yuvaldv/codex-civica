@@ -222,7 +222,7 @@ def paragraphs(pages: list[dict]) -> list[dict]:
             if text.startswith("<sup>") or y > foot + 20:
                 continue
             level = next((b for b in starts if abs(b["y"] - y) <= 25), None)
-            if level or y - above > 60:  # a title can also begin a line above its section
+            if level or y - above > 72:  # a title can also begin a line above its section
                 held = level or next((b for b in starts if 0 < b["y"] - y <= 90), None) or next((b for b in reversed(starts) if b["y"] < y), None)
             above = y
             if held:

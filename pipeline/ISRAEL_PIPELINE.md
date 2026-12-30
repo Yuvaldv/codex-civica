@@ -83,7 +83,7 @@ on validity, updated sums or orders made under a provision, stay in the text.
 `pipeline/israel/missing.py` writes a page for each law, regulation and bylaw that is known and has no text here:
 what is missing, the official files and whom to ask. Run it after the scripts of these collections. The pages
 have `missing_text: true`: the site labels them נוסח חסר, and keeps them from search engines, from the sitemap and
-from the search inside texts. 1 law and 60 bylaws (2026-12-29).
+from the search inside texts. 1 law and 2 bylaws (2026-12-30).
 The Knesset's files of the laws are in `data/missing/israel-laws.json`. Eleven laws without a consolidated text show the
 text as published (`text_version: as_enacted`, labelled נוסח מקורי): `data/missing/laws/<id>.md` holds the texts, read from
 the official files and compared with them by eye, and `pipeline/israel/original_laws.py` makes the pages; run it before
@@ -186,11 +186,31 @@ top. gov.il gives the list of files only to its own page, so `gov_page.js` opens
 double the size of the repository, and the pages can be made again from the `.docx` files.
 
 Of 7,791 listed bylaws, 1,287 rows are marked repealed and left out, and 218 are listed twice (same authority and
-title; the last updated is kept). 6,177 are on the site from these files. The other 109 are not: 48 have no `.docx` (the archive's download of one subject, איכות הסביבה, stopped midway), 58 files hold
-another bylaw than the one listed, and 3 cannot be read (a scan, tracked changes, no title). A picture, a diagram or
+title; the last updated is kept). 6,217 are on the site from these files. The others: 48 have no `.docx` (the archive's download of
+one subject, איכות הסביבה, stopped midway), 18 files hold another bylaw than the one listed, and one is a screenshot.
+Most come from the gazette or from a file downloaded by hand (below); 2 are still missing: 13000 (Elkana) and 13217 (Beit Arye).
+The ministry's own site has the same wrong files for both (downloaded 2026-12-30), and neither town's site has its bylaw. The NYU
+Faculty Digital Archive (archive.nyu.edu) has scans of the ministry's files on them, not checked yet: handles 2451/66143, 66939.
+15102 is listed as a bylaw of מודיעין עילית on signs (2022), but its file is the town's bylaw on products from animals, which
+replaced 13239 and is not in the list; it is on the site under its own name. No trace of a 2022 bylaw on signs was found.
+The Ministry of Justice's own online archive lacks some 390 booklets of חיקוקי שלטון מקומי: 96–195 (10.1981–9.1983), 290–435
+(1985–1990), and most of 466–563 and 642–679. A file often has another name
+than the list, such as the town's own instead of "אימוץ חוק עזר לדוגמה". `data/missing/municipal-names.json` names the files
+that were read and are the listed bylaw all the same, and the rows that list a bylaw twice. `data/missing/municipal-texts/`
+holds short texts typed from an official page; `municipal_gazette.py` makes their pages. A picture, a diagram or
 a drawn formula is replaced by a note that says so.
 
-- **From the gazette**: `pipeline/israel/municipal_gazette.py` writes 43 of the 109 from their booklets (קובץ התקנות, חיקוקי
+- **Bylaws that the ministry's list lacks**: the list lags behind the gazette (2026-12-30: 116 bylaws of 2025–2026 were not in it), so the
+  booklets have to be checked in every update. Every bylaw named in the booklets of קובץ התקנות (1949–2026) was compared with the
+  list and with the site. 123 are in `data/missing/municipal-new.json` and `municipal_gazette.py` makes their pages, numbered
+  <booklet>-<page>; once the ministry lists one, the script says so and leaves it out: delete the old page. Four more, of Elkana,
+  were typed from the council's site (`municipal-texts/3560-*.md`): bylaws of Judea and Samaria are not printed in the booklets.
+  `data/missing/bylaws-gaps.json` names 670 older ones that are not on the site. No repeal was found for them, but
+  they were not checked: many were probably repealed or replaced. Not covered: some 390 booklets that the online archive lacks. Left
+  out: old local taxes, amendments, unions of towns, and towns that no longer exist.
+- **Replaced bylaws**: where a bylaw on the site says that an older one is ended (בטל), the page of the older one gets a notice and a link
+  (`replaced_by`). It isn't marked repealed: only the ministry's list decides that.
+- **From the gazette**: `pipeline/israel/municipal_gazette.py` writes 46 from their booklets (קובץ התקנות, חיקוקי
   שלטון מקומי), named in `data/missing/municipal.json`. The pages carry `text_version: as_enacted`, and link to later
   booklets with an amendment or a bylaw of the same name (looked for in the lists of contents of the 1,339 booklets, 2026-12-29).
   The schedules are tables and forms, and stay in the PDF. `glyphs.py` reads the letters by their shape, because

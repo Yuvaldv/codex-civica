@@ -275,7 +275,7 @@ module.exports = {
     takeRemarks,
     values: data => ({
       authorityQuery: encodeURIComponent(data.authority ?? ''),
-      asEnacted: data.text_version === 'as_enacted', fromMinistry: data.text_version !== 'as_enacted', later: Boolean(data.changed_later),
+      asEnacted: data.text_version === 'as_enacted', fromMinistry: !data.text_version, fromCouncil: data.text_version === 'council', later: Boolean(data.changed_later), replacedBy: Boolean(data.replaced_by),
     }),
   },
   'extension-orders': {

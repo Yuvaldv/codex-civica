@@ -202,7 +202,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Codex Civica — content derived from public legislation of ${READY.map(country => country.jsonLdCountryName).join(', ')}`,
+      copyright: 'Codex Civica — Civic legislation, made readable.',
     },
     prism: {
       theme: prismThemes.github,
