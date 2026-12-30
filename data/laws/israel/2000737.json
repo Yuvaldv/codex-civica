@@ -332,31 +332,19 @@
   {
    "kind": "section",
    "number": "3.",
-   "title": [
-    {
-     "text": "המועצה – גוף מבוקר"
-    }
-   ],
+   "amended_by": "תשע\"ח",
    "anchor": "section-3",
    "children": [
     {
      "kind": "paragraph",
      "runs": [
       {
-       "text": "המועצה תהיה גוף מבוקר כמשמעותו "
-      },
-      {
-       "kind": "link",
-       "law": "2000976",
-       "section": "section-9_2",
+       "kind": "note",
        "runs": [
         {
-         "text": "בסעיף 9(2) לחוק מבקר המדינה, תשי״ח–1958 [נוסח משולב]"
+         "text": "(בוטל)."
         }
        ]
-      },
-      {
-       "text": "."
       }
      ]
     }

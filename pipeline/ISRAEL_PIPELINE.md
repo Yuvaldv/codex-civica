@@ -53,7 +53,7 @@ Pages are matched by the Knesset law id inside the source page, never by title.
 Names, dates and subjects come from the Knesset register. Ministry names do not: the Knesset publishes
 only IDs, so `site/scripts/countries/israel.js` infers the names and leaves unclear IDs out.
 
-What is *not* checked: whether the source's editors consolidated an amendment correctly.
+Whether the source's editors consolidated an amendment correctly is checked by `amendments.py`, see below.
 
 ## Status
 
@@ -169,6 +169,15 @@ on the branch `rebuilt-laws`.
 
 A finding is never corrected by the script: it can be a mistake of the text, of the scan, or an amendment made in
 another law. The check finds words that were not published. It cannot see an amendment that the text left out.
+That is what `amendments.py` is for.
+
+`amendments.py` reads every digital file of an amendment (from the 16th Knesset on), takes the words it puts in and takes
+out, and looks for them in the law. It prints the places nobody has read; `--accept` marks them as read in
+`data/crosscheck/israel-amendments.json`. Run it in the monthly update, after `convert.py`. Most places are no fault:
+temporary provisions, amendments that were changed before they took effect. First full reading, 2026-12-30: 2,643 files,
+about 25,000 changes, and 22 laws where an amendment was really missing; they were mended through
+`data/corrections/israel.json`. Not covered: amendments before the 16th Knesset (scans; only their citation was compared
+with the register), and 144 entries of the register that have no dated bill or no page number.
 
 ## Orders published as files
 
