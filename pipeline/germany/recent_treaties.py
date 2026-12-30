@@ -110,13 +110,14 @@ def main() -> int:
     parser.add_argument("--id", action="append")
     parser.add_argument("--list", action="store_true")
     parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--workers", type=int, default=4)
     args = parser.parse_args()
     wanted = {n: t for n, t in entries().items() if not args.id or name(n) in args.id}
     if args.list:
         print(*(f"2/{n}" for n in wanted))
         return 0
     ready = {n: t for n, t in wanted.items() if file(n).exists()}
-    with ProcessPoolExecutor(4) as pool:
+    with ProcessPoolExecutor(args.workers) as pool:
         results = list(pool.map(safe, ready.items(), chunksize=2))
     failed = {n: e for n, _, _, e in results if e}
     if not args.dry_run:
