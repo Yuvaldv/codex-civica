@@ -189,7 +189,7 @@ Of 7,791 listed bylaws, 1,287 rows are marked repealed and left out, and 218 are
 title; the last updated is kept). 6,217 are on the site from these files. The others: 48 have no `.docx` (the archive's download of
 one subject, איכות הסביבה, stopped midway), 18 files hold another bylaw than the one listed, and one is a screenshot.
 Most come from the gazette or from a file downloaded by hand (below); 2 are still missing: 13000 (Elkana) and 13217 (Beit Arye).
-The ministry's own site has the same wrong file for 13217 (downloaded 2026-12-30), and neither town's site has its bylaw. The NYU
+The ministry's own site has the same wrong files for both (downloaded 2026-12-30), and neither town's site has its bylaw. The NYU
 Faculty Digital Archive (archive.nyu.edu) has scans of the ministry's files on them, not checked yet: handles 2451/66143, 66939.
 15102 is listed as a bylaw of מודיעין עילית on signs (2022), but its file is the town's bylaw on products from animals, which
 replaced 13239 and is not in the list; it is on the site under its own name. No trace of a 2022 bylaw on signs was found.
