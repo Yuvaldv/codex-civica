@@ -138,7 +138,8 @@ that the search does not find has no link there: the search form alone would ope
 **The original file.** Every page with an official file ends with a box, הקובץ המקורי, that has a red PDF or a blue Word icon by the
 kind of the file (`filesOf` in `site/scripts/countries/israel.js`): the file itself for treaties (`source_files` when there
 are several), extension orders and texts as published; for regulations and bylaws the booklet of the first publication in the
-list; for bylaws of the ministry also its list of the subject, since its Word files have no address that opens. Laws have the icons
+list; for bylaws of the ministry also its list of the subject, since its Word files have no address that opens. A regulation with no such booklet (133)
+links to another file or a filled search from its list, and to its page in ספר החוקים הפתוח, called מקור הנוסח. Laws have the icons
 in their list of publications. `gazette.link_citations` links the booklets that the bylaws cite; those of the 390 that the
 online archive lacks stand without a link.
 

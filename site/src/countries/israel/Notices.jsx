@@ -20,13 +20,13 @@ const Official = ({search, children}) => (
   </p>
 );
 
-const Files = ({children}) => <div className={`original-files ${styles.originalFiles}`} dir="rtl"><strong>הקובץ המקורי</strong>{children}</div>;
+const Files = ({title = 'הקובץ המקורי', children}) => <div className={`original-files ${styles.originalFiles}`} dir="rtl"><strong>{title}</strong>{children}</div>;
 const File = ({url, kind, children}) => <a className={`file-${kind}`} href={url} target="_blank" rel="noopener noreferrer">{children}</a>;
 
 /** The official files, on a page that is filled from a mould: `files` in site/scripts/countries/israel.js. */
 export const OriginalFiles = () => (
   <If name="hasFiles">
-    <Files>{'@@each files@@'}<File url={mark('item.url')} kind={mark('item.kind')}>{mark('item.label')}</File>{'@@end files@@'}</Files>
+    <Files title={<><If name="sourceOnly">מקור הנוסח</If><If name="hasOriginal">הקובץ המקורי</If></>}>{'@@each files@@'}<File url={mark('item.url')} kind={mark('item.kind')}>{mark('item.label')}</File>{'@@end files@@'}</Files>
   </If>
 );
 

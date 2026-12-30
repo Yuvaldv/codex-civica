@@ -198,7 +198,17 @@ function filesOf({source_url: url, source_files: urls, source_name: name, missin
   if (/^https:\/\/mabat-pnim\.moin\.gov\.il\/results\//.test(url)) {
     files.push({url, kind: 'doc', label: 'הקובץ של משרד הפנים (Word), ברשימת הקבצים של הנושא באתר המשרד'});
   }
-  return {files, hasFiles: files.length > 0};
+  if (files.length > 0) return {files, hasFiles: true, hasOriginal: true};
+  // No booklet to open: any other file or search that the list of publications names, and where the text itself was taken from.
+  const [, label, link] = (list.startsWith('\n## ') && list.match(/^ *- (?!<small>)[^[\n]{0,40}\[((?:\\.|[^\]\\\n])*)\]\((https?:\/\/[^\s)]*(?:\([^\s)]*\)[^\s)]*)*)\)/m)) || [];
+  if (link) {
+    const plain = label.replace(/\\/g, '');
+    files.push(link.startsWith(GAZETTE) ? {url: link, kind: 'web', label: `חיפוש החוברת ברשומות: ${plain}`}
+      : /\.(?:pdf|docx?)(?:$|\?)/i.test(link) ? named(link, plain) : {url: link, kind: 'web', label: plain});
+  }
+  files.push({url, kind: 'web', label: `הנוסח ב${name.replace(', ויקיטקסט', ' (ויקיטקסט)')}, לא רשמי`});
+  const hasOriginal = files.some(file => file.kind !== 'web');
+  return {files, hasFiles: true, hasOriginal, sourceOnly: !hasOriginal};
 }
 
 const OMITTED = /\((?!נוסח |חלק)[א-ת]+(?: [א-ת]+)?(?: -)? הושמט[הו]?\)/;
