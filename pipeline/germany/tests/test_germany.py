@@ -138,6 +138,19 @@ class Gazette(unittest.TestCase):
         self.assertEqual(language("The Government of the Republic and the Government of Benin have agreed that this Agreement shall enter into force")[0], "Englisch")
         self.assertIsNone(language("Artikel 1")[0])  # too short to say
 
+    def test_a_german_line_with_words_in_another_script_is_not_foreign(self):
+        from germany.gazette_pdf import language
+        self.assertNotEqual(language("STRENG GEHEIM TOP SECRET / अत्यिधक गुप्त")[0], "andere Schrift")
+        self.assertEqual(language("Правительство Российской Федерации и")[0], "andere Schrift")
+
+    def test_a_stretched_space_does_not_join_two_columns(self):
+        from germany.gazette_pdf import _columns, _lines
+        def line(words, top):
+            return [{"text": t, "x0": x, "x1": x1, "top": top, "bottom": top + 8, "size": 8, "fontname": "Arial"} for t, x, x1 in words]
+        chars = line([("A", 60, 66), (" ", 66, 290), ("B", 290, 296)], 100) + line([("C", 60, 66), (" ", 66, 290), ("D", 290, 296)], 114)
+        table = _columns(_lines(chars, 1))
+        self.assertEqual([["".join(r.text for r in c).strip() for c in row] for row in table.rows], [["A", "B"], ["C", "D"]])
+
     def test_a_double_line_is_one_cell(self):
         from types import SimpleNamespace
         from germany.gazette_pdf import _cells

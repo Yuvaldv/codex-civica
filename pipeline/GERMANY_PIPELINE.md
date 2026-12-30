@@ -67,6 +67,8 @@ python pipeline/germany/orders.py                     # → extension-orders/ger
 python pipeline/germany/fetch_treaties.py --index     # Bundesgesetzblatt Teil II, 1951–2022, from OffeneGesetze.de
 python pipeline/germany/treaties.py --list            # which entries hold a treaty; then fetch_treaties.py --issues 2015/35 …
 python pipeline/germany/treaties.py --year 2015       # → treaties/germany; about two minutes for a year
+python pipeline/germany/fetch_bgbl_index.py           # the titles of Teil II since 2023, from recht.bund.de
+python pipeline/germany/recent_treaties.py            # → treaties/germany; --list names the issues for fetch_bgbl.py
 python pipeline/germany/fetch_bgbl.py 1/2024/144 …    # issues since 2023, from recht.bund.de, 30 seconds apart
 python pipeline/germany/gazette_texts.py              # after convert.py --all: fills pages that had only a heading
 python pipeline/germany/gaps_more.py                  # last: what is missing → data/germany/gaps-more.md
@@ -80,8 +82,9 @@ python pipeline/germany/check_site.py                 # after "npm run build" in
 - A treaty printed in several languages is shown in German. The page names the other languages (`other_languages`). If the gazette
   has no German wording, the page has what is printed.
 - Titles that speak of the state of a treaty (Geltungsbereich, Inkrafttreten, Kündigung …) hold no treaty and are left out.
-- Treaties since 2023 are not done. `fetch_bgbl_index.py` lists the titles of all issues; `data/germany/treaty-gazette-since-2023.json`
-  is that list up to page 140 of about 150. Copied to `data/raw/germany/bgbl/teil2.json`, the script goes on from there.
-  `treaties.py` reads only the issues of OffeneGesetze.de so far; since 2023 each PDF holds one text.
+- Treaties since 2023: each PDF holds one text. `data/germany/treaty-gazette-since-2023.json` is the complete list of titles up to
+  the end of 2026; copied to `data/raw/germany/bgbl/teil2.json`, `fetch_bgbl_index.py` goes on from there. For newer issues start it
+  without that file: the newest stand first. The publisher's line ("Herausgeber: …") is not part of the text.
+- PDF files hold Hindi, Arabic and similar scripts in the wrong order. A page with such words in its German wording is refused.
 - These texts are as published on their day (`text_version: "as_enacted"`), and the page says so. The guidelines are as the portal has them.
 - A page filled from a gazette names it: `wording_from`, `wording_source_name`, `wording_source_url`.

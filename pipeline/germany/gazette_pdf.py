@@ -38,6 +38,7 @@ class Line:
     gap: float = 0.0  # the widest gap in it, in letters
     sheet: int = 0  # the page, where "page" counts the blocks
     right: float = 0.0  # where the column ends; 0: the text of the page
+    fresh: bool = False  # something new starts here, whatever stands before
     runs: list[Run] = field(default_factory=list)
 
     @property
@@ -241,7 +242,7 @@ def _columns(lines: list[Line]) -> Node | None:
             cell.append(c)
             before = c
         cells.append(cell)
-        rows.append([(cs[0]["x0"], max(c["x1"] for c in cs), _runs(cs, line.size)) for cs in cells])
+        rows.append([(cs[0]["x0"], max(c["x1"] for c in cs if not c["text"].isspace()), _runs(cs, line.size)) for cs in cells])  # a space can reach into the next column
         starts += [(x0, x1) for x0, x1, _ in rows[-1]]
     # Two cells are in one column if they overlap.
     columns: list[list[float]] = []
@@ -278,7 +279,7 @@ KNOWN = {lang: frozenset(words) for lang, words in LANGUAGES.items()}
 
 def language(text: str) -> tuple[str | None, int]:
     """The language of a stretch of text and its number of words; None if that is not certain."""
-    if len(re.findall(r"[\u0370-\u1fff\u3040-\u9fff\uac00-\ud7af]", text)) > 0.3 * max(len(text.replace(" ", "")), 1):
+    if len(re.findall(r"[\u0370-\u1fff\u3040-\u9fff\uac00-\ud7af]", text)) > 0.5 * max(len(text.replace(" ", "")), 1):  # a German line can name a few words in another script
         return "andere Schrift", len(text.split())
     words = re.findall(r"[^\W\d_]+", text.lower())
     if len(words) < 12:
@@ -528,7 +529,8 @@ class Reader:
             # Columns without rules.
             if item.wide_gap and not item.bold and not (MARK.match(item.text) and not (i + 1 < len(items) and isinstance(items[i + 1], Line) and items[i + 1].wide_gap)):
                 j = i
-                while j < len(items) and isinstance(items[j], Line) and items[j].page == item.page and (
+                while j < len(items) and isinstance(items[j], Line) and (items[j].page == item.page or item.sheet and items[j].sheet == item.sheet
+                                                                            and items[j].wide_gap and 0 < items[j].top - items[j - 1].top < 2 * item.size) and (
                         items[j].wide_gap or items[j].gap > 0.8 and j + 1 < len(items) and isinstance(items[j + 1], Line) and items[j + 1].wide_gap
                         and abs(items[j].x0 - items[j - 1].x0) < 2):
                     j += 1
@@ -580,6 +582,8 @@ class Reader:
             goes_on = (current is not None and current.kind == "paragraph" and last is not None and not (mark and item.x0 < last.x0 + 40 and self._starts(item, last, close))
                        and (close and not (item.centre and not last.centre and last.x1 < right - 40)
                             or not same_page and not mark and not item.centre and not re.search(r"[.:;!?]$", flatten(current.runs).strip())))
+            if item.fresh:
+                goes_on = False
             if goes_on and close and item.bold != last.bold and last.x1 < right - 60:
                 goes_on = False
             if goes_on:

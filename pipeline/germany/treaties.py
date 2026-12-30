@@ -41,6 +41,8 @@ TREATY = r"(?:[Aa]bkommen|[Üü]bereinkommen|[Üü]bereinkunft|[Vv]ertrag|[Vv]er
 # Notices about the state of a treaty: who has joined, when it starts or ends. They do not hold its text.
 STATE = re.compile(r"Geltungsbereich|Inkrafttreten|Außerkrafttreten|Kündigung|Wiederanwendung|Weiteranwendung|Weitergeltung|Rechtsnachfolge|Berichtigung|Ausdehnung|Erlöschen|Suspendierung|Beendigung|Beitritt\b.*?\bzu[mr]?\b(?!.*Gesetz)")
 
+SCRAMBLED = re.compile("[\u0590-\u08ff\u0900-\u0dff\u0e00-\u0eff\u1000-\u109f\u1780-\u17ff]")
+
 
 def kind_of(title: str) -> str | None:
     """What the entry is, by its title; None if it holds no treaty."""
@@ -128,6 +130,20 @@ def find(items: list, title: str, start: int = 0) -> int | None:
     return near[0] if len(near) == 1 else None
 
 
+def compared(reader: Reader, raw: str) -> list[str]:
+    """Every letter of the pages against the second reading."""
+    whole = letters("".join(_text(x) for x in reader.items) + "".join(reader.dropped))
+    printed = letters(raw)
+    if "\ufffd" in whole:  # letters that the PDF does not name, as a rule in the other language
+        common = re.compile(r"[A-Za-z0-9ÄÖÜäöüß§]")
+        whole, printed = (Counter({k: n for k, n in c.items() if common.match(k)}) for c in (whole, printed))
+    if not printed - whole and set(whole - printed) <= {"€", "„"} and whole != printed:  # pdftotext leaves these signs out in some fonts
+        printed = whole
+    if whole != printed:
+        return [f"letters lost {dict((printed - whole).most_common(8))}, added {dict((whole - printed).most_common(8))}"]
+    return []
+
+
 def convert(entry: dict, issue: list[dict]) -> tuple[str, str, dict, list[str]]:
     ident = entry["id"]
     path = RAW / f"bgbl2_{entry['year']}_{entry['number']}.pdf"
@@ -174,22 +190,20 @@ def convert(entry: dict, issue: list[dict]) -> tuple[str, str, dict, list[str]]:
     if after and (end is None or end <= begin):
         return ident, "", {}, [f"the end was not found: “{after['title'][:60]}” on PDF page {last}"]
     raw = pdf_text(path, "-raw", "-f", str(first), "-l", str(last))
-    whole = letters("".join(_text(x) for x in reader.items) + "".join(reader.dropped))
-    printed = letters(raw)
-    if "\ufffd" in whole:  # letters that the PDF does not name, as a rule in the other language
-        common = re.compile(r"[A-Za-z0-9ÄÖÜäöüß§]")
-        whole, printed = (Counter({k: n for k, n in c.items() if common.match(k)}) for c in (whole, printed))
-    if not printed - whole and set(whole - printed) <= {"€", "„"} and whole != printed:  # pdftotext leaves these signs out in some fonts
-        printed = whole
-    if whole != printed:
-        errors.append(f"letters lost {dict((printed - whole).most_common(8))}, added {dict((whole - printed).most_common(8))}")
+    errors += compared(reader, raw)
     reader.items = reader.items[begin:end]
     leaf = [x for x in reader.items if getattr(x, "leaf", 0) == length]
     if not after and any(ADVERT.search(_text(x)) for x in leaf) and not any(re.match(r"\s*(?:Artikel|Geschehen|§|Für die|Im Auftrag)", _text(x)) for x in leaf):
         reader.items = [x for x in reader.items if getattr(x, "leaf", 0) != length]  # the last page has only advertisements of the publisher
     if not after and (adverts := next((i for i, x in enumerate(reader.items) if ADVERT.search(_text(x))), None)):
         errors.append(f"an advertisement of the publisher: “{_text(reader.items[adverts])[:60]}”")
-    errors += order(reader.items, raw)
+    body, facts, more = page_of(reader, ident, entry["title"], raw)
+    return ident, body, facts, errors + more
+
+
+def page_of(reader: Reader, ident: str, title: str, raw: str) -> tuple[str, dict, list[str]]:
+    """The page for what the reader holds: the German wording, what else is printed, and what is wrong with it."""
+    errors = order(reader.items, raw)
     reader.dropped = []
     before = letters("".join(_text(x) for x in reader.items))
     reader.only_german()
@@ -200,17 +214,19 @@ def convert(entry: dict, issue: list[dict]) -> tuple[str, str, dict, list[str]]:
     if ours != before:
         errors.append(f"page: letters lost {dict((before - ours).most_common(8))}, added {dict((ours - before).most_common(8))}")
     opening = re.match(r"## (.*?) <span[^>]*>\n+", body)
-    if opening and plain(re.sub(r"<[^>]*>", "", opening[1])) == plain(entry["title"]):
+    if opening and plain(re.sub(r"<[^>]*>", "", opening[1])) == plain(title):
         body = body[opening.end():]  # the title of the page
     errors += [n for n in reader.notes if "turned" in n]
     notice = re.search(r"nachstehend[^.]{0,160}?veröffentlicht|veröffentlicht[^.]{0,40}?nachstehend", re.sub(r"\s+", " ", body))
     if notice and len(re.sub(r"\s+", " ", body)) - notice.end() < 500:
         errors.append("the notice speaks of a treaty that does not follow")
+    if SCRAMBLED.search(body):  # PDF files hold these scripts in the order of the glyphs, not of the letters
+        errors.append("words in a script that the PDF holds in the wrong order")
     if "\ufffd" in body:
         errors.append("letters that the PDF does not name")
     german = sum(n for lang, n in ((language_of(x), len(_text(x).split())) for x in reader.items) if lang == "Deutsch")
     facts = {"foreign": [lang for lang, n in reader.foreign.most_common() if n > 30], "pictures": pictures, "german": german, "size": len(body)}
-    return ident, body, facts, errors
+    return body, facts, errors
 
 
 def language_of(item) -> str | None:

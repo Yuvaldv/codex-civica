@@ -15,6 +15,7 @@ ROOT = Path(__file__).resolve().parents[2]
 RAW = ROOT / "data/raw/germany"
 sys.path.insert(0, str(ROOT / "pipeline"))
 
+from germany import recent_treaties  # noqa: E402
 from germany.treaties import FIRST_DIGITAL, entries, kind_of  # noqa: E402
 
 
@@ -52,6 +53,10 @@ def main() -> int:
     failed = json.loads((RAW / "bgbl2/failed.json").read_text(encoding="utf-8"))
     done = {p.stem for p in pages("treaties")}
     lost = [x for x in wanted if x["id"] not in done]
+    recent = recent_treaties.entries()
+    recent_lost = {n: t for n, t in recent.items() if recent_treaties.name(n) not in done}
+    recent_failed = json.loads((RAW / "bgbl/failed.json").read_text(encoding="utf-8"))
+    recent_done = len(recent) - len(recent_lost)
     silent = [x["id"] for x in lost if x["id"] not in failed]
     older = Counter(x["year"] // 10 * 10 for xs in issues.values() for x in xs if x["year"] < FIRST_DIGITAL and kind_of(x["title"]))
     no_page = [x for xs in issues.values() for x in xs if x["year"] >= FIRST_DIGITAL and not x["pdf_page"] and kind_of(x["title"])]
@@ -62,12 +67,14 @@ def main() -> int:
     out = [
         "# Germany: what is missing from the guidelines, the agreement orders and the treaties", "",
         "Written by `pipeline/germany/gaps_more.py`.", "",
-        f"## Treaties since {FIRST_DIGITAL} that were not converted ({len(lost)})", "",
-        f"{len(done)} treaties are there. These failed the check against a second reading of the PDF, or are scans:", "",
+        f"## Treaties of {FIRST_DIGITAL}–2022 that were not converted ({len(lost)})", "",
+        f"{len(done) - recent_done} treaties are there. These failed the check against a second reading of the PDF, or are scans:", "",
         *[f"- {x['title']} — BGBl. {x['year']} II Nr. {x['number']}, S. {x['page']}: {'; '.join(failed.get(x['id'], ['not tried']))[:160]}" for x in lost], "",
         f"## Treaties before {FIRST_DIGITAL}: scans, for Google Vision ({sum(older.values())})", "",
         *[f"- {decade}–{decade + 9}: {n}" for decade, n in sorted(older.items())], "",
-        "## Treaties since 2023", "", "They are on recht.bund.de, in a file for each. Not converted yet.", "",
+        f"## Treaties since 2023 that were not converted ({len(recent_lost)})", "",
+        f"{recent_done} treaties are there, from recht.bund.de. Not there:", "",
+        *[f"- {t} — BGBl. {n.replace('/', ' II Nr. ')}: {'; '.join(recent_failed.get(n, ['not tried']))[:160]}" for n, t in recent_lost.items()], "",
         f"## Treaties without a page number in the index of OffeneGesetze ({len(no_page)})", "",
         *[f"- {x['title']} — BGBl. {x['year']} II Nr. {x['number']}" for x in no_page], "",
         f"## Treaties with pictures that are only in the original ({len(cut)})", "", *[f"- {link(p)}" for p in cut], "",
@@ -79,7 +86,7 @@ def main() -> int:
         *[f"- {link(p)}" for p in guidelines if "\nannex_files:" in head(p)], "",
     ]
     (ROOT / "data/germany/gaps-more.md").write_text("\n".join(out), encoding="utf-8", newline="\n")
-    print(f"treaties: {len(done)} done, {len(lost)} not ({len(silent)} not tried), {sum(older.values())} before {FIRST_DIGITAL}, {len(no_page)} without a page; "
+    print(f"treaties since 2023: {recent_done} done, {len(recent_lost)} not; before: {len(done) - recent_done} done, {len(lost)} not ({len(silent)} not tried), {sum(older.values())} before {FIRST_DIGITAL}, {len(no_page)} without a page; "
           f"{len(cut)} with pictures left out; guidelines {len(guidelines)}, orders {len(orders)}; laws and regulations with a heading only: {heading_only()}")
     return 1 if silent else 0
 
