@@ -68,6 +68,7 @@ class Row:
     size: float = 0  # median height of its words
     note: bool = False
     region: int = 0
+    table: bool = False  # it stands for the lines of a table
     parts: list[tuple[str, str]] = field(default_factory=list)  # (kind, text)
 
     @property
@@ -344,6 +345,7 @@ def rows_of(region: list[Word], page: int) -> list[Row]:
 
 # ─── The whole file ─────────────────────────────────────────────────────────
 
+_STRAY = re.compile(r"""(?<![\w"'.(-])[ה-ת](?![\w"'.)׳״־-])""")  # a letter that stands alone is what is left of a word at a dark edge
 _FOOT = re.compile(r"כתבי ?[- ]?אמנה|^\W*\d{1,4}\W*$|^\W*(?:עמוד|עמ')\W*\d+")
 
 
@@ -361,18 +363,21 @@ class Scan:
         self.count = Counter()
         known: list[float] = []
         texts = [" ".join(w[0] for w in page["words"]) for page in pages]
-        self.lost: list[str] = []
-        self.numbers: list[str] = []  # lines of numbers that were left out: the columns of a table
+        self.lost: Counter = Counter()  # by page: words of a strip that may be a column
+        self.numbers: Counter = Counter()  # by page: lines of numbers that were left out, the columns of a table
+        self.figures: set[int] = set()  # pages with numbers and hardly a word
         for n, page in enumerate(pages, 1):
             words = words_of(page)
             if sum(hebrew(w.text) > 1 for w in words) < 8:
+                if (count := sum(bool(re.search(r"\d", w.text)) for w in words)) > 20 and count > sum(latin(w.text) > 1 for w in words):
+                    self.figures.add(n - 1)
                 self.rows.append([])
                 continue
             width = page["h"] if page.get("turn") in (90, 270) else page["w"]
             beside = f"{texts[n - 2] if n > 1 else ''} {texts[n] if n < len(texts) else ''}"
             for _ in range(2):  # at the left and at the right
                 for strip, rest in _margins(words, width):
-                    if self._facing([w.text for w in strip if hebrew(w.text) > 3], beside, vocabulary):
+                    if self._facing([w.text for w in strip if hebrew(w.text) > 3], beside, vocabulary, n - 1):
                         words = rest
                         break
                 else:
@@ -393,13 +398,59 @@ class Scan:
         self._heads(len(pages))
         self._masthead()
 
-    def _facing(self, strip: list[str], beside: str, vocabulary: frozenset[str]) -> bool:
+    def only(self, pages: set[int]) -> None:
+        """Leaves only these pages, numbered from 0."""
+        self.rows = [rows if n in pages else [] for n, rows in enumerate(self.rows)]
+        self.figures &= pages
+        self.lost, self.numbers = (Counter({n: c for n, c in counts.items() if n in pages}) for counts in (self.lost, self.numbers))
+
+    def set_tables_aside(self) -> None:
+        """Puts one line in place of the lines of each table: lines of numbers, or with wide gaps, and the short ones among them."""
+        def tabular(r: Row) -> bool:
+            words = r.text.split()
+            pairs = _pairs(r)
+            if pairs and re.match(r"\W*(?:\d{1,2}|[א-ת])\W*(?: |$)", max(r.words, key=lambda w: w.x1).text):
+                pairs = pairs[1:]  # the space after the number of a paragraph
+            if len(words) > 1 and re.search(r"\d[.,]\d+\W*$", words[-1]) and words[-1].strip("().,;:")[0].isdigit():
+                return True  # a sum at the end of the line
+            return any(a - b > (r.size or 20) * 2.6 for a, b in pairs) or sum(bool(re.search(r"\d", w)) for w in words) * 2 >= len(words)
+
+        for n, page in enumerate(self.rows):
+            flat = [tabular(r) and not r.note and not re.match(r"\W*(?:סעיף|פרק|תוספת)", r.text) for r in page]
+            short = [hebrew(r.text) < 28 and not re.search(r"[.;:]\W*$", r.text) for r in page]
+            i, out = 0, []
+            while i < len(page):
+                if not flat[i]:
+                    out.append(page[i])
+                    i += 1
+                    continue
+                end, last = i, i
+                while end + 1 < len(page) and (flat[end + 1] or short[end + 1] and end + 1 - last < 4):
+                    end += 1
+                    last = end if flat[end] else last
+                if sum(flat[i:last + 1]) < 3:
+                    out += page[i:last + 1]
+                else:
+                    row = page[i]
+                    row.table, row.parts = True, [("text", "טבלה")]
+                    out.append(row)
+                i = last + 1
+            if self.numbers[n] and not any(r.table for r in out) and out:
+                row = Row(out[-1].words, n + 1, out[-1].left, out[-1].right, out[-1].size, table=True)
+                row.parts = [("text", "טבלה")]
+                out.append(row)
+            if len(page) > 8 and len(page) - sum(not r.table for r in out) + self.numbers[n] > len(page) * 0.35:
+                self.figures.add(n)  # what stands around so many tables is their headings
+            self.numbers[n] = 0
+            self.rows[n] = out
+
+    def _facing(self, strip: list[str], beside: str, vocabulary: frozenset[str], page: int) -> bool:
         """The words of the facing page are on that page, or are cut in the middle. Otherwise the strip is a column."""
         if len(strip) < 6 or sum(t in beside for t in strip) > len(strip) * 0.4:
             return True
         sound = sum(known_word(t, vocabulary) for t in strip) / len(strip)
         if 0.7 < sound < 0.9:
-            self.lost += strip
+            self.lost[page] += len(strip)
         return sound < 0.8
 
     def _masthead(self) -> None:
@@ -431,7 +482,7 @@ class Scan:
             if kind == "h":
                 out.append(r)
             elif kinds[i] == "n" and r.region not in foreign and re.search(r"\d", r.text) and not _FOOT.search(r.text):
-                self.numbers.append(r.text)
+                self.numbers[r.page - 1] += 1
         body = median(r.size for r in out) if out else 0
         for i in range(len(out) - 1, -1, -1):  # small lines at the foot of a column
             below = out[i + 1] if i + 1 < len(out) else None
@@ -441,6 +492,9 @@ class Scan:
         for i, r in enumerate(out):  # the first of them has a mark; otherwise it is the last line of the text
             if r.note and not (i and out[i - 1].note) and not (r.parts[0][0] == "sup" or re.match(r"\W{0,2}(?:\d{1,2}\b|\*)", r.text)):
                 r.note = False
+            elif r.note and not (i and out[i - 1].note) and not (i + 1 < len(out) and out[i + 1].note) and hebrew(r.text) < 35 \
+                    and r.parts[0][0] != "sup" and not re.search(r"\d|עמ'|פורסמ|תרגום", re.sub(r"^\W*[\d.]+", "", r.text)):
+                r.note = False  # "5. שעות עבודה", a title at the foot of a column
         return out
 
     def _heads(self, pages: int) -> None:
@@ -472,8 +526,9 @@ class Scan:
 
     # ─── Lines -> paragraphs ────────────────────────────────────────────────
 
-    def paragraphs(self, make, words: frozenset[str]) -> list:
-        rows = [r for page in self.rows for r in page]
+    def paragraphs(self, make, words: frozenset[str], pages=None) -> list:
+        """`pages`: only these, numbered from 0."""
+        rows = [r for n, page in enumerate(self.rows) for r in page if pages is None or n in pages]
         if not rows:
             raise Unsupported("no Hebrew text")
         body = median(r.size for r in rows)
@@ -484,8 +539,14 @@ class Scan:
         lead = median(gaps) if gaps else body * 1.5
         for r in [r for r in rows if not r.note] + [r for r in rows if r.note]:
             text = r.text
+            if r.table:
+                out.append(make(runs=[Run("טבלה", kind="table")]))
+                out[-1].page = r.page - 1
+                last, was, marked, titled = r, False, False, False
+                continue
             if head := None if r.note else self._article(r, last):
                 out.append(make(runs=[Run(head)], centred=True, bold=True, note=False))
+                out[-1].page = r.page - 1
                 last, was, marked, titled = r, True, False, True
                 continue
             wide = r.right - r.left
@@ -505,12 +566,14 @@ class Scan:
                 indented = r.right - r.x1 > r.size * 0.9 and last.right - last.x1 < r.size * 0.9
                 ended = re.search(r"[.;:]\W*$", last.text) is not None
                 new = not centred and (short and (ended or indented) or indented and not marked and (ended or short))
+                new = new or last.table
                 if centred and joined and abs(r.size - last.size) > body * 0.25:
                     new = True
             if r.note:
                 new = last is None or not last.note or r.parts[0][0] == "sup" or bool(re.match(r"[\d*]", text)) or last.page != r.page
             if new:
                 out.append(make(runs=[], centred=centred and not r.note, bold=centred and not r.note, note=r.note))
+                out[-1].page = r.page - 1
                 marked = bool(mark)
             self._add(out[-1].runs, r, words)
             last, was, titled = r, centred, False
@@ -556,7 +619,9 @@ class Scan:
             if cut and head:
                 whole = cut[1] + head[0]
                 if cut[2] in ("\"", "'") and cut[2]:
-                    joined = before[:-1] + after if known_word(whole, words) and not known_word(cut[1], words) else ""
+                    opened = len(re.findall(r'(?<![א-ת])["“„]', before)) > len(re.findall(r'["”](?![א-ת])', before[:-1]))
+                    if known_word(whole, words) and (not known_word(cut[1], words) or not opened and f"{cut[1]} {head[0]}" not in words):
+                        joined = before[:-1] + after
                 elif cut[2]:
                     joined = (before[:-1] if known_word(whole, words) or not (cut[1] in words and head[0] in words) else before) + after
                 elif cut[1][-1] in "ירו" and len(cut[1]) > 2 and whole not in words and known_word(cut[1][:-1] + head[0], words) \
@@ -572,14 +637,15 @@ class Scan:
 
     # ─── What speaks against it ─────────────────────────────────────────────
 
-    def doubts(self, vocabulary: frozenset[str]) -> dict:
+    def doubts(self, vocabulary: frozenset[str], gone=frozenset()) -> dict:
         """`flow` is the worst page: how many of its pairs of neighbouring words are found in other laws and treaties.
-        Where two columns were read as one it falls."""
-        words = [w for page in self.rows for r in page for w in r.words if hebrew(w.text) > 1]
+        Where two columns were read as one it falls. `gone`: pages that are left out."""
+        kept = [[r for r in page if not r.table] for n, page in enumerate(self.rows) if n not in gone]
+        words = [w for page in kept for r in page for w in r.words if hebrew(w.text) > 1]
         unknown = [w.text for w in words if not known_word(w.text, vocabulary)]
         table, flow = 0, []
         whole = halves = mixed = lines = foreign = 0
-        for page in self.rows:
+        for page in kept:
             for a, b in zip(page, [*page[1:], None]):
                 lines += 1
                 mixed += any(w.after == "-" or _HYPHEN.search(w.text) and len(w.text) > 2 and w.after == "\n" for w in a.words[:-1])
@@ -588,7 +654,7 @@ class Scan:
                 if head:
                     good = known_word(cut[1] + head[0], vocabulary) or known_word(cut[1], vocabulary) and known_word(head[0], vocabulary)
                     whole, halves = whole + good, halves + (not good)
-        for page in self.rows:
+        for page in kept:
             run = 0
             for r in page:
                 gaps = sum(1 for a, b in _pairs(r) if a - b > (r.size or 20) * 2.6)
@@ -600,8 +666,38 @@ class Scan:
                 flow.append(sum(f"{a} {b}" in vocabulary for a, b in pairs) / len(pairs))
         return {"words": len(words), "unsure": sum(w.sure < 70 for w in words) / max(1, len(words)),
                 "unknown": len(unknown) / max(1, len(words)), "table": table, "flow": min(flow, default=1.0), "examples": unknown,
-                "halves": halves, "cuts": whole + halves, "mixed": mixed, "lines": lines, "foreign": foreign, "lost": len(self.lost), "numbers": len(self.numbers),
+                "halves": halves, "cuts": whole + halves, "mixed": mixed, "lines": lines, "foreign": foreign, "lost": sum(c for n, c in self.lost.items() if n not in gone),
+                "stray": sum(len(_STRAY.findall(r.text)) for page in kept for r in page),
+                "numbers": sum(c for n, c in self.numbers.items() if n not in gone),
                 "flows": [round(x, 2) for x in flow]}
+
+    def spoilt(self, vocabulary: frozenset[str]) -> set[int]:
+        """The pages with a flaw of their own. A few of them pass in a long file; where pages are left out anyway, these are."""
+        out = set(self.figures)
+        for n, page in enumerate(self.rows):
+            if page and (d := self.doubts(vocabulary, set(range(len(self.rows))) - {n})):
+                strange = any(len(re.findall(r"(?<![A-Za-z])[a-z]{2,}(?![A-Za-z])", r.text)) > 2 for r in page)
+                if (strange or d["foreign"] > 1 or d["mixed"] or d["lost"] or d["table"] > 4 or d["numbers"] or d["halves"] > max(1, d["cuts"] * 0.25)
+                        or d["stray"] > 2 and d["stray"] > d["words"] * 0.01
+                        or d["words"] > 40 and (d["unsure"] > 0.04 or d["unknown"] > 0.18 or d["flow"] < 0.24)):
+                    out.add(n)
+        return out
+
+    def worst(self, reason: str, gone: set[int], vocabulary: frozenset[str]) -> set[int]:
+        """The pages that the reason comes from, or the worst of them where it is a share of the words."""
+        left = [n for n, page in enumerate(self.rows) if page and n not in gone]
+        by = {n: self.doubts(vocabulary, set(range(len(self.rows))) - {n}) for n in left}
+        if reason == "a table":
+            return {n for n, d in by.items() if d["table"] > 4 or d["numbers"]}
+        if reason.startswith("a strip"):
+            return {n for n, d in by.items() if d["lost"]}
+        weigh = {"with doubt": lambda d: (d["unsure"] - 0.015) * d["words"], "unknown words": lambda d: (d["unknown"] - 0.12) * d["words"],
+                 "do not join": lambda d: d["halves"], "read as one": lambda d: d["mixed"], "inside the lines": lambda d: d["foreign"], "stand alone": lambda d: d["stray"]}
+        for end, weight in weigh.items():
+            if reason.endswith(end):
+                n = max(by, key=lambda n: weight(by[n]), default=None)
+                return {n} if n is not None and weight(by[n]) > 0 else set()
+        return set()
 
 
 def _pairs(row: Row):
@@ -629,10 +725,12 @@ def vocabulary() -> frozenset[str]:
     return frozenset(w for w, n in found.items() if n > 1)
 
 
-def against(d: dict, body: str) -> str:
-    """Why a text is not shown; empty when nothing speaks against it. The limits were set by comparing pages with the scans."""
+def against(d: dict, body: str, jumps: int | None = None) -> str:
+    """Why a text is not shown; empty when nothing speaks against it. The limits were set by comparing pages with the scans.
+    `jumps` in the numbers of the articles, when they were counted already."""
     articles = [int(n) for n in re.findall(r"^(?:#+ |\s*- \*\*)סעיף (\d+)", body, re.M)]
-    jumps = sum(b not in (a + 1, 1) for a, b in zip([0, *articles], articles))
+    if jumps is None:
+        jumps = sum(b not in (a + 1, 1) for a, b in zip([0, *articles], articles))
     bare = len(re.findall(r"^#+ סעיף *$", body, re.M))
     if d["unsure"] > 0.015:
         return f"{d['unsure']:.1%} of the words read with doubt"
@@ -640,6 +738,8 @@ def against(d: dict, body: str) -> str:
         return f"{d['unknown']:.1%} unknown words"
     if d["cuts"] > 4 and d["halves"] / d["cuts"] > 0.25:
         return f"{d['halves']} of {d['cuts']} words cut at the end of a line do not join"
+    if d["stray"] > 5 and d["stray"] > d["words"] * 0.008:
+        return "letters that stand alone"
     if d["mixed"] > d["lines"] * 0.004:
         return "columns read as one"
     if d["foreign"] > d["lines"] * 0.03:
@@ -660,13 +760,122 @@ def read(collection: str, name: str) -> list[dict] | None:
     return json.loads(gzip.decompress(path.read_bytes())) if path.exists() else None
 
 
-def body_of(pages: list[dict], make, render) -> str:
-    """The text of a scanned file, or Unsupported. `make` makes a paragraph and `render` the page from a list of them."""
-    scan = Scan(pages, vocabulary())
-    items = scan.paragraphs(make, vocabulary())
-    if sum(hebrew(p.text) for p in items) < 300:
+def left_out(first: int, last: int, url: str) -> list[Run]:
+    """What stands on the page in place of pages that were not read with certainty."""
+    what = f"עמוד {first} בקובץ לא זוהה בוודאות ואינו מוצג כאן. " if first == last else f"עמודים {first}–{last} בקובץ לא זוהו בוודאות ואינם מוצגים כאן. "
+    return [Run("[" + what), Run("לצפייה בקובץ המקורי", kind="link", url=f"{url}#page={first}"), Run("]")]
+
+
+_NEARLY = re.compile(r"(?:סעיף\W*|\W{0,2}(?:[א-ת]{1,4}[\W ]{0,2}){0,3}(\d{1,3})\W*(?:[סטעיפף][\W ]*){0,4})")
+
+
+def _settle(items: list) -> None:
+    """The number of an article that was not read, or was misread, where the articles before and after it leave no doubt:
+    36, 137, 38, or 18, "ף 19 ס ע", 20."""
+    named = [(n, int(m[1])) for n, p in enumerate(items) if p.bold and not p.note and (m := re.fullmatch(r"סעיף (\d{1,3})", _text(p)))]
+    for (_, a), (n, b), (_, c) in zip(named, named[1:], named[2:]):
+        if c == a + 2 and b != a + 1 and b not in (a, c, 1) and str(a + 1) in str(b):
+            items[n].runs = [Run(f"סעיף {a + 1}")]
+    for (i, a), (j, c) in zip(named, named[1:]):
+        if c == a + 2:
+            near = [p for p in items[i + 1:j] if not p.note and len(_text(p)) < 14 and (m := _NEARLY.fullmatch(_text(p)))
+                    and (m[1] is None or int(m[1]) == a + 1 and re.search("[סעיף]", _text(p)))]
+            if len(near) == 1:
+                near[0].runs = [Run(f"סעיף {a + 1}")]
+                near[0].bold = near[0].centred = True
+
+
+def _text(p) -> str:
+    return "".join(r.text for r in p.runs).strip()
+
+
+def _jumps(items: list) -> list[int]:
+    """The pages where the numbers of the articles go back, as they do when columns are read in the wrong order.
+    One that is out of its place alone is a reference, or the text of an amendment."""
+    found = [(int(m[1]), p.page) for p in items if hasattr(p, "page") and (p.bold or p.centred) and (m := re.match(r"סעיף (\d+)", _text(p)))]
+    return [page for (a, _), (b, page), (c, _) in zip(found, found[1:], [*found[2:], (0, 0)]) if 1 < b < a and c not in (a, a + 1)]
+
+
+def body_of(pages: list[dict], make, render, url: str = "", cut=None, tables: bool = False) -> str:
+    """The text of a scanned file, or Unsupported. `make` makes a paragraph and `render` the page from a list of them.
+
+    Where something speaks against a file, the pages that it comes from are left out one after the other, and a note with
+    a link to `url` stands in their place. What is left has to stand the same test as a whole file. `cut` finds
+    one text in a file that holds others too: its first paragraph and the one after its last. `tables`: a table is left out
+    alone, and not the page that it stands on."""
+    known = vocabulary()
+    scan = Scan(pages, known)
+    if sum(hebrew(r.text) for rows in scan.rows for r in rows) < 300:
         raise Unsupported("no Hebrew text")
-    body = render(items)
-    if reason := against(scan.doubts(vocabulary()), body):
-        raise Unsupported(reason)
+    if tables:
+        scan.set_tables_aside()
+    if cut:
+        items = scan.paragraphs(make, known)
+        i, j = cut(items)
+        begins, ends = _marked(items)[i], _marked(items)[j - 1]
+        scan.only({p.page for p in items[i:j]})
+    full = {n for n, rows in enumerate(scan.rows) if sum(hebrew(r.text) for r in rows) >= 40} | scan.figures
+    gone = set(scan.figures) if url else set()
+    first = ""
+    while True:
+        items = _items(scan, gone, len(pages), make, known, url)
+        if cut:
+            marks = _marked(items)  # a page that is left out may have held either end
+            i = marks.index(begins) if begins in marks else 0
+            j = marks.index(ends) + 1 if ends in marks else next((n for n, p in enumerate(items) if p.note), len(items))
+            items = items[i:j] + [p for p in items[j:] if p.note and any(p.page == q.page for q in items[i:j] if hasattr(q, "page"))]
+        _settle(items)
+        for p in items:
+            if p.runs[0].kind == "table":
+                p.runs = [Run(f"[טבלה בעמוד {p.page + 1} בקובץ אינה מוצגת כאן. "), Run("לצפייה בקובץ המקורי", kind="link", url=f"{url}#page={p.page + 1}"), Run("]")]
+        body = render(items)
+        reason = against(scan.doubts(known, gone), body, len(_jumps(items)))
+        if not reason:
+            break
+        if not first and url:
+            first = reason
+            gone |= scan.spoilt(known)
+            continue
+        first = first or reason
+        if "jumps" in reason:
+            worst = set(_jumps(items))
+        elif reason.endswith("without a number"):
+            worst = {p.page for p in items if hasattr(p, "page") and _text(p) == "סעיף"}
+        else:
+            worst = scan.worst(reason, gone, known)
+        if not url or not worst - gone:
+            raise Unsupported(first)
+        gone |= worst
+        if len(gone & full) > len(full) * 0.4:
+            raise Unsupported(first)
+    if gone and (len(gone & full) > len(full) * 0.4 or sum(hebrew(p.text) for p in items) < 1000):
+        raise Unsupported(first or "mostly tables")
     return body
+
+
+def _marked(items: list) -> list[tuple]:
+    """What tells each paragraph from the others: its page, its text, and which of those alike it is."""
+    seen: Counter = Counter()
+    out = []
+    for p in items:
+        key = (getattr(p, "page", -1), "".join(r.text for r in p.runs))
+        seen[key] += 1
+        out.append((*key, seen[key]))
+    return out
+
+
+def _items(scan: Scan, gone: set[int], pages: int, make, known: frozenset[str], url: str) -> list:
+    """The paragraphs, with a note in place of each run of pages that are left out."""
+    if not gone:
+        return scan.paragraphs(make, known)
+    out, n = [], 0
+    while n < pages:
+        end = n
+        while end < pages and (end in gone) == (n in gone):
+            end += 1
+        if n in gone:
+            out.append(make(runs=left_out(n + 1, end, url)))
+        elif any(scan.rows[n:end]):
+            out += scan.paragraphs(make, known, range(n, end))
+        n = end
+    return out

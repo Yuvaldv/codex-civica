@@ -275,6 +275,8 @@ class Word:
         for row in rows:
             half = max(1, len(row) // 2)
             mine, others = (row[:half], row[half:]) if first else (row[len(row) - half:][::-1], row[:len(row) - half])
+            if row and all(text(c).strip().startswith("בשם") or not text(c).strip() for c in row):
+                mine, others = (row if first else row[::-1]), []  # the signatures stand side by side, all in Hebrew
             if any(hebrew(text(c)) > latin(text(c)) for c in others):
                 raise Unsupported(f"Hebrew text in the other column: {text(others[0])[:40]}")
             if any(c.find(f".//{_W}tbl") is not None and hebrew(text(c)) for c in mine):
@@ -662,24 +664,45 @@ def frontmatter(t: dict, recognised: bool = False) -> str:
 
 
 def convert_scan(t: dict) -> tuple[str, str]:
-    if len(t["files"]) > 1:
-        return "", "in several files"
-    if not (pages := scanned.read("treaties", f"{t['id']}__0")):
-        return "", "scan"
     law = Law("x", "israel", "he", t["title"], "as_enacted", Source("", "", "", "", "", ""))
 
     def render(items: list[Para]) -> str:
         law.body = build([split_mark(p) for p in items])
-        return render_body(law, LABELS, lambda run: None)
+        return render_body(law, LABELS, lambda run: run.url)
 
-    try:
-        return frontmatter(t, recognised=True) + scanned.body_of(pages, Para, render), ""
-    except Unsupported as e:
-        return "", f"scan: {e}"
+    bodies, reasons = [], []
+    for k, url in enumerate(t["files"]):
+        pages = scanned.read("treaties", f"{t['id']}__{k}")
+        body, reason = "", "scan"
+        for tables in (False, True) if pages else ():
+            try:
+                body, reason = scanned.body_of(pages, Para, render, url, tables=tables), ""
+                break
+            except Unsupported as e:
+                reason = f"scan: {e}"
+        bodies.append(body)
+        reasons.append(reason)
+    if len(bodies) == 1:
+        return (frontmatter(t, recognised=True) + bodies[0], "") if bodies[0] else ("", reasons[0])
+    if not bodies[0] or sum(map(bool, bodies)) * 2 < len(bodies):
+        return "", "scan: most of its files, or the first: " + next(r for r in reasons if r).removeprefix("scan: ")
+    out = [bodies[0].split("\n", 1)[0], ""]
+    for n, (body, url) in enumerate(zip(bodies, t["files"]), 1):
+        out += [f"## קובץ {n} מתוך {len(bodies)}", "",
+                body.split("\n", 1)[1].strip() if body else f"- [הקובץ לא זוהה בוודאות ואינו מוצג כאן. [לצפייה בקובץ המקורי]({url})]", ""]
+    return frontmatter(t, recognised=True) + "\n".join(out), ""
 
 
 def convert_one(t: dict) -> tuple[str, str]:
-    """(page, reason there is none)"""
+    """(page, reason there is none). Of a file whose own text cannot be used, what Vision read may be."""
+    page, reason = convert_text(t)
+    if not page and not reason.startswith("scan"):
+        page, seen = convert_scan(t)
+        reason = "" if page else f"{reason}; {seen}"
+    return page, reason
+
+
+def convert_text(t: dict) -> tuple[str, str]:
     files = sorted((CACHE_DIR / "files").glob(f"{t['id']}__*"))
     if len(files) != len(t["files"]):
         return convert_scan(t)

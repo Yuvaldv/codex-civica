@@ -207,7 +207,8 @@ a drawn formula is replaced by a note that says so.
   were typed from the council's site (`municipal-texts/3560-*.md`): bylaws of Judea and Samaria are not printed in the booklets.
   `data/missing/bylaws-gaps.json` names 670 older ones that are not on the site. No repeal was found for them, but
   they were not checked: many were probably repealed or replaced. Not covered: some 390 booklets that the online archive lacks. Left
-  out: old local taxes, amendments, unions of towns, and towns that no longer exist.
+  out: old local taxes, amendments, unions of towns, and towns that no longer exist. The search for missing bylaws is closed by
+  decision of the owner (2026-12-30): the list is kept, and nothing more is to be done about it, 13000 and 13217 included.
 - **Replaced bylaws**: where a bylaw on the site says that an older one is ended (בטל), the page of the older one gets a notice and a link
   (`replaced_by`). It isn't marked repealed: only the ministry's list decides that.
 - **From the gazette**: `pipeline/israel/municipal_gazette.py` writes 46 from their booklets (קובץ התקנות, חיקוקי
@@ -238,8 +239,11 @@ writes nothing. It needs `pip install pdfplumber` and poppler (`pdfinfo`, `pdffo
 - Files made from text go to `extension-orders/israel/<name>.md`, where the name is that of gov.il. `pdf_text.py`
   works out the order of reading from the place of each character: columns, tables, footnotes, raised numbers.
 - `without-text.json` holds all the others, which the site lists with a link to the official file: files that
-  could not be read with certainty, and most scans. Of the scans only a file that is one order from its first line
-  gets a page: in a cutting from the gazette other notices stand around the order.
+  could not be read with certainty, and scans that are mostly wage tables. In a cutting from the gazette other notices
+  stand around the order: `find_order` takes it from its title to the minister's signature, and `_PLACES` holds the
+  places that were found by hand.
+- `data/missing/extension-orders/<name>.md` holds short orders that Vision could not read, or whose tables matter,
+  typed from the image of the page. They stand before Vision's text.
 - Every word and number of a page must also be found by `pdftotext`, which reads the files in its own way. If one
   is not, there is no page. `SEEN` lists the few places where `pdftotext` is the one that errs, each compared
   with the image of the page.
@@ -262,7 +266,11 @@ the words "סעיף" and "סימן" before a number in a heading, and gershayim 
 
 A text is shown only when nothing speaks against it (`against`): the share of doubtful and unknown words, words that
 do not join, columns read as one, words of the other language, tables, article numbers that jump, or a strip that may
-be a column. The limits were set by comparing pages with the scans by eye. The pages carry `recognised: true`, and the
+be a column. The limits were set by comparing pages with the scans by eye. Where something speaks against a file, the pages that it
+comes from are left out one by one (`body_of`), and a note with a link to that page of the official file stands in their
+place; what is left has to pass the same test, and at least 60% of the pages must remain. A table of an order is left out
+the same way. In a treaty of several files, a file that cannot be read gets a note, unless it is the first one. An
+article number that was misread is settled only where the numbers before and after it leave no doubt. The pages carry `recognised: true`, and the
 site says on them "זוהה אוטומטית" with a link to the file. `pipeline/tests/test_scanned.py` holds the cases that went wrong.
 It needs numpy.
 
