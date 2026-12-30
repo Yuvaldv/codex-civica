@@ -18,10 +18,9 @@ class Missing(unittest.TestCase):
         for page in PAGES:
             text = page.read_text(encoding="utf-8")
             with self.subTest(page.name):
-                for heading in ("מה חסר", "המקור הרשמי", "למי אפשר לפנות"):
+                for heading in ("מה חסר", "למה הוא חסר", "מה אפשר לעשות"):
                     self.assertRegex(text, rf"\n## {heading}\n\n- \S")
-                official = text.split("## המקור הרשמי")[1].split("\n## ")[0]
-                self.assertRegex(official, r"\]\(https://(?:[\w-]+\.)*(?:knesset|moin|www)\.gov\.il/")
+                self.assertRegex(text.split("## מה אפשר לעשות")[1], r"\]\(https://(?:[\w-]+\.)*(?:knesset|moin|www)\.gov\.il/")
                 self.assertRegex(text, r"\]\(mailto:[\w.]+@[\w.]+\.gov\.il\)")
                 self.assertNotRegex(text, r"\bNone\b|\]\(\)")
 

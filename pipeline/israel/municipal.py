@@ -38,6 +38,7 @@ from israel.web import USER_AGENT, get_json  # noqa: E402
 ROOT = Path(__file__).resolve().parents[2]
 PAGES_DIR = ROOT / "municipal" / "israel"
 FROM_GAZETTE = json.loads((ROOT / "data" / "missing" / "municipal.json").read_text(encoding="utf-8"))  # see municipal_gazette.py
+ANOTHER = "the file holds another bylaw"
 BY_NAME = json.loads((ROOT / "data" / "missing" / "municipal-names.json").read_text(encoding="utf-8"))
 # Files that were read and are the listed bylaw, though the list gives them another name: {number: title, "" for the file's own}.
 NAMES = BY_NAME["names"]
@@ -229,7 +230,7 @@ def convert_one(job: tuple) -> tuple[str, str, str]:
     except Unsupported as e:
         return doc_id, "", f"unsupported: {str(e).splitlines()[0]}"
     if doc_id not in NAMES and not same_bylaw(row["שם חוק"], law.title, row["גוף מוניציפלי"]):
-        return doc_id, "", "the file holds another bylaw"
+        return doc_id, "", f"{ANOTHER}: {law.title}"
     if any(a.citation.startswith("בוטל") for a in law.history):
         return doc_id, "", "repealed"
     body = render_body(law, LABELS, lambda run: None)

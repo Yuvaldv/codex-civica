@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pages for texts that the site knows of and does not have: what is missing, the official file, and whom to ask.
+"""Pages for texts that the site knows of and does not have: what is missing, why, and what a reader can do.
 
   python pipeline/israel/missing.py            # laws, regulations and bylaws; run it after their own scripts
   python pipeline/israel/missing.py --fetch    # ask the Knesset again for the files of the laws
@@ -28,7 +28,11 @@ LAW_FILES = laws.ROOT / "data" / "missing" / "israel-laws.json"
 # Addresses that these bodies publish themselves (2026-12-24).
 GAZETTE_PAGE = "https://www.gov.il/he/departments/official_gazette"  # gives a telephone number and no email
 KNESSET = ("הכנסת", "feedback@knesset.gov.il")  # its report under the Freedom of Information Law, 2025
+OURS = "contact@justsocial.io"
 INTERIOR = ("פניות הציבור, משרד הפנים", "pniotzibur@moin.gov.il")  # gov.il/he/departments/Units/1-dovrut
+
+# Records whose wrong file was also downloaded from the ministry's own site, and when.
+SEEN_AT_MINISTRY = {"13000": "30.12.2026", "13217": "30.12.2026"}
 
 # Legislation that the source has and the converter refuses: Wikisource page id -> what is wrong there. None now.
 REGULATIONS: dict[str, str] = {}
@@ -53,14 +57,15 @@ def gazette_office() -> str:
             f"{link(address, 'mailto:' + address)} (המשרד פרסם את הכתובת ב-2013, ולא אימתנו שהיא עדיין פעילה)")
 
 
-def page(front: list[str], title: str, gap: list[str], files: list[str], contacts: list[str]) -> str:
+def page(front: list[str], title: str, gap: list[str], reasons: list[str], steps: list[tuple[str, str]], files: list[str]) -> str:
+    """`steps`: what a reader can do, the most useful first, as (what, how)."""
     title = re.sub(r"([\\\[\]*_<>{}])", r"\\\1", title)
-    section = lambda heading, lines: [f"## {heading}", "", *lines, ""] if lines else []  # noqa: E731
+    section = lambda heading, lines: [f"## {heading}", "", *(f"- {line}" for line in lines), ""] if lines else []  # noqa: E731
+    steps = [*steps, ("מצאתם את הנוסח?", f"שלחו אותו אלינו, ל-{link(OURS, 'mailto:' + OURS)}. נבדוק אותו ונוסיף אותו לאתר.")]
     return render_frontmatter([*front, "missing_text: true", "generated_by: pipeline/israel/missing.py"]) + "\n".join([
         f"# {title}", "", "**הנוסח המלא עדיין חסר באתר.**", "",
-        *section("מה חסר", [f"- {line}" for line in gap]),
-        *section("המקור הרשמי", [f"- {line}" for line in files]),
-        *section("למי אפשר לפנות", [f"- {line}" for line in contacts])])
+        *section("מה חסר", gap), *section("למה הוא חסר", reasons),
+        *section("מה אפשר לעשות", [f"**{what}** {how}" for what, how in steps]), *section("קבצים רשמיים", files)])
 
 
 # ─── Laws ───────────────────────────────────────────────────────────────────
@@ -108,19 +113,33 @@ def day(value: str) -> str:
 def law_page(law_id: str, publications: list[dict]) -> str:
     entry = laws.in_force()[law_id]
     front = laws.new_frontmatter(law_id).strip().strip("-").strip("\n").split("\n")
-    front += ["description: " + quote(f"{entry['name']}: הנוסח חסר באתר. קישור לקבצים הרשמיים ופרטי קשר."),
+    front += ["description: " + quote(f"{entry['name']}: הנוסח חסר באתר. למה הוא חסר, מה פורסם באופן רשמי ולמי אפשר לפנות."),
               f'source_url: "https://main.knesset.gov.il/apps/legislation/main/laws/{law_id}"']
     original = [p for p in publications if p["original"] and p["files"]]
     amendments = [p for p in publications if not p["original"]]
-    gap = ["החוק רשום בכנסת כתקף, אבל אין לו נוסח משולב במקור שממנו נלקחים חוקי האתר, ספר החוקים הפתוח."]
+    knesset_page = f"https://main.knesset.gov.il/apps/legislation/main/laws/{law_id}"
+    gap = ["הנוסח של החוק. במרשם הכנסת הוא רשום כתקף."]
+    reasons = ["אין לו נוסח משולב בספר החוקים הפתוח, שממנו נלקחים הנוסחים המשולבים באתר."]
     if not original:
-        gap.append("לנוסח המקורי לא נמצא קובץ במאגר הכנסת.")
+        old = min((p["date"] for p in publications if p["date"]), default="")
+        first = next((line.split(": ")[1] for line in front if line.startswith("publication_date: ")), old)
+        reasons.append("במאגר הכנסת אין קובץ של הנוסח המקורי." + (
+            f" החוק הוא משנת {first[:4]}, לפני קום המדינה, ולכן לא פורסם במקור ברשומות של מדינת ישראל." if first and first < "1948-05-14" else ""))
     if amendments:
-        gap.append(f"התיקונים לחוק ({len(amendments)}) פורסמו בנפרד, ואינם משולבים בנוסח אחד.")
+        reasons.append(f"יש קבצים רק של התיקונים לחוק ({len(amendments)}). כל אחד מהם פורסם בנפרד, ומהם לבדם אי אפשר להרכיב את הנוסח המלא.")
+    steps = []
+    if original:
+        steps.append(("לקרוא את הפרסום המקורי.", "הקישור נמצא למטה. התיקונים המאוחרים אינם משולבים בו, ולכן צריך לקרוא גם אותם."))
+    elif amendments:
+        steps.append(("לקרוא את התיקונים.", "הקישורים נמצאים למטה. הם מראים מה שונה בחוק, אבל לא את כולו."))
+    steps += [("לשאול את הכנסת.", f"אפשר לבקש ממאגר החקיקה את הנוסח או הפניה אליו: {link(KNESSET[1], 'mailto:' + KNESSET[1])}."),
+              ("לשאול במחלקת רשומות.", gazette_office() + "."),
+              ("לחפש בספרייה משפטית.", "בספריות של הפקולטות למשפטים יש קובצי חקיקה ישנים, שאינם תמיד ברשת."),
+              ("לפני שמסתמכים על החוק:", "כדאי להתייעץ עם עורך או עורכת דין.")]
     files = [f"{link(p['name'], p['files'][0])} (הנוסח המקורי, PDF, {day(p['date'])})" for p in original]
-    files.append(link("דף החוק באתר הכנסת, עם כל הפרסומים", f"https://main.knesset.gov.il/apps/legislation/main/laws/{law_id}"))
+    files.append(link("דף החוק באתר הכנסת, עם כל הפרסומים", knesset_page))
     files += [f"תיקון: {link(p['name'], p['files'][0]) if p['files'] else p['name']} ({day(p['date'])})" for p in amendments]
-    return page(front, entry["name"], gap, files, [f"{mail(KNESSET)} (מאגר החקיקה)", gazette_office()])
+    return page(front, entry["name"], gap, reasons, steps, files)
 
 
 # ─── Regulations ────────────────────────────────────────────────────────────
@@ -149,8 +168,10 @@ def regulation_page(page_id: str, reason: str) -> str:
         year = int(register["published"][:4])
         files.append(link(f"קובץ התקנות {register['booklet']}", address(3, int(register["booklet"]), year - 1, year + 1)))
     files = files or [link("חיפוש ברשומות, משרד המשפטים", SEARCH)]
-    gap = [reason, f"עד שנתקן, אפשר לקרוא את הנוסח המשולב {link('בספר החוקים הפתוח', source)} (לא רשמי)."]
-    return page(front, title, gap, files, [gazette_office()])
+    steps = [("לקרוא את הנוסח המשולב במקור.", f"הוא נמצא {link('בספר החוקים הפתוח', source)}, ואינו רשמי."),
+             ("לבדוק בפרסום הרשמי.", "הקישורים נמצאים למטה. בכל חוברת יש רק מה שפורסם בה, בלי תיקונים מאוחרים."),
+             ("לשאול במחלקת רשומות.", gazette_office() + ".")]
+    return page(front, title, ["הנוסח של התקנות."], [reason], steps, files)
 
 
 # ─── Bylaws ─────────────────────────────────────────────────────────────────
@@ -171,32 +192,45 @@ def bylaw_page(row: dict, authority: dict, reason: str, datasets: dict[str, str]
     ministry = municipal.MINISTRY + row["מזהה נושא"]
     front = [f"title: {quote(title)}", "hide_table_of_contents: true", f"authority: {quote(town)}",
              f"authority_type: {quote(authority['סוג גוף'])}", f"district: {quote(authority['מחוז'])}", f"subject: {quote(row['נושא'])}",
-             "description: " + quote(f"{title}: הנוסח חסר באתר. קישור למאגר משרד הפנים ופרטי קשר של {town}."),
+             "description: " + quote(f"{title}: הנוסח חסר באתר. למה הוא חסר, ואיך אפשר לבקש אותו מ{town} או ממשרד הפנים."),
              f"source_url: {quote(ministry)}", f"source_revised_at: {quote(row['תאריך עדכון'])}"]
     # The ministry's direct addresses of files do not open in a browser, even for files that are known to exist.
     archive = f"https://www.over.org.il/archive/{datasets[municipal.SUBJECTS + row['נושא']]}"
-    files = [f"{link(f'חוקי העזר בנושא {row["נושא"]} במאגר משרד הפנים', ministry)}. לאיתור, חפשו שם את {town}",
-             f"{link('הרשומה בארכיון "גרסאות לעם"', archive)}. לאיתור, חפשו שם {row['מזהה מסמך']}"]
-    if reason == "the file holds another bylaw":
-        gap = ["הקובץ שמשרד הפנים צירף לרשומה הזאת הוא של חוק עזר אחר, או שכותרתו שונה מהשם שברשימה."]
+    record = f"{link('בארכיון "גרסאות לעם"', archive)}, ששומר עותק של המאגר (לאיתור, חפשו שם {row['מזהה מסמך']})"
+    gap = ["הנוסח של חוק העזר. השם שבראש הדף הוא כפי שנרשם במאגר של משרד הפנים, ולא אומת."]
+    wrong = reason.startswith(municipal.ANOTHER)
+    if wrong:
+        inside = " ".join(reason[len(municipal.ANOTHER):].strip(": ").split())
+        reasons = [f"במאגר של משרד הפנים צורף לרשומה הזאת קובץ של חוק עזר אחר: {inside}.", f"את הקובץ השגוי אפשר לראות {record}."]
+        reasons.append(f"הורדנו את הקובץ גם מהמאגר עצמו, ב-{SEEN_AT_MINISTRY[row['מזהה מסמך']]}, וגם שם הוא שגוי." if row["מזהה מסמך"] in SEEN_AT_MINISTRY
+                       else "ראינו רק את העותק שבארכיון. ייתכן שבמאגר עצמו הקובץ כבר תוקן.")
     elif reason.startswith("no .docx"):
         # The archive's download of this subject stopped midway (84 files in a row), so the file itself may be sound.
-        gap = ["הטקסטים כאן נלקחים מהארכיון הציבורי \"גרסאות לעם\", ששומר עותק של מאגר משרד הפנים. "
-               "הקובץ של חוק העזר הזה חסר בארכיון. אפשר לבקש אותו מהרשות."]
+        reasons = [f"הנוסחים כאן נלקחים מהעותק {record}, והקובץ של חוק העזר הזה חסר שם."]
     elif "<w:ins>" in reason:
-        gap = ["בקובץ נשארו תיקונים שלא אושרו או נדחו, ולא ברור מהו הנוסח הסופי."]
+        reasons = ["בקובץ של משרד הפנים נשארו תיקונים שלא אושרו או נדחו, ולא ברור מהו הנוסח הסופי.", f"אפשר לראות אותו {record}."]
     else:
-        gap = ["הקובץ אינו במבנה שהממיר שלנו קורא, או שהוא סריקה."]
-    gap.append("השם כאן הוא כפי שנרשם במאגר, ולא אומת.")
+        reasons = ["הקובץ של משרד הפנים אינו במבנה שאנחנו יודעים לקרוא באופן אמין, או שהוא סריקה.", f"אפשר לראות אותו {record}."]
     site, phone = home_page(authority.get("אתר אינטרנט")), (authority.get("טלפון") or "").strip()
     kind = {"עירייה": "עיריית", "מועצה מקומית": "המועצה המקומית", "מועצה אזורית": "המועצה האזורית"}
     contact = [f"{kind.get(authority['סוג גוף'], authority['סוג גוף'])} {town}"]
-    if site:
-        contact.append(link("אתר הרשות", site))
     if phone:
         contact.append(f"טלפון {phone}")
-    return page(front, title, gap, files,
-                [", ".join(contact) + " (לפי מאגר משרד הפנים)", mail(INTERIOR)])
+    if site:
+        contact.append(link("אתר הרשות", site))
+    steps = [("לבקש את הנוסח מהרשות המקומית.", f"זו הדרך הישירה ביותר, כי היא שקבעה את חוק העזר. בקשו נוסח מעודכן, ושאלו אם הוא עדיין בתוקף. "
+              f"{', '.join(contact)} (הפרטים לפי מאגר משרד הפנים)."),
+             ("לבדוק את הקובץ במאגר משרד הפנים.", f"{link(f'חוקי העזר בנושא {row["נושא"]}', ministry)}. לאיתור, חפשו שם את {town}."
+              + (" ודאו ששם הרשות והנושא בתוך הקובץ נכונים." if wrong else ""))]
+    if authority["מחוז"] == "יהודה ושומרון":
+        reasons.append("חוקי עזר של רשויות ביהודה ושומרון אינם מתפרסמים בחוברות הרגילות של רשומות, ולכן אי אפשר להשלים אותו משם.")
+    else:
+        steps.append(("לחפש את הפרסום ברשומות.", f"{link('החיפוש של משרד המשפטים', SEARCH)}. חוקי עזר מתפרסמים בחוברות \"חיקוקי שלטון מקומי\", "
+                      "ובעבר ב\"קובץ התקנות\". בחוברת מופיע הנוסח שפורסם אז, בלי תיקונים מאוחרים."))
+    steps.append(("לדווח למשרד הפנים.", f"{mail(INTERIOR)}. " + (
+        f"אפשר לכתוב שברשומה {row['מזהה מסמך']} צורף קובץ של חוק עזר אחר, ולבקש את הקובץ הנכון." if wrong
+        else f"אפשר לבקש את הקובץ של רשומה {row['מזהה מסמך']}.")))
+    return page(front, title, gap, reasons, steps, [])
 
 
 def missing_bylaws() -> dict[str, str]:
