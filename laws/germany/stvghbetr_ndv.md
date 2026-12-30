@@ -17,11 +17,11 @@ generated_by: "pipeline/germany/convert.py"
 ---
 # Gesetz zur Änderung der Haftungshöchstbeträge nach dem Straßenverkehrsgesetz
 
-## Vom 15. September 1965 <span id="abschnitt-3" />
+## Vom 15. September 1965 <span id="abschnitt-2" />
 
 - Der Bundestag hat das folgende Gesetz beschlossen:
 
-## Artikel 1 <span id="abschnitt-4" />
+## Artikel 1 <span id="abschnitt-3" />
 
 - § 12 des Straßenverkehrsgesetzes vom 19. Dezember 1952 (Bundesgesetzbl. I S. 837) in der Fassung des Gesetzes vom 16. Juli 1957 (Bundesgesetzbl. I S. 710) wird wie folgt geändert:
 - **1.** Absatz 1 erhält folgende Fassung:
@@ -31,16 +31,16 @@ generated_by: "pipeline/germany/convert.py"
 - **2.** Absatz 2 erhält folgende Fassung:
   - **(2)** Der in Absatz 1 Nr. 1 bestimmte Höchstbetrag ist auch im Falle der Tötung oder Verletzung mehrerer Menschen durch dasselbe Ereignis maßgeblich; diese Beschränkung gilt jedoch in den Fällen des § 8a Abs. 1 Satz 1 nicht für den ersatzpflichtigen Halter des Kraftfahrzeugs. Übersteigen die Entschädigungen, die mehreren auf Grund desselben Ereignisses zu leisten sind, insgesamt die nach Satz 1 oder nach Absatz 1 Nr. 2 maßgeblichen Höchstbeträge, so verringern sich die einzelnen Entschädigungen in dem Verhältnis, in welchem ihr Gesamtbetrag zu dem Höchstbetrag steht."
 
-## Artikel 2 <span id="abschnitt-5" />
+## Artikel 2 <span id="abschnitt-4" />
 
 - **(1)** Die Vorschriften dieses Gesetzes finden keine Anwendung, wenn das schädigende Ereignis vor seinem Inkrafttreten eingetreten ist.
 - **(2)** Ist nach den Vorschriften des Straßenverkehrsgesetzes wegen der Tötung oder Verletzung eines Menschen Schadensersatz zu leisten, so kann der Ersatzberechtigte, soweit es nach seinen Verhältnissen aus Billigkeitsgründen erforderlich ist und dem Ersatzpflichtigen zugemutet werden kann, Schadensersatz bis zur Höhe der in Artikel 1 bestimmten Beträge auch dann verlangen, wenn das schädigende Ereignis vor dem Inkrafttreten dieses Gesetzes eingetreten ist. Im übrigen findet Artikel 7 des Gesetzes über Maßnahmen auf dem Gebiet des Verkehrsrechts und Verkehrshaftpflichtrechts vom 16. Juli 1957 (Bundesgesetzbl. I S. 710) sinngemäße Anwendung.
 
-## Artikel 3 <span id="abschnitt-6" />
+## Artikel 3 <span id="abschnitt-5" />
 
 - Dieses Gesetz gilt nach Maßgabe des § 13 Abs. 1 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1) auch im Land Berlin.
 
-## Artikel 4 <span id="abschnitt-7" />
+## Artikel 4 <span id="abschnitt-6" />
 
 - Dieses Gesetz tritt am 1. Oktober 1965 in Kraft.
 - Die verfassungsmäßigen Rechte des Bundesrates<br/>sind gewahrt.
@@ -48,7 +48,7 @@ generated_by: "pipeline/germany/convert.py"
 - Bonn, den 15. September 1965
 - Für den Bundespräsidenten<br/>Der Präsident des Bundesrates
 
-## Zinn <span id="abschnitt-8" />
+## Zinn <span id="abschnitt-7" />
 
 - Der Stellvertreter des Bundeskanzlers<br/>Mende
 - Der Bundesminister der Justiz<br/>Dr. Weber

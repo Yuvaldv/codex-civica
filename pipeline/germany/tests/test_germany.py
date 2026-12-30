@@ -180,6 +180,18 @@ class Gazette(unittest.TestCase):
         self.assertEqual([clean(x) for x in ("$", "groẞe", "Il", "11", "BGBI", ",,", "Straße", "ll")], ["§", "große", "II", "11", "BGBl", "„", "Straße", "ll"])
 
     @unittest.skipUnless(importlib.util.find_spec("numpy") and importlib.util.find_spec("PIL"), "needs numpy and Pillow")
+    def test_numbers_decide_where_an_item_of_a_scan_stands(self):
+        from common.law_model import Node
+        from germany.scan_pdf import in_series
+        N = lambda number, *children: Node("paragraph", number=number, children=list(children))
+        show = lambda node: [(c.number, show(c)) if c.children else c.number for c in node.children]
+        read = lambda *children: show(in_series([Node("heading", children=list(children))])[0])
+        self.assertEqual(read(N("a)"), N("b)", N("c)"), N("d)")), N("e)")), ["a)", "b)", "c)", "d)", "e)"])
+        self.assertEqual(read(N("(1)", N("a)"), N("b)", N("(2)")))), [("(1)", ["a)", "b)"]), "(2)"])
+        self.assertEqual(read(N("1.", N("1."), N("2.")), N("2.")), [("1.", ["1.", "2."]), "2."])
+        self.assertEqual(read(N("h)"), N("i)", N("i)"), N("ii)"))), ["h)", ("i)", ["i)", "ii)"])])
+
+    @unittest.skipUnless(importlib.util.find_spec("numpy") and importlib.util.find_spec("PIL"), "needs numpy and Pillow")
     def test_a_missing_number_is_found(self):
         from common.law_model import Node
         from germany.scan_texts import gaps

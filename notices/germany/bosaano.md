@@ -18,20 +18,20 @@ generated_by: "pipeline/germany/convert.py"
 ---
 # Verwaltungsanordnung über die Einrichtung des Bundesoberseeamts
 
-## Vom 28. November 1950. <span id="abschnitt-3" />
+## Vom 28. November 1950. <span id="abschnitt-2" />
 
 - Auf Grund des Artikel 86 des Grundgesetzes für die Bundesrepublik Deutschland und des § 1 Abs. 2 des Gesetzes über die Aufgaben des Bundes auf dem Gebiete der Seeschiffahrt vom 22. November 1950 (BGBl. S. 767) ordnet die Bundesregierung an;
 
-## § 1 <span id="abschnitt-4" />
+## § 1 <span id="abschnitt-3" />
 
 - **(1)** Mit Wirkung vom Tage des Inkrafttretens des Gesetzes über die Aufgaben des Bundes auf dem Gebiete der Seeschiffahrt wird nach den Bestimmungen des § 11 des Gesetzes über die Untersuchung von Seeunfällen vom 28. September 1935 (Reichsgesetzbl. I S. 1183) das Bundesoberseeamt in Hamburg eingerichtet.
 - **(2)** Das Bundesoberseeamt führt im Geltungsbereich des Grundgesetzes die Aufgaben des früheren Reichsoberseeamts nach den Bestimmungen des Gesetzes über die Untersuchung von Seeunfällen durch.
 
-## § 2 <span id="abschnitt-5" />
+## § 2 <span id="abschnitt-4" />
 
 - <b>Das Bundesoberseeamt</b> ist eine Bundesoberbehörde und untersteht der Aufsicht des Bundesministers für Verkehr.
 
-## § 3 <span id="abschnitt-6" />
+## § 3 <span id="abschnitt-5" />
 
 - Die zur Durchführung dieser Verwaltungsanordnung notwendigen Maßnahmen trifft der Bundesminister für Verkehr.
 - Bonn, den 28. November 1950.

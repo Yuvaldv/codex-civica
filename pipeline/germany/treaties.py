@@ -94,11 +94,17 @@ def placed(items: list, entry: dict, issue: list[dict], page: int) -> int | None
     return starts[here.index(entry["id"])] if entry["id"] in here and len(starts) == len(here) else None
 
 
+def lines_apart(items: list, whole: str) -> tuple[list[Line], list[Line]]:
+    """The lines that are long enough to say something, and those of them that the other reading does not have in one piece."""
+    lines = [x for x in items if isinstance(x, Line) and len(plain(x.text)) > 12 and not x.wide_gap]
+    return lines, [x for x in lines if plain(x.text) not in whole and plain(re.sub(r"^\s*[\d.]+\s", "", x.text)) not in whole]
+
+
 def order(items: list, raw: str, few: float = 0.04) -> list[str]:
     """Every line must stand in one piece in the second reading too: two columns read as one line would not."""
     whole = plain(raw)
-    lines = [x.text for x in items if isinstance(x, Line) and len(plain(x.text)) > 12 and not x.wide_gap]
-    apart = [x for x in lines if plain(x) not in whole and plain(re.sub(r"^\s*[\d.]+\s", "", x)) not in whole]
+    lines, apart = lines_apart(items, whole)
+    apart = [x.text for x in apart]
     # In tables every word must be one there: lines that are no table's cut words in two.
     known = set(re.findall(r"[^\W\d_]+", raw))
     words = [w for x in items if not isinstance(x, Line) for w in re.findall(r"[^\W\d_]{3,}", _text(x))]
@@ -256,6 +262,23 @@ def _text(item) -> str:
     return " ".join(flatten(c) for row in item.rows for c in row)
 
 
+def write(x: dict, body: str, facts: dict, more: dict) -> None:
+    path = RAW / f"bgbl2_{x['year']}_{x['number']}.pdf"
+    place = f"#page={x['pdf_page']}" if x["pdf_page"] <= pages(path) else ""  # else it is the printed number: see renumbered()
+    fields = {
+        "title": x["title"], "kind": kind_of(x["title"]), "category": subject(x["title"]),
+        "publication_date": (x["law_date"] or x["date"] or "")[:10], "published_on": (x["date"] or "")[:10],
+        "published_in": [f"BGBl. {x['year']} II Nr. {x['number']}, S. {x['page']}"], "other_languages": facts["foreign"],
+        "pictures_left_out": facts["pictures"] or None, "text_version": "as_enacted", "source_name": "Bundesgesetzblatt Teil II",
+        "source_url": f"https://media.offenegesetze.de/bgbl2/{x['year']}/{path.name}{place}",
+        "source_retrieved_at": datetime.date.fromtimestamp(path.stat().st_mtime).isoformat(),
+        **more,
+    }
+    OUT.mkdir(parents=True, exist_ok=True)
+    head = render_frontmatter([f"{k}: {json.dumps(v, ensure_ascii=False)}" for k, v in fields.items() if v not in (None, "", [])])
+    (OUT / f"{x['id']}.md").write_text(f"{head}# {x['title']}\n\n{body}", encoding="utf-8", newline="\n")
+
+
 def safe(job):
     try:
         return convert(*job)
@@ -294,19 +317,7 @@ def main() -> int:
             (OUT / f"{ident}.md").unlink(missing_ok=True)
         if errors or args.dry_run:
             continue
-        x = by_id[ident]
-        fields = {
-            "title": x["title"], "kind": kind_of(x["title"]), "category": subject(x["title"]),
-            "publication_date": (x["law_date"] or x["date"] or "")[:10], "published_on": (x["date"] or "")[:10],
-            "published_in": [f"BGBl. {x['year']} II Nr. {x['number']}, S. {x['page']}"], "other_languages": facts["foreign"],
-            "pictures_left_out": facts["pictures"] or None, "text_version": "as_enacted", "source_name": "Bundesgesetzblatt Teil II",
-            "source_url": f"https://media.offenegesetze.de/bgbl2/{x['year']}/bgbl2_{x['year']}_{x['number']}.pdf#page={x['pdf_page']}",
-            "source_retrieved_at": datetime.date.fromtimestamp((RAW / f"bgbl2_{x['year']}_{x['number']}.pdf").stat().st_mtime).isoformat(),
-            "generated_by": "pipeline/germany/treaties.py",
-        }
-        OUT.mkdir(parents=True, exist_ok=True)
-        head = render_frontmatter([f"{k}: {json.dumps(v, ensure_ascii=False)}" for k, v in fields.items() if v not in (None, "", [])])
-        (OUT / f"{ident}.md").write_text(f"{head}# {x['title']}\n\n{body}", encoding="utf-8", newline="\n")
+        write(by_id[ident], body, facts, {"generated_by": "pipeline/germany/treaties.py"})
     print(f"{len(results) - len(failed)} of {len(ready)} passed ({len(wanted) - len(ready)} not downloaded)")
     print(Counter(re.sub(r"[\d“”].*|\{.*", "", e[0])[:50] for e in failed.values()))
     for i, e in list(failed.items())[:25]:

@@ -29,8 +29,8 @@ import pdfplumber
 from PIL import Image
 
 from common.vision import Budget, LONG_SIDE, read_pdf
-from common.law_model import Node, Run
-from germany.gazette_pdf import Line, Reader, _join, _runs
+from common.law_model import Node, Run, flatten
+from germany.gazette_pdf import MARK, Line, Reader, _join, _runs
 
 ROOT = Path(__file__).resolve().parents[2]
 KEPT = ROOT / "data/germany/ocr"
@@ -291,6 +291,64 @@ def clean(text: str) -> str:
     return "§" if text == "$" else "„" if text == ",," else re.sub(r"(?<=[a-zäöü])ẞ", "ß", text)
 
 
+def value(number: str | None, open_letters: bool) -> tuple | None:
+    """How a number is written, and its place in the row: "b)" is the second. "i)" follows "h)", or it begins a row of its own."""
+    m = re.fullmatch(r"(\(?)(\d+|[a-z]|[ivx]+)([.)])", number or "")
+    if not m:
+        return None
+    if m[2].isdigit():
+        return m[1], "1", m[3], int(m[2])
+    if len(m[2]) == 1 and not (m[2] == "i" and not open_letters):
+        return m[1], "a", m[3], ord(m[2]) - 96
+    roman = {"i": 1, "ii": 2, "iii": 3, "iv": 4, "v": 5, "vi": 6, "vii": 7, "viii": 8, "ix": 9, "x": 10, "xi": 11, "xii": 12}.get(m[2])
+    return (m[1], "i", m[3], roman) if roman else None
+
+
+def in_series(nodes: list[Node]) -> list[Node]:
+    """"(2)" stands beside "(1)". In a scan the lines are not set in evenly, so the numbers decide and not the indent.
+    The order of the text stays as it is."""
+    for top in nodes:
+        rows: list[tuple[Node, Node, Node | None]] = []  # a node, what it was in, and what stood before it there
+
+        def walk(node: Node) -> None:
+            before = None
+            for c in node.children:
+                rows.append((c, node, before))
+                walk(c)
+                before = c
+        walk(top)
+        for node in [top, *(r[0] for r in rows)]:
+            node.children = []
+        path, inside, known = [top], {}, {}
+        # In a law that changes another one, "(2)" can well stand in "a)": the new wording is quoted there.
+        amends = any(re.search(r"Fassung|angefügt|eingefügt|ersetzt|geändert|aufgehoben|gestrichen", flatten(r[0].runs)) for r in rows)
+        for node, parent, before in rows:
+            here = value(node.number, any(known.get(id(n), (0, 0, 0, 0))[1:] == ("a", ")", 8) for n in path))
+            if not any(parent is n for n in path):
+                parent = inside[id(before)]
+            while not any(parent is n for n in path):
+                parent = inside[id(parent)]
+            if here and here[3] > 1:
+                earlier = (*here[:3], here[3] - 1)
+                over = path[:next(i for i, n in enumerate(path) if n is parent) + 1]  # what it stands in
+                beside = next((known[id(n)] for n in reversed(parent.children) if id(n) in known and known[id(n)][:3] == here[:3]), None)
+                if beside == earlier:
+                    pass
+                elif found := next((n for n in reversed(over) if known.get(id(n)) == earlier), None):
+                    parent = inside[id(found)]
+                elif here[0] == "(" and here[1] == "1" and known.get(id(parent), (0, 0))[1] == "a" \
+                        and not amends:
+                    parent = top  # "(2)" stands in no "f)"
+            while path[-1] is not parent:
+                path.pop()
+            parent.children.append(node)
+            path.append(node)
+            inside[id(node)] = parent
+            if here:
+                known[id(node)] = here
+    return nodes
+
+
 class ScanReader(Reader):
     few = 0.015  # how many lines may stand otherwise in the order in which Vision read them; see treaties.order()
 
@@ -308,12 +366,20 @@ class ScanReader(Reader):
         self._without_imprint()
         self._even_out()
 
+    def _extent(self, body: list[Line]) -> tuple[float, float]:
+        """Without specks beside the text, which were read as a letter."""
+        left, right = super()._extent([x for x in body if len(x.text.strip()) > 3] or body)
+        for x in [x for x in body if len(x.text.strip()) <= 2 and (x.x1 < left - 5 or x.x0 > right + 5)]:
+            body.remove(x)
+            self.dropped.append(x.text)
+        return super()._extent(body)
+
     def _without_imprint(self) -> None:
         """Who publishes the gazette and what it costs, up to the next notice on the page or to its end."""
         kept, inside, imprint, closed = [], None, 0, False
         for x in self.items:
             text = x.text.strip() if isinstance(x, Line) else ""
-            if inside == x.leaf and (x.centre or x.bold) and re.match(r"(?:Bekanntmachung|Gesetz|Verordnung|Berichtigung|Hinweis|Abkommen|Vertrag|Vereinbarung|Übereinkommen|Protokoll|Artikel|Anlage|Anhang|§|\w+ (?:Verordnung|Gesetz))", text) and len(text) < 90:
+            if inside == x.leaf and (x.centre or x.bold or re.fullmatch(r"(?:Bekanntmachung|Gesetz|Verordnung|Abkommen|Vereinbarung|Hinweis)", text)) and re.match(r"(?:Bekanntmachung|Gesetz|Verordnung|Berichtigung|Hinweis|Abkommen|Vertrag|Vereinbarung|Übereinkommen|Protokoll|Artikel|Anlage|Anhang|§|\w+ (?:Verordnung|Gesetz))", text) and len(text) < 90:
                 inside = None
             elif closed and not re.search(r"Bundesanzeiger|Postvertriebsst|Postfach|Gebühr bezahlt|\bZ ?\d{4,5}|^[\d.,]+ ?%", text):
                 inside = None
@@ -325,13 +391,13 @@ class ScanReader(Reader):
                 closed = False
             elif re.match(r"Artikel \d|Geschehen zu|GESCHEHEN zu|Im Auftrag|Bonn, den \d|Vom \d+\. ", text):
                 self.notes.append(f"taken for the imprint: “{text[:40]}”")
-            if inside == x.leaf or re.fullmatch(r"Z ?\d{4,5} ?[A-Z]", text):
+            if inside == x.leaf or re.fullmatch(r"Z ?\d{4,5} ?[A-Z]|Nr\. ?\d+ ?\W? ?Tag der Ausgabe: ?Bonn, den .{8,22}\d{4} ?\d{0,4}", text):
                 self.dropped.append(text)
                 imprint += len(text)
             else:
                 kept.append(x)
         self.items = kept
-        if imprint > 2200:  # it has about 1,300 letters
+        if imprint > 2600:  # it has about 1,300 letters
             self.notes.append(f"what was taken for the imprint has {imprint} letters")
 
     def nodes(self) -> list[Node]:
@@ -341,7 +407,21 @@ class ScanReader(Reader):
         if end is not None and all(x.leaf == first[0].leaf and (x.centre or x.bold) for x in first[:end + 1]):
             for x in first[:end + 1]:
                 x.bold = x.centre = True
-        return super().nodes()
+        title = False  # whether the line before is one of a title
+        for x in self.items:
+            if not isinstance(x, Line):
+                title = False
+                continue
+            full = x.x1 - x.x0 > 0.6 * ((x.right or 540) - 60)
+            item = full and MARK.match(x.text.strip())
+            if item or not x.centre and not (title and x.bold) and (full or x.text.rstrip().endswith("-")):
+                x.bold = False  # old print is uneven: a full line of text is not bold, and no single word in it
+                x.centre = x.centre and not item
+                for r in x.runs:
+                    r.kind = "text" if r.kind == "b" else r.kind
+            title = x.bold and x.centre
+        self.tree = in_series(super().nodes())
+        return self.tree
 
     def raw(self) -> str:
         """All words in the order in which Vision read them."""

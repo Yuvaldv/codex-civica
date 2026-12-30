@@ -17,7 +17,7 @@ generated_by: "pipeline/germany/convert.py"
 ---
 # Bekanntmachung des Organisationserlasses des Bundeskanzlers
 
-## Vom 17. November 1994 <span id="abschnitt-3" />
+## Vom 17. November 1994 <span id="abschnitt-2" />
 
 - Nachstehend mache ich den Organisationserlaß des Bundeskanzlers vom 17. November 1994 bekannt, der mit Wirkung vom 17. November 1994
 - in Kraft tritt:

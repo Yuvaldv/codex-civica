@@ -70,8 +70,7 @@ function values(data) {
     // The gazette whose wording fills a text of which the source has only the heading.
     wordingFrom: data.wording_from ?? null,
     wordingName: data.wording_source_name ?? null,
-    recognised: Boolean(data.recognised), // read by a machine from a scan
-    uncertain: items(data.uncertain),
+    ...recognised(data),
     originalUrl: data.wording_source_url ?? data.source_url,
     originalName: data.wording_source_name ?? 'Gesetze im Internet',
   };
@@ -81,10 +80,16 @@ function values(data) {
     anyRemarks: marks.remarksOfSource.length > 0,
     anyNotIncluded: marks.notIncluded.length > 0,
     anyEnding: marks.ending.length > 0,
-    anyUncertain: marks.uncertain.length > 0,
-    uncertainCount: marks.uncertain.length,
   };
 }
+
+/** Read by a machine from a scan, and the places where that is uncertain. */
+const recognised = data => ({
+  recognised: Boolean(data.recognised),
+  uncertain: items(data.uncertain),
+  anyUncertain: Boolean(data.uncertain?.length),
+  uncertainCount: data.uncertain?.length ?? 0,
+});
 
 /** Guidelines, agreement orders and treaties: each from its own source. */
 const count = (n, one, many) => (n ? `${n} ${n === 1 ? one : many}` : null);
@@ -102,6 +107,8 @@ const valuesOfOther = data => ({
   pictures: count(data.pictures_missing ?? data.pictures_left_out, 'Abbildung', 'Abbildungen'),
   languages: listed(languages(data.other_languages)),
   retrieved: day(data.source_retrieved_at),
+  originalUrl: data.source_url,
+  ...recognised(data),
 });
 
 const collection = {describe, values, sort: (a, b) => a.name.localeCompare(b.name, 'de')};

@@ -128,8 +128,10 @@ const topOf = ({notice, facts, original}) => function OtherTop() {
       <Bubbles>
         <Bubble>{mark('kind')}</Bubble>
         <If name="year"><Bubble>{mark('year')}</Bubble></If>
+        <If name="recognised"><Bubble>Aus einem Scan gelesen</Bubble></If>
       </Bubbles>
       {notice}
+      <Recognised />
       <If name="annexes">
         <Notice title="Anlagen als PDF"><p>{mark('annexes')} zu diesem Text gibt es nur als PDF. Die Links im Text führen zur Quelle.</p></Notice>
       </If>

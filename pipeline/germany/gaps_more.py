@@ -58,7 +58,12 @@ def main() -> int:
     recent_failed = json.loads((RAW / "bgbl/failed.json").read_text(encoding="utf-8"))
     recent_done = len(recent) - len(recent_lost)
     silent = [x["id"] for x in lost if x["id"] not in failed]
-    older = Counter(x["year"] // 10 * 10 for xs in issues.values() for x in xs if x["year"] < FIRST_DIGITAL and kind_of(x["title"]))
+    scans = [x for xs in issues.values() for x in xs if x["year"] < FIRST_DIGITAL and kind_of(x["title"])]
+    report = RAW / "bgbl2/scans-failed.json"
+    scans_failed = json.loads(report.read_text(encoding="utf-8")) if report.exists() else {}
+    scans_lost = [x for x in scans if x["id"] in scans_failed and x["id"] not in done]
+    older = Counter(x["year"] // 10 * 10 for x in scans if x["id"] not in done and x["id"] not in scans_failed)
+    scans_done = sum(x["id"] in done for x in scans)
     no_page = [x for xs in issues.values() for x in xs if x["year"] >= FIRST_DIGITAL and not x["pdf_page"] and kind_of(x["title"])]
     guidelines, orders = pages("guidelines"), pages("extension-orders")
     broken = [p for p in guidelines if "\npictures_missing:" in head(p)]
@@ -68,9 +73,12 @@ def main() -> int:
         "# Germany: what is missing from the guidelines, the agreement orders and the treaties", "",
         "Written by `pipeline/germany/gaps_more.py`.", "",
         f"## Treaties of {FIRST_DIGITAL}–2022 that were not converted ({len(lost)})", "",
-        f"{len(done) - recent_done} treaties are there. These failed the check against a second reading of the PDF, or are scans:", "",
+        f"{len(done) - recent_done - scans_done} treaties are there. These failed the check against a second reading of the PDF, or are scans:", "",
         *[f"- {x['title']} — BGBl. {x['year']} II Nr. {x['number']}, S. {x['page']}: {'; '.join(failed.get(x['id'], ['not tried']))[:160]}" for x in lost], "",
-        f"## Treaties before {FIRST_DIGITAL}: scans, for Google Vision ({sum(older.values())})", "",
+        f"## Treaties before {FIRST_DIGITAL} that could not be converted from the scan ({len(scans_lost)})", "",
+        f"{scans_done} treaties from scans are there. These failed:", "",
+        *[f"- {x['title']} — BGBl. {x['year']} II Nr. {x['number']}, S. {x['page']}: {'; '.join(scans_failed[x['id']])[:160]}" for x in scans_lost], "",
+        f"## Treaties before {FIRST_DIGITAL}: scans that were not read yet ({sum(older.values())})", "",
         *[f"- {decade}–{decade + 9}: {n}" for decade, n in sorted(older.items())], "",
         f"## Treaties since 2023 that were not converted ({len(recent_lost)})", "",
         f"{recent_done} treaties are there, from recht.bund.de. Not there:", "",

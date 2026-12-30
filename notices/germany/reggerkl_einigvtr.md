@@ -51,7 +51,6 @@ generated_by: "pipeline/germany/convert.py"
   - **c)** Zur Befriedigung der Ansprüche auf Entschädigung wird in der Deutschen Demokratischen Republik ein rechtlich selbständiger Entschädigungsfonds getrennt vom Staatshaushalt gebildet.
   - **d)** Die Deutsche Demokratische Republik wird dafür Sorge tragen, daß bis zum Ablauf der Frist gemäß Ziffer 13.b) keine Verkäufe von Grundstücken und Gebäuden vorgenommen werden, an denen frühere Eigentumsrechte ungeklärt sind, es sei denn, zwischen den Beteiligten besteht Einvernehmen, daß eine Rückübertragung nicht in Betracht kommt oder nicht geltend gemacht wird. Veräußerungen von Grundstücken und Gebäuden, an denen frühere Eigentumsrechte ungeklärt sind und die dennoch nach dem 18. Oktober 1989 erfolgt sind, werden überprüft.
 - **14.** Beide Regierungen beauftragen ihre Experten, weitere Einzelheiten abzuklären.
-  - "
 
 ## Hinweise der Quelle <span id="hinweise-der-quelle" />
 

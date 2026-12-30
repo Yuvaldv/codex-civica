@@ -354,6 +354,10 @@ class Reader:
         found += [(line.top, line) for line in kept]
         self.items += [item for _, item in sorted(found, key=lambda f: f[0])]
 
+    def _extent(self, body: list[Line]) -> tuple[float, float]:
+        """The left and right edge of the text of a page."""
+        return min((x.x0 for x in body), default=0), max((x.x1 for x in body), default=0)
+
     def _zoned(self, page, number: int, frame: re.Pattern, chars: list, found: list) -> None:
         """A page of the Bundesgesetzblatt: bands of one, two or three columns, each column read from top to bottom."""
         body = []
@@ -372,7 +376,7 @@ class Reader:
                 body.append(line)
         if not body and not found:
             return
-        left, right = min((x.x0 for x in body), default=0), max((x.x1 for x in body), default=0)
+        left, right = self._extent(body)
         width = right - left
         # The gazette sets its text in one width; a page with only a few words says nothing about it.
         if width < 380:
@@ -412,6 +416,9 @@ class Reader:
                     while j < len(lines) and (s := sides(lines[j], gutters)) is not None:
                         both += len(s) > 1
                         j += 1
+                    # "Bekanntmachung" in the middle below three columns: with it the next notice begins.
+                    while count == 3 and i + 3 < j < len(lines) and sides(lines[j - 1], gutters) == {1} and lines[j - 1].top - lines[j - 2].top > 2 * lines[j - 1].size:
+                        j -= 1
                     while j > i and i < len(lines) and count == 3 and sides(lines[i], gutters) == {1}:  # a centred line above
                         plain.append(lines[i])
                         i += 1

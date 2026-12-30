@@ -20,32 +20,18 @@ generated_by: "pipeline/germany/convert.py"
 ---
 # Gesetz zu dem Abkommen vom 14. November 1985 zwischen der Bundesrepublik Deutschland und Kanada über Soziale Sicherheit und der Vereinbarung zur Durchführung des Abkommens sowie zu der Vereinbarung vom 14. Mai 1987 zwischen der Regierung der Bundesrepublik Deutschland und der Regierung von Quebec über Soziale Sicherheit und der Durchführungsvereinbarung hierzu
 
-## Gesetz <span id="abschnitt-1" />
-
-## zu dem Abkommen vom 14. November 1985 <span id="abschnitt-2" />
-
-## zwischen der Bundesrepublik Deutschland und Kanada <span id="abschnitt-3" />
-
-## über Soziale Sicherheit <span id="abschnitt-4" />
-
-## und der Vereinbarung zur Durchführung des Abkommens sowie zu der Vereinbarung vom 14. Mai 1987 zwischen der Regierung der Bundesrepublik Deutschland <span id="abschnitt-5" />
-
-## und der Regierung von Quebec <span id="abschnitt-6" />
-
-## über Soziale Sicherheit und der Durchführungsvereinbarung hierzu <span id="abschnitt-7" />
-
-## Vom 12. Januar 1988 <span id="abschnitt-8" />
+## Vom 12. Januar 1988 <span id="abschnitt-3" />
 
 - Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:
 
-## Artikel 1 <span id="abschnitt-9" />
+## Artikel 1 <span id="abschnitt-4" />
 
 - Den folgenden Übereinkünften wird zugestimmt:
 - **1.** Dem am 14. November 1985 in Bonn unterzeichneten Abkommen zwischen der Bundesrepublik Deutschland und Kanada über Soziale Sicherheit und der Vereinbarung zur Durchführung des Abkommens vom selben Tage;
 - **2.** der am 14. Mai 1987 in Quebec unterzeichneten Vereinbarung zwischen der Regierung der Bundesrepublik Deutschland und der Regierung von Quebec über Soziale Sicherheit und der Vereinbarung zur Durchführung hierzu vom selben Tage.
 - Die Übereinkünfte werden nachstehend veröffentlicht.
 
-## Artikel 2 <span id="abschnitt-10" />
+## Artikel 2 <span id="abschnitt-5" />
 
 - **(1)** Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Vereinbarungen zur Durchführung des Abkommens zwischen der Bundesrepublik Deutschland und Kanada (Artikel 1 Nr. 1) in Kraft zu setzen oder in Ermangelung solcher Vereinbarungen das Nähere zu regeln. Dabei können zur Anwendung und Durchführung des Abkommens insbesondere über folgende Gegenstände Regelungen getroffen werden:
 - **1.** die Zuständigkeit der Versicherungsträger oder anderer in Artikel 16 Abs. 1 des Abkommens genannter Stellen,
@@ -58,11 +44,11 @@ generated_by: "pipeline/germany/convert.py"
 - **2.** Aufklärungs-, Anzeige- und Mitteilungspflichten sowie das Bereitstellen von Beweismitteln zwischen den in Artikel 15 Abs. 1 der Vereinbarung (Artikel 1 Nr. 2) genannten Stellen sowie zwischen diesen und den betroffenen Personen,
 - **3.** die in Absatz 1 Nummern 3 bis 5 genannten Gegenstände.
 
-## Artikel 3 <span id="abschnitt-11" />
+## Artikel 3 <span id="abschnitt-6" />
 
 - Dieses Gesetz gilt auch im Land Berlin, sofern das Land Berlin die Anwendung dieses Gesetzes feststellt. Rechtsverordnungen, die aufgrund dieses Gesetzes erlassen werden, gelten im Land Berlin nach § 14 des Dritten Überleitungsgesetzes.
 
-## Artikel 4 <span id="abschnitt-12" />
+## Artikel 4 <span id="abschnitt-7" />
 
 - **(1)** Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft.
 - **(2)** Der Tag, an dem
@@ -76,13 +62,13 @@ generated_by: "pipeline/germany/convert.py"
 - Der Bundesminister<br/>für Arbeit und Sozialordnung<br/>Norbert Blüm
 - Der Bundesminister des Auswärtigen<br/>Genscher
 
-## Abkommen zwischen der Bundesrepublik Deutschland und Kanada über Soziale Sicherheit <span id="abschnitt-13" />
+## Abkommen zwischen der Bundesrepublik Deutschland und Kanada über Soziale Sicherheit <span id="abschnitt-8" />
 
-## Agreement on Social Security between Canada and the Federal Republic of Germany <span id="abschnitt-14" />
+## Agreement on Social Security between Canada and the Federal Republic of Germany <span id="abschnitt-9" />
 
 - Accord
 
-## sur le sécurité sociale entre le Canada et la République fédérale d'Allemagne <span id="abschnitt-15" />
+## sur le sécurité sociale entre le Canada et la République fédérale d'Allemagne <span id="abschnitt-10" />
 
 - Die Bundesrepublik Deutschland
 - und
@@ -90,9 +76,9 @@ generated_by: "pipeline/germany/convert.py"
 - in dem Wunsch, die Beziehungen der beiden Staaten in der sozialen Sicherheit zu fördern und den Änderungen in ihren Rechtsvorschriften Rechnung zu tragen -
 - haben folgendes vereinbart:
 
-## Teil I Allgemeine Bestimmungen <span id="abschnitt-16" />
+## Teil I Allgemeine Bestimmungen <span id="abschnitt-11" />
 
-## Artikel 1 <span id="abschnitt-17" />
+## Artikel 1 <span id="abschnitt-12" />
 
 - **(1)** In diesem Abkommen bedeuten die Ausdrücke
 - **a)** „Hoheitsgebiet"
@@ -128,7 +114,7 @@ generated_by: "pipeline/germany/convert.py"
   - eine Rente oder andere Geldleistung einschließlich aller Erhöhungen.
 - **(2)** Ausdrücke, deren Bedeutung in Absatz 1 nicht bestimmt ist, haben die Bedeutung, die sie nach den anzuwendenden Rechtsvorschriften haben.
 
-## Artikel 2 <span id="abschnitt-18" />
+## Artikel 2 <span id="abschnitt-13" />
 
 - **(1)** Soweit dieses Abkommen nichts anderes bestimmt, bezieht es sich
 - **a)** in bezug auf die Bundesrepublik Deutschland
@@ -143,7 +129,7 @@ generated_by: "pipeline/germany/convert.py"
   - **ii)** die Kanadische Rentenversicherung (Canada Pension Plan) und die Verordnungen dazu.
 - **(2)** Rechtsvorschriften im Sinne des Absatzes 1 sind nicht die Bestimmungen, die sich für einen Vertragsstaat aus zwischenstaatlichen Verträgen oder aus überstaatlichem Recht ergeben oder zu deren Ausführung dienen.
 
-## Artikel 3 <span id="abschnitt-19" />
+## Artikel 3 <span id="abschnitt-14" />
 
 - Soweit dieses Abkommen nichts anderes bestimmt, gilt es für
 - **a)** Staatsangehörige eines Vertragsstaats,
@@ -152,16 +138,16 @@ generated_by: "pipeline/germany/convert.py"
 - **d)** andere Personen hinsichtlich der Rechte, die sie von einem Staatsangehörigen eines Vertragsstaats, einem Flüchtling oder einem Staatenlosen im Sinne dieses Artikels ableiten,
 - **e)** Staatsangehörige eines anderen Staates als eines Vertragsstaats, soweit sie nicht zu den unter Buchstabe d bezeichneten Personen gehören.
 
-## Artikel 4 <span id="abschnitt-20" />
+## Artikel 4 <span id="abschnitt-15" />
 
 - **(1)** Soweit dieses Abkommen nichts anderes bestimmt, stehen die in Artikel 3 Buchstaben a bis d bezeichneten Personen, die sich gewöhnlich im Hoheitsgebiet eines Vertragsstaats aufhalten, bei Anwendung der Rechtsvorschriften eines Vertragsstaats dessen Staatsangehörigen gleich.
 - **(2)** Leistungen nach den Rechtsvorschriften des einen Vertragsstaats werden den Staatsangehörigen des anderen Vertragsstaats, die sich außerhalb der Hoheitsgebiete der Vertragsstaaten gewöhnlich aufhalten, unter denselben Voraussetzungen erbracht wie den sich dort gewöhnlich aufhaltenden Staatsangehörigen des ersten Vertragsstaats.
 
-## Artikel 5 <span id="abschnitt-21" />
+## Artikel 5 <span id="abschnitt-16" />
 
 - Soweit dieses Abkommen nichts anderes bestimmt, gelten die Rechtsvorschriften des einen Vertragsstaats, nach denen Ansprüche auf Geldleistungen oder die Zahlung von Geldleistungen vom Aufenthalt im Hoheitsgebiet dieses Vertragsstaats abhängen, nicht für die in Artikel 3 Buchstaben a bis d genannten Personen, die sich gewöhnlich im Hoheitsgebiet des anderen Vertragsstaats aufhalten.
 
-## Artikel 6 <span id="abschnitt-22" />
+## Artikel 6 <span id="abschnitt-17" />
 
 - **(1)** Soweit die Artikel 7 bis 10 nichts anderes bestimmen, richtet sich die Versicherung eines Arbeitnehmers nur nach den Rechtsvorschriften des Vertragsstaats, in dessen Hoheitsgebiet er beschäftigt ist.
 - **(2)** Rechtsvorschriften im Sinne des Absatzes 1 und der Artikel 7 bis 10 sind
@@ -170,40 +156,40 @@ generated_by: "pipeline/germany/convert.py"
 - in bezug auf Kanada
 - die in Artikel 2 Absatz 1 Buchstabe b Ziffer ii bezeichneten Rechtsvorschriften.
 
-## Artikel 7 <span id="abschnitt-23" />
+## Artikel 7 <span id="abschnitt-18" />
 
 - Wird ein Arbeitnehmer, der in einem Vertragsstaat beschäftigt ist, im Rahmen dieses Beschäftigungsverhältnisses von seinem Arbeitgeber in den anderen Vertragsstaat entsandt, um dort eine Arbeit für diesen Arbeitgeber auszuführen, so gelten in bezug auf diese Beschäftigung während der ersten sechzig Kalendermonate der Beschäftigung im Hoheitsgebiet des zweiten Vertragsstaats allein die Rechtsvorschriften des ersten Vertragsstaats so weiter, als wäre er noch in dessen Hoheitsgebiet beschäftigt.
 
-## Artikel 8 <span id="abschnitt-24" />
+## Artikel 8 <span id="abschnitt-19" />
 
 - Würde eine Person, die als Mitglied der Besatzung eines Seeschiffs beschäftigt ist, ohne Anwendung dieser Bestimmung den Rechtsvorschriften beider Vertragsstaaten unterliegen, so gelten in bezug auf diese Beschäftigung allein die deutschen Rechtsvorschriften, wenn das Schiff berechtigt ist, die Flagge der Bundesrepublik Deutschland zu führen; in den anderen Fällen gelten allein die kanadischen Rechtsvorschriften.
 
-## Artikel 9 <span id="abschnitt-25" />
+## Artikel 9 <span id="abschnitt-20" />
 
 - **(1)** Wird eine Person von der Regierung oder einem anderen öffentlichen Arbeitgeber eines Vertragsstaats im Hoheitsgebiet des anderen Vertragsstaats beschäftigt, so gelten dessen Rechtsvorschriften in bezug auf diese Beschäftigung nur, wenn die Person dessen Staatsangehöriger ist oder sich vor Beginn der Beschäftigung in dessen Hoheitsgebiet gewöhnlich aufgehalten hat und sich weiterhin dort gewöhnlich aufhält.
 - **(2)** Hat sich eine in Absatz 1 bezeichnete Person vor Beginn der Beschäftigung gewöhnlich im Hoheitsgebiet des anderen Vertragsstaats aufgehalten und hält sie sich weiterhin dort gewöhnlich auf, so gelten in bezug auf diese Beschäftigung die Rechtsvorschriften dieses Vertragsstaats nicht, wenn sie Staatsangehöriger des ersten Vertragsstaats ist und binnen sechs Monaten nach Beginn der Beschäftigung die Anwendung der Rechtsvorschriften dieses Vertragsstaats wählt. Die Wahl ist gegenüber dem Arbeitgeber zu erklären. Die gewählten Rechtsvorschriften gelten vom Tag der Erklärung an.
 
-## Artikel 10 <span id="abschnitt-26" />
+## Artikel 10 <span id="abschnitt-21" />
 
 - **(1)** Auf Antrag des Arbeitnehmers und des Arbeitgebers können die zuständigen Behörden der Vertragsstaaten oder die von ihnen bezeichneten Stellen im gegenseitigen Einvernehmen Ausnahmen von der Anwendung der Artikel 6 bis 9 zulassen, wenn die in Betracht kommende Person den Rechtsvorschriften des einen oder anderen Vertragsstaats unterliegt.
 - **(2)** Absatz 1 gilt auch für Personen, die nicht Arbeitnehmer sind, auf die sich jedoch die in Artikel 6 Absatz 2 bezeichneten Rechtsvorschriften beziehen.
 
-## Artikel 11 <span id="abschnitt-27" />
+## Artikel 11 <span id="abschnitt-22" />
 
 - In bezug auf die kanadischen Rechtsvorschriften über die Volksrente gilt folgendes:
 - **a)** Untersteht eine Person, die nicht Mitglied der Besatzung eines Seeschiffs ist, während einer Zeit des gewöhnlichen Aufenthalts im Hoheitsgebiet der Bundesrepublik Deutschland den Rechtsvorschriften über die Kanadische Rentenversicherung oder den Bestimmungen über die umfassende Rentenversicherung einer kanadischen Provinz, so gilt diese Zeit für die betreffende Person, ihren Ehegatten und unterhaltsberechtigte Personen, die sich bei ihr gewöhnlich aufhalten und nicht den deutschen Rechtsvorschriften über die Versicherungspflicht in der Rentenversicherung unterstehen, als Zeit des gewöhnlichen Aufenthalts in Kanada.
 - **b)** Untersteht eine Person, die nicht Mitglied der Besatzung eines Seeschiffs ist, während einer Zeit des gewöhnlichen Aufenthalts im Hoheitsgebiet von Kanada den deutschen Rechtsvorschriften über die Versicherungspflicht in der Rentenversicherung, so gilt diese Zeit für die betreffende Person, ihren Ehegatten und unterhaltsberechtigte Personen, die sich bei ihr gewöhnlich aufhalten und nicht aufgrund einer Beschäftigung oder Tätigkeit den Rechtsvorschriften über die Kanadische Rentenversicherung oder den Bestimmungen über die umfassende Rentenversicherung einer kanadischen Provinz unterstehen, nicht als Zeit des gewöhnlichen Aufenthalts in Kanada.
 - **c)** Wird die unter Buchstabe b bezeichnete Person wegen der gleichzeitigen Ausübung von mehr als einer Beschäftigung oder Tätigkeit den Rechtsvorschriften über die Kanadische Rentenversicherung oder den Bestimmungen über die umfassende Rentenversicherung einer kanadischen Provinz unterstellt, so gilt die Zeit dieser Beschäftigung oder Tätigkeit nicht als Zeit des gewöhnlichen Aufenthalts in Kanada.
 
-## Teil II <span id="abschnitt-28" />
+## Teil II <span id="abschnitt-23" />
 
 - Bestimmungen über Leistungen
 
-## Artikel 12 <span id="abschnitt-29" />
+## Artikel 12 <span id="abschnitt-24" />
 
 - Sind nach den Rechtsvorschriften beider Vertragsstaaten anrechnungsfähige Versicherungszeiten zurückgelegt, so berücksichtigt der zuständige Träger jedes Vertragsstaats für den Erwerb des Leistungsanspruchs nach den von ihm anzuwendenden Rechtsvorschriften soweit erforderlich auch die Versicherungszeiten, die nach den Rechtsvorschriften des anderen Vertragsstaats anrechnungsfähig sind und sich nicht mit Zeiten überschneiden, die nach den für ihn geltenden Rechtsvorschriften anrechnungsfähig sind.
 
-## Artikel 13 <span id="abschnitt-30" />
+## Artikel 13 <span id="abschnitt-25" />
 
 - Für die Bundesrepublik Deutschland gilt folgendes:
 - **a)** Die nach Artikel 12 zu berücksichtigenden Versicherungszeiten werden dem Versicherungszweig zugeordnet, dessen Träger unter ausschließlicher Anwendung der deutschen Rechtsvorschriften für die Feststellung der Rente zuständig ist. Ist danach der Träger der knappschaftlichen Rentenversicherung zuständiger Träger, so werden die nach den kanadischen Rechtsvorschriften zurückgelegten Versicherungszeiten in der knappschaftlichen Rentenversicherung nur dann berücksichtigt, wenn sie in einem bergbaulichen Betrieb unter Tage zurückgelegt sind.
@@ -217,7 +203,7 @@ generated_by: "pipeline/germany/convert.py"
 - **f)** Für den Wegfall der Knappschaftsausgleichsleistung für einen Bergmann, der die bergmännische Beschäftigung aufgegeben hat, steht ein kanadischer knappschaftlicher Betrieb einem deutschen knappschaftlichen Betrieb gleich.
 - **g)** Hängt für einen selbständig erwerbstätigen Handwerker die Versicherungspflicht davon ab, ob eine Mindestzahl von Beiträgen entrichtet ist, so werden dafür auch die nach den Rechtsvorschriften über die Kanadische Rentenversicherung zurückgelegten Versicherungszeiten berücksichtigt.
 
-## Artikel 14 <span id="abschnitt-31" />
+## Artikel 14 <span id="abschnitt-26" />
 
 - Für die nach den kanadischen Rechtsvorschriften über die Volksrente zu zahlenden Leistungen gilt folgendes:
 - **a)** Für den Anspruch auf Zahlung einer Rente oder eines Ehegattenzuschusses (spouse's allowance) nach den kanadischen Rechtsvorschriften über die Volksrente wird bei Anwendung des Artikels 12 eine Zeit des gewöhnlichen Aufenthalts im Hoheitsgebiet der Bundesrepublik Deutschland als Zeit des gewöhnlichen Aufenthalts im Hoheitsgebiet von Kanada anerkannt, wenn die Zeit nach dem für die Anrechnung von Zeiten des gewöhnlichen Aufenthalts nach den kanadischen Rechtsvorschriften bestimmten Alter liegt.
@@ -228,7 +214,7 @@ generated_by: "pipeline/germany/convert.py"
 - **d)** i) Unbeschadet anderer Bestimmungen dieses Abkommens ist der zuständige kanadische Träger nur verpflichtet, eine Volksrente außerhalb des Hoheitsgebiets von Kanada zu zahlen, wenn die Zeiten des gewöhnlichen Aufenthalts in den Hoheitsgebieten beider Vertragsstaaten bei Zusammenrechnung nach Artikel 12 mindestens der nach den Rechtsvorschriften über die Volksrente für die Rentenzahlung ins Ausland erforderlichen Mindestzeit des gewöhnlichen Aufenthalts entsprechen.
   - **ii)** Der Ehegattenzuschuß und der Zuschlag zur Gewährleistung eines Mindesteinkommens (guaranteed income supplement) werden außerhalb des Hoheitsgebiets von Kanada nur in dem nach den Rechtsvorschriften über die Volksrente zulässigen Ausmaß gezahlt.
 
-## Artikel 15 <span id="abschnitt-32" />
+## Artikel 15 <span id="abschnitt-27" />
 
 - Für die nach den Rechtsvorschriften über die Kanadische Rentenversicherung zu zahlenden Leistungen gilt folgendes:
 - **a)** Bei Anwendung des Artikels 12 wird für den Anspruch auf eine nach den Rechtsvorschriften über die Kanadische Rentenversicherung zu zahlende Leistung ein Jahr mit mindestens drei Versicherungsmonaten nach den deutschen Rechtsvorschriften als ein Jahr anerkannt, für das Beiträge zur Kanadischen Rentenversicherung entrichtet worden sind.
@@ -238,75 +224,75 @@ generated_by: "pipeline/germany/convert.py"
     - mit dem Verhältnis, in dem die Beitragszeiten in der Kanadischen Rentenversicherung zur Mindestwartezeit für den Leistungsanspruch in der Kanadischen Rentenversicherung stehen.
 - **c)** Nach diesem Artikel wird keine Leistung gezahlt, außer wenn der Beitragszahler ein Alter erreicht hat, in dem seine beitragsfähige Zeit (contributory period), so wie in der Kanadischen Rentenversicherung bestimmt, wenigstens der Mindestwartezeit entspricht, die nach den kanadischen Rechtsvorschriften für den betreffenden Leistungsanspruch erforderlich ist.
 
-## Teil III Verschiedene Bestimmungen <span id="abschnitt-33" />
+## Teil III Verschiedene Bestimmungen <span id="abschnitt-28" />
 
-## Kapitel 1 Amtshilfe und Rechtshilfe <span id="abschnitt-34" />
+## Kapitel 1 Amtshilfe und Rechtshilfe <span id="abschnitt-29" />
 
-## Artikel 16 <span id="abschnitt-35" />
+## Artikel 16 <span id="abschnitt-30" />
 
 - **(1)** Die Träger, Verbände von deutschen Trägern und Behörden der Vertragsstaaten leisten einander bei Durchführung der in Artikel 2 Absatz 1 bezeichneten Rechtsvorschriften und dieses Abkommens gegenseitige Hilfe in gleicher Weise, in der sie ihre eigenen Rechtsvorschriften anwenden. Die Hilfe mit Ausnahme der Barauslagen ist kostenlos.
 - **(2)** Der Träger eines Vertragsstaats übermittelt, soweit nach seinen Rechtsvorschriften zulässig, dem Träger des anderen Vertragsstaats auf Ersuchen kostenlos die in seinem Besitz befindlichen ärztlichen Angaben und Unterlagen, die sich auf die Erwerbsunfähigkeit des Antragstellers oder des Berechtigten beziehen.
 - **(3)** Fordert der Träger eines Vertragsstaats, daß der Antragsteller oder der Berechtigte sich einer ärztlichen Untersuchung unterzieht, so wird diese auf Ersuchen dieses Trägers auf seine Kosten durch den Träger des anderen Vertragsstaats, in dem der Antragsteller oder der Berechtigte sich aufhält, veranlaßt oder vermittelt.
 
-## Artikel 17 <span id="abschnitt-36" />
+## Artikel 17 <span id="abschnitt-31" />
 
 - **(1)** Sind nach den Rechtsvorschriften eines Vertragsstaats Urkunden, die einer Behörde oder einem Träger dieses Vertragsstaats vorgelegt werden, ganz oder teilweise von Verwaltungskosten einschließlich Konsulargebühren befreit, so gilt die Befreiung auch für Urkunden, die einer Behörde oder einem Träger des anderen Vertragsstaats nach dessen Rechtsvorschriften vorgelegt werden.
 - **(2)** Urkunden, die bei Durchführung der in Artikel 2 Absatz 1 bezeichneten Rechtsvorschriften einer Behörde oder einem Träger eines Vertragsstaats vorzulegen sind, bedürfen zur Verwendung gegenüber einer Behörde oder einem Träger des anderen Vertragsstaats keiner Legalisation oder anderen ähnlichen Förmlichkeit.
 
-## Artikel 18 <span id="abschnitt-37" />
+## Artikel 18 <span id="abschnitt-32" />
 
 - Die in Artikel 16 Absatz 1 genannten Stellen können bei Durchführung der in Artikel 2 Absatz 1 bezeichneten Rechtsvorschriften und dieses Abkommens in ihren Amtssprachen unmittelbar miteinander und mit den beteiligten Personen und deren Vertretern verkehren. Entscheidungen der Gerichte und Bescheide eines Trägers eines Vertragsstaats können einer Person, die sich im Hoheitsgebiet des anderen Vertragsstaats aufhält, unmittelbar zugestellt werden; die Zustellung kann durch eingeschriebenen Brief mit Rückschein bewirkt werden.
 
-## Artikel 19 <span id="abschnitt-38" />
+## Artikel 19 <span id="abschnitt-33" />
 
 - **(1)** Ist der Antrag auf eine Leistung nach den Rechtsvorschriften eines Vertragsstaats bei einer Stelle im anderen Vertragsstaat gestellt worden, die für die Annahme des Antrags auf eine entsprechende Leistung nach den für sie geltenden Rechtsvorschriften zugelassen ist, so gilt der Antrag als bei dem zuständigen Träger des ersten Vertragsstaats gestellt. Dies gilt für sonstige Anträge sowie für Erklärungen und Rechtsbehelfe entsprechend.
 - **(2)** Die Anträge, Erklärungen und Rechtsbehelfe sind von der Stelle des einen Vertragsstaats, bei der sie eingereicht worden sind, unverzüglich an die zuständige Stelle des anderen Vertragsstaats weiterzuleiten.
 - **(3)** Ein Antrag auf eine Leistung nach den Rechtsvorschriften des einen Vertragsstaats gilt auch als Antrag auf eine entsprechende Leistung nach den Rechtsvorschriften des anderen Vertragsstaats. Dies gilt nicht, wenn der Antragsteller ausdrücklich beantragt, daß die Feststellung der nach den Rechtsvorschriften des anderen Vertragsstaats erworbenen Ansprüche in den Fällen aufgeschoben wird, in denen er nach den Rechtsvorschriften dieses Vertragsstaats den Zeitpunkt bestimmen kann, der für die Erfüllung der Leistungsvoraussetzungen maßgeblich sein soll.
 
-## Artikel 20 <span id="abschnitt-39" />
+## Artikel 20 <span id="abschnitt-34" />
 
 - Für die Weitergabe von personenbezogenen Daten sowie von Betriebs- und Geschäftsgeheimnissen aufgrund dieses Abkommens oder einer Vereinbarung zu seiner Durchführung gilt das jeweilige innerstaatliche Datenschutzrecht. Sofern nicht die Offenlegung nach dem Recht eines Vertragsstaats erforderlich ist, sind diese Daten vom Empfänger vertraulich zu behandeln und nur zur Durchführung dieses Abkommens und der Rechtsvorschriften, auf die es sich bezieht, zu verwenden.
 
-## Kapitel 2 Durchführung des Abkommens <span id="abschnitt-40" />
+## Kapitel 2 Durchführung des Abkommens <span id="abschnitt-35" />
 
-## Artikel 21 <span id="abschnitt-41" />
+## Artikel 21 <span id="abschnitt-36" />
 
 - **(1)** Die Regierungen oder die zuständigen Behörden der Vertragsstaaten können Durchführungsvereinbarungen (Implementing Arrangements) schließen, worin die Bedingungen und die Verwaltungsverfahren zur Durchführung dieses Abkommens festgelegt werden. Die zuständigen Behörden unterrichten einander über Änderungen und Ergänzungen der für sie geltenden Rechtsvorschriften.
 - **(2)** Die Verbindungsstellen der Vertragsstaaten werden in einer Durchführungsvereinbarung bezeichnet.
 
-## Artikel 22 <span id="abschnitt-42" />
+## Artikel 22 <span id="abschnitt-37" />
 
 - Geldleistungen können von einem Träger des einen Vertragsstaats an eine Person, die sich im Hoheitsgebiet des anderen Vertragsstaats aufhält, in der Währung des einen oder des anderen Vertragsstaats wirksam erbracht werden. Werden sie in der Währung des anderen Vertragsstaats erbracht, so ist für die Umrechnung der Kurs des Tages maßgebend, an dem die Übermittlung vorgenommen wird.
 
-## Artikel 23 <span id="abschnitt-43" />
+## Artikel 23 <span id="abschnitt-38" />
 
 - **(1)** Streitigkeiten zwischen den beiden Vertragsstaaten über die Auslegung oder Anwendung dieses Abkommens werden, soweit möglich, durch die zuständigen Behörden beigelegt.
 - **(2)** Kann eine Streitigkeit durch die zuständigen Behörden nicht beigelegt werden, so wird sie einer gemeinsamen Adhoc-Kommission unterbreitet.
 
-## Teil IV <span id="abschnitt-44" />
+## Teil IV <span id="abschnitt-39" />
 
 - Übergangs- und Schlußbestimmungen
 
-## Artikel 24 <span id="abschnitt-45" />
+## Artikel 24 <span id="abschnitt-40" />
 
 - **(1)** Dieses Abkommen begründet keinen Anspruch auf Leistungen für die Zeit vor seinem Inkrafttreten.
 - **(2)** Bei Anwendung dieses Abkommens werden auch die vor seinem Inkrafttreten nach den Rechtsvorschriften der Vertragsstaaten gegebenen erheblichen Tatsachen berücksichtigt.
 - **(3)** Die Bestimmungen dieses Abkommens sind ohne Rücksicht auf die Rechtskraft von Entscheidungen anzuwenden, die vor dem Inkrafttreten dieses Abkommens getroffen worden sind.
 - **(4)** Geldleistungen, die vor dem Inkrafttreten dieses Abkommens, gegebenenfalls unter Anwendung des Abkommens vom 30. März 1971, festgestellt sind, können unter Berücksichtigung dieses Abkommens auch von Amts wegen neu festgestellt werden. Ergäbe die Neufeststellung auf Antrag oder von Amts wegen keine oder eine niedrigere Geldleistung, als sie zuletzt für die Zeit vor dem Inkrafttreten dieses Abkommens gezahlt worden ist, so ist sie ungeachtet des Absatzes 3 in der Höhe des bisherigen Zahlbetrags weiterzuzahlen.
 
-## Artikel 25 <span id="abschnitt-46" />
+## Artikel 25 <span id="abschnitt-41" />
 
 - Das beiliegende Schlußprotokoll ist Bestandteil dieses Abkommens.
 
-## Artikel 26 <span id="abschnitt-47" />
+## Artikel 26 <span id="abschnitt-42" />
 
 - Die Regierung der Bundesrepublik Deutschland und eine Provinz Kanadas können Vereinbarungen über Angelegenheiten der sozialen Sicherheit, die in Kanada in die Zuständigkeit einer Provinz fallen, schließen, soweit solche Vereinbarungen den Bestimmungen dieses Abkommens nicht widersprechen.
 
-## Artikel 27 <span id="abschnitt-48" />
+## Artikel 27 <span id="abschnitt-43" />
 
 - Dieses Abkommen gilt auch für das Land Berlin, sofern nicht die Regierung der Bundesrepublik Deutschland gegenüber der Regierung von Kanada innerhalb von drei Monaten nach Inkrafttreten des Abkommens eine gegenteilige Erklärung abgibt.
 
-## Artikel 28 <span id="abschnitt-49" />
+## Artikel 28 <span id="abschnitt-44" />
 
 - **(1)** Dieses Abkommen bedarf der Ratifikation. Die Ratifikationsurkunden werden so bald wie möglich in Ottawa ausgetauscht.
 - **(2)** Dieses Abkommen tritt am ersten Tag des zweiten Monats nach Ablauf des Monats in Kraft, in dem die Ratifikationsurkunden ausgetauscht werden.
@@ -314,20 +300,20 @@ generated_by: "pipeline/germany/convert.py"
 - **a)** das am 19. Dezember 1969 unterzeichnete Abkommen zwischen der Regierung der Bundesrepublik Deutschland und der Regierung von Kanada über die Rentenversicherung von Personen nichtdeutscher Staatsangehörigkeit, die als Ortskräfte bei den amtlichen Missionen und Vertretungen der Bundesrepublik Deutschland in Kanada beschäftigt sind,
 - **b)** das am 30. März 1971 unterzeichnete Abkommen zwischen der Bundesrepublik Deutschland und Kanada über Soziale Sicherheit.
 
-## Artikel 29 <span id="abschnitt-50" />
+## Artikel 29 <span id="abschnitt-45" />
 
 - **(1)** Dieses Abkommen wird auf unbestimmte Zeit geschlossen. Jeder Vertragsstaat kann das Abkommen durch eine bis zum 31. Dezember eines jeden Jahres an den anderen Vertragsstaat gerichtete schriftliche Kündigung mit Ablauf des 31. Dezember des folgenden Jahres außer Kraft setzen.
 - **(2)** Tritt dieses Abkommen infolge Kündigung außer Kraft, so gelten seine Bestimmungen für die bis dahin erworbenen Leistungsansprüche weiter; zur Regelung der aufgrund dieser Bestimmungen erworbenen Anwartschaften sind Verhandlungen zu führen.
 
-## Schlußprotokoll <span id="abschnitt-51" />
+## Schlußprotokoll <span id="abschnitt-46" />
 
-## zum Abkommen zwischen der Bundesrepublik Deutschland und Kanada über Soziale Sicherheit <span id="abschnitt-52" />
+## zum Abkommen zwischen der Bundesrepublik Deutschland und Kanada über Soziale Sicherheit <span id="abschnitt-47" />
 
-## Protocole final <span id="abschnitt-53" />
+## Protocole final <span id="abschnitt-48" />
 
-## de l'Accord sur la sécurité sociale <span id="abschnitt-54" />
+## de l'Accord sur la sécurité sociale <span id="abschnitt-49" />
 
-## entre le Canada et la République fédérale d'Allemagne <span id="abschnitt-55" />
+## entre le Canada et la République fédérale d'Allemagne <span id="abschnitt-50" />
 
 - Bei der Unterzeichnung des heute zwischen der Bundesrepublik Deutschland und Kanada geschlossenen Abkommens über Soziale Sicherheit erklärten die Bevollmächtigten beider Vertragsstaaten, daß Einverständnis über folgendes besteht:
 - **1.** Zu Artikel 1 Absatz 1 Buchstabe g des Abkommens:
@@ -377,23 +363,23 @@ generated_by: "pipeline/germany/convert.py"
 - Zu Urkund dessen haben die hierzu von ihren Regierungen gehörig befugten Unterzeichneten dieses Abkommen unterschrieben und mit ihren Siegeln versehen.
 - Geschehen zu Bonn am 14. November 1985 in zwei Urschriften, jede in deutscher, englischer und französischer Sprache, wobei jeder Wortlaut gleichermaßen verbindlich ist.
 
-## Vereinbarung zur Durchführung des Abkommens zwischen der Bundesrepublik Deutschland und Kanada über Soziale Sicherheit <span id="abschnitt-56" />
+## Vereinbarung zur Durchführung des Abkommens zwischen der Bundesrepublik Deutschland und Kanada über Soziale Sicherheit <span id="abschnitt-51" />
 
-## Arrangement for the Implementation of the Agreement on Social Security between Canada and the Federal Republic of Germany <span id="abschnitt-57" />
+## Arrangement for the Implementation of the Agreement on Social Security between Canada and the Federal Republic of Germany <span id="abschnitt-52" />
 
-## Arrangement pour l'application de l'Accord sur la sécurité sociale entre le Canada et la République fédérale d'Allemagne <span id="abschnitt-58" />
+## Arrangement pour l'application de l'Accord sur la sécurité sociale entre le Canada et la République fédérale d'Allemagne <span id="abschnitt-53" />
 
 - Die Regierung der Bundesrepublik Deutschland
 - und
 - die Regierung von Kanada -
-- im Einklang mit Artikel 21 Absatz 1 des Abkommens vom 14. November 1985 zwischen der Bundesrepublik Deutschland und Kanada über Soziale Sicherheit, im folgenden als „Abkommen“ bezeichnet<b> -</b>
+- im Einklang mit Artikel 21 Absatz 1 des Abkommens vom 14. November 1985 zwischen der Bundesrepublik Deutschland und Kanada über Soziale Sicherheit, im folgenden als „Abkommen“ bezeichnet -
 - haben folgendes vereinbart:
 
-## Artikel 1 <span id="abschnitt-59" />
+## Artikel 1 <span id="abschnitt-54" />
 
 - In den folgenden Bestimmungen werden die Ausdrücke des Abkommens in der dort festgelegten Bedeutung verwendet.
 
-## Artikel 2 <span id="abschnitt-60" />
+## Artikel 2 <span id="abschnitt-55" />
 
 - **(1)** Verbindungsstellen nach Artikel 21 Absatz 2 des Abkommens sind
 - **a)** in bezug auf die Bundesrepublik Deutschland
@@ -415,48 +401,48 @@ generated_by: "pipeline/germany/convert.py"
 - **c)** der Berechtigte sich als kanadischer Staatsangehöriger gewöhnlich außerhalb der Hoheitsgebiete der beiden Vertragsstaaten aufhält.
 - **(3)** Die Zuständigkeit der deutschen Sonderanstalten bleibt unberührt.
 
-## Artikel 3 <span id="abschnitt-61" />
+## Artikel 3 <span id="abschnitt-56" />
 
 - Den Verbindungsstellen nach Artikel 2 Absatz 1 und den Sonderanstalten nach Artikel 2 Absatz 3 obliegt im Rahmen ihrer Zuständigkeit die allgemeine Aufklärung der in Betracht kommenden Personen über die Rechte und Pflichten nach dem Abkommen.
 
-## Artikel 4 <span id="abschnitt-62" />
+## Artikel 4 <span id="abschnitt-57" />
 
 - Die Verbindungsstellen nach Artikel 2 Absatz 1 und die Sonderanstalten nach Artikel 2 Absatz 3 schließen unter Beteiligung der zuständigen Behörden eine Verwaltungsvereinbarung (Operational Accord), in der die Verwaltungsmaßnahmen, die zur Durchführung des Abkommens notwendig und zweckmäßig sind, festgelegt werden.
 
-## Artikel 5 <span id="abschnitt-63" />
+## Artikel 5 <span id="abschnitt-58" />
 
 - Die in Artikel 16 Absatz 1 des Abkommens genannten Stellen haben im Rahmen ihrer Zuständigkeit, soweit möglich, einander die Mitteilungen zu machen und die Unterlagen zur Verfügung zu stellen, die zur Erhaltung der Rechte und Pflichten dienen, die sich für die Beteiligten aus den in Artikel 2 Absatz 1 des Abkommens genannten Rechtsvorschriften und dem Abkommen ergeben. Solche Mitteilungen und Unterlagen, die eine Person betreffen, sind dieser auf Antrag ebenfalls zu übermitteln.
 
-## Artikel 6 <span id="abschnitt-64" />
+## Artikel 6 <span id="abschnitt-59" />
 
 - **(1)** In den Fällen der Artikel 7, 9 Absatz 2 und 10 des Abkommens erteilt der zuständige Träger des Vertragsstaats, dessen Rechtsvorschriften anzuwenden sind, in bezug auf die in Betracht kommende Beschäftigung auf Antrag eine Bescheinigung, die eine bestimmte Gültigkeitsdauer haben kann, darüber, daß der Arbeitnehmer und der Arbeitgeber diesen Rechtsvorschriften unterstehen.
 - **(2)** Sind die deutschen Rechtsvorschriften anzuwenden, so stellt der Träger der Krankenversicherung, an den die Beiträge zur Rentenversicherung abgeführt werden, andernfalls die Bundesversicherungsanstalt für Angestellte, Berlin, diese Bescheinigung aus.
 - **(3)** Sind die kanadischen Rechtsvorschriften anzuwenden, so stellt die Accounting and Collections Division, Department of National Revenue, Taxation, die Bescheinigung aus.
 
-## Artikel 7 <span id="abschnitt-65" />
+## Artikel 7 <span id="abschnitt-60" />
 
 - Geldleistungen werden an Empfänger im anderen Vertragsstaat ohne Einschaltung einer Verbindungsstelle dieses Vertragsstaats ausgezahlt.
 
-## Artikel 8 <span id="abschnitt-66" />
+## Artikel 8 <span id="abschnitt-61" />
 
 - Die Verbindungsstellen nach Artikel 2 Absatz 1 und die Sonderanstalten nach Artikel 2 Absatz 3 erstellen für jedes Kalenderjahr Statistiken über die in den anderen Vertragsstaat vorgenommenen Zahlungen. Die Angaben sollen sich nach Möglichkeit auf Zahl und Gesamtbetrag der nach Rentenarten gegliederten Renten und Abfindungen erstrecken. Die Statistiken werden ausgetauscht.
 
-## Artikel 9 <span id="abschnitt-67" />
+## Artikel 9 <span id="abschnitt-62" />
 
 - Diese Vereinbarung gilt auch für das Land Berlin, sofern nicht die Regierung der Bundesrepublik Deutschland gegenüber der Regierung von Kanada innerhalb von drei Monaten nach Inkrafttreten der Vereinbarung eine gegenteilige Erklärung abgibt.
 
-## Artikel 10 <span id="abschnitt-68" />
+## Artikel 10 <span id="abschnitt-63" />
 
 - Diese Vereinbarung tritt in Kraft, sobald beide Regierungen einander mitgeteilt haben, daß die nach innerstaatlichem Recht für ihr Inkrafttreten erforderlichen Voraussetzungen vorliegen. Sie ist von dem Tag des Inkrafttretens des Abkommens an anzuwenden und gilt für dieselbe Dauer.
 - Geschehen zu Bonn am 14. November 1985 in zwei Urschriften, jede in deutscher, englischer und französischer Sprache, wobei jeder Wortlaut gleichermaßen verbindlich ist.
 - Für die Regierung von Kanada<br/>For the Government of Canada<br/>Pour le Gouvernement du Canada
 - Jake Epp
 
-## Vereinbarung zwischen der Regierung der Bundesrepublik Deutschland und der Regierung von Quebec über Soziale Sicherheit <span id="abschnitt-69" />
+## Vereinbarung zwischen der Regierung der Bundesrepublik Deutschland und der Regierung von Quebec über Soziale Sicherheit <span id="abschnitt-64" />
 
-## Entente <span id="abschnitt-70" />
+## Entente <span id="abschnitt-65" />
 
-## en matière de sécurité sociale entre le Gouvernement de la République fédérale d'Allemagne et le Gouvernement du Québec <span id="abschnitt-71" />
+## en matière de sécurité sociale entre le Gouvernement de la République fédérale d'Allemagne et le Gouvernement du Québec <span id="abschnitt-66" />
 
 - Die Regierung der Bundesrepublik Deutschland
 - und
@@ -464,11 +450,11 @@ generated_by: "pipeline/germany/convert.py"
 - in dem Wunsch, ihre Rechtsvorschriften im Bereich der sozialen Sicherheit zu koordinieren -
 - haben folgendes vereinbart:
 
-## Tell I <span id="abschnitt-72" />
+## Tell I <span id="abschnitt-67" />
 
-## Allgemeine Bestimmungen <span id="abschnitt-73" />
+## Allgemeine Bestimmungen <span id="abschnitt-68" />
 
-## Artikel 1 <span id="abschnitt-74" />
+## Artikel 1 <span id="abschnitt-69" />
 
 - **(1)** In dieser Vereinbarung bedeuten die Ausdrücke
 - **a)** „Hoheitsgebiet“<br/>in bezug auf die Bundesrepublik Deutschland<br/>den räumlichen Geltungsbereich der Rechtsvorschriften der Bundesrepublik Deutschland,
@@ -490,7 +476,7 @@ generated_by: "pipeline/germany/convert.py"
 - **h)** „Geldleistungen"<br/>eine Rente oder andere Geldleistung einschließlich aller Zuschläge, Zuschüsse und Erhöhungen.
 - **(2)** Ausdrücke, deren Bedeutung in Absatz 1 nicht bestimmt ist, haben die Bedeutung, die sie nach den anzuwendenden Rechtsvorschriften haben.
 
-## Artikel 2 <span id="abschnitt-75" />
+## Artikel 2 <span id="abschnitt-70" />
 
 - **(1)** Soweit nichts anderes bestimmt ist, bezieht sich diese Vereinbarung
 - in bezug auf die Bundesrepublik Deutschland auf
@@ -504,7 +490,7 @@ generated_by: "pipeline/germany/convert.py"
 - **(2)** Diese Vereinbarung gilt auch für Gesetze, Verordnungen und sonstige allgemein rechtsetzende Akte, soweit sie die Rechtsvorschriften der Vertragsparteien ändern, ergänzen oder ersetzen.
 - **(3)** Soweit nichts anderes bestimmt ist, umfassen die Rechtsvorschriften im Sinne dieser Vereinbarung nicht die Bestimmungen, die sich für eine der Vertragsparteien aus Übereinkünften mit einem dritten Staat oder aus überstaatlichem Recht ergeben oder zu deren Ausführung dienen.
 
-## Artikel 3 <span id="abschnitt-76" />
+## Artikel 3 <span id="abschnitt-71" />
 
 - Soweit nichts anderes bestimmt ist, gilt diese Vereinbarung für
 - **a)** Staatsangehörige einer Vertragspartei,
@@ -514,48 +500,48 @@ generated_by: "pipeline/germany/convert.py"
 - **e)** andere Personen hinsichtlich der Rechte, die sie von einer unter den Buchstaben a bis d genannten Person ableiten,
 - **f)** Staatsangehörige eines anderen Staates als dem einer Vertragspartei, soweit sie nicht zu den unter Buchstabe e genannten Personen gehören.
 
-## Artikel 4 <span id="abschnitt-77" />
+## Artikel 4 <span id="abschnitt-72" />
 
 - **(1)** Soweit diese Vereinbarung nichts anderes bestimmt, stehen die in Artikel 3 Buchstaben a bis e bezeichneten Personen, die sich gewöhnlich im Hoheitsgebiet der einen oder der anderen Vertragspartei aufhalten, bei Anwendung der Rechtsvorschriften einer Vertragspartei deren Staatsangehörigen gleich.
 - **(2)** Leistungen nach den Rechtsvorschriften der einen Vertragspartei werden den Staatsangehörigen der anderen Vertragspartei, die sich außerhalb der Hoheitsgebiete der Vertragsparteien aufhalten, unter denselben Voraussetzungen erbracht wie den sich dort aufhaltenden Staatsangehörigen der ersten Vertragspartei.
 
-## Artikel 5 <span id="abschnitt-78" />
+## Artikel 5 <span id="abschnitt-73" />
 
 - Soweit diese Vereinbarung nichts anderes bestimmt, gelten die Rechtsvorschriften der einen Vertragspartei, nach denen Ansprüche auf Geldleistungen oder die Zahlung von Geldleistungen vom Aufenthalt im Hoheitsgebiet dieser Vertragspartei abhängen, nicht für die in Artikel 3 Buchstaben a bis e genannten Personen, die sich im Hoheitsgebiet der anderen Vertragspartei aufhalten.
 
-## Artikel 6 <span id="abschnitt-79" />
+## Artikel 6 <span id="abschnitt-74" />
 
 - Vorbehaltlich der Artikel 7 bis 10 unterliegt eine Person allein den Rechtsvorschriften über die Versicherungspflicht der Vertragspartei, in deren Hoheitsgebiet sie erwerbstätig ist.
 
-## Artikel 7 <span id="abschnitt-80" />
+## Artikel 7 <span id="abschnitt-75" />
 
 - **(1)** Wird ein Arbeitnehmer, der im Hoheitsgebiet einer Vertragspartei beschäftigt ist, im Rahmen dieses Beschäftigungsverhältnisses von seinem Arbeitgeber in das Hoheitsgebiet der anderen Vertragspartei entsandt, um dort eine Arbeit für diesen Arbeitgeber auszuführen, so unterliegt er in bezug auf diese Beschäftigung während der ersten sechzig Kalendermonate der Beschäftigung im Hoheitsgebiet der zweiten Vertragspartei weiterhin allein den Rechtsvorschriften über die Versicherungspflicht der ersten Vertragspartei, als wäre er noch in deren Hoheitsgebiet beschäftigt. Überschreitet die Dauer dieser Arbeit sechzig Monate, so gelten die Rechtsvorschriften über die Versicherungspflicht der ersten Vertragspartei weiter, soweit der zuständige Träger von Quebec und die zuständige Behörde der Bundesrepublik Deutschland oder die von ihr bezeichnete Stelle auf Antrag des Arbeitnehmers und des Arbeitgebers zustimmen.
 - **(2)** Eine selbständig erwerbstätige Person, die sich im Hoheitsgebiet einer Vertragspartei gewöhnlich aufhält und in den Hoheitsgebieten beider Vertragsparteien erwerbstätig ist, unterliegt in bezug auf diese Erwerbstätigkeit allein den Rechtsvorschriften über die Versicherungspflicht der ersten Vertragspartei.
 - **(3)** Hält sich eine selbständig erwerbstätige Person gewöhnlich im Hoheitsgebiet der einen Vertragspartei auf und ist sie allein im Hoheitsgebeit der anderen Vertragspartei erwerbstätig, so gelten die Rechtsvorschriften über die Versicherungspflicht beider Vertragsparteien.
 
-## Artikel 8 <span id="abschnitt-81" />
+## Artikel 8 <span id="abschnitt-76" />
 
 - Würde eine Person, die Mitglied der Besatzung eines Seeschiffs ist, ohne diesen Artikel den Rechtsvorschriften beider Vertragsparteien unterliegen, so unterliegt sie in bezug auf diese Beschäftigung allein den Rechtsvorschriften der Bundesrepublik Deutschland, wenn das Schiff berechtigt ist, die Flagge der Bundesrepublik Deutschland zu führen; in allen anderen Fällen unterliegt die Person den Rechtsvorschriften von Quebec.
 
-## Artikel 9 <span id="abschnitt-82" />
+## Artikel 9 <span id="abschnitt-77" />
 
 - **(1)** Wird eine Person, die Staatsangehöriger einer Vertragspartei ist, von dieser oder einem anderen öffentlichen Arbeitgeber im Hoheitsgebiet der anderen Vertragspartei beschäftigt, so unterliegt sie vorbehaltlich des Absatzes 2 in bezug auf diese Beschäftigung allein den Rechtsvorschriften über die Versicherungspflicht der ersten Vertragspartei.
 - **(2)** Hat eine in Absatz 1 genannte Person sich vor Beginn der Beschäftigung für eine Vertragspartei oder einen anderen öffentlichen Arbeitgeber dieser Vertragspartei gewöhnlich im Hoheitsgebiet der anderen Vertragspartei aufgehalten, so unterliegt sie deren Rechtsvorschriften über die Versicherungspflicht. Sie kann innerhalb von sechs Monaten nach Beginn dieser Beschäftigung die Anwendung der Rechtsvorschriften über die Versicherungspflicht der ersten Vertragspartei wählen. Die Wahl ist gegenüber dem Arbeitgeber zu erklären. Die gewählten Rechtsvorschriften gelten vom Tag der Erklärung an.
 - **(3)** Die Absätze 1 und 2 gelten entsprechend für eine Person, die von einer in Absatz 1 genannten Person beschäftigt wird.
 
-## Artikel 10 <span id="abschnitt-83" />
+## Artikel 10 <span id="abschnitt-78" />
 
 - Auf Antrag des Arbeitnehmers und des Arbeitgebers oder auf Antrag der selbständig erwerbstätigen Person können der zuständige Träger von Quebec und die zuständige Behörde der Bundesrepublik Deutschland oder die von ihr bezeichnete Stelle im gegenseitigen Einvernehmen von den Artikeln 6 bis 9 abweichen unter der Voraussetzung, daß die betreffende Person den Rechtsvorschriften einer der Vertragsparteien unterstellt bleibt oder unterstellt wird. Hierbei sind die Art und die Umstände der Beschäftigung zu berücksichtigen.
 
-## Tell II <span id="abschnitt-84" />
+## Tell II <span id="abschnitt-79" />
 
-## Bestimmungen über Leistungen <span id="abschnitt-85" />
+## Bestimmungen über Leistungen <span id="abschnitt-80" />
 
-## Artikel 11 <span id="abschnitt-86" />
+## Artikel 11 <span id="abschnitt-81" />
 
 - Hat eine Person nach den Rechtsvorschriften beider Vertragsparteien Versicherungszeiten zurückgelegt, die für den Erwerb eines Leistungsanspruchs anrechnungsfähig sind, und besteht für sie aufgrund der nach den Rechtsvorschriften einer Vertragspartei zurückgelegten anrechnungsfähigen Versicherungszeiten allein kein Leistungsanspruch, so rechnet der zuständige Träger dieser Vertragspartei die nach den Rechtsvorschriften beider Vertragsparteien anrechnungsfähigen Versicherungszeiten zusammen, soweit dies für den Erwerb des Leistungsanspruchs nach den von ihm anzuwendenden Rechtsvorschriften erforderlich ist und die Versicherungszeiten sich nicht überschneiden.
 
-## Artikel 12 <span id="abschnitt-87" />
+## Artikel 12 <span id="abschnitt-82" />
 
 - **(1)** Dieser Artikel gilt für die nach den Rechtsvorschriften von Quebec zu erbringenden Leistungen.
 - **(2)** Im Fall der Zusammenrechnung nach Artikel 11 verfährt der zuständige Träger von Quebec wie folgt:
@@ -566,7 +552,7 @@ generated_by: "pipeline/germany/convert.py"
 - **b)** die Höhe des festen Teils der Leistung wird im Verhältnis der Zeit, für die Beiträge nach den Rechtsvorschriften von Quebec entrichtet worden sind, zur beitragsfähigen Zeit (période cotisable), wie sie in diesen Rechtsvorschriften bestimmt ist, festgestellt.
 - **(4)** Nach dieser Vereinbarung hat eine Person Anspruch auf eine Leistung nur, wenn ihre beitragsfähige Zeit, wie sie in den Rechtsvorschriften von Quebec bestimmt ist, wenigstens der Mindestwartezeit entspricht, die für den Erwerb eines Leistungsanspruchs nach diesen Rechtsvorschriften erforderlich ist.
 
-## Artikel 13 <span id="abschnitt-88" />
+## Artikel 13 <span id="abschnitt-83" />
 
 - Für die Bundesrepublik Deutschland gilt folgendes:
 - **a)** Sind die Voraussetzungen für den Rentenanspruch nur unter Berücksichtigung des Artikels 11 erfüllt, so werden die hierin bezeichneten Versicherungszeiten dem Versicherungszweig zugeordnet, dessen Träger unter ausschließlicher Anwendung der Rechtsvorschriften der Bundesrepublik Deutschland für die Feststellung der Leistung zuständig ist. Ist danach der Träger der knappschaftlichen Rentenversicherung zuständiger Träger, so werden die nach den Rechtsvorschriften von Quebec zurückgelegten Versicherungszeiten in der knappschaftlichen Rentenversicherung nur dann berücksichtigt, wenn sie in einem bergbaulichen Betrieb unter Tage zurückgelegt sind.
@@ -582,49 +568,49 @@ generated_by: "pipeline/germany/convert.py"
   - hat, steht ein knappschaftlicher Betrieb in Quebec einem deutschen knappschaftlichen Betrieb gleich.
 - **h)** Hängt für einen selbständig erwerbstätigen Handwerker die Versicherungspflicht davon ab, ob eine Mindestzahl von Beiträgen entrichtet ist, so werden dafür auch die nach den Rechtsvorschriften von Quebec zurückgelegten Versicherungszeiten berücksichtigt.
 
-## Teil III Verschiedene Bestimmungen <span id="abschnitt-89" />
+## Teil III Verschiedene Bestimmungen <span id="abschnitt-84" />
 
-## Artikel 14 <span id="abschnitt-90" />
+## Artikel 14 <span id="abschnitt-85" />
 
 - **(1)** Die beiden Vertragsparteien oder die von ihnen bestimmten Behörden schließen eine Vereinbarung, die die Art und Weise der Durchführung dieser Vereinbarung einschließlich der Verwaltungsverfahren festlegt (Durchführungsvereinbarung).
 - **(2)** Die Verbindungsstellen der beiden Vertragsparteien werden in dieser Durchführungsvereinbarung bezeichnet.
 
-## Artikel 15 <span id="abschnitt-91" />
+## Artikel 15 <span id="abschnitt-86" />
 
 - **(1)** Die Behörden, die Träger und die Verbände von Trägern der Vertragsparteien leisten einander bei Durchführung dieser Vereinbarung und der Rechtsvorschriften der Vertragsparteien gegenseitig Hilfe entsprechend den Rechtsvorschriften, die sie anwenden. Die Hilfe mit Ausnahme der Barauslagen ist kostenlos.
 - **(2)** Die zuständigen Behörden der Vertragsparteien übermitteln einander alle Angaben über die Änderungen ihrer Rechtvorschriften, sofern diese Änderungen die Durchführung dieser Vereinbarung berühren.
 
-## Artikel 16 <span id="abschnitt-92" />
+## Artikel 16 <span id="abschnitt-87" />
 
 - **(1)** Für die Weitergabe von personenbezogenen Daten bei Anwendung dieser Vereinbarung gilt das Datenschutzrecht der Vertragspartei, deren Stelle die Daten weitergibt. Sofern nicht die Offenlegung nach den Rechtsvorschriften einer Vertragspartei erforderlich ist, sind diese Daten vertraulich und nur zur Durchführung dieser Vereinbarung und der Rechtsvorschriften, auf die sie sich bezieht, zu verwenden.
 - **(2)** Das Recht einer Person auf Einsichtnahme in Akten, die sie betreffende Daten enthalten, richtet sich nach den Rechtsvorschriften der Vertragspartei, bei der sich die Akten befinden.
 - **(3)** Im Sinne der Absätze 1 und 2 bezeichnet das Wort „Daten“ alle Angaben, die sich auf eine bestimmte natürliche oder juristische Person beziehen oder anhand deren die Identität einer solchen Person feststellbar ist.
 
-## Artikel 17 <span id="abschnitt-93" />
+## Artikel 17 <span id="abschnitt-88" />
 
 - Geldleistungen werden von einem Träger der einen Vertragspartei an eine Person, die sich im Hoheitsgebiet der anderen Vertragspartei gewöhnlich aufhält, ohne Einschaltung der Verbindungsstelle dieser Vertragspartei in der Währung der einen oder der anderen Vertragspartei ohne Abzug von Verwaltungs- oder sonstigen Kosten wirksam erbracht. Werden sie in der Währung der anderen Vertragspartei erbracht, so ist der am Tag der Übermittlung durch die Bank gültige Umrechnungskurs maßgebend.
 
-## Artikel 18 <span id="abschnitt-94" />
+## Artikel 18 <span id="abschnitt-89" />
 
 - **(1)** Ist nach den Rechtsvorschriften einer Vertragspartei die Ausstellung von Bescheinigungen oder Urkunden, die nach diesen Rechtsvorschriften vorzulegen sind, völlig oder teilweise von Verwaltungskosten befreit, so gilt diese Befreiung auch für Bescheinigungen oder Urkunden, die nach den Rechtsvorschriften der anderen Vertragspartei vorzulegen sind.
 - **(2)** Urkunden oder Schriftstücke, die bei Anwendung der Rechtsvorschriften der beiden Vertragsparteien vorzulegen sind, bedürfen keiner Legalisation durch die diplomatischen oder konsularischen Behörden oder anderen ähnlichen Förmlichkeit.
 
-## Artikel 19 <span id="abschnitt-95" />
+## Artikel 19 <span id="abschnitt-90" />
 
 - **(1)** Ein nach Inkrafttreten dieser Vereinbarung nach den Rechtsvorschriften einer Vertragspartei gestellter Leistungsantrag gilt als Antrag auf eine entsprechende Leistung nach den Rechtsvorschriften der anderen Vertragspartei. Soweit die Vereinbarung nichts anderes bestimmt, gilt der Tag des Eingangs des Antrags bei einer hierfür zugelassenen Stelle der ersten Vertragspartei als Tag des Eingangs beim zuständigen Träger der anderen Vertragspartei. Der Antragsteller kann jedoch verlangen, daß die Feststellung der nach den Rechtsvorschriften der anderen Vertragspartei erworbenen Ansprüche aufgeschoben wird.
 - **(2)** Ist ein Antrag auf eine Leistung nach den Rechtsvorschriften einer Vertragspartei bei einer Stelle der anderen Vertragspartei gestellt worden, die für die Annahme des Antrags auf eine entsprechende Leistung nach den für sie geltenden Rechtsvorschriften zugelassen ist, so gilt der Antrag als zum selben Zeitpunkt bei dem zuständigen Träger der ersten Vertragspartei gestellt. Dies gilt für sonstige Anträge sowie für Erklärungen und Rechtsbehelfe entsprechend.
 - **(3)** Die Anträge, Erklärungen und Rechtsbehelfe sind von der Stelle der einen Vertragspartei, bei der sie eingereicht worden sind, unverzüglich an die zuständige Stelle der anderen Vertragspartei weiterzuleiten.
 
-## Artikel 20 <span id="abschnitt-96" />
+## Artikel 20 <span id="abschnitt-91" />
 
 - **(1)** Die nach den Rechtsvorschriften einer Vertragspartei vorgesehenen ärztlichen Untersuchungen werden, soweit wie möglich, auf Antrag des zuständigen Trägers im Hoheitsgebiet der anderen Vertragspartei vom Träger des Ortes des vorübergehenden oder gewöhnlichen Aufenthalts des Antragstellers durchgeführt. Der Träger, der die ärztlichen Untersuchungen verlangt, erstattet dem Träger, der sie durchführt, die Kosten dieser Untersuchungen wie auch die hiermit verbundenen angemessenen Kosten der Unterbringung und Verpflegung sowie die angemessenen Fahrtkosten. Der ersuchende Träger erstattet der untersuchten Person die sonstigen Kosten gemäß den Rechtsvorschriften, die er anwendet.
 - **(2)** Die Anerkennung der nach Absatz 1 durchgeführten ärztlichen Untersuchungen darf nicht versagt werden, nur weil sie im Hoheitsgebiet der anderen Vertragspartei durchgeführt worden sind.
 
-## Artikel 21 <span id="abschnitt-97" />
+## Artikel 21 <span id="abschnitt-92" />
 
 - Die in Artikel 15 Absatz 1 genannten Stellen können bei Durchführung der Rechtsvorschriften der Vertragsparteien und dieser Vereinbarung in der Amtssprache jeder Vertragspartei unmittelbar miteinander und mit den beteiligten Personen und deren Vertretern verkehren. Entscheidungen eines Gerichts oder eines Trägers einer Vertragspartei können einer Person, die sich im Hoheitsgebiet der anderen Vertragspartei gewöhnlich oder vorübergehend aufhält, unmittelbar zugestellt werden.
 
-## Artikel 22 <span id="abschnitt-98" />
+## Artikel 22 <span id="abschnitt-93" />
 
 - **(1)** Streitigkeiten zwischen den beiden Vertragsparteien über die Auslegung oder Anwendung dieser Vereinbarung sollen, soweit möglich, durch die zuständigen Behörden beigelegt werden.
 - **(2)** Kann eine Streitigkeit auf diese Weise nicht beigelegt werden, so wird sie auf Verlangen einer Vertragspartei einem Schiedsgericht unterbreitet.
@@ -633,9 +619,9 @@ generated_by: "pipeline/germany/convert.py"
 - **(5)** Das Schiedsgericht entscheidet mit Stimmenmehrheit aufgrund der zwischen den Parteien bestehenden Verträge und des allgemeinen Völkerrechts. Seine Entscheidungen sind bindend.
 - **(6)** Jede Vertragspartei trägt die Kosten ihres Mitglieds sowie ihrer Vertretung in dem Verfahren vor dem Schiedsgericht; die Kosten des Obmanns sowie die sonstigen Kosten werden von den Vertragsparteien zu gleichen Teilen getragen. Das Schiedsgericht kann eine andere Kostenregelung treffen. Im übrigen regelt das Schiedsgericht sein Verfahren selbst.
 
-## Teil IV Übergangs- und Schlußbestimmungen <span id="abschnitt-99" />
+## Teil IV Übergangs- und Schlußbestimmungen <span id="abschnitt-94" />
 
-## Artikel 23 <span id="abschnitt-100" />
+## Artikel 23 <span id="abschnitt-95" />
 
 - **(1)** Diese Vereinbarung begründet keinen Anspruch auf Leistungen für die Zeit vor ihrem Inkrafttreten.
 - **(2)** Bei Anwendung dieser Vereinbarung werden auch die vor ihrem Inkrafttreten nach den Rechtsvorschriften der Vertragsparteien gegebenen erheblichen Tatsachen berücksichtigt.
@@ -644,19 +630,19 @@ generated_by: "pipeline/germany/convert.py"
 - **(5)** Der in Artikel 7 genannte Zeitraum von sechzig Monaten beginnt für eine Person, die bei Inkrafttreten dieser Vereinbarung bereits entsandt ist, mit diesem Zeitpunkt.
 - **(6)** Für eine in Artikel 9 Absatz 2 bezeichnete Person, die bei Inkrafttreten dieser Vereinbarung bereits beschäftigt ist, beginnt die Frist von sechs Monaten mit diesem Zeitpunkt.
 
-## Artikel 24 <span id="abschnitt-101" />
+## Artikel 24 <span id="abschnitt-96" />
 
 - Das Schlußprotokoll ist Bestandteil dieser Vereinbarung.
 
-## Artikel 25 <span id="abschnitt-102" />
+## Artikel 25 <span id="abschnitt-97" />
 
 - Diese Vereinbarung gilt auch für das Land Berlin, sofern nicht die Regierung der Bundesrepublik Deutschland gegenüber der Regierung von Quebec innerhalb von drei Monaten nach Inkrafttreten der Vereinbarung eine gegenteilige Erklärung abgibt.
 
-## Artikel 26 <span id="abschnitt-103" />
+## Artikel 26 <span id="abschnitt-98" />
 
 - Jede Vertragspartei notifiziert der anderen Vertragspartei, daß die innerstaatlichen Voraussetzungen für das Inkrafttreten dieser Vereinbarung erfüllt sind. Die Vereinbarung tritt zu dem Zeitpunkt in Kraft, den die Vertragsparteien vereinbart haben.
 
-## Artikel 27 <span id="abschnitt-104" />
+## Artikel 27 <span id="abschnitt-99" />
 
 - **(1)** Diese Vereinbarung wird auf unbestimmte Zeit geschlossen. Sie kann von einer Vertragspartei durch Notifikation an die andere Vertragspartei gekündigt werden. Die Vereinbarung tritt am 31. Dezember des auf die Notifikation folgenden Jahres außer Kraft.
 - **(2)** Tritt diese Vereinbarung infolge Kündigung außer Kraft, so gelten ihre Bestimmungen für die bis dahin erworbenen Leistungsansprüche weiter; zur Regelung der aufgrund der Vereinbarung erworbenen Anwartschaften werden Verhandlungen geführt.
@@ -667,9 +653,9 @@ generated_by: "pipeline/germany/convert.py"
 - Für die Regierung von Quebec<br/>Pour le Gouvernement du Québec
 - Michel Gratton
 
-## Schlußprotokoll <span id="abschnitt-105" />
+## Schlußprotokoll <span id="abschnitt-100" />
 
-## zur Vereinbarung zwischen der Regierung der Bundesrepublik Deutschland und der Regierung von Quebec über Soziale Sicherheit <span id="abschnitt-106" />
+## zur Vereinbarung zwischen der Regierung der Bundesrepublik Deutschland und der Regierung von Quebec über Soziale Sicherheit <span id="abschnitt-101" />
 
 - Bei der Unterzeichnung der Vereinbarung zwischen der Regierung der Bundesrepublik Deutschland und der Regierung von Quebec über Soziale Sicherheit haben die Bevollmächtigten der beiden Vertragsparteien folgendes vereinbart:
 - **1.** Zu Artikel 2 der Vereinbarung:
@@ -720,9 +706,9 @@ generated_by: "pipeline/germany/convert.py"
 - Für die Regierung von Quebec<br/>Pour le Gouvernement du Québec
 - Michel Gratton
 
-## Vereinbarung zur Durchführung der Vereinbarung zwischen der Regierung der Bundesrepublik Deutschland und der Regierung von Quebec über Soziale Sicherheit (Durchführungsvereinbarung) <span id="abschnitt-107" />
+## Vereinbarung zur Durchführung der Vereinbarung zwischen der Regierung der Bundesrepublik Deutschland und der Regierung von Quebec über Soziale Sicherheit (Durchführungsvereinbarung) <span id="abschnitt-102" />
 
-## Arrangement d'application de l'Entente en matière de sécurité sociale entre le Gouvernement de la République fédérale d'Allemagne et le Gouvernement du Québec <span id="abschnitt-108" />
+## Arrangement d'application de l'Entente en matière de sécurité sociale entre le Gouvernement de la République fédérale d'Allemagne et le Gouvernement du Québec <span id="abschnitt-103" />
 
 - Die Regierung der Bundesrepublik Deutschland
 - und
@@ -730,11 +716,11 @@ generated_by: "pipeline/germany/convert.py"
 - im Einklang mit Artikel 14 Absatz 1 der Vereinbarung vom 14. Mai 1987 zwischen der Regierung der Bundesrepublik Deutschland und der Regierung von Quebec über Soziale Sicherheit, im folgenden als „Vereinbarung“ bezeichnet -
 - haben folgendes vereinbart:
 
-## Artikel 1 <span id="abschnitt-109" />
+## Artikel 1 <span id="abschnitt-104" />
 
 - Die Ausdrücke, die in dieser Durchführungsvereinbarung verwendet werden, haben dieselbe Bedeutung wie in der Vereinbarung.
 
-## Artikel 2 <span id="abschnitt-110" />
+## Artikel 2 <span id="abschnitt-105" />
 
 - **(1)** Verbindungsstellen nach Artikel 14 Absatz 2 der Vereinbarung sind
 - **a)** in bezug auf die Bundesrepublik Deutschland
@@ -756,37 +742,37 @@ generated_by: "pipeline/germany/convert.py"
 - **c)** eine Person als kanadischer Staatsangehöriger, der den Rechtsvorschriften von Quebec unterliegt oder unterlegen hat, sich gewöhnlich außerhalb der Hoheitsgebiete der beiden Vertragsparteien aufhält.
 - **(3)** Die Zuständigkeit der deutschen Sonderanstalten bleibt unberührt.
 
-## Artikel 3 <span id="abschnitt-111" />
+## Artikel 3 <span id="abschnitt-106" />
 
 - Den Verbindungsstellen nach Artikel 2 Absatz 1 und den Sonderanstalten nach Artikel 2 Absatz 3 obliegt im Rahmen ihrer Zuständigkeit die allgemeine Aufklärung der in Betracht kommenden Personen über die Rechte und Pflichten nach der Vereinbarung.
 
-## Artikel 4 <span id="abschnitt-112" />
+## Artikel 4 <span id="abschnitt-107" />
 
 - Die Verbindungsstellen nach Artikel 2 Absatz 1 Buchstabe a und die Sonderanstalten nach Artikel 2 Absatz 3 auf seiten der Bundesrepublik Deutschland und die Verbindungsstelle und die zuständigen Träger auf seiten von Quebec schließen unter Beteiligung der zuständigen Behörden eine Verwaltungsvereinbarung (accord opérationnel), in der die Verwaltungsmaßnahmen, die zur Durchführung der Vereinbarung notwendig und zweckmäßig sind, festgelegt werden.
 
-## Artikel 5 <span id="abschnitt-113" />
+## Artikel 5 <span id="abschnitt-108" />
 
 - Die in Artikel 15 Absatz 1 der Vereinbarung genannten Stellen haben im Rahmen ihrer Zuständigkeit, soweit möglich, einander die Mitteilungen zu machen und die Unterlagen zur Verfügung zu stellen, die zur Erhaltung der Rechte und zur Erfüllung der Pflichten erforderlich sind, die sich für die Beteiligten aus den in Artikel 2 Absatz 1 der Vereinbarung genannten Rechtsvorschriften und der Vereinbarung ergeben. Die Mitteilungen und Unterlagen, die eine Person betreffen, sind dieser auf Antrag zu übermitteln.
 
-## Artikel 6 <span id="abschnitt-114" />
+## Artikel 6 <span id="abschnitt-109" />
 
 - **(1)** In den Fällen der Artikel 7, 9 Absätze 2 und 3 und des Artikels 10 der Vereinbarung erteilt die zuständige Stelle der Vertragspartei, deren Rechtsvorschriften anzuwenden sind, in bezug auf die in Betracht kommende Tätigkeit auf Antrag und nach Erhalt der diesbezüglichen Angaben eine Bescheinigung darüber, daß der Arbeitnehmer und der Arbeitgeber oder die selbständig erwerbstätige Person diesen Rechtsvorschriften unterstehen.
 - **(2)** Sind die Rechtsvorschriften der Bundesrepublik Deutschland anzuwenden, so stellt der Träger der Krankenversicherung, an den die Beiträge zur Rentenversicherung abgeführt werden. andernfalls die Bundesversicherungsanstalt für Angestellte, Berlin, diese Bescheinigung aus.
 - **(3)** Sind die Rechtsvorschriften von Quebec anzuwenden, so stellt die Verbindungsstelle die Bescheinigung aus.
 
-## Artikel 7 <span id="abschnitt-115" />
+## Artikel 7 <span id="abschnitt-110" />
 
 - Ein Antrag auf eine Leistung nach der Vereinbarung kann bei den zuständigen Trägern der beiden Vertragsparteien, einer in Artikel 2 Absatz 1 genannten Verbindungsstelle, einer in Artikel 2 Absatz 3 genannten Sonderanstalt oder bei jeder Stelle gestellt werden, die nach den Rechtsvorschriften der einen oder der anderen Vertragspartei zur Entgegennahme eines Leistungsantrags zugelassen ist.
 
-## Artikel 8 <span id="abschnitt-116" />
+## Artikel 8 <span id="abschnitt-111" />
 
 - Die Verbindungsstellen nach Artikel 2 Absatz 1 und die Sonderanstalten nach Artikel 2 Absatz 3 oder andere von den Vertragsparteien bezeichnete Stellen erstellen für jedes Kalenderjahr Statistiken über die in das Hoheitsgebiet der anderen Vertragspartei gezahlten Leistungen. Die Angaben erstrecken sich, soweit wie möglich, für jede Leistungsart auf die Zahl der Leistungsempfänger und den Gesamtbetrag der Leistungen. Die Statistiken werden ausgetauscht.
 
-## Artikel 9 <span id="abschnitt-117" />
+## Artikel 9 <span id="abschnitt-112" />
 
 - Diese Durchführungsvereinbarung gilt auch für das Land Berlin, sofern nicht die Regierung der Bundesrepublik Deutschland gegenüber der Regierung von Quebec innerhalb von drei Monaten nach Inkrafttreten der Durchführungsvereinbarung eine gegenteilige Erklärung abgibt.
 
-## Artikel 10 <span id="abschnitt-118" />
+## Artikel 10 <span id="abschnitt-113" />
 
 - Die beiden Regierungen notifizieren einander, daß die innerstaatlichen Voraussetzungen für das Inkrafttreten der Durchführungsvereinbarung erfüllt sind. Die Durchführungsvereinbarung tritt am selben Tag wie die Vereinbarung in Kraft und gilt für dieselbe Dauer.
 - Geschehen zu Quebec am 14. Mai 1987 in zwei Urschriften, jede in deutscher und französischer Sprache, wobei jeder Wortlaut gleichermaßen verbindlich ist.

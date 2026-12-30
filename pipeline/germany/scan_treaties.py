@@ -10,6 +10,7 @@ Which entries hold a treaty and where they begin and end is decided as in treati
 from __future__ import annotations
 
 import argparse
+import json
 import re
 import sys
 import time
@@ -21,9 +22,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "pipeline"))
 
+from common.law_model import flatten  # noqa: E402
 from germany import treaties  # noqa: E402
 from germany.fetch_treaties import RAW  # noqa: E402
 from germany.scan_pdf import KEPT, ScanReader, answers  # noqa: E402
+from germany.scan_texts import gaps  # noqa: E402
 from germany.treaties import FIRST_DIGITAL, OUT, entries, kind_of, pages  # noqa: E402
 
 MEDIA = "https://media.offenegesetze.de/bgbl2/"
@@ -90,12 +93,31 @@ def as_printed(x: dict, issue: list[dict]) -> list[dict]:
 
 def once(x: dict, issue: list[dict]) -> list[dict]:
     """The index has some entries twice. One is enough, if the title stands on that page only once."""
-    twins = [y for y in issue if y is not x and y["pdf_page"] == x["pdf_page"] and treaties.plain(y["title"]) == treaties.plain(x["title"])]
+    twins = [y for y in issue if y is not x and y["pdf_page"] == x["pdf_page"] and treaties.plain(y["title"])[:60] == treaties.plain(x["title"])[:60]]
     if not twins or not 0 < x["pdf_page"] <= pages(file_of(x)):
         return issue
     items = scan(file_of(x), x["pdf_page"], x["pdf_page"]).items
     at = treaties.find(items, x["title"])
     return issue if at is None or treaties.find(items, x["title"], at + 1) is not None else [y for y in issue if y not in twins]
+
+
+def places(reader: ScanReader) -> list[str]:
+    """What the page lists as uncertain."""
+    out = [f"PDF-Seite {n}: „{word}“ in „{around}“" for n, word, around in reader.doubts(reader.numbers)]
+    out += [f"PDF-Seite {x.leaf}: Reihenfolge der Wörter in „{x.text.strip()}“" for x in treaties.lines_apart(reader.items, treaties.plain(reader.raw()))[1]]
+    for top in getattr(reader, "tree", []):
+        texts = []
+
+        def walk(node) -> None:
+            texts.append(flatten(node.runs))
+            for c in node.children:
+                walk(c)
+        walk(top)
+        uneven = lambda t: t.count("„") - len(re.findall("[“”\"]", t))
+        if uneven(" ".join(texts)):  # a quotation can go over several paragraphs, but it ends in its article
+            out += [f"Anführungszeichen in „{' '.join(t.split())[:80]}“" for t in texts if uneven(t)]
+        out += [f"Trennung in „{m[0]}“" for t in texts for m in re.finditer(r"\w+[.,:;]-\s\w+", t)]
+    return out + [f"Nummerierung: nach „{a}“ folgt „{b}“" for a, b in gaps(getattr(reader, "tree", []))]
 
 
 def safe(job: tuple) -> tuple:
@@ -116,7 +138,7 @@ def safe(job: tuple) -> tuple:
             ident, body, facts, errors = treaties.convert(next(y for y in issue if y["id"] == ident), issue, scan=keep)
         if held:
             errors = errors + [n for n in held[0].notes if "imprint" in n]
-            facts["doubts"] = held[0].doubts(held[0].numbers)
+            facts["doubts"] = places(held[0])
         return ident, body, facts, errors
     except Exception as error:  # noqa: BLE001 - every entry that fails is reported
         return job[0]["id"], "", {}, [repr(error)[:300]]
@@ -135,6 +157,8 @@ def main() -> int:
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()
     _, issues = entries()
+    for x in (x for issue in issues.values() for x in issue if x["title"] == "Abschlußhinweis"):
+        x["title"] = "Hinweis"  # as it is printed
     wanted = [x for issue in issues.values() for x in issue if x["year"] < FIRST_DIGITAL and x["pdf_page"] and kind_of(x["title"])]
     wanted.sort(key=lambda x: (-x["year"], -x["number"], x["pdf_page"]))
     if args.list:
@@ -160,14 +184,25 @@ def main() -> int:
     with ProcessPoolExecutor(args.workers) as pool:
         results = list(pool.map(safe, [(x, issues[x["year"], x["number"]]) for x in wanted]))
     by_id = {x["id"]: x for x in wanted}
-    folder = RAW / "scan-samples"
+    folder = RAW / "scan-samples"  # what each run read, also where it failed
     folder.mkdir(exist_ok=True)
+    report = RAW / "scans-failed.json"
+    failed = json.loads(report.read_text(encoding="utf-8")) if report.exists() else {}
     good = 0
     for ident, body, facts, errors in results:
         good += not errors
+        failed.pop(ident, None)
+        if errors:
+            failed[ident] = errors
+        if not args.dry_run:
+            if errors:
+                (OUT / f"{ident}.md").unlink(missing_ok=True)
+            else:
+                treaties.write(by_id[ident], body, facts, {"recognised": True, "uncertain": facts["doubts"], "generated_by": "pipeline/germany/scan_treaties.py"})
         (folder / f"{ident}.md").write_text(body, encoding="utf-8")
         print("FAIL" if errors else "ok", ident, by_id[ident]["title"][:80], "|", len(body), "doubts", len(facts.get("doubts", [])), "pictures", facts.get("pictures"),
               "alone", facts.get("alone"), facts.get("foreign"), "|", "; ".join(errors)[:260])
+    report.write_text(json.dumps(failed, ensure_ascii=False, indent=1), encoding="utf-8")
     print(good, "of", len(results), "passed")
     return 0
 

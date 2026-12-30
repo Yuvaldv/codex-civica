@@ -17,7 +17,7 @@ generated_by: "pipeline/germany/convert.py"
 ---
 # Bekanntmachung zu § 4 des Warenzeichengesetzes
 
-- Bekanntmachung zu § 4 des Warenzeichengesetzes
+- Bekanntmachung<br/>zu § 4 des Warenzeichengesetzes
 - <b>Vom 2. Juni 1986</b>
 - Auf Grund des § 4 Abs. 2 Nr. 3 des Warenzeichengesetzes in der Fassung der Bekanntmachung vom 2. Januar 1968 (BGBl. I S. 1, 29) wird bekanntgemacht, daß das in der Anlage zu der Bekanntmachung vom 7. Mai 1974 (BGBl. I S. 1066) <sup>-</sup>– ergänzt durch die Bekanntmachung vom 21. Juli 1975 (BGBl. I S. 1946) <sup>-</sup>– aufgeführte gemeinsame Prüfzeichen für Gegenstände aus Edelmetallen nunmehr auch in Irland und der Portugiesischen Republik
 - eingeführt ist.

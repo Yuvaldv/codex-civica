@@ -66,7 +66,7 @@ generated_by: "pipeline/germany/convert.py"
 - in der Erwägung, daß es wünschenswert ist, den oben aufgeführten Erfordernissen durch eine kombinierte Zolltarif- und Statistiknomenklatur zu entsprechen, die sich zur Verwendung durch die am internationalen Handel Beteiligten eignet,
 - in der Erwägung, daß es wichtig ist, die Anpassung des Harmonisierten Systems an die Entwicklung der Technik und der Strukturen des internationalen Handels sicherzustellen,
 - unter Berücksichtigung der Arbeiten, die der vom Rat für die Zusammenarbeit auf dem Gebiete des Zollwesens eingesetzte Ausschuß für das Harmonisierte System auf diesem Gebiet geleistet hat,
-- in der Erwägung, daß - obwohl sich das vorgenannte Abkommen über das Zolltarifschema als ein wirksames Instrument erwiesen hat, um einige dieser Ziele zu erreichen- der Abschluß eines neuen internationalen Übereinkommens der geeignetste Weg ist, um das angestrebte Ergebnis zu verwirklichen -<b> -</b>
+- in der Erwägung, daß - obwohl sich das vorgenannte Abkommen über das Zolltarifschema als ein wirksames Instrument erwiesen hat, um einige dieser Ziele zu erreichen- der Abschluß eines neuen internationalen Übereinkommens der geeignetste Weg ist, um das angestrebte Ergebnis zu verwirklichen - -
 - haben folgendes vereinbart:
 
 ## Artikel 1 Begriffsbestimmungen <span id="abschnitt-11" />
@@ -95,7 +95,7 @@ generated_by: "pipeline/germany/convert.py"
   - **1.** alle Positionen und Unterpositionen des Harmonisierten Systems sowie die dazugehörigen Codenummern zu verwenden, ohne etwas hinzuzufügen oder zu ändern;
   - **2.** die Allgemeinen Vorschriften für die Auslegung des Harmonisierten Systems sowie alle Anmerkungen zu den Abschnitten, Kapiteln und Unterpositionen anzuwenden und die Tragweite der Abschnitte, Kapitel, Positionen oder Unterpositionen des Harmonisierten Systems nicht zu verändern;
   - **3.** die Nummernfolge des Harmonisierten Systems einzuhalten;
-- **b)** macht jede Vertragspartei auch ihre Einfuhr- und Ausfuhrhandelsstatistiken öffentlich zugänglich, und zwar entweder auf der Grundlage des sechsstelligen Codes des Harmonisierten Systems oder <b>-</b> nach Wahl der Vertragspartei <b>-</b>– weiter aufgegliedert, sofern eine solche Bekanntgabe nicht ausnahmsweise ausgeschlossen ist, z. B. zur Wahrung von Geschäftsgeheimnissen oder aus Gründen der nationalen Sicherheit;
+- **b)** macht jede Vertragspartei auch ihre Einfuhr- und Ausfuhrhandelsstatistiken öffentlich zugänglich, und zwar entweder auf der Grundlage des sechsstelligen Codes des Harmonisierten Systems oder - nach Wahl der Vertragspartei -– weiter aufgegliedert, sofern eine solche Bekanntgabe nicht ausnahmsweise ausgeschlossen ist, z. B. zur Wahrung von Geschäftsgeheimnissen oder aus Gründen der nationalen Sicherheit;
 - **c)** begründet dieser Artikel keine Verpflichtung für eine Vertragspartei, die Unterpositionen des Harmonisierten Systems in ihrer Zolltarifnomenklatur zu verwenden, sofern sie den Verpflichtungen nach Buchstabe a Nummern 1, 2 und 3 in einer kombinierten Zolltarif- und Statistiknomenklatur nachkommt.
 - **(2)** Bei der Erfüllung der in Absatz 1 Buchstabe a genannten Verpflichtungen kann jede Vertragspartei die textlichen Anpassungen vornehmen, die erforderlich sind, um dem Harmonisierten System im innerstaatlichen Recht Wirksamkeit zu verleihen.
 - **(3)** Dieser Artikel hindert eine Vertragspartei nicht daran, in ihre Zolltarifnomenklatur oder ihre Statistiknomenklaturen über das Harmonisierte System hinausgehende Unterteilungen für die Einreihung der Waren vorzusehen, sofern diese Unterteilungen im Anschluß an die sechsstellige Codenummer, die im Anhang zu diesem Übereinkommen aufgeführt ist, hinzugefügt und codiert werden.
@@ -662,11 +662,6 @@ generated_by: "pipeline/germany/convert.py"
 |  |  | – andere, nur warmgewalzt: |
 |  | 7211.21 | – – auf vier Flächen oder in geschlossenen Kalibern gewalzt, mit einer Breite von mehr als 150 mm und einer Dicke von 4 mm oder mehr, nicht in Rollen (Coils), ohne Oberflächenmuster |
 |  | 7211.22 | – – andere, mit einer Dicke von 4,75 mm oder mehr |
-
-- Nr. 38 ·Tag der Ausgabe: Bonn, den 19. Dezember 1986<b> 1091</b>
-
-| Position | Unterposition | Warenbezeichnung |
-| --- | --- | --- |
 |  | 7211.29 | – – andere |
 |  | 7211.30 | – nur kaltgewalzt, mit einer Dicke von weniger als 3 mm und einer Mindeststreckgrenze von 275 MPa oder mit einer Dicke von 3 mm oder mehr und einer Mindestreckgrenze von 355 MPa |
 |  |  | – andere, nur kaltgewalzt: |
