@@ -261,5 +261,31 @@ class Index(unittest.TestCase):
             self.assertEqual([x["pdf_page"] for x in found], [-52, 2, -2530])
 
 
+class Names(unittest.TestCase):
+    def reader(self, *parts):
+        from types import SimpleNamespace
+        from germany.gazette_pdf import Line, Reader
+        from common.law_model import Run
+        reader = Reader.__new__(Reader)
+        reader.items, reader.zones, reader.dropped, reader.lists, reader.alone = [], {}, [], [], 0
+        reader.foreign = __import__("collections").Counter()
+        for n, (lang, text) in enumerate(parts, 1):
+            line = Line([SimpleNamespace()], 0, 0, 0, 9, False, n, runs=[Run(text)])
+            line.leaf = n
+            reader.items.append(line)
+            reader.zones[n] = (lang, len(text.split()))
+        reader.only_german()
+        return reader
+
+    def test_a_list_of_names_belongs_to_the_wording_before_it(self):
+        names = "Acebutolol Bisoprolol Carvedilol Metoprolol " * 20
+        words = "word " * 80
+        found = self.reader(("Englisch", words), ("andere Sprache", names), ("Deutsch", words), ("andere Sprache", names))
+        self.assertEqual([x.leaf for x in found.items], [3, 4])
+        self.assertEqual(found.lists, [])
+        lost = self.reader(("Deutsch", words), ("Englisch", words), ("andere Sprache", names))
+        self.assertEqual(lost.lists, [3])
+
+
 if __name__ == "__main__":
     unittest.main()

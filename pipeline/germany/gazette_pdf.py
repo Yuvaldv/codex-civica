@@ -513,23 +513,32 @@ class Reader:
             return
         # A list of names or substances is no language: only what stands beside the German wording throughout is another version.
         lists = {x for x in ("andere Sprache", "andere Schrift") if total[x] < 0.25 * total["Deutsch"]}
-        kept, left_out, german = [], Counter(), set()
+        text_of = lambda item: item.text if isinstance(item, Line) else flatten([r for row in item.rows for c in row for r in c])
+        langs = [self.zones[item.page][0] if isinstance(item, Line) else language(text_of(item))[0] for item in self.items]
         unnamed: dict[int, list[str]] = {}
-        for item in self.items:
-            lang = self.zones[item.page][0] if isinstance(item, Line) else language(flatten([r for row in item.rows for c in row for r in c]))[0]
+        for item, lang in zip(self.items, langs):
+            if lang == "andere Sprache":
+                unnamed.setdefault(item.leaf, []).extend(re.findall(r"[^\W\d_]+", text_of(item)))
+        # Every language has many short words ("i", "na", "az"); a list of substances or animals has few.
+        names = {leaf for leaf, words in unnamed.items() if len(words) >= 60 and sum(len(w) <= 4 and w.islower() for w in words) < 0.15 * len(words)}
+        # Where the versions stand one after the other, a list of names belongs to the wording before it.
+        in_turn = any(others.get(x, 0) > 0.25 * total["Deutsch"] for x in ("Englisch", "Französisch"))
+        kept, left_out, german, before, self.lists = [], Counter(), set(), None, []
+        for item, lang in zip(self.items, langs):
             german |= {item.leaf} if lang == "Deutsch" else set()
-            if lang in (None, "Deutsch") or lang in lists:
+            before = lang if lang not in (None, "andere Sprache", "andere Schrift") else before
+            if lang in (None, "Deutsch") or lang in lists or in_turn and lang == "andere Sprache" and item.leaf in names and before == "Deutsch":
                 kept.append(item)
             else:
-                text = item.text if isinstance(item, Line) else flatten([r for row in item.rows for c in row for r in c])
+                text = text_of(item)
                 self.dropped.append(text)
                 self.foreign[lang] += len(text.split())
-                if lang == "andere Sprache":
-                    unnamed.setdefault(item.leaf, []).extend(re.findall(r"[^\W\d_]+", text))
                 left_out[item.leaf] += len(text.split())
+                if lang == "andere Sprache" and item.leaf in names and item.leaf not in self.lists:
+                    self.lists.append(item.leaf)
         self.items = kept
-        # Every language has many short words ("i", "na", "az"); a list of substances or animals has few.
-        self.lists = [leaf for leaf, words in unnamed.items() if len(words) >= 60 and sum(len(w) <= 4 and w.islower() for w in words) < 0.15 * len(words)]
+        if any(item.leaf in names and item.leaf not in self.lists for item in kept):
+            self.lists = []  # the German list is there; the others are those of the other languages
         self.alone = sum(n for leaf, n in left_out.items() if not german & {leaf - 1, leaf, leaf + 1})
 
     def nodes(self) -> list[Node]:
