@@ -23,7 +23,7 @@ sys.path.insert(0, str(ROOT / "pipeline"))
 from common.law_markdown import render_body  # noqa: E402
 from common.law_model import Law, Source  # noqa: E402
 from germany import check  # noqa: E402
-from germany.gazette_pdf import wrap  # noqa: E402
+from germany.gazette_pdf import Line, wrap  # noqa: E402
 from germany.gazette_texts import fill, squeeze, start  # noqa: E402
 from germany.orders import letters  # noqa: E402
 from germany.scan_pdf import ScanReader  # noqa: E402
@@ -32,6 +32,7 @@ from germany.treaties import _text, lines_apart, order, plain  # noqa: E402
 RAW = ROOT / "data/raw/germany/scans"
 MEDIA = "https://media.offenegesetze.de/"
 ONE, TWO = "Bundesgesetzblatt Teil I", "Bundesgesetzblatt Teil II"
+BY, BAVARIAN = "https://www.verkuendung-bayern.de/files/gvbl/", "Bayerisches Gesetz- und Verordnungsblatt"  # 1946: German beside English
 # id: (file, first page, last page, the first words, the first words of what follows, Fundstelle, name)
 TEXTS = {
     "laws/eheanerkg": ("bgbl1/1950/bgbl1_1950_27.pdf", 8, 8, "Gesetz über die Anerkennung", None, "BGBl. 1950 Nr. 27, S. 226", "Bundesgesetzblatt"),
@@ -45,15 +46,30 @@ TEXTS = {
     "notices/bkorgerl1994bek": ("bgbl1/1994/bgbl1_1994_87.pdf", 59, 59, "Bekanntmachung des Organisationserlasses", None, "BGBl. 1994 I Nr. 87, S. 3667", ONE),
     "notices/bkorgerl1995-05bek": ("bgbl1/1995/bgbl1_1995_31.pdf", 24, 24, "Bekanntmachung des Organisationserlasses", None, "BGBl. 1995 I Nr. 31, S. 840", ONE),
     "notices/wbgart13inkrbek": ("bgbl1/2010/bgbl1_2010_18.pdf", 70, 70, "Bekanntmachung über das Inkrafttreten", "Hinweis auf Rechtsvorschriften", "BGBl. 2010 I Nr. 18, S. 534", ONE),
+    "laws/g21_by": (BY + "1946/11/gvbl-1946-11.pdf", 4, 6, "Gesetz Nr. 21", "Gesetz Nr. 22", "GVBl. 1946 Nr. 11, S. 180", BAVARIAN),
+    "laws/nsahndg_by": (BY + "1946/11/gvbl-1946-11.pdf", 6, 7, "Gesetz Nr. 22", "Verordnung Nr. 50", "GVBl. 1946 Nr. 11, S. 182", BAVARIAN),
+    "laws/nsunrg_by_2": (BY + "1947/07/gvbl-1947-07.pdf", 5, 6, "Zweites Gesetz zur Wiedergutmachung", "Verordnung Nr. 113", "GVBl. 1947 Nr. 7, S. 81", BAVARIAN),
+    "regulations/famnamv_by_3": (BY + "1948/03/gvbl-1948-03.pdf", 3, 4, "Dritte Verordnung zum Gesetz", "Verordnung Nr. 144", "GVBl. 1948 Nr. 3, S. 15", BAVARIAN),
     "notices/reggerkl_einigvtr": ("bgbl2/1990/bgbl2_1990_35.pdf", 353, 354, "Gemeinsame Erklärung der Regierungen", None, "BGBl. 1990 II Nr. 35, S. 1237", TWO),
 }
+
+# Signs that may be specks on the paper, found by looking at the pages: (page of the PDF, sign, where it stands). They stay in the text.
+SPECKS = {
+    "laws/g21_by": [(4, ".", "geleistet wurde. sind nicht strafbar"), (4, ",", "die 1, Verordnung zur Durchführung"), (5, "..", "erfolgt durch Beschluß..")],
+    "laws/nsahndg_by": [(7, ",", "unter den Voraus-,setzungen des Art. 1"), (7, "Staatsanwalt schaft", "auf Antrag der Staatsanwalt schaft")],
+    "laws/nsunrg_by_2": [(5, "-", "seinen Sitz - hatte")],
+}
+
+
+def address(file: str) -> str:
+    return file if file.startswith("https://") else MEDIA + file
 
 
 def download(file: str) -> Path:
     path = RAW / file.rsplit("/", 1)[1]
     if not path.exists():
         RAW.mkdir(parents=True, exist_ok=True)
-        with urllib.request.urlopen(urllib.request.Request(MEDIA + file, headers={"User-Agent": "Mozilla/5.0"}), timeout=300) as answer:
+        with urllib.request.urlopen(urllib.request.Request(address(file), headers={"User-Agent": "Mozilla/5.0"}), timeout=300) as answer:
             data = answer.read()
         if not data.startswith(b"%PDF"):
             raise RuntimeError(f"{file} is no PDF")
@@ -76,6 +92,20 @@ def gaps(nodes: list) -> list[tuple[str, str]]:
     return out
 
 
+def even(items: list) -> None:
+    """The Bavarian gazette of the first years after the war is printed unevenly: ink that looks bold is no heading. Its title is one."""
+    title = next((k for k, x in enumerate(items[:9]) if isinstance(x, Line) and re.match(r"Vom \d", x.text.strip())), -1)
+    for k, x in enumerate(items):
+        if not isinstance(x, Line):
+            continue
+        if k <= title:
+            x.bold = x.centre = True
+        elif not x.centre or x.x1 - x.x0 > 170:  # a column is about 200 wide
+            x.bold = x.centre = False
+            for run in x.runs:
+                run.kind = "text" if run.kind == "b" else run.kind
+
+
 def convert(ident: str) -> tuple[str, list[str], ScanReader, list]:
     file, first, last, begin, end, *_ = TEXTS[ident]
     numbers = list(range(first, last + 1))
@@ -96,11 +126,13 @@ def convert(ident: str) -> tuple[str, list[str], ScanReader, list]:
     across = [(x.leaf, x.text.strip()[:60], "Reihenfolge der Wörter") for x in lines_apart(reader.items, plain(reader.raw()))[1]]
     reader.only_german()
     reader.same_signs()
-    doubts = reader.doubts(numbers) + across
+    doubts = reader.doubts(numbers) + across + SPECKS.get(ident, [])
     reader.dropped = []
     before = letters("".join(map(_text, reader.items)))
     doubts += reader.tariff(download(file))
     dashes = lambda count: Counter({k: n for k, n in count.items() if k not in "–—·•"})  # tariff() counts them itself
+    if TEXTS[ident][6] == BAVARIAN:
+        even(reader.items)
     nodes = wrap(reader.nodes())
     doubts += [(0, b, f"nach „{a}“ folgt „{b}“") for a, b in gaps(nodes)]
     law = Law(ident, "germany", "de", "", "as_enacted", Source("", "", "", "", "", ""), body=nodes)
@@ -147,7 +179,7 @@ def main() -> int:
         if errors:
             bad += 1
         elif not args.dry_run:
-            fill((*ident.split("/"), *[None] * 5, cited, name, f"{MEDIA}{file}#page={first}"), body)
+            fill((*ident.split("/"), *[None] * 5, cited, name, f"{address(file)}#page={first}"), body)
             mark(ident, [(n - first, w, a) for n, w, a in doubts], int(cited.rsplit(" ", 1)[1]))
     print(f"{len(todo) - bad} of {len(todo)} passed")
     return 1 if bad else 0

@@ -5,8 +5,12 @@ abbreviations: ["NSAhndG BY"]
 kind: "Gesetz"
 publication_date: "1946-05-31"
 published_in: ["GVBl BY 1946, 182", "BayBS III 151"]
-missing_text: true
-text_version: "consolidated"
+text_version: "as_enacted"
+wording_from: "GVBl. 1946 Nr. 11, S. 182"
+wording_source_name: "Bayerisches Gesetz- und Verordnungsblatt"
+wording_source_url: "https://www.verkuendung-bayern.de/files/gvbl/1946/11/gvbl-1946-11.pdf#page=6"
+recognised: true
+uncertain: ["S. 182: Reihenfolge der Wörter in „Verbrechen und Vergehen, insbesondere Ver-“", "S. 183: „,“ in „unter den Voraus-,setzungen des Art. 1“", "S. 183: „Staatsanwalt schaft“ in „auf Antrag der Staatsanwalt schaft“"]
 source_name: "Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz)"
 source_url: "https://www.gesetze-im-internet.de/nsahndg_by/"
 source_retrieved_at: "2026-12-29"
@@ -14,32 +18,49 @@ generated_by: "pipeline/germany/convert.py"
 ---
 # Gesetz Nr. 22 zur Ahndung nationalsozialistischer Straftaten
 
-**Der Text fehlt hier noch.**
+## Gesetz Nr. 22 <span id="abschnitt-1" />
 
-## Was fehlt <span id="was-fehlt" />
+## zur Ahndung nationalsozialistischer Straf- <span id="abschnitt-2" />
 
-- Der gesamte Wortlaut. Bekannt sind nur der Titel und die Angaben oben auf dieser Seite. Fundstelle: GVBl BY 1946, 182; BayBS III 151.
+## taten. <span id="abschnitt-3" />
 
-## Warum er fehlt <span id="warum-er-fehlt" />
+## Vom 31. Mai 1946. <span id="abschnitt-4" />
 
-- Unsere Quelle, Gesetze im Internet, enthält nur die Überschrift. Einen Grund nennt sie nicht.
-- Das Original haben wir als gescannte Seiten gefunden. Ihr Text ist hier noch nicht übernommen.
+## Art. 1 <span id="abschnitt-5" />
 
-## Was Sie tun können <span id="was-sie-tun-koennen" />
+- Verbrechen und Vergehen, insbesondere Verbrechen und Vergehen, die mit Gewalttaten und Verfolgungen aus politischen, rassischen oder religionsfeindlichen Gründen verbunden sind und die während der nationalsozialistischen Gewaltherrschaft aus politischen, rassischen oder religionsfeindlichen Gründen nicht bestraft wurden, sind zu verfolgen, wenn Grundsätze der Gerechtigkeit, insbesondere die Gleichheit aller vor dem Gesetz, die nachträgliche Sühne verlangen.
 
-- **Das Original lesen.** [Bayerisches Gesetz- und Verordnungsblatt Nr. 11/1946, S. 182](https://www.verkuendung-bayern.de/files/gvbl/1946/11/gvbl-1946-11.pdf#page=6). Spätere Änderungen sind darin nicht enthalten.
-- **Beim Land nachfragen.** Der Text wurde in einem Gesetzblatt des Landes veröffentlicht. Nennen Sie die Fundstelle „GVBl BY 1946, 182“: [Bayerische Staatskanzlei](https://www.verkuendung-bayern.de/service/impressum/), Postfach 220011, 80535 München; Telefon +49 89 2165-0, E-Mail [BAYERN.RECHT@stk.bayern.de](mailto:BAYERN.RECHT@stk.bayern.de).
-- **Beim Bundesamt für Justiz nachfragen.** Es gibt Gesetze im Internet mit heraus. Nennen Sie die Fundstelle „GVBl BY 1946, 182“: [Bundesamt für Justiz](https://www.bundesjustizamt.de/DE/ServiceGSB/Impressum/Impressum_node.html), Adenauerallee 99–103, 53113 Bonn; Telefon +49 228 99 410-40, E-Mail [poststelle@bfj.bund.de](mailto:poststelle@bfj.bund.de), [Kontaktformular](https://www.bundesjustizamt.de/DE/DasBfJ/Kontakt/Kontakt_node.html).
-- **In einer Bibliothek suchen.** Die Deutsche Nationalbibliothek sammelt, was seit 1913 in Deutschland veröffentlicht wird: [Deutsche Nationalbibliothek](https://www.dnb.de/DE/Service/Impressum/impressum_node.html), Adickesallee 1, 60322 Frankfurt am Main; Telefon +49 69 1525-0, E-Mail [postfach@dnb.de](mailto:postfach@dnb.de). Auch juristische Bibliotheken haben alte Gesetzblätter.
-- **Bevor Sie sich auf den Text stützen:** Lassen Sie sich anwaltlich beraten. Ob er heute gilt, haben wir nicht geprüft.
-- **Sie haben den Text gefunden?** Schicken Sie ihn uns: [contact@justsocial.io](mailto:contact@justsocial.io). Wir prüfen ihn und ergänzen diese Seite.
+## Art. 2 <span id="abschnitt-6" />
 
-## Amtliche Quellen <span id="amtliche-quellen" />
+- **1.** Die Verfolgung wird nicht dadurch gehindert, daß die Tat zu irgendeiner Zeit durch ein Gesetz, eine Verordnung, einen Erlaß oder einen Befehl der nationalsozialistischen Regierung oder eines ihrer Machthaber für straffrei oder nach ihrer Begehung für rechtens erklärt worden ist oder auf Grund behördlicher Anordnung die Einleitung eines Strafverfahrens unterblieb oder ein eingeleitetes Verfahren niedergeschlagen oder aus anderen Gründen nicht durchgeführt wurde.
+- **2.** Die Tatsache, daß jemand auf Befehl seiner Regierung oder seines Vorgesetzten gehandelt hat, befreit ihn auch nach diesem Gesetz nicht von der Verantwortlichkeit für eine Straftat; sie kann aber als strafmildernd berücksichtigt werden.
+- **3.** Bei einer Strafverfolgung, einer Strafverhandlung oder einer Strafvollstreckung wegen einer der vorbezeichneten Straftaten stehen dem Angeklagten die Rechtsvorteile der Verjährung bezüglich der Zeitspanne vom 30. Januar 1933 bis zum 1. Juli 1945 nicht zu. Für diese Zeitspanne ist die Verjährung als gehemmt anzusehen. Ebensowenig stehen eine von der nationalsozialistischen Gewaltherrschaft gewährte Immunität, Begnadigung oder Amnestie der Strafverfolgung, Strafverhandlung oder späteren Vollstreckung einer ganz oder teilweise verbüßten Strafe im Wege.
 
-- [Bayerisches Gesetz- und Verordnungsblatt Nr. 11/1946, S. 182](https://www.verkuendung-bayern.de/files/gvbl/1946/11/gvbl-1946-11.pdf#page=6) (PDF)
-- [Eintrag bei Gesetze im Internet](https://www.gesetze-im-internet.de/nsahndg_by/)
+## Art. 3 <span id="abschnitt-7" />
 
-<small>Die Kontaktdaten stehen so auf den Seiten der genannten Stellen, abgerufen am 30. Dezember 2026.</small>
+- Bis zum Ablauf von 12 Monaten seit dem Inkrafttreten dieses Gesetzes ist unter den Voraus-,setzungen des Art. 1 auf Antrag der Staatsanwalt schaft ein Verfahren zuungunsten des Täters wieder aufzunehmen, wenn aus politischen, rassischen oder religionsfeindlichen Gründen zu Unrecht die Eröffnung des Hauptverfahrens abgelehnt, die Hauptverhandlung nicht angeordnet oder der Täter außer Verfolgung gesetzt wurde.
+
+## Art. 4 <span id="abschnitt-8" />
+
+- **1.** Für die Entscheidung nach Art. 3 ist das Gericht zuständig, bei dem die Sache im ersten Rechtszuge anhängig war, oder das Gericht gleicher Zuständigkeit des Begehungsortes oder des Aufenthalts- oder Verwahrungsortes des Täters. An die Stelle der Wehrmachts-, Sonder- und Ausnahmegerichte tritt das nach der Strafrechtspflegeordnung 1946 zuständige ordentliche Gericht.
+- **2.** Gegen den Beschluß ist die sofortige Beschwerde an das Oberlandesgericht zulässig.
+
+## Art. 5 <span id="abschnitt-9" />
+
+- Die Staatsanwaltschaft wird nur tätig, wenn ein öffentliches Interesse besteht. Auf Antrag des Verletzten kann auch das zuständige Gericht die Einleitung eines Verfahrens beschließen.
+
+## Art. 6 <span id="abschnitt-10" />
+
+- Privatklage, Nebenklage und ein Verfahren gemäß Par. 172 STPO finden nicht statt.
+
+## Art. 7 <span id="abschnitt-11" />
+
+- Die Ausführungsbestimmungen erläßt der Minister der Justiz.
+
+## Art. 8 <span id="abschnitt-12" />
+
+- Das Gesetz tritt am 15. Juni 1946 in Kraft.
+- München, den 31. Mai 1946.<br/>Dr. Wilhelm Hoegner, Bayerischer Ministerpräsident.
 
 ## Hinweise der Quelle <span id="hinweise-der-quelle" />
 

@@ -37,7 +37,8 @@ ROOT = Path(__file__).resolve().parents[2]
 KEPT = ROOT / "data/ocr/germany"  # on the branch ocr-germany
 PAGES = 65_000  # what the user has agreed to: $97.50
 IMPRINT = re.compile(r"Herausgeber\s?:|Herausgegeben vom Bundesminister|Das Bundesgesetzblatt erscheint")
-HEAD = re.compile(r"(?:\d+\s*)?Bundesgesetzblatt,?\s*Jahrgang\s*\d{4}(?:,?\s*Teil\s*II?)?(?:\s*Nr\. ?\d+.*)?(?:\s*\d+)?$|(?:\d+\s*)?Nr\. ?\d+[\s_—–-]*Tag der Ausgabe.*|\d{1,4}$|Bundesgesetzblatt$|Teil II?$")
+HEAD = re.compile(r"(?:\d+\s*)?Bundesgesetzblatt,?\s*Jahrgang\s*\d{4}(?:,?\s*Teil\s*II?)?(?:\s*Nr\. ?\d+.*)?(?:\s*\d+)?$|(?:\d+\s*)?Nr\. ?\d+[\s_—–-]*Tag der Ausgabe.*|\d{1,4}$|Bundesgesetzblatt$|Teil II?$"
+                  r"|(?:\d+\s*)?Bayerisches Gesetz- und Verordnungsblatt Nr\. ?\d+/\d{4}(?:\s*\d+)?$")
 
 
 BUDGET = Budget(KEPT / "pages-used.txt", PAGES)  # safe for threads, not for two processes at once
