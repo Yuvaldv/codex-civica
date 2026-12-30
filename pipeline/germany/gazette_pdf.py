@@ -141,6 +141,22 @@ def _within(char, box) -> bool:
     return box[0] <= x < box[2] and box[1] <= y < box[3]
 
 
+def printed_twice(chars: list) -> set[int]:
+    """Letters that stand on themselves, a hair's breadth away: that is how some PDFs print bold ("BBuunnddeess")."""
+    seen, again = {}, set()
+    for c in chars:
+        if c["text"].isspace() or not c.get("upright", True):
+            continue
+        key = c["text"], c["fontname"], round(c["size"], 1)
+        near = [(i, k) for i in range(-1, 2) for k in range(-1, 2)]
+        x, y = int(c["x0"] // 2), int(c["top"] // 2)
+        if any(abs(c["x0"] - a) < 1.2 and abs(c["top"] - b) < 1.8 for i, k in near for a, b in seen.get((key, x + i, y + k), [])):
+            again.add(id(c))
+        else:
+            seen.setdefault((key, x, y), []).append((c["x0"], c["top"]))
+    return again if len(again) > 5 else set()
+
+
 def _lines(chars: list, number: int) -> list[Line]:
     out, row = [], []
     words = {}  # in a scan the words are known: each stays whole, and two that stand one above the other are not in one line
@@ -288,6 +304,9 @@ LANGUAGES = {
 KNOWN = {lang: frozenset(words) for lang, words in LANGUAGES.items()}
 
 
+GERMAN = frozenset("bekanntmachung bekanntmachungen bgbl vom diese dieser januar februar märz april mai juni juli oktober dezember".split())
+
+
 def language(text: str) -> tuple[str | None, int]:
     """The language of a stretch of text and its number of words; None if that is not certain."""
     if len(re.findall(r"[\u0370-\u1fff\u3040-\u9fff\uac00-\ud7af]", text)) > 0.5 * max(len(text.replace(" ", "")), 1):  # a German line can name a few words in another script
@@ -295,10 +314,16 @@ def language(text: str) -> tuple[str | None, int]:
     words = re.findall(r"[^\W\d_]+", text.lower())
     if len(words) < 12:
         return None, len(words)
+    # Armenian in a scan that is read as Latin letters: "pwnwpwghutph". No language here has so many words without a vowel.
+    long = [w for w in re.findall(r"\b[^\W\d_]{4,}\b", text) if w.islower()]
+    if len(long) >= 6 and sum(not re.search("[aeiouyäöüáàâãåæèéêëìíîïòóôõøùúûýąęėįųūīāēōœ]", w) for w in long) > 0.15 * len(long) and not re.search(r"[\u0370-\u1fff]", text):
+        return "andere Schrift", len(words)
     share = {lang: sum(w in known for w in words) / len(words) for lang, known in KNOWN.items()}
     best = max(share, key=share.get)
     if share[best] < 0.12:
-        return ("andere Sprache" if len(words) > 40 and share["Deutsch"] < 0.05 else None), len(words)
+        # "Diese Bekanntmachung ergeht im Anschluss an die Bekanntmachungen vom 5. März …": hardly a little word, but German.
+        german = share["Deutsch"] + sum(w in GERMAN for w in words) / len(words)
+        return ("andere Sprache" if len(words) > 40 and german < 0.05 else None), len(words)
     return best, len(words)
 
 
@@ -317,7 +342,11 @@ class Reader:
         self.dropped: list[str] = []
         with pdfplumber.open(_upright(path)) as pdf:
             for number, page in enumerate(pdf.pages[first - 1:last], first):
-                self._page(page, number, frame)
+                if again := printed_twice(page.chars):
+                    self.dropped.append("".join(c["text"] for c in page.chars if id(c) in again))
+                    self._page(page.filter(lambda c: id(c) not in again), number, frame)
+                else:
+                    self._page(page, number, frame)
                 page.close()
 
     def _page(self, page, number: int, frame: re.Pattern) -> None:

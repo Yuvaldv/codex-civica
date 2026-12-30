@@ -68,6 +68,24 @@ def subject(title: str) -> str:
 CONTENTS = {(1995, 15): 1, (1995, 17): 2}  # issues whose list of contents fills two pages, and how many pages the index is wrong for that
 
 
+# Some PDFs store the letters of Slavic and Baltic names under the number of another sign: "Hodo‰" for "Hodoš". Both readings
+# have the same number, so that comparing them shows nothing.
+WRONG_LETTERS = re.compile(r"\b\w*[^\W\d_]‰\w*|\b\w*[a-z][∏∂∆Ï¥¿ÇÊ‚‡](?=[a-zà])\w*|\b[âÎÏ][a-z]+(?:sk|ch|kov|[íãá])\w*"
+                           r"|\b\w*[a-z](?:ã(?![oe])|∏|ﬁí)\w*")
+DOUBLED = re.compile(r"\b\w*([^\W\d_])\1([^\W\d_])\2([^\W\d_])\3([^\W\d_])\4\w*")
+
+
+def scrambled(body: str) -> list[str]:
+    """Words mixed from two lines ("zwischeznwdisecrhReengdieerruBng"), or with every letter twice."""
+    text = re.sub(r"<[^>]+>|https?://\S+|www\.\S+", " ", body)
+    return [m[0] for m in DOUBLED.finditer(text) if len(set(m[0].lower())) > 3] + \
+           [w for w in re.findall(r"[^\W\d_]{20,}", text) if len(re.findall(r"[a-zäöüß][A-ZÄÖÜ][a-zäöüß]", w)) > 1]
+
+
+# The yearly contents list of 1999 stands in the middle of this PDF: (its first page, how many pages).
+INSERTED = {(2000, 2): (11, 44)}
+
+
 def moved(issue: list[dict], path: Path) -> None:
     """The index counts the pages of some issues from the second entry on, so that the first one stands on a page below 1.
 
@@ -82,7 +100,7 @@ def moved(issue: list[dict], path: Path) -> None:
 def entries() -> tuple[list[dict], dict[tuple[int, int], list[dict]]]:
     items = json.loads((RAW / "index.json").read_text(encoding="utf-8"))
     issues: dict[tuple[int, int], list[dict]] = {}
-    items = [x for x in items if x["id"] != "bgbl2-1990-35-1"]  # the Einigungsvertrag, which the index has twice
+    items = [x for x in items if x["id"] not in ("bgbl2-1990-35-1", "bgbl2-2002-29-0")]  # the index has them twice
     for x in items:
         x["title"] = re.sub(r" -- \d+ MB-Version .*--$", "", " ".join((x["title"] or "").split()))  # a remark of the index
         issues.setdefault((x["year"], x["number"]), []).append(x)
@@ -90,6 +108,8 @@ def entries() -> tuple[list[dict], dict[tuple[int, int], list[dict]]]:
         moved(found, RAW / f"bgbl2_{year}_{number}.pdf")
         for x in found:
             x["pdf_page"] = (x["pdf_page"] or 0) + CONTENTS.get((year, number), 0)
+            at, more = INSERTED.get((year, number), (0, 0))
+            x["pdf_page"] += more if x["pdf_page"] >= at else 0
         found.sort(key=lambda x: (x["pdf_page"] or 0, int(x["id"].rsplit("-", 1)[1])))
     return [x for x in items if x["year"] >= FIRST_DIGITAL and x["pdf_page"] and kind_of(x["title"])], issues
 
@@ -108,7 +128,7 @@ def placed(items: list, entry: dict, issue: list[dict], page: int) -> int | None
     Only if the index and the page have the same number of them."""
     here = [x["id"] for x in issue if x["pdf_page"] == page]
     starts = [i for i, x in enumerate(items) if isinstance(x, Line) and x.leaf == page and x.sheet and (x.centre or x.bold)
-              and re.match(r"(?:\w+ )?(?:Bekanntmachung|Gesetz|Verordnung|Berichtigung)\b", x.text.strip()) and len(x.text) < 90
+              and re.match(r"(?!Diese )(?:\w+ )?(?:Bekanntmachung|Gesetz|Verordnung|Berichtigung)\b", x.text.strip()) and len(x.text) < 90
               and not (i and isinstance(items[i - 1], Line) and items[i - 1].leaf == page and x.top - items[i - 1].top < 1.5 * x.size)]
     return starts[here.index(entry["id"])] if entry["id"] in here and len(starts) == len(here) else None
 
@@ -237,12 +257,18 @@ def convert(entry: dict, issue: list[dict], scan=None) -> tuple[str, str, dict, 
     raw = reader.raw() if scan else pdf_text(path, "-raw", "-f", str(first), "-l", str(last))
     errors += compared(reader, raw)
     reader.items = reader.items[begin:end]
+    at, more = INSERTED.get((entry["year"], entry["number"]), (0, 0))
+    reader.items = [x for x in reader.items if not at <= getattr(x, "leaf", 0) < at + more]
     leaf = [x for x in reader.items if getattr(x, "leaf", 0) == length]
     if not after and any(ADVERT.search(_text(x)) for x in leaf) and not any(re.match(r"\s*(?:Artikel|Geschehen|§|Für die|Im Auftrag)", _text(x)) for x in leaf):
         reader.items = [x for x in reader.items if getattr(x, "leaf", 0) != length]  # the last page has only advertisements of the publisher
     if not after and (adverts := next((i for i, x in enumerate(reader.items) if ADVERT.search(_text(x))), None)):
         errors.append(f"an advertisement of the publisher: “{_text(reader.items[adverts])[:60]}”")
     body, facts, more = page_of(reader, ident, entry["title"], raw)
+    if not scan and (wrong := WRONG_LETTERS.findall(body)):
+        more.append(f"letters that the PDF does not name rightly: “{wrong[0]}”")
+    if len(mixed := scrambled(body)) > (2 if scan else 0):  # in a scan one can be a word that was read wrongly, and is listed as uncertain
+        more.append(f"two lines are printed over each other: “{mixed[0][:40]}”")
     return ident, body, facts, errors + more
 
 
@@ -336,6 +362,8 @@ def main() -> int:
         return 0
     wanted = [x for x in wanted if (not args.id or x["id"] in args.id) and (not args.year or x["year"] in args.year)]
     wanted = [x for x in wanted if (x["num_pages"] or 1) <= args.max_pages][::args.every]
+    by_scan = {x["id"] for x in wanted if (p := OUT / f"{x['id']}.md").exists() and "\nrecognised: true\n" in p.read_text(encoding="utf-8")}
+    wanted = [x for x in wanted if x["id"] not in by_scan or x["id"] in (args.id or [])]  # the PDF has no letters to read: scan_treaties.py made them
     ready = [x for x in wanted if (RAW / f"bgbl2_{x['year']}_{x['number']}.pdf").exists()]
     with ProcessPoolExecutor(args.workers) as pool:
         results = list(pool.map(safe, [(x, issues[x["year"], x["number"]]) for x in ready], chunksize=2))

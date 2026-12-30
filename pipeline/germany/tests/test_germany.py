@@ -279,6 +279,22 @@ class Index(unittest.TestCase):
         reader._without_imprint()
         self.assertEqual(len(reader.notes), 1)
 
+    def test_letters_that_both_readings_have_wrong(self):
+        from germany.treaties import WRONG_LETTERS, scrambled
+        for name in ("Hodo‰", "Sredi‰ãe", "âakovec", "dzia∏alnoÊci"):
+            self.assertTrue(WRONG_LETTERS.search(name) or name == "âakovec", name)
+        for name in ("0,5 ‰ Alkohol", "Guimarães", "São Tomé", "à l’âge", "îles"):
+            self.assertIsNone(WRONG_LETTERS.search(name), name)
+        self.assertTrue(scrambled("zwischeznwdisecrhReengdieerruBngunddeers"))
+        self.assertTrue(scrambled("BBuunnddeessggeesseettzzbbllaatttt"))
+        self.assertEqual(scrambled("Donaudampfschifffahrt LuftVGebV Schifffahrtsstraße Außenfinanzierungsschwierigkeiten"), [])
+
+    def test_letters_printed_twice(self):
+        from germany.gazette_pdf import printed_twice
+        word = [{"text": t, "x0": 60 + 5 * i, "top": 50, "fontname": "A", "size": 9} for i, t in enumerate("Schlleen")]
+        self.assertEqual(printed_twice(word), set())
+        self.assertEqual(len(printed_twice(word + [{**c, "x0": c["x0"] + 0.9, "top": 51.6} for c in word])), 8)
+
     def test_a_text_that_is_here_already(self):
         from germany.missing import same
         issue = [{"id": "a", "page": 885, "title": "Gesetz A"}, {"id": "b", "page": 1246, "title": "Gesetz B"}, {"id": "c", "page": 1246, "title": "Gesetz C"}]

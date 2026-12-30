@@ -170,7 +170,7 @@ def main() -> int:
     _, issues = entries()
     for x in (x for issue in issues.values() for x in issue if x["title"] == "Abschlußhinweis"):
         x["title"] = "Hinweis"  # as it is printed
-    wanted = [x for issue in issues.values() for x in issue if x["year"] < FIRST_DIGITAL and x["pdf_page"] and kind_of(x["title"])]
+    wanted = [x for issue in issues.values() for x in issue if (x["year"] < FIRST_DIGITAL or x["id"] in (args.id or [])) and x["pdf_page"] and kind_of(x["title"])]  # later ones only by name
     wanted.sort(key=lambda x: (-x["year"], -x["number"], x["pdf_page"]))
     if args.list:
         print(len(wanted), sorted(Counter(x["year"] for x in wanted).items()))
