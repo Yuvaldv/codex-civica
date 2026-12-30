@@ -275,7 +275,8 @@ class Word:
         for row in rows:
             half = max(1, len(row) // 2)
             mine, others = (row[:half], row[half:]) if first else (row[len(row) - half:][::-1], row[:len(row) - half])
-            if row and all(text(c).strip().startswith("בשם") or not text(c).strip() for c in row):
+            said = [t for c in row if (t := text(c).strip())]
+            if len(said) > 1 and all(t.startswith("בשם") for t in said):
                 mine, others = (row if first else row[::-1]), []  # the signatures stand side by side, all in Hebrew
             if any(hebrew(text(c)) > latin(text(c)) for c in others):
                 raise Unsupported(f"Hebrew text in the other column: {text(others[0])[:40]}")
