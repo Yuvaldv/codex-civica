@@ -1,20 +1,22 @@
-# Germany: where the work stands (30 December 2026, paused)
+# Germany: where the work stands (30 December 2026, 17:00 UTC)
 
-**Do not publish the German treaties yet.**
+**Do not publish the German treaties yet.** Two conversions are running, and the site was not built since they began.
+
+## Done
+- All approved scans are read: 46,695 pages of the limit of 65,000. The answers are on the branch `ocr-germany`.
+- Treaties since 2023: 519 of 524. Treaties from scans: 1998 back to 1989. Digital issues made again: 1999 to 2003.
+- Everything that is missing has a page with the reason, the original and who can help (`missing.py`).
 
 ## Known faults in the pages on this branch
-- `laws/germany/wobau_ndg_1965.md`: in some places two columns were read across. The reader is fixed; the page is not made again yet.
-- Treaties 1999–2022: an earlier converter dropped words in some of them (18 of the first 447 compared). The converter is fixed; the pages are not made again yet.
-- The 72 treaties from scans were made before the reader learned ruled tables, empty pages in the source and missing articles.
+- `bgbl2-2022-24-20` (anti-doping list): three lines at the end of the alphabetical index run across the columns.
+- `bgbl2-1997-38-7`: 845 uncertain places, because its PDF has no text layer to compare with.
+- About 200 treaties that are printed in several languages still have some lines in English or French; nothing German is lost by that.
+- Treaties 2004–2022 are of an earlier converter until `treaties.py --year` was run for them again.
 
 ## Next steps
-1. `scan_texts.py` (free), then look at `wobau_ndg_1965` and `intwarenbez_bkv`: both change a lot, the second was not looked at.
-2. `treaties.py --year 1999` … `--year 2022`: look at the differences in git; pages that fail are deleted.
-3. `scan_treaties.py --year Y --read` (paid, newest first), then without `--read` (free). Read so far: 1998 to 1992, and part of 1991.
-   First copy `data/ocr/germany` from the branch `ocr-germany`, so that nothing is paid twice. `pages-used.txt` there counts the
-   pages; the limit is 65,000. Only one process may read at a time. Afterwards commit the folder to `ocr-germany`.
-   The last change of the reader (`_gutter`: where the white between two columns is) was tried on the 12 laws only.
-4. Issues since 2023: 354 PDF files were downloaded, but they are not in the repository. `fetch_bgbl.py`, then `recent_treaties.py`.
-5. `gaps_more.py`, tests, site build, `check_site.py`, look at pages, push.
-6. Other official sources: for the 119 texts with only a heading, and for issues of the 1960s of which the source has only page 1.
-7. State laws and municipal laws: first a report on sources and terms of use, and a sample.
+1. `scan_treaties.py --year Y` from 1988 back to 1951 (free), and `treaties.py --year Y` for 2004 to 2022.
+2. The failures of both once more: the reader became better while they ran (index with wrong pages, imprint, lists of names).
+   `treaties.py` calls three entries of 2001 "a scan": read them with `scan_treaties.py`.
+3. `missing.py`, `gaps_more.py`, tests, site build (stop everything else first: it needs about 12 GB), `check_site.py`, look at pages, push.
+4. Other official sources for the texts with only a heading, and for issues of which the source has only a part.
+5. State laws of all 16 states, then municipal laws: only after the federal law is finished, and only after the owner approves.
