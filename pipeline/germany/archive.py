@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Treaties from the archive of the publisher of the Bundesgesetzblatt (https://www.bgbl.de), for which our usual source lacks pages.
 
-  python pipeline/germany/archive.py --list      the missing treaties to fetch, with the names of their files; see archive.js
+  python pipeline/germany/archive.py --list      the missing treaties to fetch, with the names of their files and their titles; see archive.js
 
 The archive has a file for each document instead of one for each issue. scan_treaties.py and treaties.py take it where it is there.
 """
@@ -23,7 +23,9 @@ LACKS = re.compile(r"the source has only|is empty in the source|the (?:beginning
 
 
 def name(x: dict) -> str:
-    """The archive names a file after the page on which the document begins."""
+    """The archive names a file after the page on which the document begins, with a letter if several begin there."""
+    if (other := FOLDER / f"{x['id']}.name").exists():
+        return other.read_text(encoding="utf-8")
     return f"bgbl2{x['year'] % 100:02}s{x['page']:04}.pdf"
 
 
@@ -54,7 +56,7 @@ def main() -> None:
                 continue
             usual = RAW / f"bgbl2_{year}_{x['number']}.pdf"
             if not usual.exists() or treaties.pages(usual) == 1 or any(LACKS.search(e) for e in failed.get(x["id"], [])):
-                print(x["id"], name(x))
+                print(x["id"], name(x), x["title"])
 
 
 if __name__ == "__main__":
