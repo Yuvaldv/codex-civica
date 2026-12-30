@@ -25,7 +25,7 @@ sys.path.insert(0, str(ROOT / "pipeline"))
 from common.law_model import flatten  # noqa: E402
 from germany import treaties  # noqa: E402
 from germany.fetch_treaties import RAW  # noqa: E402
-from germany.scan_pdf import KEPT, ScanReader, answers  # noqa: E402
+from germany.scan_pdf import KEPT, ScanReader, read_page  # noqa: E402
 from germany.scan_texts import gaps  # noqa: E402
 from germany.treaties import FIRST_DIGITAL, OUT, entries, kind_of, pages  # noqa: E402
 
@@ -65,6 +65,11 @@ def span(x: dict, issue: list[dict]) -> range:
     # Not the next one on the same page: the index does not always have them in the order of the page.
     after = next((y for y in issue if (y["pdf_page"] or 0) > x["pdf_page"]), None)
     return range(x["pdf_page"], min(after["pdf_page"] if after else length, length) + 1)
+
+
+def cut_off(x: dict, issue: list[dict]) -> bool:
+    """Of some issues the source has only the first page."""
+    return not span(x, issue) or (x["num_pages"] or 1) > 1 and pages(file_of(x)) == 1
 
 
 def scan(path: Path, first: int, last: int) -> ScanReader:
@@ -123,7 +128,7 @@ def places(reader: ScanReader) -> list[str]:
 def safe(job: tuple) -> tuple:
     held = []
     length = pages(file_of(job[0]))
-    if not span(*job) or (job[0]["num_pages"] or 1) > 1 and length == 1:
+    if cut_off(*job):
         return job[0]["id"], "", {}, [f"the source has only {length} pages of this issue"]
 
     def keep(*args):
@@ -174,11 +179,25 @@ def main() -> int:
                     print("NOT DOWNLOADED", x["id"], error)
         need: dict[Path, set[int]] = {}
         for x in wanted:
-            if file_of(x).exists():
+            if file_of(x).exists() and not cut_off(x, issues[x["year"], x["number"]]):
                 need.setdefault(file_of(x), set()).update(span(x, issues[x["year"], x["number"]]))
         print(sum(map(len, need.values())), "pages in", len(need), "issues", flush=True)
-        for path, numbers in need.items():
-            answers(path, sorted(numbers))
+        failed = 0
+
+        def read(job: tuple[Path, int]) -> str | None:
+            try:
+                read_page(*job)
+            except Exception as error:  # noqa: BLE001 - what is missing is read by the next run
+                return repr(error)[:200]
+        with ThreadPoolExecutor(12) as pool:
+            jobs = [(path, n) for path, numbers in need.items() for n in sorted(numbers)]
+            for k, (job, error) in enumerate(zip(jobs, pool.map(read, jobs)), 1):
+                if error:
+                    failed += 1
+                    print("NOT READ", job[0].name, job[1], error, flush=True)
+                if k % 1000 == 0:
+                    print(k, "of", len(jobs), flush=True)
+        print(failed, "pages failed")
         print("paid so far:", (KEPT / "pages-used.txt").read_text())
         return 0
     with ProcessPoolExecutor(args.workers) as pool:

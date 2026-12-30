@@ -33,28 +33,30 @@ from common.law_model import Node, Run, flatten
 from germany.gazette_pdf import MARK, Line, Reader, _join, _runs
 
 ROOT = Path(__file__).resolve().parents[2]
-KEPT = ROOT / "data/germany/ocr"
+KEPT = ROOT / "data/ocr/germany"  # on the branch ocr-germany
 PAGES = 65_000  # what the user has agreed to: $97.50
 IMPRINT = re.compile(r"Herausgeber\s?:|Herausgegeben vom Bundesminister|Das Bundesgesetzblatt erscheint")
 HEAD = re.compile(r"(?:\d+\s*)?Bundesgesetzblatt,?\s*Jahrgang\s*\d{4}(?:,?\s*Teil\s*II?)?(?:\s*Nr\. ?\d+.*)?(?:\s*\d+)?$|(?:\d+\s*)?Nr\. ?\d+[\s_—–-]*Tag der Ausgabe.*|\d{1,4}$|Bundesgesetzblatt$|Teil II?$")
 
 
+BUDGET = Budget(KEPT / "pages-used.txt", PAGES)  # safe for threads, not for two processes at once
+
+
+def read_page(pdf: Path, n: int) -> Path:
+    """The kept answer of Vision for a page; only a page without one is paid for."""
+    kept = KEPT / f"{pdf.stem}-p{n:03}.json.gz"
+    if not kept.exists():
+        KEPT.mkdir(parents=True, exist_ok=True)
+        with tempfile.TemporaryDirectory() as folder:
+            one = Path(folder) / "page.pdf"
+            subprocess.run(["pdfseparate", "-f", str(n), "-l", str(n), pdf, one], check=True, capture_output=True)
+            read_pdf(one, kept, BUDGET, ["de"])
+    return kept
+
+
 def answers(pdf: Path, numbers: list[int]) -> list[dict]:
-    """What Vision read on these pages; only pages without a kept answer are paid for."""
-    budget = Budget(KEPT / "pages-used.txt", PAGES)  # safe for threads, not for two processes at once
-    KEPT.mkdir(parents=True, exist_ok=True)
-
-    def one_page(n: int) -> dict:
-        kept = KEPT / f"{pdf.stem}-p{n:03}.json.gz"
-        if not kept.exists():
-            with tempfile.TemporaryDirectory() as folder:
-                one = Path(folder) / "page.pdf"
-                subprocess.run(["pdfseparate", "-f", str(n), "-l", str(n), pdf, one], check=True, capture_output=True)
-                read_pdf(one, kept, budget, ["de"])
-        return json.loads(gzip.decompress(kept.read_bytes()))[0]
-
     with ThreadPoolExecutor(8) as pool:
-        return list(pool.map(one_page, numbers))
+        return [json.loads(gzip.decompress(kept.read_bytes()))[0] for kept in pool.map(lambda n: read_page(pdf, n), numbers)]
 
 
 def picture(pdf: Path, n: int) -> np.ndarray:

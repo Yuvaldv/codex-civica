@@ -80,7 +80,7 @@ python pipeline/germany/check_site.py                 # after "npm run build" in
 - `gazette_pdf.py` reads a digital PDF: headings, items, tables with and without lines, footnotes, and with `columns=True` the two
   or three parallel columns of a treaty. It reads no scans; they are refused.
 - `scan_pdf.py` turns what Google Vision read on a scanned page into the lines that `gazette_pdf.py` works with. The answers
-  are kept in `data/germany/ocr`, with the number of pages paid for; the limit for everything is 65,000 pages. The text layer of
+  are kept in `data/ocr/germany` on the branch `ocr-germany` (copy the folder here), with the number of pages paid for; the limit for everything is 65,000 pages. The text layer of
   the PDF is a second reading: it replaces a word only if that word is known nowhere and the other is known and nearly the same.
   Pages made this way have `recognised: true`, and `uncertain` lists the words and numbers that nothing confirms.
 - Every page is compared letter for letter with a second reading of the PDF by `pdftotext`. Hyphens and spaces are left out of
