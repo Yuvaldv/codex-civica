@@ -269,7 +269,7 @@ class Index(unittest.TestCase):
 
 
 class Names(unittest.TestCase):
-    def reader(self, *parts):
+    def reader(self, *parts, leaves=()):
         from types import SimpleNamespace
         from germany.gazette_pdf import Line, Reader
         from common.law_model import Run
@@ -278,7 +278,7 @@ class Names(unittest.TestCase):
         reader.foreign = __import__("collections").Counter()
         for n, (lang, text) in enumerate(parts, 1):
             line = Line([SimpleNamespace()], 0, 0, 0, 9, False, n, runs=[Run(text)])
-            line.leaf = n
+            line.leaf = leaves[n - 1] if leaves else n
             reader.items.append(line)
             reader.zones[n] = (lang, len(text.split()))
         reader.only_german()
@@ -290,6 +290,8 @@ class Names(unittest.TestCase):
         found = self.reader(("Englisch", words), ("andere Sprache", names), ("Deutsch", words), ("andere Sprache", names))
         self.assertEqual([x.leaf for x in found.items], [3, 4])
         self.assertEqual(found.lists, [])
+        found = self.reader(("Englisch", words), ("Deutsch", words), ("andere Sprache", names), ("Englisch", "for the of"), ("andere Sprache", names), leaves=(1, 2, 3, 3, 3))
+        self.assertEqual([x.page for x in found.items], [2, 3, 4, 5])
         lost = self.reader(("Deutsch", words), ("Englisch", words), ("andere Sprache", names))
         self.assertEqual(lost.lists, [3])
 

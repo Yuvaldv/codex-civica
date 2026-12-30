@@ -274,7 +274,7 @@ def _columns(lines: list[Line]) -> Node | None:
     return node
 
 
-POST = re.compile(r"Bundesanzeiger Verlag.*Postfach.*Köln$|\bPVST\b|Postvertriebsst")
+POST = re.compile(r"Bundesanzeiger Verlag.*Postfach.*Köln$|\bPVS[Tt]\b|Postvertriebsst")
 
 # Frequent little words, to tell the languages of parallel columns apart.
 LANGUAGES = {
@@ -521,12 +521,19 @@ class Reader:
                 unnamed.setdefault(item.leaf, []).extend(re.findall(r"[^\W\d_]+", text_of(item)))
         # Every language has many short words ("i", "na", "az"); a list of substances or animals has few.
         names = {leaf for leaf, words in unnamed.items() if len(words) >= 60 and sum(len(w) <= 4 and w.islower() for w in words) < 0.15 * len(words)}
+        # Between such names the few words of one block do not tell its language.
+        german_on = {item.leaf for item, lang in zip(self.items, langs) if lang == "Deutsch"}
+        langs = ["andere Sprache" if item.leaf in names - german_on and lang else lang for item, lang in zip(self.items, langs)]
+        on_leaf = Counter()
+        for item, lang in zip(self.items, langs):
+            on_leaf[item.leaf, lang] += len(text_of(item).split())
         # Where the versions stand one after the other, a list of names belongs to the wording before it.
         in_turn = any(others.get(x, 0) > 0.25 * total["Deutsch"] for x in ("Englisch", "Französisch"))
         kept, left_out, german, before, self.lists = [], Counter(), set(), None, []
         for item, lang in zip(self.items, langs):
             german |= {item.leaf} if lang == "Deutsch" else set()
-            before = lang if lang not in (None, "andere Sprache", "andere Schrift") else before
+            if lang == "Deutsch" or lang not in (None, "andere Sprache", "andere Schrift") and on_leaf[item.leaf, lang] >= on_leaf[item.leaf, "andere Sprache"]:
+                before = lang  # not where a few words between names look like English
             if lang in (None, "Deutsch") or lang in lists or in_turn and lang == "andere Sprache" and item.leaf in names and before == "Deutsch":
                 kept.append(item)
             else:
