@@ -531,7 +531,8 @@ class ScanReader(Reader):
     def _incomplete(self, numbers: list[int]) -> str | None:
         """Pages that the PDF of the source lacks: an empty one between others, or a jump in the printed page numbers."""
         full = [n for n, sheet in zip(numbers, self.sheets) if len(sheet.words) > 5]
-        if empty := [n for n, sheet in zip(numbers, self.sheets) if not sheet.words and full and full[0] < n < full[-1]]:
+        large = {n for n, sheet in zip(numbers, self.sheets) if sheet.width > 800 or sheet.height > 1100}  # a map to fold out: its back is empty
+        if empty := [n for n, sheet in zip(numbers, self.sheets) if not sheet.words and full and full[0] < n < full[-1] and n - 1 not in large]:
             return f"page {empty[0]} of the PDF is empty in the source"
         steps = []
         for n, sheet in zip(numbers, self.sheets):
