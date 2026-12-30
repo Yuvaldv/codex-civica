@@ -307,7 +307,7 @@ def convert(ids: list[str], *, offline: bool = False, dry_run: bool = False) -> 
             JSON_DIR.mkdir(parents=True, exist_ok=True)
             (JSON_DIR / f"{law_id}.json").write_text(to_json(law), encoding="utf-8")
             (PAGES_DIR / f"{law_id}.md").write_text(
-                frontmatter(law, existing_frontmatter(law_id)) + page_body(law, link), encoding="utf-8")
+                frontmatter(law, existing_frontmatter(law_id)) + remarks.mark_versions(page_body(law, link)), encoding="utf-8")
 
     for law_id, errors in sorted(failures.items()):
         print(f"FAIL  {law_id}  {titles[law_id]}", *errors, sep="\n        ")

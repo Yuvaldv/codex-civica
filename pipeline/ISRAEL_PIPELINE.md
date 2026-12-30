@@ -119,6 +119,11 @@ inconsistent merged cells or another slip in the source (see Missing texts).
 - Laws and regulations link to each other's pages. After a change of anchors convert the laws first, then
   the regulations; for new regulations, the regulations first (`--all --offline`).
 
+## Two wordings of one section
+
+A section that changes from a given day stands twice, as today and as from that day. The source notes the day only at the second;
+`remarks.mark_versions` adds at the first until when it applies (36 sections, 2026-12-30).
+
 ## Official publications
 
 At the bottom of every law and regulation stands the list of its official publications, the original first and its

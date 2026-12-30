@@ -12,7 +12,7 @@ from common.law_model import Law, Node, Run, Source  # noqa: E402
 from israel import convert  # noqa: E402
 from israel.convert import JSON_DIR  # noqa: E402
 from israel.regulations import page_body  # noqa: E402
-from israel.remarks import HEADING, is_remark  # noqa: E402
+from israel.remarks import HEADING, is_remark, mark_versions  # noqa: E402
 
 
 def note(text):
@@ -67,6 +67,18 @@ class Remarks(unittest.TestCase):
             with self.subTest(path.stem):
                 notes = "".join(plain([a.note]) for a in found)
                 self.assertEqual(letters(words_of(law)), letters(words_of(rest) + notes))
+
+
+class Versions(unittest.TestCase):
+    def test_the_wording_of_today_says_until_when(self):
+        body = "## 4\\. א <span id=\"x\" />\n\n> תיקונים: א\n\n- נוסח\n\n## 4\\. ב\n\n- <small>(החל מיום 1.1.2027):</small> אחר\n\n## 5\\. ג\n\n- ג"
+        got = mark_versions(body)
+        self.assertEqual(got.count("נוסח זה חל עד יום 31.12.2026. הנוסח שחל מיום 1.1.2027 מופיע מיד אחריו."), 1)
+        self.assertLess(got.index("נוסח זה חל"), got.index("- נוסח\n"))
+
+    def test_other_doubles_are_left_alone(self):
+        for body in ("## 1\\. א\n\n- א\n\n## 1\\. ב\n\n- ב", "## 1\\. א\n\n- א\n\n## 2\\. ב\n\n- <small>(החל מיום 1.1.2027):</small> ב"):
+            self.assertEqual(mark_versions(body), body)
 
 
 if __name__ == "__main__":
