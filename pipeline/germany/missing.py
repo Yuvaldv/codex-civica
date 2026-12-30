@@ -1,0 +1,190 @@
+#!/usr/bin/env python3
+"""What a reader can do about a text that is missing: why it is missing, where the original is, and who can help.
+
+  python pipeline/germany/missing.py     # after convert.py --all, gazette_texts.py and scan_texts.py, before gaps_more.py
+
+- Laws, regulations and notices of which the source has only the heading: a page with `missing_text: true`. This script
+  writes the part between the title and the notes of the source; running it again replaces that part.
+- Treaties that have no page yet: `treaties/germany/without-text.json`, which the site lists with a link to the page of
+  the official gazette.
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "pipeline"))
+
+from germany import recent_treaties  # noqa: E402
+from germany.treaties import entries, kind_of, subject  # noqa: E402
+
+NOTES = "\n## Hinweise der Quelle "
+OURS = "contact@justsocial.io"
+TREATIES = ROOT / "treaties/germany"
+
+
+def link(text: str, url: str) -> str:
+    return f"[{text}]({url.replace('(', '%28').replace(')', '%29').replace(' ', '%20')})"
+
+
+def reach(name: str, url: str, address: str, phone: str = "", mail: str = "", form: str = "") -> str:
+    ways = [phone and f"Telefon {phone}", mail and "E-Mail " + link(mail, "mailto:" + mail), form and link("Kontaktformular", form)]
+    return f"{link(name, url)}, {address}; " + ", ".join(w for w in ways if w)
+
+
+# Only what these bodies print on their own pages; the pages were read on this day.
+READ_ON = "30. Dezember 2026"
+BFJ = reach("Bundesamt für Justiz", "https://www.bundesjustizamt.de/DE/ServiceGSB/Impressum/Impressum_node.html", "Adenauerallee 99–103, 53113 Bonn",
+            "+49 228 99 410-40", "poststelle@bfj.bund.de", "https://www.bundesjustizamt.de/DE/DasBfJ/Kontakt/Kontakt_node.html")
+BANZ = reach("Bundesanzeiger Verlag", "https://www.bundesanzeiger.de/pub/de/impressum", "Postfach 10 05 34, 50445 Köln",
+             "0800 1234339 (aus dem Ausland +49 221 97668-0)", "service@bundesanzeiger.de")
+BAF = reach("Bundesaufsichtsamt für Flugsicherung", "https://www.baf.bund.de/DE/Service/Impressum/impressum_node.html", "Monzastraße 1, 63225 Langen",
+            "+49 6103 8043-0", "poststelle@baf.bund.de")
+GDWS = reach("Generaldirektion Wasserstraßen und Schifffahrt", "https://www.gdws.wsv.bund.de/DE/service-navi/impressum/Impressum.html",
+             "Am Propsthof 51, 53121 Bonn", "0228 70-900", "gdws@wsv.bund.de")
+MOSEL = reach("Sekretariat der Moselkommission", "https://www.moselkommission.org/index.php?id=250", "Franz-Ludwig-Straße 21, 54290 Trier",
+              "+49 651 979416-0", "info@moselkommission.org")
+DNB = reach("Deutsche Nationalbibliothek", "https://www.dnb.de/DE/Service/Impressum/impressum_node.html", "Adickesallee 1, 60322 Frankfurt am Main",
+            "+49 69 1525-0", "postfach@dnb.de")
+ARCHIVE = link("Bundesarchiv", "https://www.bundesarchiv.de/impressum/") + ", Potsdamer Straße 1, 56075 Koblenz; Telefon +49 261 505-0, " + link(
+    "Kontaktformular", "https://www.bundesarchiv.de/kontakt/kontaktformular-bundesarchiv/")
+BAVARIA = reach("Bayerische Staatskanzlei", "https://www.verkuendung-bayern.de/service/impressum/", "Postfach 220011, 80535 München",
+                "+49 89 2165-0", "BAYERN.RECHT@stk.bayern.de")
+HESSE = reach("Hessischer Landtag", "https://hessischer-landtag.de/kontakt", "Schlossplatz 1–3, 65183 Wiesbaden", "+49 611 350-0", "poststelle@ltg.hessen.de")
+BREMEN = reach("Bremische Bürgerschaft", "https://www.bremische-buergerschaft.de/", "Am Markt 20, 28195 Bremen", "+49 421 361-20200",
+               "office@buergerschaft.bremen.de")
+SOUTHWEST = reach("Bibliothek des Landtags von Baden-Württemberg", "https://www.landtag-bw.de/de/besucher/impressum",
+                  "Konrad-Adenauer-Straße 3, 70173 Stuttgart", "+49 711 2063-0", "bibliothek@landtag-bw.de")
+PALATINATE = reach("Bibliothek des Landtags Rheinland-Pfalz", "https://landtag-rlp.de/de/service/bibliothek.htm",
+                   "Diether-von-Isenburg-Straße 1, 55116 Mainz", "06131 208-2257", "bibliothek@landtag.rlp.de")
+
+# How the citation of a state gazette begins -> who can help with its originals.
+STATES = {"GVBl BY": BAVARIA, "GVBl HE": HESSE, "BremGBl": BREMEN, "RegBl WB": SOUTHWEST, "RegBl WH": SOUTHWEST, "BAGVBl": SOUTHWEST,
+          "GVBl RP": PALATINATE}
+# The original of a text on the internet, looked at page by page: id -> (what it is, the page of the file).
+BY = "https://www.verkuendung-bayern.de/files/gvbl/"
+ORIGINALS = {
+    "g21_by": ("Bayerisches Gesetz- und Verordnungsblatt Nr. 11/1946, S. 180", BY + "1946/11/gvbl-1946-11.pdf#page=4"),
+    "nsahndg_by": ("Bayerisches Gesetz- und Verordnungsblatt Nr. 11/1946, S. 182", BY + "1946/11/gvbl-1946-11.pdf#page=6"),
+    "nsunrg_by_2": ("Bayerisches Gesetz- und Verordnungsblatt Nr. 7/1947, S. 81", BY + "1947/07/gvbl-1947-07.pdf#page=5"),
+    "famnamv_by_3": ("Bayerisches Gesetz- und Verordnungsblatt Nr. 3/1948, S. 15", BY + "1948/03/gvbl-1948-03.pdf#page=3"),
+    "zt_1986": ("Bundesgesetzblatt 1986 Teil II Nr. 30, S. 897", "https://media.offenegesetze.de/bgbl2/1986/bgbl2_1986_30.pdf#page=5"),
+}
+REASON = re.compile(r"[ÜU]berschrift .*aufgenommen|aufgenommen.*[ÜU]berschrift|kein Textnachweis|nicht nachgewiesen|nur solche Vorschriften", re.S)
+
+
+def notes_of(page: str) -> list[str]:
+    """The notes of the source, as it wrote them, one for each of its lines."""
+    part = page.split(NOTES, 1)[1] if NOTES in page else ""
+    return [x.strip() for note in re.findall(r"<small>(.*?)</small>", part, re.S) for x in re.split(r"<br\s*/?>", note) if x.strip()]
+
+
+def authority(ident: str) -> tuple[str, str] | None:
+    if ident.startswith("luftvodv_"):
+        return "Bei der Fachbehörde nachfragen.", f"Für Flugverfahren ist zuständig: {BAF}."
+    if ident.startswith("moselschabg"):
+        return "Bei der Moselkommission nachfragen.", f"Sie befasst sich mit den Schifffahrtsabgaben auf der Mosel: {MOSEL}."
+    if "lots" in ident or ident == "nordbinschhfv":
+        return "Bei der Fachbehörde nachfragen.", f"{GDWS}."
+    return None
+
+
+def body(ident: str, meta: dict, notes: list[str]) -> str:
+    cited = meta.get("published_in", [])
+    place = cited[0] if cited else ""
+    state = next((who for begin, who in STATES.items() if place.startswith(begin)), None)
+    original = ORIGINALS.get(ident)
+    quoted = [n for n in notes if REASON.search(n)]
+    reasons = ["Unsere Quelle, Gesetze im Internet, enthält nur die Überschrift" + (
+        ". Sie schreibt dazu: " + " ".join(f"„{n}“" for n in quoted) if quoted else ". Einen Grund nennt sie nicht.")]
+    if original:
+        reasons.append("Das Original haben wir als gescannte Seiten gefunden. Ihr Text ist hier noch nicht übernommen.")
+    elif place.startswith("BAnz"):
+        reasons.append("Der Text steht im Bundesanzeiger. Eine frei zugängliche digitale Ausgabe dieses Heftes haben wir nicht gefunden.")
+    elif place:
+        reasons.append("Eine digitale Ausgabe des Originals, die wir prüfen und übernehmen konnten, haben wir nicht gefunden.")
+    else:
+        reasons.append("Die Quelle nennt auch nicht, wo der Text veröffentlicht wurde.")
+    name = f"„{place}“" if place else "den Titel" + (f" und das Datum {'.'.join(reversed(meta['publication_date'].split('-')))}" if "publication_date" in meta else "")
+    steps = []
+    if original:
+        steps.append(("Das Original lesen.", f"{link(original[0], original[1])}. Spätere Änderungen sind darin nicht enthalten."))
+    if place.startswith("BAnz"):
+        steps.append(("Einen Ausdruck bestellen.", f"Der Bundesanzeiger Verlag liefert Ausdrucke einzelner Veröffentlichungen. Nennen Sie die Fundstelle {name}: {BANZ}."))
+    if who := authority(ident):
+        steps.append(who)
+    if state:
+        steps.append(("Beim Land nachfragen.", f"Der Text wurde in einem Gesetzblatt des Landes veröffentlicht. Nennen Sie die Fundstelle {name}: {state}."))
+    if place.startswith("RGBl I"):  # both parts, from 1922
+        steps.append(("Im Reichsgesetzblatt nachsehen.", f"Die {link('Österreichische Nationalbibliothek (ALEX)', 'https://alex.onb.ac.at/')} zeigt das deutsche "
+                      f"Reichsgesetzblatt ab 1922 kostenlos als Bild. Suchen Sie dort die Fundstelle {name}."))
+    steps.append(("Beim Bundesamt für Justiz nachfragen.", f"Es gibt Gesetze im Internet mit heraus. Nennen Sie {'die Fundstelle ' if place else ''}{name}: {BFJ}."))
+    if place[:4] in ("RGBl", "RBes", "GBl ", "VOBl") or not place:
+        steps.append(("Beim Bundesarchiv nachfragen.", f"{ARCHIVE}."))
+    year = re.search(r"\b(1[89]|20)\d\d\b", place or meta.get("publication_date", ""))
+    if year and int(year[0]) >= 1913:
+        steps.append(("In einer Bibliothek suchen.", f"Die Deutsche Nationalbibliothek sammelt, was seit 1913 in Deutschland veröffentlicht wird: {DNB}. Auch juristische Bibliotheken haben alte Gesetzblätter."))
+    else:
+        steps.append(("In einer Bibliothek suchen.", "Juristische Bibliotheken haben alte Gesetzblätter."))
+    steps += [("Bevor Sie sich auf den Text stützen:", "Lassen Sie sich anwaltlich beraten. Ob er heute gilt, haben wir nicht geprüft."),
+              ("Sie haben den Text gefunden?", f"Schicken Sie ihn uns: {link(OURS, 'mailto:' + OURS)}. Wir prüfen ihn und ergänzen diese Seite.")]
+    files = [link("Eintrag bei Gesetze im Internet", meta["source_url"])]
+    if original:
+        files.insert(0, f"{link(original[0], original[1])} (PDF)")
+    seen = dict.fromkeys(re.findall(r"\b(20[2-9]\d) I Nr\. (\d+)", " ".join([*notes, *meta.get("amended", []), *meta.get("ending", [])])))
+    files += [f"{link(f'BGBl. {y} I Nr. {n}', f'https://www.recht.bund.de/bgbl/1/{y}/{n}/VO.html')} (von der Quelle als Änderung genannt)" for y, n in seen if int(y) >= 2023]
+    part = lambda title, anchor, lines: [f'## {title} <span id="{anchor}" />', "", *(f"- {x}" for x in lines), ""]  # noqa: E731
+    return "\n".join([
+        "**Der Text fehlt hier noch.**", "",
+        *part("Was fehlt", "was-fehlt", ["Der gesamte Wortlaut. Bekannt sind nur der Titel und die Angaben oben auf dieser Seite." + (f" Fundstelle: {'; '.join(cited)}." if cited else "")]),
+        *part("Warum er fehlt", "warum-er-fehlt", reasons),
+        *part("Was Sie tun können", "was-sie-tun-koennen", [f"**{what}** {how}" for what, how in steps]),
+        *part("Amtliche Quellen", "amtliche-quellen", files),
+        f"<small>Die Kontaktdaten stehen so auf den Seiten der genannten Stellen, abgerufen am {READ_ON}.</small>", ""])
+
+
+def write_pages() -> int:
+    count = 0
+    for folder in ("laws", "regulations", "notices"):
+        for path in sorted((ROOT / folder / "germany").glob("*.md")):
+            text = path.read_text(encoding="utf-8")
+            head, page = text.removeprefix("---\n").split("\n---\n", 1) if text.startswith("---\n") else ("", "")
+            if "\nmissing_text: true" not in head:
+                continue
+            meta = {}
+            for line in head.split("\n"):
+                key, value = line.split(": ", 1)
+                try:
+                    meta[key] = json.loads(value)
+                except json.JSONDecodeError:
+                    meta[key] = value
+            title = page.split("\n", 1)[0]
+            rest = NOTES + page.split(NOTES, 1)[1] if NOTES in page else ""
+            path.write_text(f"---\n{head}\n---\n{title}\n\n{body(path.stem, meta, notes_of(page))}{rest}", encoding="utf-8", newline="\n")
+            count += 1
+    return count
+
+
+def write_treaties() -> int:
+    done = {p.stem for p in TREATIES.glob("*.md")}
+    out = []
+    for x in (x for issue in entries()[1].values() for x in issue):
+        if kind_of(x["title"]) and x["id"] not in done:
+            place = f"#page={x['pdf_page']}" if x["pdf_page"] else ""
+            out.append({"id": x["id"], "title": x["title"], "year": x["year"],
+                        "url": f"https://media.offenegesetze.de/bgbl2/{x['year']}/bgbl2_{x['year']}_{x['number']}.pdf{place}"})
+    for number, title in recent_treaties.entries().items():
+        if (ident := recent_treaties.name(number)) not in done:
+            out.append({"id": ident, "title": title, "year": int(number[:4]), "url": f"https://www.recht.bund.de/bgbl/2/{number}/VO.html"})
+    out = [{**x, "kind": kind_of(x["title"]), "category": subject(x["title"])} for x in sorted(out, key=lambda x: x["id"])]
+    rows = ",\n".join(json.dumps(x, ensure_ascii=False) for x in out)
+    (TREATIES / "without-text.json").write_text(f"[\n{rows}\n]\n" if rows else "[]\n", encoding="utf-8", newline="\n")
+    return len(out)
+
+
+if __name__ == "__main__":
+    print(write_pages(), "pages say what is missing and who can help")
+    print(write_treaties(), "treaties are listed with a link to the gazette only")

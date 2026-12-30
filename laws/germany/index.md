@@ -33,9 +33,17 @@ Bekanntmachungen, Anordnungen und andere Texte stehen unter [Weitere Vorschrifte
 - **„Stand laut Quelle“:** Die letzte Änderung, die die Quelle für den Text nennt.
 - **„Diese Änderungen sind … noch nicht berücksichtigt“:** Die Quelle kennt eine Änderung, hat sie aber noch nicht in den Text eingearbeitet.
 - **„Außerkrafttreten laut Quelle“:** Was die Quelle über das Ende der Geltung sagt, in ihren Worten.
-- **„Text fehlt“:** Die Quelle enthält nur die Überschrift.
+- **„Text fehlt“:** Die Quelle enthält nur die Überschrift. Die Seite erklärt, wo der Text steht und wer hilft.
 - **Verweise:** Ein Verweis auf eine andere Vorschrift ist nur dann ein Link, wenn das Ziel eindeutig ist.
 - **Original:** Am Ende jeder Seite führt das blaue Symbol zum selben Text bei Gesetze im Internet.
+
+## Was fehlt, und warum
+
+- **„Text fehlt“:** Unsere Quelle enthält nur die Überschrift. Die Seite nennt den Grund, die Fundstelle, das Original, wenn es online steht, und die Stellen, die weiterhelfen.
+- **Teile, die nicht darstellbar sind:** Manche Karten, Formeln und Bilder gibt die Quelle nicht wieder. Ihr Vermerk steht an der Stelle im Text. Das vollständige Original steht im Gesetzblatt, das die Seite als Fundstelle nennt.
+- **Wer hilft weiter?** Das [Bundesamt für Justiz](https://www.bundesjustizamt.de/DE/DasBfJ/Kontakt/Kontakt_node.html), Telefon +49 228 99 410-40, E-Mail [poststelle@bfj.bund.de](mailto:poststelle@bfj.bund.de), gibt Gesetze im Internet mit heraus.
+
+Haben Sie einen fehlenden Text oder einen Fehler gefunden? Schreiben Sie uns: [contact@justsocial.io](mailto:contact@justsocial.io).
 
 ## Aktualität
 

@@ -16,3 +16,11 @@ Die Texte stammen von [Gesetze im Internet](https://www.gesetze-im-internet.de/)
 **Dies ist keine amtliche Fassung.** Ob ein Text heute gilt, haben wir nicht geprüft. Angaben zum Außerkrafttreten stehen auf der Seite, wenn die Quelle sie macht.
 
 <CollectionIndex />
+
+## Was fehlt, und warum
+
+- **„Text fehlt“:** Unsere Quelle enthält nur die Überschrift. Die Seite nennt den Grund, die Fundstelle, das Original, wenn es online steht, und die Stellen, die weiterhelfen.
+- **Teile, die nicht darstellbar sind:** Manche Karten, Formeln und Bilder gibt die Quelle nicht wieder. Ihr Vermerk steht an der Stelle im Text. Das vollständige Original steht im Gesetzblatt, das die Seite als Fundstelle nennt.
+- **Wer hilft weiter?** Das [Bundesamt für Justiz](https://www.bundesjustizamt.de/DE/DasBfJ/Kontakt/Kontakt_node.html), Telefon +49 228 99 410-40, E-Mail [poststelle@bfj.bund.de](mailto:poststelle@bfj.bund.de), gibt Gesetze im Internet mit heraus. Ausdrucke alter Texte aus dem Bundesanzeiger liefert der [Bundesanzeiger Verlag](https://www.bundesanzeiger.de/pub/de/impressum), Telefon 0800 1234339, E-Mail [service@bundesanzeiger.de](mailto:service@bundesanzeiger.de).
+
+Haben Sie einen fehlenden Text oder einen Fehler gefunden? Schreiben Sie uns: [contact@justsocial.io](mailto:contact@justsocial.io).

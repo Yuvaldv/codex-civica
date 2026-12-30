@@ -44,13 +44,15 @@ function describe(data) {
   return {
     name: data.title,
     kind: data.kind,
-    year: data.publication_date ? new Date(data.publication_date).getUTCFullYear() : null,
+    year: data.year ?? (data.publication_date ? new Date(data.publication_date).getUTCFullYear() : null),
     category: data.category ?? null,
     letter: letterOf(data),
     abbreviations: [data.abbreviation, ...(data.abbreviations ?? [])].filter(Boolean).join(' '),
     ended: endOf(data),
     notYet: from && from > iso(Date.now()) ? {from, partly: false} : null,
-    description: shorten(`${data.title}: Volltext mit Angaben zum Stand und Link zur Quelle.`),
+    description: shorten(data.missing_text
+      ? `${data.title}: Der Text fehlt hier noch. Warum er fehlt, wo das Original steht und wer Auskunft gibt.`
+      : `${data.title}: Volltext mit Angaben zum Stand und Link zur Quelle.`),
   };
 }
 

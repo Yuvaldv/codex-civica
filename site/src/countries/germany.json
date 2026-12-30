@@ -211,8 +211,10 @@
         "fields": {
           "category": "Bezeichnung",
           "kind": "Art",
-          "year": "Jahr"
+          "year": "Jahr",
+          "text": "Text"
         },
+        "text": {"here": "Volltext", "file": "Nur Link zum Bundesgesetzblatt"},
         "details": [
           "category",
           "year"

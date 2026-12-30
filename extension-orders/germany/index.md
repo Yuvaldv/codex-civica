@@ -16,3 +16,10 @@ Aufgenommen sind Bekanntmachungen zu Tarifverträgen aus dem Verzeichnis des Bun
 **Dies ist keine amtliche Fassung.** Ob ein Text heute gilt, haben wir nicht geprüft. Die Texte geben den Stand am Tag der Veröffentlichung wieder.
 
 <CollectionIndex />
+
+## Was fehlt, und warum
+
+- **Ältere Bekanntmachungen:** Sie stehen nicht online, meist aus der Zeit vor 2012. Wir hatten keine amtliche Datei, die wir übernehmen konnten.
+- **Wer hilft weiter?** Ausdrucke einzelner Veröffentlichungen liefert der [Bundesanzeiger Verlag](https://www.bundesanzeiger.de/pub/de/impressum), Telefon 0800 1234339, E-Mail [service@bundesanzeiger.de](mailto:service@bundesanzeiger.de). Nennen Sie den Tarifvertrag und das Datum der Bekanntmachung.
+
+Haben Sie einen fehlenden Text oder einen Fehler gefunden? Schreiben Sie uns: [contact@justsocial.io](mailto:contact@justsocial.io).

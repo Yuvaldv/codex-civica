@@ -16,3 +16,11 @@ Die Texte stammen von [Verwaltungsvorschriften im Internet](https://www.verwaltu
 **Dies ist keine amtliche Fassung.** Ob ein Text heute gilt, haben wir nicht geprüft.
 
 <CollectionIndex />
+
+## Was fehlt, und warum
+
+- **Anlagen nur als PDF:** Die Quelle bietet manche Anlagen nur als Datei an. Der Text verlinkt darauf.
+- **Fehlende Abbildungen:** Einzelne Bilder liefert die Quelle selbst nicht aus. Die Seite weist darauf hin.
+- **Wer hilft weiter?** Die Behörde, die die Vorschrift erlassen hat. Sie steht oben auf jeder Seite.
+
+Haben Sie einen fehlenden Text oder einen Fehler gefunden? Schreiben Sie uns: [contact@justsocial.io](mailto:contact@justsocial.io).

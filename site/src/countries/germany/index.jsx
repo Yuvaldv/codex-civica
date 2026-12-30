@@ -71,7 +71,6 @@ function Top({children}) {
       <If name="anyNotIncluded">
         <Notice title="Diese Änderungen sind laut Quelle im Text noch nicht berücksichtigt"><Notes of="notIncluded" /></Notice>
       </If>
-      <If name="missing"><Notice title={status.missing}><p>Die Quelle enthält nur die Überschrift, nicht den Text.</p></Notice></If>
       <If name="wordingFrom">
         <Notice title="Text vom Tag der Veröffentlichung">
           <p>Gesetze im Internet enthält hier nur die Überschrift. Der Text stammt aus {mark('wordingName')} ({mark('wordingFrom')}). Spätere Änderungen sind nicht eingearbeitet.</p>
