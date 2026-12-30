@@ -34,7 +34,9 @@ function textAt(url: string): string {
 const isMissing = (url: string) => /^missing_text: true$/m.test(textAt(url).split('\n---', 1)[0]);
 
 function textDate(url: string): string | null {
-  return textAt(url).match(/^source_revised_at: "(\d{4}-\d\d-\d\d)/m)?.[1] ?? null;
+  const day = textAt(url).match(/^source_revised_at: "(\d{4}-\d\d-\d\d)/m)?.[1] ?? null;
+  // The ministry's list has slips such as 1967. Google calls a day before 1970 invalid, and no list is as old as 1990.
+  return day && day > '1990' && day <= new Date().toISOString().slice(0, 10) ? day : null;
 }
 
 // By default the minifier writes every Hebrew letter as \u05d0: six bytes in place of two,
