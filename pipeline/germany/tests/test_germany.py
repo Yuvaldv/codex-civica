@@ -248,5 +248,18 @@ class Missing(unittest.TestCase):
             self.assertIn("+49 30 1817-2179", text)
 
 
+class Index(unittest.TestCase):
+    def test_an_issue_counted_from_its_second_entry_on(self):
+        from unittest import mock
+        from germany import treaties
+        issue = lambda: [{"page": 2478, "pdf_page": -52}, {"page": 2532, "pdf_page": 2}, {"page": 0, "pdf_page": -2530}]
+        with mock.patch.object(treaties, "pages", return_value=60):
+            treaties.moved(found := issue(), Path(__file__))
+            self.assertEqual([x["pdf_page"] for x in found], [2, 56, -2530])
+        with mock.patch.object(treaties, "pages", return_value=30):  # the PDF lacks pages: nothing is certain
+            treaties.moved(found := issue(), Path(__file__))
+            self.assertEqual([x["pdf_page"] for x in found], [-52, 2, -2530])
+
+
 if __name__ == "__main__":
     unittest.main()

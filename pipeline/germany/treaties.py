@@ -65,13 +65,30 @@ def subject(title: str) -> str:
     return m[0][0].upper() + m[0][1:] if m else "Sonstiges"
 
 
+CONTENTS = {(1995, 15): 1, (1995, 17): 2}  # issues whose list of contents fills two pages, and how many pages the index is wrong for that
+
+
+def moved(issue: list[dict], path: Path) -> None:
+    """The index counts the pages of some issues from the second entry on, so that the first one stands on a page below 1.
+
+    It stands on page 2, like everywhere. This is put right only if all entries are inside the PDF then."""
+    known = [x for x in issue if x["page"] and x["pdf_page"] is not None]
+    least = min((x["pdf_page"] for x in known), default=0)
+    if least < 0 and path.exists() and max(x["pdf_page"] for x in known) + 2 - least <= pages(path):
+        for x in known:
+            x["pdf_page"] += 2 - least
+
+
 def entries() -> tuple[list[dict], dict[tuple[int, int], list[dict]]]:
     items = json.loads((RAW / "index.json").read_text(encoding="utf-8"))
     issues: dict[tuple[int, int], list[dict]] = {}
     for x in items:
         x["title"] = " ".join((x["title"] or "").split())
         issues.setdefault((x["year"], x["number"]), []).append(x)
-    for found in issues.values():
+    for (year, number), found in issues.items():
+        moved(found, RAW / f"bgbl2_{year}_{number}.pdf")
+        for x in found:
+            x["pdf_page"] = (x["pdf_page"] or 0) + CONTENTS.get((year, number), 0)
         found.sort(key=lambda x: (x["pdf_page"] or 0, int(x["id"].rsplit("-", 1)[1])))
     return [x for x in items if x["year"] >= FIRST_DIGITAL and x["pdf_page"] and kind_of(x["title"])], issues
 

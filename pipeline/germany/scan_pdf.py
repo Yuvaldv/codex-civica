@@ -36,7 +36,7 @@ from germany.gazette_pdf import MARK, Line, Reader, _edges, _join, _lines, _runs
 ROOT = Path(__file__).resolve().parents[2]
 KEPT = ROOT / "data/ocr/germany"  # on the branch ocr-germany
 PAGES = 65_000  # what the user has agreed to: $97.50
-IMPRINT = re.compile(r"Herausgeber\s?:|Herausgegeben vom Bundesminister|Das Bundesgesetzblatt erscheint")
+IMPRINT = re.compile(r"Herausgeber\s?[:.]|Herausgegeben vom Bundesminister|Das Bundesgesetzblatt erscheint")
 HEAD = re.compile(r"(?:\d+\s*)?Bundesgesetzblatt,?\s*Jahrgang\s*\d{4}(?:,?\s*Teil\s*II?)?(?:\s*Nr\. ?\d+.*)?(?:\s*\d+)?$|(?:\d+\s*)?Nr\. ?\d+[\s_—–-]*Tag der Ausgabe.*|\d{1,4}$|Bundesgesetzblatt$|Teil II?$"
                   r"|(?:\d+\s*)?Bayerisches Gesetz- und Verordnungsblatt Nr\. ?\d+/\d{4}(?:\s*\d+)?$")
 
@@ -231,6 +231,9 @@ class Page:
             if b[0] in ("-", "¬") and b[6] == "\n" and a[6] == "" and a[0][-1:].isalpha() and c[0][:1].islower():
                 a[6], b[0] = "-", ""  # a divided word whose hyphen Vision counts as a word
         self.words = [w for w in self.words if w[0]]
+        for a, b in zip(self.words, self.words[1:]):
+            if not layer and a[6] == "\n" and re.search(r"[a-zäöüß]-$", a[0]) and b[0][:1].islower() and b[0] not in ("und", "oder", "bzw", "bis", "sowie"):
+                a[0], a[6] = a[0][:-1], "-"  # without a text layer nothing else says that the word goes on
         for a, b in zip(self.words, self.words[1:]):
             if a[0] == "Teil" and b[0] in ("|", "l"):
                 b[0] = "I"
@@ -536,7 +539,7 @@ class ScanReader(Reader):
         kept, inside, imprint, closed = [], None, 0, False
         for x in self.items:
             text = x.text.strip() if isinstance(x, Line) else ""
-            if inside == x.leaf and (x.centre or x.bold or re.fullmatch(r"(?:Bekanntmachung|Gesetz|Verordnung|Abkommen|Vereinbarung|Hinweis)", text)) and re.match(r"(?:Bekanntmachung|Gesetz|Verordnung|Berichtigung|Hinweis|Abkommen|Vertrag|Vereinbarung|Übereinkommen|Protokoll|Artikel|Anlage|Anhang|§|\w+ (?:Verordnung|Gesetz))", text) and len(text) < 90:
+            if inside == x.leaf and (x.centre or x.bold or re.fullmatch(r"(?:Bekanntmachung|Gesetz|Verordnung|Abkommen|Vereinbarung|Hinweis)", text)) and re.match(r"(?:Bekanntmachung|Gesetz|Verordnung|Berichtigung|Hinweis|Abkommen|Vertrag|Vereinbarung|Übereinkommen|Protokoll|Artikel|Anlage|Anhang|§|\w+ (?:Verordnung|Gesetz))", text) and len(text) < 90 and text != "Bekanntmachungen,":  # the imprint has this word on a line of its own
                 inside = None
             elif closed and not re.search(r"Bundesanzeiger|Postvertriebsst|Postfach|Gebühr bezahlt|\bZ ?\d{4,5}|^[\d.,]+ ?%", text):
                 inside = None
