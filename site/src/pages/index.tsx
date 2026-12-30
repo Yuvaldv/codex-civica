@@ -20,6 +20,8 @@ export default function Home(): ReactNode {
             '@type': 'WebSite',
             name: siteConfig.title,
             url: siteConfig.url + siteConfig.baseUrl,
+            description: siteConfig.tagline,
+            publisher: {'@type': 'Organization', name: 'JustSocial', url: 'https://www.justsocial.io'},
             inLanguage: [...new Set([...READY.map(({lang}) => lang), 'en'])],
           })}
         </script>

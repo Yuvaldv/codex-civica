@@ -47,6 +47,11 @@
     "nothing": "לא נמצא טקסט שכולל את כל המילים. אפשר לנסות פחות מילים.",
     "moreResults": "עוד תוצאות"
   },
+  "siteMap": {
+    "all": "מפת האתר", "title": "מפת האתר: {collection}",
+    "pageTitle": "מפת האתר: {collection}, עמוד {page} מתוך {pages}",
+    "description": "רשימה מלאה של {collection} במפת האתר, מ־{first} עד {last}."
+  },
   "accessibility": {
     "title": "נגישות", "close": "סגירה", "reset": "איפוס ההגדרות", "statement": "הצהרת נגישות (באנגלית)",
     "size": "גודל טקסט", "smaller": "הקטנת הטקסט", "larger": "הגדלת הטקסט",

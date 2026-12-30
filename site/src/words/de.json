@@ -47,6 +47,11 @@
     "nothing": "Kein Text enthält alle diese Wörter. Versuchen Sie es mit weniger Wörtern.",
     "moreResults": "Weitere Ergebnisse"
   },
+  "siteMap": {
+    "all": "Seitenübersicht", "title": "Seitenübersicht: {collection}",
+    "pageTitle": "Seitenübersicht: {collection}, Seite {page} von {pages}",
+    "description": "Vollständige Liste: {collection}, aus der Seitenübersicht: von „{first}“ bis „{last}“."
+  },
   "accessibility": {
     "title": "Barrierefreiheit", "close": "Schließen", "reset": "Einstellungen zurücksetzen", "statement": "Erklärung zur Barrierefreiheit (Englisch)",
     "size": "Textgröße", "smaller": "Text verkleinern", "larger": "Text vergrößern",

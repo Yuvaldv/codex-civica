@@ -47,6 +47,11 @@
     "nothing": "No text holds all of these words. Try fewer words.",
     "moreResults": "More results"
   },
+  "siteMap": {
+    "all": "Site map", "title": "Site map: {collection}",
+    "pageTitle": "Site map: {collection}, page {page} of {pages}",
+    "description": "A full list of {collection}, from the site map: from “{first}” to “{last}”."
+  },
   "accessibility": {
     "title": "Accessibility", "close": "Close", "reset": "Reset settings", "statement": "Accessibility policy",
     "size": "Text size", "smaller": "Smaller text", "larger": "Larger text",

@@ -7,6 +7,7 @@ import COUNTRIES from './src/countries';
 import crossLinks from './scripts/remark-cross-links';
 import textPages, {pagesOf} from './scripts/text-pages';
 import {EARLY as a11yEarly} from './src/a11ySettings';
+import siteMap from './scripts/site-map';
 import singleH1 from './scripts/remark-single-h1';
 import {remarkFutureNotes} from './scripts/future-notes';
 
@@ -74,11 +75,6 @@ const config: Config = {
   url: 'https://codexcivica.org',
   baseUrl: '/',
 
-  // Until Israel is complete, search engines are told not to list any page, and there is no sitemap.
-  // To open the site to them: remove this line, and add the sitemap to static/robots.txt again:
-  // Sitemap: <address of the site>/sitemap.xml
-  noIndex: true,
-
   organizationName: 'Yuvaldv',
   projectName: 'codex-civica',
   trailingSlash: false,
@@ -145,6 +141,7 @@ const config: Config = {
       ['@docusaurus/plugin-content-docs', {id: `${collection.country.key}-${collection.name}`, ...docsOf(collection)}] as [string, any]),
     hebrewAsText,
     textPages,
+    siteMap,
     [
       '@docusaurus/plugin-client-redirects',
       {
@@ -199,6 +196,7 @@ const config: Config = {
             {label: 'Terms & Conditions', to: '/terms'},
             {label: 'Privacy Policy', to: '/privacy'},
             {label: 'Accessibility', to: '/accessibility'},
+            {label: 'Site map', to: '/site-map'},
           ],
         },
       ],

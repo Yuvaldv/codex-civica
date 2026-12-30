@@ -72,3 +72,10 @@ one that changed. The pages stay static, with no server-side rendering.
   folder in the bucket.
 - To work out: what the countries share (home page, menu, styles, the list of laws for the search by name), the
   full-text search, whose index is one for the whole site now, and links and redirects between countries.
+
+## Search engines
+
+The site is open to them since 2026-12-30, by the owner's decision: the home page, the pages about the site and every published
+country. Closed by `noindex` and left out of `sitemap.xml`: drafts, pages with `missing_text`, and the search page. A country opens
+by itself when it gets `ready`. `/site-map` (`site/scripts/site-map.js`) has a plain link to every text, since the lists of the large
+collections are drawn in the browser.

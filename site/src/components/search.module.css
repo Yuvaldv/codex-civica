@@ -167,3 +167,19 @@
   background: #0f766e;
   color: #fff;
 }
+
+/* The numbers of the pages of a list in the site map. */
+.pages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.8rem 0;
+}
+
+.pages > * {
+  min-width: 2.4rem;
+  padding: 0.3rem 0.6rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 6px;
+  text-align: center;
+}

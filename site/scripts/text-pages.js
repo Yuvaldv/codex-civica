@@ -125,7 +125,8 @@ module.exports = function textPages({siteConfig, baseUrl}) {
         const {lists} = require('./generate-law-index');
         const names = new Map(lists(country).laws.map(({id, name}) => [id, name]));
         const mouldFile = path.join(outDir, folder, ':id.html');
-        const {root, pieces} = cut(fs.readFileSync(mouldFile, 'utf8'));
+        // The minifier takes the quotes off a value without spaces, as a mark is; what comes in its place needs them.
+        const {root, pieces} = cut(fs.readFileSync(mouldFile, 'utf8').replace(/=(@@[\w.]+@@)(?=[\s>])/g, '="$1"'));
         fs.unlinkSync(mouldFile);
         for (const id of idsIn(files)) {
           const {data, content: whole} = matter(fs.readFileSync(path.join(ROOT, files, `${id}.md`), 'utf8'));
