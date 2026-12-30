@@ -294,6 +294,7 @@ def main() -> int:
     parser.add_argument("--list", action="store_true")
     parser.add_argument("--every", type=int, default=1, help="a sample: every n-th entry")
     parser.add_argument("--max-pages", type=int, default=1000, help="a sample: only entries of at most so many pages")
+    parser.add_argument("--workers", type=int, default=4)
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()
     wanted, issues = entries()
@@ -304,7 +305,7 @@ def main() -> int:
     wanted = [x for x in wanted if (not args.id or x["id"] in args.id) and (not args.year or x["year"] in args.year)]
     wanted = [x for x in wanted if (x["num_pages"] or 1) <= args.max_pages][::args.every]
     ready = [x for x in wanted if (RAW / f"bgbl2_{x['year']}_{x['number']}.pdf").exists()]
-    with ProcessPoolExecutor(10) as pool:
+    with ProcessPoolExecutor(args.workers) as pool:
         results = list(pool.map(safe, [(x, issues[x["year"], x["number"]]) for x in ready], chunksize=2))
     by_id = {x["id"]: x for x in ready}
     failed = {i: e for i, _, _, e in results if e}

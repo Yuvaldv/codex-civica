@@ -25,7 +25,8 @@ sys.path.insert(0, str(ROOT / "pipeline"))
 from common.law_model import flatten  # noqa: E402
 from germany import treaties  # noqa: E402
 from germany.fetch_treaties import RAW  # noqa: E402
-from germany.scan_pdf import KEPT, ScanReader, read_page  # noqa: E402
+from germany.gazette_pdf import Line  # noqa: E402
+from germany.scan_pdf import KEPT, ScanReader, read_page, vocabulary  # noqa: E402
 from germany.scan_texts import gaps  # noqa: E402
 from germany.treaties import FIRST_DIGITAL, OUT, entries, kind_of, pages  # noqa: E402
 
@@ -64,7 +65,7 @@ def span(x: dict, issue: list[dict]) -> range:
         x = next(y for y in issue if y["id"] == x["id"])
     # Not the next one on the same page: the index does not always have them in the order of the page.
     after = next((y for y in issue if (y["pdf_page"] or 0) > x["pdf_page"]), None)
-    return range(x["pdf_page"], min(after["pdf_page"] if after else length, length) + 1)
+    return range(max(x["pdf_page"], 1), min(after["pdf_page"] if after else length, length) + 1)
 
 
 def cut_off(x: dict, issue: list[dict]) -> bool:
@@ -122,6 +123,11 @@ def places(reader: ScanReader) -> list[str]:
         if uneven(" ".join(texts)):  # a quotation can go over several paragraphs, but it ends in its article
             out += [f"Anführungszeichen in „{' '.join(t.split())[:80]}“" for t in texts if uneven(t)]
         out += [f"Trennung in „{m[0]}“" for t in texts for m in re.finditer(r"\w+[.,:;]-\s\w+", t)]
+    here = {x.leaf for x in reader.items}
+    out += [f"PDF-Seite {s.number}: Wörter in einer Abbildung, nicht übernommen: {' · '.join(' '.join(w[0] for w in x) for x in s.on_pictures)[:300]}" for s in reader.sheets if s.on_pictures and s.number in here]
+    articles = [int(m[1]) for x in reader.items if isinstance(x, Line) and (m := re.match(r"\W?\s?Artikel (\d+)\b(?! (?:Abs|Buchst|Nr|Satz|und|bis|des|der))", x.text.strip()))]
+    jumps = [(a, b) for a, b in zip(articles, articles[1:]) if b > a + 1 and not set(range(a + 1, b)) & set(articles)]
+    out += [f"Nummerierung: nach Artikel {a} folgt Artikel {b}" for a, b in jumps]
     return out + [f"Nummerierung: nach „{a}“ folgt „{b}“" for a, b in gaps(getattr(reader, "tree", []))]
 
 
@@ -142,7 +148,7 @@ def safe(job: tuple) -> tuple:
             issue = as_printed(*job)
             ident, body, facts, errors = treaties.convert(next(y for y in issue if y["id"] == ident), issue, scan=keep)
         if held:
-            errors = errors + [n for n in held[0].notes if "imprint" in n]
+            errors = errors + ([held[0].incomplete] if held[0].incomplete else []) + [n for n in held[0].notes if "imprint" in n]
             facts["doubts"] = places(held[0])
         return ident, body, facts, errors
     except Exception as error:  # noqa: BLE001 - every entry that fails is reported
@@ -200,29 +206,29 @@ def main() -> int:
         print(failed, "pages failed")
         print("paid so far:", (KEPT / "pages-used.txt").read_text())
         return 0
-    with ProcessPoolExecutor(args.workers) as pool:
-        results = list(pool.map(safe, [(x, issues[x["year"], x["number"]]) for x in wanted]))
     by_id = {x["id"]: x for x in wanted}
     folder = RAW / "scan-samples"  # what each run read, also where it failed
     folder.mkdir(exist_ok=True)
     report = RAW / "scans-failed.json"
     failed = json.loads(report.read_text(encoding="utf-8")) if report.exists() else {}
     good = 0
-    for ident, body, facts, errors in results:
-        good += not errors
-        failed.pop(ident, None)
-        if errors:
-            failed[ident] = errors
-        if not args.dry_run:
+    vocabulary()  # once, before the processes divide
+    with ProcessPoolExecutor(args.workers) as pool:
+        for ident, body, facts, errors in pool.map(safe, [(x, issues[x["year"], x["number"]]) for x in wanted]):
+            good += not errors
+            failed.pop(ident, None)
             if errors:
-                (OUT / f"{ident}.md").unlink(missing_ok=True)
-            else:
-                treaties.write(by_id[ident], body, facts, {"recognised": True, "uncertain": facts["doubts"], "generated_by": "pipeline/germany/scan_treaties.py"})
-        (folder / f"{ident}.md").write_text(body, encoding="utf-8")
-        print("FAIL" if errors else "ok", ident, by_id[ident]["title"][:80], "|", len(body), "doubts", len(facts.get("doubts", [])), "pictures", facts.get("pictures"),
-              "alone", facts.get("alone"), facts.get("foreign"), "|", "; ".join(errors)[:260])
+                failed[ident] = errors
+            if not args.dry_run:
+                if errors:
+                    (OUT / f"{ident}.md").unlink(missing_ok=True)
+                else:
+                    treaties.write(by_id[ident], body, facts, {"recognised": True, "uncertain": facts["doubts"], "generated_by": "pipeline/germany/scan_treaties.py"})
+            (folder / f"{ident}.md").write_text(body, encoding="utf-8")
+            print("FAIL" if errors else "ok", ident, by_id[ident]["title"][:80], "|", len(body), "doubts", len(facts.get("doubts", [])), "pictures", facts.get("pictures"),
+                  "alone", facts.get("alone"), facts.get("foreign"), "|", "; ".join(errors)[:260], flush=True)
     report.write_text(json.dumps(failed, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(good, "of", len(results), "passed")
+    print(good, "of", len(wanted), "passed")
     return 0
 
 

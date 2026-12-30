@@ -22,6 +22,7 @@ from concurrent.futures import ThreadPoolExecutor
 from difflib import SequenceMatcher
 from functools import lru_cache
 from pathlib import Path
+from types import SimpleNamespace
 from statistics import median
 
 import numpy as np
@@ -30,7 +31,7 @@ from PIL import Image
 
 from common.vision import Budget, LONG_SIDE, read_pdf
 from common.law_model import Node, Run, flatten
-from germany.gazette_pdf import MARK, Line, Reader, _join, _runs
+from germany.gazette_pdf import MARK, Line, Reader, _edges, _join, _lines, _runs
 
 ROOT = Path(__file__).resolve().parents[2]
 KEPT = ROOT / "data/ocr/germany"  # on the branch ocr-germany
@@ -110,9 +111,13 @@ def second(pdf: Path, n: int) -> list[tuple]:
     return [(html.unescape(m[5]), *(float(m[k]) for k in range(1, 5))) for m in re.finditer(r'<word xMin="([\d.-]+)" yMin="([\d.-]+)" xMax="([\d.-]+)" yMax="([\d.-]+)">(.*?)</word>', text)]
 
 
-def drawings(ink: np.ndarray, words: list) -> list[tuple]:
-    """Maps, plans and formulas: where much ink lies together that is no word. In pixels."""
+def drawings(ink: np.ndarray, words: list, lines: list[tuple]) -> list[tuple]:
+    """Maps, plans and formulas: where much ink lies together that is no word and no line of a table. In pixels."""
     rest = ink.copy()
+    for x0, y0, x1, y1 in lines:
+        for k in range(y0, y1, 60):
+            x = int(x0 + (x1 - x0) * (k - y0) / max(y1 - y0, 1))
+            rest[k:k + 60, max(x - 9, 0):x + 10] = False
     for w in words:
         rest[max(0, w[2] - 6):w[4] + 8, max(0, w[1] - 6):w[3] + 6] = False
     cell = 30
@@ -137,6 +142,85 @@ def drawings(ink: np.ndarray, words: list) -> list[tuple]:
     return out
 
 
+def ruled(ink: np.ndarray, least: int, step: int = 60) -> list[tuple[int, int, int, int]]:
+    """Vertical lines as (x, y, x, y) of their ends, in pixels: ink without a break over at least so many strips of the picture.
+    A line may lean, as the page does. Letters leave white between one line of text and the next."""
+    thick = ink | np.roll(ink, 1, axis=1) | np.roll(ink, -1, axis=1)
+    open_ones, out = [], []
+    for k in range(ink.shape[0] // step):
+        hits = np.flatnonzero(thick[k * step:(k + 1) * step].mean(axis=0) > 0.88)
+        groups = np.split(hits, np.flatnonzero(np.diff(hits) > 3) + 1) if len(hits) else []
+        places = [int(g.mean()) for g in groups if len(g) < 14]  # broader is a shadow or a picture
+        for x in places:
+            line = next((r for r in open_ones if abs(r[2] - x) <= 5 and k - r[3] <= 2), None)
+            if line:
+                line[2], line[3] = x, k
+            else:
+                open_ones.append([x, k, x, k])
+        out += [r for r in open_ones if k - r[3] > 2]
+        open_ones = [r for r in open_ones if k - r[3] <= 2]
+    lines = []
+    for x0, a, x1, b in out + open_ones:
+        if b - a + 1 < least:
+            continue
+        top, bottom = a * step, (b + 1) * step
+        while top > 0 and thick[max(top - 4, 0):top, x0 - 2:x0 + 3].any():
+            top -= 4
+        while bottom < ink.shape[0] and thick[bottom:bottom + 4, x1 - 2:x1 + 3].any():
+            bottom += 4
+        lines.append((x0, top, x1, bottom))
+    return lines
+
+
+class Grid:
+    """A ruled table, as gazette_pdf asks for it. Its lines are found in the picture. Most tables of the gazette have lines
+    between the columns only: there a new row begins below a white band that goes through all columns."""
+    def __init__(self, cells: list[tuple]):
+        self.cells = cells
+        self.bbox = (min(c[0] for c in cells), min(c[1] for c in cells), max(c[2] for c in cells), max(c[3] for c in cells))
+        rows: dict[float, list] = {}
+        for c in cells:
+            rows.setdefault(c[1], []).append(c)
+        self.rows = [SimpleNamespace(cells=r) for r in rows.values()]
+
+
+def grids(upright: list[tuple], level: list[tuple], chars: list[dict]) -> list[Grid]:
+    out = []
+    level = sorted(level, key=lambda r: r[1])
+    free = list(upright)
+    while free:
+        ups, flats = [free.pop()], []
+        while True:  # what touches each other is one table
+            more = [h for h in level if h not in flats and any(h[0] - 6 <= u[0] <= h[2] + 6 and u[1] - 6 <= h[1] <= u[3] + 6 for u in ups)]
+            flats += more
+            also = [u for u in free if any(h[0] - 6 <= u[0] <= h[2] + 6 and u[1] - 6 <= h[1] <= u[3] + 6 for h in flats)]
+            ups += also
+            free = [u for u in free if u not in also]
+            if not more and not also:
+                break
+        if len(ups) < 2 or len(flats) < 2:
+            continue
+        left, right = min([h[0] for h in flats] + [u[0] for u in ups]), max([h[2] for h in flats] + [u[0] for u in ups])
+        whole = [h[1] for h in flats if h[2] - h[0] > 0.9 * (right - left)]
+        if not whole or right - left < 150:
+            continue
+        ys = _edges(whole + [min(u[1] for u in ups), max(u[3] for u in ups)])
+        cells = []
+        for top, bottom in zip(ys, ys[1:]):
+            xs = _edges([left, right] + [u[0] for u in ups if min(u[3], bottom) - max(u[1], top) > 0.7 * (bottom - top)])
+            inside = sorted((c["top"], c["bottom"], c["size"]) for c in chars if c["text"].strip() and left <= (c["x0"] + c["x1"]) / 2 <= right and top <= (c["top"] + c["bottom"]) / 2 < bottom)
+            cuts, low = [top], None
+            for a, b, size in inside:
+                if low is not None and a - low > 0.42 * size:
+                    cuts.append((a + low) / 2)
+                low = b if low is None else max(low, b)
+            cuts.append(bottom)
+            cells += [(x0, y0, x1, y1) for y0, y1 in zip(cuts, cuts[1:]) for x0, x1 in zip(xs, xs[1:])]
+        if max(len({c[0] for c in cells if c[1] == y}) for y in {c[1] for c in cells}) > 1:
+            out.append(Grid(cells))
+    return out
+
+
 class Page:
     """What gazette_pdf.Reader asks of a page of pdfplumber."""
     def __init__(self, read: dict, ink: np.ndarray, width: float, height: float, layer: list[tuple] = ()):
@@ -154,8 +238,15 @@ class Page:
                 a[6] = ""  # Vision's own space: none is printed before these signs
         if read.get("turn"):
             raise ValueError("the page is printed sideways")
-        scale = width / read["w"]
-        self.images = [{"x0": a * scale, "top": b * scale, "x1": c * scale, "bottom": d * scale, "width": (c - a) * scale, "height": (d - b) * scale} for a, b, c, d in drawings(ink, self.words)]
+        scale = width / (read["w"] or 1)  # a blank page has no size
+        down, across = ruled(ink, 3), ruled(ink.T, 12)
+        flat = ink.T.copy()
+        for x0, y0, x1, y1 in across:
+            for k in range(y0, y1, 60):
+                x = int(x0 + (x1 - x0) * (k - y0) / max(y1 - y0, 1))
+                flat[k:k + 60, max(x - 9, 0):x + 10] = False
+        found = drawings(flat.T, self.words, down)
+        self.images = [{"x0": a * scale, "top": b * scale, "x1": c * scale, "bottom": d * scale, "width": (c - a) * scale, "height": (d - b) * scale} for a, b, c, d in found]
         self.unsure: dict[int, int] = {}  # which words belong to which doubt
         self.changed: list[tuple[str, str]] = []
         self.doubts: list[tuple[str, str]] = []  # (the word, the words around it)
@@ -167,6 +258,9 @@ class Page:
                 lines.append(line)
                 line = []
         lines += [line] if line else []
+        # Names on a map belong to the picture, which is left out.
+        self.on_pictures = [x for x in lines if len(x) <= 4 and any(a < (x[0][1] + x[-1][3]) / 2 < c and b < (x[0][2] + x[0][4]) / 2 < d for a, b, c, d in found)]
+        lines = [x for x in lines if x not in self.on_pictures]
         self.slope = self._slope(lines, ink)
         sizes = [median(w[4] - w[2] for w in x) for x in lines for _ in x]
         usual = median(sizes) if sizes else 30
@@ -204,6 +298,16 @@ class Page:
                     self._add(c, (w[1] + lean + k * step) * scale, (w[1] + lean + (k + 1) * step) * scale, bottom, points, font, self.unsure.get(id(w)), lean * scale)
                 if w[6] == " ":
                     self._add(" ", (w[3] + lean) * scale, (w[3] + lean) * scale + 0.2 * points, bottom, points, font, None, lean * scale)
+
+        place = lambda x, y: ((x + self.slope * y) * scale, (y - self.slope * x) * scale)
+        upright = [(*place(a, b), *place(c, d)) for a, b, c, d in down]
+        level = [(*place(b, a), *place(d, c)) for a, b, c, d in across]
+        self.lines = upright + level
+        self.grids = grids(upright, level, self.chars) if upright and level else []
+
+    def crop(self, box: tuple, strict: bool = True) -> SimpleNamespace:
+        inside = [c for c in self.chars if box[0] <= c["x0"] <= box[2] and box[1] <= c["top"] <= box[3]]
+        return SimpleNamespace(extract_text=lambda: "\n".join(x.text for x in _lines(inside, 0)))
 
     def _compare(self, layer: list[tuple], scale: float) -> None:
         """Every word of Vision beside what the text layer has in the same place."""
@@ -279,7 +383,7 @@ class Page:
         return median(found) if len(found) > 5 else 0.0
 
     def find_tables(self) -> list:
-        return []
+        return self.grids
 
     def close(self) -> None:
         pass
@@ -364,9 +468,26 @@ class ScanReader(Reader):
         self.notes, self.items, self.dropped = [], [], []
         for n, page in zip(numbers, self.sheets):
             page.number = n
+            self.dropped += [" ".join(w[0] for w in x) for x in page.on_pictures]
             self._page(page, n, HEAD)
+        self.incomplete = self._incomplete(numbers)
+        self.scanned = 0  # a drawing that fills the page is a picture that is left out, not a page nobody read
         self._without_imprint()
         self._even_out()
+
+    def _incomplete(self, numbers: list[int]) -> str | None:
+        """Pages that the PDF of the source lacks: an empty one between others, or a jump in the printed page numbers."""
+        full = [n for n, sheet in zip(numbers, self.sheets) if len(sheet.words) > 5]
+        if empty := [n for n, sheet in zip(numbers, self.sheets) if not sheet.words and full and full[0] < n < full[-1]]:
+            return f"page {empty[0]} of the PDF is empty in the source"
+        steps = []
+        for n, sheet in zip(numbers, self.sheets):
+            top = " ".join(w[0] for w in sorted((w for w in sheet.words if w[2] < 0.09 * LONG_SIDE), key=lambda w: w[1]))
+            if re.search(r"Bundesgesetzblatt|Tag der Ausgabe|ausgegeben zu", top) and (m := re.match(r"(\d{1,4})\b(?!\.)", top) or re.search(r"(?<!\d )(?<!\. )\b(\d{1,4})$", top)):
+                steps.append((int(m[1]) - n, n))
+        kept = [(s, n) for k, (s, n) in enumerate(steps) if any(s == t for t, _ in steps[max(k - 2, 0):k] + steps[k + 1:k + 3])]  # one misread number is no jump
+        jump = next((b for a, b in zip(kept, kept[1:]) if 0 < b[0] - a[0] < 40), None)
+        return f"pages are missing before page {jump[1]} of the PDF of the source" if jump else None
 
     def _extent(self, body: list[Line]) -> tuple[float, float]:
         """Without specks beside the text, which were read as a letter."""
@@ -374,7 +495,30 @@ class ScanReader(Reader):
         for x in [x for x in body if len(x.text.strip()) <= 2 and (x.x1 < left - 5 or x.x0 > right + 5)]:
             body.remove(x)
             self.dropped.append(x.text)
-        return super()._extent(body)
+        left, right = super()._extent(body)
+        # A sign at the edge of the sheet can stick to a line: an edge is where several lines begin or end.
+        starts, ends = sorted(x.x0 for x in body), sorted((x.x1 for x in body), reverse=True)
+        if len(body) > 15:
+            left = next((a for a, b in zip(starts, starts[2:]) if b - a < 14), left)
+            right = next((a for a, b in zip(ends, ends[2:]) if a - b < 14), right)
+        return left, right
+
+    def _gutter(self, body: list[Line], guess: float) -> float:
+        """A scan does not lie exactly in the middle: the white strip near the place where it should be."""
+        places = [round(guess) + k for k in range(-16, 17)]
+        inked = [[(c["x0"], c["x1"]) for c in x.chars if not c["text"].isspace() and guess - 30 < c["x0"] < guess + 30] for x in body]
+        crossed = [sum(any(a < g + 0.5 and b > g - 0.5 for a, b in row) for row in inked) for g in places]
+        least = min(crossed)
+        runs, run = [], []
+        for g, n in zip(places, crossed):
+            if n <= least + 0.01 * len(body):
+                run.append(g)
+            elif run:
+                runs.append(run)
+                run = []
+        runs += [run] if run else []
+        best = max(runs, key=lambda r: (len(r), -abs((r[0] + r[-1]) / 2 - guess)))
+        return (best[0] + best[-1]) / 2 if len(best) > 3 else guess
 
     def _without_imprint(self) -> None:
         """Who publishes the gazette and what it costs, up to the next notice on the page or to its end."""
@@ -414,6 +558,8 @@ class ScanReader(Reader):
             if not isinstance(x, Line):
                 title = False
                 continue
+            if re.fullmatch(r"\W?\s?(?:Artikel|Art\.) \d+[a-z]?", x.text.strip()) and x.x0 > (x.right or 540) - 60 - (170 if x.right else 420):
+                x.bold = x.centre = True  # on a line of its own, set in: a heading, also where it is a little off the middle
             full = x.x1 - x.x0 > 0.6 * ((x.right or 540) - 60)
             item = full and MARK.match(x.text.strip())
             if item or not x.centre and not (title and x.bold) and (full or x.text.rstrip().endswith("-")):

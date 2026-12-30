@@ -358,6 +358,10 @@ class Reader:
         """The left and right edge of the text of a page."""
         return min((x.x0 for x in body), default=0), max((x.x1 for x in body), default=0)
 
+    def _gutter(self, body: list[Line], guess: float) -> float:
+        """The middle of the white between two columns."""
+        return guess
+
     def _zoned(self, page, number: int, frame: re.Pattern, chars: list, found: list) -> None:
         """A page of the Bundesgesetzblatt: bands of one, two or three columns, each column read from top to bottom."""
         body = []
@@ -382,7 +386,7 @@ class Reader:
         if width < 380:
             left, right = min(left, 60), max(right, page.width - 60)
             width = right - left
-        layouts = [(3, [left + width / 3, left + 2 * width / 3]), (2, [left + width / 2])] if width > 380 else []
+        layouts = [(3, [self._gutter(body, left + width / 3), self._gutter(body, left + 2 * width / 3)]), (2, [self._gutter(body, left + width / 2)])] if width > 380 else []
 
         def sides(line: Line, gutters: list[float]) -> set[int] | None:
             """In which columns the line has text; None if it runs across a gutter."""
@@ -436,7 +440,7 @@ class Reader:
             bands = split
         for count, gutters, lines in bands:
             top = min(x.top for x in lines)
-            edges = [left - 5, *gutters, right + 5]
+            edges = [float("-inf"), *gutters, float("inf")]
             for column in range(count):
                 zone = len(self.zones) + 1
                 if count == 1:
