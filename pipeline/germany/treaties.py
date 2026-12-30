@@ -104,6 +104,10 @@ def order(items: list, raw: str, few: float = 0.04) -> list[str]:
     """Every line must stand in one piece in the second reading too: two columns read as one line would not."""
     whole = plain(raw)
     lines, apart = lines_apart(items, whole)
+    # One page whose columns are mixed must not hide among the hundreds of a long treaty.
+    each, wrong = Counter(x.leaf for x in lines), Counter(x.leaf for x in apart)
+    if bad := [n for n in wrong if wrong[n] > max(5, 0.15 * each[n])]:
+        return [f"page {n} of the PDF: {wrong[n]} of {each[n]} lines stand otherwise in the second reading: “{next(x.text for x in apart if x.leaf == n)[:70]}”" for n in bad[:5]]
     apart = [x.text for x in apart]
     # In tables every word must be one there: lines that are no table's cut words in two.
     known = set(re.findall(r"[^\W\d_]+", raw))

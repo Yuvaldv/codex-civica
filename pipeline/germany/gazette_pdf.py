@@ -418,6 +418,12 @@ class Reader:
             above, below = max(t[0] for t in tops), min(t[-1] for t in tops)
             return all(sum(above - 12 <= y <= below + 12 for y in t) >= 3 for t in tops)
 
+        def middle(part: list[Line], gutters: list[float]) -> bool:
+            """Of three columns the one in the middle begins far left of the middle of the page; the right one of two does not."""
+            half = (gutters[0] + gutters[1]) / 2
+            starts = [min(xs) for x in part if (xs := [c["x0"] for c in x.chars if not c["text"].isspace() and gutters[0] < (c["x0"] + c["x1"]) / 2 <= gutters[1]])]
+            return sum(x < half - 8 for x in starts) >= 0.5 * len(starts)
+
         bands: list[tuple[int, list[float], list[Line]]] = [(1, [], body)]
         for count, gutters in layouts:
             split = []
@@ -437,7 +443,7 @@ class Reader:
                     while j > i and i < len(lines) and count == 3 and sides(lines[i], gutters) == {1}:  # a centred line above
                         plain.append(lines[i])
                         i += 1
-                    if both >= 3 and both > 0.25 * (j - i) or abreast(lines[i:j], gutters):
+                    if (both >= 3 and both > 0.25 * (j - i) or abreast(lines[i:j], gutters)) and (count < 3 or middle(lines[i:j], gutters)):
                         if plain:
                             split.append((1, [], plain))
                             plain = []
