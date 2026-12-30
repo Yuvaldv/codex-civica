@@ -52,7 +52,7 @@
     "pageTitle": "Seitenübersicht: {collection}, Seite {page} von {pages}",
     "description": "Vollständige Liste: {collection}, aus der Seitenübersicht: von „{first}“ bis „{last}“."
   },
-  "cookies": {"label": "Cookies", "text": "Diese Website verwendet keine Cookies.", "approve": "Akzeptieren"},
+  "cookies": {"label": "Cookies", "text": "Diese Website verwendet keine Cookies und kein Tracking.", "approve": "Akzeptieren"},
   "accessibility": {
     "title": "Barrierefreiheit", "close": "Schließen", "reset": "Einstellungen zurücksetzen", "statement": "Erklärung zur Barrierefreiheit (Englisch)",
     "size": "Textgröße", "smaller": "Text verkleinern", "larger": "Text vergrößern",
