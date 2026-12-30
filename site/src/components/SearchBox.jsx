@@ -3,7 +3,7 @@ import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import {useHistory} from '@docusaurus/router';
 import {READY, useCountry} from '../countryConfig';
-import {findByName, lawPath, loadCollection} from '../lawIndex';
+import {findByName, loadCollection} from '../lawIndex';
 import {say, wordsFor} from '../words';
 import styles from './search.module.css';
 
@@ -37,7 +37,7 @@ export default function SearchBox({country = undefined, initial = '', className 
   };
   const submit = e => {
     e.preventDefault();
-    if (active >= 0 && matches[active]) go(lawPath(matches[active]));
+    if (active >= 0 && matches[active]) go(matches[active].path);
     else if (query.trim()) {
       // From a page of no country, the text is searched in the country where a name fits best.
       const where = READY.length < 2 ? null : own?.ready ? own.key : matches[0]?.country;
@@ -79,8 +79,8 @@ export default function SearchBox({country = undefined, initial = '', className 
         <div className={styles.suggestions}>
           <ul id={listId} role="listbox" aria-label={words.suggestions}>
             {matches.map((law, i) => (
-              <li key={lawPath(law)} id={`${listId}-${i}`} role="option" aria-selected={i === active}>
-                <Link to={lawPath(law)} dir="auto" tabIndex={-1} onClick={() => setOpen(false)}>{law.name}</Link>
+              <li key={law.path} id={`${listId}-${i}`} role="option" aria-selected={i === active}>
+                <Link to={law.path} dir="auto" tabIndex={-1} onClick={() => setOpen(false)}>{law.name}</Link>
               </li>
             ))}
           </ul>

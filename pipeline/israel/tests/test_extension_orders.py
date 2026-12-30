@@ -11,7 +11,7 @@ sys.path.insert(0, str(ROOT / "pipeline"))
 from israel import extension_orders as orders  # noqa: E402
 from israel.pdf_text import logical  # noqa: E402
 
-PAGES = sorted(p for p in orders.PAGES_DIR.glob("*.md") if p.stem not in {"index", "page"})
+PAGES = sorted(p for p in orders.PAGES_DIR.glob("*.md") if p.stem not in {"index", "page"} and "\nmissing_text: true\n" not in p.read_text(encoding="utf-8")[:3000])
 TEXTS = {p.stem: p.read_text(encoding="utf-8") for p in PAGES}
 
 

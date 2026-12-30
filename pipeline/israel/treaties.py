@@ -655,6 +655,11 @@ def describe(entry: dict, rows: dict[int, list[dict]]) -> dict:
     }
 
 
+def shorter(title: str) -> str:
+    title = title.rstrip(". ")
+    return title if len(title) <= 90 else title[:90].rsplit(" ", 1)[0].rstrip(" ,-(") + "…"
+
+
 def frontmatter(t: dict, recognised: bool = False) -> str:
     lines = [f"title: {quote(t['title'])}", "hide_table_of_contents: true"]
     lines += [f"{k}: {t[k]}" for k in ("number", "year", "signed", "in_force") if t[k]]
@@ -736,7 +741,7 @@ def main() -> int:
     with ProcessPoolExecutor(mp_context=get_context("fork")) as pool:
         results = list(pool.map(convert_one, listed, chunksize=4))
     pages = {t["id"]: page for t, (page, _) in zip(listed, results) if page}
-    others = [t for t in listed if t["id"] not in pages]
+    others = [{**t, "reason": reason} for t, (_, reason) in zip(listed, results) if t["id"] not in pages]  # missing.py makes their pages
     if not args.dry_run:
         PAGES_DIR.mkdir(parents=True, exist_ok=True)
         for old in PAGES_DIR.glob("*.md"):

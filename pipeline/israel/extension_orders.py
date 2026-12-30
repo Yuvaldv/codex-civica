@@ -521,7 +521,7 @@ def main() -> int:
         results = list(pool.map(convert_one, listed))
     pages = {o["id"]: page for o, (page, _) in zip(listed, results) if page}
     named = {re.sub(r"\W", "", o["title"]) for o in listed if o["id"] in pages}
-    others = [o for o in listed if o["id"] not in pages and re.sub(r"\W", "", o["title"]) not in named]
+    others = [{**o, "reason": reason} for o, (_, reason) in zip(listed, results) if o["id"] not in pages and re.sub(r"\W", "", o["title"]) not in named]
     if not args.dry_run:
         PAGES_DIR.mkdir(parents=True, exist_ok=True)
         for old in PAGES_DIR.glob("*.md"):

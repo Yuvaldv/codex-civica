@@ -35,7 +35,7 @@ export async function loadForFilter(key, name) {
     ...entry,
     ...Object.fromEntries((filter.orNone ?? []).map(field => [field, entry[field] ?? list.none])),
     status: entry.missing ? status.missing : entry.ended ?? (entry.notYet?.from > today ? status.notYet : entry.temporary ? status.temporary : undefined),
-    ...(filter.text && {text: entry.url ? filter.text.file : filter.text.here}),
+    ...(filter.text && {text: entry.missing ? filter.text.file : filter.text.here}),
     ...(laws.length && {law: (entry.enabling ?? []).map(id => names.get(id))}),
     ...(filter.searchIn && {words: words(filter.searchIn.map(field => entry[field]).join(' '))}),
   }));
@@ -55,9 +55,6 @@ export function groupLaws(laws, by, country) {
   for (const list of groups.values()) list.sort((a, b) => a.name.localeCompare(b.name, country.lang));
   return [...groups].sort(([a], [b]) => (by === 'year' ? b - a : a.localeCompare(b, country.lang)));
 }
-
-/** Where a text is read: its page here, or the official file when there is none. */
-export const lawPath = law => law.url ?? law.path;
 
 // Vowel points and quote marks are dropped, so תשל"ז, תשל״ז and תשלז are one word.
 // A doubled yod or vav counts as one: קריית and קרית, תקווה and תקוה. In Latin letters accents are dropped,

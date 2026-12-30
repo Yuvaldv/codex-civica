@@ -67,7 +67,7 @@
         "example": "למשל: דמי הבראה",
         "fields": {"category": "נושא", "year": "שנה", "text": "נוסח", "status": "מצב"},
         "details": ["category", "year", "text"],
-        "text": {"here": "טקסט מלא", "file": "קובץ PDF רשמי"}
+        "text": {"here": "טקסט מלא", "file": "קישור לקובץ הרשמי"}
       }
     },
     "treaties": {
@@ -86,7 +86,7 @@
         "fields": {"party": "מדינה או ארגון", "category": "נושא", "year": "שנת חתימה", "text": "נוסח"},
         "suggest": {"key": "party", "example": "למשל: צרפת", "missing": "אין אמנות עם השם הזה"},
         "details": ["party", "category", "year", "text"],
-        "text": {"here": "טקסט מלא", "file": "קובץ רשמי"}
+        "text": {"here": "טקסט מלא", "file": "קישור לקובץ הרשמי"}
       }
     },
     "municipal": {

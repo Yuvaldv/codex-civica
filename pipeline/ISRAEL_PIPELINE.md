@@ -80,16 +80,16 @@ on validity, updated sums or orders made under a provision, stay in the text.
 
 ## Missing texts
 
-`pipeline/israel/missing.py` writes a page for each law, regulation and bylaw that is known and has no text here:
+`pipeline/israel/missing.py` writes a page for each law, regulation, bylaw, treaty and extension order that is known and has no text here:
 what is missing, why, and what a reader can do (whom to ask, where to look). Run it after the scripts of these collections. The pages
 have `missing_text: true`: the site labels them נוסח חסר, and keeps them from search engines, from the sitemap and
-from the search inside texts. 1 law and 4 bylaws (2026-12-30).
+from the search inside texts. 1 law, 4 bylaws, 173 treaties and 19 extension orders (2026-12-30).
 The Knesset's files of the laws are in `data/missing/israel-laws.json`. Eleven laws without a consolidated text show the
 text as published (`text_version: as_enacted`, labelled נוסח מקורי): `data/missing/laws/<id>.md` holds the texts, read from
 the official files and compared with them by eye, and `pipeline/israel/original_laws.py` makes the pages; run it before
 `missing.py`. `booklet.py` makes the first draft of such a text from the reading of a scan. The tables of the two budget
-laws are not on their pages, only a link to the file. Treaties and extension
-orders without text carry the label in the lists, which link to their files.
+laws are not on their pages, only a link to the file. For treaties and extension
+orders the reason comes from `without-text.json`, which their scripts write, and `WHY` in `missing.py` puts it in plain words.
 
 ## Adding a country
 
@@ -247,7 +247,7 @@ writes nothing. It needs `pip install pdfplumber` and poppler (`pdfinfo`, `pdffo
 
 - Files made from text go to `extension-orders/israel/<name>.md`, where the name is that of gov.il. `pdf_text.py`
   works out the order of reading from the place of each character: columns, tables, footnotes, raised numbers.
-- `without-text.json` holds all the others, which the site lists with a link to the official file: files that
+- `without-text.json` holds all the others with the reason, and `missing.py` makes their pages: files that
   could not be read with certainty, and scans that are mostly wage tables. In a cutting from the gazette other notices
   stand around the order: `find_order` takes it from its title to the minister's signature, and `_PLACES` holds the
   places that were found by hand.
@@ -290,7 +290,7 @@ It needs numpy.
 noted in `info.jsonl` and deleted. It needs pdfplumber, poppler and LibreOffice (`soffice`), for the `.doc` files.
 
 - The files hold two columns, Hebrew and English. The page has the Hebrew one; the file has the others.
-- `treaties/israel/without-text.json` holds the treaties that have only a link: files, scanned or not, that could not
+- `treaties/israel/without-text.json` holds the treaties without a text, with the reason (`missing.py` makes their pages): files, scanned or not, that could not
   be read with certainty. Each run prints the reasons. In December 2026: 173 of 1,280 treaties, and 19 of 145 extension orders.
 - PDF: every word of the Hebrew column must also be found by `pdftotext`, and the other way round. Word: the same
   against LibreOffice's plain text, which also supplies the automatic numbers.

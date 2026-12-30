@@ -117,7 +117,7 @@ function describeBylaw(frontMatter) {
 }
 
 // The ministry's list names no force either, but it marks the orders that were cancelled.
-function describeExtensionOrder({title: name, year: signed, subjects, repealed, recognised}) {
+function describeExtensionOrder({title: name, year: signed, subjects, repealed, recognised, missing_text: missing, description}) {
   return {
     name,
     type: 'extension-order',
@@ -127,14 +127,14 @@ function describeExtensionOrder({title: name, year: signed, subjects, repealed, 
     subjects,
     recognised: Boolean(recognised),
     ended: repealed ? {kind: 'repealed', label: 'בוטל', on: null, note: null} : null,
-    description: shorten(`${name}: הטקסט המלא של צו ההרחבה לפי חוק הסכמים קיבוציים, לקריאה חינם ב-Codex Civica.`),
+    description: missing ? description : shorten(`${name}: הטקסט המלא של צו ההרחבה לפי חוק הסכמים קיבוציים, לקריאה חינם ב-Codex Civica.`),
   };
 }
 
 const hebrewDay = value => value && new Date(value).toLocaleDateString('he-IL', {timeZone: 'UTC'});
 
 // The dates, the subject and the party are those of the ministry's index, where it has them.
-function describeTreaty({title: name, year, number, subject, party, signed, in_force: inForce, recognised}) {
+function describeTreaty({title: name, year, number, subject, party, signed, in_force: inForce, recognised, missing_text: missing, description}) {
   return {
     name,
     type: 'treaty',
@@ -147,7 +147,7 @@ function describeTreaty({title: name, year, number, subject, party, signed, in_f
     category: subject || null,
     signedDay: hebrewDay(signed) || null,
     inForceDay: hebrewDay(inForce) || null,
-    description: shorten(`${name}: הנוסח העברי המלא של האמנה, לקריאה חינם ב-Codex Civica.`),
+    description: missing ? description : shorten(`${name}: הנוסח העברי המלא של האמנה, לקריאה חינם ב-Codex Civica.`),
   };
 }
 
@@ -285,6 +285,5 @@ module.exports = {
   treaties: {
     describe: describeTreaty,
     sort: (a, b) => (b.number ?? 0) - (a.number ?? 0) || byName(a, b),
-    partOf: (i, all) => ` (קובץ ${i} מתוך ${all})`,
   },
 };

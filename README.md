@@ -39,7 +39,7 @@ The Open Law Book is a volunteer project and not an official text, so its laws a
 | Treaties | The Ministry of Justice's collection on gov.il | Scans are read by OCR and labelled |
 
 What is still missing (December 2026): the text of one Ottoman law and of four bylaws, whose pages say why and what a reader can do; 173 treaties
-and 19 extension orders that could not be read reliably and are listed with a link to the official file; and single pages
+and 19 extension orders that could not be read reliably and have a page with the reason and a link to the official file; and single pages
 of other scans, replaced by a link to that page. Whether regulations, bylaws, orders and treaties are in force today was not checked, and their
 pages say so.
 

@@ -16,15 +16,6 @@ const textsIn = folder => fs.readdirSync(folder).sort()
   .filter(file => file.endsWith('.md') && file !== 'index.md' && file !== 'page.md')
   .map(file => ({id: file.slice(0, -3), ...matter(fs.readFileSync(path.join(folder, file), 'utf8'))}));
 
-// Texts that have no page here because no reliable text was found; their links lead to the official file.
-// One in several files is listed once for each.
-function withoutText(folder, partOf) {
-  const file = path.join(folder, 'without-text.json');
-  if (!fs.existsSync(file)) return [];
-  return JSON.parse(fs.readFileSync(file, 'utf8')).flatMap(data => (data.files ?? [data.url]).map((url, i, all) => (
-    {id: all.length > 1 ? `${data.id}-${i + 1}` : data.id, data, content: '', url, part: all.length > 1 ? partOf(i + 1, all.length) : ''})));
-}
-
 /** What the lists of a collection show or look for, and nothing else: the browser loads all of it. */
 function shownKeys({menu, filter, alsoFind = []}) {
   const keys = [...Object.keys(menu.by), ...Object.keys(filter.fields), ...filter.details, ...alsoFind];
@@ -34,12 +25,12 @@ function shownKeys({menu, filter, alsoFind = []}) {
 
 function listOf(country, name) {
   const collection = country.collections[name];
-  const {describe, sort, partOf} = require(`./countries/${country.key}`)[name];
+  const {describe, sort} = require(`./countries/${country.key}`)[name];
   const folder = path.join(ROOT, collection.files ?? collection.path);
-  const texts = [...textsIn(folder), ...withoutText(folder, partOf)].map(text => ({text, law: describe(text.data, text.content)}));
-  if (sort) texts.sort((a, b) => sort({...a.law, name: a.law.name + (a.text.part ?? '')}, {...b.law, name: b.law.name + (b.text.part ?? '')}));
-  return texts.map(({text: {id, data, url, part = ''}, law}) => {
-    const entry = {id, name: law.name + part};
+  const texts = textsIn(folder).map(text => ({text, law: describe(text.data, text.content)}));
+  if (sort) texts.sort((a, b) => sort(a.law, b.law));
+  return texts.map(({text: {id, data}, law}) => {
+    const entry = {id, name: law.name};
     for (const key of shownKeys(collection)) {
       const value = key === 'category' && law.subjects ? law.subjects : law[key];
       if (value !== null && value !== undefined && value !== '') entry[key] = value;
@@ -48,7 +39,6 @@ function listOf(country, name) {
     if (law.notYet) entry.notYet = law.notYet;
     if (law.ended) entry.ended = law.ended.label;
     if (data.missing_text) entry.missing = true;
-    if (url) entry.url = url;
     return entry;
   });
 }

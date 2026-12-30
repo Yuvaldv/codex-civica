@@ -5,8 +5,8 @@
   python pipeline/israel/missing.py --fetch    # ask the Knesset again for the files of the laws
 
 A page has `missing_text: true`; the site labels it and keeps it from search engines. When the text is found, the
-page of the collection's own script takes its place. Scanned treaties and extension orders are listed with a link
-to their file, without a page (`without-text.json`).
+page of the collection's own script takes its place. The treaties and extension orders whose files could not be read
+are in `without-text.json` of their folder, each with the reason, as their own scripts write it.
 """
 from __future__ import annotations
 
@@ -15,12 +15,13 @@ import json
 import re
 import sys
 import time
+import urllib.parse
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from common.frontmatter import quote, render_frontmatter, split_frontmatter  # noqa: E402
-from israel import convert as laws, knesset, municipal, regulations  # noqa: E402
+from israel import convert as laws, extension_orders, knesset, municipal, regulations, treaties  # noqa: E402
 from israel.gazette import SEARCH, address, booklet_url  # noqa: E402
 
 LAW_FILES = laws.ROOT / "data" / "missing" / "israel-laws.json"
@@ -57,13 +58,13 @@ def gazette_office() -> str:
             f"{link(address, 'mailto:' + address)} (המשרד פרסם את הכתובת ב-2013, ולא אימתנו שהיא עדיין פעילה)")
 
 
-def page(front: list[str], title: str, gap: list[str], reasons: list[str], steps: list[tuple[str, str]], files: list[str]) -> str:
-    """`steps`: what a reader can do, the most useful first, as (what, how)."""
+def page(front: list[str], title: str, gap: list[str], reasons: list[str], steps: list[tuple[str, str]], files: list[str], now: str = "") -> str:
+    """`now`: a link that stands first. `steps`: what a reader can do, the most useful first, as (what, how)."""
     title = re.sub(r"([\\\[\]*_<>{}])", r"\\\1", title)
     section = lambda heading, lines: [f"## {heading}", "", *(f"- {line}" for line in lines), ""] if lines else []  # noqa: E731
     steps = [*steps, ("מצאתם את הנוסח?", f"שלחו אותו אלינו, ל-{link(OURS, 'mailto:' + OURS)}. נבדוק אותו ונוסיף אותו לאתר.")]
     return render_frontmatter([*front, "missing_text: true", "generated_by: pipeline/israel/missing.py"]) + "\n".join([
-        f"# {title}", "", "**הנוסח המלא עדיין חסר באתר.**", "",
+        f"# {title}", "", f"**הנוסח המלא עדיין חסר באתר.**{now}", "",
         *section("מה חסר", gap), *section("למה הוא חסר", reasons),
         *section("מה אפשר לעשות", [f"**{what}** {how}" for what, how in steps]), *section("קבצים רשמיים", files)])
 
@@ -255,8 +256,77 @@ def missing_bylaws() -> dict[str, str]:
     return out
 
 
+# ─── Treaties and extension orders ──────────────────────────────────────────
+
+# What `scanned.against` and the readers of files say -> what a reader is told.
+WHY = [
+    (r"([\d.]+)% of the words read with doubt", "המחשב לא היה בטוח בזיהוי של כ-{}% מהמילים. ברוב המקרים הסיבה היא סריקה דהויה, מטושטשת או מוכתמת."),
+    (r"([\d.]+)% unknown words", "כ-{}% מהמילים שהתקבלו אינן מילים מוכרות בעברית, סימן לכך שהרבה מהן זוהו לא נכון."),
+    (r"words of the other language", "העמוד מודפס בשתי שפות זו לצד זו, ובטקסט שהתקבל מילים בשפה האחרת התערבבו בתוך השורות בעברית."),
+    (r"columns read as one", "העמוד מודפס בעמודות, ובזיהוי הן התערבבו זו בזו."),
+    (r"read in the wrong order", "העמוד מודפס בעמודות, ובזיהוי הטקסט התקבל בסדר הלא נכון."),
+    (r"a strip at the edge", "בשולי הסריקה יש פס טקסט, ולא היה אפשר לקבוע אם הוא חלק מהמסמך או מהעמוד הסמוך."),
+    (r"letters that stand alone", "בטקסט שהתקבל יש אותיות בודדות מפוזרות, סימן לכך שמילים נשברו או שכתמים זוהו כאותיות."),
+    (r"words cut at the end of a line", "מילים שנחתכו בסוף שורה לא התחברו להמשך שלהן, סימן לכך שחלק מהשורות נקטעו או התחלפו."),
+    (r"articles without a number", "מספרים של כמה סעיפים לא זוהו, ולכן אי אפשר היה לסדר את הסעיפים בביטחון."),
+    (r"jumps in the numbers", "מספרי הסעיפים שהתקבלו אינם רציפים, סימן לכך שסעיפים חסרים או שמספרים זוהו לא נכון."),
+    (r"the end of the order", "בקובץ יש גם הודעות אחרות מאותה חוברת, ולא היה אפשר לקבוע היכן הצו מסתיים."),
+    (r"mostly tables|columns without lines", "רוב הקובץ הוא טבלאות או רשימות. בזיהוי אוטומטי מספרים עלולים לעבור לשורה או לעמודה אחרת, וטעות כזו קשה לגלות."),
+    (r"no Hebrew text", "בקובץ כמעט אין טקסט בעברית."),
+    (r"a symbol without text", "בקובץ יש סימן מיוחד שלא הצלחנו לקרוא, והנוסח בלעדיו היה חסר."),
+    (r"Hebrew text in the other column", "הקובץ ערוך בעמודות, וחלק מהטקסט בעברית נמצא בעמודה של השפה האחרת. לא היה אפשר לסדר אותו בביטחון."),
+    (r"reads? differently", "קראנו את הקובץ בשתי תוכנות, והן לא הסכימו על הנוסח."),
+]
+
+
+def why(reason: str) -> str:
+    for pattern, text in WHY:
+        if m := re.search(pattern, reason):
+            return text.format(*(f"{float(g):.0f}" if float(g) >= 1.95 else f"{float(g):.1f}" for g in m.groups()))
+    raise ValueError(f"no words for the reason: {reason}")
+
+
+def file_reasons(reason: str, files: int) -> list[str]:
+    if reason.startswith("scan"):
+        first = "הקובץ הרשמי הוא סריקה, כלומר תמונה של דפים מודפסים. קראנו אותו בזיהוי תווים אוטומטי, והתוצאה לא עברה את בדיקות האמינות שלנו."
+    else:
+        first = "הקובץ הרשמי לא עבר את בדיקות האמינות שלנו כשהמרנו אותו לטקסט."
+    out = [first, why(reason)]
+    if files > 1:
+        out.append(f"המסמך מחולק ל-{files} קבצים. הבעיה היא ברובם או בקובץ הראשון, ולכן לא הצגנו רק חלק ממנו.")
+    return [*out, "העדפנו לא להציג נוסח שעלולות להיות בו טעויות בלי שנדע היכן."]
+
+
+def file_page(front: str, title: str, what: str, urls: list[str], reason: str, steps: list[tuple[str, str]], description: str) -> str:
+    lines = [x for x in split_frontmatter(front)[0].strip().strip("-").strip().split("\n") if not x.startswith("generated_by")]
+    lines.append("description: " + quote(description))
+    kind = lambda url: "PDF" if url.lower().endswith(".pdf") else "Word"  # noqa: E731
+    files = [f"{link('הקובץ המקורי' if len(urls) == 1 else f'הקובץ המקורי, חלק {n} מתוך {len(urls)}', url)} ({kind(url)}, gov.il)" for n, url in enumerate(urls, 1)]
+    now = f" {link('לפתיחת הקובץ המקורי', urls[0])}." if len(urls) == 1 else " הקישורים לקבצים המקוריים נמצאים בתחתית הדף."
+    return page(lines, title, [f"הנוסח של {what}. הקובץ הרשמי זמין לקריאה, ורק הטקסט שבו אינו מוצג כאן."],
+                file_reasons(reason, len(urls)), [("לקרוא את הקובץ המקורי.", "הקישור אליו נמצא בתחילת הדף ובסופו." if len(urls) == 1 else "הקישורים לכל חלקי המסמך נמצאים בתחתית הדף."), *steps], files, now)
+
+
+def treaty_page(t: dict) -> str:
+    steps = [("לברר אם האמנה בתוקף, או לבקש עותק קריא יותר.", "אפשר לפנות למחלקה לאמנות במשרד החוץ."),
+             ("לשאול במחלקת רשומות.", f"כתבי האמנה מתפרסמים ברשומות. {gazette_office()}.")]
+    if t["party"]:
+        steps.append(("לראות אמנות נוספות.", f"{link('אמנות עם אותו צד', '/treaties/israel?party=' + urllib.parse.quote(t['party']))}: {t['party']}."))
+    return file_page(treaties.frontmatter(t), t["title"], "האמנה", t["files"], t["reason"], steps,
+                     f"{treaties.shorter(t['title'])}: קישור לקובץ הרשמי של האמנה, והסבר למה הטקסט אינו מוצג באתר.")
+
+
+def order_page(o: dict) -> str:
+    subject = o["subjects"][0]
+    steps = [("לחפש צו חדש יותר.", f"ייתכן שצו מאוחר תיקן או החליף את הצו הזה: {link('צווי ההרחבה באותו נושא', '/extension-orders/israel?category=' + urllib.parse.quote(subject))}."),
+             ("לברר אם הצו בתוקף וחל עליכם.", "אפשר לשאול את משרד העבודה, ארגון עובדים, או עורך או עורכת דין לדיני עבודה."),
+             ("לשאול במחלקת רשומות.", gazette_office() + ".")]
+    return file_page(extension_orders.frontmatter(o, ""), o["title"], "צו ההרחבה", [o["url"]], o["reason"], steps,
+                     f"{o['title']}: קישור לקובץ הרשמי של הצו, והסבר למה הטקסט אינו מוצג באתר.")
+
+
 def write(folder: Path, pages: dict[str, str]) -> None:
-    for old in folder.glob("[0-9]*.md"):
+    for old in folder.glob("*.md"):
         if old.stem not in pages and is_missing(old):
             old.unlink()
     for i, text in pages.items():
@@ -274,6 +344,8 @@ def main() -> int:
     write(regulations.PAGES_DIR, {i: regulation_page(i, reason) for i, reason in REGULATIONS.items()
                                   if not (p := regulations.PAGES_DIR / f"{i}.md").exists() or is_missing(p)})
     write(municipal.PAGES_DIR, missing_bylaws())
+    for folder, make in ((treaties.PAGES_DIR, treaty_page), (extension_orders.PAGES_DIR, order_page)):
+        write(folder, {t["id"]: make(t) for t in json.loads((folder / "without-text.json").read_text(encoding="utf-8"))})
     return 0
 
 

@@ -71,6 +71,5 @@ export function LawBadge({law}) {
   const state = law.ended ? <EndedBadge label={law.ended} />
     : law.temporary ? <Badge>{words.status.temporary}</Badge>
       : law.notYet ? <NotYetBadge from={law.notYet.from} words={words} /> : null;
-  // One with a `url` has no page here, only the official file.
-  return law.missing || law.url ? <>{state} <MissingBadge words={words} /></> : state;
+  return law.missing ? <>{state} <MissingBadge words={words} /></> : state;
 }

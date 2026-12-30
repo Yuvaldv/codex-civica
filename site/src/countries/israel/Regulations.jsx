@@ -36,11 +36,11 @@ export function BylawOf({authority, authorityQuery, authorityType, district, asO
   );
 }
 
-export function ExtensionOrder() {
+export function ExtensionOrder({text}) {
   return (
     <div className={styles.enabledBy} role="note" dir="rtl">
       <strong>צו הרחבה</strong> מכוח <Link to="/laws/israel/2000459">חוק הסכמים קיבוציים</Link>.
-      {' '}הנוסח כפי שפורסם, בלי תיקונים מאוחרים. לא נבדק אם הוא בתוקף היום.
+      {text} לא נבדק אם הוא בתוקף היום.
     </div>
   );
 }
@@ -55,10 +55,10 @@ export function Recognised({sourceUrl}) {
   );
 }
 
-export function Treaty({signed, inForce}) {
+export function Treaty({text, signed, inForce}) {
   return (
     <div className={styles.enabledBy} role="note" dir="rtl">
-      <strong>כתב אמנה</strong>, הנוסח העברי.{signed}{inForce}
+      <strong>כתב אמנה</strong>{text}.{signed}{inForce}
       {' '}לא נבדק אם האמנה בתוקף היום, ואם תוקנה מאז.
     </div>
   );

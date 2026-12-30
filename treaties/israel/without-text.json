@@ -10,7 +10,8 @@
   "in_force": "1950-05-22",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db30/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%90%27-%20%D7%A4%D7%A9%D7%A8%D7%AA%20%D7%A9%D7%A2%D7%94%20%D7%9C%D7%94%D7%A1%D7%9B%D7%9D%20%D7%A9%D7%91%D7%99%D7%AA%D7%AA%20%D7%94%D7%A0%D7%A9%D7%A7%20%D7%91%D7%99%D7%9F%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20%D7%95%D7%9E%D7%A6%D7%A8%D7%99%D7%9D.pdf"
-  ]
+  ],
+  "reason": "scan: 4 articles without a number"
  },
  {
   "id": "translation-of-international-treaties-db28",
@@ -23,7 +24,8 @@
   "in_force": "1951-10-25",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db28/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%90%27-%20%D7%94%D7%A6%D7%94%D7%A8%D7%AA%20%D7%9E%D7%9E%D7%A9%D7%9C%D7%AA%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20%D7%91%D7%93%D7%91%D7%A8%20%D7%A7%D7%91%D7%9C%D7%AA%20%D7%A1%D7%A2%D7%99%D7%A3%20%D7%A9%D7%99%D7%A4%D7%95%D7%98%20%D7%94%D7%97%D7%95%D7%91%D7%94%20%D7%91%D7%97%D7%95%D7%A7%D7%AA%20%D7%91%D7%99%D7%AA%20%D7%94%D7%93%D7%99%D7%9F%20%D7%94%D7%91%D7%99%D7%A0%D7%9C%D7%90%D7%95%D7%9E%D7%99.pdf"
-  ]
+  ],
+  "reason": "scan: 1.9% of the words read with doubt"
  },
  {
   "id": "translation-of-international-treaties-db33",
@@ -36,7 +38,8 @@
   "in_force": null,
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db33/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%90%27-%20%D7%9B%D7%AA%D7%91%20%D7%A1%D7%95%D7%A4%D7%99%20%D7%A9%D7%9C%20%D7%94%D7%95%D7%A2%D7%99%D7%93%D7%94%20%D7%94%D7%93%D7%99%D7%A4%D7%9C%D7%95%D7%9E%D7%90%D7%98%D7%99%D7%AA%2C%20%D7%92%27%D7%A0%D7%99%D7%91%D7%94%201949.pdf"
-  ]
+  ],
+  "reason": "scan: 19.1% unknown words"
  },
  {
   "id": "360-1",
@@ -49,7 +52,8 @@
   "in_force": null,
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/360-1/he/international-treatie_360.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "translation-of-international-treaties-db117",
@@ -62,7 +66,8 @@
   "in_force": "1952-07-22",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db117/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%92%27-%20%D7%90%D7%9E%D7%A0%D7%94%20%D7%91%D7%93%D7%91%D7%A8%20%D7%9E%D7%A1%D7%97%D7%A8%20%D7%95%D7%A0%D7%99%D7%95%D7%95%D7%98%20%D7%91%D7%99%D7%9F%20%D7%9E%D7%9E%D7%A9%D7%9C%D7%AA%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20%D7%95%D7%91%D7%99%D7%9F%20%D7%94%D7%9E%D7%9E%D7%A9%D7%9C%D7%94%20%D7%94%D7%99%D7%95%D7%A0%D7%99%D7%AA%20%D7%94%D7%9E%D7%9C%D7%9B%D7%95%D7%AA%D7%99%D7%AA.pdf"
-  ]
+  ],
+  "reason": "scan: a strip at the edge that may be a column"
  },
  {
   "id": "translation-of-international-treaties-db71",
@@ -75,7 +80,8 @@
   "in_force": "1952-07-28",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db71/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%92%27-%20%D7%97%D7%99%D7%9C%D7%95%D7%A3%20%D7%90%D7%92%D7%A8%D7%95%D7%AA%20%D7%91%D7%99%D7%9F%20%D7%9E%D7%9E%D7%A9%D7%9C%D7%AA%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20%D7%95%D7%91%D7%99%D7%9F%20%D7%9E%D7%9E%D7%A9%D7%9C%D7%AA%20%D7%A6%D7%A8%D7%A4%D7%AA%20%D7%91%D7%93%D7%91%D7%A8%20%D7%94%D7%A1%D7%93%D7%A8%20%D7%94%D7%A1%D7%92%D7%A8%D7%94%20%D7%91%D7%99%D7%9F%20%D7%A9%D7%AA%D7%99%20%D7%94%D7%90%D7%A8%D7%A6%D7%95%D7%AA.pdf"
-  ]
+  ],
+  "reason": "scan: a strip at the edge that may be a column"
  },
  {
   "id": "translation-of-international-treaties-db110",
@@ -88,7 +94,8 @@
   "in_force": "1952-08-17",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db110/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%92%27-%20%D7%94%D7%A1%D7%9B%D7%9D%20%D7%91%D7%93%D7%91%D7%A8%20%D7%9E%D7%A6%D7%A2%20%D7%9C%D7%A9%D7%99%D7%AA%D7%95%D7%A3%20%D7%A4%D7%A2%D7%95%D7%9C%D7%94%20%D7%98%D7%9B%D7%A0%D7%99%20%D7%91%D7%99%D7%9F%20%D7%9E%D7%9E%D7%A9%D7%9C%D7%AA%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20%D7%95%D7%91%D7%99%D7%9F%20%D7%9E%D7%9E%D7%A9%D7%9C%D7%AA%20%D7%90%D7%A8%D7%A6%D7%95%D7%AA%20%D7%94%D7%91%D7%A8%D7%99%D7%AA%20%D7%A9%D7%9C%20%D7%90%D7%9E%D7%A8%D7%99%D7%A7%D7%94.pdf"
-  ]
+  ],
+  "reason": "scan: 2 jumps in the numbers of 8 articles"
  },
  {
   "id": "translation-of-international-treaties-db70",
@@ -101,7 +108,8 @@
   "in_force": null,
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db70/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%92%27-%20%D7%AA%D7%99%D7%A7%D7%95%D7%9F%20%D7%9C%D7%94%D7%A1%D7%9B%D7%9D%20%D7%91%D7%93%D7%91%D7%A8%20%D7%9E%D7%A6%D7%A2%20%D7%9C%D7%A9%D7%99%D7%AA%D7%95%D7%A3%20%D7%98%D7%9B%D7%A0%D7%99%20%D7%91%D7%99%D7%9F%20%D7%9E%D7%9E%D7%A9%D7%9C%D7%AA%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20%D7%95%D7%91%D7%99%D7%9F%20%D7%9E%D7%9E%D7%A9%D7%9C%D7%AA%20%D7%90%D7%A8%D7%A6%D7%95%D7%AA%20%D7%94%D7%91%D7%A8%D7%99%D7%AA%20%D7%A9%D7%9C%20%D7%90%D7%9E%D7%A8%D7%99%D7%A7%D7%94.pdf"
-  ]
+  ],
+  "reason": "scan: 2.1% of the words read with doubt"
  },
  {
   "id": "translation-of-international-treaties-db112",
@@ -114,7 +122,8 @@
   "in_force": "1952-06-11",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db112/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%92%27-%20%D7%94%D7%A1%D7%9B%D7%9D%20%20%D7%9E%D7%A1%27%20%D7%AA%D7%9B%D7%A0%D7%99%D7%AA%20320-52-2%20%D7%9C%D7%A4%D7%99%D7%AA%D7%95%D7%97%20%D7%9E%D7%97%D7%A6%D7%91%D7%99%D7%9D%20%20%20%D7%9C%D7%A4%D7%99%20%D7%AA%D7%9B%D7%A0%D7%99%D7%AA%20%D7%94%D7%A9%D7%99%D7%AA%D7%95%D7%A3%20%D7%94%D7%98%D7%9B%D7%A0%D7%99%20%D7%91%D7%99%D7%9F%20%D7%9E%D7%9E%D7%A9%D7%9C%D7%AA%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20%D7%95%D7%91%D7%99%D7%9F%20%D7%9E%D7%9E%D7%A9%D7%9C%D7%AA%20%D7%90%D7%A8%D7%A6%D7%95%D7%AA%20%D7%94%D7%91%D7%A8%D7%99%D7%AA%20%D7%A9%D7%9C%20%D7%90%D7%9E%D7%A8%D7%99%D7%A7%D7%94.pdf"
-  ]
+  ],
+  "reason": "scan: mostly tables"
  },
  {
   "id": "translation-of-international-treaties-db142",
@@ -127,7 +136,8 @@
   "in_force": "1952-05-16",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db142/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%93-%20%D7%90%D7%9E%D7%A0%D7%94%20%D7%91%D7%93%D7%91%D7%A8%20%D7%A1%D7%93%D7%A8%D7%99%20%D7%94%D7%93%D7%99%D7%9F%20%D7%94%D7%90%D7%96%D7%A8%D7%97%D7%99.pdf"
-  ]
+  ],
+  "reason": "scan: 2 of 6 words cut at the end of a line do not join"
  },
  {
   "id": "translation-of-international-treaties-db190",
@@ -140,7 +150,8 @@
   "in_force": "1954-10-04",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db190/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%94-%20%D7%90%D7%9E%D7%A0%D7%94%20%D7%91%D7%93%D7%91%D7%A8%20%D7%96%D7%9B%D7%95%D7%99%D7%95%D7%AA%D7%99%D7%94%D7%9F%20%D7%94%D7%9E%D7%93%D7%99%D7%A0%D7%99%D7%95%D7%AA%20%D7%A9%D7%9C%20%D7%A0%D7%A9%D7%99%D7%9D.pdf"
-  ]
+  ],
+  "reason": "scan: letters that stand alone"
  },
  {
   "id": "translation-of-international-treaties-db174",
@@ -153,7 +164,8 @@
   "in_force": "1954-05-07",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db174/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%94-%20%D7%94%D7%A1%D7%9B%D7%9D%20%D7%A1%D7%97%D7%A8%20%D7%91%D7%99%D7%9F%20%D7%9E%D7%9E%D7%A9%D7%9C%D7%AA%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20%D7%95%D7%91%D7%99%D7%9F%20%D7%9E%D7%9E%D7%A9%D7%9C%D7%AA%20%D7%A0%D7%95%D7%A8%D7%95%D7%95%D7%92%D7%99%D7%94%20%D7%94%D7%9E%D7%9C%D7%9B%D7%95%D7%AA%D7%99%D7%AA.pdf"
-  ]
+  ],
+  "reason": "scan: mostly tables"
  },
  {
   "id": "translation-of-international-treaties-db184",
@@ -166,7 +178,8 @@
   "in_force": "1954-04-01",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db184/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%94-%20%D7%94%D7%A1%D7%9B%D7%9D%20%D7%91%D7%93%D7%91%D7%A8%20%D7%97%D7%99%D7%9C%D7%95%D7%A4%D7%99%20%D7%97%D7%91%D7%99%D7%9C%D7%95%D7%AA%20%D7%93%D7%95%D7%90%D7%A8%20%D7%91%D7%99%D7%9F%20%D7%9E%D7%93%D7%99%D7%A0%D7%AA%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20%D7%95%D7%91%D7%99%D7%9F%20%D7%90%D7%95%D7%A1%D7%98%D7%A8%D7%9C%D7%99%D7%94.pdf"
-  ]
+  ],
+  "reason": "scan: a strip at the edge that may be a column"
  },
  {
   "id": "translation-of-international-treaties-db201",
@@ -179,7 +192,8 @@
   "in_force": "1952-10-02",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db201/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%95-%20%D7%90%D7%9E%D7%A0%D7%94%20%D7%91%D7%99%D7%A0%D7%9C%D7%90%D7%95%D7%9E%D7%99%D7%AA%20%D7%91%D7%93%D7%91%D7%A8%20%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA%20%D7%94%D7%97%D7%99%D7%99%D7%9D%20%D7%91%D7%99%D7%9D%2C%201948%20%28%D7%97%D7%9C%D7%A7%20%D7%90%27%20%D7%A2%D7%9E%D7%95%D7%93%D7%99%D7%9D%20333-373%29.pdf"
-  ]
+  ],
+  "reason": "scan: 14.4% unknown words"
  },
  {
   "id": "translation-of-international-treaties-db203",
@@ -192,7 +206,8 @@
   "in_force": "1949-10-05",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db203/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%95-%20%D7%90%D7%9E%D7%A0%D7%94%20%D7%91%D7%99%D7%A0%D7%9C%D7%90%D7%95%D7%9E%D7%99%D7%AA%20%D7%91%D7%93%D7%91%D7%A8%20%D7%A7%D7%95%D7%95%D7%99%20-%20%D7%98%D7%A2%D7%99%D7%A0%D7%94.pdf"
-  ]
+  ],
+  "reason": "scan: 1.5% of the words read with doubt"
  },
  {
   "id": "translation-of-international-treaties-db206",
@@ -205,7 +220,8 @@
   "in_force": "1949-10-05",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db206/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%95-%20%D7%90%D7%9E%D7%A0%D7%94%20%D7%91%D7%99%D7%A0%D7%9C%D7%90%D7%95%D7%9E%D7%99%D7%AA%20%D7%91%D7%93%D7%91%D7%A8%20%D7%A7%D7%95%D7%95%D7%99%20-%20%D7%98%D7%A2%D7%99%D7%A0%D7%94.pdf"
-  ]
+  ],
+  "reason": "scan: 1.5% of the words read with doubt"
  },
  {
   "id": "translation-of-international-treaties-db214",
@@ -218,7 +234,8 @@
   "in_force": "1956-01-27",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db214/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%96-%20%D7%90%D7%9E%D7%A0%D7%AA%20%D7%93%D7%95%D7%90%D7%A8%20%D7%A2%D7%95%D7%9C%D7%9E%D7%99%D7%AA%20%28%D7%97%D7%9C%D7%A7%20%D7%90%27%20%D7%A2%D7%9E%D7%95%D7%93%D7%99%D7%9D%201-40%29.pdf"
-  ]
+  ],
+  "reason": "scan: letters that stand alone"
  },
  {
   "id": "translation-of-international-treaties-db225",
@@ -231,7 +248,8 @@
   "in_force": "1956-01-27",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db225/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%96-%20%D7%90%D7%9E%D7%A0%D7%AA%20%D7%93%D7%95%D7%90%D7%A8%20%D7%A2%D7%95%D7%9C%D7%9E%D7%99%D7%AA.pdf"
-  ]
+  ],
+  "reason": "scan: 12 of 35 words cut at the end of a line do not join"
  },
  {
   "id": "translation-of-international-treaties-db213",
@@ -244,7 +262,8 @@
   "in_force": "1956-01-27",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db213/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%96-%20%D7%90%D7%9E%D7%A0%D7%AA%20%D7%93%D7%95%D7%90%D7%A8%20%D7%A2%D7%95%D7%9C%D7%9E%D7%99%D7%AA%20%28%D7%97%D7%9C%D7%A7%20%D7%91%27%20%D7%A2%D7%9E%D7%95%D7%93%D7%99%D7%9D%2041-80%29.pdf"
-  ]
+  ],
+  "reason": "scan: letters that stand alone"
  },
  {
   "id": "translation-of-international-treaties-db245",
@@ -257,7 +276,8 @@
   "in_force": null,
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db245/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%96-%20%D7%97%D7%99%D7%9C%D7%95%D7%A3%20%D7%90%D7%92%D7%A8%D7%95%D7%AA%20%D7%91%D7%99%D7%9F%20%D7%9E%D7%93%D7%99%D7%A0%D7%AA%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20%D7%95%D7%91%D7%99%D7%9F%20%D7%9E%D7%9E%D7%9C%D7%9B%D7%AA%20%D7%94%D7%95%D7%9C%D7%A0%D7%93%20%D7%91%D7%93%D7%91%D7%A8%20%D7%94%D7%90%D7%A8%D7%9B%D7%AA%D7%9D%20%D7%94%D7%96%D7%9E%D7%A0%D7%99%D7%AA%20%D7%A9%D7%9C%20%D7%94%D7%A1%D7%9B%D7%9D%20%D7%94%D7%A1%D7%97%D7%A8%20%D7%95%D7%94%D7%A1%D7%9B%D7%9D%20%D7%94%D7%9B%D7%A1%D7%A4%D7%99%D7%9D%20%D7%9E%D7%99%D7%95%D7%9D%209%20%D7%91%D7%A4%D7%91%D7%A8%D7%95%D7%90%D7%A8%201953.pdf"
-  ]
+  ],
+  "reason": "scan: 2.4% of the words read with doubt"
  },
  {
   "id": "translation-of-international-treaties-db244",
@@ -270,7 +290,8 @@
   "in_force": null,
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db244/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%96-%20%D7%97%D7%99%D7%9C%D7%95%D7%A3%20%D7%90%D7%92%D7%A8%D7%95%D7%AA%20%D7%91%D7%99%D7%9F%20%D7%9E%D7%93%D7%99%D7%A0%D7%AA%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20%D7%95%D7%91%D7%99%D7%9F%20%D7%9E%D7%9E%D7%9C%D7%9B%D7%AA%20%D7%94%D7%95%D7%9C%D7%A0%D7%93%20%D7%91%D7%93%D7%91%D7%A8%20%D7%94%D7%90%D7%A8%D7%9B%D7%AA%D7%9D%20%D7%94%D7%96%D7%9E%D7%A0%D7%99%D7%AA%20%D7%A9%D7%9C%20%D7%94%D7%A1%D7%9B%D7%9D%20%D7%94%D7%A1%D7%97%D7%A8%20%D7%95%D7%94%D7%A1%D7%9B%D7%9D%20%D7%94%D7%9B%D7%A1%D7%A4%D7%99%D7%9D.pdf"
-  ]
+  ],
+  "reason": "scan: 2.4% of the words read with doubt"
  },
  {
   "id": "translation-of-international-treaties-db258",
@@ -283,7 +304,8 @@
   "in_force": "1954-05-18",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db258/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%96-%20%D7%97%D7%99%D7%9C%D7%95%D7%A3%20%D7%90%D7%92%D7%A8%D7%95%D7%AA%20%D7%94%D7%9E%D7%90%D7%A8%D7%99%D7%9A%20%D7%90%D7%AA%20%D7%AA%D7%A7%D7%A4%D7%9D%20%D7%A9%D7%9C%20%D7%94%D7%A1%D7%9B%D7%9D%20%D7%94%D7%A1%D7%97%D7%A8%20%D7%95%D7%94%D7%A1%D7%9B%D7%9D%20%D7%94%D7%AA%D7%A9%D7%9C%D7%95%D7%9E%D7%99%D7%9D.pdf"
-  ]
+  ],
+  "reason": "scan: a strip at the edge that may be a column"
  },
  {
   "id": "translation-of-international-treaties-db259",
@@ -296,7 +318,8 @@
   "in_force": "1954-05-18",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db259/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%96-%20%D7%97%D7%99%D7%9C%D7%95%D7%A3%20%D7%90%D7%92%D7%A8%D7%95%D7%AA%20%D7%94%D7%9E%D7%90%D7%A8%D7%99%D7%9A%20%D7%90%D7%AA%20%D7%AA%D7%A7%D7%A4%D7%9D%20%D7%A9%D7%9C%20%D7%94%D7%A1%D7%9B%D7%9D%20%D7%94%D7%A1%D7%97%D7%A8%20%D7%95%D7%94%D7%A1%D7%9B%D7%9D%20%D7%94%D7%AA%D7%A9%D7%9C%D7%95%D7%9E%D7%99%D7%9D%20%D7%9E%D7%99%D7%95%D7%9D%2018%20%D7%91%D7%9E%D7%90%D7%99%201953%20%D7%A9%D7%91%D7%99%D7%9F%20%D7%9E%D7%93%D7%99%D7%A0%D7%AA%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20%D7%95%D7%91%D7%99%D7%9F%20%D7%94%D7%A8%D7%A4%D7%95%D7%91%D7%9C%D7%99%D7%A7%D7%94%20%D7%A9%D7%9C%20%D7%90%D7%99%D7%A1%D7%9C%D7%A0%D7%93.pdf"
-  ]
+  ],
+  "reason": "scan: a strip at the edge that may be a column"
  },
  {
   "id": "translation-of-international-treaties-db227",
@@ -309,7 +332,8 @@
   "in_force": "1954-06-16",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db227/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%96-%20%D7%94%D7%A1%D7%9B%D7%9D%20%D7%91%D7%99%D7%A0%D7%9C%D7%90%D7%95%D7%9E%D7%99%20%D7%9C%D7%9E%D7%A2%D7%91%D7%A8%20%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%20%D7%90%D7%95%D7%99%D7%A8.pdf"
-  ]
+  ],
+  "reason": "scan: 12.5% unknown words"
  },
  {
   "id": "translation-of-international-treaties-db292",
@@ -322,7 +346,8 @@
   "in_force": "1955-05-14",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db292/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%97-%20%D7%A4%D7%A8%D7%95%D7%98%D7%95%D7%A7%D7%95%D7%9C%20%D7%96%D7%9E%D7%A0%D7%99%20%D7%91%D7%A2%D7%A0%D7%99%D7%9F%20%D7%A1%D7%97%D7%A8%20%D7%95%D7%9B%D7%A1%D7%A4%D7%99%D7%9D%20%D7%91%D7%99%D7%9F%20%D7%9E%D7%93%D7%99%D7%A0%D7%AA%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20%D7%95%D7%91%D7%99%D7%9F%20%D7%94%D7%A8%D7%A4%D7%95%D7%91%D7%9C%D7%99%D7%A7%D7%94%20%D7%94%D7%90%D7%A8%D7%92%D7%A0%D7%98%D7%99%D7%A0%D7%90%D7%99%D7%AA.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "translation-of-international-treaties-db296",
@@ -335,7 +360,8 @@
   "in_force": "1956-01-17",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db296/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%97-%20%D7%97%D7%99%D7%9C%D7%95%D7%A3%20%D7%90%D7%92%D7%A8%D7%95%D7%AA%20%D7%94%D7%9E%D7%A9%D7%9C%D7%99%D7%9D%20%D7%90%D7%AA%20%D7%94%D7%94%D7%A1%D7%9B%D7%9D%20%D7%91%D7%93%D7%91%D7%A8%20%D7%AA%D7%95%D7%91%D7%9C%D7%94%20%D7%90%D7%95%D7%99%D7%A8%D7%99%D7%AA%20%D7%91%D7%99%D7%9F%20%D7%9E%D7%9E%D7%A9%D7%9C%D7%AA%20%D7%9E%D7%93%D7%99%D7%A0%D7%AA%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20%D7%95%D7%91%D7%99%D7%9F%20%D7%9E%D7%9E%D7%A9%D7%9C%D7%AA%20%D7%90%D7%95%D7%A1%D7%98%D7%A8%D7%99%D7%94.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "translation-of-international-treaties-db297",
@@ -348,7 +374,8 @@
   "in_force": "1956-01-17",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db297/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%97-%20%D7%97%D7%99%D7%9C%D7%95%D7%A3%20%D7%90%D7%92%D7%A8%D7%95%D7%AA%20%D7%94%D7%9E%D7%A9%D7%9C%D7%99%D7%9D%20%D7%90%D7%AA%20%D7%94%D7%94%D7%A1%D7%9B%D7%9D%20%D7%91%D7%93%D7%91%D7%A8%20%D7%AA%D7%95%D7%91%D7%9C%D7%94%20%D7%90%D7%95%D7%99%D7%A8%D7%99%D7%AA%20%D7%91%D7%99%D7%9F%20%D7%9E%D7%9E%D7%A9%D7%9C%D7%AA%20%D7%9E%D7%93%D7%99%D7%A0%D7%AA%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20%D7%95%D7%91%D7%99%D7%9F%20%D7%9E%D7%9E%D7%A9%D7%9C%D7%AA%20%D7%90%D7%95%D7%A1%D7%98%D7%A8%D7%99%D7%94%20%D7%94%D7%A4%D7%93%D7%A8%D7%90%D7%9C%D7%99%D7%AA%20%D7%9E%D7%99%D7%95%D7%9D%2017.11.1955.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "translation-of-international-treaties-db284",
@@ -361,7 +388,8 @@
   "in_force": "1956-04-26",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db284/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%97-%20%D7%97%D7%99%D7%9C%D7%95%D7%A3%20%D7%90%D7%92%D7%A8%D7%95%D7%AA%20%D7%94%D7%9E%D7%94%D7%95%D7%95%D7%94%20%D7%94%D7%A1%D7%9B%D7%9D%20%D7%A1%D7%97%D7%A8%20%D7%91%D7%99%D7%9F%20%D7%9E%D7%9E%D7%A9%D7%9C%D7%AA%20%D7%9E%D7%93%D7%99%D7%A0%D7%AA%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20%D7%95%D7%91%D7%99%D7%9F%20%D7%9E%D7%93%D7%99%D7%A0%D7%95%D7%AA%20%D7%94%D7%91%D7%A8%D7%99%D7%AA%20%D7%A9%D7%9C%20%D7%91%D7%A8%D7%96%D7%99%D7%9C.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "translation-of-international-treaties-db285",
@@ -374,7 +402,8 @@
   "in_force": "1956-05-25",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db285/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%97-%20%D7%97%D7%99%D7%9C%D7%95%D7%A3%20%D7%90%D7%92%D7%A8%D7%95%D7%AA%20%D7%91%D7%99%D7%9F%20%D7%9E%D7%9E%D7%A9%D7%9C%D7%AA%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20%D7%9C%D7%91%D7%99%D7%9F%20%D7%9E%D7%9E%D7%A9%D7%9C%D7%AA%20%D7%94%D7%95%D7%9C%D7%A0%D7%93%20%D7%94%D7%9E%D7%A9%D7%A0%D7%95%D7%AA%20%D7%90%D7%AA%20%D7%94%D7%A1%D7%9B%D7%9D%20%D7%94%D7%94%D7%95%D7%91%D7%9C%D7%94%20%D7%94%D7%90%D7%95%D7%99%D7%A8%D7%99%D7%AA%20%D7%9E%D7%99%D7%95%D7%9D%2023%20%D7%91%D7%90%D7%95%D7%A7%D7%98%D7%95%D7%91%D7%A8%201950.pdf"
-  ]
+  ],
+  "reason": "scan: mostly tables"
  },
  {
   "id": "translation-of-international-treaties-db275",
@@ -387,7 +416,8 @@
   "in_force": "1956-10-11",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db275/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%97-%20%D7%94%D7%A1%D7%9B%D7%9D%20%D7%A1%D7%97%D7%A8%20%D7%91%D7%99%D7%9F%20%D7%9E%D7%93%D7%99%D7%A0%D7%AA%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20%D7%95%D7%91%D7%99%D7%9F%20%D7%94%D7%A8%D7%A4%D7%95%D7%91%D7%9C%D7%99%D7%A7%D7%94%20%D7%94%D7%A2%D7%9E%D7%9E%D7%99%D7%AA%20%D7%94%D7%91%D7%95%D7%9C%D7%92%D7%A8%D7%99%D7%AA.pdf"
-  ]
+  ],
+  "reason": "scan: 2.0% of the words read with doubt"
  },
  {
   "id": "translation-of-international-treaties-db287",
@@ -400,7 +430,8 @@
   "in_force": "1956-11-01",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db287/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%97-%20%D7%94%D7%A1%D7%9B%D7%9D-%D7%A1%D7%97%D7%A8%20%D7%91%D7%99%D7%9F%20%D7%9E%D7%93%D7%99%D7%A0%D7%AA%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20%D7%95%D7%91%D7%99%D7%9F%20%D7%94%D7%A8%D7%A4%D7%95%D7%91%D7%9C%D7%99%D7%A7%D7%94%20%D7%94%D7%A2%D7%9E%D7%9E%D7%99%D7%AA%20%D7%94%D7%A4%D7%95%D7%9C%D7%A0%D7%99%D7%AA.pdf"
-  ]
+  ],
+  "reason": "scan: a strip at the edge that may be a column"
  },
  {
   "id": "translation-of-international-treaties-db291",
@@ -413,7 +444,8 @@
   "in_force": "1956-10-15",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db291/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%97-%20%D7%A4%D7%A8%D7%95%D7%98%D7%95%D7%A7%D7%95%D7%9C%20%D7%9E%D7%95%D7%A1%D7%9B%D7%9D%20%D7%91%D7%99%D7%9F%20%D7%94%D7%A7%D7%95%D7%A0%D7%A4%D7%93%D7%A8%D7%A6%D7%99%D7%94%20%D7%94%D7%94%D7%9C%D7%95%D7%95%D7%98%D7%99%D7%AA%20%D7%95%D7%91%D7%99%D7%9F%20%D7%9E%D7%93%D7%99%D7%A0%D7%AA%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20%D7%91%D7%99%D7%97%D7%A1%20%D7%9C%D7%97%D7%99%D7%9C%D7%95%D7%A4%D7%99-%D7%A1%D7%97%D7%A8%20%D7%91%D7%99%D7%9F%20%D7%A9%D7%AA%D7%99%20%D7%94%D7%90%D7%A8%D7%A6%D7%95%D7%AA.pdf"
-  ]
+  ],
+  "reason": "scan: a strip at the edge that may be a column"
  },
  {
   "id": "translation-of-international-treaties-db282",
@@ -426,7 +458,8 @@
   "in_force": "1956-03-01",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db282/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%97-%20%D7%94%D7%A1%D7%9B%D7%9D%20%D7%A1%D7%97%D7%A8%20%D7%95%D7%94%D7%A1%D7%9B%D7%9D%20%D7%AA%D7%A9%D7%9C%D7%95%D7%9E%D7%99%D7%9D%20%D7%91%D7%99%D7%9F%20%D7%9E%D7%9E%D7%A9%D7%9C%D7%AA%20%D7%9E%D7%93%D7%99%D7%A0%D7%AA%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20%D7%95%D7%91%D7%99%D7%9F%20%D7%9E%D7%9E%D7%A9%D7%9C%D7%AA%20%D7%94%D7%A8%D7%A4%D7%95%D7%91%D7%9C%D7%99%D7%A7%D7%94%20%D7%94%D7%A4%D7%99%D7%A0%D7%99%D7%AA.pdf"
-  ]
+  ],
+  "reason": "scan: mostly tables"
  },
  {
   "id": "translation-of-international-treaties-db289",
@@ -439,7 +472,8 @@
   "in_force": "1955-12-15",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db289/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%97-%20%D7%94%D7%A1%D7%9B%D7%9D-%D7%A1%D7%97%D7%A8%20%D7%91%D7%99%D7%9F%20%D7%9E%D7%93%D7%99%D7%A0%D7%AA%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20%D7%95%D7%91%D7%99%D7%9F%20%D7%91%D7%95%D7%A8%D7%9E%D7%94.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "translation-of-international-treaties-db276",
@@ -452,7 +486,8 @@
   "in_force": null,
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db276/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%97-%20%D7%94%D7%A1%D7%9B%D7%9D%20%D7%91%D7%A2%D7%A0%D7%99%D7%A0%D7%99%20%D7%AA%D7%A8%D7%91%D7%95%D7%AA%20%D7%91%D7%99%D7%9F%20%D7%A0%D7%95%D7%A8%D7%95%D7%95%D7%92%D7%99%D7%94%20%D7%95%D7%91%D7%99%D7%9F%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "translation-of-international-treaties-db321",
@@ -465,7 +500,8 @@
   "in_force": null,
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db321/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%98-%20%D7%9B%D7%AA%D7%91%20%D7%A1%D7%95%D7%A4%D7%99%20%D7%95%D7%90%D7%9E%D7%A0%D7%94%20%D7%A0%D7%95%D7%A1%D7%A4%D7%AA%20%D7%91%D7%93%D7%91%D7%A8%20%D7%91%D7%99%D7%98%D7%95%D7%9C%20%D7%94%D7%A2%D7%91%D7%93%D7%95%D7%AA%2C%20%D7%A1%D7%97%D7%A8%20%D7%A2%D7%91%D7%93%D7%99%D7%9D%20%D7%95%D7%9E%D7%95%D7%A1%D7%93%D7%95%D7%AA%20%D7%95%D7%9E%D7%A0%D7%94%D7%92%D7%99%D7%9D%20%D7%94%D7%93%D7%95%D7%9E%D7%99%D7%9D%20%D7%9C%D7%A2%D7%91%D7%93%D7%95%D7%AA.pdf"
-  ]
+  ],
+  "reason": "scan: 13.1% unknown words"
  },
  {
   "id": "translation-of-international-treaties-db302",
@@ -478,7 +514,8 @@
   "in_force": "1957-09-24",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db302/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%98-%20%D7%90%D7%9E%D7%A0%D7%94%20%D7%9C%D7%99%D7%97%D7%A1%D7%99%20%D7%AA%D7%A8%D7%91%D7%95%D7%AA%20%D7%91%D7%99%D7%9F%20%D7%A8%D7%A4%D7%95%D7%91%D7%9C%D7%99%D7%A7%D7%94%20%D7%90%D7%A8%D7%92%D7%A0%D7%98%D7%99%D7%A0%D7%94%20%D7%95%D7%91%D7%99%D7%9F%20%D7%9E%D7%93%D7%99%D7%A0%D7%AA%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C.pdf"
-  ]
+  ],
+  "reason": "scan: columns read as one"
  },
  {
   "id": "translation-of-international-treaties-db303",
@@ -491,7 +528,8 @@
   "in_force": "1956-08-01",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db303/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%98-%20%D7%90%D7%9E%D7%A0%D7%94%20%D7%95%D7%A4%D7%A8%D7%95%D7%98%D7%95%D7%A7%D7%95%D7%9C%20%D7%91%D7%93%D7%91%D7%A8%20%D7%99%D7%A6%D7%99%D7%A8%D7%AA%20%D7%90%D7%99%D7%92%D7%95%D7%93%20%D7%91%D7%99%D7%A0%D7%9C%D7%90%D7%95%D7%9E%D7%99%20%D7%9C%D7%A4%D7%A8%D7%A1%D7%95%D7%9D%20%D7%AA%D7%A2%D7%A8%D7%99%D7%A4%D7%99%20%D7%9E%D7%9B%D7%A1.pdf"
-  ]
+  ],
+  "reason": "scan: 2 jumps in the numbers of 31 articles"
  },
  {
   "id": "translation-of-international-treaties-db307",
@@ -504,7 +542,8 @@
   "in_force": "1952-08-15",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/translation-of-international-treaties-db307/he/translation-of-international-treaties-db_%D7%9B%D7%A8%D7%9A%20%D7%98-%20%D7%90%D7%9E%D7%A0%D7%94%20%D7%91%D7%93%D7%91%D7%A8%20%D7%94%D7%A9%D7%91%D7%AA%D7%AA%20%D7%A1%D7%97%D7%A8%20%D7%91%D7%9C%D7%AA%D7%99%20%D7%97%D7%95%D7%A7%D7%99%20%D7%91%D7%A1%D7%9E%D7%99%D7%9D%20%D7%9E%D7%A1%D7%95%D7%9B%D7%A0%D7%99%D7%9D%20%D7%91%D7%A6%D7%99%D7%A8%D7%95%D7%A3%20%D7%A4%D7%A8%D7%95%D7%98%D7%95%D7%A7%D7%95%D7%9C%20%D7%94%D7%97%D7%AA%D7%99%D7%9E%D7%94%20%D7%95%D7%9B%D7%AA%D7%91%20%D7%A1%D7%95%D7%A4%D7%99.pdf"
-  ]
+  ],
+  "reason": "scan: 13.0% unknown words"
  },
  {
   "id": "2-96",
@@ -517,7 +556,8 @@
   "in_force": null,
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/2-96/he/international-treatie_296.pdf"
-  ]
+  ],
+  "reason": "scan: 1.8% of the words read with doubt"
  },
  {
   "id": "2-97",
@@ -530,7 +570,8 @@
   "in_force": "1957-11-01",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/2-97/he/international-treatie_297.pdf"
-  ]
+  ],
+  "reason": "scan: 1.9% of the words read with doubt"
  },
  {
   "id": "300-1",
@@ -543,7 +584,8 @@
   "in_force": "1958-01-01",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/300-1/he/international-treatie_300.pdf"
-  ]
+  ],
+  "reason": "scan: mostly tables"
  },
  {
   "id": "306-1",
@@ -556,7 +598,8 @@
   "in_force": "1957-10-30",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/306-1/he/international-treatie_306.pdf"
-  ]
+  ],
+  "reason": "scan: mostly tables"
  },
  {
   "id": "313-01",
@@ -569,7 +612,8 @@
   "in_force": null,
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/313-01/he/international-treatie_313.pdf"
-  ]
+  ],
+  "reason": "scan: 14.8% unknown words"
  },
  {
   "id": "342-01",
@@ -582,7 +626,8 @@
   "in_force": "1958-06-11",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/342-01/he/international-treatie_342.pdf"
-  ]
+  ],
+  "reason": "scan: 3 of 9 words cut at the end of a line do not join"
  },
  {
   "id": "346-1",
@@ -595,7 +640,8 @@
   "in_force": "1958-11-05",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/346-1/he/international-treatie_346.pdf"
-  ]
+  ],
+  "reason": "scan: mostly tables"
  },
  {
   "id": "359-1",
@@ -608,7 +654,8 @@
   "in_force": "1960-06-03",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/359-1/he/international-treatie_359.pdf"
-  ]
+  ],
+  "reason": "scan: columns read as one"
  },
  {
   "id": "361-1",
@@ -621,7 +668,8 @@
   "in_force": "1958-06-23",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/361-1/he/international-treatie_361.pdf"
-  ]
+  ],
+  "reason": "scan: no Hebrew text"
  },
  {
   "id": "366-1",
@@ -637,7 +685,8 @@
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/366-1/he/international-treatie_366-1.pdf",
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/366-1/he/international-treatie_366-2.pdf",
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/366-1/he/international-treatie_366-3.pdf"
-  ]
+  ],
+  "reason": "scan: most of its files, or the first: a strip at the edge that may be a column"
  },
  {
   "id": "3-91",
@@ -650,7 +699,8 @@
   "in_force": "1959-04-03",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/3-91/he/international-treatie_391.pdf"
-  ]
+  ],
+  "reason": "scan: mostly tables"
  },
  {
   "id": "39-5",
@@ -663,7 +713,8 @@
   "in_force": null,
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/39-5/he/international-treatie_395.pdf"
-  ]
+  ],
+  "reason": "scan: 2 of 6 words cut at the end of a line do not join"
  },
  {
   "id": "39-8",
@@ -676,7 +727,8 @@
   "in_force": "1960-01-01",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/39-8/he/international-treatie_398.pdf"
-  ]
+  ],
+  "reason": "scan: 1.7% of the words read with doubt"
  },
  {
   "id": "40-0",
@@ -689,7 +741,8 @@
   "in_force": "1960-03-18",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/40-0/he/international-treatie_400.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "4-1-6",
@@ -702,7 +755,8 @@
   "in_force": "1961-01-01",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/4-1-6/he/international-treatie_416.pdf"
-  ]
+  ],
+  "reason": "scan: 1.6% of the words read with doubt"
  },
  {
   "id": "4-2-4",
@@ -715,7 +769,8 @@
   "in_force": "1962-01-01",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/4-2-4/he/international-treatie_424.pdf"
-  ]
+  ],
+  "reason": "scan: 15.2% unknown words"
  },
  {
   "id": "4-38",
@@ -728,7 +783,8 @@
   "in_force": "1959-04-15",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/4-38/he/international-treatie_438.pdf"
-  ]
+  ],
+  "reason": "scan: 3.7% of the words read with doubt"
  },
  {
   "id": "467-1",
@@ -741,7 +797,8 @@
   "in_force": "1962-06-29",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/467-1/he/international-treatie_467.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "476-1",
@@ -754,7 +811,8 @@
   "in_force": "1962-04-01",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/476-1/he/international-treatie_476.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "489-1",
@@ -767,7 +825,8 @@
   "in_force": "1962-05-15",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/489-1/he/international-treatie_489.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "491-1",
@@ -780,7 +839,8 @@
   "in_force": "1962-05-09",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/491-1/he/international-treatie_491.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "492-1",
@@ -793,7 +853,8 @@
   "in_force": null,
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/492-1/he/international-treatie_492.pdf"
-  ]
+  ],
+  "reason": "scan: mostly tables"
  },
  {
   "id": "496-1",
@@ -806,7 +867,8 @@
   "in_force": "1962-10-24",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/496-1/he/international-treatie_496.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "497-1",
@@ -819,7 +881,8 @@
   "in_force": "1962-10-01",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/497-1/he/international-treatie_497.pdf"
-  ]
+  ],
+  "reason": "scan: mostly tables"
  },
  {
   "id": "508-1",
@@ -842,7 +905,8 @@
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/508-1/he/international-treatie_508-9.pdf",
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/508-1/he/international-treatie_508-10.pdf",
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/508-1/he/international-treatie_508-11.pdf"
-  ]
+  ],
+  "reason": "scan: most of its files, or the first: 14.8% unknown words"
  },
  {
   "id": "518-1",
@@ -855,7 +919,8 @@
   "in_force": "1963-06-17",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/518-1/he/international-treatie_518.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "520-1",
@@ -868,7 +933,8 @@
   "in_force": "1961-11-01",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/520-1/he/international-treatie_520.pdf"
-  ]
+  ],
+  "reason": "scan: a strip at the edge that may be a column"
  },
  {
   "id": "534-1",
@@ -881,7 +947,8 @@
   "in_force": "1963-04-01",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/534-1/he/international-treatie_534.pdf"
-  ]
+  ],
+  "reason": "scan: mostly tables"
  },
  {
   "id": "535-1",
@@ -894,7 +961,8 @@
   "in_force": "1964-04-01",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/535-1/he/international-treatie_535.pdf"
-  ]
+  ],
+  "reason": "scan: mostly tables"
  },
  {
   "id": "536-1",
@@ -907,7 +975,8 @@
   "in_force": "1965-04-01",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/536-1/he/international-treatie_536.pdf"
-  ]
+  ],
+  "reason": "scan: mostly tables"
  },
  {
   "id": "542-1",
@@ -920,7 +989,8 @@
   "in_force": "1963-09-17",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/542-1/he/international-treatie_542.pdf"
-  ]
+  ],
+  "reason": "scan: 4 of 6 words cut at the end of a line do not join"
  },
  {
   "id": "547-1",
@@ -933,7 +1003,8 @@
   "in_force": "1964-01-01",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/547-1/he/international-treatie_547.pdf"
-  ]
+  ],
+  "reason": "scan: 1.8% of the words read with doubt"
  },
  {
   "id": "552-1",
@@ -946,7 +1017,8 @@
   "in_force": "1964-06-23",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/552-1/he/international-treatie_552.pdf"
-  ]
+  ],
+  "reason": "scan: a strip at the edge that may be a column"
  },
  {
   "id": "569-1",
@@ -959,7 +1031,8 @@
   "in_force": "1964-12-03",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/569-1/he/international-treatie_569.pdf"
-  ]
+  ],
+  "reason": "scan: mostly tables"
  },
  {
   "id": "581-1",
@@ -972,7 +1045,8 @@
   "in_force": null,
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/581-1/he/conflict-of-interest_581.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "6-0-3",
@@ -985,7 +1059,8 @@
   "in_force": "1966-04-01",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/6-0-3/he/international-treatie_603.pdf"
-  ]
+  ],
+  "reason": "scan: a strip at the edge that may be a column"
  },
  {
   "id": "6-0-9",
@@ -998,7 +1073,8 @@
   "in_force": "1964-10-01",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/6-0-9/he/international-treatie_609.pdf"
-  ]
+  ],
+  "reason": "scan: mostly tables"
  },
  {
   "id": "6-1-0",
@@ -1011,7 +1087,8 @@
   "in_force": "1965-10-01",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/6-1-0/he/international-treatie_610.pdf"
-  ]
+  ],
+  "reason": "scan: mostly tables"
  },
  {
   "id": "6-1-1",
@@ -1024,7 +1101,8 @@
   "in_force": "1966-10-01",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/6-1-1/he/international-treatie_611.pdf"
-  ]
+  ],
+  "reason": "scan: 1.6% of the words read with doubt"
  },
  {
   "id": "6-1-4",
@@ -1037,7 +1115,8 @@
   "in_force": "1966-06-09",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/6-1-4/he/international-treatie_614.pdf"
-  ]
+  ],
+  "reason": "scan: mostly tables"
  },
  {
   "id": "6-2-3",
@@ -1050,7 +1129,8 @@
   "in_force": "1966-02-25",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/6-2-3/he/international-treatie_623.pdf"
-  ]
+  ],
+  "reason": "scan: a strip at the edge that may be a column"
  },
  {
   "id": "6-2-6",
@@ -1063,7 +1143,8 @@
   "in_force": "1966-02-19",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/6-2-6/he/international-treatie_626.pdf"
-  ]
+  ],
+  "reason": "scan: 2 of 5 words cut at the end of a line do not join"
  },
  {
   "id": "6-2-7",
@@ -1076,7 +1157,8 @@
   "in_force": "1966-06-20",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/6-2-7/he/international-treatie_627.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "6-28",
@@ -1089,7 +1171,8 @@
   "in_force": "1966-06-23",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/6-28/he/international-treatie_628.pdf"
-  ]
+  ],
+  "reason": "scan: 12.4% unknown words"
  },
  {
   "id": "6-3-9",
@@ -1102,7 +1185,8 @@
   "in_force": "1967-04-11",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/6-3-9/he/international-treatie_639.pdf"
-  ]
+  ],
+  "reason": "scan: no Hebrew text"
  },
  {
   "id": "6-5-0",
@@ -1115,7 +1199,8 @@
   "in_force": "1967-05-07",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/6-5-0/he/international-treatie_650.pdf"
-  ]
+  ],
+  "reason": "scan: a strip at the edge that may be a column"
  },
  {
   "id": "6-5-4",
@@ -1128,7 +1213,8 @@
   "in_force": null,
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/6-5-4/he/international-treatie_654.pdf"
-  ]
+  ],
+  "reason": "scan: mostly tables"
  },
  {
   "id": "6-5-6",
@@ -1141,7 +1227,8 @@
   "in_force": null,
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/6-5-6/he/international-treatie_656.pdf"
-  ]
+  ],
+  "reason": "scan: mostly tables"
  },
  {
   "id": "6-5-7",
@@ -1154,7 +1241,8 @@
   "in_force": "1967-04-01",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/6-5-7/he/international-treatie_657.pdf"
-  ]
+  ],
+  "reason": "scan: mostly tables"
  },
  {
   "id": "6-6-4",
@@ -1167,7 +1255,8 @@
   "in_force": "1966-10-01",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/6-6-4/he/international-treatie_664.pdf"
-  ]
+  ],
+  "reason": "scan: 2 of 6 words cut at the end of a line do not join"
  },
  {
   "id": "6-8-5",
@@ -1191,7 +1280,8 @@
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/6-8-5/he/international-treatie_685-9.pdf",
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/6-8-5/he/international-treatie_685-10.pdf",
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/6-8-5/he/international-treatie_685-11.pdf"
-  ]
+  ],
+  "reason": "scan: most of its files, or the first: 13 of 48 words cut at the end of a line do not join"
  },
  {
   "id": "68-6",
@@ -1204,7 +1294,8 @@
   "in_force": "1968-12-29",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/68-6/he/international-treatie_686.pdf"
-  ]
+  ],
+  "reason": "scan: 3 of 6 words cut at the end of a line do not join"
  },
  {
   "id": "69-2",
@@ -1217,7 +1308,8 @@
   "in_force": "1968-09-01",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/69-2/he/international-treatie_692.pdf"
-  ]
+  ],
+  "reason": "scan: a strip at the edge that may be a column"
  },
  {
   "id": "6-93",
@@ -1230,7 +1322,8 @@
   "in_force": "1973-04-19",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/6-93/he/international-treatie_693.pdf"
-  ]
+  ],
+  "reason": "scan: 12.6% unknown words"
  },
  {
   "id": "7-01",
@@ -1243,7 +1336,8 @@
   "in_force": "1968-10-25",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/7-01/he/international-treatie_701.pdf"
-  ]
+  ],
+  "reason": "scan: letters that stand alone"
  },
  {
   "id": "7-02",
@@ -1256,7 +1350,8 @@
   "in_force": "1954-04-08",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/7-02/he/international-treatie_702.pdf"
-  ]
+  ],
+  "reason": "scan: 1.7% of the words read with doubt"
  },
  {
   "id": "70-6",
@@ -1269,7 +1364,8 @@
   "in_force": "1968-11-21",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/70-6/he/international-treatie_706.pdf"
-  ]
+  ],
+  "reason": "scan: columns read as one"
  },
  {
   "id": "70-7",
@@ -1282,7 +1378,8 @@
   "in_force": null,
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/70-7/he/international-treatie_707.pdf"
-  ]
+  ],
+  "reason": "scan: columns read as one"
  },
  {
   "id": "70-8",
@@ -1295,7 +1392,8 @@
   "in_force": "1969-01-01",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/70-8/he/international-treatie_708.pdf"
-  ]
+  ],
+  "reason": "scan: 13.6% unknown words"
  },
  {
   "id": "71-2",
@@ -1308,7 +1406,8 @@
   "in_force": "1969-03-28",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/71-2/he/international-treatie_712.pdf"
-  ]
+  ],
+  "reason": "scan: letters that stand alone"
  },
  {
   "id": "71-6",
@@ -1321,7 +1420,8 @@
   "in_force": "1969-01-17",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/71-6/he/international-treatie_716.pdf"
-  ]
+  ],
+  "reason": "scan: 1.5% of the words read with doubt"
  },
  {
   "id": "71-7",
@@ -1334,7 +1434,8 @@
   "in_force": "1967-03-28",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/71-7/he/international-treatie_717.pdf"
-  ]
+  ],
+  "reason": "scan: a strip at the edge that may be a column"
  },
  {
   "id": "71-8",
@@ -1347,7 +1448,8 @@
   "in_force": "1967-06-01",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/71-8/he/international-treatie_718.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "72-2",
@@ -1360,7 +1462,8 @@
   "in_force": "1967-04-03",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/72-2/he/international-treatie_722.pdf"
-  ]
+  ],
+  "reason": "scan: 1.5% of the words read with doubt"
  },
  {
   "id": "72-3",
@@ -1373,7 +1476,8 @@
   "in_force": "1968-12-22",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/72-3/he/international-treatie_723.pdf"
-  ]
+  ],
+  "reason": "scan: letters that stand alone"
  },
  {
   "id": "72-5",
@@ -1386,7 +1490,8 @@
   "in_force": "1969-08-13",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/72-5/he/international-treatie_725.pdf"
-  ]
+  ],
+  "reason": "scan: letters that stand alone"
  },
  {
   "id": "72-7",
@@ -1399,7 +1504,8 @@
   "in_force": null,
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/72-7/he/international-treatie_727.pdf"
-  ]
+  ],
+  "reason": "scan: 5 of 15 words cut at the end of a line do not join"
  },
  {
   "id": "72-9",
@@ -1412,7 +1518,8 @@
   "in_force": "1967-02-14",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/72-9/he/international-treatie_729.pdf"
-  ]
+  ],
+  "reason": "scan: 1.9% of the words read with doubt"
  },
  {
   "id": "73-0",
@@ -1425,7 +1532,8 @@
   "in_force": "1967-04-17",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/73-0/he/international-treatie_730.pdf"
-  ]
+  ],
+  "reason": "scan: a strip at the edge that may be a column"
  },
  {
   "id": "73-1",
@@ -1438,7 +1546,8 @@
   "in_force": "1968-07-31",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/73-1/he/international-treatie_731.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "7-33",
@@ -1451,7 +1560,8 @@
   "in_force": "1968-07-23",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/7-33/he/international-treatie_733.pdf"
-  ]
+  ],
+  "reason": "scan: a strip at the edge that may be a column"
  },
  {
   "id": "73-5",
@@ -1464,7 +1574,8 @@
   "in_force": "1970-04-26",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/73-5/he/international-treatie_735.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "73-9",
@@ -1477,7 +1588,8 @@
   "in_force": "1970-04-26",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/73-9/he/international-treatie_739.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "74-7",
@@ -1490,7 +1602,8 @@
   "in_force": "1969-08-19",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/74-7/he/international-treatie_747.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "80-5",
@@ -1503,7 +1616,8 @@
   "in_force": "1970-07-29",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/80-5/he/international-treatie_805.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "81-0",
@@ -1516,7 +1630,8 @@
   "in_force": "1970-07-26",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/81-0/he/international-treatie_810.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "81-9",
@@ -1529,7 +1644,8 @@
   "in_force": "1975-01-13",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/81-9/he/international-treatie_819.pdf"
-  ]
+  ],
+  "reason": "scan: 3.3% of the words read with doubt"
  },
  {
   "id": "82-2",
@@ -1545,7 +1661,8 @@
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/82-2/he/international-treatie_822-1.pdf",
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/82-2/he/international-treatie_822-2.pdf",
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/82-2/he/international-treatie_822-3.pdf"
-  ]
+  ],
+  "reason": "scan: most of its files, or the first: 4.3% of the words read with doubt"
  },
  {
   "id": "82-7",
@@ -1558,7 +1675,8 @@
   "in_force": "1975-07-11",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/82-7/he/international-treatie_827.pdf"
-  ]
+  ],
+  "reason": "scan: letters that stand alone"
  },
  {
   "id": "82-8",
@@ -1571,7 +1689,8 @@
   "in_force": "1975-09-24",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/82-8/he/international-treatie_828.pdf"
-  ]
+  ],
+  "reason": "scan: 3 of 10 words cut at the end of a line do not join"
  },
  {
   "id": "82-9",
@@ -1584,7 +1703,8 @@
   "in_force": "1975-11-04",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/82-9/he/international-treatie_829.pdf"
-  ]
+  ],
+  "reason": "scan: 1.6% of the words read with doubt"
  },
  {
   "id": "83-1",
@@ -1597,7 +1717,8 @@
   "in_force": "1976-02-04",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/83-1/he/international-treatie_831.pdf"
-  ]
+  ],
+  "reason": "scan: letters that stand alone"
  },
  {
   "id": "83-2",
@@ -1610,7 +1731,8 @@
   "in_force": "1976-01-03",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/83-2/he/international-treatie_832.pdf"
-  ]
+  ],
+  "reason": "scan: letters that stand alone"
  },
  {
   "id": "83-7",
@@ -1623,7 +1745,8 @@
   "in_force": "1977-02-15",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/83-7/he/international-treatie_837.pdf"
-  ]
+  ],
+  "reason": "scan: 1.7% of the words read with doubt"
  },
  {
   "id": "8-39",
@@ -1636,7 +1759,8 @@
   "in_force": "1976-12-10",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/8-39/he/international-treatie_839.pdf"
-  ]
+  ],
+  "reason": "scan: 2.3% of the words read with doubt"
  },
  {
   "id": "8-40",
@@ -1649,7 +1773,8 @@
   "in_force": "1975-08-08",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/8-40/he/international-treatie_840.pdf"
-  ]
+  ],
+  "reason": "scan: 1.7% of the words read with doubt"
  },
  {
   "id": "84-1",
@@ -1662,7 +1787,8 @@
   "in_force": "1977-05-16",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/84-1/he/international-treatie_841.pdf"
-  ]
+  ],
+  "reason": "scan: 4.2% of the words read with doubt"
  },
  {
   "id": "8-43",
@@ -1675,7 +1801,8 @@
   "in_force": null,
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/8-43/he/international-treatie_843.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "84-2",
@@ -1688,7 +1815,8 @@
   "in_force": "1976-01-03",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/84-2/he/international-treatie_842.pdf"
-  ]
+  ],
+  "reason": "scan: 4.9% of the words read with doubt"
  },
  {
   "id": "84-4",
@@ -1701,7 +1829,8 @@
   "in_force": "1974-07-26",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/84-4/he/international-treatie_844.pdf"
-  ]
+  ],
+  "reason": "scan: 3.0% of the words read with doubt"
  },
  {
   "id": "8-49",
@@ -1714,7 +1843,8 @@
   "in_force": "1978-02-20",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/8-49/he/international-treatie_849.pdf"
-  ]
+  ],
+  "reason": "scan: 1.5% of the words read with doubt"
  },
  {
   "id": "8-51",
@@ -1727,7 +1857,8 @@
   "in_force": "1974-05-31",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/8-51/he/international-treatie_851.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "8-52",
@@ -1741,7 +1872,8 @@
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/8-52/he/international-treatie_852.pdf",
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/8-52/he/international-treatie_852-1.pdf"
-  ]
+  ],
+  "reason": "scan: most of its files, or the first: words of the other language inside the lines"
  },
  {
   "id": "8-53",
@@ -1754,7 +1886,8 @@
   "in_force": "1977-05-15",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/8-53/he/international-treatie_853.pdf"
-  ]
+  ],
+  "reason": "scan: 1.7% of the words read with doubt"
  },
  {
   "id": "8-54",
@@ -1767,7 +1900,8 @@
   "in_force": "1978-04-02",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/8-54/he/international-treatie_854.pdf"
-  ]
+  ],
+  "reason": "scan: 7 of 23 words cut at the end of a line do not join"
  },
  {
   "id": "8-57",
@@ -1780,7 +1914,8 @@
   "in_force": null,
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/8-57/he/international-treatie_857.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "8-58",
@@ -1793,7 +1928,8 @@
   "in_force": "1978-11-15",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/8-58/he/international-treatie_858.pdf"
-  ]
+  ],
+  "reason": "scan: 1.6% of the words read with doubt"
  },
  {
   "id": "8-61",
@@ -1806,7 +1942,8 @@
   "in_force": "1979-02-02",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/8-61/he/international-treatie_861.pdf"
-  ]
+  ],
+  "reason": "scan: 2.5% of the words read with doubt"
  },
  {
   "id": "8-62",
@@ -1819,7 +1956,8 @@
   "in_force": "1979-02-01",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/8-62/he/international-treatie_862.pdf"
-  ]
+  ],
+  "reason": "scan: 2.1% of the words read with doubt"
  },
  {
   "id": "8-63",
@@ -1832,7 +1970,8 @@
   "in_force": "1978-12-20",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/8-63/he/international-treatie_863.pdf"
-  ]
+  ],
+  "reason": "scan: letters that stand alone"
  },
  {
   "id": "8-64",
@@ -1845,7 +1984,8 @@
   "in_force": "1978-08-16",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/8-64/he/international-treatie_864.pdf"
-  ]
+  ],
+  "reason": "scan: 2.3% of the words read with doubt"
  },
  {
   "id": "8-65",
@@ -1859,7 +1999,8 @@
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/8-65/he/international-treatie_865.pdf",
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/8-65/he/international-treatie_865-1.pdf"
-  ]
+  ],
+  "reason": "scan: most of its files, or the first: 2.2% of the words read with doubt"
  },
  {
   "id": "8-66",
@@ -1872,7 +2013,8 @@
   "in_force": "1978-08-16",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/8-66/he/international-treatie_866.pdf"
-  ]
+  ],
+  "reason": "scan: 4.7% of the words read with doubt"
  },
  {
   "id": "8-69",
@@ -1885,7 +2027,8 @@
   "in_force": "1979-04-25",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/8-69/he/international-treatie_869.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "8-71",
@@ -1898,7 +2041,8 @@
   "in_force": "1979-03-26",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/8-71/he/international-treatie_871.pdf"
-  ]
+  ],
+  "reason": "scan: letters that stand alone"
  },
  {
   "id": "87-5",
@@ -1911,7 +2055,8 @@
   "in_force": "1977-10-25",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/87-5/he/international-treatie_875.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "87-9",
@@ -1924,7 +2069,8 @@
   "in_force": "1980-06-12",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/87-9/he/international-treatie_879.pdf"
-  ]
+  ],
+  "reason": "scan: columns read as one"
  },
  {
   "id": "91-1",
@@ -1937,7 +2083,8 @@
   "in_force": "1979-12-12",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/91-1/he/international-treatie_911.pdf"
-  ]
+  ],
+  "reason": "scan: 2 articles without a number"
  },
  {
   "id": "93-9",
@@ -1950,7 +2097,8 @@
   "in_force": "1982-12-21",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/93-9/he/international-treatie_939.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "94-8",
@@ -1963,7 +2111,8 @@
   "in_force": "1964-08-15",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/94-8/he/international-treatie_948.pdf"
-  ]
+  ],
+  "reason": "scan: 1.7% of the words read with doubt"
  },
  {
   "id": "95-4",
@@ -1976,7 +2125,8 @@
   "in_force": "1978-05-09",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/95-4/he/international-treatie_954.pdf"
-  ]
+  ],
+  "reason": "scan: 6 articles without a number"
  },
  {
   "id": "96-0",
@@ -1989,7 +2139,8 @@
   "in_force": "1982-02-19",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/96-0/he/international-treatie_960.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "9-6-5",
@@ -2002,7 +2153,8 @@
   "in_force": "1981-10-01",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/9-6-5/he/international-treatie_965.pdf"
-  ]
+  ],
+  "reason": "scan: columns read as one"
  },
  {
   "id": "96-7",
@@ -2015,7 +2167,8 @@
   "in_force": "1983-07-29",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/96-7/he/international-treatie_967.pdf"
-  ]
+  ],
+  "reason": "scan: 1.7% of the words read with doubt"
  },
  {
   "id": "9-7-1",
@@ -2028,7 +2181,8 @@
   "in_force": "1984-03-02",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/9-7-1/he/international-treatie_971.pdf"
-  ]
+  ],
+  "reason": "scan: 2.4% of the words read with doubt"
  },
  {
   "id": "97-2",
@@ -2042,7 +2196,8 @@
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/97-2/he/international-treatie_972-1.pdf",
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/97-2/he/international-treatie_972-2.pdf"
-  ]
+  ],
+  "reason": "scan: most of its files, or the first: 5.1% of the words read with doubt"
  },
  {
   "id": "9-7-3",
@@ -2055,7 +2210,8 @@
   "in_force": "1978-04-01",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/9-7-3/he/international-treatie_973.pdf"
-  ]
+  ],
+  "reason": "scan: 2.8% of the words read with doubt"
  },
  {
   "id": "9-7-5",
@@ -2068,7 +2224,8 @@
   "in_force": "1985-12-27",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/9-7-5/he/international-treatie_975.pdf"
-  ]
+  ],
+  "reason": "scan: 2.8% of the words read with doubt"
  },
  {
   "id": "9-7-6",
@@ -2081,7 +2238,8 @@
   "in_force": "1985-09-01",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/9-7-6/he/international-treatie_976.pdf"
-  ]
+  ],
+  "reason": "scan: 2 of 7 words cut at the end of a line do not join"
  },
  {
   "id": "9-7-8",
@@ -2094,7 +2252,8 @@
   "in_force": null,
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/9-7-8/he/international-treatie_978.pdf"
-  ]
+  ],
+  "reason": "scan: letters that stand alone"
  },
  {
   "id": "9-7-9",
@@ -2107,7 +2266,8 @@
   "in_force": null,
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/9-7-9/he/international-treatie_979.pdf"
-  ]
+  ],
+  "reason": "scan: columns read as one"
  },
  {
   "id": "9-8-0",
@@ -2120,7 +2280,8 @@
   "in_force": "1985-11-13",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/9-8-0/he/international-treatie_980.pdf"
-  ]
+  ],
+  "reason": "scan: columns read as one"
  },
  {
   "id": "1-039",
@@ -2133,7 +2294,8 @@
   "in_force": "1991-11-02",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/1-039/he/international-treatie_1039.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "109-2",
@@ -2146,7 +2308,8 @@
   "in_force": "1995-09-12",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/109-2/he/international-treatie_1092.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "11-33",
@@ -2159,7 +2322,8 @@
   "in_force": "1996-04-12",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/11-33/he/international-treatie_1133.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "11-37",
@@ -2172,7 +2336,8 @@
   "in_force": "1996-04-18",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/11-37/he/international-treatie_1137.pdf"
-  ]
+  ],
+  "reason": "scan: words of the other language inside the lines"
  },
  {
   "id": "1401aa",
@@ -2185,7 +2350,8 @@
   "in_force": "2003-03-12",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/1401aa/he/translation-of-international-treaties-db_1401.doc"
-  ]
+  ],
+  "reason": "no Hebrew text; scan"
  },
  {
   "id": "1402aa",
@@ -2198,7 +2364,8 @@
   "in_force": "2003-03-12",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/1402aa/he/translation-of-international-treaties-db_1402.doc"
-  ]
+  ],
+  "reason": "no Hebrew text; scan"
  },
  {
   "id": "1410b",
@@ -2211,7 +2378,8 @@
   "in_force": null,
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/1410b/he/translation-of-international-treaties-db_1410b.doc"
-  ]
+  ],
+  "reason": "a symbol without text; scan"
  },
  {
   "id": "1410a",
@@ -2224,7 +2392,8 @@
   "in_force": null,
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/1410a/he/translation-of-international-treaties-db_1410a.doc"
-  ]
+  ],
+  "reason": "a paragraph LibreOffice reads differently: עגליםשמשקלם≥250ק\"ג; scan"
  },
  {
   "id": "1462aa",
@@ -2237,7 +2406,8 @@
   "in_force": "2006-07-09",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/1462aa/he/translation-of-international-treaties-db_1462.doc"
-  ]
+  ],
+  "reason": "Hebrew text in the other column: היצואן של הטובין המכוסים במסמך זה (אישור; scan"
  },
  {
   "id": "1502aa",
@@ -2250,7 +2420,8 @@
   "in_force": "2006-10-23",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/1502aa/he/translation-of-international-treaties-db_1502.doc"
-  ]
+  ],
+  "reason": "a paragraph LibreOffice reads differently: ניתןלשנותמ\"הזהאולתקנו,בכתב,בהסכמההדדיתשל; scan"
  },
  {
   "id": "1524aa",
@@ -2263,7 +2434,8 @@
   "in_force": "2006-04-01",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/1524aa/he/translation-of-international-treaties-db_1524.doc"
-  ]
+  ],
+  "reason": "a symbol without text; scan"
  },
  {
   "id": "1538aa",
@@ -2276,6 +2448,7 @@
   "in_force": "2008-08-31",
   "files": [
    "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/1538aa/he/translation-of-international-treaties-db_1538.doc"
-  ]
+  ],
+  "reason": "read differently: 8: ב ל התעדה ע י אליהו התעדהתיעוד אליה; scan"
  }
 ]

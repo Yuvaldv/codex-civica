@@ -7,7 +7,7 @@ import Layout from '@theme/Layout';
 import {LawBadge} from '../components/ForceStatus';
 import SearchBox from '../components/SearchBox';
 import {COUNTRIES, READY} from '../countryConfig';
-import {findByName, lawPath, loadCollection} from '../lawIndex';
+import {findByName, loadCollection} from '../lawIndex';
 import {searchText} from '../textSearch';
 import {say, wordsFor} from '../words';
 import styles from '../components/search.module.css';
@@ -62,7 +62,7 @@ function ByName({query, country, name}) {
       <h2>{say(words.search.byName, {many})} ({names.length})</h2>
       <ul className={styles.results}>
         {names.slice(0, shown).map(law => (
-          <li key={law.id} dir="auto"><Link to={lawPath(law)}>{law.name}</Link> <LawBadge law={law} /></li>
+          <li key={law.id} dir="auto"><Link to={law.path}>{law.name}</Link> <LawBadge law={law} /></li>
         ))}
       </ul>
       {names.length > shown && (
