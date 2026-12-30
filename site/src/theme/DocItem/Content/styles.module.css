@@ -53,6 +53,18 @@
   border-color: rgba(220, 38, 38, 0.35);
 }
 
+.originalFiles {
+  margin-top: 2rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--ifm-toc-border-color);
+  border-radius: 6px;
+}
+
+.originalFiles a {
+  margin-top: 0.6rem;
+  overflow-wrap: anywhere;
+}
+
 .oglAttribution {
   margin-top: 2.5rem;
   padding-top: 0.75rem;

@@ -665,6 +665,7 @@ def frontmatter(t: dict, recognised: bool = False) -> str:
     lines += [f"{k}: {t[k]}" for k in ("number", "year", "signed", "in_force") if t[k]]
     lines += [f"{k}: {quote(t[k])}" for k in ("subject", "party") if t[k]]
     lines += [f"source_name: {quote('משרד המשפטים, מאגר כתבי אמנה, gov.il')}", f"source_url: {quote(t['files'][0])}",
+              *(["source_files:", *(f"  - {quote(url)}" for url in t["files"])] if len(t["files"]) > 1 else []),
               *([scanned.MARK] if recognised else []), "generated_by: pipeline/israel/treaties.py"]
     return render_frontmatter(lines)
 

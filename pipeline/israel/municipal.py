@@ -30,7 +30,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from common.frontmatter import quote, render_frontmatter  # noqa: E402
 from common.law_markdown import render_body  # noqa: E402
 from common.law_model import Law, Source  # noqa: E402
-from israel import remarks  # noqa: E402
+from israel import gazette, remarks  # noqa: E402
 from israel.docx_bylaw import parse, verify  # noqa: E402
 from israel.openlaw_parser import Unsupported  # noqa: E402
 from israel.web import USER_AGENT, get_json  # noqa: E402
@@ -246,7 +246,7 @@ def convert_one(job: tuple) -> tuple[str, str, str]:
     if doc_id in MISFILED:  # another bylaw of the town, which the list lacks, under a wrong name
         body = body.rstrip() + f"\n\n- <small>במאגר משרד הפנים הקובץ רשום בשם אחר: {' '.join(row['שם חוק'].split())}.</small>\n"
         row = {**row, "נושא": MISFILED[doc_id]}
-    return doc_id, frontmatter(law, row, authority, repeal_note(row, repeal, law)) + body, ""
+    return doc_id, frontmatter(law, row, authority, repeal_note(row, repeal, law)) + gazette.link_citations(body, LABELS["history"]), ""
 
 
 def main() -> int:

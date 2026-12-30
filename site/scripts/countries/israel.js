@@ -181,6 +181,25 @@ function gazetteUrl({gazette_booklet: booklet, publication_date: published}) {
   return `${GAZETTE}&FolderType=3&BookletNum=${booklet}&PublishDate_from=${year - 1}-01-01&PublishDate_to=${year + 1}-12-31`;
 }
 
+/** The official files that a page names at its foot, each with its kind; for a text with booklets, the first one it cites. */
+function filesOf({source_url: url, source_files: urls, source_name: name}, own, content = '', booklet) {
+  // Only the list of publications: a file that is linked inside the text is that of another law.
+  const list = content.slice(Math.max(content.lastIndexOf('\n## פרסומים ותיקונים'), content.lastIndexOf('\n## מקורות רשמיים'), 0));
+  const cited = list.match(/^( *)- (?!<small>)([^[\n]{0,40})\[((?:\\.|[^\]\\\n])*)\]\((https:\/\/(?:free-justice\.openapi|fs\.knesset)\.gov\.il\/[^)\s]+)\)/m);
+  const what = cited && (cited[1] || /תיק|תיו|תוק|ת["”]ט/.test(cited[2]) ? 'פרסום של תיקון'
+    : /פורסם|אומץ/.test(cited[2]) || !cited[2] && list.startsWith('\n## מקורות') ? 'הפרסום המקורי' : 'הפרסום ברשומות');
+  const kind = file => (/\.docx?$/i.test(file) ? 'doc' : 'pdf');
+  const named = (file, label) => ({url: file, kind: kind(file), label: `${label} (${kind(file) === 'doc' ? 'Word' : 'PDF'})`});
+  const files = own ? (urls ?? [url]).map((file, i, {length}) => named(file, length > 1 ? `חלק ${i + 1} מתוך ${length}` : `הקובץ מאתר ${name.split(',')[0]}`))
+    : booklet?.url.startsWith(GAZETTE_FILES) ? [named(booklet.url, `חוברת ${booklet.number} של קובץ התקנות, הפרסום המקורי`)]
+      : cited && (list.startsWith('\n## ') || /פורסם|תיקו/.test(cited[2])) ? [named(cited[4], `${what}: ${cited[3].replace(/\\/g, '')}`)] : [];
+  // The ministry's own file is a Word file that opens only from its list of the subject.
+  if (/^https:\/\/mabat-pnim\.moin\.gov\.il\/results\//.test(url)) {
+    files.push({url, kind: 'doc', label: 'הקובץ של משרד הפנים (Word), ברשימת הקבצים של הנושא באתר המשרד'});
+  }
+  return {files, hasFiles: files.length > 0};
+}
+
 const OMITTED = /\((?!נוסח |חלק)[א-ת]+(?: [א-ת]+)?(?: -)? הושמט[הו]?\)/;
 const FORM = /^\s*- טופס (?:מס' ?)?[\dא-ת][^\s:.]{0,8}(?:\s*[:.]|\s+[-–]|\s*<|\s*$)/;
 
@@ -263,7 +282,8 @@ module.exports = {
     sort: (a, b) => a.name.localeCompare(b.name, 'he'),
     editText: linkForms,
     takeRemarks,
-    values: (data, id) => ({
+    values: (data, id, content) => ({
+      ...filesOf(data, Boolean(data.warning), content, data.gazette_booklet && {number: data.gazette_booklet, url: gazetteUrl(data)}),
       ...compared(id),
       warning: data.warning ?? null, warningNote: data.warning_note ?? null,
       booklet: data.gazette_booklet ?? null, gazetteUrl: gazetteUrl(data),
@@ -273,16 +293,19 @@ module.exports = {
     describe: describeBylaw,
     sort: (a, b) => a.name.localeCompare(b.name, 'he'),
     takeRemarks,
-    values: data => ({
+    values: (data, id, content) => ({
+      ...filesOf(data, Boolean(data.text_version), content),
       authorityQuery: encodeURIComponent(data.authority ?? ''),
       asEnacted: data.text_version === 'as_enacted', fromMinistry: !data.text_version, fromCouncil: data.text_version === 'council', later: Boolean(data.changed_later), replacedBy: Boolean(data.replaced_by),
     }),
   },
   'extension-orders': {
+    values: data => filesOf(data, true),
     describe: describeExtensionOrder,
     sort: (a, b) => (b.year ?? 0) - (a.year ?? 0) || a.name.localeCompare(b.name, 'he'),
   },
   treaties: {
+    values: data => filesOf(data, true),
     describe: describeTreaty,
     sort: (a, b) => (b.number ?? 0) - (a.number ?? 0) || byName(a, b),
   },

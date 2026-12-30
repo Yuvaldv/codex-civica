@@ -226,7 +226,9 @@ def bylaw_page(row: dict, authority: dict, reason: str, datasets: dict[str, str]
     if authority["מחוז"] == "יהודה ושומרון":
         reasons.append("חוקי עזר של רשויות ביהודה ושומרון אינם מתפרסמים בחוברות הרגילות של רשומות, ולכן אי אפשר להשלים אותו משם.")
     else:
-        steps.append(("לחפש את הפרסום ברשומות.", f"{link('החיפוש של משרד המשפטים', SEARCH)}. חוקי עזר מתפרסמים בחוברות \"חיקוקי שלטון מקומי\", "
+        about = (re.search(r"\([^()]+\)", title) or [f"({row['נושא']})"])[0]
+        search = f"{SEARCH}&FolderType=4&DocSummary={urllib.parse.quote(f'{town} {about}')}"
+        steps.append(("לחפש את הפרסום ברשומות.", f"{link('החיפוש של משרד המשפטים', search)}. חוקי עזר מתפרסמים בחוברות \"חיקוקי שלטון מקומי\", "
                       "ובעבר ב\"קובץ התקנות\". בחוברת מופיע הנוסח שפורסם אז, בלי תיקונים מאוחרים."))
     steps.append(("לדווח למשרד הפנים.", f"{mail(INTERIOR)}. " + (
         f"אפשר לכתוב שברשומה {row['מזהה מסמך']} צורף קובץ של חוק עזר אחר, ולבקש את הקובץ הנכון." if wrong
