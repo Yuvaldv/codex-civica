@@ -504,6 +504,7 @@ def in_series(nodes: list[Node]) -> list[Node]:
 
 
 class ScanReader(Reader):
+    stem = ""
     few = 0.015  # how many lines may stand otherwise in the order in which Vision read them; see treaties.order()
 
     def __init__(self, pdf: Path, numbers: list[int], tables: bool = True):
