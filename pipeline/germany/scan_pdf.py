@@ -133,6 +133,24 @@ def second(pdf: Path, n: int) -> list[tuple]:
     return [(html.unescape(m[5]), *(float(m[k]) for k in range(1, 5))) for m in re.finditer(r'<word xMin="([\d.-]+)" yMin="([\d.-]+)" xMax="([\d.-]+)" yMax="([\d.-]+)">(.*?)</word>', text)]
 
 
+def upright(read: dict, ink: np.ndarray, width: float, height: float, layer: list[tuple]) -> tuple:
+    """A page that is printed sideways, turned. Its head stands upright above most of these pages: it is left out."""
+    turn, w, h = read["turn"], read["w"], read["h"]
+    lies = lambda x: len(x[0]) > 2 and x[3] - x[1] > x[4] - x[2]
+    head = [x for x in read["words"] if turn != 180 and x[2] < 0.09 * h and (lies(x) or len(x[0]) < 5 and x[4] - x[2] < 0.02 * h)]
+    head = head if re.search(r"Bundesgesetzblatt|Tag der Ausgabe|ausgegeben zu", " ".join(x[0] for x in head)) else []
+
+    def box(x0, y0, x1, y1, w, h):
+        return (y0, w - x1, y1, w - x0) if turn == 90 else (h - y1, x0, h - y0, x1) if turn == 270 else (w - x1, h - y1, w - x0, h - y0)
+    words = [[x[0], *box(*x[1:5], w, h), *x[5:]] for x in read["words"] if not any(x is y for y in head)]
+    layer = [(x[0], *box(*x[1:5], width, height)) for x in layer]
+    ink = np.ascontiguousarray(np.rot90(ink, {90: 1, 180: 2, 270: -1}[turn]))
+    if turn != 180:
+        w, h, width, height = h, w, height, width
+    read = {**read, "w": w, "h": h, "words": words}
+    return read, ink, width, height, layer
+
+
 def drawings(ink: np.ndarray, words: list, lines: list[tuple]) -> list[tuple]:
     """Maps, plans and formulas: where much ink lies together that is no word and no line of a table. In pixels."""
     rest = ink.copy()
@@ -261,8 +279,6 @@ class Page:
         for a, b in zip(self.words, self.words[1:]):
             if a[6] == " " and re.fullmatch(r"[.,;:)!?]+", b[0]) and b[1] - a[3] < 0.5 * (a[4] - a[2]):
                 a[6] = ""  # Vision's own space: none is printed before these signs
-        if read.get("turn"):
-            raise ValueError("the page is printed sideways")
         scale = width / (read["w"] or 1)  # a blank page has no size
         down, across = ruled(ink, 3), ruled(ink.T, 12)
         flat = ink.T.copy()
@@ -285,6 +301,10 @@ class Page:
         lines += [line] if line else []
         # Names on a map belong to the picture, which is left out.
         self.on_pictures = [x for x in lines if len(x) <= 4 and any(a < (x[0][1] + x[-1][3]) / 2 < c and b < (x[0][2] + x[0][4]) / 2 < d for a, b, c, d in found)]
+        whole = bool(read.get("turn")) and sum((c - a) * (d - b) for a, b, c, d in found) > 0.3 * ink.size
+        if whole:  # a map that was turned to fill the page
+            self.on_pictures = lines
+            self.images = [{"x0": 60, "top": 161, "x1": width, "bottom": height, "width": width - 60, "height": height - 161}]  # it counts as one
         lines = [x for x in lines if x not in self.on_pictures]
         self.slope = self._slope(lines, ink)
         sizes = [median(w[4] - w[2] for w in x) for x in lines for _ in x]
@@ -329,7 +349,7 @@ class Page:
         upright = [(*place(a, b), *place(c, d)) for a, b, c, d in down]
         level = [(*place(b, a), *place(d, c)) for a, b, c, d in across]
         self.lines = upright + level
-        self.grids = grids(upright, level, self.chars) if upright and level else []
+        self.grids = grids(upright, level, self.chars) if upright and level and not whole else []
 
     def crop(self, box: tuple, strict: bool = True) -> SimpleNamespace:
         inside = [c for c in self.chars if box[0] <= c["x0"] <= box[2] and box[1] <= c["top"] <= box[3]]
@@ -488,7 +508,12 @@ class ScanReader(Reader):
         with pdfplumber.open(pdf) as opened:
             sizes = [(opened.pages[n - 1].width, opened.pages[n - 1].height) for n in numbers]
         read = answers(pdf, numbers)
-        self.sheets = [Page(r, picture(pdf, n), *s, second(pdf, n)) for r, n, s in zip(read, numbers, sizes)]
+        self.sheets = []
+        for r, n, s in zip(read, numbers, sizes):
+            page = r, picture(pdf, n), *s, second(pdf, n)
+            if r.get("turn"):
+                page = upright(*page)
+            self.sheets.append(Page(*page))
         self.columns, self.zones, self.before, self.foreign = True, {}, {}, Counter()
         self.scanned = self.alone = self.pictures = 0
         self.lists: list[int] = []
