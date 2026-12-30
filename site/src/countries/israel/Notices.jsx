@@ -90,6 +90,23 @@ export function OriginalTextWarning({frontMatter}) {
   );
 }
 
+export function CouncilBylaw({sourceUrl}) {
+  return (
+    <div className={styles.originalTextWarning} role="note" dir="rtl">
+      <strong>שימו לב: הנוסח הוקלד מסריקה שבאתר המועצה, וייתכנו בו טעויות.</strong>{' '}
+      לפני שמסתמכים עליו יש להשוות ל<a href={sourceUrl}>קובץ המקורי</a>.
+    </div>
+  );
+}
+
+export function NewerBylaw() {
+  return (
+    <div className={styles.originalTextWarning} role="note" dir="rtl">
+      <strong>שימו לב: פורסם חוק עזר חדש, שקובע שחוק עזר זה בטל.</strong>{' '}הקישור אליו נמצא בתחתית הדף.
+    </div>
+  );
+}
+
 // On a bylaw taken from its booklet (pipeline/israel/municipal_gazette.py).
 export function OriginalBylawWarning({day, later}) {
   return (

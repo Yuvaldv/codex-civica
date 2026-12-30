@@ -4,7 +4,7 @@ import {EndedBadge, EndedNotice, LawBadge, MissingBadge, NotYetBadge} from '../.
 import {Bubble, Bubbles} from '../../components/LawPage';
 import {If, mark} from '../../components/mould';
 import {CrossCheck, CrossCheckBubble, RegulationBubble, RegulationRemarks, SourceRemarks} from './CrossCheck';
-import {ConsolidatedAttribution, FileAttribution, MinistryAttribution, OriginalBylawWarning, OriginalTextAttribution, OriginalTextWarning, OriginalWarning, PendingAmendments, WikisourceAttribution} from './Notices';
+import {ConsolidatedAttribution, FileAttribution, CouncilBylaw, MinistryAttribution, NewerBylaw, OriginalBylawWarning, OriginalTextAttribution, OriginalTextWarning, OriginalWarning, PendingAmendments, WikisourceAttribution} from './Notices';
 import {BylawOf, EnabledBy, ExtensionOrder, Recognised, RegulationsOfLaw, Treaty} from './Regulations';
 
 // What stands around the text on the pages of Israel; see ../pages.jsx.
@@ -81,10 +81,12 @@ export default {
         <BylawOf authority={mark('authority')} authorityQuery={mark('authorityQuery')} authorityType={mark('authorityType')} district={mark('district')}
           asOf={<If name="fromMinistry"> עודכן במאגר משרד הפנים ביום {mark('updatedOn')}.</If>}
           unchecked={<If name="unchecked"> לא נבדק אם הוא בתוקף היום.</If>} />
+        <If name="fromCouncil"><CouncilBylaw sourceUrl={mark('sourceUrl')} /></If>
+        <If name="replacedBy"><NewerBylaw /></If>
         <If name="asEnacted"><OriginalBylawWarning later={<If name="later"> נמצאו פרסומים מאוחרים יותר, והקישורים אליהם נמצאים בתחתית הדף.</If>} day={mark('updatedOn')} /></If>
       </>
     ),
-    Bottom: () => <If name="found"><If name="asEnacted"><FileAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} /></If><If name="fromMinistry"><SourceRemarks>
+    Bottom: () => <If name="found"><If name="asEnacted"><FileAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} /></If><If name="fromCouncil"><FileAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} /></If><If name="fromMinistry"><SourceRemarks>
       הנוסח נלקח מהקובץ של משרד הפנים, ולא השווינו אותו לפרסום ברשומות. ייתכן שיש בו טעויות או תיקונים חסרים.
     </SourceRemarks><MinistryAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} /></If></If>,
   },

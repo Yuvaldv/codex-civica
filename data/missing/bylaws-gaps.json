@@ -1,1613 +1,5 @@
 [
  {
-  "group": "1996-",
-  "authority": "אבו סנאן",
-  "subject": "שירותי שמירה",
-  "kind": "missing",
-  "published": "2026-01-20",
-  "last_mention": "2026-01-20",
-  "booklet": "4-1585-2026-01-20",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/s3xWf~hZ~pKJYEPEI4ZDWzU85GneLsTCiKRTw4QpDSE="
- },
- {
-  "group": "1996-",
-  "authority": "אום אל-פחם",
-  "subject": "פינוי פסולת ופסולת עודפת",
-  "kind": "missing",
-  "published": "2025-11-27",
-  "last_mention": "2025-11-27",
-  "booklet": "4-1564-2025-11-27",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/jQ8O+u6u3BOCgn89G8fkigt7TbLS7W0AZvyBSd0CAcU="
- },
- {
-  "group": "1996-",
-  "authority": "אופקים",
-  "subject": "החזקת מקלטים",
-  "kind": "missing",
-  "published": "2026-03-12",
-  "last_mention": "2026-03-12",
-  "booklet": "4-1607-2026-03-12",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/dQEj8PTGJygq833akli+IQ7xvVQv1E5baYfZqa48yRc="
- },
- {
-  "group": "1996-",
-  "authority": "אופקים",
-  "subject": "מודעות ושלטים",
-  "kind": "newer edition",
-  "our_year": 2006,
-  "published": "2026-01-06",
-  "last_mention": "2026-01-06",
-  "booklet": "4-1578-2026-01-06",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/kiYIw6N8eAqw++CmNX4Zjy~eJMackMbrWB2EDRGebOk="
- },
- {
-  "group": "1996-",
-  "authority": "אור יהודה",
-  "subject": "הסדרת שירותי שמירה ואבטחה",
-  "kind": "newer edition",
-  "our_year": 2010,
-  "published": "2025-11-25",
-  "last_mention": "2025-11-25",
-  "booklet": "4-1562-2025-11-25",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/jQ8O+u6u3BOCgn89G8fkijuEcIyJmiw2R5gkiqiss9g="
- },
- {
-  "group": "1996-",
-  "authority": "אזור",
-  "subject": "העמדת רכב וחנייתו",
-  "kind": "newer edition",
-  "our_year": 2006,
-  "published": "2026-11-29",
-  "last_mention": "2026-11-29",
-  "booklet": "4-1692-2026-11-29",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/XsJFwvKEQ4EBTOpCUYrbWFRfU8qshd2hLkVJPhOnKXw="
- },
- {
-  "group": "1996-",
-  "authority": "אל-בטוף",
-  "subject": "פינוי פסולת ופסולת עודפת",
-  "kind": "missing",
-  "published": "2026-10-25",
-  "last_mention": "2026-10-25",
-  "booklet": "4-1673-2026-10-25",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/rmZPzFkt1GS5rhqfIpSX7W2g6~77qj6dZ+EucRBod8E="
- },
- {
-  "group": "1996-",
-  "authority": "אל-בטוף",
-  "subject": "שטחים ציבוריים פתוחים",
-  "kind": "missing",
-  "published": "2026-02-09",
-  "last_mention": "2026-02-09",
-  "booklet": "4-1597-2026-02-09",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/mLB1e5BYSJFwMYCBfoG8LI4ml~3hXjPMxrQgLIMgCFU="
- },
- {
-  "group": "1996-",
-  "authority": "אליכין",
-  "subject": "תיעול",
-  "kind": "newer edition",
-  "our_year": 2010,
-  "published": "2025-11-10",
-  "last_mention": "2025-11-10",
-  "booklet": "4-1557-2025-11-10",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/jQ8O+u6u3BOCgn89G8fkin8kv~BO5siqicLyPx4p7Js="
- },
- {
-  "group": "1996-",
-  "authority": "אלקנה",
-  "subject": "אספקת מים",
-  "kind": "missing",
-  "published": "1982",
-  "last_mention": "1982",
-  "booklet": "אתר המועצה",
-  "url": "https://www.elkana.org.il/productImages2/214/2024/09/30/image1727697522.pdf"
- },
- {
-  "group": "1996-",
-  "authority": "אלקנה",
-  "subject": "העמדת רכב וחנייתו",
-  "kind": "missing",
-  "published": "1989",
-  "last_mention": "1989",
-  "booklet": "אתר המועצה",
-  "url": "https://matnasnet-static-files.s3.il-central-1.amazonaws.com/designFiles/2141784193703908398.pdf"
- },
- {
-  "group": "1996-",
-  "authority": "אלקנה",
-  "subject": "שטחים ציבוריים פתוחים",
-  "kind": "missing",
-  "published": "2022",
-  "last_mention": "2022",
-  "booklet": "אתר המועצה",
-  "url": "https://www.elkana.org.il/productImages2/214/2024/07/28/image1722167913.pdf"
- },
- {
-  "group": "1996-",
-  "authority": "אלקנה",
-  "subject": "שירותי שמירה",
-  "kind": "missing",
-  "published": "1993",
-  "last_mention": "1993",
-  "booklet": "אתר המועצה",
-  "url": "https://matnasnet-static-files.s3.il-central-1.amazonaws.com/productImages2/214/2025/05/11/image1746960100.pdf"
- },
- {
-  "group": "1996-",
-  "authority": "אשכול",
-  "subject": "הריסת מבנים מסוכנים",
-  "kind": "newer edition",
-  "our_year": 1964,
-  "published": "2026-05-28",
-  "last_mention": "2026-05-28",
-  "booklet": "4-1628-2026-05-28",
-  "page": 5,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/JaogRM2A7yH7Y7JjEYVBiZexcKdLwE2pg2AB4AopDGI="
- },
- {
-  "group": "1996-",
-  "authority": "באקה אל-גרבייה",
-  "subject": "הסדרת שירותי שמירה ואבטחה",
-  "kind": "missing",
-  "published": "2026-04-29",
-  "last_mention": "2026-09-02",
-  "booklet": "4-1618-2026-04-29",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/S+e77zGodYS1aRFjLwOR55EZPCV3LzgxGAXD4F75LGM="
- },
- {
-  "group": "1996-",
-  "authority": "באקה אל-גרבייה",
-  "subject": "העמדת רכב וחנייתו",
-  "kind": "missing",
-  "published": "2013-02-28",
-  "last_mention": "2013-02-28",
-  "booklet": "4-785-2013-02-28",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/lx3a8Dfrh3ZUMKxKQrgWgUaMiW8IGIbmSLT9fqFu1PE="
- },
- {
-  "group": "1996-",
-  "authority": "באקה אל-גרבייה",
-  "subject": "סלילת רחובות",
-  "kind": "missing",
-  "published": "2026-06-09",
-  "last_mention": "2026-06-09",
-  "booklet": "4-1631-2026-06-09",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/kwAHz5VrNmfF6P0NTqsPnKybXtuIarKOFIDdAcuiu44="
- },
- {
-  "group": "1996-",
-  "authority": "באקה אל-גרבייה",
-  "subject": "תיעול",
-  "kind": "missing",
-  "published": "2026-06-09",
-  "last_mention": "2026-06-09",
-  "booklet": "4-1631-2026-06-09",
-  "page": 9,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/kwAHz5VrNmfF6P0NTqsPnKybXtuIarKOFIDdAcuiu44="
- },
- {
-  "group": "1996-",
-  "authority": "באר טוביה",
-  "subject": "אגרת תעודת אישור",
-  "kind": "newer edition",
-  "our_year": 1951,
-  "published": "2026-07-27",
-  "last_mention": "2026-07-27",
-  "booklet": "4-1648-2026-07-27",
-  "page": 14,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/doyMEPDd6FPUYFBsOgKR9386BylgqNWegsgWLFdYHl0="
- },
- {
-  "group": "1996-",
-  "authority": "באר טוביה",
-  "subject": "היטל ניקוז",
-  "kind": "newer edition",
-  "our_year": 1966,
-  "published": "2026-10-21",
-  "last_mention": "2026-10-21",
-  "booklet": "4-1672-2026-10-21",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/rmZPzFkt1GS5rhqfIpSX7WgC6LjhvjbhA8DTeqtKHQk="
- },
- {
-  "group": "1996-",
-  "authority": "באר יעקב",
-  "subject": "הריסת מבנים מסוכנים",
-  "kind": "newer edition",
-  "our_year": 1968,
-  "published": "2026-10-29",
-  "last_mention": "2026-10-29",
-  "booklet": "4-1678-2026-10-29",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/ZVveZMQvnnqOsVI7G9PTFJBayuxh5dlH1DPwV0XYpJ4="
- },
- {
-  "group": "1996-",
-  "authority": "באר יעקב",
-  "subject": "מניעת רעש",
-  "kind": "missing",
-  "published": "2025-09-07",
-  "last_mention": "2025-09-07",
-  "booklet": "4-1528-2025-09-07",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/nJWFDynWSvUwumJ5mlb~fd+wCb0B1YtTpiQ0IsiCOQg="
- },
- {
-  "group": "1996-",
-  "authority": "באר יעקב",
-  "subject": "שילוט",
-  "kind": "newer edition",
-  "our_year": 2006,
-  "published": "2026-12-07",
-  "last_mention": "2026-12-07",
-  "booklet": "4-1697-2026-12-07",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/enEOtoaEgLe3BcjY8vS2QEeE9dqJOlav6cmuy4K5Dc4="
- },
- {
-  "group": "1996-",
-  "authority": "באר שבע",
-  "subject": "תפיסת רכב",
-  "kind": "missing",
-  "published": "2026-02-24",
-  "last_mention": "2026-02-24",
-  "booklet": "4-1602-2026-02-24",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/VRiq0Hp3nriN9ws5PncTbp8p3OxW8rD70D+5HNogH9U="
- },
- {
-  "group": "1996-",
-  "authority": "בית ג'ן",
-  "subject": "אגרת ביוב",
-  "kind": "missing",
-  "published": "1999-03-22",
-  "last_mention": "1999-03-22",
-  "booklet": "4-605-1999-03-22",
-  "page": 14,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/kvxnFu6R4TTyHjeVynkX6rFs2sh33~Y993HBs5nJdFc="
- },
- {
-  "group": "1996-",
-  "authority": "בית ג'ן",
-  "subject": "אספקת מים",
-  "kind": "newer edition",
-  "our_year": 1968,
-  "published": "1999-03-22",
-  "last_mention": "1999-03-22",
-  "booklet": "4-605-1999-03-22",
-  "page": 15,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/kvxnFu6R4TTyHjeVynkX6rFs2sh33~Y993HBs5nJdFc="
- },
- {
-  "group": "1996-",
-  "authority": "בית ג'ן",
-  "subject": "סלילת רחובות",
-  "kind": "newer edition",
-  "our_year": 1965,
-  "published": "2026-01-18",
-  "last_mention": "2026-01-18",
-  "booklet": "4-1584-2026-01-18",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/s3xWf~hZ~pKJYEPEI4ZDWy4gaGDRv65p8iGqUeAEA2c="
- },
- {
-  "group": "1996-",
-  "authority": "בית ג'ן",
-  "subject": "שטחים ציבוריים פתוחים",
-  "kind": "missing",
-  "published": "2026-01-18",
-  "last_mention": "2026-01-18",
-  "booklet": "4-1584-2026-01-18",
-  "page": 9,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/s3xWf~hZ~pKJYEPEI4ZDWy4gaGDRv65p8iGqUeAEA2c="
- },
- {
-  "group": "1996-",
-  "authority": "בית ג'ן",
-  "subject": "תיעול",
-  "kind": "missing",
-  "published": "2026-01-18",
-  "last_mention": "2026-01-18",
-  "booklet": "4-1584-2026-01-18",
-  "page": 16,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/s3xWf~hZ~pKJYEPEI4ZDWy4gaGDRv65p8iGqUeAEA2c="
- },
- {
-  "group": "1996-",
-  "authority": "בית שאן",
-  "subject": "החזקת בעלי חיים",
-  "kind": "newer edition",
-  "our_year": 2021,
-  "published": "2026-02-09",
-  "last_mention": "2026-02-09",
-  "booklet": "4-1597-2026-02-09",
-  "page": 9,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/mLB1e5BYSJFwMYCBfoG8LI4ml~3hXjPMxrQgLIMgCFU="
- },
- {
-  "group": "1996-",
-  "authority": "בית שמש",
-  "subject": "מניעת רעש",
-  "kind": "missing",
-  "published": "2026-11-17",
-  "last_mention": "2026-11-17",
-  "booklet": "4-1684-2026-11-17",
-  "page": 10,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/XsJFwvKEQ4EBTOpCUYrbWFVMrKcNw1kQ~lYesnRbn6I="
- },
- {
-  "group": "1996-",
-  "authority": "בית שמש",
-  "subject": "פינוי פסולת",
-  "kind": "missing",
-  "published": "2026-09-08",
-  "last_mention": "2026-09-08",
-  "booklet": "4-1663-2026-09-08",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/F9bg9ryZESlDqrIFTdQefpYqls5S7imyGt8Fp7dXnjc="
- },
- {
-  "group": "1996-",
-  "authority": "בני שמעון",
-  "subject": "הריסת מבנים מסוכנים",
-  "kind": "newer edition",
-  "our_year": 2010,
-  "published": "2025-12-10",
-  "last_mention": "2025-12-10",
-  "booklet": "4-1567-2025-12-10",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/5+gkDPyy9I0MIUSer8baVoJBW5aHGbOfJrrla35zPtU="
- },
- {
-  "group": "1996-",
-  "authority": "בני שמעון",
-  "subject": "שירותי שמירה",
-  "kind": "newer edition",
-  "our_year": 2007,
-  "published": "2026-03-08",
-  "last_mention": "2026-03-08",
-  "booklet": "4-1606-2026-03-08",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/dQEj8PTGJygq833akli+IduW87MUOxD3z3pC4BWYjv4="
- },
- {
-  "group": "1996-",
-  "authority": "בנימינה-גבעת עדה",
-  "subject": "שירותי שמירה ואבטחה",
-  "kind": "missing",
-  "published": "2026-04-12",
-  "last_mention": "2026-04-12",
-  "booklet": "4-1610-2026-04-12",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/AEysOUpMfiSlaFhPxNLx6roX~ZowqIzMOk~mwNHmUZo="
- },
- {
-  "group": "1996-",
-  "authority": "בענה",
-  "subject": "סלילת רחובות",
-  "kind": "newer edition",
-  "our_year": 1976,
-  "published": "2026-10-07",
-  "last_mention": "2026-10-07",
-  "booklet": "4-1669-2026-10-07",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/rmZPzFkt1GS5rhqfIpSX7T3LGCCwXa0wgUBNR0ehiJA="
- },
- {
-  "group": "1996-",
-  "authority": "בענה",
-  "subject": "פינוי פסולת ופסולת עודפת",
-  "kind": "missing",
-  "published": "2026-10-26",
-  "last_mention": "2026-10-26",
-  "booklet": "4-1674-2026-10-26",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/ZVveZMQvnnqOsVI7G9PTFDgNmfKl+R8U4KUxM6TmPcI="
- },
- {
-  "group": "1996-",
-  "authority": "בענה",
-  "subject": "תיעול",
-  "kind": "missing",
-  "published": "2026-10-07",
-  "last_mention": "2026-10-07",
-  "booklet": "4-1669-2026-10-07",
-  "page": 9,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/rmZPzFkt1GS5rhqfIpSX7T3LGCCwXa0wgUBNR0ehiJA="
- },
- {
-  "group": "1996-",
-  "authority": "בת ים",
-  "subject": "תפיסת רכב",
-  "kind": "missing",
-  "published": "2026-07-29",
-  "last_mention": "2026-07-29",
-  "booklet": "4-1649-2026-07-29",
-  "page": 3,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/doyMEPDd6FPUYFBsOgKR9yTxO5VhsLsV+Q2LuSpwBKs="
- },
- {
-  "group": "1996-",
-  "authority": "ג'לג'וליה",
-  "subject": "העמדת רכב וחנייתו",
-  "kind": "missing",
-  "published": "2026-12-02",
-  "last_mention": "2026-12-02",
-  "booklet": "4-1695-2026-12-02",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/XsJFwvKEQ4EBTOpCUYrbWEjYfVG9R9ccOomqxfJQQ+A="
- },
- {
-  "group": "1996-",
-  "authority": "גבעת שמואל",
-  "subject": "שילוט ופרסום",
-  "kind": "missing",
-  "published": "2026-10-12",
-  "last_mention": "2026-10-12",
-  "booklet": "4-1670-2026-10-12",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/rmZPzFkt1GS5rhqfIpSX7WSOZQlDUOTTC2w+JKbOCyI="
- },
- {
-  "group": "1996-",
-  "authority": "גדרה",
-  "subject": "העמדת רכב וחנייתו",
-  "kind": "newer edition",
-  "our_year": 2009,
-  "published": "2026-11-23",
-  "last_mention": "2026-11-23",
-  "booklet": "4-1688-2026-11-23",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/XsJFwvKEQ4EBTOpCUYrbWGD~OWP3bQ5XesJOTGl3Qko="
- },
- {
-  "group": "1996-",
-  "authority": "גדרה",
-  "subject": "תפיסת רכב",
-  "kind": "missing",
-  "published": "2026-05-13",
-  "last_mention": "2026-05-13",
-  "booklet": "4-1625-2026-05-13",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/S+e77zGodYS1aRFjLwOR59nrVep3YLymnXGzC10g4AM="
- },
- {
-  "group": "1996-",
-  "authority": "גולן",
-  "subject": "היטל ניקוז",
-  "kind": "missing",
-  "published": "2026-06-09",
-  "last_mention": "2026-12-07",
-  "booklet": "4-1632-2026-06-09",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/kwAHz5VrNmfF6P0NTqsPnLD1HBVl8NYiGmdoqDwqJHw="
- },
- {
-  "group": "1996-",
-  "authority": "גזר",
-  "subject": "פינוי פסולת",
-  "kind": "missing",
-  "published": "2026-05-10",
-  "last_mention": "2026-05-10",
-  "booklet": "4-1621-2026-05-10",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/S+e77zGodYS1aRFjLwOR56FFlRjOUOAElAu92K0+J3c="
- },
- {
-  "group": "1996-",
-  "authority": "גן יבנה",
-  "subject": "פינוי פסולת ופסולת עודפת",
-  "kind": "missing",
-  "published": "2026-05-14",
-  "last_mention": "2026-05-14",
-  "booklet": "4-1627-2026-05-14",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/S+e77zGodYS1aRFjLwOR50lW53Weqt0yBfevQmtJUJo="
- },
- {
-  "group": "1996-",
-  "authority": "דאלית אל-כרמל",
-  "subject": "פינוי פסולת ופסולת עודפת",
-  "kind": "missing",
-  "published": "2026-09-03",
-  "last_mention": "2026-09-03",
-  "booklet": "4-1660-2026-09-03",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/VQj7A5lht3jHuwjg63E5EgIibA3iQrtW3F7x0AmDX5E="
- },
- {
-  "group": "1996-",
-  "authority": "דבוריה",
-  "subject": "סלילת רחובות",
-  "kind": "missing",
-  "published": "2025-12-18",
-  "last_mention": "2025-12-18",
-  "booklet": "4-1572-2025-12-18",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/Uuh2ES8salCrWXzldTo5n+Lppa~QeqabLl7RQOx3EAg="
- },
- {
-  "group": "1996-",
-  "authority": "דבוריה",
-  "subject": "תיעול",
-  "kind": "missing",
-  "published": "2025-12-18",
-  "last_mention": "2025-12-18",
-  "booklet": "4-1572-2025-12-18",
-  "page": 9,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/Uuh2ES8salCrWXzldTo5n+Lppa~QeqabLl7RQOx3EAg="
- },
- {
-  "group": "1996-",
-  "authority": "דיר אל-אסד",
-  "subject": "שטחים ציבוריים פתוחים",
-  "kind": "missing",
-  "published": "2025-12-14",
-  "last_mention": "2025-12-14",
-  "booklet": "4-1568-2025-12-14",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/5+gkDPyy9I0MIUSer8baVnF~aacSRyibLUOR+Sm82qQ="
- },
- {
-  "group": "1996-",
-  "authority": "הגלבוע",
-  "subject": "מודעות ושלטים",
-  "kind": "missing",
-  "published": "2025-12-28",
-  "last_mention": "2025-12-28",
-  "booklet": "4-1573-2025-12-28",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/Uuh2ES8salCrWXzldTo5n7xcbipK4MwsWbgcZHdcOCE="
- },
- {
-  "group": "1996-",
-  "authority": "הגלבוע",
-  "subject": "סלילת רחובות",
-  "kind": "newer edition",
-  "our_year": 1989,
-  "published": "2026-10-26",
-  "last_mention": "2026-10-26",
-  "booklet": "4-1675-2026-10-26",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/ZVveZMQvnnqOsVI7G9PTFKwsvHfUYBTvGxp4ivMCDf4="
- },
- {
-  "group": "1996-",
-  "authority": "הגלבוע",
-  "subject": "שטחים ציבוריים פתוחים",
-  "kind": "missing",
-  "published": "2026-10-26",
-  "last_mention": "2026-10-26",
-  "booklet": "4-1675-2026-10-26",
-  "page": 9,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/ZVveZMQvnnqOsVI7G9PTFKwsvHfUYBTvGxp4ivMCDf4="
- },
- {
-  "group": "1996-",
-  "authority": "הגליל התחתון",
-  "subject": "איכות הסביבה, מניעת מפגעים ושמירה על הסדר והניקיון",
-  "kind": "missing",
-  "published": "2026-09-22",
-  "last_mention": "2026-09-22",
-  "booklet": "4-1667-2026-09-22",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/F9bg9ryZESlDqrIFTdQefriCJHeLwIUzZLOsECdaDWY="
- },
- {
-  "group": "1996-",
-  "authority": "הרצליה",
-  "subject": "הריסת מבנים מסוכנים",
-  "kind": "newer edition",
-  "our_year": 1963,
-  "published": "2026-07-27",
-  "last_mention": "2026-07-27",
-  "booklet": "4-1648-2026-07-27",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/doyMEPDd6FPUYFBsOgKR9386BylgqNWegsgWLFdYHl0="
- },
- {
-  "group": "1996-",
-  "authority": "זמר",
-  "subject": "מודעות ושלטים",
-  "kind": "missing",
-  "published": "2025-11-04",
-  "last_mention": "2025-11-04",
-  "booklet": "4-1553-2025-11-04",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/akELY~vs8T1DBdmZDqg015NuYrPOwVyh8uRdBGsYOE0="
- },
- {
-  "group": "1996-",
-  "authority": "זרזיר",
-  "subject": "מודעות ושלטים",
-  "kind": "newer edition",
-  "our_year": 2017,
-  "published": "2026-07-14",
-  "last_mention": "2026-07-14",
-  "booklet": "4-1646-2026-07-14",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/qvbmP+Ny1ZddxidEkwk0~H7WUt3SzOzKGttqLtAeHsM="
- },
- {
-  "group": "1996-",
-  "authority": "חדרה",
-  "subject": "מניעת רעש",
-  "kind": "missing",
-  "published": "2025-09-17",
-  "last_mention": "2025-09-17",
-  "booklet": "4-1534-2025-09-17",
-  "page": 3,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/nJWFDynWSvUwumJ5mlb~fUGcE4UkLog0Kej92NWNPac="
- },
- {
-  "group": "1996-",
-  "authority": "חוף אשקלון",
-  "subject": "הסדרת הרחצה והשיט",
-  "kind": "missing",
-  "published": "2021-03-03",
-  "last_mention": "2021-03-03",
-  "booklet": "4-1090-2021-03-03",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/2P9CYhHYxU0Bl+kyIdfiUaTychPvCd~CQ3JCagVBBnM="
- },
- {
-  "group": "1996-",
-  "authority": "חורפיש",
-  "subject": "איכות הסביבה, מניעת מפגעים ושמירת הניקיון",
-  "kind": "missing",
-  "published": "2026-01-06",
-  "last_mention": "2026-01-06",
-  "booklet": "4-1576-2026-01-06",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/kiYIw6N8eAqw++CmNX4Zj5Gf6Iobo~266LEejV97pNI="
- },
- {
-  "group": "1996-",
-  "authority": "חיפה",
-  "subject": "שמירת הסדר והניקיון",
-  "kind": "newer edition",
-  "our_year": 1981,
-  "published": "2019-01-28",
-  "last_mention": "2026-07-29",
-  "booklet": "4-939-2019-01-28",
-  "page": 12,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/zjG2Ng7eGz93Ldbl7ExQG1eDBz6vEXhNWeRhx3bQMTM="
- },
- {
-  "group": "1996-",
-  "authority": "חיפה",
-  "subject": "תפיסת רכב",
-  "kind": "missing",
-  "published": "2026-09-22",
-  "last_mention": "2026-09-22",
-  "booklet": "4-1667-2026-09-22",
-  "page": 21,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/F9bg9ryZESlDqrIFTdQefriCJHeLwIUzZLOsECdaDWY="
- },
- {
-  "group": "1996-",
-  "authority": "חצור הגלילית",
-  "subject": "העמדת רכב וחנייתו",
-  "kind": "newer edition",
-  "our_year": 2015,
-  "published": "2026-11-23",
-  "last_mention": "2026-11-23",
-  "booklet": "4-1689-2026-11-23",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/XsJFwvKEQ4EBTOpCUYrbWNNS59oqucGGMuMNkh5XKvU="
- },
- {
-  "group": "1996-",
-  "authority": "חצור הגלילית",
-  "subject": "שטחים ציבוריים פתוחים",
-  "kind": "missing",
-  "published": "2026-09-09",
-  "last_mention": "2026-09-09",
-  "booklet": "4-1664-2026-09-09",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/F9bg9ryZESlDqrIFTdQefr4X~2OztXb3Yy1tjlzukV4="
- },
- {
-  "group": "1996-",
-  "authority": "טבריה",
-  "subject": "העמדת רכב וחנייתו",
-  "kind": "newer edition",
-  "our_year": 1988,
-  "published": "2026-11-29",
-  "last_mention": "2026-11-29",
-  "booklet": "4-1693-2026-11-29",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/XsJFwvKEQ4EBTOpCUYrbWEVcZsTk519bd9cfopBACIQ="
- },
- {
-  "group": "1996-",
-  "authority": "טמרה",
-  "subject": "פינוי פסולת ופסולת עודפת",
-  "kind": "missing",
-  "published": "2026-05-04",
-  "last_mention": "2026-05-04",
-  "booklet": "4-1619-2026-05-04",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/S+e77zGodYS1aRFjLwOR52eRcJRqauGA7vCQ2mFpElw="
- },
- {
-  "group": "1996-",
-  "authority": "יאנוח-ג'ת",
-  "subject": "תיעול",
-  "kind": "missing",
-  "published": "2026-02-25",
-  "last_mention": "2026-02-25",
-  "booklet": "4-1603-2026-02-25",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/VRiq0Hp3nriN9ws5PncTbqz4xgOoWyuunjbgU+aYB8c="
- },
- {
-  "group": "1996-",
-  "authority": "יבנה",
-  "subject": "מניעת רעש",
-  "kind": "newer edition",
-  "our_year": 2002,
-  "published": "2022-07-12",
-  "last_mention": "2022-07-12",
-  "booklet": "4-1232-2022-07-12",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/qCynMwZB6U9~o0SN+~4rmuhKYhPZIjJER9mSGeh7MlY="
- },
- {
-  "group": "1996-",
-  "authority": "יואב",
-  "subject": "אגרת תעודת אישור",
-  "kind": "newer edition",
-  "our_year": 1965,
-  "published": "2026-12-29",
-  "last_mention": "2026-12-29",
-  "booklet": "4-1709-2026-12-29",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/yNDQZ+QrDDHjMOJfAfaFOJ41un07o8FKLYS3P9mMu94="
- },
- {
-  "group": "1996-",
-  "authority": "יואב",
-  "subject": "היטל ניקוז",
-  "kind": "missing",
-  "published": "2026-01-14",
-  "last_mention": "2026-12-21",
-  "booklet": "4-1583-2026-01-14",
-  "page": 4,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/kiYIw6N8eAqw++CmNX4Zj7Jz+brjsanssXgy~OrfDP8="
- },
- {
-  "group": "1996-",
-  "authority": "יואב",
-  "subject": "פינוי פסולת",
-  "kind": "missing",
-  "published": "2026-09-10",
-  "last_mention": "2026-09-10",
-  "booklet": "4-1665-2026-09-10",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/F9bg9ryZESlDqrIFTdQefnfBcAfIE0WF8mXO6WtNGUE="
- },
- {
-  "group": "1996-",
-  "authority": "יואב",
-  "subject": "פיקוח על כלבים",
-  "kind": "missing",
-  "published": "2000-03-30",
-  "last_mention": "2000-03-30",
-  "booklet": "4-621-2000-03-30",
-  "page": 27,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/kvxnFu6R4TTyHjeVynkX6vYdh1Q813FIHENmQIP6bxc="
- },
- {
-  "group": "1996-",
-  "authority": "כאוכב אבו אל-היג'א",
-  "subject": "סלילת רחובות",
-  "kind": "newer edition",
-  "our_year": 1987,
-  "published": "2026-07-27",
-  "last_mention": "2026-07-27",
-  "booklet": "4-1648-2026-07-27",
-  "page": 6,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/doyMEPDd6FPUYFBsOgKR9386BylgqNWegsgWLFdYHl0="
- },
- {
-  "group": "1996-",
-  "authority": "כאוכב אבו אל-היג'א",
-  "subject": "שטחים ציבוריים פתוחים",
-  "kind": "missing",
-  "published": "2026-06-24",
-  "last_mention": "2026-06-24",
-  "booklet": "4-1637-2026-06-24",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/z9ojU7Pd3XEnzNMks2PnRdo~GcDnSO~LnHv3q5QLs60="
- },
- {
-  "group": "1996-",
-  "authority": "כאוכב אבו אל-היג'א",
-  "subject": "תיעול",
-  "kind": "missing",
-  "published": "2026-06-24",
-  "last_mention": "2026-06-24",
-  "booklet": "4-1637-2026-06-24",
-  "page": 9,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/z9ojU7Pd3XEnzNMks2PnRdo~GcDnSO~LnHv3q5QLs60="
- },
- {
-  "group": "1996-",
-  "authority": "כפר ורדים",
-  "subject": "שירותי שמירה",
-  "kind": "newer edition",
-  "our_year": 2016,
-  "published": "2026-01-07",
-  "last_mention": "2026-01-07",
-  "booklet": "4-1579-2026-01-07",
-  "page": 18,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/kiYIw6N8eAqw++CmNX4Zj10QnCGLeIX2KSy74El83EU="
- },
- {
-  "group": "1996-",
-  "authority": "כפר יאסיף",
-  "subject": "פינוי פסולת ופסולת עודפת",
-  "kind": "missing",
-  "published": "2025-11-30",
-  "last_mention": "2025-11-30",
-  "booklet": "4-1565-2025-11-30",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/jQ8O+u6u3BOCgn89G8fkiiPznyPJgjY5wR7VMMdQhVA="
- },
- {
-  "group": "1996-",
-  "authority": "לב השרון",
-  "subject": "שירותי שמירה",
-  "kind": "newer edition",
-  "our_year": 2017,
-  "published": "2020-01-21",
-  "last_mention": "2025-03-27",
-  "booklet": "4-993-2020-01-21",
-  "page": 17,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/wuGQt2DVfXyDG2XNTUpeSlNVw6a2W1nnxwBDG4IDov8="
- },
- {
-  "group": "1996-",
-  "authority": "לכיש",
-  "subject": "מודעות ושלטים",
-  "kind": "newer edition",
-  "our_year": 1962,
-  "published": "2026-04-16",
-  "last_mention": "2026-04-16",
-  "booklet": "4-1613-2026-04-16",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/AEysOUpMfiSlaFhPxNLx6taYrhWIxymijGThP+p19ks="
- },
- {
-  "group": "1996-",
-  "authority": "לכיש",
-  "subject": "שטחים ציבוריים פתוחים",
-  "kind": "missing",
-  "published": "2026-11-17",
-  "last_mention": "2026-11-17",
-  "booklet": "4-1685-2026-11-17",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/XsJFwvKEQ4EBTOpCUYrbWHdxOVYMUbfRoriy+gtTdWs="
- },
- {
-  "group": "1996-",
-  "authority": "לכיש",
-  "subject": "תיעול",
-  "kind": "missing",
-  "published": "2026-11-17",
-  "last_mention": "2026-11-17",
-  "booklet": "4-1684-2026-11-17",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/XsJFwvKEQ4EBTOpCUYrbWFVMrKcNw1kQ~lYesnRbn6I="
- },
- {
-  "group": "1996-",
-  "authority": "מבואות החרמון",
-  "subject": "שילוט",
-  "kind": "missing",
-  "published": "2026-04-21",
-  "last_mention": "2026-04-21",
-  "booklet": "4-1614-2026-04-21",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/AEysOUpMfiSlaFhPxNLx6jdGSLqU16IJGvkcEjPnIV8="
- },
- {
-  "group": "1996-",
-  "authority": "מבשרת ציון",
-  "subject": "מניעת רעש",
-  "kind": "missing",
-  "published": "2023-05-09",
-  "last_mention": "2023-05-09",
-  "booklet": "4-1309-2023-05-09",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/TBph1nZe3djgUjI2J3FLtQlUW9GUa6S74logXy6Oxh4="
- },
- {
-  "group": "1996-",
-  "authority": "מג'דל שמס",
-  "subject": "הסדרת שירותי שמירה ואבטחה",
-  "kind": "missing",
-  "published": "2025-12-28",
-  "last_mention": "2025-12-28",
-  "booklet": "4-1574-2025-12-28",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/Uuh2ES8salCrWXzldTo5n62wbHB35Vi4kEDPGSQM8Oo="
- },
- {
-  "group": "1996-",
-  "authority": "מג'דל שמס",
-  "subject": "שטחים ציבוריים פתוחים",
-  "kind": "missing",
-  "published": "2025-12-14",
-  "last_mention": "2025-12-14",
-  "booklet": "4-1568-2025-12-14",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/5+gkDPyy9I0MIUSer8baVnF~aacSRyibLUOR+Sm82qQ="
- },
- {
-  "group": "1996-",
-  "authority": "מגדל העמק",
-  "subject": "העמדת רכב וחנייתו",
-  "kind": "newer edition",
-  "our_year": 1992,
-  "published": "2026-12-16",
-  "last_mention": "2026-12-16",
-  "booklet": "4-1704-2026-12-16",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/enEOtoaEgLe3BcjY8vS2QJ8okEChIz45i0ID3u37fCI="
- },
- {
-  "group": "1996-",
-  "authority": "מגידו",
-  "subject": "פינוי פסולת ופסולת עודפת",
-  "kind": "missing",
-  "published": "2025-12-28",
-  "last_mention": "2025-12-28",
-  "booklet": "4-1575-2025-12-28",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/Uuh2ES8salCrWXzldTo5n4CQ2shqSBxJq3ruegUQoys="
- },
- {
-  "group": "1996-",
-  "authority": "מודיעין-מכבים-רעות",
-  "subject": "מניעת רעש",
-  "kind": "missing",
-  "published": "2021-08-05",
-  "last_mention": "2021-08-05",
-  "booklet": "4-1127-2021-08-05",
-  "page": 11,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/V4WG3~89dvmbWVeGrKowdIp+64goJ2eZnnw4VdJxiYM="
- },
- {
-  "group": "1996-",
-  "authority": "מודיעין-מכבים-רעות",
-  "subject": "פינוי פסולת",
-  "kind": "missing",
-  "published": "2026-07-09",
-  "last_mention": "2026-07-09",
-  "booklet": "4-1643-2026-07-09",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/z9ojU7Pd3XEnzNMks2PnRQhNW8USV+SZcg93rfHvjeg="
- },
- {
-  "group": "1996-",
-  "authority": "מטה אשר",
-  "subject": "סלילת רחובות",
-  "kind": "newer edition",
-  "our_year": 1969,
-  "published": "2026-05-11",
-  "last_mention": "2026-05-11",
-  "booklet": "4-1624-2026-05-11",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/S+e77zGodYS1aRFjLwOR55wVkxiTRMnxXRlzPRfh5~o="
- },
- {
-  "group": "1996-",
-  "authority": "מטה אשר",
-  "subject": "שילוט",
-  "kind": "missing",
-  "published": "2026-09-07",
-  "last_mention": "2026-09-07",
-  "booklet": "4-1662-2026-09-07",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/F9bg9ryZESlDqrIFTdQeflMDKngtThJ4AZ~+nnqG058="
- },
- {
-  "group": "1996-",
-  "authority": "מטה יהודה",
-  "subject": "טיפול בפסולת",
-  "kind": "missing",
-  "published": "2025-03-10",
-  "last_mention": "2025-03-10",
-  "booklet": "4-1470-2025-03-10",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/i70NPwapt0bB7GIWB3odWd6H1ir1C79mt3EoZsghA7g="
- },
- {
-  "group": "1996-",
-  "authority": "מצפה רמון",
-  "subject": "סלילת רחובות",
-  "kind": "newer edition",
-  "our_year": 2018,
-  "published": "2026-01-20",
-  "last_mention": "2026-01-20",
-  "booklet": "4-1586-2026-01-20",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/s3xWf~hZ~pKJYEPEI4ZDW9eMfBSFyu4N64APIuzLpQI="
- },
- {
-  "group": "1996-",
-  "authority": "נהריה",
-  "subject": "העמדת רכב וחנייתו",
-  "kind": "newer edition",
-  "our_year": 1979,
-  "published": "2026-11-22",
-  "last_mention": "2026-11-22",
-  "booklet": "4-1686-2026-11-22",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/XsJFwvKEQ4EBTOpCUYrbWPfv2s60SuZtk1IDhHwIHUg="
- },
- {
-  "group": "1996-",
-  "authority": "נוף הגליל",
-  "subject": "אגרת ביוב",
-  "kind": "newer edition",
-  "our_year": 1976,
-  "published": "2000-01-13",
-  "last_mention": "2001-08-27",
-  "booklet": "4-616-2000-01-13",
-  "page": 6,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/kvxnFu6R4TTyHjeVynkX6ub4kh+Mkh2BDNSgJhenL6w="
- },
- {
-  "group": "1996-",
-  "authority": "נוף הגליל",
-  "subject": "אספקת מים",
-  "kind": "newer edition",
-  "our_year": 1984,
-  "published": "1997-12-22",
-  "last_mention": "1997-12-22",
-  "booklet": "4-589-1997-12-22",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/kvxnFu6R4TTyHjeVynkX6keal6w3DlKj+T0oMd+F4lA="
- },
- {
-  "group": "1996-",
-  "authority": "נוף הגליל",
-  "subject": "היטל ביוב",
-  "kind": "missing",
-  "published": "1996-12-31",
-  "last_mention": "1996-12-31",
-  "booklet": "4-570-1996-12-31",
-  "page": 32,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/H9uB+1+uPflZuSsIDOPDMj~nw3GI4ii2LXcWSuQfDas="
- },
- {
-  "group": "1996-",
-  "authority": "נוף הגליל",
-  "subject": "פינוי פסולת",
-  "kind": "missing",
-  "published": "2025-07-03",
-  "last_mention": "2025-07-03",
-  "booklet": "4-1504-2025-07-03",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/8pje07hHOgpp4k95oEhf9xo~iv2CNKus4OtD1~AYthE="
- },
- {
-  "group": "1996-",
-  "authority": "נס ציונה",
-  "subject": "מניעת רעש",
-  "kind": "newer edition",
-  "our_year": 1958,
-  "published": "2022-03-21",
-  "last_mention": "2024-02-14",
-  "booklet": "4-1201-2022-03-21",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/hZXWCPn0dOf451ou0n21n8p93Ws1TlUoDdkqrvbxY2E="
- },
- {
-  "group": "1996-",
-  "authority": "סביון",
-  "subject": "הריסת מבנים מסוכנים",
-  "kind": "newer edition",
-  "our_year": 1992,
-  "published": "2026-05-11",
-  "last_mention": "2026-05-11",
-  "booklet": "4-1624-2026-05-11",
-  "page": 10,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/S+e77zGodYS1aRFjLwOR55wVkxiTRMnxXRlzPRfh5~o="
- },
- {
-  "group": "1996-",
-  "authority": "סביון",
-  "subject": "שילוט",
-  "kind": "missing",
-  "published": "2026-07-01",
-  "last_mention": "2026-07-01",
-  "booklet": "4-1639-2026-07-01",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/z9ojU7Pd3XEnzNMks2PnRQs7MhJvYq9BFT~KvehHzuo="
- },
- {
-  "group": "1996-",
-  "authority": "עין קנייא",
-  "subject": "סלילת רחובות",
-  "kind": "missing",
-  "published": "2026-01-07",
-  "last_mention": "2026-01-07",
-  "booklet": "4-1581-2026-01-07",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/kiYIw6N8eAqw++CmNX4Zj6Evy2DQXGYlx86TBFjzzok="
- },
- {
-  "group": "1996-",
-  "authority": "עין קנייא",
-  "subject": "תיעול",
-  "kind": "missing",
-  "published": "2026-01-07",
-  "last_mention": "2026-01-07",
-  "booklet": "4-1581-2026-01-07",
-  "page": 9,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/kiYIw6N8eAqw++CmNX4Zj6Evy2DQXGYlx86TBFjzzok="
- },
- {
-  "group": "1996-",
-  "authority": "עמק הירדן",
-  "subject": "שטחים ציבוריים פתוחים",
-  "kind": "missing",
-  "published": "2026-12-29",
-  "last_mention": "2026-12-29",
-  "booklet": "4-1708-2026-12-29",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/yNDQZ+QrDDHjMOJfAfaFOOKdQtjNd~EvGISl4kr99jc="
- },
- {
-  "group": "1996-",
-  "authority": "עמק המעיינות",
-  "subject": "פינוי פסולת ופסולת למיחזור",
-  "kind": "missing",
-  "published": "2022-05-10",
-  "last_mention": "2022-05-10",
-  "booklet": "4-1214-2022-05-10",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/NPM0DMU40B2Wg0vqvQ1RzEHFfn90S5Ae2tINLUWw~Ks="
- },
- {
-  "group": "1996-",
-  "authority": "עראבה",
-  "subject": "פינוי פסולת ופסולת עודפת",
-  "kind": "missing",
-  "published": "2026-09-02",
-  "last_mention": "2026-09-02",
-  "booklet": "4-1659-2026-09-02",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/VQj7A5lht3jHuwjg63E5Ei3u~8FwnkzegoCS6CU7S7k="
- },
- {
-  "group": "1996-",
-  "authority": "ערערה",
-  "subject": "הריסת מבנים מסוכנים",
-  "kind": "newer edition",
-  "our_year": 1989,
-  "published": "2026-07-09",
-  "last_mention": "2026-07-09",
-  "booklet": "4-1641-2026-07-09",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/z9ojU7Pd3XEnzNMks2PnRXcwaUnWpKSPCI03SM8DND0="
- },
- {
-  "group": "1996-",
-  "authority": "ערערה",
-  "subject": "מודעות ושלטים",
-  "kind": "newer edition",
-  "our_year": 2008,
-  "published": "2026-08-02",
-  "last_mention": "2026-08-02",
-  "booklet": "4-1650-2026-08-02",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/doyMEPDd6FPUYFBsOgKR9xbkHiGfa~V1QGYTu3tdio0="
- },
- {
-  "group": "1996-",
-  "authority": "ערערה",
-  "subject": "סלילת רחובות",
-  "kind": "newer edition",
-  "our_year": 2012,
-  "published": "2025-11-06",
-  "last_mention": "2025-11-06",
-  "booklet": "4-1554-2025-11-06",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/akELY~vs8T1DBdmZDqg011rEebZnWc2ZIPWsHIAAEho="
- },
- {
-  "group": "1996-",
-  "authority": "ערערה",
-  "subject": "רוכלים",
-  "kind": "newer edition",
-  "our_year": 1981,
-  "published": "2026-05-07",
-  "last_mention": "2026-05-07",
-  "booklet": "4-1620-2026-05-07",
-  "page": 3,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/S+e77zGodYS1aRFjLwOR57xpzG0Bl6Kx4pnvIvKIVGs="
- },
- {
-  "group": "1996-",
-  "authority": "ערערה",
-  "subject": "שווקים",
-  "kind": "newer edition",
-  "our_year": 2012,
-  "published": "2026-07-12",
-  "last_mention": "2026-07-12",
-  "booklet": "4-1645-2026-07-12",
-  "page": 6,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/qvbmP+Ny1ZddxidEkwk0~AWZLmaKc1+qOBhdherzU1c="
- },
- {
-  "group": "1996-",
-  "authority": "ערערה",
-  "subject": "תיעול",
-  "kind": "missing",
-  "published": "2025-11-06",
-  "last_mention": "2025-11-06",
-  "booklet": "4-1554-2025-11-06",
-  "page": 10,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/akELY~vs8T1DBdmZDqg011rEebZnWc2ZIPWsHIAAEho="
- },
- {
-  "group": "1996-",
-  "authority": "ערערה-בנגב",
-  "subject": "שווקים",
-  "kind": "missing",
-  "published": "2012-02-27",
-  "last_mention": "2012-02-27",
-  "booklet": "4-767-2012-02-27",
-  "page": 14,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/lx3a8Dfrh3ZUMKxKQrgWgWazx07xMoyYCdBL~nF5o20="
- },
- {
-  "group": "1996-",
-  "authority": "ערערה-בנגב",
-  "subject": "שילוט",
-  "kind": "missing",
-  "published": "2011-11-20",
-  "last_mention": "2011-11-20",
-  "booklet": "4-761-2011-11-20",
-  "page": 19,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/lx3a8Dfrh3ZUMKxKQrgWgYO1+Pb7N8KuSBUzeHSiKis="
- },
- {
-  "group": "1996-",
-  "authority": "פרדס חנה-כרכור",
-  "subject": "הריסת מבנים מסוכנים",
-  "kind": "missing",
-  "published": "2026-09-17",
-  "last_mention": "2026-09-17",
-  "booklet": "4-1666-2026-09-17",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/F9bg9ryZESlDqrIFTdQefjK0KMzQh+8aLDUEb8INrtI="
- },
- {
-  "group": "1996-",
-  "authority": "פרדס חנה-כרכור",
-  "subject": "סלילת רחובות",
-  "kind": "newer edition",
-  "our_year": 2017,
-  "published": "2026-06-22",
-  "last_mention": "2026-11-03",
-  "booklet": "4-1636-2026-06-22",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/kwAHz5VrNmfF6P0NTqsPnDoParbh9dZzyqkSBWRSTy0="
- },
- {
-  "group": "1996-",
-  "authority": "פרדס חנה-כרכור",
-  "subject": "שטחים ציבוריים פתוחים",
-  "kind": "missing",
-  "published": "2026-06-22",
-  "last_mention": "2026-06-22",
-  "booklet": "4-1636-2026-06-22",
-  "page": 10,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/kwAHz5VrNmfF6P0NTqsPnDoParbh9dZzyqkSBWRSTy0="
- },
- {
-  "group": "1996-",
-  "authority": "פרדס חנה-כרכור",
-  "subject": "תיעול",
-  "kind": "missing",
-  "published": "2026-11-03",
-  "last_mention": "2026-11-03",
-  "booklet": "4-1680-2026-11-03",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/ZVveZMQvnnqOsVI7G9PTFG6gGvxGzPQul~f7kPaGkio="
- },
- {
-  "group": "1996-",
-  "authority": "פרדסיה",
-  "subject": "פינוי פסולת",
-  "kind": "missing",
-  "published": "2026-09-07",
-  "last_mention": "2026-09-07",
-  "booklet": "4-1661-2026-09-07",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/F9bg9ryZESlDqrIFTdQefvfcYd+RRXcIW~C7LY2cPsU="
- },
- {
-  "group": "1996-",
-  "authority": "קדימה-צורן",
-  "subject": "הסדרת שירותי שמירה, אבטחה וסדר ציבורי",
-  "kind": "missing",
-  "published": "2017-04-24",
-  "last_mention": "2025-02-13",
-  "booklet": "4-875-2017-04-24",
-  "page": 9,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/WbVPQLKftFQjkN~sNfKG2reXnbKFUdQrCGToxtOJMpQ="
- },
- {
-  "group": "1996-",
-  "authority": "קדימה-צורן",
-  "subject": "סלילת רחובות ותשתיות תת-קרקעיות",
-  "kind": "missing",
-  "published": "1998-03-05",
-  "last_mention": "2010-02-21",
-  "booklet": "4-592-1998-03-05",
-  "page": 21,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/kvxnFu6R4TTyHjeVynkX6ljLzlf7SqIh2HDuXc5PzuU="
- },
- {
-  "group": "1996-",
-  "authority": "קרית ים",
-  "subject": "מודעות ושלטים",
-  "kind": "newer edition",
-  "our_year": 1958,
-  "published": "2025-11-02",
-  "last_mention": "2025-11-02",
-  "booklet": "4-1552-2025-11-02",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/akELY~vs8T1DBdmZDqg013u5zxO3dNIgmoij~TLvkzw="
- },
- {
-  "group": "1996-",
-  "authority": "קרית מוצקין",
-  "subject": "סלילת רחובות",
-  "kind": "newer edition",
-  "our_year": 2009,
-  "published": "2026-02-10",
-  "last_mention": "2026-02-10",
-  "booklet": "4-1598-2026-02-10",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/mLB1e5BYSJFwMYCBfoG8LFOiftu3LA94woe3HcYFGe8="
- },
- {
-  "group": "1996-",
-  "authority": "קרית מוצקין",
-  "subject": "שטחים ציבוריים פתוחים",
-  "kind": "missing",
-  "published": "2026-04-23",
-  "last_mention": "2026-04-23",
-  "booklet": "4-1616-2026-04-23",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/AEysOUpMfiSlaFhPxNLx6ntH9SC9BdNOgaknSlknkGE="
- },
- {
-  "group": "1996-",
-  "authority": "קרית מוצקין",
-  "subject": "תיעול",
-  "kind": "newer edition",
-  "our_year": 2008,
-  "published": "2026-02-01",
-  "last_mention": "2026-02-01",
-  "booklet": "4-1591-2026-02-01",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/s3xWf~hZ~pKJYEPEI4ZDW3IUeAokDxuVNCpeXVo4Ekk="
- },
- {
-  "group": "1996-",
-  "authority": "קרית מלאכי",
-  "subject": "מניעת רעש",
-  "kind": "missing",
-  "published": "2026-08-31",
-  "last_mention": "2026-08-31",
-  "booklet": "4-1658-2026-08-31",
-  "page": 3,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/VQj7A5lht3jHuwjg63E5Ehw7zm9WRlU9kSYuH7cJVpQ="
- },
- {
-  "group": "1996-",
-  "authority": "ראשון לציון",
-  "subject": "שטחים ציבוריים פתוחים",
-  "kind": "missing",
-  "published": "2026-05-07",
-  "last_mention": "2026-05-07",
-  "booklet": "4-1620-2026-05-07",
-  "page": 4,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/S+e77zGodYS1aRFjLwOR57xpzG0Bl6Kx4pnvIvKIVGs="
- },
- {
-  "group": "1996-",
-  "authority": "רחובות",
-  "subject": "סלילת רחובות ותיעול צמוד",
-  "kind": "missing",
-  "published": "2026-01-07",
-  "last_mention": "2026-01-07",
-  "booklet": "4-1579-2026-01-07",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/kiYIw6N8eAqw++CmNX4Zj10QnCGLeIX2KSy74El83EU="
- },
- {
-  "group": "1996-",
-  "authority": "רחובות",
-  "subject": "פינוי פסולת עודפת מעסקים",
-  "kind": "missing",
-  "published": "2026-05-10",
-  "last_mention": "2026-05-10",
-  "booklet": "4-1622-2026-05-10",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/S+e77zGodYS1aRFjLwOR54MF2FpLs67FJqu~qZD0ICw="
- },
- {
-  "group": "1996-",
-  "authority": "רמלה",
-  "subject": "הריסת מבנים מסוכנים",
-  "kind": "newer edition",
-  "our_year": 2000,
-  "published": "2026-02-26",
-  "last_mention": "2026-02-26",
-  "booklet": "4-1604-2026-02-26",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/VRiq0Hp3nriN9ws5PncTbgyD2ZIGPOYV~BLqnrWwp20="
- },
- {
-  "group": "1996-",
-  "authority": "רמלה",
-  "subject": "מניעת רעש",
-  "kind": "newer edition",
-  "our_year": 2020,
-  "published": "2025-07-15",
-  "last_mention": "2025-07-15",
-  "booklet": "4-1509-2025-07-15",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/8pje07hHOgpp4k95oEhf918mKT6t~bQshAGcf1WKdsY="
- },
- {
-  "group": "1996-",
-  "authority": "רמלה",
-  "subject": "ניקוי נכסים, חצרות, כניסות, חדרי מדרגות והחזקת מקלטים",
-  "kind": "missing",
-  "published": "2026-07-14",
-  "last_mention": "2026-07-14",
-  "booklet": "4-1646-2026-07-14",
-  "page": 13,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/qvbmP+Ny1ZddxidEkwk0~H7WUt3SzOzKGttqLtAeHsM="
- },
- {
-  "group": "1996-",
-  "authority": "רמלה",
-  "subject": "תפיסת רכב",
-  "kind": "missing",
-  "published": "2025-11-06",
-  "last_mention": "2025-11-06",
-  "booklet": "4-1554-2025-11-06",
-  "page": 17,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/akELY~vs8T1DBdmZDqg011rEebZnWc2ZIPWsHIAAEho="
- },
- {
-  "group": "1996-",
-  "authority": "רמת הנגב",
-  "subject": "שטחים ציבוריים פתוחים",
-  "kind": "missing",
-  "published": "2026-06-18",
-  "last_mention": "2026-06-18",
-  "booklet": "4-1635-2026-06-18",
-  "page": 3,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/kwAHz5VrNmfF6P0NTqsPnAYieJglOpOJ+oDQ7ZkE2i0="
- },
- {
-  "group": "1996-",
-  "authority": "רמת ישי",
-  "subject": "שירותי שמירה",
-  "kind": "newer edition",
-  "our_year": 1959,
-  "published": "2025-12-15",
-  "last_mention": "2025-12-15",
-  "booklet": "4-1570-2025-12-15",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/5+gkDPyy9I0MIUSer8baVjAkgGdPuuzj5IfFJvYyFN8="
- },
- {
-  "group": "1996-",
-  "authority": "רעננה",
-  "subject": "מניעת רעש",
-  "kind": "newer edition",
-  "our_year": 2022,
-  "published": "2024-03-11",
-  "last_mention": "2024-03-11",
-  "booklet": "4-1380-2024-03-11",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/vkbBqylgma~oSjDQWns1jfX1wsOGo69o54SpEGzc5QM="
- },
- {
-  "group": "1996-",
-  "authority": "שגב-שלום",
-  "subject": "איכות הסביבה, מניעת מפגעים ושמירת הניקיון",
-  "kind": "missing",
-  "published": "2026-01-08",
-  "last_mention": "2026-01-08",
-  "booklet": "4-1582-2026-01-08",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/kiYIw6N8eAqw++CmNX4Zj7G4m2vE844iSocknheTwiA="
- },
- {
-  "group": "1996-",
-  "authority": "שגב-שלום",
-  "subject": "העמדת רכב וחנייתו",
-  "kind": "missing",
-  "published": "2018-11-21",
-  "last_mention": "2018-11-21",
-  "booklet": "4-931-2018-11-21",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/6xGcHRgs8~Ck93hgfiwc0pSCCMB0z6K4xJXlHoyGbic="
- },
- {
-  "group": "1996-",
-  "authority": "שדות נגב",
-  "subject": "איכות הסביבה, מניעת מפגעים ושמירת הניקיון",
-  "kind": "missing",
-  "published": "2024-04-02",
-  "last_mention": "2024-04-02",
-  "booklet": "4-1385-2024-04-02",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/fLEqoPVrf2c875qL4uSzQqi55~vf8vuAsgQ55768vlk="
- },
- {
-  "group": "1996-",
-  "authority": "שדרות",
-  "subject": "שטחים ציבוריים פתוחים",
-  "kind": "missing",
-  "published": "2025-11-09",
-  "last_mention": "2025-11-09",
-  "booklet": "4-1556-2025-11-09",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/jQ8O+u6u3BOCgn89G8fkihZ7tiOxIoqPQn0yZkO6GTg="
- },
- {
-  "group": "1996-",
-  "authority": "שדרות",
-  "subject": "תיעול",
-  "kind": "newer edition",
-  "our_year": 2018,
-  "published": "2025-11-09",
-  "last_mention": "2025-11-09",
-  "booklet": "4-1556-2025-11-09",
-  "page": 9,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/jQ8O+u6u3BOCgn89G8fkihZ7tiOxIoqPQn0yZkO6GTg="
- },
- {
-  "group": "1996-",
-  "authority": "שפרעם",
-  "subject": "פינוי פסולת ופסולת עודפת",
-  "kind": "missing",
-  "published": "2026-02-16",
-  "last_mention": "2026-02-16",
-  "booklet": "4-1600-2026-02-16",
-  "page": 2,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/mLB1e5BYSJFwMYCBfoG8LCkDCmG2wV12lGSac0IK46c="
- },
- {
   "group": "1981-1995",
   "authority": "אבן יהודה",
   "subject": "פיקוח על כלבים",
@@ -2240,15 +632,6 @@
  },
  {
   "group": "1981-1995",
-  "authority": "דאלית אל-כרמל",
-  "subject": "פינוי פסולת",
-  "kind": "missing",
-  "last_mention": "2026-09-03",
-  "booklet": "4-1660-2026-09-03",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/VQj7A5lht3jHuwjg63E5EgIibA3iQrtW3F7x0AmDX5E="
- },
- {
-  "group": "1981-1995",
   "authority": "דבוריה",
   "subject": "אגרת ביוב",
   "kind": "missing",
@@ -2550,10 +933,10 @@
   "authority": "הרצליה",
   "subject": "רשיונות לאופניים",
   "kind": "missing",
-  "published": "1953-05-22",
+  "published": "1954-05-13",
   "last_mention": "1981-04-12",
-  "booklet": "3-362",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/lkVbUOsDnXEYj9LVgihX3ihFJdtvVDpZ4QsKjYJjWXQ="
+  "booklet": "3-446",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LpnZEMtZ6H0IVzYSt64ImfJAZfU5Igo~ETVB1LrfClc="
  },
  {
   "group": "1981-1995",
@@ -2907,18 +1290,20 @@
   "authority": "חיפה",
   "subject": "חזיתות בתים",
   "kind": "missing",
+  "published": "1954-09-02",
   "last_mention": "1981-08-06",
-  "booklet": "4-83-1981-08-06",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/HiehF7UL8gSftjhlpLxrKGH7aCcevmPmeOzArL62e78="
+  "booklet": "3-471",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LpnZEMtZ6H0IVzYSt64ImfZ2vNnvfvgee+De2UmhNOk="
  },
  {
   "group": "1981-1995",
   "authority": "חיפה",
   "subject": "חניית כלי רכב",
   "kind": "missing",
+  "published": "1953-04-02",
   "last_mention": "1985-04-28",
-  "booklet": "4-271-1985-04-28",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/dJjO1uIFDnDlOu0JDd~~OqkAX5UXX3VdPAQRcIA0I~0="
+  "booklet": "3-352",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/lkVbUOsDnXEYj9LVgihX3ov1Q3l7g92lLme9Z0H42UU="
  },
  {
   "group": "1981-1995",
@@ -2976,9 +1361,10 @@
   "authority": "חיפה",
   "subject": "שימור רחובות",
   "kind": "missing",
+  "published": "1952-11-02",
   "last_mention": "1981-08-06",
-  "booklet": "4-83-1981-08-06",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/HiehF7UL8gSftjhlpLxrKGH7aCcevmPmeOzArL62e78="
+  "booklet": "3-309",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/lkVbUOsDnXEYj9LVgihX3luzXn4c5ogpAbohVCRlbwQ="
  },
  {
   "group": "1981-1995",
@@ -3181,9 +1567,10 @@
   "authority": "יקנעם עילית",
   "subject": "שמירת הנקיון ואיסור העישון",
   "kind": "missing",
+  "published": "1961-06-22",
   "last_mention": "1984-05-28",
-  "booklet": "4-228-1984-05-28",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/dJjO1uIFDnDlOu0JDd~~OprAN2ndbl5HsdxdBthoZaU="
+  "booklet": "3-1166",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/Yq0~cuhvHhiNV0oWaeJQUGx1IP2CTE8bmUh03FPsFpw="
  },
  {
   "group": "1981-1995",
@@ -3194,18 +1581,6 @@
   "last_mention": "1983-11-10",
   "booklet": "3-258",
   "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/sAUO0ERmQp5mlad4ZOAEEHmEmtcjRYKZAmYCpDizcSg="
- },
- {
-  "group": "1981-1995",
-  "authority": "ירושלים",
-  "subject": "שומה עירונית",
-  "kind": "newer edition",
-  "our_year": 1943,
-  "published": "1981-04-26",
-  "last_mention": "1981-04-26",
-  "booklet": "4-53-1981-04-26",
-  "page": 6,
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/mHt1SzRUjHka5Efcl1hTd4QgzeuHPKWIt5ccVEKvp0g="
  },
  {
   "group": "1981-1995",
@@ -3364,9 +1739,10 @@
   "authority": "לוד",
   "subject": "רשיונות לאופניים",
   "kind": "missing",
+  "published": "1953-09-03",
   "last_mention": "1984-01-22",
-  "booklet": "4-210-1984-01-22",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/H9uB+1+uPflZuSsIDOPDMhleAS0UBEUtLSdE~o~Sr9w="
+  "booklet": "3-386",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/lkVbUOsDnXEYj9LVgihX3hNpyCLY68Wt+Wl4jfC7VqQ="
  },
  {
   "group": "1981-1995",
@@ -3496,9 +1872,10 @@
   "authority": "נהריה",
   "subject": "אגרת תעודת אישור",
   "kind": "missing",
+  "published": "1952-02-28",
   "last_mention": "1981-03-13",
-  "booklet": "4-38-1981-03-13",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/mHt1SzRUjHka5Efcl1hTdx8iI1T62IHaPyNQxT8b1uk="
+  "booklet": "3-247",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/sAUO0ERmQp5mlad4ZOAEECY5JVVq7+FMb72vuMNXY7U="
  },
  {
   "group": "1981-1995",
@@ -4057,9 +2434,10 @@
   "authority": "פתח תקווה",
   "subject": "מניעת מפגעים וסילוק אשפה",
   "kind": "missing",
+  "published": "1961-02-17",
   "last_mention": "1985-05-16",
-  "booklet": "4-275-1985-05-16",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/dJjO1uIFDnDlOu0JDd~~OrcGUKvgI2mbYwxocqHqq08="
+  "booklet": "3-1106",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/0Z2M4GAj8rvZ4P3PvrS7d174jzlChwDsEWexKVQP1gw="
  },
  {
   "group": "1981-1995",
@@ -4279,9 +2657,10 @@
   "authority": "קרית ים",
   "subject": "רשיונות לאופניים",
   "kind": "missing",
+  "published": "1953-07-23",
   "last_mention": "1985-08-25",
-  "booklet": "4-286-1985-08-25",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/dJjO1uIFDnDlOu0JDd~~Oq~7FgnDVxuDH2Z6k09HP+Q="
+  "booklet": "3-377",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/lkVbUOsDnXEYj9LVgihX3kYJXtYSCIKv7vxpR6Ro+Us="
  },
  {
   "group": "1981-1995",
@@ -4476,10 +2855,10 @@
   "authority": "ראשון לציון",
   "subject": "הדברת זבוב ים התיכון",
   "kind": "missing",
-  "published": "1961-03-09",
+  "published": "1961-05-02",
   "last_mention": "1981-05-15",
-  "booklet": "3-1115",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/0Z2M4GAj8rvZ4P3PvrS7d7Uosj4Er6E3jQ81Xn92y10="
+  "booklet": "3-1140",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/Yq0~cuhvHhiNV0oWaeJQUPylkWUdUBo1Q2gAWAFzdes="
  },
  {
   "group": "1981-1995",
@@ -4516,9 +2895,10 @@
   "authority": "ראשון לציון",
   "subject": "מודעות ושלטים",
   "kind": "missing",
+  "published": "1953-05-07",
   "last_mention": "1984-10-04",
-  "booklet": "4-249-1984-10-04",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/dJjO1uIFDnDlOu0JDd~~Ou~ruM4vF~FroERJaP3Y5gE="
+  "booklet": "3-360",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/lkVbUOsDnXEYj9LVgihX3l5nNvXx2~U0t8ZlsH3JPp0="
  },
  {
   "group": "1981-1995",
@@ -4572,10 +2952,10 @@
   "authority": "ראשון לציון",
   "subject": "רשיונות לאופניים",
   "kind": "missing",
-  "published": "1953-02-26",
+  "published": "1955-01-06",
   "last_mention": "1997-04-15",
-  "booklet": "3-339",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/lkVbUOsDnXEYj9LVgihX3pQduQUwpP6iYu77WIax~94="
+  "booklet": "3-493",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LpnZEMtZ6H0IVzYSt64Imek7ge96ngPt~6YxjtIsbNs="
  },
  {
   "group": "1981-1995",
@@ -4653,9 +3033,10 @@
   "authority": "רמלה",
   "subject": "רשיונות לאופניים",
   "kind": "missing",
+  "published": "1953-02-12",
   "last_mention": "1984-10-04",
-  "booklet": "4-249-1984-10-04",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/dJjO1uIFDnDlOu0JDd~~Ou~ruM4vF~FroERJaP3Y5gE="
+  "booklet": "3-337",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/lkVbUOsDnXEYj9LVgihX3j4fARbCkJVT~Nd7MBwfLCk="
  },
  {
   "group": "1981-1995",
@@ -4771,9 +3152,10 @@
   "authority": "תל אביב-יפו",
   "subject": "רשיונות לאופניים ותלת אופנים",
   "kind": "missing",
+  "published": "1951-01-21",
   "last_mention": "1984-04-16",
-  "booklet": "4-221-1984-04-16",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/dJjO1uIFDnDlOu0JDd~~Og94oKuBhCPeUMIQc1Ow8Ms="
+  "booklet": "3-143",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/fEUkyU3+Ej0c+JC8+HPfRIwqTrPV~CsSRJ11IH3+rFA="
  },
  {
   "group": "1981-1995",
@@ -4783,6 +3165,16 @@
   "last_mention": "1984-06-29",
   "booklet": "4-236-1984-06-29",
   "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/dJjO1uIFDnDlOu0JDd~~OmuREWFfFeTwuMf4c+wiCUg="
+ },
+ {
+  "group": "-1980",
+  "authority": "אבו גוש",
+  "subject": "הוצאת אשפה ונקיון",
+  "kind": "missing",
+  "published": "1955-06-09",
+  "last_mention": "1955-06-09",
+  "booklet": "3-524",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/43zByJyZwGHeflihVEJDfyAZHhmXeg49K5P2YchiVVc="
  },
  {
   "group": "-1980",
@@ -4944,6 +3336,16 @@
  },
  {
   "group": "-1980",
+  "authority": "אילת",
+  "subject": "פיקוח על כלבים",
+  "kind": "missing",
+  "published": "1953-05-07",
+  "last_mention": "1976-07-15",
+  "booklet": "3-360",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/lkVbUOsDnXEYj9LVgihX3l5nNvXx2~U0t8ZlsH3JPp0="
+ },
+ {
+  "group": "-1980",
   "authority": "אלונה",
   "subject": "מפגעי תברואה",
   "kind": "missing",
@@ -4961,6 +3363,16 @@
   "last_mention": "1976-07-15",
   "booklet": "3-1452",
   "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/5LRexuHFUDAPtcxyuRpOttHzncQoFgA+BNdqmWUJxmw="
+ },
+ {
+  "group": "-1980",
+  "authority": "אשקלון",
+  "subject": "בניית ביבים",
+  "kind": "missing",
+  "published": "1952-08-28",
+  "last_mention": "1968-01-04",
+  "booklet": "3-294",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/sAUO0ERmQp5mlad4ZOAEEEIxYw+T7elDmfc9n30i5tk="
  },
  {
   "group": "-1980",
@@ -4994,7 +3406,7 @@
  {
   "group": "-1980",
   "authority": "אשקלון",
-  "subject": "קביעת לוחיות-מספר בבנינים",
+  "subject": "קביעת לוחיות מספר בבנינים",
   "kind": "missing",
   "last_mention": "1979-03-11",
   "booklet": "3-3955",
@@ -5009,6 +3421,16 @@
   "last_mention": "1979-03-11",
   "booklet": "3-2362",
   "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/iITJo9bX7707tYX~dbTVjG7jKJWz4nW6ufgAfssIOYE="
+ },
+ {
+  "group": "-1980",
+  "authority": "אשקלון",
+  "subject": "רחצה על שפת הים",
+  "kind": "missing",
+  "published": "1954-10-14",
+  "last_mention": "1959-12-31",
+  "booklet": "3-478",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LpnZEMtZ6H0IVzYSt64ImXlnIgxvkT++uh2nQDv5NLw="
  },
  {
   "group": "-1980",
@@ -5070,6 +3492,16 @@
  {
   "group": "-1980",
   "authority": "באקה אל-גרבייה",
+  "subject": "רשיונות לאופניים",
+  "kind": "missing",
+  "published": "1953-07-02",
+  "last_mention": "1953-07-02",
+  "booklet": "3-371",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/lkVbUOsDnXEYj9LVgihX3ieLu2U+Fq3ciaL5VRTNNYA="
+ },
+ {
+  "group": "-1980",
+  "authority": "באקה אל-גרבייה",
   "subject": "שווקים",
   "kind": "missing",
   "published": "1954-08-19",
@@ -5096,6 +3528,16 @@
   "last_mention": "1967-01-26",
   "booklet": "3-1520",
   "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/dA35ST15zNevmsRBUN3kAxz2coDjGgEblYkyWWM2lYY="
+ },
+ {
+  "group": "-1980",
+  "authority": "באר טוביה",
+  "subject": "מניעת מפגעים",
+  "kind": "missing",
+  "published": "1953-12-10",
+  "last_mention": "1970-03-05",
+  "booklet": "3-410",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LpnZEMtZ6H0IVzYSt64ImVA~OzNzZq1QcScRfSrmPv0="
  },
  {
   "group": "-1980",
@@ -5147,6 +3589,16 @@
  },
  {
   "group": "-1980",
+  "authority": "באר שבע",
+  "subject": "קביעת לוחיות מספרים בבנינים",
+  "kind": "missing",
+  "published": "1950-08-18",
+  "last_mention": "1970-10-21",
+  "booklet": "3-106",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/fEUkyU3+Ej0c+JC8+HPfRIOJjRgFEVFTFElktO+ZHg0="
+ },
+ {
+  "group": "-1980",
   "authority": "בית ג'ן",
   "subject": "הדברת טוואי התהלוכה של האורן",
   "kind": "missing",
@@ -5168,12 +3620,32 @@
  {
   "group": "-1980",
   "authority": "בית שאן",
+  "subject": "החזקת בריכות דגים",
+  "kind": "missing",
+  "published": "1953-05-07",
+  "last_mention": "1953-05-07",
+  "booklet": "3-360",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/lkVbUOsDnXEYj9LVgihX3l5nNvXx2~U0t8ZlsH3JPp0="
+ },
+ {
+  "group": "-1980",
+  "authority": "בית שאן",
   "subject": "מניעת מפגעים",
   "kind": "missing",
-  "published": "1953-04-23",
+  "published": "1955-08-11",
   "last_mention": "1960-07-07",
-  "booklet": "3-357",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/lkVbUOsDnXEYj9LVgihX3gxtZrrBC9MV+GxO85qjAO0="
+  "booklet": "3-539",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/43zByJyZwGHeflihVEJDf0dkZEm42biULVSBg8EG3Lc="
+ },
+ {
+  "group": "-1980",
+  "authority": "בני ברק",
+  "subject": "בניית ביבים",
+  "kind": "missing",
+  "published": "1952-08-21",
+  "last_mention": "1975-09-19",
+  "booklet": "3-293",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/sAUO0ERmQp5mlad4ZOAEEDJrj3Bej6V7aDpqb6SkgXU="
  },
  {
   "group": "-1980",
@@ -5189,9 +3661,19 @@
   "authority": "בני ברק",
   "subject": "מודעות",
   "kind": "missing",
-  "last_mention": "1949-08-03",
-  "booklet": "3-28",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/g1PVzbiV1WVJsd07qGEAMcIMuSjW5g4zw0FuwNK7JC8="
+  "last_mention": "1949-12-01",
+  "booklet": "3-1",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/KXfyedd7MqJHLOwwJ7q6TKgzjEcPJHO2rB11~8eJma0="
+ },
+ {
+  "group": "-1980",
+  "authority": "בני ברק",
+  "subject": "קביעת לוחיות מספר בבנינים",
+  "kind": "missing",
+  "published": "1952-03-27",
+  "last_mention": "1980-10-01",
+  "booklet": "3-254",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/sAUO0ERmQp5mlad4ZOAEEDyzbuWguQmyKM5uEiwEi~k="
  },
  {
   "group": "-1980",
@@ -5227,11 +3709,21 @@
  {
   "group": "-1980",
   "authority": "בת ים",
+  "subject": "מתן רשיונות לכלבים והפיקוח עליהם",
+  "kind": "missing",
+  "last_mention": "1962-05-03",
+  "booklet": "3-1305",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/~Yg+aDp+~ePh0JDdCeG7hHWPlh5dggMvJAivlM588e8="
+ },
+ {
+  "group": "-1980",
+  "authority": "בת ים",
   "subject": "רחצה על שפת הים",
   "kind": "missing",
+  "published": "1955-03-03",
   "last_mention": "1962-09-27",
-  "booklet": "3-1366",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/+GzAcApckG8dwcjesqwaBJwNBn7WDLtSOwy82WM31ZM="
+  "booklet": "3-503",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/43zByJyZwGHeflihVEJDf++XsqlAprLkkritZWl24Ow="
  },
  {
   "group": "-1980",
@@ -5299,18 +3791,30 @@
   "authority": "גבעת שמואל",
   "subject": "קביעת לוחיות-מספר בבנינים",
   "kind": "missing",
+  "published": "1956-06-28",
   "last_mention": "1974-08-22",
-  "booklet": "3-3215",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/KFbzyj9N7VnlLcHgYMXY69OE~EJzcho9nxkPDNveio8="
+  "booklet": "3-618",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/7WtcfIBM66C+1Kb3pvEUTpu27ZOvht4RIZqEFSRWM10="
+ },
+ {
+  "group": "-1980",
+  "authority": "גבעתיים",
+  "subject": "בניית ביבים",
+  "kind": "missing",
+  "published": "1953-01-08",
+  "last_mention": "1964-06-25",
+  "booklet": "3-327",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/lkVbUOsDnXEYj9LVgihX3kugWLZ0a7I9sNJSe0ZUk2k="
  },
  {
   "group": "-1980",
   "authority": "גבעתיים",
   "subject": "פיקוח על כלבים",
   "kind": "missing",
+  "published": "1952-02-21",
   "last_mention": "1969-06-03",
-  "booklet": "3-2414",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/KqKGH+4SuBk16kj7XaymmUwV+IaZ1EM7piPVmQYjhCk="
+  "booklet": "3-246",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/sAUO0ERmQp5mlad4ZOAEENWc5rARx6yKSpGnW1GghaA="
  },
  {
   "group": "-1980",
@@ -5345,12 +3849,32 @@
  {
   "group": "-1980",
   "authority": "גדרה",
+  "subject": "קביעת לוחיות מספרים בבנינים",
+  "kind": "missing",
+  "published": "1951-08-02",
+  "last_mention": "1972-12-21",
+  "booklet": "3-195",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/fEUkyU3+Ej0c+JC8+HPfRFUrqVzPHwqZ~876iCFw9cA="
+ },
+ {
+  "group": "-1980",
+  "authority": "גדרה",
   "subject": "רשיונות לרוכלים והפיקוח עליהם",
   "kind": "missing",
   "published": "1957-05-09",
   "last_mention": "1965-12-09",
   "booklet": "3-700",
   "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/0EWXePHpFE6YCFwf0dU0~2u8U2GdsfDPE9vJUzbveZo="
+ },
+ {
+  "group": "-1980",
+  "authority": "גדרות",
+  "subject": "מניעת מפגעים",
+  "kind": "missing",
+  "published": "1953-12-24",
+  "last_mention": "1960-06-16",
+  "booklet": "3-413",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LpnZEMtZ6H0IVzYSt64ImXtqlVhZleoyVhpHjiGW5V4="
  },
  {
   "group": "-1980",
@@ -5404,12 +3928,23 @@
  },
  {
   "group": "-1980",
+  "authority": "גן רווה",
+  "subject": "רחצה על שפת הים",
+  "kind": "missing",
+  "published": "1956-04-12",
+  "last_mention": "1956-04-12",
+  "booklet": "3-595",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/7WtcfIBM66C+1Kb3pvEUTgZUQyIhW28E+Zm8wnsmEYk="
+ },
+ {
+  "group": "-1980",
   "authority": "דאלית אל-כרמל",
   "subject": "הוצאת אשפה ונקיון",
   "kind": "missing",
+  "published": "1955-01-06",
   "last_mention": "1968-09-12",
-  "booklet": "3-2281",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/bHC0OhJFG5a1V9IBCdyMWnnkJlUsBgOfwd9V7P+1BM0="
+  "booklet": "3-493",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LpnZEMtZ6H0IVzYSt64Imek7ge96ngPt~6YxjtIsbNs="
  },
  {
   "group": "-1980",
@@ -5474,6 +4009,16 @@
  {
   "group": "-1980",
   "authority": "הוד השרון",
+  "subject": "ניקוי חצרות וכניסות לבנינים",
+  "kind": "missing",
+  "published": "1954-03-18",
+  "last_mention": "1964-11-12",
+  "booklet": "3-433",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LpnZEMtZ6H0IVzYSt64ImSkCKgyhynYd44EDfg0WMq8="
+ },
+ {
+  "group": "-1980",
+  "authority": "הוד השרון",
   "subject": "קביעת לוחיות מספר בבנינים",
   "kind": "missing",
   "published": "1956-02-16",
@@ -5533,6 +4078,15 @@
  {
   "group": "-1980",
   "authority": "הרצליה",
+  "subject": "פרסום מודעות",
+  "kind": "missing",
+  "last_mention": "1949-12-01",
+  "booklet": "3-1",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/KXfyedd7MqJHLOwwJ7q6TKgzjEcPJHO2rB11~8eJma0="
+ },
+ {
+  "group": "-1980",
+  "authority": "הרצליה",
   "subject": "רחצה על שפת הים",
   "kind": "missing",
   "published": "1960-08-11",
@@ -5543,11 +4097,29 @@
  {
   "group": "-1980",
   "authority": "הרצליה",
+  "subject": "רשיונות לאופניים ולתלת אופניים",
+  "kind": "missing",
+  "last_mention": "1949-12-01",
+  "booklet": "3-1",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/KXfyedd7MqJHLOwwJ7q6TKgzjEcPJHO2rB11~8eJma0="
+ },
+ {
+  "group": "-1980",
+  "authority": "הרצליה",
   "subject": "רשיונות לרוכלים והפיקוח עליהם",
   "kind": "missing",
   "last_mention": "1965-12-02",
   "booklet": "3-1803",
   "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/9jbwuKSRN38gziaDsGXJTnE1aWZ3t68JQI2++kzrVfw="
+ },
+ {
+  "group": "-1980",
+  "authority": "הרצליה",
+  "subject": "שעשועים ציבוריים",
+  "kind": "missing",
+  "last_mention": "1952-02-14",
+  "booklet": "3-243",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/sAUO0ERmQp5mlad4ZOAEECRF2QmnZvGpllV3dbKOAoo="
  },
  {
   "group": "-1980",
@@ -5590,6 +4162,16 @@
  {
   "group": "-1980",
   "authority": "חדרה",
+  "subject": "בניית ביבים",
+  "kind": "missing",
+  "published": "1955-05-19",
+  "last_mention": "1965-06-17",
+  "booklet": "3-521",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/43zByJyZwGHeflihVEJDf6eVt6TB3~rFIQtY6KZX0Mo="
+ },
+ {
+  "group": "-1980",
+  "authority": "חדרה",
   "subject": "הדברת זבוב ים התיכון",
   "kind": "missing",
   "published": "1961-08-31",
@@ -5621,9 +4203,19 @@
   "authority": "חדרה",
   "subject": "רחצה על שפת הים",
   "kind": "missing",
+  "published": "1955-09-08",
   "last_mention": "1969-01-02",
-  "booklet": "3-2331",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/iITJo9bX7707tYX~dbTVjNNSj91H7u7FzU3swN5OWyA="
+  "booklet": "3-546",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/43zByJyZwGHeflihVEJDf0VCBIcT2PhPzoA~MM1I9RE="
+ },
+ {
+  "group": "-1980",
+  "authority": "חדרה",
+  "subject": "רשיונות לאופניים ולתלת אופניים",
+  "kind": "missing",
+  "last_mention": "1950-04-09",
+  "booklet": "3-80",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/g1PVzbiV1WVJsd07qGEAMQfPMyTLgdPATIrDXSKyVCo="
  },
  {
   "group": "-1980",
@@ -5642,6 +4234,16 @@
   "last_mention": "1980-12-18",
   "booklet": "4-19-1980-12-18",
   "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/mHt1SzRUjHka5Efcl1hTd2ZA7vr6d3HqJnaRdxkYswA="
+ },
+ {
+  "group": "-1980",
+  "authority": "חולון",
+  "subject": "בניית ביבים",
+  "kind": "missing",
+  "published": "1952-02-28",
+  "last_mention": "1965-05-07",
+  "booklet": "3-247",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/sAUO0ERmQp5mlad4ZOAEECY5JVVq7+FMb72vuMNXY7U="
  },
  {
   "group": "-1980",
@@ -5773,15 +4375,6 @@
  {
   "group": "-1980",
   "authority": "חיפה",
-  "subject": "היטל לצרכי עזרה סוציאלית",
-  "kind": "missing",
-  "last_mention": "1951-11-15",
-  "booklet": "3-219",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/sAUO0ERmQp5mlad4ZOAEELpayniH70DA7kNuEGTlESI="
- },
- {
-  "group": "-1980",
-  "authority": "חיפה",
   "subject": "המעטת מטרדים",
   "kind": "missing",
   "last_mention": "1980-02-05",
@@ -5847,15 +4440,6 @@
  {
   "group": "-1980",
   "authority": "חיפה",
-  "subject": "שומה עירונית",
-  "kind": "missing",
-  "last_mention": "1951-04-19",
-  "booklet": "3-170",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/fEUkyU3+Ej0c+JC8+HPfRJSrLFhfd~nxB5mwnqsqMNo="
- },
- {
-  "group": "-1980",
-  "authority": "חיפה",
   "subject": "שמירת הנקיון ואיסור העישון",
   "kind": "missing",
   "last_mention": "1957-08-01",
@@ -5874,6 +4458,16 @@
  {
   "group": "-1980",
   "authority": "טבריה",
+  "subject": "בניית ביבים",
+  "kind": "missing",
+  "published": "1952-01-17",
+  "last_mention": "1963-10-02",
+  "booklet": "3-237",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/sAUO0ERmQp5mlad4ZOAEEIhh6kfHhZl~Mmk4uSFSIkg="
+ },
+ {
+  "group": "-1980",
+  "authority": "טבריה",
   "subject": "מניעת מפגעים",
   "kind": "missing",
   "published": "1952-10-30",
@@ -5884,11 +4478,12 @@
  {
   "group": "-1980",
   "authority": "טבריה",
-  "subject": "קביעת לוחיות-מספר בבנינים",
+  "subject": "קביעת לוחיות מספרים בבנינים",
   "kind": "missing",
+  "published": "1951-09-06",
   "last_mention": "1972-09-14",
-  "booklet": "3-2909",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/CLnrFegSVfOT9wU4~+OMhXSWgmWz~CIebB5SA3Jn4y0="
+  "booklet": "3-201",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/sAUO0ERmQp5mlad4ZOAEEBTg7GGoao+3jHwW3p~l0Ig="
  },
  {
   "group": "-1980",
@@ -5977,6 +4572,16 @@
   "last_mention": "1973-03-08",
   "booklet": "3-1680",
   "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/1BP7idetzbpcpN+p3eXWqdOAJh0huvCyRA5OlG6eHPA="
+ },
+ {
+  "group": "-1980",
+  "authority": "יסוד המעלה",
+  "subject": "מניעת מפגעים",
+  "kind": "missing",
+  "published": "1953-11-05",
+  "last_mention": "1960-06-09",
+  "booklet": "3-402",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LpnZEMtZ6H0IVzYSt64ImWAKOh9s3lo0r5fz~n8QMIo="
  },
  {
   "group": "-1980",
@@ -6087,17 +4692,36 @@
  },
  {
   "group": "-1980",
-  "authority": "ירושלים",
-  "subject": "תשלום מיסי עיריה",
+  "authority": "כפר סבא",
+  "subject": "בניית ביבים",
   "kind": "missing",
-  "last_mention": "1978-02-16",
-  "booklet": "3-3815",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/n2zQTfuIgtJThnF6OPlMtNKV+n~uYmplCpIh~r0UvhM="
+  "published": "1953-01-15",
+  "last_mention": "1964-01-09",
+  "booklet": "3-328",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/lkVbUOsDnXEYj9LVgihX3rg4mVOuelXsg+TUz4oIWBA="
  },
  {
   "group": "-1980",
   "authority": "כפר סבא",
-  "subject": "רשיונות לרוכלים והפיקוח עליהם",
+  "subject": "לוחיות מספר לבנינים",
+  "kind": "missing",
+  "last_mention": "1964-01-09",
+  "booklet": "3-1530",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/dA35ST15zNevmsRBUN3kAzLxfAZ4pM+GEKLmR0B4ckI="
+ },
+ {
+  "group": "-1980",
+  "authority": "כפר סבא",
+  "subject": "רשיונות לאופניים ולתלת אופניים",
+  "kind": "missing",
+  "last_mention": "1949-10-27",
+  "booklet": "3-45",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/g1PVzbiV1WVJsd07qGEAMdOlrz5XudStS3W3AlyIDXY="
+ },
+ {
+  "group": "-1980",
+  "authority": "כפר סבא",
+  "subject": "רשיונות לכלבים והפיקוח עליהם",
   "kind": "missing",
   "published": "1957-09-19",
   "last_mention": "1963-01-03",
@@ -6158,19 +4782,10 @@
   "authority": "לוד",
   "subject": "קביעת לוחיות מספר בבנינים",
   "kind": "missing",
+  "published": "1951-02-22",
   "last_mention": "1973-11-29",
-  "booklet": "3-3092",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/RV+U6g7A0zx+QvjuMtcwDIYE4Ce3TnzSBpnWp504XoM="
- },
- {
-  "group": "-1980",
-  "authority": "לוד",
-  "subject": "תשלום מסי עיריה",
-  "kind": "missing",
-  "published": "1951-09-20",
-  "last_mention": "1951-09-20",
-  "booklet": "3-205",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/sAUO0ERmQp5mlad4ZOAEEFnVjo97CCxuK1p9d8ppznk="
+  "booklet": "3-154",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/fEUkyU3+Ej0c+JC8+HPfRFr5L74QUi4bEchR6WMzffY="
  },
  {
   "group": "-1980",
@@ -6203,6 +4818,16 @@
  },
  {
   "group": "-1980",
+  "authority": "מגדל",
+  "subject": "פתיחת עסקים וסגירתם",
+  "kind": "missing",
+  "published": "1951-07-19",
+  "last_mention": "1966-12-22",
+  "booklet": "3-192",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/fEUkyU3+Ej0c+JC8+HPfRKPTE2urIxMukIsPo++6EtU="
+ },
+ {
+  "group": "-1980",
   "authority": "מגדל העמק",
   "subject": "הוצאת אשפה",
   "kind": "missing",
@@ -6220,6 +4845,16 @@
   "last_mention": "1973-11-01",
   "booklet": "3-3078",
   "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/RV+U6g7A0zx+QvjuMtcwDJOdGKwbh2zn06invU9SC~8="
+ },
+ {
+  "group": "-1980",
+  "authority": "מגדל העמק",
+  "subject": "מניעת מפגעים",
+  "kind": "missing",
+  "published": "1955-09-08",
+  "last_mention": "1961-01-05",
+  "booklet": "3-546",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/43zByJyZwGHeflihVEJDf0VCBIcT2PhPzoA~MM1I9RE="
  },
  {
   "group": "-1980",
@@ -6363,6 +4998,26 @@
  },
  {
   "group": "-1980",
+  "authority": "מטולה",
+  "subject": "הסדרת גדר חיה",
+  "kind": "missing",
+  "published": "1952-01-17",
+  "last_mention": "1952-01-17",
+  "booklet": "3-237",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/sAUO0ERmQp5mlad4ZOAEEIhh6kfHhZl~Mmk4uSFSIkg="
+ },
+ {
+  "group": "-1980",
+  "authority": "מנשה",
+  "subject": "הגנה על הצומח",
+  "kind": "missing",
+  "published": "1953-01-08",
+  "last_mention": "1953-01-08",
+  "booklet": "3-327",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/lkVbUOsDnXEYj9LVgihX3kugWLZ0a7I9sNJSe0ZUk2k="
+ },
+ {
+  "group": "-1980",
   "authority": "מנשה",
   "subject": "הוצאת אשפה",
   "kind": "missing",
@@ -6370,6 +5025,16 @@
   "last_mention": "1972-10-01",
   "booklet": "3-2915",
   "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/CLnrFegSVfOT9wU4~+OMhc2joUbRujFfLioJHmS0hZA="
+ },
+ {
+  "group": "-1980",
+  "authority": "מנשה",
+  "subject": "הסדרת גדר חיה",
+  "kind": "missing",
+  "published": "1952-04-03",
+  "last_mention": "1952-04-03",
+  "booklet": "3-256",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/sAUO0ERmQp5mlad4ZOAEEEKc2kJkVoS+TKKW1HuqV9I="
  },
  {
   "group": "-1980",
@@ -6550,6 +5215,26 @@
  {
   "group": "-1980",
   "authority": "נס ציונה",
+  "subject": "בניית ביבים",
+  "kind": "missing",
+  "published": "1951-12-20",
+  "last_mention": "1951-12-20",
+  "booklet": "3-230",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/sAUO0ERmQp5mlad4ZOAEEKWjfT4AdHdvnRS0+VchHsU="
+ },
+ {
+  "group": "-1980",
+  "authority": "נס ציונה",
+  "subject": "מניעת מפגעים",
+  "kind": "missing",
+  "published": "1953-09-03",
+  "last_mention": "1959-07-09",
+  "booklet": "3-386",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/lkVbUOsDnXEYj9LVgihX3hNpyCLY68Wt+Wl4jfC7VqQ="
+ },
+ {
+  "group": "-1980",
+  "authority": "נס ציונה",
   "subject": "מפגעי תברואה",
   "kind": "missing",
   "published": "1959-07-09",
@@ -6569,12 +5254,31 @@
  },
  {
   "group": "-1980",
+  "authority": "נצרת",
+  "subject": "תעלות, ביבין ותעלות שופכין",
+  "kind": "missing",
+  "last_mention": "1951-03-01",
+  "booklet": "3-155",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/fEUkyU3+Ej0c+JC8+HPfRIAe6Z7xMl6y8KVjMP812Ws="
+ },
+ {
+  "group": "-1980",
   "authority": "נשר",
   "subject": "היטל ניקוז",
   "kind": "missing",
   "last_mention": "1974-06-27",
   "booklet": "3-3189",
   "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/KFbzyj9N7VnlLcHgYMXY65MlBC4An1Xlh4lqbhWQzL8="
+ },
+ {
+  "group": "-1980",
+  "authority": "נשר",
+  "subject": "מניעת מפגעים",
+  "kind": "missing",
+  "published": "1953-02-05",
+  "last_mention": "1965-07-01",
+  "booklet": "3-333",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/lkVbUOsDnXEYj9LVgihX3kdghvlayHVjK7SKj2o~c94="
  },
  {
   "group": "-1980",
@@ -6645,6 +5349,15 @@
   "last_mention": "1980-10-31",
   "booklet": "3-955",
   "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/j82kKDt~sP9AMvVn2Ii0nfgCIsm1I6Zk7JWZPVkezFU="
+ },
+ {
+  "group": "-1980",
+  "authority": "נתניה",
+  "subject": "הסדרת חנייתן של מרכבות",
+  "kind": "missing",
+  "last_mention": "1954-09-16",
+  "booklet": "3-473",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LpnZEMtZ6H0IVzYSt64ImSbfjdZR2BZUIbgmkZrqTxg="
  },
  {
   "group": "-1980",
@@ -6748,21 +5461,12 @@
  {
   "group": "-1980",
   "authority": "עכו",
-  "subject": "קביעת לוחיות מספר בבנינים",
+  "subject": "קביעת לוחיות מספרים בבנינים",
   "kind": "missing",
+  "published": "1950-10-20",
   "last_mention": "1973-05-03",
-  "booklet": "3-3003",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/p34hVpy0dixY3kaO~KUybt7L6Wefn7LfKyDFG1b+7t0="
- },
- {
-  "group": "-1980",
-  "authority": "עכו",
-  "subject": "שווי לצורך מס של בנינים",
-  "kind": "missing",
-  "published": "1952-06-12",
-  "last_mention": "1952-06-12",
-  "booklet": "3-278",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/sAUO0ERmQp5mlad4ZOAEECLd6GGnHfqDRs1s+Oaiifc="
+  "booklet": "3-123",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/fEUkyU3+Ej0c+JC8+HPfRKOZnr7V7JUryqApylhkrDo="
  },
  {
   "group": "-1980",
@@ -6789,9 +5493,10 @@
   "authority": "עמק חפר",
   "subject": "רחצה על שפת הים",
   "kind": "missing",
+  "published": "1954-09-02",
   "last_mention": "1954-11-18",
-  "booklet": "3-485",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LpnZEMtZ6H0IVzYSt64Imfw3A0NOHRMqGrfrt~p7AAM="
+  "booklet": "3-471",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LpnZEMtZ6H0IVzYSt64ImfZ2vNnvfvgee+De2UmhNOk="
  },
  {
   "group": "-1980",
@@ -6818,9 +5523,10 @@
   "authority": "עפולה",
   "subject": "בניית ביבים",
   "kind": "missing",
+  "published": "1953-12-31",
   "last_mention": "1963-12-12",
-  "booklet": "3-1520",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/dA35ST15zNevmsRBUN3kAxz2coDjGgEblYkyWWM2lYY="
+  "booklet": "3-414",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LpnZEMtZ6H0IVzYSt64ImV3ZFURUGPi9WB5s2S9TXSQ="
  },
  {
   "group": "-1980",
@@ -6863,12 +5569,31 @@
  {
   "group": "-1980",
   "authority": "עפולה",
+  "subject": "ניקוי חצרות וכניסות לבנינים",
+  "kind": "missing",
+  "published": "1953-12-10",
+  "last_mention": "1954-03-18",
+  "booklet": "3-410",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LpnZEMtZ6H0IVzYSt64ImVA~OzNzZq1QcScRfSrmPv0="
+ },
+ {
+  "group": "-1980",
+  "authority": "עפולה",
   "subject": "ניקוי מגרשים, חצרות וכניסות לבנינים",
   "kind": "missing",
   "published": "1971-07-29",
   "last_mention": "1979-05-13",
   "booklet": "3-2722",
   "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/cfRJFg4+1bRIoJNlipjZXVQGR0Mdc7qqUy7MIJMKsU0="
+ },
+ {
+  "group": "-1980",
+  "authority": "עפולה",
+  "subject": "רשיונות לאופניים ולתלת אופניים",
+  "kind": "missing",
+  "last_mention": "1950-04-09",
+  "booklet": "3-80",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/g1PVzbiV1WVJsd07qGEAMQfPMyTLgdPATIrDXSKyVCo="
  },
  {
   "group": "-1980",
@@ -6885,9 +5610,10 @@
   "authority": "עפולה",
   "subject": "שימור רחובות",
   "kind": "missing",
+  "published": "1953-12-31",
   "last_mention": "1979-09-27",
-  "booklet": "3-4029",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/TkIUPN+d~ui7gkR9ohdQscOH1sePBGEgGLArXzKxAxM="
+  "booklet": "3-414",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LpnZEMtZ6H0IVzYSt64ImV3ZFURUGPi9WB5s2S9TXSQ="
  },
  {
   "group": "-1980",
@@ -6942,11 +5668,21 @@
  {
   "group": "-1980",
   "authority": "פתח תקווה",
+  "subject": "בניית ביבים",
+  "kind": "missing",
+  "published": "1952-08-28",
+  "last_mention": "1969-10-09",
+  "booklet": "3-294",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/sAUO0ERmQp5mlad4ZOAEEEIxYw+T7elDmfc9n30i5tk="
+ },
+ {
+  "group": "-1980",
+  "authority": "פתח תקווה",
   "subject": "מודעות",
   "kind": "missing",
-  "last_mention": "1949-08-08",
-  "booklet": "3-29",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/g1PVzbiV1WVJsd07qGEAMf3CutVefebeYmi3~2qhE~I="
+  "last_mention": "1949-12-01",
+  "booklet": "3-1",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/KXfyedd7MqJHLOwwJ7q6TKgzjEcPJHO2rB11~8eJma0="
  },
  {
   "group": "-1980",
@@ -6956,6 +5692,15 @@
   "last_mention": "1957-03-29",
   "booklet": "3-689",
   "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/0EWXePHpFE6YCFwf0dU0~1kx7MFCaafbI28TDKrdAI0="
+ },
+ {
+  "group": "-1980",
+  "authority": "פתח תקווה",
+  "subject": "רשיונות לכלבים והפיקוח עליהם",
+  "kind": "missing",
+  "last_mention": "1949-12-23",
+  "booklet": "3-56",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/g1PVzbiV1WVJsd07qGEAMR7K33gSDoy8Z1eGjGMys3c="
  },
  {
   "group": "-1980",
@@ -6979,6 +5724,16 @@
  {
   "group": "-1980",
   "authority": "קדימה-צורן",
+  "subject": "בניית ביבים",
+  "kind": "missing",
+  "published": "1952-04-03",
+  "last_mention": "1952-04-03",
+  "booklet": "3-256",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/sAUO0ERmQp5mlad4ZOAEEEKc2kJkVoS+TKKW1HuqV9I="
+ },
+ {
+  "group": "-1980",
+  "authority": "קדימה-צורן",
   "subject": "הגנה על הצומח",
   "kind": "missing",
   "last_mention": "1964-11-05",
@@ -6993,6 +5748,16 @@
   "last_mention": "1973-03-15",
   "booklet": "3-2982",
   "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/p34hVpy0dixY3kaO~KUybl6RdGMYE6JZrOWbgSDraiY="
+ },
+ {
+  "group": "-1980",
+  "authority": "קרית אונו",
+  "subject": "בניית ביבים",
+  "kind": "missing",
+  "published": "1955-03-03",
+  "last_mention": "1964-01-02",
+  "booklet": "3-503",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/43zByJyZwGHeflihVEJDf++XsqlAprLkkritZWl24Ow="
  },
  {
   "group": "-1980",
@@ -7029,9 +5794,10 @@
   "authority": "קרית אתא",
   "subject": "בניית ביבים",
   "kind": "missing",
+  "published": "1956-07-26",
   "last_mention": "1964-11-05",
-  "booklet": "3-1645",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/1BP7idetzbpcpN+p3eXWqZwz7uzM7GwEYwI1ulN5KW8="
+  "booklet": "3-624",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/7WtcfIBM66C+1Kb3pvEUTqqeAJthZvlLA8vf~4cF7Nc="
  },
  {
   "group": "-1980",
@@ -7115,10 +5881,20 @@
  {
   "group": "-1980",
   "authority": "קרית טבעון",
+  "subject": "הגנה על הצומח",
+  "kind": "missing",
+  "published": "1953-01-22",
+  "last_mention": "1961-03-02",
+  "booklet": "3-330",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/lkVbUOsDnXEYj9LVgihX3jjQSzGeWkdQRsUg~gm2Zpw="
+ },
+ {
+  "group": "-1980",
+  "authority": "קרית טבעון",
   "subject": "הדברת חלזונות",
   "kind": "missing",
   "published": "1964-01-02",
-  "last_mention": "1964-01-02",
+  "last_mention": "1978-05-25",
   "booklet": "3-1528",
   "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/dA35ST15zNevmsRBUN3kA+WZmZ6hEhwQBztE4p+RybU="
  },
@@ -7128,7 +5904,7 @@
   "subject": "הדברת טוואי התהלוכה של האורן",
   "kind": "missing",
   "published": "1961-07-20",
-  "last_mention": "1961-07-20",
+  "last_mention": "1978-05-25",
   "booklet": "3-1178",
   "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/Yq0~cuhvHhiNV0oWaeJQUAoogemC3QWHwr7adtrtigA="
  },
@@ -7138,7 +5914,7 @@
   "subject": "החזקת יונים ועופות",
   "kind": "missing",
   "published": "1961-11-09",
-  "last_mention": "1961-11-09",
+  "last_mention": "1978-05-25",
   "booklet": "3-1222",
   "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/Yq0~cuhvHhiNV0oWaeJQUJm9xKyTbKPyO4HCIEgN+NE="
  },
@@ -7175,12 +5951,31 @@
  {
   "group": "-1980",
   "authority": "קרית טבעון",
+  "subject": "ניקוי בורות שופכין",
+  "kind": "missing",
+  "published": "1952-05-22",
+  "last_mention": "1978-05-25",
+  "booklet": "3-271",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/sAUO0ERmQp5mlad4ZOAEEN2ndMZgx62p6IZIRygbs8M="
+ },
+ {
+  "group": "-1980",
+  "authority": "קרית טבעון",
   "subject": "רוכלים",
   "kind": "missing",
   "published": "1976-08-29",
   "last_mention": "1976-08-29",
   "booklet": "3-3581",
   "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/gxqrG0xb2iCn1tw7uJ2RTXCCLU+KDenu6KXvSFbKqAk="
+ },
+ {
+  "group": "-1980",
+  "authority": "קרית טבעון",
+  "subject": "רשיונות לרוכלים והפיקוח עליהם",
+  "kind": "missing",
+  "last_mention": "1954-04-15",
+  "booklet": "3-439",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LpnZEMtZ6H0IVzYSt64ImUwrb50+RAdt3unor97YRvI="
  },
  {
   "group": "-1980",
@@ -7205,10 +6000,20 @@
  {
   "group": "-1980",
   "authority": "קרית ים",
+  "subject": "בניית ביבים",
+  "kind": "missing",
+  "published": "1952-05-29",
+  "last_mention": "1963-10-02",
+  "booklet": "3-274",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/sAUO0ERmQp5mlad4ZOAEEJjYl3+tZqezsNHvL89eQMg="
+ },
+ {
+  "group": "-1980",
+  "authority": "קרית ים",
   "subject": "מניעת מפגעים",
   "kind": "missing",
   "published": "1953-04-16",
-  "last_mention": "1954-10-28",
+  "last_mention": "1954-11-04",
   "booklet": "3-355",
   "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/lkVbUOsDnXEYj9LVgihX3vrBKj61Injx3hHazunRfJE="
  },
@@ -7231,6 +6036,26 @@
   "last_mention": "1966-06-30",
   "booklet": "3-267",
   "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/sAUO0ERmQp5mlad4ZOAEEDvk8k1rDbHQi+RSPgpWi7U="
+ },
+ {
+  "group": "-1980",
+  "authority": "קרית ים",
+  "subject": "רחצה על שפת הים",
+  "kind": "missing",
+  "published": "1955-01-13",
+  "last_mention": "1968-05-23",
+  "booklet": "3-494",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/43zByJyZwGHeflihVEJDf7cPk2t7w1hugq1qZ783vxE="
+ },
+ {
+  "group": "-1980",
+  "authority": "קרית ים",
+  "subject": "רשיונות לרוכלים והפיקוח עליהם",
+  "kind": "missing",
+  "published": "1955-09-15",
+  "last_mention": "1967-03-16",
+  "booklet": "3-550",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/43zByJyZwGHeflihVEJDf5+akqbQtxQYqa~4LkQWsRY="
  },
  {
   "group": "-1980",
@@ -7277,9 +6102,10 @@
   "authority": "קרית מוצקין",
   "subject": "הסדרת גדר חיה",
   "kind": "missing",
+  "published": "1951-11-22",
   "last_mention": "1977-01-13",
-  "booklet": "3-3650",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/KyvxBcEw7jx5BmW90PVjDBxSUPW0h5STnEU1LNP+vys="
+  "booklet": "3-221",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/sAUO0ERmQp5mlad4ZOAEEDH4pSgE~wq59W7+TzgXRak="
  },
  {
   "group": "-1980",
@@ -7409,22 +6235,21 @@
  {
   "group": "-1980",
   "authority": "ראשון לציון",
+  "subject": "רשיונות לאופניים ולתלת אופניים",
+  "kind": "missing",
+  "last_mention": "1950-04-09",
+  "booklet": "3-80",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/g1PVzbiV1WVJsd07qGEAMQfPMyTLgdPATIrDXSKyVCo="
+ },
+ {
+  "group": "-1980",
+  "authority": "ראשון לציון",
   "subject": "רשיונות לרוכלים והפיקוח עליהם",
   "kind": "missing",
   "published": "1955-04-21",
   "last_mention": "1967-01-19",
   "booklet": "3-516",
   "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/43zByJyZwGHeflihVEJDfy5+kIlNc8jW3+dhkXsWRN0="
- },
- {
-  "group": "-1980",
-  "authority": "ראשון לציון",
-  "subject": "תשלום מסי עיריה",
-  "kind": "missing",
-  "published": "1952-05-02",
-  "last_mention": "1952-05-02",
-  "booklet": "3-266",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/sAUO0ERmQp5mlad4ZOAEEFzsyfBjFq~M2Bmiaf6lUuY="
  },
  {
   "group": "-1980",
@@ -7507,6 +6332,24 @@
  {
   "group": "-1980",
   "authority": "רחובות",
+  "subject": "קביעת לוחיות מספרים בבנינים",
+  "kind": "missing",
+  "last_mention": "1972-01-06",
+  "booklet": "3-2794",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/W5XzStUg4o7x9Lh~qdc0EPtZObuzYMHpPhgEe9TJVvM="
+ },
+ {
+  "group": "-1980",
+  "authority": "רחובות",
+  "subject": "רשיונות לאופניים ולתלת אופניים",
+  "kind": "missing",
+  "last_mention": "1950-04-09",
+  "booklet": "3-80",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/g1PVzbiV1WVJsd07qGEAMQfPMyTLgdPATIrDXSKyVCo="
+ },
+ {
+  "group": "-1980",
+  "authority": "רחובות",
   "subject": "רשיונות לרוכלים והפיקוח עליהם",
   "kind": "missing",
   "published": "1957-05-16",
@@ -7554,41 +6397,40 @@
  {
   "group": "-1980",
   "authority": "רמת גן",
-  "subject": "הניכויים בקביעת השווי לצורך ארנונה של בנין",
+  "subject": "בנין והתוויית דרכים",
   "kind": "missing",
-  "published": "1953-04-16",
-  "last_mention": "1953-04-16",
-  "booklet": "3-355",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/lkVbUOsDnXEYj9LVgihX3vrBKj61Injx3hHazunRfJE="
+  "last_mention": "1951-06-21",
+  "booklet": "3-183",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/fEUkyU3+Ej0c+JC8+HPfRFLaJBeqkfKUvlprHs8b3Lk="
+ },
+ {
+  "group": "-1980",
+  "authority": "רמת גן",
+  "subject": "הגנה על הצומח",
+  "kind": "missing",
+  "last_mention": "1951-04-26",
+  "booklet": "3-172",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/fEUkyU3+Ej0c+JC8+HPfRKpj3Egb~un7Xlnq49H5rG8="
  },
  {
   "group": "-1980",
   "authority": "רמת גן",
   "subject": "פיקוח על כלבים",
   "kind": "missing",
+  "published": "1951-07-19",
   "last_mention": "1969-07-10",
-  "booklet": "3-2416",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/KqKGH+4SuBk16kj7XaymmRRG1~8uLMtbkfClW3R4~6E="
+  "booklet": "3-192",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/fEUkyU3+Ej0c+JC8+HPfRKPTE2urIxMukIsPo++6EtU="
  },
  {
   "group": "-1980",
-  "authority": "רמת גן",
-  "subject": "שווי לצורך מס של בנינים",
+  "authority": "רמת השרון",
+  "subject": "מניעת מפגעים",
   "kind": "missing",
-  "published": "1951-05-17",
-  "last_mention": "1953-04-16",
-  "booklet": "3-176",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/fEUkyU3+Ej0c+JC8+HPfRA~L9iNXq0mR0XUFWgz~goI="
- },
- {
-  "group": "-1980",
-  "authority": "רמת גן",
-  "subject": "תשלום מסי עיריה",
-  "kind": "missing",
-  "published": "1951-11-29",
-  "last_mention": "1951-11-29",
-  "booklet": "3-223",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/sAUO0ERmQp5mlad4ZOAEEMA4cahYgGh0cIuCttCq1YM="
+  "published": "1953-01-01",
+  "last_mention": "1959-06-25",
+  "booklet": "3-323",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/lkVbUOsDnXEYj9LVgihX3oWkSgl6NQJEPln~5+SJ4yM="
  },
  {
   "group": "-1980",
@@ -7613,11 +6455,31 @@
  {
   "group": "-1980",
   "authority": "רעננה",
-  "subject": "קביעת לוחיות-מספר בבנינים",
+  "subject": "מניעת מפגעים",
   "kind": "missing",
+  "published": "1954-10-14",
+  "last_mention": "1963-01-31",
+  "booklet": "3-478",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LpnZEMtZ6H0IVzYSt64ImXlnIgxvkT++uh2nQDv5NLw="
+ },
+ {
+  "group": "-1980",
+  "authority": "רעננה",
+  "subject": "פתיחת חנויות וסגירתן",
+  "kind": "missing",
+  "last_mention": "1953-01-08",
+  "booklet": "3-327",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/lkVbUOsDnXEYj9LVgihX3kugWLZ0a7I9sNJSe0ZUk2k="
+ },
+ {
+  "group": "-1980",
+  "authority": "רעננה",
+  "subject": "קביעת לוחיות מספר בבנינים",
+  "kind": "missing",
+  "published": "1955-12-15",
   "last_mention": "1978-04-09",
-  "booklet": "3-3835",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/n2zQTfuIgtJThnF6OPlMtE0VlFlxdgAPjg1FGZVanFk="
+  "booklet": "3-570",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/43zByJyZwGHeflihVEJDfxQXymFjAj5OCTGCnn~revE="
  },
  {
   "group": "-1980",
@@ -7687,21 +6549,20 @@
  {
   "group": "-1980",
   "authority": "תל אביב-יפו",
-  "subject": "ניכויים לענין השווי לצורך ארנונה של בנין",
-  "kind": "missing",
-  "published": "1953-03-19",
-  "last_mention": "1953-03-19",
-  "booklet": "3-348",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/lkVbUOsDnXEYj9LVgihX3ox2qGoseOFh+unw9Ansndw="
- },
- {
-  "group": "-1980",
-  "authority": "תל אביב-יפו",
   "subject": "קביעת מספרים לבנינים",
   "kind": "missing",
   "last_mention": "1957-01-03",
   "booklet": "3-666",
   "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/0EWXePHpFE6YCFwf0dU0~zULI+Wf5uDjfmRtpWQ44fg="
+ },
+ {
+  "group": "-1980",
+  "authority": "תל אביב-יפו",
+  "subject": "רחצה על שפת הים",
+  "kind": "missing",
+  "last_mention": "1953-09-23",
+  "booklet": "3-392",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/lkVbUOsDnXEYj9LVgihX3viRPNqeUHkHiDBZ2wfXi~Q="
  },
  {
   "group": "-1980",
@@ -7714,12 +6575,13 @@
  },
  {
   "group": "-1980",
-  "authority": "תל אביב-יפו",
-  "subject": "תשלום מסי עיריה",
+  "authority": "תל מונד",
+  "subject": "מניעת מפגעים",
   "kind": "missing",
-  "last_mention": "1950-01-18",
-  "booklet": "3-63",
-  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/g1PVzbiV1WVJsd07qGEAMWjPBDlqA+tdRcu3GHRRW7A="
+  "published": "1955-01-06",
+  "last_mention": "1965-03-04",
+  "booklet": "3-493",
+  "url": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LpnZEMtZ6H0IVzYSt64Imek7ge96ngPt~6YxjtIsbNs="
  },
  {
   "group": "-1980",

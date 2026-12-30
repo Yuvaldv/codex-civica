@@ -258,7 +258,7 @@ def main() -> int:
         for i, page in pages.items():
             (PAGES_DIR / f"{i}.md").write_text(page, encoding="utf-8")
         for old in PAGES_DIR.glob("[0-9]*.md"):  # repealed since, or no longer convertible
-            if old.stem not in pages and old.stem not in FROM_GAZETTE and not (TEXTS / old.name).exists():
+            if old.stem not in pages and "-" not in old.stem and old.stem not in FROM_GAZETTE and not (TEXTS / old.name).exists():
                 old.unlink()
     names = {r["מזהה מסמך"]: r["שם חוק"] for r in rows}
     for i, _, reason in results:

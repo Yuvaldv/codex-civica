@@ -200,12 +200,16 @@ that were read and are the listed bylaw all the same, and the rows that list a b
 holds short texts typed from an official page; `municipal_gazette.py` makes their pages. A picture, a diagram or
 a drawn formula is replaced by a note that says so.
 
-- **Bylaws that the ministry's list lacks**: `data/missing/bylaws-gaps.json`, 766 names (2026-12-30). Every bylaw named in the booklets
-  of קובץ התקנות (1949–2026) was compared with the ministry's list and with the site. `group` 1996- (142): the booklet prints a whole
-  bylaw, checked; in 50 of them the site has an older edition only. The other groups were not checked for validity: no repeal was
-  found, but many were probably repealed or replaced. Not covered: some 390 booklets that the online archive lacks, 498 booklets that are
-  pictures without text (mostly 1949–1956), and Judea and Samaria, whose bylaws are not printed there (only Elkana's site was read).
-  Left out: old local taxes, amendments, unions of towns, and towns that no longer exist.
+- **Bylaws that the ministry's list lacks**: the list lags behind the gazette (2026-12-30: 116 bylaws of 2025–2026 were not in it), so the
+  booklets have to be checked in every update. Every bylaw named in the booklets of קובץ התקנות (1949–2026) was compared with the
+  list and with the site. 123 are in `data/missing/municipal-new.json` and `municipal_gazette.py` makes their pages, numbered
+  <booklet>-<page>; once the ministry lists one, the script says so and leaves it out: delete the old page. Four more, of Elkana,
+  were typed from the council's site (`municipal-texts/3560-*.md`): bylaws of Judea and Samaria are not printed in the booklets.
+  `data/missing/bylaws-gaps.json` names 670 older ones that are not on the site. No repeal was found for them, but
+  they were not checked: many were probably repealed or replaced. Not covered: some 390 booklets that the online archive lacks. Left
+  out: old local taxes, amendments, unions of towns, and towns that no longer exist.
+- **Replaced bylaws**: where a bylaw on the site says that an older one is ended (בטל), the page of the older one gets a notice and a link
+  (`replaced_by`). It isn't marked repealed: only the ministry's list decides that.
 - **From the gazette**: `pipeline/israel/municipal_gazette.py` writes 46 from their booklets (קובץ התקנות, חיקוקי
   שלטון מקומי), named in `data/missing/municipal.json`. The pages carry `text_version: as_enacted`, and link to later
   booklets with an amendment or a bylaw of the same name (looked for in the lists of contents of the 1,339 booklets, 2026-12-29).
