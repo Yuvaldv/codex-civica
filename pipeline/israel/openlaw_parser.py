@@ -667,8 +667,17 @@ def link_target(raw: str, label: str) -> tuple[str | None, str | None]:
     return None, None
 
 
+# Files that the source names by a wrong number, so that the address does not open -> the file that the Knesset's own
+# register names for the same publication (KNS_Bill, KNS_Law; checked 2026-12-30).
+_MISNAMED = {
+    "0:56267": "0:562676", "3:2101077": "3:210107", "8:289606": "8:208532", "10:10912219": "25:10912219",
+    "12:12199533": "25:12846927", "18:499139": "18:491139", "25:1052354": "25:10523544",
+    "25:11072071": "25:11073802", "25:9913658": "25:9914119",
+}
+
+
 def reshumot_url(ref: str) -> str | None:
-    ref = ref.strip()
+    ref = _MISNAMED.get(ref.strip(), ref.strip())
     if m := re.fullmatch(r"(\d+):(\d+)", ref):
         return f"https://fs.knesset.gov.il/{m[1]}/law/{m[1]}_lsr_{m[2]}.pdf"
     if m := re.fullmatch(r"(ec|vn):(\d+):(\d+)", ref):

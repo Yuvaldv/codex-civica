@@ -83,7 +83,7 @@ on validity, updated sums or orders made under a provision, stay in the text.
 `pipeline/israel/missing.py` writes a page for each law, regulation, bylaw, treaty and extension order that is known and has no text here:
 what is missing, why, and what a reader can do (whom to ask, where to look). Run it after the scripts of these collections. The pages
 have `missing_text: true`: the site labels them נוסח חסר, and keeps them from search engines, from the sitemap and
-from the search inside texts. 1 law, 4 bylaws, 173 treaties and 19 extension orders (2026-12-30).
+from the search inside texts. 1 law, 2 bylaws, 173 treaties and 19 extension orders (2026-12-30).
 The Knesset's files of the laws are in `data/missing/israel-laws.json`. Eleven laws without a consolidated text show the
 text as published (`text_version: as_enacted`, labelled נוסח מקורי): `data/missing/laws/<id>.md` holds the texts, read from
 the official files and compared with them by eye, and `pipeline/israel/original_laws.py` makes the pages; run it before
@@ -119,6 +119,11 @@ inconsistent merged cells or another slip in the source (see Missing texts).
 - Laws and regulations link to each other's pages. After a change of anchors convert the laws first, then
   the regulations; for new regulations, the regulations first (`--all --offline`).
 
+## Two wordings of one section
+
+A section that changes from a given day stands twice, as today and as from that day. The source notes the day only at the second;
+`remarks.mark_versions` adds at the first until when it applies (36 sections, 2026-12-30).
+
 ## Official publications
 
 At the bottom of every law and regulation stands the list of its official publications, the original first and its
@@ -128,10 +133,21 @@ to the booklet and its years (`gazette.py`). A publication without either stands
 
 At the very bottom each law also links to its page on the Knesset's site and to the gazette's search for its name in the
 tables of contents of ספר החוקים. `gazette_search.js` tried the names beforehand (`data/gazette/israel.json`); a law
-that the search does not find links to the empty search form.
+that the search does not find has no link there: the search form alone would open empty, so no page links to it.
+
+**The original file.** Every page with an official file ends with a box, הקובץ המקורי, that has a red PDF or a blue Word icon by the
+kind of the file (`filesOf` in `site/scripts/countries/israel.js`): the file itself for treaties (`source_files` when there
+are several), extension orders and texts as published; for regulations and bylaws the booklet of the first publication in the
+list; for bylaws of the ministry also its list of the subject, since its Word files have no address that opens. A regulation with no such booklet (133)
+links to another file or a filled search from its list, and to its page in ספר החוקים הפתוח, called מקור הנוסח. Laws have the icons
+in their list of publications. `gazette.link_citations` links the booklets that the bylaws cite; those of the 390 that the
+online archive lacks stand without a link.
+
+**Addresses.** All 7,949 files of the Knesset that the pages link to were opened on 2026-12-30. Nine did not exist, by slips in the
+source; `_MISNAMED` in `openlaw_parser.py` puts the file of the Knesset's register in their place.
 
 **Booklets of קובץ התקנות and ילקוט הפרסומים.** `data/gazette/booklets.json` holds the address of the PDF, on the ministry's
-own site, of about 10,760 of the 11,070 booklets that the pages cite, taken from the gazette's index (2026-12-29).
+own site, of about 12,100 booklets that the pages cite, חיקוקי שלטון מקומי included, taken from the gazette's index (2026-12-29).
 `pipeline/israel/gazette.py` puts these addresses in the pages. The rest keep a link to a search: booklets that the index
 does not list, citations with a year that does not fit the number, and 24 numbers whose file in the index is the next
 booklet. The number printed in the file was compared with the citation wherever the file has a text layer.
@@ -197,8 +213,8 @@ double the size of the repository, and the pages can be made again from the `.do
 Of 7,791 listed bylaws, 1,287 rows are marked repealed and left out, and 218 are listed twice (same authority and
 title; the last updated is kept). 6,217 are on the site from these files. The others: 48 have no `.docx` (the archive's download of
 one subject, איכות הסביבה, stopped midway), 18 files hold another bylaw than the one listed, and one is a screenshot.
-Most come from the gazette or from a file downloaded by hand (below); 4 are still missing: 13000 (Elkana), 13217 (Beit Arye), 14047 (Raanana) and 15256 (Dimona).
-The ministry's own site has the same wrong files for the first two (downloaded 2026-12-30), and neither town's site has its bylaw. The NYU
+Most come from the gazette or from a file downloaded by hand (below); 2 are still missing: 13000 (Elkana) and 13217 (Beit Arye).
+The ministry's own site has the same wrong files for them (downloaded 2026-12-30), and neither town's site has its bylaw. The NYU
 Faculty Digital Archive (archive.nyu.edu) has scans of the ministry's files on them, not checked yet: handles 2451/66143, 66939.
 15102 is listed as a bylaw of מודיעין עילית on signs (2022), but its file is the town's bylaw on products from animals, which
 replaced 13239 and is not in the list; it is on the site under its own name. No trace of a 2022 bylaw on signs was found.
@@ -211,7 +227,7 @@ a drawn formula is replaced by a note that says so.
 
 - **Bylaws that the ministry's list lacks**: the list lags behind the gazette (2026-12-30: 116 bylaws of 2025–2026 were not in it), so the
   booklets have to be checked in every update. Every bylaw named in the booklets of קובץ התקנות (1949–2026) was compared with the
-  list and with the site. 123 are in `data/missing/municipal-new.json` and `municipal_gazette.py` makes their pages, numbered
+  list and with the site. 120 are in `data/missing/municipal-new.json` and `municipal_gazette.py` makes their pages, numbered
   <booklet>-<page>; once the ministry lists one, the script says so and leaves it out: delete the old page. Four more, of Elkana,
   were typed from the council's site (`municipal-texts/3560-*.md`): bylaws of Judea and Samaria are not printed in the booklets.
   `data/missing/bylaws-gaps.json` names 670 older ones that are not on the site. No repeal was found for them, but

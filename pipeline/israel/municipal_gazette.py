@@ -207,6 +207,9 @@ def main() -> int:
 _OLD = re.compile(r'חוק עזר ל[^()\n]{2,40}\([^()\n]{3,110}\)(?: ?\([^()\n]{3,60}\))?, ?ה?תש[א-ת"״]{2,5}[-–](?:19|20)\d\d')
 
 
+NOW_LISTED = {"15065"}  # had a page from its booklet until the ministry listed it
+
+
 def replaced() -> None:
     """A page of a bylaw that a newer one on the site says it ends gets a link to the newer one. The page is not marked
     repealed: that is written only where the ministry's list says so."""
@@ -215,7 +218,8 @@ def replaced() -> None:
     whole = lambda title: (spell(title), re.findall(r"\d{4}", title)[-1:])  # noqa: E731
     known = {(key(t)[0], *map(str, whole(re.search(r'^title: "(.*)"$', t, re.M)[1]))): p for p, t in pages.items() if key(t)[1]}
     for path, text in sorted(pages.items()):
-        if "generated_by: pipeline/israel/municipal_gazette.py" not in text[:3000] or not key(text)[1]:
+        ours = "generated_by: pipeline/israel/municipal_gazette.py" in text[:3000] or path.stem in NOW_LISTED
+        if not ours or not key(text)[1]:
             continue
         title = re.search(r"^# (.*)$", text, re.M)[1]
         for line in text.split("\n"):

@@ -8,12 +8,16 @@ slug: /
 ---
 
 import CollectionIndex from '@site/src/components/CollectionIndex';
+import GroupIndex from '@site/src/components/GroupIndex';
+import groups from '@site/src/generated/israel/groups.json';
 
 חוק נחקק בכנסת. תקנות, צווים וכללים נקבעים בידי שר או רשות אחרת שהחוק הסמיך, ומפרטים איך החוק פועל. בראש כל דף כתוב מכוח איזה חוק הם נקבעו, ובדף של כל חוק מופיעות התקנות שלפיו.
 
 **זהו אינו נוסח רשמי, והתוקף לא אומת.** הנוסח המחייב הוא זה שפורסם ברשומות. למטה מוסבר [מאיפה הטקסט ומה נבדק](#מאיפה-הטקסט-ומה-נבדק).
 
 <CollectionIndex />
+
+<GroupIndex groups={groups['regulations']} />
 
 ## מאיפה הטקסט ומה נבדק
 
@@ -33,7 +37,7 @@ import CollectionIndex from '@site/src/components/CollectionIndex';
 ## מה חסר ומה לא נבדק
 
 - **תוקף:** לא מצאנו מרשם שמציין אילו תקנות בתוקף היום. תקנות שלפי מרשם הכנסת בוטלו מסומנות **בוטל**, ותקנות שלפי הטקסט שלהן תוקפן הסתיים מסומנות **פקע**.
-- **תקנות שאינן כאן:** האוסף אינו כולל את כל חקיקת המשנה. אם תקנה חסרה, אין להסיק שהיא אינה קיימת. אפשר לחפש אותה [ברשומות](https://www.gov.il/he/departments/dynamiccollectors/gazette-official?skip=0) או לשאול את המשרד שהתקין אותה.
+- **תקנות שאינן כאן:** האוסף אינו כולל את כל חקיקת המשנה. אם תקנה חסרה, אין להסיק שהיא אינה קיימת. אפשר לחפש אותה [ברשומות](https://www.gov.il/he/departments/dynamiccollectors/gazette-official?skip=0&FolderType=3) או לשאול את המשרד שהתקין אותה.
 - **טפסים שהושמטו:** בחלק מהתקנות הטופס שבתוספת אינו מופיע. ליד רוב ההערות האלה יש קישור לחוברת המקורית.
 
 מצאתם טעות או נוסח חסר? כתבו לנו: [contact@justsocial.io](mailto:contact@justsocial.io).

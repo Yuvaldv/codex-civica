@@ -8,10 +8,14 @@ slug: /
 ---
 
 import CollectionIndex from '@site/src/components/CollectionIndex';
+import GroupIndex from '@site/src/components/GroupIndex';
+import groups from '@site/src/generated/israel/groups.json';
 
 אמנות והסכמים שמדינת ישראל חתמה עליהם עם מדינות אחרות ועם ארגונים בינלאומיים, למשל בנושאי מס, הסגרה, סחר, תעופה, ביטול אשרות וזכויות אדם.
 
 <CollectionIndex />
+
+<GroupIndex groups={groups['treaties']} />
 
 ## מאיפה הטקסט ומה נבדק
 

@@ -13,7 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
 from common.law_markdown import render_body  # noqa: E402
 from common.law_model import Source  # noqa: E402
-from israel import municipal  # noqa: E402
+from israel import gazette, municipal  # noqa: E402
 from israel.docx_bylaw import W, mend, parse, verify  # noqa: E402
 from israel.openlaw_parser import Unsupported  # noqa: E402
 
@@ -135,6 +135,17 @@ class Mend(unittest.TestCase):
         self.assertEqual(mend("סעיפים 22 ו23- לחוק"), "סעיפים 22 ו-23 לחוק")
         for right in ("(א) סעיף (1)", "א) ראשון ב) שני (כולל)", "בין 14-18 שנה", 'תשכ"ד-1964'):
             self.assertEqual(mend(right), right)
+
+
+class Citations(unittest.TestCase):
+    def test_only_a_known_booklet_of_that_year_is_linked(self):
+        body = '## פרסומים ותיקונים\n\n- פורסם: ק"ת 2946, תשל"ג (21.12.1972), עמ\' 484\n- תיקון: ק"ת 2946, תש"ס (1.1.2000), עמ\' 4'
+        first, second = gazette.link_citations(body, "פרסומים ותיקונים").split("\n")[2:]
+        self.assertRegex(first, r"^- פורסם: \[ק\"ת 2946, .* 484\]\(https://free-justice\.openapi\.gov\.il/\S+\)$")
+        self.assertNotIn("](", second)
+
+    def test_text_of_the_bylaw_is_left_alone(self):
+        self.assertNotIn("](", gazette.link_citations('- כאמור בק"ת 2946, תשל"ג (21.12.1972)', "פרסומים ותיקונים"))
 
 
 class Same(unittest.TestCase):

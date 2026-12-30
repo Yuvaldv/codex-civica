@@ -5,7 +5,7 @@
 const fs = require('fs');
 const path = require('path');
 const {futureStart} = require('../future-notes');
-const {year, isoDay, shorten, headingName} = require('../describe');
+const {year, isoDay, shorten, headingName, summary} = require('../describe');
 
 // Category slug -> Hebrew label
 const CATEGORY_HE = {
@@ -80,6 +80,14 @@ function starts({in_force_from: from, in_force_partly: partly}) {
   return from ? {from: isoDay(from), partly: Boolean(partly)} : null;
 }
 
+// The words under the title in search results.
+const about = (name, content, kind) => summary(name, content, {
+  kind, among: 'בהם', end: 'לקריאה חינם.',
+  count: n => `${n} סעיפים`,
+  skip: /^(?:הגדרות|הגדרה|פרשנות|השם|שם|תחילה|תחולה|תוקף|ביטול|פרסום|ביצוע|ביצוע ותקנות|דין המדינה|שמירת דינים|מטרה|תחילה ותחולה|בוטל|\(?בוטל\)?|\(נמחק\))$/,
+});
+const VERSION = {consolidated: 'נוסח משולב', as_enacted: 'הנוסח המקורי'};
+
 // No register says which regulations are in force, so `status` is never set here.
 function describeRegulation(frontMatter, content) {
   const name = headingName(frontMatter, content);
@@ -97,12 +105,13 @@ function describeRegulation(frontMatter, content) {
       : frontMatter.expired
         ? {kind: 'expired', label: 'פקע', on: frontMatter.expired_on ? isoDay(frontMatter.expired_on) : null, note: null}
         : null,
-    description: shorten(frontMatter.description),
+    description: frontMatter.text_version === 'consolidated'
+      ? about(name, content, `נוסח משולב${CATEGORY_HE[frontMatter.category] ? ` בנושא ${CATEGORY_HE[frontMatter.category]}` : ''}`) : shorten(frontMatter.description),
   };
 }
 
 // The ministry marks repealed bylaws; nothing says the others are in force.
-function describeBylaw(frontMatter) {
+function describeBylaw(frontMatter, content) {
   const inName = frontMatter.title.match(/(\d{4})$/);
   const {title: name, authority, authority_type: authorityType, district, subject: category} = frontMatter;
   return {
@@ -112,7 +121,7 @@ function describeBylaw(frontMatter) {
     category, authority, authorityType, district,
     temporary: Boolean(frontMatter.temporary),
     ended: frontMatter.repealed ? {kind: 'repealed', label: 'בוטל', on: null, note: frontMatter.repealed_note ?? null} : null,
-    description: frontMatter.missing_text ? frontMatter.description : shorten(`${name}: ${frontMatter.text_version === 'as_enacted' ? 'הנוסח המקורי' : 'נוסח משולב'} של חוק העזר של ${authority} בנושא ${category}, לקריאה חינם ב-Codex Civica.`),
+    description: frontMatter.missing_text ? frontMatter.description : about(name, content, `${VERSION[frontMatter.text_version] ?? 'נוסח משולב'} של חוק עזר של ${authority} בנושא ${category}`),
   };
 }
 
@@ -134,7 +143,7 @@ function describeExtensionOrder({title: name, year: signed, subjects, repealed, 
 const hebrewDay = value => value && new Date(value).toLocaleDateString('he-IL', {timeZone: 'UTC'});
 
 // The dates, the subject and the party are those of the ministry's index, where it has them.
-function describeTreaty({title: name, year, number, subject, party, signed, in_force: inForce, recognised, missing_text: missing, description}) {
+function describeTreaty({title: name, year, number, subject, party, signed, in_force: inForce, recognised, missing_text: missing, description}, content) {
   return {
     name,
     type: 'treaty',
@@ -147,7 +156,7 @@ function describeTreaty({title: name, year, number, subject, party, signed, in_f
     category: subject || null,
     signedDay: hebrewDay(signed) || null,
     inForceDay: hebrewDay(inForce) || null,
-    description: missing ? description : shorten(`${name}: הנוסח העברי המלא של האמנה, לקריאה חינם ב-Codex Civica.`),
+    description: missing ? description : about(name, content, `הנוסח העברי של האמנה${party ? ` עם ${party}` : ''}${subject ? ` בנושא ${subject}` : ''}${signed ? `, נחתמה ב-${hebrewDay(signed)}` : ''}`),
   };
 }
 
@@ -165,7 +174,8 @@ function describeLaw(frontMatter, content) {
       : null,
     status: frontMatter.law_validity || null,
     force: {'תקף': 'in', 'בטל': 'out', 'פקע': 'out'}[frontMatter.law_validity] ?? null,
-    description: frontMatter.description,
+    description: VERSION[frontMatter.text_version]
+      ? about(headingName(frontMatter, content), content, VERSION[frontMatter.text_version]) : frontMatter.description,
   };
 }
 
@@ -179,6 +189,36 @@ function gazetteUrl({gazette_booklet: booklet, publication_date: published}) {
   const [listed, file] = json('data/gazette/booklets.json')[3]?.[booklet] ?? []; // pipeline/israel/gazette.py
   if (Math.abs(listed - year) <= 1) return GAZETTE_FILES + file;
   return `${GAZETTE}&FolderType=3&BookletNum=${booklet}&PublishDate_from=${year - 1}-01-01&PublishDate_to=${year + 1}-12-31`;
+}
+
+/** The official files that a page names at its foot, each with its kind; for a text with booklets, the first one it cites. */
+function filesOf({source_url: url, source_files: urls, source_name: name, missing_text: missing}, own, content = '', booklet) {
+  if (missing) return {files: [], hasFiles: false}; // such a page has its own list of files
+  // Only the list of publications: a file that is linked inside the text is that of another law.
+  const list = content.slice(Math.max(content.lastIndexOf('\n## פרסומים ותיקונים'), content.lastIndexOf('\n## מקורות רשמיים'), 0));
+  const cited = list.match(/^( *)- (?!<small>)([^[\n]{0,40})\[((?:\\.|[^\]\\\n])*)\]\((https:\/\/(?:free-justice\.openapi|fs\.knesset)\.gov\.il\/[^)\s]+)\)/m);
+  const what = cited && (cited[1] || /תיק|תיו|תוק|ת["”]ט/.test(cited[2]) ? 'פרסום של תיקון'
+    : /פורסם|אומץ/.test(cited[2]) || !cited[2] && list.startsWith('\n## מקורות') ? 'הפרסום המקורי' : 'הפרסום ברשומות');
+  const kind = file => (/\.docx?$/i.test(file) ? 'doc' : 'pdf');
+  const named = (file, label) => ({url: file, kind: kind(file), label: `${label} (${kind(file) === 'doc' ? 'Word' : 'PDF'})`});
+  const files = own ? (urls ?? [url]).map((file, i, {length}) => named(file, length > 1 ? `חלק ${i + 1} מתוך ${length}` : `הקובץ מאתר ${name.split(',')[0]}`))
+    : booklet?.url.startsWith(GAZETTE_FILES) ? [named(booklet.url, `חוברת ${booklet.number} של קובץ התקנות, הפרסום המקורי`)]
+      : cited && (list.startsWith('\n## ') || /פורסם|תיקו/.test(cited[2])) ? [named(cited[4], `${what}: ${cited[3].replace(/\\/g, '')}`)] : [];
+  // The ministry's own file is a Word file that opens only from its list of the subject.
+  if (/^https:\/\/mabat-pnim\.moin\.gov\.il\/results\//.test(url)) {
+    files.push({url, kind: 'doc', label: 'הקובץ של משרד הפנים (Word), ברשימת הקבצים של הנושא באתר המשרד'});
+  }
+  if (files.length > 0) return {files, hasFiles: true, hasOriginal: true};
+  // No booklet to open: any other file or search that the list of publications names, and where the text itself was taken from.
+  const [, label, link] = (list.startsWith('\n## ') && list.match(/^ *- (?!<small>)[^[\n]{0,40}\[((?:\\.|[^\]\\\n])*)\]\((https?:\/\/[^\s)]*(?:\([^\s)]*\)[^\s)]*)*)\)/m)) || [];
+  if (link) {
+    const plain = label.replace(/\\/g, '');
+    files.push(link.startsWith(GAZETTE) ? {url: link, kind: 'web', label: `חיפוש החוברת ברשומות: ${plain}`}
+      : /\.(?:pdf|docx?)(?:$|\?)/i.test(link) ? named(link, plain) : {url: link, kind: 'web', label: plain});
+  }
+  files.push({url, kind: 'web', label: `הנוסח ב${name.replace(', ויקיטקסט', ' (ויקיטקסט)')}, לא רשמי`});
+  const hasOriginal = files.some(file => file.kind !== 'web');
+  return {files, hasFiles: true, hasOriginal, sourceOnly: !hasOriginal};
 }
 
 const OMITTED = /\((?!נוסח |חלק)[א-ת]+(?: [א-ת]+)?(?: -)? הושמט[הו]?\)/;
@@ -260,10 +300,14 @@ module.exports = {
   laws: {describe: describeLaw, page: lawPage, futureSections},
   regulations: {
     describe: describeRegulation,
+    // What tells apart the titles of two texts of the same name; see scripts/titles.js.
+    apart: [({law}) => law.year, ({data}) => data.gazette_booklet && `קובץ התקנות ${data.gazette_booklet}`, ({id}) => `מסמך ${id}`],
+    apartFromLaw: 'אוסף התקנות',
     sort: (a, b) => a.name.localeCompare(b.name, 'he'),
     editText: linkForms,
     takeRemarks,
-    values: (data, id) => ({
+    values: (data, id, content) => ({
+      ...filesOf(data, Boolean(data.warning), content, data.gazette_booklet && {number: data.gazette_booklet, url: gazetteUrl(data)}),
       ...compared(id),
       warning: data.warning ?? null, warningNote: data.warning_note ?? null,
       booklet: data.gazette_booklet ?? null, gazetteUrl: gazetteUrl(data),
@@ -271,18 +315,25 @@ module.exports = {
   },
   municipal: {
     describe: describeBylaw,
+    apart: [({law}) => law.authority, ({law}) => law.year, ({id}) => `מסמך ${id}`],
     sort: (a, b) => a.name.localeCompare(b.name, 'he'),
     takeRemarks,
-    values: data => ({
-      authorityQuery: encodeURIComponent(data.authority ?? ''),
+    values: (data, id, content) => ({
+      ...filesOf(data, Boolean(data.text_version), content),
       asEnacted: data.text_version === 'as_enacted', fromMinistry: !data.text_version, fromCouncil: data.text_version === 'council', later: Boolean(data.changed_later), replacedBy: Boolean(data.replaced_by),
     }),
   },
   'extension-orders': {
+    apart: [({law}) => law.year, ({id}) => `מסמך ${id}`],
+    values: data => filesOf(data, true),
     describe: describeExtensionOrder,
     sort: (a, b) => (b.year ?? 0) - (a.year ?? 0) || a.name.localeCompare(b.name, 'he'),
   },
   treaties: {
+    apart: [({law}) => law.year, ({law}) => law.signedDay, ({law}) => law.number && `כתב אמנה ${law.number}`, ({id}) => `מסמך ${id}`],
+    // The ministry lists these files twice. Search engines are led to one of the two pages.
+    sameAs: Object.fromEntries([[31, 18], [207, 204], [47, 46], [24, 23]].map(pair => pair.map(n => `translation-of-international-treaties-db${n}`))),
+    values: data => filesOf(data, true),
     describe: describeTreaty,
     sort: (a, b) => (b.number ?? 0) - (a.number ?? 0) || byName(a, b),
   },

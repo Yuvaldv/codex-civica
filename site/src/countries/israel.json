@@ -41,6 +41,10 @@
       "path": "regulations/israel",
       "mould": true,
       "indexLabel": "תקנות, צווים וכללים",
+      "groups": {
+        "each": [{"by": "category", "slug": "subject", "min": 1, "label": "תקנות לפי נושא", "title": "תקנות, צווים וכללים: {group}", "within": "law"}]
+      },
+      "unchecked": "לא נבדק אילו מהם בתוקף היום.",
       "title": "תקנות", "one": "תקנה אחת", "many": "תקנות", "inText": "בתוך התקנות",
       "menu": {
         "by": {"category": "נושא", "year": "שנה"},
@@ -58,6 +62,11 @@
       "path": "extension-orders/israel",
       "mould": true,
       "indexLabel": "צווי הרחבה",
+      "groups": {
+        "each": [{"by": "category", "slug": "subject", "min": 5, "label": "צווי הרחבה לפי נושא", "title": "צווי הרחבה: {group}"}],
+        "rest": {"slug": "subject/more", "title": "צווי הרחבה בנושאים נוספים"}
+      },
+      "unchecked": "לא נבדק אילו מהם בתוקף היום.",
       "title": "צווי הרחבה", "one": "צו הרחבה אחד", "many": "צווי הרחבה", "inText": "בתוך צווי ההרחבה",
       "menu": {
         "by": {"category": "נושא", "year": "שנה"},
@@ -75,6 +84,14 @@
       "path": "treaties/israel",
       "mould": true,
       "indexLabel": "אמנות בינלאומיות",
+      "groups": {
+        "each": [
+          {"by": "party", "slug": "party", "min": 5, "label": "אמנות לפי מדינה או ארגון", "title": "אמנות והסכמים של ישראל: {group}", "within": "category"},
+          {"by": "category", "slug": "subject", "min": 5, "label": "אמנות לפי נושא", "title": "אמנות בינלאומיות בנושא {group}"}
+        ],
+        "rest": {"slug": "subject/more", "title": "אמנות בינלאומיות נוספות"}
+      },
+      "unchecked": "לא נבדק אילו מהן בתוקף היום.",
       "title": "אמנות בינלאומיות", "one": "אמנה אחת", "many": "אמנות", "inText": "בתוך האמנות",
       "menu": {
         "by": {"party": "מדינה או ארגון", "category": "נושא", "year": "שנת חתימה"},
@@ -94,6 +111,10 @@
       "path": "municipal/israel",
       "mould": true,
       "indexLabel": "חוקי עזר עירוניים",
+      "groups": {
+        "each": [{"by": "authority", "slug": "authority", "min": 1, "label": "חוקי עזר לפי רשות מקומית", "title": "חוקי עזר של {group}", "within": "category", "near": "district", "about": ["authorityType"]}]
+      },
+      "unchecked": "לא נבדק אילו מהם בתוקף היום.",
       "title": "מוניציפלי", "one": "חוק עזר אחד", "many": "חוקי עזר", "inText": "בתוך חוקי העזר",
       "menu": {
         "by": {"authority": "רשות מקומית", "category": "נושא", "year": "שנה", "district": "מחוז"},

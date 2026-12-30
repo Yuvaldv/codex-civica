@@ -1,0 +1,49 @@
+/* Leaves the corner of the accessibility button free. */
+.notice {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  left: 80px;
+  z-index: 290;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+  max-width: 30rem;
+  min-height: 48px;
+  margin-inline: auto;
+  padding: 0.5rem 0.9rem;
+  border: 1px solid var(--brand-gold);
+  border-radius: 10px;
+  background: var(--brand-navy);
+  color: #fff;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.3);
+}
+
+.notice p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.notice button {
+  flex: none;
+  padding: 0.4rem 1rem;
+  border: 0;
+  border-radius: 6px;
+  background: var(--brand-gold);
+  color: var(--brand-navy);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.notice button:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+
+@media print {
+  .notice {
+    display: none;
+  }
+}

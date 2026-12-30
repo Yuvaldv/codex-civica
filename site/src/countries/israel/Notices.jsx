@@ -1,4 +1,5 @@
 import React from 'react';
+import {If, mark} from '../../components/mould';
 import ISRAEL from '../israel.json';
 import {formatDay} from '../../words';
 import styles from '../../theme/DocItem/Content/styles.module.css';
@@ -8,14 +9,25 @@ import styles from '../../theme/DocItem/Content/styles.module.css';
 // The search of the official gazette, on the site of the Ministry of Justice.
 const GAZETTE = 'https://www.gov.il/he/departments/dynamiccollectors/gazette-official?skip=0';
 
-// search: words of the tables of contents of the booklets of ספר החוקים.
+// search: words of the tables of contents of the booklets of ספר החוקים. Without them there is no link: the search
+// form alone would open empty.
 const Official = ({search, children}) => (
   <p>
     זהו אינו נוסח רשמי. הנוסח המחייב הוא זה שפורסם{' '}
-    <a href={search ? `${GAZETTE}&FolderType=1&DocSummary=${encodeURIComponent(search)}` : GAZETTE} target="_blank" rel="noopener noreferrer">
-      {search ? 'ברשומות (החוברות של חוק זה)' : 'ברשומות'}
-    </a>.{children}
+    {search
+      ? <a href={`${GAZETTE}&FolderType=1&DocSummary=${encodeURIComponent(search)}`} target="_blank" rel="noopener noreferrer">ברשומות (החוברות של חוק זה)</a>
+      : 'ברשומות'}.{children}
   </p>
+);
+
+const Files = ({title = 'הקובץ המקורי', children}) => <div className={`original-files ${styles.originalFiles}`} dir="rtl"><strong>{title}</strong>{children}</div>;
+const File = ({url, kind, children}) => <a className={`file-${kind}`} href={url} target="_blank" rel="noopener noreferrer">{children}</a>;
+
+/** The official files, on a page that is filled from a mould: `files` in site/scripts/countries/israel.js. */
+export const OriginalFiles = () => (
+  <If name="hasFiles">
+    <Files title={<><If name="sourceOnly">מקור הנוסח</If><If name="hasOriginal">הקובץ המקורי</If></>}>{'@@each files@@'}<File url={mark('item.url')} kind={mark('item.kind')}>{mark('item.label')}</File>{'@@end files@@'}</Files>
+  </If>
 );
 
 // On a page that holds the text as published, without later amendments.
@@ -119,13 +131,14 @@ export function OriginalBylawWarning({day, later}) {
 
 export function OriginalTextAttribution({frontMatter}) {
   if (frontMatter.text_version !== 'as_enacted') return null;
-  return (
+  return <>
+    <Files><File url={frontMatter.source_url} kind="pdf">{frontMatter.title} (PDF)</File></Files>
     <FileAttribution sourceUrl={frontMatter.source_url} sourceName={gazetteOf(frontMatter) === 'בעתון הרשמי' ? 'העתון הרשמי, מאתר הכנסת' : 'ספר החוקים, מאתר הכנסת'}>
       {frontMatter.scanned && ' הטקסט זוהה אוטומטית מתוך סריקה והושווה לה, וייתכן שנותרו בו טעויות.'}{' '}
       כל הפרסומים והליכי החקיקה:{' '}
       <a href={`https://main.knesset.gov.il/apps/legislation/main/laws/${frontMatter.law_id}`} target="_blank" rel="noopener noreferrer">דף החוק באתר הכנסת</a>.
     </FileAttribution>
-  );
+  </>;
 }
 
 // Consolidated Israeli pages: credit the source (CC BY-SA requires it) and name any

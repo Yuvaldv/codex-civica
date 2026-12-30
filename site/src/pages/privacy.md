@@ -5,7 +5,7 @@ description: Privacy policy for Codex Civica.
 
 # Privacy Policy
 
-_Last updated: 2026-12-29_
+_Last updated: 2026-12-30_
 
 ## Overview
 
@@ -13,7 +13,7 @@ Codex Civica is a static site: it publishes legislative reference content and do
 
 ## Information we collect
 
-We do not operate our own tracking, analytics, or advertising scripts on this site, and we do not set first-party cookies. We do not collect names, email addresses, or other personal data through the site itself.
+We do not operate our own tracking, analytics, or advertising scripts on this site, and we do not set first-party cookies. That you have closed the notice about this is remembered in your browser's local storage. We do not collect names, email addresses, or other personal data through the site itself.
 
 ## Search
 

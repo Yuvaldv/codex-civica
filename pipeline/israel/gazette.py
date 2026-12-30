@@ -50,6 +50,29 @@ def booklet_url(volume: str, number: str) -> str | None:
     return address(series, int(number), year - 3761, year - 3760)
 
 
+# חש"ם 113, תשמ"ב (4.2.1982), עמ' 12
+CITED = re.compile(r"""(?P<series>חש["״”]?[םמ]|ק["״”]ת|י["״”]פ)[ ](?P<number>\d+),?[ ]*(?:ה?תש[^\s,(]*)?[ ]*[)(]\d{1,2}[./]\d{1,2}[./](?P<year>\d{4}|\d\d)[)(]
+                       (?:[ ]?,?[ ]?עמ['׳][ ]\d+)?""", re.X)
+_LISTS = re.compile(r"\s*- (?:\*\*)?(?:פורסם|אומץ|תוק[נן]|תיקו[ןנ]|ת[\"״”]ט)")
+
+
+def link_citations(body: str, heading: str) -> str:
+    """The booklets that a bylaw names in its list of publications -> links to their PDF, where the gazette's index has them."""
+    def link(m: re.Match) -> str:
+        year = int(m["year"])
+        year += 0 if year > 99 else 1900 if year > 40 else 2000
+        series = {"ח": "4", "ק": "3", "י": "2"}[m["series"][0]]
+        listed, document = booklets().get(series, {}).get(m["number"], (0, ""))
+        return f"[{m[0]}]({FILES}{document})" if abs(listed - year) <= 1 else m[0]
+
+    out, inside = [], False
+    for line in body.split("\n"):
+        if line.startswith("#"):
+            inside = line == f"## {heading}"
+        out.append(CITED.sub(link, line) if (inside or _LISTS.match(line)) and "](" not in line else line)
+    return "\n".join(out)
+
+
 def main() -> None:
     changed = direct = searches = 0
     for folder in ("laws", "regulations", "data/laws", "data/regulations"):

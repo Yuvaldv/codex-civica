@@ -8,10 +8,14 @@ slug: /
 ---
 
 import CollectionIndex from '@site/src/components/CollectionIndex';
+import GroupIndex from '@site/src/components/GroupIndex';
+import groups from '@site/src/generated/israel/groups.json';
 
 חוק עזר הוא חוק מקומי: עירייה או מועצה קובעת אותו, והוא חל רק בתחומה. כך נקבעים למשל כללי חניה, שילוט, רוכלות, החזקת בעלי חיים, והיטלי ביוב וסלילת רחובות.
 
 <CollectionIndex />
+
+<GroupIndex groups={groups['municipal']} />
 
 ## מאיפה הטקסט ומה נבדק
 
@@ -25,8 +29,8 @@ import CollectionIndex from '@site/src/components/CollectionIndex';
 
 ## מה חסר
 
-- **נוסח חסר:** ארבעה חוקי עזר רשומים במאגר, אבל צורף להם קובץ של רשות אחרת: [אלקנה (רוכלים)](/municipal/israel/13000), [בית אריה (אספקת מים)](/municipal/israel/13217), [רעננה (תפיסת רכב)](/municipal/israel/14047) ו[דימונה (סלילת רחובות)](/municipal/israel/15256). בדף של כל אחד כתוב איזה קובץ צורף בטעות ומה אפשר לעשות.
+- **נוסח חסר:** שני חוקי עזר רשומים במאגר, אבל צורף להם קובץ של רשות אחרת: [אלקנה (רוכלים)](/municipal/israel/13000) ו[בית אריה (אספקת מים)](/municipal/israel/13217). בדף של כל אחד כתוב איזה קובץ צורף בטעות ומה אפשר לעשות.
 - **חוקי עזר ישנים:** בחוברות רשומות נזכרים כמה מאות חוקי עזר מלפני 1996 שאינם כאן. לא נבדק אם הם עדיין בתוקף, וייתכן שרבים מהם בוטלו או הוחלפו.
-- **לא מצאתם חוק עזר?** בקשו אותו מהרשות המקומית, או חפשו אותו [ברשומות](https://www.gov.il/he/departments/dynamiccollectors/gazette-official?skip=0).
+- **לא מצאתם חוק עזר?** בקשו אותו מהרשות המקומית, או חפשו אותו [ברשומות](https://www.gov.il/he/departments/dynamiccollectors/gazette-official?skip=0&FolderType=4).
 
 מצאתם טעות או נוסח חסר? כתבו לנו: [contact@justsocial.io](mailto:contact@justsocial.io).

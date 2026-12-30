@@ -7,6 +7,8 @@ import COUNTRIES from './src/countries';
 import crossLinks from './scripts/remark-cross-links';
 import textPages, {pagesOf} from './scripts/text-pages';
 import {EARLY as a11yEarly} from './src/a11ySettings';
+import groupPages from './scripts/group-pages';
+import siteMap from './scripts/site-map';
 import singleH1 from './scripts/remark-single-h1';
 import {remarkFutureNotes} from './scripts/future-notes';
 
@@ -30,10 +32,13 @@ function textAt(url: string): string {
   return file && fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';
 }
 
+const isCopy = (url: string) => COLLECTIONS.some(({path: route, about}) => url.includes(`/${route}/`) && about.sameAs?.[url.split('/').pop()!]);
 const isMissing = (url: string) => /^missing_text: true$/m.test(textAt(url).split('\n---', 1)[0]);
 
 function textDate(url: string): string | null {
-  return textAt(url).match(/^source_revised_at: "(\d{4}-\d\d-\d\d)/m)?.[1] ?? null;
+  const day = textAt(url).match(/^source_revised_at: "(\d{4}-\d\d-\d\d)/m)?.[1] ?? null;
+  // The ministry's list has slips such as 1967. Google calls a day before 1970 invalid, and no list is as old as 1990.
+  return day && day > '1990' && day <= new Date().toISOString().slice(0, 10) ? day : null;
 }
 
 // By default the minifier writes every Hebrew letter as \u05d0: six bytes in place of two,
@@ -48,6 +53,17 @@ function hebrewAsText() {
         format.ascii_only = false;
       }
       return {};
+    },
+  };
+}
+
+// Puts src/components/PageDefaults.jsx in place of a part of Docusaurus that has no setting.
+function pageDefaults() {
+  return {
+    name: 'page-defaults',
+    configureWebpack(_config: any, _isServer: boolean, {currentBundler}: any) {
+      return {plugins: [new currentBundler.instance.NormalModuleReplacementPlugin(
+        /^\.\/SiteMetadataDefaults$/, path.join(__dirname, 'src/components/PageDefaults.jsx'))]};
     },
   };
 }
@@ -73,11 +89,6 @@ const config: Config = {
 
   url: 'https://codexcivica.org',
   baseUrl: '/',
-
-  // Until Israel is complete, search engines are told not to list any page, and there is no sitemap.
-  // To open the site to them: remove this line, and add the sitemap to static/robots.txt again:
-  // Sitemap: <address of the site>/sitemap.xml
-  noIndex: true,
 
   organizationName: 'Yuvaldv',
   projectName: 'codex-civica',
@@ -130,7 +141,7 @@ const config: Config = {
             (await defaultCreateSitemapItems(params))
               .filter(item => !isUnlisted(item.url))
               .flatMap(item => pagesOf(item.url)?.map((url: string) => ({...item, url})) ?? [item])
-              .filter(item => !isMissing(item.url)) // only says that the text is missing
+              .filter(item => !isMissing(item.url) && !isCopy(item.url)) // only says that the text is missing, or the same as another page
               .map(item => ({...item, lastmod: textDate(item.url)})),
         },
         theme: {
@@ -144,7 +155,10 @@ const config: Config = {
     ...COLLECTIONS.slice(1).map(collection =>
       ['@docusaurus/plugin-content-docs', {id: `${collection.country.key}-${collection.name}`, ...docsOf(collection)}] as [string, any]),
     hebrewAsText,
+    pageDefaults,
     textPages,
+    siteMap,
+    groupPages,
     [
       '@docusaurus/plugin-client-redirects',
       {
@@ -165,7 +179,7 @@ const config: Config = {
   headTags: [{tagName: 'script', attributes: {}, innerHTML: a11yEarly}],
 
   themeConfig: {
-    image: 'img/social-card.jpg',
+    image: 'img/preview.jpg',
     colorMode: {
       respectPrefersColorScheme: true,
     },
@@ -199,6 +213,7 @@ const config: Config = {
             {label: 'Terms & Conditions', to: '/terms'},
             {label: 'Privacy Policy', to: '/privacy'},
             {label: 'Accessibility', to: '/accessibility'},
+            {label: 'Site map', to: '/site-map'},
           ],
         },
       ],

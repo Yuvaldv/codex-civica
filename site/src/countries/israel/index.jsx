@@ -4,7 +4,7 @@ import {EndedBadge, EndedNotice, LawBadge, MissingBadge, NotYetBadge} from '../.
 import {Bubble, Bubbles} from '../../components/LawPage';
 import {If, mark} from '../../components/mould';
 import {CrossCheck, CrossCheckBubble, RegulationBubble, RegulationRemarks, SourceRemarks} from './CrossCheck';
-import {ConsolidatedAttribution, FileAttribution, CouncilBylaw, MinistryAttribution, NewerBylaw, OriginalBylawWarning, OriginalTextAttribution, OriginalTextWarning, OriginalWarning, PendingAmendments, WikisourceAttribution} from './Notices';
+import {ConsolidatedAttribution, FileAttribution, CouncilBylaw, MinistryAttribution, NewerBylaw, OriginalBylawWarning, OriginalFiles, OriginalTextAttribution, OriginalTextWarning, OriginalWarning, PendingAmendments, WikisourceAttribution} from './Notices';
 import {BylawOf, EnabledBy, ExtensionOrder, Recognised, RegulationsOfLaw, Treaty} from './Regulations';
 
 // What stands around the text on the pages of Israel; see ../pages.jsx.
@@ -56,7 +56,7 @@ export default {
         {'@@piece notYet@@'}<NotYetBadge from="9999-12-31" />{'@@end notYet@@'}
       </>
     ),
-    Bottom: () => <><If name="found"><If name="consolidated"><RegulationRemarks /></If></If><If name="warning"><FileAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} /></If>
+    Bottom: () => <><OriginalFiles /><If name="found"><If name="consolidated"><RegulationRemarks /></If></If><If name="warning"><FileAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} /></If>
       <If name="consolidated"><WikisourceAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')}
       revision={mark('revision')} revised={mark('updatedOn')}>
       <If name="booklet">
@@ -78,7 +78,7 @@ export default {
           <If name="asEnacted"><Bubble>נוסח מקורי</Bubble></If>
         </Bubbles>
         <If name="repealed"><EndedNotice kind="repealed" text="לפי הרשימה של משרד הפנים, חוק העזר הזה בוטל." note={mark('endedNote')} /></If>
-        <BylawOf authority={mark('authority')} authorityQuery={mark('authorityQuery')} authorityType={mark('authorityType')} district={mark('district')}
+        <BylawOf authority={mark('authority')} home={mark('homePath')} authorityType={mark('authorityType')} district={mark('district')}
           asOf={<If name="fromMinistry"> עודכן במאגר משרד הפנים ביום {mark('updatedOn')}.</If>}
           unchecked={<If name="unchecked"> לא נבדק אם הוא בתוקף היום.</If>} />
         <If name="fromCouncil"><CouncilBylaw sourceUrl={mark('sourceUrl')} /></If>
@@ -86,9 +86,9 @@ export default {
         <If name="asEnacted"><OriginalBylawWarning later={<If name="later"> נמצאו פרסומים מאוחרים יותר, והקישורים אליהם נמצאים בתחתית הדף.</If>} day={mark('updatedOn')} /></If>
       </>
     ),
-    Bottom: () => <If name="found"><If name="asEnacted"><FileAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} /></If><If name="fromCouncil"><FileAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} /></If><If name="fromMinistry"><SourceRemarks>
+    Bottom: () => <><OriginalFiles /><If name="found"><If name="asEnacted"><FileAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} /></If><If name="fromCouncil"><FileAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} /></If><If name="fromMinistry"><SourceRemarks>
       הנוסח נלקח מהקובץ של משרד הפנים, ולא השווינו אותו לפרסום ברשומות. ייתכן שיש בו טעויות או תיקונים חסרים.
-    </SourceRemarks><MinistryAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} /></If></If>,
+    </SourceRemarks><MinistryAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} /></If></If></>,
   },
   'extension-orders': {
     Top: () => (
@@ -105,7 +105,7 @@ export default {
         <If name="recognised"><Recognised sourceUrl={mark('sourceUrl')} /></If>
       </>
     ),
-    Bottom: () => <If name="found"><FileAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} /></If>,
+    Bottom: () => <If name="found"><OriginalFiles /><FileAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} /></If>,
   },
   treaties: {
     Top: () => (
@@ -127,7 +127,7 @@ export default {
       </>
     ),
     Bottom: () => (
-      <If name="found"><FileAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')}>
+      <If name="found"><OriginalFiles /><FileAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')}>
         {' '}הנוסח בשפות האחרות, אם פורסם, נמצא בקובץ.
       </FileAttribution></If>
     ),

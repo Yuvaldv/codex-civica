@@ -26,11 +26,11 @@ export function RegulationsOfLaw({regulations}) {
 }
 
 // On a municipal bylaw: whose it is, and the way to that town's other bylaws.
-export function BylawOf({authority, authorityQuery, authorityType, district, asOf, unchecked}) {
+export function BylawOf({authority, home, authorityType, district, asOf, unchecked}) {
   return (
     <div className={styles.enabledBy} role="note" dir="rtl">
       <strong>חוק עזר</strong> של {authority} ({authorityType}, מחוז {district}).{' '}
-      <Link to={`/municipal/israel?authority=${authorityQuery}`}>כל חוקי העזר של {authority}</Link>.
+      <a href={home}>כל חוקי העזר של {authority}</a>.
       {asOf}{unchecked}
     </div>
   );
