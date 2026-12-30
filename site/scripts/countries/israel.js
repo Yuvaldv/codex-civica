@@ -182,7 +182,8 @@ function gazetteUrl({gazette_booklet: booklet, publication_date: published}) {
 }
 
 /** The official files that a page names at its foot, each with its kind; for a text with booklets, the first one it cites. */
-function filesOf({source_url: url, source_files: urls, source_name: name}, own, content = '', booklet) {
+function filesOf({source_url: url, source_files: urls, source_name: name, missing_text: missing}, own, content = '', booklet) {
+  if (missing) return {files: [], hasFiles: false}; // such a page has its own list of files
   // Only the list of publications: a file that is linked inside the text is that of another law.
   const list = content.slice(Math.max(content.lastIndexOf('\n## פרסומים ותיקונים'), content.lastIndexOf('\n## מקורות רשמיים'), 0));
   const cited = list.match(/^( *)- (?!<small>)([^[\n]{0,40})\[((?:\\.|[^\]\\\n])*)\]\((https:\/\/(?:free-justice\.openapi|fs\.knesset)\.gov\.il\/[^)\s]+)\)/m);
