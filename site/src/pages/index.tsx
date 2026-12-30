@@ -11,7 +11,7 @@ export default function Home(): ReactNode {
   const {siteConfig} = useDocusaurusContext();
   return (
     <Layout
-      title="Laws of the world in full text – ספר החוקים"
+      title={siteConfig.title}
       description="The laws of the world, readable, searchable and free, each in its original language. Starting with Israel: חוקי מדינת ישראל, תקנות וחוקי עזר עירוניים, עם חיפוש בתוך הסעיפים.">
       <Head>
         <script type="application/ld+json">
