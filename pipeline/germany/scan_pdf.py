@@ -36,6 +36,27 @@ from germany.gazette_pdf import MARK, Line, Reader, _edges, _join, _lines, _runs
 ROOT = Path(__file__).resolve().parents[2]
 KEPT = ROOT / "data/ocr/germany"  # on the branch ocr-germany
 PAGES = 65_000  # what the user has agreed to: $97.50
+# The words of the imprint, as they stand in 600 issues of 1951 to 1998 (also divided, and as they are misread often).
+IMPRINT_WORDS = set("""
+abbestellungen abonne abonnements abonnementsbestellungen ange angefan angefangene angewandte anlageband anlagebandes anordnun
+anordnungen auch ausgabe ausgaben ausgegeben barungen bedeutung beim bekannt bekanntmachungen bereits bestel bestellungen betrages
+betragt beträgt bezahlt bezogen bezug bezugs bezugsbedingungen bezugspreis bgbl blatt bonn bundes bundesanzeiger bundesdruckerei
+bundesgesetz bundesgesetzblatt bundesgesetzblätter bundesminister bundesministerium bundesrecht bundesrechts damit dazu
+desanzeiger deutsche dezember dieser drei druck durch durchsetzung einzelstücke entgelt enthalten enthält erlassenen erscheint
+erschienene erschienener fertigung festgestellte fortgeltend fortlaufend gebühr gegen gehörenden gene geordnet gesetzblatt
+gesetzblätter gesetze gesetzes gilt girokonto gmbh grund halbjahrlich halbjährlich herausgeber herausgegeben ihrer inkraftsetzung
+issn jahres jahrgang januar jeden juli justiz kann kanntmachungen koln konto kosten köln können laufender licht lichungen
+lieferung lungen machungen mehrwertsteuer ment mentsbestellungen müssen nach nachnahme nicht nung oder ohne oktober porto
+portokosten post postabonnement postanschrift postfach postgirokonto postscheck postscheckkonto postvertriebestück
+postvertriebsstück preis rechnung rechtsvor rechtsvorschrif rechtsvorschriften reihenfolge sachgebieten sammlung sandkosten satz
+scheckkonto schriften seiten setzung sind sonstige soweit sowie spätestens stehende steuer steuersatz teil teilen teill telefax
+telefon tell verein vereinbarungen verkündet verlag verlagages verlags verlagsabonne verlagsabonnement verlagsges verordnungen
+verpackungsspesen versand versandgebühr versandkosten verträge veröffent veröffentlichen veröffentlicht veröffentlichungen voraus
+vorausrech vorausrechnung vorausredinung voraustechnung voreinsendung vorliegen völkerrechtliche wandte werden wesentlicher wird
+worden zeitlicher zolitarifvorschriften zolltarifverordnungen zolltarifvorschriften zusammenhang zusammenhängende zuzüglich
+zweigbetrieb zweigniederlassung öffentlicht über übereinkünfte
+""".split())
+PRINTER = re.compile(r"\W*Bundesanzeiger Verlags.{0,20}Postfach .{0,30}$|\W*Postvertriebsst.ck\b.{0,40}$")
 IMPRINT = re.compile(r"Herausgeber\s?[:.]|Herausgegeben vom Bundesminister|Das Bundesgesetzblatt erscheint")
 HEAD = re.compile(r"(?:\d+\s*)?Bundesgesetzblatt,?\s*Jahrgang\s*\d{4}(?:,?\s*Teil\s*II?)?(?:\s*Nr\. ?\d+.*)?(?:\s*\d+)?$|(?:\d+\s*)?Nr\. ?\d+[\s_—–-]*Tag der Ausgabe.*|\d{1,4}$|Bundesgesetzblatt$|Teil II?$"
                   r"|(?:\d+\s*)?Bayerisches Gesetz- und Verordnungsblatt Nr\. ?\d+/\d{4}(?:\s*\d+)?$")
@@ -537,16 +558,19 @@ class ScanReader(Reader):
 
     def _without_imprint(self) -> None:
         """Who publishes the gazette and what it costs, up to the next notice on the page or to its end."""
-        kept, inside, imprint, closed = [], None, 0, False
+        kept, inside, strange, closed = [], None, [], False
         for x in self.items:
             text = x.text.strip() if isinstance(x, Line) else ""
-            if inside == x.leaf and (x.centre or x.bold or re.fullmatch(r"(?:Bekanntmachung|Gesetz|Verordnung|Abkommen|Vereinbarung|Hinweis)", text)) and re.match(r"(?:Bekanntmachung|Gesetz|Verordnung|Berichtigung|Hinweis|Abkommen|Vertrag|Vereinbarung|Übereinkommen|Protokoll|Artikel|Anlage|Anhang|§|\w+ (?:Verordnung|Gesetz))", text) and len(text) < 90 and text != "Bekanntmachungen,":  # the imprint has this word on a line of its own
+            if PRINTER.match(text):  # stands on its own next to the imprint, and does not end it
+                self.dropped.append(text)
+                continue
+            if inside == x.leaf and isinstance(x, Line) and (x.centre or x.bold or re.fullmatch(r"(?:Bekanntmachung|Gesetz|Verordnung|Abkommen|Vereinbarung|Hinweis)", text)) and re.match(r"(?:Bekanntmachung|Gesetz|Verordnung|Berichtigung|Hinweis|Abkommen|Vertrag|Vereinbarung|Übereinkommen|Protokoll|Artikel|Anlage|Anhang|§|\w+ (?:Verordnung|Gesetz))", text) and len(text) < 90 and text != "Bekanntmachungen,":  # the imprint has this word on a line of its own
                 inside = None
-            elif closed and not re.search(r"Bundesanzeiger|Postvertriebsst|Postfach|Gebühr bezahlt|\bZ ?\d{4,5}|^[\d.,]+ ?%", text):
+            elif closed and not re.search(r"Bundesanzeiger|Postvertriebsst|Postfach|Gebühr bezahlt|\bZ ?\d{4,5}|[\d.,]+ ?%|[Ss]teuersatz|steuer enthalten", text):
                 inside = None
             elif IMPRINT.match(text):
                 inside, closed = x.leaf, False
-            if inside == x.leaf and re.search(r"[Ss]teuersatz beträgt$|\d ?%\.?$", text):  # its last sentence
+            if inside == x.leaf and re.search(r"Im Bezugspreis|steuer enthalten|[Ss]teuersatz beträgt$|\d ?%\.?$", text):  # its last sentence; the end of it can stand above, next to the address
                 closed = True
             if inside != x.leaf:
                 closed = False
@@ -554,12 +578,13 @@ class ScanReader(Reader):
                 self.notes.append(f"taken for the imprint: “{text[:40]}”")
             if inside == x.leaf or re.fullmatch(r"Z ?\d{4,5} ?[A-Z]|Nr\. ?\d+ ?\W? ?Tag der Ausgabe: ?Bonn, den .{8,22}\d{4} ?\d{0,4}", text):
                 self.dropped.append(text)
-                imprint += len(text)
+                words = re.findall(r"[^\W\d_]{4,}", text.lower())
+                strange += [text] if inside == x.leaf and len(words) > 1 and len(set(words) - IMPRINT_WORDS) > len(words) / 2 else []
             else:
                 kept.append(x)
         self.items = kept
-        if imprint > 2600:  # it has about 1,300 letters
-            self.notes.append(f"what was taken for the imprint has {imprint} letters")
+        if len(strange) > 1:
+            self.notes.append(f"{len(strange)} lines were taken for the imprint: “{strange[0][:60]}”")
 
     def nodes(self) -> list[Node]:
         """The title that stands above a notice is a heading even where its letters are thin."""

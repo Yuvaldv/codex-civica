@@ -187,7 +187,7 @@ def compared(reader: Reader, raw: str) -> list[str]:
 def renumbered(issue: list[dict], length: int) -> list[dict]:
     """The index has the printed page number of some entries instead of that of the PDF."""
     steps = Counter(x["page"] - x["pdf_page"] for x in issue if x["page"] and 0 < (x["pdf_page"] or 0) <= length)
-    steps = steps or Counter([min(x["page"] for x in issue if x["page"]) - 2])  # the first entry stands on the second page
+    steps = steps or Counter([min(x["page"] for x in issue if x["page"]) - 2] if any(x["page"] for x in issue) else [0])  # the first entry stands on the second page
     step = steps.most_common(1)[0][0]
     issue = [{**x, "pdf_page": x["page"] - step if x["page"] else 0} if (x["pdf_page"] or 0) > length else x for x in issue]
     return sorted(issue, key=lambda x: (x["pdf_page"] or 0, int(x["id"].rsplit("-", 1)[1])))

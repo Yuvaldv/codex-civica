@@ -260,6 +260,25 @@ class Index(unittest.TestCase):
             treaties.moved(found := issue(), Path(__file__))
             self.assertEqual([x["pdf_page"] for x in found], [-52, 2, -2530])
 
+    def test_the_imprint_ends_with_its_last_sentence(self):
+        from germany.gazette_pdf import Line, Run
+        from germany.scan_pdf import ScanReader
+
+        def line(text):
+            x = Line([], 0, 0, 100, 10, False, 1, runs=[Run(text)])
+            x.leaf = 8
+            return x
+        reader = ScanReader.__new__(ScanReader)
+        reader.notes, reader.dropped = [], []
+        reader.items = [x for x in map(line, ["Postvertriebsstück Z 1998 A Gebühr bezahlt", "Schluß des Absatzes.", "Herausgeber: Der Bundesminister der Justiz", "b) Zolltarifvorschriften.",
+                                              "Im Bezugspreis ist die Mehrwertsteuer enthalten; der angewandte Steuersatz", "Ministerrat", "Bundesanzeiger Verlagsges.m.b.H. Postfach 13 20 5300 Bonn 1", "Sehr geehrter Herr"])]
+        reader._without_imprint()
+        self.assertEqual([x.text for x in reader.items], ["Schluß des Absatzes.", "Ministerrat", "Sehr geehrter Herr"])
+        self.assertEqual(reader.notes, [])
+        reader.items = list(map(line, ["Herausgeber: Der Bundesminister der Justiz", "Die Verwendung des erwähnten Darlehens bestimmt", "der zwischen dem Darlehensnehmer geschlossene Vertrag"]))
+        reader._without_imprint()
+        self.assertEqual(len(reader.notes), 1)
+
     def test_a_text_that_is_here_already(self):
         from germany.missing import same
         issue = [{"id": "a", "page": 885, "title": "Gesetz A"}, {"id": "b", "page": 1246, "title": "Gesetz B"}, {"id": "c", "page": 1246, "title": "Gesetz C"}]
