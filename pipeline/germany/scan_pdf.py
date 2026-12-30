@@ -58,6 +58,8 @@ zweigbetrieb zweigniederlassung öffentlicht über übereinkünfte
 """.split())
 PRINTER = re.compile(r"\W*Bundesanzeiger Verlags.{0,20}Postfach .{0,30}$|\W*Postvertriebsst.ck\b.{0,40}$")
 IMPRINT = re.compile(r"Herausgeber(?:\s?[:.]| Der Bundesminister)|Herausgegeben vom Bundesminister|Das Bundesgesetzblatt erscheint")
+# Issues in whose imprint the words are read so badly that they look like text; each was compared with the picture of the page.
+SEEN = {"bgbl2_1967_23", "bgbl2_1969_36", "bgbl2_1969_47", "bgbl2_1970_59", "bgbl2_1975_17", "bgbl2_1975_20", "bgbl2_1975_22"}
 HEAD = re.compile(r"(?:\d+\s*)?Bundesgesetzblatt,?\s*Jahrgang\s*\d{4}(?:,?\s*Teil\s*II?)?(?:\s*Nr\. ?\d+.*)?(?:\s*\d+)?$|(?:\d+\s*)?Nr\. ?\d+[\s_—–-]*Tag der Ausgabe.*|\d{1,4}$|Bundesgesetzblatt$|Teil II?$"
                   r"|(?:\d+\s*)?Bayerisches Gesetz- und Verordnungsblatt Nr\. ?\d+/\d{4}(?:\s*\d+)?$")
 
@@ -508,7 +510,7 @@ class ScanReader(Reader):
         with pdfplumber.open(pdf) as opened:
             sizes = [(opened.pages[n - 1].width, opened.pages[n - 1].height) for n in numbers]
         read = answers(pdf, numbers)
-        self.sheets = []
+        self.sheets, self.stem = [], pdf.stem
         for r, n, s in zip(read, numbers, sizes):
             page = r, picture(pdf, n), *s, second(pdf, n)
             if r.get("turn"):
@@ -609,7 +611,7 @@ class ScanReader(Reader):
             else:
                 kept.append(x)
         self.items = kept
-        if len(strange) > 1:
+        if len(strange) > 1 and self.stem not in SEEN:
             self.notes.append(f"{len(strange)} lines were taken for the imprint: “{strange[0][:60]}”")
 
     def nodes(self) -> list[Node]:
