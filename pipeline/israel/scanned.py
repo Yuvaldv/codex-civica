@@ -345,7 +345,7 @@ def rows_of(region: list[Word], page: int) -> list[Row]:
 
 # ─── The whole file ─────────────────────────────────────────────────────────
 
-_STRAY = re.compile(r"""(?<![\w"'.(-])[ה-ת](?![\w"'.)׳״־-])""")  # a letter that stands alone is what is left of a word at a dark edge
+_STRAY = re.compile(r"""(?<![\w"'.(/-])[ה-ת](?![\w"'.)/׳״־-])""")  # a letter that stands alone is what is left of a word at a dark edge
 _FOOT = re.compile(r"כתבי ?[- ]?אמנה|^\W*\d{1,4}\W*$|^\W*(?:עמוד|עמ')\W*\d+")
 
 

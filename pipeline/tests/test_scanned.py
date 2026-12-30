@@ -155,3 +155,8 @@ def test_a_spoilt_page_is_left_out_with_a_note(monkeypatch):
     assert "עמוד 3 בקובץ" in body and "parties" not in body
     with pytest.raises(scanned.Unsupported):
         scanned.body_of([good[0], bad, bad, bad], Para, render, "https://example.org/a.pdf")
+
+
+def test_letters_that_stand_alone():
+    assert scanned._STRAY.findall("השמירה ו/או האבטחה, סעיף (ו) או ז' העובד/ת") == []
+    assert scanned._STRAY.findall("לענן ז ולעניינים ש ביעתו") == ["ז", "ש"]
