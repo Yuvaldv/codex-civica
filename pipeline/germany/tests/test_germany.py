@@ -198,6 +198,27 @@ class Gazette(unittest.TestCase):
         node = Node("heading", children=[Node("paragraph", number=n) for n in ("a)", "b)", "d)", None, "1.", "2.")])
         self.assertEqual(gaps([node]), [("b)", "d)")])
 
+    def test_gutter_beside_a_heading(self):
+        """One heading across the page does not hide the white strip between two columns that lie off the middle."""
+        from types import SimpleNamespace
+        from germany.scan_pdf import ScanReader
+        row = lambda *spans: SimpleNamespace(chars=[{"text": "x", "x0": a, "x1": b} for a, b in spans])
+        body = [row((288, 293), (293, 297), (300, 305))] + [row((280, 285), (285, 290), (301, 306), (306, 311))] * 60
+        gutter = ScanReader._gutter(None, body, 303.6)
+        self.assertTrue(290 < gutter < 301, gutter)
+        body = [row((280, 290), (301, 305))] + [row((280, 290), (312, 320))] * 60  # one number stands out
+        self.assertTrue(290 < ScanReader._gutter(None, body, 303.6) < 301)
+
+    def test_words_one_above_the_other(self):
+        """The head of a narrow table: words at half a line's distance do not mix their letters."""
+        from germany.gazette_pdf import _lines
+        chars = []
+        for n, (text, x, y) in enumerate([("Bauherrn", 100, 100), ("mit", 108, 105), ("Seite", 160, 102)], 1):
+            chars += [{"text": c, "x0": x + 5 * k, "x1": x + 5 * k + 5, "top": y - 10, "bottom": y, "size": 10, "fontname": "Scan", "matrix": (1, 0, 0, 1, 0, 0), "word": n, "reach": 5 * len(text)} for k, c in enumerate(text)]
+        texts = [x.text for x in _lines(chars, 1)]
+        self.assertIn("mit", texts)
+        self.assertTrue(any("Bauherrn" in t for t in texts), texts)
+
 
 if __name__ == "__main__":
     unittest.main()

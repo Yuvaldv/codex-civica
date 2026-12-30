@@ -11,7 +11,7 @@ wording_from: "BGBl. 1950 Nr. 27, S. 226"
 wording_source_name: "Bundesgesetzblatt"
 wording_source_url: "https://media.offenegesetze.de/bgbl1/1950/bgbl1_1950_27.pdf#page=8"
 recognised: true
-uncertain: ["S. 226: „gericht“ in „Todeserklärung oder der gericht- lichen Feststellung der“", "S. 226: „Bung“ in „Wirkungen der Eheschlie- Bung bereits als früher“"]
+uncertain: ["S. 226: „gericht“ in „Todeserklärung oder der gericht- lichen Feststellung der“", "S. 226: „Bung“ in „Wirkungen der Eheschlie- Bung bereits als früher“", "S. 226: Reihenfolge der Wörter in „an, durch den einer Verbindung die Rechts-“"]
 source_name: "Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz)"
 source_url: "https://www.gesetze-im-internet.de/eheanerkg/"
 source_retrieved_at: "2026-12-29"

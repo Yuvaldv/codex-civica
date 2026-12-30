@@ -296,6 +296,7 @@ class Page:
                 font = "Scan-Bold" if bold else "Scan"
                 for k, c in enumerate(text):
                     self._add(c, (w[1] + lean + k * step) * scale, (w[1] + lean + (k + 1) * step) * scale, bottom, points, font, self.unsure.get(id(w)), lean * scale)
+                    self.chars[-1].update(word=id(w), reach=(w[3] - w[1]) * scale)
                 if w[6] == " ":
                     self._add(" ", (w[3] + lean) * scale, (w[3] + lean) * scale + 0.2 * points, bottom, points, font, None, lean * scale)
 
@@ -458,7 +459,7 @@ def in_series(nodes: list[Node]) -> list[Node]:
 class ScanReader(Reader):
     few = 0.015  # how many lines may stand otherwise in the order in which Vision read them; see treaties.order()
 
-    def __init__(self, pdf: Path, numbers: list[int]):
+    def __init__(self, pdf: Path, numbers: list[int], tables: bool = True):
         with pdfplumber.open(pdf) as opened:
             sizes = [(opened.pages[n - 1].width, opened.pages[n - 1].height) for n in numbers]
         read = answers(pdf, numbers)
@@ -468,6 +469,7 @@ class ScanReader(Reader):
         self.notes, self.items, self.dropped = [], [], []
         for n, page in zip(numbers, self.sheets):
             page.number = n
+            page.grids = page.grids if tables else []
             self.dropped += [" ".join(w[0] for w in x) for x in page.on_pictures]
             self._page(page, n, HEAD)
         self.incomplete = self._incomplete(numbers)
@@ -511,14 +513,22 @@ class ScanReader(Reader):
         least = min(crossed)
         runs, run = [], []
         for g, n in zip(places, crossed):
-            if n <= least + 0.01 * len(body):
+            if n <= least + max(1, 0.03 * len(body)):  # a heading across the page may cross it
                 run.append(g)
             elif run:
                 runs.append(run)
                 run = []
         runs += [run] if run else []
         best = max(runs, key=lambda r: (len(r), -abs((r[0] + r[-1]) / 2 - guess)))
-        return (best[0] + best[-1]) / 2 if len(best) > 3 else guess
+        if len(best) < 4:
+            return guess
+        # A few numbers may stand out into the strip: where nothing at all is printed, it is surely white.
+        empty, run = [], []
+        for g in best:
+            run = run + [g] if crossed[g - places[0]] == least else []
+            empty = max(empty, run, key=len)
+        best = empty if len(empty) > 3 else best
+        return (best[0] + best[-1]) / 2
 
     def _without_imprint(self) -> None:
         """Who publishes the gazette and what it costs, up to the next notice on the page or to its end."""

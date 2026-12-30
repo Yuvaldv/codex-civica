@@ -143,9 +143,17 @@ def _within(char, box) -> bool:
 
 def _lines(chars: list, number: int) -> list[Line]:
     out, row = [], []
+    words = {}  # in a scan the words are known: each stays whole, and two that stand one above the other are not in one line
     # Characters of one line share a base line; raised ones belong to the line they overlap.
     for c in sorted(chars, key=lambda c: (round(c["bottom"], 1), c["x0"])):
+        word = c.get("word")
+        if word in words:
+            words[word]["chars"].append(c)
+            continue
         for r in reversed(row[-4:]):
+            above = [min(k["x1"], c["x0"] + c["reach"]) - max(k["x0"], c["x0"]) for k in r["chars"] if k.get("word") and abs(k["bottom"] - c["bottom"]) > 0.2 * c["size"]] if word else []
+            if sum(w for w in above if w > 0) > c["size"]:  # more than a dash that was read twice
+                continue
             overlap = min(r["bottom"], c["bottom"]) - max(r["top"], c["top"])
             if overlap > 0.55 * min(r["bottom"] - r["top"], c["bottom"] - c["top"]):
                 r["chars"].append(c)
@@ -153,7 +161,10 @@ def _lines(chars: list, number: int) -> list[Line]:
                     r.update(top=c["top"], bottom=c["bottom"], size=c["size"])
                 break
         else:
-            row.append({"chars": [c], "top": c["top"], "bottom": c["bottom"], "size": c["size"]})
+            r = {"chars": [c], "top": c["top"], "bottom": c["bottom"], "size": c["size"]}
+            row.append(r)
+        if word:
+            words[word] = r
     for r in sorted(row, key=lambda r: r["top"]):
         cs = sorted(r["chars"], key=lambda c: c["x0"])
         inked = [c for c in cs if not c["text"].isspace()]

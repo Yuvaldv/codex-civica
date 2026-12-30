@@ -12,7 +12,7 @@ wording_from: "BGBl. 1965 I Nr. 43, S. 945"
 wording_source_name: "Bundesgesetzblatt Teil I"
 wording_source_url: "https://media.offenegesetze.de/bgbl1/1965/bgbl1_1965_43.pdf#page=1"
 recognised: true
-uncertain: ["S. 945: „WoBauAndG“ in „(Wohnungsbauänderungsgesetz 1965 --- WoBauAndG 1965) Vom 24.“", "S. 945: „¹“ in „Bundesgesetzbl. III 2330-2-5 ¹) Der Bundestag hat“", "S. 945: „Wohnungsbaugesetzes²“ in „Änderung des Zweiten Wohnungsbaugesetzes²) Das Zweite Wohnungsbaugesetz“", "S. 945: „J“ in „erhält folgende Fassung: \"J (3) Der Bundesminister“", "S. 945: „Andert“ in „Rechnungsjahr 1965 1) Andert Bundesgesetzbl. III 2330-1,“", "S. 945: „2330-1“ in „Andert Bundesgesetzbl. III 2330-1, 2330-2, 364-2 und“", "S. 945: „2330-2“ in „Bundesgesetzbl. III 2330-1, 2330-2, 364-2 und 402-24“", "S. 945: „364-2“ in „III 2330-1, 2330-2, 364-2 und 402-24 2)“", "S. 945: „II“ in „402-24 2) Bundesgesetzbl. II 2330-2 an mindestens“", "S. 945: „2330-2“ in „2) Bundesgesetzbl. II 2330-2 an mindestens so“", "S. 946: „Jahreseinkom“ in „(§ 8), dessen Jahreseinkom- men 9000 Deutsche“", "S. 948: „Eigentumswohnun“ in „Klein- siedlungen, eigengenutzten Eigentumswohnun- gen und Kaufeigentumswohnungen,“", "S. 948: „T“ in „Förderungssätze\" er- setzt. \"T \" b) In“", "S. 949: „1“ in „Kindern 2000 DM 1 500 DM 3“", "S. 949: „500“ in „2000 DM 1 500 DM 3 Kindern“", "S. 949: „71“ in „7 ein- gefügt: 71 (7) Absatz 6“", "S. 952: „Fr“ in „erhält folgende Fassung: Fr (4) Sind die“", "S. 952: „8“ in „bis 10 ersetzt: „(8) Die öffentlich geförderten“", "S. 953: „1965“ in „des Wohnungs- bauänderungsgesetzes 1965 vom 24. August“", "S. 956: „Raumzahl“ in „sie kann der Raumzahl oder der Wohnfläche“", "S. 959: „gründeten“ in „öffentlichen Mittel be- gründeten Grundpfandrechte mit dem“", "S. 961: „ġe“ in „oder nur in ġe- ringerer Höhe in“", "S. 962: „Inkrafttre“ in „im Zeitpunkt des Inkrafttre- tens dieses Gesetzes“", "S. 962: „³“ in „des Ersten Wohnungsbaugesetzes ³) Das Erste Wohnungsbaugesetz“", "S. 964: „ff“ in „. § 15 ff Rangfolgen für die“", "S. 965: „1“ in „2 000 DM 1 500 DM 3“", "S. 965: „500“ in „000 DM 1 500 DM 3 Kindern“", "S. 965: „Jahresein“ in „berücksichtigen, wenn sein Jahresein- kommen den Betrag“", "S. 967: „Schwerbeschädigten“ in „kinderreichen Familien, b) Schwerbeschädigten und ihnen Gleichge-“", "S. 967: „Wohnungsbauänderungsgesetzes“ in „der Fassung des Wohnungsbauänderungsgesetzes 1965 zugrunde zu“", "S. 967: „bauänderungsgesetzes“ in „Fassung des Wohnungs- bauänderungsgesetzes 1965 eingetreten sind,“", "S. 967: „³“ in „öffentlich geförderte Wohnungen ³) (1) Das Gesetz“", "S. 968: „1965“ in „Sozialwohnungen (Woh- nungsbindungsgesetz 1965) vom 24. August“", "Nummerierung: nach „5.“ folgt „7.“"]
+uncertain: ["S. 945: „WoBauAndG“ in „(Wohnungsbauänderungsgesetz 1965 --- WoBauAndG 1965) Vom 24.“", "S. 945: „¹“ in „Bundesgesetzbl. III 2330-2-5 ¹) Der Bundestag hat“", "S. 945: „Wohnungsbaugesetzes²“ in „Änderung des Zweiten Wohnungsbaugesetzes²) Das Zweite Wohnungsbaugesetz“", "S. 945: „J“ in „erhält folgende Fassung: \"J (3) Der Bundesminister“", "S. 945: „Andert“ in „Rechnungsjahr 1965 1) Andert Bundesgesetzbl. III 2330-1,“", "S. 945: „2330-1“ in „Andert Bundesgesetzbl. III 2330-1, 2330-2, 364-2 und“", "S. 945: „2330-2“ in „Bundesgesetzbl. III 2330-1, 2330-2, 364-2 und 402-24“", "S. 945: „364-2“ in „III 2330-1, 2330-2, 364-2 und 402-24 2)“", "S. 945: „II“ in „402-24 2) Bundesgesetzbl. II 2330-2 an mindestens“", "S. 945: „2330-2“ in „2) Bundesgesetzbl. II 2330-2 an mindestens so“", "S. 946: „Jahreseinkom“ in „(§ 8), dessen Jahreseinkom- men 9000 Deutsche“", "S. 948: „Eigentumswohnun“ in „Klein- siedlungen, eigengenutzten Eigentumswohnun- gen und Kaufeigentumswohnungen,“", "S. 948: „T“ in „Förderungssätze\" er- setzt. \"T \" b) In“", "S. 949: „1“ in „Kindern 2000 DM 1 500 DM 3“", "S. 949: „500“ in „2000 DM 1 500 DM 3 Kindern“", "S. 949: „71“ in „7 ein- gefügt: 71 (7) Absatz 6“", "S. 952: „Fr“ in „erhält folgende Fassung: Fr (4) Sind die“", "S. 952: „8“ in „bis 10 ersetzt: „(8) Die öffentlich geförderten“", "S. 953: „1965“ in „des Wohnungs- bauänderungsgesetzes 1965 vom 24. August“", "S. 956: „Raumzahl“ in „sie kann der Raumzahl oder der Wohnfläche“", "S. 959: „gründeten“ in „öffentlichen Mittel be- gründeten Grundpfandrechte mit dem“", "S. 961: „ġe“ in „oder nur in ġe- ringerer Höhe in“", "S. 962: „Inkrafttre“ in „im Zeitpunkt des Inkrafttre- tens dieses Gesetzes“", "S. 962: „³“ in „des Ersten Wohnungsbaugesetzes ³) Das Erste Wohnungsbaugesetz“", "S. 964: „ff“ in „. § 15 ff Rangfolgen für die“", "S. 965: „1“ in „2 000 DM 1 500 DM 3“", "S. 965: „500“ in „000 DM 1 500 DM 3 Kindern“", "S. 965: „Jahresein“ in „berücksichtigen, wenn sein Jahresein- kommen den Betrag“", "S. 967: „Schwerbeschädigten“ in „kinderreichen Familien, b) Schwerbeschädigten und ihnen Gleichge-“", "S. 967: „Wohnungsbauänderungsgesetzes“ in „der Fassung des Wohnungsbauänderungsgesetzes 1965 zugrunde zu“", "S. 967: „bauänderungsgesetzes“ in „Fassung des Wohnungs- bauänderungsgesetzes 1965 eingetreten sind,“", "S. 967: „³“ in „öffentlich geförderte Wohnungen ³) (1) Das Gesetz“", "S. 968: „1965“ in „Sozialwohnungen (Woh- nungsbindungsgesetz 1965) vom 24. August“", "S. 948: Reihenfolge der Wörter in „schnittssätze\" durch \"T Förderungssätze\" er-“", "S. 950: Reihenfolge der Wörter in „FJ In der Auflage ist zu bestimmen, daß der Ver-“", "S. 953: Reihenfolge der Wörter in „b) In Absatz 2 werden nach den Worten an-“", "Nummerierung: nach „5.“ folgt „7.“", "Nummerierung: nach „5.“ folgt „9.“", "Nummerierung: nach „9.“ folgt „6.“"]
 source_name: "Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz)"
 source_url: "https://www.gesetze-im-internet.de/wobau_ndg_1965/"
 source_retrieved_at: "2026-12-29"
@@ -214,16 +214,10 @@ generated_by: "pipeline/germany/convert.py"
 - **30.** 71 wird aufgehoben.
 - **31.** § 72 wird wie folgt geändert:
   - **a)** Die Absätze 1 und 2 erhalten folgende Fassung:
-    - **(1)** Werden die öffentlichen Mittel auf Grund einer Wirtschaftlichkeitsberechnung bewilligt, so hat die Bewilligungsstelle für die zum Vermieten bestimmten Wohnungen die Miete zu genehmigen, die zur Deckung der laufenden Aufwendungen erforderlich
-    - ist (Kostenmiete). In der Genehmigung ist 32. In § 76 Abs. 2 wird der Klammerhinweis „(§ 27)" der Mietbetrag zu bezeichnen, der sich für gestrichen.<br/>die öffentlich geförderten Wohnungen des
-    - Gebäudes oder der Wirtschaftseinheit auf 33. In § 78 Abs. 4 werden nach den Worten „in Grund der Wirtschaftlichkeitsberechnung für den Quadratmeter der Wohnfläche durchschnittlich ergibt (Durchschnittsmiete).
-    - **(2)** Die Bewilligungsstelle hat dem Bauherrn die genehmigte Durchschnittsmiete miteinem öffentlich geförderten Familienheim“ die Worte in der Form eines Eigenheims, eines Kaufeigenheims oder einer Kleinsiedlung" eingefügt.
-    - zuteilen. Auf der Grundlage der Durch- 34. Nach § 81 wird folgender § 81 a eingefügt:
-    - schnittsmiete hat der Vermieter die Miete für die einzelnen Wohnungen unter angemessener Berücksichtigung ihrer Größe, Lage und Ausstattung zu berechnen (Einzelmiete). Der Durchschnitt der Einzelmieten muß der Durchschnittsmiete entsprechen. Der Vermieter hat dem Mieter auf Verlangen Auskunft über die Ermittlung und Zusammensetzung der Einzelmiete zu geben und die Genehmigung der Durchschnittsmiete vorzulegen.“
+    - **(1)** Werden die öffentlichen Mittel auf Grund einer Wirtschaftlichkeitsberechnung bewilligt, so hat die Bewilligungsstelle für die zum Vermieten bestimmten Wohnungen die Miete zu genehmigen, die zur Deckung der laufenden Aufwendungen erforderlich ist (Kostenmiete). In der Genehmigung ist der Mietbetrag zu bezeichnen, der sich für die öffentlich geförderten Wohnungen des Gebäudes oder der Wirtschaftseinheit auf Grund der Wirtschaftlichkeitsberechnung für den Quadratmeter der Wohnfläche durchschnittlich ergibt (Durchschnittsmiete).
+    - **(2)** Die Bewilligungsstelle hat dem Bauherrn die genehmigte Durchschnittsmiete mitzuteilen. Auf der Grundlage der Durchschnittsmiete hat der Vermieter die Miete für die einzelnen Wohnungen unter angemessener Berücksichtigung ihrer Größe, Lage und Ausstattung zu berechnen (Einzelmiete). Der Durchschnitt der Einzelmieten muß der Durchschnittsmiete entsprechen. Der Vermieter hat dem Mieter auf Verlangen Auskunft über die Ermittlung und Zusammensetzung der Einzelmiete zu geben und die Genehmigung der Durchschnittsmiete vorzulegen.“
   - **b)** Absatz 4 erhält folgende Fassung:
-    - " § 81 a
-    - Geltungsdauer der Vorschriften über die Wohnraumbewirtschaftung
-  - Die Vorschriften der §§ 75 bis 81, 97 und 98 sind nicht mehr anzuwenden in den kreisfreien Städten, Landkreisen und Gemeinden eines Landkreises, in denen die Wohnraumbewirtschaftung nach dem Wohnraumbewirtschaftungsgesetz aufgehoben ist." Fr (4) Sind die öffentlichen Mittel nicht auf 35. In Teil V erhält der Erste Abschnitt folgende Grund einer Wirtschaftlichkeitsberechnung oder lediglich auf Grund einer vereinfachten Wirtschaftlichkeitsberechnung bewilligt worden, so ist die Miete zulässig, die der Einzelmiete für vergleichbare öffentlich geförderte Mietwohnungen entspricht."
+    - Fr (4) Sind die öffentlichen Mittel nicht auf Grund einer Wirtschaftlichkeitsberechnung oder lediglich auf Grund einer vereinfachten Wirtschaftlichkeitsberechnung bewilligt worden, so ist die Miete zulässig, die der Einzelmiete für vergleichbare öffentlich geförderte Mietwohnungen entspricht."
   - **c)** Die Absätze 5 und 6 erhalten folgende Fassung:
     - „(5) Erhöhen sich nach der Genehmigung der Durchschnittsmiete die Aufwendungen gegenüber der Wirtschaftlichkeitsberechnung nach Absatz 1 und beruht die Erhöhung auf Umständen, die der Bauherr nicht zu vertreten hat, so tritt an die Stelle der genehmigten Durchschnittsmiete eine entsprechend erhöhte Durchschnittsmiete. Satz 1 gilt bei einer Erhöhung der Aufwendungen, die bis zur Anerkennung der Schlußabrechnung, spätestens jedoch bis zu zwei Jahren nach der Bezugsfertigkeit eintritt, nur, wenn die Bewilligungsstelle die Erhöhung der Durchschnittsmiete genehmigt. Absatz 2 Satz 4 gilt entsprechend.
     - **(6)** Das Nähere über die Ermittlung der Kostenmiete bestimmt die Rechtsverordnung nach § 105 Abs. 1 Buchstabe c."
@@ -231,21 +225,26 @@ generated_by: "pipeline/germany/convert.py"
     - <b>bis 10 ersetzt:</b>
     - „(8) Die öffentlich geförderten Wohnungen sind preisgebundener Wohnraum.
     - **(9)** Bis zur Mietpreisfreigabe nach §§ 15, 16 und 18 des Zweiten Bundesmietengesetzes ist die nach den Absätzen 1 bis 6 sich ergebende Einzelmiete zuzüglich von Umlagen, Zuschlägen und Vergütungen die preisrechtlich zulässige Miete.
-    - **(10)** Von der Mietpreisfreigabe nach §§ 15, 16 und 18 des Zweiten Bundesmietengesetzes an gelten für die Einhaltung der nach den Absätzen 1 bis 6 sich ergebenden Miete die Vorschriften des Wohnungsbindungsgesetzes 1965." Fassung:
-      - Erster Abschnitt
+    - **(10)** Von der Mietpreisfreigabe nach §§ 15, 16 und 18 des Zweiten Bundesmietengesetzes an gelten für die Einhaltung der nach den Absätzen 1 bis 6 sich ergebenden Miete die Vorschriften des Wohnungsbindungsgesetzes 1965."
+- **32.** In § 76 Abs. 2 wird der Klammerhinweis „(§ 27)" gestrichen.
+- **33.** In § 78 Abs. 4 werden nach den Worten „in einem öffentlich geförderten Familienheim“ die Worte in der Form eines Eigenheims, eines Kaufeigenheims oder einer Kleinsiedlung" eingefügt.
+- **34.** Nach § 81 wird folgender § 81 a eingefügt:
+  - " § 81 a
+  - Geltungsdauer der Vorschriften über die Wohnraumbewirtschaftung
+  - Die Vorschriften der §§ 75 bis 81, 97 und 98 sind nicht mehr anzuwenden in den kreisfreien Städten, Landkreisen und Gemeinden eines Landkreises, in denen die Wohnraumbewirtschaftung nach dem Wohnraumbewirtschaftungsgesetz aufgehoben ist."
+- **35.** In Teil V erhält der Erste Abschnitt folgende Fassung:
+  - Erster Abschnitt
   - Förderung der Eigentumsbildung im Rahmen des steuerbegünstigten Wohnungsbaues
-
-## § 88 <span id="abschnitt-4" />
-
-- Gewährung von Annuitätszuschüssen
-- **(1)** Dem Bauherrn eines Eigenheims, einer Eigensiedlung oder einer eigengenutzten Eigentumswohnung, der nicht zu dem nach § 25 begünstigten Personenkreis gehört, können aus den in § 19 a bezeichneten Mitteln auf Antrag für die zur Deckung der Gesamtkosten dienenden Darlehen Annuitätszuschüsse bis zu 4 vom Hundert auf die Dauer von 7 Jahren gewährt werden. Voraussetzung für die Gewährung der Annuitätszuschüsse ist, daß
-- **a)** das Jahreseinkommen des Bauherrn die in § 25 bestimmte Einkommensgrenze um nicht mehr als ein Drittel übersteigt,
-- **b)** für das Bauvorhaben öffentliche Mittel nicht in Anspruch genommen werden und die Wohnungen als steuerbegünstigt anerkannt worden sind.
-- Für die Darlehen, für die Annuitätszuschüsse gewährt werden, sollen Bürgschaften übernommen werden, für die der Bund Rückbürgschaften nach § 24 übernimmt.
-- **(2)** Die Annuitätszuschüsse können für Darlehen bis zu einem Höchstbetrage, der den nach § 43 Abs. 2 bestimmten Förderungssätzen für vergleichbare öffentlich geförderte Wohnungen entspricht, gewährt werden. Dieser Betrag erhöht sich für Bauherren mit 3 und mehr Kindern um die in § 45 Abs. 1 für Familienzusatzdarlehen bestimmten Beträge.
-- **(3)** Die Gewährung von Annuitätszuschüssen ist ausgeschlossen, wenn der Antrag nicht bis zum Ablauf des auf das Jahr der Bezugsfertigkeit folgenden Kalenderjahres gestellt worden ist.
-- **(4)** Die Vorschriften der Absätze 1 bis 3 gelten entsprechend für den Bauherrn eines Kaufeigenheims, einer Trägerkleinsiedlung oder einer Kaufeigentumswohnung, der einen auf Übertragung des Eigentums gerichteten Vertrag oder Vorvertrag mit einem geeigneten Bewerber abgeschlossen hat, wenn der Bewerber die in Absatz 1 hinsichtlich der Einkommensgrenze bezeichneten Voraussetzungen erfüllt und auch die sonstigen Voraussetzungen des Absatzes 1 vorliegen.
-- **(5)** Die Vorschriften der Absätze 1 bis 4 sind auf Wohnungen eines Bauvorhabens, die vor dem 1. September 1965 bezugsfertig geworden sind, nicht anzuwenden."
+  - § 88
+  - Gewährung von Annuitätszuschüssen
+  - **(1)** Dem Bauherrn eines Eigenheims, einer Eigensiedlung oder einer eigengenutzten Eigentumswohnung, der nicht zu dem nach § 25 begünstigten Personenkreis gehört, können aus den in § 19 a bezeichneten Mitteln auf Antrag für die zur Deckung der Gesamtkosten dienenden Darlehen Annuitätszuschüsse bis zu 4 vom Hundert auf die Dauer von 7 Jahren gewährt werden. Voraussetzung für die Gewährung der Annuitätszuschüsse ist, daß
+  - **a)** das Jahreseinkommen des Bauherrn die in § 25 bestimmte Einkommensgrenze um nicht mehr als ein Drittel übersteigt,
+  - **b)** für das Bauvorhaben öffentliche Mittel nicht in Anspruch genommen werden und die Wohnungen als steuerbegünstigt anerkannt worden sind.
+  - Für die Darlehen, für die Annuitätszuschüsse gewährt werden, sollen Bürgschaften übernommen werden, für die der Bund Rückbürgschaften nach § 24 übernimmt.
+  - **(2)** Die Annuitätszuschüsse können für Darlehen bis zu einem Höchstbetrage, der den nach § 43 Abs. 2 bestimmten Förderungssätzen für vergleichbare öffentlich geförderte Wohnungen entspricht, gewährt werden. Dieser Betrag erhöht sich für Bauherren mit 3 und mehr Kindern um die in § 45 Abs. 1 für Familienzusatzdarlehen bestimmten Beträge.
+  - **(3)** Die Gewährung von Annuitätszuschüssen ist ausgeschlossen, wenn der Antrag nicht bis zum Ablauf des auf das Jahr der Bezugsfertigkeit folgenden Kalenderjahres gestellt worden ist.
+  - **(4)** Die Vorschriften der Absätze 1 bis 3 gelten entsprechend für den Bauherrn eines Kaufeigenheims, einer Trägerkleinsiedlung oder einer Kaufeigentumswohnung, der einen auf Übertragung des Eigentums gerichteten Vertrag oder Vorvertrag mit einem geeigneten Bewerber abgeschlossen hat, wenn der Bewerber die in Absatz 1 hinsichtlich der Einkommensgrenze bezeichneten Voraussetzungen erfüllt und auch die sonstigen Voraussetzungen des Absatzes 1 vorliegen.
+  - **(5)** Die Vorschriften der Absätze 1 bis 4 sind auf Wohnungen eines Bauvorhabens, die vor dem 1. September 1965 bezugsfertig geworden sind, nicht anzuwenden."
 - **36.** § 108 Abs. 1 erhält folgende Fassung:
   - " (1) Für Wohnungen und Wohnräume, die nach dem 20. Juni 1948 bezugsfertig geworden sind und auf die dieses Gesetz nach § 4 nicht anzuwenden ist, finden die Vorschriften der §§ 109 bis 116 dieses Gesetzes unter den dort bezeichneten Voraussetzungen Anwendung."
 - **37.** § 109 wird wie folgt geändert:
@@ -274,7 +273,7 @@ generated_by: "pipeline/germany/convert.py"
   - sofern das Jahreseinkommen die in § 25 bestimmte Grenze nicht übersteigt. Die zuständige Stelle kann auf den Vorbehalt verzichten.
   - **(2)** Soweit in diesem Gesetz oder in Rechtsvorschriften außerhalb dieses Gesetzes besondere Regelungen zugunsten von Wohnungsuchenden mit geringem Einkommen getroffen sind, gelten sie zugunsten des in Absatz 1 bezeichneten Personenkreises weiter.
 
-## § 114 <span id="abschnitt-5" />
+## § 114 <span id="abschnitt-4" />
 
 - Überleitungsvorschrift für Wohnflächengrenzen
 - **(1)** Die Vorschriften des § 39 in der Fassung des Wohnungsbauänderungsgesetzes 1965 sind im öffentlich geförderten sozialen Wohnungsbau für neugeschaffenen Wohnraum anzuwenden, für den die öffentlichen Mittel erstmalig nach dem 1. September 1965 bewilligt werden. Die Vorschriften des § 82 in Verbindung mit § 39 in der Fassung des Wohnungsbauänderungsgesetzes 1965 sind im steuerbegünstigten Wohnungsbau für neugeschaffenen Wohnraum anzuwenden, der nach dem 31. Dezember 1964 bezugsfertig geworden ist oder bezugsfertig wird.
@@ -294,15 +293,15 @@ generated_by: "pipeline/germany/convert.py"
   - Geltung im Saarland
   - Dieses Gesetz gilt nicht im Saarland."
 
-## Artikel II Gesetz <span id="abschnitt-6" />
+## Artikel II Gesetz <span id="abschnitt-5" />
 
-## zur Sicherung der Zweckbestimmung von Sozialwohnungen (Wohnungsbindungsgesetz 1965- WoBindG 1965) <span id="abschnitt-7" />
+## zur Sicherung der Zweckbestimmung von Sozialwohnungen (Wohnungsbindungsgesetz 1965- WoBindG 1965) <span id="abschnitt-6" />
 
-## Erster Abschnitt <span id="abschnitt-8" />
+## Erster Abschnitt <span id="abschnitt-7" />
 
-## Allgemeine Vorschriften <span id="abschnitt-9" />
+## Allgemeine Vorschriften <span id="abschnitt-8" />
 
-## § 1 <span id="abschnitt-10" />
+## § 1 <span id="abschnitt-9" />
 
 - Anwendungsbereich
 - **(1)** Dieses Gesetz gilt für neugeschaffene öffentlich geförderte Wohnungen.
@@ -311,21 +310,21 @@ generated_by: "pipeline/germany/convert.py"
 - **a)** auf die das Zweite Wohnungsbaugesetz nicht anwendbar ist, wenn öffentliche Mittel im Sinne des § 3 des Ersten Wohnungsbaugesetzes als Darlehen oder Zuschüsse zur Deckung der Gesamtkosten des Bauvorhabens oder der Kapitalkosten eingesetzt sind,
 - **b)** auf die das Zweite Wohnungsbaugesetz anwendbar ist, wenn öffentliche Mittel im Sinne des § 6 des Zweiten Wohnungsbaugesetzes als Darlehen oder Zuschüsse zur Deckung der für den Bau dieser Wohnungen entstehenden Gesamtkosten oder zur Deckung der laufenden Aufwendungen oder zur Deckung der für Finanzierungsmittel zu entrichtenden Zinsen oder Tilgungen eingesetzt sind.
 
-## § 2 Erfassung der öffentlich geförderten Wohnungen <span id="abschnitt-11" />
+## § 2 Erfassung der öffentlich geförderten Wohnungen <span id="abschnitt-10" />
 
 - **(1)** Zur Sicherung der Zweckbestimmung der öffentlich geförderten Wohnungen nach diesem Gesetz hat die zuständige Stelle alle öffentlich geförderten Wohnungen zu erfassen, soweit nicht bereits Unterlagen vorhanden sind oder nach Aufhebung der Wohnraumbewirtschaftung von der Wohnungsbehörde übernommen werden können. Die Unterlagen sind auf dem laufenden zu halten.
 - **(2)** Ist die Bewilligungsstelle nicht die zuständige Stelle, so ist sie verpflichtet, der zuständigen Stelle auf Verlangen ihre Unterlagen zur Verfügung zu stellen und Auskünfte zu erteilen, soweit dies zur Durchführung dieses Gesetzes erforderlich ist; das gleiche gilt für die darlehnsverwaltende Stelle.
 - **(3)** Der Verfügungsberechtigte ist verpflichtet, der zuständigen Stelle auf Verlangen Auskunft zu erteilen und Einsicht in seine Unterlagen zu gewähren, soweit dies zur Sicherung der Zweckbestimmung der Wohnungen nach diesem Gesetz erforderlich ist und die nach den Absätzen 1 und 2 beschafften Unterlagen und Auskünfte nicht ausreichen.
 
-## § 3 Zuständige Stelle <span id="abschnitt-12" />
+## § 3 Zuständige Stelle <span id="abschnitt-11" />
 
 - Zuständige Stelle im Sinne dieses Gesetzes ist die Stelle, die von der Landesregierung bestimmt wird oder die nach Landesrecht zuständig ist.
 
-## Zweiter Abschnitt <span id="abschnitt-13" />
+## Zweiter Abschnitt <span id="abschnitt-12" />
 
-## Bindungen des Verfügungsberechtigten <span id="abschnitt-14" />
+## Bindungen des Verfügungsberechtigten <span id="abschnitt-13" />
 
-## § 4 <span id="abschnitt-15" />
+## § 4 <span id="abschnitt-14" />
 
 - Überlassung an Wohnberechtigte
 - **(1)** Sobald voraussehbar ist, daß eine Wohnung bezugsfertig oder frei wird, hat der Verfügungsberechtigte dies der zuständigen Stelle unverzüglich schriftlich anzuzeigen und den voraussichtlichen Zeitpunkt der Bezugsfertigkeit oder des Freiwerdens mitzuteilen.
@@ -335,14 +334,14 @@ generated_by: "pipeline/germany/convert.py"
 - **(5)** Besteht ein Besetzungsrecht zugunsten einer Stelle, die für den Bau der Wohnung Wohnungsfürsorgemittel für Angehörige des öffentlichen Dienstes gewährt hat, so bedarf es der Vorlage einer Bescheinigung nach § 5 nicht, wenn diese Stelle das Besetzungsrecht ausübt. Die in Satz 1 bezeichnete Stelle darf das Besetzungsrecht zugunsten eines Wohnungsuchenden nur ausüben, wenn bei ihm die Voraussetzungen erfüllt sind, die zur Erlangung einer Bescheinigung nach § 5 erforderlich wären.
 - **(6)** Der Verfügungsberechtigte hat binnen 2 Wochen, nachdem er die Wohnung einem Wohnungsuchenden überlassen hat, der zuständigen Stelle den Namen des Wohnungsuchenden mitzuteilen und ihr in den Fällen der Absätze 2 und 3 die ihm übergebene Bescheinigung vorzulegen.
 
-## § 5 Ausstellung der Bescheinigung über die Wohnberechtigung <span id="abschnitt-16" />
+## § 5 Ausstellung der Bescheinigung über die Wohnberechtigung <span id="abschnitt-15" />
 
 - **(1)** Die Bescheinigung über die Wohnberechtigung ist einem Wohnungsuchenden auf Antrag von der zuständigen Stelle zu erteilen, wenn das Jahreseinkommen des Haushaltsvorstands die sich aus § 25 Abs. 1 des Zweiten Wohnungsbaugesetzes ergebende Einkommensgrenze nicht übersteigt. Die Bescheinigung kann erteilt werden, wenn das Jahreseinkommen die Einkommensgrenze nur geringfügig übersteigt und die Versagung der Bescheinigung für den Wohnungsuchenden eine unbillige. Härte bedeuten würde. Für die Ermittlung des Jahreseinkommens ist § 25 Abs. 2 bis 4 des Zweiten Wohnungsbaugesetzes anzuwenden; zugrunde zu legen ist in der Regel das Jahreseinkommen des Kalenderjahres, das der Antragstellung vorangegangen ist. Zur Familie des Wohnungsuchenden rechnen die in § 8 Abs. 1 und 2 des Zweiten Wohnungsbaugesetzes bezeichneten Angehörigen.
 - **(2)** In der Bescheinigung ist die für den Wohnberechtigten angemessene Wohnungsgröße anzugeben; sie kann der Raumzahl oder der Wohnfläche nach bestimmt werden. Die Wohnungsgröße ist in der Regel angemessen, wenn sie es ermöglicht, daß auf jedes Familienmitglied ein Wohnraum ausreichender Größe entfällt; darüber hinaus sind auch besondere persönliche und berufliche Bedürfnisse des Wohnberechtigten und seiner Angehörigen sowie der nach der Lebenserfahrung in absehbarer Zeit zu erwartende zusätzliche Raumbedarf zu berücksichtigen. Hat der Wohnberechtigte für den Bau der Wohnung in zulässiger Weise einen angemessenen Finanzierungsbeitrag geleistet, so ist ihm bei der Bestimmung der angemessenen Wohnungsgröße ein zusätzlicher Raum zuzubilligen.
 - **(3)** Gehört der Wohnberechtigte zu einem Personenkreis, für den Wohnungen bei der Bewilligung öffentlicher Mittel vorbehalten worden sind, so ist dies auf seinen Antrag in der Bescheinigung anzugeben.
 - **(4)** Die Bescheinigung gilt für die Dauer eines Jahres im Geltungsbereich dieses Gesetzes. Die Frist beginnt am Ersten des auf die Ausstellung der Bescheinigung folgenden Monats.
 
-## § 6 <span id="abschnitt-17" />
+## § 6 <span id="abschnitt-16" />
 
 - Selbstbenutzung, Nichtvermietung
 - **(1)** Der Verfügungsberechtigte darf eine ihm gehörige Wohnung nur mit Genehmigung der zuständigen Stelle selbst benutzen. Eine Genehmigung ist nicht erforderlich, wenn der Bauherr eines Eigenheims, einer Eigensiedlung oder einer eigengenutzten Eigentumswohnung oder seine wohnberechtigten Angehörigen die von ihm bei der Bewilligung der öffentlichen Mittel ausgewählte Wohnung benutzen wollen; das gleiche gilt sinngemäß für denjenigen, der Anspruch auf Übereignung eines Kaufeigenheims, einer Trägerkleinsiedlung oder einer Kaufeigentumswohnung hat.
@@ -351,20 +350,20 @@ generated_by: "pipeline/germany/convert.py"
 - **(4)** Eine Genehmigung nach den Absätzen 2 und 3 darf nicht erteilt werden, soweit der Benutzung der Wohnung durch den Verfügungsberechtigten ein Vorbehalt zugunsten von Angehörigen eines bestimmten Personenkreises oder eine sonstige Verpflichtung des Verfügungsberechtigten zugunsten Dritter, die im Hinblick auf die Gewährung von Mitteln eines öffentlichen Haushalts begründet worden ist, entgegensteht.
 - **(5)** Der Verfügungsberechtigte darf eine von ihm nicht benutzte Wohnung nur mit Genehmigung der zuständigen Stelle leerstehen lassen, wenn eine Vermietung möglich wäre,
 
-## § 7 Überlassung an nichtwohnberechtigte Personen <span id="abschnitt-18" />
+## § 7 Überlassung an nichtwohnberechtigte Personen <span id="abschnitt-17" />
 
 - **(1)** Soweit nach den wohnungswirtschaftlichen Verhältnissen ein öffentliches Interesse an den Bindungen nach §§ 4 oder 6 nicht mehr besteht, kann die zuständige Stelle den Verfügungsberechtigten hiervon freistellen. Die Freistellung kann für einzelne Wohnungen, für Wohnungen bestimmter Art oder für bestimmte Gebiete ausgesprochen werden; die Freistellung kann auch befristet werden. Bei Wohnungen, die für Angehörige eines bestimmten Personenkreises vorbehalten sind, soll eine Freistellung von dem Vorbehalt ausgesprochen werden, soweit ein besonderer Wohnungsbedarf für diesen Personenkreis nicht mehr besteht.
 - **(2)** Will der Verfügungsberechtigte eine Wohnung einem Angehörigen zum Gebrauch überlassen, dessen Jahreseinkommen die Einkommensgrenze um nicht mehr als ein Drittel übersteigt, so soll die zuständige Stelle den Verfügungsberechtigten von den Bindungen nach § 4 Abs. 2 freistellen, wenn die angemessene Wohnungsgröße nicht überschritten wird und der Verfügungsberechtigte sich verpflichtet, eine höhere Verzinsung für das öffentliche Baudarlehen oder eine sonstige Ausgleichszahlung in angemessener Höhe zu entrichten.
 - **(3)** Die Freistellung ist dem Verfügungsberechtigten schriftlich mitzuteilen; bei einer Freistellung für Wohnungen bestimmter Art oder für bestimmte Gebiete kann die Mitteilung durch eine Veröffentlichung in einem amtlichen Verkündungsblatt ersetzt werden.
 
-## § 8 Kostenmiete <span id="abschnitt-19" />
+## § 8 Kostenmiete <span id="abschnitt-18" />
 
 - **(1)** Der Verfügungsberechtigte darf die Wohnung nicht gegen ein höheres Entgelt zum Gebrauch überlassen, als zur Deckung der laufenden Aufwendungen erforderlich ist (Kostenmiete). Die Kostenmiete ist auf Grund einer Wirtschaftlichkeitsberechnung zu ermitteln. § 29 dieses Gesetzes und § 72 des Zweiten Wohnungsbaugesetzes bleiben unberührt.
 - **(2)** Soweit das vereinbarte Entgelt die Kostenmiete übersteigt, ist die Vereinbarung unwirksam. Soweit die Vereinbarung unwirksam ist, ist die Leistung zurückzuerstatten und vom Empfang an zu verzinsen. Der Anspruch auf Rückerstattung verjährt nach Ablauf eines Jahres von der Beendigung des Mietverhältnisses an.
 - **(3)** Sind für eine Wohnung in einem Eigenheim oder einer Kleinsiedlung oder für eine sonstige Wohnung die öffentlichen Mittel ohne Vorlage einer Wirtschaftlichkeitsberechnung oder auf Grund einer vereinfachten Wirtschaftlichkeitsberechnung bewilligt worden, so darf der Verfügungsberechtigte die Wohnung höchstens gegen ein Entgelt bis zur Höhe der Kostenmiete für vergleichbare öffentlich geförderte Wohnungen (Vergleichsmiete) überlassen. Die zuständige Stelle kann genehmigen, daß der Verfügungsberechtigte von der Vergleichsmiete zur Kostenmiete übergeht. Absatz 2 ist entsprechend anzuwenden.
 - **(4)** Der Vermieter hat dem Mieter auf Verlangen Auskunft über die Ermittlung und Zusammensetzung der Miete zu geben und, soweit der Miete eine Genehmigung der Bewilligungsstelle zugrunde liegt, die zuletzt erteilte Genehmigung vorzulegen. Wird eine Genehmigung nicht vorgelegt oder ist die Auskunft über die Ermittlung und Zusammensetzung der Miete unzureichend, so hat die zuständige Stelle dem Mieter auf Verlangen die Höhe der nach Absatz 1 oder 3 zulässigen Miete mitzuteilen, soweit diese sich aus ihren Unterlagen ergibt.
 
-## § 9 Einmalige Leistungen <span id="abschnitt-20" />
+## § 9 Einmalige Leistungen <span id="abschnitt-19" />
 
 - **(1)** Eine Vereinbarung, nach der der Mieter oder für ihn ein Dritter mit Rücksicht auf die Überlassung der Wohnung eine einmalige Leistung zu erbringen hat, ist, vorbehaltlich der Absätze 2 bis 4, unwirksam.
 - **(2)** Die Vereinbarung einer Mietvorauszahlung oder eines Mieterdarlehens als Finanzierungsbeitrag zum Bau der Wohnung ist nur insoweit unwirksam, als die Annahme des Finanzierungsbeitrages nach § 28 des Ersten Wohnungsbaugesetzes oder nach § 50 des Zweiten Wohnungsbaugesetzes ausge-
@@ -374,7 +373,7 @@ generated_by: "pipeline/germany/convert.py"
 - **(5)** Soweit eine Vereinbarung nach den Absätzen 1 bis 4 unwirksam ist, ist die Leistung zurückzuerstatten und vom Empfang an zu verzinsen. Der Anspruch auf Rückerstattung verjährt nach Ablauf eines Jahres von der Beendigung des Mietverhältnisses an.
 - **(6)** Für Vereinbarungen, die zu einem Zeitpunkt getroffen worden sind, zu dem dieses Gesetz nach seinem § 33 noch nicht anwendbar war, gelten die Vorschriften des Absatzes 5 entsprechend, soweit die Vereinbarungen nach den bis zu diesem Zeitpunkt geltenden Vorschriften unzulässig waren.
 
-## § 10 <span id="abschnitt-21" />
+## § 10 <span id="abschnitt-20" />
 
 - Einseitige Mieterhöhung
 - **(1)** Ist der Mieter nur zur Entrichtung eines niedrigeren als des nach diesem Gesetz zulässigen Entgelts verpflichtet, so kann der Vermieter dem Mieter gegenüber schriftlich erklären, daß das Entgelt um einen bestimmten Betrag, bei Umlagen um einen bestimmbaren Betrag, bis zur Höhe des zulässigen Entgelts erhöht werden soll. Die Erklärung ist nur wirksam, wenn in ihr die Erhöhung berechnet und erläutert ist. Der Erklärung ist in den Fällen des § 8 Abs. 1 und des § 29 Abs. 1 Nr. 1 bis 4 und 7 eine Wirtschaftlichkeitsberechnung oder ein Auszug daraus, der die Höhe der laufenden Aufwendungen erkennen läßt, beizufügen. Ist das zulässige Entgelt von der Bewilligungsstelle auf Grund einer Wirtschaftlichkeitsberechnung genehmigt worden, SO kann an Stelle der Wirtschaftlichkeitsberechnung die Genehmigung oder eine beglaubigte Abschrift davon beigefügt werden. Im Falle des § 8 Abs. 3 ist eine gutachtliche Äußerung der zuständigen Stelle beizufügen, aus der sich die Höhe der Kostenmiete für vergleichbare öffentlich geförderte Wohnungen ergibt.
@@ -382,13 +381,13 @@ generated_by: "pipeline/germany/convert.py"
 - **(3)** Ist der Erklärung ein Auszug aus der Wirtschaftlichkeitsberechnung oder die Genehmigung der Bewilligungsstelle beigefügt, so hat der Vermieter dem Mieter auf Verlangen Einsicht in die Wirtschaftlichkeitsberechnung zu gewähren.
 - **(4)** Dem Vermieter steht das Recht zur einseitigen Mieterhöhung nicht zu, soweit und solange eine Erhöhung der Miete durch ausdrückliche Vereinbarung mit dem Mieter oder einem Dritten ausgeschlossen ist oder der Ausschluß sich aus den Umständen ergibt.
 
-## § 11 Kündigungsrecht des Mieters <span id="abschnitt-22" />
+## § 11 Kündigungsrecht des Mieters <span id="abschnitt-21" />
 
 - **(1)** Der Mieter ist im Falle einer Erklärung des Vermieters nach § 10 berechtigt, das Mietverhältnis spätestens am dritten Werktag des Kalendermonats, von dem an die Miete erhöht werden soll, für den Ablauf des nächsten Kalendermonats zu kündigen.
 - **(2)** Kündigt der Mieter gemäß Absatz 1, so tritt die Mieterhöhung nach § 10 nicht ein.
 - **(3)** Eine zum Nachteil des Mieters abweichende Vereinbarung ist unwirksam.
 
-## § 12 <span id="abschnitt-23" />
+## § 12 <span id="abschnitt-22" />
 
 - Zweckentfremdung, bauliche Veränderung
 - **(1)** Die Wohnung darf ohne Genehmigung der zuständigen Stelle nicht zu Zwecken einer dauernden Fremdenbeherbergung, insbesondere einer gewerblichen Zimmervermietung, verwendet oder anderen als Wohnzwecken zugeführt werden.
@@ -397,11 +396,11 @@ generated_by: "pipeline/germany/convert.py"
 - **(4)** Wer der Vorschrift des Absatzes 2 zuwiderhandelt, hat auf Verlangen der zuständigen Stelle die Eignung für Wohnzwecke auf seine Kosten wiederherzustellen. Kommt er dem Verlangen nicht nach, so kann die zuständige Stelle die Arbeiten auf Kosten des Verpflichteten ausführen lassen.
 - **(5)** Die Absätze 1 bis 4 gelten entsprechend für Teile einer Wohnung.
 
-## Dritter Abschnitt <span id="abschnitt-24" />
+## Dritter Abschnitt <span id="abschnitt-23" />
 
-## Beginn und Ende der Eigenschaft „öffentlich gefördert“ <span id="abschnitt-25" />
+## Beginn und Ende der Eigenschaft „öffentlich gefördert“ <span id="abschnitt-24" />
 
-## § 13 <span id="abschnitt-26" />
+## § 13 <span id="abschnitt-25" />
 
 - Beginn der Eigenschaft „öffentlich gefördert"
 - **(1)** Eine Wohnung, für die die öffentlichen Mittel vor der Bezugsfertigkeit bewilligt worden sind, gilt von dem Zeitpunkt an als öffentlich gefördert, in dem der Bescheid über die Bewilligung der öffentlichen Mittel (Bewilligungsbescheid) dem Bauherrn zugegangen ist. Sind die öffentlichen Mittel erstmalig nach der Bezugsfertigkeit der Wohnung bewilligt worden, so gilt die Wohnung, wenn der Bauherr die Bewilligung der öffentlichen Mittel vor der Bezugsfertigkeit beantragt hat, von der Bezugsfertigkeit an als öffentlich gefördert, im übrigen von dem Zugang des Bewilligungsbescheides an.
@@ -409,20 +408,20 @@ generated_by: "pipeline/germany/convert.py"
 - **(3)** Für die Anwendung der Vorschriften der Absätze 1 und 2 ist es unerheblich, in welcher Höhe, zu welchen Bedingungen, für welche Zeitdauer und für welchen Finanzierungsraum die öffentlichen Mittel bewilligt worden sind.
 - **(4)** Eine Wohnung gilt als bezugsfertig, wenn sie so weit fertiggestellt ist, daß den zukünftigen Bewohnern zugemutet werden kann, sie zu beziehen; die Genehmigung der Bauaufsichtsbehörde zum Beziehen ist nicht entscheidend. Im Falle des Wiederaufbaues ist für die Bezugsfertigkeit der Zeitpunkt maßgebend, in dem die durch den Wiederaufbau geschaffene Wohnung bezugsfertig geworden ist; Entsprechendes gilt im Falle der Wiederherstellung, des Ausbaues oder der Erweiterung.
 
-## § 14 <span id="abschnitt-27" />
+## § 14 <span id="abschnitt-26" />
 
 - Einbeziehung von Zubehörräumen, Wohnungsvergrößerung
 - **(1)** Werden die Zubehörräume einer öffentlich geförderten Wohnung, die gemäß § 40 Abs. 1 des Zweiten Wohnungsbaugesetzes zur Mindestausstattung gehören, ohne Genehmigung der Bewilligungsstelle zu Wohnräumen oder Wohnungen ausgebaut, so gelten auch diese als öffentlich gefördert.
 - **(2)** Wird eine öffentlich geförderte Wohnung um weitere Wohnräume vergrößert, so gelten auch diese als öffentlich gefördert.
 
-## § 15 Ende der Eigenschaft „öffentlich gefördert" <span id="abschnitt-28" />
+## § 15 Ende der Eigenschaft „öffentlich gefördert" <span id="abschnitt-27" />
 
 - **(1)** Eine Wohnung gilt, soweit sich aus den §§ 16 oder 17 nichts anderes ergibt, als öffentlich gefördert bis zum Ablauf des Kalenderjahres, in dem die für sie als Darlehen bewilligten öffentlichen Mittel nach Maßgabe der Tilgungsbedingungen vollständig zurückgezahlt werden. Sind neben den Darlehen Zuschüsse zur Deckung der laufenden Aufwendungen oder Zinszuschüsse aus öffentlichen Mitteln bewilligt worden, so gilt die Wohnung jedoch mindestens bis zum Ablauf des Kalenderjahres, in dem diese Zuschüsse letzmalig gezahlt werden, als öffentlich gefördert. Werden die als Darlehen bewilligten öffentlichen Mittel auf Grund einer Kündigung wegen Verstoßes gegen Bestimmungen des Bewilligungsbescheides oder des Darlehnsvertrages zurückgezahlt, so gilt die Wohnung als öffentlich gefördert bis zum Ablauf des Kalenderjahres, in dem die Darlehen nach Maßgabe der Tilgungsbedingungen vollständig zurückgezahlt worden wären, längstens jedoch bis zum Ablauf des fünften Kalenderjahres nach dem Jahr der Rückzahlung.
 - **(2)** Sind die öffentlichen Mittel für eine Wohnung lediglich als Zuschüsse der in Absatz 1 Satz 2 bezeichneten Art bewilligt worden, so gilt die Wohnung, soweit sich aus § 17 nichts anderes ergibt, als öffentlich gefördert bis zum Ablauf des dritten Kalenderjahres nach dem Kalenderjahr, in dem die Zuschüsse letztmalig gezahlt werden.
 - **(3)** Sind die öffentlichen Mittel für eine Wohnung lediglich als Zuschuß zur Deckung der für den Bau der Wohnung entstandenen Gesamtkosten bewilligt worden, so gilt die Wohnung als öffentlich gefördert bis zum Ablauf des zehnten Kalenderjahres nach dem Jahr der Bezugsfertigkeit.
 - **(4)** Sind die öffentlichen Mittel einheitlich für mehrere Wohnungen eines Gebäudes oder für Wohnungen mehrerer Gebäude bewilligt worden, so gelten die Absätze 1 und 2 nur, wenn die für sämtliche Wohnungen eines Gebäudes als Darlehen bewilligten öffentlichen Mittel zurückgezahlt werden und die für sie als Zuschüsse bewilligten öffentlichen Mittel nicht mehr gezahlt werden. Der Anteil der auf ein einzelnes Gebäude entfallenden öffentlichen Mittel errechnet sich nach dem Verhältnis der Wohnfläche der Wohnungen des Gebäudes zur Wohnfläche der Wohnungen aller Gebäude.
 
-## § 16 Ende der Eigenschaft „öffentlich gefördert" <span id="abschnitt-29" />
+## § 16 Ende der Eigenschaft „öffentlich gefördert" <span id="abschnitt-28" />
 
 - bei freiwilliger vorzeitiger Rückzahlung
 - **(1)** Werden die öffentlichen Mittel, die für eine Wohnung als Darlehen bewilligt worden sind, ohne rechtliche Verpflichtung vorzeitig vollständig zurückgezahlt oder nach § 69 des Zweiten Wohnungsbaugesetzes abgelöst, so gilt die Wohnung als öffentlich gefördert bis zum Ablauf des fünften Kalenderjahres nach dem Kalenderjahr, in dem die Darlehen zurückgezahlt worden sind, höchstens jedoch bis zum Ablauf des Kalenderjahres, in dem die Darlehen nach Maßgabe der Tilgungsbedingungen vollständig zurückgezahlt worden wären. § 15 Abs. 1 Satz 2 gilt entsprechend.
@@ -430,52 +429,52 @@ generated_by: "pipeline/germany/convert.py"
 - **(3)** Sind die öffentlichen Mittel einheitlich für zwei Wohnungen eines Eigenheims, eines Kaufeigenheims oder einer Kleinsiedlung bewilligt worden, so gilt Absatz 1 auch für die einzelne Wohnung, wenn der auf sie entfallende Anteil der als Darlehen gewährten Mittel zurückgezahlt oder abgelöst wird und der anteilige Zuschußbetrag nicht mehr gezahlt wird; der Anteil errechnet sich nach dem Verhältnis der Wohnflächen der einzelnen Wohnungen zueinander, sofern nicht der Bewilligung ein anderer Berechnungsmaßstab zugrunde gelegen hat.
 - **(4)** Absatz 3 gilt entsprechend für Rückzahlungen bei eigengenutzten Eigentumswohnungen, wenn die öffentlichen Mittel einheitlich für mehrere Eigentumswohnungen eines Gebäudes oder mehrerer Gebäude bewilligt worden sind.
 
-## § 17 Ende der Eigenschaft bei Zwangsversteigerung <span id="abschnitt-30" />
+## § 17 Ende der Eigenschaft bei Zwangsversteigerung <span id="abschnitt-29" />
 
 - **(1)** Bei einer Zwangsversteigerung des Grundstücks gelten die Wohnungen, für die öffentliche Mittel als Darlehen bewilligt worden sind, bis zum Ablauf des dritten Kalenderjahres nach dem Kalenderjahr, in dem der Zuschlag erteilt worden ist, als öffentlich gefördert, sofern die wegen der öffentlichen Mittel begründeten Grundpfandrechte mit dem Zuschlag erlöschen. Sind die öffentlichen Mittel lediglich als Zuschüsse bewilligt worden, so gelten die Wohnungen bis zum Zuschlag als öffentlich gefördert. Soweit nach den Vorschriften der §§ 15 oder 16 die Wohnungen nur bis zu einem früheren Zeitpunkt als öffentlich gefördert gelten, ist dieser Zeitpunkt maßgebend.
 - **(2)** Sind die wegen der öffentlichen Mittel begründeten Grundpfandrechte mit dem Zuschlag nicht erloschen, so gelten die Wohnungen bis zu dem sich aus §§ 15 oder 16 ergebenden Zeitpunkt als öffentlich gefördert.
 
-## § 18 Bestätigung <span id="abschnitt-31" />
+## § 18 Bestätigung <span id="abschnitt-30" />
 
 - Die zuständige Stelle hat in den Fällen des § 15 Abs. 2 bis 4 und der §§ 16 und 17 schriftlich zu bestätigen, von welchem Zeitpunkt an die Wohnung nicht mehr als öffentlich gefördert gilt.
 
-## Vierter Abschnitt <span id="abschnitt-32" />
+## Vierter Abschnitt <span id="abschnitt-31" />
 
-## Schlußvorschriften <span id="abschnitt-33" />
+## Schlußvorschriften <span id="abschnitt-32" />
 
-## § 19 Gleichstellungen <span id="abschnitt-34" />
+## § 19 Gleichstellungen <span id="abschnitt-33" />
 
 - **(1)** Die Vorschriften dieses Gesetzes für Wohnungen gelten für einzelne öffentlich geförderte Wohnräume entsprechend, soweit sich nicht aus Inhalt oder Zweck der Vorschriften etwas anderes ergibt.
 - **(2)** Dem Vermieter einer öffentlich geförderten Wohnung steht derjenige gleich, der die Wohnung einem Wohnungsuchenden auf Grund eines anderen Schuldverhältnisses, insbesondere eines genossenschaftlichen Nutzungsverhältnisses, zum Gebrauch überläßt. Dem Mieter einer öffentlich geförderten Wohnung steht derjenige gleich, der die Wohnung auf Grund eines anderen Schuldverhältnisses, insbesondere eines genossenschaftlichen Nutzungsverhältnisses, bewohnt.
 
-## § 20 Wohnheime <span id="abschnitt-35" />
+## § 20 Wohnheime <span id="abschnitt-34" />
 
 - Die Vorschriften dieses Gesetzes gelten nicht für öffentlich geförderte Wohnheime.
 
-## § 21 Untermietverhältnisse <span id="abschnitt-36" />
+## § 21 Untermietverhältnisse <span id="abschnitt-35" />
 
 - Die Vorschriften des § 4 Abs. 2, 3 und 6 sowie der §§ 5, 7 bis 12 gelten sinngemäß, wenn mehr als die Hälfte der Wohnfläche einer öffentlich geförderten Wohnung untervermietet wird. Einer Untervermietung steht es gleich, wenn der Verfügungsberechtigte von der von ihm benutzten Wohnung mehr als die Hälfte der Wohnfläche vermietet.
 
-## § 22 <span id="abschnitt-37" />
+## § 22 <span id="abschnitt-36" />
 
 - Bergarbeiterwohnungen
 - Die Vorschriften der §§ 4 bis 6 sind auf Wohnungen, die nach dem Gesetz zur Förderung des Bergarbeiterwohnungsbaues im Kohlenbergbau vom 23. Oktober 1951 (Bundesgesetzbl. I S. 865), zuletzt geändert durch das Dritte Gesetz zur Änderung des Gesetzes zur Förderung des Bergarbeiterwohnungsbaues im Kohlenbergbau vom 24. August 1965 (Bundesgesetzbl. I S.909), gefördert worden sind, mit der Maßgabe anzuwenden, daß an die Stelle der Wohnberechtigung im öffentlich geförderten sozialen Wohnungsbau im Sinne des § 5 Abs. 1 dieses Gesetzes die Wohnberechtigung nach § 4 Abs. 1 Buchstaben a, b oder c des Gesetzes zur Förderung des Bergarbeiterwohnungsbaues im Kohlenbergbau tritt; die übrigen Vorschriften dieses Gesetzes finden Anwendung.
 
-## § 23 Erweiterter Anwendungsbereich <span id="abschnitt-38" />
+## § 23 Erweiterter Anwendungsbereich <span id="abschnitt-37" />
 
 - Die Vorschriften der §§ 13 bis 17 über den Beginn und das Ende der Eigenschaft „öffentlich gefördert" gelten auch für die Anwendung von Rechtsvorschriften außerhalb dieses Gesetzes, sofern nicht in jenen Rechtsvorschriften ausdrücklich etwas anderes bestimmt ist.
 
-## § 24 Verwaltungszwang <span id="abschnitt-39" />
+## § 24 Verwaltungszwang <span id="abschnitt-38" />
 
 - Verwaltungsakte der zuständigen Stelle können im Wege des Verwaltungszwanges vollzogen werden.
 
-## § 25 Maßnahmen bei Gesetzesverstößen <span id="abschnitt-40" />
+## § 25 Maßnahmen bei Gesetzesverstößen <span id="abschnitt-39" />
 
 - **(1)** Für die Zeit, während der der Verfügungsberechtigte schuldhaft gegen die Vorschriften der §§ 4, 6, 8 Abs. 1 und 3, §§ 9, 12, 21 Satz 2 oder § 29 verstößt, kann der Gläubiger des öffentlichen Baudarlehens verlangen, daß neben der Zinsverpflichtung aus dem Darlehen zusätzliche Leistungen bis zur Höhe von jährlich 5 vom Hundert des ursprünglichen Darlehnsbetrages entrichtet werden.
 - **(2)** Bei einem schuldhaften Verstoß des Verfügungsberechtigten gegen die in Absatz 1 bezeichneten Vorschriften kann der Gläubiger die als Darlehen bewilligten öffentlichen Mittel fristlos kündigen; er soll sie bei einem Verstoß gegen § 12 kündigen. Zuschüsse zur Deckung der laufenden Aufwendungen und Zinszuschüsse können für die in Absatz 1 bezeichnete Zeit zurückgefordert werden. Soweit Darlehen oder Zuschüsse bewilligt, aber noch nicht ausgezahlt sind, kann die Bewilligung widerrufen werden.
 - **(3)** Die Befugnisse nach den Absätzen 1 und 2 sollen nicht geltend gemacht werden, wenn die Geltendmachung unter Berücksichtigung der Verhältnisse des Einzelfalles, namentlich der Bedeutung des Verstoßes, unbillig sein würde.
 
-## § 26 Ordnungswidrigkeiten <span id="abschnitt-41" />
+## § 26 Ordnungswidrigkeiten <span id="abschnitt-40" />
 
 - **(1)** Ordnungswidrig handelt, wer
 - **1.** eine Wohnung entgegen § 4 Abs. 2 bis 5 zum Gebrauch überläßt,
@@ -484,12 +483,12 @@ generated_by: "pipeline/germany/convert.py"
 - **(2)** Die Ordnungswidrigkeit kann in den Fällen der Nummern 1 und 2 mit einer Geldbuße bis zu 3000 Deutsche Mark, im Falle der Nummer 3 mit einer Geldbuße bis zu 5000 Deutsche Mark geahndet werden. Die Verfolgung der Ordnungswidrigkeit verjährt in einem Jahr.
 - **(3)** Die Vorschriften der Absätze 1 und 2 gelten auch für denjenigen, der als vertretungsberechtigtes Organ einer juristischen Person, als Mitglied eines solchen Organs, als vertretungsberechtigter Gesellschafter einer Personenhandelsgesellschaft oder als gesetzlicher Vertreter eines anderen handelt. Dies gilt auch dann, wenn die Rechtshandlung, welche die Vertretungsbefugnis begründen sollte, unwirksam ist. Den in Satz 1 bezeichneten Personen steht gleich, wer mit der Leitung oder Beaufsichtigung des Unternehmens oder eines Teils des Unternehmens eines anderen beauftragt oder von diesem ausdrücklich damit betraut ist, in eigener Verantwortung Pflichten zu erfüllen, die dieses Gesetz auferlegt.
 
-## § 27 <span id="abschnitt-42" />
+## § 27 <span id="abschnitt-41" />
 
 - Weitergehende Verpflichtungen
 - Weitergehende vertragliche Verpflichtungen der in diesem Gesetz bestimmten Art, die im Zusammenhang mit der Gewährung öffentlicher Mittel vertraglich begründet worden sind oder begründet werden, bleiben wirksam, soweit sie über die Verpflichtungen aus diesem Gesetz hinausgehen; andersartige vertragliche Verpflichtungen bleiben unberührt.
 
-## § 28 Ermächtigungen <span id="abschnitt-43" />
+## § 28 Ermächtigungen <span id="abschnitt-42" />
 
 - **(1)** Die Bundesregierung wird ermächtigt, zur Durchführung des § 8 durch Rechtsverordnung mit Zustimmung des Bundesrates Vorschriften über die Ermittlung der Kostenmiete zu erlassen, insbesondere über
 - **a)** die Berechnung der Wirtschaftlichkeit, namentlich auch über die Ermittlung und Anerkennung der Gesamtkosten, der Finanzierungsmittel, der laufenden Aufwendungen (Kapitalkosten und Bewirtschaftungskosten) und der Erträge, die Ermittlung und Anerkennung von Änderungen der Kosten und Finanzierungsmittel, die Begrenzung der Ansätze und Ausweise sowie die Bewertung der Eigenleistung,
@@ -509,7 +508,7 @@ generated_by: "pipeline/germany/convert.py"
 - **(3)** Soweit nach § 8 Abs. 3 die Kostenmiete für vergleichbare öffentlich geförderte Wohnungen maßgebend ist, sind bis zum Erlaß der Rechtsverordnung nach Absatz 1 auch die Vorschriften der §§ 3 bis 6, 8 und 26 Abs. 4 der Neubaumietenverordnung 1962 sinngemäß anzuwenden; Absatz 2 Satz 2 gilt entsprechend.
 - **(4)** Im Rahmen der Ermächtigung nach Absatz 1 kann die Zweite Berechnungsverordnung entsprechend geändert und ergänzt werden.
 
-## § 29 Übergang zur Kostenmiete <span id="abschnitt-44" />
+## § 29 Übergang zur Kostenmiete <span id="abschnitt-43" />
 
 - **(1)** Für Wohnungen, für welche die öffentlichen Mittel erstmalig vor dem 1. Januar 1957 bewilligt worden sind, ist § 8 Abs. 1 mit folgenden Maßgaben anzuwenden:
 - **1.** Der Verfügungsberechtigte darf die bis zur Mietpreisfreigabe preisrechtlich zulässige Miete um einen Betrag bis zu 0,30 Deutsche Mark je Quadratmeter Wohnfläche monatlich, höchstens jedoch bis zu dem nach § 8 Abs. 1 zulässigen Entgelt, erhöhen.
@@ -525,35 +524,35 @@ generated_by: "pipeline/germany/convert.py"
 - **(4)** Für Wohnungen, für welche die öffentlichen Mittel erstmalig nach dem 31. Dezember 1956, jedoch vor der Mietpreisfreigabe bewilligt worden sind, ist bei der Ermittlung des nach § 8 Abs. 1 zulässigen Entgelts Absatz 1 Nr. 5 entsprechend anzuwenden. Satz 1 gilt entsprechend für die in Absatz 3 bezeichneten Wohnungen.
 - **(5)** Der Zeitpunkt der Mietpreisfreigabe im Sinne dieses Gesetzes bestimmt sich nach den §§ 15, 16 und 18 des Zweiten Bundesmietengesetzes.
 
-## § 30 Überleitungsvorschrift bei Mietpreisfreigaben <span id="abschnitt-45" />
+## § 30 Überleitungsvorschrift bei Mietpreisfreigaben <span id="abschnitt-44" />
 
 - nach Inkrafttreten des Gesetzes
 - **(1)** In denjenigen kreisfreien Städten, Landkreisen oder Gemeinden eines Landkreises, in denen im Zeitpunkt des Inkrafttretens dieses Gesetzes die Mietpreisfreigabe noch nicht erfolgt ist, sind die Vorschriften der §§ 15 bis 17 mit der Maßgabe anzuwenden, daß die Wohnungen mindestens bis zum Zeitpunkt der Mietpreisfreigabe als öffentlich gefördert gelten.
 - **(2)** Sind in den in Absatz 1 bezeichneten kreisfreien Städten, Landkreisen oder Gemeinden eines Landkreises die für eine Wohnung bewilligten öffentlichen Mittel vor dem Inkrafttreten dieses Gesetzes zurückgezahlt oder letztmalig in Anspruch genommen worden, so gilt die Wohnung bis zur Mietpreisfreigabe als öffentlich gefördert; die Vorschriften der §§ 15 und 16 sind nicht anzuwenden. Soweit die Wohnung jedoch auf Grund einer vorzeitigen Rückzahlung der öffentlichen Mittel nach § 41 des Ersten Wohnungsbaugesetzes oder § 71 des Zweiten Wohnungsbaugesetzes in den bisher geltenden Fassungen von den für öffentlich geförderte Wohnungen bestehenden Bindungen freigestellt worden ist, sind diese Vorschriften hinsichtlich der Rechtsfolgen der Freistellung bis zur Mietpreisfreigabe weiter anzuwenden.
 
-## § 31 <span id="abschnitt-46" />
+## § 31 <span id="abschnitt-45" />
 
 - Überleitungsvorschrift bei Mietpreisfreigaben
 
-## vor Inkrafttreten dieses Gesetzes <span id="abschnitt-47" />
+## vor Inkrafttreten dieses Gesetzes <span id="abschnitt-46" />
 
 - Sind für Wohnungen in denjenigen kreisfreien Städten, Landkreisen oder Gemeinden eines Landkreises, in denen im Zeitpunkt des Inkrafttretens dieses Gesetzes die Mietpreise bereits freigegeben sind, die Verpflichtungen nach dem Gesetz über Bindungen für öffentlich geförderte Wohnungen vom 23. Juni 1960 (Bundesgesetzbl. I S. 389, 402) nicht entstanden oder nach dessen § 1 Abs. 2 bereits erloschen, so gelten diese Wohnungen nicht mehr als öffentlich gefördert.
 
-## § 32 Sondervorschrift für Berlin <span id="abschnitt-48" />
+## § 32 Sondervorschrift für Berlin <span id="abschnitt-47" />
 
 - § 1 Abs. 2 gilt im Land Berlin mit der Maßgabe, daß das Datum 20. Juni 1948" durch das Datum 24. Juni 1948" ersetzt wird.
 
-## § 33 Zeitlicher Geltungsbereich <span id="abschnitt-49" />
+## § 33 Zeitlicher Geltungsbereich <span id="abschnitt-48" />
 
 - Die Vorschriften der §§ 4 bis 12, 21, 22, 25 bis 27, des § 28 Abs. 2 und 3 und des § 29 sind in den kreisfreien Städten, Landkreisen oder Gemeinden eines Landkreises, in denen im Zeitpunkt des Inkrafttretens dieses Gesetzes die Mietpreisfreigabe noch nicht erfolgt ist, erst vom Zeitpunkt der Mietpreisfreigabe an anzuwenden. Soweit in den in Satz 1 bezeichneten Gebieten im Zeitpunkt des Inkrafttretens dieses Gesetzes die Wohnraumbewirtschaftung bereits aufgehoben war, sind die Vorschriften der §§ 4 bis 7, 12, 21, 22, 25 bis 27 jedoch fofort anzuwenden.
 
-## § 34 Inkrafttreten <span id="abschnitt-50" />
+## § 34 Inkrafttreten <span id="abschnitt-49" />
 
 - Dieses Gesetz tritt am 1. September 1965 in Kraft.
 
-## Artikel III Änderung <span id="abschnitt-51" />
+## Artikel III Änderung <span id="abschnitt-50" />
 
-## des Ersten Wohnungsbaugesetzes³) <span id="abschnitt-52" />
+## des Ersten Wohnungsbaugesetzes³) <span id="abschnitt-51" />
 
 - Das Erste Wohnungsbaugesetz in der Fassung vom 25. August 1953 (Bundesgesetzbl. I S. 1047), zuletzt geändert durch Artikel IV § 4 Abs. 2 des Zweiten Gesetzes zur Änderung mietrechtlicher Vorschriften vom 14. Juli 1964 (Bundesgesetzbl. I S. 457), wird wie folgt geändert:
 - **1.** In § 28 Abs. 3 wird folgender Satz 4 angefügt:
@@ -567,7 +566,7 @@ generated_by: "pipeline/germany/convert.py"
   - Die Vorschriften der §§ 37 bis 40 und 43 sind nicht mehr anzuwenden in den kreisfreien Städten, Landkreisen und Gemeinden eines Landkreises, in denen die Wohnraumbewirtschaftung nach dem Wohnraumbewirtschaftungsgesetz aufgehoben ist."
 - **4.** § 41 wird aufgehoben.
 
-## Artikel IV Änderung des Gesetzes über Gebührenbefreiungen beim Wohnungsbau 4) <span id="abschnitt-53" />
+## Artikel IV Änderung des Gesetzes über Gebührenbefreiungen beim Wohnungsbau 4) <span id="abschnitt-52" />
 
 - Das Gesetz über Gebührenbefreiungen beim Wohnungsbau vom 30. Mai 1953 (Bundesgesetzbl. I S. 273), geändert durch das Zweite Wohnungsbaugesetz vom 27. Juni 1956 (Bundesgesetzbl. I S. 523), wird wie folgt geändert:
 - **1.** § 1 wird wie folgt geändert:
@@ -577,13 +576,13 @@ generated_by: "pipeline/germany/convert.py"
 - **2.** In § 3 Abs. 2 wird an Satz 2 folgender Halbsatz angefügt:
   - "; stehen während dieses Zeitraumes baurechtliche Hinderungsgründe einer Vorlage der Bescheinigung oder des Bewilligungsbescheides entgegen, so entfällt die Gebührenbefreiung, wenn die Bescheinigung nicht innerhalb von fünf Jahren nach Wegfall des Hinderungsgrundes, spätestens jedoch innerhalb von 10 Jahren nach Abgabe der Versicherung, vorgelegt wird."
 
-## Artikel V Geltung im Saarland <span id="abschnitt-54" />
+## Artikel V Geltung im Saarland <span id="abschnitt-53" />
 
-## § 1 <span id="abschnitt-55" />
+## § 1 <span id="abschnitt-54" />
 
 - Artikel I gilt nicht im Saarland.
 
-## § 2 <span id="abschnitt-56" />
+## § 2 <span id="abschnitt-55" />
 
 - Das Gesetz Nr. 696, Wohnungsbaugesetz für das Saarland, in der Fassung vom 26. September 1961 (Amtsblatt des Saarlandes S. 591), zuletzt geändert durch das Gesetz zur Änderung des Gesetzes über Wohnbeihilfen vom 23. März 1965 (Bundesgesetzblatt I S. 140), wird wie folgt geändert:
 - 4\) Bundesgesetzbl. III 364-2
@@ -629,12 +628,17 @@ generated_by: "pipeline/germany/convert.py"
   - **e)** der Heimkehrer, die nach dem 31. Dezember 1948 zurückgekehrt sind,
   - **f)** der Opfer der nationalsozialistischen Verfolgung und ihnen Gleichgestellten,
   - **g)** der Personen, die nach dem Häftlingshilfegesetz anspruchsberechtigt sind,
-  - besondere Förderungsmaßnahmen erfordern, soll ihnen angemessen Rechnung getragen werden."
+  - besondere Förderungsmaßnahmen erfordern, soll ihnen angemessen Rechnung getragen wer-
+- **9.** § 27 wird wie folgt geändert:
+  - **a)** Absatz 1 wird durch folgende Absätze 1 bis 4 ersetzt:
+    - **(1)** Werden einem Bauherrn, der zwei oder mehr Kinder hat, zum Bau eines Familienheims in der Form des Eigenheims oder der Eigensiedlung oder zum Bau einer eigengenutzten Eigentumswohnung öffentliche Mittel nach § 24 Abs. 2 oder 6 bewilligt, so ist ihm auf Antrag ein zusätzliches öffentliches Baudarlehen (Familienzusatzdarlehen) zu bewilligen. Das Familienzusatzdarlehen beträgt
+      - beim Bau von den."
 - **6.** § 17 wird wie folgt geändert:
-  - **a)** Die Überschrift erhält folgende Fassung:
-    - „Anträge für Eigentumsmaßnahmen“.
-  - **b)** Folgender Absatz 2 wird hinzugefügt:
-    - „(2) Absatz 1 gilt entsprechend für Anträge auf Bewilligung öffentlicher Mittel zum Bau von eigengenutzten Eigentumswohnungen und Kaufeigentumswohnungen."
+- für Bauherren<br/>mit eigengenutzten Familien-Eigentumsheimen<br/>wohnungen
+- **a)** Die Überschrift erhält folgende Fassung:
+  - „Anträge für Eigentumsmaßnahmen“.
+- **b)** Folgender Absatz 2 wird hinzugefügt:
+  - „(2) Absatz 1 gilt entsprechend für Anträge auf Bewilligung öffentlicher Mittel zum Bau von eigengenutzten Eigentumswohnungen und Kaufeigentumswohnungen."
 - **7.** § 25 erhält folgende Fassung:
   - „§ 25
   - Förderungssätze
@@ -645,16 +649,9 @@ generated_by: "pipeline/germany/convert.py"
   - **a)** In Absatz 1 Satz 1 wird das Wort „Durchschnittssätze" durch Förderungssätze“ ersetzt.
   - **b)** Absatz 5 erhält folgende Fassung:
     - FF (5) Bei Familienheimen in der Form von Eigenheimen, Kaufeigenheimen und Kleinsiedlungen und bei Eigentumswohnungen darf eine Erhöhung des für das Baudarlehen bestimmten Zinssatzes oder eine Verzinsung für das zinslos gewährte Baudarlehen nicht gefordert werden. Dies gilt nicht, wenn das Familienheim oder die Eigentumswohnung nicht entsprechend der gemäß §§ 5 oder 9 getroffenen Bestimmung genutzt wird."
-- **9.** § 27 wird wie folgt geändert:
-  - **a)** Absatz 1 wird durch folgende Absätze 1 bis 4 ersetzt:
-    - **(1)** Werden einem Bauherrn, der zwei oder mehr Kinder hat, zum Bau eines Familienheims in der Form des Eigenheims oder der Eigensiedlung oder zum Bau einer eigengenutzten Eigentumswohnung öffentliche Mittel nach § 24 Abs. 2 oder 6 bewilligt, so ist ihm auf Antrag ein zusätzliches öffentliches Baudarlehen (Familienzusatzdarlehen) zu bewilligen. Das Familienzusatzdarlehen beträgt
-      - beim Bau von
-    - für Bau- eigengenutzten Familien-
 
 |  |  |  |
 | --- | --- | --- |
-| herren |  | Eigentums- |
-| mit | heimen | wohnungen |
 | 2 Kindern | 2 000 DM | 1 500 DM |
 | 3 Kindern | 5 000 DM | 3 750 DM |
 | 4 Kindern | 9 000 DM | 6 750 DM |
@@ -701,46 +698,47 @@ generated_by: "pipeline/germany/convert.py"
   - **e)** Opfern der nationalsozialistischen Verfolgung und ihnen Gleichgestellten,
   - **f)** Personen, die nach dem Häftlingshilfegesetz anspruchsberechtigt sind,
   - sofern das Jahreseinkommen die in § 14 bestimmte Grenze nicht übersteigt. Die zuständige Stelle kann auf den Vorbehalt verzichten.
-  - **(2)** Soweit in diesem Gesetz oder in Rechts-
+  - **(2)** Soweit in diesem Gesetz oder in Rechtsvorschriften außerhalb dieses Gesetzes besondere Regelungen zugunsten von Wohnungsuchenden mit geringem Einkommen getroffen sind, gelten sie zugunsten des in Absatz 1 bezeichneten Personenkreises weiter.
+    - § 53 b
+    - Überleitungsvorschriften<br/>für Familienzusatzdarlehen
+  - **(1)** Die Vorschriften des § 27 in der Fassung des Wohnungsbauänderungsgesetzes 1965 sind anzuwenden auf Bauvorhaben, für welche die öffentlichen Mittel nach § 24 Abs. 2 oder 6 erstmalig nach dem 31. August 1965 bewilligt werden. Ist über einen Antrag auf Gewährung eines Familienzusatzdarlehens, der vor dem 1. September 1965 gestellt worden ist, bis zu diesem Zeitpunkt noch nicht entschieden worden, so ist der Entscheidung § 27 in der Fassung des Wohnungsbauänderungsgesetzes 1965 zugrunde zu legen; dabei ist das Familienzusatzdarlehen auf Antrag des Bauherrn oder Bewerbers für die erststellige Finanzierung zu bewilligen, soweit es nicht der Restfinanzierung dienen soll.
+  - **(2)** Soweit bei den in Absatz 1 bezeichneten Bauvorhaben bis zur Bewilligung der öffentlichen Mittel ein Antrag auf Gewährung eines Familienzusatzdarlehens noch nicht gestellt worden ist, weil die Voraussetzungen dafür erst auf Grund des § 27 in der Fassung des Wohnungsbauänderungsgesetzes 1965 eingetreten sind, kann der Antrag insoweit noch bis zum 31. Dezember 1965 gestellt werden; diese Frist ist eine Ausschlußfrist. Absatz 1 Satz 2 letzter Halbsatz gilt entsprechend.
+  - **(3)** Ist ein Familienzusatzdarlehen vor dem 1. September 1965 bewilligt worden und haben sich die für die Bewilligung maßgebenden Verhältnisse vor Ablauf des dritten Monats nach Bezugsfertigkeit zugunsten des Bauherrn oder Bewerbers geändert, so ist einer nach dem
   - **31.** August 1965 ergehenden Entscheidung über die Berücksichtigung dieser Verhältnisse § 27 in der Fassung des Wohnungsbauänderungsgesetzes 1965 zugrunde zu legen; Absatz 1 Satz 2 letzter Halbsatz gilt entsprechend."
 - **13.** § 55 wird wie folgt geändert:
   - **a)** Der bisherige Wortlaut wird Absatz 1.
   - **b)** Folgender Absatz 2 wird angefügt:
     - „(2) Soweit in Rechts- und Verwaltungsvorschriften auf die Vorschrift des § 14 dieses Gesetzes verwiesen wird, bezieht sich die Verweisung auf die Vorschrift in der Fassung des Wohnungsbauänderungsgesetzes 1965."
 
-## § 3 <span id="abschnitt-57" />
+## § 3 <span id="abschnitt-56" />
 
-- Die Regierung des Saarlandes wird ermächtigt, das Wohnungsbaugesetz für das Saarland in der vorschriften außerhalb dieses Gesetzes besongeltenden Fassung bekanntzumachen und dabei Undere Regelungen zugunsten von Wohnungsuchenstimmigkeiten des Wortlauts zu beseitigen.
-- den mit geringem Einkommen getroffen sind, gelten sie zugunsten des in Absatz 1 bezeichneten Personenkreises weiter.
-- § 53 b
-- Überleitungsvorschriften<br/>für Familienzusatzdarlehen
-- **(1)** Die Vorschriften des § 27 in der Fassung des Wohnungsbauänderungsgesetzes 1965 sind anzuwenden auf Bauvorhaben, für welche die öffentlichen Mittel nach § 24 Abs. 2 oder 6 erstmalig nach dem 31. August 1965 bewilligt werden. Ist über einen Antrag auf Gewährung eines Familienzusatzdarlehens, der vor dem 1. September 1965 gestellt worden ist, bis zu diesem Zeitpunkt noch nicht entschieden worden, so ist der Entscheidung § 27 in der Fassung des Wohnungsbauänderungsgesetzes 1965 zugrunde zu legen; dabei ist das Familienzusatzdarlehen auf Antrag des Bauherrn oder Bewerbers für die erststellige Finanzierung zu bewilligen, soweit
+- Die Regierung des Saarlandes wird ermächtigt, das Wohnungsbaugesetz für das Saarland in der geltenden Fassung bekanntzumachen und dabei Unstimmigkeiten des Wortlauts zu beseitigen.
 
-## § 4 <span id="abschnitt-58" />
+## § 4 <span id="abschnitt-57" />
 
 - Artikel II gilt nicht im Saarland.
 
-## §§ 5 <span id="abschnitt-59" />
+## §§ 5 <span id="abschnitt-58" />
 
 - Artikel III gilt nicht im Saarland.
 
-## Artikel VI Schlußvorschriften <span id="abschnitt-60" />
+## Artikel VI Schlußvorschriften <span id="abschnitt-59" />
 
-## § 1 Neubekanntmachung des Zweiten Wohnungsbaugesetzes <span id="abschnitt-61" />
+## § 1 Neubekanntmachung des Zweiten Wohnungsbaugesetzes <span id="abschnitt-60" />
 
-- Der Bundesminister für Wohnungswesen, Städtees nicht der Restfinanzierung dienen soll. bau und Raumordnung wird ermächtigt, das Zweite Wohnungsbaugesetz in der geltenden Fassung bekanntzumachen und dabei Unstimmigkeiten des (2) Soweit bei den in Absatz 1 bezeichneten<br/>Wortlauts zu beseitigen.
-- Bauvorhaben bis zur Bewilligung der öffentlichen Mittel ein Antrag auf Gewährung eines Familienzusatzdarlehens noch nicht gestellt worden ist, weil die Voraussetzungen dafür erst auf Grund des § 27 in der Fassung des Wohnungsbauänderungsgesetzes 1965 eingetreten sind, kann der Antrag insoweit noch bis zum 31. De-§ 2
-- Aufhebung des Gesetzes über Bindungen
+- Der Bundesminister für Wohnungswesen, Städtebau und Raumordnung wird ermächtigt, das Zweite Wohnungsbaugesetz in der geltenden Fassung bekanntzumachen und dabei Unstimmigkeiten des Wortlauts zu beseitigen.
 
-## für öffentlich geförderte Wohnungen ³) <span id="abschnitt-62" />
+## § 2 Aufhebung des Gesetzes über Bindungen für öffentlich geförderte Wohnungen ³) <span id="abschnitt-61" />
 
-- **(1)** Das Gesetz über Bindungen für öffentlich gezember 1965 gestellt werden; diese Frist ist eine förderte Wohnungen vom 23. Juni 1960 (Bundesge-Ausschlußfrist. Absatz 1 Satz 2 letzter Halbsatz setzbl. I S. 389, 402) wird aufgehoben.<br/>gilt entsprechend.<br/>(2) Soweit in Rechts- und Verwaltungsvorschriften auf die Vorschriften des Gesetzes über Bindungen (3) Ist ein Familienzusatzdarlehen vor dem<br/>für öffentlich geförderte Wohnungen verwiesen 1. September 1965 bewilligt worden und haben<br/>sich die für die Bewilligung maßgebenden Ver- wird, bezieht sich die Verweisung auf die entsprechenden Vorschriften des Gesetzes zur Sicherung hältnisse vor Ablauf des dritten Monats nach<br/>Bezugsfertigkeit zugunsten des Bauherrn oder<br/>Bewerbers geändert, so ist einer nach dem<sub> 5) Bundesgesetzbl. III 402-24</sub> der Zweckbestimmung von Sozialwohnungen (Wohnungsbindungsgesetz 1965) vom 24. August 1965 (Bundesgesetzbl. I S. 945, 954).
+- **(1)** Das Gesetz über Bindungen für öffentlich geförderte Wohnungen vom 23. Juni 1960 (Bundesgesetzbl. I S. 389, 402) wird aufgehoben.
+- **(2)** Soweit in Rechts- und Verwaltungsvorschriften auf die Vorschriften des Gesetzes über Bindungen für öffentlich geförderte Wohnungen verwiesen wird, bezieht sich die Verweisung auf die entsprechenden Vorschriften des Gesetzes zur Sicherung der Zweckbestimmung von Sozialwohnungen (Wohnungsbindungsgesetz 1965) vom 24. August 1965 (Bundesgesetzbl. I S. 945, 954).
+- 5\) Bundesgesetzbl. III 402-24
 
-## § 3 Geltung in Berlin <span id="abschnitt-63" />
+## § 3 Geltung in Berlin <span id="abschnitt-62" />
 
 - Dieses Gesetz gilt nach Maßgabe des § 13 Abs. 1 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1) auch im Land Berlin. Rechtsverordnungen, die auf Grund dieses Gesetzes erlassen werden, gelten im Land Berlin nach § 14 des Dritten Überleitungsgesetzes.
 
-## § 4 Inkrafttreten <span id="abschnitt-64" />
+## § 4 Inkrafttreten <span id="abschnitt-63" />
 
 - Dieses Gesetz tritt am 1. September 1965 in Kraft.
 - Die Bundesregierung hat dem vorstehenden Gesetz die nach Artikel 113 des Grundgesetzes erforderliche Zustimmung erteilt.

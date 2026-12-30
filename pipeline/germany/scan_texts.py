@@ -27,7 +27,7 @@ from germany.gazette_pdf import wrap  # noqa: E402
 from germany.gazette_texts import fill, squeeze, start  # noqa: E402
 from germany.orders import letters  # noqa: E402
 from germany.scan_pdf import ScanReader  # noqa: E402
-from germany.treaties import _text  # noqa: E402
+from germany.treaties import _text, lines_apart, order, plain  # noqa: E402
 
 RAW = ROOT / "data/raw/germany/scans"
 MEDIA = "https://media.offenegesetze.de/"
@@ -79,7 +79,7 @@ def gaps(nodes: list) -> list[tuple[str, str]]:
 def convert(ident: str) -> tuple[str, list[str], ScanReader, list]:
     file, first, last, begin, end, *_ = TEXTS[ident]
     numbers = list(range(first, last + 1))
-    reader = ScanReader(download(file), numbers)
+    reader = ScanReader(download(file), numbers, tables=ident != "regulations/intwarenbez_bkv")  # tariff() reads that one
     errors = list(reader.notes)
     printed = letters("".join(w[0] for sheet in reader.sheets for w in sheet.words))
     whole = letters("".join(map(_text, reader.items)) + "".join(reader.dropped))
@@ -92,9 +92,11 @@ def convert(ident: str) -> tuple[str, list[str], ScanReader, list]:
     if end and until is None:
         return "", [*errors, "the end was not found"], reader, []
     reader.items, reader.dropped = reader.items[at:until], []
+    errors += order(reader.items, reader.raw(), reader.few)  # columns read across each other
+    across = [(x.leaf, x.text.strip()[:60], "Reihenfolge der Wörter") for x in lines_apart(reader.items, plain(reader.raw()))[1]]
     reader.only_german()
     reader.same_signs()
-    doubts = reader.doubts(numbers)
+    doubts = reader.doubts(numbers) + across
     reader.dropped = []
     before = letters("".join(map(_text, reader.items)))
     doubts += reader.tariff(download(file))
@@ -124,7 +126,7 @@ def mark(ident: str, doubts: list, printed_first: int) -> None:
     head, page = path.read_text(encoding="utf-8").removeprefix("---\n").split("\n---\n", 1)
     lines = [x for x in head.split("\n") if not re.match(r"recognised:|uncertain:", x)]
     at = next(i for i, x in enumerate(lines) if x.startswith("wording_source_url:")) + 1
-    places = [f"S. {printed_first + n}: „{word}“ in „{around}“" if n >= 0 else f"Nummerierung: {around}" for n, word, around in doubts]
+    places = [f"S. {printed_first + n}: Reihenfolge der Wörter in „{word}“" if around == "Reihenfolge der Wörter" else f"S. {printed_first + n}: „{word}“ in „{around}“" if n >= 0 else f"Nummerierung: {around}" for n, word, around in doubts]
     lines[at:at] = ["recognised: true", *([f"uncertain: {json.dumps(places, ensure_ascii=False)}"] if places else [])]
     path.write_text("---\n" + "\n".join(lines) + "\n---\n" + page, encoding="utf-8", newline="\n")
 
