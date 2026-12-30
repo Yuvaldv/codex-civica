@@ -282,7 +282,7 @@ noted in `info.jsonl` and deleted. It needs pdfplumber, poppler and LibreOffice 
 
 - The files hold two columns, Hebrew and English. The page has the Hebrew one; the file has the others.
 - `treaties/israel/without-text.json` holds the treaties that have only a link: files, scanned or not, that could not
-  be read with certainty. Each run prints the reasons.
+  be read with certainty. Each run prints the reasons. In December 2026: 173 of 1,280 treaties, and 18 of 146 extension orders.
 - PDF: every word of the Hebrew column must also be found by `pdftotext`, and the other way round. Word: the same
   against LibreOffice's plain text, which also supplies the automatic numbers.
 - Subject, party and dates come from the collection's index (a PDF of 2017). A few numbers in the list belong to
