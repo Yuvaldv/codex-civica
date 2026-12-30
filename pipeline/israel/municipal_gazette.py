@@ -26,7 +26,7 @@ from israel.gazette import FILES  # noqa: E402
 LIST = municipal.ROOT / "data" / "missing" / "municipal.json"
 PDFS = municipal.ROOT / "data" / "raw" / "israel" / "gazette"
 _NEXT = re.compile(r"(?:חוק עזר ל|הודעה|תיקון טעות|אימוץ)")
-_DATE = re.compile(r'(?:[א-ל]{1,2}["\'״][א-ט]?|[א-ל][\'׳]) ב?[א-ת\' ]{2,12} ?(?:ב\' )?ה?תש[א-ת"]{2,5} ?\(\d{1,2} ב[א-ת]+ \d{4}\)(?=.{0,12}\(?חמ |.{0,3}אני מאשר)')  # the day of signing, with the ministry's number of the file
+_DATE = re.compile(r'(?:[א-ל]{1,2}["\'״][א-ט]?|[א-ל][\'׳]) ב?[א-ת\' ]{2,12} ?(?:ב\' )?ה?תש[א-ת"״]{2,5} ?\(\d{1,2} ב[א-ת]+ \d{4}\)(?=.{0,12}\(?חמ |.{0,3}אני מאשר)')  # the day of signing, with the ministry's number of the file
 _SCHEDULE = re.compile(r"^(?:ה?תוספת)(?: ?(?:ה?(?:ראשונה|שני[יה]{1,2}|שלישית|רביעית|חמישית))|$)")
 _NOTE = re.compile(r'^<sup>[\d ]+</sup> ?(?:ס"ח|ק"ת|דיני|י"פ|נ"ח|ע"ר|פק"ת|חא"י|דמ"י|קת"ח)')
 _FOOTNOTE_MARK = re.compile(r" ?<sup>[\d ,א-ד]+</sup>")
@@ -128,7 +128,33 @@ def page(old: str, title: str, body: str, entry: dict, schedule: int | None) -> 
     return render_frontmatter(front) + text
 
 
+def typed(number: str) -> str:
+    """A text typed from an official page: data/missing/municipal-texts/<number>.md, a JSON head and the body."""
+    _, head, body = (municipal.TEXTS / f"{number}.md").read_text(encoding="utf-8").split("---\n", 2)
+    head = json.loads(head)
+    row, authority = municipal.row_of(number)
+    ministry = municipal.MINISTRY + row["מזהה נושא"]
+    url, title, whole = head.get("file"), head["title"], head.get("as_enacted")
+    front = [f"title: {quote(title)}", "hide_table_of_contents: true", f"authority: {quote(row['גוף מוניציפלי'])}",
+             f"authority_type: {quote(authority['סוג גוף'])}", f"district: {quote(authority['מחוז'])}", f"subject: {quote(row['נושא'])}",
+             f"publication_date: {head['date']}", *["text_version: as_enacted"] * bool(whole), *["changed_later: true"] * ("later" in head),
+             f"source_name: {quote('משרד המשפטים, רשומות' if url else 'משרד הפנים, מבט פנים לרשויות')}",
+             f"source_url: {quote(url or ministry)}", f"source_revised_at: {quote(head['date'] if whole else row['תאריך עדכון'])}",
+             "generated_by: pipeline/israel/municipal_gazette.py"]
+    day = lambda d: ".".join(str(int(n)) for n in reversed(d.split("-")))  # noqa: E731
+    text = f"# {title}\n\n{body.strip()}\n"
+    if url:
+        text += f"\n## מקורות רשמיים: הפרסום המקורי\n\n- [{head['booklet']} ({day(head['date'])})]({url}#page={head['page']})\n"
+    if "later" in head:
+        text += "\n## מקורות רשמיים: פרסומים מאוחרים יותר\n\n"
+        for x in head["later"]:
+            text += f"- [תיקון: ק\"ת, חיקוקי שלטון מקומי {x['booklet'].split('-')[0]} ({day(x['booklet'].split('-', 1)[1])})]({x['file']})\n"
+    return render_frontmatter(front) + text
+
+
 def main() -> int:
+    for path in sorted(municipal.TEXTS.glob("*.md")):
+        (municipal.PAGES_DIR / path.name).write_text(typed(path.stem), encoding="utf-8")
     entries = json.loads(LIST.read_text(encoding="utf-8"))
     with ProcessPoolExecutor() as pool:
         for number, title, body, schedule in pool.map(convert, entries.items()):

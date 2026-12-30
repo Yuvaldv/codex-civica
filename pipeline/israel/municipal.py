@@ -38,7 +38,11 @@ from israel.web import USER_AGENT, get_json  # noqa: E402
 ROOT = Path(__file__).resolve().parents[2]
 PAGES_DIR = ROOT / "municipal" / "israel"
 FROM_GAZETTE = json.loads((ROOT / "data" / "missing" / "municipal.json").read_text(encoding="utf-8"))  # see municipal_gazette.py
+BY_NAME = json.loads((ROOT / "data" / "missing" / "municipal-names.json").read_text(encoding="utf-8"))
+# Files that were read and are the listed bylaw, though the list gives them another name: {number: title, "" for the file's own}.
+NAMES = BY_NAME["names"]
 CACHE_DIR = ROOT / "data" / "raw" / "israel" / "municipal"
+TEXTS = ROOT / "data" / "missing" / "municipal-texts"  # typed from an official page, see municipal_gazette.py
 BY_HAND = ROOT / "data" / "missing" / "bylaws"  # files that the archive lacks, downloaded from the ministry's site
 ARCHIVE = "https://www.over.org.il/api"
 MINISTRY = "https://mabat-pnim.moin.gov.il/results/DocumentSearch/2/3#/subject/"
@@ -95,6 +99,13 @@ def _rows(dataset: str) -> list[dict]:
         rows += page
         if len(page) < 500:
             return rows
+
+
+def row_of(number: str) -> tuple[dict, dict]:
+    """The ministry's row of a bylaw, and that of its authority."""
+    rows, bodies = (json.loads((CACHE_DIR / f"{n}.json").read_text(encoding="utf-8")) for n in ("bylaws", "authorities"))
+    row = next(r for r in rows if r["מזהה מסמך"] == number)
+    return row, next(a for a in bodies if a["גוף מוניציפלי"] == row["גוף מוניציפלי"] and a["קוד סוג ארגון"] == "4")
 
 
 def list_datasets() -> dict[str, str]:
@@ -207,7 +218,7 @@ def convert_one(job: tuple) -> tuple[str, str, str]:
         law, raw = parse(path, doc_id, source)
     except Unsupported as e:
         return doc_id, "", f"unsupported: {str(e).splitlines()[0]}"
-    if not same_bylaw(row["שם חוק"], law.title, row["גוף מוניציפלי"]):
+    if doc_id not in NAMES and not same_bylaw(row["שם חוק"], law.title, row["גוף מוניציפלי"]):
         return doc_id, "", "the file holds another bylaw"
     if any(a.citation.startswith("בוטל") for a in law.history):
         return doc_id, "", "repealed"
@@ -215,7 +226,10 @@ def convert_one(job: tuple) -> tuple[str, str, str]:
     if errors := verify(raw, body):
         return doc_id, "", "; ".join(errors)
     # As checked, but with the editor's remarks on the wording at the end.
+    law.title, printed = NAMES.get(doc_id) or law.title, law.title
     body = render_body(law, LABELS, lambda run: None, aside=remarks.is_remark)
+    if printed.startswith("צבא"):  # the order at the head of the notices of Judea and Samaria
+        body = body.replace("\n\n", f"\n\n- {printed}\n\n", 1)
     return doc_id, frontmatter(law, row, authority, repeal_note(row, repeal, law)) + body, ""
 
 
@@ -240,7 +254,7 @@ def main() -> int:
         for i, page in pages.items():
             (PAGES_DIR / f"{i}.md").write_text(page, encoding="utf-8")
         for old in PAGES_DIR.glob("[0-9]*.md"):  # repealed since, or no longer convertible
-            if old.stem not in pages and old.stem not in FROM_GAZETTE:
+            if old.stem not in pages and old.stem not in FROM_GAZETTE and not (TEXTS / old.name).exists():
                 old.unlink()
     names = {r["מזהה מסמך"]: r["שם חוק"] for r in rows}
     for i, _, reason in results:

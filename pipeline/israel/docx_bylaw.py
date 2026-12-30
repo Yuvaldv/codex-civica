@@ -28,7 +28,7 @@ _DP = "{http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing}d
 _ALTERNATE = "{http://schemas.openxmlformats.org/markup-compatibility/2006}AlternateContent"  # a drawing, given twice
 _IMAGES = ("blip", "imagedata", "OLEObject")
 
-TITLES = {"heading 1", "Normal1", "Normal2", "Normal3"}
+TITLES = {"heading 1", "Normal1", "Normal2", "Normal3", "Normal4"}
 _TITLE = re.compile(r"חוק עזר ל\S.*\d{4}$", re.S)  # in any style
 HISTORY = {"#איזכור", "#איזכור1", "#"}
 SECTION_TITLE = {"#כותרתסעיף"}

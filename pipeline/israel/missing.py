@@ -212,7 +212,7 @@ def missing_bylaws() -> dict[str, str]:
     out = {}
     for row in sorted(rows, key=lambda r: r["תאריך עדכון"], reverse=True):
         doc_id = row["מזהה מסמך"]
-        if doc_id in here or municipal._key(row) in over:
+        if doc_id in here or doc_id in municipal.BY_NAME["listed_twice"] or municipal._key(row) in over:
             continue
         reason = municipal.convert_one((row, authorities[row["גוף מוניציפלי"]], None))[2]
         if reason and reason != "repealed" and key(row) not in known:
