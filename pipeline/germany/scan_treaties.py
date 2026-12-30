@@ -28,7 +28,7 @@ from germany.fetch_treaties import RAW  # noqa: E402
 from germany.gazette_pdf import Line  # noqa: E402
 from germany.scan_pdf import KEPT, ScanReader, read_page, vocabulary  # noqa: E402
 from germany.scan_texts import gaps  # noqa: E402
-from germany.treaties import FIRST_DIGITAL, OUT, entries, kind_of, pages  # noqa: E402
+from germany.treaties import drop, entries, FIRST_DIGITAL, kind_of, OUT, pages  # noqa: E402
 
 MEDIA = "https://media.offenegesetze.de/bgbl2/"
 
@@ -221,7 +221,7 @@ def main() -> int:
                 failed[ident] = errors
             if not args.dry_run:
                 if errors:
-                    (OUT / f"{ident}.md").unlink(missing_ok=True)
+                    drop(OUT / f"{ident}.md")
                 else:
                     treaties.write(by_id[ident], body, facts, {"recognised": True, "uncertain": facts["doubts"], "generated_by": "pipeline/germany/scan_treaties.py"})
             (folder / f"{ident}.md").write_text(body, encoding="utf-8")

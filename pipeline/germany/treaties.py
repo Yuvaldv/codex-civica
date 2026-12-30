@@ -285,6 +285,12 @@ def write(x: dict, body: str, facts: dict, more: dict) -> None:
     (OUT / f"{x['id']}.md").write_text(f"{head}# {x['title']}\n\n{body}", encoding="utf-8", newline="\n")
 
 
+def drop(path: Path) -> None:
+    """Takes away a text that fails the checks now. A page that says that the text is missing stays; see missing.py."""
+    if path.exists() and "\nmissing_text: true" not in path.read_text(encoding="utf-8").split("\n---\n", 1)[0]:
+        path.unlink()
+
+
 def safe(job):
     try:
         return convert(*job)
@@ -321,7 +327,7 @@ def main() -> int:
     report.write_text(json.dumps(known, ensure_ascii=False, indent=1), encoding="utf-8")
     for ident, body, facts, errors in results:
         if errors and not args.dry_run:
-            (OUT / f"{ident}.md").unlink(missing_ok=True)
+            drop(OUT / f"{ident}.md")
         if errors or args.dry_run:
             continue
         write(by_id[ident], body, facts, {"generated_by": "pipeline/germany/treaties.py"})

@@ -24,7 +24,7 @@ sys.path.insert(0, str(ROOT / "pipeline"))
 from common.frontmatter import render_frontmatter  # noqa: E402
 from germany.gazette_pdf import Line, Reader  # noqa: E402
 from germany.orders import MONTHS, pdf_text, unsealed  # noqa: E402
-from germany.treaties import FRAME, OUT, compared, find, kind_of, page_of, subject  # noqa: E402
+from germany.treaties import compared, drop, find, FRAME, kind_of, OUT, page_of, subject  # noqa: E402
 
 RAW = ROOT / "data/raw/germany/bgbl"
 DAY = r"(\d{1,2})\. (" + "|".join(MONTHS) + r") (\d{4})"
@@ -127,7 +127,7 @@ def main() -> int:
         report.write_text(json.dumps(known, ensure_ascii=False, indent=1), encoding="utf-8")
         for number, body, facts, errors in results:
             if errors:
-                (OUT / f"{name(number)}.md").unlink(missing_ok=True)
+                drop(OUT / f"{name(number)}.md")
             else:
                 write(number, ready[number], body, facts)
     print(f"{len(results) - len(failed)} of {len(ready)} passed ({len(wanted) - len(ready)} not downloaded)")
