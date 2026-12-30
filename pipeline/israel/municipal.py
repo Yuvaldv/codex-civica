@@ -41,6 +41,7 @@ FROM_GAZETTE = json.loads((ROOT / "data" / "missing" / "municipal.json").read_te
 BY_NAME = json.loads((ROOT / "data" / "missing" / "municipal-names.json").read_text(encoding="utf-8"))
 # Files that were read and are the listed bylaw, though the list gives them another name: {number: title, "" for the file's own}.
 NAMES = BY_NAME["names"]
+MISFILED = BY_NAME["misfiled"]  # {number: its true subject}
 CACHE_DIR = ROOT / "data" / "raw" / "israel" / "municipal"
 TEXTS = ROOT / "data" / "missing" / "municipal-texts"  # typed from an official page, see municipal_gazette.py
 BY_HAND = ROOT / "data" / "missing" / "bylaws"  # files that the archive lacks, downloaded from the ministry's site
@@ -230,6 +231,9 @@ def convert_one(job: tuple) -> tuple[str, str, str]:
     body = render_body(law, LABELS, lambda run: None, aside=remarks.is_remark)
     if printed.startswith("צבא"):  # the order at the head of the notices of Judea and Samaria
         body = body.replace("\n\n", f"\n\n- {printed}\n\n", 1)
+    if doc_id in MISFILED:  # another bylaw of the town, which the list lacks, under a wrong name
+        body = body.rstrip() + f"\n\n- <small>במאגר משרד הפנים הקובץ רשום בשם אחר: {' '.join(row['שם חוק'].split())}.</small>\n"
+        row = {**row, "נושא": MISFILED[doc_id]}
     return doc_id, frontmatter(law, row, authority, repeal_note(row, repeal, law)) + body, ""
 
 

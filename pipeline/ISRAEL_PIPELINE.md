@@ -83,7 +83,7 @@ on validity, updated sums or orders made under a provision, stay in the text.
 `pipeline/israel/missing.py` writes a page for each law, regulation and bylaw that is known and has no text here:
 what is missing, the official files and whom to ask. Run it after the scripts of these collections. The pages
 have `missing_text: true`: the site labels them נוסח חסר, and keeps them from search engines, from the sitemap and
-from the search inside texts. 1 law and 3 bylaws (2026-12-30).
+from the search inside texts. 1 law and 2 bylaws (2026-12-30).
 The Knesset's files of the laws are in `data/missing/israel-laws.json`. Eleven laws without a consolidated text show the
 text as published (`text_version: as_enacted`, labelled נוסח מקורי): `data/missing/laws/<id>.md` holds the texts, read from
 the official files and compared with them by eye, and `pipeline/israel/original_laws.py` makes the pages; run it before
@@ -186,11 +186,13 @@ top. gov.il gives the list of files only to its own page, so `gov_page.js` opens
 double the size of the repository, and the pages can be made again from the `.docx` files.
 
 Of 7,791 listed bylaws, 1,287 rows are marked repealed and left out, and 218 are listed twice (same authority and
-title; the last updated is kept). 6,216 are on the site from these files. The others: 48 have no `.docx` (the archive's download of
-one subject, איכות הסביבה, stopped midway), 19 files hold another bylaw than the one listed, and one is a screenshot.
-Most come from the gazette or from a file downloaded by hand (below); 3 are still missing: 13000, 13217, 15102.
-Their councils' sites refuse automated visits (Elkana's does not list it). The NYU Faculty Digital Archive (archive.nyu.edu) has scans
-of the Interior Ministry's files on them, not checked yet: handles 2451/66143, 66939, 66595, 66894, 66345.
+title; the last updated is kept). 6,217 are on the site from these files. The others: 48 have no `.docx` (the archive's download of
+one subject, איכות הסביבה, stopped midway), 18 files hold another bylaw than the one listed, and one is a screenshot.
+Most come from the gazette or from a file downloaded by hand (below); 2 are still missing: 13000 (Elkana) and 13217 (Beit Arye).
+The ministry's own site has the same wrong file for 13217 (downloaded 2026-12-30), and neither town's site has its bylaw. The NYU
+Faculty Digital Archive (archive.nyu.edu) has scans of the ministry's files on them, not checked yet: handles 2451/66143, 66939.
+15102 is listed as a bylaw of מודיעין עילית on signs (2022), but its file is the town's bylaw on products from animals, which
+replaced 13239 and is not in the list; it is on the site under its own name. No trace of a 2022 bylaw on signs was found.
 The Ministry of Justice's own online archive lacks some 390 booklets of חיקוקי שלטון מקומי: 96–195 (10.1981–9.1983), 290–435
 (1985–1990), and most of 466–563 and 642–679. A file often has another name
 than the list, such as the town's own instead of "אימוץ חוק עזר לדוגמה". `data/missing/municipal-names.json` names the files
