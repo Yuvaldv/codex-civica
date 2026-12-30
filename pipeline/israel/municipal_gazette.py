@@ -129,7 +129,8 @@ def page(old: str, title: str, body: str, entry: dict, schedule: int | None) -> 
 
 
 def typed(number: str) -> str:
-    """A text typed from an official page: data/missing/municipal-texts/<number>.md, a JSON head and the body."""
+    """A text typed from an official page: data/missing/municipal-texts/<number>.md, a JSON head and the body.
+    `undated`: the booklet is not the first publication."""
     _, head, body = (municipal.TEXTS / f"{number}.md").read_text(encoding="utf-8").split("---\n", 2)
     head = json.loads(head)
     row, authority = municipal.row_of(number)
@@ -137,14 +138,14 @@ def typed(number: str) -> str:
     url, title, whole = head.get("file"), head["title"], head.get("as_enacted")
     front = [f"title: {quote(title)}", "hide_table_of_contents: true", f"authority: {quote(row['גוף מוניציפלי'])}",
              f"authority_type: {quote(authority['סוג גוף'])}", f"district: {quote(authority['מחוז'])}", f"subject: {quote(row['נושא'])}",
-             f"publication_date: {head['date']}", *["text_version: as_enacted"] * bool(whole), *["changed_later: true"] * ("later" in head),
+             *[f"publication_date: {head['date']}"] * ("undated" not in head), *["text_version: as_enacted"] * bool(whole), *["changed_later: true"] * ("later" in head),
              f"source_name: {quote('משרד המשפטים, רשומות' if url else 'משרד הפנים, מבט פנים לרשויות')}",
              f"source_url: {quote(url or ministry)}", f"source_revised_at: {quote(head['date'] if whole else row['תאריך עדכון'])}",
              "generated_by: pipeline/israel/municipal_gazette.py"]
     day = lambda d: ".".join(str(int(n)) for n in reversed(d.split("-")))  # noqa: E731
     text = f"# {title}\n\n{body.strip()}\n"
     if url:
-        text += f"\n## מקורות רשמיים: הפרסום המקורי\n\n- [{head['booklet']} ({day(head['date'])})]({url}#page={head['page']})\n"
+        text += f"\n## מקורות רשמיים{': הפרסום המקורי' if 'undated' not in head else ''}\n\n- [{head['booklet']} ({day(head['date'])})]({url}#page={head['page']})\n"
     if "later" in head:
         text += "\n## מקורות רשמיים: פרסומים מאוחרים יותר\n\n"
         for x in head["later"]:
