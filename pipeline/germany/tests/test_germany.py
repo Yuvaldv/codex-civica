@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import importlib.util
+import json
 import sys
 import unittest
 from pathlib import Path
@@ -218,6 +219,34 @@ class Gazette(unittest.TestCase):
         texts = [x.text for x in _lines(chars, 1)]
         self.assertIn("mit", texts)
         self.assertTrue(any("Bauherrn" in t for t in texts), texts)
+
+
+class Missing(unittest.TestCase):
+    def test_what_a_reader_can_do(self):
+        from germany.missing import body, notes_of
+        page = "# T\n\n## Hinweise der Quelle <span id=\"hinweise-der-quelle\" />\n\n- <small>Nur mit Überschrift aufgenommen<br/>IdF d. Art. 1</small>\n"
+        self.assertEqual(notes_of(page), ["Nur mit Überschrift aufgenommen", "IdF d. Art. 1"])
+        text = body("luftvodv_1", {"published_in": ["BAnz 1994, 1"], "source_url": "https://example.org/"}, notes_of(page))
+        self.assertIn("Sie schreibt dazu: „Nur mit Überschrift aufgenommen“", text)
+        for who in ("service@bundesanzeiger.de", "poststelle@baf.bund.de", "poststelle@bfj.bund.de", "contact@justsocial.io"):
+            self.assertIn(who, text)
+        self.assertIn("Einen Grund nennt sie nicht", body("x", {"published_in": ["GVBl HE 1946, 1"], "source_url": "https://example.org/"}, []))
+
+    def test_every_missing_text_is_explained(self):
+        root = Path(__file__).resolve().parents[3]
+        pages = [p.read_text(encoding="utf-8") for c in ("laws", "regulations", "notices") for p in (root / c / "germany").glob("*.md")]
+        missing = [t for t in pages if "\nmissing_text: true" in t.split("\n---\n")[0]]
+        self.assertTrue(missing)
+        for text in missing:
+            for heading in ("Was fehlt", "Warum er fehlt", "Was Sie tun können", "Amtliche Quellen"):
+                self.assertEqual(text.count(f"\n## {heading} <"), 1)
+
+    def test_a_treaty_has_a_page_or_a_link_and_not_both(self):
+        folder = Path(__file__).resolve().parents[3] / "treaties/germany"
+        listed = json.loads((folder / "without-text.json").read_text(encoding="utf-8"))
+        self.assertEqual(len({x["id"] for x in listed}), len(listed))
+        self.assertEqual([x["id"] for x in listed if (folder / f"{x['id']}.md").exists()], [])
+        self.assertTrue(all(x["url"].startswith(("https://media.offenegesetze.de/", "https://www.recht.bund.de/")) for x in listed))
 
 
 if __name__ == "__main__":
