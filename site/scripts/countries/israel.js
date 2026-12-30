@@ -257,12 +257,7 @@ function compared(id) {
 const byName = (a, b) => a.name.localeCompare(b.name, 'he', {numeric: true});
 
 module.exports = {
-  laws: {
-    describe: describeLaw, page: lawPage, futureSections,
-    // The form is in the booklet of the law or of an amendment: all of them are listed at the foot of the page.
-    editText: markdown => (markdown.includes('\n## מקורות רשמיים: הפרסום המקורי והתיקונים\n')
-      ? markdown.replace(/^.*\(הטופס הושמט\).*$/gm, line => `${line} <small class="site-note" data-pagefind-ignore>[לפרסומים המקוריים בתחתית הדף](#מקורות-רשמיים-הפרסום-המקורי-והתיקונים)</small>`) : markdown),
-  },
+  laws: {describe: describeLaw, page: lawPage, futureSections},
   regulations: {
     describe: describeRegulation,
     sort: (a, b) => a.name.localeCompare(b.name, 'he'),
