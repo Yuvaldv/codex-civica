@@ -212,7 +212,7 @@ def why(x: dict, issue: list[dict], failed: list[str]) -> tuple[list[str], bool]
     return ["Das Heft gibt es nur als Scan. Sein Text wird noch mit einer Texterkennung gelesen und geprüft."], True
 
 
-def write_treaties() -> int:
+def write_treaties(only_new: bool = False) -> int:
     """A page for each treaty of the gazette's index that has no text here; those that are not needed any more go."""
     read = lambda path: json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}  # noqa: E731
     failed = read(RAW / "bgbl2/failed.json") | read(RAW / "bgbl2/scans-failed.json")
@@ -238,6 +238,16 @@ def write_treaties() -> int:
             f"https://www.recht.bund.de/bgbl/2/{number}/VO.html", [reason], True)
     here = {p.stem: p for p in TREATIES.glob("bgbl2-*.md")}
     count = 0
+    if only_new:  # also safe while treaties are being converted: no page that exists is touched
+        for ident in want.keys() - here.keys():
+            text = want[ident]()
+            try:
+                with open(TREATIES / f"{ident}.md", "x", encoding="utf-8", newline="\n") as out:
+                    out.write(text)
+                count += 1
+            except FileExistsError:
+                pass
+        return count
     for ident, path in here.items():
         if ident not in want and is_missing(path):
             path.unlink()
@@ -251,5 +261,8 @@ def write_treaties() -> int:
 
 
 if __name__ == "__main__":
+    if "--new" in sys.argv:
+        print(write_treaties(only_new=True), "treaties without any page have one now")
+        raise SystemExit
     print(write_pages(), "pages say what is missing and who can help")
     print(write_treaties(), "treaties have such a page with a link to the gazette")
