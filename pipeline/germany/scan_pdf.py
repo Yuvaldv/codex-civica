@@ -590,7 +590,7 @@ class ScanReader(Reader):
             if PRINTER.match(text):  # stands on its own next to the imprint, and does not end it
                 self.dropped.append(text)
                 continue
-            if inside == x.leaf and isinstance(x, Line) and (x.centre or x.bold or re.fullmatch(r"(?:Bekanntmachung|Gesetz|Verordnung|Abkommen|Vereinbarung|Hinweis)", text)) and re.match(r"(?:Bekanntmachung|Gesetz|Verordnung|Berichtigung|Hinweis|Abkommen|Vertrag|Vereinbarung|Übereinkommen|Protokoll|Artikel|Anlage|Anhang|§|\w+ (?:Verordnung|Gesetz))", text) and len(text) < 90 and text != "Bekanntmachungen,":  # the imprint has this word on a line of its own
+            if inside == x.leaf and isinstance(x, Line) and (x.centre or x.bold or re.fullmatch(r"(?:Bekanntmachung|Gesetz|Verordnung|Abkommen|Vereinbarung|Hinweis)", text)) and re.match(r"(?:Bekanntmachung|Gesetz|Verordnung|Berichtigung|Hinweis|Abkommen|Vertrag|Vereinbarung|Übereinkommen|Protokoll|Artikel|Anlage|Anhang|§|\w+ (?:Verordnung|Gesetz))", text) and len(text) < 90 and not re.match(r"Bekanntmachungen(?:,$| sowie .*veröffentlicht)", text):  # the imprint has this word at the beginning of a line
                 inside = None
             elif closed and not re.search(r"Bundesanzeiger|Postvertriebsst|Postfach|Gebühr bezahlt|\bZ ?\d{4,5}|[\d.,]+ ?%|[Ss]teuersatz|steuer enthalten", text):
                 inside = None

@@ -559,6 +559,7 @@ class Reader:
         # Where the versions stand one after the other, a list of names belongs to the wording before it.
         in_turn = any(others.get(x, 0) > 0.25 * total["Deutsch"] for x in ("Englisch", "Französisch"))
         kept, left_out, german, before, self.lists = [], Counter(), set(), None, []
+        already = len(self.dropped)
         for item, lang in zip(self.items, langs):
             german |= {item.leaf} if lang == "Deutsch" else set()
             if lang == "Deutsch" or lang not in (None, "andere Sprache", "andere Schrift") and on_leaf[item.leaf, lang] >= on_leaf[item.leaf, "andere Sprache"]:
@@ -572,6 +573,10 @@ class Reader:
                 left_out[item.leaf] += len(text.split())
                 if lang == "andere Sprache" and item.leaf in names and item.leaf not in self.lists:
                     self.lists.append(item.leaf)
+        if self.lists and total["andere Sprache"] < 0.8 * sum(total.values()) and not [x for x, n in self.foreign.items() if n > 30 and x != "andere Sprache"]:
+            # Names of animals or of substances and nothing in a language that we can name: all of it stays.
+            self.dropped, self.foreign, self.lists = self.dropped[:already], Counter(), []
+            return
         self.items = kept
         if any(item.leaf in names and item.leaf not in self.lists for item in kept):
             self.lists = []  # the German list is there; the others are those of the other languages
