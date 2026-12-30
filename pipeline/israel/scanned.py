@@ -349,6 +349,8 @@ _STRAY = re.compile(r"""(?<![\w"'.(/-])[ה-ת](?![\w"'.)/׳״־-])""")  # a lett
 _FOOT = re.compile(r"כתבי ?[- ]?אמנה|^\W*\d{1,4}\W*$|^\W*(?:עמוד|עמ')\W*\d+")
 
 
+_RUNNING = re.compile(r"כתבי ?[- ]?אמנה\W*\d{2,4}\W*כרך|^\W*אמנה\W*\d{2,4}\W*כרך|כרך \d+\W*כתבי ?[- ]?אמנה")
+_IMPRINT = re.compile(r"ISSN|0334\W*3286|סודר בסדר|ב?דפוס הממשלה|ב?מדפי[סם] הממשלתי")
 _PRINTER = re.compile(r"המחיר ?:? ?\d|המדפיס הממשלתי|^\W*ה?תוכן\W*$|^\W*עמוד\W*\d*\W*$|ISSN")
 
 
@@ -509,6 +511,9 @@ class Scan:
             bottom = max(r.y for r in rows)
             edges = {id(r) for r in self._edges(rows)}
             foot = min([r.y for r in rows if id(r) in edges and "כתבי" in r.text and "אמנה" in r.text and r.y > bottom - 200] or [1e9])
+            for r in rows:  # the running foot and the printer's lines, wherever the columns put them
+                if (_RUNNING.search(r.text) or _IMPRINT.search(r.text)) and r.y > max(bottom - 450, bottom * 0.6):
+                    foot = min(foot, r.y - r.size * 0.4)
             keep = []
             for r in rows:
                 again = edge[_key(r.text)] >= max(3, pages * 0.2) and not re.match("(?:סעיף|פרק|סימן|חלק|נספח)", r.text)

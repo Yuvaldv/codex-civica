@@ -16,6 +16,7 @@ from __future__ import annotations
 import re
 from collections.abc import Callable
 from dataclasses import dataclass, replace
+from html import unescape
 from urllib.parse import quote
 
 from common.law_model import Amendment, Law, Node, Run, Source, flatten, walk
@@ -170,7 +171,7 @@ def parse_inline(s: str) -> list[Run]:
     i = 0
     while i < len(s):
         if m := _PLAIN.match(s, i):
-            _append_text(runs, m.group(0))
+            _append_text(runs, re.sub("&[lg]t;", lambda e: unescape(e[0]), m.group(0)))
             i = m.end()
             continue
         two = s[i:i + 2]
@@ -949,6 +950,8 @@ def _tidy(text: str) -> str:
     """Remove marks that carry no text, and mend slips of the source."""
     text = re.sub(r"<wbr ?/?>|<nowiki></nowiki>|\{\{(?:עמודות-(?:התחלה|סוף)(?:\|[^{}]*)?|סוף|-)\}\}", "", text)
     text = re.sub(r"^<br ?/?>[ \t]*$", "", text, flags=re.M).replace("</br>", "<br>").replace("&nbsp;", " ")
+    text = re.sub(r"&(?!lt;|gt;|amp;)(?:[a-z]+|#\d+);", lambda m: unescape(m[0]), text)
+    text = re.sub(r"(?<=\[\[)https?://[^|\[\]\n]+(?=\|)", lambda m: m[0].strip().replace(" ", "%20"), text)
     text = re.sub(r"\|\s*(?:רוחב|יישור|גודל|כיוון)=[^|{}\n]*(?=\||\}\})", "", text)
     text = re.sub(r"(\{\{[^{}|\n]+\|)1=", r"\1", text.replace("{{טור לשמאל", "{{טורים שווים"))
     text = re.sub(r"</?(?:center|big)>", "", text)

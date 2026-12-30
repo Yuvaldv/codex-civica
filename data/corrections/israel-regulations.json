@@ -1596,5 +1596,13 @@
       "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/w80f~Prs3AmfZxwdABtI7Qsh3YIwVCeQnb+K90u8lcM=",
       "checked": "2026-12-29"
     }
+  ],
+  "1704645": [
+    {
+      "find": "(תיקון: '''לא פורסם''')",
+      "replace": "(תיקון: לא פורסם)",
+      "note": "סימון של ויקיטקסט",
+      "checked": "2026-12-30"
+    }
   ]
 }

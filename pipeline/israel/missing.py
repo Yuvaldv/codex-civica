@@ -200,7 +200,7 @@ def bylaw_page(row: dict, authority: dict, reason: str, datasets: dict[str, str]
 
 
 def missing_bylaws() -> dict[str, str]:
-    rows = json.loads((municipal.CACHE_DIR / "bylaws.json").read_text(encoding="utf-8"))
+    rows = municipal.listed()
     bodies = json.loads((municipal.CACHE_DIR / "authorities.json").read_text(encoding="utf-8"))
     lists = municipal.CACHE_DIR / "datasets.json"
     datasets = json.loads(lists.read_text(encoding="utf-8")) if lists.exists() else municipal.list_datasets()

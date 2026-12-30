@@ -966,7 +966,19 @@
        ]
       },
       {
-       "text": " שהוקמה מכוח https://www.gov.il/BlobFolder/guide/corporations/he/Subjects_corporations_the%20government's%20decision%20to%20establish%20a%20committee%20to%20classify%20corporations%20and%20march%201995.pdf | החלטת ועדת השרים לענייני כלכלה מס' כל/218 מיום י\"ב באדר ב' התשנ\"ה (14 במרץ 1995)]]."
+       "text": " שהוקמה מכוח "
+      },
+      {
+       "kind": "link",
+       "url": "https://www.gov.il/BlobFolder/guide/corporations/he/Subjects_corporations_the%20government's%20decision%20to%20establish%20a%20committee%20to%20classify%20corporations%20and%20march%201995.pdf",
+       "runs": [
+        {
+         "text": " החלטת ועדת השרים לענייני כלכלה מס' כל/218 מיום י\"ב באדר ב' התשנ\"ה (14 במרץ 1995)"
+        }
+       ]
+      },
+      {
+       "text": "."
       }
      ],
      "anchor": "section-4ה_ב"
