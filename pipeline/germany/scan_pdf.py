@@ -31,6 +31,7 @@ from PIL import Image
 
 from common.vision import Budget, LONG_SIDE, read_pdf
 from common.law_model import Node, Run, flatten
+from germany.archive import BLANK  # noqa: E402
 from germany.gazette_pdf import MARK, Line, Reader, _edges, _join, _lines, _runs
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -60,8 +61,15 @@ PRINTER = re.compile(r"\W*Bundesanzeiger Verlags.{0,20}Postfach .{0,30}$|\W*Post
 IMPRINT = re.compile(r"Herausgeber(?:\s?[:.]| Der Bundesminister)|Herausgegeben vom Bundesminister|Das Bundesgesetzblatt erscheint")
 # Issues in whose imprint the words are read so badly that they look like text; each was compared with the picture of the page.
 SEEN = {"bgbl2_1967_23", "bgbl2_1969_36", "bgbl2_1969_47", "bgbl2_1970_59", "bgbl2_1975_17", "bgbl2_1975_20", "bgbl2_1975_22"}
-HEAD = re.compile(r"(?:\d+\s*)?Bundesgesetzblatt,?\s*Jahrgang\s*\d{4}(?:,?\s*Teil\s*II?)?(?:\s*Nr\. ?\d+.*)?(?:\s*\d+)?$|(?:\d+\s*)?Nr\. ?\d+[\s_—–-]*Tag der Ausgabe.*|\d{1,4}$|Bundesgesetzblatt$|Teil II?$"
+# Its signs are small and thin, so "II" is read as "11", "III", "ii" or "!!", and a dash as a letter.
+HEAD = re.compile(r"(?:\W?\d+\W{0,4})?Bundesgesetzblatt\W{0,3}Jahrgang\W{0,2}\d{4}(?:\W{0,3}Teil\W{0,2}\S{0,4})?(?:\s*Nr\. ?\d+.*)?(?:\W{0,3}\d{1,5})?\W{0,3}$"
+                  r"|(?:\d+\W{0,3})?Nr\W{0,3}\d+\W.{0,10}?Tag der Ausgabe.*|\d{1,4}$|Bundesgesetzblatt$|Teil II?$"
+                  r"|(?:Das )?Bundesgesetzblatt im Internet: ?www\..*|(?:Verlag )?www\.bundesanzeiger\.de$"
                   r"|(?:\d+\s*)?Bayerisches Gesetz- und Verordnungsblatt Nr\. ?\d+/\d{4}(?:\s*\d+)?$")
+
+RUNNING = re.compile(r"\W?\d+\W{0,4}Bundesgesetzblatt\W{0,3}Jahrgang\W{0,2}\d{4}|(?:\d+\W{0,3})?Nr\W{0,3}\d+\W.{0,10}?Tag der Ausgabe\W{0,3}Bonn")  # also where it stands lower
+NOTICE = re.compile(r"Mitteilung an unsere Bezieher$")  # of the publisher, to the end of the page
+LEFT = re.compile(r"Vorausrechnung|Das Bundesges\w+blatt erscheint|Ausgaben sind zu richten an|unsere Bezieher|Einbanddecke")
 
 
 BUDGET = Budget(KEPT / "pages-used.txt", PAGES)  # safe for threads, not for two processes at once
@@ -535,7 +543,7 @@ class ScanReader(Reader):
         """Pages that the PDF of the source lacks: an empty one between others, or a jump in the printed page numbers."""
         full = [n for n, sheet in zip(numbers, self.sheets) if len(sheet.words) > 5]
         large = {n for n, sheet in zip(numbers, self.sheets) if sheet.width > 800 or sheet.height > 1100}  # a map to fold out: its back is empty
-        if empty := [n for n, sheet in zip(numbers, self.sheets) if not sheet.words and full and full[0] < n < full[-1] and n - 1 not in large]:
+        if empty := [n for n, sheet in zip(numbers, self.sheets) if not sheet.words and full and full[0] < n < full[-1] and n - 1 not in large and n not in BLANK.get(self.stem, ())]:
             return f"page {empty[0]} of the PDF is empty in the source"
         steps = []
         for n, sheet in zip(numbers, self.sheets):
@@ -587,9 +595,14 @@ class ScanReader(Reader):
 
     def _without_imprint(self) -> None:
         """Who publishes the gazette and what it costs, up to the next notice on the page or to its end."""
-        kept, inside, strange, closed = [], None, [], False
+        kept, inside, strange, closed, notice = [], None, [], False, None
         for x in self.items:
             text = x.text.strip() if isinstance(x, Line) else ""
+            if NOTICE.match(text):
+                notice = x.leaf
+            if notice == getattr(x, "leaf", 0) and isinstance(x, Line) or RUNNING.match(text) and x.top < 160:
+                self.dropped.append(text)
+                continue
             if PRINTER.match(text):  # stands on its own next to the imprint, and does not end it
                 self.dropped.append(text)
                 continue
@@ -612,6 +625,8 @@ class ScanReader(Reader):
             else:
                 kept.append(x)
         self.items = kept
+        if left := next((x.text.strip() for x in kept if isinstance(x, Line) and LEFT.search(x.text)), None):
+            self.notes.append(f"a line of the imprint is left: “{left[:60]}”")
         if len(strange) > 1 and self.stem not in SEEN:
             self.notes.append(f"{len(strange)} lines were taken for the imprint: “{strange[0][:60]}”")
 

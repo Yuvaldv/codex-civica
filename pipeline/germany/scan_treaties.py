@@ -143,6 +143,21 @@ def in_file(x: dict, issue: list[dict]) -> tuple[dict, list[dict]]:
     return x, here
 
 
+def by_print(x: dict, issue: list[dict]) -> tuple[dict, list[dict]] | None:
+    """The pages of the PDF from the numbers printed on them: in some issues the index counts wrongly, or the PDF has a page twice."""
+    at = archive.printed(file_of(x))
+    if x["page"] not in at:
+        return None
+    here = [{**y, "pdf_page": at[y["page"]]} for y in issue if y["page"] in at]
+    last = min((y["pdf_page"] for y in here if y["page"] > x["page"]), default=pages(file_of(x)))
+    span = [n for n in range(at[x["page"]], last + 1) if (KEPT / f"{file_of(x).stem}-p{n:03}.json.gz").exists()]
+    for y in (y for y in issue if not y["page"]):  # the index does not give the page of every notice
+        if n := next((n for n in span if treaties.find(scan(file_of(x), n, n).items, y["title"]) is not None), None):
+            here.append({**y, "pdf_page": n})
+    here.sort(key=lambda y: (y["pdf_page"], int(y["id"].rsplit("-", 1)[1])))
+    return next(y for y in here if y["id"] == x["id"]), here
+
+
 def safe(job: tuple) -> tuple:
     held = []
     job = in_file(*job)
@@ -160,9 +175,16 @@ def safe(job: tuple) -> tuple:
             held.clear()
             issue = as_printed(*job)
             ident, body, facts, errors = treaties.convert(next(y for y in issue if y["id"] == ident), issue, scan=keep)
+        if errors and re.match("the (?:end|beginning) was not found", errors[0]) and file_of(job[0]).parent != archive.FOLDER and (other := by_print(*job)):
+            held.clear()
+            job = (other[0], as_printed(*other))
+            ident, body, facts, errors = treaties.convert(next(y for y in job[1] if y["id"] == ident), job[1], scan=keep)
         if held:
             errors = errors + ([held[0].incomplete] if held[0].incomplete else []) + [n for n in held[0].notes if "imprint" in n]
             facts["doubts"] = places(held[0])
+        if file_of(job[0]).parent == archive.FOLDER:
+            if ident in archive.CUT:
+                errors = errors + ["the file of the archive lacks the last page"]
         return ident, body, facts, errors
     except Exception as error:  # noqa: BLE001 - every entry that fails is reported
         return job[0]["id"], "", {}, [repr(error)[:300]]
@@ -183,6 +205,8 @@ def main() -> int:
     _, issues = entries()
     for x in (x for issue in issues.values() for x in issue if x["title"] == "Abschlußhinweis"):
         x["title"] = "Hinweis"  # as it is printed
+    for x in (x for issue in issues.values() for x in issue if "karnbodschan" in x["title"]):
+        x["title"] = x["title"].replace("karnbodschan", "kambodschan")  # the index has this treaty twice, once misread
     wanted = [x for issue in issues.values() for x in issue if (x["year"] < FIRST_DIGITAL or x["id"] in (args.id or [])) and x["pdf_page"] and kind_of(x["title"])]  # later ones only by name
     wanted.sort(key=lambda x: (-x["year"], -x["number"], x["pdf_page"]))
     if args.list:
@@ -200,6 +224,9 @@ def main() -> int:
         for x in wanted:
             if file_of(x).exists() and not cut_off(*(job := in_file(x, issues[x["year"], x["number"]]))):
                 need.setdefault(file_of(x), set()).update(span(*job))
+                if args.id and file_of(x).parent != archive.FOLDER and x["page"] in (at := archive.printed(file_of(x))):  # see by_print()
+                    after = min((at[y["page"]] for y in issues[x["year"], x["number"]] if y["page"] in at and y["page"] > x["page"]), default=pages(file_of(x)))
+                    need[file_of(x)].update(range(at[x["page"]], after + 1))
         print(sum(map(len, need.values())), "pages in", len(need), "issues", flush=True)
         failed = 0
 

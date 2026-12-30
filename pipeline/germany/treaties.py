@@ -253,10 +253,19 @@ def convert(entry: dict, issue: list[dict], scan=None) -> tuple[str, str, dict, 
     if after and end is None:
         end = placed(reader.items, after, issue, last)
     if after and (end is None or end <= begin):
+        # The archive leaves the other documents of a page white, so a document can end with its file.
+        alone = path.parent == archive.FOLDER and not any(
+            isinstance(x, Line) and (x.centre or x.bold) and re.match(r"(?:\w+ )?(?:Bekanntmachung|Gesetz|Verordnung|Berichtigung)\b", x.text.strip()) and len(x.text) < 90
+            for x in reader.items[begin + 1:] if getattr(x, "leaf", 0) == length and x.leaf > first)
+        after, end = (None, None) if alone else (after, None)
+    if after and end is None:
         return ident, "", {}, [f"the end was not found: “{after['title'][:60]}” on PDF page {last}"]
     raw = reader.raw() if scan else pdf_text(path, "-raw", "-f", str(first), "-l", str(last))
     errors += compared(reader, raw)
     reader.items = reader.items[begin:end]
+    if scan and (more := next((x.text for x in reader.items[max(8, len(reader.items) - 6):] if isinstance(x, Line) and (x.centre or x.bold)
+                               and re.match(r"(?:\w+ )?(?:Bekanntmachung|Gesetz|Verordnung|Berichtigung)(?: (?:über|zu|der|des|zur|zum)\b.*)?$", x.text.strip())), None)):
+        errors.append(f"another notice begins at the end: “{more[:60]}”")
     at, more = INSERTED.get((entry["year"], entry["number"]), (0, 0))
     reader.items = [x for x in reader.items if not at <= getattr(x, "leaf", 0) < at + more]
     leaf = [x for x in reader.items if getattr(x, "leaf", 0) == length]

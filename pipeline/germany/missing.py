@@ -234,6 +234,8 @@ def why(x: dict, issue: list[dict], failed: list[str]) -> tuple[list[str], bool]
     ours = file_of(x).parent == archive.FOLDER  # the archive of the publisher has it whole
     if not ours and x["year"] < FIRST_DIGITAL and (any("has only" in e for e in failed) or x["pdf_page"] and file_of(x).exists() and cut_off(x, issue)):
         return ["Das Heft gibt es nur als Scan, und in der Datei, die uns vorliegt, fehlen Seiten dieses Vertrags."], False
+    if any("lacks the last page" in e for e in failed):
+        return ["Das Heft gibt es nur als Scan, und in der Datei des Verlags fehlt wahrscheinlich das Ende dieses Vertrags."], False
     if any("empty in the source" in e for e in failed):
         return ["Das Heft gibt es nur als Scan, und darin fehlt eine Seite dieses Vertrags."], False
     if failed or x["year"] >= FIRST_DIGITAL:

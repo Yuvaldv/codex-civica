@@ -279,6 +279,14 @@ class Index(unittest.TestCase):
         reader._without_imprint()
         self.assertEqual(len(reader.notes), 1)
 
+    def test_the_head_of_a_page(self):
+        from germany.scan_pdf import HEAD as head, RUNNING
+        for text in ("698 Bundesgesetzblatt, Jahrgang 1952, Teil 11", "Bundesgesetzblatt Jahrgang 2017 Teil ii Nr. 9, ausgegeben zu Bonn am 19. april 2017",
+                     "Nr. 72 1 Tag der Ausgabe: Bonn, den 10. Dezember 1975 2195", "1024 Bundesgesetzblatt, Jahrgang 1993, Teil!!"):
+            self.assertTrue(head.match(text), text)
+        for text in ("Bundesgesetzblatt, Jahrgang 1951, Teil II, Seite 12, veröffentlicht", "Bundesgesetzblatt Teil II S. 1106"):
+            self.assertFalse(head.match(text) or RUNNING.match(text), text)
+
     def test_letters_that_both_readings_have_wrong(self):
         from germany.treaties import WRONG_LETTERS, scrambled
         for name in ("Hodo‰", "Sredi‰ãe", "âakovec", "dzia∏alnoÊci"):
