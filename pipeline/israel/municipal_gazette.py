@@ -63,7 +63,7 @@ def convert(job: tuple[str, dict]) -> tuple[str, str, str, int | None]:
     out: list[str] = []
     schedule, depths = None, [0]
     for r in rows[start + 1:]:
-        text = r["text"].strip()
+        text = r["text"].strip().replace('״', '"')
         if r["centred"] and out and _NEXT.match(text):
             break
         if _SCHEDULE.match(text) and not r["section"]:
