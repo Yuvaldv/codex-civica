@@ -35,6 +35,7 @@ from germany.gazette_pdf import Line, Reader, _join, _runs
 ROOT = Path(__file__).resolve().parents[2]
 KEPT = ROOT / "data/germany/ocr"
 PAGES = 65_000  # what the user has agreed to: $97.50
+IMPRINT = re.compile(r"Herausgeber\s?:|Herausgegeben vom Bundesminister|Das Bundesgesetzblatt erscheint")
 HEAD = re.compile(r"(?:\d+\s*)?Bundesgesetzblatt,?\s*Jahrgang\s*\d{4}(?:,?\s*Teil\s*II?)?(?:\s*Nr\. ?\d+.*)?(?:\s*\d+)?$|(?:\d+\s*)?Nr\. ?\d+[\s_—–-]*Tag der Ausgabe.*|\d{1,4}$|Bundesgesetzblatt$|Teil II?$")
 
 
@@ -107,10 +108,35 @@ def second(pdf: Path, n: int) -> list[tuple]:
     return [(html.unescape(m[5]), *(float(m[k]) for k in range(1, 5))) for m in re.finditer(r'<word xMin="([\d.-]+)" yMin="([\d.-]+)" xMax="([\d.-]+)" yMax="([\d.-]+)">(.*?)</word>', text)]
 
 
+def drawings(ink: np.ndarray, words: list) -> list[tuple]:
+    """Maps, plans and formulas: where much ink lies together that is no word. In pixels."""
+    rest = ink.copy()
+    for w in words:
+        rest[max(0, w[2] - 6):w[4] + 8, max(0, w[1] - 6):w[3] + 6] = False
+    cell = 30
+    h, b = rest.shape[0] // cell, rest.shape[1] // cell
+    share = rest[:h * cell, :b * cell].reshape(h, cell, b, cell).mean(axis=(1, 3))
+    share[:3], share[-3:], share[:, :3], share[:, -3:] = 0, 0, 0, 0  # the shadow at the edges of the scan
+    open_cells, out = set(zip(*np.nonzero(share > 0.03))), []
+    while open_cells:
+        heap = [open_cells.pop()]
+        group = list(heap)
+        while heap:
+            y, x = heap.pop()
+            for near in ((y + i, x + k) for i in (-1, 0, 1) for k in (-1, 0, 1)):
+                if near in open_cells:
+                    open_cells.remove(near)
+                    heap.append(near)
+                    group.append(near)
+        ys, xs = [g[0] for g in group], [g[1] for g in group]
+        tall, wide = max(ys) - min(ys) + 1, max(xs) - min(xs) + 1
+        if min(tall, wide) >= 5 and len(group) >= 0.25 * tall * wide:
+            out.append((min(xs) * cell, min(ys) * cell, (max(xs) + 1) * cell, (max(ys) + 1) * cell))
+    return out
+
+
 class Page:
     """What gazette_pdf.Reader asks of a page of pdfplumber."""
-    images: list = []
-
     def __init__(self, read: dict, ink: np.ndarray, width: float, height: float, layer: list[tuple] = ()):
         self.width, self.height = width, height
         self.words = [[clean(w[0]), *w[1:]] for w in read["words"]]
@@ -127,6 +153,7 @@ class Page:
         if read.get("turn"):
             raise ValueError("the page is printed sideways")
         scale = width / read["w"]
+        self.images = [{"x0": a * scale, "top": b * scale, "x1": c * scale, "bottom": d * scale, "width": (c - a) * scale, "height": (d - b) * scale} for a, b, c, d in drawings(ink, self.words)]
         self.unsure: dict[int, int] = {}  # which words belong to which doubt
         self.changed: list[tuple[str, str]] = []
         self.doubts: list[tuple[str, str]] = []  # (the word, the words around it)
@@ -197,6 +224,10 @@ class Page:
                 groups[-1].append(w)
             else:
                 groups.append([w])
+        for g in groups:  # "1)" where the text layer has "(1)"
+            text = "".join(w[0] for w in g)
+            if re.fullmatch(r"\d{1,2}\)", text) and beside([[*g[0][:1], g[0][1] - 14, *g[0][2:]], *g[1:]]) == f"({text}":
+                g[0][0] = "(" + g[0][0]
         core = lambda t: re.sub(r"^\W+|\W+$", "", t)
         i = 0
         while i < len(groups):
@@ -261,11 +292,12 @@ def clean(text: str) -> str:
 
 
 class ScanReader(Reader):
+    few = 0.015  # how many lines may stand otherwise in the order in which Vision read them; see treaties.order()
+
     def __init__(self, pdf: Path, numbers: list[int]):
         with pdfplumber.open(pdf) as opened:
             sizes = [(opened.pages[n - 1].width, opened.pages[n - 1].height) for n in numbers]
         read = answers(pdf, numbers)
-        self.reading = [w for page in read for w in page["words"]]
         self.sheets = [Page(r, picture(pdf, n), *s, second(pdf, n)) for r, n, s in zip(read, numbers, sizes)]
         self.columns, self.zones, self.before, self.foreign = True, {}, {}, Counter()
         self.scanned = self.alone = self.pictures = 0
@@ -273,7 +305,47 @@ class ScanReader(Reader):
         for n, page in zip(numbers, self.sheets):
             page.number = n
             self._page(page, n, HEAD)
+        self._without_imprint()
         self._even_out()
+
+    def _without_imprint(self) -> None:
+        """Who publishes the gazette and what it costs, up to the next notice on the page or to its end."""
+        kept, inside, imprint, closed = [], None, 0, False
+        for x in self.items:
+            text = x.text.strip() if isinstance(x, Line) else ""
+            if inside == x.leaf and (x.centre or x.bold) and re.match(r"(?:Bekanntmachung|Gesetz|Verordnung|Berichtigung|Hinweis|Abkommen|Vertrag|Vereinbarung|Übereinkommen|Protokoll|Artikel|Anlage|Anhang|§|\w+ (?:Verordnung|Gesetz))", text) and len(text) < 90:
+                inside = None
+            elif closed and not re.search(r"Bundesanzeiger|Postvertriebsst|Postfach|Gebühr bezahlt|\bZ ?\d{4,5}|^[\d.,]+ ?%", text):
+                inside = None
+            elif IMPRINT.match(text):
+                inside, closed = x.leaf, False
+            if inside == x.leaf and re.search(r"[Ss]teuersatz beträgt$|\d ?%\.?$", text):  # its last sentence
+                closed = True
+            if inside != x.leaf:
+                closed = False
+            elif re.match(r"Artikel \d|Geschehen zu|GESCHEHEN zu|Im Auftrag|Bonn, den \d|Vom \d+\. ", text):
+                self.notes.append(f"taken for the imprint: “{text[:40]}”")
+            if inside == x.leaf or re.fullmatch(r"Z ?\d{4,5} ?[A-Z]", text):
+                self.dropped.append(text)
+                imprint += len(text)
+            else:
+                kept.append(x)
+        self.items = kept
+        if imprint > 2200:  # it has about 1,300 letters
+            self.notes.append(f"what was taken for the imprint has {imprint} letters")
+
+    def nodes(self) -> list[Node]:
+        """The title that stands above a notice is a heading even where its letters are thin."""
+        first = [x for x in self.items[:14] if isinstance(x, Line)]
+        end = next((k for k, x in enumerate(first) if re.match(r"Vom \d", x.text.strip())), None)
+        if end is not None and all(x.leaf == first[0].leaf and (x.centre or x.bold) for x in first[:end + 1]):
+            for x in first[:end + 1]:
+                x.bold = x.centre = True
+        return super().nodes()
+
+    def raw(self) -> str:
+        """All words in the order in which Vision read them."""
+        return "\n".join("".join(w[0] + ("-\n" if w[6] == "-" else w[6]) for w in sheet.words) for sheet in self.sheets)
 
     def _even_out(self) -> None:
         """No two pages lie on the scanner alike. Full lines end at the same place on all of them, and in all columns."""

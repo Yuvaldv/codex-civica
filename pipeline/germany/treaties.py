@@ -94,18 +94,18 @@ def placed(items: list, entry: dict, issue: list[dict], page: int) -> int | None
     return starts[here.index(entry["id"])] if entry["id"] in here and len(starts) == len(here) else None
 
 
-def order(items: list, raw: str) -> list[str]:
+def order(items: list, raw: str, few: float = 0.04) -> list[str]:
     """Every line must stand in one piece in the second reading too: two columns read as one line would not."""
     whole = plain(raw)
     lines = [x.text for x in items if isinstance(x, Line) and len(plain(x.text)) > 12 and not x.wide_gap]
-    apart = [x for x in lines if plain(x) not in whole]
+    apart = [x for x in lines if plain(x) not in whole and plain(re.sub(r"^\s*[\d.]+\s", "", x)) not in whole]
     # In tables every word must be one there: lines that are no table's cut words in two.
     known = set(re.findall(r"[^\W\d_]+", raw))
     words = [w for x in items if not isinstance(x, Line) for w in re.findall(r"[^\W\d_]{3,}", _text(x))]
     cut = [w for w in words if w not in known and (len(w) < 9 or plain(w) not in whole)]
     if len(cut) > max(5, 0.06 * len(words)):
         return [f"{len(cut)} of {len(words)} words in tables are cut: {cut[:6]}"]
-    return [f"{len(apart)} of {len(lines)} lines stand otherwise in the second reading: “{apart[0][:70]}”"] if len(apart) > max(3, 0.04 * len(lines)) else []
+    return [f"{len(apart)} of {len(lines)} lines stand otherwise in the second reading: “{apart[0][:70]}”"] if len(apart) > max(3, few * len(lines)) else []
 
 
 def pages(path: Path) -> int:
@@ -154,19 +154,24 @@ def compared(reader: Reader, raw: str) -> list[str]:
     return []
 
 
-def convert(entry: dict, issue: list[dict]) -> tuple[str, str, dict, list[str]]:
+def renumbered(issue: list[dict], length: int) -> list[dict]:
+    """The index has the printed page number of some entries instead of that of the PDF."""
+    steps = Counter(x["page"] - x["pdf_page"] for x in issue if x["page"] and 0 < (x["pdf_page"] or 0) <= length)
+    steps = steps or Counter([min(x["page"] for x in issue if x["page"]) - 2])  # the first entry stands on the second page
+    step = steps.most_common(1)[0][0]
+    issue = [{**x, "pdf_page": x["page"] - step if x["page"] else 0} if (x["pdf_page"] or 0) > length else x for x in issue]
+    return sorted(issue, key=lambda x: (x["pdf_page"] or 0, int(x["id"].rsplit("-", 1)[1])))
+
+
+def convert(entry: dict, issue: list[dict], scan=None) -> tuple[str, str, dict, list[str]]:
+    """The page for one entry. With `scan` (scan_treaties.py) it reads (path, first, last) in place of the reader of digital PDFs."""
     ident = entry["id"]
     path = RAW / f"bgbl2_{entry['year']}_{entry['number']}.pdf"
     here = issue.index(next(x for x in issue if x["id"] == ident))
     after = next((x for x in issue[here + 1:] if (x["pdf_page"] or 0) > 0), None)
     length = pages(path)
-    if any((x["pdf_page"] or 0) > length for x in issue):  # the printed page number instead of that of the PDF
-        steps = Counter(x["page"] - x["pdf_page"] for x in issue if x["page"] and 0 < (x["pdf_page"] or 0) <= length)
-        steps = steps or Counter([min(x["page"] for x in issue if x["page"]) - 2])  # the first entry stands on the second page
-        if not steps:
-            return ident, "", {}, ["the index has wrong page numbers"]
-        issue = [{**x, "pdf_page": x["page"] - steps.most_common(1)[0][0]} if (x["pdf_page"] or 0) > length else x for x in issue]
-        issue.sort(key=lambda x: (x["pdf_page"] or 0, int(x["id"].rsplit("-", 1)[1])))
+    if any((x["pdf_page"] or 0) > length for x in issue):
+        issue = renumbered(issue, length)
         entry = next(x for x in issue if x["id"] == ident)
         here = issue.index(entry)
         after = next((x for x in issue[here + 1:] if (x["pdf_page"] or 0) > 0), None)
@@ -175,7 +180,7 @@ def convert(entry: dict, issue: list[dict]) -> tuple[str, str, dict, list[str]]:
     last = after["pdf_page"] if after else length
     if last - first > 400:
         return ident, "", {}, [f"{last - first + 1} pages: not tried"]
-    reader = Reader(str(path), first, last, FRAME, columns=True)
+    reader = scan(path, first, last) if scan else Reader(str(path), first, last, FRAME, columns=True)
     if reader.scanned:
         return ident, "", {}, ["a scan"]
     errors = []
@@ -191,7 +196,7 @@ def convert(entry: dict, issue: list[dict]) -> tuple[str, str, dict, list[str]]:
     if begin is None:
         begin = placed(reader.items, entry, issue, first)
     if begin is None:
-        if "Anlageband zum" in pdf_text(path, "-l", "1")[:400]:
+        if not scan and "Anlageband zum" in pdf_text(path, "-l", "1")[:400]:
             return ident, "", {}, ["the source has only the supplement of this issue, not the issue"]
         return ident, "", {}, [f"the beginning was not found on PDF page {first}"]
     end = find(reader.items, after["title"], begin + 1) if after else None
@@ -199,7 +204,7 @@ def convert(entry: dict, issue: list[dict]) -> tuple[str, str, dict, list[str]]:
         end = placed(reader.items, after, issue, last)
     if after and (end is None or end <= begin):
         return ident, "", {}, [f"the end was not found: “{after['title'][:60]}” on PDF page {last}"]
-    raw = pdf_text(path, "-raw", "-f", str(first), "-l", str(last))
+    raw = reader.raw() if scan else pdf_text(path, "-raw", "-f", str(first), "-l", str(last))
     errors += compared(reader, raw)
     reader.items = reader.items[begin:end]
     leaf = [x for x in reader.items if getattr(x, "leaf", 0) == length]
@@ -213,7 +218,7 @@ def convert(entry: dict, issue: list[dict]) -> tuple[str, str, dict, list[str]]:
 
 def page_of(reader: Reader, ident: str, title: str, raw: str) -> tuple[str, dict, list[str]]:
     """The page for what the reader holds: the German wording, what else is printed, and what is wrong with it."""
-    errors = order(reader.items, raw)
+    errors = order(reader.items, raw, getattr(reader, "few", 0.04))
     reader.dropped = []
     before = letters("".join(_text(x) for x in reader.items))
     reader.only_german()

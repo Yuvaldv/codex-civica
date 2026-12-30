@@ -1,0 +1,176 @@
+#!/usr/bin/env python3
+"""The treaties of the Bundesgesetzblatt Teil II before 1999, of which only scans exist, read by Google Vision (scan_pdf.py).
+
+  python pipeline/germany/scan_treaties.py --list
+  python pipeline/germany/scan_treaties.py --year 1998 --read        downloads the issues and pays for pages not read yet
+  python pipeline/germany/scan_treaties.py --year 1998 [--dry-run]   writes the pages from what was read, costs nothing
+
+Which entries hold a treaty and where they begin and end is decided as in treaties.py, with the same checks.
+"""
+from __future__ import annotations
+
+import argparse
+import re
+import sys
+import time
+import urllib.request
+from collections import Counter
+from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "pipeline"))
+
+from germany import treaties  # noqa: E402
+from germany.fetch_treaties import RAW  # noqa: E402
+from germany.scan_pdf import KEPT, ScanReader, answers  # noqa: E402
+from germany.treaties import FIRST_DIGITAL, OUT, entries, kind_of, pages  # noqa: E402
+
+MEDIA = "https://media.offenegesetze.de/bgbl2/"
+
+
+def file_of(x: dict) -> Path:
+    return RAW / f"bgbl2_{x['year']}_{x['number']}.pdf"
+
+
+def download(x: dict) -> str | None:
+    path = file_of(x)
+    if path.exists():
+        return None
+    for wait in (3, 15, None):
+        try:
+            request = urllib.request.Request(f"{MEDIA}{x['year']}/{path.name}", headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(request, timeout=300) as answer:
+                data = answer.read()
+            if data.startswith(b"%PDF"):
+                path.write_bytes(data)
+                return None
+            error = "no PDF"
+        except OSError as e:
+            error = repr(e)[:120]
+        if wait:
+            time.sleep(wait)
+    return error
+
+
+def span(x: dict, issue: list[dict]) -> range:
+    """The pages of an entry: up to the page on which the next one begins."""
+    length = pages(file_of(x))
+    if any((y["pdf_page"] or 0) > length for y in issue):
+        issue = treaties.renumbered(issue, length)
+        x = next(y for y in issue if y["id"] == x["id"])
+    # Not the next one on the same page: the index does not always have them in the order of the page.
+    after = next((y for y in issue if (y["pdf_page"] or 0) > x["pdf_page"]), None)
+    return range(x["pdf_page"], min(after["pdf_page"] if after else length, length) + 1)
+
+
+def scan(path: Path, first: int, last: int) -> ScanReader:
+    numbers = list(range(first, last + 1))
+    missing = [n for n in numbers if not (KEPT / f"{path.stem}-p{n:03}.json.gz").exists()]
+    if missing:
+        raise RuntimeError(f"{len(missing)} pages were not read yet")
+    reader = ScanReader(path, numbers)
+    reader.numbers = numbers
+    return reader
+
+
+def as_printed(x: dict, issue: list[dict]) -> list[dict]:
+    """The entries that begin on the same page as this one, in the order in which they stand there."""
+    length = pages(file_of(x))
+    issue = treaties.renumbered(issue, length) if any((y["pdf_page"] or 0) > length for y in issue) else issue
+    page = next(y for y in issue if y["id"] == x["id"])["pdf_page"]
+    items = scan(file_of(x), page, page).items
+    here = [y for y in issue if y["pdf_page"] == page]
+    at = {y["id"]: treaties.find(items, y["title"]) for y in here}
+    if None in at.values() or len(set(at.values())) < len(at):
+        return issue
+    here.sort(key=lambda y: at[y["id"]])
+    return [here.pop(0) if y["pdf_page"] == page else y for y in issue]
+
+
+def once(x: dict, issue: list[dict]) -> list[dict]:
+    """The index has some entries twice. One is enough, if the title stands on that page only once."""
+    twins = [y for y in issue if y is not x and y["pdf_page"] == x["pdf_page"] and treaties.plain(y["title"]) == treaties.plain(x["title"])]
+    if not twins or not 0 < x["pdf_page"] <= pages(file_of(x)):
+        return issue
+    items = scan(file_of(x), x["pdf_page"], x["pdf_page"]).items
+    at = treaties.find(items, x["title"])
+    return issue if at is None or treaties.find(items, x["title"], at + 1) is not None else [y for y in issue if y not in twins]
+
+
+def safe(job: tuple) -> tuple:
+    held = []
+    length = pages(file_of(job[0]))
+    if not span(*job) or (job[0]["num_pages"] or 1) > 1 and length == 1:
+        return job[0]["id"], "", {}, [f"the source has only {length} pages of this issue"]
+
+    def keep(*args):
+        held.append(scan(*args))
+        return held[0]
+    try:
+        job = (job[0], once(*job))
+        ident, body, facts, errors = treaties.convert(*job, scan=keep)
+        if errors and re.match("the (?:end|beginning) was not found", errors[0]):
+            held.clear()
+            issue = as_printed(*job)
+            ident, body, facts, errors = treaties.convert(next(y for y in issue if y["id"] == ident), issue, scan=keep)
+        if held:
+            errors = errors + [n for n in held[0].notes if "imprint" in n]
+            facts["doubts"] = held[0].doubts(held[0].numbers)
+        return ident, body, facts, errors
+    except Exception as error:  # noqa: BLE001 - every entry that fails is reported
+        return job[0]["id"], "", {}, [repr(error)[:300]]
+
+
+def main() -> int:
+    sys.stdout.reconfigure(encoding="utf-8")
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--id", action="append")
+    parser.add_argument("--year", type=int, action="append")
+    parser.add_argument("--list", action="store_true")
+    parser.add_argument("--read", action="store_true")
+    parser.add_argument("--every", type=int, default=1, help="a sample: every n-th entry")
+    parser.add_argument("--max-pages", type=int, default=1000)
+    parser.add_argument("--workers", type=int, default=4)
+    parser.add_argument("--dry-run", action="store_true")
+    args = parser.parse_args()
+    _, issues = entries()
+    wanted = [x for issue in issues.values() for x in issue if x["year"] < FIRST_DIGITAL and x["pdf_page"] and kind_of(x["title"])]
+    wanted.sort(key=lambda x: (-x["year"], -x["number"], x["pdf_page"]))
+    if args.list:
+        print(len(wanted), sorted(Counter(x["year"] for x in wanted).items()))
+        return 0
+    wanted = [x for x in wanted if (not args.id or x["id"] in args.id) and (not args.year or x["year"] in args.year)]
+    wanted = [x for x in wanted if (x["num_pages"] or 1) <= args.max_pages][::args.every]
+    if args.read:
+        with ThreadPoolExecutor(6) as pool:
+            unique = list({file_of(x).name: x for x in wanted}.values())
+            for x, error in zip(unique, pool.map(download, unique)):
+                if error:
+                    print("NOT DOWNLOADED", x["id"], error)
+        need: dict[Path, set[int]] = {}
+        for x in wanted:
+            if file_of(x).exists():
+                need.setdefault(file_of(x), set()).update(span(x, issues[x["year"], x["number"]]))
+        print(sum(map(len, need.values())), "pages in", len(need), "issues", flush=True)
+        for path, numbers in need.items():
+            answers(path, sorted(numbers))
+        print("paid so far:", (KEPT / "pages-used.txt").read_text())
+        return 0
+    with ProcessPoolExecutor(args.workers) as pool:
+        results = list(pool.map(safe, [(x, issues[x["year"], x["number"]]) for x in wanted]))
+    by_id = {x["id"]: x for x in wanted}
+    folder = RAW / "scan-samples"
+    folder.mkdir(exist_ok=True)
+    good = 0
+    for ident, body, facts, errors in results:
+        good += not errors
+        (folder / f"{ident}.md").write_text(body, encoding="utf-8")
+        print("FAIL" if errors else "ok", ident, by_id[ident]["title"][:80], "|", len(body), "doubts", len(facts.get("doubts", [])), "pictures", facts.get("pictures"),
+              "alone", facts.get("alone"), facts.get("foreign"), "|", "; ".join(errors)[:260])
+    print(good, "of", len(results), "passed")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
