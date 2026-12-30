@@ -365,6 +365,12 @@
       "replace": "מכולה כאשר אחת",
       "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/EjCxZFwPgIjGu~bmKrvNbp4wZxtQTuq30JEF11GUI+c=",
       "checked": "2026-12-29"
+    },
+    {
+      "find": "(תיקוןף תשפ\"ו-10)",
+      "replace": "(תיקון: תשפ\"ו-10)",
+      "note": "שגיאת הקלדה בויקיטקסט",
+      "checked": "2026-12-30"
     }
   ],
   "288847": [
@@ -1602,6 +1608,30 @@
       "find": "(תיקון: '''לא פורסם''')",
       "replace": "(תיקון: לא פורסם)",
       "note": "סימון של ויקיטקסט",
+      "checked": "2026-12-30"
+    }
+  ],
+  "384935": [
+    {
+      "find": "@ 11. הכרזה לפי",
+      "replace": "@ 1. הכרזה לפי",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/6+3euRtRMlcLqCLFRHS9W5UUqznZ45tyCUbAxxY7KH8=",
+      "checked": "2026-12-30"
+    }
+  ],
+  "1723884": [
+    {
+      "find": "@ 14. העברת מידע מהרשות",
+      "replace": "@ 4. העברת מידע מהרשות",
+      "official": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/oKS~1BBjU32HN1nb8TNDxzVwOtuM1jyiH6oyRDau2YI=",
+      "checked": "2026-12-30"
+    }
+  ],
+  "468186": [
+    {
+      "find": "שחלות עליהםף",
+      "replace": "שחלות עליהם",
+      "note": "שגיאת הקלדה בויקיטקסט",
       "checked": "2026-12-30"
     }
   ]

@@ -449,7 +449,34 @@ def convert_scan(order: dict) -> tuple[str, str]:
     return frontmatter(order, body, recognised=True) + body, ""
 
 
+_FOOT_LINE = re.compile(
+    r"""- (?:\d{3,5} )?ילקוט הפרסומים \d{4,5}, [א-ל]{1,2}["'׳״]?[א-ל]? ב(?:אדר [אב]'|[א-ת]{2,6})(?: ה?תש[א-ת"״]{2,5}, \d{1,2}[.,]\d{1,2}[.,]\d{4}(?: (?:[a-z]{3} )?\d{3,5}(?= |$))?|(?= |$))"""
+    r"""|- (?:המחיר [\d.]+ שקלים(?: חדשים)? )?ISSN 0334-3030 סודר .*""")
+
+
+def without_feet(page: str) -> str:
+    """Without the feet of the booklet's pages that were read as paragraphs. A sentence that one of them cut goes on."""
+    out: list[str] = []
+    for line in page.split("\n"):
+        if not (m := _FOOT_LINE.match(line)):
+            out.append(line)
+            continue
+        while out and not out[-1].strip():
+            out.pop()
+        if rest := line[m.end():].strip():
+            if out and re.search(r"[א-ת,]$", out[-1]) and not out[-1].startswith(("#", ">")):
+                out[-1] += f" {rest}"
+            else:
+                out += ["", f"- {rest}"]
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(out)).replace("(לא הורחב(", "(לא הורחב)")
+
+
 def convert_one(order: dict) -> tuple[str, str]:
+    page, reason = _convert_one(order)
+    return without_feet(page), reason
+
+
+def _convert_one(order: dict) -> tuple[str, str]:
     """(page, reason there is none). Of a file whose own text cannot be used, what Vision read may be."""
     page, reason = convert_text(order)
     if not page and not reason.startswith(("scan", "not an order")):
@@ -458,7 +485,12 @@ def convert_one(order: dict) -> tuple[str, str]:
     return page, reason
 
 
+_JUMBLED = {"extension-order-rubber-1977"}  # looked at: its columns were read in the wrong order
+
+
 def convert_text(order: dict) -> tuple[str, str]:
+    if order["id"] in _JUMBLED:
+        return "", "scan: read in the wrong order"
     path = CACHE_DIR / "pdf" / f"{order['id']}.pdf"
     fonts = subprocess.run(["pdffonts", path], capture_output=True, text=True).stdout.splitlines()[2:]
     images = subprocess.run(["pdfimages", "-list", path], capture_output=True, text=True).stdout.splitlines()[2:]

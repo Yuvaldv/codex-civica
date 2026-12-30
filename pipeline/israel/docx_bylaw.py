@@ -88,6 +88,7 @@ def mend(text: str) -> str:
             text = "".join(chars)
     text = _TURNED.sub(r"(\1)", _TURNED_FIRST.sub(r"\1(\2)", _TURNED_FIRST.sub(r"\1(\2)", text)))
     text = _DOUBLED.sub(r"(\1)", text)
+    text = text.replace("\uf063", "☐")  # the empty box of Webdings, in forms
     text = _YEAR.sub(r"-\1", text)
     return _PREFIXED.sub(r"\1-\2", text)
 
@@ -478,6 +479,14 @@ def number_titles(body: list[Node]) -> list[Node]:
             continue
         taking = False
         out.append(n)
+    seen: set[str] = set()
+    for n in out:
+        if n.kind == "section" and n.anchor:
+            base, k = re.sub(r"-\d+$", "", n.anchor) if n.anchor.count("-") > 1 else n.anchor, 1
+            while n.anchor in seen:
+                k += 1
+                n.anchor = f"{base}-{k}"
+            seen.add(n.anchor)
     return out
 
 

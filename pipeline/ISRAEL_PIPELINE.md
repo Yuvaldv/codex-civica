@@ -297,3 +297,10 @@ noted in `info.jsonl` and deleted. It needs pdfplumber, poppler and LibreOffice 
 - Subject, party and dates come from the collection's index (a PDF of 2017). A few numbers in the list belong to
   another treaty, so a row is used only if its name agrees; a date that is not clear is left out.
 - `_SAME` joins the names that the index writes in several ways.
+
+## QA of all pages (2026-12-30)
+
+- `data/missing/municipal-names.json`, `filed`: bylaws that the ministry lists under another town than their own.
+- After `municipal.py` always run `municipal_gazette.py` and then `missing.py`: they put back what it takes out.
+- `scanned.py` drops running feet and printers' lines wherever they stand; where that would hide a page, the feet stay (`body_of`).
+- Known and left: small slips of recognition in scanned pages (they are labelled), and typing slips that the official files themselves have.

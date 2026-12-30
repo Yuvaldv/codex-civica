@@ -192,5 +192,3 @@ generated_by: pipeline/israel/treaties.py
 - בשם הלווטיה:
 
 - **ג.** ז'אקאר 10:10.57
-
-- 524

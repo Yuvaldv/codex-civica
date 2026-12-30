@@ -181,7 +181,7 @@ function gazetteUrl({gazette_booklet: booklet, publication_date: published}) {
   return `${GAZETTE}&FolderType=3&BookletNum=${booklet}&PublishDate_from=${year - 1}-01-01&PublishDate_to=${year + 1}-12-31`;
 }
 
-const OMITTED = /\((?:הטופס|הטפסים|התרשים|התרשימים|המפה|המפות)(?: הושמט[הו]?)\)/;
+const OMITTED = /\((?!נוסח |חלק)[א-ת]+(?: [א-ת]+)?(?: -)? הושמט[הו]?\)/;
 const FORM = /^\s*- טופס (?:מס' ?)?[\dא-ת][^\s:.]{0,8}(?:\s*[:.]|\s+[-–]|\s*<|\s*$)/;
 
 /** Adds a link to the booklet after each form that the source names and leaves out. */
@@ -257,7 +257,12 @@ function compared(id) {
 const byName = (a, b) => a.name.localeCompare(b.name, 'he', {numeric: true});
 
 module.exports = {
-  laws: {describe: describeLaw, page: lawPage, futureSections},
+  laws: {
+    describe: describeLaw, page: lawPage, futureSections,
+    // The form is in the booklet of the law or of an amendment: all of them are listed at the foot of the page.
+    editText: markdown => (markdown.includes('\n## מקורות רשמיים: הפרסום המקורי והתיקונים\n')
+      ? markdown.replace(/^.*\(הטופס הושמט\).*$/gm, line => `${line} <small class="site-note" data-pagefind-ignore>[לפרסומים המקוריים בתחתית הדף](#מקורות-רשמיים-הפרסום-המקורי-והתיקונים)</small>`) : markdown),
+  },
   regulations: {
     describe: describeRegulation,
     sort: (a, b) => a.name.localeCompare(b.name, 'he'),

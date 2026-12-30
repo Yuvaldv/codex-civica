@@ -349,7 +349,7 @@ _STRAY = re.compile(r"""(?<![\w"'.(/-])[ה-ת](?![\w"'.)/׳״־-])""")  # a lett
 _FOOT = re.compile(r"כתבי ?[- ]?אמנה|^\W*\d{1,4}\W*$|^\W*(?:עמוד|עמ')\W*\d+")
 
 
-_RUNNING = re.compile(r"כתבי ?[- ]?אמנה\W*\d{2,4}\W*כרך|^\W*אמנה\W*\d{2,4}\W*כרך|כרך \d+\W*כתבי ?[- ]?אמנה")
+_RUNNING = re.compile(r"^(?!.*[בל]כתבי ?[- ]?אמנה)(?!.* עמ?['׳]).*כתבי ?[- ]?אמנה\W*\d{2,4}\W*כרך|^\W*אמנה\W*\d{2,4}\W*כרך|כרך \d+\W*כתבי ?[- ]?אמנה")
 _IMPRINT = re.compile(r"ISSN|0334\W*3286|סודר בסדר|ב?דפוס הממשלה|ב?מדפי[סם] הממשלתי")
 _PRINTER = re.compile(r"המחיר ?:? ?\d|המדפיס הממשלתי|^\W*ה?תוכן\W*$|^\W*עמוד\W*\d*\W*$|ISSN")
 
@@ -359,8 +359,10 @@ def _key(text: str) -> str:
 
 
 class Scan:
-    def __init__(self, pages: list[dict], vocabulary: frozenset[str]):
+    def __init__(self, pages: list[dict], vocabulary: frozenset[str], sweep: bool = True):
+        self.sweep = sweep  # looks for running feet beyond the edges of the page too
         self.dropped: list[str] = []
+        self.feet: dict[int, list[Row]] = {}  # they count where a page is judged
         self.rows: list[list[Row]] = []  # Hebrew lines, page by page
         self.count = Counter()
         known: list[float] = []
@@ -510,16 +512,20 @@ class Scan:
                 continue
             bottom = max(r.y for r in rows)
             edges = {id(r) for r in self._edges(rows)}
-            foot = min([r.y for r in rows if id(r) in edges and "כתבי" in r.text and "אמנה" in r.text and r.y > bottom - 200] or [1e9])
+            foot = min([r.y for r in rows if id(r) in edges and "כתבי" in r.text and "אמנה" in r.text and not (self.sweep and "בכתבי" in r.text) and r.y > bottom - 200] or [1e9])
+            named = foot
             for r in rows:  # the running foot and the printer's lines, wherever the columns put them
-                if (_RUNNING.search(r.text) or _IMPRINT.search(r.text)) and r.y > max(bottom - 450, bottom * 0.6):
+                if self.sweep and (_RUNNING.search(r.text) or _IMPRINT.search(r.text)) and r.y > max(bottom - 450, bottom * 0.6):
                     foot = min(foot, r.y - r.size * 0.4)
             keep = []
             for r in rows:
                 again = edge[_key(r.text)] >= max(3, pages * 0.2) and not re.match("(?:סעיף|פרק|סימן|חלק|נספח)", r.text)
                 alone = not re.search("[א-ת]{2}", r.text) and not re.search(r"\d.*\d.*\d.*\d.*\d", r.text) and len(r.text) < 8
-                if id(r) in edges and (again or alone or _FOOT.search(r.text) and len(r.text) < 160) or r.y >= foot - 4:
+                plain = id(r) in edges and (again or alone or _FOOT.search(r.text) and len(r.text) < 160) or r.y >= named - 4
+                if plain or r.y >= foot - 4:
                     self.dropped.append(r.text)
+                    if not plain:
+                        self.feet.setdefault(p, []).append(r)
                 else:
                     keep.append(r)
             self.rows[p] = keep
@@ -645,7 +651,7 @@ class Scan:
     def doubts(self, vocabulary: frozenset[str], gone=frozenset()) -> dict:
         """`flow` is the worst page: how many of its pairs of neighbouring words are found in other laws and treaties.
         Where two columns were read as one it falls. `gone`: pages that are left out."""
-        kept = [[r for r in page if not r.table] for n, page in enumerate(self.rows) if n not in gone]
+        kept = [[r for r in page + self.feet.get(n, []) if not r.table] for n, page in enumerate(self.rows) if n not in gone]
         words = [w for page in kept for r in page for w in r.words if hebrew(w.text) > 1]
         unknown = [w.text for w in words if not known_word(w.text, vocabulary)]
         table, flow = 0, []
@@ -802,6 +808,26 @@ def _jumps(items: list) -> list[int]:
 
 
 def body_of(pages: list[dict], make, render, url: str = "", cut=None, tables: bool = False) -> str:
+    """As `_body_of`. A page is judged by what is on it, so that taking out its foot may tip it over a limit:
+    where that hides more of the file, the feet stay."""
+    best, why = None, None
+    for sweep in (True, False):
+        try:
+            body = _body_of(pages, make, render, url, cut, tables, sweep)
+        except Unsupported as e:
+            why = why or e
+            continue
+        hidden = sum(int(b or a) - int(a) + 1 for a, b in re.findall(r"עמוד(?:ים)? (\d+)(?:–(\d+))? בקובץ לא זוה", body))
+        if best is None or hidden < best[0]:
+            best = hidden, body
+        if not hidden:
+            break
+    if best is None:
+        raise why
+    return best[1]
+
+
+def _body_of(pages: list[dict], make, render, url: str, cut, tables: bool, sweep: bool) -> str:
     """The text of a scanned file, or Unsupported. `make` makes a paragraph and `render` the page from a list of them.
 
     Where something speaks against a file, the pages that it comes from are left out one after the other, and a note with
@@ -809,7 +835,7 @@ def body_of(pages: list[dict], make, render, url: str = "", cut=None, tables: bo
     one text in a file that holds others too: its first paragraph and the one after its last. `tables`: a table is left out
     alone, and not the page that it stands on."""
     known = vocabulary()
-    scan = Scan(pages, known)
+    scan = Scan(pages, known, sweep)
     if sum(hebrew(r.text) for rows in scan.rows for r in rows) < 300:
         raise Unsupported("no Hebrew text")
     if tables:

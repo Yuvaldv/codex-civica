@@ -344,8 +344,6 @@ generated_by: pipeline/israel/extension_orders.py
 
 - בכניסה לאחר שנה בדרגה קודמת לאחר שנתיים בדרגה קודמת לאחר שנתיים בדרגה קודמת לאחר שנתיים בדרגה קודמת לאחר 3 שנים בדרגה קודמת (דרגה אישית)
 
-- ילקוט הפרסומים 4966, ה' באדר
-
 - \[טבלה בעמוד 8 בקובץ אינה מוצגת כאן. [לצפייה בקובץ המקורי](https://www.gov.il/BlobFolder/dynamiccollectorresultitem/extention-order-agriculture-administrative-2000/he/extention-order-agriculture-administrative-2000.pdf#page=8)\]
 
 - \[עמוד 9 בקובץ לא זוהה בוודאות ואינו מוצג כאן. [לצפייה בקובץ המקורי](https://www.gov.il/BlobFolder/dynamiccollectorresultitem/extention-order-agriculture-administrative-2000/he/extention-order-agriculture-administrative-2000.pdf#page=9)\]

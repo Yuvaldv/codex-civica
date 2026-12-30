@@ -694,12 +694,18 @@ def convert_scan(t: dict) -> tuple[str, str]:
     return frontmatter(t, recognised=True) + "\n".join(out), ""
 
 
+_FOOT_LINE = re.compile(r"(?m)^- (?![^\n]* \d{2,3} [א-ת]+ )(?:\d{1,3} )?כתבי אמנה,? \d+,? כרך \d+\.? ?[-–][^\n]{0,140}\n\n?")
+
+
 def convert_one(t: dict) -> tuple[str, str]:
     """(page, reason there is none). Of a file whose own text cannot be used, what Vision read may be."""
     page, reason = convert_text(t)
     if not page and not reason.startswith("scan"):
         page, seen = convert_scan(t)
         reason = "" if page else f"{reason}; {seen}"
+    if scanned.MARK in page[:3000]:
+        page = _FOOT_LINE.sub("", page)  # a running foot that stood in the middle of the scan
+    page = re.sub(r"(?<=[ (])\)(\d{1,2})\((?= )", r"(\1)", page)
     return page, reason
 
 

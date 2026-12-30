@@ -518,7 +518,7 @@ generated_by: pipeline/israel/import_orders.py
 |  | -Chloro-para methoxymethcathinone |
 |  | Dimethylmethcathinone |
 |  | fluoroamphetamine |
-|  | fluoro--methylphenethylamine |
+|  | fluoro-α-methylphenethylamine |
 |  | -Fluoro-meta methoxymethcathinone |
 |  | -Fluoro-ortho methoxymethcathinone |
 |  | -Fluoro-para methoxymethcathinone |
@@ -526,7 +526,7 @@ generated_by: pipeline/israel/import_orders.py
 |  | -Iodo-ortho methoxymethcathinone |
 |  | -Iodo-para methoxymethcathinone |
 |  | Methoxymethcathinone |
-|  | --Methylenedioxy-3,4 pyrrolidinopropiophenone |
+|  | -α-Methylenedioxy-3,4 pyrrolidinopropiophenone |
 |  | Pyrrolidinopropiophenone-α |
 |  | chlorophenylpiperazine-3 |
 |  | -3 trifluoromethylphenylpiperazine |

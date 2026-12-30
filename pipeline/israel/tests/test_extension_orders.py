@@ -47,8 +47,9 @@ class Pages(unittest.TestCase):
     def test_pages_hold_an_order_and_nothing_misread(self):
         for name, text in TEXTS.items():
             with self.subTest(name):
-                self.assertRegex(text, "הסכמים קיבוציים")
-                self.assertRegex(text, r"מצווה|מורחב")
+                if not re.search(r'^title: ".*(?:תיקון|עדכון)', text, re.M):  # a correction and a notice of new sums are short
+                    self.assertRegex(text, "הסכמים קיבוציים|הסכם קיבוצי|ההסכם")
+                    self.assertRegex(text, r"מצווה|מורחב")
                 self.assertNotRegex(text, "[\ue000-\uf8ff]|\\(cid:")
                 self.assertNotRegex(text, r"(?<!ב)ילקוט הפרסומים \d+,")  # the foot of a page
                 self.assertNotRegex(text, r"[א-ת]\d{3,}[א-ת]")

@@ -60,7 +60,7 @@ class Structure(unittest.TestCase):
 class Pages(unittest.TestCase):
     def test_every_listed_treaty_has_text_or_a_link(self):
         self.assertGreater(len(TEXTS), 140)
-        self.assertGreater(len(OTHERS), 1000)
+        self.assertGreater(len(TEXTS) + len(OTHERS), 1200)
         self.assertFalse(TEXTS.keys() & {t["id"] for t in OTHERS})
         self.assertTrue(all(f.startswith("https://www.gov.il/") for t in OTHERS for f in t["files"]))
 
