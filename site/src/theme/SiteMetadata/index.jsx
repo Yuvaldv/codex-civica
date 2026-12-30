@@ -12,7 +12,7 @@ export default function SiteMetadata() {
   const {image} = useThemeConfig();
   const {pathname} = useLocation();
   const country = countryForPath(pathname);
-  const canonical = url + pathname.replace(/(.)\/index$/, '$1/');
+  const canonical = url + pathname.replace(/(.)\/index$/, '$1/').replace(/[^\x00-\x7f]+/g, encodeURIComponent);
   return (
     <>
       {/* The page itself says this too, but only once it is loaded: until then a Hebrew text would turn to the left for a
@@ -20,6 +20,7 @@ export default function SiteMetadata() {
       {country && <Head><html lang={country.lang} dir={country.dir} /></Head>}
       <Head>
         <meta name="twitter:card" content="summary_large_image" />
+        <meta property="og:type" content="website" />
         <meta property="og:site_name" content="Codex Civica" />
         <meta property="og:url" content={canonical} />
         <link rel="canonical" href={canonical} />

@@ -6,7 +6,7 @@ import DocBreadcrumbs from '@theme/DocBreadcrumbs';
 import NotFoundContent from '@theme/NotFound/Content';
 import {placeOf, useWords} from '../countryConfig';
 import {pageOf} from '../countries/pages';
-import {mark} from './mould';
+import {If, mark} from './mould';
 import styles from '../theme/DocItem/Content/styles.module.css';
 
 // The page of one text in a collection too large to compile text by text. It is rendered once, with
@@ -15,7 +15,7 @@ import styles from '../theme/DocItem/Content/styles.module.css';
 // What stands around the text is in ../countries.
 
 const PARTS = ['page-top', 'page-text', 'page-bottom'];
-const MOULD = {id: mark('id'), name: mark('name'), description: mark('description'), jsonLd: mark('jsonLd')};
+const MOULD = {id: mark('id'), name: mark('name'), title: mark('title'), description: mark('description'), jsonLd: mark('jsonLd')};
 
 const idIn = pathname => pathname.replace(/\/$/, '').split('/').pop().replace(/\.html$/, '');
 
@@ -29,8 +29,6 @@ function read(pathname) {
   return {
     ...data,
     parts: Object.fromEntries(PARTS.map(id => [id, document.getElementById(id).innerHTML])),
-    jsonLd: [...document.querySelectorAll('script[type="application/ld+json"]')]
-      .map(script => script.textContent).find(text => text.includes('"@type":"Legislation"')),
   };
 }
 
@@ -81,27 +79,28 @@ function Text({pathname}) {
   const {ready, lang, dir, locale} = place.country;
   return (
     <>
-      <PageMetadata title={page.name} description={page.description} />
+      <PageMetadata title={page.title} description={page.description} />
       <Head>
         <html lang={lang} dir={dir} />
         <meta property="og:locale" content={locale} />
         <meta property="og:type" content="article" />
+        {page.canonical && <link rel="canonical" href={page.canonical} />}
         {!ready && <meta name="robots" content="noindex" />}
-        <script type="application/ld+json">{page.jsonLd}</script>
+        <script type="application/ld+json">{page.parts ? JSON.stringify(page.jsonLd) : page.jsonLd}</script>
       </Head>
-      <DocBreadcrumbs metadata={{id: 'text', permalink: pathname, title: page.name}} />
+      <DocBreadcrumbs metadata={{id: 'text', permalink: pathname, title: page.name, home: page.home}} />
       {!ready && (
         <div className={styles.originalTextWarning} role="note" dir={dir}>
           <strong>{notices.draftTitle}</strong> {notices.draft}
         </div>
       )}
-      <Part id="page-top" page={page}><Top /></Part>
+      <Part id="page-top" page={page}><Top /><If name="restPath"><p>{notices.long} <a href={mark('restPath')}>{notices.rest}</a></p></If></Part>
       <div className="law-consolidated" data-pagefind-filter={`type:${place.collection.type}`} data-pagefind-body={ready ? '' : undefined} ref={text}>
         <div className="markdown" id="page-text" dangerouslySetInnerHTML={{__html: page.parts?.['page-text'] ?? mark('html')}} />
       </div>
       <Part id="page-bottom" page={page}><Bottom /></Part>
       <script type="application/json" id="page-data"
-        dangerouslySetInnerHTML={{__html: page.parts ? JSON.stringify({id: page.id, name: page.name, description: page.description}) : mark('data')}} />
+        dangerouslySetInnerHTML={{__html: page.parts ? JSON.stringify({...page, parts: undefined}) : mark('data')}} />
     </>
   );
 }

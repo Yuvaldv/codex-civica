@@ -2,6 +2,7 @@
   "dir": "ltr",
   "status": {"notYet": "Not yet in force", "temporary": "Temporary", "repealed": "Repealed", "expired": "Expired", "missing": "Text missing"},
   "notices": {
+    "long": "This is a very long text.", "rest": "Its last part on a page of its own",
     "notYetTitle": "This law is not yet in force.",
     "notYet": "It starts on {day}.",
     "partly": "Some of its provisions start on another day; see its commencement provision.",
@@ -14,6 +15,7 @@
     "draft": "This country is still being prepared. Its laws may be missing or incomplete."
   },
   "source": {
+    "linkHere": "Link to this place",
     "from": "Text from",
     "asOf": "as of {day}.",
     "licence": "Licence:",
@@ -52,6 +54,8 @@
     "pageTitle": "Site map: {collection}, page {page} of {pages}",
     "description": "A full list of {collection}, from the site map: from “{first}” to “{last}”."
   },
+  "groups": {"among": "including", "none": "Other subjects", "near": "More in {name}", "back": "Search all: {collection}"},
+  "longText": {"restTitle": "{name} – continued", "rest": "This is the last part of a long text. The whole of it is on the page {name}.", "restDescription": "The last part of {name}, with a link to the whole text."},
   "cookies": {"label": "Cookies", "text": "This site doesn't use cookies or tracking.", "approve": "Approve"},
   "accessibility": {
     "title": "Accessibility", "close": "Close", "reset": "Reset settings", "statement": "Accessibility policy",

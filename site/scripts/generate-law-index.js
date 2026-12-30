@@ -68,6 +68,9 @@ if (require.main === module) {
     fs.mkdirSync(folder, {recursive: true});
     const all = lists(country);
     for (const [name, entries] of Object.entries(all)) fs.writeFileSync(path.join(folder, `${name}.json`), JSON.stringify(pack(entries)));
+    const groups = Object.fromEntries(Object.entries(require('./groups').groupsOf(country)).map(([name, kinds]) => [name, kinds.map(({by, label, pages}) =>
+      ({by, label, pages: pages.map(({name: group, path: address, entries}) => ({name: group, path: address, count: entries.length}))}))]));
+    fs.writeFileSync(path.join(folder, 'groups.json'), JSON.stringify(groups));
     const upcoming = upcomingIn(country);
     if (upcoming) fs.writeFileSync(path.join(folder, 'upcoming.json'), JSON.stringify(upcoming));
     console.log(`[generate-law-index] ${country.key}: ${Object.entries(all).map(([name, {length}]) => `${length} ${name}`).join(', ')}${upcoming ? `, ${upcoming.length} upcoming entries` : ''}`);

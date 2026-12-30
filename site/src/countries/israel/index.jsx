@@ -78,7 +78,7 @@ export default {
           <If name="asEnacted"><Bubble>נוסח מקורי</Bubble></If>
         </Bubbles>
         <If name="repealed"><EndedNotice kind="repealed" text="לפי הרשימה של משרד הפנים, חוק העזר הזה בוטל." note={mark('endedNote')} /></If>
-        <BylawOf authority={mark('authority')} authorityQuery={mark('authorityQuery')} authorityType={mark('authorityType')} district={mark('district')}
+        <BylawOf authority={mark('authority')} home={mark('homePath')} authorityType={mark('authorityType')} district={mark('district')}
           asOf={<If name="fromMinistry"> עודכן במאגר משרד הפנים ביום {mark('updatedOn')}.</If>}
           unchecked={<If name="unchecked"> לא נבדק אם הוא בתוקף היום.</If>} />
         <If name="fromCouncil"><CouncilBylaw sourceUrl={mark('sourceUrl')} /></If>

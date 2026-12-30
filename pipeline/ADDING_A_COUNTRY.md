@@ -79,3 +79,14 @@ The site is open to them since 2026-12-30, by the owner's decision: the home pag
 country. Closed by `noindex` and left out of `sitemap.xml`: drafts, pages with `missing_text`, and the search page. A country opens
 by itself when it gets `ready`. `/site-map` (`site/scripts/site-map.js`) has a plain link to every text, since the lists of the large
 collections are drawn in the browser.
+
+What the build does for them, for every country:
+
+- **Pages of groups** (`site/scripts/groups.js`): give a collection `groups` in the country's file, as Israel's have, and each town,
+  subject or party gets a page of ordinary links. It is linked from the page of the collection and from each of its texts.
+- **Titles** (`site/scripts/titles.js`): two texts of one name need `apart` in `site/scripts/countries/<country>.js`, such as the year.
+  The name of the site is added only to short titles. The heading on the page is always the one of the source.
+- **Descriptions**: `summary` in `site/scripts/describe.js` writes them from the headings of the sections.
+- **Size**: Google reads 2 MB of a page. `text-pages.js` puts the end of a longer text also on a page `<id>-2`, and `quote-head.js`
+  stops the build at any other page over 1.9 MB.
+- **Site map** (`site/scripts/split-sitemap.js`): `sitemap.xml` is an index with a file for each collection of each country.

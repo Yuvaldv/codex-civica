@@ -8,10 +8,14 @@ slug: /
 ---
 
 import CollectionIndex from '@site/src/components/CollectionIndex';
+import GroupIndex from '@site/src/components/GroupIndex';
+import groups from '@site/src/generated/israel/groups.json';
 
 חוק עזר הוא חוק מקומי: עירייה או מועצה קובעת אותו, והוא חל רק בתחומה. כך נקבעים למשל כללי חניה, שילוט, רוכלות, החזקת בעלי חיים, והיטלי ביוב וסלילת רחובות.
 
 <CollectionIndex />
+
+<GroupIndex groups={groups['municipal']} />
 
 ## מאיפה הטקסט ומה נבדק
 

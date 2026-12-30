@@ -2,6 +2,7 @@
   "dir": "ltr",
   "status": {"notYet": "Noch nicht in Kraft", "temporary": "Befristet", "repealed": "Aufgehoben", "expired": "Außer Kraft", "missing": "Text fehlt"},
   "notices": {
+    "long": "Dies ist ein sehr langer Text.", "rest": "Der letzte Teil auf einer eigenen Seite",
     "notYetTitle": "Dieses Gesetz ist noch nicht in Kraft.",
     "notYet": "Inkrafttreten: {day}.",
     "partly": "Einzelne Vorschriften treten zu einem anderen Zeitpunkt in Kraft. Näheres steht in der Vorschrift zum Inkrafttreten.",
@@ -14,6 +15,7 @@
     "draft": "Dieses Land ist noch in Vorbereitung. Gesetze können fehlen oder unvollständig sein."
   },
   "source": {
+    "linkHere": "Link hierher",
     "from": "Text aus",
     "asOf": "Stand: {day}.",
     "licence": "Lizenz:",
@@ -52,6 +54,8 @@
     "pageTitle": "Seitenübersicht: {collection}, Seite {page} von {pages}",
     "description": "Vollständige Liste: {collection}, aus der Seitenübersicht: von „{first}“ bis „{last}“."
   },
+  "groups": {"among": "darunter", "none": "Weitere", "near": "Mehr in {name}", "back": "Alle durchsuchen: {collection}"},
+  "longText": {"restTitle": "{name} – Fortsetzung", "rest": "Dies ist der letzte Teil eines langen Textes. Der ganze Text steht auf der Seite {name}.", "restDescription": "Der letzte Teil von {name}, mit Link zum ganzen Text."},
   "cookies": {"label": "Cookies", "text": "Diese Website verwendet keine Cookies und kein Tracking.", "approve": "Akzeptieren"},
   "accessibility": {
     "title": "Barrierefreiheit", "close": "Schließen", "reset": "Einstellungen zurücksetzen", "statement": "Erklärung zur Barrierefreiheit (Englisch)",

@@ -14,7 +14,7 @@
     "write-heading-ids": "docusaurus write-heading-ids",
     "typecheck": "tsc",
     "prestart": "node scripts/check-words.js && node scripts/generate-law-index.js",
-    "postbuild": "node scripts/quote-head.js && node scripts/search-index.js && node scripts/short-addresses.js"
+    "postbuild": "node scripts/quote-head.js && node scripts/split-sitemap.js && node scripts/search-index.js && node scripts/short-addresses.js"
   },
   "dependencies": {
     "@docusaurus/core": "3.10.1",

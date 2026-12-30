@@ -8,3 +8,6 @@ Every push to `main` builds the site and publishes it (`.github/workflows/deploy
 
 A page is a file such as `laws/israel/2000450.html`, and its address has no `.html`: the function in the template adds it.
 Addresses made as `<name>/index.html` get a copy named `<name>.html` (`site/scripts/short-addresses.js`).
+
+The function also sends every other way of writing an address to the one address of the page, with a 301: `www`, the
+CloudFront name, `.html`, `/index.html`, the old `/laws/<number>` and `/codex-civica/`, and `/laws` and the like, which have no page.

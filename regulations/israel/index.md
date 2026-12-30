@@ -8,12 +8,16 @@ slug: /
 ---
 
 import CollectionIndex from '@site/src/components/CollectionIndex';
+import GroupIndex from '@site/src/components/GroupIndex';
+import groups from '@site/src/generated/israel/groups.json';
 
 חוק נחקק בכנסת. תקנות, צווים וכללים נקבעים בידי שר או רשות אחרת שהחוק הסמיך, ומפרטים איך החוק פועל. בראש כל דף כתוב מכוח איזה חוק הם נקבעו, ובדף של כל חוק מופיעות התקנות שלפיו.
 
 **זהו אינו נוסח רשמי, והתוקף לא אומת.** הנוסח המחייב הוא זה שפורסם ברשומות. למטה מוסבר [מאיפה הטקסט ומה נבדק](#מאיפה-הטקסט-ומה-נבדק).
 
 <CollectionIndex />
+
+<GroupIndex groups={groups['regulations']} />
 
 ## מאיפה הטקסט ומה נבדק
 

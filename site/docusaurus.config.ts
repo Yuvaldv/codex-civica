@@ -7,6 +7,7 @@ import COUNTRIES from './src/countries';
 import crossLinks from './scripts/remark-cross-links';
 import textPages, {pagesOf} from './scripts/text-pages';
 import {EARLY as a11yEarly} from './src/a11ySettings';
+import groupPages from './scripts/group-pages';
 import siteMap from './scripts/site-map';
 import singleH1 from './scripts/remark-single-h1';
 import {remarkFutureNotes} from './scripts/future-notes';
@@ -31,6 +32,7 @@ function textAt(url: string): string {
   return file && fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';
 }
 
+const isCopy = (url: string) => COLLECTIONS.some(({path: route, about}) => url.includes(`/${route}/`) && about.sameAs?.[url.split('/').pop()!]);
 const isMissing = (url: string) => /^missing_text: true$/m.test(textAt(url).split('\n---', 1)[0]);
 
 function textDate(url: string): string | null {
@@ -51,6 +53,17 @@ function hebrewAsText() {
         format.ascii_only = false;
       }
       return {};
+    },
+  };
+}
+
+// Puts src/components/PageDefaults.jsx in place of a part of Docusaurus that has no setting.
+function pageDefaults() {
+  return {
+    name: 'page-defaults',
+    configureWebpack(_config: any, _isServer: boolean, {currentBundler}: any) {
+      return {plugins: [new currentBundler.instance.NormalModuleReplacementPlugin(
+        /^\.\/SiteMetadataDefaults$/, path.join(__dirname, 'src/components/PageDefaults.jsx'))]};
     },
   };
 }
@@ -128,7 +141,7 @@ const config: Config = {
             (await defaultCreateSitemapItems(params))
               .filter(item => !isDraft(item.url))
               .flatMap(item => pagesOf(item.url)?.map((url: string) => ({...item, url})) ?? [item])
-              .filter(item => !isMissing(item.url)) // only says that the text is missing
+              .filter(item => !isMissing(item.url) && !isCopy(item.url)) // only says that the text is missing, or the same as another page
               .map(item => ({...item, lastmod: textDate(item.url)})),
         },
         theme: {
@@ -142,8 +155,10 @@ const config: Config = {
     ...COLLECTIONS.slice(1).map(collection =>
       ['@docusaurus/plugin-content-docs', {id: `${collection.country.key}-${collection.name}`, ...docsOf(collection)}] as [string, any]),
     hebrewAsText,
+    pageDefaults,
     textPages,
     siteMap,
+    groupPages,
     [
       '@docusaurus/plugin-client-redirects',
       {

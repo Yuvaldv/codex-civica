@@ -5,7 +5,7 @@
 const fs = require('fs');
 const path = require('path');
 const {futureStart} = require('../future-notes');
-const {year, isoDay, shorten, headingName} = require('../describe');
+const {year, isoDay, shorten, headingName, summary} = require('../describe');
 
 // Category slug -> Hebrew label
 const CATEGORY_HE = {
@@ -80,6 +80,14 @@ function starts({in_force_from: from, in_force_partly: partly}) {
   return from ? {from: isoDay(from), partly: Boolean(partly)} : null;
 }
 
+// The words under the title in search results.
+const about = (name, content, kind) => summary(name, content, {
+  kind, among: 'בהם', end: 'לקריאה חינם.',
+  count: n => `${n} סעיפים`,
+  skip: /^(?:הגדרות|הגדרה|פרשנות|השם|שם|תחילה|תחולה|תוקף|ביטול|פרסום|ביצוע|ביצוע ותקנות|דין המדינה|שמירת דינים|מטרה|תחילה ותחולה|בוטל|\(?בוטל\)?|\(נמחק\))$/,
+});
+const VERSION = {consolidated: 'נוסח משולב', as_enacted: 'הנוסח המקורי'};
+
 // No register says which regulations are in force, so `status` is never set here.
 function describeRegulation(frontMatter, content) {
   const name = headingName(frontMatter, content);
@@ -97,12 +105,13 @@ function describeRegulation(frontMatter, content) {
       : frontMatter.expired
         ? {kind: 'expired', label: 'פקע', on: frontMatter.expired_on ? isoDay(frontMatter.expired_on) : null, note: null}
         : null,
-    description: shorten(frontMatter.description),
+    description: frontMatter.text_version === 'consolidated'
+      ? about(name, content, `נוסח משולב${CATEGORY_HE[frontMatter.category] ? ` בנושא ${CATEGORY_HE[frontMatter.category]}` : ''}`) : shorten(frontMatter.description),
   };
 }
 
 // The ministry marks repealed bylaws; nothing says the others are in force.
-function describeBylaw(frontMatter) {
+function describeBylaw(frontMatter, content) {
   const inName = frontMatter.title.match(/(\d{4})$/);
   const {title: name, authority, authority_type: authorityType, district, subject: category} = frontMatter;
   return {
@@ -112,7 +121,7 @@ function describeBylaw(frontMatter) {
     category, authority, authorityType, district,
     temporary: Boolean(frontMatter.temporary),
     ended: frontMatter.repealed ? {kind: 'repealed', label: 'בוטל', on: null, note: frontMatter.repealed_note ?? null} : null,
-    description: frontMatter.missing_text ? frontMatter.description : shorten(`${name}: ${frontMatter.text_version === 'as_enacted' ? 'הנוסח המקורי' : 'נוסח משולב'} של חוק העזר של ${authority} בנושא ${category}, לקריאה חינם ב-Codex Civica.`),
+    description: frontMatter.missing_text ? frontMatter.description : about(name, content, `${VERSION[frontMatter.text_version] ?? 'נוסח משולב'} של חוק עזר של ${authority} בנושא ${category}`),
   };
 }
 
@@ -134,7 +143,7 @@ function describeExtensionOrder({title: name, year: signed, subjects, repealed, 
 const hebrewDay = value => value && new Date(value).toLocaleDateString('he-IL', {timeZone: 'UTC'});
 
 // The dates, the subject and the party are those of the ministry's index, where it has them.
-function describeTreaty({title: name, year, number, subject, party, signed, in_force: inForce, recognised, missing_text: missing, description}) {
+function describeTreaty({title: name, year, number, subject, party, signed, in_force: inForce, recognised, missing_text: missing, description}, content) {
   return {
     name,
     type: 'treaty',
@@ -147,7 +156,7 @@ function describeTreaty({title: name, year, number, subject, party, signed, in_f
     category: subject || null,
     signedDay: hebrewDay(signed) || null,
     inForceDay: hebrewDay(inForce) || null,
-    description: missing ? description : shorten(`${name}: הנוסח העברי המלא של האמנה, לקריאה חינם ב-Codex Civica.`),
+    description: missing ? description : about(name, content, `הנוסח העברי של האמנה${party ? ` עם ${party}` : ''}${subject ? ` בנושא ${subject}` : ''}${signed ? `, נחתמה ב-${hebrewDay(signed)}` : ''}`),
   };
 }
 
@@ -165,7 +174,8 @@ function describeLaw(frontMatter, content) {
       : null,
     status: frontMatter.law_validity || null,
     force: {'תקף': 'in', 'בטל': 'out', 'פקע': 'out'}[frontMatter.law_validity] ?? null,
-    description: frontMatter.description,
+    description: VERSION[frontMatter.text_version]
+      ? about(headingName(frontMatter, content), content, VERSION[frontMatter.text_version]) : frontMatter.description,
   };
 }
 
@@ -290,6 +300,9 @@ module.exports = {
   laws: {describe: describeLaw, page: lawPage, futureSections},
   regulations: {
     describe: describeRegulation,
+    // What tells apart the titles of two texts of the same name; see scripts/titles.js.
+    apart: [({law}) => law.year, ({data}) => data.gazette_booklet && `קובץ התקנות ${data.gazette_booklet}`, ({id}) => `מסמך ${id}`],
+    apartFromLaw: 'אוסף התקנות',
     sort: (a, b) => a.name.localeCompare(b.name, 'he'),
     editText: linkForms,
     takeRemarks,
@@ -302,20 +315,24 @@ module.exports = {
   },
   municipal: {
     describe: describeBylaw,
+    apart: [({law}) => law.authority, ({law}) => law.year, ({id}) => `מסמך ${id}`],
     sort: (a, b) => a.name.localeCompare(b.name, 'he'),
     takeRemarks,
     values: (data, id, content) => ({
       ...filesOf(data, Boolean(data.text_version), content),
-      authorityQuery: encodeURIComponent(data.authority ?? ''),
       asEnacted: data.text_version === 'as_enacted', fromMinistry: !data.text_version, fromCouncil: data.text_version === 'council', later: Boolean(data.changed_later), replacedBy: Boolean(data.replaced_by),
     }),
   },
   'extension-orders': {
+    apart: [({law}) => law.year, ({id}) => `מסמך ${id}`],
     values: data => filesOf(data, true),
     describe: describeExtensionOrder,
     sort: (a, b) => (b.year ?? 0) - (a.year ?? 0) || a.name.localeCompare(b.name, 'he'),
   },
   treaties: {
+    apart: [({law}) => law.year, ({law}) => law.signedDay, ({law}) => law.number && `כתב אמנה ${law.number}`, ({id}) => `מסמך ${id}`],
+    // The ministry lists these files twice. Search engines are led to one of the two pages.
+    sameAs: Object.fromEntries([[31, 18], [207, 204], [47, 46], [24, 23]].map(pair => pair.map(n => `translation-of-international-treaties-db${n}`))),
     values: data => filesOf(data, true),
     describe: describeTreaty,
     sort: (a, b) => (b.number ?? 0) - (a.number ?? 0) || byName(a, b),

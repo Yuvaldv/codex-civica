@@ -23,5 +23,14 @@ if (require.main === module) {
     const quoted = quoteHead(html);
     if (quoted !== html) { fs.writeFileSync(at, quoted); changed++; }
   }
+  // Google reads the first 2 MB of a page: a longer one is not to be published before it is made lighter or divided.
+  const LIMIT = 1_900_000;
+  const heavy = fs.readdirSync(path.resolve(__dirname, '../build'), {recursive: true, withFileTypes: true})
+    .filter(file => file.isFile() && file.name.endsWith('.html')).map(file => path.join(file.parentPath, file.name))
+    .filter(file => fs.statSync(file).size > LIMIT && !fs.existsSync(file.replace(/\.html$/, '-2.html'))); // scripts/text-pages.js
+  if (heavy.length) {
+    console.error(`Over ${LIMIT} bytes, more than search engines read:\n${heavy.join('\n')}`);
+    process.exit(1);
+  }
   console.log(`${changed} pages with quoted tags`);
 }

@@ -15,4 +15,29 @@ const headingName = (frontMatter, content) => {
   return heading ? heading[1].replace(/\s*<[^>]*>/g, '').replace(/\\(.)/g, '$1').trim() : frontMatter.title;
 };
 
-module.exports = {year, isoDay, shorten, headingName};
+const plain = text => text.replace(/\s*<[^>]*>/g, '').replace(/\[((?:\\.|[^\]\\])*)\]\([^)]*\)/g, '$1').replace(/\*\*/g, '').replace(/\\(.)/g, '$1').trim();
+
+/** The headings of the numbered sections: ["הגדרות", "איסור חניה"]; '' for a section without a heading. */
+const sectionsOf = content => [...content.matchAll(/^#{2,6} (.*)<span id="section-[^"]*" \/>/gm)]
+  .map(([, heading]) => plain(heading).replace(/^[^\s.]+\.\s*/, ''));
+
+/**
+ * What a search engine shows under the title: the name, what the text is, and as many headings of its sections as there
+ * is place for. say: {kind, count: n => '23 סעיפים', among: 'בהם', end}; skip: headings that nearly every text has.
+ */
+function summary(name, content, {kind, count, among, end, skip}, max = 160) {
+  const sections = sectionsOf(content);
+  let text = `${name}: ${kind}`;
+  if (sections.length > 1) text += `, ${count(sections.length)}`;
+  let first = true;
+  for (const heading of new Set(sections)) {
+    if (sections.length < 2 || !heading || heading.length > 60 || skip.test(heading)) continue;
+    const longer = `${text}${first ? `, ${among} ` : ', '}${heading}`;
+    if (longer.length > max - 1) break;
+    text = longer;
+    first = false;
+  }
+  return text.length + end.length + 2 <= max ? `${text}. ${end}` : `${text}.`;
+}
+
+module.exports = {year, isoDay, shorten, headingName, summary};
