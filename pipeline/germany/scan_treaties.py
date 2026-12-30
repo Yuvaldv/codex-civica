@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "pipeline"))
 
 from common.law_model import flatten  # noqa: E402
-from germany import treaties  # noqa: E402
+from germany import archive, treaties  # noqa: E402
 from germany.fetch_treaties import RAW  # noqa: E402
 from germany.gazette_pdf import Line  # noqa: E402
 from germany.scan_pdf import KEPT, ScanReader, read_page, vocabulary  # noqa: E402
@@ -34,7 +34,7 @@ MEDIA = "https://media.offenegesetze.de/bgbl2/"
 
 
 def file_of(x: dict) -> Path:
-    return RAW / f"bgbl2_{x['year']}_{x['number']}.pdf"
+    return archive.path_of(x)
 
 
 def download(x: dict) -> str | None:
@@ -131,8 +131,21 @@ def places(reader: ScanReader) -> list[str]:
     return out + [f"Nummerierung: nach „{a}“ folgt „{b}“" for a, b in gaps(getattr(reader, "tree", []))]
 
 
+def in_file(x: dict, issue: list[dict]) -> tuple[dict, list[dict]]:
+    """See archive.within(). The index does not give the page of every notice: one can stand on the last page of the file."""
+    if file_of(x).parent != archive.FOLDER:
+        return x, issue
+    length = pages(file_of(x))
+    x, here = archive.within(x, issue, length)
+    if (KEPT / f"{file_of(x).stem}-p{length:03}.json.gz").exists():
+        items = scan(file_of(x), length, length).items
+        here += [{**y, "pdf_page": length} for y in issue if not y["page"] and treaties.find(items, y["title"]) is not None]
+    return x, here
+
+
 def safe(job: tuple) -> tuple:
     held = []
+    job = in_file(*job)
     length = pages(file_of(job[0]))
     if cut_off(*job):
         return job[0]["id"], "", {}, [f"the source has only {length} pages of this issue"]
@@ -185,8 +198,8 @@ def main() -> int:
                     print("NOT DOWNLOADED", x["id"], error)
         need: dict[Path, set[int]] = {}
         for x in wanted:
-            if file_of(x).exists() and not cut_off(x, issues[x["year"], x["number"]]):
-                need.setdefault(file_of(x), set()).update(span(x, issues[x["year"], x["number"]]))
+            if file_of(x).exists() and not cut_off(*(job := in_file(x, issues[x["year"], x["number"]]))):
+                need.setdefault(file_of(x), set()).update(span(*job))
         print(sum(map(len, need.values())), "pages in", len(need), "issues", flush=True)
         failed = 0
 

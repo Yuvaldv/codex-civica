@@ -31,7 +31,7 @@ sys.path.insert(0, str(ROOT / "pipeline"))
 from common.frontmatter import render_frontmatter  # noqa: E402
 from common.law_markdown import render_body  # noqa: E402
 from common.law_model import Law, Source  # noqa: E402
-from germany import check  # noqa: E402
+from germany import archive, check  # noqa: E402
 from germany.fetch_treaties import RAW  # noqa: E402
 from germany.gazette_pdf import Line, Reader, wrap  # noqa: E402
 from germany.orders import letters, pdf_text  # noqa: E402
@@ -216,7 +216,7 @@ def renumbered(issue: list[dict], length: int) -> list[dict]:
 def convert(entry: dict, issue: list[dict], scan=None) -> tuple[str, str, dict, list[str]]:
     """The page for one entry. With `scan` (scan_treaties.py) it reads (path, first, last) in place of the reader of digital PDFs."""
     ident = entry["id"]
-    path = RAW / f"bgbl2_{entry['year']}_{entry['number']}.pdf"
+    path = archive.path_of(entry)
     here = issue.index(next(x for x in issue if x["id"] == ident))
     after = next((x for x in issue[here + 1:] if (x["pdf_page"] or 0) > 0), None)
     length = pages(path)
@@ -315,14 +315,14 @@ def _text(item) -> str:
 
 
 def write(x: dict, body: str, facts: dict, more: dict) -> None:
-    path = RAW / f"bgbl2_{x['year']}_{x['number']}.pdf"
+    path = archive.path_of(x)
     place = f"#page={x['pdf_page']}" if x["pdf_page"] <= pages(path) else ""  # else it is the printed number: see renumbered()
     fields = {
         "title": x["title"], "kind": kind_of(x["title"]), "category": subject(x["title"]),
         "publication_date": (x["law_date"] or x["date"] or "")[:10], "published_on": (x["date"] or "")[:10],
         "published_in": [f"BGBl. {x['year']} II Nr. {x['number']}, S. {x['page']}"], "other_languages": facts["foreign"],
         "pictures_left_out": facts["pictures"] or None, "text_version": "as_enacted", "source_name": "Bundesgesetzblatt Teil II",
-        "source_url": f"https://media.offenegesetze.de/bgbl2/{x['year']}/{path.name}{place}",
+        "source_url": archive.LINK + archive.name(x) if path.parent == archive.FOLDER else f"https://media.offenegesetze.de/bgbl2/{x['year']}/{path.name}{place}",
         "source_retrieved_at": datetime.date.fromtimestamp(path.stat().st_mtime).isoformat(),
         **more,
     }
