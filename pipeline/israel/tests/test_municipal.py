@@ -53,6 +53,24 @@ class Parse(unittest.TestCase):
             self.assertIn(line, page.splitlines())
         self.assertEqual(verify(raw, page), [])
 
+    def test_a_title_that_lost_its_number(self):
+        law, raw = parse(docx(("heading 1", 'חוק עזר לדוגמה (מפגעים), תשכ"ד-1964'), ("#כותרתסעיף", "הגדרות"), ("#מספר סעיף", "1. בחוק עזר זה"),
+                              ("#כותרתסעיף", "איסור"), ("#רמה1", "2. לא יגרום אדם מפגע."), ("#כותרתסעיף", "עונש"), ("#רמה1", "7. דינו קנס.")),
+                         "1", Source("", "", "", "", "", ""))
+        page = render_body(law, municipal.LABELS, lambda r: None)
+        self.assertIn('## 2\\. איסור <span id="section-2" />', page.splitlines())
+        self.assertNotIn("## 7", page)  # it does not follow
+        self.assertEqual(verify(raw, page), [])
+
+    def test_brackets_in_display_order(self):
+        for text, want in ((")א( בנזין, בנזן ((C6H6, נפט", "(א) בנזין, בנזן (C6H6), נפט"), ("(ה( )1( רכב", "(ה) (1) רכב"), (")ח( (1( לא יספל", "(ח) (1) לא יספל"),
+                           ("(א) רגיל (ב) עוד", "(א) רגיל (ב) עוד"), ("1) אחד", "1) אחד")):
+            self.assertEqual(mend(text), want)
+
+    def test_a_file_of_another_town(self):
+        self.assertFalse(municipal.same_bylaw('חוק עזר לדימונה (סלילת רחובות), התשפ"ג-2023', 'חוק עזר לתל מונד (סלילת רחובות), התשס"ט-2009', "דימונה"))
+        self.assertTrue(municipal.same_bylaw('חוק עזר לנצרת עילית (שילוט), התשע"ט-2019', 'חוק עזר לנוף הגליל (שילוט), התשע"ט-2019', "נוף הגליל"))
+
     def test_the_check_sees_a_lost_and_an_added_word(self):
         law, raw = parse(docx(*BYLAW), "1", Source("", "", "", "", "", ""))
         page = render_body(law, municipal.LABELS, lambda r: None)

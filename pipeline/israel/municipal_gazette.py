@@ -63,7 +63,7 @@ def convert(job: tuple[str, dict]) -> tuple[str, str, str, int | None]:
     out: list[str] = []
     schedule, depths = None, [0]
     for r in rows[start + 1:]:
-        text = r["text"].strip()
+        text = r["text"].strip().replace('״', '"')
         if r["centred"] and out and _NEXT.match(text):
             break
         if _SCHEDULE.match(text) and not r["section"]:
@@ -78,7 +78,8 @@ def convert(job: tuple[str, dict]) -> tuple[str, str, str, int | None]:
         parts = [digital._MARK.sub(lambda m: f"{m[1]}**({m[2]})** ", part) for part in split(text)] if text else []
         if r["section"]:
             name = _STAMP.sub("", _FOOTNOTE_MARK.sub("", r["title"])).strip()
-            out.append(f"\n### {r['section']}\\. {name}".rstrip() + f' <span id="section-{r["section"]}" />\n')
+            again = sum(f'<span id="section-{r["section"]}' in line for line in out)  # a number that the booklet gives twice
+            out.append(f"\n### {r['section']}\\. {name}".rstrip() + f' <span id="section-{r["section"]}{f"-{again + 1}" if again else ""}" />\n')
             depths = [100]
             out += [f"- {part}" for part in parts]
         elif r["centred"]:

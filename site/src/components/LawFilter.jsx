@@ -3,7 +3,7 @@ import Link from '@docusaurus/Link';
 import {useLocation} from '@docusaurus/router';
 import {say, wordsFor} from '../words';
 import {LawBadge} from './ForceStatus';
-import {findByName, lawPath, loadForFilter, matchText} from '../lawIndex';
+import {findByName, loadForFilter, matchText} from '../lawIndex';
 import styles from './lawFilter.module.css';
 
 const PAGE = 50;
@@ -177,7 +177,7 @@ export default function LawFilter({country, name, children}) {
           <ul className={styles.list}>
             {found.slice(0, shown).map(law => (
               <li key={law.id}>
-                <Link to={lawPath(law)}>{law.name}</Link> <LawBadge law={law} />
+                <Link to={law.path}>{law.name}</Link> <LawBadge law={law} />
                 <small>{details.flatMap(key => law[key]).filter(Boolean).join(' · ')}</small>
               </li>
             ))}

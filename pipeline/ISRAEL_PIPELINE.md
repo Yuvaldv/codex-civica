@@ -53,7 +53,7 @@ Pages are matched by the Knesset law id inside the source page, never by title.
 Names, dates and subjects come from the Knesset register. Ministry names do not: the Knesset publishes
 only IDs, so `site/scripts/countries/israel.js` infers the names and leaves unclear IDs out.
 
-What is *not* checked: whether the source's editors consolidated an amendment correctly.
+Whether the source's editors consolidated an amendment correctly is checked by `amendments.py`, see below.
 
 ## Status
 
@@ -80,16 +80,16 @@ on validity, updated sums or orders made under a provision, stay in the text.
 
 ## Missing texts
 
-`pipeline/israel/missing.py` writes a page for each law, regulation and bylaw that is known and has no text here:
-what is missing, the official files and whom to ask. Run it after the scripts of these collections. The pages
+`pipeline/israel/missing.py` writes a page for each law, regulation, bylaw, treaty and extension order that is known and has no text here:
+what is missing, why, and what a reader can do (whom to ask, where to look). Run it after the scripts of these collections. The pages
 have `missing_text: true`: the site labels them נוסח חסר, and keeps them from search engines, from the sitemap and
-from the search inside texts. 1 law and 2 bylaws (2026-12-30).
+from the search inside texts. 1 law, 4 bylaws, 173 treaties and 19 extension orders (2026-12-30).
 The Knesset's files of the laws are in `data/missing/israel-laws.json`. Eleven laws without a consolidated text show the
 text as published (`text_version: as_enacted`, labelled נוסח מקורי): `data/missing/laws/<id>.md` holds the texts, read from
 the official files and compared with them by eye, and `pipeline/israel/original_laws.py` makes the pages; run it before
 `missing.py`. `booklet.py` makes the first draft of such a text from the reading of a scan. The tables of the two budget
-laws are not on their pages, only a link to the file. Treaties and extension
-orders without text carry the label in the lists, which link to their files.
+laws are not on their pages, only a link to the file. For treaties and extension
+orders the reason comes from `without-text.json`, which their scripts write, and `WHY` in `missing.py` puts it in plain words.
 
 ## Adding a country
 
@@ -169,6 +169,15 @@ on the branch `rebuilt-laws`.
 
 A finding is never corrected by the script: it can be a mistake of the text, of the scan, or an amendment made in
 another law. The check finds words that were not published. It cannot see an amendment that the text left out.
+That is what `amendments.py` is for.
+
+`amendments.py` reads every digital file of an amendment (from the 16th Knesset on), takes the words it puts in and takes
+out, and looks for them in the law. It prints the places nobody has read; `--accept` marks them as read in
+`data/crosscheck/israel-amendments.json`. Run it in the monthly update, after `convert.py`. Most places are no fault:
+temporary provisions, amendments that were changed before they took effect. First full reading, 2026-12-30: 2,643 files,
+about 25,000 changes, and 22 laws where an amendment was really missing; they were mended through
+`data/corrections/israel.json`. Not covered: amendments before the 16th Knesset (scans; only their citation was compared
+with the register), and 144 entries of the register that have no dated bill or no page number.
 
 ## Orders published as files
 
@@ -188,8 +197,8 @@ double the size of the repository, and the pages can be made again from the `.do
 Of 7,791 listed bylaws, 1,287 rows are marked repealed and left out, and 218 are listed twice (same authority and
 title; the last updated is kept). 6,217 are on the site from these files. The others: 48 have no `.docx` (the archive's download of
 one subject, איכות הסביבה, stopped midway), 18 files hold another bylaw than the one listed, and one is a screenshot.
-Most come from the gazette or from a file downloaded by hand (below); 2 are still missing: 13000 (Elkana) and 13217 (Beit Arye).
-The ministry's own site has the same wrong files for both (downloaded 2026-12-30), and neither town's site has its bylaw. The NYU
+Most come from the gazette or from a file downloaded by hand (below); 4 are still missing: 13000 (Elkana), 13217 (Beit Arye), 14047 (Raanana) and 15256 (Dimona).
+The ministry's own site has the same wrong files for the first two (downloaded 2026-12-30), and neither town's site has its bylaw. The NYU
 Faculty Digital Archive (archive.nyu.edu) has scans of the ministry's files on them, not checked yet: handles 2451/66143, 66939.
 15102 is listed as a bylaw of מודיעין עילית on signs (2022), but its file is the town's bylaw on products from animals, which
 replaced 13239 and is not in the list; it is on the site under its own name. No trace of a 2022 bylaw on signs was found.
@@ -207,7 +216,8 @@ a drawn formula is replaced by a note that says so.
   were typed from the council's site (`municipal-texts/3560-*.md`): bylaws of Judea and Samaria are not printed in the booklets.
   `data/missing/bylaws-gaps.json` names 670 older ones that are not on the site. No repeal was found for them, but
   they were not checked: many were probably repealed or replaced. Not covered: some 390 booklets that the online archive lacks. Left
-  out: old local taxes, amendments, unions of towns, and towns that no longer exist.
+  out: old local taxes, amendments, unions of towns, and towns that no longer exist. The search for missing bylaws is closed by
+  decision of the owner (2026-12-30): the list is kept, and nothing more is to be done about it, 13000 and 13217 included.
 - **Replaced bylaws**: where a bylaw on the site says that an older one is ended (בטל), the page of the older one gets a notice and a link
   (`replaced_by`). It isn't marked repealed: only the ministry's list decides that.
 - **From the gazette**: `pipeline/israel/municipal_gazette.py` writes 46 from their booklets (קובץ התקנות, חיקוקי
@@ -237,9 +247,12 @@ writes nothing. It needs `pip install pdfplumber` and poppler (`pdfinfo`, `pdffo
 
 - Files made from text go to `extension-orders/israel/<name>.md`, where the name is that of gov.il. `pdf_text.py`
   works out the order of reading from the place of each character: columns, tables, footnotes, raised numbers.
-- `without-text.json` holds all the others, which the site lists with a link to the official file: files that
-  could not be read with certainty, and most scans. Of the scans only a file that is one order from its first line
-  gets a page: in a cutting from the gazette other notices stand around the order.
+- `without-text.json` holds all the others with the reason, and `missing.py` makes their pages: files that
+  could not be read with certainty, and scans that are mostly wage tables. In a cutting from the gazette other notices
+  stand around the order: `find_order` takes it from its title to the minister's signature, and `_PLACES` holds the
+  places that were found by hand.
+- `data/missing/extension-orders/<name>.md` holds short orders that Vision could not read, or whose tables matter,
+  typed from the image of the page. They stand before Vision's text.
 - Every word and number of a page must also be found by `pdftotext`, which reads the files in its own way. If one
   is not, there is no page. `SEEN` lists the few places where `pdftotext` is the one that errs, each compared
   with the image of the page.
@@ -262,7 +275,11 @@ the words "סעיף" and "סימן" before a number in a heading, and gershayim 
 
 A text is shown only when nothing speaks against it (`against`): the share of doubtful and unknown words, words that
 do not join, columns read as one, words of the other language, tables, article numbers that jump, or a strip that may
-be a column. The limits were set by comparing pages with the scans by eye. The pages carry `recognised: true`, and the
+be a column. The limits were set by comparing pages with the scans by eye. Where something speaks against a file, the pages that it
+comes from are left out one by one (`body_of`), and a note with a link to that page of the official file stands in their
+place; what is left has to pass the same test, and at least 60% of the pages must remain. A table of an order is left out
+the same way. In a treaty of several files, a file that cannot be read gets a note, unless it is the first one. An
+article number that was misread is settled only where the numbers before and after it leave no doubt. The pages carry `recognised: true`, and the
 site says on them "זוהה אוטומטית" with a link to the file. `pipeline/tests/test_scanned.py` holds the cases that went wrong.
 It needs numpy.
 
@@ -273,10 +290,17 @@ It needs numpy.
 noted in `info.jsonl` and deleted. It needs pdfplumber, poppler and LibreOffice (`soffice`), for the `.doc` files.
 
 - The files hold two columns, Hebrew and English. The page has the Hebrew one; the file has the others.
-- `treaties/israel/without-text.json` holds the treaties that have only a link: files, scanned or not, that could not
-  be read with certainty. Each run prints the reasons.
+- `treaties/israel/without-text.json` holds the treaties without a text, with the reason (`missing.py` makes their pages): files, scanned or not, that could not
+  be read with certainty. Each run prints the reasons. In December 2026: 173 of 1,280 treaties, and 19 of 145 extension orders.
 - PDF: every word of the Hebrew column must also be found by `pdftotext`, and the other way round. Word: the same
   against LibreOffice's plain text, which also supplies the automatic numbers.
 - Subject, party and dates come from the collection's index (a PDF of 2017). A few numbers in the list belong to
   another treaty, so a row is used only if its name agrees; a date that is not clear is left out.
 - `_SAME` joins the names that the index writes in several ways.
+
+## QA of all pages (2026-12-30)
+
+- `data/missing/municipal-names.json`, `filed`: bylaws that the ministry lists under another town than their own.
+- After `municipal.py` always run `municipal_gazette.py` and then `missing.py`: they put back what it takes out.
+- `scanned.py` drops running feet and printers' lines wherever they stand; where that would hide a page, the feet stay (`body_of`).
+- Known and left: small slips of recognition in scanned pages (they are labelled), and typing slips that the official files themselves have.

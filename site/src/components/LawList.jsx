@@ -4,7 +4,7 @@ import {useLocation} from '@docusaurus/router';
 import {placeOf} from '../countryConfig';
 import {say, wordsFor} from '../words';
 import {LawBadge} from './ForceStatus';
-import {groupLaws, lawPath, loadCollection, matchText} from '../lawIndex';
+import {groupLaws, loadCollection, matchText} from '../lawIndex';
 
 // The sidebar. Its lists are loaded once and shared, instead of being repeated in every page.
 export default function LawList({onNavigate}) {
@@ -98,7 +98,7 @@ function Group({label, laws, open, current, onNavigate}) {
           {laws.map(law => (
             <li key={law.id} className="menu__list-item">
               <Link
-                to={lawPath(law)}
+                to={law.path}
                 className={`menu__link${law.id === current ? ' menu__link--active' : ''}`}
                 aria-current={law.id === current ? 'page' : undefined}
                 onClick={onNavigate}>

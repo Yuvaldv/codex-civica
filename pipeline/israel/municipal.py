@@ -38,10 +38,12 @@ from israel.web import USER_AGENT, get_json  # noqa: E402
 ROOT = Path(__file__).resolve().parents[2]
 PAGES_DIR = ROOT / "municipal" / "israel"
 FROM_GAZETTE = json.loads((ROOT / "data" / "missing" / "municipal.json").read_text(encoding="utf-8"))  # see municipal_gazette.py
+ANOTHER = "the file holds another bylaw"
 BY_NAME = json.loads((ROOT / "data" / "missing" / "municipal-names.json").read_text(encoding="utf-8"))
 # Files that were read and are the listed bylaw, though the list gives them another name: {number: title, "" for the file's own}.
 NAMES = BY_NAME["names"]
 MISFILED = BY_NAME["misfiled"]  # {number: its true subject}
+FILED = BY_NAME["filed"]  # {number: its true authority}: the list gives a bylaw of one town under another
 CACHE_DIR = ROOT / "data" / "raw" / "israel" / "municipal"
 TEXTS = ROOT / "data" / "missing" / "municipal-texts"  # typed from an official page, see municipal_gazette.py
 BY_HAND = ROOT / "data" / "missing" / "bylaws"  # files that the archive lacks, downloaded from the ministry's site
@@ -163,6 +165,9 @@ def same_bylaw(listed: str, title: str, authority: str) -> bool:
         return _letters(authority) in _letters(title)
     if _alike(listed, title) < 0.75 and _letters(title) not in _letters(listed):
         return False
+    towns = [re.search(r"^חוק עזר ל([^(]*[א-ת]) *\(", t) for t in (listed, title)]
+    if all(towns) and _alike(towns[0][1], towns[1][1]) < 0.7 and _letters(authority) not in _letters(title) and _letters(towns[1][1]) not in _letters(listed):
+        return False
     for part in (r"^[^(]*", r"\(([^)]*)\)"):
         a, b = re.search(part, listed), re.search(part, title)
         if a and b and _alike(a[0], b[0]) < 0.6:
@@ -196,6 +201,11 @@ def frontmatter(law: Law, row: dict, authority: dict, note: str | None = None) -
     return render_frontmatter(lines)
 
 
+def listed() -> list[dict]:
+    rows = json.loads((CACHE_DIR / "bylaws.json").read_text(encoding="utf-8"))
+    return [{**r, "גוף מוניציפלי": FILED.get(r["מזהה מסמך"], r["גוף מוניציפלי"])} for r in rows]
+
+
 def newest(pages: dict[str, str], rows: list[dict]) -> dict[str, str]:
     """The ministry lists some bylaws twice, one of them often an older text: keep the last updated."""
     kept: dict[tuple[str, str], str] = {}
@@ -220,7 +230,7 @@ def convert_one(job: tuple) -> tuple[str, str, str]:
     except Unsupported as e:
         return doc_id, "", f"unsupported: {str(e).splitlines()[0]}"
     if doc_id not in NAMES and not same_bylaw(row["שם חוק"], law.title, row["גוף מוניציפלי"]):
-        return doc_id, "", "the file holds another bylaw"
+        return doc_id, "", f"{ANOTHER}: {law.title}"
     if any(a.citation.startswith("בוטל") for a in law.history):
         return doc_id, "", "repealed"
     body = render_body(law, LABELS, lambda run: None)
@@ -231,6 +241,8 @@ def convert_one(job: tuple) -> tuple[str, str, str]:
     body = render_body(law, LABELS, lambda run: None, aside=remarks.is_remark)
     if printed.startswith("צבא"):  # the order at the head of the notices of Judea and Samaria
         body = body.replace("\n\n", f"\n\n- {printed}\n\n", 1)
+    if also := re.search(r"\((תקף גם ב[^()]+)\)", row["שם חוק"]):
+        body = body.rstrip() + f"\n\n- <small>ברשימת משרד הפנים: {also[1]}.</small>\n"
     if doc_id in MISFILED:  # another bylaw of the town, which the list lacks, under a wrong name
         body = body.rstrip() + f"\n\n- <small>במאגר משרד הפנים הקובץ רשום בשם אחר: {' '.join(row['שם חוק'].split())}.</small>\n"
         row = {**row, "נושא": MISFILED[doc_id]}
@@ -245,7 +257,7 @@ def main() -> int:
     logging.basicConfig(level=logging.INFO, format="%(message)s")
     if args.fetch:
         fetch()
-    rows = json.loads((CACHE_DIR / "bylaws.json").read_text(encoding="utf-8"))
+    rows = listed()
     bodies = json.loads((CACHE_DIR / "authorities.json").read_text(encoding="utf-8"))
     authorities = {a["גוף מוניציפלי"]: a for a in bodies if a["קוד סוג ארגון"] == "4"}  # not companies
     over = repeals(rows)

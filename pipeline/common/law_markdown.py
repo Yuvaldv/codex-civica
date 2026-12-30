@@ -123,6 +123,8 @@ def render_body(law: Law, labels: dict[str, str], link: Callable[[Run], str | No
         text = runs(node.runs).strip()
         if text:
             parts.append(text if node.number else _guard(text))
+        if not parts and not node.children:  # a blank line of a form
+            return
         out.append(f"{indent}- " + " ".join(parts))
         for child in node.children:
             provision(child, depth + 1)
@@ -131,9 +133,9 @@ def render_body(law: Law, labels: dict[str, str], link: Callable[[Run], str | No
         anchor = f' <span id="{node.anchor}" />' if node.anchor else ""
         amended = f"\n\n> {labels['amended']}: {escape(node.amended_by)}" if node.amended_by else ""
         if node.kind in ("heading", "section"):
-            level = min(1 + node.level, 6) if node.kind == "heading" else min(2 + section_depth[0], 6)
+            level = min(1 + node.level + shift, 6) if node.kind == "heading" else min(2 + section_depth[0], 6)
             if node.kind == "heading":
-                section_depth[0] = node.level
+                section_depth[0] = node.level + shift
             title = " ".join(x for x in (escape(node.number or ""), runs(node.title).strip()) if x)
             if title:
                 out.append("#" * level + f" {_guard(title)}{anchor}{amended}")
@@ -152,7 +154,9 @@ def render_body(law: Law, labels: dict[str, str], link: Callable[[Run], str | No
             provision(node, 0)
             out.append("")
 
-    section_depth = [0]
+    # The title is the only heading of the first level: where the parts are as high as it, all go down by one.
+    shift = int(any(n.kind == "heading" and not n.level for n in law.body))
+    section_depth = [shift]
     for node in law.preamble + law.body:
         block(node)
 

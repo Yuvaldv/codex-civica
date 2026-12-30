@@ -3,10 +3,13 @@ import random
 import sys
 from pathlib import Path
 
+import pytest
+
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
+from israel import scanned  # noqa: E402
 from israel.scanned import Scan, against  # noqa: E402
-from israel.treaties import Para  # noqa: E402
+from israel.treaties import Para, Run  # noqa: E402
 
 WIDTH, HEIGHT = 1200, 1700
 WORDS = "הממשלה תודיע לצד האחר על כל שינוי שחל בתקנות אלה ועל המועד שבו ייכנס השינוי לתוקף".split()
@@ -107,9 +110,53 @@ def test_small_signs_and_a_number_that_was_not_read():
 
 
 def test_gates():
-    good = {"unsure": 0, "unknown": 0.03, "cuts": 10, "halves": 1, "mixed": 0, "lines": 100, "foreign": 0, "table": 1, "lost": 0, "numbers": 0}
+    good = {"unsure": 0, "unknown": 0.03, "cuts": 10, "halves": 1, "mixed": 0, "lines": 100, "foreign": 0, "table": 1, "lost": 0, "numbers": 0, "stray": 1, "words": 900}
     ordered = "".join(f"## סעיף {n}\n\n" for n in range(1, 9))
     assert against(good, ordered) == ""
     assert "jumps" in against(good, ordered.replace("סעיף 3\n", "סעיף 8\n").replace("סעיף 6\n", "סעיף 5\n"))
     assert against({**good, "mixed": 2}, ordered) == "columns read as one"
+    assert against({**good, "stray": 9}, ordered) == "letters that stand alone"
     assert against({**good, "table": 12}, ordered) == "a table"
+
+
+def test_hyphen_read_as_a_quotation_mark():
+    lines = [line([*WORDS[:12], 'התחייבו"'], 1100, 200, 100), line(["יות", *WORDS[4:]], 1100, 236, 100), *column(1100, 100, 272, 6)]
+    assert "התחייבויות" in text(page(*lines))[1]
+    known = KNOWN | {"התחייבו"}
+    assert "התחייבויות" in text(page(*lines), known=known)[1]
+    lines[0][0][0] = f'"{lines[0][0][0]}'  # now it closes a quotation
+    assert "התחייבויות" not in text(page(*lines), known=known)[1]
+
+
+def test_article_number_is_settled_by_its_neighbours():
+    def heads(*names):
+        items = [Para([Run(n)]) for n in names]
+        for p in items:
+            p.bold = True
+        scanned._settle(items)
+        return [scanned._text(p) for p in items]
+
+    assert heads("סעיף 36", "סעיף 137", "סעיף 38") == ["סעיף 36", "סעיף 37", "סעיף 38"]
+    assert heads("סעיף 4", "סעיף 9", "סעיף 6") == ["סעיף 4", "סעיף 9", "סעיף 6"]
+    assert heads("סעיף 18", "ף 19 ס ע", "סעיף 20")[1] == "סעיף 19"
+
+
+def test_a_spoilt_page_is_left_out_with_a_note(monkeypatch):
+    pairs = KNOWN | {f"{a} {b}" for a in WORDS for b in WORDS}
+    monkeypatch.setattr(scanned, "vocabulary", lambda: pairs)
+    good = [page(*column(1100, 100, 200, 36)) for _ in range(4)]
+    bad = page(*[line([*WORDS[:5], "the", "parties", "shall"], 1100, 200 + i * 36) for i in range(36)])
+    pages = [good[0], good[1], bad, good[2], good[3]]
+
+    def render(items, *_):
+        return "\n\n".join(p.text for p in items)
+
+    body = scanned.body_of(pages, Para, render, "https://example.org/a.pdf")
+    assert "עמוד 3 בקובץ" in body and "parties" not in body
+    with pytest.raises(scanned.Unsupported):
+        scanned.body_of([good[0], bad, bad, bad], Para, render, "https://example.org/a.pdf")
+
+
+def test_letters_that_stand_alone():
+    assert scanned._STRAY.findall("השמירה ו/או האבטחה, סעיף (ו) או ז' העובד/ת") == []
+    assert scanned._STRAY.findall("לענן ז ולעניינים ש ביעתו") == ["ז", "ש"]

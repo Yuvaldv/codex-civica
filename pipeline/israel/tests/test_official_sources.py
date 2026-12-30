@@ -49,7 +49,7 @@ class CrossCheck(unittest.TestCase):
 class Publications(unittest.TestCase):
     def test_booklet(self):
         url = booklet_url('ק"ת תשס"ח', "6690")
-        self.assertIn("FolderType=3&BookletNum=6690&PublishDate_from=2007-01-01&PublishDate_to=2008-12-31", url)
+        self.assertRegex(url, r"^https://free-justice\.openapi\.gov\.il/.*/Documents/.+=$")  # the file itself, where the list has it
         self.assertIsNone(booklet_url('ס"ח תשס"ח', "2100"))
 
     def history(self, first: str) -> str:

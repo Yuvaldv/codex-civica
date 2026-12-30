@@ -18,6 +18,7 @@ def _source_words(content: str) -> Counter:
     t = s.preamble + "\n" + s.body
     t = re.sub(r"\[\[(?:קובץ|תמונה|File|Image):[^\[\]]*\]\]", IMAGE_LABEL, t, flags=re.I)
     t = _FIX_LABEL.sub(" ", t)
+    t = re.sub(r"&[lg]t;", " ", t)
     # In a formula "((" is not a note.
     t = re.sub("\u2066[^\u2069\n]*\u2069", lambda m: re.sub(r"[()]", " ", m[0]), t)
     # Nor in the name of a chemical in a table, where the two sides do not match: 2-((אתוקסי((1-מתיל)-אמינו)

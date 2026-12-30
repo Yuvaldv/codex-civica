@@ -99,12 +99,13 @@ export default {
           <Bubble>{mark('category')}</Bubble>
           <If name="ended"><EndedBadge label={mark('endedLabel')} /></If>
           <If name="recognised"><Bubble>זוהה אוטומטית</Bubble></If>
+          <If name="missing"><MissingBadge /></If>
         </Bubbles>
-        <ExtensionOrder />
+        <ExtensionOrder text={<If name="found"> הנוסח כפי שפורסם, בלי תיקונים מאוחרים.</If>} />
         <If name="recognised"><Recognised sourceUrl={mark('sourceUrl')} /></If>
       </>
     ),
-    Bottom: () => <FileAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} />,
+    Bottom: () => <If name="found"><FileAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')} /></If>,
   },
   treaties: {
     Top: () => (
@@ -115,8 +116,10 @@ export default {
           <If name="party"><Bubble>{mark('party')}</Bubble></If>
           <If name="subject"><Bubble>{mark('subject')}</Bubble></If>
           <If name="recognised"><Bubble>זוהה אוטומטית</Bubble></If>
+          <If name="missing"><MissingBadge /></If>
         </Bubbles>
         <Treaty
+          text={<If name="found">, הנוסח העברי</If>}
           signed={<If name="signedDay"> נחתם ביום {mark('signedDay')}.</If>}
           inForce={<If name="inForceDay"> נכנס לתוקף לגבי ישראל ביום {mark('inForceDay')}, לפי האינדקס של משרד המשפטים.</If>}
         />
@@ -124,9 +127,9 @@ export default {
       </>
     ),
     Bottom: () => (
-      <FileAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')}>
+      <If name="found"><FileAttribution sourceUrl={mark('sourceUrl')} sourceName={mark('sourceName')}>
         {' '}הנוסח בשפות האחרות, אם פורסם, נמצא בקובץ.
-      </FileAttribution>
+      </FileAttribution></If>
     ),
   },
 };

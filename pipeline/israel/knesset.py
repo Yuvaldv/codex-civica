@@ -98,6 +98,9 @@ def hebrew_year(text: str) -> int | None:
     return 5000 + sum(_GEMATRIA.get(c, 0) for c in m.group(0).translate(_FINAL))
 
 
+NOTHING_CITED = "2020-01-01"  # a text that cites no registered amendment: older ones only repealed what it already omits
+
+
 def pending_amendments(registered: list[dict], history: list[Amendment]) -> list[Amendment]:
     """Registered amendments newer than everything the text's own history accounts for.
 
@@ -114,7 +117,7 @@ def pending_amendments(registered: list[dict], history: list[Amendment]) -> list
 
     bills = [(r["date"], int(r["date"][:4]), int(r["page"]), r["name"].strip())
              for r in registered if r["date"] and r["page"]]
-    newest = max((date for date, year, page, _ in bills if (year, page) in cited), default="")
+    newest = max((date for date, year, page, _ in bills if (year, page) in cited), default=NOTHING_CITED)
     return [Amendment(citation=date, title=name) for date, year, page, name in sorted(bills)
             if date > newest and not any(y == year and page <= p <= page + OMNIBUS_SPAN for y, p in cited)]
 

@@ -22,6 +22,8 @@ _LAYOUT = {"left", "right", "bigl", "bigr", "Bigl", "Bigr", "biggl", "biggr", "b
 
 
 def linear(tex: str) -> str:
+    if re.search(r"(?<![א-ת])[םןךףץ][א-ת]", tex):  # Hebrew typed from its end, for a program that writes from the left
+        tex = re.sub(r"\{([^{}\\]*[א-ת][^{}\\]*)\}", lambda m: "{" + m[1][::-1] + "}", tex)
     tex = re.sub(r"\\begin\{cases\}(.*?)\\end\{cases\}", _cases, tex, flags=re.S)
     tex = re.sub(r"\\(?:begin|end)\{(?:align(?:at)?\*?|array)\}(?:\{[\dc]\})?|(?<!\\)&", " ", tex)
     tex = _NEW_LINE.sub(lambda m: " " if _goes_on(tex[:m.start()], tex[m.end():]) else " ; ", tex)

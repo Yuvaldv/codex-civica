@@ -146,7 +146,12 @@ def frontmatter(law: Law, fm: str) -> str:
 def page_body(law: Law, link) -> str:
     """As it is checked, but without the editor's remarks on the wording: the page has the comparison with the
     official files (crosscheck.py), and one list of differences is enough. The JSON keeps the remarks."""
-    return render_body(law, LABELS, link, nest_history=True, aside=remarks.is_remark)
+    body = render_body(law, LABELS, link, nest_history=True, aside=remarks.is_remark)
+    if f"\n## {LABELS['history']}\n" not in body:
+        return body
+    # An omitted form is in the booklet of the law or of an amendment: all of them are listed at the foot of the page.
+    foot = re.sub(r"[^\w ]", "", LABELS["history"]).replace(" ", "-")
+    return re.sub(r"(?m)^(.*\(הטופס הושמט\)\.?)(?=</small>$)", rf"\1 [לפרסומים המקוריים בתחתית הדף](#{foot})", body)
 
 
 def corrected(law_id: str, content: str, corrections: Path = CORRECTIONS) -> str:

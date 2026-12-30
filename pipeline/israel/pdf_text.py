@@ -233,6 +233,8 @@ def _repaired(c: dict) -> dict:
         raise Unsupported("characters without text")
     if c["text"] == "\uf0b7":  # the bullet of the Symbol font
         return {**c, "text": "•"}
+    if c["text"] == "\uf061" and "Symbol" in c["fontname"]:
+        return {**c, "text": "α"}
     if c["text"] == "\uf02d":
         return {**c, "text": "-"}
     if "\uf020" <= c["text"] <= "\uf0fa" and "Symbol" not in c["fontname"] and "dings" not in c["fontname"]:

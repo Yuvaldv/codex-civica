@@ -12,6 +12,8 @@ from common.law_model import Run  # noqa: E402
 from israel import treaties  # noqa: E402
 
 TEXTS = {p.stem: p.read_text(encoding="utf-8") for p in treaties.PAGES_DIR.glob("*.md") if p.stem not in {"index", "page"}}
+MISSING = {i for i, text in TEXTS.items() if "\nmissing_text: true\n" in text[:3000]}
+TEXTS = {i: text for i, text in TEXTS.items() if i not in MISSING}
 OTHERS = json.loads((treaties.PAGES_DIR / "without-text.json").read_text(encoding="utf-8"))
 
 
@@ -60,8 +62,8 @@ class Structure(unittest.TestCase):
 class Pages(unittest.TestCase):
     def test_every_listed_treaty_has_text_or_a_link(self):
         self.assertGreater(len(TEXTS), 140)
-        self.assertGreater(len(OTHERS), 1000)
-        self.assertFalse(TEXTS.keys() & {t["id"] for t in OTHERS})
+        self.assertGreater(len(TEXTS) + len(OTHERS), 1200)
+        self.assertEqual(MISSING, {t["id"] for t in OTHERS})
         self.assertTrue(all(f.startswith("https://www.gov.il/") for t in OTHERS for f in t["files"]))
 
     def test_pages_hold_hebrew_text_and_nothing_misread(self):

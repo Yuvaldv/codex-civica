@@ -335,34 +335,162 @@ def frontmatter(order: dict, body: str, recognised: bool = False) -> str:
     return render_frontmatter(lines)
 
 
-_OPENS = re.compile(r"\W{0,3}צו ?ה?רחבה")
+TYPED = PAGES_DIR.parents[1] / "data" / "missing" / "extension-orders"  # short ones that Vision could not read, typed from the image
+_OPENS = re.compile(r"\W{0,3}(?:צו ?ה?רחבה|צו ל?תיקון צו הרחבה|תיקון (?:ל?צו|טעות))")
+_ENACTS = re.compile("(?:בתוקף|לפי|מכוח) סמכות(?:י|ו|נו)")
+_SIGNED = re.compile(r"\bשרת? (?:ה?עבודה|ה?כלכלה|ה?תעשי|ה?תעסוקה|ה?עבורה)|\bהשרה?\b\W*$")
+_NOTICE = re.compile(r"\W{0,3}(?:הודעה|הודעת|אכרזה|מינוי|הסמכה|הסמכת|החלטה|אישור|הרשאה|היתר|תיקון טעות|צו )")
+
+
+# Where the text stands in files that `find_order` cannot take apart, found by reading them: the number of the first paragraph
+# and of the one after the last, how the first begins and how the last ends. If the numbers move, the nearest that fits is taken.
+_PLACES = {
+    "extension-order-human-resources-2004": (0, 159, "צו הרחבה בענף אספקת", "אהוד אולמרט שר התעשיה המסחר והתעסוקה"),
+    "extension-order-transport-2007": (0, 91, "צו הרחבה בענף ההובלה", "אליהו ישי שר התעשיה המסחר והתעסוקה"),
+    "extention-order-agriculture-2001": (9, 382, "צו הרחבה בענף החקלאות", "טבלה"),
+    "extention-order-agriculture-administrative-2000": (7, 315, "צו הרחבה בענף החקלאות", "רענן כהן שר העבודה והרווחה"),
+    "extension-order-restaurant": (7, 141, "צו הרחבה להסכם הקיבוצי ב", "טבלה"),
+    "wage-update1426": (0, 47, 'היחידה ליחסי עבודה', 'משפטי, לשכה משפטית'),
+    "salary-update26": (0, 38, "24 דצמבר 2025 ד' טבת תשפ", 'שפטית, משרד העבודה'),
+    "social-workers-2025": (7, 142, 'צו הרחבה לעובדים סוציאלי', 'ריב לוין שר העבודה'),
+    "extension-order-12159-part2": (6, 115, 'לפי חוק הסכמים קיבוציים,', 'ב בן צור שר העבודה'),
+    "extension-order-social-workers-12121": (4, 329, 'צו הרחבה לעובדים סוציאלי', 'דפס במדפיס הממשלתי'),
+    "extension-order-2022-10874": (4, 620, 'צו הרחבה לעובדים סוציאלי', 'במדפיס הממשלתי'),
+    "yalkot-10412": (4, 43, 'צו הרחבה בענף השמירה והא', 'אורנה ברביבאי'),
+    "extension-order-cleaning-correction": (0, 21, 'הסכם עבודה קיבוצי כללי (', '"ד 40033 ת"א 61400'),
+    "extension-order-metal-electricity-youth-1975": (10, 24, 'חוק הסכמים קיבוציים, תשי', 'טבלה'),
+    "extension-order-metal-electricity-1979": (3, 41, 'צו הרחבה בענף המתכת, החש', ' שר העבודה והרווחה'),
+    "extension-order-metal-electricity-correction1985": (16, 37, 'תיקונים לצווי הרחבה', ' שר העבודה והרווחה'),
+    "framework-agreement-2000": (6, 36, 'צו הרחבה - הסכם מסגרת 20', 'שר העבודה והרווחה'),
+    "extention-order-recovery-2010": (3, 12, 'בתוקף סמכותי לפי סעיף 25', 'ייה המסחר והתעסוקה'),
+    "extention-order-recovery-2012": (0, 14, 'משרד התמ"ת השר צו הרחבה ', '. התשס"ח, עמ\' 4494'),
+    "extension-order-wood-1973": (9, 45, 'חוק הסכמים קיבוציים, תשי', 'ף אלמוגי שר העבירה'),
+    "extension-order-wood-1979": (5, 84, 'צו הרחבה בענף העץ לפי חו', 'טבלה'),
+    "extension-order-wood-1985": (7, 173, 'צו הרחבה בענף העץ לפי חו', ' שר העבודה והרווחה'),
+    "extension-order-craft-1980": (5, 50, 'צו הרחבה בענפי המלאכה וה', '"פ תש"ם, עמ\' 1133.'),
+    "extension-order-printing-1973": (43, 70, 'חוק הסכמים קיבוציים, תשי', 'אלמוגי i שר העבודה'),
+    "extension-order-printing-june-1975": (4, 14, 'צו הרחבה בענף דפוס - בלט', '"פ תשל"ד, עמ\' 517.'),
+    "extension-order-printing-dec-1975": (61, 91, 'תיקון צו הרחבה בענף דפוס', 'משה ברעם שר העבודה'),
+    "extension-order-printing-1979": (77, 130, "צו הרחבה בענף הדפוס (עת", "חנן 3-107"),
+    "extension-order-printing-1985": (143, 362, 'צו הרחבה בענף הדפוס לפי ', ' שר העבודה והרווחה'),
+    "extension-order-printing-1986": (6, 110, 'תיקונים לצווי הרחבה בענף', ' שר העבודה והרווחה'),
+    "extension-order-import-export-1982-addition": (10, 35, 'צו הרחבה', ' שר העבודה והרווחה'),
+    "extension-order-import-export-1983": (13, 33, 'צו הרחבה לפי חוק הסכמים ', ' שר העבודה והרווחה'),
+    "extension-order-import-export-1992-correction": (40, 45, 'תיקון טעות בצו הרחבה בענ', '"ח התשי"ז, עמ\' 63.'),
+    "extension-order-construction-2010": (6, 238, '4290. צו הרחבה בענף הבני', 'ייה המסחר והתעסוקה'),
+}
+
+
+def place(items: list, name: str) -> tuple[int, int]:
+    i, j, begins, ends = _PLACES[name]
+    text = [" ".join(p.text.split()) for p in items]
+    first = min((n for n, t in enumerate(text) if t.startswith(begins)), key=lambda n: abs(n - i), default=None)
+    last = min((n for n, t in enumerate(text) if t.endswith(ends)), key=lambda n: abs(n - j + 1), default=None)
+    if first is None or last is None or last < first:
+        raise Unsupported("the text is not at its place in the file")
+    return first, last + 1
+
+
+def find_order(items: list, title: str) -> tuple[int, int]:
+    """Where the order of this name stands among the paragraphs of a file: the first, and the one after the last. In a
+    cutting from the gazette it ends with the name of the minister."""
+    text = [" ".join(p.text.split()) for p in items]
+    starts = [i for i, t in enumerate(text) if _ENACTS.search(t) and ("קיבוציים" in t or "מצווה" in t)]
+    if not starts:
+        raise Unsupported("no order found")
+    names = {w for w in re.findall("[א-ת]{4,}", title) if w not in {"הרחבה", "בענף", "לעובדים", "בדבר", "נובמבר", "דצמבר", "נוסח", "משולב"}}
+    found = []
+    for s in starts:
+        first = s
+        while first > max(0, s - 5) and not _OPENS.match(text[first]):
+            first -= 1
+        if not _OPENS.match(text[first]):
+            first = s
+        about = " ".join(text[first:s + 1])
+        found.append((sum(w[-4:] in about or w[:4] in about for w in names), -first, first, s))
+    best = max(found)
+    if sum(f[0] == best[0] for f in found) > 1 and "ילקוט" in " ".join(text[:4]):
+        raise Unsupported("several orders of this name in the file")
+    if best[0] * 2 < len(names):
+        raise Unsupported("the order in the file has another name")
+    first, enacts = best[2], best[3]
+    if not any("הפרסומים" in t or "ילקוט" in t for t in text[:30]):
+        return first, len(items)
+    for end in range(enacts + 1, len(items)):
+        if _SIGNED.search(text[end][-60:]) and len(text[end]) < 140:
+            return first, end + 1
+        if items[end].centred and _NOTICE.match(text[end]):
+            raise Unsupported("another notice begins before the order is signed")
+    raise Unsupported("the end of the order was not found")
 
 
 def convert_scan(order: dict) -> tuple[str, str]:
-    """From what Google Vision read (`scan.py`). Only a file that is one order from its first line: in a cutting
-    from the gazette other notices stand around it, and in a scan nothing sure tells where it ends."""
+    """From what Google Vision read (`scan.py`)."""
     from israel import scanned, treaties  # they use this module
 
+    if (path := TYPED / f"{order['id']}.md").exists():
+        body = f"# {order['title']}\n\n{path.read_text(encoding='utf-8')}"
+        return frontmatter(order, body, recognised=True) + body, ""
     if not (pages := scanned.read("extension-orders", order["id"])):
         return "", "scan"
     law = Law("x", "israel", "he", order["title"], "as_enacted", Source("", "", "", "", "", ""))
 
     def render(items: list) -> str:
-        opens = [i for i, p in enumerate(items) if _OPENS.match(p.text) and len(p.text) < 160]
-        if len(opens) != 1 or opens[0] > 1:
-            raise Unsupported("not one order from its first line")
-        law.body = treaties.build([treaties.split_mark(p) for p in items[opens[0]:]])
-        return render_body(law, LABELS, lambda run: None)
+        law.body = treaties.build([treaties.split_mark(p) for p in items])
+        return render_body(law, LABELS, lambda run: run.url)
+
+    def cut(items: list) -> tuple[int, int]:
+        return place(items, order["id"]) if order["id"] in _PLACES else find_order(items, order["title"])
 
     try:
-        body = scanned.body_of(pages, treaties.Para, render)
+        body = scanned.body_of(pages, treaties.Para, render, order["url"], cut, tables=True)
     except Unsupported as e:
         return "", f"scan: {e}"
     return frontmatter(order, body, recognised=True) + body, ""
 
 
+_FOOT_LINE = re.compile(
+    r"""- (?:\d{3,5} )?ילקוט הפרסומים \d{4,5}, [א-ל]{1,2}["'׳״]?[א-ל]? ב(?:אדר [אב]'|[א-ת]{2,6})(?: ה?תש[א-ת"״]{2,5}, \d{1,2}[.,]\d{1,2}[.,]\d{4}(?: (?:[a-z]{3} )?\d{3,5}(?= |$))?|(?= |$))"""
+    r"""|- (?:המחיר [\d.]+ שקלים(?: חדשים)? )?ISSN 0334-3030 סודר .*""")
+
+
+def without_feet(page: str) -> str:
+    """Without the feet of the booklet's pages that were read as paragraphs. A sentence that one of them cut goes on."""
+    out: list[str] = []
+    for line in page.split("\n"):
+        if not (m := _FOOT_LINE.match(line)):
+            out.append(line)
+            continue
+        while out and not out[-1].strip():
+            out.pop()
+        if rest := line[m.end():].strip():
+            if out and re.search(r"[א-ת,]$", out[-1]) and not out[-1].startswith(("#", ">")):
+                out[-1] += f" {rest}"
+            else:
+                out += ["", f"- {rest}"]
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(out)).replace("(לא הורחב(", "(לא הורחב)")
+
+
 def convert_one(order: dict) -> tuple[str, str]:
-    """(page, reason there is none)"""
+    page, reason = _convert_one(order)
+    return without_feet(page), reason
+
+
+def _convert_one(order: dict) -> tuple[str, str]:
+    """(page, reason there is none). Of a file whose own text cannot be used, what Vision read may be."""
+    page, reason = convert_text(order)
+    if not page and not reason.startswith(("scan", "not an order")):
+        page, seen = convert_scan(order)
+        reason = "" if page else f"{reason}; {seen}"
+    return page, reason
+
+
+_JUMBLED = {"extension-order-rubber-1977"}  # looked at: its columns were read in the wrong order
+
+
+def convert_text(order: dict) -> tuple[str, str]:
+    if order["id"] in _JUMBLED:
+        return "", "scan: read in the wrong order"
     path = CACHE_DIR / "pdf" / f"{order['id']}.pdf"
     fonts = subprocess.run(["pdffonts", path], capture_output=True, text=True).stdout.splitlines()[2:]
     images = subprocess.run(["pdfimages", "-list", path], capture_output=True, text=True).stdout.splitlines()[2:]
@@ -393,7 +521,7 @@ def main() -> int:
         results = list(pool.map(convert_one, listed))
     pages = {o["id"]: page for o, (page, _) in zip(listed, results) if page}
     named = {re.sub(r"\W", "", o["title"]) for o in listed if o["id"] in pages}
-    others = [o for o in listed if o["id"] not in pages and re.sub(r"\W", "", o["title"]) not in named]
+    others = [{**o, "reason": reason} for o, (_, reason) in zip(listed, results) if o["id"] not in pages and re.sub(r"\W", "", o["title"]) not in named]
     if not args.dry_run:
         PAGES_DIR.mkdir(parents=True, exist_ok=True)
         for old in PAGES_DIR.glob("*.md"):

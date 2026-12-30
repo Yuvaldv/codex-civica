@@ -43,6 +43,9 @@ _SUB = re.compile(r"\s*(\((?:[א-ת]{1,3}\d{0,2}|\d{1,3}[א-ת]?)\))\s*")
 _NUMBER = re.compile(r"\(?(?:\d{1,3}(?:\.\d{1,3})*|[א-ת]{1,3}\d{0,2})[.)]{0,2}|[-–•·\uf0b7]|\([IVX]{1,5}\)")  # one that is generated
 _AMENDED = re.compile(r"\s*\(?\s*(?:(?:תיקון|תיקונים)\b\s*:?\s*(.*?)|(ת\"ט\b.*?))\)?\s*$", re.S)
 _YEAR = re.compile(r"(?<=[א-ת])(\d{4})-(?!\d)")
+_TURNED = re.compile(r"(?<!\S)\)([א-ת]{1,2}\d?|\d{1,2})\((?!\S)")  # ")א(" on its own is a letter of a list
+_TURNED_FIRST = re.compile(r"^(\s*(?:\([א-ת\d]{1,3}\)\s*)?)[()]([א-ת]{1,2}\d?|\d{1,2})(?<=[א-ת\d])[()](?!\S)")
+_DOUBLED = re.compile(r"\(\((C6H6)(?=,)")  # a slip of one model bylaw: "בנזן ((C6H6, נפט"
 _PREFIXED = re.compile(r"(?<![א-ת])([ובלמהכש]{1,3})(\d[\d.,/]*)-(?=[\s,;.)]|$)")
 
 
@@ -83,6 +86,9 @@ def mend(text: str) -> str:
             for i, c in zip(marks, turned):
                 chars[i] = c
             text = "".join(chars)
+    text = _TURNED.sub(r"(\1)", _TURNED_FIRST.sub(r"\1(\2)", _TURNED_FIRST.sub(r"\1(\2)", text)))
+    text = _DOUBLED.sub(r"(\1)", text)
+    text = text.replace("\uf063", "☐")  # the empty box of Webdings, in forms
     text = _YEAR.sub(r"-\1", text)
     return _PREFIXED.sub(r"\1-\2", text)
 
@@ -422,11 +428,66 @@ def parse(path: Path, doc_id: str, source: Source) -> tuple[Law, list[str]]:
             if runs:
                 paragraph(style, runs)
     flush_title()
+    law.body = number_titles(law.body)
     if not law.title:
         raise Unsupported("empty file")
     if not any(n.kind == "section" for n in law.body) and not law.preamble and len(law.body) < 1:
         raise Unsupported("no text after the title")
     return law, file.raw
+
+
+_PART = re.compile(r"\s*(?:ה?תוספת|טופס|חלק|פרק|סימן|נספח|לוח)\b")
+
+
+def number_titles(body: list[Node]) -> list[Node]:
+    """A title that stands alone, and after it "7. text" in a style that names no section: together they are section 7.
+
+    Only where 7 comes after section 6, so that the items of a schedule and of a form stay as they are."""
+    out: list[Node] = []
+    last, taking = 0, False
+    for n in body:
+        before = out[-1] if out else None
+        titled = n if n.kind == "section" and not n.number and n.title else \
+            before if n.kind == "paragraph" and before is not None and before.kind == "heading" else None
+        opening = n.children[0] if titled is n and n.children else n
+        first = opening.runs[0] if titled and opening.kind == "paragraph" and not opening.number and opening.runs else None
+        m = _SECTION.match(first.text) if first and first.kind == "text" else None
+        if m and m[1] == str(last + 1) and not _PART.match(_text(titled.title)):
+            rest = _cut(opening.runs, m.end())
+            inner = []
+            while rest and rest[0].kind == "text" and (sub := _SUB.match(rest[0].text)):
+                rest = _cut(rest, sub.end())
+                inner.append(Node("paragraph", number=sub[1]))
+            inner = inner or [Node("paragraph")]
+            inner[-1].runs = rest
+            inner[-1].children = opening.children
+            for above, below in zip(inner, inner[1:]):
+                above.children.append(below)
+            section = Node("section", number=f"{m[1]}.", title=titled.title, anchor=f"section-{m[1]}", amended_by=titled.amended_by,
+                           children=inner[:1] + (n.children[1:] if titled is n else []))
+            if titled is not n:
+                out.pop()
+            out.append(section)
+            last, taking = last + 1, titled is not n
+            continue
+        if n.kind == "section" and n.number and (number := re.match(r"\d+", n.number)):
+            last = int(number[0])
+        elif n.kind == "heading" and _PART.match(_text(n.title)) and not re.match(r"\s*(?:פרק|סימן|חלק)", _text(n.title)):
+            last = -1  # a schedule: its items are no sections
+        if n.kind == "paragraph" and taking and n.number:
+            out[-1].children.append(n)
+            continue
+        taking = False
+        out.append(n)
+    seen: set[str] = set()
+    for n in out:
+        if n.kind == "section" and n.anchor:
+            base, k = re.sub(r"-\d+$", "", n.anchor) if n.anchor.count("-") > 1 else n.anchor, 1
+            while n.anchor in seen:
+                k += 1
+                n.anchor = f"{base}-{k}"
+            seen.add(n.anchor)
+    return out
 
 
 def verify(raw: list[str], markdown: str) -> list[str]:
