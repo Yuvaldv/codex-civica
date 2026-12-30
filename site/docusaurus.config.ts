@@ -164,7 +164,7 @@ const config: Config = {
   headTags: [{tagName: 'script', attributes: {}, innerHTML: a11yEarly}],
 
   themeConfig: {
-    image: 'img/social-card.jpg',
+    image: 'img/preview.jpg',
     colorMode: {
       respectPrefersColorScheme: true,
     },

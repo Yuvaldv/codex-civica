@@ -26,6 +26,12 @@ export default function SiteMetadata() {
         <body />
       </Head>
       <PageMetadata image={image} />
+      <Head>
+        <meta property="og:image:type" content="image/jpeg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="Codex Civica" />
+      </Head>
     </>
   );
 }
