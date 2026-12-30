@@ -52,6 +52,7 @@
     "pageTitle": "מפת האתר: {collection}, עמוד {page} מתוך {pages}",
     "description": "רשימה מלאה של {collection} במפת האתר, מ־{first} עד {last}."
   },
+  "cookies": {"label": "עוגיות", "text": "האתר הזה לא משתמש בעוגיות (cookies).", "approve": "אישור"},
   "accessibility": {
     "title": "נגישות", "close": "סגירה", "reset": "איפוס ההגדרות", "statement": "הצהרת נגישות (באנגלית)",
     "size": "גודל טקסט", "smaller": "הקטנת הטקסט", "larger": "הגדלת הטקסט",

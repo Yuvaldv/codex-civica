@@ -52,6 +52,7 @@
     "pageTitle": "Site map: {collection}, page {page} of {pages}",
     "description": "A full list of {collection}, from the site map: from “{first}” to “{last}”."
   },
+  "cookies": {"label": "Cookies", "text": "This site doesn't use cookies.", "approve": "Approve"},
   "accessibility": {
     "title": "Accessibility", "close": "Close", "reset": "Reset settings", "statement": "Accessibility policy",
     "size": "Text size", "smaller": "Smaller text", "larger": "Larger text",
