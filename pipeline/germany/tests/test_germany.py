@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import importlib.util
-import json
 import sys
 import unittest
 from pathlib import Path
@@ -241,12 +240,12 @@ class Missing(unittest.TestCase):
             for heading in ("Was fehlt", "Warum er fehlt", "Was Sie tun können", "Amtliche Quellen"):
                 self.assertEqual(text.count(f"\n## {heading} <"), 1)
 
-    def test_a_treaty_has_a_page_or_a_link_and_not_both(self):
+    def test_a_treaty_without_a_text_links_to_the_gazette(self):
         folder = Path(__file__).resolve().parents[3] / "treaties/germany"
-        listed = json.loads((folder / "without-text.json").read_text(encoding="utf-8"))
-        self.assertEqual(len({x["id"] for x in listed}), len(listed))
-        self.assertEqual([x["id"] for x in listed if (folder / f"{x['id']}.md").exists()], [])
-        self.assertTrue(all(x["url"].startswith(("https://media.offenegesetze.de/", "https://www.recht.bund.de/")) for x in listed))
+        pages = [t for p in folder.glob("bgbl2-*.md") if "\nmissing_text: true" in (t := p.read_text(encoding="utf-8")).split("\n---\n")[0]]
+        for text in pages:
+            self.assertRegex(text, r"\*\*Das Original lesen\.\*\* \[BGBl\. \d{4} II Nr\. \d+[^]]*\]\(https://(media\.offenegesetze\.de|www\.recht\.bund\.de)/")
+            self.assertIn("+49 30 1817-2179", text)
 
 
 if __name__ == "__main__":

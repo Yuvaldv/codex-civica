@@ -73,7 +73,7 @@ python pipeline/germany/fetch_bgbl.py 1/2024/144 …    # issues since 2023, fro
 python pipeline/germany/gazette_texts.py              # after convert.py --all: fills pages that had only a heading
 python pipeline/germany/scan_texts.py                 # after gazette_texts.py: the same from scans; pages not read yet cost money
 python pipeline/germany/scan_treaties.py --year 1998 --read   # treaties before 1999: reads the scans (costs money), then without --read writes the pages
-python pipeline/germany/missing.py                    # after them all: pages without a text say why and who can help; lists the treaties without a page
+python pipeline/germany/missing.py                    # after them all: pages without a text say why and who can help; also for the treaties
 python pipeline/germany/gaps_more.py                  # last: what is missing → data/germany/gaps-more.md
 python pipeline/germany/check_site.py                 # after "npm run build" in site/: links, leftover marks, noindex
 ```

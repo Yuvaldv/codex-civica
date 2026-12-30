@@ -14,6 +14,7 @@ from __future__ import annotations
 import argparse
 import difflib
 import datetime
+import functools
 import json
 import re
 import sys
@@ -118,6 +119,7 @@ def order(items: list, raw: str, few: float = 0.04) -> list[str]:
     return [f"{len(apart)} of {len(lines)} lines stand otherwise in the second reading: “{apart[0][:70]}”"] if len(apart) > max(3, few * len(lines)) else []
 
 
+@functools.lru_cache(None)
 def pages(path: Path) -> int:
     with pdfplumber.open(path) as pdf:
         return len(pdf.pages)

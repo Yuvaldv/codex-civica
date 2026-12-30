@@ -28,7 +28,7 @@ def title(path: Path) -> str:
 
 
 def pages(folder: str) -> list[Path]:
-    return sorted(p for p in (ROOT / folder / "germany").glob("*.md") if p.name not in ("index.md", "page.md"))
+    return sorted(p for p in (ROOT / folder / "germany").glob("*.md") if p.name not in ("index.md", "page.md") and not (folder == "treaties" and "\nmissing_text: true" in head(p)))
 
 
 def link(path: Path) -> str:

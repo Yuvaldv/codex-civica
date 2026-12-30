@@ -68,7 +68,7 @@ function values(data) {
     notIncluded: items(data.not_included),
     ending: items(data.ending),
     retrieved: day(data.source_retrieved_at),
-    notShown: data.not_shown ?? null,
+    notShown: data.missing_text ? null : data.not_shown ?? null,
     // The gazette whose wording fills a text of which the source has only the heading.
     wordingFrom: data.wording_from ?? null,
     wordingName: data.wording_source_name ?? null,
@@ -79,6 +79,7 @@ function values(data) {
   return {
     ...marks,
     noState: !data.amended,
+    hasState: Boolean(data.amended) || !data.missing_text,
     anyRemarks: marks.remarksOfSource.length > 0,
     anyNotIncluded: marks.notIncluded.length > 0,
     anyEnding: marks.ending.length > 0,

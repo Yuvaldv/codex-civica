@@ -214,7 +214,7 @@
           "year": "Jahr",
           "text": "Text"
         },
-        "text": {"here": "Volltext", "file": "Nur Link zum Bundesgesetzblatt"},
+        "text": {"here": "Volltext", "file": "Text fehlt, Link zum Original"},
         "details": [
           "category",
           "year"

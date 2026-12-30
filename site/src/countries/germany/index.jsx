@@ -86,10 +86,10 @@ function Top({children}) {
       <dl className={styles.facts}>
         <If name="issued"><div><dt>Ausfertigungsdatum</dt><dd>{mark('issued')}</dd></div></If>
         <If name="publishedIn"><div><dt>Fundstelle</dt><dd>{mark('publishedIn')}</dd></div></If>
-        <div>
+        <If name="hasState"><div>
           <dt>Stand laut Quelle</dt>
           <dd><If name="noState">Die Quelle nennt keine Änderung.</If><Notes of="amended" /></dd>
-        </div>
+        </div></If>
         <If name="anyRemarks"><div><dt>Hinweise der Quelle</dt><dd><Notes of="remarksOfSource" /></dd></div></If>
         <div>
           <dt>Quelle</dt>
@@ -107,13 +107,13 @@ function Bottom() {
       <p className={styles.original}>
         <a href={mark('originalUrl')} target="_blank" rel="noopener noreferrer">Zum Original: {mark('originalName')}</a>
       </p>
-      <div className={layout.oglAttribution}>
+      <If name="found"><div className={layout.oglAttribution}>
         <p>
           {source.from} <a href={mark('sourceUrl')} target="_blank" rel="noopener noreferrer">{mark('sourceName')}</a>, abgerufen
           am {mark('retrieved')}. {source.converted}
         </p>
         <p>{source.unofficial} Ob der Text heute gilt, haben wir nicht geprüft.</p>
-      </div>
+      </div></If>
     </>
   );
 }
@@ -128,8 +128,9 @@ const topOf = ({notice, facts, original}) => function OtherTop() {
         <Bubble>{mark('kind')}</Bubble>
         <If name="year"><Bubble>{mark('year')}</Bubble></If>
         <If name="recognised"><Bubble>Aus einem Scan gelesen</Bubble></If>
+        <If name="missing"><MissingBadge /></If>
       </Bubbles>
-      {notice}
+      <If name="found">{notice}</If>
       <Recognised />
       <If name="annexes">
         <Notice title="Anlagen als PDF"><p>{mark('annexes')} zu diesem Text gibt es nur als PDF. Die Links im Text führen zur Quelle.</p></Notice>
@@ -153,13 +154,13 @@ const bottomOf = original => function OtherBottom() {
   return (
     <>
       <p className={styles.original}><a href={mark('sourceUrl')} target="_blank" rel="noopener noreferrer">{original}</a></p>
-      <div className={layout.oglAttribution}>
+      <If name="found"><div className={layout.oglAttribution}>
         <p>
           {source.from} <a href={mark('sourceUrl')} target="_blank" rel="noopener noreferrer">{mark('sourceName')}</a>, abgerufen
           am {mark('retrieved')}. {source.converted}
         </p>
         <p>{source.unofficial} Ob der Text heute gilt, haben wir nicht geprüft.</p>
-      </div>
+      </div></If>
     </>
   );
 };
