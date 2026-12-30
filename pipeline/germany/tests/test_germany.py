@@ -260,6 +260,13 @@ class Index(unittest.TestCase):
             treaties.moved(found := issue(), Path(__file__))
             self.assertEqual([x["pdf_page"] for x in found], [-52, 2, -2530])
 
+    def test_a_text_that_is_here_already(self):
+        from germany.missing import same
+        issue = [{"id": "a", "page": 885, "title": "Gesetz A"}, {"id": "b", "page": 1246, "title": "Gesetz B"}, {"id": "c", "page": 1246, "title": "Gesetz C"}]
+        texts = [(885, "A", "/a"), (889, "Vertrag A", "/v"), (1246, "?", "/x")]
+        self.assertEqual(same(issue[0], issue, texts), [("A", "/a"), ("Vertrag A", "/v")])
+        self.assertEqual(same(issue[1], issue, texts), [])  # two begin on that page
+
 
 class Names(unittest.TestCase):
     def reader(self, *parts):

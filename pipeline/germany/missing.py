@@ -183,9 +183,37 @@ def is_missing(path: Path) -> bool:
     return "\nmissing_text: true" in path.read_text(encoding="utf-8").split("\n---\n", 1)[0]
 
 
-def treaty_page(ident: str, title: str, facts: dict, cited: str, url: str, reasons: list[str], whole: bool) -> str:
+def held() -> dict[int, list[tuple[int, str, str]]]:
+    """What the laws, regulations and notices here have from the Bundesgesetzblatt Teil II: year -> (page, title, address)."""
+    out: dict[int, list[tuple[int, str, str]]] = {}
+    for folder in ("laws", "regulations", "notices"):
+        for path in sorted((ROOT / folder / "germany").glob("*.md")):
+            head = path.read_text(encoding="utf-8").split("\n---\n", 1)[0]
+            m = re.search(r'^published_in: \["BGBl II (\d{4}), (\d+)"', head, re.M)
+            if m and "\nmissing_text: true" not in head:
+                out.setdefault(int(m[1]), []).append((int(m[2]), json.loads(re.search(r"^title: (.*)$", head, re.M)[1]), f"/{folder}/germany/{path.stem}"))
+    return out
+
+
+def same(x: dict, issue: list[dict], texts: list[tuple[int, str, str]]) -> list[tuple[str, str]]:
+    """The texts here that are printed on the pages of this treaty. On a page that it shares with another one nothing is certain."""
+    if not x["page"]:
+        return []
+    at = [y["page"] for y in issue if y["page"] and y["id"] != x["id"] and " ".join(y["title"].split())[:60] != " ".join(x["title"].split())[:60]]
+    if x["page"] in at:
+        return []
+    end = min((n for n in at if n > x["page"]), default=None)
+    end = end or x["page"] + 1
+    return [(title, url) for page, title, url in texts if x["page"] <= page < end]
+
+
+def treaty_page(ident: str, title: str, facts: dict, cited: str, url: str, reasons: list[str], whole: bool, here: tuple = ()) -> str:
     recent = "recht.bund.de" in url
-    steps = [("Das Original lesen.", f"{link(cited, url)}" + (". Die Datei enthält nur einen Teil des Heftes." if not whole else "."))]
+    steps = []
+    if here:
+        steps.append(("Auf dieser Website steht bereits:", "; ".join(link(t.replace("[", "\\[").replace("]", "\\]"), u) for t, u in here)
+                      + ". Das ist der Wortlaut einer anderen amtlichen Quelle. Er kann neuer sein als der im Bundesgesetzblatt, und manchmal ist es nur ein Teil davon, etwa das Gesetz ohne den Vertrag."))
+    steps += [("Das Original lesen.", f"{link(cited, url)}" + (". Die Datei enthält nur einen Teil des Heftes." if not whole else "."))]
     if recent:
         steps.append(("Die Seite öffnet sich nicht?", f"Das Bundesgesetzblatt erscheint seit 2023 nur im Internet. Auskunft gibt das {BFJ}."))
     else:
@@ -194,7 +222,7 @@ def treaty_page(ident: str, title: str, facts: dict, cited: str, url: str, reaso
     fields = {"title": title, "kind": kind_of(title), "category": subject(title), **facts, "published_in": [cited], "missing_text": True,
               "source_name": "Bundesgesetzblatt Teil II", "source_url": url, "generated_by": "pipeline/germany/missing.py"}
     head = render_frontmatter([f"{k}: {json.dumps(v, ensure_ascii=False)}" for k, v in fields.items() if v not in (None, "", [])])
-    gap = f"Der gesamte Wortlaut. Bekannt sind nur der Titel und die Fundstelle: {cited}."
+    gap = f"Der {'Wortlaut aus dem Bundesgesetzblatt' if here else 'gesamte Wortlaut'}. Bekannt sind nur der Titel und die Fundstelle: {cited}."
     return f"{head}# {title}\n\n{sections(gap, reasons, steps, [link(cited, url) + ('' if recent else ' (PDF)')])}"
 
 
@@ -220,6 +248,7 @@ def write_treaties(only_new: bool = False) -> int:
     day = lambda path: datetime.date.fromtimestamp(path.stat().st_mtime).isoformat()  # noqa: E731
     listed_on, recent_on = day(RAW / "bgbl2/index.json"), day(RAW / "bgbl/teil2.json")
     want = {}
+    texts = held()
     for issue in entries()[1].values():
         for x in issue:
             if kind_of(x["title"]):
@@ -229,7 +258,7 @@ def write_treaties(only_new: bool = False) -> int:
                 facts = {"publication_date": (x["law_date"] or x["date"] or "")[:10], "published_on": (x["date"] or "")[:10], "source_retrieved_at": listed_on}
                 cited = f"BGBl. {x['year']} II Nr. {x['number']}" + (f", S. {x['page']}" if x["page"] else "")
                 url = f"https://media.offenegesetze.de/bgbl2/{x['year']}/bgbl2_{x['year']}_{x['number']}.pdf{place}"
-                want[x["id"]] = lambda x=x, issue=issue, facts=facts, cited=cited, url=url: treaty_page(x["id"], x["title"], facts, cited, url, *why(x, issue, failed.get(x["id"], [])))
+                want[x["id"]] = lambda x=x, issue=issue, facts=facts, cited=cited, url=url: treaty_page(x["id"], x["title"], facts, cited, url, *why(x, issue, failed.get(x["id"], [])), tuple(same(x, issue, texts.get(x["year"], []))))
     for number, title in recent_treaties.entries().items():
         year, issue = number.split("/")
         reason = UNSURE if number in recent_failed else "Der Text wird noch übernommen und geprüft."
