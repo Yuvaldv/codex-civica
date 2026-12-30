@@ -470,6 +470,7 @@ class ScanReader(Reader):
         self.sheets = [Page(r, picture(pdf, n), *s, second(pdf, n)) for r, n, s in zip(read, numbers, sizes)]
         self.columns, self.zones, self.before, self.foreign = True, {}, {}, Counter()
         self.scanned = self.alone = self.pictures = 0
+        self.lists: list[int] = []
         self.notes, self.items, self.dropped = [], [], []
         for n, page in zip(numbers, self.sheets):
             page.number = n

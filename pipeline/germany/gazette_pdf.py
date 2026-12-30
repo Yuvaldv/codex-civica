@@ -309,6 +309,7 @@ class Reader:
         self.before: dict[tuple[int, int], str | None] = {}
         self.foreign: Counter = Counter()  # words in other languages that were left to the original
         self.scanned = 0
+        self.lists: list[int] = []  # pages whose list of names was taken for another language
         self.alone = 0  # words left to the original where no German stands on that page or next to it
         self.notes: list[str] = []
         self.pictures = 0
@@ -513,6 +514,7 @@ class Reader:
         # A list of names or substances is no language: only what stands beside the German wording throughout is another version.
         lists = {x for x in ("andere Sprache", "andere Schrift") if total[x] < 0.25 * total["Deutsch"]}
         kept, left_out, german = [], Counter(), set()
+        unnamed: dict[int, list[str]] = {}
         for item in self.items:
             lang = self.zones[item.page][0] if isinstance(item, Line) else language(flatten([r for row in item.rows for c in row for r in c]))[0]
             german |= {item.leaf} if lang == "Deutsch" else set()
@@ -522,8 +524,12 @@ class Reader:
                 text = item.text if isinstance(item, Line) else flatten([r for row in item.rows for c in row for r in c])
                 self.dropped.append(text)
                 self.foreign[lang] += len(text.split())
+                if lang == "andere Sprache":
+                    unnamed.setdefault(item.leaf, []).extend(re.findall(r"[^\W\d_]+", text))
                 left_out[item.leaf] += len(text.split())
         self.items = kept
+        # Every language has many short words ("i", "na", "az"); a list of substances or animals has few.
+        self.lists = [leaf for leaf, words in unnamed.items() if len(words) >= 60 and sum(len(w) <= 4 and w.islower() for w in words) < 0.15 * len(words)]
         self.alone = sum(n for leaf, n in left_out.items() if not german & {leaf - 1, leaf, leaf + 1})
 
     def nodes(self) -> list[Node]:

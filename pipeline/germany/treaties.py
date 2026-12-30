@@ -264,6 +264,8 @@ def page_of(reader: Reader, ident: str, title: str, raw: str) -> tuple[str, dict
     notice = re.search(r"nachstehend[^.]{0,160}?veröffentlicht|veröffentlicht[^.]{0,40}?nachstehend", re.sub(r"\s+", " ", body))
     if notice and len(re.sub(r"\s+", " ", body)) - notice.end() < 500:
         errors.append("the notice speaks of a treaty that does not follow")
+    if reader.lists and not re.search(r"zwischen der (?:Regierung der )?Bundesrepublik|\bdeutsch-", title):  # some languages of a neighbour have few short words too
+        errors.append(f"a list of names was taken for another language on page {', '.join(map(str, reader.lists))} of the PDF")
     if SCRAMBLED.search(body):  # PDF files hold these scripts in the order of the glyphs, not of the letters
         errors.append("words in a script that the PDF holds in the wrong order")
     if "\ufffd" in body:
