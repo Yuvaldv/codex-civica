@@ -70,6 +70,8 @@ function values(data) {
     // The gazette whose wording fills a text of which the source has only the heading.
     wordingFrom: data.wording_from ?? null,
     wordingName: data.wording_source_name ?? null,
+    recognised: Boolean(data.recognised), // read by a machine from a scan
+    uncertain: items(data.uncertain),
     originalUrl: data.wording_source_url ?? data.source_url,
     originalName: data.wording_source_name ?? 'Gesetze im Internet',
   };
@@ -79,6 +81,8 @@ function values(data) {
     anyRemarks: marks.remarksOfSource.length > 0,
     anyNotIncluded: marks.notIncluded.length > 0,
     anyEnding: marks.ending.length > 0,
+    anyUncertain: marks.uncertain.length > 0,
+    uncertainCount: marks.uncertain.length,
   };
 }
 

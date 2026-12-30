@@ -1,0 +1,366 @@
+"""Scanned pages of the Bundesgesetzblatt as the reader of digital PDFs wants them. Needs pdftoppm, numpy, Pillow, pdfplumber.
+
+Google Vision (common/vision.py) gives words and where they stand. Here they become characters on a page, so that columns,
+languages, headings and items are found by the rules of gazette_pdf.py. Whether a word is bold is measured in the picture.
+
+The text layer in these PDFs is a second, weaker reading of the same scan. Where Vision has a word that no other text knows,
+and the text layer has a known word in that place that differs by a letter or two, the second reading is taken ("dic" -> "die").
+Nothing else is corrected, but signs that stand for no other letter in German print are written as such: "$ 3" -> "§ 3" and
+a capital ẞ inside a word -> ß. `doubts` lists the words that neither the text layer nor the other texts confirm.
+"""
+from __future__ import annotations
+
+import gzip
+import html
+import json
+import re
+import subprocess
+import tempfile
+import unicodedata
+from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
+from difflib import SequenceMatcher
+from functools import lru_cache
+from pathlib import Path
+from statistics import median
+
+import numpy as np
+import pdfplumber
+from PIL import Image
+
+from common.vision import Budget, LONG_SIDE, read_pdf
+from common.law_model import Node, Run
+from germany.gazette_pdf import Line, Reader, _join, _runs
+
+ROOT = Path(__file__).resolve().parents[2]
+KEPT = ROOT / "data/germany/ocr"
+PAGES = 65_000  # what the user has agreed to: $97.50
+HEAD = re.compile(r"(?:\d+\s*)?Bundesgesetzblatt,?\s*Jahrgang\s*\d{4}(?:,?\s*Teil\s*II?)?(?:\s*Nr\. ?\d+.*)?(?:\s*\d+)?$|(?:\d+\s*)?Nr\. ?\d+[\s_—–-]*Tag der Ausgabe.*|\d{1,4}$|Bundesgesetzblatt$|Teil II?$")
+
+
+def answers(pdf: Path, numbers: list[int]) -> list[dict]:
+    """What Vision read on these pages; only pages without a kept answer are paid for."""
+    budget = Budget(KEPT / "pages-used.txt", PAGES)  # safe for threads, not for two processes at once
+    KEPT.mkdir(parents=True, exist_ok=True)
+
+    def one_page(n: int) -> dict:
+        kept = KEPT / f"{pdf.stem}-p{n:03}.json.gz"
+        if not kept.exists():
+            with tempfile.TemporaryDirectory() as folder:
+                one = Path(folder) / "page.pdf"
+                subprocess.run(["pdfseparate", "-f", str(n), "-l", str(n), pdf, one], check=True, capture_output=True)
+                read_pdf(one, kept, budget, ["de"])
+        return json.loads(gzip.decompress(kept.read_bytes()))[0]
+
+    with ThreadPoolExecutor(8) as pool:
+        return list(pool.map(one_page, numbers))
+
+
+def picture(pdf: Path, n: int) -> np.ndarray:
+    with tempfile.TemporaryDirectory() as folder:
+        subprocess.run(["pdftoppm", "-gray", "-singlefile", "-f", str(n), "-l", str(n), "-scale-to", str(LONG_SIDE), pdf, f"{folder}/p"], check=True, capture_output=True)
+        return np.asarray(Image.open(f"{folder}/p.pgm")) < 140
+
+
+def stroke(ink: np.ndarray) -> float:
+    """How thick the strokes are: ink divided by its edge."""
+    if ink.size == 0 or ink.sum() < 30:
+        return 0.0
+    edge = (ink[:, 1:] != ink[:, :-1]).sum() + 1
+    return 2 * ink.sum() / edge
+
+
+def baseline(ink: np.ndarray, w: list) -> float:
+    """The line the letters stand on: below it the ink ends all at once, but for the tails of g, p, q, y."""
+    rows = ink[w[2]:w[4] + 4, w[1]:w[3]].sum(axis=1).astype(int)
+    if len(rows) < 10:
+        return w[4]
+    half = len(rows) // 2
+    return w[2] + half + int(np.argmax(rows[half:-2] - rows[half + 2:])) + 2
+
+
+@lru_cache(1)
+def vocabulary() -> frozenset[str]:
+    """The words that stand twice or more in the texts that were not read from scans."""
+    seen = Counter()
+    for folder in ("laws", "regulations", "notices", "treaties", "guidelines"):
+        for path in (ROOT / folder / "germany").glob("*.md"):
+            text = path.read_text(encoding="utf-8")
+            if "\nrecognised: true" not in text[:3000]:
+                seen.update(set(re.findall(r"[^\W\d_]+", text)))
+    return frozenset(x for x, n in seen.items() if n > 1)
+
+
+def plain(text: str) -> str:
+    return "".join(c for c in unicodedata.normalize("NFD", text) if not unicodedata.combining(c))
+
+
+def known(word: str) -> bool:
+    parts = re.findall(r"[^\W\d_]+", word)
+    v = vocabulary()
+    return bool(parts) and all(x in v or x[0].isupper() and x[0] + x[1:].lower() in v or x.lower() in v and x[0].isupper() for x in parts)
+
+
+def second(pdf: Path, n: int) -> list[tuple]:
+    """The words of the text layer and where they stand, in points."""
+    text = subprocess.run(["pdftotext", "-f", str(n), "-l", str(n), "-bbox", pdf, "-"], check=True, capture_output=True).stdout.decode("utf-8", "replace")
+    return [(html.unescape(m[5]), *(float(m[k]) for k in range(1, 5))) for m in re.finditer(r'<word xMin="([\d.-]+)" yMin="([\d.-]+)" xMax="([\d.-]+)" yMax="([\d.-]+)">(.*?)</word>', text)]
+
+
+class Page:
+    """What gazette_pdf.Reader asks of a page of pdfplumber."""
+    images: list = []
+
+    def __init__(self, read: dict, ink: np.ndarray, width: float, height: float, layer: list[tuple] = ()):
+        self.width, self.height = width, height
+        self.words = [[clean(w[0]), *w[1:]] for w in read["words"]]
+        for a, b, c in zip(self.words, self.words[1:], self.words[2:]):
+            if b[0] in ("-", "¬") and b[6] == "\n" and a[6] == "" and a[0][-1:].isalpha() and c[0][:1].islower():
+                a[6], b[0] = "-", ""  # a divided word whose hyphen Vision counts as a word
+        self.words = [w for w in self.words if w[0]]
+        for a, b in zip(self.words, self.words[1:]):
+            if a[0] == "Teil" and b[0] in ("|", "l"):
+                b[0] = "I"
+        for a, b in zip(self.words, self.words[1:]):
+            if a[6] == " " and re.fullmatch(r"[.,;:)!?]+", b[0]) and b[1] - a[3] < 0.5 * (a[4] - a[2]):
+                a[6] = ""  # Vision's own space: none is printed before these signs
+        if read.get("turn"):
+            raise ValueError("the page is printed sideways")
+        scale = width / read["w"]
+        self.unsure: dict[int, int] = {}  # which words belong to which doubt
+        self.changed: list[tuple[str, str]] = []
+        self.doubts: list[tuple[str, str]] = []  # (the word, the words around it)
+        self._compare(layer, scale)
+        lines, line = [], []
+        for w in self.words:
+            line.append(w)
+            if w[6] in ("\n", "-"):
+                lines.append(line)
+                line = []
+        lines += [line] if line else []
+        self.slope = self._slope(lines, ink)
+        sizes = [median(w[4] - w[2] for w in x) for x in lines for _ in x]
+        usual = median(sizes) if sizes else 30
+        letter = median(sum(w[3] - w[1] for w in x) / sum(len(w[0]) for w in x) for x in lines if sum(len(w[0]) for w in x) > 20) if any(sum(len(w[0]) for w in x) > 20 for x in lines) else 0.5 * usual
+        weight = [stroke(ink[w[2]:w[4], w[1]:w[3]]) for w in self.words if len(w[0]) > 2]
+        usual_weight = median([x for x in weight if x] or [1])
+        # The type size from the distance of the lines, which is steadier than the height of the frames.
+        steps = [b[0][2] - a[0][2] for a, b in zip(lines, lines[1:]) if abs(b[0][1] - a[0][1]) < 3 * usual and 0.9 * usual < b[0][2] - a[0][2] < 1.8 * usual]
+        height = median(steps) / 1.18 if len(steps) > 8 else usual / 0.95
+        self.weights = []
+        self.chars = []
+        for x in lines:
+            size = median(w[4] - w[2] for w in x)
+            letters = sum(len(w[0]) for w in x)
+            broad = sum(w[3] - w[1] for w in x) / letters / letter  # the width of a letter against the usual one
+            # The frame is lower where no letter goes below the line; small print has narrow letters too.
+            if (size / usual < 1.2 or size / usual < 1.35 and broad < 1.12) and not (size / usual < 0.9 and broad < 0.88 and letters > 12):
+                size = usual
+            points = round(size / usual * height * scale, 1)
+            long = [w for w in x if len(w[0]) > 2] or x
+            thick = median(stroke(ink[w[2]:w[4], w[1]:w[3]]) for w in long) / (usual_weight * (size / usual))
+            self.weights.append((round(float(thick), 2), round(size / usual, 2), round(broad, 2), " ".join(w[0] for w in x)[:40]))
+            bold = thick > (1.5 if broad > 1.35 else 1.25)  # letters that are spaced out look thicker than they are
+            # Letters stand on the line; a frame reaches a fifth of the type size below it.
+            base = median(baseline(ink, w) - self.slope * (w[1] + w[3]) / 2 for w in long) + 0.22 * size
+            for k, w in enumerate(x):
+                if k and x[k - 1][6] == "" and 0 < w[1] - x[k - 1][3] < 0.6 * size:
+                    w[1] = x[k - 1][3]  # Vision saw no space there
+                bottom = base * scale if abs(w[4] - self.slope * (w[1] + w[3]) / 2 - base) < 0.5 * size else w[4] * scale
+                text = w[0] + ("-" if w[6] == "-" else "")
+                step = (w[3] - w[1]) / len(text)
+                lean = self.slope * w[4]  # a page that lies askew: its margins lean by as much as its lines
+                font = "Scan-Bold" if bold else "Scan"
+                for k, c in enumerate(text):
+                    self._add(c, (w[1] + lean + k * step) * scale, (w[1] + lean + (k + 1) * step) * scale, bottom, points, font, self.unsure.get(id(w)), lean * scale)
+                if w[6] == " ":
+                    self._add(" ", (w[3] + lean) * scale, (w[3] + lean) * scale + 0.2 * points, bottom, points, font, None, lean * scale)
+
+    def _compare(self, layer: list[tuple], scale: float) -> None:
+        """Every word of Vision beside what the text layer has in the same place."""
+        rows: dict[int, list] = {}
+        for x in layer:
+            rows.setdefault(int((x[2] + x[4]) / 2 // 10), []).append(x)
+
+        def beside(group: list) -> str:
+            x0, x1 = group[0][1] * scale, group[-1][3] * scale
+            y = (group[0][2] + group[0][4]) / 2 * scale
+            tall = (group[0][4] - group[0][2]) * scale
+            near = [w for k in range(int(y // 10) - 1, int(y // 10) + 2) for w in rows.get(k, ()) if abs((w[2] + w[4]) / 2 - y) < 0.5 * tall
+                    and min(w[3], x1) - max(w[1], x0) > 0.5 * min(w[3] - w[1], x1 - x0)]
+            return "".join(w[0] for w in sorted(near, key=lambda w: w[1]))
+
+        # What is printed without a space is one word; one that is divided at the end of the line has two parts.
+        groups: list[list] = []
+        for w in self.words:
+            if groups and groups[-1][-1][6] == "":
+                groups[-1].append(w)
+            else:
+                groups.append([w])
+        core = lambda t: re.sub(r"^\W+|\W+$", "", t)
+        i = 0
+        while i < len(groups):
+            g = groups[i]
+            other = beside(g)
+            if g[-1][6] == "\n" and i + 1 < len(groups) and re.search(r"[a-zäöüß][-¬\u00ad]$", other) and g[-1][0][-1].isalpha() \
+                    and not known(core("".join(w[0] for w in g)) + " x") and groups[i + 1][0][0][0].islower():
+                g[-1][6] = "-"  # the hyphen that only the text layer has
+            pair = g[-1][6] == "-" and i + 1 < len(groups)
+            parts = [g, groups[i + 1]] if pair else [g]
+            i += len(parts)
+            ours = [core("".join(w[0] for w in p)) for p in parts]
+            theirs = [core(beside(p)) for p in parts]
+            word = "".join(ours)
+            if not re.search(r"\w", word):
+                continue
+            sure = min(w[5] for p in parts for w in p if re.search(r"\w", w[0]))
+            same = ours == theirs
+            if re.search(r"\d", word):
+                doubt = not same and (sure < 90 or bool(re.sub(r"\D", "", "".join(theirs))) and re.sub(r"\D", "", "".join(theirs)) != re.sub(r"\D", "", word))
+            else:
+                doubt = not same and (not known(word) or sure < 60)
+                if doubt and not known(word):
+                    for k, p in enumerate(parts):
+                        read = [*ours[:k], theirs[k], *ours[k + 1:]]
+                        close = SequenceMatcher(None, ours[k], theirs[k], False).ratio() if theirs[k] else 0
+                        single = [w for w in p if re.search(r"\w", w[0])]
+                        if len(single) == 1 and re.fullmatch(r"[^\W\d_]+", theirs[k]) and abs(len(theirs[k]) - len(ours[k])) < 2 and close >= 0.6 and known("".join(read)) and theirs[k] != plain(ours[k]):
+                            self.changed.append((word, "".join(read)))
+                            single[0][0], doubt = theirs[k], False
+                            break
+            if doubt:
+                first, last = groups.index(parts[0]), groups.index(parts[-1])
+                around = groups[max(0, first - 3):last + 4]
+                for p in parts:
+                    for w in p:
+                        self.unsure[id(w)] = len(self.doubts)
+                self.doubts.append((word, "".join("".join(w[0] for w in p) + ("" if p[-1][6] == "-" else " ") for p in around).strip()))
+
+    def _add(self, text: str, x0: float, x1: float, bottom: float, size: float, font: str, doubt: int | None = None, lean: float = 0.0) -> None:
+        self.chars.append({"text": text, "x0": x0, "x1": x1, "top": bottom - size, "bottom": bottom, "size": size, "fontname": font, "upright": True, "matrix": (1, 0, 0, 1, 0, 0), "doubt": doubt, "page_x": x0 - lean})
+
+    @staticmethod
+    def _slope(lines: list, ink: np.ndarray) -> float:
+        lines = [[w for w in x if len(w[0]) > 2] for x in lines]
+        found = [(baseline(ink, x[-1]) - baseline(ink, x[0])) / (x[-1][1] - x[0][1]) for x in lines if len(x) > 2 and x[-1][1] - x[0][1] > 400]
+        return median(found) if len(found) > 5 else 0.0
+
+    def find_tables(self) -> list:
+        return []
+
+    def close(self) -> None:
+        pass
+
+
+def clean(text: str) -> str:
+    text = text.replace("\u200d", "")
+    text = "BGBl" if text == "BGBI" else text
+    if re.fullmatch(r"[Il|]{2,3}", text) and text != "ll":
+        return "I" * len(text)  # Teil II
+    return "§" if text == "$" else "„" if text == ",," else re.sub(r"(?<=[a-zäöü])ẞ", "ß", text)
+
+
+class ScanReader(Reader):
+    def __init__(self, pdf: Path, numbers: list[int]):
+        with pdfplumber.open(pdf) as opened:
+            sizes = [(opened.pages[n - 1].width, opened.pages[n - 1].height) for n in numbers]
+        read = answers(pdf, numbers)
+        self.reading = [w for page in read for w in page["words"]]
+        self.sheets = [Page(r, picture(pdf, n), *s, second(pdf, n)) for r, n, s in zip(read, numbers, sizes)]
+        self.columns, self.zones, self.before, self.foreign = True, {}, {}, Counter()
+        self.scanned = self.alone = self.pictures = 0
+        self.notes, self.items, self.dropped = [], [], []
+        for n, page in zip(numbers, self.sheets):
+            page.number = n
+            self._page(page, n, HEAD)
+        self._even_out()
+
+    def _even_out(self) -> None:
+        """No two pages lie on the scanner alike. Full lines end at the same place on all of them, and in all columns."""
+        blocks: dict[tuple, list[Line]] = {}  # the lines of a page, or of one column on it
+        for x in self.items:
+            if isinstance(x, Line):
+                blocks.setdefault((x.leaf, x.page if x.right else 0), []).append(x)
+        ends = {}
+        for key, lines in blocks.items():
+            at = Counter(round(x.x1) for x in lines)
+            best = max(at, key=lambda k: at[k - 1] + at[k] + at[k + 1])
+            if at[best - 1] + at[best] + at[best + 1] >= 4:
+                ends[key] = best
+        for key, lines in blocks.items():
+            for a, b in zip(lines, lines[1:]):  # indented as a whole, not centred
+                if key in ends and min(a.x1, b.x1) > ends[key] - 4 and abs(a.x0 - b.x0) < 3:
+                    a.centre = b.centre = False
+        for wide in (True, False):
+            keys = [k for k in ends if (k[1] == 0) == wide]
+            right = median(ends[k] for k in keys) if keys else 0
+            for key in keys:
+                move = right - ends[key]
+                for x in blocks[key]:
+                    x.x0, x.x1, x.right = x.x0 + move, x.x1 + move, right
+                    x.chars = [{**c, "x0": c["x0"] + move, "x1": c["x1"] + move} for c in x.chars]
+
+    def same_signs(self) -> None:
+        """"1)" or "I)" between "k)" and "m)" is the letter l: the three look alike."""
+        marks = [(x, m[0]) for x in self.items if isinstance(x, Line) and (m := re.match(r"\w{1,2}\)", x.text))]
+        for (a, before), (x, here), (b, after) in zip(marks, marks[1:], marks[2:]):
+            if before == "k)" and here in ("1)", "I)") and after == "m)":
+                x.chars = [{**c, "text": "l"} if c is x.chars[0] else c for c in x.chars]
+                x.runs[0].text = re.sub(r"^\s*[1I]", "l", x.runs[0].text)
+
+    def tariff(self, pdf: Path) -> list[str]:
+        """The three columns of the customs nomenclature as a table. How many dashes stand before a name is counted in the picture,
+        and it must fit how far the name is set in; what is said about each row where the two differ is returned."""
+        out, unsure, node, last = [], [], None, None
+        left = leaf = 0
+        for x in self.items:
+            text = x.text.strip() if isinstance(x, Line) else ""
+            if re.match(r"Position\s+Unterposition\s+Warenbezeichnung$", text):
+                if node is None:
+                    node = Node("table", rows=[[[Run(w)] for w in text.split()]], header_rows=1)
+                    out.append(node)
+                else:
+                    self.dropped.append(text)  # the head of the table again, on the next page
+                last, left, leaf = None, x.x0, x.leaf
+                ink = picture(pdf, leaf)
+                sheet = next(p for p in self.sheets if p.number == leaf)
+                continue
+            if node is None or not isinstance(x, Line) or x.leaf != leaf or x.bold and x.centre or x.x0 < left - 1 \
+                    or x.centre and x.x0 > left + 150 and not re.match(r"[–—-]", text):
+                node = None if not (isinstance(x, Line) and x.bold and x.x0 > left + 90 and not x.centre) else node
+                out.append(x)
+                continue
+            cells = [[c for c in x.chars if a <= (c["x0"] + c["x1"]) / 2 - left < b] for a, b in ((-9, 38), (38, 100), (100, 999))]
+            codes = ["".join(c["text"] for c in part).strip() for part in cells[:2]]
+            if not any(codes) and last is not None and x.top - last.top < 1.5 * x.size:
+                node.rows[-1][2] = _join(node.rows[-1][2], _runs(cells[2], x.size))
+                last = x
+                continue
+            name = cells[2]
+            while name and re.match(r"[\s–—·•-]", name[0]["text"]):
+                self.dropped.append(name[0]["text"])
+                name = name[1:]
+            scale = ink.shape[1] / sheet.width
+            first = x.chars[0]
+            shift = first["x0"] - first["page_x"]
+            a, b = int((left + 108 - shift) * scale), int((name[0]["page_x"] - 0.8) * scale) if name else 0
+            y0, y1 = int((x.top + 0.35 * x.size) * scale), int((x.top + 0.85 * x.size) * scale)
+            columns = (ink[y0:y1, a:b].any(axis=0) if b > a else np.zeros(0, bool)).astype(int)
+            edges = np.flatnonzero(np.diff(np.concatenate([[0], columns, [0]])))
+            count = sum(1 for k in range(0, len(edges), 2) if edges[k + 1] - edges[k] > 0.3 * x.size * scale)
+            deep = round((name[0]["x0"] - left - 109.5) / 8.7) if name else 0
+            words = "".join(c["text"] for c in name)
+            if count != deep:
+                unsure.append((leaf, codes[1] or codes[0] or "–", f"{count} Striche vor „{words[:40].strip()}“"))
+            node.rows.append([[Run(codes[0])] if codes[0] else [], [Run(codes[1])] if codes[1] else [], [Run("– " * count), *_runs(name, x.size)] if count else _runs(name, x.size)])
+            last = x
+        for n in out:
+            if isinstance(n, Node) and not hasattr(n, "leaf"):
+                n.leaf = 0
+        self.items = out
+        return unsure
+
+    def doubts(self, numbers: list[int]) -> list[tuple[int, str, str]]:
+        """(page, the word, the words around it) for the doubts in what is still among the items."""
+        kept = {(item.leaf, c["doubt"]) for item in self.items if isinstance(item, Line) for c in item.chars if c.get("doubt") is not None}
+        return [(n, *sheet.doubts[k]) for n, sheet in zip(numbers, self.sheets) for k in range(len(sheet.doubts)) if (n, k) in kept]

@@ -33,6 +33,20 @@
   margin: 0;
 }
 
+.uncertain {
+  margin-top: 0.5rem;
+}
+
+.uncertain summary {
+  min-height: 44px;
+  align-content: center;
+  cursor: pointer;
+}
+
+.uncertain li {
+  overflow-wrap: anywhere;
+}
+
 .notice > strong {
   display: block;
 }

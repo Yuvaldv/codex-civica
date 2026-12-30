@@ -76,6 +76,7 @@ def entries() -> tuple[list[dict], dict[tuple[int, int], list[dict]]]:
 
 
 def plain(text: str) -> str:
+    text = re.sub("[ﬀﬁﬂﬃﬄ]", lambda m: unicodedata.normalize("NFKC", m[0]), text)
     return re.sub(r"[^a-zäöüß0-9]", "", text.lower()).translate({ord("l"): "i", ord("1"): "i"})  # "Anlage l" in the index
 
 
@@ -142,7 +143,7 @@ def compared(reader: Reader, raw: str) -> list[str]:
     for sign in "´¸˝˘¨ˇ˙˚˛˜¯":  # an accent that stands alone: some versions write the sign that joins the letter before it
         for counted in (whole, printed):
             if n := counted.pop(sign, 0):
-                counted[unicodedata.normalize("NFKD", sign).strip()] += n
+                counted["\u030c" if sign == "ˇ" else unicodedata.normalize("NFKD", sign).strip()] += n
     if "\ufffd" in whole:  # letters that the PDF does not name, as a rule in the other language
         common = re.compile(r"[A-Za-z0-9ÄÖÜäöüß§]")
         whole, printed = (Counter({k: n for k, n in c.items() if common.match(k)}) for c in (whole, printed))

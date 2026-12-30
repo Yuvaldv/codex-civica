@@ -1,0 +1,155 @@
+#!/usr/bin/env python3
+"""The text of laws, regulations and notices of which only a scan of the Bundesgesetzblatt exists. Pages that Google Vision
+has not read yet cost money (scan_pdf.py: kept answers, one limit for everything).
+
+  python pipeline/germany/convert.py --all, gazette_texts.py        first: they write the pages, without these texts
+  python pipeline/germany/scan_texts.py [--dry-run] [--id eheanerkg]
+
+The page says that it was read from a scan (recognised) and lists the words that no second source confirms (uncertain).
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+import urllib.request
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "pipeline"))
+
+from common.law_markdown import render_body  # noqa: E402
+from common.law_model import Law, Source  # noqa: E402
+from germany import check  # noqa: E402
+from germany.gazette_pdf import wrap  # noqa: E402
+from germany.gazette_texts import fill, squeeze, start  # noqa: E402
+from germany.orders import letters  # noqa: E402
+from germany.scan_pdf import ScanReader  # noqa: E402
+from germany.treaties import _text  # noqa: E402
+
+RAW = ROOT / "data/raw/germany/scans"
+MEDIA = "https://media.offenegesetze.de/"
+ONE, TWO = "Bundesgesetzblatt Teil I", "Bundesgesetzblatt Teil II"
+# id: (file, first page, last page, the first words, the first words of what follows, Fundstelle, name)
+TEXTS = {
+    "laws/eheanerkg": ("bgbl1/1950/bgbl1_1950_27.pdf", 8, 8, "Gesetz über die Anerkennung", None, "BGBl. 1950 Nr. 27, S. 226", "Bundesgesetzblatt"),
+    "laws/stvghbetr_ndv": ("bgbl1/1965/bgbl1_1965_53.pdf", 14, 14, "Gesetz zur Änderung der Haftungshöchstbeträge", None, "BGBl. 1965 I Nr. 53, S. 1362", ONE),
+    "laws/wobau_ndg_1965": ("bgbl1/1965/bgbl1_1965_43.pdf", 1, 24, "Gesetz zur verstärkten Eigentumsbildung", None, "BGBl. 1965 I Nr. 43, S. 945", ONE),
+    "laws/sozsichabk1985rvbgdvbgcang": ("bgbl2/1988/bgbl2_1988_2.pdf", 2, 42, "Gesetz zu dem Abkommen vom 14. November 1985", "Bekanntmachung der Vereinbarung zwischen", "BGBl. 1988 II Nr. 2, S. 26", TWO),
+    "regulations/intwarenbez_bkv": ("bgbl2/1986/bgbl2_1986_38.pdf", 31, 62, "Verordnung zu dem Internationalen Übereinkommen", None, "BGBl. 1986 II Nr. 38, S. 1067", TWO),
+    "notices/bosaano": ("bgbl1/1950/bgbl1_1950_49.pdf", 4, 4, "Verwaltungsanordnung über die Einrichtung", "Bekanntmachung der Geschäftsordnung", "BGBl. 1950 Nr. 49, S. 768", "Bundesgesetzblatt"),
+    "notices/wzg_35afgbek": ("bgbl1/1967/bgbl1_1967_47.pdf", 4, 4, "Bekanntmachung zu § 35 des Warenzeichengesetzes", "Bekanntmachung zu § 35 des Warenzeichengesetzes", "BGBl. 1967 I Nr. 47, S. 840", ONE),
+    "notices/wzg_4edlmetbek": ("bgbl1/1986/bgbl1_1986_27.pdf", 16, 16, "Bekanntmachung zu § 4 des Warenzeichengesetzes", None, "BGBl. 1986 I Nr. 27, S. 912", ONE),
+    "notices/bkorgerl1994bek": ("bgbl1/1994/bgbl1_1994_87.pdf", 59, 59, "Bekanntmachung des Organisationserlasses", None, "BGBl. 1994 I Nr. 87, S. 3667", ONE),
+    "notices/bkorgerl1995-05bek": ("bgbl1/1995/bgbl1_1995_31.pdf", 24, 24, "Bekanntmachung des Organisationserlasses", None, "BGBl. 1995 I Nr. 31, S. 840", ONE),
+    "notices/wbgart13inkrbek": ("bgbl1/2010/bgbl1_2010_18.pdf", 70, 70, "Bekanntmachung über das Inkrafttreten", "Hinweis auf Rechtsvorschriften", "BGBl. 2010 I Nr. 18, S. 534", ONE),
+    "notices/reggerkl_einigvtr": ("bgbl2/1990/bgbl2_1990_35.pdf", 353, 354, "Gemeinsame Erklärung der Regierungen", None, "BGBl. 1990 II Nr. 35, S. 1237", TWO),
+}
+
+
+def download(file: str) -> Path:
+    path = RAW / file.rsplit("/", 1)[1]
+    if not path.exists():
+        RAW.mkdir(parents=True, exist_ok=True)
+        with urllib.request.urlopen(urllib.request.Request(MEDIA + file, headers={"User-Agent": "Mozilla/5.0"}), timeout=300) as answer:
+            data = answer.read()
+        if not data.startswith(b"%PDF"):
+            raise RuntimeError(f"{file} is no PDF")
+        path.write_bytes(data)
+    return path
+
+
+def gaps(nodes: list) -> list[tuple[str, str]]:
+    """Neighbours whose numbers do not follow each other."""
+    out = []
+    for node in nodes:
+        before = None
+        for c in node.children:
+            m = re.fullmatch(r"(\(?)(\d+|[a-z])([.)])", c.number or "")
+            here = (m[1], m[2].isdigit(), m[3], int(m[2]) if m[2].isdigit() else ord(m[2])) if m else None
+            if here and before and here[:3] == before[0][:3] and here[3] not in (before[0][3] + 1, 1, ord("a")) and (before[1], c.number) != ("i)", "k)"):
+                out.append((before[1], c.number))
+            before = (here, c.number) if here else None
+        out += gaps(node.children)
+    return out
+
+
+def convert(ident: str) -> tuple[str, list[str], ScanReader, list]:
+    file, first, last, begin, end, *_ = TEXTS[ident]
+    numbers = list(range(first, last + 1))
+    reader = ScanReader(download(file), numbers)
+    errors = list(reader.notes)
+    printed = letters("".join(w[0] for sheet in reader.sheets for w in sheet.words))
+    whole = letters("".join(map(_text, reader.items)) + "".join(reader.dropped))
+    if whole != printed:
+        errors.append(f"letters lost {dict((printed - whole).most_common(9))}, added {dict((whole - printed).most_common(9))}")
+    at = start(reader.items, begin)
+    if at is None:
+        return "", [*errors, "the beginning was not found"], reader, []
+    until = start(reader.items, end, at + 1) if end else None
+    if end and until is None:
+        return "", [*errors, "the end was not found"], reader, []
+    reader.items, reader.dropped = reader.items[at:until], []
+    reader.only_german()
+    reader.same_signs()
+    doubts = reader.doubts(numbers)
+    reader.dropped = []
+    before = letters("".join(map(_text, reader.items)))
+    doubts += reader.tariff(download(file))
+    dashes = lambda count: Counter({k: n for k, n in count.items() if k not in "–—·•"})  # tariff() counts them itself
+    nodes = wrap(reader.nodes())
+    doubts += [(0, b, f"nach „{a}“ folgt „{b}“") for a, b in gaps(nodes)]
+    law = Law(ident, "germany", "de", "", "as_enacted", Source("", "", "", "", "", ""), body=nodes)
+    body = render_body(law, {}, lambda run: None).split("\n", 1)[1].lstrip("\n")
+    if re.search(r"[a-zäöüß,]$", re.sub(r"<[^>]*>", "", body.rstrip())) and len(body.rstrip().rsplit("\n- ", 1)[-1]) > 150:
+        errors.append("the text stops in the middle of a sentence")
+    ours = letters("".join(check.page_words(body)) + "".join(reader.dropped))
+    if dashes(ours) != dashes(before) if ident == "regulations/intwarenbez_bkv" else ours != before:
+        errors.append(f"page: letters lost {dict((before - ours).most_common(9))}, added {dict((ours - before).most_common(9))}")
+    folder, name = ident.split("/")
+    title = json.loads(re.search(r"^title: (.*)$", (ROOT / folder / "germany" / f"{name}.md").read_text(encoding="utf-8"), re.M)[1])
+    opening = re.match(r"(?:## (.*?) <span[^>]*>\n+)(?:## (.*?) <span[^>]*>\n+|- (.*)\n+)?", body)
+    for m in (opening, re.match(r"## (.*?) <span[^>]*>\n+", body)):
+        if m and squeeze(" ".join(x for x in m.groups() if x)) == squeeze(title):
+            body = body[m.end():]  # the title of the page
+            break
+    return body, errors, reader, doubts
+
+
+def mark(ident: str, doubts: list, printed_first: int) -> None:
+    folder, name = ident.split("/")
+    path = ROOT / folder / "germany" / f"{name}.md"
+    head, page = path.read_text(encoding="utf-8").removeprefix("---\n").split("\n---\n", 1)
+    lines = [x for x in head.split("\n") if not re.match(r"recognised:|uncertain:", x)]
+    at = next(i for i, x in enumerate(lines) if x.startswith("wording_source_url:")) + 1
+    places = [f"S. {printed_first + n}: „{word}“ in „{around}“" if n >= 0 else f"Nummerierung: {around}" for n, word, around in doubts]
+    lines[at:at] = ["recognised: true", *([f"uncertain: {json.dumps(places, ensure_ascii=False)}"] if places else [])]
+    path.write_text("---\n" + "\n".join(lines) + "\n---\n" + page, encoding="utf-8", newline="\n")
+
+
+def main() -> int:
+    sys.stdout.reconfigure(encoding="utf-8")
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--id", action="append")
+    parser.add_argument("--dry-run", action="store_true")
+    args = parser.parse_args()
+    bad = 0
+    todo = [k for k in TEXTS if not args.id or k.split("/")[1] in args.id]
+    for ident in todo:
+        body, errors, reader, doubts = convert(ident)
+        file, first, _, _, _, cited, name = TEXTS[ident]
+        changed = [f"{a} -> {b}" for sheet in reader.sheets for a, b in sheet.changed]
+        print("FAIL" if errors else "ok", ident, len(body), "| doubts", len(doubts), "| second reading", ", ".join(changed)[:300], "|", "; ".join(errors)[:600], flush=True)
+        if errors:
+            bad += 1
+        elif not args.dry_run:
+            fill((*ident.split("/"), *[None] * 5, cited, name, f"{MEDIA}{file}#page={first}"), body)
+            mark(ident, [(n - first, w, a) for n, w, a in doubts], int(cited.rsplit(" ", 1)[1]))
+    print(f"{len(todo) - bad} of {len(todo)} passed")
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

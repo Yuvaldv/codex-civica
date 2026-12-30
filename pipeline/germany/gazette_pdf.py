@@ -615,7 +615,12 @@ class Reader:
                     stack.pop()
                 count = re.fullmatch(r"(\(?)(\d+)([.)])", mark[1])
                 if self.columns and count:  # (2) stands where (1) stood, whatever the first line is indented by
-                    if (count[1], count[3], int(count[2]) - 1) == series.get((count[1], count[3]), (None,))[0]:
+                    path = [out[-1]]
+                    while path[-1].children:
+                        path.append(path[-1].children[-1])
+                    # Only if nothing was put behind its parent since: the order of the text stays as it is.
+                    if (count[1], count[3], int(count[2]) - 1) == series.get((count[1], count[3]), (None,))[0] \
+                            and all(any(n is p for p in path) for _, n in series[count[1], count[3]][1]):
                         stack[:] = series[count[1], count[3]][1]
                     series[count[1], count[3]] = (count[1], count[3], int(count[2])), list(stack)
                 (stack[-1][1] if stack else out[-1]).children.append(node)

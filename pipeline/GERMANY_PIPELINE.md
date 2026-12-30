@@ -71,12 +71,17 @@ python pipeline/germany/fetch_bgbl_index.py           # the titles of Teil II si
 python pipeline/germany/recent_treaties.py            # → treaties/germany; --list names the issues for fetch_bgbl.py
 python pipeline/germany/fetch_bgbl.py 1/2024/144 …    # issues since 2023, from recht.bund.de, 30 seconds apart
 python pipeline/germany/gazette_texts.py              # after convert.py --all: fills pages that had only a heading
+python pipeline/germany/scan_texts.py                 # after gazette_texts.py: the same from scans; pages not read yet cost money
 python pipeline/germany/gaps_more.py                  # last: what is missing → data/germany/gaps-more.md
 python pipeline/germany/check_site.py                 # after "npm run build" in site/: links, leftover marks, noindex
 ```
 
 - `gazette_pdf.py` reads a digital PDF: headings, items, tables with and without lines, footnotes, and with `columns=True` the two
   or three parallel columns of a treaty. It reads no scans; they are refused.
+- `scan_pdf.py` turns what Google Vision read on a scanned page into the lines that `gazette_pdf.py` works with. The answers
+  are kept in `data/germany/ocr`, with the number of pages paid for; the limit for everything is 65,000 pages. The text layer of
+  the PDF is a second reading: it replaces a word only if that word is known nowhere and the other is known and nearly the same.
+  Pages made this way have `recognised: true`, and `uncertain` lists the words and numbers that nothing confirms.
 - Every page is compared letter for letter with a second reading of the PDF by `pdftotext`. Hyphens and spaces are left out of
   that comparison, because words divided at the end of a line are joined. A text that differs is not written, and is listed.
 - A treaty printed in several languages is shown in German. The page names the other languages (`other_languages`). If the gazette

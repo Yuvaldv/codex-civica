@@ -39,6 +39,21 @@ const RegulationsNaming = () => (
   </If>
 );
 
+// The text was read by a machine from a scan.
+const Recognised = () => (
+  <If name="recognised">
+    <Notice title="Automatisch aus einem Scan gelesen">
+      <p>Der Text kann Lesefehler enthalten, vor allem bei Zahlen, Namen und Tabellen. Maßgeblich ist das <a href={mark('originalUrl')} target="_blank" rel="noopener noreferrer">Original</a>.</p>
+      <If name="anyUncertain">
+        <details className={styles.uncertain}>
+          <summary>Unsicher gelesene Stellen <small>{mark('uncertainCount')}</small></summary>
+          <Notes of="uncertain" />
+        </details>
+      </If>
+    </Notice>
+  </If>
+);
+
 function Top({children}) {
   const {status, notices} = useWords();
   return (
@@ -49,6 +64,7 @@ function Top({children}) {
         <If name="startsOn"><Bubble>{status.notYet}</Bubble></If>
         <If name="ended"><EndedBadge label={mark('endedLabel')} /></If>
         <If name="missing"><MissingBadge /></If>
+        <If name="recognised"><Bubble>Aus einem Scan gelesen</Bubble></If>
       </Bubbles>
       <If name="startsOn"><Notice title={status.notYet}><p>{say(notices.notYet, {day: mark('startsOn')})}</p></Notice></If>
       <If name="anyEnding"><Notice title="Außerkrafttreten laut Quelle"><Notes of="ending" /></Notice></If>
@@ -61,6 +77,7 @@ function Top({children}) {
           <p>Gesetze im Internet enthält hier nur die Überschrift. Der Text stammt aus {mark('wordingName')} ({mark('wordingFrom')}). Spätere Änderungen sind nicht eingearbeitet.</p>
         </Notice>
       </If>
+      <Recognised />
       <If name="notShown">
         <Notice title="Nicht alles ist darstellbar">
           <p>Die Quelle vermerkt im Text, dass sie einzelne Zeichen oder Teile nicht darstellen kann. Diese Vermerke stehen unverändert an ihrer Stelle.</p>

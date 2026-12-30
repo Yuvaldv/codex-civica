@@ -156,6 +156,36 @@ class Gazette(unittest.TestCase):
         from germany.gazette_pdf import _cells
         self.assertEqual(_cells(SimpleNamespace(cells=[(0, 0, 50, 20), (0, 5, 45, 20), (50, 0, 90, 20)])), [(0, 0, 50, 20), (50, 0, 90, 20)])
 
+    def test_paragraphs_stay_in_the_order_of_the_page(self):
+        """"(3)" after "b)" belongs there, although "(1)" and "(2)" stand under "a)"."""
+        from germany.gazette_pdf import Line, Reader
+        from common.law_model import Run, flatten
+        reader = Reader.__new__(Reader)
+        reader.columns, reader.items = True, []
+        for k, (x, text) in enumerate([(50, "a) Folgende Fassung:"), (70, "(1) Eins."), (70, "(2) Zwei."), (50, "b) Folgender Absatz 3 wird eingefügt:"), (70, "(3) Drei.")]):
+            chars = [{"text": c, "x0": x + 4 * i, "x1": x + 4 * i + 4, "size": 9} for i, c in enumerate(text)]
+            reader.items.append(Line(chars, x, x + 4 * len(text), 100 + 20 * k, 9, False, 1, runs=[Run(text)]))
+        seen = []
+        def walk(node):
+            for c in node.children:
+                seen.append(c.number)
+                walk(c)
+        for node in reader.nodes():
+            walk(node)
+        self.assertEqual(seen, ["a)", "(1)", "(2)", "b)", "(3)"])
+
+    @unittest.skipUnless(importlib.util.find_spec("numpy") and importlib.util.find_spec("PIL"), "needs numpy and Pillow")
+    def test_signs_of_a_scan(self):
+        from germany.scan_pdf import clean
+        self.assertEqual([clean(x) for x in ("$", "groẞe", "Il", "11", "BGBI", ",,", "Straße", "ll")], ["§", "große", "II", "11", "BGBl", "„", "Straße", "ll"])
+
+    @unittest.skipUnless(importlib.util.find_spec("numpy") and importlib.util.find_spec("PIL"), "needs numpy and Pillow")
+    def test_a_missing_number_is_found(self):
+        from common.law_model import Node
+        from germany.scan_texts import gaps
+        node = Node("heading", children=[Node("paragraph", number=n) for n in ("a)", "b)", "d)", None, "1.", "2.")])
+        self.assertEqual(gaps([node]), [("b)", "d)")])
+
 
 if __name__ == "__main__":
     unittest.main()
