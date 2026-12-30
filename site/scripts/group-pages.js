@@ -10,7 +10,7 @@ module.exports = function groupPages() {
       const {groupsOf} = require('./groups');
       const {lists} = require('./generate-law-index');
       let made = 0;
-      for (const country of COUNTRIES.filter(({ready}) => ready)) {
+      for (const country of COUNTRIES.filter(({ready, noindex}) => ready && !noindex)) {
         const laws = new Map(lists(country).laws.map(({id, name}) => [id, name]));
         for (const [name, kinds] of Object.entries(groupsOf(country))) {
           for (const {pages, within, near, about = []} of kinds) {

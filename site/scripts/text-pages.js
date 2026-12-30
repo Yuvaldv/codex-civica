@@ -152,7 +152,7 @@ module.exports = function textPages({siteConfig, baseUrl}) {
         const day = dayIn(country);
         const {lists} = require('./generate-law-index');
         const names = new Map(lists(country).laws.map(({id, name}) => [id, name]));
-        const homes = country.ready ? require('./groups').homesOf(country, collection) : new Map();
+        const homes = country.ready && !country.noindex ? require('./groups').homesOf(country, collection) : new Map();
         const {indexLabel} = country.collections[collection];
         const texts = idsIn(files).map(id => {
           const {data, content} = matter(fs.readFileSync(path.join(ROOT, files, `${id}.md`), 'utf8'));
@@ -202,7 +202,7 @@ module.exports = function textPages({siteConfig, baseUrl}) {
           };
           let page = canonical ? fill(root, pageValues).replace(/(<link\b[^>]*rel="?canonical"? href=)(?:"[^"]*"|[^\s>]+)/, `$1"${canonical}"`) : fill(root, pageValues);
           const words = require(`../src/words/${country.lang}.json`).longText;
-          const rest = restOf(page, pageValues.html, {name: law.name, address: own + id, words});
+          const rest = !country.noindex && restOf(page, pageValues.html, {name: law.name, address: own + id, words});
           if (rest) {
             const second = `${id}-2`;
             if (fs.existsSync(path.join(ROOT, files, `${second}.md`))) throw new Error(`text-pages: ${second} is a text of its own`);

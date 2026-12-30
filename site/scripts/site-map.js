@@ -12,7 +12,7 @@ module.exports = function siteMap() {
     async contentLoaded({actions: {addRoute, createData}}) {
       const {lists} = require('./generate-law-index');
       const all = [];
-      for (const country of COUNTRIES.filter(({ready}) => ready)) {
+      for (const country of COUNTRIES.filter(({ready, noindex}) => ready && !noindex)) {
         const collections = [];
         for (const [name, entries] of Object.entries(lists(country))) {
           const compare = (a, b) => (a ?? '').localeCompare(b ?? '', country.lang);
