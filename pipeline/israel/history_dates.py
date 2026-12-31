@@ -27,6 +27,7 @@ class Version:
     by: str = ""
     why: str = ""
     seen: list[str] = field(default_factory=list)
+    note: str = ""  # what the reader must know, such as a day that isn't certain
 
 
 def marks(text: str) -> set[str]:
