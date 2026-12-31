@@ -64,7 +64,20 @@ def gregorian(day: int, month: str, year: int) -> str:
 @cache
 def blocks_of(url: str) -> tuple:
     p = path_of(url)
-    return tuple(json.loads(p.read_text(encoding="utf-8"))) if p.exists() else ()
+    return tuple(map(_mended, json.loads(p.read_text(encoding="utf-8")))) if p.exists() else ()
+
+
+def _mended(b: dict) -> dict:
+    """The titles of some booklets have another dash, and their brackets the wrong way round:
+    "צו הכניסה לישראל) הוראת שעה() תיקון(, התשס"ז―2007"."""
+    text = (b["text"] or "").replace("―", "–")
+    text = re.sub(r"\) ?(\d{1,2} ב[א-ת]+ \d{4}) ?\(", r" (\1)", text)
+    if b["centred"] and re.match(r"[^()]*\)[^()]*\(", text):
+        text = text.translate(str.maketrans("()", ")("))
+        text = re.sub(r" ?\( ?", " (", re.sub(r" ?\)", ")", text))
+    if b["centred"] and re.match(r"[א-ת] [א-ת]+ ", text) and re.match(rf"{KINDS} ", text[0] + text[2:]):
+        text = text[0] + text[2:]  # a large first letter: "ת קנות מס הכנסה"
+    return {**b, "text": text}
 
 
 SLIPS: dict[str, str] = {}  # booklets that carry the year before, as those around them prove: {url: the day}
@@ -113,14 +126,23 @@ def is_title(b: dict) -> bool:
                 re.match(rf"\W*(?:תיקון טעו\S* ב?)?{KINDS}(?=[ ,])", t) and t.strip()[0] not in Q)
 
 
+_OPENS = re.compile(r"(?:\(חמ [^)]*\) ?)?(?:בתוקף סמכות|בהתאם לסמכות)")
+
+
 def acts(url: str) -> list[list[dict]]:
     out: list[list[dict]] = []
+    opened = False
     for b in blocks_of(url):
         if is_title(b) and b["page"] > 1 or re.match(r"תיקון(?:י)? טעו(?:ת|יות)", b["text"]) and b["centred"]:
             out.append([])
+            opened = False
+        elif out and _OPENS.match(b["text"]):  # each act opens so, once: a second one means that a title wasn't recognised
+            if opened and not re.search(r"(?:יבוא|יקרא)\W*$", out[-1][-1]["text"]):
+                out.append([out[-1].pop()] if out[-1][-1]["centred"] else [])
+            opened = True
         if out:
             out[-1].append(b)
-    return out
+    return [a for a in out if a]
 
 
 def bare(name: str) -> str:
@@ -164,7 +186,17 @@ def act_for(url: str, name: str) -> list[dict] | None:
     close = sorted(((_overlap(want, _stems(amended(a[0]["text"]))), -n) for n, a in enumerate(found)), reverse=True)
     if len(want) > 2 and close[0][0] >= .75 and (len(close) == 1 or close[1][0] < close[0][0] - .15):
         return found[-close[0][1]]
+    # a regulation that was renamed since: "כללי ההגבלים העסקיים (פטור סוג לכבילות נלוות למיזוגים)" is now "כללי התחרות הכלכלית (...)"
+    if len(about := _about(name)) > 2:
+        same = [a for a in found if _overlap(about, _about(amended(a[0]["text"]))) >= .8]
+        if len(same) == 1 and not any(a is not same[0] and _overlap(want, _stems(amended(a[0]["text"]))) > .4 for a in found):
+            return same[0]
     return None
+
+
+def _about(name: str) -> set[str]:
+    """The words in brackets, that say what a regulation is about."""
+    return _stems("תקנות " + " ".join(re.findall(r"\(([^()]*)\)", re.sub(r"\((?:תיקון|הוראת שעה|מס[׳'])[^()]*\)", "", name))))
 
 
 def _stems(name: str) -> set[str]:
@@ -176,6 +208,7 @@ def _overlap(a: set[str], b: set[str]) -> float:
 
 
 def _letters(text: str) -> str:
+    text = text.translate(str.maketrans("ךםןףץ", "כמנפצ"))  # גפ"ם, גפ"מ
     return re.sub(r"[^א-ת0-9]", "", re.sub("[וי]", "", re.sub(r"<[^>]*>", "", text)))
 
 
