@@ -391,6 +391,18 @@ class StateLaw(unittest.TestCase):
         self.assertIn("## Anlage", body)
         self.assertIn("Tabelle", body)
 
+    def test_a_quoted_provision_is_no_target(self):
+        import tempfile
+        from germany import bavaria
+        xml = ("<byrecht-norm><kopf><angaben.versunabh><dokumentation dokid='X'/></angaben.versunabh><angaben.versabh><inkraft>2020-01-01</inkraft><titelangaben>Probe</titelangaben></angaben.versabh></kopf><rumpf>"
+               "<einzelnorm einzelnormid='P_1'><para.nr>§ 1</para.nr></einzelnorm><einzelnorm einzelnormid='P_2'><para.nr>§ 2</para.nr>"
+               "<Aenderungsinhalt><einzelnorm einzelnormid='P_3'><para.nr>§ 1</para.nr></einzelnorm></Aenderungsinhalt></einzelnorm>"
+               "<einzelnorm einzelnormid='P_4'><para.nr>§ 5</para.nr></einzelnorm><einzelnorm einzelnormid='P_5'><para.nr>§ 5</para.nr></einzelnorm></rumpf></byrecht-norm>")
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "X.xml"
+            path.write_text(xml, encoding="utf-8")
+            self.assertEqual(bavaria.Page(path).anchors, {"§ 1": "P_1", "§ 2": "P_2"})
+
     def test_signs_of_a_list_as_a_browser_prints_them(self):
         from lxml import html
         from germany import brandenburg

@@ -16,7 +16,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## Gesetz über die Anerkennung als Markscheiderin oder Markscheider im Freistaat Sachsen (Sächsisches Markscheidergesetz – SächsMarkG)
 
-- erlassen als Artikel 3 des [Gesetzes zur Regelung berufsanerkennungsrechtlicher Verfahren](https://www.revosax.sachsen.de/vorschrift/20983)
+- erlassen als Artikel 3 des [Gesetzes zur Regelung berufsanerkennungsrechtlicher Verfahren](./sn-20983-g-regelung-berufsanerkennungsrechtlicher-verfahren.md)
 
 - Vom 22. Juli 2024
 

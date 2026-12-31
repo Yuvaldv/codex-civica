@@ -16,7 +16,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## Verordnung des Sächsischen Staatsministeriums für Regionalentwicklung zur Übertragung der Zuständigkeit zur Durchführung von Förderprogrammen und Fördermaßnahmen (SMR-Förderzuständigkeitsverordnung – SMRFördZuVO)
 
-- erlassen als Artikel 1 der [Zweiten Gemeinsamen Verordnung des Sächsischen Staatsministeriums für Regionalentwicklung und des Sächsischen Staatsministeriums des Innern zur Übertragung der Zuständigkeiten zur Durchführung von Förderprogrammen und Fördermaßnahmen](https://www.revosax.sachsen.de/vorschrift/20990)
+- erlassen als Artikel 1 der [Zweiten Gemeinsamen Verordnung des Sächsischen Staatsministeriums für Regionalentwicklung und des Sächsischen Staatsministeriums des Innern zur Übertragung der Zuständigkeiten zur Durchführung von Förderprogrammen und Fördermaßnahmen](./sn-20990-vo-uebertragung-zustaendigkeiten-zur-durchfuehrung-von-foerderpr.md)
 
 - Vom 23. Juli 2024
 

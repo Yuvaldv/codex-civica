@@ -64,8 +64,8 @@ generated_by: "pipeline/germany/saxony.py"
   - **b)** Schulfesten und ähnlichen Anlässen,
   - **c)** Wettbewerben und Schulprojekten,
   - **d)** der zentral organisierten Beschaffung von persönlichen Ausstattungsgegenständen nach § 31 Absatz 1 Satz 2 des [Sächsischen Schulgesetzes](https://www.revosax.sachsen.de/vorschrift/4192#p31),
-  - **e)** zweckgebundenen Spenden an die Schule. Es wird auf die [VwV Sponsoring und Erhebungen an Schulen](./sn-10406-vwv-sponsoring-und-erhebungen-an-schulen.md) vom 8. Juli 2024 (MBl. SMK S. 74), zuletzt enthalten in der Verwaltungsvorschrift vom 9. Dezember 2025 (SächsABl. SDr. S. S 255), in der jeweils geltenden Fassung, verwiesen.
-  - **f)** Erstattungen gemäß [VwV Schulbudget](https://www.revosax.sachsen.de/vorschrift/21305) vom 23. Juli 2025 (MBl. SMK S. 140), zuletzt enthalten in der Verwaltungsvorschrift vom 9. Dezember 2025 (SächsABl. SDr. S. S 255), in der jeweils geltenden Fassung.
+  - **e)** zweckgebundenen Spenden an die Schule. Es wird auf die [VwV Sponsoring und Erhebungen an Schulen](./sn-20941-vwv-sponsoring-und-erhebungen-an-schulen.md) vom 8. Juli 2024 (MBl. SMK S. 74), zuletzt enthalten in der Verwaltungsvorschrift vom 9. Dezember 2025 (SächsABl. SDr. S. S 255), in der jeweils geltenden Fassung, verwiesen.
+  - **f)** Erstattungen gemäß [VwV Schulbudget](./sn-21305-vwv-schulbudget.md) vom 23. Juli 2025 (MBl. SMK S. 140), zuletzt enthalten in der Verwaltungsvorschrift vom 9. Dezember 2025 (SächsABl. SDr. S. S 255), in der jeweils geltenden Fassung.
 
 - **3.** Die Anschaffung von sächlichen Ausstattungsgegenständen im Sinne des § 23 Absatz 2 des [Sächsischen Schulgesetzes](https://www.revosax.sachsen.de/vorschrift/4192#p23), die Folgekosten verursachen können, kann nur im Einvernehmen mit dem Schulträger erfolgen.
 

@@ -14,7 +14,7 @@ generated_by: "pipeline/germany/saxony.py"
 ---
 # Staatsvertrag zwischen dem Freistaat Bayern und dem Freistaat Sachsen über Zweckverbände und Zweckvereinbarungen
 
-## [Zustimmungsgesetz](https://www.revosax.sachsen.de/Text.link?stid=1643)
+## [Zustimmungsgesetz](../../state-guidelines/germany/sn-1643-aend-alarmierungsrichtlinie.md)
 
 ## Staatsvertrag zwischen dem Freistaat Bayern und dem Freistaat Sachsen über Zweckverbände und Zweckvereinbarungen
 

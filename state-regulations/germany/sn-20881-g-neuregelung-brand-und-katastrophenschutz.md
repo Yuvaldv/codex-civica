@@ -1,0 +1,500 @@
+---
+title: "Verordnung des Sächsischen Staatsministeriums des Innern zur Neuregelung von Unterstützungsleistungen im Brand- und Katastrophenschutz im Freistaat Sachsen"
+state: "Sachsen"
+kind: "Rechtsverordnung"
+publication_date: "2024-06-19"
+this_version_from: "2024-06-29"
+status: "Verordnung des Sächsischen Staatsministeriums des Innern zur Neuregelung von Unterstützungsleistungen im Brand- und Katastrophenschutz im Freistaat Sachsen vom 19. Juni 2024 (SächsGVBl. S. 532)"
+classification: "28"
+text_version: "consolidated"
+annex_files: 1
+pictures_missing: 56
+source_name: "REVOSax (Sächsische Staatskanzlei)"
+source_url: "https://www.revosax.sachsen.de/vorschrift/20881-G-Neuregelung-Brand-und-Katastrophenschutz"
+source_retrieved_at: "2026-12-31"
+generated_by: "pipeline/germany/saxony.py"
+---
+# Verordnung des Sächsischen Staatsministeriums des Innern zur Neuregelung von Unterstützungsleistungen im Brand- und Katastrophenschutz im Freistaat Sachsen
+
+## Verordnung des Sächsischen Staatsministeriums des Innern zur Neuregelung von Unterstützungsleistungen im Brand- und Katastrophenschutz im Freistaat Sachsen
+
+- Vom 19. Juni 2024
+
+- Auf Grund
+  - **–** des § 8 Absatz 5 Nummer 2, des § 62 Absatz 2 Satz 3, des § 63 Absatz 1 Satz 4, des § 69 Absatz 8 und des § 69a Absatz 4 des Sächsischen Gesetzes über den Brandschutz, Rettungsdienst und Katastrophenschutz in der Fassung der Bekanntmachung vom 4. März 2024 (SächsGVBl. S. 289),
+  - **–** des § 16 Absatz 4 Nummer 1 des Sächsischen Gesetzes über den Brandschutz, Rettungsdienst und Katastrophenschutz in der Fassung der Bekanntmachung vom 4. März 2024 (SächsGVBl. S. 289), im Einvernehmen mit dem Sächsischen Staatsministerium der Finanzen,
+  - **–** des § 69a Absatz 3 des Sächsischen Gesetzes über den Brandschutz, Rettungsdienst und Katastrophenschutz in der Fassung der Bekanntmachung vom 4. März 2024 (SächsGVBl. S. 289), nach Anhörung der kommunalen Landesverbände und im Einvernehmen mit dem Sächsischen Staatsministerium der Finanzen,
+  - **–** des § 70 Absatz 1 des Sächsischen Gesetzes über den Brandschutz, Rettungsdienst und Katastrophenschutz in der Fassung der Bekanntmachung vom 4. März 2024 (SächsGVBl. S. 289), nach Anhörung der kommunalen Landesverbände und im Einvernehmen mit dem Sächsischen Staatsministerium der Finanzen,
+
+- verordnet das Staatsministerium des Innern:
+
+### Artikel 1 Änderung der Sächsischen Feuerwehrverordnung
+
+- Die [Sächsische Feuerwehrverordnung](./sn-2215-saechsische-feuerwehrverordnung.md) vom 21. Oktober 2005 (SächsGVBl. S. 291), die zuletzt durch Artikel 2 der Verordnung vom 14. Mai 2020 (SächsGVBl. S. 218) geändert worden ist, wird wie folgt geändert:
+  - **1.** Die Inhaltsübersicht wird wie folgt geändert:
+    - **a)** Die Angabe zu § 13 wird wie folgt gefasst:
+      - **„§ 13** Höchstsätze für Aufwandsentschädigungen für ehrenamtlich tätige Mitglieder der Freiwilligen Feuerwehren“.
+    - **b)** Nach der Angabe zu § 18 wird folgende Angabe zu § 18a eingefügt:
+  - **„§ 18a** Zuweisungen an kreisangehörige Städte und Gemeinden“.
+  - **c)** Die Angaben zu § 20 und § 21 werden wie folgt gefasst:
+    - **„§ 20** Stundensätze für Feuerwehrfahrzeuge
+    - **§ 21** Feuerwehrstatistik“.
+  - **2.** § 1 Absatz 1 wird wie folgt gefasst:
+    - „(1) Die Planung der Ausrüstung als Teil des Brandschutzbedarfsplans hat insbesondere zu berücksichtigen:
+    - **1.** die Einwohnerzahl und die Fläche der Gemeinde,
+    - **2.** die Art und die Nutzung der Gebäude,
+    - **3.** die Art der Betriebe und Anlagen mit erhöhtem Brandrisiko,
+    - **4.** die Schwerpunkte für die technische Hilfeleistung, auch unter Berücksichtigung von möglichen Einsätzen mit gefährlichen Stoffen und Gütern,
+    - **5.** die geographische Lage und Besonderheiten der Gemeinde,
+    - **6.** die Löschwasserversorgung,
+    - **7.** die Alarmierung der Feuerwehr sowie
+    - **8.** die Erreichbarkeit von Einsatzorten.“
+  - **3.** § 3 Absatz 2 wird wie folgt geändert:
+    - **a)** Satz 2 wird wie folgt geändert:
+      - **aa)** In Nummer 1 werden nach dem Wort „Truppmann“ die Wörter „und zur Truppfrau“ eingefügt.
+      - **bb)** Nummer 2 wird wie folgt gefasst:
+        - **„2.** Ausbildung zum Truppführer, zur Truppführerin, zum Atemschutzgeräteträger, zur Atemschutzgeräteträgerin, zum Maschinisten und zur Maschinistin für Löschfahrzeuge, zum Sprechfunker, zur Sprechfunkerin, zum Motorkettensägenführer, zur Motorkettensägenführerin, zum Sicherheitsbeauftragten sowie zur Sicherheitsbeauftragten,“.
+    - **b)** Die Sätze 3 und 4 werden wie folgt gefasst:
+      - „Die Ausbildung wird von Ausbildenden der Feuerwehren durchgeführt. Als Ausbildende für die Feuerwehren dürfen nur Personen eingesetzt werden, welche über die Laufbahnbefähigung für die zweite Einstiegsebene der Laufbahngruppe 1 oder für die Laufbahngruppe 2 der Fachrichtung Feuerwehr verfügen oder einen Lehrgang für Ausbildende an der Landesfeuerwehr- und Katastrophenschutzschule oder einer vergleichbaren Aus- und Fortbildungseinrichtung erfolgreich absolviert haben“.
+  - **4.** § 5 Absatz 1 Satz 2 wird wie folgt gefasst:
+    - „Hauptamtliche Kreisbrandmeister und Kreisbrandmeisterinnen sowie hauptamtliche Angehörige der Freiwilligen Feuerwehr führen die Dienstgrade und Dienstgradabzeichen der Berufsfeuerwehr.“
+  - **5.** § 6 Absatz 2 und 3 wird wie folgt gefasst:
+    - „(2) Der nächsthöhere Dienstgrad wird den Angehörigen der Freiwilligen Feuerwehr von dem Bürgermeister oder der Bürgermeisterin verliehen. Die Gemeindewehrleitung kann dem Bürgermeister oder der Bürgermeisterin Angehörige der Freiwilligen Feuerwehr vorschlagen, die die Voraussetzungen für den nächsthöheren Dienstgrad erfüllen.
+    - **(3)** Wechseln Angehörige der Freiwilligen Feuerwehr in eine andere Freiwillige Feuerwehr, bleibt ihnen der erreichte Dienstgrad erhalten.“
+  - **6.** In § 7 Absatz 3 Satz 1 werden nach dem Wort „Kreisbrandmeister“ die Wörter „und Kreisbrandmeisterinnen“ eingefügt.
+  - **7.** In § 11 Absatz 3 Satz 1 werden nach den Wörtern „ein Leiter“ die Wörter „oder eine Leiterin“ und nach den Wörtern „ein Stellvertreter“ die Wörter „oder eine Stellvertreterin“ eingefügt.
+  - **8.** § 13 wird wie folgt gefasst:
+    - „§ 13<br/>Höchstsätze für Aufwandsentschädigungen für ehrenamtlich tätige Mitglieder der Freiwilligen Feuerwehren
+    - **(1)** Für die Aufwandsentschädigung von ehrenamtlich tätigen Mitgliedern der Freiwilligen Feuerwehren gelten monatlich folgende Höchstsätze:
+    - **1.** 220 Euro für die Gemeindewehrleitung und 25 Euro als Zuschlag in Gemeinden mit mehr als 20 000 Einwohnern und Einwohnerinnen je angefangenen 10 000 Einwohnern und Einwohnerinnen,
+    - **2.** 386 Euro für die Stellvertretung des Kreisbrandmeisters oder der Kreisbrandmeisterin,
+    - **3.** 151 Euro für Ortswehrleiter oder Ortswehrleiterinnen.
+      - **(2)** Stellvertreter oder Stellvertreterinnen der Gemeinde- und Ortswehrleitung erhalten eine Aufwandsentschädigung entsprechend dem Umfang ihrer Tätigkeit. Sie darf die an die Gemeinde- und Ortswehrleitung zu zahlende Aufwandsentschädigung nicht übersteigen. Nimmt der Stellvertreter oder die Stellvertreterin die Aufgaben im vollen Umfang wahr, erhält er oder sie ab dem dritten Tag der Vertretung für die Zeit der Vertretung eine Aufwandsentschädigung in gleicher Höhe wie die Gemeinde- und die Ortswehrleitung. Dabei ist die Aufwandsentschädigung nach Satz 1 anzurechnen.
+      - **(3)** Andere als die in den Absätzen 1 und 2 genannten ehrenamtlichen Angehörigen der Freiwilligen Feuerwehr, die regelmäßig über das übliche Maß hinaus tätig sind, können eine Aufwandsentschädigung von monatlich höchstens 126 Euro erhalten.
+      - **(4)** Die Aufwandsentschädigung für die ehrenamtlich tätigen Ausbildenden der Feuerwehren beträgt höchstens 19 Euro je geleistete Ausbildungsstunde. Die Aufwandsentschädigung für Helfer oder Helferinnen der Ausbildenden beträgt höchstens 9,50 Euro je geleistete Ausbildungsstunde, die sie gemeinsam mit den Ausbildenden abhalten.“
+  - **9.** In § 14 Absatz 1 Satz 1 wird die Angabe „24 EUR“ durch die Angabe „42 Euro“ ersetzt, und nach dem Wort „Arbeitnehmer“ werden die Wörter „oder Arbeitnehmerinnen“ eingefügt.
+  - **10.** § 15 wird wie folgt gefasst:
+    - „§ 15<br/>Fachliche Voraussetzungen für die Durchführung der Brandverhütungsschau
+    - **(1)** Die Brandverhütungsschauen dürfen von Angehörigen der Feuerwehr durchgeführt werden, die
+    - **1.** über die Befähigung für die erste oder zweite Einstiegsebene der Laufbahngruppe 2 der Fachrichtung Feuerwehr verfügen oder
+    - **2.** mindestens über die Befähigung für die erste Einstiegsebene der Laufbahngruppe 2 der Fachrichtung Naturwissenschaft und Technik mit dem fachlichen Schwerpunkt technischer Verwaltungsdienst in dem Aufgabenbereich Hochbau und Städtebau oder eine vergleichbare Ausbildung verfügen und an der Landesfeuerwehr- und Katastrophenschutzschule oder einer vergleichbaren Ausbildungsstätte die Ausbildung zum Zugführer oder zur Zugführerin bei der Feuerwehr erfolgreich absolviert haben.
+      - **(2)** Darüber hinaus dürfen Brandverhütungsschauen auch von Angehörigen der Feuerwehr durchgeführt werden, die an der Landesfeuerwehr- und Katastrophenschutzschule oder einer vergleichbaren Ausbildungsstätte einen Lehrgang zur Durchführung von Brandverhütungsschauen erfolgreich absolviert haben und
+    - **1.** über die Befähigung für die zweite Einstiegsebene der Laufbahngruppe 1 der Fachrichtung Feuerwehr und den Gruppenführerlehrgang verfügen oder
+    - **2.** den sechsmonatigen Grundausbildungslehrgang und den Abschlusslehrgang sowie das Praktikum in Form des Gruppenführerlehrgangs für die zweite Einstiegsebene der Laufbahngruppe 1 der Fachrichtung Feuerwehr an der Landesfeuerwehr- und Katastrophenschutzschule oder eine vergleichbare Ausbildung und ein sechswöchiges Praktikum mit dem Schwerpunkt Vorbeugender Brandschutz in einer Berufsfeuerwehr erfolgreich absolviert haben.“
+  - **11.** Nach § 18 wird folgender § 18a eingefügt:
+    - „§ 18a<br/>Zuweisungen an kreisangehörige Städte und Gemeinden
+    - **(1)** Zuweisungen nach § 69a Absatz 1 des Sächsischen Gesetzes über den Brandschutz, Rettungsdienst und Katastrophenschutz werden gewährt, soweit die Einsatzkosten 10 Euro je Einwohner, Einwohnerin und Großschadensereignis überschreiten. Die Zuweisungen werden zur Hälfte nach § 22a Nummer 2 des Sächsischen Finanzausgleichsgesetzes gewährt, die andere Hälfte dieser Kosten erstattet der Freistaat Sachsen. Soweit Kosten entstehen, die den Betrag von 40 Euro je Einwohner, Einwohnerin und Großschadensereignis übersteigen, kann der Freistaat Sachsen diese abweichend von Satz 2 erstatten. Maßgebliche Einwohnerzahl im Sinne
+    - **1.** des Satzes 1 ist die Einwohnerzahl der kreisangehörigen Stadt oder Gemeinde,
+    - **2.** des Satzes 3 ist die Einwohnerzahl des Landkreises, in dem die betroffene kreisangehörige Stadt oder Gemeinde liegt,
+      - zum 31. Dezember des dem Großschadensereignis vorangegangenen Jahres.
+      - **(2)** Zuweisungen nach § 69a Absatz 2 des Sächsisches Gesetzes über den Brandschutz, Rettungsdienst und Katastrophenschutz werden gewährt, soweit die Kosten des Einsatzes 10 Euro je Einwohner, Einwohnerin und Einsatzfall überschreiten. Es sind folgende Nachweise zu erbringen:
+    - **1.** die Bestätigung der Rechtsaufsichtsbehörde, dass eine kritische oder instabile Haushaltslage im Sinne des Frühwarnsystems des Staatsministeriums des Innern für kommunale Haushalte besteht oder durch die der kreisangehörigen Stadt oder Gemeinde verbleibenden Einsatzkosten entsteht,
+    - **2.** die Bestätigung der kreisangehörigen Stadt oder Gemeinde über die Zuordnung des Einsatzes mindestens für die Dauer von acht Stunden zu der Führungsstufe C<sup>1</sup>,
+    - **3.** die Bestätigung der kreisangehörigen Stadt oder Gemeinde über die fachliche Erforderlichkeit des Einsatzes der taktischen Einheiten,
+    - **4.** Einsatzberichte der beteiligten Gemeindefeuerwehren,
+    - **5.** Rechnungen, auch von einbezogenen Dritten, zum Nachweis der Einsatzkosten,
+    - **6.** Dokumente, insbesondere Bescheide, aus denen sich ergibt, dass durch das Kostenerstattungsverfahren kein vollständiger Kostenersatz erlangt wurde und mit hinreichender Wahrscheinlichkeit nicht mehr erlangt werden kann, sowie
+    - **7.** die Bestätigung, dass einsatzbedingte Schäden an Feuerwehrtechnik nicht durch die Vollkaskoversicherung nach den Grundsätzen des kommunalen Schadensausgleichs abgedeckt werden können.
+      - Die Bewilligungsbehörde kann auf die Nachweise zu Satz 2 Nummer 2 und 3 verzichten, wenn eine Führungsunterstützung oder Übernahme der Einsatzleitung nach § 49 Absatz 7 Satz 2 des Sächsischen Gesetzes über den Brandschutz, Rettungsdienst und Katastrophenschutz erfolgt ist. Die Zuweisungen werden zur Hälfte nach § 22a Nummer 2 des Sächsischen Finanzausgleichsgesetzes gewährt, die andere Hälfte dieser Kosten erstattet der Freistaat Sachsen. Maßgebliche Einwohnerzahl im Sinne von Satz 1 ist die Einwohnerzahl der kreisangehörigen Stadt oder Gemeinde zum 31. Dezember des dem Einsatzfall vorangegangenen Jahres.“
+  - **12.** § 19 wird wie folgt geändert:
+    - **a)** Im Satzteil vor Nummer 1 wird das Wort „Zuwendungen“ durch das Wort „Zuweisungen“ ersetzt.
+    - **b)** Folgender Satz wird angefügt:
+      - „Abweichend davon entscheidet über die Gewährung von Zuweisungen nach § 18a die obere Brandschutz-, Rettungsdienst- und Katastrophenschutzbehörde.“
+  - **13.** Die §§ 20 und 21 werden wie folgt gefasst:
+    - „§ 20<br/>Stundensätze für Feuerwehrfahrzeuge
+    - **(1)** Der Erhebung des Kostenersatzes für genormte und nach der Richtlinie Feuerwehrförderung vom 7. März 2012 (SächsABl. S. 358), die zuletzt durch die Richtlinie vom 14. Juni 2023 (SächsABl. S. 733) geändert worden ist, zuletzt enthalten in der Verwaltungsvorschrift vom 24. November 2023 (SächsABl. SDr. S. S 243), mit Festbetrag oder Anteilsfinanzierung durch den Freistaat Sachsen förderfähige Feuerwehrfahrzeuge sind die in der Anlage 5 genannten Stundensätze zugrunde zu legen.
+    - **(2)** Anlage 5 gilt auch für Feuerwehrfahrzeuge, die hinsichtlich ihres taktischen Einsatzwertes, ihrer zulässigen Gesamtmasse und ihrer technischen Beladung gleichwertig mit den dort genannten sind.
+    - **(3)** Für offene Kostenfestsetzungsverfahren für Einsätze im Zeitraum vom 20. Januar 2024 bis zum 28. Juni 2024 sind die Stundensätze für Feuerwehrfahrzeuge nach Maßgabe der Anlage 5 anzuwenden.
+    - § 21<br/>Feuerwehrstatistik
+    - **(1)** Die örtlichen Brandschutzbehörden erfassen für die Einsatzberichte für Brand- und Hilfeleistungseinsätze folgende statistische Angaben:
+    - **1.** die Identitätsnummer der Feuerwehr,
+    - **2.** die Angaben zum Einsatz,
+    - **3.** die ausgerückten Fahrzeuge,
+    - **4.** die Namen, Vornamen und Funktionen der eingesetzten Einsatzkräfte sowie
+    - **5.** die Lage und die Maßnahmen.
+      - **(2)** Die örtlichen Brandschutzbehörden erfassen für die Jahresstatistik folgende statistische Angaben:
+    - **1.** die Organisation und die Aufgaben der jeweiligen Feuerwehr,
+    - **2.** die Zahl der Mitglieder der jeweiligen Feuerwehr,
+    - **3.** der Ausbildungsstand der aktiven Mitglieder nach der Feuerwehr-Dienstvorschrift 2<sup>2</sup>,
+    - **4.** die Zahl der Ausbilder der Feuerwehr in der jeweiligen Fachrichtung sowie
+    - **5.** den Technikbestand, aufgeschlüsselt nach den Fahrzeugtypen und Stationierungsort.
+      - **(3)** Die untere Brandschutz-, Rettungsdienst- und Katastrophenschutzbehörde erfasst für die Jahresstatistik folgende statistische Angaben:
+    - **1.** die Zahl der Ausbilder der Feuerwehr in der jeweiligen Fachrichtung sowie
+    - **2.** den Technikbestand, aufgeschlüsselt nach Fahrzeugtypen und Stationierungsort.
+      - **(4)** Die Daten für die Jahresstatistik sind bis zum 31. Januar des Folgejahres unter der Internetadresse www.statistik.sachsen.de/feuerwehrstatistik zu erfassen. Der Berichtszeitraum für die Jahresstatistik ist das jeweils vorangehende Kalenderjahr.“
+  - **14.** Die Anlagen 1 bis 3 erhalten die aus dem Anhang ersichtliche Fassung.
+  - **15.** Anlage 5 aus dem Anhang wird angefügt.
+
+### Artikel 2 Änderung der Sächsischen Katastrophenschutzverordnung
+
+- Die [Sächsische Katastrophenschutzverordnung](./sn-1315-saechsische-katastrophenschutzverordnung.md) vom 19. Dezember 2005 (SächsGVBl. S. 324), die zuletzt durch Artikel 1 der Verordnung vom 19. April 2013 (SächsGVBl. S. 239) geändert worden ist, wird wie folgt geändert:
+  - **1.** In § 2 Absatz 3 werden nach dem Wort „Leiter“ die Wörter „oder die Leiterin“ eingefügt.
+  - **2.** § 10 wird wie folgt geändert:
+    - **a)** In Absatz 2 Nummer 1 werden nach dem Wort „Leiter“ die Wörter „oder der Leiterin“ eingefügt.
+    - **b)** In Absatz 3 Satz 1 werden nach dem Wort „Leiter“ die Wörter „oder von der Leiterin“ eingefügt.
+  - **3.** § 12 wird wie folgt gefasst:
+    - „§ 12<br/>Verdienstausfall bei ehrenamtlichen Helfern und Helferinnen im Katastrophenschutz
+    - **(1)** Der Erstattungsanspruch nach § 62 Absatz 2 des Sächsischen Gesetzes über den Brandschutz, Rettungsdienst und Katastrophenschutz für ehrenamtliche Helfer und Helferinnen im Katastrophenschutz, die nicht Arbeitnehmer oder Arbeitnehmerin sind, beträgt pro Stunde höchstens 42 Euro.
+    - **(2)** Die Höhe des Verdienstausfalles ist glaubhaft zu machen.“
+  - **4.** § 13 wird wie folgt gefasst:
+    - „§ 13<br/>Kostenerstattung an Landkreise und Kreisfreie Städte
+    - Zuweisungen nach § 70 Absatz 1 des Sächsischen Gesetzes über den Brandschutz, Rettungsdienst und Katastrophenschutz werden gewährt, soweit die Einsatzkosten 10 Euro je Einwohner, Einwohnerin und Katastrophenfall überschreiten. Die Zuweisungen werden zur Hälfte nach § 22a Nummer 2 des Sächsischen Finanzausgleichsgesetzes gewährt, die andere Hälfte dieser Kosten erstattet der Freistaat Sachsen. Soweit Kosten entstehen, die den Betrag von 40 Euro je Einwohner, Einwohnerin und Katastrophenfall übersteigen, kann der Freistaat Sachsen diese Kosten abweichend von Satz 2 erstatten. Maßgeblich ist die Einwohnerzahl des Landkreises oder der Kreisfreien Stadt zum 31. Dezember des dem Katastrophenfall vorangegangenen Jahres.“
+  - **5.** In Anlage 1 wird der Abschnitt „Erläuterungen“ wie folgt gefasst:
+    - „Erläuterungen:
+    - **1)** Mannschaftsstärke in Zahlen für: <br/>Zugführer oder Zugführerin/Gruppenführer oder Gruppenführerin/Mannschaft/Gesamtstärke (Doppelbesetzung)
+    - **2)** Träger = Fahrzeug, wird vom Träger der Einheit bereitgestellt. <br/>Sachsen = Fahrzeug wird durch den Freistaat Sachsen bereitgestellt.<br/>Bund = Fahrzeug wird durch den Bund bereitgestellt.
+    - **3)** ZFÜ = Zugführer oder Zugführerin<br/>GrFÜ = Gruppenführer oder Gruppenführerin<br/>TrM/TrF = Truppmann oder Truppfrau“.
+  - **6.** In Anlage 2 wird der Abschnitt „Erläuterungen“ wie folgt gefasst:
+    - „Erläuterungen
+    - **1)** Mannschaftsstärke in Zahlen für: <br/>Zugführer oder Zugführerin/Gruppenführer oder Gruppenführerin/Mannschaft/Gesamtstärke (Doppelbesetzung)
+    - **2)** Träger = Fahrzeug, wird vom Träger der Einheit bereitgestellt.<br/>Sachsen = Fahrzeug wird durch den Freistaat Sachsen bereitgestellt.<br/>Bund = Fahrzeug wird durch den Bund bereitgestellt.
+    - **3)** ZFÜ = Zugführer oder Zugführerin<br/>GrFÜ = Gruppenführer oder Gruppenführerin<br/>TrM/TrF = Truppmann oder Truppfrau“.
+  - **7.** In Anlage 3 wird der Abschnitt „Erläuterungen“ wie folgt gefasst:
+    - „Erläuterungen
+    - **1)** Mannschaftsstärke in Zahlen für:<br/>Verbandsführer oder Verbandsführerin/Zugführer oder Zugführerin/Gruppenführer oder Gruppenführerin/Mannschaft/Gesamtstärke (Doppelbesetzung)
+    - **2)** Träger = Fahrzeug, wird vom Träger der Einheit bereitgestellt.<br/>Sachsen = Fahrzeug wird durch den Freistaat Sachsen bereitgestellt.<br/>Bund = Fahrzeug wird durch den Bund bereitgestellt.
+    - **3)** VFü = Verbandsführer oder Verbandsführerin<br/>NA/NÄ = Notarzt oder Notärztin<br/>ZFÜ = Zugführer oder Zugführerin<br/>GrFÜ = Gruppenführer oder Gruppenführerin<br/>RS = Rettungssanitäter oder Rettungssanitäterin“.
+  - **8.** In Anlage 4 wird der Abschnitt „Erläuterungen“ wie folgt gefasst:
+    - „Erläuterungen
+    - **1)** Mannschaftsstärke in Zahlen für:<br/>Zugführer oder Zugführerin/Gruppenführer oder Gruppenführerin/Mannschaft/Gesamtstärke (Doppelbesetzung)
+    - **2)** Träger = Fahrzeug, wird vom Träger der Einheit bereitgestellt.<br/>Sachsen = Fahrzeug wird durch den Freistaat Sachsen bereitgestellt.<br/>Bund = Fahrzeug wird durch den Bund bereitgestellt.
+    - **3)** ZFÜ = Zugführer oder Zugführerin<br/>GrFÜ = Gruppenführer oder Gruppenführerin
+    - **4)** Rettungsschwimmer oder Rettungsschwimmerin, davon ein Bootsführer oder eine Bootsführerin
+    - **5)** Rettungstaucher oder Rettungstaucherin, davon ein Bootsführer oder eine Bootsführerin“.
+  - **9.** In Anlage 5 wird der Abschnitt „Erläuterungen“ wie folgt gefasst:
+    - „Erläuterungen
+    - **1)** Mannschaftsstärke in Zahlen für: <br/>Zugführer oder Zugführerin/Gruppenführer oder Gruppenführerin/Mannschaft/Gesamtstärke (Doppelbesetzung)
+    - **2)** Träger = Fahrzeug, wird vom Träger der Einheit bereitgestellt.<br/>Sachsen = Fahrzeug wird durch den Freistaat Sachsen bereitgestellt.<br/>Bund = Fahrzeug wird durch den Bund bereitgestellt.
+    - **3)** ZFÜ = Zugführer oder Zugführerin<br/>GrFÜ = Gruppenführer oder Gruppenführerin“.
+  - **10.** In Anlage 6 wird der Abschnitt „Erläuterungen“ wie folgt gefasst:
+    - „Erläuterungen
+    - **1)** Mannschaftsstärke in Zahlen für:<br/>Zugführer oder Zugführerin/Gruppenführer oder Gruppenführerin/Mannschaft/Gesamtstärke (Doppelbesetzung)
+    - **2)** Träger = Fahrzeug, wird vom Träger der Einheit bereitgestellt.<br/>Sachsen = Fahrzeug wird durch den Freistaat Sachsen bereitgestellt.<br/>Bund = Fahrzeug wird durch den Bund bereitgestellt.
+    - **3)** ZFÜ = Zugführer oder Zugführerin<br/>GrFÜ = Gruppenführer oder Gruppenführerin<br/>Rettungshundeteam = Team, bestehend aus Hundeführer oder Hundeführerin und Hund“.
+  - **11.** In Anlage 7 wird der Abschnitt „Erläuterungen“ wie folgt gefasst:
+    - „Erläuterungen
+    - **1)** Mannschaftsstärke in Zahlen für:<br/>Verbandsführer oder Verbandsführerin/Zugführer oder Zugführerin/Gruppenführer oder Gruppenführerin/Mannschaft/Gesamtstärke (Doppelbesetzung)
+    - **2)** Träger = Fahrzeug, wird vom Träger der Einheit bereitgestellt.<br/>Sachsen = Fahrzeug wird durch den Freistaat Sachsen bereitgestellt.<br/>Bund = Fahrzeug wird durch den Bund bereitgestellt.
+    - **3)** VFü = Verbandsführer oder Verbandsführerin<br/>GrFÜ = Gruppenführer oder Gruppenführerin<br/>TrM/TrF = Truppmann oder Truppfrau“.
+  - **12.** In Anlage 8 wird der Abschnitt „Erläuterungen“ wie folgt gefasst:
+    - „Erläuterungen
+    - **1)** Mannschaftsstärke in Zahlen für:<br/>Verbandsführer oder Verbandsführerin/Zugführer oder Zugführerin/Gruppenführer oder Gruppenführerin/Mannschaft/Gesamtstärke (Doppelbesetzung)
+    - **2)** Träger = Fahrzeug, wird vom Träger der Einheit bereitgestellt. <br/>Sachsen = Fahrzeug wird durch den Freistaat Sachsen bereitgestellt. <br/>Bund = Fahrzeug wird durch den Bund bereitgestellt.
+    - **3)** VFü = Verbandsführer oder Verbandsführerin<br/>GrFÜ = Gruppenführer oder Gruppenführerin“.
+  - **13.** In Anlage 9 wird der Abschnitt „Erläuterungen“ wie folgt gefasst:
+    - „Erläuterungen
+    - **1)** Mannschaftsstärke in Zahlen für:<br/>Zugführer oder Zugführerin/Gruppenführer oder Gruppenführerin/Mannschaft/Gesamtstärke (Doppelbesetzung)
+    - **2)** Träger = Fahrzeug, wird vom Träger der Einheit bereitgestellt.<br/>Sachsen = Fahrzeug wird durch den Freistaat Sachsen bereitgestellt.<br/>Bund = Fahrzeug wird durch den Bund bereitgestellt.
+    - **3)** ZFÜ = Zugführer oder Zugführerin<br/>GrFÜ = Gruppenführer oder Gruppenführerin<br/>TrM/TrF = Truppmann oder Truppfrau“.
+  - **14.** In Anlage 10 wird der Abschnitt „Erläuterungen“ wie folgt gefasst:
+    - „Erläuterungen
+    - **1)** Mannschaftsstärke in Zahlen für:<br/>Zugführer oder Zugführerin/Gruppenführer oder Gruppenführerin/Mannschaft/Gesamtstärke (Doppelbesetzung)
+    - **2)** Träger = Fahrzeug, wird vom Träger der Einheit bereitgestellt.<br/>Sachsen = Fahrzeug wird durch den Freistaat Sachsen bereitgestellt.<br/>Bund = Fahrzeug wird durch den Bund bereitgestellt.
+    - **3)** NA/NÄ = Notarzt oder Notärztin<br/>GrFÜ = Gruppenführer oder Gruppenführerin<br/>RS = Rettungssanitäter oder Rettungssanitäterin“.
+
+### Artikel 3 Inkrafttreten
+
+- Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
+- Dresden, den 19. Juni 2024
+- Der Staatsminister des Innern<br/>Armin Schuster
+
+## Anhang zu Artikel 1 Nummer 14
+
+### Anlage 1 (zu § 5 Absatz 1 Satz 1)
+
+### Dienstgrade und Dienstabzeichen
+
+- **1.** Freiwillige Feuerwehr und Pflichtfeuerwehr
+  - Angehörige der Freiwilligen Feuerwehren und der Pflichtfeuerwehren führen die nachfolgenden Dienstgrade. Die Dienstgradabzeichen werden als Schulterstücke auf der Jacke und dem Sommerdiensthemd getragen. Sie können auch gleichartig gestickt oder gewebt als Aufschiebeschlaufen, konisch geschnitten, passend zu den Schulterklappen, auf dem Sommerdiensthemd, der Strickjacke und dem Pullover getragen werden. Die bildliche Darstellung ist aus den Abbildungen 1 bis 12 ersichtlich. Die Farbe Bordeauxviolett der Dienstgradabzeichen ähnelt RAL 4004. RAL-Farbvorlagen können vom RAL Deutsches Institut für Gütesicherung und Kennzeichnung e. V. in Sankt Augustin bezogen werden.
+  - **a)** Beschreibung
+    - Beschreibung
+
+    <table><thead><tr><th>Buchstabe</th><th>Doppelbuchstabe</th><th>Dienstgrad</th><th>Beschreibung der Dienstgradabzeichen</th></tr></thead><tbody><tr><td colSpan="3">Dienstgrad</td><td>Beschreibung der Dienstgradabzeichen</td></tr><tr><td>a)</td><td colSpan="2">Mannschaften</td><td></td></tr><tr><td></td><td>aa)</td><td>Feuerwehrmann-Anwärter (FMA)<br/>Feuerwehrfrau-Anwärterin (FFA)</td><td>fünf nebeneinander liegende bordeauxviolette je 8 mm breite Plattschnüre auf gleichfarbiger Unterlage, Länge 108 mm, Breite 40 mm, halbrund abschließend</td></tr><tr><td></td><td>bb)</td><td>Feuerwehrmann (FM)/<br/>Feuerwehrfrau (FF)</td><td>wie FMA/FFA, mit zwei je 8 mm breiten aufschiebbaren Querbalken als Plattschnur silberfarbenes Gespinst mit bordeauxvioletten Seidenfäden fischgrätenartig durchsetzt</td></tr><tr><td></td><td>cc)</td><td>Oberfeuerwehrmann (OFM)/<br/>Oberfeuerwehrfrau (OFF)</td><td>fünf nebeneinander liegende je 8 mm breite Plattschnüre, die äußeren aus silberfarbenem Gespinst mit roten Seidenfäden fischgrätenartig durchsetzt, an der flachen Seite mit einem gleichfarbigen Querbalken verbunden, die inneren Plattschnüre bordeauxviolett, auf bordeauxvioletter Unterlage, Länge 108 mm, Breite 40 mm, halbrund abschließend</td></tr><tr><td></td><td>dd)</td><td>Hauptfeuerwehrmann (HFM)/<br/>Hauptfeuerwehrfrau (HFF)</td><td>wie OFM/OFF, mit einem silberfarbenen viereckigen Stern, Seitenlänge des Sternes 12 mm</td></tr><tr><td>b)</td><td colSpan="2">Unterführer/Unterführerinnen</td><td></td></tr><tr><td></td><td>aa)</td><td>Löschmeister/<br/>Löschmeisterin (LM)</td><td>wie OFM/OFF, mit zwei in Reihe angeordneten silberfarbenen Sternen</td></tr><tr><td></td><td>bb)</td><td>Hauptlöschmeister/<br/>Hauptlöschmeisterin (HLM)</td><td>wie OFM/OFF, mit drei in Reihe angeordneten silberfarbenen Sternen</td></tr><tr><td>c)</td><td colSpan="2">Führungskräfte</td><td></td></tr><tr><td></td><td>aa)</td><td>Brandmeister/<br/>Brandmeisterin (BM)</td><td>vier nebeneinander liegende je 8 mm breite Plattschnüre aus silberfarbenem Gespinst mit bordeauxvioletten Seidenfäden fischgrätenartig durchsetzt, auf bordeauxvioletter Unterlage mit einem goldfarbenen viereckigen Stern, Seitenlänge des Sternes 12 mm, Länge 105 mm, Breite 34 mm, halbrund abschließend</td></tr><tr><td></td><td>bb)</td><td>Oberbrandmeister/<br/>Oberbrandmeisterin (OBM)</td><td>wie BM, mit zwei in Reihe angeordneten goldfarbenen Sternen</td></tr><tr><td></td><td>cc)</td><td>Hauptbrandmeister/<br/>Hauptbrandmeisterin (HBM)</td><td>wie BM, mit drei in Reihe angeordneten goldfarbenen Sternen</td></tr><tr><td></td><td>dd)</td><td>Brandinspektor/<br/>Brandinspektorin (BI)</td><td>Geflecht von zwei nebeneinander liegenden je 6 mm breiten Plattschnüren aus silberfarbenem Gespinst mit bordeauxvioletten Seidenfäden, fischgrätenartig durchsetzt, auf bordeauxvioletter Unterlage, mit einem goldfarbenen Stern Seitenlänge des Sternes 15 mm, Unterlage: Länge 90 mm, Breite 40 mm, halbrund abschließend, an den Außenseiten dem Geflecht entsprechend eingekerbt, das Geflecht bildet 15 mm über der Unterlage hinausragend die Schlaufe zum Befestigen</td></tr><tr><td></td><td>ee)</td><td>Oberbrandinspektor/<br/>Oberbrandinspektorin (OBI)</td><td>wie BI, mit zwei in Reihe angeordneten goldfarbenen Sternen</td></tr><tr><td></td><td>ff)</td><td>Hauptbrandinspektor/<br/>Hauptbrandinspektorin (HBI)</td><td>wie BI, mit drei in Reihe angeordneten goldfarbenen Sternen</td></tr></tbody></table>
+
+  - **b)** Abbildungen
+    - Abbildungen
+
+    | Abbildungen | Abbildungen |
+    | --- | --- |
+    | Abbildung 1 (nur im Original) | Abbildung 7 (nur im Original) |
+    | Abb. 1 Feuerwehrmann-Anwärter/ <br/>Feuerwehrfrau-Anwärterin | Abb. 7 Brandmeister/ <br/>Brandmeisterin |
+    | Abbildung 2 (nur im Original) | Abbildung 8 (nur im Original) |
+    | Abb. 2 Feuerwehrmann/ <br/>Feuerwehrfrau | Abb. 8 Oberbrandmeister/ <br/>Oberbrandmeisterin |
+    | Abbildung 3 (nur im Original) | Abbildung 9 (nur im Original) |
+    | Abb. 3 Oberfeuerwehrmann/ <br/>Oberfeuerwehrfrau | Abb. 9 Hauptbrandmeister/ <br/>Hauptbrandmeisterin |
+    | Abbildung 4 (nur im Original) | Abbildung 10 (nur im Original) |
+    | Abb. 4 Hauptfeuerwehrmann/ <br/>Hauptfeuerwehrfrau | Abb. 10 Brandinspektor/ <br/>Brandinspektorin |
+    | Abbildung 5 (nur im Original) | Abbildung 11 (nur im Original) |
+    | Abb. 5 Löschmeister/ <br/>Löschmeisterin | Abb. 11 Oberbrandinspektor/ <br/>Oberbrandinspektorin |
+    | Abbildung 6 (nur im Original) | Abbildung 12 (nur im Original) |
+    | Abb. 6 Hauptlöschmeister/ <br/>Hauptlöschmeisterin | Abb. 12 Hauptbrandinspektor/ <br/>Hauptbrandinspektorin |
+
+- **2.** Berufsfeuerwehr, hauptamtliche Kreisbrandmeister, hauptamtliche Kreisbrandmeisterinnen und hauptamtliche Angehörige der Freiwilligen Feuerwehr
+  - Angehörige der Berufsfeuerwehr, hauptamtliche Kreisbrandmeister, hauptamtliche Kreisbrandmeisterinnen, hauptamtliche Angehörige der Freiwilligen Feuerwehr, Landesbeamte, Landesbeamtinnen sowie Bedienstete der Fachrichtung Feuerwehr bei der Landesfeuerwehr- und Katastrophenschutzschule führen die nachfolgenden Dienstgrade. Die Dienstgradabzeichen werden als Schulterklappe mit Druckknopf in Klappenfarbe, Ausführung und Bezeichnung gemäß den Abbildungen 13 bis 32 getragen. Die Schulterklappe besteht aus festkantigem Tuch mit stabilisierender Einlage, auf der die rot-, silber- und goldfarbenen Sterne sowie das goldfarbene Eichenlaub in gestickter oder gewebter Ausführung aufgebracht sind. Die Schulterklappen müssen mit der Jacke der Tuchuniform, dem Parka, den Hemden sowie dem Blouson, der Arbeitsjacke und der Wetterschutzjacke des Tagesdienstanzugs kompatibel sein. Die Dienstgrade werden mittels sechseckiger Sterne (20 mm Durchmesser) auf dunkelblauem Grund mit Litze für Anwärterinnen und Anwärter, für Aufstiegsbeamte und Aufstiegsbeamtinnen sowie ab Besoldungsstufe B zusätzlich mit Eichenlaub dargestellt. Für die Dienstgrade der zweiten Einstiegsebene der Laufbahngruppe 1 sind Sterne im Farbton rot, für Dienstgrade der ersten Einstiegsebene der Laufbahngruppe 2 silberfarbene und für die Dienstgrade der zweiten Einstiegsebene der Laufbahngruppe 2 goldfarbene Sterne zu verwenden. Die Farbe Rot der Dienstgradabzeichen ähnelt RAL 3019. Die Farbe Dunkelblau ähnelt RAL 5004. RAL-Farbvorlagen können vom RAL Deutsches Institut für Gütesicherung und Kennzeichnung e. V. bezogen werden.
+  - Abbildungen
+  - Abbildungen
+
+  | Abbildungen | Abbildungen | Abbildungen | Abbildungen |
+  | --- | --- | --- | --- |
+  | Abbildung 13 (nur im Original)<br/>Abb. 13 <br/>Brandmeister/<br/>Brandmeisterin (BM) | Abbildung 14 (nur im Original)<br/>Abb. 14<br/>Oberbrandmeister/<br/>Oberbrandmeisterin (OBM) | Abbildung 15 (nur im Original)<br/>Abb. 15<br/>Hauptbrandmeister/<br/>Hauptbrandmeisterin (HBM) | Abbildung 16 (nur im Original)<br/>Abb. 16<br/>Hauptbrandmeister/<br/>Hauptbrandmeisterin mit Zulage (HBMZ) |
+  | Abbildung 17 (nur im Original)<br/>Abb. 17 <br/>Brandinspektor/<br/>Brandinspektorin (BI) | Abbildung 18 (nur im Original)<br/>Abb. 18<br/>Brandoberinspektor/<br/>Brandoberinspektorin (BOI) | Abbildung 19 (nur im Original)<br/>Abb. 19 <br/>Brandamtmann/<br/>Brandamtfrau (BA) | Abbildung 20 (nur im Original)<br/>Abb. 20 <br/>Brandamtsrat/<br/>Brandamtsrätin (BAR) |
+  | Abbildung 21 (nur im Original)<br/>Abb. 21 <br/>Brandrat/<br/>Brandrätin (BR) | Abbildung 22 (nur im Original)<br/>Abb. 22 <br/>Brandoberrat/<br/>Brandoberrätin (BOR) | Abbildung 23 (nur im Original)<br/>Abb. 23 <br/>Branddirektor/<br/>Branddirektorin (BD) | Abbildung 24 (nur im Original)<br/>Abb. 24 <br/>Leitender Branddirektor/<br/>Leitende Branddirektorin (LtdBD) |
+  | Abbildung 25 (nur im Original)<br/>Abb. 25 <br/>Leitender Direktor/<br/>Leitende Direktorin (LtdD) oder Direktor/<br/>Direktorin der Feuerwehr (DdF) |  |  |  |
+
+  - Anwärter/Anwärterinnen
+  - Anwärter/Anwärterinnen
+
+  | Abbildungen | Abbildungen | Abbildungen |
+  | --- | --- | --- |
+  | Zweite Einstiegsebene<br/>Laufbahngruppe 1<br/>Abbildung 26 (nur im Original)<br/>Abb.26<br/>Brandmeister-Anwärter/<br/>Brandmeister-Anwärterin<br/>(BMA) | Erste Einstiegsebene<br/>Laufbahngruppe 2<br/>Abbildung 27 (nur im Original)<br/>Abb. 27<br/>Brandoberinspektor-Anwärter/<br/>Brandoberinspektor-Anwärterin (BOIA) | Zweite Einstiegsebene<br/>Laufbahngruppe 2<br/>Abbildung 28 (nur im Original)<br/>Abb. 28<br/>Brandreferendar/<br/>Brandreferendarin (BRef) |
+
+  - Aufstiegsbeamte/Aufstiegsbeamtinnen
+  - Aufstiegsbeamte/Aufstiegsbeamtinnen
+
+  | Abbildung | Abbildung | Abbildung |
+  | --- | --- | --- |
+  | Erste Einstiegsebene<br/>Laufbahngruppe 2<br/>Abbildung 29 (nur im Original)<br/>Abb. 29<br/>Aufstiegsbeamter/<br/>Aufstiegsbeamtin<br/>(hier z. B. OBM) | Zweite Einstiegsebene<br/>Laufbahngruppe 2<br/>Abbildung 30 (nur im Original)<br/>Abb. 30<br/>A14 Qualifikation<br/>(hier z. B. BAR) |  |
+
+  - Bemaßung
+  - Bemaßung
+
+  | Abbildung | Abbildung |
+  | --- | --- |
+  | Abbildung 31 (nur im Original) | Abbildung 32 (nur im Original)<br/>Abb. 32 |
+
+### Anlage 2 (zu § 6 Absatz 1 Satz 2)
+
+### Voraussetzungen für die Erreichung des nächsthöheren Dienstgrades
+
+- [Anlage 2](https://www.revosax.sachsen.de/attachments/35357)
+
+### Anlage 3 (zu § 7 Absatz 1)
+
+### Beschreibung der Dienstkleidung, persönlichen Schutzkleidung und Funktionsabzeichen
+
+- **1.** Dienstkleidung
+  - Die im Folgenden genannte und beschriebene Dienstkleidung wird für die Feuerwehren im Freistaat Sachsen eingeführt. Die Farbe bordeauxviolett der Dienstkleidungsgegenstände und der Funktionsabzeichen ähnelt RAL 4004. Die Farbe Dunkelblau ähnelt RAL 5004.
+  - **a)** Jacke – Männer Freiwillige Feuerwehren
+    - Dunkelblaues Tuch, einreihig, mit Fasson und Sitzschlitz, ohne Biesen auf vier Knöpfen knöpfbar, Innentaschen, einer eingesetzten Brusttasche links ohne Patte und zwei eingesetzten Seitentaschen mit Patte, mit zwei Schlaufen und Löchern zum Anbringen der Dienstgradabzeichen. Alle sichtbaren Knöpfe silberfarben gekörnt, an den Kragenecken Kragenspiegel nach Buchstabe t.
+  - **b)** Jacke – Männer Berufsfeuerwehren
+    - Wie Buchstabe a, jedoch ohne Schlaufen, Löcher und Kragenspiegel. Alle sichtbaren Knöpfe silberfarben, in der zweiten Einstiegsebene der Laufbahngruppe 2 der Fachrichtung Feuerwehr goldfarben gekörnt.
+  - **c)** Jacke – Frauen Freiwillige Feuerwehren
+    - Dunkelblaues Tuch, einreihig, mit Fasson, ohne Biesen auf vier Knöpfen knöpfbar, Innentaschen und zwei eingesetzten Seitentaschen mit Patte, mit zwei Schlaufen und Löchern zum Anbringen der Dienstgradabzeichen nach Anlage 1 Nummer 1. Alle sichtbaren Knöpfe silberfarben gekörnt, an den Kragenecken Kragenspiegel nach Buchstabe t.
+  - **d)** Jacke – Frauen Berufsfeuerwehren
+    - Wie Buchstabe c, jedoch ohne Schlaufen, Löcher und Kragenspiegel. Alle sichtbaren Knöpfe silberfarben, für die zweite Einstiegsebene der Laufbahngruppe 2 der Fachrichtung Feuerwehr goldfarben gekörnt.
+  - **e)** Hose – Männer
+    - Dunkelblaues Tuch, lange Hose ohne Biesen mit Rundbund, ohne Aufschläge, mit modisch angepasster Fußweite, Schrittfutter, zwei Flügeltaschen, einer Gesäßtasche, Bund mit Gürtelschlaufen für 45 mm breites Koppel.
+  - **f)** Hose – Frauen
+    - Wie Buchstabe e, jedoch ohne Gesäßtasche.
+  - **g)** Damenrock
+    - Dunkelblaues Tuch, glatter Rock mit Rundbund, linksseitigem Rockverschluss und einer Gehfalte hinten oder vorn in modisch angepasster Länge.
+  - **h)** Diensthemd und Sommerdiensthemd
+    - **aa)** Diensthemd
+      - Oberhemd mit langem oder kurzem Arm einfarbig hellblau oder weiß, festem Kragen und einfachen Manschetten; Brusttaschen mit Patte und Knopf, ohne Schulterklappen.
+    - **bb)** Sommerdiensthemd
+      - Hemdbluse mit langem oder kurzem Arm einfarbig hellblau oder weiß; Rundbund, zwei aufgesetzten Brusttaschen mit Faltenleiste und Patte zum Knöpfen, Schulterklappen.
+  - **i)** Binder
+    - Binder, einfarbig dunkelblau mit Gummizug oder zum Binden, auch mit aufgesticktem oder gewebtem Feuerwehremblem.
+  - **j)** Strickjacke – Pullover
+    - Einfarbig dunkelblaues Strickmaterial, Strickjacke mit Reißverschluss und 2 eingearbeiteten Seitentaschen. Pullover mit rundem oder spitzem Ausschnitt, Segeltuchbesatz an Schultern und Ärmeln, aufgesetzter Brusttasche mit Patte und Klettverschluss, Schulterklappen mit Klettverschluss.
+  - **k)** Schirmmütze
+    - Dunkelblaues Tuch, mit Lackschirm, bordeauxviolette Biese am Mützendeckel und am Bund, metallgeprägtem Mützenabzeichen nach Buchstabe r am Bund sowie zwei Knöpfen zur Befestigung einer Kordel nach Buchstabe s. Die Knöpfe silberfarben gekörnt, für die zweite Einstiegsebene der Laufbahngruppe 2 der Fachrichtung Feuerwehr goldfarben gekörnt.
+  - **l)** Damenkappe
+    - Dunkelblaues Tuch, in Stewardessenform mit maschinengesticktem oder gewebtem Mützenabzeichen nach Buchstabe r.
+  - **m)** Arbeitsmütze
+    - Barett aus dunkelblauem Tuch mit maschinengesticktem oder gewebtem Mützenabzeichen nach Buchstabe r oder dunkelblaues Basecap, vorn mit mittiger Aufschrift „Feuerwehr“ und dem Gemeindenamen
+  - **n)** Parka
+    - Dunkelblauer, wetterfester, wasserundurchlässiger Stoff mit ausknöpfbarem Innenfutter, durchgehendem, mit Patte und Klettverschluss verdecktem Reißverschluss, zwei Seitentaschen, zwei aufgesetzten Schulterklappen, einer Brusttasche überlappend mit Klettverschluss und einer Brustinnentasche.
+  - **o)** Handschuhe
+    - Dunkelgraue oder schwarze Fingerhandschuhe.
+  - **p)** Koppel
+    - Schwarzes Leder, Breite 45 mm, mit Kastenschloss nach Buchstabe u.
+  - **q)** Halbschuhe beziehungsweise Schnürstiefel, schwarz
+  - **r)** Mützenabzeichen (Abbildung 1)
+    - Das Mützenabzeichen zeigt das farbige Wappen des Freistaates Sachsen, beidseitig von jeweils vier altsilberfarbenen und vier darin liegenden bordeauxvioletten Flammenflügeln eingefasst, und ist von einem altsilberfarbenen Feuerwehrsymbol, bestehend aus einem Feuerwehrhelm mit Nackenleder, gekreuztem Feuerwehrbeil und Strahlrohr gekrönt (Größe 90 mm x 38 mm; Wappenhöhe 21 mm), in maschinengestickter, gewebter oder metallgeprägter Ausführung.
+  - **s)** Mützenkordel (Abbildungen 2 bis 4)
+    - Doppellagig, beidseitig verstellbar, Länge der Mützengröße angepasst, in den Farben
+    - **aa)** dunkelblau für:
+      - Mannschaften und Unterführer/Unterführerinnen Freiwillige Feuerwehr, zweite Einstiegsebene der Laufbahngruppe 1 der Fachrichtung Feuerwehr
+    - **bb)** silberfarben für:
+      - Führungskräfte Freiwillige Feuerwehr, erste Einstiegsebene der Laufbahngruppe 2 der Fachrichtung Feuerwehr
+    - **cc)** goldfarben für:
+      - zweite Einstiegsebene der Laufbahngruppe 2 der Fachrichtung Feuerwehr.
+  - **t)** Kragenspiegel (Abbildungen 5 und 6)
+    - Parallelogramm aus bordeauxviolettem festem Stoff mit Feuerwehrsymbol, dieses metallgeprägt, ab Brandmeister/Brandmeisterinnen mit silberfarbener Paspelierung.
+  - **u)** Kastenschloss (Abbildung 7)
+    - 65 mm breit, 47 mm hoch, verchromt mit mittig aufgesetztem goldfarbenem Feuerwehrsymbol, in den Abmaßen Breite 35 mm und Höhe 30 mm.
+  - **v)** Ärmelabzeichen (Abbildungen 8 bis 10)
+    - Gestickt oder gewebt, auf dunkelblauer festkantiger Tuch- oder Filzunterlage, Größe circa 86 x 68 mm, Gemeindewappen 42 x 35 mm, Schrifthöhe 8 mm, Umrandung und Schrift in beliebiger Farbe. Ärmelabzeichen werden jeweils in der Mitte des linken Oberärmels, 150 mm von der Achselnaht bis zum oberen Rand des Abzeichens, getragen. Die Kreisbrandmeister und die Kreisbrandmeisterinnen tragen im Ärmelabzeichen anstelle des Gemeindewappens das Wappen des Landkreises, dem Namen des Landkreises und der Aufschrift „Kreisbrandmeister“ oder „Kreisbrandmeisterin“. Landesbeamte und Landesbeamtinnen sowie Bedienstete der Fachrichtung Feuerwehr bei der Landesfeuerwehr- und Katastrophenschutzschule tragen im Ärmelabzeichen anstelle des Gemeindewappens das Wappen des Freistaates Sachsen, die Bezeichnung der Dienststelle und der Aufschrift „Freistaat Sachsen“; die Umrandung und die Schrift in der Farbe Gold nach RAL 1021. Der Bezirksbrandmeister, die Bezirksbrandmeisterin, der Landesbranddirektor und die Landesbranddirektorin tragen anstelle der Bezeichnung der Dienststelle die Funktionsbezeichnung.
+  - **w)** Namenszüge
+    - Silberfarben gestickt oder gewebt, auf dunkelblauer festkantiger Tuch- oder Filzunterlage, 20 mm hoch, Schrifthöhe 15 mm, oder in vergleichbarer Ausführung. Namenszüge können oberhalb der linken Brusttasche des Sommerdiensthemdes, der Feuerwehrüberjacke, der Feuerwehrjacke, des Pullovers und der Strickjacke getragen werden.
+  - **x)** Weitere Dienstkleidungsstücke
+    - Je nach Erfordernis kann das Tragen weiterer Dienstkleidungsstücke, zum Beispiel
+    - **aa)** Wintermütze aus dunkelblauem Tuch mit dunkelblauem umlaufendem Webpelz,
+    - **bb)** Wettermantel aus dunkelblauem Stoff,
+    - **cc)** T-Shirt, Polohemden oder Sweatshirt aus dunkelblauem Stoff, auch mit der Aufschrift „Feuerwehr“ angeordnet werden.
+  - **y)** Tagesdienstkleidung
+    - Die Tagesdienstkleidung besteht aus Cargohose, Blouson oder Arbeitsjacke sowie Wetterschutzjacke und kann je nach Erfordernis miteinander und mit sonstiger tätigkeitsgerechter Oberbekleidung (Dienst- oder Sommerdiensthemd, T-Shirt, Sweatshirt, Pullover, Fleecejacke, Strickjacke, Softshelljacke) kombiniert werden.
+    - **aa)** Cargohose
+      - Farbe dunkelblau, Schnitt nach Anlage 4 Abbildung 1; Bundweitenregulierung, zwei schräge Leistentaschen vorn; erfüllt der Hosenstoff die Anforderungen der DIN EN ISO 11612<sup>3</sup> und EN 340<sup>4</sup>, können die Taschen mit verdecktem Reißverschluss schließbar sein; zwei Gesäßtaschen mit abgeschrägter Patte und je zwei verdeckten Druckknöpfen, zwei seitlich an Hosenbeinen aufgesetzte Taschen mit abgeschrägter Patte, zwei verdeckten Druckknöpfen und 5 mm breiter roter Biese oberhalb der Patte; eine der Taschen kann mit innen liegendem Steg ausgestattet sein; zur Hose ist ein schwarzer Gürtel mit silberner Gürtelschnalle zu tragen. Die Patten beider Seitentaschen sind mit der Direkteinstickung „FEUERWEHR“ entsprechend Anlage 4 Abbildung 5 zu versehen. Die Cargohose kann aus Stoffen bestehen, die die Anforderungen der DIN EN ISO 11612 und EN 340 erfüllen.
+    - **bb)** Blouson
+      - Farbe dunkelblau, aufstellbarer Kragen, Frontreißverschluss mit Übertritt in Form einer circa 70 mm breiten Leiste mit verdeckten Druckknöpfen; Ärmelsaum, Lasche mit zwei verdeckten Druckknöpfen zur Weitenregulierung oder vom Oberstoff überdeckter Strickbund; Gewebetunnel für Schulterklappen, circa 30 mm Breite, 70 mm Länge, Schulterklappenunterteil circa 22 mm breit, Abstand 10 mm zur Armeinsatznaht; zwei innenliegende Brusttaschen mit abgeschrägten Patten und verdeckten Druckknöpfen; Einstickung des Schriftzuges „FEUERWEHR“ nach Anlage 4 Abbildung 5 auf der linken Brusttaschenpatte; zwei schräge Leistentaschen ohne Patte; wenn der Blouson- oder Jackenstoff die Anforderungen der DIN EN ISO 11612 und EN 340 erfüllt, können die Taschen mit verdecktem Reißverschluss schließbar sein; getrennte Innentaschen für Geldbörse, Mobiltelefon und Stifte; Napoleontasche mit Reißverschluss im linken Vorderteil, vom Übertritt verdeckt; vorn über den Brusttaschen und hinten auf gleicher Höhe umlaufende Passe; in Passenaht eingenäht 5 mm breite rote Biese; auf dem Rücken, circa 25 mm oberhalb der umlaufenden roten Biese, silbern reflektierender Schriftzug „FEUERWEHR“, 300 mm breit, Schriftgröße 50 mm, Schriftart Arial; auf dem Rücken zwei von der roten Biese abwärts bis zum Saum gerade verlaufende Teilungsnähte; Steppung zur Rückenmitte; auf linkem Oberärmel ein Ärmelabzeichen mit dem Wappen entsprechend Buchstabe v, Oberkante circa 150 mm unterhalb der Schulternaht; optional kann die linke Brusttasche mit integrierter Funkgerätetasche und seitlicher Öffnung für die Antenne ausgestattet werden, oberhalb der Brusttasche eine Halterung für eine Hör- und Sprechgarnitur angebracht werden, oder auf der Patte der rechten Brusttasche ein gesticktes Namensschild mit Klettband angebracht werden; der Blouson kann aus Stoffen bestehen, die die Anforderungen der DIN EN ISO 11612 und EN 340 erfüllen; Blousonschnitt nach Anlage 4 Abbildung 2 mit dehnbarerem Jackenbund; der Blouson kann auch als Kurzjacke aus einem Oberstoff mit wasserdampfdurchlässiger, wasser- und winddichter Membrane (Softshelljacke) getragen werden; der Jackensaum wird mit weitenregulierbarem Tunnel, Kordelgummi mit Kordelstopper, Schlaufe mit Druckknopf in Seitennaht zum Einhängen der Kordel ausgeführt.
+    - **cc)** Arbeitsjacke
+      - Beschreibung wie Doppelbuchstabe bb, jedoch ohne die Optionen; dazu ist ein weitenregulierbarer verdeckter Kordelzug im Jackensaum möglich; Schnitt nach Anlage 4 Abbildung 3.
+    - **dd)** Wetterschutzjacke
+      - Die Wetterschutzjacke ist eine Langjacke mit abnehmbarer oder verstaubarer Kapuze aus dunkelblauem Oberstoff mit wasserdampfdurchlässiger, wasser- und winddichter Membrane nach DIN EN 343<sup>5</sup>, Ret-Wert Klasse 3 \< 10; der Schnitt ergibt sich aus Anlage 4 Abbildung 4; die Wetterschutzjacke hat ein festes Innenfutter und zusätzlich einen herausnehmbaren Kälteschutz; einen Frontreißverschluss mit Übertritt in Form einer circa 70 mm breiten Leiste und verdeckten Druckknöpfen, einen bis oben mit Reißverschluss verschließbaren Stehkragen; zwei Brusttaschen mit geraden, an den Ecken abgeschrägten Patten und je zwei verdeckten Druckknöpfen; Einstickung des Schriftzuges „FEUERWEHR“ nach Anlage 4 Abbildung 5 auf der linken Brusttaschenpatte; eine Napoleontasche mit Reißverschluss im linken Vorderteil, vom Übertritt verdeckt; zwei schräge Leistentaschen mit verdecktem Reißverschluss, Eingriff von unten; zwei Brusttaschen im Innenfutter oder im herausnehmbaren Kälteschutz; eine Tasche für ein Mobiltelefon innen rechts auf dem Innenfutter oder auf dem Kälteschutz aufgenäht; Gewebetunnel zur Aufnahme der Schulterklappen mit den Dienstgradabzeichen, circa 30 mm Breite, 70 mm Länge, Abstand 10 mm zur Armeinsatznaht; zweiteiliger Ärmel; verstellbarer Manschettenabschluss mit verdeckten Druckknöpfen; Jackensaum und Taille mit weitenregulierbarem Tunnel; Kordelgummi mit Kordelstopper; Schlaufe mit Druckknopf in der Seitennaht zum Einhängen der Kordel; vorne über den Brusttaschen und hinten auf gleicher Höhe umlaufende Passe; in Passennaht eingenähte 5 mm breite rote Biese auf dem Rücken; circa 25 mm oberhalb der umlaufenden roten Biese silbern reflektierender Schriftzug „FEUERWEHR“, 300 mm breit, Schriftgröße 50 mm, Schriftart Arial; optional auf linkem Oberärmel mittig das Ärmelabzeichen mit dem Wappen entsprechend Buchstabe v, Oberkante circa 150 mm unterhalb Schulternaht. Optional kann auf der Patte der rechten Brusttasche ein gesticktes Namensschild mit Klettband aufgebracht sein.
+
+- **2.** Persönliche Schutzkleidung
+  - Die Schutzausrüstung besteht aus
+  - **a)** Feuerwehrjacke,
+  - **b)** Feuerwehrhose,
+  - **c)** Feuerwehrhelm,
+  - **d)** Feuerwehrschutzhandschuhen,
+  - **e)** Feuerwehr-Sicherheitsschuhwerk,
+  - **f)** Feuerwehr-Haltegurt,
+  - **g)** weiteren Schutzausrüstungsstücken.
+    - Persönliche Schutzausrüstung muss dem Stand der Technik entsprechen. Die unter den Buchstaben a und b aufgeführten Schutzausrüstungsstücke müssen der DIN EN 469<sup>4</sup> sowie den Anforderungen zur Wahrnehmbarkeit des Anhangs B der DIN EN 469 entsprechen.<sup>6</sup>
+
+- **3.** Funktionsabzeichen
+  - **a)** Grundmerkmale für Dienstgrade
+    - Die Funktionsabzeichen in gestickter oder gewebter Ausführung werden wie folgt getragen:
+    - **aa)** Jacke: Mitte des linken Unterärmels, 120 mm von der Ärmelunterkante bis zum unteren Rand des Abzeichens
+    - **bb)** Sommerdiensthemd, Pullover und Strickjacke: linke Brustseite, 20 mm über der Patte der Brusttasche getragen. Es wird jeweils nur das höchste Funktionsabzeichen getragen. Die Farbe dunkelblau der Funktionsabzeichen ähnelt RAL 5004.
+  - **b)** Gruppenführer/Gruppenführerin (Abbildung 11)
+    - Dunkelblaue festkantige Tuch- oder Filzunterlage, 80 mm breit, 30 mm hoch, an den Ecken abgerundet, ein silberfarbener Balken, 8 mm breit, 60 mm lang, mittig angeordnet. Helmkennzeichen: ein roter Streifen ähnlich RAL 3019, 10 mm breit, 70 mm lang, auf beiden Seiten des Helmes
+  - **c)** Zugführer/Zugführerin (Abbildung 12)
+    - Dunkelblaue festkantige Tuch- oder Filzunterlage, 80 mm breit, 40 mm hoch, an den Ecken abgerundet, zwei silberfarbene 8 mm breite, 60 mm lange Streifen, im Abstand von 5 mm übereinander, mittig angeordnet. Helmkennzeichen: zwei rote Streifen ähnlich RAL 3019, 70 mm lang, 10 mm breit, im Abstand von 10 mm übereinander, auf beiden Seiten des Helms.
+  - **d)** Stellvertreter und Stellvertreterin der Ortswehrleitung (Abbildung 13)
+    - Ein silberfarbener viereckiger Stern, Seitenlänge je 12 mm, mittig angeordnet auf Tuch- oder Filzunterlage wie Buchstabe a Helmkennzeichen: ein roter Streifen ähnlich RAL 3019, 10 mm breit, alle 70 mm 10 mm unterbrochen, um den gesamten Helm laufend.
+  - **e)** Ortswehrleiter/Ortswehrleiterin (Abbildung 14)
+    - Wie Buchstabe c, jedoch mit silberfarbener Einfassung, Litze 2 mm breit, an den Ecken abgerundet, als Umrandung. Helmkennzeichen: ein roter Streifen ähnlich RAL 3019, 10 mm breit um den gesamten Helm laufend.
+  - **f)** Stellvertreter und Stellvertreterin der Gemeindewehrleitung (Abbildung 15)
+    - Zwei silberfarbene viereckige Sterne, Seitenlänge je 12 mm, nebeneinanderliegend, gleichmäßig angeordnet auf Tuch- oder Filzunterlage wie Buchstabe a. Helmkennzeichen: zwei rote Streifen ähnlich RAL 3019, 10 mm breit, alle 70 mm 10 mm unterbrochen, im Abstand von 10 mm übereinander um den gesamten Helm laufend.
+  - **g)** Gemeindewehrleiter/Gemeindewehrleiterin (Abbildung 16)
+    - Wie Buchstabe e, jedoch mit silberfarbener Einfassung wie Buchstabe d. Helmkennzeichen: zwei rote Streifen ähnlich RAL 3019, 10 mm breit, im Abstand von 10 mm übereinander um den gesamten Helm laufend.
+  - **h)** Stellvertretende des Kreisbrandmeisters oder der Kreisbrandmeisterin (Abbildung 17)
+    - Drei silberfarbene viereckige Sterne, Seitenlänge 12 mm, nebeneinanderliegend, in gleichmäßigem Abstand, auf Tuch- oder Filzunterlage wie Buchstabe a. Helmkennzeichen: ein roter Streifen ähnlich RAL 3019, 30 mm breit, alle 70 mm 10 mm unterbrochen um den gesamten Helm laufend.
+  - **i)** Kreisbrandmeister/Kreisbrandmeisterin (Abbildung 18)
+    - Wie Buchstabe g, Einfassung silberfarben wie Buchstabe d. Helmkennzeichen: ein roter Streifen ähnlich RAL 3019, 30 mm breit, um den gesamten Helm laufend.
+  - **j)** Gerätewart/Gerätewartin (Abbildung 19)
+    - Bordeauxviolettes Zahnrad von 45 mm Durchmesser und sechs von einer Achse ausgehenden Speichen und 18 Zähnen auf dunkelblauer festkantiger Tuch- oder Filzunterlage, Durchmesser der Unterlage 55 mm. Das Tätigkeitsabzeichen kann in der Mitte des linken Unterärmels der Jacke, 120 mm von der Ärmelunterkante bis zum unteren Rand des Abzeichens, getragen werden.
+  - **k)** Atemschutzgeräteträger/Atemschutzgeräteträgerin (Abbildung 20)
+    - Helmkennzeichen an der Helmvorderseite: Aufkleber 50 mm Durchmesser mit rotem Buchstaben „A“.
+  - **l)** Abzeichen für Feuerwehrmusiker/Feuerwehrmusikerinnen
+    - Schwalbennester an beiden Ärmeleinsätzen der Tuchjacke und des Sommerdiensthemdes (sieben senkrechte 18 mm breite silberfarbene Tressen-Streifen mit unterem Bogen auf bordeauxviolettem verstärktem Tuch). Die Leiter der Musikzüge tragen Schwalbennester mit 40 mm breiter Kantillenfranse. Lyra, 15 mm breit, 25 mm hoch, silberfarben; ab Brandmeister und Brandmeisterin Freiwillige Feuerwehr goldfarben, metallgeprägt auf den Schulterstücken, gestickt oder gewebt auf den Aufschiebeschlaufen
+  - **m)** Führungskräftekennzeichnung
+    - Führungskräfte im Einsatz tragen zur Kennzeichnung eine farbige Weste oder einen farbigen Überwurf mit ergänzender Funktionsaufschrift auf dem Brust- und Rückenteil soweit erforderlich. Das Funktionsaufschriftsfeld hat eine Breite von 500 mm und die Oberfläche ist silberfarben reflektierend; die Schriftfarbe ist schwarz mit einer Schrifthöhe von etwa 100 mm – Abbildung 21. Die Weste oder der Überwurf ist einlagig gearbeitet. Im Brustbereich oder an den Seiten befinden sich verstellbare Verschlüsse, die eine flexible Weitenregulierung erlauben. Bei nicht dauerhaft gekennzeichneten Westen oder Überwürfen sind im Brust- und Rückenbereich Halterungen zum Anbringen der Aufschriftsfelder mittels Klettverschlüssen vorzusehen. Die Weste oder der Überwurf wird über der jeweiligen Einsatzkleidung getragen. Die Eigenschaften der Einsatzkleidung dürfen dadurch nicht wesentlich eingeschränkt werden.
+
+- Folgende Farben und Funktionsaufschriften sind zu verwenden:
+
+- Farben und Funktionsaufschriften
+
+| Funktionen/Bereiche | Westen- oder Überwurffarbe | Funktions­aufschriften |
+| --- | --- | --- |
+| Funktionen/Bereiche | Westen- oder Überwurffarbe | Funktions­aufschriften |
+| Einsatzleiter/­Einsatzleiterin | Gelb ähnlich<br/>RAL 1003 | Keine |
+| Abschnittsleiter/­Abschnittsleiterin | Weiß ähnlich<br/>RAL 9010 | Abschnittsleitung |
+| Einheitsführer/Einheitsführerinnen selbstständiger ­Gruppen oder Trupps<br/>(Erkundungsgruppe Messtrupp) | Rot ähnlich<br/>RAL 3000 | Keine |
+| Fachberater/­Fachberaterin | Grün ähnlich<br/>RAL 6018 | Gefahrgut;<br/>Technische Hilfe |
+
+- Westen oder Überwürfe in den Grundfarben Weiß, Rot und Grün können mit ergänzenden Aufschriften von Fachdiensten der Feuerwehr versehen werden. Zugführer/Zugführerinnen tragen Westen oder Überwürfe in der Grundfarbe Weiß ohne Aufschrift.
+
+- Abbildungen
+
+- Abbildung 1 (nur im Original)
+
+- Abb. 1 Mützenabzeichen
+
+- Abbildung 2
+
+| Abbildung | Abbildung |
+| --- | --- |
+| Abbildung 2a (nur im Original) | Abbildung 2b (nur im Original) |
+
+- Abb. 2 bis einschließlich Hauptlöschmeister/Hauptlöschmeisterin Freiwillige Feuerwehr/Hautbrandmeister/Hauptbrandmeisterin Berufsfeuerwehr
+
+- Abbildung 3
+
+| Abbildung | Abbildung |
+| --- | --- |
+| Abbildung 3a (nur im Original) | Abbildung 3b (nur im Original) |
+
+- Abb. 3 ab Brandmeister/Brandmeisterin Freiwillige Feuerwehr/erste Einstiegsebene der Laufbahngruppe 2 der Fachrichtung Feuerwehr
+
+- Abbildung 4
+
+| Abbildung | Abbildung |
+| --- | --- |
+| Abbildung 4a (nur im Original) | Abbildung 4b (nur im Original) |
+
+- Abb. 4 zweite Einstiegsebene der Laufbahngruppe 2 der Fachrichtung Feuerwehr
+
+- Abbildung 5 bis 10
+
+| Abbildung | Abbildung | Abbildung |
+| --- | --- | --- |
+| Abbildung 5 (nur im Original)<br/>Abb. 5 bis Hauptlöschmeister/<br/>Hauptlöschmeisterin | Abbildung 6 (nur im Original)<br/>Abb. 6 ab Brandmeister/<br/>Brandmeisterin | Abbildung 7 (nur im Original)<br/>Abb. 7 Kastenschloss |
+| Abbildung 8 (nur im Original)<br/>Abb. 8 Freiwillige Feuerwehr | Abbildung 9 (nur im Original)<br/>Abb. 9 Berufsfeuerwehr | Abbildung 10 (nur im Original)<br/>Abb. 10 Landesbedienstete ­Innenministerium |
+
+- Abbildungen 11 bis 20
+
+| Abbildung | Abbildung |
+| --- | --- |
+| Abbildung 11 (nur im Original)<br/>Abb. 11 Gruppenführer/Gruppenführerin | Abbildung 12 (nur im Original)<br/>Abb. 12 Zugführer/Zugführerin |
+| Abbildung 13 (nur im Original)<br/>Abb. 13 Stellvertreter/ Stellvertreterin Ortswehrleiter/ Ortswehrleiterin | Abbildung 14 (nur im Original)<br/>Abb. 14 Ortswehrleiter/Ortswehrleiterin |
+| Abbildung 15 (nur im Original)<br/>Abb. 15 Stellvertreter/Stellvertreterin Gemeindewehrleiter/<br/>Gemeindewehrleiterin | Abbildung 16 (nur im Original)<br/>Abb. 16 Gemeindewehrleiter/<br/>Gemeindewehrleiterin |
+| Abbildung 17 (nur im Original)<br/>Abb. 17 Stellvertreter/Stellvertreterin Kreisbrandmeister/Kreisbrandmeisteri | Abbildung 18 (nur im Original)<br/>Abb. 18 Kreisbrandmeister/Kreisbrandmeisterin |
+| Abbildung 19 (nur im Original)<br/>Abb. 19 Gerätewart/Gerätewartin | Abbildung 20 (nur im Original)<br/>Abb. 20 Atemschutzträger/Atemschutzträgerin |
+
+- Abbildung 21 (nur im Original)
+
+- Abb. 21
+
+### Anhang zu Artikel 1 Nummer 15 Anlage 5 (zu § 20 Absatz 1 und 2)
+
+### Stundensätze für Feuerwehrfahrzeuge
+
+- Stundensätze für Feuerwehrfahrzeuge
+
+| Typ | Stundensatz |
+| --- | --- |
+| Typ<sup>7</sup> | Stundensatz |
+| KdoW | 52,80 € |
+| ELW 1 | 125,40 € |
+| ELW 2 | 337,20 € |
+| MTW | 56,40 € |
+| TSF | 108,60 € |
+| KLF | 111,60 € |
+| TSF-W | 103,80 € |
+| MLF | 131,40 € |
+| LF 10 | 204,00 € |
+| HLF 10 | 214,80 € |
+| LF 20-KatS | 301,20 € |
+| LF 20 | 346,20 € |
+| HLF 20 | 397,80 € |
+| TLF 2000 | 277,20 € |
+| TLF 3000 | 277,80 € |
+| TLF 4000 | 337,80 € |
+| RW | 433,80 € |
+| GW-G | 411,60 € |
+| GW-L1 | 133,20 € |
+| GW-L2 | 238,80 € |
+| DLA(K) 18 | 570,60 € |
+| DLA(K) 23 | 678,60 € |
+| HAB | 917,40 € |
+| WLF 18/5900 | 180,00 € |
+| WLF 26/6900 | 190,80 € |
+
+- **1** nach der Feuerwehr-Dienstvorschrift 100 – Führung und Leitung im Einsatz (Stand 1999), einsehbar gemäß Bekanntmachung vom 22. Januar 2024 (SächsABl. S. 83)
+
+- **2** nach der Feuerwehr-Dienstvorschrift 2 – Ausbildung der Freiwilligen Feuerwehren (Stand 2012), einsehbar gemäß Bekanntmachung vom 22. Januar 2024 (SächsABl. S. 83)
+
+- **3** DIN EN ISO 11612, Ausgabe November 2015, zu beziehen über die Beuth Verlag GmbH, Berlin, und beim Deutschen Patentamt archivmäßig gesichert niedergelegt
+
+- **4** EN 340, Ausgabe März 2004, zu beziehen über die Beuth Verlag GmbH, Berlin, und beim Deutschen Patentamt archivmäßig gesichert niedergelegt
+
+- **5** DIN EN 343, Ausgabe Juni 2019, zu beziehen über die Beuth Verlag GmbH, Berlin, und beim Deutschen Patentamt archivmäßig gesichert niedergelegt
+
+- **6** DIN EN 469, Anhang B, Ausgabe Dezember 2020, zu beziehen über die Beuth Verlag GmbH, Berlin, und beim Deutschen Patentamt archivmäßig gesichert niedergelegt Dieses Dokument ersetzt DIN EN 469:2007-02
+
+- **7** entsprechend der Feuerwehrfahrzeug-Typenliste; 25. überarbeitete Fassung vom 26. Oktober 2023. Die Liste ist auf der Internetseite des DIN-Normenausschusses Feuerwehrwesen verfügbar. Der Fahrzeug-Typ MTW entspricht der Technischen Richtlinie Mannschaftstransportwagen MTW gemäß Anlage 1 der Richtlinie Feuerwehrförderung vom 7. März 2012 (SächsABl. S. 358), die zuletzt durch die Richtlinie vom 14. Juni 2023 (SächsABl. S. 733) geändert worden ist, zuletzt enthalten in der Verwaltungsvorschrift vom 24. November 2023 (SächsABl. SDr. S. S 243)

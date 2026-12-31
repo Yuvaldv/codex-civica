@@ -50,7 +50,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Diese Verordnung tritt am Tage nach ihrer Verkündung in Kraft.
 - **(2)** Gleichzeitig treten
-  - **1.** die [Verordnung der Sächsischen Staatsregierung zur Übertragung von Zuständigkeiten für den Erlaß von Widerspruchsbescheiden und zur Vertretung des Freistaates Sachsen bei Klagen aus dem Beamtenverhältnis](https://www.revosax.sachsen.de/Text.link?stid=1255) vom 27. April 1993 (SächsGVBl. S. 369), geändert durch Artikel 7 der Verordnung vom 23. Juni 2009 (SächsGVBl. S. 402, 409), und
+  - **1.** die [Verordnung der Sächsischen Staatsregierung zur Übertragung von Zuständigkeiten für den Erlaß von Widerspruchsbescheiden und zur Vertretung des Freistaates Sachsen bei Klagen aus dem Beamtenverhältnis](../../state-laws/germany/sn-1255-g-zum-4-rundfunkaenderungsstv-und-aend-weiterer-g.md) vom 27. April 1993 (SächsGVBl. S. 369), geändert durch Artikel 7 der Verordnung vom 23. Juni 2009 (SächsGVBl. S. 402, 409), und
   - **2.** die Verordnung des Sächsischen Staatsministeriums für Kultus zur Bestimmung des Dienstvorgesetzten ([DienstVVO-SMK](https://www.revosax.sachsen.de/Text.link?stid=2167)) vom 7. August 2001 (SächsGVBl. S. 477)
 - außer Kraft.
 - **(3)** Artikel 2 § 5 Nr. 7 tritt mit dem Wirksamwerden eines Rechtsformwechsels bei dem Staatsbetrieb Staatliche Schlösser, Burgen und Gärten Sachsen außer Kraft.

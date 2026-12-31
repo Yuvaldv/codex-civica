@@ -31,7 +31,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 2  Änderung der Sächsischen Bauprodukten- und Bauartenverordnung
 
-- Die Verordnung des Sächsischen Staatsministeriums des Innern über die Regelungen für Bauprodukte und Bauarten nach Bauordnungsrecht (Sächsische Bauprodukten- und Bauartenverordnung – [SächsBauPAVO](https://www.revosax.sachsen.de/Text.link?stid=1966)) vom 29. Juli 2004 (SächsGVBl. S. 403) wird wie folgt geändert:
+- Die Verordnung des Sächsischen Staatsministeriums des Innern über die Regelungen für Bauprodukte und Bauarten nach Bauordnungsrecht (Sächsische Bauprodukten- und Bauartenverordnung – [SächsBauPAVO](../../state-laws/germany/sn-1966-g-zum-2-rundfunkaenderungsstv-und-aend-g-durchfuehrung-rundfunkst.md)) vom 29. Juli 2004 (SächsGVBl. S. 403) wird wie folgt geändert:
   - **1.** In § 3 Satz 2 werden die Wörter „dem Regierungspräsidium“ durch die Wörter „der Landesdirektion“ ersetzt.
   - **2.** In § 4 werden die Wörter „Das Regierungspräsidium“ durch die Wörter „Die Landesdirektion“ ersetzt.
 

@@ -16,7 +16,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## Verordnung des Sächsischen Staatsministeriums für Wissenschaft, Kultur und Tourismus sowie des Sächsischen Staatsministeriums des Innern über Zuständigkeiten nach dem Kulturgutschutzgesetz (Sächsische Kulturgutschutz-Zuständigkeitsverordnung – SächsKGSZuVO)
 
-- erlassen als Artikel 1 der [Verordnung des Sächsischen Staatsministeriums für Wissenschaft, Kultur und Tourismus sowie des Sächsischen Staatsministeriums des Innern zur Neuregelung von Zuständigkeiten nach dem Kulturgutschutzgesetz](https://www.revosax.sachsen.de/vorschrift/21512)
+- erlassen als Artikel 1 der [Verordnung des Sächsischen Staatsministeriums für Wissenschaft, Kultur und Tourismus sowie des Sächsischen Staatsministeriums des Innern zur Neuregelung von Zuständigkeiten nach dem Kulturgutschutzgesetz](./sn-21512-vo-neuregelung-saechskgszuvo.md)
 
 - Vom 17. Februar 2026
 

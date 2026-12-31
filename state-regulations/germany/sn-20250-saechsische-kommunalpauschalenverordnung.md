@@ -17,7 +17,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## Verordnung des Sächsischen Staatsministeriums für Soziales, Gesundheit und Gesellschaftlichen Zusammenhalt über die Gewährung einer Pauschale für soziale Zwecke (Sächsische Kommunalpauschalenverordnung – SächsKomPauschVO)
 
-- erlassen als Artikel 1 der [Verordnung des Sächsischen Staatsministeriums für Soziales, Gesundheit und Gesellschaftlichen Zusammenhalt zur Neufassung der Sächsischen Kommunalpauschalenverordnung](https://www.revosax.sachsen.de/vorschrift/21676)
+- erlassen als Artikel 1 der [Verordnung des Sächsischen Staatsministeriums für Soziales, Gesundheit und Gesellschaftlichen Zusammenhalt zur Neufassung der Sächsischen Kommunalpauschalenverordnung](./sn-21676-neufassung-saechskompauschvo.md)
 
 - Vom 16. September 2026
 

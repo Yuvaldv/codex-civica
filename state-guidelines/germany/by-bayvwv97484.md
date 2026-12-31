@@ -36,7 +36,7 @@ generated_by: "pipeline/germany/bavaria.py"
 #### § 1 Geltungsbereich <span id="p_2" />
 
 - **(1)** Diese Dienstordnung regelt die Rechts- und allgemeinen Dienstverhältnisse
-  - **a)** der Angestellten auf Widerruf im Vorbereitungsdienst des mittleren Dienstes (§§ [5](#p_49) und [7](#p_8)) oder des gehobenen Dienstes (§§ [8](#p_9) bis [10](#p_11)),
+  - **a)** der Angestellten auf Widerruf im Vorbereitungsdienst des mittleren Dienstes (§§ 5 und [7](#p_8)) oder des gehobenen Dienstes (§§ [8](#p_9) bis [10](#p_11)),
   - **b)** der Angestellten auf Probe oder auf Lebenszeit (§§ [11](#p_12) bis [24](#p_25)).
 - **(2)** Bestandteil dieser Dienstordnung sind
   - **a)** der Stellenplan (Anlage 1<sup>\*</sup>),
@@ -102,8 +102,8 @@ generated_by: "pipeline/germany/bavaria.py"
 
 ##### § 8 Voraussetzung, Dienstbezeichnung <span id="p_9" />
 
-- **(1)** Angestellter auf Widerruf im Vorbereitungsdienst kann werden, wer die Voraussetzungen des § [2](#p_46) Abs. 1 Nr. 3 der Fortbildungsordnung erfüllt und
-  - **a)** eine Einführungszeit nach § [2](#p_46) Abs. 3 der Fortbildungsordnung ableistet,
+- **(1)** Angestellter auf Widerruf im Vorbereitungsdienst kann werden, wer die Voraussetzungen des § 2 Abs. 1 Nr. 3 der Fortbildungsordnung erfüllt und
+  - **a)** eine Einführungszeit nach § 2 Abs. 3 der Fortbildungsordnung ableistet,
   - **b)** nach der Fortbildungsordnung fortgebildet wird.
 - **(2)** Die Dienstbezeichnung lautet: Verwaltungs-Inspektor-Anwärter.
 
@@ -122,7 +122,7 @@ generated_by: "pipeline/germany/bavaria.py"
     - **aa)** mit dem Zugang des schriftlichen Bescheides, dass die Prüfung nicht bestanden ist, frühestens aber mit Ablauf der Fortbildungszeit,
     - **bb)** nach Ablauf des Zeitraums, der erforderlich ist, um die Wiederholungsprüfung zum nächstmöglichen Termin abzulegen,
   - **c)** durch Kündigung. Dem Angestellten kann aus wichtigem Grunde, insbesondere
-    - **aa)** bei Abbruch der Fortbildung nach § [3](#p_47) Abs. 3 Fortbildungsordnung,
+    - **aa)** bei Abbruch der Fortbildung nach § 3 Abs. 3 Fortbildungsordnung,
     - **bb)** bei Nichtteilnahme an der nächstmöglichen Wiederholungsprüfung (Buchstabe b), bb)) aus einem von ihm zu vertretenden Grunde,
     - gekündigt werden. Die Kündigungsfristen des § [21](#p_22) Abs. 2 Unterabsatz 2 gelten entsprechend.
 
@@ -233,12 +233,12 @@ generated_by: "pipeline/germany/bavaria.py"
 
 ##### § 24 Fortbildung <span id="p_25" />
 
-- **(1)** Der nach Maßgabe des § [2](#p_46) Abs. 1 Nrn. 1 und 2 der Fortbildungsordnung zur Fortbildung zugelassene Angestellte (auf Probe oder auf Lebenszeit) ist verpflichtet, sich an den vorgeschriebenen Fortbildungsmaßnahmen zu beteiligen und sich fristgerecht der Fortbildungsprüfung zu unterziehen. Rechte und Pflichten aus der Fortbildung sind in einem Nachtrag zum Dienstvertrag (§ [4](#p_48)) zu vereinbaren.
+- **(1)** Der nach Maßgabe des § 2 Abs. 1 Nrn. 1 und 2 der Fortbildungsordnung zur Fortbildung zugelassene Angestellte (auf Probe oder auf Lebenszeit) ist verpflichtet, sich an den vorgeschriebenen Fortbildungsmaßnahmen zu beteiligen und sich fristgerecht der Fortbildungsprüfung zu unterziehen. Rechte und Pflichten aus der Fortbildung sind in einem Nachtrag zum Dienstvertrag (§ 4) zu vereinbaren.
 - **(2)** Die Fortbildung endet bei Bestehen oder endgültigem Nichtbestehen der Fortbildungsprüfung nach näherer Maßgabe des § [10](#p_11) Buchst. a), aa) und b).
 - **(3)** Die Fortbildung endet vorzeitig
   - **a)** auf Antrag des Angestellten,
   - **b)** wenn der Angestellte die an ihn in der Fortbildung zu stellenden Anforderungen nicht erfüllt,
-  - **c)** bei Abbruch der Fortbildung nach § [3](#p_47) Abs. 3 Fortbildungsordnung.
+  - **c)** bei Abbruch der Fortbildung nach § 3 Abs. 3 Fortbildungsordnung.
 
 ### Abschnitt IV Gemeinsame Vorschriften
 
@@ -384,7 +384,7 @@ generated_by: "pipeline/germany/bavaria.py"
   - **2.** Personen, die eine mit der Abschlussprüfung nach § 34 [BBiG](../../laws/germany/bbig_2005.md) für den Beruf der Sozialversicherungsfachangestellten vergleichbare Prüfung für den Dienst in der Arbeitsverwaltung oder eine vergleichbare staatliche oder staatlich anerkannte Prüfung für den öffentlichen Dienst mit Erfolg abgelegt haben,
   - **3.** Personen mit der Fachhochschulreife, einer anderen Hochschulreife oder einem als gleichwertig anerkannten Bildungsabschluss.
 - **(2)** Voraussetzung für die Zulassung der in Absatz 1 Nr. 1 und 2 bezeichneten Personen ist, dass sie nach erfolgreicher Ablegung der Prüfung eine Tätigkeit bei einem Träger oder Verband der gesetzlichen Krankenversicherung zurückgelegt haben. In der Regel soll die Tätigkeit der Personen nach Absatz 1 Nr. 1 ein Jahr, der Personen nach Absatz 1 Nr. 2 zwei Jahre betragen. Für die in Absatz 1 Nr. 1 bezeichneten Personen soll die nach Ablegung der Abschlussprüfung zurückzulegende Zeit der Tätigkeit angemessen verkürzt werden, wenn sie in dieser Zeit Grundwehrdienst oder Zivildienst abgeleistet haben.
-- **(3)** Bei den in Absatz 1 Nr. 3 bezeichneten Personen geht der Fortbildung eine Einführungszeit voraus, in der die Kenntnisse und Fertigkeiten zu vermitteln sind, die denen der theoretischen und praktischen Berufsausbildung im Sinne der Verordnung über die Berufsausbildung zum Sozialversicherungsfachangestellten entsprechen. Die Einführungszeit soll in der Regel ein Jahr betragen. § [3](#p_47) Abs. 2 und 3 gilt entsprechend.
+- **(3)** Bei den in Absatz 1 Nr. 3 bezeichneten Personen geht der Fortbildung eine Einführungszeit voraus, in der die Kenntnisse und Fertigkeiten zu vermitteln sind, die denen der theoretischen und praktischen Berufsausbildung im Sinne der Verordnung über die Berufsausbildung zum Sozialversicherungsfachangestellten entsprechen. Die Einführungszeit soll in der Regel ein Jahr betragen. § 3 Abs. 2 und 3 gilt entsprechend.
 - **(4)** Über die Zulassung zur Fortbildung entscheidet nach Maßgabe des Bedarfs die Krankenkasse, bei welcher der Angestellte beschäftigt ist. Im Übrigen braucht dem Antrag nicht entsprochen zu werden, wenn begründete Zweifel bestehen, dass das Ziel der Fortbildung erreicht wird.
 
 ### § 3 Fortbildungsdauer <span id="p_47" />
@@ -399,7 +399,7 @@ generated_by: "pipeline/germany/bavaria.py"
 
 ### § 5 Fortbildungsmaßnahmen <span id="p_49" />
 
-- **(1)** Die Fortbildung baut auf den Kenntnissen und Fertigkeiten auf, die Gegenstand der Berufsausbildung oder der Einführungszeit (§ [2](#p_46) Abs. 3) sind. Sie ist theoretisch und praktisch durchzuführen.
+- **(1)** Die Fortbildung baut auf den Kenntnissen und Fertigkeiten auf, die Gegenstand der Berufsausbildung oder der Einführungszeit (§ 2 Abs. 3) sind. Sie ist theoretisch und praktisch durchzuführen.
 - **(2)** Die theoretische Fortbildung soll die im Fortbildungsrahmenplan ausgewiesenen Inhalte nach didaktisch-methodischen Gesichtspunkten auf wissenschaftlicher Grundlage praxisbezogen vermitteln. Sie ist in Schulungseinrichtungen der Verbände der Krankenkassen oder der Krankenkassen in Vollzeitlehrgängen durchzuführen. Die Vollzeitlehrgänge sollen insgesamt 600 Unterrichtsstunden umfassen.
 - **(3)** Während der praktischen Fortbildung soll der Fortzubildende unter Anleitung hierfür qualifizierter Angestellter mit Funktionen vertraut gemacht werden, die den im Fortbildungsrahmenplan ausgewiesenen Inhalten entsprechen. Die Leitung und Überwachung der praktischen Fortbildung obliegt einem persönlich, fachlich sowie berufs- und arbeitspädagogisch geeigneten Angestellten.
 - **(4)** Soweit es die besonderen Verhältnisse bei den Betriebskrankenkassen erfordern, kann unter Beachtung des Fortbildungszieles bei der Durchführung der Fortbildung von der Gliederung der Fortbildungsabschnitte und von Absatz 3 abgewichen werden.

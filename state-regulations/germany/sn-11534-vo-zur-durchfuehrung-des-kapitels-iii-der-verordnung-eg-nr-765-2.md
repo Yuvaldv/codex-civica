@@ -25,7 +25,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 1  Änderung der Sächsischen Bauprodukten- und Bauartenverordnung
 
-- Die Verordnung des Sächsischen Staatsministeriums des Innern über die Regelungen für Bauprodukte und Bauarten nach Bauordnungsrecht (Sächsische Bauprodukten- und Bauartenverordnung – [SächsBauPAVO](https://www.revosax.sachsen.de/Text.link?stid=1966)) vom 29. Juli 2004 (SächsGVBl. S. 403), zuletzt geändert durch Artikel 2 der Verordnung vom 8. Dezember 2009 (SächsGVBl. S. 594, 597), wird wie folgt geändert:
+- Die Verordnung des Sächsischen Staatsministeriums des Innern über die Regelungen für Bauprodukte und Bauarten nach Bauordnungsrecht (Sächsische Bauprodukten- und Bauartenverordnung – [SächsBauPAVO](../../state-laws/germany/sn-1966-g-zum-2-rundfunkaenderungsstv-und-aend-g-durchfuehrung-rundfunkst.md)) vom 29. Juli 2004 (SächsGVBl. S. 403), zuletzt geändert durch Artikel 2 der Verordnung vom 8. Dezember 2009 (SächsGVBl. S. 594, 597), wird wie folgt geändert:
   - **1.** In § 1 ist die Angabe „das zuletzt durch Artikel 8a des Gesetzes vom 6. Januar 2004 (BGBl. I S. 2, 15) geändert worden ist“ durch die Angabe „das zuletzt durch Artikel 76 der Verordnung vom 31. Oktober 2006 (BGBl. I S. 2407, 2416) geändert worden ist“ zu ersetzen.
   - **2.** § 3 wird wie folgt gefasst:
     - „§ 3 <br/> Zuständigkeit für die Marktüberwachung nach der Richtlinie 89/106/EWG harmonisierter Bauprodukte

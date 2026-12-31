@@ -16,7 +16,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## Verordnung des Sächsischen Staatsministeriums der Justiz über die Ausbildung und Prüfung der Gerichtsvollzieherinnen und Gerichtsvollzieher (Gerichtsvollzieherausbildungs- und Prüfungsverordnung – GVAPVO)
 
-- erlassen als Artikel 1 der Verordnung des Sächsischen Staatsministeriums der Justiz zur Neufassung der Verordnung über die Ausbildung und Prüfung der Gerichtsvollzieherinnen und Gerichtsvollzieher
+- erlassen als Artikel 1 der [Verordnung des Sächsischen Staatsministeriums der Justiz zur Neufassung der Verordnung über die Ausbildung und Prüfung der Gerichtsvollzieherinnen und Gerichtsvollzieher](./sn-21742-gerichtsvollzieherausbildungs-und-pruefungsverordnung.md)
 
 - Vom 30. Oktober 2026
   - Inhaltsübersicht

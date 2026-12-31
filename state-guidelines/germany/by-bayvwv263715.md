@@ -658,11 +658,11 @@ generated_by: "pipeline/germany/bavaria.py"
 - **1.** Sache des Auftraggebers ist es, Namen, Wohnort und Wohnung der Person genau zu bezeichnen, an die zugestellt werden soll (Zustellungsadressat).
 - **2.** Bei einer Zustellung, die eine Zahlung an den Auftraggeber zur Folge haben kann, ist ein etwa vom Auftraggeber übergebenes Überweisungsformular dem zuzustellenden Schriftstück beizufügen.
 
-### § 3 Zustellung an Angehörige der Bundeswehr, der Bereitschaftspolizei oder der Bundespolizei<br/>(zu § [20](#p_250) Abs. 3 GVGA) <span id="p_232" />
+### § 3 Zustellung an Angehörige der Bundeswehr, der Bereitschaftspolizei oder der Bundespolizei<br/>(zu § 20 Abs. 3 GVGA) <span id="p_232" />
 
 - Eine Ersatzzustellung an kasernierte Angehörige der Bundeswehr, der Bereitschaftspolizei und der Bundespolizei ist nicht zulässig, wenn der Zustellungsempfänger nicht in der gemeinschaftlichen Unterkunft wohnt, sondern eine eigene Wohnung hat, sei es auch innerhalb des Kasernenbereichs. Ist ein solcher Zustellungsempfänger nicht sogleich erreichbar, so ist beim Innendienstleiter oder dessen Vertreter die Wohnung des Zustellungsempfängers zu ermitteln (für Zustellungen an Soldaten vgl. Abschnitt A Nrn. 1 bis 6 und Nr. 9 des Erlasses des Bundesministers der Verteidigung vom 23. Juli 1998, VMBl S. 246, zuletzt geändert durch Erlass vom 14. Juni 2004, VMBl S. 109).
 
-### § 4 Zustellung an untergebrachte Personen<br/>(zu § [20](#p_250) Abs. 3 GVGA) <span id="p_233" />
+### § 4 Zustellung an untergebrachte Personen<br/>(zu § 20 Abs. 3 GVGA) <span id="p_233" />
 
 - Die Zustellung an eine untergebrachte Person selbst wird in Anwesenheit eines Bediensteten der Anstaltsverwaltung ausgeführt, sofern dies die Anstaltsordnung vorsieht.
 
@@ -789,12 +789,12 @@ generated_by: "pipeline/germany/bavaria.py"
 
 ### § 27 Tätigkeit des Gerichtsvollziehers <span id="p_257" />
 
-- **1.** Im Falle des § [26](#p_256) Buchst. a ist das Angebot Sache des Schuldners. Wird die Leistung in Gegenwart des Gerichtsvollziehers von dem Schuldner oder einem Dritten angeboten, so hat der Gerichtsvollzieher den Hergang lediglich zu beurkunden.
-- **2.** Im Falle des § [26](#p_256) Buchst. b hat der Gerichtsvollzieher im Namen des Auftraggebers und nach dessen etwaigen Weisungen dem Gläubiger zu erklären, dass er die Erfüllung anbiete und ihn zur Annahme auffordere, und zugleich die Erfüllung tatsächlich anzubieten. Hat der Auftraggeber dem Gerichtsvollzieher eine schriftliche Erklärung über das Angebot und die Aufforderung zur Annahme übergeben, so hat sie der Gerichtsvollzieher dem Gläubiger nach den für Zustellungen außerhalb des Prozesses geltenden Vorschriften (§ [29](#p_30) GVGA) zuzustellen. Das tatsächliche Angebot erfolgt in der Regel dadurch, dass der Gerichtsvollzieher den zu leistenden Gegenstand mitbringt, ihn dem Gläubiger vorzeigt und sich bereit erklärt, ihn entsprechend der mündlich abgegebenen oder zugestellten Erklärung zu übergeben. Ist der Gegenstand an dem Ort zu übergeben, an dem er sich befindet, so hat der Gerichtsvollzieher dem Gläubiger zu erklären, dass er in den Stand gesetzt und bereit sei, den zu leistenden Gegenstand gegen Empfangsbestätigung zu übergeben, und ihn aufzufordern, sich zur Übergabe einzufinden. Wird die Annahme verweigert oder keine Antwort erteilt, so ist der angebotene Gegenstand dem Auftraggeber zurückzugeben.
+- **1.** Im Falle des § 26 Buchst. a ist das Angebot Sache des Schuldners. Wird die Leistung in Gegenwart des Gerichtsvollziehers von dem Schuldner oder einem Dritten angeboten, so hat der Gerichtsvollzieher den Hergang lediglich zu beurkunden.
+- **2.** Im Falle des § 26 Buchst. b hat der Gerichtsvollzieher im Namen des Auftraggebers und nach dessen etwaigen Weisungen dem Gläubiger zu erklären, dass er die Erfüllung anbiete und ihn zur Annahme auffordere, und zugleich die Erfüllung tatsächlich anzubieten. Hat der Auftraggeber dem Gerichtsvollzieher eine schriftliche Erklärung über das Angebot und die Aufforderung zur Annahme übergeben, so hat sie der Gerichtsvollzieher dem Gläubiger nach den für Zustellungen außerhalb des Prozesses geltenden Vorschriften (§ [29](#p_30) GVGA) zuzustellen. Das tatsächliche Angebot erfolgt in der Regel dadurch, dass der Gerichtsvollzieher den zu leistenden Gegenstand mitbringt, ihn dem Gläubiger vorzeigt und sich bereit erklärt, ihn entsprechend der mündlich abgegebenen oder zugestellten Erklärung zu übergeben. Ist der Gegenstand an dem Ort zu übergeben, an dem er sich befindet, so hat der Gerichtsvollzieher dem Gläubiger zu erklären, dass er in den Stand gesetzt und bereit sei, den zu leistenden Gegenstand gegen Empfangsbestätigung zu übergeben, und ihn aufzufordern, sich zur Übergabe einzufinden. Wird die Annahme verweigert oder keine Antwort erteilt, so ist der angebotene Gegenstand dem Auftraggeber zurückzugeben.
 
 ### § 28 Protokoll <span id="p_258" />
 
-- **1.** In den Fällen der §§ [26](#p_256), [27](#p_257) hat der Gerichtsvollzieher ein Protokoll aufzunehmen, das insbesondere zu enthalten hat:
+- **1.** In den Fällen der §§ 26, 27 hat der Gerichtsvollzieher ein Protokoll aufzunehmen, das insbesondere zu enthalten hat:
   - **a)** den Namen des Auftraggebers und der Person, der die Leistung angeboten werden soll;
   - **b)** eine genaue Bezeichnung der angebotenen Leistung und die Angabe der etwa verlangten Gegenleistung;
   - **c)** Angaben über Ort und Zeit des Angebots;

@@ -72,4 +72,4 @@ generated_by: "pipeline/germany/saxony.py"
 ## Anlage 2 (zu § 3 Abs. 3 Satz 1)
 
 - Siegel (nur im Original)
-  - **1** Siehe [Bek. vom 13. Mai 2026](https://www.revosax.sachsen.de/vorschrift/21575) (SächsABl. S. 523)
+  - **1** Siehe [Bek. vom 13. Mai 2026](../../state-guidelines/germany/sn-21575-bek-zur-hopfendvo.md) (SächsABl. S. 523)

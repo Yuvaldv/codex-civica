@@ -16,7 +16,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## Gesetz über den Verfassungsschutz im Freistaat Sachsen (Sächsisches Verfassungsschutzgesetz – SächsVSG)
 
-- erlassen als Artikel 1 des [ Gesetzes zur Neuregelung des Nachrichtendienstrechts](https://www.revosax.sachsen.de/vorschrift/20970)
+- erlassen als Artikel 1 des [ Gesetzes zur Neuregelung des Nachrichtendienstrechts](./sn-20970-g-neuregelung-des-nachrichtendienstrechts.md)
 
 - Vom 22. Juli 2024
 

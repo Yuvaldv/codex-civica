@@ -61,7 +61,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## IV. Elektronischer Dienstausweis
 
-- **1.** Der Dienstausweis kann auch in Form einer Kunststoffkarte im Visitenkartenformat ausgegeben werden. Für die Gestaltung gilt die [VwV Erscheinungsbild](./sn-12484-vwv-erscheinungsbild.md) vom 10. Juni 2024 (SächsABl. S. 652). Die Ziffer II Nummer 4 findet keine Anwendung. Der Dienstausweis gilt abweichend von Ziffer III Nummer 1 Satz 1 längstens zehn Jahre. In den Fällen der Ziffer III Nummer 1 Satz 3 ist der Dienstausweis neu auszustellen.
+- **1.** Der Dienstausweis kann auch in Form einer Kunststoffkarte im Visitenkartenformat ausgegeben werden. Für die Gestaltung gilt die [VwV Erscheinungsbild](./sn-20890-vwv-erscheinungsbild.md) vom 10. Juni 2024 (SächsABl. S. 652). Die Ziffer II Nummer 4 findet keine Anwendung. Der Dienstausweis gilt abweichend von Ziffer III Nummer 1 Satz 1 längstens zehn Jahre. In den Fällen der Ziffer III Nummer 1 Satz 3 ist der Dienstausweis neu auszustellen.
 
 - **2.** Der Dienstausweis nach Nummer 1 kann mit einem Chip oder Magnetstreifen versehen und für weitere Funktionen genutzt werden („Elektronischer Dienstausweis“). Weitere Funktionen können beispielsweise die Bedienung von Zugangskontrollsystemen oder die Nutzung von Arbeitszeiterfassungssystemen sein. Die Bediensteten sind in geeigneter Form über die weiteren Funktionen und alle auf dem Dienstausweis gespeicherten Daten zu informieren.
 

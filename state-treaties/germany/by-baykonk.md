@@ -34,18 +34,18 @@ generated_by: "pipeline/germany/bavaria.py"
 
 ### Artikel 2 <span id="p_4" />
 
-- <sup>1</sup>Orden und religiöse Kongregationen können den kanonischen Bestimmungen gemäß frei gegründet werden. <sup>2</sup>Sie unterliegen von seiten des Staates keiner Einschränkung in bezug auf ihre Niederlassungen, die Zahl und – vorbehaltlich der Bestimmung des Art. 13 § [2](#p_54) – die Eigenschaften ihrer Mitglieder sowie bezüglich der Lebensweise nach ihren kirchlich genehmigten Regeln.<br/> <sup>3</sup>Soweit sie bisher die Rechte einer öffentlichen Körperschaft genossen haben, bleiben ihnen diese gewahrt; die übrigen erlangen Rechtsfähigkeit oder die Rechte einer öffentlichen Körperschaft nach den für alle Bürger oder Gesellschaften geltenden gesetzlichen Bestimmungen. <sup>4</sup>Ihr Eigentum und ihre anderen Rechte werden ihnen gewährleistet. <sup>5</sup>In bezug auf den Erwerb, den Besitz und die Verwaltung ihres Vermögens sowie in der Ordnung ihrer Angelegenheiten unterliegen sie keiner besonderen staatlichen Beschränkung oder Aufsicht.
+- <sup>1</sup>Orden und religiöse Kongregationen können den kanonischen Bestimmungen gemäß frei gegründet werden. <sup>2</sup>Sie unterliegen von seiten des Staates keiner Einschränkung in bezug auf ihre Niederlassungen, die Zahl und – vorbehaltlich der Bestimmung des Art. 13 § 2 – die Eigenschaften ihrer Mitglieder sowie bezüglich der Lebensweise nach ihren kirchlich genehmigten Regeln.<br/> <sup>3</sup>Soweit sie bisher die Rechte einer öffentlichen Körperschaft genossen haben, bleiben ihnen diese gewahrt; die übrigen erlangen Rechtsfähigkeit oder die Rechte einer öffentlichen Körperschaft nach den für alle Bürger oder Gesellschaften geltenden gesetzlichen Bestimmungen. <sup>4</sup>Ihr Eigentum und ihre anderen Rechte werden ihnen gewährleistet. <sup>5</sup>In bezug auf den Erwerb, den Besitz und die Verwaltung ihres Vermögens sowie in der Ordnung ihrer Angelegenheiten unterliegen sie keiner besonderen staatlichen Beschränkung oder Aufsicht.
 
 ## Artikel 3<sup>\*</sup>
 
 ### § 1 <span id="p_5" />
 
-- <sup>1</sup>Der Staat unterhält an den Universitäten Augsburg, München (Ludwig-Maximilians-Universität), Passau, Regensburg und Würzburg sowie an der Gesamthochschule Bamberg katholisch-theologische Fachbereiche in dem durch die Bedürfnisse von Forschung und Lehre nach Art. [4](#p_43) §§ [1](#p_53) und [2](#p_54) gebotenen Umfang. <sup>2</sup>Jeder dieser Fachbereiche umfaßt auch mindestens einen Lehrstuhl für die Didaktik des katholischen Religionsunterrichtes.
+- <sup>1</sup>Der Staat unterhält an den Universitäten Augsburg, München (Ludwig-Maximilians-Universität), Passau, Regensburg und Würzburg sowie an der Gesamthochschule Bamberg katholisch-theologische Fachbereiche in dem durch die Bedürfnisse von Forschung und Lehre nach Art. 4 §§ 1 und 2 gebotenen Umfang. <sup>2</sup>Jeder dieser Fachbereiche umfaßt auch mindestens einen Lehrstuhl für die Didaktik des katholischen Religionsunterrichtes.
 - **\*** Vgl. den Notenwechsel zwischen dem Freistaat Bayern und dem Heiligen Stuhl zur Verlängerung der Regelung über ruhende Fakultäten der Universitäten Bamberg und Passau vom 15. Dezember 2023 (GVBl. S. 10, BayRS 01-5-5-WK).
 
 ### § 2 <span id="p_6" />
 
-- An den in § [1](#p_53) genannten theologischen Fachbereichen werden Professoren und andere Personen, die zur Lehre berechtigt sind, vom Staate erst ernannt oder zugelassen oder Lehraufträge erteilt, wenn gegen die in Aussicht genommenen Kandidaten von dem zuständigen Diözesanbischof keine Erinnerung erhoben worden ist.
+- An den in § 1 genannten theologischen Fachbereichen werden Professoren und andere Personen, die zur Lehre berechtigt sind, vom Staate erst ernannt oder zugelassen oder Lehraufträge erteilt, wenn gegen die in Aussicht genommenen Kandidaten von dem zuständigen Diözesanbischof keine Erinnerung erhoben worden ist.
 
 ### § 3 <span id="p_7" />
 
@@ -53,22 +53,22 @@ generated_by: "pipeline/germany/bavaria.py"
 
 ### § 4 <span id="p_8" />
 
-- <sup>1</sup>Der Staat unterhält an den Universitäten Erlangen-Nürnberg und Bayreuth in einem für das erziehungswissenschaftliche Studium zuständigen Fachbereich mindestens je einen Lehrstuhl für katholische Theologie und einen Lehrstuhl für die Didaktik des katholischen Religionsunterrichtes.<br/> <sup>2</sup>Bei der Besetzung dieser Lehrstühle gelten die §§ [2](#p_54) und [3](#p_52) entsprechend. <sup>3</sup>Die Vorschlagslisten für die Besetzung dieser Lehrstühle werden für die Universität Bayreuth von katholisch-theologischen Fachbereich der Gesamthochschule Bamberg, für die Universität Erlangen-Nürnberg vom katholisch-theologischen Fachbereich der Universität Würzburg erstellt. <sup>4</sup>Für die Inhaber der Lehrstühle wird in dem Fachbereich, dem sie angehören, ein gemeinsames Institut errichtet.
+- <sup>1</sup>Der Staat unterhält an den Universitäten Erlangen-Nürnberg und Bayreuth in einem für das erziehungswissenschaftliche Studium zuständigen Fachbereich mindestens je einen Lehrstuhl für katholische Theologie und einen Lehrstuhl für die Didaktik des katholischen Religionsunterrichtes.<br/> <sup>2</sup>Bei der Besetzung dieser Lehrstühle gelten die §§ 2 und 3 entsprechend. <sup>3</sup>Die Vorschlagslisten für die Besetzung dieser Lehrstühle werden für die Universität Bayreuth von katholisch-theologischen Fachbereich der Gesamthochschule Bamberg, für die Universität Erlangen-Nürnberg vom katholisch-theologischen Fachbereich der Universität Würzburg erstellt. <sup>4</sup>Für die Inhaber der Lehrstühle wird in dem Fachbereich, dem sie angehören, ein gemeinsames Institut errichtet.
 
 ### § 5 <span id="p_9" />
 
-- <sup>1</sup>Der Staat unterhält an den Universitäten Augsburg, Erlangen-Nürnberg, München (Ludwig-Maximilians-Universität), Passau, Regensburg und Würzburg sowie an der Gesamthochschule Bamberg in einem für das erziehungswissenschaftliche Studium zuständigen Fachbereich je einen Lehrstuhl für Philosophie, für Gesellschaftswissenschaften und für Pädagogik, gegen deren Inhaber hinsichtlich ihres katholisch-kirchlichen Standpunktes keine Erinnerung zu erheben ist. <sup>2</sup>Bei der Besetzung dieser Lehrstühle gilt § [2](#p_54) entsprechend.
+- <sup>1</sup>Der Staat unterhält an den Universitäten Augsburg, Erlangen-Nürnberg, München (Ludwig-Maximilians-Universität), Passau, Regensburg und Würzburg sowie an der Gesamthochschule Bamberg in einem für das erziehungswissenschaftliche Studium zuständigen Fachbereich je einen Lehrstuhl für Philosophie, für Gesellschaftswissenschaften und für Pädagogik, gegen deren Inhaber hinsichtlich ihres katholisch-kirchlichen Standpunktes keine Erinnerung zu erheben ist. <sup>2</sup>Bei der Besetzung dieser Lehrstühle gilt § 2 entsprechend.
 
 ## Artikel 4<sup>\*</sup>
 
 ### § 1 <span id="p_10" />
 
-- Das Lehrangebot in den katholisch-theologischen Fachbereichen der in Art. [3](#p_52) § [1](#p_53) genannten Hochschulen muß vornehmlich den Bedürfnissen des priesterlichen Berufes, daneben denen anderer seelsorgerischer Dienste nach Maßgabe der kirchlichen Vorschriften Rechnung tragen.
+- Das Lehrangebot in den katholisch-theologischen Fachbereichen der in Art. 3 § 1 genannten Hochschulen muß vornehmlich den Bedürfnissen des priesterlichen Berufes, daneben denen anderer seelsorgerischer Dienste nach Maßgabe der kirchlichen Vorschriften Rechnung tragen.
 - **\*** Vgl. den Notenwechsel zwischen dem Freistaat Bayern und dem Heiligen Stuhl zur Verlängerung der Regelung über ruhende Fakultäten der Universitäten Bamberg und Passau vom 15. Dezember 2023 (GVBl. S. 10, BayRS 01-5-5-WK).
 
 ### § 2 <span id="p_11" />
 
-- Das Lehrangebot in den katholisch-theologischen Fachbereichen der in Artikel [3](#p_52) § [1](#p_53) genannten Hochschulen muß ferner den Erfordernissen der Lehrerbildung entsprechen, soweit Studenten
+- Das Lehrangebot in den katholisch-theologischen Fachbereichen der in Artikel 3 § 1 genannten Hochschulen muß ferner den Erfordernissen der Lehrerbildung entsprechen, soweit Studenten
   - **a)** katholische Religionslehre als Unterrichtsfach,
   - **b)** katholische Religionslehre im Rahmen der Didaktiken der Grund- oder Hauptschule oder
   - **c)** katholische Theologie im Rahmen des erziehungswissenschaftlichen Studiums
@@ -76,11 +76,11 @@ generated_by: "pipeline/germany/bavaria.py"
 
 ### § 3 <span id="p_12" />
 
-- Für die in Artikel [3](#p_52) § [4](#p_43) genannten Lehrstühle gilt § [2](#p_54) Buchstaben b und c entsprechend.
+- Für die in Artikel 3 § 4 genannten Lehrstühle gilt § 2 Buchstaben b und c entsprechend.
 
 ### § 4 <span id="p_13" />
 
-- Der in den §§ [1](#p_53)-[3](#p_52) vorgesehene Unterricht ist in Übereinstimmung mit den Grundsätzen der katholischen Kirche zu erteilen.
+- Der in den §§ 1-3 vorgesehene Unterricht ist in Übereinstimmung mit den Grundsätzen der katholischen Kirche zu erteilen.
 
 ### § 5 <span id="p_14" />
 
@@ -116,7 +116,7 @@ generated_by: "pipeline/germany/bavaria.py"
 
 ### § 4 <span id="p_19" />
 
-- <sup>1</sup>Die Katholische Universität hat das Recht, ohne weitere staatliche Mitwirkung in den in Art. [5](#p_44) § [1](#p_53) genannten wissenschaftlichen und Fachhochschulstudiengängen auf Grund von Prüfungsordnungen, die in ihren Anforderungen den an den staatlichen Hochschulen geltenden Prüfungsordnungen gleichwertig sind, Hochschulprüfungen abzunehmen, Zeugnisse zu erteilen und die akademischen Grade zu verleihen, die in vergleichbaren Fächern von staatlichen Hochschulen unter gleichen Voraussetzungen verliehen werden. <sup>2</sup>Die Verleihung des Doktorgrades in allen in § [1](#p_53) genannten wissenschaftlichen Studiengängen sowie die Feststellung der Lehrbefähigung setzen ein wissenschaftliches Studium voraus. <sup>3</sup>Die Hochschulprüfungen, Hochschulgrade und Zeugnisse verleihen die gleichen Berechtigungen wie die Prüfungen, Grade und Zeugnisse gleicher Studiengänge an staatlichen Hochschulen. <sup>4</sup>Das an der Katholischen Universität abgeschlossene Studium ist ein abgeschlossenes Hochschulstudium im Sinne des allgemeinen Hochschulrechtes. <sup>5</sup>Prüfungen im Rahmen der Aus- und Fortbildung der Priester richten sich ausschließlich nach kirchlichem Recht, soweit auf Grund der Prüfungen keine akademischen Grade verliehen werden.
+- <sup>1</sup>Die Katholische Universität hat das Recht, ohne weitere staatliche Mitwirkung in den in Art. 5 § 1 genannten wissenschaftlichen und Fachhochschulstudiengängen auf Grund von Prüfungsordnungen, die in ihren Anforderungen den an den staatlichen Hochschulen geltenden Prüfungsordnungen gleichwertig sind, Hochschulprüfungen abzunehmen, Zeugnisse zu erteilen und die akademischen Grade zu verleihen, die in vergleichbaren Fächern von staatlichen Hochschulen unter gleichen Voraussetzungen verliehen werden. <sup>2</sup>Die Verleihung des Doktorgrades in allen in § 1 genannten wissenschaftlichen Studiengängen sowie die Feststellung der Lehrbefähigung setzen ein wissenschaftliches Studium voraus. <sup>3</sup>Die Hochschulprüfungen, Hochschulgrade und Zeugnisse verleihen die gleichen Berechtigungen wie die Prüfungen, Grade und Zeugnisse gleicher Studiengänge an staatlichen Hochschulen. <sup>4</sup>Das an der Katholischen Universität abgeschlossene Studium ist ein abgeschlossenes Hochschulstudium im Sinne des allgemeinen Hochschulrechtes. <sup>5</sup>Prüfungen im Rahmen der Aus- und Fortbildung der Priester richten sich ausschließlich nach kirchlichem Recht, soweit auf Grund der Prüfungen keine akademischen Grade verliehen werden.
 
 ### § 5 <span id="p_20" />
 
@@ -172,7 +172,7 @@ generated_by: "pipeline/germany/bavaria.py"
 
 ### § 5 <span id="p_32" />
 
-- Art. [3](#p_52) § [3](#p_52) gilt entsprechend.
+- Art. 3 § 3 gilt entsprechend.
 
 ### § 6 <span id="p_33" />
 
@@ -262,11 +262,11 @@ generated_by: "pipeline/germany/bavaria.py"
 
 ### § 2 <span id="p_48" />
 
-- <sup>1</sup>Desgleichen müssen bei Orden und religiösen Kongregationen sowie bei deren Niederlassungen die Obern, die in Bayern ihren Sitz haben, deutsche Staatsangehörigkeit besitzen. <sup>2</sup>Unberührt bleibt das Recht der Ordensobern mit anderer Staatsangehörigkeit, die ihren Sitz im Ausland haben, persönlich oder durch ihren Vertreter ihre Häuser in Bayern visitieren sowie das Recht der Ordenskleriker, ihre philosophisch-theologischen Studien an ihren Ordensschulen nach Maßgabe des c. 1365 Cod. iur. can. zurückzulegen an Stelle der in § [1](#p_53) Buchst. c genannten Anstalten.
+- <sup>1</sup>Desgleichen müssen bei Orden und religiösen Kongregationen sowie bei deren Niederlassungen die Obern, die in Bayern ihren Sitz haben, deutsche Staatsangehörigkeit besitzen. <sup>2</sup>Unberührt bleibt das Recht der Ordensobern mit anderer Staatsangehörigkeit, die ihren Sitz im Ausland haben, persönlich oder durch ihren Vertreter ihre Häuser in Bayern visitieren sowie das Recht der Ordenskleriker, ihre philosophisch-theologischen Studien an ihren Ordensschulen nach Maßgabe des c. 1365 Cod. iur. can. zurückzulegen an Stelle der in § 1 Buchst. c genannten Anstalten.
 
 ### § 3 <span id="p_49" />
 
-- Bei kirchlichem und staatlichem Einverständnis kann von den in §§ [1](#p_53) und [2](#p_54) genannten Erfordernissen abgesehen werden.
+- Bei kirchlichem und staatlichem Einverständnis kann von den in §§ 1 und 2 genannten Erfordernissen abgesehen werden.
 
 ## Artikel 14
 
@@ -300,17 +300,17 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - Bei der Unterzeichnung des am heutigen Tage zwischen dem Heiligen Stuhl und dem Freistaat Bayern geschlossenen Vertrages sind folgende übereinstimmende Erklärungen abgegeben worden, die einen integrierenden Bestandteil des Vertrages bilden:
 
-### Zu Artikel [3](#p_52) §§ [2](#p_54) und [3](#p_52) <span id="p_56" />
+### Zu Artikel 3 §§ 2 und 3 <span id="p_56" />
 
-- <sup>1</sup>Die Erklärung des zuständigen Diözesanbischofs, daß gegen den in Aussicht genommenen Kandidaten keine Erinnerung erhoben wird, bedeutet zugleich das Einverständnis, daß der Kandidat Mitglied des theologischen Fachbereiches wird.<br/> <sup>2</sup>Die Anwendung des Art. [3](#p_52) § [3](#p_52) hat daher zur Folge, daß der Lehrer aus dem theologischen Fachbereich ausscheidet.
+- <sup>1</sup>Die Erklärung des zuständigen Diözesanbischofs, daß gegen den in Aussicht genommenen Kandidaten keine Erinnerung erhoben wird, bedeutet zugleich das Einverständnis, daß der Kandidat Mitglied des theologischen Fachbereiches wird.<br/> <sup>2</sup>Die Anwendung des Art. 3 § 3 hat daher zur Folge, daß der Lehrer aus dem theologischen Fachbereich ausscheidet.
 - **\*** Vom 4. September 1974
 
-### Zu Artikel [3](#p_52) §§ [1](#p_53) und [5](#p_44) <span id="p_57" />
+### Zu Artikel 3 §§ 1 und 5 <span id="p_57" />
 
-- **(1)** Bis zur Errichtung des katholisch-theologischen Fachbereiches und der drei in Art. [3](#p_52) § [5](#p_44) genannten Lehrstühle und der damit verbundenen Auflösung der Philosophisch-Theologischen Hochschule Passau gelten Art. 3 §§ 1 und 2, sowie Art. 4 § 1 in der Fassung des Konkordats vom 29. März 1924 für die Philosophisch-Theologische Hochschule weiter.
+- **(1)** Bis zur Errichtung des katholisch-theologischen Fachbereiches und der drei in Art. 3 § 5 genannten Lehrstühle und der damit verbundenen Auflösung der Philosophisch-Theologischen Hochschule Passau gelten Art. 3 §§ 1 und 2, sowie Art. 4 § 1 in der Fassung des Konkordats vom 29. März 1924 für die Philosophisch-Theologische Hochschule weiter.
 - **(2)** Der Freistaat Bayern wird sich bemühen, daß für die Professoren der Philosophisch-Theologischen Hochschule Passau, die nicht im Wege des üblichen Berufungsverfahrens an den katholisch-theologischen Fachbereich einer Universität oder Gesamthochschule berufen werden, ausreichende Lehr- und Forschungsmöglichkeiten gewährleistet werden.
 
-### Zu Artikel [5](#p_44) § [1](#p_53) <span id="p_58" />
+### Zu Artikel 5 § 1 <span id="p_58" />
 
 - **(1)12** <sup>1</sup>Der Träger der Katholischen Universität unterliegt der für kirchliche Stiftungen vorgesehenen Aufsicht. <sup>2</sup>Die staatliche Aufsicht über die Katholische Universität beschränkt sich auf die Rechtsaufsicht.
 - **(2)1234** <sup>1</sup>Die wirtschaftliche und rechtliche Stellung der Lehrenden ist gesichert, wenn der Träger als kirchlicher Verband die Rechtsverhältnisse seiner Beamten und Seelsorger den Vorschriften des staatlichen Beamtenrechts entsprechend regelt. <sup>2</sup>An Stelle des Trägers (Stiftung) kann auch ein anderer kirchlicher Verband, z.B. die Diözese (Körperschaft des öffentlichen Rechts) oder ein Verband der Diözesen, die Rechtsverhältnisse der Beamten und Seelsorger den Vorschriften des staatlichen Beamtenrechts entsprechend regeln. <sup>3</sup>An Stelle des Trägers kann auch ein anderer kirchlicher Verband die an der Katholischen Universität Tätigen anstellen. <sup>4</sup>Sofern der Träger oder an seiner Stelle ein kirchlicher Verband die Rechtsverhältnisse seiner Beamten und Seelsorger entsprechend den einschlägigen Vorschriften des staatlichen Beamtenrechts regelt, stellt der Freistaat Bayern im Rahmen des geltenden Bundesrechts die Tätigkeit beim Träger oder dem kirchlichen Verband einer Tätigkeit im Dienst eines öffentlich-rechtlichen Dienstherrn bei der Festsetzung des Besoldungsdienstalters und der ruhegehaltsfähigen Dienstzeit gleich. <sup>5</sup>Der Träger, oder an seiner Stelle ein kirchlicher Verband, wird unter der gleichen Voraussetzung die Tätigkeit bei einem öffentlich-rechtlichen Dienstherrn bei der Festsetzung des Besoldungsdienstalters und der Berechnung der ruhegehaltsfähigen Dienstzeit entsprechend behandeln.
@@ -319,12 +319,12 @@ generated_by: "pipeline/germany/bavaria.py"
 - **(5)** <sup>1</sup>Die Studienbewerber müssen die Voraussetzungen für die Aufnahme in eine entsprechende staatliche Hochschule erfüllen; für theologische Studiengänge können Ausnahmen gemacht werden, soweit nicht die Verwendung als hauptamtlich tätiger staatlicher Lehrer angestrebt wird. <sup>2</sup>Dem Träger steht es frei, für die Immatrikulation der Studierenden, die Zurücknahme der Immatrikulation und die Exmatrikulation zusätzliche Bedingungen festzulegen, die aus der besonderen Eigenart einer Katholischen Universität herrühren.
 - **(6)** <sup>1</sup>Ist der Zugang zu einzelnen Studiengängen an deutschen Hochschulen beschränkt, weil die Zahl der Studienbewerber die Gesamtzahl der verfügbaren Studienplätze übersteigt, läßt die Universität die Bewerber im Rahmen der für sie ermittelten Zulassungszahlen zu. <sup>2</sup>Bei der Berechnung der Zulassungszahlen werden die gleichen Grundsätze wie bei den staatlichen Hochschulen angewendet. <sup>3</sup>Die Katholische Universität beteiligt sich, soweit erforderlich, am zentralen Vergabeverfahren. <sup>4</sup>Die Rechte des Trägers der Hochschule aus Absatz 5 Satz 2 werden dadurch nicht berührt.
 
-### Zu Artikel [5](#p_44) §§ [1](#p_53) und [2](#p_54) <span id="p_59" />
+### Zu Artikel 5 §§ 1 und 2 <span id="p_59" />
 
-- **(1)** <sup>1</sup>Die Einrichtung von anderen als den in § [1](#p_53) gewährleisteten Studiengängen ist nach Maßgabe der Bestimmungen des Bayerischen Hochschulgesetzes möglich, doch findet in diesen Fällen § [2](#p_54) keine Anwendung. <sup>2</sup>Höhere Anforderungen, die sich aus solchen Studiengängen an die zentrale Verwaltung und an die zentralen Einrichtungen ergeben, werden nicht ersetzt.
+- **(1)** <sup>1</sup>Die Einrichtung von anderen als den in § 1 gewährleisteten Studiengängen ist nach Maßgabe der Bestimmungen des Bayerischen Hochschulgesetzes möglich, doch findet in diesen Fällen § 2 keine Anwendung. <sup>2</sup>Höhere Anforderungen, die sich aus solchen Studiengängen an die zentrale Verwaltung und an die zentralen Einrichtungen ergeben, werden nicht ersetzt.
 - **(2)** <sup>1</sup>Der Träger der Katholischen Universität wird an den gemeinsamen Beratungen des Staatsministeriums für Unterricht und Kultus mit den Hochschulen über Aufstellung und Fortschreibung der staatlichen Hochschulplanungen beteiligt. <sup>2</sup>Bei der Festlegung der Ausbauziele der Katholischen Universität hält er sich in den gewährleisteten Studiengängen an den Rahmen der bayerischen Hochschulgesamtplanung. <sup>3</sup>Unbeschadet der Natur und der Ziele der Katholischen Universität wird deren Träger nach Möglichkeit dazu beitragen, daß der Freistaat Bayern Zuschüsse Dritter zu den Kosten der Katholischen Universität erhält.
 
-### Zu Artikel [5](#p_44) § [2](#p_54) <span id="p_60" />
+### Zu Artikel 5 § 2 <span id="p_60" />
 
 - **(1)** Für die Bemessung des vergleichbaren Aufwandes werden die für die staatlichen bayerischen Hochschulen geltenden Personal-, Flächen- und Kostenrichtwerte angewendet.
 - **(2)** <sup>1</sup>Der Ausbau der Katholischen Universität erfolgt zeitlich abgestimmt mit der Entwicklung des staatlichen Hochschulwesens. <sup>2</sup>Der Gesamtbetrag des Kostenersatzes für die Investitionen wird in einem angemessenen Verhältnis zu den Aufwendungen des Staates für die staatlichen Hochschulen bereitgestellt. <sup>3</sup>Der erreichte Ausbaustand ist zu berücksichtigen.
@@ -332,39 +332,39 @@ generated_by: "pipeline/germany/bavaria.py"
 - **(4)** Der Aufwendungsersatz für nicht auf Personalstellen bezogene Personalkosten und für Sachkosten kann einvernehmlich zwischen dem Staat und dem Träger der Katholischen Universität pauschal festgelegt werden.
 - **(5)** Für die zur Vorbereitung des Studienbetriebs der Wirtschaftswissenschaftlichen Fakultät anfallenden Kosten (auch für Investitionen) leistet der Staat Aufwendungsersatz in Höhe von 85 vom Hundert, soweit der Aufwand nach der Erteilung des Planungsauftrags für den Umbau des Gebäudes für die Wirtschaftswissenschaftliche Fakultät anfällt.
 
-### Zu Artikel [5](#p_44) § [3](#p_52) <span id="p_61" />
+### Zu Artikel 5 § 3 <span id="p_61" />
 
 - Der Träger kann die Ordnungen (Grundordnung, Studienordnungen, Prüfungsordnungen) entweder selbst erlassen oder den Erlaß den zuständigen Hochschulgremien übertragen.<br/>
   - Der Vorbehalt des staatlichen Einvernehmens wird dadurch nicht berührt.
 
-### Zu Artikel [5](#p_44) § [4](#p_43) <span id="p_62" />
+### Zu Artikel 5 § 4 <span id="p_62" />
 
 - <sup>1</sup>Die allgemeine staatliche Aufsicht über die Hochschulprüfungen, die insbesondere sicherzustellen hat, daß die Prüfungen unter Beachtung der jeweils geltenden Rechtsvorschriften abgenommen werden, bleibt gewahrt. <sup>2</sup>Der Staat wird jedoch keinen Prüfungsvorsitzenden bestellen.
 
-### Zu Artikel [5](#p_44) § [5](#p_44) <span id="p_63" />
+### Zu Artikel 5 § 5 <span id="p_63" />
 
 - **(1)** Der Staat wird die schulpraktische Ausbildung der Studenten für das Lehramt der Katholischen Universität in gleicher Weise sicherstellen wie diejenige der Studenten staatlicher Hochschulen.
 - **(2)** Der Staat wird die Professoren der Katholischen Universität als Prüfer bei den staatlichen Prüfungen in gleicher Weise einsetzen, wie dies bei Professoren der staatlichen Hochschulen der Fall ist.
 
-### Zu Artikel [6](#p_33) §§ [3](#p_52), [4](#p_43) und [5](#p_44) <span id="p_64" />
+### Zu Artikel 6 §§ 3, 4 und 5 <span id="p_64" />
 
-- Die Bestimmungen des Art. [6](#p_33) §§ [3](#p_52), [4](#p_43) und [5](#p_44) gelten für die Volksschulen.
+- Die Bestimmungen des Art. 6 §§ 3, 4 und 5 gelten für die Volksschulen.
 
-### Zu Artikel [7](#p_34) § [1](#p_53) <span id="p_65" />
+### Zu Artikel 7 § 1 <span id="p_65" />
 
 - Sollten neben oder an Stelle von Schularten, in denen Religionsunterricht eingeführt ist, neue Schularten mit vergleichbaren Bildungszielen eingerichtet werden, bleibt der Religionsunterricht auch in diesen neuen Schulen gewährleistet.
 
-### Zu Artikel [7](#p_34) § [7](#p_34) <span id="p_66" />
+### Zu Artikel 7 § 7 <span id="p_66" />
 
 - An Volksschulen, Sondervolksschulen, Berufsschulen und Berufsfachschulen können außerdem Religionspädagogen als hauptberufliche Lehrkräfte verwendet werden, die in der Regel mindestens in Fachhochschulstudiengängen ausgebildet worden sind.
 
-### Zu Artikel [7](#p_34) § [7](#p_34) <span id="p_67" />
+### Zu Artikel 7 § 7 <span id="p_67" />
 
 - <sup>1</sup>Zwischen den Vertragspartnern besteht grundsätzlich Einverständnis darüber, daß Geistliche aufgrund ihrer Berufsausbildung für den Religionsunterricht an allen Schulen befähigt sind. <sup>2</sup>Über die Verwendung derselben auch in der Zukunft werden zur gegebenen Zeit zwischen Kirche und Staat die entsprechenden Regelungen getroffen.
 
-### Zu Artikel 13 § [1](#p_53) <span id="p_68" />
+### Zu Artikel 13 § 1 <span id="p_68" />
 
-- Es besteht Einverständnis, daß bei ausländischen Geistlichen, die in der Seelsorge für Ausländer tätig sind, von den in Art. 13 § [1](#p_53) genannten Erfordernissen abgesehen wird.
+- Es besteht Einverständnis, daß bei ausländischen Geistlichen, die in der Seelsorge für Ausländer tätig sind, von den in Art. 13 § 1 genannten Erfordernissen abgesehen wird.
 
 ## ZUSATZPROTOKOLL <br/>zum Bayerischen Konkordat vom 29. März 1924, <br/>zuletzt geändert durch den Vertrag vom 8. Juni 1988
 
@@ -374,7 +374,7 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - im Einvernehmen, das zwischen dem Heiligen Stuhl und dem Freistaat Bayern bestehende Konkordat unangetastet fortbestehen zu lassen,
 
-- zugleich mit der Bereitschaft, bei eventuell sich ergebenden Fragen und Problemen im Geist von Art. 15 § [1](#p_53) des Konkordates gemeinsam eine freundschaftliche Lösung herbeizuführen,
+- zugleich mit der Bereitschaft, bei eventuell sich ergebenden Fragen und Problemen im Geist von Art. 15 § 1 des Konkordates gemeinsam eine freundschaftliche Lösung herbeizuführen,
 
 - wird zwischen dem Heiligen Stuhl,
 
@@ -394,17 +394,17 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - Dr. Edmund Stoiber,
 
-- nachstehendes Zusatzprotokoll zu Art. [3](#p_52) §§ [1](#p_53) und [4](#p_43) und Art. [4](#p_43) § [1](#p_53) des Konkordates vereinbart:
+- nachstehendes Zusatzprotokoll zu Art. 3 §§ 1 und 4 und Art. 4 § 1 des Konkordates vereinbart:
 
-- (1) – Der Heilige Stuhl und der Freistaat Bayern stimmen darin überein, dass für die katholisch-theologischen Fachbereiche (Fakultäten) der Universitäten Bamberg und Passau die Verpflichtung des Freistaates Bayern gemäß Art. [4](#p_43) § [1](#p_53), in der Lehre auch den Bedürfnissen des priesterlichen Berufes Rechnung zu tragen und einen Diplom-Studiengang in Fachtheologie einzurichten, sowie die Verpflichtung des Freistaates Bayern gemäß Art. [4](#p_43) § [2](#p_54) zur Erbringung des Lehrangebotes für das vertiefte Studium katholische Religionslehre für den Zeitraum von fünfzehn Jahren ab Inkrafttreten dieses Vertrages ruhen. Während dieser Zeit bestehen beide Einrichtungen als Institute für katholische Theologie fort; ihr Status als Theologische Fakultät ruht. Spätestens drei Jahre vor Ablauf dieser Frist muss über das weitere „Ruhen“ erneut zwischen den Vertragspartnern gemäß den konkordatsrechtlichen Maßgaben verhandelt werden.<sup>1</sup>
+- (1) – Der Heilige Stuhl und der Freistaat Bayern stimmen darin überein, dass für die katholisch-theologischen Fachbereiche (Fakultäten) der Universitäten Bamberg und Passau die Verpflichtung des Freistaates Bayern gemäß Art. 4 § 1, in der Lehre auch den Bedürfnissen des priesterlichen Berufes Rechnung zu tragen und einen Diplom-Studiengang in Fachtheologie einzurichten, sowie die Verpflichtung des Freistaates Bayern gemäß Art. 4 § 2 zur Erbringung des Lehrangebotes für das vertiefte Studium katholische Religionslehre für den Zeitraum von fünfzehn Jahren ab Inkrafttreten dieses Vertrages ruhen. Während dieser Zeit bestehen beide Einrichtungen als Institute für katholische Theologie fort; ihr Status als Theologische Fakultät ruht. Spätestens drei Jahre vor Ablauf dieser Frist muss über das weitere „Ruhen“ erneut zwischen den Vertragspartnern gemäß den konkordatsrechtlichen Maßgaben verhandelt werden.<sup>1</sup>
 
-- (2) – Unter Wahrung der beamtenrechtlichen Vorgaben kann die Zahl der Lehrstühle an den katholischtheologischen Fachbereichen (Fakultäten) der Universitäten Bamberg und Passau während der Zeit des „Ruhens“ auf fünf gekürzt werden. Die verbleibenden Lehrstühle müssen sowohl den Erfordernissen gemäß Art. [4](#p_43) § [2](#p_54) als auch den Bedürfnissen anderer seelsorgerischer Dienste im Sinn des Art. [4](#p_43) § [1](#p_53) bzw. den Schwerpunktsetzungen der Institute genügen. Art. [3](#p_52) §§ [2](#p_54) und [3](#p_52) bleiben gültig.<sup>2</sup>
+- (2) – Unter Wahrung der beamtenrechtlichen Vorgaben kann die Zahl der Lehrstühle an den katholischtheologischen Fachbereichen (Fakultäten) der Universitäten Bamberg und Passau während der Zeit des „Ruhens“ auf fünf gekürzt werden. Die verbleibenden Lehrstühle müssen sowohl den Erfordernissen gemäß Art. 4 § 2 als auch den Bedürfnissen anderer seelsorgerischer Dienste im Sinn des Art. 4 § 1 bzw. den Schwerpunktsetzungen der Institute genügen. Art. 3 §§ 2 und 3 bleiben gültig.<sup>2</sup>
 
-- (3) – Von der Besetzung und Vorbehaltung der Lehrstühle gemäß Art. [3](#p_52) § [4](#p_43) an den Universitäten Erlangen-Nürnberg und Bayreuth wird für die in Absatz 1 vereinbarte Zeit des „Ruhens“ abgesehen. Sollte dort sich vorzeitig ein erhöhter Bedarf nach einem Lehrangebot zur Ausbildung von Religionslehrern ergeben, wird der Freistaat in Absprache mit dem Heiligen Stuhl dieser Nachfrage entsprechen.<sup>3</sup>
+- (3) – Von der Besetzung und Vorbehaltung der Lehrstühle gemäß Art. 3 § 4 an den Universitäten Erlangen-Nürnberg und Bayreuth wird für die in Absatz 1 vereinbarte Zeit des „Ruhens“ abgesehen. Sollte dort sich vorzeitig ein erhöhter Bedarf nach einem Lehrangebot zur Ausbildung von Religionslehrern ergeben, wird der Freistaat in Absprache mit dem Heiligen Stuhl dieser Nachfrage entsprechen.<sup>3</sup>
 
-- (4) – Die Universitäten Bamberg und Passau können auf Vorschlag der Institute und aufgrund entsprechender Studien- und Prüfungsordnungen, die von beiden Vertragspartnern anerkannt bzw. genehmigt sind, Graduierungen im Bereich anderer seelsorgerischer Dienste im Sinne des Art. [4](#p_43) § [1](#p_53) und im Bereich ihrer Schwerpunktsetzung verleihen. Künftige Graduierungen im Bereich der Lehrerbildung gemäß Art. [4](#p_43) § [2](#p_54) richten sich nach jenen an den anderen bayerischen Lehrerbildungsstätten im Sinne der Art. [3](#p_52) § [1](#p_53) und Art. [4](#p_43) § [2](#p_54). Staatlich und kanonisch gültige akademische Grade in Fachtheologie (z.B. Dipl. theol.; Lic. theol.; Dr. theol.) können jedoch nicht verliehen werden.
+- (4) – Die Universitäten Bamberg und Passau können auf Vorschlag der Institute und aufgrund entsprechender Studien- und Prüfungsordnungen, die von beiden Vertragspartnern anerkannt bzw. genehmigt sind, Graduierungen im Bereich anderer seelsorgerischer Dienste im Sinne des Art. 4 § 1 und im Bereich ihrer Schwerpunktsetzung verleihen. Künftige Graduierungen im Bereich der Lehrerbildung gemäß Art. 4 § 2 richten sich nach jenen an den anderen bayerischen Lehrerbildungsstätten im Sinne der Art. 3 § 1 und Art. 4 § 2. Staatlich und kanonisch gültige akademische Grade in Fachtheologie (z.B. Dipl. theol.; Lic. theol.; Dr. theol.) können jedoch nicht verliehen werden.
 
-- (5) – Für die katholisch-theologischen Fachbereiche (Fakultäten) der Universitäten Augsburg, München (Ludwig-Maximilians-Universität), Regensburg und Würzburg bleibt die vereinbarte zahlenmäßige Ausstattung mit Lehrstühlen/Professuren für Philosophie und Theologie – ohne zahlenmäßige Einbeziehung der Lehrstühle gemäß Art. [3](#p_52) § [5](#p_44) – erhalten.<sup>4</sup>
+- (5) – Für die katholisch-theologischen Fachbereiche (Fakultäten) der Universitäten Augsburg, München (Ludwig-Maximilians-Universität), Regensburg und Würzburg bleibt die vereinbarte zahlenmäßige Ausstattung mit Lehrstühlen/Professuren für Philosophie und Theologie – ohne zahlenmäßige Einbeziehung der Lehrstühle gemäß Art. 3 § 5 – erhalten.<sup>4</sup>
 
 - (6) – Für derzeit im Diplom-Studiengang immatrikulierte Studierende, für Doktoranden und gegebenenfalls Lizentianden der katholisch-theologischen Fachbereiche (Fakultäten) in Bamberg und Passau sind zwischen (Erz-) Diözese und Universität bzw. zuständigem Staatsministerium Übergangsregelungen zu vereinbaren. Die Umsetzung von Professoren, deren Fach während der Zeit des „Ruhens“ der Fakultäten an den beiden Instituten nicht vertreten ist, auf Lehrstühle/Professuren anderer Fakultäten in Bayern oder, soweit aufgrund der fachlichen Qualifikation möglich, innerhalb der beiden Institute geschieht nach Maßgabe der beamtenrechtlichen Vorschriften und unbeschadet der bei Berufungen an katholisch-theologischen Fakultäten geltenden staatskirchenrechtlichen Regelungen.
 
@@ -430,7 +430,7 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - a) Die weitgehende Eigenständigkeit der Institute und auch ihre Einbindung in die akademische Gemeinschaft der Universität soll sicher gestellt werden. Über die Errichtung nach bayerischem Hochschulrecht und die rechtliche Einbindung der Institute in die Universität, insbesondere auch über deren Graduierungsrechte (vgl. Absatz 4), sind unbeschadet etwaiger Mitwirkungsrechte der Kirche aufgrund staatskirchenrechtlicher Vorgaben jeweils gesonderte Regelungen vor Ort zu treffen.
 
-- b) Die Vorschlagslisten für die Besetzung der Professuren werden für die Universität Bamberg von der katholisch-theologischen Fakultät der Universität Würzburg und für die Universität Passau von der katholisch-theologischen Fakultät der Universität Regensburg erstellt. Die Professoren der jeweiligen Institute sind Mitglieder der Berufungskommission. Die Rechte gemäß Art. [3](#p_52) §§ [2](#p_54) und [3](#p_52) des Konkordates nimmt der für das jeweilige Institut zuständige Diözesanbischof wahr.
+- b) Die Vorschlagslisten für die Besetzung der Professuren werden für die Universität Bamberg von der katholisch-theologischen Fakultät der Universität Würzburg und für die Universität Passau von der katholisch-theologischen Fakultät der Universität Regensburg erstellt. Die Professoren der jeweiligen Institute sind Mitglieder der Berufungskommission. Die Rechte gemäß Art. 3 §§ 2 und 3 des Konkordates nimmt der für das jeweilige Institut zuständige Diözesanbischof wahr.
 
 - 2\. Zu Absatz (2):
 
@@ -444,7 +444,7 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - a) An allen vier Fakultäten ist durch den Freistaat Bayern die von der kirchlichen Norm für alle Pflichtfächer an theologischen Fakultäten vorgesehene notwendige Mindestzahl von einer philosophischen und zwölf theologischen Professuren bzw. Lehrstühlen zu sichern. Unbeschadet der Professur für die Lehre der Philosophie sind demnach vereinbart: für München 16 theologische (eingeschlossen kanonistische) Professuren bzw. Lehrstühle (davon mindestens 12 in W3; die übrigen in W2), für Würzburg 14 (davon mindestens 11 in W3; die übrigen in W2), für Regensburg 12 (davon mindestens 7 in W3; die übrigen in W2), für Augsburg 12 (davon mindestens 6 in W3: im Zusammenhang mit einer philosophischen Schwerpunktbildung an der Universität kann eine der theologischen Professuren auch durch einen Philosophen besetzt werden).
 
-- b) Wenn ausnahmsweise die Lehre der Philosophie an einer der Fakultäten durch den philosophischen Lehrstuhl gemäß Art [3](#p_52) § [5](#p_44) zu leisten ist, kommt dem Diözesanbischof die Regelung aus Art. [3](#p_52) § [3](#p_52) des Konkordates analog zugute. Danach kann bei Beanstandungen gegenüber dem Staat eine Lehrtätigkeit des Inhabers des Philosophielehrstuhls gemäß Art. [3](#p_52) § [5](#p_44) im Rahmen der theologischen Ausbildung ausgeschlossen werden. Der Staat sorgt in einem solchen Fall für einen entsprechenden Ersatz.
+- b) Wenn ausnahmsweise die Lehre der Philosophie an einer der Fakultäten durch den philosophischen Lehrstuhl gemäß Art 3 § 5 zu leisten ist, kommt dem Diözesanbischof die Regelung aus Art. 3 § 3 des Konkordates analog zugute. Danach kann bei Beanstandungen gegenüber dem Staat eine Lehrtätigkeit des Inhabers des Philosophielehrstuhls gemäß Art. 3 § 5 im Rahmen der theologischen Ausbildung ausgeschlossen werden. Der Staat sorgt in einem solchen Fall für einen entsprechenden Ersatz.
 
 - München, den 19. Januar 2007
 

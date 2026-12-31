@@ -114,8 +114,8 @@ generated_by: "pipeline/germany/bavaria.py"
 - Die nachstehenden besonderen dienstrechtlichen Befugnisse werden wie folgt wahrgenommen:
 
 - **3.1.1** Für den jeweiligen Zuständigkeitsbereich durch das Zentrum Bayern Familie und Soziales, den Präsidenten oder die Präsidentin des Bayerischen Landessozialgerichts, die Präsidenten oder Präsidentinnen der Landesarbeitsgerichte München und Nürnberg und die Regierungen
-  - **–** die Entscheidung über angezeigte Nebentätigkeiten (§ 3 Abs. 4 [TV-L](../../state-treaties/germany/by-tv-l.md)),
-  - **–** die Zustimmung zur Annahme von Belohnungen und Geschenken (§ 3 Abs. 3 [TV-L](../../state-treaties/germany/by-tv-l.md)),
+  - **–** die Entscheidung über angezeigte Nebentätigkeiten (§ [3](../../state-treaties/germany/by-tv-l.md#p_3) Abs. 4 [TV-L](../../state-treaties/germany/by-tv-l.md)),
+  - **–** die Zustimmung zur Annahme von Belohnungen und Geschenken (§ [3](../../state-treaties/germany/by-tv-l.md#p_3) Abs. 3 [TV-L](../../state-treaties/germany/by-tv-l.md)),
   - **–** die Bewilligung von Elternzeit oder Teilzeitbeschäftigung nach dem [Bundeselterngeld- und Elternzeitgesetz (BEEG)](../../laws/germany/beeg.md) vom 5. Dezember 2006 – (vgl. FMS vom 26. Juli 2007 Az. 25 – P 2164 – 001 – 25 870/07 in der jeweils gültigen Fassung),
   - **–** die Bewilligung von Beurlaubung und Teilzeitbeschäftigung von Arbeitnehmern und Arbeitnehmerinnen (vgl. Bekanntmachung des Bayerischen Staatsministeriums der Finanzen vom 7. Dezember 2006, StAnz Nr. 50, FMBl S. 220, in der jeweils gültigen Fassung),
   - **–** die Bewilligung von Altersteilzeitarbeit nach dem Tarifvertrag zur Regelung von Altersteilzeitarbeit (TV ATZ) vom 5. Mai 1998 in der jeweils gültigen Fassung,
@@ -127,7 +127,7 @@ generated_by: "pipeline/germany/bavaria.py"
   - soweit nicht die Beschäftigungsbehörden oder -stellen (vgl. Nr. 3.1.2) zuständig sind.
 
 - **3.1.2** Durch die sonstigen Beschäftigungsbehörden und -stellen
-  - **–** die Zustimmung zur Annahme von Belohnungen und Geschenken (§ 3 Abs. 3 [TV-L](../../state-treaties/germany/by-tv-l.md)),
+  - **–** die Zustimmung zur Annahme von Belohnungen und Geschenken (§ [3](../../state-treaties/germany/by-tv-l.md#p_3) Abs. 3 [TV-L](../../state-treaties/germany/by-tv-l.md)),
   - **–** die Bewilligung von Elternzeit oder Teilzeitbeschäftigung nach dem [Bundeselterngeld- und Elternzeitgesetz (BEEG)](../../laws/germany/beeg.md) vom 5. Dezember 2006 (vgl. FMS vom 26. Juli 2007 Az. 25 – P 2164 – 001 – 25 870/07 in der jeweils gültigen Fassung),
   - **–** die Bewilligung von Beurlaubung und Teilzeitbeschäftigung von Arbeitnehmern und Arbeitnehmerinnen (vgl. Bekanntmachung des Bayerischen Staatsministeriums der Finanzen vom 7. Dezember 2006, StAnz Nr. 50, FMBl S. 220, in der jeweils gültigen Fassung),
   - **–** die Bewilligung von Altersteilzeitarbeit nach dem Tarifvertrag zur Regelung von Altersteilzeitarbeit (TV ATZ) vom 5. Mai 1998 in der jeweils gültigen Fassung,

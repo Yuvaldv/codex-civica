@@ -41,12 +41,12 @@ generated_by: "pipeline/germany/bavaria.py"
   - **2.1.4** die Zustimmung zur Annahme von Belohnungen und Geschenken.
 
 - **2.2** Die Beschäftigungsbefugnis der unter den Nrn. 1.1.1 und 1.1.2 genannten Beschäftigungsbehörden umfasst zusätzlich
-  - **2.2.1** die Einstellung und Begründung von Arbeits- und Ausbildungsverhältnissen einschließlich der Entscheidung über die Anrechnung einschlägiger Berufserfahrung und förderlicher Zeiten gemäß § 16 Abs. 2 Sätze 2 bis 4 und Abs. 2a [TV-L](../../state-treaties/germany/by-tv-l.md),
+  - **2.2.1** die Einstellung und Begründung von Arbeits- und Ausbildungsverhältnissen einschließlich der Entscheidung über die Anrechnung einschlägiger Berufserfahrung und förderlicher Zeiten gemäß § [16](../../state-treaties/germany/by-tv-l.md#p_17) Abs. 2 Sätze 2 bis 4 und Abs. 2a [TV-L](../../state-treaties/germany/by-tv-l.md),
   - **2.2.2** die Feststellung der Eingruppierung,
   - **2.2.3** die vorübergehende, vertretungsweise oder dauerhafte Übertragung einer höherwertigen Tätigkeit,
   - **2.2.4** die Höhergruppierung,
-  - **2.2.5** die Gewährung von Zulagen mit Ausnahme der Zulage gemäß § 16 Abs. 5 [TV-L](../../state-treaties/germany/by-tv-l.md),
-  - **2.2.6** die Veränderung von Stufenlaufzeiten gemäß § 17 Abs. 2 [TV-L](../../state-treaties/germany/by-tv-l.md),
+  - **2.2.5** die Gewährung von Zulagen mit Ausnahme der Zulage gemäß § [16](../../state-treaties/germany/by-tv-l.md#p_17) Abs. 5 [TV-L](../../state-treaties/germany/by-tv-l.md),
+  - **2.2.6** die Veränderung von Stufenlaufzeiten gemäß § [17](../../state-treaties/germany/by-tv-l.md#p_18) Abs. 2 [TV-L](../../state-treaties/germany/by-tv-l.md),
   - **2.2.7** die Verlängerung befristeter Arbeitsverhältnisse,
   - **2.2.8** über den jeweiligen eigenen Dienstbereich hinausgehende Abordnungen und Versetzungen, soweit das Einvernehmen der aufnehmenden Stelle vorliegt,
   - **2.2.9** die Beantragung von Förderleistungen und die Mehrfachanrechnung von schwerbehinderten Menschen gemäß § 76 [SGB IX](../../laws/germany/sgb_9_2018.md),

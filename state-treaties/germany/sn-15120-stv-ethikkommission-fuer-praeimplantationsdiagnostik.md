@@ -113,5 +113,5 @@ generated_by: "pipeline/germany/saxony.py"
 - Dresden, den 01.07.2014
 - Für den Freistaat Thüringen <br/> Die Ministerin für Soziales, Familie und Gesundheit <br/> Heike Taubert
 - Erfurt, den 10.07.2014
-  - **1** zu § 4 Absatz 4: [Bekanntmachung über die gemeinsame Errichtung einer Ethikkommission für Präimplantationsdiagnostik bei der Landesärztekammer Baden-Württemberg](https://www.revosax.sachsen.de/vorschrift/21230) vom 28. Mai 2025 (SächsABl. S. 632)
+  - **1** zu § 4 Absatz 4: [Bekanntmachung über die gemeinsame Errichtung einer Ethikkommission für Präimplantationsdiagnostik bei der Landesärztekammer Baden-Württemberg](../../state-guidelines/germany/sn-21230-bek-4-absatz-4-staatsvertrag-praeimplantationsdiagnostik.md) vom 28. Mai 2025 (SächsABl. S. 632)
   - **2** in Kraft: 8. Juli 2015 \[siehe [Bekanntmachung vom 10. Juli 2015](../../state-guidelines/germany/sn-16227-ik-stv-ethikkommission.md) (SächsGVBl. S. 462)\]

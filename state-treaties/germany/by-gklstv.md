@@ -113,7 +113,7 @@ generated_by: "pipeline/germany/bavaria.py"
 
 ## § 5 Vorstand <span id="p_5" />
 
-- **(1)** <sup>1</sup>Die Anstalt wird von einem Vorstand geleitet, der die Geschäfte der Anstalt in eigener Verantwortung nach kaufmännischen Grundsätzen unter Beachtung der Sorgfalt eines ordentlichen und gewissenhaften Geschäftsleiters führt. <sup>2</sup>Er ist an die Beschlüsse der Gewährträgerversammlung gebunden. <sup>3</sup>Der Vorstand hat der Gewährträgerversammlung nach Maßgabe der Satzung regelmäßig über die beabsichtigte Geschäftspolitik und den Gang der Geschäfte zu berichten. <sup>4</sup>Er vertritt die Anstalt gerichtlich und außergerichtlich; § [4](#p_25) Abs. 3 Satz 2 bleibt unberührt.
+- **(1)** <sup>1</sup>Die Anstalt wird von einem Vorstand geleitet, der die Geschäfte der Anstalt in eigener Verantwortung nach kaufmännischen Grundsätzen unter Beachtung der Sorgfalt eines ordentlichen und gewissenhaften Geschäftsleiters führt. <sup>2</sup>Er ist an die Beschlüsse der Gewährträgerversammlung gebunden. <sup>3</sup>Der Vorstand hat der Gewährträgerversammlung nach Maßgabe der Satzung regelmäßig über die beabsichtigte Geschäftspolitik und den Gang der Geschäfte zu berichten. <sup>4</sup>Er vertritt die Anstalt gerichtlich und außergerichtlich; § 4 Abs. 3 Satz 2 bleibt unberührt.
 - **(2)** § 93 Abs. 1, Abs. 2 Satz 1 und 2 sowie Abs. 6 des [Aktiengesetzes](../../laws/germany/aktg.md) ist in Bezug auf den Vorstand entsprechend anzuwenden.
 
 ## § 6 Glücksspielaufsicht <span id="p_6" />
@@ -139,7 +139,7 @@ generated_by: "pipeline/germany/bavaria.py"
 ## § 10 Haftung <span id="p_10" />
 
 - **(1)** Die Vertragsländer haften als Gewährträger für die Verbindlichkeiten der Anstalt, soweit für Gläubiger aus dem Vermögen der Anstalt Befriedigung nicht zu erlangen ist.
-- **(2)** <sup>1</sup>Der auf das jeweilige Vertragsland entfallende Anteil an der Gewährträgerhaftung entspricht dem durchschnittlichen Anteil des jeweiligen Vertragslandes im Rahmen der Gewinn- und Lotteriesteuerverteilung nach § [9](#p_30) in den letzten drei Jahren vor Eintritt des Haftungsfalls nach Absatz 1. <sup>2</sup>Sind bei Eintritt des Haftungsfalls weniger als drei Jahre seit Inkrafttreten dieses Staatsvertrags vergangen, bestimmt sich die Haftung nach dem durchschnittlichen Anteil des jeweiligen Vertragslandes seit Gründung der Anstalt.
+- **(2)** <sup>1</sup>Der auf das jeweilige Vertragsland entfallende Anteil an der Gewährträgerhaftung entspricht dem durchschnittlichen Anteil des jeweiligen Vertragslandes im Rahmen der Gewinn- und Lotteriesteuerverteilung nach § 9 in den letzten drei Jahren vor Eintritt des Haftungsfalls nach Absatz 1. <sup>2</sup>Sind bei Eintritt des Haftungsfalls weniger als drei Jahre seit Inkrafttreten dieses Staatsvertrags vergangen, bestimmt sich die Haftung nach dem durchschnittlichen Anteil des jeweiligen Vertragslandes seit Gründung der Anstalt.
 
 ## § 11 Satzung <span id="p_11" />
 
@@ -153,21 +153,21 @@ generated_by: "pipeline/germany/bavaria.py"
 
 ## § 13 Aufbringung der Mittel <span id="p_13" />
 
-- **(1)** Die für die Wahrnehmung ihrer Aufgaben erforderlichen Mittel erhält die Anstalt aus der Einbringung der mit Ablauf des 30. Juni 2012 aufgelösten Anstalten NKL und SKL (Altanstalten) im Wege der Gesamtrechtsnachfolge gemäß § [12](#p_33) Abs. 1.
+- **(1)** Die für die Wahrnehmung ihrer Aufgaben erforderlichen Mittel erhält die Anstalt aus der Einbringung der mit Ablauf des 30. Juni 2012 aufgelösten Anstalten NKL und SKL (Altanstalten) im Wege der Gesamtrechtsnachfolge gemäß § 12 Abs. 1.
 - **(2)** Die Vertragsländer werden sicherstellen, dass die Anstalt zum 1. Juli 2012 über ein Nettovermögen (Summe der Aktiva abzüglich Verbindlichkeiten einschließlich Rückstellungen) von mindestens 25 Millionen Euro verfügt.
-- **(3)** <sup>1</sup>Der von den Trägerländern der jeweiligen Altanstalten im Wege der Gesamtrechtsnachfolge nach § [12](#p_33) Abs. 1 einzubringende Anteil am Nettovermögen der Anstalt bemisst sich nach Absatz 5. <sup>2</sup>Weicht der tatsächlich auf diesem Weg eingebrachte Anteil am Nettovermögen der Anstalt von den Vorgaben des Absatzes 5 ab, findet im Innenverhältnis zwischen den Vertragsländern ein Ausgleich nach Maßgabe der Absätze 6 und 7 statt.
+- **(3)** <sup>1</sup>Der von den Trägerländern der jeweiligen Altanstalten im Wege der Gesamtrechtsnachfolge nach § 12 Abs. 1 einzubringende Anteil am Nettovermögen der Anstalt bemisst sich nach Absatz 5. <sup>2</sup>Weicht der tatsächlich auf diesem Weg eingebrachte Anteil am Nettovermögen der Anstalt von den Vorgaben des Absatzes 5 ab, findet im Innenverhältnis zwischen den Vertragsländern ein Ausgleich nach Maßgabe der Absätze 6 und 7 statt.
 - **(4)** im Folgenden gilt:
-  - **1.** „Soll-Anteil“ ist der von den Trägerländern der jeweiligen Altanstalt nach Absatz 5 im Wege der Gesamtrechtsnachfolge nach § [12](#p_33) Abs. 1 zum 1. Juli 2012 einzubringende Anteil an dem Nettovermögen der Anstalt.
-  - **2.** „Ist-Anteil“ ist der Anteil der Trägerländer der jeweiligen Altanstalt an dem im Wege der Gesamtrechtsnachfolge nach § [12](#p_33) Abs. 1 auf die Anstalt übergegangenen Nettovermögen zum Stand 1. Juli 2012.
+  - **1.** „Soll-Anteil“ ist der von den Trägerländern der jeweiligen Altanstalt nach Absatz 5 im Wege der Gesamtrechtsnachfolge nach § 12 Abs. 1 zum 1. Juli 2012 einzubringende Anteil an dem Nettovermögen der Anstalt.
+  - **2.** „Ist-Anteil“ ist der Anteil der Trägerländer der jeweiligen Altanstalt an dem im Wege der Gesamtrechtsnachfolge nach § 12 Abs. 1 auf die Anstalt übergegangenen Nettovermögen zum Stand 1. Juli 2012.
   - **3.** „Differenz-Anteil“ ist der Anteil am Nettovermögen der Anstalt, um den ein Ist-Anteil den Soll-Anteil übersteigt oder hinter ihm zurückbleibt.
   - **4.** „Ausgleichsbetrag“ ist das Produkt des Differenz-Anteils mit dem Nettovermögen der Anstalt zum 1. Juli 2012.
 - **(5)** <sup>1</sup>Der Soll-Anteil der Trägerländer der NKL an der Aufbringung der Mittel nach Absatz 1 entspricht der Summe der Anteile der Trägerländer der NKL an dem für 2011 gültigen Königsteiner Schlüssel. <sup>2</sup>Satz 1 gilt für den Soll-Anteil der Trägerländer der SKL entsprechend.
 - **(6)** <sup>1</sup>Unterschreitet der Ist-Anteil der Trägerländer einer Altanstalt den Soll-Anteil nach Absatz 5, so steht der Anstalt ein Anspruch auf Erstattung des Ausgleichsbetrages zuzüglich Zinsen in Höhe von einem Prozentpunkt über dem Basiszinssatz ab dem 1. Juli 2012 gegen die Trägerländer der jeweiligen Altanstalt als Gesamtschuldner zu. <sup>2</sup>Die Verteilung im innenverhältnis zwischen den Trägerländern dieser Altanstalt erfolgt nach dem für 2011 gültigen Königsteiner Schlüssel. <sup>3</sup>Der Anspruch der Anstalt wird ab dem 1. Januar 2015 durch Verrechnung mit den Anteilen der Trägerländer der Altanstalt am Ergebnis der Anstalt gemäß § 9 Abs. 2 abgegolten.
-- **(7)** Übersteigt der ist-Anteil der Trägerländer einer Altanstalt den Soll-Anteil nach Absatz 5, so wird ab dem 1. Januar 2015 der Ausgleichsbetrag an die Trägerländer dieser Altanstalt aus dem Ergebnis der Anstalt vor Verteilung des Gewinns nach § [9](#p_30) bezahlt, zuzüglich Zinsen in Höhe von einem Prozentpunkt über dem Basiszinssatz seit 1. Juli 2012 im Innenverhältnis der Trägerländer dieser Altanstalt gilt der Verteilungsmaßstab nach Absatz 6 Satz 2.
+- **(7)** Übersteigt der ist-Anteil der Trägerländer einer Altanstalt den Soll-Anteil nach Absatz 5, so wird ab dem 1. Januar 2015 der Ausgleichsbetrag an die Trägerländer dieser Altanstalt aus dem Ergebnis der Anstalt vor Verteilung des Gewinns nach § 9 bezahlt, zuzüglich Zinsen in Höhe von einem Prozentpunkt über dem Basiszinssatz seit 1. Juli 2012 im Innenverhältnis der Trägerländer dieser Altanstalt gilt der Verteilungsmaßstab nach Absatz 6 Satz 2.
 
 ## § 14 Grundkapital <span id="p_14" />
 
-- <sup>1</sup>Die Anstalt wird mit einem Grundkapital von zwei Millionen Euro ausgestattet. <sup>2</sup>Die Vertragsländer leisten die Einlagen auf das Grundkapital durch Sacheinlage des Vermögens der Altanstalten gemäß § [12](#p_33) Abs. 1.
+- <sup>1</sup>Die Anstalt wird mit einem Grundkapital von zwei Millionen Euro ausgestattet. <sup>2</sup>Die Vertragsländer leisten die Einlagen auf das Grundkapital durch Sacheinlage des Vermögens der Altanstalten gemäß § 12 Abs. 1.
 
 ## § 15 Personalvertretung <span id="p_15" />
 
@@ -177,7 +177,7 @@ generated_by: "pipeline/germany/bavaria.py"
 
 ## § 16 Institutionelle Übergangsregelungen <span id="p_16" />
 
-- **(1)** Bis zur Beschlussfassung über die Satzung nach § [11](#p_32) gilt die als Anlage beigefügte Gründungssatzung.
+- **(1)** Bis zur Beschlussfassung über die Satzung nach § 11 gilt die als Anlage beigefügte Gründungssatzung.
 - **(2)** <sup>1</sup>Der Erste Vorstand der Anstalt besteht aus den jeweils zwei Personen, die für die Altanstalten bis zum Ablauf des 30. Juni 2012 Geschäftsleitungsaufgaben wahrgenommen haben. <sup>2</sup>Die Mitglieder des Ersten Vorstands sind nicht einzelvertretungsberechtigt.
 - **(3)** <sup>1</sup>Die Vertragsländer tragen dafür Sorge, dass spätestens bis zum 31. Juli 2012 die konstituierende Sitzung der Gewährträgerversammlung stattfinden wird. <sup>2</sup>Sie wird vorbereitet und geleitet vom Vertreter des Landes, das bei Vertragsschluss den Vorsitz in der Finanzministerkonferenz führt.
 - **(4)** <sup>1</sup>Nach der Gründung der Anstalt werden unverzüglich Personalvertretungen in den Dienststellen Hamburg und München gewählt. <sup>2</sup>Bis zur konstituierenden Sitzung des neuen Personalrats, längstens jedoch bis zum 31. Dezember 2012, führen die bisherigen Personalräte von NKL und SKL kommissarisch die Geschäfte einer Personalvertretung für ihren jeweiligen Betrieb.
@@ -192,8 +192,8 @@ generated_by: "pipeline/germany/bavaria.py"
 - **(1)** Dieser Vertrag ist für unbestimmte Zeit abgeschlossen.
 - **(2)** <sup>1</sup>Er kann von jedem der Vertragsländer mit einer Frist von einem Jahr zum Ende eines Geschäftsjahres, erstmals jedoch zum Ende des im Jahr 2014 auslaufenden Geschäftsjahres, gekündigt werden. <sup>2</sup>Die Kündigung ist gegenüber den übrigen Vertragsländern schriftlich zu erklären. <sup>3</sup>Die Kündigung wird erst wirksam, wenn für das kündigende Vertragsland der Staatsvertrag zum Glücksspielwesen in Deutschland oder ein ihm nachfolgender Vertrag nicht mehr gilt.
 - **(3)** <sup>1</sup>Im Falle der Kündigung durch ein Vertragsland bleibt der Vertrag zwischen den übrigen Ländern in Kraft. <sup>2</sup>Eine Anschlusskündigung ist nicht zulässig.
-- **(4)** Scheidet ein Vertragsland aus diesem Vertrag aus, erhält es als Abfindung den Anteil am Grundkapital und an den Rücklagen der Anstalt, der seinem Anteil am Gewinn nach § [9](#p_30) im Durchschnitt der letzten drei Geschäftsjahre entspricht.
-- **(5)** Wird die Anstalt aufgelöst, so wird ihr Vermögen nach Ablösung etwa bestehender Lasten und Verbindlichkeiten unter den Vertragsländern im Verhältnis ihrer Teilnahme am Gewinn nach § [9](#p_30) im Durchschnitt der letzten drei Geschäftsjahre verteilt.
+- **(4)** Scheidet ein Vertragsland aus diesem Vertrag aus, erhält es als Abfindung den Anteil am Grundkapital und an den Rücklagen der Anstalt, der seinem Anteil am Gewinn nach § 9 im Durchschnitt der letzten drei Geschäftsjahre entspricht.
+- **(5)** Wird die Anstalt aufgelöst, so wird ihr Vermögen nach Ablösung etwa bestehender Lasten und Verbindlichkeiten unter den Vertragsländern im Verhältnis ihrer Teilnahme am Gewinn nach § 9 im Durchschnitt der letzten drei Geschäftsjahre verteilt.
 
 ## § 19 Ergänzende Vereinbarungen <span id="p_19" />
 
@@ -254,7 +254,7 @@ generated_by: "pipeline/germany/bavaria.py"
   | – im Folgenden: „Anstalt“ oder „GKL“ – |
 
   - mit Sitz in der Freien und Hansestadt Hamburg und München errichtet.
-- **\*** Die Wiedergabe der Gründungssatzung der GKL Gemeinsame Klassenlotterie der Länder folgt ihrer Veröffentlichung in Brandenburg (vgl. G v. 21.6.2012, GVBl. I Nr. 28); zur Veröffentlichung der Satzung gem. § [11](#p_32) Abs. 2 des GKL-StV vgl. für Bayern: Bek. v. 24.7.2012 (FMBl. S. 375).
+- **\*** Die Wiedergabe der Gründungssatzung der GKL Gemeinsame Klassenlotterie der Länder folgt ihrer Veröffentlichung in Brandenburg (vgl. G v. 21.6.2012, GVBl. I Nr. 28); zur Veröffentlichung der Satzung gem. § 11 Abs. 2 des GKL-StV vgl. für Bayern: Bek. v. 24.7.2012 (FMBl. S. 375).
 
 ### § 2 Anstaltszweck, Aufgaben <span id="p_23" />
 
@@ -287,7 +287,7 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - **(1)** <sup>1</sup>Aufgabe der Gewährträgerversammlung ist es, den Vorstand bei der Leitung des Unternehmens zu beraten und zu überwachen. <sup>2</sup>Gegenstand der Beratung und Überwachung sind die Ordnungsmäßigkeit, Zweckmäßigkeit und Wirtschaftlichkeit der Geschäftsführung.
 - **(2)** <sup>1</sup>Die Gewährträgerversammlung beschließt jährlich über die Entlastung der Mitglieder des Vorstandes. <sup>2</sup>Durch die Entlastung billigt die Gewährträgerversammlung die Verwaltung der Anstalt durch die Mitglieder des Vorstandes. <sup>3</sup>Die Entlastung enthält keinen Verzicht auf Ersatzansprüche.
-- **(3)** Über die in § [4](#p_25) Abs. 5 GKL-Staatsvertrag und in dieser Satzung anderweitig bestimmten Aufgaben und Gegenstände hinaus bedürfen folgende Rechtshandlungen und Maßnahmen der vorherigen Zustimmung der Gewährträgerversammlung:
+- **(3)** Über die in § 4 Abs. 5 GKL-Staatsvertrag und in dieser Satzung anderweitig bestimmten Aufgaben und Gegenstände hinaus bedürfen folgende Rechtshandlungen und Maßnahmen der vorherigen Zustimmung der Gewährträgerversammlung:
   - **1.** Spiel- und Gewinnpläne, Lotteriebestimmungen sowie Spielbedingungen,
   - **2.** Geschäftsanweisungen, Betriebsvorschriften und Vertragsmuster für die Tätigkeiten von Dritten, die mit dem Vertrieb beauftragt werden,
   - **3.** Erwerb, Veräußerung oder Belastung von Grundstücken oder grundstücksgleichen Rechten,
@@ -311,17 +311,17 @@ generated_by: "pipeline/germany/bavaria.py"
   - <sup>3</sup>Der Geschäftsausschuss besteht aus dem Vorsitzenden der Gewährträgerversammlung, dessen Stellvertreter sowie fünf weiteren Mitgliedern.
 - **(3)** <sup>1</sup>Der Prüfungsausschuss befasst sich mit der Überwachung des Rechnungslegungsprozesses, der Wirksamkeit des internen Kontrollsystems, des Risikomanagementsystems und des internen Revisionssystems sowie der Abschlussprüfung, insbesondere mit der Vorprüfung der Unterlagen zum Jahresabschluss, der Überwachung der Unabhängigkeit des Abschlussprüfers und der vom Abschlussprüfer zusätzlich erbrachten Leistungen sowie der Vorbereitung der Wahl und der Beauftragung des Abschlussprüfers und von Prüfern für außerordentliche Prüfungen. <sup>2</sup>Der Prüfungsausschuss besteht aus bis zu fünf Mitgliedern. <sup>3</sup>Der Vorsitzende der Gewährträgerversammlung und dessen Stellvertreter sollen dem Prüfungsausschuss nicht angehören.
 - **(4)** <sup>1</sup>Der Personalausschuss bereitet die Beschlussfassung der Gewährträgerversammlung über die Bestellung, Anstellung, Abberufung und Kündigung der Mitglieder des Vorstandes vor. <sup>2</sup>Dem Personalausschuss gehören der Vorsitzende der Gewährträgerversammlung, dessen Steilvertreter sowie ein weiteres Mitglied an.
-- **(5)** <sup>1</sup>Die Personen, die neben dem Vorsitzenden und dem Stellvertreter der Gewährträgerversammlung den Ausschüssen angehören, werden für eine Amtszeit von zwei Jahren von der Gewährträgerversammlung aus ihrer Mitte gewählt. <sup>2</sup>§ [4](#p_25) Abs. 5 Satz 2 GKL-Staatsvertrag gilt entsprechend.
+- **(5)** <sup>1</sup>Die Personen, die neben dem Vorsitzenden und dem Stellvertreter der Gewährträgerversammlung den Ausschüssen angehören, werden für eine Amtszeit von zwei Jahren von der Gewährträgerversammlung aus ihrer Mitte gewählt. <sup>2</sup>§ 4 Abs. 5 Satz 2 GKL-Staatsvertrag gilt entsprechend.
 - **(6)** <sup>1</sup>Ausschüsse können eine Geschäftsordnung erhalten. <sup>2</sup>Über die Geschäftsordnung eines Ausschusses beschließt die Gewährträgerversammlung.
 - **(7)** Der Vorstand nimmt an den Sitzungen von Ausschüssen mit Ausnahme des Personalausschusses teil, sofern der Ausschuss nichts anderes beschließt.
-- **(8)** Beschlüsse von Ausschüssen können nur zustande kommen, wenn mehr als die Hälfte der Mitglieder des Ausschusses an der Beschlussfassung teilnehmen; § [4](#p_25) Abs. 5 gilt entsprechend.
+- **(8)** Beschlüsse von Ausschüssen können nur zustande kommen, wenn mehr als die Hälfte der Mitglieder des Ausschusses an der Beschlussfassung teilnehmen; § 4 Abs. 5 gilt entsprechend.
 - **(9)** <sup>1</sup>Jedes Ausschussmitglied verfügt über eine Stimme. <sup>2</sup>Ein Beschluss ist gefasst, wenn auf den Beschlussvorschlag eine Mehrheit der abgegebenen Stimmen entfällt, soweit in dieser Satzung oder dem Einsetzungsbeschluss nichts anderes bestimmt ist.
 - **(10)** Über die Ausschusssitzungen wird ein Protokoll angefertigt, welches der Gewährträgerversammlung in der Regel innerhalb von einem Monat nach der Sitzung zugeleitet werden soll.
 
 ### § 7 Vorstand <span id="p_28" />
 
 - **(1)** Der Vorstand besteht aus mindestens zwei Mitgliedern.
-- **(2)** <sup>1</sup>Die Vorstandsmitglieder vertreten die Anstalt gerichtlich und außergerichtlich, vorbehaltlich der Regelung des § [4](#p_25) Abs. 3 Satz 2 GKL-StV. <sup>2</sup>Soweit in der Geschäftsordnung und in dem Geschäftsverteilungsplan nichts anderes geregelt ist, vertreten zwei Vorstandsmitglieder die Anstalt jeweils gemeinsam.
+- **(2)** <sup>1</sup>Die Vorstandsmitglieder vertreten die Anstalt gerichtlich und außergerichtlich, vorbehaltlich der Regelung des § 4 Abs. 3 Satz 2 GKL-StV. <sup>2</sup>Soweit in der Geschäftsordnung und in dem Geschäftsverteilungsplan nichts anderes geregelt ist, vertreten zwei Vorstandsmitglieder die Anstalt jeweils gemeinsam.
 - **(3)** Der Vorstand kann im Rahmen der durch die Gewährträgerversammlung erlassenen Geschäftsordnung für den Vorstand die Vertretung der Anstalt durch Erteilung von Prokura oder Handlungsvollmacht anderweitig regeln.
 
 ### § 8 Berichtspflichten und Risikoüberwachung <span id="p_29" />
@@ -336,14 +336,14 @@ generated_by: "pipeline/germany/bavaria.py"
 
 ### § 9 Vertrieb der Lose <span id="p_30" />
 
-- **(1)** Sofern Dritte im Sinne von § [8](#p_29) Abs. 2 GKL-StV, insbesondere staatliche Lotterieeinnehmer und Verkaufsstellen, Glücksspiele der Anstalt vertreiben, erfolgt dies im Namen und für Rechnung der Anstalt.
+- **(1)** Sofern Dritte im Sinne von § 8 Abs. 2 GKL-StV, insbesondere staatliche Lotterieeinnehmer und Verkaufsstellen, Glücksspiele der Anstalt vertreiben, erfolgt dies im Namen und für Rechnung der Anstalt.
 - **(2)** <sup>1</sup>Näheres zum Verhältnis zwischen der Anstalt und den Dritten, zum Verhältnis zwischen den Dritten und den Käufern der Produkte der GKL sowie zu den Pflichten und Rechten der Anstalt und der Dritten wird in Geschäftsaufträgen, <sup>2</sup>Geschäftsanweisungen, Vertriebsverträgen und Betriebsvorschriften geregelt.
 
 ### § 10 Wirtschaftsführung <span id="p_31" />
 
-- **(1)** <sup>1</sup>Die GKL ist nach kaufmännischen Grundsätzen zu führen. <sup>2</sup>Bei der Wirtschaftsführung sind die Ziele und Aufgabenstellungen gemäß § [2](#p_23) Abs. 1 und die Grundsätze der Wirtschaftlichkeit und Sparsamkeit zu beachten.
+- **(1)** <sup>1</sup>Die GKL ist nach kaufmännischen Grundsätzen zu führen. <sup>2</sup>Bei der Wirtschaftsführung sind die Ziele und Aufgabenstellungen gemäß § 2 Abs. 1 und die Grundsätze der Wirtschaftlichkeit und Sparsamkeit zu beachten.
 - **(2)** <sup>1</sup> §§ 1 bis 87 sowie §§ 106 bis 109 der Haushaltsordnung der Freien und Hansestadt Hamburg vom 23. Dezember 1971, zuletzt geändert am 26. Januar 2010 (HmbGVBl. S. 108), finden mit Ausnahme des § 55 keine Anwendung. <sup>2</sup>Auf Beteiligungen finden die §§ 65 bis 69 entsprechende Anwendung.
-- **(3)** Beteiligt sich die GKL nach § [2](#p_23) Abs. 2 GKL-Staatsvertrag an Unternehmen, gelten die §§ 53 und 54 des [Haushaltsgrundsätzegesetzes (HGrG)](../../laws/germany/hgrg.md) vom 19. August 1969 (BGBl. I S. 1273), zuletzt geändert am 27. Mai 2010 (BGBl. I S. 671), in der jeweils geltenden Fassung entsprechend.
+- **(3)** Beteiligt sich die GKL nach § 2 Abs. 2 GKL-Staatsvertrag an Unternehmen, gelten die §§ 53 und 54 des [Haushaltsgrundsätzegesetzes (HGrG)](../../laws/germany/hgrg.md) vom 19. August 1969 (BGBl. I S. 1273), zuletzt geändert am 27. Mai 2010 (BGBl. I S. 671), in der jeweils geltenden Fassung entsprechend.
 
 ### § 11 Geschäftsjahr und Wirtschaftsplan <span id="p_32" />
 
@@ -364,7 +364,7 @@ generated_by: "pipeline/germany/bavaria.py"
 
 ### § 14 Bekanntmachungen <span id="p_35" />
 
-- <sup>1</sup>Bekanntmachungen der Anstalt werden im elektronischen Bundesanzeiger veröffentlicht. <sup>2</sup>§ [11](#p_32) Abs. 2 GKL-StV bleibt unberührt.
+- <sup>1</sup>Bekanntmachungen der Anstalt werden im elektronischen Bundesanzeiger veröffentlicht. <sup>2</sup>§ 11 Abs. 2 GKL-StV bleibt unberührt.
 
 ### § 15 Inkrafttreten <span id="p_36" />
 

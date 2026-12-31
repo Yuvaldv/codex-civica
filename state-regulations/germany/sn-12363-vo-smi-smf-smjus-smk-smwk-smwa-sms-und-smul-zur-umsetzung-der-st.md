@@ -241,7 +241,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 19  Änderung der Sächsischen Bauprodukten- und Bauartenverordnung
 
-- Die Verordnung des Sächsischen Staatsministeriums des Innern über die Regelungen für Bauprodukte und Bauarten nach Bauordnungsrecht (Sächsische Bauprodukten- und Bauartenverordnung – [SächsBauPAVO](https://www.revosax.sachsen.de/Text.link?stid=1966)) vom 29. Juli 2004 (SächsGVBl. S. 403), zuletzt geändert durch Artikel 1 der Verordnung vom 20. Oktober 2010 (SächsGVBl. S. 299), wird wie folgt geändert:
+- Die Verordnung des Sächsischen Staatsministeriums des Innern über die Regelungen für Bauprodukte und Bauarten nach Bauordnungsrecht (Sächsische Bauprodukten- und Bauartenverordnung – [SächsBauPAVO](../../state-laws/germany/sn-1966-g-zum-2-rundfunkaenderungsstv-und-aend-g-durchfuehrung-rundfunkst.md)) vom 29. Juli 2004 (SächsGVBl. S. 403), zuletzt geändert durch Artikel 1 der Verordnung vom 20. Oktober 2010 (SächsGVBl. S. 299), wird wie folgt geändert:
   - **1.** In § 3 werden die Wörter „Die oberen Bauaufsichtsbehörden nehmen“ durch die Wörter „Die obere Bauaufsichtsbehörde nimmt“ ersetzt.
   - **2.** In § 4 werden die Wörter „Landesdirektion Leipzig“ durch die Wörter „Landesdirektion Sachsen“ ersetzt.
 

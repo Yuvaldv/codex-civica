@@ -34,7 +34,11 @@ class Page:
         self.id = self.root.find(".//dokumentation").get("dokid")
         self.notes: list[tuple[str, list[Node]]] = []
         self.unknown: Counter = Counter()
-        self.anchors = {self.squeeze(x.findtext("para.nr") or ""): x.get("einzelnormid") for x in self.root.iter("einzelnorm")}
+        # A provision that is only quoted, or a number that stands twice, is no certain target.
+        quoted = {x for y in self.root.iter("Aenderungsinhalt") for x in y.iter("einzelnorm")}
+        numbers = [(self.squeeze(x.findtext("para.nr") or ""), x.get("einzelnormid")) for x in self.root.iter("einzelnorm") if x not in quoted]
+        often = Counter(re.sub(r"^(Art\.|§) ?", "", n) for n, _ in numbers)
+        self.anchors = {n: a for n, a in numbers if often[re.sub(r"^(Art\.|§) ?", "", n)] == 1}
         self.nodes: list[Node] = []
         self.old = False
         self.quotes: list[str] = []  # marks around a new wording: an attribute in the source, not words

@@ -42,35 +42,35 @@ generated_by: "pipeline/germany/bavaria.py"
 
 ### § 3 Maßgabe zu § 12 TV-L – Eingruppierung – <span id="p_4" />
 
-- § 12 [TV-L](./by-tv-l.md) gilt in folgender Fassung:
+- § [12](./by-tv-l.md#p_13) [TV-L](./by-tv-l.md) gilt in folgender Fassung:
   - „§ 12 Eingruppierung
   - **(1)** <sup>1</sup>Die Eingruppierung der Lehrkraft richtet sich nach den Eingruppierungsregelungen der [Entgeltordnung Lehrkräfte](./by-tvoed-entgol-1.md) (Anlage zum TV EntgO-L). <sup>2</sup>Die Lehrkraft erhält Entgelt nach der Entgeltgruppe, in der sie eingruppiert ist. <sup>3</sup>Die Lehrkraft ist in der Entgeltgruppe eingruppiert, die sich für die gesamte von ihr nicht nur vorübergehend auszuübende Tätigkeit aus den Eingruppierungsregelungen ergibt.
   - **(2)** Die Entgeltgruppe der Lehrkraft ist im Arbeitsvertrag anzugeben.“
 
 ### § 4 Maßgabe zu § 13 TV-L – Eingruppierung in besonderen Fällen – <span id="p_6" />
 
-- § 13 [TV-L](./by-tv-l.md) findet keine Anwendung.
+- § [13](./by-tv-l.md#p_14) [TV-L](./by-tv-l.md) findet keine Anwendung.
 
 ### § 5 Maßgabe zu § 14 TV-L – Vorübergehende Übertragung einer höherwertigen Tätigkeit – <span id="p_7" />
 
-- § 14 [TV-L](./by-tv-l.md) gilt in folgender Fassung:
+- § [14](./by-tv-l.md#p_15) [TV-L](./by-tv-l.md) gilt in folgender Fassung:
   - „§ 14 Vorübergehende Übertragung einer höherwertigen Tätigkeit
   - **(1)** Wird einer unter Abschnitt 1, Abschnitt 2 Ziffer 1 oder Abschnitt 5 Ziffer 1 der [Entgeltordnung Lehrkräfte](./by-tvoed-entgol-1.md) (Anlage zum TV EntgO-L) fallenden Lehrkraft vorübergehend eine Tätigkeit übertragen, die einer höheren Entgeltgruppe zugeordnet ist, erhält sie eine persönliche Zulage, wenn die Voraussetzungen – stünde sie im Beamtenverhältnis – für die Zahlung einer Zulage nach dem beim Arbeitgeber geltenden Besoldungsrecht bei vorübergehender Übertragung der Aufgaben eines höherwertigen Amtes erfüllt wären.
-  - **(2)** Die persönliche Zulage bemisst sich aus dem Unterschiedsbetrag zu dem Betrag, der sich für die Lehrkraft bei dauerhafter Übertragung nach § 17 Absatz 4 Satz 1 bis 3 ergeben hätte.“
+  - **(2)** Die persönliche Zulage bemisst sich aus dem Unterschiedsbetrag zu dem Betrag, der sich für die Lehrkraft bei dauerhafter Übertragung nach § [17](./by-tv-l.md#p_18) Absatz 4 Satz 1 bis 3 ergeben hätte.“
 
 ### § 6 Maßgaben zu § 16 TV-L – Stufen der Entgelttabelle – <span id="p_9" />
 
-- **(1)** § 16 Absatz 1 Satz 2 [TV-L](./by-tv-l.md) und § 16 Absatz 3 Satz 2 [TV-L](./by-tv-l.md) gelten mit der Maßgabe, dass Entgeltordnung im Sinne der Vorschrift die [Entgeltordnung Lehrkräfte](./by-tvoed-entgol-1.md) (Anlage zum TV EntgO-L) ist.
-- **(2)** § 16 Absätze 2 und 3 gelten mit folgenden Maßgaben:
-  - **1.** Bei Anwendung des § 16 Absatz 2 Satz 2 [TV-L](./by-tv-l.md) gilt:<br/> <sup>1</sup>Für ab 1. April 2011 neu zu begründende Arbeitsverhältnisse von Lehrkräften werden im Rahmen des § 16 Absatz 2 Satz 2 [TV-L](./by-tv-l.md) Zeiten einschlägiger Berufserfahrung aus mehreren Arbeitsverhältnissen zum selben Arbeitgeber, zuzüglich einer einmaligen Berücksichtigung der nach Ziffer 4 Satz 1 angerechneten Zeit des Referendariats oder Vorbereitungsdienstes, zusammengerechnet. <sup>2</sup>Die Nr. 3 der Protokollerklärungen zu § 16 Absatz 2 [TV-L](./by-tv-l.md) bleibt unberührt.
+- **(1)** § [16](./by-tv-l.md#p_17) Absatz 1 Satz 2 [TV-L](./by-tv-l.md) und § [16](./by-tv-l.md#p_17) Absatz 3 Satz 2 [TV-L](./by-tv-l.md) gelten mit der Maßgabe, dass Entgeltordnung im Sinne der Vorschrift die [Entgeltordnung Lehrkräfte](./by-tvoed-entgol-1.md) (Anlage zum TV EntgO-L) ist.
+- **(2)** § [16](./by-tv-l.md#p_17) Absätze 2 und 3 gelten mit folgenden Maßgaben:
+  - **1.** Bei Anwendung des § [16](./by-tv-l.md#p_17) Absatz 2 Satz 2 [TV-L](./by-tv-l.md) gilt:<br/> <sup>1</sup>Für ab 1. April 2011 neu zu begründende Arbeitsverhältnisse von Lehrkräften werden im Rahmen des § [16](./by-tv-l.md#p_17) Absatz 2 Satz 2 [TV-L](./by-tv-l.md) Zeiten einschlägiger Berufserfahrung aus mehreren Arbeitsverhältnissen zum selben Arbeitgeber, zuzüglich einer einmaligen Berücksichtigung der nach Ziffer 4 Satz 1 angerechneten Zeit des Referendariats oder Vorbereitungsdienstes, zusammengerechnet. <sup>2</sup>Die Nr. 3 der Protokollerklärungen zu § [16](./by-tv-l.md#p_17) Absatz 2 [TV-L](./by-tv-l.md) bleibt unberührt.
   - **2.** (aufgehoben)
-  - **3.** Für ab 1. August 2015 neu zu begründende Arbeitsverhältnisse von Lehrkräften im Sinne von Abschnitt 2 Ziffer 1 der [Entgeltordnung Lehrkräfte](./by-tvoed-entgol-1.md) (Anlage zum TV EntgO-L) gilt § 16 Absatz 2 Satz 3 [TV-L](./by-tv-l.md) in folgender Fassung:
+  - **3.** Für ab 1. August 2015 neu zu begründende Arbeitsverhältnisse von Lehrkräften im Sinne von Abschnitt 2 Ziffer 1 der [Entgeltordnung Lehrkräfte](./by-tvoed-entgol-1.md) (Anlage zum TV EntgO-L) gilt § [16](./by-tv-l.md#p_17) Absatz 2 Satz 3 [TV-L](./by-tv-l.md) in folgender Fassung:
     - „Ist die einschlägige Berufserfahrung von mindestens zwei Jahren in einem Arbeitsverhältnis zu einem anderen Arbeitgeber erworben worden, erfolgt die Einstellung in die Stufe 2, beziehungsweise – bei Vorliegen einer einschlägigen Berufserfahrung von mindestens sieben Jahren – in Stufe 3.“
-  - **4.** Bei Anwendung des § 16 Absatz 3 Satz 1 [TV-L](./by-tv-l.md) gilt:<br/> <sup>1</sup>Für ab 1. März 2009 neu zu begründende Arbeitsverhältnisse von Lehrkräften wird die zur Vorbereitung auf den Lehrerberuf abgeleistete Zeit des Referendariats oder des Vorbereitungsdienstes im Umfang von sechs Monaten auf die Stufenlaufzeit der Stufe 1 angerechnet. <sup>2</sup>Für ab 1. August 2015 neu zu begründende Arbeitsverhältnisse von Lehrkräften im Sinne von Abschnitt 2 Ziffer 1 der [Entgeltordnung Lehrkräfte](./by-tvoed-entgol-1.md) (Anlage zum TV EntgO-L) beträgt die Stufenlaufzeit in Stufe 1 zwei Jahre und in Stufe 2 fünf Jahre.
+  - **4.** Bei Anwendung des § [16](./by-tv-l.md#p_17) Absatz 3 Satz 1 [TV-L](./by-tv-l.md) gilt:<br/> <sup>1</sup>Für ab 1. März 2009 neu zu begründende Arbeitsverhältnisse von Lehrkräften wird die zur Vorbereitung auf den Lehrerberuf abgeleistete Zeit des Referendariats oder des Vorbereitungsdienstes im Umfang von sechs Monaten auf die Stufenlaufzeit der Stufe 1 angerechnet. <sup>2</sup>Für ab 1. August 2015 neu zu begründende Arbeitsverhältnisse von Lehrkräften im Sinne von Abschnitt 2 Ziffer 1 der [Entgeltordnung Lehrkräfte](./by-tvoed-entgol-1.md) (Anlage zum TV EntgO-L) beträgt die Stufenlaufzeit in Stufe 1 zwei Jahre und in Stufe 2 fünf Jahre.
 
 ### § 7 Maßgabe zu § 17 TV-L – Allgemeine Regelung zu den Stufen – <span id="p_10" />
 
-- Die Protokollerklärung zu § 17 Absatz 4 Satz 1 2. Halbsatz [TV-L](./by-tv-l.md) gilt in folgender Fassung:
+- Die Protokollerklärung zu § [17](./by-tv-l.md#p_18) Absatz 4 Satz 1 2. Halbsatz [TV-L](./by-tv-l.md) gilt in folgender Fassung:
   - „<sup>1</sup>Protokollerklärung zu § 17 Absatz 4 Satz 1 2. Halbsatz:
     - Für nachstehend aufgeführte Lehrkräfte im Sinne der [Entgeltordnung Lehrkräfte](./by-tvoed-entgol-1.md) (Anlage zum TV EntgO-L) gelten folgende Höhergruppierungen nicht als „Eingruppierung über mehr als eine Entgeltgruppe“:
       - **–** Lehrkräfte nach Abschnitt 1 von der Entgeltgruppe 11 in die Entgeltgruppe 13,
@@ -96,7 +96,7 @@ generated_by: "pipeline/germany/bavaria.py"
   - **„(1)** <sup>1</sup>Die Nr. 5 der Vorbemerkungen zu allen Vergütungsgruppen der Anlage 1a zum BAT/BAT-O sowie § 2 Nr. 3 des Änderungstarifvertrages Nr. 1 zum BAT-O vom 8. Mai 1991 gelten über den 31. Oktober 2006 hinaus bis zum 31. Dezember 2011 fort. <sup>2</sup>Für Beschäftigte, die unter § 2 Nr. 3 des Änderungstarifvertrages Nr. 1 zum BAT-O vom 8. Mai 1991 fallen, gelten die entsprechenden Vorschriften des Satzes 1 auch über den 31. Dezember 2011 hinaus bis zum 31. Juli 2015 fort.“
 - **(2)** § [17](./by-tvuelaender.md#p_18) Absatz 3 [TVÜ-Länder](./by-tvuelaender.md) gilt nicht.
 - **(3)** § [17](./by-tvuelaender.md#p_18) Absatz 7 [TVÜ-Länder](./by-tvuelaender.md) gilt in folgender Fassung:
-  - **„(7)** <sup>1</sup>Für Eingruppierungen ab dem 1. November 2006 bis zum 31. Dezember 2011 werden die Vergütungsgruppen der Allgemeinen Vergütungsordnung (Anlage 1a zum BAT) gemäß Anlage 4 den Entgeltgruppen des [TV-L](./by-tv-l.md) zugeordnet. <sup>2</sup>Für Lehrkräfte, die unter den Geltungsbereich des § [44](./by-tv-l.md#p_63) [TV-L](./by-tv-l.md) und unter § 2 Nr. 3 des Änderungstarifvertrages Nr. 1 zum BAT-O vom 8. Mai 1991 fallen, gilt Satz 1 für Eingruppierungen in der Zeit vom 1. Januar 2012 bis zum 31. Juli 2015 fort. <sup>3</sup>In den Fällen des § 16 Absatz 2a [TV-L](./by-tv-l.md) kann die Eingruppierung auch über den 31. Juli 2015 hinaus unter Anwendung der Anlage 2 in die im unmittelbar vorhergehenden Arbeitsverhältnis gemäß § [4](./by-tvuelaender.md#p_4) Absatz 1 in Verbindung mit Anlage 2, § [8](./by-tvuelaender.md#p_8) Absatz 1 und 3, oder durch vergleichbare Regelungen erworbene Entgeltgruppe erfolgen, sofern das unmittelbar vorhergehende Arbeitsverhältnis vor dem 1. November 2006 begründet worden ist und derselben Ausgangsvergütungsgruppe zugeordnet war; im vorhergehenden Arbeitsverhältnis noch nicht vollzogene Bewährungs-, Tätigkeits- oder Zeitaufstiege werden in dem neuen Arbeitsverhältnis nicht weitergeführt.
+  - **„(7)** <sup>1</sup>Für Eingruppierungen ab dem 1. November 2006 bis zum 31. Dezember 2011 werden die Vergütungsgruppen der Allgemeinen Vergütungsordnung (Anlage 1a zum BAT) gemäß Anlage 4 den Entgeltgruppen des [TV-L](./by-tv-l.md) zugeordnet. <sup>2</sup>Für Lehrkräfte, die unter den Geltungsbereich des § [44](./by-tv-l.md#p_63) [TV-L](./by-tv-l.md) und unter § 2 Nr. 3 des Änderungstarifvertrages Nr. 1 zum BAT-O vom 8. Mai 1991 fallen, gilt Satz 1 für Eingruppierungen in der Zeit vom 1. Januar 2012 bis zum 31. Juli 2015 fort. <sup>3</sup>In den Fällen des § [16](./by-tv-l.md#p_17) Absatz 2a [TV-L](./by-tv-l.md) kann die Eingruppierung auch über den 31. Juli 2015 hinaus unter Anwendung der Anlage 2 in die im unmittelbar vorhergehenden Arbeitsverhältnis gemäß § [4](./by-tvuelaender.md#p_4) Absatz 1 in Verbindung mit Anlage 2, § [8](./by-tvuelaender.md#p_8) Absatz 1 und 3, oder durch vergleichbare Regelungen erworbene Entgeltgruppe erfolgen, sofern das unmittelbar vorhergehende Arbeitsverhältnis vor dem 1. November 2006 begründet worden ist und derselben Ausgangsvergütungsgruppe zugeordnet war; im vorhergehenden Arbeitsverhältnis noch nicht vollzogene Bewährungs-, Tätigkeits- oder Zeitaufstiege werden in dem neuen Arbeitsverhältnis nicht weitergeführt.
     - Protokollerklärung zu § 17 Absatz 7 Satz 1:
     - Für das Land Berlin tritt an die Stelle des Datums „1. November 2006“ das Datum „1. September 2008“.“
 
@@ -108,7 +108,7 @@ generated_by: "pipeline/germany/bavaria.py"
   - **(2)** <sup>1</sup>In den [TV-L](./by-tv-l.md) übergeleitete und ab dem 1. November 2006 neu eingestellte Lehrkräfte,
     - **–** deren Arbeitsverhältnis zu einem Arbeitgeber, der Mitglied der TdL oder eines Mitgliedsverbandes der TdL ist, über den 31. Juli 2015 hinaus fortbesteht, und
     - **–** die am 1. August 2015 unter den Geltungsbereich des § [44](./by-tv-l.md#p_63) [TV-L](./by-tv-l.md) fallen,
-    - sind – jedoch unter Beibehaltung der bisherigen Entgeltgruppe für die Dauer der unverändert auszuübenden Tätigkeit – zum 1. August 2015 in die [Entgeltordnung Lehrkräfte](./by-tvoed-entgol-1.md) (Anlage zum TV EntgO-L) übergeleitet; Absatz 3 bleibt unberührt. <sup>2</sup>Soweit an die Tätigkeit in der bisherigen Entgeltgruppe in Abweichung von § 16 Absatz 1 Satz 1 und Absatz 3 Satz 1 [TV-L](./by-tv-l.md) besondere Stufenregelungen geknüpft waren, gelten diese für die Dauer der unverändert auszuübenden Tätigkeit fort.
+    - sind – jedoch unter Beibehaltung der bisherigen Entgeltgruppe für die Dauer der unverändert auszuübenden Tätigkeit – zum 1. August 2015 in die [Entgeltordnung Lehrkräfte](./by-tvoed-entgol-1.md) (Anlage zum TV EntgO-L) übergeleitet; Absatz 3 bleibt unberührt. <sup>2</sup>Soweit an die Tätigkeit in der bisherigen Entgeltgruppe in Abweichung von § [16](./by-tv-l.md#p_17) Absatz 1 Satz 1 und Absatz 3 Satz 1 [TV-L](./by-tv-l.md) besondere Stufenregelungen geknüpft waren, gelten diese für die Dauer der unverändert auszuübenden Tätigkeit fort.
     - <sup>3</sup>Soweit an die Tätigkeit in der bisherigen Entgeltgruppe eine Zulage geknüpft war, wird diese weitergewährt, solange die anspruchsbegründende Tätigkeit unverändert ausgeübt wird und die sonstigen Voraussetzungen für die Zulage erfüllt sind.
     - Protokollerklärung zu § 29a Absatz 2 Satz 1 und 2:<sup>1</sup>Bisherige Entgeltgruppe ist die Entgeltgruppe, die sich aufgrund der Regelungen in
       - **–** den Lehrer-Richtlinien der TdL,

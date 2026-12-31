@@ -16,7 +16,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## Verordnung der Sächsischen Staatsregierung zur Übertragung von Verordnungsermächtigungen im Bereich der Land- und Forstwirtschaft sowie des Verbraucherschutzes (Ermächtigungsübertragungsverordnung Land- und Forstwirtschaft sowie Verbraucherschutz – LaFoVErmÜVO)
 
-- erlassen als Artikel 1 der [Verordnung der Sächsischen Staatsregierung zur Novellierung der Übertragung von Verordnungsermächtigungen im Bereich der Land- und Forstwirtschaft sowie des Verbraucherschutzes](https://www.revosax.sachsen.de/vorschrift/21759)
+- erlassen als Artikel 1 der [Verordnung der Sächsischen Staatsregierung zur Novellierung der Übertragung von Verordnungsermächtigungen im Bereich der Land- und Forstwirtschaft sowie des Verbraucherschutzes](./sn-21759-vo-novellierung-lafovermuevo.md)
 
 - Vom 9. Dezember 2026
 

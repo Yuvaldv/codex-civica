@@ -59,11 +59,11 @@ generated_by: "pipeline/germany/bavaria.py"
 ### § 3 Leistungen <span id="p_5" />
 
 - **(1)** Abweichend von § 31 Abs. 6 der Satzung in der jeweils geltenden Fassung wird der Zuschlag zum Ruhegeld bei Berufsunfähigkeit ohne Einhaltung einer Wartezeit gewährt.
-- **(2)** Wird nach § [2](#p_2) Abs. 1 der Mindestbeitrag gewählt, so ist § 31 Abs. 5 Satz 1 der Satzung in der jeweils geltenden Fassung nicht anzuwenden.
+- **(2)** Wird nach § 2 Abs. 1 der Mindestbeitrag gewählt, so ist § 31 Abs. 5 Satz 1 der Satzung in der jeweils geltenden Fassung nicht anzuwenden.
 
 ### § 4 Sonderbestimmung für Altmitglieder <span id="p_6" />
 
-- Die Bestimmungen der §§ [1](#p_1) bis [3](#p_5) finden keine Anwendung auf diejenigen Mitglieder der Ingenieurkammer Thüringen, die im Zeitpunkt des In-Kraft-Tretens dieses Staatsvertrags bereits Mitglieder der Ingenieurversorgung sind.
+- Die Bestimmungen der §§ 1 bis [3](#p_5) finden keine Anwendung auf diejenigen Mitglieder der Ingenieurkammer Thüringen, die im Zeitpunkt des In-Kraft-Tretens dieses Staatsvertrags bereits Mitglieder der Ingenieurversorgung sind.
 
 ### Art. 4 Berufsständische Selbstverwaltung <span id="p_7" />
 
@@ -98,12 +98,12 @@ generated_by: "pipeline/germany/bavaria.py"
 
 ### Art. 10 Übergangsregelung für den Verwaltungsrat <span id="p_13" />
 
-- <sup>1</sup>Für die Amtsdauer des bei In-Kraft-Treten dieses Staatsvertrags bestehenden Verwaltungsrats gilt Art. [4](#p_6) Abs. 1 Satz 1 mit der Maßgabe, dass ein Mitglied aus dem Freistaat Thüringen in den Verwaltungsrat berufen wird. <sup>2</sup>Die Zahl der Mitglieder des amtierenden Verwaltungsrats erhöht sich um den Thüringer Vertreter.
+- <sup>1</sup>Für die Amtsdauer des bei In-Kraft-Treten dieses Staatsvertrags bestehenden Verwaltungsrats gilt Art. 4 Abs. 1 Satz 1 mit der Maßgabe, dass ein Mitglied aus dem Freistaat Thüringen in den Verwaltungsrat berufen wird. <sup>2</sup>Die Zahl der Mitglieder des amtierenden Verwaltungsrats erhöht sich um den Thüringer Vertreter.
 
 ### Art. 11 In-Kraft-Treten des Staatsvertrags, Veröffentlichung der anwendbaren Vorschriften <span id="p_14" />
 
 - **(1)** <sup>1</sup>Dieser Staatsvertrag tritt am ersten Tag des Monats in Kraft, der auf den Austausch der Ratifikationsurkunden folgt. <sup>2</sup>Der Tag des In-Kraft-Tretens ist im Gesetz- und Verordnungsblatt für den Freistaat Thüringen bekannt zu geben.
-- **(2)** <sup>1</sup>Das bayerische Gesetz über das öffentliche Versorgungswesen vom 25. Juni 1994 ist mit seinem Ersten und Zweiten Teil in der zum Zeitpunkt des In-Kraft-Tretens dieses Staatsvertrags geltenden Fassung als Anlage zu diesem Staatsvertrag im Gesetz- und Verordnungsblatt für den Freistaat Thüringen bekannt zu machen. <sup>2</sup>Änderungen der in Art. [2](#p_2) Abs. 1 Satz 1 genannten Bestimmungen des bayerischen Gesetzes werden ebenfalls im Gesetz- und Verordnungsblatt für den Freistaat Thüringen unter Hinweis auf den Staatsvertrag bekannt gemacht.
+- **(2)** <sup>1</sup>Das bayerische Gesetz über das öffentliche Versorgungswesen vom 25. Juni 1994 ist mit seinem Ersten und Zweiten Teil in der zum Zeitpunkt des In-Kraft-Tretens dieses Staatsvertrags geltenden Fassung als Anlage zu diesem Staatsvertrag im Gesetz- und Verordnungsblatt für den Freistaat Thüringen bekannt zu machen. <sup>2</sup>Änderungen der in Art. 2 Abs. 1 Satz 1 genannten Bestimmungen des bayerischen Gesetzes werden ebenfalls im Gesetz- und Verordnungsblatt für den Freistaat Thüringen unter Hinweis auf den Staatsvertrag bekannt gemacht.
 - **(3)** Die Satzung der Ingenieurversorgung ist in der im Zeitpunkt des In-Kraft-Tretens dieses Staatsvertrags geltenden Fassung unter Hinweis auf den Staatsvertrag im Thüringer Staatsanzeiger bekannt zu machen.
 
 ### Schlussformel <span id="p_15" />

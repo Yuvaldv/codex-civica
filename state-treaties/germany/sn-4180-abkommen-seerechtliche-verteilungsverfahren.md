@@ -14,7 +14,7 @@ generated_by: "pipeline/germany/saxony.py"
 ---
 # Abkommen über die Zuständigkeit des Amtsgerichts Hamburg für die seerechtlichen Verteilungsverfahren
 
-## [Zustimmungsgesetz](https://www.revosax.sachsen.de/Text.link?stid=4337)
+## [Zustimmungsgesetz](../../state-laws/germany/sn-4337-g-zum-2-stv-sachsen-thueringen-aend-landesgrenze.md)
 
 ## Abkommen über die Zuständigkeit des Amtsgerichts Hamburg für die seerechtlichen Verteilungsverfahren
 

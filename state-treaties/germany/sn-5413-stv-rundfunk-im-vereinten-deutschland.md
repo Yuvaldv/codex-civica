@@ -48,7 +48,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 4  [Rundfunkgebührenstaatsvertrag](https://www.revosax.sachsen.de/Text.link?stid=5221)
 
-### Artikel 5  [Rundfunkfinanzierungsstaatsvertrag](https://www.revosax.sachsen.de/Text.link?stid=1650)
+### Artikel 5  [Rundfunkfinanzierungsstaatsvertrag](../../state-laws/germany/sn-1650-g-neufassung-datenschutzgesetz-und-aend-anderer-g.md)
 
 ### Artikel 6  [Bildschirmtext-Staatsvertrag](https://www.revosax.sachsen.de/Text.link?stid=989)
 

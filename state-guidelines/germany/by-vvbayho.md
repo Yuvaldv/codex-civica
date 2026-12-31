@@ -5034,7 +5034,7 @@ generated_by: "pipeline/germany/bavaria.py"
 - Eine kurze Darstellung der mit den Handlungsalternativen verbundenen Risiken im Einzelnen \[ggf. anhand einer Risiko-Matrix, vgl. Tz. VI. 2.a) (2)\] ist jedoch in jedem Fall erforderlich.
 - Eine gesonderte Berücksichtigung systematischer Risiken ist nicht erforderlich.
 - **3.** Berücksichtigung der Risikoverteilung
-- Gemäß § [7 Abs. 2 Satz 2 [BHO](../../laws/germany/bho.md) ist die mit den Maßnahmen verbundene Risikoverteilung in einer Wirtschaftlichkeitsuntersuchung zu berücksichtigen. Diese Vorschrift wurde mit Art. [4](#p_8) Abs. 1 Nr. 1 des ÖPP-Beschleunigungsgesetzes vom 1. September 2005 eingeführt. Eine faire und angemessene Risikoverteilung zwischen der öffentlichen Hand und privaten Vertragsparteien im Sinne des § 7 Abs. 2 Satz 2 [BHO](../../laws/germany/bho.md) ist Teil des Projektmanagements.
+- Gemäß § [7 Abs. 2 Satz 2 [BHO](../../laws/germany/bho.md) ist die mit den Maßnahmen verbundene Risikoverteilung in einer Wirtschaftlichkeitsuntersuchung zu berücksichtigen. Diese Vorschrift wurde mit Art. 4 Abs. 1 Nr. 1 des ÖPP-Beschleunigungsgesetzes vom 1. September 2005 eingeführt. Eine faire und angemessene Risikoverteilung zwischen der öffentlichen Hand und privaten Vertragsparteien im Sinne des § 7 Abs. 2 Satz 2 [BHO](../../laws/germany/bho.md) ist Teil des Projektmanagements.
 - Grundsätzlich sollten die Risiken jeweils dem Partner zugeordnet werden, der sie auf Grund seiner Kompetenz am besten einschätzen und steuern kann.
 - Die Verteilung von Risiken zwischen der öffentlichen Hand und privaten Vertragsparteien setzt eine Analyse der Risiken selbst voraus (vgl. Tz VI. 1. oben).
 - **VII.** Sensitivitätsanalyse und Szenarioanalyse

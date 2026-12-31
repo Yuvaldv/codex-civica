@@ -16,7 +16,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## Verordnung des Sächsischen Staatsministeriums des Innern über die Gewährung von Heilfürsorge für Beamtinnen und Beamte des Polizeivollzugsdienstes, des Landesamtes für Verfassungsschutz, des Justizvollzugsdienstes, des Justizwachtmeisterdienstes in der Fachrichtung Justiz, des Vollzugsdienstes in Abschiebungshaft- und Ausreisegewahrsamseinrichtungen sowie der Laufbahnen der Fachrichtung Feuerwehr (Sächsische Heilfürsorgeverordnung – SächsHfVO)
 
-- erlassen als Artikel 1 der [Verordnung des Sächsischen Staatsministeriums des Innern zur Neufassung der Sächsischen Heilfürsorgeverordnung](https://www.revosax.sachsen.de/vorschrift/21241)
+- erlassen als Artikel 1 der [Verordnung des Sächsischen Staatsministeriums des Innern zur Neufassung der Sächsischen Heilfürsorgeverordnung](./sn-21241-neufassung-saechshfvo.md)
 
 - Vom 16. Juni 2025
 

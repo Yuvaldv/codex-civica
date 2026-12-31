@@ -132,7 +132,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 15  In-Kraft-Treten
 
-- <sup>1</sup>Dieses Gesetz tritt am Tag nach der Verkündung in Kraft. <sup>2</sup>Gleichzeitig tritt die [Polizeiverordnung des Sächsischen Staatsministeriums für Soziales, Gesundheit und Familie zum Schutz vor gefährlichen Hunden](https://www.revosax.sachsen.de/Text.link?stid=1521) vom 28. Juni 1996 (SächsGVBl. S. 269) außer Kraft.
+- <sup>1</sup>Dieses Gesetz tritt am Tag nach der Verkündung in Kraft. <sup>2</sup>Gleichzeitig tritt die [Polizeiverordnung des Sächsischen Staatsministeriums für Soziales, Gesundheit und Familie zum Schutz vor gefährlichen Hunden](./sn-1521-sicherheitsueberpruefungsgesetz-aend-verfassungsschutzgesetz.md) vom 28. Juni 1996 (SächsGVBl. S. 269) außer Kraft.
 - <sup>3</sup>Das vorstehende Gesetz wird hiermit ausgefertigt und ist zu verkünden.
 - Dresden, den 24. August 2000
 - Der Landtagspräsident <br/> Erich Iltgen

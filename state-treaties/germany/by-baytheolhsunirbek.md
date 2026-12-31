@@ -36,11 +36,11 @@ generated_by: "pipeline/germany/bavaria.py"
 
 ## Artikel 3 <span id="p_3" />
 
-- Auf die philosophische Fakultät der Universität Regensburg findet Art. [4](./by-baykonk.md#p_43) § [2](./by-baykonk.md#p_54) des [Bayerischen Konkordates](./by-baykonk.md) entsprechende Anwendung.
+- Auf die philosophische Fakultät der Universität Regensburg findet Art. 4 § 2 des [Bayerischen Konkordates](./by-baykonk.md) entsprechende Anwendung.
 
 ## Artikel 4 <span id="p_4" />
 
-- Eine in Zukunft etwa zwischen den Hohen Vertragschließenden entstehende Meinungsverschiedenheit über die Auslegung einer Bestimmung dieses Vertrages wird nach Artikel 15 § [1](./by-baykonk.md#p_53) des [Bayerischen Konkordates](./by-baykonk.md) beseitigt werden.
+- Eine in Zukunft etwa zwischen den Hohen Vertragschließenden entstehende Meinungsverschiedenheit über die Auslegung einer Bestimmung dieses Vertrages wird nach Artikel 15 § 1 des [Bayerischen Konkordates](./by-baykonk.md) beseitigt werden.
 
 ## Artikel 5 <span id="p_5" />
 

@@ -136,7 +136,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 13  Übergangsvorschriften
 
-- Die nach der Verordnung des Sächsischen Staatsministeriums für Soziales und Verbraucherschutz über den Lehrgang und die Prüfung für die Sachkunde in der Futtermittelkontrolle (Futtermittelsachkunde-Verordnung – [SächsFuttMSachkVO](https://www.revosax.sachsen.de/Text.link?stid=2062)) vom 18. April 2006 (SächsGVBl. S. 121) in der am 31. März 2011 geltenden Fassung, vorgenommenen Berufungen der Mitglieder und stellvertretenden Mitglieder der Prüfungskommission gelten bis zu ihrem Ablauf fort.
+- Die nach der Verordnung des Sächsischen Staatsministeriums für Soziales und Verbraucherschutz über den Lehrgang und die Prüfung für die Sachkunde in der Futtermittelkontrolle (Futtermittelsachkunde-Verordnung – [SächsFuttMSachkVO](../../state-laws/germany/sn-2062-gesetz-aend-stv-ueber-ostdeutschen-sparkassen-und-giroverband.md)) vom 18. April 2006 (SächsGVBl. S. 121) in der am 31. März 2011 geltenden Fassung, vorgenommenen Berufungen der Mitglieder und stellvertretenden Mitglieder der Prüfungskommission gelten bis zu ihrem Ablauf fort.
 
 ### § 14  Inkrafttreten und Außerkrafttreten
 

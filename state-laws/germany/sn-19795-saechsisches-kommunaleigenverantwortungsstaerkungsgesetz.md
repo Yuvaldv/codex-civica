@@ -18,7 +18,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## Gesetz zur Stärkung der kommunalen Eigenverantwortung bei der Durchführung von Förderverfahren im Freistaat Sachsen (Sächsisches Kommunaleigenverantwortungsstärkungsgesetz – SächsKomEigVStärkG)
 
-- erlassen als Artikel 6 des [Gesetzes begleitender Regelungen zum Doppelhaushalt 2025/2026 (Haushaltsbegleitgesetz 2025/2026 – HBG 2025/2026)](https://www.revosax.sachsen.de/vorschrift/21249)
+- erlassen als Artikel 6 des [Gesetzes begleitender Regelungen zum Doppelhaushalt 2025/2026 (Haushaltsbegleitgesetz 2025/2026 – HBG 2025/2026)](./sn-21249-haushaltsbegleitgesetz-2025-2026.md)
 
 - Vom 27. Juni 2025
 

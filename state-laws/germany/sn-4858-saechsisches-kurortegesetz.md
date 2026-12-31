@@ -45,7 +45,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(2)** Über die Anerkennung sowie die Aufhebung entscheidet das Staatsministerium für Wirtschaft und Arbeit nach Anhörung des Landesbeirates für Kur- und Erholungsorte.
 - **(3)** Zur Sicherung der jeweiligen Anerkennungsvoraussetzungen, Nutzungsbedingungen oder -beschränkungen können Nebenbestimmungen mit der Anerkennung erteilt oder nachträglich getroffen werden.
 - **(4)** Die Gemeinde trägt die Kosten des Anerkennungsverfahrens.
-- **(5)** Die Anerkennung sowie deren Aufhebung werden im [Sächsischen Amtsblatt](https://www.revosax.sachsen.de/vorschrift/21283) bekanntgemacht.
+- **(5)** Die Anerkennung sowie deren Aufhebung werden im [Sächsischen Amtsblatt](../../state-guidelines/germany/sn-21283-bek-der-liste-der-kur-und-erholungsorte.md) bekanntgemacht.
 
 ### § 3a Nachträgliche Prüfung der Anerkennung
 

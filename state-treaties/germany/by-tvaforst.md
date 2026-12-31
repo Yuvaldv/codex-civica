@@ -53,7 +53,7 @@ generated_by: "pipeline/germany/bavaria.py"
   - – Wöchentliche und tägliche Ausbildungszeit –
 - § 7 Abs. 1 gilt in folgender Fassung:
   - **„(1)** Die durchschnittliche regelmäßige wöchentliche Ausbildungszeit und die tägliche Ausbildungszeit der Auszubildenden, die nicht unter das Jugendarbeitsschutzgesetz fallen, richten sich nach den Regelungen für die unter den TV-Forst fallenden Beschäftigten des Ausbildenden.“
-- **Nr. 3** Zu § [8](#p_3)
+- **Nr. 3** Zu § 8
   - – Ausbildungsentgelt –
 - § 8 gilt in folgender Fassung:
   - „§ 8 Ausbildungsentgelt
@@ -99,7 +99,7 @@ generated_by: "pipeline/germany/bavaria.py"
   - – Ausbildungsmaßnahmen außerhalb der Ausbildungsstätte –
 - § 10 Abs. 2 gilt in folgender Fassung:
   - **„(2)** <sup>1</sup>Bei Reisen zur Teilnahme an überbetrieblichen Ausbildungsmaßnahmen im Sinne des § 5 Abs. 2 Satz 1 Nr. 6 [Berufsbildungsgesetz](../../laws/germany/bbig_2005.md) werden die entstandenen notwendigen Fahrtkosten bis zur Höhe der Kosten der Fahrkarte der jeweils niedrigsten Klasse des billigsten regelmäßig verkehrenden Beförderungsmittels (im Bahnverkehr ohne Zuschläge) erstattet; Möglichkeiten zur Erlangung von Fahrpreisermäßigungen (zum Beispiel Schülerfahrkarten, Monatsfahrkarten, BahnCard) sind auszunutzen. <sup>2</sup>Beträgt die Entfernung zwischen den Ausbildungsstätten hierbei mehr als 300 km, können im Bahnverkehr Zuschläge beziehungsweise besondere Fahrpreise (zum Beispiel für ICE) erstattet werden. <sup>3</sup>Für die Erstattung der nachgewiesenen notwendigen Kosten einer Unterkunft am auswärtigen Ort gelten, soweit nicht eine unentgeltliche Unterkunft zur Verfügung steht, diejenigen Regelungen entsprechend, die für die Beschäftigten des Ausbildenden maßgebend sind. <sup>4</sup>Zu den Auslagen des bei notwendiger auswärtiger Unterbringung entstehenden Verpflegungsmehraufwands wird für volle Kalendertage der Anwesenheit am auswärtigen Ausbildungsort ein Verpflegungszuschuss in Höhe der nach der [Sozialversicherungsentgeltverordnung](../../regulations/germany/svev.md) maßgebenden Sachbezugswerte für Frühstück, Mittagessen und Abendessen gewährt. <sup>5</sup>Bei unentgeltlicher Verpflegung wird der jeweilige Sachbezugswert einbehalten. <sup>6</sup>Bei einer über ein Wochenende oder einen Feiertag hinaus andauernden Ausbildungsmaßnahme werden die dadurch entstandenen Mehrkosten für Unterkunft und Verpflegungsmehraufwand nach Maßgabe der Sätze 3 bis 5 erstattet.“
-- **Nr. 5** Zu § [12](#p_4)
+- **Nr. 5** Zu § 12
   - – Schutzkleidung, Ausbildungsmittel –
 - § 12 gilt in folgender Fassung:
   - „§ 12 Schutzkleidung, Ausbildungsmittel, Besondere Zahlungen, Schadenshaftung

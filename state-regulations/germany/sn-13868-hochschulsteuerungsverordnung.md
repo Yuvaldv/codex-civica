@@ -43,7 +43,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **4.** hochschulinternes Berichtswesen,
   - **5.** Kennzahlensteuerung im Staatsministerium für Wissenschaft, Kultur und Tourismus und an den Hochschulen sowie
   - **6.** hochschulinterne Kosten- und Leistungsrechnung.
-- **(2)** Die konzeptionellen Grundlagen hierfür finden sich in der Anlage zur Verwaltungsvorschrift des Sächsischen Staatsministeriums für Wissenschaft, Kultur und Tourismus zur [Bekanntmachung des Rahmenhandbuchs Neue Hochschulsteuerung](https://www.revosax.sachsen.de/vorschrift/21134) vom 11. Dezember 2024 (SächsABl. SDr. 2025 S. S 2), in der jeweils geltenden Fassung (Rahmenhandbuch Neue Hochschulsteuerung).
+- **(2)** Die konzeptionellen Grundlagen hierfür finden sich in der Anlage zur Verwaltungsvorschrift des Sächsischen Staatsministeriums für Wissenschaft, Kultur und Tourismus zur [Bekanntmachung des Rahmenhandbuchs Neue Hochschulsteuerung](../../state-guidelines/germany/sn-21134-vwv-rahmenhandbuch-neue-hochschulsteuerung.md) vom 11. Dezember 2024 (SächsABl. SDr. 2025 S. S 2), in der jeweils geltenden Fassung (Rahmenhandbuch Neue Hochschulsteuerung).
 
 ### § 4 Zielvereinbarungen, Berichtswesen
 

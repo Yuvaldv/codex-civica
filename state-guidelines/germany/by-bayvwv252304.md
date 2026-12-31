@@ -101,7 +101,7 @@ generated_by: "pipeline/germany/bavaria.py"
   - **6.** nach § 67c Abs. 2 [StGB](../../laws/germany/stgb.md) die Vollstreckung einer Unterbringung angeordnet wird;
   - **7.** nach § 67d Abs. 5 [StGB](../../laws/germany/stgb.md) bestimmt wird, dass die Unterbringung in einer Entziehungsanstalt nicht weiter zu vollziehen ist;
   - **8.** der Vollzug der nächsten freiheitsentziehenden Maßregel angeordnet wird (§ 72 Abs. 3 [StGB](../../laws/germany/stgb.md)).
-- **(2)** § [13](#p_111) Abs. 2, 3 und 4 Satz 1 gilt entsprechend.
+- **(2)** § 13 Abs. 2, 3 und 4 Satz 1 gilt entsprechend.
 
 ##### § 15 Vollstreckungsheft <span id="p_15" />
 
@@ -114,7 +114,7 @@ generated_by: "pipeline/germany/bavaria.py"
   - **1.** eine mit der Bescheinigung der Rechtskraft versehene beglaubigte Abschrift der Entscheidung und, soweit darin gemäß § 267 Abs. 4 [StPO](../../laws/germany/stpo.md) auf den Anklagesatz, die Anklage gemäß § 418 Abs. 3 Satz 2 [StPO](../../laws/germany/stpo.md), den Strafbefehl oder den Strafbefehlsantrag verwiesen wird, auch eine beglaubigte Abschrift dieser Schriftstücke oder Entscheidungen sowie, wenn nachträglich eine Gesamtstrafe gebildet worden ist, auch eine beglaubigte Abschrift der einbezogenen Entscheidungen;
   - **2.** eine mit Bescheinigung der Rechtskraft versehene beglaubigte Abschrift der Beschlüsse,
     - **a)** durch welche die Vollstreckung eines Strafrestes oder einer Unterbringung zur Bewährung ausgesetzt worden ist,
-    - **b)** die in § [14](#p_112) Abs. 1 genannt sind;
+    - **b)** die in § 14 Abs. 1 genannt sind;
   - **3.** eine beglaubigte Abschrift der Entscheidungen, durch die in den Fällen der Nrn. 1 und 2 über ein Rechtsmittel entschieden worden ist, und eine beglaubigte Abschrift sonstiger die Strafvollstreckung betreffender Beschlüsse;
   - **4.** die für die Berechnung der Strafzeit maßgebenden Angaben;
   - **5.** sämtliche die Strafvollstreckung betreffenden Verfügungen, Gesuche, Eingaben und andere Eingänge.
@@ -224,7 +224,7 @@ generated_by: "pipeline/germany/bavaria.py"
 ##### § 31 Anlagen zum Aufnahmeersuchen <span id="p_31" />
 
 - **(1)** Dem Aufnahmeersuchen sind beizufügen:
-  - **1.** eine vollständige Abschrift der in § [16](#p_114) Abs. 1 Nrn. 1 und 3 genannten Entscheidungen mit Ausnahme solcher Teile, die geheimhaltungsbedürftig sind; falls die Abschrift der vollständigen Entscheidung zur Zeit des Aufnahmeersuchens noch nicht vorliegt, ist sie unverzüglich nachzusenden;
+  - **1.** eine vollständige Abschrift der in § 16 Abs. 1 Nrn. 1 und 3 genannten Entscheidungen mit Ausnahme solcher Teile, die geheimhaltungsbedürftig sind; falls die Abschrift der vollständigen Entscheidung zur Zeit des Aufnahmeersuchens noch nicht vorliegt, ist sie unverzüglich nachzusenden;
   - **2.** ein Auszug aus dem Bundeszentralregister, der möglichst nicht älter als sechs Monate ist.
 - **(2)** Enthalten die Strafakten oder das Vollstreckungsheft ein Gutachten über den körperlichen oder geistigen Zustand der verurteilten Person, so soll die Vollstreckungsbehörde eine Abschrift des Gutachtens übersenden, sofern dieses für den Vollzug von Bedeutung sein kann.
 
@@ -250,7 +250,7 @@ generated_by: "pipeline/germany/bavaria.py"
   - **5.** das Ersuchen um Vorführung oder Verhaftung;
   - **6.** die Angabe der Vollzugsanstalt, in welche die verurteilte Person eingeliefert werden soll;
   - **7.** bei Ersatzfreiheitsstrafen die Angabe des Geldbetrages, bei dessen nachgewiesener Zahlung die Vorführung oder Verhaftung unterbleibt.
-- **(5)** Um die Vollziehung von Vorführungs- und Haftbefehlen können die Polizeidienststellen des Landes ersucht werden, bei Soldatinnen und Soldaten auch die Feldjägereinheiten. Soll die Polizeidienststelle eines anderen Landes ersucht werden, so ist nach § [9](#p_107) Abs. 1 Satz 1 und 2 zu verfahren.
+- **(5)** Um die Vollziehung von Vorführungs- und Haftbefehlen können die Polizeidienststellen des Landes ersucht werden, bei Soldatinnen und Soldaten auch die Feldjägereinheiten. Soll die Polizeidienststelle eines anderen Landes ersucht werden, so ist nach § 9 Abs. 1 Satz 1 und 2 zu verfahren.
 - **(6)** Der Vorführungs- oder Haftbefehl ist der verurteilten Person, wenn möglich bei der Ergreifung, bekannt zu geben.
 
 ##### § 34 Weitere Maßnahmen zur Sicherstellung der Strafvollstreckung <span id="p_34" />
@@ -486,8 +486,8 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - **(1)** <sup>1</sup>Die Vollstreckung von Nebenfolgen, die zu einer Geldzahlung verpflichten, richtet sich nach der Einforderungs- und Beitreibungsanordnung (Einforderungs- und Beitreibungsanordnung). <sup>2</sup>Werden Vermögenswerte zum Zwecke der Einziehung eines Wertersatzes gesichert, finden bei der Verwertung die §§ [65](#p_71) bis [67a](#p_74) und [69](#p_77) ff. keine Anwendung. <sup>3</sup>Für die Verwertung gepfändeter virtueller Währungen gilt § [77a](#p_87) Abs. 2 entsprechend.
 - **(2)** Die Zustellung von Pfändungs- und Überweisungsbeschlüssen an im Inland zum Geschäftsbetrieb befugte Kreditinstitute richtet sich nach den § 459g Abs. 3 in Verbindung mit § 111k Abs. 2 Satz 2 [StPO](../../laws/germany/stpo.md).
-- **(3)** <sup>1</sup>Erfolgt die Vollstreckung der Nebenfolge, die zu einer Geldzahlung verpflichtet, aufgrund eines individualgutschützenden Delikts, so überträgt die ursprünglich zuständige Vollstreckungsbehörde die Verwertungserlöse, die bis zum Eintritt der Rechtskraft der nachträglichen Gesamtstrafenentscheidung vollstreckt wurden, an die nach § [7](#p_105) Abs. 4 zuständige Vollstreckungsbehörde, sofern die Vollstreckung nicht erledigt ist. <sup>2</sup>Sofern sich die nach Satz 1 zuständige Vollstreckungsbehörde in einem anderen Bundesland befindet, steht dies einer Übertragung der Verwertungserlöse nicht entgegen. <sup>3</sup>In allen anderen Fällen verbleiben die Verwertungserlöse bei der bisher für die Vollstreckung zuständigen Vollstreckungsbehörde.
-- **(4)** <sup>1</sup>Das Recht zur Verwertung von in Vollziehung eines Vermögensarrestes nach § 111f Abs. 1 bis 3 [StPO](../../laws/germany/stpo.md) gesicherten Vermögenswerten geht auf die nach § [7](#p_105) Abs. 4 zuständige Vollstreckungsbehörde über. <sup>2</sup>Satz 1 gilt für vollzogene Beschlagnahmen gemäß § 111c Abs. 1 bis 4 [StPO](../../laws/germany/stpo.md) entsprechend. <sup>3</sup>Satz 1 und 2 gelten entsprechend bei der Vollstreckung der Nebenfolgen gemäß § 459g Abs. 1 und 2, Abs. 3 i. V. m. §§ 111f, 111k [StPO](../../laws/germany/stpo.md).
+- **(3)** <sup>1</sup>Erfolgt die Vollstreckung der Nebenfolge, die zu einer Geldzahlung verpflichtet, aufgrund eines individualgutschützenden Delikts, so überträgt die ursprünglich zuständige Vollstreckungsbehörde die Verwertungserlöse, die bis zum Eintritt der Rechtskraft der nachträglichen Gesamtstrafenentscheidung vollstreckt wurden, an die nach § 7 Abs. 4 zuständige Vollstreckungsbehörde, sofern die Vollstreckung nicht erledigt ist. <sup>2</sup>Sofern sich die nach Satz 1 zuständige Vollstreckungsbehörde in einem anderen Bundesland befindet, steht dies einer Übertragung der Verwertungserlöse nicht entgegen. <sup>3</sup>In allen anderen Fällen verbleiben die Verwertungserlöse bei der bisher für die Vollstreckung zuständigen Vollstreckungsbehörde.
+- **(4)** <sup>1</sup>Das Recht zur Verwertung von in Vollziehung eines Vermögensarrestes nach § 111f Abs. 1 bis 3 [StPO](../../laws/germany/stpo.md) gesicherten Vermögenswerten geht auf die nach § 7 Abs. 4 zuständige Vollstreckungsbehörde über. <sup>2</sup>Satz 1 gilt für vollzogene Beschlagnahmen gemäß § 111c Abs. 1 bis 4 [StPO](../../laws/germany/stpo.md) entsprechend. <sup>3</sup>Satz 1 und 2 gelten entsprechend bei der Vollstreckung der Nebenfolgen gemäß § 459g Abs. 1 und 2, Abs. 3 i. V. m. §§ 111f, 111k [StPO](../../laws/germany/stpo.md).
 
 ###### § 58 Fahndung bei Einziehungsentscheidungen <span id="p_63" />
 
@@ -734,7 +734,7 @@ generated_by: "pipeline/germany/bavaria.py"
 
 ##### § 87 Anzuwendende Vorschriften, ergänzende Bestimmungen <span id="p_97" />
 
-- **(1)** Für die Vollstreckung gerichtlicher Bußgeldentscheidungen und der Erzwingungshaft nach § 97 [OWiG](../../laws/germany/owig_1968.md) gelten die §§ [2](#p_100) bis [4](#p_102), [6](#p_104), [7](#p_105), [9](#p_107), [10](#p_108), [13](#p_111), [15](#p_113), [16](#p_114), [18](#p_116), [19](#p_19) und [21](#p_21) sinngemäß. Richtet sich die Vollstreckung gegen Jugendliche oder Heranwachsende, so gelten hinsichtlich der Übertragung auf die Rechtspflegerin oder den Rechtspfleger die für das Jugendstrafverfahren erlassenen besonderen Vorschriften sinngemäß.
+- **(1)** Für die Vollstreckung gerichtlicher Bußgeldentscheidungen und der Erzwingungshaft nach § 97 [OWiG](../../laws/germany/owig_1968.md) gelten die §§ 2 bis 4, 6, 7, 9, 10, 13, 15, 16, 18, [19](#p_19) und [21](#p_21) sinngemäß. Richtet sich die Vollstreckung gegen Jugendliche oder Heranwachsende, so gelten hinsichtlich der Übertragung auf die Rechtspflegerin oder den Rechtspfleger die für das Jugendstrafverfahren erlassenen besonderen Vorschriften sinngemäß.
 - **(2)** Die Vollstreckung der Geldbuße, einer Nebenfolge, die zu einer Geldzahlung verpflichtet, und der Verfahrenskosten richtet sich ferner nach der EBAO. Im Übrigen gelten sinngemäß für die Vollstreckung
   - **1.** des Fahrverbots (§ 25 [StVG](../../laws/germany/stvg.md)) der § [59a](#p_65);
   - **2.** der Einziehungsanordnung oder Unbrauchbarmachung die §§ [60](#p_66) bis [86](#p_96);
@@ -746,9 +746,9 @@ generated_by: "pipeline/germany/bavaria.py"
 ##### § 88 Anzuwendende Vorschriften, ergänzende Bestimmung <span id="p_98" />
 
 - **(1)** Wird gerichtlich erkannte Ordnungs- oder Zwangshaft in Straf- oder Bußgeldsachen nach §§ 51, 70, 95 [StPO](../../laws/germany/stpo.md), § 46 Abs. 1 [OWiG](../../laws/germany/owig_1968.md) von der Staatsanwaltschaft als Vollstreckungsbehörde oder als ersuchte Behörde vollstreckt, so gelten folgende Vorschriften sinngemäß:
-  - § [2](#p_100) (Nachdrückliche Vollstreckung);
-  - § [3](#p_101) (Aufgaben der Vollstreckungsbehörde);
-  - § [9](#p_107) (Vollstreckungshilfe);
+  - § 2 (Nachdrückliche Vollstreckung);
+  - § 3 (Aufgaben der Vollstreckungsbehörde);
+  - § 9 (Vollstreckungshilfe);
   - § [22](#p_22) (Vollstreckungsplan);
   - § [23](#p_23) (Sachliche Vollzugszuständigkeit);
   - § [24](#p_24) Abs. 1, 2, 4 und 5 (Örtliche Vollzugszuständigkeit);
@@ -780,9 +780,9 @@ generated_by: "pipeline/germany/bavaria.py"
   - **2.** gerichtlich erkannten Geldbußen und Nebenfolgen einer Ordnungswidrigkeit, die zu einer Geldzahlung verpflichten oder
   - **3.** Ordnungs- und Zwangsgeldern mit Ausnahme der im Auftrag des Gläubigers zu vollstreckenden Zwangsgelder
   - (Geldbeträge) richtet sich, soweit gesetzlich nicht anders bestimmt ist, nach dem [Justizbeitreibungsgesetz (JBeitrG)](../../laws/germany/jbeitro.md) und nach dieser Anordnung.
-- **(2)** Gleichzeitig mit einem Geldbetrag (Abs. 1) sind auch die Kosten des Verfahrens einzufordern und beizutreiben, sofern nicht die Verbindung von Geldbetrag und Kosten gelöst wird (§ [15](#p_113)).
+- **(2)** Gleichzeitig mit einem Geldbetrag (Abs. 1) sind auch die Kosten des Verfahrens einzufordern und beizutreiben, sofern nicht die Verbindung von Geldbetrag und Kosten gelöst wird (§ 15).
 - **(3)** Bei gleichzeitiger Einforderung und Beitreibung von Geldbetrag und Kosten gelten die Vorschriften dieser Anordnung auch für die Kosten.
-- **(4)** Die Einforderung und Beitreibung von Geldbeträgen ist Aufgabe der Vollstreckungsbehörde (§ [2](#p_100)). Ihr obliegt auch die Einforderung und Beitreibung der Kosten des Verfahrens, soweit und solange die Verbindung von Geldbetrag und Kosten besteht. Die Vollstreckungsbehörde beachtet hierbei die Bestimmungen der §§ [3](#p_101) bis [14](#p_112).
+- **(4)** Die Einforderung und Beitreibung von Geldbeträgen ist Aufgabe der Vollstreckungsbehörde (§ 2). Ihr obliegt auch die Einforderung und Beitreibung der Kosten des Verfahrens, soweit und solange die Verbindung von Geldbetrag und Kosten besteht. Die Vollstreckungsbehörde beachtet hierbei die Bestimmungen der §§ 3 bis 14.
 - **(5)** Wird die Verbindung von Geldbetrag und Kosten gelöst, so werden die Kosten nach den Vorschriften der [Kostenverfügung](../../state-treaties/germany/by-kostvfg.md) der zuständigen Kasse zur Sollstellung überwiesen und von dieser oder der sonst zuständigen Stelle nach den für sie geltenden Vorschriften eingefordert und eingezogen.
 - **(6)** Für die Einziehung von Geldbußen, die von Disziplinargerichten, Richterdienstgerichten oder Dienstvorgesetzten verhängt worden sind, und für die Kosten des Disziplinarverfahrens gelten besondere Bestimmungen.
 
@@ -796,13 +796,13 @@ generated_by: "pipeline/germany/bavaria.py"
 
 ##### § 3 Anordnung der Einforderung <span id="p_101" />
 
-- **(1)** Sofern nicht Zahlungserleichterungen (§ [8](#p_106) Abs. 3, § [12](#p_110)) gewährt werden, ordnet die Vollstreckungsbehörde die Einforderung von Geldbetrag und Kosten an, sobald die darüber ergangene Entscheidung vollstreckbar ist.
+- **(1)** Sofern nicht Zahlungserleichterungen (§ 8 Abs. 3, § 12) gewährt werden, ordnet die Vollstreckungsbehörde die Einforderung von Geldbetrag und Kosten an, sobald die darüber ergangene Entscheidung vollstreckbar ist.
 - **(2)** Die Zahlungsfrist beträgt vorbehaltlich anderer Anordnung der Vollstreckungsbehörde zwei Wochen.
 
 ##### § 4 Kostenrechnung <span id="p_102" />
 
 - **(1)** Ist die Einforderung angeordnet, so stellt die Kostenbeamtin oder der Kostenbeamte der Vollstreckungsbehörde eine Kostenrechnung auf. Darin sind sämtliche einzufordernden Beträge aufzunehmen. Durch die Zeichnung übernimmt die Kostenbeamtin oder der Kostenbeamte die Verantwortung für die Vollständigkeit und Richtigkeit der Kostenrechnung.
-- **(2)** Die Zahlungsfrist (§ [3](#p_101) Abs. 2) ist in der Kostenrechnung zu vermerken.
+- **(2)** Die Zahlungsfrist (§ 3 Abs. 2) ist in der Kostenrechnung zu vermerken.
 - **(3)** Im Übrigen gilt für die Kostenrechnung § [27](../../state-treaties/germany/by-kostvfg.md#p_28) der [Kostenverfügung](../../state-treaties/germany/by-kostvfg.md) entsprechend.
 
 ##### § 5 Einforderung <span id="p_103" />
@@ -824,12 +824,12 @@ generated_by: "pipeline/germany/bavaria.py"
 
 ##### § 8 Anordnung der Beitreibung <span id="p_106" />
 
-- **(1)** Geht binnen einer angemessenen Frist nach Abgang der Mahnung oder, sofern von einer Mahnung abgesehen worden ist, binnen einer Woche nach Ablauf der Zahlungsfrist (§ [3](#p_101) Abs. 2) keine Zahlungsanzeige der zuständigen Kasse ein, so bestimmt die Vollstreckungsbehörde, welche Vollstreckungsmaßnahmen ergriffen werden sollen.
+- **(1)** Geht binnen einer angemessenen Frist nach Abgang der Mahnung oder, sofern von einer Mahnung abgesehen worden ist, binnen einer Woche nach Ablauf der Zahlungsfrist (§ 3 Abs. 2) keine Zahlungsanzeige der zuständigen Kasse ein, so bestimmt die Vollstreckungsbehörde, welche Vollstreckungsmaßnahmen ergriffen werden sollen.
 - **(2)** In geeigneten Fällen kann sie die zuständige Kasse um Auskunft ersuchen, ob ihr über die Vermögens- und Einkommensverhältnisse der Zahlungspflichtigen und die Einziehungsmöglichkeiten etwas bekannt ist.
 - **(3)** Welche Vollstreckungsmaßnahmen anzuwenden sind oder ob Zahlungspflichtigen Vergünstigungen eingeräumt werden können, richtet sich nach den für das Einziehungsverfahren maßgebenden gesetzlichen und Verwaltungsvorschriften (vgl. §§ 459 ff. [StPO](../../laws/germany/stpo.md), §§ 91 ff. [OWiG](../../laws/germany/owig_1968.md), §§ 6 ff. [JBeitrG](../../laws/germany/jbeitro.md), § 49 StVollstrO).
 - **(4)** Im Übrigen sind die Vollstreckungsmaßnahmen anzuwenden, die nach Lage des Einzelfalles am schnellsten und sichersten zum Ziele führen. Auf die persönlichen und wirtschaftlichen Verhältnisse der Zahlungspflichtigen und ihrer Familie ist dabei Rücksicht zu nehmen, soweit das Vollstreckungsziel hierdurch nicht beeinträchtigt wird.
 - **(5)** Kommt die Zwangsvollstreckung in Forderungen oder andere Vermögensrechte in Betracht, so hat die Vollstreckungsbehörde den Pfändungs- und Überweisungsbeschluss zu erlassen (§ 6 Abs. 2 [JBeitrG](../../laws/germany/jbeitro.md)).
-- **(6)** Ein Antrag auf Einleitung des Zwangsversteigerungs- oder Zwangsverwaltungsverfahrens soll nur gestellt, der Beitritt zu einem solchen Verfahren nur erklärt werden, wenn ein Erfolg zu erwarten ist und das Vollstreckungsziel anders nicht erreicht werden kann. Ist Vollstreckungsbehörde (§ [2](#p_100)) die Richterin oder der Richter beim Amtsgericht, so ist, soweit die Strafvollstreckungsordnung Anwendung findet, die Einwilligung der Generalstaatsanwältin oder des Generalstaatsanwalts, im Übrigen die der Präsidentin oder des Präsidenten des Landgerichts (Präsidentin oder Präsidenten des Amtsgerichts) erforderlich.
+- **(6)** Ein Antrag auf Einleitung des Zwangsversteigerungs- oder Zwangsverwaltungsverfahrens soll nur gestellt, der Beitritt zu einem solchen Verfahren nur erklärt werden, wenn ein Erfolg zu erwarten ist und das Vollstreckungsziel anders nicht erreicht werden kann. Ist Vollstreckungsbehörde (§ 2) die Richterin oder der Richter beim Amtsgericht, so ist, soweit die Strafvollstreckungsordnung Anwendung findet, die Einwilligung der Generalstaatsanwältin oder des Generalstaatsanwalts, im Übrigen die der Präsidentin oder des Präsidenten des Landgerichts (Präsidentin oder Präsidenten des Amtsgerichts) erforderlich.
 
 ##### § 9 Vollstreckung in bewegliche Sachen <span id="p_107" />
 
@@ -839,13 +839,13 @@ generated_by: "pipeline/germany/bavaria.py"
 
 ##### § 10 Vollstreckung in bewegliche Sachen im Bezirk einer anderen Vollstreckungsbehörde <span id="p_108" />
 
-- **(1)** Soll in bewegliche Sachen vollstreckt werden, die sich im Bezirk einer anderen Vollstreckungsbehörde befinden, so gilt § [9](#p_107), soweit nicht in Abs. 2 etwas anderes bestimmt ist.
+- **(1)** Soll in bewegliche Sachen vollstreckt werden, die sich im Bezirk einer anderen Vollstreckungsbehörde befinden, so gilt § 9, soweit nicht in Abs. 2 etwas anderes bestimmt ist.
 - **(2)** Die Vollziehungsbeamtin oder der Vollziehungsbeamte rechnet über die eingezogenen Beträge mit der zuständigen Kasse ab, welche die Vollstreckungsbehörde durch Rücksendung des Vollstreckungsauftrags oder des Ersuchens verständigt. Gehört die ersuchende Vollstreckungsbehörde einem anderen Lande an als die Vollziehungsbeamtin oder der Vollziehungsbeamte, so werden die eingezogenen Geldbeträge und Kosten des Verfahrens an die für die ersuchende Vollstreckungsbehörde zuständige Kasse abgeführt. Die eingezogenen Kosten der Vollstreckung sind an die für die Vollziehungsbeamtin oder den Vollziehungsbeamten zuständige Kasse abzuführen; soweit sie von der Schuldnerin oder dem Schuldner nicht eingezogen werden können, werden sie der Vollstreckungsbehörde eines anderen Landes nicht in Rechnung gestellt.
 
 ##### § 11 Spätere Beitreibung <span id="p_109" />
 
 - **(1)** Ist bei Uneinbringlichkeit eines Geldbetrages, an dessen Stelle eine Freiheitsstrafe nicht treten soll, mit der Möglichkeit zu rechnen, dass spätere Vollstreckungsmaßnahmen erfolgreich sein werden, so ordnet die Vollstreckungsbehörde eine Wiedervorlage der Akten an.
-- **(2)** Uneinbringlich gebliebene Kosten des Verfahrens werden, wenn sie nicht mehr zusammen mit dem Geldbetrag beigetrieben werden können, nach § [1](#p_99) Abs. 5, § [15](#p_113) Abs. 1 Nr. 1 der zuständigen Kasse zur Einziehung überwiesen, sofern die Überweisung nicht nach § [16](#p_114) Abs. 2 unterbleibt.
+- **(2)** Uneinbringlich gebliebene Kosten des Verfahrens werden, wenn sie nicht mehr zusammen mit dem Geldbetrag beigetrieben werden können, nach § 1 Abs. 5, § 15 Abs. 1 Nr. 1 der zuständigen Kasse zur Einziehung überwiesen, sofern die Überweisung nicht nach § 16 Abs. 2 unterbleibt.
 
 ##### § 12 Zahlungserleichterungen <span id="p_110" />
 
@@ -869,7 +869,7 @@ generated_by: "pipeline/germany/bavaria.py"
 
 ##### § 15 Grundsatz <span id="p_113" />
 
-- **(1)** Die Verbindung von Geldbetrag und Kosten (§ [1](#p_99) Abs. 2) wird gelöst, wenn
+- **(1)** Die Verbindung von Geldbetrag und Kosten (§ 1 Abs. 2) wird gelöst, wenn
   - **1.** sich die Beitreibung des Geldbetrages erledigt und für die Kostenforderung Beitreibungsmaßnahmen erforderlich werden,
   - **2.** nachträglich eine Gesamtgeldstrafe gebildet wird oder
   - **3.** die Vollstreckungsbehörde die getrennte Verfolgung beider Ansprüche aus Zweckmäßigkeitsgründen anordnet.
@@ -877,20 +877,20 @@ generated_by: "pipeline/germany/bavaria.py"
 
 ##### § 16 Überweisung der Kosten an die zuständige Kasse <span id="p_114" />
 
-- **(1)** Bei der Überweisung der Kosten an die Kasse zur Einziehung (§ [4](../../state-treaties/germany/by-kostvfg.md#p_5) Abs. 2 der [Kostenverfügung](../../state-treaties/germany/by-kostvfg.md)) hat die Kostenbeamtin oder der Kostenbeamte, wenn bereits eine Zahlungsaufforderung an die Kostenschuldnerin oder den Kostenschuldner ergangen war, die Aufnahme des nachstehenden Vermerks in die Reinschrift der Kostenrechnung zu veranlassen:<br/>„Diese Zahlungsaufforderung tritt an die Stelle der Zahlungsaufforderung d... vom ... Bei Zahlungen ist statt der bisherigen Geschäftsnummer das Kassenzeichen anzugeben.“<br/>Hat sich der Kostenansatz nicht geändert, so genügt die Übersendung einer Rechnung, in der lediglich der Gesamtbetrag der früheren Rechnung, die geleisteten Zahlungen und der noch geschuldete Restbetrag anzugeben sind. Bewilligte Zahlungserleichterungen (§ [8](#p_106) Abs. 3, § [12](#p_110)) sind der zuständigen Kasse mitzuteilen.
+- **(1)** Bei der Überweisung der Kosten an die Kasse zur Einziehung (§ [4](../../state-treaties/germany/by-kostvfg.md#p_5) Abs. 2 der [Kostenverfügung](../../state-treaties/germany/by-kostvfg.md)) hat die Kostenbeamtin oder der Kostenbeamte, wenn bereits eine Zahlungsaufforderung an die Kostenschuldnerin oder den Kostenschuldner ergangen war, die Aufnahme des nachstehenden Vermerks in die Reinschrift der Kostenrechnung zu veranlassen:<br/>„Diese Zahlungsaufforderung tritt an die Stelle der Zahlungsaufforderung d... vom ... Bei Zahlungen ist statt der bisherigen Geschäftsnummer das Kassenzeichen anzugeben.“<br/>Hat sich der Kostenansatz nicht geändert, so genügt die Übersendung einer Rechnung, in der lediglich der Gesamtbetrag der früheren Rechnung, die geleisteten Zahlungen und der noch geschuldete Restbetrag anzugeben sind. Bewilligte Zahlungserleichterungen (§ 8 Abs. 3, § 12) sind der zuständigen Kasse mitzuteilen.
 - **(2)** Die Überweisung der Kosten unterbleibt, wenn die Voraussetzungen vorliegen, unter denen die Kostenbeamtin oder der Kostenbeamte von der Aufstellung einer Kostenrechnung absehen darf (§ [10](../../state-treaties/germany/by-kostvfg.md#p_11) der [Kostenverfügung](../../state-treaties/germany/by-kostvfg.md)).
-- **(3)** Der Kasse mit zu überweisen sind auch die nicht beigetriebenen Kosten eines der Lösung (§ [15](#p_113)) vorausgegangenen Einziehungsverfahrens.
+- **(3)** Der Kasse mit zu überweisen sind auch die nicht beigetriebenen Kosten eines der Lösung (§ 15) vorausgegangenen Einziehungsverfahrens.
 
 ##### § 17 Wahrnehmung der Rechte aus früheren Vollstreckungen <span id="p_115" />
 
-- **(1)** Hatte das Land vor der Trennung von Geldbetrag und Kosten aus einer Zwangsvollstreckung wegen der Kosten bereits Rechte erlangt, so teilt die Vollstreckungsbehörde dies der zuständigen Kasse unter Übersendung der vorhandenen Beitreibungsverhandlungen mit. Dies gilt nicht, wenn die wegen der Kosten begründeten Rechte nach § [15](#p_113) Abs. 2 aufgegeben werden.
-- **(2)** Ist der Vollziehungsbeamtin oder dem Vollziehungsbeamten ein Vollstreckungsauftrag erteilt (§ [9](#p_107) Abs. 1 Satz 1, § [10](#p_108) Abs. 1), so hat die zuständige Kasse der Vollziehungsbeamtin oder dem Vollziehungsbeamten gegenüber jetzt die Stellung der Auftraggeberin; sie hat sie oder ihn hiervon zu verständigen. Der Auftrag bleibt bestehen, bis die zuständige Kasse ihn zurücknimmt.
+- **(1)** Hatte das Land vor der Trennung von Geldbetrag und Kosten aus einer Zwangsvollstreckung wegen der Kosten bereits Rechte erlangt, so teilt die Vollstreckungsbehörde dies der zuständigen Kasse unter Übersendung der vorhandenen Beitreibungsverhandlungen mit. Dies gilt nicht, wenn die wegen der Kosten begründeten Rechte nach § 15 Abs. 2 aufgegeben werden.
+- **(2)** Ist der Vollziehungsbeamtin oder dem Vollziehungsbeamten ein Vollstreckungsauftrag erteilt (§ 9 Abs. 1 Satz 1, § 10 Abs. 1), so hat die zuständige Kasse der Vollziehungsbeamtin oder dem Vollziehungsbeamten gegenüber jetzt die Stellung der Auftraggeberin; sie hat sie oder ihn hiervon zu verständigen. Der Auftrag bleibt bestehen, bis die zuständige Kasse ihn zurücknimmt.
 
 #### Abschnitt 4
 
 ##### § 18 Geldauflagen im Strafverfahren <span id="p_116" />
 
-- **(1)** Geldzahlungen, die Zahlungspflichtigen nach § 56b Abs. 2 Nr. 2, § 57 Abs. 3 Satz 1 [StGB](../../laws/germany/stgb.md), § 153a [StPO](../../laws/germany/stpo.md), § 15 Abs. 1 Satz 1 Nr. 3, §§ 23, 29, 45 und 88 Abs. 6 [JGG](../../laws/germany/jgg.md) oder anlässlich eines Gnadenerweises auferlegt sind, werden nicht mit Zahlungsaufforderung (§ [5](#p_103) Abs. 1) eingefordert. Ihre Beitreibung ist unzulässig.
+- **(1)** Geldzahlungen, die Zahlungspflichtigen nach § 56b Abs. 2 Nr. 2, § 57 Abs. 3 Satz 1 [StGB](../../laws/germany/stgb.md), § 153a [StPO](../../laws/germany/stpo.md), § 15 Abs. 1 Satz 1 Nr. 3, §§ 23, 29, 45 und 88 Abs. 6 [JGG](../../laws/germany/jgg.md) oder anlässlich eines Gnadenerweises auferlegt sind, werden nicht mit Zahlungsaufforderung (§ 5 Abs. 1) eingefordert. Ihre Beitreibung ist unzulässig.
 - **(2)** Wird die Geldauflage gestundet, so prüft die Vollstreckungsbehörde, ob die zuständige Kasse ersucht werden soll, die Einziehung der Kosten auszusetzen. Ein Ersuchen empfiehlt sich, wenn die sofortige Einziehung der Kosten den mit der Stundung der Geldauflage verfolgten Zweck gefährden würde.
 
 ##### II. <span id="p_117" />

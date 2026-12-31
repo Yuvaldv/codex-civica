@@ -55,8 +55,8 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## [Anlage](https://www.revosax.sachsen.de/attachments/38099)<sup>3</sup>
 
-- **1** beachte [Beschluss des Sächsischen Oberverwaltungsgerichts vom 20. Mai 2026](https://www.revosax.sachsen.de/vorschrift/21630) (SächsGVBl. S. 250)
+- **1** beachte [Beschluss des Sächsischen Oberverwaltungsgerichts vom 20. Mai 2026](../../state-guidelines/germany/sn-21630-bek-beschluss-des-saechsischen-oberverwaltungsgerichts-vom-20-ma.md) (SächsGVBl. S. 250)
 
-- **2** beachte [Beschluss des Sächsischen Oberverwaltungsgerichts vom 20. Mai 2026](https://www.revosax.sachsen.de/vorschrift/21630) (SächsGVBl. S. 250)
+- **2** beachte [Beschluss des Sächsischen Oberverwaltungsgerichts vom 20. Mai 2026](../../state-guidelines/germany/sn-21630-bek-beschluss-des-saechsischen-oberverwaltungsgerichts-vom-20-ma.md) (SächsGVBl. S. 250)
 
-- **3** beachte [Beschluss des Sächsischen Oberverwaltungsgerichts vom 20. Mai 2026](https://www.revosax.sachsen.de/vorschrift/21630) (SächsGVBl. S. 250)
+- **3** beachte [Beschluss des Sächsischen Oberverwaltungsgerichts vom 20. Mai 2026](../../state-guidelines/germany/sn-21630-bek-beschluss-des-saechsischen-oberverwaltungsgerichts-vom-20-ma.md) (SächsGVBl. S. 250)

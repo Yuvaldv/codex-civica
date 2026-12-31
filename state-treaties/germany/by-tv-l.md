@@ -118,7 +118,7 @@ generated_by: "pipeline/germany/bavaria.py"
     - **2.** Die Tarifvertragsparteien werden bis spätestens zum 31. Dezember 2006 eine abschließende Regelung zum Geltungsbereich des TV-L in Bremen und Bremerhaven entsprechend einer Einigung auf landesbezirklicher Ebene vereinbaren.
 - **(2)** Dieser Tarifvertrag gilt nicht für
   - **a)** Beschäftigte als leitende Angestellte im Sinne des § 5 Absatz 3 [Betriebsverfassungsgesetz](../../laws/germany/betrvg.md), wenn ihre Arbeitsbedingungen einzelvertraglich besonders vereinbart sind, sowie für Chefärztinnen und Chefärzte.
-  - **b)** Beschäftigte, die ein über das Tabellenentgelt der Entgeltgruppe 15 beziehungsweise Ä 4 hinausgehendes regelmäßiges Entgelt erhalten, die Zulage nach § [16](#p_53) Absatz 5 bleibt hierbei unberücksichtigt.
+  - **b)** Beschäftigte, die ein über das Tabellenentgelt der Entgeltgruppe 15 beziehungsweise Ä 4 hinausgehendes regelmäßiges Entgelt erhalten, die Zulage nach § [16](#p_17) Absatz 5 bleibt hierbei unberücksichtigt.
     - Niederschriftserklärung zu § 1 Absatz 2 Buchstabe b:
     - Bei der Bestimmung des regelmäßigen Entgelts werden Leistungsentgelt, Zulagen und Zuschläge nicht berücksichtigt.
   - **c)** Beschäftigte, für die der TV-Fleischuntersuchung-Länder gilt,
@@ -373,16 +373,16 @@ generated_by: "pipeline/germany/bavaria.py"
 
 #### § 13 Eingruppierung in besonderen Fällen <span id="p_14" />
 
-- <sup>1</sup>Ist der/dem Beschäftigten eine andere, höherwertige Tätigkeit nicht übertragen worden, hat sich aber die ihr/ihm übertragene Tätigkeit (§ [12](#p_49) Absatz 1 Satz 3) nicht nur vorübergehend derart geändert, dass sie den Tätigkeitsmerkmalen einer höheren als ihrer/seiner bisherigen Entgeltgruppe entspricht (§ [12](#p_49) Absatz 1 Satz 4 bis 8), und hat die/der Beschäftigte die höherwertige Tätigkeit ununterbrochen sechs Monate lang ausgeübt, ist sie/er mit Beginn des darauffolgenden Kalendermonats in der höheren Entgeltgruppe eingruppiert. <sup>2</sup>Für die zurückliegenden sechs Kalendermonate gilt § [14](#p_51) sinngemäß. <sup>3</sup>Ist die Zeit der Ausübung der höherwertigen Tätigkeit durch Urlaub, Arbeitsbefreiung, Arbeitsunfähigkeit, Kur- oder Heilverfahren oder Vorbereitung auf eine Fachprüfung für die Dauer von insgesamt nicht mehr als sechs Wochen unterbrochen worden, wird die Unterbrechungszeit in die Frist von sechs Monaten eingerechnet. <sup>4</sup>Bei einer längeren Unterbrechung oder bei einer Unterbrechung aus anderen Gründen beginnt die Frist nach der Beendigung der Unterbrechung von neuem. <sup>5</sup>Wird der/dem Beschäftigten vor Ablauf der sechs Monate wieder eine Tätigkeit zugewiesen, die den Tätigkeitsmerkmalen ihrer/seiner bisherigen Entgeltgruppe entspricht, gilt § [14](#p_51) sinngemäß.
+- <sup>1</sup>Ist der/dem Beschäftigten eine andere, höherwertige Tätigkeit nicht übertragen worden, hat sich aber die ihr/ihm übertragene Tätigkeit (§ [12](#p_13) Absatz 1 Satz 3) nicht nur vorübergehend derart geändert, dass sie den Tätigkeitsmerkmalen einer höheren als ihrer/seiner bisherigen Entgeltgruppe entspricht (§ [12](#p_13) Absatz 1 Satz 4 bis 8), und hat die/der Beschäftigte die höherwertige Tätigkeit ununterbrochen sechs Monate lang ausgeübt, ist sie/er mit Beginn des darauffolgenden Kalendermonats in der höheren Entgeltgruppe eingruppiert. <sup>2</sup>Für die zurückliegenden sechs Kalendermonate gilt § [14](#p_15) sinngemäß. <sup>3</sup>Ist die Zeit der Ausübung der höherwertigen Tätigkeit durch Urlaub, Arbeitsbefreiung, Arbeitsunfähigkeit, Kur- oder Heilverfahren oder Vorbereitung auf eine Fachprüfung für die Dauer von insgesamt nicht mehr als sechs Wochen unterbrochen worden, wird die Unterbrechungszeit in die Frist von sechs Monaten eingerechnet. <sup>4</sup>Bei einer längeren Unterbrechung oder bei einer Unterbrechung aus anderen Gründen beginnt die Frist nach der Beendigung der Unterbrechung von neuem. <sup>5</sup>Wird der/dem Beschäftigten vor Ablauf der sechs Monate wieder eine Tätigkeit zugewiesen, die den Tätigkeitsmerkmalen ihrer/seiner bisherigen Entgeltgruppe entspricht, gilt § [14](#p_15) sinngemäß.
 
 #### § 14 Vorübergehende Übertragung einer höherwertigen Tätigkeit <span id="p_15" />
 
 - **(1)** Wird Beschäftigten vorübergehend eine andere Tätigkeit übertragen, die den Tätigkeitsmerkmalen einer höheren Entgeltgruppe entspricht, und wurde diese Tätigkeit mindestens einen Monat ausgeübt, erhalten sie für die Dauer der Ausübung eine persönliche Zulage rückwirkend ab dem ersten Tag der Übertragung der Tätigkeit.
-  - Niederschriftserklärung zu § [14](#p_51) Absatz 1:
+  - Niederschriftserklärung zu § [14](#p_15) Absatz 1:
     - **a)** Ob die vorübergehend übertragene höherwertige Tätigkeit einer höheren Entgeltgruppe entspricht, bestimmt sich bis zum 31. Dezember 2011 nach den gemäß § [18](./by-tvuelaender.md#p_19) Absatz 3 [TVÜ-Länder](./by-tvuelaender.md) fortgeltenden Regelungen des § 22 Absatz 2 BAT/BAT-O bzw. den entsprechenden Regelungen für Arbeiterinnen und Arbeiter. Für Beschäftigte, die gemäß Teil II Abschnitt B der Anlage 1a zum BAT/BAT-O eingruppiert sind, sowie für Beschäftigte, die unter § [17](./by-tvuelaender.md#p_18) Abs. 10 TVÜ-Länder fallen, gilt Satz 1 auch über den 31. Dezember 2011 hinaus fort. Die Tarifvertragsparteien stellen klar, dass diese Niederschriftserklärung im Zusammenhang mit einer neuen Entgeltordnung überprüft wird.
     - **b)** Die Tarifvertragsparteien stellen klar, dass die vertretungsweise Übertragung einer höherwertigen Tätigkeit ein Unterfall der vorübergehenden Übertragung einer höherwertigen Tätigkeit ist.
 - **(2)** <sup>1</sup>Durch landesbezirklichen Tarifvertrag kann für bestimmte Tätigkeiten festgelegt werden, dass die Voraussetzung für die Zahlung einer persönlichen Zulage bereits erfüllt ist, wenn die vorübergehend übertragene Tätigkeit mindestens drei Arbeitstage angedauert hat. <sup>2</sup>Die Beschäftigten müssen dann ab dem ersten Tag der Vertretung in Anspruch genommen worden sein.
-- **(3)** <sup>1</sup>Die persönliche Zulage bemisst sich für Beschäftigte in den Entgeltgruppen 9a bis 14 aus dem Unterschiedsbetrag zu dem Betrag, der sich für die/den Beschäftigte/n bei dauerhafter Übertragung nach § [17](#p_54) Absatz 4 Satz 1 bis 3 ergeben hätte. <sup>2</sup>Für Beschäftigte, die in eine der Entgeltgruppen 1 bis 8 eingruppiert sind, beträgt die Zulage 4,5 v.H. des individuellen Tabellenentgelts der/des Beschäftigten; bei vorübergehender Übertragung einer höherwertigen Tätigkeit über mehr als eine Entgeltgruppe gilt Satz 1 entsprechend.
+- **(3)** <sup>1</sup>Die persönliche Zulage bemisst sich für Beschäftigte in den Entgeltgruppen 9a bis 14 aus dem Unterschiedsbetrag zu dem Betrag, der sich für die/den Beschäftigte/n bei dauerhafter Übertragung nach § [17](#p_18) Absatz 4 Satz 1 bis 3 ergeben hätte. <sup>2</sup>Für Beschäftigte, die in eine der Entgeltgruppen 1 bis 8 eingruppiert sind, beträgt die Zulage 4,5 v.H. des individuellen Tabellenentgelts der/des Beschäftigten; bei vorübergehender Übertragung einer höherwertigen Tätigkeit über mehr als eine Entgeltgruppe gilt Satz 1 entsprechend.
 
 #### § 15 Tabellenentgelt <span id="p_16" />
 
@@ -392,7 +392,7 @@ generated_by: "pipeline/germany/bavaria.py"
   - (aufgehoben)
 - **(2)** Die Höhe der Tabellenentgelte ist in den Anlagen B und C festgelegt.
 - **(3)** <sup>1</sup>Im Rahmen von landesbezirklichen Regelungen können für an- und ungelernte Tätigkeiten in von Outsourcing und/oder Privatisierung bedrohten Bereichen in den Entgeltgruppen 1 bis 4 Abweichungen von der Entgelttabelle bis zu einer dort vereinbarten Untergrenze vorgenommen werden. <sup>2</sup>Die Untergrenze muss im Rahmen der Spannbreite des Entgelts der Entgeltgruppe 1 liegen. <sup>3</sup>Die Umsetzung erfolgt durch Anwendungsvereinbarung.
-  - Niederschriftserklärung zu § [15](#p_52):
+  - Niederschriftserklärung zu § [15](#p_16):
   - Als Tabellenentgelt gilt auch das Entgelt aus der individuellen Zwischenstufe und der individuellen Endstufe.
 
 #### § 16 Stufen der Entgelttabelle <span id="p_17" />
@@ -406,30 +406,30 @@ generated_by: "pipeline/germany/bavaria.py"
   - Niederschriftserklärung zu Nr. 4 der Protokollerklärungen zu § 16 Absatz 2:
   - (aufgehoben)
 - **(2a)** Der Arbeitgeber kann bei Einstellung von Beschäftigten im unmittelbaren Anschluss an ein Arbeitsverhältnis im öffentlichen Dienst (§ [34](#p_37) Absatz 3 Satz 3 und 4) die beim vorherigen Arbeitgeber nach den Regelungen des TV-L, des [TVÜ-Länder](./by-tvuelaender.md) oder eines vergleichbaren Tarifvertrages erworbene Stufe bei der Stufenzuordnung ganz oder teilweise berücksichtigen; Absatz 2 Satz 4 bleibt unberührt.
-- **(3)** <sup>1</sup>Die Beschäftigten erreichen die jeweils nächste Stufe – von Stufe 3 an in Abhängigkeit von ihrer Leistung gemäß § [17](#p_54) Absatz 2 – nach folgenden Zeiten einer ununterbrochenen Tätigkeit innerhalb derselben Entgeltgruppe bei ihrem Arbeitgeber (Stufenlaufzeit):
+- **(3)** <sup>1</sup>Die Beschäftigten erreichen die jeweils nächste Stufe – von Stufe 3 an in Abhängigkeit von ihrer Leistung gemäß § [17](#p_18) Absatz 2 – nach folgenden Zeiten einer ununterbrochenen Tätigkeit innerhalb derselben Entgeltgruppe bei ihrem Arbeitgeber (Stufenlaufzeit):
   - **–** Stufe 2 nach einem Jahr in Stufe 1,
   - **–** Stufe 3 nach zwei Jahren in Stufe 2,
   - **–** Stufe 4 nach drei Jahren in Stufe 3,
   - **–** Stufe 5 nach vier Jahren in Stufe 4 und
   - **–** Stufe 6 nach fünf Jahren in Stufe 5.
   - <sup>2</sup>Die Abweichungen von Satz 1 sind in den jeweiligen Tätigkeitsmerkmalen in der [Entgeltordnung](./by-tvlentgelto.md) geregelt.
-  - Niederschriftserklärung zu § [16](#p_53) Absatz 3 Satz 2:
+  - Niederschriftserklärung zu § [16](#p_17) Absatz 3 Satz 2:
   - Die Tarifvertragsparteien sind sich darüber einig, dass stichtagsbezogene Verwerfungen zwischen übergeleiteten Beschäftigten und Neueinstellungen entstehen können.
 - **(3a)** <sup>1</sup>Ehemalige Auszubildende, die ihre Ausbildung mindestens mit der Gesamtnote „Befriedigend" erfolgreich abgeschlossen haben und nach § [19](./by-tva-l-bbig.md#p_19) [TVA-L BBiG](./by-tva-l-bbig.md),§ [18a](./by-tva-l-pflege.md#p_19) [TVA-L Pflege](./by-tva-l-pflege.md) oder § 18a TVA-L Gesundheit von ihrem Arbeitgeber in ein Arbeitsverhältnis übernommen werden, erreichen Stufe 2 abweichend von Absatz 3 Satz 1 nach sechs Monaten in Stufe 1. <sup>2</sup>Für ehemalige dual Studierende, die ihre integrierte Ausbildung und ihr Studium jeweils mindestens mit der Gesamtnote „Befriedigend“ erfolgreich abgeschlossen haben und nach § [18a](./by-tvdsl.md#p_20) [TVdS-L](./by-tvdsl.md) von ihrem Arbeitgeber in ein Arbeitsverhältnis übernommen werden, gilt Satz 1 entsprechend.
-- **(4)** <sup>1</sup>Die Entgeltgruppe 1 umfasst fünf Stufen. <sup>2</sup>Einstellungen erfolgen zwingend in der Stufe 2 (Eingangsstufe). <sup>3</sup>Die jeweils nächste Stufe wird nach vier Jahren in der vorangegangenen Stufe erreicht; § [17](#p_54) Absatz 2 bleibt unberührt.
+- **(4)** <sup>1</sup>Die Entgeltgruppe 1 umfasst fünf Stufen. <sup>2</sup>Einstellungen erfolgen zwingend in der Stufe 2 (Eingangsstufe). <sup>3</sup>Die jeweils nächste Stufe wird nach vier Jahren in der vorangegangenen Stufe erreicht; § [17](#p_18) Absatz 2 bleibt unberührt.
 - **(5)** <sup>1</sup>Zur regionalen Differenzierung, zur Deckung des Personalbedarfs, zur Bindung von qualifizierten Fachkräften oder zum Ausgleich höherer Lebenshaltungskosten kann Beschäftigten abweichend von der tarifvertraglichen Einstufung ein bis zu zwei Stufen höheres Entgelt ganz oder teilweise vorweg gewährt werden. <sup>2</sup>Beschäftigte mit einem Entgelt der Endstufe können bis zu 20 v.H. der Stufe 2 zusätzlich erhalten. <sup>3</sup>Die Zulage kann befristet werden. <sup>4</sup>Sie ist auch als befristete Zulage widerruflich.
 
 #### § 17 Allgemeine Regelungen zu den Stufen <span id="p_18" />
 
 - **(1)** Die Beschäftigten erhalten das Tabellenentgelt nach der neuen Stufe vom Beginn des Monats an, in dem die nächste Stufe erreicht wird.
 - **(2)** <sup>1</sup>Bei Leistungen der Beschäftigten, die erheblich über dem Durchschnitt liegen, kann die erforderliche Zeit für das Erreichen der Stufen 4 bis 6 jeweils verkürzt werden. <sup>2</sup>Bei Leistungen, die erheblich unter dem Durchschnitt liegen, kann die erforderliche Zeit für das Erreichen der Stufen 4 bis 6 jeweils verlängert werden. <sup>3</sup>Bei einer Verlängerung der Stufenlaufzeit hat der Arbeitgeber jährlich zu prüfen, ob die Voraussetzungen für die Verlängerung noch vorliegen. <sup>4</sup>Für die Beratung von schriftlich begründeten Beschwerden von Beschäftigten gegen eine Verlängerung nach Satz 2 beziehungsweise 3 ist eine betriebliche Kommission zuständig. <sup>5</sup>Die Mitglieder der betrieblichen Kommission werden je zur Hälfte vom Arbeitgeber und vom Betriebs-/Personalrat benannt; sie müssen dem Betrieb/der Dienststelle angehören. <sup>6</sup>Der Arbeitgeber entscheidet auf Vorschlag der Kommission darüber, ob und in welchem Umfang der Beschwerde abgeholfen werden soll.
-  - Protokollerklärung zu § [17](#p_54) Absatz 2:
-  - Die Instrumente des § [17](#p_54) Absatz 2 unterstützen die Anliegen der Personalentwicklung.
-  - Protokollerklärung zu § [17](#p_54) Absatz 2 Satz 2:
+  - Protokollerklärung zu § [17](#p_18) Absatz 2:
+  - Die Instrumente des § [17](#p_18) Absatz 2 unterstützen die Anliegen der Personalentwicklung.
+  - Protokollerklärung zu § [17](#p_18) Absatz 2 Satz 2:
   - Bei Leistungsminderungen, die auf einem anerkannten Arbeitsunfall oder einer Berufskrankheit gemäß §§ 8 und 9 [SGB VII](../../laws/germany/sgb_7.md) beruhen, ist diese Ursache in geeigneter Weise zu berücksichtigen.
-  - Protokollerklärung zu § [17](#p_54) Absatz 2 Satz 6:
+  - Protokollerklärung zu § [17](#p_18) Absatz 2 Satz 6:
   - Die Mitwirkung der Kommission erfasst nicht die Entscheidung über die leistungsbezogene Stufenzuordnung.
-- **(3)** <sup>1</sup>Den Zeiten einer ununterbrochenen Tätigkeit im Sinne des § [16](#p_53) Absatz 3 Satz 1 stehen gleich:
+- **(3)** <sup>1</sup>Den Zeiten einer ununterbrochenen Tätigkeit im Sinne des § [16](#p_17) Absatz 3 Satz 1 stehen gleich:
   - **a)** Schutzfristen nach dem [Mutterschutzgesetz](../../laws/germany/muschg_2018.md),
   - **b)** Zeiten einer Arbeitsunfähigkeit nach § [22](#p_25) bis zu 39 Wochen,
   - **c)** Zeiten eines bezahlten Urlaubs,
@@ -578,7 +578,7 @@ generated_by: "pipeline/germany/bavaria.py"
   - Protokollerklärungen zu § [24](#p_27) Absatz 1:
     - **1.** Teilen Beschäftigte ihrem Arbeitgeber die für eine kostenfreie beziehungsweise kostengünstigere Überweisung in einen anderen Mitgliedstaat der Europäischen Union erforderlichen Angaben nicht rechtzeitig mit, so tragen sie die dadurch entstehenden zusätzlichen Überweisungskosten.
     - **2.** Soweit Arbeitgeber die Bezüge am 15. eines jeden Monats für den laufenden Monat zahlen, können sie jeweils im Dezember eines Kalenderjahres den Zahltag vom 15. auf den letzten Tag des Monats gemäß Absatz 1 Satz 1 verschieben.
-- **(2)** Soweit tarifvertraglich nicht ausdrücklich etwas anderes geregelt ist, erhalten Teilzeitbeschäftigte das Tabellenentgelt (§ [15](#p_52)) und alle sonstigen Entgeltbestandteile in dem Umfang, der dem Anteil ihrer individuell vereinbarten durchschnittlichen Arbeitszeit an der regelmäßigen Arbeitszeit vergleichbarer Vollzeitbeschäftigter entspricht.
+- **(2)** Soweit tarifvertraglich nicht ausdrücklich etwas anderes geregelt ist, erhalten Teilzeitbeschäftigte das Tabellenentgelt (§ [15](#p_16)) und alle sonstigen Entgeltbestandteile in dem Umfang, der dem Anteil ihrer individuell vereinbarten durchschnittlichen Arbeitszeit an der regelmäßigen Arbeitszeit vergleichbarer Vollzeitbeschäftigter entspricht.
 - **(3)** <sup>1</sup>Besteht der Anspruch auf das Tabellenentgelt oder die sonstigen Entgeltbestandteile nicht für alle Tage eines Kalendermonats, wird nur der Teil gezahlt, der auf den Anspruchszeitraum entfällt. <sup>2</sup>Besteht nur für einen Teil eines Kalendertags Anspruch auf Entgelt, wird für jede geleistete dienstplanmäßige oder betriebsübliche Arbeitsstunde der auf eine Stunde entfallende Anteil des Tabellenentgelts sowie der sonstigen in Monatsbeträgen festgelegten Entgeltbestandteile gezahlt. <sup>3</sup>Zur Ermittlung des auf eine Stunde entfallenden Anteils sind die in Monatsbeträgen festgelegten Entgeltbestandteile durch das 4,348-fache der regelmäßigen wöchentlichen Arbeitszeit (§ [6](#p_6) Absatz 1 und entsprechende Sonderregelungen) zu teilen.
 - **(4)** <sup>1</sup>Ergibt sich bei der Berechnung von Beträgen ein Bruchteil eines Cents von mindestens 0,5, ist er aufzurunden; ein Bruchteil von weniger als 0,5 ist abzurunden. <sup>2</sup>Zwischenrechnungen werden jeweils auf zwei Dezimalstellen gerundet. <sup>3</sup>Jeder Entgeltbestandteil ist einzeln zu runden.
 - **(5)** Entfallen die Voraussetzungen für eine Zulage im Laufe eines Kalendermonats, gilt Absatz 3 entsprechend.
@@ -659,13 +659,13 @@ generated_by: "pipeline/germany/bavaria.py"
   - <sup>3</sup>Eine Unterbrechung bis zu drei Monaten ist unschädlich, es sei denn, dass das Ausscheiden von der/dem Beschäftigten verschuldet oder veranlasst war. <sup>4</sup>Die Unterbrechungszeit bleibt unberücksichtigt.
   - Protokollerklärung zu § [30](#p_33) Absatz 5:
   - Bei mehreren aneinander gereihten Arbeitsverhältnissen führen weitere vereinbarte Probezeiten nicht zu einer Verkürzung der Kündigungsfrist.
-- **(6)** Die §§ [31](#p_56) und [32](#p_57) bleiben von den Regelungen der Absätze 3 bis 5 unberührt.
+- **(6)** Die §§ [31](#p_34) und [32](#p_35) bleiben von den Regelungen der Absätze 3 bis 5 unberührt.
 
 #### § 31 Führung auf Probe <span id="p_34" />
 
 - **(1)** <sup>1</sup>Führungspositionen können als befristetes Arbeitsverhältnis bis zur Gesamtdauer von zwei Jahren vereinbart werden. <sup>2</sup>Innerhalb dieser Gesamtdauer ist eine höchstens zweimalige Verlängerung des Arbeitsvertrages zulässig. <sup>3</sup>Die beiderseitigen Kündigungsrechte bleiben unberührt.
 - **(2)** Führungspositionen sind die ab Entgeltgruppe 10 auszuübenden Tätigkeiten mit Weisungsbefugnis.
-- **(3)** <sup>1</sup>Besteht bereits ein Arbeitsverhältnis mit demselben Arbeitgeber, kann der/dem Beschäftigten vorübergehend eine Führungsposition bis zu der in Absatz 1 genannten Gesamtdauer übertragen werden. <sup>2</sup>Der/Dem Beschäftigten wird für die Dauer der Übertragung eine Zulage in Höhe des Unterschiedsbetrags zwischen den Tabellenentgelten nach der bisherigen Entgeltgruppe und dem sich bei Höhergruppierung nach § [17](#p_54) Absatz 4 Satz 1 bis 3 ergebenden Tabellenentgelt gewährt. <sup>3</sup>Nach Fristablauf endet die Erprobung. <sup>4</sup>Bei Bewährung wird die Führungsfunktion auf Dauer übertragen; ansonsten erhält die/der Beschäftigte eine der bisherigen Eingruppierung entsprechende Tätigkeit.
+- **(3)** <sup>1</sup>Besteht bereits ein Arbeitsverhältnis mit demselben Arbeitgeber, kann der/dem Beschäftigten vorübergehend eine Führungsposition bis zu der in Absatz 1 genannten Gesamtdauer übertragen werden. <sup>2</sup>Der/Dem Beschäftigten wird für die Dauer der Übertragung eine Zulage in Höhe des Unterschiedsbetrags zwischen den Tabellenentgelten nach der bisherigen Entgeltgruppe und dem sich bei Höhergruppierung nach § [17](#p_18) Absatz 4 Satz 1 bis 3 ergebenden Tabellenentgelt gewährt. <sup>3</sup>Nach Fristablauf endet die Erprobung. <sup>4</sup>Bei Bewährung wird die Führungsfunktion auf Dauer übertragen; ansonsten erhält die/der Beschäftigte eine der bisherigen Eingruppierung entsprechende Tätigkeit.
 
 #### § 32 Führung auf Zeit <span id="p_35" />
 
@@ -674,7 +674,7 @@ generated_by: "pipeline/germany/bavaria.py"
   - **b)** ab Entgeltgruppe 13 eine höchstens dreimalige Verlängerung bis zu einer Gesamtdauer von zwölf Jahren.
   - <sup>3</sup>Zeiten in einer Führungsposition nach Buchstabe a bei demselben Arbeitgeber können auf die Gesamtdauer nach Buchstabe b zur Hälfte angerechnet werden. <sup>4</sup>Die allgemeinen Vorschriften über die Probezeit (§ [2](#p_2) Absatz 4) und die beiderseitigen Kündigungsrechte bleiben unberührt.
 - **(2)** Führungspositionen sind die ab Entgeltgruppe 10 auszuübenden Tätigkeiten mit Weisungsbefugnis.
-- **(3)** <sup>1</sup>Besteht bereits ein Arbeitsverhältnis mit demselben Arbeitgeber, kann der/dem Beschäftigten vorübergehend eine Führungsposition bis zu den in Absatz 1 genannten Fristen übertragen werden. <sup>2</sup>Der/Dem Beschäftigten wird für die Dauer der Übertragung eine Zulage gewährt in Höhe des Unterschiedsbetrags zwischen den Tabellenentgelten nach der bisherigen Entgeltgruppe und dem sich bei Höhergruppierung nach § [17](#p_54) Absatz 4 Satz 1 bis 3 ergebenden Tabellenentgelt, zuzüglich eines Zuschlags von 75 v.H. des Unterschiedsbetrags zwischen den Tabellenentgelten der Entgeltgruppe, die der übertragenen Funktion entspricht, zur nächsthöheren Entgeltgruppe nach § [17](#p_54) Absatz 4 Satz 1 bis 3. <sup>3</sup>Nach Fristablauf erhält die/der Beschäftigte eine der bisherigen Eingruppierung entsprechende Tätigkeit; der Zuschlag und die Zulage entfallen.
+- **(3)** <sup>1</sup>Besteht bereits ein Arbeitsverhältnis mit demselben Arbeitgeber, kann der/dem Beschäftigten vorübergehend eine Führungsposition bis zu den in Absatz 1 genannten Fristen übertragen werden. <sup>2</sup>Der/Dem Beschäftigten wird für die Dauer der Übertragung eine Zulage gewährt in Höhe des Unterschiedsbetrags zwischen den Tabellenentgelten nach der bisherigen Entgeltgruppe und dem sich bei Höhergruppierung nach § [17](#p_18) Absatz 4 Satz 1 bis 3 ergebenden Tabellenentgelt, zuzüglich eines Zuschlags von 75 v.H. des Unterschiedsbetrags zwischen den Tabellenentgelten der Entgeltgruppe, die der übertragenen Funktion entspricht, zur nächsthöheren Entgeltgruppe nach § [17](#p_18) Absatz 4 Satz 1 bis 3. <sup>3</sup>Nach Fristablauf erhält die/der Beschäftigte eine der bisherigen Eingruppierung entsprechende Tätigkeit; der Zuschlag und die Zulage entfallen.
 
 #### § 33 Beendigung des Arbeitsverhältnisses ohne Kündigung <span id="p_36" />
 
@@ -683,7 +683,7 @@ generated_by: "pipeline/germany/bavaria.py"
   - **b)** jederzeit im gegenseitigen Einvernehmen (Auflösungsvertrag).
 - **(2)** <sup>1</sup>Das Arbeitsverhältnis endet ferner mit Ablauf des Monats, in dem der Bescheid eines Rentenversicherungsträgers (Rentenbescheid) zugestellt wird, wonach die/der Beschäftigte voll oder teilweise erwerbsgemindert ist. <sup>2</sup>Die/Der Beschäftigte hat den Arbeitgeber von der Zustellung des Rentenbescheids unverzüglich zu unterrichten. <sup>3</sup>Beginnt die Rente erst nach der Zustellung des Rentenbescheids, endet das Arbeitsverhältnis mit Ablauf des dem Rentenbeginn vorangehenden Tages. <sup>4</sup>Liegt im Zeitpunkt der Beendigung des Arbeitsverhältnisses eine nach § 175 [SGB IX](../../laws/germany/sgb_9_2018.md) erforderliche Zustimmung des Integrationsamtes noch nicht vor, endet das Arbeitsverhältnis mit Ablauf des Tages der Zustellung des Zustimmungsbescheids des Integrationsamtes. <sup>5</sup>Das Arbeitsverhältnis endet nicht, wenn nach dem Bescheid des Rentenversicherungsträgers eine Rente auf Zeit gewährt wird. <sup>6</sup>In diesem Fall ruht das Arbeitsverhältnis für den Zeitraum, für den eine Rente auf Zeit gewährt wird; beginnt die Rente rückwirkend, ruht das Arbeitsverhältnis ab dem ersten Tag des Monats, der auf den Monat der Zustellung des Rentenbescheids folgt.
 - **(3)** Im Falle teilweiser Erwerbsminderung endet beziehungsweise ruht das Arbeitsverhältnis nicht, wenn die/der Beschäftigte nach ihrem/seinem vom Rentenversicherungsträger festgestellten Leistungsvermögen auf ihrem/seinem bisherigen oder einem anderen geeigneten und freien Arbeitsplatz weiterbeschäftigt werden könnte, soweit dringende dienstliche beziehungsweise betriebliche Gründe nicht entgegenstehen und die/der Beschäftigte innerhalb von zwei Wochen nach Zugang des Rentenbescheids ihre/seine Weiterbeschäftigung schriftlich beantragt.
-- **(4)** <sup>1</sup>Verzögert die/der Beschäftigte schuldhaft den Rentenantrag oder bezieht sie/er Altersrente nach § 236, § 236a oder § 236b [SGB VI](../../laws/germany/sgb_6.md) oder ist sie/er nicht in der gesetzlichen Rentenversicherung versichert, so tritt an die Stelle des Rentenbescheids das Gutachten einer Amtsärztin/eines Amtsarztes oder einer/eines nach § [3](#p_59) Absatz 5 Satz 2 bestimmten Ärztin/Arztes. <sup>2</sup>Das Arbeitsverhältnis endet in diesem Fall mit Ablauf des Monats, in dem der/dem Beschäftigten das Gutachten bekannt gegeben worden ist.
+- **(4)** <sup>1</sup>Verzögert die/der Beschäftigte schuldhaft den Rentenantrag oder bezieht sie/er Altersrente nach § 236, § 236a oder § 236b [SGB VI](../../laws/germany/sgb_6.md) oder ist sie/er nicht in der gesetzlichen Rentenversicherung versichert, so tritt an die Stelle des Rentenbescheids das Gutachten einer Amtsärztin/eines Amtsarztes oder einer/eines nach § [3](#p_3) Absatz 5 Satz 2 bestimmten Ärztin/Arztes. <sup>2</sup>Das Arbeitsverhältnis endet in diesem Fall mit Ablauf des Monats, in dem der/dem Beschäftigten das Gutachten bekannt gegeben worden ist.
 - **(5)** <sup>1</sup>Soll die/der Beschäftigte, deren/dessen Arbeitsverhältnis nach Absatz 1 Buchstabe a geendet hat, weiterbeschäftigt werden, ist ein neuer schriftlicher Arbeitsvertrag abzuschließen. <sup>2</sup>Das Arbeitsverhältnis kann jederzeit mit einer Frist von vier Wochen zum Monatsende gekündigt werden, wenn im Arbeitsvertrag nichts anderes vereinbart ist.
 
 #### § 34 Kündigung des Arbeitsverhältnisses <span id="p_37" />
@@ -729,7 +729,7 @@ generated_by: "pipeline/germany/bavaria.py"
   - **c)** Abweichend von den Buchstaben a und b gelten für Beschäftigte, die in einem Arbeitsverhältnis zum Land Berlin stehen, einheitlich die Regelungen des Tarifgebietes West, soweit nicht ausdrücklich für das Land Berlin etwas anderes bestimmt ist.
 - **(2)** Sofern auf die Begriffe „Betrieb“, „betrieblich“ oder „Betriebspartei“ Bezug genommen wird, gilt die Regelung für Verwaltungen sowie für Parteien nach dem Personalvertretungsrecht entsprechend; es sei denn, es ist etwas anderes bestimmt.
 - **(3)** Eine einvernehmliche Dienstvereinbarung liegt nur ohne Entscheidung der Einigungsstelle vor.
-- **(4)** Leistungsgeminderte Beschäftigte sind Beschäftigte, die ausweislich einer Bescheinigung des beauftragten Arztes (§ [3](#p_59) Absatz 5) nicht mehr in der Lage sind, auf Dauer die vertraglich geschuldete Arbeitsleistung in vollem Umfang zu erbringen, ohne deswegen zugleich teilweise oder in vollem Umfang erwerbsgemindert im Sinne des [SGB VI](../../laws/germany/sgb_6.md) zu sein.
+- **(4)** Leistungsgeminderte Beschäftigte sind Beschäftigte, die ausweislich einer Bescheinigung des beauftragten Arztes (§ [3](#p_3) Absatz 5) nicht mehr in der Lage sind, auf Dauer die vertraglich geschuldete Arbeitsleistung in vollem Umfang zu erbringen, ohne deswegen zugleich teilweise oder in vollem Umfang erwerbsgemindert im Sinne des [SGB VI](../../laws/germany/sgb_6.md) zu sein.
 - **(5)** <sup>1</sup>Die Regelungen für Angestellte finden Anwendung auf Beschäftigte, deren Tätigkeit vor dem 1. Januar 2005 der Rentenversicherung der Angestellten unterlegen hätte. <sup>2</sup>Die Regelungen für Arbeiterinnen und Arbeiter finden Anwendung auf Beschäftigte, deren Tätigkeit vor dem 1. Januar 2005 der Rentenversicherung der Arbeiter unterlegen hätte.
 
 #### § 38a Übergangsvorschrift zu § 1 Absatz 2 Buchstabe j <span id="p_42" />
@@ -751,7 +751,7 @@ generated_by: "pipeline/germany/bavaria.py"
 - **(4)** Abweichend von Absatz 2 können ferner schriftlich gekündigt werden
   - **a)** die Vorschriften des Abschnitts II mit einer Frist von einem Monat zum Schluss eines Kalendermonats,
   - **b)** unabhängig von Buchstabe a § [8](#p_8) Absatz 1 mit einer Frist von drei Monaten zum Schluss eines Kalendervierteljahres,
-  - **c)** die §§ [12](#p_49) bis [14](#p_51) und die [Entgeltordnung](./by-tvlentgelto.md) (Anlage A) insgesamt und ohne Nachwirkung mit einer Frist von drei Monaten zum Schluss eines Kalenderhalbjahres,
+  - **c)** die §§ [12](#p_13) bis [14](#p_15) und die [Entgeltordnung](./by-tvlentgelto.md) (Anlage A) insgesamt und ohne Nachwirkung mit einer Frist von drei Monaten zum Schluss eines Kalenderhalbjahres,
   - **d)** § [23](#p_26) Absatz 1 mit einer Frist von einem Monat zum Schluss eines Kalendermonats,
   - **e)** § [26](#p_29) Absatz 1 mit einer Frist von drei Monaten zum Schluss eines Kalenderjahres,
   - **f)** die Abschnitte 10 und 25 des Teils II der [Entgeltordnung](./by-tvlentgelto.md) gemeinsam mit einer Frist von drei Monaten zum Schluss eines Kalenderhalbjahres; die Nachwirkung dieser Vorschriften wird ausgeschlossen,
@@ -767,13 +767,13 @@ generated_by: "pipeline/germany/bavaria.py"
 - Diese Sonderregelungen gelten für die Beschäftigten der Hochschulen und Forschungseinrichtungen der Länder, soweit nachfolgend nichts anderes bestimmt ist.
   - Niederschriftserklärung zu § [40](#p_45) Nr. 1 (betreffend § [1](#p_1) TV-L):
   - Hochschulen im Sinne von § [40](#p_45) Nr. 1 sind die Hochschulen nach dem jeweiligen Landesrecht.
-- **Nr. 2.** Zu § [3](#p_59)
+- **Nr. 2.** Zu § [3](#p_3)
   - – Allgemeine Arbeitsbedingungen –
-- **1.** § [3](#p_59) Absatz 1 gilt in folgender Fassung:
+- **1.** § [3](#p_3) Absatz 1 gilt in folgender Fassung:
   - **„(1)** <sup>1</sup>Die arbeitsvertraglich geschuldete Leistung ist gewissenhaft und ordnungsgemäß in Übereinstimmung mit der Zielsetzung der Einrichtung, insbesondere der spezifischen Aufgaben in Forschung, Lehre und Weiterbildung auszuführen. <sup>2</sup>Die Beschäftigten müssen sich durch ihr gesamtes Verhalten zur freiheitlich demokratischen Grundordnung im Sinne des Grundgesetzes bekennen.“
-- **2.** § [3](#p_59) Absatz 4 gilt in folgender Fassung:
+- **2.** § [3](#p_3) Absatz 4 gilt in folgender Fassung:
   - **„(4)** <sup>1</sup>Nebentätigkeiten haben die Beschäftigten ihrem Arbeitgeber rechtzeitig vorher schriftlich anzuzeigen. <sup>2</sup>Der Arbeitgeber kann die Nebentätigkeit untersagen oder mit Auflagen versehen, wenn diese geeignet ist, die Erfüllung der arbeitsvertraglichen Pflichten der Beschäftigten oder berechtigte Interessen des Arbeitgebers zu beeinträchtigen. <sup>3</sup>Für Nebentätigkeiten im öffentlichen Dienst kann eine Ablieferungspflicht nach den Bestimmungen, die beim Arbeitgeber gelten, zur Auflage gemacht werden.“
-- **3.** In § [3](#p_59) werden folgende Absätze 8 und 9 angefügt:
+- **3.** In § [3](#p_3) werden folgende Absätze 8 und 9 angefügt:
   - **„(8)** <sup>1</sup>Der Arbeitgeber hat bei der Wahrnehmung des Direktionsrechts die Grundrechte der Wissenschaftsfreiheit und der Kunstfreiheit sowie das Grundrecht der Gewissensfreiheit zu beachten. <sup>2</sup>Für Konfliktfälle wird eine Ombudsperson oder eine Schlichtungskommission durch die Betriebsparteien bestimmt, die Empfehlungen zur Konfliktlösung aussprechen kann. <sup>3</sup>Gesetzliche Ansprüche bleiben von den Empfehlungen der Schlichtung unberührt.
   - **(9)** Soweit in § 53 Abs. 2 [Hochschulrahmengesetz](../../laws/germany/hrg.md) genannten befristet Beschäftigten Aufgaben übertragen werden, die auch der Vorbereitung einer Promotion oder der Erbringung zusätzlicher wissenschaftlicher Leistungen förderlich sind, soll ihnen im Rahmen ihrer Dienstaufgaben ausreichend Gelegenheit zu eigener wissenschaftlicher Arbeit gegeben werden.“
 - **Nr. 3.** Zu § [6](#p_6)
@@ -792,19 +792,19 @@ generated_by: "pipeline/germany/bavaria.py"
     - **b)** im Falle der Einführung einer täglichen Rahmenzeit nach § [6](#p_6) Absatz 7 außerhalb der Rahmenzeit,
     - **c)** im Falle von Wechselschicht- oder Schichtarbeit über die im Schichtplan festgelegten täglichen Arbeitsstunden einschließlich der im Schichtplan vorgesehenen Arbeitsstunden, die bezogen auf die regelmäßige wöchentliche Arbeitszeit im Schichtplanturnus nicht ausgeglichen werden,
     - angeordnet worden sind.“
-- **Nr. 5.** Zu § [16](#p_53)
+- **Nr. 5.** Zu § [16](#p_17)
   - – Stufen der Entgelttabelle –
-- **1.** § [16](#p_53) Absatz 2 gilt in folgender Fassung:
+- **1.** § [16](#p_17) Absatz 2 gilt in folgender Fassung:
   - **„(2)** <sup>1</sup>Bei der Einstellung werden die Beschäftigten der Stufe 1 zugeordnet, sofern keine einschlägige Berufserfahrung vorliegt. <sup>2</sup>Verfügen Beschäftigte über eine einschlägige Berufserfahrung von mindestens einem Jahr aus einem vorherigen befristeten oder unbefristeten Arbeitsverhältnis zum selben Arbeitgeber, erfolgt die Stufenzuordnung unter Anrechnung der Zeiten der einschlägigen Berufserfahrung aus diesem vorherigen Arbeitsverhältnis. <sup>3</sup>Ist die einschlägige Berufserfahrung von mindestens einem Jahr in einem Arbeitsverhältnis zu einem anderen Arbeitgeber erworben worden, erfolgt die Einstellung in die Stufe 2, beziehungsweise – bei Einstellung nach dem 31. Januar 2010 und Vorliegen einer einschlägigen Berufserfahrung von mindestens drei Jahren – in Stufe 3. <sup>4</sup>Werden Beschäftigte in den Entgeltgruppen 13 bis 15 eingestellt, gilt ergänzend: Zeiten mit einschlägiger Berufserfahrung an anderen Hochschulen oder außeruniversitären Forschungseinrichtungen werden grundsätzlich anerkannt. <sup>5</sup>Dasselbe gilt für Beschäftigte in den Entgeltgruppen 9a bis 12, wenn sie im Rahmen der Planung, Vorbereitung, Durchführung, Aus- und/oder Bewertung von wissenschaftlichen Vorhaben einen wesentlichen Beitrag leisten. <sup>6</sup>Unabhängig davon kann der Arbeitgeber bei Neueinstellungen zur Deckung des Personalbedarfs Zeiten einer vorherigen beruflichen Tätigkeit ganz oder teilweise für die Stufenzuordnung berücksichtigen, wenn diese Tätigkeit für die vorgesehene Tätigkeit förderlich ist.“
-- **1a.** § [16](#p_53) Absatz 2a gilt in folgender Fassung:
+- **1a.** § [16](#p_17) Absatz 2a gilt in folgender Fassung:
   - **„(2a)** Der Arbeitgeber kann bei Einstellung von Beschäftigten im unmittelbaren Anschluss an ein Arbeitsverhältnis im öffentlichen Dienst (§ [34](#p_37) Absatz 3 Satz 3 und 4) die beim vorherigen Arbeitgeber nach den Regelungen des TV-L, des TVÜ-Länder oder eines vergleichbaren Tarifvertrages erworbene Stufe bei der Stufenzuordnung ganz oder teilweise berücksichtigen; Absatz 2 Satz 6 bleibt unberührt.“
-- **2.** § [16](#p_53) Absatz 5 gilt in folgender Fassung:
+- **2.** § [16](#p_17) Absatz 5 gilt in folgender Fassung:
   - **„(5)** <sup>1</sup>Zur regionalen Differenzierung, zur Deckung des Personalbedarfs, zur Bindung von qualifizierten Fachkräften oder zum Ausgleich höherer Lebenshaltungskosten kann Beschäftigten abweichend von der tarifvertraglichen Einstufung ein bis zu zwei Stufen höheres Entgelt ganz oder teilweise vorweg gewährt werden. <sup>2</sup>Beschäftigte mit einem Entgelt der Endstufe können bis zu 20 v.H. der Stufe 2 zusätzlich erhalten. <sup>3</sup>Wissenschaftlerinnen und Wissenschaftler mit einem Entgelt der Endstufe können bis zu 25 v.H. der Stufe 2 zusätzlich erhalten. <sup>4</sup>Dies gilt jedoch nur, wenn
     - **a)** sie aufgrund ihrer fachlichen Qualifikation besondere projektbezogene Anforderungen erfüllen oder
     - **b)** eine besondere Personalbindung beziehungsweise Personalgewinnung erreicht werden soll.
     - <sup>5</sup>Die Zulage kann befristet werden. <sup>6</sup>Sie ist auch als befristete Zulage widerruflich.“
-- **Nr. 6.** Zu § [18](#p_55)
-- § [18](#p_55) gilt in folgender Fassung:
+- **Nr. 6.** Zu § [18](#p_19)
+- § [18](#p_19) gilt in folgender Fassung:
   - „§ 18 Besondere Zahlungen im Drittmittelbereich, Leistungszulage und -prämie
   - **(1)** <sup>1</sup>Beschäftigte im Drittmittelbereich können vom Arbeitgeber eine Sonderzahlung erhalten. <sup>2</sup>Voraussetzung ist, dass nach Deckung der Einzel- und Gemeinkosten des Drittmittelvorhabens entsprechende Erträge aus Mitteln privater Dritter verbleiben. <sup>3</sup>Die Beschäftigten müssen zudem durch besondere Leistungen bei der Einwerbung der Mittel oder der Erstellung einer für die eingeworbenen Mittel zu erbringenden beziehungsweise erbrachten Leistung beigetragen haben. <sup>4</sup>Die Sonderzahlung kann bis zu 10 v.H. ihres Jahrestabellenentgelts betragen. <sup>5</sup>Sie ist nicht zusatzversorgungspflichtig.
   - **(2)** <sup>1</sup>Der Arbeitgeber kann Beschäftigten unabhängig von Absatz 1 eine Leistungszulage zahlen, wenn sie dauerhaft oder projektbezogen besondere Leistungen erbringen. <sup>2</sup>Die Zulage kann befristet werden. <sup>3</sup>Sie ist auch als befristete Zulage widerruflich.
@@ -843,9 +843,9 @@ generated_by: "pipeline/germany/bavaria.py"
   - Protokollerklärungen zu Nr. 1 Absatz 1:
     - **1.** Zu den ärztlichen Servicebereichen in der Patientenversorgung zählen zum Beispiel Pathologie, Labor und Krankenhaushygiene.
     - **2.** Der Tarifvertrag für das Universitätsklinikum Schleswig-Holstein (Beschäftigungspakt) vom 20. Oktober 2004 bleibt unberührt.
-- **Nr. 2.** Zu § [3](#p_59)
+- **Nr. 2.** Zu § [3](#p_3)
   - – Allgemeine Arbeitsbedingungen –
-- § [3](#p_59) gilt in folgender Fassung:
+- § [3](#p_3) gilt in folgender Fassung:
   - „§ 3 Allgemeine Arbeitsbedingungen
   - **(1)** <sup>1</sup>Die arbeitsvertraglich geschuldete Leistung ist gewissenhaft und ordnungsgemäß auszuführen; dabei sind die Ziele der Hochschule und die spezifischen Aufgaben in Forschung, Lehre und Weiterbildung zu beachten. <sup>2</sup>Die Beschäftigten müssen sich durch ihr gesamtes Verhalten zur freiheitlich demokratischen Grundordnung im Sinne des Grundgesetzes bekennen.
   - **(2)** Die Beschäftigten haben über Angelegenheiten, deren Geheimhaltung durch gesetzliche Vorschriften vorgesehen oder vom Arbeitgeber angeordnet ist, Verschwiegenheit zu wahren; dies gilt auch über die Beendigung des Arbeitsverhältnisses hinaus.
@@ -945,7 +945,7 @@ generated_by: "pipeline/germany/bavaria.py"
 - gilt nicht.§ [9](#p_9)
   - Niederschriftserklärung zu § [41](#p_47) Nr. 6, § [42](#p_58) Nr. 6 und § [43](#p_60) Nr. 5 (betreffend §§ [6](#p_6) bis [10](#p_10) TV-L):<sup>1</sup>Die Dokumentation der Arbeitszeit, der Mehrarbeit, der Überstunden, der Bereitschaftsdienste usw. ist nicht mit dem Arbeitszeitkonto (§ [10](#p_10) TV-L) gleichzusetzen. <sup>2</sup>Arbeitszeitkonten können nur auf der Grundlage des § [10](#p_10) TV-L durch Betriebs- bzw. Dienstvereinbarung eingerichtet und geführt werden.
 - **Nr. 7.** Zu § 12 – Eingruppierung –
-- § [12](#p_49) gilt in folgender Fassung:
+- § [12](#p_13) gilt in folgender Fassung:
   - § 12 Eingruppierung
   - Die Beschäftigten sind entsprechend ihrer nicht nur vorübergehend und zeitlich mindestens zur Hälfte auszuübenden Tätigkeit wie folgt eingruppiert:
 
@@ -957,16 +957,16 @@ generated_by: "pipeline/germany/bavaria.py"
     | Ä 4 | Fachärztin/Facharzt, der/dem die ständige Vertretung des leitenden Arztes (Chefarzt) vom Arbeitgeber übertragen worden ist.<br/>(Protokollerklärung: Ständiger Vertreter ist nur der Arzt, der den leitenden Arzt in der Gesamtheit seiner Dienstaufgaben vertritt. Das Tätigkeitsmerkmal kann daher innerhalb einer Klinik nur von einer Ärztin/einem Arzt erfüllt werden.) |
 
 - **Nr. 8.** Zu § 13
-- § [13](#p_50) gilt in folgender Fassung:
+- § [13](#p_14) gilt in folgender Fassung:
   - „§ 13 Zulage bei Überschreiten der Mindestweiterbildungszeit
   - Ärztinnen/Ärzte der Entgeltgruppe Ä 1 in der Weiterbildung zur Fachärztin beziehungsweise zum Facharzt erhalten eine monatliche Zulage in Höhe der Differenz zur Stufe 1 der Entgeltgruppe Ä 2, sobald sie die Mindestweiterbildungszeit nach der Weiterbildungsordnung um mehr als ein Jahr überschritten haben, ohne dass sie dies zu vertreten haben.“
 - **Nr. 9.** Zu § 14 – Vorübergehende Übertragung einer höherwertigen Tätigkeit –
-- § [14](#p_51) gilt in folgender Fassung:
+- § [14](#p_15) gilt in folgender Fassung:
   - „§ 14 Vorübergehende Übertragung einer höherwertigen Tätigkeit
   - **(1)** Wird Beschäftigten vorübergehend eine andere Tätigkeit übertragen, die den Tätigkeitsmerkmalen einer höheren Entgeltgruppe entspricht, und wurde diese Tätigkeit mindestens einen Monat ausgeübt, erhalten sie für die Dauer der Ausübung eine persönliche Zulage rückwirkend ab dem ersten Tag der Übertragung der Tätigkeit.
   - **(2)** Die persönliche Zulage bemisst sich bei Beschäftigten, die in eine der Entgeltgruppen Ä 1 bis Ä 3 eingruppiert sind, aus dem Unterschiedsbetrag zu dem Tabellenentgelt, das sich bei dauerhafter Übertragung ergeben hätte.“
 - **Nr. 10.** Zu § 15 – Tabellenentgelt –
-- § [15](#p_52) gilt in folgender Fassung:
+- § [15](#p_16) gilt in folgender Fassung:
   - „§ 15 Tabellenentgelt
   - **(1)** <sup>1</sup>Die/Der Beschäftigte erhält monatlich ein Tabellenentgelt.
     - <sup>2</sup>Die Höhe bestimmt sich nach der Entgeltgruppe, in die sie/er eingruppiert ist, und nach der für sie/ihn geltenden Stufe.
@@ -974,7 +974,7 @@ generated_by: "pipeline/germany/bavaria.py"
     - (aufgehoben)
   - **(2)** Die Höhe der Tabellenentgelte ist in Anlage D festgelegt.“
 - **Nr. 11.** Zu § 16 – Stufen der Entgelttabelle –
-- § [16](#p_53) gilt in folgender Fassung:
+- § [16](#p_17) gilt in folgender Fassung:
   - „§ 16 Stufen der Entgelttabelle
   - **(1)** <sup>1</sup>Die Entgeltgruppe Ä 1 umfasst fünf Stufen; die Entgeltgruppen Ä 2 bis Ä 4 umfassen drei Stufen. <sup>2</sup>Die Beschäftigten erreichen die jeweils nächste Stufe nach den Zeiten ärztlicher (Ä 1), fachärztlicher (Ä 2), oberärztlicher (Ä 3) Tätigkeit beziehungsweise der Tätigkeit als ständiger Vertreter des leitenden Arztes (Chefarztes), die in den Tabellen (Anlage D) angegeben sind.
   - **(2)** <sup>1</sup>Für die Anrechnung von Vorzeiten ärztlicher Tätigkeit gilt Folgendes: Bei der Einstellung werden Zeiten mit einschlägiger Berufserfahrung als förderliche Zeiten für die Stufenzuordnung berücksichtigt. <sup>2</sup>Zeiten von Berufserfahrung aus nichtärztlicher Tätigkeit können berücksichtigt werden.
@@ -983,10 +983,10 @@ generated_by: "pipeline/germany/bavaria.py"
     - **a)** sie aufgrund ihrer fachlichen Qualifikation besondere projektbezogene Anforderungen erfüllen oder
     - **b)** eine besondere Personalbindung beziehungsweise Personalgewinnung erreicht werden soll.“
 - **Nr. 12.** Zu § 17 – Allgemeine Regelungen zu den Stufen –
-- § [17](#p_54) gilt in folgender Fassung:
+- § [17](#p_18) gilt in folgender Fassung:
   - „§ 17 Allgemeine Regelungen zu den Stufen
   - **(1)** Die Beschäftigten erhalten das Tabellenentgelt nach der neuen Stufe vom Beginn des Monats an, in dem die nächste Stufe erreicht wird.
-  - **(2)** <sup>1</sup>Den Zeiten einer ununterbrochenen Tätigkeit im Sinne des § [16](#p_53) Absatz 1 Satz 2 stehen gleich:
+  - **(2)** <sup>1</sup>Den Zeiten einer ununterbrochenen Tätigkeit im Sinne des § [16](#p_17) Absatz 1 Satz 2 stehen gleich:
     - **a)** Schutzfristen nach dem [Mutterschutzgesetz](../../laws/germany/muschg_2018.md),
     - **b)** Zeiten einer Arbeitsunfähigkeit nach § [22](#p_25) bis zu 39 Wochen,
     - **c)** Zeiten eines bezahlten Urlaubs,
@@ -995,11 +995,11 @@ generated_by: "pipeline/germany/bavaria.py"
     - **f)** Zeiten der vorübergehenden Übertragung einer höherwertigen Tätigkeit.
     - <sup>2</sup>Zeiten der Unterbrechung bis zu einer Dauer von jeweils drei Jahren, die nicht von Satz 1 erfasst werden, und Elternzeit sind unschädlich; sie werden aber nicht auf die Stufenlaufzeit angerechnet. <sup>3</sup>Zeiten, in denen eine Beschäftigung mit einer kürzeren als der regelmäßigen wöchentlichen Arbeitszeit eines entsprechenden Vollbeschäftigten erfolgt ist, werden voll angerechnet.“
 - **Nr. 13.** Zu § 18
-- § [18](#p_55) gilt in folgender Fassung:
+- § [18](#p_19) gilt in folgender Fassung:
   - „§ 18 Besondere Zahlung im Drittmittelbereich
   - <sup>1</sup>Die Beschäftigten im Drittmittelbereich können vom Arbeitgeber eine Sonderzahlung erhalten. <sup>2</sup>Voraussetzung ist, dass nach Deckung der Einzel- und Gemeinkosten des Drittmittelvorhabens entsprechende Erträge aus Mitteln privater Dritter verbleiben. <sup>3</sup>Die Beschäftigten müssen zudem durch besondere Leistungen bei der Einwerbung der Mittel oder der Erstellung einer für die eingeworbenen Mittel zu erbringenden beziehungsweise erbrachten Leistung beigetragen haben. <sup>4</sup>Die Sonderzahlung kann bis zu 10 v.H. ihres Jahrestabellenentgelts betragen. <sup>5</sup>Sie ist nicht zusatzversorgungspflichtig.“
 - **Nr. 14.** Zu § 19 – Erschwerniszuschläge –
-- § [19](#p_71) gilt nicht.
+- § [19](#p_20) gilt nicht.
 - **Nr. 15.** Zu § 20 – Jahressonderzahlungen –
 - § [20](#p_23) gilt nicht.
 - **Nr. 16.** Zu § 24 – Berechnung und Auszahlung des Entgelts –
@@ -1031,13 +1031,13 @@ generated_by: "pipeline/germany/bavaria.py"
   - Niederschriftserklärung zu § [40](#p_45) Nr. 8 und § [41](#p_47) Nr. 19 (betreffend § [30](#p_33) TV-L):
   - Die Tarifvertragsparteien erwarten eine verantwortungsbewusste Handhabung der Befristungen im Wissenschaftsbereich.
 - **Nr. 20.** Zu § 31 – Führung auf Probe –
-- § [31](#p_56) gilt in folgender Fassung:
+- § [31](#p_34) gilt in folgender Fassung:
   - „§ 31 Führung auf Probe
   - **(1)** <sup>1</sup>Führungspositionen können als befristetes Arbeitsverhältnis bis zur Gesamtdauer von zwei Jahren vereinbart werden. <sup>2</sup>Innerhalb dieser Gesamtdauer ist eine höchstens zweimalige Verlängerung des Arbeitsvertrages zulässig. <sup>3</sup>Die beiderseitigen Kündigungsrechte bleiben unberührt.
   - **(2)** Führungspositionen sind die ab Entgeltgruppe Ä 3 auszuübenden Tätigkeiten mit Weisungsbefugnis.
   - **(3)** <sup>1</sup>Besteht bereits ein Arbeitsverhältnis mit demselben Arbeitgeber, kann der/dem Beschäftigten vorübergehend eine Führungsposition bis zu der in Absatz 1 genannten Gesamtdauer übertragen werden. <sup>2</sup>Der/Dem Beschäftigten wird für die Dauer der Übertragung eine Zulage in Höhe des Unterschiedsbetrags zu dem Tabellenentgelt, das sich bei dauerhafter Übertragung ergeben hätte, gewährt. <sup>3</sup>Nach Fristablauf endet die Erprobung. <sup>4</sup>Bei Bewährung wird die Führungsfunktion auf Dauer übertragen; ansonsten erhält die/der Beschäftigte eine der bisherigen Eingruppierung entsprechende Tätigkeit.“
 - **Nr. 21.** Zu § 32 – Führung auf Zeit –
-- § [32](#p_57) gilt in folgender Fassung:
+- § [32](#p_35) gilt in folgender Fassung:
   - „§ 32 Führung auf Zeit
   - **(1)** <sup>1</sup>Führungspositionen können als befristetes Arbeitsverhältnis bis zur Dauer von vier Jahren vereinbart werden. <sup>2</sup>Folgende Verlängerungen des Arbeitsvertrages sind zulässig:
     - **a)** in der Entgeltgruppe Ä 3 eine höchstens zweimalige Verlängerung bis zu einer Gesamtdauer von acht Jahren,
@@ -1047,7 +1047,7 @@ generated_by: "pipeline/germany/bavaria.py"
   - **(3)** <sup>1</sup>Besteht bereits ein Arbeitsverhältnis mit demselben Arbeitgeber, kann der/dem Beschäftigten vorübergehend eine Führungsposition bis zu den in Absatz 1 genannten Fristen übertragen werden. <sup>2</sup>Der/Dem Beschäftigten wird für die Dauer der Übertragung eine Zulage in Höhe des Unterschiedsbetrags zu dem Tabellenentgelt, das sich bei dauerhafter Übertragung ergeben hätte, gewährt. <sup>3</sup>Nach Fristablauf erhält die/der Beschäftigte eine der bisherigen Eingruppierung entsprechende Tätigkeit.“
 - **Nr. 22.** Zu § 33 – Beendigung des Arbeitsverhältnisses ohne Kündigung –
 - **1.** § [33](#p_36) Absatz 4 gilt in folgender Fassung:
-  - **„(4)** <sup>1</sup>Verzögert die/der Beschäftigte schuldhaft den Rentenantrag oder bezieht sie/er Altersrente nach § 236, § 236a oder § 236b [SGB VI](../../laws/germany/sgb_6.md) oder ist sie/er nicht in der gesetzlichen Rentenversicherung oder in einem berufsständischen Versorgungswerk versichert, so tritt an die Stelle des Rentenbescheids das Gutachten einer Amtsärztin/eines Amtsarztes oder einer/eines nach § [3](#p_59) Absatz 5 Satz 2 bestimmten Ärztin/Arztes. <sup>2</sup>Das Arbeitsverhältnis endet in diesem Fall mit Ablauf des Monats, in dem der/dem Beschäftigten das Gutachten bekannt gegeben worden ist.“
+  - **„(4)** <sup>1</sup>Verzögert die/der Beschäftigte schuldhaft den Rentenantrag oder bezieht sie/er Altersrente nach § 236, § 236a oder § 236b [SGB VI](../../laws/germany/sgb_6.md) oder ist sie/er nicht in der gesetzlichen Rentenversicherung oder in einem berufsständischen Versorgungswerk versichert, so tritt an die Stelle des Rentenbescheids das Gutachten einer Amtsärztin/eines Amtsarztes oder einer/eines nach § [3](#p_3) Absatz 5 Satz 2 bestimmten Ärztin/Arztes. <sup>2</sup>Das Arbeitsverhältnis endet in diesem Fall mit Ablauf des Monats, in dem der/dem Beschäftigten das Gutachten bekannt gegeben worden ist.“
 - **2.** Dem § [33](#p_36) wird folgende Protokollerklärung angefügt:
   - „Protokollerklärung zu § [33](#p_36) Absatz 2 und 3:
     - Als Rentenversicherungsträger im Sinne der Absätze 2 und 3 gelten auch berufsständische Versorgungswerke.“
@@ -1070,14 +1070,14 @@ generated_by: "pipeline/germany/bavaria.py"
   | 45 | 90,00 Euro | 83,25 Euro |
   | 47 | 190,00 Euro | 175,75 Euro |
 
-- **(2)** <sup>1</sup>Bei Höhergruppierungen und allgemeinen Entgelterhöhungen wird der Unterschiedsbetrag zum bisherigen Entgelt auf den Strukturausgleich angerechnet. <sup>2</sup>Dasselbe gilt für die Zahlung von Zulagen nach §§ [14](#p_51) und [16](#p_53) Absatz 3 und 4. <sup>3</sup>Im Tarifgebiet Ost wird auch die Angleichung zum 1. Januar 2010 angerechnet.
+- **(2)** <sup>1</sup>Bei Höhergruppierungen und allgemeinen Entgelterhöhungen wird der Unterschiedsbetrag zum bisherigen Entgelt auf den Strukturausgleich angerechnet. <sup>2</sup>Dasselbe gilt für die Zahlung von Zulagen nach §§ [14](#p_15) und [16](#p_17) Absatz 3 und 4. <sup>3</sup>Im Tarifgebiet Ost wird auch die Angleichung zum 1. Januar 2010 angerechnet.
 
 ### § 42 Sonderregelungen für Ärztinnen und Ärzte außerhalb von Universitätskliniken <span id="p_58" />
 
 - **Nr. 1.** Zu § 1 – Geltungsbereich –
 - Diese Sonderregelungen gelten für Ärztinnen und Ärzte einschließlich Zahnärztinnen und Zahnärzte (Beschäftigte), die nicht unter den Geltungsbereich des § [41](#p_47) fallen und in Krankenhäusern oder Einrichtungen, in denen die betreuten Personen in ärztlicher Behandlung stehen, beschäftigt werden.
 - **Nr. 2.** Zu § 3 – Allgemeine Arbeitsbedingungen –
-- § [3](#p_59) gilt in folgender Fassung:
+- § [3](#p_3) gilt in folgender Fassung:
   - „§ 3 Allgemeine Arbeitsbedingungen
   - **(1)** <sup>1</sup>Die arbeitsvertraglich geschuldete Leistung ist gewissenhaft und ordnungsgemäß auszuführen. <sup>2</sup>Die Beschäftigten müssen sich durch ihr gesamtes Verhalten zur freiheitlich demokratischen Grundordnung im Sinne des Grundgesetzes bekennen.
   - **(2)** Die Beschäftigten haben über Angelegenheiten, deren Geheimhaltung durch gesetzliche Vorschriften vorgesehen oder vom Arbeitgeber angeordnet ist, Verschwiegenheit zu wahren; dies gilt auch über die Beendigung des Arbeitsverhältnisses hinaus.
@@ -1199,7 +1199,7 @@ generated_by: "pipeline/germany/bavaria.py"
     - Der Anspruch auf Zusatzurlaub bemisst sich nach den abgeleisteten Nachtarbeitsstunden und entsteht im laufenden Jahr, sobald die Voraussetzungen nach Absatz 6 Satz 1 erfüllt sind.“
 - **Nr. 9.** Zu § 33 – Beendigung des Arbeitsverhältnisses ohne Kündigung –
 - **1.** § [33](#p_36) Absatz 4 gilt in folgender Fassung:
-  - **„(4)** <sup>1</sup>Verzögert die/der Beschäftigte schuldhaft den Rentenantrag oder bezieht sie/er Altersrente nach § 236, § 236a oder § 236b [SGB VI](../../laws/germany/sgb_6.md) oder ist sie/er nicht in der gesetzlichen Rentenversicherung oder in einem berufsständischen Versorgungswerk versichert, so tritt an die Stelle des Rentenbescheids das Gutachten einer Amtsärztin/eines Amtsarztes oder einer/eines nach § [3](#p_59) Absatz 5 Satz 2 bestimmten Ärztin/Arztes. <sup>2</sup>Das Arbeitsverhältnis endet in diesem Fall mit Ablauf des Monats, in dem der/dem Beschäftigten das Gutachten bekannt gegeben worden ist.“
+  - **„(4)** <sup>1</sup>Verzögert die/der Beschäftigte schuldhaft den Rentenantrag oder bezieht sie/er Altersrente nach § 236, § 236a oder § 236b [SGB VI](../../laws/germany/sgb_6.md) oder ist sie/er nicht in der gesetzlichen Rentenversicherung oder in einem berufsständischen Versorgungswerk versichert, so tritt an die Stelle des Rentenbescheids das Gutachten einer Amtsärztin/eines Amtsarztes oder einer/eines nach § [3](#p_3) Absatz 5 Satz 2 bestimmten Ärztin/Arztes. <sup>2</sup>Das Arbeitsverhältnis endet in diesem Fall mit Ablauf des Monats, in dem der/dem Beschäftigten das Gutachten bekannt gegeben worden ist.“
 - **2.** Dem § [33](#p_36) wird folgende Protokollerklärung angefügt:
   - „Protokollerklärung zu § [33](#p_36) Absatz 2 und 3:
     - Als Rentenversicherungsträger im Sinne der Absätze 2 und 3 gelten auch berufsständische Versorgungswerke.“
@@ -1212,7 +1212,7 @@ generated_by: "pipeline/germany/bavaria.py"
 - **Nr. 1.** Zu § 1 – Geltungsbereich –
 - Diese Sonderregelungen gelten für Beschäftigte (mit Ausnahme der Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, die unter § [41](#p_47) oder § [42](#p_58) fallen), wenn sie in Universitätskliniken, Krankenhäusern oder sonstigen Einrichtungen und Heimen, in denen die betreuten Personen in ärztlicher Behandlung stehen, beschäftigt werden.
 - **Nr. 2.** Zu § 3 – Allgemeine Arbeitsbedingungen –
-- § [3](#p_59) Absatz 5 gilt in folgender Fassung:
+- § [3](#p_3) Absatz 5 gilt in folgender Fassung:
   - **„(5)** Der Arbeitgeber ist bei begründeter Veranlassung berechtigt, Beschäftigte zu verpflichten, durch ärztliche Bescheinigung nachzuweisen, dass sie zur Leistung der arbeitsvertraglich geschuldeten Tätigkeit in der Lage sind. <sup>2</sup>Bei dem beauftragten Arzt kann es sich um einen Betriebsarzt, Personalarzt oder Amtsarzt handeln, soweit sich die Betriebsparteien nicht auf einen anderen Arzt geeinigt haben. <sup>3</sup>Die Kosten dieser Untersuchung trägt der Arbeitgeber. <sup>4</sup>Der Arbeitgeber kann die Beschäftigten auch bei Beendigung des Arbeitsverhältnisses untersuchen lassen. <sup>5</sup>Auf Verlangen der Beschäftigten ist er hierzu verpflichtet. <sup>6</sup>Beschäftigte, die besonderen Ansteckungsgefahren ausgesetzt oder in gesundheitsgefährdenden Bereichen beschäftigt sind, sind in regelmäßigen Zeitabständen ärztlich zu untersuchen.“
 - **Nr. 3.** Zu § 6 – Regelmäßige Arbeitszeit –
 - **1.** § [6](#p_6) Absatz 1 Satz 2 gilt nicht.
@@ -1293,11 +1293,11 @@ generated_by: "pipeline/germany/bavaria.py"
 - Niederschriftserklärung zu § 43 Nr. 5:
   - Die Tarifvertragsparteien werden Verhandlungen über die Erhöhung des Zeitzuschlags für Samstagsarbeit bei Wechselschicht- oder Schichtarbeit in Krankenhäusern (§ [43](#p_60) TV-L) aufnehmen, nachdem die entsprechenden Tarifverhandlungen der VKA abgeschlossen sind.
 - **Nr. 5a.** Zu § 16 – Stufen der Entgelttabelle –
-- **1.** § [16](#p_53) Absatz 1 gilt in folgender Fassung:
+- **1.** § [16](#p_17) Absatz 1 gilt in folgender Fassung:
   - **„(1)** <sup>1</sup>Die Entgeltgruppen KR 5 und KR 6 umfassen sechs Stufen. <sup>2</sup>Die Entgeltgruppen KR 7 bis KR 17 umfassen die Stufen 2 bis 6. <sup>3</sup>Die Abweichungen von Satz 1 oder Satz 2 sind in den jeweiligen Tätigkeitsmerkmalen der Entgeltordnung geregelt.“
-- **2.** § [16](#p_53) Absatz 2 Satz 1 gilt für die Entgeltgruppen KR 7 bis KR 17 in folgender Fassung:<br/>
+- **2.** § [16](#p_17) Absatz 2 Satz 1 gilt für die Entgeltgruppen KR 7 bis KR 17 in folgender Fassung:<br/>
   - „<sup>1</sup>Bei der Einstellung werden die Beschäftigten der Entgeltgruppen KR 7 bis KR 17 der Stufe 2 zugeordnet, sofern keine einschlägige Berufserfahrung vorliegt.“
-- **3.** § [16](#p_53) Absatz 2 Satz 3 gilt für die Entgeltgruppen KR 7 bis KR 17 in folgender Fassung:<br/>
+- **3.** § [16](#p_17) Absatz 2 Satz 3 gilt für die Entgeltgruppen KR 7 bis KR 17 in folgender Fassung:<br/>
   - „<sup>3</sup>Ist die einschlägige Berufserfahrung von mindestens zwei Jahren in einem Arbeitsverhältnis zu einem anderen Arbeitgeber erworben worden, erfolgt die Einstellung in die Stufe 3.“
 - **Nr. 6.** Zu § 24 – Berechnung und Auszahlung des Entgelts –
 - § [24](#p_27) Absatz 6 gilt in folgender Fassung:
@@ -1349,7 +1349,7 @@ generated_by: "pipeline/germany/bavaria.py"
 - **Nr. 2.** Zu Abschnitt II – Arbeitszeit –
 - <sup>1</sup>Die §§ [6](#p_6) bis [10](#p_10) finden keine Anwendung. <sup>2</sup>Es gelten die Bestimmungen für die entsprechenden Beamten in der jeweils geltenden Fassung. <sup>3</sup>Sind entsprechende Beamte nicht vorhanden, so ist die Arbeitszeit im Arbeitsvertrag zu regeln.
 - **Nr. 2a** Zu Abschnitt III – Eingruppierung, Entgelt und sonstige Leistungen –
-- Die §§ [12](#p_49) bis [14](#p_51), [16](#p_53) und [17](#p_54) finden Anwendung nach Maßgabe der §§ 3 bis 7 des Tarifvertrages über die Eingruppierung und die Entgeltordnung für die Lehrkräfte der Länder (TV EntgO-L) in der jeweils geltenden Fassung.
+- Die §§ [12](#p_13) bis [14](#p_15), [16](#p_17) und [17](#p_18) finden Anwendung nach Maßgabe der §§ 3 bis 7 des Tarifvertrages über die Eingruppierung und die Entgeltordnung für die Lehrkräfte der Länder (TV EntgO-L) in der jeweils geltenden Fassung.
   - Niederschriftserklärung zu § 44 Nr. 2a Ziffern 1 und 2:
   - (aufgehoben)
 - **Nr. 3.** Zu Abschnitt IV – Urlaub und Arbeitsbefreiung –
@@ -1434,7 +1434,7 @@ generated_by: "pipeline/germany/bavaria.py"
 - **(2)** Nr. 2 gilt nur für Beschäftigte im feuerwehrtechnischen Dienst der Freien und Hansestadt Hamburg sowie des Landes Berlin.
 - **(3)** Diese Sonderregelungen gelten nur im Tarifgebiet West.
 - **Nr. 2.** Zu Abschnitt II – Arbeitszeit – und zu Abschnitt III – Eingruppierung, Entgelt –
-- **(1)** <sup>1</sup>Die §§ [6](#p_6) bis [9](#p_9) und [19](#p_71) finden auf Beschäftigte im feuerwehrtechnischen Dienst der Freien und Hansestadt Hamburg sowie des Landes Berlin keine Anwendung. <sup>2</sup>Es gelten die Bestimmungen für die entsprechenden Beamten. <sup>3</sup>§ [27](#p_30) Absätze 2 und 3 finden unbeschadet der Sätze 1 und 2 mit der Maßgabe Anwendung, dass an die Stelle der Zulagen nach § [8](#p_8) Absätze 7 und 8 die entsprechenden besoldungsrechtlichen Zulagen treten.
+- **(1)** <sup>1</sup>Die §§ [6](#p_6) bis [9](#p_9) und [19](#p_20) finden auf Beschäftigte im feuerwehrtechnischen Dienst der Freien und Hansestadt Hamburg sowie des Landes Berlin keine Anwendung. <sup>2</sup>Es gelten die Bestimmungen für die entsprechenden Beamten. <sup>3</sup>§ [27](#p_30) Absätze 2 und 3 finden unbeschadet der Sätze 1 und 2 mit der Maßgabe Anwendung, dass an die Stelle der Zulagen nach § [8](#p_8) Absätze 7 und 8 die entsprechenden besoldungsrechtlichen Zulagen treten.
 - **(2)** <sup>1</sup>Beschäftige im Einsatzdienst erhalten eine monatliche Zulage (Feuerwehrzulage). <sup>2</sup>Hierfür finden die Bestimmungen, die für die Beamtinnen und Beamten des Arbeitgebers jeweils gelten, entsprechende Anwendung.
 - **(3)** <sup>1</sup>Die Feuerwehrzulage wird nur für Zeiträume gezahlt, für die Entgelt, Urlaubsentgelt oder Entgelt im Krankheitsfall zusteht. <sup>2</sup>Sie ist bei der Bemessung des Sterbegeldes (§ [23](#p_26) Absatz 3) zu berücksichtigen.
 - **Nr. 3** Zu Abschnitt V – Befristung und Beendigung des Arbeitsverhältnisses – Übergangszahlung
@@ -1476,10 +1476,10 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - **Nr. 1.** Zu § [1](#p_1)
   - – Geltungsbereich –
-- <sup>1</sup>Diese Sonderregelungen gelten für die Beschäftigten im Kampfmittelbeseitigungsdienst. <sup>2</sup>Für Beschäftigte, die zur Lokalisierung von Fundmunition überwiegend Luftbildmaterial aus den beiden Weltkriegen auswerten (Luftbildauswerter), gilt nur nachstehender § [19](#p_71) Ziffer 5.
-- **Nr. 2.** Zu § [19](#p_71)
+- <sup>1</sup>Diese Sonderregelungen gelten für die Beschäftigten im Kampfmittelbeseitigungsdienst. <sup>2</sup>Für Beschäftigte, die zur Lokalisierung von Fundmunition überwiegend Luftbildmaterial aus den beiden Weltkriegen auswerten (Luftbildauswerter), gilt nur nachstehender § [19](#p_20) Ziffer 5.
+- **Nr. 2.** Zu § [19](#p_20)
   - – Erschwerniszuschläge –
-- § [19](#p_71) gilt in folgender Fassung:
+- § [19](#p_20) gilt in folgender Fassung:
   - „§ 19 Zulagen, Zuschläge und Sonderprämie“
 - **Nr. 3** Zu § [23](#p_26)
   - – Gruppenunfallversicherung –
@@ -1497,13 +1497,13 @@ generated_by: "pipeline/germany/bavaria.py"
 - **Nr. 1.** Zu § [1](#p_1)
   - – Geltungsbereich –
 - Diese Sonderregelungen gelten für die Beschäftigten im Sozial- und Erziehungsdienst.
-- **Nr. 2.** Zu § [15](#p_52)
+- **Nr. 2.** Zu § [15](#p_16)
   - – Tabellenentgelt –
-- § [15](#p_52) Absatz 2 gilt in folgender Fassung:
+- § [15](#p_16) Absatz 2 gilt in folgender Fassung:
   - **„(2)** Die Höhe der Tabellenentgelte ist in der Anlage G festgelegt.“
-- **Nr. 3.** Zu § [16](#p_53)
+- **Nr. 3.** Zu § [16](#p_17)
   - – Stufen der Entgelttabelle –
-- § [16](#p_53) Absatz 1 Satz 1 gilt in folgender Fassung:<br/>
+- § [16](#p_17) Absatz 1 Satz 1 gilt in folgender Fassung:<br/>
   - „<sup>1</sup>Die Entgeltgruppen S 2 bis S 18 umfassen sechs Stufen.“
 - **Nr. 4.** Zuordnung der Entgeltgruppen
 - Soweit in diesem Tarifvertrag auf bestimmte Entgeltgruppen der Anlage B Bezug genommen wird, entspricht:

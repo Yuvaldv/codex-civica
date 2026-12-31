@@ -17,7 +17,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## Verordnung des Sächsischen Staatsministeriums für Kultus über die Fachoberschule im Freistaat Sachsen (Schulordnung Fachoberschule – FOSO)
 
-- erlassen als Artikel 1 der [Verordnung des Sächsischen Staatsministeriums für Kultus über die Fachoberschule im Freistaat Sachsen](https://www.revosax.sachsen.de/vorschrift/21650)
+- erlassen als Artikel 1 der [Verordnung des Sächsischen Staatsministeriums für Kultus über die Fachoberschule im Freistaat Sachsen](./sn-21650-vo-fachoberschule.md)
 
 - Vom 17. August 2026
 

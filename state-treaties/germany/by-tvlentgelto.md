@@ -427,7 +427,7 @@ generated_by: "pipeline/germany/bavaria.py"
 - deren Tätigkeit gründliche Fachkenntnisse erfordert.
 - (Hierzu Protokollerklärung Nr. 2)
 - Protokollerklärungen:
-- **1.** Das Tätigkeitsmerkmal ist auch erfüllt, wenn der Beschäftigte die Beschäftigungszeit sowie das Tabellenentgelt nach §§ 15 und 16 bei der Einstellung nicht festzusetzen und Abtretungen und Pfändungen nicht zu bearbeiten hat.
+- **1.** Das Tätigkeitsmerkmal ist auch erfüllt, wenn der Beschäftigte die Beschäftigungszeit sowie das Tabellenentgelt nach §§ [15](./by-tv-l.md#p_16) und [16](./by-tv-l.md#p_17) bei der Einstellung nicht festzusetzen und Abtretungen und Pfändungen nicht zu bearbeiten hat.
 - **2.** Zu den Dienst- und Versorgungsbezügen bzw. den Entgelten im Sinne dieses Tätigkeitsmerkmals gehören gegebenenfalls auch sonstige Leistungen, z.B. Kindergeld, Beitragszuschuss nach § 257 [SGB V](../../laws/germany/sgb_5.md) und vermögenswirksame Leistungen.
 - **3.** Das Tätigkeitsmerkmal ist auch erfüllt, wenn der Beschäftigte das Besoldungsdienstalter erstmals, die ruhegehaltfähigen Dienstbezüge erstmals, die ruhegehaltfähige Dienstzeit bei der Einstellung nicht festzusetzen, keine Widerspruchsbescheide zu erteilen und Abtretungen und Pfändungen nicht zu bearbeiten hat.
 - **5.** Beschäftigte im fernmeldetechnischen Dienst und im Fernmeldebetriebsdienst
@@ -4599,7 +4599,7 @@ generated_by: "pipeline/germany/bavaria.py"
 - **2.** Einschlägige anerkannte Ausbildungsberufe im Sinne dieses Tätigkeitsmerkmals sind z.B. Systemelektroniker, Mechatroniker, Elektroniker.
 - **3.** Im Sinne dieses Tätigkeitsmerkmals können Beschäftigte hochwertige Arbeiten verrichten z.B. bei der Herstellung oder Instandsetzung von Spezialein- oder Spezialaufbauten oder beim Instandsetzen von Getrieben und Motoren.
 - **4.** Zu den Schneeräumgeräten gehören auch Schneefräsen und Schneeschleudern.
-- **5.** <sup>1</sup>Bei einer Herabgruppierung aus diesem Tätigkeitsmerkmal wird der Beschäftigte abweichend von § 17 Absatz 4 Satz 5 in der niedrigeren Entgeltgruppe der Stufe zugeordnet, die er vor der Höhergruppierung erreicht hatte. <sup>2</sup>Die zuvor in dieser Stufe verbrachte Zeit wird angerechnet; für die Zeiten in der höheren Entgeltgruppe gilt § 17 Absatz 3 Satz 1 Buchst. f entsprechend.
+- **5.** <sup>1</sup>Bei einer Herabgruppierung aus diesem Tätigkeitsmerkmal wird der Beschäftigte abweichend von § [17](./by-tv-l.md#p_18) Absatz 4 Satz 5 in der niedrigeren Entgeltgruppe der Stufe zugeordnet, die er vor der Höhergruppierung erreicht hatte. <sup>2</sup>Die zuvor in dieser Stufe verbrachte Zeit wird angerechnet; für die Zeiten in der höheren Entgeltgruppe gilt § [17](./by-tv-l.md#p_18) Absatz 3 Satz 1 Buchst. f entsprechend.
 - **6.** Die im Sinne dieses Tätigkeitsmerkmals im Straßenbetriebsdienst eingesetzten Systeme der Informations- und Kommunikationstechnik sind z.B. mobile Einsatzdatenerfassung, Zeit- und Mengenerfassungssysteme für den Straßenbetriebsdienst, Straßenwetterinformationssysteme, Straßeninformationsbanken (SIB und SIB-Bauwerke).
 - **3.8** Beschäftigte im Vermessungswesen
 - Entgeltgruppe 8

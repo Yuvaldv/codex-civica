@@ -36,7 +36,7 @@ generated_by: "pipeline/germany/bavaria.py"
 
 ## Artikel 3 <span id="p_3" />
 
-- Anstelle der in Art. [4](./by-baykonk.md#p_43) § [2](./by-baykonk.md#p_54) des [Bayerischen Konkordates](./by-baykonk.md) vom 29. März 1924 genannten Professuren wird je eine Professur für Systematische Philosophie, für Gesichte der Philosophie und für Grenzfragen der Theologie und der Naturwissenschaft im katholisch-theologischen Fachbereich der Universität Augsburg geschaffen werden.
+- Anstelle der in Art. 4 § 2 des [Bayerischen Konkordates](./by-baykonk.md) vom 29. März 1924 genannten Professuren wird je eine Professur für Systematische Philosophie, für Gesichte der Philosophie und für Grenzfragen der Theologie und der Naturwissenschaft im katholisch-theologischen Fachbereich der Universität Augsburg geschaffen werden.
 
 ## Artikel 4 <span id="p_4" />
 
@@ -48,7 +48,7 @@ generated_by: "pipeline/germany/bavaria.py"
 
 ## Artikel 6 <span id="p_6" />
 
-- Eine in Zukunft etwa zwischen den Hohen Vertragschließenden entstehende Meinungsverschiedenheit über die Auslegung einer Bestimmung dieses Vertrages wird nach Art. 15 § [1](./by-baykonk.md#p_53) des [Bayerischen Konkordates](./by-baykonk.md) vom 29. März 1924 beseitigt werden.
+- Eine in Zukunft etwa zwischen den Hohen Vertragschließenden entstehende Meinungsverschiedenheit über die Auslegung einer Bestimmung dieses Vertrages wird nach Art. 15 § 1 des [Bayerischen Konkordates](./by-baykonk.md) vom 29. März 1924 beseitigt werden.
 
 ## Artikel 7 <span id="p_7" />
 
@@ -68,7 +68,7 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - **1.** Zwischen den Vertragspartnern besteht darüber Einigkeit, daß die Bestimmungen des Vertrages in gleicher Weise für eine katholisch-theologische Fakultät gelten, wenn eine solche anstelle eines Fachbereiches errichtet werden sollte.
 
-- **2.** Weiter besteht Einigkeit darüber, daß zu den kirchlichen Vorschriften gemäß Art. [4](./by-baykonk.md#p_43) § [1](./by-baykonk.md#p_53) des [Bayerischen Konkordates](./by-baykonk.md) vom 29. März 1924 und Art. 19 des Reichskonkordates vom 20. Juli 1933 auch die seit dem 20. Mai 1968 geltenden „Normae quaedam ad Constitutionem Apostolicam Deus scientiarum Dominus de studiis academicis ecclesiasticis recognoscendam“ gehören.
+- **2.** Weiter besteht Einigkeit darüber, daß zu den kirchlichen Vorschriften gemäß Art. 4 § 1 des [Bayerischen Konkordates](./by-baykonk.md) vom 29. März 1924 und Art. 19 des Reichskonkordates vom 20. Juli 1933 auch die seit dem 20. Mai 1968 geltenden „Normae quaedam ad Constitutionem Apostolicam Deus scientiarum Dominus de studiis academicis ecclesiasticis recognoscendam“ gehören.
 
 - Bonn-Bad Godesberg, 17. September 1970
 

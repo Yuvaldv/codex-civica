@@ -36,4 +36,4 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## Redaktioneller Hinweis auf Änderungsbekanntmachung
 
-- Beachte auch die [Bekanntmachung vom 6. Februar 2025](https://www.revosax.sachsen.de/vorschrift/21354) (SächsABl. S. 275).
+- Beachte auch die [Bekanntmachung vom 6. Februar 2025](./sn-21354-interreg-sachsen-tschechien-2021-2027.md) (SächsABl. S. 275).
