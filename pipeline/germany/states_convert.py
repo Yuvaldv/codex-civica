@@ -51,10 +51,12 @@ def saxon_kind(f: dict) -> str | None:
         return "guideline"
     for words in (f.get("heading") or "", title):
         words = re.sub(r"^(?:Bekanntmachung|Neufassung) der Neufassung ", "", words)
-        if m := re.search(r"staatsvertrag|\bStV\b|abkommen|übereinkommen|vereinbarung|\bvertrag\b|gesetz|(?:ver)?ordnung", words, re.I):
+        if m := re.search(r"^verfassung|staatsvertrag|\bStV\b|abkommen|übereinkommen|vereinbarung|\bvertrag\b|gesetz|(?:ver)?ordnung", words, re.I):
             word = m[0].lower()
-            return "law" if word == "gesetz" else "regulation" if word.endswith("ordnung") else "treaty"
-    return None
+            if re.match(r"(?:Bekanntmachung|Entscheidung)\b", title):
+                return "guideline"
+            return "law" if word in ("gesetz", "verfassung") else "regulation" if word.endswith("ordnung") else "treaty"
+    return "guideline" if re.match(r"(?:Bekanntmachung|Entscheidung)\b", title) else None
 
 
 def read(job: tuple[str, str, str]) -> dict:
@@ -63,7 +65,7 @@ def read(job: tuple[str, str, str]) -> dict:
     try:
         if state == "by":
             with zipfile.ZipFile(path) as z:
-                xml = [n for n in z.namelist() if n.startswith("bayportalnorm/") and n.endswith(".xml")]
+                xml = [n for n in z.namelist() if n.startswith(("bayportalnorm/", "bayportalvv/")) and n.endswith(".xml")]
                 if len(xml) != 1:
                     return {"state": state, "name": name, "errors": [f"{len(xml)} XML files"], "fields": {"title": name}}
                 out = RAW / state / "xml" / (path.stem + ".xml")
@@ -235,14 +237,19 @@ def pictures(page: dict) -> tuple[str, list[str]]:
     return body, lost
 
 
+# A file on the official site that a text leads to: an annex that exists only there.
+FILE = re.compile(r"\]\(https://(?:www\.gesetze-bayern\.de/Content/Resource|www\.revosax\.sachsen\.de/(?:GetAttachment|attachments/)|bravors\.brandenburg\.de/(?:fm|sixcms/media\.php)/)[^)\s]*\)")
+
+
 def front(page: dict) -> str:
     f, (state, source, program) = page["fields"], SOURCES[page["state"]]
     later = f.get("this_version_from") if (f.get("this_version_from") or "") > TODAY else None
     fields = {
-        "title": f["title"], "state": state, "kind": KINDS[page["kind"]], "abbreviation": f.get("abbreviation"),
+        "title": f["title"], "state": state, "kind": (re.match(r"Bekanntmachung\b|Entscheidung\b|(?=)", f["title"])[0] if page["kind"] == "guideline" else "") or KINDS[page["kind"]], "abbreviation": f.get("abbreviation"),
         "publication_date": f.get("publication_date"), "text_from": later, "this_version_from": None if later else f.get("this_version_from"),
         "last_day": f.get("last_day"), "ending_kind": "expired" if f.get("last_day") else None,
         "status": f.get("status"), "classification": f.get("classification"), "text_version": "consolidated",
+        "annex_files": len(set(FILE.findall(page["body"]))) or None, "pictures_missing": page.get("pictures_missing"),
         "source_name": source, "source_url": page["url"], "source_retrieved_at": page["fetched"], "generated_by": program,
     }
     return render_frontmatter([f"{k}: {json.dumps(v, ensure_ascii=False)}" for k, v in fields.items() if v])
@@ -266,6 +273,7 @@ def main() -> int:
             page["body"], lost = pictures(page)
             if lost:
                 partly.append((page, lost))
+                page["pictures_missing"] = len(lost)
         links = Links(good)
         for folder in FOLDERS.values():
             target = ROOT / folder / "germany"
@@ -287,7 +295,7 @@ def main() -> int:
         (ROOT / "data" / "germany" / "states-gaps.md").write_text("\n".join(lines), encoding="utf-8")
     print("pages", dict(Counter((p["state"], p["kind"]) for p in good)))
     print("left out", dict(Counter((p["state"], re.split(r":| seit", why)[0]) for p, why in out)))
-    for p, why in [x for x in out if x[1].startswith(("nicht", "Art", "Bild", "Datei"))][:40]:
+    for p, why in [x for x in out if x[1].startswith(("nicht", "Art", "Bild", "Datei"))]:
         print("  ", p["state"], p["name"], p["fields"].get("title", "")[:50], "|", why[:200])
     return 0
 

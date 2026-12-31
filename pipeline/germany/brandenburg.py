@@ -6,6 +6,7 @@ The rules are those of Saxony (saxony.py): an unknown tag is an error, and every
 """
 from __future__ import annotations
 
+import copy
 import re
 import sys
 from pathlib import Path
@@ -15,12 +16,13 @@ from lxml import html as lxml_html
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "pipeline"))
 
-from common.law_markdown import render_body  # noqa: E402
+from common.law_markdown import escape, render_body  # noqa: E402
 from common.law_model import Law, Node, Source  # noqa: E402
 from germany import check, saxony  # noqa: E402
 from germany.orders import letters  # noqa: E402
 from germany.saxony import day, squeeze  # noqa: E402
 
+CONTROL = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f]|&#(?:0*(?:[0-8]|1[124-9]|2\d|3[01])|x0*(?:[0-8bcef]|1[0-9a-f]));", re.I)  # nothing is printed for them
 SITE = "https://bravors.brandenburg.de"
 ROMAN = [(1000, "m"), (900, "cm"), (500, "d"), (400, "cd"), (100, "c"), (90, "xc"), (50, "l"), (40, "xl"), (10, "x"), (9, "ix"), (5, "v"), (4, "iv"), (1, "i")]
 STYLES = {"a": "lower-alpha", "A": "upper-alpha", "i": "lower-roman", "I": "upper-roman", "1": "decimal",
@@ -102,7 +104,9 @@ class Page(saxony.Page):
                 else:
                     out += inner
             elif isinstance(y.tag, str):
-                self.unknown[f"ol/{y.tag}"] += 1
+                line = lxml_html.Element("div")
+                line.append(copy.deepcopy(y))
+                out += self.blocks(line)
         return out
 
 
@@ -123,12 +127,18 @@ def printed(x) -> str:
 
 
 def convert(path: Path) -> tuple[str, dict, str, list[str], dict]:
-    root = lxml_html.fromstring(saxony.WORDS.sub("&lt;", path.read_text(encoding="utf-8")))
+    root = lxml_html.fromstring(CONTROL.sub("", saxony.WORDS.sub("&lt;", path.read_text(encoding="utf-8"))))
     found = root.xpath('//div[@class="reiterbox_innen_text"]')
     title = squeeze(root.xpath('string(//h2[@id="norm_title"])'))
     if not found or not title:
         return path.stem, {}, "", ["no text on the page"], {}
     article = found[0]
+    annexes = []
+    for x in article.xpath('.//*[@id="att_headline"]'):  # the list of the site itself, with the size of each file
+        files = x.getnext()
+        annexes = [(squeeze(a.text_content()), SITE + a.get("href")) for a in files.iter("a")]
+        files.drop_tree()
+        x.drop_tree()
     source, words = letters(article.text_content()), printed(article)
     head = root.xpath('//div[@class="reiterbox_innen_kopf"]')
     state = squeeze(" ".join(t for t in head[0].itertext())) if head else ""
@@ -143,5 +153,7 @@ def convert(path: Path) -> tuple[str, dict, str, list[str], dict]:
         errors.append(f"letters lost {dict((source - ours).most_common(9))}, added {dict((ours - source).most_common(9))}")
     else:
         errors += check.joined(words, text)
+    if annexes:
+        body = body.rstrip("\n") + "\n\n## Anlagen\n\n" + "".join(f"- [{escape(name)}]({url})\n" for name, url in annexes)
     state = state.removeprefix(title).strip()
     return path.stem, {"title": title, "publication_date": day(state), "status": state}, body, errors, {"files": page.pictures}

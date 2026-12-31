@@ -237,6 +237,9 @@ const ofState = {
           <If name="ended"><EndedBadge label={mark('endedLabel')} /></If>
         </Bubbles>
         <If name="startsOn"><Notice title={status.notYet}><p>{say(notices.notYet, {day: mark('startsOn')})}</p></Notice></If>
+        <If name="onlyThere">
+          <Notice title="Ein Teil steht nur in der Quelle"><p>Einzelne Anlagen, Dateien oder Bilder gibt es nur auf der offiziellen Seite. Die Links im Text führen dorthin.</p></Notice>
+        </If>
         <dl className={styles.facts}>
           <Fact name="issued" title="Datum" />
           <Fact name="thisVersion" title="Fassung laut Quelle gültig ab" />

@@ -126,6 +126,7 @@ const ofState = {
     thisVersion: data.this_version_from ? day(data.this_version_from) : null,
     statement: data.status ?? null,
     classification: data.classification ?? null,
+    onlyThere: Boolean(data.annex_files || data.pictures_missing),
     retrieved: day(data.source_retrieved_at),
     originalUrl: data.source_url,
     originalName: data.source_name,

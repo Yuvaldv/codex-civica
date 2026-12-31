@@ -350,5 +350,53 @@ class States(unittest.TestCase):
             self.assertEqual((states.OUT / f"{ident}.md").read_text(encoding="utf-8"), states.page(ident))
 
 
+class StateLaw(unittest.TestCase):
+    def saxon(self, article: str) -> str:
+        import tempfile
+        from germany import saxony
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "1.html"
+            path.write_text(f'<html><body><h1 id="page-title">Probe</h1><article id="lesetext">{article}</article></body></html>', encoding="utf-8")
+            _, _, body, errors, _ = saxony.convert(path)
+        self.assertEqual(errors, [])
+        return body
+
+    def test_columns_of_a_list_are_levels(self):
+        body = self.saxon('<section><dl><dt class="td_1">1.</dt><dd class="last">eins</dd><dt class="td_1"> </dt><dd class="td_2">a)</dd>'
+                          '<dd class="td_last_2">klein</dd></dl><dl><dt class="td_1">2.</dt><dd class="last">zwei</dd></dl></section>')
+        self.assertIn("- **1.** eins\n  - **a)** klein\n", body)
+        self.assertIn("\n- **2.** zwei", body)
+
+    def test_spaces_beside_a_link_and_words_that_look_like_tags(self):
+        body = self.saxon('<p><span>nach dem </span><a href="/vorschrift/5">Gesetz</a> an <abgebendes Land></p>')
+        self.assertIn("nach dem [Gesetz](https://www.revosax.sachsen.de/vorschrift/5) an \\<abgebendes Land\\>", body)
+
+    def test_words_that_run_together_are_found(self):
+        from germany import check
+        self.assertTrue(check.joined("dem Gesetz", "dem[Gesetz](x)"[:3] + "Gesetz"))
+        self.assertFalse(check.joined("dem Gesetz", "dem Gesetz"))
+
+    def test_an_annex_after_the_body_is_kept(self):
+        import tempfile
+        from germany import bavaria
+        xml = ("<byrecht-norm><kopf><angaben.versunabh><dokumentation dokid='X'/></angaben.versunabh><angaben.versabh><inkraft>2020-01-01</inkraft>"
+               "<titelangaben>Probe<br/>Vom 1. Januar 2020</titelangaben></angaben.versabh></kopf><rumpf><einzelnorm einzelnormid='P_1'><para.nr>Art. 1</para.nr>"
+               "<jurAbsatz><absatz.nr>(1)</absatz.nr><absatz.text><p>Text</p></absatz.text></jurAbsatz></einzelnorm></rumpf>"
+               "<annex><annex.koerper><annex.nummer>Anlage</annex.nummer><annex.text><p>Tabelle</p></annex.text></annex.koerper></annex></byrecht-norm>")
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "X.xml"
+            path.write_text(xml, encoding="utf-8")
+            _, _, body, errors, _ = bavaria.convert(path)
+        self.assertEqual(errors, [])
+        self.assertIn("## Anlage", body)
+        self.assertIn("Tabelle", body)
+
+    def test_signs_of_a_list_as_a_browser_prints_them(self):
+        from lxml import html
+        from germany import brandenburg
+        lists = html.fromstring('<div><ol type="a" start="26"><li>x</li><li>y</li></ol><ol style="list-style-type: upper-roman"><li>x</li><li value="4">y</li></ol></div>')
+        self.assertEqual([list(brandenburg.numbered(x).values()) for x in lists], [["z.", "aa."], ["I.", "IV."]])
+
+
 if __name__ == "__main__":
     unittest.main()

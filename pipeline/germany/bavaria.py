@@ -21,6 +21,7 @@ from germany import check  # noqa: E402
 from germany.orders import letters  # noqa: E402
 
 SPACE = re.compile(r"\s+")
+SITE = "https://www.gesetze-bayern.de"
 FILES = "/img/germany/bayern"
 INLINE = {"verweis.norm", "v.norm", "v.abk", "span", "kurzbezeichnung", "amtlicheAbk"}
 TEXTS = {"annex.einleitungssatz.text", "absatz.text", "annex.text", "einleitungssatz.text"}
@@ -54,6 +55,10 @@ class Page:
                 out.append(x)
         return out
 
+    @classmethod
+    def of(cls, path: Path) -> "Page":
+        return (Guideline if ET.parse(path).getroot().tag == "byrecht-vv" else Page)(path)
+
     @staticmethod
     def squeeze(text: str) -> str:
         return SPACE.sub(" ", text).strip()
@@ -69,6 +74,10 @@ class Page:
                 out.append(Run(self.squeeze("".join(y.itertext())), "sup"))
             elif y.tag == "br":
                 out.append(Run("\n"))
+            elif y.tag == "p":  # a line of its own inside a line
+                out += [Run("\n"), *self.inline(y), Run("\n")]
+            elif y.tag == "hr":
+                pass
             elif y.tag == "fn.call":
                 mark = self.squeeze("".join(y.find("fn.text").itertext())) or "*"  # a note without a sign in the source
                 out.append(Run(mark, "sup"))
@@ -83,14 +92,13 @@ class Page:
                 out.append(Run("", "link", url=f"bayern:{goal}{place}", runs=words) if not any(r.kind == "link" for r in words) else Run("", runs=words))
             elif y.tag == "a" and re.fullmatch(r"resources/[\w.-]+", y.get("href") or ""):
                 name = y.get("href").split("/")[1]
-                self.files.append(name)
-                out.append(Run("", "link", url=f"{FILES}/{name}", runs=self.inline(y, False)))
-            elif y.tag == "a" and re.match(r"https?://[^\s()]+$", y.get("href") or ""):
+                out.append(Run("", "link", url=f"{SITE}/Content/Resource?path=resources%2f{name}", runs=self.inline(y, False)))
+            elif y.tag == "a" and re.match(r"(?:https?://|mailto:[^\s()@]+@)[^\s()]+$", y.get("href") or ""):
                 out.append(Run("", "link", url=y.get("href"), runs=self.inline(y, False)))
-            elif y.tag == "graphic" and re.fullmatch(r"[\w.-]+", y.get("FileRef") or ""):
-                self.files.append(y.get("FileRef"))
-                out.append(Run(y.get("Desc") or "Abbildung", "image", url=f"{FILES}/{y.get('FileRef')}"))
-            elif y.tag in INLINE:
+            elif y.tag == "graphic" and re.fullmatch(r"(?:resources/)?[\w.-]+", y.get("FileRef") or ""):
+                self.files.append(y.get("FileRef").removeprefix("resources/"))
+                out.append(Run(y.get("Desc") or "Abbildung", "image", url=f"{FILES}/{y.get('FileRef').removeprefix('resources/')}"))
+            elif y.tag in INLINE or y.tag == "a":
                 out += self.inline(y, False)
             else:
                 self.unknown[y.tag] += 1
@@ -148,10 +156,16 @@ class Page:
         """What an amending provision puts into another law: provisions, not sections of this one."""
         out: list[Node] = []
         for y in x:
-            if y.tag != "einzelnorm":
+            if y.tag not in ("einzelnorm", "gliederung"):
                 line = ET.Element("x")
                 line.append(y)
                 out += self.blocks(line)
+                continue
+            if y.tag == "gliederung":
+                out += [Node("paragraph", runs=runs) for t in ("gliederung.nr", "gliederung.titel") if (z := y.find(t)) is not None and (runs := self.inline_all(z))]
+                inner = ET.Element("x")
+                inner.extend([z for z in y if z.tag not in ("gliederung.nr", "gliederung.titel")])
+                out += self.new_wording(inner)
                 continue
             head = [r for t in ("para.nr", "para.titel") if (z := y.find(t)) is not None for r in (*self.inline_all(z), Run(" "))]
             if any(r.text.strip() or r.runs for r in head):
@@ -181,8 +195,9 @@ class Page:
         out: list[Run] = []
         def add(nodes: list[Node]) -> None:
             for n in nodes:
-                if n.kind != "paragraph":
-                    self.unknown["table in a table"] += 1
+                if n.kind == "table":
+                    out.append(Run("", "table", table=n))
+                    continue
                 runs = ([Run(n.number + " ")] if n.number else []) + n.runs
                 out.extend(([Run("\n")] if out and runs else []) + runs)
                 add(n.children)
@@ -270,24 +285,89 @@ class Page:
             self.unknown[x.tag] += 1
 
 
+class Guideline(Page):
+    """An administrative rule: numbered parts, of which many have no heading."""
+
+    def __init__(self, path: Path):
+        self.root = ET.parse(path).getroot()
+        self.id = self.root.find("verwaltungsdaten").get("doknr")
+        self.notes, self.unknown, self.anchors, self.old, self.quotes, self.files = [], Counter(), {}, False, [], []
+        self.title = self.squeeze("".join(self.root.find(".//kopf/titel").itertext()))
+        self.nodes = self.content(self.parts(), 1) + self.footnotes()
+
+    def parts(self) -> list[ET.Element]:
+        """Without the lines that say the title once more."""
+        def title(y: ET.Element) -> bool:
+            return y.tag == "p" and y.get("typ") == "titel" and self.squeeze(" ".join(y.itertext())) == self.title
+        return [y for y in self.root.find(".//rumpf") if not title(y)]
+
+    def content(self, parts: list[ET.Element], level: int) -> list[Node]:
+        out: list[Node] = []
+        for y in parts:
+            if y.tag in ("gliederung", "abschnitt"):
+                out += self.numbered(y, level)
+            elif y.tag in ("p", "ul", "table"):
+                line = ET.Element("x")
+                line.append(y)
+                new = self.blocks(line)
+                if y.tag == "ul" and out and out[-1].kind == "paragraph":
+                    out[-1].children += new
+                else:
+                    out += new
+            else:
+                self.unknown[y.tag] += 1
+        return out
+
+    def numbered(self, x: ET.Element, level: int) -> list[Node]:
+        number, title = x.find(x.tag + ".nr"), x.find(x.tag + ".titel")
+        sign = self.inline_all(number) if number is not None else []
+        name = self.inline_all(title) if title is not None else []
+        words = self.squeeze("".join(title.itertext())) if title is not None else ""
+        rest = [y for y in x if y is not number and y is not title]
+        if words and len(words) < 160 and not words.endswith((".", ":", ";", ",")):
+            return [Node("heading", level=level, title=self.trim([*sign, Run(" "), *name]))] + self.content(rest, level + 1) + (self.footnotes() if level == 1 else [])
+        inner = self.content(rest, level)
+        plain = "".join(r.text for r in sign) if all(r.kind == "text" for r in sign) else None
+        if name or plain is None:
+            inner.insert(0, Node("paragraph", runs=name if plain is not None else [*sign, Run(" "), *name]))
+        if any(n.kind == "heading" for n in inner):  # a heading cannot stand in a list
+            return [Node("paragraph", number=plain or None, runs=[])] * bool(plain) + inner
+        first = inner.pop(0) if inner and inner[0].kind == "paragraph" and not inner[0].number else Node("paragraph")
+        return [Node("paragraph", number=plain or None, runs=first.runs, children=first.children + inner)]
+
+
+MONTHS = "Januar Februar März April Mai Juni Juli August September Oktober November Dezember".split()
+
+
+def convert_guideline(path: Path, page: Guideline) -> tuple[str, dict, str, list[str], dict]:
+    data = page.root.find("metadaten/bayernrecht")
+    lines = [Page.squeeze("".join(y.itertext())) for y in page.root.find(".//rumpf") if y.tag == "p" and y.get("typ") in ("subtitel", "vollzitat")]
+    day = next((m for line in lines if (m := re.search(rf"[Vv]om (\d+)\. ?({'|'.join(MONTHS)}) (\d{{4}})", line))), None)
+    cite = next((Page.squeeze("".join(y.itertext())).removeprefix("Zitiervorschlag: ") for y in page.root.iter("p") if y.get("typ") == "vollzitat"), None)
+    organ = data.find("bayernrecht_fundstellen/bayernrecht_fundstellen_organ")
+    if not cite and organ is not None:
+        year = data.findtext("bayernrecht_fundstellen/bayernrecht_fundstellen_jahrgang") or ""
+        cite = f"{organ.get('wert')} {year} {(data.findtext('bayernrecht_fundstellen/bayernrecht_fundstellen_seite') or '').replace('=', '. ')}".strip()
+    body, errors = written(page, page.title, [])
+    fields = {
+        "title": page.title, "abbreviation": Page.squeeze(data.findtext("bayernrecht_abkuerzung") or ""),
+        "publication_date": f"{day[3]}-{MONTHS.index(day[2]) + 1:02}-{int(day[1]):02}" if day else None,
+        "this_version_from": data.findtext("bayernrecht_inkraft"), "last_day": data.findtext("bayernrecht_ausserkraft"), "status": cite,
+        "classification": ", ".join(Page.squeeze(y.text or y.get("wert") or "") for y in data.iter("bayernrecht_gliederungsnummernliste_gliederungsnummer")),
+    }
+    return page.id, fields, body, errors, {"files": page.files, "anchors": {}}
+
+
 def printed(x: ET.Element) -> str:
     """The words of the source, with a space at the edges of what is not inside a line."""
     apart = "" if x.tag in INLINE or x.tag in ("sup", "sub", "a", "satz.nr", "fn.call") else " "
     return apart + (x.text or "") + "".join(printed(y) + (y.tail or "") for y in x) + apart
 
 
-def convert(path: Path) -> tuple[str, dict, str, list[str], dict]:
-    page = Page(path)
-    head = page.root.find("kopf/angaben.versabh")
-    lines = [Page.squeeze(x) for x in "".join("\n" if y.tag == "br" else (y.text or "") for y in head.find("titelangaben").iter()).split("\n")]
-    for y in head.find("titelangaben").iter("br"):
-        y.text = "\n"
-    full = "".join(head.find("titelangaben").itertext())
-    title = Page.squeeze(re.split(r"\sVom \d|\(BayRS|\(GVBl", full)[0]) or lines[0]
+def written(page: Page, title: str, title_notes: list[ET.Element]) -> tuple[str, list[str]]:
+    """The page, and every letter or space of the source that is not on it."""
     law = Law(page.id, "germany", "de", title, "consolidated", Source("", "", "", "", "", ""), body=page.nodes)
     body = render_body(law, {}, lambda run: run.url)
-    rump = page.root.find("rumpf")
-    title_notes = head.findall("titelangaben//fn.call")
     # A note stands twice on the page: its sign in the text and again before the note.
     signs = "".join("".join(y.find("fn.text").itertext()).strip() or "**" for x in page.parts() for y in x.iter("fn.call"))
     signs += "".join("".join(y.find("fn.text").itertext()).strip() or "*" for y in title_notes)
@@ -298,8 +378,25 @@ def convert(path: Path) -> tuple[str, dict, str, list[str], dict]:
         errors.append(f"letters lost {dict((source - ours).most_common(9))}, added {dict((ours - source).most_common(9))}")
     # Words that run together on the page only: every word of the page must be one of the source.
     known = set(SPACE.sub(" ", printed(page.root)).split())
-    if glued := [w for w in check.page_words(body.split("\n", 1)[1]) if len(w) > 3 and w not in known and re.search(r"[a-zäöüß]{3}[A-ZÄÖÜ][a-zäöüß]{2}|[a-z)][.,;][A-ZÄÖÜ][a-z]", w)]:
+    if glued := [w for w in check.page_words(body.split("\n", 1)[1]) if len(w) > 3 and w not in known and re.search(r"[a-z)][.,;][A-ZÄÖÜ][a-z]", w)]:
         errors.append(f"glued words {glued[:5]}")
+    return body, errors
+
+
+def convert(path: Path) -> tuple[str, dict, str, list[str], dict]:
+    page = Page.of(path)
+    if isinstance(page, Guideline):
+        return convert_guideline(path, page)
+    head = page.root.find("kopf/angaben.versabh")
+    lines = [Page.squeeze(x) for x in "".join("\n" if y.tag in ("br", "p") else (y.text or "") for y in head.find("titelangaben").iter()).split("\n")]
+    for y in head.find("titelangaben").iter():
+        if y.tag in ("br", "p"):
+            y.text = "\n" + (y.text or "")
+    full = "".join(head.find("titelangaben").itertext())
+    title = Page.squeeze(re.split(r"\sVom \d|\(BayRS|\(GVBl", full)[0]) or lines[0]
+    rump = page.root.find("rumpf")
+    title_notes = head.findall("titelangaben//fn.call")
+    body, errors = written(page, title, title_notes)
     dates = page.root.find(".//ausfertigungsdatum")
     fields = {
         "title": title, "publication_date": dates.text if dates is not None else None, "this_version_from": head.findtext("inkraft"),

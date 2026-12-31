@@ -1,0 +1,69 @@
+---
+title: "Verwaltungsvorschrift des Sächsischen Staatsministeriums für Wirtschaft, Arbeit und Verkehr zur Verordnung der Sächsischen Staatsregierung über die Voraussetzungen der Anerkennung als Kur- oder Erholungsort im Freistaat Sachsen (ANVO SächsKurG)"
+state: "Sachsen"
+kind: "Verwaltungsvorschrift"
+publication_date: "2014-01-10"
+this_version_from: "2014-02-07"
+status: "Verwaltungsvorschrift des Sächsischen Staatsministeriums für Wirtschaft, Arbeit und Verkehr zur Verordnung der Sächsischen Staatsregierung über die Voraussetzungen der Anerkennung als Kur- oder Erholungsort im Freistaat Sachsen (ANVO SächsKurG) vom 10. Januar 2014 (SächsABl. S. 340), zuletzt enthalten in der Verwaltungsvorschrift vom 8. Dezember 2025 (SächsABl. SDr. S. S 263)"
+classification: "230-V14.1"
+text_version: "consolidated"
+pictures_missing: 1
+source_name: "REVOSax (Sächsische Staatskanzlei)"
+source_url: "https://www.revosax.sachsen.de/vorschrift/13917-VwV-ANVO-SaechsKurG"
+source_retrieved_at: "2026-12-31"
+generated_by: "pipeline/germany/saxony.py"
+---
+# Verwaltungsvorschrift des Sächsischen Staatsministeriums für Wirtschaft, Arbeit und Verkehr zur Verordnung der Sächsischen Staatsregierung über die Voraussetzungen der Anerkennung als Kur- oder Erholungsort im Freistaat Sachsen (ANVO SächsKurG)
+
+## Verwaltungsvorschrift des Sächsischen Staatsministeriums für Wirtschaft, Arbeit und Verkehr zur Verordnung der Sächsischen Staatsregierung über die Voraussetzungen der Anerkennung als Kur- oder Erholungsort im Freistaat Sachsen (ANVO SächsKurG) (VwV ANVO SächsKurG)
+
+- Vom 10. Januar 2014
+
+- Für die staatliche Anerkennung als Kur- und Erholungsort nach § 1 Satz 2 der Verordnung der Sächsischen Staatsregierung über die Voraussetzungen der Anerkennung als Kur- oder Erholungsort im Freistaat Sachsen ([ANVO SächsKurG](https://www.revosax.sachsen.de/Text.link?stid=30041&jabs=p1)) vom 19. September 2013 (SächsGVBl. S. 781) wird zum Verfahren Folgendes geregelt:
+
+## I. Einzureichende Unterlagen für Erstantrag
+
+- **1.** Grundlagendokumente
+  - **a)** Gemeinderatsbeschluss mit Begründung zur Antragstellung (nicht älter als 3 Jahre)
+  - **b)** allgemeiner und prädikatsbezogener Erhebungsbogen gemäß Formblatt des Staatsministeriums für Wirtschaft, Arbeit und Verkehr
+  - **c)** Stellungnahme der zuständigen Destinationsmanagementorganisation (nicht älter als 1 Jahr)
+  - **d)** Gutachten des Gesundheitsamtes über die allgemein- und umwelthygienischen Verhältnisse (nicht älter als 3 Jahre)
+  - **e)** Gutachten des Lebensmittelüberwachungs- und Veterinäramtes über die hygienischen Verhältnisse in den Einrichtungen des Lebensmittelverkehrs (nicht älter als 3 Jahre)
+  - **f)** Vorprüfung Schallimmission, gegebenenfalls Schallimmissionsgutachten und Lärmminderungsplan (siehe Leitfaden zur Bewertung des Lärmschutzes) (nicht älter als 3 Jahre)
+  - **g)** Flächennutzungsplan mit Landschaftsplan
+  - **h)** Bebauungs- und Grünordnungsplan (soweit vorhanden)
+  - **i)** Übersicht der Kur-, Erholungs- und Freizeiteinrichtungen sowie der Übernachtungsmöglichkeiten mit Erläuterungen (Kapazität, Standard, Leistungsangebot) in einem Lageplan
+
+- **2.** Spezielle Unterlagen für die Kurortanerkennung
+  - **a)** Stellungnahme des Sächsischen Heilbäderverbandes (nicht älter als 1 Jahr)
+  - **b)** Kurortwissenschaftliche Entwicklungskonzeption mit Kurortentwicklungsplan (inhaltlich aktuell)
+  - **c)** artbezogene Fachgutachten (gemäß Tabelle)
+
+- Zur Kurortanerkennung einzureichende Fachgutachten, gegliedert nach Artbezeichnungen (nur im Original)
+  - **3.** Spezielle Unterlagen für die Anerkennung von Erholungsorten
+    - **a)** ErhoIungsortentwicklungskonzeption (inhaltlich aktuell)
+    - **b)** Klimabeurteilung (nicht älter als 10 Jahre)
+    - **c)** Vorbeurteilung der Luftqualität (nicht älter als 5 Jahre)
+  - **4.** Hinweise zum Verfahren
+    - Die antragstellende Gemeinde reicht die vorgenannten Unterlagen in zweifacher Ausfertigung auf dem Dienstweg über das Landratsamt und die zuständige Landesdirektion mit deren fachlichen Stellungnahmen beim Staatsministerium für Wirtschaft, Arbeit und Verkehr, Fachreferat Tourismus ein. Der Antragsteller erhält eine Eingangsbestätigung. Nach Prüfung und Beratung des eingereichten Antrages beschließt der Landesbeirat für Kur- und Erholungsorte eine Empfehlung als Entscheidungsgrundlage für den Staatsminister für Wirtschaft, Arbeit und Verkehr.
+
+## II. Wiederholungsprüfungen
+
+- Jeweils nach Ablauf von zehn Jahren oder früher, wenn Umstände auf das Fehlen einer Anerkennungsvoraussetzung hindeuten, kann das Staatsministerium für Wirtschaft, Arbeit und Verkehr das Vorliegen der Anerkennungsvoraussetzungen auf Kosten der Gemeinde prüfen. Nach schriftlicher Aufforderung durch das Staatsministerium für Wirtschaft, Arbeit und Verkehr sind die unter Nummer 1 genannten Unterlagen einzureichen.
+  - **1.** Grundlagendokumente für Kur- und Erholungsorte
+    - **a)** Aktualisierung des prädikatsbezogenen Erhebungsbogens
+    - **b)** Gutachten des Gesundheitsamtes über die allgemein- und umwelthygienischen Verhältnisse (nicht älter als 3 Jahre)
+    - **c)** Gutachten des Lebensmittelüberwachungs- und Veterinäramtes über die hygienischen Verhältnisse in den Einrichtungen des Lebensmittelverkehrs (nicht älter als 3 Jahre)
+    - **d)** Vorbeurteilung des Klimas und der Luftqualität nach jeweils 10 Jahren
+    - **e)** Vorprüfung Schallimmission, gegebenenfalls Schallimmissionsgutachten und Lärmminderungsplan (nicht älter als 3 Jahre; siehe Leitfaden des Staatsministeriums für Wirtschaft, Arbeit und Verkehr und des Staatsministeriums für Umwelt und Landwirtschaft zur Bewertung des Lärmschutzes bei der Prädikatisierung von Kur- und Erholungsorten)
+    - **f)** Entwicklungsbilanz seit letzter Prädikatisierung mit Stand der Umsetzung und Fortschreibung der bisherigen Entwicklungskonzeption
+  - **2.** Hinweise zum Verfahren
+    - Das Staatsministerium für Wirtschaft, Arbeit und Verkehr fordert die Gemeinde schriftlich zur Einreichung der unter Nummer 1 aufgeführten Unterlagen auf. Nach Prüfung dieser empfiehlt der Landesbeirat für Kur- und Erholungsorte dem Staatsministerium für Wirtschaft, Arbeit und Verkehr gegebenenfalls die Anforderung weiterer Dokumente und Gutachten.
+
+## III. Inkrafttreten und Außerkrafttreten
+
+- Diese Verwaltungsvorschrift tritt am Tage nach ihrer Veröffentlichung in Kraft. Gleichzeitig tritt die [Bekanntmachung des Sächsischen Staatsministeriums für Wirtschaft, Arbeit und Verkehr zur Verordnung der Sächsischen Staatsregierung über die Voraussetzungen der Anerkennung der Kur- und Erholungsorte im Freistaat Sachsen](https://www.revosax.sachsen.de/vorschrift/3567) vom 10. April 1995 (SächsABl. S. 630), geändert durch Artikel 17 der Verwaltungsvorschrift vom 2. März 2012 (SächsABl. S. 291, 294), zuletzt enthalten in der Verwaltungsvorschrift vom 18. November 2013 (SächsABl. SDr. S. S 887), außer Kraft.
+
+- Dresden, den 10. Januar 2014
+
+- Der Staatsminister für Wirtschaft, Arbeit und Verkehr <br/> Sven Morlok
