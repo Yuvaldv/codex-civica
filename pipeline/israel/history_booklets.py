@@ -12,6 +12,7 @@ import tempfile
 import time
 import urllib.error
 import urllib.request
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -47,12 +48,11 @@ def wanted() -> list[str]:
     return list(out)
 
 
-def keep(url: str) -> None:
+def ask(url: str) -> bytes:
     for attempt in range(1, 7):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": USER_AGENT}), timeout=90) as r:
-                data = r.read()
-            break
+                return r.read()
         except urllib.error.HTTPError as e:
             if e.code not in (429, 500, 502, 503, 504) or attempt == 6:
                 raise
@@ -60,27 +60,43 @@ def keep(url: str) -> None:
             if attempt == 6:
                 raise
         time.sleep(20 * attempt)
-    with tempfile.NamedTemporaryFile(suffix=".pdf") as f:
-        f.write(data)
-        f.flush()
-        blocks = [{k: b[k] for k in ("page", "text", "section", "title", "centred")} for b in digital.paragraphs(digital.pages(f.name))]
-    partial = path_of(url).with_suffix(".partial")
-    partial.write_text(json.dumps(blocks, ensure_ascii=False), encoding="utf-8")
-    partial.replace(path_of(url))
+    raise RuntimeError("no answer")
 
 
-if __name__ == "__main__":
+def read(url: str, data: bytes) -> str:
+    """Keeps the paragraphs of a file. Returns what went wrong."""
     logging.disable(logging.ERROR)
+    try:
+        with tempfile.NamedTemporaryFile(suffix=".pdf") as f:
+            f.write(data)
+            f.flush()
+            blocks = [{k: b[k] for k in ("page", "text", "section", "title", "centred")} for b in digital.paragraphs(digital.pages(f.name))]
+        partial = path_of(url).with_suffix(".partial")
+        partial.write_text(json.dumps(blocks, ensure_ascii=False), encoding="utf-8")
+        partial.replace(path_of(url))
+    except Exception as e:  # noqa: BLE001  one bad file must not stop the others
+        return f"{url[-50:]} {e!r}"[:200]
+    return ""
+
+
+def main() -> None:
     KEPT.mkdir(parents=True, exist_ok=True)
     todo = [u for u in wanted() if not path_of(u).exists()]
     print(len(todo), "files", flush=True)
-    bad = 0
-    for n, url in enumerate(todo, 1):
-        try:
-            keep(url)
-        except Exception as e:  # noqa: BLE001  one bad file must not stop the others
-            bad += 1
-            print(url[-50:], repr(e)[:150], flush=True)
-        if n % 100 == 0:
-            print(n, "bad", bad, flush=True)
-        time.sleep(PAUSE)
+    waiting: list = []
+    with ProcessPoolExecutor(3) as pool:
+        for n, url in enumerate(todo, 1):
+            try:
+                waiting.append(pool.submit(read, url, ask(url)))
+            except Exception as e:  # noqa: BLE001
+                print(url[-50:], repr(e)[:150], flush=True)
+            time.sleep(PAUSE)
+            while len(waiting) > 6 or waiting and (waiting[0].done() or n == len(todo)):
+                if wrong := waiting.pop(0).result():
+                    print(wrong, flush=True)
+            if n % 200 == 0:
+                print(n, flush=True)
+
+
+if __name__ == "__main__":
+    main()
