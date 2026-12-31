@@ -128,8 +128,10 @@ def build(law_id: str) -> dict:
                         notes += [NOTE[n] for n in w.note.split() if NOTE[n] not in notes]
             if by:
                 entry["by"] = by
-            if notes:
-                entry["note"] = ". ".join(notes)
+            if NOTE["unclear"] in notes:
+                entry["note"] = NOTE["unclear"]  # about the day
+            if how := [n for n in notes if n != NOTE["unclear"]]:
+                entry["how"] = ". ".join(how)  # about the wording
             if any(md is None for md, _ in parts):
                 entry["unknown"] = True
             elif day == days[-1] and key in today:
@@ -182,7 +184,7 @@ def _one(law: str) -> tuple[str, str, dict]:
         return law, r.stderr[-200:], {}
     v = [e for u in result["units"] for e in u["v"]]
     return law, "", {"units": len(result["units"]), "steps": len(v) - len(result["units"]), "unknown": sum("unknown" in e for e in v),
-                     "note": sum("note" in e for e in v), "size": draft.stat().st_size}
+                     "note": sum("note" in e for e in v), "how": sum("how" in e for e in v), "size": draft.stat().st_size}
 
 
 if __name__ == "__main__":

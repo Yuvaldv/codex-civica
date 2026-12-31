@@ -78,7 +78,7 @@ function Old({day, file}) {
     const started = Date.now();
     const start = found => {
       if (!here) return;
-      const headings = headingsOf(found);
+      const headings = found.units.length ? headingsOf(found) : []; // no units: the law wasn't amended
       if (!headings) { // the text may still be on its way
         if (Date.now() - started < 5000) setTimeout(start, 100, found);
         else setFailed(true);
@@ -93,7 +93,7 @@ function Old({day, file}) {
           line.append(say(words.unknown, {day: dayIn(shown.from, lang)}));
           if (shown.now) return line;
         } else line.append(from ? say(words.between, {from, day: until}) : say(words.until, {day: until}));
-        if (then.note) line.append(`. ${then.note}`);
+        for (const note of [then.note, then.how]) if (note) line.append(`${line.textContent.endsWith('.') ? '' : '.'} ${note}.`);
         const swap = document.createElement('button');
         Object.assign(swap, {type: 'button', textContent: words.seeNow});
         Object.assign(swap.dataset, {swap: '', now: words.seeNow, then: say(words.seeThen, {day: written})});

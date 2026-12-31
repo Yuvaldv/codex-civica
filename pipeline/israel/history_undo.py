@@ -265,7 +265,26 @@ def undo(all_items: list[Item], law: str, number: str, text: str) -> str | None:
                 else:
                     text = _cut(text, a, z)
                 done += 1
-    return text if done and whole(text) else None
+    return balanced(text) if done and whole(text) else None
+
+
+def balanced(text: str) -> str:
+    """Without the half of a link whose other half was taken out."""
+    out, opened = [], None
+    for part in re.split(r"(\[\[(?:[^|\]\[\n]*\|)?|\]\]|\n)", text):
+        if part.startswith("[[") or part == "\n":
+            if opened is not None:
+                out[opened] = ""
+            opened = len(out) if part != "\n" else None
+            out.append(part)
+        elif part == "]]":
+            out.append(part if opened is not None else "")
+            opened = None
+        else:
+            out.append(part)
+    if opened is not None:
+        out[opened] = ""
+    return "".join(out)
 
 
 ORDER = [*"אבגדהוזחטי", *("י" + c for c in "אבגד"), "טו", "טז", "יז", "יח", "יט", "כ"]
