@@ -19,12 +19,13 @@ from israel import convert  # noqa: E402
 from israel.history import RAW, units, words  # noqa: E402
 from israel.history_build import _EDITORS, OUT, ROOT, label, rounds  # noqa: E402
 from israel.history_undo import balanced  # noqa: E402
-from israel.history_follow import FLOOR, Law, acts, body_of, cites, named  # noqa: E402
+from israel.history_follow import FLOOR, Law, acts, body_of, cites, concerns, named  # noqa: E402
 
 BY_HAND = {"2000613"}  # history_build.py
 TODAY = "2026-12-31"
 WHAT = {"start": "תחילת התוקף", "end": "תום התוקף", "lapsed": "פקיעה או ביטול", "gone": "", "came": ""}
 NOTE = {"unclear": "היום המדויק שבו נכנס השינוי לתוקף לא נבדק",
+        "postponed": "היום נקבע בחוק המתקן, שאפשר לדחות אותו או התנה אותו בתקנות. לא נבדק אם נדחה",
         "mended": "המקור תיקן מאז ניסוח בסעיף זה בלי לציין תיקון לחוק",
         "undone": "הנוסח הורכב מהנוסח שאחריו לפי חוברת התיקון הרשמית"}
 
@@ -65,9 +66,18 @@ def lines(law: Law) -> dict[str, list]:
     return out
 
 
+def doubts(law: Law, history: dict) -> list[tuple[str, str, str]]:
+    """What leaves a day of effect uncertain: (file, day of publication, clause), once for each wording. For reading by hand."""
+    return [(act.url or act.where, act.published or "", clause) for key, line in history.items() for w in line if "unclear" in w.note
+            for c in w.by if (act := law.acts.get(c)) for clause in act.unclear if concerns(clause, key, law, c)] + \
+        [("", "", w.what) for line in history.values() for w in line if "unclear" in w.note and not w.by]
+
+
 def build(law_id: str) -> dict:
     law = Law(law_id)
     history = lines(law)
+    (RAW / "doubts").mkdir(exist_ok=True)
+    (RAW / "doubts" / f"{law_id}.json").write_text(json.dumps(doubts(law, history), ensure_ascii=False), encoding="utf-8")
     today_body = units(body_of(convert.corrected(law_id, law.raw["page"]["content"])))
     history = {k: v for k, v in history.items() if k in today_body or any(w.text for w in v)}
     olders = [body_of(content) for _, content in reversed(law.pages)]
@@ -132,9 +142,9 @@ def build(law_id: str) -> dict:
                         notes += [NOTE[n] for n in w.note.split() if NOTE[n] not in notes]
             if by:
                 entry["by"] = by
-            if NOTE["unclear"] in notes:
-                entry["note"] = NOTE["unclear"]  # about the day
-            if how := [n for n in notes if n != NOTE["unclear"]]:
+            if about := [NOTE[n] for n in ("unclear", "postponed") if NOTE[n] in notes]:
+                entry["note"] = about[0]  # about the day
+            if how := [n for n in notes if n not in (NOTE["unclear"], NOTE["postponed"])]:
                 entry["how"] = ". ".join(how)  # about the wording
             if any(md is None for md, _ in parts):
                 entry["unknown"] = True

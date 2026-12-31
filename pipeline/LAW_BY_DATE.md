@@ -35,3 +35,26 @@ effect are two dates; temporary provisions are marked; an old wording always car
 
 Known: the day of amendment ח-6 (Kinneret shores) at the start of 2009 is not certain, and the page says so. Notes such as
 "from 1.1.2016 replaced by" stand in old wordings as the source had them.
+
+## All other laws
+
+The planning law was settled by hand (steps 1-4 above). For the others the same is done by rules only:
+
+1. `history_fetch.py <law ...>`: all versions of the source page since 2006, in `data/raw/israel/history/`.
+2. `history_effect.py`: reads in each booklet the clauses "this law starts on ..." and writes `effect.json`: for each law a
+   day, days of single sections, and the clauses it could not settle (`unclear`; `maybe`: a day is named, but a minister may
+   put it off). `history_published.py` reads the day of publication from the booklet where the register doesn't settle it
+   (`data/history/published.json`); then run `history_effect.py` again. What a person read in a booklet is in
+   `data/history/effect-hand.json` and goes before the rules.
+3. `history_follow.py`: follows each section through all versions and joins each change to its amendment.
+4. `history_undo.py`: where the source has only the wording after an amendment, takes the change back by the words of the
+   booklet ("instead of A will come B"). It gives up when a word is found in more than one place.
+5. `python3 pipeline/israel/history_pages.py [law ...]` writes the files; `history_pages.py unchanged` writes an empty one
+   for laws not amended since 2006. It refuses 2000613. All laws: some 20 minutes, 5 GB of memory; not beside a site build.
+   For each law it leaves `data/raw/israel/history/doubts/<law>.json`: the clauses that leave a day uncertain.
+
+What the reader is told: the wording is unknown (the nearest later one stands there with a sign); the day was not checked;
+the day can be put off and nobody checked if it was; the wording was worked out from the booklet and not read in the source.
+
+Traps met on the way: the start clause of a whole new law that stands inside a booklet is not about the other laws there;
+numbers printed with a space ("49 כב") are one number; one entry of the list can hold several amendments.

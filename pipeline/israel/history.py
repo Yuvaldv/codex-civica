@@ -70,7 +70,7 @@ def units(text: str) -> dict[str, str]:
             keys.add(keys.heading(first), part)
             continue
         m = re.match(rf"@\s*(\d+(?:[{HE}]|\(+[{HE}]\)+|\d)*)\s*(?:\.|$)", first)
-        if keys.out and re.match(r"@\s*(?:\S{1,6}\s+)?(?:\(תיקון: [^)]*\)\s*)?:?\s*(?:\{\{טורים שווים|\{\|)", first):  # columns or a table: they follow what is before them
+        if keys.out and re.match(r"@\s*(?:\S{1,6}\s+)?(?:\(תיקון: [^)]*\)\s*)?:?\s*\{\{טורים שווים", first):  # columns: they follow what is before them
             keys.out[next(reversed(keys.out))] += part
             continue
         number = re.sub(r"[()]", "", m[1]) if m else "@ " + plain(first)[:40]

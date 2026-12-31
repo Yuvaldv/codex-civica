@@ -77,6 +77,8 @@ def amendments(law: str, raw: dict) -> tuple[dict[str, dict], dict[str, dict]]:
         for r in raw["register"]:
             if number and "התכנון והבני" in r["name"] and f"תיקון מס' {number[1]}" in r["name"] and str(r["page"]) == pages[0]:
                 by_day.setdefault(r["date"], one)
+    for citation, ref in known.get("citations", {}).items():  # a law of the list that the sections don't count
+        by_citation[plain(citation)] = by_page[plain(ref)]
     for day, x in known["day_names"].items():
         entry = {**by_page[plain(x["ref"])]} if "ref" in x else {}
         by_day[day] = {**by_day.get(day, {}), **entry, **({"what": x["what"]} if "what" in x else {})}
