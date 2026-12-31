@@ -43,12 +43,17 @@ def day(text: str) -> str | None:
     return f"{m[3]}-{MONTHS.index(m[2]) + 1:02}-{int(m[1]):02}" if m else None
 
 
+def plain(address: str) -> str:
+    """An address without the signs that would end it in Markdown."""
+    return re.sub(r"\s+", "%20", address.strip()).replace("(", "%28").replace(")", "%29")
+
+
 class Page:
     folder = PICTURES
 
     @staticmethod
     def link(href: str) -> str | None:  # to another law, on the official site
-        return SITE + href.replace("(", "%28").replace(")", "%29").replace(" ", "%20") if href.startswith("/") else None
+        return SITE + plain(href) if href.startswith("/") else None
 
     @staticmethod
     def picture(address: str) -> str | None:

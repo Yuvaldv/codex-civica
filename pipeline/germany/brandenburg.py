@@ -80,8 +80,8 @@ class Page(saxony.Page):
     @staticmethod
     def link(href: str) -> str | None:
         if href.startswith("/") and not href.startswith("//"):
-            return SITE + href
-        return href if re.match(r"https?://", href) else None
+            return SITE + saxony.plain(href)
+        return saxony.plain(href) if re.match(r"https?://", href) else None
 
     @staticmethod
     def picture(address: str) -> str | None:
@@ -136,7 +136,7 @@ def convert(path: Path) -> tuple[str, dict, str, list[str], dict]:
     annexes = []
     for x in article.xpath('.//*[@id="att_headline"]'):  # the list of the site itself, with the size of each file
         files = x.getnext()
-        annexes = [(squeeze(a.text_content()), SITE + a.get("href")) for a in files.iter("a")]
+        annexes = [(squeeze(a.text_content()), SITE + saxony.plain(a.get("href"))) for a in files.iter("a")]
         files.drop_tree()
         x.drop_tree()
     source, words = letters(article.text_content()), printed(article)
