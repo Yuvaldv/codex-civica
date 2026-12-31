@@ -18,6 +18,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from israel import convert  # noqa: E402
 from israel.history import RAW, units, words  # noqa: E402
 from israel.history_build import _EDITORS, OUT, ROOT, label, rounds  # noqa: E402
+from israel.history_undo import balanced  # noqa: E402
 from israel.history_follow import FLOOR, Law, acts, body_of, cites, named  # noqa: E402
 
 BY_HAND = {"2000613"}  # history_build.py
@@ -48,6 +49,9 @@ def lines(law: Law) -> dict[str, list]:
                 keep[-1].text = w.text
             else:
                 keep.append(w)
+        for w in keep[:-1]:
+            if w.text:
+                w.text = balanced(w.text)
         out[key] = keep
         # A wording names the amendments made until then: the source adds the later ones to a heading that is mended.
         later: set[str] = set()
