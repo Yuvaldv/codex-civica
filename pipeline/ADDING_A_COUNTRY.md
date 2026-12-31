@@ -92,4 +92,6 @@ What the build does for them, for every country:
 - **Size**: Google reads 2 MB of a page. `text-pages.js` puts the end of a longer text also on a page `<id>-2`, and `quote-head.js`
   stops the build at any other page over 1.9 MB. The pages of texts are written after Docusaurus has ended (`postbuild` in
   `site/package.json`), because both together need more memory than a 16 GB machine has.
+- **Search** (`site/scripts/search-index.js`): one index for each country. If there is too little memory for it, give some collections
+  `searchIndex` in the country's file, as Germany's have: they get an index of their own.
 - **Site map** (`site/scripts/split-sitemap.js`): `sitemap.xml` is an index with a file for each collection of each country.

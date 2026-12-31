@@ -191,6 +191,7 @@
     "treaties": {
       "type": "treaty",
       "path": "treaties/germany",
+      "searchIndex": "treaties",
       "mould": true,
       "indexLabel": "Völkerrechtliche Verträge",
       "title": "Völkerrechtliche Verträge",
@@ -253,6 +254,7 @@
       "state-laws": {
         "type": "state-law",
         "path": "state-laws/germany",
+        "searchIndex": "states",
         "mould": true,
         "indexLabel": "Landesgesetze",
         "title": "Landesgesetze",
@@ -287,6 +289,7 @@
       "state-regulations": {
         "type": "state-regulation",
         "path": "state-regulations/germany",
+        "searchIndex": "states",
         "mould": true,
         "indexLabel": "Landesverordnungen",
         "title": "Landesverordnungen",
@@ -321,6 +324,7 @@
       "state-guidelines": {
         "type": "state-guideline",
         "path": "state-guidelines/germany",
+        "searchIndex": "states",
         "mould": true,
         "indexLabel": "Verwaltungsvorschriften der Länder",
         "title": "VwV der Länder",
@@ -355,6 +359,7 @@
       "state-treaties": {
         "type": "state-treaty",
         "path": "state-treaties/germany",
+        "searchIndex": "states",
         "mould": true,
         "indexLabel": "Staatsverträge der Länder",
         "title": "Staatsverträge der Länder",

@@ -3,13 +3,13 @@
 import {words} from './lawIndex';
 
 const loaded = {};
-function load(baseUrl, country) {
-  loaded[country] ||= import(/* webpackIgnore: true */ `${baseUrl}pagefind/${country}/pagefind.js`).then(async pf => {
+function load(baseUrl, name) {
+  loaded[name] ||= import(/* webpackIgnore: true */ `${baseUrl}pagefind/${name}/pagefind.js`).then(async pf => {
     await pf.options({excerptLength: 30});
     return pf;
   });
-  loaded[country].catch(() => { delete loaded[country]; });
-  return loaded[country];
+  loaded[name].catch(() => { delete loaded[name]; });
+  return loaded[name];
 }
 
 // Pagefind has no Hebrew stemming, so a word is also looked up behind its prefix letters.
@@ -47,7 +47,8 @@ async function findWord(pf, word, options) {
 // Pages of one type ("law", "regulation"; see `type` in the country file) holding every word, best first.
 // A query in quotes is matched as typed.
 export async function searchText(baseUrl, country, query, type) {
-  const pf = await load(baseUrl, country.key);
+  const {searchIndex} = Object.values(country.collections).find(c => c.type === type) ?? {};
+  const pf = await load(baseUrl, searchIndex ? `${country.key}-${searchIndex}` : country.key);
   const options = {filters: {type}};
   const exact = (await pf.search(query, options)).results;
   if (/^["״”“].*["״”“]$/.test(query.trim())) return exact;
