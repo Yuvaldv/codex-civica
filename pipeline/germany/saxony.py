@@ -28,7 +28,7 @@ SPACE = re.compile(r"\s+")
 TAGS = "a abbr acronym address area big blink cite code figcaption figure ins kbd map picture pre samp source strike var wbr article aside b base blockquote body br button caption center col colgroup dd del dfn div dl dt em fieldset font footer form h1 h2 h3 h4 h5 h6 head header hr html i iframe img input ins label legend li link main meta nav noscript object ol optgroup option p param q s script section select small span strike strong style sub sup svg path g table tbody td textarea tfoot th thead title tr tt u ul"
 WORDS = re.compile(rf"<(?=/?[A-Za-zÄÖÜäöü])(?!/?(?:{'|'.join(TAGS.split())})(?![\wäöüß.-]))")
 PICTURES = "/img/germany/sachsen"
-INLINE = {"abbr", "acronym", "big", "small", "span", "strong", "b", "em", "i", "u"}
+INLINE = {"abbr", "acronym", "big", "cite", "small", "span", "strong", "b", "em", "i", "u"}
 GROUPS = {"blockquote", "center", "header", "section", "div", "nav", "footer"}
 HEADS = {"h2", "h3", "h4", "h5", "h6"}
 MONTHS = "Januar Februar März April Mai Juni Juli August September Oktober November Dezember".split()
@@ -67,6 +67,8 @@ class Page:
         self.numbers: list[str] = []  # of lists that a browser numbers: not in the words of the source
         for y in article.xpath(".//tbody/small | .//thead/small | .//table/small"):  # around rows, for smaller print
             y.drop_tag()
+        for y in article.xpath(".//table[not(.//tr) and not(normalize-space()) and not(.//img)]"):  # nothing in it
+            y.drop_tree()
         self.tidy(article)
         self.walk(article, 0)
 

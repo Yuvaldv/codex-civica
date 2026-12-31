@@ -63,7 +63,7 @@ def saxon_kind(f: dict) -> str | None:
 @cache
 def same_names() -> set[str]:
     """Names that Brandenburg uses twice, such as for a treaty and the law that approves it."""
-    names = [line.split(" ", 1)[0].removesuffix(".html").split("__")[-1] for line in (RAW / "bb" / "list.txt").read_text().splitlines()]
+    names = [line.split(" ", 1)[0].removesuffix(".html").split("__", 1)[1] for line in (RAW / "bb" / "list.txt").read_text().splitlines()]
     return {name for name, n in Counter(names).items() if n > 1}
 
 
@@ -89,9 +89,8 @@ def read(job: tuple[str, str, str]) -> dict:
             more["numbers"] = sorted({path.stem, ident.split("-")[0]})
         else:
             ident, fields, body, errors, more = brandenburg.convert(path)
-            kind, new = BB_KINDS[given.strip("/").split("/")[0]], slug(path.stem.split("__")[-1])
-            if path.stem.split("__")[-1] in same_names():
-                new += "-" + slug(path.stem.split("__")[0])
+            kind, (group, own) = BB_KINDS[given.strip("/").split("/")[0]], path.stem.split("__", 1)  # the name can have a "__" too
+            new = slug(own) + (f"-{slug(group)}" if own in same_names() else "")
             url = brandenburg.SITE + given
             more["address"] = given
         errors += check.broken_links(body) if state != "by" else []
