@@ -7,8 +7,11 @@
 /** Version of the unit on this day; null when the section did not exist. */
 function on(unit, day) {
   const version = unit.v.find(v => v.from <= day && (!v.to || day < v.to));
-  return version && (version.html || version.now) ? version : null;
+  return version && (version.html || version.now || version.unknown) ? version : null;
 }
+
+/** The wording that stands in for one that isn't known: the first known one after it. */
+const nearest = (unit, then) => unit.v.slice(unit.v.indexOf(then) + 1).find(v => v.html || v.now);
 
 /** [{unit, then, since}] the units that were different on this day, with every change since. */
 export function differences(history, day) {
@@ -34,7 +37,7 @@ function under(headings, n) {
 }
 
 /**
- * @param bar  (then, unit) => the line above an old section, a node. Its button `[data-swap]` shows today's wording.
+ * @param bar  (then, shown) => the line above an old section, a node; `shown` is another wording when `then` isn't known. Its button `[data-swap]` shows today's wording.
  * @returns a function that puts everything back
  */
 export function show(history, headings, day, {bar}) {
@@ -47,13 +50,23 @@ export function show(history, headings, day, {bar}) {
   for (const {unit, then} of differences(history, day)) {
     const nodes = unit.n === undefined ? [] : under(headings, unit.n);
     let old = null;
-    if (then) {
+    const shown = then?.unknown ? nearest(unit, then) : then;
+    if (shown?.now) { // not known, and today's wording is the nearest: it stays, under a line that says so
+      old = document.createElement('div');
+      old.className = 'law-old';
+      old.dataset.title = unit.title;
+      old.append(bar(then, shown));
+      nodes[0].after(old);
+      added.push(old);
+      continue;
+    }
+    if (shown) {
       old = document.createElement('section');
       old.className = 'law-old';
       old.dataset.title = unit.title;
       const text = document.createElement('div');
-      text.innerHTML = then.html.map(line => history.lines[line]).join('\n');
-      const line = bar(then, unit);
+      text.innerHTML = shown.html.map(line => history.lines[line]).join('\n');
+      const line = bar(then, shown);
       old.append(text);
       const heading = text.querySelector(HEADINGS);
       if (heading) heading.after(line); else text.prepend(line);
@@ -72,7 +85,7 @@ export function show(history, headings, day, {bar}) {
       if (old) nodes[0].before(old);
       conceal(nodes, true);
       hidden.push(nodes);
-    } else {
+    } else if (old) {
       const place = last.get(unit.after) ?? under(headings, unit.after).at(-1);
       place.after(old);
       last.set(unit.after, old);

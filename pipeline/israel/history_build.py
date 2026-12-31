@@ -83,16 +83,18 @@ def amendments(law: str, raw: dict) -> tuple[dict[str, dict], dict[str, dict]]:
     return by_day, by_citation
 
 
-def rounds(law: str, raw: dict, history: dict[str, list[Version]]) -> tuple[dict[str, dict[int, str]], list[str]]:
-    """key -> {number of the version: markdown}; and the keys of today's page in order."""
-    same = json.loads((DATA / f"{law}.json").read_text(encoding="utf-8")).get("same_section", {})
+def rounds(law: str, raw: dict, history: dict, same: dict | None = None, older: list[str] | None = None) -> tuple[dict[str, dict[int, str]], list[str], list[str]]:
+    """key -> {number of the version: markdown}; the keys of today's page in order; and those with the sections that are gone.
+    older: earlier versions of the body, the last first, when they aren't in the list of data/history."""
+    if same is None:
+        same = json.loads((DATA / f"{law}.json").read_text(encoding="utf-8")).get("same_section", {})
     content = convert.corrected(law, raw["page"]["content"])
     body = openlaw.split_page(content).body
     today = {same.get(k, k): v for k, v in units(body).items()}
-    start = re.search(r"^[@=]", body, re.M).start()
+    start = body.index(next(iter(today.values())))
     if body[start:] != "".join(today.values()) and "".join(units(body).values()) != body[start:]:
         raise SystemExit("the page isn't made of its units")
-    order = _order(law, today, history, same)
+    order = _order(law, today, history, same, older)
     titles = convert.published_titles()
     on_site = {p.stem: convert.field(convert.existing_frontmatter(p.stem), "title_he") for p in convert.PAGES_DIR.glob("[0-9]*.md")}
     corpus = convert.corpus_of(on_site)
@@ -136,7 +138,9 @@ def rounds(law: str, raw: dict, history: dict[str, list[Version]]) -> tuple[dict
     missing = [k for k, md in now.items() if md not in live]
     if missing:
         raise SystemExit(f"not as on the page: {missing[:9]}")
-    for back in range(1, 60):
+    if older is not None:
+        out["now"] = now
+    for back in range(1, 90):
         texts, which = dict(today), {}
         for key, versions in history.items():
             olds = [i for i, v in enumerate(versions[:-1]) if v.text is not None]
@@ -148,18 +152,20 @@ def rounds(law: str, raw: dict, history: dict[str, list[Version]]) -> tuple[dict
         made = page(texts)
         for key, i in which.items():
             out.setdefault(key, {})[i] = made[key]
-        print(f"round {back}: {len(which)}", file=sys.stderr)
+        pass
     return out, list(today), order
 
 
-def _order(law: str, today: dict, history: dict, same: dict) -> list[str]:
+def _order(law: str, today: dict, history: dict, same: dict, older: list[str] | None = None) -> list[str]:
     """Today's order, with each section that is gone after the one it followed."""
     order = list(today)
     lost = [k for k in history if k not in today]
-    for rev in reversed((DATA / f"{law}-revisions.txt").read_text().split()):
+    if older is None:
+        older = ((RAW / f"{rev}.txt").read_text(encoding="utf-8") for rev in reversed((DATA / f"{law}-revisions.txt").read_text().split()))
+    for text in older:
         if not lost:
             break
-        keys = [same.get(k, k) for k in units((RAW / f"{rev}.txt").read_text(encoding="utf-8"))]
+        keys = [same.get(k, k) for k in units(text)]
         for key in [k for k in keys if k in lost]:
             before = next((k for k in reversed(keys[:keys.index(key)]) if k in order), None)
             order.insert(order.index(before) + 1 if before else 0, key)

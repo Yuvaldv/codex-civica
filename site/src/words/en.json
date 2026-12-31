@@ -89,6 +89,9 @@
     "seeThen": "Show the wording of {day}",
     "gone": "This section is no longer in the law.",
     "new": "Added after the chosen date",
-    "check": "Earlier wordings were put together from earlier versions of the source and the published amendments. For legal reliance, check the official publications."
+    "check": "Earlier wordings were put together from earlier versions of the source and the published amendments. For legal reliance, check the official publications.",
+    "unborn": "This law was published on {day} and did not exist yet on the date you chose. Today’s wording is shown.",
+    "unknown": "We do not know the wording that applied on the date you chose. The wording from {day} is shown.",
+    "unknowns": "For {n} of them the wording that applied then is not known to us, and they are marked."
   }
 }

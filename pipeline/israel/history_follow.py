@@ -21,7 +21,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from israel import amendments as am  # noqa: E402
 from israel import convert  # noqa: E402
 from israel import openlaw_parser as openlaw  # noqa: E402
-from israel.history import RAW, cited, units, words  # noqa: E402
+from israel.history import RAW, units, words  # noqa: E402
 from israel.history_dates import MARK, _patch, _patches, days_in, hunks, marks, next_day, unmarked  # noqa: E402
 from israel.history_early import typing  # noqa: E402
 from israel.knesset import hebrew_year  # noqa: E402
@@ -70,10 +70,37 @@ def _book() -> dict:
     return dates()
 
 
+def cites(part: str) -> list[str]:
+    """The citations in the heading of a section."""
+    head = part.split("\n", 1)[0]
+    out = []
+    for m in re.finditer(r"\((?:תיקון|תיקונים):? ((?:[^()]|\([^()]*\))*)\)", head):
+        for c in re.sub(r"\(+.*?\)+", "", m[1]).split(","):
+            c = re.sub("[״”“]", '"', c.strip()).replace("–", "-")
+            if re.search(r'תש[א-ת"]*', c):
+                out.append(c)
+    return out
+
+
+def body_of(content: str) -> str:
+    """The text of the law alone, without its list of amendments and its signatures."""
+    try:
+        return openlaw.split_page(content).body
+    except openlaw.Unsupported:
+        rest = content.replace("\r", "").split("<מקור>", 1)[1]
+        return re.split(r"^<(?:פרסום|חתימות)>", re.sub(r"<!--.*?-->", "", rest, flags=re.S), flags=re.M)[0]
+
+
+def alike(a: str, b: str) -> bool:
+    x, y = Counter(words(a)), Counter(words(b))
+    return sum((x & y).values()) > .6 * max(sum(x.values()), sum(y.values()), 1)
+
+
 def plain_year(text: str) -> str:
     return re.sub(r"[\"״”“׳']|^ה(?=תש)", "", text)
 
 
+@cache
 def acts(law: str, content: str) -> tuple[dict[str, str], dict[str, Act]]:
     """The amendments as this version of the page lists them: {the citation used in the sections: key}, {key: Act}."""
     from israel.history_effect import published
@@ -108,7 +135,7 @@ def acts(law: str, content: str) -> tuple[dict[str, str], dict[str, Act]]:
 def named(part: str | None, by_citation: dict[str, str]) -> set[str]:
     """The amendments that the heading of a section names."""
     out = set()
-    for _, c in cited(part or "@"):
+    for c in cites(part or ""):
         c = re.sub(r"^(?:ק\"ת|ת\"ט)\s*", lambda m: "קת " if m[0].startswith("ק") else "ת\"ט ", c)
         c = ("קת " if c.startswith("קת ") else "") + plain_year(c.removeprefix("קת "))
         out.add(by_citation.get(c, "? " + c))
@@ -118,7 +145,7 @@ def named(part: str | None, by_citation: dict[str, str]) -> set[str]:
 def versions(law: str, until: str) -> list[tuple[str, str]]:
     """[(day, text)] of the source page up to revision `until`: the last of each day, without those that were spoilt for a while."""
     xml = lzma.open(RAW / "pages" / f"{law}.xml.xz").read().decode("utf-8", "ignore")
-    found = [(int(i), t[:10], html.unescape(x or "")) for i, t, x in _REVISION.findall(xml) if int(i) <= int(until)]
+    found = [(int(i), t[:10], re.sub(r"\{\{הערה\|[^{}]*\}\}", "", html.unescape(x or ""))) for i, t, x in _REVISION.findall(xml) if int(i) <= int(until)]
     found = [f for f in found if re.search(r"^@", f[2], re.M) and "<מקור>" in f[2]]
     last = {}
     for i, day, x in found:
@@ -156,31 +183,59 @@ class Law:
 
     def _follow(self) -> None:
         before: dict[str, str] = {}
-        cites: dict[str, set[str]] = {}
+        cites_: dict[str, set[str]] = {}
         for n, (seen, content) in enumerate(self.pages):
             by_citation, found = acts(self.id, content)
             self.acts.update(found)
-            body = units(re.sub(r"\r", "", content).split("<מקור>", 1)[1])
+            body = units(body_of(content))
+            self._renamed(before, body, cites_)
             for key in dict.fromkeys([*before, *body]):
                 a, b = before.get(key), body.get(key)
                 names = named(b, by_citation) if b else set()
                 if n == 0:
                     self.lines[key] = [Wording(FLOOR, b)]
-                    cites[key] = names
+                    cites_[key] = names
                     continue
                 if key not in self.lines:
                     self.lines[key] = [Wording(FLOOR, None)]
                 if a is not None and b is not None and words(a) == words(b) and marks(a) == marks(b):
                     self.lines[key][-1].text = b
                     # a citation that joins with no change of a word belongs to a change made before
-                    cites[key] = cites.get(key, set()) | names
+                    cites_[key] = cites_.get(key, set()) | names
                     continue
                 if a is None and b is None:
                     continue
-                self._change(key, seen, a, b, names - cites.get(key, set()) if b else set(), names)
-                cites[key] = cites.get(key, set()) | names
+                self._change(key, seen, a, b, names - cites_.get(key, set()) if b else set(), names)
+                cites_[key] = cites_.get(key, set()) | names
             before = body
-        self.cites = cites
+        
+    def _renamed(self, before: dict[str, str], body: dict[str, str], cites_: dict) -> None:
+        """A part that has another name now, but says the same: "schedule" that became "first schedule", an item with no number."""
+        came = [k for k in body if k not in before]
+        for old in [k for k in before if k not in body]:
+            new = next((k for k in came if alike(before[old], body[k]) and ("#" in k) == ("#" in old)), None)
+            if new is None:
+                continue
+            came.remove(new)
+            before[new] = before.pop(old)
+            if new in self.lines:  # both names were used at some time
+                continue
+            self.lines[new] = self.lines.pop(old)
+            cites_[new] = cites_.pop(old, set())
+
+    def _by_words(self, key: str, seen: str, changed: list[tuple[str, str]]) -> str | None:
+        """The amendment whose booklet has the words that came into the section, when its heading doesn't name it."""
+        number = key.split(":")[-1]
+        put = max((q for _, q in changed), key=lambda q: len(q.split()), default="")
+        if len(put.split()) < 4:
+            return None
+        put = "".join(put.split()[:12])
+        found = []
+        for c, act in self.acts.items():
+            if act.url and act.published and FLOOR <= act.published <= seen and put in _booklet(act.url):
+                here = any(i.law == self.id and number in i.sections for i in instructions(self, c))
+                found.append((here, act.published, c))
+        return max(found)[2] if found else None
 
     def _change(self, key: str, seen: str, a: str | None, b: str | None, new: set[str], names: set[str]) -> None:
         line = self.lines[key]
@@ -237,10 +292,28 @@ class Law:
                 self.report.append(("came again", key, said))
             return
         small = all(typing(p, q) or len((p + " " + q).split()) <= 3 for p, q in changed)
+        if not small and (c := self._by_words(key, seen, changed)):
+            self.report.append(("found by its words", key, f"{seen} {c} {said}"))
+            day, note = self.day(c, key)
+            if day > last.start:
+                line.append(Wording(day, b, (c,), note=note))
+            elif day == last.start:
+                last.text = b
+            else:
+                self._back(key, a, b, day, (c,))
+            return
+        if any(len(p.split()) > 3 and re.search("פקע|בוטל|נמחק|בטל", q) and len(q.split()) < 12 for p, q in changed) and seen > last.start:
+            line.append(Wording(seen, b, what="lapsed", note="unclear"))
+            self.report.append(("lapsed", key, f"{seen} {said}"))
+            return
         unnamed = [c for c in new if c.startswith("?")]
         if not small or unnamed:
             self.report.append(("unnamed" if unnamed else "no citation", key, f"{seen} {' '.join(unnamed)} {said}"))
         self._back(key, a, b, FLOOR, ())
+        # The source changed whole phrases and named no amendment: most often a slip mended, but nobody can be sure.
+        if any(len(p.split()) > 7 or len(q.split()) > 7 for p, q in changed if not typing(p, q)) and unmarked(a) != unmarked(b):
+            for w in line:
+                w.note = w.note or "mended"
 
     def _back(self, key: str, a: str, b: str, start: str, who: tuple[str, ...]) -> None:
         """A change that the source entered late: every wording since the day `start` gets it."""
@@ -271,7 +344,7 @@ class Law:
         if text is None or "#" in key or key[0] == "@":
             return
         first = self.pages[0][1]
-        names = named(units(first.split("<מקור>", 1)[1]).get(key), acts(self.id, first)[0])
+        names = named(units(body_of(first)).get(key), acts(self.id, first)[0])
         steps = []
         for c in names:
             day, note = self.day(c, key)
@@ -281,13 +354,14 @@ class Law:
         for day, c, note in sorted(steps, reverse=True):
             if out and out[-1].start == day:
                 out[-1].by += (c,)
-                now = undone(self, key, c, now) if now is not None else None  # noqa: F821
+                now = undone(self, key, c, now) if now is not None else None
                 continue
-            out.append(Wording(day, text if not out else now, (c,), note=note, unknown=bool(out) and now is None))
+            back = "undone" if out and now else ""  # not read anywhere: put together from the booklets
+            out.append(Wording(day, text if not out else now, (c,), note=f"{note} {back}".strip(), unknown=bool(out) and now is None))
             now = undone(self, key, c, text if len(out) == 1 else now) if len(out) == 1 or now is not None else None
         if out:
             absent = now == ""
-            line[0:1] = [Wording(FLOOR, None if absent else now, unknown=now is None), *reversed(out)]
+            line[0:1] = [Wording(FLOOR, None if absent else now, note="undone" if now else "", unknown=now is None), *reversed(out)]
             for w in line:
                 if w.text == "":
                     w.text, w.unknown = None, False
@@ -299,14 +373,9 @@ def _blocks(url: str) -> tuple:
     return tuple(json.loads(p.read_text(encoding="utf-8"))) if p and p.exists() else ()
 
 
-_BY_URL: dict = {}
-
-
-def _changes(url: str) -> list[dict]:
-    if url not in _BY_URL:
-        laws = {i: am.norm(re.split(r",? ?ה?תש", re.sub(r"\[.*?\]|\(.*?\)", "", _title(i)))[0]) for i in effects().get(url, {}).get("laws", {})}
-        _BY_URL[url] = am.changes(list(_blocks(url)), laws)
-    return _BY_URL[url]
+@cache
+def _booklet(url: str) -> str:
+    return "".join(words(" ".join(b["text"] for b in _blocks(url))))
 
 
 @cache
@@ -314,63 +383,47 @@ def _title(law: str) -> str:
     return json.loads((convert.CACHE_DIR / f"{law}.json").read_text(encoding="utf-8"))["page"]["title"]
 
 
-def _find(needle: str, text: str) -> list[re.Match]:
-    """The places of these words in a wording, whatever its links and quotation marks."""
-    w = words(needle)
-    if not w:
-        return []
-    gap = r"(?:\[\[(?:[^|\]]*\|)?|\]\]|[^\w\n]|\n[: ]*-?)+?"
-    return list(re.finditer(r"(?<![\w])" + gap.join("[\"״”“']?".join(map(re.escape, x)) for x in w) + r"(?!\w)(?:\]\])?", text))
+_ITEMS: dict = {}
+
+
+def instructions(law: Law, act: str) -> list:
+    """What the booklet of this amendment tells to do. (An amendment of this law is called "תיקון מס' 5"; of another, by its name.)"""
+    from israel.history_undo import items
+    a = law.acts[act]
+    own = re.match(r"(?:תיקון|ת\"ט)(?!.* ל(?:חוק|פקוד))", a.name)
+    at = (a.url, law.id if own else None)
+    if at not in _ITEMS:
+        names = {i: _title(i) for i in effects().get(a.url, {}).get("laws", {})} | {law.id: _title(law.id)}
+        _ITEMS[at] = items(_blocks(a.url), names, at[1])
+    return _ITEMS[at]
 
 
 def undone(law: Law, key: str, act: str, text: str) -> str | None:
     """The wording before an amendment: "" when the section came with it, None when the booklet doesn't tell."""
-    url = law.acts[act].url
-    number = key.split(":")[-1]
-    if ":" in key or not url:
+    from israel.history_undo import added, employer, undo
+    if not law.acts[act].url or not _blocks(law.acts[act].url) or ":" in key:
         return None
-    every = [c for c in _changes(url) if c["law"] == law.id]
-    for c in every:  # "after section 5 comes: '5a. ...'"
-        if "new" in c and re.search(rf"(?:^|[\"”\s]){number}\s*\.", c["new"][:12]) and re.search(r"אחרי|לפני", c["before"]) and re.search(r"סעי(?:ף|פים) ", c["before"][-60:]):
-            return ""
-        if "new" in c and re.search(rf"(?:^|\s|[\"”]){number}\s*\. ", c["new"]) and re.search(r"אחרי סעיף \S+(?: לחוק העיקרי| לפקודה)?,? (?:יבוא|ייבוא)", c["before"]):
-            return ""
-    mine = [c for c in every if c["section"] == number]
-    if not mine or any("whole" in c or "old" in c for c in mine):
-        return None
+    number = key.rstrip("+")
+    what = instructions(law, act)
     head, _, body = text.partition("\n")
-    for c in reversed(mine):
-        before, new = c["before"], c["new"].strip(" \"”")
-        if m := re.search(r"במקום (?:המיל(?:ה|ים) )?[\"”]([^\"”]{1,160})[\"”][^\"”]{0,12}$", before):
-            put = m[1]
-        elif re.search(r"(?:אחרי (?:המיל(?:ה|ים) )?[\"”][^\"”]{1,160}[\"”]|בסופ[והם]+|בסיפה|לפני [\"”][^\"”]{1,160}[\"”])[^\"”]{0,12}$", before):
-            put = ""
-        elif re.search(r"(?:אחרי|לפני) (?:סעיף קטן|פסקה|פסקת משנה|ההגדרה|פרט)[^:]{0,60}$", before):
-            put = ""
-        else:
-            return None
-        places = _find(new, body)
-        if len(places) != 1:
-            return None
-        p = places[0]
-        if put:
-            body = body[:p.start()] + put + body[p.end():]
-        else:
-            a, z = p.start(), p.end()
-            start_of_line = body.rfind("\n", 0, a) + 1
-            if not re.search(r"\w", body[start_of_line:a]):  # whole lines
-                z = body.find("\n", z)
-                z = len(body) if z < 0 else z + 1
-                a = start_of_line
-            body = body[:a] + body[z:]
-    cite = law.acts[act]
-    return _without(head, law, act) + "\n" + body if cite else None
+    if "להחלפת המונח מעביד" in law.acts[act].name:
+        before = employer(body)
+        return None if before is None else _without(head, law, act) + "\n" + before
+    came = added(what, law.id, number)
+    if came is None:
+        return None
+    if came:  # a section that was amended before had been there
+        by_citation = acts(law.id, law.pages[-1][1])[0] | acts(law.id, law.pages[0][1])[0]
+        names = cites(head)
+        return "" if names and named(f"@ (תיקון: {names[0]})", by_citation) == {act} else None
+    before = undo(what, law.id, number, body)
+    return None if before is None else _without(head, law, act) + "\n" + before
 
 
 def _without(head: str, law: Law, act: str) -> str:
     """The heading as it was: without the citation of the amendment that is taken back."""
-    by_citation = acts(law.id, law.pages[0][1])[0]
-    names = [c for _, c in cited(head)]
+    by_citation = acts(law.id, law.pages[-1][1])[0] | acts(law.id, law.pages[0][1])[0]
+    names = cites(head)
     left = [c for c in names if named(f"@ (תיקון: {c})", by_citation) != {act}]
     return re.sub(r"\s*\((?:תיקון|תיקונים): .*", "", head) + (f" (תיקון: {', '.join(left)})" if left else "")
 

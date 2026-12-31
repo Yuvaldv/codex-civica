@@ -41,7 +41,13 @@ def unmarked(text: str | None) -> list[str] | None:
 def days_in(mark: str) -> list[str]:
     text = re.sub(r"<s>.*?</s>", "", mark)
     text = re.sub(rf"(\d{{1,2}}) ב?({'|'.join(_MONTHS)}) (\d{{4}})", lambda m: f"{m[1]}.{_MONTHS.index(m[2]) + 1}.{m[3]}", text)
-    return [f"{int(y):04}-{int(m):02}-{int(d):02}" for d, m, y in _DAY.findall(text)]
+    out = []
+    for d, m, y in _DAY.findall(text):
+        try:
+            out.append(dt.date(int(y), int(m), int(d)).isoformat())
+        except ValueError:  # a slip of the pen, 31.4
+            pass
+    return out
 
 
 def next_day(day: str) -> str:

@@ -89,6 +89,9 @@
     "seeThen": "Fassung vom {day} zeigen",
     "gone": "Dieser Paragraf steht nicht mehr im Gesetz.",
     "new": "Nach dem gewählten Datum eingefügt",
-    "check": "Frühere Fassungen wurden aus älteren Versionen der Quelle und den verkündeten Änderungen zusammengestellt. Maßgeblich sind die amtlichen Veröffentlichungen."
+    "check": "Frühere Fassungen wurden aus älteren Versionen der Quelle und den verkündeten Änderungen zusammengestellt. Maßgeblich sind die amtlichen Veröffentlichungen.",
+    "unborn": "Dieses Gesetz wurde am {day} verkündet und bestand am gewählten Tag noch nicht. Gezeigt wird die heutige Fassung.",
+    "unknown": "Die am gewählten Tag geltende Fassung ist uns nicht bekannt. Gezeigt wird die Fassung vom {day}.",
+    "unknowns": "Bei {n} davon ist uns die damalige Fassung nicht bekannt; sie sind gekennzeichnet."
   }
 }

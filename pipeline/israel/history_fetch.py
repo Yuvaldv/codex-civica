@@ -6,6 +6,7 @@ and the page that readers see, on which some laws were written before 2014; the 
   python pipeline/israel/history_fetch.py [law ...]      no law: all that were amended"""
 from __future__ import annotations
 
+import http.client
 import json
 import lzma
 import re
@@ -41,10 +42,11 @@ def years(raw: dict) -> list[int]:
     return [y for y in out if y >= 5766]
 
 
-def _export(title: str, offset: str, until: str | None) -> bytes:
-    """Up to 1000 versions after the day `offset`; stops reading once a version is later than `until`."""
-    form = urllib.parse.urlencode({"pages": title, "offset": offset, "limit": 1000, "dir": "asc", "action": "submit"}).encode()
+def _export(title: str, offset: str, until: str | None) -> tuple[bytes, bool]:
+    """Up to 1000 versions, and whether there may be more, after the day `offset`; stops reading once a version is later than `until`."""
+    limit = 1000
     for attempt in range(1, 12):
+        form = urllib.parse.urlencode({"pages": title, "offset": offset, "limit": limit, "dir": "asc", "action": "submit"}).encode()
         try:
             with urllib.request.urlopen(urllib.request.Request(URL, data=form, headers={"User-Agent": USER_AGENT}), timeout=90) as r:
                 out = bytearray()
@@ -52,11 +54,14 @@ def _export(title: str, offset: str, until: str | None) -> bytes:
                     out += chunk
                     if until and any(t.decode() > until for t in _STAMP.findall(chunk)):
                         break
-                return bytes(out)
+                return bytes(out), len(_STAMP.findall(out)) >= limit
         except urllib.error.HTTPError as e:
             if e.code not in (429, 500, 502, 503, 504):
                 raise
             wait = max(int(e.headers.get("Retry-After") or 0), min(5 * attempt, 40))
+        except http.client.HTTPException:  # the answer was cut in the middle: a smaller one
+            limit = max(limit // 3, 10)
+            wait = 5 * attempt
         except (urllib.error.URLError, TimeoutError, ConnectionError):
             wait = 5 * attempt
         time.sleep(wait)
@@ -67,12 +72,12 @@ def keep(title: str, path: Path, until: str | None = None) -> str | None:
     """Writes all versions, and returns the day of the first."""
     parts, offset, first = [], "1", None
     while True:
-        text = _export(title, offset, until)
+        text, more = _export(title, offset, until)
         time.sleep(PAUSE)
         stamps = [t.decode() for t in _STAMP.findall(text)]
         parts.append(text)
         first = first or (stamps[0] if stamps else None)
-        if len(stamps) < 1000 or until and stamps[-1] > until:
+        if not more or until and stamps[-1] > until:
             break
         offset = stamps[-1]
     partial = path.with_suffix(".partial")
@@ -97,8 +102,8 @@ def main() -> None:
             if not first or any(y <= 3761 + int(first[:4]) for y in since) and first > FLOOR:
                 keep(title, PAGES / f"{law}.reader.xml.xz", "2015")
             (PAGES / f"{law}.done").write_text(first or "")
-        except RuntimeError as e:
-            print(e, flush=True)
+        except (RuntimeError, OSError) as e:
+            print(law, e, flush=True)
         if n % 10 == 0:
             print(n, law, first, flush=True)
 

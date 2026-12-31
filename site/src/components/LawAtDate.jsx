@@ -35,7 +35,7 @@ export default function LawAtDate() {
   const place = placeOf(pathname);
   const id = pathname.replace(/\/$/, '').split('/').pop();
   if (!day || !place || !/\d/.test(id)) return null;
-  const known = place.name === 'laws' && histories[place.country.key]?.includes(id);
+  const known = place.name === 'laws' && histories[place.country.key] && !histories[place.country.key].without.includes(id);
   return known ? <Old key={`${id} ${day}`} day={day} file={`/history/${place.country.key}/${id}.json`} /> : <None day={day} />;
 }
 
@@ -64,7 +64,9 @@ function Old({day, file}) {
   const [failed, setFailed] = useState(false);
   const [open, setOpen] = useState(false);
   const written = dayIn(day, lang);
-  const changed = useMemo(() => (data ? differences(data, day) : []), [data, day]);
+  const unborn = data && day < data.since;
+  const changed = useMemo(() => (data && !unborn ? differences(data, day) : []), [data, day, unborn]);
+  const unknown = changed.filter(one => one.then?.unknown).length;
 
   useEffect(() => { // an address that can be sent to someone; the canonical address stays without the day
     if (new URLSearchParams(location.search).get('date') !== day) history.replace({...location, search: `?date=${day}`});
@@ -82,12 +84,15 @@ function Old({day, file}) {
         else setFailed(true);
         return;
       }
-      undo = show(found, headings, day, {bar: then => {
+      if (day >= found.since) undo = show(found, headings, day, {bar: (then, shown) => {
         const line = document.createElement('p');
         line.className = 'law-old-bar';
         const from = then.from > found.since ? dayIn(then.from, lang) : null;
         const until = dayIn(dayBefore(then.to), lang);
-        line.append(from ? say(words.between, {from, day: until}) : say(words.until, {day: until}));
+        if (then.unknown) {
+          line.append(say(words.unknown, {day: dayIn(shown.from, lang)}));
+          if (shown.now) return line;
+        } else line.append(from ? say(words.between, {from, day: until}) : say(words.until, {day: until}));
         if (then.note) line.append(`. ${then.note}`);
         const swap = document.createElement('button');
         Object.assign(swap, {type: 'button', textContent: words.seeNow});
@@ -113,10 +118,10 @@ function Old({day, file}) {
     };
   }, [day, file, lang]);
 
-  if (failed || !data) {
+  if (failed || !data || unborn) {
     return (
       <Bar plain>
-        <span>{say(failed ? words.failed : words.loading, {day: written})}</span>
+        <span>{unborn ? say(words.unborn, {day: dayIn(data.since, lang)}) : say(failed ? words.failed : words.loading, {day: written})}</span>
         <button type="button" onClick={() => choose(null)}>{words.back}</button>
       </Bar>
     );
@@ -133,6 +138,7 @@ function Old({day, file}) {
         <span>
           <strong>{say(words.title, {day: written})}</strong>{' '}
           {changed.length === 0 ? words.same : changed.length === 1 ? words.one : say(words.count, {n: changed.length})}
+          {unknown > 0 && ` ${say(words.unknowns, {n: unknown})}`}
         </span>
         <span className={styles.actions}>
           {changed.length > 0 && <button type="button" aria-expanded={open} onClick={() => setOpen(!open)}>{open ? words.close : words.since}</button>}
@@ -149,7 +155,7 @@ function Old({day, file}) {
                   ? <button type="button" onClick={() => goTo(one)}>{one.unit.title}</button>
                   : <strong>{one.unit.title}</strong>}
                 {!one.then && <em> {words.new}</em>}
-                <ul>{one.since.map(v => <li key={v.from}>{dayIn(v.from, lang)}: <By by={v.by} />{v.note && ` (${v.note})`}</li>)}</ul>
+                <ul>{one.since.map(v => <li key={v.from}>{dayIn(v.from, lang)}{v.by && ': '}{v.by && <By by={v.by} />}{v.note && ` (${v.note})`}</li>)}</ul>
               </li>
             ))}
           </ul>
