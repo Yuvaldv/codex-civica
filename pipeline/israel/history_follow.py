@@ -363,7 +363,7 @@ class Law:
                 return
         if late:
             order = sorted({d for d, _ in late.values()})
-            who = tuple(sorted(late, key=lambda c: late[c][0]))
+            who = tuple(sorted(late, key=lambda c: (late[c][0], len(c), c)))
             note = "unclear" if any(n for _, n in late.values()) else ""
             if came and any(days_in(m) for m in came):  # the page says itself what holds from when
                 order = [max(min(self.acts[c].published for c in late), min(order))]
@@ -507,6 +507,19 @@ def _key(name: str) -> str:
     return key_of(re.split(r",? ?ה?תש", name)[0])
 
 
+def excepted(text: str) -> tuple[set[str], set[str]]:
+    """The sections that a start clause leaves out, of the law and of the amending act: "סעיף 3(א1) לחוק העיקרי, כנוסחו בסעיף 2 לחוק זה,
+    וסעיף 4(א) לחוק העיקרי" → ({"3", "4"}, {}); "סעיפים 5 ו–8" → ({}, {"5", "8"})."""
+    from israel.history_effect import sections_of
+    text = re.split(r",? (?:ביום|במועד|בתום|מיום|\d+ (?:ימים|חודשים)|(?:שלושים|שישים|תשעים) ימים|חודש(?:יים)? מ|שנה מ)", re.sub(r",? ?ו?(?:למעט )?האמור בסעי\S+ קט\S+ \S+", "", text))[0]
+    out: tuple[set[str], set[str]] = (set(), set())
+    for part in re.split(r"(?<![א-ת])(?:ו|שב)?(?=סעי(?:ף|פים) (?!קט))", text)[1:]:
+        numbers = re.split(r",? ?(?:כנוסח|כתיקונ|כאמור)| ל(?:ה?חוק|ה?פקוד|תיקון)", part)[0]
+        main = re.search(r"כנוסח|כתיקונ| ל(?:ה?חוק(?! זה)|ה?פקוד(?!ה זו))", part)
+        out[0 if main else 1].update(sections_of(re.sub(r"^סעי\S+ ", "", numbers)))
+    return out
+
+
 def concerns(clause: str, key: str, law: Law, act: str) -> bool:
     """Whether a clause about the start of effect, whose day can't be told, may be about this section."""
     if "תיקון הטעו" in clause:
@@ -526,6 +539,10 @@ def concerns(clause: str, key: str, law: Law, act: str) -> bool:
         return False
     if whole and "למעט" in subject and law.acts[act].day != law.acts[act].published:
         left = subject.split("למעט", 1)[1]  # the day of the rest is known; the doubt is about these
+        of_law, of_act = excepted(clause[said.start(1):].split("למעט", 1)[1])
+        if of_law and not re.search("פרק|סימן|חלק|תוספת", left):
+            own = {i.own for i in instructions(law, act) if i.law == law.id and number in i.sections and i.own}
+            return number in of_law or bool(of_act and (not own or own & of_act))
         numbers = sections_of(left)
         if numbers and not re.search("פרק|סימן|חלק|קט[ןנ]|תוספת", left):
             if re.search("לחוק|לפקוד", left):
