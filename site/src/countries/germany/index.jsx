@@ -76,6 +76,11 @@ function Top({children}) {
           <p>Gesetze im Internet enthält hier nur die Überschrift. Der Text stammt aus {mark('wordingName')} ({mark('wordingFrom')}). Spätere Änderungen sind nicht eingearbeitet.</p>
         </Notice>
       </If>
+      <If name="wordingAsOf">
+        <Notice title="Der Text stammt aus einer anderen amtlichen Quelle">
+          <p>Gesetze im Internet enthält hier nur die Überschrift. Der Text stammt aus {mark('wordingName')}. Stand laut Quelle: {mark('wordingAsOf')}.</p>
+        </Notice>
+      </If>
       <Recognised />
       <If name="notShown">
         <Notice title="Nicht alles ist darstellbar">

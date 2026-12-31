@@ -71,6 +71,7 @@ function values(data) {
     notShown: data.missing_text ? null : data.not_shown ?? null,
     // The gazette whose wording fills a text of which the source has only the heading.
     wordingFrom: data.wording_from ?? null,
+    wordingAsOf: data.wording_as_of ?? null,
     wordingName: data.wording_source_name ?? null,
     ...recognised(data),
     originalUrl: data.wording_source_url ?? data.source_url,
