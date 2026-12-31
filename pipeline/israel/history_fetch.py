@@ -1,28 +1,107 @@
-"""Keeps old versions of the source page of a law: data/raw/israel/history/<revision>.txt (not committed)."""
+"""Keeps every version of the source pages of the laws amended since 2006: data/raw/israel/history/pages/<law>.xml.xz (not committed).
+
+The source hands out the whole history of a page in one answer (Special:Export). A law has two pages: the source text ("מקור:"),
+and the page that readers see, on which some laws were written before 2014; the second goes to <law>.reader.xml.xz, until 2014.
+
+  python pipeline/israel/history_fetch.py [law ...]      no law: all that were amended"""
+from __future__ import annotations
+
+import json
+import lzma
+import re
 import sys
 import time
+import urllib.error
+import urllib.parse
+import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from israel import convert  # noqa: E402
+from israel import openlaw_parser as openlaw  # noqa: E402
 from israel.history import RAW  # noqa: E402
-from israel.wikisource import _query  # noqa: E402
+from israel.knesset import hebrew_year  # noqa: E402
+from israel.web import USER_AGENT  # noqa: E402
+from israel.wikisource import SOURCE_NS  # noqa: E402
+
+PAGES = RAW / "pages"
+FLOOR = "2006-07-20"  # the first day that the site shows
+URL = "https://he.wikisource.org/w/index.php?title=Special:Export"
+PAUSE = 3
+_FILTERS = [{"id": lzma.FILTER_LZMA2, "preset": 1, "dict_size": 1 << 26}]
+_STAMP = re.compile(rb"<timestamp>([^<]+)</timestamp>")
 
 
-def fetch(ids: list[str], at_once: int = 8) -> None:
-    RAW.mkdir(parents=True, exist_ok=True)
-    ids = [i for i in ids if not (RAW / f"{i}.txt").exists()]
-    for n in range(0, len(ids), at_once):
-        time.sleep(bool(n))
-        more: dict = {}
-        while True:
-            data = _query(prop="revisions", revids="|".join(ids[n:n + at_once]), rvprop="ids|content", rvslots="main", **more)
-            for page in data["query"]["pages"]:
-                for r in page.get("revisions", []):
-                    (RAW / f"{r['revid']}.txt").write_text(r["slots"]["main"]["content"], encoding="utf-8")
-            if "continue" not in data:
-                break
-            more = data["continue"]
+def years(raw: dict) -> list[int]:
+    """The Hebrew years of its amendments that may be after the first day."""
+    out, last = [], 0
+    for a in openlaw.parse_history(openlaw.split_page(raw["page"]["content"]).history):
+        last = hebrew_year(a.citation) or last
+        out.append(last)
+    return [y for y in out if y >= 5766]
+
+
+def _export(title: str, offset: str, until: str | None) -> bytes:
+    """Up to 1000 versions after the day `offset`; stops reading once a version is later than `until`."""
+    form = urllib.parse.urlencode({"pages": title, "offset": offset, "limit": 1000, "dir": "asc", "action": "submit"}).encode()
+    for attempt in range(1, 12):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(URL, data=form, headers={"User-Agent": USER_AGENT}), timeout=90) as r:
+                out = bytearray()
+                while chunk := r.read(1 << 20):
+                    out += chunk
+                    if until and any(t.decode() > until for t in _STAMP.findall(chunk)):
+                        break
+                return bytes(out)
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503, 504):
+                raise
+            wait = max(int(e.headers.get("Retry-After") or 0), min(5 * attempt, 40))
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            wait = 5 * attempt
+        time.sleep(wait)
+    raise RuntimeError(f"no answer for {title}")
+
+
+def keep(title: str, path: Path, until: str | None = None) -> str | None:
+    """Writes all versions, and returns the day of the first."""
+    parts, offset, first = [], "1", None
+    while True:
+        text = _export(title, offset, until)
+        time.sleep(PAUSE)
+        stamps = [t.decode() for t in _STAMP.findall(text)]
+        parts.append(text)
+        first = first or (stamps[0] if stamps else None)
+        if len(stamps) < 1000 or until and stamps[-1] > until:
+            break
+        offset = stamps[-1]
+    partial = path.with_suffix(".partial")
+    partial.write_bytes(lzma.compress(b"\n".join(parts), filters=_FILTERS))
+    partial.replace(path)
+    return first
+
+
+def main() -> None:
+    PAGES.mkdir(parents=True, exist_ok=True)
+    laws = sys.argv[1:] or [p.stem for p in sorted(convert.CACHE_DIR.glob("[0-9]*.json"))]
+    todo = []
+    for law in laws:
+        raw = json.loads((convert.CACHE_DIR / f"{law}.json").read_text(encoding="utf-8"))
+        since = years(raw)
+        if (since or any(r["date"] >= FLOOR for r in raw.get("register") or [])) and not (PAGES / f"{law}.done").exists():
+            todo.append((law, raw["page"]["title"], since))
+    print(len(todo), "laws", flush=True)
+    for n, (law, title, since) in enumerate(todo, 1):
+        try:
+            first = keep(SOURCE_NS + title, PAGES / f"{law}.xml.xz")
+            if not first or any(y <= 3761 + int(first[:4]) for y in since) and first > FLOOR:
+                keep(title, PAGES / f"{law}.reader.xml.xz", "2015")
+            (PAGES / f"{law}.done").write_text(first or "")
+        except RuntimeError as e:
+            print(e, flush=True)
+        if n % 10 == 0:
+            print(n, law, first, flush=True)
 
 
 if __name__ == "__main__":
-    fetch(sys.argv[1:] or sys.stdin.read().split())
+    main()
