@@ -30,6 +30,7 @@ from israel.knesset import hebrew_year  # noqa: E402
 DATA = Path(__file__).resolve().parents[2] / "data" / "history"
 FLOOR = "2006-07-20"
 REG = KIND == "regulations"
+NOTICES = "[הודעות]"
 CACHE = RAW.parent / "regulations" if REG else convert.CACHE_DIR
 KEPT = RAW / "regulations" if REG else RAW  # the versions of the source, and the days of effect
 _REVISION = re.compile(r"<revision>\s*<id>(\d+)</id>.*?<timestamp>([^<]+)</timestamp>.*?<text[^>]*?(?:/>|>(.*?)</text>)", re.S)
@@ -98,6 +99,8 @@ def _cites(head: str) -> list[str]:
             c = re.sub("[״”“]", '"', c.strip()).replace("–", "-")
             if re.search(r'תש[א-ת"]*', c):
                 out.append(c)
+            elif REG and re.search("הודע", c):  # "[הודעות]": changed by every notice of new sums
+                out.append(NOTICES)
     return out
 
 
@@ -117,6 +120,9 @@ def alike(a: str, b: str) -> bool:
 
 def plain_year(text: str) -> str:
     return re.sub(r"[\"״”“׳']|^ה(?=תש)", "", text)
+
+
+NOTICE_KEYS: set[str] = set()  # of the regulation in hand: the amendments that are notices
 
 
 @cache
@@ -147,6 +153,10 @@ def acts(law: str, content: str) -> tuple[dict[str, str], dict[str, Act]]:
             key = f"{'ק״ת ' if gazette else ''}{number}/{pages[0] if a.title or a.url else page}"
             if key not in out:
                 day = record.get("published") or (published(number, int(page), _book()) if number and not gazette and not REG else None)
+                if n and re.match("הודע", a.title or ""):
+                    NOTICE_KEYS.add(key)
+                else:
+                    NOTICE_KEYS.discard(key)
                 out[key] = Act(key, a.title or "", f"{series.replace(chr(34), '״') if REG else 'ק״ת' if gazette else 'ס״ח'} {year[:-1]}\"{year[-1]}, {page}", url, day,
                                (mine or {}).get("day") or day, (mine or {}).get("sections", {}), (mine or {}).get("unclear", []) if mine else ["?"] if number >= 5766 else [], (mine or {}).get("maybe", []))
             if n == 0 and len(entries) > 1:
@@ -163,6 +173,9 @@ def named(part: str | None, by_citation: dict[str, str]) -> set[str]:
     """The amendments that the heading of a section names."""
     out = set()
     for c in cites(part or ""):
+        if c == NOTICES:
+            out |= {k for k in by_citation.values() if k in NOTICE_KEYS}
+            continue
         c = re.sub(r"^(?:ק\"ת|ת\"ט)\s*", lambda m: "קת " if m[0].startswith("ק") else "ת\"ט ", c)
         c = ("קת " if c.startswith("קת ") else "") + plain_year(c.removeprefix("קת "))
         out.add(by_citation.get(c, "? " + c))
@@ -185,6 +198,7 @@ def versions(law: str, until: str) -> list[tuple[str, str]]:
 class Law:
     def __init__(self, law: str) -> None:
         self.id = law
+        NOTICE_KEYS.clear()
         self.raw = json.loads((CACHE / f"{law}.json").read_text(encoding="utf-8"))
         self.report: list[tuple[str, str, str]] = []  # (what, section, words)
         self.acts: dict[str, Act] = {}
@@ -195,6 +209,7 @@ class Law:
             raise ValueError("no versions")
         self.pages.append((self.pages[-1][0], self.raw["page"]["content"]))
         self.first = self.pages[0][0]
+        self.oldest = units(body_of(self.pages[0][1]))
         self._follow()
         for key in self.lines:
             self._before(key)
@@ -412,10 +427,11 @@ class Law:
         """The wordings between 2006 and the first version of the page, back from the amendments that this one named."""
         line = self.lines[key]
         text = line[0].text
-        if text is None or "#" in key or key[0] == "@":
+        # The heading of a schedule names the amendments of what stands under it; that of a chapter only those of its title.
+        if text is None or "#" in key and not re.fullmatch(r"t\w+:#\+*", key) or key[0] == "@" and not REG:
             return
         first = self.pages[0][1]
-        names = {self.meant(c, key) for c in named(units(body_of(first)).get(key), acts(self.id, first)[0])}
+        names = {self.meant(c, key) for c in named(self.oldest.get(key), acts(self.id, first)[0])}
         steps = []
         for c in names:
             day, note = self.day(c, key)

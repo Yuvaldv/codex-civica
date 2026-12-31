@@ -74,3 +74,32 @@ today's wording under a line that says so.
 - `data/history/effect-hand.json` holds days read by a person; they go before the rules.
 - In the planning law, the 2008 law on the Gush Katif evacuees is in the list but isn't counted in the sections' citations:
   see "citations" in data/history/2000613.json.
+- An amendment made in the same year as the law itself is counted by the sections from 1: the law isn't counted ("תשפ\"ו" is the first
+  amendment). The list of amendments does begin with the law.
+
+## Regulations
+
+The same programs, with the word `regulations` first:
+
+```
+python pipeline/israel/history_fetch.py regulations          # all versions of the source pages (hours)
+python pipeline/israel/history_booklets.py                   # the booklets of the Ministry of Justice (hours)
+python pipeline/israel/history_gazette.py                    # days of publication and of effect
+python pipeline/israel/history_pages.py regulations          # those that were amended since 2006
+python pipeline/israel/history_pages.py regulations unchanged
+```
+
+The first two carry on from where they stopped. The files stand beside those of the laws, in `site/static/history/israel`: the ids differ.
+
+What isn't as with the laws:
+
+- **The day of publication** is the Hebrew date on the first page of the booklet, turned into the common one.
+- **A booklet holds several acts.** `act_for()` finds the one that amends the regulation: by its title, by its opening words, or as the only
+  one that names it. If none can be told, the day of publication is used with the note that the day wasn't checked.
+- **The terms.** `as_law()` rewrites the act outside quotation marks ("תקנה 5 לתקנות העיקריות" → "סעיף 5 לחוק העיקרי"), so that the readers
+  made for laws can read it. Quoted text is never touched.
+- **Notices of new sums** ("הודעה") have no clause about the start. Their day stands in the opening words ("מיום ... (1 בינואר 2010)"), and
+  often is before the publication. A heading that says "(תיקון: [הודעות])" is changed by every notice.
+- **The day a regulation was made** isn't in the register for hundreds of the new ones; it is read from their own booklet.
+- A regulation whose page begins without a heading gets no history.
+

@@ -19,7 +19,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from israel import openlaw_parser as openlaw  # noqa: E402
 from israel.history import RAW  # noqa: E402
 from israel.history_booklets import path_of  # noqa: E402
-from israel.history_effect import DATE, MONTHS, SETS, read  # noqa: E402
+from israel.history_effect import DATE, MONTHS, SETS, plus, read  # noqa: E402
 from israel.history_undo import key_of  # noqa: E402
 from israel.knesset import _GEMATRIA, hebrew_year  # noqa: E402
 
@@ -67,14 +67,37 @@ def blocks_of(url: str) -> tuple:
     return tuple(json.loads(p.read_text(encoding="utf-8"))) if p.exists() else ()
 
 
+SLIPS: dict[str, str] = {}  # booklets that carry the year before, as those around them prove: {url: the day}
+
+
+def slips(urls: list[str]) -> dict[str, str]:
+    """A booklet of the regulations is later than the one with the number before it. One that is a year too early for its number,
+    and would be in its place a year later, was printed with the wrong year."""
+    known = sorted((int(n), d, u) for u in urls if blocks_of(u) and "ילקוט" not in blocks_of(u)[0]["text"] and "מכס" not in blocks_of(u)[0]["text"]
+                   for d, n in [front(u)] if d and n)
+    out = {}
+    for i in range(3, len(known) - 3):
+        n, day, url = known[i]
+        around = sorted(d for _, d, _ in known[i - 3:i] + known[i + 1:i + 4])
+        if known[i + 3][0] - known[i - 3][0] < 120 and day < plus(around[0], -200, "ימים"):
+            top = re.search(_HEBREW, re.sub(r"\s+", " ", " ".join(b["text"] for b in blocks_of(url)[:6])))
+            later = gregorian(sum(_GEMATRIA.get(c, 0) for c in top[1]), top[2], (hebrew_year(top[3]) or 0) + 1) if top else ""
+            if around[1] <= later <= around[-2]:
+                out[url] = later
+    return out
+
+
 @cache
 def front(url: str) -> tuple[str | None, str | None]:
     """(the day of publication, the number of the booklet), as its first page says."""
-    top = " ".join(b["text"] for b in blocks_of(url)[:6] if b["page"] == 1)
-    m = re.search(_HEBREW + r"\D{0,40}?(\d{4,5})?(?!\d)", top)
-    if not m:
+    top = re.sub(r"\s+", " ", re.sub(r"</?sup>", " ", " ".join(b["text"] for b in blocks_of(url)[:6] if b["page"] == 1)))
+    top = re.sub(r"תעש(?=[\"״])", "תשע", top)  # a slip that some booklets have
+    m = re.search(_HEBREW, top)
+    if not m:  # a scan: "ילקוט הפרסומים 5486 30 בינואר 2006"
+        if (d := DATE.search(top[:200])) and (n := re.search(r"(?<!\d)(\d{4,5})(?!\d)", top)):
+            return f"{int(d[3]):04}-{MONTHS[d[2]]:02}-{int(d[1]):02}", n[1]
         return None, None
-    number = m[4] or next(iter(re.findall(r"(?<![\d-])(\d{4,5})(?!\d)", top[:m.start()][-60:])), None)
+    number = next(iter(re.findall(r"(?<![\d-])(\d{4,5})(?!\d)", top[m.end():m.end() + 30]) + re.findall(r"(?<![\d-])(\d{4,5})(?!\d)", top[:m.start()][-60:])), None)
     try:
         day = gregorian(sum(_GEMATRIA.get(c, 0) for c in m[1]), m[2], hebrew_year(m[3]) or 0)
     except (ValueError, IndexError):
@@ -243,7 +266,7 @@ def notice(act: list[dict], published: str) -> tuple[str | None, str]:
 
 def effect(url: str, name: str, title: str = "") -> dict:
     """{"day", "sections", "unclear", "maybe"} of one regulation in a booklet, in the form of history_effect.py."""
-    published, _ = front(url)
+    published = SLIPS.get(url) or front(url)[0]
     if not published:
         return {}
     if re.match(r"ת\"ט|תיקון טעו", title):  # a slip of the printer, mended: it moves no day
@@ -290,12 +313,14 @@ def _one(at: tuple[str, dict[str, tuple[str, str]]]) -> tuple[str, dict | None]:
     if not blocks_of(url):
         return url, None
     day, number = front(url)
-    return url, {"published": day, "number": number, "at": [], "laws": {i: effect(url, *n) or None for i, n in names.items()}}
+    return url, {"published": SLIPS.get(url) or day, "number": number, "at": [], "laws": {i: effect(url, *n) or None for i, n in names.items()}}
 
 
 def main() -> None:
     from concurrent.futures import ProcessPoolExecutor
     out, count = {}, Counter()
+    SLIPS.update(slips(list(uses())))
+    print("the year on the front page was wrong:", {front(u): d for u, d in SLIPS.items()})
     with ProcessPoolExecutor(4) as pool:
         for url, record in pool.map(_one, uses().items(), chunksize=20):
             if not record:

@@ -54,10 +54,15 @@ def next_day(day: str) -> str:
     return (dt.date.fromisoformat(day) + dt.timedelta(1)).isoformat()
 
 
+def opcodes(x: list[str], y: list[str]) -> list[tuple]:
+    """What differs. A table of many thousand words is compared without its commonest words, or it would take minutes."""
+    return difflib.SequenceMatcher(None, x, y, autojunk=min(len(x), len(y)) > 8000).get_opcodes()
+
+
 def hunks(a: str | None, b: str | None) -> list[tuple[str, str]]:
     x, y = words(a or ""), words(b or "")
     return [(" ".join(x[i:j]), " ".join(y[m:n]))
-            for t, i, j, m, n in difflib.SequenceMatcher(None, x, y, autojunk=False).get_opcodes() if t != "equal"]
+            for t, i, j, m, n in opcodes(x, y) if t != "equal"]
 
 
 def followed(law: str, known: dict) -> dict[str, list[list]]:
@@ -84,7 +89,7 @@ def followed(law: str, known: dict) -> dict[str, list[list]]:
 def _patches(a: str, b: str) -> list[tuple[list[str], list[str], list[str], list[str]]]:
     """The changes from a to b below the heading, each with the words around it: (before, old, new, after)."""
     x, y = (re.findall(r"\S+|\n", t.partition("\n")[2]) for t in (a, b))
-    ops = [o for o in difflib.SequenceMatcher(None, x, y, autojunk=False).get_opcodes() if o[0] != "equal"]
+    ops = [o for o in opcodes(x, y) if o[0] != "equal"]
     return [(x[max(0, i - 6):i], x[i:j], y[m:n], x[j:j + 6]) for _, i, j, m, n in ops
             if words(" ".join(x[i:j])) != words(" ".join(y[m:n]))]
 

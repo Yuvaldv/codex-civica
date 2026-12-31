@@ -108,7 +108,7 @@ def build(law_id: str) -> dict:
     live = (PAGES / f"{law_id}.md").read_text(encoding="utf-8")
     if not headed or not today or today[0] != headed[0]:
         raise ValueError("the page doesn't begin with a heading")
-    first = live.index(now[headed[0]])
+    first = live.index(now[headed[0]].split("\n", 1)[0])
     if re.findall(r"^#{2,6} ", live[:first], re.M):
         raise ValueError("a heading before the text")
     if sum(len(re.findall(r"^#{2,6} ", now[k], re.M)) for k in today) != len(headed):

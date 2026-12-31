@@ -166,6 +166,9 @@ def rounds(law: str, raw: dict, history: dict, same: dict | None = None, older: 
     missing = [k for k, md in now.items() if md not in live]
     if older is not None:  # a form that never changed isn't shown again: it may differ in its layout
         missing = [k for k in missing if len(history.get(k, [])) > 1 or now[k].startswith("#")]
+    if REG and missing:  # a regulation that came to the site later is linked now, and on the page isn't
+        bare = lambda t: re.sub(r"\[((?:\\.|[^\]\\])*)\]\([^)]*\)", r"\1", t)  # noqa: E731
+        missing = [k for k in missing if bare(now[k]) not in bare(live)]
     if missing:
         raise SystemExit(f"not as on the page: {missing[:9]}")
     if older is not None:

@@ -39,6 +39,7 @@ class _Keys:
 
     def __init__(self) -> None:
         self.out: dict[str, str] = {}
+        self.times: dict[str, int] = {}
         self.schedule = self.chapter = ""
 
     def heading(self, line: str) -> str:
@@ -56,9 +57,8 @@ class _Keys:
         return f"{self.schedule}# {text}"
 
     def add(self, key: str, part: str) -> None:
-        while key in self.out:
-            key += "+"
-        self.out[key] = part
+        n = self.times[key] = self.times.get(key, 0) + 1
+        self.out[key + "+" * (n - 1)] = part
 
 
 def units(text: str) -> dict[str, str]:
