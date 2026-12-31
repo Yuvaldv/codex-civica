@@ -26,6 +26,7 @@ sys.path.insert(0, str(ROOT / "pipeline"))
 
 from common.law_markdown import render_body  # noqa: E402
 from common.law_model import Law, Node, Run, Source  # noqa: E402
+from germany import signs  # noqa: E402
 from germany import check  # noqa: E402
 
 RAW = ROOT / "data/raw/germany/elwis"
@@ -80,7 +81,7 @@ class Tree(HTMLParser):
                 pass
 
     def handle_data(self, data):
-        self.open[-1].children.append(data)
+        self.open[-1].children.append(signs(data))
 
 
 def content(page: str) -> Element:

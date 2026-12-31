@@ -22,9 +22,9 @@ generated_by: "pipeline/germany/convert.py"
 
 - geändert durch
   - Erste Verordnung zur Änderung der Nord-Ostsee-Kanal-Lotsverordnung vom 25. April 2008 (BAnz. Seite 1549),
-  - Artikel 74 § 7 der Verordnung zur Anpassung von Zuständigkeiten von Bundesbehörden an die Neuordnung der Wasser- und Schifffahrtsverwaltung des Bundes (WSV-Zuständigkeitsanpassungsverordnung) vom 02. Juni 2016 (BGBl. I Seite 1257)
+  - Artikel 74 § 7 der Verordnung zur Anpassung von Zuständigkeiten von Bundesbehörden an die Neuordnung der Wasser- und Schifffahrtsverwaltung des Bundes (WSV-Zuständigkeitsanpassungsverordnung) –vom 02. Juni 2016 (BGBl. I Seite 1257)
 
-- zuletzt geändert durch Artikel 1 der Zweiten Verordnung zur Änderung der NOK-Lotsverordnung vom 07. Mai 2024 (BGBl. I Nummer 155).
+- zuletzt geändert durch Artikel 1 der Zweiten Verordnung zur Änderung der NOK-Lotsverordnung –vom 07. Mai 2024 (BGBl. I Nummer 155).
 
 ## § 1 Begriffsbestimmungen <span id="abschnitt-1" />
 

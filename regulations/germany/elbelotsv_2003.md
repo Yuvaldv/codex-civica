@@ -24,7 +24,7 @@ generated_by: "pipeline/germany/convert.py"
   - Erste Verordnung zur Änderung der Elbe-Lotsverordnung vom 26. Juli 2006 (BAnz. Seite 5331),
   - Artikel 1 der Zweiten Verordnung zur Änderung der Elbe-Lotsverordnung vom 25. April 2008 (BAnz. Seite 1547),
   - Artikel 1 der Dritten Verordnung der Generaldirektion Wasserstraßen und Schifffahrt Außenstelle Nord zur Änderung der Elbe-Lotsverordnung vom 20. November 2013 (BAnz. AT 20. Dezember 2013 V3),
-  - Artikel 74 § 6 der Verordnung zur Anpassung von Zuständigkeiten von Bundesbehörden an die Neuordnung der Wasser- und Schifffahrtsverwaltung des Bundes (WSV-Zuständigkeitsanpassungsverordnung) vom 02. Juni 2016 (BGBl. I Seite 1257),
+  - Artikel 74 § 6 der Verordnung zur Anpassung von Zuständigkeiten von Bundesbehörden an die Neuordnung der Wasser- und Schifffahrtsverwaltung des Bundes (WSV-Zuständigkeitsanpassungsverordnung) –vom 02. Juni 2016 (BGBl. I Seite 1257),
 
 - zuletzt geändert durch Artikel 1 der Vierten Verordnung zur Änderung der Elbe-Lotsverordnung vom 13. August 2024 (BGBl. I Nummer 264).
 

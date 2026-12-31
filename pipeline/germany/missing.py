@@ -20,6 +20,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "pipeline"))
 
 from common.frontmatter import render_frontmatter  # noqa: E402
+from germany import signs  # noqa: E402
 from germany import archive, recent_treaties  # noqa: E402
 from germany.scan_treaties import cut_off, file_of  # noqa: E402
 from germany.treaties import FIRST_DIGITAL, entries, kind_of, subject  # noqa: E402
@@ -245,7 +246,7 @@ def why(x: dict, issue: list[dict], failed: list[str]) -> tuple[list[str], bool]
 
 def write_treaties(only_new: bool = False) -> int:
     """A page for each treaty of the gazette's index that has no text here; those that are not needed any more go."""
-    read = lambda path: json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}  # noqa: E731
+    read = lambda path: json.loads(signs(path.read_text(encoding="utf-8"))) if path.exists() else {}  # noqa: E731
     failed = read(RAW / "bgbl2/failed.json") | read(RAW / "bgbl2/scans-failed.json")
     recent_failed = read(RAW / "bgbl/failed.json")
     day = lambda path: datetime.date.fromtimestamp(path.stat().st_mtime).isoformat()  # noqa: E731

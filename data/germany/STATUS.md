@@ -33,6 +33,8 @@
 
 ## Last checks (31 December 2026)
 Tests, full build and `check_site.py` passed: 532,159 links, none broken, every German page noindex. 245 pages were opened at 1280 and 375 pixels.
+The 17 texts added last were opened at both widths too. `site/scripts/quote-head.js` (shared) now leaves out noindex pages when it looks for pages
+that are too long for search engines: six German pages are, and would have stopped the build.
 
 ## Next steps
 1. The owner decides about publishing.

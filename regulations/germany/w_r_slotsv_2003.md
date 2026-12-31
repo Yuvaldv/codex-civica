@@ -23,7 +23,7 @@ generated_by: "pipeline/germany/convert.py"
 - geändert durch
   - Erste Verordnung zur Änderung der Wismar-Rostock-Stralsund-Lotsverordnung vom 26. Juli 2006 (BAnz. Seite 5331),
   - Artikel 1 der Zweiten Verordnung zur Änderung der Wismar-Rostock-Stralsund-Lotsverordnung vom 25. April 2008 (BAnz. Seite 1550),
-  - Artikel 74 § 8 der Verordnung zur Anpassung von Zuständigkeiten von Bundesbehörden an die Neuordnung der Wasser- und Schifffahrtsverwaltung des Bundes (WSV-Zuständigkeitsanpassungsverordnung) vom 02. Juni 2016 (BGBl. I Seite 1257),
+  - Artikel 74 § 8 der Verordnung zur Anpassung von Zuständigkeiten von Bundesbehörden an die Neuordnung der Wasser- und Schifffahrtsverwaltung des Bundes (WSV-Zuständigkeitsanpassungsverordnung) –vom 02. Juni 2016 (BGBl. I Seite 1257),
   - Artikel 1 der Dritten Verordnung zur Änderung der Wismar-Rostock-Stralsund-Lotsverordnung vom 15. Mai 2024 (BGBl. I Nummer 163),
 
 - zuletzt geändert durch Berichtigung der Zweiten Verordnung zur Änderung der Wismar-Rostock-Stralsund-Lotsverordnung vom 25. Juni 2024 (BGBl. I Nummer 218).

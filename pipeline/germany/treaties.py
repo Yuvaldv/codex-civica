@@ -31,6 +31,7 @@ sys.path.insert(0, str(ROOT / "pipeline"))
 from common.frontmatter import render_frontmatter  # noqa: E402
 from common.law_markdown import render_body  # noqa: E402
 from common.law_model import Law, Source  # noqa: E402
+from germany import signs  # noqa: E402
 from germany import archive, check  # noqa: E402
 from germany.fetch_treaties import RAW  # noqa: E402
 from germany.gazette_pdf import Line, Reader, wrap  # noqa: E402
@@ -98,7 +99,7 @@ def moved(issue: list[dict], path: Path) -> None:
 
 
 def entries() -> tuple[list[dict], dict[tuple[int, int], list[dict]]]:
-    items = json.loads((RAW / "index.json").read_text(encoding="utf-8"))
+    items = json.loads(signs((RAW / "index.json").read_text(encoding="utf-8")))
     issues: dict[tuple[int, int], list[dict]] = {}
     items = [x for x in items if x["id"] not in ("bgbl2-1990-35-1", "bgbl2-2002-29-0")]  # the index has them twice
     for x in items:

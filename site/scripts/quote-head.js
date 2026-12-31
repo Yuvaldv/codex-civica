@@ -27,7 +27,8 @@ if (require.main === module) {
   const LIMIT = 1_900_000;
   const heavy = fs.readdirSync(path.resolve(__dirname, '../build'), {recursive: true, withFileTypes: true})
     .filter(file => file.isFile() && file.name.endsWith('.html')).map(file => path.join(file.parentPath, file.name))
-    .filter(file => fs.statSync(file).size > LIMIT && !fs.existsSync(file.replace(/\.html$/, '-2.html'))); // scripts/text-pages.js
+    .filter(file => fs.statSync(file).size > LIMIT && !fs.existsSync(file.replace(/\.html$/, '-2.html'))) // scripts/text-pages.js
+    .filter(file => !/<meta\b[^>]*name="?robots"?[^>]*noindex/.test(fs.readFileSync(file, 'utf8').split('</head>')[0])); // no search engine reads it
   if (heavy.length) {
     console.error(`Over ${LIMIT} bytes, more than search engines read:\n${heavy.join('\n')}`);
     process.exit(1);
