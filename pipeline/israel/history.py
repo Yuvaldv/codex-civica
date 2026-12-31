@@ -63,6 +63,7 @@ class _Keys:
 def units(text: str) -> dict[str, str]:
     """Name of a part -> its text, for the marks used since 2014. A section goes by its number, "t3:" stands for a schedule."""
     keys = _Keys()
+    text = re.sub(rf"^(?=\d+[{HE}]*\d*\. [^\n]*\(תיקון: [^\n]*\)$)", "@ ", text, flags=re.M)  # a section that lost its mark
     for part in re.split(r"^(?=@|=)", text, flags=re.M)[1:]:
         first = part.split("\n", 1)[0]
         if part[0] == "=":
@@ -77,6 +78,7 @@ def units(text: str) -> dict[str, str]:
 def units_2006(text: str) -> dict[str, str]:
     """The same for the page as it was written in 2006: '''145. title'''."""
     keys = _Keys()
+    text = re.sub(rf"^(\d+[{HE}]+\. [^\n]*''')", r"'''\1", text, flags=re.M)
     for part in re.split(r"^(?='''\s*\d|=)", text, flags=re.M)[1:]:
         first = part.split("\n", 1)[0]
         m = re.match(rf"'''\s*(\d+[{HE}]*\d*)\s*\.", first)
