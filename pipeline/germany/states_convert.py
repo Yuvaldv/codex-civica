@@ -53,10 +53,10 @@ def saxon_kind(f: dict) -> str | None:
         words = re.sub(r"^(?:Bekanntmachung|Neufassung) der Neufassung ", "", words)
         if m := re.search(r"^verfassung|staatsvertrag|\bStV\b|abkommen|übereinkommen|vereinbarung|\bvertrag\b|gesetz|(?:ver)?ordnung", words, re.I):
             word = m[0].lower()
-            if re.match(r"(?:Bekanntmachung|Entscheidung)\b", title):
+            if re.match(r"(?:Bekanntmachung|Entscheidung|Beschluss)\b", title):
                 return "guideline"
             return "law" if word in ("gesetz", "verfassung") else "regulation" if word.endswith("ordnung") else "treaty"
-    return "guideline" if re.match(r"(?:Bekanntmachung|Entscheidung)\b", title) else None
+    return "guideline" if re.match(r"(?:Bekanntmachung|Entscheidung|Beschluss)\b", title) else None
 
 
 def read(job: tuple[str, str, str]) -> dict:
@@ -245,7 +245,7 @@ def front(page: dict) -> str:
     f, (state, source, program) = page["fields"], SOURCES[page["state"]]
     later = f.get("this_version_from") if (f.get("this_version_from") or "") > TODAY else None
     fields = {
-        "title": f["title"], "state": state, "kind": (re.match(r"Bekanntmachung\b|Entscheidung\b|(?=)", f["title"])[0] if page["kind"] == "guideline" else "") or KINDS[page["kind"]], "abbreviation": f.get("abbreviation"),
+        "title": f["title"], "state": state, "kind": (re.match(r"Bekanntmachung\b|Entscheidung\b|Beschluss\b|(?=)", f["title"])[0] if page["kind"] == "guideline" else "") or KINDS[page["kind"]], "abbreviation": f.get("abbreviation"),
         "publication_date": f.get("publication_date"), "text_from": later, "this_version_from": None if later else f.get("this_version_from"),
         "last_day": f.get("last_day"), "ending_kind": "expired" if f.get("last_day") else None,
         "status": f.get("status"), "classification": f.get("classification"), "text_version": "consolidated",

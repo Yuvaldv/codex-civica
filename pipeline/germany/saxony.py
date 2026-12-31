@@ -29,7 +29,7 @@ TAGS = "a abbr acronym address area big blink cite code figcaption figure ins kb
 WORDS = re.compile(rf"<(?=/?[A-Za-zÄÖÜäöü])(?!/?(?:{'|'.join(TAGS.split())})(?![\wäöüß.-]))")
 PICTURES = "/img/germany/sachsen"
 INLINE = {"abbr", "acronym", "small", "span", "strong", "b", "em", "i", "u"}
-GROUPS = {"blockquote", "header", "section", "div", "nav", "footer"}
+GROUPS = {"blockquote", "center", "header", "section", "div", "nav", "footer"}
 HEADS = {"h2", "h3", "h4", "h5", "h6"}
 MONTHS = "Januar Februar März April Mai Juni Juli August September Oktober November Dezember".split()
 
@@ -60,6 +60,8 @@ class Page:
         self.nodes: list[Node] = []
         self.pictures: list[str] = []
         self.numbers: list[str] = []  # of lists that a browser numbers: not in the words of the source
+        for y in article.xpath(".//tbody/small | .//thead/small | .//table/small"):  # around rows, for smaller print
+            y.drop_tag()
         self.tidy(article)
         self.walk(article, 0)
 
@@ -83,6 +85,8 @@ class Page:
                     out.append(Run("", "link", url=goal, runs=inner))
                 else:
                     out += inner
+            elif y.tag in ("s", "strike", "del"):
+                out.append(Run("", "struck", runs=self.inline(y, False)))
             elif y.tag in INLINE:
                 out += self.inline(y, False)
             elif y.tag == "img" and (name := self.picture(y.get("src") or "")):
@@ -143,7 +147,7 @@ class Page:
 
         for y in list(x):
             tail = y.tail
-            if y.tag in ("p", "dl", "ul", "ol", "table", "div", "dd", "blockquote", *HEADS):
+            if y.tag in ("p", "dl", "ul", "ol", "table", "div", "dd", "blockquote", *HEADS) or y.tag in INLINE and y.find(".//table") is not None:
                 close()
                 self.add(out, y)
                 line.text = tail
@@ -155,7 +159,7 @@ class Page:
     def add(self, out: list[Node], y) -> None:
         if y.tag == "p" or y.tag in HEADS:
             out += self.paragraph(y)
-        elif y.tag in ("div", "dd", "blockquote"):
+        elif y.tag in ("div", "dd", "blockquote") or y.tag in INLINE:
             out += self.blocks(y)
         elif y.tag == "table":
             out += self.table(y)
@@ -246,23 +250,22 @@ class Page:
 
     def table(self, x) -> list[Node]:
         node, out = Node("table"), []
-        head = x.find("thead")
-        node.header_rows = len(head.findall("tr")) if head is not None else 0
         for y in x:
             if y.tag == "caption":
                 out += self.paragraph(y)
-            elif y.tag not in ("colgroup", "thead", "tbody", "tfoot", "tr", "td", "th"):
+            elif y.tag not in ("colgroup", "br", "thead", "tbody", "tfoot", "tr", "td", "th"):
                 self.unknown[f"table/{y.tag}"] += 1
         rows: list = []
         for y in x:
-            if y.tag in ("thead", "tbody", "tfoot"):
-                rows += y.findall("tr")
-            elif y.tag == "tr":
-                rows.append(y)
-            elif y.tag in ("td", "th"):  # a cell without its row
-                if not rows or not isinstance(rows[-1], list):
-                    rows.append([])
-                rows[-1] = [*rows[-1], y]
+            for z in y if y.tag in ("thead", "tbody", "tfoot") else [y]:
+                if z.tag == "tr":
+                    rows.append(z)
+                elif z.tag in ("td", "th"):  # a cell without its row
+                    if not rows or not isinstance(rows[-1], list):
+                        rows.append([])
+                    rows[-1] = [*rows[-1], z]
+            if y.tag == "thead" and x.find("thead") is y:
+                node.header_rows = len(rows)
         for i, row in enumerate(rows):
             cells = [z for z in row if z.tag in ("td", "th", "table")]  # a table right in a row counts as a cell
             node.rows.append([[Run("", "table", table=n) if n.kind == "table" else Run(flatten(n.runs)) for n in self.table(z)] if z.tag == "table" else self.cell(z) for z in cells])
@@ -320,7 +323,7 @@ class Page:
         for y in self.lists(x):
             if not isinstance(y.tag, str):
                 continue
-            if y.tag in GROUPS or y.tag in HEADS and y.find(".//dl") is not None:  # a heading that was never closed
+            if y.tag in GROUPS or (y.tag in HEADS or y.tag in INLINE) and (y.find(".//dl") is not None or y.find(".//table") is not None):  # a heading that was never closed
                 self.walk(y, int(y.get("data-level") or level or 1))
             elif y.tag in HEADS and "rechtsbereinigt" in (y.get("class") or ""):  # which changes are worked in
                 put(y)
@@ -368,7 +371,8 @@ def printed(x) -> str:
 
 
 def convert(path: Path) -> tuple[str, dict, str, list[str], dict]:
-    root = lxml_html.fromstring(WORDS.sub("&lt;", path.read_text(encoding="utf-8")))
+    text = re.sub(r'<link\?stid=(\d+)"', r'<a href="/Text.link?stid=\1"', path.read_text(encoding="utf-8"))  # a slip of the source
+    root = lxml_html.fromstring(WORDS.sub("&lt;", text))
     article = root.find('.//article[@id="lesetext"]')
     if article is None:
         return path.stem, {"title": squeeze(root.xpath('string(//h1[@id="page-title"])'))}, "", ["no text on the page"], {}
