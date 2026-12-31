@@ -544,7 +544,15 @@ def concerns(clause: str, key: str, law: Law, act: str) -> bool:
         return bool(alone) and number in sections_of(re.split("פרק|חלק|סימן", alone[1])[0])
     if re.match(r"(?:פרט|פרטים|ה?תוספת)\b", subject):
         return ":" in key
-    places = re.match(r"(?:הוראות |ביטול |הוספת |תיקון )?סעי(?:ף|פים) (?!קט)(.*)", subject, re.S)
+    # several things, one after the other: "של ההגדרה "הלוואה" שבסעיף 3(ט)(1) לפקודה, כנוסחה בסעיף 1(1) לחוק זה, ... ושל סעיף 85א לפקודה"
+    if re.match("ה?הגדר|פסק|סעי(?:ף|פים) קט", subject):
+        rest = re.sub(r",? ?כ(?:נוסח|תיקונ|אמור)\w* ב(?:סעיף|סעיפים|פסקה|פרט|חוק)(?: [^,]*)?", "", clause[said.start(1):])
+        rest = re.split(r",? (?:ביום|במועד|בתום|\d+ ימים|שי?שה חודשים|שנה מיום)", rest)[0]
+        if re.search(r"(?:,| ו)של ", rest):
+            all_ = [sections_of(x) for x in re.findall(r"סעי(?:ף|פים) (?!קט)(.*?)(?= ל(?:חוק|פקוד)|,? ו?של |$)", rest)]
+            return not all_ or not all(all_) or any(number in x for x in all_)
+    # "ההגדרה "התקופה המזכה" שבסעיף 1 לחוק העיקרי"
+    places = re.match(r"(?:הוראות |ביטול |הוספת |תיקון |(?:ה?הגדר(?:ה|ת|ות)|פסקה|פסקאות|פסקת|סעי(?:ף|פים) קט(?:ן|נים)) .{0,200}?(?<![א-ת])ש?[בל])?סעי(?:ף|פים) (?!קט)(.*)", subject, re.S)
     if not places:
         return True
     numbers, _, of = places[1].partition(" ל")
@@ -553,6 +561,8 @@ def concerns(clause: str, key: str, law: Law, act: str) -> bool:
         return True
     if of and not re.match(r"ה?(?:חוק|פקודה|תיקון) (?:זה|זו)", of) or re.match(r",? ?כנוסח\w* ב(?:סעיף|פסקה|פרט)", clause[said.end(1):]):  # "סעיף 2א, כנוסחו בסעיף 2 לחוק זה": 2א is of the law itself
         return number in found
+    if number in found and not of and not re.match("סעי|הור|ביט|הוס|תיק", subject.strip()):  # "פסקאות (2) ו־(3) שבסעיף 5א(ד) האמור": of either
+        return True
     into = rf'(?:^|יבוא:?)\W*{re.escape(number)}\.'  # the section itself, as it is put in: "אחרי סעיף 148 לחוק העיקרי יבוא: 148א. ..."
     own = {i.own for i in instructions(law, act) if i.law == law.id and i.own and (number in i.sections or re.search(into, i.text, re.M))}
     return not own or bool(own & set(found))
