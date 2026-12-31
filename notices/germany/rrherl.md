@@ -5,8 +5,11 @@ abbreviations: ["RRHErl"]
 kind: "Erlass"
 publication_date: "1938-11-23"
 published_in: ["RGBl I 1938, 1669"]
-missing_text: true
-text_version: "consolidated"
+text_version: "as_enacted"
+wording_from: "RGBl. 1938 I Nr. 200, S. 1669"
+wording_source_name: "Reichsgesetzblatt Teil I (Scan des Internet Archive)"
+wording_source_url: "https://archive.org/details/reichsgesetzblatt-teil-1-1939/Reichsgesetzblatt%20%2C%20Teil%201%2C%201938/page/n1846/mode/1up"
+recognised: true
 source_name: "Gesetze im Internet (Bundesministerium der Justiz und für Verbraucherschutz)"
 source_url: "https://www.gesetze-im-internet.de/rrherl/"
 source_retrieved_at: "2026-12-29"
@@ -14,31 +17,30 @@ generated_by: "pipeline/germany/convert.py"
 ---
 # Erlaß über die Ernennung der Beamten und die Beendigung des Beamtenverhältnisses im Geschäftsbereich des Rechnungshofs des Deutschen Reichs
 
-**Der Text fehlt hier noch.**
+## Erlaß des Führers und Reichskanzlers über die Ernennung der Beamten und die Beendigung des Beamtenverhältnisses im Geschäftsbereich des Rechnungshofs des Deutschen Reichs \*). <span id="abschnitt-1" />
 
-## Was fehlt <span id="was-fehlt" />
+- <b>Vom 23. November 1938.</b>
+- Um die Zweifel zu beheben, die hinsichtlich der Ernennung der Beamten und der Beendigung des Beamtenverhältnisses für den Geschäftsbereich des Rechnungshofs des Deutschen Reichs bestehen, bestimme ich in Ergänzung meines Erlasses über die Ernennung der Beamten und die Beendigung des Beamtenverhältnisses vom 10. Juli 1937 (Reichsgesetzbl. I S. 769) folgendes:
 
-- Der gesamte Wortlaut. Bekannt sind nur der Titel und die Angaben oben auf dieser Seite. Fundstelle: RGBl I 1938, 1669.
+## I. <span id="abschnitt-3" />
 
-## Warum er fehlt <span id="warum-er-fehlt" />
+- **(1)** Die Beamten beim Rechnungshof des Deutschen Reichs werden von mir ernannt, in den Ruhestand versetzt und entlassen, soweit ich mir die Ausübung dieses Rechts in meinem Erlaß vom 10. Juli 1937 (Reichsgesetzbl. I S. 769) vorbehalten habe.
+- **(2)** Die Vorschläge übermittelt der Präsident des Rechnungshofs dem Reichsminister und Chef der Reichskanzlei, der die erforderlichen Urkunden mitzeichnet.
 
-- Unsere Quelle, Gesetze im Internet, enthält nur die Überschrift. Sie schreibt dazu: „Überschrift: Gem. § 3 Abs. 2 G v. 10.7.1958 114-2 nur Überschrift aufgenommen; Überschrift vereinfacht gem. § 2 Abs. 4 G v. 10.7.1958 114-2“
-- Eine digitale Ausgabe des Originals, die wir prüfen und übernehmen konnten, haben wir nicht gefunden.
+## II. <span id="abschnitt-4" />
 
-## Was Sie tun können <span id="was-sie-tun-koennen" />
+- **(1)** Soweit ich mir die Ausübung des mir zustehenden Rechts zur Ernennung, zur Versetzung in den Ruhestand und zur Entlassung der Beamten nicht vorbehalten habe, übertrage ich sie dem Präsidenten des Rechnungshofs des Deutschen Reichs.
+- **(2)** Für besondere Fälle behalte ich mir das Recht der persönlichen Entscheidung auch hinsichtlich dieser Beamten vor.
 
-- **Im Reichsgesetzblatt nachsehen.** Die [Österreichische Nationalbibliothek (ALEX)](https://alex.onb.ac.at/) zeigt das deutsche Reichsgesetzblatt ab 1922 kostenlos als Bild. Suchen Sie dort die Fundstelle „RGBl I 1938, 1669“.
-- **Beim Bundesamt für Justiz nachfragen.** Es gibt Gesetze im Internet mit heraus. Nennen Sie die Fundstelle „RGBl I 1938, 1669“: [Bundesamt für Justiz](https://www.bundesjustizamt.de/DE/ServiceGSB/Impressum/Impressum_node.html), Adenauerallee 99–103, 53113 Bonn; Telefon +49 228 99 410-40, E-Mail [poststelle@bfj.bund.de](mailto:poststelle@bfj.bund.de), [Kontaktformular](https://www.bundesjustizamt.de/DE/DasBfJ/Kontakt/Kontakt_node.html).
-- **Beim Bundesarchiv nachfragen.** [Bundesarchiv](https://www.bundesarchiv.de/impressum/), Potsdamer Straße 1, 56075 Koblenz; Telefon +49 261 505-0, [Kontaktformular](https://www.bundesarchiv.de/kontakt/kontaktformular-bundesarchiv/).
-- **In einer Bibliothek suchen.** Die Deutsche Nationalbibliothek sammelt, was seit 1913 in Deutschland veröffentlicht wird: [Deutsche Nationalbibliothek](https://www.dnb.de/DE/Service/Impressum/impressum_node.html), Adickesallee 1, 60322 Frankfurt am Main; Telefon +49 69 1525-0, E-Mail [postfach@dnb.de](mailto:postfach@dnb.de). Auch juristische Bibliotheken haben alte Gesetzblätter.
-- **Bevor Sie sich auf den Text stützen:** Lassen Sie sich anwaltlich beraten. Ob er heute gilt, haben wir nicht geprüft.
-- **Sie haben den Text gefunden?** Schicken Sie ihn uns: [contact@justsocial.io](mailto:contact@justsocial.io). Wir prüfen ihn und ergänzen diese Seite.
+## III. <span id="abschnitt-5" />
 
-## Amtliche Quellen <span id="amtliche-quellen" />
-
-- [Eintrag bei Gesetze im Internet](https://www.gesetze-im-internet.de/rrherl/)
-
-<small>Die Kontaktdaten stehen so auf den Seiten der genannten Stellen, abgerufen am 30. Dezember 2026.</small>
+- Diese Regelung gilt an Stelle der Bestimmungen des § 119 Abs. 3 und 4 der Reichshaushaltsordnung.
+- Berchtesgaden, den 23. November 1938.
+- Der Führer und Reichskanzler
+- Adolf Hitler
+- Der Reichsminister und Chef der Reichskanzlei
+- Dr. Lammers
+- \*) Betrifft nicht das Land Österreich und die sudetendeutschen Gebiete.
 
 ## Hinweise der Quelle <span id="hinweise-der-quelle" />
 

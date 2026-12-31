@@ -92,6 +92,11 @@ def answers(pdf: Path, numbers: list[int]) -> list[dict]:
         return [json.loads(gzip.decompress(kept.read_bytes()))[0] for kept in pool.map(lambda n: read_page(pdf, n), numbers)]
 
 
+def _size(pdf: Path, n: int) -> tuple[float, float]:
+    said = subprocess.run(["pdfinfo", "-f", str(n), "-l", str(n), pdf], check=True, capture_output=True, text=True).stdout
+    return tuple(map(float, re.search(r"size:\s+([\d.]+) x ([\d.]+)", said).groups()))
+
+
 def picture(pdf: Path, n: int) -> np.ndarray:
     with tempfile.TemporaryDirectory() as folder:
         subprocess.run(["pdftoppm", "-gray", "-singlefile", "-f", str(n), "-l", str(n), "-scale-to", str(LONG_SIDE), pdf, f"{folder}/p"], check=True, capture_output=True)
@@ -116,15 +121,22 @@ def baseline(ink: np.ndarray, w: list) -> float:
 
 
 @lru_cache(1)
-def vocabulary() -> frozenset[str]:
-    """The words that stand twice or more in the texts that were not read from scans."""
+def frequency() -> Counter:
+    """In how many of the texts that were not read from scans a word stands."""
     seen = Counter()
     for folder in ("laws", "regulations", "notices", "treaties", "guidelines"):
         for path in (ROOT / folder / "germany").glob("*.md"):
             text = path.read_text(encoding="utf-8")
-            if "\nrecognised: true" not in text[:3000]:
-                seen.update(set(re.findall(r"[^\W\d_]+", text)))
-    return frozenset(x for x, n in seen.items() if n > 1)
+            if "\nrecognised: true" in text[:3000]:
+                text = re.search(r"^title: .*$", text, re.M)[0]  # it does not come from the scan
+            seen.update(set(re.findall(r"[^\W\d_]+", text)))
+    return seen
+
+
+@lru_cache(1)
+def vocabulary() -> frozenset[str]:
+    """The words that stand in two or more of them."""
+    return frozenset(x for x, n in frequency().items() if n > 1)
 
 
 def plain(text: str) -> str:
@@ -271,17 +283,49 @@ def grids(upright: list[tuple], level: list[tuple], chars: list[dict]) -> list[G
     return out
 
 
+MIXED = {(a, b) for a, b in (x.split(">") for x in "f>s c>e ß>tz z>tz h>tz ħ>tz ķ>tz j>tz c>t ch>tz N>R Sch>Zeh n>u u>n".split())}  # black letter: what Vision takes for what
+
+
+LOOK_ALIKES = [x.split(">") for x in "f>s f>k s>f B>V V>B N>R R>N S>Z z>tz ß>tz g>tz y>tz c>e e>c n>u u>n t>k k>t A>Ä O>Ö U>Ü h>tz J>I b>h h>b tz>ß m>w".split()]
+
+
+def look_alikes(word: str) -> set[str]:
+    """The word with one or two letters exchanged for those that look alike in black letter."""
+    def once(t: str) -> set[str]:
+        return {t[:m.start()] + b + t[m.end():] for a, b in LOOK_ALIKES for m in re.finditer(a, t)}
+    one = once(word)
+    return one | {x for t in one for x in once(t)} - {word}
+
+
 class Page:
     """What gazette_pdf.Reader asks of a page of pdfplumber."""
-    def __init__(self, read: dict, ink: np.ndarray, width: float, height: float, layer: list[tuple] = ()):
-        self.width, self.height = width, height
+    def __init__(self, read: dict, ink: np.ndarray, width: float, height: float, layer: list[tuple] = (), old: bool = False, seen: list[tuple[str, str]] = ()):
+        self.width, self.height, self.old = width, height, old
         self.words = [[clean(w[0]), *w[1:]] for w in read["words"]]
+        if old:  # black letter: the long s is an s
+            layer = [(clean(x[0].replace("ſ", "s").replace("⸗", "-")), *x[1:]) for x in layer]
+            for w in self.words:
+                w[0] = w[0].replace("ſ", "s").replace("⸗", "-")
+                w[0] = re.sub(r"^J(?=[mn])", "I", w[0])  # one letter for both
+            for a, b in zip(self.words, self.words[1:]):
+                if b[0] == "|":
+                    a[6] = "\n"
+            self.words = [w for w in self.words if w[0] != "|"]  # the rule between the columns
+            for a, b in zip(self.words, self.words[1:]):
+                if a[6] == "" and (a[0][-1:].isalnum() and b[0][:1] == "„" or re.search(r"[a-zäöüß],?$", a[0]) and b[0][:1].isalpha()):
+                    a[6] = " "  # lines are filled with narrow spaces
+                if re.fullmatch(r"\.\.+", b[0]) and a[6] == "":
+                    b[0] = "."
+                if a[0] == "&" and re.match(r"\d", b[0]):
+                    a[0] = "§"
+                if len(a[0]) in (2, 3) and a[0][0].isupper() and b[0].startswith(a[0][1:]) and a[4] - a[2] > 1.4 * (b[4] - b[2]):
+                    a[0], a[6] = a[0][0], ""  # an ornate initial: "Di" beside "ie"
         for a, b, c in zip(self.words, self.words[1:], self.words[2:]):
             if b[0] in ("-", "¬") and b[6] == "\n" and a[6] == "" and a[0][-1:].isalpha() and c[0][:1].islower():
                 a[6], b[0] = "-", ""  # a divided word whose hyphen Vision counts as a word
         self.words = [w for w in self.words if w[0]]
         for a, b in zip(self.words, self.words[1:]):
-            if not layer and a[6] == "\n" and re.search(r"[a-zäöüß]-$", a[0]) and b[0][:1].islower() and b[0] not in ("und", "oder", "bzw", "bis", "sowie"):
+            if (old or not layer) and a[6] == "\n" and re.search(r"[a-zäöüß]-$", a[0]) and b[0][:1].islower() and b[0] not in ("und", "oder", "bzw", "bis", "sowie"):
                 a[0], a[6] = a[0][:-1], "-"  # without a text layer nothing else says that the word goes on
         for a, b in zip(self.words, self.words[1:]):
             if a[0] == "Teil" and b[0] in ("|", "l"):
@@ -302,7 +346,14 @@ class Page:
         self.unsure: dict[int, int] = {}  # which words belong to which doubt
         self.changed: list[tuple[str, str]] = []
         self.doubts: list[tuple[str, str]] = []  # (the word, the words around it)
+        self.marks: list[tuple[str, str, str]] = []  # black letter: (a word, the signs after it, those of the text layer)
+        for a, b in zip(self.words, self.words[1:] if old else []):
+            if a[6] == " " and -10 < b[1] - a[3] < 12:
+                a[3] = max(a[1] + 1, b[1] - 12)  # a narrow space is one too
+        right = self._right(down, scale) if old else set()
         self._compare(layer, scale)
+        self.words = [w for w in self.words if w[0]]
+        self._seen(seen, right)
         lines, line = [], []
         for w in self.words:
             line.append(w)
@@ -356,6 +407,13 @@ class Page:
                 if w[6] == " ":
                     self._add(" ", (w[3] + lean) * scale, (w[3] + lean) * scale + 0.2 * points, bottom, points, font, None, lean * scale)
 
+        for c in self.chars:
+            if c.get("word", -1) in right:
+                on = True
+            elif "word" in c:
+                on = False
+            if right and on:  # a space goes with the word before it
+                c["x0"], c["x1"], c["page_x"] = c["x0"] + 15, c["x1"] + 15, c["page_x"] + 15
         place = lambda x, y: ((x + self.slope * y) * scale, (y - self.slope * x) * scale)
         upright = [(*place(a, b), *place(c, d)) for a, b, c, d in down]
         level = [(*place(b, a), *place(d, c)) for a, b, c, d in across]
@@ -379,6 +437,109 @@ class Page:
         self.words = [w for w in self.words if not any(w is t for t in there)]
         return [w[0] for w in sorted(there, key=lambda w: w[2])]
 
+    def _right(self, down: list[tuple], scale: float) -> set[int]:
+        """The Reich Law Gazette has a rule between its columns, and little white: the words on the right of it, which move on by 15 points."""
+        rules: list[list[float]] = []
+        for x0, y0, x1, y1 in sorted(((min(a, c), b, max(a, c), d) for a, b, c, d in down), key=lambda x: x[1]):
+            if not 0.4 < (x0 + x1) / 2 * scale / self.width < 0.6:
+                continue
+            near = next((k for k in rules if abs((k[0] + k[2]) / 2 - (x0 + x1) / 2) < 40 and y0 - k[3] < 250), None)
+            if near:
+                near[0], near[2], near[3] = min(near[0], x0), max(near[2], x1), max(near[3], y1)
+            else:
+                rules.append([x0, y0, x1, y1])
+        rules = [k for k in rules if k[3] - k[1] > 200]
+        self.words = [w for k, w in enumerate(self.words) if not any(  # read twice
+            v[0] == w[0] and min(v[3], w[3]) - max(v[1], w[1]) > 0.6 * (w[3] - w[1]) and min(v[4], w[4]) - max(v[2], w[2]) > 0.6 * (w[4] - w[2]) for v in self.words[max(k - 8, 0):k])]
+        right = {id(w) for w in self.words for a, b, c, d in rules if b - 40 < (w[2] + w[4]) / 2 < d + 10 and (w[1] + w[3]) / 2 > (a + c) / 2}
+        for a, b in zip(self.words, self.words[1:]):
+            if (id(a) in right) != (id(b) in right):
+                a[6] = "\n"
+        return right
+
+    def _black_letter(self, beside) -> None:
+        """Hyphens and quotation marks that Vision missed or mistook, and words that differ from a known one only by letters that look alike."""
+        often = frequency()
+        for a, dot, b in zip(self.words, self.words[1:], self.words[2:]):
+            if dot[0] in (".", ":", "·") and dot[6] == "\n" and a[6] == "" and b[0][:1].islower() and (m := re.search(r"[^\W\d_]+$", a[0])) \
+                    and often[joined := m[0] + re.match(r"[^\W\d_]*", b[0])[0]] > 3:
+                a[6], dot[0] = "-", ""  # the hyphen, read as a point
+                self.changed.append((f"{a[0]}. {b[0]}", joined))
+        self.words = [w for w in self.words if w[0]]
+        for a, b in zip(self.words, self.words[1:]):
+            if a[6] != "\n" or not b[0][:1].islower():
+                continue
+            left, right = re.search(r"([^\W\d_]+)([.:·]?)$", a[0]), re.match(r"[^\W\d_]+", b[0])[0]
+            joined = left and left[1] + right
+            if joined and often[joined] > 3 and (left[2] or not (known(left[1]) and known(right))):
+                a[0], a[6] = a[0][:len(a[0]) - len(left[2])], "-"
+                self.changed.append((f"{left[0]} {right}", joined))
+        for w in self.words:
+            if (m := re.fullmatch(r"([a-zäöüß]{3,})([A-ZÄÖÜ][a-zäöüß]{2,})", w[0])) and known(m[1]) and known(m[2]):
+                w[0] = f"{m[1]} {m[2]}"  # lines are filled with narrow spaces
+        for k, w in enumerate(self.words):
+            fresh = not k or self.words[k - 1][6] != ""
+            if w[0][-1:] in '"”' and w[0][:-1] or w[0] in ('"', "”") and not fresh:
+                w[0] = w[0][:-1] + "“"
+            elif w[0][:1] in '"”' and fresh:
+                w[0] = "„" + w[0][1:]
+            if fresh and w[0][0] not in "„,(" and re.match(r'(?:„|,,|")\w', beside([[w[0], w[1] - 12, *w[2:]]])) and re.match(r"\w", w[0]):
+                self.marks.append((w[0], "", "„"))
+            goes_on = w[6] == "-" and k + 1 < len(self.words)
+            word = w[0] + (self.words[k + 1][0] if goes_on else "")
+            if k and self.words[k - 1][6] == "-" or not re.fullmatch(r"[^\W\d_]{4,}", word) or often[word] > 1:
+                continue
+            both = beside([w]).strip(".,;:-„“\"()") == word  # then only the small dots on a capital letter can be missing
+            found = {t for t in ({{"A": "Ä", "O": "Ö", "U": "Ü"}.get(word[0], word[0]) + word[1:]} - {word} if both else look_alikes(word)) if often[t] > 3}
+            if len(found) == 1 and (better := found.pop()):
+                cut = len(better) - len(word) + len(w[0])
+                if not goes_on or better.endswith(self.words[k + 1][0]):
+                    self.changed.append((word, better))
+                    w[0] = better[:cut] if goes_on else better
+
+    def _seen(self, places: list[tuple[str, str]], right: set[int]) -> None:
+        """Places that were read again by eye on the picture of the page: as many words after as before. In them:
+        "·" a speck, "a-" at the end of a line a hyphen that Vision missed, "a_b" two words set close, "a⁀" no space after it,
+        "a¦b" the end of a line that Vision joined with the word beside it in the other column.
+        A third value is the box (x0, x1, y0, y1) into which the words are moved: a fraction becomes one line."""
+        for wrong, true, *box in places:
+            a, b = wrong.split(), true.split()
+            at = [i for i in range(len(self.words)) if [w[0] for w in self.words[i:i + len(a)]] == a]
+            if len(at) != 1 or len(a) != len(b):
+                raise ValueError(f"{len(at)} places for “{wrong}”")
+            here = self.words[at[0]:at[0] + len(a)]
+            for k, (w, new) in enumerate(zip(here, b)):
+                self.unsure.pop(id(w), None)
+                if "¦" in new:
+                    first, after = new.split("¦")
+                    x = w[1] + (w[3] - w[1]) * len(first) // len(new)
+                    beside = [after, x + 12, *w[2:]]
+                    right.discard(id(w))
+                    right.add(id(beside))
+                    for y in self.words[at[0] + k + 1:]:  # and the rest of that line
+                        if y[1] < w[3] or abs(y[2] - w[2]) > 20:
+                            break
+                        right.add(id(y))
+                        beside[6] = " "
+                    self.words.insert(at[0] + k + 1, beside)
+                    new, w[3], w[6] = first, x - 12, "\n"
+                if new.endswith("-") and w[0] != new and (w[6] == "\n" or b[k + 1:] == ["·"] and here[-1][6] == "\n"):
+                    new, w[6] = new[:-1], "-"
+                elif new.endswith("-") and w[6] == "-":
+                    new = new[:-1]
+                if new.endswith("⁀"):
+                    new, w[6] = new[:-1], ""
+                w[0] = "" if new == "·" else new.replace("_", " ")
+                if box:
+                    x0, x1, y0, y1 = box[0]
+                    w[1:5] = [x0 + (x1 - x0) * k // len(a), y0, x0 + (x1 - x0) * (k + 1) // len(a) - 8, y1]
+            for before, w in zip(self.words, self.words[1:]):
+                if not w[0] and before[6] in ("", " ") and w[6] in ("\n", "-"):
+                    before[6] = w[6]
+                elif not w[0] and before[6] == "":
+                    before[6] = w[6]
+            self.words = [w for w in self.words if w[0]]
+
     def _compare(self, layer: list[tuple], scale: float) -> None:
         """Every word of Vision beside what the text layer has in the same place."""
         rows: dict[int, list] = {}
@@ -393,6 +554,8 @@ class Page:
                     and min(w[3], x1) - max(w[1], x0) > 0.5 * min(w[3] - w[1], x1 - x0)]
             return "".join(w[0] for w in sorted(near, key=lambda w: w[1]))
 
+        if self.old:
+            self._black_letter(beside)
         # What is printed without a space is one word; one that is divided at the end of the line has two parts.
         groups: list[list] = []
         for w in self.words:
@@ -405,12 +568,21 @@ class Page:
             if re.fullmatch(r"\d{1,2}\)", text) and beside([[*g[0][:1], g[0][1] - 14, *g[0][2:]], *g[1:]]) == f"({text}":
                 g[0][0] = "(" + g[0][0]
         core = lambda t: re.sub(r"^\W+|\W+$", "", t)
+        old, often = self.old, frequency()
+        alike = lambda t: re.sub(r"tz|ß|z|h|c|j|f", "s", t.lower())  # what is mixed up in black letter
         i = 0
         while i < len(groups):
             g = groups[i]
             other = beside(g)
+            if old and g[-1][6] in ("\n", " ") and re.search(r"[a-zäöüß][-¬\u00ad]$", other) and g[-1][0] in (".", ":", "·") and len(g) > 1:
+                g[-2][6], g[-1][0] = "\n", ""  # the hyphen, read as a point
+                g.pop()
+            elif old and g[-1][6] == "\n" and re.search(r"[a-zäöüß][-¬\u00ad]$", other) and re.search(r"\w[.:]$", g[-1][0]):
+                g[-1][0] = g[-1][0][:-1]
             if g[-1][6] == "\n" and i + 1 < len(groups) and re.search(r"[a-zäöüß][-¬\u00ad]$", other) and g[-1][0][-1].isalpha() \
-                    and not known(core("".join(w[0] for w in g)) + " x") and groups[i + 1][0][0][0].islower():
+                    and (old and beside(groups[i + 1])[:1].islower() or not known(core("".join(w[0] for w in g)) + " x")) and (old or groups[i + 1][0][0][0].islower()):
+                if old:
+                    groups[i + 1][0][0] = groups[i + 1][0][0][:1].lower() + groups[i + 1][0][0][1:]
                 g[-1][6] = "-"  # the hyphen that only the text layer has
             pair = g[-1][6] == "-" and i + 1 < len(groups)
             parts = [g, groups[i + 1]] if pair else [g]
@@ -421,17 +593,36 @@ class Page:
             if not re.search(r"\w", word):
                 continue
             sure = min(w[5] for p in parts for w in p if re.search(r"\w", w[0]))
+            for k, p in enumerate(parts if old else []):  # black letter: the text layer was made for it
+                mine, other = [w for w in p if re.search(r"[^\W\d_]", w[0])], re.findall(r"[^\W\d_]+", theirs[k])
+                if len(mine) != len(other) or ours[k] == theirs[k] or re.search(r"\d", ours[k] + theirs[k]):
+                    continue
+                for w, t in zip(mine, other):
+                    a, whole = core(w[0]), lambda x: "".join([*ours[:k], x, *ours[k + 1:]]) if len(mine) == 1 else x
+                    if a == t or not re.fullmatch(r"[^\W\d_]+", a) or t == plain(a) or SequenceMatcher(None, alike(a), alike(t), False).ratio() < 0.6:
+                        continue
+                    turns = {(x, y) for x, y in ((a[i1:i2], t[j1:j2]) for o, i1, i2, j1, j2 in SequenceMatcher(None, a, t, False).get_opcodes() if o != "equal")}
+                    if alike(a) == alike(t) and not known(whole(a)) and known(whole(t)) or not known(whole(a)) and turns <= MIXED and (known(whole(t)) or not turns & {("u", "n"), ("n", "u")}) or often[whole(t)] > 20 * often[whole(a)] + 20:
+                        self.changed.append((a, t))
+                        w[0] = w[0].replace(a, t)
+                ours[k] = core("".join(w[0] for w in p))
+            word = "".join(ours)
             same = ours == theirs
+            if old and same and (a := re.search(r"\W*$", "".join(w[0] for w in parts[-1]))[0]) != (b := re.search(r"\W*$", beside(parts[-1]))[0]) and re.sub(r"\W", "", a + b) == "" and {a, b} != {"“", '"'}:
+                self.marks.append((word, a, b))
             if re.search(r"\d", word):
                 doubt = not same and (sure < 90 or bool(re.sub(r"\D", "", "".join(theirs))) and re.sub(r"\D", "", "".join(theirs)) != re.sub(r"\D", "", word))
+                if doubt and old and re.sub(r"\D", "", "".join(theirs)) == "8" + re.sub(r"\D", "", word):
+                    doubt = False  # the sign § read as an 8
             else:
-                doubt = not same and (not known(word) or sure < 60)
+                doubt = not same and (not known(word) or sure < 60 and not old or old and known("".join(theirs)) and "".join(theirs) != plain(word))
                 if doubt and not known(word):
                     for k, p in enumerate(parts):
                         read = [*ours[:k], theirs[k], *ours[k + 1:]]
                         close = SequenceMatcher(None, ours[k], theirs[k], False).ratio() if theirs[k] else 0
                         single = [w for w in p if re.search(r"\w", w[0])]
                         if len(single) == 1 and re.fullmatch(r"[^\W\d_]+", theirs[k]) and abs(len(theirs[k]) - len(ours[k])) < 2 and close >= 0.6 and known("".join(read)) and theirs[k] != plain(ours[k]):
+                            # (in black letter, too, where only one of the two readings is a word, it is that one)
                             self.changed.append((word, "".join(read)))
                             single[0][0], doubt = theirs[k], False
                             break
@@ -529,16 +720,20 @@ class ScanReader(Reader):
     stem = ""
     few = 0.015  # how many lines may stand otherwise in the order in which Vision read them; see treaties.order()
 
-    def __init__(self, pdf: Path, numbers: list[int], tables: bool = True):
-        with pdfplumber.open(pdf) as opened:
-            sizes = [(opened.pages[n - 1].width, opened.pages[n - 1].height) for n in numbers]
+    def __init__(self, pdf: Path, numbers: list[int], tables: bool = True, old: bool = False, seen: dict[int, list] | None = None):
+        if old:  # the page labels of these files are broken
+            sizes = [_size(pdf, n) for n in numbers]
+        else:
+            with pdfplumber.open(pdf) as opened:
+                sizes = [(opened.pages[n - 1].width, opened.pages[n - 1].height) for n in numbers]
         read = answers(pdf, numbers)
         self.sheets, self.stem = [], pdf.stem
         for r, n, s in zip(read, numbers, sizes):
             page = r, picture(pdf, n), *s, second(pdf, n)
             if r.get("turn"):
                 page = upright(*page)
-            self.sheets.append(Page(*page))
+            self.sheets.append(Page(*page, old=old, seen=(seen or {}).get(n, ())))
+        self.old = old
         self.columns, self.zones, self.before, self.foreign = True, {}, {}, Counter()
         self.scanned = self.alone = self.pictures = 0
         self.lists: list[int] = []
@@ -584,6 +779,8 @@ class ScanReader(Reader):
 
     def _gutter(self, body: list[Line], guess: float) -> float:
         """A scan does not lie exactly in the middle: the white strip near the place where it should be."""
+        if getattr(self, "old", False) and abs(guess - (min(x.x0 for x in body) + max(x.x1 for x in body)) / 2) > 40:
+            return -1000  # the Reich Law Gazette has two columns, never three
         places = [round(guess) + k for k in range(-16, 17)]
         inked = [[(c["x0"], c["x1"]) for c in x.chars if not c["text"].isspace() and guess - 30 < c["x0"] < guess + 30] for x in body]
         crossed = [sum(any(a < g + 0.5 and b > g - 0.5 for a, b in row) for row in inked) for g in places]
