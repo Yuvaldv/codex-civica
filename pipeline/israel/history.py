@@ -9,11 +9,15 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 RAW = Path(__file__).resolve().parents[2] / "data" / "raw" / "israel" / "history"
 HE = "א-ת"
+# What the editors of the source add beside the law: regulations that were made, slips, powers that passed to another minister.
+REMARK = re.compile(r"\({2,3}<?:?\s*(?:<[^>]*>)?(?:פורס|ראו|ראה|במקור|לפי תקנות|סמכות|בתיקון מס|כך במקור|צ\"ל|הודעות על|החוק פורסם|ספרור|כפל|מתואם|התקופה הוארכה|שר הפנים הורה)"
+                    r"(?:(?!\)\)).)*\){2,3}", re.S)
 
 
 def plain(text: str) -> str:
     """Only what is read: no links, marks of the editors, or differences of typing."""
     text = re.sub(r"<!--.*?-->", "", text, flags=re.S)
+    text = REMARK.sub(" ", text)
     text = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", text)
     text = re.sub(r"</?[a-zא-ת][^>]*>|'''|\{\{ש\}\}", " ", text)
     text = re.sub(r"\(תיקון: [^()]*(?:\([^()]*\)[^()]*)*\)", " ", text)
@@ -25,35 +29,59 @@ def words(text: str) -> list[str]:
     return re.findall(rf"[\w{HE}]+", plain(text))
 
 
+ORDINAL = {w: n for n, group in enumerate(("ראשונה", "שניה שנייה", "שלישית", "רביעית", "חמישית", "ששית שישית", "שביעית",
+                                          "שמינית", "תשיעית", "עשירית"), 1) for w in group.split()}
+
+
+class _Keys:
+    """Names each part of the text so that the same part has the same name in every version."""
+
+    def __init__(self) -> None:
+        self.out: dict[str, str] = {}
+        self.schedule = self.chapter = ""
+
+    def heading(self, line: str) -> str:
+        text = plain(line.strip("= "))
+        text = re.sub(r"\(\(\(?.*?\)\)\)?", "", text).strip()
+        if m := re.match(r"ה?תוספת\s+ה?(\S+)", text):
+            self.schedule, self.chapter = f"t{ORDINAL.get(m[1], m[1])}:", ""
+            return self.schedule + "#"
+        if m := re.match(rf"(פרק|סימן|חלק)\s+([{HE}]+\s?\d*(?:[{HE}]\d?)?)(?=\s|$|\.)", text):
+            number = m[2].replace(" ", "")
+            if m[1] != "סימן":
+                self.chapter = number
+                return f"{self.schedule}#{m[1]} {number}"
+            return f"{self.schedule}#{self.chapter}/{number}"
+        return f"{self.schedule}# {text}"
+
+    def add(self, key: str, part: str) -> None:
+        while key in self.out:
+            key += "+"
+        self.out[key] = part
+
+
 def units(text: str) -> dict[str, str]:
-    """Section number, or the words of a heading -> its text, for the marks used since 2014."""
-    out: dict[str, str] = {}
-    under = ""
+    """Name of a part -> its text, for the marks used since 2014. A section goes by its number, "t3:" stands for a schedule."""
+    keys = _Keys()
     for part in re.split(r"^(?=@|=)", text, flags=re.M)[1:]:
         first = part.split("\n", 1)[0]
         if part[0] == "=":
-            under = plain(first.strip("= "))
-            key = "# " + under
-        else:
-            m = re.match(rf"@\s*(\d+[{HE}]*\d*(?:\(\(?\(?[^)]*\)\)?\)?)?[{HE}]*\d*)\s*\.?", first)
-            key = re.sub(r"[()]", "", m[1]) if m else "@ " + plain(first)
-        while key in out:
-            key += "+"
-        out[key] = part
-    return out
+            keys.add(keys.heading(first), part)
+            continue
+        m = re.match(rf"@\s*(\d+(?:[{HE}]|\(+[{HE}]\)+|\d)*)\s*(?:\.|$)", first)
+        number = re.sub(r"[()]", "", m[1]) if m else "@ " + plain(first)[:40]
+        keys.add(keys.schedule + number, part)
+    return keys.out
 
 
 def units_2006(text: str) -> dict[str, str]:
     """The same for the page as it was written in 2006: '''145. title'''."""
-    out: dict[str, str] = {}
+    keys = _Keys()
     for part in re.split(r"^(?='''\s*\d|=)", text, flags=re.M)[1:]:
         first = part.split("\n", 1)[0]
         m = re.match(rf"'''\s*(\d+[{HE}]*\d*)\s*\.", first)
-        key = m[1] if m else "# " + plain(first.strip("= "))
-        while key in out:
-            key += "+"
-        out[key] = part
-    return out
+        keys.add(keys.schedule + m[1] if m else keys.heading(first), part)
+    return keys.out
 
 
 def cited(part: str) -> list[tuple[int, str]]:
