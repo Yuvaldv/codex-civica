@@ -27,6 +27,7 @@ from germany.orders import letters  # noqa: E402
 
 SPACE = re.compile(r"\s+")
 INLINE = {"verweis.norm", "v.norm", "v.abk", "span", "kurzbezeichnung", "amtlicheAbk"}
+TEXTS = {"absatz.text", "annex.text", "einleitungssatz.text"}
 BLOCKS = {"p", "ul", "li", "symbol", "absatz.text", "jurAbsatz", "absatz.nr"}
 
 
@@ -107,21 +108,52 @@ class Page:
                     out += items
             elif y.tag == "jurAbsatz":
                 out.append(self.item(y))
-            elif y.tag in ("symbol", "absatz.nr"):
+            elif y.tag in ("symbol", "absatz.nr", "annex.nummer", "annex.titel"):
                 pass
-            elif y.tag == "absatz.text":
+            elif y.tag in TEXTS:
                 out += self.blocks(y)
+            elif y.tag == "table":
+                out.append(self.table(y))
             else:
                 self.unknown[y.tag] += 1
             if (y.tail or "").strip():
                 out.append(Node("paragraph", runs=[Run(self.squeeze(y.tail))]))
         return out
 
+    def cell(self, x: ET.Element) -> list[Run]:
+        """What stands in one cell: paragraphs and lists, each on its own line."""
+        out: list[Run] = []
+        def add(nodes: list[Node]) -> None:
+            for n in nodes:
+                if n.kind != "paragraph":
+                    self.unknown["table in a table"] += 1
+                runs = ([Run(n.number + " ")] if n.number else []) + n.runs
+                out.extend(([Run("\n")] if out and runs else []) + runs)
+                add(n.children)
+        add(self.blocks(x))
+        return out
+
+    def table(self, x: ET.Element) -> Node:
+        node = Node("table")
+        for y in x:
+            if y.tag not in ("colgroup", "thead", "tbody", "tfoot"):
+                self.unknown["table/" + y.tag] += 1
+        head = x.find("thead")
+        node.header_rows = len(head.findall("tr")) if head is not None else 0
+        for i, row in enumerate(z for part in ("thead", "tbody", "tfoot") for y in x.findall(part) for z in y.findall("tr")):
+            cells = [z for z in row if z.tag in ("td", "th")]
+            node.rows.append([self.cell(z) for z in cells])
+            for k, z in enumerate(cells):
+                across, down = int(z.get("colspan") or 1), int(z.get("rowspan") or 1)
+                if across > 1 or down > 1:
+                    node.spans.append([i, k, across, down])
+        return node
+
     def item(self, x: ET.Element) -> Node:
         mark = x.find("symbol") if x.tag == "li" else x.find("absatz.nr")
         inner = self.blocks(x)
         number = self.squeeze("".join(mark.itertext())) if mark is not None else None
-        first = inner.pop(0) if inner and not inner[0].number else Node("paragraph")
+        first = inner.pop(0) if inner and inner[0].kind == "paragraph" and not inner[0].number else Node("paragraph")
         return Node("paragraph", number=number or None, runs=first.runs, children=first.children + inner)
 
     def footnotes(self) -> list[Node]:
@@ -130,7 +162,9 @@ class Page:
         return out
 
     def part(self, x: ET.Element, level: int) -> None:
-        if x.tag == "gliederung":
+        if x.tag == "einleitungssatz":  # the words before the first section
+            self.nodes += self.blocks(x) + self.footnotes()
+        elif x.tag == "gliederung":
             title = x.find("gliederung.titel")
             self.nodes.append(Node("heading", level=level, title=self.inline_all(title) if title is not None else []))
             for y in x:
@@ -146,13 +180,16 @@ class Page:
             node = Node("section", number=number[0].text, title=number[1:] + ([Run(" ")] if number[1:] and name else []) + name, anchor=x.get("einzelnormid").lower())
             for y in x:
                 if y.tag == "jurAbsatz":
-                    node.children.append(self.item(y))
+                    item = self.item(y)
+                    node.children += [item] if item.number or item.runs else item.children  # a table alone gets no empty line above it
                 elif y.tag not in ("para.nr", "para.titel"):
                     self.unknown[y.tag] += 1
             node.children += self.footnotes()
             self.nodes.append(node)
         elif x.tag == "annex":
-            head = [self.inline_all(y) for t in ("annex.nummer", "annex.titel") if (y := x.find(t)) is not None]
+            for y in [y for y in x.iter("annex.koerper") for y in y.findall("annex.nummer") if y.get("int")]:
+                y.clear()  # the number once more, for the site's own table of contents
+            head = [self.inline_all(y) for t in ("annex.nummer", "annex.titel") for y in (*x.findall(t), *x.findall("annex.koerper/" + t)) if "".join(y.itertext()).strip()]
             self.nodes.append(Node("heading", level=level, title=[r for h in head for r in (*h, Run(" "))]))
             for y in x:
                 if y.tag == "annex.koerper":

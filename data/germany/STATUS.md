@@ -15,7 +15,7 @@
 - The other treaties did not pass a check: mostly columns or tables that cannot be put in order with certainty.
 - 10 laws, 79 regulations and 9 notices have only a heading, because the official source has only that (`gaps.md`):
   - Laws `zpabkag` and `wastrabgg`, regulations `rhistabkfindv`, `rhistvtrswedv` and `rhistabkitadv`: scans are on Wikimedia Commons only,
-    which wants automatic readers to identify themselves with a contact. Not done without the owner's yes.
+    whose server refused our program. The owner decided against using Wikimedia; the pages stay without a text.
   - The other 8 laws and 5 regulations stand in regional gazettes of 1946 to 1949 (Bremen, Württemberg-Baden, Baden and others) of which no free
     digital edition was found; `baasaareinfdv` (1961) and about 70 `luftvodv_*` stand in the printed Bundesanzeiger, which is not online.
   - `zt_1986` is an annex to the customs tariff of 1986 that was changed many times since; its page links to the original.
@@ -38,4 +38,22 @@ that are too long for search engines: six German pages are, and would have stopp
 
 ## Next steps
 1. The owner decides about publishing.
-2. State laws of all 16 states: report on the sources and their terms and a sample first. Then municipal laws.
+2. State laws of all 16 states: see below. Then municipal laws.
+
+Of the other 8 laws and 76 regulations without a text, 11 appear to be scanned on sites that refuse programs (31.12.2026): www.transparenz.bremen.de
+and digital.blb-karlsruhe.de (403), www.archivportal-d.de and portal.dnb.de (a page against bots). A person can download them in a browser.
+A search result says that Bremen's portal shows its law of 1947 (`nsahndgg_br`) as ended in 1971; not checked.
+
+## State laws: sources (31.12.2026)
+| State | Portal | From here | Terms |
+| --- | --- | --- | --- |
+| Bavaria | www.gesetze-bayern.de, XML for every text | works; 2,343 texts | every use of the texts allowed, commercial too; the database right is reserved |
+| Saxony | www.revosax.sachsen.de, HTML, sitemap | works; 6,479 addresses, about 2,600 without those named as amending or repealing | no terms of use found |
+| Brandenburg | bravors.brandenburg.de, HTML | works; asks for 20 seconds between requests | no terms of use found |
+| Lower Saxony | voris.wolterskluwer-online.de | opens, not used | publisher forbids copying for commercial text and data mining, claims copyright |
+| Bremen | www.transparenz.bremen.de | refused (403) | not read |
+| the other 11 | juris portals and recht.nrw.de | allowed by our network, but the connection is cut before any answer; the cause is not known | not read |
+
+Sample, not on the site: 7 texts of Bavaria (`bavaria.py`) and 6 of Saxony (`saxony.py`), every letter compared with the source, looked at
+at 1280 and 375 pixels in a preview. Brandenburg has no converter yet. To do when all are converted: shorter names for Bavaria's guidelines, whose
+titles contain the whole reference; collections of their own; pictures and annexes, which the sample did not have.
