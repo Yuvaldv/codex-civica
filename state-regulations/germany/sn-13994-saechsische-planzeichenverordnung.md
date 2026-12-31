@@ -47,4 +47,4 @@ generated_by: "pipeline/germany/saxony.py"
 
 - [Anlage 2](https://www.revosax.sachsen.de/attachments/32069)
   - **1** Überschrift ersetzt durch [Artikel 6 der Verordnung vom 25. November 2026](https://www.revosax.sachsen.de/vorschrift/21769#a6) (SächsGVBl. S. 420)
-  - **2** § 2 geändert durch [Verordnung vom 11. Juni 2019](https://www.revosax.sachsen.de/vorschrift/18247) (SächsGVBl. S. 474)
+  - **2** § 2 geändert durch [Verordnung vom 11. Juni 2019](./sn-18247-aend-saechsplanzvo.md) (SächsGVBl. S. 474)

@@ -21,15 +21,15 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Rechtsbereinigt mit Stand vom 3. Mai 2009
 
-- Aufgrund von § 13 Abs. 3 Nr. 4 und § 15 Abs. 3 des [Tierzuchtgesetzes](https://www.revosax.sachsen.de/federal_laws/393/redirect) in der Fassung der Bekanntmachung vom 22. Januar 1998 (BGBl. I S. 145), geändert durch Artikel 2 Abs. 2 des Gesetzes vom 26. August 1998 (BGBl. I S. 2521, 2544), in Verbindung mit § 1 der [Verordnung der Sächsischen Staatsregierung zur Übertragung von Ermächtigungen nach dem Tierzuchtgesetz](https://www.revosax.sachsen.de/vorschrift/1301#p1) vom 18. Juni 1991 (SächsGVBl. S. 168) wird verordnet:
+- Aufgrund von § 13 Abs. 3 Nr. 4 und § 15 Abs. 3 des [Tierzuchtgesetzes](../../laws/germany/tierzg_2019.md) in der Fassung der Bekanntmachung vom 22. Januar 1998 (BGBl. I S. 145), geändert durch Artikel 2 Abs. 2 des Gesetzes vom 26. August 1998 (BGBl. I S. 2521, 2544), in Verbindung mit § 1 der [Verordnung der Sächsischen Staatsregierung zur Übertragung von Ermächtigungen nach dem Tierzuchtgesetz](https://www.revosax.sachsen.de/vorschrift/1301#p1) vom 18. Juni 1991 (SächsGVBl. S. 168) wird verordnet:
 
 ### § 1  Prüfungsbehörde
 
-- Prüfungsbehörde für Lehrgänge gemäß § 13 Abs. 3 Nr. 4 sowie § 15 Abs. 3 des [Tierzuchtgesetzes](https://www.revosax.sachsen.de/federal_laws/393/redirect) ist das Landesamt für Umwelt, Landwirtschaft und Geologie. <sup>1</sup>
+- Prüfungsbehörde für Lehrgänge gemäß § 13 Abs. 3 Nr. 4 sowie § 15 Abs. 3 des [Tierzuchtgesetzes](../../laws/germany/tierzg_2019.md) ist das Landesamt für Umwelt, Landwirtschaft und Geologie. <sup>1</sup>
 
 ### § 2  Lehrgänge zum Besamungsbeauftragten und Beauftragten für den Embryotransfer, Zulassungsvoraussetzungen
 
-- Die Zulassung zur Abschlussprüfung setzt die Teilnahme an einem Lehrgang, der von einer nach § 1 der [Verordnung über Lehrgänge nach dem Tierzuchtgesetz](https://www.revosax.sachsen.de/federal_laws/816/redirect) vom 15. Oktober 1992 (BGBl. I S. 1776) vom Staatsministerium für Umwelt und Landwirtschaft anerkannten Ausbildungsstätte durchgeführt wurde, voraus.
+- Die Zulassung zur Abschlussprüfung setzt die Teilnahme an einem Lehrgang, der von einer nach § 1 der [Verordnung über Lehrgänge nach dem Tierzuchtgesetz](http://www.gesetze-im-internet.de/tierzg1989lehrgv/) vom 15. Oktober 1992 (BGBl. I S. 1776) vom Staatsministerium für Umwelt und Landwirtschaft anerkannten Ausbildungsstätte durchgeführt wurde, voraus.
 
 ### § 3  Prüfungsausschuss
 
@@ -66,7 +66,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 7  Theoretischer Prüfungsteil, mündlich
 
 - **(1)** Zur mündlichen Prüfung wird zugelassen, wer in der schriftlichen Prüfung mindestens die Note „mangelhaft (5)“ erreicht hat.
-- **(2)** Gegenstand der mündlichen Prüfung bilden die fünf Sachgebiete gemäß §§ 3 und 8 der [Verordnung über Lehrgänge nach dem Tierzuchtgesetz](https://www.revosax.sachsen.de/federal_laws/816/redirect).
+- **(2)** Gegenstand der mündlichen Prüfung bilden die fünf Sachgebiete gemäß §§ 3 und 8 der [Verordnung über Lehrgänge nach dem Tierzuchtgesetz](http://www.gesetze-im-internet.de/tierzg1989lehrgv/).
 - **(3)** <sup>1</sup>Die mündliche Prüfung kann in Gruppen mit bis zu drei Prüflingen durchgeführt werden. <sup>2</sup>Die Dauer soll 30 Minuten pro Prüfling betragen.
 
 ### § 8  Bewertung
@@ -91,7 +91,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **3.** des praktischen Prüfungsteils wird dreifach
 - gewichtet.
 - <sup>3</sup>Die Prüfung gilt als bestanden, wenn als Gesamtnote mindestens „ausreichend (4)“ erreicht wurde. <sup>4</sup>Wurde jedoch in dem schriftlichen oder mündlichen Prüfungsteil die Note „ungenügend (6)“ oder im praktischen Prüfungsteil die Note „mangelhaft (5)“ oder „ungenügend (6)“ erreicht, gilt die Prüfung als nicht bestanden.
-- **(5)** Hat der Prüfling die Abschlussprüfung bestanden, erhält er ein Zeugnis gemäß § 4 Abs. 4 oder § 9 Abs. 2 der [Verordnung über Lehrgänge nach dem Tierzuchtgesetz](https://www.revosax.sachsen.de/federal_laws/816/redirect) (Anlagen 2 und 3).
+- **(5)** Hat der Prüfling die Abschlussprüfung bestanden, erhält er ein Zeugnis gemäß § 4 Abs. 4 oder § 9 Abs. 2 der [Verordnung über Lehrgänge nach dem Tierzuchtgesetz](http://www.gesetze-im-internet.de/tierzg1989lehrgv/) (Anlagen 2 und 3).
 - **(6)** Eine nicht bestandene Prüfung kann erst wiederholt werden, wenn der Prüfling erneut an einem Lehrgang teilgenommen hat.
 
 ### § 9  Verhinderung an der Teilnahme, Nachholung
@@ -107,8 +107,8 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 11  Kurzlehrgänge zum Eigenbestandsbesamer, Prüfungsgespräch
 
 - **(1)** Ein Kurzlehrgang zum Eigenbestandsbesamer schließt mit einem Prüfungsgespräch, an dem neben dem Lehrgangsleiter mindestens ein Vertreter der Prüfungsbehörde teilnimmt.
-- **(2)** Es sind die fünf Sachgebiete gemäß § 6 Abs. 1 der [Verordnung über Lehrgänge nach dem Tierzuchtgesetz](https://www.revosax.sachsen.de/federal_laws/816/redirect) zu prüfen.
-- **(3)** Wer am Kurzlehrgang erfolgreich teilgenommen hat, erhält hierüber eine Bescheinigung gemäß § 6 Abs. 3 der [Verordnung über Lehrgänge nach dem Tierzuchtgesetz](https://www.revosax.sachsen.de/federal_laws/816/redirect) (Anlage 4).
+- **(2)** Es sind die fünf Sachgebiete gemäß § 6 Abs. 1 der [Verordnung über Lehrgänge nach dem Tierzuchtgesetz](http://www.gesetze-im-internet.de/tierzg1989lehrgv/) zu prüfen.
+- **(3)** Wer am Kurzlehrgang erfolgreich teilgenommen hat, erhält hierüber eine Bescheinigung gemäß § 6 Abs. 3 der [Verordnung über Lehrgänge nach dem Tierzuchtgesetz](http://www.gesetze-im-internet.de/tierzg1989lehrgv/) (Anlage 4).
 
 ### § 12  In-Kraft-Treten
 

@@ -34,23 +34,23 @@ generated_by: "pipeline/germany/saxony.py"
 - **(2)** <sup>1</sup>Die überörtliche Betreuungsbehörde ist zur Durchführung der überörtlichen Aufgaben zuständig. <sup>2</sup>Sie ist insbesondere zuständig für die
   - **1.** Sicherstellung eines ausreichenden überörtlichen Angebots zur Einführung und Fortbildung der Betreuer sowie zur Unterstützung der örtlichen Betreuungsbehörden bei der Wahrnehmung dieser Aufgabe auf örtlicher Ebene,
   - **2.** Anerkennung und fachliche Beratung von Betreuungsvereinen,
-  - **3.** Festsetzung der den Betreuungsvereinen zustehenden Vergütung für die Wahrnehmung ihrer Aufgaben nach § 15 Absatz 1 [des Betreuungsorganisationsgesetzes](https://www.revosax.sachsen.de/federal_laws/1141/redirect) vom 4. Mai 2021 (BGBl. I S. 882, 917), das durch Artikel 7 des Gesetzes vom 24. Juni 2022 (BGBl. I S. 959) geändert worden ist,
+  - **3.** Festsetzung der den Betreuungsvereinen zustehenden Vergütung für die Wahrnehmung ihrer Aufgaben nach § 15 Absatz 1 [des Betreuungsorganisationsgesetzes](../../laws/germany/btog.md) vom 4. Mai 2021 (BGBl. I S. 882, 917), das durch Artikel 7 des Gesetzes vom 24. Juni 2022 (BGBl. I S. 959) geändert worden ist,
   - **4.** Bedarfsermittlung und Planung für ein ausreichendes Angebot an Betreuern sowie Unterstützung der örtlichen Betreuungsbehörden bei der Wahrnehmung dieser Aufgabe,
   - **5.** Einrichtung einer Arbeitsgemeinschaft auf der überörtlichen Ebene, in der die mit Betreuungsangelegenheiten befaßten Institutionen und Organisationen zur Koordinierung ihrer Arbeit mitwirken,
   - **6.** Anerkennungen nach § 5 Absatz 2 und 3 sowie § 8 der Betreuerregistrierungsverordnung vom 13. Juli 2022 (BGBl. I S. 1154).<sup>3</sup>
 
 ### § 3  Anerkennung von Betreuungsvereinen
 
-- <sup>1</sup>Betreuungsvereine können unter den Voraussetzungen des § 14 Absatz 1 [des Betreuungsorganisationsgesetzes](https://www.revosax.sachsen.de/federal_laws/1141/redirect) anerkannt werden, wenn sie
+- <sup>1</sup>Betreuungsvereine können unter den Voraussetzungen des § 14 Absatz 1 [des Betreuungsorganisationsgesetzes](../../laws/germany/btog.md) anerkannt werden, wenn sie
   - **1.** ihren Sitz und ihren Tätigkeitsbereich im Freistaat Sachsen haben und Personen aus dem Freistaat Sachsen betreuen,
   - **2.** den Anforderungen der Gemeinnützigkeit im Sinne des Steuerrechts genügen,
   - **3.** den Nachweis erbringen, daß ihre Arbeit nach Inhalt, Umfang und Dauer eine Anerkennung rechtfertigt,
   - **4.** von einer nach ihrer Persönlichkeit sowie nach Ausbildung oder Berufserfahrung geeigneten Fachkraft geleitet werden und über persönlich und fachlich geeignete Mitarbeiter verfügen.
-- <sup>2</sup>Die Betreuungsvereine sollen nicht in einem Abhängigkeitsverhältnis oder in einer anderen engen Beziehung zu einem Träger von Einrichtungen oder Diensten im Sinne von § 1816 Absatz 6 Satz 1 des [Bürgerlichen Gesetzbuchs](https://www.revosax.sachsen.de/federal_laws/94/redirect) stehen.<sup>4</sup>
+- <sup>2</sup>Die Betreuungsvereine sollen nicht in einem Abhängigkeitsverhältnis oder in einer anderen engen Beziehung zu einem Träger von Einrichtungen oder Diensten im Sinne von § 1816 Absatz 6 Satz 1 des [Bürgerlichen Gesetzbuchs](../../laws/germany/bgb.md) stehen.<sup>4</sup>
 
 ### § 4 Vergütungsanspruch
 
-- **(1)** Die nach § 3 Satz 1 anerkannten Betreuungsvereine können für die Wahrnehmung der ihnen nach § 15 Absatz 1 [des Betreuungsorganisationsgesetzes](https://www.revosax.sachsen.de/federal_laws/1141/redirect) obliegenden Aufgaben eine Vergütung aus der Staatskasse nach Maßgabe dieses Gesetzes verlangen.
+- **(1)** Die nach § 3 Satz 1 anerkannten Betreuungsvereine können für die Wahrnehmung der ihnen nach § 15 Absatz 1 [des Betreuungsorganisationsgesetzes](../../laws/germany/btog.md) obliegenden Aufgaben eine Vergütung aus der Staatskasse nach Maßgabe dieses Gesetzes verlangen.
 - **(2)** <sup>1</sup>Eine weitere Vergütung im Sinne von Absatz 1 können die nach § 3 Satz 1 anerkannten Betreuungsvereine auch für eine im Freistaat Sachsen belegene Zweigstelle verlangen, sofern regional ein besonderer Bedarf besteht, weil in dem jeweiligen Amtsgerichtsbezirk weder ein anderer Betreuungsverein noch eine andere Zweigstelle ihren Sitz hat. <sup>2</sup>Die §§ 5 bis 8 gelten entsprechend. <sup>3</sup>Den besonderen regionalen Bedarf stellt die überörtliche Betreuungsbehörde im Rahmen des Bewilligungsverfahrens fest. <sup>4</sup>Die Feststellung gilt für jeweils drei Jahre.<sup>5</sup>
 
 ### § 5 Allgemeine Vergütungsvoraussetzungen
@@ -81,7 +81,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 10 Gleichstellung von Prüfungsleistungen mit Abschlüssen
 
-- Haben berufliche Betreuer Prüfungsleistungen erbracht, die nach § 5 dieses Gesetzes in der bis zum 31. Dezember 2022 geltenden Fassung oder nach den [§§ 1](https://www.revosax.sachsen.de/vorschrift/3727#p1) und 2 des [Ausführungsgesetzes zum Berufsvormündervergütungsgesetz](https://www.revosax.sachsen.de/vorschrift/3727#p2) vom 23. Juni 1999 (SächsGVBl. S. 333) in der bis zum 31. Dezember 2012 geltenden Fassung mit Abschlüssen gleichgestellt sind, sind die Prüfungsleistungen bei der Feststellung, nach welcher Vergütungstabelle nach § 8 Absatz 2 des [Vormünder- und Betreuervergütungsgesetzes](https://www.revosax.sachsen.de/federal_laws/791/redirect) vom 4. Mai 2021 (BGBl. I S. 882, 925), das durch Artikel 8 des Gesetzes vom 24. Juni 2022 (BGBl. I S. 959) geändert worden ist, sich die Vergütung richtet, entsprechend zu Grunde zu legen.<sup>11</sup>
+- Haben berufliche Betreuer Prüfungsleistungen erbracht, die nach § 5 dieses Gesetzes in der bis zum 31. Dezember 2022 geltenden Fassung oder nach den [§§ 1](https://www.revosax.sachsen.de/vorschrift/3727#p1) und 2 des [Ausführungsgesetzes zum Berufsvormündervergütungsgesetz](https://www.revosax.sachsen.de/vorschrift/3727#p2) vom 23. Juni 1999 (SächsGVBl. S. 333) in der bis zum 31. Dezember 2012 geltenden Fassung mit Abschlüssen gleichgestellt sind, sind die Prüfungsleistungen bei der Feststellung, nach welcher Vergütungstabelle nach § 8 Absatz 2 des [Vormünder- und Betreuervergütungsgesetzes](../../laws/germany/vbvg_2023.md) vom 4. Mai 2021 (BGBl. I S. 882, 925), das durch Artikel 8 des Gesetzes vom 24. Juni 2022 (BGBl. I S. 959) geändert worden ist, sich die Vergütung richtet, entsprechend zu Grunde zu legen.<sup>11</sup>
 
 ### § 11 Evaluierung
 
@@ -112,9 +112,9 @@ generated_by: "pipeline/germany/saxony.py"
 | 510 | mit 0 bis zu 5 Teilnehmern | 500,00 € |
 | 520 | mit 6 bis 20 Teilnehmern | 800,00 € |
 | 530 | mit mehr als 20 Teilnehmern | 1 200,00 € |
-| 600 | Laufende Vereinbarung mit einem ehrenamtlichen Betreuer über eine Begleitung und Unterstützung im Sinne von § 15 Absatz 1 Satz 1 Nummer 4, Absatz 2 [des Betreuungsorganisationsgesetzes](https://www.revosax.sachsen.de/federal_laws/1141/redirect) | 150,00 € |
+| 600 | Laufende Vereinbarung mit einem ehrenamtlichen Betreuer über eine Begleitung und Unterstützung im Sinne von § 15 Absatz 1 Satz 1 Nummer 4, Absatz 2 [des Betreuungsorganisationsgesetzes](../../laws/germany/btog.md) | 150,00 € |
 | 610 | Erhöhung der Vergütung, wenn der ehrenamtliche Betreuer, mit dem die Vereinbarung geschlossen wird, mehrere Betreuungen führt, für jedes weitere Verfahren | 50,00 € |
-| 620 | Laufende Vereinbarung mit einem Vorsorgebevollmächtigten über eine Begleitung und Unterstützung entsprechend § 15 Absatz 1 Satz 1 Nummer 4 und Absatz 2 [des Betreuungsorganisationsgesetzes](https://www.revosax.sachsen.de/federal_laws/1141/redirect) | 150,00 € |
+| 620 | Laufende Vereinbarung mit einem Vorsorgebevollmächtigten über eine Begleitung und Unterstützung entsprechend § 15 Absatz 1 Satz 1 Nummer 4 und Absatz 2 [des Betreuungsorganisationsgesetzes](../../laws/germany/btog.md) | 150,00 € |
 | 700 | Durchführung einer öffentlichen Veranstaltung zur Beratung und Unterstützung von Bevollmächtigten bei der Wahrnehmung ihrer Aufgaben⁴ |  |
 | 710 | mit 0 bis zu 5 Teilnehmern | 500,00 € |
 | 720 | mit 6 bis 20 Teilnehmern | 800,00 € |

@@ -164,16 +164,16 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **\*)** Nach dem Lehrplan Deutsch als Zweitsprache an allgemeinbildenden Schulen in der jeweils geltenden Fassung<br/>(siehe https://www.schule.sachsen.de/lpdb)
 
-- **1** § 3 geändert durch [Verordnung vom 16. September 2021](https://www.revosax.sachsen.de/vorschrift/19340) (SächsGVBl. S. 1145)
+- **1** § 3 geändert durch [Verordnung vom 16. September 2021](./sn-19340-aend-saechsschulnetzvo.md) (SächsGVBl. S. 1145)
 
-- **2** § 4 geändert durch [Verordnung vom 16. September 2021](https://www.revosax.sachsen.de/vorschrift/19340) (SächsGVBl. S. 1145)
+- **2** § 4 geändert durch [Verordnung vom 16. September 2021](./sn-19340-aend-saechsschulnetzvo.md) (SächsGVBl. S. 1145)
 
 - **3** § 5 geändert durch [Artikel 5 der Verordnung vom 8. Juli 2024](https://www.revosax.sachsen.de/vorschrift/20929#a5) (SächsGVBl. S. 650)
 
-- **4** § 10 geändert durch [Verordnung vom 16. September 2021](https://www.revosax.sachsen.de/vorschrift/19340) (SächsGVBl. S. 1145)
+- **4** § 10 geändert durch [Verordnung vom 16. September 2021](./sn-19340-aend-saechsschulnetzvo.md) (SächsGVBl. S. 1145)
 
-- **5** § 12 geändert durch [Verordnung vom 16. September 2021](https://www.revosax.sachsen.de/vorschrift/19340) (SächsGVBl. S. 1145)
+- **5** § 12 geändert durch [Verordnung vom 16. September 2021](./sn-19340-aend-saechsschulnetzvo.md) (SächsGVBl. S. 1145)
 
-- **6** § 14 geändert durch [Verordnung vom 16. September 2021](https://www.revosax.sachsen.de/vorschrift/19340) (SächsGVBl. S. 1145)
+- **6** § 14 geändert durch [Verordnung vom 16. September 2021](./sn-19340-aend-saechsschulnetzvo.md) (SächsGVBl. S. 1145)
 
-- **7** Anlage neu gefasst durch [Verordnung vom 16. September 2021](https://www.revosax.sachsen.de/vorschrift/19340) (SächsGVBl. S. 1145) und geändert durch [Artikel 5 der Verordnung vom 8. Juli 2024](https://www.revosax.sachsen.de/vorschrift/20929#a5) (SächsGVBl. S. 650)
+- **7** Anlage neu gefasst durch [Verordnung vom 16. September 2021](./sn-19340-aend-saechsschulnetzvo.md) (SächsGVBl. S. 1145) und geändert durch [Artikel 5 der Verordnung vom 8. Juli 2024](https://www.revosax.sachsen.de/vorschrift/20929#a5) (SächsGVBl. S. 650)

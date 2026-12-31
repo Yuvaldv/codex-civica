@@ -55,4 +55,4 @@ generated_by: "pipeline/germany/saxony.py"
 - <sup>1</sup>Diese Verordnung tritt am 1. Januar 2025 in Kraft. <sup>2</sup>Gleichzeitig tritt die Verordnung des Sächsischen Staatsministeriums für Wissenschaft und Kunst über die örtliche Zuständigkeit der Ämter für Ausbildungsförderung bei den Studentenwerken im Freistaat Sachsen vom 24. Juni 1999 (SächsGVBl. S. 417), die durch Artikel 2 der Verordnung vom 10. Juni 2008 (SächsGVBl. S. 435) geändert worden ist, außer Kraft.
 - Dresden, den 11. Juli 2024
 - Der Staatsminister für Wissenschaft, Kultur und Tourismus<br/>Sebastian Gemkow
-  - **1** § 1 geändert durch [Verordnung vom 27. Januar 2026](https://www.revosax.sachsen.de/vorschrift/21490) (SächsGVBl. S. 66)
+  - **1** § 1 geändert durch [Verordnung vom 27. Januar 2026](./sn-21490-aend-saechsbafoegzuvo.md) (SächsGVBl. S. 66)

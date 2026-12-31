@@ -177,7 +177,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **2.4** Sonstige Begriffsbestimmungen
   - **a)** Verfügbarkeit einer VS bedeutet, dass der berechtigte Zugriff gesichert sein muss, zum Beispiel durch hinterlegte Zweitschlüssel oder Sicherheitskopien bei elektronischer Darstellung.
   - **b)** Integrität einer VS, auch als Unversehrtheit bezeichnet, bedeutet die Sicherheit, dass eine VS unverändert und vollständig ist, zum Beispiel dass nicht eine Anlage der VS entnommen ist. Dies kann durch unzureichende Sicherung (einfaches Schloss) verursacht sein.
-  - **c)** Elektronische Signatur: Bei elektronischen Dateien kann durch kryptographische Methoden eine Kontrolle der Unversehrtheit erfolgen. Weiteres ist im [Signaturgesetz](https://www.revosax.sachsen.de/federal_laws/1012/redirect) und zugehörigen Vorschriften zu finden.
+  - **c)** Elektronische Signatur: Bei elektronischen Dateien kann durch kryptographische Methoden eine Kontrolle der Unversehrtheit erfolgen. Weiteres ist im [Signaturgesetz](../../laws/germany/vdg.md) und zugehörigen Vorschriften zu finden.
   - **d)** Datenträger sind Speichermedien für Computerdaten und -programme, zum Beispiel Disketten, Festplatten, CD.
   - **e)** Personal Digital Assistent (PDA) sind tragbare Kleinstcomputer.
   - **f)** Nichtflüchtige Speichermedien: Unterschieden wird zwischen Speichermedien, die beim Abschalten den gespeicherten Dateninhalt verlieren (zumeist innerhalb von Geräten verwendet) und nichtflüchtigen Speichern, bei denen der Inhalt meistens bis zum nächsten Einschalten erhalten bleibt, zum Beispiel Disketten, CD, Festplatten.
@@ -749,7 +749,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **44.4** War das LfV bei einem Vorkommnis nach Nummer 44.1 beteiligt, so hat es die Leitung der betreffenden Dienststelle unverzüglich über seine Feststellungen zu unterrichten. Die Dienststellenleitung trifft die gegebenenfalls noch erforderlichen Maßnahmen.
 
-- **44.5** Verstöße gegen die VSA können, auch wenn sie nicht nach den Bestimmungen des [Strafgesetzbuches](https://www.revosax.sachsen.de/federal_laws/372/redirect) zu verfolgen sind, disziplinarrechtlich geahndet werden oder arbeitsrechtliche Maßnahmen bis hin zu einer Kündigung nach sich ziehen.
+- **44.5** Verstöße gegen die VSA können, auch wenn sie nicht nach den Bestimmungen des [Strafgesetzbuches](../../laws/germany/stgb.md) zu verfolgen sind, disziplinarrechtlich geahndet werden oder arbeitsrechtliche Maßnahmen bis hin zu einer Kündigung nach sich ziehen.
 
 - **45.** Besondere Dienststellen
   - Dienststellen, die nach Feststellung des Staatsministeriums des Innern in besonderem Maße Ziel von Angriffen auf Vertraulichkeit, Integrität und Verfügbarkeit von VS sein können, treffen in Zusammenarbeit mit dem LfV weitere Sicherheitsvorkehrungen. Hierzu gehören insbesondere
@@ -804,7 +804,7 @@ generated_by: "pipeline/germany/saxony.py"
     - **a)** das Informationsaufkommen des Bundesnachrichtendienstes,
     - **b)** Zusammenstellungen, deren Einzelheiten GEHEIM eingestuft sind, die jedoch in ihrer Gesamtheit STRENG GEHEIM einzustufen sind.
   - **3.2** Eine Einstufung in GEHEIM kommt zum Beispiel in Betracht für
-    - **a)** Maßnahmen nach dem [Gesetz zur Beschränkung des Brief-, Post- und Fernmeldegeheimnisses](https://www.revosax.sachsen.de/federal_laws/966/redirect),
+    - **a)** Maßnahmen nach dem [Gesetz zur Beschränkung des Brief-, Post- und Fernmeldegeheimnisses](../../laws/germany/g10_2001.md),
     - **b)** Kryptodaten, die für die Verschlüsselung von VS-VERTRAULICH und höher eingestuften VS eingesetzt werden,
     - **c)** Zusammenstellungen, deren Einzelheiten VS-VERTRAULICH eingestuft sind, die jedoch in ihrer Gesamtheit GEHEIM einzustufen sind.
   - **3.3** Eine Einstufung in VS-VERTRAULICH kommt zum Beispiel in Betracht für

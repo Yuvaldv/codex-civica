@@ -28,7 +28,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **c)** Die Inanspruchnahme von Informanten und der Einsatz von V-Personen sind als zulässige Mittel der Strafverfolgung in der neueren Rechtsprechung des Bundesverfassungsgerichts, des Bundesgerichtshofs und der Obergerichte anerkannt.
 
-- **d)** Der Zeugenbeweis ist eines der wichtigsten Beweismittel, das die [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) zur Wahrheitserforschung zur Verfügung stellt. Die besondere Natur dieses Beweismittels gebietet es grundsätzlich, dass der Zeuge vor der Staatsanwaltschaft und/oder dem Gericht aussagt. Daher kann Informanten und V-Personen nur nach den folgenden Grundsätzen Vertraulichkeit beziehungsweise Geheimhaltung zugesichert werden.
+- **d)** Der Zeugenbeweis ist eines der wichtigsten Beweismittel, das die [Strafprozessordnung](../../laws/germany/stpo.md) zur Wahrheitserforschung zur Verfügung stellt. Die besondere Natur dieses Beweismittels gebietet es grundsätzlich, dass der Zeuge vor der Staatsanwaltschaft und/oder dem Gericht aussagt. Daher kann Informanten und V-Personen nur nach den folgenden Grundsätzen Vertraulichkeit beziehungsweise Geheimhaltung zugesichert werden.
 
 ### 2\. Begriffsbestimmungen
 
@@ -88,9 +88,9 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### 2\. Voraussetzungen und Verfahren
 
-- **a)** Der Einsatz Verdeckter Ermittler richtet sich nach den §§ 110a bis 110c und § 101 der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect).
+- **a)** Der Einsatz Verdeckter Ermittler richtet sich nach den §§ 110a bis 110c und § 101 der [Strafprozessordnung](../../laws/germany/stpo.md).
 
-- **b)** Verdeckte Ermittler dürfen keine Straftaten begehen. Eingriffe in Rechte Dritter sind ihnen nur im Rahmen der geltenden Gesetze gestattet. Als gesetzliche Generalermächtigung kann § 34 des [Strafgesetzbuches](https://www.revosax.sachsen.de/federal_laws/372/redirect) nicht herangezogen werden. Unberührt bleibt in Ausnahmefällen eine Rechtfertigung oder Entschuldigung des Verhaltens des einzelnen Polizeibeamten, zum Beispiel unter den Voraussetzungen der §§ 34, 35 des [Strafgesetzbuches](https://www.revosax.sachsen.de/federal_laws/372/redirect).
+- **b)** Verdeckte Ermittler dürfen keine Straftaten begehen. Eingriffe in Rechte Dritter sind ihnen nur im Rahmen der geltenden Gesetze gestattet. Als gesetzliche Generalermächtigung kann § 34 des [Strafgesetzbuches](../../laws/germany/stgb.md) nicht herangezogen werden. Unberührt bleibt in Ausnahmefällen eine Rechtfertigung oder Entschuldigung des Verhaltens des einzelnen Polizeibeamten, zum Beispiel unter den Voraussetzungen der §§ 34, 35 des [Strafgesetzbuches](../../laws/germany/stgb.md).
 
 - **c)** Bei Verletzungen von Rechtsgütern, die zur Disposition des Berechtigten stehen, kann die Rechtswidrigkeit auch unter dem Gesichtspunkt der mutmaßlichen Einwilligung entfallen.
 
@@ -98,14 +98,14 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **e)** Beim Einsatz auftretende materiell- oder verfahrensrechtliche Probleme trägt die Polizei an die Staatsanwaltschaft heran. Die Staatsanwaltschaft trifft ihre Entscheidung in enger und vertrauensvoller Zusammenarbeit mit der Polizei.
 
-- **f)** Der Verdeckte Ermittler ist von der Strafverfolgungspflicht gemäß § 163 der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) nicht befreit.
+- **f)** Der Verdeckte Ermittler ist von der Strafverfolgungspflicht gemäß § 163 der [Strafprozessordnung](../../laws/germany/stpo.md) nicht befreit.
   - **aa)** Aus kriminaltaktischen Erwägungen können Ermittlungsmaßnahmen, die in den Auftrag des Verdeckten Ermittlers fallen, zurückgestellt werden.
   - **bb)** Neu hinzukommenden zureichenden Anhaltspunkten für strafbare Handlungen braucht der Verdeckte Ermittler solange nicht nachzugehen, als dies ohne Gefährdung seiner Ermittlungen nicht möglich ist; dies gilt nicht, wenn sofortige Ermittlungsmaßnahmen wegen der Schwere der neu entdeckten Tat geboten sind.
   - **cc)** In den Fällen der Doppelbuchstaben aa und bb ist die Zustimmung der Staatsanwaltschaft herbeizuführen. Kann die Zustimmung nicht rechtzeitig herbeigeführt werden, so ist die Staatsanwaltschaft unverzüglich zu unterrichten. Buchstabe e gilt entsprechend.
 
 - **g)** Die Staatsanwaltschaft fertigt über die Gespräche mit der Polizei, über die Mitwirkung des Verdeckten Ermittlers und über die getroffenen Entscheidungen – ohne Nennung des Namens des Verdeckten Ermittlers – Vermerke, die gesondert zu verwahren sind. Vertrauliche Behandlung ist sicherzustellen. Die Polizei verfährt entsprechend.
 
-- **h)** Die Entscheidungen nach § 101 Absatz 2 und 4 Satz 1 Nummer 8 sowie Absatz 5 bis 7 der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) trifft die Staatsanwaltschaft im Benehmen mit der Polizei. Buchstabe c Satz 1 gilt entsprechend. Die Staatsanwaltschaft setzt die Polizei über ihre Entscheidung vor deren Ausführung in Kenntnis.
+- **h)** Die Entscheidungen nach § 101 Absatz 2 und 4 Satz 1 Nummer 8 sowie Absatz 5 bis 7 der [Strafprozessordnung](../../laws/germany/stpo.md) trifft die Staatsanwaltschaft im Benehmen mit der Polizei. Buchstabe c Satz 1 gilt entsprechend. Die Staatsanwaltschaft setzt die Polizei über ihre Entscheidung vor deren Ausführung in Kenntnis.
 
 - **i)** Die Ermittlungstätigkeit sonstiger nicht offen ermittelnder Polizeibeamter richtet sich nach den allgemeinen Bestimmungen. Ergibt sich im Einzelfall die Notwendigkeit, deren Identität im Strafverfahren geheim zu halten, so ist für den Einsatz die Zustimmung der Staatsanwaltschaft einzuholen. Ist diese nicht rechtzeitig zu erlangen, ist die Staatsanwaltschaft unverzüglich zu unterrichten; sie entscheidet, ob der Einsatz fortgeführt werden soll. Der Staatsanwalt, der für die Entscheidung über die Zustimmung zu dem Einsatz zuständig ist, kann verlangen, dass ihm gegenüber die Identität des nicht offen ermittelnden Polizeibeamten offenbart wird. Geheimhaltung ist zu gewährleisten.
 

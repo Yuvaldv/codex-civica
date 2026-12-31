@@ -87,7 +87,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## VI. Förmliche Verpflichtung nichtbeamteter Personen
 
-- Wirken private Unternehmen, zum Beispiel Architektur- oder Ingenieurbüros, bei der Ausführung von Aufgaben der öffentlichen Hand mit, sind erforderlichenfalls die einzelnen Arbeitnehmer dieser Unternehmen nach dem [Verpflichtungsgesetz](https://www.revosax.sachsen.de/federal_laws/420/redirect) vom 2. März 1974 (BGBl. I S. 469, 547), das durch § 1 Nummer 4 des Gesetzes vom 15. August 1974 (BGBl. I S. 1942) geändert worden ist, in der jeweils geltenden Fassung, auf die gewissenhafte Erfüllung ihrer Obliegenheiten aus dem Auftrag zu verpflichten (zum Muster einer Verpflichtungserklärung siehe Anlage). Das Gleiche gilt für Privatpersonen, die bei der Ausführung von Aufgaben der öffentlichen Hand mitwirken.
+- Wirken private Unternehmen, zum Beispiel Architektur- oder Ingenieurbüros, bei der Ausführung von Aufgaben der öffentlichen Hand mit, sind erforderlichenfalls die einzelnen Arbeitnehmer dieser Unternehmen nach dem [Verpflichtungsgesetz](../../laws/germany/verpflg.md) vom 2. März 1974 (BGBl. I S. 469, 547), das durch § 1 Nummer 4 des Gesetzes vom 15. August 1974 (BGBl. I S. 1942) geändert worden ist, in der jeweils geltenden Fassung, auf die gewissenhafte Erfüllung ihrer Obliegenheiten aus dem Auftrag zu verpflichten (zum Muster einer Verpflichtungserklärung siehe Anlage). Das Gleiche gilt für Privatpersonen, die bei der Ausführung von Aufgaben der öffentlichen Hand mitwirken.
 
 ## VII. Inkrafttreten
 

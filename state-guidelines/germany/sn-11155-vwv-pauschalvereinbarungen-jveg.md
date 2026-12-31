@@ -20,23 +20,23 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## I.
 
-- Mit Sachverständigen, Dolmetschern und Übersetzern, die durch die Gerichte und Staatsanwaltschaften häufiger herangezogen werden, sollen im Interesse einer sparsamen Haushaltsführung soweit wie möglich Vereinbarungen über die zu gewährende Vergütung nach § 14 des Gesetzes über die Vergütung von Sachverständigen, Dolmetscherinnen, Dolmetschern, Übersetzerinnen und Übersetzern sowie die Entschädigung von ehrenamtlichen Richterinnen, ehrenamtlichen Richtern, Zeuginnen, Zeugen und Dritten ( [Justizvergütungs- und -entschädigungsgesetz](https://www.revosax.sachsen.de/federal_laws/257/redirect)  – [JVEG](https://www.revosax.sachsen.de/federal_laws/257/redirect)) vom 5. Mai 2004 (BGBl. I S. 718, 776), das zuletzt durch Artikel 7 Abs. 3 des Gesetzes vom 30. Juli 2009 (BGBl. I S. 2449, 2470) geändert worden ist, in der jeweils geltenden Fassung, geschlossen werden.
+- Mit Sachverständigen, Dolmetschern und Übersetzern, die durch die Gerichte und Staatsanwaltschaften häufiger herangezogen werden, sollen im Interesse einer sparsamen Haushaltsführung soweit wie möglich Vereinbarungen über die zu gewährende Vergütung nach § 14 des Gesetzes über die Vergütung von Sachverständigen, Dolmetscherinnen, Dolmetschern, Übersetzerinnen und Übersetzern sowie die Entschädigung von ehrenamtlichen Richterinnen, ehrenamtlichen Richtern, Zeuginnen, Zeugen und Dritten ( [Justizvergütungs- und -entschädigungsgesetz](../../laws/germany/jveg.md)  – [JVEG](../../laws/germany/jveg.md)) vom 5. Mai 2004 (BGBl. I S. 718, 776), das zuletzt durch Artikel 7 Abs. 3 des Gesetzes vom 30. Juli 2009 (BGBl. I S. 2449, 2470) geändert worden ist, in der jeweils geltenden Fassung, geschlossen werden.
 
 ## II.
 
-- **1.** Die Befugnis zum Abschluss von Vereinbarungen nach § 14 [JVEG](https://www.revosax.sachsen.de/federal_laws/257/redirect) wird für die jeweilige Gerichtsbarkeit übertragen auf:
+- **1.** Die Befugnis zum Abschluss von Vereinbarungen nach § 14 [JVEG](../../laws/germany/jveg.md) wird für die jeweilige Gerichtsbarkeit übertragen auf:
   - **a.** Den Präsidenten des Oberlandesgerichts Dresden,
   - **b.** Den Präsidenten des Sächsischen Finanzgerichts,
   - **c.** Den Präsidenten des Sächsischen Landesarbeitsgerichts,
   - **d.** Den Präsidenten des Sächsischen Landessozialgerichts,
   - **e.** Den Präsidenten des Sächsischen Oberverwaltungsgerichts.
-    - Für den Bereich der Staatsanwaltschaft wird die Befugnis zum Abschluss von Vereinbarungen nach § 14 [JVEG](https://www.revosax.sachsen.de/federal_laws/257/redirect) auf den Generalstaatsanwalt des Freistaates Sachsen übertragen.
+    - Für den Bereich der Staatsanwaltschaft wird die Befugnis zum Abschluss von Vereinbarungen nach § 14 [JVEG](../../laws/germany/jveg.md) auf den Generalstaatsanwalt des Freistaates Sachsen übertragen.
 
 - **2.** Die Befugnis kann auf die Präsidenten und Direktoren der nachgeordneten Gerichte und auf die Leitenden Oberstaatsanwälte der Staatsanwaltschaften für deren jeweiligen Zuständigkeitsbereich weiter übertragen werden.
 
 ## III.
 
-- Vor Inkrafttreten dieser Verwaltungsvorschrift abgeschlossene Vereinbarungen nach § 14 [JVEG](https://www.revosax.sachsen.de/federal_laws/257/redirect) bleiben von dieser Verwaltungsvorschrift unberührt.
+- Vor Inkrafttreten dieser Verwaltungsvorschrift abgeschlossene Vereinbarungen nach § 14 [JVEG](../../laws/germany/jveg.md) bleiben von dieser Verwaltungsvorschrift unberührt.
 
 ## IV.
 

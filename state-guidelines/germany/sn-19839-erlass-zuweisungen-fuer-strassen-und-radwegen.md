@@ -41,10 +41,10 @@ generated_by: "pipeline/germany/saxony.py"
 - **2.1** Im Rahmen der Instandsetzung, Erneuerungs- und Erstellungsmaßnahmen sind die pauschalen Zuweisungen für folgende Kosten einzusetzen:
   - **a)** die Baukosten für den Straßenkörper (der auch die unselbstständigen Rad- und Gehwege umfasst) und das Zubehör,
   - **b)** Baukosten für selbstständige Radwege,
-  - **c)** die Kosten für Ingenieurleistungen nach der [Honorarordnung für Architekten und Ingenieure](https://www.revosax.sachsen.de/federal_laws/240/redirect) in der jeweils geltenden Fassung sowie Verwaltungskosten Dritter,
-  - **d)** ein von dem Träger der Straßenbaulast auf gesetzlicher Grundlage (zum Beispiel gemäß dem [Eisenbahnkreuzungsgesetz](https://www.revosax.sachsen.de/federal_laws/766/redirect)) zu leistender Vorteilsausgleich,
+  - **c)** die Kosten für Ingenieurleistungen nach der [Honorarordnung für Architekten und Ingenieure](../../regulations/germany/hoai_2013.md) in der jeweils geltenden Fassung sowie Verwaltungskosten Dritter,
+  - **d)** ein von dem Träger der Straßenbaulast auf gesetzlicher Grundlage (zum Beispiel gemäß dem [Eisenbahnkreuzungsgesetz](../../laws/germany/ebkrg.md)) zu leistender Vorteilsausgleich,
   - **e)** Beteiligungskosten für Entwässerungseinrichtungen nach § 23 Absatz 5 des [Sächsischen Straßengesetzes](https://www.revosax.sachsen.de/vorschrift/4785#p23) und/oder Nummer 14 der Richtlinien für die rechtliche Behandlung von Ortsdurchfahrten im Zuge der Bundesstraßen – Ortsdurchfahrtenrichtlinien – (ODR) in der jeweils geltenden Fassung,
-  - **f)** die Kosten für Maßnahmen gemäß dem [Bundesnaturschutzgesetz](https://www.revosax.sachsen.de/federal_laws/860/redirect) und dem Sächsischen Naturschutzgesetz einschließlich Fertigstellungs- und Entwicklungspflege, die nicht länger als drei Jahre nach Fertigstellung der Baumaßnahme (Abnahme nach Vergabe- und Vertragsordnung für Bauleistungen \[VOB\]) anfallen,
+  - **f)** die Kosten für Maßnahmen gemäß dem [Bundesnaturschutzgesetz](../../laws/germany/bnatschg_2009.md) und dem Sächsischen Naturschutzgesetz einschließlich Fertigstellungs- und Entwicklungspflege, die nicht länger als drei Jahre nach Fertigstellung der Baumaßnahme (Abnahme nach Vergabe- und Vertragsordnung für Bauleistungen \[VOB\]) anfallen,
   - **g)** die Kosten für aktive und passive Schallschutzmaßnahmen nach den Grundsätzen der Lärmvorsorge mit gesetzlicher Verpflichtung,
   - **h)** die Kosten für die Erfassung und Übernahme der Daten in die Straßendatenbank für Bundes-, Staats-, und Kreisstraßen, in kommunale elektronische Bestandsverzeichnisse und in das Kataster für Radverkehrsanlagen,
   - **i)** die Gestehungskosten des Grunderwerbs,
@@ -52,7 +52,7 @@ generated_by: "pipeline/germany/saxony.py"
     - **aa)** die Kosten für Umleitungsstrecken einschließlich der eventuell notwendig werdenden Wiederherstellung des früheren Zustandes sowie der Beseitigung wesentlicher durch die Umleitung verursachter Schäden,
     - **bb)** die Kosten für Sicherungen/Änderungen an Verkehrs-, Ver- oder Entsorgungsanlagen, die der Straßenbaulastträger auf Grund einer gesetzlichen Entschädigungspflicht zu tragen hat,
   - **k)** die Kosten für die infolge der Bauausführung notwendige vorübergehende Inanspruchnahme von Grundstücken, insbesondere die Herrichtung der betroffenen Grundstücke nach den Grundsätzen des Entschädigungsrechtes,
-  - **l)** die Kosten im Zusammenhang mit der bedarfsgerechten Verlegung geeigneter passiver Netzinfrastrukturen und deren Ausstattung mit Glasfaserkabeln nach § 77i Absatz 7 des [Telekommunikationsgesetzes](https://www.revosax.sachsen.de/federal_laws/394/redirect) vom 22. Juni 2004 (BGBl. I S. 1190), das zuletzt durch Artikel 30 des Gesetzes vom 5. Juli 2021 (BGBl. I S. 3338) geändert worden ist, in der jeweils geltenden Fassung,
+  - **l)** die Kosten im Zusammenhang mit der bedarfsgerechten Verlegung geeigneter passiver Netzinfrastrukturen und deren Ausstattung mit Glasfaserkabeln nach § 77i Absatz 7 des [Telekommunikationsgesetzes](../../laws/germany/tkg_2021.md) vom 22. Juni 2004 (BGBl. I S. 1190), das zuletzt durch Artikel 30 des Gesetzes vom 5. Juli 2021 (BGBl. I S. 3338) geändert worden ist, in der jeweils geltenden Fassung,
   - **m)** als Eigenmittel im Rahmen der Beantragung von Fördermitteln.
 
 - **2.2** Die Mittel nach § 20a des [Sächsischen Finanzausgleichsgesetzes](https://www.revosax.sachsen.de/vorschrift/5402#p20a) dürfen nicht verwendet werden für:
@@ -62,7 +62,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **b)** Kosten für den Erwerb und die Entschädigung solcher Grundstücke und Grundstücksteile, die nicht unmittelbar für das Vorhaben benötigt werden. Dies gilt nicht für Grundstücksteile, die nicht mehr selbständig nutzbar wären.
   - **c)** Kosten für Bepflanzungen, die über eine den Erfordernissen des Natur- und Landschaftsschutzes gemäß § 28 Absatz 1 des [Sächsischen Straßengesetzes](https://www.revosax.sachsen.de/vorschrift/4785#p28) entsprechende landschaftsgerechte Bepflanzung hinausgehen, soweit sie nicht unmittelbar Verkehrszwecken oder der Straße selbst dienen (zum Beispiel Blendschutz, optische Führung, Schutz vor Schneeverwehungen, Erosionsschutz, Böschungsbefestigung),
   - **d)** Kosten, die über projektbezogene Vorgaben des Denkmalschutzes hinausgehen (zum Beispiel Pflasterung),
-  - **e)** Kosten für die Unterhaltung der Verkehrsanlagen (zum Beispiel Ablösungsbeträge und Kosten für die Erhaltungs- und Betriebslast nach § 15 Absatz 4 des [Eisenbahnkreuzungsgesetzes](https://www.revosax.sachsen.de/federal_laws/766/redirect)),
+  - **e)** Kosten für die Unterhaltung der Verkehrsanlagen (zum Beispiel Ablösungsbeträge und Kosten für die Erhaltungs- und Betriebslast nach § 15 Absatz 4 des [Eisenbahnkreuzungsgesetzes](../../laws/germany/ebkrg.md)),
   - **f)** Finanzierungskosten (zum Beispiel Beschaffung der Finanzierungsmittel, Bauzinsen, Zinsen im Zusammenhang mit Grunderwerb, Spesen).
 
 ## 3\. Inkrafttreten, Außerkrafttreten

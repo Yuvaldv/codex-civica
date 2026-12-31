@@ -16,7 +16,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## Verwaltungsvorschrift des Sächsischen Staatsministeriums der Justiz über die Auftragsverarbeitung in der sächsischen Justiz (VwV Auftragsverarbeitung)
 
-- erlassen als Großbuchstabe A der [VwV des SMJus zur Änderung der Auftragsverarbeitung in der sächsischen Justiz](https://www.revosax.sachsen.de/vorschrift/18142)
+- erlassen als Großbuchstabe A der [VwV des SMJus zur Änderung der Auftragsverarbeitung in der sächsischen Justiz](./sn-18142-vwv-auftragsverarbeitung-und-aend-vwvit-justiz.md)
 
 - Vom 24. April 2019
 

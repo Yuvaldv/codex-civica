@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Rechtsbereinigt mit Stand vom 1. März 2012
 
-- Auf Grund von § 106 Abs. 2 Satz 1 des [Gesetzes gegen Wettbewerbsbeschränkungen](https://www.revosax.sachsen.de/federal_laws/879/redirect) ([GWB](https://www.revosax.sachsen.de/federal_laws/879/redirect)) in der Fassung der Bekanntmachung vom 26. August 1998 (BGBl. I S. 2546) wird verordnet:
+- Auf Grund von § 106 Abs. 2 Satz 1 des [Gesetzes gegen Wettbewerbsbeschränkungen](../../laws/germany/gwb.md) ([GWB](../../laws/germany/gwb.md)) in der Fassung der Bekanntmachung vom 26. August 1998 (BGBl. I S. 2546) wird verordnet:
 
 ### § 1  Anwendungsbereich
 
@@ -41,4 +41,4 @@ generated_by: "pipeline/germany/saxony.py"
 - Dresden, den 23. März 1999
 - Der Ministerpräsident <br/> Prof. Dr. Kurt Biedenkopf
 - Der Staatsminister für Wirtschaft und Arbeit <br/> Dr. Kajo Schommer
-  - **1** § 2 geändert durch [Verordnung vom 31. März 2004](https://www.revosax.sachsen.de/Text.link?stid=5145) (SächsGVBl. S. 135) und durch [Artikel 21 der Verordnung vom 2. März 2012](https://www.revosax.sachsen.de/Text.link?stid=15154&jabs=a21) (SächsGVBl. S. 163, 169)
+  - **1** § 2 geändert durch [Verordnung vom 31. März 2004](https://www.revosax.sachsen.de/Text.link?stid=5145) (SächsGVBl. S. 135) und durch [Artikel 21 der Verordnung vom 2. März 2012](../../state-guidelines/germany/sn-15154-aend-vo-festsetzungen-nsg.md) (SächsGVBl. S. 163, 169)

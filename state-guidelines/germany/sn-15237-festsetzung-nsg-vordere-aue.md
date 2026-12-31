@@ -60,7 +60,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **2.** Straßen, Wege, Pfade, Steige, Plätze oder sonstige Verkehrsanlagen anzulegen, Leitungen ober- oder unterirdisch zu verlegen oder Anlagen dieser Art zu verändern;
   - **3.** Handlungen vorzunehmen, die den Boden in seiner Gestalt, Struktur und Beschaffenheit verändern oder verändern können;
   - **4.** Abfälle oder sonstige Materialien einzubringen oder zu lagern;
-  - **5.** Gewässer oder deren Ufer im Sinne von § 31 Abs. 2 des [Gesetzes zur Ordnung des Wasserhaushalts](https://www.revosax.sachsen.de/federal_laws/438/redirect)  ([Wasserhaushaltsgesetz](https://www.revosax.sachsen.de/federal_laws/438/redirect) –  [WHG](https://www.revosax.sachsen.de/federal_laws/438/redirect)) in der Fassung der Bekanntmachung vom 19. August 2002 (BGBl. I S. 3245) herzustellen, zu beseitigen oder wesentlich umzugestalten;
+  - **5.** Gewässer oder deren Ufer im Sinne von § 31 Abs. 2 des [Gesetzes zur Ordnung des Wasserhaushalts](../../laws/germany/whg_2009.md)  ([Wasserhaushaltsgesetz](../../laws/germany/whg_2009.md) –  [WHG](../../laws/germany/whg_2009.md)) in der Fassung der Bekanntmachung vom 19. August 2002 (BGBl. I S. 3245) herzustellen, zu beseitigen oder wesentlich umzugestalten;
   - **6.** Plakate, Bild- oder Schrifttafeln aufzustellen oder anzubringen, Markierungszeichen aufzustellen oder auf im Schutzgebiet befindliche Objekte aufzuzeichnen;
   - **7.** Pflanzen oder Pflanzenteile einzubringen, zu entnehmen, zu beschädigen oder zu zerstören sowie Weihnachtsbaum- und Schmuckreisigkulturen anzulegen;
   - **8.** Tiere einzubringen, Tieren nachzustellen, Tiere zu beunruhigen, zu fangen, anzulocken, zu verletzen, zu töten oder Puppen, Larven, Eier oder Nester sowie sonstige Brut-, Wohn- und Zufluchtsstätten dieser Tiere zu entfernen, zu beschädigen oder zu zerstören;
@@ -120,7 +120,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **2.** entgegen § 4 Abs. 2 Nr. 2 Straßen, Wege, Pfade, Steige, Plätze oder sonstige Verkehrsanlagen anlegt, Leitungen ober- oder unterirdisch verlegt oder Anlagen dieser Art verändert;
   - **3.** entgegen § 4 Abs. 2 Nr. 3 Handlungen vornimmt, die den Boden in seiner Gestalt, Struktur und Beschaffenheit verändern oder verändern können;
   - **4.** entgegen § 4 Abs. 2 Nr. 4 Abfälle oder sonstige Materialien einbringt oder lagert;
-  - **5.** entgegen § 4 Abs. 2 Nr. 5 Gewässer oder deren Ufer im Sinne von § 31 Abs. 2 [WHG](https://www.revosax.sachsen.de/federal_laws/438/redirect) herstellt, beseitigt oder wesentlich umgestaltet;
+  - **5.** entgegen § 4 Abs. 2 Nr. 5 Gewässer oder deren Ufer im Sinne von § 31 Abs. 2 [WHG](../../laws/germany/whg_2009.md) herstellt, beseitigt oder wesentlich umgestaltet;
   - **6.** entgegen § 4 Abs. 2 Nr. 6 Plakate, Bild- oder Schrifttafeln aufstellt oder anbringt, Markierungszeichen aufstellt oder auf im Schutzgebiet befindliche Objekte aufzeichnet;
   - **7.** entgegen § 4 Abs. 2 Nr. 7 Pflanzen oder Pflanzenteile einbringt, entnimmt, beschädigt oder zerstört sowie Weihnachtsbaum- und Schmuckreisigkulturen anlegt;
   - **8.** entgegen § 4 Abs. 2 Nr. 8 Tiere einbringt, Tieren nachstellt, Tiere beunruhigt, fängt, anlockt, verletzt, tötet oder Puppen, Larven, Eier oder Nester sowie sonstige Brut-, Wohn- und Zufluchtsstätten dieser Tiere entfernt, beschädigt oder zerstört;

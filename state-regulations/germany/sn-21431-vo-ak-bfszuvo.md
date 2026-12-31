@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Das Staatsministerium für Soziales, Gesundheit und Gesellschaftlichen Zusammenhalt verordnet aufgrund
   - **–** des § 16 Absatz 1 Satz 2 Nummer 2 des [Sächsischen Verwaltungsorganisationsgesetzes](https://www.revosax.sachsen.de/vorschrift/4355#p16) vom 25. November 2003 (SächsGVBl. S. 899), das zuletzt durch Artikel 9 des Gesetzes vom 27. Juni 2025 (SächsGVBl. S. 285) geändert worden ist, und
-  - **–** des § 36 Absatz 2 Satz 1 des [Gesetzes über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect) in der Fassung der Bekanntmachung vom 19. Februar 1987 (BGBl. I S. 602), das zuletzt durch Artikel 4 des Gesetzes vom 17. Juli 2025 (BGBl. 2025 I Nr. 163) geändert worden ist, sowie
+  - **–** des § 36 Absatz 2 Satz 1 des [Gesetzes über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md) in der Fassung der Bekanntmachung vom 19. Februar 1987 (BGBl. I S. 602), das zuletzt durch Artikel 4 des Gesetzes vom 17. Juli 2025 (BGBl. 2025 I Nr. 163) geändert worden ist, sowie
   - **–** des § 16 Nummer 1 der [Ordnungswidrigkeiten-Zuständigkeitsverordnung](https://www.revosax.sachsen.de/vorschrift/14024#p16) vom 16. Juni 2014 (SächsGVBl. S. 342), die zuletzt durch die Verordnung vom 22. Oktober 2024 (SächsGVBl. S. 907) geändert worden ist:
 
 ### Artikel 1 Außerkrafttreten

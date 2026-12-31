@@ -7,7 +7,6 @@ text_from: "2027-01-01"
 status: "Sächsische Forstdienstkleidungsverordnung vom 4. Dezember 2026 (SächsGVBl. S. 416)"
 classification: "650"
 text_version: "consolidated"
-pictures_missing: 2
 source_name: "REVOSax (Sächsische Staatskanzlei)"
 source_url: "https://www.revosax.sachsen.de/vorschrift/21767-Saechsische-Forstdienstkleidungsverordnung"
 source_retrieved_at: "2026-12-31"
@@ -96,7 +95,7 @@ generated_by: "pipeline/germany/saxony.py"
 ## Dienstabzeichen für Forstbedienstete in den Forstbehörden
 
 - **1.** Bedienstete des Freistaates Sachsen der Personengruppe nach § 1 Absatz 1, die zum Tragen von Dienstkleidung verpflichtet sind, tragen als Dienstabzeichen das kleine Wappen des Freistaates Sachsen mit der hellen Aufschrift „Forstverwaltung“ auf einfarbig dunkelgrünem, hell umrandetem Untergrund, gemäß dem nachstehenden Muster.
-  - Dienstabzeichen für Forstbedienstete in den Forstbehörden (nur im Original)
+  - <img src="/img/germany/sachsen/38309.jpg" alt="Dienstabzeichen für Forstbedienstete in den Forstbehörden" />
 
 - **2.** Bedienstete der Körperschaften der Personengruppe nach § 1 Absatz 1, die zum Tragen von Dienstkleidung verpflichtet sind, tragen an Stelle des Wappens des Freistaats Sachsen das Wappen ihres Dienstherrn mit der hellen Aufschrift „Forstverwaltung“ oder „Forstbehörde“.
 
@@ -107,6 +106,6 @@ generated_by: "pipeline/germany/saxony.py"
 ## Abzeichen für Forstschutzbeauftragte
 
 - **1.** Forstschutzbeauftragte, die kein Dienstabzeichen nach Anlage 1 tragen, tragen das kleine Wappen des Freistaates Sachsen mit der hellen Aufschrift „Forstschutz“, gemäß dem nachstehenden Muster.
-  - Abzeichen für Forstschutzbeauftragte (nur im Original)
+  - <img src="/img/germany/sachsen/38310.jpg" alt="Abzeichen für Forstschutzbeauftragte" />
 
 - **2.** Das Abzeichen wird als Ärmelabzeichen auf der Mitte des linken Ärmels (etwa 10 bis 15 cm von der Achselnaht entfernt) oder als Brustabzeichen auf Jacken und Hemden, Blusen oder Poloshirts getragen, so dass es bei der Dienstausübung sichtbar ist. Im Fall des § 5 wird das Abzeichen unter dem Abzeichen nach § 5 getragen.

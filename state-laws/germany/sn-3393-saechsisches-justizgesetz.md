@@ -230,18 +230,18 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 10  Mitgliedschaft im Richterwahlausschuss
 
-- Der Staatsminister der Justiz ist im Richterwahlausschuss Mitglied kraft Amtes für das Verfahren nach § 1 Absatz 3 des [Richterwahlgesetzes](https://www.revosax.sachsen.de/federal_laws/790/redirect) in der im Bundesgesetzblatt Teil III, Gliederungsnummer 301-2, veröffentlichten bereinigten Fassung, das zuletzt durch Artikel 133 Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist, in der jeweils geltenden Fassung.<sup>9</sup>
+- Der Staatsminister der Justiz ist im Richterwahlausschuss Mitglied kraft Amtes für das Verfahren nach § 1 Absatz 3 des [Richterwahlgesetzes](../../laws/germany/riwg.md) in der im Bundesgesetzblatt Teil III, Gliederungsnummer 301-2, veröffentlichten bereinigten Fassung, das zuletzt durch Artikel 133 Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist, in der jeweils geltenden Fassung.<sup>9</sup>
 
 #### § 11  Urkundsbeamte der Geschäftsstelle
 
-- **(1)** Durch die Präsidenten und Direktoren der Gerichte und die Leiter der Staatsanwaltschaften kann mit den Aufgaben eines Urkundsbeamten der Geschäftsstelle neben den in § 153 Absatz 2 und 3 des Gerichtsverfassungsgesetzes Genannten auch betraut werden, wer auf dem Sachgebiet, das ihm übertragen werden soll, einen Wissens- und Leistungsstand aufweist, der dem durch die Ausbildung nach § 153 Absatz 2 des [Gerichtsverfassungsgesetzes](https://www.revosax.sachsen.de/federal_laws/218/redirect) vermittelten Stand mindestens gleichwertig ist.
+- **(1)** Durch die Präsidenten und Direktoren der Gerichte und die Leiter der Staatsanwaltschaften kann mit den Aufgaben eines Urkundsbeamten der Geschäftsstelle neben den in § 153 Absatz 2 und 3 des Gerichtsverfassungsgesetzes Genannten auch betraut werden, wer auf dem Sachgebiet, das ihm übertragen werden soll, einen Wissens- und Leistungsstand aufweist, der dem durch die Ausbildung nach § 153 Absatz 2 des [Gerichtsverfassungsgesetzes](../../laws/germany/gvg.md) vermittelten Stand mindestens gleichwertig ist.
 - **(2)** Die Betrauung nach Absatz 1 sowie deren Änderung oder Aufhebung sollen schriftlich erfolgen.<sup>10</sup>
 
 #### § 12  Zuständigkeit zur Betrauung von Bereichsrechtspflegern
 
-- **(1)** <sup>1</sup>In den Fällen des § 34 Absatz 3 des [Rechtspflegergesetzes](https://www.revosax.sachsen.de/federal_laws/334/redirect) in der Fassung der Bekanntmachung vom 14. April 2013 (BGBl. I S. 778; 2014 I S. 46), das zuletzt durch Artikel 9 des Gesetzes vom 4. April 2016 (BGBl. I S. 558) geändert worden ist, in der jeweils geltenden Fassung, übertragen die Präsidenten und Direktoren der Gerichte und die Leiter der Staatsanwaltschaften die Rechtspflegeraufgaben. <sup>2</sup>Die Übertragung hat schriftlich zu erfolgen.
+- **(1)** <sup>1</sup>In den Fällen des § 34 Absatz 3 des [Rechtspflegergesetzes](../../laws/germany/rpflg_1969.md) in der Fassung der Bekanntmachung vom 14. April 2013 (BGBl. I S. 778; 2014 I S. 46), das zuletzt durch Artikel 9 des Gesetzes vom 4. April 2016 (BGBl. I S. 558) geändert worden ist, in der jeweils geltenden Fassung, übertragen die Präsidenten und Direktoren der Gerichte und die Leiter der Staatsanwaltschaften die Rechtspflegeraufgaben. <sup>2</sup>Die Übertragung hat schriftlich zu erfolgen.
 - **(2)** <sup>1</sup>Die Übertragung nach Absatz 1 Satz 1 kann jederzeit aufgehoben oder geändert werden. <sup>2</sup>Absatz 1 Satz 2 gilt entsprechend.
-- **(3)** Die Präsidenten und Direktoren der Gerichte sowie die Leiter der Staatsanwaltschaften sind zuständig für die Aufhebung der Betrauung nach § 34 Absatz 2 des [Rechtspflegergesetzes](https://www.revosax.sachsen.de/federal_laws/334/redirect).<sup>11</sup>
+- **(3)** Die Präsidenten und Direktoren der Gerichte sowie die Leiter der Staatsanwaltschaften sind zuständig für die Aufhebung der Betrauung nach § 34 Absatz 2 des [Rechtspflegergesetzes](../../laws/germany/rpflg_1969.md).<sup>11</sup>
 
 #### § 12a Wahrnehmung amtsanwaltlicher Aufgaben
 
@@ -254,7 +254,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 13a Informationsrecht der Presse
 
-- <sup>1</sup>Vertreter der Presse und des Rundfunks, die sich als solche ausweisen, können fortlaufende Informationen darüber verlangen, welche öffentlichen mündlichen Verhandlungen in der jeweiligen Folgewoche an dem Gericht stattfinden. <sup>2</sup>Zur Erfüllung dieser Pflicht können Gerichte Terminslisten, die zum Zweck der Herstellung der Öffentlichkeit im Sinne von § 169 Absatz 1 Satz 1 des [Gerichtsverfassungsgesetzes](https://www.revosax.sachsen.de/federal_laws/218/redirect), auch in Verbindung mit § 55 der [Verwaltungsgerichtsordnung](https://www.revosax.sachsen.de/federal_laws/428/redirect), § 61 Absatz 1 des [Sozialgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/359/redirect) oder § 52 Absatz 1 der [Finanzgerichtsordnung](https://www.revosax.sachsen.de/federal_laws/169/redirect), oder im Sinne von § 52 Satz 1 des [Arbeitsgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/59/redirect) erstellt wurden, übersenden. <sup>3</sup>Übersandte Terminslisten dürfen nur zur Berichterstattung über die darauf verzeichneten mündlichen Verhandlungen verwendet werden; ihre vollständige oder teilweise Weitergabe an Dritte oder Veröffentlichung ist nicht zulässig. <sup>4</sup>Sie sind spätestens eine Woche nach Ende des letzten darauf verzeichneten Verhandlungstermins zu vernichten. <sup>5</sup>Bestehen Anhaltspunkte für einen Verstoß gegen Satz 3 oder Satz 4, kann das Gericht die Erfüllung des Anspruchs nach Satz 1 verweigern.<sup>14</sup>
+- <sup>1</sup>Vertreter der Presse und des Rundfunks, die sich als solche ausweisen, können fortlaufende Informationen darüber verlangen, welche öffentlichen mündlichen Verhandlungen in der jeweiligen Folgewoche an dem Gericht stattfinden. <sup>2</sup>Zur Erfüllung dieser Pflicht können Gerichte Terminslisten, die zum Zweck der Herstellung der Öffentlichkeit im Sinne von § 169 Absatz 1 Satz 1 des [Gerichtsverfassungsgesetzes](../../laws/germany/gvg.md), auch in Verbindung mit § 55 der [Verwaltungsgerichtsordnung](../../laws/germany/vwgo.md), § 61 Absatz 1 des [Sozialgerichtsgesetzes](../../laws/germany/sgg.md) oder § 52 Absatz 1 der [Finanzgerichtsordnung](../../laws/germany/fgo.md), oder im Sinne von § 52 Satz 1 des [Arbeitsgerichtsgesetzes](../../laws/germany/arbgg.md) erstellt wurden, übersenden. <sup>3</sup>Übersandte Terminslisten dürfen nur zur Berichterstattung über die darauf verzeichneten mündlichen Verhandlungen verwendet werden; ihre vollständige oder teilweise Weitergabe an Dritte oder Veröffentlichung ist nicht zulässig. <sup>4</sup>Sie sind spätestens eine Woche nach Ende des letzten darauf verzeichneten Verhandlungstermins zu vernichten. <sup>5</sup>Bestehen Anhaltspunkte für einen Verstoß gegen Satz 3 oder Satz 4, kann das Gericht die Erfüllung des Anspruchs nach Satz 1 verweigern.<sup>14</sup>
 
 #### § 13b Aufbewahrung von Schriftgut
 
@@ -284,7 +284,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 16  Ausschließliche Zuständigkeit der Landgerichte
 
-- Für Ansprüche gegen den Staat oder eine Körperschaft des öffentlichen Rechts sind die Landgerichte in den Fällen des § 71 Absatz 3 des [Gerichtsverfassungsgesetzes](https://www.revosax.sachsen.de/federal_laws/218/redirect) ohne Rücksicht auf den Wert des Streitgegenstandes ausschließlich zuständig.<sup>17</sup>
+- Für Ansprüche gegen den Staat oder eine Körperschaft des öffentlichen Rechts sind die Landgerichte in den Fällen des § 71 Absatz 3 des [Gerichtsverfassungsgesetzes](../../laws/germany/gvg.md) ohne Rücksicht auf den Wert des Streitgegenstandes ausschließlich zuständig.<sup>17</sup>
 
 #### § 17  Zuständigkeiten der Gerichtsvollzieher
 
@@ -295,7 +295,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **4.** freiwillige Versteigerungen von beweglichen Sachen und von Früchten, die vom Boden nicht getrennt sind, durchzuführen,
   - **5.** das tatsächliche Angebot einer Leistung zu beurkunden oder die geschuldete Leistung tatsächlich anzubieten.
 - **(2)** Gerichtsvollzieher können Aufträge zur freiwilligen Versteigerung nach ihrem Ermessen ablehnen.
-- **(3)** § 155 des [Gerichtsverfassungsgesetzes](https://www.revosax.sachsen.de/federal_laws/218/redirect) gilt entsprechend.<sup>18</sup>
+- **(3)** § 155 des [Gerichtsverfassungsgesetzes](../../laws/germany/gvg.md) gilt entsprechend.<sup>18</sup>
 
 #### § 18  Legalisation
 
@@ -303,11 +303,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 19  Insolvenzverfahren über das Vermögen juristischer Personen des öffentlichen Rechts
 
-- <sup>1</sup>Ein Verfahren nach der [Insolvenzordnung](https://www.revosax.sachsen.de/federal_laws/245/redirect) vom 5. Oktober 1994 (BGBl. I S. 2866), die zuletzt durch Artikel 16 des Gesetzes vom 20. November 2015 (BGBl. I S. 2010) geändert worden ist, in der jeweils geltenden Fassung, über das Vermögen juristischer Personen des öffentlichen Rechts, die der Aufsicht des Freistaates Sachsen unterstehen, findet nicht statt. <sup>2</sup>Abweichend von Satz 1 sind insolvenzfähig die Sparkassen und die Sachsen-Finanzgruppe.<sup>19</sup>
+- <sup>1</sup>Ein Verfahren nach der [Insolvenzordnung](../../laws/germany/inso.md) vom 5. Oktober 1994 (BGBl. I S. 2866), die zuletzt durch Artikel 16 des Gesetzes vom 20. November 2015 (BGBl. I S. 2010) geändert worden ist, in der jeweils geltenden Fassung, über das Vermögen juristischer Personen des öffentlichen Rechts, die der Aufsicht des Freistaates Sachsen unterstehen, findet nicht statt. <sup>2</sup>Abweichend von Satz 1 sind insolvenzfähig die Sparkassen und die Sachsen-Finanzgruppe.<sup>19</sup>
 
 #### § 20  Strafrechtliche Zuständigkeitskonzentration
 
-- **(1)** Soweit das Amtsgericht als Gericht des ersten Rechtszuges zuständig ist, ist für Strafsachen nach § 266a des [Strafgesetzbuches](https://www.revosax.sachsen.de/federal_laws/372/redirect) in der Fassung der Bekanntmachung vom 13. November 1998 (BGBl. I S. 3322), das zuletzt durch Artikel 1 des Gesetzes vom 4. November 2016 (BGBl. I S. 2460) geändert worden ist, in der jeweils geltenden Fassung, für deren Beurteilung keine besonderen Kenntnisse des Wirtschaftslebens erforderlich sind, zuständig:
+- **(1)** Soweit das Amtsgericht als Gericht des ersten Rechtszuges zuständig ist, ist für Strafsachen nach § 266a des [Strafgesetzbuches](../../laws/germany/stgb.md) in der Fassung der Bekanntmachung vom 13. November 1998 (BGBl. I S. 3322), das zuletzt durch Artikel 1 des Gesetzes vom 4. November 2016 (BGBl. I S. 2460) geändert worden ist, in der jeweils geltenden Fassung, für deren Beurteilung keine besonderen Kenntnisse des Wirtschaftslebens erforderlich sind, zuständig:
   - **1.** das Amtsgericht Chemnitz für die Bezirke der Landgerichte Chemnitz und Zwickau;
   - **2.** das Amtsgericht Dresden für den Bezirk des Landgerichts Dresden;
   - **3.** das Amtsgericht Görlitz für den Bezirk des Landgerichts Görlitz;
@@ -320,8 +320,8 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 22  Vertrauensleute
 
-- **(1)** <sup>1</sup>Die Vertrauensleute im Sinne des § 26 Absatz 2 der [Verwaltungsgerichtsordnung](https://www.revosax.sachsen.de/federal_laws/428/redirect) und ihre Vertreter werden auf die Dauer von fünf Jahren gewählt. <sup>2</sup>Eine Ersatzwahl gilt nur für den Rest der Wahlperiode der bereits gewählten Vertrauensleute.
-- **(2)** Für die Entbindung der Vertrauensleute und ihrer Vertreter von ihrem Amt gilt § 24 der [Verwaltungsgerichtsordnung](https://www.revosax.sachsen.de/federal_laws/428/redirect) entsprechend.<sup>22</sup>
+- **(1)** <sup>1</sup>Die Vertrauensleute im Sinne des § 26 Absatz 2 der [Verwaltungsgerichtsordnung](../../laws/germany/vwgo.md) und ihre Vertreter werden auf die Dauer von fünf Jahren gewählt. <sup>2</sup>Eine Ersatzwahl gilt nur für den Rest der Wahlperiode der bereits gewählten Vertrauensleute.
+- **(2)** Für die Entbindung der Vertrauensleute und ihrer Vertreter von ihrem Amt gilt § 24 der [Verwaltungsgerichtsordnung](../../laws/germany/vwgo.md) entsprechend.<sup>22</sup>
 
 #### § 23  Dienstaufsicht
 
@@ -341,25 +341,25 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 25  Zuständigkeit des Sächsischen Oberverwaltungsgerichts im ersten Rechtszug
 
-- In den Fällen des § 48 Absatz 1 Satz 1 der [Verwaltungsgerichtsordnung](https://www.revosax.sachsen.de/federal_laws/428/redirect) entscheidet das Sächsische Oberverwaltungsgericht im ersten Rechtszug auch über Streitigkeiten, die vorzeitige Besitzeinweisungen betreffen.<sup>24</sup>
+- In den Fällen des § 48 Absatz 1 Satz 1 der [Verwaltungsgerichtsordnung](../../laws/germany/vwgo.md) entscheidet das Sächsische Oberverwaltungsgericht im ersten Rechtszug auch über Streitigkeiten, die vorzeitige Besitzeinweisungen betreffen.<sup>24</sup>
 
 #### § 25a Verwaltungsgerichtliche Zuständigkeitskonzentration
 
 - Das Verwaltungsgericht Dresden ist in folgenden Angelegenheiten für die Bezirke der Verwaltungsgerichte Chemnitz, Dresden und Leipzig zuständig:
   - **1.** in Personalvertretungsangelegenheiten und für Rechtsstreitigkeiten aus der Bildung und Tätigkeit der Richtervertretungen sowie
-  - **2.** für öffentlich-rechtliche Streitigkeiten über vermögensrechtliche Ansprüche betreffend Vermögenswerte nach § 2 Absatz 2 Satz 2 Alternative 3 des [Vermögensgesetzes](https://www.revosax.sachsen.de/federal_laws/418/redirect) in der Fassung der Bekanntmachung vom 9. Februar 2005 (BGBl. I S. 205), das zuletzt durch Artikel 587 der Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist,
-    - **a)** nach dem [Vermögensgesetz](https://www.revosax.sachsen.de/federal_laws/418/redirect),
-    - **b)** nach dem [Entschädigungsgesetz](https://www.revosax.sachsen.de/federal_laws/153/redirect) in der Fassung der Bekanntmachung vom 13. Juli 2004 (BGBl. I S. 1658), zuletzt geändert durch Artikel 1 des Gesetzes vom 23. Mai 2011 (BGBl. I S. 920),
-    - **c)** nach dem [Ausgleichsleistungsgesetz](https://www.revosax.sachsen.de/federal_laws/633/redirect) in der Fassung der Bekanntmachung vom 13. Juli 2004 (BGBl. I S. 1665), zuletzt geändert durch Artikel 1 des Gesetzes vom 21. März 2011 (BGBl. I S. 450),
-    - **d)** nach dem [DDR-Entschädigungserfüllungsgesetz](https://www.revosax.sachsen.de/federal_laws/793/redirect) vom 10. Dezember 2003 (BGBl. I S. 2471, 2473; 2004 I S. 1654), und
-    - **e)** nach dem [NS-Verfolgtenentschädigungsgesetz](https://www.revosax.sachsen.de/federal_laws/1003/redirect) in der Fassung der Bekanntmachung vom 13. Juli 2004 (BGBl. I S. 1671), das zuletzt durch Artikel 4 Absatz 42 des Gesetzes vom 22. September 2005 (BGBl. I S. 2809) geändert worden ist,
+  - **2.** für öffentlich-rechtliche Streitigkeiten über vermögensrechtliche Ansprüche betreffend Vermögenswerte nach § 2 Absatz 2 Satz 2 Alternative 3 des [Vermögensgesetzes](../../laws/germany/vermg.md) in der Fassung der Bekanntmachung vom 9. Februar 2005 (BGBl. I S. 205), das zuletzt durch Artikel 587 der Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist,
+    - **a)** nach dem [Vermögensgesetz](../../laws/germany/vermg.md),
+    - **b)** nach dem [Entschädigungsgesetz](../../laws/germany/entschg.md) in der Fassung der Bekanntmachung vom 13. Juli 2004 (BGBl. I S. 1658), zuletzt geändert durch Artikel 1 des Gesetzes vom 23. Mai 2011 (BGBl. I S. 920),
+    - **c)** nach dem [Ausgleichsleistungsgesetz](../../laws/germany/ausglleistg.md) in der Fassung der Bekanntmachung vom 13. Juli 2004 (BGBl. I S. 1665), zuletzt geändert durch Artikel 1 des Gesetzes vom 21. März 2011 (BGBl. I S. 450),
+    - **d)** nach dem [DDR-Entschädigungserfüllungsgesetz](../../laws/germany/ddr-eerfg.md) vom 10. Dezember 2003 (BGBl. I S. 2471, 2473; 2004 I S. 1654), und
+    - **e)** nach dem [NS-Verfolgtenentschädigungsgesetz](../../laws/germany/ns-ventschg.md) in der Fassung der Bekanntmachung vom 13. Juli 2004 (BGBl. I S. 1671), das zuletzt durch Artikel 4 Absatz 42 des Gesetzes vom 22. September 2005 (BGBl. I S. 2809) geändert worden ist,
 - in den jeweils geltenden Fassungen.<sup>25</sup>
 
 #### § 25b (aufgehoben)<sup>26</sup>
 
 #### § 26  Widerspruchsbehörde bei Verwaltungsakten einer Polizeidienststelle
 
-- <sup>1</sup>Nächsthöhere Behörde im Sinne des § 73 Absatz 1 Satz 2 Nummer 1 der [Verwaltungsgerichtsordnung](https://www.revosax.sachsen.de/federal_laws/428/redirect) ist bei Verwaltungsakten des Polizeivollzugsdienstes auf Grundlage von § 2 Absatz 3 des [Sächsischen Polizeivollzugsdienstgesetzes](https://www.revosax.sachsen.de/vorschrift/18193#p2) vom 11. Mai 2019 (SächsGVBl. S. 358) in der jeweils geltenden Fassung, die Landesdirektion. <sup>2</sup>Im Übrigen entscheidet über den Widerspruch gegen einen Verwaltungsakt einer Polizeidirektion diese selbst.<sup>27</sup>
+- <sup>1</sup>Nächsthöhere Behörde im Sinne des § 73 Absatz 1 Satz 2 Nummer 1 der [Verwaltungsgerichtsordnung](../../laws/germany/vwgo.md) ist bei Verwaltungsakten des Polizeivollzugsdienstes auf Grundlage von § 2 Absatz 3 des [Sächsischen Polizeivollzugsdienstgesetzes](https://www.revosax.sachsen.de/vorschrift/18193#p2) vom 11. Mai 2019 (SächsGVBl. S. 358) in der jeweils geltenden Fassung, die Landesdirektion. <sup>2</sup>Im Übrigen entscheidet über den Widerspruch gegen einen Verwaltungsakt einer Polizeidirektion diese selbst.<sup>27</sup>
 
 #### § 27  Widerspruchsbehörde bei Verwaltungsakten in Selbstverwaltungsangelegenheiten sowie im Vermessungs-, sozialen Entschädigungs- und Umweltrecht
 
@@ -368,18 +368,18 @@ generated_by: "pipeline/germany/saxony.py"
 - **(3)** Die obere Vermessungsbehörde ist Widerspruchsbehörde für Widersprüche gegen Verwaltungsakte der unteren Vermessungsbehörden, der nach § 2 Absatz 5 des [Sächsischen Vermessungs- und Katastergesetzes](https://www.revosax.sachsen.de/vorschrift/9851#p2) vom 29. Januar 2008 (SächsGVBl. S. 138, 148), das zuletzt durch das Gesetz vom 19. Juni 2013 (SächsGVBl. S. 482) geändert worden ist, in der jeweils geltenden Fassung, zuständigen Stellen und der Öffentlich bestellten Vermessungsingenieure.
 - **(4)** Den Bescheid über den Widerspruch gegen den Verwaltungsakt eines Landkreises oder einer Kreisfreien Stadt im Vollzug immissionsschutzrechtlicher, wasserrechtlicher, abfallrechtlicher, bodenschutzrechtlicher, naturschutzrechtlicher, jagdrechtlicher und forstrechtlicher Vorschriften erlässt die Behörde, die den Verwaltungsakt erlassen hat.
 - **(5)** <sup>1</sup>Den Bescheid über den Widerspruch gegen einen Verwaltungsakt eines Landkreises oder einer Kreisfreien Stadt in Selbstverwaltungsangelegenheiten nach § 15a Absatz 1 Satz 1 und 2 des [Sächsischen Gesetzes zur Ausführung des Sozialgesetzbuches](https://www.revosax.sachsen.de/Text.link?stid=5540&jabs=p15a) vom 6. Juni 2002 (SächsGVBl. S. 168, 169), das zuletzt durch das Gesetz vom 2. April 2014 (SächsGVBl. S. 230) geändert worden ist, in der jeweils geltenden Fassung, und nach dem [Landesblindengeldgesetz](https://www.revosax.sachsen.de/Text.link?stid=761) vom 14. Dezember 2001 (SächsGVBl. S. 714), das zuletzt durch Artikel 7 des Gesetzes vom 15. Dezember 2010 (SächsGVBl. S. 387) geändert worden ist, in der jeweils geltenden Fassung, erlässt der Kommunale Sozialverband Sachsen. <sup>2</sup>Die Nachprüfung des Verwaltungsaktes unter dem Gesichtspunkt der Zweckmäßigkeit bleibt den Landkreisen und Kreisfreien Städten vorbehalten.
-- **(6)** Den Bescheid über den Widerspruch gegen einen Verwaltungsakt eines Landkreises oder einer Kreisfreien Stadt nach § 12 Absatz 1 des [Bundeselterngeld- und Elternzeitgesetzes](https://www.revosax.sachsen.de/federal_laws/512/redirect) in der Fassung der Bekanntmachung vom 27. Januar 2015 (BGBl. I S. 33), in der jeweils geltenden Fassung und nach dem [Sächsischen Landeserziehungsgeldgesetz](https://www.revosax.sachsen.de/Text.link?stid=5459) in der Fassung der Bekanntmachung vom 7. Januar 2008 (SächsGVBl. S. 60), das zuletzt durch Artikel 10 des Gesetzes vom 29. April 2015 (SächsGVBl. S. 349) geändert worden ist, in der jeweils geltenden Fassung, erlässt der Kommunale Sozialverband Sachsen.<sup>28</sup>
+- **(6)** Den Bescheid über den Widerspruch gegen einen Verwaltungsakt eines Landkreises oder einer Kreisfreien Stadt nach § 12 Absatz 1 des [Bundeselterngeld- und Elternzeitgesetzes](../../laws/germany/beeg.md) in der Fassung der Bekanntmachung vom 27. Januar 2015 (BGBl. I S. 33), in der jeweils geltenden Fassung und nach dem [Sächsischen Landeserziehungsgeldgesetz](https://www.revosax.sachsen.de/Text.link?stid=5459) in der Fassung der Bekanntmachung vom 7. Januar 2008 (SächsGVBl. S. 60), das zuletzt durch Artikel 10 des Gesetzes vom 29. April 2015 (SächsGVBl. S. 349) geändert worden ist, in der jeweils geltenden Fassung, erlässt der Kommunale Sozialverband Sachsen.<sup>28</sup>
 
 #### § 27a Vorverfahren bei der Notarkammer Sachsen und der Rechtsanwaltskammer Sachsen
 
-- **(1)** Vor Erhebung der Anfechtungsklage gegen von der Notarkammer Sachsen oder der Rechtsanwaltskammer Sachsen erlassene Verwaltungsakte bedarf es abweichend von § 68 Absatz 1 Satz 1 der [Verwaltungsgerichtsordnung](https://www.revosax.sachsen.de/federal_laws/428/redirect) keiner Nachprüfung in einem Vorverfahren.
+- **(1)** Vor Erhebung der Anfechtungsklage gegen von der Notarkammer Sachsen oder der Rechtsanwaltskammer Sachsen erlassene Verwaltungsakte bedarf es abweichend von § 68 Absatz 1 Satz 1 der [Verwaltungsgerichtsordnung](../../laws/germany/vwgo.md) keiner Nachprüfung in einem Vorverfahren.
 - **(2)** Für die Verpflichtungsklage gilt Absatz 1 entsprechend.<sup>29</sup>
 
 ### Abschnitt 4 Ausführung des Arbeitsgerichtsgesetzes
 
 #### § 28  Oberste Landesbehörde
 
-- Zuständige oberste Landesbehörde im Sinne des [Arbeitsgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/59/redirect) ist das Staatsministerium der Justiz.<sup>30</sup>
+- Zuständige oberste Landesbehörde im Sinne des [Arbeitsgerichtsgesetzes](../../laws/germany/arbgg.md) ist das Staatsministerium der Justiz.<sup>30</sup>
 
 #### § 29  Dienstaufsicht
 
@@ -401,7 +401,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 31  Vollstreckung zugunsten der öffentlichen Hand
 
-- Zur Bestimmung der zuständigen Vollstreckungsbehörde im Sinne des § 200 Absatz 2 Satz 2 des [Sozialgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/359/redirect) ist § 4 des [Verwaltungsvollstreckungsgesetzes für den Freistaat Sachsen](https://www.revosax.sachsen.de/vorschrift/2655#p4) in der Fassung der Bekanntmachung vom 10. September 2003 (SächsGVBl. S. 614, 913), das zuletzt durch das Gesetz vom 6. Oktober 2013 (SächsGVBl. S. 802) geändert worden ist, in der jeweils geltenden Fassung, entsprechend anzuwenden.<sup>32</sup>
+- Zur Bestimmung der zuständigen Vollstreckungsbehörde im Sinne des § 200 Absatz 2 Satz 2 des [Sozialgerichtsgesetzes](../../laws/germany/sgg.md) ist § 4 des [Verwaltungsvollstreckungsgesetzes für den Freistaat Sachsen](https://www.revosax.sachsen.de/vorschrift/2655#p4) in der Fassung der Bekanntmachung vom 10. September 2003 (SächsGVBl. S. 614, 913), das zuletzt durch das Gesetz vom 6. Oktober 2013 (SächsGVBl. S. 802) geändert worden ist, in der jeweils geltenden Fassung, entsprechend anzuwenden.<sup>32</sup>
 
 #### § 32  Dienstaufsicht
 
@@ -425,8 +425,8 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 34  Vertrauensleute
 
-- **(1)** Eine Ersatzwahl der Vertrauensleute im Sinne des § 23 der [Finanzgerichtsordnung](https://www.revosax.sachsen.de/federal_laws/169/redirect) und ihrer Stellvertreter gilt nur für den Rest der Wahlperiode der bereits gewählten Vertrauensleute.
-- **(2)** Für die Entbindung der Vertrauensleute und ihrer Stellvertreter von ihrem Amt gilt § 21 der [Finanzgerichtsordnung](https://www.revosax.sachsen.de/federal_laws/169/redirect) entsprechend.<sup>35</sup>
+- **(1)** Eine Ersatzwahl der Vertrauensleute im Sinne des § 23 der [Finanzgerichtsordnung](../../laws/germany/fgo.md) und ihrer Stellvertreter gilt nur für den Rest der Wahlperiode der bereits gewählten Vertrauensleute.
+- **(2)** Für die Entbindung der Vertrauensleute und ihrer Stellvertreter von ihrem Amt gilt § 21 der [Finanzgerichtsordnung](../../laws/germany/fgo.md) entsprechend.<sup>35</sup>
 
 #### § 35  Dienstaufsicht
 
@@ -439,7 +439,7 @@ generated_by: "pipeline/germany/saxony.py"
 #### § 36  Finanzrechtsweg
 
 - Der Finanzrechtsweg ist auch gegeben für öffentlich-rechtliche Streitigkeiten
-  - **1.** über Abgabenangelegenheiten, soweit diese Abgaben der Gesetzgebung des Bundes nicht unterliegen und durch Landesfinanzbehörden nach den Vorschriften der [Abgabenordnung](https://www.revosax.sachsen.de/federal_laws/53/redirect) verwaltet werden,
+  - **1.** über Abgabenangelegenheiten, soweit diese Abgaben der Gesetzgebung des Bundes nicht unterliegen und durch Landesfinanzbehörden nach den Vorschriften der [Abgabenordnung](../../laws/germany/ao_1977.md) verwaltet werden,
   - **2.** über landesrechtlich geregelte Kosten (Gebühren und Auslagen), soweit der Finanzrechtsweg für die Hauptsache eröffnet ist und
   - **3.** über Abgabenangelegenheiten der Kirchen und Religionsgemeinschaften, insbesondere über Kirchensteuern und Kirchgeld.
 
@@ -453,7 +453,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 38  Vorschlagslisten
 
-- Die Vorschlagslisten für die ehrenamtlichen Richter nach § 4 des [Gesetzes über das gerichtliche Verfahren in Landwirtschaftssachen](https://www.revosax.sachsen.de/federal_laws/282/redirect) in der im Bundesgesetzblatt Teil III, Gliederungsnummer 317-1, veröffentlichten bereinigten Fassung, das zuletzt durch Artikel 2 des Gesetzes vom 10. Oktober 1994 (BGBl. I S. 2954, 2955) geändert worden ist, in der jeweils geltenden Fassung, werden für die Amtsgerichte und für das Oberlandesgericht jeweils in getrennten Listen vom Staatsministerium für Umwelt und Landwirtschaft nach Anhörung der land- und forstwirtschaftlichen Berufsverbände aufgestellt.
+- Die Vorschlagslisten für die ehrenamtlichen Richter nach § 4 des [Gesetzes über das gerichtliche Verfahren in Landwirtschaftssachen](../../laws/germany/lwvfg.md) in der im Bundesgesetzblatt Teil III, Gliederungsnummer 317-1, veröffentlichten bereinigten Fassung, das zuletzt durch Artikel 2 des Gesetzes vom 10. Oktober 1994 (BGBl. I S. 2954, 2955) geändert worden ist, in der jeweils geltenden Fassung, werden für die Amtsgerichte und für das Oberlandesgericht jeweils in getrennten Listen vom Staatsministerium für Umwelt und Landwirtschaft nach Anhörung der land- und forstwirtschaftlichen Berufsverbände aufgestellt.
 
 #### § 39  Vorschlag der ehrenamtlichen Richter
 
@@ -467,7 +467,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **2.** Anschrift,
   - **3.** Geburtsdatum und Geburtsort,
   - **4.** Stellung im Beruf, insbesondere ob und wieviel Land er als selbstbewirtschaftender Eigentümer, als Verpächter oder als Pächter besitzt oder zuletzt besessen hat,
-  - **5.** ob und für welches Gericht er bereits früher als ehrenamtlicher Richter im Sinne des [Gesetzes über das gerichtliche Verfahren in Landwirtschaftssachen](https://www.revosax.sachsen.de/federal_laws/282/redirect) berufen oder vorgeschlagen war und
+  - **5.** ob und für welches Gericht er bereits früher als ehrenamtlicher Richter im Sinne des [Gesetzes über das gerichtliche Verfahren in Landwirtschaftssachen](../../laws/germany/lwvfg.md) berufen oder vorgeschlagen war und
   - **6.** ob er erklärt hat, nicht für das frühere Ministerium für Staatssicherheit/Amt für Nationale Sicherheit tätig gewesen zu sein.
 
 #### § 41  Ergänzungsliste
@@ -505,7 +505,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 42  Befugnisse der Justizwachtmeister
 
 - **(1)** Bedienstete des Justizwachtmeisterdienstes haben zur Erfüllung ihrer Aufgaben im Sitzungs- oder Vorführdienst, bei der Bewachung Gefangener, bei der Aufrechterhaltung der Sicherheit oder Ordnung in Justizgebäuden und deren unmittelbarem räumlichen Umfeld sowie bei der Vollziehung richterlicher oder staatsanwaltschaftlicher Anordnungen
-  - **1.** die Befugnisse zur Anwendung unmittelbaren Zwangs gegen Gefangene nach §§ 88, 94 bis 98 und § 178 Absatz 2 des [Strafvollzugsgesetzes](https://www.revosax.sachsen.de/federal_laws/380/redirect) vom 16. März 1976 (BGBl. I S. 581, 2088), das zuletzt durch Artikel 152 der Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist sowie
+  - **1.** die Befugnisse zur Anwendung unmittelbaren Zwangs gegen Gefangene nach §§ 88, 94 bis 98 und § 178 Absatz 2 des [Strafvollzugsgesetzes](../../laws/germany/stvollzg.md) vom 16. März 1976 (BGBl. I S. 581, 2088), das zuletzt durch Artikel 152 der Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist sowie
   - **2.** die Befugnisse der Polizeibediensteten nach dem [Sächsischen Polizeivollzugsdienstgesetz](./sn-18193-saechsisches-polizeivollzugsdienstgesetz.md) gegen sonstige Personen einschließlich der dort vorgesehenen Befugnisse zur Anwendung unmittelbaren Zwangs, mit Ausnahme des Schusswaffengebrauchs.
 - **(2)** <sup>1</sup>Die Bediensteten des Justizwachtmeisterdienstes können im Zusammenhang mit der Erfüllung der Aufgaben nach Absatz 1 wahrgenommene Störungen der öffentlichen Sicherheit durch Gegenstände, deren Besitz gesetzlich verboten ist, beseitigen. <sup>2</sup>Hierzu stehen ihnen die Befugnisse nach Absatz 1 Nummer 2 zu.
 - **(3)** Gefangener im Sinne des Absatzes 1 ist, wer sich auf Anordnung eines Richters oder eines dafür zuständigen Beamten in Gewahrsam einer Behörde befindet.
@@ -515,7 +515,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 42a Befugnisse der Gerichtsvollzieher
 
 - **(1)** <sup>1</sup>Der Gerichtsvollzieher kann zur Abwehr von Gefahren für Leib und Leben bei Vollstreckungsmaßnahmen, die zu einem schwerwiegenden Eingriff bei dem Schuldner führen, vor deren Durchführung bei der für den Wohnort des Schuldners zuständigen Polizeidienststelle anfragen, ob personengebundene Hinweise über eine Gefährlichkeit oder Gewaltbereitschaft des Schuldners vorliegen. <sup>2</sup>Dies gilt nicht, soweit nach den Umständen des Einzelfalles kein Widerstand des Schuldners gegen die vollstreckenden Personen zu erwarten ist. <sup>3</sup>In der Anfrage kann der Gerichtsvollzieher Name, Anschrift, Geburtsname, Geburtsdatum und Geburtsort des Schuldners übermitteln.
-- **(2)** Vollstreckungsmaßnahmen, die zu einem schwerwiegenden Eingriff bei dem Schuldner führen, sind insbesondere Verhaftungen, Wohnungsräumungen, Wohnungsdurchsuchungen aufgrund richterlicher Anordnung, der Vollzug einer Anordnung nach dem [Gewaltschutzgesetz](https://www.revosax.sachsen.de/federal_laws/452/redirect) und der Vollzug von Entscheidungen auf Herausgabe einer Person.
+- **(2)** Vollstreckungsmaßnahmen, die zu einem schwerwiegenden Eingriff bei dem Schuldner führen, sind insbesondere Verhaftungen, Wohnungsräumungen, Wohnungsdurchsuchungen aufgrund richterlicher Anordnung, der Vollzug einer Anordnung nach dem [Gewaltschutzgesetz](../../laws/germany/gewschg.md) und der Vollzug von Entscheidungen auf Herausgabe einer Person.
 - **(3)** <sup>1</sup>Die auf die Anfrage nach Absatz 1 erteilte Auskunft darf nur verwendet werden, um die Sicherheit des Gerichtsvollziehers im Rahmen seiner Vollstreckungsmaßnahmen zu gewährleisten. <sup>2</sup>Sie ist in einem verschlossenen Umschlag im Aktendeckel aufzubewahren und zwei Jahre nach Abschluss der letzten Vollstreckungsmaßnahme nach Absatz 1 Satz 1 gegen den Schuldner zu vernichten.<sup>41</sup>
 
 ## Teil 5 Ausführung der Grundbuchordnung <sup>42</sup>
@@ -550,7 +550,7 @@ generated_by: "pipeline/germany/saxony.py"
 #### § 47  Zuständigkeit
 
 - **(1)** Für die Erteilung des Unschädlichkeitszeugnisses ist das Amtsgericht zuständig, in dessen Bezirk das Grundstück belegen ist.
-- **(2)** <sup>1</sup>Das Verfahren wird dem Rechtspfleger übertragen. <sup>2</sup>Die §§ 4 bis 12 und § 28 des [Rechtspflegergesetzes](https://www.revosax.sachsen.de/federal_laws/334/redirect) sind anzuwenden.<sup>46</sup>
+- **(2)** <sup>1</sup>Das Verfahren wird dem Rechtspfleger übertragen. <sup>2</sup>Die §§ 4 bis 12 und § 28 des [Rechtspflegergesetzes](../../laws/germany/rpflg_1969.md) sind anzuwenden.<sup>46</sup>
 
 #### § 48  Voraussetzungen
 
@@ -572,7 +572,7 @@ generated_by: "pipeline/germany/saxony.py"
 - § 46 Abs. 1 und 4 sowie § 48 Abs. 1 Nr. 1, Abs. 2 und 3 gelten entsprechend, wenn an Räumen eines Gebäudes Wohnungs- oder Teileigentum begründet ist und
   - **1.** ein Teil des gemeinschaftlichen Eigentums in Sondereigentum oder ein Teil des Sondereigentums in gemeinschaftliches Eigentum überführt wird,
   - **2.** ein Teil des Sondereigentums an einen anderen Eigentümer veräußert wird oder
-  - **3.** eine im Grundbuch eingetragene Vereinbarung über das Verhältnis der Eigentümer untereinander, durch die einem Eigentümer das Recht zu einer über den Mitgebrauch nach § 13 Absatz 2 des [Wohnungseigentumsgesetzes](https://www.revosax.sachsen.de/federal_laws/441/redirect) in der im Bundesgesetzblatt Teil III, Gliederungsnummer 403-1, veröffentlichten bereinigten Fassung, das zuletzt durch Artikel 4 des Gesetzes vom 5. Dezember 2014 (BGBl. I S. 1962) geändert worden ist, in der jeweils geltenden Fassung, hinausgehenden Nutzung von Teilen des Gemeinschaftseigentums eingeräumt wird (Sondernutzungsrecht), begründet, geändert oder aufgehoben wird.<sup>47</sup>
+  - **3.** eine im Grundbuch eingetragene Vereinbarung über das Verhältnis der Eigentümer untereinander, durch die einem Eigentümer das Recht zu einer über den Mitgebrauch nach § 13 Absatz 2 des [Wohnungseigentumsgesetzes](../../laws/germany/woeigg.md) in der im Bundesgesetzblatt Teil III, Gliederungsnummer 403-1, veröffentlichten bereinigten Fassung, das zuletzt durch Artikel 4 des Gesetzes vom 5. Dezember 2014 (BGBl. I S. 1962) geändert worden ist, in der jeweils geltenden Fassung, hinausgehenden Nutzung von Teilen des Gemeinschaftseigentums eingeräumt wird (Sondernutzungsrecht), begründet, geändert oder aufgehoben wird.<sup>47</sup>
 
 #### § 50  Rangstelle des Erbbaurechts
 
@@ -580,10 +580,10 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 51  Verfahren
 
-- **(1)** Soweit sich aus den Vorschriften dieses Gesetzes nichts anderes ergibt, gelten für das Verfahren die Vorschriften des Buches 1 des [Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit](https://www.revosax.sachsen.de/federal_laws/670/redirect) vom 17. Dezember 2008 (BGBl. I S. 2586, 2587), das zuletzt durch Artikel 2 des Gesetzes vom 11. Oktober 2016 (BGBl. I S. 2222) geändert worden ist, in der jeweils geltenden Fassung.
+- **(1)** Soweit sich aus den Vorschriften dieses Gesetzes nichts anderes ergibt, gelten für das Verfahren die Vorschriften des Buches 1 des [Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit](../../laws/germany/famfg.md) vom 17. Dezember 2008 (BGBl. I S. 2586, 2587), das zuletzt durch Artikel 2 des Gesetzes vom 11. Oktober 2016 (BGBl. I S. 2222) geändert worden ist, in der jeweils geltenden Fassung.
 - **(2)** <sup>1</sup>Ein Unschädlichkeitszeugnis wird nur auf Antrag erteilt. <sup>2</sup>Antragsberechtigt ist jeder, der an der Feststellung der Unschädlichkeit ein rechtliches Interesse hat. <sup>3</sup>Das Amtsgericht kann von dem Antragsteller Angaben und Nachweise, insbesondere zu den Berechtigten sowie zum Wert des Grundstücks, Trennstücks oder Reststücks verlangen. <sup>4</sup>Wird die Erstreckung des Zeugnisses auf eine im Grundbuch nicht eingetragene Belastung beantragt, hat der Antragsteller diese Belastung und die hieraus Berechtigten anzugeben.
 - **(3)** Vor der Erteilung des Unschädlichkeitszeugnisses sind, soweit dies ohne unverhältnismäßige Verzögerung und ohne unverhältnismäßigen Aufwand möglich ist, die Berechtigten zu hören.
-- **(4)** <sup>1</sup>Die Entscheidung ist dem Antragsteller, den angehörten Berechtigten und, sofern die Unschädlichkeit festgestellt wird, auch dem Eigentümer und den betroffenen Berechtigten bekannt zu machen. <sup>2</sup>Die Vorschriften der §§ 6 und 7 des [Gesetzes über die Zwangsversteigerung und die Zwangsverwaltung](https://www.revosax.sachsen.de/federal_laws/451/redirect) in der im Bundesgesetzblatt Teil III, Gliederungsnummer 310-14, veröffentlichten bereinigten Fassung, das zuletzt durch Artikel 9 des Gesetzes vom 24. Mai 2016 (BGBl. I S. 1217) geändert worden ist, in der jeweils geltenden Fassung, sind entsprechend anzuwenden.<sup>48</sup>
+- **(4)** <sup>1</sup>Die Entscheidung ist dem Antragsteller, den angehörten Berechtigten und, sofern die Unschädlichkeit festgestellt wird, auch dem Eigentümer und den betroffenen Berechtigten bekannt zu machen. <sup>2</sup>Die Vorschriften der §§ 6 und 7 des [Gesetzes über die Zwangsversteigerung und die Zwangsverwaltung](../../laws/germany/zvg.md) in der im Bundesgesetzblatt Teil III, Gliederungsnummer 310-14, veröffentlichten bereinigten Fassung, das zuletzt durch Artikel 9 des Gesetzes vom 24. Mai 2016 (BGBl. I S. 1217) geändert worden ist, in der jeweils geltenden Fassung, sind entsprechend anzuwenden.<sup>48</sup>
 
 #### § 52  Rechtsbehelfe
 
@@ -594,7 +594,7 @@ generated_by: "pipeline/germany/saxony.py"
 #### § 53  Wirksamkeit, Grundbuchvollzug
 
 - **(1)** <sup>1</sup>Das Unschädlichkeitszeugnis wird wirksam, wenn es unanfechtbar geworden ist. <sup>2</sup>Es kann nicht mehr geändert werden, wenn die Rechtsänderung in das Grundbuch eingetragen worden ist.
-- **(2)** <sup>1</sup>Das Unschädlichkeitszeugnis ersetzt die Bewilligung nach § 19 der [Grundbuchordnung](https://www.revosax.sachsen.de/federal_laws/213/redirect). <sup>2</sup>Die Vorschriften der §§ 41 bis 43 der [Grundbuchordnung](https://www.revosax.sachsen.de/federal_laws/213/redirect) sind auf Eintragungen, die bei einem Grundpfandrecht aufgrund eines Unschädlichkeitszeugnisses zu bewirken sind, nicht anzuwenden. <sup>3</sup>Wird der Grundpfandrechtsbrief vorgelegt, hat das Grundbuchamt die Eintragung auf dem Brief zu vermerken.
+- **(2)** <sup>1</sup>Das Unschädlichkeitszeugnis ersetzt die Bewilligung nach § 19 der [Grundbuchordnung](../../laws/germany/gbo.md). <sup>2</sup>Die Vorschriften der §§ 41 bis 43 der [Grundbuchordnung](../../laws/germany/gbo.md) sind auf Eintragungen, die bei einem Grundpfandrecht aufgrund eines Unschädlichkeitszeugnisses zu bewirken sind, nicht anzuwenden. <sup>3</sup>Wird der Grundpfandrechtsbrief vorgelegt, hat das Grundbuchamt die Eintragung auf dem Brief zu vermerken.
 
 ### Abschnitt 3 (aufgehoben) <sup>50</sup>
 
@@ -602,8 +602,8 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 55  Landesrechtliche Zuständigkeiten
 
-- **(1)** Für die Verleihung der Rechtsfähigkeit nach § 22 des Bürgerlichen Gesetzbuchs an einen Verein, dessen Zweck auf einen wirtschaftlichen Geschäftsbetrieb gerichtet ist, sowie für die Genehmigung von Satzungsänderungen und die Entziehung der Rechtsfähigkeit bei allen Vereinen, deren Rechtsfähigkeit auf Verleihung beruht (§ 22, § 33 Absatz 2 und § 43 des [Bürgerlichen Gesetzbuchs](https://www.revosax.sachsen.de/federal_laws/94/redirect)), ist die Landesdirektion Sachsen zuständig, soweit nichts anderes bestimmt ist.
-- **(2)** Die Befugnisse der für die Verleihung der Rechtsfähigkeit nach § 22 des [Bürgerlichen Gesetzbuchs](https://www.revosax.sachsen.de/federal_laws/94/redirect) an forstwirtschaftliche Zusammenschlüsse zuständigen Behörde bleiben unberührt (§ 19 und § 38 Absatz 3 des [Bundeswaldgesetzes](https://www.revosax.sachsen.de/federal_laws/120/redirect) vom 2. Mai 1975 (BGBl. I S. 1037), das zuletzt durch Artikel 413 der Verordnung vom 31. August 2015 \[BGBl. I S. 1474\] geändert worden ist, in der jeweils geltenden Fassung).<sup>51</sup>
+- **(1)** Für die Verleihung der Rechtsfähigkeit nach § 22 des Bürgerlichen Gesetzbuchs an einen Verein, dessen Zweck auf einen wirtschaftlichen Geschäftsbetrieb gerichtet ist, sowie für die Genehmigung von Satzungsänderungen und die Entziehung der Rechtsfähigkeit bei allen Vereinen, deren Rechtsfähigkeit auf Verleihung beruht (§ 22, § 33 Absatz 2 und § 43 des [Bürgerlichen Gesetzbuchs](../../laws/germany/bgb.md)), ist die Landesdirektion Sachsen zuständig, soweit nichts anderes bestimmt ist.
+- **(2)** Die Befugnisse der für die Verleihung der Rechtsfähigkeit nach § 22 des [Bürgerlichen Gesetzbuchs](../../laws/germany/bgb.md) an forstwirtschaftliche Zusammenschlüsse zuständigen Behörde bleiben unberührt (§ 19 und § 38 Absatz 3 des [Bundeswaldgesetzes](../../laws/germany/bwaldg.md) vom 2. Mai 1975 (BGBl. I S. 1037), das zuletzt durch Artikel 413 der Verordnung vom 31. August 2015 \[BGBl. I S. 1474\] geändert worden ist, in der jeweils geltenden Fassung).<sup>51</sup>
 
 ### § 56  Bekanntmachung
 
@@ -611,7 +611,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 57  Anfall an den Fiskus
 
-- Fällt das Vermögen des Vereins gemäß § 45 Absatz 3 und § 46 des [Bürgerlichen Gesetzbuchs](https://www.revosax.sachsen.de/federal_laws/94/redirect) an den Fiskus, steht die Entscheidung darüber, wie das Vermögen in einer den Zwecken des Vereins entsprechenden Weise zu verwenden ist, dem Staatsministerium der Finanzen zu.<sup>52</sup>
+- Fällt das Vermögen des Vereins gemäß § 45 Absatz 3 und § 46 des [Bürgerlichen Gesetzbuchs](../../laws/germany/bgb.md) an den Fiskus, steht die Entscheidung darüber, wie das Vermögen in einer den Zwecken des Vereins entsprechenden Weise zu verwenden ist, dem Staatsministerium der Finanzen zu.<sup>52</sup>
 
 ## Teil 7 Vertretung des Freistaates Sachsen in gerichtlichen Verfahren
 
@@ -630,7 +630,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 60  Landesrechtliche Zuständigkeiten
 
-- Zuständige Behörden im Sinne von Artikel 252 Absatz 5 sowie Artikel 253 §§ 2 und 3 des [Einführungsgesetzes zum Bürgerlichen Gesetzbuche](https://www.revosax.sachsen.de/federal_laws/684/redirect) in der Fassung der Bekanntmachung vom 21. September 1994 (BGBl. I S. 2494; 1997 I S. 1061), das zuletzt durch Artikel 2 des Gesetzes vom 18. Dezember 2018 (BGBl. I S. 2648) geändert worden ist, in der jeweils geltenden Fassung, sind die Landkreise und Kreisfreien Städte.<sup>55</sup>
+- Zuständige Behörden im Sinne von Artikel 252 Absatz 5 sowie Artikel 253 §§ 2 und 3 des [Einführungsgesetzes zum Bürgerlichen Gesetzbuche](../../laws/germany/bgbeg.md) in der Fassung der Bekanntmachung vom 21. September 1994 (BGBl. I S. 2494; 1997 I S. 1061), das zuletzt durch Artikel 2 des Gesetzes vom 18. Dezember 2018 (BGBl. I S. 2648) geändert worden ist, in der jeweils geltenden Fassung, sind die Landkreise und Kreisfreien Städte.<sup>55</sup>
 
 ## Teil 9 Justizkosten<sup>56</sup>
 
@@ -638,16 +638,16 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 61  Allgemeine Regelungen
 
-- **(1)** <sup>1</sup>In Justizverwaltungsangelegenheiten erheben die Justizbehörden des Freistaates Sachsen Kosten (Gebühren und Auslagen) nach dem [Justizverwaltungskostengesetz](https://www.revosax.sachsen.de/federal_laws/840/redirect) vom 23. Juli 2013 (BGBl. I S. 2586, 2655), das zuletzt durch Artikel 123 Absatz 4 des Gesetzes vom 8. Juli 2016 (BGBl. I S. 1594) geändert worden ist, in der jeweils geltenden Fassung. <sup>2</sup>Hiervon ist Nummer 2001 der Anlage des [Justizverwaltungskostengesetzes](https://www.revosax.sachsen.de/federal_laws/840/redirect) ausgenommen.
+- **(1)** <sup>1</sup>In Justizverwaltungsangelegenheiten erheben die Justizbehörden des Freistaates Sachsen Kosten (Gebühren und Auslagen) nach dem [Justizverwaltungskostengesetz](../../laws/germany/jvkostg.md) vom 23. Juli 2013 (BGBl. I S. 2586, 2655), das zuletzt durch Artikel 123 Absatz 4 des Gesetzes vom 8. Juli 2016 (BGBl. I S. 1594) geändert worden ist, in der jeweils geltenden Fassung. <sup>2</sup>Hiervon ist Nummer 2001 der Anlage des [Justizverwaltungskostengesetzes](../../laws/germany/jvkostg.md) ausgenommen.
 - **(2)** Ergänzend gelten die § 62 bis 69 und das aufgrund des § 70 erlassene Gebührenverzeichnis.<sup>57</sup>
 
 #### § 62  Kostenbeitreibung
 
-- Die [Justizbeitreibungsordnung](https://www.revosax.sachsen.de/federal_laws/254/redirect) in der im Bundesgesetzblatt Teil III, Gliederungsnummer 365-1, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 3 des Gesetzes vom 25. Juni 1998 (BGBl. I S. 1580, 1587), in der jeweils geltenden Fassung, gilt für die Einziehung der dort in § 1 Abs. 1 genannten Ansprüche auch insoweit, als diese Ansprüche nicht auf Bundesrecht beruhen.
+- Die [Justizbeitreibungsordnung](../../laws/germany/jbeitro.md) in der im Bundesgesetzblatt Teil III, Gliederungsnummer 365-1, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 3 des Gesetzes vom 25. Juni 1998 (BGBl. I S. 1580, 1587), in der jeweils geltenden Fassung, gilt für die Einziehung der dort in § 1 Abs. 1 genannten Ansprüche auch insoweit, als diese Ansprüche nicht auf Bundesrecht beruhen.
 
 #### § 63  Verwaltungsvollstreckungsverfahren
 
-- Soweit Vollstreckungsbeamte der Justizverwaltung in Verwaltungsvollstreckungsverfahren für andere als Justizbehörden tätig werden, sind, vorbehaltlich besonderer Vorschriften, die Vorschriften des [Gerichtsvollzieherkostengesetzes](https://www.revosax.sachsen.de/federal_laws/622/redirect) vom 19. April 2001 (BGBl. I S. 623), das zuletzt durch Artikel 6 des Gesetzes vom 23. Juli 2013 (BGBl. I S. 2586) geändert worden ist, in der jeweils geltenden Fassung, anzuwenden.<sup>58</sup>
+- Soweit Vollstreckungsbeamte der Justizverwaltung in Verwaltungsvollstreckungsverfahren für andere als Justizbehörden tätig werden, sind, vorbehaltlich besonderer Vorschriften, die Vorschriften des [Gerichtsvollzieherkostengesetzes](../../laws/germany/gvkostg.md) vom 19. April 2001 (BGBl. I S. 623), das zuletzt durch Artikel 6 des Gesetzes vom 23. Juli 2013 (BGBl. I S. 2586) geändert worden ist, in der jeweils geltenden Fassung, anzuwenden.<sup>58</sup>
 
 ### Abschnitt 2 Kosten in Hinterlegungssachen und für Unschädlichkeitszeugnisse
 
@@ -658,7 +658,7 @@ generated_by: "pipeline/germany/saxony.py"
 #### § 65  Auslagen in Hinterlegungssachen
 
 - In Hinterlegungssachen werden als Auslagen erhoben:
-  - **1.** die Auslagen nach den Nummern 2000 und 2002 der Anlage des [Justizverwaltungskostengesetzes](https://www.revosax.sachsen.de/federal_laws/840/redirect), der Nummer 9020 der Anlage 1 des [Gerichtskostengesetzes](https://www.revosax.sachsen.de/federal_laws/209/redirect) in der Fassung der Bekanntmachung vom 27. Februar 2014 (BGBl. I S. 154), das zuletzt durch Artikel 16 des Gesetzes vom 25. Juni 2021 (BGBl. I S. 2099) geändert worden ist und den Nummern 31001 bis 31006, 31008 bis 31009 und 31012 bis 31014 der Anlage 1 des [Gerichts- und Notarkostengesetzes](https://www.revosax.sachsen.de/federal_laws/505/redirect) vom 23. Juli 2013 (BGBl. I S. 2586), das zuletzt durch Artikel 4 Absatz 46 des Gesetzes vom 18. Juli 2016 (BGBl. I S. 1666) geändert worden ist, in der jeweils geltenden Fassung,
+  - **1.** die Auslagen nach den Nummern 2000 und 2002 der Anlage des [Justizverwaltungskostengesetzes](../../laws/germany/jvkostg.md), der Nummer 9020 der Anlage 1 des [Gerichtskostengesetzes](../../laws/germany/gkg_2004.md) in der Fassung der Bekanntmachung vom 27. Februar 2014 (BGBl. I S. 154), das zuletzt durch Artikel 16 des Gesetzes vom 25. Juni 2021 (BGBl. I S. 2099) geändert worden ist und den Nummern 31001 bis 31006, 31008 bis 31009 und 31012 bis 31014 der Anlage 1 des [Gerichts- und Notarkostengesetzes](../../laws/germany/gnotkg.md) vom 23. Juli 2013 (BGBl. I S. 2586), das zuletzt durch Artikel 4 Absatz 46 des Gesetzes vom 18. Juli 2016 (BGBl. I S. 1666) geändert worden ist, in der jeweils geltenden Fassung,
   - **2.** die Beträge, die bei der Umwechslung von Geld nach § 11 Absatz 2 des [Sächsischen Hinterlegungsgesetzes](https://www.revosax.sachsen.de/Text.link?stid=13912&jabs=p11) vom 11. Juni 2010 (SächsGVBl. S. 154), in der jeweils geltenden Fassung, oder bei der Besorgung von Geschäften nach § 14 des [Sächsischen Hinterlegungsgesetzes](https://www.revosax.sachsen.de/Text.link?stid=13912&jabs=p14) an Banken oder an andere Stellen zu zahlen sind,
   - **3.** die Dokumentenpauschale für Kopien und Ausdrucke, die anzufertigen sind, weil ein Antrag auf Annahme nicht in der erforderlichen Zahl von Stücken vorgelegt worden ist,
   - **4.** die Dokumentenpauschale und Postgebühren für die Anzeige nach § 15 Absatz 1 Satz 2 des [Sächsischen Hinterlegungsgesetzes](https://www.revosax.sachsen.de/Text.link?stid=13912&jabs=p15). <sup>59</sup>
@@ -666,20 +666,20 @@ generated_by: "pipeline/germany/saxony.py"
 #### § 66  Besonderheiten für Kosten in Hinterlegungssachen
 
 - **(1)** Die Kosten in Hinterlegungssachen werden bei der Hinterlegungsstelle angesetzt.
-- **(2)** <sup>1</sup>Zuständig für die Entscheidungen nach § 22 Absatz 1 des [Justizverwaltungskostengesetzes](https://www.revosax.sachsen.de/federal_laws/840/redirect) ist das Amtsgericht, bei dem die Hinterlegungsstelle eingerichtet ist. <sup>2</sup>Das Gleiche gilt für Einwendungen gegen Maßnahmen nach Absatz 3 Nummer 2 und 3.
+- **(2)** <sup>1</sup>Zuständig für die Entscheidungen nach § 22 Absatz 1 des [Justizverwaltungskostengesetzes](../../laws/germany/jvkostg.md) ist das Amtsgericht, bei dem die Hinterlegungsstelle eingerichtet ist. <sup>2</sup>Das Gleiche gilt für Einwendungen gegen Maßnahmen nach Absatz 3 Nummer 2 und 3.
 - **(3)** Für die Kosten in Hinterlegungssachen gelten folgende Besonderheiten:
   - **1.** Zur Zahlung der Kosten sind auch Empfangsberechtigte, an die oder für deren Rechnung die Herausgabe verfügt wurde, sowie diejenigen Personen verpflichtet, in deren Interesse eine Behörde um die Hinterlegung ersucht hat.
   - **2.** Die Kosten können der Masse entnommen werden, soweit es sich um Geld handelt, das in das Eigentum des Freistaates Sachsen übergegangen ist.
   - **3.** Die Herausgabe hinterlegter Sachen kann von der Zahlung der Kosten abhängig gemacht werden.
   - **4.** Die Nummern 1 bis 3 sind auf Kosten, die für das Verfahren über Beschwerden erhoben werden, nur anzuwenden, soweit diejenige Person, der die Kosten dieses Verfahrens auferlegt worden sind, empfangsberechtigt ist.
-  - **5.** Kosten sind nicht zu erheben oder sind, falls sie erhoben wurden, zu erstatten, wenn die Hinterlegung aufgrund des § 116 Absatz 1 Nummer 4 und des § 116a der [Strafprozeßordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) in der Fassung der Bekanntmachung vom 7. April 1987 (BGBl. I S. 1074, 1319), die zuletzt durch Artikel 2 Absatz 5 des Gesetzes vom 4. November 2016 (BGBl. I S. 2460) geändert worden ist, in der jeweils geltenden Fassung, erfolgte, um den Beschuldigten von der Untersuchungshaft zu verschonen, und der Beschuldigte rechtskräftig außer Verfolgung gesetzt oder freigesprochen oder das Verfahren gegen ihn eingestellt wird; ist der Verfall der Sicherheit rechtskräftig ausgesprochen worden, werden bereits erhobene Kosten nicht erstattet.
-  - **6.** Ist bei Vormundschaften, Betreuungen, Pflegschaften für Minderjährige und in den Fällen des § 1667 des [Bürgerlichen Gesetzbuchs](https://www.revosax.sachsen.de/federal_laws/94/redirect) aufgrund gesetzlicher Verpflichtung oder Anordnung des Betreuungs- oder Familiengerichts hinterlegt, gilt § 3 Absatz 1 des Gesetzes über Gerichtskosten in Familiensachen vom 17. Dezember 2008 (BGBl. I S. 2586, 2666), das zuletzt durch Artikel 4 Absatz 45 des Gesetzes vom 18. Juli 2016 (BGBl. I S. 1666) geändert worden ist, in der jeweils geltenden Fassung, in Verbindung mit Absatz 1 der Anmerkung zu Nummer 1311 des Kostenverzeichnisses des [Gesetzes über Gerichtskosten in Familiensachen](https://www.revosax.sachsen.de/federal_laws/841/redirect) entsprechend.
+  - **5.** Kosten sind nicht zu erheben oder sind, falls sie erhoben wurden, zu erstatten, wenn die Hinterlegung aufgrund des § 116 Absatz 1 Nummer 4 und des § 116a der [Strafprozeßordnung](../../laws/germany/stpo.md) in der Fassung der Bekanntmachung vom 7. April 1987 (BGBl. I S. 1074, 1319), die zuletzt durch Artikel 2 Absatz 5 des Gesetzes vom 4. November 2016 (BGBl. I S. 2460) geändert worden ist, in der jeweils geltenden Fassung, erfolgte, um den Beschuldigten von der Untersuchungshaft zu verschonen, und der Beschuldigte rechtskräftig außer Verfolgung gesetzt oder freigesprochen oder das Verfahren gegen ihn eingestellt wird; ist der Verfall der Sicherheit rechtskräftig ausgesprochen worden, werden bereits erhobene Kosten nicht erstattet.
+  - **6.** Ist bei Vormundschaften, Betreuungen, Pflegschaften für Minderjährige und in den Fällen des § 1667 des [Bürgerlichen Gesetzbuchs](../../laws/germany/bgb.md) aufgrund gesetzlicher Verpflichtung oder Anordnung des Betreuungs- oder Familiengerichts hinterlegt, gilt § 3 Absatz 1 des Gesetzes über Gerichtskosten in Familiensachen vom 17. Dezember 2008 (BGBl. I S. 2586, 2666), das zuletzt durch Artikel 4 Absatz 45 des Gesetzes vom 18. Juli 2016 (BGBl. I S. 1666) geändert worden ist, in der jeweils geltenden Fassung, in Verbindung mit Absatz 1 der Anmerkung zu Nummer 1311 des Kostenverzeichnisses des [Gesetzes über Gerichtskosten in Familiensachen](../../laws/germany/famgkg.md) entsprechend.
   - **7.** Die Verjährung des Anspruchs auf Zahlung der Kosten hindert den Freistaat Sachsen nicht, nach den Nummern 2 und 3 zu verfahren.
-  - **8.** § 4 Absatz 3 des [Justizverwaltungskostengesetzes](https://www.revosax.sachsen.de/federal_laws/840/redirect) findet keine Anwendung. <sup>60</sup>
+  - **8.** § 4 Absatz 3 des [Justizverwaltungskostengesetzes](../../laws/germany/jvkostg.md) findet keine Anwendung. <sup>60</sup>
 
 #### § 67  Kosten für Unschädlichkeitszeugnisse
 
-- **(1)** <sup>1</sup>Für das Verfahren vor dem Amtsgericht zur Erteilung eines Unschädlichkeitszeugnisses nach §§ 46 ff. wird das Doppelte der Gebühr der Tabelle B des § 34 Absatz 2 des [Gerichts- und Notarkostengesetzes](https://www.revosax.sachsen.de/federal_laws/505/redirect) erhoben, mindestens 120 EUR. <sup>2</sup>Wird der Antrag zurückgenommen, bevor es zu einer Entscheidung gekommen ist, ermäßigt sich die Gebühr auf ein Viertel des Betrages nach Satz 1.
+- **(1)** <sup>1</sup>Für das Verfahren vor dem Amtsgericht zur Erteilung eines Unschädlichkeitszeugnisses nach §§ 46 ff. wird das Doppelte der Gebühr der Tabelle B des § 34 Absatz 2 des [Gerichts- und Notarkostengesetzes](../../laws/germany/gnotkg.md) erhoben, mindestens 120 EUR. <sup>2</sup>Wird der Antrag zurückgenommen, bevor es zu einer Entscheidung gekommen ist, ermäßigt sich die Gebühr auf ein Viertel des Betrages nach Satz 1.
 - **(2)** Maßgebend ist der Wert der betroffenen Belastungen oder, sofern er geringer ist, der Wert des Trennstücks oder des aufgehobenen Rechts.
 - **(3)** Für das Beschwerdeverfahren werden die gleichen Gebühren wie im ersten Rechtszug erhoben.<sup>61</sup>
 
@@ -687,7 +687,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 68  Stundung und Erlass von Kosten
 
-- **(1)** <sup>1</sup>Ansprüche nach § 1 Absatz 1 Nummer 4 bis 10 der [Justizbeitreibungsordnung](https://www.revosax.sachsen.de/federal_laws/254/redirect) und Ansprüche, die nach § 59 Absatz 1 und 3 des [Rechtsanwaltsvergütungsgesetzes](https://www.revosax.sachsen.de/federal_laws/462/redirect) vom 5. Mai 2004 (BGBl. I. <sup>2</sup>S. 718, 788), das zuletzt durch Artikel 5 Absatz 3 des Gesetzes vom 11. Oktober 2016 (BGBl. I S. 2222) geändert worden ist, in der jeweils geltenden Fassung, auf die Landeskasse übergegangen sind, können gestundet werden, wenn ihre sofortige Einziehung mit besonderen Härten für den Zahlungspflichtigen verbunden wäre und der Anspruch durch die Stundung nicht gefährdet wird.
+- **(1)** <sup>1</sup>Ansprüche nach § 1 Absatz 1 Nummer 4 bis 10 der [Justizbeitreibungsordnung](../../laws/germany/jbeitro.md) und Ansprüche, die nach § 59 Absatz 1 und 3 des [Rechtsanwaltsvergütungsgesetzes](../../laws/germany/rvg.md) vom 5. Mai 2004 (BGBl. I. <sup>2</sup>S. 718, 788), das zuletzt durch Artikel 5 Absatz 3 des Gesetzes vom 11. Oktober 2016 (BGBl. I S. 2222) geändert worden ist, in der jeweils geltenden Fassung, auf die Landeskasse übergegangen sind, können gestundet werden, wenn ihre sofortige Einziehung mit besonderen Härten für den Zahlungspflichtigen verbunden wäre und der Anspruch durch die Stundung nicht gefährdet wird.
 - **(2)** Ansprüche der in Absatz 1 genannten Art können ganz oder zum Teil erlassen werden,
   - **1.** wenn es zur Förderung öffentlicher Zwecke geboten erscheint;
   - **2.** wenn die Einziehung mit besonderen Härten für den Zahlungspflichtigen verbunden wäre;
@@ -696,7 +696,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 69  Befreiungsvorschriften
 
-- **(1)** <sup>1</sup>Von der Zahlung der Gebühren nach den Nummern 13100 und 13101 der Anlage 1 des [Gerichts- und Notarkostengesetzes](https://www.revosax.sachsen.de/federal_laws/505/redirect) sind Vereine befreit, die ausschließlich und unmittelbar gemeinnützige oder mildtätige Zwecke im Sinne der [Abgabenordnung](https://www.revosax.sachsen.de/federal_laws/53/redirect) verfolgen, soweit die Angelegenheit nicht einen steuerpflichtigen wirtschaftlichen Geschäftsbetrieb betrifft. <sup>2</sup>Die steuerrechtliche Behandlung als gemeinnützig oder mildtätig ist durch einen Bescheid des Finanzamts nachzuweisen.
+- **(1)** <sup>1</sup>Von der Zahlung der Gebühren nach den Nummern 13100 und 13101 der Anlage 1 des [Gerichts- und Notarkostengesetzes](../../laws/germany/gnotkg.md) sind Vereine befreit, die ausschließlich und unmittelbar gemeinnützige oder mildtätige Zwecke im Sinne der [Abgabenordnung](../../laws/germany/ao_1977.md) verfolgen, soweit die Angelegenheit nicht einen steuerpflichtigen wirtschaftlichen Geschäftsbetrieb betrifft. <sup>2</sup>Die steuerrechtliche Behandlung als gemeinnützig oder mildtätig ist durch einen Bescheid des Finanzamts nachzuweisen.
 - **(2)** Sonstige landesrechtliche Vorschriften im Bereich der Justizverwaltung, die Kosten- oder Gebührenfreiheit gewähren, bleiben unberührt.<sup>63</sup>
 
 ### Abschnitt 4 Gebührenverzeichnis
@@ -705,7 +705,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** <sup>1</sup>Das Staatsministerium der Justiz wird ermächtigt, durch Rechtsverordnung ergänzend zu § 61 Abs. 1 ein Gebührenverzeichnis über Gebühren in Justizverwaltungsangelegenheiten zu erlassen. <sup>2</sup>Die Höhe der Gebühren ist nach dem Verwaltungsaufwand der an der Amtshandlung beteiligten Behörden und Gerichte, nach der Bedeutung der Angelegenheit für die Beteiligten und nach deren allgemeinen wirtschaftlichen Verhältnissen zu bemessen. <sup>3</sup>Die Mindestgebühr beträgt grundsätzlich 10 EUR, die Höchstgebühr beträgt 25 000 EUR.
 - **(2)** Insbesondere sind für folgende Gegenstände Gebühren festzusetzen:
-  - **1.** Feststellungserklärungen nach § 1059a Absatz 1 Nummer 2, §§ 1059e, 1092 Absatz 2 und § 1098 Absatz 3 des [Bürgerlichen Gesetzbuchs](https://www.revosax.sachsen.de/federal_laws/94/redirect);
+  - **1.** Feststellungserklärungen nach § 1059a Absatz 1 Nummer 2, §§ 1059e, 1092 Absatz 2 und § 1098 Absatz 3 des [Bürgerlichen Gesetzbuchs](../../laws/germany/bgb.md);
   - **2.** Hinterlegung von Wertpapieren, sonstigen Urkunden, Kostbarkeiten und von unverändert aufzubewahrendem Geld in jeder Angelegenheit, in der eine besondere Annahmeverfügung ergeht;
   - **3.** Zurückweisung der Beschwerde;
   - **4.** Zurücknahme der Beschwerde;
@@ -715,7 +715,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 71  Übergangsvorschriften
 
-- **(1)** <sup>1</sup>Wird ein Gericht aufgehoben und sein gesamter Bezirk dem Bezirk eines anderen Gerichts (aufnehmendes Gericht) zugelegt, so tritt dieses Gericht an die Stelle des aufgehobenen Gerichts. <sup>2</sup>Ist in dem Zeitpunkt der Aufhebung eines Gerichts die Hauptverhandlung in einer Strafsache noch nicht beendet, so kann sie vor dem nach Satz 1 zuständigen Gericht fortgesetzt werden, wenn dieselben Richter weiterhin an ihr teilnehmen. <sup>3</sup>Ehrenamtliche Richter eines aufgehobenen Gerichts werden unter Fortsetzung ihrer Amtszeit ehrenamtliche Richter des aufnehmenden Gerichts. <sup>4</sup>Die bei dem aufgehobenen Gericht vorhandenen Schöffen werden dabei Schöffen des aufnehmenden Gerichts. <sup>5</sup>Die Hilfsschöffen des aufgehobenen Gerichts werden Hilfsschöffen des aufnehmenden Gerichts; für die Bestimmung ihrer Reihenfolge gilt § 52 Abs. 6 Satz 3 des [Gerichtsverfassungsgesetzes](https://www.revosax.sachsen.de/federal_laws/218/redirect) entsprechend. <sup>6</sup>Schöffen, die bei Aufhebung ihres Gerichts in der Hauptverhandlung einer Strafsache mitwirken, bleiben für diese Hauptverhandlung Schöffen.
+- **(1)** <sup>1</sup>Wird ein Gericht aufgehoben und sein gesamter Bezirk dem Bezirk eines anderen Gerichts (aufnehmendes Gericht) zugelegt, so tritt dieses Gericht an die Stelle des aufgehobenen Gerichts. <sup>2</sup>Ist in dem Zeitpunkt der Aufhebung eines Gerichts die Hauptverhandlung in einer Strafsache noch nicht beendet, so kann sie vor dem nach Satz 1 zuständigen Gericht fortgesetzt werden, wenn dieselben Richter weiterhin an ihr teilnehmen. <sup>3</sup>Ehrenamtliche Richter eines aufgehobenen Gerichts werden unter Fortsetzung ihrer Amtszeit ehrenamtliche Richter des aufnehmenden Gerichts. <sup>4</sup>Die bei dem aufgehobenen Gericht vorhandenen Schöffen werden dabei Schöffen des aufnehmenden Gerichts. <sup>5</sup>Die Hilfsschöffen des aufgehobenen Gerichts werden Hilfsschöffen des aufnehmenden Gerichts; für die Bestimmung ihrer Reihenfolge gilt § 52 Abs. 6 Satz 3 des [Gerichtsverfassungsgesetzes](../../laws/germany/gvg.md) entsprechend. <sup>6</sup>Schöffen, die bei Aufhebung ihres Gerichts in der Hauptverhandlung einer Strafsache mitwirken, bleiben für diese Hauptverhandlung Schöffen.
 - **(2)** <sup>1</sup>Die Vorschriften des Teils 8 gelten nicht für Kosten, die bis einschließlich 20. November 1992 erhoben worden sind oder bis dahin fällig waren; insoweit verbleibt es bei der bis dahin maßgeblichen Rechtslage. <sup>2</sup>Abweichend hiervon findet § 68 auf die in dessen Absatz 1 genannten Ansprüche auch insoweit Anwendung, als diese noch nicht beigetrieben worden sind.
 - **(3)** Bis einschließlich zum 31. Dezember 2001 gilt
   - **1.** in § 48 Abs. 3 an Stelle des Betrages in Höhe von 2 500 EUR ein Betrag in Höhe von 5 000 DM,
@@ -725,7 +725,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 72  Einschränkung von Grundrechten
 
-- <sup>1</sup>Durch sicherheits- und ordnungsrechtliche Maßnahmen aufgrund dieses Gesetzes können das Recht auf körperliche Unversehrtheit und die Freiheit der Person eingeschränkt werden (Artikel 2 Abs. 2 Satz 1 und 2 des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect), [Artikel 16 Abs. 1 Satz 1 und 2 der Verfassung des Freistaates Sachsen](https://www.revosax.sachsen.de/Text.link?stid=4044&jabs=a16)). <sup>2</sup>Dieses Gesetz schränkt das Recht auf Datenschutz (Artikel 2 Abs. 1 in Verbindung mit Artikel 1 Abs. 1 des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) für die Bundesrepublik Deutschland, [Artikel 33 der Verfassung des Freistaates Sachsen](https://www.revosax.sachsen.de/Text.link?stid=4044&jabs=a33)) ein.<sup>67</sup>
+- <sup>1</sup>Durch sicherheits- und ordnungsrechtliche Maßnahmen aufgrund dieses Gesetzes können das Recht auf körperliche Unversehrtheit und die Freiheit der Person eingeschränkt werden (Artikel 2 Abs. 2 Satz 1 und 2 des [Grundgesetzes](../../laws/germany/gg.md), [Artikel 16 Abs. 1 Satz 1 und 2 der Verfassung des Freistaates Sachsen](https://www.revosax.sachsen.de/Text.link?stid=4044&jabs=a16)). <sup>2</sup>Dieses Gesetz schränkt das Recht auf Datenschutz (Artikel 2 Abs. 1 in Verbindung mit Artikel 1 Abs. 1 des [Grundgesetzes](../../laws/germany/gg.md) für die Bundesrepublik Deutschland, [Artikel 33 der Verfassung des Freistaates Sachsen](https://www.revosax.sachsen.de/Text.link?stid=4044&jabs=a33)) ein.<sup>67</sup>
 
 ### § 73  Änderung anderer Rechtsvorschriften
 
@@ -797,8 +797,8 @@ generated_by: "pipeline/germany/saxony.py"
 - Der Staatsminister des Innern <br/> Klaus Hardraht
 
 - Der Staatsminister <br/> für Soziales, Gesundheit, Jugend und Familie <br/> In Vertretung <br/> Christine Weber <br/> Die Staatsministerin <br/> für Gleichstellung von Frau und Mann
-  - **1** Inhaltsübersicht geändert durch [Artikel 9 des Gesetzes vom 29. Januar 2008](https://www.revosax.sachsen.de/Text.link?stid=11536&jabs=a9) (SächsGVBl. S. 102, 113), durch [Artikel 4 des Gesetzes vom 11. Juni 2010](https://www.revosax.sachsen.de/Text.link?stid=13911&jabs=a4) (SächsGVBl. S. 154, 159), durch [Artikel 4 des Gesetzes vom 14. Dezember 2010](https://www.revosax.sachsen.de/Text.link?stid=14210&jabs=a4) (SächsGVBl. S. 414, 432), durch [Gesetz vom 4. März 2011](https://www.revosax.sachsen.de/Text.link?stid=14315) (SächsGVBl. S. 54), durch [Artikel 1 des Gesetzes vom 14. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15717&jabs=a1) (SächsGVBl. S. 748), durch [Artikel 1 des Gesetzes vom 9. Juli 2014](https://www.revosax.sachsen.de/Text.link?stid=30521&jabs=a1) (SächsGVBl. S. 405), durch [Artikel 7 des Gesetzes vom 15. Dezember 2016](https://www.revosax.sachsen.de/vorschrift/17065#a7) (SächsGVBl. S. 630, 634), durch [Artikel 1 des Gesetzes vom 8. Oktober 2018](https://www.revosax.sachsen.de/vorschrift/17856#x1) (SächsGVBl. S. 646), durch [Artikel 7 des Gesetzes vom 5. März 2019](https://www.revosax.sachsen.de/vorschrift/18048#x7) (SächsGVBl. S. 158) und durch [Gesetz vom 3. Mai 2019](https://www.revosax.sachsen.de/vorschrift/18159) (SächsGVBl. S. 315)
-  - **2** § 1 geändert durch [Artikel 9 des Gesetzes vom 29. Januar 2008](https://www.revosax.sachsen.de/Text.link?stid=11536&jabs=a9) (SächsGVBl. S. 102, 113), durch [Artikel 3 des Gesetzes vom 27. Januar 2012](https://www.revosax.sachsen.de/Text.link?stid=14970&jabs=a3) (SächsGVBl. S. 130, 132), durch [Artikel 1 des Gesetzes vom 14. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15717&jabs=a1) (SächsGVBl. S. 748) und durch [Gesetz vom 3. Mai 2019](https://www.revosax.sachsen.de/vorschrift/18159) (SächsGVBl. S. 315)
+  - **1** Inhaltsübersicht geändert durch [Artikel 9 des Gesetzes vom 29. Januar 2008](https://www.revosax.sachsen.de/Text.link?stid=11536&jabs=a9) (SächsGVBl. S. 102, 113), durch [Artikel 4 des Gesetzes vom 11. Juni 2010](https://www.revosax.sachsen.de/Text.link?stid=13911&jabs=a4) (SächsGVBl. S. 154, 159), durch [Artikel 4 des Gesetzes vom 14. Dezember 2010](https://www.revosax.sachsen.de/Text.link?stid=14210&jabs=a4) (SächsGVBl. S. 414, 432), durch [Gesetz vom 4. März 2011](https://www.revosax.sachsen.de/Text.link?stid=14315) (SächsGVBl. S. 54), durch [Artikel 1 des Gesetzes vom 14. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15717&jabs=a1) (SächsGVBl. S. 748), durch [Artikel 1 des Gesetzes vom 9. Juli 2014](https://www.revosax.sachsen.de/Text.link?stid=30521&jabs=a1) (SächsGVBl. S. 405), durch [Artikel 7 des Gesetzes vom 15. Dezember 2016](https://www.revosax.sachsen.de/vorschrift/17065#a7) (SächsGVBl. S. 630, 634), durch [Artikel 1 des Gesetzes vom 8. Oktober 2018](https://www.revosax.sachsen.de/vorschrift/17856#x1) (SächsGVBl. S. 646), durch [Artikel 7 des Gesetzes vom 5. März 2019](https://www.revosax.sachsen.de/vorschrift/18048#x7) (SächsGVBl. S. 158) und durch [Gesetz vom 3. Mai 2019](./sn-18159-aend-saechsjg.md) (SächsGVBl. S. 315)
+  - **2** § 1 geändert durch [Artikel 9 des Gesetzes vom 29. Januar 2008](https://www.revosax.sachsen.de/Text.link?stid=11536&jabs=a9) (SächsGVBl. S. 102, 113), durch [Artikel 3 des Gesetzes vom 27. Januar 2012](https://www.revosax.sachsen.de/Text.link?stid=14970&jabs=a3) (SächsGVBl. S. 130, 132), durch [Artikel 1 des Gesetzes vom 14. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15717&jabs=a1) (SächsGVBl. S. 748) und durch [Gesetz vom 3. Mai 2019](./sn-18159-aend-saechsjg.md) (SächsGVBl. S. 315)
   - **3** § 2 geändert durch [Artikel 9 des Gesetzes vom 29. Januar 2008](https://www.revosax.sachsen.de/Text.link?stid=11536&jabs=a9) (SächsGVBl. S. 102, 113)
   - **4** § 3 geändert durch [Artikel 9 des Gesetzes vom 29. Januar 2008](https://www.revosax.sachsen.de/Text.link?stid=11536&jabs=a9) (SächsGVBl. S. 102, 113), Absatz 3 aufgehoben durch [Artikel 3 des Gesetzes vom 27. Januar 2012](https://www.revosax.sachsen.de/Text.link?stid=14970&jabs=a3) (SächsGVBl. S. 130, 132)
   - **5** § 4 geändert durch [Artikel 9 des Gesetzes vom 29. Januar 2008](https://www.revosax.sachsen.de/Text.link?stid=11536&jabs=a9) (SächsGVBl. S. 102, 113) und durch [Artikel 1 des Gesetzes vom 14. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15717&jabs=a1) (SächsGVBl. S. 748)
@@ -806,19 +806,19 @@ generated_by: "pipeline/germany/saxony.py"
   - **7** § 8 geändert durch [Artikel 1 des Gesetzes vom 14. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15717&jabs=a1) (SächsGVBl. S. 748)
   - **8** § 9 geändert durch [Artikel 1 des Gesetzes vom 14. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15717&jabs=a1) (SächsGVBl. S. 748)
   - **9** § 10 neu gefasst durch [Artikel 1 des Gesetzes vom 14. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15717&jabs=a1) (SächsGVBl. S. 748) und geändert durch [Artikel 1 des Gesetzes vom 13. Dezember 2016](https://www.revosax.sachsen.de/vorschrift/17098#a1) (SächsGVBl. S. 655)
-  - **10** § 11 neu gefasst durch [Artikel 1 des Gesetzes vom 14. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15717&jabs=a1) (SächsGVBl. S. 748), geändert durch [Artikel 1 des Gesetzes vom 13. Dezember 2016](https://www.revosax.sachsen.de/vorschrift/17098#a1) (SächsGVBl. S. 655) und durch [Gesetz vom 3. Mai 2019](https://www.revosax.sachsen.de/vorschrift/18159) (SächsGVBl. S. 315)
+  - **10** § 11 neu gefasst durch [Artikel 1 des Gesetzes vom 14. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15717&jabs=a1) (SächsGVBl. S. 748), geändert durch [Artikel 1 des Gesetzes vom 13. Dezember 2016](https://www.revosax.sachsen.de/vorschrift/17098#a1) (SächsGVBl. S. 655) und durch [Gesetz vom 3. Mai 2019](./sn-18159-aend-saechsjg.md) (SächsGVBl. S. 315)
   - **11** § 12 geändert durch [Artikel 1 des Gesetzes vom 13. Dezember 2016](https://www.revosax.sachsen.de/vorschrift/17098#a1) (SächsGVBl. S. 655)
   - **12** § 12a eingefügt durch [Artikel 7 des Gesetzes vom 5. März 2019](https://www.revosax.sachsen.de/vorschrift/18048#x7) (SächsGVBl. S. 158)
   - **13** § 13 geändert durch [Artikel 1 des Gesetzes vom 14. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15717&jabs=a1) (SächsGVBl. S. 748)
-  - **14** § 13a eingefügt und bisheriger § 13a wird § 13b durch [Gesetz vom 3. Mai 2019](https://www.revosax.sachsen.de/vorschrift/18159) (SächsGVBl. S. 315)
-  - **15** § 13b (bisheriger § 13a) eingefügt durch [Artikel 4 des Gesetzes vom 14. Dezember 2010](https://www.revosax.sachsen.de/Text.link?stid=14210&jabs=a4) (SächsGVBl. S. 414, 432), wird § 13b durch [Gesetz vom 3. Mai 2019](https://www.revosax.sachsen.de/vorschrift/18159) (SächsGVBl. S. 315)
+  - **14** § 13a eingefügt und bisheriger § 13a wird § 13b durch [Gesetz vom 3. Mai 2019](./sn-18159-aend-saechsjg.md) (SächsGVBl. S. 315)
+  - **15** § 13b (bisheriger § 13a) eingefügt durch [Artikel 4 des Gesetzes vom 14. Dezember 2010](https://www.revosax.sachsen.de/Text.link?stid=14210&jabs=a4) (SächsGVBl. S. 414, 432), wird § 13b durch [Gesetz vom 3. Mai 2019](./sn-18159-aend-saechsjg.md) (SächsGVBl. S. 315)
   - **16** § 15 geändert durch [Artikel 1 des Gesetzes vom 14. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15717&jabs=a1) (SächsGVBl. S. 748)
   - **17** § 16 geändert durch [Artikel 1 des Gesetzes vom 13. Dezember 2016](https://www.revosax.sachsen.de/vorschrift/17098#a1) (SächsGVBl. S. 655)
   - **18** § 17 geändert durch [Artikel 4 des Gesetzes vom 11. Juni 2010](https://www.revosax.sachsen.de/Text.link?stid=13911&jabs=a4) (SächsGVBl. S. 154, 159) und durch [Artikel 1 des Gesetzes vom 13. Dezember 2016](https://www.revosax.sachsen.de/vorschrift/17098#a1) (SächsGVBl. S. 655)
   - **19** § 19 geändert durch [Artikel 6 des Gesetzes vom 13. Dezember 2002](https://www.revosax.sachsen.de/Text.link?stid=3152&jabs=a6) (SächsGVBl. S. 333, 351), durch [Artikel 3 des Gesetzes vom 4. Juli 2007](https://www.revosax.sachsen.de/Text.link?stid=11135&jabs=a3) (SächsGVBl. S. 303, 304), durch [Artikel 1 des Gesetzes vom 14. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15717&jabs=a1) (SächsGVBl. S. 748) und durch [Artikel 1 des Gesetzes vom 13. Dezember 2016](https://www.revosax.sachsen.de/vorschrift/17098#a1) (SächsGVBl. S. 655)
   - **20** § 20 geändert durch [Artikel 1 des Gesetzes vom 13. Dezember 2016](https://www.revosax.sachsen.de/vorschrift/17098#a1) (SächsGVBl. S. 655)
   - **21** § 21 aufgehoben durch [Artikel 1 des Gesetzes vom 13. Dezember 2016](https://www.revosax.sachsen.de/vorschrift/17098#a1) (SächsGVBl. S. 655)
-  - **22** § 22 geändert durch [Artikel 5 des Gesetzes vom 5. Mai 2008](https://www.revosax.sachsen.de/Text.link?stid=12013&jabs=a5) (SächsGVBl. S. 302, 303), durch [Gesetz vom 4. März 2011](https://www.revosax.sachsen.de/Text.link?stid=14315) (SächsGVBl. S. 54), durch [Artikel 1 des Gesetzes vom 13. Dezember 2016](https://www.revosax.sachsen.de/vorschrift/17098#a1) (SächsGVBl. S. 655) und durch [Gesetz vom 3. Mai 2019](https://www.revosax.sachsen.de/vorschrift/18159) (SächsGVBl. S. 315)
+  - **22** § 22 geändert durch [Artikel 5 des Gesetzes vom 5. Mai 2008](https://www.revosax.sachsen.de/Text.link?stid=12013&jabs=a5) (SächsGVBl. S. 302, 303), durch [Gesetz vom 4. März 2011](https://www.revosax.sachsen.de/Text.link?stid=14315) (SächsGVBl. S. 54), durch [Artikel 1 des Gesetzes vom 13. Dezember 2016](https://www.revosax.sachsen.de/vorschrift/17098#a1) (SächsGVBl. S. 655) und durch [Gesetz vom 3. Mai 2019](./sn-18159-aend-saechsjg.md) (SächsGVBl. S. 315)
   - **23** § 23 geändert durch [Artikel 1 des Gesetzes vom 14. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15717&jabs=a1) (SächsGVBl. S. 748)
   - **24** § 25 geändert durch [Artikel 1 des Gesetzes vom 13. Dezember 2016](https://www.revosax.sachsen.de/vorschrift/17098#a1) (SächsGVBl. S. 655)
   - **25** § 25a neu gefasst durch [Artikel 1 des Gesetzes vom 9. Juli 2014](https://www.revosax.sachsen.de/Text.link?stid=30521&jabs=a1) (SächsGVBl. S. 405) und geändert durch [Artikel 1 des Gesetzes vom 13. Dezember 2016](https://www.revosax.sachsen.de/vorschrift/17098#a1) (SächsGVBl. S. 655)
@@ -828,10 +828,10 @@ generated_by: "pipeline/germany/saxony.py"
   - **29** § 27a eingefügt durch [Gesetz vom 4. März 2011](https://www.revosax.sachsen.de/Text.link?stid=14315) (SächsGVBl. S. 54) und geändert durch [Artikel 1 des Gesetzes vom 13. Dezember 2016](https://www.revosax.sachsen.de/vorschrift/17098#a1) (SächsGVBl. S. 655)
   - **30** § 28 geändert durch [Artikel 1 des Gesetzes vom 14. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15717&jabs=a1) (SächsGVBl. S. 748)
   - **31** § 29 geändert durch [Artikel 1 des Gesetzes vom 14. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15717&jabs=a1) (SächsGVBl. S. 748)
-  - **32** § 31 geändert durch [Artikel 1 des Gesetzes vom 13. Dezember 2016](https://www.revosax.sachsen.de/vorschrift/17098#a1) (SächsGVBl. S. 655) und durch [Gesetz vom 3. Mai 2019](https://www.revosax.sachsen.de/vorschrift/18159) (SächsGVBl. S. 315)
+  - **32** § 31 geändert durch [Artikel 1 des Gesetzes vom 13. Dezember 2016](https://www.revosax.sachsen.de/vorschrift/17098#a1) (SächsGVBl. S. 655) und durch [Gesetz vom 3. Mai 2019](./sn-18159-aend-saechsjg.md) (SächsGVBl. S. 315)
   - **33** § 32 geändert durch [Artikel 1 des Gesetzes vom 14. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15717&jabs=a1) (SächsGVBl. S. 748)
   - **34** § 33a aufgehoben durch [Artikel 7 des Gesetzes vom 5. März 2019](https://www.revosax.sachsen.de/vorschrift/18048#x7) (SächsGVBl. S. 158)
-  - **35** § 34 geändert durch [Artikel 1 des Gesetzes vom 14. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15717&jabs=a1) (SächsGVBl. S. 748), durch [Artikel 1 des Gesetzes vom 13. Dezember 2016](https://www.revosax.sachsen.de/vorschrift/17098#a1) (SächsGVBl. S. 655) und durch [Gesetz vom 3. Mai 2019](https://www.revosax.sachsen.de/vorschrift/18159) (SächsGVBl. S. 315)
+  - **35** § 34 geändert durch [Artikel 1 des Gesetzes vom 14. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15717&jabs=a1) (SächsGVBl. S. 748), durch [Artikel 1 des Gesetzes vom 13. Dezember 2016](https://www.revosax.sachsen.de/vorschrift/17098#a1) (SächsGVBl. S. 655) und durch [Gesetz vom 3. Mai 2019](./sn-18159-aend-saechsjg.md) (SächsGVBl. S. 315)
   - **36** § 35 geändert durch [Artikel 1 des Gesetzes vom 14. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15717&jabs=a1) (SächsGVBl. S. 748)
   - **37** § 37a aufgehoben durch [Artikel 7 des Gesetzes vom 5. März 2019](https://www.revosax.sachsen.de/vorschrift/18048#x7) (SächsGVBl. S. 158)
   - **38** Teil 3 inkl. §§ 41a bis c eingefügt, die nachfolgenden Teile werden neu Teile 4 bis 9 durch [Artikel 1 des Gesetzes vom 8. Oktober 2018](https://www.revosax.sachsen.de/vorschrift/17856#x1) (SächsGVBl. S. 646)
@@ -850,20 +850,20 @@ generated_by: "pipeline/germany/saxony.py"
   - **51** § 55 geändert durch [Artikel 3 des Gesetzes vom 27. Januar 2012](https://www.revosax.sachsen.de/Text.link?stid=14970&jabs=a3) (SächsGVBl. S. 130, 132), durch [Artikel 1 des Gesetzes vom 14. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15717&jabs=a1) (SächsGVBl. S. 748) und durch [Artikel 1 des Gesetzes vom 13. Dezember 2016](https://www.revosax.sachsen.de/vorschrift/17098#a1) (SächsGVBl. S. 655)
   - **52** § 57 geändert durch [Artikel 1 des Gesetzes vom 14. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15717&jabs=a1) (SächsGVBl. S. 748) und durch [Artikel 1 des Gesetzes vom 13. Dezember 2016](https://www.revosax.sachsen.de/vorschrift/17098#a1) (SächsGVBl. S. 655)
   - **53** § 59 geändert durch [Artikel 7 des Gesetzes vom 8. Dezember 2008](https://www.revosax.sachsen.de/Text.link?stid=12698&jabs=a7) (SächsGVBl. S. 940, 941) und durch [Artikel 1 des Gesetzes vom 14. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15717&jabs=a1) (SächsGVBl. S. 748)
-  - **54** Überschrift Teil 8 eingefügt durch [Gesetz vom 3. Mai 2019](https://www.revosax.sachsen.de/vorschrift/18159) (SächsGVBl. S. 315)
-  - **55** § 60 neu gefasst durch [Gesetz vom 3. Mai 2019](https://www.revosax.sachsen.de/vorschrift/18159) (SächsGVBl. S. 315)
-  - **56** Teil 8 wird Teil 9 durch [Gesetz vom 3. Mai 2019](https://www.revosax.sachsen.de/vorschrift/18159) (SächsGVBl. S. 315)
+  - **54** Überschrift Teil 8 eingefügt durch [Gesetz vom 3. Mai 2019](./sn-18159-aend-saechsjg.md) (SächsGVBl. S. 315)
+  - **55** § 60 neu gefasst durch [Gesetz vom 3. Mai 2019](./sn-18159-aend-saechsjg.md) (SächsGVBl. S. 315)
+  - **56** Teil 8 wird Teil 9 durch [Gesetz vom 3. Mai 2019](./sn-18159-aend-saechsjg.md) (SächsGVBl. S. 315)
   - **57** § 61 geändert durch [Artikel 5 des Gesetzes vom 5. Mai 2008](https://www.revosax.sachsen.de/Text.link?stid=12013&jabs=a5) (SächsGVBl. S. 302, 303), durch [Artikel 1 des Gesetzes vom 9. Juli 2014](https://www.revosax.sachsen.de/Text.link?stid=30521&jabs=a1) (SächsGVBl. S. 405) und durch [Artikel 1 des Gesetzes vom 13. Dezember 2016](https://www.revosax.sachsen.de/vorschrift/17098#a1) (SächsGVBl. S. 655)
   - **58** § 63 geändert durch [Artikel 1 des Gesetzes vom 13. Dezember 2016](https://www.revosax.sachsen.de/vorschrift/17098#a1) (SächsGVBl. S. 655)
   - **59** § 65 geändert durch [Artikel 4 des Gesetzes vom 11. Juni 2010](https://www.revosax.sachsen.de/Text.link?stid=13911&jabs=a4) (SächsGVBl. S. 154, 159), durch [Artikel 1 des Gesetzes vom 9. Juli 2014](https://www.revosax.sachsen.de/Text.link?stid=30521&jabs=a1) (SächsGVBl. S. 405), durch [Artikel 1 des Gesetzes vom 13. Dezember 2016](https://www.revosax.sachsen.de/vorschrift/17098#a1) (SächsGVBl. S. 655) und durch [Artikel 9 des Gesetzes vom 15. Dezember 2022](https://www.revosax.sachsen.de/vorschrift/19764#a9) (SächsGVBl. S. 626)
   - **60** § 66 geändert durch [Artikel 4 des Gesetzes vom 11. Juni 2010](https://www.revosax.sachsen.de/Text.link?stid=13911&jabs=a4) (SächsGVBl. S. 154, 159), durch [Artikel 1 des Gesetzes vom 9. Juli 2014](https://www.revosax.sachsen.de/Text.link?stid=30521&jabs=a1) (SächsGVBl. S. 405) und durch [Artikel 1 des Gesetzes vom 13. Dezember 2016](https://www.revosax.sachsen.de/vorschrift/17098#a1) (SächsGVBl. S. 655)
   - **61** § 67 geändert durch [Artikel 1 des Gesetzes vom 9. Juli 2014](https://www.revosax.sachsen.de/Text.link?stid=30521&jabs=a1) (SächsGVBl. S. 405) und durch [Artikel 1 des Gesetzes vom 13. Dezember 2016](https://www.revosax.sachsen.de/vorschrift/17098#a1) (SächsGVBl. S. 655)
   - **62** § 68 geändert durch [Artikel 5 des Gesetzes vom 5. Mai 2008](https://www.revosax.sachsen.de/Text.link?stid=12013&jabs=a5) (SächsGVBl. S. 302, 303), durch [Artikel 1 des Gesetzes vom 14. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15717&jabs=a1) (SächsGVBl. S. 748) und durch [Artikel 1 des Gesetzes vom 13. Dezember 2016](https://www.revosax.sachsen.de/vorschrift/17098#a1) (SächsGVBl. S. 655)
-  - **63** § 69 neu gefasst durch [Gesetz vom 3. Mai 2019](https://www.revosax.sachsen.de/vorschrift/18159) (SächsGVBl. S. 315)
+  - **63** § 69 neu gefasst durch [Gesetz vom 3. Mai 2019](./sn-18159-aend-saechsjg.md) (SächsGVBl. S. 315)
   - **64** § 70 geändert durch [Artikel 4 des Gesetzes vom 11. Juni 2010](https://www.revosax.sachsen.de/Text.link?stid=13911&jabs=a4) (SächsGVBl. S. 154, 159), durch [Artikel 1 des Gesetzes vom 14. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15717&jabs=a1) (SächsGVBl. S. 748) und durch [Artikel 1 des Gesetzes vom 13. Dezember 2016](https://www.revosax.sachsen.de/vorschrift/17098#a1) (SächsGVBl. S. 655)
-  - **65** Teil 9 wird Teil 10 durch [Gesetz vom 3. Mai 2019](https://www.revosax.sachsen.de/vorschrift/18159) (SächsGVBl. S. 315)
+  - **65** Teil 9 wird Teil 10 durch [Gesetz vom 3. Mai 2019](./sn-18159-aend-saechsjg.md) (SächsGVBl. S. 315)
   - **66** § 71 geändert durch [Artikel 4 des Gesetzes vom 11. Juni 2010](https://www.revosax.sachsen.de/Text.link?stid=13911&jabs=a4) (SächsGVBl. S. 154, 159), durch [Artikel 3 des Gesetzes vom 27. Januar 2012](https://www.revosax.sachsen.de/Text.link?stid=14970&jabs=a3) (SächsGVBl. S. 130, 132), durch [Artikel 1 des Gesetzes vom 9. Juli 2014](https://www.revosax.sachsen.de/Text.link?stid=30521&jabs=a1) (SächsGVBl. S. 405) und durch [Artikel 1 des Gesetzes vom 8. Oktober 2018](https://www.revosax.sachsen.de/vorschrift/17856#x1) (SächsGVBl. S. 646)
   - **67** § 72 geändert durch [Artikel 4 des Gesetzes vom 14. Dezember 2010](https://www.revosax.sachsen.de/Text.link?stid=14210&jabs=a4) (SächsGVBl. S. 414, 432)
   - **68** § 73 Absatz 2 aufgehoben durch [Artikel 4 des Gesetzes vom 9. September 2005](https://www.revosax.sachsen.de/Text.link?stid=1699&jabs=a4) (SächsGVBl. S. 266, 267)
-  - **69** Anlage neu gefasst durch [Artikel 3 des Gesetzes vom 27. Januar 2012](https://www.revosax.sachsen.de/Text.link?stid=14970&jabs=a3) (SächsGVBl. S. 130, 132, 556), geändert durch [Artikel 1 des Gesetzes vom 9. Juli 2014](https://www.revosax.sachsen.de/Text.link?stid=30521&jabs=a1) (SächsGVBl. S. 405), durch [Artikel 1 des Gesetzes vom 13. Dezember 2016](https://www.revosax.sachsen.de/vorschrift/17098#a1) (SächsGVBl. S. 655), durch [Artikel 7 des Gesetzes vom 5. März 2019](https://www.revosax.sachsen.de/vorschrift/18048#x7) (SächsGVBl. S. 158) und durch [Gesetz vom 3. Mai 2019](https://www.revosax.sachsen.de/vorschrift/18159) (SächsGVBl. S. 315)
+  - **69** Anlage neu gefasst durch [Artikel 3 des Gesetzes vom 27. Januar 2012](https://www.revosax.sachsen.de/Text.link?stid=14970&jabs=a3) (SächsGVBl. S. 130, 132, 556), geändert durch [Artikel 1 des Gesetzes vom 9. Juli 2014](https://www.revosax.sachsen.de/Text.link?stid=30521&jabs=a1) (SächsGVBl. S. 405), durch [Artikel 1 des Gesetzes vom 13. Dezember 2016](https://www.revosax.sachsen.de/vorschrift/17098#a1) (SächsGVBl. S. 655), durch [Artikel 7 des Gesetzes vom 5. März 2019](https://www.revosax.sachsen.de/vorschrift/18048#x7) (SächsGVBl. S. 158) und durch [Gesetz vom 3. Mai 2019](./sn-18159-aend-saechsjg.md) (SächsGVBl. S. 315)
   - **70** Die Ministeriumsbezeichnung „Sächsisches Staatsministerium für Justiz und für Europa“ im gesamten Dokument geändert in „Sächsisches Staatsministerium für Justiz“ durch [Artikel 1 des Gesetzes vom 13. Dezember 2016](https://www.revosax.sachsen.de/vorschrift/17098#a1) (SächsGVBl. S. 655)

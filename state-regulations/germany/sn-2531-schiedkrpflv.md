@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Rechtsbereinigt mit Stand vom 21. November 2026
 
-- Auf Grund des § 18 a Abs. 4 des [Krankenhausfinanzierungsgesetzes](https://www.revosax.sachsen.de/federal_laws/261/redirect) in der Fassung der Bekanntmachung vom 23. Dezember 1985 (BGBl. I 1986, S. 33), zuletzt geändert durch Artikel 1 des  [Einigungsvertragsgesetzes](https://www.revosax.sachsen.de/federal_laws/147/redirect) vom 23. September 1990 (BGBl. II, S. 885) in Verbindung mit Anlage I, Kapitel VIII, Sachgebiet G, Abschnitt II Nr. 2 des  [Einigungsvertrages](https://www.revosax.sachsen.de/federal_laws/146/redirect) vom 31. August 1990 (BGBl. II, S. 885, 1053), wird verordnet:
+- Auf Grund des § 18 a Abs. 4 des [Krankenhausfinanzierungsgesetzes](../../laws/germany/khg.md) in der Fassung der Bekanntmachung vom 23. Dezember 1985 (BGBl. I 1986, S. 33), zuletzt geändert durch Artikel 1 des  [Einigungsvertragsgesetzes](../../laws/germany/einigvtrg.md) vom 23. September 1990 (BGBl. II, S. 885) in Verbindung mit Anlage I, Kapitel VIII, Sachgebiet G, Abschnitt II Nr. 2 des  [Einigungsvertrages](http://www.gesetze-im-internet.de/einigvtr/) vom 31. August 1990 (BGBl. II, S. 885, 1053), wird verordnet:
 
 ### § 1
 
@@ -40,7 +40,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Die Bestellung des Vorsitzenden und seines Stellvertreters wird wirksam, sobald sie sich gegenüber dem Staatsministerium für Soziales zur Amtsübernahme bereit erklärt haben.
 - **(2)** Vorsitz und Stellvertretung im Vorsitz wechseln untereinander jährlich zum 1. Mai.
-- **(3)** Kommt bis spätestens sechs Wochen nach Beginn einer Amtsperiode keine Einigung der beteiligten Organisationen über den Vorsitzenden und seinen Stellvertreter zustande, so erfolgt die Bestellung nach § 18 a Abs. 2 Satz 4 des [Krankenhausfinanzierungsgesetzes](https://www.revosax.sachsen.de/federal_laws/261/redirect) durch das Staatsministerium für Soziales.
+- **(3)** Kommt bis spätestens sechs Wochen nach Beginn einer Amtsperiode keine Einigung der beteiligten Organisationen über den Vorsitzenden und seinen Stellvertreter zustande, so erfolgt die Bestellung nach § 18 a Abs. 2 Satz 4 des [Krankenhausfinanzierungsgesetzes](../../laws/germany/khg.md) durch das Staatsministerium für Soziales.
 - **(4)** Die Bestellung der Vertreter der beteiligten Organisationen und ihrer Stellvertreter wird wirksam, sobald ihre Namen der Geschäftsstelle (§ 8) bekanntgegeben worden sind.<sup>1</sup>
 
 ### § 4
@@ -70,17 +70,17 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 9
 
-- **(1)** <sup>1</sup>Das Schiedsverfahren ist einzuleiten, wenn eine der Vertragsparteien (§ 18 Abs. 2 [Krankenhausfinanzierungsgesetz](https://www.revosax.sachsen.de/federal_laws/261/redirect)) die Festsetzung der Pflegesätze bei der Geschäftsstelle (§ 8) schriftlich oder elektronisch beantragt. <sup>2</sup>Im Antrag sollen die Ergebnisse der vorangegangenen Verhandlungen und die Bereiche angegeben werden, über die eine Einigung nicht zustande gekommen ist.<sup>4</sup>
+- **(1)** <sup>1</sup>Das Schiedsverfahren ist einzuleiten, wenn eine der Vertragsparteien (§ 18 Abs. 2 [Krankenhausfinanzierungsgesetz](../../laws/germany/khg.md)) die Festsetzung der Pflegesätze bei der Geschäftsstelle (§ 8) schriftlich oder elektronisch beantragt. <sup>2</sup>Im Antrag sollen die Ergebnisse der vorangegangenen Verhandlungen und die Bereiche angegeben werden, über die eine Einigung nicht zustande gekommen ist.<sup>4</sup>
 
 ### § 10
 
 - **(1)** Der Vorsitzende bestimmt Zeit und Ort der Sitzung und veranlaßt die Ladung der Beteiligten.
 - **(2)** <sup>1</sup>Die Schiedsstelle entscheidet auf Grund mündlicher, nicht öffentlicher Verhandlung, zu der die Vertragsparteien zu laden sind. <sup>2</sup>Die Ladungsfrist beträgt mindestens zwei Wochen. <sup>3</sup>Es kann auch in Abwesenheit der Vertragsparteien verhandelt werden, falls in der Ladung darauf hingewiesen ist.
-- **(3)** <sup>1</sup>Die Schiedsstelle bedient sich aller Beweismittel, die sie für erforderlich hält. <sup>2</sup>§ 16 Absatz 6 Satz 2 [Bundespflegesatzverordnung](https://www.revosax.sachsen.de/federal_laws/117/redirect) gilt entsprechend. <sup>3</sup>Eine Aussetzung des Schiedsverfahrens ist nur mit Zustimmung aller Vertragsparteien zulässig.
+- **(3)** <sup>1</sup>Die Schiedsstelle bedient sich aller Beweismittel, die sie für erforderlich hält. <sup>2</sup>§ 16 Absatz 6 Satz 2 [Bundespflegesatzverordnung](../../regulations/germany/bpflv_1994.md) gilt entsprechend. <sup>3</sup>Eine Aussetzung des Schiedsverfahrens ist nur mit Zustimmung aller Vertragsparteien zulässig.
 
 ### § 11
 
-- <sup>1</sup>Für die Ablehnung von Mitgliedern der Schiedsstelle gelten § 41 Nrn. 1 bis 3, 5 und 6, §§ 42 und 43 sowie § 44 Abs. 2 bis 4 der [Zivilprozeßordnung](https://www.revosax.sachsen.de/federal_laws/492/redirect) entsprechend. <sup>2</sup>Die Eigenschaft als gesetzlicher Vertreter eines Betroffenen und die vorangegangene Tätigkeit im Pflegesatzverfahren als Bevollmächtigter oder als Beistand einer Vertragspartei berechtigen nicht zur Ablehnung. <sup>3</sup>Das Ablehnungsgesuch ist bei der Schiedsstelle anzubringen. <sup>4</sup>Über das Ablehnungsgesuch entscheidet die Schiedsstelle ohne das abgelehnte Mitglied, an dessen Stelle sein Stellvertreter an der Beratung und Beschlußfassung über die Ablehnung teilnimmt. <sup>5</sup>Scheidet ein Mitglied durch Ablehnung aus, nimmt sein Stellvertreter am Verfahren teil.
+- <sup>1</sup>Für die Ablehnung von Mitgliedern der Schiedsstelle gelten § 41 Nrn. 1 bis 3, 5 und 6, §§ 42 und 43 sowie § 44 Abs. 2 bis 4 der [Zivilprozeßordnung](../../laws/germany/zpo.md) entsprechend. <sup>2</sup>Die Eigenschaft als gesetzlicher Vertreter eines Betroffenen und die vorangegangene Tätigkeit im Pflegesatzverfahren als Bevollmächtigter oder als Beistand einer Vertragspartei berechtigen nicht zur Ablehnung. <sup>3</sup>Das Ablehnungsgesuch ist bei der Schiedsstelle anzubringen. <sup>4</sup>Über das Ablehnungsgesuch entscheidet die Schiedsstelle ohne das abgelehnte Mitglied, an dessen Stelle sein Stellvertreter an der Beratung und Beschlußfassung über die Ablehnung teilnimmt. <sup>5</sup>Scheidet ein Mitglied durch Ablehnung aus, nimmt sein Stellvertreter am Verfahren teil.
 
 ### § 12
 
@@ -100,19 +100,19 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 15
 
-- **(1)** <sup>1</sup>Die Kosten des Vorsitzenden, seines Stellvertreters sowie die sonstigen sächlichen und persönlichen Kosten der Schiedsstelle, die nach Abzug der zu zahlenden Gebühren und Auslagen (§ 14) verbleiben, tragen zur einen Hälfte die Sächsische Krankenhausgesellschaft, zur anderen Hälfte die Träger der gesetzlichen und der Verband der privaten Krankenversicherung.<br/><sup>2</sup>Die Organisationen der Krankenversicherung vereinbaren die Verteilung der auf sie nach Satz 1 entfallenden Kosten; kommt eine Einigung nicht zustande, regelt das Staatsministerium für Soziales die Verteilung. <sup>3</sup>§ 13 Abs. 1 Nr. 4 [Bundespflegesatzverordnung](https://www.revosax.sachsen.de/federal_laws/117/redirect) bleibt unberührt.
+- **(1)** <sup>1</sup>Die Kosten des Vorsitzenden, seines Stellvertreters sowie die sonstigen sächlichen und persönlichen Kosten der Schiedsstelle, die nach Abzug der zu zahlenden Gebühren und Auslagen (§ 14) verbleiben, tragen zur einen Hälfte die Sächsische Krankenhausgesellschaft, zur anderen Hälfte die Träger der gesetzlichen und der Verband der privaten Krankenversicherung.<br/><sup>2</sup>Die Organisationen der Krankenversicherung vereinbaren die Verteilung der auf sie nach Satz 1 entfallenden Kosten; kommt eine Einigung nicht zustande, regelt das Staatsministerium für Soziales die Verteilung. <sup>3</sup>§ 13 Abs. 1 Nr. 4 [Bundespflegesatzverordnung](../../regulations/germany/bpflv_1994.md) bleibt unberührt.
 - **(2)** Die übrigen Mitglieder der Schiedsstelle erhalten Reisekosten sowie Ersatz für sonstige Barauslagen und Zeitaufwand von den Organisationen, die sie bestellt haben, nach deren Regelungen.<sup>6</sup>
 
 ### § 16
 
 - <sup>1</sup>Die Geschäftsstelle (§ 8) gewährt dem Vorsitzenden der Schiedsstelle
-  - **1.** Reisekosten gemäß dem [Bundesreisekostengesetz](https://www.revosax.sachsen.de/federal_laws/992/redirect) nach der Reisekostenstufe C
+  - **1.** Reisekosten gemäß dem [Bundesreisekostengesetz](../../laws/germany/brkg_2005.md) nach der Reisekostenstufe C
   - **2.** Pauschbeträge für sonstige Barauslagen und für Zeitversäumnis.
 - <sup>2</sup>Die Pauschbeträge setzen die beteiligten Organisationen einvernehmlich fest. <sup>3</sup>Das Staatsministerium für Soziales ist zu unterrichten.<sup>7</sup>
 
 ### § 17
 
-- Zeugen und Sachverständige, die auf Beschluß der Schiedsstelle hinzugezogen worden sind, erhalten eine Entschädigung oder eine Vergütung nach dem Gesetz über die Vergütung von Sachverständigen, Dolmetscherinnen, Dolmetschern, Übersetzerinnen und Übersetzern sowie die Entschädigung von ehrenamtlichen Richterinnen, ehrenamtlichen Richtern, Zeuginnen, Zeugen und Dritten ([Justizvergütungs- und -entschädigungsgesetz](https://www.revosax.sachsen.de/federal_laws/257/redirect) – [JVEG](https://www.revosax.sachsen.de/federal_laws/257/redirect)) vom 5. Mai 2004 (BGBl. I S. 718, 776), zuletzt geändert durch Artikel 18 Abs. 4 des Gesetzes vom 12. Dezember 2007 (BGBl. I S. 2840, 2859), in der jeweils geltenden Fassung.<sup>8</sup>
+- Zeugen und Sachverständige, die auf Beschluß der Schiedsstelle hinzugezogen worden sind, erhalten eine Entschädigung oder eine Vergütung nach dem Gesetz über die Vergütung von Sachverständigen, Dolmetscherinnen, Dolmetschern, Übersetzerinnen und Übersetzern sowie die Entschädigung von ehrenamtlichen Richterinnen, ehrenamtlichen Richtern, Zeuginnen, Zeugen und Dritten ([Justizvergütungs- und -entschädigungsgesetz](../../laws/germany/jveg.md) – [JVEG](../../laws/germany/jveg.md)) vom 5. Mai 2004 (BGBl. I S. 718, 776), zuletzt geändert durch Artikel 18 Abs. 4 des Gesetzes vom 12. Dezember 2007 (BGBl. I S. 2840, 2859), in der jeweils geltenden Fassung.<sup>8</sup>
 
 ### § 18
 

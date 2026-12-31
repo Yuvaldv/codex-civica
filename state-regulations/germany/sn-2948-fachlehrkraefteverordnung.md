@@ -260,7 +260,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 17 Nachteilsausgleich
 
-- **(1)** Im Prüfungsverfahren sind die besonderen Belange von Teilnehmerinnen und Teilnehmern mit Behinderung, insbesondere von Schwerbehinderten und diesen gleichgestellten Menschen im Sinne von § 2 Absatz 2 und 3 des [Neunten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect), zu berücksichtigen.
+- **(1)** Im Prüfungsverfahren sind die besonderen Belange von Teilnehmerinnen und Teilnehmern mit Behinderung, insbesondere von Schwerbehinderten und diesen gleichgestellten Menschen im Sinne von § 2 Absatz 2 und 3 des [Neunten Buches Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md), zu berücksichtigen.
 - **(2)** <sup>1</sup>Auf Antrag der Teilnehmerin oder des Teilnehmers legt die Schulaufsichtsbehörde Maßnahmen zur Organisation und Gestaltung der Abschlussprüfung fest, welche die Belange der Teilnehmerin oder des Teilnehmers mit Behinderung berücksichtigen, ohne die Prüfungsanforderungen zu verändern. <sup>2</sup>Der Antrag soll spätestens einen Monat vor Beginn der Abschlussprüfung gestellt werden.
 
 ### § 18 Täuschungsversuch

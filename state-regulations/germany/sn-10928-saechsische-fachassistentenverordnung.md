@@ -22,14 +22,14 @@ generated_by: "pipeline/germany/saxony.py"
 - Rechtsbereinigt mit Stand vom 21. November 2026
 
 - Es wird verordnet aufgrund von
-  - **1.** § 42 Abs. 1 Satz 3 in Verbindung mit Satz 2 Nr. 3 des Lebensmittel-, Bedarfsgegenstände- und Futtermittelgesetzbuches ([Lebensmittel- und Futtermittelgesetzbuch](https://www.revosax.sachsen.de/federal_laws/276/redirect) – [LFGB](https://www.revosax.sachsen.de/federal_laws/276/redirect)) in der Fassung der Bekanntmachung vom 26. April 2006 (BGBl. I S. 945), das zuletzt durch Artikel 1 des Gesetzes vom 29. Juni 2009 (BGBl. I S. 1659) geändert worden ist,
-  - **2.** § 42 Abs. 1 Satz 4 [LFGB](https://www.revosax.sachsen.de/federal_laws/276/redirect) und
-  - **3.** § 3 Abs. 3 der Verordnung zur Regelung bestimmter Fragen der amtlichen Überwachung des Herstellens, Behandelns und Inverkehrbringens von Lebensmitteln tierischen Ursprungs ([Tierische Lebensmittel-Überwachungsverordnung](https://www.revosax.sachsen.de/federal_laws/1167/redirect)) vom 8. August 2007 (BGBl. I S. 1816, 1864):
+  - **1.** § 42 Abs. 1 Satz 3 in Verbindung mit Satz 2 Nr. 3 des Lebensmittel-, Bedarfsgegenstände- und Futtermittelgesetzbuches ([Lebensmittel- und Futtermittelgesetzbuch](../../laws/germany/lfgb.md) – [LFGB](../../laws/germany/lfgb.md)) in der Fassung der Bekanntmachung vom 26. April 2006 (BGBl. I S. 945), das zuletzt durch Artikel 1 des Gesetzes vom 29. Juni 2009 (BGBl. I S. 1659) geändert worden ist,
+  - **2.** § 42 Abs. 1 Satz 4 [LFGB](../../laws/germany/lfgb.md) und
+  - **3.** § 3 Abs. 3 der Verordnung zur Regelung bestimmter Fragen der amtlichen Überwachung des Herstellens, Behandelns und Inverkehrbringens von Lebensmitteln tierischen Ursprungs ([Tierische Lebensmittel-Überwachungsverordnung](../../regulations/germany/tier-lm_v.md)) vom 8. August 2007 (BGBl. I S. 1816, 1864):
 
 ### § 1 Zulassung zur Schulung
 
 - **(1)** Über die Zulassung zur Schulung entscheidet das Lebensmittelüberwachungs- und Veterinäramt (Ausbildungsbehörde).
-- **(2)** Voraussetzung für die Zulassung zur Schulung ist die Erfüllung der Anforderungen nach § 3 Absatz 1 Nummer 1 bis 3 der [Tierische Lebensmittel-Überwachungsverordnung](https://www.revosax.sachsen.de/federal_laws/1167/redirect) in der Fassung der Bekanntmachung vom 3. September 2018 (BGBl. I S. 1358), die durch Artikel 3 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1480) geändert worden ist, in der jeweils geltenden Fassung.<sup>2</sup>
+- **(2)** Voraussetzung für die Zulassung zur Schulung ist die Erfüllung der Anforderungen nach § 3 Absatz 1 Nummer 1 bis 3 der [Tierische Lebensmittel-Überwachungsverordnung](../../regulations/germany/tier-lm_v.md) in der Fassung der Bekanntmachung vom 3. September 2018 (BGBl. I S. 1358), die durch Artikel 3 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1480) geändert worden ist, in der jeweils geltenden Fassung.<sup>2</sup>
 
 ### § 2  Durchführung des theoretischen Teils der Schulung
 
@@ -77,7 +77,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - <sup>2</sup>Die Prüfung ist bestanden, wenn das Ergebnis der Prüfung mindestens 50 Punkte beträgt.
 - **(3)** Nach Abschluss der Prüfung ist der Prüfungsbewerberin oder dem Prüfungsbewerber das Prüfungsergebnis bekannt zu geben.
-- **(4)** <sup>1</sup>Die Prüferinnen und Prüfer stellen einen Prüfungsnachweis nach Anlage 3 aus, den die Tierärztin oder der Tierarzt der Landesdirektion Sachsen der oder dem Ausschussvorsitzenden zuleitet. <sup>2</sup>Nach Vorlage des Prüfungsnachweises mit der Bewertung ‚bestanden‘ stellt die oder der Ausschussvorsitzende einen Befähigungsnachweis gemäß § 3 Absatz 1 Nummer 4 Buchstabe a der [Tierische Lebensmittel-Überwachungsverordnung](https://www.revosax.sachsen.de/federal_laws/1167/redirect) nach Anlage 4 aus und leitet diesen der Prüfungsbewerberin oder dem Prüfungsbewerber zu.<sup>8</sup>
+- **(4)** <sup>1</sup>Die Prüferinnen und Prüfer stellen einen Prüfungsnachweis nach Anlage 3 aus, den die Tierärztin oder der Tierarzt der Landesdirektion Sachsen der oder dem Ausschussvorsitzenden zuleitet. <sup>2</sup>Nach Vorlage des Prüfungsnachweises mit der Bewertung ‚bestanden‘ stellt die oder der Ausschussvorsitzende einen Befähigungsnachweis gemäß § 3 Absatz 1 Nummer 4 Buchstabe a der [Tierische Lebensmittel-Überwachungsverordnung](../../regulations/germany/tier-lm_v.md) nach Anlage 4 aus und leitet diesen der Prüfungsbewerberin oder dem Prüfungsbewerber zu.<sup>8</sup>
 
 ### § 8  Wiederholung der Prüfung
 
@@ -108,7 +108,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 12  Übertragung der Ermächtigung
 
-- Die Ermächtigung zum Erlass einer Rechtsverordnung nach § 42 Abs. 1 Satz 3 [LFGB](https://www.revosax.sachsen.de/federal_laws/276/redirect) wird für Änderungen und die Aufhebung der Regelungen über die Durchführung der Schulung, Prüfung, Fortbildung und Nachprüfung der amtlichen Fachassistenten dem Staatsministerium für Soziales, Gesundheit und Gesellschaftlichen Zusammenhalt im Einvernehmen mit dem Staatsministerium der Finanzen übertragen.<sup>13</sup>
+- Die Ermächtigung zum Erlass einer Rechtsverordnung nach § 42 Abs. 1 Satz 3 [LFGB](../../laws/germany/lfgb.md) wird für Änderungen und die Aufhebung der Regelungen über die Durchführung der Schulung, Prüfung, Fortbildung und Nachprüfung der amtlichen Fachassistenten dem Staatsministerium für Soziales, Gesundheit und Gesellschaftlichen Zusammenhalt im Einvernehmen mit dem Staatsministerium der Finanzen übertragen.<sup>13</sup>
 
 ### § 13  Inkrafttreten und Außerkrafttreten
 
@@ -134,24 +134,24 @@ generated_by: "pipeline/germany/saxony.py"
 - [Anlage 6](https://www.revosax.sachsen.de/attachments/35070)<sup>20</sup>
 
 - [Anlage 7](https://www.revosax.sachsen.de/attachments/35071)<sup>21</sup>
-  - **1** Überschrift neu gefasst durch [Verordnung vom 20. November 2023](https://www.revosax.sachsen.de/vorschrift/20357) (SächsGVBl. S. 939)
-  - **2** § 1 eingefügt durch [Verordnung vom 20. November 2023](https://www.revosax.sachsen.de/vorschrift/20357) (SächsGVBl. S. 939)
-  - **3** Bisheriger §1 wird § 2 und geändert durch [Verordnung vom 20. November 2023](https://www.revosax.sachsen.de/vorschrift/20357) (SächsGVBl. S. 939)
-  - **4** Bisheriger § 2 wird § 3 und geändert durch [Verordnung vom 20. November 2023](https://www.revosax.sachsen.de/vorschrift/20357) (SächsGVBl. S. 939)
-  - **5** § 4 eingefügt durch [Verordnung vom 20. November 2023](https://www.revosax.sachsen.de/vorschrift/20357) (SächsGVBl. S. 939), geändert durch [Artikel 7 der Verordnung vom 4. November 2026](https://www.revosax.sachsen.de/vorschrift/21706#a7) (SächsGVBl. S. 379)
-  - **6** Bisheriger § 3 wird § 5 und geändert durch [Verordnung vom 20. November 2023](https://www.revosax.sachsen.de/vorschrift/20357) (SächsGVBl. S. 939) und durch [Artikel 7 der Verordnung vom 4. November 2026](https://www.revosax.sachsen.de/vorschrift/21706#a7) (SächsGVBl. S. 379)
-  - **7** Bisheriger § 4 wird § 6 und geändert durch [Verordnung vom 20. November 2023](https://www.revosax.sachsen.de/vorschrift/20357) (SächsGVBl. S. 939) und durch [Artikel 7 der Verordnung vom 4. November 2026](https://www.revosax.sachsen.de/vorschrift/21706#a7) (SächsGVBl. S. 379)
-  - **8** Bisheriger § 5 wird § 7 und geändert durch [Verordnung vom 20. November 2023](https://www.revosax.sachsen.de/vorschrift/20357) (SächsGVBl. S. 939)
-  - **9** Bisheriger § 6 wird § 8 und neu gefasst durch [Verordnung vom 20. November 2023](https://www.revosax.sachsen.de/vorschrift/20357) (SächsGVBl. S. 939) und geändert durch [Artikel 7 der Verordnung vom 4. November 2026](https://www.revosax.sachsen.de/vorschrift/21706#a7) (SächsGVBl. S. 379)
-  - **10** Bisheriger § 7 wird § 9 und neu gefasst durch [Verordnung vom 20. November 2023](https://www.revosax.sachsen.de/vorschrift/20357) (SächsGVBl. S. 939)
-  - **11** Bisheriger § 8 wird § 10 und neu gefasst durch [Verordnung vom 20. November 2023](https://www.revosax.sachsen.de/vorschrift/20357) (SächsGVBl. S. 939)
-  - **12** § 11 eingefügt durch [Verordnung vom 20. November 2023](https://www.revosax.sachsen.de/vorschrift/20357) (SächsGVBl. S. 939)
-  - **13** Bisheriger § 10 wird § 12 und geändert durch [Verordnung vom 20. November 2023](https://www.revosax.sachsen.de/vorschrift/20357) (SächsGVBl. S. 939) und durch [Artikel 7 der Verordnung vom 4. November 2026](https://www.revosax.sachsen.de/vorschrift/21706#a7) (SächsGVBl. S. 379)
-  - **14** Bisheriger § 11 wird § 13 durch [Verordnung vom 20. November 2023](https://www.revosax.sachsen.de/vorschrift/20357) (SächsGVBl. S. 939)
-  - **15** Anlage 1 neu gefasst durch [Verordnung vom 20. November 2023](https://www.revosax.sachsen.de/vorschrift/20357) (SächsGVBl. S. 939)
-  - **16** Anlage 2 neu gefasst durch [Verordnung vom 20. November 2023](https://www.revosax.sachsen.de/vorschrift/20357) (SächsGVBl. S. 939)
-  - **17** Anlage 3 neu gefasst durch [Verordnung vom 20. November 2023](https://www.revosax.sachsen.de/vorschrift/20357) (SächsGVBl. S. 939)
+  - **1** Überschrift neu gefasst durch [Verordnung vom 20. November 2023](./sn-20357-aend-saechsfassvo.md) (SächsGVBl. S. 939)
+  - **2** § 1 eingefügt durch [Verordnung vom 20. November 2023](./sn-20357-aend-saechsfassvo.md) (SächsGVBl. S. 939)
+  - **3** Bisheriger §1 wird § 2 und geändert durch [Verordnung vom 20. November 2023](./sn-20357-aend-saechsfassvo.md) (SächsGVBl. S. 939)
+  - **4** Bisheriger § 2 wird § 3 und geändert durch [Verordnung vom 20. November 2023](./sn-20357-aend-saechsfassvo.md) (SächsGVBl. S. 939)
+  - **5** § 4 eingefügt durch [Verordnung vom 20. November 2023](./sn-20357-aend-saechsfassvo.md) (SächsGVBl. S. 939), geändert durch [Artikel 7 der Verordnung vom 4. November 2026](https://www.revosax.sachsen.de/vorschrift/21706#a7) (SächsGVBl. S. 379)
+  - **6** Bisheriger § 3 wird § 5 und geändert durch [Verordnung vom 20. November 2023](./sn-20357-aend-saechsfassvo.md) (SächsGVBl. S. 939) und durch [Artikel 7 der Verordnung vom 4. November 2026](https://www.revosax.sachsen.de/vorschrift/21706#a7) (SächsGVBl. S. 379)
+  - **7** Bisheriger § 4 wird § 6 und geändert durch [Verordnung vom 20. November 2023](./sn-20357-aend-saechsfassvo.md) (SächsGVBl. S. 939) und durch [Artikel 7 der Verordnung vom 4. November 2026](https://www.revosax.sachsen.de/vorschrift/21706#a7) (SächsGVBl. S. 379)
+  - **8** Bisheriger § 5 wird § 7 und geändert durch [Verordnung vom 20. November 2023](./sn-20357-aend-saechsfassvo.md) (SächsGVBl. S. 939)
+  - **9** Bisheriger § 6 wird § 8 und neu gefasst durch [Verordnung vom 20. November 2023](./sn-20357-aend-saechsfassvo.md) (SächsGVBl. S. 939) und geändert durch [Artikel 7 der Verordnung vom 4. November 2026](https://www.revosax.sachsen.de/vorschrift/21706#a7) (SächsGVBl. S. 379)
+  - **10** Bisheriger § 7 wird § 9 und neu gefasst durch [Verordnung vom 20. November 2023](./sn-20357-aend-saechsfassvo.md) (SächsGVBl. S. 939)
+  - **11** Bisheriger § 8 wird § 10 und neu gefasst durch [Verordnung vom 20. November 2023](./sn-20357-aend-saechsfassvo.md) (SächsGVBl. S. 939)
+  - **12** § 11 eingefügt durch [Verordnung vom 20. November 2023](./sn-20357-aend-saechsfassvo.md) (SächsGVBl. S. 939)
+  - **13** Bisheriger § 10 wird § 12 und geändert durch [Verordnung vom 20. November 2023](./sn-20357-aend-saechsfassvo.md) (SächsGVBl. S. 939) und durch [Artikel 7 der Verordnung vom 4. November 2026](https://www.revosax.sachsen.de/vorschrift/21706#a7) (SächsGVBl. S. 379)
+  - **14** Bisheriger § 11 wird § 13 durch [Verordnung vom 20. November 2023](./sn-20357-aend-saechsfassvo.md) (SächsGVBl. S. 939)
+  - **15** Anlage 1 neu gefasst durch [Verordnung vom 20. November 2023](./sn-20357-aend-saechsfassvo.md) (SächsGVBl. S. 939)
+  - **16** Anlage 2 neu gefasst durch [Verordnung vom 20. November 2023](./sn-20357-aend-saechsfassvo.md) (SächsGVBl. S. 939)
+  - **17** Anlage 3 neu gefasst durch [Verordnung vom 20. November 2023](./sn-20357-aend-saechsfassvo.md) (SächsGVBl. S. 939)
   - **18** Anlage 4 ersetzt durch [Artikel 7 der Verordnung vom 4. November 2026](https://www.revosax.sachsen.de/vorschrift/21706#a7) (SächsGVBl. S. 379)
-  - **19** Anlage 5 neu gefasst durch [Verordnung vom 20. November 2023](https://www.revosax.sachsen.de/vorschrift/20357) (SächsGVBl. S. 939)
-  - **20** Anlage 6 neu gefasst durch [Verordnung vom 20. November 2023](https://www.revosax.sachsen.de/vorschrift/20357) (SächsGVBl. S. 939)
-  - **21** Anlage 7 neu gefasst durch [Verordnung vom 20. November 2023](https://www.revosax.sachsen.de/vorschrift/20357) (SächsGVBl. S. 939)
+  - **19** Anlage 5 neu gefasst durch [Verordnung vom 20. November 2023](./sn-20357-aend-saechsfassvo.md) (SächsGVBl. S. 939)
+  - **20** Anlage 6 neu gefasst durch [Verordnung vom 20. November 2023](./sn-20357-aend-saechsfassvo.md) (SächsGVBl. S. 939)
+  - **21** Anlage 7 neu gefasst durch [Verordnung vom 20. November 2023](./sn-20357-aend-saechsfassvo.md) (SächsGVBl. S. 939)

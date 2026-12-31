@@ -436,10 +436,10 @@ generated_by: "pipeline/germany/saxony.py"
 - **(2)** Wer nachweist, aus nicht selbst zu vertretenden Umständen daran gehindert gewesen zu sein, die Hochschulzugangsberechtigung zu einem früheren Zeitpunkt zu erwerben, wird auf Antrag bei der Ermittlung der Wartezeit mit dem früheren Zeitpunkt des Erwerbs der Hochschulzugangsberechtigung berücksichtigt.
 - **(3)** <sup>1</sup>Ist vor dem Erwerb der Hochschulzugangsberechtigung ein berufsqualifizierender Abschluss außerhalb der Hochschule erlangt und die Hochschulzugangsberechtigung vor dem 16. Juli 2007 erworben worden, wird die Zahl der Halbjahre um ein für je sechs Monate Berufsausbildung, höchstens jedoch um zwei Halbjahre erhöht. <sup>2</sup>Ist im Falle des Satzes 1 die Hochschulzugangsberechtigung vor dem 16. Januar 2002 erworben worden, wird die Zahl der Halbjahre um bis zu vier erhöht. <sup>3</sup>Dies gilt entsprechend, wenn Gründe gemäß Artikel 8 Absatz 3 Satz 1 des [Staatsvertrags](https://www.revosax.sachsen.de/vorschrift/18333#x11) eine Bewerberin oder einen Bewerber daran gehindert haben, vor dem Erwerb der Hochschulzugangsberechtigung einen berufsqualifizierenden Abschluss außerhalb der Hochschule zu erlangen, sofern der berufsqualifizierende Abschluss zu einer Erhöhung der Zahl der Halbjahre nach Satz 1 oder Satz 2 geführt hätte.
 - **(4)** <sup>1</sup>Ein berufsqualifizierender Abschluss nach Absatz 3 liegt vor bei
-  - **1.** Ausbildungsberufen, die in dem Verzeichnis der anerkannten Ausbildungsberufe nach § 90 Absatz 3 Nummer 3 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect) in der Fassung der Bekanntmachung vom 4. Mai 2020 (BGBl. I S. 920), in der jeweils geltenden Fassung, enthalten sind,
+  - **1.** Ausbildungsberufen, die in dem Verzeichnis der anerkannten Ausbildungsberufe nach § 90 Absatz 3 Nummer 3 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md) in der Fassung der Bekanntmachung vom 4. Mai 2020 (BGBl. I S. 920), in der jeweils geltenden Fassung, enthalten sind,
   - **2.** erfolgreichem Abschluss eines berufsqualifizierenden Bildungsgangs an einer öffentlichen Berufsfachschule oder Fachschule oder einer entsprechenden staatlich anerkannten Ersatzschule,
   - **3.** einer abgeschlossenen Ausbildung in der ersten oder zweiten Einstiegsebene der Laufbahngruppe 1 der öffentlichen Verwaltung,
-  - **4.** einer abgeschlossenen Berufsausbildung, die nach Artikel 37 Absatz 1 oder Absatz 3 des [Einigungsvertrages](https://www.revosax.sachsen.de/federal_laws/146/redirect) einer Berufsausbildung nach den Nummern 1 bis 3 gleichzustellen ist.
+  - **4.** einer abgeschlossenen Berufsausbildung, die nach Artikel 37 Absatz 1 oder Absatz 3 des [Einigungsvertrages](http://www.gesetze-im-internet.de/einigvtr/) einer Berufsausbildung nach den Nummern 1 bis 3 gleichzustellen ist.
 - <sup>2</sup>Ein berufsqualifizierender Abschluss nach Absatz 3 Satz 1 mit zweijähriger Ausbildungsdauer gilt als nachgewiesen, wenn die Hochschulzugangsberechtigung an einem Abendgymnasium oder an einem Kolleg erworben worden ist.
 - **(5)** Von der Gesamtzahl der Halbjahre wird die Zahl der Halbjahre abgezogen, in denen die Bewerberin oder der Bewerber an einer deutschen Hochschule als Studierende oder Studierender eingeschrieben war.<sup>32</sup>
 
@@ -448,7 +448,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(1)** <sup>1</sup>Im Auswahlverfahren der Hochschule wird die Durchschnittsnote der Hochschulzugangsberechtigung nach Anlage 2 ermittelt. <sup>2</sup>§ 34 Absatz 2 und 3 gilt entsprechend.
 - **(2)** <sup>1</sup>In Studiengängen, in denen nach dem Hochschulrecht des Freistaates Sachsen die Eignung für den gewählten Studiengang durch eine Eignungsprüfung nachzuweisen ist, kann neben dem durch die Hochschulzugangsberechtigung nachgewiesenen Grad der Qualifikation das Ergebnis der Eignungsprüfung berücksichtigt werden. <sup>2</sup>Dabei sind die in der Hochschulzugangsberechtigung nachgewiesenen Leistungen in der Regel mindestens gleichwertig zu berücksichtigen. <sup>3</sup>Bis zu 30 Prozent der Studienplätze können an Bewerberinnen und Bewerber vergeben werden, die in der Eignungsprüfung die besten Leistungen erbringen. <sup>4</sup>In diesem Fall kann unter der Voraussetzung, dass die Eignungsprüfung mindestens einmal wiederholt werden kann, von der Bildung einer Wartezeitquote abgesehen werden.
 - **(3)** Für die Entscheidung, welche Auswahlmaßstäbe herangezogen werden, können Ausschüsse für jeden Studiengang gebildet werden.
-- **(4)** <sup>1</sup>Führt die Hochschule Auswahlgespräche durch, sind Auswahlkommissionen zu bilden. <sup>2</sup>Mindestens ein Mitglied muss Hochschullehrerin oder Hochschullehrer sein. <sup>3</sup>Der wesentliche Inhalt des Auswahlgesprächs und die Grundlagen für dessen Beurteilung sind in Textform gemäß § 126b des [Bürgerlichen Gesetzbuches](https://www.revosax.sachsen.de/federal_laws/94/redirect) festzuhalten.
+- **(4)** <sup>1</sup>Führt die Hochschule Auswahlgespräche durch, sind Auswahlkommissionen zu bilden. <sup>2</sup>Mindestens ein Mitglied muss Hochschullehrerin oder Hochschullehrer sein. <sup>3</sup>Der wesentliche Inhalt des Auswahlgesprächs und die Grundlagen für dessen Beurteilung sind in Textform gemäß § 126b des [Bürgerlichen Gesetzbuches](../../laws/germany/bgb.md) festzuhalten.
 - **(5)** Die Hochschule kann die voraussichtliche Nichtannahme von Studienplätzen durch Überbuchung der Zulassungszahlen berücksichtigen.
 - **(6)** Verfügbar gebliebene oder wieder verfügbar werdende Studienplätze werden entsprechend der Rangliste vergeben.<sup>33</sup>
 
@@ -595,7 +595,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(7)** Bei sonstigen ­Hochschulzugangsberechtigungen, die auf dem Gebiet der Bundesrepublik Deutschland nach dem Stand bis zum 3. Oktober 1990 erworben wurden und weder eine Durchschnittsnote, die auf eine Stelle nach dem Komma bestimmt ist, noch Einzelnoten im Rahmen eines sechsstufigen Notensystems enthalten, ist eine Durchschnittsnote durch eine besondere Bescheinigung nachzuweisen, die von der für die Abnahme der entsprechenden Prüfung zuständigen Stelle oder von der obersten Landesbehörde auszustellen ist, unter deren Aufsicht diese Prüfung durchgeführt worden ist. Bei der Bestimmung der Durchschnittsnote sind einzelne Prüfungsleistungen, die der Hochschulzugangsberechtigung zugrunde liegen, zur Beurteilung heranzuziehen. Die Durchschnittsnote wird auf eine Stelle nach dem Komma bestimmt; es wird nicht gerundet.
 
-- **(8)** Bei Hochschulzugangsberechtigungen aus der Deutschen Demokratischen Republik, die nach dem Beschluss der Kultusministerkonferenz „Zulassung von Hochschulzugangsberechtigten aus der DDR an Hochschulen in der Bundesrepublik Deutschland“ vom 10. Mai 1990, veröffentlicht unter Nummer 908 der Beschluss-Sammlung KMK zur Aufnahme eines Studiums in der Bundesrepublik Deutschland berechtigen, wird die Durchschnittsnote nach dem Beschluss der Kultusministerkonferenz „Vereinbarung über die Errechnung der Durchschnittsnote für Zeugnisse über die Hochschulzugangsberechtigung aus der DDR“ vom 8. Juli 1987 in der Fassung vom 8. Oktober 1990, veröffentlicht unter Nummer 289.1 der Beschluss-Sammlung KMK, errechnet. Bei Hochschulzugangsberechtigungen aus den in Artikel 3 des Einigungsvertrages genannten Ländern, die nach dem Beschluss der Kultusministerkonferenz „Zulassung von Hochschulzugangsberechtigten aus den in Artikel 3 des Einigungsvertrages genannten Ländern an Hochschulen in der Bundesrepublik Deutschland“ vom 21. Februar 1992 in der Fassung vom 12. März 1993, veröffentlicht unter Nummer 234 der Beschluss-Sammlung KMK, und dem Beschluss der Kultusministerkonferenz „Vereinbarung über die Zeugnisse der allgemeinen Hochschulreife, die in den Ländern Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen erworben werden“ vom 25. Februar 1994, veröffentlicht unter Nummer 234.1 der Beschluss-Sammlung KMK, zur Aufnahme eines Studiums in der Bundesrepublik Deutschland berechtigen, wird die Durchschnittsnote nach dem Beschluss der Kultusministerkonferenz „Vereinbarung über die Berechnung der Durchschnittsnote für Zeugnisse über die Hochschulzugangsberechtigung aus den in Artikel 3 des [Einigungsvertrages](https://www.revosax.sachsen.de/federal_laws/146/redirect) genannten Ländern“ vom 21. Februar 1992 in der Fassung vom 9. Juni 1993, veröffentlicht unter Nummer 235 der Beschluss-Sammlung KMK, errechnet. Die Durchschnittsnote wird jeweils von der für die Ausstellung des Zeugnisses zuständigen Stelle auf eine Stelle nach dem Komma errechnet; es wird nicht gerundet. Es wird die auf dem Zeugnis oder in einer besonderen Bescheinigung ausgewiesene Durchschnittsnote zugrunde gelegt.
+- **(8)** Bei Hochschulzugangsberechtigungen aus der Deutschen Demokratischen Republik, die nach dem Beschluss der Kultusministerkonferenz „Zulassung von Hochschulzugangsberechtigten aus der DDR an Hochschulen in der Bundesrepublik Deutschland“ vom 10. Mai 1990, veröffentlicht unter Nummer 908 der Beschluss-Sammlung KMK zur Aufnahme eines Studiums in der Bundesrepublik Deutschland berechtigen, wird die Durchschnittsnote nach dem Beschluss der Kultusministerkonferenz „Vereinbarung über die Errechnung der Durchschnittsnote für Zeugnisse über die Hochschulzugangsberechtigung aus der DDR“ vom 8. Juli 1987 in der Fassung vom 8. Oktober 1990, veröffentlicht unter Nummer 289.1 der Beschluss-Sammlung KMK, errechnet. Bei Hochschulzugangsberechtigungen aus den in Artikel 3 des Einigungsvertrages genannten Ländern, die nach dem Beschluss der Kultusministerkonferenz „Zulassung von Hochschulzugangsberechtigten aus den in Artikel 3 des Einigungsvertrages genannten Ländern an Hochschulen in der Bundesrepublik Deutschland“ vom 21. Februar 1992 in der Fassung vom 12. März 1993, veröffentlicht unter Nummer 234 der Beschluss-Sammlung KMK, und dem Beschluss der Kultusministerkonferenz „Vereinbarung über die Zeugnisse der allgemeinen Hochschulreife, die in den Ländern Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen erworben werden“ vom 25. Februar 1994, veröffentlicht unter Nummer 234.1 der Beschluss-Sammlung KMK, zur Aufnahme eines Studiums in der Bundesrepublik Deutschland berechtigen, wird die Durchschnittsnote nach dem Beschluss der Kultusministerkonferenz „Vereinbarung über die Berechnung der Durchschnittsnote für Zeugnisse über die Hochschulzugangsberechtigung aus den in Artikel 3 des [Einigungsvertrages](http://www.gesetze-im-internet.de/einigvtr/) genannten Ländern“ vom 21. Februar 1992 in der Fassung vom 9. Juni 1993, veröffentlicht unter Nummer 235 der Beschluss-Sammlung KMK, errechnet. Die Durchschnittsnote wird jeweils von der für die Ausstellung des Zeugnisses zuständigen Stelle auf eine Stelle nach dem Komma errechnet; es wird nicht gerundet. Es wird die auf dem Zeugnis oder in einer besonderen Bescheinigung ausgewiesene Durchschnittsnote zugrunde gelegt.
 
 - **(9)** Bei ausländischen Vorbildungsnachweisen wird die Gesamtnote, wenn keine Bescheinigung der Zeugnisanerkennungsstelle eines Landes über die Festsetzung einer Gesamtnote vorliegt, auf der Grundlage des Beschlusses der Kultusministerkonferenz „Vereinbarung über die Festsetzung der Gesamtnote bei ausländischen Hochschulzugangszeugnissen“ vom 15. März 1991 in der jeweils geltenden Fassung, veröffentlicht unter Nummer 289.5 der Beschluss-Sammlung KMK, berechnet.
 
@@ -623,96 +623,96 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## Anlage 7 (aufgehoben)<sup>47</sup>
 
-- **1** Inhaltsübersicht geändert durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182), durch [Verordnung vom 7. Juni 2022](https://www.revosax.sachsen.de/vorschrift/19660) (SächsGVBl. S. 420), durch [ Verordnung vom 9. Dezember 2022](https://www.revosax.sachsen.de/vorschrift/19783) (SächsGVBl. S. 657) und durch [Verordnung vom 26. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20055) (SächsGVBl. S. 439)
+- **1** Inhaltsübersicht geändert durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182), durch [Verordnung vom 7. Juni 2022](./sn-19660-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 420), durch [ Verordnung vom 9. Dezember 2022](./sn-19783-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 657) und durch [Verordnung vom 26. Juni 2023](./sn-20055-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 439)
 
-- **2** § 2 geändert durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182)
+- **2** § 2 geändert durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182)
 
-- **3** § 4 geändert durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182) und durch [Verordnung vom 26. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20055) (SächsGVBl. S. 439)
+- **3** § 4 geändert durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182) und durch [Verordnung vom 26. Juni 2023](./sn-20055-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 439)
 
-- **4** § 5 geändert durch [Verordnung vom 17. Mai 2021](https://www.revosax.sachsen.de/vorschrift/19195) (SächsGVBl. S. 633), durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182) und durch [Verordnung vom 26. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20055) (SächsGVBl. S. 439)
+- **4** § 5 geändert durch [Verordnung vom 17. Mai 2021](./sn-19195-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 633), durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182) und durch [Verordnung vom 26. Juni 2023](./sn-20055-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 439)
 
-- **5** § 6 geändert durch [Verordnung vom 17. Mai 2021](https://www.revosax.sachsen.de/vorschrift/19195) (SächsGVBl. S. 633), durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182) und durch [Verordnung vom 26. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20055) (SächsGVBl. S. 439)
+- **5** § 6 geändert durch [Verordnung vom 17. Mai 2021](./sn-19195-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 633), durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182) und durch [Verordnung vom 26. Juni 2023](./sn-20055-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 439)
 
-- **6** § 7 geändert durch [Verordnung vom 17. Mai 2021](https://www.revosax.sachsen.de/vorschrift/19195) (SächsGVBl. S. 633) und durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182)
+- **6** § 7 geändert durch [Verordnung vom 17. Mai 2021](./sn-19195-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 633) und durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182)
 
-- **7** § 8 geändert durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182), durch [Verordnung vom 23. Februar 2026](https://www.revosax.sachsen.de/vorschrift/21511) (SächsGVBl. S. 90) und durch [Artikel 1 der Verordnung vom 12. Juni 2026](https://www.revosax.sachsen.de/vorschrift/21606#a1) (SächsGVBl. S. 234)
+- **7** § 8 geändert durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182), durch [Verordnung vom 23. Februar 2026](./sn-21511-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 90) und durch [Artikel 1 der Verordnung vom 12. Juni 2026](https://www.revosax.sachsen.de/vorschrift/21606#a1) (SächsGVBl. S. 234)
 
-- **8** § 9 geändert durch [Verordnung vom 17. Mai 2021](https://www.revosax.sachsen.de/vorschrift/19195) (SächsGVBl. S. 633), durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182) und durch [Verordnung vom 26. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20055) (SächsGVBl. S. 439)
+- **8** § 9 geändert durch [Verordnung vom 17. Mai 2021](./sn-19195-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 633), durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182) und durch [Verordnung vom 26. Juni 2023](./sn-20055-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 439)
 
-- **9** § 10 geändert durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182)
+- **9** § 10 geändert durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182)
 
-- **10** § 11 geändert durch [Verordnung vom 17. Mai 2021](https://www.revosax.sachsen.de/vorschrift/19195) (SächsGVBl. S. 633) und durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182)
+- **10** § 11 geändert durch [Verordnung vom 17. Mai 2021](./sn-19195-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 633) und durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182)
 
-- **11** § 12 geändert durch [Verordnung vom 17. Mai 2021](https://www.revosax.sachsen.de/vorschrift/19195) (SächsGVBl. S. 633) und durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182)
+- **11** § 12 geändert durch [Verordnung vom 17. Mai 2021](./sn-19195-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 633) und durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182)
 
-- **12** § 14 geändert durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182)
+- **12** § 14 geändert durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182)
 
-- **13** § 16 geändert durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182)
+- **13** § 16 geändert durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182)
 
-- **14** § 17 geändert durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182)
+- **14** § 17 geändert durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182)
 
-- **15** § 18 geändert durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182)
+- **15** § 18 geändert durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182)
 
-- **16** § 20 geändert durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182)
+- **16** § 20 geändert durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182)
 
-- **17** § 21 geändert durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182)
+- **17** § 21 geändert durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182)
 
-- **18** § 22 geändert durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182) und durch [Verordnung vom 26. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20055) (SächsGVBl. S. 439)
+- **18** § 22 geändert durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182) und durch [Verordnung vom 26. Juni 2023](./sn-20055-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 439)
 
-- **19** Bisheriger § 24 wird § 23 durch [Verordnung vom 26. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20055) (SächsGVBl. S. 439)
+- **19** Bisheriger § 24 wird § 23 durch [Verordnung vom 26. Juni 2023](./sn-20055-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 439)
 
-- **20** Bisheriger § 25 wird § 24 durch [Verordnung vom 26. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20055) (SächsGVBl. S. 439)
+- **20** Bisheriger § 25 wird § 24 durch [Verordnung vom 26. Juni 2023](./sn-20055-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 439)
 
-- **21** Bisheriger § 26, geändert durch [Verordnung vom 17. Mai 2021](https://www.revosax.sachsen.de/vorschrift/19195) (SächsGVBl. S. 633) und durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182), wird § 25 durch [Verordnung vom 26. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20055) (SächsGVBl. S. 439). Neuer § 25 wird geändert durch [Verordnung vom 23. Februar 2026](https://www.revosax.sachsen.de/vorschrift/21511) (SächsGVBl. S. 90)
+- **21** Bisheriger § 26, geändert durch [Verordnung vom 17. Mai 2021](./sn-19195-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 633) und durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182), wird § 25 durch [Verordnung vom 26. Juni 2023](./sn-20055-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 439). Neuer § 25 wird geändert durch [Verordnung vom 23. Februar 2026](./sn-21511-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 90)
 
-- **22** Bisheriger § 27, geändert durch [Verordnung vom 17. Mai 2021](https://www.revosax.sachsen.de/vorschrift/19195) (SächsGVBl. S. 633) und durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182) wird § 26 durch [Verordnung vom 26. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20055) (SächsGVBl. S. 439)
+- **22** Bisheriger § 27, geändert durch [Verordnung vom 17. Mai 2021](./sn-19195-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 633) und durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182) wird § 26 durch [Verordnung vom 26. Juni 2023](./sn-20055-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 439)
 
-- **23** Überschrift Kapitel 3 Abschnitt 2 geändert durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182)
+- **23** Überschrift Kapitel 3 Abschnitt 2 geändert durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182)
 
-- **24** Bisheriger § 28, geändert durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182) wird § 27 durch [Verordnung vom 26. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20055) (SächsGVBl. S. 439)
+- **24** Bisheriger § 28, geändert durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182) wird § 27 durch [Verordnung vom 26. Juni 2023](./sn-20055-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 439)
 
-- **25** Bisheriger § 29, geändert durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182) wird § 28 und geändert durch [Verordnung vom 26. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20055) (SächsGVBl. S. 439)
+- **25** Bisheriger § 29, geändert durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182) wird § 28 und geändert durch [Verordnung vom 26. Juni 2023](./sn-20055-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 439)
 
-- **26** Bisheriger § 30, geändert durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182) wird § 29 und geändert durch [Verordnung vom 26. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20055) (SächsGVBl. S. 439)
+- **26** Bisheriger § 30, geändert durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182) wird § 29 und geändert durch [Verordnung vom 26. Juni 2023](./sn-20055-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 439)
 
-- **27** Bisheriger § 31, geändert durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182) wird § 30 durch [Verordnung vom 26. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20055) (SächsGVBl. S. 439)
+- **27** Bisheriger § 31, geändert durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182) wird § 30 durch [Verordnung vom 26. Juni 2023](./sn-20055-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 439)
 
-- **28** Bisheriger § 32 wird § 31 durch [Verordnung vom 26. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20055) (SächsGVBl. S. 439)
+- **28** Bisheriger § 32 wird § 31 durch [Verordnung vom 26. Juni 2023](./sn-20055-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 439)
 
-- **29** Bisheriger § 33 wird § 32 durch [Verordnung vom 26. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20055) (SächsGVBl. S. 439)
+- **29** Bisheriger § 33 wird § 32 durch [Verordnung vom 26. Juni 2023](./sn-20055-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 439)
 
-- **30** Bisheriger § 34 wird § 33 durch [Verordnung vom 26. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20055) (SächsGVBl. S. 439)
+- **30** Bisheriger § 34 wird § 33 durch [Verordnung vom 26. Juni 2023](./sn-20055-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 439)
 
-- **31** Bisheriger § 35, geändert durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182) wird § 34 durch [Verordnung vom 26. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20055) (SächsGVBl. S. 439)
+- **31** Bisheriger § 35, geändert durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182) wird § 34 durch [Verordnung vom 26. Juni 2023](./sn-20055-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 439)
 
-- **32** Bisheriger § 36, geändert durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182) wird § 35 durch [Verordnung vom 26. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20055) (SächsGVBl. S. 439)
+- **32** Bisheriger § 36, geändert durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182) wird § 35 durch [Verordnung vom 26. Juni 2023](./sn-20055-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 439)
 
-- **33** Bisheriger § 37, geändert durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182), wird § 36 und geändert durch [Verordnung vom 26. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20055) (SächsGVBl. S. 439), [Verordnung vom 23. Februar 2026](https://www.revosax.sachsen.de/vorschrift/21511) (SächsGVBl. S. 90) und [Artikel 1 der Verordnung vom 22. Juni 2026](https://www.revosax.sachsen.de/vorschrift/21606#a1) (SächsGVBl. S. 234)
+- **33** Bisheriger § 37, geändert durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182), wird § 36 und geändert durch [Verordnung vom 26. Juni 2023](./sn-20055-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 439), [Verordnung vom 23. Februar 2026](./sn-21511-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 90) und [Artikel 1 der Verordnung vom 22. Juni 2026](https://www.revosax.sachsen.de/vorschrift/21606#a1) (SächsGVBl. S. 234)
 
-- **34** Bisheriger § 38, geändert durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182) wird § 37 durch [Verordnung vom 26. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20055) (SächsGVBl. S. 439)
+- **34** Bisheriger § 38, geändert durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182) wird § 37 durch [Verordnung vom 26. Juni 2023](./sn-20055-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 439)
 
-- **35** Bisheriger § 39 wird § 38 durch [Verordnung vom 26. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20055) (SächsGVBl. S. 439)
+- **35** Bisheriger § 39 wird § 38 durch [Verordnung vom 26. Juni 2023](./sn-20055-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 439)
 
-- **36** Bisheriger § 40 wird § 39 durch [Verordnung vom 26. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20055) (SächsGVBl. S. 439)
+- **36** Bisheriger § 40 wird § 39 durch [Verordnung vom 26. Juni 2023](./sn-20055-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 439)
 
-- **37** Bisheriger § 41, geändert durch [Verordnung vom 17. Mai 2021](https://www.revosax.sachsen.de/vorschrift/19195) (SächsGVBl. S. 633) und durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182) wird § 40 und geändert durch [Verordnung vom 26. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20055) (SächsGVBl. S. 439)
+- **37** Bisheriger § 41, geändert durch [Verordnung vom 17. Mai 2021](./sn-19195-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 633) und durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182) wird § 40 und geändert durch [Verordnung vom 26. Juni 2023](./sn-20055-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 439)
 
-- **38** Bisheriger § 42, geändert durch [Verordnung vom 17. Mai 2021](https://www.revosax.sachsen.de/vorschrift/19195) (SächsGVBl. S. 633) und durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182) wird § 41 und geändert durch [Verordnung vom 26. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20055) (SächsGVBl. S. 439)
+- **38** Bisheriger § 42, geändert durch [Verordnung vom 17. Mai 2021](./sn-19195-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 633) und durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182) wird § 41 und geändert durch [Verordnung vom 26. Juni 2023](./sn-20055-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 439)
 
-- **39** Bisheriger § 43 wird § 42 durch [Verordnung vom 26. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20055) (SächsGVBl. S. 439)
+- **39** Bisheriger § 43 wird § 42 durch [Verordnung vom 26. Juni 2023](./sn-20055-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 439)
 
-- **40** Bisheriger § 44, geändert durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182) wird § 43 durch [Verordnung vom 26. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20055) (SächsGVBl. S. 439)
+- **40** Bisheriger § 44, geändert durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182) wird § 43 durch [Verordnung vom 26. Juni 2023](./sn-20055-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 439)
 
-- **41** Bisheriger § 45, geändert durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182) wird § 44 durch [Verordnung vom 26. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20055) (SächsGVBl. S. 439)
+- **41** Bisheriger § 45, geändert durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182) wird § 44 durch [Verordnung vom 26. Juni 2023](./sn-20055-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 439)
 
-- **42** Bisheriger § 46 wird § 45 und geändert durch [Verordnung vom 26. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20055) (SächsGVBl. S. 439)
+- **42** Bisheriger § 46 wird § 45 und geändert durch [Verordnung vom 26. Juni 2023](./sn-20055-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 439)
 
-- **43** Anlage 2 geändert durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182), durch [Verordnung vom 26. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20055) (SächsGVBl. S. 439) und durch [Verordnung vom 23. Februar 2026](https://www.revosax.sachsen.de/vorschrift/21511) (SächsGVBl. S. 90)
+- **43** Anlage 2 geändert durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182), durch [Verordnung vom 26. Juni 2023](./sn-20055-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 439) und durch [Verordnung vom 23. Februar 2026](./sn-21511-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 90)
 
-- **44** Anlage 4 geändert durch [Verordnung vom 28. Februar 2022](https://www.revosax.sachsen.de/vorschrift/19551) (SächsGVBl. S. 182)
+- **44** Anlage 4 geändert durch [Verordnung vom 28. Februar 2022](./sn-19551-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 182)
 
-- **45** Anlage 5 aufgehoben durch [Verordnung vom 7. Juni 2022](https://www.revosax.sachsen.de/vorschrift/19660) (SächsGVBl. S. 420)
+- **45** Anlage 5 aufgehoben durch [Verordnung vom 7. Juni 2022](./sn-19660-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 420)
 
-- **46** Anlage 6 aufgehoben durch [Verordnung vom 7. Juni 2022](https://www.revosax.sachsen.de/vorschrift/19660) (SächsGVBl. S. 420)
+- **46** Anlage 6 aufgehoben durch [Verordnung vom 7. Juni 2022](./sn-19660-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 420)
 
-- **47** Anlage 7 aufgehoben durch [Verordnung vom 7. Juni 2022](https://www.revosax.sachsen.de/vorschrift/19660) (SächsGVBl. S. 420)
+- **47** Anlage 7 aufgehoben durch [Verordnung vom 7. Juni 2022](./sn-19660-aend-saechsstudplvergabevo.md) (SächsGVBl. S. 420)

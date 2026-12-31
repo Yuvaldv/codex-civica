@@ -48,7 +48,7 @@ A search result says that Bremen's portal shows its law of 1947 (`nsahndgg_br`) 
 | State | Portal | From here | Terms |
 | --- | --- | --- | --- |
 | Bavaria | www.gesetze-bayern.de, XML for every text | works; 2,343 texts | every use of the texts allowed, commercial too; the database right is reserved |
-| Saxony | www.revosax.sachsen.de, HTML, sitemap | works; 6,479 addresses, about 2,600 without those named as amending or repealing | no terms of use found |
+| Saxony | www.revosax.sachsen.de, HTML, sitemap | works; all 6,475 addresses read, 3,704 texts on the site | no terms of use found |
 | Brandenburg | bravors.brandenburg.de, HTML | works; asks for 20 seconds between requests | no terms of use found |
 | Lower Saxony | voris.wolterskluwer-online.de | opens, not used | publisher forbids copying for commercial text and data mining, claims copyright |
 | Bremen | www.transparenz.bremen.de | refused (403) | not read |
@@ -56,8 +56,16 @@ A search result says that Bremen's portal shows its law of 1947 (`nsahndgg_br`) 
 
 A page for each state (`states/germany`, written by `pipeline/germany/states.py`): portal, gazette, contact and why the law is not here. The owner
 wants links for the states whose portal cannot be read or reserves rights. The gazettes and contacts come from official pages, most of them read
-through a web search only. No free gazette found for Saxony and Saxony-Anhalt. Converting Bavaria, Saxony and Brandenburg waits for the owner.
+through a web search only. No free gazette found for Saxony and Saxony-Anhalt.
 
-Sample, not on the site: 7 texts of Bavaria (`bavaria.py`) and 6 of Saxony (`saxony.py`), every letter compared with the source, looked at
-at 1280 and 375 pixels in a preview. Brandenburg has no converter yet. To do when all are converted: shorter names for Bavaria's guidelines, whose
-titles contain the whole reference; collections of their own; pictures and annexes, which the sample did not have.
+Converted, every letter compared with the source (`states_convert.py`; what is left out and why: `states-gaps.md`):
+
+| | Laws | Regulations | Treaties | Guidelines |
+| --- | --- | --- | --- | --- |
+| Bavaria, complete | 241 | 491 | 208 | 1,403 |
+| Saxony, complete | 784 | 1,296 | 94 | 1,530 |
+| Brandenburg, still downloading (31.12.2026) | 204 | 292 | 41 | 0 |
+
+Left out of Saxony: 2,087 entries without a text of their own (parts of other acts), 385 out of force, 299 that only change or correct other acts.
+Brandenburg: run `fetch_states.py bb` until all 1,709 files are there (it goes on where it stopped), then `bb --extra` for the pictures, then
+`states_convert.py`. Its guidelines come last in the list.

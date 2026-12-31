@@ -23,7 +23,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### Artikel 1
 
 - **(1)** Dem am 11. Mai 2010 von den Ländern Baden-Württemberg, Berlin, Brandenburg, Hessen, Mecklenburg-Vorpommern, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Saarland, Sachsen-Anhalt, Schleswig-Holstein, den Freistaaten Bayern und Sachsen, der Freien Hansestadt Bremen und der Freien und Hansestadt Hamburg geschlossenen Staatsvertrag über die Bestimmung einer innerstaatlichen Institution nach dem Gesetz zu dem Übereinkommen vom 9. September 1996 über die Sammlung, Abgabe und Annahme von Abfällen in der Rhein- und Binnenschifffahrt (Bilgenentwässerungsverband-Staatsvertrag) wird zugestimmt.
-- **(2)** Der [Bilgenentwässerungsverband-Staatsvertrag](https://www.revosax.sachsen.de/Text.link?stid=14073) wird nachstehend veröffentlicht.
+- **(2)** Der [Bilgenentwässerungsverband-Staatsvertrag](../../state-regulations/germany/sn-14073-aend-sogya-und-agykovo.md) wird nachstehend veröffentlicht.
 
 ### Artikel 2
 

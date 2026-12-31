@@ -7,7 +7,6 @@ this_version_from: "2016-02-16"
 status: "Sächsische Reitwegeverordnung vom 19. Januar 2016 (SächsGVBl. S. 59)"
 classification: "650-1.3/2"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "REVOSax (Sächsische Staatskanzlei)"
 source_url: "https://www.revosax.sachsen.de/vorschrift/16826-Saechsische-Reitwegeverordnung"
 source_retrieved_at: "2026-12-31"
@@ -42,4 +41,4 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## Anlage (zu § 1 Absatz 2)
 
-- Hinweiszeichen für Reitwege (nur im Original)
+- <img src="/img/germany/sachsen/26251.jpg" alt="Hinweiszeichen für Reitwege" />

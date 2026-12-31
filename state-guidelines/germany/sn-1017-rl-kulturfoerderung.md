@@ -23,7 +23,7 @@ generated_by: "pipeline/germany/saxony.py"
 ## 1 Rechtsgrundlagen, Zuwendungszweck
 
 - Rechtsgrundlage einer Förderung nach dieser Richtlinie sind
-  - **–** § 96 [Bundesvertriebenengesetz](https://www.revosax.sachsen.de/federal_laws/119/redirect)  ([BVFG](https://www.revosax.sachsen.de/federal_laws/119/redirect)) vom 2. Juni 1993 (BGBl. I S. 829), zuletzt geändert durch Artikel 6 des Gesetzes vom 22. Dezember 1999 (BGBl. I. S. 2534),
+  - **–** § 96 [Bundesvertriebenengesetz](../../laws/germany/bvfg.md)  ([BVFG](../../laws/germany/bvfg.md)) vom 2. Juni 1993 (BGBl. I S. 829), zuletzt geändert durch Artikel 6 des Gesetzes vom 22. Dezember 1999 (BGBl. I. S. 2534),
   - **–** § 12 [Sächsisches Spätaussiedlereingliederungsgesetz (SächsSpAEG)](https://www.revosax.sachsen.de/vorschrift/2687#p12) vom 28. Februar 1994 (SächsGVBl. S. 359), zuletzt geändert durch Artikel 2 des Gesetzes vom 14. Dezember 2000 (SächsGVBl. S. 513),
   - **–** § 44 der [Sächsischen Haushaltsordnung (SäHO)](https://www.revosax.sachsen.de/vorschrift/4270#p44) in der Fassung der Bekanntmachung vom 10. April 2001 (SächsGVBl. S. 153),
   - **–** [Verwaltungsvorschriften des Sächsischen Staatsministeriums der Finanzen zur Sächsischen Haushaltsordnung](https://www.revosax.sachsen.de/vorschrift/1548) vom 27. Juni 2005 (SächsABl. SDr. S. S 226), die zuletzt durch die Verwaltungsvorschrift vom 23. November 2022 (SächsABl. S. 1423) geändert worden sind, zuletzt enthalten in der Verwaltungsvorschrift vom 6. Dezember 2021 (SächsABl. SDr. S. S 178)

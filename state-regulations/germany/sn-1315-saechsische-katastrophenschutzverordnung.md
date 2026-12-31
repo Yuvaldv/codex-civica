@@ -143,9 +143,9 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## [Anlagen](https://www.revosax.sachsen.de/attachments/35383) <sup>11</sup>
 
-- **1** § 1 geändert durch [Artikel 1 der Verordnung vom 9. November 2010](https://www.revosax.sachsen.de/Text.link?stid=14099&jabs=a1)
+- **1** § 1 geändert durch [Artikel 1 der Verordnung vom 9. November 2010](./sn-14099-aend-saechsapostzuvo.md)
 
-- **2** § 2 geändert durch [Artikel 1 der Verordnung vom 9. November 2010](https://www.revosax.sachsen.de/Text.link?stid=14099&jabs=a1) (SächsGVBl. S. 350) (SächsGVBl. S. 350) und durch [Artikel 2 der Verordnung vom 19. Juni 2024](https://www.revosax.sachsen.de/vorschrift/20881#a2) (SächsGVBl. S. 532)
+- **2** § 2 geändert durch [Artikel 1 der Verordnung vom 9. November 2010](./sn-14099-aend-saechsapostzuvo.md) (SächsGVBl. S. 350) (SächsGVBl. S. 350) und durch [Artikel 2 der Verordnung vom 19. Juni 2024](https://www.revosax.sachsen.de/vorschrift/20881#a2) (SächsGVBl. S. 532)
 
 - **3** § 5 geändert durch [Artikel 15 der Verordnung vom 1. März 2012](../../state-guidelines/germany/sn-15178-festsetzung-nsg-geisingberg.md) (SächsGVBl. S. 173, 177)
 
@@ -155,12 +155,12 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **6** § 9 geändert durch [Artikel 1 der Verordnung vom 19. April 2013](https://www.revosax.sachsen.de/Text.link?stid=15921&jabs=a1) (SächsGVBl. S. 239)
 
-- **7** § 10 geändert durch [Artikel 1 der Verordnung vom 9. November 2010](https://www.revosax.sachsen.de/Text.link?stid=14099&jabs=a1) (SächsGVBl. S. 350), durch [Artikel 15 der Verordnung vom 1. März 2012](../../state-guidelines/germany/sn-15178-festsetzung-nsg-geisingberg.md) (SächsGVBl. S. 173, 177) und durch [Artikel 2 der Verordnung vom 19. Juni 2024](https://www.revosax.sachsen.de/vorschrift/20881#a2) (SächsGVBl. S. 532)
+- **7** § 10 geändert durch [Artikel 1 der Verordnung vom 9. November 2010](./sn-14099-aend-saechsapostzuvo.md) (SächsGVBl. S. 350), durch [Artikel 15 der Verordnung vom 1. März 2012](../../state-guidelines/germany/sn-15178-festsetzung-nsg-geisingberg.md) (SächsGVBl. S. 173, 177) und durch [Artikel 2 der Verordnung vom 19. Juni 2024](https://www.revosax.sachsen.de/vorschrift/20881#a2) (SächsGVBl. S. 532)
 
 - **8** § 12 neu gefasst durch [Artikel 2 der Verordnung vom 19. Juni 2024](https://www.revosax.sachsen.de/vorschrift/20881#a2) (SächsGVBl. S. 532)
 
 - **9** § 13 neu gefasst durch [Artikel 2 der Verordnung vom 19. Juni 2024](https://www.revosax.sachsen.de/vorschrift/20881#a2) (SächsGVBl. S. 532)
 
-- **10** § 14 geändert durch [Artikel 1 der Verordnung vom 9. November 2010](https://www.revosax.sachsen.de/Text.link?stid=14099&jabs=a1) (SächsGVBl. S. 350)
+- **10** § 14 geändert durch [Artikel 1 der Verordnung vom 9. November 2010](./sn-14099-aend-saechsapostzuvo.md) (SächsGVBl. S. 350)
 
-- **11** Anlagen 1 bis 7 ersetzt durch Anlagen 1 bis 10 durch [Artikel 1 der Verordnung vom 9. November 2010](https://www.revosax.sachsen.de/Text.link?stid=14099&jabs=a1) (SächsGVBl. S. 350), Anlage 2, 3, 4 und 10 geändert durch [Artikel 1 der Verordnung vom 19. April 2013](https://www.revosax.sachsen.de/Text.link?stid=15921&jabs=a1) (SächsGVBl. S. 239), Anlagen 1 bis 10 geändert durch [Artikel 2 der Verordnung vom 19. Juni 2024](https://www.revosax.sachsen.de/vorschrift/20881#a2) (SächsGVBl. S. 532)
+- **11** Anlagen 1 bis 7 ersetzt durch Anlagen 1 bis 10 durch [Artikel 1 der Verordnung vom 9. November 2010](./sn-14099-aend-saechsapostzuvo.md) (SächsGVBl. S. 350), Anlage 2, 3, 4 und 10 geändert durch [Artikel 1 der Verordnung vom 19. April 2013](https://www.revosax.sachsen.de/Text.link?stid=15921&jabs=a1) (SächsGVBl. S. 239), Anlagen 1 bis 10 geändert durch [Artikel 2 der Verordnung vom 19. Juni 2024](https://www.revosax.sachsen.de/vorschrift/20881#a2) (SächsGVBl. S. 532)

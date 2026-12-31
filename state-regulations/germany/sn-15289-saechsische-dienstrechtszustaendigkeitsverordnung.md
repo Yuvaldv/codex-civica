@@ -44,9 +44,9 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 2  Zuständigkeiten in Verfahren nach dem Beamtenstatusgesetz und dem Sächsischen Beamtengesetz
 
 - Die oberen besonderen Staatsbehörden und die Landesdirektion Sachsen sind jeweils für die Beamten ihrer Behörde zuständig für:
-  - **1.** die Entgegennahme der Anzeige einer Erwerbstätigkeit oder sonstigen Beschäftigung nach Beendigung des Beamtenverhältnisses gemäß § 41 Satz 1 des Gesetzes zur Regelung des Statusrechts der Beamtinnen und Beamten in den Ländern ([Beamtenstatusgesetz](https://www.revosax.sachsen.de/federal_laws/631/redirect) – [BeamtStG](https://www.revosax.sachsen.de/federal_laws/631/redirect)) vom 17. Juni 2008 (BGBl. I S. 1010), das durch Artikel 15 Absatz 16 des Gesetzes vom 5. Februar 2009 (BGBl. I S. 160, 263) geändert worden ist, in der jeweils geltenden Fassung,
-  - **2.** die Untersagung der Erwerbstätigkeit oder sonstigen Beschäftigung nach Beendigung des Beamtenverhältnisses gemäß § 41 Satz 2 [BeamtStG](https://www.revosax.sachsen.de/federal_laws/631/redirect),
-  - **3.** die Erteilung der Zustimmung zur Annahme von Belohnungen, Geschenken und sonstigen Vorteilen gemäß § 42 Absatz 1 Satz 2 [BeamtStG](https://www.revosax.sachsen.de/federal_laws/631/redirect) sowie
+  - **1.** die Entgegennahme der Anzeige einer Erwerbstätigkeit oder sonstigen Beschäftigung nach Beendigung des Beamtenverhältnisses gemäß § 41 Satz 1 des Gesetzes zur Regelung des Statusrechts der Beamtinnen und Beamten in den Ländern ([Beamtenstatusgesetz](../../laws/germany/beamtstg.md) – [BeamtStG](../../laws/germany/beamtstg.md)) vom 17. Juni 2008 (BGBl. I S. 1010), das durch Artikel 15 Absatz 16 des Gesetzes vom 5. Februar 2009 (BGBl. I S. 160, 263) geändert worden ist, in der jeweils geltenden Fassung,
+  - **2.** die Untersagung der Erwerbstätigkeit oder sonstigen Beschäftigung nach Beendigung des Beamtenverhältnisses gemäß § 41 Satz 2 [BeamtStG](../../laws/germany/beamtstg.md),
+  - **3.** die Erteilung der Zustimmung zur Annahme von Belohnungen, Geschenken und sonstigen Vorteilen gemäß § 42 Absatz 1 Satz 2 [BeamtStG](../../laws/germany/beamtstg.md) sowie
   - **4.** das Verlangen auf Übernahme oder Fortführung einer Nebentätigkeit im öffentlichen Dienst gemäß § 102 [SächsBG](https://www.revosax.sachsen.de/vorschrift/13871#p102).
 
 ### § 3  Behördenleiter und deren Stellvertreter
@@ -62,13 +62,13 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 5  Zuständigkeiten in Verfahren nach dem Beamtenstatusgesetz und dem Sächsischen Beamtengesetz
 
-- **(1)** Für die Entgegennahme der Anzeige einer Erwerbstätigkeit oder sonstigen Beschäftigung nach Beendigung des Beamtenverhältnisses gemäß § 41 Satz 1 BeamtStG und die Untersagung der Erwerbstätigkeit oder sonstigen Beschäftigung gemäß § 41 Satz 2 [BeamtStG](https://www.revosax.sachsen.de/federal_laws/631/redirect) sind zuständig:
+- **(1)** Für die Entgegennahme der Anzeige einer Erwerbstätigkeit oder sonstigen Beschäftigung nach Beendigung des Beamtenverhältnisses gemäß § 41 Satz 1 BeamtStG und die Untersagung der Erwerbstätigkeit oder sonstigen Beschäftigung gemäß § 41 Satz 2 [BeamtStG](../../laws/germany/beamtstg.md) sind zuständig:
   - **1.** das Landesamt für Steuern und Finanzen für die ihm angehörenden Beamten mit Ausnahme des Leiters und für die Beamten der Finanzämter,
   - **2.** das Landesrechenzentrum Steuern für die ihm angehörenden Beamten mit Ausnahme des Leiters,
   - **3.** der Staatsbetrieb Sächsisches Immobilien- und Baumanagement für die ihm angehörenden Beamten mit Ausnahme der Geschäftsführer und
   - **4.** der Staatsbetrieb Zentrales Flächenmanagement Sachsen für die ihm angehörenden Beamten mit Ausnahme des Geschäftsführers.
 - **(2)** Für das Verfahren nach § 106 [SächsBG](https://www.revosax.sachsen.de/vorschrift/13871#p106) gegenüber den Beamten der Finanzämter ist das Landesamt für Steuern und Finanzen zuständig.
-- **(3)** Für die Erteilung der Zustimmung zur Annahme von Belohnungen, Geschenken und sonstigen Vorteilen gemäß § 42 Absatz 1 Satz 2 [BeamtStG](https://www.revosax.sachsen.de/federal_laws/631/redirect) sind zuständig:
+- **(3)** Für die Erteilung der Zustimmung zur Annahme von Belohnungen, Geschenken und sonstigen Vorteilen gemäß § 42 Absatz 1 Satz 2 [BeamtStG](../../laws/germany/beamtstg.md) sind zuständig:
   - **1.** das Landesamt für Steuern und Finanzen für die ihm angehörenden Beamten mit Ausnahme des Leiters und für die Vorsteher der Finanzämter,
   - **2.** die Finanzämter für die ihnen angehörenden Beamten mit Ausnahme der Vorsteher,
   - **3.** das Landesrechenzentrum Steuern für die ihm angehörenden Beamten mit Ausnahme des Leiters,
@@ -103,10 +103,10 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Der Präsident des Oberlandesgerichts Dresden, der Präsident des Sächsischen Oberverwaltungsgerichts, der Präsident des Sächsischen Landesarbeitsgerichts, der Präsident des Landessozialgerichts, der Präsident des Sächsischen Finanzgerichts, der Generalstaatsanwalt des Freistaates Sachsen und der Leiter der Leitstelle für Informationstechnologie der sächsischen Justiz sind, soweit ihnen gemäß § 3 Absatz 1 Satz 1 und Absatz 3 der [Ernennungsverordnung](https://www.revosax.sachsen.de/vorschrift/5216#p3) vom 2. Dezember 1994 (SächsGVBl. S. 1650), die zuletzt durch Artikel 2 der Verordnung vom 24. September 2015 (SächsGVBl. S. 510) geändert worden ist, in der jeweils geltenden Fassung, für die Beamten ihres Geschäftsbereichs die Ernennungsbefugnis zusteht, zuständig für:
   - **1.** Entscheidungen über die Zulässigkeit des Laufbahnwechsels und die Anerkennung der Laufbahnbefähigung nach § 22 Absatz 2 Satz 1 des [Sächsischen Beamtengesetzes](https://www.revosax.sachsen.de/vorschrift/13871#p22),
-  - **2.** die Entgegennahme der Anzeige einer Erwerbstätigkeit oder sonstigen Beschäftigung nach Beendigung des Beamtenverhältnisses gemäß § 41 Satz 1 des [Beamtenstatusgesetzes](https://www.revosax.sachsen.de/federal_laws/631/redirect),
-  - **3.** die Untersagung der Erwerbstätigkeit oder sonstigen Beschäftigung nach Beendigung des Beamtenverhältnisses gemäß § 41 Satz 2 des [Beamtenstatusgesetzes](https://www.revosax.sachsen.de/federal_laws/631/redirect)
+  - **2.** die Entgegennahme der Anzeige einer Erwerbstätigkeit oder sonstigen Beschäftigung nach Beendigung des Beamtenverhältnisses gemäß § 41 Satz 1 des [Beamtenstatusgesetzes](../../laws/germany/beamtstg.md),
+  - **3.** die Untersagung der Erwerbstätigkeit oder sonstigen Beschäftigung nach Beendigung des Beamtenverhältnisses gemäß § 41 Satz 2 des [Beamtenstatusgesetzes](../../laws/germany/beamtstg.md)
   - **4.** das Verlangen auf Übernahme oder Fortführung einer Nebentätigkeit im öffentlichen Dienst gemäß § 102 des [Sächsischen Beamtengesetzes](https://www.revosax.sachsen.de/vorschrift/13871#p102).
-- **(2)** Für die Erteilung der Zustimmung zur Annahme von Belohnungen, Geschenken und sonstigen Vorteilen gemäß § 42 Absatz 1 Satz 2 des [Beamtenstatusgesetzes](https://www.revosax.sachsen.de/federal_laws/631/redirect) sind zuständig:
+- **(2)** Für die Erteilung der Zustimmung zur Annahme von Belohnungen, Geschenken und sonstigen Vorteilen gemäß § 42 Absatz 1 Satz 2 des [Beamtenstatusgesetzes](../../laws/germany/beamtstg.md) sind zuständig:
   - **1.** der Präsident des Oberlandesgerichts Dresden für die Beamten und Richter der ordentlichen Gerichtsbarkeit,
   - **2.** der Präsident des Sächsischen Oberverwaltungsgerichts für die Beamten und Richter der Verwaltungsgerichtsbarkeit,
   - **3.** der Präsident des Sächsischen Landesarbeitsgerichts für die Beamten und Richter der Arbeitsgerichtsbarkeit,
@@ -129,9 +129,9 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 10  Zuständigkeiten in Verfahren nach dem Beamtenstatusgesetz und dem Sächsischen Beamtengesetz
 
 - Die Leiter der oberen besonderen Staatsbehörden sind jeweils für die ihnen unterstellten Beamten zuständig für:
-  - **1.** die Entgegennahme der Anzeige einer Erwerbstätigkeit oder sonstigen Beschäftigung nach Beendigung des Beamtenverhältnisses gemäß § 41 Absatz 1 [BeamtStG](https://www.revosax.sachsen.de/federal_laws/631/redirect),
-  - **2.** die Untersagung der Erwerbstätigkeit oder sonstigen Beschäftigung nach Beendigung des Beamtenverhältnisses gemäß § 41 Satz 2 [BeamtStG](https://www.revosax.sachsen.de/federal_laws/631/redirect),
-  - **3.** die Erteilung der Zustimmung zur Annahme von Belohnungen, Geschenken und sonstigen Vorteilen gemäß § 42 Absatz 1 Satz 2 [BeamtStG](https://www.revosax.sachsen.de/federal_laws/631/redirect) sowie
+  - **1.** die Entgegennahme der Anzeige einer Erwerbstätigkeit oder sonstigen Beschäftigung nach Beendigung des Beamtenverhältnisses gemäß § 41 Absatz 1 [BeamtStG](../../laws/germany/beamtstg.md),
+  - **2.** die Untersagung der Erwerbstätigkeit oder sonstigen Beschäftigung nach Beendigung des Beamtenverhältnisses gemäß § 41 Satz 2 [BeamtStG](../../laws/germany/beamtstg.md),
+  - **3.** die Erteilung der Zustimmung zur Annahme von Belohnungen, Geschenken und sonstigen Vorteilen gemäß § 42 Absatz 1 Satz 2 [BeamtStG](../../laws/germany/beamtstg.md) sowie
   - **4.** das Verlangen auf Übernahme oder Fortführung einer Nebentätigkeit im öffentlichen Dienst gemäß § 102 [SächsBG](https://www.revosax.sachsen.de/vorschrift/13871#p102).
 
 ### § 11  Dienstvorgesetzter
@@ -155,7 +155,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 13  Zuständigkeit für die Erteilung einer Zustimmung zur Annahme von Vorteilen
 
-- Für die Erteilung der Zustimmung zur Annahme von Belohnungen, Geschenken und sonstigen Vorteilen gemäß § 42 Absatz 1 Satz 2 [BeamtStG](https://www.revosax.sachsen.de/federal_laws/631/redirect) sind die in § 12 Absatz 1 Nummer 1 bis 4 genannten Einrichtungen sowie das Universitätsklinikum Carl Gustav Carus an der Technischen Universität Dresden und das Universitätsklinikum Leipzig an der Universität Leipzig für die Beamten ihres Dienstbereiches zuständig.
+- Für die Erteilung der Zustimmung zur Annahme von Belohnungen, Geschenken und sonstigen Vorteilen gemäß § 42 Absatz 1 Satz 2 [BeamtStG](../../laws/germany/beamtstg.md) sind die in § 12 Absatz 1 Nummer 1 bis 4 genannten Einrichtungen sowie das Universitätsklinikum Carl Gustav Carus an der Technischen Universität Dresden und das Universitätsklinikum Leipzig an der Universität Leipzig für die Beamten ihres Dienstbereiches zuständig.
 
 ### § 14  Leiter der Einrichtungen und Mitglieder des Leitungsorgans der nachgeordneten Einrichtungen
 
@@ -171,9 +171,9 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 16  Zuständigkeiten in Verfahren nach dem Beamtenstatusgesetz und dem Sächsischen Beamtengesetz
 
 - Die oberen besonderen Staatsbehörden sind jeweils für die Beamten ihrer Behörde zuständig für:
-  - **1.** die Entgegennahme der Anzeige einer Erwerbstätigkeit oder sonstigen Beschäftigung nach Beendigung des Beamtenverhältnisses gemäß § 41 Satz 1 [BeamtStG](https://www.revosax.sachsen.de/federal_laws/631/redirect),
-  - **2.** die Untersagung der Erwerbstätigkeit oder sonstigen Beschäftigung nach Beendigung des Beamtenverhältnisses gemäß § 41 Satz 2 [BeamtStG](https://www.revosax.sachsen.de/federal_laws/631/redirect),
-  - **3.** die Erteilung der Zustimmung zur Annahme von Belohnungen, Geschenken und sonstigen Vorteilen gemäß § 42 Absatz 1 Satz 2 [BeamtStG](https://www.revosax.sachsen.de/federal_laws/631/redirect) sowie
+  - **1.** die Entgegennahme der Anzeige einer Erwerbstätigkeit oder sonstigen Beschäftigung nach Beendigung des Beamtenverhältnisses gemäß § 41 Satz 1 [BeamtStG](../../laws/germany/beamtstg.md),
+  - **2.** die Untersagung der Erwerbstätigkeit oder sonstigen Beschäftigung nach Beendigung des Beamtenverhältnisses gemäß § 41 Satz 2 [BeamtStG](../../laws/germany/beamtstg.md),
+  - **3.** die Erteilung der Zustimmung zur Annahme von Belohnungen, Geschenken und sonstigen Vorteilen gemäß § 42 Absatz 1 Satz 2 [BeamtStG](../../laws/germany/beamtstg.md) sowie
   - **4.** das Verlangen auf Übernahme oder Fortführung einer Nebentätigkeit im öffentlichen Dienst gemäß § 102 [SächsBG](https://www.revosax.sachsen.de/vorschrift/13871#p102).
 
 ### § 17  Behördenleiter und deren Stellvertreter
@@ -189,7 +189,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 19  Zuständigkeiten in Verfahren nach dem Beamtenstatusgesetz und dem Sächsischen Beamtengesetz
 
-- **(1)** Für die Erteilung der Zustimmung zur Annahme von Belohnungen, Geschenken und sonstigen Vorteilen gemäß § 42 Absatz 1 Satz 2 [BeamtStG](https://www.revosax.sachsen.de/federal_laws/631/redirect) sind die besonderen Staatsbehörden für die ihnen angehörenden Beamten zuständig.
+- **(1)** Für die Erteilung der Zustimmung zur Annahme von Belohnungen, Geschenken und sonstigen Vorteilen gemäß § 42 Absatz 1 Satz 2 [BeamtStG](../../laws/germany/beamtstg.md) sind die besonderen Staatsbehörden für die ihnen angehörenden Beamten zuständig.
 - **(2)** Das Staatsministerium für Umwelt und Landwirtschaft zieht die Zuständigkeit des Dienstvorgesetzten nach § 106 [SächsBG](https://www.revosax.sachsen.de/vorschrift/13871#p106) für Beamte der zweiten Einstiegsebene der Laufbahngruppe 2 an sich.
 
 ### § 20  Behördenleiter und deren Stellvertreter
@@ -210,9 +210,9 @@ generated_by: "pipeline/germany/saxony.py"
 - Die Staatsministerin für Wissenschaft und Kunst <br/> Dr. Eva-Maria Stange
 - Der Staatsminister für Wirtschaft, Arbeit und Verkehr <br/> Martin Dulig
 - Der Staatsminister für Umwelt und Landwirtschaft <br/> Thomas Schmidt
-  - **1** § 5 geändert durch [Verordnung vom 10. August 2017](https://www.revosax.sachsen.de/vorschrift/17367) (SächsGVBl. S. 424)
-  - **2** § 6 geändert durch [Verordnung vom 12. Dezember 2018](https://www.revosax.sachsen.de/vorschrift/17973) (SächsGVBl. S. 826) und durch [Artikel 3 Absatz 4 des Gesetzes vom 4. Juli 2023](https://www.revosax.sachsen.de/vorschrift/20109#a3) (SächsGVBl. S. 446)
-  - **3** § 7 geändert durch [Verordnung vom 12. Dezember 2018](https://www.revosax.sachsen.de/vorschrift/17973) (SächsGVBl. S. 826)
-  - **4** § 8 geändert durch [Verordnung vom 12. Dezember 2018](https://www.revosax.sachsen.de/vorschrift/17973) (SächsGVBl. S. 826)
-  - **5** § 9 geändert durch [Verordnung vom 28. Dezember 2017](https://www.revosax.sachsen.de/vorschrift/17548) (SächsGVBl. 2018 S. 2)
-  - **6** § 11 geändert durch [Verordnung vom 28. Dezember 2017](https://www.revosax.sachsen.de/vorschrift/17548) (SächsGVBl. 2018 S. 2)
+  - **1** § 5 geändert durch [Verordnung vom 10. August 2017](./sn-17367-aend-saechsdrzustvo.md) (SächsGVBl. S. 424)
+  - **2** § 6 geändert durch [Verordnung vom 12. Dezember 2018](./sn-17973-aend-saechsdrzustvo.md) (SächsGVBl. S. 826) und durch [Artikel 3 Absatz 4 des Gesetzes vom 4. Juli 2023](https://www.revosax.sachsen.de/vorschrift/20109#a3) (SächsGVBl. S. 446)
+  - **3** § 7 geändert durch [Verordnung vom 12. Dezember 2018](./sn-17973-aend-saechsdrzustvo.md) (SächsGVBl. S. 826)
+  - **4** § 8 geändert durch [Verordnung vom 12. Dezember 2018](./sn-17973-aend-saechsdrzustvo.md) (SächsGVBl. S. 826)
+  - **5** § 9 geändert durch [Verordnung vom 28. Dezember 2017](./sn-17548-aend-saechsdrzustvo.md) (SächsGVBl. 2018 S. 2)
+  - **6** § 11 geändert durch [Verordnung vom 28. Dezember 2017](./sn-17548-aend-saechsdrzustvo.md) (SächsGVBl. 2018 S. 2)

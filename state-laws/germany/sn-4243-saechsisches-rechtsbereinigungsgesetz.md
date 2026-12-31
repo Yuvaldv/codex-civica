@@ -32,7 +32,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 2  Recht der Deutschen Demokratischen Republik
 
-- **(1)** Recht der Deutschen Demokratischen Republik, das nach Maßgabe des Artikels 9 Abs. 1 bis 4 des [Einigungsvertrages](https://www.revosax.sachsen.de/federal_laws/146/redirect) als Landesrecht fortgilt, tritt mit Ablauf des 30. April 1998 außer Kraft, soweit es nicht in der Anlage enthalten oder soweit es nicht bereits zu einem früheren Zeitpunkt außer Kraft getreten ist.
+- **(1)** Recht der Deutschen Demokratischen Republik, das nach Maßgabe des Artikels 9 Abs. 1 bis 4 des [Einigungsvertrages](http://www.gesetze-im-internet.de/einigvtr/) als Landesrecht fortgilt, tritt mit Ablauf des 30. April 1998 außer Kraft, soweit es nicht in der Anlage enthalten oder soweit es nicht bereits zu einem früheren Zeitpunkt außer Kraft getreten ist.
 - **(2)** Durch die Aufnahme in die Anlage wird eine ungültige Vorschrift nicht gültig und eine Verwaltungsvorschrift nicht Rechtsvorschrift.
 
 ### § 3  Ausnahmen

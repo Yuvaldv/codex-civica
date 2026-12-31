@@ -145,7 +145,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Der Unterricht findet von Montag bis Freitag statt.
 - **(2)** Während der Ausbildung in Teilzeitform kann der Unterricht auch am Sonnabend stattfinden.
-- **(3)** <sup>1</sup>Der fachpraktische Teil der Ausbildung findet in der Regel von Montag bis Freitag statt und soll 40 Zeitstunden pro Woche ohne Anrechnung der Pausen nicht überschreiten. <sup>2</sup>Die Regelungen des [Jugendarbeitsschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/252/redirect) bleiben davon unberührt.
+- **(3)** <sup>1</sup>Der fachpraktische Teil der Ausbildung findet in der Regel von Montag bis Freitag statt und soll 40 Zeitstunden pro Woche ohne Anrechnung der Pausen nicht überschreiten. <sup>2</sup>Die Regelungen des [Jugendarbeitsschutzgesetzes](../../laws/germany/jarbschg.md) bleiben davon unberührt.
 
 ## Teil 2 Aufnahme und Schulwechsel
 
@@ -337,7 +337,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **3.** die Lehrkräfte, die in der Klassenstufe 12 in den Fächern der Abschlussprüfung unterrichtet haben.
 - <sup>4</sup>Das vorsitzende Mitglied des Prüfungsausschusses kann weitere Lehrkräfte in den Prüfungsausschuss berufen, sofern diese für eine prüfende Tätigkeit fachlich geeignet sind und mindestens über die Lehrerlaubnis für das Prüfungsfach verfügen.
 - **(2)** Die Mitglieder des Prüfungsausschusses sind zur Verschwiegenheit über alle Prüfungsvorgänge verpflichtet.
-- **(3)** Kommt ein Ausschluss von der Prüftätigkeit gemäß den §§ 20 und 21 des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect) in Betracht, meldet das vorsitzende Mitglied des Prüfungsausschusses dies der Schulaufsichtsbehörde, die über den Ausschluss entscheidet.
+- **(3)** Kommt ein Ausschluss von der Prüftätigkeit gemäß den §§ 20 und 21 des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md) in Betracht, meldet das vorsitzende Mitglied des Prüfungsausschusses dies der Schulaufsichtsbehörde, die über den Ausschluss entscheidet.
 - **(4)** <sup>1</sup>Der Prüfungsausschuss entscheidet bei Anwesenheit von mindestens zwei Dritteln seiner Mitglieder mit einfacher Mehrheit. <sup>2</sup>Stimmenthaltung ist nicht zulässig. <sup>3</sup>Bei Stimmengleichheit entscheidet die Stimme des vorsitzenden Mitglieds des Prüfungsausschusses oder des von ihm beauftragten Mitglieds des Prüfungsausschusses.
 - **(5)** Ist das vorsitzende Mitglied des Prüfungsausschusses der Auffassung, dass der Beschluss eines Ausschusses gegen Rechts- oder Verwaltungsvorschriften verstößt, muss er diesen beanstanden, seinen Vollzug aussetzen und die Entscheidung der Schulaufsichtsbehörde herbeiführen.
 - **(6)** Über die Sitzungen des Prüfungsausschusses wird ein Protokoll geführt, das von dem vorsitzenden Mitglied und der protokollführenden Person zu unterschreiben ist.
@@ -441,7 +441,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(4)** In schweren Fällen kann die Schulaufsichtsbehörde den Prüfling von der Abschlussprüfung ausschließen.
 - **(5)** <sup>1</sup>Behindert ein Prüfling eine Prüfung so, dass diese nicht ordnungsgemäß durchgeführt werden kann, ist für diesen Prüfling die Prüfung abzubrechen. <sup>2</sup>Absatz 1 Satz 2 und Absatz 2 gelten entsprechend.
 - **(6)** In den schriftlichen Prüfungsfächern und in der praktischen Prüfung sind jeweils die Aufsicht führenden Lehrkräfte und im Übrigen das vorsitzende Mitglied des Fachausschusses berechtigt, nicht zugelassene Hilfsmittel sicherzustellen.
-- **(7)** <sup>1</sup>Stellt sich nach Aushändigen des Zeugnisses eine Täuschungshandlung heraus, kann die Schulaufsichtsbehörde die Prüfungsentscheidung innerhalb von drei Jahren nach Abschluss des Prüfungsverfahrens aufheben und das Zeugnis über die Zuerkennung der Fachhochschulreife des jeweils beteiligten Prüflings einziehen. <sup>2</sup>§ 48 Absatz 4 des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect) bleibt unberührt.
+- **(7)** <sup>1</sup>Stellt sich nach Aushändigen des Zeugnisses eine Täuschungshandlung heraus, kann die Schulaufsichtsbehörde die Prüfungsentscheidung innerhalb von drei Jahren nach Abschluss des Prüfungsverfahrens aufheben und das Zeugnis über die Zuerkennung der Fachhochschulreife des jeweils beteiligten Prüflings einziehen. <sup>2</sup>§ 48 Absatz 4 des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md) bleibt unberührt.
 - **(8)** Die Prüflinge sind vor Beginn der Abschlussprüfung über die vorstehenden Bestimmungen zu belehren.
 
 ### § 40  Wiederholung der Abschlussprüfung

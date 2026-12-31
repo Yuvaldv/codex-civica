@@ -59,7 +59,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(5)** ¹Die das Verfahren abschließende Entscheidung des Akkreditierungsrates umfasst
   - **1.** die Feststellung der Einhaltung der formalen Kriterien gemäß Artikel 2 Absatz 2 und
   - **2.** die Feststellung der Einhaltung der fachlich-inhaltlichen Kriterien gemäß Artikel 2 Absatz 3.
-- ²Grundlage und Maßstab der Entscheidung nach Satz 1 sind ausschließlich die Regelungen dieses Staatsvertrages und die Regelungen, die auf der Grundlage dieses Staatsvertrages erlassen wurden. ³Über die Feststellung nach Satz 1 Nummer 2 wird auf der Grundlage des Gutachtens nach Absatz 2 Satz 1 Nummer 4 entschieden; eine begründete Abweichung ist möglich. ⁴Die Entscheidung nach Satz 1 ist ein Verwaltungsakt im Sinne des § 35 des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect).
+- ²Grundlage und Maßstab der Entscheidung nach Satz 1 sind ausschließlich die Regelungen dieses Staatsvertrages und die Regelungen, die auf der Grundlage dieses Staatsvertrages erlassen wurden. ³Über die Feststellung nach Satz 1 Nummer 2 wird auf der Grundlage des Gutachtens nach Absatz 2 Satz 1 Nummer 4 entschieden; eine begründete Abweichung ist möglich. ⁴Die Entscheidung nach Satz 1 ist ein Verwaltungsakt im Sinne des § 35 des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md).
 - **(6)** ¹Das Verfahren wird dokumentiert. ²Die Gutachten und Entscheidungen werden in geeigneter Weise veröffentlicht.
 - **(7)** Gegen die Entscheidung nach Absatz 5 steht der Hochschule der Verwaltungsrechtsweg offen.
 - **(8)** Für die Durchführung der Verfahren nach Absatz 1 erhebt der Akkreditierungsrat von den Hochschulen nach Maßgabe des Artikels 6 Absatz 4 Gebühren.

@@ -55,7 +55,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **h)** im Bereich der Land- und Forstwirtschaft sowie der Binnenfischerei und Aquakultur natürliche und juristische Personen, Personengesellschaften, Körperschaften, Anstalten und Stiftungen des öffentlichen Rechts,
     - sofern sie Eigentümer des geschädigten Objektes oder durch Rechtsvorschriften oder Vertrag zur Beseitigung des Schadens verpflichtet sind; im Bereich der Land- und Forstwirtschaft sowie der Binnenfischerei und Aquakultur sofern sie Eigentümer, Besitzer oder sonstige dingliche Nutzungsberechtigte oder Pächter land- oder forstwirtschaftlicher Flächen einschließlich Teichflächen sind.
 
-- **2.** Unternehmer der gewerblichen Wirtschaft und Angehörige der freien Berufe werden als Selbständige nur gefördert, wenn sie ihre Tätigkeit vor dem Hochwasser im Haupterwerb betrieben haben. Ausnahmsweise werden Betreiber von Anlagen zur Nutzung Erneuerbarer Energien gemäß [Erneuerbare-Energien-Gesetz](https://www.revosax.sachsen.de/federal_laws/872/redirect) vom 21. Juli 2014 (BGBl. I S. 1066), das zuletzt durch Artikel 11 des Gesetzes vom 16. Juli 2021 (BGBl. I S. 3026) geändert worden ist, in der jeweils geltenden Fassung auch gefördert, wenn die Anlage nicht im Haupterwerb betrieben wird.
+- **2.** Unternehmer der gewerblichen Wirtschaft und Angehörige der freien Berufe werden als Selbständige nur gefördert, wenn sie ihre Tätigkeit vor dem Hochwasser im Haupterwerb betrieben haben. Ausnahmsweise werden Betreiber von Anlagen zur Nutzung Erneuerbarer Energien gemäß [Erneuerbare-Energien-Gesetz](../../laws/germany/eeg_2014.md) vom 21. Juli 2014 (BGBl. I S. 1066), das zuletzt durch Artikel 11 des Gesetzes vom 16. Juli 2021 (BGBl. I S. 3026) geändert worden ist, in der jeweils geltenden Fassung auch gefördert, wenn die Anlage nicht im Haupterwerb betrieben wird.
 
 ### III. Voraussetzungen von Billigkeitsleistungen
 
@@ -71,7 +71,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **6.** Der Antrag muss bei der Bewilligungsstelle bis zum 30. September 2022 eingegangen sein. Dem Antrag soll eine abschließende Stellungnahme des zuständigen Landkreises zur Notwendigkeit der für das Vorhaben erforderlichen öffentlich-rechtlichen Genehmigungen beigefügt werden. Die erforderlichen Genehmigungen, insbesondere
   - **a)** bei genehmigungsbedürftigen Vorhaben nach § 59 der [Sächsischen Bauordnung](https://www.revosax.sachsen.de/vorschrift/1779#p59),
-  - **b)** bei Vorhaben in einem förmlich festgesetzten Sanierungsgebiet nach § 142 des [Baugesetzbuches](https://www.revosax.sachsen.de/federal_laws/77/redirect) in der Fassung der Bekanntmachung vom 3. November 2017 (BGBl. I S. 3634), das zuletzt durch Artikel 9 des Gesetzes vom 10. September 2021 (BGBl. I S. 4147) geändert worden ist, in der jeweils geltenden Fassung, eine entsprechende Genehmigung,
+  - **b)** bei Vorhaben in einem förmlich festgesetzten Sanierungsgebiet nach § 142 des [Baugesetzbuches](../../laws/germany/bbaug.md) in der Fassung der Bekanntmachung vom 3. November 2017 (BGBl. I S. 3634), das zuletzt durch Artikel 9 des Gesetzes vom 10. September 2021 (BGBl. I S. 4147) geändert worden ist, in der jeweils geltenden Fassung, eine entsprechende Genehmigung,
   - **c)** bei Kulturdenkmalen nach dem [Sächsischen Denkmalschutzgesetz](../../state-laws/germany/sn-5198-saechsisches-denkmalschutzgesetz.md) vom 3. März 1993 (SächsGVBl. S. 229), das zuletzt durch Artikel 15 des Gesetzes vom 21. Mai 2021 (SächsGVBl. S. 578) geändert worden ist, in der jeweils geltenden Fassung, eine denkmalschutzrechtliche Genehmigung,
   - **d)** bei genehmigungsbedürftigen Vorhaben die wasserrechtliche Genehmigung nach dem [Sächsischen Wassergesetz](../../state-laws/germany/sn-12868-saechswg.md),
     - sind gegebenenfalls nachzureichen.
@@ -144,7 +144,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **6.** Der Antrag muss bei der Bewilligungsstelle bis zum 30. September 2022 eingegangen sein. Dem Antrag soll eine abschließende Stellungnahme des zuständigen Landkreises zur Notwendigkeit der für das Vorhaben erforderlichen öffentlich-rechtlichen Genehmigungen beigefügt werden. Die erforderlichen Genehmigungen, insbesondere
   - **a)** bei genehmigungsbedürftigen Vorhaben nach § 59 der [Sächsischen Bauordnung](https://www.revosax.sachsen.de/vorschrift/1779#p59),
-  - **b)** bei Vorhaben in einem förmlich festgesetzten Sanierungsgebiet nach § 142 des [Baugesetzbuchs](https://www.revosax.sachsen.de/federal_laws/77/redirect),
+  - **b)** bei Vorhaben in einem förmlich festgesetzten Sanierungsgebiet nach § 142 des [Baugesetzbuchs](../../laws/germany/bbaug.md),
   - **c)** bei Kulturdenkmalen nach dem [Sächsischen Denkmalschutzgesetz](../../state-laws/germany/sn-5198-saechsisches-denkmalschutzgesetz.md) eine denkmalschutzrechtliche Genehmigung,
   - **d)** bei genehmigungsbedürftigen Vorhaben die wasserrechtliche Genehmigung nach dem [Sächsischen Wassergesetz](../../state-laws/germany/sn-12868-saechswg.md),
     - sind gegebenenfalls nachzureichen.
@@ -156,7 +156,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **2.** Bemessungsgrundlage
   - Förderfähig sind
-  - **a)** Ausgaben zur Beseitigung von Schäden an privaten Wohngebäuden, sonstigen baulichen Anlagen, die für die Funktionsfähigkeit des privaten Wohngebäudes erforderlich sind sowie an Gewerberäumen, an baulichen Anlagen und gemeinschaftlich genutzten Wegen von Vereinen und in Kleingartenanlagen im Sinne des [Bundeskleingartengesetzes](https://www.revosax.sachsen.de/federal_laws/101/redirect) vom 28. Februar 1983 (BGBl. I S. 210), zuletzt geändert durch Artikel 11 des Gesetzes vom 19. September 2006 (BGBl. I S. 2146), in der jeweils geltenden Fassung, sowie bauliche Anlagen von Leistungsempfängern nach Großbuchstabe C Ziffer II Buchstabe c dieser Richtlinie,
+  - **a)** Ausgaben zur Beseitigung von Schäden an privaten Wohngebäuden, sonstigen baulichen Anlagen, die für die Funktionsfähigkeit des privaten Wohngebäudes erforderlich sind sowie an Gewerberäumen, an baulichen Anlagen und gemeinschaftlich genutzten Wegen von Vereinen und in Kleingartenanlagen im Sinne des [Bundeskleingartengesetzes](../../laws/germany/bkleingg.md) vom 28. Februar 1983 (BGBl. I S. 210), zuletzt geändert durch Artikel 11 des Gesetzes vom 19. September 2006 (BGBl. I S. 2146), in der jeweils geltenden Fassung, sowie bauliche Anlagen von Leistungsempfängern nach Großbuchstabe C Ziffer II Buchstabe c dieser Richtlinie,
   - **b)** der anerkannte denkmalpflegerische Mehraufwand,
   - **c)** die Kosten für die Erstellung von Gutachten.
     - Der Wert der eigenen Arbeitsleistung ist bei allen Schadensarten grundsätzlich keine förderfähige Ausgabe.

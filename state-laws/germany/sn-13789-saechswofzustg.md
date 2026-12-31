@@ -24,7 +24,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1  Zuständigkeit
 
-- **(1)** <sup>1</sup>Zuständige Stellen zur Durchführung des Gesetzes über die soziale Wohnraumförderung ([Wohnraumförderungsgesetz](https://www.revosax.sachsen.de/federal_laws/749/redirect) – [WoFG](https://www.revosax.sachsen.de/federal_laws/749/redirect)) vom 13. September 2001 (BGBl. I S. 2376), zuletzt geändert durch Artikel 2 des Gesetzes vom 9. Dezember 2010 (BGBl. I S. 1885, 1893), sind die Kreisfreien Städte sowie die kreisangehörigen Städte und Gemeinden. <sup>2</sup>Ist eine solche Stadt oder Gemeinde erfüllende Gemeinde einer Verwaltungsgemeinschaft, so erstreckt sich die Zuständigkeit zur Erfüllung dieser Aufgaben auch auf die anderen an der Verwaltungsgemeinschaft beteiligten Gemeinden.
+- **(1)** <sup>1</sup>Zuständige Stellen zur Durchführung des Gesetzes über die soziale Wohnraumförderung ([Wohnraumförderungsgesetz](../../laws/germany/wofg.md) – [WoFG](../../laws/germany/wofg.md)) vom 13. September 2001 (BGBl. I S. 2376), zuletzt geändert durch Artikel 2 des Gesetzes vom 9. Dezember 2010 (BGBl. I S. 1885, 1893), sind die Kreisfreien Städte sowie die kreisangehörigen Städte und Gemeinden. <sup>2</sup>Ist eine solche Stadt oder Gemeinde erfüllende Gemeinde einer Verwaltungsgemeinschaft, so erstreckt sich die Zuständigkeit zur Erfüllung dieser Aufgaben auch auf die anderen an der Verwaltungsgemeinschaft beteiligten Gemeinden.
 - **(2)** Örtlich zuständig ist die Stelle, in deren Gebiet sich die Wohnung, die Gegenstand der sozialen Wohnraumförderung ist, befindet.
 
 ### § 2  Aufsicht
@@ -33,7 +33,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 3  Ermächtigungsübertragung
 
-- Die der Staatsregierung durch § 9 Abs. 3 sowie § 19 Satz 2 [WoFG](https://www.revosax.sachsen.de/federal_laws/749/redirect) erteilten Ermächtigungen zum Erlass von Rechtsverordnungen werden auf das für das Wohnungswesen zuständige Staatsministerium für Infrastruktur und Landesentwicklung übertragen.<sup>1</sup>
+- Die der Staatsregierung durch § 9 Abs. 3 sowie § 19 Satz 2 [WoFG](../../laws/germany/wofg.md) erteilten Ermächtigungen zum Erlass von Rechtsverordnungen werden auf das für das Wohnungswesen zuständige Staatsministerium für Infrastruktur und Landesentwicklung übertragen.<sup>1</sup>
 
 ### § 4  Inkrafttreten
 

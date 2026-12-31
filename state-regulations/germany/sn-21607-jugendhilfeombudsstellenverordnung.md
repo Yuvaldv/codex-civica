@@ -81,7 +81,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 6  Auswahlverfahren
 
 - <sup>1</sup>Für die Auswahlentscheidung nach § 19a Absatz 5 Satz 6 des [Landesjugendhilfegesetzes](https://www.revosax.sachsen.de/vorschrift/1897#p19a) ist die jeweilige konzeptionelle Ausrichtung maßgebend. <sup>2</sup>Kriterien für den Zuschlag sind insbesondere:
-  - **1.** die angemessene Berücksichtigung von Alltagswelten und Lebenslagen junger Menschen und ihrer Familien bei der Beratung und der Konfliktlösung im Rahmen der daran ansetzenden Angebote und Hilfen nach dem [Achten Buch Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect),
+  - **1.** die angemessene Berücksichtigung von Alltagswelten und Lebenslagen junger Menschen und ihrer Familien bei der Beratung und der Konfliktlösung im Rahmen der daran ansetzenden Angebote und Hilfen nach dem [Achten Buch Sozialgesetzbuch](../../laws/germany/sgb_8.md),
   - **2.** eine Beratungstätigkeit, die Toleranz, Freiheit, Nachhaltigkeit und die Beteiligung junger Menschen am gesellschaftlichen und politischen Leben vermittelt und fördert,
   - **3.** Strategien zur Konfliktlösung mit dem Ziel, die sozialen Bindungen junger Menschen und ihrer Familien zu stärken und ihnen eine gute Startposition für Ausbildung und Bildung zu verschaffen,
   - **4.** die Entwicklung digitaler Möglichkeiten ombudschaftlicher Beratung.
@@ -102,7 +102,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **3.** einer Erklärung über die bestimmungsgemäße Verwendung der Mittel innerhalb des nachzuweisenden Zeitraums.
 - **(3)** Im Sachbericht sind die Verwendung der Mittel und das erzielte Ergebnis kurz darzustellen.
 - **(4)** Die Nachweise nach Absatz 2 sind von den gesetzlich oder satzungsgemäß zur Vertretung der juristischen Personen befugten Organen zu unterzeichnen und der Verwaltung des Landesjugendamtes elektronisch mit eingescannter Unterschrift zu übersenden.
-- **(5)** Die Verwaltung des Landesjugendamtes hat die Erstattung der Finanzierung zu verlangen, soweit diese nicht zur Wahrnehmung der Aufgaben nach § 9a des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect), in der am 1. Juli 2025 geltenden Fassung, eingesetzt wurde oder die Finanzierungsvoraussetzungen nach § 19a Absatz 3 und 4 des [Landesjugendhilfegesetzes](https://www.revosax.sachsen.de/vorschrift/1897#p19a) nicht eingehalten wurden oder nicht mehr vorliegen.
+- **(5)** Die Verwaltung des Landesjugendamtes hat die Erstattung der Finanzierung zu verlangen, soweit diese nicht zur Wahrnehmung der Aufgaben nach § 9a des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md), in der am 1. Juli 2025 geltenden Fassung, eingesetzt wurde oder die Finanzierungsvoraussetzungen nach § 19a Absatz 3 und 4 des [Landesjugendhilfegesetzes](https://www.revosax.sachsen.de/vorschrift/1897#p19a) nicht eingehalten wurden oder nicht mehr vorliegen.
 
 ### § 9  Inkrafttreten
 

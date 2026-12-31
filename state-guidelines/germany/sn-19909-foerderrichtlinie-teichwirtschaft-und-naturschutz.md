@@ -48,7 +48,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### 3\. Begünstigte
 
-- Begünstigte im Sinne dieser Förderrichtlinie Teil A sind Aquakulturunternehmen unbeschadet der gewählten Rechtsform, die nach § 68a des [Agrarstatistikgesetzes](https://www.revosax.sachsen.de/federal_laws/922/redirect) auskunftspflichtig sind.
+- Begünstigte im Sinne dieser Förderrichtlinie Teil A sind Aquakulturunternehmen unbeschadet der gewählten Rechtsform, die nach § 68a des [Agrarstatistikgesetzes](../../laws/germany/agrstatg.md) auskunftspflichtig sind.
 
 ### 4\. Fördervoraussetzungen und Förderverpflichtungen
 
@@ -87,7 +87,7 @@ generated_by: "pipeline/germany/saxony.py"
 - Folgende Förderverpflichtungen müssen von den Begünstigten eingehalten werden:
   - **a)** Pflege-, Erhaltungs- und Sicherungsarbeiten gemäß Nummer 4.5,
   - **b)** Nachweis der Bewirtschaftung durch Besatz des Teiches mit Nutzfischen, und
-  - **c)** keine Düngung mit Gülle bei Teichflächen mit folgendem Schutzstatus: Fauna-Flora-Habitat- und Europäische Vogelschutzgebiete (Natura2000-Gebiete), Naturschutzgebiete, Flächennaturdenkmäler, Biosphärenreservat, Nationalpark, gesetzlich geschützte Biotope im Sinne § 30 des [Bundesnaturschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/860/redirect) vom 29. Juli 2009 (BGBl. I S. 2542), das zuletzt durch Artikel 48 des Gesetzes vom 23. Oktober 2024 (BGBl. 2024 I Nr. 323) geändert worden ist, in der jeweils geltenden Fassung.
+  - **c)** keine Düngung mit Gülle bei Teichflächen mit folgendem Schutzstatus: Fauna-Flora-Habitat- und Europäische Vogelschutzgebiete (Natura2000-Gebiete), Naturschutzgebiete, Flächennaturdenkmäler, Biosphärenreservat, Nationalpark, gesetzlich geschützte Biotope im Sinne § 30 des [Bundesnaturschutzgesetzes](../../laws/germany/bnatschg_2009.md) vom 29. Juli 2009 (BGBl. I S. 2542), das zuletzt durch Artikel 48 des Gesetzes vom 23. Oktober 2024 (BGBl. 2024 I Nr. 323) geändert worden ist, in der jeweils geltenden Fassung.
   - **4.3.2** T 2 – Naturschutzgerechte Teichbewirtschaftung – Artenschutz und Lebensräume, Teichbodenvegetation, Wasserpflanzen, Brutteiche
 
 - Folgende Förderverpflichtungen müssen von den Begünstigten eingehalten werden:
@@ -303,9 +303,9 @@ generated_by: "pipeline/germany/saxony.py"
   - **a)** Maßgabe dieser Förderrichtlinie,
   - **b)** der [Sächsischen Haushaltsordnung](../../state-regulations/germany/sn-4270-saechsische-haushaltsordnung.md) in der Fassung der Bekanntmachung vom 10. April 2001 (SächsGVBl. S. 153), die zuletzt durch Artikel 1 des Gesetzes vom 27. Juni 2025 (­SächsGVBl. S. 285) geändert worden ist, insbesondere §§ 23 und 44,
   - **c)** der [Verwaltungsvorschriften des Sächsischen Staatsministeriums der Finanzen zur Sächsischen Haushaltsordnung](https://www.revosax.sachsen.de/vorschrift/1548) vom 27. Juni 2005 (SächsABl. SDr. S. S 226), die zuletzt durch die Verwaltungsvorschrift vom 22. November 2024 (SächsABl. S. 1434) geändert worden sind, zuletzt enthalten in der Verwaltungsvorschrift vom 1. Dezember 2023 (SächsABl. SDr. S. S 253),
-  - **d)** dem [Gesetz über die Gemeinschaftsaufgabe „Verbesserung der Agrarstruktur und des Küstenschutzes“](https://www.revosax.sachsen.de/federal_laws/489/redirect) in der Fassung der Bekanntmachung vom 21. Juli 1988 (BGBl. I S. 1055), das zuletzt durch Artikel 1 des Gesetzes vom 11. Oktober 2016 (BGBl. I S. 2231) geändert worden ist,
+  - **d)** dem [Gesetz über die Gemeinschaftsaufgabe „Verbesserung der Agrarstruktur und des Küstenschutzes“](../../laws/germany/agrstruktg.md) in der Fassung der Bekanntmachung vom 21. Juli 1988 (BGBl. I S. 1055), das zuletzt durch Artikel 1 des Gesetzes vom 11. Oktober 2016 (BGBl. I S. 2231) geändert worden ist,
   - **e)** dem Rahmenplan der Gemeinschaftsaufgabe „Verbesserung der Agrarstruktur und des Küstenschutzes“ (GAK-Rahmenplan),
-  - **f)** dem [Gesetz zur Regelung des Verwaltungsverfahrens- und des Verwaltungszustellungsrechts für den Freistaat Sachsen](../../state-laws/germany/sn-11377-saechsvwvfzg.md) vom 19. Mai 2010 (SächsGVBl. S. 142), das durch Artikel 8 des Gesetzes vom 31. Januar 2024 (SächsGVBl. S. 83) geändert worden ist, in Verbindung mit dem [Verwaltungsverfahrensgesetz](https://www.revosax.sachsen.de/federal_laws/429/redirect) in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das zuletzt durch Artikel 2 des Gesetzes vom 15. Juli 2024 (BGBl. 2024 I Nr. 236) geändert worden ist,
+  - **f)** dem [Gesetz zur Regelung des Verwaltungsverfahrens- und des Verwaltungszustellungsrechts für den Freistaat Sachsen](../../state-laws/germany/sn-11377-saechsvwvfzg.md) vom 19. Mai 2010 (SächsGVBl. S. 142), das durch Artikel 8 des Gesetzes vom 31. Januar 2024 (SächsGVBl. S. 83) geändert worden ist, in Verbindung mit dem [Verwaltungsverfahrensgesetz](../../laws/germany/vwvfg.md) in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das zuletzt durch Artikel 2 des Gesetzes vom 15. Juli 2024 (BGBl. 2024 I Nr. 236) geändert worden ist,
   - **g)** Verordnung (EU) Nr. 717/2014 der Kommission vom 27. Juni 2014 über die Anwendung der Artikel 107 und 108 des Vertrags über die Arbeitsweise der Europäischen Union auf De-minimis-Beihilfen im Fischerei- und Aquakultursektor (ABl. L 190 vom 28.6.2014, S. 45), die zuletzt durch die Verordnung (EU) 2023/2391 der Kommission vom 4. Oktober 2023 (ABl. L, 2023/2391, 05.10.2023) geändert worden ist,
     - in den jeweils geltenden Fassungen.
 
@@ -513,7 +513,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Die Fördervoraussetzungen und Förderverpflichtungen werden im Rahmen von Verwaltungskontrollen sowie im Rahmen des Flächenüberwachungssystems (AMS) überprüft. Die mittels Sentinel-Satellitenbildern kontrollierbaren Prüfinhalte werden flächendeckend kontrolliert. Die Prüfinhalte, die nicht mittels Sentinel-Satellitenbildern auswertbar sind, werden stichprobenbasiert innerhalb des Verpflichtungszeitraumes durch physische Vor-Ort-Kontrollen überprüft. Diese können durch Beibringung von geeigneten Nachweisen ergänzt werden.
 
-- Die Feststellung der förderfähigen Flächen erfolgt im Rahmen des Integrierten Verwaltungs- und Kontrollsystems (InVeKoS) auf der Grundlage der [Verordnung zur Durchführung des Integrierten Verwaltungs- und Kontrollsystems](https://www.revosax.sachsen.de/federal_laws/1147/redirect) ([GAPInVeKoS-Verordnung](https://www.revosax.sachsen.de/federal_laws/1147/redirect)) vom 19. Dezember 2022 (BAnz AT 19.12.2022 V1), die durch Artikel 1 der Verordnung vom 30. April 2025 (BGBl. 2025 I Nr. 128) geändert worden ist, in der jeweils geltenden Fassung.
+- Die Feststellung der förderfähigen Flächen erfolgt im Rahmen des Integrierten Verwaltungs- und Kontrollsystems (InVeKoS) auf der Grundlage der [Verordnung zur Durchführung des Integrierten Verwaltungs- und Kontrollsystems](../../regulations/germany/gapinvekosv.md) ([GAPInVeKoS-Verordnung](../../regulations/germany/gapinvekosv.md)) vom 19. Dezember 2022 (BAnz AT 19.12.2022 V1), die durch Artikel 1 der Verordnung vom 30. April 2025 (BGBl. 2025 I Nr. 128) geändert worden ist, in der jeweils geltenden Fassung.
 
 #### 4\. Ablehnungen, Kürzung und Rückforderung
 
@@ -527,7 +527,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **c)** wenn die begünstigte Person die Bewilligungsbehörde davon überzeugen kann, dass sie nicht die Schuld für den Verstoß gegen die Bedingungen der Förderung trägt oder wenn die Bewilligungsbehörde auf andere Weise zu der Überzeugung gelangt, dass die begünstigte Person keine Schuld trägt,
   - **d)** wenn der Verstoß geringfügigen Charakter hat.
 
-- Das Verfahren wird auf der Grundlage des Verwaltungsverfahrensrechts durchgeführt (§ 1 des [Gesetzes zur Regelung des Verwaltungsverfahrens- und des Verwaltungszustellungsrechts für den Freistaat Sachsen](https://www.revosax.sachsen.de/vorschrift/11377#p1) in Verbindung mit §§ 48 ff. des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect)).
+- Das Verfahren wird auf der Grundlage des Verwaltungsverfahrensrechts durchgeführt (§ 1 des [Gesetzes zur Regelung des Verwaltungsverfahrens- und des Verwaltungszustellungsrechts für den Freistaat Sachsen](https://www.revosax.sachsen.de/vorschrift/11377#p1) in Verbindung mit §§ 48 ff. des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md)).
 
 ### II. Sonstige Bestimmungen
 
@@ -595,13 +595,13 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Für den EMFAF-Förderbereich gelten insbesondere die nachfolgenden Bestimmungen in der jeweils geltenden Fassung:
   - **1.** das [Gesetz zur Regelung des Verwaltungsverfahrens- und des Verwaltungszustellungsrechts für den Freistaat Sachsen (SächsVwVfZG)](../../state-laws/germany/sn-11377-saechsvwvfzg.md) vom 19. Mai 2010 (SächsGVBl. S. 142), das durch Artikel 8 des Gesetzes vom 31. Januar 2024 (SächsGVBl. S. 83) geändert worden ist,
-  - **2.** das [Verwaltungsverfahrensgesetz](https://www.revosax.sachsen.de/federal_laws/429/redirect) ([VwVfG](https://www.revosax.sachsen.de/federal_laws/429/redirect)) in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das zuletzt durch Artikel 2 des Gesetzes vom 15. Juli 2024 (BGBl. 2024 I Nr. 236) geändert worden ist,
+  - **2.** das [Verwaltungsverfahrensgesetz](../../laws/germany/vwvfg.md) ([VwVfG](../../laws/germany/vwvfg.md)) in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das zuletzt durch Artikel 2 des Gesetzes vom 15. Juli 2024 (BGBl. 2024 I Nr. 236) geändert worden ist,
   - **3.** Verordnung (EU, Euratom) 2024/2509 des Europäischen Parlaments und des Rates vom 23. September 2024 über die Haushaltsordnung für den Gesamthaushaltsplan der Union (ABl. L, 2024/2509 vom 26.9.2024),
   - **4.** Verordnung (EWG, Euratom) Nr. 1182/71 des Rates vom 3. Juni 1971 zur Festlegung der Regeln für die Fristen, Daten und Termine (ABl. L 124 vom 8.6.1971, S. 1),
   - **5.** die Verordnung (EU) 2021/1060 des Europäischen Parlaments und des Rates vom 24. Juni 2021 mit gemeinsamen Bestimmungen für den Europäischen Fonds für regionale Entwicklung, den Europäischen Sozialfonds Plus, den Kohäsionsfonds, den Fonds für einen gerechten Übergang und den Europäischen Meeres-, Fischerei- und Aquakulturfonds sowie mit Haushaltsvorschriften für diese Fonds und für den Asyl-, Migrations- und Integrationsfonds, den Fonds für die innere Sicherheit und das Instrument für finanzielle Hilfe im Bereich Grenzverwaltung und Visumpolitik (ABl. L 231 vom 30.6.2021, S. 159), zuletzt geändert durch die Verordnung (EU) 2024/795 des Europäischen Parlaments und des Rates vom 29. Februar 2024 (ABl. L 795 vom 29.2.2024, S. 1),
   - **6.** die Verordnung (EU) 2021/1139 des Europäischen Parlaments und des Rates vom 7. Juli 2021 über den Europäischen Meeres-, Fischerei- und Aquakulturfonds und zur Änderung der Verordnung (EU) 2017/1004 (ABl. L 247 vom 13.7.2021, S. 1),
   - **7.** die Verordnung (EG) Nr. 708/2007 des Rates vom 11. Juni 2007 über die Verwendung nicht heimischer und gebietsfremder Arten in der Aquakultur (ABl. L 168 vom 28.6.2007, S. 1), die zuletzt durch die Delegierte Verordnung (EU) 2022/516 der Kommission vom 26. Oktober 2021 (ABl. L 104 vom 1.4.2022, S. 51) geändert worden ist,
-  - **8.** das [Agrarstatistikgesetz](https://www.revosax.sachsen.de/federal_laws/922/redirect) in der Fassung der Bekanntmachung vom 17. Dezember 2009 (BGBl. I S. 3886), das zuletzt durch Artikel 1 des Gesetzes vom 14. November 2022 (BGBl. I S. 2030) geändert worden ist.
+  - **8.** das [Agrarstatistikgesetz](../../laws/germany/agrstatg.md) in der Fassung der Bekanntmachung vom 17. Dezember 2009 (BGBl. I S. 3886), das zuletzt durch Artikel 1 des Gesetzes vom 14. November 2022 (BGBl. I S. 2030) geändert worden ist.
 
 ## Anlage 2 (zu Teil A Nummer 5.2 und zu Teil B Nummer 5.2)
 

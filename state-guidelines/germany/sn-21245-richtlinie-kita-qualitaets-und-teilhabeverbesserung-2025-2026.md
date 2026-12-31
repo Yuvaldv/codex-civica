@@ -113,7 +113,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **a)** Jedem Antrag sind, soweit für die Maßnahme beziehungsweise den Antragsteller zutreffend, folgende Nachweise und Unterlagen beizufügen:
   - **–** aktueller Vereins- oder Handelsregisterauszug und Außenvertretungsvollmacht,
-  - **–** Abschriften der Pflegeerlaubnis gemäß § 43 des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect) für die geförderten Kindertagespflegepersonen, die den Bewilligungszeitraum umfasst (ausschließlich Maßnahme 4),
+  - **–** Abschriften der Pflegeerlaubnis gemäß § 43 des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md) für die geförderten Kindertagespflegepersonen, die den Bewilligungszeitraum umfasst (ausschließlich Maßnahme 4),
   - **–** Abschriften der Zuwendungsbescheide von Dritten.
     - Weitere vorzulegende Unterlagen richten sich nach Teil B dieser Förderrichtlinie.
 
@@ -185,7 +185,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **4.1** Gegenstand der Förderung
     - Gegenstand der Förderung ist die Gewährung eines Zuschusses für die Vergütung von Ausfalltagen der Kindertagespflegepersonen oder für die Verbesserung von Vertretungslösungen in der Kindertagespflege.
   - **4.2** Zuwendungsempfänger
-    - Zuwendungsempfänger sind Gemeinden, die Kindertagespflege nach dem [Gesetz über Kindertagesbetreuung](../../state-laws/germany/sn-1079-gesetz-ueber-kindertagesbetreuung.md) anbieten, und Landkreise, die Kindertagespflege nach § 23 des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect) finanzieren. Sofern Kommunen die Kindertagespflege durch Leistungsvereinbarungen mit freien Trägern geregelt haben, können auch diese freien Träger Zuwendungsempfänger sein.
+    - Zuwendungsempfänger sind Gemeinden, die Kindertagespflege nach dem [Gesetz über Kindertagesbetreuung](../../state-laws/germany/sn-1079-gesetz-ueber-kindertagesbetreuung.md) anbieten, und Landkreise, die Kindertagespflege nach § 23 des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md) finanzieren. Sofern Kommunen die Kindertagespflege durch Leistungsvereinbarungen mit freien Trägern geregelt haben, können auch diese freien Träger Zuwendungsempfänger sein.
   - **4.3** Zuwendungsvoraussetzungen
     - Zuwendungsvoraussetzungen sind:
     - **a)** die Angabe der Anzahl der Kindertagespflegepersonen, für die eine Förderung beantragt wird. Die Zuwendung kann auch gewährt werden für Kindertagespflegepersonen, die die Ersatzbetreuung anbieten,

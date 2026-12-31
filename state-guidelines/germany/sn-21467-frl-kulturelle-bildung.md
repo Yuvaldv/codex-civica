@@ -63,7 +63,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### IV. Verfahren
 
-- **1.** Für Antragstellung, Mittelabforderung und Verwendungsnachweis sind die von der Bewilligungsbehörde vorgesehenen Formblätter auch elektronisch entsprechend § 3a des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect) in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das zuletzt durch Artikel 2 des Gesetzes vom 15. Juli 2024 (BGBl. 2024 I Nr. 236) geändert worden ist, zu verwenden. Die Bewilligungsbehörde kann weitere Unterlagen verlangen.
+- **1.** Für Antragstellung, Mittelabforderung und Verwendungsnachweis sind die von der Bewilligungsbehörde vorgesehenen Formblätter auch elektronisch entsprechend § 3a des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md) in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das zuletzt durch Artikel 2 des Gesetzes vom 15. Juli 2024 (BGBl. 2024 I Nr. 236) geändert worden ist, zu verwenden. Die Bewilligungsbehörde kann weitere Unterlagen verlangen.
 
 - **2.** Für die Projektförderungen finden folgende Auszahlungsverfahren Anwendung: Für gemeinnützige private Zuwendungsempfänger gilt das Auszahlungsverfahren nach Nummer 7.5 der [Verwaltungsvorschrift zu § 44 der Sächsischen Haushaltsordnung](https://www.revosax.sachsen.de/vorschrift/1548#p44). Auf Antrag des Zuwendungsempfängers können eine oder mehrere Vorauszahlungen gewährt werden. Für kommunale Zuwendungsempfänger gilt das Regelauszahlungsverfahren nach Nummer 7.1 der Anlage 3 der Verwaltungsvorschrift zu § 44 der Sächsischen Haushaltsordnung [(Verwaltungsvorschrift für Zuwendungen des Freistaates Sachsen an kommunale Körperschaften – VVK)](https://www.revosax.sachsen.de/vorschrift/1548#p44anl3).
 
@@ -167,7 +167,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **1.** Bewilligungsbehörde ist die Landesdirektion Sachsen.
 
-- **2.** Für die Bewilligung einer Zuwendung bedarf es eines schriftlichen oder entsprechend § 3a des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect) elektronischen Antrages. Anträge für die Förderung von Musikschulen (Personalausgaben, Jahreswochenstunden, Schülerzahlen und Ausgleich von Standortnachteilen) sowie für Fort- und Weiterbildungen und Fachberatungen sind bis zum 28. Februar eines jeden Jahres (Förderjahr) bei der Bewilligungsbehörde einzureichen. Anträge für die Förderung von Begabten sind bis zum 30. Juni eines jeden Jahres zu stellen.
+- **2.** Für die Bewilligung einer Zuwendung bedarf es eines schriftlichen oder entsprechend § 3a des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md) elektronischen Antrages. Anträge für die Förderung von Musikschulen (Personalausgaben, Jahreswochenstunden, Schülerzahlen und Ausgleich von Standortnachteilen) sowie für Fort- und Weiterbildungen und Fachberatungen sind bis zum 28. Februar eines jeden Jahres (Förderjahr) bei der Bewilligungsbehörde einzureichen. Anträge für die Förderung von Begabten sind bis zum 30. Juni eines jeden Jahres zu stellen.
 
 - **3.** Der vorzeitige Maßnahmenbeginn zum 1. Januar eines jeden Jahres ist zugelassen.
 
@@ -278,7 +278,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **1.** Bewilligungsbehörde ist das Staatsministerium für Wissenschaft, Kultur und Tourismus.
 
-- **2.** Für die Bewilligung einer Zuwendung bedarf es eines schriftlichen oder entsprechend § 3a des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect) elektronischen Antrages, der spätestens bis zum 28. Februar eines jeden Jahres bei der Bewilligungsbehörde einzureichen ist.
+- **2.** Für die Bewilligung einer Zuwendung bedarf es eines schriftlichen oder entsprechend § 3a des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md) elektronischen Antrages, der spätestens bis zum 28. Februar eines jeden Jahres bei der Bewilligungsbehörde einzureichen ist.
 
 - **3.** Dem Förderantrag sind folgende Unterlagen beizufügen:
 
@@ -330,7 +330,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **1.** Bewilligungsbehörde ist das Staatsministerium für Wissenschaft, Kultur und Tourismus.
 
-- **2.** Für die Bewilligung einer Zuwendung bedarf es eines schriftlichen oder entsprechend § 3a des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect) elektronischen Antrages, der bis spätestens 15. Oktober eines Jahres für das Folgejahr bei der Bewilligungsbehörde einzureichen ist.
+- **2.** Für die Bewilligung einer Zuwendung bedarf es eines schriftlichen oder entsprechend § 3a des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md) elektronischen Antrages, der bis spätestens 15. Oktober eines Jahres für das Folgejahr bei der Bewilligungsbehörde einzureichen ist.
 
 - **3.** Der Förderantrag ist wie folgt zu gliedern und mit den genannten Unterlagen einzureichen:
 
@@ -386,7 +386,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **1.** Bewilligungsbehörde ist das Staatsministerium für Wissenschaft, Kultur und Tourismus.
 
-- **2.** Für die Bewilligung einer Zuwendung bedarf es eines schriftlichen oder entsprechend § 3a des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect) elektronischen Antrages, der bis spätestens zum 31. August eines Jahres für das Folgejahr bei der Bewilligungsbehörde einzureichen ist.
+- **2.** Für die Bewilligung einer Zuwendung bedarf es eines schriftlichen oder entsprechend § 3a des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md) elektronischen Antrages, der bis spätestens zum 31. August eines Jahres für das Folgejahr bei der Bewilligungsbehörde einzureichen ist.
 
 - **3.** Das Staatsministerium für Wissenschaft, Kultur und Tourismus bezieht die Förderempfehlungen des Fachbeirates Kulturelle Bildung bei der Förderentscheidung ein und entscheidet abschließend unter Berücksichtigung der zur Verfügung stehenden Haushaltsmittel über die Gewährung der Zuwendungen.
 

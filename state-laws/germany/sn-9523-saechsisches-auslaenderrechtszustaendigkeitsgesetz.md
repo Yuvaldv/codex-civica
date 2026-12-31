@@ -24,7 +24,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1  Anwendungsbereich
 
-- <sup>1</sup>Dieses Gesetz regelt die Zuständigkeiten für den Vollzug des [Aufenthaltsgesetzes](https://www.revosax.sachsen.de/federal_laws/453/redirect) in der Fassung der Bekanntmachung vom 25. Februar 2008 (BGBl. I S. 162), das zuletzt durch Artikel 1 des Gesetzes vom 8. März 2018 (BGBl. I S. 342) geändert worden ist, in der jeweils geltenden Fassung, und ausländerrechtlicher Bestimmungen in anderen Gesetzen. <sup>2</sup>Es findet keine Anwendung auf den Vollzug von Aufgaben nach § 1 des [Sächsischen Flüchtlingsaufnahmegesetzes](https://www.revosax.sachsen.de/vorschrift/9524#p1) vom 25. Juni 2007 (SächsGVBl. S. 190), das zuletzt durch Artikel 23 des Gesetzes vom 26. April 2018 (SächsGVBl. S. 198) geändert worden ist, in der jeweils geltenden Fassung.<sup>1</sup>
+- <sup>1</sup>Dieses Gesetz regelt die Zuständigkeiten für den Vollzug des [Aufenthaltsgesetzes](../../laws/germany/aufenthg_2004.md) in der Fassung der Bekanntmachung vom 25. Februar 2008 (BGBl. I S. 162), das zuletzt durch Artikel 1 des Gesetzes vom 8. März 2018 (BGBl. I S. 342) geändert worden ist, in der jeweils geltenden Fassung, und ausländerrechtlicher Bestimmungen in anderen Gesetzen. <sup>2</sup>Es findet keine Anwendung auf den Vollzug von Aufgaben nach § 1 des [Sächsischen Flüchtlingsaufnahmegesetzes](https://www.revosax.sachsen.de/vorschrift/9524#p1) vom 25. Juni 2007 (SächsGVBl. S. 190), das zuletzt durch Artikel 23 des Gesetzes vom 26. April 2018 (SächsGVBl. S. 198) geändert worden ist, in der jeweils geltenden Fassung.<sup>1</sup>
 
 ### § 2  Ausländerbehörden
 
@@ -39,9 +39,9 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 3  Besondere Zuständigkeit der höheren Ausländerbehörde
 
 - Die höhere Ausländerbehörde ist zuständig
-  - **1.** nach § 24 Absatz 3, §§ 40 und 42 Satz 2 des [Asylgesetzes](https://www.revosax.sachsen.de/federal_laws/1005/redirect) in der Fassung der Bekanntmachung vom 2. September 2008 (BGBl. I S. 1798), das zuletzt durch Artikel 2 des Gesetzes vom 20. Juli 2017 (BGBl. I S. 2780) geändert worden ist, in der jeweils geltenden Fassung,
-  - **2.** nach dem [Aufenthaltsgesetz](https://www.revosax.sachsen.de/federal_laws/453/redirect) und ausländerrechtlichen Bestimmungen in anderen Gesetzen, solange sich der Ausländer in einer Aufnahmeeinrichtung aufzuhalten hat, sowie
-  - **3.** für Abschiebungshaft- und Ausreisegewahrsamseinrichtungen einschließlich der Durchführung der Aufgaben nach dem [Asylbewerberleistungsgesetz](https://www.revosax.sachsen.de/federal_laws/66/redirect) in der Fassung der Bekanntmachung vom 5. August 1997 (BGBl. I S. 2022), das zuletzt durch Artikel 4 des Gesetzes vom 17. Juli 2017 (BGBl. I S. 2541) geändert worden ist, in der jeweils geltenden Fassung, in diesen Einrichtungen.<sup>3</sup>
+  - **1.** nach § 24 Absatz 3, §§ 40 und 42 Satz 2 des [Asylgesetzes](../../laws/germany/asylvfg_1992.md) in der Fassung der Bekanntmachung vom 2. September 2008 (BGBl. I S. 1798), das zuletzt durch Artikel 2 des Gesetzes vom 20. Juli 2017 (BGBl. I S. 2780) geändert worden ist, in der jeweils geltenden Fassung,
+  - **2.** nach dem [Aufenthaltsgesetz](../../laws/germany/aufenthg_2004.md) und ausländerrechtlichen Bestimmungen in anderen Gesetzen, solange sich der Ausländer in einer Aufnahmeeinrichtung aufzuhalten hat, sowie
+  - **3.** für Abschiebungshaft- und Ausreisegewahrsamseinrichtungen einschließlich der Durchführung der Aufgaben nach dem [Asylbewerberleistungsgesetz](../../laws/germany/asylblg.md) in der Fassung der Bekanntmachung vom 5. August 1997 (BGBl. I S. 2022), das zuletzt durch Artikel 4 des Gesetzes vom 17. Juli 2017 (BGBl. I S. 2541) geändert worden ist, in der jeweils geltenden Fassung, in diesen Einrichtungen.<sup>3</sup>
 
 ### § 4  Verordnungsermächtigung
 

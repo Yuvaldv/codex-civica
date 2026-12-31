@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## \[zuletzt geändert durch Bek vom 21. Januar 2016 (SächsABl. S. 315) mit Wirkung vom 1. Januar 2016\]
 
-- Aufgrund des Beschlusses des Berufsbildungsausschusses vom 11. Dezember 2007 erlässt das Regierungspräsidium Leipzig als zuständige Stelle nach §§ 54, 47 Abs. 1 Satz 1 und § 79 Abs. 4 Satz 1 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect) ([BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect)) vom 23. März 2005 (BGBl. I S. 931), das zuletzt durch Artikel 9b des Gesetzes vom 7. September 2007 (BGBl. I S. 2246, 2257) geändert worden ist, folgende Prüfungsordnung für die Fortbildungsprüfung zum Verwaltungsfachwirt/zur Verwaltungsfachwirtin:
+- Aufgrund des Beschlusses des Berufsbildungsausschusses vom 11. Dezember 2007 erlässt das Regierungspräsidium Leipzig als zuständige Stelle nach §§ 54, 47 Abs. 1 Satz 1 und § 79 Abs. 4 Satz 1 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md) ([BBiG](../../laws/germany/bbig_2005.md)) vom 23. März 2005 (BGBl. I S. 931), das zuletzt durch Artikel 9b des Gesetzes vom 7. September 2007 (BGBl. I S. 2246, 2257) geändert worden ist, folgende Prüfungsordnung für die Fortbildungsprüfung zum Verwaltungsfachwirt/zur Verwaltungsfachwirtin:
 
 ## Inhaltsübersicht:
 
@@ -81,17 +81,17 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 3  Zusammensetzung und Berufung der Prüfungsausschüsse
 
-- **(1)** Die Zusammensetzung und Berufung der Prüfungsausschüsse richtet sich nach § 56 Abs. 1, § 40 [BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect).
+- **(1)** Die Zusammensetzung und Berufung der Prüfungsausschüsse richtet sich nach § 56 Abs. 1, § 40 [BBiG](../../laws/germany/bbig_2005.md).
 - **(2)** Die Prüfungsausschüsse bestehen aus jeweils drei Mitgliedern. Der Prüfungsausschuss für gemeinsame Aufgaben besteht aus neun Mitgliedern.
 - **(3)** Die Mitglieder und stellvertretenden Mitglieder jedes Prüfungsausschusses können von der zuständigen Stelle auch in einem anderen Prüfungsausschuss eingesetzt werden, wenn die bestellten Mitglieder verhindert sind. Dies gilt nicht für den Prüfungsausschuss für gemeinsame Aufgaben.
-- **(4)** Die Tätigkeit im Prüfungsausschuss ist ehrenamtlich. Für bare Auslagen und für Zeitversäumnis ist, soweit eine Entschädigung nicht von anderer Seite gewährt wird, eine angemessene Entschädigung zu zahlen, deren Höhe von der zuständigen Stelle mit Zustimmung des Staatsministeriums des Innern festgesetzt wird (§ 56 Abs. 1, § 40 Abs. 4 [BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect)).
+- **(4)** Die Tätigkeit im Prüfungsausschuss ist ehrenamtlich. Für bare Auslagen und für Zeitversäumnis ist, soweit eine Entschädigung nicht von anderer Seite gewährt wird, eine angemessene Entschädigung zu zahlen, deren Höhe von der zuständigen Stelle mit Zustimmung des Staatsministeriums des Innern festgesetzt wird (§ 56 Abs. 1, § 40 Abs. 4 [BBiG](../../laws/germany/bbig_2005.md)).
 
 ### § 4  Vorsitz, Beschlussfähigkeit, Abstimmung
 
-- **(1)** Die Prüfungsausschüsse wählen aus ihrer Mitte jeweils ein Mitglied, das den Vorsitz führt und ein weiteres Mitglied, das den Vorsitz stellvertretend übernimmt. Der Vorsitzende und das ihn stellvertretende Mitglied sollen nicht derselben Mitgliedergruppe angehören (§ 56 Abs. 1, § 41 Abs. 1 [BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect)).
-- **(2)** Die Prüfungsausschüsse sind beschlussfähig, wenn zwei Drittel der Mitglieder, mindestens drei, mitwirken. Sie beschließen mit der Mehrheit der abgegebenen Stimmen. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag (§ 56 Abs. 1, § 41 Abs. 2 [BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect)). Bei der Bewertung von Prüfungsleistungen ist eine Stimmenthaltung unzulässig.
+- **(1)** Die Prüfungsausschüsse wählen aus ihrer Mitte jeweils ein Mitglied, das den Vorsitz führt und ein weiteres Mitglied, das den Vorsitz stellvertretend übernimmt. Der Vorsitzende und das ihn stellvertretende Mitglied sollen nicht derselben Mitgliedergruppe angehören (§ 56 Abs. 1, § 41 Abs. 1 [BBiG](../../laws/germany/bbig_2005.md)).
+- **(2)** Die Prüfungsausschüsse sind beschlussfähig, wenn zwei Drittel der Mitglieder, mindestens drei, mitwirken. Sie beschließen mit der Mehrheit der abgegebenen Stimmen. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag (§ 56 Abs. 1, § 41 Abs. 2 [BBiG](../../laws/germany/bbig_2005.md)). Bei der Bewertung von Prüfungsleistungen ist eine Stimmenthaltung unzulässig.
 - **(3)** Der Vorsitzende des jeweiligen Prüfungsausschusses bestimmt einen Schriftführer.
-- **(4)** Ausgeschlossene und befangene Prüfungsausschussmitglieder dürfen nicht an der Beschlussfassung mitwirken. Die §§ 20 und 21 des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect) (  [VwVfG](https://www.revosax.sachsen.de/federal_laws/429/redirect)) gelten entsprechend.
+- **(4)** Ausgeschlossene und befangene Prüfungsausschussmitglieder dürfen nicht an der Beschlussfassung mitwirken. Die §§ 20 und 21 des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md) (  [VwVfG](../../laws/germany/vwvfg.md)) gelten entsprechend.
 - **(5)** In dringlichen Angelegenheiten können Beschlüsse auch im schriftlichen Verfahren gefasst werden. Absatz 2 gilt entsprechend.
 - **(6)** Ist ein schriftliches Verfahren nicht durchführbar, ist der Vorsitzende des Prüfungsausschusses für gemeinsame Aufgaben befugt, an dessen Stelle unaufschiebbare Entscheidungen zu treffen; hiervon hat er den Prüfungsausschuss in der nächsten Sitzung zu unterrichten.
 
@@ -142,7 +142,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(3)** Abweichend von Absatz 1 Nummer 2 werden andere Arbeitnehmer mit beruflichem Bildungsabschluss zur Fortbildungsprüfung zugelassen, wenn sie einen von der zuständigen Stelle vorgegebenen Eignungstest vor Beginn des nach Absatz 1 Nummer 3 genannten Fortbildungslehrganges erfolgreich abgeschlossen haben und zum Zeitpunkt der Prüfung eine mindestens sechsjährige berufspraktische Tätigkeit nach Absatz 1 Nummer 4 nachweisen können. In begründeten Ausnahmefällen kann der Nachweis über den erfolgreichen Abschluss des Eignungstests innerhalb des ersten Jahres des Fortbildungslehrganges erbracht werden. Nachweise über den erfolgreichen Abschluss von Eignungstests, die zu einem späteren Zeitpunkt durchgeführt wurden, werden nicht anerkannt.
 - **(4)** Soweit der Fortbildungslehrgang vor dem 1. Januar 2016 begonnen oder abgeschlossen wurde, sind andere Arbeitnehmer innerhalb von zwei Jahren nach Abschluss des Fortbildungslehrgangs auch ohne Nachweis über den erfolgreichen Abschluss des Eignungstests bei Vorliegen der weiteren Voraussetzungen zur Fortbildungsprüfung zuzulassen.
 - **(5)** Die berufspraktische Tätigkeit ist nachzuweisen, in der Regel durch die Tätigkeitsbeschreibung. Der Nachweis muss einen hinreichenden Aufschluss darüber zulassen, dass eine Tätigkeit ausgeübt wurde, die überwiegend dem Berufsbild eines Verwaltungsfachangestellten entspricht. Die zuständige Stelle kann die Verwendung besonderer Formulare verlangen.
-- **(6)** Behinderte Menschen sind zur Fortbildungsprüfung auch zuzulassen, wenn der Fortbildungslehrgang nicht oder die erforderliche Berufspraxis nicht in vollem Umfang absolviert worden sind, soweit Art und Schwere der Behinderung dies erfordern (§§ 67 und 65 Absatz 2 Satz 2 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect)). Der Nachweis ist rechtzeitig unter Vorlage einer ärztlichen Bescheinigung zu erbringen. Die zuständige Stelle kann ein amtsärztliches Gutachten verlangen.
+- **(6)** Behinderte Menschen sind zur Fortbildungsprüfung auch zuzulassen, wenn der Fortbildungslehrgang nicht oder die erforderliche Berufspraxis nicht in vollem Umfang absolviert worden sind, soweit Art und Schwere der Behinderung dies erfordern (§§ 67 und 65 Absatz 2 Satz 2 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md)). Der Nachweis ist rechtzeitig unter Vorlage einer ärztlichen Bescheinigung zu erbringen. Die zuständige Stelle kann ein amtsärztliches Gutachten verlangen.
 - **(7)** Von dem Erfordernis der Teilnahme am Fortbildungslehrgang kann abgesehen werden, wenn der Prüfungsbewerber durch Vorlage von Urkunden oder auf andere Weise glaubhaft macht, dass er die berufliche Handlungsfähigkeit erworben hat, die die Zulassung zur Fortbildungsprüfung rechtfertigen.
 
 ### § 9  Anmeldung zur Fortbildungsprüfung
@@ -151,7 +151,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 10  Entscheidung über die Zulassung zur Fortbildungsprüfung
 
-- **(1)** Über die Zulassung zur Fortbildungsprüfung entscheidet die zuständige Stelle. Hält sie die Zulassungsvoraussetzungen nicht für gegeben, entscheidet der Prüfungsausschuss für gemeinsame Aufgaben (§ 56 Abs. 1, § 46 Abs. 1 [BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect)).
+- **(1)** Über die Zulassung zur Fortbildungsprüfung entscheidet die zuständige Stelle. Hält sie die Zulassungsvoraussetzungen nicht für gegeben, entscheidet der Prüfungsausschuss für gemeinsame Aufgaben (§ 56 Abs. 1, § 46 Abs. 1 [BBiG](../../laws/germany/bbig_2005.md)).
 - **(2)** Die Entscheidung über die Zulassung ist dem Prüfungsbewerber spätestens 14 Tage vor Prüfungsbeginn schriftlich mitzuteilen. Mit der Zulassung sollen die Prüfungstermine und der Prüfungsort sowie die zugelassenen Arbeits- und Hilfsmittel mitgeteilt werden.
 - **(3)** Die Entscheidung über die Nichtzulassung ist dem Prüfungsbewerber schriftlich mitzuteilen.
 
@@ -206,7 +206,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 15  Prüfungsvergünstigungen
 
-- **(1)** Die zuständige Stelle soll behinderten Prüfungsteilnehmern (§ 2 Abs. 1 Satz 1 des [Neunten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect)) auf schriftlichen Antrag entsprechend der Art und Schwere der nachgewiesenen Behinderung eine angemessene Prüfungsvergünstigung gewähren. Dies gilt insbesondere für die Dauer von Prüfungszeiten, die Zulassung von Arbeits- und Hilfsmitteln und die Inanspruchnahme von Hilfeleistungen Dritter wie Gebärdensprachendolmetscher für hörbehinderte Menschen. Die fachlichen Anforderungen dürfen jedoch nicht geringer bemessen werden.
+- **(1)** Die zuständige Stelle soll behinderten Prüfungsteilnehmern (§ 2 Abs. 1 Satz 1 des [Neunten Buches Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md)) auf schriftlichen Antrag entsprechend der Art und Schwere der nachgewiesenen Behinderung eine angemessene Prüfungsvergünstigung gewähren. Dies gilt insbesondere für die Dauer von Prüfungszeiten, die Zulassung von Arbeits- und Hilfsmitteln und die Inanspruchnahme von Hilfeleistungen Dritter wie Gebärdensprachendolmetscher für hörbehinderte Menschen. Die fachlichen Anforderungen dürfen jedoch nicht geringer bemessen werden.
 - **(2)** Absatz 1 gilt auch für Prüfungsteilnehmer, die wegen einer ärztlich festgestellten vorübergehenden körperlichen Behinderung bei der Fertigung der Prüfungsarbeit erheblich beeinträchtigt sind.
 - **(3)** Der Antrag ist zusammen mit der Anmeldung zur Fortbildungsprüfung zu stellen. Liegen die Voraussetzungen für die Gewährung von Prüfungsvergünstigungen erst zu einem späteren Zeitpunkt vor, ist der Antrag unverzüglich zu stellen. Die Prüfungsrelevanz der Behinderung ist durch eine ärztliche Bescheinigung nachzuweisen, die auch eine Empfehlung über die als notwendig erachtete Prüfungsvergünstigung enthält. Die zuständige Stelle kann ein amtsärztliches Gutachten und die Verwendung besonderer Formulare fordern.
 
@@ -281,9 +281,9 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 24  Prüfungszeugnis
 
-- **(1)** Über die bestandene Fortbildungsprüfung erhält der Prüfungsteilnehmer von der zuständigen Stelle unverzüglich nach dem Beschluss des Gesamtergebnisses ein Zeugnis (§§ 56 Abs. 1, 37 Abs. 2 Satz 1 [BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect)).
+- **(1)** Über die bestandene Fortbildungsprüfung erhält der Prüfungsteilnehmer von der zuständigen Stelle unverzüglich nach dem Beschluss des Gesamtergebnisses ein Zeugnis (§§ 56 Abs. 1, 37 Abs. 2 Satz 1 [BBiG](../../laws/germany/bbig_2005.md)).
 - **(2)** Das Prüfungszeugnis enthält mindestens
-  - **1.** die Bezeichnung „Prüfungszeugnis nach § 56 Abs. 1 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect)“,
+  - **1.** die Bezeichnung „Prüfungszeugnis nach § 56 Abs. 1 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md)“,
   - **2.** die Personalien des Prüfungsteilnehmers,
   - **3.** die Bezeichnung der Fortbildungsprüfung,
   - **4.** das Gesamtergebnis der Fortbildungsprüfung nach Note und Punktzahl,
@@ -300,7 +300,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 26  Wiederholung der Fortbildungsprüfung
 
-- **(1)** Die Fortbildungsprüfung kann im Falle des Nichtbestehens zweimal wiederholt werden (§ 56 Abs. 1, § 37 Abs. 1 Satz 2 [BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect)), frühestens jedoch zum jeweils nächsten Prüfungstermin. Die Prüfung ist vollständig zu wiederholen.
+- **(1)** Die Fortbildungsprüfung kann im Falle des Nichtbestehens zweimal wiederholt werden (§ 56 Abs. 1, § 37 Abs. 1 Satz 2 [BBiG](../../laws/germany/bbig_2005.md)), frühestens jedoch zum jeweils nächsten Prüfungstermin. Die Prüfung ist vollständig zu wiederholen.
 - **(2)** In der Wiederholungsprüfung ist der Prüfungsteilnehmer auf Antrag von einzelnen Prüfungsleistungen zu befreien, wenn sie mindestens mit der Note „ausreichend“ (50,00 Punkte) bewertet worden sind und die Wiederholungsprüfung spätestens im übernächsten Prüfungstermin abgeschlossen wird.
 
 ## Abschnitt 6 Übergangs- und Schlussbestimmungen

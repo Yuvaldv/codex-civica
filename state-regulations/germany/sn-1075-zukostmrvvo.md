@@ -18,11 +18,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Vom 7. Oktober 2005
 
-- Aufgrund von § 138 Abs. 2 Satz 3 Halbsatz 2 des Gesetzes über den Vollzug der Freiheitsstrafe und der freiheitsentziehenden Maßregeln der Besserung und Sicherung ( [Strafvollzugsgesetz](https://www.revosax.sachsen.de/federal_laws/380/redirect) –  [StVollzG](https://www.revosax.sachsen.de/federal_laws/380/redirect)) vom 16. März 1976 (BGBl. I S. 581, 2088, 1977 I S. 436), das zuletzt durch Gesetz vom 23. März 2005 (BGBl. I S. 930) geändert worden ist, wird verordnet:
+- Aufgrund von § 138 Abs. 2 Satz 3 Halbsatz 2 des Gesetzes über den Vollzug der Freiheitsstrafe und der freiheitsentziehenden Maßregeln der Besserung und Sicherung ( [Strafvollzugsgesetz](../../laws/germany/stvollzg.md) –  [StVollzG](../../laws/germany/stvollzg.md)) vom 16. März 1976 (BGBl. I S. 581, 2088, 1977 I S. 436), das zuletzt durch Gesetz vom 23. März 2005 (BGBl. I S. 930) geändert worden ist, wird verordnet:
 
 ### § 1  Zuständigkeit
 
-- Zuständige Behörden für die Erhebung der Kosten der Unterbringung im Maßregelvollzug im Sinne von § 138 Abs. 2 Satz 3 Halbsatz 1 [StVollzG](https://www.revosax.sachsen.de/federal_laws/380/redirect) sind die psychiatrischen Krankenhäuser oder die Entziehungsanstalten, in denen die Unterbringung erfolgt.
+- Zuständige Behörden für die Erhebung der Kosten der Unterbringung im Maßregelvollzug im Sinne von § 138 Abs. 2 Satz 3 Halbsatz 1 [StVollzG](../../laws/germany/stvollzg.md) sind die psychiatrischen Krankenhäuser oder die Entziehungsanstalten, in denen die Unterbringung erfolgt.
 
 ### § 2  In-Kraft-Treten
 

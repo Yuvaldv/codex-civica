@@ -58,7 +58,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## III. Zuständigkeiten, Zusammenarbeit
 
-- **1.** Für die Dokumentation der Geschäftsvorfälle nach Ziffer VI Nr. 22 der Verwaltungsvorschrift der Sächsischen Staatsregierung zur Regelung des Dienstbetriebes für die Behörden des Freistaates Sachsen ([VwV Dienstordnung](https://www.revosax.sachsen.de/Text.link?stid=14014&jabs=romVI)) vom 6. September 2010 (SächsABl. S. 1316, 1532), die durch Verwaltungsvorschrift vom 1. März 2012 (SächsABl. S. 287) geändert worden ist, enthalten in der Verwaltungsvorschrift vom 19. Dezember 2011 (SächsABl. SDr. S. S 1642), sind die Bearbeiter verantwortlich.
+- **1.** Für die Dokumentation der Geschäftsvorfälle nach Ziffer VI Nr. 22 der Verwaltungsvorschrift der Sächsischen Staatsregierung zur Regelung des Dienstbetriebes für die Behörden des Freistaates Sachsen ([VwV Dienstordnung](../../state-laws/germany/sn-14014-aend-heilbzug-und-saechsgfbwbg.md)) vom 6. September 2010 (SächsABl. S. 1316, 1532), die durch Verwaltungsvorschrift vom 1. März 2012 (SächsABl. S. 287) geändert worden ist, enthalten in der Verwaltungsvorschrift vom 19. Dezember 2011 (SächsABl. SDr. S. S 1642), sind die Bearbeiter verantwortlich.
 
 - **2.** Die Aktenführung obliegt grundsätzlich einer mit der Aktenführung beauftragten Stelle (Registratur). Die Aufgaben Registrieren, Ordnen und Bereitstellen von Unterlagen können auf die Bearbeiter übertragen werden. Die Entscheidung hierüber trifft die Dienststelle.
 

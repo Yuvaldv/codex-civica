@@ -495,7 +495,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(1)** Der Verfassungsgerichtshof entscheidet
   - **1.** über die Auslegung dieser Verfassung aus Anlaß von Streitigkeiten über den Umfang der Rechte und Pflichten eines obersten Staatsorganes oder anderer Beteiligter, die durch die Verfassung oder in der Geschäftsordnung des Landtages oder der Staatsregierung mit eigener Zuständigkeit ausgestattet sind, auf Antrag des obersten Staatsorganes oder anderer Beteiligter,
   - **2.** bei Zweifeln oder Meinungsverschiedenheiten über die Vereinbarkeit von Landesrecht mit dieser Verfassung auf Antrag eines Viertels der Mitglieder des Landtages oder auf Antrag der Staatsregierung,
-  - **3.** über die Vereinbarkeit eines Landesgesetzes mit dieser Verfassung, nachdem ein Gericht das Verfahren gemäß Artikel 100 Absatz 1 des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) ausgesetzt hat,
+  - **3.** über die Vereinbarkeit eines Landesgesetzes mit dieser Verfassung, nachdem ein Gericht das Verfahren gemäß Artikel 100 Absatz 1 des [Grundgesetzes](../../laws/germany/gg.md) ausgesetzt hat,
   - **4.** über Verfassungsbeschwerden, die von jeder Person erhoben werden können, die sich durch die öffentliche Gewalt in einem ihrer in dieser Verfassung niedergelegten Grundrechte (Artikel 4, 14 bis 38, 41, 78, 91, 102, 105 und 107) verletzt fühlt,
   - **5.** in den weiteren in dieser Verfassung ihm zugewiesenen Angelegenheiten,
   - **6.** in den ihm durch Gesetz zugewiesenen Angelegenheiten.
@@ -711,7 +711,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 115  \[Begriff des Bürgers\]
 
-- Bürger im Sinne dieser Verfassung sind die Deutschen nach Artikel 116 Absatz 1 des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect).
+- Bürger im Sinne dieser Verfassung sind die Deutschen nach Artikel 116 Absatz 1 des [Grundgesetzes](../../laws/germany/gg.md).
 
 ### Artikel 116  \[Wiedergutmachung\]
 
@@ -732,7 +732,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 119  \[Einstellung und Weiterbeschäftigung im Öffentlichen Dienst\]
 
-- <sup>1</sup>Für die Einstellung in den öffentlichen Dienst und die Weiterbeschäftigung im öffentlichen Dienst gelten die Bestimmungen des Vertrages über die Herstellung der Einheit Deutschlands ([Einigungsvertrag](https://www.revosax.sachsen.de/federal_laws/146/redirect)). <sup>2</sup>Die Eignung für den öffentlichen Dienst fehlt jeder Person, die
+- <sup>1</sup>Für die Einstellung in den öffentlichen Dienst und die Weiterbeschäftigung im öffentlichen Dienst gelten die Bestimmungen des Vertrages über die Herstellung der Einheit Deutschlands ([Einigungsvertrag](http://www.gesetze-im-internet.de/einigvtr/)). <sup>2</sup>Die Eignung für den öffentlichen Dienst fehlt jeder Person, die
   - **1.** gegen die Grundsätze der Menschlichkeit oder Rechtsstaatlichkeit verstoßen hat, insbesondere die im Internationalen Pakt über bürgerliche und politische Rechte vom 19. Dezember 1966 gewährleisteten Menschenrechte oder die in der Allgemeinen Erklärung der Menschenrechte vom 10. Dezember 1948 enthaltenen Grundrechte verletzt hat oder
   - **2.** für das frühere Ministerium für Staatssicherheit/Amt für nationale Sicherheit der DDR tätig war,
 - und deren Beschäftigung im öffentlichen Dienst deshalb untragbar erscheint.

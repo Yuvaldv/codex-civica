@@ -23,7 +23,7 @@ generated_by: "pipeline/germany/saxony.py"
 - In Anerkennung des Willens des sorbischen Volkes, das seit eineinhalb Jahrtausenden in der Ober- und Niederlausitz ansässig ist und seine sorbische Sprache und Kultur über Jahrhunderte hinweg bewahren konnte, seine Identität auch in Zukunft zu erhalten,
   - **1.** eingedenk dessen, daß das Bekenntnis zum sorbischen Volkstum und zur sorbischen Kultur frei ist und die Angehörigen des sorbischen Volkes und ihrer Organisationen die Freiheit zur Bewahrung und zur Pflege der sorbischen Sprache im öffentlichen Leben haben,
   - **2.** ausgehend von der Verfassung des Landes Brandenburg und der Verfassung des Freistaates Sachsen, in welchen die Rechte der Sorben verankert sind,
-  - **3.** unter Berufung auf die Protokollnotiz Nr. 14 zu Artikel 35 des Vertrages zwischen der Deutschen Demokratischen Republik und der Bundesrepublik Deutschland über die Herstellung der Einheit Deutschlands – [Einigungsvertrag](https://www.revosax.sachsen.de/federal_laws/146/redirect) – vom 31. August 1990,
+  - **3.** unter Berufung auf die Protokollnotiz Nr. 14 zu Artikel 35 des Vertrages zwischen der Deutschen Demokratischen Republik und der Bundesrepublik Deutschland über die Herstellung der Einheit Deutschlands – [Einigungsvertrag](http://www.gesetze-im-internet.de/einigvtr/) – vom 31. August 1990,
 
 - schließen das Land Brandenburg und der Freistaat Sachsen folgenden Staatsvertrag:
 
@@ -43,7 +43,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **5.** die Förderung von Projekten und Vorhaben, die der Völkerverständigung und Zusammenarbeit mit anderen Volksgruppen und nationalen Minderheiten in Europa sowie die Pflege der historisch gewachsenen Verbindungen der Sorben zu den slawischen Nachbarn im Sinne des Brückenschlagens zwischen Deutschland und Mittel- und Osteuropa dienen;
   - **6.** die Mitwirkung bei der Gestaltung staatlicher und anderer Programme, die den Stiftungszweck berühren.
 - **(3)** Die Stiftung kann Träger von Einrichtungen sein, die Aufgaben gemäß Absatz 2 wahrnehmen.
-- **(4)** Die Stiftung verfolgt ausschließlich und unmittelbar gemeinnützige Zwecke im Sinne des Abschnitts „steuerbegünstigte Zwecke“ der [Abgabenordnung](https://www.revosax.sachsen.de/federal_laws/53/redirect).
+- **(4)** Die Stiftung verfolgt ausschließlich und unmittelbar gemeinnützige Zwecke im Sinne des Abschnitts „steuerbegünstigte Zwecke“ der [Abgabenordnung](../../laws/germany/ao_1977.md).
 
 ### Artikel 3  Vermögen und Finanzierung
 
@@ -182,7 +182,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 3
 
-- <sup>1</sup>Für die Haushalts- und Wirtschaftsführung der Stiftung gelten die haushaltsrechlichen Vorschriften des Freistaates Sachsen; sie wird vom Sächsischen Rechnungshof geprüft. <sup>2</sup>Die gemäß § 91 [Bundeshaushaltsordnung](https://www.revosax.sachsen.de/federal_laws/474/redirect) bestehenden Prüfungsrechte des Bundesrechnungshofes bleiben unberührt.
+- <sup>1</sup>Für die Haushalts- und Wirtschaftsführung der Stiftung gelten die haushaltsrechlichen Vorschriften des Freistaates Sachsen; sie wird vom Sächsischen Rechnungshof geprüft. <sup>2</sup>Die gemäß § 91 [Bundeshaushaltsordnung](../../laws/germany/bho.md) bestehenden Prüfungsrechte des Bundesrechnungshofes bleiben unberührt.
 
 ### Artikel 4
 

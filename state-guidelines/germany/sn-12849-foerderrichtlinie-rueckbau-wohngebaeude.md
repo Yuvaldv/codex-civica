@@ -86,7 +86,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **2.** Für die Antragstellung sind die im Internet auf der Website der SAB unter www.sab.sachsen.de auf den Seiten dieses Förderprogramms eingestellten Formulare zu verwenden. Folgende Unterlagen sind dem Antrag beizufügen:
   - **a)** Ein Lageplan mit Kennzeichnung des Rückbauobjektes und bestehender Fördergebiete der städtebaulichen Erneuerung und
-  - **b)** eine Wohnflächenberechnung nach der [Wohnflächenverordnung](https://www.revosax.sachsen.de/federal_laws/1043/redirect) vom 25. November 2003 (BGBl. I S. 2346), in der jeweils geltenden Fassung.
+  - **b)** eine Wohnflächenberechnung nach der [Wohnflächenverordnung](../../regulations/germany/woflv.md) vom 25. November 2003 (BGBl. I S. 2346), in der jeweils geltenden Fassung.
     - Die SAB ist berechtigt, bei Bedarf weitere Unterlagen anzufordern.
 
 - **3.** Für die Bewilligung, Auszahlung und Abrechnung der Zuwendung sowie für den Nachweis der Verwendung und die gegebenenfalls erforderliche Aufhebung des Zuwendungsbescheides und die Rückforderung der gewährten Zuwendung gilt die [Verwaltungsvorschrift zu § 44 der Sächsischen Haushaltsordnung](https://www.revosax.sachsen.de/vorschrift/1548#p44), soweit nicht in dieser Förderrichtlinie Abweichungen zugelassen worden sind.

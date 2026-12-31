@@ -82,14 +82,14 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## Satzung des Versorgungswerks der Mitglieder des Sächsischen Landtages
 
-- Auf der Grundlage von § 19 a Absatz 1 Satz 5 des Gesetzes über die Rechtsverhältnisse der Mitglieder des Sächsischen Landtages ([Abgeordnetengesetz](https://www.revosax.sachsen.de/federal_laws/756/redirect) – [SächsAbgG](https://www.revosax.sachsen.de/Text.link?stid=11029)) wird nachstehende Satzung erlassen.
+- Auf der Grundlage von § 19 a Absatz 1 Satz 5 des Gesetzes über die Rechtsverhältnisse der Mitglieder des Sächsischen Landtages ([Abgeordnetengesetz](../../laws/germany/abgg.md) – [SächsAbgG](https://www.revosax.sachsen.de/Text.link?stid=11029)) wird nachstehende Satzung erlassen.
 
 ## Abschnitt I Organisation
 
 ### § 1  Name, Rechtsform, Sitz, Aufgabe
 
 - **(1)** Das Versorgungswerk der Mitglieder des Sächsischen Landtages ist eine Körperschaft des öffentlichen Rechts mit Sitz in Dresden. Der Name des Versorgungswerkes lautet „Versorgungswerk der Mitglieder des Sächsischen Landtages“.
-- **(2)** Das Versorgungswerk hat die Aufgabe, seinen Mitgliedern und deren Hinterbliebenen Versorgung nach Maßgabe des Gesetzes über die Rechtsverhältnisse der Mitglieder des Sächsischen Landtages – [Abgeordnetengesetz](https://www.revosax.sachsen.de/federal_laws/756/redirect) ( [SächsAbgG](https://www.revosax.sachsen.de/Text.link?stid=11029)) – Neufassung in der Bekanntmachung vom 4. Juli 2000 (GVBl. S. 326), zuletzt geändert durch Artikel 1 des Zwölften Gesetzes zur Änderung des [Abgeordnetengesetzes](https://www.revosax.sachsen.de/federal_laws/756/redirect) vom 25. Januar 2008 (GVBl. S. 2), rechtsbereinigt mit Stand vom 1. April 2009 – in der jeweils geltenden Fassung und dieser Satzung zu gewähren.
+- **(2)** Das Versorgungswerk hat die Aufgabe, seinen Mitgliedern und deren Hinterbliebenen Versorgung nach Maßgabe des Gesetzes über die Rechtsverhältnisse der Mitglieder des Sächsischen Landtages – [Abgeordnetengesetz](../../laws/germany/abgg.md) ( [SächsAbgG](https://www.revosax.sachsen.de/Text.link?stid=11029)) – Neufassung in der Bekanntmachung vom 4. Juli 2000 (GVBl. S. 326), zuletzt geändert durch Artikel 1 des Zwölften Gesetzes zur Änderung des [Abgeordnetengesetzes](../../laws/germany/abgg.md) vom 25. Januar 2008 (GVBl. S. 2), rechtsbereinigt mit Stand vom 1. April 2009 – in der jeweils geltenden Fassung und dieser Satzung zu gewähren.
 
 ### § 2  Organe
 
@@ -187,10 +187,10 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 14  Beiträge
 
-- **(1)** Der monatliche Pflichtbeitrag zum Versorgungswerk entspricht für jedes Mitglied des Landtages dem Höchstbeitrag in der gesetzlichen allgemeinen Rentenversicherung, der sich nach §§ 157 bis 160 des [Sechsten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/353/redirect) ([SGB VI](https://www.revosax.sachsen.de/federal_laws/353/redirect)) – Gesetzliche Rentenversicherung – (Artikel 1 des Gesetzes vom 18. Dezember 1989, BGBl. I S. 2261, 1990 I S. 1337), das zuletzt durch Artikel 4 des Gesetzes vom 15. Juli 2009 (BGBl. I S. 1939) geändert worden ist, in der jeweils geltenden Fassung, aus der im Freistaat Sachsen geltenden Beitragsbemessungsgrenze in der gesetzlichen allgemeinen Rentenversicherung multipliziert mit dem jeweils geltenden Beitragssatz in der gesetzlichen allgemeinen Rentenversicherung errechnet.
-- **(2)** Für Mitglieder nach § 13 Absatz 2 Satz 1, bei denen die Summe von Arbeitseinkommen und Arbeitsentgelt im Sinne von §§ 14, 15 [Viertes Buch Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/347/redirect) ([SGB IV](https://www.revosax.sachsen.de/federal_laws/347/redirect)) die Beitragsbemessungsgrenze der allgemeinen Rentenversicherung nicht erreicht, tritt auf Antrag für die Bestimmung des persönlichen Pflichtbeitrages an die Stelle der Beitragsbemessungsgrenze nach §§ 159, 160 [SGB VI](https://www.revosax.sachsen.de/federal_laws/353/redirect) die Summe des jeweils nachgewiesenen Arbeitseinkommens und Arbeitsentgelts. Der Nachweis wird erbracht
-  - **1.** durch Vorlage des Einkommensteuerbescheides oder, solange dieser noch nicht vorliegt, durch Vorlage einer Bescheinigung eines Angehörigen der steuerberatenden Berufe oder durch sonstige geeignete Belege jeweils für das vorletzte Kalenderjahr; maßgebend sind die gesamten Jahreseinnahmen aus selbständiger Tätigkeit im Sinne des [Einkommensteuergesetzes](https://www.revosax.sachsen.de/federal_laws/157/redirect) nach Abzug der Betriebsausgaben desselben Jahres und vor Abzug von Sonderausgaben, außergewöhnlichen Belastungen und Steuerfreibeträgen;
-  - **2.** bei Einnahmen aus nichtselbständiger Tätigkeit im Sinne des [Einkommensteuergesetzes](https://www.revosax.sachsen.de/federal_laws/157/redirect) durch Vorlage einer Entgeltbescheinigung der das Entgelt anweisenden oder auszahlenden Stelle für das Kalenderjahr. Die nach Satz 1 maßgeblichen Einnahmen sind gleichmäßig auf die Kalendermonate, in denen sie erzielt wurden, aufzuteilen.
+- **(1)** Der monatliche Pflichtbeitrag zum Versorgungswerk entspricht für jedes Mitglied des Landtages dem Höchstbeitrag in der gesetzlichen allgemeinen Rentenversicherung, der sich nach §§ 157 bis 160 des [Sechsten Buches Sozialgesetzbuch](../../laws/germany/sgb_6.md) ([SGB VI](../../laws/germany/sgb_6.md)) – Gesetzliche Rentenversicherung – (Artikel 1 des Gesetzes vom 18. Dezember 1989, BGBl. I S. 2261, 1990 I S. 1337), das zuletzt durch Artikel 4 des Gesetzes vom 15. Juli 2009 (BGBl. I S. 1939) geändert worden ist, in der jeweils geltenden Fassung, aus der im Freistaat Sachsen geltenden Beitragsbemessungsgrenze in der gesetzlichen allgemeinen Rentenversicherung multipliziert mit dem jeweils geltenden Beitragssatz in der gesetzlichen allgemeinen Rentenversicherung errechnet.
+- **(2)** Für Mitglieder nach § 13 Absatz 2 Satz 1, bei denen die Summe von Arbeitseinkommen und Arbeitsentgelt im Sinne von §§ 14, 15 [Viertes Buch Sozialgesetzbuch](../../laws/germany/sgb_4.md) ([SGB IV](../../laws/germany/sgb_4.md)) die Beitragsbemessungsgrenze der allgemeinen Rentenversicherung nicht erreicht, tritt auf Antrag für die Bestimmung des persönlichen Pflichtbeitrages an die Stelle der Beitragsbemessungsgrenze nach §§ 159, 160 [SGB VI](../../laws/germany/sgb_6.md) die Summe des jeweils nachgewiesenen Arbeitseinkommens und Arbeitsentgelts. Der Nachweis wird erbracht
+  - **1.** durch Vorlage des Einkommensteuerbescheides oder, solange dieser noch nicht vorliegt, durch Vorlage einer Bescheinigung eines Angehörigen der steuerberatenden Berufe oder durch sonstige geeignete Belege jeweils für das vorletzte Kalenderjahr; maßgebend sind die gesamten Jahreseinnahmen aus selbständiger Tätigkeit im Sinne des [Einkommensteuergesetzes](../../laws/germany/estg.md) nach Abzug der Betriebsausgaben desselben Jahres und vor Abzug von Sonderausgaben, außergewöhnlichen Belastungen und Steuerfreibeträgen;
+  - **2.** bei Einnahmen aus nichtselbständiger Tätigkeit im Sinne des [Einkommensteuergesetzes](../../laws/germany/estg.md) durch Vorlage einer Entgeltbescheinigung der das Entgelt anweisenden oder auszahlenden Stelle für das Kalenderjahr. Die nach Satz 1 maßgeblichen Einnahmen sind gleichmäßig auf die Kalendermonate, in denen sie erzielt wurden, aufzuteilen.
 - **(3)** Das Einkommen kann geschätzt werden, wenn glaubhafte Einkommensangaben und Belege trotz Aufforderung unter Fristsetzung nicht vorgelegt werden. Die bestandskräftige Festsetzung des Beitrages auf Grund einer Einkommensschätzung kann geändert werden, wenn das Mitglied innerhalb einer Frist von drei Monaten nach Zustellung des Beitragsbescheides glaubhaft macht, dass die Schätzung dem tatsächlichen Einkommen nicht entsprach.
 - **(4)** Ein Antrag nach Absatz 2 kann, sofern ein bestandskräftiger Beitragsbescheid bereits vorliegt, nur für die Zukunft gestellt werden. Er bindet das Mitglied für das laufende Jahr.
 
@@ -212,7 +212,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(3)** Der Beitrag ist nur und erst entrichtet, wenn er einem Postgiro-, Bank- oder Sparkassenkonto des Versorgungswerkes gutgeschrieben ist. Vor Fälligkeit gezahlte Beträge gelten als erst bei Fälligkeit entrichtet.
 - **(4)** Beiträge können niedriger festgesetzt werden und einzelne Bemessungsgrundlagen, die die Beiträge erhöhen, können bei der Festsetzung der Beiträge unberücksichtigt bleiben, wenn andernfalls die Erhebung der Beiträge nach Lage des einzelnen Falles grob unbillig wäre.
 - **(5)** Beiträge können gestundet werden, wenn ihre Entrichtung bei Fälligkeit für das Mitglied eine besondere Härte darstellen würde. Die Stundung kann von der Entrichtung von Zinsen bis zur Höhe von 0,5 vom Hundert für jeden Monat abhängig gemacht werden.
-- **(6)** Auf rückständige Beiträge können Säumniszuschläge entsprechend § 24 [SGB IV](https://www.revosax.sachsen.de/federal_laws/347/redirect) erhoben werden.
+- **(6)** Auf rückständige Beiträge können Säumniszuschläge entsprechend § 24 [SGB IV](../../laws/germany/sgb_4.md) erhoben werden.
 - **(7)** Festgesetzte Beiträge, Zinsen, Säumniszuschläge und Kosten werden gegen das Mitglied und dessen Rechtsnachfolger nach dem Verwaltungsvollstreckungsgesetz für den Freistaat Sachsen ( [SächsVwVG](https://www.revosax.sachsen.de/Text.link?stid=2309)) vollstreckt.
 - **(8)** Die Beitragspflicht endet mit dem Kalendermonat,
   - **1.** in dem das Mitglied stirbt oder
@@ -328,7 +328,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **1.** Bei Wiederverheiratung bzw. Begründung einer neuen eingetragenen Lebenspartnerschaft vor Vollendung des 35. Lebensjahres das Sechzigfache ihrer zuletzt bezogenen Monatsrente.
   - **2.** Bei Wiederverheiratung bzw. Begründung einer neuen eingetragenen Lebenspartnerschaft bis zum vollendeten 45. Lebensjahr das Achtundvierzigfache ihrer zuletzt bezogenen Monatsrente.
   - **3.** Bei Wiederverheiratung bzw. Begründung einer neuen eingetragenen Lebenspartnerschaft nach Vollendung des 45. Lebensjahres das Sechsunddreißigfache ihrer zuletzt bezogenen Monatsrente.
-- Mit der Zahlung der Kapitalabfindung erlischt der Anspruch auf Hinterbliebenenrente. Der Antrag auf Kapitalabfindung kann nur innerhalb einer Ausschlussfrist von sechs Monaten nach Eheschließung bzw. Begründung einer neuen eingetragenen Lebenspartnerschaft gestellt werden und wirkt auf den Tag der Eheschließung bzw. Begründung einer neuen eingetragenen Lebenspartnerschaft zurück. Die seitdem gezahlte Rente ist auf die Abfindung anzurechnen. Renten, die einen Monatsbetrag in Höhe von ein vom Hundert der monatlichen Bezugsgröße nach § 18 [SGB IV](https://www.revosax.sachsen.de/federal_laws/347/redirect) nicht übersteigen, können durch das Versorgungswerk oder auf Antrag des Berechtigten nach versicherungsmathematischen Grundsätzen abgefunden werden und erlöschen mit der Zahlung der Abfindung.
+- Mit der Zahlung der Kapitalabfindung erlischt der Anspruch auf Hinterbliebenenrente. Der Antrag auf Kapitalabfindung kann nur innerhalb einer Ausschlussfrist von sechs Monaten nach Eheschließung bzw. Begründung einer neuen eingetragenen Lebenspartnerschaft gestellt werden und wirkt auf den Tag der Eheschließung bzw. Begründung einer neuen eingetragenen Lebenspartnerschaft zurück. Die seitdem gezahlte Rente ist auf die Abfindung anzurechnen. Renten, die einen Monatsbetrag in Höhe von ein vom Hundert der monatlichen Bezugsgröße nach § 18 [SGB IV](../../laws/germany/sgb_4.md) nicht übersteigen, können durch das Versorgungswerk oder auf Antrag des Berechtigten nach versicherungsmathematischen Grundsätzen abgefunden werden und erlöschen mit der Zahlung der Abfindung.
 
 ### § 28  Änderung der Leistungen
 
@@ -350,7 +350,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 31  Verjährung
 
-- Ansprüche auf Beiträge und auf Leistungen verjähren in vier Jahren. Die Verjährung beginnt mit dem Ablauf des Jahres, in dem der Anspruch fällig geworden ist. Für die Hemmung, die Unterbrechung und die Wirkungen der Verjährung gelten die Vorschriften des [Bürgerlichen Gesetzbuches](https://www.revosax.sachsen.de/federal_laws/94/redirect) entsprechend.
+- Ansprüche auf Beiträge und auf Leistungen verjähren in vier Jahren. Die Verjährung beginnt mit dem Ablauf des Jahres, in dem der Anspruch fällig geworden ist. Für die Hemmung, die Unterbrechung und die Wirkungen der Verjährung gelten die Vorschriften des [Bürgerlichen Gesetzbuches](../../laws/germany/bgb.md) entsprechend.
 
 ### § 32  Abtretung, Verpfändung
 
@@ -358,7 +358,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 33  Gesetzlicher Forderungsübergang
 
-- § 86 des [Versicherungsvertragsgesetzes](https://www.revosax.sachsen.de/federal_laws/427/redirect) gilt entsprechend.
+- § 86 des [Versicherungsvertragsgesetzes](../../laws/germany/vvg_2008.md) gilt entsprechend.
 
 ## Abschnitt V Verwaltung
 
@@ -374,7 +374,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 36  Verwendung der Mittel
 
 - **(1)** Die Mittel des Versorgungswerkes werden durch die Beiträge der Mitglieder, durch Erträge aus Kapitalanlagen und durch sonstige Erträge aufgebracht. Die Mittel dürfen nur zur Bestreitung der satzungsmäßigen Leistungen und der notwendigen Verwaltungskosten sowie zur Bildung der erforderlichen Rücklagen und Rückstellungen verwendet werden. Das Personal stellt die Landtagsverwaltung.
-- **(2)** Das Vermögen des Versorgungswerkes ist, soweit es nicht zur Deckung der laufenden Ausgaben bereitzuhalten ist, wie die Bestände des gebundenen Vermögens gemäß § 5 des Gesetzes über die Versicherungsaufsicht über die Versorgungswerke der Freien Berufe im Freistaat Sachsen (Sächsischen [Versicherungsaufsichtsgesetz](https://www.revosax.sachsen.de/federal_laws/415/redirect) – [SächsVAG](https://www.revosax.sachsen.de/Text.link?stid=11352)) und der Verordnung über die Anlage des gebundenen Vermögens von Versicherungsunternehmen ([Anlageverordnung](https://www.revosax.sachsen.de/federal_laws/52/redirect)) vom 20. Dezember 2001 (BGBl. I S. 3913), zuletzt geändert durch die Verordnung vom 21. Dezember 2007 (BGBl. I S. 3278), in der jeweils geltenden Fassung sowie den hierzu erlassenen Richtlinien der Aufsichtsbehörde und den von der Vertreterversammlung aufgestellten Grundsätzen anzulegen. Das Versorgungswerk hat über seine gesamten Vermögensanlagen, aufgegliedert in Neuanlagen und Bestände, in den von der Aufsichtsbehörde festgelegten Formen und Fristen zu berichten.
+- **(2)** Das Vermögen des Versorgungswerkes ist, soweit es nicht zur Deckung der laufenden Ausgaben bereitzuhalten ist, wie die Bestände des gebundenen Vermögens gemäß § 5 des Gesetzes über die Versicherungsaufsicht über die Versorgungswerke der Freien Berufe im Freistaat Sachsen (Sächsischen [Versicherungsaufsichtsgesetz](../../laws/germany/vag_2016.md) – [SächsVAG](https://www.revosax.sachsen.de/Text.link?stid=11352)) und der Verordnung über die Anlage des gebundenen Vermögens von Versicherungsunternehmen ([Anlageverordnung](../../regulations/germany/anlv_2016.md)) vom 20. Dezember 2001 (BGBl. I S. 3913), zuletzt geändert durch die Verordnung vom 21. Dezember 2007 (BGBl. I S. 3278), in der jeweils geltenden Fassung sowie den hierzu erlassenen Richtlinien der Aufsichtsbehörde und den von der Vertreterversammlung aufgestellten Grundsätzen anzulegen. Das Versorgungswerk hat über seine gesamten Vermögensanlagen, aufgegliedert in Neuanlagen und Bestände, in den von der Aufsichtsbehörde festgelegten Formen und Fristen zu berichten.
 
 ### § 37  Wirtschaftsplan, Rechnungslegung
 
@@ -390,7 +390,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 38  Rechtsweg
 
 - **(1)** Für Streitigkeiten zwischen dem Versorgungswerk und seinen Mitgliedern oder deren Hinterbliebenen und sonstigen Anspruchstellern ist der Verwaltungsrechtsweg gegeben.
-- **(2)** Den Widerspruchsbescheid im Vorverfahren nach den §§ 68 bis 73 der [Verwaltungsgerichtsordnung](https://www.revosax.sachsen.de/federal_laws/428/redirect) erlässt der Vorstand.
+- **(2)** Den Widerspruchsbescheid im Vorverfahren nach den §§ 68 bis 73 der [Verwaltungsgerichtsordnung](../../laws/germany/vwgo.md) erlässt der Vorstand.
 
 ### § 39  Gründungskosten
 

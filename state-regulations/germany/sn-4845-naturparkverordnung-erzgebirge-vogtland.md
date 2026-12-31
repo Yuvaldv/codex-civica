@@ -112,7 +112,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **4.** der Abbau, die Entnahme oder die Einbringung von Steinen, Kies, Sand, Lehm oder anderen Bodenbestandteilen oder die Veränderung der Bodengestalt auf andere Weise,
   - **5.** die Anlage oder Veränderung von öffentlichen Straßen im Sinne der §§ 2 und 3 des Straßengesetzes für den Freistaat Sachsen (Sächsisches Straßengesetz – [SächsStrG](https://www.revosax.sachsen.de/Text.link?stid=5056)) vom 21. Januar 1993 (SächsGVBl. S. 93), geändert durch Artikel 8 des Gesetzes vom 4. Juli 1994 (SächsGVBl. S. 1261), oder von anderen Verkehrswegen,
   - **6.** die Anlage oder Veränderung von Stätten für Sport, Freizeit und Spiel jeglicher Art, einschließlich Motorsportanlagen,
-  - **7.** die Anlage oder Veränderung von Flugplätzen oder von Geländen für das Starten oder Landen von Luftfahrzeugen sowie das Starten oder Landen mit Luftfahrzeugen im Sinne von § 1 Abs. 2 des [Luftverkehrsgesetzes](https://www.revosax.sachsen.de/federal_laws/280/redirect) ([LuftVG](https://www.revosax.sachsen.de/federal_laws/280/redirect)) in der Fassung der Bekanntmachung vom 14. Januar 1981 (BGBl. I S. 61), zuletzt geändert durch Artikel 2 des Gesetzes vom 19. Oktober 1994 (BGBl. I S. 2978),
+  - **7.** die Anlage oder Veränderung von Flugplätzen oder von Geländen für das Starten oder Landen von Luftfahrzeugen sowie das Starten oder Landen mit Luftfahrzeugen im Sinne von § 1 Abs. 2 des [Luftverkehrsgesetzes](../../laws/germany/luftvg.md) ([LuftVG](../../laws/germany/luftvg.md)) in der Fassung der Bekanntmachung vom 14. Januar 1981 (BGBl. I S. 61), zuletzt geändert durch Artikel 2 des Gesetzes vom 19. Oktober 1994 (BGBl. I S. 2978),
   - **8.** der Betrieb von Motorsport sowie von motorgetriebenen Schlitten,
   - **9.** das Aufstellen von Wohnwagen, Wohnmobilen oder Verkaufsständen sowie das Zelten außerhalb der dafür zugelassenen Plätze,
   - **10.** die Anlage, Beseitigung oder Änderung von fließenden oder stehenden Gewässern.
@@ -163,7 +163,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **4.** Steine, Kies, Sand, Lehm oder andere Bodenbestandteile abbaut, entnimmt oder einbringt oder die Bodengestalt auf andere Weise verändert (§ 9 Abs. 2 Nr. 4),
   - **5.** öffentliche Straßen im Sinne der §§ 2 und 3 [SächsStrG](https://www.revosax.sachsen.de/Text.link?stid=5056) oder andere Verkehrswege anlegt oder verändert (§ 9 Abs. 2 Nr. 5),
   - **6.** Stätten für Sport, Freizeit und Spiel jeglicher Art, einschließlich Motorsportanlagen anlegt oder verändert (§ 9 Abs. 2 Nr. 6),
-  - **7.** Flugplätze oder Gelände für das Starten oder Landen von Luftfahrzeugen anlegt oder verändert sowie mit Luftfahrzeugen im Sinne von § 1 Abs. 2 [Luftverkehrsgesetz](https://www.revosax.sachsen.de/federal_laws/280/redirect) startet oder landet (§ 9 Abs. 2 Nr. 7),
+  - **7.** Flugplätze oder Gelände für das Starten oder Landen von Luftfahrzeugen anlegt oder verändert sowie mit Luftfahrzeugen im Sinne von § 1 Abs. 2 [Luftverkehrsgesetz](../../laws/germany/luftvg.md) startet oder landet (§ 9 Abs. 2 Nr. 7),
   - **8.** Motorsport sowie motorgetriebene Schlitten betreibt (§ 9 Abs. 2 Nr. 8),
   - **9.** Wohnwagen, Wohnmobile oder Verkaufsstände aufstellt sowie außerhalb der dafür zugelassenen Plätze zeltet (§ 9 Abs. 2 Nr. 9),
   - **10.** fließende oder stehende Gewässer anlegt, beseitigt oder ändert (§ 9 Abs. 2 Nr. 10).

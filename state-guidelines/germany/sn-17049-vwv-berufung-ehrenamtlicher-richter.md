@@ -18,7 +18,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Vom 11. Oktober 2016
 
-- Zur Ausführung von § 22 Absatz 2 Nummer 3 und § 37 Absatz 2 des [Arbeitsgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/59/redirect) in der Fassung der Bekanntmachung vom 2. Juli 1979 (BGBl. I S. 853, 1036), das zuletzt durch Artikel 170 der Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist, in der jeweils geltenden Fassung, sowie zur Ausführung von § 16 Absatz 4 Nummer 3 und § 35 Absatz 1 Satz 2 des [Sozialgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/359/redirect) in der Fassung der Bekanntmachung vom 23. September 1975 (BGBl. I S. 2535), das zuletzt durch Artikel 6 des Gesetzes vom 11. Oktober 2016 (BGBl. I S. 2222) geändert worden ist, in der jeweils geltenden Fassung, wird folgende Verwaltungsvorschrift erlassen:
+- Zur Ausführung von § 22 Absatz 2 Nummer 3 und § 37 Absatz 2 des [Arbeitsgerichtsgesetzes](../../laws/germany/arbgg.md) in der Fassung der Bekanntmachung vom 2. Juli 1979 (BGBl. I S. 853, 1036), das zuletzt durch Artikel 170 der Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist, in der jeweils geltenden Fassung, sowie zur Ausführung von § 16 Absatz 4 Nummer 3 und § 35 Absatz 1 Satz 2 des [Sozialgerichtsgesetzes](../../laws/germany/sgg.md) in der Fassung der Bekanntmachung vom 23. September 1975 (BGBl. I S. 2535), das zuletzt durch Artikel 6 des Gesetzes vom 11. Oktober 2016 (BGBl. I S. 2222) geändert worden ist, in der jeweils geltenden Fassung, wird folgende Verwaltungsvorschrift erlassen:
 
 ## I. Personenkreis
 

@@ -16,7 +16,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## Verordnung des Sächsischen Staatsministeriums für Kultus zur Überlassung von Lehr- und Lernmitteln (Sächsische Lehr- und Lernmittelverordnung – SächsLernmitVO)<sup>1</sup>
 
-- erlassen als Artikel 1 der [Verordnung des Sächsischen Staatsministeriums für Kultus zur Änderung lernmittel- und schulbuchzulassungsrechtlicher Regelungen](https://www.revosax.sachsen.de/vorschrift/17332)
+- erlassen als Artikel 1 der [Verordnung des Sächsischen Staatsministeriums für Kultus zur Änderung lernmittel- und schulbuchzulassungsrechtlicher Regelungen](./sn-17332-vo-aend-lernmittel-und-schulbuchzulassungsrechtlicher-regelungen.md)
 
 - Vom 19. Juni 2017
 
@@ -64,7 +64,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 5 Außerkrafttreten
 
 - § 4 tritt am 1. Januar 2025 außer Kraft.<sup>4</sup>
-  - **1** Überschrift geändert durch [Verordnung vom 15. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20052) (SächsGVBl. S. 428)
-  - **2** § 1 geändert durch [Verordnung vom 15. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20052) (SächsGVBl. S. 428)
-  - **3** § 4 eingefügt durch [Verordnung vom 15. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20052) (SächsGVBl. S. 428); tritt gemäß § 5 am 1. Januar 2025 außer Kraft
-  - **4** § 5 eingefügt durch [Verordnung vom 15. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20052) (SächsGVBl. S. 428)
+  - **1** Überschrift geändert durch [Verordnung vom 15. Juni 2023](./sn-20052-aend-saechslernmitvo.md) (SächsGVBl. S. 428)
+  - **2** § 1 geändert durch [Verordnung vom 15. Juni 2023](./sn-20052-aend-saechslernmitvo.md) (SächsGVBl. S. 428)
+  - **3** § 4 eingefügt durch [Verordnung vom 15. Juni 2023](./sn-20052-aend-saechslernmitvo.md) (SächsGVBl. S. 428); tritt gemäß § 5 am 1. Januar 2025 außer Kraft
+  - **4** § 5 eingefügt durch [Verordnung vom 15. Juni 2023](./sn-20052-aend-saechslernmitvo.md) (SächsGVBl. S. 428)

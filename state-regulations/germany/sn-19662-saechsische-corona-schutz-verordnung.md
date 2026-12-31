@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Rechtsbereinigt mit Stand vom 3. Februar 2023
 
-- Auf Grund des § 28b Absatz 1 Satz 9 und des § 32 Satz 1 in Verbindung mit § 28 Absatz 1 Satz 1, § 28b Absatz 2 des [Infektionsschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/476/redirect) vom 20. Juli 2000 (BGBl. I S. 1045), von denen:
+- Auf Grund des § 28b Absatz 1 Satz 9 und des § 32 Satz 1 in Verbindung mit § 28 Absatz 1 Satz 1, § 28b Absatz 2 des [Infektionsschutzgesetzes](../../laws/germany/ifsg.md) vom 20. Juli 2000 (BGBl. I S. 1045), von denen:
   - **–** § 28 Absatz 1 Satz 1 durch Artikel 1a Nummer 2 des Gesetzes vom 16. September 2022 (BGBl. I S. 1454) geändert worden ist,
   - **–** 28b Absatz 1 Satz 9 und Absatz 2 durch Artikel 1a Nummer 3 des Gesetzes vom 16. September 2022 (BGBl. I S. 1454) neu gefasst worden ist,
   - **–** § 32 Satz 1 durch Artikel 1a Nummer 4 des Gesetzes vom 16. September 2022 (BGBl. I S. 1454) geändert worden ist,
@@ -43,14 +43,14 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 2 Ausnahmen von der Testnachweispflicht
 
-- **(1)** <sup>1</sup>Von der Nachweispflicht eines Testes nach § 28b Absatz 1 Satz 1 Nummer 3 und 4 des [Infektionsschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/476/redirect) werden folgende weitere Personengruppen ausgenommen:
-  - **1.** Personen ohne unmittelbaren Kontakt zu den in Einrichtungen und Unternehmen nach § 28b Absatz 1 Satz 1 Nummer 3 und 4 des [Infektionsschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/476/redirect) behandelten, betreuten, untergebrachten oder gepflegten Personen,
-  - **2.** Begleitpersonen von den in Einrichtungen und Unternehmen nach § 28b Absatz 1 Satz 1 Nummer 3 und 4 des [Infektionsschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/476/redirect) behandelten, betreuten, untergebrachten oder gepflegten Personen,
+- **(1)** <sup>1</sup>Von der Nachweispflicht eines Testes nach § 28b Absatz 1 Satz 1 Nummer 3 und 4 des [Infektionsschutzgesetzes](../../laws/germany/ifsg.md) werden folgende weitere Personengruppen ausgenommen:
+  - **1.** Personen ohne unmittelbaren Kontakt zu den in Einrichtungen und Unternehmen nach § 28b Absatz 1 Satz 1 Nummer 3 und 4 des [Infektionsschutzgesetzes](../../laws/germany/ifsg.md) behandelten, betreuten, untergebrachten oder gepflegten Personen,
+  - **2.** Begleitpersonen von den in Einrichtungen und Unternehmen nach § 28b Absatz 1 Satz 1 Nummer 3 und 4 des [Infektionsschutzgesetzes](../../laws/germany/ifsg.md) behandelten, betreuten, untergebrachten oder gepflegten Personen,
   - **3.** Kinder, die das sechste Lebensjahr noch nicht vollendet haben,
   - **4.** Einsatzkräfte der Polizei, der Feuerwehr und des Katastrophenschutzes, Einsatzkräfte des Rettungsdienstes im Einsatz sowie Personal der Bundeswehr im Rahmen der subsidiären Hilfeleistung,
-  - **5.** asymptomatische Personen, deren Testnachweis entgegen § 22a Absatz 3 des Infektionsschutzgesetzes nicht das Nichtvorliegen einer Infektion mit dem Coronavirus SARS-CoV-2 bestätigt (positives Testergebnis), die aber zur Versorgung von an COVID-19 erkrankten Personen in einer Einrichtung nach § 28b Absatz 1 Satz 1 Nummer 3 oder 4 des [Infektionsschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/476/redirect) erforderlich sind, an den sechs Tagen ab der Feststellung des positiven Testergebnisses.
+  - **5.** asymptomatische Personen, deren Testnachweis entgegen § 22a Absatz 3 des Infektionsschutzgesetzes nicht das Nichtvorliegen einer Infektion mit dem Coronavirus SARS-CoV-2 bestätigt (positives Testergebnis), die aber zur Versorgung von an COVID-19 erkrankten Personen in einer Einrichtung nach § 28b Absatz 1 Satz 1 Nummer 3 oder 4 des [Infektionsschutzgesetzes](../../laws/germany/ifsg.md) erforderlich sind, an den sechs Tagen ab der Feststellung des positiven Testergebnisses.
 - <sup>2</sup>Das zuständige Gesundheitsamt ist von der Einrichtung nach § 28b Absatz 1 Satz 1 Nummer 3 oder 4 unverzüglich über ein Tätigwerden im Sinne des Satzes 1 Nummer 5 sowie über die voraussichtliche Einsatzdauer zu informieren.
-- **(2)** Bei Richterinnen und Richtern sowie Staatsanwältinnen und Staatsanwälten in Ausübung ihrer beruflichen Tätigkeit kann die dem Testnachweis zugrundeliegende Testung abweichend von § 22a Absatz 3 des [Infektionsschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/476/redirect) auch durch einen Antigen-Test zur Eigenanwendung ohne Überwachung erfolgen.<sup>2</sup>
+- **(2)** Bei Richterinnen und Richtern sowie Staatsanwältinnen und Staatsanwälten in Ausübung ihrer beruflichen Tätigkeit kann die dem Testnachweis zugrundeliegende Testung abweichend von § 22a Absatz 3 des [Infektionsschutzgesetzes](../../laws/germany/ifsg.md) auch durch einen Antigen-Test zur Eigenanwendung ohne Überwachung erfolgen.<sup>2</sup>
 
 ### § 3 Mund-Nasen-Schutz
 

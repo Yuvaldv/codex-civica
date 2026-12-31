@@ -22,7 +22,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1 Zuständigkeit
 
-- Die Landesuntersuchungsanstalt für das Gesundheits- und Veterinärwesen Sachsen ist die zuständige Behörde für die Durchführung des [Tierhaltungskennzeichnungsgesetzes](https://www.revosax.sachsen.de/federal_laws/1206/redirect) vom 17. August 2023 (BGBl. 2023 I Nr. 220), soweit nichts anderes bestimmt ist.
+- Die Landesuntersuchungsanstalt für das Gesundheits- und Veterinärwesen Sachsen ist die zuständige Behörde für die Durchführung des [Tierhaltungskennzeichnungsgesetzes](../../laws/germany/tierhaltkennzg.md) vom 17. August 2023 (BGBl. 2023 I Nr. 220), soweit nichts anderes bestimmt ist.
 
 ### § 2 Inkrafttreten
 

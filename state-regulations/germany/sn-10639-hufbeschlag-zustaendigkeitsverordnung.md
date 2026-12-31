@@ -19,13 +19,13 @@ generated_by: "pipeline/germany/saxony.py"
 - Vom 16. Januar 2009
 
 - Es wird verordnet aufgrund von
-  - **1.** § 8 Abs. 4 des Gesetzes über den Beschlag von Hufen und Klauen ([Hufbeschlaggesetz](https://www.revosax.sachsen.de/federal_laws/612/redirect) – [HufBeschlG](https://www.revosax.sachsen.de/federal_laws/612/redirect)) vom 19. April 2006 (BGBl. I S. 900), in Verbindung mit § 1 der Verordnung der Sächsischen Staatsregierung zur Ermächtigung des Staatsministeriums für Soziales zum Erlass einer Zuständigkeitsverordnung im Bereich des Hufbeschlagrechts vom 5. Januar 2009 (SächsGVBl. S. 38),
+  - **1.** § 8 Abs. 4 des Gesetzes über den Beschlag von Hufen und Klauen ([Hufbeschlaggesetz](../../laws/germany/hufbeschlg_2006.md) – [HufBeschlG](../../laws/germany/hufbeschlg_2006.md)) vom 19. April 2006 (BGBl. I S. 900), in Verbindung mit § 1 der Verordnung der Sächsischen Staatsregierung zur Ermächtigung des Staatsministeriums für Soziales zum Erlass einer Zuständigkeitsverordnung im Bereich des Hufbeschlagrechts vom 5. Januar 2009 (SächsGVBl. S. 38),
   - **2.** § 16 Abs. 1 Satz 2 Nr. 2 des Gesetzes über die Verwaltungsorganisation des Freistaates Sachsen (Sächsisches Verwaltungsorganisationsgesetz – [SächsVwOrgG](https://www.revosax.sachsen.de/Text.link?stid=4546)) vom 25. November 2003 (SächsGVBl. S. 899), das zuletzt durch Artikel 1 des Gesetzes vom 29. Januar 2008 (SächsGVBl. S. 138, 140) geändert worden ist, in der jeweils geltenden Fassung, mit Zustimmung der Staatsregierung:
 
 ### § 1  Zuständigkeiten der Landesdirektion Leipzig
 
-- **(1)** Die Landesdirektion Leipzig ist zuständige Behörde nach § 10 Abs. 2 Satz 2 [HufBeschlG](https://www.revosax.sachsen.de/federal_laws/612/redirect).
-- **(2)** Die Landesdirektion Leipzig ist zuständige Behörde nach § 1 Abs. 1 Satz 1, § 2 Abs. 1 Satz 1, § 3 Satz 1, § 5 Abs. 4 Satz 1, Abs. 5 Satz 1 und Abs. 8, § 6 Abs. 4 Satz 1, § 12 Abs. 1, Abs. 2 Satz 1, Abs. 5 Satz 2, Abs. 6 Satz 1, Abs. 7 Satz 1, § 13 Abs. 1 und 2, § 17 Abs. 2 Satz 1, Abs. 3 Satz 1, Abs. 5, § 19 Abs. 1, Abs. 2 Satz 1, Abs. 5 Satz 2, Abs. 6 Satz 1, Abs. 7 Satz 1, § 20 Abs. 1, Abs. 2 Satz 1 der Verordnung über den Beschlag von Hufen und Klauen ( [Hufbeschlagverordnung](https://www.revosax.sachsen.de/federal_laws/241/redirect) – [HufBeschlV](https://www.revosax.sachsen.de/federal_laws/241/redirect)) vom 15. Dezember 2006 (BGBl. I S. 3205).
+- **(1)** Die Landesdirektion Leipzig ist zuständige Behörde nach § 10 Abs. 2 Satz 2 [HufBeschlG](../../laws/germany/hufbeschlg_2006.md).
+- **(2)** Die Landesdirektion Leipzig ist zuständige Behörde nach § 1 Abs. 1 Satz 1, § 2 Abs. 1 Satz 1, § 3 Satz 1, § 5 Abs. 4 Satz 1, Abs. 5 Satz 1 und Abs. 8, § 6 Abs. 4 Satz 1, § 12 Abs. 1, Abs. 2 Satz 1, Abs. 5 Satz 2, Abs. 6 Satz 1, Abs. 7 Satz 1, § 13 Abs. 1 und 2, § 17 Abs. 2 Satz 1, Abs. 3 Satz 1, Abs. 5, § 19 Abs. 1, Abs. 2 Satz 1, Abs. 5 Satz 2, Abs. 6 Satz 1, Abs. 7 Satz 1, § 20 Abs. 1, Abs. 2 Satz 1 der Verordnung über den Beschlag von Hufen und Klauen ( [Hufbeschlagverordnung](http://bundesrecht.juris.de/hufbeschlv/) – [HufBeschlV](http://bundesrecht.juris.de/hufbeschlv/)) vom 15. Dezember 2006 (BGBl. I S. 3205).
 
 ### § 2  Inkrafttreten und Außerkrafttreten
 

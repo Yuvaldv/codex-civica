@@ -497,7 +497,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 39  Änderung des Sächsischen Ladenöffnungsgesetzes
 
-- Das Gesetz über die Ladenöffnungszeiten im Freistaat Sachsen (Sächsisches Ladenöffnungsgesetz – [SächsLadÖffG](https://www.revosax.sachsen.de/Text.link?stid=14096)) vom 1. Dezember 2010 (SächsGVBl. S. 338) wird wie folgt geändert:
+- Das Gesetz über die Ladenöffnungszeiten im Freistaat Sachsen (Sächsisches Ladenöffnungsgesetz – [SächsLadÖffG](./sn-14096-aend-saechspsychkg-und-saechskhg.md)) vom 1. Dezember 2010 (SächsGVBl. S. 338) wird wie folgt geändert:
   - **1.** § 7 Abs. 3 wird wie folgt geändert:
     - **a)** In Satz 2 wird das Wort „zuständige“ gestrichen und nach dem Wort „Landesdirektion“ das Wort „Sachsen“ eingefügt.
     - **b)** In Satz 3 wird das Wort „zuständige“ gestrichen und nach dem Wort „Landesdirektion“ das Wort „Sachsen“ eingefügt.

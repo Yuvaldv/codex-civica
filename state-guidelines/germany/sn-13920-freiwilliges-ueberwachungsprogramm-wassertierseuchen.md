@@ -107,7 +107,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## 7\. Kosten
 
-- Die Kosten trägt der Tierhalter. Die TSK beteiligt sich gemäß den einschlägigen Beihilfesatzungen. Voraussetzung für die Gewährung der Beihilfe ist die Einhaltung der Anforderungen dieses Programms. Das Sächsische Staatsministerium für Soziales und Gesellschaftlichen Zusammenhalt beteiligt sich gemäß Sächsisches Ausführungsgesetz zum [Tiergesundheitsgesetz](https://www.revosax.sachsen.de/federal_laws/857/redirect).
+- Die Kosten trägt der Tierhalter. Die TSK beteiligt sich gemäß den einschlägigen Beihilfesatzungen. Voraussetzung für die Gewährung der Beihilfe ist die Einhaltung der Anforderungen dieses Programms. Das Sächsische Staatsministerium für Soziales und Gesellschaftlichen Zusammenhalt beteiligt sich gemäß Sächsisches Ausführungsgesetz zum [Tiergesundheitsgesetz](../../laws/germany/tiergesg.md).
 
 ## 8\. Inkrafttreten und Außerkrafttreten
 

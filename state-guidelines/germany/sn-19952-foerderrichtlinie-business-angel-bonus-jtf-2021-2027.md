@@ -138,7 +138,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **6.2** Rückzahlung des Zuschusses im Erfolgsfall
 
-- **6.2.1** Die Verpflichtung zur Rückzahlung des Zuschusses entsteht mit dem festgestellten Jahresabschluss für das Geschäftsjahr, in dem erstmalig ein Gewinn (handelsrechtlicher Jahresüberschuss gemäß § 275 Absatz 2 Nummer 17 des [Handelsgesetzbuches](https://www.revosax.sachsen.de/federal_laws/463/redirect)) anfällt und letztmalig mit dem festgestellten Jahresabschluss über das Geschäftsjahr des fünften Jahrestags der Bewilligung.
+- **6.2.1** Die Verpflichtung zur Rückzahlung des Zuschusses entsteht mit dem festgestellten Jahresabschluss für das Geschäftsjahr, in dem erstmalig ein Gewinn (handelsrechtlicher Jahresüberschuss gemäß § 275 Absatz 2 Nummer 17 des [Handelsgesetzbuches](../../laws/germany/hgb.md)) anfällt und letztmalig mit dem festgestellten Jahresabschluss über das Geschäftsjahr des fünften Jahrestags der Bewilligung.
 
 - **6.2.2** Die Rückzahlungspflicht bezieht sich ausschließlich auf entnommene, nicht thesaurierte Gewinne.
 

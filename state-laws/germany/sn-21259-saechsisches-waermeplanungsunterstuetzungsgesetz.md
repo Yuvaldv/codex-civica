@@ -22,7 +22,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1 Zweck des Gesetzes
 
-- Zweck dieses Gesetzes ist die Regelung des finanziellen Ausgleichs zur Durchführung der Wärmeplanung und der Datenbereitstellung nach Teil 2 des [Wärmeplanungsgesetzes](https://www.revosax.sachsen.de/federal_laws/1207/redirect) in Verbindung mit der [Sächsischen Wärmeplanungsverordnung](../../state-regulations/germany/sn-21240-saechsische-waermeplanungsverordnung.md).
+- Zweck dieses Gesetzes ist die Regelung des finanziellen Ausgleichs zur Durchführung der Wärmeplanung und der Datenbereitstellung nach Teil 2 des [Wärmeplanungsgesetzes](../../laws/germany/wpg.md) in Verbindung mit der [Sächsischen Wärmeplanungsverordnung](../../state-regulations/germany/sn-21240-saechsische-waermeplanungsverordnung.md).
 
 ### § 2 Ausgleichsbetrag für die erstmalige Erstellung eines Wärmeplans
 
@@ -34,16 +34,16 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 3 Ausgleichsbetrag für die Überprüfung des Wärmeplans
 
-- **(1)** Für die Überprüfung des Wärmeplans nach § 25 Absatz 1 des [Wärmeplanungsgesetzes](https://www.revosax.sachsen.de/federal_laws/1207/redirect) in Verbindung mit § 1 Absatz 1 der [Sächsischen Wärmeplanungsverordnung](https://www.revosax.sachsen.de/vorschrift/21240#p1) erhalten Gemeinden
+- **(1)** Für die Überprüfung des Wärmeplans nach § 25 Absatz 1 des [Wärmeplanungsgesetzes](../../laws/germany/wpg.md) in Verbindung mit § 1 Absatz 1 der [Sächsischen Wärmeplanungsverordnung](https://www.revosax.sachsen.de/vorschrift/21240#p1) erhalten Gemeinden
   - **1.** mit mehr als 100 000 Einwohnerinnen und Einwohnern einen Ausgleichsbetrag in Höhe von 5 388,80 Euro, erstmalig spätestens zum 1. Dezember 2031 und danach in jedem fünften Jahr,
   - **2.** mit mindestens 20 000, jedoch höchstens 100 000 Einwohnerinnen und Einwohnern einen Ausgleichsbetrag in Höhe von 5 388,80 Euro, erstmalig spätestens zum 1. Dezember 2033 und danach in jedem fünften Jahr,
   - **3.** mit mindestens 10 000, jedoch weniger als 20 000 Einwohnerinnen und Einwohnern einen Ausgleichsbetrag in Höhe von 2 694,40 Euro, erstmalig spätestens zum 1. Dezember 2033 und danach in jedem fünften Jahr, sowie
   - **4.** mit weniger als 10 000 Einwohnerinnen und Einwohnern einen Ausgleichsbetrag in Höhe von 1 886,08 Euro, erstmalig spätestens zum 1. Dezember 2033 und danach in jedem fünften Jahr.
-- **(2)** Für die Überprüfung des Wärmeplans nach § 25 Absatz 3 des [Wärmeplanungsgesetzes](https://www.revosax.sachsen.de/federal_laws/1207/redirect) in Verbindung mit § 1 Absatz 2 der [Sächsischen Wärmeplanungsverordnung](https://www.revosax.sachsen.de/vorschrift/21240#p1) erhalten Gemeinden in Abhängigkeit der Einwohnerinnen- und Einwohneranzahl die in Absatz 1 Nummer 1 bis 4 genannten Ausgleichsbeträge, erstmalig spätestens zum 1. Dezember 2031 und danach in jedem fünften Jahr.
+- **(2)** Für die Überprüfung des Wärmeplans nach § 25 Absatz 3 des [Wärmeplanungsgesetzes](../../laws/germany/wpg.md) in Verbindung mit § 1 Absatz 2 der [Sächsischen Wärmeplanungsverordnung](https://www.revosax.sachsen.de/vorschrift/21240#p1) erhalten Gemeinden in Abhängigkeit der Einwohnerinnen- und Einwohneranzahl die in Absatz 1 Nummer 1 bis 4 genannten Ausgleichsbeträge, erstmalig spätestens zum 1. Dezember 2031 und danach in jedem fünften Jahr.
 
 ### § 4 Ausgleichsbetrag für die Fortschreibung des Wärmeplans
 
-- **(1)** Für die bedarfsabhängige Fortschreibung des Wärmeplans nach § 25 Absatz 1 Satz 2 des [Wärmeplanungsgesetzes](https://www.revosax.sachsen.de/federal_laws/1207/redirect) in Verbindung mit § 1 Absatz 1 der [Sächsischen Wärmeplanungsverordnung](https://www.revosax.sachsen.de/vorschrift/21240#p1) erhalten Gemeinden
+- **(1)** Für die bedarfsabhängige Fortschreibung des Wärmeplans nach § 25 Absatz 1 Satz 2 des [Wärmeplanungsgesetzes](../../laws/germany/wpg.md) in Verbindung mit § 1 Absatz 1 der [Sächsischen Wärmeplanungsverordnung](https://www.revosax.sachsen.de/vorschrift/21240#p1) erhalten Gemeinden
   - **1.** mit mindestens 20 000 Einwohnerinnen und Einwohnern einen Sockelbetrag in Höhe von 74 307,50 Euro sowie 0,30 Euro je Einwohnerin und Einwohner,
   - **2.** mit mindestens 10 000, jedoch weniger als 20 000 Einwohnerinnen und Einwohnern einen Sockelbetrag in Höhe von 49 653,75 Euro sowie 0,30 Euro je Einwohnerin und Einwohner sowie
   - **3.** mit weniger als 10 000 Einwohnerinnen und Einwohnern einen Sockelbetrag in Höhe von 34 670,12 Euro sowie 0,30 Euro je Einwohnerin und Einwohner.
@@ -51,7 +51,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(3)** Bei Anzeige des überarbeiteten Wärmeplans nach Absatz 2 erhalten Gemeinden
   - **1.** mit mehr als 100 000 Einwohnerinnen und Einwohnern den Ausgleichsbetrag nach Absatz 1 erstmalig spätestens zum 1. Dezember 2031 und anschließend höchstens einmal alle fünf Jahre,
   - **2.** mit höchstens 100 000 Einwohnerinnen und Einwohnern den Ausgleichsbetrag nach Absatz 1 erstmalig spätestens zum 1. Dezember 2033 und anschließend höchstens einmal alle fünf Jahre.
-- **(4)** <sup>1</sup>Für die bedarfsabhängige Fortschreibung eines Wärmeplans nach § 25 Absatz 3 des [Wärmeplanungsgesetzes](https://www.revosax.sachsen.de/federal_laws/1207/redirect) in Verbindung mit § 1 Absatz 2 der [Sächsischen Wärmeplanungsverordnung](https://www.revosax.sachsen.de/vorschrift/21240#p1) erhalten Gemeinden den Ausgleichsbetrag nach Absatz 1 erstmalig spätestens zum 1. Dezember 2031 und anschließend höchstens einmal alle fünf Jahre. <sup>2</sup>Die Auszahlung des Ausgleichsbetrags setzt eine entsprechende Anzeige des überarbeiteten Wärmeplans durch die Gemeinde gegenüber der zuständigen Behörde voraus.
+- **(4)** <sup>1</sup>Für die bedarfsabhängige Fortschreibung eines Wärmeplans nach § 25 Absatz 3 des [Wärmeplanungsgesetzes](../../laws/germany/wpg.md) in Verbindung mit § 1 Absatz 2 der [Sächsischen Wärmeplanungsverordnung](https://www.revosax.sachsen.de/vorschrift/21240#p1) erhalten Gemeinden den Ausgleichsbetrag nach Absatz 1 erstmalig spätestens zum 1. Dezember 2031 und anschließend höchstens einmal alle fünf Jahre. <sup>2</sup>Die Auszahlung des Ausgleichsbetrags setzt eine entsprechende Anzeige des überarbeiteten Wärmeplans durch die Gemeinde gegenüber der zuständigen Behörde voraus.
 
 ### § 5 Bestimmung der Einwohnerinnen- und Einwohneranzahl
 
@@ -60,7 +60,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 6 Datenbereitstellung
 
-- **(1)** Sofern der Freistaat Sachsen ein berechtigtes Interesse hat, darf das Staatsministerium für Wirtschaft, Arbeit, Energie und Klimaschutz oder die durch Rechtsverordnung bestimmte Behörde Daten nach Maßgabe von Teil 2 Abschnitt 3 des [Wärmeplanungsgesetzes](https://www.revosax.sachsen.de/federal_laws/1207/redirect) erheben und verarbeiten, soweit dies zur Erfüllung im öffentlichen Interesse liegender Aufgaben erforderlich ist und andere Gesetze dem nicht entgegenstehen.
+- **(1)** Sofern der Freistaat Sachsen ein berechtigtes Interesse hat, darf das Staatsministerium für Wirtschaft, Arbeit, Energie und Klimaschutz oder die durch Rechtsverordnung bestimmte Behörde Daten nach Maßgabe von Teil 2 Abschnitt 3 des [Wärmeplanungsgesetzes](../../laws/germany/wpg.md) erheben und verarbeiten, soweit dies zur Erfüllung im öffentlichen Interesse liegender Aufgaben erforderlich ist und andere Gesetze dem nicht entgegenstehen.
 - **(2)** <sup>1</sup>Die bei der Wärmeplanung erhobenen Daten dürfen auch zu anderen Zwecken als denjenigen, zu denen die Daten ursprünglich erhoben wurden, durch das Staatsministerium für Wirtschaft, Arbeit, Energie und Klimaschutz oder die durch Rechtsverordnung bestimmte Behörde verarbeitet und weitergegeben werden, soweit es sich nicht um personenbezogene Daten handelt und dies zur Erfüllung im öffentlichen Interesse liegender Aufgaben erforderlich ist. <sup>2</sup>Dies ist insbesondere anzunehmen für die Erstellung von Wärmekatastern oder ähnlichen Planungshilfen durch eine öffentliche Stelle, soweit die Erstellung zumindest auch der Durchführung oder Umsetzung der Wärmeplanung dient.
 - **(3)** <sup>1</sup>Das Staatsministerium für Wirtschaft, Arbeit, Energie und Klimaschutz entwickelt digitale und geodatenbasierte Vorlagen zur Datenübermittlung und passt diese bei Bedarf an. <sup>2</sup>Diese digitalen und geodatenbasierten Vorlagen sowie mögliche Anpassungen werden durch das Staatsministerium für Wirtschaft, Arbeit, Energie und Klimaschutz bekanntgegeben und den Gemeinden sowie Dritten für die Informationsübermittlung zur Verfügung gestellt.
 

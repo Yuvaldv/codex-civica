@@ -23,7 +23,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 1  Planungssystematik
 
 - **(1)** Der Krankenhausplan wird im Bereich der Somatik auf der Grundlage einer auf Leistungsgruppen und Bettenzahlen ausgerichteten Systematik nach Absatz 2 aufgestellt und fortgeschrieben.
-- **(2)** <sup>1</sup>Maßgeblich sind die Leistungsgruppen und Qualitätskriterien, die in der nach § 135e Absatz 1 des [Fünften Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/352/redirect) erlassenen Rechtsverordnung festgelegt sind. <sup>2</sup>Bis zum Inkrafttreten dieser Rechtsverordnung treten an deren Stelle die Festlegungen in Anlage 1 zu § 135e des [Fünften Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/352/redirect). <sup>3</sup>Zugewiesene Leistungsgruppen werden standortbezogen im Krankenhausplan ausgewiesen.
+- **(2)** <sup>1</sup>Maßgeblich sind die Leistungsgruppen und Qualitätskriterien, die in der nach § 135e Absatz 1 des [Fünften Buches Sozialgesetzbuch](../../laws/germany/sgb_5.md) erlassenen Rechtsverordnung festgelegt sind. <sup>2</sup>Bis zum Inkrafttreten dieser Rechtsverordnung treten an deren Stelle die Festlegungen in Anlage 1 zu § 135e des [Fünften Buches Sozialgesetzbuch](../../laws/germany/sgb_5.md). <sup>3</sup>Zugewiesene Leistungsgruppen werden standortbezogen im Krankenhausplan ausgewiesen.
 
 ### § 2  Fachrichtungen, Versorgungsstufen
 

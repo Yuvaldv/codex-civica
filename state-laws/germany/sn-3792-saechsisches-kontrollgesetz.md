@@ -28,7 +28,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 2  Aufgaben
 
-- Dem Parlamentarischen Kontrollgremium obliegt die parlamentarische Kontrolle von Maßnahmen gemäß den §§ 60 bis 62 und 63 bis 68 des [Sächsischen Polizeivollzugsdienstgesetzes](https://www.revosax.sachsen.de/vorschrift/18193#p60) vom 11. Mai 2019 (SächsGVBl. S. 358), in der jeweils geltenden Fassung, und gemäß des § 101b Absatz 1 und 4 der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) in der Fassung der Bekanntmachung vom 7. April 1987 (BGBl. I S. 1074, 1319), die zuletzt durch Artikel 3 des Gesetzes vom 18. April 2019 (BGBl. I S. 466) geändert worden ist, in der jeweils geltenden Fassung, auf der Grundlage von jährlichen Berichten der zuständigen Staatsministerien an den Landtag zu abgeschlossenen Vorgängen.<sup>1</sup>
+- Dem Parlamentarischen Kontrollgremium obliegt die parlamentarische Kontrolle von Maßnahmen gemäß den §§ 60 bis 62 und 63 bis 68 des [Sächsischen Polizeivollzugsdienstgesetzes](https://www.revosax.sachsen.de/vorschrift/18193#p60) vom 11. Mai 2019 (SächsGVBl. S. 358), in der jeweils geltenden Fassung, und gemäß des § 101b Absatz 1 und 4 der [Strafprozessordnung](../../laws/germany/stpo.md) in der Fassung der Bekanntmachung vom 7. April 1987 (BGBl. I S. 1074, 1319), die zuletzt durch Artikel 3 des Gesetzes vom 18. April 2019 (BGBl. I S. 466) geändert worden ist, in der jeweils geltenden Fassung, auf der Grundlage von jährlichen Berichten der zuständigen Staatsministerien an den Landtag zu abgeschlossenen Vorgängen.<sup>1</sup>
 
 ### § 3  Zusammensetzung und Einberufung
 

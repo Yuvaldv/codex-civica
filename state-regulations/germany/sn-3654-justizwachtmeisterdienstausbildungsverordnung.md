@@ -40,14 +40,14 @@ generated_by: "pipeline/germany/saxony.py"
 - **(2)** Dem Gesuch sind beizufügen:
   - **1.** ein Lebenslauf sowie ein Lichtbild,
   - **2.** die Geburtsurkunde,
-  - **3.** der Nachweis, daß der Bewerber Deutscher im Sinne des Artikels 116 des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) ist oder die Staatsangehörigkeit eines anderen Mitgliedsstaates der Europäischen Union besitzt,
+  - **3.** der Nachweis, daß der Bewerber Deutscher im Sinne des Artikels 116 des [Grundgesetzes](../../laws/germany/gg.md) ist oder die Staatsangehörigkeit eines anderen Mitgliedsstaates der Europäischen Union besitzt,
   - **4.** das Abschlußzeugnis der Hauptschule oder ein Zeugnis über eine entsprechende Schulbildung,
   - **5.** Zeugnisse über Beschäftigungen seit der Schulentlassung,
   - **6.** eine Erklärung, ob und welche Schulden der Bewerber hat,
   - **7.** eine Erklärung, ob der Bewerber wegen einer Straftat rechtskräftig verurteilt ist und ob gegen ihn ein Strafverfahren oder staatsanwaltschaftliches Ermittlungsverfahren anhängig ist,
   - **8.** bei Minderjährigen die schriftliche Einwilligung der gesetzlichen Vertreter,
   - **9.** gegebenenfalls ein Antrag auf Anrechnung von Zeiten auf den Vorbereitungsdienst.
-- **(3)** Vor der Entscheidung über das Einstellungsgesuch fordert der Präsident des Oberlandesgerichts den Bewerber auf, ein zur Vorlage bei einer Behörde bestimmtes Führungszeugnis (§ 30 Abs. 5 [Bundeszentralregistergesetz](https://www.revosax.sachsen.de/federal_laws/123/redirect)) zu beantragen und ein Gesundheitszeugnis aus neuester Zeit beizubringen.
+- **(3)** Vor der Entscheidung über das Einstellungsgesuch fordert der Präsident des Oberlandesgerichts den Bewerber auf, ein zur Vorlage bei einer Behörde bestimmtes Führungszeugnis (§ 30 Abs. 5 [Bundeszentralregistergesetz](../../laws/germany/bzrg.md)) zu beantragen und ein Gesundheitszeugnis aus neuester Zeit beizubringen.
 - **(4)** <sup>1</sup>Ein Bewerber, der bereits im Justizdienst beschäftigt ist, reicht sein Gesuch auf dem Dienstweg ein. <sup>2</sup>Soweit die erforderlichen Unterlagen in den Personalakten enthalten sind, kann auf sie Bezug genommen werden. <sup>3</sup>Der Leiter der Beschäftigungsbehörde hat sich über den Bewerber zu äußern.<sup>3</sup>
 
 ### § 4  Dienstverhältnis und Dienstbezeichnung

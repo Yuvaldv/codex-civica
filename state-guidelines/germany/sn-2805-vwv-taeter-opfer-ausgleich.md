@@ -26,7 +26,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **2.** Der TOA kann insbesondere in dem unmittelbaren persönlichen Kontakt zwischen Täter und Opfer und einer vom Täter zu leistenden Schadenswiedergutmachung bestehen. Daneben soll er den Täter zur aktiven Auseinandersetzung mit der Tat und ihren Folgen bewegen und ihm gesellschaftliche Normen und Werte bewußtmachen.
 
-- **3.** Die rechtlichen Grundlagen des TOA und der Auflage der Schadenswiedergutmachung sind in Verfahren gegen erwachsene Beschuldigte § 153a Abs. 1 Satz 1, Satz 2 Nr. 1 und Nr. 5, Satz 3 [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect), § 153b Abs. 1 [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect) in Verbindung mit § 46a  [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect) . Die rechtlichen Grundlagen in Verfahren gegen jugendliche und heranwachsende Beschuldigte sind zusätzlich § 10 Abs. 1 Satz 3 Nr. 7 [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect), § 45 Abs. 2 und Abs. 3 [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect) . Die Staatsanwaltschaft soll in jedem Verfahrensstadium die Möglichkeit eines TOA prüfen (§ 155a [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect)).
+- **3.** Die rechtlichen Grundlagen des TOA und der Auflage der Schadenswiedergutmachung sind in Verfahren gegen erwachsene Beschuldigte § 153a Abs. 1 Satz 1, Satz 2 Nr. 1 und Nr. 5, Satz 3 [StPO](../../laws/germany/stpo.md), § 153b Abs. 1 [StPO](../../laws/germany/stpo.md) in Verbindung mit § 46a  [StGB](../../laws/germany/stgb.md) . Die rechtlichen Grundlagen in Verfahren gegen jugendliche und heranwachsende Beschuldigte sind zusätzlich § 10 Abs. 1 Satz 3 Nr. 7 [JGG](../../laws/germany/jgg.md), § 45 Abs. 2 und Abs. 3 [JGG](../../laws/germany/jgg.md) . Die Staatsanwaltschaft soll in jedem Verfahrensstadium die Möglichkeit eines TOA prüfen (§ 155a [StPO](../../laws/germany/stpo.md)).
 
 ## II. Persönliche und sachliche Voraussetzungen
 
@@ -35,7 +35,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **2.** der Beschuldigte und das Opfer zu einem Ausgleich auf freiwilliger Basis bereit sind und die Form der Wiedergutmachung akzeptieren, wobei bei minderjährigen Beschuldigten oder Opfern die Zustimmung des Sorgeberechtigten erforderlich ist und
   - **3.** der Beschuldigte die schädigende Handlung einräumt, wobei ein volles Geständnis nicht erforderlich ist.
 
-- **2.** Der TOA ist nicht durchzuführen, wenn eine folgenlose Einstellung des Verfahrens gemäß § 153 Abs. 1 [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect) oder § 45 Abs. 1  [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect) in Betracht kommt.
+- **2.** Der TOA ist nicht durchzuführen, wenn eine folgenlose Einstellung des Verfahrens gemäß § 153 Abs. 1 [StPO](../../laws/germany/stpo.md) oder § 45 Abs. 1  [JGG](../../laws/germany/jgg.md) in Betracht kommt.
 
 - **3.** Der TOA darf nicht dazu dienen, unter dem Druck des Ermittlungsverfahrens umstrittene Ansprüche zu regeln.
 
@@ -44,14 +44,14 @@ generated_by: "pipeline/germany/saxony.py"
 ## III. Anwendungsbereich
 
 - **1.** Für den TOA kommen leichte bis mittelschwere Straftaten in Betracht, insbesondere:
-  - **1.** Hausfriedensbruch (§ 123 [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-  - **2.** Beleidigung (§§ 185 bis 189 [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-  - **3.** Körperverletzung (§§ 223, 224 und 229 [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-  - **4.** Bedrohung (§ 241 [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-  - **5.** Sachbeschädigung (§ 303 [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-  - **6.** Diebstahl und Unterschlagung (§§ 242, 246 [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-  - **7.** Betrug (§ 263 [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect)) und sonstige Vermögensdelikte,
-  - **8.** Nötigung (§ 240 [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect)) und in besonders gelagerten Fällen Erpressung (§ 253 [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect)).
+  - **1.** Hausfriedensbruch (§ 123 [StGB](../../laws/germany/stgb.md)),
+  - **2.** Beleidigung (§§ 185 bis 189 [StGB](../../laws/germany/stgb.md)),
+  - **3.** Körperverletzung (§§ 223, 224 und 229 [StGB](../../laws/germany/stgb.md)),
+  - **4.** Bedrohung (§ 241 [StGB](../../laws/germany/stgb.md)),
+  - **5.** Sachbeschädigung (§ 303 [StGB](../../laws/germany/stgb.md)),
+  - **6.** Diebstahl und Unterschlagung (§§ 242, 246 [StGB](../../laws/germany/stgb.md)),
+  - **7.** Betrug (§ 263 [StGB](../../laws/germany/stgb.md)) und sonstige Vermögensdelikte,
+  - **8.** Nötigung (§ 240 [StGB](../../laws/germany/stgb.md)) und in besonders gelagerten Fällen Erpressung (§ 253 [StGB](../../laws/germany/stgb.md)).
 
 - **2.** Bei anderen Straftaten ist der TOA nicht ausgeschlossen. Bei Verbrechen soll nur in Ausnahmefällen auf die Durchführung eines TOA hingewirkt werden.
 
@@ -59,17 +59,17 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **1.** Mit der Vorbereitung und Durchführung des TOA beauftragt die Staatsanwaltschaft die Vermittlungsstelle. Dies ist bei erwachsenen Beschuldigten der Soziale Dienst der Justiz, bei Jugendlichen oder heranwachsenden Beschuldigten die Jugendgerichtshilfe (JGH) des für den Jugendlichen oder Heranwachsenden zuständigen Jugendamts. Das Jugendamt kann einen anerkannten Träger der freien Jugendhilfe mit der Durchführung beauftragen.
 
-- **2.** Die Staatsanwaltschaft stellt der Vermittlungsstelle die erforderlichen Unterlagen gemäß § 155b [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect) zur Verfügung. Belange des Datenschutzes für Opfer, Beschuldigte und etwaige Dritte sind von den beteiligten Stellen zu berücksichtigen.
+- **2.** Die Staatsanwaltschaft stellt der Vermittlungsstelle die erforderlichen Unterlagen gemäß § 155b [StPO](../../laws/germany/stpo.md) zur Verfügung. Belange des Datenschutzes für Opfer, Beschuldigte und etwaige Dritte sind von den beteiligten Stellen zu berücksichtigen.
 
 - **3.** Halten die Polizei oder die JGH einen TOA für angezeigt, führen sie eine Entscheidung der Staatsanwaltschaft über dessen Durchführung herbei.
 
 - **4.** Die Vermittlungsstelle nimmt, gegebenenfalls über den von ihr beauftragten Träger der freien Jugendhilfe, unverzüglich Kontakt mit dem Beschuldigten und dem Opfer auf und klärt deren Bereitschaft zur Durchführung des TOA. Nach Abschluss ihrer Tätigkeit berichtet die Vermittlungsstelle der Staatsanwaltschaft schriftlich über die Ausgleichsbemühungen und deren Ergebnis, insbesondere über den Umfang der Entschädigungsleistung. Die Vermittlungsstelle überwacht die Erfüllung der vereinbarten Leistungen. Bei Verzögerungen, spätestens nach drei Monaten, erhält die Staatsanwaltschaft eine Sachstandsmitteilung.
 
-- **5.** Scheitert der TOA am fehlenden Ausgleichswillen des Geschädigten, obwohl der Beschuldigte sich ernsthaft um einen solchen Ausgleich bemüht hat, ist zu prüfen, ob gleichwohl eine Verfahrenseinstellung nach § 153a Abs. 1 Satz 2 Nr. 5 [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect), § 153b Abs. 1 [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect) in Verbindung mit § 46a Nr. 1  [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect)  oder § 45 Abs. 2 [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect) in Betracht kommt.
+- **5.** Scheitert der TOA am fehlenden Ausgleichswillen des Geschädigten, obwohl der Beschuldigte sich ernsthaft um einen solchen Ausgleich bemüht hat, ist zu prüfen, ob gleichwohl eine Verfahrenseinstellung nach § 153a Abs. 1 Satz 2 Nr. 5 [StPO](../../laws/germany/stpo.md), § 153b Abs. 1 [StPO](../../laws/germany/stpo.md) in Verbindung mit § 46a Nr. 1  [StGB](../../laws/germany/stgb.md)  oder § 45 Abs. 2 [JGG](../../laws/germany/jgg.md) in Betracht kommt.
 
-- **6.** Ein vom Gericht veranlaßter und erfolgreich durchgeführter TOA soll in der Regel Anlaß zur Zustimmung zu einer Verfahrenseinstellung gemäß § 153a Abs. 2, § 153b Abs. 2 [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect) beziehungsweise § 47 Abs. 2  [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect) geben.
+- **6.** Ein vom Gericht veranlaßter und erfolgreich durchgeführter TOA soll in der Regel Anlaß zur Zustimmung zu einer Verfahrenseinstellung gemäß § 153a Abs. 2, § 153b Abs. 2 [StPO](../../laws/germany/stpo.md) beziehungsweise § 47 Abs. 2  [JGG](../../laws/germany/jgg.md) geben.
 
-- **7.** Mit der Erteilung des Auftrags zur Durchführung des TOA wird das Verfahren gemäß § 153a Abs. 1 Satz 1, Satz 2 Nr. 5 [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect) (Zählkarte Abschnitt O Position d Unterposition aa Code 44), § 153b Abs. 1 [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect) (Zählkarte Abschnitt O Position h Code 25) oder § 45 Abs. 2  [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect) (Zählkarte Abschnitt O Position f Unterposition bb Code 42) vorläufig eingestellt. Soweit erforderlich, ist die Zustimmung des Gerichts einzuholen.
+- **7.** Mit der Erteilung des Auftrags zur Durchführung des TOA wird das Verfahren gemäß § 153a Abs. 1 Satz 1, Satz 2 Nr. 5 [StPO](../../laws/germany/stpo.md) (Zählkarte Abschnitt O Position d Unterposition aa Code 44), § 153b Abs. 1 [StPO](../../laws/germany/stpo.md) (Zählkarte Abschnitt O Position h Code 25) oder § 45 Abs. 2  [JGG](../../laws/germany/jgg.md) (Zählkarte Abschnitt O Position f Unterposition bb Code 42) vorläufig eingestellt. Soweit erforderlich, ist die Zustimmung des Gerichts einzuholen.
 
 - **8.** Das Verfahren wird eingestellt, wenn der TOA erfolgreich durchgeführt worden ist oder wenn sich der Beschuldigte ernsthaft um einen TOA bemüht hat, dieser aber am fehlenden Ausgleichswillen des Geschädigten gescheitert ist. Die Staatsanwaltschaft teilt der Vermittlungsstelle die Einstellung und deren Zeitpunkt unverzüglich mit. Schlägt der TOA aus anderen Gründen fehl, sind die Ermittlungen wieder aufzunehmen. Entsprechend § 5 Abs. 3 der Zählkartenanordnung wird in diesem Fall ohne Neueintragung des Verfahrens eine neue Zählkarte angelegt. Im Js-Register für Strafsachen und Bußgeldsachen der Staatsanwaltschaft werden die Wiederaufnahme der Ermittlungen und das Datum vermerkt. Die Staatsanwaltschaft teilt der Vermittlungsstelle den Zeitpunkt des Verfahrensabschlusses des wieder aufgenommenen Ermittlungsverfahrens mit.
 

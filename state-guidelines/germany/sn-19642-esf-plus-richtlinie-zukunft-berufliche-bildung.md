@@ -75,8 +75,8 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **3.** Für Vorhaben der Zusatzqualifikationen nach Ziffer II Nummer 1 Buchstabe c gilt:
   - **a)** Die Teilnehmenden haben ihren Hauptwohnsitz oder Ausbildungsort im Freistaat Sachsen.
-  - **b)** Die Ausbildung wird in einem anerkannten Ausbildungsberuf nach dem [Berufsbildungsgesetz](https://www.revosax.sachsen.de/federal_laws/83/redirect) oder der [Handwerksordnung](https://www.revosax.sachsen.de/federal_laws/1070/redirect) oder auf Grundlage von Ausbildungsregelungen der zuständigen Stellen nach § 66 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect) durchgeführt.
-  - **c)** Zum Zeitpunkt der Antragstellung muss der Nachweis der Eintragung des Ausbildungsvertrags in das Verzeichnis der Berufsausbildungsverhältnisse gemäß § 34 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect) beziehungsweise § 28 der [Handwerksordnung](https://www.revosax.sachsen.de/federal_laws/1070/redirect) bei der nach dem [Berufsbildungsgesetz](https://www.revosax.sachsen.de/federal_laws/83/redirect) zuständigen Stelle im Freistaat Sachsen vorliegen.
+  - **b)** Die Ausbildung wird in einem anerkannten Ausbildungsberuf nach dem [Berufsbildungsgesetz](../../laws/germany/bbig_2005.md) oder der [Handwerksordnung](../../laws/germany/hwo.md) oder auf Grundlage von Ausbildungsregelungen der zuständigen Stellen nach § 66 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md) durchgeführt.
+  - **c)** Zum Zeitpunkt der Antragstellung muss der Nachweis der Eintragung des Ausbildungsvertrags in das Verzeichnis der Berufsausbildungsverhältnisse gemäß § 34 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md) beziehungsweise § 28 der [Handwerksordnung](../../laws/germany/hwo.md) bei der nach dem [Berufsbildungsgesetz](../../laws/germany/bbig_2005.md) zuständigen Stelle im Freistaat Sachsen vorliegen.
   - **d)** Der Inhalt der Zusatzqualifikation darf nicht Bestandteil der jeweils geltenden Ausbildungsordnung sein. Er muss aber in einem sachlichen Zusammenhang mit dem Ausbildungsberuf stehen.
 
 ## V. Art und Umfang, Höhe der Zuwendung
@@ -121,7 +121,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **4.** Für Vorhaben nach Ziffer II Nummer 1 Buchstabe c gilt:
   - **a)** Förderanträge können fortlaufend eingereicht werden.
-  - **b)** Der Antrag ist über die nach dem [Berufsbildungsgesetz](https://www.revosax.sachsen.de/federal_laws/83/redirect) zuständige Stelle, die das Vorliegen der Voraussetzungen nach Ziffer IV Nummer 3 prüft, einzureichen.
+  - **b)** Der Antrag ist über die nach dem [Berufsbildungsgesetz](../../laws/germany/bbig_2005.md) zuständige Stelle, die das Vorliegen der Voraussetzungen nach Ziffer IV Nummer 3 prüft, einzureichen.
 
 - **5.** Bei Förderung mittels Kosten je Einheit sind die tatsächlich erbrachten, im Zuwendungsbescheid definierten Bezugseinheiten vor Auszahlung nachzuweisen. Bei einer Pauschalfinanzierung mittels Pauschalsatz (Restkostenpauschale) sind die im Zuwendungsbescheid definierten Kosten, die als Berechnungsgrundlage für die Pauschale dienen, nachzuweisen. Nähere Angaben zu Art und Form der Nachweise sind der Internetseite der Bewilligungsstelle zu entnehmen.
 

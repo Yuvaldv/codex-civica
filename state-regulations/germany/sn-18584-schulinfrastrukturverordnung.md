@@ -71,7 +71,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(3)** Keinen Eingang in die Bemessungsgrundlage finden:
   - **1.** Ausgaben für den Grunderwerb und die Kostengruppe 200 der DIN 276,
   - **2.** Personal- und Sachausgaben des Zuweisungsempfängers,
-  - **3.** Umsatzsteuerbeträge, die nach § 15 des [Umsatzsteuergesetzes](https://www.revosax.sachsen.de/federal_laws/411/redirect) in der Fassung der Bekanntmachung vom 21. Februar 2005 (BGBl. I S. 386), das zuletzt durch Artikel 3 des Gesetzes vom 21. Dezember 2019 (BGBl. I S. 2886) geändert worden ist, in der jeweils geltenden Fassung, als Vorsteuer abziehbar sind,
+  - **3.** Umsatzsteuerbeträge, die nach § 15 des [Umsatzsteuergesetzes](../../laws/germany/ustg_1980.md) in der Fassung der Bekanntmachung vom 21. Februar 2005 (BGBl. I S. 386), das zuletzt durch Artikel 3 des Gesetzes vom 21. Dezember 2019 (BGBl. I S. 2886) geändert worden ist, in der jeweils geltenden Fassung, als Vorsteuer abziehbar sind,
   - **4.** Ausgaben, die ein anderer als der Träger der Maßnahme zu tragen verpflichtet ist,
   - **5.** Ausgaben für Kraftfahrzeugstellplätze mit Ausnahme solcher für Menschen mit Behinderung,
   - **6.** die Kostengruppe 800 der DIN 276,
@@ -118,12 +118,12 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 10a Zuweisungen für das Wohnen für Auszubildende
 
 - **(1)** Enthalten die Zuweisungen Mittel für das Wohnen für Auszubildende, sind die folgenden Absätze zu beachten.
-- **(2)** Eine Förderung wird nur für Wohnheime zur mobilitätsbedingten Unterbringung von jungen Menschen während ihrer beruflichen Ausbildung gewährt, die mit einer Erlaubnis gemäß § 45 des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect) betrieben werden.
+- **(2)** Eine Förderung wird nur für Wohnheime zur mobilitätsbedingten Unterbringung von jungen Menschen während ihrer beruflichen Ausbildung gewährt, die mit einer Erlaubnis gemäß § 45 des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md) betrieben werden.
 - **(3)** Der Zuweisungsempfänger hat auf etwaigen Bauschildern auch auf die Förderung aus Mitteln des Bundes hinzuweisen.
 - **(4)** Der Zuweisungsbescheid wird mit einer Nebenbestimmung erlassen, die gewährleistet, dass die geförderten Wohnheimplätze während der Dauer der Zweckbindung nur von solchen Schülerinnen und Schülern belegt werden, die in Textform versichert haben, sich aufgrund ihrer finanziellen Verhältnisse nicht anderweitig mit Wohnraum am Schulort versorgen zu können.
 - **(5)** § 5 sowie § 7 Absatz 2 Satz 1 und 2 finden keine Anwendung.
 - **(6)** <sup>1</sup>Es ist ein schriftlicher Antrag erforderlich, der die in § 7 Absatz 2 Satz 3 geforderten Angaben enthält. <sup>2</sup>Ergänzend enthält jeder Antrag folgende weitere Angaben:
-  - **1.** die zu modernisierende oder neu zu errichtende Wohnfläche auf der Grundlage einer Berechnung der Wohnfläche nach der [Wohnflächenverordnung](https://www.revosax.sachsen.de/federal_laws/1043/redirect) vom 25. November 2003 (BGBl. I S. 2346), in der jeweils geltenden Fassung,
+  - **1.** die zu modernisierende oder neu zu errichtende Wohnfläche auf der Grundlage einer Berechnung der Wohnfläche nach der [Wohnflächenverordnung](../../regulations/germany/woflv.md) vom 25. November 2003 (BGBl. I S. 2346), in der jeweils geltenden Fassung,
   - **2.** die Zahl der zu modernisierenden oder neu zu errichtenden Wohnheimplätze einschließlich der Angaben, in welcher Zahl sie
     - **a)** vollständig barrierefrei oder
     - **b)** uneingeschränkt mit dem Rollstuhl nutzbar
@@ -142,8 +142,8 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## [Anlage<br/>Kostenkennwerte](https://www.revosax.sachsen.de/attachments/32662)
 
-- **1** § 1 geändert durch [Verordnung vom 21. August 2024](https://www.revosax.sachsen.de/vorschrift/21016) (SächsGVBl. S. 814)
+- **1** § 1 geändert durch [Verordnung vom 21. August 2024](./sn-21016-aend-schulinfravo.md) (SächsGVBl. S. 814)
 
-- **2** § 7 geändert durch [Verordnung vom 21. August 2024](https://www.revosax.sachsen.de/vorschrift/21016) (SächsGVBl. S. 814)
+- **2** § 7 geändert durch [Verordnung vom 21. August 2024](./sn-21016-aend-schulinfravo.md) (SächsGVBl. S. 814)
 
-- **3** § 10a eingefügt durch [Verordnung vom 21. August 2024](https://www.revosax.sachsen.de/vorschrift/21016) (SächsGVBl. S. 814)
+- **3** § 10a eingefügt durch [Verordnung vom 21. August 2024](./sn-21016-aend-schulinfravo.md) (SächsGVBl. S. 814)

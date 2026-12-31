@@ -19,12 +19,12 @@ generated_by: "pipeline/germany/saxony.py"
 - Vom 27. Oktober 2008
 
 - Es wird verordnet aufgrund von
-  - **1.** § 74 Abs. 2 des [Personenstandsgesetzes](https://www.revosax.sachsen.de/federal_laws/306/redirect) ([PStG](https://www.revosax.sachsen.de/federal_laws/306/redirect)) vom 19. Februar 2007 (BGBl. I S. 122), das durch Artikel 2 Abs. 2 des Gesetzes vom 13. März 2008 (BGBl. I S. 313, 314) geändert worden ist, und
-  - **2.** § 1316 Abs. 1 Nr. 1 Satz 3, § 1600 Abs. 6 Satz 2 des [Bürgerlichen Gesetzbuchs](https://www.revosax.sachsen.de/federal_laws/94/redirect) ([BGB](https://www.revosax.sachsen.de/federal_laws/94/redirect)) in der Fassung der Bekanntmachung vom 2. Januar 2002 (BGBl. I S. 42, 2909, 2003 I S. 738), das zuletzt durch Artikel 6 des Gesetzes vom 12. August 2008 (BGBl. I S. 1666, 1669) geändert worden ist:
+  - **1.** § 74 Abs. 2 des [Personenstandsgesetzes](../../laws/germany/pstg.md) ([PStG](../../laws/germany/pstg.md)) vom 19. Februar 2007 (BGBl. I S. 122), das durch Artikel 2 Abs. 2 des Gesetzes vom 13. März 2008 (BGBl. I S. 313, 314) geändert worden ist, und
+  - **2.** § 1316 Abs. 1 Nr. 1 Satz 3, § 1600 Abs. 6 Satz 2 des [Bürgerlichen Gesetzbuchs](../../laws/germany/bgb.md) ([BGB](../../laws/germany/bgb.md)) in der Fassung der Bekanntmachung vom 2. Januar 2002 (BGBl. I S. 42, 2909, 2003 I S. 738), das zuletzt durch Artikel 6 des Gesetzes vom 12. August 2008 (BGBl. I S. 1666, 1669) geändert worden ist:
 
 ### § 1
 
-- Die der Staatsregierung durch § 74 Abs. 1 Nr. 1, 2, 4 und 5 [PStG](https://www.revosax.sachsen.de/federal_laws/306/redirect) sowie § 1316 Abs. 1 Nr. 1 Satz 2 und § 1600 Abs. 6 Satz 1 [BGB](https://www.revosax.sachsen.de/federal_laws/94/redirect) erteilten Ermächtigungen zum Erlass von Rechtsverordnungen werden auf das Staatsministerium des Innern übertragen.
+- Die der Staatsregierung durch § 74 Abs. 1 Nr. 1, 2, 4 und 5 [PStG](../../laws/germany/pstg.md) sowie § 1316 Abs. 1 Nr. 1 Satz 2 und § 1600 Abs. 6 Satz 1 [BGB](../../laws/germany/bgb.md) erteilten Ermächtigungen zum Erlass von Rechtsverordnungen werden auf das Staatsministerium des Innern übertragen.
 
 ### § 2
 

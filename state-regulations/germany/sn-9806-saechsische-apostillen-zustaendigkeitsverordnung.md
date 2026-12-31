@@ -21,9 +21,9 @@ generated_by: "pipeline/germany/saxony.py"
 - Rechtsbereinigt mit Stand vom 30. November 2014
 
 - Es wird verordnet aufgrund von
-  - **1.** Artikel 2 Abs. 1 und 2 des [Gesetzes zu dem Haager Übereinkommen vom 5. Oktober 1961 zur Befreiung ausländischer öffentlicher Urkunden von der Legalisation](https://www.revosax.sachsen.de/federal_laws/409/redirect) vom 21. Juni 1965 (BGBl. II S. 875), das zuletzt durch Artikel 7 des Gesetzes vom 23. Juni 1970 (BGBl. I S. 805) geändert worden ist,
-  - **2.** Artikel 2 Abs. 1 des [Gesetzes zu dem Vertrag vom 7. Juni 1969 zwischen der Bundesrepublik Deutschland und der Italienischen Republik über den Verzicht auf die Legalisation von Urkunden](https://www.revosax.sachsen.de/federal_laws/996/redirect) vom 30. Juli 1974 (BGBl. II S. 1069),
-  - **3.** Artikel 2 Abs. 1 des [Gesetzes zu dem Abkommen vom 13. Mai 1975 zwischen der Bundesrepublik Deutschland und dem Königreich Belgien über die Befreiung öffentlicher Urkunden von der Legalisation](https://www.revosax.sachsen.de/federal_laws/995/redirect) vom 25. Juni 1980 (BGBl. II S. 813):
+  - **1.** Artikel 2 Abs. 1 und 2 des [Gesetzes zu dem Haager Übereinkommen vom 5. Oktober 1961 zur Befreiung ausländischer öffentlicher Urkunden von der Legalisation](../../laws/germany/urkbefr_bkg_haag.md) vom 21. Juni 1965 (BGBl. II S. 875), das zuletzt durch Artikel 7 des Gesetzes vom 23. Juni 1970 (BGBl. I S. 805) geändert worden ist,
+  - **2.** Artikel 2 Abs. 1 des [Gesetzes zu dem Vertrag vom 7. Juni 1969 zwischen der Bundesrepublik Deutschland und der Italienischen Republik über den Verzicht auf die Legalisation von Urkunden](../../laws/germany/urkbefritag.md) vom 30. Juli 1974 (BGBl. II S. 1069),
+  - **3.** Artikel 2 Abs. 1 des [Gesetzes zu dem Abkommen vom 13. Mai 1975 zwischen der Bundesrepublik Deutschland und dem Königreich Belgien über die Befreiung öffentlicher Urkunden von der Legalisation](../../laws/germany/urkbefrbelg.md) vom 25. Juni 1980 (BGBl. II S. 813):
 
 ### § 1  Zuständigkeiten für die Erteilung der Apostille
 
@@ -34,7 +34,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 2  Zuständigkeiten aufgrund bilateraler völkerrechtlicher Verträge mit Belgien und Italien
 
-- Als zuständige Behörde für die Beglaubigung von Urkunden nach Artikel 2 des Vertrages zwischen der Bundesrepublik Deutschland und der Italienischen Republik über den [Verzicht auf die Legalisation von Urkunden](https://www.revosax.sachsen.de/federal_laws/861/redirect) vom 7. Juni 1969 (BGBl. 1974 II S. 1071) und nach Artikel 3 des Abkommens zwischen der Bundesrepublik Deutschland und dem Königreich Belgien über die Befreiung öffentlicher Urkunden von der Legalisation vom 13. Mai 1975 (BGBl. 1980 II S. 815) wird die Landesdirektion Sachsen bestimmt.<sup>2</sup>
+- Als zuständige Behörde für die Beglaubigung von Urkunden nach Artikel 2 des Vertrages zwischen der Bundesrepublik Deutschland und der Italienischen Republik über den [Verzicht auf die Legalisation von Urkunden](http://www.gesetze-im-internet.de/urkbefrvtr_ita/) vom 7. Juni 1969 (BGBl. 1974 II S. 1071) und nach Artikel 3 des Abkommens zwischen der Bundesrepublik Deutschland und dem Königreich Belgien über die Befreiung öffentlicher Urkunden von der Legalisation vom 13. Mai 1975 (BGBl. 1980 II S. 815) wird die Landesdirektion Sachsen bestimmt.<sup>2</sup>
 
 ### § 3  Inkrafttreten
 

@@ -20,16 +20,16 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Rechtsbereinigt mit Stand vom 2. März 2012
 
-- Auf Grund von Artikel 297 Abs. 1 und 2 des Einführungsgesetzes zum [Strafgesetzbuch](https://www.revosax.sachsen.de/federal_laws/372/redirect) ([EGStGB](https://www.revosax.sachsen.de/federal_laws/142/redirect)) vom 2. März 1974 (BGB1. I S. 469), zuletzt geändert durch Anlage I, Kapitel III, Sachgebiet C, Abschnitt II Nr. 1 des [Einigungsvertragsgesetzes](https://www.revosax.sachsen.de/federal_laws/147/redirect) vom 23. September 1990 (BGB1. II. S. 885), wird verordnet:
+- Auf Grund von Artikel 297 Abs. 1 und 2 des Einführungsgesetzes zum [Strafgesetzbuch](../../laws/germany/stgb.md) ([EGStGB](../../laws/germany/stgbeg.md)) vom 2. März 1974 (BGB1. I S. 469), zuletzt geändert durch Anlage I, Kapitel III, Sachgebiet C, Abschnitt II Nr. 1 des [Einigungsvertragsgesetzes](../../laws/germany/einigvtrg.md) vom 23. September 1990 (BGB1. II. S. 885), wird verordnet:
 
 ### § 1  Allgemeines Verbot der Prostitution
 
 - **(1)** In Gemeinden bis zu 50 000 Einwohnern ist es verboten, der Prostitution nachzugehen.
-- **(2)** <sup>1</sup>Zuwiderhandlungen gegen das Verbot des Absatzes 1 können als Ordnungswidrigkeiten nach § 120 Abs. 1 Nr. 1 des [Gesetzes über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect) geahndet werden.<br/><sup>2</sup>Beharrliche Zuwiderhandlungen stellen eine Straftat nach § 184e des [Strafgesetzbuches](https://www.revosax.sachsen.de/federal_laws/372/redirect) dar. <sup>1</sup>
+- **(2)** <sup>1</sup>Zuwiderhandlungen gegen das Verbot des Absatzes 1 können als Ordnungswidrigkeiten nach § 120 Abs. 1 Nr. 1 des [Gesetzes über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md) geahndet werden.<br/><sup>2</sup>Beharrliche Zuwiderhandlungen stellen eine Straftat nach § 184e des [Strafgesetzbuches](../../laws/germany/stgb.md) dar. <sup>1</sup>
 
 ### § 2  Übertragung von Ermächtigungen zum Erlaß von Rechtsverordnungen
 
-- Die der Sächsischen Staatsregierung erteilten Ermächtigungen zum Erlaß von Rechtsverordnungen nach Artikel 297 Abs. 1 Satz 1 Nr. 2 und 3 [EGStGB](https://www.revosax.sachsen.de/federal_laws/142/redirect) werden für Gemeinden mit mehr als 50 000 Einwohnern auf die Landesdirektion Sachsen übertragen.  <sup>2</sup>
+- Die der Sächsischen Staatsregierung erteilten Ermächtigungen zum Erlaß von Rechtsverordnungen nach Artikel 297 Abs. 1 Satz 1 Nr. 2 und 3 [EGStGB](../../laws/germany/stgbeg.md) werden für Gemeinden mit mehr als 50 000 Einwohnern auf die Landesdirektion Sachsen übertragen.  <sup>2</sup>
 
 ### § 3  Inkrafttreten
 

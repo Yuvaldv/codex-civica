@@ -46,7 +46,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## III. Zuwendungsempfänger
 
-- Zuwendungsempfänger im Sinne dieser Richtlinie können anerkannte Träger der freien Jugendhilfe entsprechend dem [Achten Buch Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect) ([SGB VIII](https://www.revosax.sachsen.de/federal_laws/355/redirect)) – Kinder- und Jugendhilfe – in der Fassung der Bekanntmachung vom 11. September 2012 (BGBl. I S. 2022), das zuletzt durch Artikel 1 des Gesetzes vom 21. Dezember 2022 (BGBl. I S. 2824) geändert worden ist, sein.
+- Zuwendungsempfänger im Sinne dieser Richtlinie können anerkannte Träger der freien Jugendhilfe entsprechend dem [Achten Buch Sozialgesetzbuch](../../laws/germany/sgb_8.md) ([SGB VIII](../../laws/germany/sgb_8.md)) – Kinder- und Jugendhilfe – in der Fassung der Bekanntmachung vom 11. September 2012 (BGBl. I S. 2022), das zuletzt durch Artikel 1 des Gesetzes vom 21. Dezember 2022 (BGBl. I S. 2824) geändert worden ist, sein.
 
 ## IV. Zuwendungsvoraussetzungen
 

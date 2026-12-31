@@ -48,7 +48,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Im Sinne dieses Gesetzes sind
   - **1.** „Betreiber“ bis zum Zeitpunkt der Inbetriebnahme auch diejenigen, welche die Genehmigung zur Errichtung einer Anlage im Sinne des § 2 beantragen sowie deren Rechtsnachfolger,
-  - **2.** „Freiflächenanlagen“ jede Solaranlage im Sinne des § 3 Nummer 22 des [Erneuerbare-Energien-Gesetzes](https://www.revosax.sachsen.de/federal_laws/872/redirect).
+  - **2.** „Freiflächenanlagen“ jede Solaranlage im Sinne des § 3 Nummer 22 des [Erneuerbare-Energien-Gesetzes](../../laws/germany/eeg_2014.md).
 
 ### § 2 Zahlungsverpflichtung
 
@@ -68,7 +68,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 4 Höhe und Fälligkeit der Zahlungsverpflichtungen
 
-- **(1)** Die Höhe der kalenderjährlichen Zahlung an die Gemeinden beträgt bei Windenergieanlagen, die zwischen dem 1. Januar 2025 und dem 31. Dezember 2025 genehmigt wurden, 0,2 Cent pro Kilowattstunde für die tatsächlich eingespeiste Strommenge sowie die fiktive Strommenge im Sinne von Nummer 7.2 Satz 1 der Anlage 2 des [Erneuerbare-Energien-Gesetzes](https://www.revosax.sachsen.de/federal_laws/872/redirect).
+- **(1)** Die Höhe der kalenderjährlichen Zahlung an die Gemeinden beträgt bei Windenergieanlagen, die zwischen dem 1. Januar 2025 und dem 31. Dezember 2025 genehmigt wurden, 0,2 Cent pro Kilowattstunde für die tatsächlich eingespeiste Strommenge sowie die fiktive Strommenge im Sinne von Nummer 7.2 Satz 1 der Anlage 2 des [Erneuerbare-Energien-Gesetzes](../../laws/germany/eeg_2014.md).
 - **(2)** Die Höhe der kalenderjährlichen Zahlung an die Gemeinden beträgt bei Windenergieanlagen, die ab dem 1. Januar 2026 genehmigt werden, 0,3 Cent pro Kilowattstunde für die tatsächlich eingespeiste Strommenge.
 - **(3)** Die Höhe der kalenderjährlichen Zahlung an die Gemeinden beträgt bei Freiflächenanlagen 0,1 Cent pro Kilowattstunde für die tatsächlich eingespeiste Strommenge.
 - **(4)** <sup>1</sup>Die kalenderjährliche Zahlung muss bis zum 30. Juni des Folgejahres geleistet werden. <sup>2</sup>Innerhalb derselben Frist sind der anspruchsberechtigten Gemeinde die Berechnungsgrundlagen offenzulegen. <sup>3</sup>Im Jahr der Inbetriebnahme der Anlage berechnet sich der Zeitraum nach dem Tag der Inbetriebnahme bis zum 31. Dezember.<sup>2</sup>
@@ -83,7 +83,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **3.** die vergünstigte Lieferung von erneuerbarem Strom oder
   - **4.** eine jährliche Direktzahlung („Strompreisgutschrift“) an die Einwohnerinnen und Einwohner.
 - **(4)** Darüber hinaus kann auch die finanzielle, gesellschaftsrechtliche oder anderweitige Beteiligung von vor Ort aktiven Bürgerenergiegesellschaften vereinbart werden, sofern diese Interesse bekunden.
-- **(5)** Bestandteil einer solchen Vereinbarung kann eine Zahlung auf der Grundlage von § 6 des [Erneuerbare-Energien-Gesetzes](https://www.revosax.sachsen.de/federal_laws/872/redirect) sein.
+- **(5)** Bestandteil einer solchen Vereinbarung kann eine Zahlung auf der Grundlage von § 6 des [Erneuerbare-Energien-Gesetzes](../../laws/germany/eeg_2014.md) sein.
 - **(6)** Für Anlagen, die bis zum 31. Dezember 2024 genehmigt wurden, kann der Betreiber eine Individualvereinbarung gemäß § 5 schließen.
 - **(7)** <sup>1</sup>Der Betreiber hat dem für erneuerbare Energien zuständigen Staatsministerium die Individualvereinbarung innerhalb eines Monats nach ihrem Abschluss vorzulegen. <sup>2</sup>Das für erneuerbare Energien zuständige Staatsministerium ist berechtigt, die Individualvereinbarung zu veröffentlichen.<sup>3</sup>
 

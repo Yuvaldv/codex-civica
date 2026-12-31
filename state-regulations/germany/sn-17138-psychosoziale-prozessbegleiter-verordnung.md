@@ -24,10 +24,10 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1  Anerkennung von Aus- und Weiterbildungen
 
-- **(1)** Eine Aus- oder Weiterbildung nach § 3 Absatz 2 Satz 1 Nummer 2 des [Gesetzes über die psychosoziale Prozessbegleitung im Strafverfahren](https://www.revosax.sachsen.de/federal_laws/1004/redirect) kann anerkannt werden, wenn
+- **(1)** Eine Aus- oder Weiterbildung nach § 3 Absatz 2 Satz 1 Nummer 2 des [Gesetzes über die psychosoziale Prozessbegleitung im Strafverfahren](../../laws/germany/psychpbg.md) kann anerkannt werden, wenn
   - **1.** ihr ein geeignetes didaktisches und methodisches Konzept zugrunde liegt,
   - **2.** ihre Form, Dauer und Teilnehmerzahl so bemessen sind, dass die angestrebten Lernziele erreicht werden können, und
-  - **3.** die in ihr vermittelten Inhalte die Teilnehmer befähigen, selbständig fachlich angemessene psychosoziale Prozessbegleitung unter Einhaltung der den §§ 2 und 3 des [Gesetzes über die psychosoziale Prozessbegleitung im Strafverfahren](https://www.revosax.sachsen.de/federal_laws/1004/redirect) zugrunde liegenden Standards durchzuführen.
+  - **3.** die in ihr vermittelten Inhalte die Teilnehmer befähigen, selbständig fachlich angemessene psychosoziale Prozessbegleitung unter Einhaltung der den §§ 2 und 3 des [Gesetzes über die psychosoziale Prozessbegleitung im Strafverfahren](../../laws/germany/psychpbg.md) zugrunde liegenden Standards durchzuführen.
 - **(2)** <sup>1</sup>Zu den nach Absatz 1 Nummer 3 zu vermittelnden Inhalten gehören mindestens die für die psychosoziale Prozessbegleitung relevanten Kenntnisse
   - **1.** der rechtlichen Grundlagen und Grundsätze des Strafverfahrens sowie weiterer für die Opfer von Straftaten relevanten Rechtsgebiete,
   - **2.** der Viktimologie, insbesondere Kenntnisse zu den besonderen Bedürfnissen spezieller Opfergruppen,
@@ -75,9 +75,9 @@ generated_by: "pipeline/germany/saxony.py"
     - **–** Aussagepsychologische Begutachtung
     - **–** das Hauptverfahren
     - **–** Stellung der psychosozialen Prozessbegleitung im Strafverfahren
-    - **–** Möglichkeiten der Entschädigung (einschließlich Ansprüchen nach dem [Opferentschädigungsgesetz](https://www.revosax.sachsen.de/federal_laws/523/redirect)), Schadensersatz und Schmerzensgeld (einschließlich der möglichen Kostenfolgen für Verletzte)
+    - **–** Möglichkeiten der Entschädigung (einschließlich Ansprüchen nach dem [Opferentschädigungsgesetz](http://www.gesetze-im-internet.de/oeg/)), Schadensersatz und Schmerzensgeld (einschließlich der möglichen Kostenfolgen für Verletzte)
     - **–** Täter-Opfer-Ausgleich
-    - **–** Grundlagen weiterer opferrelevanter Rechtsgebiete, zum Beispiel Familien-/Zivilrecht einschließlich [Gewaltschutzgesetz](https://www.revosax.sachsen.de/federal_laws/452/redirect)
+    - **–** Grundlagen weiterer opferrelevanter Rechtsgebiete, zum Beispiel Familien-/Zivilrecht einschließlich [Gewaltschutzgesetz](../../laws/germany/gewschg.md)
     - **–** Grundlagen des Datenschutzes und der Vertraulichkeit
   - **2.** Viktimologie
     - **a)** Viktimologische Grundlagen

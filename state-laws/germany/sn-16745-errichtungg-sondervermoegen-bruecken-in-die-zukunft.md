@@ -29,7 +29,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 2  Zweck und Mittelverwendung des Fonds
 
 - **(1)** Der Fonds dient der ergänzenden Förderung von kommunalen Investitionen im Freistaat Sachsen.
-- **(2)** Die konkrete Mittelverwendung des Fonds richtet sich insbesondere nach den Bestimmungen des [Kommunalinvestitionsförderungsgesetzes](https://www.revosax.sachsen.de/federal_laws/1027/redirect) vom 24. Juni 2015 (BGBl. I S. 974, 975), das zuletzt durch Artikel 3 des Gesetzes vom 10. September 2021 (BGBl. I S. 4147) geändert worden ist, und den hierzu abgeschlossenen Verwaltungsvereinbarungen sowie dem [Sächsischen Investitionskraftstärkungsgesetz](./sn-16746-saechsisches-investitionskraftstaerkungsgesetz.md) vom 16. Dezember 2015 (SächsGVBl. S. 656, 657), das zuletzt durch Artikel 5 des Gesetzes vom 20. Dezember 2022 (SächsGVBl. S. 743) geändert worden ist, in der jeweils geltenden Fassung.
+- **(2)** Die konkrete Mittelverwendung des Fonds richtet sich insbesondere nach den Bestimmungen des [Kommunalinvestitionsförderungsgesetzes](../../laws/germany/kinvfg.md) vom 24. Juni 2015 (BGBl. I S. 974, 975), das zuletzt durch Artikel 3 des Gesetzes vom 10. September 2021 (BGBl. I S. 4147) geändert worden ist, und den hierzu abgeschlossenen Verwaltungsvereinbarungen sowie dem [Sächsischen Investitionskraftstärkungsgesetz](./sn-16746-saechsisches-investitionskraftstaerkungsgesetz.md) vom 16. Dezember 2015 (SächsGVBl. S. 656, 657), das zuletzt durch Artikel 5 des Gesetzes vom 20. Dezember 2022 (SächsGVBl. S. 743) geändert worden ist, in der jeweils geltenden Fassung.
 - **(3)** Die Ausgaben für die Abwicklung trägt der Fonds.<sup>1</sup>
 
 ### § 3  Stellung im Rechtsverkehr
@@ -38,7 +38,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 4  Vermögen des Fonds, Finanzierung und Verpflichtungsermächtigung
 
-- **(1)** Dem Fonds fließen alle dem Freistaat Sachsen nach dem [Kommunalinvestitionsförderungsgesetz](https://www.revosax.sachsen.de/federal_laws/1027/redirect) gewährten Mittel direkt zu.
+- **(1)** Dem Fonds fließen alle dem Freistaat Sachsen nach dem [Kommunalinvestitionsförderungsgesetz](../../laws/germany/kinvfg.md) gewährten Mittel direkt zu.
 - **(2)** Der Fonds erhält folgende Zuführungen aus dem Staatshaushalt:
   - **1.** Zuführungen in Höhe von 342 000 000 Euro im Haushaltsjahr 2015,
   - **2.** Zuführungen nach § 29 des [Sächsischen Finanzausgleichsgesetzes](https://www.revosax.sachsen.de/vorschrift/5402#p29) in der Fassung der Bekanntmachung vom 23. April 2021 (SächsGVBl. S. 487), das durch Artikel 2 des Gesetzes vom 20. Dezember 2022 (SächsGVBl. S. 743) geändert worden ist, in der jeweils geltenden Fassung,

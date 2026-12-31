@@ -133,10 +133,10 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## [Übersichtskarte](https://www.revosax.sachsen.de/GetAttachment.link?id=2560)
 
-- **1** § 5 geändert durch [Verordnung vom 26. März 2019](https://www.revosax.sachsen.de/vorschrift/19714) (SächsGVBl. S. 262)
+- **1** § 5 geändert durch [Verordnung vom 26. März 2019](./sn-19714-aend-vp-np-zittauer-gebirge.md) (SächsGVBl. S. 262)
 
-- **2** § 6 geändert durch [Verordnung vom 26. März 2019](https://www.revosax.sachsen.de/vorschrift/19714) (SächsGVBl. S. 262)
+- **2** § 6 geändert durch [Verordnung vom 26. März 2019](./sn-19714-aend-vp-np-zittauer-gebirge.md) (SächsGVBl. S. 262)
 
 - **3** § 7 geändert durch [Verordnung vom 20. März 2008](https://www.revosax.sachsen.de/Text.link?stid=11945) (SächsGVBl. S. 291)
 
-- **4** § 8 geändert durch [Verordnung vom 26. März 2019](https://www.revosax.sachsen.de/vorschrift/19714) (SächsGVBl. S. 262)
+- **4** § 8 geändert durch [Verordnung vom 26. März 2019](./sn-19714-aend-vp-np-zittauer-gebirge.md) (SächsGVBl. S. 262)

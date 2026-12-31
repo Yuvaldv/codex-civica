@@ -27,8 +27,8 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 1  Zuständigkeit des Staatsministeriums des Innern
 
 - Das Staatsministerium des Innern ist zuständig für die Vorbereitung und Durchführung der Förderung von Maßnahmen
-  - **1.** nach § 96 des [Bundesvertriebenengesetzes](https://www.revosax.sachsen.de/federal_laws/119/redirect) in der Fassung der Bekanntmachung vom 10. August 2007 (BGBl. I S. 1902), das zuletzt durch Artikel 162 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, in der jeweils geltenden Fassung, und
-  - **2.** in Angelegenheiten des Sports, einschließlich der nicht dem [Achten Buch Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect) – Kinder und Jugendhilfe – in der Fassung der Bekanntmachung vom 11. September 2012 (BGBl. I S. 2022), das zuletzt durch zuletzt durch Artikel 12 des Gesetzes vom 24. Juni 2022 (BGBl. I S. 959) geändert worden ist, in der jeweils geltenden Fassung, unterliegenden Sportarbeit mit Jugendlichen, wie
+  - **1.** nach § 96 des [Bundesvertriebenengesetzes](../../laws/germany/bvfg.md) in der Fassung der Bekanntmachung vom 10. August 2007 (BGBl. I S. 1902), das zuletzt durch Artikel 162 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, in der jeweils geltenden Fassung, und
+  - **2.** in Angelegenheiten des Sports, einschließlich der nicht dem [Achten Buch Sozialgesetzbuch](../../laws/germany/sgb_8.md) – Kinder und Jugendhilfe – in der Fassung der Bekanntmachung vom 11. September 2012 (BGBl. I S. 2022), das zuletzt durch zuletzt durch Artikel 12 des Gesetzes vom 24. Juni 2022 (BGBl. I S. 959) geändert worden ist, in der jeweils geltenden Fassung, unterliegenden Sportarbeit mit Jugendlichen, wie
     - **a)** Breitensport, einschließlich des Behindertenbreitensports,
     - **b)** nationalen und internationalen Sportmeisterschaften,
     - **c)** Großsportveranstaltungen,

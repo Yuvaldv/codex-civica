@@ -24,11 +24,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1  Errichtung und Aufgaben der Landesregulierungsbehörde
 
-- <sup>1</sup>Dieses Gesetz gilt für die Durchführung der Aufgaben nach § 54 Abs. 2 des Gesetzes über die Elektrizitäts- und Gasversorgung ([Energiewirtschaftsgesetz](https://www.revosax.sachsen.de/federal_laws/154/redirect) – [EnWG](https://www.revosax.sachsen.de/federal_laws/154/redirect)) vom 7. Juli 2005 (BGBl. I S. 1970, 3621), das zuletzt durch Artikel 3 des Gesetzes vom 16. Januar 2012 (BGBl. I S. 74, 88) geändert worden ist, in der jeweils geltenden Fassung, durch die Landesregulierungsbehörde, die beim Sächsischen Staatsministerium für Wirtschaft, Arbeit und Verkehr errichtet ist. <sup>2</sup>Sie führt die Bezeichnung „Landesregulierungsbehörde beim Sächsischen Staatsministerium für Wirtschaft, Arbeit und Verkehr“.
+- <sup>1</sup>Dieses Gesetz gilt für die Durchführung der Aufgaben nach § 54 Abs. 2 des Gesetzes über die Elektrizitäts- und Gasversorgung ([Energiewirtschaftsgesetz](../../laws/germany/enwg_2005.md) – [EnWG](../../laws/germany/enwg_2005.md)) vom 7. Juli 2005 (BGBl. I S. 1970, 3621), das zuletzt durch Artikel 3 des Gesetzes vom 16. Januar 2012 (BGBl. I S. 74, 88) geändert worden ist, in der jeweils geltenden Fassung, durch die Landesregulierungsbehörde, die beim Sächsischen Staatsministerium für Wirtschaft, Arbeit und Verkehr errichtet ist. <sup>2</sup>Sie führt die Bezeichnung „Landesregulierungsbehörde beim Sächsischen Staatsministerium für Wirtschaft, Arbeit und Verkehr“.
 
 ### § 2  Unabhängigkeit der Landesregulierungsbehörde
 
-- **(1)** <sup>1</sup>Die Landesregulierungsbehörde sowie die dort eingesetzten Beschäftigten sind bei der Wahrnehmung der Aufgaben nach § 54 Abs. 2 [EnWG](https://www.revosax.sachsen.de/federal_laws/154/redirect) an Weisungen von Stellen außerhalb der Landesregulierungsbehörde nicht gebunden und nur dem Gesetz unterworfen. <sup>2</sup>Sie üben ihre Tätigkeit unabhängig von Unternehmen und Marktinteressen aus.
+- **(1)** <sup>1</sup>Die Landesregulierungsbehörde sowie die dort eingesetzten Beschäftigten sind bei der Wahrnehmung der Aufgaben nach § 54 Abs. 2 [EnWG](../../laws/germany/enwg_2005.md) an Weisungen von Stellen außerhalb der Landesregulierungsbehörde nicht gebunden und nur dem Gesetz unterworfen. <sup>2</sup>Sie üben ihre Tätigkeit unabhängig von Unternehmen und Marktinteressen aus.
 - **(2)** Die Dienstaufsicht über die bei der Landesregulierungsbehörde Beschäftigten obliegt dem Sächsischen Staatsministerium für Wirtschaft, Arbeit und Verkehr.
 
 ### § 3  Besetzung der Landesregulierungsbehörde
@@ -43,7 +43,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 5  Verfahren vor der Landesregulierungsbehörde
 
-- <sup>1</sup>Für das Verfahren vor der Landesregulierungsbehörde gelten die Vorschriften des [Energiewirtschaftsgesetzes](https://www.revosax.sachsen.de/federal_laws/154/redirect) und ergänzend des [Gesetzes zur Regelung des Verwaltungsverfahrens- und des Verwaltungszustellungsrechts für den Freistaat Sachsen (SächsVwVfZG)](https://www.revosax.sachsen.de/Text.link?stid=13851) vom 19. Mai 2010 (SächsGVBl. S. 142), in der jeweils geltenden Fassung. <sup>2</sup>Die Landesregulierungsbehörde erhebt Verwaltungskosten nach dem [Sächsischen Verwaltungskostengesetz](./sn-18086-saechsvwkg.md) vom 5. April 2019 (SächsGVBl. S. 245), in der jeweils geltenden Fassung.<sup>2</sup>
+- <sup>1</sup>Für das Verfahren vor der Landesregulierungsbehörde gelten die Vorschriften des [Energiewirtschaftsgesetzes](../../laws/germany/enwg_2005.md) und ergänzend des [Gesetzes zur Regelung des Verwaltungsverfahrens- und des Verwaltungszustellungsrechts für den Freistaat Sachsen (SächsVwVfZG)](https://www.revosax.sachsen.de/Text.link?stid=13851) vom 19. Mai 2010 (SächsGVBl. S. 142), in der jeweils geltenden Fassung. <sup>2</sup>Die Landesregulierungsbehörde erhebt Verwaltungskosten nach dem [Sächsischen Verwaltungskostengesetz](./sn-18086-saechsvwkg.md) vom 5. April 2019 (SächsGVBl. S. 245), in der jeweils geltenden Fassung.<sup>2</sup>
 
 ### § 6  Inkrafttreten
 

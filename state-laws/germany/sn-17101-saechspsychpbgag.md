@@ -37,7 +37,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 3  Antrag
 
 - **(1)** Die Anerkennung ist schriftlich bei der zuständigen Stelle zu beantragen.
-- **(2)** <sup>1</sup>Mit dem Antrag sind Nachweise vorzulegen, aus denen sich ergibt, dass die in § 1 genannten Anerkennungsvoraussetzungen vorliegen. <sup>2</sup>Die antragstellende Person hat bei der Meldebehörde ein erweitertes Führungszeugnis nach § 30a Absatz 1 Nummer 1 des [Bundeszentralregistergesetzes](https://www.revosax.sachsen.de/federal_laws/123/redirect) in der Fassung der Bekanntmachung vom 21. September 1984 (BGBl. I S. 1229; 1985 I S. 195), das zuletzt durch Artikel 2 Absatz 6 des Gesetzes vom 4. November 2016 (BGBl. I S. 2460) geändert worden ist, in der jeweils geltenden Fassung, zur Vorlage bei der für die Anerkennung zuständigen Stelle zu beantragen.
+- **(2)** <sup>1</sup>Mit dem Antrag sind Nachweise vorzulegen, aus denen sich ergibt, dass die in § 1 genannten Anerkennungsvoraussetzungen vorliegen. <sup>2</sup>Die antragstellende Person hat bei der Meldebehörde ein erweitertes Führungszeugnis nach § 30a Absatz 1 Nummer 1 des [Bundeszentralregistergesetzes](../../laws/germany/bzrg.md) in der Fassung der Bekanntmachung vom 21. September 1984 (BGBl. I S. 1229; 1985 I S. 195), das zuletzt durch Artikel 2 Absatz 6 des Gesetzes vom 4. November 2016 (BGBl. I S. 2460) geändert worden ist, in der jeweils geltenden Fassung, zur Vorlage bei der für die Anerkennung zuständigen Stelle zu beantragen.
 
 ### § 4  Befristung, Auflagen
 
@@ -50,7 +50,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 6  Verzeichnis
 
-- Die für die Anerkennung des psychosozialen Prozessbegleiters zuständige Stelle führt für den Freistaat Sachsen ein Verzeichnis der anerkannten psychosozialen Prozessbegleiter, aus dem das nach § 406g Absatz 3 der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) für die Beiordnung zuständige Gericht den psychosozialen Prozessbegleiter auswählen soll.
+- Die für die Anerkennung des psychosozialen Prozessbegleiters zuständige Stelle führt für den Freistaat Sachsen ein Verzeichnis der anerkannten psychosozialen Prozessbegleiter, aus dem das nach § 406g Absatz 3 der [Strafprozessordnung](../../laws/germany/stpo.md) für die Beiordnung zuständige Gericht den psychosozialen Prozessbegleiter auswählen soll.
 
 ### § 7  Pflicht zur Verschwiegenheit
 

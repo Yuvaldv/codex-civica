@@ -59,7 +59,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **b)** am Tag der Arbeit (1. Mai),
   - **c)** am Tag der Befreiung vom Nationalsozialismus und der Beendigung des Zweiten Weltkriegs in Europa (8. Mai),
   - **d)** am Europatag der Europäischen Union (9. Mai),
-  - **e)** am Jahrestag der Verkündung des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) (23. Mai),
+  - **e)** am Jahrestag der Verkündung des [Grundgesetzes](../../laws/germany/gg.md) (23. Mai),
   - **f)** am Jahrestag des Landtagsbeschlusses zur Verfassung des Freistaates Sachsen (26. Mai),
   - **g)** am Nationalen Veteranentag (15. Juni),
   - **h)** am Jahrestag des 17. Juni 1953,

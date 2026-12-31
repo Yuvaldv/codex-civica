@@ -62,7 +62,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **3.** Wer eine Zuwendung erhält, hat einen Eigenanteil zu erbringen. Soweit in dieser Richtlinie nichts anderes bestimmt ist, beträgt der Eigenanteil 5 Prozent der zuwendungsfähigen Ausgaben. Ausnahmen davon sind zulässig, wenn bezogen auf den Zuwendungszweck ein übergeordnetes staatliches Interesse besteht, eine Mitfinanzierung durch den Antragstellenden nicht zumutbar ist und dieser kein wirtschaftliches Eigeninteresse verfolgt. Über die Ermäßigung von Eigenanteilen entscheidet die Bewilligungsstelle nach pflichtgemäßem Ermessen auf der Grundlage von näheren Vorgaben des für Gleichstellung zuständigen Staatsministeriums an die Bewilligungsbehörde, die jeweils zum 31. Juli eines jeden Jahres ergehen.
 
-- **4.** Als Eigenanteile gelten auch projektbezogene unbare Leistungen. Diese können als Arbeitsleistungen in Form von unbezahlten freiwilligen Arbeitsstunden erfolgen, wobei nur unterstützendes ehrenamtliches Engagement berücksichtigt werden kann, nicht jedoch Arbeitsleistungen als Fachkraft; die Stundenbewertung entspricht der Höhe des jeweils gültigen Mindestlohns gemäß § 1 Absatz 2 des [Mindestlohngesetzes](https://www.revosax.sachsen.de/federal_laws/989/redirect) vom 11. August 2014, das zuletzt durch Artikel 2 Absatz 1 des Gesetzes vom 10. Juli 2020 (BGBl. I S. 1657) geändert worden ist. Ferner können Sachleistungen in Form von Raummieten als solche unbaren Leistungen angesehen werden. Der Mietpreis richtet sich nach dem gültigen Wert gemäß Mietspiegel beziehungsweise ortsüblicher Miete.
+- **4.** Als Eigenanteile gelten auch projektbezogene unbare Leistungen. Diese können als Arbeitsleistungen in Form von unbezahlten freiwilligen Arbeitsstunden erfolgen, wobei nur unterstützendes ehrenamtliches Engagement berücksichtigt werden kann, nicht jedoch Arbeitsleistungen als Fachkraft; die Stundenbewertung entspricht der Höhe des jeweils gültigen Mindestlohns gemäß § 1 Absatz 2 des [Mindestlohngesetzes](../../laws/germany/milog.md) vom 11. August 2014, das zuletzt durch Artikel 2 Absatz 1 des Gesetzes vom 10. Juli 2020 (BGBl. I S. 1657) geändert worden ist. Ferner können Sachleistungen in Form von Raummieten als solche unbaren Leistungen angesehen werden. Der Mietpreis richtet sich nach dem gültigen Wert gemäß Mietspiegel beziehungsweise ortsüblicher Miete.
 
 - **5.** Der Wert der unbaren Leistungen darf 5 500 Euro pro Projekt und Jahr nicht übersteigen. Der Wert der unbaren Leistungen muss im Einzelnen in der Antragstellung und im Verwendungsnachweisverfahren dargestellt werden.
 
@@ -249,16 +249,16 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **5.1** Zuwendungszweck
   - Ziele der Förderung sind:
-  - **a)** das kategorienübergreifende Aufzeigen und Bekämpfen von Diskriminierung bezogen auf die Kategorien des § 1 des [Allgemeinen Gleichbehandlungsgesetzes](https://www.revosax.sachsen.de/federal_laws/1122/redirect) vom 14. August 2006 (BGBl. I S. 1897), das zuletzt durch Artikel 8 des Gesetzes vom 3. April 2013 (BGBl. I S. 610) geändert worden ist, in der jeweils geltenden Fassung,
+  - **a)** das kategorienübergreifende Aufzeigen und Bekämpfen von Diskriminierung bezogen auf die Kategorien des § 1 des [Allgemeinen Gleichbehandlungsgesetzes](../../laws/germany/agg.md) vom 14. August 2006 (BGBl. I S. 1897), das zuletzt durch Artikel 8 des Gesetzes vom 3. April 2013 (BGBl. I S. 610) geändert worden ist, in der jeweils geltenden Fassung,
   - **b)** das Begleiten und Unterstützen sowie die Förderung der Selbstbehauptung (Empowerment) von Personen mit Diskriminierungserfahrung,
   - **c)** das Unterstützen und Qualifizieren von Beratungs- und Betreuungsangeboten, Selbsthilfegruppen, Organisationen und Unternehmen in Bezug auf den intersektional ausgerichteten Abbau von Diskriminierung sowie Netzwerkarbeit für die horizontale Antidiskriminierungsarbeit.
 
 - **5.2** Gegenstand der Förderung
   - Gefördert werden für die kategorienübergreifende Antidiskriminierungsarbeit bedeutsame Vorhaben, insbesondere:
-  - **a)** überregionale Antidiskriminierungsvorhaben mit Bezug zu mehr als zwei diskriminierungsrelevanten Kategorien des § 1 des [Allgemeinen Gleichbehandlungsgesetzes](https://www.revosax.sachsen.de/federal_laws/1122/redirect) vom 14. August 2006 (BGBl. I S. 1897), das zuletzt durch Artikel 8 des Gesetzes vom 3. April 2013 (BGBl. I S. 610) geändert worden ist, in der jeweils geltenden Fassung,
+  - **a)** überregionale Antidiskriminierungsvorhaben mit Bezug zu mehr als zwei diskriminierungsrelevanten Kategorien des § 1 des [Allgemeinen Gleichbehandlungsgesetzes](../../laws/germany/agg.md) vom 14. August 2006 (BGBl. I S. 1897), das zuletzt durch Artikel 8 des Gesetzes vom 3. April 2013 (BGBl. I S. 610) geändert worden ist, in der jeweils geltenden Fassung,
   - **b)** landesweit bedeutsame Antidiskriminierungsvorhaben mit Bezug zu mehr als zwei diskriminierungsrelevanten Kategorien,
   - **c)** Antidiskriminierungsberatungsstellen mit folgendem Leistungsspektrum:
-    - **aa)** Beratung und Unterstützung von Ratsuchenden, Beistandschaft vor Gericht nach § 23 Absatz 2 des [Allgemeinen Gleichbehandlungsgesetzes](https://www.revosax.sachsen.de/federal_laws/1122/redirect), in der jeweils geltenden Fassung,
+    - **aa)** Beratung und Unterstützung von Ratsuchenden, Beistandschaft vor Gericht nach § 23 Absatz 2 des [Allgemeinen Gleichbehandlungsgesetzes](../../laws/germany/agg.md), in der jeweils geltenden Fassung,
     - **bb)** Informations- und Öffentlichkeitsarbeit,
     - **cc)** Kooperations- und Vernetzungsarbeit,
     - **dd)** Schulungsarbeit sowie Arbeit mit Multiplikatorinnen und Multiplikatoren,
@@ -444,7 +444,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **b)** Die Interventions- und Koordinierungsstellen stehen Personen aller Geschlechter offen.
   - **c)** Die Interventions- und Koordinierungsstellen arbeiten eng mit der Polizei, den Frauen-, Männer- und Kinderschutzeinrichtungen und den Beratungsstellen für Gewaltausübende zusammen.
   - **d)** Interventions- und Koordinierungsstellen decken folgendes Leistungsspektrum ab:
-    - **aa)** proaktive Beratung der betroffenen Person nach Kriseninterventionen durch die Polizei sowie Beratungs- und Betreuungsarbeit unter Anwendung der Möglichkeiten, die das [Gewaltschutzgesetz](https://www.revosax.sachsen.de/federal_laws/452/redirect) vom 11. Dezember 2001 (BGBl. I S. 3513), das durch Artikel 15 Absatz 18 des Gesetzes vom 4. Mai 2021 (BGBl. I S. 882) geändert worden ist, bietet,
+    - **aa)** proaktive Beratung der betroffenen Person nach Kriseninterventionen durch die Polizei sowie Beratungs- und Betreuungsarbeit unter Anwendung der Möglichkeiten, die das [Gewaltschutzgesetz](../../laws/germany/gewschg.md) vom 11. Dezember 2001 (BGBl. I S. 3513), das durch Artikel 15 Absatz 18 des Gesetzes vom 4. Mai 2021 (BGBl. I S. 882) geändert worden ist, bietet,
     - **bb)** Beratung von Kindern und Jugendlichen, die von häuslicher Gewalt betroffen sind sowie Vermittlung von weiterführenden Hilfen in Kooperation mit den Netzwerken „Kinderschutz und Frühe Hilfen“,
     - **cc)** Kooperations- und Vernetzungsarbeit mit den Polizeidirektionen und -dienststellen sowie weiteren Institutionen und Einrichtungen, die mit der Problematik häuslicher Gewalt sowie der Situation der von häuslicher Gewalt mit betroffenen Kindern konfrontiert sind,
     - **dd)** Schulungsarbeit und Multiplikatorentätigkeiten im Rahmen des Netzwerkes.

@@ -22,7 +22,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## I. Allgemeine Regelungen
 
-- **1.** Der Freistaat Sachsen gewährt nach Maßgabe dieser Richtlinie und nach den haushaltsrechtlichen Bestimmungen, insbesondere der §§ [23](https://www.revosax.sachsen.de/vorschrift/4270#p23) und 44 der [Sächsischen Haushaltsordnung](https://www.revosax.sachsen.de/vorschrift/4270#p44) in der Fassung der Bekanntmachung vom 10. April 2001 (SächsGVBl. S. 153), die zuletzt durch Artikel 1 des Gesetzes vom 21. Mai 2021 (SächsGVBl. S. 578) geändert worden ist, und der [Verwaltungsvorschriften des Sächsischen Staatsministeriums der Finanzen zur Sächsischen Haushaltsordnung](https://www.revosax.sachsen.de/vorschrift/1548) vom 27. Juni 2005 (SächsABl. SDr. S. S 226), die zuletzt durch die Verwaltungsvorschrift vom 23. November 2022 (SächsABl. S. 1423) geändert worden sind, zuletzt enthalten in der Verwaltungsvorschrift vom 6. Dezember 2021 (SächsABl. SDr. S. S 178), in den jeweils geltenden Fassungen, Zuwendungen für Freiwilligendienste. Die Förderung erfolgt unter Beachtung des [Jugendfreiwilligendienstegesetzes](https://www.revosax.sachsen.de/federal_laws/597/redirect) vom 16. Mai 2008 (BGBl. I S. 842), das zuletzt durch Artikel 47 des Gesetzes vom 12. Dezember 2019 (BGBl. I S. 2652) geändert worden ist, in der jeweils geltenden Fassung, sowie der [Verwaltungsvorschrift des Sächsischen Staatsministeriums für Soziales und Verbraucherschutz zur Durchführung von Freiwilligendiensten im Freistaat Sachsen](https://www.revosax.sachsen.de/vorschrift/13956) vom 31. März 2014 (SächsABl. S. 618), zuletzt enthalten in der Verwaltungsvorschrift vom 26. November 2019 (SächsABl. SDr. S. S 404).
+- **1.** Der Freistaat Sachsen gewährt nach Maßgabe dieser Richtlinie und nach den haushaltsrechtlichen Bestimmungen, insbesondere der §§ [23](https://www.revosax.sachsen.de/vorschrift/4270#p23) und 44 der [Sächsischen Haushaltsordnung](https://www.revosax.sachsen.de/vorschrift/4270#p44) in der Fassung der Bekanntmachung vom 10. April 2001 (SächsGVBl. S. 153), die zuletzt durch Artikel 1 des Gesetzes vom 21. Mai 2021 (SächsGVBl. S. 578) geändert worden ist, und der [Verwaltungsvorschriften des Sächsischen Staatsministeriums der Finanzen zur Sächsischen Haushaltsordnung](https://www.revosax.sachsen.de/vorschrift/1548) vom 27. Juni 2005 (SächsABl. SDr. S. S 226), die zuletzt durch die Verwaltungsvorschrift vom 23. November 2022 (SächsABl. S. 1423) geändert worden sind, zuletzt enthalten in der Verwaltungsvorschrift vom 6. Dezember 2021 (SächsABl. SDr. S. S 178), in den jeweils geltenden Fassungen, Zuwendungen für Freiwilligendienste. Die Förderung erfolgt unter Beachtung des [Jugendfreiwilligendienstegesetzes](../../laws/germany/jfdg.md) vom 16. Mai 2008 (BGBl. I S. 842), das zuletzt durch Artikel 47 des Gesetzes vom 12. Dezember 2019 (BGBl. I S. 2652) geändert worden ist, in der jeweils geltenden Fassung, sowie der [Verwaltungsvorschrift des Sächsischen Staatsministeriums für Soziales und Verbraucherschutz zur Durchführung von Freiwilligendiensten im Freistaat Sachsen](https://www.revosax.sachsen.de/vorschrift/13956) vom 31. März 2014 (SächsABl. S. 618), zuletzt enthalten in der Verwaltungsvorschrift vom 26. November 2019 (SächsABl. SDr. S. S 404).
 
 - **2.** Ein Anspruch des Antragstellers auf Gewährung der Zuwendung besteht nicht. Vielmehr entscheidet die Bewilligungsbehörde aufgrund ihres pflichtgemäßen Ermessens im Rahmen der verfügbaren Haushaltsmittel.
 
@@ -33,7 +33,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **d)** Fachstelle Freiwilligendienste in Sachsen (Fachstelle),
   - **e)** Einzelprojekte,
   - **f)** Sachsen-Sommer.
-    - Für Projekte des FÖJ sind zusätzlich Förderungen aus Bundesmitteln nach den Richtlinien zur Förderung der Jugendfreiwilligendienste nach dem [Jugendfreiwilligendienstegesetz](https://www.revosax.sachsen.de/federal_laws/597/redirect) sowie des Internationalen Jugendfreiwilligendienstes nach der Richtlinie des Bundesministeriums für Familie, Senioren, Frauen und Jugend vom 20. Dezember 2010 (GMBl 2010, S. 1778 ff) durch den Bund (Förderrichtlinien Jugendfreiwilligendienste – RL-JFD) vom 11. April 2012 (GMBl 2012, S. 174) zu beantragen.
+    - Für Projekte des FÖJ sind zusätzlich Förderungen aus Bundesmitteln nach den Richtlinien zur Förderung der Jugendfreiwilligendienste nach dem [Jugendfreiwilligendienstegesetz](../../laws/germany/jfdg.md) sowie des Internationalen Jugendfreiwilligendienstes nach der Richtlinie des Bundesministeriums für Familie, Senioren, Frauen und Jugend vom 20. Dezember 2010 (GMBl 2010, S. 1778 ff) durch den Bund (Förderrichtlinien Jugendfreiwilligendienste – RL-JFD) vom 11. April 2012 (GMBl 2012, S. 174) zu beantragen.
 
 - **4.** Bewilligungsbehörde ist der Kommunale Sozialverband Sachsen (KSV). Die Formulare zur Antragstellung, zur Statistik sowie zum Verwendungsnachweis werden im Internet bereitgestellt. Die Bewilligungsbehörde ist berechtigt, weitere Unterlagen anzufordern.
 
@@ -58,7 +58,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **1.4** Zuwendungsvoraussetzungen
   - Zuwendungsvoraussetzungen sind:
-  - **a)** die Einhaltung der Bestimmungen des [Jugendfreiwilligendienstegesetzes](https://www.revosax.sachsen.de/federal_laws/597/redirect) in der jeweils geltenden Fassung und
+  - **a)** die Einhaltung der Bestimmungen des [Jugendfreiwilligendienstegesetzes](../../laws/germany/jfdg.md) in der jeweils geltenden Fassung und
   - **b)** die Einhaltung der einschlägigen Standards der [Verwaltungsvorschrift zur Durchführung von Freiwilligendiensten im Freistaat Sachsen](https://www.revosax.sachsen.de/vorschrift/13956).
 
 - **1.5** Art, Umfang und Höhe der Zuwendung
@@ -96,7 +96,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **2.4** Zuwendungsvoraussetzungen
   - Zuwendungsvoraussetzungen sind:
-  - **a)** die Einhaltung der Bestimmungen des [Jugendfreiwilligendienstegesetzes](https://www.revosax.sachsen.de/federal_laws/597/redirect) und
+  - **a)** die Einhaltung der Bestimmungen des [Jugendfreiwilligendienstegesetzes](../../laws/germany/jfdg.md) und
   - **b)** die Einhaltung der einschlägigen Standards der [Verwaltungsvorschrift zur Durchführung von Freiwilligendiensten im Freistaat Sachsen](https://www.revosax.sachsen.de/vorschrift/13956).
 
 - **2.5** Art, Umfang und Höhe der Zuwendung

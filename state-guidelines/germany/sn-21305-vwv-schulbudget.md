@@ -7,7 +7,6 @@ this_version_from: "2025-08-08"
 status: "VwV Schulbudget vom 23. Juli 2025 (MBl. SMK S. 140), enthalten in der Verwaltungsvorschrift vom 9. Dezember 2025 (SächsABl. SDr. S. S 255)"
 classification: "710"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "REVOSax (Sächsische Staatskanzlei)"
 source_url: "https://www.revosax.sachsen.de/vorschrift/21305-VwV-Schulbudget"
 source_retrieved_at: "2026-12-31"
@@ -34,7 +33,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **1.** Das Schulbudget setzt sich zusammen aus den zwei Bestandteilen Basisbudget und Zusatzbudget. Die Aufteilung der insgesamt für das Budget zur Verfügung stehenden Mittel auf die beiden Bestandteile wird jährlich durch das SMK in Abstimmung mit dem LaSuB festgelegt.
 
 - **2.** Das Basisbudget erhalten alle Schulen gemäß Abschnitt I. Es wird in Form einer Schülerpauschale ausgereicht, die wie folgt berechnet wird:
-  - Formel Berechnung: Schülerpauschale = für das Basisbudget zur Verfügung stehende Mittel, geteilt durch Gesamtzahl der Schülerinnen und Schüler aller Schulen (nur im Original)
+  - <img src="/img/germany/sachsen/36668.jpg" alt="Formel Berechnung: Schülerpauschale = für das Basisbudget zur Verfügung stehende Mittel, geteilt durch Gesamtzahl der Schülerinnen und Schüler aller Schulen" />
   - Das Basisbudget einer Schule wird berechnet als:
   - Basisbudget = Schülerpauschale ∙ Anzahl der Schülerinnen und Schüler der Schule.
   - Vollzeitschülerinnen und -schüler werden dabei mit dem Faktor 1,0 berücksichtigt, Teilzeitschülerinnen und -schüler werden mit dem Faktor 0,5 berücksichtigt.

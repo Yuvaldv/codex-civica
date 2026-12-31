@@ -67,7 +67,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **2.** das 60. Lebensjahr vollendet haben, um zwei Wochenstunden und
   - **3.** das 61. Lebensjahr vollendet haben, um drei Wochenstunden.
 - **(3)** <sup>1</sup>Bei teilzeitbeschäftigten Lehrkräften mit einem Beschäftigungsumfang bis einschließlich 25 Prozent der Unterrichtsverpflichtung einer vollbeschäftigten Lehrkraft wird 25 Prozent der Altersermäßigung, bei einer Unterrichtsverpflichtung einer teilzeitbeschäftigten Lehrkraft bis einschließlich 50 Prozent wird 50 Prozent der Altersermäßigung, bei einer Unterrichtsverpflichtung einer teilzeitbeschäftigten Lehrkraft bis einschließlich 75 Prozent wird 75 Prozent der Altersermäßigung und bei einer Unterrichtsverpflichtung einer teilzeitbeschäftigten Lehrkraft über 75 Prozent wird 100 Prozent der Altersermäßigung gewährt. <sup>2</sup>Soweit die Altersermäßigung nicht volle Unterrichtsstunden erreicht, wird in der Lehrauftragsverteilung zu Beginn des Schuljahres im Benehmen mit der Lehrkraft ein zusammenhängender Zeitraum festgelegt, in dem die Altersermäßigung volle Unterrichtsstunden umfasst.
-- **(4)** <sup>1</sup>Schwerbehinderte und diesen gleichgestellte behinderte Lehrkräfte erhalten auf Antrag eine Stundenermäßigung unter Berücksichtigung des Grades der Behinderung. <sup>2</sup>Das Nähere wird in einer entsprechenden Inklusionsvereinbarung nach § 166 des [Neunten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect) geregelt.<sup>3</sup>
+- **(4)** <sup>1</sup>Schwerbehinderte und diesen gleichgestellte behinderte Lehrkräfte erhalten auf Antrag eine Stundenermäßigung unter Berücksichtigung des Grades der Behinderung. <sup>2</sup>Das Nähere wird in einer entsprechenden Inklusionsvereinbarung nach § 166 des [Neunten Buches Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md) geregelt.<sup>3</sup>
 
 ### § 4  Anrechnungen
 
@@ -357,16 +357,16 @@ generated_by: "pipeline/germany/saxony.py"
 - **4.** Erweitertes Mentorat
   - Für die Wahrnehmung eines erweiterten Mentorats werden drei Anrechnungsstunden für Lehrbeauftragte und fünf Anrechnungsstunden für sonstige Lehrkräfte gewährt.
 
-- **1** § 1 geändert durch [Verordnung vom 24. Juli 2019](https://www.revosax.sachsen.de/vorschrift/18337) (SächsGVBl. S. 601) und durch [Verordnung vom 9. August 2022](https://www.revosax.sachsen.de/vorschrift/19711) (SächsGVBl. S. 496)
+- **1** § 1 geändert durch [Verordnung vom 24. Juli 2019](./sn-18337-aend-saechslkazvo.md) (SächsGVBl. S. 601) und durch [Verordnung vom 9. August 2022](./sn-19711-aend-saechslkazvo.md) (SächsGVBl. S. 496)
 
-- **2** § 2 geändert durch [Verordnung vom 24. Juli 2019](https://www.revosax.sachsen.de/vorschrift/18337) (SächsGVBl. S. 601), durch [Verordnung vom 9. August 2022](https://www.revosax.sachsen.de/vorschrift/19711) (SächsGVBl. S. 496) und durch [Artikel 1 der Verordnung vom 30. Juni 2025](https://www.revosax.sachsen.de/vorschrift/21286#a1) (SächsGVBl. S. 309)
+- **2** § 2 geändert durch [Verordnung vom 24. Juli 2019](./sn-18337-aend-saechslkazvo.md) (SächsGVBl. S. 601), durch [Verordnung vom 9. August 2022](./sn-19711-aend-saechslkazvo.md) (SächsGVBl. S. 496) und durch [Artikel 1 der Verordnung vom 30. Juni 2025](https://www.revosax.sachsen.de/vorschrift/21286#a1) (SächsGVBl. S. 309)
 
-- **3** § 3 geändert durch [Verordnung vom 24. Juli 2019](https://www.revosax.sachsen.de/vorschrift/18337) (SächsGVBl. S. 601), durch [Artikel 1 der Verordnung vom 30. Juni 2025](https://www.revosax.sachsen.de/vorschrift/21286#a1) (SächsGVBl. S. 309) und durch [Verordnung vom 2. April 2026](https://www.revosax.sachsen.de/vorschrift/21530) (SächsGVBl. S. 137)
+- **3** § 3 geändert durch [Verordnung vom 24. Juli 2019](./sn-18337-aend-saechslkazvo.md) (SächsGVBl. S. 601), durch [Artikel 1 der Verordnung vom 30. Juni 2025](https://www.revosax.sachsen.de/vorschrift/21286#a1) (SächsGVBl. S. 309) und durch [Verordnung vom 2. April 2026](./sn-21530-aend-saechslkazvo.md) (SächsGVBl. S. 137)
 
-- **4** § 4 geändert durch [Verordnung vom 24. Juli 2019](https://www.revosax.sachsen.de/vorschrift/18337) (SächsGVBl. S. 601), durch [Verordnung vom 9. August 2022](https://www.revosax.sachsen.de/vorschrift/19711) (SächsGVBl. S. 496) und durch [Artikel 1 der Verordnung vom 30. Juni 2025](https://www.revosax.sachsen.de/vorschrift/21286#a1) (SächsGVBl. S. 309)
+- **4** § 4 geändert durch [Verordnung vom 24. Juli 2019](./sn-18337-aend-saechslkazvo.md) (SächsGVBl. S. 601), durch [Verordnung vom 9. August 2022](./sn-19711-aend-saechslkazvo.md) (SächsGVBl. S. 496) und durch [Artikel 1 der Verordnung vom 30. Juni 2025](https://www.revosax.sachsen.de/vorschrift/21286#a1) (SächsGVBl. S. 309)
 
-- **5** § 5 geändert durch [Verordnung vom 24. Juli 2019](https://www.revosax.sachsen.de/vorschrift/18337) (SächsGVBl. S. 601)
+- **5** § 5 geändert durch [Verordnung vom 24. Juli 2019](./sn-18337-aend-saechslkazvo.md) (SächsGVBl. S. 601)
 
-- **6** Anlage 1 geändert durch [Verordnung vom 24. Juli 2019](https://www.revosax.sachsen.de/vorschrift/18337) (SächsGVBl. S. 601), durch [Verordnung vom 9. August 2022](https://www.revosax.sachsen.de/vorschrift/19711) (SächsGVBl. S. 496) und durch [Artikel 1 der Verordnung vom 30. Juni 2025](https://www.revosax.sachsen.de/vorschrift/21286#a1) (SächsGVBl. S. 309)
+- **6** Anlage 1 geändert durch [Verordnung vom 24. Juli 2019](./sn-18337-aend-saechslkazvo.md) (SächsGVBl. S. 601), durch [Verordnung vom 9. August 2022](./sn-19711-aend-saechslkazvo.md) (SächsGVBl. S. 496) und durch [Artikel 1 der Verordnung vom 30. Juni 2025](https://www.revosax.sachsen.de/vorschrift/21286#a1) (SächsGVBl. S. 309)
 
-- **7** Anlage 2 geändert durch [Verordnung vom 24. Juli 2019](https://www.revosax.sachsen.de/vorschrift/18337) (SächsGVBl. S. 601) und durch [Verordnung vom 9. August 2022](https://www.revosax.sachsen.de/vorschrift/19711) (SächsGVBl. S. 496)
+- **7** Anlage 2 geändert durch [Verordnung vom 24. Juli 2019](./sn-18337-aend-saechslkazvo.md) (SächsGVBl. S. 601) und durch [Verordnung vom 9. August 2022](./sn-19711-aend-saechslkazvo.md) (SächsGVBl. S. 496)

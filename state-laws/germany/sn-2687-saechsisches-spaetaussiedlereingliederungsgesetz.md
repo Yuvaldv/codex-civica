@@ -27,15 +27,15 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 1  Geltungsbereich
 
 - Dieses Gesetz regelt
-  - **1.** die Aufnahme, Unterbringung und Eingliederung von Spätaussiedlern und deren Familienangehörigen, die der Freistaat Sachsen nach Maßgabe des Gesetzes über die Angelegenheiten der Vertriebenen und Flüchtlinge ([Bundesvertriebenengesetz](https://www.revosax.sachsen.de/federal_laws/119/redirect) – [BVFG](https://www.revosax.sachsen.de/federal_laws/119/redirect)) in der Fassung der Bekanntmachung vom 2. Juni 1993 (BGBl. I S. 829), zuletzt geändert durch Artikel 30 des Gesetzes vom 24. März 1997 (BGBl. I S. 594, 708), aufzunehmen hat, und
-  - **2.** die Durchführung des [Bundesvertriebenengesetzes](https://www.revosax.sachsen.de/federal_laws/119/redirect) im übrigen und anderer Kriegsfolgengesetze.<sup>2</sup>
+  - **1.** die Aufnahme, Unterbringung und Eingliederung von Spätaussiedlern und deren Familienangehörigen, die der Freistaat Sachsen nach Maßgabe des Gesetzes über die Angelegenheiten der Vertriebenen und Flüchtlinge ([Bundesvertriebenengesetz](../../laws/germany/bvfg.md) – [BVFG](../../laws/germany/bvfg.md)) in der Fassung der Bekanntmachung vom 2. Juni 1993 (BGBl. I S. 829), zuletzt geändert durch Artikel 30 des Gesetzes vom 24. März 1997 (BGBl. I S. 594, 708), aufzunehmen hat, und
+  - **2.** die Durchführung des [Bundesvertriebenengesetzes](../../laws/germany/bvfg.md) im übrigen und anderer Kriegsfolgengesetze.<sup>2</sup>
 
 ### § 1a Berechtigte
 
 - Aufgenommen werden
-  - **1.** Spätaussiedler (§ 4 [BVFG](https://www.revosax.sachsen.de/federal_laws/119/redirect)),
-  - **2.** ihre Ehegatten und Abkömmlinge, wenn sie die Aussiedlungsgebiete im Wege des Aufnahmeverfahrens verlassen haben (§ 7 Abs. 2 [BVFG](https://www.revosax.sachsen.de/federal_laws/119/redirect)), sowie
-  - **3.** ihre Familienangehörigen, wenn sie ohne die Voraussetzung nach § 7 Abs. 2 BVFG zu erfüllen, gemeinsam mit dem Spätaussiedler eingetroffen sind und in das Verteilungsverfahren einbezogen wurden (§ 8 Abs. 2 [BVFG](https://www.revosax.sachsen.de/federal_laws/119/redirect)).<sup>3</sup>
+  - **1.** Spätaussiedler (§ 4 [BVFG](../../laws/germany/bvfg.md)),
+  - **2.** ihre Ehegatten und Abkömmlinge, wenn sie die Aussiedlungsgebiete im Wege des Aufnahmeverfahrens verlassen haben (§ 7 Abs. 2 [BVFG](../../laws/germany/bvfg.md)), sowie
+  - **3.** ihre Familienangehörigen, wenn sie ohne die Voraussetzung nach § 7 Abs. 2 BVFG zu erfüllen, gemeinsam mit dem Spätaussiedler eingetroffen sind und in das Verteilungsverfahren einbezogen wurden (§ 8 Abs. 2 [BVFG](../../laws/germany/bvfg.md)).<sup>3</sup>
 
 ### § 2  Eingliederungsbehörden
 
@@ -90,16 +90,16 @@ generated_by: "pipeline/germany/saxony.py"
   - **c)** Geburtsdatum und
   - **d)** Anschrift.
 - <sup>2</sup>Zum gleichen Zweck können die gleichen Daten der den Landkreisen und Kreisfreien Städten zugeteilten Personen, die aus den Aussiedlungsgebieten stammen, von der Landesdirektion Sachsen an den kirchlichen Suchdienst übermittelt werden.
-- **(4)** Durch Maßnahmen aufgrund der Absätze 1 bis 3 kann im Rahmen des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) für die Bundesrepublik Deutschland und der [Verfassung des Freistaates Sachsen](https://www.revosax.sachsen.de/Text.link?stid=4044) das Recht auf informationelle Selbstbestimmung eingeschränkt werden (Artikel 2 Abs. 1 in Verbindung mit Artikel 1 Abs. 1 des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect), Artikel 33 Satz 1 der [Sächsischen Verfassung](https://www.revosax.sachsen.de/vorschrift/3975#a33)).<sup>9</sup>
+- **(4)** Durch Maßnahmen aufgrund der Absätze 1 bis 3 kann im Rahmen des [Grundgesetzes](../../laws/germany/gg.md) für die Bundesrepublik Deutschland und der [Verfassung des Freistaates Sachsen](https://www.revosax.sachsen.de/Text.link?stid=4044) das Recht auf informationelle Selbstbestimmung eingeschränkt werden (Artikel 2 Abs. 1 in Verbindung mit Artikel 1 Abs. 1 des [Grundgesetzes](../../laws/germany/gg.md), Artikel 33 Satz 1 der [Sächsischen Verfassung](https://www.revosax.sachsen.de/vorschrift/3975#a33)).<sup>9</sup>
 
-## Dritter Abschnitt Durchführung des [Bundesvertriebenengesetzes](https://www.revosax.sachsen.de/federal_laws/119/redirect) und anderer Kriegsfolgengesetze
+## Dritter Abschnitt Durchführung des [Bundesvertriebenengesetzes](../../laws/germany/bvfg.md) und anderer Kriegsfolgengesetze
 
 ### § 9  Zuständigkeit
 
 - **(1)** Zentrale Dienststelle nach § 21 desBundesvertriebenengesetzes ist die oberste Eingliederungsbehörde.
 - **(2)** Die unteren Eingliederungsbehörden sind zuständig für:
-  - **1.** die Gewährung eines Einrichtungsdarlehens mit einem Zuschuß für zurückgelassenen Hausrat nach § 9 Abs. 1 Nr. 2 [BVFG](https://www.revosax.sachsen.de/federal_laws/119/redirect),
-  - **2.** die Gewährung von Eingliederungshilfen nach § 9 Abs. 2 [BVFG](https://www.revosax.sachsen.de/federal_laws/119/redirect),
+  - **1.** die Gewährung eines Einrichtungsdarlehens mit einem Zuschuß für zurückgelassenen Hausrat nach § 9 Abs. 1 Nr. 2 [BVFG](../../laws/germany/bvfg.md),
+  - **2.** die Gewährung von Eingliederungshilfen nach § 9 Abs. 2 [BVFG](../../laws/germany/bvfg.md),
   - **3.** die Entscheidungen über Leistungen nach § 2 des Gesetzes über eine einmalige Zuwendung an die im Beitrittsgebiet lebenden Vertriebenen (Vertriebenenzuwendungsgesetz – VertrZuwG) vom 27. September 1994 (BGBl. I S. 2624, 2635) in der jeweils geltenden Fassung,
   - **4.** die Statusfeststellung nach demBundesvertriebenengesetz.
 - **(3)** Die oberste Eingliederungsbehörde wird ermächtigt, durch Rechtsverordnung die Zuständigkeit für die Wahrnehmung der übrigen Aufgaben nach § 1 Nr. 2 zu bestimmen.<sup>10</sup>
@@ -114,7 +114,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 12  Förderung von Kultur und Wissenschaft
 
-- Im Zusammenhang mit der Pflege des Kulturgutes der Vertriebenen, Aussiedler und Spätaussiedler und der Förderung der wissenschaftlichen Forschung nach § 96 des [Bundesvertriebenengesetzes](https://www.revosax.sachsen.de/federal_laws/119/redirect) kann der Freistaat Sachsen in den Aussiedlungsgebieten Begegnungsveranstaltungen, kulturelle oder wissenschaftliche Maßnahmen zugunsten der deutschen Minderheit oder zur Pflege des Kulturgutes fördern, sofern die Maßnahmen der Völkerverständigung dienen.<sup>13</sup>
+- Im Zusammenhang mit der Pflege des Kulturgutes der Vertriebenen, Aussiedler und Spätaussiedler und der Förderung der wissenschaftlichen Forschung nach § 96 des [Bundesvertriebenengesetzes](../../laws/germany/bvfg.md) kann der Freistaat Sachsen in den Aussiedlungsgebieten Begegnungsveranstaltungen, kulturelle oder wissenschaftliche Maßnahmen zugunsten der deutschen Minderheit oder zur Pflege des Kulturgutes fördern, sofern die Maßnahmen der Völkerverständigung dienen.<sup>13</sup>
 
 ## Vierter Abschnitt Schlußbestimmungen
 

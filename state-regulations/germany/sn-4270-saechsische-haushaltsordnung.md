@@ -93,7 +93,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(1)** <sup>1</sup>Die Staatsregierung fügt ihren Gesetzesvorlagen, einschließlich der nach der Verfassung vom Landtag zu billigenden Staatsverträge, einen Überblick über die Auswirkungen auf die Haushalts- und Finanzwirtschaft des Staates, der Gemeinden und Gemeindeverbände bei; dabei sind auch finanzielle Leistungen des Bundes aufzuführen. <sup>2</sup>Außerdem soll angegeben werden, auf welche Weise für voraussichtliche Mehrausgaben oder Mindereinnahmen ein Ausgleich gefunden werden kann.
 - **(2)** Die Staatsregierung unterrichtet den Landtag über erhebliche Änderungen der Haushaltsentwicklung und deren Auswirkung auf die Finanzplanung.
 - **(3)** Die Staatsregierung leistet den Mitgliedern des Landtages bei einnahmemindernden oder ausgabeerhöhenden Anträgen bei der Ermittlung der finanziellen Auswirkungen Hilfe.
-- **(4)** <sup>1</sup>Die Staatsregierung unterrichtet den Landtag möglichst rechtzeitig vor dem Termin der Anmeldung über die vorgesehenen Anmeldungen für die gemeinsamen Rahmenpläne nach Artikel 91a des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect). <sup>2</sup>Die Staatsregierung unterrichtet den Landtag unverzüglich über wesentliche Abweichungen von den von ihr eingereichten Anmeldungen, die sich bei den Beratungen in den Planungsausschüssen ergeben.
+- **(4)** <sup>1</sup>Die Staatsregierung unterrichtet den Landtag möglichst rechtzeitig vor dem Termin der Anmeldung über die vorgesehenen Anmeldungen für die gemeinsamen Rahmenpläne nach Artikel 91a des [Grundgesetzes](../../laws/germany/gg.md). <sup>2</sup>Die Staatsregierung unterrichtet den Landtag unverzüglich über wesentliche Abweichungen von den von ihr eingereichten Anmeldungen, die sich bei den Beratungen in den Planungsausschüssen ergeben.
 - **(5)** Die Staatsregierung gibt dem Landtag vor der Unterzeichnung von Staatsverträgen oder sonstigen Vereinbarungen mit dem Bund oder mit einem Land, soweit sie erhebliche haushaltsmäßige Auswirkungen haben können, rechtzeitig Gelegenheit zur Stellungnahme.
 
 ## Teil II Aufstellung des Haushaltsplans und des Finanzplans
@@ -163,7 +163,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 18  Kreditermächtigungen
 
-- **(1)** Der Haushaltsplan ist ohne Einnahmen aus Krediten auszugleichen, soweit nachfolgend oder nach den Vorgaben des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) für die Bundesrepublik Deutschland nichts Abweichendes geregelt ist.
+- **(1)** Der Haushaltsplan ist ohne Einnahmen aus Krediten auszugleichen, soweit nachfolgend oder nach den Vorgaben des [Grundgesetzes](../../laws/germany/gg.md) für die Bundesrepublik Deutschland nichts Abweichendes geregelt ist.
 - **(2)** Eine Kreditaufnahme nach der Verfassung des Freistaates Sachsen ist nur zulässig
   - **1.** bei einer von den durchschnittlichen Steuereinnahmen der vorangegangenen vier Jahre (Normallage) um mindestens 3 Prozent abweichenden konjunkturellen Entwicklung oder
   - **2.** bei Naturkatastrophen oder in außergewöhnlichen Notsituationen, die sich der Kontrolle des Staates entziehen und die staatliche Finanzlage erheblich beeinträchtigen.
@@ -221,7 +221,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 25  Überschuss, Fehlbetrag
 
 - **(1)** Der Überschuss oder der Fehlbetrag ist der Unterschied zwischen den tatsächlich eingegangenen Einnahmen (Ist-Einnahmen) und den tatsächlich geleisteten Ausgaben (Ist-Ausgaben) zuzüglich des Unterschieds zwischen den aus dem Vorjahr übertragenen und den in das kommende Jahr zu übertragenden Einnahme- und Ausgaberesten.
-- **(2)** <sup>1</sup>Übersteigen die Einnahmen die Ausgaben, so ist der übersteigende Betrag insbesondere zur Verminderung des Kreditbedarfs oder zur Tilgung von Schulden zu verwenden oder Rücklagen zuzuführen. <sup>2</sup>Ein danach noch verbleibender Überschuss ist in den nächsten festzustellenden Haushaltsplan einzustellen. <sup>3</sup>§ 6 Abs. 1 Satz 3 des [Gesetzes zur Förderung der Stabilität und des Wachstums der Wirtschaft](https://www.revosax.sachsen.de/federal_laws/370/redirect) bleibt unberührt.
+- **(2)** <sup>1</sup>Übersteigen die Einnahmen die Ausgaben, so ist der übersteigende Betrag insbesondere zur Verminderung des Kreditbedarfs oder zur Tilgung von Schulden zu verwenden oder Rücklagen zuzuführen. <sup>2</sup>Ein danach noch verbleibender Überschuss ist in den nächsten festzustellenden Haushaltsplan einzustellen. <sup>3</sup>§ 6 Abs. 1 Satz 3 des [Gesetzes zur Förderung der Stabilität und des Wachstums der Wirtschaft](../../laws/germany/stabg.md) bleibt unberührt.
 - **(3)** <sup>1</sup>Ein Fehlbetrag ist spätestens in den Haushaltsplan für das zweitnächste Haushaltsjahr einzustellen. <sup>2</sup>Er darf durch Einnahmen aus Krediten nur gedeckt werden, soweit die Möglichkeiten einer Kreditaufnahme nicht ausgeschöpft sind.
 - **(4)** Eine Entnahme aus den in Absatz 2 genannten Rücklagen oder deren Auflösung bedarf der Einwilligung des Haushalts- und Finanzausschusses.<sup>5</sup>
 
@@ -258,7 +258,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 31  Finanzplanung, Berichterstattung zur Finanzwirtschaft
 
-- **(1)** <sup>1</sup>Das Staatsministerium der Finanzen stellt entsprechend den Bestimmungen des [Gesetzes zur Förderung der Stabilität und des Wachstums der Wirtschaft](https://www.revosax.sachsen.de/federal_laws/370/redirect) vom 8. Juni 1967 (BGBl. I S. 582) sowie des Gesetzes über die Grundsätze des Haushaltsrechts des Bundes und der Länder ([Haushaltsgrundsätzegesetz](https://www.revosax.sachsen.de/federal_laws/238/redirect)) vom 19. August 1969 (BGBl. I S. 1273) in der jeweils gültigen Fassung eine fünfjährige Finanzplanung auf. <sup>2</sup>Es kann hierzu von den für den jeweiligen Einzelplan zuständigen Stellen die notwendigen Unterlagen anfordern und diesen im Benehmen mit den beteiligten Stellen ändern.
+- **(1)** <sup>1</sup>Das Staatsministerium der Finanzen stellt entsprechend den Bestimmungen des [Gesetzes zur Förderung der Stabilität und des Wachstums der Wirtschaft](../../laws/germany/stabg.md) vom 8. Juni 1967 (BGBl. I S. 582) sowie des Gesetzes über die Grundsätze des Haushaltsrechts des Bundes und der Länder ([Haushaltsgrundsätzegesetz](../../laws/germany/hgrg.md)) vom 19. August 1969 (BGBl. I S. 1273) in der jeweils gültigen Fassung eine fünfjährige Finanzplanung auf. <sup>2</sup>Es kann hierzu von den für den jeweiligen Einzelplan zuständigen Stellen die notwendigen Unterlagen anfordern und diesen im Benehmen mit den beteiligten Stellen ändern.
 - **(2)** <sup>1</sup>Die Finanzplanung wird von der Staatsregierung beschlossen (Finanzplan) und dem Landtag vorgelegt. <sup>2</sup>§ 28 Abs. 2 S. 2 gilt entsprechend.
 - **(3)** Das Staatsministerium der Finanzen soll im Zusammenhang mit der Vorlage des Entwurfs des Haushaltsgesetzes und des Haushaltsplans sowie des Finanzplans den Landtag über den Stand und die voraussichtliche Entwicklung der Finanzwirtschaft des Staates unterrichten.
 
@@ -325,7 +325,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 42  Konjunkturpolitisch bedingte Maßnahmen
 
-- **(1)** <sup>1</sup>In den Haushaltsplan sind Leertitel für Ausgaben nach § 6 Abs. 2 Sätze 1 und 2 in Verbindung mit § 14 des [Gesetzes zur Förderung der Stabilität und des Wachstums der Wirtschaft](https://www.revosax.sachsen.de/federal_laws/370/redirect) einzustellen. <sup>2</sup>Ausgaben aus diesen Titeln dürfen nur mit Zustimmung des Landtags und nur insoweit geleistet werden, als Einnahmen aus der Konjunkturausgleichsrücklage oder aus Krediten vorhanden sind. <sup>3</sup>Die Zustimmung des Landtags gilt als erteilt, wenn er sie nicht binnen vier Wochen nach Eingang der Vorlage der Staatsregierung verweigert hat.
+- **(1)** <sup>1</sup>In den Haushaltsplan sind Leertitel für Ausgaben nach § 6 Abs. 2 Sätze 1 und 2 in Verbindung mit § 14 des [Gesetzes zur Förderung der Stabilität und des Wachstums der Wirtschaft](../../laws/germany/stabg.md) einzustellen. <sup>2</sup>Ausgaben aus diesen Titeln dürfen nur mit Zustimmung des Landtags und nur insoweit geleistet werden, als Einnahmen aus der Konjunkturausgleichsrücklage oder aus Krediten vorhanden sind. <sup>3</sup>Die Zustimmung des Landtags gilt als erteilt, wenn er sie nicht binnen vier Wochen nach Eingang der Vorlage der Staatsregierung verweigert hat.
 - **(2)** Bei Vorlagen, die dem Landtag nach Absatz 1 zugeleitet werden, kann dieser Ausgaben kürzen.
 
 ### § 43  Kassenmittel, Betriebsmittel
@@ -473,7 +473,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **1.** ein wichtiges Interesse des Staates vorliegt und sich der vom Staat angestrebte Zweck nicht besser und wirtschaftlicher auf andere Weise erreichen lässt,
   - **2.** die Einzahlungsverpflichtung des Staates auf einen bestimmten Betrag begrenzt ist,
   - **3.** der Freistaat einen angemessenen Einfluss, insbesondere im Aufsichtsrat oder in einem entsprechenden Überwachungsorgan erhält,
-  - **4.** gewährleistet ist, dass der Jahresabschluss und der Lagebericht, soweit nicht weitergehende gesetzliche Vorschriften gelten oder andere gesetzliche Vorschriften entgegenstehen, in entsprechender Anwendung der Vorschriften des Dritten Buchs des [Handelsgesetzbuches](https://www.revosax.sachsen.de/federal_laws/463/redirect) für große Kapitalgesellschaften aufgestellt und geprüft werden.
+  - **4.** gewährleistet ist, dass der Jahresabschluss und der Lagebericht, soweit nicht weitergehende gesetzliche Vorschriften gelten oder andere gesetzliche Vorschriften entgegenstehen, in entsprechender Anwendung der Vorschriften des Dritten Buchs des [Handelsgesetzbuches](../../laws/germany/hgb.md) für große Kapitalgesellschaften aufgestellt und geprüft werden.
 - **(2)** <sup>1</sup>Das für die Beteiligung zuständige Staatsministerium der Finanzen hat darauf hinzuwirken, dass ein Unternehmen, an dem der Staat unmittelbar oder mittelbar mit Mehrheit beteiligt ist, nur mit seiner Einwilligung eine Beteiligung von mehr als dem vierten Teil der Anteile eines anderen Unternehmens erwirbt, eine solche Beteiligung erhöht oder sie ganz oder zum Teil veräußert. <sup>2</sup>Die Grundsätze des Absatzes 1 Nr. 3 und 4 gelten entsprechend.
 - **(3)** <sup>1</sup>An einer Erwerbs- oder Wirtschaftsgenossenschaft soll sich der Staat nur beteiligen, wenn die Haftpflicht der Genossen für die Verbindlichkeiten der Genossenschaft dieser gegenüber im Voraus auf eine bestimmte Summe beschränkt ist. <sup>2</sup>Bei Beteiligung des Staates an einer Genossenschaft hat das dafür zuständige Staatsministerium die Einwilligung des Staatsministeriums der Finanzen einzuholen.
 - **(4)** <sup>1</sup>Die auf Veranlassung des Staates gewählten oder entsandten Mitglieder der Aufsichtsorgane der Unternehmen haben bei ihrer Tätigkeit auch die besonderen Interessen des Staates zu berücksichtigen. <sup>2</sup>Als Mitglieder nach Satz 1 sind nur Personen zu bestellen, die über die für diese Aufgabe erforderliche betriebswirtschaftliche Erfahrung und Sachkunde verfügen. <sup>3</sup>Der Freistaat Sachsen soll ihnen Gelegenheit geben, regelmäßig an Fortbildungsveranstaltungen teilzunehmen, die der Wahrnehmung ihrer Aufgaben dienlich sind.
@@ -481,23 +481,23 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 66  Unterrichtung des Rechnungshofs
 
-- Besteht eine Mehrheitsbeteiligung im Sinne des § 53 des Haushaltsgrundsätzegesetzes, so hat das zuständige Staatsministerium darauf hinzuwirken, dass dem Rechnungshof die in § 54 des [Haushaltsgrundsätzegesetzes](https://www.revosax.sachsen.de/federal_laws/238/redirect) bestimmten Befugnisse eingeräumt werden.
+- Besteht eine Mehrheitsbeteiligung im Sinne des § 53 des Haushaltsgrundsätzegesetzes, so hat das zuständige Staatsministerium darauf hinzuwirken, dass dem Rechnungshof die in § 54 des [Haushaltsgrundsätzegesetzes](../../laws/germany/hgrg.md) bestimmten Befugnisse eingeräumt werden.
 
 ### § 67  Prüfungsrecht durch Vereinbarung
 
-- <sup>1</sup>Besteht keine Mehrheitsbeteiligung im Sinne des § 53 des Haushaltsgrundsätzegesetzes, so soll das zuständige Staatsministerium, soweit das Interesse des Staates dies erfordert, bei Unternehmen, die nicht Aktiengesellschaften, Kommanditgesellschaften auf Aktien oder Genossenschaften sind, darauf hinwirken, dass dem Staat in der Satzung oder im Gesellschaftsvertrag die Befugnisse nach den §§ 53 und 54 des [Haushaltsgrundsätzegesetzes](https://www.revosax.sachsen.de/federal_laws/238/redirect) eingeräumt werden. <sup>2</sup>Bei mittelbaren Beteiligungen gilt dies nur, wenn die Beteiligung den vierten Teil der Anteile übersteigt und einem Unternehmen zusteht, an dem der Staat allein oder zusammen mit anderen Gebietskörperschaften mit Mehrheit im Sinne des § 53 des [Haushaltsgrundsätzegesetzes](https://www.revosax.sachsen.de/federal_laws/238/redirect) beteiligt ist.
+- <sup>1</sup>Besteht keine Mehrheitsbeteiligung im Sinne des § 53 des Haushaltsgrundsätzegesetzes, so soll das zuständige Staatsministerium, soweit das Interesse des Staates dies erfordert, bei Unternehmen, die nicht Aktiengesellschaften, Kommanditgesellschaften auf Aktien oder Genossenschaften sind, darauf hinwirken, dass dem Staat in der Satzung oder im Gesellschaftsvertrag die Befugnisse nach den §§ 53 und 54 des [Haushaltsgrundsätzegesetzes](../../laws/germany/hgrg.md) eingeräumt werden. <sup>2</sup>Bei mittelbaren Beteiligungen gilt dies nur, wenn die Beteiligung den vierten Teil der Anteile übersteigt und einem Unternehmen zusteht, an dem der Staat allein oder zusammen mit anderen Gebietskörperschaften mit Mehrheit im Sinne des § 53 des [Haushaltsgrundsätzegesetzes](../../laws/germany/hgrg.md) beteiligt ist.
 
 ### § 68  Zuständigkeitsregelungen
 
-- **(1)** <sup>1</sup>Die Rechte nach § 53 Abs. 1 des [Haushaltsgrundsätzegesetzes](https://www.revosax.sachsen.de/federal_laws/238/redirect) übt das für die Beteiligung zuständige Staatsministerium aus. <sup>2</sup>Bei der Wahl oder Bestellung der Prüfer nach § 53 Abs. 1 Nr. 1 des [Haushaltsgrundsätzegesetzes](https://www.revosax.sachsen.de/federal_laws/238/redirect) übt das zuständige Staatsministerium die Rechte des Staates im Einvernehmen mit dem Rechnungshof aus.
-- **(2)** Einen Verzicht auf die Ausübung der Rechte des § 53 Abs. 1 des [Haushaltsgrundsätzegesetzes](https://www.revosax.sachsen.de/federal_laws/238/redirect) erklärt das zuständige Staatsministerium im Einvernehmen mit dem Rechnungshof, im Falle des § 65 Abs. 3 auch im Einvernehmen mit dem Staatsministerium der Finanzen.
+- **(1)** <sup>1</sup>Die Rechte nach § 53 Abs. 1 des [Haushaltsgrundsätzegesetzes](../../laws/germany/hgrg.md) übt das für die Beteiligung zuständige Staatsministerium aus. <sup>2</sup>Bei der Wahl oder Bestellung der Prüfer nach § 53 Abs. 1 Nr. 1 des [Haushaltsgrundsätzegesetzes](../../laws/germany/hgrg.md) übt das zuständige Staatsministerium die Rechte des Staates im Einvernehmen mit dem Rechnungshof aus.
+- **(2)** Einen Verzicht auf die Ausübung der Rechte des § 53 Abs. 1 des [Haushaltsgrundsätzegesetzes](../../laws/germany/hgrg.md) erklärt das zuständige Staatsministerium im Einvernehmen mit dem Rechnungshof, im Falle des § 65 Abs. 3 auch im Einvernehmen mit dem Staatsministerium der Finanzen.
 
 ### § 69  Unterrichtung des Rechnungshofs
 
 - <sup>1</sup>Das zuständige Staatsministerium übersendet dem Rechnungshof innerhalb von drei Monaten nach der Haupt- oder Gesellschafterversammlung, die den Jahresabschluss für das abgelaufene Geschäftsjahr entgegennimmt oder festzustellen hat,
   - **1.** die Unterlagen, die dem Staat als Aktionär oder Gesellschafter zugänglich sind,
   - **2.** die Berichte, welche die auf seine Veranlassung gewählten oder entsandten Mitglieder des Überwachungsorgans unter Beifügung aller ihnen über das Unternehmen zur Verfügung stehenden Unterlagen zu erstatten haben,
-  - **3.** die ihm nach § 53 des [Haushaltsgrundsätzegesetzes](https://www.revosax.sachsen.de/federal_laws/238/redirect) und nach § 67 zu übersendenden Prüfungsberichte.
+  - **3.** die ihm nach § 53 des [Haushaltsgrundsätzegesetzes](../../laws/germany/hgrg.md) und nach § 67 zu übersendenden Prüfungsberichte.
 - <sup>2</sup>Es teilt dabei das Ergebnis seiner Prüfung mit.
 
 ## Teil IV Zahlungen, Buchführung und Rechnungslegung
@@ -641,7 +641,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 87  Rechnungslegung der Staatsbetriebe
 
-- **(1)** <sup>1</sup>Staatsbetriebe, die nach den Regeln der kaufmännischen doppelten Buchführung buchen, stellen einen Jahresabschluss sowie einen Lagebericht in entsprechender Anwendung des § 264 Abs. 1 Satz 1 des [Handelsgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/463/redirect) auf. <sup>2</sup>Die §§ 80 bis 85 sollen angewandt werden, soweit sie mit den Regeln der kaufmännischen doppelten Buchführung zu vereinbaren sind.
+- **(1)** <sup>1</sup>Staatsbetriebe, die nach den Regeln der kaufmännischen doppelten Buchführung buchen, stellen einen Jahresabschluss sowie einen Lagebericht in entsprechender Anwendung des § 264 Abs. 1 Satz 1 des [Handelsgesetzbuchs](../../laws/germany/hgb.md) auf. <sup>2</sup>Die §§ 80 bis 85 sollen angewandt werden, soweit sie mit den Regeln der kaufmännischen doppelten Buchführung zu vereinbaren sind.
 - **(2)** Ist eine Betriebsbuchführung (Kosten- und Leistungsrechnung) eingerichtet, so ist die Betriebsergebnisabrechnung dem Staatsministerium der Finanzen und dem Rechnungshof zu übersenden.
 
 ## Teil V Rechnungsprüfung
@@ -796,7 +796,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 110  Wirtschaftsplan
 
-- <sup>1</sup>Juristische Personen des öffentlichen Rechts, bei denen ein Wirtschaften nach Einnahmen und Ausgaben des Haushaltsplans nicht zweckmäßig ist, haben einen Wirtschaftsplan aufzustellen. <sup>2</sup>Buchen sie nach den Regeln der kaufmännischen doppelten Buchführung, stellen sie einen Jahresabschluss sowie einen Lagebericht in entsprechender Anwendung des § 264 Abs. 1 Satz 1 des [Handelsgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/463/redirect) auf.
+- <sup>1</sup>Juristische Personen des öffentlichen Rechts, bei denen ein Wirtschaften nach Einnahmen und Ausgaben des Haushaltsplans nicht zweckmäßig ist, haben einen Wirtschaftsplan aufzustellen. <sup>2</sup>Buchen sie nach den Regeln der kaufmännischen doppelten Buchführung, stellen sie einen Jahresabschluss sowie einen Lagebericht in entsprechender Anwendung des § 264 Abs. 1 Satz 1 des [Handelsgesetzbuchs](../../laws/germany/hgb.md) auf.
 
 ### § 111  Prüfung durch den Rechnungshof
 
@@ -809,7 +809,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **1.** unter das Gesetz über die öffentlich-rechtlichen Kreditinstitute im Freistaat Sachsen und die Sachsen-Finanzgruppe fallenden Sparkassen,
   - **2.** landesunmittelbaren Träger der gesetzlichen Krankenversicherung, der gesetzlichen Unfallversicherung und der gesetzlichen Rentenversicherung einschließlich der Altershilfe für Landwirte; dies gilt auch für die Verbände der genannten Sozialversicherungsträger und für sonstige Vereinigungen auf dem Gebiet der Sozialversicherung.
 - <sup>2</sup>Andere gesetzliche Vorschriften, die die Prüfung durch den Rechnungshof bei Stellen außerhalb der Staatsverwaltung regeln, bleiben unberührt.
-- **(2)** <sup>1</sup>Auf Unternehmen in der Rechtsform einer landesunmittelbaren juristischen Person des öffentlichen Rechts sind unabhängig von der Höhe der Beteiligung des Staates § 65 Abs. 1 Nr. 3 und 4 sowie Abs. 2, § 68 Abs. 1 und § 69 entsprechend, § 111 unmittelbar anzuwenden. <sup>2</sup>Für Unternehmen in der Rechtsform einer juristischen Person des privaten Rechts, an denen die in Satz 1 genannten Unternehmen unmittelbar oder mittelbar mit Mehrheit beteiligt sind, gelten die §§ 53 und 54 des [Haushaltsgrundsätzegesetzes](https://www.revosax.sachsen.de/federal_laws/238/redirect) und die §§ 65 bis 69 entsprechend.<sup>21</sup>
+- **(2)** <sup>1</sup>Auf Unternehmen in der Rechtsform einer landesunmittelbaren juristischen Person des öffentlichen Rechts sind unabhängig von der Höhe der Beteiligung des Staates § 65 Abs. 1 Nr. 3 und 4 sowie Abs. 2, § 68 Abs. 1 und § 69 entsprechend, § 111 unmittelbar anzuwenden. <sup>2</sup>Für Unternehmen in der Rechtsform einer juristischen Person des privaten Rechts, an denen die in Satz 1 genannten Unternehmen unmittelbar oder mittelbar mit Mehrheit beteiligt sind, gelten die §§ 53 und 54 des [Haushaltsgrundsätzegesetzes](../../laws/germany/hgrg.md) und die §§ 65 bis 69 entsprechend.<sup>21</sup>
 
 ## Teil VII Sondervermögen
 
@@ -848,20 +848,20 @@ generated_by: "pipeline/germany/saxony.py"
 - **1** § 11 geändert durch [Artikel 2 des Gesetzes vom 12. Dezember 2008](https://www.revosax.sachsen.de/Text.link?stid=12629&jabs=a2) (SächsGVBl. S. 866)
 - **2** § 13 geändert durch [Artikel 2 des Gesetzes vom 12. Dezember 2008](https://www.revosax.sachsen.de/Text.link?stid=12629&jabs=a2) (SächsGVBl. S. 866), durch [Artikel 1 des Gesetzes vom 6. Mai 2014](https://www.revosax.sachsen.de/Text.link?stid=30383&jabs=a1) (SächsGVBl. S. 286) und durch [Artikel 1 des Gesetzes vom 29. April 2015](https://www.revosax.sachsen.de/Text.link?stid=31052&jabs=a1) (SächsGVBl. S. 349)
 - **3** § 18 neu gefasst durch [Artikel 1 des Gesetzes vom 6. Mai 2014](https://www.revosax.sachsen.de/Text.link?stid=30383&jabs=a1) (SächsGVBl. S. 286) und geändert durch [Artikel 1 des Gesetzes vom 21. Mai 2021](https://www.revosax.sachsen.de/vorschrift/19157#a1) (SächsGVBl. S. 578) und durch [Artikel 1 des Gesetzes vom 27. Juni 2025](https://www.revosax.sachsen.de/vorschrift/21249#a1) (SächsGVBl. S. 285)
-- **4** § 21 geändert durch [Artikel 2 des Gesetzes vom 15. Dezember 2010](https://www.revosax.sachsen.de/Text.link?stid=14125&jabs=a2) (SächsGVBl. S. 387,388)
-- **5** § 25 geändert durch [Artikel 2 des Gesetzes vom 15. Dezember 2010](https://www.revosax.sachsen.de/Text.link?stid=14125&jabs=a2) (SächsGVBl. S. 387,388)
+- **4** § 21 geändert durch [Artikel 2 des Gesetzes vom 15. Dezember 2010](./sn-14125-vo-aend-lsg-partheaue-machern.md) (SächsGVBl. S. 387,388)
+- **5** § 25 geändert durch [Artikel 2 des Gesetzes vom 15. Dezember 2010](./sn-14125-vo-aend-lsg-partheaue-machern.md) (SächsGVBl. S. 387,388)
 - **6** § 28 geändert durch [Artikel 1 des Gesetzes vom 21. Mai 2021](https://www.revosax.sachsen.de/vorschrift/19157#a1) (SächsGVBl. S. 578)
-- **7** § 39 geändert durch [Artikel 2 des Gesetzes vom 15. Dezember 2010](https://www.revosax.sachsen.de/Text.link?stid=14125&jabs=a2) (SächsGVBl. S. 387,388)
+- **7** § 39 geändert durch [Artikel 2 des Gesetzes vom 15. Dezember 2010](./sn-14125-vo-aend-lsg-partheaue-machern.md) (SächsGVBl. S. 387,388)
 - **8** § 44 geändert durch [Artikel 1 des Gesetzes vom 14. Dezember 2018](https://www.revosax.sachsen.de/vorschrift/17932#x1) (SächsGVBl. S. 782)
 - **9** § 44a neu gefasst durch [Artikel 1 des Gesetzes vom 14. Dezember 2018](https://www.revosax.sachsen.de/vorschrift/17932#x1) (SächsGVBl. S. 782)
 - **10** § 48 aufgehoben durch [Artikel 4 des Gesetzes vom 11. Dezember 2018](https://www.revosax.sachsen.de/vorschrift/17910#x4) (SächsGVBl. S. 714)
 - **11** § 49 geändert durch [Artikel 1 des Gesetzes vom 13. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15677&jabs=a1) (SächsGVBl. S. 725) und durch [Artikel 1 des Gesetzes vom 29. April 2015](https://www.revosax.sachsen.de/Text.link?stid=31052&jabs=a1) (SächsGVBl. S. 349)
-- **12** § 50 geändert durch [Artikel 2 des Gesetzes vom 15. Dezember 2010](https://www.revosax.sachsen.de/Text.link?stid=14125&jabs=a2) (SächsGVBl. S. 387,388) und durch [Artikel 1 des Gesetzes vom 13. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15677&jabs=a1) (SächsGVBl. S. 725)
+- **12** § 50 geändert durch [Artikel 2 des Gesetzes vom 15. Dezember 2010](./sn-14125-vo-aend-lsg-partheaue-machern.md) (SächsGVBl. S. 387,388) und durch [Artikel 1 des Gesetzes vom 13. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15677&jabs=a1) (SächsGVBl. S. 725)
 - **13** § 55 geändert durch [Artikel 1 des Gesetzes vom 14. Dezember 2018](https://www.revosax.sachsen.de/vorschrift/17932#x1) (SächsGVBl. S. 782)
 - **14** § 62 geändert durch [Artikel 1 des Gesetzes vom 6. Mai 2014](https://www.revosax.sachsen.de/Text.link?stid=30383&jabs=a1) (SächsGVBl. S. 286)
 - **15** § 63 geändert durch [Artikel 1 des Gesetzes vom 27. Juni 2025](https://www.revosax.sachsen.de/vorschrift/21249#a1) (SächsGVBl. S. 285)
-- **16** § 64 geändert durch [Artikel 2 des Gesetzes vom 15. Dezember 2010](https://www.revosax.sachsen.de/Text.link?stid=14125&jabs=a2) (SächsGVBl. S. 387,388) und durch [Artikel 1 des Gesetzes vom 6. Mai 2014](https://www.revosax.sachsen.de/Text.link?stid=30383&jabs=a1) (SächsGVBl. S. 286)
-- **17** § 65 geändert durch [Artikel 2 des Gesetzes vom 15. Dezember 2010](https://www.revosax.sachsen.de/Text.link?stid=14125&jabs=a2) (SächsGVBl. S. 387,388)
+- **16** § 64 geändert durch [Artikel 2 des Gesetzes vom 15. Dezember 2010](./sn-14125-vo-aend-lsg-partheaue-machern.md) (SächsGVBl. S. 387,388) und durch [Artikel 1 des Gesetzes vom 6. Mai 2014](https://www.revosax.sachsen.de/Text.link?stid=30383&jabs=a1) (SächsGVBl. S. 286)
+- **17** § 65 geändert durch [Artikel 2 des Gesetzes vom 15. Dezember 2010](./sn-14125-vo-aend-lsg-partheaue-machern.md) (SächsGVBl. S. 387,388)
 - **18** § 85 geändert durch [Artikel 1 des Gesetzes vom 6. Mai 2014](https://www.revosax.sachsen.de/Text.link?stid=30383&jabs=a1) (SächsGVBl. S. 286)
 - **19** § 108 geändert durch [Artikel 1 des Gesetzes vom 13. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15677&jabs=a1) (SächsGVBl. S. 725)
 - **20** § 109 geändert durch [Artikel 1 des Gesetzes vom 13. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15677&jabs=a1) (SächsGVBl. S. 725)

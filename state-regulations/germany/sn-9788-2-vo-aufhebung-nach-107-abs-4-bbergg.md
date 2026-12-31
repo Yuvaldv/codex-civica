@@ -19,7 +19,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Vom 23. Februar 2004
 
-- Aufgrund des § 107 Abs. 4 des [Bundesberggesetzes](https://www.revosax.sachsen.de/federal_laws/81/redirect) ([BBergG](https://www.revosax.sachsen.de/federal_laws/81/redirect)) vom 13. August 1980 (BGBl. I S. 1310), das zuletzt durch Artikel 123 der Verordnung vom 25. November 2003 (BGBl. I S. 2304), geändert worden ist, der mit Maßgabe der Anlage I Kapitel V Sachgebiet D Abschnitt III Nr. 1 Buchstabe i des [Einigungsvertrages](https://www.revosax.sachsen.de/federal_laws/146/redirect) vom 31. August 1990 in Verbindung mit Artikel 1 des Gesetzes vom 23. September 1990 (BGBl. II S. 885, 1003) im Beitrittsgebiet gilt, in Verbindung mit § 2 Abs. 2 der [Verordnung der Sächsischen Staatsregierung zur Übertragung von Ermächtigungen nach dem Bundesberggesetz (BBergG-Ermächtigungsverordnung –BergErmVO)](https://www.revosax.sachsen.de/Text.link?stid=4037) vom 12. Dezember 2000 (SächsGVBl. S. 537) wird verordnet:
+- Aufgrund des § 107 Abs. 4 des [Bundesberggesetzes](../../laws/germany/bbergg.md) ([BBergG](../../laws/germany/bbergg.md)) vom 13. August 1980 (BGBl. I S. 1310), das zuletzt durch Artikel 123 der Verordnung vom 25. November 2003 (BGBl. I S. 2304), geändert worden ist, der mit Maßgabe der Anlage I Kapitel V Sachgebiet D Abschnitt III Nr. 1 Buchstabe i des [Einigungsvertrages](http://www.gesetze-im-internet.de/einigvtr/) vom 31. August 1990 in Verbindung mit Artikel 1 des Gesetzes vom 23. September 1990 (BGBl. II S. 885, 1003) im Beitrittsgebiet gilt, in Verbindung mit § 2 Abs. 2 der [Verordnung der Sächsischen Staatsregierung zur Übertragung von Ermächtigungen nach dem Bundesberggesetz (BBergG-Ermächtigungsverordnung –BergErmVO)](https://www.revosax.sachsen.de/Text.link?stid=4037) vom 12. Dezember 2000 (SächsGVBl. S. 537) wird verordnet:
 
 ### Artikel 1
 
@@ -127,11 +127,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 27
 
-- Bergbauschutzgebiete im Sinne des § 11 des Berggesetzes der DDR im Regierungsbezirk Dresden, die nicht nach Maßgabe der Anlage I Kapitel V Sachgebiet D Abschnitt III Nr. 1 Buchstabe i des [Einigungsvertrages](https://www.revosax.sachsen.de/federal_laws/146/redirect) mit Feststellungsbescheid in ein Baubeschränkungsgebiet nach § 107 [BBergG](https://www.revosax.sachsen.de/federal_laws/81/redirect) übergeleitet wurden, gelten hiermit als aufgehoben.
+- Bergbauschutzgebiete im Sinne des § 11 des Berggesetzes der DDR im Regierungsbezirk Dresden, die nicht nach Maßgabe der Anlage I Kapitel V Sachgebiet D Abschnitt III Nr. 1 Buchstabe i des [Einigungsvertrages](http://www.gesetze-im-internet.de/einigvtr/) mit Feststellungsbescheid in ein Baubeschränkungsgebiet nach § 107 [BBergG](../../laws/germany/bbergg.md) übergeleitet wurden, gelten hiermit als aufgehoben.
 
 ### Artikel 28
 
-- Die Karten und Pläne, die Bestandteil dieser Aufhebungsverordnung sind, werden gemäß § 107 Abs. 4 in Verbindung mit Absatz 2 [BBergG](https://www.revosax.sachsen.de/federal_laws/81/redirect) zu jedermanns Einsicht archivmäßig gesichert beim Sächsischen Oberbergamt niedergelegt.
+- Die Karten und Pläne, die Bestandteil dieser Aufhebungsverordnung sind, werden gemäß § 107 Abs. 4 in Verbindung mit Absatz 2 [BBergG](../../laws/germany/bbergg.md) zu jedermanns Einsicht archivmäßig gesichert beim Sächsischen Oberbergamt niedergelegt.
 
 ### Artikel 29
 

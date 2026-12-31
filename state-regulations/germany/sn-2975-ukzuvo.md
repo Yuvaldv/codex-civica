@@ -21,8 +21,8 @@ generated_by: "pipeline/germany/saxony.py"
 - Rechtsbereinigt mit Stand vom 2. März 2012
 
 - Es wird verordnet aufgrund von § 1 Abs. 1 Nr. 2 bis 5 und Nr. 8 bis 11 und § 5 Abs. 2 Satz 2 der Verordnung über die Zuständigkeit und das Verfahren bei der Unabkömmlichstellung vom 24. Juli 1962 (BGBl. I S. 524) in Verbindung mit
-  - **1.** § 13 Abs. 2 in Verbindung mit § 50 Abs. 1 Nr. 2 des [Wehrpflichtgesetzes](https://www.revosax.sachsen.de/federal_laws/763/redirect) in der Fassung der Bekanntmachung vom 13. Juni 1986 (BGBl. I S. 879), zuletzt geändert durch Gesetz vom 17. Dezember 1990 (BGBl. I S. 2809),
-  - **2.** § 16 Abs. 2 des [Zivildienstgesetzes](https://www.revosax.sachsen.de/federal_laws/446/redirect) in der Fassung der Bekanntmachung vom 31. Juli 1986 (BGBl. I S. 1205), zuletzt geändert durch Gesetz vom 17. Dezember 1990 (BGBl. I S. 2809), in Verbindung mit Artikel 2 § 3 des Gesetzes vom 28. Juni 1965 (BGBl. S. 531):
+  - **1.** § 13 Abs. 2 in Verbindung mit § 50 Abs. 1 Nr. 2 des [Wehrpflichtgesetzes](../../laws/germany/wehrpflg.md) in der Fassung der Bekanntmachung vom 13. Juni 1986 (BGBl. I S. 879), zuletzt geändert durch Gesetz vom 17. Dezember 1990 (BGBl. I S. 2809),
+  - **2.** § 16 Abs. 2 des [Zivildienstgesetzes](../../laws/germany/ersdig.md) in der Fassung der Bekanntmachung vom 31. Juli 1986 (BGBl. I S. 1205), zuletzt geändert durch Gesetz vom 17. Dezember 1990 (BGBl. I S. 2809), in Verbindung mit Artikel 2 § 3 des Gesetzes vom 28. Juni 1965 (BGBl. S. 531):
 
 ### § 1
 
@@ -42,7 +42,7 @@ generated_by: "pipeline/germany/saxony.py"
     - **e)** die Oberfinanzdirektion für Steuerberater und Steuerbevollmächtigte,
   - **6.** für Wehrpflichtige in Betrieben, die der Aufsicht der Bergbehörden unterstehen, sowie für öffentlich bestellte und beeidete Markscheider das Sächsische Oberbergamt,
   - **7.** für Wehrpflichtige, die bei den nichtbundeseigenen Eisenbahnen, in der Binnenschiffahrt, bei Binnenhäfen, Flugplätzen oder den unmittelbar dazugehörenden Umschlagsbetrieben tätig sind, das Staatsministerium für Wirtschaft und Arbeit,
-  - **8.** für Wehrpflichtige, die im gewerbsmäßigen Güterkraft- oder Straßenpersonenverkehr tätig sind, die nach dem [Personenbeförderungsgesetz](https://www.revosax.sachsen.de/federal_laws/305/redirect)  und dem [Güterkraftverkehrsgesetz](https://www.revosax.sachsen.de/federal_laws/216/redirect) zuständige Genehmigungs- oder Erlaubnisbehörde,
+  - **8.** für Wehrpflichtige, die im gewerbsmäßigen Güterkraft- oder Straßenpersonenverkehr tätig sind, die nach dem [Personenbeförderungsgesetz](../../laws/germany/pbefg.md)  und dem [Güterkraftverkehrsgesetz](../../laws/germany/g_kg_1998.md) zuständige Genehmigungs- oder Erlaubnisbehörde,
   - **9.** für Wehrpflichtige, die in den Betrieben der Landwirtschaft und des Gartenbaus tätig sind, das Landesamt für Umwelt, Landwirtschaft und Geologie, <br/> für Wehrpflichtige in der Forstwirtschaft der Staatsbetrieb Sachsenforst,
   - **10.** in allen anderen Fällen der Landkreis oder die Kreisfreie Stadt als untere Verwaltungsbehörde, jedoch
     - **a)** das Staatsministerium für Wissenschaft und Kunst für die Lehrer an wissenschaftlichen Hochschulen und Kunsthochschulen, soweit sie nicht unter Nummer 1 fallen,

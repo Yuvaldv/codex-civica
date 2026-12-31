@@ -73,16 +73,16 @@ generated_by: "pipeline/germany/saxony.py"
   - **12.** Kostenansatz und Mitteilungen.
 - Wird ein Verfahren innerhalb des Gerichts abgegeben oder wird nach Zurückverweisung ein anderer Spruchkörper tätig, erhält es ein neues Aktenzeichen. Obwohl Teil eines Geschäftsvorgangs, erhält ein Verfahren ein neues Aktenzeichen, wenn<sup>1</sup>
   - **1.** die Hauptsache eingeht und ein vorangegangenes selbstständiges Prozesskostenhilfeverfahren länger als einen Monat durch Beschluss erledigt ist, ohne dass innerhalb dieser Frist ein neuer Antrag auf Prozesskostenhilfe gestellt oder Beschwerde gegen den ablehnenden Prozesskostenhilfebeschluss eingelegt wurde, oder eine innerhalb dieser Frist erhobene Beschwerde gegen den ablehnenden Prozesskostenhilfebeschluss länger als einen Monat erledigt ist,
-  - **2.** zu einem nach § 16 oder § 17 registrierten Verfahren eine Rüge nach § 178a [Sozialgerichtsgesetz](https://www.revosax.sachsen.de/federal_laws/359/redirect) ([SGG](https://www.revosax.sachsen.de/federal_laws/359/redirect)) eingeht,
+  - **2.** zu einem nach § 16 oder § 17 registrierten Verfahren eine Rüge nach § 178a [Sozialgerichtsgesetz](../../laws/germany/sgg.md) ([SGG](../../laws/germany/sgg.md)) eingeht,
   - **3.** es fortgesetzt wird, nachdem es
     - **a)** bei Aussetzung oder Ruhen nicht innerhalb von sechs Monaten nach der Anordnung weiterbetrieben worden war,
     - **b)** bei Unterbrechung nicht innerhalb von sechs Monaten nach Eintritt der Unterbrechung weiterbetrieben worden war, es sei denn, der Nichtbetrieb beruht auf einer Anfechtung eines Grund-, Zwischen- oder Teilurteils,
-    - **c)** sechs Monate nicht betrieben worden war, weil die ladungsfähige Anschrift eines Beteiligten nicht mehr feststellbar war, deshalb eine Aufforderung im Sinne des § 102 Absatz 2 Satz 1 [SGG](https://www.revosax.sachsen.de/federal_laws/359/redirect) nicht erfolgen konnte und die Verfahrensgegnerin oder der Verfahrensgegner zugestimmt hat,
+    - **c)** sechs Monate nicht betrieben worden war, weil die ladungsfähige Anschrift eines Beteiligten nicht mehr feststellbar war, deshalb eine Aufforderung im Sinne des § 102 Absatz 2 Satz 1 [SGG](../../laws/germany/sgg.md) nicht erfolgen konnte und die Verfahrensgegnerin oder der Verfahrensgegner zugestimmt hat,
   - **4.** es nach Zurückverweisung aus der Rechtsmittelinstanz durch denselben Spruchkörper fortgeführt wird,
   - **5.** es durch Anfechtung einer verfahrensbeendenden Erklärung fortgesetzt wird,
-  - **6.** eine Untätigkeitsklage nach Erlass des Bescheids oder Widerspruchsbescheids geändert wird (§ 99 Absatz 1, § 131 Absatz 1 Satz 3 [SGG](https://www.revosax.sachsen.de/federal_laws/359/redirect)),
-  - **7.** ein Beschwerdeverfahren nach § 145 [SGG](https://www.revosax.sachsen.de/federal_laws/359/redirect) nach Zulassung der Berufung als Berufungsverfahren weitergeführt wird sowie
-  - **8.** es nach Erlass eines Vorbehaltsurteils (§ 202 [SGG](https://www.revosax.sachsen.de/federal_laws/359/redirect) in Verbindung mit § 302 [Zivilprozessordnung](https://www.revosax.sachsen.de/federal_laws/492/redirect) \[[ZPO](https://www.revosax.sachsen.de/federal_laws/492/redirect)\]) im Nachverfahren weiterbetrieben wird.
+  - **6.** eine Untätigkeitsklage nach Erlass des Bescheids oder Widerspruchsbescheids geändert wird (§ 99 Absatz 1, § 131 Absatz 1 Satz 3 [SGG](../../laws/germany/sgg.md)),
+  - **7.** ein Beschwerdeverfahren nach § 145 [SGG](../../laws/germany/sgg.md) nach Zulassung der Berufung als Berufungsverfahren weitergeführt wird sowie
+  - **8.** es nach Erlass eines Vorbehaltsurteils (§ 202 [SGG](../../laws/germany/sgg.md) in Verbindung mit § 302 [Zivilprozessordnung](../../laws/germany/zpo.md) \[[ZPO](../../laws/germany/zpo.md)\]) im Nachverfahren weiterbetrieben wird.
 - **(2)** Das Aktenzeichen wird gebildet aus:
   - **1.** dem Kennzeichen „S“ für Sozialgericht oder dem Kennzeichen „L“ für Landessozialgericht,
   - **2.** der Abteilungsbezeichnung, soweit mehrere Abteilungen der Geschäftsstelle bestehen, oder der Nummer des nach Geschäftsverteilungsplan zuständigen Spruchkörpers, der Güterichterin oder des Güterichters,
@@ -90,7 +90,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **4.** der fortlaufenden Nummer der jahrgangsweisen Registrierung, davon getrennt durch einen Schrägstrich,
   - **5.** den beiden Endziffern des Jahres, in dem der Geschäftsvorgang angefallen ist, zum Beispiel mit Eingang der Klage, des Antrags oder des Rechtsmittels,
   - **6.** gegebenenfalls weiteren in Anlage 2 definierten Zusatzzeichen,
-  - **7.** dem Registerzeichen aus Anlage 1 als weiterem Zusatzzeichen bei Entschädigungsklagen nach § 202 Satz 2 [SGG](https://www.revosax.sachsen.de/federal_laws/359/redirect) in Verbindung mit § 201 [Gerichtsverfassungsgesetz](https://www.revosax.sachsen.de/federal_laws/218/redirect) ([GVG](https://www.revosax.sachsen.de/federal_laws/218/redirect)).
+  - **7.** dem Registerzeichen aus Anlage 1 als weiterem Zusatzzeichen bei Entschädigungsklagen nach § 202 Satz 2 [SGG](../../laws/germany/sgg.md) in Verbindung mit § 201 [Gerichtsverfassungsgesetz](../../laws/germany/gvg.md) ([GVG](../../laws/germany/gvg.md)).
 - Das Aktenzeichen dient auch als Geschäftsnummer.
 - **(3)** Die Verfahren werden durch die von dem Staatsministerium zugelassenen Programme registriert. Diese Programme gewährleisten die Nutzung der nach den nachfolgenden Bestimmungen zu registrierenden Daten zur Akten- und Verfahrensführung. Diese Daten sind auf dem aktuellen Stand zu halten.
 
@@ -171,7 +171,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Sobald die Angelegenheit beendet ist, ist das Weglegen der Akte anzuordnen. Eine Angelegenheit ist beendet, wenn
   - **1.** alle Anträge erledigt und die von Amts wegen zu treffenden Entscheidungen ergangen sind oder
-  - **2.** bei Entschädigungsklagen nach § 202 Satz 2 [SGG](https://www.revosax.sachsen.de/federal_laws/359/redirect) in Verbindung mit § 201 [GVG](https://www.revosax.sachsen.de/federal_laws/218/redirect) die Prozesskosten nicht binnen sechs Monaten nach Anforderung gezahlt worden sind
+  - **2.** bei Entschädigungsklagen nach § 202 Satz 2 [SGG](../../laws/germany/sgg.md) in Verbindung mit § 201 [GVG](../../laws/germany/gvg.md) die Prozesskosten nicht binnen sechs Monaten nach Anforderung gezahlt worden sind
 - und die von Amts wegen vorzunehmenden Tätigkeiten, zum Beispiel der statistische und der kostenrechtliche Abschluss, erledigt sind.
 - **(2)** Vor dem Weglegen ist auf dem Aktenumschlag ein Vermerk anzubringen
   - **1.** über den kostenrechtlichen Abschluss der Angelegenheit (§ 3 Absatz 5 der Anlage zur VwV Kostenverfügung),
@@ -200,7 +200,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 12 Rechts- und Amtshilfe
 
-- **(1)** Rechts- und Amtshilfeersuchen, zum Beispiel nach § 22 [Zehntes Buch Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/356/redirect) ([SGB X](https://www.revosax.sachsen.de/federal_laws/356/redirect)), werden als sonstiges Verfahren mit dem Registerzeichen „SF“ und dem Zusatzzeichen „RH“ registriert.
+- **(1)** Rechts- und Amtshilfeersuchen, zum Beispiel nach § 22 [Zehntes Buch Sozialgesetzbuch](../../laws/germany/sgb_10.md) ([SGB X](../../laws/germany/sgb_10.md)), werden als sonstiges Verfahren mit dem Registerzeichen „SF“ und dem Zusatzzeichen „RH“ registriert.
 - **(2)** Eine Kopie des Ersuchens und der Übersendungsverfügung sowie aus besonderen Gründen zurückzubehaltende Dokumente sind zu den von dem ersuchten Gericht anzulegenden Akten zu nehmen. Vom Anlegen einer Akte kann abgesehen werden, wenn das Ersuchen von einem deutschen Gericht oder einer deutschen Justizbehörde mit der dortigen Papierakte übersandt wird.
 - **(3)** Die bei der Durchführung eines inländischen Rechts- oder Amtshilfeersuchens entstandenen Dokumente sind mit den übersandten Akten oder Dokumenten an das ersuchende Gericht, die ersuchende Behörde oder ein weiteres um Rechtshilfe ersuchtes Gericht zu übermitteln.
 
@@ -218,7 +218,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 14 Verfahren vor der Güterichterin oder dem Güterichter
 
-- **(1)** Verfahren vor der Güterichterin oder dem Güterichter nach § 202 Satz 1 [SGG](https://www.revosax.sachsen.de/federal_laws/359/redirect) in Verbindung mit § 278 Absatz 5 [ZPO](https://www.revosax.sachsen.de/federal_laws/492/redirect) sind unter dem Registerzeichen „SF“ mit dem Zusatz „GR“ zu registrieren. Für die Jahreszahl nach § 2 Absatz 2 Nummer 5 ist das Datum des Eingangs bei der Güterichterin oder bei dem Güterichter maßgeblich.
+- **(1)** Verfahren vor der Güterichterin oder dem Güterichter nach § 202 Satz 1 [SGG](../../laws/germany/sgg.md) in Verbindung mit § 278 Absatz 5 [ZPO](../../laws/germany/zpo.md) sind unter dem Registerzeichen „SF“ mit dem Zusatz „GR“ zu registrieren. Für die Jahreszahl nach § 2 Absatz 2 Nummer 5 ist das Datum des Eingangs bei der Güterichterin oder bei dem Güterichter maßgeblich.
 - **(2)** In den Registern und auf den Aktenumschlägen des Herkunftsverfahrens und des Verfahrens vor der Güterichterin oder dem Güterichter wird jeweils das Aktenzeichen des anderen Verfahrens vermerkt. Auf Protokollen und Vereinbarungen sind unter dem Aktenzeichen des Verfahrens vor der Güterichterin oder dem Güterichter auch das Gericht und das Aktenzeichen des Herkunftsverfahrens anzugeben.
 - **(3)** Die Akte des Verfahrens vor der Güterichterin oder dem Güterichter ist bis zu dessen Abschluss getrennt vom Herkunftsverfahren und ohne Einsichtsmöglichkeit für Dritte zu führen. Dokumente sowie sonstige Dateien und Unterlagen, die im Rahmen eines Verfahrens vor der Güterichterin oder dem Güterichter von den Parteien, den Beteiligten, der Güterichterin oder dem Güterichter als vertraulich bezeichnet werden oder die später zurückzugeben sind, werden entsprechend § 3 Absatz 7 behandelt.
 - **(4)** Nach Abschluss des Verfahrens vor der Güterichterin oder dem Güterichter sind Art und Datum der Beendigung sowie die für die Kostenberechnung erforderlichen Angaben zum Herkunftsverfahren mitzuteilen. Die als vertraulich bezeichneten Dokumente sowie sonstige Dateien und Unterlagen sind an die Einsenderin oder den Einsender zurückzugeben, zu vernichten, oder zu löschen, es sei denn, die Parteien oder Beteiligten haben eine andere Vereinbarung getroffen. Die Akte mit den verbliebenen Dokumenten und sonstigen Unterlagen ist als Heft zum Herkunftsverfahren zu nehmen.
@@ -240,7 +240,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Als Verfahren vor den Sozialgerichten sind unter den Registerzeichen der Anlage 1 und gegebenenfalls mit Zusatzzeichen der Anlage 2 zu registrieren:
   - **1.** Klagen,
-  - **2.** Verfahren zur Gewährung von einstweiligem Rechtsschutz nach § 86b [SGG](https://www.revosax.sachsen.de/federal_laws/359/redirect),
+  - **2.** Verfahren zur Gewährung von einstweiligem Rechtsschutz nach § 86b [SGG](../../laws/germany/sgg.md),
   - **3.** sonstige Verfahren nach § 18.
 - **(2)** Ein Verfahren ist erneut zu registrieren, wenn das Sachgebiet nachträglich geändert wird. In diesem Fall ist auf das jeweils andere Verfahren zu verweisen.
 - **(3)** Im Register sind folgende Angaben zu vermerken:
@@ -257,8 +257,8 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 17 Verfahren vor dem Landessozialgericht
 
 - **(1)** Als Verfahren vor dem Landessozialgericht sind unter den Registerzeichen der Anlage1 und gegebenenfalls mit Zusatzzeichen der Anlage 2 zu registrieren
-  - **1.** erstinstanzliche Klagen nach § 29 Absatz 2 bis 4 [SGG](https://www.revosax.sachsen.de/federal_laws/359/redirect),
-  - **2.** Anträge auf Gewährung von einstweiligem Rechtsschutz nach § 55a Absatz 6 oder § 86b [SGG](https://www.revosax.sachsen.de/federal_laws/359/redirect),
+  - **1.** erstinstanzliche Klagen nach § 29 Absatz 2 bis 4 [SGG](../../laws/germany/sgg.md),
+  - **2.** Anträge auf Gewährung von einstweiligem Rechtsschutz nach § 55a Absatz 6 oder § 86b [SGG](../../laws/germany/sgg.md),
   - **3.** Berufungen,
   - **4.** Beschwerden gegen Entscheidungen über Gewährung von einstweiligem Rechtsschutz,
   - **5.** Beschwerden gegen die Nichtzulassung der Berufung,
@@ -284,24 +284,24 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Als sonstige Verfahren sind bei den Sozialgerichten und dem Landessozialgericht unter dem Registerzeichen „SF“ und gegebenenfalls Zusatzzeichen nach Anlage 2 zu registrieren:
   - **1.** Anträge außerhalb eines anhängigen Verfahrens, insbesondere
-    - **a)** Ablehnungen von Gerichtspersonen nach § 60 Absatz 1 [SGG](https://www.revosax.sachsen.de/federal_laws/359/redirect),
-    - **b)** Anträge auf Entscheidung in Rechtshilfeangelegenheiten nach § 5 Absatz 3 [SGG](https://www.revosax.sachsen.de/federal_laws/359/redirect) in Verbindung mit § 159 [GVG](https://www.revosax.sachsen.de/federal_laws/218/redirect),
+    - **a)** Ablehnungen von Gerichtspersonen nach § 60 Absatz 1 [SGG](../../laws/germany/sgg.md),
+    - **b)** Anträge auf Entscheidung in Rechtshilfeangelegenheiten nach § 5 Absatz 3 [SGG](../../laws/germany/sgg.md) in Verbindung mit § 159 [GVG](../../laws/germany/gvg.md),
     - **c)** Beweissicherungsverfahren außerhalb eines anhängigen Verfahrens,
-    - **d)** Anträge auf Entscheidung über die Berechtigung zur Ablehnung des Amtes von ehrenamtlichen Richterinnen oder Richtern und ihre Entlassung aus dem Amt nach den §§ 18 Absatz 4 und 35 [SGG](https://www.revosax.sachsen.de/federal_laws/359/redirect),
-    - **e)** Amtsentbindungen und -enthebungen von ehrenamtlichen Richterinnen oder Richtern nach den §§ 22 Absatz 2 und 35 [SGG](https://www.revosax.sachsen.de/federal_laws/359/redirect),
-    - **f)** Abberufungen ehrenamtlicher Richterinnen oder Richter nach § 44b [Deutsches Richtergesetz](https://www.revosax.sachsen.de/federal_laws/130/redirect) ([DRiG](https://www.revosax.sachsen.de/federal_laws/130/redirect)),
-    - **g)** Anträge ehrenamtlicher Richterinnen oder Richter auf gerichtliche Festsetzung der Entschädigung nach § 4 [Justizvergütungs- und -entschädigungsgesetz](https://www.revosax.sachsen.de/federal_laws/257/redirect) ([JVEG](https://www.revosax.sachsen.de/federal_laws/257/redirect)),
-    - **h)** Ordnungsgelder gegen ehrenamtliche Richterinnen oder Richter nach den §§ 21 und 35 [SGG](https://www.revosax.sachsen.de/federal_laws/359/redirect),
-    - **i)** Wahlanfechtungen bei Präsidiumswahl nach § 6 [SGG](https://www.revosax.sachsen.de/federal_laws/359/redirect) in Verbindung mit § 21b Absatz 6 [GVG](https://www.revosax.sachsen.de/federal_laws/218/redirect),
-  - **2.** Angelegenheiten nach §§ 178, 189 [SGG](https://www.revosax.sachsen.de/federal_laws/359/redirect),
-  - **3.** gerichtliche Bestimmungen der Zuständigkeit nach § 58 [SGG](https://www.revosax.sachsen.de/federal_laws/359/redirect),
-  - **4.** Entschädigungsklagen nach § 202 Satz 2 [SGG](https://www.revosax.sachsen.de/federal_laws/359/redirect) in Verbindung mit § 201 [GVG](https://www.revosax.sachsen.de/federal_laws/218/redirect),
-  - **5.** Kostensachen, soweit sie der Richterin oder dem Richter zur Entscheidung vorgelegt werden, mit Ausnahme der folgenden gerichtlichen Entscheidungen nach § 73a Absatz 8 [SGG](https://www.revosax.sachsen.de/federal_laws/359/redirect):
-    - **a)** Erinnerungen gegen den Kostenansatz (§ 66 [Gerichtskostengesetz](https://www.revosax.sachsen.de/federal_laws/209/redirect) \[[GKG](https://www.revosax.sachsen.de/federal_laws/209/redirect)\]) auch im Rahmen einer Erinnerung wegen Forderungsübergangs auf die Staatskasse (§ 59 Absatz 2 [Rechtsanwaltsvergütungsgesetz](https://www.revosax.sachsen.de/federal_laws/462/redirect) \[[RVG](https://www.revosax.sachsen.de/federal_laws/462/redirect)\]) oder wenn damit die Nichterhebung von Kosten wegen unrichtiger Sachbehandlung (§ 21 Absatz 2 Satz 1 [GKG](https://www.revosax.sachsen.de/federal_laws/209/redirect)) begehrt wird,
-    - **b)** Erinnerungen gegen den Kostenfestsetzungsbeschluss (§ 197 Absatz 2 [SGG](https://www.revosax.sachsen.de/federal_laws/359/redirect)),
-    - **c)** Erinnerungen gegen eine Festsetzung der Vergütung einer Prozessvertreterin oder eines Prozessvertreters (§ 11 Absatz 3 [RVG](https://www.revosax.sachsen.de/federal_laws/462/redirect) in Verbindung mit § 197 Absatz 2 [SGG](https://www.revosax.sachsen.de/federal_laws/359/redirect)) und
-    - **d)** Erinnerungen nach § 56 [RVG](https://www.revosax.sachsen.de/federal_laws/462/redirect) gegen eine Festsetzung der Vergütung der oder des im Wege der Prozesskostenhilfe beigeordneten Rechtsanwältinnen, Rechtsanwälten oder sonstigen Bevollmächtigten nach § 73a Absatz 1 Satz 3 [SGG](https://www.revosax.sachsen.de/federal_laws/359/redirect) aus der Landeskasse,
-  - **6.** Angelegenheiten nach § 81a und § 81b [SGB X](https://www.revosax.sachsen.de/federal_laws/356/redirect).
+    - **d)** Anträge auf Entscheidung über die Berechtigung zur Ablehnung des Amtes von ehrenamtlichen Richterinnen oder Richtern und ihre Entlassung aus dem Amt nach den §§ 18 Absatz 4 und 35 [SGG](../../laws/germany/sgg.md),
+    - **e)** Amtsentbindungen und -enthebungen von ehrenamtlichen Richterinnen oder Richtern nach den §§ 22 Absatz 2 und 35 [SGG](../../laws/germany/sgg.md),
+    - **f)** Abberufungen ehrenamtlicher Richterinnen oder Richter nach § 44b [Deutsches Richtergesetz](../../laws/germany/drig.md) ([DRiG](../../laws/germany/drig.md)),
+    - **g)** Anträge ehrenamtlicher Richterinnen oder Richter auf gerichtliche Festsetzung der Entschädigung nach § 4 [Justizvergütungs- und -entschädigungsgesetz](../../laws/germany/jveg.md) ([JVEG](../../laws/germany/jveg.md)),
+    - **h)** Ordnungsgelder gegen ehrenamtliche Richterinnen oder Richter nach den §§ 21 und 35 [SGG](../../laws/germany/sgg.md),
+    - **i)** Wahlanfechtungen bei Präsidiumswahl nach § 6 [SGG](../../laws/germany/sgg.md) in Verbindung mit § 21b Absatz 6 [GVG](../../laws/germany/gvg.md),
+  - **2.** Angelegenheiten nach §§ 178, 189 [SGG](../../laws/germany/sgg.md),
+  - **3.** gerichtliche Bestimmungen der Zuständigkeit nach § 58 [SGG](../../laws/germany/sgg.md),
+  - **4.** Entschädigungsklagen nach § 202 Satz 2 [SGG](../../laws/germany/sgg.md) in Verbindung mit § 201 [GVG](../../laws/germany/gvg.md),
+  - **5.** Kostensachen, soweit sie der Richterin oder dem Richter zur Entscheidung vorgelegt werden, mit Ausnahme der folgenden gerichtlichen Entscheidungen nach § 73a Absatz 8 [SGG](../../laws/germany/sgg.md):
+    - **a)** Erinnerungen gegen den Kostenansatz (§ 66 [Gerichtskostengesetz](../../laws/germany/gkg_2004.md) \[[GKG](../../laws/germany/gkg_2004.md)\]) auch im Rahmen einer Erinnerung wegen Forderungsübergangs auf die Staatskasse (§ 59 Absatz 2 [Rechtsanwaltsvergütungsgesetz](../../laws/germany/rvg.md) \[[RVG](../../laws/germany/rvg.md)\]) oder wenn damit die Nichterhebung von Kosten wegen unrichtiger Sachbehandlung (§ 21 Absatz 2 Satz 1 [GKG](../../laws/germany/gkg_2004.md)) begehrt wird,
+    - **b)** Erinnerungen gegen den Kostenfestsetzungsbeschluss (§ 197 Absatz 2 [SGG](../../laws/germany/sgg.md)),
+    - **c)** Erinnerungen gegen eine Festsetzung der Vergütung einer Prozessvertreterin oder eines Prozessvertreters (§ 11 Absatz 3 [RVG](../../laws/germany/rvg.md) in Verbindung mit § 197 Absatz 2 [SGG](../../laws/germany/sgg.md)) und
+    - **d)** Erinnerungen nach § 56 [RVG](../../laws/germany/rvg.md) gegen eine Festsetzung der Vergütung der oder des im Wege der Prozesskostenhilfe beigeordneten Rechtsanwältinnen, Rechtsanwälten oder sonstigen Bevollmächtigten nach § 73a Absatz 1 Satz 3 [SGG](../../laws/germany/sgg.md) aus der Landeskasse,
+  - **6.** Angelegenheiten nach § 81a und § 81b [SGB X](../../laws/germany/sgb_10.md).
 - **(2)** Im Register sind folgende Angaben zu vermerken:
   - **1.** Aktenzeichen
   - **2.** Datum des Eingangs
@@ -337,20 +337,20 @@ generated_by: "pipeline/germany/saxony.py"
 | Registerzeichen | Verfahren |
 | --- | --- |
 | Registerzeichen | Verfahren nach §§ 16 und 17 |
-| AL | Angelegenheiten der Bundesagentur für Arbeit ohne Angelegenheiten nach dem [Bundeskindergeldgesetz](https://www.revosax.sachsen.de/federal_laws/100/redirect) ([BKGG](https://www.revosax.sachsen.de/federal_laws/100/redirect)) und dem [Zweiten Buch Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/348/redirect) ([SGB II](https://www.revosax.sachsen.de/federal_laws/348/redirect)) |
-| AS | Angelegenheiten nach dem [SGB II](https://www.revosax.sachsen.de/federal_laws/348/redirect) |
-| AY | Angelegenheiten nach dem [Asylbewerberleistungsgesetz](https://www.revosax.sachsen.de/federal_laws/66/redirect) ([AsylbLG](https://www.revosax.sachsen.de/federal_laws/66/redirect)) |
-| BA | Angelegenheiten nach § 7a [Viertes Buch Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/347/redirect) ([SGB IV](https://www.revosax.sachsen.de/federal_laws/347/redirect)) sowie Betriebsprüfungen nach §§ 28p und 28q [SGB IV](https://www.revosax.sachsen.de/federal_laws/347/redirect) |
-| BK | Angelegenheiten nach § 6a und § 6b [BKGG](https://www.revosax.sachsen.de/federal_laws/100/redirect) |
+| AL | Angelegenheiten der Bundesagentur für Arbeit ohne Angelegenheiten nach dem [Bundeskindergeldgesetz](../../laws/germany/bkgg_1996.md) ([BKGG](../../laws/germany/bkgg_1996.md)) und dem [Zweiten Buch Sozialgesetzbuch](../../laws/germany/sgb_2.md) ([SGB II](../../laws/germany/sgb_2.md)) |
+| AS | Angelegenheiten nach dem [SGB II](../../laws/germany/sgb_2.md) |
+| AY | Angelegenheiten nach dem [Asylbewerberleistungsgesetz](../../laws/germany/asylblg.md) ([AsylbLG](../../laws/germany/asylblg.md)) |
+| BA | Angelegenheiten nach § 7a [Viertes Buch Sozialgesetzbuch](../../laws/germany/sgb_4.md) ([SGB IV](../../laws/germany/sgb_4.md)) sowie Betriebsprüfungen nach §§ 28p und 28q [SGB IV](../../laws/germany/sgb_4.md) |
+| BK | Angelegenheiten nach § 6a und § 6b [BKGG](../../laws/germany/bkgg_1996.md) |
 | BL | Angelegenheiten des Blindengeldes und entsprechender Leistungen zum Ausgleich der durch die Blindheit oder Sehbehinderung bedingten Mehraufwendungen |
 | EG | Elterngeld und Erziehungsgeldangelegenheiten |
-| KA | Angelegenheiten nach § 12 Absatz 3 [SGG](https://www.revosax.sachsen.de/federal_laws/359/redirect) |
-| KG | Kindergeldangelegenheiten ohne §§ 6a und § 6b [BKGG](https://www.revosax.sachsen.de/federal_laws/100/redirect) |
+| KA | Angelegenheiten nach § 12 Absatz 3 [SGG](../../laws/germany/sgg.md) |
+| KG | Kindergeldangelegenheiten ohne §§ 6a und § 6b [BKGG](../../laws/germany/bkgg_1996.md) |
 | KR | Angelegenheiten der Krankenversicherung, Gesamtsozialversicherungsbeiträge und Nebengebiete |
 | P | Angelegenheiten der Pflegeversicherung |
 | R | Angelegenheiten der Rentenversicherung |
-| SB | Angelegenheiten nach § 51 Absatz 1 Nummer 7 [SGG](https://www.revosax.sachsen.de/federal_laws/359/redirect) |
-| SO | Angelegenheiten nach dem [Zwölften Buch Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/358/redirect) ([SGB XII](https://www.revosax.sachsen.de/federal_laws/358/redirect)) einschließlich der Angelegenheiten nach Teil 2 [Neuntes Buch Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect) ([SGB IX](https://www.revosax.sachsen.de/federal_laws/351/redirect)) |
+| SB | Angelegenheiten nach § 51 Absatz 1 Nummer 7 [SGG](../../laws/germany/sgg.md) |
+| SO | Angelegenheiten nach dem [Zwölften Buch Sozialgesetzbuch](../../laws/germany/sgb_12.md) ([SGB XII](../../laws/germany/sgb_12.md)) einschließlich der Angelegenheiten nach Teil 2 [Neuntes Buch Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md) ([SGB IX](../../laws/germany/sgb_9_2018.md)) |
 | SV | Sonstige Verfahren: Klagen und ER-Verfahren, die keinem Rechtsgebiet zugeordnet werden können |
 | U | Angelegenheiten der Unfallversicherung |
 | VE | Angelegenheiten des sozialen Entschädigungsrechts |
@@ -364,8 +364,8 @@ generated_by: "pipeline/germany/saxony.py"
 | Registerzeichen | Verfahren nach §§ 16 und 17 |
 | EH | Angelegenheiten des Entwicklungshelfergesetzes |
 | LW | Alterssicherung der Landwirtinnen und Landwirte |
-| VG | Angelegenheiten nach Kapitel 2 Unterabschnitt 1 [Vierzehntes Buch Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/1166/redirect) (SGB XIV) |
-| VH | [Häftlingshilfegesetz](https://www.revosax.sachsen.de/federal_laws/221/redirect) |
+| VG | Angelegenheiten nach Kapitel 2 Unterabschnitt 1 [Vierzehntes Buch Sozialgesetzbuch](../../laws/germany/sgb_14.md) (SGB XIV) |
+| VH | [Häftlingshilfegesetz](../../laws/germany/hhg.md) |
 | VJ | Angelegenheiten nach § 24 SGB XIV |
 | VK | Kriegsopferversorgung |
 | VM | Entschädigung für ehemalige DDR-Bürgerinnen und -Bürger<br/>infolge medizinischer Maßnahmen |
@@ -396,10 +396,10 @@ generated_by: "pipeline/germany/saxony.py"
 | Zusatzzeichen | Verfahren nach §§ 16 und 17 |
 | B | Beschwerdeverfahren, mit Ausnahme der Nichtzulassungs-beschwerde |
 | B ER | Beschwerden gegen Entscheidungen über die Gewährung von einstweiligem Rechtsschutz |
-| KL | Erstinstanzliches Klageverfahren beim LSG nach § 29 Absatz 2 Nummern 1 bis 3 und 5, Absatz 3 und 4 [SGG](https://www.revosax.sachsen.de/federal_laws/359/redirect) |
-| KL ER | Anträge auf einstweiligen Rechtsschutz betreffend erstinstanzliche Verfahren nach § 29 Absatz 2 Nummern 1 bis 3 und 5, Absatz 3 und 4 [SGG](https://www.revosax.sachsen.de/federal_laws/359/redirect) |
-| NK | Normenkontrollverfahren nach § 29 Absatz 2 Nummer 4 [SGG](https://www.revosax.sachsen.de/federal_laws/359/redirect) |
-| NK ER | Anträge auf einstweiligen Rechtsschutz betreffend Normenkontrollverfahren nach § 29 Absatz 2 Nummer 4 [SGG](https://www.revosax.sachsen.de/federal_laws/359/redirect) |
+| KL | Erstinstanzliches Klageverfahren beim LSG nach § 29 Absatz 2 Nummern 1 bis 3 und 5, Absatz 3 und 4 [SGG](../../laws/germany/sgg.md) |
+| KL ER | Anträge auf einstweiligen Rechtsschutz betreffend erstinstanzliche Verfahren nach § 29 Absatz 2 Nummern 1 bis 3 und 5, Absatz 3 und 4 [SGG](../../laws/germany/sgg.md) |
+| NK | Normenkontrollverfahren nach § 29 Absatz 2 Nummer 4 [SGG](../../laws/germany/sgg.md) |
+| NK ER | Anträge auf einstweiligen Rechtsschutz betreffend Normenkontrollverfahren nach § 29 Absatz 2 Nummer 4 [SGG](../../laws/germany/sgg.md) |
 | ER | Anträge auf einstweiligen Rechtsschutz |
 | NZB | Beschwerden gegen die Nichtzulassung der Berufung (mit Eingang beim LSG) |
 | ZVW | Zurückverweisung |
@@ -418,14 +418,14 @@ generated_by: "pipeline/germany/saxony.py"
 | Zusatzzeichen | Verfahren |
 | --- | --- |
 | Zusatzzeichen | Verfahren nach §§ 12, 14 und 18 |
-| AB | Ablehnung von Gerichtspersonen (§ 60 [SGG](https://www.revosax.sachsen.de/federal_laws/359/redirect)) |
+| AB | Ablehnung von Gerichtspersonen (§ 60 [SGG](../../laws/germany/sgg.md)) |
 | BW | Beweissicherungsverfahren |
-| DS | Angelegenheiten nach § 81a und § 81b [SGB X](https://www.revosax.sachsen.de/federal_laws/356/redirect) |
+| DS | Angelegenheiten nach § 81a und § 81b [SGB X](../../laws/germany/sgb_10.md) |
 | E | Erinnerung gegen einen Kostenfestsetzungsbeschluss, gegen den Kostenansatz, gegen eine Festsetzung der Rechtsanwaltsvergütung oder gegen eine Festsetzung der Vergütung einer oder eines im Wege der Prozesskostenhilfe beigeordneten Rechtsanwältin oder Rechtsanwaltes, die der Richterin oder dem Richter zur Entscheidung vorgelegt werden |
-| EK | Entschädigungsklagen (§§ 202 Satz 2 [SGG](https://www.revosax.sachsen.de/federal_laws/359/redirect), 201 [GVG](https://www.revosax.sachsen.de/federal_laws/218/redirect)) |
+| EK | Entschädigungsklagen (§§ 202 Satz 2 [SGG](../../laws/germany/sgg.md), 201 [GVG](../../laws/germany/gvg.md)) |
 | ERI | Angelegenheiten der ehrenamtlichen Richterinnen und Richter |
-| GR | Verfahren vor der Güterichterin oder dem Güterichter (§ 202 Satz 1 [SGG](https://www.revosax.sachsen.de/federal_laws/359/redirect) in Verbindung mit § 278 Absatz 5 [ZPO](https://www.revosax.sachsen.de/federal_laws/492/redirect)) |
-| RH | Amts- und Rechtshilfeersuchen einschließlich der Angelegenheiten nach § 22 [SGB X](https://www.revosax.sachsen.de/federal_laws/356/redirect) |
+| GR | Verfahren vor der Güterichterin oder dem Güterichter (§ 202 Satz 1 [SGG](../../laws/germany/sgg.md) in Verbindung mit § 278 Absatz 5 [ZPO](../../laws/germany/zpo.md)) |
+| RH | Amts- und Rechtshilfeersuchen einschließlich der Angelegenheiten nach § 22 [SGB X](../../laws/germany/sgb_10.md) |
 
 - Hinweis: Andere nach der Anlage 3 der VwV Geschäftsstatistik der Fachgerichte (unveröffentlicht) zu erfassende sonstige Verfahren, für die kein Zusatzzeichen vorgesehen ist, werden ohne ein solches erfasst. Im Einvernehmen mit dem Staatsministerium kann die Präsidentin oder der Präsident des Landessozialgerichts hierfür die Verwendung weiterer Zusatzzeichen anordnen.
   - **1** § 2 Absatz 1 Satz 5 gilt bis zur technischen Umsetzung der Trennung von Registrierung und statistischer Zählung.

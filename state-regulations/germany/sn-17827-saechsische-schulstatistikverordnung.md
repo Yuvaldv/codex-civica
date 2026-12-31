@@ -49,7 +49,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(3)** Berichtszeitraum für die Erhebung von Unterrichtsdaten der Schulstatistik ist die Kalenderwoche, in die der Stichtag fällt, und für ausgewählte Merkmale (zum Beispiel Abgängerinnen und Abgänger sowie Absolventinnen und Absolventen) das jeweils zurückliegende Schuljahr.
 - **(4)** Die Auskunftspflichtigen nach § 63b Absatz 3 des [Sächsischen Schulgesetzes](https://www.revosax.sachsen.de/vorschrift/4192#p63b) müssen dem Statistischen Landesamt ihre Auskunft innerhalb von vier Wochen erteilen.
 - **(5)** Erste Auswertungen der Erhebung nach § 1 Absatz 2 erster Teilsatz sind bis zum 31. Januar des Folgejahres fertig zu stellen und an das Staatsministerium für Kultus zu übermitteln.
-- **(6)** <sup>1</sup>Die Absätze 1 bis 5 gelten nicht für Erhebungen nach § 1 Absatz 1 Nummer 5. <sup>2</sup>Die Auskunftspflichtigen nach § 63b Absatz 3 des [Sächsischen Schulgesetzes](https://www.revosax.sachsen.de/vorschrift/4192#p63b) teilen dem Statistischen Landesamt ihre Auskunft zu den Erhebungen nach § 1 Absatz 1 Nummer 5 mit. <sup>3</sup>Dabei ist der vom Statistischen Bundesamt festgelegte Erhebungszeitraum und Stichtag zugrunde zu legen sowie der von diesem vorgegebene Erhebungsbogen zu verwenden. <sup>4</sup>Die Vorschriften nach dem Neunten Kapitel des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect) bleiben unberührt.<sup>3</sup>
+- **(6)** <sup>1</sup>Die Absätze 1 bis 5 gelten nicht für Erhebungen nach § 1 Absatz 1 Nummer 5. <sup>2</sup>Die Auskunftspflichtigen nach § 63b Absatz 3 des [Sächsischen Schulgesetzes](https://www.revosax.sachsen.de/vorschrift/4192#p63b) teilen dem Statistischen Landesamt ihre Auskunft zu den Erhebungen nach § 1 Absatz 1 Nummer 5 mit. <sup>3</sup>Dabei ist der vom Statistischen Bundesamt festgelegte Erhebungszeitraum und Stichtag zugrunde zu legen sowie der von diesem vorgegebene Erhebungsbogen zu verwenden. <sup>4</sup>Die Vorschriften nach dem Neunten Kapitel des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md) bleiben unberührt.<sup>3</sup>
 
 ### § 4  Schüler- und Absolventenprognose
 
@@ -121,8 +121,8 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Abschnitt 4: Daten zu Betreuungsangeboten für jede Schülerin und jeden Schüler der Klassenstufen 1 bis 4
   - **–** Klassenstufe
-  - **–** Wochenstundenanzahl, die die Schülerin oder der Schüler in schulischen und außerschulischen Angeboten nach § 24 Absatz 4 des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect) verbringt
-  - **–** Art der Betreuungsangebote nach § 24 Absatz 4 des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect).
+  - **–** Wochenstundenanzahl, die die Schülerin oder der Schüler in schulischen und außerschulischen Angeboten nach § 24 Absatz 4 des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md) verbringt
+  - **–** Art der Betreuungsangebote nach § 24 Absatz 4 des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md).
 
 ## Anlage 2 (zu § 4 Absatz 1 Satz 2)<sup>6</sup>
 
@@ -139,14 +139,14 @@ generated_by: "pipeline/germany/saxony.py"
 | Berufsbildende Schulen | Trennung nach Schularten (Berufsschulen, Berufsfachschulen, Fachschulen, Fachoberschulen, Berufliche Gymnasien) |
 | Abgängerinnen und Abgänger sowie Absolventinnen und Absolventen | Trennung der Abgängerinnen und Abgänger sowie der Absolventinnen und Absolventen an allgemeinbildenden Schulen und Schulen des zweiten Bildungsweges nach Abschlussarten <br/>(ohne Hauptschulabschluss, darunter aus Förderschulen, <br/>Hauptschulabschluss, Realschulabschluss, Hochschulreife)<br/>Schülerinnen und Schüler mit Schulfremdenprüfung werden bei den entsprechenden Schularten als Absolventinnen und Absolventen berücksichtigt.<br/>Trennung der Abgängerinnen und Abgänger sowie der Absolventinnen und Absolventen an berufsbildenden Schulen insgesamt nach Schularten, darunter Absolventinnen und Absolventen mit Fachhochschulreife und Hochschulreife |
 
-- **1** § 1 geändert durch [Verordnung vom 9. August 2022](https://www.revosax.sachsen.de/vorschrift/19710) (SächsGVBl. S. 494) und durch [Verordnung vom 26. Januar 2024](https://www.revosax.sachsen.de/vorschrift/20719) (SächsGVBl. S. 141)
+- **1** § 1 geändert durch [Verordnung vom 9. August 2022](./sn-19710-aend-saechsschulstatvo.md) (SächsGVBl. S. 494) und durch [Verordnung vom 26. Januar 2024](./sn-20719-aend-saechsschulstatvo.md) (SächsGVBl. S. 141)
 
-- **2** § 2 geändert durch [Verordnung vom 9. August 2022](https://www.revosax.sachsen.de/vorschrift/19710) (SächsGVBl. S. 494) und durch [Verordnung vom 26. Januar 2024](https://www.revosax.sachsen.de/vorschrift/20719) (SächsGVBl. S. 141)
+- **2** § 2 geändert durch [Verordnung vom 9. August 2022](./sn-19710-aend-saechsschulstatvo.md) (SächsGVBl. S. 494) und durch [Verordnung vom 26. Januar 2024](./sn-20719-aend-saechsschulstatvo.md) (SächsGVBl. S. 141)
 
-- **3** § 3 geändert durch [Verordnung vom 9. August 2022](https://www.revosax.sachsen.de/vorschrift/19710) (SächsGVBl. S. 494) und durch [Verordnung vom 26. Januar 2024](https://www.revosax.sachsen.de/vorschrift/20719) (SächsGVBl. S. 141)
+- **3** § 3 geändert durch [Verordnung vom 9. August 2022](./sn-19710-aend-saechsschulstatvo.md) (SächsGVBl. S. 494) und durch [Verordnung vom 26. Januar 2024](./sn-20719-aend-saechsschulstatvo.md) (SächsGVBl. S. 141)
 
-- **4** § 4 geändert durch [Verordnung vom 9. August 2022](https://www.revosax.sachsen.de/vorschrift/19710) (SächsGVBl. S. 494)
+- **4** § 4 geändert durch [Verordnung vom 9. August 2022](./sn-19710-aend-saechsschulstatvo.md) (SächsGVBl. S. 494)
 
-- **5** Anlage 1 neu gefasst durch [Verordnung vom 9. August 2022](https://www.revosax.sachsen.de/vorschrift/19710) (SächsGVBl. S. 494) und geändert durch [Verordnung vom 26. Januar 2024](https://www.revosax.sachsen.de/vorschrift/20719) (SächsGVBl. S. 141)
+- **5** Anlage 1 neu gefasst durch [Verordnung vom 9. August 2022](./sn-19710-aend-saechsschulstatvo.md) (SächsGVBl. S. 494) und geändert durch [Verordnung vom 26. Januar 2024](./sn-20719-aend-saechsschulstatvo.md) (SächsGVBl. S. 141)
 
-- **6** Anlage 2 neu gefasst durch [Verordnung vom 9. August 2022](https://www.revosax.sachsen.de/vorschrift/19710) (SächsGVBl. S. 494)
+- **6** Anlage 2 neu gefasst durch [Verordnung vom 9. August 2022](./sn-19710-aend-saechsschulstatvo.md) (SächsGVBl. S. 494)

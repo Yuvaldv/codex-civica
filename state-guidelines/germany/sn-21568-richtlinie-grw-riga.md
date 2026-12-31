@@ -43,8 +43,8 @@ generated_by: "pipeline/germany/saxony.py"
 ## I. Zuwendungszweck, Rechtsgrundlagen
 
 - **1.** Der Freistaat Sachsen gewährt auf der Grundlage
-  - **a)** des Artikels 91a des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) in der im Bundesgesetzblatt Teil III, Gliederungsnummer 100-1, veröffentlichten bereinigten Fassung, das zuletzt durch Artikel 1 des Gesetzes vom 22. März 2025 (BGBl. I S. 94) geändert worden ist,
-  - **b)** des [GRW-Gesetzes](https://www.revosax.sachsen.de/federal_laws/534/redirect) vom 6. Oktober 1969 (BGBl I S. 1861), das zuletzt durch Artikel 1 des Gesetzes vom 13. April 2021 (BGBl. I S. 770) geändert worden ist,
+  - **a)** des Artikels 91a des [Grundgesetzes](../../laws/germany/gg.md) in der im Bundesgesetzblatt Teil III, Gliederungsnummer 100-1, veröffentlichten bereinigten Fassung, das zuletzt durch Artikel 1 des Gesetzes vom 22. März 2025 (BGBl. I S. 94) geändert worden ist,
+  - **b)** des [GRW-Gesetzes](../../laws/germany/wistruktg.md) vom 6. Oktober 1969 (BGBl I S. 1861), das zuletzt durch Artikel 1 des Gesetzes vom 13. April 2021 (BGBl. I S. 770) geändert worden ist,
   - **c)** des Koordinierungsrahmens der Gemeinschaftsaufgabe „Verbesserung der regionalen Wirtschaftsstruktur” ab 1. Januar 2026 (BAnz AT 19. Februar 2026 B3), in der jeweils geltenden Fassung (im Folgenden Koordinierungsrahmen genannt),
   - **d)** der §§ 23, 44, 44a der [Sächsischen Haushaltsordnung](https://www.revosax.sachsen.de/vorschrift/4270#p23) in der Fassung der Bekanntmachung vom 10. April 2001 (SächsGVBl. S. 153), die zuletzt durch Artikel 1 des Gesetzes vom 27. Juni 2025 (SächsGVBl. S. 285) geändert worden ist, in der jeweils geltenden Fassung,
   - **e)** den dazu erlassenen [Verwaltungsvorschriften des Sächsischen Staatsministeriums der Finanzen zur Sächsischen Haushaltsordnung](https://www.revosax.sachsen.de/vorschrift/1548) vom 27. Juni 2005 (SächsABl. SDr. S. 226), die zuletzt durch die Verwaltungsvorschrift vom 22. November 2024 (SächsABl. S. 1434) geändert worden sind, zuletzt enthalten in der Verwaltungsvorschrift vom 2. Dezember 2025 (SächsABl. SDr. S. S 222), in den jeweils geltenden Fassungen,
@@ -134,8 +134,8 @@ generated_by: "pipeline/germany/saxony.py"
 - **11.** Die Gesamtfinanzierung des Vorhabens muss gesichert sein und den Grundsätzen einer soliden Finanzierung entsprechen. Dies ist von der das Vorhaben begleitenden Bank des Antragstellers zu bestätigen. Der Beitrag des Zuschussempfängers aus Eigen- oder Fremdmitteln zur Finanzierung des Investitionsvorhabens muss mindestens 25 Prozent der beihilfefähigen Kosten betragen. Dieser Mindestbeitrag darf keine Beihilfeelemente enthalten.
 
 - **12.** Von einer Förderung sind ausgeschlossen:
-  - **a)** Investitionen in die Errichtung oder Erweiterung baulicher Anlagen, die innerhalb von festgesetzten oder vorläufig gesicherten Überschwemmungsgebieten nach § 76 des [Wasserhaushaltsgesetzes](https://www.revosax.sachsen.de/federal_laws/438/redirect)<sup>10</sup> vom 31. Juli 2009 (BGBl. I S. 2585), das zuletzt durch Artikel 7 des Gesetzes vom 29. März 2026 (BGBl. 2026 I Nr. 84) geändert worden ist, liegen. Im besonderen Ausnahmefall kann eine Förderung im Einzelfall erfolgen, wenn das Vorhaben von der zuständigen unteren Wasserbehörde<sup>11</sup> genehmigt wurde oder diese bei durch andere Behörden genehmigten Vorhaben der Förderung zustimmt.
-  - **b)** Investitionen in die Errichtung oder Erweiterung baulicher Anlagen in Hochwasserentstehungsgebieten, soweit diese nach § 78d Absatz 4 des [Wasserhaushaltsgesetzes](https://www.revosax.sachsen.de/federal_laws/438/redirect) genehmigungspflichtig sind und durch die zuständige Wasserbehörde nicht genehmigt wurden oder diese bei durch andere Behörden genehmigten Vorhaben der Förderung nicht zustimmt.
+  - **a)** Investitionen in die Errichtung oder Erweiterung baulicher Anlagen, die innerhalb von festgesetzten oder vorläufig gesicherten Überschwemmungsgebieten nach § 76 des [Wasserhaushaltsgesetzes](../../laws/germany/whg_2009.md)<sup>10</sup> vom 31. Juli 2009 (BGBl. I S. 2585), das zuletzt durch Artikel 7 des Gesetzes vom 29. März 2026 (BGBl. 2026 I Nr. 84) geändert worden ist, liegen. Im besonderen Ausnahmefall kann eine Förderung im Einzelfall erfolgen, wenn das Vorhaben von der zuständigen unteren Wasserbehörde<sup>11</sup> genehmigt wurde oder diese bei durch andere Behörden genehmigten Vorhaben der Förderung zustimmt.
+  - **b)** Investitionen in die Errichtung oder Erweiterung baulicher Anlagen in Hochwasserentstehungsgebieten, soweit diese nach § 78d Absatz 4 des [Wasserhaushaltsgesetzes](../../laws/germany/whg_2009.md) genehmigungspflichtig sind und durch die zuständige Wasserbehörde nicht genehmigt wurden oder diese bei durch andere Behörden genehmigten Vorhaben der Förderung nicht zustimmt.
 
 - **13.** Sofern nichts anderes bestimmt ist, erfolgt der Nachweis der Zuwendungsvoraussetzungen durch Eigenerklärungen im Antrag.
 
@@ -156,7 +156,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **d)** im Rahmen von Investitionsvorhaben nach Ziffer II Nummer 3 Buchstabe a bis c:
     - **aa)** die Investitionskosten beziehungsweise -mehrkosten im Sinne des Artikels 36 Absatz 4 AGVO<sup>12</sup>, die erforderlich sind, um über das in den Unionsnormen vorgeschriebene Umweltschutzniveau hinauszugehen,
     - **bb)** die Investitionskosten beziehungsweise -mehrkosten im Sinne des Artikels 38 Absatz 3 AGVO<sup>13</sup>, die für die Verbesserung der Energieeffizienz durch nicht gebäudebezogene Maßnahmen erforderlich sind, sowie
-    - **cc)** die im Rahmen der Energieerzeugung aus erneuerbaren Quellen entstandenen Investitionskosten beziehungsweise -mehrkosten im Sinne des Artikels 41 Absatz 6 AGVO. Investitionen in Wärmepumpen müssen die Anforderungen des Anhangs VII der Richtlinie (EU) 2018/2001<sup>14</sup> erfüllen. Eine gleichzeitige Förderung bei Inanspruchnahme einer Förderung nach dem [Erneuerbare-Energien-Gesetz](https://www.revosax.sachsen.de/federal_laws/872/redirect)<sup>15</sup> für dieselben förderfähigen Kosten ist nicht möglich. Die Möglichkeiten der Inanspruchnahme der sonstigen Direktvermarktung bleiben davon unberührt. Nach Maßgabe von Artikel 41 Absatz 1a AGVO sind Stromspeicher, die Teil des Investitionsvorhabens zur Energieeigenerzeugung durch erneuerbare Quellen sind (kombinierte Vorhaben), ebenfalls förderfähig. Der Speicher muss mindestens 75 Prozent seiner jährlichen Energie aus der direkt angeschlossenen Anlage zur Erzeugung erneuerbarer Energie beziehen.
+    - **cc)** die im Rahmen der Energieerzeugung aus erneuerbaren Quellen entstandenen Investitionskosten beziehungsweise -mehrkosten im Sinne des Artikels 41 Absatz 6 AGVO. Investitionen in Wärmepumpen müssen die Anforderungen des Anhangs VII der Richtlinie (EU) 2018/2001<sup>14</sup> erfüllen. Eine gleichzeitige Förderung bei Inanspruchnahme einer Förderung nach dem [Erneuerbare-Energien-Gesetz](../../laws/germany/eeg_2014.md)<sup>15</sup> für dieselben förderfähigen Kosten ist nicht möglich. Die Möglichkeiten der Inanspruchnahme der sonstigen Direktvermarktung bleiben davon unberührt. Nach Maßgabe von Artikel 41 Absatz 1a AGVO sind Stromspeicher, die Teil des Investitionsvorhabens zur Energieeigenerzeugung durch erneuerbare Quellen sind (kombinierte Vorhaben), ebenfalls förderfähig. Der Speicher muss mindestens 75 Prozent seiner jährlichen Energie aus der direkt angeschlossenen Anlage zur Erzeugung erneuerbarer Energie beziehen.
 
 - **5.** Bei sachkapitalbezogenen Zuschüssen sind folgende Kosten nicht förderfähig:
   - **a)** Kosten für den Grundstückserwerb,
@@ -276,7 +276,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **3.** Dauerarbeitsplätze sind Arbeitsplätze, die von vornherein auf Dauer angelegt sind. Im Zweckbindungszeitraum von mindestens fünf Jahren nach Abschluss des Investitionsvorhabens müssen die Arbeitsplätze tatsächlich besetzt oder zumindest auf dem Arbeitsmarkt dauerhaft angeboten werden. Dauerarbeitsplätze dürfen nicht zur Bearbeitung zeitlich befristeter Projekte dienen. Im Übrigen gilt Nummer 2.1.4 des Koordinierungsrahmens.
   - Sofern mehrere Betriebsstätten innerhalb einer Gemeinde vorhanden sind, müssen sämtliche in den übrigen Betriebsstätten der Gemeinde zum Zeitpunkt der Antragstellung bestehenden Arbeitsplätze mindestens für die Dauer des Zweckbindungszeitraums (Nummer 3) erhalten werden. Wird diese Verpflichtung nicht erfüllt, so ist nur die Zahl der Arbeitsplätze zu berücksichtigen, die sich im Saldo der in den geförderten Betriebsstätten neu geschaffenen Arbeitsplätze mit den in den anderen Betriebsstätten abgebauten Arbeitsplätzen ergibt.
   - Ausbildungsplätze werden wie Dauerarbeitsplätze gefördert.
-  - Tarifbindung im Sinne des [Tarifvertragsgesetzes](https://www.revosax.sachsen.de/federal_laws/980/redirect)<sup>20</sup> liegt vor, wenn die Tarifbindung zum Zeitpunkt der Antragstellung und unabhängig von der Laufzeit der Tarifverträge über den Investitionszeitraum von drei Jahren und während des Zweckbindungszeitraumes von fünf Jahren besteht.
+  - Tarifbindung im Sinne des [Tarifvertragsgesetzes](../../laws/germany/tvg.md)<sup>20</sup> liegt vor, wenn die Tarifbindung zum Zeitpunkt der Antragstellung und unabhängig von der Laufzeit der Tarifverträge über den Investitionszeitraum von drei Jahren und während des Zweckbindungszeitraumes von fünf Jahren besteht.
 
 - **4.** Für die zweckgerechte Verwendung haben bei einer Zuwendungssumme ab 1 Million Euro alle Gesellschafter ab einer Beteiligung von mindestens 25 Prozent am Gesellschaftskapital bis zum Zeitpunkt der ersten Auszahlung grundsätzlich einen öffentlich-rechtlichen Schuldbeitritt zu erklären. Bei Gesellschaftern mit Sitz im Ausland wird grundsätzlich eine Bürgschaftserklärung verlangt. Hiervon kann insbesondere abgesehen werden, wenn das vorhandene Haftungskapital mindestens der Zuschusshöhe einschließlich bereits gewährter Fördermittel entspricht. Die Haftung ist begrenzt auf 15 Prozent des ausgereichten Zuschusses. Die Gesellschafter schließen einen entsprechenden öffentlich-rechtlichen Vertrag beziehungsweise geben eine Bürgschaftserklärung ab.
 
@@ -486,7 +486,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **9** S. FN 5.
 
-- **10** [Wasserhaushaltsgesetz](https://www.revosax.sachsen.de/federal_laws/438/redirect) vom 31. Juli 2009 (BGBl. I S. 2585), das zuletzt durch Artikel 7 des Gesetzes vom 22. Dezember 2023 (BGBl. 2023 I Nr. 409) geändert worden ist.
+- **10** [Wasserhaushaltsgesetz](../../laws/germany/whg_2009.md) vom 31. Juli 2009 (BGBl. I S. 2585), das zuletzt durch Artikel 7 des Gesetzes vom 22. Dezember 2023 (BGBl. 2023 I Nr. 409) geändert worden ist.
 
 - **11** Zum Beispiel nach § 74 Absatz 2 des [Sächsischen Wassergesetzes](https://www.revosax.sachsen.de/vorschrift/12868#p74) vom 12. Juli 2013 (SächsGVBl. S. 503), das zuletzt durch Artikel 17 des Gesetzes vom 27. Juni 2025 (SächsGVBl. S. 285) geändert worden ist.
 
@@ -496,17 +496,17 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **14** Richtlinie (EU) 2018/2001 vom 11. Dezember 2018, ABl. L 328 vom 21.12.2028, S. 82, zuletzt geändert mit Richtlinie (EU) 2024/1711 vom 13. Juni 2024
 
-- **15** [Erneuerbare-Energien-Gesetz](https://www.revosax.sachsen.de/federal_laws/872/redirect) vom 21. Juli 2014 (BGBl. I S. 1066), das zuletzt durch Artikel 1 des Gesetzes vom 21. Februar 2025 (BGBl. I Nr. 25) geändert worden ist.
+- **15** [Erneuerbare-Energien-Gesetz](../../laws/germany/eeg_2014.md) vom 21. Juli 2014 (BGBl. I S. 1066), das zuletzt durch Artikel 1 des Gesetzes vom 21. Februar 2025 (BGBl. I Nr. 25) geändert worden ist.
 
 - **16** Bekanntmachung der Kommission vom 17.10.2024, C(2024) 7161, Tz. 4.1.
 
-- **17** Zum Beispiel nach dem [Baugesetzbuch](https://www.revosax.sachsen.de/federal_laws/77/redirect) in der Fassung der Bekanntmachung vom 3. November 2017 (BGBl. I S. 3634), das zuletzt durch Artikel 3 des Gesetzes vom 20. Dezember 2023 (BGBl. 2023 I Nr. 394) geändert worden ist, in der jeweils geltenden Fassung.
+- **17** Zum Beispiel nach dem [Baugesetzbuch](../../laws/germany/bbaug.md) in der Fassung der Bekanntmachung vom 3. November 2017 (BGBl. I S. 3634), das zuletzt durch Artikel 3 des Gesetzes vom 20. Dezember 2023 (BGBl. 2023 I Nr. 394) geändert worden ist, in der jeweils geltenden Fassung.
 
 - **18** Kriterien hochwertiger Arbeit können sich zum Beispiel aus einer überdurchschnittlichen Qualifikation, besonders hoher Wertschöpfung, Innovationspotential des Arbeitsplatzes oder aus der Höhe des Bruttoarbeitslohnes ergeben.
 
 - **19** S. Randnummer 89 in Verbindung mit Randnummer 19 Absatz 3 der Leitlinien für Regionalbeihilfen (ABl. C 153 vom 29.04.2021, S. 1).
 
-- **20** [Tarifvertragsgesetz](https://www.revosax.sachsen.de/federal_laws/980/redirect) in der Fassung der Bekanntmachung vom 25. August 1969 (BGBl. I S. 1323), das zuletzt durch Artikel 8 des Gesetzes vom 20. Mai 2020 (BGBl. I S. 1055) geändert worden ist, in der jeweils geltenden Fassung.
+- **20** [Tarifvertragsgesetz](../../laws/germany/tvg.md) in der Fassung der Bekanntmachung vom 25. August 1969 (BGBl. I S. 1323), das zuletzt durch Artikel 8 des Gesetzes vom 20. Mai 2020 (BGBl. I S. 1055) geändert worden ist, in der jeweils geltenden Fassung.
 
 - **21** Zum Beispiel regionalen oder überregionalen Entwicklungsstrategien dienende Vorhaben.
 

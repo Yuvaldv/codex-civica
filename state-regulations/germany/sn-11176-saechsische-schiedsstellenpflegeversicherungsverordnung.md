@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Rechtsbereinigt mit Stand vom 21. November 2026
 
-- Aufgrund von § 76 Abs. 5 [Elftes Buch Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/357/redirect) ([SGB XI](https://www.revosax.sachsen.de/federal_laws/357/redirect)) – Soziale Pflegeversicherung – (Artikel 1 des Gesetzes vom 26. Mai 1994, BGBl. I S. 1014, 1015), das zuletzt durch Artikel 3 des Gesetzes vom 30. Juli 2009 (BGBl. I S. 2495) geändert worden ist, wird verordnet:
+- Aufgrund von § 76 Abs. 5 [Elftes Buch Sozialgesetzbuch](../../laws/germany/sgb_11.md) ([SGB XI](../../laws/germany/sgb_11.md)) – Soziale Pflegeversicherung – (Artikel 1 des Gesetzes vom 26. Mai 1994, BGBl. I S. 1014, 1015), das zuletzt durch Artikel 3 des Gesetzes vom 30. Juli 2009 (BGBl. I S. 2495) geändert worden ist, wird verordnet:
 
 ### § 1  Errichtung einer Schiedsstelle
 
@@ -46,7 +46,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 3  Bestellung
 
-- **(1)** <sup>1</sup>Landesverbände der Pflegekassen im Sinne von § 76 Abs. 2 Satz 2 und Satz 3 [SGB XI](https://www.revosax.sachsen.de/federal_laws/357/redirect) sind
+- **(1)** <sup>1</sup>Landesverbände der Pflegekassen im Sinne von § 76 Abs. 2 Satz 2 und Satz 3 [SGB XI](../../laws/germany/sgb_11.md) sind
   - **1.** die AOK PLUS – Die Gesundheitskasse für Sachsen und Thüringen,
   - **2.** der BKK-Landesverband Ost,
   - **3.** die Innungskrankenkasse Sachsen,
@@ -55,7 +55,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **6.** der Verband der privaten Krankenversicherung e.V. sowie
   - **7.** der Kommunale Sozialverband Sachsen als überörtlicher Träger der Sozialhilfe.
 - <sup>2</sup>Der Verband der privaten Krankenversicherung e.V. und der Kommunale Sozialverband Sachsen bestellen jeweils ein Mitglied und dessen Stellvertreter. <sup>3</sup>Die übrigen Landesverbände bestellen gemeinsam fünf Mitglieder und deren Stellvertreter.
-- **(2)** Vereinigungen der Träger der Pflegedienste und Pflegeheime im Land im Sinne von § 76 Abs. 2 Satz 3 [SGB XI](https://www.revosax.sachsen.de/federal_laws/357/redirect) sind
+- **(2)** Vereinigungen der Träger der Pflegedienste und Pflegeheime im Land im Sinne von § 76 Abs. 2 Satz 3 [SGB XI](../../laws/germany/sgb_11.md) sind
   - **1.** die Liga der Freien Wohlfahrtspflege in Sachsen,
   - **2.** der Freistaat Sachsen als Träger der Pflegeeinrichtungen an den Landeskrankenhäusern,
   - **3.** Vereinigungen der in Sachsen tätigen privaten Pflegeheime und Pflegedienste
@@ -68,7 +68,7 @@ generated_by: "pipeline/germany/saxony.py"
       - sowie
   - **4.** der Sächsische Landkreistag e.V. und der Sächsische Städte- und Gemeindetag e. V. <sup>2</sup>Die Liga der Freien Wohlfahrtspflege in Sachsen bestellt drei Mitglieder und zwei Stellvertreter. <sup>3</sup>Ein Stellvertreter wird vom Freistaat Sachsen gemäß Nummer 2 bestellt. <sup>4</sup>Die Vereinigungen nach Nummer 3 Buchst. a bis f bestellen gemeinsam drei Mitglieder und deren Stellvertreter. <sup>5</sup>Der Sächsische Landkreistag e.V. und der Sächsische Städte- und Gemeindetag e.V. bestellen gemeinsam ein Mitglied und dessen Stellvertreter. <sup>6</sup>Sofern der Freistaat Sachsen als Träger einer Pflegeeinrichtung Verfahrensbeteiligter eines Schiedsstellenverfahrens ist, wird anstelle eines Mitgliedes der Liga der Freien Wohlfahrtspflege in Sachsen der Stellvertreter des Freistaates an diesem Schiedsstellenverfahren beteiligt.
 - **(3)** <sup>1</sup>Zur Wirksamkeit einer gemeinsamen Bestellung des Vorsitzenden, der übrigen unparteiischen Mitglieder, sowie der nach den Absätzen 1 und 2 zu bestellenden Mitglieder und ihrer Stellvertreter ist die Einigung der an der Bestellung beteiligten Landesverbände und Vereinigungen erforderlich. <sup>2</sup>Die Bestellung wird wirksam, wenn die Betroffenen ihr Einverständnis schriftlich oder elektronisch gegenüber der Geschäftsstelle erklärt haben. <sup>3</sup>Die Geschäftsstelle unterrichtet schriftlich oder elektronisch die beteiligten Landesverbände und Vereinigungen und das Staatsministerium für Soziales und Verbraucherschutz.
-- **(4)** <sup>1</sup>Werden der Geschäftsstelle bis spätestens sechs Wochen nach Beginn der Amtsperiode von den beteiligten Landesverbänden und Vereinigungen keine Mitglieder und stellvertretenden Mitglieder für die Besetzung der Schiedsstelle benannt oder kommt eine Einigung über die Person des Vorsitzenden und der weiteren unparteiischen Mitglieder oder ihrer Stellvertreter nicht zustande und wird auch niemand für das Losverfahren nach § 76 Abs. 2 Satz 5 [SGB XI](https://www.revosax.sachsen.de/federal_laws/357/redirect) benannt, bestellt das Staatsministerium für Soziales und Verbraucherschutz auf Antrag eines Landesverbandes oder einer Vereinigung die Mitglieder, oder benennt die Personen für das Losverfahren. <sup>2</sup>Die Bestellung oder Benennung erfolgt schriftlich oder elektronisch gegenüber der Schiedsstelle.
+- **(4)** <sup>1</sup>Werden der Geschäftsstelle bis spätestens sechs Wochen nach Beginn der Amtsperiode von den beteiligten Landesverbänden und Vereinigungen keine Mitglieder und stellvertretenden Mitglieder für die Besetzung der Schiedsstelle benannt oder kommt eine Einigung über die Person des Vorsitzenden und der weiteren unparteiischen Mitglieder oder ihrer Stellvertreter nicht zustande und wird auch niemand für das Losverfahren nach § 76 Abs. 2 Satz 5 [SGB XI](../../laws/germany/sgb_11.md) benannt, bestellt das Staatsministerium für Soziales und Verbraucherschutz auf Antrag eines Landesverbandes oder einer Vereinigung die Mitglieder, oder benennt die Personen für das Losverfahren. <sup>2</sup>Die Bestellung oder Benennung erfolgt schriftlich oder elektronisch gegenüber der Schiedsstelle.
 - **(5)** Bei der Bestellung der Mitglieder sollen die beteiligten Landesverbände oder Vereinigungen darauf hinwirken, dass Frauen und Männer gleichermaßen berücksichtigt werden.<sup>1</sup>
 
 ### § 4  Amtsdauer und Amtsführung
@@ -87,7 +87,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 6  Einleitung des Schiedsstellenverfahrens
 
-- **(1)** <sup>1</sup>Die Schiedsstelle entscheidet über die ihr nach dem [Elften Buch Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/357/redirect) zugewiesenen Angelegenheiten auf schriftlichen oder elektronischen Antrag der Vertragspartei, die die Schiedsstelle anruft. <sup>2</sup>Der Antrag ist an den Vorsitzenden zu richten. <sup>3</sup>In dem Antrag sind
+- **(1)** <sup>1</sup>Die Schiedsstelle entscheidet über die ihr nach dem [Elften Buch Sozialgesetzbuch](../../laws/germany/sgb_11.md) zugewiesenen Angelegenheiten auf schriftlichen oder elektronischen Antrag der Vertragspartei, die die Schiedsstelle anruft. <sup>2</sup>Der Antrag ist an den Vorsitzenden zu richten. <sup>3</sup>In dem Antrag sind
   - **1.** der Sachverhalt zu erläutern,
   - **2.** ein zusammenfassendes Ergebnis der vorangegangenen Verhandlungen darzulegen,
   - **3.** die Gegenstände aufzuführen, über die eine Einigung nicht zustande gekommen ist, und
@@ -99,13 +99,13 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** <sup>1</sup>Die laufenden Geschäfte der Schiedsstelle führt der Vorsitzende. <sup>2</sup>Er bedient sich dabei der Geschäftsstelle. <sup>3</sup>Der Vorsitzende leitet die Sitzungen. <sup>4</sup>Er bestimmt außerdem Ort, Zeit und Gegenstand der Sitzungen. <sup>5</sup>Die Parteien des Schiedsstellenverfahrens und die Mitglieder der Schiedsstelle werden durch die Geschäftstelle geladen. <sup>6</sup>Sämtlicher Schriftverkehr an den Vorsitzenden der Schiedsstelle ist diesem über die Geschäftsstelle zuzuleiten.
 - **(2)** <sup>1</sup>Die Schiedsstelle entscheidet über den Antrag aufgrund mündlicher, nichtöffentlicher Verhandlung. <sup>2</sup>Die Parteien des Schiedsstellenverfahrens sind zu der Verhandlung zu laden. <sup>3</sup>Die Ladungsfrist beträgt mindestens zwei Wochen. <sup>4</sup>Ist eine geladene Partei in der Verhandlung nicht vertreten, kann ohne sie verhandelt und entschieden werden, wenn in der Ladung darauf hingewiesen worden ist.
-- **(3)** <sup>1</sup>Die Schiedsstelle ermittelt den Sachverhalt von Amts wegen. <sup>2</sup>Die Parteien des Schiedsstellenverfahrens sind zur Mitwirkung verpflichtet. <sup>3</sup>Die §§ 20 und 21 Abs. 1 [Zehntes Buch Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/356/redirect) – Sozialverwaltungsverfahren und Sozialdatenschutz – ( [SGB X](https://www.revosax.sachsen.de/federal_laws/356/redirect)) in der Fassung der Bekanntmachung vom 18. Januar 2001 (BGBl. I S. 130), das zuletzt durch Artikel 4 Abs. 15 des Gesetzes vom 29. Juli 2009 (BGBl. I S. 2258, 2270) geändert worden ist, in der jeweils geltenden Fassung, gelten entsprechend. <sup>4</sup>Eine Aussetzung des Schiedsstellenverfahrens ist nur mit Zustimmung aller am Schiedsstellenverfahren beteiligten Parteien zulässig.
+- **(3)** <sup>1</sup>Die Schiedsstelle ermittelt den Sachverhalt von Amts wegen. <sup>2</sup>Die Parteien des Schiedsstellenverfahrens sind zur Mitwirkung verpflichtet. <sup>3</sup>Die §§ 20 und 21 Abs. 1 [Zehntes Buch Sozialgesetzbuch](../../laws/germany/sgb_10.md) – Sozialverwaltungsverfahren und Sozialdatenschutz – ( [SGB X](../../laws/germany/sgb_10.md)) in der Fassung der Bekanntmachung vom 18. Januar 2001 (BGBl. I S. 130), das zuletzt durch Artikel 4 Abs. 15 des Gesetzes vom 29. Juli 2009 (BGBl. I S. 2258, 2270) geändert worden ist, in der jeweils geltenden Fassung, gelten entsprechend. <sup>4</sup>Eine Aussetzung des Schiedsstellenverfahrens ist nur mit Zustimmung aller am Schiedsstellenverfahren beteiligten Parteien zulässig.
 
 ### § 8  Beratung und Entscheidung
 
 - **(1)** <sup>1</sup>Die Schiedsstelle ist beschlussfähig, wenn sämtliche Mitglieder ordnungsgemäß geladen und neben dem Vorsitzenden und einem weiteren unparteiischen Mitglied jeweils vier Vertreter der Beteiligten nach § 3 Abs. 1 und 2 anwesend sind. <sup>2</sup>Bei fehlender Beschlussfähigkeit ist eine neue Sitzung in der Regel innerhalb von acht Wochen durchzuführen. <sup>3</sup>In der Einladung ist darauf hinzuweisen, dass die Schiedsstelle bei einer erneuten Befassung beschlussfähig ist, wenn mindestens sieben Mitglieder, darunter der Vorsitzende, anwesend sind.
 - **(2)** <sup>1</sup>Die Beratung und Beschlussfassung erfolgt in Abwesenheit der Vertragsparteien. <sup>2</sup>Beschlüsse der Schiedsstelle bedürfen der Mehrheit der anwesenden Mitglieder. <sup>3</sup>Eine Stimmenthaltung ist nicht zulässig. <sup>4</sup>Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
-- **(3)** <sup>1</sup>Für den Ausschluss von der Mitwirkung an Entscheidungen und die Ablehnung von Mitgliedern der Schiedsstelle gelten § 41 Nr. 1 bis 3, 5 und 6, die §§ 42, 43 sowie § 44 Abs. 2 bis 4 der [Zivilprozessordnung](https://www.revosax.sachsen.de/federal_laws/492/redirect) in der Fassung der Bekanntmachung vom 5. Dezember 2005 (BGBl. I S. 3202, 2006 I S. 431, 2007 I S. 1781), die zuletzt durch Artikel 3 des Gesetzes vom 24. September 2009 (BGBl. I S. 3145, 3147) geändert worden ist, in der jeweils geltenden Fassung, entsprechend. <sup>2</sup>Wegen der Eigenschaft als gesetzlicher oder rechtsgeschäftlicher Vertreter einer Partei des Schiedsstellenverfahrens ist eine Ablehnung nicht zulässig.
+- **(3)** <sup>1</sup>Für den Ausschluss von der Mitwirkung an Entscheidungen und die Ablehnung von Mitgliedern der Schiedsstelle gelten § 41 Nr. 1 bis 3, 5 und 6, die §§ 42, 43 sowie § 44 Abs. 2 bis 4 der [Zivilprozessordnung](../../laws/germany/zpo.md) in der Fassung der Bekanntmachung vom 5. Dezember 2005 (BGBl. I S. 3202, 2006 I S. 431, 2007 I S. 1781), die zuletzt durch Artikel 3 des Gesetzes vom 24. September 2009 (BGBl. I S. 3145, 3147) geändert worden ist, in der jeweils geltenden Fassung, entsprechend. <sup>2</sup>Wegen der Eigenschaft als gesetzlicher oder rechtsgeschäftlicher Vertreter einer Partei des Schiedsstellenverfahrens ist eine Ablehnung nicht zulässig.
 - **(4)** <sup>1</sup>Die Entscheidung der Schiedsstelle ist vom Vorsitzenden schriftlich oder elektronisch zu begründen und den Vertragsparteien mit einer Rechtsbehelfsbelehrung unverzüglich zuzustellen. <sup>2</sup>Ein Widerspruchsverfahren findet nicht statt. <sup>3</sup>Die Vollstreckung richtet sich nach den Vorschriften des Verwaltungsvollstreckungsgesetzes für den Freistaat Sachsen ([SächsVwVG](https://www.revosax.sachsen.de/Text.link?stid=2309)) in der Fassung der Bekanntmachung vom 10. September 2003 (SächsGVBl. S. 614, 913), zuletzt geändert durch Artikel 25 des Gesetzes vom 29. Januar 2008 (SächsGVBl. S. 138, 160), in der jeweils geltenden Fassung. <sup>4</sup>Die Schiedsstelle ist Vollstreckungsbehörde gemäß § 4 Abs. 1 Nr. 3 [SächsVwVG](https://www.revosax.sachsen.de/Text.link?stid=2309).
 - **(5)** <sup>1</sup>Der Vorsitzende vertritt die Schiedsstelle nach außen, insbesondere vor den Sozialgerichten. <sup>2</sup>Der Vorsitzende ist dabei an die Entscheidungen der Schiedsstelle gebunden.<sup>4</sup>
 
@@ -128,7 +128,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 11  Entschädigung für Zeugen und Sachverständige
 
-- Zeugen und Sachverständige, die auf Beschluss der Schiedsstelle hinzugezogen werden, erhalten von der Geschäftsstelle eine Entschädigung nach dem Gesetz über die Vergütung von Sachverständigen, Dolmetscherinnen, Dolmetschern, Übersetzerinnen und Übersetzern sowie die Entschädigung von ehrenamtlichen Richterinnen, ehrenamtlichen Richtern, Zeuginnen, Zeugen und Dritten ( [Justizvergütungs- und -entschädigungsgesetz](https://www.revosax.sachsen.de/federal_laws/257/redirect) – [JVEG](https://www.revosax.sachsen.de/federal_laws/257/redirect)) vom 5. Mai 2004 (BGBl. I S. 718, 776), zuletzt geändert durch Artikel 7 Abs. 3 des Gesetzes vom 30. Juli 2009 (BGBl. I S. 2449, 2470), in der jeweils geltenden Fassung.
+- Zeugen und Sachverständige, die auf Beschluss der Schiedsstelle hinzugezogen werden, erhalten von der Geschäftsstelle eine Entschädigung nach dem Gesetz über die Vergütung von Sachverständigen, Dolmetscherinnen, Dolmetschern, Übersetzerinnen und Übersetzern sowie die Entschädigung von ehrenamtlichen Richterinnen, ehrenamtlichen Richtern, Zeuginnen, Zeugen und Dritten ( [Justizvergütungs- und -entschädigungsgesetz](../../laws/germany/jveg.md) – [JVEG](../../laws/germany/jveg.md)) vom 5. Mai 2004 (BGBl. I S. 718, 776), zuletzt geändert durch Artikel 7 Abs. 3 des Gesetzes vom 30. Juli 2009 (BGBl. I S. 2449, 2470), in der jeweils geltenden Fassung.
 
 ### § 12  Gebühr- und Verfahrenskostentragung
 
@@ -146,7 +146,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 15  Inkrafttreten und Außerkrafttreten
 
-- <sup>1</sup>Diese Verordnung tritt mit Wirkung vom 1. Oktober 2009 in Kraft. <sup>2</sup>Gleichzeitig tritt die Verordnung der Sächsischen Staatsregierung über die Schiedsstelle gemäß § 76 Abs. 5 [SGB XI](https://www.revosax.sachsen.de/federal_laws/357/redirect) ( [SchiedPflegeV-VO](https://www.revosax.sachsen.de/Text.link?stid=4373)) vom 17. Mai 1995 (SächsGVBl. S. 168), zuletzt geändert durch Artikel 5 der Verordnung vom 21. Januar 2008 (SächsGVBl. S. 74, 75), außer Kraft.
+- <sup>1</sup>Diese Verordnung tritt mit Wirkung vom 1. Oktober 2009 in Kraft. <sup>2</sup>Gleichzeitig tritt die Verordnung der Sächsischen Staatsregierung über die Schiedsstelle gemäß § 76 Abs. 5 [SGB XI](../../laws/germany/sgb_11.md) ( [SchiedPflegeV-VO](https://www.revosax.sachsen.de/Text.link?stid=4373)) vom 17. Mai 1995 (SächsGVBl. S. 168), zuletzt geändert durch Artikel 5 der Verordnung vom 21. Januar 2008 (SächsGVBl. S. 74, 75), außer Kraft.
 - Dresden, den 2. November 2009
 - Der Ministerpräsident <br/> Stanislaw Tillich
 - Die Staatsministerin für Soziales und Verbraucherschutz <br/> Christine Clauß

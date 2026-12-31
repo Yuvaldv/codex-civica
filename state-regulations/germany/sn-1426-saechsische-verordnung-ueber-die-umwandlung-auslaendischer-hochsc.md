@@ -22,7 +22,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1  Zuständigkeit, Führung umgewandelter Hochschulgrade
 
-- **(1)** <sup>1</sup>Das Staatsministerium für Wissenschaft und Kunst ist zuständig für die Umwandlung ausländischer Hochschulgrade in inländische zugunsten der Berechtigten nach dem Gesetz über die Angelegenheiten der Vertriebenen und Flüchtlinge ([Bundesvertriebenengesetz](https://www.revosax.sachsen.de/federal_laws/119/redirect) – [BVFG](https://www.revosax.sachsen.de/federal_laws/119/redirect)) in der Fassung der Bekanntmachung vom 2. Juni 1993 (BGBl. I S. 829), zuletzt geändert durch Artikel 6 des Gesetzes vom 30. Juli 2004 (BGBl. I S. 1950, 1999). <sup>2</sup>Über die Umwandlung des Hochschulgrades wird eine Urkunde ausgestellt.
+- **(1)** <sup>1</sup>Das Staatsministerium für Wissenschaft und Kunst ist zuständig für die Umwandlung ausländischer Hochschulgrade in inländische zugunsten der Berechtigten nach dem Gesetz über die Angelegenheiten der Vertriebenen und Flüchtlinge ([Bundesvertriebenengesetz](../../laws/germany/bvfg.md) – [BVFG](../../laws/germany/bvfg.md)) in der Fassung der Bekanntmachung vom 2. Juni 1993 (BGBl. I S. 829), zuletzt geändert durch Artikel 6 des Gesetzes vom 30. Juli 2004 (BGBl. I S. 1950, 1999). <sup>2</sup>Über die Umwandlung des Hochschulgrades wird eine Urkunde ausgestellt.
 - **(2)** Eine in einem anderen Land der Bundesrepublik Deutschland ausgestellte Urkunde über die Umwandlung eines ausländischen Hochschulgrades in einen inländischen berechtigt den Inhaber des Grades auch im Freistaat Sachsen zur Führung des umgewandelten Grades, solange die Umwandlung nicht aufgehoben wurde oder die Urkunde an das Bundesland zurückgegeben worden ist, das die Urkunde ausgestellt hat.
 
 ### § 2  Formelle Genehmigungsvoraussetzungen
@@ -31,7 +31,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **1.** eine Kopie der Urschrift der Urkunde über die Verleihung des Hochschulgrades in von einer deutschen Behörde amtlich oder einem deutschen Notar notariell beglaubigter Form;
   - **2.** eine Kopie der Urschrift der Fächer- und Notenübersicht (Beilage zum Diplom) in amtlich oder notariell beglaubigter Form;
   - **3.** eine Kopie der Übersetzung der nach den Nummern 1 und 2 vorzulegenden Nachweise in die deutsche Sprache in amtlich oder notariell beglaubigter Form. <sup>2</sup>Die Übersetzung muss von einem öffentlich bestellten und allgemein beeidigten Dolmetscher oder Übersetzer angefertigt worden sein. <sup>3</sup>Bei doppelsprachigen Urkunden ist die Landessprache des Herkunftslandes maßgeblich. <sup>4</sup>Die Übersetzung kann auch als Urschrift vorgelegt werden;
-  - **4.** eine Kopie der Bescheinigung nach § 15 Abs. 1 und 2 [BVFG](https://www.revosax.sachsen.de/federal_laws/119/redirect) in amtlich oder notariell beglaubigter Form;
+  - **4.** eine Kopie der Bescheinigung nach § 15 Abs. 1 und 2 [BVFG](../../laws/germany/bvfg.md) in amtlich oder notariell beglaubigter Form;
   - **5.** bei Namensänderungen die Kopie eines amtlichen Nachweises darüber in amtlich oder notariell beglaubigter Form;
   - **6.** eine Erklärung darüber, ob zu einem früheren Zeitpunkt ein Umwandlungsantrag bereits im Freistaat Sachsen oder einem anderen Land der Bundesrepublik Deutschland gestellt worden ist;
   - **7.** ein tabellarischer Lebenslauf unter besonderer Berücksichtigung des Bildungs- und Berufsweges und

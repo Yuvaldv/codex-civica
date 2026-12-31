@@ -24,7 +24,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **2.** den am 11. Juli 2009 in Kraft getretenen [Artikel 4 der Verordnung vom 23. Juni 2009](https://www.revosax.sachsen.de/vorschrift/10853#a4) (SächsGVBl. S. 402, 408),
   - **3.** den am 1. Januar 2014 in Kraft getretenen [Artikel 2 der Verordnung vom 16. Dezember 2013](https://www.revosax.sachsen.de/vorschrift/13860#a2) (SächsGVBl. S. 901, 908),
   - **4.** den am 29. Oktober 2014 in Kraft getretenen [Artikel 10 der Verordnung vom 16. September 2014](https://www.revosax.sachsen.de/vorschrift/14135#a10) (SächsGVBl. S. 530, 561),
-  - **5.** die am 24. März 2018 in Kraft getretene eingangs genannte [Verordnung](https://www.revosax.sachsen.de/vorschrift/17589).
+  - **5.** die am 24. März 2018 in Kraft getretene eingangs genannte [Verordnung](./sn-17589-aend-saechsbeurtvo.md).
 
 - Dresden, den 23. Juli 2018
 
@@ -168,19 +168,19 @@ generated_by: "pipeline/germany/saxony.py"
 - [Anlage 4<br/>Beurteilungsbeitrag](https://www.revosax.sachsen.de/attachments/35147)
 
 - [Anlage 5<br/>Beurteilungsbeitrag während der Probezeit](https://www.revosax.sachsen.de/attachments/35148)
-  - **1** Überschrift neu gefasst durch [Verordnung vom 26. März 2024](https://www.revosax.sachsen.de/vorschrift/20769) (SächsGVBl. S. 340)
-  - **2** Überschrift Abschnitt 1 neu gefasst durch [Verordnung vom 26. März 2024](https://www.revosax.sachsen.de/vorschrift/20769) (SächsGVBl. S. 340)
-  - **3** § 1 geändert durch [Verordnung vom 26. März 2024](https://www.revosax.sachsen.de/vorschrift/20769) (SächsGVBl. S. 340)
-  - **4** § 2 geändert durch [Verordnung vom 26. März 2024](https://www.revosax.sachsen.de/vorschrift/20769) (SächsGVBl. S. 340)
-  - **5** Überschrift Abschnitt 2 neu gefasst durch [Verordnung vom 26. März 2024](https://www.revosax.sachsen.de/vorschrift/20769) (SächsGVBl. S. 340)
-  - **6** § 3 geändert durch [Verordnung vom 26. März 2024](https://www.revosax.sachsen.de/vorschrift/20769) (SächsGVBl. S. 340)
-  - **7** § 4 geändert durch [Verordnung vom 26. März 2024](https://www.revosax.sachsen.de/vorschrift/20769) (SächsGVBl. S. 340)
-  - **8** § 5 geändert durch [Verordnung vom 26. März 2024](https://www.revosax.sachsen.de/vorschrift/20769) (SächsGVBl. S. 340)
-  - **9** § 6 neu gefasst durch [Verordnung vom 26. März 2024](https://www.revosax.sachsen.de/vorschrift/20769) (SächsGVBl. S. 340)
-  - **10** § 7 neu gefasst durch [Verordnung vom 26. März 2024](https://www.revosax.sachsen.de/vorschrift/20769) (SächsGVBl. S. 340)
-  - **11** § 8 neu gefasst durch [Verordnung vom 26. März 2024](https://www.revosax.sachsen.de/vorschrift/20769) (SächsGVBl. S. 340)
-  - **12** § 9 geändert durch [Verordnung vom 26. März 2024](https://www.revosax.sachsen.de/vorschrift/20769) (SächsGVBl. S. 340) und durch [Artikel 10 der Verordnung vom 4. November 2026](https://www.revosax.sachsen.de/vorschrift/21706#a10) (SächsGVBl. S. 379)
-  - **13** § 10 geändert durch [Verordnung vom 26. März 2024](https://www.revosax.sachsen.de/vorschrift/20769) (SächsGVBl. S. 340)
-  - **14** § 11 neu gefasst durch [Verordnung vom 26. März 2024](https://www.revosax.sachsen.de/vorschrift/20769) (SächsGVBl. S. 340)
-  - **15** § 12 neu gefasst durch [Verordnung vom 26. März 2024](https://www.revosax.sachsen.de/vorschrift/20769) (SächsGVBl. S. 340)
-  - **16** Anlagen 1 bis 4 neu gefasst, Anlage 5 angefügt durch [Verordnung vom 26. März 2024](https://www.revosax.sachsen.de/vorschrift/20769) (SächsGVBl. S. 340)
+  - **1** Überschrift neu gefasst durch [Verordnung vom 26. März 2024](./sn-20769-aend-saechsbeurtvo.md) (SächsGVBl. S. 340)
+  - **2** Überschrift Abschnitt 1 neu gefasst durch [Verordnung vom 26. März 2024](./sn-20769-aend-saechsbeurtvo.md) (SächsGVBl. S. 340)
+  - **3** § 1 geändert durch [Verordnung vom 26. März 2024](./sn-20769-aend-saechsbeurtvo.md) (SächsGVBl. S. 340)
+  - **4** § 2 geändert durch [Verordnung vom 26. März 2024](./sn-20769-aend-saechsbeurtvo.md) (SächsGVBl. S. 340)
+  - **5** Überschrift Abschnitt 2 neu gefasst durch [Verordnung vom 26. März 2024](./sn-20769-aend-saechsbeurtvo.md) (SächsGVBl. S. 340)
+  - **6** § 3 geändert durch [Verordnung vom 26. März 2024](./sn-20769-aend-saechsbeurtvo.md) (SächsGVBl. S. 340)
+  - **7** § 4 geändert durch [Verordnung vom 26. März 2024](./sn-20769-aend-saechsbeurtvo.md) (SächsGVBl. S. 340)
+  - **8** § 5 geändert durch [Verordnung vom 26. März 2024](./sn-20769-aend-saechsbeurtvo.md) (SächsGVBl. S. 340)
+  - **9** § 6 neu gefasst durch [Verordnung vom 26. März 2024](./sn-20769-aend-saechsbeurtvo.md) (SächsGVBl. S. 340)
+  - **10** § 7 neu gefasst durch [Verordnung vom 26. März 2024](./sn-20769-aend-saechsbeurtvo.md) (SächsGVBl. S. 340)
+  - **11** § 8 neu gefasst durch [Verordnung vom 26. März 2024](./sn-20769-aend-saechsbeurtvo.md) (SächsGVBl. S. 340)
+  - **12** § 9 geändert durch [Verordnung vom 26. März 2024](./sn-20769-aend-saechsbeurtvo.md) (SächsGVBl. S. 340) und durch [Artikel 10 der Verordnung vom 4. November 2026](https://www.revosax.sachsen.de/vorschrift/21706#a10) (SächsGVBl. S. 379)
+  - **13** § 10 geändert durch [Verordnung vom 26. März 2024](./sn-20769-aend-saechsbeurtvo.md) (SächsGVBl. S. 340)
+  - **14** § 11 neu gefasst durch [Verordnung vom 26. März 2024](./sn-20769-aend-saechsbeurtvo.md) (SächsGVBl. S. 340)
+  - **15** § 12 neu gefasst durch [Verordnung vom 26. März 2024](./sn-20769-aend-saechsbeurtvo.md) (SächsGVBl. S. 340)
+  - **16** Anlagen 1 bis 4 neu gefasst, Anlage 5 angefügt durch [Verordnung vom 26. März 2024](./sn-20769-aend-saechsbeurtvo.md) (SächsGVBl. S. 340)

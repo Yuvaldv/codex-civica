@@ -115,11 +115,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 10  Außerkrafttreten von Rechtsvorschriften <sup>10</sup>
 
-- Folgende Rechtsvorschriften treten, soweit sie gemäß Artikel 123 Abs. 1 und Artikel 125 des  [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) für die Bundesrepublik Deutschland  Landesrecht enthalten, außer Kraft:
-  - **1.** das [Hebammengesetz](https://www.revosax.sachsen.de/federal_laws/227/redirect) vom 21. Dezember 1938 in der im Bundesgesetzblatt (BGBl.) Teil III, Gliederungsnummer 2124-1, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 55 des Gesetzes vom 2. März 1974 (BGBl. I S. 469),
-  - **2.** die Zweite Verordnung zur Durchführung des [Hebammengesetzes](https://www.revosax.sachsen.de/federal_laws/227/redirect) vom 13. September 1939 in der im Bundesgesetzblatt Teil III, Gliederungsnummer 2124-1-2, veröffentlichten bereinigten Fassung,
-  - **3.** die Sechste Verordnung zur Durchführung des [Hebammengesetzes](https://www.revosax.sachsen.de/federal_laws/227/redirect) vom 16. September 1941 in der im Bundesgesetzblatt Teil III, Gliederungsnummer 2124-1-6, veröffentlichten bereinigten Fassung, geändert durch Verordnung vom 3. September 1981 (BGBl. I S. 923),
-  - **4.** die Siebente Verordnung zur Durchführung des [Hebammengesetzes](https://www.revosax.sachsen.de/federal_laws/227/redirect) vom 20. August 1942 in der im Bundesgesetzblatt Teil III, Gliederungsnummer 2124-1-7, veröffentlichten bereinigten Fassung,
+- Folgende Rechtsvorschriften treten, soweit sie gemäß Artikel 123 Abs. 1 und Artikel 125 des  [Grundgesetzes](../../laws/germany/gg.md) für die Bundesrepublik Deutschland  Landesrecht enthalten, außer Kraft:
+  - **1.** das [Hebammengesetz](../../laws/germany/hebg_2020.md) vom 21. Dezember 1938 in der im Bundesgesetzblatt (BGBl.) Teil III, Gliederungsnummer 2124-1, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 55 des Gesetzes vom 2. März 1974 (BGBl. I S. 469),
+  - **2.** die Zweite Verordnung zur Durchführung des [Hebammengesetzes](../../laws/germany/hebg_2020.md) vom 13. September 1939 in der im Bundesgesetzblatt Teil III, Gliederungsnummer 2124-1-2, veröffentlichten bereinigten Fassung,
+  - **3.** die Sechste Verordnung zur Durchführung des [Hebammengesetzes](../../laws/germany/hebg_2020.md) vom 16. September 1941 in der im Bundesgesetzblatt Teil III, Gliederungsnummer 2124-1-6, veröffentlichten bereinigten Fassung, geändert durch Verordnung vom 3. September 1981 (BGBl. I S. 923),
+  - **4.** die Siebente Verordnung zur Durchführung des [Hebammengesetzes](../../laws/germany/hebg_2020.md) vom 20. August 1942 in der im Bundesgesetzblatt Teil III, Gliederungsnummer 2124-1-7, veröffentlichten bereinigten Fassung,
   - **5.** die Verordnung über Wochenpflegerinnen vom 7. Februar 1943 in der im Bundesgesetzblatt Teil III, Gliederungsnummer 2124-4, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 3 der Verordnung vom 18. April 1975 (BGBl. I S. 967).
 
 ### § 11  Inkrafttreten

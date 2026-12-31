@@ -71,7 +71,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **4.** Wildäsungsflächen oder Wildfütterungen anzulegen;
   - **5.** Abfälle oder sonstige Materialien, Stoffe, Mittel oder Chemikalien einzubringen, anzuwenden oder zu lagern;
   - **6.** Entwässerungsmaßnahmen vorzunehmen, einschließlich Meliorationsanlagen anzulegen;
-  - **7.** Gewässer oder deren Ufer im Sinne von § 31 Abs. 2 des [Gesetzes zur Ordnung des Wasserhaushalts](https://www.revosax.sachsen.de/federal_laws/438/redirect) ([Wasserhaushaltsgesetz ](https://www.revosax.sachsen.de/federal_laws/438/redirect)– [WHG](https://www.revosax.sachsen.de/federal_laws/438/redirect)) in der Fassung der Bekanntmachung vom 19. August 2002 (BGBl. I S. 3245), zuletzt geändert durch Artikel 2 des Gesetzes vom 10. Mai 2007 (BGBl. I S. 666, 670), herzustellen, zu beseitigen oder wesentlich umzugestalten;
+  - **7.** Gewässer oder deren Ufer im Sinne von § 31 Abs. 2 des [Gesetzes zur Ordnung des Wasserhaushalts](../../laws/germany/whg_2009.md) ([Wasserhaushaltsgesetz ](../../laws/germany/whg_2009.md)– [WHG](../../laws/germany/whg_2009.md)) in der Fassung der Bekanntmachung vom 19. August 2002 (BGBl. I S. 3245), zuletzt geändert durch Artikel 2 des Gesetzes vom 10. Mai 2007 (BGBl. I S. 666, 670), herzustellen, zu beseitigen oder wesentlich umzugestalten;
   - **8.** Gewässer zu verunreinigen;
   - **9.** Plakate, Bild- oder Schrifttafeln aufzustellen oder an im Schutzgebiet befindlichen Objekten zu befestigen;
   - **10.** Markierungszeichen aufzustellen oder auf im Schutzgebiet befindliche Objekte zu zeichnen;

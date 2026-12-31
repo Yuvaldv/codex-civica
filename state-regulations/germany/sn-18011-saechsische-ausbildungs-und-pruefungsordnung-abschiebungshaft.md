@@ -31,7 +31,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 2 Einstellungsvoraussetzungen
 
 - **(1)** In den Vorbereitungsdienst kann eingestellt werden, wer das 18., aber noch nicht das dem in § 7 Absatz 1 Satz 1 des [Sächsischen Beamtengesetzes](https://www.revosax.sachsen.de/vorschrift/13871#p7) genannten Lebensjahr zwei Jahre vorausgehende Lebensjahr vollendet hat und die Voraussetzungen des § 16 Absatz 1 Nummer 2 des [Sächsischen Beamtengesetzes](https://www.revosax.sachsen.de/vorschrift/13871#p16) erfüllt.
-- **(2)** <sup>1</sup>Absatz 1 gilt nicht für Inhaber eines Eingliederungs- oder Zulassungsscheins gemäß § 9 des [Soldatenversorgungsgesetzes](https://www.revosax.sachsen.de/federal_laws/361/redirect) in der Fassung der Bekanntmachung vom 16. September 2009 (BGBl. I S. 3054), das zuletzt durch Artikel 90 des Gesetzes vom <br/>29. März 2017 (BGBl. I S. 626) geändert worden ist, in der jeweils geltenden Fassung. <sup>2</sup>Satz 1 gilt auch in den Fällen des § 7 Absatz 6 des [Soldatenversorgungsgesetzes](https://www.revosax.sachsen.de/federal_laws/361/redirect).
+- **(2)** <sup>1</sup>Absatz 1 gilt nicht für Inhaber eines Eingliederungs- oder Zulassungsscheins gemäß § 9 des [Soldatenversorgungsgesetzes](../../laws/germany/svg_2025.md) in der Fassung der Bekanntmachung vom 16. September 2009 (BGBl. I S. 3054), das zuletzt durch Artikel 90 des Gesetzes vom <br/>29. März 2017 (BGBl. I S. 626) geändert worden ist, in der jeweils geltenden Fassung. <sup>2</sup>Satz 1 gilt auch in den Fällen des § 7 Absatz 6 des [Soldatenversorgungsgesetzes](../../laws/germany/svg_2025.md).
 - **(3)** <sup>1</sup>Geeignete befristet beschäftigte Angehörige des Vollzugsdienstes in der Abschiebungshaft- und Ausreisegewahrsamseinrichtung (Gewahrsamsvollzugsdienst) können nach erfolgreicher Absolvierung mindestens einer einjährigen Dienstzeit als Anwärter in den Vorbereitungsdienst ohne erneutes Auswahl- und Einstellungsverfahren übernommen werden. <sup>2</sup>Die berufspraktische Ausbildung kann bis auf sechs Monate abgekürzt werden, soweit der Angehörige des Gewahrsamsvollzugsdienstes sich bisher bewährt hat oder von dem Anwärter für die Laufbahnbefähigung gleichwertige berufliche Tätigkeiten nachgewiesen worden sind.<sup>1</sup>
 
 ### § 3 Einstellungsbehörde
@@ -80,7 +80,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(5)** Die fachtheoretische Ausbildung umfasst folgende Sachgebiete:
   - **1.** Justizvollzug und seine gesellschaftliche Bedeutung, insbesondere Berufsethik, Öffentlichkeitsarbeit, Staats- und Gesellschaftslehre sowie Grundzüge des Straf- und Strafverfahrensrechts mit Bezügen zum Justizvollzug,
   - **2.** Grundzüge des öffentlichen Dienstrechts, des Haushaltswesens, der Arbeits- und Wirtschaftsverwaltung sowie der Organisation der Vollzugsgeschäftsstelle,
-  - **3.** Grundzüge des Asyl- und [Aufenthaltsgesetzes](https://www.revosax.sachsen.de/federal_laws/453/redirect) sowie rechtliche Grundlagen für die Abschiebungshaft und den Ausreisegewahrsam sowie
+  - **3.** Grundzüge des Asyl- und [Aufenthaltsgesetzes](../../laws/germany/aufenthg_2004.md) sowie rechtliche Grundlagen für die Abschiebungshaft und den Ausreisegewahrsam sowie
   - **4.** interkulturelle Kompetenz, insbesondere Kenntnisse über ethnische, soziale und religiös bedingte Verhaltensweisen, Lebensnormen und Wertevorstellungen.
 - **(6)** Die fachtheoretische Ausbildung wird ergänzt durch Unterricht in
   - **1.** Deeskalationstechniken sowie Eingriffs- und Sicherungstechniken zur Gefahrenabwehr,
@@ -212,7 +212,7 @@ generated_by: "pipeline/germany/saxony.py"
 - Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 - Dresden, den 25. Januar 2019
 - Der Staatsminister des Innern<br/>Prof. Dr. Roland Wöller
-  - **1** § 2 geändert durch [Verordnung vom 10. September 2019](https://www.revosax.sachsen.de/vorschrift/18420) (SächsGVBl. S. 711)
-  - **2** § 10 geändert durch [Verordnung vom 10. September 2019](https://www.revosax.sachsen.de/vorschrift/18420) (SächsGVBl. S. 711)
-  - **3** § 17 geändert durch [Verordnung vom 10. September 2019](https://www.revosax.sachsen.de/vorschrift/18420) (SächsGVBl. S. 711)
-  - **4** § 20 geändert durch [Verordnung vom 10. September 2019](https://www.revosax.sachsen.de/vorschrift/18420) (SächsGVBl. S. 711)
+  - **1** § 2 geändert durch [Verordnung vom 10. September 2019](./sn-18420-aend-saechsapoahaft.md) (SächsGVBl. S. 711)
+  - **2** § 10 geändert durch [Verordnung vom 10. September 2019](./sn-18420-aend-saechsapoahaft.md) (SächsGVBl. S. 711)
+  - **3** § 17 geändert durch [Verordnung vom 10. September 2019](./sn-18420-aend-saechsapoahaft.md) (SächsGVBl. S. 711)
+  - **4** § 20 geändert durch [Verordnung vom 10. September 2019](./sn-18420-aend-saechsapoahaft.md) (SächsGVBl. S. 711)

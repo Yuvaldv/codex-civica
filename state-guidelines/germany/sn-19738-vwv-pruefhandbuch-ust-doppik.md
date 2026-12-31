@@ -45,7 +45,7 @@ generated_by: "pipeline/germany/saxony.py"
 ## III. Umsatzsteuerrelevante Buchungen
 
 - **1.** Buchungssystematik
-  - **a.** Das Programm ermöglicht die Einrichtung und Ausgestaltung der Buchführung in der Art, dass die Anforderungen des [Umsatzsteuergesetzes](https://www.revosax.sachsen.de/federal_laws/411/redirect) an die Aufzeichnung, Dokumentation und Nachvollziehbarkeit umsatzsteuerlicher Geschäftsvorfälle erfüllt werden können.
+  - **a.** Das Programm ermöglicht die Einrichtung und Ausgestaltung der Buchführung in der Art, dass die Anforderungen des [Umsatzsteuergesetzes](../../laws/germany/ustg_1980.md) an die Aufzeichnung, Dokumentation und Nachvollziehbarkeit umsatzsteuerlicher Geschäftsvorfälle erfüllt werden können.
     - Kriteriennummer: KRUSP5
   - **b.** Das Programm unterstützt den Aufbau eines Systems, welches die automatisierte Verarbeitung umsatz- und vorsteuerrelevanter Geschäftsvorfälle leistet.
     - Kriteriennummer: KRUSP6

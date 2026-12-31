@@ -20,18 +20,18 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## \[geändert durch VwV vom 25. November 2020 (SächsABl. 2021 S. 401) mit Wirkung ab 1. Januar 2020\]
 
-- Das Sächsische Landesamt für Umwelt, Landwirtschaft und Geologie und der Staatsbetrieb Sachsenforst legen als zuständige Stellen nach § 71 Absatz 3, und 8 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect) vom 23. März 2005 (BGBl. I, S. 931), das zuletzt durch Artikel 1 des Gesetzes vom 12.Dezember 2019 (BGBl. I, S. 2522) geändert worden ist, in Verbindung mit § 1 Absatz 1 der [Sächsischen Ausführungsverordnung zum Berufsbildungsgesetz und zu den Berufsqualifikationsfeststellungsgesetzen](https://www.revosax.sachsen.de/vorschrift/5176#p1) in der Fassung der Bekanntmachung vom 12. Mai 2016 (SächsGVBl. S. 167), die zuletzt durch Verordnung vom 25. September 2018 (SächsGVBl. S. 611) geändert worden ist, die Höhe der Entschädigung für ehrenamtliche Tätigkeiten zum Vollzug des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect) wie folgt fest:
+- Das Sächsische Landesamt für Umwelt, Landwirtschaft und Geologie und der Staatsbetrieb Sachsenforst legen als zuständige Stellen nach § 71 Absatz 3, und 8 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md) vom 23. März 2005 (BGBl. I, S. 931), das zuletzt durch Artikel 1 des Gesetzes vom 12.Dezember 2019 (BGBl. I, S. 2522) geändert worden ist, in Verbindung mit § 1 Absatz 1 der [Sächsischen Ausführungsverordnung zum Berufsbildungsgesetz und zu den Berufsqualifikationsfeststellungsgesetzen](https://www.revosax.sachsen.de/vorschrift/5176#p1) in der Fassung der Bekanntmachung vom 12. Mai 2016 (SächsGVBl. S. 167), die zuletzt durch Verordnung vom 25. September 2018 (SächsGVBl. S. 611) geändert worden ist, die Höhe der Entschädigung für ehrenamtliche Tätigkeiten zum Vollzug des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md) wie folgt fest:
 
 ## I. Geltungsbereich
 
-- **1.** Die gemäß § 40 Absatz 6 Satz 2 und § 77 Absatz 3 Satz 2 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect), für die ehrenamtliche Tätigkeit im Berufsbildungsausschuss und in den Prüfungsausschüssen (auch in Verbindung mit § 4 Absatz 5 der [Ausbilder-Eignungsverordnung](https://www.revosax.sachsen.de/federal_laws/494/redirect) vom 21. Januar 2009 \[BGBl. I S. 88\]) zu zahlende angemessene Entschädigung wird
+- **1.** Die gemäß § 40 Absatz 6 Satz 2 und § 77 Absatz 3 Satz 2 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md), für die ehrenamtliche Tätigkeit im Berufsbildungsausschuss und in den Prüfungsausschüssen (auch in Verbindung mit § 4 Absatz 5 der [Ausbilder-Eignungsverordnung](../../regulations/germany/ausbeignv_2009.md) vom 21. Januar 2009 \[BGBl. I S. 88\]) zu zahlende angemessene Entschädigung wird
   - **a)** für bare Auslagen nach Ziffer II und
   - **b)** für Zeitversäumnis nach Ziffer III und IV
     - festgelegt, soweit eine Entschädigung nicht von anderer Seite gewährt wird.
 
 - **2.** Beschäftigte im öffentlichen Dienst erhalten eine Entschädigung für die ehrenamtliche Tätigkeit nur, soweit ihnen nachweislich die Tätigkeit nicht im Hauptamt übertragen werden kann oder wenn sie im Hauptamt nicht angemessen entlastet werden können. Der Nachweis darüber ist durch eine schriftliche Bestätigung des Dienstherrn zu erbringen.
 
-- **3.** Sofern der Prüfungsausschuss zur Bewertung einzelner, nicht mündlich zu erbringender Prüfungsleistungen gutachterliche Stellungnahmen Dritter, insbesondere berufsbildender Schulen, einholt, (§ 39 Absatz 3 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect)), gelten für deren Entschädigung die Nummern 1 und 2 entsprechend. Soweit diese Tätigkeiten nicht ehrenamtlich ausgeübt werden, können diese auf der Grundlage eines Vertrages vergütet werden.
+- **3.** Sofern der Prüfungsausschuss zur Bewertung einzelner, nicht mündlich zu erbringender Prüfungsleistungen gutachterliche Stellungnahmen Dritter, insbesondere berufsbildender Schulen, einholt, (§ 39 Absatz 3 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md)), gelten für deren Entschädigung die Nummern 1 und 2 entsprechend. Soweit diese Tätigkeiten nicht ehrenamtlich ausgeübt werden, können diese auf der Grundlage eines Vertrages vergütet werden.
 
 ## II. Entschädigung für bare Auslagen
 
@@ -88,7 +88,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Gleichzeitig tritt die [VwV Aufwandsentschädigung Land-, Forst- und Hauswirtschaft](https://www.revosax.sachsen.de/vorschrift/12088) vom 31. August 2011 (SächsABl. S. 1364) außer Kraft.
 
-- Das Sächsische Staatsministerium Energie, Klimaschutz, Umwelt und Landwirtschaft als zuständige oberste Landesbehörde hat diese Verwaltungsvorschrift gemäß § 77 Absatz 3 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect) in Verbindung mit § 3 der Sächsischen Ausführungsverordnung zum [Berufsbildungsgesetz](https://www.revosax.sachsen.de/federal_laws/83/redirect) und zu den Berufsqualifikationsfeststellungsgesetzen mit Erlass vom 19. März 2020, Az.: LfULG 91-6029/18/18-2020/43168, genehmigt.
+- Das Sächsische Staatsministerium Energie, Klimaschutz, Umwelt und Landwirtschaft als zuständige oberste Landesbehörde hat diese Verwaltungsvorschrift gemäß § 77 Absatz 3 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md) in Verbindung mit § 3 der Sächsischen Ausführungsverordnung zum [Berufsbildungsgesetz](../../laws/germany/bbig_2005.md) und zu den Berufsqualifikationsfeststellungsgesetzen mit Erlass vom 19. März 2020, Az.: LfULG 91-6029/18/18-2020/43168, genehmigt.
 
 - Dresden, den 5. Mai 2020
 

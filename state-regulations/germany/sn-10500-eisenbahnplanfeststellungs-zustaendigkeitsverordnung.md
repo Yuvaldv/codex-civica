@@ -24,8 +24,8 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1  Zuständigkeiten der Landesdirektion Sachsen
 
-- **(1)** Die Landesdirektion Sachsen ist Anhörungs-, Planfeststellungs- und Plangenehmigungsbehörde für Verfahren nach § 18 des [Allgemeinen Eisenbahngesetzes](https://www.revosax.sachsen.de/federal_laws/689/redirect)   ([AEG](https://www.revosax.sachsen.de/federal_laws/689/redirect)) vom 27. Dezember 1993 (BGBl. I S. 2378, 2396, 1994 I S. 2439), das zuletzt durch Artikel 8 des Gesetzes vom 26. Februar 2008 (BGBl. I S. 215, 217) geändert worden ist, in der jeweils geltenden Fassung, soweit es sich um Eisenbahnen handelt, die nicht Eisenbahnen des Bundes im Sinne von § 2 Abs. 6  [AEG](https://www.revosax.sachsen.de/federal_laws/689/redirect) sind.
-- **(2)** Die Landesdirektion Sachsen ist zuständige Behörde zur Durchführung des Anhörungsverfahrens nach § 3 Abs. 2 Satz 1 des Gesetzes über die Eisenbahnverkehrsverwaltung des Bundes ([Bundeseisenbahnverkehrsverwaltungsgesetz](https://www.revosax.sachsen.de/federal_laws/937/redirect)  – [BEVVG](https://www.revosax.sachsen.de/federal_laws/937/redirect)) vom 27. Dezember 1993 (BGBl. I S. 2378, 2394), das zuletzt durch Artikel 2 des Gesetzes vom 16. April 2007 (BGBl. I S. 522, 527) geändert worden ist, in der jeweils geltenden Fassung.   <sup>2</sup>
+- **(1)** Die Landesdirektion Sachsen ist Anhörungs-, Planfeststellungs- und Plangenehmigungsbehörde für Verfahren nach § 18 des [Allgemeinen Eisenbahngesetzes](../../laws/germany/aeg.md)   ([AEG](../../laws/germany/aeg.md)) vom 27. Dezember 1993 (BGBl. I S. 2378, 2396, 1994 I S. 2439), das zuletzt durch Artikel 8 des Gesetzes vom 26. Februar 2008 (BGBl. I S. 215, 217) geändert worden ist, in der jeweils geltenden Fassung, soweit es sich um Eisenbahnen handelt, die nicht Eisenbahnen des Bundes im Sinne von § 2 Abs. 6  [AEG](../../laws/germany/aeg.md) sind.
+- **(2)** Die Landesdirektion Sachsen ist zuständige Behörde zur Durchführung des Anhörungsverfahrens nach § 3 Abs. 2 Satz 1 des Gesetzes über die Eisenbahnverkehrsverwaltung des Bundes ([Bundeseisenbahnverkehrsverwaltungsgesetz](../../laws/germany/bevvg.md)  – [BEVVG](../../laws/germany/bevvg.md)) vom 27. Dezember 1993 (BGBl. I S. 2378, 2394), das zuletzt durch Artikel 2 des Gesetzes vom 16. April 2007 (BGBl. I S. 522, 527) geändert worden ist, in der jeweils geltenden Fassung.   <sup>2</sup>
 
 ### § 2  Inkrafttreten und Außerkrafttreten
 
@@ -33,4 +33,4 @@ generated_by: "pipeline/germany/saxony.py"
 - Dresden, den 29. Oktober 2008
 - Der Staatsminister für Wirtschaft und Arbeit <br/> Thomas Jurk
   - **1** Überschrift ersetzt durch [Artikel 40 der Verordnung vom 25. November 2026](https://www.revosax.sachsen.de/vorschrift/21769#a40) (SächsGVBl. S. 420)
-  - **2** § 1 geändert durch [Artikel 6 der Verordnung vom 2. März 2012](https://www.revosax.sachsen.de/Text.link?stid=15154&jabs=a6) (SächsGVBl. S. 163, 165)
+  - **2** § 1 geändert durch [Artikel 6 der Verordnung vom 2. März 2012](../../state-guidelines/germany/sn-15154-aend-vo-festsetzungen-nsg.md) (SächsGVBl. S. 163, 165)

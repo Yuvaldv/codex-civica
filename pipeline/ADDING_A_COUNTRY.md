@@ -90,5 +90,6 @@ What the build does for them, for every country:
   The name of the site is added only to short titles. The heading on the page is always the one of the source.
 - **Descriptions**: `summary` in `site/scripts/describe.js` writes them from the headings of the sections.
 - **Size**: Google reads 2 MB of a page. `text-pages.js` puts the end of a longer text also on a page `<id>-2`, and `quote-head.js`
-  stops the build at any other page over 1.9 MB.
+  stops the build at any other page over 1.9 MB. The pages of texts are written after Docusaurus has ended (`postbuild` in
+  `site/package.json`), because both together need more memory than a 16 GB machine has.
 - **Site map** (`site/scripts/split-sitemap.js`): `sitemap.xml` is an index with a file for each collection of each country.

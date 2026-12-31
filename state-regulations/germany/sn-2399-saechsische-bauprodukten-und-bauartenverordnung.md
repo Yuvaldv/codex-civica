@@ -7,7 +7,6 @@ this_version_from: "2026-12-23"
 status: "Sächsische Bauprodukten- und Bauartenverordnung vom 29. Juli 2004 (SächsGVBl. S. 403), die zuletzt durch Artikel 11 der Verordnung vom 25. November 2026 (SächsGVBl. S. 420) geändert worden ist"
 classification: "421-1.17"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "REVOSax (Sächsische Staatskanzlei)"
 source_url: "https://www.revosax.sachsen.de/vorschrift/2399-Saechsische-Bauprodukten-und-Bauartenverordnung"
 source_retrieved_at: "2026-12-31"
@@ -27,7 +26,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1  Anerkennung von Prüf-, Überwachungs- und Zertifizierungsstellen
 
-- Das Deutsche Institut für Bautechnik (DIBt) ist Anerkennungsbehörde nach § 7 Abs. 1 der [Verordnung über das Inverkehrbringen von Heizkesseln und Geräten nach dem Bauproduktengesetz](https://www.revosax.sachsen.de/federal_laws/714/redirect) (Artikel 1 der Verordnung zur Umsetzung der Heizkesselwirkungsgradrichtlinie) ([BauPGHeizkesselV](https://www.revosax.sachsen.de/federal_laws/714/redirect)) vom 28. April 1998 (BGBl. I S. 796), die zuletzt durch Artikel 5 des Gesetzes vom 5. Dezember 2012 (BGBl. I S. 2449, 2452) geändert worden ist, in der jeweils geltenden Fassung, und § 25 Abs. 1 [SächsBO](https://www.revosax.sachsen.de/vorschrift/1779#p25).<sup>2</sup>
+- Das Deutsche Institut für Bautechnik (DIBt) ist Anerkennungsbehörde nach § 7 Abs. 1 der [Verordnung über das Inverkehrbringen von Heizkesseln und Geräten nach dem Bauproduktengesetz](../../regulations/germany/baupgheizkesselv.md) (Artikel 1 der Verordnung zur Umsetzung der Heizkesselwirkungsgradrichtlinie) ([BauPGHeizkesselV](../../regulations/germany/baupgheizkesselv.md)) vom 28. April 1998 (BGBl. I S. 796), die zuletzt durch Artikel 5 des Gesetzes vom 5. Dezember 2012 (BGBl. I S. 2449, 2452) geändert worden ist, in der jeweils geltenden Fassung, und § 25 Abs. 1 [SächsBO](https://www.revosax.sachsen.de/vorschrift/1779#p25).<sup>2</sup>
 
 ### § 2  (aufgehoben)<sup>3</sup>
 
@@ -85,7 +84,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **6.** Angaben zu Unterauftragnehmern,
   - **7.** einschlägige Zulassungen und Akkreditierungen aus anderen Staaten.
 - **(3)** Die Anerkennungsbehörde kann Gutachten über die Erfüllung einzelner Anerkennungsvoraussetzungen einholen.
-- **(4)** <sup>1</sup>§ 42a Abs. 2 [Verwaltungsverfahrensgesetz](https://www.revosax.sachsen.de/federal_laws/429/redirect) ([VwVfG](https://www.revosax.sachsen.de/federal_laws/429/redirect)) in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das zuletzt durch Artikel 7 des Gesetzes vom 18. Dezember 2018 (BGBl. I S. 2639) geändert worden ist, gilt entsprechend. <sup>2</sup>Das Anerkennungsverfahren kann auch über den einheitlichen Ansprechpartner nach dem Gesetz über den einheitlichen Ansprechpartner im Freistaat Sachsen ([SächsEAG](../../state-laws/germany/sn-10926-saechseag.md)) vom 13. August 2009 (SächsGVBl. S. 446), zuletzt geändert durch Artikel 2 Absatz 2 des Gesetzes vom 5. April 2019 (SächsGVBl. S. 245), in der jeweils geltenden Fassung, in Verbindung mit § 1 des Gesetzes zur Regelung des Verwaltungsverfahrens- und des Verwaltungszustellungsrechts für den Freistaat Sachsen ([SächsVwVfZG](https://www.revosax.sachsen.de/vorschrift/11377#p1)) vom 19. Mai 2010 (SächsGVBl. S. 142), geändert durch Artikel 3 des Gesetzes vom 12. Juli 2013 (SächsGVBl. S. 503, 553), in der jeweils geltenden Fassung, und den §§ 71a bis 71e [VwVfG](https://www.revosax.sachsen.de/federal_laws/429/redirect) abgewickelt werden.<sup>8</sup>
+- **(4)** <sup>1</sup>§ 42a Abs. 2 [Verwaltungsverfahrensgesetz](../../laws/germany/vwvfg.md) ([VwVfG](../../laws/germany/vwvfg.md)) in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das zuletzt durch Artikel 7 des Gesetzes vom 18. Dezember 2018 (BGBl. I S. 2639) geändert worden ist, gilt entsprechend. <sup>2</sup>Das Anerkennungsverfahren kann auch über den einheitlichen Ansprechpartner nach dem Gesetz über den einheitlichen Ansprechpartner im Freistaat Sachsen ([SächsEAG](../../state-laws/germany/sn-10926-saechseag.md)) vom 13. August 2009 (SächsGVBl. S. 446), zuletzt geändert durch Artikel 2 Absatz 2 des Gesetzes vom 5. April 2019 (SächsGVBl. S. 245), in der jeweils geltenden Fassung, in Verbindung mit § 1 des Gesetzes zur Regelung des Verwaltungsverfahrens- und des Verwaltungszustellungsrechts für den Freistaat Sachsen ([SächsVwVfZG](https://www.revosax.sachsen.de/vorschrift/11377#p1)) vom 19. Mai 2010 (SächsGVBl. S. 142), geändert durch Artikel 3 des Gesetzes vom 12. Juli 2013 (SächsGVBl. S. 503, 553), in der jeweils geltenden Fassung, und den §§ 71a bis 71e [VwVfG](../../laws/germany/vwvfg.md) abgewickelt werden.<sup>8</sup>
 
 ### § 8  Allgemeine Pflichten
 
@@ -135,7 +134,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **3.** die für den Verwendungszweck wesentlichen Merkmale des Bauprodukts, soweit sie nicht durch die Angabe der Kurzbezeichnung der technischen Regel nach Nummer 2 Buchst. a abschließend bestimmt sind;
   - **4.** die Bezeichnung oder das Bildzeichen der Zertifizierungsstelle, wenn die Einschaltung der Zertifizierungsstelle vorgeschrieben ist.
 - **(2)** <sup>1</sup>Die Angaben nach Absatz 1 sind auf der von dem Buchstaben „Ü“ umschlossenen Innenfläche oder in deren unmittelbarer Nähe anzubringen. <sup>2</sup>Der Buchstabe „Ü“ und die Angaben nach Absatz 1 müssen deutlich lesbar sein. <sup>3</sup>Der Buchstabe „Ü“ muss in seiner Form der folgenden Abbildung entsprechen:
-- Abbildung „Ü“ (nur im Original)
+- <img src="/img/germany/sachsen/9247.gif" alt="Abbildung „Ü“" />
 - **(3)** Wird das Ü-Zeichen auf einem Beipackzettel, der Verpackung, dem Lieferschein oder einer Anlage zum Lieferschein angebracht, darf der Buchstabe „Ü“ ohne oder mit einem Teil der Angaben nach Absatz 1 zusätzlich auf dem Bauprodukt angebracht werden.<sup>12</sup>
 
 ## Abschnitt 4 Anforderungen an Hersteller von Bauprodukten und Anwender von Bauarten nach § 16a Absatz 6 und § 25 Absatz 1 der Sächsischen Bauordnung<sup>13</sup>
@@ -231,7 +230,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **2** § 1 neu gefasst durch [Verordnung vom 16. August 2013](https://www.revosax.sachsen.de/Text.link?stid=30006) (SächsGVBl. S. 732)
   - **3** § 2 aufgehoben durch [Verordnung vom 16. August 2013](https://www.revosax.sachsen.de/Text.link?stid=30006) (SächsGVBl. S. 732)
   - **4** § 3 aufgehoben durch [Artikel 3 des Gesetzes vom 2. April 2014](https://www.revosax.sachsen.de/Text.link?stid=30340#a3) (SächsGVBl. S. 260, 261)
-  - **5** § 4 neu gefasst durch [Verordnung vom 6. April 2018](https://www.revosax.sachsen.de/vorschrift/17614) (SächsGVBl. S. 134)
+  - **5** § 4 neu gefasst durch [Verordnung vom 6. April 2018](./sn-17614-aend-saechsbaupavo.md) (SächsGVBl. S. 134)
   - **6** § 5a eingefügt durch [Artikel 2 der Verordnung vom 8. Dezember 2009](https://www.revosax.sachsen.de/Text.link?stid=13620#a2) (SächsGVBl. S. 594, 597) und geändert durch [Artikel 3 der Verordnung vom 4. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18558#x3) (SächsGVBl. 2020 S. 2)
   - **7** § 6 geändert durch [Artikel 2 der Verordnung vom 8. Dezember 2009](https://www.revosax.sachsen.de/Text.link?stid=13620#a2) (SächsGVBl. S. 594, 597) und durch [Artikel 3 der Verordnung vom 4. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18558#x3) (SächsGVBl. 2020 S. 2)
   - **8** § 7 geändert durch [Artikel 2 der Verordnung vom 8. Dezember 2009](https://www.revosax.sachsen.de/Text.link?stid=13620#a2) (SächsGVBl. S. 594, 597), durch [Verordnung vom 16. August 2013](https://www.revosax.sachsen.de/Text.link?stid=30006) (SächsGVBl. S. 732) und durch [Artikel 3 der Verordnung vom 4. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18558#x3) (SächsGVBl. 2020 S. 2)
@@ -243,7 +242,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **14** § 12 geändert durch [Artikel 2 der Verordnung vom 8. Dezember 2009](https://www.revosax.sachsen.de/Text.link?stid=13620#a2) (SächsGVBl. S. 594, 597), durch [Verordnung vom 11. Juli 2012](https://www.revosax.sachsen.de/Text.link?stid=15504) (SächsGVBl. S. 407), durch [Verordnung vom 16. August 2013](https://www.revosax.sachsen.de/Text.link?stid=30006) (SächsGVBl. S. 732) und durch [Artikel 3 der Verordnung vom 4. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18558#x3) (SächsGVBl. 2020 S. 2)
   - **15** § 13 geändert durch [Artikel 3 der Verordnung vom 4. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18558#x3) (SächsGVBl. 2020 S. 2)
   - **16** § 13 Absatz 2 tritt am 31. Dezember 2020 außer Kraft durch [Artikel 5 Absatz 2 der Verordnung vom 4. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18558#x5) (SächsGVBl. 2020 S. 2)
-  - **17** § 14 geändert durch [Artikel 2 der Verordnung vom 8. Dezember 2009](https://www.revosax.sachsen.de/Text.link?stid=13620#a2) (SächsGVBl. S. 594, 597), durch [Verordnung vom 6. April 2018](https://www.revosax.sachsen.de/vorschrift/17614) (SächsGVBl. S. 134) und durch [Artikel 3 der Verordnung vom 4. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18558#x3) (SächsGVBl. 2020 S. 2)
+  - **17** § 14 geändert durch [Artikel 2 der Verordnung vom 8. Dezember 2009](https://www.revosax.sachsen.de/Text.link?stid=13620#a2) (SächsGVBl. S. 594, 597), durch [Verordnung vom 6. April 2018](./sn-17614-aend-saechsbaupavo.md) (SächsGVBl. S. 134) und durch [Artikel 3 der Verordnung vom 4. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18558#x3) (SächsGVBl. 2020 S. 2)
   - **18** Überschrift Abschnitt 5 geändert durch [Artikel 3 der Verordnung vom 4. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18558#x3) (SächsGVBl. 2020 S. 2)
   - **19** § 15 geändert durch [Artikel 2 der Verordnung vom 8. Dezember 2009](https://www.revosax.sachsen.de/Text.link?stid=13620#a2) (SächsGVBl. S. 594, 597) und durch [Artikel 3 der Verordnung vom 4. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18558#x3) (SächsGVBl. 2020 S. 2)
   - **20** § 15 Absatz 3 tritt am 31. Dezember 2020 außer Kraft durch [Artikel 5 Absatz 2 der Verordnung vom 4. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18558#x5) (SächsGVBl. 2020 S. 2)

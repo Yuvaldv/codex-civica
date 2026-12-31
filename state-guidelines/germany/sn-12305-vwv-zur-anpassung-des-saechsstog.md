@@ -117,7 +117,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 14
 
-- Die Richtlinie des Sächsischen Staatsministeriums für Wirtschaft, Arbeit und Verkehr über die Gewährung von Fördermitteln im öffentlichen Personennahverkehr ([RL-ÖPNV](https://www.revosax.sachsen.de/Text.link?stid=13992)) vom 24. August 2010 (SächsABl. SDr. S. S 135), geändert durch Verwaltungsvorschrift vom 8. Februar 2011 (SächsABl. S. 336), enthalten in der Verwaltungsvorschrift vom 24. November 2011 (SächsABl. SDr. S. S 1767), wird wie folgt geändert:
+- Die Richtlinie des Sächsischen Staatsministeriums für Wirtschaft, Arbeit und Verkehr über die Gewährung von Fördermitteln im öffentlichen Personennahverkehr ([RL-ÖPNV](../../state-laws/germany/sn-13992-aend-saeho.md)) vom 24. August 2010 (SächsABl. SDr. S. S 135), geändert durch Verwaltungsvorschrift vom 8. Februar 2011 (SächsABl. S. 336), enthalten in der Verwaltungsvorschrift vom 24. November 2011 (SächsABl. SDr. S. S 1767), wird wie folgt geändert:
   - **1.** Nummer 1.2 wird wie folgt geändert:
     - **a)** Die Wörter „und Arbeit“ werden durch die Wörter „, Arbeit und Verkehr“ ersetzt.
     - **b)** Nach den Wörtern „(SächsGVBl. S. 232)“ werden die Wörter „, geändert durch Verordnung vom 21. Dezember 2010 (SächsGVBl. S. 444)“ eingefügt.

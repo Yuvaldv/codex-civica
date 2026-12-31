@@ -8,7 +8,6 @@ status: "Verordnung des Sächsischen Staatsministeriums für Kultus zur Änderun
 classification: "710"
 text_version: "consolidated"
 annex_files: 2
-pictures_missing: 1
 source_name: "REVOSax (Sächsische Staatskanzlei)"
 source_url: "https://www.revosax.sachsen.de/vorschrift/9559-Aend-BGySO-und-BFSO"
 source_retrieved_at: "2026-12-31"
@@ -374,7 +373,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Der Umrechnungstabelle liegt folgende Berechnung zugrunde:
 
-- Formel N=(17 durch 3)-(P durch 180) (nur im Original)
+- <img src="/img/germany/sachsen/9264.jpg" alt="Formel N=(17 durch 3)-(P durch 180)" />
 
 ## [Anlage 2](https://www.revosax.sachsen.de/GetAttachment.link?id=9265)
 

@@ -24,11 +24,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1  Zuständige Behörde
 
-- Zuständige Behörde nach dem Sechsten Abschnitt des [Aufstiegsfortbildungsförderungsgesetzes](https://www.revosax.sachsen.de/federal_laws/42/redirect) in der Fassung der Bekanntmachung vom 15. Juni 2016 (BGBl. I S. 1450), in der jeweils geltenden Fassung, ist im Freistaat Sachsen die Sächsische Aufbaubank – Förderbank.<sup>1</sup>
+- Zuständige Behörde nach dem Sechsten Abschnitt des [Aufstiegsfortbildungsförderungsgesetzes](../../laws/germany/afbg.md) in der Fassung der Bekanntmachung vom 15. Juni 2016 (BGBl. I S. 1450), in der jeweils geltenden Fassung, ist im Freistaat Sachsen die Sächsische Aufbaubank – Förderbank.<sup>1</sup>
 
 ### § 2  Verfahren
 
-- Das Nähere zur Durchführung des [Aufstiegsfortbildungsförderungsgesetzes](https://www.revosax.sachsen.de/federal_laws/42/redirect) bestimmt sich nach dem [Gesetz zur Errichtung der Sächsischen Aufbaubank – Förderbank –](./sn-3479-foerdbankg.md) vom 19. Juni 2003 (SächsGVBl. S. 161), das zuletzt durch Artikel 12 des Gesetzes vom 29. April 2015 (SächsGVBl. S. 349) geändert worden ist, in der jeweils geltenden Fassung.<sup>2</sup>
+- Das Nähere zur Durchführung des [Aufstiegsfortbildungsförderungsgesetzes](../../laws/germany/afbg.md) bestimmt sich nach dem [Gesetz zur Errichtung der Sächsischen Aufbaubank – Förderbank –](./sn-3479-foerdbankg.md) vom 19. Juni 2003 (SächsGVBl. S. 161), das zuletzt durch Artikel 12 des Gesetzes vom 29. April 2015 (SächsGVBl. S. 349) geändert worden ist, in der jeweils geltenden Fassung.<sup>2</sup>
 
 ### § 3  Inkrafttreten
 

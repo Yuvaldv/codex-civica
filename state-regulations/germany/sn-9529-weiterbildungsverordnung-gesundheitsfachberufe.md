@@ -414,7 +414,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **5.** zur Auseinandersetzung mit dem psychosozialen Umfeld der Patienten oder Klienten sowie zum Umgang mit Angehörigen und anderen Bezugspersonen,
   - **6.** zur Zusammenarbeit mit Einrichtungen des Gesundheits- und Sozialwesens und anderen Institutionen.
 - **(2)** Die Weiterbildung nach Abschnitt 2 Unterabschnitt 1 soll die teilnehmenden Personen zur Leitung einer Station oder Einheit in ambulanten oder stationären medizinischen Gesundheitseinrichtungen befähigen.
-- **(3)** <sup>1</sup>Die Weiterbildung nach Abschnitt 2 Unterabschnitt 3 soll die teilnehmenden Personen befähigen, die Aufgaben einer verantwortlichen Pflegefachkraft gemäß § 71 des [Elften Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/357/redirect) ( [SGB XI](https://www.revosax.sachsen.de/federal_laws/357/redirect)) – Soziale Pflegeversicherung – (Artikel 1 des Gesetzes vom 26. Mai 1994, BGBl. I S. 1014, 1015), das zuletzt durch Artikel 2 Abs. 14 des Gesetzes vom 8. April 2013 (BGBl. I S. 730, 733) geändert worden ist, in der jeweils geltenden Fassung, auszufüllen. <sup>2</sup>Die Teilnehmer sollen insbesondere befähigt werden, die Pflegeprozesse, die Ermittlung des Pflegebedarfs, die Planung, Dokumentation und Auswertung innerhalb des Verantwortungsbereichs selbstständig und fachgerecht zu organisieren, zu begleiten und zu kontrollieren, qualitativ zu sichern und im Rahmen gesetzlicher Vorschriften zu verantworten. <sup>3</sup>Sie sollen Fähigkeiten zur Kommunikation und Mitarbeiterführung, insbesondere auch zur Lösung von Konflikten erwerben.
+- **(3)** <sup>1</sup>Die Weiterbildung nach Abschnitt 2 Unterabschnitt 3 soll die teilnehmenden Personen befähigen, die Aufgaben einer verantwortlichen Pflegefachkraft gemäß § 71 des [Elften Buches Sozialgesetzbuch](../../laws/germany/sgb_11.md) ( [SGB XI](../../laws/germany/sgb_11.md)) – Soziale Pflegeversicherung – (Artikel 1 des Gesetzes vom 26. Mai 1994, BGBl. I S. 1014, 1015), das zuletzt durch Artikel 2 Abs. 14 des Gesetzes vom 8. April 2013 (BGBl. I S. 730, 733) geändert worden ist, in der jeweils geltenden Fassung, auszufüllen. <sup>2</sup>Die Teilnehmer sollen insbesondere befähigt werden, die Pflegeprozesse, die Ermittlung des Pflegebedarfs, die Planung, Dokumentation und Auswertung innerhalb des Verantwortungsbereichs selbstständig und fachgerecht zu organisieren, zu begleiten und zu kontrollieren, qualitativ zu sichern und im Rahmen gesetzlicher Vorschriften zu verantworten. <sup>3</sup>Sie sollen Fähigkeiten zur Kommunikation und Mitarbeiterführung, insbesondere auch zur Lösung von Konflikten erwerben.
 - **(4)** Die Weiterbildung nach Abschnitt 3 Unterabschnitt 13 soll primär Pflegefachkräfte für den öffentlichen Gesundheitsdienst qualifizieren, damit diese als sozialmedizinische Fachkräfte die Mitarbeiter in den Gesundheitsämtern personell unterstützen.
 
 ### Abschnitt 2 Weiterbildungen in den Gesundheitsfachberufen
@@ -989,20 +989,20 @@ generated_by: "pipeline/germany/saxony.py"
 
 - [Anlage 29](https://www.revosax.sachsen.de/attachments/32921)
   - **1** Die Verordnung ist umfangreich geändert worden durch [Artikel 1 der Verordnung vom 2. November 2020](https://www.revosax.sachsen.de/vorschrift/18910#a1) (SächsGVBl. S. 627). In den Fußnoten sind nur die danach erfolgten Änderungen nachgewiesen.
-  - **2** Inhaltsübersicht geändert durch [Verordnung vom 1. März 2022](https://www.revosax.sachsen.de/vorschrift/19553) (SächsGVBl. S. 189)
-  - **3** § 1 geändert durch [Verordnung vom 1. März 2022](https://www.revosax.sachsen.de/vorschrift/19553) (SächsGVBl. S. 189)
-  - **4** § 2 geändert durch [Verordnung vom 1. März 2022](https://www.revosax.sachsen.de/vorschrift/19553) (SächsGVBl. S. 189
+  - **2** Inhaltsübersicht geändert durch [Verordnung vom 1. März 2022](./sn-19553-aend-saechsgfbwbvo.md) (SächsGVBl. S. 189)
+  - **3** § 1 geändert durch [Verordnung vom 1. März 2022](./sn-19553-aend-saechsgfbwbvo.md) (SächsGVBl. S. 189)
+  - **4** § 2 geändert durch [Verordnung vom 1. März 2022](./sn-19553-aend-saechsgfbwbvo.md) (SächsGVBl. S. 189
   - **5** § 3 geändert durch [Artikel 25 der Verordnung vom 29. Oktober 2026](https://www.revosax.sachsen.de/vorschrift/21706#a25) (SächsGVBl. S. 379)
-  - **6** § 7a geändert durch [Verordnung vom 1. März 2022](https://www.revosax.sachsen.de/vorschrift/19553) (SächsGVBl. S. 189)
-  - **7** § 11 geändert durch [Verordnung vom 1. März 2022](https://www.revosax.sachsen.de/vorschrift/19553) (SächsGVBl. S. 189)
+  - **6** § 7a geändert durch [Verordnung vom 1. März 2022](./sn-19553-aend-saechsgfbwbvo.md) (SächsGVBl. S. 189)
+  - **7** § 11 geändert durch [Verordnung vom 1. März 2022](./sn-19553-aend-saechsgfbwbvo.md) (SächsGVBl. S. 189)
   - **8** § 19 geändert durch [Artikel 25 der Verordnung vom 29. Oktober 2026](https://www.revosax.sachsen.de/vorschrift/21706#a25) (SächsGVBl. S. 379)
-  - **9** § 23 geändert durch [Verordnung vom 1. März 2022](https://www.revosax.sachsen.de/vorschrift/19553) (SächsGVBl. S. 189)
-  - **10** § 30 neu gefasst durch [Verordnung vom 1. März 2022](https://www.revosax.sachsen.de/vorschrift/19553) (SächsGVBl. S. 189)
-  - **11** § 31 geändert durch [Verordnung vom 1. März 2022](https://www.revosax.sachsen.de/vorschrift/19553) (SächsGVBl. S. 189)
-  - **12** § 32 geändert durch [Verordnung vom 1. März 2022](https://www.revosax.sachsen.de/vorschrift/19553) (SächsGVBl. S. 189)
-  - **13** § 100 eingefügt durch [Verordnung vom 1. März 2022](https://www.revosax.sachsen.de/vorschrift/19553) (SächsGVBl. S. 189)
-  - **14** bisheriger § 100 wird neu § 101 durch [Verordnung vom 1. März 2022](https://www.revosax.sachsen.de/vorschrift/19553) (SächsGVBl. S. 189)
-  - **15** Anlage 1 geändert durch [Verordnung vom 1. März 2022](https://www.revosax.sachsen.de/vorschrift/19553) (SächsGVBl. S. 189)
-  - **16** Anlage 3 neu gefasst durch [Verordnung vom 1. März 2022](https://www.revosax.sachsen.de/vorschrift/19553) (SächsGVBl. S. 189)
-  - **17** Anlage 9 geändert durch [Verordnung vom 1. März 2022](https://www.revosax.sachsen.de/vorschrift/19553) (SächsGVBl. S. 189)
-  - **18** Anlage 21 geändert durch [Verordnung vom 1. März 2022](https://www.revosax.sachsen.de/vorschrift/19553) (SächsGVBl. S. 189)
+  - **9** § 23 geändert durch [Verordnung vom 1. März 2022](./sn-19553-aend-saechsgfbwbvo.md) (SächsGVBl. S. 189)
+  - **10** § 30 neu gefasst durch [Verordnung vom 1. März 2022](./sn-19553-aend-saechsgfbwbvo.md) (SächsGVBl. S. 189)
+  - **11** § 31 geändert durch [Verordnung vom 1. März 2022](./sn-19553-aend-saechsgfbwbvo.md) (SächsGVBl. S. 189)
+  - **12** § 32 geändert durch [Verordnung vom 1. März 2022](./sn-19553-aend-saechsgfbwbvo.md) (SächsGVBl. S. 189)
+  - **13** § 100 eingefügt durch [Verordnung vom 1. März 2022](./sn-19553-aend-saechsgfbwbvo.md) (SächsGVBl. S. 189)
+  - **14** bisheriger § 100 wird neu § 101 durch [Verordnung vom 1. März 2022](./sn-19553-aend-saechsgfbwbvo.md) (SächsGVBl. S. 189)
+  - **15** Anlage 1 geändert durch [Verordnung vom 1. März 2022](./sn-19553-aend-saechsgfbwbvo.md) (SächsGVBl. S. 189)
+  - **16** Anlage 3 neu gefasst durch [Verordnung vom 1. März 2022](./sn-19553-aend-saechsgfbwbvo.md) (SächsGVBl. S. 189)
+  - **17** Anlage 9 geändert durch [Verordnung vom 1. März 2022](./sn-19553-aend-saechsgfbwbvo.md) (SächsGVBl. S. 189)
+  - **18** Anlage 21 geändert durch [Verordnung vom 1. März 2022](./sn-19553-aend-saechsgfbwbvo.md) (SächsGVBl. S. 189)

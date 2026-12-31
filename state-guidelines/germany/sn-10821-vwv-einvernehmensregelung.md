@@ -28,7 +28,7 @@ generated_by: "pipeline/germany/saxony.py"
 - Die geplanten, wesentlichen Entscheidungen sollen von jeder Behörde in einem Maßnahme-Zeit-Kostenplan zusammengefasst und in dieser Form dem Staatsministerium für Umwelt und Landwirtschaft zum Einvernehmen vorgelegt werden.
   - **4.** Maßnahme-Zeit-Kostenplan
   - **a)** Der Maßnahme-Zeit-Kostenplan soll pro Behörde alle wesentlichen Entscheidungen und hierfür anfallenden Kosten abbilden, welche bis zum Abschluss der jeweiligen Altlastenfreistellungen absehbar sind.
-  - **b)** Die wesentlichen Entscheidungen sind als Maßnahmen unter Benennung ihrer Rechtsgrundlage zu beschreiben. Für wesentliche Entscheidungen, welche Maßnahmen der [Bundes-Bodenschutz- und Altlastenverordnung](https://www.revosax.sachsen.de/federal_laws/493/redirect) (  [BBodSchV](https://www.revosax.sachsen.de/federal_laws/493/redirect)) vom 12. Juli 1999 (BGBl. I S. 1554), geändert durch Artikel 2 der Verordnung vom 23. Dezember 2004 (BGBl. I S. 3758, 3807) entsprechen, sollen folgende Abkürzungen verwendet werden:
+  - **b)** Die wesentlichen Entscheidungen sind als Maßnahmen unter Benennung ihrer Rechtsgrundlage zu beschreiben. Für wesentliche Entscheidungen, welche Maßnahmen der [Bundes-Bodenschutz- und Altlastenverordnung](http://www.gesetze-im-internet.de/bbodschv/) (  [BBodSchV](http://www.gesetze-im-internet.de/bbodschv/)) vom 12. Juli 1999 (BGBl. I S. 1554), geändert durch Artikel 2 der Verordnung vom 23. Dezember 2004 (BGBl. I S. 3758, 3807) entsprechen, sollen folgende Abkürzungen verwendet werden:
     - **–** Formale Erstbewertung – FEB,
     - **–** Historische Erkundung – HE,
     - **–** Orientierende Untersuchung – OU,

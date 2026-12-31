@@ -75,7 +75,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **10.** Kosten- und Vergütungsfestsetzung,
   - **11.** Rechtskraftzeugnisse und Vollstreckungsklauseln,
   - **12.** Kostenansatz und Mitteilungen,
-  - **13.** Ablehnung von Gerichtspersonen, soweit nicht bei Beschlussunfähigkeit des Arbeitsgerichts das Landesarbeitsgericht nach § 49 Absatz 2 des [Arbeitsgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/59/redirect) ([ArbGG](https://www.revosax.sachsen.de/federal_laws/59/redirect)) zu entscheiden hat.
+  - **13.** Ablehnung von Gerichtspersonen, soweit nicht bei Beschlussunfähigkeit des Arbeitsgerichts das Landesarbeitsgericht nach § 49 Absatz 2 des [Arbeitsgerichtsgesetzes](../../laws/germany/arbgg.md) ([ArbGG](../../laws/germany/arbgg.md)) zu entscheiden hat.
 - Wird ein Verfahren innerhalb des Gerichts abgegeben oder wird nach Zurückverweisung ein anderer Spruchkörper tätig, erhält es ein neues Aktenzeichen.
 - **(2)** Das Aktenzeichen wird gebildet aus
   - **1.** der Abteilungsbezeichnung, soweit mehrere Abteilungen der Geschäftsstelle bestehen, oder der Nummer des nach Geschäftsverteilungsplan zuständigen Spruchkörpers oder der Güterichterin oder des Güterichters,
@@ -164,7 +164,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(1)** Sobald die Angelegenheit beendet ist, ist das Weglegen der Akte anzuordnen. Eine Angelegenheit ist beendet, wenn
   - **1.** alle Anträge erledigt sind und die von Amts wegen zu treffenden Entscheidungen ergangen sind,
   - **2.** ein Verfahren seit sechs Monaten nicht betrieben oder nach Anordnung des Ruhens ohne Fristbestimmung nicht wieder aufgenommen worden ist,
-  - **3.** bei Entschädigungsklagen nach § 9 Absatz 2 Satz 2 [ArbGG](https://www.revosax.sachsen.de/federal_laws/59/redirect) in Verbindung mit § 201 des [Gerichtsverfassungsgesetzes](https://www.revosax.sachsen.de/federal_laws/218/redirect) ([GVG](https://www.revosax.sachsen.de/federal_laws/218/redirect)) die Prozesskosten nicht binnen sechs Monaten nach Anforderung gezahlt worden sind
+  - **3.** bei Entschädigungsklagen nach § 9 Absatz 2 Satz 2 [ArbGG](../../laws/germany/arbgg.md) in Verbindung mit § 201 des [Gerichtsverfassungsgesetzes](../../laws/germany/gvg.md) ([GVG](../../laws/germany/gvg.md)) die Prozesskosten nicht binnen sechs Monaten nach Anforderung gezahlt worden sind
 - und die von Amts wegen vorzunehmenden Tätigkeiten, zum Beispiel der statistische und der kostenrechtliche Abschluss, erledigt sind.
 - **(2)** Vor dem Weglegen ist auf dem Aktenumschlag ein Vermerk anzubringen
   - **1.** über den kostenrechtlichen Abschluss der Angelegenheit (§ 3 Absatz 5 der VwV Kostenverfügung),
@@ -211,7 +211,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 14 Verfahren vor der Güterichterin oder dem Güterichter
 
-- **(1)** Verfahren vor der Güterichterin oder dem Güterichter nach § 54 Absatz 6 [ArbGG](https://www.revosax.sachsen.de/federal_laws/59/redirect) sind bei den Arbeitsgerichten unter dem Registerzeichen „GRa“ und bei den Landesarbeitsgerichten unter dem Registerzeichen „GRLa“ zu registrieren. Für die Jahreszahl nach § 2 Absatz 2 Nummer 4 ist das Datum des Eingangs bei der Güterichterin oder bei dem Güterichter maßgeblich.
+- **(1)** Verfahren vor der Güterichterin oder dem Güterichter nach § 54 Absatz 6 [ArbGG](../../laws/germany/arbgg.md) sind bei den Arbeitsgerichten unter dem Registerzeichen „GRa“ und bei den Landesarbeitsgerichten unter dem Registerzeichen „GRLa“ zu registrieren. Für die Jahreszahl nach § 2 Absatz 2 Nummer 4 ist das Datum des Eingangs bei der Güterichterin oder bei dem Güterichter maßgeblich.
 - **(2)** In den Registern und auf den Aktenumschlägen des Herkunftsverfahrens und des Verfahrens vor der Güterichterin oder dem Güterichter wird jeweils das Aktenzeichen des anderen Verfahrens vermerkt. Auf Protokollen und Vereinbarungen sind unter dem Aktenzeichen des Verfahrens vor der Güterichterin oder dem Güterichter auch das Gericht und das Aktenzeichen des Herkunftsverfahrens anzugeben.
 - **(3)** Die Akte des Verfahrens vor der Güterichterin oder dem Güterichter ist bis zu dessen Abschluss getrennt vom Herkunftsverfahren und ohne Einsichtsmöglichkeit für Dritte zu führen. Dokumente sowie sonstige Dateien und Unterlagen, die im Rahmen eines Verfahrens vor der Güterichterin oder dem Güterichter von den Parteien, den Beteiligten, der Güterichterin oder dem Güterichter als vertraulich bezeichnet werden oder die später zurückzugeben sind, werden entsprechend § 3 Absatz 7 behandelt.
 - **(4)** Nach Abschluss des Verfahrens vor der Güterichterin oder dem Güterichter sind Art und Datum der Beendigung sowie die für die Kostenberechnung erforderlichen Angaben zum Herkunftsverfahren mitzuteilen. Die als vertraulich bezeichneten Dokumente sowie sonstige Dateien und Unterlagen sind an die Einsenderin oder den Einsender zurückzugeben, zu vernichten oder zu löschen, es sei denn, die Parteien oder die Beteiligten haben eine andere Vereinbarung getroffen. Die Akte mit den verbliebenen Dokumenten und sonstigen Unterlagen ist als Heft zum Herkunftsverfahren zu nehmen.
@@ -264,10 +264,10 @@ generated_by: "pipeline/germany/saxony.py"
     - **a)** Arrestgesuche und Anträge auf Erlass eines Beschlusses zur vorläufigen Kontenpfändung,
     - **b)** Anträge auf Erlass einer einstweiligen Verfügung,
   - **3.** Anträge und Handlungen außerhalb eines anhängigen Urteilsverfahren unter dem Registerzeichen „Ha“, insbesondere
-    - **a)** Anträge auf Vollstreckbarerklärung von Schiedssprüchen und schiedsgerichtlichen Vergleichen nach § 109 [ArbGG](https://www.revosax.sachsen.de/federal_laws/59/redirect),
-    - **b)** Klagen auf Aufhebung von Schiedssprüchen nach § 110 [ArbGG](https://www.revosax.sachsen.de/federal_laws/59/redirect),
-    - **c)** Anträge auf Vollstreckbarerklärung von Vergleichen und anerkannten Sprüchen der Ausschüsse nach § 111 [ArbGG](https://www.revosax.sachsen.de/federal_laws/59/redirect),
-    - **d)** Anträge ehrenamtlicher Richterinnen und Richter auf gerichtliche Festsetzung der Entschädigung nach § 4 Justizvergütungs- und –entschädigungsgesetz ([JVEG](https://www.revosax.sachsen.de/federal_laws/257/redirect)).
+    - **a)** Anträge auf Vollstreckbarerklärung von Schiedssprüchen und schiedsgerichtlichen Vergleichen nach § 109 [ArbGG](../../laws/germany/arbgg.md),
+    - **b)** Klagen auf Aufhebung von Schiedssprüchen nach § 110 [ArbGG](../../laws/germany/arbgg.md),
+    - **c)** Anträge auf Vollstreckbarerklärung von Vergleichen und anerkannten Sprüchen der Ausschüsse nach § 111 [ArbGG](../../laws/germany/arbgg.md),
+    - **d)** Anträge ehrenamtlicher Richterinnen und Richter auf gerichtliche Festsetzung der Entschädigung nach § 4 Justizvergütungs- und –entschädigungsgesetz ([JVEG](../../laws/germany/jveg.md)).
 - **(2)** Im Register sind folgende Angaben zu vermerken:
   - **1.** Aktenzeichen,
   - **2.** Datum des Eingangs,
@@ -283,7 +283,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 19 Klagen und Berufungsverfahren vor dem Landesarbeitsgericht
 
-- **(1)** Als erstinstanzliche Prozessverfahren sind Entschädigungsklagen nach § 9 Absatz 2 Satz 2 [ArbGG](https://www.revosax.sachsen.de/federal_laws/59/redirect) in Verbindung mit § 201 [GVG](https://www.revosax.sachsen.de/federal_laws/218/redirect) unter dem Registerzeichen „Oa“ zu registrieren.
+- **(1)** Als erstinstanzliche Prozessverfahren sind Entschädigungsklagen nach § 9 Absatz 2 Satz 2 [ArbGG](../../laws/germany/arbgg.md) in Verbindung mit § 201 [GVG](../../laws/germany/gvg.md) unter dem Registerzeichen „Oa“ zu registrieren.
 - **(2)** Als Berufungsverfahren und als Anträge außerhalb eines anhängigen Berufungsverfahrens sind zu registrieren
   - **1.** Berufungen in bürgerlichen Rechtsstreitigkeiten unter dem Registerzeichen „SLa“, mit Ausnahme der Berufungen nach Nummer 2 c,
   - **2.** Verfahren zur Gewährung von einstweiligem Rechtsschutz in bürgerlichen Rechtsstreitigkeiten unter dem Registerzeichen „GLa“, dazu gehören
@@ -291,15 +291,15 @@ generated_by: "pipeline/germany/saxony.py"
     - **b)** Anträge auf Erlass einer einstweiligen Verfügung,
     - **c)** Berufungen gegen Urteile in Verfahren über Arrest oder einstweilige Verfügung des Arbeitsgerichts,
   - **3.** Anträge und Handlungen außerhalb eines anhängigen Berufungsverfahrens unter dem Registerzeichen „SHa“, insbesondere
-    - **a)** Amtsentbindungen ehrenamtlicher Richterinnen und Richter nach § 21 Absatz 5, § 37 Absatz 2 [ArbGG](https://www.revosax.sachsen.de/federal_laws/59/redirect),
-    - **b)** Abberufungen ehrenamtlicher Richterinnen und Richter nach § 44b [Deutsches Richtergesetz](https://www.revosax.sachsen.de/federal_laws/130/redirect) ([DRiG](https://www.revosax.sachsen.de/federal_laws/130/redirect)),
-    - **c)** Amtsenthebungen ehrenamtlicher Richterinnen und Richter nach den §§ 27, 37 Absatz 2 [ArbGG](https://www.revosax.sachsen.de/federal_laws/59/redirect),
-    - **d)** Ordnungsgelder gegen ehrenamtliche Richterinnen und Richter nach den §§ 28, 37 Absatz 2 [ArbGG](https://www.revosax.sachsen.de/federal_laws/59/redirect),
-    - **e)** Anträge ehrenamtlicher Richterinnen und Richter auf gerichtliche Festsetzung der Entschädigung nach § 4 [JVEG](https://www.revosax.sachsen.de/federal_laws/257/redirect),
-    - **f)** gerichtliche Bestimmungen der Zuständigkeit nach § 46 Absatz 2 [ArbGG](https://www.revosax.sachsen.de/federal_laws/59/redirect) in Verbindung mit § 36 [Zivilprozessordnung](https://www.revosax.sachsen.de/federal_laws/492/redirect) ([ZPO](https://www.revosax.sachsen.de/federal_laws/492/redirect)),
-    - **g)** Ablehnungen von Gerichtspersonen nach § 49 Absatz 2 [ArbGG](https://www.revosax.sachsen.de/federal_laws/59/redirect),
-    - **h)** Anträge auf Entscheidungen bei Ablehnung von Rechtshilfe nach § 13 Absatz 2 Satz 1 [ArbGG](https://www.revosax.sachsen.de/federal_laws/59/redirect) in Verbindung mit § 159 [GVG](https://www.revosax.sachsen.de/federal_laws/218/redirect),
-    - **i)** Wahlanfechtungen bei Präsidiumswahl nach § 6a [ArbGG](https://www.revosax.sachsen.de/federal_laws/59/redirect) in Verbindung mit § 21b Absatz 6 [GVG](https://www.revosax.sachsen.de/federal_laws/218/redirect).
+    - **a)** Amtsentbindungen ehrenamtlicher Richterinnen und Richter nach § 21 Absatz 5, § 37 Absatz 2 [ArbGG](../../laws/germany/arbgg.md),
+    - **b)** Abberufungen ehrenamtlicher Richterinnen und Richter nach § 44b [Deutsches Richtergesetz](../../laws/germany/drig.md) ([DRiG](../../laws/germany/drig.md)),
+    - **c)** Amtsenthebungen ehrenamtlicher Richterinnen und Richter nach den §§ 27, 37 Absatz 2 [ArbGG](../../laws/germany/arbgg.md),
+    - **d)** Ordnungsgelder gegen ehrenamtliche Richterinnen und Richter nach den §§ 28, 37 Absatz 2 [ArbGG](../../laws/germany/arbgg.md),
+    - **e)** Anträge ehrenamtlicher Richterinnen und Richter auf gerichtliche Festsetzung der Entschädigung nach § 4 [JVEG](../../laws/germany/jveg.md),
+    - **f)** gerichtliche Bestimmungen der Zuständigkeit nach § 46 Absatz 2 [ArbGG](../../laws/germany/arbgg.md) in Verbindung mit § 36 [Zivilprozessordnung](../../laws/germany/zpo.md) ([ZPO](../../laws/germany/zpo.md)),
+    - **g)** Ablehnungen von Gerichtspersonen nach § 49 Absatz 2 [ArbGG](../../laws/germany/arbgg.md),
+    - **h)** Anträge auf Entscheidungen bei Ablehnung von Rechtshilfe nach § 13 Absatz 2 Satz 1 [ArbGG](../../laws/germany/arbgg.md) in Verbindung mit § 159 [GVG](../../laws/germany/gvg.md),
+    - **i)** Wahlanfechtungen bei Präsidiumswahl nach § 6a [ArbGG](../../laws/germany/arbgg.md) in Verbindung mit § 21b Absatz 6 [GVG](../../laws/germany/gvg.md).
 - **(3)** Im Berufungs- und Klageregister sind folgende Angaben zu vermerken:
   - **1.** Aktenzeichen,
   - **2.** Datum des Eingangs,
@@ -320,7 +320,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 20 Beschlussverfahren vor den Arbeitsgerichten
 
 - **(1)** Als Beschlussverfahren und als Anträge außerhalb eines anhängigen Beschlussverfahrens sind zu registrieren
-  - **1.** Beschlussverfahren einschließlich der Verfahren nach den §§ 122 und 126 [Insolvenzordnung](https://www.revosax.sachsen.de/federal_laws/245/redirect) ([InsO](https://www.revosax.sachsen.de/federal_laws/245/redirect)) unter dem Registerzeichen „BV“,
+  - **1.** Beschlussverfahren einschließlich der Verfahren nach den §§ 122 und 126 [Insolvenzordnung](../../laws/germany/inso.md) ([InsO](../../laws/germany/inso.md)) unter dem Registerzeichen „BV“,
   - **2.** Verfahren zur Gewährung von einstweiligem Rechtsschutz in Beschlussverfahren unter dem Registerzeichen „BVGa“, dazu gehören
     - **a)** Arrestgesuche,
     - **b)** Anträge auf Erlass einer einstweiligen Verfügung,
@@ -340,14 +340,14 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Als erstinstanzliche Beschlussverfahren sind unter dem Registerzeichen „BVL“ insbesondere zu registrieren
   - **1.** Verfahren auf Entscheidung über die Tariffähigkeit und die Tarifzuständigkeit einer Vereinigung,
-  - **2.** Verfahren auf Entscheidung über die Wirksamkeit einer Allgemeinverbindlicherklärung nach § 5 [Tarifvertragsgesetz](https://www.revosax.sachsen.de/federal_laws/980/redirect) ([TVG](https://www.revosax.sachsen.de/federal_laws/980/redirect)) oder einer Rechtsverordnung nach den §§ 7 oder 7a [Arbeitnehmer-Entsendegesetz](https://www.revosax.sachsen.de/federal_laws/712/redirect) ([AEntG](https://www.revosax.sachsen.de/federal_laws/712/redirect)) oder nach § 3a [Arbeitnehmerüberlassungsgesetz](https://www.revosax.sachsen.de/federal_laws/564/redirect) ([AÜG](https://www.revosax.sachsen.de/federal_laws/564/redirect)).
+  - **2.** Verfahren auf Entscheidung über die Wirksamkeit einer Allgemeinverbindlicherklärung nach § 5 [Tarifvertragsgesetz](../../laws/germany/tvg.md) ([TVG](../../laws/germany/tvg.md)) oder einer Rechtsverordnung nach den §§ 7 oder 7a [Arbeitnehmer-Entsendegesetz](../../laws/germany/aentg_2009.md) ([AEntG](../../laws/germany/aentg_2009.md)) oder nach § 3a [Arbeitnehmerüberlassungsgesetz](../../laws/germany/a_g.md) ([AÜG](../../laws/germany/a_g.md)).
 - **(2)** Anträge außerhalb eines erstinstanzlichen Beschlussverfahrens sind unter dem Registerzeichen „BVLHa“ zu registrieren.
-- **(3)** Beschwerden nach § 87 Absatz 1, § 100 Absatz 2 [ArbGG](https://www.revosax.sachsen.de/federal_laws/59/redirect) gegen Beschlüsse des Arbeitsgerichts in Beschlussverfahren sind mit Ausnahme der Beschwerden nach Absatz 4 Nummer 3 unter dem Registerzeichen „TaBV“ zu registrieren.
+- **(3)** Beschwerden nach § 87 Absatz 1, § 100 Absatz 2 [ArbGG](../../laws/germany/arbgg.md) gegen Beschlüsse des Arbeitsgerichts in Beschlussverfahren sind mit Ausnahme der Beschwerden nach Absatz 4 Nummer 3 unter dem Registerzeichen „TaBV“ zu registrieren.
 - **(4)** Als Verfahren zur Gewährung von einstweiligem Rechtsschutz in Beschlussverfahren sind unter dem Registerzeichen „TaBVGa“ zu registrieren
   - **1.** Arrestgesuche,
   - **2.** Anträge auf Erlass einer einstweiligen Verfügung,
-  - **3.** Beschwerden nach § 87 Absatz 1, § 100 Absatz 2 [ArbGG](https://www.revosax.sachsen.de/federal_laws/59/redirect) gegen Entscheidungen in Verfahren über Arrest oder einstweilige Verfügung des Arbeitsgerichts.
-- **(5)** Anträge außerhalb eines anhängigen Beschlussverfahrens sind unter dem Registerzeichen „TaBVHa“ zu registrieren, insbesondere Verfahren nach § 80 Absatz 2 in Verbindung mit § 49 Absatz 2 [ArbGG](https://www.revosax.sachsen.de/federal_laws/59/redirect).
+  - **3.** Beschwerden nach § 87 Absatz 1, § 100 Absatz 2 [ArbGG](../../laws/germany/arbgg.md) gegen Entscheidungen in Verfahren über Arrest oder einstweilige Verfügung des Arbeitsgerichts.
+- **(5)** Anträge außerhalb eines anhängigen Beschlussverfahrens sind unter dem Registerzeichen „TaBVHa“ zu registrieren, insbesondere Verfahren nach § 80 Absatz 2 in Verbindung mit § 49 Absatz 2 [ArbGG](../../laws/germany/arbgg.md).
 - **(6)** Im Register sind folgende Angaben zu vermerken:
   - **1.** Aktenzeichen,
   - **2.** Datum des Eingangs,
@@ -408,7 +408,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Registerzeichen
 
-<table><thead><tr><th>Registerzeichen</th><th>Verfahren</th></tr></thead><tbody><tr><td>Registerzeichen</td><td>Verfahrensart</td></tr><tr><td colSpan="2">Arbeitsgerichte</td></tr><tr><td>AR</td><td>Allgemeines Register (§ 11)</td></tr><tr><td>Ba</td><td>Mahnsachen (§ 17)</td></tr><tr><td>BV</td><td>Beschlussverfahren (§ 20)</td></tr><tr><td>BVGa</td><td>Arreste und einstweilige Verfügungen in Beschlussverfahren (§ 20)</td></tr><tr><td>BVHa</td><td>Anträge außerhalb eines anhängigen Beschlussverfahrens (§ 20)</td></tr><tr><td>Ca</td><td>Klagen in bürgerlichen Rechtsstreitigkeiten (§ 18)</td></tr><tr><td>Ga</td><td>Arreste und einstweilige Verfügungen in bürgerlichen Rechtsstreitigkeiten (§ 18)</td></tr><tr><td>GRa</td><td>Verfahren vor der Güterichterin oder dem Güterichter (§ 14)</td></tr><tr><td>Ha</td><td>Anträge außerhalb eines anhängigen Urteilsverfahrens (§ 18)</td></tr><tr><td>RAST</td><td>Rechtsantragstelle (§ 13)</td></tr><tr><td>RNS</td><td>Register für niedergelegte Schiedssprüche und schiedsrichterliche Vergleiche (§ 16)</td></tr><tr><td colSpan="2">Landesarbeitsgericht</td></tr><tr><td>AR</td><td>Allgemeines Register (§ 11)</td></tr><tr><td>BVL</td><td>Erstinstanzliche Beschlussverfahren (§ 21)</td></tr><tr><td>BVLHa</td><td>Anträge außerhalb eines erstinstanzlichen Beschlussverfahrens (§ 21)</td></tr><tr><td>GRLa</td><td>Verfahren vor der Güterichterin oder dem Güterichter (§ 14)</td></tr><tr><td>Oa</td><td>Erstinstanzliche Prozessverfahren (§ 19)</td></tr><tr><td>SLa</td><td>Berufungen in bürgerlichen Rechtsstreitigkeiten (§ 19)</td></tr><tr><td>GLa</td><td>Verfahren zur Gewährung von einstweiligem Rechtsschutz in bürgerlichen Rechtsstreitigkeiten (§ 19)</td></tr><tr><td>SHa</td><td>Anträge außerhalb eines anhängigen Berufungsverfahrens (§ 19)</td></tr><tr><td>Ta</td><td>Beschwerden außer Beschwerden in Beschlussverfahren<br/>nach § 87 Absatz 1 [ArbGG](https://www.revosax.sachsen.de/federal_laws/59/redirect) (§ 22)</td></tr><tr><td>TaBV</td><td>Beschwerden gegen Beschlüsse der Arbeitsgerichte in Beschlussverfahren (§ 21)</td></tr><tr><td>TaBVGa</td><td>Verfahren zur Gewährung von einstweiligem Rechtsschutz in Beschlussverfahren (§ 21)</td></tr><tr><td>TaBVHa</td><td>Anträge außerhalb eines in der Beschwerdeinstanz anhängigen Beschlussverfahrens (§ 21)</td></tr></tbody></table>
+<table><thead><tr><th>Registerzeichen</th><th>Verfahren</th></tr></thead><tbody><tr><td>Registerzeichen</td><td>Verfahrensart</td></tr><tr><td colSpan="2">Arbeitsgerichte</td></tr><tr><td>AR</td><td>Allgemeines Register (§ 11)</td></tr><tr><td>Ba</td><td>Mahnsachen (§ 17)</td></tr><tr><td>BV</td><td>Beschlussverfahren (§ 20)</td></tr><tr><td>BVGa</td><td>Arreste und einstweilige Verfügungen in Beschlussverfahren (§ 20)</td></tr><tr><td>BVHa</td><td>Anträge außerhalb eines anhängigen Beschlussverfahrens (§ 20)</td></tr><tr><td>Ca</td><td>Klagen in bürgerlichen Rechtsstreitigkeiten (§ 18)</td></tr><tr><td>Ga</td><td>Arreste und einstweilige Verfügungen in bürgerlichen Rechtsstreitigkeiten (§ 18)</td></tr><tr><td>GRa</td><td>Verfahren vor der Güterichterin oder dem Güterichter (§ 14)</td></tr><tr><td>Ha</td><td>Anträge außerhalb eines anhängigen Urteilsverfahrens (§ 18)</td></tr><tr><td>RAST</td><td>Rechtsantragstelle (§ 13)</td></tr><tr><td>RNS</td><td>Register für niedergelegte Schiedssprüche und schiedsrichterliche Vergleiche (§ 16)</td></tr><tr><td colSpan="2">Landesarbeitsgericht</td></tr><tr><td>AR</td><td>Allgemeines Register (§ 11)</td></tr><tr><td>BVL</td><td>Erstinstanzliche Beschlussverfahren (§ 21)</td></tr><tr><td>BVLHa</td><td>Anträge außerhalb eines erstinstanzlichen Beschlussverfahrens (§ 21)</td></tr><tr><td>GRLa</td><td>Verfahren vor der Güterichterin oder dem Güterichter (§ 14)</td></tr><tr><td>Oa</td><td>Erstinstanzliche Prozessverfahren (§ 19)</td></tr><tr><td>SLa</td><td>Berufungen in bürgerlichen Rechtsstreitigkeiten (§ 19)</td></tr><tr><td>GLa</td><td>Verfahren zur Gewährung von einstweiligem Rechtsschutz in bürgerlichen Rechtsstreitigkeiten (§ 19)</td></tr><tr><td>SHa</td><td>Anträge außerhalb eines anhängigen Berufungsverfahrens (§ 19)</td></tr><tr><td>Ta</td><td>Beschwerden außer Beschwerden in Beschlussverfahren<br/>nach § 87 Absatz 1 [ArbGG](../../laws/germany/arbgg.md) (§ 22)</td></tr><tr><td>TaBV</td><td>Beschwerden gegen Beschlüsse der Arbeitsgerichte in Beschlussverfahren (§ 21)</td></tr><tr><td>TaBVGa</td><td>Verfahren zur Gewährung von einstweiligem Rechtsschutz in Beschlussverfahren (§ 21)</td></tr><tr><td>TaBVHa</td><td>Anträge außerhalb eines in der Beschwerdeinstanz anhängigen Beschlussverfahrens (§ 21)</td></tr></tbody></table>
 
 ## Anlage 2
 

@@ -18,7 +18,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Vom 2. März 2012
 
-## \[Zuletzt geändert durch [VwV vom 18. Juni 2018](https://www.revosax.sachsen.de/vorschrift/17753) (SächsABl.S. 911) mit Wirkung ab 20. Juli 2018\]
+## \[Zuletzt geändert durch [VwV vom 18. Juni 2018](./sn-17753-aend-vwv-stvo-zustimmungspflichten.md) (SächsABl.S. 911) mit Wirkung ab 20. Juli 2018\]
 
 ## I. Zustimmungspflichten für die Anordnung zur Anbringung und Entfernung von Verkehrszeichen und Verkehrseinrichtungen gemäß Ziffer III bis V der VwV-StVO zu § 45 Abs. 1 bis 1e StVO
 
@@ -33,7 +33,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **h)** Zeichen 460: „Bedarfsumleitung“
   - **i)** Zusatzzeichen „abknickende Vorfahrt“ zu Zeichen 306
 
-- **2.** Für die Anbringung und Entfernung der im Übrigen unter Ziffer III bis V der Allgemeinen Verwaltungsvorschrift zur [Straßenverkehrs-Ordnung](https://www.revosax.sachsen.de/federal_laws/379/redirect) (VwV-[StVO](https://www.revosax.sachsen.de/federal_laws/379/redirect)) zu § 45 Abs. 1 bis 1e  [StVO](https://www.revosax.sachsen.de/federal_laws/379/redirect) genannten Verkehrszeichen werden die Straßenverkehrsbehörden gemäß Ziffer VI der VwV zu § 45 Abs. 1 bis 1e vom Erfordernis der Zustimmung befreit.
+- **2.** Für die Anbringung und Entfernung der im Übrigen unter Ziffer III bis V der Allgemeinen Verwaltungsvorschrift zur [Straßenverkehrs-Ordnung](../../regulations/germany/stvo_2013.md) (VwV-[StVO](../../regulations/germany/stvo_2013.md)) zu § 45 Abs. 1 bis 1e  [StVO](../../regulations/germany/stvo_2013.md) genannten Verkehrszeichen werden die Straßenverkehrsbehörden gemäß Ziffer VI der VwV zu § 45 Abs. 1 bis 1e vom Erfordernis der Zustimmung befreit.
 
 ## II. Zugelassene Zusatzzeichen
 
@@ -43,23 +43,23 @@ generated_by: "pipeline/germany/saxony.py"
   | Nr. | Titel |
   | --- | --- |
   | Nr. | Titel |
-  | 1 | Großraum- und Schwertransporte frei (zu VZ 286 [StVO](https://www.revosax.sachsen.de/federal_laws/379/redirect)) |
-  | 2 | Richtung ... (Ort) (zu VZ 457.1 [StVO](https://www.revosax.sachsen.de/federal_laws/379/redirect)) |
-  | 3 | Vermessung (zu VZ 101/123 [StVO](https://www.revosax.sachsen.de/federal_laws/379/redirect)) |
-  | 4 | Markierungsarbeiten (zu VZ 101/123 [StVO](https://www.revosax.sachsen.de/federal_laws/379/redirect)) |
-  | 5 | Mäharbeiten (zu VZ 101/123 [StVO](https://www.revosax.sachsen.de/federal_laws/379/redirect)) |
+  | 1 | Großraum- und Schwertransporte frei (zu VZ 286 [StVO](../../regulations/germany/stvo_2013.md)) |
+  | 2 | Richtung ... (Ort) (zu VZ 457.1 [StVO](../../regulations/germany/stvo_2013.md)) |
+  | 3 | Vermessung (zu VZ 101/123 [StVO](../../regulations/germany/stvo_2013.md)) |
+  | 4 | Markierungsarbeiten (zu VZ 101/123 [StVO](../../regulations/germany/stvo_2013.md)) |
+  | 5 | Mäharbeiten (zu VZ 101/123 [StVO](../../regulations/germany/stvo_2013.md)) |
   | 6 | Baumpflege |
-  | 7 | Feuerwehrausfahrt (zu VZ 101 [StVO](https://www.revosax.sachsen.de/federal_laws/379/redirect) und zu LZA) |
+  | 7 | Feuerwehrausfahrt (zu VZ 101 [StVO](../../regulations/germany/stvo_2013.md) und zu LZA) |
   | 8 | Bewohner frei |
   | 9 | Straßenreinigung (mit Zeitzusatz) |
   | 10 | auf dem gesamten Platz |
-  | 11 | Treibjagd (zu VZ 101 [StVO](https://www.revosax.sachsen.de/federal_laws/379/redirect)) |
+  | 11 | Treibjagd (zu VZ 101 [StVO](../../regulations/germany/stvo_2013.md)) |
   | 12 | Wendestelle Winterdienst |
   | 13 | Kurze Ausfahrt |
   | 14 | Veranstaltung |
   | 15 | Brückenschäden |
   | 16 | schlechter Fahrbahnrand |
-  | 17 | Rüttelstreifen zu (VZ 112 [StVO](https://www.revosax.sachsen.de/federal_laws/379/redirect)) |
+  | 17 | Rüttelstreifen zu (VZ 112 [StVO](../../regulations/germany/stvo_2013.md)) |
 
 - **2.** Im Einzelfall können weitere Zusatzzeichen zugelassen werden. Einzelfallentscheidungen trifft das Landesamt für Straßenbau und Verkehr. Über getroffene Einzelfallentscheidungen ist das Staatsministerium für Wirtschaft, Arbeit und Verkehr zu unterrichten.
 

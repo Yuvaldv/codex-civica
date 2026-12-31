@@ -18,11 +18,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Vom 29. Oktober 1993
 
-- Aufgrund von § 1 Abs. 4 Nr. 2 des Gesetzes über die förmliche Verpflichtung nichtbeamteter Personen ([Verpflichtungsgesetz](https://www.revosax.sachsen.de/federal_laws/420/redirect)) vom 2. März 1974 (BGBl. I S. 469, 547), geändert durch Gesetz vom 15. August 1974 (BGBl. S. 1942), wird verordnet:
+- Aufgrund von § 1 Abs. 4 Nr. 2 des Gesetzes über die förmliche Verpflichtung nichtbeamteter Personen ([Verpflichtungsgesetz](../../laws/germany/verpflg.md)) vom 2. März 1974 (BGBl. I S. 469, 547), geändert durch Gesetz vom 15. August 1974 (BGBl. S. 1942), wird verordnet:
 
 ### § 1
 
-- Die für die Verpflichtung nach § 1 des [Verpflichtungsgesetzes](https://www.revosax.sachsen.de/federal_laws/420/redirect) zuständige Stelle bestimmt
+- Die für die Verpflichtung nach § 1 des [Verpflichtungsgesetzes](../../laws/germany/verpflg.md) zuständige Stelle bestimmt
   - **1.** bei Bediensteten
     - **a)** des Freistaates Sachsen die jeweils für die Dienstaufsicht zuständige oberste Dienstbehörde,
     - **b)** der kommunalen Träger der Selbstverwaltung und der sonstigen unter der Aufsicht des Freistaates Sachsen stehenden Körperschaften, Anstalten und Stiftungen des öffentlichen Rechts die oberste Rechtsaufsichtsbehörde;

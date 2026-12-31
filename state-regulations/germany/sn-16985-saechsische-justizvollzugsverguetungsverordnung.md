@@ -110,12 +110,12 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 5  Bestandsschutz, Übergangsbestimmung
 
-- Für die zum Zeitpunkt des Inkrafttretens dieser Verordnung bestehenden Beschäftigungsverhältnisse gelten die Regelungen der [Strafvollzugsvergütungsordnung](https://www.revosax.sachsen.de/federal_laws/510/redirect) vom 11. Januar 1977 (BGBl. I S. 57), die zuletzt durch Artikel 6 des Gesetzes vom 13. Dezember 2007 (BGBl. I S. 2894) geändert worden ist, bis zur Beendigung des jeweiligen Beschäftigungsverhältnisses fort, soweit die danach zu gewährende Vergütung im Ergebnis eine Besserstellung bedeutet.
+- Für die zum Zeitpunkt des Inkrafttretens dieser Verordnung bestehenden Beschäftigungsverhältnisse gelten die Regelungen der [Strafvollzugsvergütungsordnung](../../regulations/germany/stvollzvergo.md) vom 11. Januar 1977 (BGBl. I S. 57), die zuletzt durch Artikel 6 des Gesetzes vom 13. Dezember 2007 (BGBl. I S. 2894) geändert worden ist, bis zur Beendigung des jeweiligen Beschäftigungsverhältnisses fort, soweit die danach zu gewährende Vergütung im Ergebnis eine Besserstellung bedeutet.
 
 ### § 6  Inkrafttreten
 
 - Diese Verordnung tritt am Tag nach ihrer Verkündung in Kraft.
 - Dresden, den 5. Juli 2016
 - Der Staatsminister der Justiz <br/> Sebastian Gemkow
-  - **1** Überschrift geändert durch [Verordnung vom 10. April 2022](https://www.revosax.sachsen.de/vorschrift/19603) (SächsGVBl. S. 287)
-  - **2** § 4 geändert durch [Verordnung vom 10. April 2022](https://www.revosax.sachsen.de/vorschrift/19603) (SächsGVBl. S. 287)
+  - **1** Überschrift geändert durch [Verordnung vom 10. April 2022](./sn-19603-aend-saechsjvollzvergvo.md) (SächsGVBl. S. 287)
+  - **2** § 4 geändert durch [Verordnung vom 10. April 2022](./sn-19603-aend-saechsjvollzvergvo.md) (SächsGVBl. S. 287)

@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## I. Geltungsbereich
 
-- Diese Verwaltungsvorschrift regelt die Zuständigkeit für die Entscheidung über den Widerspruch von Beamten, Ruhestandsbeamten oder früheren Beamten des Freistaates Sachsen und ihren Hinterbliebenen in beamtenrechtlichen Angelegenheiten mit Ausnahme der Entscheidung über Widersprüche in Disziplinarverfahren (beamtenrechtliche Streitigkeiten) im Geschäftsbereich des Staatsministeriums der Justiz und für Europa gemäß § 54 Abs. 3 Satz 2 [BeamtStG](https://www.revosax.sachsen.de/federal_laws/631/redirect).
+- Diese Verwaltungsvorschrift regelt die Zuständigkeit für die Entscheidung über den Widerspruch von Beamten, Ruhestandsbeamten oder früheren Beamten des Freistaates Sachsen und ihren Hinterbliebenen in beamtenrechtlichen Angelegenheiten mit Ausnahme der Entscheidung über Widersprüche in Disziplinarverfahren (beamtenrechtliche Streitigkeiten) im Geschäftsbereich des Staatsministeriums der Justiz und für Europa gemäß § 54 Abs. 3 Satz 2 [BeamtStG](../../laws/germany/beamtstg.md).
 
 ## II. Erlass von Widerspruchsbescheiden
 

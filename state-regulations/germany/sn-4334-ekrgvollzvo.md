@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Rechtsbereinigt mit Stand vom 23. Dezember 2026
 
-- Aufgrund von § 5 Abs. 1 Satz 3, § 8 Abs. 1 und 2 und § 9 Abs. 3 Satz 2 des Gesetzes über Kreuzungen von Eisenbahnen und Straßen ([Eisenbahnkreuzungsgesetz](https://www.revosax.sachsen.de/federal_laws/766/redirect) – EKrG) in der Fassung der Bekanntmachung der Neufassung vom 21. März 1971 (BGBl. I S. 337) wird verordnet:
+- Aufgrund von § 5 Abs. 1 Satz 3, § 8 Abs. 1 und 2 und § 9 Abs. 3 Satz 2 des Gesetzes über Kreuzungen von Eisenbahnen und Straßen ([Eisenbahnkreuzungsgesetz](../../laws/germany/ebkrg.md) – EKrG) in der Fassung der Bekanntmachung der Neufassung vom 21. März 1971 (BGBl. I S. 337) wird verordnet:
 
 ### § 1
 
@@ -38,5 +38,5 @@ generated_by: "pipeline/germany/saxony.py"
 - Dresden, den 12. Oktober 1993
 - Der Ministerpräsident <br/> Prof. Dr. Kurt Biedenkopf
 - Der Staatsminister <br/> für Wirtschaft und Arbeit <br/> Dr. Kajo Schommer
-  - **1** § 1 geändert durch [Verordnung vom 7. November 2008](../../state-guidelines/germany/sn-12575-vwv-lehrer-und-assistentenaustausch.md) (SächsGVBl. S. 627) und durch [Artikel 8 der Verordnung vom 2. März 2012](https://www.revosax.sachsen.de/Text.link?stid=15154&jabs=a8) (SächsGVBl. S. 163, 165)
-  - **2** § 2 geändert durch [Artikel 8 der Verordnung vom 2. März 2012](https://www.revosax.sachsen.de/Text.link?stid=15154&jabs=a8) (SächsGVBl. S. 163, 165) und durch [Artikel 28 der Verordnung vom 25. November 2026](https://www.revosax.sachsen.de/vorschrift/21769#a28) (SächsGVBl. S. 420)
+  - **1** § 1 geändert durch [Verordnung vom 7. November 2008](../../state-guidelines/germany/sn-12575-vwv-lehrer-und-assistentenaustausch.md) (SächsGVBl. S. 627) und durch [Artikel 8 der Verordnung vom 2. März 2012](../../state-guidelines/germany/sn-15154-aend-vo-festsetzungen-nsg.md) (SächsGVBl. S. 163, 165)
+  - **2** § 2 geändert durch [Artikel 8 der Verordnung vom 2. März 2012](../../state-guidelines/germany/sn-15154-aend-vo-festsetzungen-nsg.md) (SächsGVBl. S. 163, 165) und durch [Artikel 28 der Verordnung vom 25. November 2026](https://www.revosax.sachsen.de/vorschrift/21769#a28) (SächsGVBl. S. 420)

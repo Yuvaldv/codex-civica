@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## I. Errichtung, Ziele und Aufgaben
 
-- **1.** Im Freistaat Sachsen wird ein Gemeinsames Landesgremium nach Maßgabe von § 90a Abs. 1 des [Fünften Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/352/redirect) (  [SGB V](https://www.revosax.sachsen.de/federal_laws/352/redirect)) – Gesetzliche Krankenversicherung – (Artikel 1 des Gesetzes vom 20. Dezember 1988, BGBl. I S. 2477, 2482), das zuletzt durch Artikel 1 des Gesetzes vom 20. Dezember 2012 (BGBl. I S. 2789) geändert worden ist, in der jeweils geltenden Fassung, eingerichtet. Es trägt die Bezeichnung „Gemeinsames Landesgremium im Freistaat Sachsen“.
+- **1.** Im Freistaat Sachsen wird ein Gemeinsames Landesgremium nach Maßgabe von § 90a Abs. 1 des [Fünften Buches Sozialgesetzbuch](../../laws/germany/sgb_5.md) (  [SGB V](../../laws/germany/sgb_5.md)) – Gesetzliche Krankenversicherung – (Artikel 1 des Gesetzes vom 20. Dezember 1988, BGBl. I S. 2477, 2482), das zuletzt durch Artikel 1 des Gesetzes vom 20. Dezember 2012 (BGBl. I S. 2789) geändert worden ist, in der jeweils geltenden Fassung, eingerichtet. Es trägt die Bezeichnung „Gemeinsames Landesgremium im Freistaat Sachsen“.
 
 - **2.** Das Ziel der Tätigkeit des Gemeinsamen Landesgremiums ist die Optimierung der medizinischen Versorgung an der Schnittstelle zwischen ambulanter und stationärer Versorgung. Das Gemeinsame Landesgremium kann hierzu Empfehlungen abgeben. Diese richten sich insbesondere an die Landesausschüsse, den Krankenhausplanungsausschuss sowie die Staatsregierung.
 
@@ -40,7 +40,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **3.** Die im Freistaat Sachsen vertretenen für die Wahrnehmung der Interessen der Patienten und der Selbsthilfe chronisch kranker und behinderter Menschen maßgeblichen Organisationen entsenden zwei sachkundige Patientenvertreter. Nummer 2 Satz 3 bis 8 gilt entsprechend. Den Patientenvertretern steht ein Antragsrecht zu, wenn und soweit die Geschäftsordnung dies vorsieht.
 
-- **4.** Die Patientenvertreter erhalten Entschädigungsleistungen nach Maßgabe des § 140f Abs. 5 [SGB V](https://www.revosax.sachsen.de/federal_laws/352/redirect), wobei die Erstattung von Reisekosten nach den Vorschriften des Sächsischen Gesetzes über die Reisekostenvergütung der Beamten und Richter (Sächsisches Reisekostengesetz –  [SächsRKG](https://www.revosax.sachsen.de/Text.link?stid=12646)) vom 12. Dezember 2008 (SächsGVBl. S. 866), in der jeweils geltenden Fassung, erfolgt. Im Übrigen werden keine Entschädigungsleistungen erbracht.
+- **4.** Die Patientenvertreter erhalten Entschädigungsleistungen nach Maßgabe des § 140f Abs. 5 [SGB V](../../laws/germany/sgb_5.md), wobei die Erstattung von Reisekosten nach den Vorschriften des Sächsischen Gesetzes über die Reisekostenvergütung der Beamten und Richter (Sächsisches Reisekostengesetz –  [SächsRKG](https://www.revosax.sachsen.de/Text.link?stid=12646)) vom 12. Dezember 2008 (SächsGVBl. S. 866), in der jeweils geltenden Fassung, erfolgt. Im Übrigen werden keine Entschädigungsleistungen erbracht.
 
 - **5.** Den Vorsitz führt ein Mitglied aus den Reihen des Freistaates Sachsen, vertreten durch das Staatsministerium für Soziales und Verbraucherschutz.
 
@@ -48,7 +48,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **1.** Die Geschäftsstelle des Gemeinsamen Landesgremiums befindet sich beim Staatsministerium für Soziales und Verbraucherschutz. Die Kosten der Geschäftsstelle trägt der Freistaat Sachsen.
 
-- **2.** Aufgabe der Geschäftsstelle ist die organisatorische Vor- und Nachbereitung der Sitzungen des Gemeinsamen Landesgremiums sowie die Protokollführung. Sie organisiert den Schriftverkehr des Gemeinsamen Landesgremiums nach außen. Die Geschäftsstelle ist berechtigt, an den Sitzungen des Gemeinsamen Landesgremiums teilzunehmen. Sie entscheidet über die Anträge auf Entschädigungsleistungen für die Patientenvertreter gemäß § 140f [SGB V](https://www.revosax.sachsen.de/federal_laws/352/redirect).
+- **2.** Aufgabe der Geschäftsstelle ist die organisatorische Vor- und Nachbereitung der Sitzungen des Gemeinsamen Landesgremiums sowie die Protokollführung. Sie organisiert den Schriftverkehr des Gemeinsamen Landesgremiums nach außen. Die Geschäftsstelle ist berechtigt, an den Sitzungen des Gemeinsamen Landesgremiums teilzunehmen. Sie entscheidet über die Anträge auf Entschädigungsleistungen für die Patientenvertreter gemäß § 140f [SGB V](../../laws/germany/sgb_5.md).
 
 - **3.** Das Gemeinsame Landesgremium gibt sich eine Geschäftsordnung.
 

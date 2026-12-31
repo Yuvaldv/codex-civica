@@ -108,11 +108,11 @@ generated_by: "pipeline/germany/saxony.py"
 - <sup>1</sup>Diese Verordnung tritt mit Wirkung vom 1. Januar 2017 in Kraft. <sup>2</sup>Gleichzeitig tritt die [Sächsische Ganztagsangebotsverordnung](https://www.revosax.sachsen.de/vorschrift/16070) vom 19. Mai 2015 (SächsGVBl. S. 376) außer Kraft.
 - Dresden, den 17. Januar 2017
 - Die Staatsministerin für Kultus<br/> Brunhild Kurth
-  - **1** § 1 geändert durch [Verordnung vom 9. Januar 2019](https://www.revosax.sachsen.de/vorschrift/17987) (SächsGVBl. S. 66)
-  - **2** § 2 geändert durch [Verordnung vom 9. Januar 2019](https://www.revosax.sachsen.de/vorschrift/17987) (SächsGVBl. S. 66)
-  - **3** § 4 neu gefasst durch [Verordnung vom 9. Januar 2019](https://www.revosax.sachsen.de/vorschrift/17987) (SächsGVBl. S. 66) und geändert durch [Verordnung vom 19. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20053) (SächsGVBl. S. 429)
-  - **4** § 5 geändert durch [Verordnung vom 9. Januar 2019](https://www.revosax.sachsen.de/vorschrift/17987) (SächsGVBl. S. 66), durch [Verordnung vom 21. Dezember 2021](https://www.revosax.sachsen.de/vorschrift/19474) (SächsGVBl. 2022 S. 12) und durch [Verordnung vom 19. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20053) (SächsGVBl. S. 429)
-  - **5** § 6 geändert durch [Verordnung vom 9. Januar 2019](https://www.revosax.sachsen.de/vorschrift/17987) (SächsGVBl. S. 66) und durch [Verordnung vom 21. Dezember 2021](https://www.revosax.sachsen.de/vorschrift/19474) (SächsGVBl. 2022 S. 12)
-  - **6** § 8 geändert durch [Verordnung vom 21. Dezember 2021](https://www.revosax.sachsen.de/vorschrift/19474) (SächsGVBl. 2022 S. 12)
-  - **7** § 9 eingefügt durch [Verordnung vom 21. Dezember 2021](https://www.revosax.sachsen.de/vorschrift/19474) (SächsGVBl. 2022 S. 12) und geändert durch [Verordnung vom 19. Juni 2023](https://www.revosax.sachsen.de/vorschrift/20053) (SächsGVBl. S. 429)
-  - **8** bisherige §§ 9 und 10 werden §§ 10 und 11 durch [Verordnung vom 21. Dezember 2021](https://www.revosax.sachsen.de/vorschrift/19474) (SächsGVBl. 2022 S. 12)
+  - **1** § 1 geändert durch [Verordnung vom 9. Januar 2019](./sn-17987-aend-saechsgtavo.md) (SächsGVBl. S. 66)
+  - **2** § 2 geändert durch [Verordnung vom 9. Januar 2019](./sn-17987-aend-saechsgtavo.md) (SächsGVBl. S. 66)
+  - **3** § 4 neu gefasst durch [Verordnung vom 9. Januar 2019](./sn-17987-aend-saechsgtavo.md) (SächsGVBl. S. 66) und geändert durch [Verordnung vom 19. Juni 2023](./sn-20053-aend-saechsgtavo.md) (SächsGVBl. S. 429)
+  - **4** § 5 geändert durch [Verordnung vom 9. Januar 2019](./sn-17987-aend-saechsgtavo.md) (SächsGVBl. S. 66), durch [Verordnung vom 21. Dezember 2021](./sn-19474-aend-saechsgtavo.md) (SächsGVBl. 2022 S. 12) und durch [Verordnung vom 19. Juni 2023](./sn-20053-aend-saechsgtavo.md) (SächsGVBl. S. 429)
+  - **5** § 6 geändert durch [Verordnung vom 9. Januar 2019](./sn-17987-aend-saechsgtavo.md) (SächsGVBl. S. 66) und durch [Verordnung vom 21. Dezember 2021](./sn-19474-aend-saechsgtavo.md) (SächsGVBl. 2022 S. 12)
+  - **6** § 8 geändert durch [Verordnung vom 21. Dezember 2021](./sn-19474-aend-saechsgtavo.md) (SächsGVBl. 2022 S. 12)
+  - **7** § 9 eingefügt durch [Verordnung vom 21. Dezember 2021](./sn-19474-aend-saechsgtavo.md) (SächsGVBl. 2022 S. 12) und geändert durch [Verordnung vom 19. Juni 2023](./sn-20053-aend-saechsgtavo.md) (SächsGVBl. S. 429)
+  - **8** bisherige §§ 9 und 10 werden §§ 10 und 11 durch [Verordnung vom 21. Dezember 2021](./sn-19474-aend-saechsgtavo.md) (SächsGVBl. 2022 S. 12)

@@ -173,7 +173,7 @@ generated_by: "pipeline/germany/saxony.py"
     - **dd)** Ausgaben für die Presse- und Öffentlichkeitsarbeit,
     - **ee)** bei Aus- und Fortbildungsmaßnahmen Honorare und Reisekosten für Referenten sowie Fahrkosten für die Teilnehmer entsprechend dem [Sächsischen Reisekostengesetz](../../state-laws/germany/sn-10536-saechsisches-reisekostengesetz.md) vom 12. Dezember 2008 (SächsGVBl. S. 866, 876), das zuletzt durch Artikel 13 des Gesetzes vom 18. Dezember 2013 (SächsGVBl. S. 970) geändert worden ist, in der jeweils geltenden Fassung.
   - **b)** Zuwendungsfähig sind bei der Beschaffung und Einrichtung von Verkehrsschulen nach Ziffer I Nummer 2 insbesondere
-    - **aa)** Ausgaben für die Anschaffung von Verkehrsschulen entsprechend den Anlagen 6 bis 8, einschließlich der Aufwendungen für Fahrräder sowie Verkehrszeichen und -ständer, sofern diese Gegenstände nicht von Dritten zur Verfügung gestellt werden. Die Fahrräder müssen den Bau- und Betriebsvorschriften der [Straßenverkehrs-Zulassungs-Ordnung](https://www.revosax.sachsen.de/federal_laws/880/redirect) vom 26. April 2012 (BGBl. I S. 679), die zuletzt durch Artikel 22 des Gesetzes vom 2. März 2023 (BGBl. 2023 I Nr. 56) geändert worden ist, in der jeweils geltenden Fassung, entsprechen,
+    - **aa)** Ausgaben für die Anschaffung von Verkehrsschulen entsprechend den Anlagen 6 bis 8, einschließlich der Aufwendungen für Fahrräder sowie Verkehrszeichen und -ständer, sofern diese Gegenstände nicht von Dritten zur Verfügung gestellt werden. Die Fahrräder müssen den Bau- und Betriebsvorschriften der [Straßenverkehrs-Zulassungs-Ordnung](../../regulations/germany/stvzo_2012.md) vom 26. April 2012 (BGBl. I S. 679), die zuletzt durch Artikel 22 des Gesetzes vom 2. März 2023 (BGBl. 2023 I Nr. 56) geändert worden ist, in der jeweils geltenden Fassung, entsprechen,
     - **bb)** bei der Einrichtung stationärer Jugendverkehrsschulen eine Einzäunung mit verschließbaren Ein- und Ausfahrten, der Bau von Toilettenräumen sowie Unterrichts- und Geräteräumen,
     - **cc)** Ausgaben für geeignete Übungs- und Unterrichtsgeräte,
     - **dd)** Ausgaben für notwendige Ersatzbeschaffungen, wenn die Maßnahmen der Wartung, Unterhaltung und Instandsetzung unwirtschaftlich sind.
@@ -325,7 +325,7 @@ generated_by: "pipeline/germany/saxony.py"
 - Verkehrsteilnehmer-Informationsveranstaltungen
   - **–** Die Verkehrsteilnehmer-Informationsveranstaltungen werden sowohl örtlich als auch terminlich möglichst flächendeckend in Sachsen abgehalten.
   - **–** Verantwortlich für die Durchführung der Veranstaltung sind die Moderatoren der örtlichen Verkehrswachten.
-  - **–** Es stehen 24 Themenbereiche aus der [Straßenverkehrs-Ordnung](https://www.revosax.sachsen.de/federal_laws/379/redirect) und der [Straßenverkehrs-Zulassungs-Ordnung](https://www.revosax.sachsen.de/federal_laws/880/redirect) zum richtigen Verhalten und zur Teilnahme am Straßenverkehr zur Verfügung.
+  - **–** Es stehen 24 Themenbereiche aus der [Straßenverkehrs-Ordnung](../../regulations/germany/stvo_2013.md) und der [Straßenverkehrs-Zulassungs-Ordnung](../../regulations/germany/stvzo_2012.md) zum richtigen Verhalten und zur Teilnahme am Straßenverkehr zur Verfügung.
 
 ## Anlage 4 (zu Großbuchstabe B Ziffer I Nummer 4)
 

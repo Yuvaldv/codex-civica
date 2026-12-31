@@ -25,7 +25,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 1  Nahverkehrspläne
 
 - **(1)** <sup>1</sup>Die Zusammenschlüsse nach [§ 4 Abs. 1 ÖPNVG](https://www.revosax.sachsen.de/Text.link?stid=3908&jabs=p4) haben für den jeweiligen Nahverkehrsraum einen auf die benachbarten Nahverkehrsräume abgestimmten, verbindlichen Nahverkehrsplan zu erstellen, zu beschließen und fortzuschreiben. <sup>2</sup>Entscheidungen des Aufgabenträgers nach [§ 3 Abs. 2 ÖPNVG](https://www.revosax.sachsen.de/Text.link?stid=3908&jabs=p3) sind dabei zu beachten.
-- **(2)** Bei der Erstellung und Fortschreibung von Nahverkehrsplänen sind die Anforderungen des § 8 Abs. 3 Satz 2 des [Personenbeförderungsgesetzes](https://www.revosax.sachsen.de/federal_laws/305/redirect) ( [PBefG](https://www.revosax.sachsen.de/federal_laws/305/redirect)) in der Fassung der Bekanntmachung vom 8. August 1990 (BGBl. I S. 1690), zuletzt geändert durch Artikel 6 Abs. 116 des Gesetzes vom 27. Dezember 1993 (BGBl. I S. 2378), und die Ziele gemäß [§ 2 ÖPNVG](https://www.revosax.sachsen.de/Text.link?stid=3908&jabs=p2) zu beachten und eine kostengünstige und effiziente Durchführung des öffentlichen Personennahverkehrs zu ermöglichen.
+- **(2)** Bei der Erstellung und Fortschreibung von Nahverkehrsplänen sind die Anforderungen des § 8 Abs. 3 Satz 2 des [Personenbeförderungsgesetzes](../../laws/germany/pbefg.md) ( [PBefG](../../laws/germany/pbefg.md)) in der Fassung der Bekanntmachung vom 8. August 1990 (BGBl. I S. 1690), zuletzt geändert durch Artikel 6 Abs. 116 des Gesetzes vom 27. Dezember 1993 (BGBl. I S. 2378), und die Ziele gemäß [§ 2 ÖPNVG](https://www.revosax.sachsen.de/Text.link?stid=3908&jabs=p2) zu beachten und eine kostengünstige und effiziente Durchführung des öffentlichen Personennahverkehrs zu ermöglichen.
 
 ### § 2  Räumliche Abgrenzung der Nahverkehrspläne
 
@@ -87,5 +87,5 @@ generated_by: "pipeline/germany/saxony.py"
 - Dresden, den 15. Oktober 1997
 - Der Staatsminister <br/> für Wirtschaft und Arbeit <br/> Dr. Kajo Schommer
   - **1** Überschrift ersetzt durch [Artikel 36 der Verordnung vom 25. November 2026](https://www.revosax.sachsen.de/vorschrift/21769#a36) (SächsGVBl. S. 420)
-  - **2** § 2 neu gefasst durch [Artikel 5 der Verordnung vom 2. März 2012](https://www.revosax.sachsen.de/Text.link?stid=15154&jabs=a5) (SächsGVBl. S. 163, 165)
-  - **3** § 4 geändert durch [Artikel 5 der Verordnung vom 2. März 2012](https://www.revosax.sachsen.de/Text.link?stid=15154&jabs=a5) (SächsGVBl. S. 163, 165)
+  - **2** § 2 neu gefasst durch [Artikel 5 der Verordnung vom 2. März 2012](../../state-guidelines/germany/sn-15154-aend-vo-festsetzungen-nsg.md) (SächsGVBl. S. 163, 165)
+  - **3** § 4 geändert durch [Artikel 5 der Verordnung vom 2. März 2012](../../state-guidelines/germany/sn-15154-aend-vo-festsetzungen-nsg.md) (SächsGVBl. S. 163, 165)

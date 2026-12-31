@@ -26,7 +26,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 1  Innerstaatliche Institution
 
-- **(1)** <sup>1</sup>Als verantwortliche innerstaatliche Institution gemäß Art. 9 des Übereinkommens vom 9. September 1996 und Art. 3.01 bis 3.03 Teil A, Kapitel III der Anlage 2 zu dem Übereinkommen vom 9. September 1996 über die Sammlung, Abgabe und Annahme von Abfällen in der Rhein- und Binnenschifffahrt und dem hierzu ergangenen Ausführungsgesetz vom 13. Dezember 2003 (BGBl. I S. 2642) wird der Bilgenentwässerungsverband bestimmt, ein Wasserverband nach dem Gesetz über Wasser- und Bodenverbände ([Wasserverbandsgesetz ](https://www.revosax.sachsen.de/federal_laws/443/redirect)– [WVG](https://www.revosax.sachsen.de/federal_laws/443/redirect)) mit Sitz in Duisburg. <sup>2</sup>Das Schifffahrtsgewerbe ist in der innerstaatlichen Institution vertreten.
+- **(1)** <sup>1</sup>Als verantwortliche innerstaatliche Institution gemäß Art. 9 des Übereinkommens vom 9. September 1996 und Art. 3.01 bis 3.03 Teil A, Kapitel III der Anlage 2 zu dem Übereinkommen vom 9. September 1996 über die Sammlung, Abgabe und Annahme von Abfällen in der Rhein- und Binnenschifffahrt und dem hierzu ergangenen Ausführungsgesetz vom 13. Dezember 2003 (BGBl. I S. 2642) wird der Bilgenentwässerungsverband bestimmt, ein Wasserverband nach dem Gesetz über Wasser- und Bodenverbände ([Wasserverbandsgesetz ](../../laws/germany/wvg.md)– [WVG](../../laws/germany/wvg.md)) mit Sitz in Duisburg. <sup>2</sup>Das Schifffahrtsgewerbe ist in der innerstaatlichen Institution vertreten.
 - **(2)** Die innerstaatliche Institution hat folgende Aufgaben wahrzunehmen:
   - **–** Organisation des Systems zur Finanzierung der Annahme und Entsorgung öl- und fetthaltiger Schiffsbetriebsabfälle in der Bundesrepublik Deutschland
   - **–** Erhebung der Entsorgungsentgelte
@@ -40,7 +40,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 2  Rechtsaufsicht
 
-- **(1)** Die Vertragspartner übertragen die Aufsicht über den Bilgenentwässerungsverband gemäß § 73 des Gesetzes über Wasser- und Bodenverbände ([Wasserverbandsgesetz ](https://www.revosax.sachsen.de/federal_laws/443/redirect)–  [WVG](https://www.revosax.sachsen.de/federal_laws/443/redirect)) dem Land Nordrhein-Westfalen.
+- **(1)** Die Vertragspartner übertragen die Aufsicht über den Bilgenentwässerungsverband gemäß § 73 des Gesetzes über Wasser- und Bodenverbände ([Wasserverbandsgesetz ](../../laws/germany/wvg.md)–  [WVG](../../laws/germany/wvg.md)) dem Land Nordrhein-Westfalen.
 - **(2)** Das Land Nordrhein-Westfalen bestimmt als zuständige Aufsichtsbehörde das Fachministerium des Landes Nordrhein-Westfalen, das für das Recht der Wasser- und Bodenverbände zuständig ist.
 - **(3)** Die Aufsichtsbehörde legt den Vertragspartnern vor Beginn des jeweiligen Wirtschaftsjahres den Wirtschaftsplan und den Jahresabschluss des Vorjahres des Bilgenentwässerungsverbandes vor.
 

@@ -124,7 +124,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **b)** Modulinhalte
   - **–** Reflexion der eigenen Person und alltagstheoretischer Einstellungen bezogen auf das Handlungsfeld
   - **–** Inhaltliches und auf frühe Altersphasen bezogenes Verständnis grundlegender Begriffe wie Betreuung, Erziehung und Bildung
-  - **–** Zentrale rechtliche Zusammenhänge unter Beachtung der Normenpyramide und der Vereinbarkeit mit höherem Recht; insbesondere Bedeutung der UN-Menschenrechtscharta und Kinderrechtskonvention, von [Grundgesetz](https://www.revosax.sachsen.de/federal_laws/215/redirect) und [SGB VIII](https://www.revosax.sachsen.de/federal_laws/355/redirect) sowie der einschlägigen sächsischen Rechtsvorschriften, vor allem [Landesjugendhilfegesetz (LJHG)](../../state-laws/germany/sn-1897-ljhg.md), [Gesetz über Kindertageseinrichtungen (SächsKitaG)](../../state-laws/germany/sn-1079-gesetz-ueber-kindertagesbetreuung.md) und die zugehörigen Verordnungen
+  - **–** Zentrale rechtliche Zusammenhänge unter Beachtung der Normenpyramide und der Vereinbarkeit mit höherem Recht; insbesondere Bedeutung der UN-Menschenrechtscharta und Kinderrechtskonvention, von [Grundgesetz](../../laws/germany/gg.md) und [SGB VIII](../../laws/germany/sgb_8.md) sowie der einschlägigen sächsischen Rechtsvorschriften, vor allem [Landesjugendhilfegesetz (LJHG)](../../state-laws/germany/sn-1897-ljhg.md), [Gesetz über Kindertageseinrichtungen (SächsKitaG)](../../state-laws/germany/sn-1079-gesetz-ueber-kindertagesbetreuung.md) und die zugehörigen Verordnungen
   - **–** Pädagogische Ansätze
   - **–** Grundlagen zum Bildungsverständnis und zum neuen Bild vom Kind gemäß Sächsischem Bildungsplan
 
@@ -245,7 +245,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **a)** Kompetenzen und Qualifikationsziele<br/> Die Teilnehmerinnen und Teilnehmer sind befähigt, eine Einrichtung unter dem Aspekt des Personalmanagements und der Finanzsicherung professionell zu leiten, kennen die entsprechenden Rechtsgrundlagen der Kinder- und Jugendhilfe sowie den aktuellen Stand des Diskurses, insbesondere im Bereich der Kindertagesbetreuung. Sie sind in der Lage, ein Team zu entwickeln und zu führen, sie können Prozesse der Führung und Organisationsentwicklung in der Perspektive ethischer Kriterien identifizieren und gestalten. Die Teilnehmerinnen und Teilnehmer haben grundlegende Kenntnisse zu vertrags- und arbeitsrechtlichen Aspekten erworben.
 
 - **b)** Modulinhalte
-  - **–** Rechtsgrundlagen (Betriebserlaubnis, Personal – [SGB VIII](https://www.revosax.sachsen.de/federal_laws/355/redirect), LJHG; Finanzierung – SächsKitaG und zugehörige Verordnungen)
+  - **–** Rechtsgrundlagen (Betriebserlaubnis, Personal – [SGB VIII](../../laws/germany/sgb_8.md), LJHG; Finanzierung – SächsKitaG und zugehörige Verordnungen)
   - **–** Grundlagen und Aufgaben professioneller Einrichtungsleitung
   - **–** Steuerung komplexer sozialer Systeme
   - **–** Personalwirtschaft und -management: Personalauswahl; Personalentwicklung, Personalführung

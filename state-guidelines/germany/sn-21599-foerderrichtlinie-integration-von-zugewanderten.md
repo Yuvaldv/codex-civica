@@ -46,7 +46,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **2.** Die Projektmaßnahmen sind von der Vereinsarbeit und -tätigkeit des Zuwendungsempfängers in der Projektkonzeption ausdrücklich abzugrenzen.
 
-- **3.** Sofern es sich um einen gemeinnützigen Zuwendungsempfänger handelt, ist der Nachweis der Gemeinnützigkeit nach §§ 51 ff. der [Abgabenordnung](https://www.revosax.sachsen.de/federal_laws/53/redirect) in Form eines aktuellen Freistellungsbescheides des Finanzamtes zur Körperschaftssteuer zu erbringen.
+- **3.** Sofern es sich um einen gemeinnützigen Zuwendungsempfänger handelt, ist der Nachweis der Gemeinnützigkeit nach §§ 51 ff. der [Abgabenordnung](../../laws/germany/ao_1977.md) in Form eines aktuellen Freistellungsbescheides des Finanzamtes zur Körperschaftssteuer zu erbringen.
 
 - **4.** Der Zuwendungsempfänger darf nach seiner Satzung oder seinem tatsächlichen Verhalten keine Bestrebungen im Sinne des § 3 Absatz 1 Satz 1 des [Sächsischen Verfassungsschutzgesetzes](https://www.revosax.sachsen.de/vorschrift/20971#p3) vom 22. Juli 2024 (SächsGVBl. S. 706) in der jeweils geltenden Fassung, unterhalten oder fördern.
 

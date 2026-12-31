@@ -552,4 +552,4 @@ generated_by: "pipeline/germany/saxony.py"
 - [Anlage 10<br/> Besondere aufgabenbereichsspezifische Hinweise zur mündlichen Prüfung](https://www.revosax.sachsen.de/attachments/28586)
 
 - [Anlage 11<br/> Aufgabenbereichsübergreifende Ausführungsbestimmungen](https://www.revosax.sachsen.de/attachments/28587)
-  - **1** § 29 geändert durch [Verordnung vom 13. Dezember 2018](https://www.revosax.sachsen.de/vorschrift/17972) (SächsGVBl. S. 825)
+  - **1** § 29 geändert durch [Verordnung vom 13. Dezember 2018](./sn-17972-aend-saechsapo-baustm-lg2-2.md) (SächsGVBl. S. 825)

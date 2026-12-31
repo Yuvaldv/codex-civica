@@ -63,7 +63,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 6 Ordnungswidrigkeiten
 
 - **(1)** <sup>1</sup>Mit Geldbuße bis zu einhunderttausend Euro kann belegt werden, wer ohne die erforderliche Genehmigung Wohnraum gemäß § 1 Absatz 2 für andere als Wohnzwecke verwendet oder überlässt. <sup>2</sup>Mit Geldbuße bis zu fünfzigtausend Euro kann belegt werden, wer entgegen § 4 Auskünfte nicht, nicht richtig oder nicht vollständig erteilt oder Unterlagen nicht oder nicht vollständig vorlegt.
-- **(2)** Die zuständige Gemeinde ist Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des [Gesetzes über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect).
+- **(2)** Die zuständige Gemeinde ist Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des [Gesetzes über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md).
 
 ### § 7 Evaluation
 

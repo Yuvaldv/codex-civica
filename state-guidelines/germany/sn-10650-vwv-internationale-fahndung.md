@@ -143,7 +143,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Nr. 19
 
-- Das Ersuchen um Fahndung im SIS zur verdeckten Kontrolle zum Zwecke der Strafverfolgung oder der Strafvollstreckung ist unter Verwendung des Vordrucks KP 21/24 an die für die Dateneingabe zuständige Stelle zu übersenden. Die Entscheidung für die Einleitung einer Fahndung zur verdeckten Kontrolle obliegt der zuständigen Justizbehörde und fällt nicht in die Anordnungskompetenz von § 163e [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect).
+- Das Ersuchen um Fahndung im SIS zur verdeckten Kontrolle zum Zwecke der Strafverfolgung oder der Strafvollstreckung ist unter Verwendung des Vordrucks KP 21/24 an die für die Dateneingabe zuständige Stelle zu übersenden. Die Entscheidung für die Einleitung einer Fahndung zur verdeckten Kontrolle obliegt der zuständigen Justizbehörde und fällt nicht in die Anordnungskompetenz von § 163e [StPO](../../laws/germany/stpo.md).
 
 - Nr. 20
 

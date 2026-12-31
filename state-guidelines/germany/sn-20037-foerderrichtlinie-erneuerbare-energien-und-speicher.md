@@ -32,7 +32,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **1.2.3** [Verwaltungsvorschriften des Sächsischen Staatsministeriums der Finanzen zur Sächsischen Haushaltsordnung](https://www.revosax.sachsen.de/vorschrift/1548) vom 27. Juni 2005 (SächsABl. SDr. S. S 226), die zuletzt durch die Verwaltungsvorschrift vom 23. November 2022 (SächsABl. S. 1423) geändert worden sind, zuletzt enthalten in der Verwaltungsvorschrift vom 6. Dezember 2021 (SächsABl. SDr. S. S 178), insbesondere die [Verwaltungsvorschriften zu §§ 23, 44 und 44a der Sächsischen Haushaltsordnung](https://www.revosax.sachsen.de/vorschrift/1548),
 
-- **1.2.4** [Gesetz zur Regelung des Verwaltungsverfahrens- und des Verwaltungszustellungsrechts für den Freistaat Sachsen](../../state-laws/germany/sn-11377-saechsvwvfzg.md) vom 19. Mai 2010 (SächsGVBl. S. 142), das durch Artikel 3 des Gesetzes vom 12. Juli 2013 (SächsGVBl. S. 503) geändert worden ist, in Verbindung mit dem [Verwaltungsverfahrensgesetz](https://www.revosax.sachsen.de/federal_laws/429/redirect) in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das zuletzt durch Artikel 24 Absatz 3 des Gesetzes vom 25. Juni 2021 (BGBl. I S. 2154) geändert worden ist.
+- **1.2.4** [Gesetz zur Regelung des Verwaltungsverfahrens- und des Verwaltungszustellungsrechts für den Freistaat Sachsen](../../state-laws/germany/sn-11377-saechsvwvfzg.md) vom 19. Mai 2010 (SächsGVBl. S. 142), das durch Artikel 3 des Gesetzes vom 12. Juli 2013 (SächsGVBl. S. 503) geändert worden ist, in Verbindung mit dem [Verwaltungsverfahrensgesetz](../../laws/germany/vwvfg.md) in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das zuletzt durch Artikel 24 Absatz 3 des Gesetzes vom 25. Juni 2021 (BGBl. I S. 2154) geändert worden ist.
 
 - **1.3** Soweit es sich bei den Zuwendungen um staatliche Beihilfen im Sinne des Artikels 107 Absatz 1 des Vertrages über die Arbeitsweise der Europäischen Union (AEUV) handelt, werden diese unter Einhaltung und nach Maßgabe folgender Verordnungen sowie deren Nachfolgeregelungen in der jeweils geltenden Fassung gewährt:
 
@@ -70,9 +70,9 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **1.5.2** Eigenbauanlagen, Anlagen von Prototypen, gebrauchte Anlagen und Anlagen mit wesentlich gebraucht erworbenen Anlagenteilen.
 
-- **1.5.3** Investitionen in die Errichtung oder Erweiterung baulicher Anlagen in Hochwasserentstehungsgebieten, soweit diese nach § 78d Absatz 4 des [Wasserhaushaltsgesetzes](https://www.revosax.sachsen.de/federal_laws/438/redirect) vom 31. Juli 2009 (BGBl. I S. 2585), zuletzt geändert durch Artikel 1 des Gesetzes vom 4. Januar 2023 (BGBl. 2023 I Nr. 5), beziehungsweise § 76 Absatz 3 des [Sächsischen Wassergesetzes](https://www.revosax.sachsen.de/vorschrift/12868#p76) vom 12. Juli 2013 (SächsGVBl. S. 503), das zuletzt durch Artikel 12 des Gesetzes vom 20. Dezember 2022 (SächsGVBl. S. 705) geändert worden ist, in den jeweils geltenden Fassungen, genehmigungspflichtig sind und durch die zuständige Wasserbehörde nicht genehmigt wurden oder diese bei durch andere Behörden genehmigten Vorhaben der Förderung nicht zustimmt sowie
+- **1.5.3** Investitionen in die Errichtung oder Erweiterung baulicher Anlagen in Hochwasserentstehungsgebieten, soweit diese nach § 78d Absatz 4 des [Wasserhaushaltsgesetzes](../../laws/germany/whg_2009.md) vom 31. Juli 2009 (BGBl. I S. 2585), zuletzt geändert durch Artikel 1 des Gesetzes vom 4. Januar 2023 (BGBl. 2023 I Nr. 5), beziehungsweise § 76 Absatz 3 des [Sächsischen Wassergesetzes](https://www.revosax.sachsen.de/vorschrift/12868#p76) vom 12. Juli 2013 (SächsGVBl. S. 503), das zuletzt durch Artikel 12 des Gesetzes vom 20. Dezember 2022 (SächsGVBl. S. 705) geändert worden ist, in den jeweils geltenden Fassungen, genehmigungspflichtig sind und durch die zuständige Wasserbehörde nicht genehmigt wurden oder diese bei durch andere Behörden genehmigten Vorhaben der Förderung nicht zustimmt sowie
 
-- **1.5.4** Investitionen in die Errichtung oder Erweiterung baulicher Anlagen, die innerhalb von festgesetzten oder vorläufig gesicherten Überschwemmungsgebieten nach § 76 des [Wasserhaushaltsgesetzes](https://www.revosax.sachsen.de/federal_laws/438/redirect) liegen. Im besonderen Ausnahmefall kann eine Förderung im Einzelfall erfolgen, wenn das Vorhaben von der zuständigen unteren Wasserbehörde (zum Beispiel nach § 74 Absatz 2 des [Sächsischen Wassergesetzes](https://www.revosax.sachsen.de/vorschrift/12868#p74)) genehmigt wurde oder diese bei durch andere Behörden genehmigten Vorhaben der Förderung zustimmt.
+- **1.5.4** Investitionen in die Errichtung oder Erweiterung baulicher Anlagen, die innerhalb von festgesetzten oder vorläufig gesicherten Überschwemmungsgebieten nach § 76 des [Wasserhaushaltsgesetzes](../../laws/germany/whg_2009.md) liegen. Im besonderen Ausnahmefall kann eine Förderung im Einzelfall erfolgen, wenn das Vorhaben von der zuständigen unteren Wasserbehörde (zum Beispiel nach § 74 Absatz 2 des [Sächsischen Wassergesetzes](https://www.revosax.sachsen.de/vorschrift/12868#p74)) genehmigt wurde oder diese bei durch andere Behörden genehmigten Vorhaben der Förderung zustimmt.
 
 - **2.** Begünstigte
 
@@ -102,7 +102,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **3.2** Die Zuwendung für Pächter, Mieter (sowie diesen Gleichgestellte, zum Beispiel Nießbrauchberechtigte oder Personen mit Wohnrecht) oder Contractoren setzt voraus, dass diese eine schriftliche Erlaubnis des Eigentümers des jeweiligen Grundstücks, Grundstücksteils, Gebäudes oder Gebäudeteils beziehungsweise eine entsprechende vertragliche Regelung mit dem Eigentümer, die Maßnahme durchführen zu dürfen, nachweisen.
 
-- **3.3** Die Anlagen nach Nummer 1.1 und 1.2 erfüllen die technischen Anforderungen der §§ 9, 10, 10a und 10b des [Erneuerbare-Energien-Gesetzes](https://www.revosax.sachsen.de/federal_laws/872/redirect) vom 21. Juli 2014 (BGBl. I S. 1066), das zuletzt durch Artikel 6 des Gesetzes vom 4. Januar 2023 (BGBl. 2023 I Nr. 6) geändert worden ist, in der zum Zeitpunkt der Antragstellung jeweils gültigen Fassung.
+- **3.3** Die Anlagen nach Nummer 1.1 und 1.2 erfüllen die technischen Anforderungen der §§ 9, 10, 10a und 10b des [Erneuerbare-Energien-Gesetzes](../../laws/germany/eeg_2014.md) vom 21. Juli 2014 (BGBl. I S. 1066), das zuletzt durch Artikel 6 des Gesetzes vom 4. Januar 2023 (BGBl. 2023 I Nr. 6) geändert worden ist, in der zum Zeitpunkt der Antragstellung jeweils gültigen Fassung.
 
 - **3.4** Für Stromspeicher nach Nummer 1.2 gilt:
   - Die Photovoltaikanlage muss nach dem 1. Januar 2023 entweder errichtet oder auf mindestens 30 kWp und nicht mehr als 1 MWp erweitert worden sein.
@@ -141,7 +141,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **3.11.1** der Förderrichtlinie Energie und Klima/2023 des Staatsministeriums für Energie, Klimaschutz, Umwelt und Landwirtschaft
 
-- **3.11.2** dem [Erneuerbare-Energien-Gesetz](https://www.revosax.sachsen.de/federal_laws/872/redirect).
+- **3.11.2** dem [Erneuerbare-Energien-Gesetz](../../laws/germany/eeg_2014.md).
 
 - **3.12** Nach dieser Förderrichtlinie gewährte Zuwendungen können kumuliert werden mit anderen staatlichen Beihilfen, sofern diese Maßnahmen unterschiedliche bestimmbare beihilfefähige Kosten betreffen. Mit anderen staatlichen Beihilfen für dieselben, sich teilweise oder vollständig überschneidenden beihilfefähigen Kosten ist eine Kumulation zulässig, wenn durch diese Kumulierung die höchste nach der einschlägigen Freistellungsverordnung für diese Beihilfen geltenden Beihilfeintensitäten beziehungsweise der höchste nach der einschlägigen Freistellungsverordnung oder der jeweiligen De-minimis-Verordnung für diese Beihilfen geltende Beihilfebetrag nicht überschritten wird.
 
@@ -212,7 +212,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **6.4.1** Der einfache Verwendungsnachweis wird zugelassen. Im Rahmen des Hausbankverfahrens bestätigt die Hausbank der SAB den zweckgemäßen Einsatz des Darlehens.
 
 - **6.4.2** Der Verwendungsnachweis einschließlich aller erforderlichen Unterlagen ist sechs Monate nach Schlussauszahlung des Darlehens abhängig vom Antragsweg gegenüber der Hausbank oder der Bewilligungsstelle vorzulegen. Im Rahmen des Verwendungsnachweises sind vorzulegen:
-  - **–** für Anlagen nach Nummer 1.1 und 1.2 der Beleg des Verzichts auf eine [EEG](https://www.revosax.sachsen.de/federal_laws/872/redirect)-Förderung, beispielsweise durch schriftliche Verzichtserklärung gegenüber dem zuständigen Netzbetreiber,
+  - **–** für Anlagen nach Nummer 1.1 und 1.2 der Beleg des Verzichts auf eine [EEG](../../laws/germany/eeg_2014.md)-Förderung, beispielsweise durch schriftliche Verzichtserklärung gegenüber dem zuständigen Netzbetreiber,
   - **–** für Anlagen nach Nummer 1.3 zum Nachweis der sachgerechten Verwendung der Fördermittel, der Höhe der zuwendungsfähigen Ausgaben und hinsichtlich der Einhaltung der technischen Mindestanforderungen eine Bestätigung des ausführenden Fachunternehmers („Fachunternehmererklärung“); alternativ ist auch eine Bestätigung eines Experten der Energieeffizienz-Experten-Liste möglich.
 
 - **6.4.3** Der Tilgungszuschuss wird den Begünstigten nach positivem Abschluss der Prüfung des Verwendungsnachweises als laufzeitverkürzende Gutschrift auf die Darlehensrestvaluta gewährt.
@@ -249,7 +249,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **3.8** Handelt es sich bei der antragstellenden Person um eine Mieterin oder einen Mieter beziehungsweise um eine Eigentümerin oder einen Eigentümer von Gemeinschaftseigentum muss für die Installation der Anlage zum Zeitpunkt der Antragstellung die Zustimmung des Vermieters beziehungsweise der Wohnungseigentümergemeinschaft vorliegen.
 
-- **3.9** Es darf keine wirtschaftliche Tätigkeit im Zusammenhang mit der Stecker-PV-Anlage ausgeübt werden. Für die mit der Stecker-PV-Anlage erzeugte, in das öffentliche Netz eingespeiste Strommenge darf keine Vergütung nach dem [Erneuerbare-Energien-Gesetz](https://www.revosax.sachsen.de/federal_laws/872/redirect) in Anspruch genommen werden.
+- **3.9** Es darf keine wirtschaftliche Tätigkeit im Zusammenhang mit der Stecker-PV-Anlage ausgeübt werden. Für die mit der Stecker-PV-Anlage erzeugte, in das öffentliche Netz eingespeiste Strommenge darf keine Vergütung nach dem [Erneuerbare-Energien-Gesetz](../../laws/germany/eeg_2014.md) in Anspruch genommen werden.
 
 - **3.10** Eine Kumulierung der Zuwendungen nach dieser Förderrichtlinie mit Zuwendungen aus Förderprogrammen anderer öffentlicher Stellen ist ausgeschlossen.
 

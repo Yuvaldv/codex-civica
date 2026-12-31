@@ -289,8 +289,8 @@ generated_by: "pipeline/germany/saxony.py"
 - <sup>2</sup>Im Übrigen können die Ordnungswidrigkeiten mit einer Geldbuße bis zu 500 000 Euro geahndet werden.
 - **(3)** Ist eine Ordnungswidrigkeit nach Absatz 1 begangen worden, können die Gegenstände,
   - **1.** auf die sich die Ordnungswidrigkeit bezieht oder
-  - **2.** die durch sie hervorgebracht oder zu ihrer Begehung oder Vorbereitung gebraucht worden oder bestimmt gewesen sind, eingezogen werden. <sup>2</sup>§ 23 des [Gesetzes über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect) in der Fassung der Bekanntmachung vom 19. Februar 1987 (BGBl. I S. 602), das zuletzt durch Artikel 4 des Gesetzes vom 21. Oktober 2016 (BGBl. I S. 2372) geändert worden ist, in der jeweils geltenden Fassung, ist anzuwenden.
-- **(4)** Verwaltungsbehörde im Sinne des von § 36 Absatz 1 Nummer 1 des [Gesetzes über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect) ist die Behörde, die für den Vollzug der verletzten Vorschrift zuständig ist.<sup>30</sup>
+  - **2.** die durch sie hervorgebracht oder zu ihrer Begehung oder Vorbereitung gebraucht worden oder bestimmt gewesen sind, eingezogen werden. <sup>2</sup>§ 23 des [Gesetzes über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md) in der Fassung der Bekanntmachung vom 19. Februar 1987 (BGBl. I S. 602), das zuletzt durch Artikel 4 des Gesetzes vom 21. Oktober 2016 (BGBl. I S. 2372) geändert worden ist, in der jeweils geltenden Fassung, ist anzuwenden.
+- **(4)** Verwaltungsbehörde im Sinne des von § 36 Absatz 1 Nummer 1 des [Gesetzes über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md) ist die Behörde, die für den Vollzug der verletzten Vorschrift zuständig ist.<sup>30</sup>
 
 ### § 20a Einschränkung von Grundrechten
 
@@ -300,12 +300,12 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 21  Fortgeltung bestehender Genehmigungen
 
-- <sup>1</sup>Nach dem Gewerbegesetz der Deutschen Demokratischen Republik vom 6. März 1990 (GBl. I S. 138), geändert durch Gesetz vom 29. Juni 1990 (GBl. I S. 503), faktisch aufgehoben durch [Einigungsvertrag](https://www.revosax.sachsen.de/federal_laws/146/redirect) vom 31. August 1990 (BGBl. II S. 889), erteilte und noch geltende Gewerbeerlaubnisse oder Gewerbegenehmigungen zur Eröffnung von Wettbüros für Sportwetten oder zum Abschluss und zur Vermittlung von Wetten bleiben vom Inkrafttreten des [Glücksspielstaatsvertrages 2021](./sn-19073-gluecksspielstaatsvertrag-2021.md) unberührt. <sup>2</sup>§ 4 sowie die §§ 5, 6 und 7 bis 9 Absatz 1 bis 3a und 5 bis 7 des [Glücksspielstaatsvertrages 2021](./sn-19073-gluecksspielstaatsvertrag-2021.md) finden Anwendung.<sup>33</sup>
+- <sup>1</sup>Nach dem Gewerbegesetz der Deutschen Demokratischen Republik vom 6. März 1990 (GBl. I S. 138), geändert durch Gesetz vom 29. Juni 1990 (GBl. I S. 503), faktisch aufgehoben durch [Einigungsvertrag](http://www.gesetze-im-internet.de/einigvtr/) vom 31. August 1990 (BGBl. II S. 889), erteilte und noch geltende Gewerbeerlaubnisse oder Gewerbegenehmigungen zur Eröffnung von Wettbüros für Sportwetten oder zum Abschluss und zur Vermittlung von Wetten bleiben vom Inkrafttreten des [Glücksspielstaatsvertrages 2021](./sn-19073-gluecksspielstaatsvertrag-2021.md) unberührt. <sup>2</sup>§ 4 sowie die §§ 5, 6 und 7 bis 9 Absatz 1 bis 3a und 5 bis 7 des [Glücksspielstaatsvertrages 2021](./sn-19073-gluecksspielstaatsvertrag-2021.md) finden Anwendung.<sup>33</sup>
 
 ### § 22  Übergangsregelungen
 
 - **(1)** Auf Wettvermittlungsstellen, die zum 18. September 2020 betrieben werden, ist § 7 Absatz 4 ab dem 1. Juli 2021 anzuwenden.
-- **(2)** Für Anträge auf Erteilung einer Erlaubnis nach § 33i der [Gewerbeordnung](https://www.revosax.sachsen.de/federal_laws/204/redirect) in der Fassung der Bekanntmachung vom 22. Februar 1999 (BGBl. I S. 202), die zuletzt durch Artikel 5 des Gesetzes vom 19. Juni 2020 (BGBl. I S. 1403) geändert worden ist, in der jeweils geltenden Fassung, in Verbindung mit § 24 des [Glücksspielstaatsvertrages 2021](https://www.revosax.sachsen.de/vorschrift/19073#p24) und für Anträge auf Verlängerung der glücksspielrechtlichen Zustimmung, die bis zum 18. September 2020 gestellt wurden, gilt § 18a in der bis dahin geltenden Fassung.<sup>34</sup>
+- **(2)** Für Anträge auf Erteilung einer Erlaubnis nach § 33i der [Gewerbeordnung](../../laws/germany/gewo.md) in der Fassung der Bekanntmachung vom 22. Februar 1999 (BGBl. I S. 202), die zuletzt durch Artikel 5 des Gesetzes vom 19. Juni 2020 (BGBl. I S. 1403) geändert worden ist, in der jeweils geltenden Fassung, in Verbindung mit § 24 des [Glücksspielstaatsvertrages 2021](https://www.revosax.sachsen.de/vorschrift/19073#p24) und für Anträge auf Verlängerung der glücksspielrechtlichen Zustimmung, die bis zum 18. September 2020 gestellt wurden, gilt § 18a in der bis dahin geltenden Fassung.<sup>34</sup>
 
 ### § 23  Berichtspflicht
 

@@ -48,8 +48,8 @@ generated_by: "pipeline/germany/saxony.py"
     - **a)** Bistum Dresden-Meißen
     - **b)** Bistum Görlitz
     - **c)** Bistum Magdeburg
-  - **1** Überschrift geändert durch [Verordnung vom 3. Januar 2024](https://www.revosax.sachsen.de/vorschrift/20372) (SächsGVBl. S. 29)
+  - **1** Überschrift geändert durch [Verordnung vom 3. Januar 2024](./sn-20372-aend-dvo-kirchensteuerwesen.md) (SächsGVBl. S. 29)
   - **2** Einleitung geändert durch [Verordnung vom 30. März 1992](https://www.revosax.sachsen.de/vorschrift/4392) (SächsGVBl. S. 169)
-  - **3** § 1 geändert durch [Verordnung vom 3. Januar 2024](https://www.revosax.sachsen.de/vorschrift/20372) (SächsGVBl. S. 29)
-  - **4** § 2 neu gefasst durch [Verordnung vom 3. Januar 2024](https://www.revosax.sachsen.de/vorschrift/20372) (SächsGVBl. S. 29)
-  - **5** Anlage eingefügt durch [Verordnung vom 30. März 1992](https://www.revosax.sachsen.de/vorschrift/4392) (SächsGVBl. S. 169) und geändert durch [Verordnung vom 3. Januar 2024](https://www.revosax.sachsen.de/vorschrift/20372) (SächsGVBl. S. 29)
+  - **3** § 1 geändert durch [Verordnung vom 3. Januar 2024](./sn-20372-aend-dvo-kirchensteuerwesen.md) (SächsGVBl. S. 29)
+  - **4** § 2 neu gefasst durch [Verordnung vom 3. Januar 2024](./sn-20372-aend-dvo-kirchensteuerwesen.md) (SächsGVBl. S. 29)
+  - **5** Anlage eingefügt durch [Verordnung vom 30. März 1992](https://www.revosax.sachsen.de/vorschrift/4392) (SächsGVBl. S. 169) und geändert durch [Verordnung vom 3. Januar 2024](./sn-20372-aend-dvo-kirchensteuerwesen.md) (SächsGVBl. S. 29)

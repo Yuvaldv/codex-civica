@@ -28,7 +28,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 2 Anwendungsbereich
 
-- **(1)** <sup>1</sup>Für Behördendolmetscherinnen, Behördendolmetscher, Übersetzerinnen, Übersetzer, Gebärdensprachdolmetscherinnen und Gebärdensprachdolmetscher erfolgt die allgemeine Beeidigung für das Gebiet des Freistaates Sachsen nach diesem Gesetz. <sup>2</sup>§ 189 Absatz 1 des [Gerichtsverfassungsgesetzes](https://www.revosax.sachsen.de/federal_laws/218/redirect) bleibt unberührt.
+- **(1)** <sup>1</sup>Für Behördendolmetscherinnen, Behördendolmetscher, Übersetzerinnen, Übersetzer, Gebärdensprachdolmetscherinnen und Gebärdensprachdolmetscher erfolgt die allgemeine Beeidigung für das Gebiet des Freistaates Sachsen nach diesem Gesetz. <sup>2</sup>§ 189 Absatz 1 des [Gerichtsverfassungsgesetzes](../../laws/germany/gvg.md) bleibt unberührt.
 - **(2)** Gerichtsdolmetscherinnen und Gerichtsdolmetscher werden nach dem Gerichtsdolmetschergesetz allgemein beeidigt.
 - **(3)** Das [Sächsische Berufsqualifikationsfeststellungsgesetz](./sn-13833-saechsisches-berufsqualifikationsfeststellungsgesetz.md) vom 17. Dezember 2013 (SächsGVBl. S. 874), das zuletzt durch Artikel 1 des Gesetzes vom 30. September 2020 (SächsGVBl. S. 522) geändert worden ist, in der jeweils geltenden Fassung, findet mit Ausnahme von § 16 keine Anwendung.
 - **(4)** Die nachfolgenden Vorschriften gelten nicht für Personen, die das gesprochene Wort wörtlich oder in zusammengefasster Form aufschreiben, um den Sprachinhalt insbesondere hörgeschädigten Personen zu vermitteln.
@@ -37,7 +37,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Für die Beeidung von Sprachmittlerinnen und Sprachmittlern ist die Präsidentin oder der Präsident des Oberlandesgerichts Dresden zuständig (zuständige Stelle).
 - **(2)** Das Staatsministerium der Justiz und für Demokratie, Europa und Gleichstellung kann abweichend von Absatz 1 durch Rechtsverordnung bestimmen, dass die Präsidentin oder der Präsident eines Landgerichts zuständig ist.
-- **(3)** Verwaltungsverfahren nach diesem Gesetz können über eine einheitliche Stelle nach § 71a des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect) in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das zuletzt durch Artikel 24 Absatz 3 des Gesetzes vom 25. Juni 2021 (BGBl. I S. 2154) geändert worden ist, in der jeweils geltenden Fassung, abgewickelt werden.
+- **(3)** Verwaltungsverfahren nach diesem Gesetz können über eine einheitliche Stelle nach § 71a des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md) in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das zuletzt durch Artikel 24 Absatz 3 des Gesetzes vom 25. Juni 2021 (BGBl. I S. 2154) geändert worden ist, in der jeweils geltenden Fassung, abgewickelt werden.
 - **(4)** Die zuständige Stelle nimmt im Rahmen der Amtshilfe und der Verwaltungszusammenarbeit mit Behörden anderer Mitglied- oder Vertragsstaaten die in den Artikeln 8 und 56 Absatz 1 und 2 der Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. L 255 vom 30.9.2005, S. 22, L 271 vom 16.10.2007, S. 18, L 93 vom 4.4.2008, S. 28, L 33 vom 3.2.2009, S. 49, L 305 vom 24.10.2014, S. 115), die zuletzt durch den Delegierten Beschluss (EU) 2021/2183 (ABl. L 144 vom 10.12.2021, S. 16) geändert worden ist, geregelten Befugnisse und Verpflichtungen wahr.
 
 ### § 4 Antrag auf allgemeine Beeidigung
@@ -55,7 +55,7 @@ generated_by: "pipeline/germany/saxony.py"
 - <sup>2</sup>Die Grundkenntnisse der deutschen Rechtssprache können auch durch eine Prüfung nach Satz 1 Nummer 1 oder 2 nachgewiesen werden. <sup>3</sup>Ob der Nachweis hierdurch erbracht wurde, entscheidet die zuständige Stelle.
 - **(3)** Dem Antrag auf allgemeine Beeidigung sind folgende Unterlagen beizufügen:
   - **1.** ein Lebenslauf,
-  - **2.** ein Führungszeugnis nach § 30 Absatz 5 des [Bundeszentralregistergesetzes](https://www.revosax.sachsen.de/federal_laws/123/redirect) in der Fassung der Bekanntmachung vom 21. September 1984 (BGBl. I S. 1229, 1985 I S. 195), das zuletzt durch Artikel 2 des Gesetzes vom 10. August 2021 (BGBl. I S. 3420) geändert worden ist, dessen Ausstellung nicht länger als sechs Monate zurückliegen darf,
+  - **2.** ein Führungszeugnis nach § 30 Absatz 5 des [Bundeszentralregistergesetzes](../../laws/germany/bzrg.md) in der Fassung der Bekanntmachung vom 21. September 1984 (BGBl. I S. 1229, 1985 I S. 195), das zuletzt durch Artikel 2 des Gesetzes vom 10. August 2021 (BGBl. I S. 3420) geändert worden ist, dessen Ausstellung nicht länger als sechs Monate zurückliegen darf,
   - **3.** eine Erklärung darüber, ob in den letzten fünf Jahren vor Antragstellung eine Strafe oder eine Maßregel der Besserung und Sicherung gegen die Antragstellerin oder den Antragsteller verhängt worden ist,
   - **4.** eine Erklärung darüber, ob über das Vermögen der Antragstellerin oder des Antragstellers das Insolvenzverfahren eröffnet und noch keine Restschuldbefreiung erteilt worden oder ob die Antragstellerin oder der Antragsteller in das Schuldnerverzeichnis eingetragen ist, sowie
   - **5.** die für den Nachweis der erforderlichen Fachkenntnisse notwendigen Unterlagen.
@@ -70,13 +70,13 @@ generated_by: "pipeline/germany/saxony.py"
 - **(2)** Als Nachweis im Sinne des Absatzes 1 für Sprachkenntnisse der deutschen sowie der zu beeidigenden Sprache kommen insbesondere in Betracht:
   - **1.** die Urkunde über ein abgeschlossenes Studium an einer staatlich anerkannten Hochschule im Ausland, ohne dass der Abschluss von einer zuständigen deutschen Stelle als vergleichbar eingestuft worden ist,
   - **2.** ein C2-Sprachzertifikat des Europäischen Referenzrahmens eines staatlich anerkannten Sprachinstituts,
-  - **3.** das Zeugnis einer Industrie- und Handelskammer über den Erwerb des anerkannten Fortbildungsabschlusses Geprüfter Übersetzer oder Geprüfte Übersetzerin nach der [Übersetzerprüfungsverordnung](https://www.revosax.sachsen.de/federal_laws/1152/redirect) vom 8. Mai 2017 (BGBl. I S. 1159), die durch Artikel 81 der Verordnung vom 9. Dezember 2019 (BGBl. I S. 2153) geändert worden ist, oder
+  - **3.** das Zeugnis einer Industrie- und Handelskammer über den Erwerb des anerkannten Fortbildungsabschlusses Geprüfter Übersetzer oder Geprüfte Übersetzerin nach der [Übersetzerprüfungsverordnung](../../regulations/germany/_bprv.md) vom 8. Mai 2017 (BGBl. I S. 1159), die durch Artikel 81 der Verordnung vom 9. Dezember 2019 (BGBl. I S. 2153) geändert worden ist, oder
   - **4.** der Nachweis über das Bestehen eines staatlichen Verfahrens zur Überprüfung der Sprachkenntnisse.
 - **(3)** <sup>1</sup>Bei Antragstellerinnen und Antragstellern, deren Qualifikation im Vollzug der Richtlinie 2005/36/EG als gleichwertig anerkannt wurde, sind die Voraussetzungen des § 4 Absatz 1 Nummer 2 bis 6 nicht nochmals nachzuprüfen. <sup>2</sup>Sind die Anforderungen an die Ausbildung und Prüfung im Herkunftsland nur teilweise gleichwertig, können die erforderlichen Fachkenntnisse durch erfolgreichen Abschluss der Eignungsprüfung oder eines Anpassungslehrgangs nachgewiesen werden.
 
 ### § 6 Beeidigung
 
-- **(1)** Auf die Beeidigung findet § 189 Absatz 1 des [Gerichtsverfassungsgesetzes](https://www.revosax.sachsen.de/federal_laws/218/redirect) Anwendung.
+- **(1)** Auf die Beeidigung findet § 189 Absatz 1 des [Gerichtsverfassungsgesetzes](../../laws/germany/gvg.md) Anwendung.
 - **(2)** Die Beeidigung erfolgt durch die zuständige Stelle.
 - **(3)** Über die allgemeine Beeidigung ist eine Niederschrift zu fertigen und der Sprachmittlerin oder dem Sprachmittler eine Urkunde auszuhändigen.
 - **(4)** Erfolgt die Beeidigung einer Dolmetscherin oder eines Dolmetschers für gerichtliche und behördliche Zwecke, ist ihr oder ihm eine Urkunde als Gerichtsdolmetscherin oder Gerichtsdolmetscher und eine weitere Urkunde als Behördendolmetscherin oder Behördendolmetscher auszuhändigen.
@@ -125,7 +125,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(1)** Die allgemein beeidigte Übersetzerin oder der allgemein beeidigte Übersetzer hat die Richtigkeit und Vollständigkeit der von ihr oder ihm angefertigten Übersetzungen durch einen Bestätigungsvermerk nach Anlage 1 zu erklären.
 - **(2)** Wenn eine Übersetzerin oder ein Übersetzer eine ihr oder ihm zur Prüfung der Richtigkeit und Vollständigkeit vorgelegte Übersetzung als richtig und vollständig befunden hat, ist ein Bestätigungsvermerk nach Anlage 2 zu erteilen.
 - **(3)** <sup>1</sup>Der Vermerk ist auf die Übersetzung zu setzen. <sup>2</sup>Er muss Ort und Tag der Bestätigung sowie Unterschrift und Stempel der Übersetzerin oder des Übersetzers enthalten. <sup>3</sup>Dabei ist kenntlich zu machen, wenn nur ein Teil des Dokuments übersetzt wurde. <sup>4</sup>Zudem ist auf Auffälligkeiten des übersetzten Dokuments, insbesondere auf unleserliche Worte, Änderungen oder Auslassungen hinweisen, sofern sich dies nicht aus der Übersetzung ergibt.
-- **(4)** Die Bestätigung kann auch in elektronischer Form nach § 126a Absatz 1 des [Bürgerlichen Gesetzbuchs](https://www.revosax.sachsen.de/federal_laws/94/redirect) erteilt werden.
+- **(4)** Die Bestätigung kann auch in elektronischer Form nach § 126a Absatz 1 des [Bürgerlichen Gesetzbuchs](../../laws/germany/bgb.md) erteilt werden.
 
 ### § 13 Ermächtigung und Verwendung von Vordrucken
 

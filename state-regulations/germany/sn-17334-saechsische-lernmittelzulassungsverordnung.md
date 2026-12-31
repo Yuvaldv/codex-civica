@@ -16,7 +16,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## Verordnung des Sächsischen Staatsministeriums für Kultus über die Zulassung von Lernmitteln (Sächsische Lernmittelzulassungsverordnung – SächsLernmitZVO)
 
-- erlassen als Artikel 2 der [Verordnung des Sächsischen Staatsministeriums für Kultus zur Änderung lernmittel- und schulbuchzulassungsrechtlicher Regelungen](https://www.revosax.sachsen.de/vorschrift/17332)
+- erlassen als Artikel 2 der [Verordnung des Sächsischen Staatsministeriums für Kultus zur Änderung lernmittel- und schulbuchzulassungsrechtlicher Regelungen](./sn-17332-vo-aend-lernmittel-und-schulbuchzulassungsrechtlicher-regelungen.md)
 
 - Vom 19. Juni 2017
 
@@ -38,7 +38,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 4 Zulassungsvoraussetzungen
 
 - **(1)** Zulassungsvoraussetzungen sind:
-  - **1.** Übereinstimmung mit den durch das [Grundgesetz](https://www.revosax.sachsen.de/federal_laws/215/redirect) für die Bundesrepublik Deutschland, die [Verfassung des Freistaates Sachsen](../../state-laws/germany/sn-3975-verfassung.md) und das [Sächsische Schulgesetz](../../state-laws/germany/sn-4192-saechsisches-schulgesetz.md) vorgegebenen Erziehungszielen,
+  - **1.** Übereinstimmung mit den durch das [Grundgesetz](../../laws/germany/gg.md) für die Bundesrepublik Deutschland, die [Verfassung des Freistaates Sachsen](../../state-laws/germany/sn-3975-verfassung.md) und das [Sächsische Schulgesetz](../../state-laws/germany/sn-4192-saechsisches-schulgesetz.md) vorgegebenen Erziehungszielen,
   - **2.** Übereinstimmung mit den Zielen und Inhalten des entsprechenden Lehrplanes sowie angemessene didaktische Aufbereitung der Stoffe,
   - **3.** Altersgemäßheit bei der Aufbereitung der Inhalte und der sprachlichen Form,
   - **4.** Angebot positiver Identifikationsmöglichkeiten sowohl für Mädchen als auch für Jungen,

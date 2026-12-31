@@ -18,7 +18,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Vom 24. Februar 2025
 
-- Auf Grund des Artikels 3 der [Verordnung vom 21. November 2024](https://www.revosax.sachsen.de/vorschrift/21092#x3) (SächsGVBl. S. 923) wird nachstehend der Wortlaut der Sächsischen [Arbeitszeitverordnung](https://www.revosax.sachsen.de/federal_laws/948/redirect) in der vom 1. Dezember 2024 an geltenden Fassung bekannt gemacht. Die Neufassung berücksichtigt:
+- Auf Grund des Artikels 3 der [Verordnung vom 21. November 2024](https://www.revosax.sachsen.de/vorschrift/21092#x3) (SächsGVBl. S. 923) wird nachstehend der Wortlaut der Sächsischen [Arbeitszeitverordnung](../../regulations/germany/azv.md) in der vom 1. Dezember 2024 an geltenden Fassung bekannt gemacht. Die Neufassung berücksichtigt:
   - **1.** die Fassung der Bekanntmachung vom 28. Januar 2008 (SächsGVBl. S. 198),
   - **2.** den am 13. Mai 2021 in Kraft getretenen Artikel 1 der [Verordnung vom 24. April 2021](https://www.revosax.sachsen.de/vorschrift/19103#a1) (SächsGVBl. S. 504),
   - **3.** den am 12. Mai 2022 in Kraft getretenen Artikel 2 der [Verordnung vom 26. April 2022](https://www.revosax.sachsen.de/vorschrift/19593#a2) (SächsGVBl. S. 282),

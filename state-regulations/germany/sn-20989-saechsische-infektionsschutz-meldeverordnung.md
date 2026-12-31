@@ -18,7 +18,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Vom 19. Juli 2024
 
-- Auf Grund des § 15 Absatz 1 Satz 1 und Absatz 3 Satz 2 in Verbindung mit Satz 1 des [Infektionsschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/476/redirect) vom 20. Juli 2000 (BGBl. I S. 1045), von denen
+- Auf Grund des § 15 Absatz 1 Satz 1 und Absatz 3 Satz 2 in Verbindung mit Satz 1 des [Infektionsschutzgesetzes](../../laws/germany/ifsg.md) vom 20. Juli 2000 (BGBl. I S. 1045), von denen
   - **–** § 15 Absatz 1 Satz 1 zuletzt durch Artikel 57 Nummer 1 des Gesetzes vom 31. Oktober 2006 (BGBl. I S. 2407) geändert worden ist,
   - **–** § 15 Absatz 3 Satz 1 zuletzt durch Artikel 1 Nummer 1d Buchstabe a des Gesetzes vom 29. März 2021 (BGBl. I S. 370) geändert worden ist,
 
@@ -26,7 +26,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1 Ausdehnung der Meldepflicht auf andere übertragbare Krankheiten
 
-- **(1)** Über § 6 Absatz 1 Satz 1 des [Infektionsschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/476/redirect) hinaus sind dem zuständigen Gesundheitsamt namentlich zu melden die Erkrankung sowie der Tod an:
+- **(1)** Über § 6 Absatz 1 Satz 1 des [Infektionsschutzgesetzes](../../laws/germany/ifsg.md) hinaus sind dem zuständigen Gesundheitsamt namentlich zu melden die Erkrankung sowie der Tod an:
   - **1.** angeborener
     - **a)** Cytomegalie,
     - **b)** Listeriose,
@@ -54,11 +54,11 @@ generated_by: "pipeline/germany/saxony.py"
   - **21.** Toxoplasmose,
   - **22.** Trichinose,
   - **23.** Tularämie.
-- **(2)** Über § 6 Absatz 1 Satz 1 des [Infektionsschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/476/redirect) hinaus ist dem zuständigen Gesundheitsamt namentlich zu melden der Tod infolge jeder in § 6 des [Infektionsschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/476/redirect) und in Absatz 1 nicht genannten Infektionskrankheit, ausgenommen AIDS.
+- **(2)** Über § 6 Absatz 1 Satz 1 des [Infektionsschutzgesetzes](../../laws/germany/ifsg.md) hinaus ist dem zuständigen Gesundheitsamt namentlich zu melden der Tod infolge jeder in § 6 des [Infektionsschutzgesetzes](../../laws/germany/ifsg.md) und in Absatz 1 nicht genannten Infektionskrankheit, ausgenommen AIDS.
 
 ### § 2 Ausdehnung der Meldepflicht auf andere Krankheitserreger
 
-- Über § 7 Absatz 1 Satz 1 des [Infektionsschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/476/redirect) hinaus ist bei folgenden Krankheitserregern, soweit nichts anderes bestimmt ist, der direkte oder indirekte Nachweis dem zuständigen Gesundheitsamt namentlich zu melden, soweit der Nachweis auf eine akute Infektion hinweist:
+- Über § 7 Absatz 1 Satz 1 des [Infektionsschutzgesetzes](../../laws/germany/ifsg.md) hinaus ist bei folgenden Krankheitserregern, soweit nichts anderes bestimmt ist, der direkte oder indirekte Nachweis dem zuständigen Gesundheitsamt namentlich zu melden, soweit der Nachweis auf eine akute Infektion hinweist:
   - **1.** Adenovirus,
   - **2.** Astrovirus,
   - **3.** Borrelia burgdorferi species,
@@ -75,10 +75,10 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 3 Erweiterung der Meldepflicht für Krankheitserreger
 
-- **(1)** Über § 7 Absatz 3 Satz 1 des [Infektionsschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/476/redirect) hinaus ist bei folgenden Krankheitserregern der direkte oder indirekte Nachweis dem zuständigen Gesundheitsamt namentlich zu melden, soweit der Nachweis auf eine akute oder konnatale Infektion hinweist:
+- **(1)** Über § 7 Absatz 3 Satz 1 des [Infektionsschutzgesetzes](../../laws/germany/ifsg.md) hinaus ist bei folgenden Krankheitserregern der direkte oder indirekte Nachweis dem zuständigen Gesundheitsamt namentlich zu melden, soweit der Nachweis auf eine akute oder konnatale Infektion hinweist:
   - **1.** Echinococcus species,
   - **2.** Toxoplasma gondii.
-- **(2)** Über § 7 Absatz 3 Satz 1 des [Infektionsschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/476/redirect) hinaus ist bei den Krankheitserregern „Treponema pallidum“ und „Chlamydia trachomatis“ der direkte oder indirekte Nachweis dem zuständigen Gesundheitsamt nichtnamentlich zu melden, soweit der Nachweis auf eine akute Infektion hinweist.
+- **(2)** Über § 7 Absatz 3 Satz 1 des [Infektionsschutzgesetzes](../../laws/germany/ifsg.md) hinaus ist bei den Krankheitserregern „Treponema pallidum“ und „Chlamydia trachomatis“ der direkte oder indirekte Nachweis dem zuständigen Gesundheitsamt nichtnamentlich zu melden, soweit der Nachweis auf eine akute Infektion hinweist.
 
 ### § 4 Inkrafttreten, Außerkrafttreten
 

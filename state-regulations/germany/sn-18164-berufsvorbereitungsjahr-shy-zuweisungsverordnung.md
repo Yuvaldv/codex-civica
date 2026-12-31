@@ -77,7 +77,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(2)** Der Zuweisungszweck wird insbesondere nicht erreicht, soweit die sozialpädagogische Fachkraft
   - **1.** ihre Tätigkeit nicht aufnimmt,
   - **2.** über einen zusammenhängenden Zeitraum von mehr als sechs Wochen krankheitsbedingt ausfällt oder
-  - **3.** auf Grund der Schutzfristen des [Mutterschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/295/redirect) nicht beschäftigt werden darf
+  - **3.** auf Grund der Schutzfristen des [Mutterschutzgesetzes](../../laws/germany/muschg_2018.md) nicht beschäftigt werden darf
 - und der Zuweisungsempfänger die sozialpädagogische Betreuung nicht auf andere Weise sicherstellen kann.
 - **(3)** <sup>1</sup>Der Bewilligungsbescheid ist aufzuheben, wenn zugewiesene Mittel während des Zuweisungszeitraums nicht zweckentsprechend verwendet wurden. <sup>2</sup>Die zugewiesenen Mittel sind bezogen auf den Zeitraum, in dem der Zuweisungszweck nicht erreicht wurde, nach Ablauf des jeweiligen Zuweisungszeitraums zu erstatten. <sup>3</sup>Die Sätze 1 und 2 gelten auch für den Fall, dass der Schulträger die Zuweisung an einen anderen Rechtsträger weitergegeben hat.
 

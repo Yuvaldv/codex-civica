@@ -148,7 +148,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 13  Verstöße gegen die Hausordnung
 
-- Verstöße gegen diese Hausordnung sowie gegen zusätzliche oder ergänzende Anordnungen nach § 12 können als Ordnungswidrigkeiten im Sinne des § 112 des [Gesetzes über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect), Störungen des Parlaments als Straftaten gemäß § 106b des  [Strafgesetzbuches](https://www.revosax.sachsen.de/federal_laws/372/redirect) verfolgt werden (siehe Anhang). Verstöße fahrlässiger und vorsätzlicher Begehung gegen das im Sächsischen Landtag geltende Rauchverbot können gemäß [§ 5 SächsNSG](../../state-laws/germany/sn-11358-g-anpassung-landesumweltrecht.md) als Ordnungswidrigkeit geahndet werden. Die Zuständigkeit hierfür als Verwaltungsbehörde im Sinne von § 36 Abs. 1 Nr. 1 [OWiG](https://www.revosax.sachsen.de/federal_laws/301/redirect) liegt gemäß [§ 5 Abs. 3 SächsNSG](../../state-laws/germany/sn-11358-g-anpassung-landesumweltrecht.md) beim Präsidenten des Landtags. Andere Strafbestimmungen bleiben unberührt.
+- Verstöße gegen diese Hausordnung sowie gegen zusätzliche oder ergänzende Anordnungen nach § 12 können als Ordnungswidrigkeiten im Sinne des § 112 des [Gesetzes über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md), Störungen des Parlaments als Straftaten gemäß § 106b des  [Strafgesetzbuches](../../laws/germany/stgb.md) verfolgt werden (siehe Anhang). Verstöße fahrlässiger und vorsätzlicher Begehung gegen das im Sächsischen Landtag geltende Rauchverbot können gemäß [§ 5 SächsNSG](../../state-laws/germany/sn-11358-g-anpassung-landesumweltrecht.md) als Ordnungswidrigkeit geahndet werden. Die Zuständigkeit hierfür als Verwaltungsbehörde im Sinne von § 36 Abs. 1 Nr. 1 [OWiG](../../laws/germany/owig_1968.md) liegt gemäß [§ 5 Abs. 3 SächsNSG](../../state-laws/germany/sn-11358-g-anpassung-landesumweltrecht.md) beim Präsidenten des Landtags. Andere Strafbestimmungen bleiben unberührt.
 
 ### § 14  Bekanntmachung
 
@@ -177,7 +177,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(2)** Den Zuhörerinnen und Zuhörern sind Zeichen des Beifalls, der Missbilligung und sonstige Meinungskundgaben untersagt. Zuhörerinnen und Zuhörer, die hiergegen verstoßen oder die Ordnung in anderer Weise verletzen, können auf Anordnung der Präsidentin oder des Präsidenten des Plenarsaals verwiesen werden. Bei störender Unruhe kann die Präsidentin oder der Präsident die Besuchertribüne räumen lassen.
 
-- 3\. [Gesetz über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect)
+- 3\. [Gesetz über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md)
 
 - § 112 <br/> Verletzung der Hausordnung eines Gesetzgebungsorgans
 
@@ -187,7 +187,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(3)** Die Absätze 1 und 2 gelten bei Anordnungen eines Gesetzgebungsorgans des Bundes oder seines Präsidenten weder für Mitglieder des Bundestages noch für die Mitglieder des Bundesrates und der Bundesregierung sowie deren Beauftragte; bei Anordnungen eines Gesetzgebungsorgans eines Landes oder seines Präsidenten weder für die Mitglieder der Gesetzgebungsorgane dieses Landes noch für die Mitglieder der Landesregierung und deren Beauftragte.
 
-- [Strafgesetzbuch](https://www.revosax.sachsen.de/federal_laws/372/redirect)
+- [Strafgesetzbuch](../../laws/germany/stgb.md)
 
 - § 106b <br/> Störung der Tätigkeit eines Gesetzgebungsorgans
 

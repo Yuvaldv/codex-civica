@@ -58,16 +58,16 @@ generated_by: "pipeline/germany/saxony.py"
   - **1.** Vertretung der Staatskasse gemäß § 7 Absatz 1 Satz 1 Nummer 1 der [Sächsischen Vertretungsverordnung](https://www.revosax.sachsen.de/vorschrift/19946#p7) in Verfahren kostenrechtlicher Art, insbesondere:
     - **a)** der Bewilligung von Prozess- und Verfahrenskostenhilfe,
     - **b)** der Vergütung der beigeordneten und bestellten Rechtsanwälte,
-    - **c)** der gerichtlichen Festsetzung nach dem [Justizvergütungs- und -entschädigungsgesetz](https://www.revosax.sachsen.de/federal_laws/257/redirect),
-    - **d)** der Kostenfestsetzung für und gegen die Staatskasse nach § 464b der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect)
+    - **c)** der gerichtlichen Festsetzung nach dem [Justizvergütungs- und -entschädigungsgesetz](../../laws/germany/jveg.md),
+    - **d)** der Kostenfestsetzung für und gegen die Staatskasse nach § 464b der [Strafprozessordnung](../../laws/germany/stpo.md)
     - **e)** der Festsetzungen von Vergütungen, Aufwendungsersatz und Aufwandsentschädigung in Familien-, Betreuungs- und Pflegschaftssachen,
     - **f)** der Erinnerungen und Beschwerden gegen den Kostenansatz,
-    - **g)** der Wertfestsetzung nach dem [Gerichts- und Notarkostengesetz](https://www.revosax.sachsen.de/federal_laws/505/redirect), dem [Gerichtskostengesetz](https://www.revosax.sachsen.de/federal_laws/209/redirect) und dem [Gesetz über Gerichtskosten in Familiensachen](https://www.revosax.sachsen.de/federal_laws/841/redirect),
-    - **h)** nach den §§ 307, 337 Absatz 1 des [Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit](https://www.revosax.sachsen.de/federal_laws/670/redirect),
-    - **i)** der Überprüfung von kostenrechtlichen Entscheidungen nach § 8 Absatz 1 Satz 1 des [Justizbeitreibungsgesetzes](https://www.revosax.sachsen.de/federal_laws/1016/redirect),
-    - **j)** der Bewilligung von Pauschvergütungen nach dem [Rechtsanwaltsvergütungsgesetz](https://www.revosax.sachsen.de/federal_laws/462/redirect),
+    - **g)** der Wertfestsetzung nach dem [Gerichts- und Notarkostengesetz](../../laws/germany/gnotkg.md), dem [Gerichtskostengesetz](../../laws/germany/gkg_2004.md) und dem [Gesetz über Gerichtskosten in Familiensachen](../../laws/germany/famgkg.md),
+    - **h)** nach den §§ 307, 337 Absatz 1 des [Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit](../../laws/germany/famfg.md),
+    - **i)** der Überprüfung von kostenrechtlichen Entscheidungen nach § 8 Absatz 1 Satz 1 des [Justizbeitreibungsgesetzes](../../laws/germany/jbeitro.md),
+    - **j)** der Bewilligung von Pauschvergütungen nach dem [Rechtsanwaltsvergütungsgesetz](../../laws/germany/rvg.md),
     - **k)** aufgrund von Prüfungsmitteilungen des Rechnungsprüfungsamtes,
-    - **l)** nach § 304 des [Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit](https://www.revosax.sachsen.de/federal_laws/670/redirect),
+    - **l)** nach § 304 des [Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit](../../laws/germany/famfg.md),
     - **m)** im Rahmen der Anhörung zur Nichterhebung von Kosten wegen unrichtiger Sachbehandlung und
     - **n)** im Rahmen der Verjährungseinrede.
   - **2.** Aufgaben des Kostenprüfungsbeamten, vor allem:
@@ -101,7 +101,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **III.** Die den Bezirksrevisoren im Rahmen von Großbuchstabe C übertragenen Dienstaufgaben erledigen sie in eigener Verantwortung.
 
-- **IV.** Die Bezirksrevisoren können vor der Entscheidung über die Geschäftsverteilung und Organisation der Kostenbeamten und Beamten, die Festsetzungen nach dem [Justizvergütungs- und -entschädigungsgesetz](https://www.revosax.sachsen.de/federal_laws/257/redirect) vornehmen, beratend tätig werden.
+- **IV.** Die Bezirksrevisoren können vor der Entscheidung über die Geschäftsverteilung und Organisation der Kostenbeamten und Beamten, die Festsetzungen nach dem [Justizvergütungs- und -entschädigungsgesetz](../../laws/germany/jveg.md) vornehmen, beratend tätig werden.
 
 - **V.** Die Bezirksrevisoren erarbeiten für die Kostenbeamten allgemeinverbindliche Richtlinien zur Kostenbehandlung, die ständig aktualisiert werden.
 

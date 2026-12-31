@@ -22,7 +22,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 1
 
-- Dem am 31. Dezember 2023 unterzeichneten [Zweiten Staatsvertrag zur Änderung des IT-Staatsvertrags](https://www.revosax.sachsen.de/vorschrift/20782) wird zugestimmt. Der Staatsvertrag wird nachstehend veröffentlicht.
+- Dem am 31. Dezember 2023 unterzeichneten [Zweiten Staatsvertrag zur Änderung des IT-Staatsvertrags](./sn-20782-aend-it-staatsvertrag.md) wird zugestimmt. Der Staatsvertrag wird nachstehend veröffentlicht.
 
 ### Artikel 2
 

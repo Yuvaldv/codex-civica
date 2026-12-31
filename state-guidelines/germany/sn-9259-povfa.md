@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## zuletzt geändert durch Ziffer 2 der VO vom 19. Juli 2021 (SächsABl. S. 1087) mit Wirkung vom 1. August 2021
 
-- Aufgrund des Beschlusses des Berufsbildungsausschusses vom 12. Dezember 2006 erlässt das Regierungspräsidium Leipzig als zuständige Stelle nach § 47 Abs. 1 Satz 1, §§ 59 und 79 Abs. 4 Satz 1 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect) ([BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect)) vom 23. März 2005 (BGBl. I S. 931), das durch Artikel 2a Nr. 1 des Gesetzes vom 23. März 2005 (BGBl. I S. 931, 962) geändert worden ist, folgende Prüfungsordnung für die Zwischen- und Abschlussprüfung sowie die Umschulungsprüfung im Ausbildungsberuf Verwaltungsfachangestellter/Verwaltungsfachangestellte in der Fachrichtung Landes- und Kommunalverwaltung:
+- Aufgrund des Beschlusses des Berufsbildungsausschusses vom 12. Dezember 2006 erlässt das Regierungspräsidium Leipzig als zuständige Stelle nach § 47 Abs. 1 Satz 1, §§ 59 und 79 Abs. 4 Satz 1 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md) ([BBiG](../../laws/germany/bbig_2005.md)) vom 23. März 2005 (BGBl. I S. 931), das durch Artikel 2a Nr. 1 des Gesetzes vom 23. März 2005 (BGBl. I S. 931, 962) geändert worden ist, folgende Prüfungsordnung für die Zwischen- und Abschlussprüfung sowie die Umschulungsprüfung im Ausbildungsberuf Verwaltungsfachangestellter/Verwaltungsfachangestellte in der Fachrichtung Landes- und Kommunalverwaltung:
 
 ## Inhaltsübersicht:
 
@@ -87,17 +87,17 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 3  Zusammensetzung und Berufung der Prüfungsausschüsse
 
-- **(1)** Die Zusammensetzung und Berufung der Prüfungsausschüsse richtet sich nach § 40 [BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect).
+- **(1)** Die Zusammensetzung und Berufung der Prüfungsausschüsse richtet sich nach § 40 [BBiG](../../laws/germany/bbig_2005.md).
 - **(2)** Die Prüfungsausschüsse bestehen aus jeweils drei Mitgliedern. Der Prüfungsausschuss für gemeinsame Aufgaben besteht aus neun Mitgliedern.
 - **(3)** Die Mitglieder und stellvertretenden Mitglieder jedes Prüfungsausschusses können von der zuständigen Stelle auch in einem anderen Prüfungsausschuss eingesetzt werden, wenn die bestellten Mitglieder verhindert sind. Dies gilt nicht für den Prüfungsausschuss für gemeinsame Aufgaben.
-- **(4)** Die Tätigkeit im Prüfungsausschuss ist ehrenamtlich. Für bare Auslagen und für Zeitversäumnis ist, soweit eine Entschädigung nicht von anderer Seite gewährt wird, eine angemessene Entschädigung zu zahlen, deren Höhe von der zuständigen Stelle mit Zustimmung des Staatsministeriums des Innern festgesetzt wird (§ 40 Absatz 6 [BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect)).
+- **(4)** Die Tätigkeit im Prüfungsausschuss ist ehrenamtlich. Für bare Auslagen und für Zeitversäumnis ist, soweit eine Entschädigung nicht von anderer Seite gewährt wird, eine angemessene Entschädigung zu zahlen, deren Höhe von der zuständigen Stelle mit Zustimmung des Staatsministeriums des Innern festgesetzt wird (§ 40 Absatz 6 [BBiG](../../laws/germany/bbig_2005.md)).
 
 ### § 4  Vorsitz, Beschlussfähigkeit, Abstimmung
 
-- **(1)** Die Prüfungsausschüsse wählen aus ihrer Mitte jeweils ein Mitglied, das den Vorsitz führt und ein weiteres Mitglied, das den Vorsitz stellvertretend übernimmt. Der Vorsitzende und das ihn stellvertretende Mitglied sollen nicht derselben Mitgliedergruppe angehören (§ 41 Abs. 1 [BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect)).
-- **(2)** Die Prüfungsausschüsse sind beschlussfähig, wenn zwei Drittel der Mitglieder, mindestens drei, mitwirken. Sie beschließen mit der Mehrheit der abgegebenen Stimmen. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag (§ 41 Abs. 2 [BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect)). Bei der Bewertung von Prüfungsleistungen ist eine Stimmenthaltung unzulässig.
+- **(1)** Die Prüfungsausschüsse wählen aus ihrer Mitte jeweils ein Mitglied, das den Vorsitz führt und ein weiteres Mitglied, das den Vorsitz stellvertretend übernimmt. Der Vorsitzende und das ihn stellvertretende Mitglied sollen nicht derselben Mitgliedergruppe angehören (§ 41 Abs. 1 [BBiG](../../laws/germany/bbig_2005.md)).
+- **(2)** Die Prüfungsausschüsse sind beschlussfähig, wenn zwei Drittel der Mitglieder, mindestens drei, mitwirken. Sie beschließen mit der Mehrheit der abgegebenen Stimmen. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag (§ 41 Abs. 2 [BBiG](../../laws/germany/bbig_2005.md)). Bei der Bewertung von Prüfungsleistungen ist eine Stimmenthaltung unzulässig.
 - **(3)** Der Vorsitzende des jeweiligen Prüfungsausschusses bestimmt einen Schriftführer.
-- **(4)** Ausgeschlossene und befangene Prüfungsausschussmitglieder dürfen nicht an der Beschlussfassung mitwirken. Die §§ 20 und 21 des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect) ( [VwVfG](https://www.revosax.sachsen.de/federal_laws/429/redirect)) in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das durch Artikel 4 Abs. 8 des Gesetzes vom 5. Mai 2004 (BGBl. I S. 718) geändert wurde, gelten entsprechend.
+- **(4)** Ausgeschlossene und befangene Prüfungsausschussmitglieder dürfen nicht an der Beschlussfassung mitwirken. Die §§ 20 und 21 des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md) ( [VwVfG](../../laws/germany/vwvfg.md)) in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das durch Artikel 4 Abs. 8 des Gesetzes vom 5. Mai 2004 (BGBl. I S. 718) geändert wurde, gelten entsprechend.
 - **(5)** In dringlichen Angelegenheiten können Beschlüsse auch im schriftlichen Verfahren gefasst werden. Absatz 2 gilt entsprechend.
 - **(6)** Ist ein schriftliches Verfahren nicht durchführbar, ist der Vorsitzende des Prüfungsausschusses für gemeinsame Aufgaben befugt, an dessen Stelle unaufschiebbare Entscheidungen zu treffen; hiervon hat er den Prüfungsausschuss in der nächsten Sitzung zu unterrichten.
 
@@ -154,15 +154,15 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 9  Zulassungsvoraussetzungen für die Abschlussprüfung
 
-- **(1)** Zur Abschlussprüfung ist zuzulassen (§ 43 Abs. 1 [BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect)),
+- **(1)** Zur Abschlussprüfung ist zuzulassen (§ 43 Abs. 1 [BBiG](../../laws/germany/bbig_2005.md)),
   - **1.** wer die Ausbildungszeit zurückgelegt hat oder wessen Ausbildungszeit nicht später als zwei Monate nach dem Prüfungstermin endet,
   - **2.** wer an der Zwischenprüfung teilgenommen hat,
-  - **3.** wer einen vom Ausbilder und Auszubildenden abgezeichneten Ausbildungsnachweis nach § 13 Satz 2 Nummer 7 [BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect) vorgelegt hat und
+  - **3.** wer einen vom Ausbilder und Auszubildenden abgezeichneten Ausbildungsnachweis nach § 13 Satz 2 Nummer 7 [BBiG](../../laws/germany/bbig_2005.md) vorgelegt hat und
   - **4.** wessen Berufsausbildungsverhältnis in das bei der zuständigen Stelle geführte Verzeichnis der Berufsausbildungsverhältnisse eingetragen oder aus einem Grund nicht eingetragen ist, den weder der Auszubildende noch dessen gesetzlicher Vertreter zu vertreten hat.
 - **(2)** Von der Voraussetzung nach Absatz 1 Nr. 2 kann abgesehen werden, wenn der Auszubildende die Zwischenprüfung aus einem wichtigen Grund nicht ablegen konnte und bis zum Beginn seiner Abschlussprüfung eine Zwischenprüfung nicht mehr stattfindet. § 21 Abs. 4 gilt entsprechend.
-- **(3)** Auszubildende können nach Anhören der Ausbildenden und der Berufsschule vor Ablauf ihrer Ausbildungszeit zur Abschlussprüfung zugelassen werden, wenn ihre Leistungen dies rechtfertigen (§ 45 Abs. 1 [BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect)).
-- **(4)** Behinderte Menschen sind zur Abschlussprüfung auch zuzulassen, wenn die Voraussetzungen des Absatzes 1 Nr. 2 bis 4 nicht vorliegen (§ 65 Abs. 2 Satz 2 [BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect)). Der Nachweis der Behinderung ist rechtzeitig unter Vorlage einer ärztlichen Bescheinigung zu erbringen. Die zuständige Stelle kann ein amtsärztliches Gutachten verlangen.
-- **(5)** Zur Abschlussprüfung ist ferner zuzulassen, wer in einer berufsbildenden Schule oder einer sonstigen Berufsbildungseinrichtung ausgebildet worden ist, wenn dieser Bildungsgang der Berufsausbildung im Ausbildungsberuf Verwaltungsfachangestellter entspricht (§ 43 Abs. 2 Satz 1 [BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect)).
+- **(3)** Auszubildende können nach Anhören der Ausbildenden und der Berufsschule vor Ablauf ihrer Ausbildungszeit zur Abschlussprüfung zugelassen werden, wenn ihre Leistungen dies rechtfertigen (§ 45 Abs. 1 [BBiG](../../laws/germany/bbig_2005.md)).
+- **(4)** Behinderte Menschen sind zur Abschlussprüfung auch zuzulassen, wenn die Voraussetzungen des Absatzes 1 Nr. 2 bis 4 nicht vorliegen (§ 65 Abs. 2 Satz 2 [BBiG](../../laws/germany/bbig_2005.md)). Der Nachweis der Behinderung ist rechtzeitig unter Vorlage einer ärztlichen Bescheinigung zu erbringen. Die zuständige Stelle kann ein amtsärztliches Gutachten verlangen.
+- **(5)** Zur Abschlussprüfung ist ferner zuzulassen, wer in einer berufsbildenden Schule oder einer sonstigen Berufsbildungseinrichtung ausgebildet worden ist, wenn dieser Bildungsgang der Berufsausbildung im Ausbildungsberuf Verwaltungsfachangestellter entspricht (§ 43 Abs. 2 Satz 1 [BBiG](../../laws/germany/bbig_2005.md)).
 - **(6)** Des Weiteren ist zur Abschlussprüfung zuzulassen,
   - **1.** wer an einer geeigneten Umschulungsmaßnahme teilgenommen hat und
   - **2.** wessen Umschulungsvertrag in das Verzeichnis der zuständigen Stelle eingetragen ist.
@@ -175,7 +175,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(2)** Abweichend von der Mindestzeit nach Absatz 1 Nr. 2 ist mit einer mindestens vierjährigen berufspraktischen Tätigkeit zuzulassen, wer an einem Vorbereitungslehrgang von mindestens 565 Unterrichtsstunden auf Grundlage eines von der zuständigen Stelle in geeigneter Weise veröffentlichten Lehrplans teilgenommen hat.
 - **(3)** Vom Nachweis der Mindestzeit nach Absatz 1 Nr. 2 kann ganz oder teilweise abgesehen werden, wenn durch Vorlage von Zeugnissen oder auf andere Weise glaubhaft gemacht wird, dass der Prüfungsbewerber die berufliche Handlungsfähigkeit erworben hat, die die Zulassung zur Prüfung rechtfertigt. Ausländische Bildungsabschlüsse und Zeiten der Berufstätigkeit im Ausland sind dabei zu berücksichtigen.
 - **(4)** Die berufspraktische Tätigkeit ist nachzuweisen. Der Nachweis muss einen hinreichenden Aufschluss darüber zulassen, dass tatsächlich die Tätigkeit eines Verwaltungsfachangestellten ausgeübt wurde. Die zuständige Stelle kann die Verwendung besonderer Formulare verlangen.
-- **(5)** Soldaten auf Zeit und ehemalige Soldaten sind nach Absatz 3 zur Abschlussprüfung zuzulassen, wenn das Bundesministerium der Verteidigung oder die von ihm bestimmte Stelle bescheinigt, dass der Bewerber berufliche Fertigkeiten, Kenntnisse und Fähigkeiten erworben hat, welche die Zulassung zur Prüfung rechtfertigen (§ 45 Abs. 3 [BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect)).
+- **(5)** Soldaten auf Zeit und ehemalige Soldaten sind nach Absatz 3 zur Abschlussprüfung zuzulassen, wenn das Bundesministerium der Verteidigung oder die von ihm bestimmte Stelle bescheinigt, dass der Bewerber berufliche Fertigkeiten, Kenntnisse und Fähigkeiten erworben hat, welche die Zulassung zur Prüfung rechtfertigen (§ 45 Abs. 3 [BBiG](../../laws/germany/bbig_2005.md)).
 
 ### § 11  Anmeldung zur Abschlussprüfung
 
@@ -183,7 +183,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 12  Entscheidung über die Zulassung zur Abschlussprüfung
 
-- **(1)** Über die Zulassung zur Abschlussprüfung entscheidet die zuständige Stelle. Hält sie die Zulassungsvoraussetzungen nicht für gegeben, entscheidet der Prüfungsausschuss für gemeinsame Aufgaben (§ 46 Abs. 1 [BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect)).
+- **(1)** Über die Zulassung zur Abschlussprüfung entscheidet die zuständige Stelle. Hält sie die Zulassungsvoraussetzungen nicht für gegeben, entscheidet der Prüfungsausschuss für gemeinsame Aufgaben (§ 46 Abs. 1 [BBiG](../../laws/germany/bbig_2005.md)).
 - **(2)** Die Entscheidung über die Zulassung ist dem Prüfungsbewerber spätestens 14 Tage vor Prüfungsbeginn schriftlich mitzuteilen. Mit der Zulassung sollen die Prüfungstermine und der Prüfungsort sowie die zugelassenen Arbeits- und Hilfsmittel mitgeteilt werden.
 - **(3)** Die Entscheidung über die Nichtzulassung ist dem Prüfungsbewerber und dem Ausbildenden schriftlich mitzuteilen.
 
@@ -191,7 +191,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 13  Prüfungszweck
 
-- Durch die Abschlussprüfung ist festzustellen, ob der Prüfungsteilnehmer die berufliche Handlungsfähigkeit für den Ausbildungsberuf Verwaltungsfachangestellter erworben hat. In ihr soll der Prüfungsteilnehmer nachweisen, dass er die erforderlichen beruflichen Fertigkeiten beherrscht, die notwendigen beruflichen Kenntnisse und Fähigkeiten besitzt und mit dem im Berufsschulunterricht zu vermittelnden, für die Berufsausbildung wesentlichen Lehrstoff vertraut ist. Die Verordnung über die Berufsausbildung zum Verwaltungsfachangestellten/zur Verwaltungsfachangestellten ist zugrunde zu legen (§ 38 [BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect)).
+- Durch die Abschlussprüfung ist festzustellen, ob der Prüfungsteilnehmer die berufliche Handlungsfähigkeit für den Ausbildungsberuf Verwaltungsfachangestellter erworben hat. In ihr soll der Prüfungsteilnehmer nachweisen, dass er die erforderlichen beruflichen Fertigkeiten beherrscht, die notwendigen beruflichen Kenntnisse und Fähigkeiten besitzt und mit dem im Berufsschulunterricht zu vermittelnden, für die Berufsausbildung wesentlichen Lehrstoff vertraut ist. Die Verordnung über die Berufsausbildung zum Verwaltungsfachangestellten/zur Verwaltungsfachangestellten ist zugrunde zu legen (§ 38 [BBiG](../../laws/germany/bbig_2005.md)).
 
 ### § 14  Gegenstand und Gliederung der Abschlussprüfung
 
@@ -273,7 +273,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Zur Vorbereitung der Beschlussfassung über die Ergebnisse der schriftlichen Prüfung wird jede Prüfungsarbeit von zwei Mitgliedern des Prüfungsausschusses für gemeinsame Aufgaben (Erst- und Zweitkorrektor) selbstständig mit einer vollen Punktzahl bewertet. Das Ergebnis ist die Durchschnittspunktzahl dieser Einzelbewertungen; § 24 Abs. 2 Satz 2 gilt entsprechend. Weichen die Einzelbewertungen um mehr als zehn Punkte voneinander ab, setzt der Prüfungsausschuss das Ergebnis im Rahmen der Bewertung der beiden Korrektoren fest. Der Prüfungsausschuss kann hierzu einen Drittkorrektor mit einem Bewertungsvorschlag beauftragen.
 - **(2)** In der praktischen Prüfung sowie der Ergänzungsprüfung einigen sich die Mitglieder des Prüfungsausschusses auf eine Bewertung. Kommt eine Einigung nicht zustande, ist das Ergebnis die Durchschnittspunktzahl der Einzelbewertungen; § 24 Abs. 2 Satz 2 gilt entsprechend.
-- **(3)** Der jeweilige Prüfungsausschuss kann zur Bewertung einzelner, nicht mündlich zu erbringender Prüfungsleistungen gutachterliche Stellungnahmen Dritter, insbesondere berufsbildender Schulen, einholen. Im Rahmen der Begutachtung sind die wesentlichen Abläufe zu dokumentieren und die für die Bewertung erheblichen Tatsachen festzuhalten (§ 39 Abs. 2 und 3 [BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect)).
+- **(3)** Der jeweilige Prüfungsausschuss kann zur Bewertung einzelner, nicht mündlich zu erbringender Prüfungsleistungen gutachterliche Stellungnahmen Dritter, insbesondere berufsbildender Schulen, einholen. Im Rahmen der Begutachtung sind die wesentlichen Abläufe zu dokumentieren und die für die Bewertung erheblichen Tatsachen festzuhalten (§ 39 Abs. 2 und 3 [BBiG](../../laws/germany/bbig_2005.md)).
 - **(4)** Die Prüfungsleistungen sind wie folgt zu bewerten:
 - Benotung der Prüfungsleistungen
 
@@ -294,9 +294,9 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 25  Prüfungszeugnis
 
-- **(1)** Über die bestandene Abschlussprüfung erhält der Prüfungsteilnehmer von der zuständigen Stelle unverzüglich nach dem Beschluss des Gesamtergebnisses ein Zeugnis (§ 37 Abs. 2 Satz 1 [BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect)).
+- **(1)** Über die bestandene Abschlussprüfung erhält der Prüfungsteilnehmer von der zuständigen Stelle unverzüglich nach dem Beschluss des Gesamtergebnisses ein Zeugnis (§ 37 Abs. 2 Satz 1 [BBiG](../../laws/germany/bbig_2005.md)).
 - **(2)** Das Prüfungszeugnis enthält mindestens
-  - **1.** die Bezeichnung „Prüfungszeugnis nach § 37 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect)”,
+  - **1.** die Bezeichnung „Prüfungszeugnis nach § 37 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md)”,
   - **2.** die Personalien des Prüfungsteilnehmers,
   - **3.** die Bezeichnung des Ausbildungsberufes,
   - **4.** das Gesamtergebnis der Abschlussprüfung nach Note und Punktzahl,
@@ -312,14 +312,14 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 27  Wiederholung der Abschlussprüfung
 
-- **(1)** Die Abschlussprüfung kann im Falle des Nichtbestehens zweimal wiederholt werden (§ 37 Abs. 1 Satz 2 [BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect)), frühestens jedoch zum jeweils nächsten Prüfungstermin. Die Prüfung ist vollständig zu wiederholen.
+- **(1)** Die Abschlussprüfung kann im Falle des Nichtbestehens zweimal wiederholt werden (§ 37 Abs. 1 Satz 2 [BBiG](../../laws/germany/bbig_2005.md)), frühestens jedoch zum jeweils nächsten Prüfungstermin. Die Prüfung ist vollständig zu wiederholen.
 - **(2)** In der Wiederholungsprüfung ist der Prüfungsteilnehmer auf Antrag von der Prüfung in einzelnen Prüfungsbereichen zu befreien, wenn seine Leistungen in diesen Prüfungsbereichen mindestens mit der Note „ausreichend” (50,00 Punkte) bewertet worden sind und die Wiederholungsprüfung spätestens im übernächsten Prüfungstermin abgeschlossen wird.
 
 ## Abschnitt 7 Umschulung
 
 ### § 28  Umschulung
 
-- Diese Prüfungsordnung ist mit Ausnahme der §§ 7, 9 Abs. 1 bis 5 und § 10 auf Maßnahmen der beruflichen Umschulung nach § 60 [BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect) entsprechend anzuwenden.
+- Diese Prüfungsordnung ist mit Ausnahme der §§ 7, 9 Abs. 1 bis 5 und § 10 auf Maßnahmen der beruflichen Umschulung nach § 60 [BBiG](../../laws/germany/bbig_2005.md) entsprechend anzuwenden.
 
 ## Abschnitt 8 Übergangs- und Schlussbestimmungen
 

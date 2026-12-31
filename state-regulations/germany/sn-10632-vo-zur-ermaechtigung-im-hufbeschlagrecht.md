@@ -18,11 +18,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Vom 5. Januar 2009
 
-- Aufgrund von § 8 Abs. 4 des Gesetzes über den Beschlag von Hufen und Klauen ([Hufbeschlaggesetz](https://www.revosax.sachsen.de/federal_laws/612/redirect) – [HufBeschlG](https://www.revosax.sachsen.de/federal_laws/612/redirect)) vom 19. April 2006 (BGBl. I S. 900) wird verordnet:
+- Aufgrund von § 8 Abs. 4 des Gesetzes über den Beschlag von Hufen und Klauen ([Hufbeschlaggesetz](../../laws/germany/hufbeschlg_2006.md) – [HufBeschlG](../../laws/germany/hufbeschlg_2006.md)) vom 19. April 2006 (BGBl. I S. 900) wird verordnet:
 
 ### § 1  Übertragung der Ermächtigung
 
-- Die Ermächtigung zum Erlass einer Rechtsverordnung nach § 8 Abs. 4 [HufBeschlG](https://www.revosax.sachsen.de/federal_laws/612/redirect) zur Bestimmung der zuständigen Behörden wird dem Staatsministerium für Soziales übertragen.
+- Die Ermächtigung zum Erlass einer Rechtsverordnung nach § 8 Abs. 4 [HufBeschlG](../../laws/germany/hufbeschlg_2006.md) zur Bestimmung der zuständigen Behörden wird dem Staatsministerium für Soziales übertragen.
 
 ### § 2  Inkrafttreten und Außerkrafttreten
 

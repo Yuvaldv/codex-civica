@@ -24,12 +24,12 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1  Zuständigkeit
 
-- Die Landesdirektion Sachsen ist Planfeststellungs-, Plangenehmigungs-, Anhörungs- und Enteignungsbehörde nach §§ 43 bis 45a des Gesetzes über die Elektrizitäts- und Gasversorgung ([Energiewirtschaftsgesetz](https://www.revosax.sachsen.de/federal_laws/154/redirect) –  [EnWG](https://www.revosax.sachsen.de/federal_laws/154/redirect)) vom 7. Juli 2005 (BGBl. I S. 1970, 3621), in der jeweils geltenden Fassung.  <sup>2</sup>
+- Die Landesdirektion Sachsen ist Planfeststellungs-, Plangenehmigungs-, Anhörungs- und Enteignungsbehörde nach §§ 43 bis 45a des Gesetzes über die Elektrizitäts- und Gasversorgung ([Energiewirtschaftsgesetz](../../laws/germany/enwg_2005.md) –  [EnWG](../../laws/germany/enwg_2005.md)) vom 7. Juli 2005 (BGBl. I S. 1970, 3621), in der jeweils geltenden Fassung.  <sup>2</sup>
 
 ### § 2  In-Kraft-Treten und Außer-Kraft-Treten
 
 - <sup>1</sup>Diese Verordnung tritt am Tage nach ihrer Verkündung in Kraft. <sup>2</sup>Gleichzeitig tritt die [Verordnung des Sächsischen Staatsministeriums für Wirtschaft und Arbeit über energierechtliche Zuständigkeiten](https://www.revosax.sachsen.de/Text.link?stid=5147) vom 8. Dezember 2000 (SächsGVBl. 2001 S. 14), geändert durch Verordnung vom 12. Dezember 2001 (SächsGVBl. 2002 S. 55), außer Kraft.
 - Dresden, den 3. April 2006
 - Der Staatsminister <br/> für Wirtschaft und Arbeit <br/> Thomas Jurk
-  - **1** Überschrift geändert durch [Artikel 18 der Verordnung vom 2. März 2012](https://www.revosax.sachsen.de/Text.link?stid=15154&jabs=a18) (SächsGVBl. S. 163, 168)
-  - **2** § 1 geändert durch [Artikel 18 der Verordnung vom 2. März 2012](https://www.revosax.sachsen.de/Text.link?stid=15154&jabs=a18) (SächsGVBl. S. 163, 168)
+  - **1** Überschrift geändert durch [Artikel 18 der Verordnung vom 2. März 2012](../../state-guidelines/germany/sn-15154-aend-vo-festsetzungen-nsg.md) (SächsGVBl. S. 163, 168)
+  - **2** § 1 geändert durch [Artikel 18 der Verordnung vom 2. März 2012](../../state-guidelines/germany/sn-15154-aend-vo-festsetzungen-nsg.md) (SächsGVBl. S. 163, 168)

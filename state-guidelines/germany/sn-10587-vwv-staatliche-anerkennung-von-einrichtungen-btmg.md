@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## I. Allgemeines
 
-- Einrichtungen nach § 35 Abs. 1 Satz 2 und § 36 Abs. 1 Satz 1 des Gesetzes über den Verkehr mit Betäubungsmitteln ( [Betäubungsmittelgesetz](https://www.revosax.sachsen.de/federal_laws/110/redirect)  – [BtMG](https://www.revosax.sachsen.de/federal_laws/110/redirect)) in der Fassung der Bekanntmachung vom 1. März 1994 (BGBl. I S. 358), das zuletzt durch Artikel 1 und 2 der Verordnung vom 18. Februar 2008 (BGBl. I S. 246) geändert worden ist, in der jeweils geltenden Fassung, die dazu dienen, die Abhängigkeit von Straftätern oder Patienten des Maßregelvollzugs zu beheben oder einer erneuten Abhängigkeit entgegenzuwirken, erhalten bei Vorliegen der unter Ziffer II genannten Voraussetzungen die staatliche Anerkennung.
+- Einrichtungen nach § 35 Abs. 1 Satz 2 und § 36 Abs. 1 Satz 1 des Gesetzes über den Verkehr mit Betäubungsmitteln ( [Betäubungsmittelgesetz](../../laws/germany/btmg_1981.md)  – [BtMG](../../laws/germany/btmg_1981.md)) in der Fassung der Bekanntmachung vom 1. März 1994 (BGBl. I S. 358), das zuletzt durch Artikel 1 und 2 der Verordnung vom 18. Februar 2008 (BGBl. I S. 246) geändert worden ist, in der jeweils geltenden Fassung, die dazu dienen, die Abhängigkeit von Straftätern oder Patienten des Maßregelvollzugs zu beheben oder einer erneuten Abhängigkeit entgegenzuwirken, erhalten bei Vorliegen der unter Ziffer II genannten Voraussetzungen die staatliche Anerkennung.
 
 ## II. Anerkennungsvoraussetzungen
 
@@ -32,7 +32,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **4.** Die Einrichtung muss über ausreichend Räume mit der erforderlichen Ausstattung für die Behandlung und den Aufenthalt verfügen. Bei Abschluss eines der unter Nummer 1 genannten Verträge gilt diese Voraussetzung als erfüllt.
 
-- **5.** Die Einrichtungen müssen in ihrem Behandlungskonzept die Voraussetzungen festlegen, die zu einem Abbruch der Behandlung führen. Eine stationäre Behandlung gilt spätestens als abgebrochen, wenn sich der Patient unbefugt für einen Zeitraum von mehr als 3 Tagen aus der Einrichtung entfernt. Eine ambulante Behandlung gilt spätestens als abgebrochen, wenn der Patient 2 aufeinanderfolgende Einzel- oder Gruppengespräche oder 3 Termine in 2 Monaten unentschuldigt versäumt. Die Einrichtungen verpflichten sich, das unentschuldigte Fernbleiben zu dokumentieren, Behandlungsabbrüche nach Maßgabe des § 35 Abs. 4 [BtMG](https://www.revosax.sachsen.de/federal_laws/110/redirect) unverzüglich der Vollstreckungsbehörde zu melden sowie im Rahmen der Anhörung gemäß § 36 Abs. 5 [BtMG](https://www.revosax.sachsen.de/federal_laws/110/redirect) nach Maßgabe der gesetzlichen Bestimmungen mitzuwirken.
+- **5.** Die Einrichtungen müssen in ihrem Behandlungskonzept die Voraussetzungen festlegen, die zu einem Abbruch der Behandlung führen. Eine stationäre Behandlung gilt spätestens als abgebrochen, wenn sich der Patient unbefugt für einen Zeitraum von mehr als 3 Tagen aus der Einrichtung entfernt. Eine ambulante Behandlung gilt spätestens als abgebrochen, wenn der Patient 2 aufeinanderfolgende Einzel- oder Gruppengespräche oder 3 Termine in 2 Monaten unentschuldigt versäumt. Die Einrichtungen verpflichten sich, das unentschuldigte Fernbleiben zu dokumentieren, Behandlungsabbrüche nach Maßgabe des § 35 Abs. 4 [BtMG](../../laws/germany/btmg_1981.md) unverzüglich der Vollstreckungsbehörde zu melden sowie im Rahmen der Anhörung gemäß § 36 Abs. 5 [BtMG](../../laws/germany/btmg_1981.md) nach Maßgabe der gesetzlichen Bestimmungen mitzuwirken.
 
 - **6.** Die Einrichtungen müssen über Hausregeln verfügen, die auch therapeutisch erforderliche Beschränkungen der Lebensführung beinhalten.
 
@@ -52,7 +52,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## V. Staatliche Anerkennungen anderer Bundesländer
 
-- Staatliche Anerkennungen anderer Bundesländer nach § 35 Abs. 1 Satz 2 und § 36 Abs. 1 Satz 1 [BtMG](https://www.revosax.sachsen.de/federal_laws/110/redirect) gelten auch im Freistaat Sachsen.
+- Staatliche Anerkennungen anderer Bundesländer nach § 35 Abs. 1 Satz 2 und § 36 Abs. 1 Satz 1 [BtMG](../../laws/germany/btmg_1981.md) gelten auch im Freistaat Sachsen.
 
 ## VI. Inkrafttreten
 

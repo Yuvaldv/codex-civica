@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Die Sächsische Staatskanzlei gibt das Inkrafttreten des folgenden Staatsvertrages bekannt:
 
-- Der [Staatsvertrag zur Änderung des Glücksspielstaatsvertrags 2021](https://www.revosax.sachsen.de/vorschrift/19637) (SächsGVBl. 2022 S. 375) ist gemäß seinem Artikel 2 Absatz 1 Satz 1 am 1. Januar 2023 in Kraft getreten.
+- Der [Staatsvertrag zur Änderung des Glücksspielstaatsvertrags 2021](../../state-laws/germany/sn-19637-aend-gluestv-2021.md) (SächsGVBl. 2022 S. 375) ist gemäß seinem Artikel 2 Absatz 1 Satz 1 am 1. Januar 2023 in Kraft getreten.
 
 - Dresden, den 2. Januar 2023
 

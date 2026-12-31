@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Die Sächsische Staatskanzlei gibt das Inkrafttreten des folgenden Vertrages bekannt:
 
-- Der [Vertrag zur Änderung des Vertrages des Freistaates Sachsen mit dem Landesverband der Jüdischen Gemeinden](https://www.revosax.sachsen.de/vorschrift/18154) (SächsGVBl. 2019 S. 311) ist gemäß seinem Artikel 3 Absatz 2 am 22. August 2019 in Kraft getreten.
+- Der [Vertrag zur Änderung des Vertrages des Freistaates Sachsen mit dem Landesverband der Jüdischen Gemeinden](../../state-treaties/germany/sn-18154-g-aend-vertrag-freistaat-sachsen-lv-der-juedischen-gemeinden.md) (SächsGVBl. 2019 S. 311) ist gemäß seinem Artikel 3 Absatz 2 am 22. August 2019 in Kraft getreten.
 
 - Dresden, den 23. August 2019
 

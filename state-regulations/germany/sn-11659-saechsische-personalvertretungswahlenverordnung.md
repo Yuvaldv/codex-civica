@@ -20,9 +20,9 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Auf Grund des Artikels 2 der [Verordnung vom 6. Januar 2025](https://www.revosax.sachsen.de/vorschrift/21135#a2) (SächsGVBl. S. 26) wird nachstehend der Wortlaut der Sächsischen Personalvertretungswahlenverordnung in der vom 29. Januar 2025 an geltenden Fassung bekannt gemacht. Die Neufassung berücksichtigt:
   - **1.** die am 12. Februar 2011 in Kraft getretene Verordnung vom 27. Januar 2011 (SächsGVBl. S. 2),
-  - **2.** die am 30. Januar 2016 in Kraft getretene [Verordnung vom 19. Januar 2016](https://www.revosax.sachsen.de/vorschrift/16800) (SächsGVBl. S. 2),
-  - **3.** die am 14. Februar 2021 in Kraft getretene [Verordnung vom 9. Februar 2021](https://www.revosax.sachsen.de/vorschrift/19012) (SächsGVBl. S. 212),
-  - **4.** die am 29. Januar 2025 in Kraft getretene eingangs genannte [Verordnung](https://www.revosax.sachsen.de/vorschrift/21135).
+  - **2.** die am 30. Januar 2016 in Kraft getretene [Verordnung vom 19. Januar 2016](./sn-16800-aend-saechspersvwvo.md) (SächsGVBl. S. 2),
+  - **3.** die am 14. Februar 2021 in Kraft getretene [Verordnung vom 9. Februar 2021](./sn-19012-aend-saechspersvwvo.md) (SächsGVBl. S. 212),
+  - **4.** die am 29. Januar 2025 in Kraft getretene eingangs genannte [Verordnung](./sn-21135-aend-saechspersvwvo.md).
 
 - Dresden, den 24. Februar 2025
 
@@ -481,6 +481,6 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 48 Berechnung von Fristen
 
-- <sup>1</sup>Für die Berechnung der in dieser Verordnung festgelegten Fristen finden die §§ 187 bis 193 des [Bürgerlichen Gesetzbuches](https://www.revosax.sachsen.de/federal_laws/94/redirect) entsprechende Anwendung. <sup>2</sup>Arbeitstage im Sinne dieser Verordnung sind die Wochentage Montag bis Freitag mit Ausnahme der gesetzlichen Feiertage.
+- <sup>1</sup>Für die Berechnung der in dieser Verordnung festgelegten Fristen finden die §§ 187 bis 193 des [Bürgerlichen Gesetzbuches](../../laws/germany/bgb.md) entsprechende Anwendung. <sup>2</sup>Arbeitstage im Sinne dieser Verordnung sind die Wochentage Montag bis Freitag mit Ausnahme der gesetzlichen Feiertage.
 
 ### § 49 (Inkrafttreten und Außerkrafttreten)

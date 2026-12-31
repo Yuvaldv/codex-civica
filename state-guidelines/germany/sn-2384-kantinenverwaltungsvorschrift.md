@@ -79,7 +79,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 10  Steuerliche Pflichten
 
-- **(1)** Aus dem Betrieb einer Kantine als behördeneigene Einrichtung nach § 26 [SäHO](../../state-regulations/germany/sn-4434-saechsische-sparkassenverordnung.md)  sowie aus der entgeltlichen Überlassung an eine Pächter erwachsen dem Freistaat Sachsen steuerliche Pflichten. Die Erfüllung dieser Pflichten obliegt dem jeweiligen Behördenleiter oder einem von diesem bestimmten Beschäftigten der Behörde. Das Betreiben einer Kantine ist der Gemeinde, in der sich der Behördensitz befindet, nach § 138 der [Abgabenordnung](https://www.revosax.sachsen.de/federal_laws/53/redirect) unverzüglich anzuzeigen.
+- **(1)** Aus dem Betrieb einer Kantine als behördeneigene Einrichtung nach § 26 [SäHO](../../state-regulations/germany/sn-4434-saechsische-sparkassenverordnung.md)  sowie aus der entgeltlichen Überlassung an eine Pächter erwachsen dem Freistaat Sachsen steuerliche Pflichten. Die Erfüllung dieser Pflichten obliegt dem jeweiligen Behördenleiter oder einem von diesem bestimmten Beschäftigten der Behörde. Das Betreiben einer Kantine ist der Gemeinde, in der sich der Behördensitz befindet, nach § 138 der [Abgabenordnung](../../laws/germany/ao_1977.md) unverzüglich anzuzeigen.
 - **(2)** Bei einer Verpachtung der Kantine ist dem Pächter vertraglich die pünktliche Erfüllung seiner steuerlichen Pflichten aufzuerlegen. Vor Abschluss eines Pachtvertrages hat der Pächter eine steuerliche Unbedenklichkeitsbescheinigung des für ihn zuständigen Finanzamtes vorzulegen.
 
 ### § 11  Genehmigung und Auflösung

@@ -19,7 +19,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Vom 9. Juli 2008
 
-- Aufgrund des § 107 Abs. 4 des [Bundesberggesetzes](https://www.revosax.sachsen.de/federal_laws/81/redirect) ([BBergG](https://www.revosax.sachsen.de/federal_laws/81/redirect)) vom 13. August 1980 (BGBl. I S. 1310), das zuletzt durch Artikel 11 des Gesetzes vom 9. Dezember 2006 (BGBl. I S. 2833, 2852) geändert worden ist, der mit Maßgabe der Anlage I Kapitel V Sachgebiet D Abschnitt III Nr. 1 Buchst. i des [Einigungsvertrages](https://www.revosax.sachsen.de/federal_laws/146/redirect) vom 31. August 1990 (BGBl. II S. 885, 1003) in Verbindung mit Artikel 1 des Gesetzes vom 23. September 1990 (BGBl. II S. 1360) im Beitrittsgebiet gilt, in Verbindung mit § 2 Abs. 2 der Verordnung des Sächsischen Staatsministeriums für Wirtschaft und Arbeit über bergrechtliche Zuständigkeiten (Zuständigkeitsverordnung [BBergG](https://www.revosax.sachsen.de/federal_laws/81/redirect) – [BergZustVO](https://www.revosax.sachsen.de/Text.link?stid=5479) ) vom 21. Dezember 2004 (SächsGVBl. S. 589, 590) wird verordnet:
+- Aufgrund des § 107 Abs. 4 des [Bundesberggesetzes](../../laws/germany/bbergg.md) ([BBergG](../../laws/germany/bbergg.md)) vom 13. August 1980 (BGBl. I S. 1310), das zuletzt durch Artikel 11 des Gesetzes vom 9. Dezember 2006 (BGBl. I S. 2833, 2852) geändert worden ist, der mit Maßgabe der Anlage I Kapitel V Sachgebiet D Abschnitt III Nr. 1 Buchst. i des [Einigungsvertrages](http://www.gesetze-im-internet.de/einigvtr/) vom 31. August 1990 (BGBl. II S. 885, 1003) in Verbindung mit Artikel 1 des Gesetzes vom 23. September 1990 (BGBl. II S. 1360) im Beitrittsgebiet gilt, in Verbindung mit § 2 Abs. 2 der Verordnung des Sächsischen Staatsministeriums für Wirtschaft und Arbeit über bergrechtliche Zuständigkeiten (Zuständigkeitsverordnung [BBergG](../../laws/germany/bbergg.md) – [BergZustVO](https://www.revosax.sachsen.de/Text.link?stid=5479) ) vom 21. Dezember 2004 (SächsGVBl. S. 589, 590) wird verordnet:
 
 ### § 1
 
@@ -67,7 +67,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 12
 
-- Die Karten und Pläne, die Bestandteil dieser Verordnung sind, werden gemäß § 107 Abs. 4 in Verbindung mit Absatz 2 [BBergG](https://www.revosax.sachsen.de/federal_laws/81/redirect) zu jedermanns Einsicht archivmäßig gesichert beim Sächsischen Oberbergamt niedergelegt.
+- Die Karten und Pläne, die Bestandteil dieser Verordnung sind, werden gemäß § 107 Abs. 4 in Verbindung mit Absatz 2 [BBergG](../../laws/germany/bbergg.md) zu jedermanns Einsicht archivmäßig gesichert beim Sächsischen Oberbergamt niedergelegt.
 
 ### § 13
 

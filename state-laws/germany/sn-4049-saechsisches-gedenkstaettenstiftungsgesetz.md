@@ -102,7 +102,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 3 Gemeinnützigkeit
 
-- **(1)** Die Stiftung verfolgt gemeinnützige Zwecke im Sinne des § 52 der [Abgabenordnung](https://www.revosax.sachsen.de/federal_laws/53/redirect).
+- **(1)** Die Stiftung verfolgt gemeinnützige Zwecke im Sinne des § 52 der [Abgabenordnung](../../laws/germany/ao_1977.md).
 - **(2)** Die Stiftung verfolgt ihren Zweck selbstlos, ausschließlich und unmittelbar.
 
 ### § 4 Vermögen, Verwendung der Mittel
@@ -148,7 +148,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** <sup>1</sup>Der Stiftungsrat entscheidet in allen grundsätzlichen Angelegenheiten der Stiftung. <sup>2</sup>Er erlässt eine Satzung nach Maßgabe des § 13b und stellt Richtlinien für die Verwendung der Mittel auf, in denen er bestimmt, unter welchen Voraussetzungen und bis zu welcher Höhe Förderungsmaßnahmen gewährt werden können.
 - **(2)** Der Stiftungsrat überwacht die Geschäftsführung und entlastet die Geschäftsführerin oder den Geschäftsführer.
-- **(3)** <sup>1</sup>Die oder der Vorsitzende sorgt für die Einleitung der Überprüfungen nach § 5 Absatz 2 für alle Mitglieder und stellvertretenden Mitglieder der Organe; dabei finden die für die Beschäftigten des Freistaates Sachsen geltenden Vorschriften und Verfahren entsprechend Anwendung. <sup>2</sup>In die Überprüfung sind sämtliche, nach dem [Stasi-Unterlagen-Gesetz](https://www.revosax.sachsen.de/federal_laws/600/redirect) in der Fassung der Bekanntmachung vom 6. September 2021 (BGBl. I S. 4129), das durch Artikel 27 des Gesetzes vom 20. Dezember 2022 (BGBl. I S. 2759) geändert worden ist, in der jeweils geltenden Fassung, zugänglichen Unterlagen einzubeziehen. <sup>3</sup>Erweist sich eine Nichteignung im Sinne von § 5 Absatz 2, so gilt das betreffende Mitglied als abberufen. <sup>4</sup>Die oder der Vorsitzende teilt dies dem betreffenden Mitglied mit.
+- **(3)** <sup>1</sup>Die oder der Vorsitzende sorgt für die Einleitung der Überprüfungen nach § 5 Absatz 2 für alle Mitglieder und stellvertretenden Mitglieder der Organe; dabei finden die für die Beschäftigten des Freistaates Sachsen geltenden Vorschriften und Verfahren entsprechend Anwendung. <sup>2</sup>In die Überprüfung sind sämtliche, nach dem [Stasi-Unterlagen-Gesetz](../../laws/germany/stug.md) in der Fassung der Bekanntmachung vom 6. September 2021 (BGBl. I S. 4129), das durch Artikel 27 des Gesetzes vom 20. Dezember 2022 (BGBl. I S. 2759) geändert worden ist, in der jeweils geltenden Fassung, zugänglichen Unterlagen einzubeziehen. <sup>3</sup>Erweist sich eine Nichteignung im Sinne von § 5 Absatz 2, so gilt das betreffende Mitglied als abberufen. <sup>4</sup>Die oder der Vorsitzende teilt dies dem betreffenden Mitglied mit.
 - **(4)** Der Stiftungsrat legt alle zwei Jahre einen öffentlichen Bericht über die Tätigkeit der Stiftung vor.
 
 ### § 8 Geschäftsführerin oder Geschäftsführer
@@ -207,7 +207,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Dem Staatsministerium für Wissenschaft, Kultur und Tourismus stehen die Prüfungsrechte gemäß § 109 Absatz 2 der Sächsischen Haushaltsordnung zu.
 - **(2)** Die Stiftung unterliegt der Prüfung durch den Rechnungshof des Freistaates Sachsen.
-- **(3)** Für die Bundesförderung richtet sich das Prüfungsrecht des Bundesrechnungshofes nach § 91 der [Bundeshaushaltsordnung](https://www.revosax.sachsen.de/federal_laws/474/redirect) vom 19. August 1969 (BGBl. I S. 1284), die zuletzt durch Artikel 12 des Gesetzes vom 22. Dezember 2023 (BGBl. 2023 I Nr. 412) geändert worden ist, in der jeweils geltenden Fassung.
+- **(3)** Für die Bundesförderung richtet sich das Prüfungsrecht des Bundesrechnungshofes nach § 91 der [Bundeshaushaltsordnung](../../laws/germany/bho.md) vom 19. August 1969 (BGBl. I S. 1284), die zuletzt durch Artikel 12 des Gesetzes vom 22. Dezember 2023 (BGBl. 2023 I Nr. 412) geändert worden ist, in der jeweils geltenden Fassung.
 
 ### § 16 Aufhebung der Stiftung
 

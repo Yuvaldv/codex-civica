@@ -32,7 +32,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## II. Gegenstand der Förderung
 
-- **1.** Gefördert werden Maßnahmen zur Beseitigung von Schäden an Gebäuden und Grundstücken, sowie deren wesentlichen Bestandteilen (§ 94 Abs. 2 [BGB](https://www.revosax.sachsen.de/federal_laws/94/redirect)), die durch das Augusthochwasser 2010 verursacht wurden und durch keine andere Hochwasserförderung abgedeckt werden.
+- **1.** Gefördert werden Maßnahmen zur Beseitigung von Schäden an Gebäuden und Grundstücken, sowie deren wesentlichen Bestandteilen (§ 94 Abs. 2 [BGB](../../laws/germany/bgb.md)), die durch das Augusthochwasser 2010 verursacht wurden und durch keine andere Hochwasserförderung abgedeckt werden.
 
 - **2.** Nicht gefördert werden Gebäude und Grundstücke, die nicht weiter genutzt werden sollen, die zum Zeitpunkt des Hochwassers nicht genutzt wurden oder die für einen Rückbau bereits vorgesehen waren.
 

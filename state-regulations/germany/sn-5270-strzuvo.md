@@ -21,20 +21,20 @@ generated_by: "pipeline/germany/saxony.py"
 - Rechtsbereinigt mit Stand vom 23. Dezember 2026
 
 - Es wird verordnet
-  - **1.** durch die Staatsregierung aufgrund von § 9a Abs. 3 Satz 1 und 5 in Verbindung mit Satz 3 des Bundesfernstraßengesetzes ([FStrG](https://www.revosax.sachsen.de/federal_laws/187/redirect)) in der Fassung der Bekanntmachung vom 20. Februar 2003 (BGBl. I S. 286), das durch Artikel 3 des Gesetzes vom 22. April 2005 (BGBl. I S. 1128, 1137) geändert worden ist,
+  - **1.** durch die Staatsregierung aufgrund von § 9a Abs. 3 Satz 1 und 5 in Verbindung mit Satz 3 des Bundesfernstraßengesetzes ([FStrG](../../laws/germany/fstrg.md)) in der Fassung der Bekanntmachung vom 20. Februar 2003 (BGBl. I S. 286), das durch Artikel 3 des Gesetzes vom 22. April 2005 (BGBl. I S. 1128, 1137) geändert worden ist,
   - **2.** durch das Staatsministerium für Wirtschaft und Arbeit aufgrund von
     - **a)** § 50 Abs. 5 Satz 1 und 2 des Straßengesetzes für den Freistaat Sachsen (Sächsisches Straßengesetz – [SächsStrG](https://www.revosax.sachsen.de/Text.link?stid=5056)) vom 21. Januar 1993 (SächsGVBl. S. 93), das zuletzt durch Artikel 3 des Gesetzes vom 28. Mai 2004 (SächsGVBl. S. 200, 225) geändert worden ist,
     - **b)** § 16 Abs. 1 Nr. 2 des Gesetzes über die Verwaltungsorganisation des Freistaates Sachsen (Sächsisches Verwaltungsorganisationsgesetz – [SächsVwOrgG](https://www.revosax.sachsen.de/Text.link?stid=4546)) vom 25. November 2003 (SächsGVBl. S. 899), das zuletzt durch Artikel 2 des Gesetzes vom 9. September 2005 (SächsGVBl. S. 257, 258) geändert worden ist:
 
 ### § 1  Zuständigkeiten nach dem Bundesfernstraßengesetz
 
-- **(1)** Die Zuständigkeiten der obersten Landesstraßenbaubehörde nach dem [Bundesfernstraßengesetz](https://www.revosax.sachsen.de/federal_laws/187/redirect) sowie die Zuständigkeit der höheren Verwaltungsbehörde gemäß § 5 Abs. 4 Satz 4 [FStrG](https://www.revosax.sachsen.de/federal_laws/187/redirect) werden auf das Landesamt für Straßenbau und Verkehr übertragen, soweit nachfolgend nichts anderes bestimmt ist.
-- **(2)** <sup>1</sup>Die Zuständigkeiten der obersten Landesstraßenbaubehörde nach § 2 Abs. 6 Satz 3 und § 5 Abs. 2a Satz 1 und 2 [FStrG](https://www.revosax.sachsen.de/federal_laws/187/redirect) verbleiben abweichend von Absatz 1 beim Staatsministerium für Infrastruktur und Landesentwicklung. <sup>2</sup>Die Entscheidung nach § 2 Abs. 6 Satz 2 [FStrG](https://www.revosax.sachsen.de/federal_laws/187/redirect) ergeht im Einvernehmen mit dem Staatsministerium für Infrastruktur und Landesentwicklung.
-- **(3)** Die Zuständigkeit der obersten Straßenbaubehörde für Ausnahmen von der Veränderungssperre gemäß § 9a Abs. 5 [FStrG](https://www.revosax.sachsen.de/federal_laws/187/redirect) wird auf die Landesdirektion Sachsen übertragen. <sup>2</sup>
+- **(1)** Die Zuständigkeiten der obersten Landesstraßenbaubehörde nach dem [Bundesfernstraßengesetz](../../laws/germany/fstrg.md) sowie die Zuständigkeit der höheren Verwaltungsbehörde gemäß § 5 Abs. 4 Satz 4 [FStrG](../../laws/germany/fstrg.md) werden auf das Landesamt für Straßenbau und Verkehr übertragen, soweit nachfolgend nichts anderes bestimmt ist.
+- **(2)** <sup>1</sup>Die Zuständigkeiten der obersten Landesstraßenbaubehörde nach § 2 Abs. 6 Satz 3 und § 5 Abs. 2a Satz 1 und 2 [FStrG](../../laws/germany/fstrg.md) verbleiben abweichend von Absatz 1 beim Staatsministerium für Infrastruktur und Landesentwicklung. <sup>2</sup>Die Entscheidung nach § 2 Abs. 6 Satz 2 [FStrG](../../laws/germany/fstrg.md) ergeht im Einvernehmen mit dem Staatsministerium für Infrastruktur und Landesentwicklung.
+- **(3)** Die Zuständigkeit der obersten Straßenbaubehörde für Ausnahmen von der Veränderungssperre gemäß § 9a Abs. 5 [FStrG](../../laws/germany/fstrg.md) wird auf die Landesdirektion Sachsen übertragen. <sup>2</sup>
 
 ### § 2  Übertragung von Ermächtigungen
 
-- Die Ermächtigungen zum Erlass von Rechtsverordnungen nach § 9a Abs. 3 Satz 1 und 5 [FStrG](https://www.revosax.sachsen.de/federal_laws/187/redirect) werden auf die Landesdirektion Sachsen übertragen. <sup>3</sup>
+- Die Ermächtigungen zum Erlass von Rechtsverordnungen nach § 9a Abs. 3 Satz 1 und 5 [FStrG](../../laws/germany/fstrg.md) werden auf die Landesdirektion Sachsen übertragen. <sup>3</sup>
 
 ### § 3  Zuständigkeit für die Aufhebung von Bauvorbehaltsgebieten
 
@@ -51,8 +51,8 @@ generated_by: "pipeline/germany/saxony.py"
 - Dresden, den 2. Juni 2006
 - Der Ministerpräsident <br/> Prof. Dr. Georg Milbradt
 - Der Staatsminister <br/> für Wirtschaft und Arbeit <br/> Thomas Jurk
-  - **1** Überschrift geändert durch [Artikel 1 der Verordnung vom 2. März 2012](https://www.revosax.sachsen.de/Text.link?stid=15154&jabs=a1) (SächsGVBl. S. 163, 164) und durch [Artikel 34 der Verordnung vom 25. November 2026](https://www.revosax.sachsen.de/vorschrift/21769#a34) (SächsGVBl. S. 420)
-  - **2** § 1 neu gefasst durch [Artikel 1 der Verordnung vom 2. März 2012](https://www.revosax.sachsen.de/Text.link?stid=15154&jabs=a1) (SächsGVBl. S. 163, 164), geändert durch [Artikel 34 der Verordnung vom 25. November 2026](https://www.revosax.sachsen.de/vorschrift/21769#a34) (SächsGVBl. S. 420)
-  - **3** § 2 geändert durch [Verordnung vom 7. November 2008](https://www.revosax.sachsen.de/Text.link?stid=12576) (SächsGVBl. S. 628) und durch [Artikel 1 der Verordnung vom 2. März 2012](https://www.revosax.sachsen.de/Text.link?stid=15154&jabs=a1) (SächsGVBl. S. 163, 164)
-  - **4** § 3 geändert durch [Verordnung vom 7. November 2008](https://www.revosax.sachsen.de/Text.link?stid=12576) (SächsGVBl. S. 628) und durch [Artikel 1 der Verordnung vom 2. März 2012](https://www.revosax.sachsen.de/Text.link?stid=15154&jabs=a1) (SächsGVBl. S. 163, 164)
-  - **5** bisheriger § 4 wird neu § 5 und geändert durch [Verordnung vom 7. November 2008](https://www.revosax.sachsen.de/Text.link?stid=12576) (SächsGVBl. S. 628) und geändert durch [Artikel 31 § 4 des Gesetzes vom 15. Dezember 2010](https://www.revosax.sachsen.de/Text.link?stid=14125&jabs=a31p4) (SächsGVBl. S. 387,404)
+  - **1** Überschrift geändert durch [Artikel 1 der Verordnung vom 2. März 2012](../../state-guidelines/germany/sn-15154-aend-vo-festsetzungen-nsg.md) (SächsGVBl. S. 163, 164) und durch [Artikel 34 der Verordnung vom 25. November 2026](https://www.revosax.sachsen.de/vorschrift/21769#a34) (SächsGVBl. S. 420)
+  - **2** § 1 neu gefasst durch [Artikel 1 der Verordnung vom 2. März 2012](../../state-guidelines/germany/sn-15154-aend-vo-festsetzungen-nsg.md) (SächsGVBl. S. 163, 164), geändert durch [Artikel 34 der Verordnung vom 25. November 2026](https://www.revosax.sachsen.de/vorschrift/21769#a34) (SächsGVBl. S. 420)
+  - **3** § 2 geändert durch [Verordnung vom 7. November 2008](https://www.revosax.sachsen.de/Text.link?stid=12576) (SächsGVBl. S. 628) und durch [Artikel 1 der Verordnung vom 2. März 2012](../../state-guidelines/germany/sn-15154-aend-vo-festsetzungen-nsg.md) (SächsGVBl. S. 163, 164)
+  - **4** § 3 geändert durch [Verordnung vom 7. November 2008](https://www.revosax.sachsen.de/Text.link?stid=12576) (SächsGVBl. S. 628) und durch [Artikel 1 der Verordnung vom 2. März 2012](../../state-guidelines/germany/sn-15154-aend-vo-festsetzungen-nsg.md) (SächsGVBl. S. 163, 164)
+  - **5** bisheriger § 4 wird neu § 5 und geändert durch [Verordnung vom 7. November 2008](https://www.revosax.sachsen.de/Text.link?stid=12576) (SächsGVBl. S. 628) und geändert durch [Artikel 31 § 4 des Gesetzes vom 15. Dezember 2010](./sn-14125-vo-aend-lsg-partheaue-machern.md) (SächsGVBl. S. 387,404)

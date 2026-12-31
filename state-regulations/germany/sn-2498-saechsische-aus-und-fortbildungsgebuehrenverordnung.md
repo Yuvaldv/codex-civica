@@ -82,7 +82,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 7  Gebührenpflicht, Gebührenschuldner und Gebührenbefreiung
 
-- **(1)** Die für die Berufsbildung im öffentlichen Dienst zuständige Stelle nach § 73 Absatz 2 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect) in der Fassung der Bekanntmachung vom 4. Mai 2020 (BGBl. I S. 920), das zuletzt durch Artikel 10a des Gesetzes vom 16. August 2023 (BGBl. 2023 I Nr. 217) geändert worden ist, in der jeweils geltenden Fassung, erhebt für die Abnahme von Fortbildungsprüfungen Gebühren von der Prüfungsteilnehmerin und dem Prüfungsteilnehmer sowie ihrem oder seinem Dienstherrn oder Arbeitgeber, soweit dieser die Anmeldung vorgenommen hat.
+- **(1)** Die für die Berufsbildung im öffentlichen Dienst zuständige Stelle nach § 73 Absatz 2 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md) in der Fassung der Bekanntmachung vom 4. Mai 2020 (BGBl. I S. 920), das zuletzt durch Artikel 10a des Gesetzes vom 16. August 2023 (BGBl. 2023 I Nr. 217) geändert worden ist, in der jeweils geltenden Fassung, erhebt für die Abnahme von Fortbildungsprüfungen Gebühren von der Prüfungsteilnehmerin und dem Prüfungsteilnehmer sowie ihrem oder seinem Dienstherrn oder Arbeitgeber, soweit dieser die Anmeldung vorgenommen hat.
 - **(2)** Die Behörden und Gerichte des Freistaates Sachsen sind von der Zahlung der Gebühren befreit.<sup>11</sup>
 
 ### § 8  Höhe der Gebühr
@@ -95,7 +95,7 @@ generated_by: "pipeline/germany/saxony.py"
 | 1. | die Fortbildungsprüfung | 140 Euro bis 1 700 Euro, |
 | 2. | die Wiederholung der Prüfung nach Nummer 1 | 90 Euro bis 1 100 Euro. |
 
-- **(2)** <sup>1</sup>Mit der Gebühr sind die Kosten für die Zulassung zur Fortbildungsprüfung nach § 56 Absatz 1 Satz 2 in Verbindung mit § 46 Absatz 1 Satz 1 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect) abgegolten. <sup>2</sup>Auslagen werden nicht erhoben.<sup>12</sup>
+- **(2)** <sup>1</sup>Mit der Gebühr sind die Kosten für die Zulassung zur Fortbildungsprüfung nach § 56 Absatz 1 Satz 2 in Verbindung mit § 46 Absatz 1 Satz 1 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md) abgegolten. <sup>2</sup>Auslagen werden nicht erhoben.<sup>12</sup>
 
 ### § 9  Entstehung und Fälligkeit der Gebühr
 
@@ -123,32 +123,32 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **2** Überschrift des Abschnitts 1 geändert durch [Artikel 3 der Verordnung vom 19. Januar 2017](https://www.revosax.sachsen.de/vorschrift/17133#a3) (SächsGVBl. S. 20)
 
-- **3** § 1 neugefasst durch [Artikel 2 der Verordnung vom 12. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18562#x2) (SächsGVBl. 2020 S. 10) und geändert durch [Verordnung vom 15. August 2024](https://www.revosax.sachsen.de/vorschrift/21048) (SächsGVBl. S. 842)
+- **3** § 1 neugefasst durch [Artikel 2 der Verordnung vom 12. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18562#x2) (SächsGVBl. 2020 S. 10) und geändert durch [Verordnung vom 15. August 2024](./sn-21048-aend-saechsaufgebvo.md) (SächsGVBl. S. 842)
 
-- **4** § 2 neugefasst durch [Artikel 2 der Verordnung vom 12. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18562#x2) (SächsGVBl. 2020 S. 10) und geändert durch [Verordnung vom 15. August 2024](https://www.revosax.sachsen.de/vorschrift/21048) (SächsGVBl. S. 842)
+- **4** § 2 neugefasst durch [Artikel 2 der Verordnung vom 12. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18562#x2) (SächsGVBl. 2020 S. 10) und geändert durch [Verordnung vom 15. August 2024](./sn-21048-aend-saechsaufgebvo.md) (SächsGVBl. S. 842)
 
-- **5** § 3 geändert durch [Artikel 3 der Verordnung vom 19. Januar 2017](https://www.revosax.sachsen.de/vorschrift/17133#a3) (SächsGVBl. S. 20), durch [Artikel 2 der Verordnung vom 12. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18562#x2) (SächsGVBl. 2020 S. 10) und durch [Verordnung vom 15. August 2024](https://www.revosax.sachsen.de/vorschrift/21048) (SächsGVBl. S. 842)
+- **5** § 3 geändert durch [Artikel 3 der Verordnung vom 19. Januar 2017](https://www.revosax.sachsen.de/vorschrift/17133#a3) (SächsGVBl. S. 20), durch [Artikel 2 der Verordnung vom 12. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18562#x2) (SächsGVBl. 2020 S. 10) und durch [Verordnung vom 15. August 2024](./sn-21048-aend-saechsaufgebvo.md) (SächsGVBl. S. 842)
 
 - **6** Überschrift des Abschnitts 2 geändert durch [Artikel 3 der Verordnung vom 19. Januar 2017](https://www.revosax.sachsen.de/vorschrift/17133#a3) (SächsGVBl. S. 20)
 
-- **7** § 4 geändert durch [Artikel 3 der Verordnung vom 19. Januar 2017](https://www.revosax.sachsen.de/vorschrift/17133#a3) (SächsGVBl. S. 20), durch [Artikel 2 der Verordnung vom 12. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18562#x2) (SächsGVBl. 2020 S. 10) und durch [Verordnung vom 15. August 2024](https://www.revosax.sachsen.de/vorschrift/21048) (SächsGVBl. S. 842)
+- **7** § 4 geändert durch [Artikel 3 der Verordnung vom 19. Januar 2017](https://www.revosax.sachsen.de/vorschrift/17133#a3) (SächsGVBl. S. 20), durch [Artikel 2 der Verordnung vom 12. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18562#x2) (SächsGVBl. 2020 S. 10) und durch [Verordnung vom 15. August 2024](./sn-21048-aend-saechsaufgebvo.md) (SächsGVBl. S. 842)
 
-- **8** § 5 geändert durch [Artikel 3 der Verordnung vom 19. Januar 2017](https://www.revosax.sachsen.de/vorschrift/17133#a3) (SächsGVBl. S. 20), durch [Artikel 2 der Verordnung vom 12. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18562#x2) (SächsGVBl. 2020 S. 10) und durch [Verordnung vom 15. August 2024](https://www.revosax.sachsen.de/vorschrift/21048) (SächsGVBl. S. 842)
+- **8** § 5 geändert durch [Artikel 3 der Verordnung vom 19. Januar 2017](https://www.revosax.sachsen.de/vorschrift/17133#a3) (SächsGVBl. S. 20), durch [Artikel 2 der Verordnung vom 12. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18562#x2) (SächsGVBl. 2020 S. 10) und durch [Verordnung vom 15. August 2024](./sn-21048-aend-saechsaufgebvo.md) (SächsGVBl. S. 842)
 
-- **9** § 6 geändert durch [Artikel 3 der Verordnung vom 19. Januar 2017](https://www.revosax.sachsen.de/vorschrift/17133#a3) (SächsGVBl. S. 20) und durch [Verordnung vom 15. August 2024](https://www.revosax.sachsen.de/vorschrift/21048) (SächsGVBl. S. 842)
+- **9** § 6 geändert durch [Artikel 3 der Verordnung vom 19. Januar 2017](https://www.revosax.sachsen.de/vorschrift/17133#a3) (SächsGVBl. S. 20) und durch [Verordnung vom 15. August 2024](./sn-21048-aend-saechsaufgebvo.md) (SächsGVBl. S. 842)
 
 - **10** Abschnitt 3 neu eingefügt durch [Verordnung vom 5. Juni 2007](https://www.revosax.sachsen.de/Text.link?stid=11120) (SächsGVBl. S. 202)
 
-- **11** § 7 geändert durch [Artikel 3 der Verordnung vom 19. Januar 2017](https://www.revosax.sachsen.de/vorschrift/17133#a3) (SächsGVBl. S. 20), durch [Artikel 2 der Verordnung vom 12. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18562#x2) (SächsGVBl. 2020 S. 10) und durch [Verordnung vom 15. August 2024](https://www.revosax.sachsen.de/vorschrift/21048) (SächsGVBl. S. 842)
+- **11** § 7 geändert durch [Artikel 3 der Verordnung vom 19. Januar 2017](https://www.revosax.sachsen.de/vorschrift/17133#a3) (SächsGVBl. S. 20), durch [Artikel 2 der Verordnung vom 12. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18562#x2) (SächsGVBl. 2020 S. 10) und durch [Verordnung vom 15. August 2024](./sn-21048-aend-saechsaufgebvo.md) (SächsGVBl. S. 842)
 
 - **12** § 8 geändert durch [Artikel 3 der Verordnung vom 19. Januar 2017](https://www.revosax.sachsen.de/vorschrift/17133#a3) (SächsGVBl. S. 20) und durch [Artikel 2 der Verordnung vom 12. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18562#x2) (SächsGVBl. 2020 S. 10)
 
-- **13** § 9 geändert durch [Verordnung vom 15. August 2024](https://www.revosax.sachsen.de/vorschrift/21048) (SächsGVBl. S. 842)
+- **13** § 9 geändert durch [Verordnung vom 15. August 2024](./sn-21048-aend-saechsaufgebvo.md) (SächsGVBl. S. 842)
 
 - **14** bisheriger Abschnitt 3 wird neu Abschnitt 4 durch [Verordnung vom 5. Juni 2007](https://www.revosax.sachsen.de/Text.link?stid=11120) (SächsGVBl. S. 202)
 
-- **15** § 9a eingefügt durch [Artikel 2 der Verordnung vom 12. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18562#x2) (SächsGVBl. 2020 S. 10) und geändert durch [Verordnung vom 15. August 2024](https://www.revosax.sachsen.de/vorschrift/21048) (SächsGVBl. S. 842)
+- **15** § 9a eingefügt durch [Artikel 2 der Verordnung vom 12. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18562#x2) (SächsGVBl. 2020 S. 10) und geändert durch [Verordnung vom 15. August 2024](./sn-21048-aend-saechsaufgebvo.md) (SächsGVBl. S. 842)
 
 - **16** § 10 wird aufgehoben; ursprünglicher § 11 wird § 10 durch [Artikel 3 der Verordnung vom 19. Januar 2017](https://www.revosax.sachsen.de/vorschrift/17133#a3) (SächsGVBl. S. 20)
 
-- **17** Anlage aufgehoben durch [Verordnung vom 15. August 2024](https://www.revosax.sachsen.de/vorschrift/21048) (SächsGVBl. S. 842)
+- **17** Anlage aufgehoben durch [Verordnung vom 15. August 2024](./sn-21048-aend-saechsaufgebvo.md) (SächsGVBl. S. 842)

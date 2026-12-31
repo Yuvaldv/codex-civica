@@ -33,5 +33,5 @@ generated_by: "pipeline/germany/saxony.py"
 - <sup>1</sup>Diese Verordnung tritt am Tage nach ihrer Verkündung in Kraft. <sup>2</sup>Gleichzeitig tritt die Verordnung des Sächsischen Staatsministeriums für Wirtschaft und Arbeit zur Errichtung der Industrie- und Handelskammern im Freistaat Sachsen vom 16. Dezember 1991 (SächsGVBl. S. 460) außer Kraft.
 - Dresden, den 6. Mai 1998
 - Der Staatsminister für Wirtschaft und Arbeit <br/> Dr. Kajo Schommer
-  - **1** Überschrift geändert durch [Artikel 19 der Verordnung vom 2. März 2012](https://www.revosax.sachsen.de/Text.link?stid=15154&jabs=a19) (SächsGVBl. S. 163, 168)
-  - **2** § 1 neu gefasst, § 1a aufgehoben durch [Artikel 19 der Verordnung vom 2. März 2012](https://www.revosax.sachsen.de/Text.link?stid=15154&jabs=a19) (SächsGVBl. S. 163, 168)
+  - **1** Überschrift geändert durch [Artikel 19 der Verordnung vom 2. März 2012](../../state-guidelines/germany/sn-15154-aend-vo-festsetzungen-nsg.md) (SächsGVBl. S. 163, 168)
+  - **2** § 1 neu gefasst, § 1a aufgehoben durch [Artikel 19 der Verordnung vom 2. März 2012](../../state-guidelines/germany/sn-15154-aend-vo-festsetzungen-nsg.md) (SächsGVBl. S. 163, 168)

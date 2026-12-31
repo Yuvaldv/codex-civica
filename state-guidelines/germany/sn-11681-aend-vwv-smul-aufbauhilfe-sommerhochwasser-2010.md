@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## I.
 
-- Die Verwaltungsvorschrift des Sächsischen Staatsministeriums für Umwelt und Landwirtschaft zur Anpassung von Förderrichtlinien zur Bewältigung der Folgen des Sommerhochwassers 2010 ([VwV SMUL Aufbauhilfe Sommerhochwasser 2010](https://www.revosax.sachsen.de/Text.link?stid=13995)) vom 20. August 2010 (SächsABl. SDr. S. S 146), zuletzt geändert durch Verwaltungsvorschrift vom 9. November 2010 (SächsABl. S. 1770), wird wie folgt geändert:
+- Die Verwaltungsvorschrift des Sächsischen Staatsministeriums für Umwelt und Landwirtschaft zur Anpassung von Förderrichtlinien zur Bewältigung der Folgen des Sommerhochwassers 2010 ([VwV SMUL Aufbauhilfe Sommerhochwasser 2010](../../state-regulations/germany/sn-13995-aend-saechsarkvo.md)) vom 20. August 2010 (SächsABl. SDr. S. S 146), zuletzt geändert durch Verwaltungsvorschrift vom 9. November 2010 (SächsABl. S. 1770), wird wie folgt geändert:
   - **1.** Teil II Nr. 3 wird wie folgt gefasst:
     - **„3.** Die Regelungen der VwV SMUL Aufbauhilfe Sommerhochwasser 2010 gelten für Förderungen nach Teil I Nummer 1 bis 6 und 8, die bis zum 30. Juni 2011 bei den zuständigen Bewilligungsbehörden beantragt werden. Die Förderung nach Teil I Nummer 7 ist bis zum 31. Dezember 2010 bei den zuständigen Bewilligungsbehörden zu beantragen.“
   - **2.** Teil III wird wie folgt geändert:

@@ -20,11 +20,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Vom 10. Juni 2025
 
-- Auf Grund des § 558 Absatz 3 des [Bürgerlichen Gesetzbuches](https://www.revosax.sachsen.de/federal_laws/94/redirect) in der Fassung der Bekanntmachung vom 2. Januar 2002 (BGBl. I S. 42, 2909; 2003 I S. 738), der durch Artikel 1 Nummer 7 Buchstabe b des Gesetzes vom 11. März 2013 (BGBl. I S. 434) eingefügt worden ist, verordnet die Staatsregierung:
+- Auf Grund des § 558 Absatz 3 des [Bürgerlichen Gesetzbuches](../../laws/germany/bgb.md) in der Fassung der Bekanntmachung vom 2. Januar 2002 (BGBl. I S. 42, 2909; 2003 I S. 738), der durch Artikel 1 Nummer 7 Buchstabe b des Gesetzes vom 11. März 2013 (BGBl. I S. 434) eingefügt worden ist, verordnet die Staatsregierung:
 
 ### § 1
 
-- Die Landeshauptstadt Dresden und die Kreisfreie Stadt Leipzig sind Gemeinden im Sinne von § 558 Absatz 3 Satz 2 des [Bürgerlichen Gesetzbuches](https://www.revosax.sachsen.de/federal_laws/94/redirect), in denen die ausreichende Versorgung der Bevölkerung mit Mietwohnungen zu angemessenen Bedingungen besonders gefährdet ist.
+- Die Landeshauptstadt Dresden und die Kreisfreie Stadt Leipzig sind Gemeinden im Sinne von § 558 Absatz 3 Satz 2 des [Bürgerlichen Gesetzbuches](../../laws/germany/bgb.md), in denen die ausreichende Versorgung der Bevölkerung mit Mietwohnungen zu angemessenen Bedingungen besonders gefährdet ist.
 
 ### § 2
 

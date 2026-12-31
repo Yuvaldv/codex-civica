@@ -54,7 +54,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **e)** Genossenschaften, gemeinnützige private Unternehmen und Stiftungen des Privatrechts,
     - sofern sie zum Zeitpunkt des Schadenseintritts Eigentümer des geschädigten Objektes oder durch Rechtsvorschriften oder Vertrag zur Beseitigung des Schadens verpflichtet sind.
 
-- **2.** Unternehmer der gewerblichen Wirtschaft und Angehörige der freien Berufe werden als Selbständige nur gefördert, wenn sie ihre Tätigkeit vor dem Elementarschadensereignis im Haupterwerb betrieben haben. Ausnahmsweise werden Betreiber von Anlagen zur Nutzung Erneuerbarer Energien gemäß [Erneuerbare-Energien-Gesetz](https://www.revosax.sachsen.de/federal_laws/872/redirect) vom 21. Juli 2014 (BGBl. I S. 1066), das zuletzt durch Artikel 6 des Gesetzes vom 8. August 2020 (BGBl. I S. 1818) geändert worden ist, in der jeweils geltenden Fassung, auch gefördert, wenn die Anlage nicht im Haupterwerb betrieben wird.
+- **2.** Unternehmer der gewerblichen Wirtschaft und Angehörige der freien Berufe werden als Selbständige nur gefördert, wenn sie ihre Tätigkeit vor dem Elementarschadensereignis im Haupterwerb betrieben haben. Ausnahmsweise werden Betreiber von Anlagen zur Nutzung Erneuerbarer Energien gemäß [Erneuerbare-Energien-Gesetz](../../laws/germany/eeg_2014.md) vom 21. Juli 2014 (BGBl. I S. 1066), das zuletzt durch Artikel 6 des Gesetzes vom 8. August 2020 (BGBl. I S. 1818) geändert worden ist, in der jeweils geltenden Fassung, auch gefördert, wenn die Anlage nicht im Haupterwerb betrieben wird.
 
 - **3.** Von einer Förderung ausgeschlossen sind Unternehmen, die im Jahresdurchschnitt mehr als 500 Personen beschäftigen oder entsprechend dem letzten festgestellten Jahresabschluss einen Jahresumsatz von mehr als 125 Mio. Euro pro Jahr erzielt haben. Für die Berechnung der Schwellenwerte und die Berücksichtigung von verbundenen Unternehmen und Partnerunternehmen gelten die Bestimmungen der Empfehlung der Kommission vom 3. Mai 2003 betreffend die Definition der Kleinstunternehmen sowie der kleinen und mittleren Unternehmen (2003/361/EG) soweit die nach Großbuchstabe A Nummer 3 nichts Abweichendes bestimmt.
 
@@ -75,7 +75,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **5.** Der Antrag auf Zuwendung muss bei der Bewilligungsstelle spätestens sechs Monate nach dem Elementarschadensereignis eingegangen sein. Dem Antrag soll eine abschließende Stellungnahme des zuständigen Landkreises beziehungsweise der zuständigen kreisfreien Stadt zur Notwendigkeit der für das Vorhaben erforderlichen öffentlich-rechtlichen Genehmigungen beigefügt werden. Die erforderlichen Genehmigungen, insbesondere
   - **a)** bei genehmigungsbedürftigen Vorhaben nach § 59 der [Sächsischen Bauordnung](https://www.revosax.sachsen.de/vorschrift/1779#p59) eine Baugenehmigung,
-  - **b)** bei Vorhaben in einem förmlich festgesetzten Sanierungsgebiet nach § 142 des [Baugesetzbuches](https://www.revosax.sachsen.de/federal_laws/77/redirect) in der Fassung der Bekanntmachung vom 3. November 2017 (BGBl. I S. 3634), das zuletzt durch Artikel 2 des Gesetzes vom 8. August 2020 (BGBl. I S. 1728) geändert worden ist, in der jeweils geltenden Fassung, eine entsprechende Genehmigung,
+  - **b)** bei Vorhaben in einem förmlich festgesetzten Sanierungsgebiet nach § 142 des [Baugesetzbuches](../../laws/germany/bbaug.md) in der Fassung der Bekanntmachung vom 3. November 2017 (BGBl. I S. 3634), das zuletzt durch Artikel 2 des Gesetzes vom 8. August 2020 (BGBl. I S. 1728) geändert worden ist, in der jeweils geltenden Fassung, eine entsprechende Genehmigung,
   - **c)** bei Kulturdenkmalen nach dem [Sächsischen Denkmalschutzgesetz](../../state-laws/germany/sn-5198-saechsisches-denkmalschutzgesetz.md) vom 3. März 1993 (SächsGVBl. S. 229), das zuletzt durch Artikel 2 des Gesetzes vom 2. August 2019 (SächsGVBl. S. 644) geändert worden ist, in der jeweils geltenden Fassung, eine denkmalschutzrechtliche Genehmigung,
   - **d)** bei genehmigungsbedürftigen Vorhaben nach dem Sächsischen Wassergesetz die wasserrechtliche Genehmigung,
     - sind gegebenenfalls nachzureichen.
@@ -121,7 +121,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### II. Zuwendungsempfänger
 
-- **1.** Empfänger der Zuwendung sind Eigentümer von selbstgenutztem Wohneigentum, dinglich Nutzungsberechtigte sowie Vermieter mit Einkünften nach § 21 des [Einkommensteuergesetzes](https://www.revosax.sachsen.de/federal_laws/157/redirect).
+- **1.** Empfänger der Zuwendung sind Eigentümer von selbstgenutztem Wohneigentum, dinglich Nutzungsberechtigte sowie Vermieter mit Einkünften nach § 21 des [Einkommensteuergesetzes](../../laws/germany/estg.md).
 
 - **2.** Soweit es sich nicht um Infrastrukturmaßnahmen im Sinne der [RL Wiederaufbauhilfen](./sn-18237-rl-wiederaufbauhilfen.md) vom 4. Juni 2019 (SächsABl. S. 911), enthalten in der Verwaltungsvorschrift vom 27. November 2019 (SächsABl. SDr. S. S 339), handelt, sind Zuwendungsempfänger auch
   - **a)** Vereine und
@@ -141,7 +141,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **5.** Der Antrag auf Zuwendung muss bei der Bewilligungsstelle spätestens sechs Monate nach dem Elementarschadensereignis eingegangen sein. Dem Antrag soll eine abschließende Stellungnahme des zuständigen Landkreises beziehungsweise der zuständigen kreisfreien Stadt zur Notwendigkeit der für das Vorhaben erforderlichen öffentlich-rechtlichen Genehmigungen beigefügt werden. Die erforderlichen Genehmigungen, insbesondere
   - **a)** bei genehmigungsbedürftigen Vorhaben nach § 59 der [Sächsischen Bauordnung](https://www.revosax.sachsen.de/vorschrift/1779#p59) eine Baugenehmigung,
-  - **b)** bei Vorhaben in einem förmlich festgesetzten Sanierungsgebiet nach § 142 des [Baugesetzbuches](https://www.revosax.sachsen.de/federal_laws/77/redirect) eine entsprechende Genehmigung,
+  - **b)** bei Vorhaben in einem förmlich festgesetzten Sanierungsgebiet nach § 142 des [Baugesetzbuches](../../laws/germany/bbaug.md) eine entsprechende Genehmigung,
   - **c)** bei Kulturdenkmalen nach dem Sächsischen Denkmalschutzgesetz eine denkmalschutzrechtliche Genehmigung,
   - **d)** bei genehmigungsbedürftigen Vorhaben nach dem Sächsischen Wassergesetz die wasserrechtliche Genehmigung,
     - sind gegebenenfalls nachzureichen.
@@ -167,7 +167,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **5.** Bemessungsgrundlage
   - Zuwendungsfähig sind Ausgaben zur Beseitigung von unmittelbaren Schäden:
-  - **a)** Ausgaben zur Beseitigung von Schäden an privaten Wohngebäuden, sonstigen baulichen Anlagen, die für die Funktionsfähigkeit des privaten Wohngebäudes erforderlich sind sowie an Gewerberäumen, an baulichen Anlagen und gemeinschaftlich genutzten Wegen von Vereinen und in Kleingartenanlagen im Sinne des [Bundeskleingartengesetzes](https://www.revosax.sachsen.de/federal_laws/101/redirect) vom 28. Februar 1983 (BGBl. I S. 210), das zuletzt durch Artikel 11 des Gesetzes vom 19. September 2006 (BGBl. I S. 2146) geändert worden ist, in der jeweils geltenden Fassung, sowie bauliche Anlagen von Zuwendungsempfängern nach Ziffer II Nummer 2 Buchstabe b,
+  - **a)** Ausgaben zur Beseitigung von Schäden an privaten Wohngebäuden, sonstigen baulichen Anlagen, die für die Funktionsfähigkeit des privaten Wohngebäudes erforderlich sind sowie an Gewerberäumen, an baulichen Anlagen und gemeinschaftlich genutzten Wegen von Vereinen und in Kleingartenanlagen im Sinne des [Bundeskleingartengesetzes](../../laws/germany/bkleingg.md) vom 28. Februar 1983 (BGBl. I S. 210), das zuletzt durch Artikel 11 des Gesetzes vom 19. September 2006 (BGBl. I S. 2146) geändert worden ist, in der jeweils geltenden Fassung, sowie bauliche Anlagen von Zuwendungsempfängern nach Ziffer II Nummer 2 Buchstabe b,
   - **b)** der anerkannte denkmalpflegerische Mehraufwand,
   - **c)** die Ausgaben für die Erstellung von Gutachten nach Ziffer III Nummer 3.
     - Der Wert der eigenen Arbeitsleistung ist bei allen Schadensarten grundsätzlich keine zuwendungsfähige Ausgabe.

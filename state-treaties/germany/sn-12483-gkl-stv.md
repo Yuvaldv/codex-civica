@@ -68,7 +68,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 5  Vorstand
 
 - **(1)** <sup>1</sup>Die Anstalt wird von einem Vorstand geleitet, der die Geschäfte der Anstalt in eigener Verantwortung nach kaufmännischen Grundsätzen unter Beachtung der Sorgfalt eines ordentlichen und gewissenhaften Geschäftsleiters führt. <sup>2</sup>Er ist an die Beschlüsse der Gewährträgerversammlung gebunden. <sup>3</sup>Der Vorstand hat der Gewährträgerversammlung nach Maßgabe der Satzung regelmäßig über die beabsichtigte Geschäftspolitik und den Gang der Geschäfte zu berichten. <sup>4</sup>Er vertritt die Anstalt gerichtlich und außergerichtlich; § 4 Absatz 3 Satz 2 bleibt unberührt.
-- **(2)** § 93 Absatz 1, Absatz 2 Satz 1 und 2 sowie Absatz 6 des [Aktiengesetzes](https://www.revosax.sachsen.de/federal_laws/45/redirect) ist in Bezug auf den Vorstand entsprechend anzuwenden.
+- **(2)** § 93 Absatz 1, Absatz 2 Satz 1 und 2 sowie Absatz 6 des [Aktiengesetzes](../../laws/germany/aktg.md) ist in Bezug auf den Vorstand entsprechend anzuwenden.
 
 ### § 6  Glücksspielaufsicht
 
@@ -126,8 +126,8 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 15  Personalvertretung
 
 - **(1)** Für die Anstalt finden das Bundespersonalvertretungsgesetz und die dazu ergangenen Rechtsverordnungen entsprechende Anwendung.
-- **(2)** Die beiden Standorte der Anstalt in der Freien und Hansestadt Hamburg und München sind jeweils Dienststellen im Sinne des § 6 Absatz 1 des [Bundespersonalvertretungsgesetzes](https://www.revosax.sachsen.de/federal_laws/795/redirect).
-- **(3)** In den Fällen des § 71 Absatz 1 Satz 4 des [Bundespersonalvertretungsgesetzes](https://www.revosax.sachsen.de/federal_laws/795/redirect) ist der für die betroffene Dienststelle örtlich zuständige jeweilige Präsident des Oberverwaltungsgerichts oder ein von ihm Beauftragter, der die Befähigung zum Richteramt haben muss, Vorsitzender der Einigungsstelle.
+- **(2)** Die beiden Standorte der Anstalt in der Freien und Hansestadt Hamburg und München sind jeweils Dienststellen im Sinne des § 6 Absatz 1 des [Bundespersonalvertretungsgesetzes](../../laws/germany/bpersvg_2021.md).
+- **(3)** In den Fällen des § 71 Absatz 1 Satz 4 des [Bundespersonalvertretungsgesetzes](../../laws/germany/bpersvg_2021.md) ist der für die betroffene Dienststelle örtlich zuständige jeweilige Präsident des Oberverwaltungsgerichts oder ein von ihm Beauftragter, der die Befähigung zum Richteramt haben muss, Vorsitzender der Einigungsstelle.
 
 ### § 16  Institutionelle Übergangsregelungen
 

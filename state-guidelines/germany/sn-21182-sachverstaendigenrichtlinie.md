@@ -53,9 +53,9 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **2.** Sachverständige nach § 9 Abs. 2 und 3 [SächsBergVO](../../state-regulations/germany/sn-10946-saechsische-bergverordnung.md) bedürfen keiner Anerkennung durch das Sächsische Oberbergamt. Soweit diese einen Antrag auf Anerkennung beim Sächsischen Oberbergamt stellen, findet diese Richtlinie Anwendung.
 
-- **3.** Die Anerkennungsvoraussetzungen richten sich nach § 23a Abs. 5 der Bergverordnung für alle bergbaulichen Bereiche ([Allgemeine Bundesbergverordnung](https://www.revosax.sachsen.de/federal_laws/528/redirect) – ABBergV) vom 23. Oktober 1995 (BGBl. I S. 1466), die zuletzt durch Artikel 4 der Verordnung vom 18. Oktober 2017 (BGBl. I S. 3584 geändert worden ist. Für das Anerkennungsverfahren sind vorrangig die Vorschriften des § 23a [ABBergV](https://www.revosax.sachsen.de/federal_laws/528/redirect) und ergänzend die nachfolgenden Regelungen dieser Richtlinie zu beachten.
+- **3.** Die Anerkennungsvoraussetzungen richten sich nach § 23a Abs. 5 der Bergverordnung für alle bergbaulichen Bereiche ([Allgemeine Bundesbergverordnung](http://bundesrecht.juris.de/abbergv/) – ABBergV) vom 23. Oktober 1995 (BGBl. I S. 1466), die zuletzt durch Artikel 4 der Verordnung vom 18. Oktober 2017 (BGBl. I S. 3584 geändert worden ist. Für das Anerkennungsverfahren sind vorrangig die Vorschriften des § 23a [ABBergV](http://bundesrecht.juris.de/abbergv/) und ergänzend die nachfolgenden Regelungen dieser Richtlinie zu beachten.
 
-- **4.** Diese Richtlinie gilt nicht für durch den Unternehmer hinzugezogene außerbetriebliche Sachverständige nach § 2 Abs. 5 [ABBergV](https://www.revosax.sachsen.de/federal_laws/528/redirect), die keiner Anerkennung bedürfen.
+- **4.** Diese Richtlinie gilt nicht für durch den Unternehmer hinzugezogene außerbetriebliche Sachverständige nach § 2 Abs. 5 [ABBergV](http://bundesrecht.juris.de/abbergv/), die keiner Anerkennung bedürfen.
 
 ## II Sachverständigenfachgebiete
 
@@ -92,7 +92,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## IV Antragstellung
 
-- Der Antrag auf Anerkennung kann in schriftlicher oder elektronischer Form beim Sächsischen Oberbergamt gestellt werden und hat genaue Angaben zum Umfang der vorgesehenen Sachverständigentätigkeit zu enthalten. Das Anerkennungsverfahren kann über eine einheitliche Stelle nach den Vorschriften des Verwaltungsverfahrensgesetzes abgewickelt werden. Hat das Sächsische Oberbergamt nicht innerhalb einer Frist von drei Monaten nach Eingang der vollständigen Unterlagen über den Antrag entschieden und wurde die Frist durch das Sächsische Oberbergamt nicht verlängert, gilt die Anerkennung als erteilt; die Vorschriften des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect) zur Genehmigungsfiktion sind entsprechend anzuwenden.
+- Der Antrag auf Anerkennung kann in schriftlicher oder elektronischer Form beim Sächsischen Oberbergamt gestellt werden und hat genaue Angaben zum Umfang der vorgesehenen Sachverständigentätigkeit zu enthalten. Das Anerkennungsverfahren kann über eine einheitliche Stelle nach den Vorschriften des Verwaltungsverfahrensgesetzes abgewickelt werden. Hat das Sächsische Oberbergamt nicht innerhalb einer Frist von drei Monaten nach Eingang der vollständigen Unterlagen über den Antrag entschieden und wurde die Frist durch das Sächsische Oberbergamt nicht verlängert, gilt die Anerkennung als erteilt; die Vorschriften des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md) zur Genehmigungsfiktion sind entsprechend anzuwenden.
 
 ## V Einzureichende Unterlagen
 
@@ -105,7 +105,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **f)** bei Bewerbern, die in Unternehmen, denen sie angehören, als Sachverständige tätig werden sollen, eine Erklärung des Unternehmens, dass die Voraussetzungen nach Ziffer III Nr. 2 Buchstabe a bis c erfüllt sind und dass der Bewerber unabhängig von dem Management ist, das in irgendeiner Weise für einen Teil oder Aspekt zuständig ist oder war, der Gegenstand der Prüfungen durch den Sachverständigen sein soll,
   - **g)** Erklärung, ob im Fall der Anerkennung einer Veröffentlichung der unter II 4 dieser Richtlinie genannten Angaben auf der Liste der anerkannten Sachverständigen zugestimmt oder nicht zugestimmt wird.
 
-- **2.** Das Sächsische Oberbergamt prüft die Vollständigkeit des Antrags und fordert gegebenenfalls weitere Unterlagen nach. Ist der Antrag vollständig, teilt das Sächsische Oberbergamt dies dem Antragsteller mit. Dies gilt ebenfalls für die Verlängerung der Frist gemäß § 23a Abs. 5 Satz 3 [ABBergV](https://www.revosax.sachsen.de/federal_laws/528/redirect).
+- **2.** Das Sächsische Oberbergamt prüft die Vollständigkeit des Antrags und fordert gegebenenfalls weitere Unterlagen nach. Ist der Antrag vollständig, teilt das Sächsische Oberbergamt dies dem Antragsteller mit. Dies gilt ebenfalls für die Verlängerung der Frist gemäß § 23a Abs. 5 Satz 3 [ABBergV](http://bundesrecht.juris.de/abbergv/).
 
 - **3.** Zur Überprüfung der besonderen Sachkunde kann das Sächsische Oberbergamt insbesondere Referenzen einholen, sich vom Bewerber erarbeitete Gutachten vorlegen lassen und Stellungnahmen fachkundiger Dritter einholen.
 
@@ -121,9 +121,9 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## VII Verpflichtung
 
-- **1.** Sachverständige werden vor Aufnahme der Tätigkeit nach § 1 Abs. 1 Nr. 3 des [Verpflichtungsgesetzes](https://www.revosax.sachsen.de/federal_laws/420/redirect) durch das Sächsische Oberbergamt auf die gewissenhafte Erfüllung ihrer Obliegenheiten förmlich verpflichtet und auf die strafrechtlichen Folgen einer Pflichtverletzung eines für den öffentlichen Dienst besonders Verpflichteten nach § 11 Absatz 1 Nr. 4 [Strafgesetzbuch](https://www.revosax.sachsen.de/federal_laws/372/redirect) ([StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect)) hingewiesen. Über die Verpflichtung wird eine Niederschrift (Anlage 2) angefertigt. Der Sachverständige erhält eine Kopie dieser Niederschrift.
+- **1.** Sachverständige werden vor Aufnahme der Tätigkeit nach § 1 Abs. 1 Nr. 3 des [Verpflichtungsgesetzes](../../laws/germany/verpflg.md) durch das Sächsische Oberbergamt auf die gewissenhafte Erfüllung ihrer Obliegenheiten förmlich verpflichtet und auf die strafrechtlichen Folgen einer Pflichtverletzung eines für den öffentlichen Dienst besonders Verpflichteten nach § 11 Absatz 1 Nr. 4 [Strafgesetzbuch](../../laws/germany/stgb.md) ([StGB](../../laws/germany/stgb.md)) hingewiesen. Über die Verpflichtung wird eine Niederschrift (Anlage 2) angefertigt. Der Sachverständige erhält eine Kopie dieser Niederschrift.
 
-- **2.** Eine Verpflichtung entfällt, wenn der Sachverständige nachweist, dass er bereits nach dem [Verpflichtungsgesetz](https://www.revosax.sachsen.de/federal_laws/420/redirect) verpflichtet worden ist.
+- **2.** Eine Verpflichtung entfällt, wenn der Sachverständige nachweist, dass er bereits nach dem [Verpflichtungsgesetz](../../laws/germany/verpflg.md) verpflichtet worden ist.
 
 ## VIII Pflichten und Rechte der Sachverständigen
 

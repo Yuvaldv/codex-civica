@@ -34,23 +34,23 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 2 Strukturelle Anforderungen
 
-- Jede Einrichtung, die Teile der praktischen Ausbildung gemäß § 7 des [Pflegeberufegesetzes](https://www.revosax.sachsen.de/federal_laws/1067/redirect) vom 17. Juli 2017 (BGBl. I S. 2581), das zuletzt durch Artikel 16 des Gesetzes vom 15. August 2019 (BGBl. I S. 1307) geändert worden ist, in der jeweils geltenden Fassung, durchführt, muss die nachfolgend aufgeführten Anforderungen erfüllen:
+- Jede Einrichtung, die Teile der praktischen Ausbildung gemäß § 7 des [Pflegeberufegesetzes](../../laws/germany/pflbg.md) vom 17. Juli 2017 (BGBl. I S. 2581), das zuletzt durch Artikel 16 des Gesetzes vom 15. August 2019 (BGBl. I S. 1307) geändert worden ist, in der jeweils geltenden Fassung, durchführt, muss die nachfolgend aufgeführten Anforderungen erfüllen:
   - **1.** <sup>1</sup>Für jeden anwesenden Auszubildenden müssen
     - **a)** in Einrichtungen nach § 3 Nummer 1 jeweils zweieinhalb Pflegefachkräfte und
     - **b)** in Einrichtungen nach § 3 Nummer 2 und 3 jeweils zwei Pflegefachkräfte
       - beschäftigt oder eingesetzt sein.<sup>1</sup>
-  - **2.** <sup>1</sup>Die Einrichtung stellt sicher, dass die Ausbildung geplant und strukturiert auf der Grundlage des Ausbildungsplans nach § 6 Absatz 3 Satz 1 des [Pflegeberufegesetzes](https://www.revosax.sachsen.de/federal_laws/1067/redirect) erfolgt und die Ziele und Inhalte des Rahmenausbildungsplanes für den in der Einrichtung jeweils geplanten Einsatz nach Anlage 7 der [Pflegeberufe-Ausbildungs- und -Prüfungsverordnung](https://www.revosax.sachsen.de/federal_laws/1131/redirect) vom 2. Oktober 2018 (BGBl. I S. 1572), die durch Artikel 17 des Gesetzes vom 15. August 2019 (BGBl. I S. 1307) geändert worden ist, in der jeweils geltenden Fassung, erfüllt werden. <sup>2</sup>Wird ein Einsatz auf mehrere Einrichtungen aufgeteilt, reicht es aus, wenn die Einrichtung die Ziele und Inhalte des Rahmenausbildungsplanes nur für den bei ihr geplanten Teil des Einsatzes erfüllen kann. <sup>3</sup>Der Vertiefungseinsatz nach § 7 Absatz 4 des [Pflegeberufegesetzes](https://www.revosax.sachsen.de/federal_laws/1067/redirect) kann nicht auf mehrere Einrichtungen aufgeteilt werden.
-  - **3.** <sup>1</sup>Der Einrichtung steht eine ausreichende Anzahl an Praxisanleitern im Sinne von § 4 Absatz 2 der [Pflegeberufe-Ausbildungs- und -Prüfungsverordnung](https://www.revosax.sachsen.de/federal_laws/1131/redirect) zur Verfügung. <sup>2</sup>Ein Praxisanleiter, der mit 40 Wochenstunden beschäftigt ist, soll zur Durchführung der Praxisanleitung ohne entsprechende Freistellung für nicht mehr als drei, bei vollständiger Freistellung für nicht mehr als neun Auszubildende pro Woche zuständig sein.
+  - **2.** <sup>1</sup>Die Einrichtung stellt sicher, dass die Ausbildung geplant und strukturiert auf der Grundlage des Ausbildungsplans nach § 6 Absatz 3 Satz 1 des [Pflegeberufegesetzes](../../laws/germany/pflbg.md) erfolgt und die Ziele und Inhalte des Rahmenausbildungsplanes für den in der Einrichtung jeweils geplanten Einsatz nach Anlage 7 der [Pflegeberufe-Ausbildungs- und -Prüfungsverordnung](../../regulations/germany/pflaprv.md) vom 2. Oktober 2018 (BGBl. I S. 1572), die durch Artikel 17 des Gesetzes vom 15. August 2019 (BGBl. I S. 1307) geändert worden ist, in der jeweils geltenden Fassung, erfüllt werden. <sup>2</sup>Wird ein Einsatz auf mehrere Einrichtungen aufgeteilt, reicht es aus, wenn die Einrichtung die Ziele und Inhalte des Rahmenausbildungsplanes nur für den bei ihr geplanten Teil des Einsatzes erfüllen kann. <sup>3</sup>Der Vertiefungseinsatz nach § 7 Absatz 4 des [Pflegeberufegesetzes](../../laws/germany/pflbg.md) kann nicht auf mehrere Einrichtungen aufgeteilt werden.
+  - **3.** <sup>1</sup>Der Einrichtung steht eine ausreichende Anzahl an Praxisanleitern im Sinne von § 4 Absatz 2 der [Pflegeberufe-Ausbildungs- und -Prüfungsverordnung](../../regulations/germany/pflaprv.md) zur Verfügung. <sup>2</sup>Ein Praxisanleiter, der mit 40 Wochenstunden beschäftigt ist, soll zur Durchführung der Praxisanleitung ohne entsprechende Freistellung für nicht mehr als drei, bei vollständiger Freistellung für nicht mehr als neun Auszubildende pro Woche zuständig sein.
   - **4.** Wenn in der Einrichtung der praktische Teil der staatlichen Prüfung absolviert werden soll, müssen mindestens zwei Praxisanleiter zur Verfügung stehen.<sup>2</sup>
 
 ### § 3 Pflichteinsätze in der allgemeinen Pflege
 
 - Fachlich geeignet sind
-  - **1.** für den Pflichteinsatz in der allgemeinen Akutpflege in stationären Einrichtungen die zur Versorgung nach § 108 des [Fünften Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/352/redirect) zugelassenen Krankenhäuser,
-  - **2.** für den Pflichteinsatz in der allgemeinen Langzeitpflege in stationären Einrichtungen die zur Versorgung nach § 71 Absatz 2 und § 72 Absatz 1 des [Elften Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/357/redirect) zugelassenen stationären Pflegeeinrichtungen und
+  - **1.** für den Pflichteinsatz in der allgemeinen Akutpflege in stationären Einrichtungen die zur Versorgung nach § 108 des [Fünften Buches Sozialgesetzbuch](../../laws/germany/sgb_5.md) zugelassenen Krankenhäuser,
+  - **2.** für den Pflichteinsatz in der allgemeinen Langzeitpflege in stationären Einrichtungen die zur Versorgung nach § 71 Absatz 2 und § 72 Absatz 1 des [Elften Buches Sozialgesetzbuch](../../laws/germany/sgb_11.md) zugelassenen stationären Pflegeeinrichtungen und
   - **3.** für den Pflichteinsatz in der allgemeinen ambulanten Akut- und Langzeitpflege
-    - **a)** die zur Versorgung nach § 71 Absatz 1 und § 72 Absatz 1 des [Elften Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/357/redirect) zugelassenen ambulanten Pflegeeinrichtungen und
-    - **b)** die zur Versorgung nach § 37 des [Fünften Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/352/redirect) zugelassenen ambulanten Pflegeeinrichtungen.
+    - **a)** die zur Versorgung nach § 71 Absatz 1 und § 72 Absatz 1 des [Elften Buches Sozialgesetzbuch](../../laws/germany/sgb_11.md) zugelassenen ambulanten Pflegeeinrichtungen und
+    - **b)** die zur Versorgung nach § 37 des [Fünften Buches Sozialgesetzbuch](../../laws/germany/sgb_5.md) zugelassenen ambulanten Pflegeeinrichtungen.
 
 ### § 4 Pflichteinsatz im speziellen Bereich der pädiatrischen Versorgung
 
@@ -84,11 +84,11 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 6 Vertiefungseinsatz
 
 - **(1)** Fachlich geeignet für den Vertiefungseinsatz im Bereich eines Pflichteinsatzes sind die in den §§ 3 und 4 Absatz 1 sowie in § 5 Absatz 1 genannten Einrichtungen.
-- **(2)** Fachlich geeignet für den Vertiefungseinsatz in der allgemeinen ambulanten Akut- und Langzeitpflege mit der Ausrichtung auf den Bereich der ambulanten Langzeitpflege nach § 7 Absatz 4 Satz 2 des [Pflegeberufegesetzes](https://www.revosax.sachsen.de/federal_laws/1067/redirect) sind ausschließlich ambulante Pflegeeinrichtungen, die zur Versorgung nach § 71 Absatz 1 und § 72 Absatz 1 des [Elften Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/357/redirect) zugelassen sind.
+- **(2)** Fachlich geeignet für den Vertiefungseinsatz in der allgemeinen ambulanten Akut- und Langzeitpflege mit der Ausrichtung auf den Bereich der ambulanten Langzeitpflege nach § 7 Absatz 4 Satz 2 des [Pflegeberufegesetzes](../../laws/germany/pflbg.md) sind ausschließlich ambulante Pflegeeinrichtungen, die zur Versorgung nach § 71 Absatz 1 und § 72 Absatz 1 des [Elften Buches Sozialgesetzbuch](../../laws/germany/sgb_11.md) zugelassen sind.
 
 ### § 7 Weitere Einsätze
 
-- **(1)** Fachlich geeignet für die weiteren Einsätze sind neben den in den §§ 3 bis 6 genannten Einrichtungen alle Einrichtungen, in denen Kompetenzen entsprechend dem Ausbildungsziel nach § 5 des [Pflegeberufegesetzes](https://www.revosax.sachsen.de/federal_laws/1067/redirect) erworben werden können.
+- **(1)** Fachlich geeignet für die weiteren Einsätze sind neben den in den §§ 3 bis 6 genannten Einrichtungen alle Einrichtungen, in denen Kompetenzen entsprechend dem Ausbildungsziel nach § 5 des [Pflegeberufegesetzes](../../laws/germany/pflbg.md) erworben werden können.
 - **(2)** Sofern eine Einrichtung nicht dem § 3 unterfällt, gilt Folgendes:
   - **1.** § 2 Nummer 1 Buchstabe b gilt mit der Maßgabe, dass auch andere, zur Vermittlung der Ausbildungsinhalte geeignete Fachkräfte einbezogen werden können.
   - **2.** <sup>1</sup>Die Praxisanleitung kann durch andere entsprechend qualifizierte Fachkräfte sichergestellt werden. <sup>2</sup>Nichtakademisches Fachpersonal soll eine Berechtigung zur Ausbildung haben.
@@ -104,25 +104,25 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 9a Übergangsvorschriften nach § 31 Absatz 1 Satz 4 der Pflegeberufe-Ausbildungs- und -Prüfungsverordnung
 
-- Abweichend von § 31 Absatz 1 Satz 2 der [Pflegeberufe-Ausbildungs- und -Prüfungsverordnung](https://www.revosax.sachsen.de/federal_laws/1131/redirect) müssen die Praxisanleiterinnen und Praxisanleiter in der hochschulischen Pflegeausbildung nach dem [Pflegeberufegesetz](https://www.revosax.sachsen.de/federal_laws/1067/redirect) bis zum Ablauf des 31. Dezember 2029 nicht hochschulisch qualifiziert sein, wenn sie die Befähigung nach § 4 Absatz 2 und 3 der [Pflegeberufe-Ausbildungs- und -Prüfungsverordnung](https://www.revosax.sachsen.de/federal_laws/1131/redirect) besitzen.<sup>4</sup>
+- Abweichend von § 31 Absatz 1 Satz 2 der [Pflegeberufe-Ausbildungs- und -Prüfungsverordnung](../../regulations/germany/pflaprv.md) müssen die Praxisanleiterinnen und Praxisanleiter in der hochschulischen Pflegeausbildung nach dem [Pflegeberufegesetz](../../laws/germany/pflbg.md) bis zum Ablauf des 31. Dezember 2029 nicht hochschulisch qualifiziert sein, wenn sie die Befähigung nach § 4 Absatz 2 und 3 der [Pflegeberufe-Ausbildungs- und -Prüfungsverordnung](../../regulations/germany/pflaprv.md) besitzen.<sup>4</sup>
 
 ## Abschnitt 2 Finanzierungsgrundlagen im ambulanten Bereich
 
 ### § 10 Maßgebliche Punkte
 
-- <sup>1</sup>Für die Berechnung nach § 12 Absatz 3 Satz 1 der [Pflegeberufe-Ausbildungsfinanzierungsverordnung](https://www.revosax.sachsen.de/federal_laws/1054/redirect) vom 2. Oktober 2018 (BGBl. I S. 1622), in der jeweils geltenden Fassung, sind unabhängig von der Kostentragung maßgeblich die für Pflegesachleistungen nach § 36 des Elften Buches Sozialgesetzbuch und für die Beratung nach § 37 Absatz 3 des [Elften Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/357/redirect) von der jeweiligen ambulanten Pflegeeinrichtung im Vorjahr des Festsetzungszeitraums aufgrund des im Freistaat Sachsen geltenden Leistungskomplexsystems abgerechneten Punkte. <sup>2</sup>Nur diese Punkte sind gemäß § 11 Absatz 4 der [Pflegeberufe-Ausbildungsfinanzierungsverordnung](https://www.revosax.sachsen.de/federal_laws/1054/redirect) der zuständigen Stelle nach § 26 Absatz 4 des [Pflegeberufegesetzes](https://www.revosax.sachsen.de/federal_laws/1067/redirect) mitzuteilen.
+- <sup>1</sup>Für die Berechnung nach § 12 Absatz 3 Satz 1 der [Pflegeberufe-Ausbildungsfinanzierungsverordnung](../../regulations/germany/pflafinv.md) vom 2. Oktober 2018 (BGBl. I S. 1622), in der jeweils geltenden Fassung, sind unabhängig von der Kostentragung maßgeblich die für Pflegesachleistungen nach § 36 des Elften Buches Sozialgesetzbuch und für die Beratung nach § 37 Absatz 3 des [Elften Buches Sozialgesetzbuch](../../laws/germany/sgb_11.md) von der jeweiligen ambulanten Pflegeeinrichtung im Vorjahr des Festsetzungszeitraums aufgrund des im Freistaat Sachsen geltenden Leistungskomplexsystems abgerechneten Punkte. <sup>2</sup>Nur diese Punkte sind gemäß § 11 Absatz 4 der [Pflegeberufe-Ausbildungsfinanzierungsverordnung](../../regulations/germany/pflafinv.md) der zuständigen Stelle nach § 26 Absatz 4 des [Pflegeberufegesetzes](../../laws/germany/pflbg.md) mitzuteilen.
 
 ## Abschnitt 3 Statistische Erhebungen
 
 ### § 11 Ergänzende Erhebungsmerkmale zur Bundesstatistik
 
-- Bei den Erhebungen nach § 21 Absatz 2 Nummer 1 und § 22 Absatz 1 der [Pflegeberufe-Ausbildungsfinanzierungsverordnung](https://www.revosax.sachsen.de/federal_laws/1054/redirect) werden darüber hinausgehend Angaben zu folgenden Erhebungsmerkmalen erfasst:
-  - **1.** die Anzahl der Praxisanleiter mit berufspädagogischer Zusatzqualifikation nach § 4 Absatz 3 Satz 1 der [Pflegeberufe-Ausbildungs- und -Prüfungsverordnung](https://www.revosax.sachsen.de/federal_laws/1131/redirect),
-  - **2.** die Anzahl der Praxisanleiter mit einer Qualifikation nach § 4 Absatz 3 Satz 2 der [Pflegeberufe-Ausbildungs- und -Prüfungsverordnung](https://www.revosax.sachsen.de/federal_laws/1131/redirect).
+- Bei den Erhebungen nach § 21 Absatz 2 Nummer 1 und § 22 Absatz 1 der [Pflegeberufe-Ausbildungsfinanzierungsverordnung](../../regulations/germany/pflafinv.md) werden darüber hinausgehend Angaben zu folgenden Erhebungsmerkmalen erfasst:
+  - **1.** die Anzahl der Praxisanleiter mit berufspädagogischer Zusatzqualifikation nach § 4 Absatz 3 Satz 1 der [Pflegeberufe-Ausbildungs- und -Prüfungsverordnung](../../regulations/germany/pflaprv.md),
+  - **2.** die Anzahl der Praxisanleiter mit einer Qualifikation nach § 4 Absatz 3 Satz 2 der [Pflegeberufe-Ausbildungs- und -Prüfungsverordnung](../../regulations/germany/pflaprv.md).
 
 ### § 12 Anwendbare Vorschriften
 
-- Für das Verfahren gelten die §§ 23 bis 27 der [Pflegeberufe-Ausbildungsfinanzierungsverordnung](https://www.revosax.sachsen.de/federal_laws/1054/redirect) entsprechend.
+- Für das Verfahren gelten die §§ 23 bis 27 der [Pflegeberufe-Ausbildungsfinanzierungsverordnung](../../regulations/germany/pflafinv.md) entsprechend.
 
 ## Abschnitt 4 Übergangsregelungen
 
@@ -132,7 +132,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 14 Überleitung von Ausbildungen
 
-- Eine Überleitung von Ausbildungen nach dem Krankenpflege- oder dem Altenpflegegesetz in eine Ausbildung nach dem [Pflegeberufegesetz](https://www.revosax.sachsen.de/federal_laws/1067/redirect) ist nicht zulässig.
+- Eine Überleitung von Ausbildungen nach dem Krankenpflege- oder dem Altenpflegegesetz in eine Ausbildung nach dem [Pflegeberufegesetz](../../laws/germany/pflbg.md) ist nicht zulässig.
   - **1** § 2 Nummer 1 tritt entsprechend [Artikel 5 Absatz 2 der Verordnung vom 26.November 2019](https://www.revosax.sachsen.de/vorschrift/18477#x5) (SächsGVBl. S. 770) am 1. Januar 2023 in Kraft.
   - **2** § 2 geändert durch [Artikel 3 der Verordnung vom 2. November 2020](https://www.revosax.sachsen.de/vorschrift/18910#a3) (SächsGVBl. S. 627)
   - **3** § 5 geändert durch [Artikel 3 der Verordnung vom 2. November 2020](https://www.revosax.sachsen.de/vorschrift/18910#a3) (SächsGVBl. S. 627)

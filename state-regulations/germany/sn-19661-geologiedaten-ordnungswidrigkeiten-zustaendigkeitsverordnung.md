@@ -18,11 +18,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Vom 24. Juni 2022
 
-- Auf Grund des § 36 Absatz 2 Satz 1 des [Gesetzes über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect) in der Fassung der Bekanntmachung vom 19. Februar 1987 (BGBl. I S. 602) in Verbindung mit § 16 Nummer 1 der [Ordnungswidrigkeiten-Zuständigkeitsverordnung](https://www.revosax.sachsen.de/vorschrift/14024#p16) vom 16. Juni 2014 (SächsGVBl. S. 342) verordnet das Staatsministerium für Energie, Klimaschutz, Umwelt und Landwirtschaft:
+- Auf Grund des § 36 Absatz 2 Satz 1 des [Gesetzes über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md) in der Fassung der Bekanntmachung vom 19. Februar 1987 (BGBl. I S. 602) in Verbindung mit § 16 Nummer 1 der [Ordnungswidrigkeiten-Zuständigkeitsverordnung](https://www.revosax.sachsen.de/vorschrift/14024#p16) vom 16. Juni 2014 (SächsGVBl. S. 342) verordnet das Staatsministerium für Energie, Klimaschutz, Umwelt und Landwirtschaft:
 
 ### § 1 Zuständigkeit
 
-- Das Landesamt für Umwelt, Landwirtschaft und Geologie ist zuständig für die Verfolgung und Ahndung von Ordnungswidrigkeiten nach dem [Geologiedatengesetz](https://www.revosax.sachsen.de/federal_laws/1077/redirect) vom 19. Juni 2020 (BGBl. I S. 1387) in der jeweils geltenden Fassung, soweit es für den Vollzug nach § 1 der [Geologiedaten-Zuständigkeitsverordnung](https://www.revosax.sachsen.de/vorschrift/18926#p1) vom 20. November 2020 (SächsGVBl. S. 708) in der jeweils geltenden Fassung zuständig ist.
+- Das Landesamt für Umwelt, Landwirtschaft und Geologie ist zuständig für die Verfolgung und Ahndung von Ordnungswidrigkeiten nach dem [Geologiedatengesetz](../../laws/germany/geoldg.md) vom 19. Juni 2020 (BGBl. I S. 1387) in der jeweils geltenden Fassung, soweit es für den Vollzug nach § 1 der [Geologiedaten-Zuständigkeitsverordnung](https://www.revosax.sachsen.de/vorschrift/18926#p1) vom 20. November 2020 (SächsGVBl. S. 708) in der jeweils geltenden Fassung zuständig ist.
 
 ### § 2 Inkrafttreten
 

@@ -58,7 +58,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **a)** eine Baugenehmigung nach § 63 [SächsBO](https://www.revosax.sachsen.de/Text.link?stid=1110) erteilt ist oder
   - **b)** nach § 62 [SächsBO](https://www.revosax.sachsen.de/Text.link?stid=1110) genehmigungsfrei mit dem Vorhaben begonnen werden darf.
 
-- **5.** Die Vorgaben der Verordnung über energiesparenden Wärmeschutz und energiesparende Anlagentechnik bei Gebäuden ( [Energieeinsparverordnung](https://www.revosax.sachsen.de/federal_laws/151/redirect)  – [EnEV](https://www.revosax.sachsen.de/federal_laws/151/redirect)) vom 24. Juli 2007 (BGBl. I S. 1519), die durch Verordnung vom 29. April 2009 (BGBl. I S. 954) geändert worden ist, in der jeweils geltenden Fassung, sind einzuhalten.
+- **5.** Die Vorgaben der Verordnung über energiesparenden Wärmeschutz und energiesparende Anlagentechnik bei Gebäuden ( [Energieeinsparverordnung](http://www.gesetze-im-internet.de/enev_2007)  – [EnEV](http://www.gesetze-im-internet.de/enev_2007)) vom 24. Juli 2007 (BGBl. I S. 1519), die durch Verordnung vom 29. April 2009 (BGBl. I S. 954) geändert worden ist, in der jeweils geltenden Fassung, sind einzuhalten.
 
 - **6.** Der Eigenanteil beträgt 1 000 EUR.
 
@@ -102,7 +102,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **3.** Für ab 1. Dezember 2010 beauftragte Maßnahmen ist in Abweichung von Nummer 3 ANBest-P bei Zuwendungen ab 50 000 EUR bis zu 300 000 EUR die Einholung von mindestens drei vergleichbaren Angeboten fachkundiger und leistungsfähiger Anbieter und eine entsprechende Begründung der Entscheidung ausreichend, wenn
   - **a)** dadurch dokumentiert wird, dass die Vergabe nach Wettbewerbsgesichtspunkten und wirtschaftlichen Bedingungen erfolgt ist,
   - **b)** Zuwendungsempfänger eine natürliche Person, eine Personengesellschaft oder eine juristische Person des privaten Rechts ist und
-  - **c)** kein Fall des § 98 Nr. 2 bis 6 des [Gesetzes gegen Wettbewerbsbeschränkungen](https://www.revosax.sachsen.de/federal_laws/879/redirect) (  [GWB](https://www.revosax.sachsen.de/federal_laws/879/redirect)) in der Fassung der Bekanntmachung vom 15. Juli 2005 (BGBl. I S. 2114, 2009 I S. 3850), das zuletzt durch Artikel 13 Abs. 21 des Gesetzes vom 25. Mai 2009 (BGBl. I S. 1102, 1136) geändert worden ist, in der jeweils geltenden Fassung vorliegt. Sofern im Ausnahmefall weniger als drei Angebote eingeholt werden sollen, bedarf dies der vorherigen Bestätigung durch die Bewilligungsstelle.
+  - **c)** kein Fall des § 98 Nr. 2 bis 6 des [Gesetzes gegen Wettbewerbsbeschränkungen](../../laws/germany/gwb.md) (  [GWB](../../laws/germany/gwb.md)) in der Fassung der Bekanntmachung vom 15. Juli 2005 (BGBl. I S. 2114, 2009 I S. 3850), das zuletzt durch Artikel 13 Abs. 21 des Gesetzes vom 25. Mai 2009 (BGBl. I S. 1102, 1136) geändert worden ist, in der jeweils geltenden Fassung vorliegt. Sofern im Ausnahmefall weniger als drei Angebote eingeholt werden sollen, bedarf dies der vorherigen Bestätigung durch die Bewilligungsstelle.
 
 - **4.** Bei Förderdarlehen über 50 000 EUR ist das gesamte Darlehen im Grundbuch an rangbereiter Stelle zu Gunsten der Sächsischen Aufbaubank – Förderbank – (SAB) dinglich zu sichern. Es können im Einzelfall zusätzliche Sicherheiten verlangt werden.
 

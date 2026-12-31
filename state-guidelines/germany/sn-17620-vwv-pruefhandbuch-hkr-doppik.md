@@ -876,8 +876,8 @@ generated_by: "pipeline/germany/saxony.py"
 - **1.** Das Programm ermöglicht die Berechnung von Verzugszinsen für privatrechtliche Forderungen, die nach Fälligkeit beglichen wurden, unter Berücksichtigung
   - **1.** des Wertstellungsdatums der Zahlung zum Forderungsausgleich,
   - **2.** der Anzahl von Tagen des Verzugs,
-  - **3.** des Verzugszinssatzes gemäß § 288 Absatz 1 des [Bürgerlichen Gesetzbuches](https://www.revosax.sachsen.de/federal_laws/94/redirect) bei Verbrauchergeschäften,
-  - **4.** des Verzugszinssatzes gemäß § 288 Absatz 2 des [Bürgerlichen Gesetzbuches](https://www.revosax.sachsen.de/federal_laws/94/redirect) bei Handelsgeschäften,
+  - **3.** des Verzugszinssatzes gemäß § 288 Absatz 1 des [Bürgerlichen Gesetzbuches](../../laws/germany/bgb.md) bei Verbrauchergeschäften,
+  - **4.** des Verzugszinssatzes gemäß § 288 Absatz 2 des [Bürgerlichen Gesetzbuches](../../laws/germany/bgb.md) bei Handelsgeschäften,
   - **5.** des nach § 33 der Sächsischen Kommunalhaushaltsverordnung festlegbaren Mindestbetrags für die nach Nummern 1 bis 4 ermittelten Verzugszinsen.
     - Kriteriennummer: KRKP39
 

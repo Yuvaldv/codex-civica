@@ -24,8 +24,8 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1
 
-- **(1)** Zuständige Landesbehörde für die Erklärung des Einvernehmens zur Wahrung der Belange der Landeskultur und der Wasserwirtschaft nach den §§ 4 und 14 Abs. 3 des [Bundeswasserstraßengesetzes](https://www.revosax.sachsen.de/federal_laws/432/redirect) ([WaStrG](https://www.revosax.sachsen.de/federal_laws/432/redirect)) in der Fassung der Bekanntmachung vom 23. August 1990 (BGBl. I S. 1818), zuletzt geändert durch Artikel 4 des Gesetzes vom 6. Juni 1995 (BGBl. S. 778), ist die Landesdirektion.
-- **(2)** Zuständige Landesbehörde für die Erklärung des Einvernehmens zur Planung und Linienführung von Bundeswasserstraßen gemäß § 13 Abs. 1 [WaStrG](https://www.revosax.sachsen.de/federal_laws/432/redirect) ist das Sächsische Staatsministerium für Wirtschaft und Arbeit; es handelt im Einvernehmen mit dem Sächsischen Staatsministerium für Umwelt und Landesentwicklung als oberster Landesplanungsbehörde sowie im Benehmen mit dem Sächsischen Staatsministerium für Landwirtschaft, Ernährung und Forsten.  <sup>2</sup>
+- **(1)** Zuständige Landesbehörde für die Erklärung des Einvernehmens zur Wahrung der Belange der Landeskultur und der Wasserwirtschaft nach den §§ 4 und 14 Abs. 3 des [Bundeswasserstraßengesetzes](../../laws/germany/wastrg.md) ([WaStrG](../../laws/germany/wastrg.md)) in der Fassung der Bekanntmachung vom 23. August 1990 (BGBl. I S. 1818), zuletzt geändert durch Artikel 4 des Gesetzes vom 6. Juni 1995 (BGBl. S. 778), ist die Landesdirektion.
+- **(2)** Zuständige Landesbehörde für die Erklärung des Einvernehmens zur Planung und Linienführung von Bundeswasserstraßen gemäß § 13 Abs. 1 [WaStrG](../../laws/germany/wastrg.md) ist das Sächsische Staatsministerium für Wirtschaft und Arbeit; es handelt im Einvernehmen mit dem Sächsischen Staatsministerium für Umwelt und Landesentwicklung als oberster Landesplanungsbehörde sowie im Benehmen mit dem Sächsischen Staatsministerium für Landwirtschaft, Ernährung und Forsten.  <sup>2</sup>
 
 ### § 2
 

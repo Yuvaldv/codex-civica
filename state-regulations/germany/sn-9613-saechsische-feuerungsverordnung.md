@@ -238,7 +238,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **3.** dürfen mit ihren Fußböden nicht allseitig unterhalb der Geländeoberfläche liegen,
   - **4.** dürfen in ihren Fußböden keine Öffnungen haben,
   - **5.** müssen an ihren Zugängen mit der Aufschrift „FLÜSSIGGASANLAGE“ gekennzeichnet sein und
-  - **6.** dürfen nur mit elektrischen Anlagen ausgestattet sein, die den Anforderungen von § 34 des [Produktsicherheitsgesetzes](https://www.revosax.sachsen.de/federal_laws/491/redirect) vom 8. November 2011 (BGBl. I S. 2178, 2179; 2012 I S. 131), das durch Artikel 435 der Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist, in der jeweils geltenden Fassung, für elektrische Anlagen in explosionsgefährdeten Räumen entsprechen.
+  - **6.** dürfen nur mit elektrischen Anlagen ausgestattet sein, die den Anforderungen von § 34 des [Produktsicherheitsgesetzes](../../laws/germany/prodsg_2021.md) vom 8. November 2011 (BGBl. I S. 2178, 2179; 2012 I S. 131), das durch Artikel 435 der Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist, in der jeweils geltenden Fassung, für elektrische Anlagen in explosionsgefährdeten Räumen entsprechen.
 - **(5)** <sup>1</sup>Brennstofflagerräume für Holzpellets müssen vor dem Betreten ausreichend gelüftet werden können. <sup>2</sup>Die Zugänge sind mit der Aufschrift „Holzpelletlagerraum – Lebensgefahr durch giftige Gase – Vor Betreten ausreichend lüften!“ zu kennzeichnen. <sup>3</sup>Absatz 4 Nummer 6 gilt entsprechend.<sup>10</sup>
 
 ### § 12  Brennstofflagerung außerhalb von Brennstofflagerräumen
@@ -255,7 +255,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 13  Flüssiggasanlagen und Dampfkesselanlagen
 
-- **(1)** <sup>1</sup>Für Flüssiggasanlagen und Dampfkesselanlagen, die weder gewerblichen noch wirtschaftlichen Zwecken dienen und in deren Gefahrenbereich auch keine Arbeitnehmer beschäftigt werden, gelten die materiellen Anforderungen und Festlegungen über erstmalige Prüfungen vor Inbetriebnahme und wiederkehrende Prüfungen der aufgrund des § 34 des [Produktsicherheitsgesetzes](https://www.revosax.sachsen.de/federal_laws/491/redirect) erlassenen Vorschriften entsprechend. <sup>2</sup>Dies gilt nicht für die in diesen Vorschriften genannten Flüssiggasanlagen und Dampfkesselanlagen, auf die diese Vorschriften keine Anwendung finden. <sup>3</sup>Eine sicherheitstechnische Bewertung der Anlagen zur Ermittlung der Prüffristen ist nicht erforderlich; es gelten die Höchstfristen.
+- **(1)** <sup>1</sup>Für Flüssiggasanlagen und Dampfkesselanlagen, die weder gewerblichen noch wirtschaftlichen Zwecken dienen und in deren Gefahrenbereich auch keine Arbeitnehmer beschäftigt werden, gelten die materiellen Anforderungen und Festlegungen über erstmalige Prüfungen vor Inbetriebnahme und wiederkehrende Prüfungen der aufgrund des § 34 des [Produktsicherheitsgesetzes](../../laws/germany/prodsg_2021.md) erlassenen Vorschriften entsprechend. <sup>2</sup>Dies gilt nicht für die in diesen Vorschriften genannten Flüssiggasanlagen und Dampfkesselanlagen, auf die diese Vorschriften keine Anwendung finden. <sup>3</sup>Eine sicherheitstechnische Bewertung der Anlagen zur Ermittlung der Prüffristen ist nicht erforderlich; es gelten die Höchstfristen.
 - **(2)** Zuständige Behörden im Sinne der Vorschriften nach Absatz 1 sind die unteren Bauaufsichtsbehörden.<sup>12</sup>
 
 ### § 14 Übergangsvorschrift
@@ -268,7 +268,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **5** § 6 geändert durch [Artikel 2 der Verordnung vom 4. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18558#x2) (SächsGVBl. 2020 S. 2)
   - **6** § 7 geändert durch [Artikel 2 der Verordnung vom 13. Juli 2011](https://www.revosax.sachsen.de/Text.link?stid=14738) (SächsGVBl. S. 312, 317) und durch [Artikel 2 der Verordnung vom 4. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18558#x2) (SächsGVBl. 2020 S. 2)
   - **7** § 8 neu gefasst durch [Artikel 2 der Verordnung vom 13. Juli 2011](https://www.revosax.sachsen.de/Text.link?stid=14738) (SächsGVBl. S. 312, 317) und geändert durch [Artikel 2 der Verordnung vom 4. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18558#x2) (SächsGVBl. 2020 S. 2)
-  - **8** § 9 geändert durch [Artikel 2 der Verordnung vom 4. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18558#x2) (SächsGVBl. 2020 S. 2) und durch [Verordnung vom 18. März 2020](https://www.revosax.sachsen.de/vorschrift/18651) (SächsGVBl. S. 134)
+  - **8** § 9 geändert durch [Artikel 2 der Verordnung vom 4. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18558#x2) (SächsGVBl. 2020 S. 2) und durch [Verordnung vom 18. März 2020](./sn-18651-aend-saechsfeuvo.md) (SächsGVBl. S. 134)
   - **9** § 10 geändert durch [Artikel 2 der Verordnung vom 4. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18558#x2) (SächsGVBl. 2020 S. 2)
   - **10** § 11 geändert durch [Artikel 2 der Verordnung vom 4. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18558#x2) (SächsGVBl. 2020 S. 2)
   - **11** § 12 geändert durch [Artikel 2 der Verordnung vom 4. Dezember 2019](https://www.revosax.sachsen.de/vorschrift/18558#x2) (SächsGVBl. 2020 S. 2)

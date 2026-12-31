@@ -53,7 +53,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 5  Informationsübermittlung
 
-- **(1)** <sup>1</sup>Zur Erfüllung der der nationalen Kontaktstelle gemäß Artikel 6 Abs. 3 der Richtlinie 2011/24/EU obliegenden Informationspflichten über Gesundheitsdienstleister stellen Gesundheitsdienstleister die dafür erforderlichen Informationen den in § 219d Abs. 1 Satz 3 des [Fünften Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/352/redirect) ([SGB V](https://www.revosax.sachsen.de/federal_laws/352/redirect)) – Gesetzliche Krankenversicherung – (Artikel 1 des Gesetzes vom 20. Dezember 1988, BGBl. I S. 2477, 2482), das zuletzt durch Artikel 1 des Gesetzes vom 22. Dezember 2013 (BGBl. I S. 4382) geändert worden ist, in der jeweils geltenden Fassung, genannten Organisationen auf Anfrage zur Verfügung. <sup>2</sup>Das gilt nicht, soweit die nationale Kontaktstelle im Sinne von § 219d [SGB V](https://www.revosax.sachsen.de/federal_laws/352/redirect) diese Informationen bereits anderweitig erhalten hat.
+- **(1)** <sup>1</sup>Zur Erfüllung der der nationalen Kontaktstelle gemäß Artikel 6 Abs. 3 der Richtlinie 2011/24/EU obliegenden Informationspflichten über Gesundheitsdienstleister stellen Gesundheitsdienstleister die dafür erforderlichen Informationen den in § 219d Abs. 1 Satz 3 des [Fünften Buches Sozialgesetzbuch](../../laws/germany/sgb_5.md) ([SGB V](../../laws/germany/sgb_5.md)) – Gesetzliche Krankenversicherung – (Artikel 1 des Gesetzes vom 20. Dezember 1988, BGBl. I S. 2477, 2482), das zuletzt durch Artikel 1 des Gesetzes vom 22. Dezember 2013 (BGBl. I S. 4382) geändert worden ist, in der jeweils geltenden Fassung, genannten Organisationen auf Anfrage zur Verfügung. <sup>2</sup>Das gilt nicht, soweit die nationale Kontaktstelle im Sinne von § 219d [SGB V](../../laws/germany/sgb_5.md) diese Informationen bereits anderweitig erhalten hat.
 - **(2)** Die für die Aufsicht und Überwachung der Berufsausübungsberechtigung von Angehörigen der Gesundheitsberufe zuständigen Behörden beantworten Anfragen gemäß Artikel 10 Abs. 4 Satz 1 der Richtlinie 2011/24/EU.
 
 ## Anlage (zu § 2 Abs. 5)
@@ -92,32 +92,32 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Orthoptisten
 
-- Altenpfleger, soweit sie Einrichtungen der häuslichen Krankenpflege (§ 37 [SGB V](https://www.revosax.sachsen.de/federal_laws/352/redirect)) leiten
+- Altenpfleger, soweit sie Einrichtungen der häuslichen Krankenpflege (§ 37 [SGB V](../../laws/germany/sgb_5.md)) leiten
 
 - als juristische Personen:
 
-- Medizinische Versorgungseinrichtungen (§ 95 [SGB V](https://www.revosax.sachsen.de/federal_laws/352/redirect))
+- Medizinische Versorgungseinrichtungen (§ 95 [SGB V](../../laws/germany/sgb_5.md))
 
 - Praxisgemeinschaften, Berufsausübungsgemeinschaften, Praxisnetze (abhängig von der Rechtsform)
 
 - Krankenhäuser
 
-- Vorsorge- und Rehabilitationseinrichtungen (§ 107 Abs. 2 SGB V in Verbindung mit den §§ 111, 111a, 111c [SGB V](https://www.revosax.sachsen.de/federal_laws/352/redirect))
+- Vorsorge- und Rehabilitationseinrichtungen (§ 107 Abs. 2 SGB V in Verbindung mit den §§ 111, 111a, 111c [SGB V](../../laws/germany/sgb_5.md))
 
-- Praxiskliniken (§ 115 Abs. 2 Nr. 1 [SGB V](https://www.revosax.sachsen.de/federal_laws/352/redirect))
+- Praxiskliniken (§ 115 Abs. 2 Nr. 1 [SGB V](../../laws/germany/sgb_5.md))
 
-- Hochschulambulanzen (§ 117 SGB V), psychiatrische Institutsambulanzen (§ 118 SGB V), geriatrische Institutsambulanzen (§ 118a [SGB V](https://www.revosax.sachsen.de/federal_laws/352/redirect))
+- Hochschulambulanzen (§ 117 SGB V), psychiatrische Institutsambulanzen (§ 118 SGB V), geriatrische Institutsambulanzen (§ 118a [SGB V](../../laws/germany/sgb_5.md))
 
-- von Hebammen oder Entbindungspflegern geleitete Einrichtungen (zum Beispiel Geburtshäuser) (§ 134a [SGB V](https://www.revosax.sachsen.de/federal_laws/352/redirect))
+- von Hebammen oder Entbindungspflegern geleitete Einrichtungen (zum Beispiel Geburtshäuser) (§ 134a [SGB V](../../laws/germany/sgb_5.md))
 
-- Einrichtungen der häuslichen Krankenpflege (§ 37 [SGB V](https://www.revosax.sachsen.de/federal_laws/352/redirect))
+- Einrichtungen der häuslichen Krankenpflege (§ 37 [SGB V](../../laws/germany/sgb_5.md))
 
-- Einrichtungen, die spezialisierte ambulante Palliativversorgung erbringen (§ 37b [SGB V](https://www.revosax.sachsen.de/federal_laws/352/redirect))
+- Einrichtungen, die spezialisierte ambulante Palliativversorgung erbringen (§ 37b [SGB V](../../laws/germany/sgb_5.md))
 
-- sozialpädiatrische Zentren (§ 119 [SGB V](https://www.revosax.sachsen.de/federal_laws/352/redirect))
+- sozialpädiatrische Zentren (§ 119 [SGB V](../../laws/germany/sgb_5.md))
 
-- Einrichtungen der Behindertenhilfe sowie stationäre Pflegeeinrichtungen, soweit sie ambulant behandeln (§§ 119a, 119b [SGB V](https://www.revosax.sachsen.de/federal_laws/352/redirect))
+- Einrichtungen der Behindertenhilfe sowie stationäre Pflegeeinrichtungen, soweit sie ambulant behandeln (§§ 119a, 119b [SGB V](../../laws/germany/sgb_5.md))
 
-- Pflegeeinrichtungen, soweit sie nach den §§ 63, 64 und 65 [SGB V](https://www.revosax.sachsen.de/federal_laws/352/redirect) behandeln
+- Pflegeeinrichtungen, soweit sie nach den §§ 63, 64 und 65 [SGB V](../../laws/germany/sgb_5.md) behandeln
 
-- Dienste und Einrichtungen, die medizinische Leistungen zur Früherkennung und Frühförderung behinderter und von Behinderung bedrohter Kinder nach § 26 Abs. 2 Nr. 2 in Verbindung mit § 30 des [Neunten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect) ([SGB IX](https://www.revosax.sachsen.de/federal_laws/351/redirect)) – Rehabilitation und Teilhabe behinderter Menschen – (Artikel 1 des Gesetzes vom 19. Juni 2001, BGBl. I S. 1046, 1047), das zuletzt durch Artikel 3 des Gesetzes vom 14. Dezember 2012 (BGBl. I S. 2598) geändert worden ist, in der jeweils geltenden Fassung, erbringen
+- Dienste und Einrichtungen, die medizinische Leistungen zur Früherkennung und Frühförderung behinderter und von Behinderung bedrohter Kinder nach § 26 Abs. 2 Nr. 2 in Verbindung mit § 30 des [Neunten Buches Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md) ([SGB IX](../../laws/germany/sgb_9_2018.md)) – Rehabilitation und Teilhabe behinderter Menschen – (Artikel 1 des Gesetzes vom 19. Juni 2001, BGBl. I S. 1046, 1047), das zuletzt durch Artikel 3 des Gesetzes vom 14. Dezember 2012 (BGBl. I S. 2598) geändert worden ist, in der jeweils geltenden Fassung, erbringen

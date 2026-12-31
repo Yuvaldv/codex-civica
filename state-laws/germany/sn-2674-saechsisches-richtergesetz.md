@@ -16,7 +16,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## Sächsisches Gesetz über die Rechtsstellung der Richterinnen und Richter sowie Staatsanwältinnen und Staatsanwälte (Sächsisches Richtergesetz – SächsRiG)
 
-- erlassen als Artikel 2 des [Gesetzes zur Änderung des sächsischen Nachbar- sowie Richter- und Staatsanwaltsrechts](https://www.revosax.sachsen.de/vorschrift/20109)
+- erlassen als Artikel 2 des [Gesetzes zur Änderung des sächsischen Nachbar- sowie Richter- und Staatsanwaltsrechts](./sn-20109-g-aend-saechsnrg-und-saechsrig.md)
 
 - 4\. Juli 2023
 
@@ -149,11 +149,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 3 Geltung des Beamtenrechts
 
-- Soweit das [Deutsche Richtergesetz](https://www.revosax.sachsen.de/federal_laws/130/redirect) in der Fassung der Bekanntmachung vom 19. April 1972 (BGBl. I S. 713), das zuletzt durch Artikel 4 des Gesetzes vom 25. Juni 2021 (BGBl. I S. 2154) geändert worden ist, in der jeweils geltenden Fassung, und dieses Gesetz nichts Anderes bestimmen, gelten für die Rechtsverhältnisse der Richterinnen und Richter die Vorschriften für Beamtinnen und Beamte des Freistaates Sachsen entsprechend.
+- Soweit das [Deutsche Richtergesetz](../../laws/germany/drig.md) in der Fassung der Bekanntmachung vom 19. April 1972 (BGBl. I S. 713), das zuletzt durch Artikel 4 des Gesetzes vom 25. Juni 2021 (BGBl. I S. 2154) geändert worden ist, in der jeweils geltenden Fassung, und dieses Gesetz nichts Anderes bestimmen, gelten für die Rechtsverhältnisse der Richterinnen und Richter die Vorschriften für Beamtinnen und Beamte des Freistaates Sachsen entsprechend.
 
 ### § 4 Richtereid
 
-- **(1)** Die Richterin oder der Richter hat in öffentlicher Sitzung eines Gerichts folgenden Eid zu leisten: „Ich schwöre, das Richteramt getreu dem [Grundgesetz](https://www.revosax.sachsen.de/federal_laws/215/redirect) für die Bundesrepublik Deutschland, getreu der Verfassung des Freistaates Sachsen und getreu dem Gesetz auszuführen, nach bestem Wissen und Gewissen ohne Ansehen der Person zu urteilen und nur der Wahrheit und Gerechtigkeit zu dienen.“
+- **(1)** Die Richterin oder der Richter hat in öffentlicher Sitzung eines Gerichts folgenden Eid zu leisten: „Ich schwöre, das Richteramt getreu dem [Grundgesetz](../../laws/germany/gg.md) für die Bundesrepublik Deutschland, getreu der Verfassung des Freistaates Sachsen und getreu dem Gesetz auszuführen, nach bestem Wissen und Gewissen ohne Ansehen der Person zu urteilen und nur der Wahrheit und Gerechtigkeit zu dienen.“
 - **(2)** Der Eid kann auch mit der Beteuerung „So wahr mir Gott helfe“ geleistet werden.
 
 ### § 5 Altersgrenze
@@ -161,7 +161,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(1)** <sup>1</sup>Die Richterin oder der Richter auf Lebenszeit tritt mit Ablauf des Monats in den Ruhestand, in dem sie oder er das 67. Lebensjahr vollendet. <sup>2</sup>Die Richterin oder der Richter auf Lebenszeit, die oder der vor dem 1. Januar 1947 geboren ist, tritt mit Ablauf des Monats in den Ruhestand, in dem sie oder er das 65. Lebensjahr vollendet. <sup>3</sup>Die Richterin oder der Richter auf Lebenszeit, die oder der nach dem 31. Dezember 1946, aber vor dem 1. Januar 1964 geboren ist, tritt mit Ablauf des Monats in den Ruhestand, in dem sie oder er das in der Tabelle (Anlage) genannte jeweils maßgebliche Lebensalter erreicht.
 - **(2)** <sup>1</sup>Der Eintritt in den Ruhestand kann vorbehaltlich Satz 2 nicht hinausgeschoben werden. <sup>2</sup>Wenn es im dienstlichen Interesse liegt, kann die Stelle, die für die Ernennung zuständig wäre, für Richterinnen und Richter auf Lebenszeit mit Zustimmung oder auf Antrag der Richterin oder des Richters den Eintritt in den Ruhestand für eine bestimmte Frist, die jeweils ein Jahr und insgesamt drei Jahre nicht übersteigen darf, hinausschieben. <sup>3</sup>In diesen Fällen findet § 63 des [Sächsischen Besoldungsgesetzes](https://www.revosax.sachsen.de/vorschrift/20122#p63) vom 6. Juli 2023 (SächsGVBl. S. 467, 476), das durch Artikel 10 des Gesetzes vom 6. Juli 2023 (SächsGVBl. S. 467) geändert worden ist, in der jeweils geltenden Fassung, Anwendung.
 - **(3)** <sup>1</sup>Eine Richterin oder ein Richter auf Lebenszeit, die oder der das 63. Lebensjahr vollendet hat, ist auf eigenen Antrag in den Ruhestand zu versetzen. <sup>2</sup>Für Richterinnen und Richter auf Lebenszeit der Geburtsjahrgänge 1958 bis 1961 gilt § 90 Absatz 7 des [Sächsischen Beamtenversorgungsgesetzes](https://www.revosax.sachsen.de/vorschrift/20123#p90) vom 6. Juli 2023 (SächsGVBl. S. 467, 510), in der jeweils geltenden Fassung.
-- **(4)** Eine Richterin oder ein Richter auf Lebenszeit, die oder der das 60. Lebensjahr vollendet hat und schwerbehindert im Sinne des § 2 Absatz 2 des [Neunten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect) ist, ist auf eigenen Antrag in den Ruhestand zu versetzen.<sup>1</sup>
+- **(4)** Eine Richterin oder ein Richter auf Lebenszeit, die oder der das 60. Lebensjahr vollendet hat und schwerbehindert im Sinne des § 2 Absatz 2 des [Neunten Buches Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md) ist, ist auf eigenen Antrag in den Ruhestand zu versetzen.<sup>1</sup>
 
 ### § 6 Dienstliche Beurteilung
 
@@ -187,7 +187,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(1)** <sup>1</sup>Einer Richterin oder einem Richter ist auf Antrag, wenn zwingende dienstliche Gründe nicht entgegenstehen, Urlaub ohne Dienstbezüge bis zur Dauer von 15 Jahren oder Teilzeitbeschäftigung bis zur Hälfte des regelmäßigen Dienstes zu bewilligen, wenn sie oder er
   - **1.** mindestens ein Kind unter 18 Jahren oder
   - **2.** einen nach ärztlichem Gutachten oder durch Vorlage einer Bescheinigung der Pflegekasse oder des Medizinischen Dienstes der Krankenversicherung oder einer entsprechenden Bescheinigung einer privaten Pflegeversicherung pflegebedürftigen sonstigen nahen Angehörigen im Sinne des § 3 in Verbindung mit § 66 Absatz 2 Satz 1 des [Sächsischen Beamtengesetzes](https://www.revosax.sachsen.de/vorschrift/13871#p66) vom 18. Dezember 2013 (SächsGVBl. S. 970, 971), das zuletzt durch Artikel 1 des Gesetzes vom 16. Juni 2023 (SächsGVBl. S. 418) geändert worden ist, in der jeweils geltenden Fassung,
-- tatsächlich betreut oder pflegt. <sup>2</sup>Satz 1 Nummer 2 gilt bei einer Erkrankung einer oder eines nahen Angehörigen in den Fällen des § 3 Absatz 6 Satz 1 des [Pflegezeitgesetzes](https://www.revosax.sachsen.de/federal_laws/709/redirect) vom 28. Mai 2008 (BGBl. I S. 874, 896), das zuletzt durch Artikel 2 des Gesetzes vom 19. Dezember 2022 (BGBl. I S. 2510) geändert worden ist, in der jeweils geltenden Fassung, entsprechend mit der Maßgabe, dass der Nachweis durch ärztliches Zeugnis zu erbringen ist. <sup>3</sup>Der Wegfall der Gründe nach Satz 1 ist unverzüglich mitzuteilen.
+- tatsächlich betreut oder pflegt. <sup>2</sup>Satz 1 Nummer 2 gilt bei einer Erkrankung einer oder eines nahen Angehörigen in den Fällen des § 3 Absatz 6 Satz 1 des [Pflegezeitgesetzes](../../laws/germany/pflegezg.md) vom 28. Mai 2008 (BGBl. I S. 874, 896), das zuletzt durch Artikel 2 des Gesetzes vom 19. Dezember 2022 (BGBl. I S. 2510) geändert worden ist, in der jeweils geltenden Fassung, entsprechend mit der Maßgabe, dass der Nachweis durch ärztliches Zeugnis zu erbringen ist. <sup>3</sup>Der Wegfall der Gründe nach Satz 1 ist unverzüglich mitzuteilen.
 - **(2)** <sup>1</sup>Der Antrag auf Verlängerung einer Dienstermäßigung oder eines Urlaubs ist spätestens drei Monate vor Ablauf des Bewilligungszeitraums zu stellen. <sup>2</sup>Er soll sich in der Regel auf einen Zeitraum von mindestens sechs Monaten erstrecken.
 - **(3)** <sup>1</sup>Anträge nach Absatz 1 sind nur zu bewilligen, wenn die Richterin oder der Richter zugleich zustimmt, mit Beginn oder bei Änderung des Umfangs oder bei Beendigung der Ermäßigung des Dienstes oder der Beurlaubung auch in einem anderen Richteramt derselben Gerichtsbarkeit verwendet zu werden. <sup>2</sup>Bei der Entscheidung über die Verwendung in einem anderen Richteramt derselben Gerichtsbarkeit werden auch die persönlichen Belange der Richterin oder des Richters berücksichtigt.
 - **(4)** <sup>1</sup>Anzeigepflichtige Nebentätigkeiten und Tätigkeiten nach § 3 in Verbindung mit § 101 Absatz 3 Satz 1 Nummer 1 des [Sächsischen Beamtengesetzes](https://www.revosax.sachsen.de/vorschrift/13871#p101) sind für den Zeitraum der Teilzeitbeschäftigung oder Beurlaubung der Bewilligungsbehörde anzuzeigen. <sup>2</sup>Diese ist für die Aufgaben nach § 3 in Verbindung mit § 106 des [Sächsischen Beamtengesetzes](https://www.revosax.sachsen.de/vorschrift/13871#p106) zuständig. <sup>3</sup>Bei einer Teilzeitbeschäftigung gilt § 3 in Verbindung mit § 104 Absatz 1 Satz 3 des [Sächsischen Beamtengesetzes](https://www.revosax.sachsen.de/vorschrift/13871#p104) mit der Maßgabe, dass anstelle der regelmäßigen wöchentlichen Arbeitszeit von dem regelmäßigen Dienst ohne Rücksicht auf eine Dienstermäßigung auszugehen ist; bei einer Beurlaubung ohne Dienstbezüge gilt § 104 Absatz 1 Satz 3 des [Sächsischen Beamtengesetzes](https://www.revosax.sachsen.de/vorschrift/13871#p104) mit der Maßgabe, dass die Voraussetzung des § 104 Absatz 1 Satz 2 Nummer 1 des [Sächsischen Beamtengesetzes](https://www.revosax.sachsen.de/vorschrift/13871#p104) in Bezug auf den Umfang der Arbeitskraft in der Regel als erfüllt anzusehen ist, wenn die zeitliche Beanspruchung durch Nebentätigkeiten in der Woche die Hälfte des regelmäßigen Dienstes überschreitet. <sup>4</sup>Ausnahmen von Satz 3 kann die Bewilligungsbehörde auf Antrag zulassen, soweit dies mit dem Zweck der Teilzeitbeschäftigung oder der Beurlaubung vereinbar ist. <sup>5</sup>Werden Nebentätigkeiten entgegen der Sätze 1 bis 3 oder einem Verbot nach § 3 in Verbindung mit § 104 des [Sächsischen Beamtengesetzes](https://www.revosax.sachsen.de/vorschrift/13871#p104) ausgeübt, ist die Bewilligung nach Absatz 1 Satz 1 zu widerrufen.
@@ -208,7 +208,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **3.** die Richterin oder der Richter zugleich zustimmt, mit Beginn oder bei Änderung der Teilzeitbeschäftigung und beim Übergang zur Vollzeitbeschäftigung auch in einem anderen Richteramt derselben Gerichtsbarkeit verwendet zu werden.
 - <sup>2</sup>§ 8 Absatz 3 Satz 2 gilt entsprechend.
 - **(4)** <sup>1</sup>§ 8 Absatz 2, 4 Satz 1 bis 3 und 5 sowie Absatz 5 gilt entsprechend. <sup>2</sup>Auf Antrag kann die Bewilligungsbehörde Ausnahmen von § 8 Absatz 4 Satz 3 zulassen, soweit dies mit dem Richterverhältnis vereinbar ist.
-- **(5)** <sup>1</sup>Treten während des Bewilligungszeitraums einer Teilzeitbeschäftigung nach Absatz 2 Umstände ein, welche die vorgesehene Abwicklung unmöglich machen, ist ein Widerruf abweichend von § 49 des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect) in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das zuletzt durch Artikel 24 Absatz 3 des Gesetzes vom 25. Juni 2021 (BGBl. I S. 2154) geändert worden ist, in der jeweils geltenden Fassung, in Verbindung mit § 1 des [Gesetzes zur Regelung des Verwaltungsverfahrens- und des Verwaltungszustellungsrechts für den Freistaat Sachsen](https://www.revosax.sachsen.de/vorschrift/11377#p1) vom 19. Mai 2010 (SächsGVBl. S. 142), das durch Artikel 3 des Gesetzes vom 12. Juli 2013 (SächsGVBl. S. 503) geändert worden ist, in der jeweils geltenden Fassung, auch mit Wirkung für die Vergangenheit in folgenden Fällen zulässig:
+- **(5)** <sup>1</sup>Treten während des Bewilligungszeitraums einer Teilzeitbeschäftigung nach Absatz 2 Umstände ein, welche die vorgesehene Abwicklung unmöglich machen, ist ein Widerruf abweichend von § 49 des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md) in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das zuletzt durch Artikel 24 Absatz 3 des Gesetzes vom 25. Juni 2021 (BGBl. I S. 2154) geändert worden ist, in der jeweils geltenden Fassung, in Verbindung mit § 1 des [Gesetzes zur Regelung des Verwaltungsverfahrens- und des Verwaltungszustellungsrechts für den Freistaat Sachsen](https://www.revosax.sachsen.de/vorschrift/11377#p1) vom 19. Mai 2010 (SächsGVBl. S. 142), das durch Artikel 3 des Gesetzes vom 12. Juli 2013 (SächsGVBl. S. 503) geändert worden ist, in der jeweils geltenden Fassung, auch mit Wirkung für die Vergangenheit in folgenden Fällen zulässig:
   - **1.** bei Beendigung des Richterverhältnisses,
   - **2.** bei einem Dienstherrenwechsel oder
   - **3.** in besonderen Härtefällen, wenn der Richterin oder dem Richter die Fortsetzung der Teilzeitbeschäftigung nicht mehr zuzumuten ist.
@@ -231,16 +231,16 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 13 Fehlerhafte Ernennungsurkunde
 
-- **(1)** Entspricht die Ernennungsurkunde nicht der in § 17 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect) vorgeschriebenen Form, liegt eine Ernennung nicht vor.
+- **(1)** Entspricht die Ernennungsurkunde nicht der in § 17 des [Deutschen Richtergesetzes](../../laws/germany/drig.md) vorgeschriebenen Form, liegt eine Ernennung nicht vor.
 - **(2)** <sup>1</sup>Fehlt in der Ernennungsurkunde lediglich der Zusatz „auf Lebenszeit“, „auf Zeit“ oder „auf Probe“, hat die Richterin oder der Richter die Rechtsstellung einer Richterin oder eines Richters auf Probe. <sup>2</sup>Fehlt bei der Ernennung einer Beamtin oder eines Beamten auf Lebenszeit zur Richterin oder zum Richter der Zusatz „auf Lebenszeit“ oder „kraft Auftrags“, hat die Richterin oder der Richter die Rechtsstellung einer Richterin oder eines Richters kraft Auftrags. <sup>3</sup>Fehlt bei der Ernennung einer Richterin oder eines Richters auf Zeit in der Ernennungsurkunde die Zeitdauer der Berufung, hat die Richterin oder der Richter die Rechtsstellung einer Richterin oder eines Richters auf Probe.
-- **(3)** Fehlen die in Absatz 2 bezeichneten Zusätze bei der Umwandlung eines Richterverhältnisses in ein Richterverhältnis anderer Art (§ 17 Absatz 4 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect)), behält die Richterin oder der Richter ihre oder seine bisherige Rechtsstellung.
+- **(3)** Fehlen die in Absatz 2 bezeichneten Zusätze bei der Umwandlung eines Richterverhältnisses in ein Richterverhältnis anderer Art (§ 17 Absatz 4 des [Deutschen Richtergesetzes](../../laws/germany/drig.md)), behält die Richterin oder der Richter ihre oder seine bisherige Rechtsstellung.
 
 ### § 14 Eid der ehrenamtlichen Richterinnen und Richter
 
-- **(1)** Die von den ehrenamtlichen Richterinnen und Richtern nach § 45 Absatz 3 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect) zu sprechende Eidesformel hat folgenden Wortlaut: „Ich schwöre, die Pflichten eines ehrenamtlichen Richters getreu dem [Grundgesetz](https://www.revosax.sachsen.de/federal_laws/215/redirect) für die Bundesrepublik Deutschland, getreu der Verfassung des Freistaates Sachsen und getreu dem Gesetz zu erfüllen, nach bestem Wissen und Gewissen ohne Ansehen der Person zu urteilen und nur der Wahrheit und Gerechtigkeit zu dienen.“ Der Eid kann auch mit der Beteuerung „So wahr mir Gott helfe“ geleistet werden.
-- **(2)** Das von den ehrenamtlichen Richterinnen und Richtern nach § 45 Absatz 4 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect) zu sprechende Gelöbnis hat folgenden Wortlaut: „Ich gelobe, die Pflichten eines ehrenamtlichen Richters getreu dem [Grundgesetz](https://www.revosax.sachsen.de/federal_laws/215/redirect) für die Bundesrepublik Deutschland, getreu der Verfassung des Freistaates Sachsen und getreu dem Gesetz zu erfüllen, nach bestem Wissen und Gewissen ohne Ansehen der Person zu urteilen und nur der Wahrheit und Gerechtigkeit zu dienen.“
-- **(3)** Die von den ehrenamtlichen Richterinnen und Richtern in der Finanzgerichtsbarkeit nach § 45 Absatz 6 Satz 1 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect) zu sprechende Eidesformel hat folgenden Wortlaut: „Ich schwöre, die Pflichten eines ehrenamtlichen Richters getreu dem [Grundgesetz](https://www.revosax.sachsen.de/federal_laws/215/redirect) für die Bundesrepublik Deutschland, getreu der Verfassung des Freistaates Sachsen und getreu dem Gesetz zu erfüllen, das Steuergeheimnis zu wahren, nach bestem Wissen und Gewissen ohne Ansehen der Person zu urteilen und nur der Wahrheit und Gerechtigkeit zu dienen.“ Der Eid kann auch mit der Beteuerung „So wahr mir Gott helfe“ geleistet werden.
-- **(4)** Das von den ehrenamtlichen Richterinnen und Richtern in der Finanzgerichtsbarkeit nach § 45 Absatz 6 Satz 2 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect) zu sprechende Gelöbnis hat folgenden Wortlaut: „Ich gelobe, die Pflichten eines ehrenamtlichen Richters getreu dem [Grundgesetz](https://www.revosax.sachsen.de/federal_laws/215/redirect) für die Bundesrepublik Deutschland, getreu der Verfassung des Freistaates Sachsen und getreu dem Gesetz zu erfüllen, das Steuergeheimnis zu wahren, nach bestem Wissen und Gewissen ohne Ansehen der Person zu urteilen und nur der Wahrheit und Gerechtigkeit zu dienen.“
+- **(1)** Die von den ehrenamtlichen Richterinnen und Richtern nach § 45 Absatz 3 des [Deutschen Richtergesetzes](../../laws/germany/drig.md) zu sprechende Eidesformel hat folgenden Wortlaut: „Ich schwöre, die Pflichten eines ehrenamtlichen Richters getreu dem [Grundgesetz](../../laws/germany/gg.md) für die Bundesrepublik Deutschland, getreu der Verfassung des Freistaates Sachsen und getreu dem Gesetz zu erfüllen, nach bestem Wissen und Gewissen ohne Ansehen der Person zu urteilen und nur der Wahrheit und Gerechtigkeit zu dienen.“ Der Eid kann auch mit der Beteuerung „So wahr mir Gott helfe“ geleistet werden.
+- **(2)** Das von den ehrenamtlichen Richterinnen und Richtern nach § 45 Absatz 4 des [Deutschen Richtergesetzes](../../laws/germany/drig.md) zu sprechende Gelöbnis hat folgenden Wortlaut: „Ich gelobe, die Pflichten eines ehrenamtlichen Richters getreu dem [Grundgesetz](../../laws/germany/gg.md) für die Bundesrepublik Deutschland, getreu der Verfassung des Freistaates Sachsen und getreu dem Gesetz zu erfüllen, nach bestem Wissen und Gewissen ohne Ansehen der Person zu urteilen und nur der Wahrheit und Gerechtigkeit zu dienen.“
+- **(3)** Die von den ehrenamtlichen Richterinnen und Richtern in der Finanzgerichtsbarkeit nach § 45 Absatz 6 Satz 1 des [Deutschen Richtergesetzes](../../laws/germany/drig.md) zu sprechende Eidesformel hat folgenden Wortlaut: „Ich schwöre, die Pflichten eines ehrenamtlichen Richters getreu dem [Grundgesetz](../../laws/germany/gg.md) für die Bundesrepublik Deutschland, getreu der Verfassung des Freistaates Sachsen und getreu dem Gesetz zu erfüllen, das Steuergeheimnis zu wahren, nach bestem Wissen und Gewissen ohne Ansehen der Person zu urteilen und nur der Wahrheit und Gerechtigkeit zu dienen.“ Der Eid kann auch mit der Beteuerung „So wahr mir Gott helfe“ geleistet werden.
+- **(4)** Das von den ehrenamtlichen Richterinnen und Richtern in der Finanzgerichtsbarkeit nach § 45 Absatz 6 Satz 2 des [Deutschen Richtergesetzes](../../laws/germany/drig.md) zu sprechende Gelöbnis hat folgenden Wortlaut: „Ich gelobe, die Pflichten eines ehrenamtlichen Richters getreu dem [Grundgesetz](../../laws/germany/gg.md) für die Bundesrepublik Deutschland, getreu der Verfassung des Freistaates Sachsen und getreu dem Gesetz zu erfüllen, das Steuergeheimnis zu wahren, nach bestem Wissen und Gewissen ohne Ansehen der Person zu urteilen und nur der Wahrheit und Gerechtigkeit zu dienen.“
 
 ## Abschnitt 2 Richtervertretung
 
@@ -366,8 +366,8 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Der Präsidialrat ist zu beteiligen bei
   - **1.** der Übertragung eines Richteramts mit höherem Endgrundgehalt als dem eines Eingangsamts,
-  - **2.** der Versetzung oder Amtsenthebung im Interesse der Rechtspflege (§ 31 des Deutschen Richtergesetzes) oder bei Veränderung der Gerichtsorganisation (§ 32 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect)),
-  - **3.** der Versetzung in den Ruhestand wegen Dienstunfähigkeit (§ 34 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect)), sofern die Richterin oder der Richter die Beteiligung beantragt,
+  - **2.** der Versetzung oder Amtsenthebung im Interesse der Rechtspflege (§ 31 des Deutschen Richtergesetzes) oder bei Veränderung der Gerichtsorganisation (§ 32 des [Deutschen Richtergesetzes](../../laws/germany/drig.md)),
+  - **3.** der Versetzung in den Ruhestand wegen Dienstunfähigkeit (§ 34 des [Deutschen Richtergesetzes](../../laws/germany/drig.md)), sofern die Richterin oder der Richter die Beteiligung beantragt,
   - **4.** der Entlassung einer Richterin oder eines Richters, sofern sie oder er der Entlassung nicht schriftlich zugestimmt hat.
 - **(2)** <sup>1</sup>In den Fällen des Absatzes 1 Nummer 1 ist der Präsidialrat derjenigen Gerichtsbarkeit zuständig, in deren Bereich ein Richteramt zu besetzen ist. <sup>2</sup>Im Übrigen ist der Präsidialrat derjenigen Gerichtsbarkeit zuständig, in der die Richterin oder der Richter zum Zeitpunkt der Einreichung der Vorlage nach § 39 tätig war. <sup>3</sup>Abordnungen bis zu einer Dauer von drei Monaten bleiben dabei außer Betracht.
 
@@ -445,20 +445,20 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Das Dienstgericht entscheidet
   - **1.** in Disziplinarsachen der Richterinnen und Richter, auch der Richterinnen und Richter im Ruhestand,
-  - **2.** über die Versetzung im Interesse der Rechtspflege (§ 31 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect)),
+  - **2.** über die Versetzung im Interesse der Rechtspflege (§ 31 des [Deutschen Richtergesetzes](../../laws/germany/drig.md)),
   - **3.** bei Richterinnen und Richtern auf Lebenszeit oder auf Zeit über die
-    - **a)** Nichtigkeit einer Ernennung (§ 18 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect)),
-    - **b)** Rücknahme einer Ernennung (§ 19 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect)),
-    - **c)** Entlassung aus dem Dienstverhältnis (§ 21 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect)),
-    - **d)** Versetzung in den Ruhestand wegen Dienstunfähigkeit (§ 34 Satz 1 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect)),
-    - **e)** eingeschränkte Verwendung wegen begrenzter Dienstfähigkeit (§ 34 Satz 2 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect)),
+    - **a)** Nichtigkeit einer Ernennung (§ 18 des [Deutschen Richtergesetzes](../../laws/germany/drig.md)),
+    - **b)** Rücknahme einer Ernennung (§ 19 des [Deutschen Richtergesetzes](../../laws/germany/drig.md)),
+    - **c)** Entlassung aus dem Dienstverhältnis (§ 21 des [Deutschen Richtergesetzes](../../laws/germany/drig.md)),
+    - **d)** Versetzung in den Ruhestand wegen Dienstunfähigkeit (§ 34 Satz 1 des [Deutschen Richtergesetzes](../../laws/germany/drig.md)),
+    - **e)** eingeschränkte Verwendung wegen begrenzter Dienstfähigkeit (§ 34 Satz 2 des [Deutschen Richtergesetzes](../../laws/germany/drig.md)),
   - **4.** bei Anfechtung
-    - **a)** einer Maßnahme wegen Veränderung der Gerichtsorganisation (§ 32 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect)),
-    - **b)** der Abordnung einer Richterin oder eines Richters gemäß § 37 Absatz 3 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect),
-    - **c)** der Übertragung eines weiteren Richteramts (§ 27 Absatz 2 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect)),
+    - **a)** einer Maßnahme wegen Veränderung der Gerichtsorganisation (§ 32 des [Deutschen Richtergesetzes](../../laws/germany/drig.md)),
+    - **b)** der Abordnung einer Richterin oder eines Richters gemäß § 37 Absatz 3 des [Deutschen Richtergesetzes](../../laws/germany/drig.md),
+    - **c)** der Übertragung eines weiteren Richteramts (§ 27 Absatz 2 des [Deutschen Richtergesetzes](../../laws/germany/drig.md)),
     - **d)** einer Verfügung, durch die eine Richterin oder ein Richter auf Probe oder kraft Auftrags entlassen, durch die ihre oder seine Ernennung zurückgenommen oder die Nichtigkeit ihrer oder seiner Ernennung festgestellt oder sie oder er wegen Dienstunfähigkeit in den Ruhestand versetzt wird,
-    - **e)** der Heranziehung zu einer Nebentätigkeit (§ 42 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect)),
-    - **f)** einer Maßnahme der Dienstaufsicht aus den Gründen des § 26 Absatz 3 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect),
+    - **e)** der Heranziehung zu einer Nebentätigkeit (§ 42 des [Deutschen Richtergesetzes](../../laws/germany/drig.md)),
+    - **f)** einer Maßnahme der Dienstaufsicht aus den Gründen des § 26 Absatz 3 des [Deutschen Richtergesetzes](../../laws/germany/drig.md),
     - **g)** einer Verfügung über Ermäßigung des Dienstes und Beurlaubung von Richterinnen und Richtern.
 
 #### § 45 Zuständigkeit des Dienstgerichtshofs
@@ -487,14 +487,14 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 49 Verbot der Amtsausübung
 
-- Das Mitglied eines Dienstgerichts, gegen das eine Disziplinarklage erhoben oder wegen eines Verbrechens oder vorsätzlichen Vergehens ein Strafverfahren eingeleitet oder dem die Führung seiner Amtsgeschäfte nach § 35 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect) vorläufig untersagt ist, kann während dieses Verfahrens und der Dauer der Untersagung sein Amt nicht ausüben.
+- Das Mitglied eines Dienstgerichts, gegen das eine Disziplinarklage erhoben oder wegen eines Verbrechens oder vorsätzlichen Vergehens ein Strafverfahren eingeleitet oder dem die Führung seiner Amtsgeschäfte nach § 35 des [Deutschen Richtergesetzes](../../laws/germany/drig.md) vorläufig untersagt ist, kann während dieses Verfahrens und der Dauer der Untersagung sein Amt nicht ausüben.
 
 #### § 50 Erlöschen und Ruhen des Amts
 
 - **(1)** Das Amt eines Mitglieds eines Dienstgerichts erlischt, wenn
   - **1.** eine Voraussetzung für die Berufung der Richterin oder des Richters in das Amt wegfällt,
   - **2.** die Richterin oder der Richter im Strafverfahren zu einer Freiheitsstrafe rechtskräftig verurteilt wird oder wenn gegen sie oder ihn im gerichtlichen Disziplinarverfahren eine Disziplinarmaßnahme, mit Ausnahme eines Verweises, rechtskräftig verhängt wird,
-  - **3.** die Richterin oder der Richter nach § 32 Absatz 2 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect) ihres oder seines Amtes enthoben wird.
+  - **3.** die Richterin oder der Richter nach § 32 Absatz 2 des [Deutschen Richtergesetzes](../../laws/germany/drig.md) ihres oder seines Amtes enthoben wird.
 - **(2)** Die Rechte und Pflichten als Mitglied ruhen, solange die Richterin oder der Richter an eine Verwaltungsbehörde oder an eine andere Stelle als ein Gericht abgeordnet ist.
 
 ### Unterabschnitt 3 Disziplinarverfahren
@@ -531,23 +531,23 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 55 Revision
 
-- Gegen Urteile des Dienstgerichtshofs steht den Beteiligten die Revision an das Dienstgericht des Bundes nach den §§ 81 und 82 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect) zu.
+- Gegen Urteile des Dienstgerichtshofs steht den Beteiligten die Revision an das Dienstgericht des Bundes nach den §§ 81 und 82 des [Deutschen Richtergesetzes](../../laws/germany/drig.md) zu.
 
 ### Unterabschnitt 4 Versetzungs- und Prüfungsverfahren
 
 #### § 56 Allgemeine Verfahrensvorschriften
 
-- **(1)** <sup>1</sup>Für Verfahren nach § 44 Nummer 2 (Versetzungsverfahren) sowie § 44 Nummer 3 und 4 (Prüfungsverfahren) gelten die Vorschriften der [Verwaltungsgerichtsordnung](https://www.revosax.sachsen.de/federal_laws/428/redirect) in der Fassung der Bekanntmachung vom 19. März 1991 (BGBl. I S. 686), die zuletzt durch Artikel 1 des Gesetzes vom 14. März 2023 (BGBl. I Nr. 71) geändert worden ist, in der jeweils geltenden Fassung, entsprechend, soweit dieses Gesetz nichts Anderes bestimmt. <sup>2</sup>Eine Vertreterin oder ein Vertreter des öffentlichen Interesses wirkt nicht mit.
-- **(2)** Gegen Urteile des Dienstgerichts in Versetzungs- und Prüfungsverfahren steht den Beteiligten die Revision an das Dienstgericht des Bundes nach Maßgabe des § 80 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect) zu.
+- **(1)** <sup>1</sup>Für Verfahren nach § 44 Nummer 2 (Versetzungsverfahren) sowie § 44 Nummer 3 und 4 (Prüfungsverfahren) gelten die Vorschriften der [Verwaltungsgerichtsordnung](../../laws/germany/vwgo.md) in der Fassung der Bekanntmachung vom 19. März 1991 (BGBl. I S. 686), die zuletzt durch Artikel 1 des Gesetzes vom 14. März 2023 (BGBl. I Nr. 71) geändert worden ist, in der jeweils geltenden Fassung, entsprechend, soweit dieses Gesetz nichts Anderes bestimmt. <sup>2</sup>Eine Vertreterin oder ein Vertreter des öffentlichen Interesses wirkt nicht mit.
+- **(2)** Gegen Urteile des Dienstgerichts in Versetzungs- und Prüfungsverfahren steht den Beteiligten die Revision an das Dienstgericht des Bundes nach Maßgabe des § 80 des [Deutschen Richtergesetzes](../../laws/germany/drig.md) zu.
 
 #### § 57 Vorläufige Untersagung der Führung der Amtsgeschäfte
 
-- Für das Verfahren bei der vorläufigen Untersagung der Führung der Amtsgeschäfte (§ 35 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect)) gilt § 123 der [Verwaltungsgerichtsordnung](https://www.revosax.sachsen.de/federal_laws/428/redirect) entsprechend.
+- Für das Verfahren bei der vorläufigen Untersagung der Führung der Amtsgeschäfte (§ 35 des [Deutschen Richtergesetzes](../../laws/germany/drig.md)) gilt § 123 der [Verwaltungsgerichtsordnung](../../laws/germany/vwgo.md) entsprechend.
 
 #### § 58 Versetzungsverfahren
 
 - **(1)** <sup>1</sup>Das Versetzungsverfahren (§ 44 Nummer 2) wird durch einen Antrag des Staatsministeriums der Justiz und für Demokratie, Europa und Gleichstellung eingeleitet. <sup>2</sup>Ein Vorverfahren findet nicht statt.
-- **(2)** Das Gericht erklärt eine der in § 31 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect) vorgesehenen Maßnahmen für zulässig oder weist den Antrag zurück.
+- **(2)** Das Gericht erklärt eine der in § 31 des [Deutschen Richtergesetzes](../../laws/germany/drig.md) vorgesehenen Maßnahmen für zulässig oder weist den Antrag zurück.
 
 #### § 59 Einleitung des Prüfungsverfahrens
 
@@ -558,7 +558,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(1)** Hält das Staatsministerium der Justiz und für Demokratie, Europa und Gleichstellung eine Richterin oder einen Richter auf Lebenszeit oder auf Zeit für dienstunfähig und stellt diese oder dieser keinen schriftlichen Antrag auf Versetzung in den Ruhestand, teilt das Staatsministerium der Justiz und für Demokratie, Europa und Gleichstellung der Richterin oder dem Richter oder der zu ihrer oder seiner Betreuung oder Pflegschaft bestellten Person mit, dass ihre oder seine Versetzung in den Ruhestand beabsichtigt sei; dabei sind die Gründe für die Versetzung in den Ruhestand anzugeben.
 - **(2)** <sup>1</sup>Stimmt die Richterin oder der Richter oder die zu ihrer oder seiner Betreuung oder Pflegschaft bestellten Person der Versetzung in den Ruhestand nicht innerhalb eines Monats zu, ordnet das Staatsministerium der Justiz und für Demokratie, Europa und Gleichstellung die Einstellung oder Fortführung des Verfahrens an. <sup>2</sup>Die Anordnung ist der Richterin oder dem Richter oder der zu ihrer oder seiner Betreuung oder Pflegschaft bestellten Person zuzustellen.
 - **(3)** <sup>1</sup>Wird das Verfahren fortgeführt, wird eine Richterin oder ein Richter mit den zur Aufklärung des Sachverhalts erforderlichen Ermittlungen nach den Bestimmungen des [Sächsischen Disziplinargesetzes](./sn-9315-saechsdg.md) beauftragt. <sup>2</sup>Die Richterin oder der Richter oder die zu ihrer oder seiner Betreuung oder Pflegschaft bestellte Person ist zu den Vernehmungen zu laden und nach Abschluss der Ermittlungen zu deren Ergebnis zu hören.
-- **(4)** <sup>1</sup>Das Dienstgericht kann auf Antrag des Staatsministeriums der Justiz und für Demokratie, Europa und Gleichstellung anordnen, dass die Besoldung der Richterin oder des Richters einzubehalten ist, soweit sie die Versorgungsbezüge übersteigt. <sup>2</sup>Die Einbehaltung der Besoldung beginnt mit Ablauf des Monats, in dem der Antrag gestellt ist, frühestens jedoch mit Ablauf des dritten Monats, der dem Monat der Zustellung der Anordnung über die Fortführung des Verfahrens (Absatz 2) folgt; für das Verfahren gilt § 123 der [Verwaltungsgerichtsordnung](https://www.revosax.sachsen.de/federal_laws/428/redirect) entsprechend.
+- **(4)** <sup>1</sup>Das Dienstgericht kann auf Antrag des Staatsministeriums der Justiz und für Demokratie, Europa und Gleichstellung anordnen, dass die Besoldung der Richterin oder des Richters einzubehalten ist, soweit sie die Versorgungsbezüge übersteigt. <sup>2</sup>Die Einbehaltung der Besoldung beginnt mit Ablauf des Monats, in dem der Antrag gestellt ist, frühestens jedoch mit Ablauf des dritten Monats, der dem Monat der Zustellung der Anordnung über die Fortführung des Verfahrens (Absatz 2) folgt; für das Verfahren gilt § 123 der [Verwaltungsgerichtsordnung](../../laws/germany/vwgo.md) entsprechend.
 - **(5)** <sup>1</sup>Wird festgestellt, dass die Richterin oder der Richter dienstfähig ist, ist das Verfahren einzustellen. <sup>2</sup>Die Entscheidung ist der Richterin oder dem Richter oder der zu ihrer oder seiner Betreuung oder Pflegschaft bestellten Person zuzustellen. <sup>3</sup>Die nach Absatz 4 einbehaltenen Bezüge sind nachzuzahlen.
 - **(6)** <sup>1</sup>Hält das Staatsministerium der Justiz und für Demokratie, Europa und Gleichstellung die Richterin oder den Richter nach dem Ergebnis der Ermittlungen für dienstunfähig, beantragt es bei dem Dienstgericht, die Zulässigkeit der Versetzung in den Ruhestand festzustellen. <sup>2</sup>Gibt das Gericht dem Antrag statt, ist die Richterin oder der Richter nach Rechtskraft der gerichtlichen Entscheidung in den Ruhestand zu versetzen. <sup>3</sup>Die Versetzung in den Ruhestand wird mit Ablauf des Monats wirksam, in dem ihr oder ihm die Verfügung zugestellt worden ist. <sup>4</sup>Die nach Absatz 4 einbehaltenen Bezüge werden nicht nachgezahlt; dies gilt auch dann, wenn sich die Richterin oder der Richter nach der Entscheidung über die Fortführung des Verfahrens (Absatz 2) mit der Versetzung in den Ruhestand einverstanden erklärt hat. <sup>5</sup>Weist das Gericht den Antrag zurück, ist nach Absatz 5 zu verfahren.
 
@@ -569,13 +569,13 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 62 Aussetzung von Prüfungsverfahren
 
-- **(1)** <sup>1</sup>Ist eine Maßnahme der Dienstaufsicht aus den Gründen des § 26 Absatz 3 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect) angefochten und hängt die Entscheidung hierüber von dem Bestehen oder Nichtbestehen eines Rechtsverhältnisses ab, das den Gegenstand eines anderen Verfahrens bildet oder bilden kann, hat das Dienstgericht die Verhandlung bis zur Erledigung des anderen Verfahrens auszusetzen. <sup>2</sup>Der Aussetzungsbeschluss ist zu begründen.
+- **(1)** <sup>1</sup>Ist eine Maßnahme der Dienstaufsicht aus den Gründen des § 26 Absatz 3 des [Deutschen Richtergesetzes](../../laws/germany/drig.md) angefochten und hängt die Entscheidung hierüber von dem Bestehen oder Nichtbestehen eines Rechtsverhältnisses ab, das den Gegenstand eines anderen Verfahrens bildet oder bilden kann, hat das Dienstgericht die Verhandlung bis zur Erledigung des anderen Verfahrens auszusetzen. <sup>2</sup>Der Aussetzungsbeschluss ist zu begründen.
 - **(2)** <sup>1</sup>Ist das Verfahren bei dem anderen Gericht noch nicht anhängig, setzt das Dienstgericht in dem Aussetzungsbeschluss eine angemessene Frist zur Einleitung des Verfahrens. <sup>2</sup>Nach fruchtlosem Ablauf der Frist weist es den Antrag ohne weitere Sachprüfung zurück.
-- **(3)** <sup>1</sup>Hängt die Entscheidung eines anderen Gerichts als eines Dienstgerichts davon ab, ob eine Maßnahme der Dienstaufsicht aus den Gründen des § 26 Absatz 3 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect) unzulässig ist, hat das Gericht die Verhandlung bis zur Erledigung des Verfahrens vor dem Dienstgericht auszusetzen. <sup>2</sup>Der Aussetzungsbeschluss ist zu begründen. <sup>3</sup>Absatz 2 gilt entsprechend.
+- **(3)** <sup>1</sup>Hängt die Entscheidung eines anderen Gerichts als eines Dienstgerichts davon ab, ob eine Maßnahme der Dienstaufsicht aus den Gründen des § 26 Absatz 3 des [Deutschen Richtergesetzes](../../laws/germany/drig.md) unzulässig ist, hat das Gericht die Verhandlung bis zur Erledigung des Verfahrens vor dem Dienstgericht auszusetzen. <sup>2</sup>Der Aussetzungsbeschluss ist zu begründen. <sup>3</sup>Absatz 2 gilt entsprechend.
 
 #### § 63 Kostenentscheidung in besonderen Fällen
 
-- In Verfahren nach § 18 Absatz 3, § 21 Absatz 3 Satz 2 und § 31 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect) kann das Gericht die Kosten nach billigem Ermessen der Staatskasse auferlegen.
+- In Verfahren nach § 18 Absatz 3, § 21 Absatz 3 Satz 2 und § 31 des [Deutschen Richtergesetzes](../../laws/germany/drig.md) kann das Gericht die Kosten nach billigem Ermessen der Staatskasse auferlegen.
 
 ## Abschnitt 4 Staatsanwältinnen und Staatsanwälte
 
@@ -629,7 +629,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 72 Zuständigkeit der Dienstgerichte für Richterinnen und Richter
 
-- <sup>1</sup>In Disziplinarverfahren gegen Staatsanwältinnen und Staatsanwälte, auch gegen Staatsanwältinnen und Staatsanwälte im Ruhestand, entscheiden die Dienstgerichte (§ 122 Absatz 4 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect)). <sup>2</sup>Die Vorschriften für Richterinnen und Richter gelten entsprechend, soweit in den folgenden Vorschriften nichts Anderes bestimmt ist.
+- <sup>1</sup>In Disziplinarverfahren gegen Staatsanwältinnen und Staatsanwälte, auch gegen Staatsanwältinnen und Staatsanwälte im Ruhestand, entscheiden die Dienstgerichte (§ 122 Absatz 4 des [Deutschen Richtergesetzes](../../laws/germany/drig.md)). <sup>2</sup>Die Vorschriften für Richterinnen und Richter gelten entsprechend, soweit in den folgenden Vorschriften nichts Anderes bestimmt ist.
 
 #### § 73 Bestellung der nichtständigen Beisitzenden
 

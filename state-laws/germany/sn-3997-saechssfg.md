@@ -90,11 +90,11 @@ generated_by: "pipeline/germany/saxony.py"
   - **3.** bestimmter Veranstaltungen an besonders geschützten Tagen (§ 6)
 - zuwiderhandelt.
 - **(2)** Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu 5 000 EUR geahndet werden.
-- **(3)** Verwaltungsbehörden im Sinne des § 36 Abs. 1 Nr. 1 des [Gesetzes über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect) sind die Ortspolizeibehörden.<sup>7</sup>
+- **(3)** Verwaltungsbehörden im Sinne des § 36 Abs. 1 Nr. 1 des [Gesetzes über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md) sind die Ortspolizeibehörden.<sup>7</sup>
 
 ### § 9  Grundrechtseinschränkung
 
-- Das Grundrecht der Versammlungsfreiheit (Artikel 8 Abs. 2 des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) und Artikel 23 Abs. 2 der [Verfassung des Freistaates Sachsen](https://www.revosax.sachsen.de/Text.link?stid=4044)) wird nach Maßgabe der §§ 5 und 6 eingeschränkt.
+- Das Grundrecht der Versammlungsfreiheit (Artikel 8 Abs. 2 des [Grundgesetzes](../../laws/germany/gg.md) und Artikel 23 Abs. 2 der [Verfassung des Freistaates Sachsen](https://www.revosax.sachsen.de/Text.link?stid=4044)) wird nach Maßgabe der §§ 5 und 6 eingeschränkt.
 
 ### § 10  Außerkrafttreten von Rechtsvorschriften
 

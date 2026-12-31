@@ -77,7 +77,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## VIII. Beurteilung schwerbehinderter Beamtinnen und Beamter
 
-- Ergänzend zu § 10 der [Sächsischen Beurteilungsverordnung](https://www.revosax.sachsen.de/vorschrift/1185#p10) sind bei der Beurteilung von schwerbehinderten und diesen gleichgestellten Beamtinnen und Beamten die nach § 166 SGB IX – [Sozialgesetzbuch Neuntes Buch](https://www.revosax.sachsen.de/federal_laws/351/redirect) – Rehabilitation und Teilhabe von Menschen mit Behinderungen – abzuschließende Inklusionsvereinbarung sowie die Verwaltungsvorschrift der Sächsischen Staatsregierung zur Durchführung des Sozialgesetzbuches – Neuntes Buch – ([SGB IX](https://www.revosax.sachsen.de/federal_laws/351/redirect)) – Rehabilitation und Teilhabe behinderter Menschen im öffentlichen Dienst des Freistaates Sachsen in jeweils geltender Fassung zu beachten.
+- Ergänzend zu § 10 der [Sächsischen Beurteilungsverordnung](https://www.revosax.sachsen.de/vorschrift/1185#p10) sind bei der Beurteilung von schwerbehinderten und diesen gleichgestellten Beamtinnen und Beamten die nach § 166 SGB IX – [Sozialgesetzbuch Neuntes Buch](../../laws/germany/sgb_9_2018.md) – Rehabilitation und Teilhabe von Menschen mit Behinderungen – abzuschließende Inklusionsvereinbarung sowie die Verwaltungsvorschrift der Sächsischen Staatsregierung zur Durchführung des Sozialgesetzbuches – Neuntes Buch – ([SGB IX](../../laws/germany/sgb_9_2018.md)) – Rehabilitation und Teilhabe behinderter Menschen im öffentlichen Dienst des Freistaates Sachsen in jeweils geltender Fassung zu beachten.
 
 ## IX. Verfahren zur Erstellung und geschäftsmäßigen Behandlung der Regelbeurteilungen
 

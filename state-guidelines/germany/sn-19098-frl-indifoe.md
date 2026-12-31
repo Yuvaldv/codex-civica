@@ -35,7 +35,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## 3\. Zuwendungsempfänger
 
-- Zuwendungsempfänger sind juristische Personen des Privatrechts, juristische Personen des öffentlichen Rechts oder rechtsfähige Personengesellschaften. Sie müssen gemäß § 176 Absatz 1 des [Dritten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/349/redirect) – Arbeitsförderung – (Artikel 1 des Gesetzes vom 24. März 1997, BGBl. I S. 594, 595), das zuletzt durch Artikel 3 des Gesetzes vom 17. Juli 2023 (BGBl. 2023 I Nr. 191) geändert worden ist, in der jeweils geltenden Fassung, über den gesamten Bewilligungszeitraum zugelassen sein.
+- Zuwendungsempfänger sind juristische Personen des Privatrechts, juristische Personen des öffentlichen Rechts oder rechtsfähige Personengesellschaften. Sie müssen gemäß § 176 Absatz 1 des [Dritten Buches Sozialgesetzbuch](../../laws/germany/sgb_3.md) – Arbeitsförderung – (Artikel 1 des Gesetzes vom 24. März 1997, BGBl. I S. 594, 595), das zuletzt durch Artikel 3 des Gesetzes vom 17. Juli 2023 (BGBl. 2023 I Nr. 191) geändert worden ist, in der jeweils geltenden Fassung, über den gesamten Bewilligungszeitraum zugelassen sein.
 
 ## 4\. Zuwendungsvoraussetzungen
 

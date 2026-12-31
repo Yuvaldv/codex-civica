@@ -88,7 +88,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **1.** die der Erholung, Geselligkeit oder Unterhaltung dienen und bei denen überwiegend der konsumierende Charakter im Vordergrund steht, wie beispielsweise der Besuch von Museen, Ausstellungen, Film-, Konzert- oder Theaterveranstaltungen sowie Tanz- oder Spieleveranstaltungen,
   - **2.** die den Erwerb von Lizenzen und Erlaubnissen ausschließlich oder überwiegend im privaten Interesse zum Gegenstand haben, wie beispielsweise Fahrerlaubnisse, Funklizenzen, Jagdlizenzen oder Fischereischeine,
   - **3.** bei denen nicht das Lernen einschließlich notwendiger Übungen, sondern das Ausüben einer Tätigkeit im Vordergrund steht,
-  - **4.** die ausschließlich oder überwiegend auf geregelte Berufs- oder Fortbildungsabschlüsse nach dem [Berufsbildungsgesetz](https://www.revosax.sachsen.de/federal_laws/83/redirect) oder anderen Bestimmungen und Rechtsvorschriften vorbereiten oder nicht im Regelungsbereich des [Weiterbildungsgesetzes](../../state-laws/germany/sn-3385-weiterbildungsgesetz.md) liegen,
+  - **4.** die ausschließlich oder überwiegend auf geregelte Berufs- oder Fortbildungsabschlüsse nach dem [Berufsbildungsgesetz](../../laws/germany/bbig_2005.md) oder anderen Bestimmungen und Rechtsvorschriften vorbereiten oder nicht im Regelungsbereich des [Weiterbildungsgesetzes](../../state-laws/germany/sn-3385-weiterbildungsgesetz.md) liegen,
   - **5.** die der Vorbereitung auf schulische Abschlüsse oder vorrangig der Nachhilfe für den Schulunterricht dienen,
   - **6.** die ausschließlich oder überwiegend der Ausübung einer Sportart dienen,
   - **7.** die Partei- oder Verbandsarbeit zum Gegenstand haben,
@@ -218,7 +218,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **3.** die Beratung und Information insbesondere der anerkannten Einrichtungen zu aktuellen Themen der Weiterbildung und zu pädagogischen Fragen,
   - **4.** die Organisation des Wettbewerbes „Innovationspreis Weiterbildung“, Beratung von Wettbewerbsinteressierten und -teilnehmenden sowie Auszahlung der Preisgelder und
   - **5.** die fachliche Stellungnahme zu den Sachberichten für Projekte nach den §§ 12 und 13.
-- **(3)** <sup>1</sup>Anträge auf Förderung nach den §§ 8 bis 11 sind bis zum 31. Januar des laufenden Kalenderjahres schriftlich oder elektronisch entsprechend § 3a des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect) bei der Landesdirektion Sachsen einzureichen. <sup>2</sup>Der Antrag muss neben der Eigenerklärung nach § 5 Absatz 5 Satz 1 insbesondere folgende Angaben enthalten:
+- **(3)** <sup>1</sup>Anträge auf Förderung nach den §§ 8 bis 11 sind bis zum 31. Januar des laufenden Kalenderjahres schriftlich oder elektronisch entsprechend § 3a des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md) bei der Landesdirektion Sachsen einzureichen. <sup>2</sup>Der Antrag muss neben der Eigenerklärung nach § 5 Absatz 5 Satz 1 insbesondere folgende Angaben enthalten:
   - **1.** bei Beantragung eines Betriebskostenzuschusses die Eigenerklärung, dass im Förderjahr Weiterbildungsmaßnahmen im vergleichbaren Umfang wie im vorhergehenden Jahr angeboten werden,
   - **2.** bei Beantragung eines Regionalzuschusses die Eigenerklärung, dass im Förderjahr das Pflichtangebot in den Landkreisen gewährleistet wird,
   - **3.** bei Beantragung eines Grundversorgungszuschusses
@@ -227,7 +227,7 @@ generated_by: "pipeline/germany/saxony.py"
     - **c)** die Eigenerklärung von Volkshochschulen, dass die Voraussetzungen nach § 4 beachtet werden,
     - **d)** die Eigenerklärung anderer Bildungsinstitutionen als Volkshochschulen, dass die Voraussetzungen nach § 10 Absatz 5 beachtet werden,
   - **4.** bei Beantragung des Angebotszuschusses der Gesamtumfang der als förderfähig anerkannten Weiterbildungsmaßnahmen in Lerneinheiten und gegebenenfalls in Veranstaltungstagen, die in dem Kalenderjahr durchgeführt wurden, dass dem Förderjahr um zwei Jahre voranging.
-- **(4)** <sup>1</sup>Projektanträge auf Förderung nach den §§ 12 und 13, die im Förderjahr beginnen, sind bis zum 31. August des vorhergehenden Kalenderjahres schriftlich oder elektronisch entsprechend § 3a des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect) über das Landesamt für Schule und Bildung bei der Landesdirektion Sachsen einzureichen. <sup>2</sup>Der Antrag muss insbesondere folgende Angaben enthalten:
+- **(4)** <sup>1</sup>Projektanträge auf Förderung nach den §§ 12 und 13, die im Förderjahr beginnen, sind bis zum 31. August des vorhergehenden Kalenderjahres schriftlich oder elektronisch entsprechend § 3a des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md) über das Landesamt für Schule und Bildung bei der Landesdirektion Sachsen einzureichen. <sup>2</sup>Der Antrag muss insbesondere folgende Angaben enthalten:
   - **1.** bei der Förderung von investiven Maßnahmen nach § 12
     - **a)** eine Darstellung der geplanten Maßnahme mit Beschreibung der Ausgangssituation, des angestrebten Zielzustandes und der damit verbundenen Verbesserung,
     - **b)** ein Ausgaben- und Finanzierungsplan aufgeschlüsselt in Hauptpositionen,
@@ -239,7 +239,7 @@ generated_by: "pipeline/germany/saxony.py"
     - **e)** einen Ausgaben- und Finanzierungsplan aufgeschlüsselt in Hauptpositionen und Finanzierungsquellen,
     - **f)** eine Darstellung der Allgemeinzugänglichkeit und
     - **g)** bei innovativen Projekten nach § 13 Absatz 2 eine Darstellung der Neuartigkeit des Konzepts gegenüber bislang im Freistaat Sachsen durchgeführten Weiterbildungsmaßnahmen.
-- **(5)** <sup>1</sup>Anträge auf Landesverbandszuschuss nach § 14 sind bis zum 31. Januar des laufenden Kalenderjahres schriftlich oder elektronisch entsprechend § 3a des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect) über das Landesamt für Schule und Bildung bei der Landesdirektion Sachsen einzureichen. <sup>2</sup>Als Nachweis der Personal- und Sachausgaben für den Betrieb der Geschäftsstelle des Landesverbandes ist der für das Förderjahr vom zuständigen Beschlussorgan bestätigte Wirtschaftsplan vorzulegen.
+- **(5)** <sup>1</sup>Anträge auf Landesverbandszuschuss nach § 14 sind bis zum 31. Januar des laufenden Kalenderjahres schriftlich oder elektronisch entsprechend § 3a des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md) über das Landesamt für Schule und Bildung bei der Landesdirektion Sachsen einzureichen. <sup>2</sup>Als Nachweis der Personal- und Sachausgaben für den Betrieb der Geschäftsstelle des Landesverbandes ist der für das Förderjahr vom zuständigen Beschlussorgan bestätigte Wirtschaftsplan vorzulegen.
 - **(6)** <sup>1</sup>Die Zustimmung zum vorzeitigen Vorhabensbeginn gilt für die Grundförderung, den Angebotszuschuss sowie den Landesverbandszuschuss nach Antragseingang bei der Landesdirektion Sachsen für das gesamte Förderjahr als erteilt. <sup>2</sup>Im Übrigen gelten [Nummer 1.4](https://www.revosax.sachsen.de/vorschrift/1548#p44) und [Anlage 3 Nummer 1.3 der Verwaltungsvorschrift zu § 44 der Verwaltungsvorschriften des Sächsischen Staatsministeriums der Finanzen zur Sächsischen Haushaltsordnung](https://www.revosax.sachsen.de/vorschrift/1548#p44anl3). <sup>3</sup>Ein Rechtsanspruch auf eine spätere Förderung kann aus Satz 1 nicht abgeleitet werden.
 
 ### § 16 Bewilligung und Auszahlung; Weiterleitung
@@ -260,7 +260,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 17 Verwendungsnachweis
 
-- **(1)** <sup>1</sup>Der Zuwendungsempfänger hat der Landesdirektion Sachsen die ordnungsgemäße Verwendung der Förderung nach den §§ 8 bis 11 und 14 bis zum 30. Juni des auf das Förderjahr folgenden Kalenderjahres in einem Verwendungsnachweis darzulegen. <sup>2</sup>Der Verwendungsnachweis ist schriftlich oder elektronisch gemäß § 3a des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect) bei der Landesdirektion Sachsen einzureichen.
+- **(1)** <sup>1</sup>Der Zuwendungsempfänger hat der Landesdirektion Sachsen die ordnungsgemäße Verwendung der Förderung nach den §§ 8 bis 11 und 14 bis zum 30. Juni des auf das Förderjahr folgenden Kalenderjahres in einem Verwendungsnachweis darzulegen. <sup>2</sup>Der Verwendungsnachweis ist schriftlich oder elektronisch gemäß § 3a des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md) bei der Landesdirektion Sachsen einzureichen.
 - **(2)** <sup>1</sup>Bei der Förderung nach den §§ 8 bis 10 umfasst der Verwendungsnachweis
   - **1.** einen Sachbericht,
   - **2.** die Angabe der durchgeführten Weiterbildungsmaßnahmen in Lerneinheiten und in Veranstaltungstagen insgesamt sowie aufgeschlüsselt in die Themenbereiche nach § 2 Absatz 6, in die Themenfelder nach § 4 Absatz 2 sowie in die Angaben nach § 10 Absatz 5 Satz 3,
@@ -378,24 +378,24 @@ generated_by: "pipeline/germany/saxony.py"
 
 <table><thead><tr><th colSpan="2">Lerneinheiten</th><th>Mindestanzahl</th></tr></thead><tbody><tr><td colSpan="2">Lerneinheiten gemäß § 2 Absatz 1 und 2 jährlich</td><td>Mindestanzahl des pädagogischen Personals gemäß § 5 Absatz 1 Nummer 6 einschließlich eines hauptberuflichen Leiters oder einer hauptberuflichen Leiterin in Vollzeitstellen</td></tr><tr><td>mehr als</td><td>2 000<br/>4 000<br/>6 000</td><td>1<br/>2<br/>2,5</td></tr><tr><td colSpan="3">Die Mindestanzahl des pädagogischen Personals erhöht sich um 0,5 Vollzeitstellen je weitere 2 000 Lerneinheiten.</td></tr></tbody></table>
 
-- **1** § 2 geändert durch [Verordnung vom 7. August 2025](https://www.revosax.sachsen.de/vorschrift/21313) (SächsGVBl. S. 343)
+- **1** § 2 geändert durch [Verordnung vom 7. August 2025](./sn-21313-aend-wbfoevo.md) (SächsGVBl. S. 343)
 
 - **2** Anhang zu der Empfehlung des Rates vom 22. Mai 2018 zu Schlüsselkompetenzen für lebenslanges Lernen (ABl. C 189 vom 4.6.2018, S. 1)
 
-- **3** § 4 geändert durch [Verordnung vom 7. August 2025](https://www.revosax.sachsen.de/vorschrift/21313) (SächsGVBl. S. 343)
+- **3** § 4 geändert durch [Verordnung vom 7. August 2025](./sn-21313-aend-wbfoevo.md) (SächsGVBl. S. 343)
 
-- **4** § 5 geändert durch [Verordnung vom 7. August 2025](https://www.revosax.sachsen.de/vorschrift/21313) (SächsGVBl. S. 343)
+- **4** § 5 geändert durch [Verordnung vom 7. August 2025](./sn-21313-aend-wbfoevo.md) (SächsGVBl. S. 343)
 
-- **5** § 8 geändert durch [Verordnung vom 7. August 2025](https://www.revosax.sachsen.de/vorschrift/21313) (SächsGVBl. S. 343)
+- **5** § 8 geändert durch [Verordnung vom 7. August 2025](./sn-21313-aend-wbfoevo.md) (SächsGVBl. S. 343)
 
-- **6** § 10 geändert durch [Verordnung vom 7. August 2025](https://www.revosax.sachsen.de/vorschrift/21313) (SächsGVBl. S. 343)
+- **6** § 10 geändert durch [Verordnung vom 7. August 2025](./sn-21313-aend-wbfoevo.md) (SächsGVBl. S. 343)
 
-- **7** § 11 geändert durch [Verordnung vom 7. August 2025](https://www.revosax.sachsen.de/vorschrift/21313) (SächsGVBl. S. 343)
+- **7** § 11 geändert durch [Verordnung vom 7. August 2025](./sn-21313-aend-wbfoevo.md) (SächsGVBl. S. 343)
 
-- **8** § 16 geändert durch [Verordnung vom 7. August 2025](https://www.revosax.sachsen.de/vorschrift/21313) (SächsGVBl. S. 343)
+- **8** § 16 geändert durch [Verordnung vom 7. August 2025](./sn-21313-aend-wbfoevo.md) (SächsGVBl. S. 343)
 
-- **9** § 18 geändert durch [Verordnung vom 7. August 2025](https://www.revosax.sachsen.de/vorschrift/21313) (SächsGVBl. S. 343)
+- **9** § 18 geändert durch [Verordnung vom 7. August 2025](./sn-21313-aend-wbfoevo.md) (SächsGVBl. S. 343)
 
-- **10** § 21 geändert durch [Verordnung vom 7. August 2025](https://www.revosax.sachsen.de/vorschrift/21313) (SächsGVBl. S. 343)
+- **10** § 21 geändert durch [Verordnung vom 7. August 2025](./sn-21313-aend-wbfoevo.md) (SächsGVBl. S. 343)
 
-- **11** § 23 geändert durch [Verordnung vom 7. August 2025](https://www.revosax.sachsen.de/vorschrift/21313) (SächsGVBl. S. 343)
+- **11** § 23 geändert durch [Verordnung vom 7. August 2025](./sn-21313-aend-wbfoevo.md) (SächsGVBl. S. 343)

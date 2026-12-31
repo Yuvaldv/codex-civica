@@ -8,7 +8,6 @@ status: "VwV Produktives Lernen vom 11. Juli 2018 (MBl. SMK S. 311), die zuletzt
 classification: "710-V18.7"
 text_version: "consolidated"
 annex_files: 5
-pictures_missing: 1
 source_name: "REVOSax (Sächsische Staatskanzlei)"
 source_url: "https://www.revosax.sachsen.de/vorschrift/17795-VwV-Produktives-Lernen"
 source_retrieved_at: "2026-12-31"
@@ -71,7 +70,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Nach Abschluss der Orientierungsphase gilt folgende Stundentafel:
 
-- Stundentafel (nur im Original)
+- <img src="/img/germany/sachsen/31518.gif" alt="Stundentafel" />
 
 - \_\_\_\_\_\_\_\_\_\_\_\_\_
   - **1** Jeder Lernbereich wird in einem Trimester pro Schuljahr angeboten.

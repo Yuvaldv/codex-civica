@@ -44,13 +44,13 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## B.
 
-- Für die Ausübung des Weisungsrechts zur Anwendung unmittelbaren Zwanges ergehen – unbeschadet der Vorschriften des § 161 [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect), § 152  [GVG](https://www.revosax.sachsen.de/federal_laws/218/redirect) – folgende Richtlinien:
+- Für die Ausübung des Weisungsrechts zur Anwendung unmittelbaren Zwanges ergehen – unbeschadet der Vorschriften des § 161 [StPO](../../laws/germany/stpo.md), § 152  [GVG](../../laws/germany/gvg.md) – folgende Richtlinien:
 
 ### I.
 
 - Der Staatsanwalt richtet, solange nicht ein bestimmter Beamter mit der Bearbeitung des konkreten Falles befasst ist, Weisungen grundsätzlich an die zuständige Polizeidienststelle.
 
-- Sind in einem konkreten Fall mehrere Polizeibeamte unter einem weisungsbefugten Beamten eingesetzt (zum Beispiel Einsatzleitung, Sonderkommission), richtet der Staatsanwalt Weisungen grundsätzlich an den weisungsbefugten Beamten. Dieser gibt – unabhängig davon, ob er selbst zu dem Kreis der nach § 152 [GVG](https://www.revosax.sachsen.de/federal_laws/218/redirect) bezeichneten Beamten gehört – die Weisung an die ihm unterstellten Bediensteten weiter und veranlasst ihre Durchführung.
+- Sind in einem konkreten Fall mehrere Polizeibeamte unter einem weisungsbefugten Beamten eingesetzt (zum Beispiel Einsatzleitung, Sonderkommission), richtet der Staatsanwalt Weisungen grundsätzlich an den weisungsbefugten Beamten. Dieser gibt – unabhängig davon, ob er selbst zu dem Kreis der nach § 152 [GVG](../../laws/germany/gvg.md) bezeichneten Beamten gehört – die Weisung an die ihm unterstellten Bediensteten weiter und veranlasst ihre Durchführung.
 
 - Ist eine polizeiliche Einsatzleitung gebildet, begibt sich der Staatsanwalt, der auf die Anwendung unmittelbaren Zwanges Einfluss nehmen will, grundsätzlich zur Einsatzleitung. Seine Weisungen soll er an den mit der Gesamtverantwortung betrauten Einsatzleiter richten. Besteht eine mehrstufige Einsatzleitung, hält sich der Staatsanwalt grundsätzlich bei der Gesamtleitung auf. Befindet er sich bei einem nachgeordneten Einsatzleiter, so wird er Weisungen nur im Rahmen der Befehlsgebung der übergeordneten Einsatzleitung und des Ermessensspielraums geben, der dem nachgeordneten Einsatzleiter eingeräumt ist.
 

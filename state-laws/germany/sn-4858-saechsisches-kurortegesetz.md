@@ -97,7 +97,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **3.** einer Rechtsverordnung nach § 6 zuwiderhandelt, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
   - **4.** § 7 Abs. 3 zuwiderhandelt.
 - **(2)** Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu 5 000 EUR geahndet werden.
-- **(3)** Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des [Gesetzes über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect) ist die Landesdirektion.<sup>6</sup>
+- **(3)** Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des [Gesetzes über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md) ist die Landesdirektion.<sup>6</sup>
 
 ### § 9  Übergangsbestimmungen
 

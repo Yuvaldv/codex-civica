@@ -54,8 +54,8 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Die [Sächsische Kita-Integrationsverordnung](./sn-17286-saechsische-kita-integrationsverordnung.md) vom 6. Juni 2017 (SächsGVBl. S. 290) wird wie folgt geändert:
   - **1.** § 1 Absatz 1 Satz 1 wird durch den folgenden Satz ersetzt:
-    - „Diese Verordnung regelt die Bedingungen für die Aufnahme und Integration von Kindern mit Behinderung und von Kindern, die von Behinderung bedroht sind, mit Anspruch auf Eingliederungshilfe nach den §§ 99, 112 und 113 des [Neunten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect) oder nach § 35a des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect) (Kinder mit Behinderung) in Kindertageseinrichtungen nach dem Gesetz über Kindertagesbetreuung.“
-  - **2.** In § 3 Absatz 1 Satz 1 wird die Angabe „§ 58 des [Zwölften Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/358/redirect)“ durch die Angabe „§ 121 des [Neunten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect)“ ersetzt.
+    - „Diese Verordnung regelt die Bedingungen für die Aufnahme und Integration von Kindern mit Behinderung und von Kindern, die von Behinderung bedroht sind, mit Anspruch auf Eingliederungshilfe nach den §§ 99, 112 und 113 des [Neunten Buches Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md) oder nach § 35a des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md) (Kinder mit Behinderung) in Kindertageseinrichtungen nach dem Gesetz über Kindertagesbetreuung.“
+  - **2.** In § 3 Absatz 1 Satz 1 wird die Angabe „§ 58 des [Zwölften Buches Sozialgesetzbuch](../../laws/germany/sgb_12.md)“ durch die Angabe „§ 121 des [Neunten Buches Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md)“ ersetzt.
   - **3.** § 4 wird wie folgt geändert:
     - **a)** In der Überschrift wird die Angabe „Personalschlüssel“ durch die Angabe „Finanzierungsschlüssel“ ersetzt.
     - **b)** Absatz 1 wird durch den folgenden Absatz 1 ersetzt:

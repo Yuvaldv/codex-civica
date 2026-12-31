@@ -92,7 +92,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 14 Zustellungen und Ladungen
 
-- Zugestellt und geladen wird von Amts wegen entsprechend der [Verwaltungsgerichtsordnung](https://www.revosax.sachsen.de/federal_laws/428/redirect) in ihrer jeweils geltenden Fassung.
+- Zugestellt und geladen wird von Amts wegen entsprechend der [Verwaltungsgerichtsordnung](../../laws/germany/vwgo.md) in ihrer jeweils geltenden Fassung.
 
 ### § 15 Akteneinsicht
 

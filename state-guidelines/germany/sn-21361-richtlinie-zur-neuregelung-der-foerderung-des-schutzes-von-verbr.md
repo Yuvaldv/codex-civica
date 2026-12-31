@@ -42,23 +42,23 @@ generated_by: "pipeline/germany/saxony.py"
     - II.<br/>Gegenstand der Förderung
     - Gefördert werden folgende Maßnahmen der Verbraucherinsolvenzberatung:
     - **1.** Hilfestellung im Krisenmanagement im Fall bereits eingetretener Überschuldung,
-    - **2.** Verbraucherinsolvenzberatung gemäß § 305 der Insolvenzordnung vom 5. Oktober 1994 (BGBl. I S. 2866), die zuletzt durch Artikel 6 des Gesetzes vom 15. Juli 2024 (BGBl. 2024 I Nr. 236) geändert worden ist, für natürliche Personen im Sinne des § 304 der [Insolvenzordnung](https://www.revosax.sachsen.de/federal_laws/245/redirect),
+    - **2.** Verbraucherinsolvenzberatung gemäß § 305 der Insolvenzordnung vom 5. Oktober 1994 (BGBl. I S. 2866), die zuletzt durch Artikel 6 des Gesetzes vom 15. Juli 2024 (BGBl. 2024 I Nr. 236) geändert worden ist, für natürliche Personen im Sinne des § 304 der [Insolvenzordnung](../../laws/germany/inso.md),
     - **3.** Beratung zum außergerichtlichen Einigungsversuch, zum Schuldenbereinigungsplan, zum gerichtlichen Insolvenzverfahren, Wohlverhaltensphase und zur Restschuldbefreiung,
     - **4.** allgemeine und individuelle Präventiv- und Kurativmaßnahmen im Zusammenhang mit Überschuldung und
     - **5.** Beratung und Bescheinigungen zum Pfändungsschutzkonto und Pfändungsfreigrenzen.
       - III.<br/>Zuwendungsempfänger
-      - Zuwendungsempfänger sind die anerkannten Stellen nach § 3 des Sächsischen Ausführungsgesetzes zu § 305 der [Insolvenzordnung](https://www.revosax.sachsen.de/federal_laws/245/redirect) vom 10. Dezember 1998 (SächsGVBl. S. 662), das zuletzt durch Artikel 47 des Gesetzes vom 27. Januar 2012 (SächsGVBl. S. 130) geändert worden ist.
+      - Zuwendungsempfänger sind die anerkannten Stellen nach § 3 des Sächsischen Ausführungsgesetzes zu § 305 der [Insolvenzordnung](../../laws/germany/inso.md) vom 10. Dezember 1998 (SächsGVBl. S. 662), das zuletzt durch Artikel 47 des Gesetzes vom 27. Januar 2012 (SächsGVBl. S. 130) geändert worden ist.
       - IV.<br/>Zuwendungsvoraussetzungen
     - **1.** Voraussetzung für eine Zuwendung ist die erfolgreiche Teilnahme am für den Förderzeitraum erforderlichen Auswahlverfahren gemäß Ziffer VII.
     - **2.** Der Zuwendungsempfänger hat folgende Beratungsaufgaben der Verbraucherinsolvenzberatung vorzuhalten und durch Eigenerklärung im Antragsformular zu bestätigen:
       - **a)** unentgeltliche persönliche Beratung zur außergerichtlichen Schuldenbereinigung,
       - **b)** Information über das Verbraucherinsolvenzverfahren und das Restschuldbefreiungsverfahren,
-      - **c)** Durchführung des außergerichtlichen Schuldenbereinigungsplanverfahrens nach § 305 Absatz 1 Nummer 1 der [Insolvenzordnung](https://www.revosax.sachsen.de/federal_laws/245/redirect),
-      - **d)** Erstellen einer Bescheinigung gemäß § 305 Absatz 1 Nummer 1 der [Insolvenzordnung](https://www.revosax.sachsen.de/federal_laws/245/redirect), über das Ergebnis des außergerichtlichen Schuldenbereinigungsplanverfahrens,
-      - **e)** Unterstützung und Beratung des Schuldners bei der Erstellung der nach § 305 Absatz 1 der [Insolvenzordnung](https://www.revosax.sachsen.de/federal_laws/245/redirect) vorgeschriebenen Unterlagen und sachdienlichen Antragstellungen,
-      - **f)** Beratungen zum Pfändungsschutzkonto gemäß § 850k der Zivilprozessordnung, sowie das Ausstellen von Bescheinigungen gemäß § 903 Absatz 1 der [Zivilprozessordnung](https://www.revosax.sachsen.de/federal_laws/492/redirect),
-      - **g)** eine kommunal finanzierte Schuldnerberatung und Leistungen nach § 11 [SGB XII](https://www.revosax.sachsen.de/federal_laws/358/redirect),
-      - **h)** Vertretung des Schuldners vor dem Insolvenzgericht auf dessen Wunsch gemäß § 305 Absatz 4 der [Insolvenzordnung](https://www.revosax.sachsen.de/federal_laws/245/redirect) und
+      - **c)** Durchführung des außergerichtlichen Schuldenbereinigungsplanverfahrens nach § 305 Absatz 1 Nummer 1 der [Insolvenzordnung](../../laws/germany/inso.md),
+      - **d)** Erstellen einer Bescheinigung gemäß § 305 Absatz 1 Nummer 1 der [Insolvenzordnung](../../laws/germany/inso.md), über das Ergebnis des außergerichtlichen Schuldenbereinigungsplanverfahrens,
+      - **e)** Unterstützung und Beratung des Schuldners bei der Erstellung der nach § 305 Absatz 1 der [Insolvenzordnung](../../laws/germany/inso.md) vorgeschriebenen Unterlagen und sachdienlichen Antragstellungen,
+      - **f)** Beratungen zum Pfändungsschutzkonto gemäß § 850k der Zivilprozessordnung, sowie das Ausstellen von Bescheinigungen gemäß § 903 Absatz 1 der [Zivilprozessordnung](../../laws/germany/zpo.md),
+      - **g)** eine kommunal finanzierte Schuldnerberatung und Leistungen nach § 11 [SGB XII](../../laws/germany/sgb_12.md),
+      - **h)** Vertretung des Schuldners vor dem Insolvenzgericht auf dessen Wunsch gemäß § 305 Absatz 4 der [Insolvenzordnung](../../laws/germany/inso.md) und
       - **i)** aufsuchende Beratung, wenn Ratsuchende nicht allein, aufgrund von Krankheit oder anderen schwerwiegenden Umständen, eine Beratungsstelle aufsuchen können.
         - V.<br/>Art und Umfang, Höhe der Zuwendungen
     - **1.** Die Zuwendung wird als Projektförderung im Wege der Festbetragsfinanzierung in Form eines jährlichen Zuschusses in Höhe von 95 100 Euro pro Beratungseinheit (Zusammenfassung der Stellenanteile einer Beratungsfachkraft, der notwendigen Stellenanteile einer Verwaltungsfachkraft und Sachkosten) gewährt. Zuwendungsfähig sind Personal- und Sachausgaben.
@@ -95,13 +95,13 @@ generated_by: "pipeline/germany/saxony.py"
     - **6.** Zuarbeiten und Teilnahme an Konferenzen der Vollzugs- und Eingliederungsplanung,
     - **7.** Entwicklung einer Planung zur Entschuldung unter Beachtung der Unterbringungsdauer,
     - **8.** Information über und Kontaktvermittlung zu externen Stellen, die nach der Entlassung eine Weiterführung der Schuldnerberatung leisten können,
-    - **9.** Beratungen zum Pfändungsschutzkonto gemäß § 850k der Zivilprozessordnung sowie das Ausstellen von Bescheinigungen gemäß § 903 Absatz 1 der [Zivilprozessordnung](https://www.revosax.sachsen.de/federal_laws/492/redirect).
+    - **9.** Beratungen zum Pfändungsschutzkonto gemäß § 850k der Zivilprozessordnung sowie das Ausstellen von Bescheinigungen gemäß § 903 Absatz 1 der [Zivilprozessordnung](../../laws/germany/zpo.md).
       - III.<br/>Zuwendungsempfänger
       - Zuwendungsempfänger sind die Träger anerkannter Stellen der Verbraucherinsolvenzberatung.
       - IV.<br/>Zuwendungsvoraussetzungen
     - **1.** Voraussetzung für eine Zuwendung ist die erfolgreiche Teilnahme des Zuwendungsempfängers am für den Förderzeitraum erforderlichen Auswahlverfahren.
     - **2.** Folgende Beratungsaufgaben sind durch den Zuwendungsempfänger vorzuhalten und durch Eigenerklärung im Antragsformular zu bestätigen:
-      - **a)** eine kommunal finanzierte Schuldnerberatung und Leistungen nach § 11 des [Zwölften Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/358/redirect),
+      - **a)** eine kommunal finanzierte Schuldnerberatung und Leistungen nach § 11 des [Zwölften Buches Sozialgesetzbuch](../../laws/germany/sgb_12.md),
       - **b)** Beratungsangebote zu Strategien und Maßnahmen während der Haft.
     - **3.** Dem Antrag ist eine Konzeption beizufügen, aus der hervorgeht, dass die Beratungsstelle über Kenntnisse und Erfahrungen im Bereich der Beratung von Inhaftierten zu Maßnahmen sowie Strategien während der Haft und zu einer wirtschaftlichen Resozialisierung verfügt.
       - V.<br/>Art und Umfang, Höhe der Zuwendungen

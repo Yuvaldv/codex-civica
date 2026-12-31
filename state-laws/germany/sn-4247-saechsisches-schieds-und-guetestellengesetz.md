@@ -88,7 +88,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **§ 53** Vergütung von Dolmetschern
   - **§ 54** Einnahmen
 
-- Teil 2 <br/> Gütestellen gemäß § 794 Abs. 1 Nr. 1 der [Zivilprozessordnung](https://www.revosax.sachsen.de/federal_laws/492/redirect)
+- Teil 2 <br/> Gütestellen gemäß § 794 Abs. 1 Nr. 1 der [Zivilprozessordnung](../../laws/germany/zpo.md)
   - **§ 55** Kreis möglicher Gütestellen
   - **§ 56** Anerkennungsvoraussetzungen
   - **§ 57** Verfahrensordnung
@@ -117,7 +117,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **1.** die in die Zuständigkeit der Familien- und Arbeitsgerichte fallen;
   - **2.** die die Verletzung der persönlichen Ehre in Presse, Rundfunk und Fernsehen zum Gegenstand haben;
   - **3.** an denen der Bund, die Länder, die Gemeinden oder andere Körperschaften, Anstalten oder Stiftungen des öffentlichen Rechts beteiligt sind.
-- **(3)** <sup>1</sup>Die Schiedsstelle ist die Vergleichsbehörde im Sinne des § 380 Absatz 1 der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect). <sup>2</sup>Die Schiedsstelle führt in den in § 380 Absatz 1 Satz 1 und 2 der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) genannten Privatklagesachen den Sühneversuch im Rahmen des Sühneverfahrens durch.<sup>4</sup>
+- **(3)** <sup>1</sup>Die Schiedsstelle ist die Vergleichsbehörde im Sinne des § 380 Absatz 1 der [Strafprozessordnung](../../laws/germany/stpo.md). <sup>2</sup>Die Schiedsstelle führt in den in § 380 Absatz 1 Satz 1 und 2 der [Strafprozessordnung](../../laws/germany/stpo.md) genannten Privatklagesachen den Sühneversuch im Rahmen des Sühneverfahrens durch.<sup>4</sup>
 
 #### § 2  Errichtung
 
@@ -204,7 +204,7 @@ generated_by: "pipeline/germany/saxony.py"
 #### § 13  Verschwiegenheitspflicht
 
 - **(1)** Der Friedensrichter hat, auch nach Beendigung seiner Amtszeit, Verschwiegenheit über die Verhandlungen und die ihm amtlich bekannt gewordenen Verhältnisse von Parteien zu wahren.
-- **(2)** <sup>1</sup>Über Angelegenheiten, die der Verschwiegenheitspflicht unterliegen, darf der Friedensrichter als Zeuge nur mit Genehmigung des Vorstands des Amtsgerichts aussagen. <sup>2</sup>§ 37 Absatz 4 Satz 1 und Absatz 5 des [Beamtenstatusgesetzes](https://www.revosax.sachsen.de/federal_laws/631/redirect) vom 17. Juni 2008 (BGBl. I S. 1010), das zuletzt durch Artikel 2 des Gesetzes vom 8. Juni 2017 (BGBl. I S. 1570) geändert worden ist, in der jeweils geltenden Fassung, ist entsprechend anzuwenden.<sup>6</sup>
+- **(2)** <sup>1</sup>Über Angelegenheiten, die der Verschwiegenheitspflicht unterliegen, darf der Friedensrichter als Zeuge nur mit Genehmigung des Vorstands des Amtsgerichts aussagen. <sup>2</sup>§ 37 Absatz 4 Satz 1 und Absatz 5 des [Beamtenstatusgesetzes](../../laws/germany/beamtstg.md) vom 17. Juni 2008 (BGBl. I S. 1010), das zuletzt durch Artikel 2 des Gesetzes vom 8. Juni 2017 (BGBl. I S. 1570) geändert worden ist, in der jeweils geltenden Fassung, ist entsprechend anzuwenden.<sup>6</sup>
 
 #### § 14  Stellvertretung
 
@@ -278,7 +278,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** <sup>1</sup>Die Schiedsstelle stellt die Antragsschrift dem Antragsgegner zu und setzt ihm eine Frist, innerhalb derer er sich zu dem Antrag äußern soll (Einlassungsfrist). <sup>2</sup>Gleichzeitig bestimmt sie Ort und Zeit der Schlichtungsverhandlung und lädt die Parteien.
 - **(2)** <sup>1</sup>Zwischen der Zustellung der Ladung und dem Tag der Schlichtungsverhandlung muss eine Frist von mindestens zwei Wochen liegen (Ladungsfrist). <sup>2</sup>Die Ladungsfrist kann auf eine Woche verkürzt werden, wenn der Antragsteller glaubhaft macht, dass die Angelegenheit dringlich ist. <sup>3</sup>Im Übrigen kann die Ladungsfrist nur mit Zustimmung aller Parteien verkürzt werden.
-- **(3)** <sup>1</sup>Die Antragsschrift und die Ladung sind den Parteien persönlich durch Übergabe gegen Empfangsbekenntnis zuzustellen. <sup>2</sup>Die Zustellung kann auch durch einen nach § 33 Absatz 1 des Postgesetzes vom 22. Dezember 1997 (BGBl. I S. 3294), das zuletzt durch Artikel 169 des Gesetzes vom 29. März 2017 (BGBl. I S. 626) geändert worden ist, in der jeweils geltenden Fassung, beliehenen Unternehmer (Post) mittels Zustellungsurkunde erfolgen; § 168 Absatz 1 Satz 3, § 176 Absatz 1 und §§ 177 bis 182 der [Zivilprozessordnung](https://www.revosax.sachsen.de/federal_laws/492/redirect) sind entsprechend anzuwenden. <sup>3</sup>Die Parteien sind zugleich auf ihre Pflicht, zur Schlichtungsverhandlung persönlich zu erscheinen, und auf die Folgen einer Verletzung dieser Pflicht hinzuweisen.
+- **(3)** <sup>1</sup>Die Antragsschrift und die Ladung sind den Parteien persönlich durch Übergabe gegen Empfangsbekenntnis zuzustellen. <sup>2</sup>Die Zustellung kann auch durch einen nach § 33 Absatz 1 des Postgesetzes vom 22. Dezember 1997 (BGBl. I S. 3294), das zuletzt durch Artikel 169 des Gesetzes vom 29. März 2017 (BGBl. I S. 626) geändert worden ist, in der jeweils geltenden Fassung, beliehenen Unternehmer (Post) mittels Zustellungsurkunde erfolgen; § 168 Absatz 1 Satz 3, § 176 Absatz 1 und §§ 177 bis 182 der [Zivilprozessordnung](../../laws/germany/zpo.md) sind entsprechend anzuwenden. <sup>3</sup>Die Parteien sind zugleich auf ihre Pflicht, zur Schlichtungsverhandlung persönlich zu erscheinen, und auf die Folgen einer Verletzung dieser Pflicht hinzuweisen.
 - **(4)** Handelt ein gesetzlicher Vertreter für eine Partei, ist die Zustellung an ihn zu bewirken.
 - **(5)** Ist eine Partei durch einen Bevollmächtigten vertreten, ist dieser von Terminen formlos in Kenntnis zu setzen.<sup>9</sup>
 
@@ -309,7 +309,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 28  Fristberechnung
 
-- Für die Berechnung der Fristen gilt § 222 der [Zivilprozessordnung](https://www.revosax.sachsen.de/federal_laws/492/redirect) entsprechend.
+- Für die Berechnung der Fristen gilt § 222 der [Zivilprozessordnung](../../laws/germany/zpo.md) entsprechend.
 
 #### § 29  Schlichtungsverhandlung
 
@@ -358,7 +358,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(1)** Aus dem vor der Schiedsstelle geschlossenen Vergleich findet die Zwangsvollstreckung statt.
 - **(2)** Die Vollstreckungsklausel auf der Ausfertigung des Vergleichsprotokolls erteilt der Urkundsbeamte der Geschäftsstelle des Amtsgerichts, in dessen Bezirk die Schiedsstelle ihren Sitz hat.
 - **(3)** <sup>1</sup>Auf der Urschrift des Vergleichsprotokolls ist zu vermerken, wann und von wem sowie für und gegen wen die Vollstreckungsklausel erteilt worden ist. <sup>2</sup>Zu diesem Zweck hat das Amtsgericht, falls es das Protokollbuch nicht verwahrt, den Friedensrichter von der Erteilung der Vollstreckungsklausel zu benachrichtigen.
-- **(4)** Im Übrigen finden die Vorschriften der [Zivilprozessordnung](https://www.revosax.sachsen.de/federal_laws/492/redirect) über die Zwangsvollstreckung aus Vergleichen, die vor einer durch die Landesjustizverwaltung eingerichteten oder anerkannten Gütestelle abgeschlossen sind, entsprechende Anwendung.<sup>13</sup>
+- **(4)** Im Übrigen finden die Vorschriften der [Zivilprozessordnung](../../laws/germany/zpo.md) über die Zwangsvollstreckung aus Vergleichen, die vor einer durch die Landesjustizverwaltung eingerichteten oder anerkannten Gütestelle abgeschlossen sind, entsprechende Anwendung.<sup>13</sup>
 
 ### Abschnitt 3 Das Sühneverfahren vor Erhebung der Privatklage
 
@@ -390,7 +390,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 43  Erfolglosigkeit des Sühneversuchs
 
-- **(1)** Die Schiedsstelle bescheinigt auf Antrag die Erfolglosigkeit des Sühneversuchs zum Zwecke der Einreichung der Klage (§ 380 Absatz 1 Satz 3 der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect)), wenn
+- **(1)** Die Schiedsstelle bescheinigt auf Antrag die Erfolglosigkeit des Sühneversuchs zum Zwecke der Einreichung der Klage (§ 380 Absatz 1 Satz 3 der [Strafprozessordnung](../../laws/germany/stpo.md)), wenn
   - **1.** in der Sühneverhandlung eine Einigung nicht zustandegekommen ist oder
   - **2.** allein der Antragsgegner der Sühneverhandlung unentschuldigt ferngeblieben ist oder sich vor dem Schluss der Schlichtungsverhandlung unentschuldigt entfernt hat; in diesem Fall wird die Bescheinigung erst ausgestellt, wenn die Frist des § 26 Abs. 3 Satz 2 verstrichen ist, ohne dass der Bescheid über das Ordnungsgeld angefochten worden ist, oder wenn die Anfechtung erfolglos geblieben ist. <sup>2</sup>Wohnen die Parteien in derselben Gemeinde, wird die Bescheinigung erst dann ausgestellt, wenn der Antragsgegner auch in einem weiteren Termin ohne genügende Entschuldigung ausbleibt.
 - **(2)** <sup>1</sup>Die Bescheinigung ist von dem Friedensrichter zu unterschreiben und mit dem Dienstsiegel zu versehen. <sup>2</sup>Sie muss die Straftat, die zur Last gelegt wird, und den Zeitpunkt ihrer Begehung, das Datum der Antragstellung, den Grund der Erfolglosigkeit des Sühneversuchs sowie Ort und Datum der Ausstellung bezeichnen.
@@ -456,7 +456,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 53  Vergütung von Dolmetschern
 
-- <sup>1</sup>Herangezogene Dolmetscher werden nach dem [Justizvergütungs- und -entschädigungsgesetz](https://www.revosax.sachsen.de/federal_laws/257/redirect) vom 5. Mai 2004 (BGBl. I S. 718, 776), das zuletzt durch Artikel 5 Absatz 2 des Gesetzes vom 11. Oktober 2016 (BGBl. I S. 2222) geändert worden ist, in der jeweils geltenden Fassung, durch die Landesjustizkasse vergütet. <sup>2</sup>Die Vergütung ist auf Antrag der Schiedsstelle oder des Dolmetschers von dem Urkundsbeamten der Geschäftsstelle des Amtsgerichts, in dessen Bezirk sich die Schiedsstelle befindet, festzusetzen. <sup>3</sup>Der Dolmetscher kann die Festsetzung seiner Vergütung durch richterlichen Beschluss beantragen; § 4 Absatz 3 bis 9 des [Justizvergütungs- und -entschädigungsgesetzes](https://www.revosax.sachsen.de/federal_laws/257/redirect) gilt entsprechend.<sup>20</sup>
+- <sup>1</sup>Herangezogene Dolmetscher werden nach dem [Justizvergütungs- und -entschädigungsgesetz](../../laws/germany/jveg.md) vom 5. Mai 2004 (BGBl. I S. 718, 776), das zuletzt durch Artikel 5 Absatz 2 des Gesetzes vom 11. Oktober 2016 (BGBl. I S. 2222) geändert worden ist, in der jeweils geltenden Fassung, durch die Landesjustizkasse vergütet. <sup>2</sup>Die Vergütung ist auf Antrag der Schiedsstelle oder des Dolmetschers von dem Urkundsbeamten der Geschäftsstelle des Amtsgerichts, in dessen Bezirk sich die Schiedsstelle befindet, festzusetzen. <sup>3</sup>Der Dolmetscher kann die Festsetzung seiner Vergütung durch richterlichen Beschluss beantragen; § 4 Absatz 3 bis 9 des [Justizvergütungs- und -entschädigungsgesetzes](../../laws/germany/jveg.md) gilt entsprechend.<sup>20</sup>
 
 #### § 54  Einnahmen
 
@@ -467,7 +467,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 55  Kreis möglicher Gütestellen
 
-- Als Gütestelle im Sinne des § 794 Abs. 1 Nr. 1 der [Zivilprozessordnung](https://www.revosax.sachsen.de/federal_laws/492/redirect) können Vereinigungen, bei diesen bestehende Einrichtungen und natürliche Personen anerkannt werden.
+- Als Gütestelle im Sinne des § 794 Abs. 1 Nr. 1 der [Zivilprozessordnung](../../laws/germany/zpo.md) können Vereinigungen, bei diesen bestehende Einrichtungen und natürliche Personen anerkannt werden.
 
 ### § 56  Anerkennungsvoraussetzungen
 
@@ -477,7 +477,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **3.** sie nicht unter Betreuung steht;
   - **4.** sie nicht durch eine sonstige, nicht unter Nummer 3 fallende gerichtliche Anordnung in der Verfügung über ihr Vermögen beschränkt ist;
   - **5.** sie Schlichtung als dauerhafte Aufgabe betreibt;
-  - **6.** sie nach dem [Rechtsdienstleistungsgesetz](https://www.revosax.sachsen.de/federal_laws/1015/redirect) vom 12. Dezember 2007 (BGBl. I S. 2840), das zuletzt durch Artikel 6 des Gesetzes vom 12. Mai 2017 (BGBl. I S. 1121) geändert worden ist, in der jeweils geltenden Fassung, zur Erbringung außergerichtlicher Rechtsdienstleistungen befugt ist;
+  - **6.** sie nach dem [Rechtsdienstleistungsgesetz](../../laws/germany/rdg.md) vom 12. Dezember 2007 (BGBl. I S. 2840), das zuletzt durch Artikel 6 des Gesetzes vom 12. Mai 2017 (BGBl. I S. 1121) geändert worden ist, in der jeweils geltenden Fassung, zur Erbringung außergerichtlicher Rechtsdienstleistungen befugt ist;
   - **7.** die Verfahrensordnung den Anforderungen des § 57 Abs. 1 Satz 1 und Abs. 2 entspricht und
   - **8.** eine ausreichende Haftpflichtversicherung (§ 59) besteht.
 - **(2)** Eine Vereinigung oder deren Einrichtung wird als Gütestelle anerkannt, wenn
@@ -509,7 +509,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 59  Haftpflichtversicherung
 
-- **(1)** <sup>1</sup>Soweit die Gütestelle nicht von einer öffentlich-rechtlichen Körperschaft oder Anstalt getragen wird, muss eine Haftpflichtversicherung für Vermögensschäden bestehen und die Versicherung während der Dauer der Anerkennung als Gütestelle aufrecht erhalten bleiben. <sup>2</sup>Die Versicherung muss bei einem zum Geschäftsbetrieb befugten Versicherungsunternehmen zu den nach Maßgabe des [Versicherungsaufsichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/415/redirect) vom 1. April 2015 (BGBl. I S. 434), das zuletzt durch Artikel 6 des Gesetzes vom 17. August 2017 (BGBl. I S. 3214) geändert worden ist, in der jeweils geltenden Fassung, eingereichten allgemeinen Versicherungsbedingungen genommen werden und sich auch auf solche Vermögensschäden erstrecken, die sich aus der Tätigkeit von Personen ergeben, für die die Gütestelle haftet.
+- **(1)** <sup>1</sup>Soweit die Gütestelle nicht von einer öffentlich-rechtlichen Körperschaft oder Anstalt getragen wird, muss eine Haftpflichtversicherung für Vermögensschäden bestehen und die Versicherung während der Dauer der Anerkennung als Gütestelle aufrecht erhalten bleiben. <sup>2</sup>Die Versicherung muss bei einem zum Geschäftsbetrieb befugten Versicherungsunternehmen zu den nach Maßgabe des [Versicherungsaufsichtsgesetzes](../../laws/germany/vag_2016.md) vom 1. April 2015 (BGBl. I S. 434), das zuletzt durch Artikel 6 des Gesetzes vom 17. August 2017 (BGBl. I S. 3214) geändert worden ist, in der jeweils geltenden Fassung, eingereichten allgemeinen Versicherungsbedingungen genommen werden und sich auch auf solche Vermögensschäden erstrecken, die sich aus der Tätigkeit von Personen ergeben, für die die Gütestelle haftet.
 - **(2)** Der Versicherungsvertrag hat Versicherungsschutz für jede einzelne Pflichtverletzung zu gewähren, die gesetzliche Haftpflichtansprüche gegen die Gütestelle zur Folge haben könnte.
 - **(3)** Von der Versicherung kann die Haftung ausgeschlossen werden für Ersatzansprüche
   - **1.** wegen wissentlicher Pflichtverletzung und
@@ -517,7 +517,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(4)** <sup>1</sup>Die Mindestversicherungssumme beträgt 250 000 Euro für jeden Versicherungsfall. <sup>2</sup>Die Leistungen eines Versicherungsunternehmens für alle innerhalb eines Versicherungsjahres verursachten Schäden können auf den vierfachen Betrag der Mindestversicherungssumme begrenzt werden.
 - **(5)** Die Vereinbarung eines Selbstbehaltes bis zu 2 Prozent der Mindestversicherungssumme ist zulässig.
 - **(6)** Im Versicherungsvertrag ist das Versicherungsunternehmen zu verpflichten, der für die Anerkennung von Gütestellen zuständigen Behörde den Beginn und die Beendigung oder Kündigung des Versicherungsvertrags sowie jede Änderung des Versicherungsvertrags, die den vorgeschriebenen Versicherungsschutz beeinträchtigt, unverzüglich mitzuteilen.
-- **(7)** <sup>1</sup>Zuständige Stelle im Sinne des § 117 Absatz 2 Satz 1 des [Versicherungsvertragsgesetzes](https://www.revosax.sachsen.de/federal_laws/427/redirect) vom 23. November 2007 (BGBl. I S. 2631), das zuletzt durch Artikel 15 des Gesetzes vom 17. August 2017 (BGBl. I S. 3214) geändert worden ist, in der jeweils geltenden Fassung, ist die für die Anerkennung als Gütestelle zuständige Behörde. <sup>2</sup>Für Rechtsanwälte und Notare, deren Berufshaftpflichtversicherung die Tätigkeit als Gütestelle einschließt, verbleibt es hinsichtlich der Bestimmung der zuständigen Stelle bei den berufsrechtlichen Regelungen.<sup>23</sup>
+- **(7)** <sup>1</sup>Zuständige Stelle im Sinne des § 117 Absatz 2 Satz 1 des [Versicherungsvertragsgesetzes](../../laws/germany/vvg_2008.md) vom 23. November 2007 (BGBl. I S. 2631), das zuletzt durch Artikel 15 des Gesetzes vom 17. August 2017 (BGBl. I S. 3214) geändert worden ist, in der jeweils geltenden Fassung, ist die für die Anerkennung als Gütestelle zuständige Behörde. <sup>2</sup>Für Rechtsanwälte und Notare, deren Berufshaftpflichtversicherung die Tätigkeit als Gütestelle einschließt, verbleibt es hinsichtlich der Bestimmung der zuständigen Stelle bei den berufsrechtlichen Regelungen.<sup>23</sup>
 
 ### § 60  Erlöschen, Rücknahme und Widerruf der Anerkennung
 
@@ -541,7 +541,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 62  Anfechtung von Entscheidungen
 
-- <sup>1</sup>Über die Rechtmäßigkeit von Anordnungen, Verfügungen und sonstigen Maßnahmen nach diesem Gesetz entscheiden auf Antrag die ordentlichen Gerichte. <sup>2</sup>Für dieses Verfahren gelten die Vorschriften der §§ 23 bis 30 des [Einführungsgesetzes zum Gerichtsverfassungsgesetz](https://www.revosax.sachsen.de/federal_laws/139/redirect) in der im Bundesgesetzblatt Teil III, Gliederungsnummer 300-1, veröffentlichten bereinigten Fassung, das zuletzt durch Artikel 2 des Gesetzes vom 27. August 2017 (BGBl. I S. 3295) geändert worden ist, in der jeweils geltenden Fassung.<sup>24</sup>
+- <sup>1</sup>Über die Rechtmäßigkeit von Anordnungen, Verfügungen und sonstigen Maßnahmen nach diesem Gesetz entscheiden auf Antrag die ordentlichen Gerichte. <sup>2</sup>Für dieses Verfahren gelten die Vorschriften der §§ 23 bis 30 des [Einführungsgesetzes zum Gerichtsverfassungsgesetz](../../laws/germany/gvgeg.md) in der im Bundesgesetzblatt Teil III, Gliederungsnummer 300-1, veröffentlichten bereinigten Fassung, das zuletzt durch Artikel 2 des Gesetzes vom 27. August 2017 (BGBl. I S. 3295) geändert worden ist, in der jeweils geltenden Fassung.<sup>24</sup>
 
 ## Teil 3 Übergangs- und Schlussbestimmungen<sup>25</sup>
 

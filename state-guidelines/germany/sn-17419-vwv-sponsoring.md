@@ -66,7 +66,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Als Rechtsvorschriften und Verwaltungsgrundsätze, in der jeweils geltenden Fassung, sind insbesondere zu beachten:
   - **1.** Rechtsvorschriften zur Korruptionsverhütung und Korruptionsbekämpfung, insbesondere:
-    - **–** §§ 331 ff. des [Strafgesetzbuches](https://www.revosax.sachsen.de/federal_laws/372/redirect) in der Fassung der Bekanntmachung vom 13. November 1998 (BGBl. I S. 3322), das zuletzt durch Artikel 1 des Gesetzes vom 30. September 2017 (BGBl. I S. 3532) geändert worden ist;
+    - **–** §§ 331 ff. des [Strafgesetzbuches](../../laws/germany/stgb.md) in der Fassung der Bekanntmachung vom 13. November 1998 (BGBl. I S. 3322), das zuletzt durch Artikel 1 des Gesetzes vom 30. September 2017 (BGBl. I S. 3532) geändert worden ist;
     - **–** § 70 des [Sächsischen Beamtengesetzes](https://www.revosax.sachsen.de/vorschrift/13871#p70) vom 18. Dezember 2013 (SächsGVBl. S. 970, 971), das durch das Gesetz vom 4. Juli 2017 (SächsGVBl. S. 347) geändert worden ist.
   - **2.** Grundsätze der Wirtschaftlichkeit und Sparsamkeit gemäß § 7 Absatz 1 der [Sächsischen Haushaltsordnung](https://www.revosax.sachsen.de/vorschrift/4270#p7) in der Fassung der Bekanntmachung vom 10. April 2001 (SächsGVBl. S. 153), die zuletzt durch Artikel 13 des Gesetzes vom 15. Dezember 2016 (SächsGVBl. S. 630) geändert worden ist.
   - **3.** [VwV Belohnungen, Geschenke und sonstige Vorteile](./sn-12122-vwv-belohnungen-geschenke-und-sonstige-vorteile.md) vom 12. Oktober 2011 (SächsABl. S. 1531), die durch die Verwaltungsvorschrift vom 5. Juli 2013 (SächsABl. S. 718) geändert worden ist, zuletzt enthalten in der Verwaltungsvorschrift vom 16. Dezember 2015 (SächsABl. SDr. S. S 342).

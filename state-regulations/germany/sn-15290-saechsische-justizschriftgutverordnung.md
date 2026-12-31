@@ -29,7 +29,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(2)** Andere Vorschriften, die die Aufbewahrung und Aussonderung von Schriftgut regeln, insbesondere § 117 des [Sächsischen Beamtengesetzes (SächsBG)](https://www.revosax.sachsen.de/vorschrift/13871#p117) vom 18. Dezember 2013 (SächsGVBl. S. 970, 971), in der jeweils geltenden Fassung, bleiben unberührt.
 - **(3)** Die Aufbewahrungsbestimmungen in den [Verwaltungsvorschriften des Sächsischen Staatsministeriums der Finanzen zur Sächsischen Haushaltsordnung (VwV-SäHO)](https://www.revosax.sachsen.de/vorschrift/1548) vom 27. Juni 2005 (SächsABl. SDr. S. S 226), zuletzt geändert durch Verwaltungsvorschrift vom 18. Dezember 2013 (SächsABl. S. 223), zuletzt enthalten in der Verwaltungsvorschrift vom 12. Dezember 2013 (SächsABl. SDr. S. S 848), in der jeweils geltenden Fassung, bleiben unberührt.
 - **(4)** Die für Disziplinarvorgänge betreffendes Schriftgut geltenden spezialgesetzlichen Bestimmungen über die Tilgung, Vernichtung und den Ausschluss der Verwertbarkeit bleiben unberührt.
-- **(5)** Die Aufbewahrung von Akten über die Beantragung von Registrierungen nach dem Gesetz über außergerichtliche Rechtsdienstleitungen ([Rechtsdienstleistungsgesetz](https://www.revosax.sachsen.de/federal_laws/1015/redirect) –[ RDG](https://www.revosax.sachsen.de/federal_laws/1015/redirect)) bestimmt sich nach § 7 der Verordnung zum [Rechtsdienstleistungsgesetz](https://www.revosax.sachsen.de/federal_laws/1015/redirect) (Rechtsdienstleistungsverordnung – RDV) vom 19. Juni 2008 (BGBl. I S. 1069), die durch Artikel 15 des Gesetzes vom 25. Juli 2013 (BGBl. I S. 2749, 2757) geändert worden ist, in der jeweils geltenden Fassung.<sup>2</sup>
+- **(5)** Die Aufbewahrung von Akten über die Beantragung von Registrierungen nach dem Gesetz über außergerichtliche Rechtsdienstleitungen ([Rechtsdienstleistungsgesetz](../../laws/germany/rdg.md) –[ RDG](../../laws/germany/rdg.md)) bestimmt sich nach § 7 der Verordnung zum [Rechtsdienstleistungsgesetz](../../laws/germany/rdg.md) (Rechtsdienstleistungsverordnung – RDV) vom 19. Juni 2008 (BGBl. I S. 1069), die durch Artikel 15 des Gesetzes vom 25. Juli 2013 (BGBl. I S. 2749, 2757) geändert worden ist, in der jeweils geltenden Fassung.<sup>2</sup>
 
 ### § 2  Elektronische Unterlagen
 
@@ -76,7 +76,7 @@ generated_by: "pipeline/germany/saxony.py"
     - **a)** bei Notarinnen und Notaren, Rechtsassessorinnen und Rechtsassessoren, Rechtsbeiständen oder sonstigen Inhaberinnen und Inhabern einer Rechtsberatungserlaubnis, die aus dem Amt oder Beruf ausgeschieden sind, mit Ablauf des Jahres der Vollendung des 70. Lebensjahres,
     - **b)** im Falle der Tätigkeit über das 70. Lebensjahr einer unter Buchstabe a genannten Person hinaus mit Ablauf des Jahres, in dem das Amts- oder Berufsverhältnis endet,
     - **c)** im Falle des Todes einer Person aus der unter Buchstabe a genannten Personengruppe mit Ablauf des Todesjahres oder
-    - **d)** im Falle einer Notariatsverwalterschaft (§ 56 der [Bundesnotarordnung](https://www.revosax.sachsen.de/federal_laws/104/redirect) \[[BNotO](https://www.revosax.sachsen.de/federal_laws/104/redirect)\] in der im Bundesgesetzblatt Teil III, Gliederungsnummer 303-1, veröffentlichten bereinigten Fassung, die zuletzt durch Artikel 14 des Gesetzes vom 23. Juli 2013 (BGBl. I S. 2586, 2704) geändert worden ist, in der jeweils geltenden Fassung), nach deren Abwicklung;
+    - **d)** im Falle einer Notariatsverwalterschaft (§ 56 der [Bundesnotarordnung](../../laws/germany/bnoto.md) \[[BNotO](../../laws/germany/bnoto.md)\] in der im Bundesgesetzblatt Teil III, Gliederungsnummer 303-1, veröffentlichten bereinigten Fassung, die zuletzt durch Artikel 14 des Gesetzes vom 23. Juli 2013 (BGBl. I S. 2586, 2704) geändert worden ist, in der jeweils geltenden Fassung), nach deren Abwicklung;
   - **4.** bei Personen, die einer juristischen Person oder einer Personenvereinigung angehören, mit Ablauf des Jahres, in dem die Löschung der juristischen Person oder Personenvereinigung im Handelsregister oder Partnerschaftsregister eingetragen oder die Auseinandersetzung abgeschlossen ist.
 - **(3)** Personalakten über Notarinnen und Notare, die beim Staatsministerium der Justiz und für Demokratie, Europa und Gleichstellung geführt werden, sind mit Ablauf des Todesjahres abgeschlossen.<sup>5</sup>
 
@@ -114,11 +114,11 @@ generated_by: "pipeline/germany/saxony.py"
 - [Anlage 1](https://www.revosax.sachsen.de/attachments/32894)<sup>7</sup>
 
 - [Anlage 2](https://www.revosax.sachsen.de/attachments/33336)<sup>8</sup>
-  - **1** Überschrift geändert durch [Verordnung vom 16. Oktober 2020](https://www.revosax.sachsen.de/vorschrift/18889) (SächsGVBl. S. 555)
-  - **2** § 1 geändert durch [Verordnung vom 16. Oktober 2020](https://www.revosax.sachsen.de/vorschrift/18889) (SächsGVBl. S. 555)
-  - **3** § 2 geändert durch [Verordnung vom 16. Oktober 2020](https://www.revosax.sachsen.de/vorschrift/18889) (SächsGVBl. S. 555)
-  - **4** § 4 geändert durch [Verordnung vom 16. Oktober 2020](https://www.revosax.sachsen.de/vorschrift/18889) (SächsGVBl. S. 555)
-  - **5** § 7 geändert durch [Verordnung vom 16. Oktober 2020](https://www.revosax.sachsen.de/vorschrift/18889) (SächsGVBl. S. 555)
-  - **6** § 10 neu gefasst durch [Verordnung vom 16. Oktober 2020](https://www.revosax.sachsen.de/vorschrift/18889) (SächsGVBl. S. 555) und geändert durch [Verordnung vom 16. September 2021](https://www.revosax.sachsen.de/vorschrift/19339) (SächsGVBl. S. 1144)
-  - **7** Anlage 1 geändert durch [Verordnung vom 16. Oktober 2020](https://www.revosax.sachsen.de/vorschrift/18889) (SächsGVBl. S. 555)
-  - **8** Anlage 2 geändert durch [Verordnung vom 16. Oktober 2020](https://www.revosax.sachsen.de/vorschrift/18889) (SächsGVBl. S. 555) und durch [Verordnung vom 16. September 2021](https://www.revosax.sachsen.de/vorschrift/19339) (SächsGVBl. S. 1144)
+  - **1** Überschrift geändert durch [Verordnung vom 16. Oktober 2020](./sn-18889-aend-saechsjschriftgvo.md) (SächsGVBl. S. 555)
+  - **2** § 1 geändert durch [Verordnung vom 16. Oktober 2020](./sn-18889-aend-saechsjschriftgvo.md) (SächsGVBl. S. 555)
+  - **3** § 2 geändert durch [Verordnung vom 16. Oktober 2020](./sn-18889-aend-saechsjschriftgvo.md) (SächsGVBl. S. 555)
+  - **4** § 4 geändert durch [Verordnung vom 16. Oktober 2020](./sn-18889-aend-saechsjschriftgvo.md) (SächsGVBl. S. 555)
+  - **5** § 7 geändert durch [Verordnung vom 16. Oktober 2020](./sn-18889-aend-saechsjschriftgvo.md) (SächsGVBl. S. 555)
+  - **6** § 10 neu gefasst durch [Verordnung vom 16. Oktober 2020](./sn-18889-aend-saechsjschriftgvo.md) (SächsGVBl. S. 555) und geändert durch [Verordnung vom 16. September 2021](./sn-19339-aend-saechsjschriftgvo.md) (SächsGVBl. S. 1144)
+  - **7** Anlage 1 geändert durch [Verordnung vom 16. Oktober 2020](./sn-18889-aend-saechsjschriftgvo.md) (SächsGVBl. S. 555)
+  - **8** Anlage 2 geändert durch [Verordnung vom 16. Oktober 2020](./sn-18889-aend-saechsjschriftgvo.md) (SächsGVBl. S. 555) und durch [Verordnung vom 16. September 2021](./sn-19339-aend-saechsjschriftgvo.md) (SächsGVBl. S. 1144)

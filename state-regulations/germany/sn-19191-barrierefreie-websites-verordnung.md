@@ -59,7 +59,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **1.** Nutzung des Durchsetzungsverfahrens nach § 5,
   - **2.** Inanspruchnahme der Ausnahmeregelung nach § 2 Absatz 3 des [Barrierefreie-Websites-Gesetzes](https://www.revosax.sachsen.de/vorschrift/18133#p5) und
   - **3.** Ergebnisse der Konsultationen des Landesbeirates für Inklusion der Menschen mit Behinderungen.
-- **(3)** <sup>1</sup>Die Überwachungsstelle legt der Staatskanzlei den Berichtsentwurf rechtzeitig vor dem in § 12c Absatz 2 Satz 1 des [Behindertengleichstellungsgesetzes](https://www.revosax.sachsen.de/federal_laws/721/redirect) vom 27. April 2002 (BGBl. I S. 1467, 1468), das zuletzt durch Artikel 3 des Gesetzes vom 10. Juli 2018 (BGBl. I S. 1117) geändert worden ist, genannten Termin vor. <sup>2</sup>Diese erstellt den Bericht und legt ihn der Überwachungsstelle des Bundes vor. <sup>3</sup>Die Überwachungsstelle veröffentlicht den Bericht auf ihrer Website. <sup>4</sup>Sie kann ergänzend Übersichten zu den Gesamtergebnissen der Überwachung eines Überwachungszeitraumes veröffentlichen.
+- **(3)** <sup>1</sup>Die Überwachungsstelle legt der Staatskanzlei den Berichtsentwurf rechtzeitig vor dem in § 12c Absatz 2 Satz 1 des [Behindertengleichstellungsgesetzes](../../laws/germany/bgg.md) vom 27. April 2002 (BGBl. I S. 1467, 1468), das zuletzt durch Artikel 3 des Gesetzes vom 10. Juli 2018 (BGBl. I S. 1117) geändert worden ist, genannten Termin vor. <sup>2</sup>Diese erstellt den Bericht und legt ihn der Überwachungsstelle des Bundes vor. <sup>3</sup>Die Überwachungsstelle veröffentlicht den Bericht auf ihrer Website. <sup>4</sup>Sie kann ergänzend Übersichten zu den Gesamtergebnissen der Überwachung eines Überwachungszeitraumes veröffentlichen.
 
 ### § 5 Durchsetzungsverfahren
 

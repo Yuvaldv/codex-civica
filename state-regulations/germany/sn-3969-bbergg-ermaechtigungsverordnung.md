@@ -18,17 +18,17 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Vom 12. Dezember 2000
 
-- Aufgrund von § 32 Abs. 3, § 68 Abs. 1 Satz 2, § 107 Abs. 1 Satz 1 Halbsatz 2 und § 142 des [Bundesberggesetzes](https://www.revosax.sachsen.de/federal_laws/81/redirect) ([BBergG](https://www.revosax.sachsen.de/federal_laws/81/redirect)) vom 13. August 1980 (BGBl. I S. 1310), zuletzt geändert durch Artikel 4 Abs. 9 des Gesetzes vom 26. Januar 1998 (BGBl. I S. 164, 187), wird verordnet:
+- Aufgrund von § 32 Abs. 3, § 68 Abs. 1 Satz 2, § 107 Abs. 1 Satz 1 Halbsatz 2 und § 142 des [Bundesberggesetzes](../../laws/germany/bbergg.md) ([BBergG](../../laws/germany/bbergg.md)) vom 13. August 1980 (BGBl. I S. 1310), zuletzt geändert durch Artikel 4 Abs. 9 des Gesetzes vom 26. Januar 1998 (BGBl. I S. 164, 187), wird verordnet:
 
 ### § 1  Übertragung von Zuständigkeiten auf das Sächsische Staatsministerium für Wirtschaft und Arbeit
 
-- **(1)** Die Ermächtigung der Staatsregierung nach § 32 Abs. 1 und 2 [BBergG](https://www.revosax.sachsen.de/federal_laws/81/redirect) zum Erlass von Rechtsverordnungen wird auf das Staatsministerium für Wirtschaft und Arbeit übertragen.
-- **(2)** Die Ermächtigung der Staatsregierung zur Bestimmung der zuständigen Behörden nach § 142 [BBergG](https://www.revosax.sachsen.de/federal_laws/81/redirect) wird auf das Staatsministerium für Wirtschaft und Arbeit übertragen.
+- **(1)** Die Ermächtigung der Staatsregierung nach § 32 Abs. 1 und 2 [BBergG](../../laws/germany/bbergg.md) zum Erlass von Rechtsverordnungen wird auf das Staatsministerium für Wirtschaft und Arbeit übertragen.
+- **(2)** Die Ermächtigung der Staatsregierung zur Bestimmung der zuständigen Behörden nach § 142 [BBergG](../../laws/germany/bbergg.md) wird auf das Staatsministerium für Wirtschaft und Arbeit übertragen.
 
 ### § 2  Übertragung von Zuständigkeiten auf das Oberbergamt
 
-- **(1)** Die Ermächtigung der Staatsregierung nach § 68 Abs. 1 Satz 1 [BBergG](https://www.revosax.sachsen.de/federal_laws/81/redirect), Bergverordnungen aufgrund der §§ 65 bis 67 [BBergG](https://www.revosax.sachsen.de/federal_laws/81/redirect) zu erlassen, wird auf das Oberbergamt übertragen.
-- **(2)** Die Ermächtigung der Staatsregierung nach § 107 Abs. 1 Satz 1 Halbsatz 1 und Absatz 4 [BBergG](https://www.revosax.sachsen.de/federal_laws/81/redirect), durch Rechtsverordnung Baubeschränkungsgebiete festzusetzen, aufzuheben oder zu beschränken, wird auf das Oberbergamt übertragen.
+- **(1)** Die Ermächtigung der Staatsregierung nach § 68 Abs. 1 Satz 1 [BBergG](../../laws/germany/bbergg.md), Bergverordnungen aufgrund der §§ 65 bis 67 [BBergG](../../laws/germany/bbergg.md) zu erlassen, wird auf das Oberbergamt übertragen.
+- **(2)** Die Ermächtigung der Staatsregierung nach § 107 Abs. 1 Satz 1 Halbsatz 1 und Absatz 4 [BBergG](../../laws/germany/bbergg.md), durch Rechtsverordnung Baubeschränkungsgebiete festzusetzen, aufzuheben oder zu beschränken, wird auf das Oberbergamt übertragen.
 
 ### § 3  In-Kraft-Treten
 

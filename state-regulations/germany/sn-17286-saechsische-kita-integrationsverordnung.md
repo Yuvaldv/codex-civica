@@ -24,7 +24,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1  Geltungsbereich, Begriffsbestimmungen
 
-- **(1)** <sup>1</sup>Diese Verordnung regelt die Bedingungen für die Aufnahme und Integration von Kindern mit Behinderung und von Kindern, die von Behinderung bedroht sind, mit Anspruch auf Eingliederungshilfe nach den §§ 99, 112 und 113 des [Neunten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect) oder nach § 35a des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect) (Kinder mit Behinderung) in Kindertageseinrichtungen nach dem [Gesetz über Kindertagesbetreuung](../../state-laws/germany/sn-1079-gesetz-ueber-kindertagesbetreuung.md). <sup>2</sup>Die Leistungen anderer Rehabilitationsträger bleiben davon unberührt.
+- **(1)** <sup>1</sup>Diese Verordnung regelt die Bedingungen für die Aufnahme und Integration von Kindern mit Behinderung und von Kindern, die von Behinderung bedroht sind, mit Anspruch auf Eingliederungshilfe nach den §§ 99, 112 und 113 des [Neunten Buches Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md) oder nach § 35a des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md) (Kinder mit Behinderung) in Kindertageseinrichtungen nach dem [Gesetz über Kindertagesbetreuung](../../state-laws/germany/sn-1079-gesetz-ueber-kindertagesbetreuung.md). <sup>2</sup>Die Leistungen anderer Rehabilitationsträger bleiben davon unberührt.
 - **(2)** <sup>1</sup>Integration ist die Förderung, Bildung, Erziehung und Betreuung von Kindern mit Behinderung gemeinsam mit Kindern ohne Behinderung, soweit es sich dabei um eine nach Art, Gestaltung und Zeitdauer planvolle Hilfe entsprechend der jeweiligen Behinderung handelt. <sup>2</sup>Diese alltagsorientierte Hilfe soll sich über mehrere Stunden des Tages erstrecken und in regelmäßiger Folge gewährt werden.<sup>1</sup>
 
 ### § 2  Aufnahme
@@ -36,7 +36,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 3  Förderplan und Entwicklungsbericht
 
-- **(1)** <sup>1</sup>Nach Aufnahme eines Kindes mit Behinderung in die Kindertageseinrichtung hat diese unter Einbeziehung einer pädagogischen Fachkraft nach § 4 Absatz 3 Satz 1 zu dem Gesamtplan nach § 121 des [Neunten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect) oder dem Hilfeplan nach § 36 Absatz 2 des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect) einen individuellen Förderplan zu erstellen und dem zuständigen Rehabilitationsträger zuzusenden. <sup>2</sup>Dieser kann angemessene Änderungen verlangen.
+- **(1)** <sup>1</sup>Nach Aufnahme eines Kindes mit Behinderung in die Kindertageseinrichtung hat diese unter Einbeziehung einer pädagogischen Fachkraft nach § 4 Absatz 3 Satz 1 zu dem Gesamtplan nach § 121 des [Neunten Buches Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md) oder dem Hilfeplan nach § 36 Absatz 2 des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md) einen individuellen Förderplan zu erstellen und dem zuständigen Rehabilitationsträger zuzusenden. <sup>2</sup>Dieser kann angemessene Änderungen verlangen.
 - **(2)** Die Kindertageseinrichtung hat dem zuständigen Rehabilitationsträger mindestens einmal jährlich für jedes Kind mit Behinderung einen Entwicklungsbericht vorzulegen.
 - **(3)** Der individuelle Förderplan ist auf der Grundlage des Entwicklungsberichts durch die Kindertageseinrichtung fortzuschreiben.<sup>2</sup>
 

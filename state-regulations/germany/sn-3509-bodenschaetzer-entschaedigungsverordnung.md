@@ -24,7 +24,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1
 
-- Die nicht im Dienst von Behörden oder Körperschaften des öffentlichen Rechts stehenden ehrenamtlichen Mitglieder der nach § 18 des [Bodenschätzungsgesetzes](https://www.revosax.sachsen.de/federal_laws/105/redirect) vom 20. Dezember 2007 (BGBl. I S. 3150, 3176), das durch Artikel 232 der Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist, gebildeten Schätzungsausschüsse erhalten für ihre Tätigkeit:
+- Die nicht im Dienst von Behörden oder Körperschaften des öffentlichen Rechts stehenden ehrenamtlichen Mitglieder der nach § 18 des [Bodenschätzungsgesetzes](../../laws/germany/bodsch_tzg_2008.md) vom 20. Dezember 2007 (BGBl. I S. 3150, 3176), das durch Artikel 232 der Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist, gebildeten Schätzungsausschüsse erhalten für ihre Tätigkeit:
   - **1.** Entschädigung für Zeitversäumnis (§ 2) und
   - **2.** Reisekostenvergütung nach dem [Sächsischen Reisekostengesetz](../../state-laws/germany/sn-10536-saechsisches-reisekostengesetz.md) in der jeweils geltenden Fassung.<sup>1</sup>
 
@@ -37,5 +37,5 @@ generated_by: "pipeline/germany/saxony.py"
 - Die Verordnung tritt am 1. März 1994 in Kraft.
 - Dresden, den 19. Dezember 1995
 - Der Staatsminister der Finanzen <br/> Prof. Dr. Georg Milbradt
-  - **1** § 1 geändert durch [Verordnung vom 4. April 2016](https://www.revosax.sachsen.de/vorschrift/16886) (SächsGVBl. S. 116)
-  - **2** § 2 geändert durch [Verordnung vom 21. Februar 2002](../../state-treaties/germany/sn-5416-aend-abk-zlg.md) (SächsGVBl. S. 116), durch [Verordnung vom 4. April 2016](https://www.revosax.sachsen.de/vorschrift/16886) (SächsGVBl. S. 116) und durch [Verordnung vom 30. April 2024](https://www.revosax.sachsen.de/vorschrift/20828) (SächsGVBl. S. 471)
+  - **1** § 1 geändert durch [Verordnung vom 4. April 2016](./sn-16886-aend-bodschaetzentvo.md) (SächsGVBl. S. 116)
+  - **2** § 2 geändert durch [Verordnung vom 21. Februar 2002](../../state-treaties/germany/sn-5416-aend-abk-zlg.md) (SächsGVBl. S. 116), durch [Verordnung vom 4. April 2016](./sn-16886-aend-bodschaetzentvo.md) (SächsGVBl. S. 116) und durch [Verordnung vom 30. April 2024](./sn-20828-aend-bodschaetzentvo.md) (SächsGVBl. S. 471)

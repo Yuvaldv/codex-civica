@@ -42,7 +42,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## IV. Vergütung von Hilfstätigkeiten
 
-- Für die Aufsicht während einer Aufsichtsarbeit wird eine Vergütung je Stunde Bearbeitungszeit gewährt in Höhe des jeweils gültigen Mindestlohns gemäß § 1 Absatz 2 des [Mindestlohngesetzes](https://www.revosax.sachsen.de/federal_laws/989/redirect) vom 11. August 2014 (BGBl. I S. 1348), das zuletzt durch Artikel 2 Absatz 1 des Gesetzes vom 10. Juli 2020 (BGBl. I S. 1657) geändert worden ist, in der jeweils geltenden Fassung.
+- Für die Aufsicht während einer Aufsichtsarbeit wird eine Vergütung je Stunde Bearbeitungszeit gewährt in Höhe des jeweils gültigen Mindestlohns gemäß § 1 Absatz 2 des [Mindestlohngesetzes](../../laws/germany/milog.md) vom 11. August 2014 (BGBl. I S. 1348), das zuletzt durch Artikel 2 Absatz 1 des Gesetzes vom 10. Juli 2020 (BGBl. I S. 1657) geändert worden ist, in der jeweils geltenden Fassung.
 
 ## V. Reisekosten- und Auslagenerstattung
 

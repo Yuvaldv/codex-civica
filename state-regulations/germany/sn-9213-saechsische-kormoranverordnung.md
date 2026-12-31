@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Rechtsbereinigt mit Stand vom 31. Dezember 2010
 
-- Aufgrund von § 43 Abs. 8 Satz 1 Nr. 1 und 2 sowie den Sätzen 4 und 5 des Gesetzes über Naturschutz und Landschaftspflege ([Bundesnaturschutzgesetz](https://www.revosax.sachsen.de/federal_laws/860/redirect) – [BNatSchG](https://www.revosax.sachsen.de/federal_laws/860/redirect)) vom 25. März 2002 (BGBl. I S. 1193), das zuletzt durch Artikel 8 des Gesetzes vom 9. Dezember 2006 (BGBl. I S. 2833, 2851) geändert worden ist, in der jeweils geltenden Fassung, wird verordnet:
+- Aufgrund von § 43 Abs. 8 Satz 1 Nr. 1 und 2 sowie den Sätzen 4 und 5 des Gesetzes über Naturschutz und Landschaftspflege ([Bundesnaturschutzgesetz](../../laws/germany/bnatschg_2009.md) – [BNatSchG](../../laws/germany/bnatschg_2009.md)) vom 25. März 2002 (BGBl. I S. 1193), das zuletzt durch Artikel 8 des Gesetzes vom 9. Dezember 2006 (BGBl. I S. 2833, 2851) geändert worden ist, in der jeweils geltenden Fassung, wird verordnet:
 
 ### § 1  Abschuss von Kormoranen
 
@@ -34,7 +34,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **3.** in der Zeit von einer Stunde vor Sonnenaufgang bis einer Stunde nach Sonnenuntergang und
   - **4.** in einem Gebiet von 200 Metern um die von den Personen nach Nummer 1 fischereiwirtschaftlich genutzten Gewässer und um Fließgewässer, nicht jedoch
     - **a)** an Brut- und Schlafplätzen,
-    - **b)** in Nationalparken nach § 24 des Gesetzes über Naturschutz und Landschaftspflege ([Bundesnaturschutzgesetz](https://www.revosax.sachsen.de/federal_laws/860/redirect) – [BNatSchG](https://www.revosax.sachsen.de/federal_laws/860/redirect)) vom 29. Juli 2009 (BGBl. I S. 2542), in der jeweils geltenden Fassung, in Verbindung mit § 17 des Sächsischen Gesetzes über Naturschutz und Landschaftspflege (Sächsisches Naturschutzgesetz – [SächsNatSchG](https://www.revosax.sachsen.de/Text.link?stid=120)) in der Fassung der Bekanntmachung vom 3. Juli 2007 (SächsGVBl. S. 321), das zuletzt durch Artikel 2 des Gesetzes vom 23. September 2010 (SächsGVBl. S. 270) geändert worden ist, in der jeweils geltenden Fassung.
+    - **b)** in Nationalparken nach § 24 des Gesetzes über Naturschutz und Landschaftspflege ([Bundesnaturschutzgesetz](../../laws/germany/bnatschg_2009.md) – [BNatSchG](../../laws/germany/bnatschg_2009.md)) vom 29. Juli 2009 (BGBl. I S. 2542), in der jeweils geltenden Fassung, in Verbindung mit § 17 des Sächsischen Gesetzes über Naturschutz und Landschaftspflege (Sächsisches Naturschutzgesetz – [SächsNatSchG](https://www.revosax.sachsen.de/Text.link?stid=120)) in der Fassung der Bekanntmachung vom 3. Juli 2007 (SächsGVBl. S. 321), das zuletzt durch Artikel 2 des Gesetzes vom 23. September 2010 (SächsGVBl. S. 270) geändert worden ist, in der jeweils geltenden Fassung.
 - **(2)** Die nach Absatz 1 geschossenen Tiere dürfen in Besitz genommen werden, um sie ordnungsgemäß zu entsorgen.<sup>1</sup>
 
 ### § 2  Erlaubnisvorbehalt
@@ -65,7 +65,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 7  Übertragung der Verordnungsermächtigung
 
-- Die Ermächtigung zum Erlass einer Rechtsverordnung nach § 45 Abs. 7 Satz 4 [BNatSchG](https://www.revosax.sachsen.de/federal_laws/860/redirect) wird auf das Staatsministerium für Umwelt und Landwirtschaft übertragen.<sup>7</sup>
+- Die Ermächtigung zum Erlass einer Rechtsverordnung nach § 45 Abs. 7 Satz 4 [BNatSchG](../../laws/germany/bnatschg_2009.md) wird auf das Staatsministerium für Umwelt und Landwirtschaft übertragen.<sup>7</sup>
 
 ### § 8  Inkrafttreten
 

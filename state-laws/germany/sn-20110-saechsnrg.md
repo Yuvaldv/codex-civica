@@ -16,7 +16,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## Sächsisches Nachbarrechtsgesetz (SächsNRG)
 
-- erlassen als Artikel 1 des [Gesetzes zur Änderung des sächsischen Nachbar- sowie Richter- und Staatsanwaltsrechts](https://www.revosax.sachsen.de/vorschrift/20109)
+- erlassen als Artikel 1 des [Gesetzes zur Änderung des sächsischen Nachbar- sowie Richter- und Staatsanwaltsrechts](./sn-20109-g-aend-saechsnrg-und-saechsrig.md)
 
 - 4\. Juli 2023
 
@@ -76,7 +76,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(1)** <sup>1</sup>Nachbarin oder Nachbar im Sinne dieses Gesetzes ist die Eigentümerin oder der Eigentümer eines Grundstücks, das zu dem Grundstück der verpflichteten Eigentümerin oder des verpflichteten Eigentümers in einem engen örtlichen Zusammenhang steht. <sup>2</sup>Eigentümerin oder Eigentümer im Sinne der folgenden Vorschriften ist die verpflichtete Eigentümerin oder der verpflichtete Eigentümer eines Grundstücks.
 - **(2)** An die Stelle der Eigentümerin, des Eigentümers, der Nachbarin oder des Nachbarn treten
   - **1.** die oder der Erbbauberechtigte im Fall der Belastung des Grundstücks mit einem Erbbaurecht und
-  - **2.** die Nutzerin oder der Nutzer aufgrund eines in die Sachenrechtsbereinigung nach dem [Sachenrechtsänderungsgesetz](https://www.revosax.sachsen.de/federal_laws/932/redirect) vom 21. September 1994 (BGBl. I S. 2457) einbezogenen Rechtsverhältnisses.
+  - **2.** die Nutzerin oder der Nutzer aufgrund eines in die Sachenrechtsbereinigung nach dem [Sachenrechtsänderungsgesetz](http://www.bgbl.de/xaver/bgbl/start.xav?startbk=Bundesanzeiger_BGBl&start=//*%255B@attr_id='bgbl194s2457.pdf'%255D#__bgbl__%2F%2F*%5B%40attr_id%3D%27bgbl194s2457.pdf%27%5D__1444222469863) vom 21. September 1994 (BGBl. I S. 2457) einbezogenen Rechtsverhältnisses.
 
 ### § 2 Nachbarliche Rücksicht
 
@@ -100,7 +100,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 6 Allgemeine Kostentragungspflicht
 
 - **(1)** Wer eine Einfriedung errichtet, trägt die Herstellungs- und Unterhaltungskosten.
-- **(2)** <sup>1</sup>Die Kosten für die Unterhaltung einer ortsüblichen Einfriedung auf der Grenze tragen die Eigentümerin oder der Eigentümer und die Nachbarin oder der Nachbar zu gleichen Teilen. <sup>2</sup>Die Kosten der Unterhaltung vorhandener Einfriedungen zu dem Gemeingebrauch dienenden Flächen, zu im Sinne von § 201 des [Baugesetzbuches](https://www.revosax.sachsen.de/federal_laws/77/redirect) in der Fassung der Bekanntmachung vom 3. November 2017 (BGBl. I S. 3634), das zuletzt durch Artikel 2 des Gesetzes vom 4. Januar 2023 (BGBl. I Nr. 6) geändert worden ist, landwirtschaftlich genutzten Grundstücken und zu Waldflächen trägt jede Nachbarin und jeder Nachbar selbst.
+- **(2)** <sup>1</sup>Die Kosten für die Unterhaltung einer ortsüblichen Einfriedung auf der Grenze tragen die Eigentümerin oder der Eigentümer und die Nachbarin oder der Nachbar zu gleichen Teilen. <sup>2</sup>Die Kosten der Unterhaltung vorhandener Einfriedungen zu dem Gemeingebrauch dienenden Flächen, zu im Sinne von § 201 des [Baugesetzbuches](../../laws/germany/bbaug.md) in der Fassung der Bekanntmachung vom 3. November 2017 (BGBl. I S. 3634), das zuletzt durch Artikel 2 des Gesetzes vom 4. Januar 2023 (BGBl. I Nr. 6) geändert worden ist, landwirtschaftlich genutzten Grundstücken und zu Waldflächen trägt jede Nachbarin und jeder Nachbar selbst.
 
 ### § 7 Besondere Kostentragungspflicht
 
@@ -228,7 +228,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(2)** Die Anzeige muss schriftlich erfolgen und detaillierte Angaben zu Art und Umfang der geplanten Rechtsausübung enthalten.
 - **(3)** <sup>1</sup>Etwaige Einwendungen gegen die beabsichtigte Rechtsausübung sollen unverzüglich erhoben werden. <sup>2</sup>Sie sind schriftlich geltend zu machen.
 - **(4)** Ist der Aufenthalt der Eigentümerin oder des Eigentümers und einer vertretenden Person nicht bekannt oder sind diese nur mit unverhältnismäßig hohem Aufwand alsbald erreichbar, so genügt die Anzeige an die unmittelbare Besitzerin oder den unmittelbaren Besitzer oder in den Fällen des § 1 Absatz 2 an diejenige Person, die im Grundbuch als Eigentümerin oder Eigentümer eingetragen ist.
-- **(5)** § 904 des [Bürgerlichen Gesetzbuches](https://www.revosax.sachsen.de/federal_laws/94/redirect) bleibt unberührt.
+- **(5)** § 904 des [Bürgerlichen Gesetzbuches](../../laws/germany/bgb.md) bleibt unberührt.
 
 ### § 27 Schadensersatz
 
@@ -238,13 +238,13 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 28 Entschädigung
 
 - **(1)** <sup>1</sup>Für die Duldung der Rechtsausübung nach § 5 Absatz 1 Satz 2, § 17 Absatz 1, nach den §§ 19, 22 sowie 24 Absatz 1 und 2 sowie § 25 Absatz 2 hat die Nachbarin oder der Nachbar die Eigentümerin oder den Eigentümer nach Billigkeit zu entschädigen. <sup>2</sup>Dabei sind die der Nachbarin oder dem Nachbarn durch die Ausübung des Rechts zugutekommenden Einsparungen und der Umfang der Belästigung der Eigentümerin oder des Eigentümers angemessen zu berücksichtigen. <sup>3</sup>Bei dauernder Duldungspflicht ist eine Rente jährlich im Voraus zu entrichten.
-- **(2)** Für die Duldung der Rechtsausübung nach § 25 Absatz 1 gelten, sofern nichts Anderes vereinbart ist, § 912 Absatz 2 sowie die §§ 913 und 914 des [Bürgerlichen Gesetzbuches](https://www.revosax.sachsen.de/federal_laws/94/redirect) entsprechend.
+- **(2)** Für die Duldung der Rechtsausübung nach § 25 Absatz 1 gelten, sofern nichts Anderes vereinbart ist, § 912 Absatz 2 sowie die §§ 913 und 914 des [Bürgerlichen Gesetzbuches](../../laws/germany/bgb.md) entsprechend.
 
 ### § 29 Verjährung
 
 - **(1)** Ansprüche auf Schadensersatz und andere Ansprüche nach diesem Gesetz, die auf Zahlung von Geld gerichtet sind, sowie Ansprüche aus § 13 Absatz 1 verjähren in drei Jahren.
 - **(2)** <sup>1</sup>Dies gilt auch für Ansprüche auf Beseitigung einer Einfriedung, die einen geringeren als den in § 5 Absatz 1 vorgeschriebenen Grenzabstand hat. <sup>2</sup>Wird die Einfriedung durch eine andere ersetzt, beginnt die Verjährung des Beseitigungsanspruchs erneut.
-- **(3)** Die Vorschriften des [Bürgerlichen Gesetzbuches](https://www.revosax.sachsen.de/federal_laws/94/redirect) hinsichtlich Beginn, Hemmung, Ablaufhemmung und Neubeginn der Verjährung gelten entsprechend.
+- **(3)** Die Vorschriften des [Bürgerlichen Gesetzbuches](../../laws/germany/bgb.md) hinsichtlich Beginn, Hemmung, Ablaufhemmung und Neubeginn der Verjährung gelten entsprechend.
 
 ## Abschnitt 8 Schlussbestimmungen
 
@@ -254,4 +254,4 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 31 Überleitungsvorschrift
 
-- Artikel 229 § 6 des [Einführungsgesetzes zum Bürgerlichen Gesetzbuche](https://www.revosax.sachsen.de/federal_laws/684/redirect) in der Fassung der Bekanntmachung vom 21. September 1994 (BGBl. I S. 2494, 1997 I S. 1061), das zuletzt durch Artikel 3 des Gesetzes vom 31. Dezember 2022 (BGBl. I S. 1966) geändert worden ist, ist in der jeweils geltenden Fassung mit der Maßgabe entsprechend anzuwenden, dass an die Stelle des 1. Januar 2002 der 1. Januar 2009 und an die Stelle des 31. Dezember 2001 der 31. Dezember 2008 tritt.
+- Artikel 229 § 6 des [Einführungsgesetzes zum Bürgerlichen Gesetzbuche](../../laws/germany/bgbeg.md) in der Fassung der Bekanntmachung vom 21. September 1994 (BGBl. I S. 2494, 1997 I S. 1061), das zuletzt durch Artikel 3 des Gesetzes vom 31. Dezember 2022 (BGBl. I S. 1966) geändert worden ist, ist in der jeweils geltenden Fassung mit der Maßgabe entsprechend anzuwenden, dass an die Stelle des 1. Januar 2002 der 1. Januar 2009 und an die Stelle des 31. Dezember 2001 der 31. Dezember 2008 tritt.

@@ -429,7 +429,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### 34\. Unfälle
 
-- Dienstunfälle und Unfälle, bei denen es sich auch um einen Dienstunfall im Sinne des [Sächsischen Beamtenversorgungsgesetzes](../../state-laws/germany/sn-13873-saechsbeamtvg.md) vom 18. Dezember 2013 (SächsGVBl. S. 970, 1045), das zuletzt durch Artikel 4 des Gesetzes vom 4. Juli 2017 (SächsGVBl. S. 348) geändert worden ist, handeln könnte, sind anzuzeigen, auch wenn der Verletzte dem Dienst nicht fernbleiben muss. Dasselbe gilt bei Arbeitsunfällen im Sinne des [Siebten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/354/redirect) – Gesetzliche Unfallversicherung – (Artikel 1 des Gesetzes vom 7. August 1996, BGBl. I S. 1254), das zuletzt durch Artikel 4 des Gesetzes vom 17. Juli 2017 (BGBl. I S. 2575) geändert worden ist. Hergang, Ort und Umstände sind näher darzulegen. Soweit dies möglich ist, sind Zeugen zu benennen.
+- Dienstunfälle und Unfälle, bei denen es sich auch um einen Dienstunfall im Sinne des [Sächsischen Beamtenversorgungsgesetzes](../../state-laws/germany/sn-13873-saechsbeamtvg.md) vom 18. Dezember 2013 (SächsGVBl. S. 970, 1045), das zuletzt durch Artikel 4 des Gesetzes vom 4. Juli 2017 (SächsGVBl. S. 348) geändert worden ist, handeln könnte, sind anzuzeigen, auch wenn der Verletzte dem Dienst nicht fernbleiben muss. Dasselbe gilt bei Arbeitsunfällen im Sinne des [Siebten Buches Sozialgesetzbuch](../../laws/germany/sgb_7.md) – Gesetzliche Unfallversicherung – (Artikel 1 des Gesetzes vom 7. August 1996, BGBl. I S. 1254), das zuletzt durch Artikel 4 des Gesetzes vom 17. Juli 2017 (BGBl. I S. 2575) geändert worden ist. Hergang, Ort und Umstände sind näher darzulegen. Soweit dies möglich ist, sind Zeugen zu benennen.
 
 ### 35\. Veranstaltungen
 

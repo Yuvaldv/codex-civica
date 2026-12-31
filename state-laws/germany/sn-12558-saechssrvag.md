@@ -47,7 +47,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 3  Kostendeckung
 
-- Die Kosten, die den Landkreisen und Kreisfreien Städten aus der Erledigung der Aufgaben nach § 1 erwachsen, werden im Rahmen des kommunalen Finanzausgleichs nach § 16 des Gesetzes über den Finanzausgleich mit den Gemeinden und Landkreisen im Freistaat Sachsen (Sächsisches [Finanzausgleichsgesetz](https://www.revosax.sachsen.de/federal_laws/162/redirect) – [SächsFAG](https://www.revosax.sachsen.de/Text.link?stid=5898&jabs=p16)) in der Fassung der Bekanntmachung vom 12. Januar 2009 (SächsGVBl. S. 24), das durch Artikel 2 des Gesetzes vom 25. Januar 2012 (SächsGVBl. S. 60) geändert worden ist, in der jeweils geltenden Fassung, gedeckt.
+- Die Kosten, die den Landkreisen und Kreisfreien Städten aus der Erledigung der Aufgaben nach § 1 erwachsen, werden im Rahmen des kommunalen Finanzausgleichs nach § 16 des Gesetzes über den Finanzausgleich mit den Gemeinden und Landkreisen im Freistaat Sachsen (Sächsisches [Finanzausgleichsgesetz](../../laws/germany/finausglg_2005.md) – [SächsFAG](https://www.revosax.sachsen.de/Text.link?stid=5898&jabs=p16)) in der Fassung der Bekanntmachung vom 12. Januar 2009 (SächsGVBl. S. 24), das durch Artikel 2 des Gesetzes vom 25. Januar 2012 (SächsGVBl. S. 60) geändert worden ist, in der jeweils geltenden Fassung, gedeckt.
 
 ### § 4  Inkrafttreten und Außerkrafttreten
 

@@ -75,7 +75,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### III. Zuwendungsempfänger
 
-- Zuwendungsempfänger sind Vereine und Gesellschaften mit beschränkter Haftung, die gemeinnützige Zwecke im Sinne der §§ 51 ff. der [Abgabenordnung](https://www.revosax.sachsen.de/federal_laws/53/redirect) in der Fassung der Bekanntmachung vom 1. Oktober 2002 (BGBl. I S. 3866; 2003 I S. 61), die zuletzt durch Artikel 24 des Gesetzes vom 22. Dezember 2023 (BGBl. 2023 I Nr. 411) geändert worden ist, verfolgen, sowie Genossenschaften, Stiftungen, kommunale Gebietskörperschaften und Kirchgemeinden, die als Projektträger mit Sitz im Freistaat Sachsen Alltagsbegleitung vermitteln.
+- Zuwendungsempfänger sind Vereine und Gesellschaften mit beschränkter Haftung, die gemeinnützige Zwecke im Sinne der §§ 51 ff. der [Abgabenordnung](../../laws/germany/ao_1977.md) in der Fassung der Bekanntmachung vom 1. Oktober 2002 (BGBl. I S. 3866; 2003 I S. 61), die zuletzt durch Artikel 24 des Gesetzes vom 22. Dezember 2023 (BGBl. 2023 I Nr. 411) geändert worden ist, verfolgen, sowie Genossenschaften, Stiftungen, kommunale Gebietskörperschaften und Kirchgemeinden, die als Projektträger mit Sitz im Freistaat Sachsen Alltagsbegleitung vermitteln.
 
 #### IV. Zuwendungsvoraussetzungen
 
@@ -93,7 +93,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **6.** Die Projektträger müssen ihr Einverständnis zur Veröffentlichung ihrer Adresse, Telefonnummer, E-Mail-Adresse und fakultativ auch der Adresse ihrer Homepage durch das Staatsministerium für Soziales und Gesellschaftlichen Zusammenhalt sowie die Landkreise und Kreisfreien Städte erklären.
 
-- **7.** Voraussetzung für die Zuwendung an Vereine und Gesellschaften mit beschränkter Haftung, die gemeinnützige Zwecke im Sinne der §§ 51 ff. der [Abgabenordnung](https://www.revosax.sachsen.de/federal_laws/53/redirect) verfolgen, ist der Nachweis der Gemeinnützigkeit durch den Zuwendungsempfänger in Form eines aktuellen Freistellungsbescheides des Finanzamtes zur Körperschaftssteuer.
+- **7.** Voraussetzung für die Zuwendung an Vereine und Gesellschaften mit beschränkter Haftung, die gemeinnützige Zwecke im Sinne der §§ 51 ff. der [Abgabenordnung](../../laws/germany/ao_1977.md) verfolgen, ist der Nachweis der Gemeinnützigkeit durch den Zuwendungsempfänger in Form eines aktuellen Freistellungsbescheides des Finanzamtes zur Körperschaftssteuer.
 
 - **8.** Der Nachweis der in den Nummern 1 bis 6 genannten Zuwendungsvoraussetzungen erfolgt durch Eigenerklärung im Antragsformular.
 
@@ -199,7 +199,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **3.** Mit der Antragstellung hat der Zuwendungsempfänger darzulegen wie eine wissenschaftliche Begleitung und Auswertung, die allgemeinen anerkannten wissenschaftlichen Standards entspricht, erfolgen wird.
 
-- **4.** Von der Förderung ausgeschlossen sind Modellvorhaben, die nach §§ 45a ff. des [Elften Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/357/redirect) – Soziale Pflegeversicherung – (Artikel 1 des Gesetzes vom 26. Mai 1994, BGBl. I S. 1014, 1015), das zuletzt durch Artikel 9 des Gesetzes vom 22. Dezember 2023 (BGBl. 2023 I Nr. 408) geändert worden ist, förderfähig sind.
+- **4.** Von der Förderung ausgeschlossen sind Modellvorhaben, die nach §§ 45a ff. des [Elften Buches Sozialgesetzbuch](../../laws/germany/sgb_11.md) – Soziale Pflegeversicherung – (Artikel 1 des Gesetzes vom 26. Mai 1994, BGBl. I S. 1014, 1015), das zuletzt durch Artikel 9 des Gesetzes vom 22. Dezember 2023 (BGBl. 2023 I Nr. 408) geändert worden ist, förderfähig sind.
 
 #### V. Art und Umfang, Höhe der Zuwendung
 

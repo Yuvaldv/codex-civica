@@ -249,7 +249,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### V. Kopien an Schulen
 
-- **1.** Analoge und digitale Kopien in Schulen dürfen nur im Rahmen des gesetzlich erlaubten und vertraglich vereinbarten Umfangs hergestellt und genutzt werden. Rechtsgrundlagen sind das [Urheberrechtsgesetz](https://www.revosax.sachsen.de/federal_laws/408/redirect) sowie die mit den Rechteinhabern vereinbarten Gesamtverträge, einschließlich des Vertrags zum Betrieb eines „Presseportals für Schulen“ und zur Nutzung von Pressebeiträgen an Schulen, in der jeweils geltenden Fassung. Verstöße gegen die rechtlichen Vorgaben können Unterlassungsansprüche und Schadensersatzansprüche gegen Lehrkräfte und Schulleitungen hervorrufen.
+- **1.** Analoge und digitale Kopien in Schulen dürfen nur im Rahmen des gesetzlich erlaubten und vertraglich vereinbarten Umfangs hergestellt und genutzt werden. Rechtsgrundlagen sind das [Urheberrechtsgesetz](../../laws/germany/urhg.md) sowie die mit den Rechteinhabern vereinbarten Gesamtverträge, einschließlich des Vertrags zum Betrieb eines „Presseportals für Schulen“ und zur Nutzung von Pressebeiträgen an Schulen, in der jeweils geltenden Fassung. Verstöße gegen die rechtlichen Vorgaben können Unterlassungsansprüche und Schadensersatzansprüche gegen Lehrkräfte und Schulleitungen hervorrufen.
 
 - **2.**
   - **a)** Diese Vorgaben sind durch die Schulleitung bekannt zu machen, indem sie mindestens in einer Gesamtlehrerkonferenz pro Schuljahr auf die Rechtslage hinweist.

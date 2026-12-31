@@ -92,7 +92,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(1)** <sup>1</sup>Zum jeweiligen Vorbereitungsdienst kann zugelassen werden, wer
   - **1.** die Voraussetzungen für die Ernennung zum Beamten und zur Einstellung in den Vorbereitungsdienst erfüllt sowie
   - **2.** angemessene Kenntnisse der lateinischen Sprache (Latinum) und der französischen Sprache nachweist.
-- <sup>2</sup>Die Zulassung zum Vorbereitungsdienst für die zweite Einstiegsebene setzt ein mit einem Mastergrad, einem diesem entsprechenden Diplomgrad, einer ersten Staatsprüfung, einer Ersten Juristischen Prüfung im Sinne des § 5 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect) oder einem Magisterabschluss abgeschlossenes Hochschulstudium der Geschichte, der Rechtswissenschaft oder eines anderen für den Archivdienst geeigneten Hochschulstudiengangs voraus.
+- <sup>2</sup>Die Zulassung zum Vorbereitungsdienst für die zweite Einstiegsebene setzt ein mit einem Mastergrad, einem diesem entsprechenden Diplomgrad, einer ersten Staatsprüfung, einer Ersten Juristischen Prüfung im Sinne des § 5 des [Deutschen Richtergesetzes](../../laws/germany/drig.md) oder einem Magisterabschluss abgeschlossenes Hochschulstudium der Geschichte, der Rechtswissenschaft oder eines anderen für den Archivdienst geeigneten Hochschulstudiengangs voraus.
 - **(2)** <sup>1</sup>Die Kenntnisse der französischen Sprache sind angemessen, wenn eine mindestens dreijährige, im Abschlusszeugnis mindestens mit „ausreichend“ benotete schulische Sprachausbildung oder ein entsprechender Kenntnisstand durch Hochschul- oder entsprechende andere Zeugnisse nachgewiesen wird. <sup>2</sup>Die Einstellungsbehörde kann in Einzelfällen Ausnahmen von Absatz 1 Nummer 2 zulassen, wenn sich fehlende Kenntnisse nur auf eine der geforderten Sprachen beziehen und wenn der Bewerber sich verpflichtet, die Kenntnisse zu erwerben und als Zulassungsvoraussetzung bis zum Beginn des Fachstudiums Archivwissenschaft nachzuweisen.
 
 ### § 3  Bewertung der Leistungen
@@ -433,6 +433,6 @@ generated_by: "pipeline/germany/saxony.py"
 - **(2)** Gleichzeitig treten die [Verordnung des Sächsischen Staatsministeriums des Innern über die Ausbildung und Prüfung für den gehobenen Archivdienst im Freistaat Sachsen](https://www.revosax.sachsen.de/vorschrift/9528) vom 18. Juni 2007 (SächsGVBl. S. 203, 475) und die [Verordnung des Sächsischen Staatsministeriums des Innern über die Ausbildung und Prüfung für den höheren Archivdienst im Freistaat Sachsen](https://www.revosax.sachsen.de/vorschrift/2492) vom 11. Juni 1997 (SächsGVBl. S. 518), die durch Artikel 8 der Verordnung vom 20. August 2009 (SächsGVBl. S. 472, 478) geändert worden ist, außer Kraft.
 - Dresden, den 28. März 2017
 - Der Staatsminister des Innern<br/> Markus Ulbig
-  - **1** § 12 geändert durch [Verordnung vom 9. Dezember 2025](https://www.revosax.sachsen.de/vorschrift/21436) (SächsGVBl. S. 431)
+  - **1** § 12 geändert durch [Verordnung vom 9. Dezember 2025](./sn-21436-aend-saechsapoarchiv.md) (SächsGVBl. S. 431)
   - **2** § 17 geändert durch [Artikel 31 der Verordnung vom 29. Oktober 2026](https://www.revosax.sachsen.de/vorschrift/21706#a31) (SächsGVBl. S. 379)
   - **3** § 27 geändert durch [Artikel 31 der Verordnung vom 29. Oktober 2026](https://www.revosax.sachsen.de/vorschrift/21706#a31) (SächsGVBl. S. 379)

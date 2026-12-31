@@ -52,7 +52,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **d)** Gemeinden und Landkreise sowie deren rechtsfähige Zusammenschlüsse,
   - **e)** gemeinnützige Stiftungen,
   - **f)** gemeinnützige Gesellschaften mit beschränkter Haftung (gGmbH),
-  - **g)** Krankenhäuser im Sinne des [Krankenhausfinanzierungsgesetzes](https://www.revosax.sachsen.de/federal_laws/261/redirect) in der jeweils aktuell gültigen Fassung
+  - **g)** Krankenhäuser im Sinne des [Krankenhausfinanzierungsgesetzes](../../laws/germany/khg.md) in der jeweils aktuell gültigen Fassung
   - **h)** sowie für eine Förderung der grenzübergreifenden und interregionalen Zusammenarbeit darüber hinaus staatlich anerkannte Religionsgemeinschaften und deren gemeinnützige Einrichtungen.
 
 - **2.** Die Zuwendungsempfänger müssen ihren Sitz und Tätigkeitsbereich im Freistaat Sachsen, beziehungsweise bei der Förderung der grenzübergreifenden Zusammenarbeit in dem im Freistaat Sachsen liegenden Teil der jeweiligen Euroregion haben.

@@ -59,7 +59,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **3.** Erklärungen zur Erfüllung der in § 4 genannten Zuweisungsvoraussetzungen.
 - <sup>3</sup>Ein Antrag beinhaltet zugleich immer auch den Antrag auf Auszahlung und den Verwendungsnachweis.
 - **(2)** Die Bewilligungsstelle setzt die Zuweisung fest und zahlt diese innerhalb von einem Monat nach Einreichung eines Auszahlungsantrags gemäß Absatz 1 vollständig auf ein vom Zuweisungsempfänger zu benennendes Konto aus.
-- **(3)** Im Fall nachträglich festgestellter Mängel in den Angaben des Zuweisungsempfängers gemäß Absatz 1 Satz 2 oder eines Verstoßes gegen eine mit dem Zuweisungsbescheid verbundene Auflage gelten die §§ 48, 49 und 49a des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect) in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das zuletzt durch Artikel 2 des Gesetzes vom 15. Juli 2024 (BGBl. 2024 I Nr. 236) geändert worden ist.
+- **(3)** Im Fall nachträglich festgestellter Mängel in den Angaben des Zuweisungsempfängers gemäß Absatz 1 Satz 2 oder eines Verstoßes gegen eine mit dem Zuweisungsbescheid verbundene Auflage gelten die §§ 48, 49 und 49a des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md) in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das zuletzt durch Artikel 2 des Gesetzes vom 15. Juli 2024 (BGBl. 2024 I Nr. 236) geändert worden ist.
 
 ### § 7  Außerkrafttreten
 

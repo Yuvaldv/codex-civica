@@ -48,7 +48,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **§ 10** Schutz von Wappen und Flaggen
 
-- **§ 11** Zuständigkeit nach § 112 [OWiG](https://www.revosax.sachsen.de/federal_laws/301/redirect)
+- **§ 11** Zuständigkeit nach § 112 [OWiG](../../laws/germany/owig_1968.md)
 
 - **§ 12** Sonstige sachliche Zuständigkeit der Verwaltungsbehörden
 
@@ -68,7 +68,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 2  Verbleib der Geldbußen und Verwarnungsgelder
 
-- **(1)** <sup>1</sup>Geldbußen, die durch rechtskräftige Bescheide einer juristischen Person des öffentlichen Rechts festgesetzt worden sind, fließen in deren Kassen. <sup>2</sup>Satz 1 gilt für Verwarnungsgelder, die nach § 56 und § 57 Abs. 2 des [Gesetzes über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect) ([OWiG](https://www.revosax.sachsen.de/federal_laws/301/redirect)) in der Fassung der Bekanntmachung vom 19. Februar 1987 (BGBl. I S. 602), zuletzt geändert durch Gesetz vom 15. Juli 1992 (BGBl. I S. 1302), erhoben werden, und für Nebenfolgen, die zu einer Geldzahlung verpflichten, entsprechend.
+- **(1)** <sup>1</sup>Geldbußen, die durch rechtskräftige Bescheide einer juristischen Person des öffentlichen Rechts festgesetzt worden sind, fließen in deren Kassen. <sup>2</sup>Satz 1 gilt für Verwarnungsgelder, die nach § 56 und § 57 Abs. 2 des [Gesetzes über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md) ([OWiG](../../laws/germany/owig_1968.md)) in der Fassung der Bekanntmachung vom 19. Februar 1987 (BGBl. I S. 602), zuletzt geändert durch Gesetz vom 15. Juli 1992 (BGBl. I S. 1302), erhoben werden, und für Nebenfolgen, die zu einer Geldzahlung verpflichten, entsprechend.
 - **(2)** Verwarnungsgelder, die von Beamten des Polizeivollzugsdienstes festgesetzt werden und deren Einzug den Bußgeldbehörden überlassen wird, fließen in die Kassen dieser Behörden.
 
 ### § 3  Wirkung der Einziehung
@@ -77,15 +77,15 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 4  Notwendige Auslagen
 
-- <sup>1</sup>Notwendige Auslagen nach § 105 Abs. 2 [OWiG](https://www.revosax.sachsen.de/federal_laws/301/redirect) trägt die juristische Person des öffentlichen Rechts, deren Behörde, Organ oder Stelle das Bußgeldverfahren durchgeführt hat. <sup>2</sup>Die Auslagen sind den in Satz 1 genannten juristischen Personen unmittelbar aufzuerlegen.
+- <sup>1</sup>Notwendige Auslagen nach § 105 Abs. 2 [OWiG](../../laws/germany/owig_1968.md) trägt die juristische Person des öffentlichen Rechts, deren Behörde, Organ oder Stelle das Bußgeldverfahren durchgeführt hat. <sup>2</sup>Die Auslagen sind den in Satz 1 genannten juristischen Personen unmittelbar aufzuerlegen.
 
 ### § 5  Erstattung von Auslagen
 
-- Die Geldbeträge, die eine der am Bußgeldverfahren beteiligten Stellen nach § 107 Abs. 3 Nr. 10 und 11 [OWiG](https://www.revosax.sachsen.de/federal_laws/301/redirect)  oder nach Nummern 1911 und 1912 des Kostenverzeichnisses der Anlage 1 des [Gerichtskostengesetzes](https://www.revosax.sachsen.de/federal_laws/209/redirect) als Auslagen erhebt, werden zwischen dem Freistaat Sachsen und der juristischen Person des öffentlichen Rechts, deren Behörde, Organ oder Stelle das Bußgeldverfahren durchführt, nicht erstattet.
+- Die Geldbeträge, die eine der am Bußgeldverfahren beteiligten Stellen nach § 107 Abs. 3 Nr. 10 und 11 [OWiG](../../laws/germany/owig_1968.md)  oder nach Nummern 1911 und 1912 des Kostenverzeichnisses der Anlage 1 des [Gerichtskostengesetzes](../../laws/germany/gkg_2004.md) als Auslagen erhebt, werden zwischen dem Freistaat Sachsen und der juristischen Person des öffentlichen Rechts, deren Behörde, Organ oder Stelle das Bußgeldverfahren durchführt, nicht erstattet.
 
 ### § 6  Ersatzpflicht für Verfolgungsmaßnahmen
 
-- Ersatzpflichtig im Sinne von § 110 Abs. 4 [OWiG](https://www.revosax.sachsen.de/federal_laws/301/redirect) ist die juristische Person des öffentlichen Rechts, deren Behörde, Organ oder Stelle das Bußgeldverfahren durchgeführt hat.
+- Ersatzpflichtig im Sinne von § 110 Abs. 4 [OWiG](../../laws/germany/owig_1968.md) ist die juristische Person des öffentlichen Rechts, deren Behörde, Organ oder Stelle das Bußgeldverfahren durchgeführt hat.
 
 ## Zweiter Teil Einzelne Ordnungswidrigkeiten, Zuständigkeiten
 
@@ -106,11 +106,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 11  Zuständigkeit nach § 112 OWiG
 
-- Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 [OWiG](https://www.revosax.sachsen.de/federal_laws/301/redirect)  ist bei Ordnungswidrigkeiten nach § 112 [OWiG](https://www.revosax.sachsen.de/federal_laws/301/redirect), soweit es sich um Verstöße gegen Anordnungen des Landtages oder seines Präsidenten handelt, der Präsident des Landtages.
+- Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 [OWiG](../../laws/germany/owig_1968.md)  ist bei Ordnungswidrigkeiten nach § 112 [OWiG](../../laws/germany/owig_1968.md), soweit es sich um Verstöße gegen Anordnungen des Landtages oder seines Präsidenten handelt, der Präsident des Landtages.
 
 ### § 12  Sonstige sachliche Zuständigkeit der Verwaltungsbehörden
 
-- Verwaltungsbehörden im Sinne von § 36 Abs. 1 Nr. 1 [OWiG](https://www.revosax.sachsen.de/federal_laws/301/redirect) sind in den Fällen der §§ 7 bis 10 die Ortspolizeibehörden.
+- Verwaltungsbehörden im Sinne von § 36 Abs. 1 Nr. 1 [OWiG](../../laws/germany/owig_1968.md) sind in den Fällen der §§ 7 bis 10 die Ortspolizeibehörden.
 
 ### § 13  (aufgehoben) <sup>5</sup>
 
@@ -118,7 +118,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 14  Außerkrafttreten von Rechtsvorschriften
 
-- Die Verordnung vom 22. März 1984 zur Bekämpfung von Ordnungswidrigkeiten (GBl. DDR I Nr. 14 S. 173), zuletzt geändert durch Verordnung vom 27. Juni 1990 (GBl. DDR I Nr. 39 S. 542), die nach Anlage II Kapitel III Sachgebiet C Abschn. I Nr. 3 des [Einigungsvertrages](https://www.revosax.sachsen.de/federal_laws/146/redirect) in Verbindung mit Artikel 1 des Gesetzes vom 23. September 1990 (BGBl. II S. 885) fortgilt, wird aufgehoben.
+- Die Verordnung vom 22. März 1984 zur Bekämpfung von Ordnungswidrigkeiten (GBl. DDR I Nr. 14 S. 173), zuletzt geändert durch Verordnung vom 27. Juni 1990 (GBl. DDR I Nr. 39 S. 542), die nach Anlage II Kapitel III Sachgebiet C Abschn. I Nr. 3 des [Einigungsvertrages](http://www.gesetze-im-internet.de/einigvtr/) in Verbindung mit Artikel 1 des Gesetzes vom 23. September 1990 (BGBl. II S. 885) fortgilt, wird aufgehoben.
 
 ### § 15  Inkrafttreten
 

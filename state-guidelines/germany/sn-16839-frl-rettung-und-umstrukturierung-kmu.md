@@ -34,7 +34,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## II. Gegenstand der Förderung
 
-- Zur Rettung und Umstrukturierung von Unternehmen in Schwierigkeiten mit Sitz oder Betriebsstätte im Freistaat Sachsen können Rettungsdarlehen, Umstrukturierungsdarlehen und vorübergehende Umstrukturierungsdarlehen mit dem Ziel der vorübergehenden Stützung der Liquidität, der Erhaltung von Arbeitsplätzen beziehungsweise der Wiederherstellung der langfristigen Rentabilität sowie Zuschüsse zu den Kosten der Erstellung eines Insolvenzplans, des gemäß § 270b Absatz 1 Satz 1 der [Insolvenzordnung](https://www.revosax.sachsen.de/federal_laws/245/redirect)  <sup>1</sup>  erforderlichen Sanierungskonzeptes sowie der gemäß § 270b Absatz 1 Satz 3 der [Insolvenzordnung](https://www.revosax.sachsen.de/federal_laws/245/redirect) erforderlichen Bescheinigung gewährt werden.
+- Zur Rettung und Umstrukturierung von Unternehmen in Schwierigkeiten mit Sitz oder Betriebsstätte im Freistaat Sachsen können Rettungsdarlehen, Umstrukturierungsdarlehen und vorübergehende Umstrukturierungsdarlehen mit dem Ziel der vorübergehenden Stützung der Liquidität, der Erhaltung von Arbeitsplätzen beziehungsweise der Wiederherstellung der langfristigen Rentabilität sowie Zuschüsse zu den Kosten der Erstellung eines Insolvenzplans, des gemäß § 270b Absatz 1 Satz 1 der [Insolvenzordnung](../../laws/germany/inso.md)  <sup>1</sup>  erforderlichen Sanierungskonzeptes sowie der gemäß § 270b Absatz 1 Satz 3 der [Insolvenzordnung](../../laws/germany/inso.md) erforderlichen Bescheinigung gewährt werden.
 
 ## III. Zuwendungsempfänger
 
@@ -85,8 +85,8 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **5.** Beihilfen an Unternehmen in Schwierigkeiten auf Basis der De-minimis-Verordnung
   - **a)** Rettungs-, Umstrukturierungs- und vorübergehende Umstrukturierungsdarlehen können auch auf Basis der De-minimis-Verordnung gewährt werden. In diesen Fällen gelten die Zuwendungsvoraussetzungen gemäß Ziffer IV Nummer 1 dieser Richtlinie nicht. Die besonderen Zuwendungsvoraussetzungen gemäß Ziffer IV Nummer 2 bis 4, mit Ausnahme von Ziffer IV Nummer 3 Buchstabe b, finden Anwendung.
-  - **b)** Zur Vorbereitung eines Insolvenzplanverfahrens gemäß § 217 ff. der [Insolvenzordnung](https://www.revosax.sachsen.de/federal_laws/245/redirect) kann ein Zuschuss zu den Kosten der Erstellung eines Insolvenzplans gewährt werden.
-  - **c)** Zur Vorbereitung eines Schutzschirmverfahrens gemäß § 270b der [Insolvenzordnung](https://www.revosax.sachsen.de/federal_laws/245/redirect) kann ein Zuschuss zu den Kosten des gemäß § 270b Absatz 1 Satz 1 der [Insolvenzordnung](https://www.revosax.sachsen.de/federal_laws/245/redirect) erforderlichen Sanierungskonzeptes sowie der gemäß § 270b Absatz 1 Satz 3 der [Insolvenzordnung](https://www.revosax.sachsen.de/federal_laws/245/redirect) erforderlichen Bescheinigung gewährt werden.
+  - **b)** Zur Vorbereitung eines Insolvenzplanverfahrens gemäß § 217 ff. der [Insolvenzordnung](../../laws/germany/inso.md) kann ein Zuschuss zu den Kosten der Erstellung eines Insolvenzplans gewährt werden.
+  - **c)** Zur Vorbereitung eines Schutzschirmverfahrens gemäß § 270b der [Insolvenzordnung](../../laws/germany/inso.md) kann ein Zuschuss zu den Kosten des gemäß § 270b Absatz 1 Satz 1 der [Insolvenzordnung](../../laws/germany/inso.md) erforderlichen Sanierungskonzeptes sowie der gemäß § 270b Absatz 1 Satz 3 der [Insolvenzordnung](../../laws/germany/inso.md) erforderlichen Bescheinigung gewährt werden.
 
 ## V. Art und Umfang, Höhe der Zuwendung
 
@@ -149,7 +149,7 @@ generated_by: "pipeline/germany/saxony.py"
 - Vorgeschlagene Eigenbeitrags- und Lastenverteilungsmaßnahmen.
 
 - Vorgeschlagene Maßnahmen zur Begrenzung von Wettbewerbsbeschränkungen.
-  - **1** [Insolvenzordnung](https://www.revosax.sachsen.de/federal_laws/245/redirect) vom 5. Oktober 1994 (BGBl. I S. 2866), die zuletzt durch Artikel 16 des Gesetzes vom 20. November 2015 (BGBl. I S. 2010) geändert worden ist, in der jeweils geltenden Fassung.
+  - **1** [Insolvenzordnung](../../laws/germany/inso.md) vom 5. Oktober 1994 (BGBl. I S. 2866), die zuletzt durch Artikel 16 des Gesetzes vom 20. November 2015 (BGBl. I S. 2010) geändert worden ist, in der jeweils geltenden Fassung.
   - **2** Bei Inkrafttreten dieser Richtlinie galt die Empfehlung der Europäischen Kommission vom 6. Mai 2003 betreffend die Definition der Kleinstunternehmen sowie der kleinen und mittleren Unternehmen (2003/361/EG).
   - **3** Mitteilung der Kommission über die Änderung der Methode zur Festsetzung der Referenz- und Abzinsungssätze (ABl. C 14 vom 19.1.2008, S. 6). Zur Vermeidung von Missverständnissen: Die in der Mitteilung enthaltene Anmerkung über die Vergütung von Rettungsbeihilfen zur Tabelle mit den Darlehensmargen gilt nicht für Darlehen nach dieser Richtlinie.
   - **4** § 6 BRR

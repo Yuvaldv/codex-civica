@@ -33,7 +33,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### Artikel 2  Aufgaben
 
 - **(1)** Die ZLG nimmt Aufgaben der Länder im Medizinprodukte- und Arzneimittelbereich nach Maßgabe der Absätze 2 bis 6 wahr.
-- **(2)** <sup>1</sup>Die ZLG vollzieht im Bereich der Medizinprodukte die Aufgaben der Länder im Dritten Abschnitt des Gesetzes über Medizinprodukte ( [MPG](https://www.revosax.sachsen.de/federal_laws/292/redirect)) vom 02. August 1994 in der Neufassung vom 07. August 2002 (BGBl. I S. 3147) und die Aufgaben der Befugnis erteilenden Behörde im Gesetz über die Akkreditierungsstelle (AkkStelleG) vom 31. Juli 2009 (BGBl. I S. 2625) in den jeweils geltenden Fassungen. <sup>2</sup>Der ZLG obliegen insbesondere folgende Aufgaben:
+- **(2)** <sup>1</sup>Die ZLG vollzieht im Bereich der Medizinprodukte die Aufgaben der Länder im Dritten Abschnitt des Gesetzes über Medizinprodukte ( [MPG](../../laws/germany/mpg.md)) vom 02. August 1994 in der Neufassung vom 07. August 2002 (BGBl. I S. 3147) und die Aufgaben der Befugnis erteilenden Behörde im Gesetz über die Akkreditierungsstelle (AkkStelleG) vom 31. Juli 2009 (BGBl. I S. 2625) in den jeweils geltenden Fassungen. <sup>2</sup>Der ZLG obliegen insbesondere folgende Aufgaben:
   - **1.** Benennung und Überwachung der Benannten Stellen,
   - **2.** Bekanntmachung der deutschen Benannten Stellen,
   - **3.** Anerkennung und Überwachung von Prüflaboratorien,
@@ -53,7 +53,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **7.** nationale Kontaktstelle für Amtshilfeersuchen anderer Mitgliedstaaten,
   - **8.** Koordinierung der Erstellung von Risikoprofilen für die Zollbehörden.
 - **(5)** <sup>1</sup>Die ZLG ist zentrale Koordinierungsstelle für den Arzneimittelbereich. <sup>2</sup>Ihr obliegen insbesondere folgende Aufgaben:
-  - **1.** Pflege und Mitwirkung bei der Weiterentwicklung des Qualitätsmanagementsystems der Behörden der Länder sowie aktive Beteiligung daran im Rahmen der Allgemeinen Verwaltungsvorschrift zur Durchführung des [Arzneimittelgesetzes](https://www.revosax.sachsen.de/federal_laws/63/redirect),
+  - **1.** Pflege und Mitwirkung bei der Weiterentwicklung des Qualitätsmanagementsystems der Behörden der Länder sowie aktive Beteiligung daran im Rahmen der Allgemeinen Verwaltungsvorschrift zur Durchführung des [Arzneimittelgesetzes](../../laws/germany/amg_1976.md),
   - **2.** Mitwirkung bei der Vertretung der Länder auf europäischer und internationaler Ebene zu Fragen der Arzneimittelüberwachung und -untersuchung einschließlich des Internethandels sowie der Bekämpfung von Arzneimittelfälschungen,
   - **3.** Sammlung, Aufbereitung und Bereitstellung von aktuellen Informationen zu nationalen, europäischen und internationalen Entwicklungen im Arzneimittelbereich einschließlich der Bereitstellung und Pflege eines Internetauftritts sowie der Sammlung von Entscheidungen zur Zulassungs- oder Registrierungspflicht,
   - **4.** zentraler Informationsaustausch als nationale Kontaktstelle mit europäischen Überwachungseinrichtungen, solchen staatlichen Stellen, mit denen eine gegenseitige Anerkennung von pharmazeutischen Inspektionen vereinbart ist, und Behörden weiterer Drittstaaten,
@@ -128,7 +128,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 1  Allgemeines
 
-- <sup>1</sup>Alle sich aus dem Abkommen über die Zentralstelle der Länder für Gesundheitsschutz bei Medizinprodukten (ZLG) ergebenden Rechtsstreitigkeiten werden der Entscheidung eines Schiedsgerichts unterworfen.<br/><sup>2</sup>Auf das Verfahren finden die Vorschriften des zehnten Buches der [Zivilprozeßordnung](https://www.revosax.sachsen.de/federal_laws/492/redirect) Anwendung.
+- <sup>1</sup>Alle sich aus dem Abkommen über die Zentralstelle der Länder für Gesundheitsschutz bei Medizinprodukten (ZLG) ergebenden Rechtsstreitigkeiten werden der Entscheidung eines Schiedsgerichts unterworfen.<br/><sup>2</sup>Auf das Verfahren finden die Vorschriften des zehnten Buches der [Zivilprozeßordnung](../../laws/germany/zpo.md) Anwendung.
 
 ### Artikel 2  Schiedsgericht
 

@@ -21,7 +21,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Rechtsbereinigt mit Stand vom 30. Mai 2020
 
-- Aufgrund von Artikel 297 Absatz 1 Satz 1 Nummern 2 und 3 sowie Absatz 2 des [Einführungsgesetzes zum Strafgesetzbuch](https://www.revosax.sachsen.de/federal_laws/142/redirect) vom 2. März 1974 (BGBl. I S. 469; 1975 I S. 1916; 1976 I S. 507), das zuletzt durch Artikel 2 des Gesetzes vom 11. Juni 2017 (BGBl. I S. 1612) geändert worden ist, in Verbindung mit § 2 der [Verordnung der Sächsischen Staatsregierung über das Verbot der Prostitution](https://www.revosax.sachsen.de/vorschrift/4333#p2) vom 10. September 1991 (SächsGVBl. S. 351), die zuletzt durch Artikel 7 der Verordnung vom 1. März 2012 (SächsGVBl. S. 157) geändert worden ist, wird verordnet:
+- Aufgrund von Artikel 297 Absatz 1 Satz 1 Nummern 2 und 3 sowie Absatz 2 des [Einführungsgesetzes zum Strafgesetzbuch](../../laws/germany/stgbeg.md) vom 2. März 1974 (BGBl. I S. 469; 1975 I S. 1916; 1976 I S. 507), das zuletzt durch Artikel 2 des Gesetzes vom 11. Juni 2017 (BGBl. I S. 1612) geändert worden ist, in Verbindung mit § 2 der [Verordnung der Sächsischen Staatsregierung über das Verbot der Prostitution](https://www.revosax.sachsen.de/vorschrift/4333#p2) vom 10. September 1991 (SächsGVBl. S. 351), die zuletzt durch Artikel 7 der Verordnung vom 1. März 2012 (SächsGVBl. S. 157) geändert worden ist, wird verordnet:
 
 ### § 1 Begriffsbestimmungen
 
@@ -245,8 +245,8 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 5 Zuwiderhandlungen
 
-- **(1)** <sup>1</sup>Nach § 120 Absatz 2 des [Gesetzes über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect) in der Fassung der Bekanntmachung vom 19. Februar 1987 (BGBl. I S. 602), das zuletzt durch Artikel 5 Absatz 15 des Gesetzes vom 21. Juni 2019 (BGBl. I S. 846) geändert worden ist, kann mit Geldbuße belegt werden, wer einem durch die §§ 1 bis 10 dieser Verordnung erlassenen Verbot, der Prostitution an bestimmten Orten überhaupt oder zu bestimmten Tageszeiten nachzugehen, zuwiderhandelt. <sup>2</sup>Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu 1 000 Euro geahndet werden.
-- **(2)** Die §§ 184f und 184g des [Strafgesetzbuches](https://www.revosax.sachsen.de/federal_laws/372/redirect) in der Fassung der Bekanntmachung vom 13. November 1998 (BGBl. I S. 3322), das zuletzt durch Artikel 2 des Gesetzes vom 19. Juni 2019 (BGBl. I S. 844) geändert worden ist, bleiben unberührt.
+- **(1)** <sup>1</sup>Nach § 120 Absatz 2 des [Gesetzes über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md) in der Fassung der Bekanntmachung vom 19. Februar 1987 (BGBl. I S. 602), das zuletzt durch Artikel 5 Absatz 15 des Gesetzes vom 21. Juni 2019 (BGBl. I S. 846) geändert worden ist, kann mit Geldbuße belegt werden, wer einem durch die §§ 1 bis 10 dieser Verordnung erlassenen Verbot, der Prostitution an bestimmten Orten überhaupt oder zu bestimmten Tageszeiten nachzugehen, zuwiderhandelt. <sup>2</sup>Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu 1 000 Euro geahndet werden.
+- **(2)** Die §§ 184f und 184g des [Strafgesetzbuches](../../laws/germany/stgb.md) in der Fassung der Bekanntmachung vom 13. November 1998 (BGBl. I S. 3322), das zuletzt durch Artikel 2 des Gesetzes vom 19. Juni 2019 (BGBl. I S. 844) geändert worden ist, bleiben unberührt.
 
 ### § 6 Inkrafttreten, Außerkrafttreten
 
@@ -269,4 +269,4 @@ generated_by: "pipeline/germany/saxony.py"
 - [Karte 6](https://www.revosax.sachsen.de/attachments/32565)
 
 - [Karte 7](https://www.revosax.sachsen.de/attachments/32566)
-  - **1** § 3 geändert durch [Verordnung vom 11. Mai 2020](https://www.revosax.sachsen.de/vorschrift/18697) (SächsGVBl. S. 245)
+  - **1** § 3 geändert durch [Verordnung vom 11. Mai 2020](./sn-18697-aend-sperrbezirksverordnung-leipzig.md) (SächsGVBl. S. 245)

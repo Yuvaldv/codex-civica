@@ -14,7 +14,7 @@ generated_by: "pipeline/germany/saxony.py"
 ---
 # Zweites Abkommen zur Änderung des Abkommens über die Zentralstelle der Länder für Gesundheitsschutz bei Arzneimitteln und Medizinprodukten
 
-## [Zustimmungsgesetz](https://www.revosax.sachsen.de/vorschrift/17386)
+## [Zustimmungsgesetz](../../state-laws/germany/sn-17386-g-zu-aend-abk-zlg.md)
 
 ## Zweites Abkommen zur Änderung des Abkommens über die Zentralstelle der Länder für Gesundheitsschutz bei Arzneimitteln und Medizinprodukten
 

@@ -113,7 +113,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **8.1.5** bei Vereinen die Vereinssatzung, ein Auszug aus dem Vereinsregister und eine Gemeinnützigkeitsbescheinigung (nicht älter als 3 Jahre),
 
-- **8.1.6** bei Antragstellern, die zum Vorsteuerabzug nach § 15 des [Umsatzsteuergesetzes](https://www.revosax.sachsen.de/federal_laws/411/redirect) in der Fassung der Bekanntmachung vom 21. Februar 2005 (BGBl. I S. 386), das zuletzt durch Artikel 3 des Gesetzes vom 21. Dezember 2019 (BGBl. I S. 2886) geändert worden ist berechtigt sind, eine entsprechende Bescheinigung (nicht älter als 3 Jahre).
+- **8.1.6** bei Antragstellern, die zum Vorsteuerabzug nach § 15 des [Umsatzsteuergesetzes](../../laws/germany/ustg_1980.md) in der Fassung der Bekanntmachung vom 21. Februar 2005 (BGBl. I S. 386), das zuletzt durch Artikel 3 des Gesetzes vom 21. Dezember 2019 (BGBl. I S. 2886) geändert worden ist berechtigt sind, eine entsprechende Bescheinigung (nicht älter als 3 Jahre).
 
 - **8.2** Eine Bearbeitung des Antrages ist nur möglich, wenn alle vorgenannten Unterlagen vollständig zum Antragsschluss vorliegen. Die Bewilligungsbehörde behält sich die Nachforderung weiterer Unterlagen zur Plausibilisierung der Angaben vor.
 

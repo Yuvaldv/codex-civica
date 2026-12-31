@@ -356,7 +356,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(2)** <sup>1</sup>§ 3 tritt mit Ausnahme von Absatz 1 Satz 1 Nr. 3 Buchst. b mit Wirkung vom 1. August 2007 in Kraft. <sup>2</sup>§ 3 Abs. 1 Satz 1 Nr. 3 Buchst. b tritt am Tage nach der Verkündung dieser Verordnung in Kraft.
 - Dresden, den 8. September 2008
 - Der Staatsminister für Kultus <br/> Prof. Dr. Roland Wöller
-  - **1** Die Abendgymnasien- und Kollegverordnung ist zuletzt durch die [Verordnung zur Änderung der Abendgymnasien- und Kollegverordnung](https://www.revosax.sachsen.de/vorschrift/17253) vom 12. Mai 2017 (SächsGVBl. S. 272) umfassend (mit gestuftem Inkrafttreten) geändert worden; nachfolgende Änderungen werden separat ausgewiesen.
+  - **1** Die Abendgymnasien- und Kollegverordnung ist zuletzt durch die [Verordnung zur Änderung der Abendgymnasien- und Kollegverordnung](./sn-17253-aend-agykovo.md) vom 12. Mai 2017 (SächsGVBl. S. 272) umfassend (mit gestuftem Inkrafttreten) geändert worden; nachfolgende Änderungen werden separat ausgewiesen.
   - **2** Inhaltsübersicht geändert durch [Artikel 2 der Verordnung vom 10. Juni 2020](https://www.revosax.sachsen.de/vorschrift/18729#x2) (SächsGVBl. S. 288)
   - **3** § 1 geändert durch [Artikel 2 der Verordnung vom 7. Mai 2018](https://www.revosax.sachsen.de/vorschrift/17700#x2) (SächsGVBl. S. 240) und durch [Artikel 2 der Verordnung vom 10. Juni 2020](https://www.revosax.sachsen.de/vorschrift/18729#x2) (SächsGVBl. S. 288)
   - **4** § 3 geändert durch [Artikel 2 der Verordnung vom 10. Juni 2020](https://www.revosax.sachsen.de/vorschrift/18729#x2) (SächsGVBl. S. 288)

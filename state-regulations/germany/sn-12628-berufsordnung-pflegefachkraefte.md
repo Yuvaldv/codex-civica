@@ -31,7 +31,7 @@ generated_by: "pipeline/germany/saxony.py"
     - **b)** Gesundheits- und Kinderkrankenpflegerin oder Gesundheits- und Kinderkrankenpfleger,
     - **c)** Gesundheits- und Krankenpflegerin oder Gesundheits- und Krankenpfleger,
     - **d)** Pflegefachfrau oder Pflegefachmann und
-  - **2.** Personen gemäß § 44 Absatz 1, 2 und 5 des [Pflegeberufegesetzes](https://www.revosax.sachsen.de/federal_laws/1055/redirect) vom 17. Juli 2017 (BGBl. I S. 2581), das zuletzt durch Artikel 16 des Gesetzes vom 15. August 2019 (BGBl. I S. 1307) geändert worden ist, in der jeweils geltenden Fassung, die die Pflege berufsmäßig ausüben.<sup>1</sup>
+  - **2.** Personen gemäß § 44 Absatz 1, 2 und 5 des [Pflegeberufegesetzes](https://www.bgbl.de/xaver/bgbl/start.xav?start=%2F%2F*%5B%40attr_id%3D%27bgbl117s2581.pdf%27%5D#__bgbl__%2F%2F*%5B%40attr_id%3D%27bgbl117s2581.pdf%27%5D__1556801536299) vom 17. Juli 2017 (BGBl. I S. 2581), das zuletzt durch Artikel 16 des Gesetzes vom 15. August 2019 (BGBl. I S. 1307) geändert worden ist, in der jeweils geltenden Fassung, die die Pflege berufsmäßig ausüben.<sup>1</sup>
 
 ### § 2  Ziele
 

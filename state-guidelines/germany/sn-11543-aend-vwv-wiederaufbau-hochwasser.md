@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## I.
 
-- Die Verwaltungsvorschrift des Sächsischen Staatsministeriums für Umwelt und Landwirtschaft zur Anpassung von Förderrichtlinien zur Bewältigung der Folgen des Augusthochwassers 2010 ([VwV Wiederaufbau Hochwasser](https://www.revosax.sachsen.de/Text.link?stid=13995)) vom 20. August 2010 (SächsABl. SDr. S. 146), wird wie folgt geändert:
+- Die Verwaltungsvorschrift des Sächsischen Staatsministeriums für Umwelt und Landwirtschaft zur Anpassung von Förderrichtlinien zur Bewältigung der Folgen des Augusthochwassers 2010 ([VwV Wiederaufbau Hochwasser](../../state-regulations/germany/sn-13995-aend-saechsarkvo.md)) vom 20. August 2010 (SächsABl. SDr. S. 146), wird wie folgt geändert:
   - **1.** Die Überschrift wird wie folgt gefasst:
     - „Verwaltungsvorschrift <br/> des Sächsischen Staatsministeriums für Umwelt und Landwirtschaft <br/> zur Anpassung von Förderrichtlinien zur Bewältigung der Folgen des Sommerhochwassers 2010 <br/> (VwV SMUL Aufbauhilfe Sommerhochwasser 2010)“.
   - **2.** In Teil I Satz 1 Halbsatz 1 wird das Wort „Augusthochwasser“ durch das Wort „Hochwasser“ ersetzt.

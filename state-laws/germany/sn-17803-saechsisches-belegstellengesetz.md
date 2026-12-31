@@ -54,7 +54,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 5  Überwachung
 
 - **(1)** <sup>1</sup>Die obere Landwirtschaftsbehörde ist für die Überwachung der Einhaltung der Bestimmungen des § 3 Absatz 2 und 3 zuständig. <sup>2</sup>Sie kann die Anordnungen treffen, die für den ordnungsgemäßen Betrieb der Belegstelle oder zur Beseitigung festgestellter oder zur Verhinderung künftiger Verstöße gegen dieses Gesetz notwendig sind.
-- **(2)** <sup>1</sup>Bedienstete und Beauftragte der oberen Landwirtschaftsbehörde sind befugt, Grundstücke, insbesondere auch umfriedete Gärten zu betreten sowie nicht öffentliche Feld- und Waldwege zu befahren, soweit dies zur Erfüllung ihrer Aufgaben nach diesem Gesetz erforderlich ist. <sup>2</sup>Das Grundrecht auf Unverletzlichkeit der Wohnung (Artikel 13 Absatz 1 des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) für die Bundesrepublik Deutschland, Artikel 30 Absatz 1 der Verfassung des Freistaates Sachsen) wird insoweit eingeschränkt. <sup>3</sup>Sie sind befugt, an Bienenvölkern im Schutzbezirk die zur Feststellung der Zuchtrichtung erforderlichen Untersuchungen durchzuführen.
+- **(2)** <sup>1</sup>Bedienstete und Beauftragte der oberen Landwirtschaftsbehörde sind befugt, Grundstücke, insbesondere auch umfriedete Gärten zu betreten sowie nicht öffentliche Feld- und Waldwege zu befahren, soweit dies zur Erfüllung ihrer Aufgaben nach diesem Gesetz erforderlich ist. <sup>2</sup>Das Grundrecht auf Unverletzlichkeit der Wohnung (Artikel 13 Absatz 1 des [Grundgesetzes](../../laws/germany/gg.md) für die Bundesrepublik Deutschland, Artikel 30 Absatz 1 der Verfassung des Freistaates Sachsen) wird insoweit eingeschränkt. <sup>3</sup>Sie sind befugt, an Bienenvölkern im Schutzbezirk die zur Feststellung der Zuchtrichtung erforderlichen Untersuchungen durchzuführen.
 
 ### § 6  Ordnungswidrigkeiten
 
@@ -62,7 +62,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **1.** entgegen § 3 Absatz 2 Satz 1 im Schutzbezirk während der Zuchtsaison Bienenvölker hält, die der Zuchtrichtung der Belegstelle nicht entsprechen,
   - **2.** entgegen § 3 Absatz 2 Satz 3 im Schutzbezirk gehaltene Bienenvölker nicht unverzüglich entfernt oder
   - **3.** einer vollziehbaren Anordnung der oberen Landwirtschaftsbehörde nach § 5 Absatz 1 zuwiderhandelt.
-- **(2)** Sachlich zuständige Verwaltungsbehörde nach § 36 Absatz 1 Nummer 1 des [Gesetzes über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect) in der Fassung der Bekanntmachung vom 19. Februar 1987 (BGBl. I S. 602), das zuletzt durch Artikel 5 des Gesetzes vom 27. August 2017 (BGBl. I S. 3295) geändert worden ist, ist die obere Landwirtschaftsbehörde.
+- **(2)** Sachlich zuständige Verwaltungsbehörde nach § 36 Absatz 1 Nummer 1 des [Gesetzes über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md) in der Fassung der Bekanntmachung vom 19. Februar 1987 (BGBl. I S. 602), das zuletzt durch Artikel 5 des Gesetzes vom 27. August 2017 (BGBl. I S. 3295) geändert worden ist, ist die obere Landwirtschaftsbehörde.
 
 ### § 7  Inkrafttreten, Außerkrafttreten
 

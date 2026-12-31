@@ -40,7 +40,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## VI. Aberkennung
 
-- Die Auszeichnung ist nachträglich abzuerkennen, wenn ein Ausgezeichneter wegen einer in § 24 Absatz 1 des [Beamtenstatusgesetzes](https://www.revosax.sachsen.de/federal_laws/631/redirect) genannten Tat rechtskräftig verurteilt worden ist und die Tilgungsfristen nach dem [Bundeszentralregistergesetz](https://www.revosax.sachsen.de/federal_laws/123/redirect) noch nicht abgelaufen sind. Die nachträgliche Aberkennung erfolgt auch, wenn Aberkennungsgründe zum Zeitpunkt der Auszeichnung vorgelegen haben. Die Aberkennung wird vom Staatsminister der Justiz ausgesprochen. Die Medaille und die Urkunde sind in diesem Fall zurückzugeben.
+- Die Auszeichnung ist nachträglich abzuerkennen, wenn ein Ausgezeichneter wegen einer in § 24 Absatz 1 des [Beamtenstatusgesetzes](../../laws/germany/beamtstg.md) genannten Tat rechtskräftig verurteilt worden ist und die Tilgungsfristen nach dem [Bundeszentralregistergesetz](../../laws/germany/bzrg.md) noch nicht abgelaufen sind. Die nachträgliche Aberkennung erfolgt auch, wenn Aberkennungsgründe zum Zeitpunkt der Auszeichnung vorgelegen haben. Die Aberkennung wird vom Staatsminister der Justiz ausgesprochen. Die Medaille und die Urkunde sind in diesem Fall zurückzugeben.
 
 ## VII. Inkrafttreten
 

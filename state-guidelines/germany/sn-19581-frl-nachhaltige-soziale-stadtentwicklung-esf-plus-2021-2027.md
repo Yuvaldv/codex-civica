@@ -96,7 +96,7 @@ generated_by: "pipeline/germany/saxony.py"
 #### V. Anforderungen an das Gebiet
 
 - Das Gebiet, für das das GIHK erstellt und umgesetzt werden soll, muss
-  - **1.** ein sozial benachteiligtes Stadtgebiet darstellen, wobei als sozial benachteiligt im Sinne dieser Richtlinie nur solche Stadtgebiete angesehen werden, in denen die [SGB II](https://www.revosax.sachsen.de/federal_laws/348/redirect)-Quote zum Stichtag 31. Dezember 2020 über dem Landesdurchschnitt von acht Prozent liegt,
+  - **1.** ein sozial benachteiligtes Stadtgebiet darstellen, wobei als sozial benachteiligt im Sinne dieser Richtlinie nur solche Stadtgebiete angesehen werden, in denen die [SGB II](../../laws/germany/sgb_2.md)-Quote zum Stichtag 31. Dezember 2020 über dem Landesdurchschnitt von acht Prozent liegt,
   - **2.** einen sozialräumlichen Zusammenhang bilden, wobei in einem GIHK auch mehrere Gebiete zusammengefasst werden können, wenn sich daraus Synergieeffekte ergeben, und
   - **3.** sich mit abgeschlossenen, bestehenden oder beantragten Gebieten der Bund-Länder-Programme der Städtebauförderung oder der EFRE-Stadtentwicklung überschneiden.
 
@@ -172,7 +172,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **a)** Strategischer Ansatz in Bezug auf die festgestellten Bedarfe,
   - **b)** Darstellung der Schnittstellen zu bestehenden und weiterführenden Angeboten mit Relevanz für die angesprochenen Zielgruppen im Fördergebiet sowie
   - **c)** Bezug zu abgeschlossenen, laufenden oder geplanten investiven Vorhaben der EFRE-Stadtentwicklung oder der Städtebauförderung, soweit zutreffend.
-  - **d)** Liegt eine Überschneidung mit einem (ausschließlich nichtinvestiv geförderten) LEADER-Fördergebiet vor, sind vorhandene Schnittstellen zur LEADER-Entwicklungsstrategie (LES) sowie geplante Kooperationen mit der LEADER-Aktionsgruppe ([LAG](https://www.revosax.sachsen.de/federal_laws/777/redirect)) zu beschreiben.
+  - **d)** Liegt eine Überschneidung mit einem (ausschließlich nichtinvestiv geförderten) LEADER-Fördergebiet vor, sind vorhandene Schnittstellen zur LEADER-Entwicklungsstrategie (LES) sowie geplante Kooperationen mit der LEADER-Aktionsgruppe ([LAG](../../laws/germany/lag.md)) zu beschreiben.
   - **e)** Vorgesehene Verfahren und Strukturen für die GIHK-Umsetzung, insbesondere hinsichtlich der ämterübergreifenden Zusammenarbeit und des offenen, transparenten, kooperativen Prozesses zur Beteiligung der im Stadtteil aktiven Einrichtungen und Organisationen sowie der Bürgerinnen und Bürger, einschließlich der Kinder und Jugendlichen, aus dem Fördergebiet.
   - **f)** Konzept der fördergebietsbezogenen Öffentlichkeitsarbeit und Zielgruppenansprache.
   - **g)** Beschreibung, wie die folgenden Querschnittsthemen bei der GIHK-Umsetzung berücksichtigt werden:
@@ -192,7 +192,7 @@ generated_by: "pipeline/germany/saxony.py"
 - Für Folgeprojekte zu wesentlichen Einzelvorhaben aus bestätigten ESF-GIHK 2014–2020 können für die Zeit bis zur Bestätigung des GIHK für den Förderzeitraum 2021–2027 verkürzte „Übergangs-GIHK“ als Grundlage für einen Rahmenbescheid nach dieser Richtlinie eingereicht werden. Voraussetzung ist, dass das Gebiet nach dieser Richtlinie förderfähig ist und die Gemeinde eine Fortsetzung der Gebietsförderung im Förderzeitraum 2021–2027 plant. Dazu ergeht ein gesonderter Aufruf. Für die Erarbeitung der Übergangs-GIHK ist keine Förderung auf Grundlage dieser Richtlinie vorgesehen.
   - **6.** Bestätigung des GIHK und Erlass des Rahmenbescheides
 
-- Die Gemeinde reicht bei der Bewilligungsstelle das GIHK sowie jede spätere wesentliche Änderung und Ergänzung des GIHK schriftlich oder nach § 3a des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect) in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das zuletzt durch Artikel 24 Absatz 3 des Gesetzes vom 25. Juni 2021 (BGBl. I S. 2154) geändert worden ist, in elektronischer Form zusammen mit dem Antrag auf Erlass eines Rahmenbescheides ein. Die Bewilligungsstelle prüft das GIHK und macht dem Staatsministerium für Regionalentwicklung (SMR) einen Entscheidungsvorschlag.
+- Die Gemeinde reicht bei der Bewilligungsstelle das GIHK sowie jede spätere wesentliche Änderung und Ergänzung des GIHK schriftlich oder nach § 3a des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md) in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das zuletzt durch Artikel 24 Absatz 3 des Gesetzes vom 25. Juni 2021 (BGBl. I S. 2154) geändert worden ist, in elektronischer Form zusammen mit dem Antrag auf Erlass eines Rahmenbescheides ein. Die Bewilligungsstelle prüft das GIHK und macht dem Staatsministerium für Regionalentwicklung (SMR) einen Entscheidungsvorschlag.
 
 - Das SMR entscheidet über die Bestätigung des GIHK insgesamt und über die grundsätzliche Förderwürdigkeit aller in Teil C des GIHK beschriebenen Einzelvorhaben ebenso wie über später beantragte wesentliche Änderungen und Ergänzungen. Das SMR wird dabei von einem Lenkungsausschuss, der sich aus Vertreterinnen und Vertretern anderer Staatsministerien und der Bundesagentur für Arbeit zusammensetzen soll, unterstützt, um die Kohärenz mit anderen Förderungen sicherzustellen. Es kann die Bestätigung mit Auflagen verbinden.
 
@@ -228,7 +228,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### III. Zuwendungsempfänger
 
-- Empfänger der Zuwendung kann nur eine juristische Person des privaten Rechts sein, die gemeinnützige Zwecke im Sinne der §§ 51 ff. der [Abgabenordnung](https://www.revosax.sachsen.de/federal_laws/53/redirect) verfolgt.
+- Empfänger der Zuwendung kann nur eine juristische Person des privaten Rechts sein, die gemeinnützige Zwecke im Sinne der §§ 51 ff. der [Abgabenordnung](../../laws/germany/ao_1977.md) verfolgt.
 
 #### IV. Zuwendungsvoraussetzungen
 

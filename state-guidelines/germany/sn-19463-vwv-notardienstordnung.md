@@ -83,7 +83,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 4 Verpflichtung der Beschäftigten sowie der Dienstleisterinnen und Dienstleister
 
-- Die Verpflichtung nach den §§ 26 oder 26a [BNotO](https://www.revosax.sachsen.de/federal_laws/104/redirect) hat auch zu erfolgen, wenn zwischen denselben Personen bereits früher ein Beschäftigungs- oder ein sonstiges Vertragsverhältnis bestanden hat oder Beschäftigte oder Dienstleisterinnen oder Dienstleister einer anderen Notarin oder eines anderen Notars übernommen worden sind.
+- Die Verpflichtung nach den §§ 26 oder 26a [BNotO](../../laws/germany/bnoto.md) hat auch zu erfolgen, wenn zwischen denselben Personen bereits früher ein Beschäftigungs- oder ein sonstiges Vertragsverhältnis bestanden hat oder Beschäftigte oder Dienstleisterinnen oder Dienstleister einer anderen Notarin oder eines anderen Notars übernommen worden sind.
 
 ### § 5 Bezeichnung der Beteiligten in Urkunden
 
@@ -100,12 +100,12 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 6 Einhaltung von Mitwirkungsverboten
 
-- **(1)** Die Vorkehrungen zur Einhaltung der Mitwirkungsverbote nach § 3 Absatz 1 Satz 1 Nummer 7 und 8 erste Alternative, Absatz 2 [BeurkG](https://www.revosax.sachsen.de/federal_laws/808/redirect) genügen § 28 BNotO und den Richtlinien für die Amtspflichten und sonstigen Pflichten der Notarkammer nach § 67 Absatz 2 Satz 3 Nummer 6 [BNotO](https://www.revosax.sachsen.de/federal_laws/104/redirect), wenn sie zumindest die Identität der Personen,
-  - **1.** für welche die Notarin oder der Notar oder eine Person im Sinne des § 3 Absatz 1 Satz 1 Nummer 4 [BeurkG](https://www.revosax.sachsen.de/federal_laws/808/redirect) außerhalb ihrer oder seiner Amtstätigkeit bereits tätig war oder ist und
-  - **2.** welche die Notarin oder den Notar oder eine Person im Sinne des § 3 Absatz 1 Satz 1 Nummer 4 [BeurkG](https://www.revosax.sachsen.de/federal_laws/808/redirect) bevollmächtigt haben, zweifelsfrei erkennen lassen und den Gegenstand der Tätigkeit in ausreichend kennzeichnender Weise angeben. Die Angaben müssen einen Abgleich mit dem Urkundenverzeichnis und der Übersicht nach § 17 Absatz 3 Satz 1 Nummer 2 im Hinblick auf die Einhaltung der Mitwirkungsverbote ermöglichen. Soweit die Notarin oder der Notar Vorkehrungen, die diese Voraussetzungen erfüllen, zur Einhaltung anderer gesetzlicher Regelungen trifft, sind zusätzliche Vorkehrungen nicht erforderlich.
-- **(2)** Die Vorkehrungen zur Einhaltung der in Absatz 1 Satz 1 genannten Mitwirkungsverbote genügen § 28 der [Bundesnotarordnung](https://www.revosax.sachsen.de/federal_laws/104/redirect) und den Richtlinien nach Absatz 1 Satz 1 auch, wenn
+- **(1)** Die Vorkehrungen zur Einhaltung der Mitwirkungsverbote nach § 3 Absatz 1 Satz 1 Nummer 7 und 8 erste Alternative, Absatz 2 [BeurkG](../../laws/germany/beurkg.md) genügen § 28 BNotO und den Richtlinien für die Amtspflichten und sonstigen Pflichten der Notarkammer nach § 67 Absatz 2 Satz 3 Nummer 6 [BNotO](../../laws/germany/bnoto.md), wenn sie zumindest die Identität der Personen,
+  - **1.** für welche die Notarin oder der Notar oder eine Person im Sinne des § 3 Absatz 1 Satz 1 Nummer 4 [BeurkG](../../laws/germany/beurkg.md) außerhalb ihrer oder seiner Amtstätigkeit bereits tätig war oder ist und
+  - **2.** welche die Notarin oder den Notar oder eine Person im Sinne des § 3 Absatz 1 Satz 1 Nummer 4 [BeurkG](../../laws/germany/beurkg.md) bevollmächtigt haben, zweifelsfrei erkennen lassen und den Gegenstand der Tätigkeit in ausreichend kennzeichnender Weise angeben. Die Angaben müssen einen Abgleich mit dem Urkundenverzeichnis und der Übersicht nach § 17 Absatz 3 Satz 1 Nummer 2 im Hinblick auf die Einhaltung der Mitwirkungsverbote ermöglichen. Soweit die Notarin oder der Notar Vorkehrungen, die diese Voraussetzungen erfüllen, zur Einhaltung anderer gesetzlicher Regelungen trifft, sind zusätzliche Vorkehrungen nicht erforderlich.
+- **(2)** Die Vorkehrungen zur Einhaltung der in Absatz 1 Satz 1 genannten Mitwirkungsverbote genügen § 28 der [Bundesnotarordnung](../../laws/germany/bnoto.md) und den Richtlinien nach Absatz 1 Satz 1 auch, wenn
   - **1.** ein System zur Konflikterkennung es ermöglicht, vor Übernahme eines Amtsgeschäfts verlässlich festzustellen, ob
-    - **a)** die Notarin oder der Notar oder eine Person im Sinne des § 3 Absatz 1 Satz 1 Nummer 4 [BeurkG](https://www.revosax.sachsen.de/federal_laws/808/redirect)
+    - **a)** die Notarin oder der Notar oder eine Person im Sinne des § 3 Absatz 1 Satz 1 Nummer 4 [BeurkG](../../laws/germany/beurkg.md)
       - **aa)** außerhalb ihrer oder seiner Amtstätigkeit bereits für Beteiligte tätig war oder ist oder
       - **bb)** von Beteiligten bevollmächtigt wurde und
     - **b)** sich die Tätigkeit oder Bevollmächtigung auf dieselbe Angelegenheit bezog oder bezieht sowie
@@ -120,7 +120,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **2.** Unter Nummer 1 sind alle in das Urkundenverzeichnis eingetragenen Beurkundungen und Beschlüsse aufzunehmen.
   - **3.** Unter Nummer 1 Buchstabe a sind alle Beglaubigungen von Unterschriften, Handzeichen oder qualifizierten elektronischen Signaturen aufzunehmen, wobei in Beglaubigungen mit Anfertigung eines Urkundenentwurfs und ohne Anfertigung eines Urkundenentwurfs aufzugliedern ist; Urkundenentwürfe sind nur dann aufzunehmen, wenn die Notarin oder der Notar Unterschriften, Handzeichen oder qualifizierten elektronischen Signaturen des Entwurfs beglaubigt hat.
   - **4.** Unter Nummer 1 Buchstabe b sind alle Verfügungen von Todes wegen aufzunehmen.
-  - **5.** Unter Nummer 1 Buchstabe c sind alle vom Gericht überwiesenen Vermittlungen von Auseinandersetzungen (förmliche Vermittlungsverfahren) und die in das Urkundenverzeichnis eingetragenen Beurkundungen und Beschlüsse nach dem [Sachenrechtsbereinigungsgesetz](https://www.revosax.sachsen.de/federal_laws/807/redirect) (§ 7 Absatz 1 Nummer 6 NotAktVV) aufzunehmen.
+  - **5.** Unter Nummer 1 Buchstabe c sind alle vom Gericht überwiesenen Vermittlungen von Auseinandersetzungen (förmliche Vermittlungsverfahren) und die in das Urkundenverzeichnis eingetragenen Beurkundungen und Beschlüsse nach dem [Sachenrechtsbereinigungsgesetz](../../laws/germany/sachenrberg.md) (§ 7 Absatz 1 Nummer 6 NotAktVV) aufzunehmen.
   - **6.** Unter Nummer 1 Buchstabe d sind sonstige Beurkundungen und Beschlüsse aufzunehmen; hierunter fällt auch die Beurkundung eines Auseinandersetzungsvertrages, dem kein förmliches Verfahren vorausgegangen ist.
   - **7.** Unter Nummer 1 Buchstabe d Doppelbuchstabe aa sind alle in den sonstigen Beurkundungen und Beschlüssen enthaltenen Anträge auf Erteilung eines Erbscheins oder eines Europäischen Nachlasszeugnisses aufzunehmen.
   - **8.** Unter Nummer 1 Buchstabe d Doppelbuchstabe bb sind alle in den sonstigen Beurkundungen und Beschlüssen enthaltenen Auflassungserklärungen aufzunehmen, die in einer vom Rechtsgrund getrennten Urkunde beurkundet wurden.
@@ -131,7 +131,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 8 Erbverträge
 
-- Die Notarin oder der Notar sieht jährlich bis zum 15. Februar das Urkundenverzeichnis und, soweit vorhanden, das Erbvertragsverzeichnis oder die Erbvertragskartei nach in notarieller Verwahrung befindlichen Erbverträgen durch, die innerhalb des letzten Kalenderjahres der Ermittlungspflicht nach § 351 FamFG unterlagen, und dokumentiert die Durchsicht und deren Ergebnis durch einen von ihr oder ihm zu unterzeichnenden Vermerk. Für Erbverträge, bei denen eine Ablieferung noch nicht veranlasst war, ist das Verfahren nach § 351 [FamFG](https://www.revosax.sachsen.de/federal_laws/670/redirect) alle fünf Jahre zu wiederholen; dies gilt nicht für solche Erbverträge, bei denen sich die Verwahrstelle davon überzeugt hat, dass die Verwahrangaben im Zentralen Testamentsregister zutreffen. Eine Ablieferung teilt die Notarin oder der Notar der Registerbehörde elektronisch (§ 9 [ZTRV](https://www.revosax.sachsen.de/federal_laws/809/redirect)) mit, wenn zu dem Erbvertrag Verwahrangaben im Zentralen Testamentsregister registriert sind.
+- Die Notarin oder der Notar sieht jährlich bis zum 15. Februar das Urkundenverzeichnis und, soweit vorhanden, das Erbvertragsverzeichnis oder die Erbvertragskartei nach in notarieller Verwahrung befindlichen Erbverträgen durch, die innerhalb des letzten Kalenderjahres der Ermittlungspflicht nach § 351 FamFG unterlagen, und dokumentiert die Durchsicht und deren Ergebnis durch einen von ihr oder ihm zu unterzeichnenden Vermerk. Für Erbverträge, bei denen eine Ablieferung noch nicht veranlasst war, ist das Verfahren nach § 351 [FamFG](../../laws/germany/famfg.md) alle fünf Jahre zu wiederholen; dies gilt nicht für solche Erbverträge, bei denen sich die Verwahrstelle davon überzeugt hat, dass die Verwahrangaben im Zentralen Testamentsregister zutreffen. Eine Ablieferung teilt die Notarin oder der Notar der Registerbehörde elektronisch (§ 9 [ZTRV](../../regulations/germany/ztrv.md)) mit, wenn zu dem Erbvertrag Verwahrangaben im Zentralen Testamentsregister registriert sind.
 
 ## Abschnitt 3 Ergänzende Regelungen für Verwahrungsgeschäfte
 
@@ -151,10 +151,10 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 10 Durchführung der Verwahrungsgeschäfte
 
-- **(1)** Werden Wertpapiere und Kostbarkeiten verwahrt (§ 62 [BeurkG](https://www.revosax.sachsen.de/federal_laws/808/redirect)), so ist die Massenummer auf dem Verwahrungsgut oder auf Hüllen und Ähnlichem anzugeben.
-- **(2)** Notaranderkonten (§ 58 Absatz 1 Satz 1, Absatz 2 [BeurkG](https://www.revosax.sachsen.de/federal_laws/808/redirect)) müssen entsprechend den von der Generalversammlung der Bundesnotarkammer beschlossenen Bedingungen eingerichtet und geführt werden.
+- **(1)** Werden Wertpapiere und Kostbarkeiten verwahrt (§ 62 [BeurkG](../../laws/germany/beurkg.md)), so ist die Massenummer auf dem Verwahrungsgut oder auf Hüllen und Ähnlichem anzugeben.
+- **(2)** Notaranderkonten (§ 58 Absatz 1 Satz 1, Absatz 2 [BeurkG](../../laws/germany/beurkg.md)) müssen entsprechend den von der Generalversammlung der Bundesnotarkammer beschlossenen Bedingungen eingerichtet und geführt werden.
 - **(3)** Werden Notaranderkonten mittels Datenfernübertragung geführt (elektronische Notaranderkontenführung), müssen diese entsprechend den von der Generalversammlung der Bundesnotarkammer beschlossenen ergänzenden Sonderbedingungen für die elektronische Notaranderkontenführung eingerichtet und geführt werden. Diese ergänzenden Sonderbedingungen müssen angemessene Vorkehrungen zur Gewährleistung der Vertraulichkeit, Integrität und Authentizität der Datenübermittlung zwischen der Notarin oder dem Notar und dem Kreditinstitut vorsehen und dabei die zulässigen Sicherheitsverfahren zur Autorisierung des Zahlungsvorgangs nennen.
-- **(4)** Die Ausgaben müssen durch Belege nachgewiesen werden. Eigenbelege der Notarin oder des Notars einschließlich nicht bestätigter Durchschriften des Überweisungsträgers sind auch in Verbindung mit sonstigen Nachweisen nicht ausreichend. Bei Ausgaben durch Überweisung von einem Notaranderkonto ist die in Schriftform oder in elektronischer Form zu erteilende Bestätigung des beauftragten Kreditinstituts erforderlich, dass es den Überweisungsauftrag jedenfalls in seinem Geschäftsbereich ausgeführt hat (Ausführungsbestätigung); die Ausführungsbestätigung muss allein oder bei Verbindung mit anderen Belegen den Inhalt des Überweisungsauftrages vollständig erkennen lassen. Satz 3 gilt nicht, wenn das beauftragte Kreditinstitut vor erstmaliger Einrichtung eines elektronisch geführten Notaranderkontos in Schriftform oder in elektronischer Form und unwiderruflich erklärt hat, dass es mit jeder elektronischen Bereitstellung der Umsatzdaten über die Ausführung einer Überweisung gleichzeitig bestätigt, den Überweisungsauftrag mit den in den Umsatzdaten enthaltenen Informationen in seinem Geschäftsbereich ausgeführt zu haben. Hinsichtlich der Belege bei Auszahlungen in bar oder mittels Bar- oder Verrechnungsschecks wird auf § 58 Absatz 3 Satz 6 [BeurkG](https://www.revosax.sachsen.de/federal_laws/808/redirect) hingewiesen.
+- **(4)** Die Ausgaben müssen durch Belege nachgewiesen werden. Eigenbelege der Notarin oder des Notars einschließlich nicht bestätigter Durchschriften des Überweisungsträgers sind auch in Verbindung mit sonstigen Nachweisen nicht ausreichend. Bei Ausgaben durch Überweisung von einem Notaranderkonto ist die in Schriftform oder in elektronischer Form zu erteilende Bestätigung des beauftragten Kreditinstituts erforderlich, dass es den Überweisungsauftrag jedenfalls in seinem Geschäftsbereich ausgeführt hat (Ausführungsbestätigung); die Ausführungsbestätigung muss allein oder bei Verbindung mit anderen Belegen den Inhalt des Überweisungsauftrages vollständig erkennen lassen. Satz 3 gilt nicht, wenn das beauftragte Kreditinstitut vor erstmaliger Einrichtung eines elektronisch geführten Notaranderkontos in Schriftform oder in elektronischer Form und unwiderruflich erklärt hat, dass es mit jeder elektronischen Bereitstellung der Umsatzdaten über die Ausführung einer Überweisung gleichzeitig bestätigt, den Überweisungsauftrag mit den in den Umsatzdaten enthaltenen Informationen in seinem Geschäftsbereich ausgeführt zu haben. Hinsichtlich der Belege bei Auszahlungen in bar oder mittels Bar- oder Verrechnungsschecks wird auf § 58 Absatz 3 Satz 6 [BeurkG](../../laws/germany/beurkg.md) hingewiesen.
 - **(5)** Ist ein Verwahrungsgeschäft abgeschlossen (§ 22 Nummer 6 NotAktVV), ist den Auftraggeberinnen und Auftraggebern eine Abrechnung über die Abwicklung des jeweils erteilten Auftrags zu erteilen. Beim Vollzug von Grundstückskaufverträgen und vergleichbaren Rechtsgeschäften muss den beteiligten Kreditinstituten nur auf Verlangen eine Abrechnung erteilt werden.
 
 ## Abschnitt 4 Ergänzende Regelungen für Softwareprodukte zur Führung von Akten und Verzeichnissen
@@ -179,12 +179,12 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 13 Übertragung der Papierdokumente in die elektronische Form
 
-- Die Notarin oder der Notar hat zu belegen, dass bei der Übertragung der Papierdokumente in die elektronische Form zur Einstellung in das Elektronische Urkundenarchiv geeignete Vorkehrungen im Sinne des § 56 Absatz 1 Satz 1 BeurkG getroffen werden. Soll durch Verwendung der Muster-Verfahrensdokumentation der Bundesnotarkammer nachgewiesen werden, dass geeignete Vorkehrungen nach dem Stand der Technik im Sinne des § 56 Absatz 1 Satz 1 [BeurkG](https://www.revosax.sachsen.de/federal_laws/808/redirect) getroffen wurden, muss die Notarin oder der Notar durch eine Bescheinigung der Herstellerin, des Herstellers, der Vertreiberin oder des Vertreibers des Scangeräts belegen, dass die eingesetzte Hard- und Software den im Rahmen der Muster-Verfahrensdokumentation gestellten Anforderungen genügt.
+- Die Notarin oder der Notar hat zu belegen, dass bei der Übertragung der Papierdokumente in die elektronische Form zur Einstellung in das Elektronische Urkundenarchiv geeignete Vorkehrungen im Sinne des § 56 Absatz 1 Satz 1 BeurkG getroffen werden. Soll durch Verwendung der Muster-Verfahrensdokumentation der Bundesnotarkammer nachgewiesen werden, dass geeignete Vorkehrungen nach dem Stand der Technik im Sinne des § 56 Absatz 1 Satz 1 [BeurkG](../../laws/germany/beurkg.md) getroffen wurden, muss die Notarin oder der Notar durch eine Bescheinigung der Herstellerin, des Herstellers, der Vertreiberin oder des Vertreibers des Scangeräts belegen, dass die eingesetzte Hard- und Software den im Rahmen der Muster-Verfahrensdokumentation gestellten Anforderungen genügt.
 
 ### § 14 Verbinden, Beifügen und Siegeln
 
-- **(1)** Beim Verbinden mehrerer Blätter zu einer Urkunde (§ 44 [BeurkG](https://www.revosax.sachsen.de/federal_laws/808/redirect)) soll eine Schnur in Landesfarben verwendet werden.
-- **(2)** Unterlagen, die der Urkunde nur beigefügt und mit dieser verwahrt werden, aber nicht nach § 44 [BeurkG](https://www.revosax.sachsen.de/federal_laws/808/redirect) verbunden werden müssen, können auch angeklebt werden. Mit Urkunden, die in Papierform nicht länger als 30 Jahre aufbewahrt werden müssen, können Unterlagen im Sinne des Satzes 1 auch durch Heftklammern verbunden werden. Unterlagen im Sinne des Satzes 1 können in die Ausfertigungen und Abschriften der Haupturkunde aufgenommen werden.
+- **(1)** Beim Verbinden mehrerer Blätter zu einer Urkunde (§ 44 [BeurkG](../../laws/germany/beurkg.md)) soll eine Schnur in Landesfarben verwendet werden.
+- **(2)** Unterlagen, die der Urkunde nur beigefügt und mit dieser verwahrt werden, aber nicht nach § 44 [BeurkG](../../laws/germany/beurkg.md) verbunden werden müssen, können auch angeklebt werden. Mit Urkunden, die in Papierform nicht länger als 30 Jahre aufbewahrt werden müssen, können Unterlagen im Sinne des Satzes 1 auch durch Heftklammern verbunden werden. Unterlagen im Sinne des Satzes 1 können in die Ausfertigungen und Abschriften der Haupturkunde aufgenommen werden.
 - **(3)** Siegel müssen dauerhaft mit dem Papier oder mit dem Papier und der Schnur verbunden sein und den Abdruck oder die Prägung deutlich erkennen lassen. Eine Entfernung des Siegels ohne sichtbare Spuren der Zerstörung darf nicht möglich sein. Bei herkömmlichen Siegeln (Farbdrucksiegel, Prägesiegel in Lack oder unter Verwendung einer Mehloblate) ist davon auszugehen, dass die Anforderungen nach den Sätzen 1 und 2 erfüllt sind. Neue Siegelungstechniken dürfen verwendet werden, sofern sie nach einem Prüfzeugnis der PTS in Heidenau die Anforderungen nach Satz 1 und 2 erfüllen. Die Verwendung eines lediglich drucktechnisch erzeugten Siegels ist unzulässig.
 
 ### § 14a Elektronische Urkunden
@@ -195,8 +195,8 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 15 Verfahren
 
-- **(1)** Die regelmäßige Prüfung der Amtsführung der Notarin oder des Notars (§ 93 Absatz 1 Satz 1 [BNotO](https://www.revosax.sachsen.de/federal_laws/104/redirect)) erfolgt in der Regel in Abständen von vier Jahren.
-- **(2)** Die Prüfung wird von der Präsidentin oder dem Präsidenten des Landgerichts (§ 92 Absatz 1 Nummer 1 BNotO) oder von ihr oder ihm mit der Prüfung beauftragten Richterinnen und Richtern auf Lebenszeit durchgeführt. Nach Maßgabe des § 93 Absatz 3 Satz 2 und 3 [BNotO](https://www.revosax.sachsen.de/federal_laws/104/redirect) können auch Notarinnen und Notare sowie Beamtinnen und Beamten der Justizverwaltung hinzu- oder herangezogen werden. Die Präsidentin oder der Präsident des Oberlandesgerichts kann eine Richterin, einen Richter oder mehrere Richterinnen oder Richter auf Lebenszeit bestellen, die im Auftrag der Präsidentinnen und Präsidenten der Landgerichte die Notarinnen und Notare im gesamten Oberlandesgerichtsbezirk prüfen.
+- **(1)** Die regelmäßige Prüfung der Amtsführung der Notarin oder des Notars (§ 93 Absatz 1 Satz 1 [BNotO](../../laws/germany/bnoto.md)) erfolgt in der Regel in Abständen von vier Jahren.
+- **(2)** Die Prüfung wird von der Präsidentin oder dem Präsidenten des Landgerichts (§ 92 Absatz 1 Nummer 1 BNotO) oder von ihr oder ihm mit der Prüfung beauftragten Richterinnen und Richtern auf Lebenszeit durchgeführt. Nach Maßgabe des § 93 Absatz 3 Satz 2 und 3 [BNotO](../../laws/germany/bnoto.md) können auch Notarinnen und Notare sowie Beamtinnen und Beamten der Justizverwaltung hinzu- oder herangezogen werden. Die Präsidentin oder der Präsident des Oberlandesgerichts kann eine Richterin, einen Richter oder mehrere Richterinnen oder Richter auf Lebenszeit bestellen, die im Auftrag der Präsidentinnen und Präsidenten der Landgerichte die Notarinnen und Notare im gesamten Oberlandesgerichtsbezirk prüfen.
 - **(3)** Prüfungsbeauftragte, hinzugezogene Notarinnen und Notare sowie herangezogene Justizbeamtinnen und -beamte berichten der Präsidentin oder dem Präsidenten des Landgerichts über das Ergebnis der Prüfung. Soweit der Bericht Beanstandungen enthält, trifft die Präsidentin oder der Präsident des Landgerichts die erforderlichen Anordnungen.
 
 ### § 16 An die Aufsichtsbehörden zu übermittelnde Dokumente
@@ -224,47 +224,47 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 18 Gegenstand der regelmäßigen Prüfung
 
-- **(1)** Gegenstand der regelmäßigen Prüfung ist die ordnungsgemäße Erledigung der Amtsgeschäfte der Notarin oder des Notars. Überprüft wird die Übereinstimmung der Amtsführung mit den Amtspflichten aus den anwendbaren Vorschriften, insbesondere der [Bundesnotarordnung](https://www.revosax.sachsen.de/federal_laws/104/redirect), dem [Beurkundungsgesetz](https://www.revosax.sachsen.de/federal_laws/808/redirect), dem [Geldwäschegesetz](https://www.revosax.sachsen.de/federal_laws/768/redirect) und der Geldwäschegesetzmeldepflichtverordnung-Immobilien, der Verordnung über die Führung notarieller Akten und Verzeichnisse, den Richtlinien der Notarkammer nach § 67 Absatz 2 [BNotO](https://www.revosax.sachsen.de/federal_laws/104/redirect), dieser Dienstordnung sowie anderer landesrechtlicher Regelungen. Die sachliche, personelle und organisatorische Unabhängigkeit der Notarin oder des Notars ist zu berücksichtigen.
+- **(1)** Gegenstand der regelmäßigen Prüfung ist die ordnungsgemäße Erledigung der Amtsgeschäfte der Notarin oder des Notars. Überprüft wird die Übereinstimmung der Amtsführung mit den Amtspflichten aus den anwendbaren Vorschriften, insbesondere der [Bundesnotarordnung](../../laws/germany/bnoto.md), dem [Beurkundungsgesetz](../../laws/germany/beurkg.md), dem [Geldwäschegesetz](../../laws/germany/gwg_2017.md) und der Geldwäschegesetzmeldepflichtverordnung-Immobilien, der Verordnung über die Führung notarieller Akten und Verzeichnisse, den Richtlinien der Notarkammer nach § 67 Absatz 2 [BNotO](../../laws/germany/bnoto.md), dieser Dienstordnung sowie anderer landesrechtlicher Regelungen. Die sachliche, personelle und organisatorische Unabhängigkeit der Notarin oder des Notars ist zu berücksichtigen.
 - **(2)** Überprüft werden insbesondere folgende Gegenstände:
   - **1.** Beanstandungen der letzten Prüfung;
-  - **2.** Führung der Akten und Verzeichnisse (§ 35 [BNotO](https://www.revosax.sachsen.de/federal_laws/104/redirect)) einschließlich der Aktenvernichtung;
-  - **3.** Vorkehrungen zur Einhaltung der Mitwirkungsverbote (§ 28 [BNotO](https://www.revosax.sachsen.de/federal_laws/104/redirect); § 6);
-  - **4.** Amtssiegel und Signaturkarte (§§ 33, 34 [BNotO](https://www.revosax.sachsen.de/federal_laws/104/redirect); §§ 2, 14);
+  - **2.** Führung der Akten und Verzeichnisse (§ 35 [BNotO](../../laws/germany/bnoto.md)) einschließlich der Aktenvernichtung;
+  - **3.** Vorkehrungen zur Einhaltung der Mitwirkungsverbote (§ 28 [BNotO](../../laws/germany/bnoto.md); § 6);
+  - **4.** Amtssiegel und Signaturkarte (§§ 33, 34 [BNotO](../../laws/germany/bnoto.md); §§ 2, 14);
   - **5.** Grundsatz der persönlichen Amtsausübung;
-  - **6.** Verpflichtung von Mitarbeiterinnen und Mitarbeitern und von Dienstleisterinnen und Dienstleistern (§§ 26, 26a [BNotO](https://www.revosax.sachsen.de/federal_laws/104/redirect), § 4);
-  - **7.** Beschäftigung juristischer Mitarbeiterinnen und Mitarbeiter (§ 25 [BNotO](https://www.revosax.sachsen.de/federal_laws/104/redirect));
+  - **6.** Verpflichtung von Mitarbeiterinnen und Mitarbeitern und von Dienstleisterinnen und Dienstleistern (§§ 26, 26a [BNotO](../../laws/germany/bnoto.md), § 4);
+  - **7.** Beschäftigung juristischer Mitarbeiterinnen und Mitarbeiter (§ 25 [BNotO](../../laws/germany/bnoto.md));
   - **8.** Verwahrung von Wertpapieren und Kostbarkeiten;
   - **9.** Verwahrung von Geld;
-  - **10.** Auftreten in der Öffentlichkeit und Werbung (§ 29 [BNotO](https://www.revosax.sachsen.de/federal_laws/104/redirect); § 3; Richtlinie der Notarkammer);
-  - **11.** Fortbildung (§ 14 Absatz 6 [BNotO](https://www.revosax.sachsen.de/federal_laws/104/redirect));
+  - **10.** Auftreten in der Öffentlichkeit und Werbung (§ 29 [BNotO](../../laws/germany/bnoto.md); § 3; Richtlinie der Notarkammer);
+  - **11.** Fortbildung (§ 14 Absatz 6 [BNotO](../../laws/germany/bnoto.md));
   - **12.** Maßnahmen nach dem Datenschutzrecht;
   - **13.** Maßnahmen nach dem Geldwäscherecht;
-  - **14.** Nebentätigkeiten und Gesellschaftsbeteiligungen der Notarin oder des Notars (§§ 8, 14 Absatz 5 [BNotO](https://www.revosax.sachsen.de/federal_laws/104/redirect));
-  - **15.** gemeinsame Berufsausübung oder gemeinsame Geschäftsräume (§ 9 [BNotO](https://www.revosax.sachsen.de/federal_laws/104/redirect));
-  - **16.** Bestehen einer Haftpflichtversicherung (§ 19a [BNotO](https://www.revosax.sachsen.de/federal_laws/104/redirect));
+  - **14.** Nebentätigkeiten und Gesellschaftsbeteiligungen der Notarin oder des Notars (§§ 8, 14 Absatz 5 [BNotO](../../laws/germany/bnoto.md));
+  - **15.** gemeinsame Berufsausübung oder gemeinsame Geschäftsräume (§ 9 [BNotO](../../laws/germany/bnoto.md));
+  - **16.** Bestehen einer Haftpflichtversicherung (§ 19a [BNotO](../../laws/germany/bnoto.md));
   - **17.** Anzeige von Vertretungen (§ 19 Absatz 5).
 - **(3)** Weiter werden in Form von Stichproben insbesondere folgende Gegenstände überprüft:
-  - **1.** Beachtung von Mitwirkungsverboten und Ausschließungsgründen (§§ 3, 6, 7 [BeurkG](https://www.revosax.sachsen.de/federal_laws/808/redirect));
-  - **2.** Feststellung der Beteiligten (§ 10 [BeurkG](https://www.revosax.sachsen.de/federal_laws/808/redirect));
-  - **3.** Feststellungen über die Geschäftsfähigkeit (§ 11 [BeurkG](https://www.revosax.sachsen.de/federal_laws/808/redirect));
-  - **4.** Nachweise für die Vertretungsberechtigung (§ 12 [BeurkG](https://www.revosax.sachsen.de/federal_laws/808/redirect));
-  - **5.** Beurkundungen außerhalb des Amtsbereichs oder Amtsbezirks (§§ 10a, 11 [BNotO](https://www.revosax.sachsen.de/federal_laws/104/redirect)) einschließlich der Beachtung der örtlichen Beschränkung der Urkundstätigkeiten mittels Videokommunikation;
-  - **6.** Beachtung des § 17 Absatz 2a [BeurkG](https://www.revosax.sachsen.de/federal_laws/808/redirect);
-  - **7.** Beachtung der [Makler- und Bauträgerverordnung](https://www.revosax.sachsen.de/federal_laws/595/redirect);
+  - **1.** Beachtung von Mitwirkungsverboten und Ausschließungsgründen (§§ 3, 6, 7 [BeurkG](../../laws/germany/beurkg.md));
+  - **2.** Feststellung der Beteiligten (§ 10 [BeurkG](../../laws/germany/beurkg.md));
+  - **3.** Feststellungen über die Geschäftsfähigkeit (§ 11 [BeurkG](../../laws/germany/beurkg.md));
+  - **4.** Nachweise für die Vertretungsberechtigung (§ 12 [BeurkG](../../laws/germany/beurkg.md));
+  - **5.** Beurkundungen außerhalb des Amtsbereichs oder Amtsbezirks (§§ 10a, 11 [BNotO](../../laws/germany/bnoto.md)) einschließlich der Beachtung der örtlichen Beschränkung der Urkundstätigkeiten mittels Videokommunikation;
+  - **6.** Beachtung des § 17 Absatz 2a [BeurkG](../../laws/germany/beurkg.md);
+  - **7.** Beachtung der [Makler- und Bauträgerverordnung](../../regulations/germany/gewo_34cdv.md);
   - **8.** Verwendung von Maklerklauseln;
-  - **9.** Beachtung des Rechts der Allgemeinen Geschäftsbedingungen (§§ 305 ff. [BGB](https://www.revosax.sachsen.de/federal_laws/94/redirect));
-  - **10.** Vorlesen der Urkunde (§ 13 [BeurkG](https://www.revosax.sachsen.de/federal_laws/808/redirect));
-  - **11.** Urkundenvollzug (§ 53 [BeurkG](https://www.revosax.sachsen.de/federal_laws/808/redirect));
-  - **12.** Umgang mit bei der Notarin oder dem Notar verwahrten Erbverträgen (§ 351 [FamFG](https://www.revosax.sachsen.de/federal_laws/670/redirect); § 8);
+  - **9.** Beachtung des Rechts der Allgemeinen Geschäftsbedingungen (§§ 305 ff. [BGB](../../laws/germany/bgb.md));
+  - **10.** Vorlesen der Urkunde (§ 13 [BeurkG](../../laws/germany/beurkg.md));
+  - **11.** Urkundenvollzug (§ 53 [BeurkG](../../laws/germany/beurkg.md));
+  - **12.** Umgang mit bei der Notarin oder dem Notar verwahrten Erbverträgen (§ 351 [FamFG](../../laws/germany/famfg.md); § 8);
   - **13.** Belehrungspflichten und Belehrungsvermerke;
   - **14.** Abwicklung von Treuhandaufträgen;
   - **15.** Mitteilungspflichten der Notarin oder des Notars an Gerichte und Behörden;
-  - **16.** Wahrung der Unabhängigkeit und Unparteilichkeit, redliches Verhalten, Vermeidung des Anscheins der Abhängigkeit oder Parteilichkeit (§ 14 Absatz 1 bis 3 [BNotO](https://www.revosax.sachsen.de/federal_laws/104/redirect));
-  - **17.** Beachtung der Vermittlungs- und Gewährleistungsverbote (§ 14 Absatz 4 [BNotO](https://www.revosax.sachsen.de/federal_laws/104/redirect));
-  - **18.** Einhaltung der Urkundsgewährungspflicht (§ 15 Absatz 1 Satz 1 [BNotO](https://www.revosax.sachsen.de/federal_laws/104/redirect)) einschließlich der Amtspflicht zur Vornahme von Urkundstätigkeiten mittels Videokommunikation;
-  - **19.** Einhaltung der Verschwiegenheitspflicht (§ 18 [BNotO](https://www.revosax.sachsen.de/federal_laws/104/redirect));
-  - **20.** Enthaltung von der Amtsausübung während Vertretungen (§ 44 Absatz 1 Satz 2 [BNotO](https://www.revosax.sachsen.de/federal_laws/104/redirect));
-  - **21.** berechtigtes Interesse beim Abruf von Grundbuchauszügen (§ 133a [GBO](https://www.revosax.sachsen.de/federal_laws/213/redirect)).
+  - **16.** Wahrung der Unabhängigkeit und Unparteilichkeit, redliches Verhalten, Vermeidung des Anscheins der Abhängigkeit oder Parteilichkeit (§ 14 Absatz 1 bis 3 [BNotO](../../laws/germany/bnoto.md));
+  - **17.** Beachtung der Vermittlungs- und Gewährleistungsverbote (§ 14 Absatz 4 [BNotO](../../laws/germany/bnoto.md));
+  - **18.** Einhaltung der Urkundsgewährungspflicht (§ 15 Absatz 1 Satz 1 [BNotO](../../laws/germany/bnoto.md)) einschließlich der Amtspflicht zur Vornahme von Urkundstätigkeiten mittels Videokommunikation;
+  - **19.** Einhaltung der Verschwiegenheitspflicht (§ 18 [BNotO](../../laws/germany/bnoto.md));
+  - **20.** Enthaltung von der Amtsausübung während Vertretungen (§ 44 Absatz 1 Satz 2 [BNotO](../../laws/germany/bnoto.md));
+  - **21.** berechtigtes Interesse beim Abruf von Grundbuchauszügen (§ 133a [GBO](../../laws/germany/gbo.md)).
 - **(4)** Soweit keine Prüfung durch eine Kasse erfolgt, werden Kostenberechnung und Kosteneinzug geprüft.
 
 ## Abschnitt 7 Notariatsverwaltung und Notarvertretung
@@ -273,7 +273,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Die Bestimmungen dieser Dienstordnung gelten mit Ausnahme des § 3 auch für Notariatsverwalterinnen und Notariatsverwalter und mit Ausnahme der §§ 2 und 3 auch für Notarvertretungen.
 - **(2)** Abweichend von § 2 Absatz 1 Satz 2 führen Notariatsverwalterinnen und Notariatsverwalter das Amtssiegel (§ 2) mit der Umschrift „Notariatsverwalterin in … (Ort)” oder „Notariatsverwalter in … (Ort)”. Notariatsverwalterinnen und Notariatsverwalter sollen ihrer Unterschrift einen sie kennzeichnenden Zusatz beifügen.
-- **(3)** Die weibliche Notarvertretung kann den die Notarvertretung kennzeichnenden Zusatz (§ 41 Absatz 1 Satz 2 [BNotO](https://www.revosax.sachsen.de/federal_laws/104/redirect)) in der Form „Notarvertreterin“, die männliche Notarvertretung in der Form „Notarvertreter“ führen.
+- **(3)** Die weibliche Notarvertretung kann den die Notarvertretung kennzeichnenden Zusatz (§ 41 Absatz 1 Satz 2 [BNotO](../../laws/germany/bnoto.md)) in der Form „Notarvertreterin“, die männliche Notarvertretung in der Form „Notarvertreter“ führen.
 - **(4)** Soweit der Nachweis der Stellung als Notarvertretung bei der Erstellung elektronischer Urkunden den Namen der vertretenen Notarin oder des vertretenen Notars, den Amtssitz oder das Land, in dem das Notaramt ausgeübt wird, nicht enthält, müssen die entsprechenden Angaben in die Urkunde aufgenommen werden. Der Nachweis der Stellung als Notarvertretung kann auch durch eine mit einer qualifizierten elektronischen Signatur der zuständigen Aufsichtsbehörde versehene Abschrift der Bestellungsurkunde oder eine elektronisch beglaubigte Abschrift der Bestellungsurkunde geführt werden. Im Fall des Satzes 2 ist die jeweilige Abschrift mit dem zu signierenden Dokument zu verbinden.
 - **(5)** Eine Notarin oder ein Notar, für die oder für den eine ständige Vertretung bestellt ist, hat der Präsidentin oder dem Präsidenten des Landgerichts in vierteljährlichen Zusammenstellungen Anlass, Beginn und Beendigung der einzelnen Vertretungen anzuzeigen. In sonstigen Vertretungsfällen ist die vorzeitige Beendigung der Vertretung unverzüglich anzuzeigen.
 
@@ -283,7 +283,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Die §§ 7 und 9 sind erstmals auf Übersichten über Urkunds- und Verwahrungsgeschäfte des Kalenderjahres 2022 anzuwenden. Für Übersichten über die Urkunds- und die Verwahrungsgeschäfte des Kalenderjahres 2021 gelten die §§ 24 und 25 der Dienstordnung für Notarinnen und Notare in der bis zum 31. Dezember 2021 geltenden Fassung fort.
 - **(2)** § 8 Satz 1 und 2 ist erst ab dem 1. Januar 2023 anzuwenden.
-- **(3)** Für Verwahrungsmassen, die nach den vor dem 1. Januar 2022 geltenden Bestimmungen geführt werden (§ 75 Absatz 3 Satz 1 und 2 [BeurkG](https://www.revosax.sachsen.de/federal_laws/808/redirect)), kann abweichend von § 9 eine eigenständige Übersicht über die Verwahrungsgeschäfte eingereicht werden, die sich nach § 25 Absatz 2 und 3 sowie dem Muster 8 der Dienstordnung für Notarinnen und Notare in der bis zum 31. Dezember 2021 geltenden Fassung richtet. Als maßgeblicher Zeitpunkt der dort aufzuführenden Beträge kann auch die Wertstellung zum 31. Dezember des betreffenden Kalenderjahres zugrunde gelegt werden, wenn dies in der Übersicht kenntlich gemacht ist.
+- **(3)** Für Verwahrungsmassen, die nach den vor dem 1. Januar 2022 geltenden Bestimmungen geführt werden (§ 75 Absatz 3 Satz 1 und 2 [BeurkG](../../laws/germany/beurkg.md)), kann abweichend von § 9 eine eigenständige Übersicht über die Verwahrungsgeschäfte eingereicht werden, die sich nach § 25 Absatz 2 und 3 sowie dem Muster 8 der Dienstordnung für Notarinnen und Notare in der bis zum 31. Dezember 2021 geltenden Fassung richtet. Als maßgeblicher Zeitpunkt der dort aufzuführenden Beträge kann auch die Wertstellung zum 31. Dezember des betreffenden Kalenderjahres zugrunde gelegt werden, wenn dies in der Übersicht kenntlich gemacht ist.
 
 ### § 21 Inkrafttreten
 

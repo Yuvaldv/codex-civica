@@ -16,7 +16,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## Verordnung des Sächsischen Staatsministeriums des Innern über Vorbereitungsdienste und Prüfungen für den Erwerb der Laufbahnbefähigungen für die Laufbahnen der Fachrichtung Polizei (Sächsische Ausbildungs- und Prüfungsordnung für die Fachrichtung Polizei – SächsAPOPol)
 
-- erlassen als Artikel 1 der [Verordnung des Sächsischen Staatsministeriums des Innern zur Änderung laufbahnrechtlicher Regelungen der Polizei](https://www.revosax.sachsen.de/vorschrift/21005)
+- erlassen als Artikel 1 der [Verordnung des Sächsischen Staatsministeriums des Innern zur Änderung laufbahnrechtlicher Regelungen der Polizei](./sn-21005-aend-laufbahnrechtlicher-regelungen-der-polizei.md)
 
 - Vom 6. August 2024
 
@@ -99,8 +99,8 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 3 Voraussetzungen der Einstellung in den Vorbereitungsdienst
 
-- **(1)** <sup>1</sup>In einen Vorbereitungsdienst der Fachrichtung Polizei kann grundsätzlich nur aufgenommen werden, wer das 16., aber noch nicht das 35. Lebensjahr vollendet hat. <sup>2</sup>In ein Beamtenverhältnis auf Widerruf nach § 4 Absatz 4 Buchstabe a des [Beamtenstatusgesetzes](https://www.revosax.sachsen.de/federal_laws/631/redirect) in der Fachrichtung Polizei kann nur eingestellt werden, wer eine Mindestgröße von 160 Zentimetern hat und einen Schwimmnachweis vorlegt. <sup>3</sup>Als solcher gilt der Deutsche Schwimmpass gemäß Ziffer 4.1 der Deutschen Prüfungsordnung Schwimmen des Deutschen Schwimm-Verbandes vom 1. Januar 2020, mindestens in der Stufe „Bronze“, oder ein vergleichbarer Nachweis. <sup>4</sup>In den Vorbereitungsdienst der ersten Einstiegsebene der Laufbahngruppe 2 der Fachrichtung Polizei im Schwerpunkt Computer- und Internetkriminalitätsdienst kann nur eingestellt werden, wer ein Hochschulstudium in einem geeigneten technischen Studiengang mit dem Bachelorgrad oder diesem entsprechenden Diplomgrad abgeschlossen hat oder eine gleichwertige Qualifikation nachweist. <sup>5</sup>In den Vorbereitungsdienst der ersten Einstiegsebene der Laufbahngruppe 2 der Fachrichtung Polizei im Schwerpunkt Wirtschaftskriminalitätsdienst kann nur eingestellt werden, wer ein Hochschulstudium in den Fachrichtungen Betriebswirtschaft, Finanzwirtschaft, Wirtschaftsinformatik, Wirtschaftsrecht, Gesundheitsmanagement oder Gesundheitsökonomie oder in einem fachlich artverwandten Studiengang mit Bachelorgrad oder diesem entsprechenden Diplomgrad abgeschlossen hat oder eine gleichwertige Qualifikation nachweist.
-- **(2)** Die Altersgrenze gilt nicht für Inhaberinnen und Inhaber eines Eingliederungs- oder Zulassungsscheins gemäß § 9 des Soldatenversorgungsgesetzes in der Fassung der Bekanntmachung vom 16. September 2009 (BGBl. I S. 3054), das zuletzt durch Artikel 7 des Gesetzes vom 22. Januar 2024 (BGBl. I Nr. 17) geändert worden ist, in der jeweils geltenden Fassung, und in den Fällen des § 7 Absatz 8 des [Soldatenversorgungsgesetzes](https://www.revosax.sachsen.de/federal_laws/361/redirect).
+- **(1)** <sup>1</sup>In einen Vorbereitungsdienst der Fachrichtung Polizei kann grundsätzlich nur aufgenommen werden, wer das 16., aber noch nicht das 35. Lebensjahr vollendet hat. <sup>2</sup>In ein Beamtenverhältnis auf Widerruf nach § 4 Absatz 4 Buchstabe a des [Beamtenstatusgesetzes](../../laws/germany/beamtstg.md) in der Fachrichtung Polizei kann nur eingestellt werden, wer eine Mindestgröße von 160 Zentimetern hat und einen Schwimmnachweis vorlegt. <sup>3</sup>Als solcher gilt der Deutsche Schwimmpass gemäß Ziffer 4.1 der Deutschen Prüfungsordnung Schwimmen des Deutschen Schwimm-Verbandes vom 1. Januar 2020, mindestens in der Stufe „Bronze“, oder ein vergleichbarer Nachweis. <sup>4</sup>In den Vorbereitungsdienst der ersten Einstiegsebene der Laufbahngruppe 2 der Fachrichtung Polizei im Schwerpunkt Computer- und Internetkriminalitätsdienst kann nur eingestellt werden, wer ein Hochschulstudium in einem geeigneten technischen Studiengang mit dem Bachelorgrad oder diesem entsprechenden Diplomgrad abgeschlossen hat oder eine gleichwertige Qualifikation nachweist. <sup>5</sup>In den Vorbereitungsdienst der ersten Einstiegsebene der Laufbahngruppe 2 der Fachrichtung Polizei im Schwerpunkt Wirtschaftskriminalitätsdienst kann nur eingestellt werden, wer ein Hochschulstudium in den Fachrichtungen Betriebswirtschaft, Finanzwirtschaft, Wirtschaftsinformatik, Wirtschaftsrecht, Gesundheitsmanagement oder Gesundheitsökonomie oder in einem fachlich artverwandten Studiengang mit Bachelorgrad oder diesem entsprechenden Diplomgrad abgeschlossen hat oder eine gleichwertige Qualifikation nachweist.
+- **(2)** Die Altersgrenze gilt nicht für Inhaberinnen und Inhaber eines Eingliederungs- oder Zulassungsscheins gemäß § 9 des Soldatenversorgungsgesetzes in der Fassung der Bekanntmachung vom 16. September 2009 (BGBl. I S. 3054), das zuletzt durch Artikel 7 des Gesetzes vom 22. Januar 2024 (BGBl. I Nr. 17) geändert worden ist, in der jeweils geltenden Fassung, und in den Fällen des § 7 Absatz 8 des [Soldatenversorgungsgesetzes](../../laws/germany/svg_2025.md).
 - **(3)** <sup>1</sup>Das Staatsministerium des Innern kann in begründeten Ausnahmefällen Abweichungen von den Altersgrenzen zulassen. <sup>2</sup>Bei Bewerberinnen und Bewerbern, die wegen einer Inanspruchnahme von Eltern-, Beurlaubungs-, Kinderbetreuungs- und Pflegezeiten von einer Bewerbung vor Erreichen der Höchstaltersgrenze abgesehen haben, erhöht sich die Altersgrenze. <sup>3</sup>§ 7 Absatz 2 Satz 3 des [Sächsischen Beamtengesetzes](https://www.revosax.sachsen.de/vorschrift/13871#p7) gilt entsprechend.
 - **(4)** <sup>1</sup>Die Einstellung in den Vorbereitungsdienst für den Erwerb der Laufbahnbefähigung für die erste Einstiegsebene der Laufbahngruppe 2 in den Schwerpunkten Polizeivollzugsdienst, Computer- und Internetkriminalitätsdienst sowie Wirtschaftskriminalitätsdienst setzt die Vorlage eines Nachweises über den Erwerb der Fahrerlaubnis Klasse B spätestens zwei Wochen vor dem Beginn des Vorbereitungsdienstes voraus. <sup>2</sup>Über Ausnahmen von dieser Frist entscheidet die Hochschule.
 - **(5)** <sup>1</sup>Jede Bewerberin und jeder Bewerber nimmt vor der Einstellung an einem Auswahlverfahren teil. <sup>2</sup>Das Auswahlverfahren besteht aus einem computerunterstützten Fähigkeitstest, einem Sporttest, einem Gruppen- und Einzelgespräch sowie der polizeiärztlichen Untersuchung. <sup>3</sup>Die Tests werden in der angegebenen Reihenfolge absolviert. <sup>4</sup>Für die Teilnahme am Folgetest ist das Bestehen des vorangegangenen Tests erforderlich. <sup>5</sup>Abweichungen sind in begründeten Ausnahmefällen möglich. <sup>6</sup>Nach Abschluss des Auswahlverfahrens wird die Auswahl unter den Bewerberinnen und Bewerbern nach dem Bedarf und dem im Auswahlverfahren erzielten Ergebnis im Sinne einer Bestenauslese getroffen.<sup>2</sup>
@@ -399,56 +399,56 @@ generated_by: "pipeline/germany/saxony.py"
 
 <table><thead><tr><th>von %</th><th>bis</th><th>bis %</th><th>Notenpunkte</th><th>Note</th></tr></thead><tbody><tr><td colSpan="3">Prozentanteile der Zählpunkte</td><td>Notenpunkte</td><td>Note</td></tr><tr><td>100</td><td>bis</td><td>95,5</td><td>15</td><td rowSpan="2">sehr gut (1)</td></tr><tr><td>95,49</td><td>bis</td><td>90,95</td><td>14</td></tr><tr><td>90,94</td><td>bis</td><td>86,4</td><td>13</td><td rowSpan="3">gut (2)</td></tr><tr><td>86,39</td><td>bis</td><td>81,85</td><td>12</td></tr><tr><td>81,84</td><td>bis</td><td>77,3</td><td>11</td></tr><tr><td>77,29</td><td>bis</td><td>72,75</td><td>10</td><td rowSpan="3">befriedigend (3)</td></tr><tr><td>72,74</td><td>bis</td><td>68,2</td><td>9</td></tr><tr><td>68,19</td><td>bis</td><td>63,65</td><td>8</td></tr><tr><td>63,64</td><td>bis</td><td>59,1</td><td>7</td><td rowSpan="3">ausreichend (4)</td></tr><tr><td>59,09</td><td>bis</td><td>54,55</td><td>6</td></tr><tr><td>54,54</td><td>bis</td><td>50</td><td>5</td></tr><tr><td>49,99</td><td>bis</td><td>40</td><td>4</td><td rowSpan="3">mangelhaft (5)</td></tr><tr><td>39,99</td><td>bis</td><td>30</td><td>3</td></tr><tr><td>29,99</td><td>bis</td><td>20</td><td>2</td></tr><tr><td>19,99</td><td>bis</td><td>10</td><td>1</td><td rowSpan="2">ungenügend (6)</td></tr><tr><td>9,99</td><td>bis</td><td>0</td><td>0</td></tr></tbody></table>
 
-- **1** Inhaltsübersicht geändert durch [Verordnung vom 23. Juli 2025](https://www.revosax.sachsen.de/vorschrift/21311) (SächsGVBl. S. 339)
+- **1** Inhaltsübersicht geändert durch [Verordnung vom 23. Juli 2025](./sn-21311-aend-saechsapopol.md) (SächsGVBl. S. 339)
 
-- **2** § 3 geändert durch [Verordnung vom 23. Juli 2025](https://www.revosax.sachsen.de/vorschrift/21311) (SächsGVBl. S. 339)
+- **2** § 3 geändert durch [Verordnung vom 23. Juli 2025](./sn-21311-aend-saechsapopol.md) (SächsGVBl. S. 339)
 
-- **3** § 4 geändert durch [Verordnung vom 23. Juli 2025](https://www.revosax.sachsen.de/vorschrift/21311) (SächsGVBl. S. 339)
+- **3** § 4 geändert durch [Verordnung vom 23. Juli 2025](./sn-21311-aend-saechsapopol.md) (SächsGVBl. S. 339)
 
-- **4** § 5 geändert durch [Verordnung vom 16. Juli 2026](https://www.revosax.sachsen.de/vorschrift/21627) (SächsGVBl. S. 245)
+- **4** § 5 geändert durch [Verordnung vom 16. Juli 2026](./sn-21627-2-aend-saechsapopol.md) (SächsGVBl. S. 245)
 
-- **5** § 6 geändert durch [Verordnung vom 23. Juli 2025](https://www.revosax.sachsen.de/vorschrift/21311) (SächsGVBl. S. 339)
+- **5** § 6 geändert durch [Verordnung vom 23. Juli 2025](./sn-21311-aend-saechsapopol.md) (SächsGVBl. S. 339)
 
-- **6** § 7 geändert durch [Verordnung vom 23. Juli 2025](https://www.revosax.sachsen.de/vorschrift/21311) (SächsGVBl. S. 339)
+- **6** § 7 geändert durch [Verordnung vom 23. Juli 2025](./sn-21311-aend-saechsapopol.md) (SächsGVBl. S. 339)
 
-- **7** § 8 geändert durch [Verordnung vom 16. Juli 2026](https://www.revosax.sachsen.de/vorschrift/21627) (SächsGVBl. S. 245)
+- **7** § 8 geändert durch [Verordnung vom 16. Juli 2026](./sn-21627-2-aend-saechsapopol.md) (SächsGVBl. S. 245)
 
-- **8** § 9 geändert durch [Verordnung vom 23. Juli 2025](https://www.revosax.sachsen.de/vorschrift/21311) (SächsGVBl. S. 339) und durch [Verordnung vom 16. Juli 2026](https://www.revosax.sachsen.de/vorschrift/21627) (SächsGVBl. S. 245)
+- **8** § 9 geändert durch [Verordnung vom 23. Juli 2025](./sn-21311-aend-saechsapopol.md) (SächsGVBl. S. 339) und durch [Verordnung vom 16. Juli 2026](./sn-21627-2-aend-saechsapopol.md) (SächsGVBl. S. 245)
 
-- **9** § 10 geändert durch [Verordnung vom 23. Juli 2025](https://www.revosax.sachsen.de/vorschrift/21311) (SächsGVBl. S. 339) und durch [Verordnung vom 16. Juli 2026](https://www.revosax.sachsen.de/vorschrift/21627) (SächsGVBl. S. 245)
+- **9** § 10 geändert durch [Verordnung vom 23. Juli 2025](./sn-21311-aend-saechsapopol.md) (SächsGVBl. S. 339) und durch [Verordnung vom 16. Juli 2026](./sn-21627-2-aend-saechsapopol.md) (SächsGVBl. S. 245)
 
-- **10** § 11 geändert durch [Verordnung vom 23. Juli 2025](https://www.revosax.sachsen.de/vorschrift/21311) (SächsGVBl. S. 339) und durch [Verordnung vom 16. Juli 2026](https://www.revosax.sachsen.de/vorschrift/21627) (SächsGVBl. S. 245)
+- **10** § 11 geändert durch [Verordnung vom 23. Juli 2025](./sn-21311-aend-saechsapopol.md) (SächsGVBl. S. 339) und durch [Verordnung vom 16. Juli 2026](./sn-21627-2-aend-saechsapopol.md) (SächsGVBl. S. 245)
 
-- **11** § 12 geändert durch [Verordnung vom 23. Juli 2025](https://www.revosax.sachsen.de/vorschrift/21311) (SächsGVBl. S. 339) und durch [Verordnung vom 16. Juli 2026](https://www.revosax.sachsen.de/vorschrift/21627) (SächsGVBl. S. 245)
+- **11** § 12 geändert durch [Verordnung vom 23. Juli 2025](./sn-21311-aend-saechsapopol.md) (SächsGVBl. S. 339) und durch [Verordnung vom 16. Juli 2026](./sn-21627-2-aend-saechsapopol.md) (SächsGVBl. S. 245)
 
-- **12** § 15 neu gefasst durch [Verordnung vom 16. Juli 2026](https://www.revosax.sachsen.de/vorschrift/21627) (SächsGVBl. S. 245)
+- **12** § 15 neu gefasst durch [Verordnung vom 16. Juli 2026](./sn-21627-2-aend-saechsapopol.md) (SächsGVBl. S. 245)
 
-- **13** § 16 geändert durch [Verordnung vom 23. Juli 2025](https://www.revosax.sachsen.de/vorschrift/21311) (SächsGVBl. S. 339) und durch [Verordnung vom 16. Juli 2026](https://www.revosax.sachsen.de/vorschrift/21627) (SächsGVBl. S. 245)
+- **13** § 16 geändert durch [Verordnung vom 23. Juli 2025](./sn-21311-aend-saechsapopol.md) (SächsGVBl. S. 339) und durch [Verordnung vom 16. Juli 2026](./sn-21627-2-aend-saechsapopol.md) (SächsGVBl. S. 245)
 
-- **14** § 17 geändert durch [Verordnung vom 23. Juli 2025](https://www.revosax.sachsen.de/vorschrift/21311) (SächsGVBl. S. 339) und durch [Verordnung vom 16. Juli 2026](https://www.revosax.sachsen.de/vorschrift/21627) (SächsGVBl. S. 245)
+- **14** § 17 geändert durch [Verordnung vom 23. Juli 2025](./sn-21311-aend-saechsapopol.md) (SächsGVBl. S. 339) und durch [Verordnung vom 16. Juli 2026](./sn-21627-2-aend-saechsapopol.md) (SächsGVBl. S. 245)
 
-- **15** § 18 geändert durch [Verordnung vom 23. Juli 2025](https://www.revosax.sachsen.de/vorschrift/21311) (SächsGVBl. S. 339) und durch [Verordnung vom 16. Juli 2026](https://www.revosax.sachsen.de/vorschrift/21627) (SächsGVBl. S. 245)
+- **15** § 18 geändert durch [Verordnung vom 23. Juli 2025](./sn-21311-aend-saechsapopol.md) (SächsGVBl. S. 339) und durch [Verordnung vom 16. Juli 2026](./sn-21627-2-aend-saechsapopol.md) (SächsGVBl. S. 245)
 
-- **16** § 19 geändert durch [Verordnung vom 23. Juli 2025](https://www.revosax.sachsen.de/vorschrift/21311) (SächsGVBl. S. 339)
+- **16** § 19 geändert durch [Verordnung vom 23. Juli 2025](./sn-21311-aend-saechsapopol.md) (SächsGVBl. S. 339)
 
-- **17** § 20 geändert durch [Verordnung vom 23. Juli 2025](https://www.revosax.sachsen.de/vorschrift/21311) (SächsGVBl. S. 339) und durch [Verordnung vom 16. Juli 2026](https://www.revosax.sachsen.de/vorschrift/21627) (SächsGVBl. S. 245)
+- **17** § 20 geändert durch [Verordnung vom 23. Juli 2025](./sn-21311-aend-saechsapopol.md) (SächsGVBl. S. 339) und durch [Verordnung vom 16. Juli 2026](./sn-21627-2-aend-saechsapopol.md) (SächsGVBl. S. 245)
 
-- **18** § 21 geändert durch [Verordnung vom 16. Juli 2026](https://www.revosax.sachsen.de/vorschrift/21627) (SächsGVBl. S. 245)
+- **18** § 21 geändert durch [Verordnung vom 16. Juli 2026](./sn-21627-2-aend-saechsapopol.md) (SächsGVBl. S. 245)
 
-- **19** § 23 neu gefasst durch [Verordnung vom 16. Juli 2026](https://www.revosax.sachsen.de/vorschrift/21627) (SächsGVBl. S. 245)
+- **19** § 23 neu gefasst durch [Verordnung vom 16. Juli 2026](./sn-21627-2-aend-saechsapopol.md) (SächsGVBl. S. 245)
 
-- **20** § 25 geändert durch [Verordnung vom 23. Juli 2025](https://www.revosax.sachsen.de/vorschrift/21311) (SächsGVBl. S. 339) und durch [Verordnung vom 16. Juli 2026](https://www.revosax.sachsen.de/vorschrift/21627) (SächsGVBl. S. 245)
+- **20** § 25 geändert durch [Verordnung vom 23. Juli 2025](./sn-21311-aend-saechsapopol.md) (SächsGVBl. S. 339) und durch [Verordnung vom 16. Juli 2026](./sn-21627-2-aend-saechsapopol.md) (SächsGVBl. S. 245)
 
-- **21** § 26 geändert durch [Verordnung vom 16. Juli 2026](https://www.revosax.sachsen.de/vorschrift/21627) (SächsGVBl. S. 245)
+- **21** § 26 geändert durch [Verordnung vom 16. Juli 2026](./sn-21627-2-aend-saechsapopol.md) (SächsGVBl. S. 245)
 
-- **22** § 27 geändert durch [Verordnung vom 16. Juli 2026](https://www.revosax.sachsen.de/vorschrift/21627) (SächsGVBl. S. 245)
+- **22** § 27 geändert durch [Verordnung vom 16. Juli 2026](./sn-21627-2-aend-saechsapopol.md) (SächsGVBl. S. 245)
 
-- **23** § 28 geändert durch [Verordnung vom 16. Juli 2026](https://www.revosax.sachsen.de/vorschrift/21627) (SächsGVBl. S. 245)
+- **23** § 28 geändert durch [Verordnung vom 16. Juli 2026](./sn-21627-2-aend-saechsapopol.md) (SächsGVBl. S. 245)
 
-- **24** § 30 geändert durch [Verordnung vom 16. Juli 2026](https://www.revosax.sachsen.de/vorschrift/21627) (SächsGVBl. S. 245)
+- **24** § 30 geändert durch [Verordnung vom 16. Juli 2026](./sn-21627-2-aend-saechsapopol.md) (SächsGVBl. S. 245)
 
-- **25** § 31 geändert durch [Verordnung vom 23. Juli 2025](https://www.revosax.sachsen.de/vorschrift/21311) (SächsGVBl. S. 339) und durch [Verordnung vom 16. Juli 2026](https://www.revosax.sachsen.de/vorschrift/21627) (SächsGVBl. S. 245)
+- **25** § 31 geändert durch [Verordnung vom 23. Juli 2025](./sn-21311-aend-saechsapopol.md) (SächsGVBl. S. 339) und durch [Verordnung vom 16. Juli 2026](./sn-21627-2-aend-saechsapopol.md) (SächsGVBl. S. 245)
 
-- **26** § 32 geändert durch [Verordnung vom 23. Juli 2025](https://www.revosax.sachsen.de/vorschrift/21311) (SächsGVBl. S. 339)
+- **26** § 32 geändert durch [Verordnung vom 23. Juli 2025](./sn-21311-aend-saechsapopol.md) (SächsGVBl. S. 339)
 
-- **27** § 39 neu gefasst durch [Verordnung vom 16. Juli 2026](https://www.revosax.sachsen.de/vorschrift/21627) (SächsGVBl. S. 245)
+- **27** § 39 neu gefasst durch [Verordnung vom 16. Juli 2026](./sn-21627-2-aend-saechsapopol.md) (SächsGVBl. S. 245)

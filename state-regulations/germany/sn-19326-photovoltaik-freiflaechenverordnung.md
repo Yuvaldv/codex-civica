@@ -18,13 +18,13 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Vom 2. September 2021
 
-- Auf Grund des § 37c Absatz 2 des [Erneuerbare-Energien-Gesetzes](https://www.revosax.sachsen.de/federal_laws/872/redirect) vom 21. Juli 2014 (BGBl. I S. 1066), der durch Artikel 11 Nummer 23 des Gesetzes vom 16. Juli 2021 (BGBl. I S. 3026) geändert worden ist, verordnet die Staatsregierung:
+- Auf Grund des § 37c Absatz 2 des [Erneuerbare-Energien-Gesetzes](../../laws/germany/eeg_2014.md) vom 21. Juli 2014 (BGBl. I S. 1066), der durch Artikel 11 Nummer 23 des Gesetzes vom 16. Juli 2021 (BGBl. I S. 3026) geändert worden ist, verordnet die Staatsregierung:
 
 ### § 1 Öffnung der Flächenkulisse
 
-- **(1)** <sup>1</sup>In Sachsen dürfen nach Maßgabe von Absatz 2 auch Gebote für Freiflächenanlagen auf Flächen nach § 37 Absatz 1 Nummer 2 Buchstabe h und i des [Erneuerbare-Energien-Gesetzes](https://www.revosax.sachsen.de/federal_laws/872/redirect) vom 21. Juli 2014 (BGBl. I S. 1066), das zuletzt durch Artikel 11 des Gesetzes vom 16. Juli 2021 (BGBl. I S. 3026) geändert worden ist, in der jeweils geltenden Fassung, bezuschlagt werden. <sup>2</sup>Ausgenommen sind Gebote für Anlagen auf Flächen, die als Natura-2000-Gebiet nach § 7 Absatz 1 Nummer 8 des Bundesnaturschutzgesetzes oder Nationales Naturmonument nach § 24 Absatz 4 des [Bundesnaturschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/860/redirect) geschützt sind.
+- **(1)** <sup>1</sup>In Sachsen dürfen nach Maßgabe von Absatz 2 auch Gebote für Freiflächenanlagen auf Flächen nach § 37 Absatz 1 Nummer 2 Buchstabe h und i des [Erneuerbare-Energien-Gesetzes](../../laws/germany/eeg_2014.md) vom 21. Juli 2014 (BGBl. I S. 1066), das zuletzt durch Artikel 11 des Gesetzes vom 16. Juli 2021 (BGBl. I S. 3026) geändert worden ist, in der jeweils geltenden Fassung, bezuschlagt werden. <sup>2</sup>Ausgenommen sind Gebote für Anlagen auf Flächen, die als Natura-2000-Gebiet nach § 7 Absatz 1 Nummer 8 des Bundesnaturschutzgesetzes oder Nationales Naturmonument nach § 24 Absatz 4 des [Bundesnaturschutzgesetzes](../../laws/germany/bnatschg_2009.md) geschützt sind.
 - **(2)** Wird erstmals durch einen Zuschlag zu einem Gebot nach Absatz 1 die Grenze von 180 Megawatt pro Kalenderjahr zu installierender Leistung erreicht oder überschritten, dürfen in diesem Kalenderjahr keine weiteren Gebote bezuschlagt werden (landesspezifische Zuschlagsgrenze).
-- **(3)** § 38a Absatz 1 Nummer 5 des [Erneuerbare-Energien-Gesetzes](https://www.revosax.sachsen.de/federal_laws/872/redirect) bleibt unberührt.
+- **(3)** § 38a Absatz 1 Nummer 5 des [Erneuerbare-Energien-Gesetzes](../../laws/germany/eeg_2014.md) bleibt unberührt.
 
 ### § 2 Inkrafttreten
 

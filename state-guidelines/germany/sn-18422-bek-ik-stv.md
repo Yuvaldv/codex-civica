@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Die Sächsische Staatskanzlei gibt das Inkrafttreten des folgenden Vertrages bekannt:
 
-- Der [Erste Staatsvertrag zur Änderung des Vertrags über die Errichtung des IT-Planungsrats und über die Grundlagen der Zusammenarbeit beim Einsatz der Informationstechnologie in den Verwaltungen von Bund und Ländern – Vertrag zur Ausführung von Artikel 91c GG](https://www.revosax.sachsen.de/vorschrift/18328) (SächsGVBl. 2019 S. 583) ist gemäß seinem Artikel 3 Absatz 1 am 1. Oktober 2019 in Kraft getreten.
+- Der [Erste Staatsvertrag zur Änderung des Vertrags über die Errichtung des IT-Planungsrats und über die Grundlagen der Zusammenarbeit beim Einsatz der Informationstechnologie in den Verwaltungen von Bund und Ländern – Vertrag zur Ausführung von Artikel 91c GG](../../state-laws/germany/sn-18328-aend-it-staatsvertrag.md) (SächsGVBl. 2019 S. 583) ist gemäß seinem Artikel 3 Absatz 1 am 1. Oktober 2019 in Kraft getreten.
 
 - Dresden, den 2. Oktober 2019
 

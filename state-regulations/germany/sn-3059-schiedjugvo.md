@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Rechtsbereinigt mit Stand vom 21. November 2026
 
-- Auf Grund von § 78 g Abs. 4 [Achtes Buch Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect) (  [SGB VIII](https://www.revosax.sachsen.de/federal_laws/355/redirect)) in der Fassung der Bekanntmachung vom 8. Dezember 1998 (BGBl. I S. 3546) wird verordnet:
+- Auf Grund von § 78 g Abs. 4 [Achtes Buch Sozialgesetzbuch](../../laws/germany/sgb_8.md) (  [SGB VIII](../../laws/germany/sgb_8.md)) in der Fassung der Bekanntmachung vom 8. Dezember 1998 (BGBl. I S. 3546) wird verordnet:
 
 ### § 1  Begriffsbestimmungen
 
@@ -33,7 +33,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 2  Einrichtung und Aufgabe der Schiedsstelle
 
-- Die beteiligten Organisationen (§ 1) richten für den Freistaat Sachsen eine Schiedsstelle ein; sie hat die in § 78 g Abs. 2 Satz 1 [SGB VIII](https://www.revosax.sachsen.de/federal_laws/355/redirect) genannte Aufgabe.
+- Die beteiligten Organisationen (§ 1) richten für den Freistaat Sachsen eine Schiedsstelle ein; sie hat die in § 78 g Abs. 2 Satz 1 [SGB VIII](../../laws/germany/sgb_8.md) genannte Aufgabe.
 
 ### § 3  Mitglieder der Schiedsstelle
 
@@ -80,18 +80,18 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 10  Antrag
 
-- <sup>1</sup>Das Schiedsverfahren ist gemäß § 78 g Abs. 2 Satz 1 [SGB VIII](https://www.revosax.sachsen.de/federal_laws/355/redirect) einzuleiten, wenn eine der Parteien die Entscheidung der Schiedsstelle bei der Geschäftsstelle schriftlich oder elektronisch beantragt. <sup>2</sup>Im Antrag sollen der Tag der Aufforderung zu Vertragsverhandlungen, die Ergebnisse der vorangegangenen Verhandlungen, ein bestimmtes Antragsbegehren und die Gegenstände angegeben werden, über die keine Einigung erreicht werden konnte.<sup>5</sup>
+- <sup>1</sup>Das Schiedsverfahren ist gemäß § 78 g Abs. 2 Satz 1 [SGB VIII](../../laws/germany/sgb_8.md) einzuleiten, wenn eine der Parteien die Entscheidung der Schiedsstelle bei der Geschäftsstelle schriftlich oder elektronisch beantragt. <sup>2</sup>Im Antrag sollen der Tag der Aufforderung zu Vertragsverhandlungen, die Ergebnisse der vorangegangenen Verhandlungen, ein bestimmtes Antragsbegehren und die Gegenstände angegeben werden, über die keine Einigung erreicht werden konnte.<sup>5</sup>
 
 ### § 11  Verfahren
 
 - **(1)** Der Vorsitzende bestimmt Zeit und Ort der Sitzungen und veranlasst die schriftliche oder elektronische Ladung der Parteien sowie der weiteren Mitglieder durch die Geschäftsstelle.
 - **(2)** <sup>1</sup>Die Ladungsfrist beträgt mindestens zwei Wochen; bei Eilbedürftigkeit kann der Vorsitzende eine kürzere Frist festlegen. <sup>2</sup>Die Ladung der weiteren Mitglieder enthält neben den Angaben von Ort und Zeit der Sitzung auch die Tagesordnung und die für die weiteren Mitglieder entscheidungserheblichen Unterlagen. <sup>3</sup>Die weiteren Mitglieder können verlangen, Einsicht in die vollständigen von den Parteien eingereichten Unterlagen zu nehmen.
 - **(3)** <sup>1</sup>Der Vorsitzende bereitet die Sitzungen vor und leitet sie. <sup>2</sup>Er wirkt zu jedem Zeitpunkt des Verfahrens auf eine gütliche Einigung hin.
-- **(4)** <sup>1</sup>Die Parteien sind bei der Ermittlung des Sachverhaltes zur Mitwirkung verpflichtet. <sup>2</sup>§ 20 und § 21 Abs. 1, 2 Satz 2 und 3, Abs. 3 Satz 1 bis 3 [Zehntes Buch Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/356/redirect) ( [SGB X](https://www.revosax.sachsen.de/federal_laws/356/redirect)) vom 18. August 1980 (BGBl. I S. 1469, 2218), zuletzt geändert durch Artikel 1a des Gesetzes vom 6. August 1998 (BGBl. I S. 2022, 2024), gelten entsprechend. <sup>3</sup>Eine Aussetzung des Schiedsverfahrens ist nur mit Zustimmung aller Parteien zulässig.<sup>6</sup>
+- **(4)** <sup>1</sup>Die Parteien sind bei der Ermittlung des Sachverhaltes zur Mitwirkung verpflichtet. <sup>2</sup>§ 20 und § 21 Abs. 1, 2 Satz 2 und 3, Abs. 3 Satz 1 bis 3 [Zehntes Buch Sozialgesetzbuch](../../laws/germany/sgb_10.md) ( [SGB X](../../laws/germany/sgb_10.md)) vom 18. August 1980 (BGBl. I S. 1469, 2218), zuletzt geändert durch Artikel 1a des Gesetzes vom 6. August 1998 (BGBl. I S. 2022, 2024), gelten entsprechend. <sup>3</sup>Eine Aussetzung des Schiedsverfahrens ist nur mit Zustimmung aller Parteien zulässig.<sup>6</sup>
 
 ### § 12  Ablehnung von Mitgliedern
 
-- **(1)** <sup>1</sup>Für den Ausschluss von der Mitwirkung an der Entscheidung und die Ablehnung von Mitgliedern gelten § 41 Nr. 1 bis 3, 5 und 6, §§ 42, 43 und § 44 Abs. 2 bis 4 der [Zivilprozeßordnung](https://www.revosax.sachsen.de/federal_laws/492/redirect) entsprechend. <sup>2</sup>Die Eigenschaft als gesetzlicher Vertreter eines Betroffenen und die vorangegangene Tätigkeit im Entgeltverfahren als Bevollmächtigter oder als Beistand einer Partei berechtigen nicht zur Ablehnung.
+- **(1)** <sup>1</sup>Für den Ausschluss von der Mitwirkung an der Entscheidung und die Ablehnung von Mitgliedern gelten § 41 Nr. 1 bis 3, 5 und 6, §§ 42, 43 und § 44 Abs. 2 bis 4 der [Zivilprozeßordnung](../../laws/germany/zpo.md) entsprechend. <sup>2</sup>Die Eigenschaft als gesetzlicher Vertreter eines Betroffenen und die vorangegangene Tätigkeit im Entgeltverfahren als Bevollmächtigter oder als Beistand einer Partei berechtigen nicht zur Ablehnung.
 - **(2)** <sup>1</sup>Das Ablehnungsgesuch ist bei der Schiedsstelle anzubringen, die hierüber entscheidet. <sup>2</sup>Anstelle des abgelehnten Mitglieds nimmt dessen Stellvertreter an der Beratung und Beschlussfassung über die Ablehnung teil. <sup>3</sup>Scheidet ein Mitglied durch Ablehnung aus, nimmt sein Stellvertreter am weiteren Verfahren teil.
 
 ### § 13  Beratung und Entscheidung
@@ -101,7 +101,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(3)** <sup>1</sup>Die Schiedsstelle entscheidet mit einfacher Stimmenmehrheit. <sup>2</sup>Jedes Mitglied hat eine Stimme; bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden. <sup>3</sup>Stimmenthaltung ist nicht zulässig.
 - **(4)** Die Beratung und Beschlussfassung erfolgt in Abwesenheit der Parteien.
 - **(5)** Die Entscheidung der Schiedsstelle, mit der die streitigen Gegenstände der Vereinbarung festgesetzt werden (Schiedsspruch), ist schriftlich zu erlassen, schriftlich zu begründen und den Parteien unverzüglich zuzustellen.
-- **(6)** <sup>1</sup>Die Parteien können zur Niederschrift der Schiedsstelle das Verfahren durch einen Vergleich beenden. <sup>2</sup>Der Antragsteller kann bis zur Bestandskraft der Entscheidung der Schiedsstelle seinen Antrag zurücknehmen; § 92 Abs. 1 der [Verwaltungsgerichtsordnung](https://www.revosax.sachsen.de/federal_laws/428/redirect) gilt entsprechend. <sup>3</sup>Im Falle des Vergleichs, der Antragsrücknahme oder der Erledigung des Antrags auf andere Weise entscheidet die Schiedsstelle nur über die Kosten gemäß § 14.
+- **(6)** <sup>1</sup>Die Parteien können zur Niederschrift der Schiedsstelle das Verfahren durch einen Vergleich beenden. <sup>2</sup>Der Antragsteller kann bis zur Bestandskraft der Entscheidung der Schiedsstelle seinen Antrag zurücknehmen; § 92 Abs. 1 der [Verwaltungsgerichtsordnung](../../laws/germany/vwgo.md) gilt entsprechend. <sup>3</sup>Im Falle des Vergleichs, der Antragsrücknahme oder der Erledigung des Antrags auf andere Weise entscheidet die Schiedsstelle nur über die Kosten gemäß § 14.
 
 ### § 14  Verfahrenskosten
 
@@ -121,7 +121,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 16  Entschädigung von Zeugen und Vergütung von Sachverständigen
 
-- Zeugen und Sachverständige, die auf Beschluss der Schiedsstelle hinzugezogen worden sind, erhalten von der Geschäftsstelle eine Entschädigung oder eine Vergütung nach dem Gesetz über die Vergütung von Sachverständigen, Dolmetscherinnen, Dolmetschern, Übersetzerinnen und Übersetzern sowie die Entschädigung von ehrenamtlichen Richterinnen, ehrenamtlichen Richtern, Zeuginnen, Zeugen und Dritten ( [Justizvergütungs- und -entschädigungsgesetz](https://www.revosax.sachsen.de/federal_laws/257/redirect) – [JVEG](https://www.revosax.sachsen.de/federal_laws/257/redirect)) vom 5. Mai 2004 (BGBl. I S. 18, 776), zuletzt geändert durch Artikel 18 Abs. 4 des Gesetzes vom 12. Dezember 2007 (BGBl. I S. 2840, 2859), in der jeweils geltenden Fassung. <sup>9</sup>
+- Zeugen und Sachverständige, die auf Beschluss der Schiedsstelle hinzugezogen worden sind, erhalten von der Geschäftsstelle eine Entschädigung oder eine Vergütung nach dem Gesetz über die Vergütung von Sachverständigen, Dolmetscherinnen, Dolmetschern, Übersetzerinnen und Übersetzern sowie die Entschädigung von ehrenamtlichen Richterinnen, ehrenamtlichen Richtern, Zeuginnen, Zeugen und Dritten ( [Justizvergütungs- und -entschädigungsgesetz](../../laws/germany/jveg.md) – [JVEG](../../laws/germany/jveg.md)) vom 5. Mai 2004 (BGBl. I S. 18, 776), zuletzt geändert durch Artikel 18 Abs. 4 des Gesetzes vom 12. Dezember 2007 (BGBl. I S. 2840, 2859), in der jeweils geltenden Fassung. <sup>9</sup>
 
 ### § 17  Geschäftsordnung
 

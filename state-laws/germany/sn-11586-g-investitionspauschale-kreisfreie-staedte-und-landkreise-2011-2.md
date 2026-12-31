@@ -18,7 +18,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## Gesetz über die Gewährung einer Investitionspauschale an die Kreisfreien Städte und Landkreise in den Jahren 2011 und 2012 sowie über die Gewährung einer Straßenbaupauschale
 
-- erlassen als Artikel 20 des Gesetzes begleitender Regelungen zum Doppelhaushalt 2011/2012 <br/> (Haushaltsbegleitgesetz 2011/2012 – [HBG 2011/2012](https://www.revosax.sachsen.de/Text.link?stid=14125))
+- erlassen als Artikel 20 des Gesetzes begleitender Regelungen zum Doppelhaushalt 2011/2012 <br/> (Haushaltsbegleitgesetz 2011/2012 – [HBG 2011/2012](../../state-regulations/germany/sn-14125-vo-aend-lsg-partheaue-machern.md))
 
 - Vom 15. Dezember 2010
 

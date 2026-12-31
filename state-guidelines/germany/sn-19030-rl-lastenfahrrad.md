@@ -37,7 +37,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **1.** Gefördert wird die Neuanschaffung von überwiegend im Freistaat Sachsen genutzten fabrikneuen Lastenfahrrädern sowie Lastenpedelecs. Die Lastenfahrräder und Lastenpedelecs können als baulich einspurige oder mehrspurige Fahrräder konstruiert sein und müssen eine Lasten-Zuladung von mindestens 40 Kilogramm (zuzüglich Fahrergewicht) ermöglichen.
 
-- **2.** Nicht zuwendungsfähig sind Elektrofahrräder, die die Voraussetzungen des § 63a Absatz 2 [Straßenverkehrs-Zulassungs-Ordnung](https://www.revosax.sachsen.de/federal_laws/880/redirect) vom 26. April 2012 (BGBl. I S. 679), die zuletzt durch Artikel 1 der Verordnung vom 26. November 2019 (BGBl. I S. 2015) geändert worden ist, in der jeweils gültigen Fassung, nicht erfüllen (sogenannte S-Pedelecs und E-Bikes), gebrauchte oder überwiegend aus gebrauchten Teilen gebaute Lastenfahrräder oder Lastenpedelecs sowie Prototypen. Lastenfahrräder und Lastenpedelecs mit einer möglichen Nutzlast von größer 150 kg (zuzüglich Fahrer) und/oder einem möglichen Transportvolumen von mehr als 1 m³ werden nicht gefördert.
+- **2.** Nicht zuwendungsfähig sind Elektrofahrräder, die die Voraussetzungen des § 63a Absatz 2 [Straßenverkehrs-Zulassungs-Ordnung](../../regulations/germany/stvzo_2012.md) vom 26. April 2012 (BGBl. I S. 679), die zuletzt durch Artikel 1 der Verordnung vom 26. November 2019 (BGBl. I S. 2015) geändert worden ist, in der jeweils gültigen Fassung, nicht erfüllen (sogenannte S-Pedelecs und E-Bikes), gebrauchte oder überwiegend aus gebrauchten Teilen gebaute Lastenfahrräder oder Lastenpedelecs sowie Prototypen. Lastenfahrräder und Lastenpedelecs mit einer möglichen Nutzlast von größer 150 kg (zuzüglich Fahrer) und/oder einem möglichen Transportvolumen von mehr als 1 m³ werden nicht gefördert.
 
 - **3.** Die Förderung erfolgt auf der Grundlage der zuwendungsfähigen Ausgaben. Zuwendungsfähig sind die Ausgaben für die Anschaffung des Lastenfahrrads oder Lastenpedelecs. Nicht zuwendungsfähig sind alle anderen Ausgaben, beispielsweise für Versand, Beratungsleistungen und Kosten, die keine Ausgaben sind. Liegt eine Berechtigung zum Vorsteuerabzug vor, sind Nettobeträge anzusetzen.
 
@@ -67,7 +67,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **2.** Über das Vermögen des Antragstellers darf bis zum Zeitpunkt der Auszahlung der Zuwendung kein Insolvenzverfahren beantragt oder eröffnet sein.
 
-- **3.** Die subventionserheblichen Tatsachen im Sinne des § 2 des [Subventionsgesetzes](https://www.revosax.sachsen.de/federal_laws/479/redirect) vom 29. Juli 1976 (BGBl. I S. 2034, 2037) in Verbindung mit § 264 des [Strafgesetzbuches](https://www.revosax.sachsen.de/federal_laws/372/redirect) in der Fassung der Bekanntmachung vom 13. November 1998 (BGBl. I S. 3322), das zuletzt durch Artikel 47 des Gesetzes vom 21. Dezember 2020 (BGBl. I S. 3096) geändert worden ist, sind im Antrag bezeichnet.
+- **3.** Die subventionserheblichen Tatsachen im Sinne des § 2 des [Subventionsgesetzes](../../laws/germany/subvg.md) vom 29. Juli 1976 (BGBl. I S. 2034, 2037) in Verbindung mit § 264 des [Strafgesetzbuches](../../laws/germany/stgb.md) in der Fassung der Bekanntmachung vom 13. November 1998 (BGBl. I S. 3322), das zuletzt durch Artikel 47 des Gesetzes vom 21. Dezember 2020 (BGBl. I S. 3096) geändert worden ist, sind im Antrag bezeichnet.
 
 ## VI. Verfahren
 

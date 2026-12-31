@@ -38,7 +38,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 2  Stiftungszweck
 
-- **(1)** <sup>1</sup>Die Stiftung fördert die Behindertenselbsthilfe im Freistaat Sachsen. <sup>2</sup>Sie verfolgt ausschließlich und unmittelbar gemeinnützige und mildtätige Zwecke im Sinne der [Abgabenordnung](https://www.revosax.sachsen.de/federal_laws/53/redirect).
+- **(1)** <sup>1</sup>Die Stiftung fördert die Behindertenselbsthilfe im Freistaat Sachsen. <sup>2</sup>Sie verfolgt ausschließlich und unmittelbar gemeinnützige und mildtätige Zwecke im Sinne der [Abgabenordnung](../../laws/germany/ao_1977.md).
 - **(2)** Der Stiftungszweck wird verwirklicht durch Stiftungsleistungen zur Förderung von Vorhaben im Bereich der Behindertenselbsthilfe, insbesondere zur
   - **1.** Vergabe von einmaligen Zuwendungen an Schwerbehinderte, wenn andere Hilfsmöglichkeiten nicht ausreichen, persönliche Notlagen abzuwenden,
   - **2.** Förderung des Erlernens der Gebärdensprache und des Einsatzes von Dolmetschern für Hör- und Sprachbehinderte,

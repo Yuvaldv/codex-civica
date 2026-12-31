@@ -20,11 +20,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Rechtsbereinigt mit Stand vom 1. August 2008
 
-- Es wird verordnet aufgrund von § 26 Abs. 1 Satz 4 des Gesetzes über die Sicherstellung von Leistungen auf dem Gebiet der Wasserwirtschaft für Zwecke der Verteidigung ( [Wassersicherstellungsgesetz](https://www.revosax.sachsen.de/federal_laws/547/redirect)) vom 24. August 1965 (BGBl. I S. 1225, 1817), das zuletzt durch Artikel 20 des Gesetzes vom 3. Mai 2000 (BGBl. I S. 632, 634) geändert worden ist:
+- Es wird verordnet aufgrund von § 26 Abs. 1 Satz 4 des Gesetzes über die Sicherstellung von Leistungen auf dem Gebiet der Wasserwirtschaft für Zwecke der Verteidigung ( [Wassersicherstellungsgesetz](../../laws/germany/wassig.md)) vom 24. August 1965 (BGBl. I S. 1225, 1817), das zuletzt durch Artikel 20 des Gesetzes vom 3. Mai 2000 (BGBl. I S. 632, 634) geändert worden ist:
 
 ### § 1
 
-- Zuständige Behörde im Sinne des [Wassersicherstellungsgesetzes](https://www.revosax.sachsen.de/federal_laws/547/redirect) ist die obere Wasserbehörde.  <sup>1</sup>
+- Zuständige Behörde im Sinne des [Wassersicherstellungsgesetzes](../../laws/germany/wassig.md) ist die obere Wasserbehörde.  <sup>1</sup>
 
 ### § 2
 

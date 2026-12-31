@@ -25,8 +25,8 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 1  Zuständigkeit
 
 - **(1)** Zuständig für die Ausführung
-  - **1.** des Teils 5 des [Gesetzes über die Umweltverträglichkeitsprüfung](https://www.revosax.sachsen.de/federal_laws/413/redirect) ([UVPG](https://www.revosax.sachsen.de/federal_laws/413/redirect)) in der Fassung der Bekanntmachung vom 25. Juni 2005 (BGBl. I S. 1757, 2797), das zuletzt durch Artikel 2 des Gesetzes vom 23. Oktober 2007 (BGBl. I S. 2470) geändert worden ist, in der jeweils geltenden Fassung, sowie
-  - **2.** der Aufgaben nach den aufgrund von § 21 Abs. 4 Satz 1 [UVPG](https://www.revosax.sachsen.de/federal_laws/413/redirect) erlassenen Verordnungen
+  - **1.** des Teils 5 des [Gesetzes über die Umweltverträglichkeitsprüfung](../../laws/germany/uvpg.md) ([UVPG](../../laws/germany/uvpg.md)) in der Fassung der Bekanntmachung vom 25. Juni 2005 (BGBl. I S. 1757, 2797), das zuletzt durch Artikel 2 des Gesetzes vom 23. Oktober 2007 (BGBl. I S. 2470) geändert worden ist, in der jeweils geltenden Fassung, sowie
+  - **2.** der Aufgaben nach den aufgrund von § 21 Abs. 4 Satz 1 [UVPG](../../laws/germany/uvpg.md) erlassenen Verordnungen
 - ist die Landesdirektion Sachsen.
 - **(2)** Bei Durchführung eines Planfeststellungsverfahrens ist die Planfeststellungsbehörde zugleich Anhörungsbehörde.<sup>1</sup>
 

@@ -31,7 +31,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 2 Zweck und Mittelverwendung des Fonds
 
 - **(1)** <sup>1</sup>Aus dem Fonds werden die Beseitigung der Folgen und die Vorbeugung weiterer Schäden der im Jahre 2020 ausgebrochenen COVID-19-Pandemie finanziert. <sup>2</sup>Hierzu gehören
-  - **1.** Leistungen und Ansprüche nach dem [Infektionsschutzgesetz](https://www.revosax.sachsen.de/federal_laws/476/redirect) vom 20. Juli 2000 (BGBl. I S. 1045), das zuletzt durch Artikel 3 des Gesetzes vom 27. März 2020 (BGBl. I S. 587) geändert worden ist, in der jeweils geltenden Fassung, sowie Leistungen und Ansprüche, die auf Maßnahmen des [Infektionsschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/476/redirect) zurückzuführen sind,
+  - **1.** Leistungen und Ansprüche nach dem [Infektionsschutzgesetz](../../laws/germany/ifsg.md) vom 20. Juli 2000 (BGBl. I S. 1045), das zuletzt durch Artikel 3 des Gesetzes vom 27. März 2020 (BGBl. I S. 587) geändert worden ist, in der jeweils geltenden Fassung, sowie Leistungen und Ansprüche, die auf Maßnahmen des [Infektionsschutzgesetzes](../../laws/germany/ifsg.md) zurückzuführen sind,
   - **2.** Maßnahmen zur Stärkung des Gesundheitswesens und zum Schutz vulnerabler Gruppen,
   - **3.** Maßnahmen zur Stabilisierung der sächsischen Wirtschaft und Landwirtschaft,
   - **4.** Maßnahmen zur Unterstützung der sächsischen Kommunen (Gemeinden, Städte und Landkreise),
@@ -89,7 +89,7 @@ generated_by: "pipeline/germany/saxony.py"
 - Der Ministerpräsident<br/>Michael Kretschmer
 - Der Staatsminister der Finanzen<br/>Hartmut Vorjohann
   - **1** § 2 geändert durch [Artikel 2 des Gesetzes vom 20. Dezember 2022](https://www.revosax.sachsen.de/vorschrift/19790#a2) (SächsGVBl. S. 705) und durch [Artikel 5 des Gesetzes vom 27. Juni 2025](https://www.revosax.sachsen.de/vorschrift/21249#a5) (SächsGVBl. S. 285)
-  - **2** § 4 geändert durch [Gesetz vom 23. März 2022](https://www.revosax.sachsen.de/vorschrift/19568) (SächsGVBl. S. 250), durch [Artikel 2 des Gesetzes vom 20. Dezember 2022](https://www.revosax.sachsen.de/vorschrift/19790#a2) (SächsGVBl. S. 705) und durch [Artikel 5 des Gesetzes vom 27. Juni 2025](https://www.revosax.sachsen.de/vorschrift/21249#a5) (SächsGVBl. S. 285)
+  - **2** § 4 geändert durch [Gesetz vom 23. März 2022](./sn-19568-aend-saechscorbg.md) (SächsGVBl. S. 250), durch [Artikel 2 des Gesetzes vom 20. Dezember 2022](https://www.revosax.sachsen.de/vorschrift/19790#a2) (SächsGVBl. S. 705) und durch [Artikel 5 des Gesetzes vom 27. Juni 2025](https://www.revosax.sachsen.de/vorschrift/21249#a5) (SächsGVBl. S. 285)
   - **3** § 6 geändert durch [Artikel 2 des Gesetzes vom 20. Dezember 2022](https://www.revosax.sachsen.de/vorschrift/19790#a2) (SächsGVBl. S. 705)" und durch [Artikel 5 des Gesetzes vom 27. Juni 2025](https://www.revosax.sachsen.de/vorschrift/21249#a5) (SächsGVBl. S. 285)
   - **4** § 7 geändert durch [Artikel 2 des Gesetzes vom 20. Dezember 2022](https://www.revosax.sachsen.de/vorschrift/19790#a2) (SächsGVBl. S. 705) und durch [Artikel 5 des Gesetzes vom 27. Juni 2025](https://www.revosax.sachsen.de/vorschrift/21249#a5) (SächsGVBl. S. 285)
   - **5** § 8 eingefügt durch [Artikel 5 des Gesetzes vom 27. Juni 2025](https://www.revosax.sachsen.de/vorschrift/21249#a5) (SächsGVBl. S. 285)

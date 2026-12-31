@@ -138,14 +138,14 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 4 Amtseid
 
 - **(1)** Die Mitglieder des Verfassungsgerichtshofes leisten vor Aufnahme ihres Amtes in öffentlicher Sitzung des Landtages folgenden Eid:
-  - „Ich schwöre, das Richteramt getreu dem [Grundgesetz](https://www.revosax.sachsen.de/federal_laws/215/redirect) für die Bundesrepublik Deutschland, getreu der [Verfassung des Freistaates Sachsen](./sn-3975-verfassung.md) und getreu dem Gesetz auszuüben, nach bestem Wissen und Gewissen ohne Ansehen der Person zu urteilen und nur der Wahrheit und Gerechtigkeit zu dienen.“
+  - „Ich schwöre, das Richteramt getreu dem [Grundgesetz](../../laws/germany/gg.md) für die Bundesrepublik Deutschland, getreu der [Verfassung des Freistaates Sachsen](./sn-3975-verfassung.md) und getreu dem Gesetz auszuüben, nach bestem Wissen und Gewissen ohne Ansehen der Person zu urteilen und nur der Wahrheit und Gerechtigkeit zu dienen.“
 - **(2)** <sup>1</sup>Der Eid kann auch mit der Beteuerung „So wahr mir Gott helfe“ geleistet werden. <sup>2</sup>Bekennt sich ein Mitglied des Verfassungsgerichtshofes zu einer Religionsgemeinschaft, deren Angehörigen das Gesetz die Verwendung einer anderen Beteuerungsformel gestattet, so kann es diese gebrauchen.
 - **(3)** Im Falle der Wiederwahl bedarf es keiner erneuten Vereidigung.
 
 ### § 5 Rechtsstellung
 
 - **(1)** Die Mitglieder des Verfassungsgerichtshofes sind als Richter unabhängig und nur dem Gesetz unterworfen.
-- **(2)** <sup>1</sup>Die berufsrichterlichen Mitglieder des Verfassungsgerichtshofes üben die Tätigkeit im Verfassungsgerichtshof als Nebenamt aus. <sup>2</sup>Die Vorschriften des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect) und des [Richtergesetzes des Freistaates Sachsen](./sn-2674-saechsisches-richtergesetz.md) gelten auch für ihre Tätigkeit beim Verfassungsgerichtshof, soweit in diesem Gesetz nichts anderes bestimmt ist. <sup>3</sup>Die anderen Mitglieder des Verfassungsgerichtshofes sind ehrenamtlich tätig.
+- **(2)** <sup>1</sup>Die berufsrichterlichen Mitglieder des Verfassungsgerichtshofes üben die Tätigkeit im Verfassungsgerichtshof als Nebenamt aus. <sup>2</sup>Die Vorschriften des [Deutschen Richtergesetzes](../../laws/germany/drig.md) und des [Richtergesetzes des Freistaates Sachsen](./sn-2674-saechsisches-richtergesetz.md) gelten auch für ihre Tätigkeit beim Verfassungsgerichtshof, soweit in diesem Gesetz nichts anderes bestimmt ist. <sup>3</sup>Die anderen Mitglieder des Verfassungsgerichtshofes sind ehrenamtlich tätig.
 - **(3)** <sup>1</sup>Die Mitglieder des Verfassungsgerichtshofes können nur nach den für Richter im Landesdienst geltenden Vorschriften vorläufig und endgültig ihres Amtes enthoben werden. <sup>2</sup>Einleitungsbehörde ist die Staatsregierung. <sup>3</sup>Die dienstgerichtliche Entscheidung trifft der Verfassungsgerichtshof. <sup>4</sup>Die Amtsenthebung bedarf der Mehrheit von zwei Dritteln der Mitglieder des Verfassungsgerichtshofes; dabei wirkt anstelle des betroffenen Mitglieds dessen Stellvertreter mit.
 
 ### § 6 Beendigung der Amtszeit
@@ -167,7 +167,7 @@ generated_by: "pipeline/germany/saxony.py"
 - Der Verfassungsgerichtshof entscheidet
   - **1.** über die Auslegung der [Verfassung des Freistaates Sachsen](./sn-3975-verfassung.md) aus Anlass von Streitigkeiten über den Umfang der Rechte und Pflichten eines obersten Staatsorgans oder anderer Beteiligter, die durch die [Verfassung des Freistaates Sachsen](./sn-3975-verfassung.md) oder in der Geschäftsordnung des Landtages oder der Staatsregierung mit eigener Zuständigkeit ausgestattet sind (Artikel 81 Absatz 1 Nummer 1 der [Verfassung des Freistaates Sachsen](https://www.revosax.sachsen.de/vorschrift/3975#a81));
   - **2.** bei Zweifeln oder Meinungsverschiedenheiten über die Vereinbarkeit von Landesrecht mit der Verfassung des Freistaates Sachsen (Artikel 81 Absatz 1 Nummer 2 der [Verfassung des Freistaates Sachsen](https://www.revosax.sachsen.de/vorschrift/3975#a81));
-  - **3.** über die Vereinbarkeit eines Landesgesetzes mit der [Verfassung des Freistaates Sachsen](./sn-3975-verfassung.md), nachdem ein Gericht das Verfahren gemäß Artikel 100 Absatz 1 des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) ausgesetzt hat (Artikel 81 Absatz 1 Nummer 3 der [Verfassung des Freistaates Sachsen](https://www.revosax.sachsen.de/vorschrift/3975#a81));
+  - **3.** über die Vereinbarkeit eines Landesgesetzes mit der [Verfassung des Freistaates Sachsen](./sn-3975-verfassung.md), nachdem ein Gericht das Verfahren gemäß Artikel 100 Absatz 1 des [Grundgesetzes](../../laws/germany/gg.md) ausgesetzt hat (Artikel 81 Absatz 1 Nummer 3 der [Verfassung des Freistaates Sachsen](https://www.revosax.sachsen.de/vorschrift/3975#a81));
   - **4.** über Verfassungsbeschwerden, die von jeder Person erhoben werden können, die sich durch die öffentliche Gewalt in einem ihrer in der [Verfassung des Freistaates Sachsen](./sn-3975-verfassung.md) niedergelegten Grundrechte (Artikel 4, 14 bis 38, 41, 78, 91, 102, 105 und 107 der [Verfassung des Freistaates Sachsen](./sn-3975-verfassung.md)) verletzt fühlt (Artikel 81 Absatz 1 Nummer 4 der [Verfassung des Freistaates Sachsen](https://www.revosax.sachsen.de/vorschrift/3975#a81));
   - **5.** über Beschwerden gegen Entscheidungen des Landtages im Wahlprüfungsverfahren (Artikel 45 Absatz 2 der [Verfassung des Freistaates Sachsen](https://www.revosax.sachsen.de/vorschrift/3975#a45));
   - **5a.** über Untätigkeit im Wahlprüfungsverfahren;
@@ -190,7 +190,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 10 Anwendbarkeit des Verfahrensrechts des Bundesverfassungsgerichts, Geschäftsordnung
 
-- **(1)** Soweit in diesem Gesetz nichts anderes bestimmt ist, sind auf das Verfahren vor dem Verfassungsgerichtshof die allgemeinen Verfahrensvorschriften des [Bundesverfassungsgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/800/redirect) in der Fassung der Bekanntmachung vom 11. August 1993 (BGBl. I S. 1473), das zuletzt durch Artikel 1 des Gesetzes vom 18. Juli 2017 (BGBl. I S. 2730) geändert worden ist, in der jeweils geltenden Fassung, entsprechend anzuwenden.
+- **(1)** Soweit in diesem Gesetz nichts anderes bestimmt ist, sind auf das Verfahren vor dem Verfassungsgerichtshof die allgemeinen Verfahrensvorschriften des [Bundesverfassungsgerichtsgesetzes](../../laws/germany/bverfgg.md) in der Fassung der Bekanntmachung vom 11. August 1993 (BGBl. I S. 1473), das zuletzt durch Artikel 1 des Gesetzes vom 18. Juli 2017 (BGBl. I S. 2730) geändert worden ist, in der jeweils geltenden Fassung, entsprechend anzuwenden.
 - **(2)** Soweit in diesem Gesetz nichts anderes bestimmt ist, regelt der Verfassungsgerichtshof sein Verfahren und seinen Geschäftsgang durch eine Geschäftsordnung, die im Sächsischen Gesetz- und Verordnungsblatt zu veröffentlichen ist.
 
 ### § 10a Elektronische Kommunikation; Verordnungsermächtigung
@@ -199,11 +199,11 @@ generated_by: "pipeline/germany/saxony.py"
 - **(2)** <sup>1</sup>Das elektronische Dokument muss für die Bearbeitung durch den Verfassungsgerichtshof geeignet sein. <sup>2</sup>Das Sächsische Staatsministerium der Justiz bestimmt durch Rechtsverordnung technische Rahmenbedingungen für die Übermittlung und die Eignung zur Bearbeitung durch das Gericht.
 - **(3)** <sup>1</sup>Das elektronische Dokument muss mit einer qualifizierten elektronischen Signatur der verantwortenden Person versehen sein oder von der verantwortenden Person signiert und auf einem sicheren Übermittlungsweg eingereicht werden. <sup>2</sup>Satz 1 gilt nicht für Anlagen, die dem Dokument beigefügt sind.
 - **(4)** <sup>1</sup>Sichere Übermittlungswege sind
-  - **1.** der Postfach- und Versanddienst eines De-Mail-Kontos, wenn die Absenderin oder der Absender bei Versand der Nachricht sicher im Sinne des § 4 Absatz 1 Satz 2 des [De-Mail-Gesetzes](https://www.revosax.sachsen.de/federal_laws/1019/redirect) vom 28. April 2011 (BGBl. I S. 666), das zuletzt durch Artikel 3 des Gesetzes vom 18. Juli 2017 (BGBl. I S. 2745) geändert worden ist, in der jeweils geltenden Fassung, angemeldet ist und er sich die sichere Anmeldung gemäß § 5 Absatz 5 des [De-Mail-Gesetzes](https://www.revosax.sachsen.de/federal_laws/1019/redirect) bestätigen lässt,
-  - **2.** der Übermittlungsweg zwischen den besonderen elektronischen Anwaltspostfächern nach den §§ 31a und 31b der [Bundesrechtsanwaltsordnung](https://www.revosax.sachsen.de/federal_laws/958/redirect) in der im Bundesgesetzblatt Teil III, Gliederungsnummer 303-8, veröffentlichten bereinigten Fassung, die zuletzt durch Artikel 1 des Gesetzes vom 17. Januar 2024 (BGBl. 2024 I Nr. 12) geändert worden ist, in der jeweils geltenden Fassung, oder einem entsprechenden, auf gesetzlicher Grundlage errichteten elektronischen Postfach und der elektronischen Poststelle des Gerichts,
+  - **1.** der Postfach- und Versanddienst eines De-Mail-Kontos, wenn die Absenderin oder der Absender bei Versand der Nachricht sicher im Sinne des § 4 Absatz 1 Satz 2 des [De-Mail-Gesetzes](../../laws/germany/de-mail-g.md) vom 28. April 2011 (BGBl. I S. 666), das zuletzt durch Artikel 3 des Gesetzes vom 18. Juli 2017 (BGBl. I S. 2745) geändert worden ist, in der jeweils geltenden Fassung, angemeldet ist und er sich die sichere Anmeldung gemäß § 5 Absatz 5 des [De-Mail-Gesetzes](../../laws/germany/de-mail-g.md) bestätigen lässt,
+  - **2.** der Übermittlungsweg zwischen den besonderen elektronischen Anwaltspostfächern nach den §§ 31a und 31b der [Bundesrechtsanwaltsordnung](../../laws/germany/brao.md) in der im Bundesgesetzblatt Teil III, Gliederungsnummer 303-8, veröffentlichten bereinigten Fassung, die zuletzt durch Artikel 1 des Gesetzes vom 17. Januar 2024 (BGBl. 2024 I Nr. 12) geändert worden ist, in der jeweils geltenden Fassung, oder einem entsprechenden, auf gesetzlicher Grundlage errichteten elektronischen Postfach und der elektronischen Poststelle des Gerichts,
   - **3.** der Übermittlungsweg zwischen einem nach Durchführung eines Identifizierungsverfahrens eingerichteten Postfach einer Behörde oder einer juristischen Person des öffentlichen Rechts und der elektronischen Poststelle des Verfassungsgerichtshofes,
   - **4.** der Übermittlungsweg zwischen einem nach Durchführung eines Identifizierungsverfahrens eingerichteten elektronischen Postfach einer natürlichen oder juristischen Person oder einer sonstigen Vereinigung und der elektronischen Poststelle des Gerichts,
-  - **5.** der Übermittlungsweg zwischen einem nach Durchführung eines Identifizierungsverfahrens genutzten Postfach- und Versanddienst eines Nutzerkontos im Sinne des § 2 Absatz 5 des [Onlinezugangsgesetzes](https://www.revosax.sachsen.de/federal_laws/1059/redirect) in der Fassung vom 14. August 2017 (BGBl. I S. 3122, 3138), das zuletzt durch Artikel 16 des Gesetzes vom 28. Juni 2021 (BGBl. I S. 2250; 2023 I Nr. 230) geändert worden ist, in der jeweils geltenden Fassung, und der elektronischen Poststelle des Gerichts,
+  - **5.** der Übermittlungsweg zwischen einem nach Durchführung eines Identifizierungsverfahrens genutzten Postfach- und Versanddienst eines Nutzerkontos im Sinne des § 2 Absatz 5 des [Onlinezugangsgesetzes](../../laws/germany/ozg.md) in der Fassung vom 14. August 2017 (BGBl. I S. 3122, 3138), das zuletzt durch Artikel 16 des Gesetzes vom 28. Juni 2021 (BGBl. I S. 2250; 2023 I Nr. 230) geändert worden ist, in der jeweils geltenden Fassung, und der elektronischen Poststelle des Gerichts,
   - **6.** sonstige bundeseinheitliche Übermittlungswege, die durch Rechtsverordnung der Bundesregierung mit Zustimmung des Bundesrates festgelegt wurden, bei denen die Authentizität und Integrität der Daten sowie die Barrierefreiheit gewährleistet sind.
 - <sup>2</sup>Das Nähere zu den Übermittlungswegen gemäß Satz 1 Nummer 3 bis 5 regelt die Rechtsverordnung nach Absatz 2 Satz 2.
 - **(5)** <sup>1</sup>Ein elektronisches Dokument ist eingegangen, sobald es auf der für den Empfang bestimmten Einrichtung des Verfassungsgerichtshofes gespeichert ist. <sup>2</sup>Der Absenderin oder dem Absender ist eine automatisierte Bestätigung über den Zeitpunkt des Eingangs zu erteilen.
@@ -220,11 +220,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 12 Zeuginnen oder Zeugen und Sachverständige
 
-- Für die Vernehmung von Zeuginnen und Zeugen und Sachverständigen gelten in den Fällen des § 7 Nummer 9 die Vorschriften der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect), in den übrigen Fällen die Vorschriften der [Zivilprozessordnung](https://www.revosax.sachsen.de/federal_laws/492/redirect) entsprechend.
+- Für die Vernehmung von Zeuginnen und Zeugen und Sachverständigen gelten in den Fällen des § 7 Nummer 9 die Vorschriften der [Strafprozessordnung](../../laws/germany/stpo.md), in den übrigen Fällen die Vorschriften der [Zivilprozessordnung](../../laws/germany/zpo.md) entsprechend.
 
 ### § 13 Kein Sondervotum \[zu § 30 Absatz 2 des Bundesverfassungsgerichtsgesetzes\]
 
-- § 30 Absatz 2 des [Bundesverfassungsgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/800/redirect) findet keine Anwendung.
+- § 30 Absatz 2 des [Bundesverfassungsgerichtsgesetzes](../../laws/germany/bverfgg.md) findet keine Anwendung.
 
 ### § 14 Verbindlichkeit der Entscheidungen \[anstatt § 31 des Bundesverfassungsgerichtsgesetzes\]
 
@@ -238,7 +238,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 16 Kosten und Auslagenerstattung \[anstatt §§ 34 und 34a des Bundesverfassungsgerichtsgesetzes\]
 
-- **(1)** <sup>1</sup>Das Verfahren des Verfassungsgerichtshofes ist kostenfrei. <sup>2</sup>§ 34 Absatz 2 und 3 des [Bundesverfassungsgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/800/redirect) findet keine Anwendung.
+- **(1)** <sup>1</sup>Das Verfahren des Verfassungsgerichtshofes ist kostenfrei. <sup>2</sup>§ 34 Absatz 2 und 3 des [Bundesverfassungsgerichtsgesetzes](../../laws/germany/bverfgg.md) findet keine Anwendung.
 - **(2)** Erweist sich im Verfahren nach § 7 Nummer 9 der Antrag auf Aberkennung des Mandats oder Amtes als unbegründet, so sind der Angeklagten oder dem Angeklagten die notwendigen Auslagen einschließlich der Kosten der Verteidigung zu erstatten.
 - **(3)** Erweist sich eine Verfassungsbeschwerde als begründet, so sind der Beschwerdeführerin oder dem Beschwerdeführer die notwendigen Auslagen ganz oder teilweise zu erstatten.
 - **(4)** In den übrigen Fällen kann der Verfassungsgerichtshof volle oder teilweise Erstattung der notwendigen Auslagen anordnen.
@@ -286,7 +286,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 24 Wirkungen der Entscheidung
 
-- Für die Wirkungen der Entscheidung gilt § 79 des [Bundesverfassungsgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/800/redirect) entsprechend.
+- Für die Wirkungen der Entscheidung gilt § 79 des [Bundesverfassungsgerichtsgesetzes](../../laws/germany/bverfgg.md) entsprechend.
 
 ### Dritter Abschnitt Verfahren in den Fällen des § 7 Nummer 3 (konkrete Normenkontrolle)
 
@@ -301,7 +301,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(1)** Die §§ 22 bis 24 gelten entsprechend.
 - **(2)** Die in § 22 genannten Verfassungsorgane können in jeder Lage des Verfahrens beitreten.
 - **(3)** Der Verfassungsgerichtshof gibt auch den Beteiligten des Verfahrens vor dem Gericht, das den Antrag gestellt hat, Gelegenheit zur Äußerung; er lädt sie zur mündlichen Verhandlung und erteilt den anwesenden Prozessbevollmächtigten das Wort.
-- **(4)** § 82 Absatz 4 des [Bundesverfassungsgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/800/redirect) findet mit der Maßgabe Anwendung, dass die Ersuchen an oberste Landesgerichte ergehen können.
+- **(4)** § 82 Absatz 4 des [Bundesverfassungsgerichtsgesetzes](../../laws/germany/bverfgg.md) findet mit der Maßgabe Anwendung, dass die Ersuchen an oberste Landesgerichte ergehen können.
 - **(5)** Der Verfassungsgerichtshof entscheidet nur über die Rechtsfrage.
 
 ### Vierter Abschnitt Verfahren in den Fällen des § 7 Nummer 4 (Verfassungsbeschwerde)
@@ -336,7 +336,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** <sup>1</sup>Wird der Verfassungsbeschwerde stattgegeben, so ist in der Entscheidung festzustellen, welche Vorschrift der [Verfassung des Freistaates Sachsen](./sn-3975-verfassung.md) durch welche Handlung oder Unterlassung verletzt wurde. <sup>2</sup>Der Verfassungsgerichtshof kann zugleich aussprechen, dass auch jede Wiederholung der beanstandeten Maßnahme die [Verfassung des Freistaates Sachsen](./sn-3975-verfassung.md) verletzt.
 - **(2)** Wird der Verfassungsbeschwerde gegen eine Entscheidung stattgegeben, so hebt der Verfassungsgerichtshof die Entscheidung auf, in den Fällen des § 27 Absatz 2 verweist er die Sache an ein zuständiges Gericht zurück.
-- **(3)** <sup>1</sup>Wird der Verfassungsbeschwerde gegen ein Gesetz stattgegeben, so ist das Gesetz für nichtig zu erklären. <sup>2</sup>Das gleiche gilt, wenn der Verfassungsbeschwerde gemäß Absatz 2 stattgegeben wird, weil die aufgehobene Entscheidung auf einem verfassungswidrigen Gesetz beruht. <sup>3</sup>§ 79 des [Bundesverfassungsgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/800/redirect) gilt entsprechend.
+- **(3)** <sup>1</sup>Wird der Verfassungsbeschwerde gegen ein Gesetz stattgegeben, so ist das Gesetz für nichtig zu erklären. <sup>2</sup>Das gleiche gilt, wenn der Verfassungsbeschwerde gemäß Absatz 2 stattgegeben wird, weil die aufgehobene Entscheidung auf einem verfassungswidrigen Gesetz beruht. <sup>3</sup>§ 79 des [Bundesverfassungsgerichtsgesetzes](../../laws/germany/bverfgg.md) gilt entsprechend.
 - **(4)** Bleibt die Verfassungsbeschwerde ohne Erfolg, weil sie unzulässig oder offensichtlich unbegründet ist oder der Verfassungsgerichtshof die für ihre Beurteilung erhebliche verfassungsrechtliche Frage bereits entschieden hat, so genügt zur Begründung des Beschlusses der Hinweis auf den maßgeblichen rechtlichen Gesichtspunkt.
 
 ### Fünfter Abschnitt Verfahren in den Fällen des § 7 Nummer 5 und 5a (Wahlprüfungsbeschwerde und Untätigkeit im Wahlprüfungsverfahren)
@@ -404,11 +404,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 40 Vertretung der Anklage
 
-- <sup>1</sup>Der Landtag bestimmt, wer die Anklage vor dem Verfassungsgerichtshof vertritt. <sup>2</sup>§ 22 des [Bundesverfassungsgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/800/redirect) findet entsprechende Anwendung.
+- <sup>1</sup>Der Landtag bestimmt, wer die Anklage vor dem Verfassungsgerichtshof vertritt. <sup>2</sup>§ 22 des [Bundesverfassungsgerichtsgesetzes](../../laws/germany/bverfgg.md) findet entsprechende Anwendung.
 
 #### § 41 Vorbereitung der Verhandlung
 
-- **(1)** <sup>1</sup>Die Präsidentin oder der Präsident des Verfassungsgerichtshofes kann nach Anhörung der Berichterstatterin oder des Berichterstatters zur Vorbereitung der mündlichen Verhandlung Vorermittlungen anordnen. <sup>2</sup>Sie oder er muss sie in den Grenzen der für Beweiserhebungen geltenden Bestimmungen der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) anordnen, soweit die Vertretung der Anklage, die oder der Angeklagte sie beantragt. <sup>3</sup>Vorermittlungen sind einem der berufsrichterlichen Mitglieder des Verfassungsgerichtshofes zu übertragen. <sup>4</sup>Der oder dem Angeklagten ist bei Vorermittlungen Gelegenheit zur Äußerung zu geben.
+- **(1)** <sup>1</sup>Die Präsidentin oder der Präsident des Verfassungsgerichtshofes kann nach Anhörung der Berichterstatterin oder des Berichterstatters zur Vorbereitung der mündlichen Verhandlung Vorermittlungen anordnen. <sup>2</sup>Sie oder er muss sie in den Grenzen der für Beweiserhebungen geltenden Bestimmungen der [Strafprozessordnung](../../laws/germany/stpo.md) anordnen, soweit die Vertretung der Anklage, die oder der Angeklagte sie beantragt. <sup>3</sup>Vorermittlungen sind einem der berufsrichterlichen Mitglieder des Verfassungsgerichtshofes zu übertragen. <sup>4</sup>Der oder dem Angeklagten ist bei Vorermittlungen Gelegenheit zur Äußerung zu geben.
 - **(2)** Nach Abschluss von Vorermittlungen gibt die Präsidentin oder der Präsident des Verfassungsgerichtshofes dem Landtag Gelegenheit zur Entscheidung, ob die Anklage zurückgenommen wird.
 
 #### § 42 Mündliche Verhandlung
@@ -433,7 +433,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 45 Anwendbare Vorschriften, Beschwerdekammer
 
-- **(1)** <sup>1</sup>Soweit in diesem Gesetz nichts anderes bestimmt ist, gelten die §§ 97a bis 97e des [Bundesverfassungsgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/800/redirect) entsprechend. <sup>2</sup>§ 97e des [Bundesverfassungsgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/800/redirect) ist mit der Maßgabe anzuwenden, dass in Satz 1 auf das Datum 14. März 2013 und in Satz 2 auf das Datum 14. Juni 2013 abzustellen ist.
+- **(1)** <sup>1</sup>Soweit in diesem Gesetz nichts anderes bestimmt ist, gelten die §§ 97a bis 97e des [Bundesverfassungsgerichtsgesetzes](../../laws/germany/bverfgg.md) entsprechend. <sup>2</sup>§ 97e des [Bundesverfassungsgerichtsgesetzes](../../laws/germany/bverfgg.md) ist mit der Maßgabe anzuwenden, dass in Satz 1 auf das Datum 14. März 2013 und in Satz 2 auf das Datum 14. Juni 2013 abzustellen ist.
 - **(2)** <sup>1</sup>Über die Verzögerungsbeschwerde entscheidet die Beschwerdekammer, in die der Verfassungsgerichtshof drei seiner Mitglieder beruft. <sup>2</sup>Die Präsidentin oder der Präsident kann nicht Mitglied der Beschwerdekammer sein.
 - **(3)** <sup>1</sup>Die Mitglieder der Beschwerdekammer werden durch die übrigen Mitglieder des Verfassungsgerichtshofes ohne Berücksichtigung der Stellvertreter vertreten. <sup>2</sup>Das Nähere, insbesondere die Bestimmung des Vorsitzes und die Gewährleistung eines kontinuierlichen Nachrückens für ausscheidende Kammermitglieder sowie die Ausgestaltung der Vertretung, regelt die Geschäftsordnung.
 

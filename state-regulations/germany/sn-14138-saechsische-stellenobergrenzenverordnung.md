@@ -65,5 +65,5 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Das Staatsministerium der Finanzen kann in einer Verwaltungsvorschrift die nach den Vorschriften des Sächsischen Besoldungsgesetzes und dieser Verordnung geltenden Stellenobergrenzen zusammenfassen und für das mit Hilfe elektronischer Datenverarbeitung durchzuführende Stellenschlüsselungsverfahren verbindliche Schlüsselnummern festlegen.
   - **1** § 1 geändert durch [Artikel 4 der Verordnung vom 25. Juni 2019](https://www.revosax.sachsen.de/vorschrift/18270#x4) (SächsGVBl. S. 532)
-  - **2** § 2 geändert durch [Artikel 4 der Verordnung vom 25. Juni 2019](https://www.revosax.sachsen.de/vorschrift/18270#x4) (SächsGVBl. S. 532) und durch [ Verordnung vom 30. November 2022](https://www.revosax.sachsen.de/vorschrift/19775) (SächsGVBl. S. 632)
-  - **3** § 3 geändert durch [ Verordnung vom 30. November 2022](https://www.revosax.sachsen.de/vorschrift/19775) (SächsGVBl. S. 632)
+  - **2** § 2 geändert durch [Artikel 4 der Verordnung vom 25. Juni 2019](https://www.revosax.sachsen.de/vorschrift/18270#x4) (SächsGVBl. S. 532) und durch [ Verordnung vom 30. November 2022](./sn-19775-aend-saechsstogvo.md) (SächsGVBl. S. 632)
+  - **3** § 3 geändert durch [ Verordnung vom 30. November 2022](./sn-19775-aend-saechsstogvo.md) (SächsGVBl. S. 632)

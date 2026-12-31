@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Stand 2. 2. 1995
 
-- In dem Willen, die im Rechtssystem der Bundesrepublik Deutschland unerläßlichen gesetzlichen Grundlagen für die Organisation und Tätigkeit der am 24. September 1990 als Nachfolgeeinrichtung des Kulturfonds der Deutschen Demokratischen Republik errichteten und auf Grund des [Einigungsvertrages](https://www.revosax.sachsen.de/federal_laws/146/redirect) im vereinten Deutschland als juristische Person weiter bestehenden Stiftung Kulturfonds zu schaffen, schließen
+- In dem Willen, die im Rechtssystem der Bundesrepublik Deutschland unerläßlichen gesetzlichen Grundlagen für die Organisation und Tätigkeit der am 24. September 1990 als Nachfolgeeinrichtung des Kulturfonds der Deutschen Demokratischen Republik errichteten und auf Grund des [Einigungsvertrages](http://www.gesetze-im-internet.de/einigvtr/) im vereinten Deutschland als juristische Person weiter bestehenden Stiftung Kulturfonds zu schaffen, schließen
 
 - das Land Berlin, <br/> das Land Brandenburg, <br/> das Land Mecklenburg-Vorpommern, <br/> der Freistaat Sachsen, <br/> das Land Sachsen-Anhalt und <br/> der Freistaat Thüringen
 
@@ -32,7 +32,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 2  Stiftungszweck
 
-- <sup>1</sup>Zweck der Stiftung ist die Förderung zeitgenössischer Kunst und Kultur, insbesondere der Künstlerinnen und Künstler im Zuständigkeitsbereich der Vertragsparteien. <sup>2</sup>Die Stiftung hat die Voraussetzungen der Gemeinnützigkeit im Sinne des Abschnitts „Steuerbegünstigte Zwecke“ der [Abgabenordnung](https://www.revosax.sachsen.de/federal_laws/53/redirect) in der jeweils geltenden Fassung zu erfüllen. <sup>3</sup>Das Nähere regelt die Satzung.
+- <sup>1</sup>Zweck der Stiftung ist die Förderung zeitgenössischer Kunst und Kultur, insbesondere der Künstlerinnen und Künstler im Zuständigkeitsbereich der Vertragsparteien. <sup>2</sup>Die Stiftung hat die Voraussetzungen der Gemeinnützigkeit im Sinne des Abschnitts „Steuerbegünstigte Zwecke“ der [Abgabenordnung](../../laws/germany/ao_1977.md) in der jeweils geltenden Fassung zu erfüllen. <sup>3</sup>Das Nähere regelt die Satzung.
 
 ### Artikel 3  Vermögen und Finanzierung
 
@@ -96,7 +96,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 14  Auflösung und Liquidation der Stiftung
 
-- <sup>1</sup>Die Stiftung ist aufgelöst, wenn mindestens die Hälfte der Vertragsparteien diesen Staatsvertrag gekündigt hat. <sup>2</sup>In diesem Falle ist sie bis zum Wirksamwerden der zeitlich zuletzt erfolgten, zur Auflösung führenden Kündigung in der Weise zu liquidieren, daß jede der Vertragsparteien einen Anteil am nach Begleichung der Verbindlichkeiten verbleibenden Stiftungsvermögen erhält. <sup>3</sup>Der Anteil berechnet sich aus dem Verhältnis der Zahl der Einwohner der Länder Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen und der Zahl der Einwohner des in Artikel 3 des Einigungsvertrages bezeichneten Teils des Landes Berlin zu der Gesamtzahl der Einwohner des in Artikel 3 des [Einigungsvertrages](https://www.revosax.sachsen.de/federal_laws/146/redirect) bezeichneten Gebietes zum 31. Dezember 1990. <sup>4</sup>Liegenschaften, die im Gebiet einer der Vertragsparteien liegen, sind zuerst dieser anzubieten. <sup>5</sup>Die Bestimmungen über die Auseinandersetzung einer ungeteilten Erbengemeinschaft gelten entsprechend.
+- <sup>1</sup>Die Stiftung ist aufgelöst, wenn mindestens die Hälfte der Vertragsparteien diesen Staatsvertrag gekündigt hat. <sup>2</sup>In diesem Falle ist sie bis zum Wirksamwerden der zeitlich zuletzt erfolgten, zur Auflösung führenden Kündigung in der Weise zu liquidieren, daß jede der Vertragsparteien einen Anteil am nach Begleichung der Verbindlichkeiten verbleibenden Stiftungsvermögen erhält. <sup>3</sup>Der Anteil berechnet sich aus dem Verhältnis der Zahl der Einwohner der Länder Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen und der Zahl der Einwohner des in Artikel 3 des Einigungsvertrages bezeichneten Teils des Landes Berlin zu der Gesamtzahl der Einwohner des in Artikel 3 des [Einigungsvertrages](http://www.gesetze-im-internet.de/einigvtr/) bezeichneten Gebietes zum 31. Dezember 1990. <sup>4</sup>Liegenschaften, die im Gebiet einer der Vertragsparteien liegen, sind zuerst dieser anzubieten. <sup>5</sup>Die Bestimmungen über die Auseinandersetzung einer ungeteilten Erbengemeinschaft gelten entsprechend.
 
 ### Artikel 15  Änderungen im Rechtsstatus von Vertragsparteien
 

@@ -20,11 +20,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## I. Allgemeines
 
-- Nach § 11 Abs. 2 der Bergverordnung für alle bergbaulichen Bereiche ([Allgemeine Bundesbergverordnung](https://www.revosax.sachsen.de/federal_laws/528/redirect) – [ABBergV](https://www.revosax.sachsen.de/federal_laws/528/redirect)) vom 23. Oktober 1995 (BGBl. I S. 1466), die zuletzt durch Artikel 1 der Verordnung vom 24. Januar 2008 (BGBl. I S. 85) geändert worden ist, bestehen allgemeine Pflichten des Unternehmers im Zusammenhang mit Sprengarbeiten, die durch den Länderausschuss Bergbau im Rahmen von Musterverwaltungsvorschriften konkretisiert wurden. <br/> Diese Richtlinie setzt für den sächsischen Bergaufsichtsbereich die Musterentwürfe des Länderausschusses Bergbau um.
+- Nach § 11 Abs. 2 der Bergverordnung für alle bergbaulichen Bereiche ([Allgemeine Bundesbergverordnung](http://bundesrecht.juris.de/abbergv/) – [ABBergV](http://bundesrecht.juris.de/abbergv/)) vom 23. Oktober 1995 (BGBl. I S. 1466), die zuletzt durch Artikel 1 der Verordnung vom 24. Januar 2008 (BGBl. I S. 85) geändert worden ist, bestehen allgemeine Pflichten des Unternehmers im Zusammenhang mit Sprengarbeiten, die durch den Länderausschuss Bergbau im Rahmen von Musterverwaltungsvorschriften konkretisiert wurden. <br/> Diese Richtlinie setzt für den sächsischen Bergaufsichtsbereich die Musterentwürfe des Länderausschusses Bergbau um.
 
 ## II. Geltungsbereich
 
-- Diese Richtlinie gilt im Freistaat Sachsen zur Gewährleistung der Sicherheit und des Gesundheitsschutzes der Beschäftigten im Zusammenhang mit Sprengarbeiten soweit sie dem Anwendungsbereich des [Bundesberggesetzes](https://www.revosax.sachsen.de/federal_laws/81/redirect) ([BBergG](https://www.revosax.sachsen.de/federal_laws/81/redirect)) vom 13. August 1980 (BGBl. I S. 1310), zuletzt geändert durch Artikel 11 des Gesetzes vom 9. Dezember 2006 (BGBl. I S. 2833, 2852), unterfallen.
+- Diese Richtlinie gilt im Freistaat Sachsen zur Gewährleistung der Sicherheit und des Gesundheitsschutzes der Beschäftigten im Zusammenhang mit Sprengarbeiten soweit sie dem Anwendungsbereich des [Bundesberggesetzes](../../laws/germany/bbergg.md) ([BBergG](../../laws/germany/bbergg.md)) vom 13. August 1980 (BGBl. I S. 1310), zuletzt geändert durch Artikel 11 des Gesetzes vom 9. Dezember 2006 (BGBl. I S. 2833, 2852), unterfallen.
 
 ## III. Richtlinie
 

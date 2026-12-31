@@ -56,11 +56,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **3.2** Von der Förderung ausgeschlossen sind:
 
-- **3.2.1** Personen, deren Gründungsprojekt einer Berufsausübung in freiberuflicher Tätigkeit nach § 18 Absatz 1 Nummer 1 Satz 2 des [Einkommensteuergesetzes](https://www.revosax.sachsen.de/federal_laws/157/redirect) in der Fassung der Bekanntmachung vom 8. Oktober 2009 (BGBl. I S. 3366, 3862), das zuletzt durch Artikel 1 des Gesetzes vom 15. Oktober 2026 (BGBl. 2026 I Nr. 307) geändert worden ist, dient, wie insbesondere von Ärzten, Designern, Rechtsanwälten, Steuerberatern, Architekten, Apothekern, Bau- und Planungsingenieuren, Künstlern oder Unternehmensberatern.
+- **3.2.1** Personen, deren Gründungsprojekt einer Berufsausübung in freiberuflicher Tätigkeit nach § 18 Absatz 1 Nummer 1 Satz 2 des [Einkommensteuergesetzes](../../laws/germany/estg.md) in der Fassung der Bekanntmachung vom 8. Oktober 2009 (BGBl. I S. 3366, 3862), das zuletzt durch Artikel 1 des Gesetzes vom 15. Oktober 2026 (BGBl. 2026 I Nr. 307) geändert worden ist, dient, wie insbesondere von Ärzten, Designern, Rechtsanwälten, Steuerberatern, Architekten, Apothekern, Bau- und Planungsingenieuren, Künstlern oder Unternehmensberatern.
 
-- **3.2.2** Personen, die einen Gründungszuschuss nach §§ 93, 94 des [Dritten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/349/redirect) – Arbeitsförderung – (Artikel 1 des Gesetzes vom 24. März 1997, BGBl. I S. 594, 595), das zuletzt durch Artikel 1a des Gesetzes vom 24. Juli 2026 (BGBl. 2026 I Nr. 228) geändert worden ist, erhalten.
+- **3.2.2** Personen, die einen Gründungszuschuss nach §§ 93, 94 des [Dritten Buches Sozialgesetzbuch](../../laws/germany/sgb_3.md) – Arbeitsförderung – (Artikel 1 des Gesetzes vom 24. März 1997, BGBl. I S. 594, 595), das zuletzt durch Artikel 1a des Gesetzes vom 24. Juli 2026 (BGBl. 2026 I Nr. 228) geändert worden ist, erhalten.
 
-- **3.2.3** Personen, die ein Einstiegsgeld nach § 16b des [Zweiten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/348/redirect) – Grundsicherung für Arbeitsuchende – in der Fassung der Bekanntmachung vom 13. Mai 2011 (BGBl. I S. 850, 2094), das zuletzt durch Artikel 1a des Gesetzes vom 16. April 2026 (BGBl. 2026I Nr. 107) geändert worden ist, erhalten.
+- **3.2.3** Personen, die ein Einstiegsgeld nach § 16b des [Zweiten Buches Sozialgesetzbuch](../../laws/germany/sgb_2.md) – Grundsicherung für Arbeitsuchende – in der Fassung der Bekanntmachung vom 13. Mai 2011 (BGBl. I S. 850, 2094), das zuletzt durch Artikel 1a des Gesetzes vom 16. April 2026 (BGBl. 2026I Nr. 107) geändert worden ist, erhalten.
 
 - **3.2.4** Die zeitgleiche oder mehrfache Förderung einer Gründerin/eines Gründers in verschiedenen Gründungsprojekten.
 
@@ -94,7 +94,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **4.6** Die Förderung kann nur einmalig für ein Gründungsprojekt in Anspruch genommen werden.
 
-- **4.7** Eine zeitgleiche Kombination mit einer Förderung nach dem [Bundesausbildungsförderungsgesetz](https://www.revosax.sachsen.de/federal_laws/75/redirect) in der Fassung der Bekanntmachung vom 7. Dezember 2010 (BGBl. I S. 1952; 2012 I S. 197), das zuletzt durch Artikel 11 Absatz 1 des Gesetzes vom 16. April 2026 (BGBl. 2026 I Nr. 107) geändert worden ist, einem anderen Stipendium, einem anderen Beschäftigungsverhältnis oder einer selbständigen Tätigkeit mit Ausnahme einer entgeltlichen Tätigkeit von maximal 20 Stunden pro Woche, einem Förderprogramm oder einer anderen Fördermaßnahme zur Finanzierung des Lebensunterhalts des Unternehmensgründers ist ausgeschlossen.
+- **4.7** Eine zeitgleiche Kombination mit einer Förderung nach dem [Bundesausbildungsförderungsgesetz](../../laws/germany/baf_g.md) in der Fassung der Bekanntmachung vom 7. Dezember 2010 (BGBl. I S. 1952; 2012 I S. 197), das zuletzt durch Artikel 11 Absatz 1 des Gesetzes vom 16. April 2026 (BGBl. 2026 I Nr. 107) geändert worden ist, einem anderen Stipendium, einem anderen Beschäftigungsverhältnis oder einer selbständigen Tätigkeit mit Ausnahme einer entgeltlichen Tätigkeit von maximal 20 Stunden pro Woche, einem Förderprogramm oder einer anderen Fördermaßnahme zur Finanzierung des Lebensunterhalts des Unternehmensgründers ist ausgeschlossen.
 
 ## 5\. Art und Umfang, Höhe der Zuwendung
 

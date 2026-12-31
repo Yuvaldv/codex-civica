@@ -33,7 +33,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 3  Anwendung des Bundesschuldenwesengesetzes
 
-- **(1)** Auf das Staatsschuldbuch sind die §§ 6 bis 8 des Gesetzes zur Regelung des Schuldenwesens des Bundes ([Bundesschuldenwesengesetz](https://www.revosax.sachsen.de/federal_laws/789/redirect) – [BSchuWG](https://www.revosax.sachsen.de/federal_laws/789/redirect)) vom 12. Juli 2006 (BGBl. I S. 1466), das durch Artikel 1 des Gesetzes vom 13. Dezember 2012 (BGBl. I S. 1914) geändert worden ist, in der jeweils geltenden Fassung, sinngemäß anzuwenden, soweit nicht etwas anderes bestimmt ist.
+- **(1)** Auf das Staatsschuldbuch sind die §§ 6 bis 8 des Gesetzes zur Regelung des Schuldenwesens des Bundes ([Bundesschuldenwesengesetz](../../laws/germany/bschuwg.md) – [BSchuWG](../../laws/germany/bschuwg.md)) vom 12. Juli 2006 (BGBl. I S. 1466), das durch Artikel 1 des Gesetzes vom 13. Dezember 2012 (BGBl. I S. 1914) geändert worden ist, in der jeweils geltenden Fassung, sinngemäß anzuwenden, soweit nicht etwas anderes bestimmt ist.
 - **(2)** Bei Anwendung der in Absatz 1 genannten Vorschriften treten an die Stelle
 - Vertretung
 

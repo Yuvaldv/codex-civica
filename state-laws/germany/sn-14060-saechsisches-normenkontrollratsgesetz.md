@@ -87,9 +87,9 @@ generated_by: "pipeline/germany/saxony.py"
 - Der Landtagspräsident <br/> Dr. Matthias Rößler
 - Der Ministerpräsident <br/> Stanislaw Tillich
 - Der Staatsminister der Justiz und für Europa <br/> Dr. Jürgen Martens
-  - **1** § 1 geändert durch [Gesetz vom 9. Juni 2017](https://www.revosax.sachsen.de/vorschrift/17299) (SächsGVBl. S. 322) und durch [Gesetz vom 16. Dezember 2020](https://www.revosax.sachsen.de/vorschrift/18944) (SächsGVBl. S. 724)
-  - **2** § 2 geändert durch [Gesetz vom 16. Dezember 2020](https://www.revosax.sachsen.de/vorschrift/18944) (SächsGVBl. S. 724)
-  - **3** § 3 geändert durch [Gesetz vom 9. Juni 2017](https://www.revosax.sachsen.de/vorschrift/17299) (SächsGVBl. S. 322) und durch [Gesetz vom 16. Dezember 2020](https://www.revosax.sachsen.de/vorschrift/18944) (SächsGVBl. S. 724)
-  - **4** § 4 geändert durch [Gesetz vom 16. Dezember 2020](https://www.revosax.sachsen.de/vorschrift/18944) (SächsGVBl. S. 724)
-  - **5** § 6 geändert durch [Gesetz vom 16. Dezember 2020](https://www.revosax.sachsen.de/vorschrift/18944) (SächsGVBl. S. 724) und durch [Artikel 2 Absatz 1 des Gesetzes vom 19. August 2022](https://www.revosax.sachsen.de/vorschrift/19698#a2) (SächsGVBl. S. 486)
+  - **1** § 1 geändert durch [Gesetz vom 9. Juni 2017](./sn-17299-aend-saechsnkrg.md) (SächsGVBl. S. 322) und durch [Gesetz vom 16. Dezember 2020](./sn-18944-aend-saechsnkrg.md) (SächsGVBl. S. 724)
+  - **2** § 2 geändert durch [Gesetz vom 16. Dezember 2020](./sn-18944-aend-saechsnkrg.md) (SächsGVBl. S. 724)
+  - **3** § 3 geändert durch [Gesetz vom 9. Juni 2017](./sn-17299-aend-saechsnkrg.md) (SächsGVBl. S. 322) und durch [Gesetz vom 16. Dezember 2020](./sn-18944-aend-saechsnkrg.md) (SächsGVBl. S. 724)
+  - **4** § 4 geändert durch [Gesetz vom 16. Dezember 2020](./sn-18944-aend-saechsnkrg.md) (SächsGVBl. S. 724)
+  - **5** § 6 geändert durch [Gesetz vom 16. Dezember 2020](./sn-18944-aend-saechsnkrg.md) (SächsGVBl. S. 724) und durch [Artikel 2 Absatz 1 des Gesetzes vom 19. August 2022](https://www.revosax.sachsen.de/vorschrift/19698#a2) (SächsGVBl. S. 486)
   - **6** § 7 ersetzt die bisherigen §§ 7 bis 8 durch [Artikel 1 des Gesetzes vom 20. November 2026](https://www.revosax.sachsen.de/vorschrift/21693#a1) (SächsGVBl. S. 362)

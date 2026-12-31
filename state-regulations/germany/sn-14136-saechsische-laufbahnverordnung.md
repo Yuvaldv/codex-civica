@@ -22,7 +22,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **1.** die Fassung der Bekanntmachung vom 22. August 2017 (SächsGVBl. S. 485),
   - **2.** den am 26. Juli 2018 in Kraft getretenen [Artikel 7 des Gesetzes vom 28. Juni](https://www.revosax.sachsen.de/vorschrift/17766#a7) 2018 (SächsGVBl. S. 458),
   - **3.** den am 1. Januar 2019 in Kraft getretenen [Artikel 10 des Gesetzes vom 11. Dezember 2018](https://www.revosax.sachsen.de/vorschrift/17910#x10) (SächsGVBl. S. 714),
-  - **4.** die am 29. August 2020 in Kraft getretene [Verordnung vom 14. August 2020](https://www.revosax.sachsen.de/vorschrift/18815) (SächsGVBl. S. 434),
+  - **4.** die am 29. August 2020 in Kraft getretene [Verordnung vom 14. August 2020](./sn-18815-aend-saechslvo.md) (SächsGVBl. S. 434),
   - **5.** den am 1. Dezember 2024 in Kraft getretenen Artikel 1 der eingangs genannten [Verordnung](https://www.revosax.sachsen.de/vorschrift/21092#x1).
 
 - Dresden, den 24. Februar 2025
@@ -179,7 +179,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 5 Ausgleichsmaßnahmen zugunsten schwerbehinderter und diesen gleichgestellter Menschen
 
-- **(1)** Von schwerbehinderten und diesen gleichgestellten Menschen im Sinne von § 2 Absatz 2 und 3 des [Neunten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect) darf bei der Einstellung nur das Mindestmaß an gesundheitlicher Eignung für den vorgesehenen Dienstposten verlangt werden.
+- **(1)** Von schwerbehinderten und diesen gleichgestellten Menschen im Sinne von § 2 Absatz 2 und 3 des [Neunten Buches Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md) darf bei der Einstellung nur das Mindestmaß an gesundheitlicher Eignung für den vorgesehenen Dienstposten verlangt werden.
 - **(2)** <sup>1</sup>Bei Prüfungen, Leistungsnachweisen und Auswahlverfahren ist schwerbehinderten und diesen gleichgestellten Menschen im Sinne von Absatz 1 auf Antrag ein ihrer Behinderung angemessener Nachteilsausgleich zu gewähren, ohne die fachlichen Anforderungen zu verringern. <sup>2</sup>Der Nachteilsausgleich darf sich nicht nachteilig auf die Bewertung auswirken und nicht in das Zeugnis aufgenommen werden.
 
 ### Abschnitt 4 Erwerb der Laufbahnbefähigung
@@ -452,7 +452,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **11.** [Lehrer-Qualifizierungsverordnung](./sn-14182-lehrkraefte-qualifizierungsverordnung.md) vom 6. Oktober 2014 (SächsGVBl. S. 656), die zuletzt durch Artikel 2 der Verordnung vom 2. Juli 2019 (SächsGVBl. S. 568) geändert worden ist, und
   - **12.** [Lehrer-Qualifizierungsverordnung](./sn-18648-lehrkraefte-qualifizierungsverordnung.md) vom 26. März 2020 (SächsGVBl. S. 125), die zuletzt durch Artikel 2 der Verordnung vom 11. Oktober 2023 (SächsGVBl. S. 822) geändert worden ist, in der jeweils geltenden Fassung.
 - **(2)** Absatz 1 gilt entsprechend für den Vorbereitungsdienst und die Zweite Staatsprüfung nach der Verordnung über die Ausbildung für Lehrämter vom 18. September 1990 (GBl. DDR I S. 1584).
-- **(3)** Berufliche Tätigkeiten von Beschäftigten im öffentlichen Dienst mit anerkannter Lehramtsprüfung gemäß Artikel 37 Absatz 2 des [Einigungsvertrages](https://www.revosax.sachsen.de/federal_laws/146/redirect) vom 31. August 1990 (BGBl. 1990 II S. 889) sind auf den Vorbereitungsdienst im Sinne des § 18 Absatz 6 Satz 2 des [Sächsischen Beamtengesetzes](https://www.revosax.sachsen.de/vorschrift/13871#p18) anzurechnen, wenn sie denjenigen von Beamtinnen und Beamten des betreffenden Lehramts gleichwertig sind.
+- **(3)** Berufliche Tätigkeiten von Beschäftigten im öffentlichen Dienst mit anerkannter Lehramtsprüfung gemäß Artikel 37 Absatz 2 des [Einigungsvertrages](http://www.gesetze-im-internet.de/einigvtr/) vom 31. August 1990 (BGBl. 1990 II S. 889) sind auf den Vorbereitungsdienst im Sinne des § 18 Absatz 6 Satz 2 des [Sächsischen Beamtengesetzes](https://www.revosax.sachsen.de/vorschrift/13871#p18) anzurechnen, wenn sie denjenigen von Beamtinnen und Beamten des betreffenden Lehramts gleichwertig sind.
 
 ### § 28 Übertragung von Ämtern in der Fachrichtung Justiz
 

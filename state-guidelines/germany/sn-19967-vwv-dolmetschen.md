@@ -57,7 +57,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **1.** Die Gerichte, Staatsanwaltschaften und Justizvollzugsanstalten haben der zuständigen Stelle oder im Falle der Beeidigung als Gerichtsdolmetscherin oder Gerichtsdolmetscher der zuständigen Stelle nach § 2 Absatz 1 Nummer 1 des Gerichtsdolmetschergesetzes alle Tatsachen mitzuteilen, die geeignet sind, einen Widerruf der allgemeinen Beeidigung nach § 7 Absatz 3 des Gerichtsdolmetschergesetzes oder § 8 Absatz 4 des [Sächsischen Dolmetschergesetzes](https://www.revosax.sachsen.de/vorschrift/19920#p8) zu begründen. Mitzuteilen ist ebenfalls, wenn eine beeidigte Person unter der in der Dolmetscher- und Übersetzerliste angegebenen Anschrift mehrmals nicht erreichbar gewesen ist.
 
-- **2.** Die Gerichte und Staatsanwaltschaften haben gemäß § 17 Nummer 1 [EGGVG](https://www.revosax.sachsen.de/federal_laws/139/redirect) die zuständige Bußgeldbehörde zu unterrichten, sofern dies zur Verfolgung einer Ordnungswidrigkeit nach § 11 Absatz 1 des Gerichtsdolmetschergesetzes oder § 15 Absatz 1 des [Sächsischen Dolmetschergesetzes](https://www.revosax.sachsen.de/vorschrift/19920#p15) erforderlich ist.
+- **2.** Die Gerichte und Staatsanwaltschaften haben gemäß § 17 Nummer 1 [EGGVG](../../laws/germany/gvgeg.md) die zuständige Bußgeldbehörde zu unterrichten, sofern dies zur Verfolgung einer Ordnungswidrigkeit nach § 11 Absatz 1 des Gerichtsdolmetschergesetzes oder § 15 Absatz 1 des [Sächsischen Dolmetschergesetzes](https://www.revosax.sachsen.de/vorschrift/19920#p15) erforderlich ist.
 
 ## VIII. Beendigung der allgemeinen Beeidigung
 

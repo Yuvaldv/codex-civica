@@ -8,7 +8,6 @@ status: "Sächsische Feuerwehrverordnung vom 21. Oktober 2005 (SächsGVBl. S. 29
 classification: "28-8.1"
 text_version: "consolidated"
 annex_files: 2
-pictures_missing: 56
 source_name: "REVOSax (Sächsische Staatskanzlei)"
 source_url: "https://www.revosax.sachsen.de/vorschrift/2215-Saechsische-Feuerwehrverordnung"
 source_retrieved_at: "2026-12-31"
@@ -253,17 +252,17 @@ generated_by: "pipeline/germany/saxony.py"
 
     | Abbildungen | Abbildungen |
     | --- | --- |
-    | Abbildung 1 (nur im Original) | Abbildung 7 (nur im Original) |
+    | <img src="/img/germany/sachsen/35325.jpg" alt="Abbildung 1" /> | <img src="/img/germany/sachsen/35331.jpg" alt="Abbildung 7" /> |
     | Abb. 1 Feuerwehrmann-Anwärter/ <br/>Feuerwehrfrau-Anwärterin | Abb. 7 Brandmeister/ <br/>Brandmeisterin |
-    | Abbildung 2 (nur im Original) | Abbildung 8 (nur im Original) |
+    | <img src="/img/germany/sachsen/35326.jpg" alt="Abbildung 2" /> | <img src="/img/germany/sachsen/35332.jpg" alt="Abbildung 8" /> |
     | Abb. 2 Feuerwehrmann/ <br/>Feuerwehrfrau | Abb. 8 Oberbrandmeister/ <br/>Oberbrandmeisterin |
-    | Abbildung 3 (nur im Original) | Abbildung 9 (nur im Original) |
+    | <img src="/img/germany/sachsen/35327.jpg" alt="Abbildung 3" /> | <img src="/img/germany/sachsen/35333.jpg" alt="Abbildung 9" /> |
     | Abb. 3 Oberfeuerwehrmann/ <br/>Oberfeuerwehrfrau | Abb. 9 Hauptbrandmeister/ <br/>Hauptbrandmeisterin |
-    | Abbildung 4 (nur im Original) | Abbildung 10 (nur im Original) |
+    | <img src="/img/germany/sachsen/35328.jpg" alt="Abbildung 4" /> | <img src="/img/germany/sachsen/35334.jpg" alt="Abbildung 10" /> |
     | Abb. 4 Hauptfeuerwehrmann/ <br/>Hauptfeuerwehrfrau | Abb. 10 Brandinspektor/ <br/>Brandinspektorin |
-    | Abbildung 5 (nur im Original) | Abbildung 11 (nur im Original) |
+    | <img src="/img/germany/sachsen/35329.jpg" alt="Abbildung 5" /> | <img src="/img/germany/sachsen/35335.jpg" alt="Abbildung 11" /> |
     | Abb. 5 Löschmeister/ <br/>Löschmeisterin | Abb. 11 Oberbrandinspektor/ <br/>Oberbrandinspektorin |
-    | Abbildung 6 (nur im Original) | Abbildung 12 (nur im Original) |
+    | <img src="/img/germany/sachsen/35330.jpg" alt="Abbildung 6" /> | <img src="/img/germany/sachsen/35336.jpg" alt="Abbildung 12" /> |
     | Abb. 6 Hauptlöschmeister/ <br/>Hauptlöschmeisterin | Abb. 12 Hauptbrandinspektor/ <br/>Hauptbrandinspektorin |
 
 - **2.** Berufsfeuerwehr, hauptamtliche Kreisbrandmeister, hauptamtliche Kreisbrandmeisterinnen und hauptamtliche Angehörige der Freiwilligen Feuerwehr
@@ -273,31 +272,31 @@ generated_by: "pipeline/germany/saxony.py"
 
   | Abbildungen | Abbildungen | Abbildungen | Abbildungen |
   | --- | --- | --- | --- |
-  | Abbildung 13 (nur im Original)<br/>Abb. 13 <br/>Brandmeister/<br/>Brandmeisterin (BM) | Abbildung 14 (nur im Original)<br/>Abb. 14<br/>Oberbrandmeister/<br/>Oberbrandmeisterin (OBM) | Abbildung 15 (nur im Original)<br/>Abb. 15<br/>Hauptbrandmeister/<br/>Hauptbrandmeisterin (HBM) | Abbildung 16 (nur im Original)<br/>Abb. 16<br/>Hauptbrandmeister/<br/>Hauptbrandmeisterin mit Zulage (HBMZ) |
-  | Abbildung 17 (nur im Original)<br/>Abb. 17 <br/>Brandinspektor/<br/>Brandinspektorin (BI) | Abbildung 18 (nur im Original)<br/>Abb. 18<br/>Brandoberinspektor/<br/>Brandoberinspektorin (BOI) | Abbildung 19 (nur im Original)<br/>Abb. 19 <br/>Brandamtmann/<br/>Brandamtfrau (BA) | Abbildung 20 (nur im Original)<br/>Abb. 20 <br/>Brandamtsrat/<br/>Brandamtsrätin (BAR) |
-  | Abbildung 21 (nur im Original)<br/>Abb. 21 <br/>Brandrat/<br/>Brandrätin (BR) | Abbildung 22 (nur im Original)<br/>Abb. 22 <br/>Brandoberrat/<br/>Brandoberrätin (BOR) | Abbildung 23 (nur im Original)<br/>Abb. 23 <br/>Branddirektor/<br/>Branddirektorin (BD) | Abbildung 24 (nur im Original)<br/>Abb. 24 <br/>Leitender Branddirektor/<br/>Leitende Branddirektorin (LtdBD) |
-  | Abbildung 25 (nur im Original)<br/>Abb. 25 <br/>Leitender Direktor/<br/>Leitende Direktorin (LtdD) oder Direktor/<br/>Direktorin der Feuerwehr (DdF) |  |  |  |
+  | <img src="/img/germany/sachsen/35337.jpg" alt="Abbildung 13" /><br/>Abb. 13 <br/>Brandmeister/<br/>Brandmeisterin (BM) | <img src="/img/germany/sachsen/35338.jpg" alt="Abbildung 14" /><br/>Abb. 14<br/>Oberbrandmeister/<br/>Oberbrandmeisterin (OBM) | <img src="/img/germany/sachsen/35339.jpg" alt="Abbildung 15" /><br/>Abb. 15<br/>Hauptbrandmeister/<br/>Hauptbrandmeisterin (HBM) | <img src="/img/germany/sachsen/35340.jpg" alt="Abbildung 16" /><br/>Abb. 16<br/>Hauptbrandmeister/<br/>Hauptbrandmeisterin mit Zulage (HBMZ) |
+  | <img src="/img/germany/sachsen/35341.jpg" alt="Abbildung 17" /><br/>Abb. 17 <br/>Brandinspektor/<br/>Brandinspektorin (BI) | <img src="/img/germany/sachsen/35342.jpg" alt="Abbildung 18" /><br/>Abb. 18<br/>Brandoberinspektor/<br/>Brandoberinspektorin (BOI) | <img src="/img/germany/sachsen/35343.jpg" alt="Abbildung 19" /><br/>Abb. 19 <br/>Brandamtmann/<br/>Brandamtfrau (BA) | <img src="/img/germany/sachsen/35344.jpg" alt="Abbildung 20" /><br/>Abb. 20 <br/>Brandamtsrat/<br/>Brandamtsrätin (BAR) |
+  | <img src="/img/germany/sachsen/35345.jpg" alt="Abbildung 21" /><br/>Abb. 21 <br/>Brandrat/<br/>Brandrätin (BR) | <img src="/img/germany/sachsen/35346.jpg" alt="Abbildung 22" /><br/>Abb. 22 <br/>Brandoberrat/<br/>Brandoberrätin (BOR) | <img src="/img/germany/sachsen/35347.jpg" alt="Abbildung 23" /><br/>Abb. 23 <br/>Branddirektor/<br/>Branddirektorin (BD) | <img src="/img/germany/sachsen/35348.jpg" alt="Abbildung 24" /><br/>Abb. 24 <br/>Leitender Branddirektor/<br/>Leitende Branddirektorin (LtdBD) |
+  | <img src="/img/germany/sachsen/35349.jpg" alt="Abbildung 25" /><br/>Abb. 25 <br/>Leitender Direktor/<br/>Leitende Direktorin (LtdD) oder Direktor/<br/>Direktorin der Feuerwehr (DdF) |  |  |  |
 
   - Anwärter/Anwärterinnen
   - Anwärter/Anwärterinnen
 
   | Abbildungen | Abbildungen | Abbildungen |
   | --- | --- | --- |
-  | Zweite Einstiegsebene<br/>Laufbahngruppe 1<br/>Abbildung 26 (nur im Original)<br/>Abb.26<br/>Brandmeister-Anwärter/<br/>Brandmeister-Anwärterin<br/>(BMA) | Erste Einstiegsebene<br/>Laufbahngruppe 2<br/>Abbildung 27 (nur im Original)<br/>Abb. 27<br/>Brandoberinspektor-Anwärter/<br/>Brandoberinspektor-Anwärterin (BOIA) | Zweite Einstiegsebene<br/>Laufbahngruppe 2<br/>Abbildung 28 (nur im Original)<br/>Abb. 28<br/>Brandreferendar/<br/>Brandreferendarin (BRef) |
+  | Zweite Einstiegsebene<br/>Laufbahngruppe 1<br/><img src="/img/germany/sachsen/35350.jpg" alt="Abbildung 26" /><br/>Abb.26<br/>Brandmeister-Anwärter/<br/>Brandmeister-Anwärterin<br/>(BMA) | Erste Einstiegsebene<br/>Laufbahngruppe 2<br/><img src="/img/germany/sachsen/35351.jpg" alt="Abbildung 27" /><br/>Abb. 27<br/>Brandoberinspektor-Anwärter/<br/>Brandoberinspektor-Anwärterin (BOIA) | Zweite Einstiegsebene<br/>Laufbahngruppe 2<br/><img src="/img/germany/sachsen/35352.jpg" alt="Abbildung 28" /><br/>Abb. 28<br/>Brandreferendar/<br/>Brandreferendarin (BRef) |
 
   - Aufstiegsbeamte/Aufstiegsbeamtinnen
   - Aufstiegsbeamte/Aufstiegsbeamtinnen
 
   | Abbildung | Abbildung | Abbildung |
   | --- | --- | --- |
-  | Erste Einstiegsebene<br/>Laufbahngruppe 2<br/>Abbildung 29 (nur im Original)<br/>Abb. 29<br/>Aufstiegsbeamter/<br/>Aufstiegsbeamtin<br/>(hier z. B. OBM) | Zweite Einstiegsebene<br/>Laufbahngruppe 2<br/>Abbildung 30 (nur im Original)<br/>Abb. 30<br/>A14 Qualifikation<br/>(hier z. B. BAR) |  |
+  | Erste Einstiegsebene<br/>Laufbahngruppe 2<br/><img src="/img/germany/sachsen/35353.jpg" alt="Abbildung 29" /><br/>Abb. 29<br/>Aufstiegsbeamter/<br/>Aufstiegsbeamtin<br/>(hier z. B. OBM) | Zweite Einstiegsebene<br/>Laufbahngruppe 2<br/><img src="/img/germany/sachsen/35354.jpg" alt="Abbildung 30" /><br/>Abb. 30<br/>A14 Qualifikation<br/>(hier z. B. BAR) |  |
 
   - Bemaßung
   - Bemaßung
 
   | Abbildung | Abbildung |
   | --- | --- |
-  | Abbildung 31 (nur im Original) | Abbildung 32 (nur im Original)<br/>Abb. 32 |
+  | <img src="/img/germany/sachsen/35355.jpg" alt="Abbildung 31" /> | <img src="/img/germany/sachsen/35356.jpg" alt="Abbildung 32" /><br/>Abb. 32 |
 
 ## [Anlage 2](https://www.revosax.sachsen.de/attachments/35357)<sup>19</sup>
 
@@ -434,7 +433,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Abbildungen
 
-- Abbildung 1 (nur im Original)
+- <img src="/img/germany/sachsen/35358.jpg" alt="Abbildung 1" />
 
 - Abb. 1 Mützenabzeichen
 
@@ -442,7 +441,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 | Abbildung | Abbildung |
 | --- | --- |
-| Abbildung 2a (nur im Original) | Abbildung 2b (nur im Original) |
+| <img src="/img/germany/sachsen/35359.jpg" alt="Abbildung 2a" /> | <img src="/img/germany/sachsen/35360.jpg" alt="Abbildung 2b" /> |
 
 - Abb. 2 bis einschließlich Hauptlöschmeister/Hauptlöschmeisterin Freiwillige Feuerwehr/Hautbrandmeister/Hauptbrandmeisterin Berufsfeuerwehr
 
@@ -450,7 +449,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 | Abbildung | Abbildung |
 | --- | --- |
-| Abbildung 3a (nur im Original) | Abbildung 3b (nur im Original) |
+| <img src="/img/germany/sachsen/35361.jpg" alt="Abbildung 3a" /> | <img src="/img/germany/sachsen/35362.jpg" alt="Abbildung 3b" /> |
 
 - Abb. 3 ab Brandmeister/Brandmeisterin Freiwillige Feuerwehr/erste Einstiegsebene der Laufbahngruppe 2 der Fachrichtung Feuerwehr
 
@@ -458,7 +457,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 | Abbildung | Abbildung |
 | --- | --- |
-| Abbildung 4a (nur im Original) | Abbildung 4b (nur im Original) |
+| <img src="/img/germany/sachsen/35363.jpg" alt="Abbildung 4a" /> | <img src="/img/germany/sachsen/35364.jpg" alt="Abbildung 4b" /> |
 
 - Abb. 4 zweite Einstiegsebene der Laufbahngruppe 2 der Fachrichtung Feuerwehr
 
@@ -466,20 +465,20 @@ generated_by: "pipeline/germany/saxony.py"
 
 | Abbildung | Abbildung | Abbildung |
 | --- | --- | --- |
-| Abbildung 5 (nur im Original)<br/>Abb. 5 bis Hauptlöschmeister/<br/>Hauptlöschmeisterin | Abbildung 6 (nur im Original)<br/>Abb. 6 ab Brandmeister/<br/>Brandmeisterin | Abbildung 7 (nur im Original)<br/>Abb. 7 Kastenschloss |
-| Abbildung 8 (nur im Original)<br/>Abb. 8 Freiwillige Feuerwehr | Abbildung 9 (nur im Original)<br/>Abb. 9 Berufsfeuerwehr | Abbildung 10 (nur im Original)<br/>Abb. 10 Landesbedienstete<br/>Innenministerium |
+| <img src="/img/germany/sachsen/35365.jpg" alt="Abbildung 5" /><br/>Abb. 5 bis Hauptlöschmeister/<br/>Hauptlöschmeisterin | <img src="/img/germany/sachsen/35366.jpg" alt="Abbildung 6" /><br/>Abb. 6 ab Brandmeister/<br/>Brandmeisterin | <img src="/img/germany/sachsen/35367.jpg" alt="Abbildung 7" /><br/>Abb. 7 Kastenschloss |
+| <img src="/img/germany/sachsen/35368.jpg" alt="Abbildung 8" /><br/>Abb. 8 Freiwillige Feuerwehr | <img src="/img/germany/sachsen/35369.jpg" alt="Abbildung 9" /><br/>Abb. 9 Berufsfeuerwehr | <img src="/img/germany/sachsen/35370.jpg" alt="Abbildung 10" /><br/>Abb. 10 Landesbedienstete<br/>Innenministerium |
 
 - Abbildungen 11 bis 20
 
 | Abbildung | Abbildung |
 | --- | --- |
-| Abbildung 11 (nur im Original)<br/>Abb. 11 Gruppenführer/Gruppenführerin | Abbildung 12 (nur im Original)<br/>Abb. 12 Zugführer/Zugführerin |
-| Abbildung 13 (nur im Original)<br/>Abb. 13 Stellvertreter/ Stellvertreterin Ortswehrleiter/ Ortswehrleiterin | Abbildung 14 (nur im Original)<br/>Abb. 14 Ortswehrleiter/Ortswehrleiterin |
-| Abbildung 15 (nur im Original)<br/>Abb. 15 Stellvertreter/Stellvertreterin Gemeindewehrleiter/<br/>Gemeindewehrleiterin | Abbildung 16 (nur im Original)<br/>Abb. 16 Gemeindewehrleiter/<br/>Gemeindewehrleiterin |
-| Abbildung 17 (nur im Original)<br/>Abb. 17 Stellvertreter/Stellvertreterin Kreisbrandmeister/Kreisbrandmeisteri | Abbildung 18 (nur im Original)<br/>Abb. 18 Kreisbrandmeister/Kreisbrandmeisterin |
-| Abbildung 19 (nur im Original)<br/>Abb. 19 Gerätewart/Gerätewartin | Abbildung 20 (nur im Original)<br/>Abb. 20 Atemschutzträger/Atemschutzträgerin |
+| <img src="/img/germany/sachsen/35371.png" alt="Abbildung 11" /><br/>Abb. 11 Gruppenführer/Gruppenführerin | <img src="/img/germany/sachsen/35372.png" alt="Abbildung 12" /><br/>Abb. 12 Zugführer/Zugführerin |
+| <img src="/img/germany/sachsen/35373.png" alt="Abbildung 13" /><br/>Abb. 13 Stellvertreter/ Stellvertreterin Ortswehrleiter/ Ortswehrleiterin | <img src="/img/germany/sachsen/35374.png" alt="Abbildung 14" /><br/>Abb. 14 Ortswehrleiter/Ortswehrleiterin |
+| <img src="/img/germany/sachsen/35375.png" alt="Abbildung 15" /><br/>Abb. 15 Stellvertreter/Stellvertreterin Gemeindewehrleiter/<br/>Gemeindewehrleiterin | <img src="/img/germany/sachsen/35376.png" alt="Abbildung 16" /><br/>Abb. 16 Gemeindewehrleiter/<br/>Gemeindewehrleiterin |
+| <img src="/img/germany/sachsen/35377.png" alt="Abbildung 17" /><br/>Abb. 17 Stellvertreter/Stellvertreterin Kreisbrandmeister/Kreisbrandmeisteri | <img src="/img/germany/sachsen/35378.png" alt="Abbildung 18" /><br/>Abb. 18 Kreisbrandmeister/Kreisbrandmeisterin |
+| <img src="/img/germany/sachsen/35379.png" alt="Abbildung 19" /><br/>Abb. 19 Gerätewart/Gerätewartin | <img src="/img/germany/sachsen/35380.png" alt="Abbildung 20" /><br/>Abb. 20 Atemschutzträger/Atemschutzträgerin |
 
-- Abbildung 21 (nur im Original)
+- <img src="/img/germany/sachsen/35381.png" alt="Abbildung 21" />
 
 - Abb. 21
 
@@ -526,7 +525,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **3** § 3 geändert durch [Verordnung vom 8. März 2010](../../state-laws/germany/sn-13789-saechswofzustg.md) (SächsGVBl. S. 97) und durch [Artikel 1 der Verordnung vom 19. Juni 2024](https://www.revosax.sachsen.de/vorschrift/20881#a1) (SächsGVBl. S. 532)
 
-- **4** § 5 geändert durch [Verordnung vom 7. August 2019](https://www.revosax.sachsen.de/vorschrift/18363) (SächsGVBl. S. 650) und durch [Artikel 1 der Verordnung vom 19. Juni 2024](https://www.revosax.sachsen.de/vorschrift/20881#a1) (SächsGVBl. S. 532)
+- **4** § 5 geändert durch [Verordnung vom 7. August 2019](./sn-18363-aend-saechsfwvo.md) (SächsGVBl. S. 650) und durch [Artikel 1 der Verordnung vom 19. Juni 2024](https://www.revosax.sachsen.de/vorschrift/20881#a1) (SächsGVBl. S. 532)
 
 - **5** § 6 geändert durch [Artikel 1 der Verordnung vom 19. Juni 2024](https://www.revosax.sachsen.de/vorschrift/20881#a1) (SächsGVBl. S. 532)
 
@@ -534,11 +533,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **7** § 9 geändert durch [Verordnung vom 8. März 2010](../../state-laws/germany/sn-13789-saechswofzustg.md) (SächsGVBl. S. 97)
 
-- **8** § 11 geändert durch [Verordnung vom 7. August 2019](https://www.revosax.sachsen.de/vorschrift/18363) (SächsGVBl. S. 650), durch [Artikel 2 der Verordnung vom 14. Mai 2020](https://www.revosax.sachsen.de/vorschrift/18690#x2) (SächsGVBl. S. 218) und durch [Artikel 1 der Verordnung vom 19. Juni 2024](https://www.revosax.sachsen.de/vorschrift/20881#a1) (SächsGVBl. S. 532)
+- **8** § 11 geändert durch [Verordnung vom 7. August 2019](./sn-18363-aend-saechsfwvo.md) (SächsGVBl. S. 650), durch [Artikel 2 der Verordnung vom 14. Mai 2020](https://www.revosax.sachsen.de/vorschrift/18690#x2) (SächsGVBl. S. 218) und durch [Artikel 1 der Verordnung vom 19. Juni 2024](https://www.revosax.sachsen.de/vorschrift/20881#a1) (SächsGVBl. S. 532)
 
 - **9** § 13 neu gefasst durch [Artikel 1 der Verordnung vom 19. Juni 2024](https://www.revosax.sachsen.de/vorschrift/20881#a1) (SächsGVBl. S. 532)
 
-- **10** § 14 geändert durch [Verordnung vom 8. März 2010](../../state-laws/germany/sn-13789-saechswofzustg.md) (SächsGVBl. S. 97), durch [Artikel 2 der Verordnung vom 9. November 2010](https://www.revosax.sachsen.de/Text.link?stid=14099&jabs=a2) (SächsGVBl. S. 350) und durch [Artikel 1 der Verordnung vom 19. Juni 2024](https://www.revosax.sachsen.de/vorschrift/20881#a1) (SächsGVBl. S. 532)
+- **10** § 14 geändert durch [Verordnung vom 8. März 2010](../../state-laws/germany/sn-13789-saechswofzustg.md) (SächsGVBl. S. 97), durch [Artikel 2 der Verordnung vom 9. November 2010](./sn-14099-aend-saechsapostzuvo.md) (SächsGVBl. S. 350) und durch [Artikel 1 der Verordnung vom 19. Juni 2024](https://www.revosax.sachsen.de/vorschrift/20881#a1) (SächsGVBl. S. 532)
 
 - **11** § 15 neu gefasst durch [Artikel 1 der Verordnung vom 19. Juni 2024](https://www.revosax.sachsen.de/vorschrift/20881#a1) (SächsGVBl. S. 532)
 
@@ -568,7 +567,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **24** DIN EN 469, Anhang B, Ausgabe Dezember 2020, zu beziehen über die Beuth Verlag GmbH, Berlin, und beim Deutschen Patentamt archivmäßig gesichert niedergelegt. Dieses Dokument ersetzt DIN EN 469:2007-02
 
-- **25** Anlage 4 angefügt durch [Verordnung vom 7. August 2019](https://www.revosax.sachsen.de/vorschrift/18363) (SächsGVBl. S. 650, 714)
+- **25** Anlage 4 angefügt durch [Verordnung vom 7. August 2019](./sn-18363-aend-saechsfwvo.md) (SächsGVBl. S. 650, 714)
 
 - **26** Anlage 5 angefügt durch [Artikel 1 der Verordnung vom 19. Juni 2024](https://www.revosax.sachsen.de/vorschrift/20881#a1) (SächsGVBl. S. 532)
 

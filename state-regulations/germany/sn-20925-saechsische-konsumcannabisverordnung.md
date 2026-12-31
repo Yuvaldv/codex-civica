@@ -22,8 +22,8 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1 Zuständigkeit der Landesdirektion Sachsen
 
-- Die Landesdirektion Sachsen ist zuständige Behörde im Sinne des [Konsumcannabisgesetzes](https://www.revosax.sachsen.de/federal_laws/1180/redirect) vom 27. März 2024 (BGBl. 2024 I Nr. 109, S. 2), in der jeweils geltenden Fassung.
+- Die Landesdirektion Sachsen ist zuständige Behörde im Sinne des [Konsumcannabisgesetzes](../../laws/germany/kcang.md) vom 27. März 2024 (BGBl. 2024 I Nr. 109, S. 2), in der jeweils geltenden Fassung.
 
 ### § 2 Übertragung der Ermächtigung zum Erlass von Rechtsverordnungen
 
-- Die der Staatsregierung durch § 33 Absatz 3 Satz 1 des [Konsumcannabisgesetzes](https://www.revosax.sachsen.de/federal_laws/1180/redirect) erteilte Ermächtigung zum Erlass einer Rechtsverordnung wird auf das Staatsministerium für Soziales und Gesellschaftlichen Zusammenhalt übertragen.
+- Die der Staatsregierung durch § 33 Absatz 3 Satz 1 des [Konsumcannabisgesetzes](../../laws/germany/kcang.md) erteilte Ermächtigung zum Erlass einer Rechtsverordnung wird auf das Staatsministerium für Soziales und Gesellschaftlichen Zusammenhalt übertragen.

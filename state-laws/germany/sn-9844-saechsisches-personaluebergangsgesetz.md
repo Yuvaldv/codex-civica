@@ -22,7 +22,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1  Übergang der Beamten
 
-- **(1)** Für die Übernahme der Beamten gelten §§ 128 bis 133 des Rahmengesetzes zur Vereinheitlichung des Beamtenrechts ([Beamtenrechtsrahmengesetz](https://www.revosax.sachsen.de/federal_laws/630/redirect) – [BRRG](https://www.revosax.sachsen.de/federal_laws/630/redirect)) in der Fassung der Bekanntmachung vom 31. März 1999 (BGBl. I S. 654), das zuletzt durch Artikel 2 Abs. 1 des Gesetzes vom 5. Dezember 2006 (BGBl. I S. 2748, 2755) geändert worden ist, in der jeweils geltenden Fassung.
+- **(1)** Für die Übernahme der Beamten gelten §§ 128 bis 133 des Rahmengesetzes zur Vereinheitlichung des Beamtenrechts ([Beamtenrechtsrahmengesetz](../../laws/germany/brrg.md) – [BRRG](../../laws/germany/brrg.md)) in der Fassung der Bekanntmachung vom 31. März 1999 (BGBl. I S. 654), das zuletzt durch Artikel 2 Abs. 1 des Gesetzes vom 5. Dezember 2006 (BGBl. I S. 2748, 2755) geändert worden ist, in der jeweils geltenden Fassung.
 - **(2)** <sup>1</sup>Die jeweiligen Landkreise oder Kreisfreien Städte sowie der Kommunale Sozialverband Sachsen erstatten dem Freistaat Sachsen die bis zur Übernahme der Landesbeamten entstandenen Personalkosten, längstens bis 31. Januar 2009. <sup>2</sup>Dies gilt nicht für Umzugskosten und Trennungsgeld. <sup>3</sup>Die Erstattung entfällt, wenn und solange die aufschiebende Wirkung eines Widerspruchs oder einer Anfechtungsklage eines Landesbeamten gegen eine Abordnungsverfügung durch gerichtliche Entscheidung angeordnet wird.
 
 ### § 2  Übergang der Arbeitnehmer und Auszubildenden

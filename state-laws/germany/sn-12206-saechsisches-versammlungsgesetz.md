@@ -16,7 +16,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## Gesetz über den Schutz der Versammlungsfreiheit im Freistaat Sachsen (Sächsisches Versammlungsgesetz – SächsVersG)
 
-- erlassen als Artikel 1 des [Gesetzes zur Änderung versammlungs- und polizeirechtlicher Vorschriften](https://www.revosax.sachsen.de/vorschrift/20980)
+- erlassen als Artikel 1 des [Gesetzes zur Änderung versammlungs- und polizeirechtlicher Vorschriften](./sn-20980-aenderungsg-versammlungs-und-polizeirechtlicher-vorschriften.md)
 
 - Vom 22. Juli 2024
 
@@ -71,7 +71,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 1 Versammlungsfreiheit
 
 - **(1)** Jede Person hat das Recht, sich ohne Erlaubnis und vorbehaltlich des § 14 ohne Anzeige oder Anmeldung friedlich sowie ohne Waffen mit anderen zu versammeln und Versammlungen zu veranstalten.
-- **(2)** Dieses Recht hat nicht, wer das Grundrecht der Versammlungsfreiheit gemäß Artikel 18 des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) für die Bundesrepublik Deutschland verwirkt hat.
+- **(2)** Dieses Recht hat nicht, wer das Grundrecht der Versammlungsfreiheit gemäß Artikel 18 des [Grundgesetzes](../../laws/germany/gg.md) für die Bundesrepublik Deutschland verwirkt hat.
 
 ### § 2 Begriffsbestimmungen, Anwendungsbereich
 
@@ -145,7 +145,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(3)** <sup>1</sup>Die nach Absatz 1 angefertigten Bild- und Tonaufzeichnungen sind nach Beendigung der Versammlung unverzüglich auszuwerten. <sup>2</sup>Soweit sie im Ergebnis der Auswertung nicht benötigt werden zur Verfolgung von Straftaten bei oder im Zusammenhang mit der Versammlung, sind sie unverzüglich zu löschen.
 - **(4)** <sup>1</sup>Soweit Aufzeichnungen zur polizeilichen Aus- und Fortbildung benötigt werden, ist hierzu eine eigene Fassung herzustellen, die eine Identifizierung der darauf abgebildeten Personen unumkehrbar ausschließt. <sup>2</sup>Diese Fassung darf nicht für andere Zwecke genutzt werden.
 - **(5)** <sup>1</sup>Die Gründe für die Anfertigung von Bild- und Tonaufzeichnungen nach Absatz 1 und für ihre Verwendung nach Absatz 3, die Löschung der Aufzeichnungen sowie die unumkehrbare Anonymisierung gemäß Absatz 4 Satz 1 sind zu dokumentieren. <sup>2</sup>Werden Aufzeichnungen nach Absatz 4 Satz 1 hergestellt, sind die Notwendigkeit für die polizeiliche Aus- und Fortbildung, die Anzahl der hergestellten Fassungen sowie der Ort der Aufbewahrung zu dokumentieren.
-- **(6)** Die Befugnisse zur Erhebung personenbezogener Daten nach Maßgabe der [Strafprozeßordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) und des [Gesetzes über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect) bleiben unberührt.
+- **(6)** Die Befugnisse zur Erhebung personenbezogener Daten nach Maßgabe der [Strafprozeßordnung](../../laws/germany/stpo.md) und des [Gesetzes über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md) bleiben unberührt.
 
 ### § 12 Grundsatz der Verhältnismäßigkeit
 
@@ -188,7 +188,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Wenn aufgrund tatsächlicher Anhaltspunkte zu besorgen ist, dass von einer öffentlichen Versammlung unter freiem Himmel eine unmittelbare Gefahr für die öffentliche Sicherheit ausgeht und die Eignung der Ordnungskräfte erforderlich ist, um die Verwirklichung der Gefahr zu verhindern, hat die Veranstalterin oder der Veranstalter der zuständigen Behörde auf deren Aufforderung hin Namen und Geburtsdaten der vorgesehenen Ordnungskräfte mitzuteilen.
 - **(2)** <sup>1</sup>Im Rahmen der Gefahrenprognose trifft die zuständige Behörde auch eine Einschätzung darüber, ob die für den Einsatz als Ordnungskräfte vorgesehenen Personen die für die Wahrnehmung der ihnen obliegenden Aufgaben, die Versammlungsleiterin oder den Versammlungsleiter bei der Durchführung der Versammlung zu unterstützen und einen geordneten Ablauf der Versammlung zu ermöglichen, geeignet sind. <sup>2</sup>Anhaltspunkte für eine Ungeeignetheit der Person liegen insbesondere vor, wenn
-  - **1.** sie wegen Straftaten nach dem [Versammlungsgesetz](https://www.revosax.sachsen.de/federal_laws/421/redirect), nach § 86a, § 89a, § 89b, § 89c, §§ 114 bis 115, § 125, § 125a, § 129a, § 130, §§ 211 bis 213, § 244 oder § 244a des [Strafgesetzbuches](https://www.revosax.sachsen.de/federal_laws/372/redirect) verurteilt wurde und die Verurteilung noch nicht länger als fünf Jahre zurückliegt, oder
+  - **1.** sie wegen Straftaten nach dem [Versammlungsgesetz](../../laws/germany/versammlg.md), nach § 86a, § 89a, § 89b, § 89c, §§ 114 bis 115, § 125, § 125a, § 129a, § 130, §§ 211 bis 213, § 244 oder § 244a des [Strafgesetzbuches](../../laws/germany/stgb.md) verurteilt wurde und die Verurteilung noch nicht länger als fünf Jahre zurückliegt, oder
   - **2.** sonstige tatsächliche Anhaltspunkte die Annahme rechtfertigen, dass die Person keine ausreichende Gewähr dafür bietet, ihre Aufgaben als Ordnungskraft ordnungsgemäß auszuüben, und dadurch die öffentliche Sicherheit unmittelbar gefährdet ist.
 - **(3)** <sup>1</sup>Die zuständige Behörde übermittelt bei Versammlungen gemäß Absatz 1 die Namen und Geburtsdaten der vorgesehenen Ordnungskräfte an den Polizeivollzugsdienst mit dem Ersuchen um Mitteilung der dort vorliegenden Erkenntnisse, soweit dies für die Beurteilung der Eignung gemäß Absatz 2 erforderlich ist. <sup>2</sup>Der Polizeivollzugsdienst hat diese Erkenntnisse der zuständigen Behörde zu übermitteln, soweit keine Übermittlungshindernisse vorliegen.
 - **(4)** <sup>1</sup>Schätzt die zuständige Behörde die als Ordnungskraft vorgesehene Person als ungeeignet ein, kann sie deren Einsatz ablehnen. <sup>2</sup>Im Fall der Ablehnung muss die Veranstalterin oder der Veranstalter Ersatzordnungskräfte benennen.
@@ -283,7 +283,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 26 Einziehung
 
-- <sup>1</sup>Gegenstände, auf die sich eine Straftat nach § 24 oder eine Ordnungswidrigkeit nach § 25 bezieht, können eingezogen werden. <sup>2</sup>§ 74a des [Strafgesetzbuches](https://www.revosax.sachsen.de/federal_laws/372/redirect) und § 23 des [Gesetzes über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect) sind anzuwenden.
+- <sup>1</sup>Gegenstände, auf die sich eine Straftat nach § 24 oder eine Ordnungswidrigkeit nach § 25 bezieht, können eingezogen werden. <sup>2</sup>§ 74a des [Strafgesetzbuches](../../laws/germany/stgb.md) und § 23 des [Gesetzes über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md) sind anzuwenden.
 
 ### § 27 Kosten
 
@@ -330,4 +330,4 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 32 Einschränkung von Grundrechten
 
-- Die Grundrechte auf Versammlungsfreiheit (Artikel 8 des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) für die Bundesrepublik Deutschland, Artikel 23 der [Verfassung des Freistaates Sachsen](https://www.revosax.sachsen.de/vorschrift/3975#a23)), das Recht auf Unverletzlichkeit der Wohnung (Artikel 13 des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) für die Bundesrepublik Deutschland, Artikel 30 der [Verfassung des Freistaates Sachsen](https://www.revosax.sachsen.de/vorschrift/3975#a30)) und das Recht auf Datenschutz (Artikel 33 der [Verfassung des Freistaates Sachsen](https://www.revosax.sachsen.de/vorschrift/3975#a33)) werden nach Maßgabe dieses Gesetzes eingeschränkt.
+- Die Grundrechte auf Versammlungsfreiheit (Artikel 8 des [Grundgesetzes](../../laws/germany/gg.md) für die Bundesrepublik Deutschland, Artikel 23 der [Verfassung des Freistaates Sachsen](https://www.revosax.sachsen.de/vorschrift/3975#a23)), das Recht auf Unverletzlichkeit der Wohnung (Artikel 13 des [Grundgesetzes](../../laws/germany/gg.md) für die Bundesrepublik Deutschland, Artikel 30 der [Verfassung des Freistaates Sachsen](https://www.revosax.sachsen.de/vorschrift/3975#a30)) und das Recht auf Datenschutz (Artikel 33 der [Verfassung des Freistaates Sachsen](https://www.revosax.sachsen.de/vorschrift/3975#a33)) werden nach Maßgabe dieses Gesetzes eingeschränkt.

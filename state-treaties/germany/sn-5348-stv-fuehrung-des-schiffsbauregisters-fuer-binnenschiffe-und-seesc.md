@@ -24,7 +24,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1
 
-- Die Führung des Registers für Schiffsbauwerke (§ 65 Abs. 1 Satz 1, §§ 73a und 73b der [Schiffsregisterordnung](https://www.revosax.sachsen.de/federal_laws/342/redirect) in der Fassung vom 26. Mai 1994, BGBl. I S. 1133) wird für das Gebiet der Länder Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen übertragen
+- Die Führung des Registers für Schiffsbauwerke (§ 65 Abs. 1 Satz 1, §§ 73a und 73b der [Schiffsregisterordnung](../../laws/germany/schrego.md) in der Fassung vom 26. Mai 1994, BGBl. I S. 1133) wird für das Gebiet der Länder Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen übertragen
   - **a)** dem Amtsgericht Magdeburg für Schiffsbauwerke, die für die Binnenschiffahrt bestimmt sind,
   - **b)** dem Amtsgericht Rostock für Schiffsbauwerke, die für die Seeschiffahrt bestimmt sind.
 

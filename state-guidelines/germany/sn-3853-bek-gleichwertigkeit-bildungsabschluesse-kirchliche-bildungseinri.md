@@ -18,7 +18,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Vom 10. Februar 1993
 
-- Auf der Grundlage von Artikel 37 des [Einigungsvertrages](https://www.revosax.sachsen.de/federal_laws/146/redirect) werden folgende Richtlinien erlassen:  <br/> Die Abschlüsse der nachstehenden kirchlichen Bildungsgänge werden Fachhochschulabschlüssen gleichgestellt:
+- Auf der Grundlage von Artikel 37 des [Einigungsvertrages](http://www.gesetze-im-internet.de/einigvtr/) werden folgende Richtlinien erlassen:  <br/> Die Abschlüsse der nachstehenden kirchlichen Bildungsgänge werden Fachhochschulabschlüssen gleichgestellt:
   - **1.** Ausbildung am Diakonenhaus Moritzburg einschließlich des Parallelkurses in Leipzig,
   - **2.** Ausbildung am Amalie-Sieveking-Haus Radebeul,
   - **3.** Katechetische Lehrgänge beim Theologischen Seminar in Leipzig.

@@ -21,7 +21,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## Vom 3. Dezember 2010
 
-- Nach § 7 Abs. 3 Satz 5 des Gesetzes über die Ladenöffnungszeiten im Freistaat Sachsen (Sächsisches Ladenöffnungsgesetz – [SächsLadÖffG](https://www.revosax.sachsen.de/Text.link?stid=14096&jabs=p7)) vom 1. Dezember 2010 (SächsGVBl. S. 338) gibt das Staatsministerium für Wirtschaft, Arbeit und Verkehr Folgendes bekannt:
+- Nach § 7 Abs. 3 Satz 5 des Gesetzes über die Ladenöffnungszeiten im Freistaat Sachsen (Sächsisches Ladenöffnungsgesetz – [SächsLadÖffG](../../state-laws/germany/sn-14096-aend-saechspsychkg-und-saechskhg.md)) vom 1. Dezember 2010 (SächsGVBl. S. 338) gibt das Staatsministerium für Wirtschaft, Arbeit und Verkehr Folgendes bekannt:
 
 - Durch die [Verordnung des Regierungspräsidiums Dresden über die Bestimmung von Ausflugsorten mit besonderem Besucheraufkommen](https://www.revosax.sachsen.de/Text.link?stid=12395) vom 15. Juli 2008 (SächsGVBl. S. 501) und die [Verordnung der Landesdirektion Chemnitz über die Bestimmung von Ausflugsorten mit besonderem Besucheraufkommen](https://www.revosax.sachsen.de/Text.link?stid=13100) vom 17. Juni 2009 (SächsGVBl. S. 418) sind als Ausflugsorte anerkannt:
 

@@ -22,7 +22,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Die Sächsische Staatskanzlei gibt das Inkrafttreten des folgenden Staatsvertrages bekannt:
 
-- Der  Staatsvertrag über die Bestimmung einer innerstaatlichen Institution nach dem Gesetz zu dem Übereinkommen vom 9. September 1996 über die Sammlung, Abgabe und Annahme von Abfällen in der Rhein- und Binnenschifffahrt ([Bilgenentwässerungsverband-Staatsvetrag](https://www.revosax.sachsen.de/Text.link?stid=14073))  (SächsGVBl. 2010 S. 296) ist gemäß seinem Artikel 4 Satz 2 am 28. Dezember 2010 in Kraft getreten.
+- Der  Staatsvertrag über die Bestimmung einer innerstaatlichen Institution nach dem Gesetz zu dem Übereinkommen vom 9. September 1996 über die Sammlung, Abgabe und Annahme von Abfällen in der Rhein- und Binnenschifffahrt ([Bilgenentwässerungsverband-Staatsvetrag](../../state-regulations/germany/sn-14073-aend-sogya-und-agykovo.md))  (SächsGVBl. 2010 S. 296) ist gemäß seinem Artikel 4 Satz 2 am 28. Dezember 2010 in Kraft getreten.
 
 - Dresden, den 17. Januar 2011
 

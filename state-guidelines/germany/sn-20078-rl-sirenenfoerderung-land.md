@@ -97,7 +97,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **5.** Zu beachtende Vorschriften
   - Für die Bewilligung, Auszahlung und Abrechnung der Zuwendung sowie für den Nachweis und die Prüfung der Verwendung und die gegebenenfalls erforderliche Aufhebung des Zuwendungsbescheides und die Rückforderung der gewährten Zuwendungen gilt die [Verwaltungsvorschrift zu § 44 der Sächsischen Haushaltsordnung](https://www.revosax.sachsen.de/vorschrift/1548#p44), soweit nicht in dieser Förderrichtlinie Abweichungen zugelassen worden sind.
 
-- **6.** Die Zuwendungen dürfen nur für solche Vorhaben bewilligt werden, die nicht vor dem 1. Januar 2023 begonnen wurden. Als Beginn gilt der Zeitpunkt des unbedingten Vertragsschlusses (keine auflösende oder aufschiebende Bedingung nach § 158 des [Bürgerlichen Gesetzbuches](https://www.revosax.sachsen.de/federal_laws/94/redirect)).
+- **6.** Die Zuwendungen dürfen nur für solche Vorhaben bewilligt werden, die nicht vor dem 1. Januar 2023 begonnen wurden. Als Beginn gilt der Zeitpunkt des unbedingten Vertragsschlusses (keine auflösende oder aufschiebende Bedingung nach § 158 des [Bürgerlichen Gesetzbuches](../../laws/germany/bgb.md)).
 
 ## VIII. Inkrafttreten
 

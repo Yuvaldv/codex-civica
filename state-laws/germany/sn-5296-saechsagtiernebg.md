@@ -24,13 +24,13 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1  Zuständige Behörden und ihre Aufgaben, Beseitigungspflichtige
 
-- **(1)** Zuständige Landesbehörden im Sinne von § 2 des [Tierische Nebenprodukte-Beseitigungsgesetzes](https://www.revosax.sachsen.de/federal_laws/386/redirect) vom 25. Januar 2004 (BGBl. I S. 82), das zuletzt durch Artikel 1 des Gesetzes vom 4. August 2016 (BGBl. I S. 1966) geändert worden ist, sind:
+- **(1)** Zuständige Landesbehörden im Sinne von § 2 des [Tierische Nebenprodukte-Beseitigungsgesetzes](../../laws/germany/tiernebg.md) vom 25. Januar 2004 (BGBl. I S. 82), das zuletzt durch Artikel 1 des Gesetzes vom 4. August 2016 (BGBl. I S. 1966) geändert worden ist, sind:
   - **1.** das Staatsministerium für Soziales und Verbraucherschutz als oberste Verwaltungsbehörde,
   - **2.** die Landesdirektion Sachsen als obere Verwaltungsbehörde und
   - **3.** die Lebensmittelüberwachungs- und Veterinärämter der Landkreise und Kreisfreien Städte als untere Verwaltungsbehörden.
-- **(2)** Die Beseitigungspflicht nach § 3 Absatz 1 Satz 2 des [Tierische Nebenprodukte-Beseitigungsgesetzes](https://www.revosax.sachsen.de/federal_laws/386/redirect) obliegt den Landkreisen und Kreisfreien Städten (Beseitigungspflichtige).
-- **(3)** Zuständig für den Vollzug der in §§ 1 und 2 des [Tierische Nebenprodukte-Beseitigungsgesetzes](https://www.revosax.sachsen.de/federal_laws/386/redirect) genannten Vorschriften sowie dieses Gesetzes und der aufgrund dieses Gesetzes erlassenen Rechtsvorschriften sind die unteren Verwaltungsbehörden, sofern nachfolgend nichts anderes bestimmt ist.
-- **(4)** Zuständig für den Vollzug in den Fällen des § 3 Absatz 3 und Absatz 4 des [Tierische Nebenprodukte-Beseitigungsgesetzes](https://www.revosax.sachsen.de/federal_laws/386/redirect) ist die Landesdirektion Sachsen.
+- **(2)** Die Beseitigungspflicht nach § 3 Absatz 1 Satz 2 des [Tierische Nebenprodukte-Beseitigungsgesetzes](../../laws/germany/tiernebg.md) obliegt den Landkreisen und Kreisfreien Städten (Beseitigungspflichtige).
+- **(3)** Zuständig für den Vollzug der in §§ 1 und 2 des [Tierische Nebenprodukte-Beseitigungsgesetzes](../../laws/germany/tiernebg.md) genannten Vorschriften sowie dieses Gesetzes und der aufgrund dieses Gesetzes erlassenen Rechtsvorschriften sind die unteren Verwaltungsbehörden, sofern nachfolgend nichts anderes bestimmt ist.
+- **(4)** Zuständig für den Vollzug in den Fällen des § 3 Absatz 3 und Absatz 4 des [Tierische Nebenprodukte-Beseitigungsgesetzes](../../laws/germany/tiernebg.md) ist die Landesdirektion Sachsen.
 - **(5)** <sup>1</sup>Das Staatsministerium für Soziales und Verbraucherschutz und die Landesdirektion Sachsen können die Aufgaben der nachgeordneten Behörden wahrnehmen, wenn Art oder Umfang einer Gefahr für die Tiergesundheit, einer Seuchengefahr oder eines Seuchenausbruches dies erfordert oder wenn diese Aufgaben sachgerecht nur einheitlich wahrgenommen werden können. <sup>2</sup>Sie können insoweit entgegenstehende oder inhaltsgleiche Verwaltungsakte der nachgeordneten Behörden aufheben.
 - **(6)** Die in Absatz 1 genannten Behörden sind auch zuständig für die Verfolgung und Ahndung von Ordnungswidrigkeiten gemäß § 14 des Tierische Nebenprodukte- Beseitigungsgesetzes sowie den hierzu ergangenen Rechtsverordnungen, soweit sie für den Vollzug der verletzten Vorschrift zuständig sind.
 - **(7)** Das Staatsministerium für Soziales und Verbraucherschutz kann abweichend von Absatz 3 durch Rechtsverordnung einzelne Zuständigkeiten auf die in Absatz 1 Nummer 1 und 2 genannten Behörden übertragen, wenn dies wegen der Bedeutung der Maßnahmen oder zur Sicherstellung einer einheitlichen Verwaltungspraxis zweckmäßig erscheint.<sup>1</sup>
@@ -38,13 +38,13 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 2  Einzugsbereiche
 
 - **(1)** Der Einzugsbereich des von den Beseitigungspflichtigen gebildeten Zweckverbandes für Tierkörperbeseitigung Sachsen ist das Gebiet des Freistaates Sachsen.
-- **(2)** Das Staatsministerium für Soziales und Verbraucherschutz kann genehmigen, dass die in § 3 Absatz 1 Satz 1 des [Tierische Nebenprodukte-Beseitigungsgesetzes](https://www.revosax.sachsen.de/federal_laws/386/redirect) bezeichneten tierischen Nebenprodukte oder Folgeprodukte auch in Verarbeitungsbetrieben, Verbrennungsanlagen oder Mitverbrennungsanlagen außerhalb des Einzugsbereichs nach Absatz 1 behandelt, verarbeitet, verwendet oder beseitigt werden dürfen.<sup>2</sup>
+- **(2)** Das Staatsministerium für Soziales und Verbraucherschutz kann genehmigen, dass die in § 3 Absatz 1 Satz 1 des [Tierische Nebenprodukte-Beseitigungsgesetzes](../../laws/germany/tiernebg.md) bezeichneten tierischen Nebenprodukte oder Folgeprodukte auch in Verarbeitungsbetrieben, Verbrennungsanlagen oder Mitverbrennungsanlagen außerhalb des Einzugsbereichs nach Absatz 1 behandelt, verarbeitet, verwendet oder beseitigt werden dürfen.<sup>2</sup>
 
 ### § 3  Gebühren, Entgelte, Kostendeckung
 
-- **(1)** Die Beseitigungspflichtigen tragen die Aufwendungen für die Abholung, Sammlung, Kennzeichnung, Beförderung, Lagerung, Behandlung, Verarbeitung, Verwendung und Beseitigung (Beseitigung) der in § 3 Absatz 1 Satz 1 des [Tierische Nebenprodukte-Beseitigungsgesetzes](https://www.revosax.sachsen.de/federal_laws/386/redirect) bezeichneten tierischen Nebenprodukte oder Folgeprodukte.
+- **(1)** Die Beseitigungspflichtigen tragen die Aufwendungen für die Abholung, Sammlung, Kennzeichnung, Beförderung, Lagerung, Behandlung, Verarbeitung, Verwendung und Beseitigung (Beseitigung) der in § 3 Absatz 1 Satz 1 des [Tierische Nebenprodukte-Beseitigungsgesetzes](../../laws/germany/tiernebg.md) bezeichneten tierischen Nebenprodukte oder Folgeprodukte.
 - **(2)** <sup>1</sup>Die Beseitigungspflichtigen ermitteln die sich aus der Beseitigung tierischer Nebenprodukte oder Folgeprodukte ergebenden Aufwendungen und Erträge getrennt nach:
-  - **1.** Tierkörpern von Vieh und Fischen im Sinne des [Tiergesundheitsgesetzes](https://www.revosax.sachsen.de/federal_laws/857/redirect) in der Fassung der Bekanntmachung vom 21. November 2018 (BGBl. I S. 1938), für die eine Beitragspflicht besteht,
+  - **1.** Tierkörpern von Vieh und Fischen im Sinne des [Tiergesundheitsgesetzes](../../laws/germany/tiergesg.md) in der Fassung der Bekanntmachung vom 21. November 2018 (BGBl. I S. 1938), für die eine Beitragspflicht besteht,
   - **2.** Tierkörpern oder Tierkörperteilen von frei lebendem Wild,
   - **3.** sonstigen tierischen Nebenprodukten oder Folgeprodukten.
 - <sup>2</sup>Erträge in diesem Sinne sind insbesondere die Erlöse, die durch die Verwertung der aus den tierischen Nebenprodukten oder Folgeprodukten gewonnenen Erzeugnisse erzielt werden. <sup>3</sup>Die Aufwendungen und Erträge der Beseitigung sind soweit möglich Satz 1 Nummer 1, 2 oder 3 direkt zuzurechnen. <sup>4</sup>Ansonsten sind die Aufwendungen und Erträge nach dem Verhältnis von Satz 1 Nummer 1, 2 und Nummer 3 am jährlichen Gesamtaufkommen tierischer Nebenprodukte oder Folgeprodukte aufzuteilen und zuzurechnen.
@@ -58,8 +58,8 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 4  Satzungen und allgemeine Vertragsbedingungen
 
-- **(1)** Satzungen, die von den Beseitigungspflichtigen zur Durchführung der Verordnung (EG) Nr. 1069/2009, des [Tierische Nebenprodukte-Beseitigungsgesetzes](https://www.revosax.sachsen.de/federal_laws/386/redirect) und dieses Gesetzes erlassen werden, sind dem Staatsministerium für Soziales und Verbraucherschutz anzuzeigen; dies gilt auch für Gebührenordnungen.
-- **(2)** <sup>1</sup>Wird die Beseitigungspflicht nach § 3 Absatz 3 des [Tierische Nebenprodukte-Beseitigungsgesetzes](https://www.revosax.sachsen.de/federal_laws/386/redirect) einer natürlichen oder juristischen Person des Privatrechts übertragen, ist diese verpflichtet, allgemeine Geschäftsbedingungen und Preislisten dem Staatsministerium für Soziales und Verbraucherschutz anzuzeigen. <sup>2</sup>Das Staatsministerium für Soziales und Verbraucherschutz kann Änderungen der allgemeinen Geschäftsbedingungen und Preislisten nach Satz 1 verlangen.<sup>4</sup>
+- **(1)** Satzungen, die von den Beseitigungspflichtigen zur Durchführung der Verordnung (EG) Nr. 1069/2009, des [Tierische Nebenprodukte-Beseitigungsgesetzes](../../laws/germany/tiernebg.md) und dieses Gesetzes erlassen werden, sind dem Staatsministerium für Soziales und Verbraucherschutz anzuzeigen; dies gilt auch für Gebührenordnungen.
+- **(2)** <sup>1</sup>Wird die Beseitigungspflicht nach § 3 Absatz 3 des [Tierische Nebenprodukte-Beseitigungsgesetzes](../../laws/germany/tiernebg.md) einer natürlichen oder juristischen Person des Privatrechts übertragen, ist diese verpflichtet, allgemeine Geschäftsbedingungen und Preislisten dem Staatsministerium für Soziales und Verbraucherschutz anzuzeigen. <sup>2</sup>Das Staatsministerium für Soziales und Verbraucherschutz kann Änderungen der allgemeinen Geschäftsbedingungen und Preislisten nach Satz 1 verlangen.<sup>4</sup>
 
 ### § 5  In-Kraft-Treten und Außer-Kraft-Treten
 

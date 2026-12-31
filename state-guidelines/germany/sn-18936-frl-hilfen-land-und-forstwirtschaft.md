@@ -59,9 +59,9 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **2.** Eine Förderung ist ausgeschlossen, soweit die Kapitalbeteiligung der öffentlichen Hand mehr als 25 Prozent des Eigenkapitals des Unternehmens beträgt.
 
-- **3.** Als Unternehmen der Forstwirtschaft gelten auch forstliche Zusammenschlüsse im Sinne des [Bundeswaldgesetzes](https://www.revosax.sachsen.de/federal_laws/120/redirect) vom 2. Mai 1975 (BGBl. I S. 1037), das zuletzt durch Artikel 112 des Gesetzes vom 10. August 2021 (BGBl. I S. 3436) geändert worden ist, in der jeweils geltenden Fassung, sowie private und körperschaftliche Waldbesitzer.
+- **3.** Als Unternehmen der Forstwirtschaft gelten auch forstliche Zusammenschlüsse im Sinne des [Bundeswaldgesetzes](../../laws/germany/bwaldg.md) vom 2. Mai 1975 (BGBl. I S. 1037), das zuletzt durch Artikel 112 des Gesetzes vom 10. August 2021 (BGBl. I S. 3436) geändert worden ist, in der jeweils geltenden Fassung, sowie private und körperschaftliche Waldbesitzer.
 
-- **4.** Nicht gefördert werden Personen, die Leistungen aufgrund des [Gesetzes zur Förderung der Einstellung der landwirtschaftlichen Erwerbstätigkeit](https://www.revosax.sachsen.de/federal_laws/804/redirect) vom 21. Februar 1989 (BGBl. I S. 233), das zuletzt durch Artikel 13b des Gesetzes vom 22. Dezember 2023 (BGBl. 2023 I Nr. 408) geändert worden ist, in der jeweils geltenden Fassung, erhalten oder erhielten.
+- **4.** Nicht gefördert werden Personen, die Leistungen aufgrund des [Gesetzes zur Förderung der Einstellung der landwirtschaftlichen Erwerbstätigkeit](../../laws/germany/feleg.md) vom 21. Februar 1989 (BGBl. I S. 233), das zuletzt durch Artikel 13b des Gesetzes vom 22. Dezember 2023 (BGBl. 2023 I Nr. 408) geändert worden ist, in der jeweils geltenden Fassung, erhalten oder erhielten.
 
 - **5.** Begünstigte nach Ziffer III Nummer 1 Buchstabe b dieser Richtlinie, die einen Verstoß oder ein Vergehen gemäß Artikel 1 Absatz 3 Buchstabe f Ziffern i oder ii der Verordnung (EU) 2022/2473 begangen haben, sind von der Förderung ausgeschlossen. Hierzu ist mit dem Antrag eine Erklärung vorzulegen, dass kein entsprechender Verstoß beziehungsweise Vergehen begangen wurde. Wird festgestellt, dass Begünstigte vorsätzlich falsche Angaben gemacht haben, so wird der betreffende Antrag von der Ausgleichszahlung ausgeschlossen, und bereits gezahlte Mittel werden zurückgefordert.
 

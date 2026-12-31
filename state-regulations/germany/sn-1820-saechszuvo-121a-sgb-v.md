@@ -24,7 +24,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1
 
-- Zuständig für die Erteilung von Genehmigungen nach § 121a des Sozialgesetzbuches Fünftes Buch – Gesetzliche Krankenversicherung – ( [SGB V](https://www.revosax.sachsen.de/federal_laws/352/redirect)) vom 20. Dezember 1988 (BGBl. I S. 2477, 2482), zuletzt geändert durch das 2. GKV-Neuordnungsgesetz vom 23. Juni 1997 (BGBl. I S. 1520), ist die Sächsische Landesärztekammer.
+- Zuständig für die Erteilung von Genehmigungen nach § 121a des Sozialgesetzbuches Fünftes Buch – Gesetzliche Krankenversicherung – ( [SGB V](../../laws/germany/sgb_5.md)) vom 20. Dezember 1988 (BGBl. I S. 2477, 2482), zuletzt geändert durch das 2. GKV-Neuordnungsgesetz vom 23. Juni 1997 (BGBl. I S. 1520), ist die Sächsische Landesärztekammer.
 
 ### § 2
 

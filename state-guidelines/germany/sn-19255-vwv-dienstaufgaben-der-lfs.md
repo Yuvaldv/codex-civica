@@ -40,7 +40,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## III. Umfang der Regelstundenverpflichtung
 
-- **1.** Der Umfang der jährlichen Regelstundenverpflichtung für die beamteten Lehrkräfte ergibt sich aus Nummer 2 Buchstabe e der Anlage zu § 15 der Sächsischen [Arbeitszeitverordnung](https://www.revosax.sachsen.de/federal_laws/948/redirect) in der Fassung der Bekanntmachung vom 28. Januar 2008 (SächsGVBl. S. 198), die zuletzt durch Artikel 1 der Verordnung vom 24. April 2021 (SächsGVBl. S. 504) geändert worden ist, und beträgt für vollzeitbeschäftigte Fachlehrer 1144 UE und für vollzeitbeschäftigte Ausbilder 1232 UE. Dies gilt auch für die tarifbeschäftigten Lehrkräfte.
+- **1.** Der Umfang der jährlichen Regelstundenverpflichtung für die beamteten Lehrkräfte ergibt sich aus Nummer 2 Buchstabe e der Anlage zu § 15 der Sächsischen [Arbeitszeitverordnung](../../regulations/germany/azv.md) in der Fassung der Bekanntmachung vom 28. Januar 2008 (SächsGVBl. S. 198), die zuletzt durch Artikel 1 der Verordnung vom 24. April 2021 (SächsGVBl. S. 504) geändert worden ist, und beträgt für vollzeitbeschäftigte Fachlehrer 1144 UE und für vollzeitbeschäftigte Ausbilder 1232 UE. Dies gilt auch für die tarifbeschäftigten Lehrkräfte.
 
 - **2.** Der Umfang der Regelstundenverpflichtung soll bei Fachlehrern acht UE am Tag und 30 UE in der Unterrichtswoche, bei Ausbildern acht UE am Tag und 32 UE in der Unterrichtswoche nicht überschreiten.
 
@@ -108,7 +108,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **1.** Lehrkräften ohne hinreichende Lehr- oder Ausbildungserfahrung kann der Leiter der LFS im ersten Jahr ihrer Tätigkeit eine Ermäßigung der Regelstundenverpflichtung von bis zu 27 Prozent im Rahmen eines Projektes gewähren.
 
-- **2.** Die Regelstundenverpflichtung von schwerbehinderten und schwerbehinderten Menschen gleichgestellten Lehrkräften nach dem [Neunten Buch Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect) vom 23. Dezember 2016 (BGBl. I S. 3234), das zuletzt durch Artikel 8 Absatz 5 des Gesetzes vom 16. Juni 2021 (BGBl. I S. 1810) geändert worden ist, in der jeweils geltenden Fassung, kann der Leiter der LFS auf Antrag bis zu 35 Prozent ermäßigen.
+- **2.** Die Regelstundenverpflichtung von schwerbehinderten und schwerbehinderten Menschen gleichgestellten Lehrkräften nach dem [Neunten Buch Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md) vom 23. Dezember 2016 (BGBl. I S. 3234), das zuletzt durch Artikel 8 Absatz 5 des Gesetzes vom 16. Juni 2021 (BGBl. I S. 1810) geändert worden ist, in der jeweils geltenden Fassung, kann der Leiter der LFS auf Antrag bis zu 35 Prozent ermäßigen.
 
 - **3.** Aufgrund altersbedingter Einschränkungen kann die Regelstundenverpflichtung für Lehrkräfte ab Vollendung des 55. Lebensjahres um 1 UE/Woche und ab Vollendung des 60. Lebensjahres um 2 UE/Woche auf Antrag durch den Leiter der LFS ermäßigt werden. Als Nachweis der altersbedingten Einschränkungen ist ein ärztliches Attest vorzulegen.
 

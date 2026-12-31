@@ -24,7 +24,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1  Zuständigkeit
 
-- <sup>1</sup>Die Landkreise und Kreisfreien Städte sind zuständig für den Vollzug des Gesetzes zur Umsetzung von Rechtsakten der Europäischen Gemeinschaften auf dem Gebiet der Energieeinsparung bei Geräten und Kraftfahrzeugen ([Energieverbrauchskennzeichnungsgesetz](https://www.revosax.sachsen.de/federal_laws/1000/redirect) – [EnVKG](https://www.revosax.sachsen.de/federal_laws/1000/redirect)) vom 30. Januar 2002 (BGBl. I S. 570), geändert durch Artikel 135 der Verordnung vom 25. November 2003 (BGBl. I S. 2304, 2320), in der jeweils geltenden Fassung, und der auf seiner Grundlage ergangenen Rechtsverordnungen. <sup>2</sup>Für die übertragene Aufgabe gewährt der Freistaat Sachsen den Landkreisen und Kreisfreien Städten 0,0079 EUR jährlich je Einwohner.
+- <sup>1</sup>Die Landkreise und Kreisfreien Städte sind zuständig für den Vollzug des Gesetzes zur Umsetzung von Rechtsakten der Europäischen Gemeinschaften auf dem Gebiet der Energieeinsparung bei Geräten und Kraftfahrzeugen ([Energieverbrauchskennzeichnungsgesetz](../../laws/germany/envkg_2012.md) – [EnVKG](../../laws/germany/envkg_2012.md)) vom 30. Januar 2002 (BGBl. I S. 570), geändert durch Artikel 135 der Verordnung vom 25. November 2003 (BGBl. I S. 2304, 2320), in der jeweils geltenden Fassung, und der auf seiner Grundlage ergangenen Rechtsverordnungen. <sup>2</sup>Für die übertragene Aufgabe gewährt der Freistaat Sachsen den Landkreisen und Kreisfreien Städten 0,0079 EUR jährlich je Einwohner.
 
 ### § 2  Zuständigkeiten und Weisungsrecht
 

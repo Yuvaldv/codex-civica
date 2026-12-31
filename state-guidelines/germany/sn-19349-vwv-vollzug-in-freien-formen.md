@@ -66,8 +66,8 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **3.** Nur mit Zustimmung der Aufsichtsbehörde im Vollzug in freien Formen untergebracht werden können Gefangene, gegen die
   - **a)** während des laufenden Freiheitsentzugs eine lebenslange Freiheitsstrafe vollzogen wird,
-  - **b)** eine Strafe vollzogen wurde oder zu vollziehen ist, die gemäß § 74a des Gerichtsverfassungsgesetzes von einer Strafkammer oder gemäß § 120 des [Gerichtsverfassungsgesetzes](https://www.revosax.sachsen.de/federal_laws/218/redirect) von einem Oberlandesgericht im ersten Rechtszug verhängt worden ist,
-  - **c)** eine vollziehbare Ausweisungsverfügung für den Geltungsbereich des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) oder eine sonstige Ausreisepflicht besteht oder
+  - **b)** eine Strafe vollzogen wurde oder zu vollziehen ist, die gemäß § 74a des Gerichtsverfassungsgesetzes von einer Strafkammer oder gemäß § 120 des [Gerichtsverfassungsgesetzes](../../laws/germany/gvg.md) von einem Oberlandesgericht im ersten Rechtszug verhängt worden ist,
+  - **c)** eine vollziehbare Ausweisungsverfügung für den Geltungsbereich des [Grundgesetzes](../../laws/germany/gg.md) oder eine sonstige Ausreisepflicht besteht oder
   - **d)** eine freiheitsentziehende Maßregel der Besserung und Sicherung oder eine sonstige Unterbringung gerichtlich angeordnet und noch nicht vollzogen ist. In den Fällen des Satzes 1 Buchstabe c hat die Anstalt vorab die zuständige Ausländerbehörde anzuhören. Sofern in den Fällen des Satzes 1 Buchstabe d die Maßregel der Sicherungsverwahrung angeordnet oder vorbehalten ist, hat die Anstalt vorab die zuständige Strafvollstreckungskammer anzuhören.
 
 - **4.** Die Entscheidung der Anstaltsleiterin oder des Anstaltsleiters über die Unterbringung im Vollzug in freien Formen wird durch eine Konferenz nach § 11 Absatz 5 Satz 1 des [Sächsischen Jugendstrafvollzugsgesetzes](https://www.revosax.sachsen.de/vorschrift/9746#p11) oder § 8 Absatz 6 Satz 1 des [Sächsischen Strafvollzugsgesetzes](https://www.revosax.sachsen.de/vorschrift/12801#p8) vorbereitet. Die Leitung der Einrichtung ist anzuhören.

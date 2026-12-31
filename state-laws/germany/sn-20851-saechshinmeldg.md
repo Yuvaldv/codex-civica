@@ -22,11 +22,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1 Einrichtung interner Meldestellen
 
-- <sup>1</sup>Gemeinden, Landkreise, Verwaltungsverbände, Zweckverbände und sonstige Beschäftigungsgeber, die im kommunalen Eigentum oder unter kommunaler Kontrolle stehen, haben Stellen einzurichten, an die sich Beschäftigte wenden können, um Verstöße nach § 2 [des Hinweisgeberschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/1174/redirect) vom 31. Mai 2023 (BGBl. 2023 I Nr. 140) in der jeweils geltenden Fassung mitzuteilen. <sup>2</sup>Diese Pflicht gilt nur für Gemeinden, Landkreise und Verwaltungsverbände mit mindestens 10 000 Einwohnerinnen und Einwohnern und mindestens 50 Beschäftigten sowie für Zweckverbände und sonstige Beschäftigungsgeber mit mindestens 50 Beschäftigten. <sup>3</sup>Mehrere Beschäftigungsgeber können eine gemeinsame interne Meldestelle einrichten und betreiben. <sup>4</sup>Die Pflicht, Maßnahmen zu ergreifen, um den Verstoß abzustellen, verbleibt bei dem einzelnen Beschäftigungsgeber.
+- <sup>1</sup>Gemeinden, Landkreise, Verwaltungsverbände, Zweckverbände und sonstige Beschäftigungsgeber, die im kommunalen Eigentum oder unter kommunaler Kontrolle stehen, haben Stellen einzurichten, an die sich Beschäftigte wenden können, um Verstöße nach § 2 [des Hinweisgeberschutzgesetzes](../../laws/germany/hinschg.md) vom 31. Mai 2023 (BGBl. 2023 I Nr. 140) in der jeweils geltenden Fassung mitzuteilen. <sup>2</sup>Diese Pflicht gilt nur für Gemeinden, Landkreise und Verwaltungsverbände mit mindestens 10 000 Einwohnerinnen und Einwohnern und mindestens 50 Beschäftigten sowie für Zweckverbände und sonstige Beschäftigungsgeber mit mindestens 50 Beschäftigten. <sup>3</sup>Mehrere Beschäftigungsgeber können eine gemeinsame interne Meldestelle einrichten und betreiben. <sup>4</sup>Die Pflicht, Maßnahmen zu ergreifen, um den Verstoß abzustellen, verbleibt bei dem einzelnen Beschäftigungsgeber.
 
 ### § 2 Betrieb der internen Meldestellen
 
-- Für die Organisation der internen Meldestellen und den Umgang mit Meldungen gelten § 7 Absatz 2 sowie die §§ 8 bis 11 und 13 bis 18 [des Hinweisgeberschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/1174/redirect) entsprechend.
+- Für die Organisation der internen Meldestellen und den Umgang mit Meldungen gelten § 7 Absatz 2 sowie die §§ 8 bis 11 und 13 bis 18 [des Hinweisgeberschutzgesetzes](../../laws/germany/hinschg.md) entsprechend.
 
 ### § 3 Inkrafttreten
 

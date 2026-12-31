@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Rechtsbereinigt mit Stand vom 16. März 2012
 
-- Aufgrund von § 92 Abs. 4 [Elftes Buch Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/357/redirect) ([SGB XI](https://www.revosax.sachsen.de/federal_laws/357/redirect)) vom 26. Mai 1994 (BGBl. I S. 1015), zuletzt geändert durch Artikel 6 des Gesetzes vom 29. Juli 1994 (BGBl. I S. 1890), wird verordnet:
+- Aufgrund von § 92 Abs. 4 [Elftes Buch Sozialgesetzbuch](../../laws/germany/sgb_11.md) ([SGB XI](../../laws/germany/sgb_11.md)) vom 26. Mai 1994 (BGBl. I S. 1015), zuletzt geändert durch Artikel 6 des Gesetzes vom 29. Juli 1994 (BGBl. I S. 1890), wird verordnet:
 
 ### § 1  Bildung und Aufgabe
 
@@ -117,7 +117,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 15  Entschädigung für Zeitaufwand, Auslagen und Reisekosten
 
 - **(1)** Die Mitglieder erhalten Reisekosten sowie Ersatz für sonstige Barauslagen und Zeitaufwand von den Beteiligten, die sie bestellt haben, nach deren Regelungen.
-- **(2)** <sup>1</sup>Soweit Sachverständige hinzugezogen werden, erhalten sie eine Vergütung und Auslagenersatz nach den Vorschriften der Abschnitte 2 und 3 des Gesetzes über die Vergütung von Sachverständigen, Dolmetscherinnen, Dolmetschern, Übersetzerinnen und Übersetzern sowie die Entschädigung von ehrenamtlichen Richterinnen, ehrenamtlichen Richtern, Zeuginnen, Zeugen und Dritten ( [Justizvergütungs- und -entschädigungsgesetz](https://www.revosax.sachsen.de/federal_laws/257/redirect) – [JVEG](https://www.revosax.sachsen.de/federal_laws/257/redirect)) vom 5. Mai 2004 (BGBl. I S. 718, 776), das zuletzt durch Artikel 7 Abs. 3 des Gesetzes vom 30. Juli 2009 (BGBl. I S. 2449, 2469) geändert worden ist, in der jeweils geltenden Fassung. <sup>2</sup>Ansprüche auf Vergütung sind bei der Geschäftsstelle schriftlich geltend zu machen.<sup>13</sup>
+- **(2)** <sup>1</sup>Soweit Sachverständige hinzugezogen werden, erhalten sie eine Vergütung und Auslagenersatz nach den Vorschriften der Abschnitte 2 und 3 des Gesetzes über die Vergütung von Sachverständigen, Dolmetscherinnen, Dolmetschern, Übersetzerinnen und Übersetzern sowie die Entschädigung von ehrenamtlichen Richterinnen, ehrenamtlichen Richtern, Zeuginnen, Zeugen und Dritten ( [Justizvergütungs- und -entschädigungsgesetz](../../laws/germany/jveg.md) – [JVEG](../../laws/germany/jveg.md)) vom 5. Mai 2004 (BGBl. I S. 718, 776), das zuletzt durch Artikel 7 Abs. 3 des Gesetzes vom 30. Juli 2009 (BGBl. I S. 2449, 2469) geändert worden ist, in der jeweils geltenden Fassung. <sup>2</sup>Ansprüche auf Vergütung sind bei der Geschäftsstelle schriftlich geltend zu machen.<sup>13</sup>
 
 ### § 16  Kosten
 

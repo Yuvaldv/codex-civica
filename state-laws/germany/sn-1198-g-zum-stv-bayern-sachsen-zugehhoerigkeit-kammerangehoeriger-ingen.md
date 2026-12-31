@@ -22,7 +22,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 1
 
-- **(1)** <sup>1</sup>Dem am 18. Juni 1998 in Dresden unterzeichneten [Staatsvertrag](https://www.revosax.sachsen.de/Text.link?stid=5838) zwischen dem Freistaat Sachsen und dem Freistaat Bayern über die Zugehörigkeit der kammerangehörigen Ingenieure des Freistaates Sachsen zur Bayerischen Ingenieurversorgung-Bau wird zugestimmt. <sup>2</sup>Das Grundrecht auf informationelle Selbstbestimmung (Artikel 2 Abs. 1 in Verbindung mit Artikel 1 Abs. 1 [Grundgesetz](https://www.revosax.sachsen.de/federal_laws/215/redirect), Artikel 33 Sächsische Verfassung) wird durch Artikel 8 des Staatsvertrages eingeschränkt.
+- **(1)** <sup>1</sup>Dem am 18. Juni 1998 in Dresden unterzeichneten [Staatsvertrag](https://www.revosax.sachsen.de/Text.link?stid=5838) zwischen dem Freistaat Sachsen und dem Freistaat Bayern über die Zugehörigkeit der kammerangehörigen Ingenieure des Freistaates Sachsen zur Bayerischen Ingenieurversorgung-Bau wird zugestimmt. <sup>2</sup>Das Grundrecht auf informationelle Selbstbestimmung (Artikel 2 Abs. 1 in Verbindung mit Artikel 1 Abs. 1 [Grundgesetz](../../laws/germany/gg.md), Artikel 33 Sächsische Verfassung) wird durch Artikel 8 des Staatsvertrages eingeschränkt.
 - **(2)** Der Staatsvertrag wird nachstehend veröffentlicht.
 
 ### Artikel 2

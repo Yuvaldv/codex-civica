@@ -26,21 +26,21 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1  Zweck
 
-- **(1)** Das Gesetz dient dem Schutz des ungeborenen Lebens und der Bewältigung aller eine Schwangerschaft mittelbar und unmittelbar betreffenden Fragen durch Sicherstellung eines ausreichenden pluralen Angebotes an Beratungsstellen nach den §§ 3 und 8 des Gesetzes zur Vermeidung und Bewältigung von Schwangerschaftskonflikten ([Schwangerschaftskonfliktgesetz](https://www.revosax.sachsen.de/federal_laws/343/redirect) – [SchKG](https://www.revosax.sachsen.de/federal_laws/343/redirect)) vom 27. Juli 1992 (BGBl. I S. 1398), das zuletzt durch Artikel 1 des Gesetzes vom 21. August 1995 (BGBl. I S. 1050) geändert worden ist, in der jeweils geltenden Fassung.
-- **(2)** Das Gesetz regelt die Aufgaben der Beratungsstellen, die Anerkennung von Schwangerschaftskonfliktberatungsstellen nach § 9 SchKG und die staatliche Förderung der Beratungsstellen nach § 4 [SchKG](https://www.revosax.sachsen.de/federal_laws/343/redirect).
+- **(1)** Das Gesetz dient dem Schutz des ungeborenen Lebens und der Bewältigung aller eine Schwangerschaft mittelbar und unmittelbar betreffenden Fragen durch Sicherstellung eines ausreichenden pluralen Angebotes an Beratungsstellen nach den §§ 3 und 8 des Gesetzes zur Vermeidung und Bewältigung von Schwangerschaftskonflikten ([Schwangerschaftskonfliktgesetz](../../laws/germany/beratungsg.md) – [SchKG](../../laws/germany/beratungsg.md)) vom 27. Juli 1992 (BGBl. I S. 1398), das zuletzt durch Artikel 1 des Gesetzes vom 21. August 1995 (BGBl. I S. 1050) geändert worden ist, in der jeweils geltenden Fassung.
+- **(2)** Das Gesetz regelt die Aufgaben der Beratungsstellen, die Anerkennung von Schwangerschaftskonfliktberatungsstellen nach § 9 SchKG und die staatliche Förderung der Beratungsstellen nach § 4 [SchKG](../../laws/germany/beratungsg.md).
 
 ### § 2  Aufgaben der Beratungsstellen
 
 - **(1)** Die Beratungsstellen nehmen folgende Aufgaben wahr:
-  - **1.** Beratung gemäß § 2 [SchKG](https://www.revosax.sachsen.de/federal_laws/343/redirect),
-  - **2.** Schwangerschaftskonfliktberatung gemäß den §§ 5 bis 7 [SchKG](https://www.revosax.sachsen.de/federal_laws/343/redirect),
-  - **3.** Erstellen eines jährlichen Berichtes gemäß § 10 Abs. 1 [SchKG](https://www.revosax.sachsen.de/federal_laws/343/redirect),
+  - **1.** Beratung gemäß § 2 [SchKG](../../laws/germany/beratungsg.md),
+  - **2.** Schwangerschaftskonfliktberatung gemäß den §§ 5 bis 7 [SchKG](../../laws/germany/beratungsg.md),
+  - **3.** Erstellen eines jährlichen Berichtes gemäß § 10 Abs. 1 [SchKG](../../laws/germany/beratungsg.md),
   - **4.** präventive, altersgerechte, geschlechtsspezifische und zielgruppenorientierte Angebote zu Fragen der Partnerschaft, Sexualaufklärung, Familienplanung und Schwangerschaft sowie der Schutzwürdigkeit des ungeborenen Lebens und der Entwicklung des ungeborenen Kindes,
   - **5.** Öffentlichkeitsarbeit, die über die Aufgaben und Arbeitsweise der Beratungsstellen allgemein informiert und die Bekanntheit und Erreichbarkeit der Beratungsstelle fördert,
   - **6.** Beratung zu und Entgegennahme, Vorprüfung und Weiterleitung von Anträgen auf finanzielle Hilfen an die Stiftung „Hilfe für Familien, Mutter und Kind“ des Freistaates Sachsen,
   - **7.** Beratung im Zusammenhang mit der pränatalen Diagnostik und
   - **8.** Mitarbeit in lokalen Netzwerken, die dem Kinderschutz dienen.
-- **(2)** Absatz 1 Nr. 2 und 3 gilt nicht für Beratungsstellen, die ausschließlich Beratung nach § 2 [SchKG](https://www.revosax.sachsen.de/federal_laws/343/redirect) anbieten.
+- **(2)** Absatz 1 Nr. 2 und 3 gilt nicht für Beratungsstellen, die ausschließlich Beratung nach § 2 [SchKG](../../laws/germany/beratungsg.md) anbieten.
 - **(3)** Der in Absatz 1 Nr. 3 genannte jährliche Bericht ist jeweils bis zum 31. März des Folgejahres dem Staatsministerium für Soziales vorzulegen.
 
 ## Abschnitt 2 Anerkennung von Schwangerschaftskonfliktberatungsstellen
@@ -48,20 +48,20 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 3  Anerkennungsverfahren
 
 - **(1)** Das Staatsministerium für Soziales ist für die Anerkennung von Schwangerschaftskonfliktberatungsstellen zuständig.
-- **(2)** <sup>1</sup>Schwangerschaftskonfliktberatungsstellen werden auf schriftlichen Antrag des Trägers anerkannt, wenn sie die Voraussetzungen nach § 9 [SchKG](https://www.revosax.sachsen.de/federal_laws/343/redirect) und § 4 erfüllen und dies dem Staatsministerium für Soziales nachweisen. <sup>2</sup>Beizufügen ist eine schriftliche Erklärung der beratenden Personen, in der sie bestätigen, die Beratung nach den in den §§ 5 und 6 [SchKG](https://www.revosax.sachsen.de/federal_laws/343/redirect) festgelegten Grundsätzen durchzuführen.
-- **(3)** Änderungen, welche die Voraussetzungen der Anerkennung nach § 9 [SchKG](https://www.revosax.sachsen.de/federal_laws/343/redirect) und § 4 betreffen, sind dem Staatsministerium für Soziales unverzüglich schriftlich anzuzeigen.
+- **(2)** <sup>1</sup>Schwangerschaftskonfliktberatungsstellen werden auf schriftlichen Antrag des Trägers anerkannt, wenn sie die Voraussetzungen nach § 9 [SchKG](../../laws/germany/beratungsg.md) und § 4 erfüllen und dies dem Staatsministerium für Soziales nachweisen. <sup>2</sup>Beizufügen ist eine schriftliche Erklärung der beratenden Personen, in der sie bestätigen, die Beratung nach den in den §§ 5 und 6 [SchKG](../../laws/germany/beratungsg.md) festgelegten Grundsätzen durchzuführen.
+- **(3)** Änderungen, welche die Voraussetzungen der Anerkennung nach § 9 [SchKG](../../laws/germany/beratungsg.md) und § 4 betreffen, sind dem Staatsministerium für Soziales unverzüglich schriftlich anzuzeigen.
 - **(4)** Die Anerkennung der Schwangerschaftskonfliktberatungsstelle wird unbefristet erteilt.
 - **(5)** Die Anerkennung ist zu widerrufen, wenn
   - **1.** der Träger die Schwangerschaftskonfliktberatungsstelle schließt,
   - **2.** der Träger die Schwangerschaftskonfliktberatungsstelle an einen anderen Träger übergibt,
-  - **3.** die Anerkennungsvoraussetzungen nach § 9 [SchKG](https://www.revosax.sachsen.de/federal_laws/343/redirect) und § 4 nicht mehr erfüllt sind oder
+  - **3.** die Anerkennungsvoraussetzungen nach § 9 [SchKG](../../laws/germany/beratungsg.md) und § 4 nicht mehr erfüllt sind oder
   - **4.** die Schwangerschaftskonfliktberatungsstelle ihre Tätigkeit für länger als 2 Monate einstellt. <sup>2</sup>Davon ausgenommen sind Schwangerschaftskonfliktberatungsstellen, die nur mit einer Fachkraft besetzt sind, wenn diese wegen Krankheit länger als 2 Monate ausfällt.
 - **(6)** Erteilung und Widerruf der Anerkennung werden im Sächsischen Amtsblatt öffentlich bekannt gemacht.
 - **(7)** Die Anerkennung begründet keinen Anspruch auf staatliche Förderung.
 
 ### § 4  Landesrechtliche Anforderungen an Schwangerschaftskonfliktberatungsstellen
 
-- **(1)** Eine Beratungsstelle verfügt über hinreichend persönlich und fachlich qualifiziertes und der Zahl nach ausreichendes Personal gemäß § 9 Nr. 1 [SchKG](https://www.revosax.sachsen.de/federal_laws/343/redirect), wenn
+- **(1)** Eine Beratungsstelle verfügt über hinreichend persönlich und fachlich qualifiziertes und der Zahl nach ausreichendes Personal gemäß § 9 Nr. 1 [SchKG](../../laws/germany/beratungsg.md), wenn
   - **1.** sie über mindestens eine in der Beratungstätigkeit erfahrene und mit den Hilfen vertraute Fachkraft verfügt; als erfahren gilt, wer über eine mindestens 3-jährige praktische Erfahrung bei der Erledigung der Aufgaben gemäß § 2 Abs. 1 verfügt,
   - **2.** die Fachkräfte einen der folgenden Abschlüsse nachweisen:
     - **a)** staatlich anerkannte Sozialarbeiterin oder Diplom-Sozialpädagogin oder staatlich anerkannter Sozialarbeiter oder Diplom-Sozialpädagoge,
@@ -69,10 +69,10 @@ generated_by: "pipeline/germany/saxony.py"
     - **c)** Ärztin oder Arzt mit einem beraterspezifischen Fortbildungsnachweis oder
     - **d)** Ehe-, Familien- und Lebensberaterin oder -berater mit einer vom Deutschen Arbeitskreis für Jugend-, Ehe- und Familienberatung anerkannten Ausbildung;
       - im Einzelfall kann das Staatsministerium für Soziales Fachkräfte mit einer vergleichbaren Ausbildung anerkennen,
-  - **3.** die Fachkräfte eine zusätzliche Qualifikation für die Schwangerschaftskonfliktberatung im Umfang von mindestens 100 Stunden innerhalb von 3 Jahren bei einem durch das Staatsministerium für Soziales bestätigten Anbieter nachweisen; dabei gilt, dass nach Abschluss eines Grundkurses im Umfang von mindestens 40 Stunden und nach Vorlage der in § 3 Abs. 2 Satz 2 genannten Erklärung die Fachkräfte bereits berechtigt sind, Schwangerschaftskonfliktberatungen nach den §§ 5 und 6 [SchKG](https://www.revosax.sachsen.de/federal_laws/343/redirect) durchzuführen; eine endgültige Anerkennung erfolgt erst nach Abschluss der Zusatzqualifikation,
+  - **3.** die Fachkräfte eine zusätzliche Qualifikation für die Schwangerschaftskonfliktberatung im Umfang von mindestens 100 Stunden innerhalb von 3 Jahren bei einem durch das Staatsministerium für Soziales bestätigten Anbieter nachweisen; dabei gilt, dass nach Abschluss eines Grundkurses im Umfang von mindestens 40 Stunden und nach Vorlage der in § 3 Abs. 2 Satz 2 genannten Erklärung die Fachkräfte bereits berechtigt sind, Schwangerschaftskonfliktberatungen nach den §§ 5 und 6 [SchKG](../../laws/germany/beratungsg.md) durchzuführen; eine endgültige Anerkennung erfolgt erst nach Abschluss der Zusatzqualifikation,
   - **4.** der Träger der Beratungsstelle die erforderliche Fortbildung und die regelmäßige Teilnahme an Besprechungen mit externen Beratern zur systematischen Reflexion des beruflichen Handelns (Supervision) für die in der Beratungsstelle tätigen Fachkräfte sicherstellt,
-  - **5.** der Träger der Beratungsstelle deren Beschäftigte und Beauftragte über ihre Pflicht zur Verschwiegenheit (§ 203 Abs. 1 Nr. 4a des [Strafgesetzbuches](https://www.revosax.sachsen.de/federal_laws/372/redirect)) und ihr Zeugnisverweigerungsrecht (§ 53 Abs. 1 Satz 1 Nr. 3a der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect)) unterrichtet und auf die strafrechtlichen Folgen einer Verletzung der Verschwiegenheitspflicht hingewiesen hat.
-- **(2)** Die Voraussetzungen des § 9 [SchKG](https://www.revosax.sachsen.de/federal_laws/343/redirect) liegen ferner nur dann vor, wenn der Träger
+  - **5.** der Träger der Beratungsstelle deren Beschäftigte und Beauftragte über ihre Pflicht zur Verschwiegenheit (§ 203 Abs. 1 Nr. 4a des [Strafgesetzbuches](../../laws/germany/stgb.md)) und ihr Zeugnisverweigerungsrecht (§ 53 Abs. 1 Satz 1 Nr. 3a der [Strafprozessordnung](../../laws/germany/stpo.md)) unterrichtet und auf die strafrechtlichen Folgen einer Verletzung der Verschwiegenheitspflicht hingewiesen hat.
+- **(2)** Die Voraussetzungen des § 9 [SchKG](../../laws/germany/beratungsg.md) liegen ferner nur dann vor, wenn der Träger
   - **1.** eine Körperschaft des Privatrechts, die einem Spitzenverband der Freien Wohlfahrtspflege oder dessen Mitgliedsorganisationen angehören soll, oder eine kommunale Gebietskörperschaft ist,
   - **2.** über die zur Durchführung der Beratung geeigneten Räumlichkeiten verfügt,
   - **3.** an mindestens 4 Tagen pro Woche regelmäßige Öffnungszeiten einrichtet, so dass auch Berufstätige das Angebot wahrnehmen können, und
@@ -84,12 +84,12 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 5  Beteiligung der kommunalen Gebietskörperschaften
 
-- Landkreise und Kreisfreie Städte nehmen die Aufgaben der Beratungsstellen gemäß den §§ 3 und 8 [SchKG](https://www.revosax.sachsen.de/federal_laws/343/redirect) neben den Körperschaften des Privatrechts und den Ärztinnen und Ärzten nach Maßgabe des § 17 Absatz 3 Nummer 1 des [Sächsischen Gesundheitsdienstgesetzes](https://www.revosax.sachsen.de/vorschrift/3348#p17) vom 11. Dezember 1991 (SächsGVBl. S. 413), das zuletzt durch Artikel 1 des Gesetzes vom 17. Juli 2024 (SächsGVBl. S. 662) geändert worden ist, in der jeweils geltenden Fassung, wahr.<sup>1</sup>
+- Landkreise und Kreisfreie Städte nehmen die Aufgaben der Beratungsstellen gemäß den §§ 3 und 8 [SchKG](../../laws/germany/beratungsg.md) neben den Körperschaften des Privatrechts und den Ärztinnen und Ärzten nach Maßgabe des § 17 Absatz 3 Nummer 1 des [Sächsischen Gesundheitsdienstgesetzes](https://www.revosax.sachsen.de/vorschrift/3348#p17) vom 11. Dezember 1991 (SächsGVBl. S. 413), das zuletzt durch Artikel 1 des Gesetzes vom 17. Juli 2024 (SächsGVBl. S. 662) geändert worden ist, in der jeweils geltenden Fassung, wahr.<sup>1</sup>
 
 ### § 6  Förderung von Beratungsstellen
 
 - **(1)** <sup>1</sup>Innerhalb eines Einzugsgebietes werden Beratungsstellen gefördert, soweit sie aufgrund ihrer Trägerschaft und ihres Standortes zur Sicherung eines wohnortnahen, pluralen Angebotes erforderlich sind. <sup>2</sup>Beratungsstellen sind wohnortnah, wenn Ratsuchenden aus dem Einzugsgebiet die Hin- und Rückreise mit öffentlichen Verkehrsmitteln innerhalb eines Tages möglich ist. <sup>3</sup>Das Angebot ist innerhalb eines Einzugsgebietes plural, wenn mindestens die Auswahl zwischen 2 Beratungsstellen unterschiedlicher Trägerschaft besteht. <sup>4</sup>Den Religionen und Weltanschauungen soll angemessen Rechnung getragen werden.
-- **(2)** <sup>1</sup>Eine Förderung erfolgt in dem Umfang, der zur Einhaltung des Personalschlüssels gemäß § 4 Abs. 1 Satz 1 und 2 [SchKG](https://www.revosax.sachsen.de/federal_laws/343/redirect) notwendig ist. <sup>2</sup>Die Gesamtzahl der geförderten Beratungsfachkräfte setzt sich zusammen aus der Anzahl der Vollzeitäquivalente nach § 4 Abs. 1 [SchKG](https://www.revosax.sachsen.de/federal_laws/343/redirect) und fünf Vollzeitäquivalenten für Aufgaben nach § 2 Abs. 1 Nr. 7 und 8.
+- **(2)** <sup>1</sup>Eine Förderung erfolgt in dem Umfang, der zur Einhaltung des Personalschlüssels gemäß § 4 Abs. 1 Satz 1 und 2 [SchKG](../../laws/germany/beratungsg.md) notwendig ist. <sup>2</sup>Die Gesamtzahl der geförderten Beratungsfachkräfte setzt sich zusammen aus der Anzahl der Vollzeitäquivalente nach § 4 Abs. 1 [SchKG](../../laws/germany/beratungsg.md) und fünf Vollzeitäquivalenten für Aufgaben nach § 2 Abs. 1 Nr. 7 und 8.
 - **(3)** Sofern aufgrund der sinkenden Bevölkerungszahl eine Reduzierung der Beratungskapazitäten erforderlich ist, wird dabei die bisherige Auslastung der Beratungsstellen als wesentliches Kriterium berücksichtigt, soweit die Pluralität und Wohnortnähe der Beratungsangebote gesichert bleibt.
 
 ### § 7  Verordnungsermächtigung
@@ -99,7 +99,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **2.** das Festlegen von Einzugsgebieten,
   - **3.** die Höhe der Landesförderung sowie
   - **4.** die Berechnungsgrundlage für die Ermittlung des Auslastungsgrades und die Reduzierung der Förderung bei sehr geringem Auslastungsgrad.
-- **(2)** Beratungsstellen gemäß § 3 SchKG sind verpflichtet, dem Staatsministerium für Soziales jährlich bis zum 31. März des Folgejahres zur Ermittlung der Auslastung einen Bericht vorzulegen, der statistische Angaben zu den Aufgaben gemäß § 2 [SchKG](https://www.revosax.sachsen.de/federal_laws/343/redirect) enthält.
+- **(2)** Beratungsstellen gemäß § 3 SchKG sind verpflichtet, dem Staatsministerium für Soziales jährlich bis zum 31. März des Folgejahres zur Ermittlung der Auslastung einen Bericht vorzulegen, der statistische Angaben zu den Aufgaben gemäß § 2 [SchKG](../../laws/germany/beratungsg.md) enthält.
 
 ## Abschnitt 4 Schlussbestimmungen
 

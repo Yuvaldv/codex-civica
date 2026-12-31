@@ -128,7 +128,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **23.** die Mulde mit nicht motorgetriebenen Wasserfahrzeugen außerhalb des Zeitraumes vom 15. Juli bis 31. Oktober eines jeden Jahres zu befahren;
   - **24.** unter Nummer 23 bezeichnete Wasserfahrzeuge in die Mulde beziehungsweise aus der Mulde außerhalb der vor Ort gekennzeichneten Stellen an der Fähre Gruna und an einer weiteren Stelle ein- beziehungsweise auszusetzen;
   - **25.** mit unter Nummer 23 bezeichneten Wasserfahrzeugen auf der Mulde zu ankern;
-  - **26.** mit Luftfahrzeugen im Sinne des § 1 Abs. 2 des [Luftverkehrsgesetzes](https://www.revosax.sachsen.de/federal_laws/280/redirect) ( LuftVG) in der Fassung der Bekanntmachung vom 27. März 1999 (BGBl. I S. 550) zu starten oder zu landen außer in den Fällen des § 25 Abs. 2 [LuftVG](https://www.revosax.sachsen.de/federal_laws/280/redirect);
+  - **26.** mit Luftfahrzeugen im Sinne des § 1 Abs. 2 des [Luftverkehrsgesetzes](../../laws/germany/luftvg.md) ( LuftVG) in der Fassung der Bekanntmachung vom 27. März 1999 (BGBl. I S. 550) zu starten oder zu landen außer in den Fällen des § 25 Abs. 2 [LuftVG](../../laws/germany/luftvg.md);
   - **27.** zu zelten oder zu lagern;
   - **28.** Feuer anzumachen oder zu unterhalten;
   - **29.** Plakate, Bild- oder Schrifttafeln oder sonstige Werbeanlagen aufzustellen oder anzubringen;
@@ -227,7 +227,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **23.** entgegen § 4 Abs. 2 Nr. 23 die Mulde mit nicht motorgetriebenen Wasserfahrzeugen außerhalb des Zeitraumes vom 15. Juli bis 31. Oktober eines jeden Jahres befährt;
   - **24.** entgegen § 4 Abs. 2 Nr. 24 unter Nr. 23 bezeichnete Wasserfahrzeuge in die Mulde beziehungsweise aus der Mulde außerhalb der vor Ort gekennzeichneten Stellen an der Fähre Gruna und an einer weiteren Stelle ein- beziehungsweise aussetzt;
   - **25.** entgegen § 4 Abs. 2 Nr. 25 mit unter Nr. 23 bezeichneten Wasserfahrzeugen auf der Mulde ankert;
-  - **26.** entgegen § 4 Abs. 2 Nr. 26 mit Luftfahrzeugen im Sinne des § 1 Abs. 2 LuftVG startet oder landet, außer in den Fällen des § 25 Abs. 2 [LuftVG](https://www.revosax.sachsen.de/federal_laws/280/redirect);
+  - **26.** entgegen § 4 Abs. 2 Nr. 26 mit Luftfahrzeugen im Sinne des § 1 Abs. 2 LuftVG startet oder landet, außer in den Fällen des § 25 Abs. 2 [LuftVG](../../laws/germany/luftvg.md);
   - **27.** entgegen § 4 Abs. 2 Nr. 27 zeltet oder lagert;
   - **28.** entgegen § 4 Abs. 2 Nr. 28 Feuer anmacht oder unterhält;
   - **29.** entgegen § 4 Abs. 2 Nr. 29 Plakate, Bild- oder Schrifttafeln oder sonstige Werbeanlagen aufstellt oder anbringt;

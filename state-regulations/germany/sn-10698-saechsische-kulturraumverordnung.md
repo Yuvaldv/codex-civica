@@ -64,9 +64,9 @@ generated_by: "pipeline/germany/saxony.py"
 - Diese Verordnung tritt mit Wirkung vom 1. Januar 2009 in Kraft.
 - Dresden, den 3. März 2009
 - Die Staatsministerin für Wissenschaft und Kunst <br/> Dr. Eva-Maria Stange
-  - **1** Überschrift geändert durch [Verordnung vom 3. Mai 2022](https://www.revosax.sachsen.de/vorschrift/19617) (SächsGVBl. S. 309)
-  - **2** § 1 neu gefasst durch [Verordnung vom 5. Dezember 2018](https://www.revosax.sachsen.de/vorschrift/17974) (SächsGVBl. S. 827) und geändert durch [Verordnung vom 3. Mai 2022](https://www.revosax.sachsen.de/vorschrift/19617) (SächsGVBl. S. 309)
-  - **3** § 2 geändert durch [Verordnung vom 5. Dezember 2018](https://www.revosax.sachsen.de/vorschrift/17974) (SächsGVBl. S. 827) und durch [Verordnung vom 3. Mai 2022](https://www.revosax.sachsen.de/vorschrift/19617) (SächsGVBl. S. 309)
-  - **4** § 3 geändert durch [Verordnung vom 5. Dezember 2018](https://www.revosax.sachsen.de/vorschrift/17974) (SächsGVBl. S. 827) und durch [Verordnung vom 3. Mai 2022](https://www.revosax.sachsen.de/vorschrift/19617) (SächsGVBl. S. 309)
-  - **5** § 4 geändert durch [Verordnung vom 5. Dezember 2018](https://www.revosax.sachsen.de/vorschrift/17974) (SächsGVBl. S. 827) und durch [Verordnung vom 3. Mai 2022](https://www.revosax.sachsen.de/vorschrift/19617) (SächsGVBl. S. 309)
-  - **6** § 5 neu gefasst durch [Verordnung vom 5. Dezember 2018](https://www.revosax.sachsen.de/vorschrift/17974) (SächsGVBl. S. 827) und geändert durch [Verordnung](https://www.revosax.sachsen.de/vorschrift/19617) vom 3. Mai 2022 (SächsGVBl. S. 309)
+  - **1** Überschrift geändert durch [Verordnung vom 3. Mai 2022](./sn-19617-aend-saechskrvo.md) (SächsGVBl. S. 309)
+  - **2** § 1 neu gefasst durch [Verordnung vom 5. Dezember 2018](./sn-17974-aend-saechskrvo.md) (SächsGVBl. S. 827) und geändert durch [Verordnung vom 3. Mai 2022](./sn-19617-aend-saechskrvo.md) (SächsGVBl. S. 309)
+  - **3** § 2 geändert durch [Verordnung vom 5. Dezember 2018](./sn-17974-aend-saechskrvo.md) (SächsGVBl. S. 827) und durch [Verordnung vom 3. Mai 2022](./sn-19617-aend-saechskrvo.md) (SächsGVBl. S. 309)
+  - **4** § 3 geändert durch [Verordnung vom 5. Dezember 2018](./sn-17974-aend-saechskrvo.md) (SächsGVBl. S. 827) und durch [Verordnung vom 3. Mai 2022](./sn-19617-aend-saechskrvo.md) (SächsGVBl. S. 309)
+  - **5** § 4 geändert durch [Verordnung vom 5. Dezember 2018](./sn-17974-aend-saechskrvo.md) (SächsGVBl. S. 827) und durch [Verordnung vom 3. Mai 2022](./sn-19617-aend-saechskrvo.md) (SächsGVBl. S. 309)
+  - **6** § 5 neu gefasst durch [Verordnung vom 5. Dezember 2018](./sn-17974-aend-saechskrvo.md) (SächsGVBl. S. 827) und geändert durch [Verordnung](./sn-19617-aend-saechskrvo.md) vom 3. Mai 2022 (SächsGVBl. S. 309)

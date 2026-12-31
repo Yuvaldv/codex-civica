@@ -75,7 +75,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Zum Leiter eines Rechnungsprüfungsamtes darf nur bestellt werden, wer
   - **1.** die Voraussetzungen des § 62 Absatz 2 Nummer 1 der [Sächsischen Gemeindeordnung](https://www.revosax.sachsen.de/vorschrift/2754#p62) erfüllt oder
-  - **2.** einen nach Artikel 37 Absatz1 des [Einigungsvertrages](https://www.revosax.sachsen.de/federal_laws/146/redirect) anerkannten und gegenüber Nummer 1 gleichwertigen Bildungsabschluss nachweist und
+  - **2.** einen nach Artikel 37 Absatz1 des [Einigungsvertrages](http://www.gesetze-im-internet.de/einigvtr/) anerkannten und gegenüber Nummer 1 gleichwertigen Bildungsabschluss nachweist und
 - über eine mindestens dreijährige Berufserfahrung im öffentlichen Haushalts-, Rechnungs- oder Prüfungswesen verfügt.
 - **(2)** <sup>1</sup>Das Rechnungsprüfungsamt ist mit dem zur Erledigung seiner Aufgaben erforderlichen Personal und den erforderlichen Sachmitteln auszustatten. <sup>2</sup>Dies gilt insbesondere für Unternehmensprüfungen nach § 96a Absatz 1 Nummer 11 und 13 der [Sächsischen Gemeindeordnung](https://www.revosax.sachsen.de/vorschrift/2754#p96a) und für die Aufgaben nach § 106 Absatz 2 Satz 1 der [Sächsischen Gemeindeordnung](https://www.revosax.sachsen.de/vorschrift/2754#p106).
 - **(3)** <sup>1</sup>Leitende Mitarbeiter und Prüfer eines Rechnungsprüfungsamtes sollen ebenfalls die Voraussetzungen des Absatzes 1 erfüllen. <sup>2</sup>Für technische Prüfgebiete genügen hinsichtlich der Voraussetzungen des § 62 Absatz 2 Nummer 1 der [Sächsischen Gemeindeordnung](https://www.revosax.sachsen.de/vorschrift/2754#p62) auch gleichwertige Abschlüsse in technischen Bereichen.<sup>4</sup>

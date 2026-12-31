@@ -25,7 +25,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(1)** Am Tag des Inkrafttretens dieser Vorschrift erfolgt die formwechselnde Umwandlung der Landesbank Sachsen Girozentrale (Sachsen LB) in eine Aktiengesellschaft.
 - **(2)** <sup>1</sup>Die Anteilseigner der Sachsen LB im Zeitpunkt des Inkrafttretens dieser Vorschrift gelten als Gründer der Aktiengesellschaft; diese stellen deren Satzung fest. <sup>2</sup>Die Anteilseigner der Sachsen LB im Zeitpunkt des Wirksamwerdens der Umwandlung übernehmen das Grundkapital der Aktiengesellschaft.
 - **(3)** <sup>1</sup>Die Aktiengesellschaft führt die Firma „Landesbank Sachsen Aktiengesellschaft“ und hat ihren Sitz in Leipzig. <sup>2</sup>Firma und Sitz können durch die Satzung geändert werden.
-- **(4)** Die Vorschriften des Ersten Teils des Fünften Buches des [Umwandlungsgesetzes](https://www.revosax.sachsen.de/federal_laws/407/redirect) vom 28. Oktober 1994 (BGBl. I S. 3210, 1995 S. 428), das zuletzt durch Artikel 1 des Gesetzes vom 19. April 2007 (BGBl. I S. 542) geändert worden ist, sind nicht anzuwenden.
+- **(4)** Die Vorschriften des Ersten Teils des Fünften Buches des [Umwandlungsgesetzes](../../laws/germany/umwg_1995.md) vom 28. Oktober 1994 (BGBl. I S. 3210, 1995 S. 428), das zuletzt durch Artikel 1 des Gesetzes vom 19. April 2007 (BGBl. I S. 542) geändert worden ist, sind nicht anzuwenden.
 
 ### § 2  Anmeldung des Formwechsels
 
@@ -35,7 +35,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Die Eintragung der Aktiengesellschaft in das Handelsregister hat folgende Wirkungen:
   - **1.** Die Sachsen LB besteht als Aktiengesellschaft weiter.
-  - **2.** Die Anteilseigner der Sachsen LB im Zeitpunkt des Wirksamwerdens der Umwandlung sind an der Aktiengesellschaft nach Maßgabe des [Aktiengesetzes](https://www.revosax.sachsen.de/federal_laws/45/redirect) und der Satzung als Aktionäre beteiligt.
+  - **2.** Die Anteilseigner der Sachsen LB im Zeitpunkt des Wirksamwerdens der Umwandlung sind an der Aktiengesellschaft nach Maßgabe des [Aktiengesetzes](../../laws/germany/aktg.md) und der Satzung als Aktionäre beteiligt.
 
 ### § 4  Haftung
 
@@ -43,7 +43,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 5  Übergangsmandat im Betrieb der Aktiengesellschaft
 
-- **(1)** <sup>1</sup>Die Aufgaben des Betriebsrats im Betrieb der Aktiengesellschaft nimmt übergangsweise der bisherige Personalrat nach den Bestimmungen des [Betriebsverfassungsgesetzes](https://www.revosax.sachsen.de/federal_laws/90/redirect) in der Fassung der Bekanntmachung vom 25. September 2001 (BGBl. I S. 2518), zuletzt geändert durch Artikel 221 der Verordnung vom 31. Oktober 2006 (BGBl. I S. 2407, 2434), in der jeweils geltenden Fassung, wahr. <sup>2</sup>Das Übergangsmandat des jeweiligen Personalrats endet, sobald in dem Betrieb ein Betriebsrat gewählt und das Wahlergebnis bekannt gegeben ist, spätestens sechs Monate nach der Eintragung der Aktiengesellschaft in das Handelsregister.
+- **(1)** <sup>1</sup>Die Aufgaben des Betriebsrats im Betrieb der Aktiengesellschaft nimmt übergangsweise der bisherige Personalrat nach den Bestimmungen des [Betriebsverfassungsgesetzes](../../laws/germany/betrvg.md) in der Fassung der Bekanntmachung vom 25. September 2001 (BGBl. I S. 2518), zuletzt geändert durch Artikel 221 der Verordnung vom 31. Oktober 2006 (BGBl. I S. 2407, 2434), in der jeweils geltenden Fassung, wahr. <sup>2</sup>Das Übergangsmandat des jeweiligen Personalrats endet, sobald in dem Betrieb ein Betriebsrat gewählt und das Wahlergebnis bekannt gegeben ist, spätestens sechs Monate nach der Eintragung der Aktiengesellschaft in das Handelsregister.
 - **(2)** Absatz 1 gilt für die Jugend- und Auszubildendenvertretungen sowie für die Schwerbehindertenvertretung der Sachsen LB entsprechend.
 
 ### § 6  Fortgeltung von Dienstvereinbarungen
@@ -53,5 +53,5 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 7  Abgabenfreiheit
 
 - **(1)** Rechtsänderungen aufgrund der formwechselnden Umwandlung der Sachsen LB in eine Aktiengesellschaft sind frei von landesrechtlich geregelten öffentlichen Abgaben und Auslagen.
-- **(2)** Für die im Zusammenhang mit den Rechtsänderungen stehenden Eintragungen in das Grundbuch und die sonstigen gerichtlichen Geschäfte werden Gebühren und Auslagen nach dem Gesetz über die Kosten in Angelegenheiten der freiwilligen Gerichtsbarkeit ([Kostenordnung](https://www.revosax.sachsen.de/federal_laws/505/redirect)) in der im Bundesgesetzblatt Teil III, Gliederungsnummer 361-1, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 2 Abs. 14 des Gesetzes vom 19. Februar 2007 (BGBl. I S. 122, 141), in der jeweils geltenden Fassung, nicht erhoben.
+- **(2)** Für die im Zusammenhang mit den Rechtsänderungen stehenden Eintragungen in das Grundbuch und die sonstigen gerichtlichen Geschäfte werden Gebühren und Auslagen nach dem Gesetz über die Kosten in Angelegenheiten der freiwilligen Gerichtsbarkeit ([Kostenordnung](../../laws/germany/gnotkg.md)) in der im Bundesgesetzblatt Teil III, Gliederungsnummer 361-1, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 2 Abs. 14 des Gesetzes vom 19. Februar 2007 (BGBl. I S. 122, 141), in der jeweils geltenden Fassung, nicht erhoben.
   - **1** §§ 4 bis 6 treten am Tag des Wirksamwerdens des Formwechsels in Kraft. \[Wirksamwerden des Formwechsels am 26. Oktober 2007 lt. Bek. vom 18. Januar 2008 (SächsGVBl. S. 98)\]

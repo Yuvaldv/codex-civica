@@ -206,7 +206,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 16  Bekanntmachungen
 
 - **(1)** <sup>1</sup>Den Schülervertretungen ist in der Schule in angemessenem Umfang eine Möglichkeit für ihre Bekanntmachungen, möglichst in Form eines eigenen Schwarzen Brettes, zur Verfügung zu stellen. <sup>2</sup>Die Bekanntmachungen bedürfen nicht der vorherigen Genehmigung durch den Schulleiter.
-- **(2)** <sup>1</sup>Der Schulleiter kann Bekanntmachungen entfernen lassen, wenn der Inhalt oder die Art der Bekanntmachung gegen das [Grundgesetz](https://www.revosax.sachsen.de/federal_laws/215/redirect), die Verfassung des Freistaates Sachsen, ein Gesetz oder sonstige Rechts- und Verwaltungsvorschriften verstößt oder die Erfüllung der Aufgaben der Schule ernsthaft gefährdet wird. <sup>2</sup>Der Schulleiter muss die Entscheidung begründen.
+- **(2)** <sup>1</sup>Der Schulleiter kann Bekanntmachungen entfernen lassen, wenn der Inhalt oder die Art der Bekanntmachung gegen das [Grundgesetz](../../laws/germany/gg.md), die Verfassung des Freistaates Sachsen, ein Gesetz oder sonstige Rechts- und Verwaltungsvorschriften verstößt oder die Erfüllung der Aufgaben der Schule ernsthaft gefährdet wird. <sup>2</sup>Der Schulleiter muss die Entscheidung begründen.
 - **(3)** <sup>1</sup>Sonstige Bekanntmachungen der Schülervertretungen außerhalb des Schwarzen Brettes bedürfen der Genehmigung des Schulleiters. <sup>2</sup>Das Gleiche gilt für die Verteilung von Schriften und Flugblättern auf dem Schulgrundstück. <sup>3</sup>Im Falle der Ablehnung muss der Schulleiter diese begründen. <sup>4</sup>§ 57 Absatz 2 des [Sächsischen Schulgesetzes](https://www.revosax.sachsen.de/vorschrift/4192#p57) bleibt unberührt.<sup>13</sup>
 
 ## Abschnitt 4 Vertrauenslehrer
@@ -251,18 +251,18 @@ generated_by: "pipeline/germany/saxony.py"
 - <sup>1</sup>Diese Verordnung tritt am Tage nach ihrer Verkündung in Kraft. <sup>2</sup>Gleichzeitig tritt die [Verordnung des Sächsischen Staatsministeriums für Kultus über die Mitwirkung der Schüler in den Schulen im Freistaat Sachsen (Schülermitwirkungsverordnung – SMVO)](https://www.revosax.sachsen.de/Text.link?stid=329) vom 10. September 1992 (SächsGVBl. S. 424), zuletzt geändert durch Verordnung vom 27. November 2003 (SächsGVBl. S. 906), außer Kraft.
 - Dresden, den 4. Januar 2005
 - Der Staatsminister für Kultus <br/> Steffen Flath
-  - **1** § 2 geändert durch [Artikel 2 der Verordnung vom 28. Juni 2017](https://www.revosax.sachsen.de/vorschrift/17335#a2) (SächsGVBl. S. 374) und durch [Verordnung vom 25. Oktober 2019](https://www.revosax.sachsen.de/vorschrift/18463) (SächsGVBl. S. 729)
+  - **1** § 2 geändert durch [Artikel 2 der Verordnung vom 28. Juni 2017](https://www.revosax.sachsen.de/vorschrift/17335#a2) (SächsGVBl. S. 374) und durch [Verordnung vom 25. Oktober 2019](./sn-18463-aend-smvo.md) (SächsGVBl. S. 729)
   - **2** § 3 geändert durch [Artikel 2 der Verordnung vom 28. Juni 2017](https://www.revosax.sachsen.de/vorschrift/17335#a2) (SächsGVBl. S. 374)
   - **3** § 4 geändert durch [Artikel 2 der Verordnung vom 28. Juni 2017](https://www.revosax.sachsen.de/vorschrift/17335#a2) (SächsGVBl. S. 374)
-  - **4** § 6 geändert durch [Verordnung vom 25. Oktober 2019](https://www.revosax.sachsen.de/vorschrift/18463) (SächsGVBl. S. 729)
-  - **5** § 7 geändert durch [Artikel 2 der Verordnung vom 28. Juni 2017](https://www.revosax.sachsen.de/vorschrift/17335#a2) (SächsGVBl. S. 374) und durch [Verordnung vom 25. Oktober 2019](https://www.revosax.sachsen.de/vorschrift/18463) (SächsGVBl. S. 729)
-  - **6** § 8 geändert durch [Artikel 2 der Verordnung vom 28. Juni 2017](https://www.revosax.sachsen.de/vorschrift/17335#a2) (SächsGVBl. S. 374) und durch [Verordnung vom 25. Oktober 2019](https://www.revosax.sachsen.de/vorschrift/18463) (SächsGVBl. S. 729)
-  - **7** § 9 geändert durch [Artikel 2 der Verordnung vom 28. Juni 2017](https://www.revosax.sachsen.de/vorschrift/17335#a2) (SächsGVBl. S. 374) und durch [Verordnung vom 25. Oktober 2019](https://www.revosax.sachsen.de/vorschrift/18463) (SächsGVBl. S. 729)
-  - **8** § 10 geändert durch [Artikel 2 der Verordnung vom 28. Juni 2017](https://www.revosax.sachsen.de/vorschrift/17335#a2) (SächsGVBl. S. 374) und durch [Verordnung vom 25. Oktober 2019](https://www.revosax.sachsen.de/vorschrift/18463) (SächsGVBl. S. 729)
-  - **9** § 11 geändert durch [Verordnung vom 25. Oktober 2019](https://www.revosax.sachsen.de/vorschrift/18463) (SächsGVBl. S. 729)
-  - **10** § 13 geändert durch [Artikel 2 der Verordnung vom 28. Juni 2017](https://www.revosax.sachsen.de/vorschrift/17335#a2) (SächsGVBl. S. 374) und durch [Verordnung vom 25. Oktober 2019](https://www.revosax.sachsen.de/vorschrift/18463) (SächsGVBl. S. 729)
-  - **11** § 14 geändert durch [Verordnung vom 25. Oktober 2019](https://www.revosax.sachsen.de/vorschrift/18463) (SächsGVBl. S. 729)
-  - **12** § 15 geändert durch [Artikel 2 der Verordnung vom 28. Juni 2017](https://www.revosax.sachsen.de/vorschrift/17335#a2) (SächsGVBl. S. 374) und durch [Verordnung vom 25. Oktober 2019](https://www.revosax.sachsen.de/vorschrift/18463) (SächsGVBl. S. 729)
-  - **13** § 16 geändert durch [Artikel 2 der Verordnung vom 28. Juni 2017](https://www.revosax.sachsen.de/vorschrift/17335#a2) (SächsGVBl. S. 374) und durch [Verordnung vom 25. Oktober 2019](https://www.revosax.sachsen.de/vorschrift/18463) (SächsGVBl. S. 729)
-  - **14** § 18 geändert durch [Verordnung vom 25. Oktober 2019](https://www.revosax.sachsen.de/vorschrift/18463) (SächsGVBl. S. 729)
-  - **15** § 21 geändert durch [Verordnung vom 25. Oktober 2019](https://www.revosax.sachsen.de/vorschrift/18463) (SächsGVBl. S. 729)
+  - **4** § 6 geändert durch [Verordnung vom 25. Oktober 2019](./sn-18463-aend-smvo.md) (SächsGVBl. S. 729)
+  - **5** § 7 geändert durch [Artikel 2 der Verordnung vom 28. Juni 2017](https://www.revosax.sachsen.de/vorschrift/17335#a2) (SächsGVBl. S. 374) und durch [Verordnung vom 25. Oktober 2019](./sn-18463-aend-smvo.md) (SächsGVBl. S. 729)
+  - **6** § 8 geändert durch [Artikel 2 der Verordnung vom 28. Juni 2017](https://www.revosax.sachsen.de/vorschrift/17335#a2) (SächsGVBl. S. 374) und durch [Verordnung vom 25. Oktober 2019](./sn-18463-aend-smvo.md) (SächsGVBl. S. 729)
+  - **7** § 9 geändert durch [Artikel 2 der Verordnung vom 28. Juni 2017](https://www.revosax.sachsen.de/vorschrift/17335#a2) (SächsGVBl. S. 374) und durch [Verordnung vom 25. Oktober 2019](./sn-18463-aend-smvo.md) (SächsGVBl. S. 729)
+  - **8** § 10 geändert durch [Artikel 2 der Verordnung vom 28. Juni 2017](https://www.revosax.sachsen.de/vorschrift/17335#a2) (SächsGVBl. S. 374) und durch [Verordnung vom 25. Oktober 2019](./sn-18463-aend-smvo.md) (SächsGVBl. S. 729)
+  - **9** § 11 geändert durch [Verordnung vom 25. Oktober 2019](./sn-18463-aend-smvo.md) (SächsGVBl. S. 729)
+  - **10** § 13 geändert durch [Artikel 2 der Verordnung vom 28. Juni 2017](https://www.revosax.sachsen.de/vorschrift/17335#a2) (SächsGVBl. S. 374) und durch [Verordnung vom 25. Oktober 2019](./sn-18463-aend-smvo.md) (SächsGVBl. S. 729)
+  - **11** § 14 geändert durch [Verordnung vom 25. Oktober 2019](./sn-18463-aend-smvo.md) (SächsGVBl. S. 729)
+  - **12** § 15 geändert durch [Artikel 2 der Verordnung vom 28. Juni 2017](https://www.revosax.sachsen.de/vorschrift/17335#a2) (SächsGVBl. S. 374) und durch [Verordnung vom 25. Oktober 2019](./sn-18463-aend-smvo.md) (SächsGVBl. S. 729)
+  - **13** § 16 geändert durch [Artikel 2 der Verordnung vom 28. Juni 2017](https://www.revosax.sachsen.de/vorschrift/17335#a2) (SächsGVBl. S. 374) und durch [Verordnung vom 25. Oktober 2019](./sn-18463-aend-smvo.md) (SächsGVBl. S. 729)
+  - **14** § 18 geändert durch [Verordnung vom 25. Oktober 2019](./sn-18463-aend-smvo.md) (SächsGVBl. S. 729)
+  - **15** § 21 geändert durch [Verordnung vom 25. Oktober 2019](./sn-18463-aend-smvo.md) (SächsGVBl. S. 729)

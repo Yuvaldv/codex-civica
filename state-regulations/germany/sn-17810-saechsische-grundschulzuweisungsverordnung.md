@@ -75,5 +75,5 @@ generated_by: "pipeline/germany/saxony.py"
 - Diese Verordnung tritt mit Wirkung vom 1. August 2018 in Kraft.
 - Dresden, den 24. Juli 2018
 - Der Staatsminister für Kultus <br/>Christian Piwarz
-  - **1** § 2 geändert durch [Verordnung vom 28. Juni 2019](https://www.revosax.sachsen.de/vorschrift/18298) (SächsGVBl. S. 567)
-  - **2** § 3 geändert durch [Verordnung vom 28. Juni 2019](https://www.revosax.sachsen.de/vorschrift/18298) (SächsGVBl. S. 567)
+  - **1** § 2 geändert durch [Verordnung vom 28. Juni 2019](./sn-18298-aend-saechsgszuwvo.md) (SächsGVBl. S. 567)
+  - **2** § 3 geändert durch [Verordnung vom 28. Juni 2019](./sn-18298-aend-saechsgszuwvo.md) (SächsGVBl. S. 567)

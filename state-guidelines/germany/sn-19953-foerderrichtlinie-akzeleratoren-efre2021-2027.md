@@ -63,7 +63,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **3.2** Zuwendungsempfänger sind auch Startups gemäß Ziffer 1.1 bis zu drei Jahren nach der Gründung, die von einem nach dieser Förderrichtlinie geförderten Akzelerator betreut werden (Modul 3).
 
 - **3.3** Von der Förderung ausgeschlossen sind:
-  - Unternehmen, über deren Vermögen ein Insolvenzverfahren beantragt oder eröffnet worden ist. Dasselbe gilt für Antragsteller, die eine Vermögensauskunft nach § 807 der [Zivilprozessordnung](https://www.revosax.sachsen.de/federal_laws/492/redirect) in der Fassung der Bekanntmachung vom 5. Dezember 2005 (BGBl. I S. 3202; 2006 I S. 431; 2007 I S. 1781), die zuletzt durch Artikel 3 des Gesetzes vom 5.Oktober 2021 (BGBl. I S. 4607) geändert worden ist, oder § 284 der [Abgabenordnung](https://www.revosax.sachsen.de/federal_laws/53/redirect) in der Fassung der Bekanntmachung vom 1. Oktober 2002 (BGBl. I S. 3866; 2003 I S. 61), die zuletzt durch Artikel 33 des Gesetzes vom 5. Oktober 2021 (BGBl. I S. 4607) geändert worden ist, abgegeben haben.
+  - Unternehmen, über deren Vermögen ein Insolvenzverfahren beantragt oder eröffnet worden ist. Dasselbe gilt für Antragsteller, die eine Vermögensauskunft nach § 807 der [Zivilprozessordnung](../../laws/germany/zpo.md) in der Fassung der Bekanntmachung vom 5. Dezember 2005 (BGBl. I S. 3202; 2006 I S. 431; 2007 I S. 1781), die zuletzt durch Artikel 3 des Gesetzes vom 5.Oktober 2021 (BGBl. I S. 4607) geändert worden ist, oder § 284 der [Abgabenordnung](../../laws/germany/ao_1977.md) in der Fassung der Bekanntmachung vom 1. Oktober 2002 (BGBl. I S. 3866; 2003 I S. 61), die zuletzt durch Artikel 33 des Gesetzes vom 5. Oktober 2021 (BGBl. I S. 4607) geändert worden ist, abgegeben haben.
 
 ## 4\. Zuwendungsvoraussetzungen
 

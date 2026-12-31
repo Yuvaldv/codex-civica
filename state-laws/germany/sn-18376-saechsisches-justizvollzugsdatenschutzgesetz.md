@@ -116,7 +116,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - <sup>1</sup>Dieses Gesetz gilt für die Verarbeitung personenbezogener Daten durch Justizvollzugsbehörden im Vollzug von
   - **1.** Freiheitsstrafe, Jugendstrafe, Untersuchungshaft, Strafarrest, Unterbringung in der Sicherungsverwahrung und Jugendarrest sowie
-  - **2.** Haft nach § 127b Absatz 2, § 230 Absatz 2, §§ 236, 329 Absatz 3, § 412 Satz 1 und § 453c Absatz 1 der Strafprozessordnung sowie einstweiliger Unterbringung nach § 275a Absatz 6 der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect).
+  - **2.** Haft nach § 127b Absatz 2, § 230 Absatz 2, §§ 236, 329 Absatz 3, § 412 Satz 1 und § 453c Absatz 1 der Strafprozessordnung sowie einstweiliger Unterbringung nach § 275a Absatz 6 der [Strafprozessordnung](../../laws/germany/stpo.md).
 - <sup>2</sup>Es gilt außerdem für den Datenaustausch zwischen Justizvollzugsbehörden und Sicherheitsbehörden.
 
 ### § 2 Begriffsbestimmungen
@@ -132,7 +132,7 @@ generated_by: "pipeline/germany/saxony.py"
     - **f)** die Versorgung der Gefangenen zu ermöglichen,
     - **g)** die wissenschaftliche Begleitung und Erforschung der Erfüllung der Aufgaben des Justizvollzugs sowie die wissenschaftliche Forschung im Justizvollzug zu ermöglichen sowie
     - **h)** die Mitwirkung der Justizvollzugsbehörden an den ihnen durch Gesetz übertragenen sonstigen Aufgaben zu gewährleisten;
-      - an die Stelle der in den Buchstaben a und b bestimmten Zwecke tritt für den Vollzug der Untersuchungshaft der Zweck, durch die sichere Unterbringung der Gefangenen die Durchführung eines geordneten Strafverfahrens zu gewährleisten; an die Stelle der in den Buchstaben a und b bestimmten Zwecke tritt im Falle der Haftarten nach den § 127b Absatz 2, § 230 Absatz 2, §§ 236, 329 Absatz 3 und § 412 Satz 1 der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) der jeweils damit verfolgte Zweck;
+      - an die Stelle der in den Buchstaben a und b bestimmten Zwecke tritt für den Vollzug der Untersuchungshaft der Zweck, durch die sichere Unterbringung der Gefangenen die Durchführung eines geordneten Strafverfahrens zu gewährleisten; an die Stelle der in den Buchstaben a und b bestimmten Zwecke tritt im Falle der Haftarten nach den § 127b Absatz 2, § 230 Absatz 2, §§ 236, 329 Absatz 3 und § 412 Satz 1 der [Strafprozessordnung](../../laws/germany/stpo.md) der jeweils damit verfolgte Zweck;
   - **3.** personenbezogene Daten: alle Informationen, die sich auf eine identifizierte oder identifizierbare natürliche Person (betroffene Person) beziehen; als identifizierbar wird eine natürliche Person angesehen, die direkt oder indirekt, insbesondere mittels Zuordnung zu einer Kennung wie einem Namen, zu einer Kennnummer, zu Standortdaten, zu einer Online-Kennung oder zu einem oder mehreren besonderen Merkmalen, die Ausdruck der physischen, physiologischen, genetischen, psychischen, wirtschaftlichen, kulturellen oder sozialen Identität dieser Person sind, identifiziert werden kann;
   - **4.** Verarbeitung: jeden mit oder ohne Hilfe automatisierter Verfahren ausgeführten Vorgang oder jede solche Vorgangsreihe im Zusammenhang mit personenbezogenen Daten wie
     - **a)** das Erheben, das Erfassen, die Speicherung, die Veränderung, das Auslesen, das Abfragen, die Offenlegung durch Übermittlung, Verbreitung oder eine andere Form der Bereitstellung, den Abgleich, das Löschen, die Einschränkung oder die Vernichtung,
@@ -229,7 +229,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **8.** die betroffenen Personen einer durch Rechtsvorschrift festgelegten Auskunftspflicht nicht nachgekommen und über die beabsichtigte Erhebung bei Dritten unterrichtet worden sind,
   - **9.** die Erhebung bei den betroffenen Personen einen unverhältnismäßigen Aufwand erfordern würde oder
   - **10.** die Daten allgemein zugänglich sind.
-- **(2)** Soweit die Erhebung personenbezogener Daten über Gefangene nach § 7 Absatz 1 zulässig ist, keine überwiegenden schutzwürdigen Interessen der betroffenen Personen entgegenstehen und diese nicht die für eine Einwilligung notwendige Einsichtsfähigkeit besitzen, dürfen personenbezogene Daten ohne deren Kenntnis auch bei deren gesetzlichen Vertretern oder deren Bevollmächtigten im Sinne von § 1814 Absatz 3 Satz 2 Nummer 1 des [Bürgerlichen Gesetzbuches](https://www.revosax.sachsen.de/federal_laws/94/redirect) erhoben werden.
+- **(2)** Soweit die Erhebung personenbezogener Daten über Gefangene nach § 7 Absatz 1 zulässig ist, keine überwiegenden schutzwürdigen Interessen der betroffenen Personen entgegenstehen und diese nicht die für eine Einwilligung notwendige Einsichtsfähigkeit besitzen, dürfen personenbezogene Daten ohne deren Kenntnis auch bei deren gesetzlichen Vertretern oder deren Bevollmächtigten im Sinne von § 1814 Absatz 3 Satz 2 Nummer 1 des [Bürgerlichen Gesetzbuches](../../laws/germany/bgb.md) erhoben werden.
 - **(3)** Nichtöffentliche Stellen sind auf die Rechtsvorschrift, die zur Auskunft verpflichtet, ansonsten auf die Freiwilligkeit ihrer Angaben hinzuweisen.<sup>4</sup>
 
 ### § 9 Erhebung von Daten über Personen, die nicht Gefangene sind
@@ -283,7 +283,7 @@ generated_by: "pipeline/germany/saxony.py"
     - **b)** Entscheidungen in Gnadensachen,
     - **c)** die Führung gesetzlich angeordneter Statistiken der Rechtspflege,
     - **d)** die Erfüllung von Aufgaben, die den für Sozialleistungen zuständigen Leistungsträgern durch Rechtsvorschrift übertragen worden sind,
-    - **e)** die Einleitung von Hilfsmaßnahmen für Angehörige (§ 11 Absatz 1 Nummer 1 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)) der Gefangenen,
+    - **e)** die Einleitung von Hilfsmaßnahmen für Angehörige (§ 11 Absatz 1 Nummer 1 des [Strafgesetzbuchs](../../laws/germany/stgb.md)) der Gefangenen,
     - **f)** dienstliche Maßnahmen der Bundeswehr im Zusammenhang mit der Aufnahme und Entlassung von Soldatinnen und Soldaten,
     - **g)** asyl- oder ausländerrechtliche Maßnahmen,
     - **h)** die Erfüllung der Aufgaben der Jugendämter,
@@ -338,7 +338,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 15 Sicherheitsanfrage
 
 - **(1)** <sup>1</sup>Bestehen tatsächliche Anhaltspunkte für eine in einem überschaubaren Zeitraum drohende, einer oder einem Gefangenen zurechenbare Gefahr für die Sicherheit in der Anstalt, dürfen die Justizvollzugsbehörden Gerichte, Justiz- und Sicherheitsbehörden um Auskunft ersuchen (Sicherheitsanfrage). <sup>2</sup>Insbesondere dürfen sie dazu:
-  - **1.** eine Auskunft nach § 41 Absatz 1 Nummer 1 des [Bundeszentralregistergesetzes](https://www.revosax.sachsen.de/federal_laws/123/redirect) in der Fassung der Bekanntmachung vom 21. September 1984 (BGBl. I S. 1229; 1985 I S. 195), das zuletzt durch Artikel 1 des Gesetzes vom 18. Juli 2017 (BGBl. I S. 2732) geändert worden ist, in der jeweils geltenden Fassung, einholen,
+  - **1.** eine Auskunft nach § 41 Absatz 1 Nummer 1 des [Bundeszentralregistergesetzes](../../laws/germany/bzrg.md) in der Fassung der Bekanntmachung vom 21. September 1984 (BGBl. I S. 1229; 1985 I S. 195), das zuletzt durch Artikel 1 des Gesetzes vom 18. Juli 2017 (BGBl. I S. 2732) geändert worden ist, in der jeweils geltenden Fassung, einholen,
   - **2.** sicherheitsrelevante Erkenntnisse der Polizeibehörden des Bundes und der Länder anfragen sowie
   - **3.** sicherheitsrelevante Erkenntnisse des Landesamts für Verfassungsschutz anfragen, soweit dies erforderlich ist.
 - <sup>3</sup>Tatsächliche Anhaltspunkte für eine in einem überschaubaren Zeitraum drohende, der oder dem Gefangenen zurechenbare Gefahr können sich insbesondere aus dessen Verurteilungen oder dessen Verhalten im Vollzug ergeben.
@@ -351,7 +351,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 16 Überprüfung anstaltsfremder Personen
 
 - **(1)** <sup>1</sup>Anstaltsfremde Personen, die in der Anstalt tätig werden sollen, dürfen zu diesen Tätigkeiten nur zugelassen werden, wenn keine Sicherheitsbedenken bestehen. <sup>2</sup>Die Justizvollzugsbehörden sollen zur Aufrechterhaltung der Sicherheit in der Anstalt mit Zustimmung der anstaltsfremden Personen eine Zuverlässigkeitsüberprüfung vornehmen. <sup>3</sup>Insbesondere dürfen sie dazu:
-  - **1.** eine Auskunft nach § 41 Absatz 1 Nummer 1 des [Bundeszentralregistergesetzes](https://www.revosax.sachsen.de/federal_laws/123/redirect) einholen,
+  - **1.** eine Auskunft nach § 41 Absatz 1 Nummer 1 des [Bundeszentralregistergesetzes](../../laws/germany/bzrg.md) einholen,
   - **2.** sicherheitsrelevante Erkenntnisse der Polizeibehörden des Bundes und der Länder anfragen sowie
   - **3.** sicherheitsrelevante Erkenntnisse des Landesamts für Verfassungsschutz anfragen, soweit dies erforderlich ist.
 - <sup>4</sup>Ist eine Überprüfung in Eilfällen, beispielsweise bei kurzfristig notwendigen Reparaturarbeiten, nicht möglich, sollen die anstaltsfremden Personen bei ihrer Tätigkeit in der Anstalt beaufsichtigt werden.
@@ -403,7 +403,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(2)** Personen, die nicht nach Absatz 1 Satz 1 verpflichtet wurden, dürfen von personenbezogenen Daten nur Kenntnis erlangen, wenn
   - **1.** die übermittelten Daten vor ihrer Übermittlung pseudonymisiert wurden,
   - **2.** die schriftliche Verpflichtung vor Kenntniserlangung Leben, Gesundheit oder Freiheit eines Menschen oder bedeutende Sachwerte gefährden würde sowie die Verpflichtung veranlasst und unverzüglich nachgeholt wird oder
-  - **3.** sie Amtsträgerinnen oder Amtsträger im Sinne von § 11 Absatz 1 Nummer 2 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) sind.<sup>11</sup>
+  - **3.** sie Amtsträgerinnen oder Amtsträger im Sinne von § 11 Absatz 1 Nummer 2 des [Strafgesetzbuchs](../../laws/germany/stgb.md) sind.<sup>11</sup>
 
 ### § 21 Mitteilung über Haftverhältnisse
 
@@ -414,7 +414,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **1.** die Entlassungsadresse oder die Vermögensverhältnisse von Gefangenen, wenn die Erteilung zur Feststellung oder Durchsetzung von Rechtsansprüchen im Zusammenhang mit der Straftat erforderlich ist,
   - **2.** die Gewährung erstmaliger Lockerungen, wenn sie ein berechtigtes Interesse darlegen und kein überwiegendes schutzwürdiges Interesse der Gefangenen am Ausschluss der Mitteilung vorliegt, und
   - **3.** den Gefangenen erneut gewährte Lockerungen, wenn dafür ein berechtigtes Interesse dargelegt oder ersichtlich ist und kein überwiegendes schutzwürdiges Interesse der Gefangenen am Ausschluss der Mitteilung besteht.
-- **(3)** <sup>1</sup>In den Fällen des Absatzes 2 Nummer 2 bedarf es der Darlegung eines berechtigten Interesses nicht, wenn die Antragstellerin Verletzte oder der Antragsteller Verletzter einer in § 395 Absatz 1 Nummer 1 bis 5 der [Strafprozeßordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) genannten Straftat ist. <sup>2</sup>Satz 1 gilt entsprechend in den Fällen des § 395 Absatz 3 der [Strafprozeßordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect), wenn die Antragstellerin oder der Antragsteller zur Nebenklage zugelassen wurde.
+- **(3)** <sup>1</sup>In den Fällen des Absatzes 2 Nummer 2 bedarf es der Darlegung eines berechtigten Interesses nicht, wenn die Antragstellerin Verletzte oder der Antragsteller Verletzter einer in § 395 Absatz 1 Nummer 1 bis 5 der [Strafprozeßordnung](../../laws/germany/stpo.md) genannten Straftat ist. <sup>2</sup>Satz 1 gilt entsprechend in den Fällen des § 395 Absatz 3 der [Strafprozeßordnung](../../laws/germany/stpo.md), wenn die Antragstellerin oder der Antragsteller zur Nebenklage zugelassen wurde.
 - **(4)** Öffentlichen Stellen können über Absatz 1 Nummer 1 hinaus auf schriftlichen Antrag Auskünfte über die Entlassungsadresse oder die Vermögensverhältnisse von Gefangenen erteilt werden, wenn dies zur Feststellung oder Durchsetzung von Rechtsansprüchen erforderlich ist.
 - **(5)** <sup>1</sup>Im Vollzug der Untersuchungshaft und der Freiheitsentziehungen nach § 1 Satz 1 Nummer 2 besteht die zulässige Mitteilung nach den Absätzen 1 und 2 in der Angabe, ob sich eine Person in der Anstalt in Untersuchungshaft oder der Freiheitsentziehung befindet. <sup>2</sup>Eine Mitteilung unterbleibt, wenn die Gefangenen unter Berücksichtigung der Art der Information und ihrer Rechtsstellung ein schutzwürdiges Interesse an dem Ausschluss der Mitteilung haben.
 - **(6)** <sup>1</sup>Die betroffenen Gefangenen werden vor der Mitteilung gehört, es sei denn, es ist zu besorgen, dass dadurch die Interessen der Antragstellerin oder des Antragstellers vereitelt oder wesentlich erschwert werden würden, und eine Abwägung ergibt, dass diese Interessen das Interesse der Gefangenen an ihrer vorherigen Anhörung überwiegen. <sup>2</sup>Ist die Anhörung unterblieben, werden die betroffenen Gefangenen über die Mitteilung unter Angabe des Inhalts nachträglich unterrichtet. <sup>3</sup>Bei Anhörung und Unterrichtung Gefangener ist auf die berechtigten Interessen von Verletzten einer Straftat sowie deren Rechtsnachfolgern an der Geheimhaltung ihrer Lebensumstände in besonderer Weise Rücksicht zu nehmen. <sup>4</sup>Die Anschrift der Empfänger darf den Gefangenen nicht übermittelt werden.
@@ -433,7 +433,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 23 Auskunft und Akteneinsicht für wissenschaftliche Zwecke
 
-- **(1)** <sup>1</sup>Für die Übermittlung personenbezogener Daten in Akten an Hochschulen, andere Einrichtungen, die wissenschaftliche Forschung betreiben, und öffentliche Stellen für wissenschaftliche Zwecke gilt § 476 der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) entsprechend mit der Maßgabe, dass auch elektronisch gespeicherte personenbezogene Daten übermittelt werden können. <sup>2</sup>Die Übermittlung kann auch auf elektronischem Wege erfolgen.
+- **(1)** <sup>1</sup>Für die Übermittlung personenbezogener Daten in Akten an Hochschulen, andere Einrichtungen, die wissenschaftliche Forschung betreiben, und öffentliche Stellen für wissenschaftliche Zwecke gilt § 476 der [Strafprozessordnung](../../laws/germany/stpo.md) entsprechend mit der Maßgabe, dass auch elektronisch gespeicherte personenbezogene Daten übermittelt werden können. <sup>2</sup>Die Übermittlung kann auch auf elektronischem Wege erfolgen.
 - **(2)** Im Vollzug der Untersuchungshaft und der Freiheitsentziehungen nach § 1 Satz 1 Nummer 2 unterbleiben Übermittlungen nach Absatz 1, wenn für die Justizvollzugsbehörde erkennbar ist, dass die Gefangenen unter Berücksichtigung der Art der Information und ihrer Rechtsstellung ein schutzwürdiges Interesse an dem Ausschluss der Übermittlung haben.
 
 ### § 24 Einsichtnahme in Gefangenenpersonalakten, Gesundheitsakten und Therapieakten
@@ -472,7 +472,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 27 Zentrale Datei, Einrichtung automatisierter Übermittlungsverfahren
 
 - **(1)** Die nach den §§ 7 bis 9 erhobenen personenbezogenen Daten dürfen in einer zentralen Vollzugsdatei des Freistaates Sachsen verarbeitet werden, soweit dies für Zwecke der Suizidprophylaxe, der Sicherheit oder Ordnung in der Anstalt oder für Zwecke des Staatsministeriums der Justiz und für Demokratie, Europa und Gleichstellung erforderlich ist.
-- **(2)** <sup>1</sup>Die Einrichtung eines automatisierten Verfahrens, das den Abruf personenbezogener Daten aus der zentralen Vollzugsdatei des Freistaates Sachsen ermöglicht, ist zulässig, soweit dieses Verfahren unter Berücksichtigung der schutzwürdigen Interessen der betroffenen Personen und der Aufgaben der beteiligten Stellen angemessen ist. <sup>2</sup>§ 32 Absatz 2 Satz 1 des [Bundeskriminalamtgesetzes](https://www.revosax.sachsen.de/federal_laws/507/redirect) vom 1. Juni 2017 (BGBl. I S. 1354; 2019 I S. 400) in der jeweils geltenden Fassung bleibt unberührt.
+- **(2)** <sup>1</sup>Die Einrichtung eines automatisierten Verfahrens, das den Abruf personenbezogener Daten aus der zentralen Vollzugsdatei des Freistaates Sachsen ermöglicht, ist zulässig, soweit dieses Verfahren unter Berücksichtigung der schutzwürdigen Interessen der betroffenen Personen und der Aufgaben der beteiligten Stellen angemessen ist. <sup>2</sup>§ 32 Absatz 2 Satz 1 des [Bundeskriminalamtgesetzes](../../laws/germany/bkag_2018.md) vom 1. Juni 2017 (BGBl. I S. 1354; 2019 I S. 400) in der jeweils geltenden Fassung bleibt unberührt.
 - **(3)** <sup>1</sup>Das Staatsministerium der Justiz und für Demokratie, Europa und Gleichstellung bestimmt nach Anhörung der oder des Sächsischen Datenschutzbeauftragten durch Rechtsverordnung die Einzelheiten des automatisierten Abrufverfahrens. <sup>2</sup>In der Rechtsverordnung sind der Datenempfänger, die Datenart und der Zweck des Abrufs festzulegen. <sup>3</sup>Sie hat Maßnahmen zur Datensicherung und zur Kontrolle vorzusehen, die in einem angemessenen Verhältnis zu dem angestrebten Schutzzweck stehen.
 - **(4)** <sup>1</sup>Zur Abfrage sicherheitsrelevanter Erkenntnisse, insbesondere zur Feststellung von Vorinhaftierungen darf für die Verarbeitung der in § 15 Absatz 3 genannten personenbezogenen Daten
   - **1.** ein automatisiertes Verfahren zwischen den Justizvollzugsbehörden eingerichtet werden und
@@ -559,7 +559,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(2)** <sup>1</sup>Eine Verarbeitung der zur Identitätsfeststellung anstaltsfremder Personen erhobenen personenbezogenen Daten nach Absatz 1 ist nur zulässig, soweit dies erforderlich ist zur:
   - **1.** Identitätsüberprüfung vor dem Verlassen der Anstalt,
   - **2.** Verfolgung von Straftaten, bei denen der Verdacht besteht, dass sie während des Aufenthalts in der Anstalt begangen wurden; die hierfür erforderlichen Daten können der zuständigen Strafverfolgungsbehörde übermittelt werden; oder
-  - **3.** Verfolgung von Ordnungswidrigkeiten gemäß § 115 des [Gesetzes über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect); die hierfür erforderlichen Daten können der zuständigen Verwaltungsbehörde übermittelt werden.
+  - **3.** Verfolgung von Ordnungswidrigkeiten gemäß § 115 des [Gesetzes über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md); die hierfür erforderlichen Daten können der zuständigen Verwaltungsbehörde übermittelt werden.
 - <sup>2</sup>Eine Verarbeitung der nach Absatz 1 Nummer 1 erhobenen personenbezogenen Daten ist auch für den in § 2 Nummer 2 Buchstabe a genannten Zweck, insbesondere im Rahmen der Vollzugs- und Eingliederungsplanung sowie zur Entlassungsvorbereitung, zulässig.
 - **(3)** Die erhobenen Identifikationsmerkmale nach Absatz 1 Nummer 2 sind zu löschen, sobald sie nicht mehr für die Identitätsfeststellung erforderlich sind, spätestens jedoch einen Monat nach ihrer Erhebung, soweit sie nicht nach Absatz 2 Satz 1 Nummer 2 und 3 übermittelt werden dürfen; in diesem Fall sind sie unverzüglich zu übermitteln und danach zu löschen.
 
@@ -675,7 +675,7 @@ generated_by: "pipeline/germany/saxony.py"
     - **e)** der Durchführung von Fallkonferenzen nach § 17 dient und überwiegende schutzwürdige Interessen der betroffenen Personen nicht entgegenstehen.
 - **(2)** Die nach Absatz 1 Satz 1 zulässig bekannt gewordenen Daten dürfen im Vollzug der Untersuchungshaft und der Freiheitsentziehungen nach § 1 Satz 1 Nummer 2 über die in Absatz 1 Satz 2 bezeichneten Zwecke hinaus auch verarbeitet werden zur:
   - **1.** Abwehr von Gefährdungen der Erfüllung der Aufgaben des Vollzugs der Untersuchungshaft oder
-  - **2.** Umsetzung einer Anordnung nach § 119 Absatz 1 Satz 1 und 2 der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect).
+  - **2.** Umsetzung einer Anordnung nach § 119 Absatz 1 Satz 1 und 2 der [Strafprozessordnung](../../laws/germany/stpo.md).
 - **(3)** <sup>1</sup>Soweit die in Absatz 1 bezeichneten Daten dem Kernbereich der privaten Lebensgestaltung unterfallen, dürfen sie nicht aufgezeichnet, protokolliert oder sonst gespeichert und nicht auf andere Art verarbeitet werden. <sup>2</sup>Dennoch gespeicherte Daten sind unverzüglich zu löschen. <sup>3</sup>Die Tatsachen der Erfassung und der Löschung der Daten sind zu dokumentieren. <sup>4</sup>Die Dokumentation darf ausschließlich für Zwecke der Datenschutzkontrolle verwendet werden. <sup>5</sup>Sie ist zu löschen, wenn sie für diese Zwecke nicht mehr erforderlich ist.
 
 ## Abschnitt 4 Schutz von Berufsgeheimnisträgerinnen und Berufsgeheimnisträgern<sup>20</sup>
@@ -751,7 +751,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **4.** dem Wohl des Bundes oder eines Landes Nachteile bereitet würden oder
   - **5.** die Rechte einer anderen Person gefährdet oder beeinträchtigt würden
 - und das Interesse an der Vermeidung dieser Gefährdungen, Nachteile oder Beeinträchtigungen das Interesse der betroffenen Personen an der Benachrichtigung überwiegt.
-- **(3)** <sup>1</sup>Bezieht sich die Benachrichtigung auf die Übermittlung personenbezogener Daten an die Staatsanwaltschaften, Polizeibehörden und Landesfinanzbehörden, soweit diese personenbezogene Daten in Erfüllung ihrer gesetzlichen Aufgaben im Anwendungsbereich der [Abgabenordnung](https://www.revosax.sachsen.de/federal_laws/53/redirect) zur Überwachung und Prüfung speichern, an die Verfassungsschutzbehörden des Bundes und der Länder, den Bundesnachrichtendienst, den Militärischen Abschirmdienst und, soweit die Sicherheit des Bundes berührt wird, andere nachgeordnete Behörden des Bundesministeriums der Verteidigung, ist sie nur mit Zustimmung dieser Stellen zulässig. <sup>2</sup>Dies gilt für die Benachrichtigung über die Erhebung von personenbezogenen Daten bei den in Satz 1 genannten Behörden entsprechend.
+- **(3)** <sup>1</sup>Bezieht sich die Benachrichtigung auf die Übermittlung personenbezogener Daten an die Staatsanwaltschaften, Polizeibehörden und Landesfinanzbehörden, soweit diese personenbezogene Daten in Erfüllung ihrer gesetzlichen Aufgaben im Anwendungsbereich der [Abgabenordnung](../../laws/germany/ao_1977.md) zur Überwachung und Prüfung speichern, an die Verfassungsschutzbehörden des Bundes und der Länder, den Bundesnachrichtendienst, den Militärischen Abschirmdienst und, soweit die Sicherheit des Bundes berührt wird, andere nachgeordnete Behörden des Bundesministeriums der Verteidigung, ist sie nur mit Zustimmung dieser Stellen zulässig. <sup>2</sup>Dies gilt für die Benachrichtigung über die Erhebung von personenbezogenen Daten bei den in Satz 1 genannten Behörden entsprechend.
 - **(4)** <sup>1</sup>Im Fall der eingeschränkten Benachrichtigung gemäß Absatz 2 gilt § 54 Absatz 3 und 4 entsprechend. <sup>2</sup>Die Justizvollzugsbehörden dokumentieren die Gründe für die Entscheidung nach Absatz 2.<sup>28</sup>
 
 ### § 54 Auskunftsrecht
@@ -777,9 +777,9 @@ generated_by: "pipeline/germany/saxony.py"
   - **1.** eine Person aus dem Kreis
     - **a)** der Rechtsanwältinnen und Rechtsanwälte,
     - **b)** der Notarinnen und Notare,
-    - **c)** der gewählten Verteidigerinnen und Verteidiger nach § 138 Absatz 1 und 2 der [Strafprozeßordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect),
-    - **d)** der nach § 149 Absatz 1 oder Absatz 3 der [Strafprozeßordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) zugelassenen Beistände oder
-    - **e)** der Beistände nach § 69 Absatz 1 und 2 des [Jugendgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/255/redirect),
+    - **c)** der gewählten Verteidigerinnen und Verteidiger nach § 138 Absatz 1 und 2 der [Strafprozeßordnung](../../laws/germany/stpo.md),
+    - **d)** der nach § 149 Absatz 1 oder Absatz 3 der [Strafprozeßordnung](../../laws/germany/stpo.md) zugelassenen Beistände oder
+    - **e)** der Beistände nach § 69 Absatz 1 und 2 des [Jugendgerichtsgesetzes](../../laws/germany/jgg.md),
   - **2.** Personensorgeberechtigte und
   - **3.** eine allgemein beeidigte Dolmetscherin oder einen allgemein beeidigten Dolmetscher.
 - <sup>2</sup>Die betroffenen Personen können ihr Akteneinsichtsrecht auch durch eine Person aus dem in Satz 1 Nummer 1 und 2 genannten Personenkreis allein ausüben lassen (Akteneinsicht durch Beauftragte). <sup>3</sup>Eine Ausübung oder Begleitung durch andere Gefangene ist unzulässig, auch wenn diese zu dem in Satz 1 genannten Personenkreis gehören.
@@ -879,7 +879,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **9.** entgegen § 65 Nummer 5 in Verbindung mit § 40 Absatz 1 Satz 2 Nummer 2 des [Sächsischen Datenschutz-Umsetzungsgesetzes](https://www.revosax.sachsen.de/vorschrift/18195#p40) der oder dem Sächsischen Datenschutzbeauftragten die Informationen nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt oder
   - **10.** bei der Datenverarbeitung im Auftrag als Auftragsverarbeiter oder als eine dem Verantwortlichen oder dem Auftragsverarbeiter unterstellte Person gegen eine Weisung des Verantwortlichen gemäß § 5 verstößt.
 - **(2)** Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu fünfzigtausend Euro geahndet werden.
-- **(3)** Die oder der Sächsische Datenschutzbeauftragte ist Verwaltungsbehörde im Sinne von § 36 Absatz 1 Nummer 1 des [Gesetzes über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect).<sup>37</sup>
+- **(3)** Die oder der Sächsische Datenschutzbeauftragte ist Verwaltungsbehörde im Sinne von § 36 Absatz 1 Nummer 1 des [Gesetzes über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md).<sup>37</sup>
 
 ### § 67 Strafvorschriften
 

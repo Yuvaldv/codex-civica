@@ -22,7 +22,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1
 
-- **(1)** Die vertragsschließenden Länder bilden gemäß § 18 Abs. 2 Satz 1 des [Gesetzes über die Tätigkeit europäischer Rechtsanwälte in Deutschland](https://www.revosax.sachsen.de/federal_laws/544/redirect) ([EuRAG](https://www.revosax.sachsen.de/federal_laws/544/redirect)) vom 9. März 2000 (BGBl. I S. 182, 1349), zuletzt geändert durch Artikel 1 des Gesetzes vom 26. Oktober 2003 (BGBl. I S. 2074), ein Gemeinsames Prüfungsamt.
+- **(1)** Die vertragsschließenden Länder bilden gemäß § 18 Abs. 2 Satz 1 des [Gesetzes über die Tätigkeit europäischer Rechtsanwälte in Deutschland](../../laws/germany/eurag.md) ([EuRAG](../../laws/germany/eurag.md)) vom 9. März 2000 (BGBl. I S. 182, 1349), zuletzt geändert durch Artikel 1 des Gesetzes vom 26. Oktober 2003 (BGBl. I S. 2074), ein Gemeinsames Prüfungsamt.
 - **(2)** <sup>1</sup>Gemeinsames Prüfungsamt ist das Landesjustizprüfungsamt Baden-Württemberg. <sup>2</sup>In dieser Funktion führt es die Bezeichnung „Gemeinsames Prüfungsamt des Landes Baden-Württemberg und der Freistaaten Bayern und Sachsen“.
 
 ### § 2

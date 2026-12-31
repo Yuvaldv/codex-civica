@@ -469,11 +469,11 @@ generated_by: "pipeline/germany/saxony.py"
     - **–** Berechnung der Baunutzungskosten für Muster 7, Anlage 2 und
     - **–** Baumanagementplan mit Terminen und Kosten in Jahresscheiben.
   - **3.4** Öffentlich-rechtliche Zulässigkeit
-    - **–** Dokumentation der bauplanungsrechtlichen Zulässigkeit gemäß §§ 29 bis 38 [BauGB](https://www.revosax.sachsen.de/federal_laws/77/redirect),
+    - **–** Dokumentation der bauplanungsrechtlichen Zulässigkeit gemäß §§ 29 bis 38 [BauGB](../../laws/germany/bbaug.md),
     - **–** Dokumentation der bauordnungsrechtlichen Zulässigkeit gemäß [SächsBO](../../state-regulations/germany/sn-1779-saechsbo.md),
     - **–** Dokumentation der sonstigen öffentlich-rechtliche Zulässigkeit, zum Beispiel:
       - **●** denkmalschutzrechtliche Zulässigkeit (gemäß [SächsDSchG](../../state-laws/germany/sn-5198-saechsisches-denkmalschutzgesetz.md)),
-      - **●** immissionsschutzrechtliche Zulässigkeit (gemäß [BImSchG](https://www.revosax.sachsen.de/federal_laws/96/redirect)) und
+      - **●** immissionsschutzrechtliche Zulässigkeit (gemäß [BImSchG](../../laws/germany/bimschg.md)) und
       - **●** wasserrechtliche Zulässigkeit (gemäß [SächsWG](../../state-laws/germany/sn-12868-saechswg.md)).
   - **3.5** Nachweise und Gutachten, soweit erforderlich, unter anderem:
     - **–** Baugrundgutachten,
@@ -675,7 +675,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **4.2** Die Rechnungslegung ist parallel zur Abrechnung der Aufträge durchzuführen. Zur Beschleunigung der Rechnungslegung ist folgendes zu beachten:
     - **–** Die Rechnungsbelege vorzeitig abgerechneter Teilmaßnahmen sind nach Nummer 3 zu ordnen.
     - **–** Nach Abrechnung einer Teilmaßnahme ist die Rechnungslegung hierfür unverzüglich abzuschließen.
-    - **–** Über abgeschlossene Verträge sind grundsätzlich Aufzeichnungen nach Muster 5 zu führen, aus denen sich ein Nachweis über die Rechnungslegung der Baumaßnahme ergibt. Ein Muster 5 ist nicht zwingend zu erstellen bei Kleinaufträgen, zum Beispiel Bestellscheinen und Verträgen mit freiberuflich Tätigen sowie sonstigen Verträgen außerhalb VOB/VOL/[HOAI](https://www.revosax.sachsen.de/federal_laws/240/redirect).
+    - **–** Über abgeschlossene Verträge sind grundsätzlich Aufzeichnungen nach Muster 5 zu führen, aus denen sich ein Nachweis über die Rechnungslegung der Baumaßnahme ergibt. Ein Muster 5 ist nicht zwingend zu erstellen bei Kleinaufträgen, zum Beispiel Bestellscheinen und Verträgen mit freiberuflich Tätigen sowie sonstigen Verträgen außerhalb VOB/VOL/[HOAI](../../regulations/germany/hoai_2013.md).
 
 - **5.** Besondere Prüfungsunterlagen
   - **5.1** Neben den Rechnungsunterlagen sind für jede Maßnahme besondere Prüfungsunterlagen von der Niederlassung gesondert zu sammeln und fortlaufend zu nummerieren. Ein Inhaltsverzeichnis ist zu erstellen. Die Aufbewahrung der besonderen Prüfungsunterlagen erfolgt getrennt von den Rechnungslegungsunterlagen.
@@ -992,7 +992,7 @@ generated_by: "pipeline/germany/saxony.py"
     - **–** Bedienen, Stellen und/oder Schalten (zum Beispiel Ein- und Ausschalten) von Anlagen nach Bedarf, soweit nicht automatisiert,
     - **–** Überwachen der Funktionen der Anlagen,
     - **–** Beachten der Betriebsanweisung, Führen der Betriebsdokumentation und Erarbeiten von Organisationsanweisungen,
-    - **–** die Erstellung der Gefährdungsbeurteilung gemäß Arbeitsschutzrecht (wie [ArbSchG](https://www.revosax.sachsen.de/federal_laws/60/redirect), [ArbStättV](https://www.revosax.sachsen.de/federal_laws/61/redirect),[ BetrSichV](https://www.revosax.sachsen.de/federal_laws/91/redirect)). Bei mehreren nutzenden Dienststellen ist die Mitwirkung aller erforderlich.
+    - **–** die Erstellung der Gefährdungsbeurteilung gemäß Arbeitsschutzrecht (wie [ArbSchG](../../laws/germany/arbschg.md), [ArbStättV](../../regulations/germany/arbst_ttv_2004.md),[ BetrSichV](../../regulations/germany/betrsichv_2015.md)). Bei mehreren nutzenden Dienststellen ist die Mitwirkung aller erforderlich.
     - **–** Information an den Staatsbetrieb SIB bei der Feststellung von Mängeln, unzulässigen Betriebszuständen, Störungen, Havarien, et cetera,
     - **–** Information an den Staatsbetrieb SIB bei Veränderungen mit Auswirkung auf das Betreibungskonzept,
     - **–** Einleiten von Sofortmaßnahmen zur Beseitigung von erkennbaren Gefahrenzuständen (zum Beispiel Absperren des Bereiches, Abschalten der Anlage),
@@ -1005,7 +1005,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **3.2** Aufgaben der liegenschaftsverwaltenden Stelle
     - Im Rahmen der Betriebsführung obliegen der liegenschaftsverwaltenden Stelle insbesondere:
     - **–** Führen eines Instandhaltungs- und Prüfplanes für die jeweiligen Anlagen,
-    - **–** Veranlassung der gesetzlich vorgeschriebenen Prüfungen (zum Beispiel gemäß [Betriebssicherheitsverordnung](https://www.revosax.sachsen.de/federal_laws/91/redirect)),
+    - **–** Veranlassung der gesetzlich vorgeschriebenen Prüfungen (zum Beispiel gemäß [Betriebssicherheitsverordnung](../../regulations/germany/betrsichv_2015.md)),
     - **–** Veranlassung der notwendigen Instandhaltung (Wartung, Inspektion, Instandsetzung, Schwachstellenbeseitigung),
     - **–** Energie- und Vertragsmanagement (Analyse des Energie- und Medienverbrauchs, zum Beispiel Strom, Wärme, Wasser, Abwasser, Kälte sowie sonstige Medien),
     - **–** Ableitung von Maßnahmen zur Energie- und Kosteneinsparung,
@@ -1062,7 +1062,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **2.** Bauplanungsrechtliche Zulässigkeit (Vorgänge und Unterlagen) wie zum Beispiel:
     - **–** Bauleitplanung
     - **–** Planfeststellungsverfahren
-    - **–** Anträge nach § 29 ff. [BauGB](https://www.revosax.sachsen.de/federal_laws/77/redirect)
+    - **–** Anträge nach § 29 ff. [BauGB](../../laws/germany/bbaug.md)
   - **3.** Bauordnungsrechtliche Zulässigkeit und bautechnische Nachweise (Vorgänge und Unterlagen) wie zum Beispiel:
     - **–** Bebauung des Grundstücks/Zufahrten
     - **–** Baulasten und Dienstbarkeiten
@@ -1145,7 +1145,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **6.3** Der Nutzer ist abweichend von Nummer 6.1 zuständig für:
     - **–** die Tierkörperbeseitigung (sofern diese aufgrund der Nutzerspezifik anfallen),
     - **–** die Entsorgung, wenn bei Ersatzbeschaffungen die Möglichkeit der Rückgabe der gebrauchten Gegenstände an den Händler (zum Beispiel Reifen, Elektrogeräte und Batterien) besteht und
-    - **–** die Entsorgung von ihm erzeugter gefährlicher Abfälle gemäß [Kreislaufwirtschaftsgesetz](https://www.revosax.sachsen.de/federal_laws/887/redirect). Die Einstufung der Abfälle erfolgt nach der Abfallverzeichnis-Verordnung; die Nummern der gefährlichen Abfälle sind mit einem Sternchen (\*) gekennzeichnet.
+    - **–** die Entsorgung von ihm erzeugter gefährlicher Abfälle gemäß [Kreislaufwirtschaftsgesetz](../../laws/germany/krwg.md). Die Einstufung der Abfälle erfolgt nach der Abfallverzeichnis-Verordnung; die Nummern der gefährlichen Abfälle sind mit einem Sternchen (\*) gekennzeichnet.
 
 - **7.** Reinigung von Dienstgebäuden
   - **7.1** Für die Reinigung von Dienstgebäuden ist grundsätzlich der Staatsbetrieb SIB zuständig.
@@ -1233,7 +1233,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **1** https://www.sib.sachsen.de/de/formulare\_publikationen/formulare\_und\_vorlagen/rlbau\_anforderungen\_an\_bauunterlagen/muster\_rlbau/
   - **2** siehe hierzu: Leitfaden Wartung und Inspektion des Staatsbetriebes SIB
   - **3** https://www.sib.sachsen.de/de/formulare\_publikationen/formulare\_und\_vorlagen/rlbau\_anforderungen\_an\_bauunterlagen/muster\_rlbau/
-  - **4** Untersuchungen alternativer Lösungsansätze und die Durchführung von Wirtschaftlichkeitsuntersuchungen sind Besondere Leistungen entsprechend der [HOAI](https://www.revosax.sachsen.de/federal_laws/240/redirect) und gesondert zu vergüten.
+  - **4** Untersuchungen alternativer Lösungsansätze und die Durchführung von Wirtschaftlichkeitsuntersuchungen sind Besondere Leistungen entsprechend der [HOAI](../../regulations/germany/hoai_2013.md) und gesondert zu vergüten.
   - **5** https://www.plakoda.de
   - **6** Formel
 

@@ -31,8 +31,8 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 3 Einwerbung und Annahme von Drittmitteln
 
-- **(1)** Das einwerbende Mitglied hat Anträge und Angebote zur Bereitstellung von Drittmitteln sowie die Absicht, Drittmittel anzunehmen, dem Rektorat oder der von diesem beauftragten Stelle rechtzeitig in Textform gemäß § 126b des [Bürgerlichen Gesetzbuches](https://www.revosax.sachsen.de/federal_laws/94/redirect) anzuzeigen.
-- **(2)** <sup>1</sup>Mit Anzeige der Absicht, Drittmittel anzunehmen, verpflichtet sich das einwerbende Mitglied gegenüber der Hochschule für den Fall der Annahme, die Leistungen zu erbringen und die damit verbundenen Pflichten zu erfüllen. <sup>2</sup>Von dem einwerbenden Mitglied ist eine Erklärung in Textform gemäß § 126b des [Bürgerlichen Gesetzbuches](https://www.revosax.sachsen.de/federal_laws/94/redirect) abzugeben, die insbesondere Angaben beinhaltet über:
+- **(1)** Das einwerbende Mitglied hat Anträge und Angebote zur Bereitstellung von Drittmitteln sowie die Absicht, Drittmittel anzunehmen, dem Rektorat oder der von diesem beauftragten Stelle rechtzeitig in Textform gemäß § 126b des [Bürgerlichen Gesetzbuches](../../laws/germany/bgb.md) anzuzeigen.
+- **(2)** <sup>1</sup>Mit Anzeige der Absicht, Drittmittel anzunehmen, verpflichtet sich das einwerbende Mitglied gegenüber der Hochschule für den Fall der Annahme, die Leistungen zu erbringen und die damit verbundenen Pflichten zu erfüllen. <sup>2</sup>Von dem einwerbenden Mitglied ist eine Erklärung in Textform gemäß § 126b des [Bürgerlichen Gesetzbuches](../../laws/germany/bgb.md) abzugeben, die insbesondere Angaben beinhaltet über:
   - **1.** die Verwendung der Drittmittel oder Vorlage eines Vertragsentwurfs über den Drittmittelauftrag,
   - **2.** Art und Umfang seiner Mitwirkung an Einstellungen und Beschaffungsvorgängen, die Produkte oder Dienstleistungen des Drittmittelgebers zum Gegenstand haben,
   - **3.** Art, Dauer und Umfang der Beziehungen zum Drittmittelgeber.

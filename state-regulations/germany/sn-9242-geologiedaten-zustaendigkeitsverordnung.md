@@ -22,7 +22,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1 Zuständigkeit nach dem Geologiedatengesetz
 
-- Das Landesamt für Umwelt, Landwirtschaft und Geologie ist zuständige Behörde im Sinne von § 37 Absatz 1 des [Geologiedatengesetzes](https://www.revosax.sachsen.de/federal_laws/1077/redirect) vom 19. Juni 2020 (BGBl. I S. 1387), in der jeweils geltenden Fassung.
+- Das Landesamt für Umwelt, Landwirtschaft und Geologie ist zuständige Behörde im Sinne von § 37 Absatz 1 des [Geologiedatengesetzes](../../laws/germany/geoldg.md) vom 19. Juni 2020 (BGBl. I S. 1387), in der jeweils geltenden Fassung.
 
 ### § 2 Inkrafttreten, Außerkrafttreten
 

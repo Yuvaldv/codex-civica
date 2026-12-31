@@ -34,15 +34,15 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1  Grundlage und Zweck des Staatsvertrags
 
-- <sup>1</sup>Die Durchführung der Präimplantationsdiagnostik ist gemäß § 3a des [Embryonenschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/885/redirect) ([ESchG](https://www.revosax.sachsen.de/federal_laws/885/redirect)) vom 13. Dezember 1990 (BGBl. I S. 2746), zuletzt geändert durch Artikel 1 des Gesetzes vom 21. November 2011 (BGBl. I S. 2228), an konkrete Voraussetzungen geknüpft. <sup>2</sup>Hierzu gehört die Beteiligung einer Ethikkommission, die vor Durchführung der Maßnahme eine zustimmende Bewertung abgegeben haben muss. <sup>3</sup>Die an diesem Staatsvertrag beteiligten Länder errichten auf der Grundlage des § 4 Absatz 1 der [Präimplantationsdiagnostikverordnung](https://www.revosax.sachsen.de/federal_laws/886/redirect) ([PIDV](https://www.revosax.sachsen.de/federal_laws/886/redirect)) vom 21. Februar 2013 (BGBl. I S. 323) gemeinsam eine Ethikkommission für Präimplantationsdiagnostik als unselbständige Einrichtung bei der Landesärztekammer Baden-Württemberg.
+- <sup>1</sup>Die Durchführung der Präimplantationsdiagnostik ist gemäß § 3a des [Embryonenschutzgesetzes](../../laws/germany/eschg.md) ([ESchG](../../laws/germany/eschg.md)) vom 13. Dezember 1990 (BGBl. I S. 2746), zuletzt geändert durch Artikel 1 des Gesetzes vom 21. November 2011 (BGBl. I S. 2228), an konkrete Voraussetzungen geknüpft. <sup>2</sup>Hierzu gehört die Beteiligung einer Ethikkommission, die vor Durchführung der Maßnahme eine zustimmende Bewertung abgegeben haben muss. <sup>3</sup>Die an diesem Staatsvertrag beteiligten Länder errichten auf der Grundlage des § 4 Absatz 1 der [Präimplantationsdiagnostikverordnung](../../regulations/germany/pidv.md) ([PIDV](../../regulations/germany/pidv.md)) vom 21. Februar 2013 (BGBl. I S. 323) gemeinsam eine Ethikkommission für Präimplantationsdiagnostik als unselbständige Einrichtung bei der Landesärztekammer Baden-Württemberg.
 
 ### § 2  Zuständigkeit der Ethikkommission für Präimplantationsdiagnostik
 
-- Die Ethikkommission ist zuständig für die Prüfung von Anträgen auf Durchführung einer Präimplantationsdiagnostik nach § 5 Absatz 1 PIDV, soweit die Antragsberechtigte beabsichtigt, diese Maßnahme in einem Zentrum durchführen zu lassen, das seinen Sitz in einem der am Staatsvertrag beteiligten Länder hat und das von diesem nach § 3 Absatz 1 [PIDV](https://www.revosax.sachsen.de/federal_laws/886/redirect) zugelassen worden ist.
+- Die Ethikkommission ist zuständig für die Prüfung von Anträgen auf Durchführung einer Präimplantationsdiagnostik nach § 5 Absatz 1 PIDV, soweit die Antragsberechtigte beabsichtigt, diese Maßnahme in einem Zentrum durchführen zu lassen, das seinen Sitz in einem der am Staatsvertrag beteiligten Länder hat und das von diesem nach § 3 Absatz 1 [PIDV](../../regulations/germany/pidv.md) zugelassen worden ist.
 
 ### § 3  Zusammensetzung der Ethikkommission
 
-- Der Ethikkommission gehören gemäß § 4 Absatz 1 Satz 3 [PIDV](https://www.revosax.sachsen.de/federal_laws/886/redirect) acht Mitglieder an:
+- Der Ethikkommission gehören gemäß § 4 Absatz 1 Satz 3 [PIDV](../../regulations/germany/pidv.md) acht Mitglieder an:
   - **1.** eine Humangenetikerin oder ein Humangenetiker,
   - **2.** eine Fachärztin oder ein Facharzt für Frauenheilkunde und Geburtshilfe,
   - **3.** eine Pädiaterin oder ein Pädiater,
@@ -81,7 +81,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 8  Rechtsmittel gegen die Entscheidung der Ethikkommission
 
-- <sup>1</sup>Gegen ablehnende Entscheidungen der Ethikkommission über Anträge auf Durchführung einer Präimplantationsdiagnostik steht der Antragsberechtigten der Weg zu den Verwaltungsgerichten offen. <sup>2</sup>Ein Vorverfahren im Sinne von § 68 der [Verwaltungsgerichtsordnung](https://www.revosax.sachsen.de/federal_laws/428/redirect) findet nicht statt.
+- <sup>1</sup>Gegen ablehnende Entscheidungen der Ethikkommission über Anträge auf Durchführung einer Präimplantationsdiagnostik steht der Antragsberechtigten der Weg zu den Verwaltungsgerichten offen. <sup>2</sup>Ein Vorverfahren im Sinne von § 68 der [Verwaltungsgerichtsordnung](../../laws/germany/vwgo.md) findet nicht statt.
 
 ### § 9  Haftung
 

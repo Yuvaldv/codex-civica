@@ -8,7 +8,6 @@ status: "Schulordnung Berufliche Gymnasien vom 31. Juli 2024 (SächsGVBl. S. 783
 classification: "710-1.26/2"
 text_version: "consolidated"
 annex_files: 1
-pictures_missing: 1
 source_name: "REVOSax (Sächsische Staatskanzlei)"
 source_url: "https://www.revosax.sachsen.de/vorschrift/21010-Schulordnung-Berufliche-Gymnasien"
 source_retrieved_at: "2026-12-31"
@@ -18,7 +17,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## Verordnung des Sächsischen Staatsministeriums für Kultus über Berufliche Gymnasien im Freistaat Sachsen (Schulordnung Berufliche Gymnasien – BGySO)
 
-- erlassen als Artikel 1 der [Verordnung des Staatsministeriums für Kultus sowie des Staatsministeriums für Energie, Klimaschutz, Umwelt und Landwirtschaft zur Aktualisierung berufsbezogener Ausbildungs- und Prüfungsordnungen](https://www.revosax.sachsen.de/vorschrift/21009)
+- erlassen als Artikel 1 der [Verordnung des Staatsministeriums für Kultus sowie des Staatsministeriums für Energie, Klimaschutz, Umwelt und Landwirtschaft zur Aktualisierung berufsbezogener Ausbildungs- und Prüfungsordnungen](./sn-21009-aend-ausbildungs-und-pruefungsordnungen.md)
 
 - Vom 31. Juli 2024
 
@@ -585,7 +584,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **6.** die Herbeiführung einer Entscheidung der Schulaufsichtsbehörde in Ausnahmesituationen, insbesondere bei einer Gefährdung eines ordnungsgemäßen Prüfungsverfahrens.
 - **(4)** Der Vorsitzende des Prüfungsausschusses ist für die ordnungsgemäße Durchführung der Abiturprüfung verantwortlich.
 - **(5)** <sup>1</sup>Die Mitglieder des Prüfungsausschusses sind in ihrer Tätigkeit als Prüfer unabhängig. <sup>2</sup>Sie sind zur Verschwiegenheit über alle Prüfungsangelegenheiten verpflichtet. <sup>3</sup>Das vorsitzende Mitglied des Prüfungsausschusses hat sie vor Beginn der Prüfung über die Verschwiegenheitspflicht zu belehren.
-- **(6)** Kommt ein Ausschluss von der Prüfertätigkeit gemäß den §§ 20 und 21 des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect) in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das zuletzt durch Artikel 1 des Gesetzes vom 4. Dezember 2023 (BGBl. 2023 I Nr. 344) geändert worden ist, in der jeweils geltenden Fassung, in Betracht, meldet das vorsitzende Mitglied des Prüfungsausschusses dies der Schulaufsichtsbehörde, die über den Ausschluss entscheidet.
+- **(6)** Kommt ein Ausschluss von der Prüfertätigkeit gemäß den §§ 20 und 21 des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md) in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das zuletzt durch Artikel 1 des Gesetzes vom 4. Dezember 2023 (BGBl. 2023 I Nr. 344) geändert worden ist, in der jeweils geltenden Fassung, in Betracht, meldet das vorsitzende Mitglied des Prüfungsausschusses dies der Schulaufsichtsbehörde, die über den Ausschluss entscheidet.
 - **(7)** <sup>1</sup>Der Prüfungsausschuss entscheidet bei Anwesenheit von mindestens zwei Dritteln seiner Mitglieder mit einfacher Mehrheit. <sup>2</sup>Bei Stimmengleichheit entscheidet die Stimme des vorsitzenden Mitglieds. <sup>3</sup>Stimmenthaltung ist nicht zulässig.
 - **(8)** Ist das vorsitzende Mitglied des Prüfungsausschusses der Auffassung, dass ein Beschluss des Prüfungs- oder Fachausschusses gegen Rechts- oder Verwaltungsvorschriften verstößt, muss er diesen Beschluss beanstanden, seinen Vollzug aussetzen und die Entscheidung der Schulaufsichtsbehörde herbeiführen.
 - **(9)** Über die Sitzungen des Prüfungsausschusses wird ein Protokoll geführt, das vom vorsitzenden Mitglied und der protokollführenden Person zu unterschreiben ist.
@@ -666,7 +665,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(3)** <sup>1</sup>Über den Abbruch einer Prüfung entscheidet bei einer schriftlichen Prüfung das vorsitzende Mitglied des Prüfungsausschusses und bei einer mündlichen Prüfung das vorsitzende Mitglied des Fachausschusses. <sup>2</sup>Bei Verdacht auf Vorliegen einer Täuschungshandlung kann der jeweils beteiligte Prüfling die Prüfung bis zu einer Entscheidung des Prüfungsausschusses fortsetzen.
 - **(4)** In schweren Fällen kann die Schulaufsichtsbehörde den Prüfling von der Abiturprüfung ausschließen.
 - **(5)** <sup>1</sup>Behindert ein Prüfling eine Prüfung so, dass diese nicht ordnungsgemäß durchgeführt werden kann, ist für diesen Prüfling die Prüfung abzubrechen. <sup>2</sup>Absatz 1 Satz 2 und Absatz 2 gelten entsprechend.
-- **(6)** <sup>1</sup>Stellt sich nach Aushändigen des Zeugnisses eine Täuschungshandlung heraus, kann die Schulaufsichtsbehörde die Prüfungsentscheidung innerhalb von drei Jahren nach Abschluss des Prüfungsverfahrens aufheben und das Abiturzeugnis des jeweils beteiligten Prüflings einziehen. <sup>2</sup>§ 48 Absatz 4 des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect) bleibt unberührt.
+- **(6)** <sup>1</sup>Stellt sich nach Aushändigen des Zeugnisses eine Täuschungshandlung heraus, kann die Schulaufsichtsbehörde die Prüfungsentscheidung innerhalb von drei Jahren nach Abschluss des Prüfungsverfahrens aufheben und das Abiturzeugnis des jeweils beteiligten Prüflings einziehen. <sup>2</sup>§ 48 Absatz 4 des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md) bleibt unberührt.
 - **(7)** Die Prüflinge sind vor Beginn der Abiturprüfung über die vorstehenden Bestimmungen zu belehren.
 
 ##### § 56 Gesamtqualifikation und Zuerkennung der allgemeinen Hochschulreife
@@ -903,7 +902,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Der Umrechnungstabelle liegt folgende Berechnung zugrunde:
 
-- Formel N = 17 durch 3 minus P durch 180 (nur im Original)
+- <img src="/img/germany/sachsen/35450.jpg" alt="Formel N = 17 durch 3 minus P durch 180" />
 
 ## [Anlage 2<br/>(zu § 43 Absatz 8 Satz 3, § 51 Absatz 1 und § 62 Absatz 2 Satz 1 Nummer 1 bis 3)<br/>Ermittlung der Gesamtzahl für die besondere Lernleistung und für die Bildung des Prüfungsergebnisses bei zusätzlicher mündlicher Prüfung](https://www.revosax.sachsen.de/attachments/35576)<sup>10</sup>
 

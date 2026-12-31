@@ -76,7 +76,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **1.** Bewilligungsstelle ist die Sächsische Aufbaubank – Förderbank – (SAB).
 
-- **2.** Der Antrag auf Gewährung einer Zuwendung ist schriftlich oder elektronisch nach § 3a des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect) unter Verwendung des durch die Bewilligungsstelle zur Verfügung gestellten Antragsverfahrens einzureichen.
+- **2.** Der Antrag auf Gewährung einer Zuwendung ist schriftlich oder elektronisch nach § 3a des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md) unter Verwendung des durch die Bewilligungsstelle zur Verfügung gestellten Antragsverfahrens einzureichen.
 
 - **3.** Der Projektzeitraum kann eine maximale Dauer von drei Jahren betragen.
 

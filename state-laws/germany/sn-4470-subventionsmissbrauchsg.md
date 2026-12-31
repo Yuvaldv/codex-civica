@@ -22,7 +22,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1
 
-- Für Leistungen nach Landesrecht, die Subventionen im Sinne des § 264 des [Strafgesetzbuches](https://www.revosax.sachsen.de/federal_laws/372/redirect)  sind, gelten die §§ 2 bis 6 des Gesetzes gegen mißbräuchliche Inanspruchnahme von Subventionen ([Subventionsgesetz](https://www.revosax.sachsen.de/federal_laws/479/redirect) –  [SubvG](https://www.revosax.sachsen.de/federal_laws/479/redirect)) vom 29. Juli 1976 (BGBl. I S. 2037) entsprechend.
+- Für Leistungen nach Landesrecht, die Subventionen im Sinne des § 264 des [Strafgesetzbuches](../../laws/germany/stgb.md)  sind, gelten die §§ 2 bis 6 des Gesetzes gegen mißbräuchliche Inanspruchnahme von Subventionen ([Subventionsgesetz](../../laws/germany/subvg.md) –  [SubvG](../../laws/germany/subvg.md)) vom 29. Juli 1976 (BGBl. I S. 2037) entsprechend.
 
 ### § 2
 

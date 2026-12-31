@@ -75,7 +75,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **2.** Die Fertigstellung des Wohngebäudes, in dem die umzubauenden Wohnungen gelegen sind, muss mehr als 10 Jahre zurückliegen.
 
 - **3.** Die zu fördernden Mietwohnungen dürfen folgende Wohnflächen nicht überschreiten:<br/> 1 Zimmer-Wohnung: maximal 45 Quadratmeter<br/> 2 Zimmer-Wohnung: maximal 60 Quadratmeter<br/> 3 Zimmer-Wohnung: maximal 75 Quadratmeter<br/> 4 Zimmer-Wohnung: maximal 85 Quadratmeter<br/> Zur Wohnfläche zählen alle Nebenräume.
-  - Ist aufgrund der baulichen Gegebenheiten des umzubauenden Gebäudes die Einhaltung der Wohnflächengrenzen nicht möglich, so ist ausnahmsweise eine Überschreitung der Wohnfläche um höchstens 5 Prozent der anrechenbaren Wohnfläche zulässig. Die Wohnfläche wird nach der [Wohnflächenverordnung](https://www.revosax.sachsen.de/federal_laws/1043/redirect) vom 25. November 2003 (BGBl. I S. 2346) berechnet.
+  - Ist aufgrund der baulichen Gegebenheiten des umzubauenden Gebäudes die Einhaltung der Wohnflächengrenzen nicht möglich, so ist ausnahmsweise eine Überschreitung der Wohnfläche um höchstens 5 Prozent der anrechenbaren Wohnfläche zulässig. Die Wohnfläche wird nach der [Wohnflächenverordnung](../../regulations/germany/woflv.md) vom 25. November 2003 (BGBl. I S. 2346) berechnet.
 
 - **4.** Dem Vorhaben dürfen keine öffentlich-rechtlichen Vorschriften entgegenstehen. Das Wohngebäude, in dem die umzubauenden Wohnungen belegen sind, darf kein Gebäude im Sinne des § 2 Absatz 4 Nummer 9 der [Sächsischen Bauordnung](https://www.revosax.sachsen.de/vorschrift/1779#p2) in der Fassung der Bekanntmachung vom 11. Mai 2016 (SächsGVBl. S. 186), die zuletzt durch das Gesetz vom 27. Oktober 2017 (SächsGVBl. S. 588) geändert worden ist, sein.
 

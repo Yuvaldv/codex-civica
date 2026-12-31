@@ -85,7 +85,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **c)** Investitionen in Gastronomie, die auf die Neuschaffung oder den Ausbau vorhandener gastronomischer Angebote gerichtet sind,
   - **d)** Investitionen in Grundstückserwerb,
   - **e)** Investitionen in nicht betriebsnotwendige Einrichtungen (zum Beispiel Betriebswohnungen),
-  - **f)** geringwertige Wirtschaftsgüter, welche im Sinne von § 6 Absatz 2 des [Einkommensteuergesetzes](https://www.revosax.sachsen.de/federal_laws/157/redirect) in der Fassung der Bekanntmachung vom 8. Oktober 2009 (BGBl. I S. 3366, 3862), das zuletzt durch Artikel 8 Absatz 3 des Gesetzes vom 20. Dezember 2022 (BGBl. I S. 2730) geändert worden ist, in der jeweils geltenden Fassung, im Anschaffungsjahr in voller Höhe abgeschrieben und damit steuermindernd geltend gemacht werden,
+  - **f)** geringwertige Wirtschaftsgüter, welche im Sinne von § 6 Absatz 2 des [Einkommensteuergesetzes](../../laws/germany/estg.md) in der Fassung der Bekanntmachung vom 8. Oktober 2009 (BGBl. I S. 3366, 3862), das zuletzt durch Artikel 8 Absatz 3 des Gesetzes vom 20. Dezember 2022 (BGBl. I S. 2730) geändert worden ist, in der jeweils geltenden Fassung, im Anschaffungsjahr in voller Höhe abgeschrieben und damit steuermindernd geltend gemacht werden,
   - **g)** Erwerb von Geschäftsanteilen oder Beteiligungen,
   - **h)** Gebühren und Finanzierungskosten aller Art,
   - **i)** Ausgaben für die Bauleitplanung,

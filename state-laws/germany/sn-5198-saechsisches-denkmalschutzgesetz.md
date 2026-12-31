@@ -136,7 +136,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(1)** Soweit nicht etwas Abweichendes bestimmt ist, ist die untere Denkmalschutzbehörde zuständig.
 - **(2)** <sup>1</sup>Die untere Denkmalschutzbehörde entscheidet im Einvernehmen mit der zuständigen Fachbehörde. <sup>2</sup>Kommt kein Einvernehmen zustande, so entscheidet die obere Denkmalschutzbehörde. <sup>3</sup>Die obere und die oberste Denkmalschutzbehörde entscheiden im Benehmen mit der zuständigen Fachbehörde.
 - **(3)** <sup>1</sup>Erscheint bei Gefahr im Verzug ein rechtzeitiges Tätigwerden der zuständigen Denkmalschutzbehörde nicht erreichbar, so können die Fachbehörden oder, falls auch die zuständige Fachbehörde nicht rechtzeitig tätig werden kann, die Polizei die erforderlichen vorläufigen Maßnahmen treffen. <sup>2</sup>Die zuständige Behörde ist unverzüglich zu unterrichten.
-- **(4)** <sup>1</sup>Bescheinigungen für die Erlangung von Steuervergünstigungen werden von den unteren Denkmalschutzbehörden erteilt. <sup>2</sup>Das Staatsministerium für Infrastruktur und Landesentwicklung kann Gegenstand, Voraussetzungen und Verfahren, Empfängerkreis sowie Art, Umfang und Nachweis der zu bescheinigenden Aufwendungen durch Rechtsverordnung regeln; davon ausgenommen sind Anerkennungen nach § 32 Abs. 2 des [Grundsteuergesetzes](https://www.revosax.sachsen.de/federal_laws/822/redirect) ([GrStG](https://www.revosax.sachsen.de/federal_laws/822/redirect)) vom 7. August 1973 (BGBl. I S. 965), das zuletzt durch Artikel 6 des Gesetzes vom 1. September 2005 (BGBl. I S. 2676, 2681) geändert worden ist, in der jeweils geltenden Fassung.<sup>5</sup>
+- **(4)** <sup>1</sup>Bescheinigungen für die Erlangung von Steuervergünstigungen werden von den unteren Denkmalschutzbehörden erteilt. <sup>2</sup>Das Staatsministerium für Infrastruktur und Landesentwicklung kann Gegenstand, Voraussetzungen und Verfahren, Empfängerkreis sowie Art, Umfang und Nachweis der zu bescheinigenden Aufwendungen durch Rechtsverordnung regeln; davon ausgenommen sind Anerkennungen nach § 32 Abs. 2 des [Grundsteuergesetzes](../../laws/germany/grstg_1973.md) ([GrStG](../../laws/germany/grstg_1973.md)) vom 7. August 1973 (BGBl. I S. 965), das zuletzt durch Artikel 6 des Gesetzes vom 1. September 2005 (BGBl. I S. 2676, 2681) geändert worden ist, in der jeweils geltenden Fassung.<sup>5</sup>
 
 ### § 5  (aufgehoben)<sup>6</sup>
 
@@ -217,7 +217,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **1.** Grundstücke zu betreten,
   - **2.** Kulturdenkmale zu besichtigen,
   - **3.** wissenschaftliche Erfassungsmaßnahmen durchzuführen, insbesondere Einsicht in Archive und Sammlungen zu nehmen, soweit dies zur Erfüllung der Aufgaben des Denkmalschutzes erforderlich ist.
-- <sup>2</sup>Wohnungen dürfen gegen den Willen des Eigentümers oder Besitzers nur zur Abwendung dringender Gefahren für Kulturdenkmale betreten werden. <sup>3</sup>Die Unverletzlichkeit der Wohnung nach Artikel 13 des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) und [Artikel 30 der Verfassung des Freistaates Sachsen](https://www.revosax.sachsen.de/Text.link?stid=4044&jabs=a30) wird insoweit eingeschränkt.
+- <sup>2</sup>Wohnungen dürfen gegen den Willen des Eigentümers oder Besitzers nur zur Abwendung dringender Gefahren für Kulturdenkmale betreten werden. <sup>3</sup>Die Unverletzlichkeit der Wohnung nach Artikel 13 des [Grundgesetzes](../../laws/germany/gg.md) und [Artikel 30 der Verfassung des Freistaates Sachsen](https://www.revosax.sachsen.de/Text.link?stid=4044&jabs=a30) wird insoweit eingeschränkt.
 
 ### § 16  Anzeigepflichten
 
@@ -232,7 +232,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(1)** <sup>1</sup>Wird ein Grundstück, auf dem sich ein unbewegliches Kulturdenkmal befindet, verkauft, steht der Gemeinde, bei überörtlicher Bedeutung des Kulturdenkmals auch dem Freistaat Sachsen ein Vorkaufsrecht zu. <sup>2</sup>Der Staatsbetrieb Sächsisches Immobilien- und Baumanagement ist für die Ausübung des Vorkaufsrechts für den Freistaat Sachsen zuständig. <sup>3</sup>Es geht dem Vorkaufsrecht der Gemeinde im Range vor.
 - **(2)** <sup>1</sup>Das Vorkaufsrecht darf nur ausgeübt werden, wenn dadurch die Erhaltung eines Kulturdenkmals ermöglicht werden soll. <sup>2</sup>Das Vorkaufsrecht ist ausgeschlossen, wenn der Eigentümer das Grundstück an seinen Ehegatten, an seinen Partner einer eingetragenen Lebenspartnerschaft oder an eine andere Person verkauft, die mit ihm in gerade Linie verwandt oder verschwägert oder in der Seitenlinie bis zum dritten Grad verwandt ist.
 - **(3)** <sup>1</sup>Der durch das Vorkaufsrecht Verpflichtete hat der Gemeinde den Inhalt des mit dem Dritten abgeschlossenen Vertrages unverzüglich mitzuteilen; die Mitteilung des Verpflichteten wird durch die Mitteilung des Dritten ersetzt. <sup>2</sup>Bei Kulturdenkmalen mit überörtlicher Bedeutung leitet die Gemeinde die Mitteilung unverzüglich an die zuständige Behörde des Freistaates weiter; der Verpflichtete kann die Mitteilung an die Landesbehörde selbst vornehmen. <sup>3</sup>Die Frist nach Absatz 4 Satz 1 beginnt in diesem Fall mit dem Zugang der Mitteilung bei der Landesbehörde.
-- **(4)** <sup>1</sup>Das Vorkaufsrecht kann nur binnen zwei Monaten nach Mitteilung des Kaufvertrages ausgeübt werden. <sup>2</sup>Die §§ 463 bis 469 Abs. 1 und § 471 des [Bürgerlichen Gesetzbuches](https://www.revosax.sachsen.de/federal_laws/94/redirect) ([BGB](https://www.revosax.sachsen.de/federal_laws/94/redirect)) sind anzuwenden. <sup>3</sup>Das Vorkaufsrecht ist nicht übertragbar. <sup>4</sup>Bei einem Eigentumserwerb aufgrund der Ausübung des Vorkaufsrechts erlöschen rechtsgeschäftliche Vorkaufsrechte.<sup>16</sup>
+- **(4)** <sup>1</sup>Das Vorkaufsrecht kann nur binnen zwei Monaten nach Mitteilung des Kaufvertrages ausgeübt werden. <sup>2</sup>Die §§ 463 bis 469 Abs. 1 und § 471 des [Bürgerlichen Gesetzbuches](../../laws/germany/bgb.md) ([BGB](../../laws/germany/bgb.md)) sind anzuwenden. <sup>3</sup>Das Vorkaufsrecht ist nicht übertragbar. <sup>4</sup>Bei einem Eigentumserwerb aufgrund der Ausübung des Vorkaufsrechts erlöschen rechtsgeschäftliche Vorkaufsrechte.<sup>16</sup>
 
 ### § 18  Kulturdenkmale, die der Religionsausübung dienen
 
@@ -301,7 +301,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **a)** bei Funden, soweit auf andere Weise nicht sicherzustellen ist, dass ein Kulturdenkmal wissenschaftlich ausgewertet werden kann oder allgemein zugänglich ist,
   - **b)** bei Kulturdenkmalen, wenn die nachrichtliche Erfassung nach § 10 auf andere Weise nicht möglich ist oder den Auskunfts- und Duldungspflichten nach § 15 nicht nachgekommen wird.
 - **(3)** Zum Zwecke von planmäßigen Nachforschungen ist die Enteignung zulässig, wenn eine begründete Vermutung dafür besteht, dass durch die Nachforschung Kulturdenkmale entdeckt werden.
-- **(4)** § 92 des [Baugesetzbuches](https://www.revosax.sachsen.de/federal_laws/77/redirect) gilt entsprechend.
+- **(4)** § 92 des [Baugesetzbuches](../../laws/germany/bbaug.md) gilt entsprechend.
 
 ### § 28  Gegenstand der Enteignung
 
@@ -316,7 +316,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(2)** Die Entschädigung wird gewährt
   - **a)** für den durch die Enteignung eintretenden Rechtsverlust,
   - **b)** für andere durch die Enteignung eintretende Vermögensnachteile.
-- **(3)** <sup>1</sup>Vermögensvorteile, die dem Entschädigungsberechtigten (§ 30) infolge der Enteignung entstehen, sind bei der Festsetzung der Entschädigung zu berücksichtigen. <sup>2</sup>Hat bei der Entstehung eines Vermögensnachteils ein Verschulden des Entschädigungsberechtigten mitgewirkt, so gilt § 254 [BGB](https://www.revosax.sachsen.de/federal_laws/94/redirect) entsprechend.
+- **(3)** <sup>1</sup>Vermögensvorteile, die dem Entschädigungsberechtigten (§ 30) infolge der Enteignung entstehen, sind bei der Festsetzung der Entschädigung zu berücksichtigen. <sup>2</sup>Hat bei der Entstehung eines Vermögensnachteils ein Verschulden des Entschädigungsberechtigten mitgewirkt, so gilt § 254 [BGB](../../laws/germany/bgb.md) entsprechend.
 - **(4)** Für die Bemessung der Entschädigung ist der Zeitpunkt maßgebend, in dem die Enteignungsbehörde über die Enteignung entscheidet.
 - **(5)** Dinglich Berechtigte, die durch die Enteignung in ihren Rechten betroffen werden, sind, soweit sie nicht unmittelbar entschädigt werden, nach Maßgabe der Artikel 52 und 53 des Einführungsgesetzes zum Bürgerlichen Gesetzbuch auf die Entschädigung des Eigentümers angewiesen.<sup>22</sup>
 
@@ -337,16 +337,16 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 33  Verfahren bei der Enteignung von Grundstücken
 
-- Ist Gegenstand der Enteignung ein Grundstück, ein Recht an einem Grundstück oder ein Recht, das zum Erwerb, zum Besitz oder zur Nutzung eines Grundstückes berechtigt oder das den Verpflichteten in der Benutzung von Grundstücken beschränkt, gelten für das Verfahren die §§ 106 bis 122 des [Baugesetzbuches](https://www.revosax.sachsen.de/federal_laws/77/redirect) entsprechend, soweit in diesem Gesetz nichts Abweichendes bestimmt ist.
+- Ist Gegenstand der Enteignung ein Grundstück, ein Recht an einem Grundstück oder ein Recht, das zum Erwerb, zum Besitz oder zur Nutzung eines Grundstückes berechtigt oder das den Verpflichteten in der Benutzung von Grundstücken beschränkt, gelten für das Verfahren die §§ 106 bis 122 des [Baugesetzbuches](../../laws/germany/bbaug.md) entsprechend, soweit in diesem Gesetz nichts Abweichendes bestimmt ist.
 
 ### § 34 Verfahren bei der Enteignung beweglicher Sachen
 
 - **(1)** Ist Gegenstand der Enteignung eine bewegliche Sache, ein Recht an einer beweglichen Sache oder ein Recht, das zum Erwerb, zum Besitz oder zur Nutzung der beweglichen Sache berechtigt oder den Verpflichteten in der Nutzung der beweglichen Sache beschränkt, so gelten die nachfolgenden Bestimmungen.
-- **(2)** Für das Enteignungsverfahren gelten § 107 Abs. 1 Satz 1 bis 3, § 108 Abs. 1 und Abs. 2, §§ 110, 111 und 112 Abs. 1 und Abs. 3 Nr. 1 bis 3 des [Baugesetzbuches](https://www.revosax.sachsen.de/federal_laws/77/redirect) entsprechend.
-- **(3)** <sup>1</sup>Für den Enteignungsbeschluss gelten § 113 Abs. 1 Satz 1, Abs. 2 Nr. 1 bis 4 c und 5 bis 7 des [Baugesetzbuches](https://www.revosax.sachsen.de/federal_laws/77/redirect) entsprechend. <sup>2</sup>Der Enteignungsbeschluss muss außerdem den zur Herausgabe nach dem Eintritt der Rechtsänderung Verpflichteten und die Höhe der Entschädigungen mit der Angabe, von wem und an wen sie zu leisten sind, bezeichnen.
+- **(2)** Für das Enteignungsverfahren gelten § 107 Abs. 1 Satz 1 bis 3, § 108 Abs. 1 und Abs. 2, §§ 110, 111 und 112 Abs. 1 und Abs. 3 Nr. 1 bis 3 des [Baugesetzbuches](../../laws/germany/bbaug.md) entsprechend.
+- **(3)** <sup>1</sup>Für den Enteignungsbeschluss gelten § 113 Abs. 1 Satz 1, Abs. 2 Nr. 1 bis 4 c und 5 bis 7 des [Baugesetzbuches](../../laws/germany/bbaug.md) entsprechend. <sup>2</sup>Der Enteignungsbeschluss muss außerdem den zur Herausgabe nach dem Eintritt der Rechtsänderung Verpflichteten und die Höhe der Entschädigungen mit der Angabe, von wem und an wen sie zu leisten sind, bezeichnen.
 - **(4)** <sup>1</sup>Der im Enteignungsbeschluss geregelte neue Rechtszustand tritt anstelle des bisherigen Rechtszustandes, sobald der Enteignungsbeschluss unanfechtbar geworden ist. <sup>2</sup>Der neue Rechtszustand tritt auch ein, wenn noch über die Höhe der Entschädigung gestritten wird.
 - **(5)** Soll nach dem Inhalt des Enteignungsbeschlusses der Enteignungsbegünstigte den Besitz an der Sache erhalten, so haben die Eigentümer und Besitzer ihm mit Eintritt der Rechtsänderung die Sache herauszugeben.
-- **(6)** <sup>1</sup>Ist zur Erhaltung, wissenschaftlichen Erfassung oder Auswertung eines Kulturdenkmals die sofortige Herausgabe an den Antragsteller dringend geboten, kann die Enteignungsbehörde durch Beschluss den Eigentümer oder Besitzer verpflichten, die Sache an den Antragsteller herauszugeben. <sup>2</sup>Die Anordnung ist nur zulässig, wenn über sie in einer mündlichen Verhandlung verhandelt worden ist. <sup>3</sup>§ 116 Abs. 1 Satz 3 bis 5, Abs. 2 und Absätze 4 bis 6 des [Baugesetzbuches](https://www.revosax.sachsen.de/federal_laws/77/redirect) gelten entsprechend.
+- **(6)** <sup>1</sup>Ist zur Erhaltung, wissenschaftlichen Erfassung oder Auswertung eines Kulturdenkmals die sofortige Herausgabe an den Antragsteller dringend geboten, kann die Enteignungsbehörde durch Beschluss den Eigentümer oder Besitzer verpflichten, die Sache an den Antragsteller herauszugeben. <sup>2</sup>Die Anordnung ist nur zulässig, wenn über sie in einer mündlichen Verhandlung verhandelt worden ist. <sup>3</sup>§ 116 Abs. 1 Satz 3 bis 5, Abs. 2 und Absätze 4 bis 6 des [Baugesetzbuches](../../laws/germany/bbaug.md) gelten entsprechend.
 
 ## V. Abschnitt Straftaten und Ordnungswidrigkeiten
 
@@ -371,7 +371,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(2)** Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu 125 000 EUR, in besonders schweren Fällen bis zu 500 000 EUR geahndet werden.
 - **(3)** Gegenstände, auf die sich eine Ordnungswidrigkeit nach Absatz 1 Nr. 1 und 3 bis 6 bezieht, können eingezogen werden.
 - **(4)** Die Verfolgung der Ordnungswidrigkeit verjährt in fünf Jahren.
-- **(5)** Verwaltungsbehörde im Sinne von § 36 Abs. 1 Nr. 1 des [Gesetzes über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect) ist die untere Denkmalschutzbehörde.<sup>24</sup>
+- **(5)** Verwaltungsbehörde im Sinne von § 36 Abs. 1 Nr. 1 des [Gesetzes über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md) ist die untere Denkmalschutzbehörde.<sup>24</sup>
 
 ## VI. Abschnitt Schlussbestimmungen
 
@@ -385,12 +385,12 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 39  Aufhebung von Vorschriften
 
 - Mit dem Inkrafttreten dieses Gesetzes treten alle diesem Gesetz entsprechenden oder widersprechenden Vorschriften außer Kraft, insbesondere
-  - **1.** das Gesetz zur Erhaltung der Denkmale in der Deutschen Demokratischen Republik vom 19. Juni 1975 (GBl. I Nr. 26 S. 458) in der Fassung des [Kulturgutschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/969/redirect) vom 3. Juli 1980 (GBl. I Nr. 20 S. 191),
+  - **1.** das Gesetz zur Erhaltung der Denkmale in der Deutschen Demokratischen Republik vom 19. Juni 1975 (GBl. I Nr. 26 S. 458) in der Fassung des [Kulturgutschutzgesetzes](../../laws/germany/kgsg.md) vom 3. Juli 1980 (GBl. I Nr. 20 S. 191),
   - **2.** die Durchführungsbestimmung zum Denkmalpflegegesetz vom 24. September 1976 (GBl. I Nr. 41 S. 489),
   - **3.** die zweite Durchführungsbestimmung zum Denkmalpflegegesetz vom 14. Juli 1978 (GBl. I Nr. 25 S. 285),
   - **4.** die Bekanntmachung der zentralen Denkmalliste vom 25. September 1979 (GBl. Sdr. Nr. 1017 vom 5. Oktober 1979),
   - **5.** die dritte Durchführungsbestimmung zum Denkmalpflegegesetz vom 20. Februar 1980 (GBl. I Nr. 10 S. 86),
-  - **6.** § 1 Nr. 2 der ersten Durchführungsbestimmung zum [Kulturgutschutzgesetz](https://www.revosax.sachsen.de/federal_laws/969/redirect) vom 3. Juli 1980 (GBl. I Nr. 21 S. 213),
+  - **6.** § 1 Nr. 2 der ersten Durchführungsbestimmung zum [Kulturgutschutzgesetz](../../laws/germany/kgsg.md) vom 3. Juli 1980 (GBl. I Nr. 21 S. 213),
   - **7.** die Verfügung über die städtebauliche Einordnung von Baumaßnahmen, die den Bestand und die Wirkung von Denkmalen beeinflussen, vom 18. Mai 1983 der Ministerien für Bauwesen und für Kultur (V.u.M. Min. f. Kultur 1983 Nr. 2 vom 17. Juni 1983 S. 9),
   - **8.** die Anordnung über das Statut des Instituts für Denkmalpflege vom 28. September 1961 (GBl. II Nr. 72 S. 477),
   - **9.** die Verordnung zum Schutze und zur Erhaltung der ur- und frühgeschichtlichen Bodenaltertümer vom 28. Mai 1954 (GBl. I Nr. 54 S. 547),

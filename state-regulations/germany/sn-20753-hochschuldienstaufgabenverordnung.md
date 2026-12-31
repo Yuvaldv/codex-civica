@@ -126,7 +126,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 9 Schwerbehinderte Menschen
 
-- Die Lehrverpflichtung schwerbehinderter Menschen im Sinne des [Neunten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect) kann von der Rektorin oder dem Rektor, für Mitglieder des Rektorats vom Staatsministerium für Wissenschaft, Kultur und Tourismus, auf Antrag ermäßigt werden
+- Die Lehrverpflichtung schwerbehinderter Menschen im Sinne des [Neunten Buches Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md) kann von der Rektorin oder dem Rektor, für Mitglieder des Rektorats vom Staatsministerium für Wissenschaft, Kultur und Tourismus, auf Antrag ermäßigt werden
   - **1.** bei einem Grad der Behinderung von mindestens 50 um bis zu 12 Prozent,
   - **2.** bei einem Grad der Behinderung von mindestens 70 um bis zu 18 Prozent,
   - **3.** bei einem Grad der Behinderung von mindestens 90 um bis zu 25 Prozent.<sup>8</sup>
@@ -174,15 +174,15 @@ generated_by: "pipeline/germany/saxony.py"
 - Gemäß § 3 Absatz 4 der [Sächsischen Berufsakademie-Dienstaufgabenverordnung](./sn-13761-saechsische-berufsakademie-dienstaufgabenverordnung.md) vom 26. Juli 2019 (SächsGVBl. S. 602) zu viel geleistete, nicht ausgeglichene Lehrveranstaltungsstunden gelten als zu viel geleistete Lehrveranstaltungsstunden des jeweiligen Studienjahrs im Sinne von § 6 Absatz 2 Satz 3.<sup>12</sup>
 - Dresden, den 26. Februar 2024
 - Der Staatsminister für Wissenschaft, Kultur und Tourismus<br/>Sebastian Gemkow
-  - **1** § 1 geändert durch [Verordnung vom 22. Oktober 2024](https://www.revosax.sachsen.de/vorschrift/21081) (SächsGVBl. S. 911)
-  - **2** § 3 neu gefasst durch [Verordnung vom 22. Oktober 2024](https://www.revosax.sachsen.de/vorschrift/21081) (SächsGVBl. S. 911)
-  - **3** § 4 eingefügt durch [Verordnung vom 22. Oktober 2024](https://www.revosax.sachsen.de/vorschrift/21081) (SächsGVBl. S. 911)
-  - **4** bisheriger § 4 wird § 5 und geändert durch [Verordnung vom 22. Oktober 2024](https://www.revosax.sachsen.de/vorschrift/21081) (SächsGVBl. S. 911)
-  - **5** bisheriger § 5 wird § 6 und geändert durch [Verordnung vom 22. Oktober 2024](https://www.revosax.sachsen.de/vorschrift/21081) (SächsGVBl. S. 911)
-  - **6** bisheriger § 6 wird § 7 sowie ursprünglicher § 7 aufgehoben durch [Verordnung vom 22. Oktober 2024](https://www.revosax.sachsen.de/vorschrift/21081) (SächsGVBl. S. 911)
-  - **7** § 8 geändert durch [Verordnung vom 22. Oktober 2024](https://www.revosax.sachsen.de/vorschrift/21081) (SächsGVBl. S. 911)
-  - **8** § 9 geändert durch [Verordnung vom 22. Oktober 2024](https://www.revosax.sachsen.de/vorschrift/21081) (SächsGVBl. S. 911)
-  - **9** § 10 geändert durch [Verordnung vom 22. Oktober 2024](https://www.revosax.sachsen.de/vorschrift/21081) (SächsGVBl. S. 911)
+  - **1** § 1 geändert durch [Verordnung vom 22. Oktober 2024](./sn-21081-aend-hsdavo.md) (SächsGVBl. S. 911)
+  - **2** § 3 neu gefasst durch [Verordnung vom 22. Oktober 2024](./sn-21081-aend-hsdavo.md) (SächsGVBl. S. 911)
+  - **3** § 4 eingefügt durch [Verordnung vom 22. Oktober 2024](./sn-21081-aend-hsdavo.md) (SächsGVBl. S. 911)
+  - **4** bisheriger § 4 wird § 5 und geändert durch [Verordnung vom 22. Oktober 2024](./sn-21081-aend-hsdavo.md) (SächsGVBl. S. 911)
+  - **5** bisheriger § 5 wird § 6 und geändert durch [Verordnung vom 22. Oktober 2024](./sn-21081-aend-hsdavo.md) (SächsGVBl. S. 911)
+  - **6** bisheriger § 6 wird § 7 sowie ursprünglicher § 7 aufgehoben durch [Verordnung vom 22. Oktober 2024](./sn-21081-aend-hsdavo.md) (SächsGVBl. S. 911)
+  - **7** § 8 geändert durch [Verordnung vom 22. Oktober 2024](./sn-21081-aend-hsdavo.md) (SächsGVBl. S. 911)
+  - **8** § 9 geändert durch [Verordnung vom 22. Oktober 2024](./sn-21081-aend-hsdavo.md) (SächsGVBl. S. 911)
+  - **9** § 10 geändert durch [Verordnung vom 22. Oktober 2024](./sn-21081-aend-hsdavo.md) (SächsGVBl. S. 911)
   - **10** § 14 geändert durch [Artikel 26 der Verordnung vom 29. Oktober 2026](https://www.revosax.sachsen.de/vorschrift/21706#a26) (SächsGVBl. S. 379)
   - **11** § 15 geändert durch [Artikel 26 der Verordnung vom 29. Oktober 2026](https://www.revosax.sachsen.de/vorschrift/21706#a26) (SächsGVBl. S. 379)
-  - **12** § 17 neu gefasst durch [Verordnung vom 22. Oktober 2024](https://www.revosax.sachsen.de/vorschrift/21081) (SächsGVBl. S. 911)
+  - **12** § 17 neu gefasst durch [Verordnung vom 22. Oktober 2024](./sn-21081-aend-hsdavo.md) (SächsGVBl. S. 911)

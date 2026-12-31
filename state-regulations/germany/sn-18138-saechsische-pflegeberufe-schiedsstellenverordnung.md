@@ -22,17 +22,17 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Rechtsbereinigt mit Stand vom 1. Februar 2026
 
-- Auf Grund des § 36 Absatz 5 Satz 1 des [Pflegeberufegesetzes](https://www.revosax.sachsen.de/federal_laws/1055/redirect) vom 17. Juli 2017 (BGBl. I S. 2581) verordnet die Staatsregierung:
+- Auf Grund des § 36 Absatz 5 Satz 1 des [Pflegeberufegesetzes](https://www.bgbl.de/xaver/bgbl/start.xav?start=%2F%2F*%5B%40attr_id%3D%27bgbl117s2581.pdf%27%5D#__bgbl__%2F%2F*%5B%40attr_id%3D%27bgbl117s2581.pdf%27%5D__1556801536299) vom 17. Juli 2017 (BGBl. I S. 2581) verordnet die Staatsregierung:
 
 ### § 1 Schiedsstelle, Geschäftsstelle und Rechtsaufsicht
 
-- **(1)** <sup>1</sup>Die Schiedsstelle nach § 36 des [Pflegeberufegesetzes](https://www.revosax.sachsen.de/federal_laws/1055/redirect) wird beim Staatsministerium für Soziales, Gesundheit und Gesellschaftlichen Zusammenhalt errichtet. <sup>2</sup>Sie kann auch in Schiedsverfahren betreffend die Verhandlungen zur Finanzierung der Pflegefachassistenzausbildung nach § 24 des Pflegefachassistenzgesetzes angerufen werden.
+- **(1)** <sup>1</sup>Die Schiedsstelle nach § 36 des [Pflegeberufegesetzes](https://www.bgbl.de/xaver/bgbl/start.xav?start=%2F%2F*%5B%40attr_id%3D%27bgbl117s2581.pdf%27%5D#__bgbl__%2F%2F*%5B%40attr_id%3D%27bgbl117s2581.pdf%27%5D__1556801536299) wird beim Staatsministerium für Soziales, Gesundheit und Gesellschaftlichen Zusammenhalt errichtet. <sup>2</sup>Sie kann auch in Schiedsverfahren betreffend die Verhandlungen zur Finanzierung der Pflegefachassistenzausbildung nach § 24 des Pflegefachassistenzgesetzes angerufen werden.
 - **(2)** <sup>1</sup>Die Geschäftsstelle der Schiedsstelle wird beim Staatsministerium für Soziales und Verbraucherschutz eingerichtet. <sup>2</sup>Der Vorsitzende der Schiedsstelle leitet die Geschäftsstelle.
 - **(3)** Die Rechtsaufsicht über die Schiedsstelle führt das Staatsministerium für Soziales und Verbraucherschutz.<sup>2</sup>
 
 ### § 2 Bestellung
 
-- **(1)** <sup>1</sup>Die nach § 36 Absatz 2 und 3 des [Pflegeberufegesetzes](https://www.revosax.sachsen.de/federal_laws/1055/redirect) beteiligten Organisationen können mehrere Vorschläge für die Bestellung des Vorsitzenden und des Stellvertreters unterbreiten. <sup>2</sup>Der Vorsitzende und sein Stellvertreter müssen die Befähigung zum Richteramt besitzen und die Gewähr für eine unabhängige und unparteiische Amtsausübung bieten. <sup>3</sup>Der Vorsitzende und sein Stellvertreter dürfen weder haupt- noch nebenberuflich bei einer beteiligten Organisation tätig sein. <sup>4</sup>Kommt eine Einigung über die Bestellung nicht zustande, führt die Geschäftsstelle das Losverfahren nach § 36 Absatz 2 Satz 4 zweiter Halbsatz des [Pflegeberufegesetzes](https://www.revosax.sachsen.de/federal_laws/1055/redirect) durch.
+- **(1)** <sup>1</sup>Die nach § 36 Absatz 2 und 3 des [Pflegeberufegesetzes](https://www.bgbl.de/xaver/bgbl/start.xav?start=%2F%2F*%5B%40attr_id%3D%27bgbl117s2581.pdf%27%5D#__bgbl__%2F%2F*%5B%40attr_id%3D%27bgbl117s2581.pdf%27%5D__1556801536299) beteiligten Organisationen können mehrere Vorschläge für die Bestellung des Vorsitzenden und des Stellvertreters unterbreiten. <sup>2</sup>Der Vorsitzende und sein Stellvertreter müssen die Befähigung zum Richteramt besitzen und die Gewähr für eine unabhängige und unparteiische Amtsausübung bieten. <sup>3</sup>Der Vorsitzende und sein Stellvertreter dürfen weder haupt- noch nebenberuflich bei einer beteiligten Organisation tätig sein. <sup>4</sup>Kommt eine Einigung über die Bestellung nicht zustande, führt die Geschäftsstelle das Losverfahren nach § 36 Absatz 2 Satz 4 zweiter Halbsatz des [Pflegeberufegesetzes](https://www.bgbl.de/xaver/bgbl/start.xav?start=%2F%2F*%5B%40attr_id%3D%27bgbl117s2581.pdf%27%5D#__bgbl__%2F%2F*%5B%40attr_id%3D%27bgbl117s2581.pdf%27%5D__1556801536299) durch.
 - **(2)** Die beteiligten Organisationen bestellen für jedes weitere Mitglied einen Stellvertreter.
 - **(3)** <sup>1</sup>Der Vorsitzende und sein Stellvertreter sowie die weiteren Mitglieder der Schiedsstelle und deren Stellvertreter müssen ihre Bereitschaft zur Amtsübernahme vor Beginn der Amtsperiode schriftlich erklären und die Bestellung unter Vorlage der Bereitschaftserklärung gegenüber der Geschäftsstelle der Schiedsstelle anzeigen. <sup>2</sup>Die Geschäftsstelle unterrichtet danach die beteiligten Organisationen schriftlich oder elektronisch über die Mitglieder der Schiedsstelle und deren Stellvertreter. <sup>3</sup>Mit erfolgter Unterrichtung ist die Bestellung wirksam.
 
@@ -59,7 +59,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 6 Antrag
 
-- **(1)** Die Anträge nach § 30 Absatz 2, § 31 Absatz 3 und § 33 Absatz 6 Satz 3 des [Pflegeberufegesetzes](https://www.revosax.sachsen.de/federal_laws/1055/redirect), auch soweit sie die Finanzierung der Pflegefachassistenzausbildung nach § 24 des Pflegefachassistenzgesetzes betreffen, sind bei der Geschäftsstelle der Schiedsstelle schriftlich oder elektronisch zu stellen.
+- **(1)** Die Anträge nach § 30 Absatz 2, § 31 Absatz 3 und § 33 Absatz 6 Satz 3 des [Pflegeberufegesetzes](https://www.bgbl.de/xaver/bgbl/start.xav?start=%2F%2F*%5B%40attr_id%3D%27bgbl117s2581.pdf%27%5D#__bgbl__%2F%2F*%5B%40attr_id%3D%27bgbl117s2581.pdf%27%5D__1556801536299), auch soweit sie die Finanzierung der Pflegefachassistenzausbildung nach § 24 des Pflegefachassistenzgesetzes betreffen, sind bei der Geschäftsstelle der Schiedsstelle schriftlich oder elektronisch zu stellen.
 - **(2)** <sup>1</sup>Der Antrag muss die Vertragsparteien bezeichnen, die Gegenstände aufführen, über die eine Einigung nicht zustande gekommen ist und das Ergebnis der vorangegangenen Verhandlungen darlegen. <sup>2</sup>Der Antrag soll ein bestimmtes Begehren und eine Begründung enthalten. <sup>3</sup>Die erforderlichen Unterlagen sind beizufügen.
 - **(3)** Der Antrag kann ohne Einwilligung der anderen Vertragsparteien bis zum Beginn der mündlichen Verhandlung zurückgenommen werden.
 - **(4)** Auf Verlangen des Vorsitzenden haben die Vertragsparteien Unterlagen nachzureichen sowie für die Entscheidung notwendige Auskünfte zu erteilen.<sup>3</sup>
@@ -92,7 +92,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 10 Beratung und Entscheidung
 
 - **(1)** Die Schiedsstelle ist beschlussfähig, wenn die Ladung an alle Mitglieder ordnungsgemäß erfolgt ist.
-- **(2)** <sup>1</sup>Die Beratungen und Abstimmungen erfolgen nicht öffentlich in Abwesenheit der Vertragsparteien. <sup>2</sup>Stimmenthaltungen sind ausgeschlossen. <sup>3</sup>Der Tenor der Entscheidung ist schriftlich abzufassen und vom Vorsitzenden zu unterzeichnen. <sup>4</sup>Er wird den Vertragsparteien und der zuständigen Stelle gemäß § 26 Absatz 6 Satz 1 des [Pflegeberufegesetzes](https://www.revosax.sachsen.de/federal_laws/1055/redirect) durch die Geschäftsstelle unverzüglich übermittelt.
+- **(2)** <sup>1</sup>Die Beratungen und Abstimmungen erfolgen nicht öffentlich in Abwesenheit der Vertragsparteien. <sup>2</sup>Stimmenthaltungen sind ausgeschlossen. <sup>3</sup>Der Tenor der Entscheidung ist schriftlich abzufassen und vom Vorsitzenden zu unterzeichnen. <sup>4</sup>Er wird den Vertragsparteien und der zuständigen Stelle gemäß § 26 Absatz 6 Satz 1 des [Pflegeberufegesetzes](https://www.bgbl.de/xaver/bgbl/start.xav?start=%2F%2F*%5B%40attr_id%3D%27bgbl117s2581.pdf%27%5D#__bgbl__%2F%2F*%5B%40attr_id%3D%27bgbl117s2581.pdf%27%5D__1556801536299) durch die Geschäftsstelle unverzüglich übermittelt.
 - **(3)** <sup>1</sup>Die Entscheidung ist schriftlich zu erlassen und zu begründen sowie vom Vorsitzenden zu unterzeichnen. <sup>2</sup>Die Entscheidung ist den Vertragsparteien durch die Geschäftsstelle zuzustellen.
 - **(4)** <sup>1</sup>Die Schiedsstelle ist in Verfahren vor den Gerichten der Verwaltungsgerichtsbarkeit beteiligungsfähig. <sup>2</sup>Klagen sind gegen die Schiedsstelle zu richten. <sup>3</sup>Der Vorsitzende vertritt die Schiedsstelle in gerichtlichen Verfahren.<sup>4</sup>
 
@@ -101,7 +101,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(1)** <sup>1</sup>Der Vorsitzende erhält eine pauschale Aufwandsentschädigung für jedes Schiedsverfahren inklusive der Reisekosten, deren Höhe die beteiligten Organisationen zu Beginn der Amtsperiode einvernehmlich festsetzen. <sup>2</sup>Kommt eine Einigung nicht zustande, bestimmt das Staatsministerium für Soziales und Verbraucherschutz die pauschale Aufwandsentschädigung des Vorsitzenden für die Amtsperiode. <sup>3</sup>Diese kann angemessen und einvernehmlich angehoben werden.
 - **(2)** Die weiteren Mitglieder der Schiedsstelle erhalten Reisekostenvergütung sowie Auslagenersatz von der jeweils entsendenden Organisation nach deren Regelungen.
 - **(3)** Die Absätze 1 und 2 gelten entsprechend für Stellvertreter.
-- **(4)** Sachverständige erhalten eine Vergütung nach dem [Justizvergütungs- und -entschädigungsgesetz](https://www.revosax.sachsen.de/federal_laws/257/redirect) vom 5. Mai 2004 (BGBl. I S. 718, 776), das zuletzt durch Artikel 5 Absatz 2 des Gesetzes vom 11. Oktober 2016 (BGBl. I S. 2222) geändert worden ist, in der jeweils geltenden Fassung.
+- **(4)** Sachverständige erhalten eine Vergütung nach dem [Justizvergütungs- und -entschädigungsgesetz](../../laws/germany/jveg.md) vom 5. Mai 2004 (BGBl. I S. 718, 776), das zuletzt durch Artikel 5 Absatz 2 des Gesetzes vom 11. Oktober 2016 (BGBl. I S. 2222) geändert worden ist, in der jeweils geltenden Fassung.
 - **(5)** Ansprüche nach Absatz 1, auch in Verbindung mit Absatz 3, und Absatz 4 sind bei der Geschäftsstelle binnen acht Wochen nach Entstehung geltend zu machen.
 
 ### § 12 Verfahrensgebühr
@@ -110,13 +110,13 @@ generated_by: "pipeline/germany/saxony.py"
   - **1.** anteilige Sach- und Personalkosten der Geschäftsstelle,
   - **2.** Aufwandsentschädigung des Vorsitzenden,
   - **3.** sonstige Auslagen.
-- **(2)** <sup>1</sup>Die Gebühr tragen die Verfahrensbeteiligten in Verfahren nach § 30 Absatz 2 und § 33 Absatz 6 Satz 3 des [Pflegeberufegesetzes](https://www.revosax.sachsen.de/federal_laws/1055/redirect), auch in Verbindung mit § 24 des Pflegefachassistenzgesetzes, zu gleichen Teilen. <sup>2</sup>In Verfahren nach § 31 Absatz 3 des [Pflegeberufegesetzes](https://www.revosax.sachsen.de/federal_laws/1055/redirect), auch in Verbindung mit § 24 des Pflegefachassistenzgesetzes, trägt der unterliegende Verfahrensbeteiligte die Gebühr. <sup>3</sup>Soweit im Fall von Satz 2 die Verfahrensbeteiligten teils obsiegen und teils unterliegen oder ein Vergleich geschlossen wird, ist die Gebühr verhältnismäßig zu teilen. <sup>4</sup>Sind am Schiedsverfahren auf einer Verfahrensseite mehrere Organisationen beteiligt, haften sie als Gesamtschuldner.
+- **(2)** <sup>1</sup>Die Gebühr tragen die Verfahrensbeteiligten in Verfahren nach § 30 Absatz 2 und § 33 Absatz 6 Satz 3 des [Pflegeberufegesetzes](https://www.bgbl.de/xaver/bgbl/start.xav?start=%2F%2F*%5B%40attr_id%3D%27bgbl117s2581.pdf%27%5D#__bgbl__%2F%2F*%5B%40attr_id%3D%27bgbl117s2581.pdf%27%5D__1556801536299), auch in Verbindung mit § 24 des Pflegefachassistenzgesetzes, zu gleichen Teilen. <sup>2</sup>In Verfahren nach § 31 Absatz 3 des [Pflegeberufegesetzes](https://www.bgbl.de/xaver/bgbl/start.xav?start=%2F%2F*%5B%40attr_id%3D%27bgbl117s2581.pdf%27%5D#__bgbl__%2F%2F*%5B%40attr_id%3D%27bgbl117s2581.pdf%27%5D__1556801536299), auch in Verbindung mit § 24 des Pflegefachassistenzgesetzes, trägt der unterliegende Verfahrensbeteiligte die Gebühr. <sup>3</sup>Soweit im Fall von Satz 2 die Verfahrensbeteiligten teils obsiegen und teils unterliegen oder ein Vergleich geschlossen wird, ist die Gebühr verhältnismäßig zu teilen. <sup>4</sup>Sind am Schiedsverfahren auf einer Verfahrensseite mehrere Organisationen beteiligt, haften sie als Gesamtschuldner.
 - **(3)** <sup>1</sup>Die Schiedsstelle setzt die Gebühr mit der Sachentscheidung fest. <sup>2</sup>In den Fällen, in denen keine Sachentscheidung ergeht, entscheidet der Vorsitzende über die Höhe der Gebühr und die Kostentragungspflicht nach Absatz 2 durch Beschluss. <sup>3</sup>Der Beschluss ist den beteiligten Vertragsparteien zuzustellen.
 - **(4)** Die Gebühr wird einen Monat nach Bekanntgabe der Entscheidung nach § 10 Absatz 3 oder des Beschlusses nach Absatz 3 Satz 2 fällig.<sup>5</sup>
 
 ### § 13 Kosten der Schiedsstelle
 
-- <sup>1</sup>Die Geschäftsstelle erhebt die Kosten der Schiedsstelle gemäß § 36 Absatz 5 Satz 2 des [Pflegeberufegesetzes](https://www.revosax.sachsen.de/federal_laws/1055/redirect). <sup>2</sup>Dazu legt sie den Kostenträgern bis zum 31. März des auf das Verhandlungsjahr folgenden Jahres eine Jahresrechnung über die Kosten der Schiedsstelle vor, die nicht durch Gebühren nach § 12 Absatz 1 gedeckt wurden und ermittelt den auf jeden Kostenträger entfallenden Betrag. <sup>3</sup>Der Betrag ist binnen eines Monats ab Rechnungslegung fällig.<sup>6</sup>
+- <sup>1</sup>Die Geschäftsstelle erhebt die Kosten der Schiedsstelle gemäß § 36 Absatz 5 Satz 2 des [Pflegeberufegesetzes](https://www.bgbl.de/xaver/bgbl/start.xav?start=%2F%2F*%5B%40attr_id%3D%27bgbl117s2581.pdf%27%5D#__bgbl__%2F%2F*%5B%40attr_id%3D%27bgbl117s2581.pdf%27%5D__1556801536299). <sup>2</sup>Dazu legt sie den Kostenträgern bis zum 31. März des auf das Verhandlungsjahr folgenden Jahres eine Jahresrechnung über die Kosten der Schiedsstelle vor, die nicht durch Gebühren nach § 12 Absatz 1 gedeckt wurden und ermittelt den auf jeden Kostenträger entfallenden Betrag. <sup>3</sup>Der Betrag ist binnen eines Monats ab Rechnungslegung fällig.<sup>6</sup>
 
 ### § 14 Geschäftsordnung
 
@@ -124,7 +124,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 15 Subdelegation
 
-- Die Ermächtigung zum Erlass einer Rechtsverordnung nach § 36 Absatz 5 Satz 1 des [Pflegeberufegesetzes](https://www.revosax.sachsen.de/federal_laws/1055/redirect) wird auf das Staatsministerium für Soziales und Verbraucherschutz übertragen.
+- Die Ermächtigung zum Erlass einer Rechtsverordnung nach § 36 Absatz 5 Satz 1 des [Pflegeberufegesetzes](https://www.bgbl.de/xaver/bgbl/start.xav?start=%2F%2F*%5B%40attr_id%3D%27bgbl117s2581.pdf%27%5D#__bgbl__%2F%2F*%5B%40attr_id%3D%27bgbl117s2581.pdf%27%5D__1556801536299) wird auf das Staatsministerium für Soziales und Verbraucherschutz übertragen.
 
 ### § 15a Außerkrafttreten
 
@@ -139,7 +139,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **1** Überschrift ersetzt durch [Artikel 9 des Gesetzes vom 4. November 2026](https://www.revosax.sachsen.de/vorschrift/21694#a9) (SächsGVBl. S. 363)
   - **2** § 1 geändert durch [Artikel 9 des Gesetzes vom 4. November 2026](https://www.revosax.sachsen.de/vorschrift/21694#a9) (SächsGVBl. S. 363)
   - **3** § 6 geändert durch [Artikel 9 des Gesetzes vom 4. November 2026](https://www.revosax.sachsen.de/vorschrift/21694#a9) (SächsGVBl. S. 363)
-  - **4** § 10 geändert durch [Verordnung vom 4. Juli 2019](https://www.revosax.sachsen.de/vorschrift/18303) (SächsGVBl. S. 572)
+  - **4** § 10 geändert durch [Verordnung vom 4. Juli 2019](./sn-18303-aend-saechspflbschiedvo.md) (SächsGVBl. S. 572)
   - **5** § 12 geändert durch [Artikel 9 des Gesetzes vom 4. November 2026](https://www.revosax.sachsen.de/vorschrift/21694#a9) (SächsGVBl. S. 363)
-  - **6** § 13 eingefügt, nachfolgende Paragrafen neu nummeriert durch [Verordnung vom 4. Juli 2019](https://www.revosax.sachsen.de/vorschrift/18303) (SächsGVBl. S. 572)
+  - **6** § 13 eingefügt, nachfolgende Paragrafen neu nummeriert durch [Verordnung vom 4. Juli 2019](./sn-18303-aend-saechspflbschiedvo.md) (SächsGVBl. S. 572)
   - **7** § 15a eingefügt durch [Artikel 9 des Gesetzes vom 4. November 2026](https://www.revosax.sachsen.de/vorschrift/21694#a9) (SächsGVBl. S. 363)

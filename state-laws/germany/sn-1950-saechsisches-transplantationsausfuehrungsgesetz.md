@@ -24,14 +24,14 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1  Zuständige Stellen zur Ausführung des Transplantationsgesetzes
 
-- Nach Landesrecht zuständige Stellen im Sinne des § 2 Absatz 1 Satz 1 und 2 des [Transplantationsgesetzes](https://www.revosax.sachsen.de/federal_laws/473/redirect) in der Fassung der Bekanntmachung vom 4. September 2007 (BGBl. I S. 2206), das zuletzt durch Artikel 2 des Gesetzes vom 18. Juli 2017 (BGBl. I S. 2757) geändert worden ist, in der jeweils geltenden Fassung, sind:
+- Nach Landesrecht zuständige Stellen im Sinne des § 2 Absatz 1 Satz 1 und 2 des [Transplantationsgesetzes](../../laws/germany/tpg.md) in der Fassung der Bekanntmachung vom 4. September 2007 (BGBl. I S. 2206), das zuletzt durch Artikel 2 des Gesetzes vom 18. Juli 2017 (BGBl. I S. 2757) geändert worden ist, in der jeweils geltenden Fassung, sind:
   - **1.** die Behörden des öffentlichen Gesundheitsdienstes im Sinne von § 2 Absatz 1 Nummer 1 bis 3 des [Gesetzes über den öffentlichen Gesundheitsdienst im Freistaat Sachsen](./sn-3348-saechsisches-gesundheitsdienstgesetz.md) vom 11. Dezember 1991 (SächsGVBl. S. 413), das zuletzt durch Artikel 3 des Gesetzes vom 2. April 2014 (SächsGVBl. S. 266) geändert worden ist, in der jeweils geltenden Fassung,
   - **2.** die Sächsische Landesärztekammer für ihre Mitglieder sowie
   - **3.** die Transplantationsbeauftragten nach § 2.<sup>2</sup>
 
 ### § 2  Transplantationsbeauftragte
 
-- **(1)** <sup>1</sup>Die Entnahmekrankenhäuser im Sinne von § 9a des [Transplantationsgesetzes](https://www.revosax.sachsen.de/federal_laws/473/redirect) bestellen zum Transplantationsbeauftragten mindestens eine Ärztin oder einen Arzt mit mehrjähriger Berufserfahrung. <sup>2</sup>Zusätzlich können Angehörige des pflegerischen Dienstes mit langjähriger Berufserfahrung in der Intensivmedizin zu Transplantationsbeauftragten bestellt werden; Krankenhäuser der Maximalversorgung sind hierzu verpflichtet. <sup>3</sup>Eine Vertretung der bestellten Transplantationsbeauftragten ist zu gewährleisten.
+- **(1)** <sup>1</sup>Die Entnahmekrankenhäuser im Sinne von § 9a des [Transplantationsgesetzes](../../laws/germany/tpg.md) bestellen zum Transplantationsbeauftragten mindestens eine Ärztin oder einen Arzt mit mehrjähriger Berufserfahrung. <sup>2</sup>Zusätzlich können Angehörige des pflegerischen Dienstes mit langjähriger Berufserfahrung in der Intensivmedizin zu Transplantationsbeauftragten bestellt werden; Krankenhäuser der Maximalversorgung sind hierzu verpflichtet. <sup>3</sup>Eine Vertretung der bestellten Transplantationsbeauftragten ist zu gewährleisten.
 - **(2)** <sup>1</sup>Die Krankenhausleitung benennt gegenüber der für den Freistaat Sachsen zuständigen regionalen Untergliederung der Deutschen Stiftung Organtransplantation (DSO Region Ost) die von ihr bestellten Transplantationsbeauftragten einschließlich ihrer Qualifikation. <sup>2</sup>Jede Änderung der Bestellung ist unverzüglich mitzuteilen. <sup>3</sup>Die DSO Region Ost ist berechtigt und verpflichtet, die Namen der bestellten Transplantationsbeauftragten auf Anfrage an die Sächsische Landesärztekammer und an das Staatsministerium für Soziales und Verbraucherschutz weiterzugeben, wenn diese Stellen zum Thema Organspende mit den Transplantationsbeauftragten in Kontakt treten wollen.
 - **(3)** Die Krankenhausleitung ist verpflichtet, die Transplantationsbeauftragten bei ihrer Aufgabenwahrnehmung insbesondere dadurch kontinuierlich zu unterstützen, dass sie
   - **1.** ihnen die erforderlichen Informationen zur Verfügung stellt,
@@ -50,16 +50,16 @@ generated_by: "pipeline/germany/saxony.py"
   - **2.** Die Transplantationsbeauftragten berichten der Krankenhausleitung über den Stand der Organspende im eigenen Krankenhaus und beraten sie darüber.
   - **3.** Die Transplantationsbeauftragten bilden sich regelmäßig für die Aufgaben von Transplantationsbeauftragten fort.
   - **4.** Die ärztlichen Transplantationsbeauftragten nehmen innerhalb von zwei Jahren nach ihrer Bestellung an einer von einer Landesärztekammer angebotenen curricularen Fortbildung für Transplantationsbeauftragte teil; diese Verpflichtung besteht nicht, soweit Transplantationsbeauftragte innerhalb von drei Jahren vor ihrer Bestellung an einer von einer Landesärztekammer angebotenen curricularen Fortbildung teilgenommen haben.
-- **(5)** <sup>1</sup>Der Umfang der Freistellung gemäß § 9b Absatz 1 Satz 4 des [Transplantationsgesetzes](https://www.revosax.sachsen.de/federal_laws/473/redirect) richtet sich nach der Anzahl der Intensivbetten mit regulärem Beatmungsplatz im Entnahmekrankenhaus. <sup>2</sup>Unabhängig von der Freistellung für die Aufgaben im Entnahmekrankenhaus sind die Transplantationsbeauftragten für ihre Fortbildung und für eine Mitwirkung im regionalen Fachbeirat im Sinne von Absatz 3 Nummer 4 soweit freizustellen, dass sie regelmäßig an den speziell für Transplantationsbeauftragte angebotenen Veranstaltungen und an den Sitzungen des regionalen Fachbeirates teilnehmen können.<sup>3</sup>
+- **(5)** <sup>1</sup>Der Umfang der Freistellung gemäß § 9b Absatz 1 Satz 4 des [Transplantationsgesetzes](../../laws/germany/tpg.md) richtet sich nach der Anzahl der Intensivbetten mit regulärem Beatmungsplatz im Entnahmekrankenhaus. <sup>2</sup>Unabhängig von der Freistellung für die Aufgaben im Entnahmekrankenhaus sind die Transplantationsbeauftragten für ihre Fortbildung und für eine Mitwirkung im regionalen Fachbeirat im Sinne von Absatz 3 Nummer 4 soweit freizustellen, dass sie regelmäßig an den speziell für Transplantationsbeauftragte angebotenen Veranstaltungen und an den Sitzungen des regionalen Fachbeirates teilnehmen können.<sup>3</sup>
 
 ### § 3  Auskunftserteilung durch die Entnahmekrankenhäuser
 
-- **(1)** Die Entnahmekrankenhäuser im Sinne von § 9a des [Transplantationsgesetzes](https://www.revosax.sachsen.de/federal_laws/473/redirect) sind verpflichtet, der DSO Region Ost mindestens einmal jährlich die nach § 2 Absatz 4 Nummer 1 Satz 1 erfassten Angaben zu statistischen Zwecken in anonymisierter Form zur Verfügung zu stellen.
+- **(1)** Die Entnahmekrankenhäuser im Sinne von § 9a des [Transplantationsgesetzes](../../laws/germany/tpg.md) sind verpflichtet, der DSO Region Ost mindestens einmal jährlich die nach § 2 Absatz 4 Nummer 1 Satz 1 erfassten Angaben zu statistischen Zwecken in anonymisierter Form zur Verfügung zu stellen.
 - **(2)** Auf Verlangen des Staatsministeriums für Soziales und Verbraucherschutz berichten die Entnahmekrankenhäuser über die Tätigkeit der Transplantationsbeauftragten.<sup>4</sup>
 
 ### § 4  Errichtung der Kommission zur Prüfung von Freiwilligkeit und Unentgeltlichkeit der Lebendspende
 
-- **(1)** Die Sächsische Landesärztekammer errichtet eine rechtlich unselbständige Kommission für gutachtliche Stellungnahmen gemäß § 8 Absatz 3 Satz 2 des [Transplantationsgesetzes](https://www.revosax.sachsen.de/federal_laws/473/redirect).
+- **(1)** Die Sächsische Landesärztekammer errichtet eine rechtlich unselbständige Kommission für gutachtliche Stellungnahmen gemäß § 8 Absatz 3 Satz 2 des [Transplantationsgesetzes](../../laws/germany/tpg.md).
 - **(2)** <sup>1</sup>Die Kommission setzt sich zusammen aus
   - **1.** einem ärztlichen Mitglied, das weder an der Entnahme noch an der Übertragung von Organen beteiligt ist,
   - **2.** einer Person mit der Befähigung zum Richteramt und
@@ -78,7 +78,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 6  Kosten und Finanzierung der Kommission
 
-- **(1)** <sup>1</sup>Die Mitglieder der Kommission erhalten für ihre Tätigkeit von der Sächsischen Landesärztekammer Sitzungsgeld und Reisekostenvergütung nach der Reisekostenordnung der Sächsischen Landesärztekammer vom 2. Juli 2008, die zuletzt durch Satzung vom 10. November 2014 (Ärzteblatt Sachsen S. 500) geändert worden ist, in der jeweils geltenden Fassung; die Reisekostenordnung kann bei der Sächsischen Landesärztekammer, Schützenhöhe 16, 01099 Dresden, eingesehen werden. <sup>2</sup>Angehörte Zeugen und Sachverständige sowie hinzugezogene Dolmetscher haben Anspruch auf Entschädigung in entsprechender Anwendung des [Justizvergütungs- und -entschädigungsgesetzes](https://www.revosax.sachsen.de/federal_laws/257/redirect) vom 5. Mai 2004 (BGBl. I S. 718, 776), das zuletzt durch Artikel 5 Absatz 2 des Gesetzes vom 11. Oktober 2016 (BGBl. I S. 2222) geändert worden ist, in der jeweils geltenden Fassung.
+- **(1)** <sup>1</sup>Die Mitglieder der Kommission erhalten für ihre Tätigkeit von der Sächsischen Landesärztekammer Sitzungsgeld und Reisekostenvergütung nach der Reisekostenordnung der Sächsischen Landesärztekammer vom 2. Juli 2008, die zuletzt durch Satzung vom 10. November 2014 (Ärzteblatt Sachsen S. 500) geändert worden ist, in der jeweils geltenden Fassung; die Reisekostenordnung kann bei der Sächsischen Landesärztekammer, Schützenhöhe 16, 01099 Dresden, eingesehen werden. <sup>2</sup>Angehörte Zeugen und Sachverständige sowie hinzugezogene Dolmetscher haben Anspruch auf Entschädigung in entsprechender Anwendung des [Justizvergütungs- und -entschädigungsgesetzes](../../laws/germany/jveg.md) vom 5. Mai 2004 (BGBl. I S. 718, 776), das zuletzt durch Artikel 5 Absatz 2 des Gesetzes vom 11. Oktober 2016 (BGBl. I S. 2222) geändert worden ist, in der jeweils geltenden Fassung.
 - **(2)** <sup>1</sup>Für die Tätigkeiten der Kommission erhebt die Sächsische Landesärztekammer nach ihrer Gebührenordnung vom 15. März 1994 (Ärzteblatt Sachsen S. 270), zuletzt geändert durch Satzung vom 28. Juni 2017 (Ärzteblatt Sachsen S. 288), in der jeweils geltenden Fassung, Kosten (Gebühren und Auslagen) von der antragstellenden Einrichtung. <sup>2</sup>Dies gilt unabhängig davon, ob die beabsichtigte Organübertragung durchgeführt wird.<sup>6</sup>
 
 ### § 7  In-Kraft-Treten und Außer-Kraft-Treten
@@ -90,8 +90,8 @@ generated_by: "pipeline/germany/saxony.py"
 - Der Ministerpräsident <br/> Prof. Dr. Georg Milbradt
 - Die Staatsministerin für Soziales <br/> Helma Orosz
   - **1** Überschrift geändert durch [Artikel 2 des Gesetzes vom 14. Dezember 2011](https://www.revosax.sachsen.de/Text.link?stid=14891&jabs=a2) (SächsGVBl. S. 655,656)
-  - **2** § 1 neu gefasst durch [Artikel 2 des Gesetzes vom 14. Dezember 2011](https://www.revosax.sachsen.de/Text.link?stid=14891&jabs=a2) (SächsGVBl. S. 655,656) und geändert durch [Gesetz vom 17. Mai 2018](https://www.revosax.sachsen.de/vorschrift/17723) (SächsGVBl. S. 284)
-  - **3** § 2 neu gefasst durch [Gesetz vom 17. Mai 2018](https://www.revosax.sachsen.de/vorschrift/17723) (SächsGVBl. S. 284)
-  - **4** § 3 neu gefasst durch [Gesetz vom 17. Mai 2018](https://www.revosax.sachsen.de/vorschrift/17723) (SächsGVBl. S. 284)
-  - **5** § 4 geändert durch [Gesetz vom 17. Mai 2018](https://www.revosax.sachsen.de/vorschrift/17723) (SächsGVBl. S. 284)
-  - **6** § 6 geändert durch [Gesetz vom 17. Mai 2018](https://www.revosax.sachsen.de/vorschrift/17723) (SächsGVBl. S. 284)
+  - **2** § 1 neu gefasst durch [Artikel 2 des Gesetzes vom 14. Dezember 2011](https://www.revosax.sachsen.de/Text.link?stid=14891&jabs=a2) (SächsGVBl. S. 655,656) und geändert durch [Gesetz vom 17. Mai 2018](./sn-17723-aend-saechsagtpg.md) (SächsGVBl. S. 284)
+  - **3** § 2 neu gefasst durch [Gesetz vom 17. Mai 2018](./sn-17723-aend-saechsagtpg.md) (SächsGVBl. S. 284)
+  - **4** § 3 neu gefasst durch [Gesetz vom 17. Mai 2018](./sn-17723-aend-saechsagtpg.md) (SächsGVBl. S. 284)
+  - **5** § 4 geändert durch [Gesetz vom 17. Mai 2018](./sn-17723-aend-saechsagtpg.md) (SächsGVBl. S. 284)
+  - **6** § 6 geändert durch [Gesetz vom 17. Mai 2018](./sn-17723-aend-saechsagtpg.md) (SächsGVBl. S. 284)

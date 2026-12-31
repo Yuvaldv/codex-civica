@@ -123,7 +123,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 1 Ausbildungsabschnitte und Prüfungen
 
-- <sup>1</sup>Die Ausbildung gliedert sich in ein Universitätsstudium und einen anschließenden zweijährigen Vorbereitungsdienst. <sup>2</sup>Die Erste Juristische Prüfung wird im Anschluss an das Universitätsstudium abgelegt. <sup>3</sup>Sie besteht aus einer staatlichen Pflichtfachprüfung und einer universitären Schwerpunktbereichsprüfung. <sup>4</sup>Die Zweite Juristische Staatsprüfung schließt den Vorbereitungsdienst ab. <sup>5</sup>Mit dem Bestehen der Zweiten Juristischen Staatsprüfung wird die Befähigung zum Richteramt gemäß § 5 Absatz 1 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect) und für die zweite Einstiegsebene der Laufbahngruppe 2 der Fachrichtung Allgemeine Verwaltung mit dem fachlichen Schwerpunkt allgemeiner Verwaltungsdienst erworben.
+- <sup>1</sup>Die Ausbildung gliedert sich in ein Universitätsstudium und einen anschließenden zweijährigen Vorbereitungsdienst. <sup>2</sup>Die Erste Juristische Prüfung wird im Anschluss an das Universitätsstudium abgelegt. <sup>3</sup>Sie besteht aus einer staatlichen Pflichtfachprüfung und einer universitären Schwerpunktbereichsprüfung. <sup>4</sup>Die Zweite Juristische Staatsprüfung schließt den Vorbereitungsdienst ab. <sup>5</sup>Mit dem Bestehen der Zweiten Juristischen Staatsprüfung wird die Befähigung zum Richteramt gemäß § 5 Absatz 1 des [Deutschen Richtergesetzes](../../laws/germany/drig.md) und für die zweite Einstiegsebene der Laufbahngruppe 2 der Fachrichtung Allgemeine Verwaltung mit dem fachlichen Schwerpunkt allgemeiner Verwaltungsdienst erworben.
 
 #### § 2 Aufgaben und Zuständigkeiten
 
@@ -177,7 +177,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 8 Bewertung
 
-- Für die Bewertung der Prüfungsleistungen gelten § 5d Absatz 4 Satz 1 und 2 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect) sowie die [Verordnung über eine Noten- und Punkteskala für die erste und zweite juristische Prüfung](https://www.revosax.sachsen.de/federal_laws/464/redirect) vom 3. Dezember 1981 (BGBl. I S. 1243), die durch Artikel 209 des Gesetzes vom 19. April 2006 (BGBl. I S. 866) geändert worden ist, in der jeweils geltenden Fassung.
+- Für die Bewertung der Prüfungsleistungen gelten § 5d Absatz 4 Satz 1 und 2 des [Deutschen Richtergesetzes](../../laws/germany/drig.md) sowie die [Verordnung über eine Noten- und Punkteskala für die erste und zweite juristische Prüfung](../../regulations/germany/jurprnotskv.md) vom 3. Dezember 1981 (BGBl. I S. 1243), die durch Artikel 209 des Gesetzes vom 19. April 2006 (BGBl. I S. 866) geändert worden ist, in der jeweils geltenden Fassung.
 
 #### § 9 Nichterbringung von Prüfungsleistungen
 
@@ -203,7 +203,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 13 Nachteilsausgleich
 
-- **(1)** <sup>1</sup>Schwerbehinderten Prüfungsteilnehmerinnen und Prüfungsteilnehmern und diesen gleichgestellten behinderten Prüfungsteilnehmerinnen und Prüfungsteilnehmern (§ 2 Absatz 2 und 3 des [Neunten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect) vom 23. Dezember 2016 \[BGBl. I S. 3234\], das zuletzt durch Artikel 43 des Gesetzes vom 20. August 2021 \[BGBl. I S. 3932\] geändert worden ist, in der jeweils geltenden Fassung) kann auf Antrag entsprechend der Schwere der nachgewiesenen Prüfungsbehinderung in der schriftlichen Prüfung eine Arbeitszeitverlängerung bis zu einem Viertel der regulären Arbeitszeit gewährt werden. <sup>2</sup>In Fällen besonders weitgehender Prüfungsbehinderung kann die Arbeitszeit auf Antrag bis zur Hälfte der regulären Arbeitszeit verlängert werden. <sup>3</sup>Neben oder an Stelle einer Arbeitszeitverlängerung können auch andere angemessene Nachteilsausgleiche gewährt werden. <sup>4</sup>In der mündlichen Prüfung können auf Antrag angemessene Nachteilsausgleiche gewährt werden. <sup>5</sup>Ein Nachteilsausgleich ist nur angemessen, wenn er den Wettbewerb nicht beeinträchtigt.
+- **(1)** <sup>1</sup>Schwerbehinderten Prüfungsteilnehmerinnen und Prüfungsteilnehmern und diesen gleichgestellten behinderten Prüfungsteilnehmerinnen und Prüfungsteilnehmern (§ 2 Absatz 2 und 3 des [Neunten Buches Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md) vom 23. Dezember 2016 \[BGBl. I S. 3234\], das zuletzt durch Artikel 43 des Gesetzes vom 20. August 2021 \[BGBl. I S. 3932\] geändert worden ist, in der jeweils geltenden Fassung) kann auf Antrag entsprechend der Schwere der nachgewiesenen Prüfungsbehinderung in der schriftlichen Prüfung eine Arbeitszeitverlängerung bis zu einem Viertel der regulären Arbeitszeit gewährt werden. <sup>2</sup>In Fällen besonders weitgehender Prüfungsbehinderung kann die Arbeitszeit auf Antrag bis zur Hälfte der regulären Arbeitszeit verlängert werden. <sup>3</sup>Neben oder an Stelle einer Arbeitszeitverlängerung können auch andere angemessene Nachteilsausgleiche gewährt werden. <sup>4</sup>In der mündlichen Prüfung können auf Antrag angemessene Nachteilsausgleiche gewährt werden. <sup>5</sup>Ein Nachteilsausgleich ist nur angemessen, wenn er den Wettbewerb nicht beeinträchtigt.
 - **(2)** <sup>1</sup>Absatz 1 gilt auch für Prüfungsteilnehmerinnen und Prüfungsteilnehmer, die nicht schwerbehinderte oder diesen gleichgestellte behinderte Prüfungsteilnehmerinnen oder Prüfungsteilnehmer sind, aber wegen einer festgestellten, nicht nur vorübergehenden körperlichen Behinderung bei der Fertigung der Prüfungsarbeiten erheblich beeinträchtigt sind. <sup>2</sup>Bei vorübergehender körperlicher Behinderung können Maßnahmen nach Absatz 1 in Ausnahmefällen getroffen werden.
 - **(3)** <sup>1</sup>Anträge auf Nachteilsausgleich sind spätestens vier Wochen vor Beginn der schriftlichen oder der mündlichen Prüfung einzureichen. <sup>2</sup>Liegen die Voraussetzungen für die Gewährung eines Nachteilsausgleichs erst zu einem späteren Zeitpunkt vor, ist der Antrag unverzüglich zu stellen. <sup>3</sup>In diesem Fall hat die Prüfungsteilnehmerin oder der Prüfungsteilnehmer die Unverzüglichkeit der Antragstellung darzulegen und nachzuweisen. <sup>4</sup>Der Nachweis der Prüfungsbehinderung ist durch ein amtsärztliches Zeugnis zu führen. <sup>5</sup>Aus dem amtsärztlichen Zeugnis müssen die für die Beurteilung der Prüfungsbehinderung notwendigen medizinischen Befundtatsachen hervorgehen. <sup>6</sup>Die Begutachtung durch eine weitere Ärztin oder einen weiteren Arzt kann angeordnet werden.
 
@@ -217,9 +217,9 @@ generated_by: "pipeline/germany/saxony.py"
 - **(2)** <sup>1</sup>Die universitäre Schwerpunktbereichsprüfung erstreckt sich auf einen von der Bewerberin oder dem Bewerber zu bestimmenden Schwerpunktbereich. <sup>2</sup>Inhalt und Ausgestaltung der Schwerpunktbereiche regelt die Universität in eigener Verantwortung.
 - **(3)** Pflichtfächer im Sinne des Absatzes 1 sind
   - **1.** aus dem Bürgerlichen Recht
-    - **a)** Allgemeiner Teil (Buch 1 des [Bürgerlichen Gesetzbuches](https://www.revosax.sachsen.de/federal_laws/94/redirect)) ohne die Vorschriften über Stiftungen,
-    - **b)** Schuldrecht Allgemeiner Teil (Buch 2 Abschnitt 1 bis 7 des [Bürgerlichen Gesetzbuches](https://www.revosax.sachsen.de/federal_laws/94/redirect)) ohne die Vorschriften über die Draufgabe,
-    - **c)** aus dem Schuldrecht Besonderer Teil (Buch 2 Abschnitt 8 des [Bürgerlichen Gesetzbuches](https://www.revosax.sachsen.de/federal_laws/94/redirect))
+    - **a)** Allgemeiner Teil (Buch 1 des [Bürgerlichen Gesetzbuches](../../laws/germany/bgb.md)) ohne die Vorschriften über Stiftungen,
+    - **b)** Schuldrecht Allgemeiner Teil (Buch 2 Abschnitt 1 bis 7 des [Bürgerlichen Gesetzbuches](../../laws/germany/bgb.md)) ohne die Vorschriften über die Draufgabe,
+    - **c)** aus dem Schuldrecht Besonderer Teil (Buch 2 Abschnitt 8 des [Bürgerlichen Gesetzbuches](../../laws/germany/bgb.md))
       - **aa)** Titel 1 (Kauf, Tausch),
       - **bb)** Titel 3 Untertitel 1 (Darlehensvertrag), Untertitel 5 (Unabdingbarkeit, Anwendung auf Existenzgründer) und Untertitel 6 (Unentgeltliche Darlehensverträge und unentgeltliche Finanzierungshilfen zwischen einem Unternehmer und einem Verbraucher); die Untertitel 5 und 6 nur, soweit sie sich auf Verbraucherdarlehensverträge beziehen,
       - **cc)** Titel 4 (Schenkung),
@@ -240,13 +240,13 @@ generated_by: "pipeline/germany/saxony.py"
       - **rr)** Titel 24 (Schuldverschreibung auf den Inhaber),
       - **ss)** Titel 26 (Ungerechtfertigte Bereicherung),
       - **tt)** Titel 27 (Unerlaubte Handlungen),
-    - **d)** Sachenrecht (Buch 3 des [Bürgerlichen Gesetzbuches](https://www.revosax.sachsen.de/federal_laws/94/redirect)) ohne Abschnitt 5 (Vorkaufsrecht), Abschnitt 6 (Reallasten), Abschnitt 7 Titel 2 Untertitel 2 (Rentenschuld) und Abschnitt 8 Titel 2 (Pfandrecht an Rechten),
-    - **e)** aus dem Familienrecht (Buch 4 des [Bürgerlichen Gesetzbuches](https://www.revosax.sachsen.de/federal_laws/94/redirect)) in Grundzügen
+    - **d)** Sachenrecht (Buch 3 des [Bürgerlichen Gesetzbuches](../../laws/germany/bgb.md)) ohne Abschnitt 5 (Vorkaufsrecht), Abschnitt 6 (Reallasten), Abschnitt 7 Titel 2 Untertitel 2 (Rentenschuld) und Abschnitt 8 Titel 2 (Pfandrecht an Rechten),
+    - **e)** aus dem Familienrecht (Buch 4 des [Bürgerlichen Gesetzbuches](../../laws/germany/bgb.md)) in Grundzügen
       - **aa)** Abschnitt 1 Titel 5 (Wirkungen der Ehe im Allgemeinen) ohne die Vorschriften über das Getrenntleben,
       - **bb)** aus dem Abschnitt 1 Titel 6: gesetzliches Güterrecht, allgemeine Vorschriften über die Gütertrennung und Gütergemeinschaft,
       - **cc)** Abschnitt 2 Titel 1 (Verwandtschaft, Allgemeine Vorschriften),
       - **dd)** aus dem Abschnitt 2 Titel 5: Vertretung des Kindes, beschränkte Haftung der Eltern,
-    - **f)** aus dem Erbrecht (Buch 5 des [Bürgerlichen Gesetzbuches](https://www.revosax.sachsen.de/federal_laws/94/redirect)) in Grundzügen
+    - **f)** aus dem Erbrecht (Buch 5 des [Bürgerlichen Gesetzbuches](../../laws/germany/bgb.md)) in Grundzügen
       - **aa)** Abschnitt 1 (Erbfolge),
       - **bb)** aus dem Abschnitt 2 Titel 1: Annahme und Ausschlagung der Erbschaft,
       - **cc)** Abschnitt 2 Titel 2 Untertitel 1 (Nachlassverbindlichkeiten),
@@ -256,9 +256,9 @@ generated_by: "pipeline/germany/saxony.py"
       - **gg)** Abschnitt 4 (Erbvertrag),
       - **hh)** Abschnitt 5 (Pflichtteil),
       - **ii)** aus dem Abschnitt 8: Wirkung des Erbscheins,
-  - **2.** aus dem [Straßenverkehrsgesetz](https://www.revosax.sachsen.de/federal_laws/374/redirect): Abschnitt II (Haftpflicht),
-  - **3.** das [Produkthaftungsgesetz](https://www.revosax.sachsen.de/federal_laws/1126/redirect) in Grundzügen,
-  - **4.** aus dem Handelsrecht ([Handelsgesetzbuch](https://www.revosax.sachsen.de/federal_laws/463/redirect)) in Grundzügen
+  - **2.** aus dem [Straßenverkehrsgesetz](../../laws/germany/stvg.md): Abschnitt II (Haftpflicht),
+  - **3.** das [Produkthaftungsgesetz](https://www.gesetze-im-internet.de/prodhaftg/) in Grundzügen,
+  - **4.** aus dem Handelsrecht ([Handelsgesetzbuch](../../laws/germany/hgb.md)) in Grundzügen
     - **a)** Erstes Buch Erster Abschnitt (Kaufleute),
     - **b)** aus dem Ersten Buch Zweiter Abschnitt: Publizität des Handelsregisters,
     - **c)** Erstes Buch Dritter Abschnitt (Handelsfirma) ohne die §§ 29 bis 37a (Registerverfahren),
@@ -268,9 +268,9 @@ generated_by: "pipeline/germany/saxony.py"
   - **5.** aus dem Gesellschaftsrecht in Grundzügen
     - **a)** offene Handelsgesellschaft, Kommanditgesellschaft, Partnerschaftsgesellschaft,
     - **b)** aus dem Recht der Gesellschaft mit beschränkter Haftung: Errichtung der Gesellschaft, Vertretung und Geschäftsführung,
-  - **6.** aus dem Arbeitsrecht in Grundzügen (ohne kollektives Arbeitsrecht): Begründung und Beendigung des Arbeitsverhältnisses, Inhalt des Arbeitsverhältnisses, Leistungsstörungen und Haftung im Arbeitsverhältnis, arbeitsrechtliche Bezüge des [Allgemeinen Gleichbehandlungsgesetzes](https://www.revosax.sachsen.de/federal_laws/1122/redirect),
+  - **6.** aus dem Arbeitsrecht in Grundzügen (ohne kollektives Arbeitsrecht): Begründung und Beendigung des Arbeitsverhältnisses, Inhalt des Arbeitsverhältnisses, Leistungsstörungen und Haftung im Arbeitsverhältnis, arbeitsrechtliche Bezüge des [Allgemeinen Gleichbehandlungsgesetzes](../../laws/germany/agg.md),
   - **7.** aus dem Strafrecht
-    - **a)** aus dem Allgemeinen Teil des [Strafgesetzbuches](https://www.revosax.sachsen.de/federal_laws/372/redirect)
+    - **a)** aus dem Allgemeinen Teil des [Strafgesetzbuches](../../laws/germany/stgb.md)
       - **aa)** Erster und Zweiter Abschnitt,
       - **bb)** aus dem Dritten Abschnitt
         - **aaa)** Freiheitsstrafe, Geldstrafe, Nebenstrafe (§§ 38 bis 44),
@@ -278,7 +278,7 @@ generated_by: "pipeline/germany/saxony.py"
         - **ccc)** Entziehung der Fahrerlaubnis (§§ 69 bis 69b),
       - **cc)** Vierter Abschnitt,
       - **dd)** aus dem Fünften Abschnitt: Verfolgungsverjährung (§§ 78 bis 78c),
-    - **b)** aus dem Besonderen Teil des [Strafgesetzbuches](https://www.revosax.sachsen.de/federal_laws/372/redirect)
+    - **b)** aus dem Besonderen Teil des [Strafgesetzbuches](../../laws/germany/stgb.md)
       - **aa)** aus dem Sechsten Abschnitt: Widerstand gegen und tätlicher Angriff auf Vollstreckungsbeamte und Personen, die Vollstreckungsbeamten gleichstehen (§§ 113 bis 115),
       - **bb)** aus dem Siebenten Abschnitt: Hausfriedensbruch, unerlaubtes Entfernen vom Unfallort, Vortäuschen einer Straftat (§§ 123, 142, 145d),
       - **cc)** Neunter Abschnitt,
@@ -295,22 +295,22 @@ generated_by: "pipeline/germany/saxony.py"
       - **nn)** aus dem Achtundzwanzigsten Abschnitt: Brandstiftungsdelikte, gefährliche Eingriffe in den Straßenverkehr, Gefährdung des Straßenverkehrs, verbotene Kraftfahrzeugrennen, Trunkenheit im Verkehr, räuberischer Angriff auf Kraftfahrer, Vollrausch, unterlassene Hilfeleistung, Behinderung von hilfeleistenden Personen (§§ 306 bis 306e, 315b bis 315d, 316, 316a, 323a, 323c),
       - **oo)** aus dem Dreißigsten Abschnitt: Bestechungsdelikte, Körperverletzung im Amt, Falschbeurkundung im Amt (§§ 331 bis 334, 336, 340, 348),
   - **8.** aus dem Öffentlichen Recht
-    - **a)** Staats- und Verfassungsrecht ohne Finanzverfassung (Artikel 104a bis 115 des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) für die Bundesrepublik Deutschland), Verteidigungsfall (Artikel 115a bis 115l des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) für die Bundesrepublik Deutschland) sowie weitere Regelungen zum Notstand,
-    - **b)** Allgemeines Verwaltungsrecht, Verwaltungsverfahrensrecht einschließlich des Rechts der Verwaltungszustellung ohne besondere Verfahrensarten (Teil V des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect)), Recht der öffentlichen Ersatzleistungen in Grundzügen, Verwaltungsvollstreckungsrecht in Grundzügen,
+    - **a)** Staats- und Verfassungsrecht ohne Finanzverfassung (Artikel 104a bis 115 des [Grundgesetzes](../../laws/germany/gg.md) für die Bundesrepublik Deutschland), Verteidigungsfall (Artikel 115a bis 115l des [Grundgesetzes](../../laws/germany/gg.md) für die Bundesrepublik Deutschland) sowie weitere Regelungen zum Notstand,
+    - **b)** Allgemeines Verwaltungsrecht, Verwaltungsverfahrensrecht einschließlich des Rechts der Verwaltungszustellung ohne besondere Verfahrensarten (Teil V des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md)), Recht der öffentlichen Ersatzleistungen in Grundzügen, Verwaltungsvollstreckungsrecht in Grundzügen,
     - **c)** aus dem Besonderen Verwaltungsrecht
       - **aa)** Polizeirecht einschließlich der Grundzüge des Versammlungsrechts,
       - **bb)** aus dem Baurecht in Grundzügen
         - **aaa)** Bauordnungsrecht (Sächsische Bauordnung ohne § 16a und Teil 3 Abschnitt 3 bis 6),
-        - **bbb)** aus dem Bauplanungsrecht ([Baugesetzbuch](https://www.revosax.sachsen.de/federal_laws/77/redirect)): Bauleitplanung (§§ 1 bis 13b), Veränderungssperre und Zurückstellung von Baugesuchen (§§ 14 bis 18), Zulässigkeit von Vorhaben (§§ 29 bis 38) einschließlich [Baunutzungsverordnung](https://www.revosax.sachsen.de/federal_laws/78/redirect), Planerhaltung (§§ 214 bis 216),
+        - **bbb)** aus dem Bauplanungsrecht ([Baugesetzbuch](../../laws/germany/bbaug.md)): Bauleitplanung (§§ 1 bis 13b), Veränderungssperre und Zurückstellung von Baugesuchen (§§ 14 bis 18), Zulässigkeit von Vorhaben (§§ 29 bis 38) einschließlich [Baunutzungsverordnung](../../regulations/germany/baunvo.md), Planerhaltung (§§ 214 bis 216),
       - **cc)** Kommunalrecht ohne Kommunalwahlrecht, Kommunalabgabenrecht und Haushaltsrecht,
     - **d)** aus dem Europarecht in Grundzügen: Entwicklung, Organe, Kompetenzen und Handlungsformen der Europäischen Union, Rechtsquellen des Unionsrechts, Verhältnis des Unionsrechts zum nationalen Recht, Umsetzung des Unionsrechts in den Mitgliedstaaten, Grundfreiheiten, Grundrechte und rechtsstaatliche Verfahrensgarantien, Vorabentscheidungsverfahren, Vertragsverletzungsverfahren,
   - **9.** aus dem Verfahrensrecht in Grundzügen
     - **a)** aus dem Zivilprozessrecht und Zwangsvollstreckungsrecht
       - **aa)** gerichtsverfassungsrechtliche Grundlagen einschließlich Instanzenzug, Verfahrensgrundsätze, erstinstanzliches Verfahren, insbesondere Prozessvoraussetzungen, Arten und Wirkungen von Klagen sowie gerichtlichen Entscheidungen, einstweiliger Rechtsschutz,
-      - **bb)** aus dem Vollstreckungsverfahren: allgemeine Vollstreckungsvoraussetzungen, Arten der Zwangsvollstreckung, Vollstreckungsabwehrklage, Drittwiderspruchsklage (§§ 767, 771 der [Zivilprozessordnung](https://www.revosax.sachsen.de/federal_laws/492/redirect)),
+      - **bb)** aus dem Vollstreckungsverfahren: allgemeine Vollstreckungsvoraussetzungen, Arten der Zwangsvollstreckung, Vollstreckungsabwehrklage, Drittwiderspruchsklage (§§ 767, 771 der [Zivilprozessordnung](../../laws/germany/zpo.md)),
     - **b)** aus dem Strafprozessrecht
       - **aa)** gerichtsverfassungsrechtliche Grundlagen einschließlich Instanzenzug, Verfahrensgrundsätze, Gang des Ermittlungs- und Strafverfahrens, Rechtsstellung und Aufgaben der Verfahrensbeteiligten,
-      - **bb)** von den Zwangsmaßnahmen: Untersuchungshaft, vorläufige Festnahme, körperliche Untersuchung nach § 81a der Strafprozessordnung, Sicherstellung, Beschlagnahme und Durchsuchung (§§ 94 bis 98, 102 bis 110 der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect)),
+      - **bb)** von den Zwangsmaßnahmen: Untersuchungshaft, vorläufige Festnahme, körperliche Untersuchung nach § 81a der Strafprozessordnung, Sicherstellung, Beschlagnahme und Durchsuchung (§§ 94 bis 98, 102 bis 110 der [Strafprozessordnung](../../laws/germany/stpo.md)),
       - **cc)** Aufklärungspflicht, Beweisaufnahme, Arten der Beweismittel, Beweisverbote,
     - **c)** aus dem Verwaltungsprozessrecht: Verfahrensgrundsätze, Zulässigkeit des Verwaltungsrechtswegs, Prozessvoraussetzungen, Vorverfahren, Arten und Wirkungen von Klagen sowie gerichtlichen Entscheidungen, Instanzenzug und Arten der Rechtsmittel, vorläufiger Rechtsschutz,
     - **d)** aus dem Verfassungsprozessrecht: Verfassungsbeschwerde, abstrakte und konkrete Normenkontrolle, Organstreitverfahren, Bund-Länder-Streit, einstweiliger Rechtsschutz.
@@ -321,12 +321,12 @@ generated_by: "pipeline/germany/saxony.py"
 #### § 15 Prüfungszeugnis
 
 - **(1)** <sup>1</sup>Wer die staatliche Pflichtfachprüfung bestanden hat, erhält ein Zeugnis, aus dem die Endpunktzahl und die Endnote ersichtlich sind. <sup>2</sup>Prüfungsteilnehmerinnen und Prüfungsteilnehmern, die die Pflichtfachprüfung nicht bestanden haben, wird dies schriftlich bekannt gegeben.
-- **(2)** <sup>1</sup>Das Ergebnis der staatlichen Pflichtfachprüfung bildet zusammen mit dem Ergebnis der Schwerpunktbereichsprüfung das Ergebnis der Ersten Juristischen Prüfung. <sup>2</sup>Bei der Ermittlung des Ergebnisses gemäß § 5d Absatz 2 Satz 4 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect) wird die Punktzahl auf zwei Dezimalstellen ohne Auf- oder Abrundung festgesetzt. <sup>3</sup>Das Zeugnis der Ersten Juristischen Prüfung weist neben der Gesamtnote und Gesamtpunktzahl die in den beiden Prüfungsteilen erreichten Endpunktzahlen und Endnoten gesondert aus.
+- **(2)** <sup>1</sup>Das Ergebnis der staatlichen Pflichtfachprüfung bildet zusammen mit dem Ergebnis der Schwerpunktbereichsprüfung das Ergebnis der Ersten Juristischen Prüfung. <sup>2</sup>Bei der Ermittlung des Ergebnisses gemäß § 5d Absatz 2 Satz 4 des [Deutschen Richtergesetzes](../../laws/germany/drig.md) wird die Punktzahl auf zwei Dezimalstellen ohne Auf- oder Abrundung festgesetzt. <sup>3</sup>Das Zeugnis der Ersten Juristischen Prüfung weist neben der Gesamtnote und Gesamtpunktzahl die in den beiden Prüfungsteilen erreichten Endpunktzahlen und Endnoten gesondert aus.
 - **(3)** <sup>1</sup>Auf Antrag wird einer Prüfungsteilnehmerin oder einem Prüfungsteilnehmer, die oder der die Erste Juristische Prüfung bestanden hat, eine Bescheinigung über die erreichte Platznummer erteilt. <sup>2</sup>Bei der Festsetzung der Platznummern sind die Prüfungsteilnehmerinnen und Prüfungsteilnehmer zu berücksichtigen, denen innerhalb desselben Kalenderjahres das Zeugnis der Ersten Juristischen Prüfung erteilt wurde. <sup>3</sup>Die Platznummer ergibt sich aus der Rangfolge der Prüfungsteilnehmerinnen und Prüfungsteilnehmer entsprechend den erzielten Gesamtpunktzahlen und Gesamtnoten. <sup>4</sup>Bei gleicher Gesamtpunktzahl und Gesamtnote wird dieselbe Platznummer festgesetzt. <sup>5</sup>In diesem Fall erhält die nächstfolgende Prüfungsteilnehmerin oder der nächstfolgende Prüfungsteilnehmer die Platznummer, die sich ergibt, wenn die Platznummern fortlaufend weitergezählt würden.
 
 #### § 16 Dauer des Studiums
 
-- <sup>1</sup>Die Dauer des Studiums bestimmt sich nach § 5a Absatz 1 des Deutschen Richtergesetzes und die Regelstudienzeit bestimmt sich nach § 5d Absatz 2 Satz 1 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect). <sup>2</sup>Die beiden der Prüfung unmittelbar vorausgehenden Semester sind an der Juristenfakultät der Universität Leipzig abzuleisten.
+- <sup>1</sup>Die Dauer des Studiums bestimmt sich nach § 5a Absatz 1 des Deutschen Richtergesetzes und die Regelstudienzeit bestimmt sich nach § 5d Absatz 2 Satz 1 des [Deutschen Richtergesetzes](../../laws/germany/drig.md). <sup>2</sup>Die beiden der Prüfung unmittelbar vorausgehenden Semester sind an der Juristenfakultät der Universität Leipzig abzuleisten.
 
 #### § 17 Ordnungsgemäßes Studium
 
@@ -405,7 +405,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Über die Bewertung der Prüfungsleistungen in der mündlichen Prüfung und über die Endpunktzahl entscheidet die Prüfungskommission nach gemeinsamer Beratung mit Stimmenmehrheit.
 - **(2)** Für die drei in § 26 Absatz 2 Satz 1 genannten Prüfungsteile ist jeweils eine Einzelpunktzahl festzusetzen.
-- **(3)** <sup>1</sup>Zur Berechnung der Endpunktzahl werden die Einzelpunktzahlen der sechs Prüfungsarbeiten und der drei Prüfungsteile der mündlichen Prüfung addiert. <sup>2</sup>Das Ergebnis wird durch neun geteilt. <sup>3</sup>Die Durchschnittspunktzahl wird auf zwei Dezimalstellen ohne Auf- oder Abrundung festgesetzt. <sup>4</sup>Aufgrund der Durchschnittspunktzahl setzt die Prüfungskommission unter Beachtung des § 5d Absatz 4 Satz 1 und 2 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect) die Endpunktzahl fest. <sup>5</sup>Die Endnote ergibt sich aus § 2 Absatz 2 der [Verordnung über eine Noten- und Punkteskala für die erste und zweite juristische Prüfung](https://www.revosax.sachsen.de/federal_laws/464/redirect).
+- **(3)** <sup>1</sup>Zur Berechnung der Endpunktzahl werden die Einzelpunktzahlen der sechs Prüfungsarbeiten und der drei Prüfungsteile der mündlichen Prüfung addiert. <sup>2</sup>Das Ergebnis wird durch neun geteilt. <sup>3</sup>Die Durchschnittspunktzahl wird auf zwei Dezimalstellen ohne Auf- oder Abrundung festgesetzt. <sup>4</sup>Aufgrund der Durchschnittspunktzahl setzt die Prüfungskommission unter Beachtung des § 5d Absatz 4 Satz 1 und 2 des [Deutschen Richtergesetzes](../../laws/germany/drig.md) die Endpunktzahl fest. <sup>5</sup>Die Endnote ergibt sich aus § 2 Absatz 2 der [Verordnung über eine Noten- und Punkteskala für die erste und zweite juristische Prüfung](../../regulations/germany/jurprnotskv.md).
 - **(4)** Die oder der Vorsitzende gibt die Einzelpunktzahlen der mündlichen Prüfung sowie die Endpunktzahl und die Endnote am Schluss der mündlichen Prüfung bekannt.
 - **(5)** Die Prüfung ist nicht bestanden, wenn die Endnote schlechter ist als „ausreichend“ (4,00).
 
@@ -417,13 +417,13 @@ generated_by: "pipeline/germany/saxony.py"
 #### § 29 Freiversuch
 
 - **(1)** <sup>1</sup>Legt eine Prüfungsteilnehmerin oder ein Prüfungsteilnehmer nach ununterbrochenem Studium die staatliche Pflichtfachprüfung spätestens in dem auf den Vorlesungsschluss des neunten Semesters unmittelbar folgenden Prüfungstermin erstmals ab und besteht sie nicht, gilt die Prüfung als nicht abgelegt. <sup>2</sup>Hat eine Prüfungsteilnehmerin oder ein Prüfungsteilnehmer das Studium vor dem 1. Oktober 2020 begonnen, gilt Satz 1 mit der Maßgabe, dass die Prüfung als nicht abgelegt gilt, wenn sie in dem auf den Vorlesungsschluss des achten Semesters unmittelbar folgenden Prüfungstermin erstmals abgelegt wird. <sup>3</sup>Die Sätze 1 und 2 gelten nicht, wenn der Prüfungsteilnehmerin oder dem Prüfungsteilnehmer gemäß § 12 Absatz 1 Satz 3 oder § 12 Absatz 2 Satz 1 die Endnote „ungenügend“ (0 Punkte) erteilt oder die Prüfung gemäß § 12 Absatz 5 Satz 2 nachträglich für nicht bestanden erklärt wird. <sup>4</sup>Folgende Zeiten werden nicht auf die Studienzeit nach Satz 1 angerechnet und gelten nicht als Unterbrechung:
-  - **1.** Zeiten des Mutterschutzes und Elternzeiten in entsprechender Anwendung der Bestimmungen des [Mutterschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/295/redirect) vom 23. Mai 2017 (BGBl. I S. 1228), das durch Artikel 57 Absatz 8 des Gesetzes vom 12. Dezember 2019 (BGBl. I S. 2652) geändert worden ist, in der jeweils geltenden Fassung, und des [Bundeselterngeld- und Elternzeitgesetzes](https://www.revosax.sachsen.de/federal_laws/512/redirect) in der Fassung der Bekanntmachung vom 27. Januar 2015 (BGBl. I S. 33), das zuletzt durch Artikel 1 des Gesetzes vom 15. Februar 2021 (BGBl. I S. 239) geändert worden ist, in der jeweils geltenden Fassung,
+  - **1.** Zeiten des Mutterschutzes und Elternzeiten in entsprechender Anwendung der Bestimmungen des [Mutterschutzgesetzes](../../laws/germany/muschg_2018.md) vom 23. Mai 2017 (BGBl. I S. 1228), das durch Artikel 57 Absatz 8 des Gesetzes vom 12. Dezember 2019 (BGBl. I S. 2652) geändert worden ist, in der jeweils geltenden Fassung, und des [Bundeselterngeld- und Elternzeitgesetzes](../../laws/germany/beeg.md) in der Fassung der Bekanntmachung vom 27. Januar 2015 (BGBl. I S. 33), das zuletzt durch Artikel 1 des Gesetzes vom 15. Februar 2021 (BGBl. I S. 239) geändert worden ist, in der jeweils geltenden Fassung,
   - **2.** Zeiten des aufgrund der Wehrpflicht zu leistenden Wehrdienstes und des Zivildienstes,
   - **3.** Zeiten des Studiums ausländischen oder internationalen Rechts im Ausland bis zu zwei Semestern, sofern die Prüfungsteilnehmerin oder der Prüfungsteilnehmer hierüber Leistungsnachweise vorlegt,
   - **4.** Zeiten, in denen die Prüfungsteilnehmerin oder der Prüfungsteilnehmer als Mitglied in einem gesetzlich vorgesehenen Organ der Universität oder der Studentenschaft oder als Vertreter der Studentenschaft im Verwaltungsrat des Studentenwerks mitgewirkt hat, und zwar bei einer Amtsperiode ein Semester, bei mehrjähriger Mitwirkung zwei Semester,
   - **5.** Zeiten, in denen die Prüfungsteilnehmerin oder der Prüfungsteilnehmer wegen längerer schwerer Krankheit oder aus einem anderen zwingenden Grund am Studium gehindert war; für den erforderlichen Nachweis der Krankheit gilt § 13 Absatz 3 Satz 4 bis 6 entsprechend; der für andere zwingende Gründe erforderliche Nachweis wird im Einzelfall durch das Landesjustizprüfungsamt bestimmt,
   - **6.** Zeiten der Teilnahme an einer internationalen, fremdsprachlichen Verfahrenssimulation bis zu einem Semester, sofern die Prüfungsteilnehmerin oder der Prüfungsteilnehmer während dieser Zeit von einer inländischen oder ausländischen Hochschule betreut wurde, hierfür von der Juristenfakultät der Universität Leipzig einen Leistungsnachweis erworben hat und sich aus dem Leistungsnachweis ergibt, dass die Verfahrenssimulation den deutlich überwiegenden Teil des Studienaufwandes der Prüfungsteilnehmerin oder des Prüfungsteilnehmers dargestellt hat,
-  - **7.** Zeiten zum angemessenen Ausgleich für unvermeidbare und erhebliche Verzögerungen im Studienfortschritt aufgrund einer Schwerbehinderung nach § 2 Absatz 2 des Neunten Buches Sozialgesetzbuch oder einer dieser Schwerbehinderung gleichgestellten Behinderung nach § 2 Absatz 3 des Neunten Buches Sozialgesetzbuch bis zu zwei Semester; der hierfür erforderliche Nachweis ist durch die Vorlage des Ausweises nach § 152 Absatz 5 des Neunten Buches Sozialgesetzbuch oder eines Gleichstellungsbescheides der Bundesagentur für Arbeit nach § 151 Absatz 2 Satz 1 des [Neunten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect) und eines aktuellen amtsärztlichen Zeugnisses zu führen; aus dem amtsärztlichen Zeugnis müssen Tatsachen hervorgehen, welche die durch die Behinderung bedingte erhebliche Verzögerung im Studienfortschritt und deren Unvermeidbarkeit belegen,
+  - **7.** Zeiten zum angemessenen Ausgleich für unvermeidbare und erhebliche Verzögerungen im Studienfortschritt aufgrund einer Schwerbehinderung nach § 2 Absatz 2 des Neunten Buches Sozialgesetzbuch oder einer dieser Schwerbehinderung gleichgestellten Behinderung nach § 2 Absatz 3 des Neunten Buches Sozialgesetzbuch bis zu zwei Semester; der hierfür erforderliche Nachweis ist durch die Vorlage des Ausweises nach § 152 Absatz 5 des Neunten Buches Sozialgesetzbuch oder eines Gleichstellungsbescheides der Bundesagentur für Arbeit nach § 151 Absatz 2 Satz 1 des [Neunten Buches Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md) und eines aktuellen amtsärztlichen Zeugnisses zu führen; aus dem amtsärztlichen Zeugnis müssen Tatsachen hervorgehen, welche die durch die Behinderung bedingte erhebliche Verzögerung im Studienfortschritt und deren Unvermeidbarkeit belegen,
   - **8.** Zeiten einer an einer inländischen Hochschule nachweislich erfolgreich abgeschlossenen Ausbildung bis zu einem Semester im Bereich Digitalisierung und Recht, die sich über mindestens 16 Semesterwochenstunden erstreckt hat.
 - <sup>5</sup>Zeiten nach Satz 4 Nummer 1, 2 und 5 gelten nur dann nicht als Unterbrechung, wenn die Prüfungsteilnehmerin oder der Prüfungsteilnehmer beurlaubt oder exmatrikuliert war. <sup>6</sup>Insgesamt können bei den Zeiten nach Satz 4 Nummer 2, 4 bis 6 und 8 höchstens vier Semester nicht auf die Studienzeit angerechnet werden.
 - **(2)** <sup>1</sup>Gilt der Freiversuch im Falle des § 7 Absatz 1 Nummer 1 als nicht abgelegt und meldet sich die Prüfungsteilnehmerin oder der Prüfungsteilnehmer erneut zur Prüfung an, gilt der erneute Prüfungsversuch nicht als Freiversuch im Sinne des Absatzes 1. <sup>2</sup>Gleiches gilt, wenn eine Prüfungsteilnehmerin oder ein Prüfungsteilnehmer, die oder der den Freiversuch gemäß § 7 Absatz 1 Nummer 2 nicht vollständig abgelegt hat, den Prüfungsversuch im nächstmöglichen Termin fortsetzt. <sup>3</sup>In diesem Fall kann die Prüfungsteilnehmerin oder der Prüfungsteilnehmer binnen einer Frist von einem Monat nach Abschluss des bereits abgelegten Teils der Prüfung schriftlich gegenüber dem Landesjustizprüfungsamt erklären, dass sie oder er auf eine Fortsetzung des Prüfungsverfahrens mit den Folgen des § 7 Absatz 1 Nummer 1 verzichtet.
@@ -461,8 +461,8 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 34 Aufnahme in den Vorbereitungsdienst
 
 - **(1)** <sup>1</sup>Die Zulassung zum Vorbereitungsdienst erfolgt am 1. Mai und am 1. November eines jeden Jahres im Rahmen eines Aufnahmeverfahrens nach Teil 5 und nach Maßgabe der folgenden Absätze. <sup>2</sup>Der Antrag auf Aufnahme in den Vorbereitungsdienst ist an die Präsidentin oder den Präsidenten des Oberlandesgerichts zu richten.
-- **(2)** Deutsche im Sinne des Artikel 116 des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) für die Bundesrepublik Deutschland und Staatsangehörige eines anderen Mitgliedstaates der Europäischen Union, die die Erste Juristische Prüfung bestanden haben, werden auf Antrag als Rechtsreferendarinnen oder Rechtsreferendare in den Vorbereitungsdienst aufgenommen.
-- **(3)** <sup>1</sup>Andere ausländische Bewerberinnen und Bewerber, welche die Erste Juristische Prüfung bestanden haben, kann die Präsidentin oder der Präsident des Oberlandesgerichts mit Zustimmung des Landesjustizprüfungsamtes auf Antrag zum Vorbereitungsdienst zulassen. <sup>2</sup>Die Zulassung kann jederzeit widerrufen werden. <sup>3</sup>Aufgaben der Richterinnen und Richter, Rechtspflegerinnen und Rechtspfleger oder Amtsanwältinnen und Amtsanwälte können diesen Rechtsreferendarinnen und Rechtsreferendaren nicht übertragen werden. <sup>4</sup>Ihre Verwendung als Urkundsbeamtin oder Urkundsbeamter der Geschäftsstelle ist zulässig. <sup>5</sup>§ 193 des [Gerichtsverfassungsgesetzes](https://www.revosax.sachsen.de/federal_laws/218/redirect) in der Fassung der Bekanntmachung vom 9. Mai 1975 (BGBl. I S. 1077), das zuletzt durch Artikel 4 des Gesetzes vom 8. Juli 2021 (BGBl. I S. 2363) geändert worden ist, in der jeweils geltenden Fassung, bleibt unberührt.
+- **(2)** Deutsche im Sinne des Artikel 116 des [Grundgesetzes](../../laws/germany/gg.md) für die Bundesrepublik Deutschland und Staatsangehörige eines anderen Mitgliedstaates der Europäischen Union, die die Erste Juristische Prüfung bestanden haben, werden auf Antrag als Rechtsreferendarinnen oder Rechtsreferendare in den Vorbereitungsdienst aufgenommen.
+- **(3)** <sup>1</sup>Andere ausländische Bewerberinnen und Bewerber, welche die Erste Juristische Prüfung bestanden haben, kann die Präsidentin oder der Präsident des Oberlandesgerichts mit Zustimmung des Landesjustizprüfungsamtes auf Antrag zum Vorbereitungsdienst zulassen. <sup>2</sup>Die Zulassung kann jederzeit widerrufen werden. <sup>3</sup>Aufgaben der Richterinnen und Richter, Rechtspflegerinnen und Rechtspfleger oder Amtsanwältinnen und Amtsanwälte können diesen Rechtsreferendarinnen und Rechtsreferendaren nicht übertragen werden. <sup>4</sup>Ihre Verwendung als Urkundsbeamtin oder Urkundsbeamter der Geschäftsstelle ist zulässig. <sup>5</sup>§ 193 des [Gerichtsverfassungsgesetzes](../../laws/germany/gvg.md) in der Fassung der Bekanntmachung vom 9. Mai 1975 (BGBl. I S. 1077), das zuletzt durch Artikel 4 des Gesetzes vom 8. Juli 2021 (BGBl. I S. 2363) geändert worden ist, in der jeweils geltenden Fassung, bleibt unberührt.
 - **(4)** <sup>1</sup>Der Vorbereitungsdienst wird nach Wahl der Bewerberin oder des Bewerbers im Beamtenverhältnis auf Widerruf oder im öffentlich-rechtlichen Ausbildungsverhältnis abgeleistet. <sup>2</sup>Die Erklärung zur Ausübung des Wahlrechts ist innerhalb der Fristen nach § 60 Absatz 1 Nummer 2 gegenüber der Präsidentin oder dem Präsidenten des Oberlandesgerichts abzugeben. <sup>3</sup>Sie ist unwiderruflich. <sup>4</sup>Bewerberinnen und Bewerber, die die Voraussetzungen für die Berufung in ein Beamtenverhältnis auf Widerruf nicht erfüllen, leisten den Vorbereitungsdienst im öffentlich-rechtlichen Ausbildungsverhältnis ab. <sup>5</sup>§ 8 Absatz 3 und 4 des [Sächsischen Juristenausbildungsgesetzes](https://www.revosax.sachsen.de/vorschrift/19043#p8) bleibt unberührt.
 - **(5)** <sup>1</sup>Für die Begründung des öffentlich-rechtlichen Ausbildungsverhältnisses, für seine Beendigung sowie für die Rechte und Pflichten der Rechtsreferendarinnen und Rechtsreferendare sind die für Beamtinnen und Beamte auf Widerruf geltenden Bestimmungen mit Ausnahme der §§ 40, 63, 75, 77, 80 und 86 des [Sächsischen Beamtengesetzes](../../state-laws/germany/sn-13871-saechsbg.md) vom 18. Dezember 2013 (SächsGVBl. S. 970, 971), das zuletzt durch Artikel 4 des Gesetzes vom 26. Februar 2021 (SächsGVBl. S. 318) geändert worden ist, in der jeweils geltenden Fassung, sowie die §§ 2 und 3 Absatz 2 der Verordnung des Sächsischen Staatsministeriums des Innern zur Ausgestaltung des öffentlich-rechtlichen Ausbildungsverhältnisses vom 18. Mai 2002 (SächsGVBl. S. 175), die zuletzt durch die Verordnung vom 10. Dezember 2018 (SächsGVBl. S. 729) geändert worden ist, in der jeweils geltenden Fassung, entsprechend anzuwenden, soweit diese Verordnung nichts Anderes bestimmt. <sup>2</sup>Trennungsgeld nach § 15 des [Sächsischen Reisekostengesetzes](https://www.revosax.sachsen.de/vorschrift/10536#p15) vom 12. Dezember 2008 (SächsGVBl. S. 866, 876), das zuletzt durch Artikel 13 des Gesetzes vom 18. Dezember 2013 (SächsGVBl. S. 970) geändert worden ist, in der jeweils geltenden Fassung, wird nicht gewährt.
 - **(6)** Die in den Vorbereitungsdienst aufgenommenen Bewerberinnen oder Bewerber führen die Bezeichnung „Rechtsreferendarin“ oder „Rechtsreferendar“.
@@ -541,7 +541,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 42 Ausbildungszeugnisse
 
-- **(1)** <sup>1</sup>Über die praktische Ausbildung in den Stationen erteilen die Ausbilderinnen und Ausbilder ein Zeugnis, in dem die Fähigkeiten und Leistungen der Rechtsreferendarin oder des Rechtsreferendars mit einer Note und Punktzahl entsprechend der [Verordnung über eine Noten- und Punkteskala für die erste und zweite juristische Prüfung](https://www.revosax.sachsen.de/federal_laws/464/redirect) bewertet werden. <sup>2</sup>Bei mehreren Ausbilderinnen oder Ausbildern erteilt das Zeugnis für die gesamte Station die oder der letzte, wobei die früheren Ausbilderinnen oder Ausbilder hierzu Beiträge fertigen. <sup>3</sup>Die Ausbildungsleiterin oder der Ausbildungsleiter kann die Zeugniserteilung auf sich übertragen.
+- **(1)** <sup>1</sup>Über die praktische Ausbildung in den Stationen erteilen die Ausbilderinnen und Ausbilder ein Zeugnis, in dem die Fähigkeiten und Leistungen der Rechtsreferendarin oder des Rechtsreferendars mit einer Note und Punktzahl entsprechend der [Verordnung über eine Noten- und Punkteskala für die erste und zweite juristische Prüfung](../../regulations/germany/jurprnotskv.md) bewertet werden. <sup>2</sup>Bei mehreren Ausbilderinnen oder Ausbildern erteilt das Zeugnis für die gesamte Station die oder der letzte, wobei die früheren Ausbilderinnen oder Ausbilder hierzu Beiträge fertigen. <sup>3</sup>Die Ausbildungsleiterin oder der Ausbildungsleiter kann die Zeugniserteilung auf sich übertragen.
 - **(2)** <sup>1</sup>Auch die Arbeitsgemeinschaftsleiterinnen und Arbeitsgemeinschaftsleiter haben für die ihnen zugewiesenen Rechtsreferendarinnen und Rechtsreferendare jeweils ein Zeugnis zu erteilen. <sup>2</sup>Absatz 1 gilt entsprechend.
 - **(3)** <sup>1</sup>Das Zeugnis ist der Rechtsreferendarin oder dem Rechtsreferendar bekannt zu geben und auf Verlangen zu besprechen. <sup>2</sup>Es ist spätestens einen Monat nach Beendigung der jeweiligen Ausbildung dem Oberlandesgericht vorzulegen.
 - **(4)** Soweit eine Ausbildung an einer Station nach § 37 Absatz 3 oder an der Deutschen Universität für Verwaltungswissenschaften Speyer erfolgte, ist an Stelle eines Zeugnisses ein Leistungsnachweis vorzulegen.
@@ -558,21 +558,21 @@ generated_by: "pipeline/germany/saxony.py"
 - **(1)** Die Zweite Juristische Staatsprüfung erstreckt sich auf die Pflichtfächer und das von der Rechtsreferendarin oder dem Rechtsreferendar zu bestimmende Wahlfach, jeweils mit ihren gesellschaftlichen, wirtschaftlichen und politischen Grundlagen.
 - **(2)** <sup>1</sup>Pflichtfächer sind die Pflichtfächer der staatlichen Pflichtfachprüfung der Ersten Juristischen Prüfung unter Berücksichtigung der in der praktischen Ausbildung angestrebten Ergänzung und Vertiefung. <sup>2</sup>Darüber hinaus sind Pflichtfächer
   - **1.** aus dem Zivilprozessrecht
-    - **a)** Zivilverfahrens- und Zwangsvollstreckungsrecht (Buch 1 bis 8 der [Zivilprozessordnung](https://www.revosax.sachsen.de/federal_laws/492/redirect)) einschließlich der gerichtsverfassungsrechtlichen Bezüge,
+    - **a)** Zivilverfahrens- und Zwangsvollstreckungsrecht (Buch 1 bis 8 der [Zivilprozessordnung](../../laws/germany/zpo.md)) einschließlich der gerichtsverfassungsrechtlichen Bezüge,
     - **b)** die Grundzüge des arbeitsgerichtlichen Verfahrens (nur Urteilsverfahren),
   - **2.** aus dem Strafrecht und dem Strafprozessrecht
-    - **a)** der Allgemeine Teil des [Strafgesetzbuches](https://www.revosax.sachsen.de/federal_laws/372/redirect),
-    - **b)** das Strafprozessrecht ([Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect)) einschließlich der gerichtsverfassungsrechtlichen Bezüge ohne die Vorschriften über die Wiederaufnahme eines durch rechtskräftiges Urteil abgeschlossenen Verfahrens, über die Strafvollstreckung und Kosten des Verfahrens sowie über die Erteilung von Auskünften und Akteneinsicht,
+    - **a)** der Allgemeine Teil des [Strafgesetzbuches](../../laws/germany/stgb.md),
+    - **b)** das Strafprozessrecht ([Strafprozessordnung](../../laws/germany/stpo.md)) einschließlich der gerichtsverfassungsrechtlichen Bezüge ohne die Vorschriften über die Wiederaufnahme eines durch rechtskräftiges Urteil abgeschlossenen Verfahrens, über die Strafvollstreckung und Kosten des Verfahrens sowie über die Erteilung von Auskünften und Akteneinsicht,
   - **3.** aus dem Öffentlichen Recht
-    - **a)** die Zulässigkeit von Bauvorhaben nach den §§ 29 bis 38 des [Baugesetzbuches](https://www.revosax.sachsen.de/federal_laws/77/redirect) einschließlich des Ersten Abschnitts der [Baunutzungsverordnung](https://www.revosax.sachsen.de/federal_laws/78/redirect),
-    - **b)** der Zweite, Dritte und Fünfte Abschnitt der [Baunutzungsverordnung](https://www.revosax.sachsen.de/federal_laws/78/redirect) in Grundzügen,
+    - **a)** die Zulässigkeit von Bauvorhaben nach den §§ 29 bis 38 des [Baugesetzbuches](../../laws/germany/bbaug.md) einschließlich des Ersten Abschnitts der [Baunutzungsverordnung](../../regulations/germany/baunvo.md),
+    - **b)** der Zweite, Dritte und Fünfte Abschnitt der [Baunutzungsverordnung](../../regulations/germany/baunvo.md) in Grundzügen,
     - **c)** Grundzüge des Gewerberechts einschließlich des Gaststättenrechts,
     - **d)** Grundzüge des Straßenrechts,
-    - **e)** das Planfeststellungsverfahren (Teil V Abschnitt 2 des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect)),
+    - **e)** das Planfeststellungsverfahren (Teil V Abschnitt 2 des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md)),
     - **f)** Verwaltungsprozessrecht,
   - **4.** aus dem anwaltlichen Berufsrecht
     - **a)** rechtsberatende Praxis in den Pflichtfächern,
-    - **b)** die Grundzüge der Grundpflichten und Berufsregeln nach der [Bundesrechtsanwaltsordnung](https://www.revosax.sachsen.de/federal_laws/958/redirect) und der Berufsordnung für Rechtsanwälte,
+    - **b)** die Grundzüge der Grundpflichten und Berufsregeln nach der [Bundesrechtsanwaltsordnung](../../laws/germany/brao.md) und der Berufsordnung für Rechtsanwälte,
     - **c)** Grundzüge des Gebührenrechts.
 - **(3)** Die Rechtsreferendarin oder der Rechtsreferendar kann unter folgenden Wahlfächern auswählen:
   - **1.** Familien- und Erbrecht, Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit,
@@ -581,7 +581,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **4.** Strafrecht: Jugendstrafrecht einschließlich Verfahrensrecht; Strafvollzugs- und Maßregelvollzugsrecht (ohne Jugendstrafvollzugsrecht),
   - **5.** Verwaltungsrecht: Wirtschaftsverwaltungsrecht und Beamtenrecht,
   - **6.** Insolvenzrecht,
-  - **7.** Steuerrecht: Einkommens- und Umsatzsteuerrecht, Körperschaftssteuer- und Gewerbesteuerrecht, [Abgabenordnung](https://www.revosax.sachsen.de/federal_laws/53/redirect), [Finanzgerichtsordnung](https://www.revosax.sachsen.de/federal_laws/169/redirect),
+  - **7.** Steuerrecht: Einkommens- und Umsatzsteuerrecht, Körperschaftssteuer- und Gewerbesteuerrecht, [Abgabenordnung](../../laws/germany/ao_1977.md), [Finanzgerichtsordnung](../../laws/germany/fgo.md),
   - **8.** Internationales Recht: Internationales Privatrecht, Einheitskaufrecht, Grundzüge des internationalen Verfahrensrechts,
   - **9.** Europa- und Völkerrecht: Recht der Europäischen Union, Grundzüge des Völkerrechts.
 - **(4)** § 14 Absatz 4 bis 6 gilt entsprechend.
@@ -633,7 +633,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 52 Gesamtnote
 
-- **(1)** <sup>1</sup>Nach der mündlichen Prüfung stellt die Prüfungskommission auf der Grundlage der Einzelleistungen in der schriftlichen und mündlichen Prüfung die Gesamtpunktzahl fest. <sup>2</sup>Zur Ermittlung der Gesamtpunktzahl wird die Durchschnittspunktzahl der schriftlichen Prüfung verdoppelt und anschließend mit der Durchschnittspunktzahl der mündlichen Prüfung addiert; das Ergebnis wird durch drei geteilt. <sup>3</sup>Die sich daraus ergebende Gesamtdurchschnittspunktzahl ist auf zwei Dezimalstellen ohne Auf- oder Abrundung festzusetzen. <sup>4</sup>Aufgrund dieser Gesamtdurchschnittspunktzahl setzt die Prüfungskommission unter Beachtung des § 5d Absatz 4 Satz 1 und 2 des [Deutschen Richtergesetzes](https://www.revosax.sachsen.de/federal_laws/130/redirect) die Gesamtpunktzahl fest. <sup>5</sup>Die Gesamtnote ergibt sich aus § 2 Absatz 2 der [Verordnung über eine Noten- und Punkteskala für die erste und zweite juristische Prüfung](https://www.revosax.sachsen.de/federal_laws/464/redirect).
+- **(1)** <sup>1</sup>Nach der mündlichen Prüfung stellt die Prüfungskommission auf der Grundlage der Einzelleistungen in der schriftlichen und mündlichen Prüfung die Gesamtpunktzahl fest. <sup>2</sup>Zur Ermittlung der Gesamtpunktzahl wird die Durchschnittspunktzahl der schriftlichen Prüfung verdoppelt und anschließend mit der Durchschnittspunktzahl der mündlichen Prüfung addiert; das Ergebnis wird durch drei geteilt. <sup>3</sup>Die sich daraus ergebende Gesamtdurchschnittspunktzahl ist auf zwei Dezimalstellen ohne Auf- oder Abrundung festzusetzen. <sup>4</sup>Aufgrund dieser Gesamtdurchschnittspunktzahl setzt die Prüfungskommission unter Beachtung des § 5d Absatz 4 Satz 1 und 2 des [Deutschen Richtergesetzes](../../laws/germany/drig.md) die Gesamtpunktzahl fest. <sup>5</sup>Die Gesamtnote ergibt sich aus § 2 Absatz 2 der [Verordnung über eine Noten- und Punkteskala für die erste und zweite juristische Prüfung](../../regulations/germany/jurprnotskv.md).
 - **(2)** <sup>1</sup>Die oder der Vorsitzende gibt die Einzelpunktzahlen der mündlichen Prüfung, die Gesamtpunktzahl und die Gesamtnote am Schluss der mündlichen Prüfung bekannt. <sup>2</sup>Damit ist die Prüfung abgelegt.
 - **(3)** Die Prüfung ist nicht bestanden, wenn die Gesamtnote schlechter ist als „ausreichend“ (4,00).
 - **(4)** § 28 gilt entsprechend.
@@ -658,7 +658,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 56 Wiederholung der Prüfung zur Notenverbesserung
 
-- **(1)** <sup>1</sup>Eine Prüfungsteilnehmerin oder ein Prüfungsteilnehmer, der die Prüfung im Freistaat Sachsen bestanden hat, kann die Prüfung zur Verbesserung der Prüfungsnote gegen Entrichtung einer Prüfungsgebühr in Höhe von 600 Euro einmal wiederholen. <sup>2</sup>Für Prüfungsteilnehmerinnen und Prüfungsteilnehmer, welche die Prüfung ganz oder teilweise während einer epidemischen Lage von nationaler Tragweite im Sinne von § 5 Absatz 1 des [Infektionsschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/476/redirect) vom 20. Juli 2000 (BGBl. I S. 1045), das zuletzt durch Artikel 6 des Gesetzes vom 27. Juli 2021 (BGBl. I S. 3274) geändert worden ist, abgelegt oder welche ihre Ausbildung bis zur schriftlichen Prüfung insgesamt mindestens zehn Monate lang während einer solchen Lage absolviert haben, fällt keine Gebühr an.
+- **(1)** <sup>1</sup>Eine Prüfungsteilnehmerin oder ein Prüfungsteilnehmer, der die Prüfung im Freistaat Sachsen bestanden hat, kann die Prüfung zur Verbesserung der Prüfungsnote gegen Entrichtung einer Prüfungsgebühr in Höhe von 600 Euro einmal wiederholen. <sup>2</sup>Für Prüfungsteilnehmerinnen und Prüfungsteilnehmer, welche die Prüfung ganz oder teilweise während einer epidemischen Lage von nationaler Tragweite im Sinne von § 5 Absatz 1 des [Infektionsschutzgesetzes](../../laws/germany/ifsg.md) vom 20. Juli 2000 (BGBl. I S. 1045), das zuletzt durch Artikel 6 des Gesetzes vom 27. Juli 2021 (BGBl. I S. 3274) geändert worden ist, abgelegt oder welche ihre Ausbildung bis zur schriftlichen Prüfung insgesamt mindestens zehn Monate lang während einer solchen Lage absolviert haben, fällt keine Gebühr an.
 - **(2)** <sup>1</sup>§ 31 Absatz 1 Satz 2 bis 4 sowie Absatz 3 bis 5 gilt entsprechend. <sup>2</sup>Liegen zwischen der Ablegung der mündlichen Prüfung und dem Beginn eines neuen Prüfungstermins weniger als zwei Monate, gilt der auf den neuen Prüfungstermin folgende Prüfungstermin als nächster Prüfungstermin im Sinne von § 31 Absatz 1 Satz 2.<sup>12</sup>
 
 ### § 57 Ergänzungsvorbereitungsdienst
@@ -709,20 +709,20 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 62 Gewichtete Bewerbungsliste
 
-- **(1)** <sup>1</sup>Die Bewerberinnen und Bewerber werden in eine gewichtete Bewerbungsliste aufgenommen. <sup>2</sup>Grundlage ist die von ihnen erzielte Gesamtpunktzahl in der Ersten Juristischen Prüfung nach § 2 Absatz 1 der [Verordnung über eine Noten- und Punkteskala für die erste und zweite juristische Prüfung](https://www.revosax.sachsen.de/federal_laws/464/redirect), sofern sie die Gesamtnote „befriedigend“ oder besser erreicht haben. <sup>3</sup>Bei den übrigen Bewerberinnen und Bewerbern wird die Punktzahl 6,49 zugrunde gelegt. <sup>4</sup>Die Punktzahl wird bei Vorliegen besonderer Umstände nach Absatz 2 angehoben. <sup>5</sup>Maßgeblich für das Vorliegen der besonderen Umstände ist das Ende der für den jeweiligen Einstellungstermin geltenden Bewerbungsfrist nach § 60 Absatz 1 Nummer 2.
+- **(1)** <sup>1</sup>Die Bewerberinnen und Bewerber werden in eine gewichtete Bewerbungsliste aufgenommen. <sup>2</sup>Grundlage ist die von ihnen erzielte Gesamtpunktzahl in der Ersten Juristischen Prüfung nach § 2 Absatz 1 der [Verordnung über eine Noten- und Punkteskala für die erste und zweite juristische Prüfung](../../regulations/germany/jurprnotskv.md), sofern sie die Gesamtnote „befriedigend“ oder besser erreicht haben. <sup>3</sup>Bei den übrigen Bewerberinnen und Bewerbern wird die Punktzahl 6,49 zugrunde gelegt. <sup>4</sup>Die Punktzahl wird bei Vorliegen besonderer Umstände nach Absatz 2 angehoben. <sup>5</sup>Maßgeblich für das Vorliegen der besonderen Umstände ist das Ende der für den jeweiligen Einstellungstermin geltenden Bewerbungsfrist nach § 60 Absatz 1 Nummer 2.
 - **(2)** Als besondere Umstände werden mit je einem Punkt berücksichtigt:
-  - **1.** die Erfüllung einer Dienstpflicht nach Artikel 12a Absatz 1 oder 2 des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) für die Bundesrepublik Deutschland,
-  - **2.** eine Tätigkeit von mindestens einem Jahr als Entwicklungshelfer im Sinne des [Entwicklungshelfer-Gesetzes](https://www.revosax.sachsen.de/federal_laws/144/redirect) vom 18. Juni 1969 (BGBl. I S. 549), das zuletzt durch Artikel 6 Absatz 13 des Gesetzes vom 23. Mai 2017 (BGBl. I S. 1228) geändert worden ist, in der jeweils geltenden Fassung,
-  - **3.** die Ableistung eines freiwilligen sozialen oder freiwilligen ökologischen Jahres nach dem [Jugendfreiwilligendienstegesetz](https://www.revosax.sachsen.de/federal_laws/597/redirect) vom 16. Mai 2008 (BGBl. I S. 842), das zuletzt durch Artikel 80 des Gesetzes vom 20. August 2021 (BGBl. I S. 3932) geändert worden ist, in der jeweils geltenden Fassung,
-  - **4.** die Ableistung eines mindestens einjährigen freiwilligen Dienstes vergleichbar einer Vollzeitbeschäftigung nach dem [Bundesfreiwilligendienstgesetz](https://www.revosax.sachsen.de/federal_laws/770/redirect) vom 28. April 2011 (BGBl. I S. 687), das zuletzt durch Artikel 50 des Gesetzes vom 12. Dezember 2019 (BGBl. I S. 2652) geändert worden ist, in der jeweils geltenden Fassung,
+  - **1.** die Erfüllung einer Dienstpflicht nach Artikel 12a Absatz 1 oder 2 des [Grundgesetzes](../../laws/germany/gg.md) für die Bundesrepublik Deutschland,
+  - **2.** eine Tätigkeit von mindestens einem Jahr als Entwicklungshelfer im Sinne des [Entwicklungshelfer-Gesetzes](../../laws/germany/ehfg.md) vom 18. Juni 1969 (BGBl. I S. 549), das zuletzt durch Artikel 6 Absatz 13 des Gesetzes vom 23. Mai 2017 (BGBl. I S. 1228) geändert worden ist, in der jeweils geltenden Fassung,
+  - **3.** die Ableistung eines freiwilligen sozialen oder freiwilligen ökologischen Jahres nach dem [Jugendfreiwilligendienstegesetz](../../laws/germany/jfdg.md) vom 16. Mai 2008 (BGBl. I S. 842), das zuletzt durch Artikel 80 des Gesetzes vom 20. August 2021 (BGBl. I S. 3932) geändert worden ist, in der jeweils geltenden Fassung,
+  - **4.** die Ableistung eines mindestens einjährigen freiwilligen Dienstes vergleichbar einer Vollzeitbeschäftigung nach dem [Bundesfreiwilligendienstgesetz](../../laws/germany/bfdg.md) vom 28. April 2011 (BGBl. I S. 687), das zuletzt durch Artikel 50 des Gesetzes vom 12. Dezember 2019 (BGBl. I S. 2652) geändert worden ist, in der jeweils geltenden Fassung,
   - **5.** eine gesetzliche oder sittliche Verpflichtung, einer minderjährigen oder nicht erwerbsfähigen Person Unterhalt zu leisten,
-  - **6.** eine Schwerbehinderung oder eine der Schwerbehinderung gleichgestellte Behinderung im Sinne des § 2 Absatz 2 und 3 des Neunten Buches Sozialgesetzbuch, wobei der hierfür erforderliche Nachweis zu führen ist durch die Vorlage des Ausweises nach § 152 Absatz 5 des Neunten Buches Sozialgesetzbuch oder eines Gleichstellungsbescheides der Bundesagentur für Arbeit nach § 151 Absatz 2 Satz 1 des [Neunten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect),
+  - **6.** eine Schwerbehinderung oder eine der Schwerbehinderung gleichgestellte Behinderung im Sinne des § 2 Absatz 2 und 3 des Neunten Buches Sozialgesetzbuch, wobei der hierfür erforderliche Nachweis zu führen ist durch die Vorlage des Ausweises nach § 152 Absatz 5 des Neunten Buches Sozialgesetzbuch oder eines Gleichstellungsbescheides der Bundesagentur für Arbeit nach § 151 Absatz 2 Satz 1 des [Neunten Buches Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md),
   - **7.** je sechs Monate Wartezeit seit Ende der Bewerbungsfrist, in der die Bewerbung erfolgt ist, zum Einstellungstermin nach § 60 Absatz 1 Nummer 2.
 - **(3)** <sup>1</sup>Eine durch eine Notenverbesserung oder aus anderen Gründen erhöhte Gesamtpunktzahl in der Ersten Juristischen Prüfung und Umstände nach Absatz 2 Nummer 1 bis 6, die nicht bereits Bestandteil der ursprünglichen Bewerbung waren, werden erstmalig berücksichtigt, wenn sie spätestens bis zum Ende der für den jeweiligen Einstellungstermin geltenden Bewerbungsfrist nach § 60 Absatz 1 Nummer 2 oder der im Einzelfall gesetzten Nachfrist mit beglaubigter Abschrift nachgewiesen worden sind. <sup>2</sup>Wartezeiten nach Absatz 2 Nummer 7 werden berücksichtigt, wenn sie zwei Monate vor dem Einstellungstermin erreicht worden sind.
 
 #### § 63 Ranggleichheit
 
-- **(1)** Haben Bewerberinnen oder Bewerber denselben Rang, entscheidet für die Auswahl die Gesamtpunktzahl in der Ersten Juristischen Prüfung nach § 2 Absatz 1 der [Verordnung über eine Noten- und Punkteskala für die erste und zweite juristische Prüfung](https://www.revosax.sachsen.de/federal_laws/464/redirect).
+- **(1)** Haben Bewerberinnen oder Bewerber denselben Rang, entscheidet für die Auswahl die Gesamtpunktzahl in der Ersten Juristischen Prüfung nach § 2 Absatz 1 der [Verordnung über eine Noten- und Punkteskala für die erste und zweite juristische Prüfung](../../regulations/germany/jurprnotskv.md).
 - **(2)** <sup>1</sup>Verbleiben hiernach gleichstehende Bewerberinnen oder Bewerber, so entscheidet unter ihnen das frühere Geburtsdatum. <sup>2</sup>Sind sie gleich alt, entscheidet das Los.
 
 #### § 64 Härtefälle
@@ -777,37 +777,37 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **4.** Hilfstätigkeiten
   - Die Vergütung von Hilfstätigkeiten bei den juristischen Prüfungen
-  - **a)** entspricht für die Prüfungsaufsicht je Stunde Bearbeitungszeit der Höhe des jeweils geltenden Mindestlohns gemäß § 1 Absatz 2 des [Mindestlohngesetzes](https://www.revosax.sachsen.de/federal_laws/989/redirect) vom 11. August 2014 (BGBl. I S. 1348), das zuletzt durch Artikel 1 des Gesetzes vom 28. Juni 2022 (BGBl. I S. 969) geändert worden ist, in der jeweils geltenden Fassung,
+  - **a)** entspricht für die Prüfungsaufsicht je Stunde Bearbeitungszeit der Höhe des jeweils geltenden Mindestlohns gemäß § 1 Absatz 2 des [Mindestlohngesetzes](../../laws/germany/milog.md) vom 11. August 2014 (BGBl. I S. 1348), das zuletzt durch Artikel 1 des Gesetzes vom 28. Juni 2022 (BGBl. I S. 969) geändert worden ist, in der jeweils geltenden Fassung,
   - **b)** beträgt für die Prüfungsaushilfen je Prüfungstag 10 Euro.
 
 - **5.** Sonstige Bestimmungen
   - **a)** Für die aufgrund der Mitwirkung an den juristischen Prüfungen notwendigen Reisen werden Reisekosten erstattet wie bei Dienstreisen im Hauptamt entsprechend dem [Sächsischen Reisekostengesetzes](../../state-laws/germany/sn-10536-saechsisches-reisekostengesetz.md), auch in Verbindung mit der [Verordnung des Sächsischen Staatsministeriums der Finanzen zur Anpassung der in § 5 des Sächsischen Reisekostengesetzes festgesetzten Beträge der Wegstreckenentschädigung](./sn-12885-vo-anpassung-betraege-nach-5-saechsrkg.md) vom 3. Juli 2013 (SächsGVBl. S. 566), in der jeweils geltenden Fassung.
   - **b)** Alle sonstigen mit der Tätigkeit verbundenen allgemeinen Aufwendungen werden mit der Vergütung abgegolten.
 
-- **1** § 7 geändert durch [Verordnung vom 2. Juli 2025](https://www.revosax.sachsen.de/vorschrift/21285) (SächsGVBl. S. 307)
+- **1** § 7 geändert durch [Verordnung vom 2. Juli 2025](./sn-21285-aend-saechsjapo.md) (SächsGVBl. S. 307)
 
-- **2** § 11 geändert durch [Verordnung vom 2. Juli 2025](https://www.revosax.sachsen.de/vorschrift/21285) (SächsGVBl. S. 307)
+- **2** § 11 geändert durch [Verordnung vom 2. Juli 2025](./sn-21285-aend-saechsjapo.md) (SächsGVBl. S. 307)
 
-- **3** § 22 geändert durch [Verordnung vom 2. Juli 2025](https://www.revosax.sachsen.de/vorschrift/21285) (SächsGVBl. S. 307)
+- **3** § 22 geändert durch [Verordnung vom 2. Juli 2025](./sn-21285-aend-saechsjapo.md) (SächsGVBl. S. 307)
 
-- **4** § 26 geändert durch [Verordnung vom 2. Juli 2025](https://www.revosax.sachsen.de/vorschrift/21285) (SächsGVBl. S. 307)
+- **4** § 26 geändert durch [Verordnung vom 2. Juli 2025](./sn-21285-aend-saechsjapo.md) (SächsGVBl. S. 307)
 
-- **5** § 29 geändert durch [Verordnung vom 2. Juli 2025](https://www.revosax.sachsen.de/vorschrift/21285) (SächsGVBl. S. 307)
+- **5** § 29 geändert durch [Verordnung vom 2. Juli 2025](./sn-21285-aend-saechsjapo.md) (SächsGVBl. S. 307)
 
-- **6** § 31 geändert durch [Verordnung vom 2. Juli 2025](https://www.revosax.sachsen.de/vorschrift/21285) (SächsGVBl. S. 307)
+- **6** § 31 geändert durch [Verordnung vom 2. Juli 2025](./sn-21285-aend-saechsjapo.md) (SächsGVBl. S. 307)
 
-- **7** § 32 geändert durch [Verordnung vom 23. Dezember 2022](https://www.revosax.sachsen.de/vorschrift/19830) (SächsGVBl. S. 767)
+- **7** § 32 geändert durch [Verordnung vom 23. Dezember 2022](./sn-19830-aend-saechsjapo.md) (SächsGVBl. S. 767)
 
 - **8** § 35 geändert durch [Artikel 6 der Verordnung vom 4. Juni 2024](https://www.revosax.sachsen.de/vorschrift/20866#a6) (SächsGVBl. S. 525)
 
-- **9** § 36a eingefügt durch [Verordnung vom 23. Dezember 2022](https://www.revosax.sachsen.de/vorschrift/19830) (SächsGVBl. S. 767)
+- **9** § 36a eingefügt durch [Verordnung vom 23. Dezember 2022](./sn-19830-aend-saechsjapo.md) (SächsGVBl. S. 767)
 
-- **10** § 47 geändert durch [Verordnung vom 2. Juli 2025](https://www.revosax.sachsen.de/vorschrift/21285) (SächsGVBl. S. 307)
+- **10** § 47 geändert durch [Verordnung vom 2. Juli 2025](./sn-21285-aend-saechsjapo.md) (SächsGVBl. S. 307)
 
-- **11** § 50 geändert durch [Verordnung vom 2. Juli 2025](https://www.revosax.sachsen.de/vorschrift/21285) (SächsGVBl. S. 307)
+- **11** § 50 geändert durch [Verordnung vom 2. Juli 2025](./sn-21285-aend-saechsjapo.md) (SächsGVBl. S. 307)
 
-- **12** § 56 geändert durch [Verordnung vom 2. Juli 2025](https://www.revosax.sachsen.de/vorschrift/21285) (SächsGVBl. S. 307)
+- **12** § 56 geändert durch [Verordnung vom 2. Juli 2025](./sn-21285-aend-saechsjapo.md) (SächsGVBl. S. 307)
 
-- **13** § 66 geändert durch [Verordnung vom 6. Juli 2022](https://www.revosax.sachsen.de/vorschrift/19681) (SächsGVBl. S. 460) und durch [Verordnung vom 23. Dezember 2022](https://www.revosax.sachsen.de/vorschrift/19830) (SächsGVBl. S. 767)
+- **13** § 66 geändert durch [Verordnung vom 6. Juli 2022](./sn-19681-aend-saechsjapo.md) (SächsGVBl. S. 460) und durch [Verordnung vom 23. Dezember 2022](./sn-19830-aend-saechsjapo.md) (SächsGVBl. S. 767)
 
-- **14** Anlage geändert durch [Verordnung vom 23. Dezember 2022](https://www.revosax.sachsen.de/vorschrift/19830) (SächsGVBl. S. 767) und durch [Verordnung vom 2. Juli 2025](https://www.revosax.sachsen.de/vorschrift/21285) (SächsGVBl. S. 307)
+- **14** Anlage geändert durch [Verordnung vom 23. Dezember 2022](./sn-19830-aend-saechsjapo.md) (SächsGVBl. S. 767) und durch [Verordnung vom 2. Juli 2025](./sn-21285-aend-saechsjapo.md) (SächsGVBl. S. 307)

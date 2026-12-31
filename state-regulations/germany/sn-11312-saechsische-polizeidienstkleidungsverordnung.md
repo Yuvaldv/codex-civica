@@ -49,7 +49,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 4  Steuerfreiheit
 
-- Die Auszahlung des Guthabens auf dem persönlichen Bekleidungskonto und der Dienstkleidungszuschuss werden als Dienstaufwandsentschädigung gewährt und sind steuerfrei nach § 3 Nr. 12 Satz 1 des [Einkommensteuergesetzes](https://www.revosax.sachsen.de/federal_laws/157/redirect) ([EStG](https://www.revosax.sachsen.de/federal_laws/157/redirect)) in der Fassung der Bekanntmachung vom 8. Oktober 2009 (BGBl. I S. 3366), in der jeweils geltenden Fassung.
+- Die Auszahlung des Guthabens auf dem persönlichen Bekleidungskonto und der Dienstkleidungszuschuss werden als Dienstaufwandsentschädigung gewährt und sind steuerfrei nach § 3 Nr. 12 Satz 1 des [Einkommensteuergesetzes](../../laws/germany/estg.md) ([EStG](../../laws/germany/estg.md)) in der Fassung der Bekanntmachung vom 8. Oktober 2009 (BGBl. I S. 3366), in der jeweils geltenden Fassung.
 
 ### § 5  (aufgehoben)<sup>3</sup>
 
@@ -58,6 +58,6 @@ generated_by: "pipeline/germany/saxony.py"
 - <sup>1</sup>Diese Verordnung tritt am Tage nach ihrer Verkündung in Kraft. <sup>2</sup>Gleichzeitig tritt die [Verordnung des Sächsischen Staatsministeriums des Innern über Dienstkleidung und Kleidergeld der Polizeibeamten (Polizeidienstkleidungsverordnung – PolDKlVO)](https://www.revosax.sachsen.de/Text.link?stid=4505) vom 20. Oktober 1998 (SächsGVBl. 1999 S. 2), zuletzt geändert durch Artikel 4 der Verordnung vom 24. Oktober 2003 (SächsGVBl. S. 623, 625) und durch Verordnung vom 28. April 2003 (SächsGVBl. S. 142), außer Kraft.
 - Dresden, den 15. Februar 2010
 - Der Staatsminister des Innern <br/> Markus Ulbig
-  - **1** § 2 geändert durch [Verordnung vom 11. Dezember 2018](https://www.revosax.sachsen.de/vorschrift/17971) (SächsGVBl. S. 824)
-  - **2** § 3 geändert durch [Verordnung vom 11. Dezember 2018](https://www.revosax.sachsen.de/vorschrift/17971) (SächsGVBl. S. 824)
-  - **3** § 5 aufgehoben durch [Verordnung vom 11. Dezember 2018](https://www.revosax.sachsen.de/vorschrift/17971) (SächsGVBl. S. 824)
+  - **1** § 2 geändert durch [Verordnung vom 11. Dezember 2018](./sn-17971-aend-saechspoldklvo.md) (SächsGVBl. S. 824)
+  - **2** § 3 geändert durch [Verordnung vom 11. Dezember 2018](./sn-17971-aend-saechspoldklvo.md) (SächsGVBl. S. 824)
+  - **3** § 5 aufgehoben durch [Verordnung vom 11. Dezember 2018](./sn-17971-aend-saechspoldklvo.md) (SächsGVBl. S. 824)

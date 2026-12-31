@@ -54,7 +54,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **c)** Die bei der Zentralen Anlaufstelle für Opfer von Rechtsextremismus und Antisemitismus tätigen Staatsanwältinnen und Staatsanwälte fungieren auch als Ansprechpersonen für diejenigen Funktionsträgerinnen und Funktionsträger sowie haupt- und ehrenamtlich engagierten Bürgerinnen und Bürger, die wegen ihrer politischen Aktivität oder ihres Engagements für das Gemeinwohl zu Opfern von Anfeindungen, Hetze und Gewalt geworden sind oder werden können.
 
-- **d)** Die bei der Zentralen Anlaufstelle für Opfer von Rechtsextremismus und Antisemitismus tätigen Staatsanwältinnen und Staatsanwälte sind zu Neutralität und Objektivität verpflichtet. Es ist ihnen verwehrt, Rechtsdienstleistungen im Sinne von § 2 Absatz 1 des [Rechtsdienstleistungsgesetzes](https://www.revosax.sachsen.de/federal_laws/1015/redirect) anzubieten.
+- **d)** Die bei der Zentralen Anlaufstelle für Opfer von Rechtsextremismus und Antisemitismus tätigen Staatsanwältinnen und Staatsanwälte sind zu Neutralität und Objektivität verpflichtet. Es ist ihnen verwehrt, Rechtsdienstleistungen im Sinne von § 2 Absatz 1 des [Rechtsdienstleistungsgesetzes](../../laws/germany/rdg.md) anzubieten.
 
 - **e)** Das Nähere zur Organisation der Zentralen Anlaufstelle für Opfer von Rechtsextremismus und Antisemitismus und zur Wahrnehmung der in den Buchstaben b und c genannten Aufgaben bestimmt die Generalstaatsanwaltschaft.
 
@@ -67,13 +67,13 @@ generated_by: "pipeline/germany/saxony.py"
 ### 8\. Bearbeitung von Verfahren
 
 - **a)** Der Zentralstelle Extremismus Sachsen wird die Bearbeitung von Verfahren zugewiesen
-  - **aa)** wegen Straftaten, die vom Generalbundesanwalt beim Bundesgerichtshof gemäß § 142a Absatz 2 des [Gerichtsverfassungsgesetzes](https://www.revosax.sachsen.de/federal_laws/218/redirect) abgegeben werden,
-  - **bb)** wegen terroristisch oder extremistisch motivierter Straftaten, die vom Generalbundesanwalt beim Bundesgerichtshof gemäß § 142a Absatz 4 des [Gerichtsverfassungsgesetzes](https://www.revosax.sachsen.de/federal_laws/218/redirect) abgegeben werden,
-  - **cc)** wegen Straftaten nach § 109h des [Strafgesetzbuches](https://www.revosax.sachsen.de/federal_laws/372/redirect), wenn diese zugunsten einer ausländischen terroristischen oder extremistischen Vereinigung begangen wurden,
-  - **dd)** wegen Straftaten nach § 89c des Strafgesetzbuches und wegen zum Zweck der Terrorismusfinanzierung begangener Straftaten nach § 261 des [Strafgesetzbuches](https://www.revosax.sachsen.de/federal_laws/372/redirect),
+  - **aa)** wegen Straftaten, die vom Generalbundesanwalt beim Bundesgerichtshof gemäß § 142a Absatz 2 des [Gerichtsverfassungsgesetzes](../../laws/germany/gvg.md) abgegeben werden,
+  - **bb)** wegen terroristisch oder extremistisch motivierter Straftaten, die vom Generalbundesanwalt beim Bundesgerichtshof gemäß § 142a Absatz 4 des [Gerichtsverfassungsgesetzes](../../laws/germany/gvg.md) abgegeben werden,
+  - **cc)** wegen Straftaten nach § 109h des [Strafgesetzbuches](../../laws/germany/stgb.md), wenn diese zugunsten einer ausländischen terroristischen oder extremistischen Vereinigung begangen wurden,
+  - **dd)** wegen Straftaten nach § 89c des Strafgesetzbuches und wegen zum Zweck der Terrorismusfinanzierung begangener Straftaten nach § 261 des [Strafgesetzbuches](../../laws/germany/stgb.md),
   - **ee)** wegen anderer terroristisch, extremistisch oder politisch motivierter Straftaten mit besonderer Bedeutung und
   - **ff)** gegen von der Polizei als Gefährderin oder Gefährder eingestufte Personen.
-    - In den in Satz 1 Doppelbuchstabe ff genannten Fällen gilt dies nicht, wenn kein innerer Zusammenhang zwischen der Straftat und den Umständen, wegen derer die Einstufung der Person als Gefährderin oder Gefährder erfolgt ist, vorliegt und die Zentralstelle Extremismus Sachsen die Übernahme des Verfahrens ablehnt oder es an die örtlich zuständige Staatsanwaltschaft abgibt. Für die Übernahme der Bearbeitung von Verfahren durch die Zentralstelle Extremismus Sachsen genügt es, dass zureichende tatsächliche Anhaltspunkte für die in Satz 1 genannten Straftaten gegeben sind. § 145 Absatz 1 des [Gerichtsverfassungsgesetzes](https://www.revosax.sachsen.de/federal_laws/218/redirect) bleibt unberührt.
+    - In den in Satz 1 Doppelbuchstabe ff genannten Fällen gilt dies nicht, wenn kein innerer Zusammenhang zwischen der Straftat und den Umständen, wegen derer die Einstufung der Person als Gefährderin oder Gefährder erfolgt ist, vorliegt und die Zentralstelle Extremismus Sachsen die Übernahme des Verfahrens ablehnt oder es an die örtlich zuständige Staatsanwaltschaft abgibt. Für die Übernahme der Bearbeitung von Verfahren durch die Zentralstelle Extremismus Sachsen genügt es, dass zureichende tatsächliche Anhaltspunkte für die in Satz 1 genannten Straftaten gegeben sind. § 145 Absatz 1 des [Gerichtsverfassungsgesetzes](../../laws/germany/gvg.md) bleibt unberührt.
 
 - **b)** Die Zuweisung nach Buchstabe a umfasst die Bearbeitung in jedem Stadium des Verfahrens und erstreckt sich auf sämtliche Straftaten und Ordnungswidrigkeiten, wenn diese Gegenstand desselben Verfahrens sind. Die Zentralstelle Extremismus Sachsen kann Verfahren oder Verfahrensteile wegen Straftaten und Ordnungswidrigkeiten, deren Bearbeitung ihr nicht nach Buchstabe a zugewiesen ist, an die zuständige Staatsanwaltschaft abgeben. Die Zentralstelle Extremismus Sachsen kann die Staatsanwaltschaft, die für die Bearbeitung des Verfahrens zuständig gewesen wäre, um die Vornahme einzelner Amtshandlungen ersuchen. Hiervon umfasst ist insbesondere die Wahrnehmung der Sitzungsvertretung in der Hauptverhandlung. Die Zentralstelle Extremismus Sachsen kann ein Verfahren zur Strafvollstreckung an die Staatsanwaltschaft abgeben, die für das Ermittlungsverfahren zuständig gewesen wäre.
 
@@ -89,8 +89,8 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **c)** Unabhängig von zureichenden tatsächlichen Anhaltspunkten für eine in Nummer 8 Buchstabe a Satz 1 genannte Straftat, unterrichtet eine Staatsanwaltschaft die Zentralstelle Extremismus Sachsen unverzüglich fernmündlich oder elektronisch, wenn ihr Hinweise bekannt werden auf
   - **aa)** einen geplanten Anschlag mit terroristischem, extremistischem oder anderem politisch motivierten Hintergrund,
-  - **bb)** die Beteiligung einer Person an einer terroristischen Vereinigung im Sinne von § 129a des Strafgesetzbuches, auch in Verbindung mit § 129b des [Strafgesetzbuches](https://www.revosax.sachsen.de/federal_laws/372/redirect),
-  - **cc)** die Vorbereitung einer Straftat nach den §§ 89a bis 89c und 91 des [Strafgesetzbuches](https://www.revosax.sachsen.de/federal_laws/372/redirect) oder
+  - **bb)** die Beteiligung einer Person an einer terroristischen Vereinigung im Sinne von § 129a des Strafgesetzbuches, auch in Verbindung mit § 129b des [Strafgesetzbuches](../../laws/germany/stgb.md),
+  - **cc)** die Vorbereitung einer Straftat nach den §§ 89a bis 89c und 91 des [Strafgesetzbuches](../../laws/germany/stgb.md) oder
   - **dd)** eine Amoktat.
 
 ## IV. Außerkrafttreten

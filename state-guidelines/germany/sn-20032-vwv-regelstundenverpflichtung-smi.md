@@ -139,7 +139,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **36.** Fachhochschullehrenden ohne hinreichende Lehrerfahrung kann die Rektorin oder der Rektor im Benehmen mit der jeweiligen Fachbereichsleitung im ersten Jahr ihrer Tätigkeit eine Ermäßigung der Regelstundenverpflichtung von bis zu 20 Prozent zur fachlichen und fachdidaktischen Einarbeitung gewähren. Satz 1 gilt entsprechend für Fachhochschullehrende, denen ein neues Lehrgebiet übertragen wird.
 
-- **37.** Die Regelstundenverpflichtung von schwerbehinderten Fachhochschullehrenden nach dem [Neunten Buch Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect) vom 23. Dezember 2016 (BGBl. I S. 3234), das zuletzt durch Artikel 4 des Gesetzes vom 20. Dezember 2022 (BGBl. I S. 2560) geändert worden ist, in der jeweils geltenden Fassung, kann die Rektorin oder der Rektor im Benehmen mit der jeweiligen Fachbereichs- oder Abteilungsleitung wie folgt ermäßigen:
+- **37.** Die Regelstundenverpflichtung von schwerbehinderten Fachhochschullehrenden nach dem [Neunten Buch Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md) vom 23. Dezember 2016 (BGBl. I S. 3234), das zuletzt durch Artikel 4 des Gesetzes vom 20. Dezember 2022 (BGBl. I S. 2560) geändert worden ist, in der jeweils geltenden Fassung, kann die Rektorin oder der Rektor im Benehmen mit der jeweiligen Fachbereichs- oder Abteilungsleitung wie folgt ermäßigen:
   - **a)** bei einem Grad der Behinderung von mindestens 50 um bis zu 12 Prozent,
   - **b)** bei einem Grad der Behinderung von mindestens 70 um bis zu 18 Prozent,
   - **c)** bei einem Grad der Behinderung von mindestens 90 um bis zu 25 Prozent.

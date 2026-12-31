@@ -36,7 +36,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **2.7** Finanzielle Leistungsfähigkeit
   - **3** In-Kraft-Treten
   - **1** Erteilung einer Erlaubnis zur Aufsuchung bergfreier Bodenschätze
-    - Für die Erteilung einer Erlaubnis zur Aufsuchung bergfreier Bodenschätze sind die nachfolgenden Angaben und Unterlagen erforderlich. Der Antrag ist bei dem für die Erteilung zuständigen Sächsischen Oberbergamt einzureichen. Die angegebenen Paragrafen beziehen sich auf die Bestimmungen des [Bundesberggesetzes](https://www.revosax.sachsen.de/federal_laws/81/redirect) vom 13. August 1980 (BGBl. I S. 1310), zuletzt geändert durch Artikel 123 der Verordnung vom 25. November 2003 (BGBl. I S. 2304, 2318):
+    - Für die Erteilung einer Erlaubnis zur Aufsuchung bergfreier Bodenschätze sind die nachfolgenden Angaben und Unterlagen erforderlich. Der Antrag ist bei dem für die Erteilung zuständigen Sächsischen Oberbergamt einzureichen. Die angegebenen Paragrafen beziehen sich auf die Bestimmungen des [Bundesberggesetzes](../../laws/germany/bbergg.md) vom 13. August 1980 (BGBl. I S. 1310), zuletzt geändert durch Artikel 123 der Verordnung vom 25. November 2003 (BGBl. I S. 2304, 2318):
   - **1.1** Antragsteller
     - Firmenbezeichnung und -sitz, Geschäftsführung, Handelsregisterauszug.
   - **1.2** Art der Bodenschätze

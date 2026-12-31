@@ -22,7 +22,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 1 Zustimmung zum Staatsvertrag
 
-- <sup>1</sup>Dem am 5. März 2025 unterzeichneten Staatsvertrag zur Aufgabenerfüllung nach dem [Barrierefreiheitsstärkungsgesetz](https://www.revosax.sachsen.de/federal_laws/1203/redirect) wird zugestimmt. <sup>2</sup>Der [Staatsvertrag](./sn-21222-stv-barrierefreiheitsstaerkungsgesetz.md) wird nachstehend veröffentlicht.
+- <sup>1</sup>Dem am 5. März 2025 unterzeichneten Staatsvertrag zur Aufgabenerfüllung nach dem [Barrierefreiheitsstärkungsgesetz](../../laws/germany/bfsg.md) wird zugestimmt. <sup>2</sup>Der [Staatsvertrag](./sn-21222-stv-barrierefreiheitsstaerkungsgesetz.md) wird nachstehend veröffentlicht.
 
 ### Artikel 2 Inkrafttreten, Bekanntmachung
 

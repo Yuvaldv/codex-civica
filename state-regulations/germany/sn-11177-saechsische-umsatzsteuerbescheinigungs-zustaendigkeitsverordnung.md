@@ -27,7 +27,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1
 
-- **(1)** Zuständige Landesbehörden für Bescheinigungen nach § 4 Nummer 20 Buchstabe a Satz 2 und 3 des [Umsatzsteuergesetzes](https://www.revosax.sachsen.de/federal_laws/411/redirect) sind
+- **(1)** Zuständige Landesbehörden für Bescheinigungen nach § 4 Nummer 20 Buchstabe a Satz 2 und 3 des [Umsatzsteuergesetzes](../../laws/germany/ustg_1980.md) sind
   - **1.** die Landesdirektion Sachsen,
     - **a)** für Theater, Orchester, Kammermusikensembles und Chöre,
     - **b)** für Büchereien und Archive,
@@ -35,11 +35,11 @@ generated_by: "pipeline/germany/saxony.py"
     - **d)** für Bühnenregisseure und Bühnenchoreographen,
   - **2.** der Staatsbetrieb Staatliche Kunstsammlung Dresden – Sächsische Landesstelle für Museumswesen für Museen,
   - **3.** das Landesamt für Denkmalpflege für Denkmäler der Bau- und Gartenkunst.
-- **(2)** Für eine ausländische Einrichtung, für die eine gültige Bescheinigung nicht oder nicht mehr vorliegt, gilt die Zuständigkeitsregelung nach Absatz 1, soweit sie im Freistaat Sachsen erstmalig innerhalb des Inlands im Sinne des § 1 Absatz 2 Satz 1 des [Umsatzsteuergesetzes](https://www.revosax.sachsen.de/federal_laws/411/redirect) tätig wird.<sup>2</sup>
+- **(2)** Für eine ausländische Einrichtung, für die eine gültige Bescheinigung nicht oder nicht mehr vorliegt, gilt die Zuständigkeitsregelung nach Absatz 1, soweit sie im Freistaat Sachsen erstmalig innerhalb des Inlands im Sinne des § 1 Absatz 2 Satz 1 des [Umsatzsteuergesetzes](../../laws/germany/ustg_1980.md) tätig wird.<sup>2</sup>
 
 ### § 2
 
-- <sup>1</sup>Zuständige Landesbehörden für Bescheinigungen nach § 4 Nummer 21 Buchstabe a Doppelbuchstabe bb des [Umsatzsteuergesetzes](https://www.revosax.sachsen.de/federal_laws/411/redirect) sind:
+- <sup>1</sup>Zuständige Landesbehörden für Bescheinigungen nach § 4 Nummer 21 Buchstabe a Doppelbuchstabe bb des [Umsatzsteuergesetzes](../../laws/germany/ustg_1980.md) sind:
   - **1.** das Landesamt für Schule und Bildung für Einrichtungen, die Bildungsleistungen im Bereich bildende Kunst, Musik, Schauspiel oder Bühnentanz erbringen,
   - **2.** das Landesamt für Umwelt, Landwirtschaft und Geologie für land- und hauswirtschaftliche Einrichtungen, die im Geschäftsbereich des Staatsministeriums für Umwelt und Landwirtschaft liegen oder Bildungsleistungen im Bereich der Land- und Hauswirtschaft erbringen,
   - **3.** der Staatsbetrieb Sachsenforst für forstliche Einrichtungen, die im Geschäftsbereich des Staatsministeriums für Umwelt und Landwirtschaft liegen oder Bildungsleistungen im forstlichen Bereich erbringen,
@@ -63,6 +63,6 @@ generated_by: "pipeline/germany/saxony.py"
 - Der Staatsminister für Wirtschaft, Arbeit und Verkehr <br/> Sven Morlok
 - Die Staatsministerin für Soziales und Verbraucherschutz <br/> Christine Clauß
 - Der Staatsminister für Umwelt und Landwirtschaft <br/> Frank Kupfer
-  - **1** Überschrift geändert durch [Verordnung vom 27. August 2013](https://www.revosax.sachsen.de/Text.link?stid=200043) (SächsGVBl. S. 783) und durch [Verordnung vom 18. November 2025](https://www.revosax.sachsen.de/vorschrift/21423) (SächsGVBl. S. 432)
-  - **2** § 1 geändert durch [Verordnung vom 27. August 2013](https://www.revosax.sachsen.de/Text.link?stid=200043) (SächsGVBl. S. 783) und durch [Verordnung vom 11. Oktober 2016](https://www.revosax.sachsen.de/vorschrift/17004) (SächsGVBl. S. 466) und durch [Verordnung vom 18. November 2025](https://www.revosax.sachsen.de/vorschrift/21423) (SächsGVBl. S. 432)
-  - **3** § 2 ersetzt durch [Verordnung vom 18. November 2025](https://www.revosax.sachsen.de/vorschrift/21423) (SächsGVBl. S. 432)
+  - **1** Überschrift geändert durch [Verordnung vom 27. August 2013](https://www.revosax.sachsen.de/Text.link?stid=200043) (SächsGVBl. S. 783) und durch [Verordnung vom 18. November 2025](./sn-21423-aend-saechsustzuvo.md) (SächsGVBl. S. 432)
+  - **2** § 1 geändert durch [Verordnung vom 27. August 2013](https://www.revosax.sachsen.de/Text.link?stid=200043) (SächsGVBl. S. 783) und durch [Verordnung vom 11. Oktober 2016](./sn-17004-aend-saechsuszzuvo.md) (SächsGVBl. S. 466) und durch [Verordnung vom 18. November 2025](./sn-21423-aend-saechsustzuvo.md) (SächsGVBl. S. 432)
+  - **3** § 2 ersetzt durch [Verordnung vom 18. November 2025](./sn-21423-aend-saechsustzuvo.md) (SächsGVBl. S. 432)

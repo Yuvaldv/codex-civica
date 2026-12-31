@@ -20,12 +20,12 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Vom 26. März 2018
 
-- Zuständige Behörde im Sinne von § 50 Nummer 8 und 9 des [Geldwäschegesetzes](https://www.revosax.sachsen.de/federal_laws/768/redirect) vom 23. Juni 2017 (BGBl. I S. 1822), das durch Artikel 23 des Gesetzes vom 23. Juni 2017 (BGBl. I S. 1822) geändert worden ist, in der jeweils geltenden Fassung, ist für die verpflichteten
-  - **1.** Finanzunternehmen nach § 2 Absatz 1 Nummer 6 des [Geldwäschegesetzes](https://www.revosax.sachsen.de/federal_laws/768/redirect),
-  - **2.** Versicherungsvermittler nach § 2 Absatz 1 Nummer 8 des [Geldwäschegesetzes](https://www.revosax.sachsen.de/federal_laws/768/redirect),
-  - **3.** Dienstleister für Gesellschaften und für Treuhandvermögen oder Treuhänder nach § 2 Absatz 1 Nummer 13 des [Geldwäschegesetzes](https://www.revosax.sachsen.de/federal_laws/768/redirect),
-  - **4.** Immobilienmakler nach § 2 Absatz 1 Nummer 14 des [Geldwäschegesetzes](https://www.revosax.sachsen.de/federal_laws/768/redirect),
-  - **5.** Veranstalter und Vermittler von Glücksspielen nach § 2 Absatz 1 Nummer 15 des [Geldwäschegesetzes](https://www.revosax.sachsen.de/federal_laws/768/redirect) und
-  - **6.** Güterhändler nach § 2 Absatz 1 Nummer 16 des [Geldwäschegesetzes](https://www.revosax.sachsen.de/federal_laws/768/redirect)
+- Zuständige Behörde im Sinne von § 50 Nummer 8 und 9 des [Geldwäschegesetzes](../../laws/germany/gwg_2017.md) vom 23. Juni 2017 (BGBl. I S. 1822), das durch Artikel 23 des Gesetzes vom 23. Juni 2017 (BGBl. I S. 1822) geändert worden ist, in der jeweils geltenden Fassung, ist für die verpflichteten
+  - **1.** Finanzunternehmen nach § 2 Absatz 1 Nummer 6 des [Geldwäschegesetzes](../../laws/germany/gwg_2017.md),
+  - **2.** Versicherungsvermittler nach § 2 Absatz 1 Nummer 8 des [Geldwäschegesetzes](../../laws/germany/gwg_2017.md),
+  - **3.** Dienstleister für Gesellschaften und für Treuhandvermögen oder Treuhänder nach § 2 Absatz 1 Nummer 13 des [Geldwäschegesetzes](../../laws/germany/gwg_2017.md),
+  - **4.** Immobilienmakler nach § 2 Absatz 1 Nummer 14 des [Geldwäschegesetzes](../../laws/germany/gwg_2017.md),
+  - **5.** Veranstalter und Vermittler von Glücksspielen nach § 2 Absatz 1 Nummer 15 des [Geldwäschegesetzes](../../laws/germany/gwg_2017.md) und
+  - **6.** Güterhändler nach § 2 Absatz 1 Nummer 16 des [Geldwäschegesetzes](../../laws/germany/gwg_2017.md)
 
 - die Landesdirektion Sachsen.

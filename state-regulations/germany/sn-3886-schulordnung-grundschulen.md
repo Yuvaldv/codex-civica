@@ -217,7 +217,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(4)** Grundlage der Leistungsbewertung in einem Unterrichtsfach sind alle vom Schüler im Zusammenhang mit dem Unterricht erbrachten schriftlichen, mündlichen und praktischen Leistungen.
 - **(5)** Für Schüler,
   - **1.** bei denen sonderpädagogischer Förderbedarf festgestellt ist und die inklusiv unterrichtet werden,
-  - **2.** die im Sinne des § 2 Absatz 1 des [Neunten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect) vom 23. Dezember 2016 (BGBl. I S. 3234), das zuletzt durch Artikel 17 des Gesetzes vom 9. Juni 2021 (BGBl. I S. 1614) geändert worden ist, in der jeweils geltenden Fassung, behindert sind oder
+  - **2.** die im Sinne des § 2 Absatz 1 des [Neunten Buches Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md) vom 23. Dezember 2016 (BGBl. I S. 3234), das zuletzt durch Artikel 17 des Gesetzes vom 9. Juni 2021 (BGBl. I S. 1614) geändert worden ist, in der jeweils geltenden Fassung, behindert sind oder
   - **3.** die eine festgestellte Teilleistungsschwäche aufweisen,
 - legt der Fachlehrer im Einvernehmen mit dem Schulleiter und unter Berücksichtigung der jeweiligen Beeinträchtigung des Schülers Maßnahmen zur Organisation und Gestaltung der Leistungsermittlung fest, ohne die Leistungsanforderungen qualitativ zu verändern.
 - **(6)** <sup>1</sup>Für Schüler, die lernzielgleich inklusiv unterrichtet werden, richten sich Ermittlung und Bewertung von Leistungen, Betragen, Fleiß, Mitarbeit und Ordnung nach den allgemeinen Vorschriften dieser Verordnung. <sup>2</sup>§ 25 Absatz 6 der [Schulordnung Förderschulen](https://www.revosax.sachsen.de/vorschrift/3887/#p25) gilt entsprechend.

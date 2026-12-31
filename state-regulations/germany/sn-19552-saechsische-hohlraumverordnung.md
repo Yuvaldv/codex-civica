@@ -35,12 +35,12 @@ generated_by: "pipeline/germany/saxony.py"
   - **4.** die in den Nummern 2 und 3 genannten Hohlräume, unabhängig von ihrem Volumen, soweit sie sich unter bebauten Flächen einschließlich Verkehrsflächen befinden.
 - **(2)** Halden im Sinne dieser Polizeiverordnung sind Aufschüttungen von Massen aus früheren bergbaulichen Tätigkeiten.
 - **(3)** Restlöcher im Sinne dieser Polizeiverordnung sind Geländevertiefungen, die nach dem Aufschluss von Tagebauen oder nach der Gewinnung im Tagebau ganz oder teilweise zurückgelassen wurden.
-- **(4)** Ausgenommen sind unterirdische Hohlräume sowie Halden und Restlöcher, die dem [Bundesberggesetz](https://www.revosax.sachsen.de/federal_laws/81/redirect) vom 13. August 1980 (BGBl. I S. 1310), das zuletzt durch Artikel 1 des Gesetzes vom 14. Juni 2021 (BGBl. I S. 1760) geändert worden ist, in der jeweils geltenden Fassung, unterliegen.
+- **(4)** Ausgenommen sind unterirdische Hohlräume sowie Halden und Restlöcher, die dem [Bundesberggesetz](../../laws/germany/bbergg.md) vom 13. August 1980 (BGBl. I S. 1310), das zuletzt durch Artikel 1 des Gesetzes vom 14. Juni 2021 (BGBl. I S. 1760) geändert worden ist, in der jeweils geltenden Fassung, unterliegen.
 - **(5)** <sup>1</sup>Einrichtungen zur Gefahrenabwehr sind insbesondere bergbauliche Entwässerungseinrichtungen, Bewetterungssysteme sowie geotechnische Schutzbauwerke und Haldenabdichtungen. <sup>2</sup>Ausgenommen sind Anlagen, deren Betrieb und Unterhaltung in anderen Gesetzen geregelt ist.
 
 ### § 2 Zuständigkeit
 
-- <sup>1</sup>Das Sächsische Oberbergamt ist zuständige Polizeibehörde im Hinblick auf unterirdische Hohlräume sowie Halden und Restlöcher im Sinne des § 1. <sup>2</sup>Es ist auch zuständig, wenn Maßnahmen aufgrund des [Bundesberggesetzes](https://www.revosax.sachsen.de/federal_laws/81/redirect) nicht ausreichen, um Gefahren für die öffentliche Sicherheit oder Ordnung abzuwehren; § 1 Absatz 4 ist nicht anzuwenden. <sup>3</sup>Zuständigkeiten nach anderen Fachgesetzen bleiben unberührt.
+- <sup>1</sup>Das Sächsische Oberbergamt ist zuständige Polizeibehörde im Hinblick auf unterirdische Hohlräume sowie Halden und Restlöcher im Sinne des § 1. <sup>2</sup>Es ist auch zuständig, wenn Maßnahmen aufgrund des [Bundesberggesetzes](../../laws/germany/bbergg.md) nicht ausreichen, um Gefahren für die öffentliche Sicherheit oder Ordnung abzuwehren; § 1 Absatz 4 ist nicht anzuwenden. <sup>3</sup>Zuständigkeiten nach anderen Fachgesetzen bleiben unberührt.
 
 ### § 3 Einrichtungen zur Gefahrenabwehr
 
@@ -74,7 +74,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **2.** entgegen § 4 Absatz 2 unterirdische Hohlräume, von denen eine unmittelbare Gefahr ausgeht, nicht unverzüglich nach Entdeckung meldet,
   - **3.** entgegen § 5 Absatz 1 ein Vorhaben nicht fristgerecht anzeigt oder bergtechnische Arbeiten nicht entsprechend der Anzeige durchführt,
   - **4.** entgegen § 5 Absatz 2 die Beendigung der Nutzung oder den Abschluss der Arbeiten nicht fristgerecht anzeigt.
-- **(2)** Das Sächsische Oberbergamt ist Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des [Gesetzes über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect).
+- **(2)** Das Sächsische Oberbergamt ist Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des [Gesetzes über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md).
 
 ### § 9 Inkrafttreten, Außerkrafttreten
 

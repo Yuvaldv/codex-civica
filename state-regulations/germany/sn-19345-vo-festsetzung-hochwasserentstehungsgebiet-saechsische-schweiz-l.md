@@ -18,7 +18,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Vom 16. August 2021
 
-- Auf Grund des § 76 Absatz 1 Satz 2 des [Sächsischen Wassergesetzes](https://www.revosax.sachsen.de/vorschrift/12868#p76) vom 12. Juli 2013 (SächsGVBl. S. 503), das zuletzt durch Artikel 2 des Gesetzes vom 8. Juli 2016 (SächsGVBl. S. 287) geändert worden ist in Verbindung mit § 78d Absatz 2 Satz 3 des [Wasserhaushaltsgesetzes](https://www.revosax.sachsen.de/federal_laws/438/redirect) vom 31. Juli 2009 (BGBl. I S. 2585), das zuletzt durch Artikel 1 des Gesetzes vom 19. Juni 2020 (BGBl. I S. 1408) geändert worden ist, wird verordnet:
+- Auf Grund des § 76 Absatz 1 Satz 2 des [Sächsischen Wassergesetzes](https://www.revosax.sachsen.de/vorschrift/12868#p76) vom 12. Juli 2013 (SächsGVBl. S. 503), das zuletzt durch Artikel 2 des Gesetzes vom 8. Juli 2016 (SächsGVBl. S. 287) geändert worden ist in Verbindung mit § 78d Absatz 2 Satz 3 des [Wasserhaushaltsgesetzes](../../laws/germany/whg_2009.md) vom 31. Juli 2009 (BGBl. I S. 2585), das zuletzt durch Artikel 1 des Gesetzes vom 19. Juni 2020 (BGBl. I S. 1408) geändert worden ist, wird verordnet:
 
 ## Inhaltsübersicht
 

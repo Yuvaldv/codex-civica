@@ -20,31 +20,31 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Rechtsbereinigt mit Stand vom 21. November 2026
 
-- Aufgrund von § 111b Absatz 5 Satz 1 des [Fünften Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/352/redirect) – Gesetzliche Krankenversicherung – (Artikel 1 des Gesetzes vom 20. Dezember 1988, BGBl. I S. 2477, 2482), das zuletzt durch Artikel 5 des Gesetzes vom 23. Dezember 2014 (BGBl. I S. 2462) geändert worden ist, in Verbindung mit § 4 Absatz 2 des [Sächsischen Gesetzes zur Ausführung des Sozialgesetzbuches](https://www.revosax.sachsen.de/Text.link?stid=5540&jabs=p4) vom 6. Juni 2002 (SächsGVBl. S. 168), das zuletzt durch Gesetz vom 2. April 2014 (SächsGVBl. S. 230) geändert worden ist, wird verordnet:
+- Aufgrund von § 111b Absatz 5 Satz 1 des [Fünften Buches Sozialgesetzbuch](../../laws/germany/sgb_5.md) – Gesetzliche Krankenversicherung – (Artikel 1 des Gesetzes vom 20. Dezember 1988, BGBl. I S. 2477, 2482), das zuletzt durch Artikel 5 des Gesetzes vom 23. Dezember 2014 (BGBl. I S. 2462) geändert worden ist, in Verbindung mit § 4 Absatz 2 des [Sächsischen Gesetzes zur Ausführung des Sozialgesetzbuches](https://www.revosax.sachsen.de/Text.link?stid=5540&jabs=p4) vom 6. Juni 2002 (SächsGVBl. S. 168), das zuletzt durch Gesetz vom 2. April 2014 (SächsGVBl. S. 230) geändert worden ist, wird verordnet:
 
 ### § 1  Bildung der Landesschiedsstelle
 
-- **(1)** <sup>1</sup>Die für die erstmalige Bildung der Landesschiedsstelle maßgeblichen Verbände der Krankenkassen gemäß § 111b Absatz 1 Satz 1 des [Fünften Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/352/redirect) sind
+- **(1)** <sup>1</sup>Die für die erstmalige Bildung der Landesschiedsstelle maßgeblichen Verbände der Krankenkassen gemäß § 111b Absatz 1 Satz 1 des [Fünften Buches Sozialgesetzbuch](../../laws/germany/sgb_5.md) sind
   - **1.** die AOK PLUS,
   - **2.** die IKK classic,
   - **3.** der BKK-Landesverband Mitte und
   - **4.** die Knappschaft, Regionaldirektion Chemnitz.
-- <sup>2</sup>Die gemäß § 111b Absatz 1 Satz 1 des [Fünften Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/352/redirect) beteiligten Ersatzkassen können den Verband der Ersatzkassen e. V. (vdek), Landesvertretung Sachsen für die Wahrnehmung ihrer Aufgaben nach dieser Verordnung bevollmächtigen.
-- **(2)** Die für die erstmalige Bildung der Landesschiedsstelle maßgeblichen Verbände der Vorsorge- und Rehabilitationseinrichtungen auf Landesebene gemäß § 111b Absatz 1 Satz 1 des [Fünften Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/352/redirect) sind
+- <sup>2</sup>Die gemäß § 111b Absatz 1 Satz 1 des [Fünften Buches Sozialgesetzbuch](../../laws/germany/sgb_5.md) beteiligten Ersatzkassen können den Verband der Ersatzkassen e. V. (vdek), Landesvertretung Sachsen für die Wahrnehmung ihrer Aufgaben nach dieser Verordnung bevollmächtigen.
+- **(2)** Die für die erstmalige Bildung der Landesschiedsstelle maßgeblichen Verbände der Vorsorge- und Rehabilitationseinrichtungen auf Landesebene gemäß § 111b Absatz 1 Satz 1 des [Fünften Buches Sozialgesetzbuch](../../laws/germany/sgb_5.md) sind
   - **1.** der Sächsische Heilbäderverband e. V.,
   - **2.** der Verband der Privatkliniken in Sachsen und Sachsen-Anhalt e. V.,
   - **3.** der Fachverband Sucht e. V., Landessektion Mitteldeutschland,
   - **4.** der Landesverband Geriatrie Sachsen,
   - **5.** der Bundesverband für stationäre Suchtkrankenhilfe e. V. und
   - **6.** das Diakonische Werk der Ev.-Luth. <sup>2</sup>Landeskirche Sachsen e. V. .
-- **(3)** <sup>1</sup>Zu Beginn einer jeden weiteren Amtsperiode prüft die zuständige Behörde auf Antrag, ob weitere Beteiligte im Sinne der Absätze 1 und 2 zuzulassen sind. <sup>2</sup>Sie prüft darüber hinaus von Amts wegen, ob die Voraussetzungen nach § 111b Absatz 1 Satz 1 des [Fünften Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/352/redirect) bei allen bisher Beteiligten auch für die weitere Amtsperiode vorliegen.<sup>2</sup>
+- **(3)** <sup>1</sup>Zu Beginn einer jeden weiteren Amtsperiode prüft die zuständige Behörde auf Antrag, ob weitere Beteiligte im Sinne der Absätze 1 und 2 zuzulassen sind. <sup>2</sup>Sie prüft darüber hinaus von Amts wegen, ob die Voraussetzungen nach § 111b Absatz 1 Satz 1 des [Fünften Buches Sozialgesetzbuch](../../laws/germany/sgb_5.md) bei allen bisher Beteiligten auch für die weitere Amtsperiode vorliegen.<sup>2</sup>
 
 ### § 2  Zusammensetzung und Bestellung
 
 - **(1)** <sup>1</sup>Die Landesschiedsstelle besteht aus
   - **1.** einem unparteiischen, vorsitzenden Mitglied mit der Befähigung zum Richteramt (vorsitzendes Mitglied),
   - **2.** zwei weiteren unparteiischen Mitgliedern (unparteiische Mitglieder) und
-  - **3.** jeweils bis zu drei Vertreterinnen oder Vertreter der Vertragsparteien jeweils in gleicher Anzahl in den Fällen nach § 111 Absatz 2 oder Absatz 5 Satz 1 des Fünften Buches Sozialgesetzbuch, jeweils auch in Verbindung mit § 111a Absatz 1 Satz 2 des [Fünften Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/352/redirect), oder im Fall ambulanter Rehabilitationseinrichtungen nach § 111c Absatz 1 oder Absatz 3 Satz 1 des [Fünften Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/352/redirect) (übrige Mitglieder).
+  - **3.** jeweils bis zu drei Vertreterinnen oder Vertreter der Vertragsparteien jeweils in gleicher Anzahl in den Fällen nach § 111 Absatz 2 oder Absatz 5 Satz 1 des Fünften Buches Sozialgesetzbuch, jeweils auch in Verbindung mit § 111a Absatz 1 Satz 2 des [Fünften Buches Sozialgesetzbuch](../../laws/germany/sgb_5.md), oder im Fall ambulanter Rehabilitationseinrichtungen nach § 111c Absatz 1 oder Absatz 3 Satz 1 des [Fünften Buches Sozialgesetzbuch](../../laws/germany/sgb_5.md) (übrige Mitglieder).
 - <sup>2</sup>Über die Anzahl der übrigen Mitglieder im jeweiligen Schiedsverfahren soll zwischen den Vertragsparteien der streitigen Versorgungs- oder Vergütungsvereinbarung Einigkeit erzielt werden. <sup>3</sup>Kommt eine Einigung nicht zustande, entscheidet das vorsitzende Mitglied über die jeweilige Anzahl der zu bestellenden übrigen Mitglieder.
 - **(2)** Die Bestellung des vorsitzenden Mitglieds und der unparteiischen Mitglieder erfolgt zu Beginn jeder Amtsperiode durch die nach § 1 beteiligten Verbände.
 - **(3)** <sup>1</sup>Für das vorsitzende Mitglied kann eine Stellvertreterin oder ein Stellvertreter bestellt werden. <sup>2</sup>Für die unparteiischen Mitglieder der Landesschiedsstelle können jeweils bis zu zwei Stellvertreterinnen oder Stellvertreter bestellt werden.
@@ -101,7 +101,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 11  Entschädigung von Zeugen und Vergütung für Sachverständige
 
-- **(1)** Sachverständige und Zeugen, die von der Landesschiedsstelle hinzugezogen worden sind, erhalten eine Entschädigung oder eine Vergütung nach dem [Justizvergütungs- und -entschädigungsgesetz](https://www.revosax.sachsen.de/federal_laws/257/redirect) vom 5. Mai 2004 (BGBl. I S. 718, 776), das zuletzt durch Artikel 7 des Gesetzes vom 23. Juli 2013 (BGBl. I S. 2586) geändert worden ist, in der jeweils geltenden Fassung.
+- **(1)** Sachverständige und Zeugen, die von der Landesschiedsstelle hinzugezogen worden sind, erhalten eine Entschädigung oder eine Vergütung nach dem [Justizvergütungs- und -entschädigungsgesetz](../../laws/germany/jveg.md) vom 5. Mai 2004 (BGBl. I S. 718, 776), das zuletzt durch Artikel 7 des Gesetzes vom 23. Juli 2013 (BGBl. I S. 2586) geändert worden ist, in der jeweils geltenden Fassung.
 - **(2)** <sup>1</sup>Der Anspruch auf Entschädigung oder Vergütung ist bei der Geschäftsstelle geltend zu machen. <sup>2</sup>Die Entschädigung oder Vergütung wird von dem vorsitzenden Mitglied festgesetzt.
 
 ### § 12  Entschädigung der Mitglieder
@@ -116,7 +116,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **2.** Aufwandsentschädigung und Reisekosten des vorsitzenden Mitglieds und der unparteiischen Mitglieder sowie
   - **3.** sonstige Auslagen.
 - **(2)** <sup>1</sup>Für die Festsetzung des Inhalts einer Versorgungs- oder Vergütungsvereinbarung wird eine Gebühr von 1 200 Euro bis 8 000 Euro erhoben. <sup>2</sup>Wird das Schiedsverfahren durch Einigung aufgrund eines Vermittlungsvorschlags erledigt, wird eine Gebühr von 1 000 Euro bis 4 000 Euro erhoben. <sup>3</sup>Wird das Schiedsverfahren in anderer Weise erledigt, wird eine Gebühr von 1 000 Euro erhoben. <sup>4</sup>In der Geschäftsordnung der Landesschiedsstelle können im Einvernehmen mit der zuständigen Behörde andere Gebührensätze festgelegt werden.
-- **(3)** <sup>1</sup>Die an dem Verfahren beteiligten Vertragsparteien tragen die Gebühr und die Kosten für die Entschädigung der Zeugen und für die Vergütung der Sachverständigen. <sup>2</sup>Für die Entscheidung über die Gebühren- und Kostentragungspflicht gelten § 154 Absatz 1 und § 155 der [Verwaltungsgerichtsordnung](https://www.revosax.sachsen.de/federal_laws/428/redirect) entsprechend. <sup>3</sup>Das vorsitzende Mitglied entscheidet über die Kostenverteilung. <sup>4</sup>Sind am Schiedsverfahren auf einer Vertragsseite mehrere Parteien beteiligt, haften sie als Gesamtschuldner. <sup>5</sup>Sofern die Landesschiedsstelle in einem gerichtlichen Verfahren zur Kostentragung verurteilt wird, werden diese Kosten von der Vertragspartei getragen, die im gerichtlichen Verfahren Beigeladene war.
+- **(3)** <sup>1</sup>Die an dem Verfahren beteiligten Vertragsparteien tragen die Gebühr und die Kosten für die Entschädigung der Zeugen und für die Vergütung der Sachverständigen. <sup>2</sup>Für die Entscheidung über die Gebühren- und Kostentragungspflicht gelten § 154 Absatz 1 und § 155 der [Verwaltungsgerichtsordnung](../../laws/germany/vwgo.md) entsprechend. <sup>3</sup>Das vorsitzende Mitglied entscheidet über die Kostenverteilung. <sup>4</sup>Sind am Schiedsverfahren auf einer Vertragsseite mehrere Parteien beteiligt, haften sie als Gesamtschuldner. <sup>5</sup>Sofern die Landesschiedsstelle in einem gerichtlichen Verfahren zur Kostentragung verurteilt wird, werden diese Kosten von der Vertragspartei getragen, die im gerichtlichen Verfahren Beigeladene war.
 - **(4)** <sup>1</sup>Das vorsitzende Mitglied setzt die Gebühr nach Beendigung des Verfahrens fest. <sup>2</sup>Die Höhe der Gebühr bestimmt sich in Fällen des Absatzes 2 Satz 1 und 2 nach der Bedeutung, der Schwierigkeit und dem erforderlichen Zeitaufwand des Verfahrens. <sup>3</sup>Die Gebühr und die sonstigen nach Absatz 3 zu erhebenden Kosten werden mit Bekanntgabe der Gebührenfestsetzung gegenüber den Vertragsparteien fällig.
 - **(5)** <sup>1</sup>Soweit die Kosten der Landesschiedsstelle nicht durch die Gebühren und die Erstattung der Auslagen für Sachverständige und Zeugen gedeckt sind, werden sie von den nach § 1 beteiligten Verbänden als Gesamtschuldner getragen. <sup>2</sup>Die Aufteilung der Kostenanteile erfolgt nach einem von den nach § 1 beteiligten Verbänden gemeinsam bestimmten Kostenschlüssel. <sup>3</sup>Der Kostenschlüssel wird in die Geschäftsordnung der Landesschiedsstelle aufgenommen. <sup>4</sup>Das vorsitzende Mitglied setzt diese Kosten gegenüber den Verbänden im ersten Quartal eines jeden Jahres für das vorausgegangene Jahr fest. <sup>5</sup>Dabei hat die Geschäftsstelle den nach § 1 beteiligten Verbänden die Einnahmen und Ausgaben der Landesschiedsstelle nachzuweisen.<sup>9</sup>
 
@@ -130,12 +130,12 @@ generated_by: "pipeline/germany/saxony.py"
 - Diese Verordnung tritt am Tag nach ihrer Verkündung in Kraft.
 - Dresden, den 7. Januar 2015
 - Die Staatsministerin für Soziales und Verbraucherschutz <br/> Barbara Klepsch
-  - **1** Überschrift geändert durch [Verordnung vom 28. November 2024](https://www.revosax.sachsen.de/vorschrift/21137) (SächsGVBl. 2025 S. 33)
-  - **2** § 1 geändert durch [Verordnung vom 28. November 2024](https://www.revosax.sachsen.de/vorschrift/21137) (SächsGVBl. 2025 S. 33)
-  - **3** § 2 geändert durch [Verordnung vom 28. November 2024](https://www.revosax.sachsen.de/vorschrift/21137) (SächsGVBl. 2025 S. 33)
-  - **4** § 3 geändert durch [Verordnung vom 28. November 2024](https://www.revosax.sachsen.de/vorschrift/21137) (SächsGVBl. 2025 S. 33)
-  - **5** § 6 geändert durch [Verordnung vom 28. November 2024](https://www.revosax.sachsen.de/vorschrift/21137) (SächsGVBl. 2025 S. 33) und durch [Artikel 22 der Verordnung vom 4. November 2026](https://www.revosax.sachsen.de/vorschrift/21706#a22) (SächsGVBl. S. 379)
-  - **6** § 7 geändert durch [Verordnung vom 28. November 2024](https://www.revosax.sachsen.de/vorschrift/21137) (SächsGVBl. 2025 S. 33)
-  - **7** § 8 geändert durch [Verordnung vom 28. November 2024](https://www.revosax.sachsen.de/vorschrift/21137) (SächsGVBl. 2025 S. 33)
-  - **8** § 10 geändert durch [Verordnung vom 28. November 2024](https://www.revosax.sachsen.de/vorschrift/21137) (SächsGVBl. 2025 S. 33)
-  - **9** § 13 geändert durch [Verordnung vom 28. November 2024](https://www.revosax.sachsen.de/vorschrift/21137) (SächsGVBl. 2025 S. 33)
+  - **1** Überschrift geändert durch [Verordnung vom 28. November 2024](./sn-21137-aend-saechslschiedrehavo.md) (SächsGVBl. 2025 S. 33)
+  - **2** § 1 geändert durch [Verordnung vom 28. November 2024](./sn-21137-aend-saechslschiedrehavo.md) (SächsGVBl. 2025 S. 33)
+  - **3** § 2 geändert durch [Verordnung vom 28. November 2024](./sn-21137-aend-saechslschiedrehavo.md) (SächsGVBl. 2025 S. 33)
+  - **4** § 3 geändert durch [Verordnung vom 28. November 2024](./sn-21137-aend-saechslschiedrehavo.md) (SächsGVBl. 2025 S. 33)
+  - **5** § 6 geändert durch [Verordnung vom 28. November 2024](./sn-21137-aend-saechslschiedrehavo.md) (SächsGVBl. 2025 S. 33) und durch [Artikel 22 der Verordnung vom 4. November 2026](https://www.revosax.sachsen.de/vorschrift/21706#a22) (SächsGVBl. S. 379)
+  - **6** § 7 geändert durch [Verordnung vom 28. November 2024](./sn-21137-aend-saechslschiedrehavo.md) (SächsGVBl. 2025 S. 33)
+  - **7** § 8 geändert durch [Verordnung vom 28. November 2024](./sn-21137-aend-saechslschiedrehavo.md) (SächsGVBl. 2025 S. 33)
+  - **8** § 10 geändert durch [Verordnung vom 28. November 2024](./sn-21137-aend-saechslschiedrehavo.md) (SächsGVBl. 2025 S. 33)
+  - **9** § 13 geändert durch [Verordnung vom 28. November 2024](./sn-21137-aend-saechslschiedrehavo.md) (SächsGVBl. 2025 S. 33)

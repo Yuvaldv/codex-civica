@@ -58,7 +58,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **a)** für einen Zeitraum von mehr als einem Monat,
   - **b)** im Rahmen des Mutterschutzes oder eines Beschäftigungsverbots,
   - **c)** im Rahmen der Elternzeit,
-  - **d)** aufgrund des Verbots zur Führung der Dienstgeschäfte nach § 39 des [Beamtenstatusgesetzes](https://www.revosax.sachsen.de/federal_laws/631/redirect) vom 17. Juni 2008 (BGBl. I S. 1010), das zuletzt durch Artikel 2 des Gesetzes vom 8. Juni 2017 (BGBl. I S. 1570) geändert worden ist,
+  - **d)** aufgrund des Verbots zur Führung der Dienstgeschäfte nach § 39 des [Beamtenstatusgesetzes](../../laws/germany/beamtstg.md) vom 17. Juni 2008 (BGBl. I S. 1010), das zuletzt durch Artikel 2 des Gesetzes vom 8. Juni 2017 (BGBl. I S. 1570) geändert worden ist,
   - **e)** aufgrund der Bekanntgabe der vorläufigen Dienstenthebung.
 
 - **7.** Die Aufwandspauschale fällt mit Ablauf des Tages weg, an dem die Verwendung nach Nummer 1 endet oder ein anderer Arbeits- oder Aufgabenbereich ohne regelmäßige kriminalpolizeiliche Tätigkeiten außerhalb der Dienststelle übernommen wird. Die Aufwandspauschale entfällt ebenfalls mit Ablauf des Tages, an dem Polizeivollzugsbeamte als Mitglied des Personalrats, als Frauenbeauftragte oder Vertrauensperson schwerbehinderter Menschen von der dienstlichen Tätigkeit voll freigestellt werden, da die Aufwandspauschale kein Dienstbezug oder keine Besoldung ist. Im Fall einer einen Monat übersteigenden Unterbrechung nach Nummer 5 entfällt die Aufwandspauschale mit Ablauf dieser Monatsfrist.
@@ -94,7 +94,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **4.** Aufwendungen nach Ziffer IV sind im Sachhaushalt der zuständigen Stelle zu buchen.
 
-- **5.** Aufwandsentschädigungen nach dieser Verwaltungsvorschrift sind gemäß § 3 Nummer 12 des [Einkommensteuergesetzes](https://www.revosax.sachsen.de/federal_laws/157/redirect) in der Fassung der Bekanntmachung vom 8. Oktober 2009 (BGBl. I S. 3366, 3862), das zuletzt durch Artikel 9 des Gesetzes vom 14. August 2017 (BGBl. I S. 3214) geändert worden ist, steuerfrei.
+- **5.** Aufwandsentschädigungen nach dieser Verwaltungsvorschrift sind gemäß § 3 Nummer 12 des [Einkommensteuergesetzes](../../laws/germany/estg.md) in der Fassung der Bekanntmachung vom 8. Oktober 2009 (BGBl. I S. 3366, 3862), das zuletzt durch Artikel 9 des Gesetzes vom 14. August 2017 (BGBl. I S. 3214) geändert worden ist, steuerfrei.
 
 ## VI. Übergangsregelung
 

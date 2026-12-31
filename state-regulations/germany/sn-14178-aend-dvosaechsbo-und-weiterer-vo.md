@@ -1,0 +1,324 @@
+---
+title: "Verordnung des Sächsischen Staatsministeriums des Innern zur Änderung der Durchführungsverordnung zur SächsBO und weiterer Vorschriften"
+state: "Sachsen"
+kind: "Rechtsverordnung"
+publication_date: "2014-10-08"
+this_version_from: "2014-11-11"
+status: "Verordnung des Sächsischen Staatsministeriums des Innern zur Änderung der Durchführungsverordnung zur SächsBO und weiterer Vorschriften vom 8. Oktober 2014 (SächsGVBl. S. 647)"
+classification: "421"
+text_version: "consolidated"
+source_name: "REVOSax (Sächsische Staatskanzlei)"
+source_url: "https://www.revosax.sachsen.de/vorschrift/14178-Aend-DVOSaechsBO-und-weiterer-VO"
+source_retrieved_at: "2026-12-31"
+generated_by: "pipeline/germany/saxony.py"
+---
+# Verordnung des Sächsischen Staatsministeriums des Innern zur Änderung der Durchführungsverordnung zur SächsBO und weiterer Vorschriften
+
+## Verordnung des Sächsischen Staatsministeriums des Innern zur Änderung der Durchführungsverordnung zur SächsBO und weiterer Vorschriften
+
+- Vom 8. Oktober 2014
+
+- Aufgrund des § 88 Absatz 1 Nummer 4 bis 6 und Absatz 2 der [Sächsischen Bauordnung](https://www.revosax.sachsen.de/Text.link?stid=1110&jabs=p88) vom 28. Mai 2004 (SächsGVBl. S. 200), die zuletzt durch Artikel 4 des Gesetzes vom 2. April 2014 (SächsGVBl. S. 238, 322) geändert worden ist, wird verordnet:
+
+### Artikel 1  Änderung der Durchführungsverordnung zur SächsBO
+
+- Die [Durchführungsverordnung zur SächsBO](../../state-laws/germany/sn-1537-landesblindengeldgesetz.md) in der Fassung der Bekanntmachung vom 2. September 2004 (SächsGVBl. S. 427), die zuletzt durch Artikel 18 der Verordnung vom 1. März 2012 (SächsGVBl. S. 173) geändert worden ist, wird wie folgt geändert:
+  - **1.** Die Inhaltsübersicht wird wie folgt geändert:
+    - **a)** Die Angabe zu Teil 2 wird wie folgt gefasst:
+      - „Teil 2 <br/> Bautechnische Prüfung von Bauvorhaben, <br/> Prüfung von technischen Anlagen, <br/> Ausführungsgenehmigung Fliegender Bauten“.
+    - **b)** Nach der Angabe zu § 25 werden die folgenden Angaben eingefügt:
+      - **„§ 25a** Überprüfung des fachlichen Werdegangs
+      - **§ 25b** Schriftliche Prüfung
+      - **§ 25c** Täuschungsversuch, Ordnungsverstöße
+      - **§ 25d** Rücktritt“.
+    - **c)** Nach der Angabe zu § 29 werden die folgenden Angaben eingefügt:
+      - **„§ 29a** Überprüfung des fachlichen Werdegangs
+      - **§ 29b** Schriftliche Prüfung
+      - **§ 29c** Mündliche Prüfung
+      - **§ 29d** Täuschungsversuch, Ordnungsverstöße, Rücktritt“.
+    - **d)** Die Angabe zu Teil 2 Abschnitt 3 wird wie folgt gefasst:
+      - „Abschnitt 3 <br/> Prüfsachverständige für die Prüfung <br/> technischer Anlagen“.
+    - **e)** Nach der Angabe zu § 35 wird folgende Angabe eingefügt:
+      - **„§ 35a** Fachgutachten“.
+    - **f)** Die Angabe zu § 38 wird wie folgt gefasst:
+      - **„§ 38** Fachgutachten“.
+    - **g)** Nach der Angabe zu § 38 werden die folgenden Angaben eingefügt:
+      - **„§ 38a** Beurteilung von Baugrundgutachten
+      - **§ 38b** Schriftlicher Kenntnisnachweis“.
+  - **2.** § 1 Absatz 1 wird wie folgt geändert:
+    - **a)** Im Satzteil vor Nummer 1 wird die Angabe „Artikel 2 Abs. 8 des Gesetzes vom 19. Mai 2010 (SächsGVBl. S. 142, 143)“ durch die Angabe „Artikel 4 des Gesetzes vom 2. April 2014 (SächsGVBl. S. 238, 322)“ ersetzt.
+    - **b)** In Nummer 9 wird die Angabe „Artikel 4 des Gesetzes vom 22. August 2006 (BGBl. I S. 1970, 1971)“ durch die Angabe „Artikel 5a des Gesetzes vom 12. April 2011 (BGBl. I S. 619)“ ersetzt.
+  - **3.** In § 2 Absatz 1 Nummer 2 Buchstabe c wird die Angabe „Artikel 4 des Gesetzes vom 31. Juli 2009 (BGBl. I S. 2585, 2617)“ durch die Angabe „Artikel 1 des Gesetzes vom 15. Juli 2014 (BGBl. I S. 954)“ ersetzt.
+  - **4.** § 8 wird wie folgt geändert:
+    - **a)** In Absatz 1 Satz 4 wird nach der Angabe „§ 1“ die Angabe „Absatz 1“ eingefügt.
+    - **b)** In Absatz 2 Satz 2 wird nach der Angabe „(SächsGVBl. S. 142),“ die Angabe „das durch Artikel 3 des Gesetzes vom 12. Juli 2013 (SächsGVBl. S. 503) geändert worden ist,“ eingefügt und die Angabe „Artikel 2 Abs. 1 des Gesetzes vom 14. August 2009 (BGBl. I S. 2827, 2839)“ wird durch die Angabe „Artikel 3 des Gesetzes vom 25. Juli 2013 (BGBl. I S. 2749)“ ersetzt.
+  - **5.** § 9 wird wie folgt geändert:
+    - **a)** In Absatz 2 Satz 4 wird die Angabe „Verordnung des Sächsischen Staatsministeriums des Innern zur Durchführung des Sächsischen Vermessungsgesetzes (Durchführungsverordnung zum Sächsischen Vermessungsgesetz – DVOSächsVermG) vom 1. September 2003 (SächsGVBl. S. 342)“ durch die Angabe „Durchführungsverordnung zum Sächsischen Vermessungs- und Katastergesetz vom 6. Juli 2011 (SächsGVBl. S. 271)“ ersetzt.
+    - **b)** In Absatz 3 wird die Angabe „Artikel 2 des Gesetzes vom 19. Mai 2010 (SächsGVBl. S. 134, 140)“ durch die Angabe „Gesetz vom 19. Juni 2013 (SächsGVBl. S. 482)“ ersetzt.
+    - **c)** In Absatz 4 Nummer 11 wird die Angabe „Artikel 6 des Gesetzes vom 29. Januar 2008 (SächsGVBl. S. 138, 146)“ durch die Angabe „Artikel 4 des Gesetzes vom 2. April 2014 (SächsGVBl. S. 234)“ ersetzt.
+  - **6.** In § 12 Absatz 5 wird das Wort „Wärme-,“ gestrichen.
+  - **7.** In § 13 Absatz 1 Satz 2 Nummer 1 werden die Wörter „und Einrichtungen“ gestrichen und das Wort „sowie“ wird durch das Wort „und“ ersetzt.
+  - **8.** § 14 Absatz 2 wird wie folgt geändert:
+    - **a)** Satz 3 wird wie folgt gefasst: <br/> „Die Prüfsachverständigen sind im Rahmen der ihnen obliegenden Pflichten unabhängig und an Weisungen des Auftraggebers nicht gebunden.“
+    - **b)** Satz 4 wird gestrichen.
+  - **9.** Dem § 15 Absatz 4 wird folgender Satz angefügt: <br/> „Ein wichtiger Grund liegt insbesondere vor, wenn der Prüfingenieur verstorben oder auf unbestimmte Zeit erkrankt ist.“
+  - **10.** In § 16 Absatz 1 werden nach der zweiten Alternative des Wortes „und“ die Wörter „, soweit erforderlich,“ eingefügt.
+  - **11.** § 18 wird wie folgt geändert:
+    - **a)** Absatz 1 wird wie folgt geändert:
+      - **aa)** In Satz 2 wird nach dem Wort „Fachbereich“ das Wort „stets“ eingefügt.
+      - **bb)** Nach Satz 2 wird folgender Satz eingefügt: <br/> „Die Prüfung der bautechnischen Nachweise muss am Geschäftssitz des Prüfingenieurs, für den die Anerkennung als Prüfingenieur ausgesprochen worden ist, erfolgen.“
+      - **cc)** Im neuen Satz 4 werden nach dem Wort „zuverlässiger“ die Wörter „an ihrem Geschäftssitz“ und nach dem Wort „jederzeit“ das Wort „voll“ eingefügt.
+      - **dd)** Im neuen Satz 6 wird die Angabe „Artikel 6 des Gesetzes vom 14. April 2010 (BGBl. I S. 410, 416)“ durch die Angabe „Artikel 2 des Gesetzes vom 1. August 2014 (BGBl. I S. 1330)“ ersetzt.
+    - **b)** Dem Absatz 4 wird folgender Satz angefügt: <br/> „Er hat den Schaden zu ersetzen, der aus einer schuldhaften Verzögerung dieser Erklärung entsteht.“
+  - **12.** § 19 wird wie folgt geändert:
+    - **a)** Absatz 1 Satz 2 und 3 wird gestrichen.
+    - **b)** Absatz 2 wird wie folgt geändert:
+      - **aa)** Satz 1 wird wie folgt geändert:
+        - **aaa)** In Nummer 1 werden nach der ersten Alternative des Wortes „und“ die Wörter „, soweit vorgesehen,“ eingefügt.
+        - **bbb)** In Nummer 2 werden nach der zweiten Alternative des Wortes „und“ die Wörter „, soweit vorgesehen,“ eingefügt.
+      - **bb)** Satz 2 wird wie folgt geändert:
+        - **aaa)** In Nummer 3 wird die Angabe „Artikel 2 Abs. 2 des Gesetzes vom 14. August 2009 (BGBl. I S. 2827, 2839)“ durch die Angabe „Artikel 1 des Gesetzes vom 6. September 2013 (BGBl. I S. 3556)“ ersetzt.
+        - **bbb)** In Nummer 4 wird nach dem Wort „über“ das Wort „etwaige“ eingefügt.
+      - **cc)** In Satz 3 werden nach dem Wort „kann“ die Wörter „, soweit erforderlich,“ eingefügt.
+    - **c)** In Absatz 2a wird die Angabe „geändert durch Artikel 2 Abs. 7 des Gesetzes vom 19. Mai 2010 (SächsGVBl. S. 142, 143)“ durch die Angabe „zuletzt geändert durch Artikel 40 des Gesetzes vom 27. Januar 2012 (SächsGVBl. S. 130)“ ersetzt.
+  - **13.** In § 19a Satz 5 wird nach der Angabe „Satz 3“ die Angabe „und 4“ eingefügt und das Wort „und“ wird durch das Wort „sowie“ ersetzt.
+  - **14.** In § 20 Absatz 4 werden die Wörter „der Prüfsachverständigen“ gestrichen.
+  - **15.** § 21 wird wie folgt gefasst:
+    - „§ 21 <br/> Führung der Bezeichnung Prüfingenieur <br/> oder Prüfsachverständiger
+    - Wer nicht als Prüfingenieur oder Prüfsachverständiger in einem bestimmten Fachbereich und, soweit vorgesehen, in einer bestimmten Fachrichtung nach dieser Verordnung anerkannt ist, darf die Bezeichnung Prüfingenieur oder Prüfsachverständiger für diesen Fachbereich und für diese Fachrichtung nicht führen.“
+  - **16.** § 22 wird wie folgt geändert:
+    - **a)** Nach Absatz 1 Satz 1 werden die folgenden Sätze eingefügt: <br/> „Anerkennungen anderer Länder gelten nur, solange der Prüfingenieur oder der Prüfsachverständige das 68. Lebensjahr noch nicht vollendet hat. Dabei sind die Anerkennung als Prüfingenieur und die Anerkennung als Prüfsachverständiger für den jeweiligen Fachbereich und, soweit vorgesehen, für die jeweilige Fachrichtung gleichwertig.“
+    - **b)** Absatz 2 wird wie folgt geändert:
+      - **aa)** In Satz 1 Satzteil vor Nummer 1 werden die Wörter „Aufgaben im Sinne“ eingefügt und die Wörter „entsprechenden Aufgaben“ gestrichen.
+      - **bb)** Satz 2 Nummer 1 wird wie folgt gefasst:
+        - **„1.** eine Bescheinigung darüber, dass sie in einem Mitgliedstaat der Europäischen Union, einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz rechtmäßig zur Wahrnehmung von Aufgaben im Sinne dieser Verordnung niedergelassen sind und ihnen die Ausübung dieser Tätigkeiten zum Zeitpunkt der Vorlage der Bescheinigung nicht, auch nicht vorübergehend, untersagt ist und“.
+    - **c)** Absatz 3 wird wie folgt geändert:
+      - **aa)** In Satz 1 werden die Wörter „Aufgaben im Sinne“ eingefügt und nach der ersten Alternative des Wortes „Verordnung“ die Wörter „entsprechenden Aufgaben“ gestrichen.
+      - **bb)** Satz 3 wird gestrichen.
+    - **d)** Dem Absatz 4 wird folgender Satz angefügt: <br/> „§ 42a VwVfG findet Anwendung.“
+  - **17.** § 23 wird wie folgt geändert:
+    - **a)** Satz 1 wird wie folgt gefasst: <br/> „Als Prüfingenieure für Standsicherheit in den Fachrichtungen Massivbau, Metallbau und Holzbau werden nur Personen anerkannt, die
+      - **1.** das Studium des Bauingenieurwesens an einer deutschen Hochschule oder ein gleichwertiges Studium an einer ausländischen Hochschule abgeschlossen haben;
+      - **2.** nach Abschluss des Studiums mindestens zehn Jahre mit der Aufstellung von Standsicherheitsnachweisen, der technischen Bauleitung oder mit vergleichbaren Tätigkeiten betraut gewesen sind, wovon sie mindestens fünf Jahre lang Standsicherheitsnachweise aufgestellt haben und mindestens ein Jahr lang mit der technischen Bauleitung betraut gewesen sein müssen; die Zeit einer technischen Bauleitung darf jedoch nur bis zu höchstens drei Jahren angerechnet werden;
+      - **3.** durch ihre Leistungen als Ingenieure, insbesondere durch die Aufstellung von Standsicherheitsnachweisen für statisch und konstruktiv schwierige Vorhaben, überdurchschnittliche Fähigkeiten bewiesen haben;
+      - **4.** die für einen Prüfingenieur erforderlichen Fachkenntnisse und Erfahrungen besitzen und
+      - **5.** über die erforderlichen Kenntnisse der einschlägigen bauordnungsrechtlichen Vorschriften verfügen.“
+    - **b)** In Satz 2 wird die Angabe „Nr. 3 bis 6“ durch die Angabe „Nummer 2 bis 5“ ersetzt.
+  - **18.** § 24 wird wie folgt geändert:
+    - **a)** Dem Absatz 1 wird folgender Satz angefügt: <br/> „Sie kann auch bestimmen, dass die Prüfung bei einem Prüfungsausschuss abzulegen ist, der in einem anderen Land besteht oder gemeinsam mit anderen Ländern gebildet worden ist.“
+    - **b)** Absatz 2 wird wie folgt geändert:
+      - **aa)** In Satz 2 werden die Wörter „sowie, soweit erforderlich,“ durch die Wörter „; sie kann“ ersetzt und nach dem Wort „Verhinderungsfall“ wird das Wort „berufen“ eingefügt.
+      - **bb)** Satz 3 wird wie folgt geändert:
+        - **aaa)** In Nummer 2 werden nach dem Wort „Bauwirtschaft“ die Wörter „oder ein von der Ingenieurkammer Sachsen vorgeschlagenes Mitglied“ eingefügt.
+        - **bbb)** In Nummer 4 wird das Wort „der“ durch das Wort „einer“ ersetzt.
+    - **c)** Absatz 3 Satz 4 wird wie folgt geändert:
+      - **aa)** In Nummer 2 wird die Angabe „40“ durch die Angabe „50“ ersetzt.
+      - **bb)** In Nummer 3 wird das Semikolon durch einen Punkt am Ende ersetzt.
+      - **cc)** Nummer 4 wird gestrichen.
+  - **19.** § 25 wird wie folgt geändert:
+    - **a)** Absatz 1 wird wie folgt geändert:
+      - **aa)** In Satz 2 wird die Angabe „Nr. 3 bis 6“ durch die Angabe „Nummer 2 bis 5“ ersetzt.
+      - **bb)** In Satz 3 werden der Punkt am Ende durch ein Komma und die Wörter „soweit der Prüfungsausschuss das Vorliegen von Anerkennungsvoraussetzungen verneint, im Übrigen auf Verlangen der Anerkennungsbehörde.“ ersetzt.
+    - **b)** Absatz 2 wird wie folgt gefasst: <br/> „(2) Das Prüfungsverfahren besteht aus
+      - **1.** der Überprüfung des fachlichen Werdegangs (§ 25a) und
+      - **2.** der schriftlichen Prüfung (§ 25b).“
+    - **c)** Absatz 3 wird wie folgt gefasst: <br/> „(3) Ein Bewerber, der die schriftliche Prüfung nach Absatz 2 Nummer 2 nicht bestanden hat, kann sie nur zweimal wiederholen. Dies gilt auch, soweit eine entsprechende schriftliche oder mündliche Prüfung in einem anderen Land nicht bestanden worden ist.“
+  - **20.** Nach § 25 werden die folgenden §§ 25a bis 25d eingefügt:
+    - „§ 25a <br/> Überprüfung des fachlichen Werdegangs
+    - **(1)** Die Überprüfung des fachlichen Werdegangs dient der Feststellung, ob der Bewerber die besonderen Voraussetzungen des § 23 Satz 1 Nummer 2 und 3 erfüllt. Maßgeblich ist der Zeitpunkt der Entscheidung des Prüfungsausschusses über die Zulassung zur schriftlichen Prüfung. Ein Bewerber, der die Voraussetzungen nicht erfüllt, wird nicht zur schriftlichen Prüfung zugelassen. <br/> (2) Der Bewerber hat ein Verzeichnis der von ihm bearbeiteten statisch und konstruktiv schwierigen Vorhaben mit Angabe von Ort, Zeitraum, Bauherr, etwaigen statischen und konstruktiven Besonderheiten, Schwierigkeitsgrad (Bauwerksklasse) sowie der Art der von dem Bewerber persönlich geleisteten Arbeiten und der Stellen oder Personen vorzulegen, die die von dem Bewerber erstellten Standsicherheitsnachweise geprüft haben. Daraus muss erkennbar sein, dass der Bewerber eine mindestens fünfjährige Erfahrung im Aufstellen von Standsicherheitsnachweisen auch für überdurchschnittlich schwierige Konstruktionen besitzt. Er muss innerhalb der beantragten Fachrichtung ein breites Spektrum unterschiedlicher Tragwerke bearbeitet haben. <br/> (3) Das Verzeichnis nach Absatz 2 wird durch mindestens zwei Mitglieder des Prüfungsausschusses im Hinblick auf die sich daraus ergebende Eignung des Bewerbers beurteilt. Kommt ein einvernehmlicher Vorschlag nicht zustande, entscheidet der Prüfungsausschuss. Wiederholt der Bewerber die schriftliche Prüfung, ist eine erneute Überprüfung des fachlichen Werdegangs nur erforderlich, wenn seit der letzten Überprüfung mehr als fünf Jahre vergangen sind.
+    - § 25b <br/> Schriftliche Prüfung
+    - **(1)** Die schriftliche Prüfung dient der Feststellung, ob der Bewerber die für einen Prüfingenieur erforderlichen Fachkenntnisse und Erfahrungen sowie die erforderlichen Kenntnisse der einschlägigen bauordnungsrechtlichen Vorschriften besitzt und anwenden kann. <br/> (2) Kenntnisse sind insbesondere auf folgenden Gebieten nachzuweisen:
+  - **1.** Statik, Bemessung, Konstruktion und Ausführung von Tragwerken:
+    - **a)** Einwirkungen auf Tragwerke,
+    - **b)** Standsicherheit von Tragwerken,
+    - **c)** Bemessung und konstruktive Durchbildung der Tragwerke,
+    - **d)** Zusammenwirken von Tragwerk und Baugrund,
+    - **e)** Baugrubensicherung,
+    - **f)** Feuerwiderstandsfähigkeit der tragenden und raumabschließenden Bauteile,
+    - **g)** Technische Baubestimmungen einschließlich der ihnen zugrunde liegenden Sicherheitskonzepte,
+  - **2.** bauordnungsrechtliche Vorschriften, insbesondere die Regelungen zur Prüfung von Standsicherheitsnachweisen und Überwachung der Bauausführung, zu Bauprodukten und Bauarten.
+    - Die schriftliche Prüfung kann sich auf Bauteile und Tragwerke in allen Fachrichtungen bis zur Bauwerksklasse 3, in der beantragten Fachrichtung bis zur Bauwerksklasse 5 erstrecken. Gegenstand der schriftlichen Prüfung können auch Grundbau und Bauphysik sein.
+    - **(3)** Der Vorsitzende des Prüfungsausschusses lädt die Bewerber schriftlich zur schriftlichen Prüfung ein und teilt ihnen die zugelassenen Hilfsmittel mit. Zwischen der Aufgabe der Ladung zur Post und dem Tag der schriftlichen Prüfung soll mindestens ein Monat liegen. <br/> (4) Den Bewerbern werden vom Prüfungsausschuss ausgewählte Aufgaben gestellt. Die schriftliche Prüfung besteht aus einem Prüfungsteil „Allgemeine Fachkenntnisse“ und einem Prüfungsteil „Besondere Fachkenntnisse“. Die Gesamtbearbeitungszeit der gestellten Aufgaben beträgt zweimal 180 Minuten mit einer Pause von mindestens 30 Minuten. Die Prüfungsteile können an zwei unmittelbar aufeinanderfolgenden Tagen stattfinden. Die Aufsicht führt ein Mitglied des Prüfungsausschusses. Bei Störungen des Prüfungsablaufs kann die Bearbeitungszeit durch das aufsichtführende Mitglied des Prüfungsausschusses angemessen verlängert werden. <br/> (5) Vor Prüfungsbeginn haben sich die Bewerber durch Lichtbildausweis auszuweisen. <br/> (6) Die schriftlichen Arbeiten werden anstelle des Namens mit einer Kennziffer versehen. Es wird eine Liste über die Kennziffern gefertigt, die geheim zu halten ist. <br/> (7) Die Prüfungsarbeiten werden von zwei Mitgliedern des Prüfungsausschusses unabhängig voneinander bewertet. Weichen die Bewertungen um nicht mehr als 15 Prozent der vom Prüfungsausschuss festgelegten höchstmöglichen Punkte voneinander ab, errechnet sich die Bewertung aus der durchschnittlichen Punktzahl. Bei größeren Abweichungen gilt § 25a Absatz 3 Satz 2 entsprechend. Die schriftliche Prüfung ist bestanden, wenn insgesamt mindestens 60 Prozent der möglichen Punkte erreicht werden. <br/> (8) Das Ergebnis der schriftlichen Prüfung lautet
+  - **1.** ‚Der Bewerber hat die für einen Prüfingenieur erforderlichen Fachkenntnisse und Erfahrungen sowie die erforderlichen Kenntnisse der einschlägigen bauordnungsrechtlichen Vorschriften nachgewiesen.’ oder
+  - **2.** ‚Der Bewerber hat die für einen Prüfingenieur erforderlichen Fachkenntnisse und Erfahrungen sowie die erforderlichen Kenntnisse der einschlägigen bauordnungsrechtlichen Vorschriften nicht nachgewiesen.’
+  - § 25c <br/> Täuschungsversuch, Ordnungsverstöße
+  - **(1)** Versucht ein Bewerber bei der schriftlichen Prüfung zu täuschen, einem anderen Bewerber zu helfen oder ist er nach Beginn der schriftlichen Prüfung im Besitz nicht zugelassener Hilfsmittel, wird die schriftliche Prüfung als nicht bestanden bewertet. <br/> (2) Bei einer erheblichen Störung des Prüfungsablaufs kann der Bewerber von der weiteren Teilnahme ausgeschlossen werden. Absatz 1 gilt entsprechend. <br/> (3) Die Entscheidungen nach den Absätzen 1 und 2 trifft der Aufsichtsführende.
+  - § 25d <br/> Rücktritt
+  - Die schriftliche Prüfung gilt als nicht abgelegt, wenn der Bewerber nach erfolgter Zulassung
+  - **1.** vor Beginn der schriftlichen Prüfung oder
+  - **2.** nach Beginn der schriftlichen Prüfung aus von ihm nicht zu vertretenden Gründen
+    - von der Teilnahme an der schriftlichen Prüfung zurücktritt; der Grund nach Nummer 2 ist gegenüber dem Prüfungsausschuss glaubhaft zu machen, im Krankheitsfall durch Vorlage einer ärztlichen Bestätigung. Im Übrigen gilt die schriftliche Prüfung als nicht bestanden.“
+  - **21.** § 26 wird wie folgt geändert:
+    - **a)** In Absatz 2 Satz 2 wird die Angabe „§ 18 Abs. 1 Satz 3“ durch die Angabe „§ 18 Absatz 1 Satz 4“ ersetzt und nach dem Wort „Prüfung“ werden die Wörter „der Standsicherheitsnachweise“ eingefügt.
+    - **b)** In Absatz 4 Satz 2 wird der Punkt am Ende durch ein Semikolon und die Wörter „sie ist jedoch in einem Umfang und einer Häufigkeit vorzunehmen, dass ein ausreichender Einblick in die Bauausführung gewährleistet ist.“ ersetzt.
+  - **22.** § 28 wird wie folgt geändert:
+    - **a)** In Absatz 1 Nummer 3 wird das Wort „der“ durch das Wort „einer“ ersetzt.
+    - **b)** Absatz 3 wird wie folgt geändert:
+      - **aa)** In Nummer 2 wird die Angabe „40“ durch die Angabe „50“ ersetzt.
+      - **bb)** In Nummer 4 wird das Wort „Antragsteller“ durch das Wort „Bewerber“ ersetzt.
+  - **23.** § 29 Absatz 2 wird wie folgt gefasst: <br/> „(2) Das Prüfungsverfahren besteht aus
+    - **1.** der Überprüfung des fachlichen Werdegangs (§ 29a) und
+    - **2.** der schriftlichen (§ 29b) und der mündlichen Prüfung (§ 29c).
+      - § 25 Absatz 1 Satz 3 gilt entsprechend. Ein Bewerber, der die Prüfung nach Satz 1 Nummer 2 nicht bestanden hat, kann sie insgesamt nur zweimal wiederholen. Dies gilt auch, wenn eine entsprechende schriftliche oder mündliche Prüfung in einem anderen Land nicht bestanden worden ist. Die Prüfung nach Satz 1 Nummer 2 ist im gesamten Umfang zu wiederholen.“
+  - **24.** Nach § 29 werden die folgenden §§ 29a bis 29d eingefügt:
+    - „§ 29a <br/> Überprüfung des fachlichen Werdegangs
+    - **(1)** Die Überprüfung des fachlichen Werdegangs dient der Feststellung, ob der Bewerber die besonderen Voraussetzungen des § 27 Satz 1 Nummer 2 erfüllt. Maßgeblich ist der Zeitpunkt der Entscheidung des Prüfungsausschusses über die Zulassung zur Prüfung. Ein Bewerber, der die Voraussetzungen nicht erfüllt, wird nicht zur Prüfung zugelassen. <br/> (2) Der Bewerber hat eine Darstellung seines fachlichen Werdegangs und eine Referenzobjektliste von Brandschutznachweisen für mindestens zehn Sonderbauvorhaben unterschiedlicher Art mit höherem brandschutztechnischen Schwierigkeitsgrad (Brandschutznachweise für Sonderbauten oder deren Prüfung) vorzulegen. Bei den Vorhaben muss der Bewerber die brandschutztechnische Planung oder deren Prüfung selbst durchgeführt haben und dies erklären. Die Auswahl der Vorhaben hat vom Bewerber so zu erfolgen, dass ein Zeitraum seiner Tätigkeit von mindestens fünf Jahren widergespiegelt wird. Die Vorhaben sollen nicht älter als zehn Jahre sein; der Bewerber muss über die Unterlagen der Vorhaben und gegebenenfalls Prüfberichte verfügen. <br/> (3) Der Prüfungsausschuss wählt aus der Referenzobjektliste nach Absatz 2 Satz 1 mindestens drei Brandschutznachweise oder Prüfberichte aus. § 25a Absatz 3 gilt entsprechend.
+    - § 29b <br/> Schriftliche Prüfung
+    - **(1)** Kenntnisse sind insbesondere auf folgenden Gebieten nachzuweisen:
+    - **1.** abwehrender Brandschutz,
+    - **2.** Brandverhalten von Bauprodukten und Bauarten,
+    - **3.** anlagentechnischer Brandschutz,
+    - **4.** einschlägige bauordnungsrechtliche Vorschriften.
+      - Der Schwierigkeitsgrad der Prüfungsaufgaben ist auf das Niveau von Sonderbauten unterschiedlicher Art mit höherem brandschutztechnischen Schwierigkeitsgrad abzustellen. <br/> (2) Den Bewerbern werden vom Prüfungsausschuss ausgewählte Aufgaben gestellt. Die Gesamtbearbeitungszeit der gestellten Aufgaben beträgt zweimal 180 Minuten mit einer Pause von mindestens 30 Minuten. <br/> (3) Die Prüfungsarbeiten werden von zwei Mitgliedern des Prüfungsausschusses unabhängig voneinander bewertet. Die Bewertung erfolgt mit ganzen Punkten. Weichen die Bewertungen um nicht mehr als 15 Prozent der möglichen Punktzahl für jede Aufgabe voneinander ab, gilt der Durchschnitt. Bei größeren Abweichungen gilt § 25a Absatz 3 Satz 2 entsprechend. Die schriftliche Prüfung gilt als bestanden, wenn in den Prüfungsgebieten nach Absatz 1 Satz 1 Nummer 1 bis 4 jeweils mehr als die Hälfte der möglichen Punkte erreicht werden. <br/> (4) § 25b Absatz 1, 3, 4 Satz 5 und 6 sowie Absatz 5 und 6 gilt entsprechend. <br/> (5) Ein Bewerber, der die schriftliche Prüfung nicht bestanden hat, wird zur mündlichen Prüfung nicht zugelassen.
+      - § 29c <br/> Mündliche Prüfung
+      - **(1)** Die mündliche Prüfung erstreckt sich auf die Gebiete nach § 29b Absatz 1 Satz 1 Nummer 1 bis 4. Sie ist vorrangig Verständnisprüfung. <br/> (2) Die mündliche Prüfung soll spätestens zwei Monate nach der Bekanntgabe des Ergebnisses der schriftlichen Prüfung stattfinden. § 25b Absatz 3 gilt entsprechend. <br/> (3) Die mündliche Prüfung wird von mindestens sechs Mitgliedern des Prüfungsausschusses (Prüfungskommission) abgenommen. Neben dem Vorsitzenden des Prüfungsausschusses muss mindestens ein Mitglied aus dem Geschäftsbereich einer obersten Bauaufsichtsbehörde der Prüfungskommission angehören; der Vorsitzende des Prüfungsausschusses bestellt die Prüfungskommission. Weitere Vertreter der obersten Bauaufsichtsbehörden dürfen anwesend sein; an den Beratungen der Prüfungskommission dürfen sie ohne Rede- und Stimmrecht teilnehmen. <br/> (4) Die Dauer der mündlichen Prüfung soll mindestens 20 Minuten und höchstens 30 Minuten betragen. <br/> (5) Über den Verlauf und das Ergebnis der mündlichen Prüfung wird eine Niederschrift angefertigt, die vom Vorsitzenden des Prüfungsausschusses zu unterschreiben ist. Die Niederschrift muss
+    - **1.** die Besetzung der Prüfungskommission,
+    - **2.** die Namen der Bewerber,
+    - **3.** Beginn und Ende der mündlichen Prüfung,
+    - **4.** Besonderheiten des Prüfungsablaufs,
+    - **5.** die Gegenstände der mündlichen Prüfung und
+    - **6.** die Entscheidungen der Prüfungskommission über die Eignung der Bewerber
+      - enthalten. <br/> (6) Über die Bewertung der mündlichen Prüfung entscheidet die Prüfungskommission. Dem Bewerber wird das Ergebnis unverzüglich mitgeteilt. <br/> (7) Das Ergebnis der Prüfung lautet
+    - **1.** ‚Der Bewerber hat die für einen Prüfingenieur erforderlichen Fachkenntnisse und Erfahrungen sowie die erforderlichen Kenntnisse der einschlägigen bauordnungsrechtlichen Vorschriften nachgewiesen.’ oder
+    - **2.** ‚Der Bewerber hat die für einen Prüfingenieur erforderlichen Fachkenntnisse und Erfahrungen sowie die erforderlichen Kenntnisse der einschlägigen bauordnungsrechtlichen Vorschriften nicht nachgewiesen.’
+      - **(8)** Der Bewerber kann verlangen, dass ihm die Prüfungskommission die Gründe für die vorgenommene Bewertung unmittelbar im Anschluss an die Eröffnung des Ergebnisses mündlich darlegt. Einwendungen gegen die Bewertung der Prüfungsleistungen sind innerhalb von zwei Wochen nach Bekanntgabe der Bewertung gegenüber der Anerkennungsbehörde schriftlich darzulegen. Sie werden der Prüfungskommission zur Überprüfung ihrer Bewertung zugeleitet. § 74 Absatz 1 Satz 2 und Absatz 2 der Verwaltungsgerichtsordnung in der Fassung der Bekanntmachung vom 19. März 1991 (BGBl. I S. 686), die zuletzt durch Artikel 13 des Gesetzes vom 8. Juli 2014 (BGBl. I S. 890) geändert worden ist, in der jeweils geltenden Fassung, bleibt unberührt.
+      - § 29d <br/> Täuschungsversuch, Ordnungsverstöße, Rücktritt
+      - Die §§ 25c und 25d gelten entsprechend. Abweichend von § 25c Absatz 3 trifft die Entscheidungen nach § 25c Absatz 1 und 2 in der mündlichen Prüfung die Prüfungskommission.“
+  - **25.** § 31 wird wie folgt geändert:
+    - **a)** Absatz 1 wird wie folgt geändert:
+      - **aa)** In Satz 2 Nummer 2 werden die Wörter „, Niederlassung Chemnitz“ gestrichen und der Punkt am Ende wird durch ein Semikolon und die Wörter „Sitz des Prüfamtes ist Dresden.“ ersetzt.
+      - **bb)** In Satz 3 werden die Wörter „, Niederlassung Chemnitz“ gestrichen.
+    - **b)** In Absatz 2 Satz 3 werden die Wörter „, Niederlassung Chemnitz“ gestrichen.
+    - **c)** In Absatz 3 werden die Wörter „, Niederlassung Chemnitz“ gestrichen.
+  - **26.** § 33 wird wie folgt geändert:
+    - **a)** Absatz 1 wird wie folgt geändert:
+      - **aa)** Nach Satz 1 wird folgender Satz eingefügt: <br/> „Sitz der Stelle zur Erteilung der Ausführungsgenehmigung ist Dresden.“
+      - **bb)** In Satz 1 und im neuen Satz 3 werden die Wörter „, Niederlassung Chemnitz“ gestrichen.
+    - **b)** In Absatz 2 werden die Wörter „, Niederlassung Chemnitz“ gestrichen.
+  - **27.** § 34 Absatz 1 wird wie folgt geändert:
+    - **a)** Im Satzteil vor Nummer 1 wird die Angabe „Artikel 3 der Verordnung vom 14. November 2008 (SächsGVBl. S. 630)“ durch die Angabe „Artikel 3 der Verordnung vom 8. Oktober 2014 (SächsGVBl. S. 647)“ ersetzt.
+    - **b)** Nummer 2 wird wie folgt gefasst:
+      - **„2.** den Nachweis ihrer besonderen Sachkunde in der Fachrichtung im Sinne von § 35, auf die sich ihre Prüftätigkeit beziehen soll, durch ein Fachgutachten einer von der obersten Bauaufsichtsbehörde bestimmten Stelle erbracht haben und“.
+    - **c)** Folgender Satz wird angefügt: <br/> „Die Anmeldung bei der in Satz 1 Nummer 2 genannten Stelle erfolgt durch die Anerkennungsbehörde.“
+  - **28.** § 35 wird wie folgt geändert:
+    - **a)** Nummer 3 wird wie folgt gefasst:
+      - **„3.** Rauchabzugsanlagen;“.
+    - **b)** Nach Nummer 3 wird folgende Nummer 4 eingefügt:
+      - **„4.** Druckbelüftungsanlagen;“.
+    - **c)** Die bisherigen Nummern 4 bis 6 werden die Nummern 5 bis 7.
+  - **29.** Nach § 35 wird folgender § 35a eingefügt:
+    - „§ 35a <br/> Fachgutachten
+    - **(1)** Das Fachgutachten dient der Feststellung, ob der Bewerber die für einen Prüfsachverständigen erforderliche besondere Sachkunde in der beantragten Fachrichtung besitzt und anwenden kann. Der Nachweis der besonderen Sachkunde besteht aus einem schriftlichen und einem mündlich-praktischen Teil. <br/> (2) Nachzuweisen sind
+    - **1.** umfassende Kenntnisse auf dem Gebiet der beantragten Fachrichtung hinsichtlich
+      - **a)** Anlagentechnik (Messtechnik, Planung, Berechnung und Konstruktion),
+      - **b)** Technischer Baubestimmungen und allgemein anerkannter Regeln der Technik,
+    - **2.** die erforderlichen Kenntnisse der bauordnungsrechtlichen Vorschriften, insbesondere der Regelungen zur Prüfung technischer Anlagen, zum Brandschutz, zu Bauprodukten und Bauarten.
+      - Gegenstand des mündlich-praktischen Teils ist auch die Erfahrung beim Prüfen von Anlagen der beantragten Fachrichtung (Prüfpraxis, Beurteilungsvermögen, Handhabung der Messgeräte). <br/> (3) Zum mündlich-praktischen Teil wird nur zugelassen, wer den schriftlichen Teil erfolgreich abgelegt hat. § 29 Absatz 2 Satz 3 und 4 sowie §§ 25c und 25d gelten entsprechend.“
+  - **30.** § 36 Satz 2 wird wie folgt gefasst: <br/> „Werden festgestellte Mängel nicht in der von den Prüfsachverständigen festgelegten Frist beseitigt, haben sie die Bauaufsichtsbehörde über diese Mängel zu unterrichten.“
+  - **31.** § 37 Absatz 1 wird wie folgt geändert:
+    - **a)** Satz 2 wird wie folgt gefasst: <br/> „Der Nachweis der Anerkennungsvoraussetzungen nach Satz 1 Nummer 3 ist durch ein Fachgutachten eines Beirates, der bei einer von der obersten Bauaufsichtsbehörde bestimmten Stelle gebildet ist, zu erbringen.“
+    - **b)** In Satz 3 wird das Wort „Zulassungsvoraussetzung“ durch das Wort „Anerkennungsvoraussetzung“ ersetzt.
+  - **32.** § 38 wird wie folgt gefasst:
+    - „§ 38 <br/> Fachgutachten
+    - Das Fachgutachten beruht auf
+    - **1.** der Beurteilung von Baugrundgutachten (§ 38a),
+    - **2.** dem schriftlichen Kenntnisnachweis (§ 38b).“
+  - **33.** Nach § 38 werden die folgenden §§ 38a und 38b eingefügt:
+    - „§ 38a <br/> Beurteilung von Baugrundgutachten
+    - **(1)** Der Bewerber hat dem Beirat (§ 37 Absatz 1 Satz 2) ein Verzeichnis aller innerhalb eines Zeitraums von zwei Jahren vor Antragstellung erstellten Baugrundgutachten vorzulegen. Aus dem Verzeichnis müssen mindestens zehn Gutachten die Bewältigung überdurchschnittlicher Aufgaben darlegen; zwei von diesen zehn Gutachten sind gesondert vorzulegen. Die Gutachten nach Satz 2 Halbsatz 1 müssen folgende erd- und grundbauspezifischen Themen behandeln:
+    - **1.** Baugrundverformungen und ihre Wirkung auf bauliche Anlagen (Boden-Bauwerk-Wechselwirkung),
+    - **2.** Sicherheit der Gründung der baulichen Anlage,
+    - **3.** boden- und felsmechanische Annahmen zum Tragverhalten und zum Berechnungsmodell,
+    - **4.** boden- und felsmechanische Kenngrößen.
+      - Die Gutachten nach Satz 2 Halbsatz 1 sollen im Falle von Gründungsvorschlägen die Einsatzbereiche mit den erforderlichen Randbedingungen festlegen. <br/> (2) Der Beirat beurteilt das Verzeichnis und die beiden vorgelegten Gutachten nach Absatz 1 im Hinblick auf die Eignung des Bewerbers. Ein Bewerber, der bereits danach die Anforderungen des § 37 Absatz 1 Satz 1 Nummer 3 nicht erfüllt, wird nicht zum schriftlichen Kenntnisnachweis zugelassen. <br/> (3) Wiederholt der Bewerber den schriftlichen Kenntnisnachweis, ist eine erneute Vorlage des Verzeichnisses und der Gutachten nach Absatz 1 und der Beurteilung nach Absatz 2 nur erforderlich, wenn seit der letzten Beurteilung mehr als fünf Jahre vergangen sind.
+      - § 38b <br/> Schriftlicher Kenntnisnachweis
+      - **(1)** Der Bewerber hat schriftlich vertiefte Kenntnisse nachzuweisen bei der
+    - **1.** Bewältigung überdurchschnittlich schwieriger geotechnischer Aufgaben, insbesondere bei Baumaßnahmen der Geotechnischen Kategorie 3,
+    - **2.** Erfassung der Wechselwirkung von Baugrund und baulicher Anlage durch geeignete Berechnungsverfahren,
+    - **3.** Ableitung und Beurteilung von Angaben zur Sicherheit der Gründung baulicher Anlagen,
+    - **4.** Bildung von Berechnungs- oder Erkenntnismodellen als Grundlage der Beurteilung des Tragverhaltens des Baugrunds,
+    - **5.** Ermittlung und Beurteilung von bodenmechanischen Kenngrößen, auch im Hinblick auf die Untersuchungsmethoden.
+      - **(2)** § 25 Absatz 3, §§ 25c und 25d gelten entsprechend.“
+  - **34.** § 40 Absatz 2 wird wie folgt geändert:
+    - **a)** In Satz 2 wird die Angabe „Artikel 3 des Gesetzes vom 13. August 2009 (SächsGVBl. S. 438, 439)“ durch die Angabe „Artikel 31 des Gesetzes vom 27. Januar 2012 (SächsGVBl. S. 130)“ ersetzt.
+    - **b)** In Satz 3 wird nach der Angabe „(SächsGVBl. S. 866, 876),“ die Angabe „zuletzt geändert durch Artikel 13 des Gesetzes vom 18. Dezember 2013 (SächsGVBl. S. 970),“ eingefügt.
+  - **35.** In § 41 Absatz 4 werden die Wörter „Die Gebühr wird“ durch die Wörter „Honorar und notwendige Auslagen werden“ ersetzt.
+  - **36.** In § 12 Absatz 4 Satz 6 Nummer 3, der Überschrift zu Teil 2, der Überschrift zu Teil 2 Abschnitt 3, § 34 Absatz 1 Satzteil vor Nummer 1, Absatz 2 und 3 Satz 1, § 35 Satzteil vor Nummer 1, § 36 Satz 1 und § 41 Absatz 1 Satz 1 werden jeweils die Wörter „und Einrichtungen“ gestrichen.
+  - **37.** § 42 wird wie folgt gefasst:
+    - „§ 42 <br/> Ordnungswidrigkeiten
+    - Ordnungswidrig nach § 87 Absatz 1 Satz 1 Nummer 1 der Sächsischen Bauordnung handelt, wer
+    - **1.** entgegen § 21 die Bezeichnung Prüfingenieur oder Prüfsachverständiger führt,
+    - **2.** entgegen § 26 Absatz 1 Prüfaufgaben wahrnimmt,
+    - **3.** ohne Prüfsachverständiger zu sein, Bescheinigungen ausstellt, die nach den Vorschriften der Sächsischen Bauordnung oder aufgrund der Sächsischen Bauordnung nur von einem Prüfsachverständigen ausgestellt werden dürfen, oder
+    - **4.** entgegen § 40 Absatz 5 Satz 2 einen Nachlass auf die Vergütung gewährt.“
+  - **38.** § 43 wird wie folgt geändert:
+    - **a)** Absatz 1 wird wie folgt gefasst: <br/> „(1) Vor dem 11. November 2014 erteilte oder verlängerte Anerkennungen als Prüfingenieur gelten unbefristet fort. § 20 bleibt unberührt.“
+    - **b)** Die Absätze 4 und 5 werden wie folgt gefasst: <br/> „(4) Die Berufung der Mitglieder und stellvertretenden Mitglieder der bisherigen Prüfungsausschüsse bleibt vom Inkrafttreten dieser Verordnung unberührt. <br/> (5) Die bis zum 11. November 2014 begonnenen Prüfungsverfahren werden nach dem bis zu diesem Zeitpunkt geltenden Recht zu Ende geführt.“
+    - **c)** Die folgenden Absätze 6 und 7 werden angefügt: <br/> „(6) Die vor dem 11. November 2014 anerkannten Prüfsachverständigen der Fachrichtung Anlagen zur Rauchableitung oder Rauchfreihaltung gelten als anerkannte Prüfsachverständige der Fachrichtung Rauchabzugsanlagen. <br/> (7) § 22 Absatz 1 Satz 2 in der Fassung vom 11. November 2014 gilt für Prüfingenieure und Prüfsachverständige, die an diesem Tag über eine vergleichbare Anerkennung eines anderen Landes verfügt haben, erst ab dem 1. November 2016.“
+  - **39.** Der Anlage 2 wird folgende Nummer 9 angefügt:
+    - **„9.** Allgemeine Rechenverfahren zur Bemessung von Bauteilen und Tragwerken unter Brandeinwirkung werden nicht angewendet.“
+
+### Artikel 2  Änderung der Sächsischen Versammlungsstättenverordnung
+
+- Die [Sächsische Versammlungsstättenverordnung](https://www.revosax.sachsen.de/Text.link?stid=1564) vom 7. September 2004 (SächsGVBl. S. 443), die zuletzt durch Artikel 20 der Verordnung vom 1. März 2012 (SächsGVBl. S. 173) geändert worden ist, wird wie folgt geändert:
+  - **1.** § 39 Absatz 1 wird wie folgt geändert:
+    - **a)** Satz 1 wird wie folgt geändert:
+      - **aa)** In Nummer 1 wird die Angabe „Artikel 2 der Verordnung vom 29. Juli 2002 (BGBl. I S. 2904, 2905)“ durch die Angabe „Artikel 46 der Verordnung vom 26. März 2014 (BGBl. I S. 274) ersetzt.
+      - **bb)** Nach Nummer 1 wird folgende Nummer 2 eingefügt:
+        - **„2.** die Geprüften Meister für Veranstaltungstechnik nach der Verordnung über die Prüfung zum anerkannten Fortbildungsabschluss Geprüfter Meister für Veranstaltungstechnik/Geprüfte Meisterin für Veranstaltungstechnik vom 21. August 2009 (BGBl. I S. 2920), die durch Artikel 45 der Verordnung vom 26. März 2014 (BGBl. I S. 274) geändert worden ist, in der jeweils geltenden Fassung,“.
+      - **cc)** Die bisherigen Nummern 2 bis 4 werden die Nummern 3 bis 5.
+    - **b)** In Satz 2 wird die Angabe „Satz 1 Nummer 1 und 2“ durch die Angabe „Satz 1 Nummer 1 bis 3“ ersetzt.
+  - **2.** § 40 wird wie folgt geändert:
+    - **a)** In Absatz 3 werden die Wörter „Verantwortlicher für Veranstaltungstechnik der Fachrichtung Bühne/Studio oder der Fachrichtung Halle sowie ein Verantwortlicher der Fachrichtung Beleuchtung“ durch die Wörter „für die bühnen- oder studiotechnischen Einrichtungen und ein für die beleuchtungstechnischen Einrichtungen Verantwortlicher für Veranstaltungstechnik“ ersetzt.
+    - **b)** Nach Absatz 4 wird folgender Absatz 5 eingefügt: <br/> „(5) Die Anwesenheit nach Absatz 3 ist nicht erforderlich, wenn
+      - **1.** die Sicherheit und Funktionsfähigkeit der bühnen-, studio- und beleuchtungstechnischen sowie der sonstigen technischen Einrichtungen der Versammlungsstätte vom Verantwortlichen für Veranstaltungstechnik überprüft wurden,
+      - **2.** diese Einrichtungen während der Veranstaltung nicht bewegt oder sonst verändert werden,
+      - **3.** von Art oder Ablauf der Veranstaltung keine Gefahren ausgehen können und
+      - **4.** die Aufsicht durch eine Fachkraft für Veranstaltungstechnik geführt wird, die mit den technischen Einrichtungen vertraut ist.
+        - Im Fall des Absatzes 4 können die Aufgaben nach den Absätzen 1 bis 3 von einer aufsichtführenden Person wahrgenommen werden, wenn
+      - **1.** von Auf- und Abbau sowie dem Betrieb der bühnen-, studio- und beleuchtungstechnischer Einrichtungen keine Gefahren ausgehen können,
+      - **2.** von Art oder Ablauf der Veranstaltung keine Gefahren ausgehen können und
+      - **3.** die Aufsicht führende Person mit den technischen Einrichtungen vertraut ist.“
+    - **c)** Der bisherige Absatz 5 wird Absatz 6.
+  - **3.** In § 47 Satzteil vor Nummer 1 wird die Angabe „§ 81 Abs. 1 Nr. 11 SächsBO“ durch die Angabe „§ 87 Absatz 1 Satz 1 Nummer 1 Sächsische Bauordnung“ ersetzt.
+  - **4.** In Anlage 1 wird nach dem Wort „Fachrichtung“ folgende Fußnote eingefügt: <br/> „Angabe der Fachrichtung nur bei technischen Fachkräften nach § 39 Absatz 1 Satz 1 Nummer 3.“
+
+### Artikel 3  Änderung der Verordnung über die Prüfung technischer Anlagen und Einrichtungen nach Bauordnungsrecht
+
+- Die [Verordnung über die Prüfung technischer Anlagen und Einrichtungen nach Bauordnungsrecht](../../state-laws/germany/sn-4246-g-zum-stv-errichtung-stiftung-fuer-das-sorbische-volk.md) vom 7. Februar 2000 (SächsGVBl. S. 127), die zuletzt durch Artikel 3 der Verordnung vom 14. November 2008 (SächsGVBl. S. 630) geändert worden ist, wird wie folgt geändert:
+  - **1.** Die Überschrift wird wie folgt gefasst:
+    - „Verordnung <br/> des Sächsischen Staatsministeriums des Innern <br/> über Prüfungen technischer Anlagen <br/> nach Bauordnungsrecht <br/> (Sächsische Technische Prüfverordnung – SächsTechPrüfVO)“.
+  - **2.** § 1 wird wie folgt geändert:
+    - **a)** Nummer 3 wird wie folgt geändert:
+      - **aa)** In Buchstabe a wird die Angabe „die einzeln mehr als 200 Besucher fassen und in Versammlungsstätten mit mehreren Versammlungsräumen,“ gestrichen.
+      - **bb)** In Buchstabe b werden das Wort „Versammlungsstätten“ gestrichen und nach dem Wort „Szenenflächen“ die Wörter „und Freisportanlagen“ sowie nach dem Wort „Besucherbereich“ das Wort „jeweils“ eingefügt.
+    - **b)** Nummer 8 wird wie folgt gefasst:
+      - **„8.** Mittel- und Großgaragen nach § 1 Absatz 8 der Sächsischen Garagen- und Stellplatzverordnung vom 13. Juli 2011 (SächsGVBl. S. 312), in der jeweils geltenden Fassung.“
+  - **3.** § 2 wird wie folgt geändert:
+    - **a)** Die Absätze 1 bis 6 werden wie folgt gefasst: <br/> „(1) Durch Prüfsachverständige für die Prüfung technischer Anlagen (Prüfsachverständige) müssen auf ihre Wirksamkeit und Betriebssicherheit einschließlich des bestimmungsgemäßen Zusammenwirkens von Anlagen (Wirk-Prinzip-Prüfung) geprüft werden:
+      - **1.** Lüftungsanlagen, bezüglich der Belange des Brandschutzes,
+      - **2.** CO-Warnanlagen,
+      - **3.** Rauchabzugsanlagen,
+      - **4.** Druckbelüftungsanlagen,
+      - **5.** Feuerlöschanlagen, ausgenommen nichtselbsttätige Feuerlöschanlagen mit trockenen Steigleitungen ohne Druckerhöhungsanlagen,
+      - **6.** Brandmelde- und Alarmierungsanlagen,
+      - **7.** Sicherheitsstromversorgungen.
+        - **(2)** Die Prüfungen nach Absatz 1 sind vor der ersten Inbetriebnahme der technischen Anlagen, unverzüglich nach einer wesentlichen Änderung und jeweils wiederkehrend alle drei Jahre durchführen zu lassen. <br/> (3) Prüfsachverständige sind in ihren jeweiligen Fachbereichen anerkannte Personen im Sinne der §§ 34 und 35 der Durchführungsverordnung zur SächsBO vom 2. September 2004 (SächsGVBl. S. 427), die zuletzt durch Artikel 1 der Verordnung vom 8. Oktober 2014 (SächsGVBl. S. 647) geändert worden ist, in der jeweils geltenden Fassung. <br/> (4) Der Bauherr oder der Betreiber hat Prüfsachverständige mit der Durchführung der Prüfungen nach den Absätzen 1, 2 und 8 auf seine Kosten zu beauftragen, dafür die nötigen Vorrichtungen und fachlich geeigneten Arbeitskräfte bereitzustellen und die erforderlichen Unterlagen für die Prüfungen bereitzuhalten. <br/> (5) Über das Ergebnis von Prüfungen nach den Absätzen 1, 2 und 8 hat der Prüfsachverständige einen Bericht anzufertigen und dem Auftraggeber auszuhändigen. Im Bericht ist der ordnungsgemäße Zustand der technischen Anlage zu bescheinigen oder sind festgestellte Mängel, die eine konkrete Gefahr für die Sicherheit von Personen darstellen, und gesondert hiervon sonstige Mängel aufzuführen. <br/> (6) Der Bauherr oder der Betreiber hat die bei den Prüfungen festgestellten Mängel, die eine konkrete Gefahr für die Sicherheit von Personen darstellen, unverzüglich, sonstige Mängel in angemessener Frist beseitigen zu lassen. Der Prüfsachverständige hat sich von der Beseitigung der Mängel, die eine konkrete Gefahr für die Sicherheit von Personen darstellen, zu überzeugen und darüber eine ergänzende Bescheinigung auszustellen. Werden diese Mängel nicht fristgerecht beseitigt, hat der Prüfsachverständige dies der zuständigen Bauaufsichtsbehörde mitzuteilen.“
+    - **b)** Die Absätze 7 und 8 werden aufgehoben.
+    - **c)** Absatz 9 wird Absatz 7 und die Angabe „(Absatz 3)“ wird durch die Angabe „(Absatz 2)“ ersetzt.
+    - **d)** Absatz 10 wird Absatz 8 und wie folgt geändert:
+      - **aa)** In Satz 1 wird die Angabe „Absatz 3“ durch die Angabe „Absatz 2“ ersetzt.
+      - **bb)** In Satz 2 werden die Wörter „oder Einrichtungen“ gestrichen.
+    - **e)** Absatz 11 wird Absatz 9.
+  - **4.** In § 3 Satz 1 wird die Angabe „§ 2 Abs. 3“ durch die Angabe „§ 2 Absatz 2“ ersetzt.
+  - **5.** In § 1 Satzteil vor Nummer 1, der Überschrift zu § 3 und § 3 Satz 1 werden jeweils die Wörter „und Einrichtungen“ gestrichen.
+  - **6.** § 4 wird wie folgt geändert:
+    - **a)** In Nummer 1 wird die Angabe „Abs. 6“ durch die Angabe „Absatz 4“ ersetzt.
+    - **b)** In Nummer 2 wird die Angabe „Abs. 8“ durch die Angabe „Absatz 6“ ersetzt.
+    - **c)** In Nummer 3 wird die Angabe „Abs. 9“ durch die Angabe „Absatz 7“ ersetzt.
+
+### Artikel 4  Inkrafttreten
+
+- Diese Verordnung tritt am Tag nach ihrer Verkündung in Kraft. Artikel 1 Nummer 39 tritt am 1. Januar 2015 in Kraft.
+- Dresden, den 8. Oktober 2014
+- Der Staatsminister des Innern <br/> Markus Ulbig

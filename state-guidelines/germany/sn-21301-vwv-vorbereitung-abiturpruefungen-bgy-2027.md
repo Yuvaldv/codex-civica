@@ -214,7 +214,7 @@ generated_by: "pipeline/germany/saxony.py"
   - Es sind 60 BE erreichbar.
 
 - **5.** Zugelassene Hilfsmittel:
-  - [Grundgesetz](https://www.revosax.sachsen.de/federal_laws/215/redirect) für die Bundesrepublik Deutschland.
+  - [Grundgesetz](../../laws/germany/gg.md) für die Bundesrepublik Deutschland.
 
 ### V. Kennziffer 7.0.1 (wGy) Volks- und Betriebswirtschaftslehre mit Rechnungswesen Leistungskurs
 

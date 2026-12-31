@@ -16,7 +16,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## Gesetz über die Personalstruktur- und Personalbedarfsanalyse im Freistaat Sachsen (Sächsisches Personalanalysegesetz – SächsPersAnG)
 
-- erlassen als Artikel 5 des [Gesetzes zur Änderung beamten-, besoldungs- und versorgungsrechtlicher Vorschriften zur Umsetzung der Verbeamtung von Lehrkräften im Freistaat Sachsen](https://www.revosax.sachsen.de/vorschrift/17910)
+- erlassen als Artikel 5 des [Gesetzes zur Änderung beamten-, besoldungs- und versorgungsrechtlicher Vorschriften zur Umsetzung der Verbeamtung von Lehrkräften im Freistaat Sachsen](./sn-17910-g-aend-beamten-besoldungs-und-versorgungsrechtlicher-vorschrifte.md)
 
 - Vom 11. Dezember 2018
 

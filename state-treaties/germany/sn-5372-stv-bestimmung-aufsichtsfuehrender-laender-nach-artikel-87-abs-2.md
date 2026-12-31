@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Das Land Baden-Württemberg, <br/> der Freistaat Bayern, <br/> das Land Berlin, <br/> das Land Brandenburg, <br/> die Freie Hansestadt Bremen, <br/> die Freie und Hansestadt Hamburg, <br/> das Land Hessen, <br/> das Land Mecklenburg-Vorpommern, <br/> das Land Niedersachsen, <br/> das Land Nordrhein-Westfalen, <br/> das Land Rheinland-Pfalz, <br/> das Saarland, <br/> der Freistaat Sachsen, <br/> das Land Sachsen-Anhalt, <br/> das Land Schleswig-Holstein und <br/> der Freistaat Thüringen
 
-- schließen aufgrund von Artikel 87 Abs. 2 Satz 2 des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) nachstehenden Staatsvertrag:
+- schließen aufgrund von Artikel 87 Abs. 2 Satz 2 des [Grundgesetzes](../../laws/germany/gg.md) nachstehenden Staatsvertrag:
 
 ### Artikel 1
 
@@ -33,7 +33,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 3
 
-- <sup>1</sup>Das jeweils beteiligte Land kann mit der Hinterlegung der Ratifizierungsurkunde nach Artikel 5 erklären, daß dieser Staatsvertrag für bestimmte, im einzelnen bezeichnete soziale Versicherungsträger im Sinne des Artikel 87 Abs. 2 Satz 2 [Grundgesetz](https://www.revosax.sachsen.de/federal_laws/215/redirect) keine Anwendung finden soll. <sup>2</sup>Für soziale Versicherungsträger, die zukünftig die Voraussetzungen des Artikel 87 Abs. 2 Satz 2 [Grundgesetz](https://www.revosax.sachsen.de/federal_laws/215/redirect) erfüllen, kann eine solche Erklärung nach dem Eintreten dieser Voraussetzungen innerhalb einer Frist von 12 Monaten gegenüber der in Artikel 5 genannten Stelle abgegeben werden. <sup>3</sup>Der Erklärung nach Satz 2 wird am ersten Tag des Kalendermonats wirksam, der auf den Kalendermonat folgt, in dem die Erklärung abgegeben worden ist.
+- <sup>1</sup>Das jeweils beteiligte Land kann mit der Hinterlegung der Ratifizierungsurkunde nach Artikel 5 erklären, daß dieser Staatsvertrag für bestimmte, im einzelnen bezeichnete soziale Versicherungsträger im Sinne des Artikel 87 Abs. 2 Satz 2 [Grundgesetz](../../laws/germany/gg.md) keine Anwendung finden soll. <sup>2</sup>Für soziale Versicherungsträger, die zukünftig die Voraussetzungen des Artikel 87 Abs. 2 Satz 2 [Grundgesetz](../../laws/germany/gg.md) erfüllen, kann eine solche Erklärung nach dem Eintreten dieser Voraussetzungen innerhalb einer Frist von 12 Monaten gegenüber der in Artikel 5 genannten Stelle abgegeben werden. <sup>3</sup>Der Erklärung nach Satz 2 wird am ersten Tag des Kalendermonats wirksam, der auf den Kalendermonat folgt, in dem die Erklärung abgegeben worden ist.
 
 ### Artikel 4
 

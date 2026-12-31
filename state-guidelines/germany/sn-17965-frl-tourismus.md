@@ -116,7 +116,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **c)** bei gemeinsamen Vorhaben von Zuwendungsempfängern mit Kooperations- beziehungsweise Vertragspartnern eine entsprechende Kooperationsvereinbarung;
   - **d)** eine aussagekräftige Kostenkalkulation einschließlich detaillierter Leistungsbeschreibung und geeignetem Nachweis;
   - **e)** eine Versicherung darüber, dass für den beantragten Fördergegenstand kein Förderantrag nach einer anderen Förderrichtlinie des Freistaats Sachsen, der Bundesrepublik Deutschland oder der Europäischen Union gestellt wurde;
-  - **f)** eine Erklärung über die Vorsteuerabzugsberechtigung nach § 15 des [Umsatzsteuergesetzes](https://www.revosax.sachsen.de/federal_laws/411/redirect) in der Fassung der Bekanntmachung vom 21. Februar 2005 (BGBl. I S. 386), das zuletzt durch Artikel 3 des Gesetzes vom 29. Juni 2020 (BGBl. I S. 1512) geändert worden ist, in der jeweils geltenden Fassung.
+  - **f)** eine Erklärung über die Vorsteuerabzugsberechtigung nach § 15 des [Umsatzsteuergesetzes](../../laws/germany/ustg_1980.md) in der Fassung der Bekanntmachung vom 21. Februar 2005 (BGBl. I S. 386), das zuletzt durch Artikel 3 des Gesetzes vom 29. Juni 2020 (BGBl. I S. 1512) geändert worden ist, in der jeweils geltenden Fassung.
     - Maßnahmen der Destinationsentwicklung
   - **g)** aktuelle vom Staatsministerium für Wissenschaft, Kultur und Tourismus bestätigte Destinationsstrategie der DMO;
   - **h)** aktueller vom Staatsministerium für Wissenschaft, Kultur und Tourismus bestätigter Maßnahmenplan des LTV;

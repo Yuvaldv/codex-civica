@@ -18,42 +18,42 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Vom 20. Januar 2025
 
-- Zur Durchführung von § 45 des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect) – Kinder und Jugendhilfe – in der Fassung der Bekanntmachung vom 11. September 2012 (BGBl. I S. 2022), das zuletzt durch Artikel 5 des Gesetzes vom 21. November 2024 (BGBl. 2024 I Nr. 361) geändert worden ist, wird bestimmt:
+- Zur Durchführung von § 45 des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md) – Kinder und Jugendhilfe – in der Fassung der Bekanntmachung vom 11. September 2012 (BGBl. I S. 2022), das zuletzt durch Artikel 5 des Gesetzes vom 21. November 2024 (BGBl. 2024 I Nr. 361) geändert worden ist, wird bestimmt:
 
 ## Teil A Einweisung in die Anwendung
 
 ### I. Geltungsbereich
 
-- Diese Verwaltungsvorschrift gilt für Einrichtungen nach § 45a des Achten Buches Sozialgesetzbuch, in denen Kinder und Jugendliche ganztägig oder für einen Teil des Tages betreut werden oder Unterkunft erhalten und die nach § 45 und § 48a des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect) einer Erlaubnis bedürfen. Dazu gehören insbesondere
-  - **1.** sozialpädagogisch begleitete Wohnformen (§ 13 Absatz 3 des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect)),
-  - **2.** gemeinsame Wohnformen für Mütter oder Väter und Kinder (§ 19 des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect)),
-  - **3.** Tagesgruppen (§ 32 des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect)),
-  - **4.** Einrichtungen der Hilfe zur Erziehung über Tag und Nacht und sonstige betreute Wohnformen (§ 34 des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect)),
-  - **5.** Wohnformen zur intensiven sozialpädagogischen Einzelbetreuung (§ 35 des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect)),
-  - **6.** Wohnformen zur Leistungsgewährung nach § 35a Absatz 2 Nummer 2 und 4 des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect),
-  - **7.** Formen der Unterbringung zur Inobhutnahme (§§ 42, 42a des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect)) und
-  - **8.** Einrichtungen nach den Nummern 1 bis 6, in denen Kinder und Jugendliche ohne und mit Behinderungen nach dem [Achten Buch Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect) und dem [Neunten Buch Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect) inklusiv betreut und untergebracht werden.
+- Diese Verwaltungsvorschrift gilt für Einrichtungen nach § 45a des Achten Buches Sozialgesetzbuch, in denen Kinder und Jugendliche ganztägig oder für einen Teil des Tages betreut werden oder Unterkunft erhalten und die nach § 45 und § 48a des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md) einer Erlaubnis bedürfen. Dazu gehören insbesondere
+  - **1.** sozialpädagogisch begleitete Wohnformen (§ 13 Absatz 3 des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md)),
+  - **2.** gemeinsame Wohnformen für Mütter oder Väter und Kinder (§ 19 des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md)),
+  - **3.** Tagesgruppen (§ 32 des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md)),
+  - **4.** Einrichtungen der Hilfe zur Erziehung über Tag und Nacht und sonstige betreute Wohnformen (§ 34 des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md)),
+  - **5.** Wohnformen zur intensiven sozialpädagogischen Einzelbetreuung (§ 35 des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md)),
+  - **6.** Wohnformen zur Leistungsgewährung nach § 35a Absatz 2 Nummer 2 und 4 des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md),
+  - **7.** Formen der Unterbringung zur Inobhutnahme (§§ 42, 42a des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md)) und
+  - **8.** Einrichtungen nach den Nummern 1 bis 6, in denen Kinder und Jugendliche ohne und mit Behinderungen nach dem [Achten Buch Sozialgesetzbuch](../../laws/germany/sgb_8.md) und dem [Neunten Buch Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md) inklusiv betreut und untergebracht werden.
 
 ### II. Ausschluss der Anwendung
 
-- Diese Verwaltungsvorschrift gilt nicht für Tageseinrichtungen für Kinder und Kindertagespflege gemäß § 22 des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect). Sie gilt nicht für Einrichtungen für Kinder und Jugendliche mit Behinderungen gemäß Nummer 1.2 der [Verwaltungsvorschrift des Sächsischen Staatsministeriums für Soziales, Gesundheit, Jugend und Familie für den Betrieb von Einrichtungen für Kinder und Jugendliche mit Behinderungen](./sn-2086-vwvbeh.md) vom 16. Juni 2000 (SächsABl. S. 517), zuletzt enthalten in der Verwaltungsvorschrift vom 30. November 2023 (SächsABl. SDr. S. S 306).
+- Diese Verwaltungsvorschrift gilt nicht für Tageseinrichtungen für Kinder und Kindertagespflege gemäß § 22 des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md). Sie gilt nicht für Einrichtungen für Kinder und Jugendliche mit Behinderungen gemäß Nummer 1.2 der [Verwaltungsvorschrift des Sächsischen Staatsministeriums für Soziales, Gesundheit, Jugend und Familie für den Betrieb von Einrichtungen für Kinder und Jugendliche mit Behinderungen](./sn-2086-vwvbeh.md) vom 16. Juni 2000 (SächsABl. S. 517), zuletzt enthalten in der Verwaltungsvorschrift vom 30. November 2023 (SächsABl. SDr. S. S 306).
 
 ## Teil B Grundsätzliches
 
 ### I. Erteilung der Betriebserlaubnis
 
-- Die Erlaubnis für den Betrieb der Einrichtung nach § 45 des Achten Buches Sozialgesetzbuch oder der sonstigen betreuten Wohnform nach § 48a des Achten Buches Sozialgesetzbuch ist gemäß § 45 Absatz 2 Satz 1 des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect) zu erteilen, wenn das Wohl der Kinder und Jugendlichen in der Einrichtung oder der Wohnform gewährleistet ist.
+- Die Erlaubnis für den Betrieb der Einrichtung nach § 45 des Achten Buches Sozialgesetzbuch oder der sonstigen betreuten Wohnform nach § 48a des Achten Buches Sozialgesetzbuch ist gemäß § 45 Absatz 2 Satz 1 des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md) zu erteilen, wenn das Wohl der Kinder und Jugendlichen in der Einrichtung oder der Wohnform gewährleistet ist.
 
 ### II. Wohl der Kinder und Jugendlichen
 
 - **1.** Ziel der pädagogischen Arbeit in den Einrichtungen ist es, die individuelle und soziale Entwicklung von Kindern und Jugendlichen zu selbstbestimmten, eigenverantwortlichen und gemeinschaftsfähigen Persönlichkeiten zu fördern. Dies beinhaltet die stetige Weiterentwicklung der Konzeption entsprechend des Bedarfs.
 
 - **2.** Das Wohl der Kinder und Jugendlichen in der Einrichtung oder der Wohnform ist in der Regel dann gewährleistet, wenn die dem Zweck und der Konzeption der Einrichtung entsprechenden
-  - **a)** räumlichen in Teil C geregelten (§ 45 Absatz 2 Satz 2 Nummer 2 erste Alternative des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect)),
-  - **b)** fachlichen in Teil D geregelten (§ 45 Absatz 2 Satz 2 Nummer 2 zweite Alternative des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect)),
-  - **c)** personellen in Teil E geregelten (§ 45 Absatz 2 Satz 2 Nummer 2 vierte Alternative des Achten Buches Sozialgesetzbuch) Voraussetzungen für den Betrieb erfüllt und die in § 45 Absatz 2 Satz 2 Nummer 1, Nummer 3 und Nummer 4 des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect) gestellten Anforderungen eingehalten sind.
+  - **a)** räumlichen in Teil C geregelten (§ 45 Absatz 2 Satz 2 Nummer 2 erste Alternative des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md)),
+  - **b)** fachlichen in Teil D geregelten (§ 45 Absatz 2 Satz 2 Nummer 2 zweite Alternative des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md)),
+  - **c)** personellen in Teil E geregelten (§ 45 Absatz 2 Satz 2 Nummer 2 vierte Alternative des Achten Buches Sozialgesetzbuch) Voraussetzungen für den Betrieb erfüllt und die in § 45 Absatz 2 Satz 2 Nummer 1, Nummer 3 und Nummer 4 des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md) gestellten Anforderungen eingehalten sind.
 
-- **3.** Die räumlichen, fachlichen, wirtschaftlichen und personellen Voraussetzungen sind vom Zweck und der Konzeption der jeweiligen Einrichtungen abhängige Mindestanforderungen. Diese können insbesondere nach Alter und Entwicklungsstand der Kinder und Jugendlichen differieren. Erfüllt oder übertrifft der Einrichtungsträger in der jeweiligen Einrichtung die Mindeststandards, welche das Wohl der Kinder und Jugendlichen gewährleisten, sind die Voraussetzungen an die Betriebserlaubniserteilung nach § 45 Absatz 2 Satz 2 des Achten Buches Sozialgesetzbuch unter Bezugnahme auf die vom Antragsteller nach § 45 Absatz 3 Nummer 1 des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect) vorgelegte Einrichtungskonzeption als erfüllt zu erachten. In der Betriebserlaubnis sind die in der jeweiligen Einrichtung erforderlichen Mindeststandards auszuweisen, die für die Gewährleistung des Kindeswohls erforderlich sind.
+- **3.** Die räumlichen, fachlichen, wirtschaftlichen und personellen Voraussetzungen sind vom Zweck und der Konzeption der jeweiligen Einrichtungen abhängige Mindestanforderungen. Diese können insbesondere nach Alter und Entwicklungsstand der Kinder und Jugendlichen differieren. Erfüllt oder übertrifft der Einrichtungsträger in der jeweiligen Einrichtung die Mindeststandards, welche das Wohl der Kinder und Jugendlichen gewährleisten, sind die Voraussetzungen an die Betriebserlaubniserteilung nach § 45 Absatz 2 Satz 2 des Achten Buches Sozialgesetzbuch unter Bezugnahme auf die vom Antragsteller nach § 45 Absatz 3 Nummer 1 des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md) vorgelegte Einrichtungskonzeption als erfüllt zu erachten. In der Betriebserlaubnis sind die in der jeweiligen Einrichtung erforderlichen Mindeststandards auszuweisen, die für die Gewährleistung des Kindeswohls erforderlich sind.
 
 - **4.** Der Einrichtungsträger ist im Bescheid zu verpflichten, besondere Vorkommnisse, die das Wohl der Kinder und Jugendlichen, den Betrieb der Einrichtung und die Sicherheitsbestimmungen in der Einrichtung betreffen, unverzüglich dem Landesjugendamt und dem zuständigen Jugendamt mitzuteilen.
 
@@ -86,7 +86,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **4.** Für die bauliche Gestaltung und die Ausstattung gilt:
   - **a)** Einrichtungen zur Unterbringung über Tag und Nacht sind mit Ein- oder Zweibettzimmern auszustatten, wobei Einbettzimmer eine Mindestfläche von 8 Quadratmetern und Doppelzimmer eine Mindestfläche von 14 Quadratmetern haben müssen. Der Einrichtungsträger hat dafür Sorge zu tragen, dass im Bedarfsfall Einzelunterbringungen ermöglicht werden können.
-  - **b)** Bei Einrichtungen nach § 19 des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect) muss das Zimmer für Mutter oder Vater und Kind mindestens 14 Quadratmeter groß sein.
+  - **b)** Bei Einrichtungen nach § 19 des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md) muss das Zimmer für Mutter oder Vater und Kind mindestens 14 Quadratmeter groß sein.
   - **c)** Bei Tagesgruppen beträgt die Mindestfläche 10 Quadratmeter pro Kind oder Jugendlichen bezogen auf die Einrichtung.
   - **d)** Fenster sind bei direkter Sonneneinstrahlung mit Sonnen- oder Blendschutzvorrichtungen zu versehen.
   - **e)** Fußböden müssen trittsicher und splitterfrei sein.
@@ -99,7 +99,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **b)** Eigene Räumlichkeiten für Therapieangebote sollen vorgehalten werden. Nummer 3 Satz 5 gilt entsprechend.
   - **c)** Abweichend von Nummer 4 Buchstabe a kann das Landesjugendamt festlegen, dass in Abhängigkeit von Zweck und Konzeption der Einrichtung höhere Raumbedarfe erforderlich sind.
 
-- **6.** Dem Schutzraumcharakter von Formen der Unterbringung zur Inobhutnahme nach Teil A Ziffer I Satz 2 Nummer 7 muss Rechnung getragen werden. Es muss eine erkennbare räumliche Trennung zwischen Plätzen nach § 42 des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect) und anderen Einrichtungen beziehungsweise Einrichtungsteilen bestehen (zum Beispiel abgegrenzter Bereich und eigene Zugänge).
+- **6.** Dem Schutzraumcharakter von Formen der Unterbringung zur Inobhutnahme nach Teil A Ziffer I Satz 2 Nummer 7 muss Rechnung getragen werden. Es muss eine erkennbare räumliche Trennung zwischen Plätzen nach § 42 des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md) und anderen Einrichtungen beziehungsweise Einrichtungsteilen bestehen (zum Beispiel abgegrenzter Bereich und eigene Zugänge).
 
 ## Teil D Fachliche Voraussetzungen
 
@@ -109,7 +109,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### I. Allgemeines
 
-- Die Prüfung der Eignung des Personals obliegt dem Einrichtungsträger. Dieser hat vor der Aufnahme des Betriebs der Einrichtung und vor dem Einsatz weiteren oder anderen Personals nachzuweisen, dass aufgabenspezifische Ausbildungsnachweise und erweiterte Führungszeugnisse nach § 30a Absatz 1 des Bundeszentralregistergesetzes in der Fassung der Bekanntmachung vom 21. September 1984 (BGBl. I S. 1229, 1985 I S. 195), das zuletzt durch Artikel 5 des Gesetzes vom 19. Juli 2024 (BGBl. 2024 I Nr. 245) geändert worden ist, beim Einrichtungsträger vorliegen sowie Behördenführungszeugnisse nach § 30 Absatz 5 des [Bundeszentralregistergesetzes](https://www.revosax.sachsen.de/federal_laws/123/redirect) zur Vorlage beim Landesjugendamt abgefordert sind. Durch Nebenbestimmung ist zu gewährleisten, dass der Einrichtungsträger im Abstand von höchstens fünf Jahren Führungszeugnisse erneut anfordert und prüft. § 47 des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect) bleibt unberührt.
+- Die Prüfung der Eignung des Personals obliegt dem Einrichtungsträger. Dieser hat vor der Aufnahme des Betriebs der Einrichtung und vor dem Einsatz weiteren oder anderen Personals nachzuweisen, dass aufgabenspezifische Ausbildungsnachweise und erweiterte Führungszeugnisse nach § 30a Absatz 1 des Bundeszentralregistergesetzes in der Fassung der Bekanntmachung vom 21. September 1984 (BGBl. I S. 1229, 1985 I S. 195), das zuletzt durch Artikel 5 des Gesetzes vom 19. Juli 2024 (BGBl. 2024 I Nr. 245) geändert worden ist, beim Einrichtungsträger vorliegen sowie Behördenführungszeugnisse nach § 30 Absatz 5 des [Bundeszentralregistergesetzes](../../laws/germany/bzrg.md) zur Vorlage beim Landesjugendamt abgefordert sind. Durch Nebenbestimmung ist zu gewährleisten, dass der Einrichtungsträger im Abstand von höchstens fünf Jahren Führungszeugnisse erneut anfordert und prüft. § 47 des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md) bleibt unberührt.
 
 ### II. Qualifikation
 
@@ -135,15 +135,15 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **2.** Der Einrichtungsträger ist zur Einhaltung des Personalmindestbedarfs und zur unverzüglichen Anzeige von Änderungen der Angaben nach Nummer 1 und der Konzeption zu verpflichten. Die Betriebserlaubnis ist mit dem Vorbehalt des Widerrufs für den Fall zu versehen, dass der Personalmindestbedarf bezogen auf die Belegung der Einrichtung nicht eingehalten ist oder Änderungen nicht mitgeteilt werden.
 
-- **3.** Zur Bestimmung des Personalmindestbedarfs gilt für Angebote nach § 13 Absatz 3 und § 32 des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect) Folgendes:
-  - **a)** in sozialpädagogisch begleiteten Wohnformen (§ 13 Absatz 3 des Achten Buches Sozialgesetzbuch) eine Fachkraft für acht junge Menschen nach § 7 Absatz 1 Nummer 4 des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect),
-  - **b)** in Tagesgruppen (§ 32 des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect)) eine Fachkraft für vier Kinder oder Jugendliche bei einer Gruppenstärke von maximal zehn Kindern oder Jugendlichen.
+- **3.** Zur Bestimmung des Personalmindestbedarfs gilt für Angebote nach § 13 Absatz 3 und § 32 des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md) Folgendes:
+  - **a)** in sozialpädagogisch begleiteten Wohnformen (§ 13 Absatz 3 des Achten Buches Sozialgesetzbuch) eine Fachkraft für acht junge Menschen nach § 7 Absatz 1 Nummer 4 des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md),
+  - **b)** in Tagesgruppen (§ 32 des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md)) eine Fachkraft für vier Kinder oder Jugendliche bei einer Gruppenstärke von maximal zehn Kindern oder Jugendlichen.
 
-- **4.** Zur Bestimmung des Personalmindestbedarfs gilt für Angebote nach §§ 19, 34, 42 und 42a des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect) Folgendes:
+- **4.** Zur Bestimmung des Personalmindestbedarfs gilt für Angebote nach §§ 19, 34, 42 und 42a des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md) Folgendes:
   - **a)** Eine Gruppe darf höchstens aus zehn Kindern und Jugendlichen einschließlich Mütter und Väter bestehen.
   - **b)** Die personelle Mindestbesetzung muss entsprechend der Anzahl der Gruppen und der Gruppenstärke, dem Alter der zu betreuenden Kinder und Jugendlichen und der festgelegten Platzkapazität gewährleistet sein (Personalbemessung).
-  - **c)** Einrichtungen nach §§ 19, 34 und 35a des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect) haben zur Umsetzung des fachlichen Auftrags und zur Erfüllung der Aufsichtspflicht die Tages- und Nachtbetreuung zu gewährleisten. Bei der Berechnung des Personalmindestbedarfes soll die Konzeption, welche Bestandteil der Betriebserlaubnis ist, berücksichtigt werden. Räumliche Besonderheiten, die Aufnahmebereitschaft, das Alter der zu Betreuenden sowie ein besonderer Betreuungsbedarf können zusätzliches Personal und Ausstattung erfordern.
-  - **d)** Einrichtungen der Inobhutnahme nach §§ 42, 42a des [Achten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect) haben die Aufnahmebereitschaft und Betreuung über Tag und Nacht sicherzustellen.
+  - **c)** Einrichtungen nach §§ 19, 34 und 35a des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md) haben zur Umsetzung des fachlichen Auftrags und zur Erfüllung der Aufsichtspflicht die Tages- und Nachtbetreuung zu gewährleisten. Bei der Berechnung des Personalmindestbedarfes soll die Konzeption, welche Bestandteil der Betriebserlaubnis ist, berücksichtigt werden. Räumliche Besonderheiten, die Aufnahmebereitschaft, das Alter der zu Betreuenden sowie ein besonderer Betreuungsbedarf können zusätzliches Personal und Ausstattung erfordern.
+  - **d)** Einrichtungen der Inobhutnahme nach §§ 42, 42a des [Achten Buches Sozialgesetzbuch](../../laws/germany/sgb_8.md) haben die Aufnahmebereitschaft und Betreuung über Tag und Nacht sicherzustellen.
 
 - **5.** Jede Einrichtung muss eine pädagogische Leitung haben. Die gruppenfreie Zeit für die pädagogische Leitung ist mit einem Sechzehntel Vollzeitäquivalent je Vollzeitäquivalent an Fachkräften zu bemessen.
 

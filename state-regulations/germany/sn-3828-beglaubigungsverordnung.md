@@ -20,11 +20,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Rechtsbereinigt mit Stand vom 9. August 2014
 
-- Aufgrund von § 1 des [Vorläufigen Verwaltungsverfahrensgesetzes für den Freistaat Sachsen (SächsVwVfG)](https://www.revosax.sachsen.de/vorschrift/4014/4026#p1) vom 21. Januar 1993 (SächsGVBl. S. 74), geändert durch Gesetz vom 19. April 1994 (SächsGVBl. S. 777), in Verbindung mit § 33 Abs. 1 Satz 2 und Abs. 4 und § 34 Abs. 1 Satz 1 und Abs. 4 des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect) ([VwVfG](https://www.revosax.sachsen.de/federal_laws/429/redirect)) vom 25. Mai 1976 (BGBl. I S. 1253), zuletzt geändert durch Gesetz vom 12. September 1996 (BGBl. I S. 1354), wird verordnet:
+- Aufgrund von § 1 des [Vorläufigen Verwaltungsverfahrensgesetzes für den Freistaat Sachsen (SächsVwVfG)](https://www.revosax.sachsen.de/vorschrift/4014/4026#p1) vom 21. Januar 1993 (SächsGVBl. S. 74), geändert durch Gesetz vom 19. April 1994 (SächsGVBl. S. 777), in Verbindung mit § 33 Abs. 1 Satz 2 und Abs. 4 und § 34 Abs. 1 Satz 1 und Abs. 4 des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md) ([VwVfG](../../laws/germany/vwvfg.md)) vom 25. Mai 1976 (BGBl. I S. 1253), zuletzt geändert durch Gesetz vom 12. September 1996 (BGBl. I S. 1354), wird verordnet:
 
 ### § 1  Befugnisse zur amtlichen Beglaubigung
 
-- Zur amtlichen Beglaubigung der in § 33 Abs. 1 Satz 2 und Abs. 4 [VwVfG](https://www.revosax.sachsen.de/federal_laws/429/redirect) genannten Dokumente und der in § 34 Abs. 1 und 4 [VwVfG](https://www.revosax.sachsen.de/federal_laws/429/redirect) genannten Unterschriften und Handzeichen sind befugt:
+- Zur amtlichen Beglaubigung der in § 33 Abs. 1 Satz 2 und Abs. 4 [VwVfG](../../laws/germany/vwvfg.md) genannten Dokumente und der in § 34 Abs. 1 und 4 [VwVfG](../../laws/germany/vwvfg.md) genannten Unterschriften und Handzeichen sind befugt:
   - **1.** die Behörden und Gerichte des Freistaates Sachsen,
   - **2.** die Behörden der Gemeinden, Verwaltungsverbände und Landkreise,
   - **3.** die Hochschulen im Sinne des § 1 Abs. 1 des [Gesetzes über die Freiheit der Hochschulen im Freistaat Sachsen (Sächsisches Hochschulfreiheitsgesetz – SächsHSFG)](https://www.revosax.sachsen.de/Text.link?stid=12688&jabs=p1) in der Fassung der Bekanntmachung vom 15. Januar 2013 (SächsGVBl. S. 3), das durch Artikel 24 des Gesetzes vom 18. Dezember 2013 (SächsGVBl. S. 970, 1086) geändert worden ist, in der jeweils geltenden Fassung, im Rahmen ihrer sachlichen Zuständigkeit,

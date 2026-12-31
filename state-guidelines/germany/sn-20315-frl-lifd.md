@@ -78,11 +78,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## III. Zuwendungsempfänger
 
-- **1.** Zuwendungsempfänger sind juristische Personen des privaten oder öffentlichen Rechts, rechtsfähige Personengesellschaften sowie Personen, die eine freiberufliche Tätigkeit im Sinne von § 18 [EStG](https://www.revosax.sachsen.de/federal_laws/157/redirect) ausüben.
+- **1.** Zuwendungsempfänger sind juristische Personen des privaten oder öffentlichen Rechts, rechtsfähige Personengesellschaften sowie Personen, die eine freiberufliche Tätigkeit im Sinne von § 18 [EStG](../../laws/germany/estg.md) ausüben.
 
 - **2.** Zuwendungsempfänger sowie Kooperationspartner haben ihren Sitz oder eine Betriebsstätte im Freistaat Sachsen.
 
-- **3.** Von der Förderung ausgeschlossen sind Antragsteller, über deren Vermögen ein Insolvenzverfahren beantragt oder eröffnet worden ist. Dasselbe gilt für Antragsteller, die eine eidesstattliche Versicherung nach § 807 der [Zivilprozessordnung](https://www.revosax.sachsen.de/federal_laws/492/redirect) in der Fassung der Bekanntmachung vom 5. Dezember 2005 (BGBl. I S. 3202; 2006 I S. 431; 2007 I S. 1781), die zuletzt durch Artikel 19 des Gesetzes vom 22. Februar 2023 (BGBl. 2023 I Nr. 51) geändert worden ist, oder § 284 der [Abgabenordnung](https://www.revosax.sachsen.de/federal_laws/53/redirect) in der Fassung der Bekanntmachung vom 1. Oktober 2002 (BGBl. I S. 3866; 2003 I S. 61), die zuletzt durch Artikel 4 des Gesetzes vom 20. Dezember 2022 (BGBl. I S. 2730) geändert worden ist, abgegeben haben.
+- **3.** Von der Förderung ausgeschlossen sind Antragsteller, über deren Vermögen ein Insolvenzverfahren beantragt oder eröffnet worden ist. Dasselbe gilt für Antragsteller, die eine eidesstattliche Versicherung nach § 807 der [Zivilprozessordnung](../../laws/germany/zpo.md) in der Fassung der Bekanntmachung vom 5. Dezember 2005 (BGBl. I S. 3202; 2006 I S. 431; 2007 I S. 1781), die zuletzt durch Artikel 19 des Gesetzes vom 22. Februar 2023 (BGBl. 2023 I Nr. 51) geändert worden ist, oder § 284 der [Abgabenordnung](../../laws/germany/ao_1977.md) in der Fassung der Bekanntmachung vom 1. Oktober 2002 (BGBl. I S. 3866; 2003 I S. 61), die zuletzt durch Artikel 4 des Gesetzes vom 20. Dezember 2022 (BGBl. I S. 2730) geändert worden ist, abgegeben haben.
 
 ## IV. Zuwendungsvoraussetzungen
 

@@ -44,11 +44,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### 1\. Anwendungsbereich
 
-- Diese Verwaltungsvorschrift regelt die Ausübung des ministeriellen Weisungsrechts gegenüber den Staatsanwaltschaften gemäß den §§ 146, 147 [Gerichtsverfassungsgesetz](https://www.revosax.sachsen.de/federal_laws/218/redirect). Sie gilt für das Staatsministerium der Justiz sowie für die Generalstaatsanwaltschaft.
+- Diese Verwaltungsvorschrift regelt die Ausübung des ministeriellen Weisungsrechts gegenüber den Staatsanwaltschaften gemäß den §§ 146, 147 [Gerichtsverfassungsgesetz](../../laws/germany/gvg.md). Sie gilt für das Staatsministerium der Justiz sowie für die Generalstaatsanwaltschaft.
 
 ### 2\. Grundsatz
 
-- Das Weisungsrecht ist im Rahmen der gesetzlichen Vorgaben auszuüben. Dabei wird insbesondere das Legalitätsprinzip (§ 152 Abs. 2 [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect)) und die Pflicht zur objektiven und sachgerechten Strafverfolgung beachtet.
+- Das Weisungsrecht ist im Rahmen der gesetzlichen Vorgaben auszuüben. Dabei wird insbesondere das Legalitätsprinzip (§ 152 Abs. 2 [Strafprozessordnung](../../laws/germany/stpo.md)) und die Pflicht zur objektiven und sachgerechten Strafverfolgung beachtet.
 
 ## II. Ausübung des Weisungsrechts
 

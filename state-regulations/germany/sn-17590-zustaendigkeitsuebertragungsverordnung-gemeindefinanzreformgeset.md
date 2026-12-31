@@ -18,11 +18,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Vom 1. März 2018
 
-- Auf Grund des § 8 des [Gemeindefinanzreformgesetzes](https://www.revosax.sachsen.de/federal_laws/196/redirect) in der Fassung der Bekanntmachung vom 10. März 2009 (BGBl. I S. 502) verordnet die Staatsregierung:
+- Auf Grund des § 8 des [Gemeindefinanzreformgesetzes](../../laws/germany/gemfinrefg.md) in der Fassung der Bekanntmachung vom 10. März 2009 (BGBl. I S. 502) verordnet die Staatsregierung:
 
 ### § 1  Subdelegation
 
-- Die der Staatsregierung durch die §§ 2, 4 Absatz 2, §§ 5, 5a Absatz 3 Satz 3, § 5d Absatz 2 und § 6 Absatz 8 des [Gemeindefinanzreformgesetzes](https://www.revosax.sachsen.de/federal_laws/196/redirect) erteilten Ermächtigungen zum Erlass einer Rechtsverordnung werden auf das Staatsministerium der Finanzen übertragen.
+- Die der Staatsregierung durch die §§ 2, 4 Absatz 2, §§ 5, 5a Absatz 3 Satz 3, § 5d Absatz 2 und § 6 Absatz 8 des [Gemeindefinanzreformgesetzes](../../laws/germany/gemfinrefg.md) erteilten Ermächtigungen zum Erlass einer Rechtsverordnung werden auf das Staatsministerium der Finanzen übertragen.
 
 ### § 2  Inkrafttreten, Außerkrafttreten
 

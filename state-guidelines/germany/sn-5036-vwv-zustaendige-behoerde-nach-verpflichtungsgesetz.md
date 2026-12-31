@@ -22,10 +22,10 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Aufgrund von § 1 der Verordnung der Sächsischen Staatsregierung über Zuständigkeiten nach dem Gesetz über die förmliche Verpflichtung nichtbeamteter Personen ( [Verpflichtungsgesetz](https://www.revosax.sachsen.de/Text.link?stid=2231)) vom 29. Oktober 1993 (SächsGVBl. S. 1041) wird für den Geschäftsbereich des Sächsischen Staatsministeriums des Innern bestimmt:
 
-- Für die Verpflichtung nach § 1 des [Verpflichtungsgesetzes](https://www.revosax.sachsen.de/federal_laws/420/redirect) ist zuständig:
-  - **1.** im Falle des § 1 Abs. 1 Nr. 1 des [Verpflichtungsgesetzes](https://www.revosax.sachsen.de/federal_laws/420/redirect) die für die Einstellung oder Bestellung zuständige Behörde oder Stelle. Diese kann sich bei der Durchführung der Verpflichtung der Behörde oder Stelle bedienen, bei der die zu verpflichtende Person beschäftigt oder für die sie tätig ist,
-  - **2.** im Falle des § 1 Abs. 1 Nr. 2 des [Verpflichtungsgesetzes](https://www.revosax.sachsen.de/federal_laws/420/redirect) die Behörde oder Stelle, für die der Verband oder sonstige Zusammenschluss, der Betrieb oder das Unternehmen Aufgaben der öffentlichen Verwaltung ausführt.
-  - **3.** im Falle des § 1 Abs. 1 Nr. 3 des [Verpflichtungsgesetzes](https://www.revosax.sachsen.de/federal_laws/420/redirect) die für die öffentliche Bestellung zuständige Behörde oder Stelle.
+- Für die Verpflichtung nach § 1 des [Verpflichtungsgesetzes](../../laws/germany/verpflg.md) ist zuständig:
+  - **1.** im Falle des § 1 Abs. 1 Nr. 1 des [Verpflichtungsgesetzes](../../laws/germany/verpflg.md) die für die Einstellung oder Bestellung zuständige Behörde oder Stelle. Diese kann sich bei der Durchführung der Verpflichtung der Behörde oder Stelle bedienen, bei der die zu verpflichtende Person beschäftigt oder für die sie tätig ist,
+  - **2.** im Falle des § 1 Abs. 1 Nr. 2 des [Verpflichtungsgesetzes](../../laws/germany/verpflg.md) die Behörde oder Stelle, für die der Verband oder sonstige Zusammenschluss, der Betrieb oder das Unternehmen Aufgaben der öffentlichen Verwaltung ausführt.
+  - **3.** im Falle des § 1 Abs. 1 Nr. 3 des [Verpflichtungsgesetzes](../../laws/germany/verpflg.md) die für die öffentliche Bestellung zuständige Behörde oder Stelle.
 
 - Dresden, den 17. Januar 1994
 

@@ -63,7 +63,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **14.** Plakate, Schilder, Bild- oder Schrifttafeln oder sonstige Werbeanlagen oder Markierungszeichen aufzustellen oder anzubringen;
   - **15.** Veranstaltungen jedweder Art durchzuführen;
   - **16.** jede Art von Wasser-, Motor-, Geländelauf-, Geländerad- oder Flugsport einschließlich Modellflugsport zu betreiben;
-  - **17.** im Schutzgebiet mit Luftfahrzeugen im Sinne des § 1 Abs. 2 des [Luftverkehrsgesetzes](https://www.revosax.sachsen.de/federal_laws/280/redirect) ( LuftVG) in der jeweils geltenden Fassung zu starten oder zu landen außer in den Fällen des § 25 Abs. 2 [LuftVG](https://www.revosax.sachsen.de/federal_laws/280/redirect).
+  - **17.** im Schutzgebiet mit Luftfahrzeugen im Sinne des § 1 Abs. 2 des [Luftverkehrsgesetzes](../../laws/germany/luftvg.md) ( LuftVG) in der jeweils geltenden Fassung zu starten oder zu landen außer in den Fällen des § 25 Abs. 2 [LuftVG](../../laws/germany/luftvg.md).
     - Rechtsbereinigt mit Stand vom 9. Mai 2007
 
 ### § 5  Zulässige Handlungen
@@ -131,7 +131,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **14.** entgegen § 4 Abs. 2 Nr. 14 Plakate, Schilder, Bild- oder Schrifttafeln oder sonstige Werbeanlagen oder Markierungszeichen aufstellt oder anbringt;
   - **15.** entgegen § 4 Abs. 2 Nr. 15 Veranstaltungen jedweder Art durchführt;
   - **16.** entgegen § 4 Abs. 2 Nr. 16 jede Art von Wasser-, Motor-, Geländelauf-, Geländerad- oder Flugsport einschließlich Modellflugsport betreibt;
-  - **17.** entgegen § 4 Abs. 2 Nr. 17 Luftfahrzeuge im Sinne des § 1 Abs. 2 des LuftVG startet oder landet außer in den Fällen des § 25 Abs. 2 [LuftVG](https://www.revosax.sachsen.de/federal_laws/280/redirect).
+  - **17.** entgegen § 4 Abs. 2 Nr. 17 Luftfahrzeuge im Sinne des § 1 Abs. 2 des LuftVG startet oder landet außer in den Fällen des § 25 Abs. 2 [LuftVG](../../laws/germany/luftvg.md).
 - **(3)** Ordnungswidrig im Sinne des § 61 Abs. 1 Nr. 1 [SächsNatSchG](https://www.revosax.sachsen.de/Text.link?stid=120&jabs=p61) handelt weiterhin, wer vorsätzlich oder fahrlässig
   - **1.** nach § 5 zulässige Handlungen über den durch die Maßgabe gesetzten Rahmen hinaus durchführt und somit gegen Verbote des § 4 verstößt;
   - **2.** einer Einzelanordnung nach § 16 Abs. 4 [SächsNatSchG](https://www.revosax.sachsen.de/Text.link?stid=120&jabs=p16) zuwiderhandelt;

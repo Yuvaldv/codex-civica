@@ -18,7 +18,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Vom 25. Mai 2004
 
-- Der Berufsbildungsausschuss beim Regierungspräsidium Chemnitz hat am 25. Mai 2004 die folgende Verwaltungsvorschrift für die gemäß § 42 [Berufsbildungsgesetz](https://www.revosax.sachsen.de/federal_laws/83/redirect) ([BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect)) vom 14. August 1969 (BGBl. I S. 1112), zuletzt geändert durch Artikel 40 des Gesetzes vom 24. Dezember 2003 (BGBl. I S. 2954, 2993), in Verbindung mit den jeweiligen Ausbildungsordnungen für die Ausbildungsberufe der Landwirtschaft und der Hauswirtschaft durchzuführenden Zwischenprüfungen erlassen:
+- Der Berufsbildungsausschuss beim Regierungspräsidium Chemnitz hat am 25. Mai 2004 die folgende Verwaltungsvorschrift für die gemäß § 42 [Berufsbildungsgesetz](../../laws/germany/bbig_2005.md) ([BBiG](../../laws/germany/bbig_2005.md)) vom 14. August 1969 (BGBl. I S. 1112), zuletzt geändert durch Artikel 40 des Gesetzes vom 24. Dezember 2003 (BGBl. I S. 2954, 2993), in Verbindung mit den jeweiligen Ausbildungsordnungen für die Ausbildungsberufe der Landwirtschaft und der Hauswirtschaft durchzuführenden Zwischenprüfungen erlassen:
 
 ## 1\. Ziel
 
@@ -50,7 +50,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## 8\. Prüfungsausschüsse
 
-- Für die Durchführung der Zwischenprüfung kann die zuständige Stelle Prüfungsausschüsse, die bereits für Abschlussprüfungen errichtet sind, für zuständig erklären oder besondere Prüfungsausschüsse errichten. Bei der Zusammensetzung und Berufung sind die sich aus den §§ 37, 38 [BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect) ergebenden Grundsätze zu wahren.
+- Für die Durchführung der Zwischenprüfung kann die zuständige Stelle Prüfungsausschüsse, die bereits für Abschlussprüfungen errichtet sind, für zuständig erklären oder besondere Prüfungsausschüsse errichten. Bei der Zusammensetzung und Berufung sind die sich aus den §§ 37, 38 [BBiG](../../laws/germany/bbig_2005.md) ergebenden Grundsätze zu wahren.
 
 ## 9\. Bewertung, Feststellung des Ausbildungsstandes
 

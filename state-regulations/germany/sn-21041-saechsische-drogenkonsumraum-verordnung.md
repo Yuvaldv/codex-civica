@@ -18,11 +18,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Vom 13. August 2024
 
-- Auf Grund des § 10a Absatz 2 des [Betäubungsmittelgesetzes](https://www.revosax.sachsen.de/federal_laws/110/redirect) in der Fassung der Bekanntmachung vom 1. März 1994 (BGBl. I S. 358), der durch Artikel 1 des Gesetzes vom 28. März 2000 (BGBl. I S. 302) eingefügt worden ist, verordnet die Staatsregierung:
+- Auf Grund des § 10a Absatz 2 des [Betäubungsmittelgesetzes](../../laws/germany/btmg_1981.md) in der Fassung der Bekanntmachung vom 1. März 1994 (BGBl. I S. 358), der durch Artikel 1 des Gesetzes vom 28. März 2000 (BGBl. I S. 302) eingefügt worden ist, verordnet die Staatsregierung:
 
 ### § 1 Voraussetzungen für die Erteilung der Erlaubnis
 
-- **(1)** Die oberste Landesgesundheitsbehörde (Erlaubnisbehörde) kann auf Antrag die Erlaubnis zum Betrieb eines Drogenkonsumraumes nach § 10a Absatz 1 des [Betäubungsmittelgesetzes](https://www.revosax.sachsen.de/federal_laws/110/redirect) in Städten mit mehr als 100 000 Einwohnerinnen und Einwohnern erteilen, wenn die in § 2 aufgeführten Betriebszwecke verfolgt und die Mindeststandards nach den §§ 3 bis 13 eingehalten werden.
+- **(1)** Die oberste Landesgesundheitsbehörde (Erlaubnisbehörde) kann auf Antrag die Erlaubnis zum Betrieb eines Drogenkonsumraumes nach § 10a Absatz 1 des [Betäubungsmittelgesetzes](../../laws/germany/btmg_1981.md) in Städten mit mehr als 100 000 Einwohnerinnen und Einwohnern erteilen, wenn die in § 2 aufgeführten Betriebszwecke verfolgt und die Mindeststandards nach den §§ 3 bis 13 eingehalten werden.
 - **(2)** Andere Vorschriften für den Betrieb eines Drogenkonsumraumes, insbesondere die Vorschriften des Infektions- und Arbeitsschutzes sowie des Baurechts, bleiben unberührt.
 
 ### § 2 Betriebszwecke
@@ -43,7 +43,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **3.** Opiatabhängige, die sich bekanntermaßen in einer substitutionsgestützten Behandlung befinden und
   - **4.** Personen, denen erkennbar die Einsichtsfähigkeit in die durch den Konsum erfolgende Gesundheitsschädigung fehlt.
 - **(3)** <sup>1</sup>Der Konsum von Betäubungsmitteln im Drogenkonsumraum darf nur
-  - **1.** mitgeführte, ärztlich nicht verschriebene Betäubungsmittel im Sinne des § 1 Absatz 1 des [Betäubungsmittelgesetzes](https://www.revosax.sachsen.de/federal_laws/110/redirect) betreffen,
+  - **1.** mitgeführte, ärztlich nicht verschriebene Betäubungsmittel im Sinne des § 1 Absatz 1 des [Betäubungsmittelgesetzes](../../laws/germany/btmg_1981.md) betreffen,
   - **2.** intravenös, inhalativ, nasal oder oral erfolgen.
 - <sup>2</sup>Vor der Benutzung des Konsumraumes sind die mitgeführten Betäubungsmittel dem Personal zur Sichtkontrolle vorzulegen. <sup>3</sup>Die zulässigen Konsumstoffe und Konsummuster können vom Betreiber aus sachlichen Gründen durch Festlegung in der Hausordnung weiter beschränkt werden.
 
@@ -78,7 +78,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 8 Maßnahmen zur Verhinderung von Straftaten
 
-- **(1)** Straftaten, abgesehen vom Besitz von Betäubungsmitteln nach § 29 Absatz 1 Satz 1 Nummer 3 des [Betäubungsmittelgesetzes](https://www.revosax.sachsen.de/federal_laws/110/redirect) zum Eigenverbrauch in geringer Menge, dürfen innerhalb des Drogenkonsumraumes und der übrigen Einrichtung nicht geduldet werden.
+- **(1)** Straftaten, abgesehen vom Besitz von Betäubungsmitteln nach § 29 Absatz 1 Satz 1 Nummer 3 des [Betäubungsmittelgesetzes](../../laws/germany/btmg_1981.md) zum Eigenverbrauch in geringer Menge, dürfen innerhalb des Drogenkonsumraumes und der übrigen Einrichtung nicht geduldet werden.
 - **(2)** Das Personal hat
   - **1.** die Nutzerin oder den Nutzer erforderlichenfalls nochmals auf die entsprechende Regelung der Hausordnung gemäß § 10 Absatz 3 Nummer 5 hinzuweisen und
   - **2.** nicht zu duldende Straftaten mit den ihm zur Verfügung stehenden Möglichkeiten unverzüglich zu unterbinden und bei ausbleibendem Erfolg die Polizei zu benachrichtigen.
@@ -97,7 +97,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **2.** welche Betäubungsmittel konsumiert werden dürfen,
   - **3.** dass alle Nutzerinnen und Nutzer die mitgeführten Betäubungsmittel einer Sichtkontrolle durch das Personal zuzuführen haben,
   - **4.** welche Konsummuster geduldet werden,
-  - **5.** dass Straftaten, abgesehen vom Besitz von Betäubungsmitteln zum Eigenverbrauch in geringer Menge nach § 29 Absatz 1 Satz 1 Nummer 3 des [Betäubungsmittelgesetzes](https://www.revosax.sachsen.de/federal_laws/110/redirect), innerhalb des Drogenkonsumraumes nicht geduldet werden und
+  - **5.** dass Straftaten, abgesehen vom Besitz von Betäubungsmitteln zum Eigenverbrauch in geringer Menge nach § 29 Absatz 1 Satz 1 Nummer 3 des [Betäubungsmittelgesetzes](../../laws/germany/btmg_1981.md), innerhalb des Drogenkonsumraumes nicht geduldet werden und
   - **6.** dass die Androhung oder Anwendung von Gewalt nicht geduldet wird.
 - **(4)** <sup>1</sup>Personen, die gegen die Hausordnung verstoßen, können von der Nutzung des Drogenkonsumraumes ausgeschlossen werden. <sup>2</sup>Die Dauer des Ausschlusses ist dabei von der Leitung festzulegen.
 
@@ -120,7 +120,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 13 Verantwortlichkeit
 
-- **(1)** <sup>1</sup>Die Leitung des Drogenkonsumraumes muss fachlich ausgebildet und persönlich zuverlässig sein. <sup>2</sup>Sie ist verantwortlich für die Einhaltung der in dieser Verordnung festgelegten Anforderungen, der Auflagen der Erlaubnisbehörde sowie der Anordnungen der Überwachungsbehörde. <sup>3</sup>Die Leitung des Drogenkonsumraumes ist Verantwortlicher im Sinne des § 10a Absatz 2 Satz 2 Nummer 10 des [Betäubungsmittelgesetzes](https://www.revosax.sachsen.de/federal_laws/110/redirect).
+- **(1)** <sup>1</sup>Die Leitung des Drogenkonsumraumes muss fachlich ausgebildet und persönlich zuverlässig sein. <sup>2</sup>Sie ist verantwortlich für die Einhaltung der in dieser Verordnung festgelegten Anforderungen, der Auflagen der Erlaubnisbehörde sowie der Anordnungen der Überwachungsbehörde. <sup>3</sup>Die Leitung des Drogenkonsumraumes ist Verantwortlicher im Sinne des § 10a Absatz 2 Satz 2 Nummer 10 des [Betäubungsmittelgesetzes](../../laws/germany/btmg_1981.md).
 - **(2)** <sup>1</sup>Der Betreiber des Drogenkonsumraumes hat für die Einhaltung der Anforderungen, Auflagen und Anordnungen nach Absatz 1 ebenfalls Sorge zu tragen. <sup>2</sup>Er hat weiterhin dafür Sorge zu tragen, dass das Personal keine aktive Hilfe beim Konsum der Betäubungsmittel leistet.
 
 ### § 14 Erlaubnisverfahren

@@ -34,7 +34,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **5.** Der Landesbeirat kann bei ihm eingehende Beschwerden, Hinweise oder Anregungen von Bürgerinnen und Bürgern mit einer Stellungnahme an die Landesbeauftragte oder den Landesbeauftragten und die Staatsministerien weiterleiten.
 
-- **6.** Der Landesbeirat ist die maßgebliche Interessenvertretung der Menschen mit Behinderungen im Sinne des § 131 Absatz 2 des [Neunten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect) vom 23. Dezember 2016 (BGBl. I S. 3234), das zuletzt durch Artikel 4 des Gesetzes vom 20. Dezember 2022 (BGBl. I S. 2560) geändert worden ist, und nimmt deren durch Gesetz oder auf Grund eines Gesetzes bestimmten Aufgaben wahr.
+- **6.** Der Landesbeirat ist die maßgebliche Interessenvertretung der Menschen mit Behinderungen im Sinne des § 131 Absatz 2 des [Neunten Buches Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md) vom 23. Dezember 2016 (BGBl. I S. 3234), das zuletzt durch Artikel 4 des Gesetzes vom 20. Dezember 2022 (BGBl. I S. 2560) geändert worden ist, und nimmt deren durch Gesetz oder auf Grund eines Gesetzes bestimmten Aufgaben wahr.
 
 - **7.** Er kann insoweit nach § 13 Absatz 1 Satz 2 Nummer 2 Satz 2 des [Sächsischen Inklusionsgesetzes](https://www.revosax.sachsen.de/vorschrift/18283#p13) gegenüber Dritten als die Interessenvertretung der Menschen mit Behinderungen im Freistaat Sachsen tätig werden.
 
@@ -51,7 +51,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **d)** der Sächsische Behinderten- und Rehabilitationssportverband e. V.,
   - **e)** der Lebendiger Leben! e. V.,
   - **f)** der Kinder- und Jugendring Sachsen e. V.,
-  - **g)** die Landesarbeitsgemeinschaft Werkstatträte ([LAG](https://www.revosax.sachsen.de/federal_laws/777/redirect) WR),
+  - **g)** die Landesarbeitsgemeinschaft Werkstatträte ([LAG](../../laws/germany/lag.md) WR),
   - **h)** die LIGA Selbstvertretung Sachsen – Behinderung und Menschenrechte in Sachsen,
   - **i)** die Landesarbeitsgemeinschaft Inklusion in Sachsen (LAGIS) Gemeinsam leben – Gemeinsam lernen e. V.,
   - **j)** das BilingualERleben, Netzwerk,

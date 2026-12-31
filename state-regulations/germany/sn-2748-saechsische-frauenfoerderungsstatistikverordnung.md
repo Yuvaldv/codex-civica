@@ -36,7 +36,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1  Erhebungsmerkmale
 
-- **(1)** Grundlage für die Analyse der Situation weiblicher Beschäftigter ist der in den Dienststellen nach § 6 Abs. 1 Nr. 2 bis 4 des Gesetzes über die Statistiken der öffentlichen Finanzen und des Personals im öffentlichen Dienst ([Finanz- und Personalstatistikgesetz](https://www.revosax.sachsen.de/federal_laws/182/redirect) –  [FPStatG](https://www.revosax.sachsen.de/federal_laws/182/redirect)) in der Fassung der Bekanntmachung vom 22. Februar 2006 (BGBl. I S. 438) in der jeweils geltenden Fassung, erhobene Personalstand.
+- **(1)** Grundlage für die Analyse der Situation weiblicher Beschäftigter ist der in den Dienststellen nach § 6 Abs. 1 Nr. 2 bis 4 des Gesetzes über die Statistiken der öffentlichen Finanzen und des Personals im öffentlichen Dienst ([Finanz- und Personalstatistikgesetz](../../laws/germany/fpstatg.md) –  [FPStatG](../../laws/germany/fpstatg.md)) in der Fassung der Bekanntmachung vom 22. Februar 2006 (BGBl. I S. 438) in der jeweils geltenden Fassung, erhobene Personalstand.
 - **(2)** <sup>1</sup>Über Absatz 1 hinaus erheben die Dienststellen folgende statistische Angaben:
   - **1.** die Art des für die Dienststelle geltenden Tarifvertrages;
   - **2.** die Zahl der Beamten einschließlich der Richter, getrennt nach Voll- und Teilzeitbeschäftigung, Funktionen, Laufbahngruppen und Laufbahnen;

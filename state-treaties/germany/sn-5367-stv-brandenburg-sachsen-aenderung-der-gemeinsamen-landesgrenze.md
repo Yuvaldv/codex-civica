@@ -19,7 +19,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## Staatsvertrag zwischen dem Land Brandenburg und dem Freistaat Sachsen über die Änderung der gemeinsamen Landesgrenze
 
-- Das Land Brandenburg und der Freistaat Sachsen (Vertragsparteien) schließen auf der Grundlage des Artikels 29 Abs. 7 des Grundgesetzes in Verbindung mit § 2 Abs. 1 des Gesetzes über das Verfahren bei sonstigen Änderungen des Gebietsbestandes der Länder nach Artikel 29 Abs. 7 des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) vom 30. Juli 1979 (BGBl. I S. 1325) folgenden Staatsvertrag:
+- Das Land Brandenburg und der Freistaat Sachsen (Vertragsparteien) schließen auf der Grundlage des Artikels 29 Abs. 7 des Grundgesetzes in Verbindung mit § 2 Abs. 1 des Gesetzes über das Verfahren bei sonstigen Änderungen des Gebietsbestandes der Länder nach Artikel 29 Abs. 7 des [Grundgesetzes](../../laws/germany/gg.md) vom 30. Juli 1979 (BGBl. I S. 1325) folgenden Staatsvertrag:
 
 ### Artikel 1
 

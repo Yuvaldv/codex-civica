@@ -63,9 +63,9 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 8  Abwicklung
 
 - Der Fonds wird zum 31. Dezember 2022 aufgelöst.<sup>6</sup>
-  - **1** § 2 geändert durch [Gesetz vom 10. Juni 2020](https://www.revosax.sachsen.de/vorschrift/18726) (SächsGVBl. S. 283)
-  - **2** § 3 geändert durch [Gesetz vom 10. Juni 2020](https://www.revosax.sachsen.de/vorschrift/18726) (SächsGVBl. S. 283)
-  - **3** § 4 geändert durch [Gesetz vom 10. Juni 2020](https://www.revosax.sachsen.de/vorschrift/18726) (SächsGVBl. S. 283)
-  - **4** § 5 geändert durch [Gesetz vom 10. Juni 2020](https://www.revosax.sachsen.de/vorschrift/18726) (SächsGVBl. S. 283)
-  - **5** § 6 geändert durch [Gesetz vom 10. Juni 2020](https://www.revosax.sachsen.de/vorschrift/18726) (SächsGVBl. S. 283)
-  - **6** § 8 neu gefasst durch [Gesetz vom 10. Juni 2020](https://www.revosax.sachsen.de/vorschrift/18726) (SächsGVBl. S. 283)
+  - **1** § 2 geändert durch [Gesetz vom 10. Juni 2020](./sn-18726-aend-g-sondervermoegen-beseitigung-schadensfolgen-extremwetterer.md) (SächsGVBl. S. 283)
+  - **2** § 3 geändert durch [Gesetz vom 10. Juni 2020](./sn-18726-aend-g-sondervermoegen-beseitigung-schadensfolgen-extremwetterer.md) (SächsGVBl. S. 283)
+  - **3** § 4 geändert durch [Gesetz vom 10. Juni 2020](./sn-18726-aend-g-sondervermoegen-beseitigung-schadensfolgen-extremwetterer.md) (SächsGVBl. S. 283)
+  - **4** § 5 geändert durch [Gesetz vom 10. Juni 2020](./sn-18726-aend-g-sondervermoegen-beseitigung-schadensfolgen-extremwetterer.md) (SächsGVBl. S. 283)
+  - **5** § 6 geändert durch [Gesetz vom 10. Juni 2020](./sn-18726-aend-g-sondervermoegen-beseitigung-schadensfolgen-extremwetterer.md) (SächsGVBl. S. 283)
+  - **6** § 8 neu gefasst durch [Gesetz vom 10. Juni 2020](./sn-18726-aend-g-sondervermoegen-beseitigung-schadensfolgen-extremwetterer.md) (SächsGVBl. S. 283)

@@ -22,21 +22,21 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1  Anzeige nach § 10 PflSchG bei Beratung und Anwendung
 
-- **(1)** Die Anzeige nach § 10 Satz 1 [PflSchG](https://www.revosax.sachsen.de/federal_laws/864/redirect) hat elektronisch über einen Online-Zugang oder schriftlich bei der zuständigen Behörde zu erfolgen und muss folgende Angaben enthalten:
+- **(1)** Die Anzeige nach § 10 Satz 1 [PflSchG](../../laws/germany/pflschg_2012.md) hat elektronisch über einen Online-Zugang oder schriftlich bei der zuständigen Behörde zu erfolgen und muss folgende Angaben enthalten:
   - **1.** den Namen, die Anschrift und die Telekommunikationsdaten des Betriebs sowie des Betriebsinhabers oder Geschäftsführers,
-  - **2.** den Namen, die Anschrift und den Sachkundenachweis gemäß § 9 Abs. 1 Nr. 1 bis 3 [PflSchG](https://www.revosax.sachsen.de/federal_laws/864/redirect) der Personen, die
+  - **2.** den Namen, die Anschrift und den Sachkundenachweis gemäß § 9 Abs. 1 Nr. 1 bis 3 [PflSchG](../../laws/germany/pflschg_2012.md) der Personen, die
     - **a)** Pflanzenschutzmittel anwenden,
     - **b)** andere über die Anwendung von Pflanzenschutzmitteln beraten oder
     - **c)** Personen, die Pflanzenschutzmittel im Rahmen eines Ausbildungsverhältnisses oder einer Hilfstätigkeit anwenden, anleiten oder beaufsichtigen, und
   - **3.** die Angabe, ob Pflanzenschutzmittel auf landwirtschaftlich, forstwirtschaftlich oder gärtnerisch genutzten Freilandflächen oder auf anderen Flächen angewendet werden sollen.
-- **(2)** Änderungen der angezeigten Verhältnisse, insbesondere auch die Beendigung von Tätigkeiten nach § 10 Satz 1 [PflSchG](https://www.revosax.sachsen.de/federal_laws/864/redirect), hat der Anzeigepflichtige unverzüglich der zuständigen Behörde elektronisch über einen Online-Zugang oder schriftlich mitzuteilen.
+- **(2)** Änderungen der angezeigten Verhältnisse, insbesondere auch die Beendigung von Tätigkeiten nach § 10 Satz 1 [PflSchG](../../laws/germany/pflschg_2012.md), hat der Anzeigepflichtige unverzüglich der zuständigen Behörde elektronisch über einen Online-Zugang oder schriftlich mitzuteilen.
 
 ### § 2  Anzeige nach § 24 Abs. 1 Satz 1 PflSchG bei der Abgabe von Pflanzenschutzmitteln
 
-- **(1)** Die Anzeige nach § 24 Abs. 1 Satz 1 [PflSchG](https://www.revosax.sachsen.de/federal_laws/864/redirect) hat elektronisch über einen Online-Zugang oder schriftlich bei der zuständigen Behörde zu erfolgen und muss folgende Angaben enthalten:
+- **(1)** Die Anzeige nach § 24 Abs. 1 Satz 1 [PflSchG](../../laws/germany/pflschg_2012.md) hat elektronisch über einen Online-Zugang oder schriftlich bei der zuständigen Behörde zu erfolgen und muss folgende Angaben enthalten:
   - **1.** den Namen, die Anschrift und die Telekommunikationsdaten des Betriebs sowie des Betriebsinhabers oder Geschäftsführers,
   - **2.** den Ort der Tätigkeit,
-  - **3.** den Sachkundenachweis gemäß § 9 Abs. 1 Nr. 4 und 5 [PflSchG](https://www.revosax.sachsen.de/federal_laws/864/redirect),
+  - **3.** den Sachkundenachweis gemäß § 9 Abs. 1 Nr. 4 und 5 [PflSchG](../../laws/germany/pflschg_2012.md),
   - **4.** den Namen und die Anschrift der Personen, die Pflanzenschutzmittel
     - **a)** in Verkehr bringen,
     - **b)** einführen oder
@@ -46,7 +46,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 3  Anerkennung der Kontrollwerkstätten
 
-- **(1)** <sup>1</sup>Die Prüfung von Pflanzenschutzgeräten nach § 3 Abs. 1 Satz 1 der Verordnung über die Prüfung von Pflanzenschutzgeräten ([Pflanzenschutz-Geräteverordnung](https://www.revosax.sachsen.de/federal_laws/865/redirect)) vom 27. Juni 2013 (BGBl. I S. 1953, 1962), in der jeweils geltenden Fassung, wird durch amtlich anerkannte Kontrollwerkstätten durchgeführt. <sup>2</sup>Eine Werkstatt wird auf Antrag von der zuständigen Behörde als amtliche Kontrollwerkstatt anerkannt, wenn sie
+- **(1)** <sup>1</sup>Die Prüfung von Pflanzenschutzgeräten nach § 3 Abs. 1 Satz 1 der Verordnung über die Prüfung von Pflanzenschutzgeräten ([Pflanzenschutz-Geräteverordnung](../../regulations/germany/pflschger_tv.md)) vom 27. Juni 2013 (BGBl. I S. 1953, 1962), in der jeweils geltenden Fassung, wird durch amtlich anerkannte Kontrollwerkstätten durchgeführt. <sup>2</sup>Eine Werkstatt wird auf Antrag von der zuständigen Behörde als amtliche Kontrollwerkstatt anerkannt, wenn sie
   - **1.** in ausreichendem Umfang über fachlich geeignetes und zuverlässiges Kontrollpersonal verfügt,
   - **2.** die für die Prüfungsmaßnahmen notwendigen betrieblichen Ausrüstungen besitzt und
   - **3.** die Gewähr dafür bietet, dass die Instandhaltungsmaßnahmen und Prüfungen unter Einhaltung der dafür geltenden Vorschriften durchgeführt werden.
@@ -68,4 +68,4 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 5  Ordnungswidrigkeiten
 
-- Ordnungswidrig im Sinne des § 68 Abs. 1 Nr. 3 Buchst. a [PflSchG](https://www.revosax.sachsen.de/federal_laws/864/redirect) handelt, wer vorsätzlich oder fahrlässig entgegen § 4 Abs. 1 Satz 1 Schadorganismen nicht oder nicht ausreichend bekämpft oder bekämpfen lässt.
+- Ordnungswidrig im Sinne des § 68 Abs. 1 Nr. 3 Buchst. a [PflSchG](../../laws/germany/pflschg_2012.md) handelt, wer vorsätzlich oder fahrlässig entgegen § 4 Abs. 1 Satz 1 Schadorganismen nicht oder nicht ausreichend bekämpft oder bekämpfen lässt.

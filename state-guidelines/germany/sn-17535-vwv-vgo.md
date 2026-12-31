@@ -73,7 +73,7 @@ generated_by: "pipeline/germany/saxony.py"
 - Dritter Abschnitt<br/> Vorschriften für besondere Vollzugsformen
   - **27** Abwendung des Vollzuges der Ersatzfreiheitstrafe durch Tilgung der Geldstrafe
   - **28** Untersuchungshaft, vorläufige Unterbringung, Sicherungshaft und vorläufige Festnahme
-  - **29** Einstweilige Unterbringung nach § 126a der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect)
+  - **29** Einstweilige Unterbringung nach § 126a der [Strafprozessordnung](../../laws/germany/stpo.md)
   - **30** Auslieferungshaft, Durchlieferungshaft
   - **31** Zivilhaft
   - **32** Mehrere Freiheitsentziehungen
@@ -160,13 +160,13 @@ generated_by: "pipeline/germany/saxony.py"
   - **a)** Freiheitsstrafe (auch Ersatzfreiheitsstrafe), Strafarrest und Sicherungsverwahrung die Vollstreckungsbehörde,
   - **b)** Jugendstrafe die Vollstreckungsleiterin oder der Vollstreckungsleiter,
   - **c)** Untersuchungshaft das Gericht,
-  - **d)** vorläufiger Unterbringung nach § 275a Absatz 6 der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) das Gericht,
-  - **e)** Sicherungshaft nach § 453c der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) das Gericht,
-  - **f)** einstweiliger Unterbringung nach § 126a der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) das Gericht,
+  - **d)** vorläufiger Unterbringung nach § 275a Absatz 6 der [Strafprozessordnung](../../laws/germany/stpo.md) das Gericht,
+  - **e)** Sicherungshaft nach § 453c der [Strafprozessordnung](../../laws/germany/stpo.md) das Gericht,
+  - **f)** einstweiliger Unterbringung nach § 126a der [Strafprozessordnung](../../laws/germany/stpo.md) das Gericht,
   - **g)** Auslieferungshaft und Durchlieferungshaft das Gericht oder die Generalstaatsanwaltschaft,
   - **h)** Erzwingungshaft die Vollstreckungsbehörde,
   - **i)** Ordnungs- und Zwangshaft in Straf- und Bußgeldsachen das Gericht, wenn es die Vollstreckung unmittelbar veranlasst, oder die Staatsanwaltschaft als ersuchte Behörde,
-  - **j)** gerichtlich angeordneter Ordnungs- und Zwangshaft, außer in Straf- und Bußgeldsachen, sowie Sicherungshaft nach den §§ 918, 933 der [Zivilprozessordnung](https://www.revosax.sachsen.de/federal_laws/492/redirect) und Haft nach § 98 Absatz 2 der [Insolvenzordnung](https://www.revosax.sachsen.de/federal_laws/245/redirect) das Gericht.
+  - **j)** gerichtlich angeordneter Ordnungs- und Zwangshaft, außer in Straf- und Bußgeldsachen, sowie Sicherungshaft nach den §§ 918, 933 der [Zivilprozessordnung](../../laws/germany/zpo.md) und Haft nach § 98 Absatz 2 der [Insolvenzordnung](../../laws/germany/inso.md) das Gericht.
 
 - Entlassung ist die förmliche Verfügung der Beendigung einer Freiheitsentziehung.
 
@@ -206,7 +206,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Vorläufige Aufnahme ist die Ingewahrsamnahme der betreffenden Person durch eine Anstalt. Vorübergehende Abwesenheit ist jeder Zeitraum, in dem sich Gefangene außerhalb der Anstalt aufhalten.
 
-- Zivilhaft ist der Vollzug einer gerichtlich angeordneten Ordnungs-, Zwangs- und Erzwingungshaft sowie Sicherungshaft nach den §§ 918, 933 der [Zivilprozessordnung](https://www.revosax.sachsen.de/federal_laws/492/redirect) und Haft nach § 98 Absatz 2 der [Insolvenzordnung](https://www.revosax.sachsen.de/federal_laws/245/redirect).
+- Zivilhaft ist der Vollzug einer gerichtlich angeordneten Ordnungs-, Zwangs- und Erzwingungshaft sowie Sicherungshaft nach den §§ 918, 933 der [Zivilprozessordnung](../../laws/germany/zpo.md) und Haft nach § 98 Absatz 2 der [Insolvenzordnung](../../laws/germany/inso.md).
 
 - Zuführung ist die Verbringung von Personen in den Gewahrsam einer Anstalt.
 
@@ -277,7 +277,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(2)** Ohne Aufnahmeersuchen darf vorläufig aufgenommen werden:
   - **a)** wer sich unter Vorzeigen einer auf eine andere Anstalt lautenden Ladung selbst stellt; die Ladung ist zu den Gefangenenpersonalakten zu nehmen,
   - **b)** wer sich selbst stellt, ohne eine Ladung vorweisen zu können, wenn durch sofortige fernmündliche Rückfrage bei der zuständigen Behörde festgestellt werden kann, dass die sich selbst stellende Person dem Vollzug zuzuführen ist,
-  - **c)** wer auf Grund eines Haftbefehls, eines Unterbringungsbefehls oder einer Ausschreibung zur Festnahme ergriffen worden ist, wenn die einliefernde Polizeidienststelle im Ausnahmefall im Wege der Amtshilfe den Grund der Festnahme schriftlich darlegt; die Anstaltsleitung ist unverzüglich zu verständigen; es ist, mit Ausnahme für den Vollstreckungshaftbefehl nach § 457 Absatz 2 der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect), sicherzustellen, dass die ergriffene Person unverzüglich, spätestens am Tag nach der Ergreifung, dem Gericht vorgeführt wird,
+  - **c)** wer auf Grund eines Haftbefehls, eines Unterbringungsbefehls oder einer Ausschreibung zur Festnahme ergriffen worden ist, wenn die einliefernde Polizeidienststelle im Ausnahmefall im Wege der Amtshilfe den Grund der Festnahme schriftlich darlegt; die Anstaltsleitung ist unverzüglich zu verständigen; es ist, mit Ausnahme für den Vollstreckungshaftbefehl nach § 457 Absatz 2 der [Strafprozessordnung](../../laws/germany/stpo.md), sicherzustellen, dass die ergriffene Person unverzüglich, spätestens am Tag nach der Ergreifung, dem Gericht vorgeführt wird,
   - **d)** eine vorläufig festgenommene Person, wenn eine schriftliche Verfügung des Gerichts oder der Staatsanwaltschaft vorliegt; in Ausnahmefällen genügt eine von der Polizeidienststelle ausgestellte und unterschriebene Einlieferungsanzeige; die Anstaltsleitung ist unverzüglich zu unterrichten; es ist sicherzustellen, dass die ergriffene Person unverzüglich, spätestens am Tag nach der Ergreifung, dem Gericht vorgeführt wird.
 
 - **(3)** Während der Zeit zwischen 22.00 Uhr und 6.00 Uhr (Unzeit) kann die Anstalt vorläufige Aufnahmen ohne Aufnahmeersuchen ablehnen.
@@ -292,7 +292,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### 11 Soforthilfe
 
-- **(1)** Ergibt sich bei oder nach der, auch nur vorläufigen, Aufnahme die Notwendigkeit zu Sofortmaßnahmen für hilfsbedürftige Angehörige (§ 11 Absatz 1 Nummer 1 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)), sind die zuständigen Bediensteten hiervon in Kenntnis zu setzen. Diese benachrichtigen unverzüglich die zuständige Verwaltungsbehörde des Ortes, an dem sich die hilfsbedürftigen Angehörigen aufhalten. Die Gefangenen sind von dieser Mitteilung unverzüglich zu unterrichten. Werden der Anstalt von der Verwaltungsbehörde getroffene Maßnahmen bekannt, sind auch diese den Gefangenen unverzüglich mitzuteilen.
+- **(1)** Ergibt sich bei oder nach der, auch nur vorläufigen, Aufnahme die Notwendigkeit zu Sofortmaßnahmen für hilfsbedürftige Angehörige (§ 11 Absatz 1 Nummer 1 des [Strafgesetzbuchs](../../laws/germany/stgb.md)), sind die zuständigen Bediensteten hiervon in Kenntnis zu setzen. Diese benachrichtigen unverzüglich die zuständige Verwaltungsbehörde des Ortes, an dem sich die hilfsbedürftigen Angehörigen aufhalten. Die Gefangenen sind von dieser Mitteilung unverzüglich zu unterrichten. Werden der Anstalt von der Verwaltungsbehörde getroffene Maßnahmen bekannt, sind auch diese den Gefangenen unverzüglich mitzuteilen.
 
 - **(2)** Ist Habe von Gefangenen außerhalb der Anstalt sicherzustellen, sind die zuständigen Bediensteten hiervon zu unterrichten.
 
@@ -336,16 +336,16 @@ generated_by: "pipeline/germany/saxony.py"
 #### 16 Berechnung der Strafzeit
 
 - **(1)** Die vorläufige Berechnung der Strafzeit obliegt den hierzu bestimmten Bediensteten. Für die vorläufige Berechnung gelten die einschlägigen Vorschriften der Strafvollstreckungsordnung. Zur Berechnung der Strafzeit gehört auch die Errechnung des Zeitpunktes, zu dem die Vollstreckung des Strafrestes zur Bewährung ausgesetzt werden kann, und zwar
-  - **a)** bei zeitigen Freiheitsstrafen von mehr als zwei Monaten der Zeitpunkt nach § 57 Absatz 1 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect),
-  - **b)** bei zeitigen Freiheitsstrafen von mehr als neun Monaten der Zeitpunkt nach § 57 Absatz 2 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect),
-  - **c)** bei lebenslangen Freiheitsstrafen der Zeitpunkt nach § 57a Absatz 1 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect),
-  - **d)** bei einer Jugendstrafe von mehr als einem Jahr der Zeitpunkt nach § 88 Absatz 2 Satz 2 des [Jugendgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/255/redirect).
+  - **a)** bei zeitigen Freiheitsstrafen von mehr als zwei Monaten der Zeitpunkt nach § 57 Absatz 1 des [Strafgesetzbuchs](../../laws/germany/stgb.md),
+  - **b)** bei zeitigen Freiheitsstrafen von mehr als neun Monaten der Zeitpunkt nach § 57 Absatz 2 des [Strafgesetzbuchs](../../laws/germany/stgb.md),
+  - **c)** bei lebenslangen Freiheitsstrafen der Zeitpunkt nach § 57a Absatz 1 des [Strafgesetzbuchs](../../laws/germany/stgb.md),
+  - **d)** bei einer Jugendstrafe von mehr als einem Jahr der Zeitpunkt nach § 88 Absatz 2 Satz 2 des [Jugendgerichtsgesetzes](../../laws/germany/jgg.md).
 
 - § 36 Absatz 1 der Strafvollstreckungsordnung bleibt unberührt.
 
 - **(2)** Den Gefangenen ist die vorläufige Berechnung der Strafzeit bei der Aufnahmeverhandlung oder später gegen Unterschrift bekannt zu geben. Ihnen ist zu eröffnen, dass die Vollstreckungsbehörde für die endgültige Berechnung der Strafzeit zuständig ist und sie über Abweichungen der endgültigen von der vorläufigen Strafzeitberechnung unterrichtet werden. Jede Änderung der Strafzeitberechnung ist den Gefangenen gegen Unterschrift mitzuteilen.
 
-- **(3)** Die Gefangenen sind darauf hinzuweisen, dass sie die Strafzeitberechnung nach § 458 der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) gerichtlich überprüfen lassen können.
+- **(3)** Die Gefangenen sind darauf hinzuweisen, dass sie die Strafzeitberechnung nach § 458 der [Strafprozessordnung](../../laws/germany/stpo.md) gerichtlich überprüfen lassen können.
 
 - **(4)** Die beiden Stücke des Aufnahmeersuchens sind hinsichtlich der Strafzeitberechnung zu ergänzen.
 
@@ -365,7 +365,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(4)** Die beigezogenen Akten sind zurückzugeben, sobald sie entbehrlich sind.
 
-- **(5)** Bei der Sichtung der Daten aus einer beigezogenen Gefangenenpersonalakte ist das Verwertungsverbot nach den §§ 51, 52 des [Bundeszentralregistergesetzes](https://www.revosax.sachsen.de/federal_laws/123/redirect) zu beachten.
+- **(5)** Bei der Sichtung der Daten aus einer beigezogenen Gefangenenpersonalakte ist das Verwertungsverbot nach den §§ 51, 52 des [Bundeszentralregistergesetzes](../../laws/germany/bzrg.md) zu beachten.
 
 ### Zweiter Abschnitt Mitteilungen
 
@@ -392,13 +392,13 @@ generated_by: "pipeline/germany/saxony.py"
   - **b)** den Widerruf der Aussetzung des Strafrestes,
   - **c)** den Widerruf der Aussetzung der Unterbringung,
   - **d)** den Widerruf des Straferlasses oder
-  - **e)** die nach § 67c Absatz 2 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) angeordnete Vollstreckung der Unterbringung
+  - **e)** die nach § 67c Absatz 2 des [Strafgesetzbuchs](../../laws/germany/stgb.md) angeordnete Vollstreckung der Unterbringung
 
 - beizufügen.
 
 - **(3)** Die Aufnahme von Jugendstrafgefangenen ist unter Beifügung eines der beiden Stücke des ergänzten Aufnahmeersuchens mitzuteilen:
   - **a)** der Einweisungsbehörde,
-  - **b)** nach Übergang der Vollstreckung nach § 85 Absatz 2 oder Absatz 3 des [Jugendgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/255/redirect) der neuen Vollstreckungsleitung; nach Übergang der Vollstreckung ist die neue Vollstreckungsleitung Einweisungsbehörde im Sinne dieser Geschäftsordnung.
+  - **b)** nach Übergang der Vollstreckung nach § 85 Absatz 2 oder Absatz 3 des [Jugendgerichtsgesetzes](../../laws/germany/jgg.md) der neuen Vollstreckungsleitung; nach Übergang der Vollstreckung ist die neue Vollstreckungsleitung Einweisungsbehörde im Sinne dieser Geschäftsordnung.
 
 - Der Mitteilung nach Satz 1 Buchstabe b sind zusätzlich zwei der mit dem Aufnahmeersuchen übersandten Urteilsabschriften beizufügen.
 
@@ -409,7 +409,7 @@ generated_by: "pipeline/germany/saxony.py"
 - Mitzuteilen sind:
   - **a)** der Polizeidienststelle die Aufnahme von Gefangenen zum Vollzug einer Freiheitsentziehung mit Ausnahme des Vollzuges von Zivilhaft; die Verwendung der elektronischen Schnittstelle ist zulässig,
   - **b)** der für den Sitz der Anstalt zuständigen Ausländerbehörde die Aufnahme von Ausländern zum Vollzug von Auslieferungshaft, Untersuchungshaft, Freiheitsstrafe und Jugendstrafe; dies gilt nicht bei einer sich an eine Verlegung anschließenden Aufnahme von Gefangenen, wenn der Vollzug der Freiheitsentziehung fortgesetzt wird,
-  - **c)** dem Jugendamt die Aufnahme von Gefangenen unter 21 Jahren zum Vollzug einer Freiheitsentziehung; dem Jugendamt ist auch eine Änderung der Strafzeit mitzuteilen, wenn das neue Strafende vor der Vollendung des 21. Lebensjahres liegt; bei Gefangenen im Jugendstrafvollzug, in Untersuchungshaft und in Sicherungshaft nach § 453c der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) ist in der Mitteilung um Übersendung eines Ermittlungsberichtes zu bitten,
+  - **c)** dem Jugendamt die Aufnahme von Gefangenen unter 21 Jahren zum Vollzug einer Freiheitsentziehung; dem Jugendamt ist auch eine Änderung der Strafzeit mitzuteilen, wenn das neue Strafende vor der Vollendung des 21. Lebensjahres liegt; bei Gefangenen im Jugendstrafvollzug, in Untersuchungshaft und in Sicherungshaft nach § 453c der [Strafprozessordnung](../../laws/germany/stpo.md) ist in der Mitteilung um Übersendung eines Ermittlungsberichtes zu bitten,
   - **d)** den Personensorgeberechtigten die Aufnahme von Minderjährigen.
 
 #### 24 Mitteilung der Aufnahme an die Meldebehörde
@@ -422,7 +422,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### 25 Bezug von Sozialleistungen
 
-- Erhält die Anstalt davon Kenntnis, dass Gefangene von öffentlichen Stellen Leistungen beziehen oder bei öffentlichen Stellen Leistungen beantragt haben, die für die Dauer des Vollzuges entfallen oder sich mindern, hat sie die Leistungsträger alsbald darüber zu unterrichten, dass und seit wann die Inhaftierung besteht. Den betroffenen Gefangenen ist eine Abschrift der Mitteilung unter Hinweis auf § 60 Absatz 1 Satz 1 Nummer 2 des [Ersten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/346/redirect) auszuhändigen.
+- Erhält die Anstalt davon Kenntnis, dass Gefangene von öffentlichen Stellen Leistungen beziehen oder bei öffentlichen Stellen Leistungen beantragt haben, die für die Dauer des Vollzuges entfallen oder sich mindern, hat sie die Leistungsträger alsbald darüber zu unterrichten, dass und seit wann die Inhaftierung besteht. Den betroffenen Gefangenen ist eine Abschrift der Mitteilung unter Hinweis auf § 60 Absatz 1 Satz 1 Nummer 2 des [Ersten Buches Sozialgesetzbuch](../../laws/germany/sgb_1.md) auszuhändigen.
 
 #### 26 nicht belegt
 
@@ -438,7 +438,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### 29 Einstweilige Unterbringung nach § 126a der Strafprozessordnung
 
-- **(1)** Die einstweilige Unterbringung (§ 126a der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect)) in einer Anstalt ist für höchstens 24 Stunden und nur dann zulässig, wenn eine sofortige Überführung in ein zuständiges psychiatrisches Krankenhaus oder eine zuständige Entziehungsanstalt nicht möglich ist.
+- **(1)** Die einstweilige Unterbringung (§ 126a der [Strafprozessordnung](../../laws/germany/stpo.md)) in einer Anstalt ist für höchstens 24 Stunden und nur dann zulässig, wenn eine sofortige Überführung in ein zuständiges psychiatrisches Krankenhaus oder eine zuständige Entziehungsanstalt nicht möglich ist.
 
 - **(2)** Ohne ein schriftliches Aufnahmeersuchen des Gerichts ist eine, auch nur vorläufige, Aufnahme unzulässig. Liegt ein Aufnahmeersuchen vor, ist diesem jedoch eine Abschrift des Unterbringungsbefehls nicht beigefügt, ist sie unverzüglich anzufordern.
 
@@ -448,7 +448,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### 31 Zivilhaft
 
-- Handelt es sich um die Aufnahme zur Zivilhaft, die die Vollstreckung von Erzwingungshaft nach dem [Gesetz über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect) (§ 87 der Strafvollstreckungsordnung) zum Gegenstand hat, oder um die Aufnahme zu gerichtlich erkannter Ordnungs- oder Zwangshaft, die anstelle eines uneinbringlichen Ordnungs- oder Zwangsgeldes vollstreckt wird, gilt Nummer 27 entsprechend.
+- Handelt es sich um die Aufnahme zur Zivilhaft, die die Vollstreckung von Erzwingungshaft nach dem [Gesetz über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md) (§ 87 der Strafvollstreckungsordnung) zum Gegenstand hat, oder um die Aufnahme zu gerichtlich erkannter Ordnungs- oder Zwangshaft, die anstelle eines uneinbringlichen Ordnungs- oder Zwangsgeldes vollstreckt wird, gilt Nummer 27 entsprechend.
 
 #### 32 Mehrere Freiheitsentziehungen
 
@@ -476,7 +476,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Besuche sind im IT-Fachverfahren nachzuweisen. Nach Verlegung oder Entlassung der Gefangenen ist ein Ausdruck des Nachweises zu den Gefangenenpersonalakten zu nehmen.
 
-- **(2)** Erledigte Besuchserlaubnisse des Gerichts nach § 119 Absatz 1 Nummer 1 der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) und Einzelsprechscheine sind zu den Gefangenenpersonalakten zu nehmen.
+- **(2)** Erledigte Besuchserlaubnisse des Gerichts nach § 119 Absatz 1 Nummer 1 der [Strafprozessordnung](../../laws/germany/stpo.md) und Einzelsprechscheine sind zu den Gefangenenpersonalakten zu nehmen.
 
 ### 36 Ein- und ausgehende Schreiben
 
@@ -598,7 +598,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **d)** bei Zivilhaft ein weiterer Vollzug nicht mehr zulässig ist,
   - **e)** bei Ersatzfreiheitsstrafe der ausstehende Betrag der Geldstrafe gezahlt ist.
 
-- **(2)** In den Fällen des Absatzes 1 Buchstabe b und c dürfen Gefangene grundsätzlich nur auf schriftliche Anordnung entlassen werden. Die Anordnung muss mit dem Dienstsiegel versehen sein. Im besonderen Einzelfall steht einer solchen Anordnung ein elektronisches Dokument gleich, das mit einer qualifizierten elektronischen Signatur nach dem [Vertrauensdienstegesetz](https://www.revosax.sachsen.de/federal_laws/1012/redirect) vom 18. Juli 2017 (BGBl. I S. 2745), das durch Artikel 2 des Gesetzes vom 18. Juli 2017 (BGBl. I S. 2745) geändert worden ist, in der jeweils geltenden Fassung, versehen ist. Dasselbe gilt für eine telefonisch oder per Telefax übermittelte Anordnung, wenn deren Echtheit vor der Entlassung durch einen unverzüglichen, spätestens innerhalb von 30 Minuten zu tätigenden Rückruf bestätigt wird. Der Rückruf und sein Ergebnis sind in den Gefangenenpersonalakten zu vermerken. Sollte bei der anordnenden Stelle trotz unverzüglichen Rückrufs niemand erreicht werden können, wird die telefonisch oder per Telefax übermittelte Anordnung bis zur Klärung, die unverzüglich herbeizuführen ist, nicht ausgeführt. Nach einer auf Grund einer telefonisch oder per Telefax ergangenen Anordnung erfolgten Entlassung ist zu überwachen, dass die Anordnung nachträglich schriftlich auf dem Postweg bestätigt wird.
+- **(2)** In den Fällen des Absatzes 1 Buchstabe b und c dürfen Gefangene grundsätzlich nur auf schriftliche Anordnung entlassen werden. Die Anordnung muss mit dem Dienstsiegel versehen sein. Im besonderen Einzelfall steht einer solchen Anordnung ein elektronisches Dokument gleich, das mit einer qualifizierten elektronischen Signatur nach dem [Vertrauensdienstegesetz](../../laws/germany/vdg.md) vom 18. Juli 2017 (BGBl. I S. 2745), das durch Artikel 2 des Gesetzes vom 18. Juli 2017 (BGBl. I S. 2745) geändert worden ist, in der jeweils geltenden Fassung, versehen ist. Dasselbe gilt für eine telefonisch oder per Telefax übermittelte Anordnung, wenn deren Echtheit vor der Entlassung durch einen unverzüglichen, spätestens innerhalb von 30 Minuten zu tätigenden Rückruf bestätigt wird. Der Rückruf und sein Ergebnis sind in den Gefangenenpersonalakten zu vermerken. Sollte bei der anordnenden Stelle trotz unverzüglichen Rückrufs niemand erreicht werden können, wird die telefonisch oder per Telefax übermittelte Anordnung bis zur Klärung, die unverzüglich herbeizuführen ist, nicht ausgeführt. Nach einer auf Grund einer telefonisch oder per Telefax ergangenen Anordnung erfolgten Entlassung ist zu überwachen, dass die Anordnung nachträglich schriftlich auf dem Postweg bestätigt wird.
 
 ### 49 Vorbereitung der Entlassung
 
@@ -618,9 +618,9 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(2)** Beim Übertritt ist eine Sachverfügung über die Entlassung zu treffen; sie ist mit der Verfügung nach Nummer 32 Absatz 1 Satz 2 zu verbinden. In der verbüßten Sache ist die Einweisungsbehörde durch eine schriftliche Verbüßungsanzeige zu informieren.
 
-- **(3)** Sieht die Vollstreckungsbehörde von der Vollstreckung einer Freiheitsstrafe, einer Jugendstrafe, einer Ersatzfreiheitsstrafe oder einer Maßregel der Besserung und Sicherung ab, wenn die Gefangenen wegen einer anderen Tat einer ausländischen Regierung ausgeliefert, an einen internationalen Strafgerichtshof überstellt oder aus dem Geltungsbereich der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) ausgewiesen werden, sind die Gefangenen über die Rechtsfolgen im Falle einer Rückkehr zu belehren, sofern die Pflicht zur Belehrung auf die Anstalt übertragen worden ist. Sind die Gefangenen der deutschen Sprache nicht hinreichend mächtig, ist ihnen zugleich eine Übersetzung in eine ihnen verständliche Sprache auszuhändigen oder ein Dolmetscher hinzuzuziehen.
+- **(3)** Sieht die Vollstreckungsbehörde von der Vollstreckung einer Freiheitsstrafe, einer Jugendstrafe, einer Ersatzfreiheitsstrafe oder einer Maßregel der Besserung und Sicherung ab, wenn die Gefangenen wegen einer anderen Tat einer ausländischen Regierung ausgeliefert, an einen internationalen Strafgerichtshof überstellt oder aus dem Geltungsbereich der [Strafprozessordnung](../../laws/germany/stpo.md) ausgewiesen werden, sind die Gefangenen über die Rechtsfolgen im Falle einer Rückkehr zu belehren, sofern die Pflicht zur Belehrung auf die Anstalt übertragen worden ist. Sind die Gefangenen der deutschen Sprache nicht hinreichend mächtig, ist ihnen zugleich eine Übersetzung in eine ihnen verständliche Sprache auszuhändigen oder ein Dolmetscher hinzuzuziehen.
 
-- **(4)** Die Gefangenen sind unmittelbar vor der Entlassung mündlich über die Bedeutung der Aussetzung des Strafrests zur Bewährung (§ 454 Absatz 4 Satz 2 der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect)) zu belehren, sofern der Anstalt die Belehrung übertragen ist. Sind die Gefangenen der deutschen Sprache nicht hinreichend mächtig, erfolgt die Belehrung in einer ihnen verständlichen Sprache bei Bedarf unter Hinzuziehung eines Dolmetschers.
+- **(4)** Die Gefangenen sind unmittelbar vor der Entlassung mündlich über die Bedeutung der Aussetzung des Strafrests zur Bewährung (§ 454 Absatz 4 Satz 2 der [Strafprozessordnung](../../laws/germany/stpo.md)) zu belehren, sofern der Anstalt die Belehrung übertragen ist. Sind die Gefangenen der deutschen Sprache nicht hinreichend mächtig, erfolgt die Belehrung in einer ihnen verständlichen Sprache bei Bedarf unter Hinzuziehung eines Dolmetschers.
 
 - **(5)** Wenn Gefangene nur deshalb in eine für sie unzuständige Anstalt verlegt werden, um von dort ausgeliefert, abgeschoben, in die Freiheit entlassen oder in eine Einrichtung außerhalb des Justizvollzuges verbracht zu werden, sind diese als Durchgangsgefangene zu behandeln. Es bedarf weder einer Übersendung der Gefangenenpersonalakten noch einer Aufnahme in der Anstalt, in die die Gefangenen verlegt worden sind. Die Vorbereitung der Entlassung und der Entlassungsunterlagen ist in diesem Fall von der abgebenden Anstalt und die Entlassung selbst von der Anstalt vorzunehmen, in die die Gefangenen verlegt worden sind. Werden in der entlassenden Anstalt Unterlagen zur Entlassung gefertigt oder vervollständigt, sind diese zur Gefangenenpersonalakte an die abgebende Anstalt zu übersenden.
 
@@ -680,10 +680,10 @@ generated_by: "pipeline/germany/saxony.py"
     - **cc)** Entscheidungen über eine Herausnahme aus dem Jugendstrafvollzug,
     - **dd)** Entscheidungen über vorzeitige Entlassungen,
     - **ee)** Entlassungsersuchen,
-    - **ff)** Absehen von der weiteren Vollstreckung nach § 456a der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) mit Belehrung,
-    - **gg)** Beschlüsse und Belehrungen über die Führungsaufsicht nach § 68 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect),
+    - **ff)** Absehen von der weiteren Vollstreckung nach § 456a der [Strafprozessordnung](../../laws/germany/stpo.md) mit Belehrung,
+    - **gg)** Beschlüsse und Belehrungen über die Führungsaufsicht nach § 68 des [Strafgesetzbuchs](../../laws/germany/stgb.md),
     - **hh)** Unterlagen zur Elektronischen Aufenthaltsüberwachung
-    - **ii)** Schriftstücke zur strafvollzugsbegleitenden gerichtlichen Kontrolle bei angeordneter oder vorbehaltener Sicherungsverwahrung gemäß § 119a des [Strafvollzugsgesetzes](https://www.revosax.sachsen.de/federal_laws/380/redirect).
+    - **ii)** Schriftstücke zur strafvollzugsbegleitenden gerichtlichen Kontrolle bei angeordneter oder vorbehaltener Sicherungsverwahrung gemäß § 119a des [Strafvollzugsgesetzes](../../laws/germany/stvollzg.md).
   - **c)** zur 3. Heftnadel sonstige Schriftstücke in der Reihenfolge ihres Entstehens.
 
 - **(7)** Schriftstücke der 2. Heftnadel sind getrennt nach jeder Haftsache unter Verwendung eines mit der laufenden Nummer des Vollstreckungsblattes versehenen Trennblattes, in der Reihenfolge ihres Eingangs abzulegen. Eingehende Schriftstücke werden fortlaufend unter der jeweiligen Haftsache abgelegt. Jede Haftsache erhält in der Reihenfolge ihres Eingangs eine römische Ziffer. Unter einem Trennblatt „weitere Verfahren“ können Schriftstücke geführt werden, die sich nicht auf eine in der Vollstreckung befindliche Sache beziehen (beispielsweise Ermittlungsverfahren, Strafverfahren ohne Aufnahmeersuchen, Strafanzeigen). Schriftstücke der 3. Heftnadel sind mit fortlaufenden arabischen Ziffern zu foliieren. Wird es erforderlich, einen weiteren Band anzulegen, ist das unter der 1. und 2. Heftnadel abgeheftete Schriftgut in den neuen Band umzuheften. Die 3. Heftnadel sollte einen Umfang von 250 Blatt nicht überschreiten.

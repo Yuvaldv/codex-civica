@@ -18,7 +18,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Vom 26. Januar 2001
 
-- Die folgenden Untersagungsverfügungen des Regierungspräsidiums Chemnitz vom 22. Januar 2001, des Regierungspräsidiums Dresden vom 23. Januar 2001 sowie des Regierungspräsidiums Leipzig vom 23. Januar 2001 als für die Durchführung des [Medizinproduktegesetzes](https://www.revosax.sachsen.de/federal_laws/292/redirect) (  [MPG](https://www.revosax.sachsen.de/federal_laws/292/redirect)) zuständige Behörden im Freistaat Sachsen werden hiermit bekannt gemacht.
+- Die folgenden Untersagungsverfügungen des Regierungspräsidiums Chemnitz vom 22. Januar 2001, des Regierungspräsidiums Dresden vom 23. Januar 2001 sowie des Regierungspräsidiums Leipzig vom 23. Januar 2001 als für die Durchführung des [Medizinproduktegesetzes](../../laws/germany/mpg.md) (  [MPG](../../laws/germany/mpg.md)) zuständige Behörden im Freistaat Sachsen werden hiermit bekannt gemacht.
 
 - Dresden, den 26. Januar 2001
 

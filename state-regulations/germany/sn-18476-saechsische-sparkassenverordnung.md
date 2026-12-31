@@ -26,7 +26,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 2 Kreditbegriff, Bemessungsgrundlage
 
-- **(1)** Kredite im Sinne dieser Verordnung sind alle Geschäfte, die dem Kreditbegriff des [Kreditwesengesetzes](https://www.revosax.sachsen.de/federal_laws/618/redirect) unterfallen.
+- **(1)** Kredite im Sinne dieser Verordnung sind alle Geschäfte, die dem Kreditbegriff des [Kreditwesengesetzes](../../laws/germany/kredwg.md) unterfallen.
 - **(2)** Bemessungsgrundlage im Sinne dieser Verordnung sind die aufsichtsrechtlich anrechenbaren Eigenmittel nach den Vorgaben der Verordnung (EU) Nr. 575/2013 des Europäischen Parlaments und des Rates vom 26. Juni 2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 646/2012 (ABl. L 176 vom 27.6.2013, S. 1, L 208 vom 2.8.2013, S. 68, L 321 vom 30.11.2013, S. 6, L 193 vom 21.7.2015, S. 166, L 20 vom 25.1.2017, S. 3), die zuletzt durch die Verordnung (EU) 2019/876 (ABl. L 150 vom 7.6.2019, S. 1) geändert worden ist.
 
 ### § 3 Regionalprinzip

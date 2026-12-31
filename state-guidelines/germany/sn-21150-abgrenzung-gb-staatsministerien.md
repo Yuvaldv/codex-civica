@@ -98,7 +98,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **21.** Archivwesen;
   - **22.** Stiftungsrecht, Stiftungsaufsicht;
   - **23.** offene Vermögensfragen;
-  - **24.** Angelegenheiten des organisierten Sports einschließlich der nicht dem [Achten Buch Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/355/redirect) unterliegenden Sportarbeit mit Jugendlichen;
+  - **24.** Angelegenheiten des organisierten Sports einschließlich der nicht dem [Achten Buch Sozialgesetzbuch](../../laws/germany/sgb_8.md) unterliegenden Sportarbeit mit Jugendlichen;
   - **25.** Koordinierung und Vollzug des Bundesprogramms „Zusammenhalt durch Teilhabe“, des Programmbereichs A „Partnerschaften für Demokratie“ (Kommunalsäule aus dem Bundesprogramm „Demokratie leben“) sowie des Aussteigerprogramms Sachsen.
 
 ### III. Staatsministerium der Finanzen (SMF)
@@ -168,7 +168,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **2.** Angelegenheiten der Rechtsanwälte und Notare;
 
-- **3.** Grundbuchwesen und Register im Sinne von § 374 des [Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit](https://www.revosax.sachsen.de/federal_laws/670/redirect);
+- **3.** Grundbuchwesen und Register im Sinne von § 374 des [Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit](../../laws/germany/famfg.md);
 
 - **4.** Bundes- und Landesverfassungsrecht;
 
@@ -263,12 +263,12 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **4.** wissenschaftliche Bibliotheken;
 
-- **5.** wissenschaftliche, institutionell vom Freistaat Sachsen (inklusive Sorbisches Institut) oder nach Artikel 91b des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) geförderte Forschungseinrichtungen und Förderorganisationen außerhalb der Hochschulen, insbesondere
+- **5.** wissenschaftliche, institutionell vom Freistaat Sachsen (inklusive Sorbisches Institut) oder nach Artikel 91b des [Grundgesetzes](../../laws/germany/gg.md) geförderte Forschungseinrichtungen und Förderorganisationen außerhalb der Hochschulen, insbesondere
   - **a)** Forschungseinrichtungen der Hermann von Helmholtz Gemeinschaft Deutscher Forschungszentren – HGF,
   - **b)** Forschungseinrichtungen der Wissenschaftsgemeinschaft Gottfried Wilhelm Leibniz – WGL,
   - **c)** Forschungseinrichtungen der Fraunhofer Gesellschaft – FhG,
-  - **d)** Forschungseinrichtungen der Max Planck Gesellschaft – [MPG](https://www.revosax.sachsen.de/federal_laws/292/redirect),
-  - **e)** Großforschungseinrichtungen nach § 17 Nr. 29 [Investitionsgesetz Kohleregionen](https://www.revosax.sachsen.de/federal_laws/1072/redirect) einschließlich damit in Verbindung stehender Forschungsinfrastrukturen,
+  - **d)** Forschungseinrichtungen der Max Planck Gesellschaft – [MPG](../../laws/germany/mpg.md),
+  - **e)** Großforschungseinrichtungen nach § 17 Nr. 29 [Investitionsgesetz Kohleregionen](../../laws/germany/invkg.md) einschließlich damit in Verbindung stehender Forschungsinfrastrukturen,
   - **f)** Deutsche Forschungsgemeinschaft – DFG,
   - **g)** Forschungszentren an Fachhochschulen,
   - **h)** An-Institute an den Hochschulen;
@@ -331,7 +331,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **15.** Bergbau, Bergbausanierung und Bergaufsicht, mineralische Rohstoffe;
 
-- **16.** Europäisches Arbeitsrecht, Aspekte europäischer Arbeits- und Beschäftigungspolitik, Beschäftigung und Arbeitsmarkt, Fragen der Arbeitsförderung ([SGB III](https://www.revosax.sachsen.de/federal_laws/349/redirect)), Integration in den Arbeitsmarkt, Wandel der Arbeitswelt, aktive Arbeitsmarktpolitik soweit nicht nach Ziffer VIII Nummer 7 das Sächsische Staatsministerium für Soziales, Gesundheit und Gesellschaftlichen Zusammenhalt zuständig ist;
+- **16.** Europäisches Arbeitsrecht, Aspekte europäischer Arbeits- und Beschäftigungspolitik, Beschäftigung und Arbeitsmarkt, Fragen der Arbeitsförderung ([SGB III](../../laws/germany/sgb_3.md)), Integration in den Arbeitsmarkt, Wandel der Arbeitswelt, aktive Arbeitsmarktpolitik soweit nicht nach Ziffer VIII Nummer 7 das Sächsische Staatsministerium für Soziales, Gesundheit und Gesellschaftlichen Zusammenhalt zuständig ist;
 
 - **17.** Arbeitsrecht, Individual- und Kollektivarbeitsrecht (mit Ausnahme der betrieblichen Altersvorsorge), Betriebsverfassung und Unternehmensverfassung, Mitbestimmung Lohn-, Tarif- und Schlichtungswesen, Vermögensbildung in Arbeitnehmerhand;
 
@@ -363,7 +363,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **1.** Sozialstruktur und Sozialplanung;
 
-- **2.** Sozialversicherung (ausgenommen Arbeitsförderung, [SGB III](https://www.revosax.sachsen.de/federal_laws/349/redirect)) einschließlich betrieblicher Altersvorsorge, Aufsicht über die landesunmittelbaren Träger der Sozialversicherung, ihre Verbände und die von ihnen betriebenen Einrichtungen, Berufsbildung in der Sozialversicherung nach dem [Berufsbildungsgesetz](https://www.revosax.sachsen.de/federal_laws/83/redirect), Pflege und Pflegeversorgung;
+- **2.** Sozialversicherung (ausgenommen Arbeitsförderung, [SGB III](../../laws/germany/sgb_3.md)) einschließlich betrieblicher Altersvorsorge, Aufsicht über die landesunmittelbaren Träger der Sozialversicherung, ihre Verbände und die von ihnen betriebenen Einrichtungen, Berufsbildung in der Sozialversicherung nach dem [Berufsbildungsgesetz](../../laws/germany/bbig_2005.md), Pflege und Pflegeversorgung;
 
 - **3.** Soziale Entschädigung Bereinigung von SED-Unrecht verwaltungsrechtliche und berufliche Rehabilitierung), Geschäftsstelle der Opferbeauftragten der Staatsregierung;
 
@@ -383,7 +383,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **11.** Wahrnehmung der Aufgaben des Trägers der Sächsischen Landeskrankenhäuser für Psychiatrie und Neurologie und der Wohnstätte „Haus am Karswald“, der psychiatrischen Versorgung einschließlich des Maßregelvollzuges, Suchtfragen;
 
-- **12.** wirtschaftlicher Verbraucherschutz, Verbraucheraufklärung, Zusammenarbeit mit der Verbraucherzentrale, [Preisangabenverordnung](https://www.revosax.sachsen.de/federal_laws/587/redirect), Verbraucherinsolvenzberatung;
+- **12.** wirtschaftlicher Verbraucherschutz, Verbraucheraufklärung, Zusammenarbeit mit der Verbraucherzentrale, [Preisangabenverordnung](../../regulations/germany/pangv_2022.md), Verbraucherinsolvenzberatung;
 
 - **13.** Mess- und Eichwesen;
 
@@ -403,7 +403,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **21.** Soziale Betreuung von Asylbewerbern und Migranten;
 
-- **22.** [Asylbewerberleistungsgesetz](https://www.revosax.sachsen.de/federal_laws/66/redirect);
+- **22.** [Asylbewerberleistungsgesetz](../../laws/germany/asylblg.md);
 
 - **23.** Demokratieförderung, insbesondere durch die Koordinierung und den Vollzug des Programms für Demokratie, Toleranz und Weltoffenheit;
 
@@ -433,11 +433,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **7.** Gebietsbezogener und anlagenbezogener Immissionsschutz;
 
-- **8.** [Atomgesetz](https://www.revosax.sachsen.de/federal_laws/68/redirect), Strahlenschutzrecht und [Standortauswahlgesetz](https://www.revosax.sachsen.de/federal_laws/1064/redirect), soweit nicht ein anderes Staatsministerium zuständig ist;
+- **8.** [Atomgesetz](../../laws/germany/atg.md), Strahlenschutzrecht und [Standortauswahlgesetz](../../laws/germany/standag_2017.md), soweit nicht ein anderes Staatsministerium zuständig ist;
 
 - **9.** landwirtschaftliche und umweltpolitische Belange der Bio- und Gentechnologie, Gesetzesvollzug in der Gentechnik mit Ausnahme der Lebensmittel- und Futtermittelüberwachung;
 
-- **10.** Chemikalienrecht, mit Ausnahmen der Belange des Arbeitsschutzes und der Abgabevorschriften der [Chemikalienverbotsverordnung](https://www.revosax.sachsen.de/federal_laws/125/redirect);
+- **10.** Chemikalienrecht, mit Ausnahmen der Belange des Arbeitsschutzes und der Abgabevorschriften der [Chemikalienverbotsverordnung](../../regulations/germany/chemverbotsv_2017.md);
 
 - **11.** Naturschutz und Landschaftspflege, Biotop- und Artenschutz;
 
@@ -459,7 +459,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **20.** Vermarktung und Absatzförderung land- und ernährungswirtschaftlicher sowie gärtnerischer Erzeugnisse, Agrarmarktstruktur, Geoschutz einschließlich Überwachungsaufgaben zum Schutz geografischer Herkunftsangaben bei besonderen Agrarerzeugnissen sowie Lebensmitteln einschließlich Wein und Spirituosen;
 
-- **21.** Berufliche Aus-, Fort- und Weiterbildung im Bereich der Land-, Forst-, Fisch- und Hauswirtschaft gemäß [Berufsbildungsgesetz](https://www.revosax.sachsen.de/federal_laws/83/redirect), berufsbezogene Weiterbildung im ländlichen Raum, land- und hauswirtschaftliches Fachschulwesen, Laufbahnausbildung für die Agrar- und Forstverwaltung;
+- **21.** Berufliche Aus-, Fort- und Weiterbildung im Bereich der Land-, Forst-, Fisch- und Hauswirtschaft gemäß [Berufsbildungsgesetz](../../laws/germany/bbig_2005.md), berufsbezogene Weiterbildung im ländlichen Raum, land- und hauswirtschaftliches Fachschulwesen, Laufbahnausbildung für die Agrar- und Forstverwaltung;
 
 - **22.** Forstwirtschaft, Waldökologie, Bewirtschaftung des Staatswaldes, Beratung, Betreuung und Förderung des Privat- und Körperschaftswaldes, Verwaltung des Staatswaldvermögens (in Abstimmung mit dem Staatsministerium der Finanzen), forstliche Rahmenplanung, Forstschutz, Forstaufsicht, Vermarktung forstlicher und jagdlicher Erzeugnisse, Jagdwesen;
 
@@ -469,7 +469,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### X. Staatsministerium für Infrastruktur und Landesentwicklung (SMIL)
 
-- **1.** Bau- und Wohnungswesen, Baukultur, Stadtentwicklung einschließlich integrierter Stadt- und Gemeindeentwicklungskonzepte sowie der EFRE- und ESF-Förderung zur integrierten Stadtentwicklung, Städtebauförderung, Gebäudeenergieeffizienz, Wohngeld, Architekten- und Ingenieurecht einschließlich [Honorarordnung für Architekten und Ingenieure](https://www.revosax.sachsen.de/federal_laws/240/redirect) und des Rechts der Ingenieur- und Architektenkammern;
+- **1.** Bau- und Wohnungswesen, Baukultur, Stadtentwicklung einschließlich integrierter Stadt- und Gemeindeentwicklungskonzepte sowie der EFRE- und ESF-Förderung zur integrierten Stadtentwicklung, Städtebauförderung, Gebäudeenergieeffizienz, Wohngeld, Architekten- und Ingenieurecht einschließlich [Honorarordnung für Architekten und Ingenieure](../../regulations/germany/hoai_2013.md) und des Rechts der Ingenieur- und Architektenkammern;
 
 - **2.** Bauen mit Holz, Holzbaukompetenz, Innovatives Bauen und innovative Baustoffe/-konzepte;
 

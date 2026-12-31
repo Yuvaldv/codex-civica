@@ -51,7 +51,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## IV. Zuwendungsvoraussetzungen
 
-- **1.** Zielgruppe der Maßnahmen sind kleine und mittlere Unternehmen sowie Beschäftigtenvertretungen (im Sinne des [Betriebsverfassungsgesetzes](https://www.revosax.sachsen.de/federal_laws/90/redirect)) in KMU. Hierbei entsprechen die zu beratenden Unternehmen gemäß der Empfehlung der Europäischen Kommission der zur Definition der Kleinstunternehmen sowie der kleinen und mittleren Unternehmen (2003/361/EG). Die zu beratenden Unternehmen haben ihren Sitz oder ihre Niederlassung im Freistaat Sachsen.
+- **1.** Zielgruppe der Maßnahmen sind kleine und mittlere Unternehmen sowie Beschäftigtenvertretungen (im Sinne des [Betriebsverfassungsgesetzes](../../laws/germany/betrvg.md)) in KMU. Hierbei entsprechen die zu beratenden Unternehmen gemäß der Empfehlung der Europäischen Kommission der zur Definition der Kleinstunternehmen sowie der kleinen und mittleren Unternehmen (2003/361/EG). Die zu beratenden Unternehmen haben ihren Sitz oder ihre Niederlassung im Freistaat Sachsen.
 
 - **2.** Im Zuwendungsantrag hat der Antragstellende darzulegen, dass er dafür Sorge trägt, dass das für die Projektdurchführung vorgesehene Personal über hinreichende Qualifikationen und Kenntnisse verfügt.
 

@@ -66,7 +66,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **7.** Die Staatsregierung berücksichtigt fristgemäß eingegangene Stellungnahmen des Landtags bei ihrer Willensbildung. Weicht die Staatsregierung von einer Stellungnahme des Landtags ab, so teilt sie dem Landtag unverzüglich die hierfür maßgeblichen Gründe mit.
 
-- **8.** Die Staatsregierung unterrichtet den Landtag unverzüglich über die Übertragung der Verhandlungsführung im Rat der Europäischen Union auf einen Vertreter der Länder (Artikel 23 Absatz 6 des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect)). Sie unterrichtet den Landtag auf Verlangen über den jeweiligen Verfahrensstand.
+- **8.** Die Staatsregierung unterrichtet den Landtag unverzüglich über die Übertragung der Verhandlungsführung im Rat der Europäischen Union auf einen Vertreter der Länder (Artikel 23 Absatz 6 des [Grundgesetzes](../../laws/germany/gg.md)). Sie unterrichtet den Landtag auf Verlangen über den jeweiligen Verfahrensstand.
 
 - **9.** Die Staatsregierung unterrichtet den Landtag unverzüglich sowohl über beabsichtigte Vertragsänderungen im Rahmen von Regierungskonferenzen der Mitgliedstaaten der Europäischen Union als auch im Rahmen von im Vertrag von Lissabon geregelten Vertragsänderungsverfahren, die von erheblicher landespolitischer Bedeutung sind.
 

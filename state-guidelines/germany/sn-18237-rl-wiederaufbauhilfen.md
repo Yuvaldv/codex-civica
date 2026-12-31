@@ -49,7 +49,7 @@ generated_by: "pipeline/germany/saxony.py"
 - Zuwendungsempfänger sind
   - **1.** kommunale Gebietskörperschaften und kommunale Zusammenschlüsse sowie
   - **2.** sonstige, nicht überwiegend landes- oder bundeseigene juristische Personen, die Träger öffentlicher Einrichtungen sind, sowie
-  - **3.** Kirchen und Religionsgemeinschaften mit Status einer Körperschaft des öffentlichen Rechts im Freistaat Sachsen und Träger klösterlicher Einrichtungen, die Eigentümer der geschädigten Infrastruktur sind. Eigentümer im Sinne dieser Regelung ist der zivilrechtliche Eigentümer und in den Fällen des § 39 Absatz 2 Nummer 1 [Abgabenordnung](https://www.revosax.sachsen.de/federal_laws/53/redirect) ([AO](https://www.revosax.sachsen.de/federal_laws/53/redirect)) abweichend davon der wirtschaftliche Eigentümer.
+  - **3.** Kirchen und Religionsgemeinschaften mit Status einer Körperschaft des öffentlichen Rechts im Freistaat Sachsen und Träger klösterlicher Einrichtungen, die Eigentümer der geschädigten Infrastruktur sind. Eigentümer im Sinne dieser Regelung ist der zivilrechtliche Eigentümer und in den Fällen des § 39 Absatz 2 Nummer 1 [Abgabenordnung](../../laws/germany/ao_1977.md) ([AO](../../laws/germany/ao_1977.md)) abweichend davon der wirtschaftliche Eigentümer.
 
 ## V. Zuwendungsvoraussetzungen
 

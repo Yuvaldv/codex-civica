@@ -25,7 +25,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 1  Begriff der Weiterbildung
 
 - **(1)** <sup>1</sup>Die Weiterbildung ist ein eigenständiger, gleichberechtigter Teil des Bildungswesens im Freistaat Sachsen. <sup>2</sup>Sie umfasst die Bereiche der allgemeinen, kulturellen, politischen, beruflichen und wissenschaftlichen Weiterbildung in ihrer wechselseitigen Verbindung.
-- **(2)** <sup>1</sup>Der Regelungsbereich dieses Gesetzes umfasst Weiterbildung nur insoweit, wie diese nicht durch die Bestimmungen des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect), des [Sozialgesetzbuches III](https://www.revosax.sachsen.de/federal_laws/349/redirect), des [Schulgesetzes für den Freistaat Sachsen](https://www.revosax.sachsen.de/Text.link?stid=4330), des [Sächsischen Hochschulgesetzes](https://www.revosax.sachsen.de/Text.link?stid=2696) oder durch andere Rechtsvorschriften erfasst ist. <sup>2</sup>Die betriebsinterne Weiterbildung ist nicht Gegenstand dieses Gesetzes.
+- **(2)** <sup>1</sup>Der Regelungsbereich dieses Gesetzes umfasst Weiterbildung nur insoweit, wie diese nicht durch die Bestimmungen des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md), des [Sozialgesetzbuches III](../../laws/germany/sgb_3.md), des [Schulgesetzes für den Freistaat Sachsen](https://www.revosax.sachsen.de/Text.link?stid=4330), des [Sächsischen Hochschulgesetzes](https://www.revosax.sachsen.de/Text.link?stid=2696) oder durch andere Rechtsvorschriften erfasst ist. <sup>2</sup>Die betriebsinterne Weiterbildung ist nicht Gegenstand dieses Gesetzes.
 
 ### § 2  Ziel und Aufgaben der Weiterbildung
 
@@ -51,7 +51,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Eine Volkshochschule, Einrichtung oder Landesorganisation nach § 3 kann auf schriftlichen Antrag ihres Trägers vom Freistaat Sachsen als förderungswürdig anerkannt werden, wenn sie
   - **1.** ihren Sitz und Tätigkeitsbereich im Freistaat Sachsen hat;
-  - **2.** nach Ziel und Inhalt ihrer Veranstaltungen mit der freiheitlich-demokratischen Grundordnung im Sinne des  [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) für die Bundesrepublik Deutschland  sowie der Verfassung des Freistaates Sachsen im Einklang steht;
+  - **2.** nach Ziel und Inhalt ihrer Veranstaltungen mit der freiheitlich-demokratischen Grundordnung im Sinne des  [Grundgesetzes](../../laws/germany/gg.md) für die Bundesrepublik Deutschland  sowie der Verfassung des Freistaates Sachsen im Einklang steht;
   - **3.** ausschließlich und nicht nur auf Spezialgebieten Weiterbildungsmaßnahmen anbietet;
   - **4.** grundsätzlich jedermann offensteht;
   - **5.** in Anbetracht ihrer pädagogischen, fachlichen und materiellen Voraussetzungen die Gewähr für eine erfolgreiche und dauerhafte Bildungsarbeit bietet;

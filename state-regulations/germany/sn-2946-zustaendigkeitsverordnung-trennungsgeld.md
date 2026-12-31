@@ -22,7 +22,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1
 
-- **(1)** Das Landesamt für Finanzen ist zuständig für die Bewilligung, Abrechnung und Zahlung von Trennungsgeld nach der [Verordnung des Sächsischen Staatsministeriums der Finanzen über das Trennungsgeld der Beamten und Richter (Sächsische Trennungsgeldverordnung – SächsTGV)](https://www.revosax.sachsen.de/Text.link?stid=4140) vom 11. November 1994 (SächsGVBl. S. 1634) und der Verordnung über das Auslandstrennungsgeld ([Auslandstrennungsgeldverordnung](https://www.revosax.sachsen.de/federal_laws/67/redirect) – [ATGV](https://www.revosax.sachsen.de/federal_laws/67/redirect)) vom 4. Mai 1991 (BGBl. I S. 1081), geändert durch Verordnung vom 16. April 1993 (BGBl. I S. 492), für den Geschäftsbereich des Staatsministeriums der Finanzen.
+- **(1)** Das Landesamt für Finanzen ist zuständig für die Bewilligung, Abrechnung und Zahlung von Trennungsgeld nach der [Verordnung des Sächsischen Staatsministeriums der Finanzen über das Trennungsgeld der Beamten und Richter (Sächsische Trennungsgeldverordnung – SächsTGV)](https://www.revosax.sachsen.de/Text.link?stid=4140) vom 11. November 1994 (SächsGVBl. S. 1634) und der Verordnung über das Auslandstrennungsgeld ([Auslandstrennungsgeldverordnung](../../regulations/germany/atgv_2019.md) – [ATGV](../../regulations/germany/atgv_2019.md)) vom 4. Mai 1991 (BGBl. I S. 1081), geändert durch Verordnung vom 16. April 1993 (BGBl. I S. 492), für den Geschäftsbereich des Staatsministeriums der Finanzen.
 - **(2)** Das Nähere wird durch Erlaß bestimmt.
 
 ### § 2

@@ -43,7 +43,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **g)** Bedienstete, die zur Leiterin oder zum Leiter einer obersten Dienstbehörde, deren Stellvertretung oder einer Beamtin oder einem Beamten im Sinne von Buchstabe a in einem besonderen Vertrauensverhältnis stehen, insbesondere persönliche Referentinnen und Referenten sowie Büroleiterinnen und Büroleiter,
 
-- **h)** die bereichsbezogene Begrenzung des Bewerberkreises aus sachgerechten Gründen, die im Einklang mit Artikel 33 Absatz 2 des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) stehen, insbesondere zur Personalentwicklung.
+- **h)** die bereichsbezogene Begrenzung des Bewerberkreises aus sachgerechten Gründen, die im Einklang mit Artikel 33 Absatz 2 des [Grundgesetzes](../../laws/germany/gg.md) stehen, insbesondere zur Personalentwicklung.
 
 - **3.** § 60 des [Sächsischen Hochschulgesetzes](https://www.revosax.sachsen.de/vorschrift/19986#p60) vom 31. Mai 2023 (SächsGVBl. S. 329), das durch Artikel 8 Absatz 9 des Gesetzes vom 6. Juli 2023 (SächsGVBl. S. 467) geändert worden ist, und Artikel 4 Nummer 1 Buchstabe a des Rahmenkodex über den Umgang mit befristeter Beschäftigung und die Förderung von Karriereperspektiven an den Hochschulen im Freistaat Sachsen bleiben hiervon unberührt.
 

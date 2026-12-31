@@ -57,7 +57,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 8
 
-- **(1)** <sup>1</sup>Mit der Unterzeichnung des Staatsvertrages wird die Akademie der Künste der ehemaligen Deutschen Demokratischen Republik durch das Land Berlin beauftragt, für diejenigen Mitarbeiter, die von den §§ 6 und 7 nicht angesprochen sind, bei denen also eine Kündigung erforderlich sein wird, einen Sozialplan zu erarbeiten. <sup>2</sup>Dieser Sozialplan soll den Regelungen der Anlage I Kapitel XIX Sachgebiet A Abschnitt III des [Einigungsvertrages](https://www.revosax.sachsen.de/federal_laws/146/redirect) vom 31. August 1990 (BGBl. II S. 889, 1140) entsprechen. <sup>3</sup>Zeitlich ist er so zu erarbeiten, daß er mit Inkrafttreten des Staatsvertrages sofort umgesetzt werden kann.
+- **(1)** <sup>1</sup>Mit der Unterzeichnung des Staatsvertrages wird die Akademie der Künste der ehemaligen Deutschen Demokratischen Republik durch das Land Berlin beauftragt, für diejenigen Mitarbeiter, die von den §§ 6 und 7 nicht angesprochen sind, bei denen also eine Kündigung erforderlich sein wird, einen Sozialplan zu erarbeiten. <sup>2</sup>Dieser Sozialplan soll den Regelungen der Anlage I Kapitel XIX Sachgebiet A Abschnitt III des [Einigungsvertrages](http://www.gesetze-im-internet.de/einigvtr/) vom 31. August 1990 (BGBl. II S. 889, 1140) entsprechen. <sup>3</sup>Zeitlich ist er so zu erarbeiten, daß er mit Inkrafttreten des Staatsvertrages sofort umgesetzt werden kann.
 - **(2)** <sup>1</sup>Der Sozialplan bedarf der Zustimmung der vertragschließenden Länder. <sup>2</sup>Berlin als Sitzland wird ermächtigt, die Zustimmungserklärung im Namen der übrigen Länder auszusprechen.
 
 ## Artikel II

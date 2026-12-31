@@ -62,7 +62,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1  Freiheit der Presse
 
-- **(1)** <sup>1</sup>Die Presse ist frei. <sup>2</sup>Sie unterliegt nur den durch das [Grundgesetz](https://www.revosax.sachsen.de/federal_laws/215/redirect) zugelassenen Beschränkungen. <sup>3</sup>Gesetzen, die für jedermann gelten, ist auch die Presse unterworfen.
+- **(1)** <sup>1</sup>Die Presse ist frei. <sup>2</sup>Sie unterliegt nur den durch das [Grundgesetz](../../laws/germany/gg.md) zugelassenen Beschränkungen. <sup>3</sup>Gesetzen, die für jedermann gelten, ist auch die Presse unterworfen.
 - **(2)** <sup>1</sup>Eine Zensur findet nicht statt. <sup>2</sup>Sondermaßnahmen jeder Art, die die Pressefreiheit beeinträchtigen, sind unzulässig. <sup>3</sup>Die §§ 29 und 31 Absatz 1 Nummer 1 des Sächsischen Polizeivollzugsdienstgesetzes vom 11. Mai 2019 (SächsGVBl. S. 358), in der jeweils geltenden Fassung, sowie die §§ [23](https://www.revosax.sachsen.de/vorschrift/18194#p23) und 25 Absatz 1 Nummer 1 des [Sächsischen Polizeibehördengesetzes](https://www.revosax.sachsen.de/vorschrift/18194#p25) vom 11. Mai 2019 (SächsGVBl. S. 389), in der jeweils geltenden Fassung, finden keine Anwendung.
 - **(3)** Berufsorganisationen der Presse mit Zwangsmitgliedschaft und eine mit hoheitlicher Gewalt ausgestattete Standesgerichtsbarkeit der Presse sind unzulässig.<sup>2</sup>
 
@@ -72,7 +72,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 3  Öffentliche Aufgabe der Presse
 
-- **(1)** Die Presse dient dem demokratischen Gedanken im Sinn des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect).
+- **(1)** Die Presse dient dem demokratischen Gedanken im Sinn des [Grundgesetzes](../../laws/germany/gg.md).
 - **(2)** Die Presse erfüllt eine öffentliche Aufgabe, indem sie in Angelegenheiten von öffentlichem Interesse Nachrichten beschafft und verbreitet, Stellung nimmt, Kritik übt oder auf andere Weise an der Meinungsbildung mitwirkt.
 - **(3)** Die Presse ist gehalten, die Erfüllung ihrer öffentlichen Aufgabe nach den Absätzen 1 und 2 nicht durch Belastungen aus der Vergangenheit zu gefährden.
 
@@ -156,7 +156,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(2)** <sup>1</sup>Ist mittels einer Publikation eine rechtswidrige Tat begangen worden, die den Tatbestand eines Strafgesetzes verwirklicht, und hat
   - **1.** bei periodischen Publikationen der verantwortliche Redakteur oder der Verantwortliche im Sinn des § 6 Abs. 2 Satz 5,
   - **2.** bei sonstigen Publikationen der Verleger, Herausgeber oder Verfasser
-- vorsätzlich oder fahrlässig seine Verpflichtung verletzt, Publikationen von strafbarem Inhalt freizuhalten, so wird er mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft, soweit er nicht wegen der Tat schon nach den allgemeinen Strafgesetzen als Täter oder Teilnehmer bestraft werden kann. <sup>2</sup>§ 14 [Strafgesetzbuch](https://www.revosax.sachsen.de/federal_laws/372/redirect) bleibt unberührt.<sup>6</sup>
+- vorsätzlich oder fahrlässig seine Verpflichtung verletzt, Publikationen von strafbarem Inhalt freizuhalten, so wird er mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft, soweit er nicht wegen der Tat schon nach den allgemeinen Strafgesetzen als Täter oder Teilnehmer bestraft werden kann. <sup>2</sup>§ 14 [Strafgesetzbuch](../../laws/germany/stgb.md) bleibt unberührt.<sup>6</sup>
 
 ### § 13  Ordnungswidrigkeiten
 
@@ -166,13 +166,13 @@ generated_by: "pipeline/germany/saxony.py"
   - **3.** als Verleger oder verantwortlicher Redakteur, beim Selbstverlag als Herausgeber oder Verfasser den Vorschriften über das Impressum (§ 6) zuwiderhandelt oder als Unternehmer Druckwerke verbreitet, in denen die nach § 6 vorgeschriebenen Angaben ganz oder teilweise fehlen,
   - **4.** gegen die Offenlegungspflicht (§ 8) verstößt,
   - **5.** als Verleger oder als Verantwortlicher im Sinn des § 6 Abs. 2 Satz 5 eine Veröffentlichung gegen Entgelt nicht als Anzeige kenntlich macht oder kenntlich machen läßt (§ 9) oder
-  - **6.** gegen die Verpflichtung aus § 10 Abs. 4 Satz 3 verstößt. <sup>2</sup>§ 9 des [Gesetzes über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect) ([OWiG](https://www.revosax.sachsen.de/federal_laws/301/redirect)) in der Fassung der Bekanntmachung vom 19. Februar 1987 (BGBl. I S. 602) geändert durch das Gesetz vom 17. Mai 1988 (BGBl. I S. 606) sowie durch das Erste Gesetz zur Änderung des Jugendgerichtsgesetzes (1. JGGÄndG) vom 30. August 1990 (BGBl. I S. 1853) bleibt unberührt.
+  - **6.** gegen die Verpflichtung aus § 10 Abs. 4 Satz 3 verstößt. <sup>2</sup>§ 9 des [Gesetzes über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md) ([OWiG](../../laws/germany/owig_1968.md)) in der Fassung der Bekanntmachung vom 19. Februar 1987 (BGBl. I S. 602) geändert durch das Gesetz vom 17. Mai 1988 (BGBl. I S. 606) sowie durch das Erste Gesetz zur Änderung des Jugendgerichtsgesetzes (1. JGGÄndG) vom 30. August 1990 (BGBl. I S. 1853) bleibt unberührt.
 - **(2)** Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu 50 000 EUR geahndet werden.
-- **(3)** Verwaltungsbehörden im Sinne des § 36 Abs. 1 Nr. 1 [OWiG](https://www.revosax.sachsen.de/federal_laws/301/redirect) sind die Landkreise und die Kreisfreien Städte.<sup>7</sup>
+- **(3)** Verwaltungsbehörden im Sinne des § 36 Abs. 1 Nr. 1 [OWiG](../../laws/germany/owig_1968.md) sind die Landkreise und die Kreisfreien Städte.<sup>7</sup>
 
 ### § 14  Verjährung
 
-- **(1)** <sup>1</sup>Die Verfolgung von Straftaten nach § 12 Abs. 2 verjährt in sechs Monaten. <sup>2</sup>§ 78 [Strafgesetzbuch](https://www.revosax.sachsen.de/federal_laws/372/redirect) bleibt unberührt.
+- **(1)** <sup>1</sup>Die Verfolgung von Straftaten nach § 12 Abs. 2 verjährt in sechs Monaten. <sup>2</sup>§ 78 [Strafgesetzbuch](../../laws/germany/stgb.md) bleibt unberührt.
 - **(2)** Die Verfolgung der in § 13 genannten Ordnungswidrigkeiten verjährt in drei Monaten.
 - **(3)** <sup>1</sup>Die Verjährung beginnt mit der Veröffentlichung oder Verbreitung der Publikation. <sup>2</sup>Wird die Publikation in Teilen veröffentlicht oder verbreitet oder wird sie neu aufgelegt, so beginnt die Verjährung erneut mit der Veröffentlichung oder Verbreitung der weiteren Teile oder Auflagen.<sup>8</sup>
 

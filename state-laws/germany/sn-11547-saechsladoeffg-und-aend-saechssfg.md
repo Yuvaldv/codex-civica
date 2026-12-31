@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Der Sächsische Landtag hat am 3. November 2010 das folgende Gesetz beschlossen:
 
-### Artikel 1  Gesetz über die Ladenöffnungszeiten im Freistaat Sachsen (Sächsisches Ladenöffnungsgesetz – [SächsLadÖffG](https://www.revosax.sachsen.de/Text.link?stid=14096))
+### Artikel 1  Gesetz über die Ladenöffnungszeiten im Freistaat Sachsen (Sächsisches Ladenöffnungsgesetz – [SächsLadÖffG](./sn-14096-aend-saechspsychkg-und-saechskhg.md))
 
 ### Artikel 2  Änderung des Gesetzes über Sonn- und Feiertage im Freistaat Sachsen
 

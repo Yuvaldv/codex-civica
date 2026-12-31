@@ -36,7 +36,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **1.3** Der Kostenbeamte hat in jedem Fall bei Fälligkeit der Kosten die Kostenrechnung aufzustellen. Wenn von der Erhebung kleiner Kostenbeträge abzusehen ist, vermerkt er unter der Kostenrechnung, daß die Einziehung vorbehalten bleibt. Er hat die Einbeziehung zu veranlassen, sobald in derselben oder in einer anderen Angelegenheit desselben Kostenschuldners weitere Kostenforderungen entstanden sind. Der Registraturbeamte hat an der für Kostenvermerke vorgesehenen Stelle des Aktenumschlages die Blätter zu bezeichnen, auf denen kleine Kostenbeträge vermerkt sind, deren Einziehung vorbehalten bleibt.
 
-- **1.4** In den Fällen der Vorschußpflicht (zum Beispiel § 17 Abs. 1 Satz 2 [GKG](https://www.revosax.sachsen.de/federal_laws/209/redirect), § 8 Abs. 2 Satz 1 KostO) soll geprüft werden, ob im Interesse einer rationellen Arbeitsweise es unterbleiben kann, einen kleinen Kostenbetrag vorschußweise mit besonderer Kostennachricht einzufordern.
+- **1.4** In den Fällen der Vorschußpflicht (zum Beispiel § 17 Abs. 1 Satz 2 [GKG](../../laws/germany/gkg_2004.md), § 8 Abs. 2 Satz 1 KostO) soll geprüft werden, ob im Interesse einer rationellen Arbeitsweise es unterbleiben kann, einen kleinen Kostenbetrag vorschußweise mit besonderer Kostennachricht einzufordern.
 
 - **1.5** Sofern lediglich Postzustellungskosten zu erheben sind, gilt als Kleinbetrag ein Betrag bis zur Höhe der Postgebühr für einen Postzustellungsauftrag.
 

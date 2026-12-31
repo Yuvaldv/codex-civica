@@ -56,7 +56,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 5  Vergütung und Erstattung von Aufwendungen
 
-- **(1)** <sup>1</sup>Für die Höhe der Vergütung für Gebärdensprachdolmetscherinnen und Gebärdensprachdolmetscher gilt Abschnitt 3 des [Justizvergütungs- und -entschädigungsgesetzes](https://www.revosax.sachsen.de/federal_laws/257/redirect) vom 5. Mai 2004 (BGBl. I S. 718, 776), das zuletzt durch Artikel 17 des Gesetzes vom 25. Juni 2021 (BGBl. I S. 2154) geändert worden ist, in der jeweils geltenden Fassung, entsprechend. <sup>2</sup>Für Kommunikationshelferinnen und Kommunikationshelfer gilt Satz 1 mit der Maßgabe entsprechend, dass auch eine geringere Vergütung festgesetzt oder vereinbart werden kann.
+- **(1)** <sup>1</sup>Für die Höhe der Vergütung für Gebärdensprachdolmetscherinnen und Gebärdensprachdolmetscher gilt Abschnitt 3 des [Justizvergütungs- und -entschädigungsgesetzes](../../laws/germany/jveg.md) vom 5. Mai 2004 (BGBl. I S. 718, 776), das zuletzt durch Artikel 17 des Gesetzes vom 25. Juni 2021 (BGBl. I S. 2154) geändert worden ist, in der jeweils geltenden Fassung, entsprechend. <sup>2</sup>Für Kommunikationshelferinnen und Kommunikationshelfer gilt Satz 1 mit der Maßgabe entsprechend, dass auch eine geringere Vergütung festgesetzt oder vereinbart werden kann.
 - **(2)** Für den Einsatz anderer Kommunikationshilfen trägt die Behörde die entstandenen Aufwendungen, wobei der Verdienstausfall einer dafür erforderlichen Person unberücksichtigt bleibt.
 - **(3)** <sup>1</sup>Die Behörde vergütet die Leistungen denjenigen, die sie erbracht haben. <sup>2</sup>Stellt die oder der Berechtigte die Kommunikationshilfe selbst bereit, darf sie oder er nicht auf eine Erstattung verwiesen werden, es sei denn, sie oder er wünscht es oder es liegt ein sonstiger besonderer Grund vor.<sup>6</sup>
 
@@ -71,11 +71,11 @@ generated_by: "pipeline/germany/saxony.py"
 - Dresden, den 20. Oktober 2007
 - Der Ministerpräsident <br/> Prof. Dr. Georg Milbradt
 - Die Staatsministerin für Soziales <br/> Helma Orosz
-  - **1** Überschrift geändert durch [Verordnung vom 2. Januar 2023](https://www.revosax.sachsen.de/vorschrift/19847) (SächsGVBl. S. 6)
-  - **2** § 1 neu gefasst durch [Verordnung vom 2. Januar 2023](https://www.revosax.sachsen.de/vorschrift/19847) (SächsGVBl. S. 6)
-  - **3** § 2 geändert durch [Verordnung vom 2. Januar 2023](https://www.revosax.sachsen.de/vorschrift/19847) (SächsGVBl. S. 6)
-  - **4** § 3 geändert durch [Verordnung vom 2. Januar 2023](https://www.revosax.sachsen.de/vorschrift/19847) (SächsGVBl. S. 6)
-  - **5** § 4 geändert durch [Verordnung vom 2. Januar 2023](https://www.revosax.sachsen.de/vorschrift/19847) (SächsGVBl. S. 6)
-  - **6** § 5 geändert durch [Verordnung vom 2. Januar 2023](https://www.revosax.sachsen.de/vorschrift/19847) (SächsGVBl. S. 6)
-  - **7** § 6 neu eingefügt durch [Verordnung vom 2. Januar 2023](https://www.revosax.sachsen.de/vorschrift/19847) (SächsGVBl. S. 6)
-  - **8** Bisheriger § 6 wird § 7 durch [Verordnung vom 2. Januar 2023](https://www.revosax.sachsen.de/vorschrift/19847) (SächsGVBl. S. 6)
+  - **1** Überschrift geändert durch [Verordnung vom 2. Januar 2023](./sn-19847-aend-saechskhilfvo.md) (SächsGVBl. S. 6)
+  - **2** § 1 neu gefasst durch [Verordnung vom 2. Januar 2023](./sn-19847-aend-saechskhilfvo.md) (SächsGVBl. S. 6)
+  - **3** § 2 geändert durch [Verordnung vom 2. Januar 2023](./sn-19847-aend-saechskhilfvo.md) (SächsGVBl. S. 6)
+  - **4** § 3 geändert durch [Verordnung vom 2. Januar 2023](./sn-19847-aend-saechskhilfvo.md) (SächsGVBl. S. 6)
+  - **5** § 4 geändert durch [Verordnung vom 2. Januar 2023](./sn-19847-aend-saechskhilfvo.md) (SächsGVBl. S. 6)
+  - **6** § 5 geändert durch [Verordnung vom 2. Januar 2023](./sn-19847-aend-saechskhilfvo.md) (SächsGVBl. S. 6)
+  - **7** § 6 neu eingefügt durch [Verordnung vom 2. Januar 2023](./sn-19847-aend-saechskhilfvo.md) (SächsGVBl. S. 6)
+  - **8** Bisheriger § 6 wird § 7 durch [Verordnung vom 2. Januar 2023](./sn-19847-aend-saechskhilfvo.md) (SächsGVBl. S. 6)

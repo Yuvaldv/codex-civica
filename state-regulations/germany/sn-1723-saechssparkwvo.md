@@ -366,7 +366,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 28  Fristen
 
-- <sup>1</sup>Auf die Berechnung der in dieser Verordnung bestimmten Fristen finden die §§ 186 bis 193 [BGB](https://www.revosax.sachsen.de/federal_laws/94/redirect) entsprechende Anwendung. <sup>2</sup>Arbeitstage im Sinne dieser Verordnung sind die Wochentage Montag bis Freitag mit Ausnahme der gesetzlichen Feiertage.
+- <sup>1</sup>Auf die Berechnung der in dieser Verordnung bestimmten Fristen finden die §§ 186 bis 193 [BGB](../../laws/germany/bgb.md) entsprechende Anwendung. <sup>2</sup>Arbeitstage im Sinne dieser Verordnung sind die Wochentage Montag bis Freitag mit Ausnahme der gesetzlichen Feiertage.
 
 ### § 29  (aufgehoben)<sup>7</sup>
 

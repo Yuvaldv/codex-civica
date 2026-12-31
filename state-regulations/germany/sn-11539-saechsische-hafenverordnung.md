@@ -109,11 +109,11 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 3  Anwendung anderer Vorschriften
 
 - **(1)** Die folgenden Vorschriften sind in der jeweils geltenden Fassung entsprechend anzuwenden, soweit in dieser Verordnung nichts Abweichendes bestimmt ist:
-  - **1.** die Binnenschiffahrtsstraßen-Ordnung ([BinSchStrO](https://www.revosax.sachsen.de/federal_laws/660/redirect)) vom 8. Oktober 1998 (BGBl. I S. 3148, 3317, 1999 I S. 159), zuletzt geändert durch Artikel 3 Nr. 3 der Verordnung vom 19. Dezember 2008 (BGBl. I S. 2868, 2869), in Verbindung mit der Verordnung zur Einführung der Binnenschiffahrtsstraßen-Ordnung ([BinSchStrEV](https://www.revosax.sachsen.de/federal_laws/659/redirect)) vom 8. Oktober 1998 (BGBl. I S. 3148, 3317), zuletzt geändert durch Artikel 3 § 3 Nr. 1 und 2 der Verordnung vom 19. Dezember 2008 (BGBl. I S. 2868, 2869),
-  - **2.** die Verordnung über die Schiffssicherheit in der Binnenschifffahrt ([Binnenschiffsuntersuchungsordnung](https://www.revosax.sachsen.de/federal_laws/667/redirect) – [BinSchUO](https://www.revosax.sachsen.de/federal_laws/667/redirect)) vom 6. Dezember 2008 (BGBl. I S. 2450),
+  - **1.** die Binnenschiffahrtsstraßen-Ordnung ([BinSchStrO](../../regulations/germany/binschstro_2012.md)) vom 8. Oktober 1998 (BGBl. I S. 3148, 3317, 1999 I S. 159), zuletzt geändert durch Artikel 3 Nr. 3 der Verordnung vom 19. Dezember 2008 (BGBl. I S. 2868, 2869), in Verbindung mit der Verordnung zur Einführung der Binnenschiffahrtsstraßen-Ordnung ([BinSchStrEV](../../regulations/germany/binschstrev_2012.md)) vom 8. Oktober 1998 (BGBl. I S. 3148, 3317), zuletzt geändert durch Artikel 3 § 3 Nr. 1 und 2 der Verordnung vom 19. Dezember 2008 (BGBl. I S. 2868, 2869),
+  - **2.** die Verordnung über die Schiffssicherheit in der Binnenschifffahrt ([Binnenschiffsuntersuchungsordnung](../../regulations/germany/binschuo_2018.md) – [BinSchUO](../../regulations/germany/binschuo_2018.md)) vom 6. Dezember 2008 (BGBl. I S. 2450),
   - **3.** die Verordnung über Befähigungszeugnisse in der Binnenschiffahrt (Binnenschifferpatentverordnung – BinSchPatentV) vom 15. Dezember 1997 (BGBl. I S. 3066), zuletzt geändert durch Artikel 3 § 9 der Verordnung vom 19. Dezember 2008 (BGBl. I S. 2868, 2870),
-  - **4.** die Verordnung über das Führen von Sportbooten auf Binnenschiffahrtsstraßen ([Sportbootführerscheinverordnung](https://www.revosax.sachsen.de/federal_laws/665/redirect)-Binnen – [SportbootFüV-Bin](https://www.revosax.sachsen.de/federal_laws/665/redirect)) vom 22. März 1989 (BGBl. I S. 536, 1102), zuletzt geändert durch Artikel 11 der Verordnung vom 20. Januar 2006 (BGBl. I S. 220, 224),
-  - **5.** die Verordnung über die innerstaatliche und grenzüberschreitende Beförderung gefährlicher Güter auf der Straße, mit Eisenbahnen und auf Binnengewässern ([Gefahrgutverordnung Straße, Eisenbahn und Binnenschifffahrt](https://www.revosax.sachsen.de/federal_laws/703/redirect) – [GGVSEB](https://www.revosax.sachsen.de/federal_laws/703/redirect)) vom 17. Juni 2009 (BGBl. I S. 1389).
+  - **4.** die Verordnung über das Führen von Sportbooten auf Binnenschiffahrtsstraßen ([Sportbootführerscheinverordnung](../../regulations/germany/spfv.md)-Binnen – [SportbootFüV-Bin](../../regulations/germany/spfv.md)) vom 22. März 1989 (BGBl. I S. 536, 1102), zuletzt geändert durch Artikel 11 der Verordnung vom 20. Januar 2006 (BGBl. I S. 220, 224),
+  - **5.** die Verordnung über die innerstaatliche und grenzüberschreitende Beförderung gefährlicher Güter auf der Straße, mit Eisenbahnen und auf Binnengewässern ([Gefahrgutverordnung Straße, Eisenbahn und Binnenschifffahrt](../../regulations/germany/ggvseb.md) – [GGVSEB](../../regulations/germany/ggvseb.md)) vom 17. Juni 2009 (BGBl. I S. 1389).
 - **(2)** Wasserrechtliche Vorschriften, insbesondere zum Umgang mit wassergefährdenden Stoffen, bleiben unberührt.
 
 ### § 4  Aufgaben, Befugnisse und Zuständigkeiten
@@ -148,7 +148,7 @@ generated_by: "pipeline/germany/saxony.py"
 #### § 9  Freigabe des Hafens für den Umschlag von gefährlichen Gütern oder wassergefährdenden Stoffen
 
 - **(1)** Die Hafenbehörde kann den Hafen oder Teile des Hafens für den Umschlag von gefährlichen Gütern oder wassergefährdenden Stoffen sowie für deren Lagerung freigeben.
-- **(2)** <sup>1</sup>Eine Freigabe nach Absatz 1 ist nur unter den Voraussetzungen der einschlägigen Vorschriften, insbesondere des [Gesetzes zur Ordnung des Wasserhaushalts](https://www.revosax.sachsen.de/federal_laws/438/redirect) ([Wasserhaushaltsgesetz ](https://www.revosax.sachsen.de/federal_laws/438/redirect)– [WHG](https://www.revosax.sachsen.de/federal_laws/438/redirect)) vom 31. Juli 2009 (BGBl. I S. 2585), in der jeweils geltenden Fassung, dem Sächsischen Wassergesetz sowie der auf Grund dieses Gesetzes erlassenen Verordnungen, zulässig. <sup>2</sup>Soweit erforderlich, wird die Freigabe des Hafens oder von Teilen des Hafens an geeigneten Stellen im Hafen durch Aushang bekannt gemacht.
+- **(2)** <sup>1</sup>Eine Freigabe nach Absatz 1 ist nur unter den Voraussetzungen der einschlägigen Vorschriften, insbesondere des [Gesetzes zur Ordnung des Wasserhaushalts](../../laws/germany/whg_2009.md) ([Wasserhaushaltsgesetz ](../../laws/germany/whg_2009.md)– [WHG](../../laws/germany/whg_2009.md)) vom 31. Juli 2009 (BGBl. I S. 2585), in der jeweils geltenden Fassung, dem Sächsischen Wassergesetz sowie der auf Grund dieses Gesetzes erlassenen Verordnungen, zulässig. <sup>2</sup>Soweit erforderlich, wird die Freigabe des Hafens oder von Teilen des Hafens an geeigneten Stellen im Hafen durch Aushang bekannt gemacht.
 
 #### § 10  Anderweitige Benutzung der Hafengewässer
 
@@ -252,7 +252,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 23  Sicherheitsvorschriften gegen Brandgefahr an Bord
 
-- <sup>1</sup>Auf Fahrzeugen und schwimmenden Anlagen darf Feuer nur in Räumen unterhalten werden, die vom Laderaum durch Schotte getrennt sind. <sup>2</sup>Feuer darf nur in gesicherten Feuerstellen brennen. <sup>3</sup>In unmittelbarer Nähe der Feuerstelle ist geeignetes und ausreichendes Feuerlöschgerät bereitzuhalten. <sup>4</sup>Für Fahrzeuge, die gefährliche Güter befördern, gilt die [Gefahrgutverordnung Straße, Eisenbahn und Binnenschifffahrt](https://www.revosax.sachsen.de/federal_laws/703/redirect) zusätzlich.
+- <sup>1</sup>Auf Fahrzeugen und schwimmenden Anlagen darf Feuer nur in Räumen unterhalten werden, die vom Laderaum durch Schotte getrennt sind. <sup>2</sup>Feuer darf nur in gesicherten Feuerstellen brennen. <sup>3</sup>In unmittelbarer Nähe der Feuerstelle ist geeignetes und ausreichendes Feuerlöschgerät bereitzuhalten. <sup>4</sup>Für Fahrzeuge, die gefährliche Güter befördern, gilt die [Gefahrgutverordnung Straße, Eisenbahn und Binnenschifffahrt](../../regulations/germany/ggvseb.md) zusätzlich.
 
 #### § 24  Sicherheitsvorschriften gegen Brandgefahr an Land
 
@@ -291,7 +291,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 30  Liegeplätze für Fahrzeuge mit gefährlichen Gütern
 
 - **(1)** Liegeplätze für Fahrzeuge mit gefährlichen Gütern sind durch den Hafenbetreiber nach den Bestimmungen der Binnenschiffahrtsstraßen-Ordnung zu kennzeichnen.
-- **(2)** <sup>1</sup>Fahrzeuge, die gemäß der [Gefahrgutverordnung Straße, Eisenbahn und Binnenschifffahrt](https://www.revosax.sachsen.de/federal_laws/703/redirect) ein, zwei oder drei blaue Kegel bei Tag und blaue Lichter bei Nacht führen müssen, dürfen zum Stillliegen nur die nach Absatz 1 gekennzeichneten Liegeplätze benutzen. <sup>2</sup>Sind keine derartigen Liegeplätze vorgesehen, ist ihnen das Stillliegen im Hafen nur dann gestattet, wenn ihnen von der Hafenbehörde ein besonderer Liegeplatz zugewiesen ist.
+- **(2)** <sup>1</sup>Fahrzeuge, die gemäß der [Gefahrgutverordnung Straße, Eisenbahn und Binnenschifffahrt](../../regulations/germany/ggvseb.md) ein, zwei oder drei blaue Kegel bei Tag und blaue Lichter bei Nacht führen müssen, dürfen zum Stillliegen nur die nach Absatz 1 gekennzeichneten Liegeplätze benutzen. <sup>2</sup>Sind keine derartigen Liegeplätze vorgesehen, ist ihnen das Stillliegen im Hafen nur dann gestattet, wenn ihnen von der Hafenbehörde ein besonderer Liegeplatz zugewiesen ist.
 - **(3)** <sup>1</sup>Anderen als den in Absatz 2 genannten Fahrzeugen ist die Benutzung dieser gekennzeichneten Liegeplätze untersagt. <sup>2</sup>Dies gilt nicht für Fahrzeuge, die keine blauen Kegel und Lichter führen müssen, jedoch zur Beförderung von gefährlichen Gütern zugelassen sind und die entsprechenden Sicherheitsvorschriften erfüllen.
 
 ### § 31  Festmachen von Fahrzeugen
@@ -337,7 +337,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 38  Elektrische Schutzmaßnahmen beim Umschlag entzündbarer flüssiger Stoffe und verflüssigter Gase
 
-- **(1)** Die gemäß der [Gefahrgutverordnung Straße, Eisenbahn und Binnenschifffahrt](https://www.revosax.sachsen.de/federal_laws/703/redirect) hergestellten elektrischen Verbindungen dürfen nicht vor dem Abschlagen der Umschlagleitungen getrennt werden.
+- **(1)** Die gemäß der [Gefahrgutverordnung Straße, Eisenbahn und Binnenschifffahrt](../../regulations/germany/ggvseb.md) hergestellten elektrischen Verbindungen dürfen nicht vor dem Abschlagen der Umschlagleitungen getrennt werden.
 - **(2)** Elektrische Kabelverbindungen zu den Fahrzeugen einschließlich Fernsprechkabel dürfen während des Ladens oder Löschens von entzündbaren flüssigen Stoffen und verflüssigten Gasen nicht hergestellt und nur durch Schnelltrennkupplungen getrennt werden.
 - **(3)** Während eines Gewitters ist das Laden oder Löschen von entzündbaren flüssigen Stoffen und verflüssigten Gasen verboten.
 
@@ -347,7 +347,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 40  Verhalten nach dem Umschlag
 
-- **(1)** <sup>1</sup>Auf Fahrzeugen, die gemäß der [Gefahrgutverordnung Straße, Eisenbahn und Binnenschifffahrt](https://www.revosax.sachsen.de/federal_laws/703/redirect) einen oder zwei blaue Kegel bei Tag und ein oder zwei blaue Lichter bei Nacht führen müssen, sind nach dem Laden oder Löschen alle Wohn- und Betriebsräume einer Gaskonzentrationsmessung zu unterziehen. <sup>2</sup>Das Messergebnis ist schriftlich oder elektronisch durch den Schiffsführer festzuhalten. <sup>3</sup>Werden bei der Gaskonzentrationsmessung Gas-Luft-Gemische von mindestens 10 Prozent der unteren Explosionsgrenze des umgeschlagenen Stoffes festgestellt, darf der Bordbetrieb nicht aufgenommen werden. <sup>4</sup>Der Hafenbetreiber, die Hafenbehörde und die Polizei sind sofort durch den Schiffsführer zu verständigen.
+- **(1)** <sup>1</sup>Auf Fahrzeugen, die gemäß der [Gefahrgutverordnung Straße, Eisenbahn und Binnenschifffahrt](../../regulations/germany/ggvseb.md) einen oder zwei blaue Kegel bei Tag und ein oder zwei blaue Lichter bei Nacht führen müssen, sind nach dem Laden oder Löschen alle Wohn- und Betriebsräume einer Gaskonzentrationsmessung zu unterziehen. <sup>2</sup>Das Messergebnis ist schriftlich oder elektronisch durch den Schiffsführer festzuhalten. <sup>3</sup>Werden bei der Gaskonzentrationsmessung Gas-Luft-Gemische von mindestens 10 Prozent der unteren Explosionsgrenze des umgeschlagenen Stoffes festgestellt, darf der Bordbetrieb nicht aufgenommen werden. <sup>4</sup>Der Hafenbetreiber, die Hafenbehörde und die Polizei sind sofort durch den Schiffsführer zu verständigen.
 - **(2)** Werden Gas-Luft-Gemische gemäß Absatz 1 nicht festgestellt, haben die Fahrzeuge den Umschlagplatz unverzüglich zu verlassen und gegebenenfalls die vorgesehenen Liegeplätze aufzusuchen.
 - **(3)** Abweichend von Absatz 2 können sich die Fahrzeuge am Umschlagplatz weiter aufhalten, wenn an dem Hafenbecken sämtliche Anlagen für den Umschlag flüssiger gefährlicher Güter außer Betrieb sind.<sup>5</sup>
 
@@ -443,7 +443,7 @@ generated_by: "pipeline/germany/saxony.py"
 - Der Staatsminister für Wirtschaft, Arbeit und Verkehr <br/> Sven Morlok
   - **1** Die §§ 41 und 45 Absatz 5 der Verordnung dienen der Umsetzung der Richtlinie 2005/44/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über harmonisierte Binnenschifffahrtsinformationsdienste (RIS) auf den Binnenwasserstraßen der Gemeinschaft (ABl. L 255 vom 30. September 2005, S. 152, L 344 vom 27. Dezember 2005, S. 52), geändert durch Verordnung (EG) Nr. 219/2009 (ABl. L 87 vom 31. März 2009, S. 109).
   - **2** Überschrift ersetzt durch [Artikel 44 der Verordnung vom 25. November 2026](https://www.revosax.sachsen.de/vorschrift/21769#a44) (SächsGVBl. S. 420)
-  - **3** § 4 geändert durch [Artikel 11 der Verordnung vom 2. März 2012](https://www.revosax.sachsen.de/Text.link?stid=15154&jabs=a11) (SächsGVBl. S. 163, 166) und durch [Artikel 15 des Gesetzes vom 12. Juli 2013](https://www.revosax.sachsen.de/Text.link?stid=16046&jabs=a15) (SächsGVBl. S. 503, 557)
+  - **3** § 4 geändert durch [Artikel 11 der Verordnung vom 2. März 2012](../../state-guidelines/germany/sn-15154-aend-vo-festsetzungen-nsg.md) (SächsGVBl. S. 163, 166) und durch [Artikel 15 des Gesetzes vom 12. Juli 2013](https://www.revosax.sachsen.de/Text.link?stid=16046&jabs=a15) (SächsGVBl. S. 503, 557)
   - **4** § 10 geändert durch [Artikel 18 der Verordnung vom 4. November 2026](https://www.revosax.sachsen.de/vorschrift/21706#a18) (SächsGVBl. S. 379)
   - **5** § 40 geändert durch [Artikel 18 der Verordnung vom 4. November 2026](https://www.revosax.sachsen.de/vorschrift/21706#a18) (SächsGVBl. S. 379)
   - **6** § 45 geändert durch [Artikel 15 des Gesetzes vom 12. Juli 2013](https://www.revosax.sachsen.de/Text.link?stid=16046&jabs=a15) (SächsGVBl. S. 503, 557)

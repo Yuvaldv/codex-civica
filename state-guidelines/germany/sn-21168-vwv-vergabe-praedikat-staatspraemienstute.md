@@ -20,13 +20,13 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## I. Auszeichnungen im Bereich der Pferdezucht
 
-- Auf Grund von § 1 Absatz 3 des [Tierzuchtgesetzes](https://www.revosax.sachsen.de/federal_laws/393/redirect) vom 18. Januar 2019 (BGBl. I S. 18), das zuletzt durch Artikel 2 Absatz 17 des Gesetzes vom 20. Dezember 2022 (BGBl. I S. 2752) geändert worden ist, wird das Prädikat „Staatsprämienstute“ in der Pferdezucht im Freistaat Sachsen an Stuten mit besonderer züchterischer Qualität verliehen.
+- Auf Grund von § 1 Absatz 3 des [Tierzuchtgesetzes](../../laws/germany/tierzg_2019.md) vom 18. Januar 2019 (BGBl. I S. 18), das zuletzt durch Artikel 2 Absatz 17 des Gesetzes vom 20. Dezember 2022 (BGBl. I S. 2752) geändert worden ist, wird das Prädikat „Staatsprämienstute“ in der Pferdezucht im Freistaat Sachsen an Stuten mit besonderer züchterischer Qualität verliehen.
 
-- Zuchtorganisationen, die als Zuchtverband nach § 4 des [Tierzuchtgesetzes](https://www.revosax.sachsen.de/federal_laws/393/redirect) im Freistaat Sachsen anerkannt sind, wird das Recht zuerkannt, unter den nachfolgenden Bedingungen dem sächsischen Zuchtgebiet zugehörige Stuten mit dem Prädikat „Staatsprämienstute“ auszuzeichnen.
+- Zuchtorganisationen, die als Zuchtverband nach § 4 des [Tierzuchtgesetzes](../../laws/germany/tierzg_2019.md) im Freistaat Sachsen anerkannt sind, wird das Recht zuerkannt, unter den nachfolgenden Bedingungen dem sächsischen Zuchtgebiet zugehörige Stuten mit dem Prädikat „Staatsprämienstute“ auszuzeichnen.
 
 ## II. Eigentümer
 
-- Antragsberechtigt sind Eigentümerinnen und Eigentümer von Stuten mit Betriebssitz oder Hauptwohnsitz im Freistaat Sachsen oder mit Mitgliedschaft in einem nach § 4 des [Tierzuchtgesetzes](https://www.revosax.sachsen.de/federal_laws/393/redirect) durch den Freistaat Sachsen anerkannten Zuchtverband.
+- Antragsberechtigt sind Eigentümerinnen und Eigentümer von Stuten mit Betriebssitz oder Hauptwohnsitz im Freistaat Sachsen oder mit Mitgliedschaft in einem nach § 4 des [Tierzuchtgesetzes](../../laws/germany/tierzg_2019.md) durch den Freistaat Sachsen anerkannten Zuchtverband.
 
 ## III. Anforderungen an die Stute
 
@@ -40,7 +40,7 @@ generated_by: "pipeline/germany/saxony.py"
   - Die Stute muss hinsichtlich ihrer Exterieurbeurteilung zur Gruppe der besten Stuten ihres Jahrgangs gehören und bei der Stutbucheintragung die Wertnote 8,0 oder höher (Bewertungsskala 1 bis 10) erhalten haben.
 
 - **4.** Leistungsprüfung
-  - Die Stute muss eine Leistungsprüfung nach Artikel 25 der Verordnung (EU) 2016/1012 bestanden haben, sofern das nach § 5 des [Tierzuchtgesetzes](https://www.revosax.sachsen.de/federal_laws/393/redirect) genehmigte Zuchtprogramm der jeweiligen Rasse Leistungsprüfungen für Stuten vorsieht. Bei Stations- oder Feldprüfungen muss für die Prämierung eine gewichtete Endnote von mindestens 7,0 (Bewertungsskala 1 bis 10) erreicht werden.
+  - Die Stute muss eine Leistungsprüfung nach Artikel 25 der Verordnung (EU) 2016/1012 bestanden haben, sofern das nach § 5 des [Tierzuchtgesetzes](../../laws/germany/tierzg_2019.md) genehmigte Zuchtprogramm der jeweiligen Rasse Leistungsprüfungen für Stuten vorsieht. Bei Stations- oder Feldprüfungen muss für die Prämierung eine gewichtete Endnote von mindestens 7,0 (Bewertungsskala 1 bis 10) erreicht werden.
 
 - **5.** Zusatzleistung
   - Der Zuchtverband kann regeln, dass für die Vergabe des Prädikates Zusatzleistungen, wie eine bestimmte Zuchtleistung oder Teilnahme an Zucht- und Schauveranstaltungen, vorliegen müssen.

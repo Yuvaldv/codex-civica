@@ -20,20 +20,20 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Rechtsbereinigt mit Stand vom 12. Oktober 2013
 
-- Aufgrund von § 4 Nr. 5, § 5 Abs. 1 Nr. 2 Satz 2 und § 32 Abs. 2 Satz 2 des [Grundsteuergesetzes](https://www.revosax.sachsen.de/federal_laws/822/redirect) ( [GrStG](https://www.revosax.sachsen.de/federal_laws/822/redirect)) vom 7. August 1973 (BGBl. I S. 965), zuletzt geändert durch Artikel 12 des Gesetzes vom 14. September 1994 (BGBl. I S. 2325), wird verordnet:
+- Aufgrund von § 4 Nr. 5, § 5 Abs. 1 Nr. 2 Satz 2 und § 32 Abs. 2 Satz 2 des [Grundsteuergesetzes](../../laws/germany/grstg_1973.md) ( [GrStG](../../laws/germany/grstg_1973.md)) vom 7. August 1973 (BGBl. I S. 965), zuletzt geändert durch Artikel 12 des Gesetzes vom 14. September 1994 (BGBl. I S. 2325), wird verordnet:
 
 ### § 1  Anerkennung des öffentlichen Benutzungszwecks
 
-- **(1)** Die Anerkennungen nach § 4 Nr. 5 [GrStG](https://www.revosax.sachsen.de/federal_laws/822/redirect) und § 5 Abs. 1 Nr. 2 Satz 2 [GrStG](https://www.revosax.sachsen.de/federal_laws/822/redirect) werden durch das Landesamt für Steuern und Finanzen erteilt.
-- **(2)** In den Fällen des § 42 [GrStG](https://www.revosax.sachsen.de/federal_laws/822/redirect) werden die Anerkennungen nach § 1 Abs. 1 durch die Landesdirektion Sachsen erteilt.  <sup>2</sup>
+- **(1)** Die Anerkennungen nach § 4 Nr. 5 [GrStG](../../laws/germany/grstg_1973.md) und § 5 Abs. 1 Nr. 2 Satz 2 [GrStG](../../laws/germany/grstg_1973.md) werden durch das Landesamt für Steuern und Finanzen erteilt.
+- **(2)** In den Fällen des § 42 [GrStG](../../laws/germany/grstg_1973.md) werden die Anerkennungen nach § 1 Abs. 1 durch die Landesdirektion Sachsen erteilt.  <sup>2</sup>
 
 ### § 2  Anerkennung von Kulturgütern
 
-- Die Anerkennungen nach § 32 Abs. 2 Satz 2 [GrStG](https://www.revosax.sachsen.de/federal_laws/822/redirect) werden durch die untere Denkmalschutzbehörde erteilt.  <sup>3</sup>
+- Die Anerkennungen nach § 32 Abs. 2 Satz 2 [GrStG](../../laws/germany/grstg_1973.md) werden durch die untere Denkmalschutzbehörde erteilt.  <sup>3</sup>
 
 ### § 3  Verfahren der Anerkennung
 
-- **(1)** <sup>1</sup>In den Fällen des § 1 Abs. 1 ist der Antrag auf Anerkennung nach § 4 Nr. 5 [GrStG](https://www.revosax.sachsen.de/federal_laws/822/redirect) oder nach § 5 Abs. 1 Nr. 2 Satz 2 [GrStG](https://www.revosax.sachsen.de/federal_laws/822/redirect) bei dem Finanzamt einzureichen, in dessen Bezirk der Grundbesitz belegen ist. <sup>2</sup>Das Finanzamt prüft den Antrag in tatsächlicher Hinsicht und legt ihn dem Landesamt für Steuern und Finanzen zur Entscheidung vor. <sup>3</sup>Das Landesamt für Steuern und Finanzen entscheidet über den Antrag im Einvernehmen mit der für das Fachgebiet jeweils zuständigen Behörde.
+- **(1)** <sup>1</sup>In den Fällen des § 1 Abs. 1 ist der Antrag auf Anerkennung nach § 4 Nr. 5 [GrStG](../../laws/germany/grstg_1973.md) oder nach § 5 Abs. 1 Nr. 2 Satz 2 [GrStG](../../laws/germany/grstg_1973.md) bei dem Finanzamt einzureichen, in dessen Bezirk der Grundbesitz belegen ist. <sup>2</sup>Das Finanzamt prüft den Antrag in tatsächlicher Hinsicht und legt ihn dem Landesamt für Steuern und Finanzen zur Entscheidung vor. <sup>3</sup>Das Landesamt für Steuern und Finanzen entscheidet über den Antrag im Einvernehmen mit der für das Fachgebiet jeweils zuständigen Behörde.
 - **(2)** <sup>1</sup>In den Fällen des § 1 Abs. 2 und § 2 ist der Antrag auf Anerkennung bei der Gemeinde einzureichen, in deren Bezirk der Grundbesitz belegen ist. <sup>2</sup>Die Gemeinde prüft den Antrag in tatsächlicher Hinsicht und legt ihn der zuständigen Behörde zur Entscheidung vor. <sup>3</sup>Diese entscheidet über den Antrag im Einvernehmen mit der für das Fachgebiet jeweils zuständigen Behörde. <sup>4</sup>
 
 ### § 4  Inkrafttreten

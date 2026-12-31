@@ -48,7 +48,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 3  Zulassung zum Amtsarztkurs
 
 - **(1)** Voraussetzungen für die Zulassung zum Amtsarztkurs sind:
-  - **1.** die Approbation als Arzt im Sinne der [Bundesärzteordnung](https://www.revosax.sachsen.de/federal_laws/115/redirect) in der Fassung der Bekanntmachung vom 16. April 1987 (BGBl. I S. 1218), zuletzt geändert durch Artikel 29 des Gesetzes vom 6. Dezember 2011 (BGBl. I S. 2515, 2528), in der jeweils geltenden Fassung, oder die Approbation als Zahnarzt im Sinne des [Gesetzes über die Ausübung der Zahnheilkunde](https://www.revosax.sachsen.de/federal_laws/445/redirect) in der Fassung der Bekanntmachung vom 16. April 1987 (BGBl. I S. 1225), zuletzt geändert durch Artikel 33 des Gesetzes vom 6. Dezember 2011 (BGBl. I S. 2515, 2533), in der jeweils geltenden Fassung,
+  - **1.** die Approbation als Arzt im Sinne der [Bundesärzteordnung](../../laws/germany/b_o.md) in der Fassung der Bekanntmachung vom 16. April 1987 (BGBl. I S. 1218), zuletzt geändert durch Artikel 29 des Gesetzes vom 6. Dezember 2011 (BGBl. I S. 2515, 2528), in der jeweils geltenden Fassung, oder die Approbation als Zahnarzt im Sinne des [Gesetzes über die Ausübung der Zahnheilkunde](../../laws/germany/zhg.md) in der Fassung der Bekanntmachung vom 16. April 1987 (BGBl. I S. 1225), zuletzt geändert durch Artikel 33 des Gesetzes vom 6. Dezember 2011 (BGBl. I S. 2515, 2533), in der jeweils geltenden Fassung,
   - **2.** eine 2-jährige hauptberufliche Tätigkeit als Arzt oder Zahnarzt und
   - **3.** eine 3-monatige hauptberufliche Tätigkeit als Arzt oder Zahnarzt in einer Behörde des öffentlichen Gesundheitsdienstes.
 - **(2)** Von Absatz 1 Nr. 2 und 3 können in besonderen Einzelfällen, insbesondere aus Gründen des öffentlichen Gesundheitsinteresses, Ausnahmen zugelassen werden.<sup>4</sup>
@@ -209,11 +209,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **5** § 4 geändert durch [Artikel 1 der Verordnung vom 8. Mai 2012](https://www.revosax.sachsen.de/Text.link?stid=15437&jabs=a1) (SächsGVBl. S. 339)
 
-- **6** § 5 geändert durch [Artikel 1 der Verordnung vom 8. Mai 2012](https://www.revosax.sachsen.de/Text.link?stid=15437&jabs=a1) (SächsGVBl. S. 339) und durch [Verordnung vom 24. Januar 2020](https://www.revosax.sachsen.de/vorschrift/18598) (SächsGVBl. S. 34)
+- **6** § 5 geändert durch [Artikel 1 der Verordnung vom 8. Mai 2012](https://www.revosax.sachsen.de/Text.link?stid=15437&jabs=a1) (SächsGVBl. S. 339) und durch [Verordnung vom 24. Januar 2020](./sn-18598-aend-saechsaakvo.md) (SächsGVBl. S. 34)
 
 - **7** § 6 geändert durch [Artikel 1 der Verordnung vom 8. Mai 2012](https://www.revosax.sachsen.de/Text.link?stid=15437&jabs=a1) (SächsGVBl. S. 339)
 
-- **8** § 13 geändert durch [Verordnung vom 24. Januar 2020](https://www.revosax.sachsen.de/vorschrift/18598) (SächsGVBl. S. 34)
+- **8** § 13 geändert durch [Verordnung vom 24. Januar 2020](./sn-18598-aend-saechsaakvo.md) (SächsGVBl. S. 34)
 
 - **9** § 15 geändert durch [Artikel 21 der Verordnung vom 4. November 2026](https://www.revosax.sachsen.de/vorschrift/21706#a21) (SächsGVBl. S. 379)
 
@@ -223,4 +223,4 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **12** § 18 geändert durch [Artikel 3 Absatz 9 des Gesetzes vom 17. Juli 2024](https://www.revosax.sachsen.de/vorschrift/20950#a3) (SächsGVBl. S. 662)
 
-- **13** Anlage aufgehoben durch [Verordnung vom 24. Januar 2020](https://www.revosax.sachsen.de/vorschrift/18598) (SächsGVBl. S. 34)
+- **13** Anlage aufgehoben durch [Verordnung vom 24. Januar 2020](./sn-18598-aend-saechsaakvo.md) (SächsGVBl. S. 34)

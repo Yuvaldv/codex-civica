@@ -20,11 +20,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Rechtsbereinigt mit Stand vom 1. Januar 2013
 
-- Aufgrund von § 25 Abs. 1 Satz 2 des Gesetzes über die Rehabilitierung und Entschädigung von Opfern rechtsstaatswidriger Strafverfolgungsmaßnahmen im Beitrittsgebiet ([Strafrechtliches Rehabilitierungsgesetz](https://www.revosax.sachsen.de/federal_laws/376/redirect) – [StrRehaG](https://www.revosax.sachsen.de/federal_laws/376/redirect)) in der Fassung der Bekanntmachung vom 17. Dezember 1999 (BGBl. I S. 2664), das zuletzt durch Artikel 1 des Gesetzes vom 21. August 2007 (BGBl. I S. 2118) geändert worden ist, wird verordnet:
+- Aufgrund von § 25 Abs. 1 Satz 2 des Gesetzes über die Rehabilitierung und Entschädigung von Opfern rechtsstaatswidriger Strafverfolgungsmaßnahmen im Beitrittsgebiet ([Strafrechtliches Rehabilitierungsgesetz](../../laws/germany/strrehag.md) – [StrRehaG](../../laws/germany/strrehag.md)) in der Fassung der Bekanntmachung vom 17. Dezember 1999 (BGBl. I S. 2664), das zuletzt durch Artikel 1 des Gesetzes vom 21. August 2007 (BGBl. I S. 2118) geändert worden ist, wird verordnet:
 
 ### § 1  Zuständigkeit
 
-- **(1)** Für die Gewährung der besonderen Zuwendung nach § 17a [StrRehaG](https://www.revosax.sachsen.de/federal_laws/376/redirect) sind die Haftopferentschädigungsbehörden zuständig.
+- **(1)** Für die Gewährung der besonderen Zuwendung nach § 17a [StrRehaG](../../laws/germany/strrehag.md) sind die Haftopferentschädigungsbehörden zuständig.
 - **(2)** Haftopferentschädigungsbehörden sind:
   - **1.** das Staatsministerium der Justiz und für Europa als oberste Haftopferentschädigungsbehörde und
   - **2.** die Landesdirektion Sachsen als obere Haftopferentschädigungsbehörde.

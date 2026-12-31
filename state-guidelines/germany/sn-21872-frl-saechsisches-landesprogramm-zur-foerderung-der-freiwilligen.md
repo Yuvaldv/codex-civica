@@ -34,8 +34,8 @@ generated_by: "pipeline/germany/saxony.py"
 ## III. Zuwendungsempfänger
 
 - **1.** Zuwendungen nach dieser Förderrichtlinie können gewährt werden an:
-  - **a)** Personen, die eine Aufenthaltsgestattung nach dem [Asylgesetz](https://www.revosax.sachsen.de/federal_laws/1005/redirect) ([AsylG](https://www.revosax.sachsen.de/federal_laws/1005/redirect)) besitzen,
-  - **b)** Personen, die eine Duldung nach dem [Aufenthaltsgesetz](https://www.revosax.sachsen.de/federal_laws/453/redirect) ([AufenthG](https://www.revosax.sachsen.de/federal_laws/453/redirect)) besitzen,
+  - **a)** Personen, die eine Aufenthaltsgestattung nach dem [Asylgesetz](../../laws/germany/asylvfg_1992.md) ([AsylG](../../laws/germany/asylvfg_1992.md)) besitzen,
+  - **b)** Personen, die eine Duldung nach dem [Aufenthaltsgesetz](../../laws/germany/aufenthg_2004.md) ([AufenthG](../../laws/germany/aufenthg_2004.md)) besitzen,
   - **c)** Personen, die ausreisepflichtig oder vollziehbar ausreisepflichtig sind (einschließlich Dublin-III-Verordnung beziehungsweise Asyl- und Migrationsmanagement-Verordnung der Europäischen Union),
   - **d)** Asylberechtigte, anerkannte Flüchtlinge und subsidiär Schutzberechtigte,
   - **e)** sonstige Drittstaatsangehörige, die sich rechtmäßig im Bundesgebiet aufhalten,

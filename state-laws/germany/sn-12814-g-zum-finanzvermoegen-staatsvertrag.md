@@ -22,7 +22,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 1
 
-- **(1)** Dem am 14. Dezember 2012 zwischen der Bundesrepublik Deutschland und den Ländern Berlin, Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen geschlossenen „Staatsvertrag über die abschließende Aufteilung des Finanzvermögens gemäß Artikel 22 des [Einigungsvertrages](https://www.revosax.sachsen.de/federal_laws/146/redirect) zwischen dem Bund, den neuen Ländern und dem Land Berlin (Finanzvermögen-Staatsvertrag)“ wird zugestimmt.
+- **(1)** Dem am 14. Dezember 2012 zwischen der Bundesrepublik Deutschland und den Ländern Berlin, Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen geschlossenen „Staatsvertrag über die abschließende Aufteilung des Finanzvermögens gemäß Artikel 22 des [Einigungsvertrages](http://www.gesetze-im-internet.de/einigvtr/) zwischen dem Bund, den neuen Ländern und dem Land Berlin (Finanzvermögen-Staatsvertrag)“ wird zugestimmt.
 - **(2)** Der [Finanzvermögen-Staatsvertrag](https://www.revosax.sachsen.de/Text.link?stid=15971) wird nachstehend veröffentlicht.
 
 ### Artikel 2

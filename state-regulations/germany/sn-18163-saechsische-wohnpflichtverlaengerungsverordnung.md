@@ -28,7 +28,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 2 Wohnpflichtverlängerung bei Ablehnung des Asylantrags als offensichtlich unbegründet oder unzulässig
 
-- Ausländerinnen und Ausländer, die zum Zeitpunkt der Entscheidung des Bundesamtes für Migration und Flüchtlinge über den Asylantrag nach § 47 Absatz 1 des [Asylgesetzes](https://www.revosax.sachsen.de/federal_laws/1005/redirect) in der Fassung der Bekanntmachung vom 2. September 2008 (BGBl. I S. 1798), das zuletzt durch Artikel 1 des Gesetzes vom 4. Dezember 2018 (BGBl. I S. 2250) geändert worden ist, in der jeweils geltenden Fassung, oder nach § 1 dieser Verordnung verpflichtet sind, in der für ihre Aufnahme zuständigen Aufnahmeeinrichtung zu wohnen, sind, wenn ihr Asylantrag durch die Entscheidung des Bundesamtes für Migration und Flüchtlinge als offensichtlich unbegründet oder unzulässig abgelehnt wird, verpflichtet, bis zur Ausreise oder zum Vollzug der Abschiebungsandrohung oder -anordnung weiterhin in der Aufnahmeeinrichtung zu wohnen.<sup>2</sup>
+- Ausländerinnen und Ausländer, die zum Zeitpunkt der Entscheidung des Bundesamtes für Migration und Flüchtlinge über den Asylantrag nach § 47 Absatz 1 des [Asylgesetzes](../../laws/germany/asylvfg_1992.md) in der Fassung der Bekanntmachung vom 2. September 2008 (BGBl. I S. 1798), das zuletzt durch Artikel 1 des Gesetzes vom 4. Dezember 2018 (BGBl. I S. 2250) geändert worden ist, in der jeweils geltenden Fassung, oder nach § 1 dieser Verordnung verpflichtet sind, in der für ihre Aufnahme zuständigen Aufnahmeeinrichtung zu wohnen, sind, wenn ihr Asylantrag durch die Entscheidung des Bundesamtes für Migration und Flüchtlinge als offensichtlich unbegründet oder unzulässig abgelehnt wird, verpflichtet, bis zur Ausreise oder zum Vollzug der Abschiebungsandrohung oder -anordnung weiterhin in der Aufnahmeeinrichtung zu wohnen.<sup>2</sup>
 
 ### § 3 Grenzen der Wohnpflichtverlängerung
 
@@ -233,6 +233,6 @@ generated_by: "pipeline/germany/saxony.py"
 - Vietnam
 
 - Zentralafrikanische Republik
-  - **1** § 1 geändert durch [Verordnung vom 11. April 2022](https://www.revosax.sachsen.de/vorschrift/19602) (SächsGVBl. S. 286)
-  - **2** § 2 geändert durch [Verordnung vom 11. April 2022](https://www.revosax.sachsen.de/vorschrift/19602) (SächsGVBl. S. 286)
-  - **3** Anlage neu gefasst durch [Verordnung vom 25. April 2025](https://www.revosax.sachsen.de/vorschrift/21224) (SächsGVBl. S. 201)
+  - **1** § 1 geändert durch [Verordnung vom 11. April 2022](./sn-19602-aend-saechswopflverlvo.md) (SächsGVBl. S. 286)
+  - **2** § 2 geändert durch [Verordnung vom 11. April 2022](./sn-19602-aend-saechswopflverlvo.md) (SächsGVBl. S. 286)
+  - **3** Anlage neu gefasst durch [Verordnung vom 25. April 2025](./sn-21224-aend-saechswopflverlvo.md) (SächsGVBl. S. 201)

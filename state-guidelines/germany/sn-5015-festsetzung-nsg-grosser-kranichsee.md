@@ -56,7 +56,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **1.** bauliche Anlagen im Sinne der Sächsischen Bauordnung (SächsBO) vom 28. Mai 2004 (SächsGVBl. S. 200), in der jeweils geltenden Fassung, zu errichten, zu ändern oder der Errichtung gleichgestellte Maßnahmen durchzuführen;
   - **2.** Bodenbestandteile abzubauen, Aufschüttungen, Ablagerungen, Grabungen, Sprengungen oder Bohrungen vorzunehmen oder die Bodengestalt in sonstiger Weise zu verändern;
   - **3.** Straßen, Wege, Pfade, Steige, Plätze oder sonstige Verkehrsanlagen anzulegen oder Anlagen dieser Art zu verändern;
-  - **4.** Gewässer oder deren Ufer im Sinne von § 31 Abs. 2 des [Gesetzes zur Ordnung des Wasserhaushalts](https://www.revosax.sachsen.de/federal_laws/438/redirect) ([Wasserhaushaltsgesetz](https://www.revosax.sachsen.de/federal_laws/438/redirect) – [WHG](https://www.revosax.sachsen.de/federal_laws/438/redirect)) in der Fassung der Bekanntmachung vom 19. August 2002 (BGBl. I S. 3245), das zuletzt durch Artikel 2 des Gesetzes vom 25. Juni 2005 (BGBl. I S. 17 60;1756) geändert worden ist, herzustellen, zu beseitigen oder wesentlich umzugestalten oder den Zustand des Grundwassers zu verändern oder sonst wie zu beeinträchtigen;
+  - **4.** Gewässer oder deren Ufer im Sinne von § 31 Abs. 2 des [Gesetzes zur Ordnung des Wasserhaushalts](../../laws/germany/whg_2009.md) ([Wasserhaushaltsgesetz](../../laws/germany/whg_2009.md) – [WHG](../../laws/germany/whg_2009.md)) in der Fassung der Bekanntmachung vom 19. August 2002 (BGBl. I S. 3245), das zuletzt durch Artikel 2 des Gesetzes vom 25. Juni 2005 (BGBl. I S. 17 60;1756) geändert worden ist, herzustellen, zu beseitigen oder wesentlich umzugestalten oder den Zustand des Grundwassers zu verändern oder sonst wie zu beeinträchtigen;
   - **5.** Leitungen zu errichten oder zu verlegen;
   - **6.** Abfälle oder sonstige Gegenstände zu lagern;
   - **7.** Feuer zu machen oder zu unterhalten, Lärm zu verursachen oder Hunde frei laufen zu lassen;
@@ -122,7 +122,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **1.** entgegen § 4 Abs. 2 Nr. 1 bauliche Anlagen im Sinne der Sächsischen Bauordnung errichtet, ändert oder der Errichtung gleichgestellte Maßnahmen durchführt;
   - **2.** entgegen § 4 Abs. 2 Nr. 2 Bodenbestandteile abbaut, Aufschüttungen, Ablagerungen, Grabungen, Sprengungen oder Bohrungen vornimmt oder die Bodengestalt in sonstiger Weise verändert;
   - **3.** entgegen § 4 Abs. 2 Nr. 3 Straßen, Wege, Pfade, Steige, Plätze oder sonstige Verkehrsanlagen anlegt oder Anlagen dieser Art verändert;
-  - **4.** entgegen § 4 Abs. 2 Nr. 4 Gewässer oder deren Ufer im Sinne von § 31 Abs. 2 [WHG](https://www.revosax.sachsen.de/federal_laws/438/redirect) herstellt, beseitigt oder wesentlich umgestaltet oder den Zustand des Grundwassers verändert oder sonst wie beeinträchtigt;
+  - **4.** entgegen § 4 Abs. 2 Nr. 4 Gewässer oder deren Ufer im Sinne von § 31 Abs. 2 [WHG](../../laws/germany/whg_2009.md) herstellt, beseitigt oder wesentlich umgestaltet oder den Zustand des Grundwassers verändert oder sonst wie beeinträchtigt;
   - **5.** entgegen § 4 Abs. 2 Nr. 5 Leitungen errichtet oder verlegt;
   - **6.** entgegen § 4 Abs. 2 Nr. 6 Abfälle oder sonstige Gegenstände lagert;
   - **7.** entgegen § 4 Abs. 2 Nr. 7 Feuer macht oder unterhält, Lärm verursacht oder Hunde frei laufen lässt;

@@ -44,19 +44,19 @@ generated_by: "pipeline/germany/saxony.py"
     - **j)** Druckgeräte,
     - **k)** persönliche Schutzausrüstungen und
     - **l)** Geräte zur Verbrennung gasförmiger Brennstoffe,
-  - **2.** des [Gefahrgutbeförderungsgesetzes](https://www.revosax.sachsen.de/federal_laws/208/redirect) und der auf diesem Gesetz beruhenden Rechtsverordnungen,
+  - **2.** des [Gefahrgutbeförderungsgesetzes](../../laws/germany/gefahrgutg.md) und der auf diesem Gesetz beruhenden Rechtsverordnungen,
   - **3.** des Sprengstoffrechts,
   - **4.** der Abkommen der Europäischen Gemeinschaft oder der Europäischen Union mit Drittstaaten über die gegenseitige Anerkennung von Konformitätsbewertungen,
-  - **5.** des [Gesetzes über überwachungsbedürftige Anlagen](https://www.revosax.sachsen.de/federal_laws/1137/redirect) und der auf diesem Gesetz beruhenden Rechtsverordnungen sowie
+  - **5.** des [Gesetzes über überwachungsbedürftige Anlagen](../../laws/germany/_anlg.md) und der auf diesem Gesetz beruhenden Rechtsverordnungen sowie
   - **6.** der Rohrfernleitungsverordnung,
 - in der jeweils gültigen Fassung, den in der Bundesrepublik Deutschland erreichten Stand der Produkt- und Anlagensicherheit sowie des Arbeitsschutzes zu halten und zu verbessern, auch im Hinblick auf den sicheren Transport gefährlicher Güter. <sup>2</sup>Die Tätigkeit der ZLS im Rahmen der Abkommen der Europäischen Gemeinschaft oder der Europäischen Union mit Drittstaaten über die gegenseitige Anerkennung von Konformitätsbewertungen hat darüber hinaus zum Ziel, inländischen Prüf- und Zertifizierungsstellen die Möglichkeit zu eröffnen, nach dem Recht der Drittstaaten zu prüfen.
 - **(2)** <sup>1</sup>Die ZLS vollzieht die Aufgaben der Länder im Bereich der Befugniserteilung, Anerkennung, Zulassung, Notifizierung und Benennung sowie der Überwachung und Aufsicht von
   - **1.** Konformitätsbewertungsstellen und GS-Stellen nach dem Produktsicherheitsrecht, soweit die unter Absatz 1 Satz 1 Nummer 1 genannten Bereiche betroffen sind,
   - **2.** benannten Stellen nach dem Sprengstoffrecht,
-  - **3.** benannten Stellen und zugelassenen Prüfstellen nach der [Ortsbewegliche-Druckgeräte-Verordnung](https://www.revosax.sachsen.de/federal_laws/578/redirect),
-  - **4.** Prüfstellen für Tanks nach der [Gefahrgutverordnung Straße, Eisenbahn und Binnenschifffahrt](https://www.revosax.sachsen.de/federal_laws/703/redirect),
+  - **3.** benannten Stellen und zugelassenen Prüfstellen nach der [Ortsbewegliche-Druckgeräte-Verordnung](../../regulations/germany/odv.md),
+  - **4.** Prüfstellen für Tanks nach der [Gefahrgutverordnung Straße, Eisenbahn und Binnenschifffahrt](../../regulations/germany/ggvseb.md),
   - **5.** Prüfstellen für Rohrfernleitungsanlagen nach der Rohrfernleitungsverordnung sowie
-  - **6.** Prüfstellen als zugelassene Überwachungsstellen nach dem [Gesetz über überwachungsbedürftige Anlagen](https://www.revosax.sachsen.de/federal_laws/1137/redirect) sowie der auf diesem Gesetz beruhenden Rechtsverordnungen.
+  - **6.** Prüfstellen als zugelassene Überwachungsstellen nach dem [Gesetz über überwachungsbedürftige Anlagen](../../laws/germany/_anlg.md) sowie der auf diesem Gesetz beruhenden Rechtsverordnungen.
 - <sup>2</sup>Der ZLS obliegen hierbei insbesondere auch folgende Aufgaben:
   - **1.** Erarbeitung von Anforderungen, die an die in Satz 1 genannten Stellen zu stellen sind,
   - **2.** Erstellung von Gutachten auf Antrag im Einzelfall,
@@ -144,7 +144,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 1  Allgemeines
 
-- <sup>1</sup>Alle sich aus dem Abkommen über die Zentralstelle der Länder für Sicherheitstechnik (ZLS) ergebenden Rechtsstreitigkeiten werden der Entscheidung eines Schiedsgerichts unterworfen.<br/> <sup>2</sup>Auf das Verfahren finden die Vorschriften des 10. Buches der [Zivilprozeßordnung](https://www.revosax.sachsen.de/federal_laws/492/redirect) Anwendung.
+- <sup>1</sup>Alle sich aus dem Abkommen über die Zentralstelle der Länder für Sicherheitstechnik (ZLS) ergebenden Rechtsstreitigkeiten werden der Entscheidung eines Schiedsgerichts unterworfen.<br/> <sup>2</sup>Auf das Verfahren finden die Vorschriften des 10. Buches der [Zivilprozeßordnung](../../laws/germany/zpo.md) Anwendung.
 
 ### Artikel 2  Zentralstelle der Länder für Sicherheitstechnik
 
@@ -154,6 +154,6 @@ generated_by: "pipeline/germany/saxony.py"
   - **3** Artikel 2 neu gefasst durch [Abkommen vom 3. Dezember 1998](https://www.revosax.sachsen.de/Text.link?stid=5888) (SächsGVBl. 2000 S. 364), geändert durch [Abkommen vom 13. März 2003](https://www.revosax.sachsen.de/Text.link?stid=6005) (SächsGVBl. 2005 S. 264), durch [Abkommen vom 15. Dezember 2011](https://www.revosax.sachsen.de/Text.link?stid=15347) (SächsGVBl. 2012 S. 246), durch Abkommen vom 3. November 2015 (SächsGVBl. S. 83) und durch Abkommen vom 12. Mai 2025 (SächsGVBl. S. 363)
   - **4** Artikel 4 neu gefasst, Protokollnotiz zu Artikel 4 gestrichen durch [Abkommen vom 3. Dezember 1998](https://www.revosax.sachsen.de/Text.link?stid=5888) (SächsGVBl. 2000 S. 364); Artikel 3 gestrichen, bisheriger Artikel 4 wird neu Artikel 3 durch [Abkommen vom 15. Dezember 2011](https://www.revosax.sachsen.de/Text.link?stid=15347) (SächsGVBl. 2012 S. 246), geändert durch Abkommen vom 12. Mai 2025 (SächsGVBl. S. 363)
   - **5** Artikel 4 neu gefasst durch Abkommen vom 12. Mai 2025 (SächsGVBl. S. 363)
-  - **6** in Kraft: 1. Mai 1996 <br/> ([Bek. vom 1. März 2000](https://www.revosax.sachsen.de/Text.link?stid=15344) \[SächsGVBl. S. 132\]) <br/> 1. Änderungsabkommen in Kraft: 1. April 2001 <br/> ([Bek. vom 9. April 2001](https://www.revosax.sachsen.de/Text.link?stid=15345) \[SächsGVBl. S. 182\]) <br/> 2. Änderungsabkommen in Kraft: 1. November 2005 <br/> ([Bek. vom 18. November 2005](https://www.revosax.sachsen.de/Text.link?stid=5699) \[SächsGVBl. S. 317\]) <br/> 3. Änderungsabkommen in Kraft: 1. Januar 2013 <br/> ([Bek. vom 8. Mai 2013](https://www.revosax.sachsen.de/Text.link?stid=15961) \[SächsGVBl. S. 329\]) <br/> 4. Änderungsabkommen in Kraft: 1. Januar 2013 <br/> ([Bek. vom 12. Juli 2016](https://www.revosax.sachsen.de/vorschrift/16854) \[SächsGVBl. S. 289\])
+  - **6** in Kraft: 1. Mai 1996 <br/> ([Bek. vom 1. März 2000](https://www.revosax.sachsen.de/Text.link?stid=15344) \[SächsGVBl. S. 132\]) <br/> 1. Änderungsabkommen in Kraft: 1. April 2001 <br/> ([Bek. vom 9. April 2001](https://www.revosax.sachsen.de/Text.link?stid=15345) \[SächsGVBl. S. 182\]) <br/> 2. Änderungsabkommen in Kraft: 1. November 2005 <br/> ([Bek. vom 18. November 2005](https://www.revosax.sachsen.de/Text.link?stid=5699) \[SächsGVBl. S. 317\]) <br/> 3. Änderungsabkommen in Kraft: 1. Januar 2013 <br/> ([Bek. vom 8. Mai 2013](https://www.revosax.sachsen.de/Text.link?stid=15961) \[SächsGVBl. S. 329\]) <br/> 4. Änderungsabkommen in Kraft: 1. Januar 2013 <br/> ([Bek. vom 12. Juli 2016](./sn-16854-aend-abkommen-zls.md) \[SächsGVBl. S. 289\])
   - **7** Artikel 11 geändert durch [Abkommen vom 13. März 2003](https://www.revosax.sachsen.de/Text.link?stid=6005) (SächsGVBl. S. 264), durch [Abkommen vom 3. Dezember 1998](https://www.revosax.sachsen.de/Text.link?stid=5888) (SächsGVBl. 2000 S. 364); bisheriger Artikel 11 wird neu Artikel 6 und geändert durch [Abkommen vom 15. Dezember 2011](https://www.revosax.sachsen.de/Text.link?stid=15347) (SächsGVBl. 2012 S. 246), durch Abkommen vom 3. November 2015 (SächsGVBl. S. 83) und durch Abkommen vom 12. Mai 2025 (SächsGVBl. S. 363)
   - **8** Anlage zu Artikel 10 – neu Artikel 5 – geändert durch [Abkommen vom 13. März 2003](https://www.revosax.sachsen.de/Text.link?stid=6005) (SächsGVBl. S. 264)

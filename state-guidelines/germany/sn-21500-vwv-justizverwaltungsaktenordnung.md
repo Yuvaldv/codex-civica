@@ -606,7 +606,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **372** Verfahren vor den Zivilgerichten
 
-- **373** Besondere Arten des Verfahrens nach der [Zivilprozessordnung](https://www.revosax.sachsen.de/federal_laws/492/redirect)
+- **373** Besondere Arten des Verfahrens nach der [Zivilprozessordnung](../../laws/germany/zpo.md)
 
 - **374** Zwangsvollstreckung
 
@@ -660,7 +660,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **405** Straftaten gegen das Vermögen
 
-- **406** Straftaten nach dem [Tierschutzgesetz](https://www.revosax.sachsen.de/federal_laws/389/redirect) und nach Drogengesetzen
+- **406** Straftaten nach dem [Tierschutzgesetz](../../laws/germany/tierschg.md) und nach Drogengesetzen
 
 - **407** Weitere strafrechtliche Nebengesetze
 
@@ -874,11 +874,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **560** Gerichts- und Gerichtsvollzieherkosten, Vergütungen und Entschädigungen im Allgemeinen
 
-- **561** Gerichtskosten nach dem [Gerichtskostengesetz](https://www.revosax.sachsen.de/federal_laws/209/redirect)
+- **561** Gerichtskosten nach dem [Gerichtskostengesetz](../../laws/germany/gkg_2004.md)
 
-- **562** Gerichtskosten nach dem [Gesetz über Gerichtskosten in Familiensachen](https://www.revosax.sachsen.de/federal_laws/841/redirect)
+- **562** Gerichtskosten nach dem [Gesetz über Gerichtskosten in Familiensachen](../../laws/germany/famgkg.md)
 
-- **563** Gerichtskosten nach dem [Gerichts- und Notarkostengesetz](https://www.revosax.sachsen.de/federal_laws/505/redirect)
+- **563** Gerichtskosten nach dem [Gerichts- und Notarkostengesetz](../../laws/germany/gnotkg.md)
 
 - **564** Gerichtsvollzieherkosten, -vergütung und -entschädigung
 
@@ -890,7 +890,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **568** Vergütung, Aufwendungsersatz und Aufwandspauschale der Betreuerinnen und Betreuer, Vormünder, Pflegerinnen und Pfleger, Verfahrensbeistände und Verfahrenspflegerinnen und -pfleger
 
-- **569** Vergütung und Entschädigung nach dem [Justizvergütungs- und -entschädigungsgesetz](https://www.revosax.sachsen.de/federal_laws/257/redirect)
+- **569** Vergütung und Entschädigung nach dem [Justizvergütungs- und -entschädigungsgesetz](../../laws/germany/jveg.md)
 
 - **57** Steuerungsinstrumente
 
@@ -964,7 +964,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **635**
 
-- **636** Bürgergeld, Grundsicherung für Arbeitsuchende ([SGB II](https://www.revosax.sachsen.de/federal_laws/348/redirect)), Arbeitsförderung ([SGB III](https://www.revosax.sachsen.de/federal_laws/349/redirect))
+- **636** Bürgergeld, Grundsicherung für Arbeitsuchende ([SGB II](../../laws/germany/sgb_2.md)), Arbeitsförderung ([SGB III](../../laws/germany/sgb_3.md))
 
 - **637** Zusätzliche Alters- und Hinterbliebenenversorgung
 
@@ -2348,9 +2348,9 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **3011** Entlastung der Gerichte im Allgemeinen
 
-- **3012** Übertragung von Geschäften der Richterinnen und Richter sowie Staatsanwältinnen und Staatsanwälte auf die Rechtspflegerinnen und Rechtspfleger auf Grundlage des [Rechtspflegergesetzes](https://www.revosax.sachsen.de/federal_laws/1014/redirect)
+- **3012** Übertragung von Geschäften der Richterinnen und Richter sowie Staatsanwältinnen und Staatsanwälte auf die Rechtspflegerinnen und Rechtspfleger auf Grundlage des [Rechtspflegergesetzes](../../laws/germany/rpflg_1969.md)
 
-- **3013** Übertragung von Geschäften von Laufbahngruppen auf nachgeordnete Laufbahngruppen außerhalb des [Rechtspflegergesetzes](https://www.revosax.sachsen.de/federal_laws/1014/redirect)
+- **3013** Übertragung von Geschäften von Laufbahngruppen auf nachgeordnete Laufbahngruppen außerhalb des [Rechtspflegergesetzes](../../laws/germany/rpflg_1969.md)
 
 - **3014**
 
@@ -2360,13 +2360,13 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **3100** Gerichtsverfassung im Allgemeinen
 
-- **3101** Ausführung des [Gerichtsverfassungsgesetzes](https://www.revosax.sachsen.de/federal_laws/218/redirect)
+- **3101** Ausführung des [Gerichtsverfassungsgesetzes](../../laws/germany/gvg.md)
 
 - **3102** Spezialkammern für internationale Handels- und Wirtschaftsstreitigkeiten, zum Beispiel Commercial Chambers und Commercial Courts
 
 - **311** Richteramt
 
-- **3110** Richteramt im Allgemeinen, [Deutsches Richtergesetz](https://www.revosax.sachsen.de/federal_laws/130/redirect)
+- **3110** Richteramt im Allgemeinen, [Deutsches Richtergesetz](../../laws/germany/drig.md)
 
 - **3111** Beteiligung von Rechtslehrerinnen und Rechtslehrern an der Rechtspflege
 
@@ -2430,7 +2430,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **317** Rechtsanwaltschaft
 
-- **3170** Rechtsanwaltschaft im Allgemeinen, [Bundesrechtsanwaltsordnung](https://www.revosax.sachsen.de/federal_laws/543/redirect)
+- **3170** Rechtsanwaltschaft im Allgemeinen, [Bundesrechtsanwaltsordnung](../../laws/germany/brao.md)
 
 - **3171** Rechtsanwaltskammern
 
@@ -2452,7 +2452,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **319** Notarinnen, Notare und Notariat
 
-- **3190** Notariat im Allgemeinen, [Bundesnotarordnung](https://www.revosax.sachsen.de/federal_laws/104/redirect)
+- **3190** Notariat im Allgemeinen, [Bundesnotarordnung](../../laws/germany/bnoto.md)
 
 - **3191** Geschäftsführung der Notarinnen und Notare
 
@@ -2634,7 +2634,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **3402** Internationales Privatrecht
 
-- **3403** Ausführung des [Bürgerlichen Gesetzbuchs](https://www.revosax.sachsen.de/federal_laws/94/redirect)
+- **3403** Ausführung des [Bürgerlichen Gesetzbuchs](../../laws/germany/bgb.md)
 
 - **341** Allgemeine Bestimmungen des materiellen bürgerlichen Rechts
 
@@ -2672,7 +2672,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **3433** Schadenersatz bei Unfällen im öffentlichen Dienst
 
-- **3434** Entschädigungsansprüche nach § 198 [GVG](https://www.revosax.sachsen.de/federal_laws/218/redirect) bei überlanger Dauer gerichtlicher Verfahren
+- **3434** Entschädigungsansprüche nach § 198 [GVG](../../laws/germany/gvg.md) bei überlanger Dauer gerichtlicher Verfahren
 
 - **344** Sachenrecht
 
@@ -2762,7 +2762,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **3503** Seehandel
 
-- **3504** Ausführungsbestimmungen zum [Handelsgesetzbuch](https://www.revosax.sachsen.de/federal_laws/1050/redirect)
+- **3504** Ausführungsbestimmungen zum [Handelsgesetzbuch](../../laws/germany/hgb.md)
 
 - **3505** Aktienrecht
 
@@ -2856,13 +2856,13 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **3700** Zivilprozess im Allgemeinen
 
-- **3701** Ausführung der [Zivilprozessordnung](https://www.revosax.sachsen.de/federal_laws/492/redirect)
+- **3701** Ausführung der [Zivilprozessordnung](../../laws/germany/zpo.md)
 
 - **3702**
 
 - **371** Allgemeine Bestimmungen über den Zivilprozess
 
-- **3710** Allgemeine Bestimmungen über den Zivilprozess, Allgemeiner Teil der [ZPO](https://www.revosax.sachsen.de/federal_laws/492/redirect)
+- **3710** Allgemeine Bestimmungen über den Zivilprozess, Allgemeiner Teil der [ZPO](../../laws/germany/zpo.md)
 
 - **3711** Prozessbevollmächtigte und Beistände
 
@@ -2890,7 +2890,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **3727** Wiederaufnahme des Verfahrens im Zivilprozess
 
-- **373** Besondere Arten des Verfahrens nach der [Zivilprozessordnung](https://www.revosax.sachsen.de/federal_laws/492/redirect)
+- **373** Besondere Arten des Verfahrens nach der [Zivilprozessordnung](../../laws/germany/zpo.md)
 
 - **3730** Urkunden- und Wechselprozess
 
@@ -2910,7 +2910,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **3740** Zwangsvollstreckung im Allgemeinen
 
-- **3741** Verwaltungszwangsverfahren, [Justizbeitreibungsgesetz](https://www.revosax.sachsen.de/federal_laws/1016/redirect)
+- **3741** Verwaltungszwangsverfahren, [Justizbeitreibungsgesetz](../../laws/germany/jbeitro.md)
 
 - **3742** Zwangsvollstreckung gegen den Fiskus und Körperschaften des öffentlichen Rechts
 
@@ -2940,11 +2940,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **3760** Insolvenz im Allgemeinen
 
-- **3761** Ausführung der [Insolvenzordnung](https://www.revosax.sachsen.de/federal_laws/245/redirect)
+- **3761** Ausführung der [Insolvenzordnung](../../laws/germany/inso.md)
 
 - **3762**
 
-- **3763** Statistik nach dem [Insolvenzstatistikgesetz](https://www.revosax.sachsen.de/federal_laws/852/redirect)
+- **3763** Statistik nach dem [Insolvenzstatistikgesetz](../../laws/germany/insstatg.md)
 
 - **377** Gerichtliches Verfahren in Binnenschifffahrtssachen
 
@@ -3014,7 +3014,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **3836** Verfahren nach dem Verschollenheitsgesetz
 
-- **3837** Verfahren nach dem [Personenstandsgesetz](https://www.revosax.sachsen.de/federal_laws/306/redirect)
+- **3837** Verfahren nach dem [Personenstandsgesetz](../../laws/germany/pstg.md)
 
 - **3838** Verfahren in Landwirtschaftssachen
 
@@ -3042,9 +3042,9 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **385** Grundbuchangelegenheiten
 
-- **3850** Grundbuchangelegenheiten nach der [Grundbuchordnung](https://www.revosax.sachsen.de/federal_laws/213/redirect) im Allgemeinen
+- **3850** Grundbuchangelegenheiten nach der [Grundbuchordnung](../../laws/germany/gbo.md) im Allgemeinen
 
-- **3851** Ausführung der [Grundbuchordnung](https://www.revosax.sachsen.de/federal_laws/213/redirect)
+- **3851** Ausführung der [Grundbuchordnung](../../laws/germany/gbo.md)
 
 - **3852** Wiederherstellung zerstörter oder abhanden gekommener Grundbücher
 
@@ -3082,15 +3082,15 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **391** Verfahrensrecht der Finanzgerichtsbarkeit
 
-- **3910** [Finanzgerichtsordnung](https://www.revosax.sachsen.de/federal_laws/169/redirect)
+- **3910** [Finanzgerichtsordnung](../../laws/germany/fgo.md)
 
 - **392** Verfahrensrecht der Sozialgerichtsbarkeit
 
-- **3920** [Sozialgerichtsgesetz](https://www.revosax.sachsen.de/federal_laws/359/redirect)
+- **3920** [Sozialgerichtsgesetz](../../laws/germany/sgg.md)
 
 - **393** Verfahrensrecht der Verwaltungsgerichtsbarkeit
 
-- **3930** [Verwaltungsgerichtsordnung](https://www.revosax.sachsen.de/federal_laws/428/redirect)
+- **3930** [Verwaltungsgerichtsordnung](../../laws/germany/vwgo.md)
 
 - **3931** Asylprozessrecht
 
@@ -3102,7 +3102,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **4000** Materielles Strafrecht im Allgemeinen
 
-- **4001** Einführungsgesetz zum [Strafgesetzbuch](https://www.revosax.sachsen.de/federal_laws/372/redirect)
+- **4001** Einführungsgesetz zum [Strafgesetzbuch](../../laws/germany/stgb.md)
 
 - **4002**
 
@@ -3200,9 +3200,9 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **4058**
 
-- **406** Straftaten nach dem [Tierschutzgesetz](https://www.revosax.sachsen.de/federal_laws/389/redirect) und nach Drogengesetzen
+- **406** Straftaten nach dem [Tierschutzgesetz](../../laws/germany/tierschg.md) und nach Drogengesetzen
 
-- **4060** Straftaten nach dem [Tierschutzgesetz](https://www.revosax.sachsen.de/federal_laws/389/redirect)
+- **4060** Straftaten nach dem [Tierschutzgesetz](../../laws/germany/tierschg.md)
 
 - **4061** Straftaten nach Drogengesetzen
 
@@ -3214,7 +3214,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **4070** Strafrechtliche Nebengesetze im Allgemeinen
 
-- **4071** [Geldwäschegesetz](https://www.revosax.sachsen.de/federal_laws/768/redirect)
+- **4071** [Geldwäschegesetz](../../laws/germany/gwg_2017.md)
 
 - **4072**
 
@@ -3354,7 +3354,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **4213** Jugendgerichtshilfe
 
-- **4214** Richtlinien zum [Jugendgerichtsgesetz](https://www.revosax.sachsen.de/federal_laws/255/redirect)
+- **4214** Richtlinien zum [Jugendgerichtsgesetz](../../laws/germany/jgg.md)
 
 - **4215** Häuser des Jugendrechts
 
@@ -3572,9 +3572,9 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **4446** Regelung der Arbeitsverwaltung in den Vollzugsanstalten
 
-- **4447** Geschäftsanweisung für Arbeitsbetriebe bei den Vollzugsanstalten nach § 26 [BHO](https://www.revosax.sachsen.de/federal_laws/474/redirect) und den entsprechenden Bestimmungen der Länder
+- **4447** Geschäftsanweisung für Arbeitsbetriebe bei den Vollzugsanstalten nach § 26 [BHO](../../laws/germany/bho.md) und den entsprechenden Bestimmungen der Länder
 
-- **4448** Wirtschaftspläne für Arbeitsbetriebe nach § 26 [BHO](https://www.revosax.sachsen.de/federal_laws/474/redirect) und den Bestimmungen der Länder
+- **4448** Wirtschaftspläne für Arbeitsbetriebe nach § 26 [BHO](../../laws/germany/bho.md) und den Bestimmungen der Länder
 
 - **445** Soziale Hilfe für Gefangene und Sicherungsverwahrte
 
@@ -3936,7 +3936,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **5102** Abgrenzung der Einnahmen und Ausgaben des Bundes und der Länder
 
-- **5106** Zuwendungen nach § 44 [BHO](https://www.revosax.sachsen.de/federal_laws/474/redirect) und den entsprechenden Bestimmungen der Länder
+- **5106** Zuwendungen nach § 44 [BHO](../../laws/germany/bho.md) und den entsprechenden Bestimmungen der Länder
 
 - **511** Vorschriften der Justizverwaltung für die Bewirtschaftung der Haushaltsmittel
 
@@ -4292,7 +4292,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **5562** Verkehrsgebühren
 
-- **5563** Justizverwaltungskosten nach dem [JVKostG](https://www.revosax.sachsen.de/federal_laws/840/redirect)
+- **5563** Justizverwaltungskosten nach dem [JVKostG](../../laws/germany/jvkostg.md)
 
 - **557** Gemeindeabgaben und Steuern mit örtlich bedingtem Wirkungskreis
 
@@ -4316,7 +4316,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **5605** Auslagen
 
-- **5606** Anforderung, Zahlung und Beitreibung von Ansprüchen nach § 1 des [Justizbeitreibungsgesetzes](https://www.revosax.sachsen.de/federal_laws/1016/redirect)
+- **5606** Anforderung, Zahlung und Beitreibung von Ansprüchen nach § 1 des [Justizbeitreibungsgesetzes](../../laws/germany/jbeitro.md)
 
 - **5607** Kostenverfügung
 
@@ -4324,17 +4324,17 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **5609** Prüfungs-, Beteiligungs- und Beschwerderechte der Staatskasse
 
-- **561** Gerichtskosten nach dem [Gerichtskostengesetz](https://www.revosax.sachsen.de/federal_laws/209/redirect)
+- **561** Gerichtskosten nach dem [Gerichtskostengesetz](../../laws/germany/gkg_2004.md)
 
-- **5610** Gerichtskosten nach dem [Gerichtskostengesetz](https://www.revosax.sachsen.de/federal_laws/209/redirect) im Allgemeinen
+- **5610** Gerichtskosten nach dem [Gerichtskostengesetz](../../laws/germany/gkg_2004.md) im Allgemeinen
 
 - **5611** Gerichtskosten der ordentlichen Gerichte im Erkenntnisverfahren in Zivilsachen
 
 - **5612** Gerichtskosten der ordentlichen Gerichte in Insolvenz- und Zwangsvollstreckungssachen
 
-- **5613** Gerichtskosten in Strafsachen, gerichtlichen Verfahren nach dem [Strafvollzugsgesetz](https://www.revosax.sachsen.de/federal_laws/380/redirect) und Verfahren nach dem [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)
+- **5613** Gerichtskosten in Strafsachen, gerichtlichen Verfahren nach dem [Strafvollzugsgesetz](../../laws/germany/stvollzg.md) und Verfahren nach dem [IRG](../../laws/germany/irg.md)
 
-- **5614** Gerichtskosten in Verfahren nach dem [OWiG](https://www.revosax.sachsen.de/federal_laws/301/redirect)
+- **5614** Gerichtskosten in Verfahren nach dem [OWiG](../../laws/germany/owig_1968.md)
 
 - **5615** Gerichtskosten in Verfahren vor den Gerichten der Arbeitsgerichtsbarkeit
 
@@ -4346,9 +4346,9 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **5619** Gerichtskosten in berufsgerichtlichen Verfahren
 
-- **562** Gerichtskosten nach dem [Gesetz über Gerichtskosten in Familiensachen](https://www.revosax.sachsen.de/federal_laws/841/redirect)
+- **562** Gerichtskosten nach dem [Gesetz über Gerichtskosten in Familiensachen](../../laws/germany/famgkg.md)
 
-- **5620** Gerichtskosten nach dem [Gesetz über Gerichtskosten in Familiensachen](https://www.revosax.sachsen.de/federal_laws/841/redirect) im Allgemeinen
+- **5620** Gerichtskosten nach dem [Gesetz über Gerichtskosten in Familiensachen](../../laws/germany/famgkg.md) im Allgemeinen
 
 - **5621** Gerichtskosten in Ehesachen einschließlich Folgesachen
 
@@ -4358,9 +4358,9 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **5624**
 
-- **563** Gerichtskosten nach dem [Gerichts- und Notarkostengesetz](https://www.revosax.sachsen.de/federal_laws/505/redirect)
+- **563** Gerichtskosten nach dem [Gerichts- und Notarkostengesetz](../../laws/germany/gnotkg.md)
 
-- **5630** Gerichtskosten nach dem [Gerichts- und Notarkostengesetz](https://www.revosax.sachsen.de/federal_laws/505/redirect) im Allgemeinen
+- **5630** Gerichtskosten nach dem [Gerichts- und Notarkostengesetz](../../laws/germany/gnotkg.md) im Allgemeinen
 
 - **5631** Gerichtskosten in Betreuungssachen
 
@@ -4374,7 +4374,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **5640** Gerichtsvollzieherkosten, -vergütung und -entschädigung im Allgemeinen
 
-- **5641** Durchführungsbestimmungen zum [Gerichtsvollzieherkostengesetz](https://www.revosax.sachsen.de/federal_laws/622/redirect)
+- **5641** Durchführungsbestimmungen zum [Gerichtsvollzieherkostengesetz](../../laws/germany/gvkostg.md)
 
 - **5642** Vergütung und Entschädigung der Gerichtsvollzieherinnen und -vollzieher
 
@@ -4416,7 +4416,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **5670** Vergütung der psychosozialen Prozessbegleiterinnen und -begleiter sowie der Insolvenz- und Zwangsverwalterinnen und -verwalter im Allgemeinen
 
-- **5671** [Gesetz über die psychosoziale Prozessbegleitung im Strafverfahren](https://www.revosax.sachsen.de/federal_laws/1004/redirect)
+- **5671** [Gesetz über die psychosoziale Prozessbegleitung im Strafverfahren](../../laws/germany/psychpbg.md)
 
 - **5672** Insolvenzrechtliche Vergütungsverordnung
 
@@ -4426,13 +4426,13 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **5680** Vergütung der Betreuerinnen und Betreuer, Vormünder, Pflegerinnen und Pfleger, Verfahrensbeistände und Verfahrenspflegerinnen und -pfleger im Allgemeinen
 
-- **5681** Eingruppierung, Vergütung und Aufwendungsersatz nach dem [Vormünder- und Betreuervergütungsgesetz](https://www.revosax.sachsen.de/federal_laws/791/redirect)
+- **5681** Eingruppierung, Vergütung und Aufwendungsersatz nach dem [Vormünder- und Betreuervergütungsgesetz](../../laws/germany/vbvg_2023.md)
 
 - **5682** Aufwendungsersatz und Aufwandspauschale der ehrenamtlich Tätigen
 
-- **569** Vergütung und Entschädigung nach dem [Justizvergütungs- und -entschädigungsgesetz](https://www.revosax.sachsen.de/federal_laws/257/redirect)
+- **569** Vergütung und Entschädigung nach dem [Justizvergütungs- und -entschädigungsgesetz](../../laws/germany/jveg.md)
 
-- **5690** Vergütung und Entschädigung nach dem [Justizvergütungs- und -entschädigungsgesetz](https://www.revosax.sachsen.de/federal_laws/257/redirect) im Allgemeinen
+- **5690** Vergütung und Entschädigung nach dem [Justizvergütungs- und -entschädigungsgesetz](../../laws/germany/jveg.md) im Allgemeinen
 
 - **5691** Vergütung der Sachverständige, Dolmetscherinnen und Dolmetscher sowie Übersetzerinnen und Übersetzer
 
@@ -4766,7 +4766,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **6350**
 
-- **636** Bürgergeld, Grundsicherung für Arbeitsuchende ([SGB II](https://www.revosax.sachsen.de/federal_laws/348/redirect)), Arbeitsförderung ([SGB III](https://www.revosax.sachsen.de/federal_laws/349/redirect))
+- **636** Bürgergeld, Grundsicherung für Arbeitsuchende ([SGB II](../../laws/germany/sgb_2.md)), Arbeitsförderung ([SGB III](../../laws/germany/sgb_3.md))
 
 - **6360** Bürgergeld, Grundsicherung für Arbeitsuchende im Allgemeinen
 
@@ -5110,9 +5110,9 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **752** Gewerbebetrieb
 
-- **7520** Gewerbebetrieb im Allgemeinen, [Gewerbeordnung](https://www.revosax.sachsen.de/federal_laws/204/redirect)
+- **7520** Gewerbebetrieb im Allgemeinen, [Gewerbeordnung](../../laws/germany/gewo.md)
 
-- **7521** Gewerberechtliche Stellung der Betriebe, die der [Gewerbeordnung](https://www.revosax.sachsen.de/federal_laws/204/redirect) nicht unterworfen sind
+- **7521** Gewerberechtliche Stellung der Betriebe, die der [Gewerbeordnung](../../laws/germany/gewo.md) nicht unterworfen sind
 
 - **7522** Gewerbliche Anlagen, die einer besonderen Genehmigung bedürfen
 
@@ -5472,7 +5472,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **9011** Besoldungsrecht der Soldatinnen und Soldaten
 
-- **9012** Vermögensrechtliche Ansprüche nach dem [Soldatenversorgungsgesetz](https://www.revosax.sachsen.de/federal_laws/361/redirect)
+- **9012** Vermögensrechtliche Ansprüche nach dem [Soldatenversorgungsgesetz](../../laws/germany/svg_2025.md)
 
 - **9013** Versorgung nach dem Soldatenentschädigungsgesetz
 

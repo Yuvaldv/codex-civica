@@ -127,7 +127,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **a)** Die Gnadenordnung gilt für das Gnadenverfahren bei Rechtsfolgen, die
 
-- **aa)** von einem Strafgericht des Freistaates Sachsen in Ausübung von Gerichtsbarkeit des Landes oder aufgrund einer eigenen Sachentscheidung des Bundesgerichtshofes nach Revision gegen ein Urteil eines Strafgerichts (§ 354 Abs. 1 [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect)) des Freistaates wegen einer rechtswidrigen Tat (§ 11 Abs. 1 Nr. 5  [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect)) verhängt worden sind oder sich kraft eines Strafgesetzes aus der Entscheidung ergeben,
+- **aa)** von einem Strafgericht des Freistaates Sachsen in Ausübung von Gerichtsbarkeit des Landes oder aufgrund einer eigenen Sachentscheidung des Bundesgerichtshofes nach Revision gegen ein Urteil eines Strafgerichts (§ 354 Abs. 1 [StPO](../../laws/germany/stpo.md)) des Freistaates wegen einer rechtswidrigen Tat (§ 11 Abs. 1 Nr. 5  [StGB](../../laws/germany/stgb.md)) verhängt worden sind oder sich kraft eines Strafgesetzes aus der Entscheidung ergeben,
 
 - **bb)** von einem Gericht oder einer anderen Justizbehörde des Freistaates Sachsen wegen einer mit Geldbuße bedrohten Handlung verhängt oder angeordnet worden sind, und bei Ordnungsmitteln (Ordnungsgeld, Ordnungshaft), die durch eine solche Stelle festgesetzt worden sind, oder
 
@@ -215,7 +215,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **a)** Bei Gesamtstrafen richtet sich die örtliche Zuständigkeit der Gnadenbehörde nach der des Gerichts, das die Gesamtstrafe gebildet hat. Dies gilt auch dann, wenn in die Gesamtstrafe Einzelstrafen von Gerichten außerhalb Sachsens einbezogen worden sind.
 
-- **b)** Bei Gesamtstrafen, auf die das nach § 120 [GVG](https://www.revosax.sachsen.de/federal_laws/218/redirect) zuständige Gericht im ersten Rechtszug erkannt hat, oder in die Strafen aus einem solchen Verfahren einbezogen worden sind, ist der Generalstaatsanwalt zuständig.
+- **b)** Bei Gesamtstrafen, auf die das nach § 120 [GVG](../../laws/germany/gvg.md) zuständige Gericht im ersten Rechtszug erkannt hat, oder in die Strafen aus einem solchen Verfahren einbezogen worden sind, ist der Generalstaatsanwalt zuständig.
 
 - **10** Zuständigkeit bei mehreren Strafen
 
@@ -381,11 +381,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **a)** Dem Verurteilten können für die Dauer der Bewährungszeit Auflagen und Weisungen erteilt werden.
 
-- **b)** Der Verurteilte ist anzuweisen, während der Bewährungszeit der Gnadenbehörde und für den Fall der Bestellung eines Bewährungshelfers auch diesem jeden Wechsel seines Wohnorts oder seiner Anschrift mitzuteilen. Weisungen entsprechend § 56 c Abs. 3 [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect), § 10 Abs. 2 [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect) sowie die Weisung, sich der Aufsicht und Leitung eines Bewährungshelfers zu unterstellen, dürfen nur bei der Aussetzung von Freiheitsstrafen, Strafarresten und Jugendstrafen erteilt werden. Die Aussetzung von Geldbußen kann mit Auflagen entsprechend § 56 b Abs. 1 und Abs. 2 Nr. 1 und 3  [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect) verbunden werden.
+- **b)** Der Verurteilte ist anzuweisen, während der Bewährungszeit der Gnadenbehörde und für den Fall der Bestellung eines Bewährungshelfers auch diesem jeden Wechsel seines Wohnorts oder seiner Anschrift mitzuteilen. Weisungen entsprechend § 56 c Abs. 3 [StGB](../../laws/germany/stgb.md), § 10 Abs. 2 [JGG](../../laws/germany/jgg.md) sowie die Weisung, sich der Aufsicht und Leitung eines Bewährungshelfers zu unterstellen, dürfen nur bei der Aussetzung von Freiheitsstrafen, Strafarresten und Jugendstrafen erteilt werden. Die Aussetzung von Geldbußen kann mit Auflagen entsprechend § 56 b Abs. 1 und Abs. 2 Nr. 1 und 3  [StGB](../../laws/germany/stgb.md) verbunden werden.
 
 - **26** Bekanntgabe und Belehrung
 
-- **a)** Die gnadenweise Aussetzung wird dem Verurteilten grundsätzlich mündlich bekannt gegeben. Bei der Bekanntgabe wird der Verurteilte entsprechend § 268 a Abs. 3 [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect) und darüber belehrt, dass die Aussetzung unter den Voraussetzungen der Nummer 28 zurückgenommen und der Nummer 29 widerrufen werden kann. Ist dem Verurteilten eine Geldauflage erteilt worden, ist er darauf hinzuweisen, dass ihm aus der Zahlung des Geldbetrages kein Recht auf einen späteren Straferlass erwächst und dass er im Falle der Rücknahme oder des Widerrufs keinen Anspruch auf Rückzahlung des Geldbetrages hat.
+- **a)** Die gnadenweise Aussetzung wird dem Verurteilten grundsätzlich mündlich bekannt gegeben. Bei der Bekanntgabe wird der Verurteilte entsprechend § 268 a Abs. 3 [StPO](../../laws/germany/stpo.md) und darüber belehrt, dass die Aussetzung unter den Voraussetzungen der Nummer 28 zurückgenommen und der Nummer 29 widerrufen werden kann. Ist dem Verurteilten eine Geldauflage erteilt worden, ist er darauf hinzuweisen, dass ihm aus der Zahlung des Geldbetrages kein Recht auf einen späteren Straferlass erwächst und dass er im Falle der Rücknahme oder des Widerrufs keinen Anspruch auf Rückzahlung des Geldbetrages hat.
 
 - **b)** Die mündliche Bekanntgabe und Belehrung werden in einer von dem Verurteilten zu unterzeichnenden Niederschrift festgehalten. Der Verurteilte erhält hiervon eine Abschrift.
 
@@ -395,7 +395,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **e)** Ist ein Bewährungshelfer bestellt, soll ihm Gelegenheit gegeben werden, bei der Bekanntgabe zugegen zu sein.
 
-- **f)** Werden Entscheidung und Belehrung in begründeten Ausnahmefällen schriftlich bekannt gegeben, sind sie entsprechend den Vorschriften der [Zivilprozessordnung](https://www.revosax.sachsen.de/federal_laws/492/redirect) zuzustellen. Die öffentliche Zustellung ist nicht zugelassen.
+- **f)** Werden Entscheidung und Belehrung in begründeten Ausnahmefällen schriftlich bekannt gegeben, sind sie entsprechend den Vorschriften der [Zivilprozessordnung](../../laws/germany/zpo.md) zuzustellen. Die öffentliche Zustellung ist nicht zugelassen.
 
 - **g)** Die Entscheidung über die gnadenweise Aussetzung wird aufgehoben, wenn sie dem Verurteilten nicht binnen drei Monaten bekannt gegeben werden kann.
 
@@ -407,7 +407,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **28** Rücknahme der Aussetzung
 
-- **a)** Die Aussetzung wird zurückgenommen, wenn Umstände bekannt werden, die vor Bekanntgabe der Entscheidung eingetreten sind und die bei Würdigung des Wesens der Aussetzung zu ihrer Versagung geführt hätten. Bereits erbrachte Leistungen im Sinne des § 56 b Abs. 2 Nr. 2 bis 4 [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect) werden auf die Strafe angerechnet, soweit dies der Billigkeit entspricht.
+- **a)** Die Aussetzung wird zurückgenommen, wenn Umstände bekannt werden, die vor Bekanntgabe der Entscheidung eingetreten sind und die bei Würdigung des Wesens der Aussetzung zu ihrer Versagung geführt hätten. Bereits erbrachte Leistungen im Sinne des § 56 b Abs. 2 Nr. 2 bis 4 [StGB](../../laws/germany/stgb.md) werden auf die Strafe angerechnet, soweit dies der Billigkeit entspricht.
 
 - **b)** Von der Rücknahme kann abgesehen werden, wenn es ausreicht, weitere Auflagen oder Weisungen zu erteilen, den Verurteilten einem Bewährungshelfer zu unterstellen oder die Bewährungs- oder Unterstellungszeit zu verlängern. Die Bewährungszeit kann noch nach ihrem Ablauf verlängert werden. Ihre Gesamtdauer darf das Höchstmaß (Nummer 24 Buchst. c) um nicht mehr als zwei Jahre überschreiten.
 

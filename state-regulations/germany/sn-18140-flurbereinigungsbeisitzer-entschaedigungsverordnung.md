@@ -32,7 +32,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 3 Entschädigung für Zeitversäumnis
 
-- <sup>1</sup>Für die Tätigkeit als Beisitzerin oder Beisitzer nach § 1 besteht Anspruch auf eine Aufwandsentschädigung in Geld. <sup>2</sup>Die Höhe des Entschädigungsanspruches bestimmt sich nach den §§ 16 und 17 Satz 1 des [Justizvergütungs- und -entschädigungsgesetzes](https://www.revosax.sachsen.de/federal_laws/257/redirect) vom 5. Mai 2004 (BGBl. I S. 718, 776), das zuletzt durch Artikel 17 des Gesetzes vom 25. Juni 2021 (BGBl. I S. 2154) geändert worden ist, in der jeweils geltenden Fassung. <sup>3</sup>Dabei zählt jede angefangene Stunde als volle Stunde. <sup>4</sup>Die Entschädigung wird für bis zu zehn Stunden pro Tag gewährt. <sup>5</sup>Zeiten für An- und Abfahrt sind mit zu berücksichtigen.<sup>4</sup>
+- <sup>1</sup>Für die Tätigkeit als Beisitzerin oder Beisitzer nach § 1 besteht Anspruch auf eine Aufwandsentschädigung in Geld. <sup>2</sup>Die Höhe des Entschädigungsanspruches bestimmt sich nach den §§ 16 und 17 Satz 1 des [Justizvergütungs- und -entschädigungsgesetzes](../../laws/germany/jveg.md) vom 5. Mai 2004 (BGBl. I S. 718, 776), das zuletzt durch Artikel 17 des Gesetzes vom 25. Juni 2021 (BGBl. I S. 2154) geändert worden ist, in der jeweils geltenden Fassung. <sup>3</sup>Dabei zählt jede angefangene Stunde als volle Stunde. <sup>4</sup>Die Entschädigung wird für bis zu zehn Stunden pro Tag gewährt. <sup>5</sup>Zeiten für An- und Abfahrt sind mit zu berücksichtigen.<sup>4</sup>
 
 ### § 4 Inkrafttreten, Außerkrafttreten
 
@@ -40,6 +40,6 @@ generated_by: "pipeline/germany/saxony.py"
 - Dresden, den 9. April 2019
 - Der Staatsminister für Umwelt und Landwirtschaft<br/>Thomas Schmidt
   - **1** Überschrift ersetzt durch [Artikel 2 der Verordnung vom 25. November 2026](https://www.revosax.sachsen.de/vorschrift/21769#a2) (SächsGVBl. S. 420)
-  - **2** § 1 neu gefasst durch [Verordnung vom 9. April 2024](https://www.revosax.sachsen.de/vorschrift/20798) (SächsGVBl. S. 445)
-  - **3** § 2 geändert durch [Verordnung vom 9. April 2024](https://www.revosax.sachsen.de/vorschrift/20798) (SächsGVBl. S. 445)
-  - **4** § 3 neu gefasst durch [Verordnung vom 9. April 2024](https://www.revosax.sachsen.de/vorschrift/20798) (SächsGVBl. S. 445)
+  - **2** § 1 neu gefasst durch [Verordnung vom 9. April 2024](./sn-20798-aend-flurbentvo.md) (SächsGVBl. S. 445)
+  - **3** § 2 geändert durch [Verordnung vom 9. April 2024](./sn-20798-aend-flurbentvo.md) (SächsGVBl. S. 445)
+  - **4** § 3 neu gefasst durch [Verordnung vom 9. April 2024](./sn-20798-aend-flurbentvo.md) (SächsGVBl. S. 445)

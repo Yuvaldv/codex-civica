@@ -109,7 +109,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 3 Zulassungsvoraussetzungen
 
 - **(1)** Zum Vorbereitungsdienst kann zugelassen werden, wer
-  - **1.** die persönlichen Voraussetzungen für die Berufung in das Beamtenverhältnis erfüllt nach § 7 Absatz 1 des [Beamtenstatusgesetzes](https://www.revosax.sachsen.de/federal_laws/631/redirect) vom 17. Juni 2008 (BGBl. I S. 1010), das zuletzt durch Artikel 10 des Gesetzes vom 20. November 2019 (BGBl. I S. 1626) geändert worden ist, und nach § 4 des [Sächsischen Beamtengesetzes](https://www.revosax.sachsen.de/vorschrift/13871#p4) vom 18. Dezember 2013 (SächsGVBl. S. 970, 971), das zuletzt durch Artikel 1 des Gesetzes vom 6. Juni 2019 (SächsGVBl. S. 470) geändert worden ist,
+  - **1.** die persönlichen Voraussetzungen für die Berufung in das Beamtenverhältnis erfüllt nach § 7 Absatz 1 des [Beamtenstatusgesetzes](../../laws/germany/beamtstg.md) vom 17. Juni 2008 (BGBl. I S. 1010), das zuletzt durch Artikel 10 des Gesetzes vom 20. November 2019 (BGBl. I S. 1626) geändert worden ist, und nach § 4 des [Sächsischen Beamtengesetzes](https://www.revosax.sachsen.de/vorschrift/13871#p4) vom 18. Dezember 2013 (SächsGVBl. S. 970, 971), das zuletzt durch Artikel 1 des Gesetzes vom 6. Juni 2019 (SächsGVBl. S. 470) geändert worden ist,
   - **2.** einen geeigneten Bildungsabschluss gemäß Absatz 2, 3 oder Absatz 4 nachweist,
   - **3.** mindestens 165 Zentimeter groß ist; die Einstellungsbehörde kann in begründeten Einzelfällen Ausnahmen von der Mindestgröße zulassen,
   - **4.** nach amtsärztlichem Zeugnis über die erforderliche gesundheitliche und körperliche Eignung für den Dienst in der Fachrichtung Feuerwehr verfügt,
@@ -156,8 +156,8 @@ generated_by: "pipeline/germany/saxony.py"
   - **4.** Nachweise über etwaige berufliche Tätigkeiten oder Berufsausbildungen.
 - **(2)** Vor der Einstellung sind zusätzlich vorzulegen:
   - **1.** eine beglaubigte Kopie der Geburtsurkunde,
-  - **2.** ein Staatsangehörigkeitsnachweis als Deutscher im Sinne von Artikel 116 des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) für die Bundesrepublik Deutschland oder als Staatsangehöriger eines anderen Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum vom 2. Mai 1992 (BGBl. 1993 II S. 266, 267) oder eines Drittstaates, dem Deutschland und die Europäische Union vertraglich einen entsprechenden Anspruch auf Anerkennung von Berufsqualifikationen eingeräumt haben,
-  - **3.** ein Führungszeugnis zur Vorlage bei der Einstellungsbehörde, das bei der Entscheidung über die Einstellung nicht älter als drei Monate sein soll und bei der Meldebehörde gemäß § 30 Absatz 5 des [Bundeszentralregistergesetzes](https://www.revosax.sachsen.de/federal_laws/123/redirect) in der Fassung der Bekanntmachung vom 21. September 1984 (BGBl. I S. 1229, 1985 I S. 195), das zuletzt durch Artikel 4 des Gesetzes vom 22. April 2020 (BGBl. I S. 840) geändert worden ist, zu beantragen ist,
+  - **2.** ein Staatsangehörigkeitsnachweis als Deutscher im Sinne von Artikel 116 des [Grundgesetzes](../../laws/germany/gg.md) für die Bundesrepublik Deutschland oder als Staatsangehöriger eines anderen Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum vom 2. Mai 1992 (BGBl. 1993 II S. 266, 267) oder eines Drittstaates, dem Deutschland und die Europäische Union vertraglich einen entsprechenden Anspruch auf Anerkennung von Berufsqualifikationen eingeräumt haben,
+  - **3.** ein Führungszeugnis zur Vorlage bei der Einstellungsbehörde, das bei der Entscheidung über die Einstellung nicht älter als drei Monate sein soll und bei der Meldebehörde gemäß § 30 Absatz 5 des [Bundeszentralregistergesetzes](../../laws/germany/bzrg.md) in der Fassung der Bekanntmachung vom 21. September 1984 (BGBl. I S. 1229, 1985 I S. 195), das zuletzt durch Artikel 4 des Gesetzes vom 22. April 2020 (BGBl. I S. 840) geändert worden ist, zu beantragen ist,
   - **4.** der Nachweis der uneingeschränkten gesundheitlichen und körperlichen Eignung für den Dienst in der Fachrichtung Feuerwehr nach amtsärztlichem Zeugnis, das bei der Entscheidung über die Einstellung nicht älter als sechs Monate sein soll,
   - **5.** die Beglaubigungen der in Absatz 1 Nummer 2 und 3 geforderten Unterlagen,
   - **6.** eine Erklärung des Bewerbers, ob gegen ihn ein gerichtliches Strafverfahren anhängig und ob ihm ein gegen ihn anhängiges Ermittlungsverfahren der Staatsanwaltschaft bekannt ist,
@@ -477,11 +477,11 @@ generated_by: "pipeline/germany/saxony.py"
 - [Anlage 8<br/>Prüfungsfächer für die Laufbahnprüfung in der ersten Einstiegsebene der Laufbahngruppe 2 der Fachrichtung Feuerwehr](https://www.revosax.sachsen.de/attachments/32755)
 
 - [Anlage 9<br/>Berichtsheft über die berufspraktische Ausbildung](https://www.revosax.sachsen.de/attachments/32756)
-  - **1** Inhaltsverzeichnis geändert durch [Verordnung vom 7. März 2022](https://www.revosax.sachsen.de/vorschrift/19573) (SächsGVBl. S. 258)
-  - **2** § 8 geändert durch [Verordnung vom 7. März 2022](https://www.revosax.sachsen.de/vorschrift/19573) (SächsGVBl. S. 258)
-  - **3** § 10 geändert durch [Verordnung vom 7. März 2022](https://www.revosax.sachsen.de/vorschrift/19573) (SächsGVBl. S. 258)
-  - **4** § 14 geändert durch [Verordnung vom 7. März 2022](https://www.revosax.sachsen.de/vorschrift/19573) (SächsGVBl. S. 258)
-  - **5** § 25 geändert durch [Verordnung vom 7. März 2022](https://www.revosax.sachsen.de/vorschrift/19573) (SächsGVBl. S. 258)
-  - **6** § 31 geändert durch [Verordnung vom 7. März 2022](https://www.revosax.sachsen.de/vorschrift/19573) (SächsGVBl. S. 258)
-  - **7** § 42 neu gefasst durch [Verordnung vom 7. März 2022](https://www.revosax.sachsen.de/vorschrift/19573) (SächsGVBl. S. 258)
-  - **8** Anlage 4 aufgehoben durch [Verordnung vom 7. März 2022](https://www.revosax.sachsen.de/vorschrift/19573) (SächsGVBl. S. 258)
+  - **1** Inhaltsverzeichnis geändert durch [Verordnung vom 7. März 2022](./sn-19573-aend-saechsfwapo.md) (SächsGVBl. S. 258)
+  - **2** § 8 geändert durch [Verordnung vom 7. März 2022](./sn-19573-aend-saechsfwapo.md) (SächsGVBl. S. 258)
+  - **3** § 10 geändert durch [Verordnung vom 7. März 2022](./sn-19573-aend-saechsfwapo.md) (SächsGVBl. S. 258)
+  - **4** § 14 geändert durch [Verordnung vom 7. März 2022](./sn-19573-aend-saechsfwapo.md) (SächsGVBl. S. 258)
+  - **5** § 25 geändert durch [Verordnung vom 7. März 2022](./sn-19573-aend-saechsfwapo.md) (SächsGVBl. S. 258)
+  - **6** § 31 geändert durch [Verordnung vom 7. März 2022](./sn-19573-aend-saechsfwapo.md) (SächsGVBl. S. 258)
+  - **7** § 42 neu gefasst durch [Verordnung vom 7. März 2022](./sn-19573-aend-saechsfwapo.md) (SächsGVBl. S. 258)
+  - **8** Anlage 4 aufgehoben durch [Verordnung vom 7. März 2022](./sn-19573-aend-saechsfwapo.md) (SächsGVBl. S. 258)

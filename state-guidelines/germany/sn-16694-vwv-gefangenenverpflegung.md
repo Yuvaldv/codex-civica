@@ -121,7 +121,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **a)** Die Leitung des Küchenbetriebes ist einem Küchenmeister oder Koch zu übertragen (Leiter des Küchenbetriebes).
   - **b)** Der Leiter des Küchenbetriebes ist verantwortlich für die Qualität und Quantität der Speisen und die Einhaltung der jeweils geltenden Hygienevorschriften.
   - **c)** Die Mitarbeiter des Küchenbetriebes sollen über eine einschlägige Berufsausbildung verfügen.
-  - **d)** Mit der Herstellung, Zubereitung und mit der Ausgabe von Speisen und Getränken dürfen nur Personen betraut werden, die gemäß den §§ 42 und 43 des [Infektionsschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/476/redirect) vom 20. Juli 2000 (BGBl. I S. 1045), das zuletzt durch Artikel 70 der Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist, in der jeweils geltenden Fassung, die vorgeschriebenen gesundheitlichen und hygienischen Anforderungen erfüllen.
+  - **d)** Mit der Herstellung, Zubereitung und mit der Ausgabe von Speisen und Getränken dürfen nur Personen betraut werden, die gemäß den §§ 42 und 43 des [Infektionsschutzgesetzes](../../laws/germany/ifsg.md) vom 20. Juli 2000 (BGBl. I S. 1045), das zuletzt durch Artikel 70 der Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist, in der jeweils geltenden Fassung, die vorgeschriebenen gesundheitlichen und hygienischen Anforderungen erfüllen.
 
 - **5.** Verwalter des Lebensmittellagers
   - **a)** Für die Verwaltung der Lebensmittelbestände ist ein zuständiger Bediensteter zu bestimmen (Verwalter des Lebensmittellagers). Dieser Bedienstete darf nicht in der Küche tätig sein (Funktionstrennung).
@@ -146,7 +146,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **1.** Beschaffung von Lebensmitteln
   - **a)** Der Bedarf an Lebensmitteln ist grundsätzlich durch die Arbeitsbetriebe der Anstalten zu decken. Der Wert ist zu erstatten.
   - **b)** Für die Beschaffung der Lebensmittel gelten die Grundsätze sparsamer und wirtschaftlicher Haushaltsführung unter Beachtung der Vergabe- und Vertragsordnung für Leistungen – Teil A vom 20. November 2009 (BAnz. Nr. 196a vom 29. Dezember 2009).
-  - **c)** Bedienstete und deren Angehörige im Sinne von § 11 Absatz 1 Nummer 1 des [Strafgesetzbuches](https://www.revosax.sachsen.de/federal_laws/372/redirect) sind als Lieferanten nicht zugelassen.
+  - **c)** Bedienstete und deren Angehörige im Sinne von § 11 Absatz 1 Nummer 1 des [Strafgesetzbuches](../../laws/germany/stgb.md) sind als Lieferanten nicht zugelassen.
 
 - **2.** Warenannahme
   - **a)** Bei Eingang der Lieferung ist die Übereinstimmung von Menge und Beschaffenheit der gelieferten Ware mit der Bestellung von mindestens zwei Mitarbeitern der Anstalt zu prüfen (Vier-Augen-Prinzip).

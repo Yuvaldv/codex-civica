@@ -18,7 +18,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Vom 5. Juli 2014
 
-- Aufgrund von § 90 Abs. 5 Satz 1, § 113 Abs. 3 Satz 3, § 113 Abs. 4 in Verbindung mit Abs. 3 Satz 3, § 116 Satz 2, § 124b Satz 1 und 2 des Gesetzes zur Ordnung des Handwerks ([Handwerksordnung](https://www.revosax.sachsen.de/federal_laws/224/redirect)) in der Fassung der Bekanntmachung vom 24. September 1998 (BGBl. I S. 3074; 2006 I S. 2095), das zuletzt durch Artikel 19 des Gesetzes vom 25. Juli 2013 (BGBl. I S. 2749, 2758) geändert worden ist, wird verordnet:
+- Aufgrund von § 90 Abs. 5 Satz 1, § 113 Abs. 3 Satz 3, § 113 Abs. 4 in Verbindung mit Abs. 3 Satz 3, § 116 Satz 2, § 124b Satz 1 und 2 des Gesetzes zur Ordnung des Handwerks ([Handwerksordnung](../../laws/germany/hwo.md)) in der Fassung der Bekanntmachung vom 24. September 1998 (BGBl. I S. 3074; 2006 I S. 2095), das zuletzt durch Artikel 19 des Gesetzes vom 25. Juli 2013 (BGBl. I S. 2749, 2758) geändert worden ist, wird verordnet:
 
 ### § 1  Errichtung von Handwerkskammern
 
@@ -31,23 +31,23 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 2  Einziehung und Beitreibung von Beiträgen und Gebühren
 
 - Von den Handwerkskammern Chemnitz, Dresden und Leipzig werden
-  - **1.** die Beiträge der Inhaber von Betrieben eines Handwerks oder handwerksähnlichen Gewerbes oder der Mitglieder der Handwerkskammern nach § 90 Abs. 3 der [Handwerksordnung](https://www.revosax.sachsen.de/federal_laws/224/redirect) und
-  - **2.** die Gebühren gemäß § 113 Abs. 4 Satz 1 der [Handwerksordnung](https://www.revosax.sachsen.de/federal_laws/224/redirect)
+  - **1.** die Beiträge der Inhaber von Betrieben eines Handwerks oder handwerksähnlichen Gewerbes oder der Mitglieder der Handwerkskammern nach § 90 Abs. 3 der [Handwerksordnung](../../laws/germany/hwo.md) und
+  - **2.** die Gebühren gemäß § 113 Abs. 4 Satz 1 der [Handwerksordnung](../../laws/germany/hwo.md)
 - in eigener Zuständigkeit eingezogen und beigetrieben.
 
 ### § 3  Übertragung von Zuständigkeiten
 
 - **(1)** Zuständige Behörden für die
-  - **1.** Erteilung einer Ausübungsberechtigung für ein anderes Gewerbe nach den §§ 7a und 7b der [Handwerksordnung](https://www.revosax.sachsen.de/federal_laws/224/redirect),
-  - **2.** Erteilung einer Ausnahmebewilligung zur Eintragung in die Handwerksrolle nach § 8 der [Handwerksordnung](https://www.revosax.sachsen.de/federal_laws/224/redirect),
-  - **3.** Erteilung einer Ausnahmebewilligung zur Eintragung in die Handwerksrolle nach § 9 Abs. 1 Satz 1 Nr. 1 der [Handwerksordnung](https://www.revosax.sachsen.de/federal_laws/224/redirect)  in Verbindung mit Abschnitt 1 der Verordnung über die für Staatsangehörige eines Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz geltenden Voraussetzungen für die Ausübung eines zulassungspflichtigen Handwerks ([EU/EWR-Handwerk-Verordnung](https://www.revosax.sachsen.de/federal_laws/158/redirect) –  [EU/EWR HwV](https://www.revosax.sachsen.de/federal_laws/158/redirect)) vom 20. Dezember 2007 (BGBl. I S. 3075), in der jeweils geltenden Fassung, und
-  - **4.** Gestattung der grenzüberschreitenden Dienstleistungserbringung nach § 9 Abs. 1 Nr. 2 der [Handwerksordnung](https://www.revosax.sachsen.de/federal_laws/224/redirect)  in Verbindung mit Abschnitt 2 der [EU/EWR-Handwerk-Verordnung](https://www.revosax.sachsen.de/federal_laws/158/redirect)
+  - **1.** Erteilung einer Ausübungsberechtigung für ein anderes Gewerbe nach den §§ 7a und 7b der [Handwerksordnung](../../laws/germany/hwo.md),
+  - **2.** Erteilung einer Ausnahmebewilligung zur Eintragung in die Handwerksrolle nach § 8 der [Handwerksordnung](../../laws/germany/hwo.md),
+  - **3.** Erteilung einer Ausnahmebewilligung zur Eintragung in die Handwerksrolle nach § 9 Abs. 1 Satz 1 Nr. 1 der [Handwerksordnung](../../laws/germany/hwo.md)  in Verbindung mit Abschnitt 1 der Verordnung über die für Staatsangehörige eines Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz geltenden Voraussetzungen für die Ausübung eines zulassungspflichtigen Handwerks ([EU/EWR-Handwerk-Verordnung](../../regulations/germany/eu_ewrhwv_2016.md) –  [EU/EWR HwV](../../regulations/germany/eu_ewrhwv_2016.md)) vom 20. Dezember 2007 (BGBl. I S. 3075), in der jeweils geltenden Fassung, und
+  - **4.** Gestattung der grenzüberschreitenden Dienstleistungserbringung nach § 9 Abs. 1 Nr. 2 der [Handwerksordnung](../../laws/germany/hwo.md)  in Verbindung mit Abschnitt 2 der [EU/EWR-Handwerk-Verordnung](../../regulations/germany/eu_ewrhwv_2016.md)
 - sind die Handwerkskammern.
-- **(2)** Zuständige Behörden für die Untersagung der Fortsetzung des Betriebes eines Handwerks nach § 16 Abs. 3 der [Handwerksordnung](https://www.revosax.sachsen.de/federal_laws/224/redirect) sind die Landkreise und Kreisfreien Städte.
+- **(2)** Zuständige Behörden für die Untersagung der Fortsetzung des Betriebes eines Handwerks nach § 16 Abs. 3 der [Handwerksordnung](../../laws/germany/hwo.md) sind die Landkreise und Kreisfreien Städte.
 
 ### § 4  Übertragung von Ermächtigungen
 
-- Die Ermächtigung zum Erlass von Rechtsverordnungen nach § 116 Satz 1 der [Handwerksordnung](https://www.revosax.sachsen.de/federal_laws/224/redirect) wird auf die zuständige oberste Landesbehörde übertragen.
+- Die Ermächtigung zum Erlass von Rechtsverordnungen nach § 116 Satz 1 der [Handwerksordnung](../../laws/germany/hwo.md) wird auf die zuständige oberste Landesbehörde übertragen.
 
 ### § 5  Inkrafttreten
 

@@ -28,13 +28,13 @@ generated_by: "pipeline/germany/saxony.py"
   - **c)** Mängel der Kennzeichnung und der Gebrauchsinformation und
   - **d)** Arzneimittelfälschungen.
 
-- **3.** Die Erfassung und Bearbeitung von Arzneimittelrisiken erfolgt gemäß der Allgemeinen Verwaltungsvorschrift zur Beobachtung, Sammlung und Auswertung von Arzneimittelrisiken (Stufenplan) nach § 63 des [Arzneimittelgesetzes](https://www.revosax.sachsen.de/federal_laws/63/redirect) ([AMG](https://www.revosax.sachsen.de/federal_laws/63/redirect)) vom 9. Februar 2005 (BAnz. S. 2383) sowie den einschlägigen Verfahrensanweisungen des Qualitätssicherungssystems der Länder für den Bereich der Arzneimittelüberwachung und -untersuchung. Die notwendigen Maßnahmen innerhalb des Freistaates Sachsen sowie gegebenenfalls länderübergreifend müssen koordiniert und erforderlichenfalls unverzüglich eingeleitet werden.
+- **3.** Die Erfassung und Bearbeitung von Arzneimittelrisiken erfolgt gemäß der Allgemeinen Verwaltungsvorschrift zur Beobachtung, Sammlung und Auswertung von Arzneimittelrisiken (Stufenplan) nach § 63 des [Arzneimittelgesetzes](../../laws/germany/amg_1976.md) ([AMG](../../laws/germany/amg_1976.md)) vom 9. Februar 2005 (BAnz. S. 2383) sowie den einschlägigen Verfahrensanweisungen des Qualitätssicherungssystems der Länder für den Bereich der Arzneimittelüberwachung und -untersuchung. Die notwendigen Maßnahmen innerhalb des Freistaates Sachsen sowie gegebenenfalls länderübergreifend müssen koordiniert und erforderlichenfalls unverzüglich eingeleitet werden.
 
 - **4.** Alle in dieser Verwaltungsvorschrift genannten Behörden und Stellen nehmen Meldungen über Arzneimittelrisiken entgegen von anderen Behörden, betroffenen Fachkreisen sowie sonstigen Personen und Institutionen, die mit Arzneimitteln umgehen.
 
 - **5.** Sofern Meldungen über Arzneimittelrisiken bei anderen Behörden und Stellen eingehen oder dort Beobachtungen bekannt werden, die einen solchen Verdacht rechtfertigen, sind diese sofort den Behörden gemäß Ziffer II Nummer 3 mitzuteilen.
 
-- **6.** Gesetzlich oder berufsrechtlich geregelte Informationswege bei Arzneimittelrisiken (zum Beispiel [Apothekenbetriebsordnung](https://www.revosax.sachsen.de/federal_laws/54/redirect), [Arzneimittelgesetz](https://www.revosax.sachsen.de/federal_laws/63/redirect), Berufsordnungen der Sächsischen Landesärztekammer oder der Sächsischen Landesapothekerkammer) bleiben vom Inhalt dieser Verwaltungsvorschrift unberührt.
+- **6.** Gesetzlich oder berufsrechtlich geregelte Informationswege bei Arzneimittelrisiken (zum Beispiel [Apothekenbetriebsordnung](../../regulations/germany/apobetro_1987.md), [Arzneimittelgesetz](../../laws/germany/amg_1976.md), Berufsordnungen der Sächsischen Landesärztekammer oder der Sächsischen Landesapothekerkammer) bleiben vom Inhalt dieser Verwaltungsvorschrift unberührt.
 
 ## II. Zuständigkeiten und Informationswege (Alarmplan), Inhalt von Meldungen
 
@@ -78,7 +78,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **1.** Die Landesdirektion Sachsen kann im Zuge der Gefahrenabwehr insbesondere folgende Maßnahmen ergreifen:
   - **a)** Information ausgewählter Fachkreise (zum Beispiel Ärzte, Apotheker, Krankenhäuser, pharmazeutischer Großhandel), auch unter Nutzung der Informationssysteme der Sächsischen Landesärztekammer, der Sächsischen Landesapothekerkammer sowie der Arzneimittelkommissionen der Deutschen Ärzteschaft beziehungsweise der Deutschen Apotheker und
   - **b)** Warnung der Bevölkerung, sofern Gefahr für deren Gesundheit besteht.
-    - Gegebenenfalls erforderliche Maßnahmen nach § 69 des [Arzneimittelgesetzes](https://www.revosax.sachsen.de/federal_laws/63/redirect) in der Fassung der Bekanntmachung vom 12. Dezember 2005 (BGBl. I S. 3394), der zuletzt durch Artikel 1 des Gesetzes vom 9. August 2019 (BGBl. I S. 1202) geändert worden ist, bleiben hiervon unberührt.
+    - Gegebenenfalls erforderliche Maßnahmen nach § 69 des [Arzneimittelgesetzes](../../laws/germany/amg_1976.md) in der Fassung der Bekanntmachung vom 12. Dezember 2005 (BGBl. I S. 3394), der zuletzt durch Artikel 1 des Gesetzes vom 9. August 2019 (BGBl. I S. 1202) geändert worden ist, bleiben hiervon unberührt.
 
 - **2.** Das Lagezentrum der Staatsregierung beim Staatsministerium des Innern kann zur Gefahrenabwehr außerhalb der Dienstzeit der Landesdirektion Sachsen folgende Maßnahmen ergreifen:
   - **a)** Information der Lagezentren der anderen Bundesländer,

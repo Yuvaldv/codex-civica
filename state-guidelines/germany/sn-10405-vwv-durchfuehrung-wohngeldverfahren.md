@@ -22,7 +22,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## I. Verfahren im Freistaat Sachsen
 
-- Die Zuständigkeit zur Durchführung des Wohngeldverfahrens nach dem [Wohngeldgesetz](https://www.revosax.sachsen.de/federal_laws/440/redirect) ([WoGG](https://www.revosax.sachsen.de/federal_laws/440/redirect)) in der Fassung der Bekanntmachung vom 7. Juli 2005 (BGBl. I S. 2029 (2792), geändert durch Artikel 20 Abs. 7 des Gesetzes vom 13. Dezember 2007 (BGBl. I S. 2904, 2928), richtet sich im Freistaat Sachsen nach dem [Gesetz zur Durchführung des Wohngeldverfahrens (DGWoG)](https://www.revosax.sachsen.de/Text.link?stid=5123) vom 2. Oktober 1996 (SächsGVBl. S. 402), geändert durch Artikel 4 des Gesetzes vom 18. März 1999 (SächsGVBl. S. 86, 115).
+- Die Zuständigkeit zur Durchführung des Wohngeldverfahrens nach dem [Wohngeldgesetz](../../laws/germany/wogg.md) ([WoGG](../../laws/germany/wogg.md)) in der Fassung der Bekanntmachung vom 7. Juli 2005 (BGBl. I S. 2029 (2792), geändert durch Artikel 20 Abs. 7 des Gesetzes vom 13. Dezember 2007 (BGBl. I S. 2904, 2928), richtet sich im Freistaat Sachsen nach dem [Gesetz zur Durchführung des Wohngeldverfahrens (DGWoG)](https://www.revosax.sachsen.de/Text.link?stid=5123) vom 2. Oktober 1996 (SächsGVBl. S. 402), geändert durch Artikel 4 des Gesetzes vom 18. März 1999 (SächsGVBl. S. 86, 115).
 
 ## II. Fachaufsicht/Widerspruchsbehörde
 
@@ -34,17 +34,17 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## III. Zusammenarbeit der Wohngeldstellen mit den Stellen für Transferleistungen/Datenabgleich
 
-- **1.** Zur Vermeidung des Mehrfachbezugs von Sozialleistungen in Form von Wohngeld oder Transferleistung haben die jeweiligen Leistungsträger nach Maßgabe des § 69 Abs. 1 Nr. 1 und 2 des [Zehnten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/356/redirect) – Sozialverwaltungsverfahren und Sozialdatenschutz – ([SGB X](https://www.revosax.sachsen.de/federal_laws/356/redirect)) in der Fassung der Bekanntmachung vom 18. Januar 2001 (BGBl. I S. 130), das zuletzt durch Artikel 26 des Gesetzes vom 20. Dezember 2007 (BGBl. I S. 3150, 3187) geändert worden ist, auf Anfrage im Einzelfall Auskunft über Zeitpunkt der Antragstellung, Art und Höhe der Leistung und gegebenenfalls über einen eingelegten Widerspruch dem jeweils anderen Leistungsträger zu geben.
+- **1.** Zur Vermeidung des Mehrfachbezugs von Sozialleistungen in Form von Wohngeld oder Transferleistung haben die jeweiligen Leistungsträger nach Maßgabe des § 69 Abs. 1 Nr. 1 und 2 des [Zehnten Buches Sozialgesetzbuch](../../laws/germany/sgb_10.md) – Sozialverwaltungsverfahren und Sozialdatenschutz – ([SGB X](../../laws/germany/sgb_10.md)) in der Fassung der Bekanntmachung vom 18. Januar 2001 (BGBl. I S. 130), das zuletzt durch Artikel 26 des Gesetzes vom 20. Dezember 2007 (BGBl. I S. 3150, 3187) geändert worden ist, auf Anfrage im Einzelfall Auskunft über Zeitpunkt der Antragstellung, Art und Höhe der Leistung und gegebenenfalls über einen eingelegten Widerspruch dem jeweils anderen Leistungsträger zu geben.
 
-- **2.** Zur Vermeidung rechtswidriger Inanspruchnahme von Wohngeld darf die Wohngeldstelle gemäß [WoGG](https://www.revosax.sachsen.de/federal_laws/440/redirect) die Haushaltsmitglieder regelmäßig im Wege eines Datenabgleichs daraufhin überprüfen, ob und für welche Zeiträume Transferleistungen oder andere wohngeldrechtlich zu berücksichtigende Leistungen beantragt oder empfangen werden oder wurden. Dieser Datenabgleich kann in automatisierter Form durchgeführt werden.
+- **2.** Zur Vermeidung rechtswidriger Inanspruchnahme von Wohngeld darf die Wohngeldstelle gemäß [WoGG](../../laws/germany/wogg.md) die Haushaltsmitglieder regelmäßig im Wege eines Datenabgleichs daraufhin überprüfen, ob und für welche Zeiträume Transferleistungen oder andere wohngeldrechtlich zu berücksichtigende Leistungen beantragt oder empfangen werden oder wurden. Dieser Datenabgleich kann in automatisierter Form durchgeführt werden.
 
 ## IV. Landeseinheitliches Verfahren zur Berechnung des Wohngeldes
 
 - **1.** Zur einheitlichen Berechnung der Wohngeldhöhe, der kassentechnischen Abwicklung der Zahlbarmachung an die Wohngeldempfänger sowie zur Bedienung der Bundes- und Landesstatistik über den Verwaltungsvollzug stellt das Staatsministerium des Innern den Wohngeldstellen ein landeseinheitliches Wohngeldberechnungsverfahren (DiWo-Wohngeldverfahren) zur Verfügung.
 
-- **2.** Die Betreuung des Wohngeldverfahrens erfolgt auf vertraglicher Grundlage und unter Beachtung der Voraussetzungen und Anforderungen des § 80 [SGB X](https://www.revosax.sachsen.de/federal_laws/356/redirect) durch einen vom Staatsministerium des Innern benannten Projektbetreuer. Anträge zu Änderungen des Wohngeldverfahrens sind in einer Projektberatergruppe, die aus Mitgliedern aus den Wohngeldstellen, der Landesdirektion Sachsen, dem Projektbetreuer und dem Staatsministerium des Innern besteht, zu erörtern. Die Mitglieder werden vom Staatsministerium des Innern berufen.
+- **2.** Die Betreuung des Wohngeldverfahrens erfolgt auf vertraglicher Grundlage und unter Beachtung der Voraussetzungen und Anforderungen des § 80 [SGB X](../../laws/germany/sgb_10.md) durch einen vom Staatsministerium des Innern benannten Projektbetreuer. Anträge zu Änderungen des Wohngeldverfahrens sind in einer Projektberatergruppe, die aus Mitgliedern aus den Wohngeldstellen, der Landesdirektion Sachsen, dem Projektbetreuer und dem Staatsministerium des Innern besteht, zu erörtern. Die Mitglieder werden vom Staatsministerium des Innern berufen.
 
-- **3.** Betreiber des Wohngeldverfahrens ist ein durch das Staatsministerium des Innern bestätigtes öffentlich-rechtliches Rechenzentrum. Es hat über die technischen Voraussetzungen zur Durchführung des Wohngeldverfahrens zu verfügen und die nach § 78a [SGB X](https://www.revosax.sachsen.de/federal_laws/356/redirect) zur Gewährleistung der Datensicherheit gestellten Anforderungen zu erfüllen.
+- **3.** Betreiber des Wohngeldverfahrens ist ein durch das Staatsministerium des Innern bestätigtes öffentlich-rechtliches Rechenzentrum. Es hat über die technischen Voraussetzungen zur Durchführung des Wohngeldverfahrens zu verfügen und die nach § 78a [SGB X](../../laws/germany/sgb_10.md) zur Gewährleistung der Datensicherheit gestellten Anforderungen zu erfüllen.
 
 ## V. Berechnung des Wohngeldes und Bescheiderteilung
 
@@ -66,7 +66,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **5.** Wohngeld wird nur unbar ausgezahlt. Verfügt ein Empfänger von Wohngeld über kein eigenes Konto oder keine andere Möglichkeit zur Überweisung seines Wohngeldbetrages, ist der monatliche Wohngeldbetrag an die Haushaltsstelle der zuständigen Wohngeldstelle zu überweisen und von dort dem Wohngeldempfänger zugängig zu machen.
 
-- **6.** Vorschüsse nach § 42 des [Ersten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/346/redirect) ([SGB I](https://www.revosax.sachsen.de/federal_laws/346/redirect)) – Allgemeiner Teil – (Artikel 1 des Gesetzes vom 11. Dezember 1975, BGBl. I S. 3015), das zuletzt durch Artikel 2 des Gesetzes vom 19. Dezember 2007 (BGBl. I S. 3024, 3029) geändert worden ist, sind an Wohngeldempfänger in Form von monatlichen Leistungen ausschließlich über das Wohngeldverfahren zu zahlen.
+- **6.** Vorschüsse nach § 42 des [Ersten Buches Sozialgesetzbuch](../../laws/germany/sgb_1.md) ([SGB I](../../laws/germany/sgb_1.md)) – Allgemeiner Teil – (Artikel 1 des Gesetzes vom 11. Dezember 1975, BGBl. I S. 3015), das zuletzt durch Artikel 2 des Gesetzes vom 19. Dezember 2007 (BGBl. I S. 3024, 3029) geändert worden ist, sind an Wohngeldempfänger in Form von monatlichen Leistungen ausschließlich über das Wohngeldverfahren zu zahlen.
 
 ## VII. Finanzielle Aufwendungen des Staatsministeriums des Innern für das Wohngeldverfahren
 
@@ -92,11 +92,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## IX. Vergleiche im Rahmen von Verbraucherinsolvenzen
 
-- **1.** Wohngeld wird je zur Hälfte vom Bund und dem Freistaat Sachsen finanziert, jedoch vom Freistaat Sachsen vorab ausgezahlt und diesem zur Hälfte nach § 32 [WoGG](https://www.revosax.sachsen.de/federal_laws/440/redirect) erstattet. Somit ist das Wohngeld unter haushaltsrechtlichen Gesichtspunkten als Landesmittel einzustufen mit der Folge, dass eine Pflicht, den Bund im Rahmen von außergerichtlichen Einigungen in Verbraucherinsolvenzverfahren zu beteiligen, nicht besteht.
+- **1.** Wohngeld wird je zur Hälfte vom Bund und dem Freistaat Sachsen finanziert, jedoch vom Freistaat Sachsen vorab ausgezahlt und diesem zur Hälfte nach § 32 [WoGG](../../laws/germany/wogg.md) erstattet. Somit ist das Wohngeld unter haushaltsrechtlichen Gesichtspunkten als Landesmittel einzustufen mit der Folge, dass eine Pflicht, den Bund im Rahmen von außergerichtlichen Einigungen in Verbraucherinsolvenzverfahren zu beteiligen, nicht besteht.
 
-- **2.** Die Leiter der Wohngeldstellen sind befugt, Vergleiche gemäß § 58 Abs. 1 Nr. 2 [SäHO](../../state-regulations/germany/sn-4434-saechsische-sparkassenverordnung.md)  abzuschließen oder die Zustimmung zu gerichtlichen oder außergerichtlichen Schuldenbereinigungen nach dem Achten und Neunten Teil der [Insolvenzordnung](https://www.revosax.sachsen.de/federal_laws/245/redirect) zu erteilen, soweit der Abschluss des Vergleichs wirtschaftlich und zweckmäßig ist und die erforderlichen Haushaltsmittel zur Verfügung stehen sowie der Gesamtbetrag von 5 000 EUR nicht überschritten wird.
+- **2.** Die Leiter der Wohngeldstellen sind befugt, Vergleiche gemäß § 58 Abs. 1 Nr. 2 [SäHO](../../state-regulations/germany/sn-4434-saechsische-sparkassenverordnung.md)  abzuschließen oder die Zustimmung zu gerichtlichen oder außergerichtlichen Schuldenbereinigungen nach dem Achten und Neunten Teil der [Insolvenzordnung](../../laws/germany/inso.md) zu erteilen, soweit der Abschluss des Vergleichs wirtschaftlich und zweckmäßig ist und die erforderlichen Haushaltsmittel zur Verfügung stehen sowie der Gesamtbetrag von 5 000 EUR nicht überschritten wird.
 
-- **3.** Rechtsfolge einer Zustimmung zu einer Restschuldbefreiung in einem Insolvenzverfahren ist unter anderem, dass am Ende einer so genannten sechsjährigen Wohlverhaltensphase, in der Zahlungen des Schuldners auf die Forderung beim Einkommen oberhalb der Pfändungsfreigrenze (§ 850c [ZPO](https://www.revosax.sachsen.de/federal_laws/492/redirect)) zu leisten sind, die verbleibende Schuld (Restschuld) niederzuschlagen ist. Nummer 2  [VwV zu § 59 SäHO](https://www.revosax.sachsen.de/Text.link?stid=782&jabs=p59) ist anzuwenden.
+- **3.** Rechtsfolge einer Zustimmung zu einer Restschuldbefreiung in einem Insolvenzverfahren ist unter anderem, dass am Ende einer so genannten sechsjährigen Wohlverhaltensphase, in der Zahlungen des Schuldners auf die Forderung beim Einkommen oberhalb der Pfändungsfreigrenze (§ 850c [ZPO](../../laws/germany/zpo.md)) zu leisten sind, die verbleibende Schuld (Restschuld) niederzuschlagen ist. Nummer 2  [VwV zu § 59 SäHO](https://www.revosax.sachsen.de/Text.link?stid=782&jabs=p59) ist anzuwenden.
 
 ## X. Prüffähigkeit der Wohngeldunterlagen
 
@@ -114,11 +114,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **4.** Die Aufbewahrungsfrist der Wohngeldakten und -daten beginnt am 1. Januar des auf das Ende des Bewilligungszeitraumes folgenden Kalenderjahres. Ist kein Bewilligungszeitraum vorhanden (zum Beispiel Ablehnung, Versagung), beginnt die Aufbewahrungsfrist am 1. Januar des auf die Bescheiderteilung folgenden Kalenderjahres.
 
-- **5.** Wird die Aufgabe zur Übertragung der Akten auf einen Bildträger oder auf andere dauerhafte Datenträger von einem Dritten übernommen, sind die Voraussetzungen und Anforderungen des § 80 Abs. 5 [SGB X](https://www.revosax.sachsen.de/federal_laws/356/redirect) zu beachten.
+- **5.** Wird die Aufgabe zur Übertragung der Akten auf einen Bildträger oder auf andere dauerhafte Datenträger von einem Dritten übernommen, sind die Voraussetzungen und Anforderungen des § 80 Abs. 5 [SGB X](../../laws/germany/sgb_10.md) zu beachten.
 
 ## XII. Wohngeldstatistik
 
-- **1.** Zur Erstellung der Bundesstatistik über Wohngeld sind durch das Statistische Landesamt Sachsen die gemäß [WoGG](https://www.revosax.sachsen.de/federal_laws/440/redirect) erforderlichen Erhebungsmerkmale zum Wohngeld aus den vom Rechenzentrum mittels Dateien bereitgestellten anonymen Daten zu entnehmen und aufzubereiten.
+- **1.** Zur Erstellung der Bundesstatistik über Wohngeld sind durch das Statistische Landesamt Sachsen die gemäß [WoGG](../../laws/germany/wogg.md) erforderlichen Erhebungsmerkmale zum Wohngeld aus den vom Rechenzentrum mittels Dateien bereitgestellten anonymen Daten zu entnehmen und aufzubereiten.
 
 - **2.** Das Statistische Landesamt Sachsen ist unter Beachtung des Datenschutzes berechtigt, bei unplausiblen Datensätzen zum Wohngeld Rücksprachen zur Aufklärung mit den betreffenden Wohngeldstellen zu führen.
 
@@ -128,7 +128,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **1.** Datenschutzrechtlich sind die Wohngeldstellen hinsichtlich der Verarbeitung von personenbezogenen Daten zur Berechnung, Zahlbarmachung, Auszahlung und Abrechnung von Wohngeld gegenüber den Antragstellern und sonstigen Betroffenen verantwortlich.
 
-- **2.** Entsprechend § 78a [SGB X](https://www.revosax.sachsen.de/federal_laws/356/redirect) hat der Betreiber des Wohngeldverfahrens solche technischen und organisatorischen Maßnahmen zu treffen, dass die datenschutzrechtlichen Bestimmungen beim Umgang mit Sozialdaten erfüllt sind.
+- **2.** Entsprechend § 78a [SGB X](../../laws/germany/sgb_10.md) hat der Betreiber des Wohngeldverfahrens solche technischen und organisatorischen Maßnahmen zu treffen, dass die datenschutzrechtlichen Bestimmungen beim Umgang mit Sozialdaten erfüllt sind.
 
 - **3.** Gemäß § 10 des [Gesetzes zum Schutz der informationellen Selbstbestimmung im Freistaat Sachsen (Sächsisches Datenschutzgesetz – SächsDSG)](https://www.revosax.sachsen.de/Text.link?stid=969&jabs=p10) vom 25. August 2003 (SächsGVBl. S. 330), das durch Gesetz vom 14. Dezember 2006 (SächsGVBl. S. 530) geändert worden ist, haben die Daten verarbeitenden Stellen ein Verzeichnis über die bei ihnen eingesetzten Verarbeitungsverfahren zu führen. Die Wohngeldstellen wie der Betreiber des Wohngeldverfahrens führen das eingesetzte Verfahren in ihrem Verfahrensverzeichnis. Der Betreiber des Wohngeldverfahrens sichert die ständige Aktualität und übergibt bei Änderungen unaufgefordert den Wohngeldstellen ein aktuelles Verzeichnis.
 

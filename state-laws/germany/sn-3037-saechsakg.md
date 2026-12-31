@@ -96,4 +96,4 @@ generated_by: "pipeline/germany/saxony.py"
 - Der Landtagspräsident <br/> Erich Iltgen
 - Der Ministerpräsident <br/> Prof. Dr. Kurt Biedenkopf
 - Der Staatsminister <br/> für Wissenschaft und Kunst <br/> Prof. Dr. Hans Joachim Meyer
-  - **1** § 9 geändert durch [Artikel 26 des Gesetzes vom 15. Dezember 2010](https://www.revosax.sachsen.de/Text.link?stid=14125&jabs=a26) (SächsGVBl. S. 387,401)
+  - **1** § 9 geändert durch [Artikel 26 des Gesetzes vom 15. Dezember 2010](../../state-regulations/germany/sn-14125-vo-aend-lsg-partheaue-machern.md) (SächsGVBl. S. 387,401)

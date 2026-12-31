@@ -22,7 +22,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 1 Zustimmung zum Vertrag zur Änderung des Vertrages des Freistaat Sachsen mit dem Landesverband der Jüdischen Gemeinden
 
-- Dem am 9. Februar 2024 unterzeichneten [Vertrag zur Änderung des Vertrages des Freistaates Sachsen mit dem Landesverband der Jüdischen Gemeinden](https://www.revosax.sachsen.de/vorschrift/20784) wird zugestimmt. Der Vertrag wird nachstehend veröffentlicht.
+- Dem am 9. Februar 2024 unterzeichneten [Vertrag zur Änderung des Vertrages des Freistaates Sachsen mit dem Landesverband der Jüdischen Gemeinden](./sn-20784-aend-vertrag-sachsen-lv-der-juedische-gemeinden.md) wird zugestimmt. Der Vertrag wird nachstehend veröffentlicht.
 
 ### Artikel 2 Inkrafttreten
 

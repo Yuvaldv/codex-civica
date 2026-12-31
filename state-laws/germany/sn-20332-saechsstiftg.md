@@ -30,7 +30,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Stiftungen des öffentlichen Rechts sind Stiftungen, die ausschließlich öffentliche Zwecke verfolgen und mit einer Körperschaft oder Anstalt des öffentlichen Rechts in einem organisatorischen Zusammenhang stehen.
 - **(2)** Eine Stiftung des öffentlichen Rechts entsteht durch Gesetz, soweit in § 3 Absatz 2 nichts Abweichendes bestimmt ist.
-- **(3)** Die §§ 80 bis 82a, 83 bis 84c, 85, 85a, 86 bis 86h sowie 87 bis 87c des [Bürgerlichen Gesetzbuches](https://www.revosax.sachsen.de/federal_laws/94/redirect) gelten entsprechend.<sup>1</sup>
+- **(3)** Die §§ 80 bis 82a, 83 bis 84c, 85, 85a, 86 bis 86h sowie 87 bis 87c des [Bürgerlichen Gesetzbuches](../../laws/germany/bgb.md) gelten entsprechend.<sup>1</sup>
 
 ### § 3 Kommunale Stiftungen
 
@@ -53,7 +53,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 5 Steuerbegünstigte Stiftungen
 
-- Steuerbegünstigte Stiftungen im Sinne dieses Gesetzes sind Stiftungen, die nach den Vorschriften des Dritten Abschnitts des zweiten Teils der [Abgabenordnung](https://www.revosax.sachsen.de/federal_laws/53/redirect) in der Fassung der Bekanntmachung vom 1. Oktober 2002 (BGBl. I S. 3866; 2003 I S. 61), die zuletzt durch Artikel 4 des Gesetzes vom 20. Dezember 2022 (BGBl. I S. 2730) geändert worden ist, über steuerbegünstigte Zwecke ausschließlich und unmittelbar gemeinnützige, mildtätige oder kirchliche Zwecke verfolgen.
+- Steuerbegünstigte Stiftungen im Sinne dieses Gesetzes sind Stiftungen, die nach den Vorschriften des Dritten Abschnitts des zweiten Teils der [Abgabenordnung](../../laws/germany/ao_1977.md) in der Fassung der Bekanntmachung vom 1. Oktober 2002 (BGBl. I S. 3866; 2003 I S. 61), die zuletzt durch Artikel 4 des Gesetzes vom 20. Dezember 2022 (BGBl. I S. 2730) geändert worden ist, über steuerbegünstigte Zwecke ausschließlich und unmittelbar gemeinnützige, mildtätige oder kirchliche Zwecke verfolgen.
 
 ### § 6 Anerkennung
 
@@ -84,7 +84,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** <sup>1</sup>Stiftungsbehörde ist die Landesdirektion Sachsen. <sup>2</sup>Oberste Stiftungsbehörde ist das Staatsministerium des Innern.
 - **(2)** Ist der Freistaat Sachsen Stifter oder Mitstifter einer Stiftung des bürgerlichen Rechts, kann durch Rechtsverordnung der Staatsregierung im Einzelfall das Staatsministerium, in dessen Geschäftsbereich der Zweck der Stiftung überwiegend fällt, abweichend von Absatz 1 zur alleinigen Stiftungsbehörde bestimmt werden.
-- **(3)** <sup>1</sup>Die Stiftungsbehörde nimmt die Stiftungsaufsicht wahr. <sup>2</sup>Sie ist zuständige Behörde im Sinne der §§ 80 bis 88 des [Bürgerlichen Gesetzbuches](https://www.revosax.sachsen.de/federal_laws/94/redirect), auch in Verbindung mit § 2 Absatz 3.
+- **(3)** <sup>1</sup>Die Stiftungsbehörde nimmt die Stiftungsaufsicht wahr. <sup>2</sup>Sie ist zuständige Behörde im Sinne der §§ 80 bis 88 des [Bürgerlichen Gesetzbuches](../../laws/germany/bgb.md), auch in Verbindung mit § 2 Absatz 3.
 
 ### § 11 Stiftungsaufsicht
 
@@ -130,12 +130,12 @@ generated_by: "pipeline/germany/saxony.py"
   - **5.** gegen eine vollziehbare Untersagung der Geschäftstätigkeit nach § 11 Absatz 5 Satz 2 verstößt.
 - **(2)** Absatz 1 findet auf kirchliche Stiftungen und auf Stiftungen des öffentlichen Rechts keine Anwendung.
 - **(3)** Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu zweitausendfünfhundert Euro geahndet werden.
-- **(4)** Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des [Gesetzes über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect) ist die Stiftungsbehörde.
+- **(4)** Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des [Gesetzes über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md) ist die Stiftungsbehörde.
 
 ### § 17 Übergangsbestimmungen
 
-- **(1)** <sup>1</sup>Bestehende Stiftungen, die eine den zwingenden Vorschriften der §§ 80 bis 88 des [Bürgerlichen Gesetzbuches](https://www.revosax.sachsen.de/federal_laws/94/redirect), auch in Verbindung mit § 2 Absatz 3, oder dieses Gesetzes nicht entsprechende Satzung haben, sind verpflichtet, innerhalb eines Jahres nach Inkrafttreten dieses Gesetzes der zuständigen Stiftungsbehörde eine Satzung vorzulegen, die mit den zwingenden Vorschriften übereinstimmt. <sup>2</sup>Die Satzung bedarf der Genehmigung der Stiftungsbehörde.
-- **(2)** Stiftungsrechtliche Aufgaben nach den §§ 80 bis 88 des [Bürgerlichen Gesetzbuches](https://www.revosax.sachsen.de/federal_laws/94/redirect) in Verbindung mit dem Gesetz über die Bildung und Tätigkeit von Stiftungen (Stiftungsgesetz) vom 13. September 1990 (GBl. DDR I Nr. 61 S. 1483) in der am 1. Mai 1998 geltenden Fassung, die eine Behörde vor dem 1. September 2007 wahrgenommen hat, ohne dafür sachlich zuständig zu sein, gelten als von der zuständigen Behörde wahrgenommen.
+- **(1)** <sup>1</sup>Bestehende Stiftungen, die eine den zwingenden Vorschriften der §§ 80 bis 88 des [Bürgerlichen Gesetzbuches](../../laws/germany/bgb.md), auch in Verbindung mit § 2 Absatz 3, oder dieses Gesetzes nicht entsprechende Satzung haben, sind verpflichtet, innerhalb eines Jahres nach Inkrafttreten dieses Gesetzes der zuständigen Stiftungsbehörde eine Satzung vorzulegen, die mit den zwingenden Vorschriften übereinstimmt. <sup>2</sup>Die Satzung bedarf der Genehmigung der Stiftungsbehörde.
+- **(2)** Stiftungsrechtliche Aufgaben nach den §§ 80 bis 88 des [Bürgerlichen Gesetzbuches](../../laws/germany/bgb.md) in Verbindung mit dem Gesetz über die Bildung und Tätigkeit von Stiftungen (Stiftungsgesetz) vom 13. September 1990 (GBl. DDR I Nr. 61 S. 1483) in der am 1. Mai 1998 geltenden Fassung, die eine Behörde vor dem 1. September 2007 wahrgenommen hat, ohne dafür sachlich zuständig zu sein, gelten als von der zuständigen Behörde wahrgenommen.
 - **(3)** <sup>1</sup>Bestehen Zweifel über die Rechtsform einer Stiftung, die für sie geltende Satzung oder die Stiftungsverwaltung, entscheidet darüber die Stiftungsbehörde. <sup>2</sup>Sie kann der Stiftung eine andere Zweckbestimmung geben oder die Stiftung aufheben.
   - **1** § 2 geändert durch [Artikel 3 des Gesetzes vom 28. November 2023](https://www.revosax.sachsen.de/vorschrift/20331#a3) (SächsGVBl. S. 870)
   - **2** § 6 neu gefasst durch [Artikel 3 des Gesetzes vom 28. November 2023](https://www.revosax.sachsen.de/vorschrift/20331#a3) (SächsGVBl. S. 870)

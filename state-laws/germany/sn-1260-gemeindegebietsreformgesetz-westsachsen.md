@@ -335,13 +335,13 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 43  Rechtsstellung der Bediensteten
 
-- **(1)** Für die Übernahme der Beamten und Versorgungsempfänger gelten die §§ 128 bis 132 des Rahmengesetzes zur Vereinheitlichung des Beamtenrechts ( [Beamtenrechtsrahmengesetz](https://www.revosax.sachsen.de/federal_laws/630/redirect) – [BRRG](https://www.revosax.sachsen.de/federal_laws/630/redirect)) in der Fassung der Bekanntmachung vom 27. Februar 1985 (BGBl. I S. 462), zuletzt geändert durch Artikel 5 des Gesetzes vom 6. August 1998 (BGBl. I S. 2026, 2027).
-- **(2)** <sup>1</sup>Die Angestellten, Arbeiter sowie die in einem Ausbildungsverhältnis stehenden Personen werden in entsprechender Anwendung von § 128 und § 129 Abs. 2 bis 4 [BRRG](https://www.revosax.sachsen.de/federal_laws/630/redirect) übernommen. <sup>2</sup>Dabei tritt anstelle der in § 128 Abs. 2 Satz 2 [BRRG](https://www.revosax.sachsen.de/federal_laws/630/redirect) vorgesehenen Frist von sechs Monaten eine Frist von vier Monaten. <sup>3</sup>Treten die in Satz 1 genannten Personen in den Dienst der aufnehmenden Körperschaft über, wird das Arbeitsverhältnis oder das Ausbildungsverhältnis mit der aufnehmenden Körperschaft fortgesetzt.
+- **(1)** Für die Übernahme der Beamten und Versorgungsempfänger gelten die §§ 128 bis 132 des Rahmengesetzes zur Vereinheitlichung des Beamtenrechts ( [Beamtenrechtsrahmengesetz](../../laws/germany/brrg.md) – [BRRG](../../laws/germany/brrg.md)) in der Fassung der Bekanntmachung vom 27. Februar 1985 (BGBl. I S. 462), zuletzt geändert durch Artikel 5 des Gesetzes vom 6. August 1998 (BGBl. I S. 2026, 2027).
+- **(2)** <sup>1</sup>Die Angestellten, Arbeiter sowie die in einem Ausbildungsverhältnis stehenden Personen werden in entsprechender Anwendung von § 128 und § 129 Abs. 2 bis 4 [BRRG](../../laws/germany/brrg.md) übernommen. <sup>2</sup>Dabei tritt anstelle der in § 128 Abs. 2 Satz 2 [BRRG](../../laws/germany/brrg.md) vorgesehenen Frist von sechs Monaten eine Frist von vier Monaten. <sup>3</sup>Treten die in Satz 1 genannten Personen in den Dienst der aufnehmenden Körperschaft über, wird das Arbeitsverhältnis oder das Ausbildungsverhältnis mit der aufnehmenden Körperschaft fortgesetzt.
 - **(3)** Soweit Bedienstete nach den Absätzen 1 und 2 übernommen werden, sind deren zurückgelegte Dienst- und Beschäftigungszeiten so zu behandeln, als ob sie bei der aufnehmenden Körperschaft verbracht worden wären.
 
 ### § 44  Wahrnehmung der Aufgaben des Dienstherrn
 
-- **(1)** Die Aufgaben des Dienstherrn werden für diejenigen Beamten und Versorgungsempfänger, die nach den §§ 128 und 132 [BRRG](https://www.revosax.sachsen.de/federal_laws/630/redirect) von einer anderen Körperschaft zu übernehmen sind, bis zur Übernahme durch den bisherigen Dienstherrn oder dessen Gesamtrechtsnachfolger wahrgenommen.
+- **(1)** Die Aufgaben des Dienstherrn werden für diejenigen Beamten und Versorgungsempfänger, die nach den §§ 128 und 132 [BRRG](../../laws/germany/brrg.md) von einer anderen Körperschaft zu übernehmen sind, bis zur Übernahme durch den bisherigen Dienstherrn oder dessen Gesamtrechtsnachfolger wahrgenommen.
 - **(2)** Absatz 1 gilt für Angestellte, Arbeiter sowie die in einem Ausbildungsverhältnis stehenden Personen entsprechend.
 
 ### § 45  (aufgehoben) <sup>2</sup>

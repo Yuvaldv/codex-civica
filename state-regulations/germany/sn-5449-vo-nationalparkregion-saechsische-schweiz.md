@@ -85,7 +85,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 3  Schutzzweck
 
-- **(1)** <sup>1</sup>Der Nationalpark nimmt als Gebiet von gemeinschaftlicher Bedeutung im Sinne von § 10 Abs. 1 Nr. 5 des Gesetzes über Naturschutz und Landschaftspflege ([Bundesnaturschutzgesetz](https://www.revosax.sachsen.de/federal_laws/860/redirect) – BNatSchG) vom 25. März 2002 (BGBl. I S. 1193), in der jeweils geltenden Fassung, und als Europäisches Vogelschutzgebiet im Sinne von § 10 Abs. 1 Nr. 6 BNatSchG wichtige Funktionen im Europäischen ökologischen Netz „Natura 2000“ gemäß § 10 Abs. 1 Nr. 8 [BNatSchG](https://www.revosax.sachsen.de/federal_laws/860/redirect) wahr. <sup>2</sup>Die Regelungen dieser Verordnung dienen auch der Umsetzung der Erhaltungsziele im Sinne von § 10 Abs. 1 Nr. 9 [BNatSchG](https://www.revosax.sachsen.de/federal_laws/860/redirect), insbesondere für die in An- lage 4 aufgeführten Lebensräume und Arten.
+- **(1)** <sup>1</sup>Der Nationalpark nimmt als Gebiet von gemeinschaftlicher Bedeutung im Sinne von § 10 Abs. 1 Nr. 5 des Gesetzes über Naturschutz und Landschaftspflege ([Bundesnaturschutzgesetz](../../laws/germany/bnatschg_2009.md) – BNatSchG) vom 25. März 2002 (BGBl. I S. 1193), in der jeweils geltenden Fassung, und als Europäisches Vogelschutzgebiet im Sinne von § 10 Abs. 1 Nr. 6 BNatSchG wichtige Funktionen im Europäischen ökologischen Netz „Natura 2000“ gemäß § 10 Abs. 1 Nr. 8 [BNatSchG](../../laws/germany/bnatschg_2009.md) wahr. <sup>2</sup>Die Regelungen dieser Verordnung dienen auch der Umsetzung der Erhaltungsziele im Sinne von § 10 Abs. 1 Nr. 9 [BNatSchG](../../laws/germany/bnatschg_2009.md), insbesondere für die in An- lage 4 aufgeführten Lebensräume und Arten.
 - **(2)** Der Nationalpark bezweckt vornehmlich,
   - **1.** Eigenart, Schönheit und naturräumliche Vielfalt von Ausschnitten des Elbsandsteingebirges einschließlich Übergangslagen mit entsprechendem Standorts- und Vegetationsmosaik in naturnahem Zustand zu erhalten oder wie- derherzustellen (Landschaftsschutz),
   - **2.** ein von menschlichen Eingriffen weitgehend ungestörtes Wirken der Naturprozesse wie Verwitterung, Bodenentwicklung, Wasserhaushalt oder Fließgewässerentwicklung und Dynamik der Lebensgemeinschaften, insbesondere Waldentwicklung in Richtung vollständiger Mosaike der Entwicklungsstadien standortheimischer naturnaher Wälder, auf möglichst großer Fläche nachhaltig zu sichern (Prozessschutz),
@@ -214,8 +214,8 @@ generated_by: "pipeline/germany/saxony.py"
   - **2.** Wald umzuwandeln,
   - **3.** Dauergrünland in Acker umzuwandeln,
   - **4.** Gebäude im Außenbereich zu errichten oder zu erweitern, ausgenommen
-    - **a)** nach § 35 Abs. 1 des [Baugesetzbuches](https://www.revosax.sachsen.de/federal_laws/77/redirect) ([BauGB](https://www.revosax.sachsen.de/federal_laws/77/redirect)) in der Fassung der Bekanntmachung vom 27. August 1997 (BGBl. I S. 2141, 1998 I S. 137), das zuletzt durch Artikel 12 des Gesetzes vom 23. Juli 2002 (BGBl. I S. 2850, 2852) geändert worden ist, privilegierte Vorhaben,
-    - **b)** nach § 35 Abs. 4 [BauGB](https://www.revosax.sachsen.de/federal_laws/77/redirect) begünstigte Vorhaben,
+    - **a)** nach § 35 Abs. 1 des [Baugesetzbuches](../../laws/germany/bbaug.md) ([BauGB](../../laws/germany/bbaug.md)) in der Fassung der Bekanntmachung vom 27. August 1997 (BGBl. I S. 2141, 1998 I S. 137), das zuletzt durch Artikel 12 des Gesetzes vom 23. Juli 2002 (BGBl. I S. 2850, 2852) geändert worden ist, privilegierte Vorhaben,
+    - **b)** nach § 35 Abs. 4 [BauGB](../../laws/germany/bbaug.md) begünstigte Vorhaben,
     - **c)** Gebäude, die einer bestehenden Wohn- oder Gewerbenutzung dienen, einen räumlichen Zusammenhang mit dieser aufweisen und in einem angemessenen Verhältnis zu dem baulichen Altbestand stehen,
     - **d)** der Kleingartennutzung dienende Gebäude in Kleingartenanlagen sowie
     - **e)** Fahrgastunterstände,
@@ -373,8 +373,8 @@ generated_by: "pipeline/germany/saxony.py"
   - **2.** § 10 Abs. 2 Nr. 2 Wald umwandelt,
   - **3.** § 10 Abs. 2 Nr. 3 Dauergrünland in Acker umwandelt,
   - **4.** § 10 Abs. 2 Nr. 4 andere Gebäude als
-    - **a)** nach § 35 Abs. 1 [BauGB](https://www.revosax.sachsen.de/federal_laws/77/redirect) privilegierte Vorhaben,
-    - **b)** nach § 35 Abs. 4 [BauGB](https://www.revosax.sachsen.de/federal_laws/77/redirect) begünstigte Vorhaben,
+    - **a)** nach § 35 Abs. 1 [BauGB](../../laws/germany/bbaug.md) privilegierte Vorhaben,
+    - **b)** nach § 35 Abs. 4 [BauGB](../../laws/germany/bbaug.md) begünstigte Vorhaben,
     - **c)** solche, die einer bestehenden Wohn- oder Gewerbenutzung dienen, einen räumlichen Zusammenhang mit dieser aufweisen und in einem angemessenen Verhältnis zu dem baulichen Altbestand stehen,
     - **d)** in Kleingartenanlagen der Kleingartennutzung dienende sowie
     - **e)** Fahrgastunterstände,

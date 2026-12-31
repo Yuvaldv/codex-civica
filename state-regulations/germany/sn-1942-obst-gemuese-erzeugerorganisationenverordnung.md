@@ -24,7 +24,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1 Mindestanzahl der Erzeuger
 
-- Abweichend von § 3 Absatz 1 Nummer 1 der [Obst-Gemüse-Erzeugerorganisationendurchführungsverordnung](https://www.revosax.sachsen.de/federal_laws/746/redirect) wird die Mindestanzahl der Erzeuger auf zehn festgesetzt.<sup>2</sup>
+- Abweichend von § 3 Absatz 1 Nummer 1 der [Obst-Gemüse-Erzeugerorganisationendurchführungsverordnung](../../regulations/germany/ogerzeugerorgdv_2022.md) wird die Mindestanzahl der Erzeuger auf zehn festgesetzt.<sup>2</sup>
 
 ### § 2
 
@@ -32,5 +32,5 @@ generated_by: "pipeline/germany/saxony.py"
 - Dresden, den 2. September 2005
 - Der Ministerpräsident <br/> Prof. Dr. Georg Milbradt
 - Der Staatsminister <br/> für Umwelt und Landwirtschaft <br/> Stanislaw Tillich
-  - **1** Überschrift neu gefasst durch [Verordnung vom 25. Oktober 2023](https://www.revosax.sachsen.de/vorschrift/20290) (SächsGVBl. S. 863)
-  - **2** § 1 neu gefasst durch [Verordnung vom 25. Oktober 2023](https://www.revosax.sachsen.de/vorschrift/20290) (SächsGVBl. S. 863)
+  - **1** Überschrift neu gefasst durch [Verordnung vom 25. Oktober 2023](./sn-20290-aend-vo-anerkennung-von-obst-erzeugerorganisationen.md) (SächsGVBl. S. 863)
+  - **2** § 1 neu gefasst durch [Verordnung vom 25. Oktober 2023](./sn-20290-aend-vo-anerkennung-von-obst-erzeugerorganisationen.md) (SächsGVBl. S. 863)

@@ -32,7 +32,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### III. Allgemeine Zuwendungsvoraussetzungen
 
-- Die Studierenden müssen über einen gültigen Aufenthaltstitel gemäß § 4 Absatz 1 des [Aufenthaltsgesetzes](https://www.revosax.sachsen.de/federal_laws/453/redirect) in der Fassung der Bekanntmachung vom 25. Februar 2008 (BGBl. I S. 162), das zuletzt durch Artikel 2 des Gesetzes vom 20. Dezember 2023 (BGBl. 2023 I Nr. 390) geändert worden ist, in der jeweils geltenden Fassung, verfügen, gemäß § 18 des [Sächsischen Hochschulgesetzes](https://www.revosax.sachsen.de/vorschrift/19986#p18) zum Studium an einer sächsischen Hochschule nach § 1 Absatz 1 Satz 1 des [Sächsischen Hochschulgesetzes](https://www.revosax.sachsen.de/vorschrift/19986#p1) berechtigt sein und die erforderlichen Deutschkenntnisse nachweisen können.
+- Die Studierenden müssen über einen gültigen Aufenthaltstitel gemäß § 4 Absatz 1 des [Aufenthaltsgesetzes](../../laws/germany/aufenthg_2004.md) in der Fassung der Bekanntmachung vom 25. Februar 2008 (BGBl. I S. 162), das zuletzt durch Artikel 2 des Gesetzes vom 20. Dezember 2023 (BGBl. 2023 I Nr. 390) geändert worden ist, in der jeweils geltenden Fassung, verfügen, gemäß § 18 des [Sächsischen Hochschulgesetzes](https://www.revosax.sachsen.de/vorschrift/19986#p18) zum Studium an einer sächsischen Hochschule nach § 1 Absatz 1 Satz 1 des [Sächsischen Hochschulgesetzes](https://www.revosax.sachsen.de/vorschrift/19986#p1) berechtigt sein und die erforderlichen Deutschkenntnisse nachweisen können.
 
 ### IV. Allgemeines Verfahren
 
@@ -61,7 +61,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### I. Georgius-Agricola-Grundstipendien
 
 - **1.** Zuwendungszweck
-  - Das Grundstipendium dient der Sicherung des Lebensunterhalts der Zuwendungsempfängerin oder des Zuwendungsempfängers, um dieser oder diesem den Aufenthalt gemäß § 16b und § 5 Absatz 1 Nummer 1 des [Aufenthaltsgesetzes](https://www.revosax.sachsen.de/federal_laws/453/redirect) zum Studium im Freistaat Sachsen zu ermöglichen. Der Studienaufenthalt dient dabei dem Erwerb eines berufsqualifizierenden Abschlusses an einer Hochschule des Freistaates Sachsen nach § 1 Absatz 1 Satz 1 des [Sächsischen Hochschulgesetzes](https://www.revosax.sachsen.de/vorschrift/19986#p1), insbesondere in den Fächergruppen Mathematik, Ingenieurwissenschaften, Naturwissenschaften und Technik.
+  - Das Grundstipendium dient der Sicherung des Lebensunterhalts der Zuwendungsempfängerin oder des Zuwendungsempfängers, um dieser oder diesem den Aufenthalt gemäß § 16b und § 5 Absatz 1 Nummer 1 des [Aufenthaltsgesetzes](../../laws/germany/aufenthg_2004.md) zum Studium im Freistaat Sachsen zu ermöglichen. Der Studienaufenthalt dient dabei dem Erwerb eines berufsqualifizierenden Abschlusses an einer Hochschule des Freistaates Sachsen nach § 1 Absatz 1 Satz 1 des [Sächsischen Hochschulgesetzes](https://www.revosax.sachsen.de/vorschrift/19986#p1), insbesondere in den Fächergruppen Mathematik, Ingenieurwissenschaften, Naturwissenschaften und Technik.
 
 - **2.** Gegenstand der Förderung
   - Gefördert werden Ausgaben zur Deckung des Lebensunterhaltes besonders qualifizierter ausländischer Studierender.
@@ -71,7 +71,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **4.** Zuwendungsvoraussetzungen
   - **a)** Die Förderung kann unter folgenden Voraussetzungen gewährt werden:
-    - **aa)** Die Studierenden müssen eine Begabung aufweisen, die hervorragende Leistungen in Studium oder Beruf erwarten lässt. Für die Beurteilung dieser besonderen Qualifikation soll sich an den Kriterien des § 2 Absatz 1 Nummer 1 und Absatz 2 der [Stipendienprogramm-Verordnung](https://www.revosax.sachsen.de/federal_laws/1178/redirect) vom 20. Dezember 2010 (BGBl. I S. 2197), die durch Artikel 2 der Verordnung vom 29. November 2011 (BGBl. I S. 2450) geändert worden ist, in der jeweils geltenden Fassung, orientiert werden.
+    - **aa)** Die Studierenden müssen eine Begabung aufweisen, die hervorragende Leistungen in Studium oder Beruf erwarten lässt. Für die Beurteilung dieser besonderen Qualifikation soll sich an den Kriterien des § 2 Absatz 1 Nummer 1 und Absatz 2 der [Stipendienprogramm-Verordnung](../../regulations/germany/stipgdv.md) vom 20. Dezember 2010 (BGBl. I S. 2197), die durch Artikel 2 der Verordnung vom 29. November 2011 (BGBl. I S. 2450) geändert worden ist, in der jeweils geltenden Fassung, orientiert werden.
     - **bb)** Es dürfen keine Anhaltspunkte dafür vorliegen, die einen strategischen Wissensabfluss befürchten lassen.
     - **cc)** Es soll hinreichend Potenzial bestehen, dass die oder der Studierende nach Abschluss der Ausbildung dem sächsischen Arbeitsmarkt zur Verfügung steht.
     - **dd)** Die Studierenden müssen über die erforderlichen Deutschkenntnisse verfügen.
@@ -84,20 +84,20 @@ generated_by: "pipeline/germany/saxony.py"
     - **aa)** Identitätsnachweis,
     - **bb)** Nachweis der bestehenden Stipendienzusage,
     - **cc)** Nachweis der bestehenden Immatrikulation,
-    - **dd)** Nachweis des Aufenthaltstitels gemäß § 4 des [Aufenthaltsgesetzes](https://www.revosax.sachsen.de/federal_laws/453/redirect).
+    - **dd)** Nachweis des Aufenthaltstitels gemäß § 4 des [Aufenthaltsgesetzes](../../laws/germany/aufenthg_2004.md).
 
 - **5.** Art und Umfang, Höhe der Zuwendung
-  - Die Zuwendung wird als Projektförderung im Wege der Festbetragsfinanzierung als Zuschuss gewährt. Die Höhe des Grundstipendiums orientiert sich am Bedarf gemäß der §§ 11, 13, 13a und 21 des [Bundesausbildungsförderungsgesetzes](https://www.revosax.sachsen.de/federal_laws/75/redirect) in der Fassung der Bekanntmachung vom 7. Dezember 2010 (BGBl. I S. 1952; 2012 I S. 197), das zuletzt durch Artikel 3 des Gesetzes vom 21. Dezember 2022 (BGBl. I S. 2847) geändert worden ist, in der jeweils geltenden Fassung. Die Zuwendung wird für die Dauer des Studiums, höchstens jedoch für die Dauer der Regelstudienzeit, gezahlt.
+  - Die Zuwendung wird als Projektförderung im Wege der Festbetragsfinanzierung als Zuschuss gewährt. Die Höhe des Grundstipendiums orientiert sich am Bedarf gemäß der §§ 11, 13, 13a und 21 des [Bundesausbildungsförderungsgesetzes](../../laws/germany/baf_g.md) in der Fassung der Bekanntmachung vom 7. Dezember 2010 (BGBl. I S. 1952; 2012 I S. 197), das zuletzt durch Artikel 3 des Gesetzes vom 21. Dezember 2022 (BGBl. I S. 2847) geändert worden ist, in der jeweils geltenden Fassung. Die Zuwendung wird für die Dauer des Studiums, höchstens jedoch für die Dauer der Regelstudienzeit, gezahlt.
 
 - **6.** Sonstige Zuwendungsbestimmungen
-  - Soweit die Antragstellerin oder der Antragssteller zum Zeitpunkt der Antragstellung noch keinen Aufenthaltstitel gemäß § 4 Absatz 1 des [Aufenthaltsgesetzes](https://www.revosax.sachsen.de/federal_laws/453/redirect) vorweisen kann, trifft die Hochschule ihre Förderempfehlung davon unabhängig. Die Bewilligungsstelle hat in diesem Fall eine Zuwendungsentscheidung an nachfolgend im Zuwendungsbescheid bestimmte Voraussetzungen zu knüpfen. Im Zuwendungsbescheid ist zu bestimmen, dass die Zuwendungsempfängerin oder der Zuwendungsempfänger spätestens:
+  - Soweit die Antragstellerin oder der Antragssteller zum Zeitpunkt der Antragstellung noch keinen Aufenthaltstitel gemäß § 4 Absatz 1 des [Aufenthaltsgesetzes](../../laws/germany/aufenthg_2004.md) vorweisen kann, trifft die Hochschule ihre Förderempfehlung davon unabhängig. Die Bewilligungsstelle hat in diesem Fall eine Zuwendungsentscheidung an nachfolgend im Zuwendungsbescheid bestimmte Voraussetzungen zu knüpfen. Im Zuwendungsbescheid ist zu bestimmen, dass die Zuwendungsempfängerin oder der Zuwendungsempfänger spätestens:
   - **a)** bis zu Beginn der Förderung die bestehende Immatrikulation gemäß § 19 Absatz 1 des [Sächsischen Hochschulgesetzes](https://www.revosax.sachsen.de/vorschrift/19986#p19) nachweist und
-  - **b)** bis 90 Tage nach Beginn der Förderung einen für den Förderzeitraum gültigen Aufenthaltstitel gemäß § 16b des [Aufenthaltsgesetzes](https://www.revosax.sachsen.de/federal_laws/453/redirect) nachweist.
+  - **b)** bis 90 Tage nach Beginn der Förderung einen für den Förderzeitraum gültigen Aufenthaltstitel gemäß § 16b des [Aufenthaltsgesetzes](../../laws/germany/aufenthg_2004.md) nachweist.
     - Die Zuwendungsempfängerin oder der Zuwendungsempfänger ist im Bescheid darauf hinzuweisen, dass in dem Fall, dass die Nachweise nicht fristgemäß beigebracht werden können, die bereits ausgezahlte Förderung zurückzuzahlen ist.
 
 - **7.** Verfahren
   - **a)** Die Auszahlung beginnt frühestens mit Vorliegen der unter Nummer 6 Satz 3 Buchstabe a genannten Voraussetzung.
-  - **b)** Die Zuwendungsempfängerin oder der Zuwendungsempfänger hat der Bewilligungsstelle nach Ablauf der Frist gemäß Nummer 6 Satz 3 Buchstabe b und im weiteren Studienverlauf jährlich das Vorliegen einer aktuellen Aufenthaltserlaubnis nach § 16b des [Aufenthaltsgesetzes](https://www.revosax.sachsen.de/federal_laws/453/redirect) nachzuweisen.
+  - **b)** Die Zuwendungsempfängerin oder der Zuwendungsempfänger hat der Bewilligungsstelle nach Ablauf der Frist gemäß Nummer 6 Satz 3 Buchstabe b und im weiteren Studienverlauf jährlich das Vorliegen einer aktuellen Aufenthaltserlaubnis nach § 16b des [Aufenthaltsgesetzes](../../laws/germany/aufenthg_2004.md) nachzuweisen.
   - **c)** Die Hochschulen überprüfen jährlich den Studienfortschritt der Zuwendungsempfängerin oder des Zuwendungsempfängers nach Maßgabe der Studien- und Prüfungsordnung und informieren die Bewilligungsstelle über das Prüfergebnis.
   - **d)** Liegen die Voraussetzungen nach den Buchstaben b und c nicht vor, entscheidet die Bewilligungsstelle nach pflichtgemäßem Ermessen, ob die Förderung zu beenden ist. Die Zuwendungsempfängerin oder der Zuwendungsempfänger ist mit Bewilligung der Zuwendung in Textform auf die Prüfverfahren sowie ihre möglichen Auswirkungen hinzuweisen.
 
@@ -115,7 +115,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **4.** Zuwendungsvoraussetzungen
   - **a)** Die Förderung kann unter folgenden Voraussetzungen gewährt werden:
     - **aa)** Die Studierenden müssen über die fachlichen, sprachlichen und persönlichen Voraussetzungen für einen entsprechenden Studienaufenthalt verfügen und die bisher erbrachten Studienleistungen müssen für das Studium anerkennungsfähig sein.
-    - **bb)** Die Studierenden müssen bereits überdurchschnittliche Leistungen im Studium erbracht haben und weiterhin erwarten lassen. Für die Beurteilung dieser besonderen Qualifikation soll sich an den Kriterien des § 2 Absatz 1 Nummer 2 und Absatz 2 der [Stipendienprogramm-Verordnung](https://www.revosax.sachsen.de/federal_laws/1178/redirect) orientiert werden.
+    - **bb)** Die Studierenden müssen bereits überdurchschnittliche Leistungen im Studium erbracht haben und weiterhin erwarten lassen. Für die Beurteilung dieser besonderen Qualifikation soll sich an den Kriterien des § 2 Absatz 1 Nummer 2 und Absatz 2 der [Stipendienprogramm-Verordnung](../../regulations/germany/stipgdv.md) orientiert werden.
     - **cc)** Die Studierenden dürfen nicht bereits eine andere begabungs- und leistungsabhängige materielle Förderung aus öffentlichen Mitteln erhalten. Dies gilt nicht, wenn die Summe dieser Förderung je Semester, für das die Förderung bewilligt wurde, einen Monatsdurchschnitt von 30 Euro unterschreitet. Die Zuwendungsempfängerin oder der Zuwendungsempfänger ist in den Zuwendungsbestimmungen in Textform darauf hinzuweisen.
   - **b)** Dazu hat die Antragstellerin oder der Antragsteller im Antragsverfahren folgende Nachweise zu erbringen:
     - **aa)** Identitätsnachweis,

@@ -30,7 +30,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **1.** Für den Umfang der Berechtigung gilt Ziffer I Nr. 1 (Rn. 119 ff.) VwV-StVO zu § 46 Abs. 1 Satz 1 Nr. 11.
 
-- **2.** Zusätzlich kann in besonderen Ausnahmefällen eine Nutzung von Parkflächen, die durch das Zeichen 314 beziehungsweise 315 [StVO](https://www.revosax.sachsen.de/federal_laws/379/redirect) und das Zusatzzeichen 1044-10 gekennzeichnet sind, gestattet werden, wenn diese Parkflächen (zum Beispiel vor Arztpraxen oder bestimmten Geschäften zur Deckung des täglichen Bedarfs) in der Ausnahmegenehmigung konkret benannt sind.
+- **2.** Zusätzlich kann in besonderen Ausnahmefällen eine Nutzung von Parkflächen, die durch das Zeichen 314 beziehungsweise 315 [StVO](../../regulations/germany/stvo_2013.md) und das Zusatzzeichen 1044-10 gekennzeichnet sind, gestattet werden, wenn diese Parkflächen (zum Beispiel vor Arztpraxen oder bestimmten Geschäften zur Deckung des täglichen Bedarfs) in der Ausnahmegenehmigung konkret benannt sind.
 
 - **3.** Nummer 2 gilt auch für die nach der VwV-StVO zu § 46 Abs. 1 Satz 1 Nr. 11 berechtigten Personengruppen.
 

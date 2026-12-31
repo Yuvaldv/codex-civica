@@ -18,11 +18,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Vom 17. Juli 1991
 
-- Aufgrund von § 17 Abs. 2 des [Unterhaltssicherungsgesetzes](https://www.revosax.sachsen.de/federal_laws/949/redirect) in der Fassung der Bekanntmachung vom 14. Dezember 1987 (BGBl. I S. 2614), zuletzt geändert durch Gesetz vom 25. April 1990 (BGBl. I S. 769) wird verordnet:
+- Aufgrund von § 17 Abs. 2 des [Unterhaltssicherungsgesetzes](../../laws/germany/usg_2020.md) in der Fassung der Bekanntmachung vom 14. Dezember 1987 (BGBl. I S. 2614), zuletzt geändert durch Gesetz vom 25. April 1990 (BGBl. I S. 769) wird verordnet:
 
 ### § 1  Unterhaltssicherungsbehörden
 
-- Zuständige Behörden zur Feststellung und Bewilligung der Leistungen nach dem [Unterhaltssicherungsgesetz](https://www.revosax.sachsen.de/federal_laws/949/redirect) sind die Landratsämter und kreisfreien Städte als untere Verwaltungsbehörden.
+- Zuständige Behörden zur Feststellung und Bewilligung der Leistungen nach dem [Unterhaltssicherungsgesetz](../../laws/germany/usg_2020.md) sind die Landratsämter und kreisfreien Städte als untere Verwaltungsbehörden.
 
 ### § 2  Inkrafttreten
 

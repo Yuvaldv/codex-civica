@@ -49,7 +49,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **2.** Zugangsuntersuchung
   - **a)** Die ärztliche Zugangsuntersuchung stellt den Gesundheitszustand der Gefangenen fest. Insbesondere ist zu prüfen, ob die Gefangenen vollzugstauglich sind, ob aufgrund ihres gesundheitlichen Zustands Eigen- oder Fremdgefährdung besteht, ob und in welchem Umfang sie arbeitsfähig sind und ob gesundheitliche Bedenken gegen die Einzelunterbringung bestehen.
-  - **b)** Die Gefangenen werden auf Tuberkulose untersucht. Die Tuberkuloseuntersuchung erfolgt grundsätzlich durch Röntgen des Oberkörpers. Aus zwingenden Gründen können andere von der Aufsichtsbehörde zugelassene Untersuchungsmethoden genutzt werden. Die Gefangenen sind gegebenenfalls auf die Duldungspflicht nach § 36 Absatz 5 Satz 3 des [Infektionsschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/476/redirect) hinzuweisen.
+  - **b)** Die Gefangenen werden auf Tuberkulose untersucht. Die Tuberkuloseuntersuchung erfolgt grundsätzlich durch Röntgen des Oberkörpers. Aus zwingenden Gründen können andere von der Aufsichtsbehörde zugelassene Untersuchungsmethoden genutzt werden. Die Gefangenen sind gegebenenfalls auf die Duldungspflicht nach § 36 Absatz 5 Satz 3 des [Infektionsschutzgesetzes](../../laws/germany/ifsg.md) hinzuweisen.
   - **c)** Den Gefangenen wird ein Test zur Feststellung von HIV, Hepatitis und anderer sexuell übertragbarer Krankheiten angeboten. Sie werden über riskantes Verhalten aufgeklärt.
   - **d)** Das Ergebnis der Zugangsuntersuchung ist schriftlich niederzulegen.
   - **e)** Gefangene, bei denen eine gefährliche übertragbare Krankheit vorliegt, werden nachdrücklich auf ihre Pflicht zu einem verantwortungsbewussten Verhalten gegenüber anderen Personen und auf ihre Mitteilungspflichten gegenüber besonders gefährdeten Personen (zum Beispiel Intimpartnerinnen und Intimpartner, Ärztinnen und Ärzte) hingewiesen und über Schutzmöglichkeiten, wie den kostenfreien Erhalt von Kondomen und Femidomen, aufgeklärt. Die Belehrung der Gefangenen ist in der Gesundheitsakte zu dokumentieren.
@@ -65,7 +65,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **b)** Die Anstaltsleiterin oder der Anstaltsleiter kann die Aufgaben im Rahmen des vereinfachten Verfahrens nach [§ 8](https://www.revosax.sachsen.de/vorschrift/12801#p8) Absatz 6 Satz 7 in Verbindung mit § 7 Absatz 6 des [Sächsischen Strafvollzugsgesetzes](https://www.revosax.sachsen.de/vorschrift/12801#p7) oder für den Fall der Fortschreibung für einen festgelegten Zeitraum auf andere geeignete Bedienstete übertragen. Dabei ist sicherzustellen, dass die Vollzugsabteilungsleiterin oder der Vollzugsabteilungsleiter ausreichend über den Vollzugsverlauf informiert wird Im vereinfachten Verfahren ist in der Regel keine Konferenz zur Vollzugs- und Eingliederungsplanung erforderlich.
 
 - **2.** Einbeziehung Dritter
-  - Betreuerinnen und Betreuer, Bevollmächtigte im Sinne des § 1814 Absatz 3 Nummer 1 des [Bürgerlichen Gesetzbuchs](https://www.revosax.sachsen.de/federal_laws/94/redirect), durch die Anstalt zugelassene ehrenamtliche Mitarbeiterinnen und Mitarbeiter sowie sonstige Bezugspersonen der Gefangenen sind, insbesondere im Hinblick auf ihre Bedeutung für entlassungsvorbereitende Maßnahmen, frühzeitig in die Erstellung des Vollzugs- und Eingliederungsplans und die weitere Vollzugsgestaltung einzubeziehen.
+  - Betreuerinnen und Betreuer, Bevollmächtigte im Sinne des § 1814 Absatz 3 Nummer 1 des [Bürgerlichen Gesetzbuchs](../../laws/germany/bgb.md), durch die Anstalt zugelassene ehrenamtliche Mitarbeiterinnen und Mitarbeiter sowie sonstige Bezugspersonen der Gefangenen sind, insbesondere im Hinblick auf ihre Bedeutung für entlassungsvorbereitende Maßnahmen, frühzeitig in die Erstellung des Vollzugs- und Eingliederungsplans und die weitere Vollzugsgestaltung einzubeziehen.
 
 - **3.** Vorbereitung der Konferenz
   - **a)** Zum Konferenztermin sind die Gefangenen rechtzeitig, in der Regel 14 Tage vorab, einzuladen.
@@ -132,8 +132,8 @@ generated_by: "pipeline/germany/saxony.py"
   - **a)** Gefangene werden nicht im offenen Vollzug untergebracht, wenn gegen sie Untersuchungs-, Abschiebungs- oder Auslieferungshaft angeordnet ist.
   - **b)** Gefangene, gegen die
     - **aa)** während des laufenden Freiheitsentzugs eine lebenslange Freiheitsstrafe vollzogen wird,
-    - **bb)** eine Strafe vollzogen wurde oder zu vollziehen ist, die gemäß § 74a des Gerichtsverfassungsgesetzes von einer Strafkammer oder gemäß § 120 des [Gerichtsverfassungsgesetzes](https://www.revosax.sachsen.de/federal_laws/218/redirect) von einem Oberlandesgericht im ersten Rechtszug verhängt worden ist,
-    - **cc)** eine vollziehbare Ausweisungsverfügung für den Geltungsbereich des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) oder eine sonstige Ausreisepflicht besteht,
+    - **bb)** eine Strafe vollzogen wurde oder zu vollziehen ist, die gemäß § 74a des Gerichtsverfassungsgesetzes von einer Strafkammer oder gemäß § 120 des [Gerichtsverfassungsgesetzes](../../laws/germany/gvg.md) von einem Oberlandesgericht im ersten Rechtszug verhängt worden ist,
+    - **cc)** eine vollziehbare Ausweisungsverfügung für den Geltungsbereich des [Grundgesetzes](../../laws/germany/gg.md) oder eine sonstige Ausreisepflicht besteht,
     - **dd)** eine freiheitsentziehende Maßregel der Besserung und Sicherung oder eine sonstige Unterbringung gerichtlich angeordnet und noch nicht vollzogen ist,
       - können nur mit Zustimmung der Aufsichtsbehörde im offenen Vollzug untergebracht werden. Sofern in den Fällen des Satzes 1 Doppelbuchstabe cc die Maßregel der Sicherungsverwahrung angeordnet oder vorbehalten ist, hat die Anstalt vorab die zuständige Strafvollstreckungskammer anzuhören.
   - **c)** Bei Gefangenen,
@@ -156,7 +156,7 @@ generated_by: "pipeline/germany/saxony.py"
     - **dd)** bisherige eigene Bemühungen der Gefangenen zur Aufrechterhaltung der Kontakte; zu berücksichtigen sind auch Anträge auf Überstellung zur Besuchsdurchführung, auf Verlegung oder, bei ausländischen Gefangenen, auf Vollstreckung im Heimatland,
     - **ee)** die Bereitschaft und tatsächliche Möglichkeiten der Angehörigen zur Hilfe bei Eingliederungsbemühungen,
     - **ff)** bestehende Widersprüche aus den vorliegenden Unterlagen zu behaupteten stabilen Beziehungen und
-    - **gg)** die ausländerrechtliche Situation, insbesondere Erkenntnisse über die Abschiebung, das Verfahren gemäß § 456a der [Strafprozeßordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) sowie über die Übertragung der Vollstreckung von freiheitsentziehenden Sanktionen an andere EU-Mitgliedstaaten gemäß §§ 85 bis 85f des [Gesetzes über die internationale Rechtshilfe in Strafsachen](https://www.revosax.sachsen.de/federal_laws/251/redirect).
+    - **gg)** die ausländerrechtliche Situation, insbesondere Erkenntnisse über die Abschiebung, das Verfahren gemäß § 456a der [Strafprozeßordnung](../../laws/germany/stpo.md) sowie über die Übertragung der Vollstreckung von freiheitsentziehenden Sanktionen an andere EU-Mitgliedstaaten gemäß §§ 85 bis 85f des [Gesetzes über die internationale Rechtshilfe in Strafsachen](../../laws/germany/irg.md).
       - Die Gefangenen sind in die Prüfung einzubeziehen. Sie sollen insbesondere angehalten werden, bestätigende Unterlagen und schriftliche Erklärungen der Bezugspersonen hinsichtlich der Förderungsbereitschaft beizubringen.
   - **b)** Sollen Gefangene in ein anderes Bundesland verlegt werden, ist § 26 Absatz 2 der Anlage 1 zu Ziffer I Nummer 1 der [Verwaltungsvorschrift des Sächsischen Staatsministeriums der Justiz über die Inkraftsetzung von zwischen den Bundesländern abgestimmten Regelungen zum Jugendgerichtsgesetz und zur Vollstreckung im Straf- und Ordnungswidrigkeitenrecht](https://www.revosax.sachsen.de/vorschrift/12089#p26) vom 31. August 2011 (SächsJMBl. S. 48), die durch die Verwaltungsvorschrift vom 7. August 2017 (SächsJMBl. S. 444) geändert worden ist, zuletzt enthalten in der Verwaltungsvorschrift vom 11. Dezember 2023 (SächsABl. SDr. S. S 275) in der jeweils geltenden Fassung, anzuwenden.
 
@@ -169,7 +169,7 @@ generated_by: "pipeline/germany/saxony.py"
     - **ee)** Begutachtung und ärztliche Untersuchungen.
   - **b)** Überstellungen sind nur im Einvernehmen mit der aufnehmenden Anstalt zulässig.
   - **c)** Überstellungen für eine Besuchsdurchführung sind so häufig zu gewähren, dass das Ziel, familiäre Bindungen zu stützen, erreicht werden kann. In der Regel sollen sie mindestens einmal im Kalendervierteljahr ermöglicht werden.
-  - **d)** Angeordnete Trennungen, besondere Sicherungsmaßnahmen und richterlich angeordnete Maßnahmen nach § 119 Absatz 1 der [Strafprozeßordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) sind der Empfangsanstalt vorab mitzuteilen.
+  - **d)** Angeordnete Trennungen, besondere Sicherungsmaßnahmen und richterlich angeordnete Maßnahmen nach § 119 Absatz 1 der [Strafprozeßordnung](../../laws/germany/stpo.md) sind der Empfangsanstalt vorab mitzuteilen.
 
 - **4.** Umgang mit suizidgefährdeten Gefangenen
   - **a)** Gefangene mit S-Kennzeichnung im Rahmen der Suizidprophylaxe sollen in der Regel nicht verlegt oder überstellt werden. Verlegungen oder Überstellungen zur medizinischen Behandlung bleiben davon unberührt. Ist ein Transport in diesen Fällen erforderlich, ist dieser als Einzeltransport durchzuführen. Die aufnehmende Anstalt ist rechtzeitig und umfassend vorab zu informieren. Bei länderübergreifenden Transporten von suizidgefährdeten Gefangenen sind die angeordneten Sicherungsmaßnahmen konkret zu benennen.
@@ -210,7 +210,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **1.** Eignungsprüfung
   - **a)** Bei der Prüfung der Eignung der Beschäftigungsstelle ist insbesondere zu berücksichtigen, inwieweit die Gefangenen erforderliche Aufwendungen, wie Fahrtkosten, ihren Lebensunterhalt oder Haftkosten, aus ihren Bezügen bestreiten können.
   - **b)** Den Gefangenen kann aufgegeben werden, Rücklagen für erforderliche Aufwendungen zu bilden.
-  - **c)** Die Gewährung eines freien Beschäftigungsverhältnisses oder einer Selbstbeschäftigung zur Ausübung einer Tätigkeit im eigenen Betrieb oder bei Angehörigen der oder des Gefangenen im Sinne von § 11 Absatz 1 Nummer 1 des [Strafgesetzbuches](https://www.revosax.sachsen.de/federal_laws/372/redirect) ist besonders gründlich zu prüfen. Die Gründe hierfür sind aktenkundig zu machen.
+  - **c)** Die Gewährung eines freien Beschäftigungsverhältnisses oder einer Selbstbeschäftigung zur Ausübung einer Tätigkeit im eigenen Betrieb oder bei Angehörigen der oder des Gefangenen im Sinne von § 11 Absatz 1 Nummer 1 des [Strafgesetzbuches](../../laws/germany/stgb.md) ist besonders gründlich zu prüfen. Die Gründe hierfür sind aktenkundig zu machen.
 
 - **2.** Vertragliche Vereinbarungen
   - **a)** Zwischen der oder dem Gefangenen und ihrer oder seiner arbeitgebenden oder ausbildenden Person ist ein schriftlicher Vertrag abzuschließen, der in der Regel festlegt, dass das Beschäftigungsverhältnis ohne Kündigung bei Widerruf der Erlaubnis nach § 38 Absatz 1 Nummer 4 des [Sächsischen Strafvollzugsgesetzes](https://www.revosax.sachsen.de/vorschrift/12801#p38) endet und dass die Bezüge aus dem Beschäftigungsverhältnis während des Freiheitsentzugs mit befreiender Wirkung nur auf das mit der Anstalt vereinbarte Konto gezahlt werden können.
@@ -226,7 +226,7 @@ generated_by: "pipeline/germany/saxony.py"
     - **ff)** die Erfüllung von sonstigen Verbindlichkeiten der oder des Gefangenen auf ihren oder seinen Antrag,
     - **gg)** das Eigengeld der oder des Gefangenen.
       - Soweit ein Insolvenzverfahren gegen die Gefangene oder den Gefangenen eröffnet ist, soll Einvernehmen mit dem Insolvenzverwalter hergestellt werden.
-  - **b)** Die Gefangenen sind anzuhalten, ihre Unterhaltspflichten zu erfüllen, den durch die Straftat verursachten Schaden wiedergutzumachen und ihre sonstigen Verbindlichkeiten zu erfüllen. Ist der Anstalt bekannt, dass Angehörige oder andere Personen, denen die Gefangenen unterhaltspflichtig sind, Sozialhilfe im Sinne des [Zwölften Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/358/redirect) oder Unterhaltsvorschuss im Sinne des [Unterhaltsvorschussgesetzes](https://www.revosax.sachsen.de/federal_laws/950/redirect) erhalten, werden die Träger der Sozialleistungen von dem Beschäftigungsverhältnis und der Höhe der Bezüge unterrichtet. Auf die Möglichkeit der Nachentrichtung von Beiträgen zur Sozialversicherung werden die Gefangenen hingewiesen.
+  - **b)** Die Gefangenen sind anzuhalten, ihre Unterhaltspflichten zu erfüllen, den durch die Straftat verursachten Schaden wiedergutzumachen und ihre sonstigen Verbindlichkeiten zu erfüllen. Ist der Anstalt bekannt, dass Angehörige oder andere Personen, denen die Gefangenen unterhaltspflichtig sind, Sozialhilfe im Sinne des [Zwölften Buches Sozialgesetzbuch](../../laws/germany/sgb_12.md) oder Unterhaltsvorschuss im Sinne des [Unterhaltsvorschussgesetzes](../../laws/germany/uhvorschg.md) erhalten, werden die Träger der Sozialleistungen von dem Beschäftigungsverhältnis und der Höhe der Bezüge unterrichtet. Auf die Möglichkeit der Nachentrichtung von Beiträgen zur Sozialversicherung werden die Gefangenen hingewiesen.
 
 - **4.** Selbstbeschäftigung
   - **a)** Für die vertraglichen Vereinbarungen zwischen den Gefangenen und Dritten sowie für das Entgelt aus der Selbstbeschäftigung gelten die Nummern 2 und 3 entsprechend.
@@ -325,8 +325,8 @@ generated_by: "pipeline/germany/saxony.py"
   - **c)** Die Gewährung von Lockerungen ist ausgeschlossen bei Gefangenen, gegen die Untersuchungs-, Abschiebungs- oder Auslieferungshaft angeordnet ist.
   - **d)** Lockerungen bei Gefangenen, gegen die
     - **aa)** während des laufenden Freiheitsentzugs eine lebenslange Freiheitsstrafe vollzogen wird,
-    - **bb)** eine Strafe vollzogen wurde oder zu vollziehen ist, die gemäß § 74a des Gerichtsverfassungsgesetzes von einer Strafkammer oder gemäß § 120 des [Gerichtsverfassungsgesetzes](https://www.revosax.sachsen.de/federal_laws/218/redirect) von einem Oberlandesgericht im ersten Rechtszug verhängt worden ist,
-    - **cc)** eine vollziehbare Ausweisungsverfügung für den Geltungsbereich des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) oder eine sonstige Ausreisepflicht besteht,
+    - **bb)** eine Strafe vollzogen wurde oder zu vollziehen ist, die gemäß § 74a des Gerichtsverfassungsgesetzes von einer Strafkammer oder gemäß § 120 des [Gerichtsverfassungsgesetzes](../../laws/germany/gvg.md) von einem Oberlandesgericht im ersten Rechtszug verhängt worden ist,
+    - **cc)** eine vollziehbare Ausweisungsverfügung für den Geltungsbereich des [Grundgesetzes](../../laws/germany/gg.md) oder eine sonstige Ausreisepflicht besteht,
     - **dd)** eine freiheitsentziehende Maßregel der Besserung und Sicherung oder eine sonstige Unterbringung eine sonstige Unterbringung gerichtlich angeordnet oder vorbehalten ist, auch wenn diese noch nicht vollzogen ist,
       - können nur mit Zustimmung der Aufsichtsbehörde erfolgen. In den Fällen des Satzes 1 Doppelbuchstabe cc hat die Anstalt vorab die zuständige Ausländerbehörde anzuhören. In den Fällen des Satzes 1 Doppelbuchstabe dd hat die Anstalt die zuständige Vollstreckungsbehörde und die Strafvollstreckungskammer vorab anzuhören.
   - **e)** Bei Gefangenen,
@@ -341,7 +341,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **a)** Lockerungen werden in der Regel nur auf schriftlichen Antrag gewährt. Erforderlichenfalls sind die Gefangenen bei der Antragstellung zu unterstützen. Der Antrag muss enthalten:
     - **aa)** den Ort der Durchführung der Lockerung und in Fällen des Langzeitausgangs die Adresse der Unterkunft und
     - **bb)** nähere Angaben zum Zweck der beantragten Lockerung.
-  - **b)** Lockerungen dürfen nicht zum Wohnsitz von Vollzugsbediensteten oder deren Angehörigen im Sinne des § 11 Absatz 1 Nummer 1 des [Strafgesetzbuches](https://www.revosax.sachsen.de/federal_laws/372/redirect) erfolgen.
+  - **b)** Lockerungen dürfen nicht zum Wohnsitz von Vollzugsbediensteten oder deren Angehörigen im Sinne des § 11 Absatz 1 Nummer 1 des [Strafgesetzbuches](../../laws/germany/stgb.md) erfolgen.
   - **c)** Es ist darauf hinzuwirken, dass die oder der Gefangene den Erstantrag mindestens vier Wochen und Folgeanträge mindestens zwei Wochen vor dem angestrebten Lockerungstermin stellt.
   - **d)** Die Erstlockerung und der Erstlangzeitausgang sind aktenkundig vor- und nachzubereiten. Auch Folgelockerungen werden in der Regel vor- und nachbereitet.
 
@@ -360,7 +360,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **a)** Freigängerinnen und Freigänger werden im offenen Vollzug untergebracht.
   - **b)** Zur Aufrechterhaltung eines bestehenden Arbeits- oder Ausbildungsverhältnisses entscheidet die Anstaltsleiterin oder der Anstaltsleiter unverzüglich, längstens innerhalb von zwei Wochen nach Strafantritt, über die Gewährung von Freigang, wenn Gefangene mit einer voraussichtlichen Haftzeit von nicht mehr als 24 Monaten sich selbst rechtzeitig zum Strafantritt stellen und ein festes Arbeits- oder Ausbildungsverhältnis nachweisen und der Arbeitgeber an einer Weiterbeschäftigung interessiert ist.
   - **c)** Ziffer XIII gilt entsprechend.
-  - **d)** Die Gewährung des Freigangs kann davon abhängig gemacht werden, dass die Person oder Stelle, bei der die oder der Gefangene während des Freigangs beschäftigt ist, schriftlich verpflichtet wird, die Anstalt unverzüglich zu benachrichtigen, wenn die oder der Gefangene an der Beschäftigungsstelle nicht rechtzeitig erscheint, sich ohne Erlaubnis entfernt oder sonst ein besonderer Anlass, wie zum Beispiel Erkrankung oder Trunkenheit, hierzu besteht. Sie ist schriftlich darauf hinzuweisen, dass der oder dem Gefangenen über das für ihre oder seine Tätigkeit Notwendige hinaus nichts übergeben, von ihr oder ihm nichts angenommen und für sie oder ihn nichts besorgt werden darf. Auf § 120 des [Strafgesetzbuches](https://www.revosax.sachsen.de/federal_laws/372/redirect) und § 115 des [Gesetzes über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect) ist hinzuweisen.
+  - **d)** Die Gewährung des Freigangs kann davon abhängig gemacht werden, dass die Person oder Stelle, bei der die oder der Gefangene während des Freigangs beschäftigt ist, schriftlich verpflichtet wird, die Anstalt unverzüglich zu benachrichtigen, wenn die oder der Gefangene an der Beschäftigungsstelle nicht rechtzeitig erscheint, sich ohne Erlaubnis entfernt oder sonst ein besonderer Anlass, wie zum Beispiel Erkrankung oder Trunkenheit, hierzu besteht. Sie ist schriftlich darauf hinzuweisen, dass der oder dem Gefangenen über das für ihre oder seine Tätigkeit Notwendige hinaus nichts übergeben, von ihr oder ihm nichts angenommen und für sie oder ihn nichts besorgt werden darf. Auf § 120 des [Strafgesetzbuches](../../laws/germany/stgb.md) und § 115 des [Gesetzes über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md) ist hinzuweisen.
   - **e)** Es wird im Einzelnen festgelegt, wie oft und in welcher Weise das Verhalten der oder des Gefangenen während des Freigangs zu überprüfen ist. Der Zeitpunkt der Überprüfung und festgestellte Besonderheiten sind zu dokumentieren.
 
 - **6.** Sonstiges
@@ -446,7 +446,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **a)** Reisekosten sind die zum Erreichen des Entlassungsziels notwendigen Aufwendungen für die Fahrt. Es ist rechtzeitig darauf hinzuwirken, dass durch bedürftige Gefangene Leistungen der konsularischen Vertretungen und anderer Behörden in Anspruch genommen werden. Die Höhe dennoch zu gewährender Reisekosten bestimmt sich grundsätzlich nach dem Tarif für die preisgünstigste Verbindung des in Betracht kommenden öffentlichen Verkehrsmittels unter Beachtung einer angemessenen Zielankunftszeit. Der oder dem Gefangenen ist möglichst eine Fahrkarte oder ein entsprechender Gutschein auszuhändigen. Bedürftige Gefangene aus anderen Staaten erhalten eine Fahrkarte oder einen entsprechenden Gutschein für eine Fahrt mit einem öffentlichen Verkehrsmittel bis zum ersten nach der Grenze der Bundesrepublik Deutschland erreichbaren Ort oder zur nächstgelegenen konsularischen Vertretung des Herkunftsstaates in der Bundesrepublik Deutschland, wenn die oder der Gefangene dies beantragt.
   - **b)** Die oder der Gefangene erhält auf Wunsch Reiseverpflegung, wenn sie oder er den Bestimmungsort voraussichtlich erst nach mehr als vier Stunden erreichen wird.
   - **c)** Die Gewährung sonstiger notwendiger Unterstützung soll die oder den Gefangenen in die Lage versetzen, ohne Inanspruchnahme fremder Hilfe ihren oder seinen notwendigen Lebensunterhalt zu bestreiten, bis sie oder er ihn aus ihrer oder seiner Arbeit oder aus Zuwendungen aufgrund anderer gesetzlicher Bestimmungen decken kann.
-  - **d)** Bei der Bemessung des Umfangs der Unterstützung soll von den Leistungen ausgegangen werden, die Kapitel 3 Abschnitt 2 des [Zweiten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/348/redirect) für vergleichbare Fälle vorsieht.
+  - **d)** Bei der Bemessung des Umfangs der Unterstützung soll von den Leistungen ausgegangen werden, die Kapitel 3 Abschnitt 2 des [Zweiten Buches Sozialgesetzbuch](../../laws/germany/sgb_2.md) für vergleichbare Fälle vorsieht.
   - **e)** Barauszahlungen dürfen in der Regel nicht mehr als den neunfachen Tagessatz der Eckvergütung gemäß § 55 Absatz 2 des [Sächsischen Strafvollzugsgesetzes](https://www.revosax.sachsen.de/vorschrift/12801#p55) betragen.
 
 ### XXX. Zu § 44
@@ -489,7 +489,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **2.** Umgang mit Geldern und Wertgegenständen der Gefangenen
   - **a)** Die Regelungen in der [VwV Gelder und Wertgegenstände der Gefangenen des Sächsischen Staatsministeriums der Justiz und für Europa über die Behandlung von Geldern und Wertgegenständen der Gefangenen](./sn-13908-vwv-gelder-und-wertgegenstaende-der-gefangenen.md) vom 10. Dezember 2013 (SächsABl. 2014 S. 290), zuletzt enthalten in der Verwaltungsvorschrift vom 11. Dezember 2023 (SächsABl. SDr. S. S 275) in der jeweils geltenden Fassung, bleiben unberührt.
   - **b)** Eingebrachte Sachen, deren Aushändigung bei der Entlassung oder deren Absendung durch die oder den Gefangenen nicht vertretbar erscheint, wie zum Beispiel Waffen oder Diebeswerkzeug, werden der zuständigen Behörde angezeigt. Trifft sie keine Verfügung, werden die Sachen der oder dem Gefangenen bei der Entlassung ausgehändigt oder zur Absendung freigegeben, sofern deren Besitz nicht gesetzlich verboten ist.
-  - **c)** Bei der Entlassung in die Freiheit werden der oder dem Gefangenen gegen Empfangsbestätigung die für sie oder ihn aufbewahrten Sachen ausgehändigt und das ihr oder ihm gutgeschriebene Geld ausgezahlt, soweit nicht die Herausgabe aufgrund einer Anordnung nach § 1814 des [Bürgerlichen Gesetzbuches](https://www.revosax.sachsen.de/federal_laws/94/redirect) an eine bestellte Betreuerin oder an einen bestellten Betreuer angezeigt ist.
+  - **c)** Bei der Entlassung in die Freiheit werden der oder dem Gefangenen gegen Empfangsbestätigung die für sie oder ihn aufbewahrten Sachen ausgehändigt und das ihr oder ihm gutgeschriebene Geld ausgezahlt, soweit nicht die Herausgabe aufgrund einer Anordnung nach § 1814 des [Bürgerlichen Gesetzbuches](../../laws/germany/bgb.md) an eine bestellte Betreuerin oder an einen bestellten Betreuer angezeigt ist.
 
 ### XXXIII. Zu § 47
 
@@ -613,15 +613,15 @@ generated_by: "pipeline/germany/saxony.py"
 ### XLV. Zu § 63
 
 - **1.** Sehhilfen
-  - **a)** Für die Versorgung der Gefangenen mit Sehhilfen gilt § 33 des [Fünften Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/352/redirect) in Verbindung mit der Hilfsmittel-Richtlinie in der Fassung der Bekanntmachung vom 15. März 2012 (BAnz AT 10.04.2012 B2), die zuletzt durch den Beschluss vom 22. November 2019 geändert worden ist (BAnz AT 14.02.2020 B2), in der jeweils geltenden Fassung, entsprechend, soweit sich aus den folgenden Vorschriften nichts anderes ergibt.
+  - **a)** Für die Versorgung der Gefangenen mit Sehhilfen gilt § 33 des [Fünften Buches Sozialgesetzbuch](../../laws/germany/sgb_5.md) in Verbindung mit der Hilfsmittel-Richtlinie in der Fassung der Bekanntmachung vom 15. März 2012 (BAnz AT 10.04.2012 B2), die zuletzt durch den Beschluss vom 22. November 2019 geändert worden ist (BAnz AT 14.02.2020 B2), in der jeweils geltenden Fassung, entsprechend, soweit sich aus den folgenden Vorschriften nichts anderes ergibt.
   - **b)** Die Versorgung mit Sehhilfen ist in der Regel im Sinne des § 63 Absatz 1 Satz 2 des [Sächsischen Strafvollzugsgesetzes](https://www.revosax.sachsen.de/vorschrift/12801#p63) nicht gerechtfertigt, wenn der Freiheitsentzug zum Zeitpunkt der Antragstellung voraussichtlich noch weniger als drei Monate betragen wird.
   - **c)** Besteht ein Anspruch auf Versorgung mit Sehhilfen, sind sie in einfacher Ausführung zu beschaffen. Kosten des Brillengestells, sofern diese anfallen, sind von der oder dem Gefangenen selbst zu tragen. Zur Brille kann auf Antrag der oder des Gefangenen bei Bedarf ein einfaches Behältnis beschafft werden. Brille und Behältnis gehen in das Eigentum der oder des Gefangenen über.
   - **d)** Liegen die Voraussetzungen für den Anspruch auf Versorgung mit Sehhilfen nicht vor und wurde eine Sehhilfe zur Verbesserung der Sehschärfe von einer Fachärztin oder einem Facharzt für Augenheilkunde verordnet, kann der oder dem Gefangenen auf Antrag gestattet werden, die verordnete Sehhilfe aus eigenen Mitteln zu beschaffen.
   - **e)** Liegen die Voraussetzungen für den Anspruch auf Versorgung mit Sehhilfen gemäß Buchstabe a nicht vor, können der oder dem Gefangenen in besonderen Härtefällen auf Antrag Brillengläser zur Verbesserung der Sehschärfe zur Verfügung gestellt werden. Über das Vorliegen eines Härtefalles entscheidet die Anstaltsleiterin oder der Anstaltsleiter. Buchstabe b gilt entsprechend.
 
 - **2.** Zahnmedizinische Leistungen
-  - **a)** Die medizinisch notwendige Versorgung mit Zahnersatz einschließlich Zahnkronen und Suprakonstruktionen richtet sich nach § 28 Absatz 2 des [Fünften Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/352/redirect) in Verbindung mit der Zahnersatz-Richtlinie in der Fassung der Bekanntmachung vom 8. Dezember 2004 (BAnz. 2005 S. 4094), die zuletzt durch den Beschluss vom 18. Februar 2016 (BAnz AT 03.05.2016 B1) geändert worden ist, in der jeweils geltenden Fassung.
-  - **b)** Die Gefangenen haben einen Anspruch auf befundbezogene Festzuschüsse bei einer medizinisch notwendigen Versorgung mit Zahnersatz einschließlich Zahnkronen und Suprakonstruktionen unter den Voraussetzungen des § 55 Absatz 1 Satz 1 des [Fünften Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/352/redirect). Bei Gefangenen, deren voraussichtliche Verweildauer zum Zeitpunkt der Antragstellung auf Zahnersatz noch weniger als sechs Monate betragen wird, ist der Zuschuss entsprechend zu kürzen. Er soll abhängig von der verbleibenden Verweildauer höchstens 30 Prozent betragen. Der Zuschuss darf nur gewährt werden, wenn die Behandlung während der Dauer des Freiheitsentzugs voraussichtlich auch zu Ende geführt werden kann.
+  - **a)** Die medizinisch notwendige Versorgung mit Zahnersatz einschließlich Zahnkronen und Suprakonstruktionen richtet sich nach § 28 Absatz 2 des [Fünften Buches Sozialgesetzbuch](../../laws/germany/sgb_5.md) in Verbindung mit der Zahnersatz-Richtlinie in der Fassung der Bekanntmachung vom 8. Dezember 2004 (BAnz. 2005 S. 4094), die zuletzt durch den Beschluss vom 18. Februar 2016 (BAnz AT 03.05.2016 B1) geändert worden ist, in der jeweils geltenden Fassung.
+  - **b)** Die Gefangenen haben einen Anspruch auf befundbezogene Festzuschüsse bei einer medizinisch notwendigen Versorgung mit Zahnersatz einschließlich Zahnkronen und Suprakonstruktionen unter den Voraussetzungen des § 55 Absatz 1 Satz 1 des [Fünften Buches Sozialgesetzbuch](../../laws/germany/sgb_5.md). Bei Gefangenen, deren voraussichtliche Verweildauer zum Zeitpunkt der Antragstellung auf Zahnersatz noch weniger als sechs Monate betragen wird, ist der Zuschuss entsprechend zu kürzen. Er soll abhängig von der verbleibenden Verweildauer höchstens 30 Prozent betragen. Der Zuschuss darf nur gewährt werden, wenn die Behandlung während der Dauer des Freiheitsentzugs voraussichtlich auch zu Ende geführt werden kann.
   - **c)** Ist die oder der Gefangene im Sinne des § 57 Absatz 1 Satz 2 des [Sächsischen Strafvollzugsgesetzes](https://www.revosax.sachsen.de/vorschrift/12801#p57) bedürftig, können die für eine medizinisch notwendige Versorgung nach Buchstabe a tatsächlich entstandenen Kosten auf Antrag der oder des Gefangenen in voller Höhe erstattet werden. Buchstabe b Satz 5 gilt entsprechend.
   - **d)** Über Ausnahmen entscheidet in besonderen Härtefällen die Anstaltsleiterin oder der Anstaltsleiter.
 
@@ -800,7 +800,7 @@ generated_by: "pipeline/germany/saxony.py"
     - **ee)** die Entscheidung über Art und Umfang der Beaufsichtigung in einem externen Krankenhaus (Ziffer XLVI),
     - **ff)** die Festlegung des Zustimmungsvorbehaltes der Anstaltsleiterin oder des Anstaltsleiters bei der Aufhebung begünstigender Maßnahmen, die von besonderer Bedeutung für die Gefangenen sind, (Ziffer LX) und
     - **gg)** die monatlich stattfindende persönliche Kommunikation mit den Mitgliedern der Gefangenenmitverantwortung (Ziffer LXIV).
-  - **d)** Die Zeichnung von Stellungnahmen in gerichtlichen Verfahren nach den §§ 109 bis 121 des [Strafvollzugsgesetzes](https://www.revosax.sachsen.de/federal_laws/380/redirect) darf nur der Vertretung der Anstaltsleiterin oder des Anstaltsleiters, der Vollzugsleiterin oder dem Vollzugsleiter oder Bediensteten mit der Befähigung zum Richteramt übertragen werden.
+  - **d)** Die Zeichnung von Stellungnahmen in gerichtlichen Verfahren nach den §§ 109 bis 121 des [Strafvollzugsgesetzes](../../laws/germany/stvollzg.md) darf nur der Vertretung der Anstaltsleiterin oder des Anstaltsleiters, der Vollzugsleiterin oder dem Vollzugsleiter oder Bediensteten mit der Befähigung zum Richteramt übertragen werden.
 
 - **2.** Die Übertragung der Anordnungsbefugnisse für folgende Maßnahmen bedarf der Zustimmung der Aufsichtsbehörde:
   - **a)** Durchsuchungen gemäß § 75 Absatz 2 des [Sächsischen Strafvollzugsgesetzes](https://www.revosax.sachsen.de/vorschrift/12801#p75),
@@ -860,8 +860,8 @@ generated_by: "pipeline/germany/saxony.py"
 ### LXVII. Zu § 111
 
 - **1.** Verfahren bei Anträgen auf gerichtliche Entscheidung
-  - **a)** Der Antrag auf gerichtliche Entscheidung ist unverzüglich dem gemäß § 110 des [Strafvollzugsgesetzes](https://www.revosax.sachsen.de/federal_laws/380/redirect) zuständigen Gericht zuzuleiten.
-  - **b)** Stellungnahmen der Anstalt in gerichtlichen Verfahren nach den §§ 109 bis 121 des [Strafvollzugsgesetzes](https://www.revosax.sachsen.de/federal_laws/380/redirect) zeichnet die Anstaltsleiterin oder der Anstaltsleiter.
+  - **a)** Der Antrag auf gerichtliche Entscheidung ist unverzüglich dem gemäß § 110 des [Strafvollzugsgesetzes](../../laws/germany/stvollzg.md) zuständigen Gericht zuzuleiten.
+  - **b)** Stellungnahmen der Anstalt in gerichtlichen Verfahren nach den §§ 109 bis 121 des [Strafvollzugsgesetzes](../../laws/germany/stvollzg.md) zeichnet die Anstaltsleiterin oder der Anstaltsleiter.
 
 - **2.** Mitteilungen bei angeordneter oder vorbehaltener Sicherungsverwahrung
   - Die Anstalt teilt der für die Anstalt zuständigen Strafvollstreckungs- oder Jugendkammer mit:
@@ -915,7 +915,7 @@ generated_by: "pipeline/germany/saxony.py"
     - **kk)** Meutereien,
     - **ll)** Geiselnahmen,
     - **mm)** die Sicherstellung von Betäubungsmitteln innerhalb der Anstalt von mehr als 5 Gramm, bei Cannabisprodukten von mehr als 10 Gramm,
-    - **nn)** auf dem Anstaltsgelände erfolgte Sicherstellungen von Waffen im Sinne des [Waffengesetzes](https://www.revosax.sachsen.de/federal_laws/431/redirect),
+    - **nn)** auf dem Anstaltsgelände erfolgte Sicherstellungen von Waffen im Sinne des [Waffengesetzes](../../laws/germany/waffg_2002.md),
     - **oo)** jede Anwendung unmittelbaren Zwangs, wenn die oder der Gefangene dabei verletzt wurde,
     - **pp)** jeder Einsatz von Polizeibediensteten in der Anstalt, der auf Anforderung der Anstalt erfolgt,
     - **qq)** die Fehlentlassung von Gefangenen,
@@ -933,7 +933,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### LXXII. Strafanzeigen
 
 - **1.** Erstattung von Strafanzeigen
-  - Der Verdacht einer strafbaren Handlung ist der Polizei oder der Staatsanwaltschaft anzuzeigen, wenn nicht aufgrund der bisherigen Erfahrungen davon ausgegangen werden kann, dass ein Strafverfahren eingestellt würde (§§ 153, 154 Absatz 1, § 154a Absatz 1, § 154b der [Strafprozeßordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect)).
+  - Der Verdacht einer strafbaren Handlung ist der Polizei oder der Staatsanwaltschaft anzuzeigen, wenn nicht aufgrund der bisherigen Erfahrungen davon ausgegangen werden kann, dass ein Strafverfahren eingestellt würde (§§ 153, 154 Absatz 1, § 154a Absatz 1, § 154b der [Strafprozeßordnung](../../laws/germany/stpo.md)).
 
 - **2.** Zusammenarbeit mit der Polizei oder der Staatsanwaltschaft
   - **a)** Die Anstaltsleiterin oder der Anstaltsleiter soll im Anzeigefall die Polizei oder Staatsanwaltschaft auch über Durchführung und Ergebnis eines Disziplinarverfahrens gegen die Gefangene oder den Gefangenen und vereinbarte Ausgleichsmaßnahmen nach § 93 Absatz 2 des [Sächsischen Strafvollzugsgesetzes](https://www.revosax.sachsen.de/vorschrift/12801#p93) unterrichten.
@@ -946,7 +946,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Der Aufsichtsbehörde unverzüglich vorzulegen sind Ersuchen, die gerichtet sind:
   - **1.** auf den Vollzug von Polizeigewahrsam im Sinne des § 22 des [Gesetzes über die Aufgaben, Befugnisse, Datenverarbeitung und Organisation des Polizeivollzugsdienstes im Freistaat Sachsen (SächsPVDG)](https://www.revosax.sachsen.de/vorschrift/18193#p22) vom 11. Mai 2019 (SächsGVBl. S. 358) in der jeweils geltenden Fassung in Amtshilfe in einer Anstalt oder
-  - **2.** auf die Aufnahme von Abschiebungsgefangenen in Amtshilfe gemäß § 62a Absatz 1 Satz 2 Halbsatz 1 Alternative 2 des [Aufenthaltsgesetzes](https://www.revosax.sachsen.de/federal_laws/453/redirect).
+  - **2.** auf die Aufnahme von Abschiebungsgefangenen in Amtshilfe gemäß § 62a Absatz 1 Satz 2 Halbsatz 1 Alternative 2 des [Aufenthaltsgesetzes](../../laws/germany/aufenthg_2004.md).
 
 - Das weitere Vorgehen regelt die Aufsichtsbehörde.
 
@@ -954,7 +954,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **1.** Die Anstaltsleiterin oder der Anstaltsleiter berichtet unverzüglich
   - **a)** über die Aufnahme von Personen, bei denen eine lebenslange Freiheitsstrafe oder Sicherungsverwahrung zur Bewährung ausgesetzt ist, unter Mitteilung des Aufnahmegrundes, des konkreten strafrechtlichen Vorwurfs und weiterer wichtiger Umstände des Einzelfalls,
-  - **b)** über die Aufnahme von Gefangenen, die ausweislich ihrer Vollstreckungsunterlagen einer Straftat aus den §§ 129 bis 129b, 89 bis 89c und 91 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) verdächtig oder wegen einer solchen verurteilt sind,
+  - **b)** über die Aufnahme von Gefangenen, die ausweislich ihrer Vollstreckungsunterlagen einer Straftat aus den §§ 129 bis 129b, 89 bis 89c und 91 des [Strafgesetzbuchs](../../laws/germany/stgb.md) verdächtig oder wegen einer solchen verurteilt sind,
   - **c)** über die Aufnahme und über die bestehende Inhaftierung von Gefangenen,
     - **aa)** die, ohne unter Buchstabe b zu fallen, ausweislich ihrer Vollstreckungsunterlagen wegen einer Straftat verdächtig oder verurteilt sind, die aus einer politischen oder extremistischen Motivation heraus begangen wurde, oder
     - **bb)** bei denen sonstige Tatsachen den Verdacht einer extremistischen Haltung, Gesinnung oder Einstellung begründen oder
@@ -968,7 +968,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **j)** über Zwangsbehandlungen, auch die Zwangsernährung, wenn möglich vorab; der Aufsichtsbehörde ist auch die Beendigung dieser Maßnahmen mitzuteilen,
   - **k)** über die Aufhebung der berichteten besonderen Sicherungsmaßnahmen nach § 83 Absatz 2 Satz 1 Nummer 2, 3, 5 und 6 des [Sächsischen Strafvollzugsgesetzes](https://www.revosax.sachsen.de/vorschrift/12801#p83),
   - **l)** über Fixierungen; der Aufsichtsbehörde ist auch die Aufhebung dieser besonderen Sicherungsmaßnahmen mitzuteilen,
-  - **m)** über gerichtliche Entscheidungen nach den §§ 109 bis 121 und 50 Absatz 5 des [Strafvollzugsgesetzes](https://www.revosax.sachsen.de/federal_laws/380/redirect) zugunsten der oder des Gefangenen und die beabsichtigte Einlegung oder Rücknahme einer Rechtsbeschwerde; der Bericht soll die Entscheidung der Strafvollstreckungskammer, die im Rahmen des gerichtlichen Verfahrens gefertigten und empfangenen Schreiben sowie weitere Unterlagen enthalten, die benötigt werden, um den Sachverhalt abschließend beurteilen zu können,
+  - **m)** über gerichtliche Entscheidungen nach den §§ 109 bis 121 und 50 Absatz 5 des [Strafvollzugsgesetzes](../../laws/germany/stvollzg.md) zugunsten der oder des Gefangenen und die beabsichtigte Einlegung oder Rücknahme einer Rechtsbeschwerde; der Bericht soll die Entscheidung der Strafvollstreckungskammer, die im Rahmen des gerichtlichen Verfahrens gefertigten und empfangenen Schreiben sowie weitere Unterlagen enthalten, die benötigt werden, um den Sachverhalt abschließend beurteilen zu können,
   - **n)** über die Aufnahme einer transgeschlechtlichen, nicht-binären oder intergeschlechtlichen Person.
 
 - **2.** Die Anstaltsleiterinnen und Anstaltsleiter berichten über alle innerhalb der Anstalt erfolgten Sicherstellungen von Betäubungsmitteln und Mobilfunkendgeräten. Neben der Erfassung in der Zentrale Datenerfassung (ZDE) sind die Aktualität und Vollständigkeit der Eintragungen in die ZDE durch die Anstaltsleiterinnen und Anstaltsleiter gegenüber dem Sächsischen Staatsministerium der Justiz und für Demokratie, Europa und Gleichstellung jährlich zum 15. Januar für das zurückliegende Kalenderjahr mittels Übersendung eines Berichts unter Beifügung der exportierten Excel-Tabelle zu bestätigen.
@@ -979,8 +979,8 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Diese Verwaltungsvorschrift gilt für die Umsetzung des [Sächsischen Strafvollzugsgesetzes](../../state-laws/germany/sn-12801-saechsisches-strafvollzugsgesetz.md) und findet bei der Umsetzung im Vollzug von
   - **1.** Jugendstrafe, Untersuchungshaft, Unterbringung in der Sicherungsverwahrung und Jugendarrest,
-  - **2.** Haft nach § 127b Absatz 2, § 230 Absatz 2, §§ 236, 329 Absatz 3, 412 und § 453c Absatz 1 der [Strafprozeßordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) sowie
-  - **3.** einstweiliger Unterbringung nach § 275a Absatz 6 der [Strafprozeßordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect)
+  - **2.** Haft nach § 127b Absatz 2, § 230 Absatz 2, §§ 236, 329 Absatz 3, 412 und § 453c Absatz 1 der [Strafprozeßordnung](../../laws/germany/stpo.md) sowie
+  - **3.** einstweiliger Unterbringung nach § 275a Absatz 6 der [Strafprozeßordnung](../../laws/germany/stpo.md)
 
 - nur unter Berücksichtigung der Besonderheiten der ihnen zugrundeliegenden Gesetze oder Haftarten entsprechende Anwendung.
 

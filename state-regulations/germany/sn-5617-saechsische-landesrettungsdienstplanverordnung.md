@@ -227,7 +227,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **6.** Anforderungen an die Qualifikation des Personals und Nachweis der Gleichwertigkeit der Ausbildung,
   - **7.** Fortbildungskonzept des Personals,
   - **8.** zertifiziertes Qualitätsmanagementsystem,
-  - **9.** Arbeits- und Gesundheitsschutzkonzept, insbesondere Tauglichkeitsprüfung einschließlich Belastungsanalyse, Belehrungen zur [Straßenverkehrs-Ordnung](https://www.revosax.sachsen.de/federal_laws/379/redirect) vom 6. März 2013 (BGBl. I S. 367), die zuletzt durch Artikel 4a der Verordnung vom 6. Juni 2019 (BGBl. I S. 756) geändert worden ist, in der jeweils geltenden Fassung, Fahren mit Sondersignalen, Arbeitsschutzkleidung, Impfungen und Hygieneplan,
+  - **9.** Arbeits- und Gesundheitsschutzkonzept, insbesondere Tauglichkeitsprüfung einschließlich Belastungsanalyse, Belehrungen zur [Straßenverkehrs-Ordnung](../../regulations/germany/stvo_2013.md) vom 6. März 2013 (BGBl. I S. 367), die zuletzt durch Artikel 4a der Verordnung vom 6. Juni 2019 (BGBl. I S. 756) geändert worden ist, in der jeweils geltenden Fassung, Fahren mit Sondersignalen, Arbeitsschutzkleidung, Impfungen und Hygieneplan,
   - **10.** Weisungsbefugnisse der und Kommunikation mit der Leitstelle,
   - **11.** Weisungs- und Kontrollrechte des Trägers des Rettungsdienstes,
   - **12.** Haftungs- und Versicherungsschutz,
@@ -240,12 +240,12 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 14  Fachliche Eignung
 
 - **(1)** <sup>1</sup>Der Leistungserbringer oder die zur Führung der Geschäfte bestellte Person nach § 31 Absatz 4 Nummer 2 des Sächsischen Gesetzes über den Brandschutz, Rettungsdienst und Kata­stro­phenschutz ist fachlich geeignet, wenn er oder sie
-  - **1.** im Besitz einer Erlaubnis ist nach § 1 Absatz 1 des [Notfallsanitätergesetzes](https://www.revosax.sachsen.de/federal_laws/848/redirect) vom 22. Mai 2013 (BGBl. I S. 1348), das zuletzt durch Artikel 2a des Gesetzes vom 14. Dezember 2019 (BGBl. I S. 2768) geändert worden ist, oder nach § 1 des [Rettungsassistentengesetzes](https://www.revosax.sachsen.de/federal_laws/848/redirect) vom 10. Juli 1989 (BGBl. I S. 1384) oder approbierter Arzt mit notfallmedizinischer Zusatzausbildung ist und
+  - **1.** im Besitz einer Erlaubnis ist nach § 1 Absatz 1 des [Notfallsanitätergesetzes](../../laws/germany/notsang.md) vom 22. Mai 2013 (BGBl. I S. 1348), das zuletzt durch Artikel 2a des Gesetzes vom 14. Dezember 2019 (BGBl. I S. 2768) geändert worden ist, oder nach § 1 des [Rettungsassistentengesetzes](../../laws/germany/notsang.md) vom 10. Juli 1989 (BGBl. I S. 1384) oder approbierter Arzt mit notfallmedizinischer Zusatzausbildung ist und
   - **2.** über die in der Notfallrettung und im Krankentransport erforderlichen Kenntnisse in den Sachgebieten nach Anlage 2 verfügt.
 - <sup>2</sup>Der Nachweis erfolgt durch Ablegung einer Prüfung vor der zuständigen Industrie- und Handelskammer und Vorlage entsprechender Urkunden.
 - **(2)** Fachlich geeignet ist, wer
   - **1.** im Besitz einer Genehmigung zur Durchführung von Notfallrettung und Krankentransport ist,
-  - **2.** im Besitz einer Erlaubnis nach § 1 Absatz 1 des [Notfallsanitätergesetzes](https://www.revosax.sachsen.de/federal_laws/848/redirect) oder im Besitz einer Erlaubnis nach § 1 des [Rettungsassistentengesetzes](https://www.revosax.sachsen.de/federal_laws/848/redirect) oder approbierter Arzt mit notfallmedizinischer Zusatzausbildung, der eine kaufmännische Ausbildung mit einem anerkannten Abschluss als Betriebswirt oder als Bilanzbuchhalter absolviert hat und mindestens zwei Jahre in einem Rettungsdienstunternehmen tätig gewesen ist oder
+  - **2.** im Besitz einer Erlaubnis nach § 1 Absatz 1 des [Notfallsanitätergesetzes](../../laws/germany/notsang.md) oder im Besitz einer Erlaubnis nach § 1 des [Rettungsassistentengesetzes](../../laws/germany/notsang.md) oder approbierter Arzt mit notfallmedizinischer Zusatzausbildung, der eine kaufmännische Ausbildung mit einem anerkannten Abschluss als Betriebswirt oder als Bilanzbuchhalter absolviert hat und mindestens zwei Jahre in einem Rettungsdienstunternehmen tätig gewesen ist oder
   - **3.** im Besitz einer Bescheinigung über die fachliche Eignung zur Führung von Unternehmen ist, die Notfallrettung oder Krankentransport betreiben. <sup>2</sup>Eine Bescheinigung über die fachliche Eignung im Krankentransport berechtigt nicht zur Führung eines Unternehmens, das Notfallrettung betreibt.
 - **(3)** Die Anerkennung der Gleichwertigkeit ausländischer Genehmigungen und Abschlüsse muss nachgewiesen werden.<sup>16</sup>
 
@@ -378,7 +378,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **a)** Krankentransport, Notfallrettung und Rettungsdienst
   - **b)** Straßenverkehrsrecht, einschließlich Lenk- und Ruhezeiten des Fahrpersonals
   - **c)** Arbeits- und Sozialrecht
-  - **d)** Kostenerstattung und Rahmenverträge gemäß § 133 Abs. 1 des [Fünften Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/352/redirect) ([SGB V](https://www.revosax.sachsen.de/federal_laws/352/redirect)) – Gesetzliche Krankenversicherung – (Artikel 1 des Gesetzes vom 20. Dezember 1988, BGBl. I S. 2477, 2482), das zuletzt durch Artikel 9 Abs. 21 des Gesetzes vom 23. November 2007 (BGBl. I S. 2631, 2672) geändert worden ist
+  - **d)** Kostenerstattung und Rahmenverträge gemäß § 133 Abs. 1 des [Fünften Buches Sozialgesetzbuch](../../laws/germany/sgb_5.md) ([SGB V](../../laws/germany/sgb_5.md)) – Gesetzliche Krankenversicherung – (Artikel 1 des Gesetzes vom 20. Dezember 1988, BGBl. I S. 2477, 2482), das zuletzt durch Artikel 9 Abs. 21 des Gesetzes vom 23. November 2007 (BGBl. I S. 2631, 2672) geändert worden ist
   - **e)** Grundzüge des Steuerrechts
 
 - **2.** kaufmännische Führung des Betriebes, insbesondere:
@@ -757,7 +757,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **1.** ELS – FNAS;
   - **2.** ELS – Empfangseinrichtung BMA;
   - **3.** ELS/FNAS – UMS (E-Mail, Fax, SMS et cetera);
-  - **4.** ELS/FNAS – automatischer Notruf gemäß § 108 des [Telekommunikationsgesetzes](https://www.revosax.sachsen.de/federal_laws/394/redirect) ([TKG](https://www.revosax.sachsen.de/federal_laws/394/redirect)) vom 22. Juni 2004 (BGBl. I S. 1190), das zuletzt durch Artikel 2 des Gesetzes vom 17. Februar 2010 (BGBl. I S. 78, 79) geändert worden ist, in der jeweils geltenden Fassung;
+  - **4.** ELS/FNAS – automatischer Notruf gemäß § 108 des [Telekommunikationsgesetzes](../../laws/germany/tkg_2021.md) ([TKG](../../laws/germany/tkg_2021.md)) vom 22. Juni 2004 (BGBl. I S. 1190), das zuletzt durch Artikel 2 des Gesetzes vom 17. Februar 2010 (BGBl. I S. 78, 79) geändert worden ist, in der jeweils geltenden Fassung;
   - **5.** FNAS – Telefonanlage;
   - **6.** FNAS – analoge Funknetze;
   - **7.** ELS/FNAS – BOS-Digitalfunk;
@@ -818,12 +818,12 @@ generated_by: "pipeline/germany/saxony.py"
 | 8 | Aufenthaltsraum, Teeküche | 25 |
 | 9 | Drucker/Kopierer | 10 |
 | 10 | Lager/Archiv | 30 |
-| 11 | Umkleideraum/Dusche Damen | [ArbStättV](https://www.revosax.sachsen.de/federal_laws/61/redirect)\*\*\* |
-| 12 | Umkleideraum/Dusche Herren | [ArbStättV](https://www.revosax.sachsen.de/federal_laws/61/redirect) |
+| 11 | Umkleideraum/Dusche Damen | [ArbStättV](../../regulations/germany/arbst_ttv_2004.md)\*\*\* |
+| 12 | Umkleideraum/Dusche Herren | [ArbStättV](../../regulations/germany/arbst_ttv_2004.md) |
 | 13 | Ruheraum Damen\* (2 Betten) | 16 |
 | 14 | Ruheraum Herren\* (2 Betten) | 16 |
-| 15 | WC-Anlage Damen | [ArbStättV](https://www.revosax.sachsen.de/federal_laws/61/redirect) |
-| 16 | WC-Anlage Herren | [ArbStättV](https://www.revosax.sachsen.de/federal_laws/61/redirect) |
+| 15 | WC-Anlage Damen | [ArbStättV](../../regulations/germany/arbst_ttv_2004.md) |
+| 16 | WC-Anlage Herren | [ArbStättV](../../regulations/germany/arbst_ttv_2004.md) |
 | 17 | Putzmittelraum | 3 |
 | 18 | Technikraum 1 (Informations- und Kommunikationstechnik) | 3 je Systemschrank\*\* |
 | 19 | Technikraum 2 (Informations- und Kommunikationstechnik) | 3 je Systemschrank\*\* |
@@ -842,7 +842,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **\*\*** zuzüglich der für die Verkehrswege notwendige Flächen
 
-- **\*\*\*** § 6 der Verordnung über Arbeitsstätten ([Arbeitsstättenverordnung](https://www.revosax.sachsen.de/federal_laws/61/redirect) – [ArbStättV](https://www.revosax.sachsen.de/federal_laws/61/redirect)) vom 12. August 2004 (BGBl. I S. 2179), die zuletzt durch Artikel 4 der Verordnung vom 19. Juli 2010 (BGBl. I S. 960, 965) geändert worden ist, in der jeweils geltenden Fassung
+- **\*\*\*** § 6 der Verordnung über Arbeitsstätten ([Arbeitsstättenverordnung](../../regulations/germany/arbst_ttv_2004.md) – [ArbStättV](../../regulations/germany/arbst_ttv_2004.md)) vom 12. August 2004 (BGBl. I S. 2179), die zuletzt durch Artikel 4 der Verordnung vom 19. Juli 2010 (BGBl. I S. 960, 965) geändert worden ist, in der jeweils geltenden Fassung
 
 - **4.3.2** Technikräume
 
@@ -892,7 +892,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **4.3.3.3** Lärmschutz
 
 - Lärmschutzmaßnahmen sind einzurichten und durch entsprechende Messungen vor der Inbetriebnahme und während des Regelbetriebes nachzuweisen. Folgende Normen sind mindestens zu berücksichtigen und deren Vorgaben sind einzuhalten:
-  - **1.** die Verordnung zum Schutz der Beschäftigten vor Gefährdungen durch Lärm und Vibrationen ([Lärm- und Vibrations-Arbeitsschutzverordnung](https://www.revosax.sachsen.de/federal_laws/563/redirect) – [LärmVibrationsArbSchV](https://www.revosax.sachsen.de/federal_laws/563/redirect)) vom 6. März 2007 (BGBl. I S. 261), die zuletzt durch Artikel 3 der Verordnung vom 19. Juli 2010 (BGBl. I S. 960, 964) geändert worden ist, in der jeweils geltenden Fassung;
+  - **1.** die Verordnung zum Schutz der Beschäftigten vor Gefährdungen durch Lärm und Vibrationen ([Lärm- und Vibrations-Arbeitsschutzverordnung](../../regulations/germany/l_rmvibrationsarbschv.md) – [LärmVibrationsArbSchV](../../regulations/germany/l_rmvibrationsarbschv.md)) vom 6. März 2007 (BGBl. I S. 261), die zuletzt durch Artikel 3 der Verordnung vom 19. Juli 2010 (BGBl. I S. 960, 964) geändert worden ist, in der jeweils geltenden Fassung;
   - **2.** die VDI-Richtlinie 2569 „Schallschutz und akustische Gestaltung im Büro“, Ausgabe: Januar 1990, in den jeweils geltenden Fassungen, zu beziehen über die Beuth Verlag GmbH, Berlin, und beim Deutschen Patentamt archivmäßig gesichert niedergelegt.
   - **4.3.3.4** Klimatechnik
 
@@ -1054,7 +1054,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Ergänzung der Alarmstichwörter und Alarmkategorien
 
-<table><thead><tr><th>Ergänzungsstichwort</th><th>Ergänzungskategorien</th></tr></thead><tbody><tr><td>Ergänzungsstichwort</td><td>Ergänzungskategorien</td></tr><tr><td rowSpan="3">Personengefahr</td><td>keine</td></tr><tr><td>unbekannt</td></tr><tr><td>\> 5 Personen</td></tr><tr><td rowSpan="4">Objektart</td><td>Gebäude</td></tr><tr><td>Autobahn</td></tr><tr><td>Wald</td></tr><tr><td>et cetera</td></tr><tr><td rowSpan="3">Objektnutzung</td><td>Theater</td></tr><tr><td>Betrieb nach [Störfall-Verordnung](https://www.revosax.sachsen.de/federal_laws/7/redirect)</td></tr><tr><td>et cetera</td></tr></tbody></table>
+<table><thead><tr><th>Ergänzungsstichwort</th><th>Ergänzungskategorien</th></tr></thead><tbody><tr><td>Ergänzungsstichwort</td><td>Ergänzungskategorien</td></tr><tr><td rowSpan="3">Personengefahr</td><td>keine</td></tr><tr><td>unbekannt</td></tr><tr><td>\> 5 Personen</td></tr><tr><td rowSpan="4">Objektart</td><td>Gebäude</td></tr><tr><td>Autobahn</td></tr><tr><td>Wald</td></tr><tr><td>et cetera</td></tr><tr><td rowSpan="3">Objektnutzung</td><td>Theater</td></tr><tr><td>Betrieb nach [Störfall-Verordnung](../../regulations/germany/bimschv_12_2000.md)</td></tr><tr><td>et cetera</td></tr></tbody></table>
 
 - Beim Alarmstichwort Notfallrettung werden die Alarmkategorien entsprechend Tabelle 11 zugeordnet.
 
@@ -1197,51 +1197,51 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **2** Abschnitt 1 eingefügt durch [Verordnung vom 6. Januar 2011](https://www.revosax.sachsen.de/Text.link?stid=14275) (SächsGVBl. S. 15)
 
-- **3** § 1 geändert durch [Verordnung vom 6. Januar 2011](https://www.revosax.sachsen.de/Text.link?stid=14275) (SächsGVBl. S. 15), durch [Artikel 1 der Verordnung vom 10. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15757&jabs=a1) (SächsGVBl. S. 766) und durch [Verordnung vom 5. Juni 2020](https://www.revosax.sachsen.de/vorschrift/18728) (SächsGVBl. S. 285)
+- **3** § 1 geändert durch [Verordnung vom 6. Januar 2011](https://www.revosax.sachsen.de/Text.link?stid=14275) (SächsGVBl. S. 15), durch [Artikel 1 der Verordnung vom 10. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15757&jabs=a1) (SächsGVBl. S. 766) und durch [Verordnung vom 5. Juni 2020](./sn-18728-aend-saechslrettdpvo.md) (SächsGVBl. S. 285)
 
-- **4** § 2 eingefügt durch [Artikel 1 der Verordnung vom 10. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15757&jabs=a1) (SächsGVBl. S. 766) und geändert durch [Verordnung vom 5. Juni 2020](https://www.revosax.sachsen.de/vorschrift/18728) (SächsGVBl. S. 285)
+- **4** § 2 eingefügt durch [Artikel 1 der Verordnung vom 10. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15757&jabs=a1) (SächsGVBl. S. 766) und geändert durch [Verordnung vom 5. Juni 2020](./sn-18728-aend-saechslrettdpvo.md) (SächsGVBl. S. 285)
 
-- **5** § 3 neu gefasst durch [Artikel 1 der Verordnung vom 10. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15757&jabs=a1) (SächsGVBl. S. 766) und geändert durch [Verordnung vom 5. Juni 2020](https://www.revosax.sachsen.de/vorschrift/18728) (SächsGVBl. S. 285)
+- **5** § 3 neu gefasst durch [Artikel 1 der Verordnung vom 10. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15757&jabs=a1) (SächsGVBl. S. 766) und geändert durch [Verordnung vom 5. Juni 2020](./sn-18728-aend-saechslrettdpvo.md) (SächsGVBl. S. 285)
 
-- **6** § 4 neu gefasst durch [Artikel 1 der Verordnung vom 10. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15757&jabs=a1) (SächsGVBl. S. 766) und geändert durch [Verordnung vom 5. Juni 2020](https://www.revosax.sachsen.de/vorschrift/18728) (SächsGVBl. S. 285)
+- **6** § 4 neu gefasst durch [Artikel 1 der Verordnung vom 10. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15757&jabs=a1) (SächsGVBl. S. 766) und geändert durch [Verordnung vom 5. Juni 2020](./sn-18728-aend-saechslrettdpvo.md) (SächsGVBl. S. 285)
 
-- **7** § 5 neu gefasst durch [Artikel 1 der Verordnung vom 10. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15757&jabs=a1) (SächsGVBl. S. 766) und geändert durch [Verordnung vom 5. Juni 2020](https://www.revosax.sachsen.de/vorschrift/18728) (SächsGVBl. S. 285)
+- **7** § 5 neu gefasst durch [Artikel 1 der Verordnung vom 10. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15757&jabs=a1) (SächsGVBl. S. 766) und geändert durch [Verordnung vom 5. Juni 2020](./sn-18728-aend-saechslrettdpvo.md) (SächsGVBl. S. 285)
 
-- **8** § 6 neu gefasst durch [Artikel 1 der Verordnung vom 10. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15757&jabs=a1) (SächsGVBl. S. 766) und geändert durch [Verordnung vom 5. Juni 2020](https://www.revosax.sachsen.de/vorschrift/18728) (SächsGVBl. S. 285)
+- **8** § 6 neu gefasst durch [Artikel 1 der Verordnung vom 10. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15757&jabs=a1) (SächsGVBl. S. 766) und geändert durch [Verordnung vom 5. Juni 2020](./sn-18728-aend-saechslrettdpvo.md) (SächsGVBl. S. 285)
 
-- **9** § 7 neu gefasst durch [Artikel 1 der Verordnung vom 10. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15757&jabs=a1) (SächsGVBl. S. 766), geändert durch [Verordnung vom 18. Dezember 2014](https://www.revosax.sachsen.de/Text.link?stid=30725) (SächsGVBl. 2015 S. 3) und durch [Verordnung vom 5. Juni 2020](https://www.revosax.sachsen.de/vorschrift/18728) (SächsGVBl. S. 285)
+- **9** § 7 neu gefasst durch [Artikel 1 der Verordnung vom 10. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15757&jabs=a1) (SächsGVBl. S. 766), geändert durch [Verordnung vom 18. Dezember 2014](https://www.revosax.sachsen.de/Text.link?stid=30725) (SächsGVBl. 2015 S. 3) und durch [Verordnung vom 5. Juni 2020](./sn-18728-aend-saechslrettdpvo.md) (SächsGVBl. S. 285)
 
-- **10** § 8 geändert durch [Verordnung vom 18. Dezember 2014](https://www.revosax.sachsen.de/Text.link?stid=30725) (SächsGVBl. 2015 S. 3) und durch [Verordnung vom 5. Juni 2020](https://www.revosax.sachsen.de/vorschrift/18728) (SächsGVBl. S. 285)
+- **10** § 8 geändert durch [Verordnung vom 18. Dezember 2014](https://www.revosax.sachsen.de/Text.link?stid=30725) (SächsGVBl. 2015 S. 3) und durch [Verordnung vom 5. Juni 2020](./sn-18728-aend-saechslrettdpvo.md) (SächsGVBl. S. 285)
 
-- **11** § 9 geändert durch [Verordnung vom 24. Januar 2008](../../state-laws/germany/sn-11531-gesetz-zum-bilgenentwaesserungsverband-staatsvertrag.md) (SächsGVBl. S. 79), durch [Verordnung vom 18. Dezember 2014](https://www.revosax.sachsen.de/Text.link?stid=30725) (SächsGVBl. 2015 S. 3) und durch [Verordnung vom 5. Juni 2020](https://www.revosax.sachsen.de/vorschrift/18728) (SächsGVBl. S. 285)
+- **11** § 9 geändert durch [Verordnung vom 24. Januar 2008](../../state-laws/germany/sn-11531-gesetz-zum-bilgenentwaesserungsverband-staatsvertrag.md) (SächsGVBl. S. 79), durch [Verordnung vom 18. Dezember 2014](https://www.revosax.sachsen.de/Text.link?stid=30725) (SächsGVBl. 2015 S. 3) und durch [Verordnung vom 5. Juni 2020](./sn-18728-aend-saechslrettdpvo.md) (SächsGVBl. S. 285)
 
-- **12** § 10 neu gefasst durch [Artikel 1 der Verordnung vom 10. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15757&jabs=a1) (SächsGVBl. S. 766) und geändert durch [Verordnung vom 5. Juni 2020](https://www.revosax.sachsen.de/vorschrift/18728) (SächsGVBl. S. 285)
+- **12** § 10 neu gefasst durch [Artikel 1 der Verordnung vom 10. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15757&jabs=a1) (SächsGVBl. S. 766) und geändert durch [Verordnung vom 5. Juni 2020](./sn-18728-aend-saechslrettdpvo.md) (SächsGVBl. S. 285)
 
-- **13** § 11 geändert durch [Artikel 1 der Verordnung vom 10. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15757&jabs=a1) (SächsGVBl. S. 766), durch [Verordnung vom 18. Dezember 2014](https://www.revosax.sachsen.de/Text.link?stid=30725) (SächsGVBl. 2015 S. 3) und durch [Verordnung vom 5. Juni 2020](https://www.revosax.sachsen.de/vorschrift/18728) (SächsGVBl. S. 285)
+- **13** § 11 geändert durch [Artikel 1 der Verordnung vom 10. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15757&jabs=a1) (SächsGVBl. S. 766), durch [Verordnung vom 18. Dezember 2014](https://www.revosax.sachsen.de/Text.link?stid=30725) (SächsGVBl. 2015 S. 3) und durch [Verordnung vom 5. Juni 2020](./sn-18728-aend-saechslrettdpvo.md) (SächsGVBl. S. 285)
 
 - **14** § 12 geändert durch [Verordnung vom 24. Januar 2008](../../state-laws/germany/sn-11531-gesetz-zum-bilgenentwaesserungsverband-staatsvertrag.md) (SächsGVBl. S. 79) und durch [Artikel 1 der Verordnung vom 10. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15757&jabs=a1) (SächsGVBl. S. 766)
 
-- **15** § 13 neu gefasst durch [Artikel 1 der Verordnung vom 10. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15757&jabs=a1) (SächsGVBl. S. 766), geändert durch [Verordnung vom 18. Dezember 2014](https://www.revosax.sachsen.de/Text.link?stid=30725) (SächsGVBl. 2015 S. 3) und durch [Verordnung vom 5. Juni 2020](https://www.revosax.sachsen.de/vorschrift/18728) (SächsGVBl. S. 285)
+- **15** § 13 neu gefasst durch [Artikel 1 der Verordnung vom 10. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15757&jabs=a1) (SächsGVBl. S. 766), geändert durch [Verordnung vom 18. Dezember 2014](https://www.revosax.sachsen.de/Text.link?stid=30725) (SächsGVBl. 2015 S. 3) und durch [Verordnung vom 5. Juni 2020](./sn-18728-aend-saechslrettdpvo.md) (SächsGVBl. S. 285)
 
-- **16** § 14 geändert durch [Artikel 1 der Verordnung vom 10. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15757&jabs=a1) (SächsGVBl. S. 766), durch [Artikel 2 der Verordnung vom 19. April 2013](https://www.revosax.sachsen.de/Text.link?stid=15921&jabs=a2) (SächsGVBl. S. 239), durch [Verordnung vom 18. Dezember 2014](https://www.revosax.sachsen.de/Text.link?stid=30725) (SächsGVBl. 2015 S. 3) und durch [Verordnung vom 5. Juni 2020](https://www.revosax.sachsen.de/vorschrift/18728) (SächsGVBl. S. 285)
+- **16** § 14 geändert durch [Artikel 1 der Verordnung vom 10. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15757&jabs=a1) (SächsGVBl. S. 766), durch [Artikel 2 der Verordnung vom 19. April 2013](https://www.revosax.sachsen.de/Text.link?stid=15921&jabs=a2) (SächsGVBl. S. 239), durch [Verordnung vom 18. Dezember 2014](https://www.revosax.sachsen.de/Text.link?stid=30725) (SächsGVBl. 2015 S. 3) und durch [Verordnung vom 5. Juni 2020](./sn-18728-aend-saechslrettdpvo.md) (SächsGVBl. S. 285)
 
 - **17** §§ 13 bis 16 eingefügt durch [Verordnung vom 24. Januar 2008](../../state-laws/germany/sn-11531-gesetz-zum-bilgenentwaesserungsverband-staatsvertrag.md) (SächsGVBl. S. 79)
 
 - **18** Abschnitt 2 inkl. §§ 17 bis 20 eingefügt durch [Verordnung vom 6. Januar 2011](https://www.revosax.sachsen.de/Text.link?stid=14275) (SächsGVBl. S. 15)
 
-- **19** § 17 geändert durch [Verordnung vom 5. Juni 2020](https://www.revosax.sachsen.de/vorschrift/18728) (SächsGVBl. S. 285) und durch [Verordnung vom 6. Februar 2025](https://www.revosax.sachsen.de/vorschrift/21162) (SächsGVBl. S. 97)
+- **19** § 17 geändert durch [Verordnung vom 5. Juni 2020](./sn-18728-aend-saechslrettdpvo.md) (SächsGVBl. S. 285) und durch [Verordnung vom 6. Februar 2025](./sn-21162-aend-saechslrettdpvo.md) (SächsGVBl. S. 97)
 
-- **20** § 18 geändert durch [Artikel 1 der Verordnung vom 10. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15757&jabs=a1) (SächsGVBl. S. 766), durch [Verordnung vom 18. Dezember 2014](https://www.revosax.sachsen.de/Text.link?stid=30725) (SächsGVBl. 2015 S. 3) und durch [Verordnung vom 5. Juni 2020](https://www.revosax.sachsen.de/vorschrift/18728) (SächsGVBl. S. 285)
+- **20** § 18 geändert durch [Artikel 1 der Verordnung vom 10. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15757&jabs=a1) (SächsGVBl. S. 766), durch [Verordnung vom 18. Dezember 2014](https://www.revosax.sachsen.de/Text.link?stid=30725) (SächsGVBl. 2015 S. 3) und durch [Verordnung vom 5. Juni 2020](./sn-18728-aend-saechslrettdpvo.md) (SächsGVBl. S. 285)
 
 - **21** § 19 geändert durch [Artikel 1 der Verordnung vom 10. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15757&jabs=a1) (SächsGVBl. S. 766)
 
-- **22** § 20 geändert durch [Artikel 1 der Verordnung vom 10. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15757&jabs=a1) (SächsGVBl. S. 766), durch [Verordnung vom 18. Dezember 2014](https://www.revosax.sachsen.de/Text.link?stid=30725) (SächsGVBl. 2015 S. 3) und durch [Verordnung vom 5. Juni 2020](https://www.revosax.sachsen.de/vorschrift/18728) (SächsGVBl. S. 285)
+- **22** § 20 geändert durch [Artikel 1 der Verordnung vom 10. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15757&jabs=a1) (SächsGVBl. S. 766), durch [Verordnung vom 18. Dezember 2014](https://www.revosax.sachsen.de/Text.link?stid=30725) (SächsGVBl. 2015 S. 3) und durch [Verordnung vom 5. Juni 2020](./sn-18728-aend-saechslrettdpvo.md) (SächsGVBl. S. 285)
 
 - **23** Abschnitt 3 eingefügt, bisherige §§ 16 bis 19 werden §§ 20 bis 23 (neu §§ 21 bis 24) durch [Verordnung vom 6. Januar 2011](https://www.revosax.sachsen.de/Text.link?stid=14275) (SächsGVBl. S. 15)
 
 - **24** § 21 geändert durch [Verordnung vom 22. Juli 2009](https://www.revosax.sachsen.de/Text.link?stid=13214) (SächsGVBl. S. 472), durch [Artikel 16 der Verordnung vom 1. März 2012](../../state-guidelines/germany/sn-15178-festsetzung-nsg-geisingberg.md) (SächsGVBl. S. 173, 178) und durch [Verordnung vom 18. Dezember 2014](https://www.revosax.sachsen.de/Text.link?stid=30725) (SächsGVBl. 2015 S. 3)
 
-- **25** § 23 neu gefasst durch [Verordnung vom 5. Juni 2020](https://www.revosax.sachsen.de/vorschrift/18728) (SächsGVBl. S. 285) und geändert durch [Verordnung vom 6. Februar 2025](https://www.revosax.sachsen.de/vorschrift/21162) (SächsGVBl. S. 97)
+- **25** § 23 neu gefasst durch [Verordnung vom 5. Juni 2020](./sn-18728-aend-saechslrettdpvo.md) (SächsGVBl. S. 285) und geändert durch [Verordnung vom 6. Februar 2025](./sn-21162-aend-saechslrettdpvo.md) (SächsGVBl. S. 97)
 
 - **26** Anlage 1 geändert durch [Artikel 1 der Verordnung vom 10. Dezember 2012](https://www.revosax.sachsen.de/Text.link?stid=15757&jabs=a1) (SächsGVBl. S. 766) und durch [Verordnung vom 18. Dezember 2014](https://www.revosax.sachsen.de/Text.link?stid=30725) (SächsGVBl. 2015 S. 3)
 

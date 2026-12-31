@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Das Land Sachsen-Anhalt, <br/>der Freistaat Sachsen <br/>und <br/>der Freistaat Thüringen
 
-- schließen vorbehaltlich der Zustimmung ihrer verfassungsmäßig berufenen Organe auf der Grundlage des § 689 Abs. 3 Satz 4 [ZPO](https://www.revosax.sachsen.de/federal_laws/492/redirect) folgenden Staatsvertrag:
+- schließen vorbehaltlich der Zustimmung ihrer verfassungsmäßig berufenen Organe auf der Grundlage des § 689 Abs. 3 Satz 4 [ZPO](../../laws/germany/zpo.md) folgenden Staatsvertrag:
 
 ### Artikel 1
 

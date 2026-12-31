@@ -18,20 +18,20 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Vom 9. Dezember 2022
 
-- Auf Grund des § 94 Absatz 4 Satz 3 des [Neunten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect) vom 23. Dezember 2016 (BGBl. I S. 3234), verordnet die Staatsregierung:
+- Auf Grund des § 94 Absatz 4 Satz 3 des [Neunten Buches Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md) vom 23. Dezember 2016 (BGBl. I S. 3234), verordnet die Staatsregierung:
 
 ### § 1 Mitglieder
 
-- **(1)** Als Vertreterinnen oder Vertreter der Träger der Eingliederungshilfe entsenden in die Arbeitsgemeinschaft nach § 94 Absatz 4 des [Neunten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect)
+- **(1)** Als Vertreterinnen oder Vertreter der Träger der Eingliederungshilfe entsenden in die Arbeitsgemeinschaft nach § 94 Absatz 4 des [Neunten Buches Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md)
   - **1.** der Kommunale Sozialverband Sachsen zwei Mitglieder und
   - **2.** die weiteren Träger der Eingliederungshilfe gemeinsam zwei Mitglieder.
-- **(2)** Als Vertreterinnen oder Vertreter der Leistungserbringer entsenden in die Arbeitsgemeinschaft nach § 94 Absatz 4 des [Neunten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect)
+- **(2)** Als Vertreterinnen oder Vertreter der Leistungserbringer entsenden in die Arbeitsgemeinschaft nach § 94 Absatz 4 des [Neunten Buches Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md)
   - **1.** die Liga der Freien Wohlfahrtspflege in Sachsen gemeinsam zwei Mitglieder,
   - **2.** die im Freistaat Sachsen tätigen Verbände der privaten Leistungserbringer gemeinsam ein Mitglied und
   - **3.** der Lebenshilfe Sachsen e. V. ein Mitglied.
-- **(3)** Als Vertreterinnen oder Vertreter der Verbände für Menschen mit Behinderungen entsendet der Landesbeirat für Inklusion drei Mitglieder in die Arbeitsgemeinschaft nach § 94 Absatz 4 des [Neunten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect).
-- **(4)** Die oder der Landesbeauftragte für Inklusion der Menschen mit Behinderungen ist Mitglied der Arbeitsgemeinschaft nach § 94 Absatz 4 des [Neunten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect).
-- **(5)** Das Staatsministerium für Soziales und Gesellschaftlichen Zusammenhalt entsendet vier Mitglieder in die Arbeitsgemeinschaft nach § 94 Absatz 4 des [Neunten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect).
+- **(3)** Als Vertreterinnen oder Vertreter der Verbände für Menschen mit Behinderungen entsendet der Landesbeirat für Inklusion drei Mitglieder in die Arbeitsgemeinschaft nach § 94 Absatz 4 des [Neunten Buches Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md).
+- **(4)** Die oder der Landesbeauftragte für Inklusion der Menschen mit Behinderungen ist Mitglied der Arbeitsgemeinschaft nach § 94 Absatz 4 des [Neunten Buches Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md).
+- **(5)** Das Staatsministerium für Soziales und Gesellschaftlichen Zusammenhalt entsendet vier Mitglieder in die Arbeitsgemeinschaft nach § 94 Absatz 4 des [Neunten Buches Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md).
 - **(6)** <sup>1</sup>Für den Verhinderungsfall ist für jedes Mitglied jeweils eine ständige Vertreterin oder ein ständiger Vertreter zu bestellen. <sup>2</sup>Neubestellungen sind gegenüber der Geschäftsstelle anzuzeigen.
 
 ### § 2 Sitzungen

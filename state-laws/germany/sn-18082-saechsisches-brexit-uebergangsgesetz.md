@@ -38,5 +38,5 @@ generated_by: "pipeline/germany/saxony.py"
 - Der Landtagspräsident<br/>Dr. Matthias Rößler
 - Der Ministerpräsident<br/>Michael Kretschmer
 - Chef der Staatskanzlei und<br/>Staatsminister für Bundes- und Europaangelegenheiten<br/>Oliver Schenk
-  - **1** § 1 geändert durch [Gesetz vom 8. April 2020](https://www.revosax.sachsen.de/vorschrift/18665) (SächsGVBl. S. 178)
+  - **1** § 1 geändert durch [Gesetz vom 8. April 2020](./sn-18665-aend-saechsbrexitueg.md) (SächsGVBl. S. 178)
   - **2** in Kraft: 1. Februar 2020 (siehe [Bekanntmachung vom 3. Februar 2020](../../state-guidelines/germany/sn-18586-bek-ik-saechsbrexitueg.md) \[SächsGVBl. S. 28\])

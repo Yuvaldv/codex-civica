@@ -21,12 +21,12 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## I. Allgemeines
 
-- Die Hege von Schalenwild, insbesondere von Rot-, Dam- und Muffelwild, ist nur in geeigneten Lebensräumen mit artgerechter Naturausstattung zulässig. Bei der Bejagung von regionalen Populationen des Schalenwildes sind ein natürlicher Altersaufbau und ein ausgeglichenes Geschlechterverhältnis anzustreben. Die Abschusspläne sind, sofern das Hegeziel gemäß § 1 Abs. 2 des [Bundesjagdgesetzes](https://www.revosax.sachsen.de/federal_laws/116/redirect)  erreicht ist, an den Maßgaben der Ziffer IV auszurichten, im Übrigen nach den örtlichen Verhältnissen, zum Beispiel in Gebieten mit Vorkommen von Wölfen oder übermäßigen Wildschäden, entsprechend zu modifizieren (§ 21 [Bundesjagdgesetz](https://www.revosax.sachsen.de/federal_laws/116/redirect), § 21   [SächsJagdG](https://www.revosax.sachsen.de/Text.link?stid=15429&jabs=p21)).
+- Die Hege von Schalenwild, insbesondere von Rot-, Dam- und Muffelwild, ist nur in geeigneten Lebensräumen mit artgerechter Naturausstattung zulässig. Bei der Bejagung von regionalen Populationen des Schalenwildes sind ein natürlicher Altersaufbau und ein ausgeglichenes Geschlechterverhältnis anzustreben. Die Abschusspläne sind, sofern das Hegeziel gemäß § 1 Abs. 2 des [Bundesjagdgesetzes](../../laws/germany/bjagdg.md)  erreicht ist, an den Maßgaben der Ziffer IV auszurichten, im Übrigen nach den örtlichen Verhältnissen, zum Beispiel in Gebieten mit Vorkommen von Wölfen oder übermäßigen Wildschäden, entsprechend zu modifizieren (§ 21 [Bundesjagdgesetz](../../laws/germany/bjagdg.md), § 21   [SächsJagdG](https://www.revosax.sachsen.de/Text.link?stid=15429&jabs=p21)).
 
 ## II. Abschussplanung bei Rot-, Dam- und Muffelwild
 
 - Grundlagen für die Bewertung der eingereichten Abschusspläne sind insbesondere:
-  - **a)** die Analyse der Streckenergebnisse vergangener Dreijahreszeiträume unter Beachtung von § 1 Abs. 2 [Bundesjagdgesetz](https://www.revosax.sachsen.de/federal_laws/116/redirect),
+  - **a)** die Analyse der Streckenergebnisse vergangener Dreijahreszeiträume unter Beachtung von § 1 Abs. 2 [Bundesjagdgesetz](../../laws/germany/bjagdg.md),
   - **b)** die Wildschadenssituation und die Ergebnisse der Forstlichen Gutachten,
   - **c)** der Mindestbestand der Wildvorkommen zur Erhaltung der Art in den regionalen Populationen,
   - **d)** die Lage der Wildeinstandsgebiete,
@@ -39,7 +39,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## III. Abschusskontrolle bei Reh- und Schwarzwild
 
-- Zur Überwachung der Reh- und Schwarzwildstrecken sind die Streckenmeldungen jeweils für das zurückliegende Jagdjahr auszuwerten. Weicht das Streckenergebnis wesentlich von den anteiligen Abschussvorgaben nach Ziffer IV ab oder werden übermäßige Wildschäden bekannt, ist die Notwendigkeit behördlicher Maßnahmen, insbesondere nach § 27 [Bundesjagdgesetz](https://www.revosax.sachsen.de/federal_laws/116/redirect), zu prüfen.
+- Zur Überwachung der Reh- und Schwarzwildstrecken sind die Streckenmeldungen jeweils für das zurückliegende Jagdjahr auszuwerten. Weicht das Streckenergebnis wesentlich von den anteiligen Abschussvorgaben nach Ziffer IV ab oder werden übermäßige Wildschäden bekannt, ist die Notwendigkeit behördlicher Maßnahmen, insbesondere nach § 27 [Bundesjagdgesetz](../../laws/germany/bjagdg.md), zu prüfen.
 
 ## IV. Altersklassen und anteiliger Abschuss bei regionalen Schalenwildpopulationen
 

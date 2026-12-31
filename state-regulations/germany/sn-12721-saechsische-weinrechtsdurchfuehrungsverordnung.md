@@ -36,14 +36,14 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 1  Zuständigkeiten
 
 - **(1)** Zuständige Behörde oder Stelle im Sinne
-  - **1.** des § 6 Absatz 1 Satz 1, § 6a Absatz 1 und 3, § 7c Absatz 1 Satz 5, § 7d Absatz 2, § 7e Absatz 1 und 2, § 11 Absatz 1 Satz 3 und Absatz 3 Satz 1, § 22 Absatz 1 Nummer 3 sowie § 22a Absatz 2 Satz 1 des [Weingesetzes](https://www.revosax.sachsen.de/federal_laws/434/redirect),
-  - **2.** der [Weinverordnung](https://www.revosax.sachsen.de/federal_laws/436/redirect),
-  - **3.** des § 29 Absatz 1 der [Wein-Überwachungsverordnung](https://www.revosax.sachsen.de/federal_laws/435/redirect),
-  - **4.** des § 1 Absatz 2 Nummer 2 der [Verordnung über die Gewährung von Förderungen für Maßnahmen im Sektor Wein](https://www.revosax.sachsen.de/federal_laws/1177/redirect)
+  - **1.** des § 6 Absatz 1 Satz 1, § 6a Absatz 1 und 3, § 7c Absatz 1 Satz 5, § 7d Absatz 2, § 7e Absatz 1 und 2, § 11 Absatz 1 Satz 3 und Absatz 3 Satz 1, § 22 Absatz 1 Nummer 3 sowie § 22a Absatz 2 Satz 1 des [Weingesetzes](../../laws/germany/weing_1994.md),
+  - **2.** der [Weinverordnung](../../regulations/germany/weinv_1995.md),
+  - **3.** des § 29 Absatz 1 der [Wein-Überwachungsverordnung](http://www.gesetze-im-internet.de/wein_v_1995/),
+  - **4.** des § 1 Absatz 2 Nummer 2 der [Verordnung über die Gewährung von Förderungen für Maßnahmen im Sektor Wein](https://www.gesetze-im-internet.de/weinf_gewv/BJNR1300B0023.html)
 - ist das Landesamt für Umwelt, Landwirtschaft und Geologie.
 - **(2)** Zuständig für die Durchsetzung der Maßnahmen nach Artikel 46 der Delegierten Verordnung (EU) 2018/273 der Kommission vom 11. Dezember 2017 zur Ergänzung der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates hinsichtlich des Genehmigungssystems für Rebpflanzungen, der Weinbaukartei, der Begleitdokumente und der Zertifizierung, der Ein- und Ausgangsregister, der obligatorischen Meldungen, Mitteilungen und Veröffentlichung der mitgeteilten Informationen und zur Ergänzung der Verordnung (EU) Nr. 1306/2013 des Europäischen Parlaments und des Rates in Bezug auf die diesbezüglichen Kontrollen und Sanktionen sowie zur Änderung der Verordnungen (EG) Nr. 555/2008, (EG) Nr. 606/2009 und (EG) Nr. 607/2009 der Kommission und zur Aufhebung der Verordnung (EG) Nr. 436/2009 und der Delegierten Verordnung (EU) 2015/560 der Kommission (ABl. L 58 vom 28.2.2018, S. 1, L 120 vom 8.5.2019, S. 34), die durch die Delegierte Verordnung (EU) 2019/840 vom 12. März 2019 (ABl. L 138 vom 24.5.2019, S. 74) geändert worden ist, in der jeweils geltenden Fassung, ist das Landesamt für Umwelt, Landwirtschaft und Geologie.
-- **(3)** Zuständige Stelle im Sinne von § 1 Absatz 4 Satz 2, § 7 Absatz 9 Satz 2, § 22 Absatz 1 bis 4, § 23 Nummer 2 und § 30 Absatz 1 der [Wein-Überwachungsverordnung](https://www.revosax.sachsen.de/federal_laws/435/redirect) ist die Landesuntersuchungsanstalt für das Gesundheits- und Veterinärwesen Sachsen.
-- **(4)** Zuständige Stelle im Sinne von § 2 Absatz 1 Satz 1, § 3 Absatz 1 Satz 1 und § 12 Absatz 1 Satz 1, 2 und 5 der [Wein-Überwachungsverordnung](https://www.revosax.sachsen.de/federal_laws/435/redirect) ist die Landesdirektion Sachsen.
+- **(3)** Zuständige Stelle im Sinne von § 1 Absatz 4 Satz 2, § 7 Absatz 9 Satz 2, § 22 Absatz 1 bis 4, § 23 Nummer 2 und § 30 Absatz 1 der [Wein-Überwachungsverordnung](http://www.gesetze-im-internet.de/wein_v_1995/) ist die Landesuntersuchungsanstalt für das Gesundheits- und Veterinärwesen Sachsen.
+- **(4)** Zuständige Stelle im Sinne von § 2 Absatz 1 Satz 1, § 3 Absatz 1 Satz 1 und § 12 Absatz 1 Satz 1, 2 und 5 der [Wein-Überwachungsverordnung](http://www.gesetze-im-internet.de/wein_v_1995/) ist die Landesdirektion Sachsen.
 - **(5)** Sofern nicht anders geregelt, ist zuständige Behörde oder Stelle im Sinne dieser Verordnung das Landesamt für Umwelt, Landwirtschaft und Geologie.<sup>1</sup>
 
 ### § 2  Anbaugebiet (zu § 3 Absatz 4 des Weingesetzes)
@@ -75,14 +75,14 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 6  Rebsortenverzeichnis (zu § 8 des Weingesetzes)
 
-- **(1)** Zur Herstellung von Wein sind die nach dem [Saatgutverkehrsgesetz](https://www.revosax.sachsen.de/federal_laws/339/redirect) in der Fassung der Bekanntmachung vom 16. Juli 2004 (BGBl. I S. 1673), das zuletzt durch Artikel 1 des Gesetzes vom 20. Dezember 2016 (BGBl. I S. 3041) geändert worden ist, in der jeweils geltenden Fassung, zugelassenen und in der jeweils gültigen Liste im Blatt für Sortenwesen, Sonderheft Sortenregister, veröffentlichten sowie die in Anlage 3 genannten Rebsorten zugelassen.
+- **(1)** Zur Herstellung von Wein sind die nach dem [Saatgutverkehrsgesetz](../../laws/germany/saatverkg_1985.md) in der Fassung der Bekanntmachung vom 16. Juli 2004 (BGBl. I S. 1673), das zuletzt durch Artikel 1 des Gesetzes vom 20. Dezember 2016 (BGBl. I S. 3041) geändert worden ist, in der jeweils geltenden Fassung, zugelassenen und in der jeweils gültigen Liste im Blatt für Sortenwesen, Sonderheft Sortenregister, veröffentlichten sowie die in Anlage 3 genannten Rebsorten zugelassen.
 - **(2)** Die Aufnahme einer neuen Rebsorte in die Anlage 3 erfolgt nach einem erfolgreich abgeschlossenen und unter Beachtung von Artikel 3 Absatz 2 Unterabsatz 1 der Delegierten Verordnung (EU) 2018/273 durchgeführten Versuch.<sup>5</sup>
 
 ### § 7  Hektarertrag, Übermengen (zu § 9 Absatz 2 Satz 1 und § 12 Absatz 3 Satz 1 Nummer 3 und 4 sowie Satz 2 in Verbindung mit Satz 1 Nummer 5 des Weingesetzes)
 
 - **(1)** Für das Anbaugebiet und das Landweingebiet wird der Hektarertrag auf 80 Hektoliter Wein festgesetzt.
 - **(2)** Weinbaubetriebe, die ihre gesamte Ernte als Weintrauben oder Traubenmost an andere abgeben und nicht über eigene betriebliche Verarbeitungsmöglichkeiten für diese Erzeugnisse verfügen, dürfen Mengen, die den Gesamthektarertrag übersteigen, an andere abgeben.
-- **(3)** <sup>1</sup>Bei Winzergenossenschaften und Erzeugerorganisationen im Sinne von § 1 Absatz 1 Nummer 1 Buchstabe a des [Agrarorganisationen-und-Lieferketten-Gesetzes](https://www.revosax.sachsen.de/federal_laws/1157/redirect) in der Fassung der Bekanntmachung vom 24. August 2021 (BGBl. I S. 4036), das zuletzt durch Artikel 2 Absatz 21 des Gesetzes vom 20. Dezember 2022 (BGBl. I S. 2752) geändert worden ist, in der jeweils geltenden Fassung, die nach § 2 Absatz 1 der [Agrarorganisationen-und-Lieferketten-Verordnung](https://www.revosax.sachsen.de/federal_laws/1161/redirect) vom 11. Oktober 2021 (BGBl. I S. 4655), die durch Artikel 2 der Verordnung vom 9. März 2023 (BGBl. 2023 I Nr. 61) geändert worden ist, in der jeweils geltenden Fassung, anerkannt sind und Erzeugergemeinschaften, deren Anerkennung gemäß § 58 Absatz 1 des [Agrarorganisationen-und-Lieferketten-Gesetzes](https://www.revosax.sachsen.de/federal_laws/1157/redirect) fortbesteht, gelten alle im Anbaugebiet und Landweingebiet gelegenen Rebflächen von Weinbaubetrieben, die ihre gesamte Ernte als Weintrauben oder Traubenmost abzuliefern haben, als ein Betrieb im Sinne der §§ 9 bis 11 und § 12 Absatz 3 Satz 1 Nummer 3 des [Weingesetzes](https://www.revosax.sachsen.de/federal_laws/434/redirect). <sup>2</sup>Satz 1 findet nur für Rebflächen Anwendung, die innerhalb eines Bereiches belegen sind.
+- **(3)** <sup>1</sup>Bei Winzergenossenschaften und Erzeugerorganisationen im Sinne von § 1 Absatz 1 Nummer 1 Buchstabe a des [Agrarorganisationen-und-Lieferketten-Gesetzes](../../laws/germany/agrarmsg.md) in der Fassung der Bekanntmachung vom 24. August 2021 (BGBl. I S. 4036), das zuletzt durch Artikel 2 Absatz 21 des Gesetzes vom 20. Dezember 2022 (BGBl. I S. 2752) geändert worden ist, in der jeweils geltenden Fassung, die nach § 2 Absatz 1 der [Agrarorganisationen-und-Lieferketten-Verordnung](../../regulations/germany/agrarolkv.md) vom 11. Oktober 2021 (BGBl. I S. 4655), die durch Artikel 2 der Verordnung vom 9. März 2023 (BGBl. 2023 I Nr. 61) geändert worden ist, in der jeweils geltenden Fassung, anerkannt sind und Erzeugergemeinschaften, deren Anerkennung gemäß § 58 Absatz 1 des [Agrarorganisationen-und-Lieferketten-Gesetzes](../../laws/germany/agrarmsg.md) fortbesteht, gelten alle im Anbaugebiet und Landweingebiet gelegenen Rebflächen von Weinbaubetrieben, die ihre gesamte Ernte als Weintrauben oder Traubenmost abzuliefern haben, als ein Betrieb im Sinne der §§ 9 bis 11 und § 12 Absatz 3 Satz 1 Nummer 3 des [Weingesetzes](../../laws/germany/weing_1994.md). <sup>2</sup>Satz 1 findet nur für Rebflächen Anwendung, die innerhalb eines Bereiches belegen sind.
 - **(4)** Anstelle der Destillation darf der Wein unter Aufsicht der zuständigen Behörde nachweisbar als Wirtschaftsdünger auf landwirtschaftlichen Böden aufgebracht werden, sofern die zu destillierende Menge Wein im Weinbaubetrieb 1 000 Liter nicht übersteigt.<sup>6</sup>
 
 ### § 8  Qualitätswein, Prädikatswein, Qualitätslikörwein b. A., Qualitätsperlwein b. A. und Sekt b. A. (zu § 17 Absatz 3 und 4 des Weingesetzes, § 23 Absatz 2 der Weinverordnung)
@@ -94,14 +94,14 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 9  Betriebsnummer (zu § 22 Absatz 3 Nummer 3 und § 24 Absatz 5 Nummer 1 des Weingesetzes)
 
-- **(1)** Weinerzeuger, die keinen Qualitätswein herstellen, haben vor Beginn der Herstellung von Landwein oder von Wein ohne geschützte Ursprungsbezeichnung oder geschützte geographische Angabe, bei dem die Angabe des Erntejahres nach Artikel 120 Absatz 1 Buchstabe a der Verordnung (EU) Nr. 1308/2013 (Jahrgangswein) oder die Angabe einer oder mehrerer Rebsorten nach Artikel 120 Absatz 1 Buchstabe b der Verordnung (EU) Nr. 1308/2013 (Rebsortenwein) in die Kennzeichnung aufgenommen werden soll, bei der zuständigen Stelle eine Betriebsnummer gemäß § 26 Absatz 1 Satz 2 Nummer 1 der [Weinverordnung](https://www.revosax.sachsen.de/federal_laws/436/redirect) zu beantragen.
-- **(2)** Betriebe, denen eine Betriebsnummer nach § 26 Absatz 1 Satz 2 Nummer 1 der [Weinverordnung](https://www.revosax.sachsen.de/federal_laws/436/redirect) zugeteilt wurde, sind anerkannte und ermächtigte Erzeuger im Sinne von Artikel 12 Absatz 3 der Durchführungsverordnung (EU) 2018/274 der Kommission vom 11. Dezember 2017 mit Durchführungsvorschriften zur Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates hinsichtlich des Genehmigungssystems für Rebpflanzungen, der Zertifizierung, der Ein- und Ausgangsregister, der obligatorischen Meldungen und Mitteilungen sowie mit Durchführungsvorschriften zur Verordnung (EU) Nr. 1306/2013 des Europäischen Parlaments und des Rates hinsichtlich der einschlägigen Kontrollen und zur Aufhebung der Durchführungsverordnung (EU) 2015/561 der Kommission (ABl. L 58 vom 28.2.2018, S. 60), in der jeweils geltenden Fassung.<sup>8</sup>
+- **(1)** Weinerzeuger, die keinen Qualitätswein herstellen, haben vor Beginn der Herstellung von Landwein oder von Wein ohne geschützte Ursprungsbezeichnung oder geschützte geographische Angabe, bei dem die Angabe des Erntejahres nach Artikel 120 Absatz 1 Buchstabe a der Verordnung (EU) Nr. 1308/2013 (Jahrgangswein) oder die Angabe einer oder mehrerer Rebsorten nach Artikel 120 Absatz 1 Buchstabe b der Verordnung (EU) Nr. 1308/2013 (Rebsortenwein) in die Kennzeichnung aufgenommen werden soll, bei der zuständigen Stelle eine Betriebsnummer gemäß § 26 Absatz 1 Satz 2 Nummer 1 der [Weinverordnung](../../regulations/germany/weinv_1995.md) zu beantragen.
+- **(2)** Betriebe, denen eine Betriebsnummer nach § 26 Absatz 1 Satz 2 Nummer 1 der [Weinverordnung](../../regulations/germany/weinv_1995.md) zugeteilt wurde, sind anerkannte und ermächtigte Erzeuger im Sinne von Artikel 12 Absatz 3 der Durchführungsverordnung (EU) 2018/274 der Kommission vom 11. Dezember 2017 mit Durchführungsvorschriften zur Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates hinsichtlich des Genehmigungssystems für Rebpflanzungen, der Zertifizierung, der Ein- und Ausgangsregister, der obligatorischen Meldungen und Mitteilungen sowie mit Durchführungsvorschriften zur Verordnung (EU) Nr. 1306/2013 des Europäischen Parlaments und des Rates hinsichtlich der einschlägigen Kontrollen und zur Aufhebung der Durchführungsverordnung (EU) 2015/561 der Kommission (ABl. L 58 vom 28.2.2018, S. 60), in der jeweils geltenden Fassung.<sup>8</sup>
 
 ### § 10  Landwein (zu § 22 Absatz 3 des Weingesetzes)
 
 - **(1)** Zur Herstellung von Landwein sind die in § 6 Absatz 1 genannten Rebsorten geeignet.
 - **(2)** Der natürliche Mindestalkoholgehalt wird auf 5,9 Volumenprozent (50 Grad Oechsle) festgesetzt.
-- **(3)** <sup>1</sup>Das Inverkehrbringen von Landwein ist der zuständigen Behörde schriftlich oder elektronisch anzuzeigen. <sup>2</sup>Die Anzeige muss einen Untersuchungsbefund, der mindestens die in der Anlage 10 der [Weinverordnung](https://www.revosax.sachsen.de/federal_laws/436/redirect) genannten Angaben umfasst, enthalten. <sup>3</sup>Trifft die zuständige Behörde innerhalb von zwei Wochen nach Eingang der Anzeige keine Entscheidung, darf der Landwein in Verkehr gebracht werden.
+- **(3)** <sup>1</sup>Das Inverkehrbringen von Landwein ist der zuständigen Behörde schriftlich oder elektronisch anzuzeigen. <sup>2</sup>Die Anzeige muss einen Untersuchungsbefund, der mindestens die in der Anlage 10 der [Weinverordnung](../../regulations/germany/weinv_1995.md) genannten Angaben umfasst, enthalten. <sup>3</sup>Trifft die zuständige Behörde innerhalb von zwei Wochen nach Eingang der Anzeige keine Entscheidung, darf der Landwein in Verkehr gebracht werden.
 - **(4)** Werden bei Erzeugnissen im Rahmen der amtlichen Weinüberwachung sensorische Auffälligkeiten festgestellt, erfolgt eine Untersuchung der flüchtigen Säure.
 - **(5)** Die Kontrolle der Produktspezifikationen von Landwein wird von der zuständigen Behörde auf Basis der Angaben der Erzeuger aus
   - **1.** den Begleitdokumenten nach Kapitel IV,
@@ -128,7 +128,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 14  Buchführung (zu § 11 Absatz 1 Satz 2, § 12 Absatz 2 und § 13 Absatz 2 Satz 2 der Wein-Überwachungsverordnung)
 
-- **(1)** § 11 Absatz 1 Satz 1 der [Wein-Überwachungsverordnung](https://www.revosax.sachsen.de/federal_laws/435/redirect) gilt unter den dort genannten Voraussetzungen auch für selbst erzeugten Traubenmost und Wein.
+- **(1)** § 11 Absatz 1 Satz 1 der [Wein-Überwachungsverordnung](http://www.gesetze-im-internet.de/wein_v_1995/) gilt unter den dort genannten Voraussetzungen auch für selbst erzeugten Traubenmost und Wein.
 - **(2)** <sup>1</sup>Moderne Buchführungsverfahren nach Artikel 38 Absatz 1 Unterabsatz 1 Buchstabe c der Verordnung (EG) Nr. 436/2009 werden auf Antrag genehmigt, wenn
   - **1.** die Buchungen in Konten- und Journalform vorgenommen werden,
   - **2.** nach abgefüllten und nicht abgefüllten Erzeugnissen und Lagerbehältniskonten sowie nach Behandlungsstoffkonten unterschieden wird,
@@ -136,12 +136,12 @@ generated_by: "pipeline/germany/saxony.py"
   - **4.** die verwendeten Systeme über eine passwortkontrollierte Zugriffsmöglichkeit verfügen und
   - **5.** die Datensicherung für die Aufbewahrung von fünf Jahren gewährleistet ist.
 - <sup>2</sup>Dem Antrag auf Genehmigung ist eine ausführliche Beschreibung des Buchführungsverfahrens beizufügen.
-- **(3)** <sup>1</sup>Bei der Analysenbuchführung auf der Grundlage automatisierter Datenverarbeitung müssen die verwendeten Systeme über passwortkontrollierte Zugangsberechtigungen, mindestens zwei Validierungsebenen und die Funktion zur Protokollierung von Datenänderungen für alle Dateneinträge verfügen. <sup>2</sup>Die abschließende Validierung der Angaben nach § 13 Absatz 1 Satz 2 Nummer 1 bis 4 der Wein-Überwachungsverordnung ersetzt die Anforderung von § 13 Absatz 1 Satz 2 Nummer 5 der [Wein-Überwachungsverordnung](https://www.revosax.sachsen.de/federal_laws/435/redirect). <sup>3</sup>Die Datensicherung hat während der Aufbewahrungsfrist gemäß § 13 Absatz 3 der [Wein-Überwachungsverordnung](https://www.revosax.sachsen.de/federal_laws/435/redirect) so zu erfolgen, dass ein direkter, schneller Zugriff, die Lesbarkeit und die ordnungsgemäße Aufbewahrung gewährleistet sind.
+- **(3)** <sup>1</sup>Bei der Analysenbuchführung auf der Grundlage automatisierter Datenverarbeitung müssen die verwendeten Systeme über passwortkontrollierte Zugangsberechtigungen, mindestens zwei Validierungsebenen und die Funktion zur Protokollierung von Datenänderungen für alle Dateneinträge verfügen. <sup>2</sup>Die abschließende Validierung der Angaben nach § 13 Absatz 1 Satz 2 Nummer 1 bis 4 der Wein-Überwachungsverordnung ersetzt die Anforderung von § 13 Absatz 1 Satz 2 Nummer 5 der [Wein-Überwachungsverordnung](http://www.gesetze-im-internet.de/wein_v_1995/). <sup>3</sup>Die Datensicherung hat während der Aufbewahrungsfrist gemäß § 13 Absatz 3 der [Wein-Überwachungsverordnung](http://www.gesetze-im-internet.de/wein_v_1995/) so zu erfolgen, dass ein direkter, schneller Zugriff, die Lesbarkeit und die ordnungsgemäße Aufbewahrung gewährleistet sind.
 - **(4)** Die Analysenbuchführung auf der Grundlage automatisierter Datenverarbeitung wird auf Antrag des Anwenders von der zuständigen Behörde genehmigt, wenn das Buchführungsverfahren die Anforderungen, die allgemein an eine Buchführung gestellt werden und die Voraussetzungen nach Absatz 3 erfüllt.
 
 ### § 15  Begleitpapier
 
-- Die zur Ausstellung des Begleitpapiers verpflichtete Person hat in dem Begleitpapier neben den nach der Verordnung (EG) Nr. 436/2009 und nach der [Wein-Überwachungsverordnung](https://www.revosax.sachsen.de/federal_laws/435/redirect) erforderlichen Angaben auch die jeweilige Lieferschein- und Rechnungsnummer anzugeben sowie spätestens am Tag nach dem Beginn der Beförderung zwei Kopien des Begleitpapiers der für den Verladeort zuständigen Stelle zuzuleiten.
+- Die zur Ausstellung des Begleitpapiers verpflichtete Person hat in dem Begleitpapier neben den nach der Verordnung (EG) Nr. 436/2009 und nach der [Wein-Überwachungsverordnung](http://www.gesetze-im-internet.de/wein_v_1995/) erforderlichen Angaben auch die jeweilige Lieferschein- und Rechnungsnummer anzugeben sowie spätestens am Tag nach dem Beginn der Beförderung zwei Kopien des Begleitpapiers der für den Verladeort zuständigen Stelle zuzuleiten.
 
 ### § 16  Meldungen zu Erntemengen und Bestand (zu § 12 Absatz 3 Satz 1 Nummer 5 des Weingesetzes, § 14 Absatz 1 und § 29 Absatz 3 der Wein-Überwachungsverordnung)
 
@@ -182,7 +182,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **1.** einem Verzeichnis der Namen der Lagen und Bereiche,
   - **2.** Flurkarten, aus denen die Flurstücke und Flurstücksnummern sowie der Name und die Abgrenzung der Lage ersichtlich sind und
   - **3.** Karten, aus denen die Abgrenzung und Namen der Bereiche und Lagen ersichtlich sind.
-- <sup>2</sup>In das Verzeichnis nach Satz 1 Nummer 1 können ergänzend zu den Namen der Lagen die Namen kleinerer geografischer Einheiten im Sinne von § 23 Absatz 1 Nummer 2 des [Weingesetzes](https://www.revosax.sachsen.de/federal_laws/434/redirect) eingetragen werden.
+- <sup>2</sup>In das Verzeichnis nach Satz 1 Nummer 1 können ergänzend zu den Namen der Lagen die Namen kleinerer geografischer Einheiten im Sinne von § 23 Absatz 1 Nummer 2 des [Weingesetzes](../../laws/germany/weing_1994.md) eingetragen werden.
 - **(3)** Die Grenzen der Lagen sind durch öffentliche Straßen, fließende oder stehende Gewässer oder durch Flurstücksgrenzen zu bilden.
 - **(4)** Lagennamen können auf Antrag nach Anhörung der in § 21 Absatz 1 genannten Verbände sowie der Gemeinden und Landkreise, über deren Gebiet sich die Lage erstreckt, von der zuständigen Behörde eingetragen, geändert oder gelöscht werden.
 - **(5)** Antragsberechtigt sind
@@ -197,35 +197,35 @@ generated_by: "pipeline/germany/saxony.py"
 - **(8)** Wird ein Lagenname in das Register gemäß Artikel 104 der Verordnung (EU) Nr. 1308/2013 eingetragen, ist er von Amts wegen zu löschen.
 - **(9)** Die zuständige Behörde macht die Änderungen der Weinbergsrolle im Sächsischen Amtsblatt bekannt.
 - **(10)** Für Bereiche gelten die Absätze 3 bis 8 entsprechend mit der Maßgabe, dass der Antrag keine Angaben zur Gleichwertigkeit der Weine enthalten muss.
-- **(11)** Für kleinere geografische Einheiten im Sinne von § 23 Absatz 1 Nummer 2 des [Weingesetzes](https://www.revosax.sachsen.de/federal_laws/434/redirect) gelten die Absätze 3 bis 8 entsprechend.
+- **(11)** Für kleinere geografische Einheiten im Sinne von § 23 Absatz 1 Nummer 2 des [Weingesetzes](../../laws/germany/weing_1994.md) gelten die Absätze 3 bis 8 entsprechend.
 
 ### § 21  Sachverständigenausschuss (zu § 23 Absatz 4 Nummer 2 und Absatz 5 des Weingesetzes)
 
 - **(1)** <sup>1</sup>Die zuständige Behörde errichtet den Sachverständigenausschuss, regelt seine Tätigkeit in einer Geschäftsordnung und nimmt die Geschäftsführung wahr. <sup>2</sup>Der Sachverständigenausschuss besteht aus einem Vorsitzenden und drei ehrenamtlichen Gutachtern. <sup>3</sup>Die Weinbauverbände und der Deutsche Wetterdienst können der zuständigen Behörde geeignete Personen für den Sachverständigenausschuss vorschlagen.
 - **(2)** <sup>1</sup>Die Mitglieder des Sachverständigenausschusses werden für die Dauer von fünf Jahren berufen. <sup>2</sup>Scheidet ein Mitglied vorzeitig aus, ist ein Nachfolger für die restliche Amtsdauer zu berufen. <sup>3</sup>Die Mitglieder können aus wichtigem Grund von der zuständigen Behörde abberufen werden.
-- **(3)** Der Sachverständigenausschuss wird vor der Abgabe einer Stellungnahme nach § 22c Absatz 3 des [Weingesetzes](https://www.revosax.sachsen.de/federal_laws/434/redirect) und vor der Änderung der Weinbergsrolle hinsichtlich einer Lage oder eines Bereiches angehört.
+- **(3)** Der Sachverständigenausschuss wird vor der Abgabe einer Stellungnahme nach § 22c Absatz 3 des [Weingesetzes](../../laws/germany/weing_1994.md) und vor der Änderung der Weinbergsrolle hinsichtlich einer Lage oder eines Bereiches angehört.
 
 ### § 21a Schutzgemeinschaft (zu § 22g Absatz 1 Satz 1 des Weingesetzes)
 
 - <sup>1</sup>Für das Anbaugebiet und für das Landweingebiet erkennt die zuständige Behörde auf Antrag eine Organisation zur Verwaltung der herkunftsgeschützten Weinnamen
   - **1.** geschützte Ursprungsbezeichnung (g.U.) „Sachsen“ und
   - **2.** geschützte geographische Angabe (g.g.A.) „Sächsischer Landwein“
-- an, wenn diese hinreichend repräsentativ im Sinne von § 22g Absatz 3 Satz 2 bis 5 des [Weingesetzes](https://www.revosax.sachsen.de/federal_laws/434/redirect) ist. <sup>2</sup>Mit dem Antrag ist die Satzung und ein Mitgliederverzeichnis vorzulegen, aus dem erkennbar ist, dass die Organisation die in Satz 1 genannten Voraussetzungen erfüllt. <sup>3</sup>Die Organisation hat der zuständigen Behörde Satzungsänderungen und eine Unterschreitung der in § 22g Absatz 3 Satz 2 des [Weingesetzes](https://www.revosax.sachsen.de/federal_laws/434/redirect) genannten Anerkennungsvoraussetzungen unverzüglich anzuzeigen.<sup>14</sup>
+- an, wenn diese hinreichend repräsentativ im Sinne von § 22g Absatz 3 Satz 2 bis 5 des [Weingesetzes](../../laws/germany/weing_1994.md) ist. <sup>2</sup>Mit dem Antrag ist die Satzung und ein Mitgliederverzeichnis vorzulegen, aus dem erkennbar ist, dass die Organisation die in Satz 1 genannten Voraussetzungen erfüllt. <sup>3</sup>Die Organisation hat der zuständigen Behörde Satzungsänderungen und eine Unterschreitung der in § 22g Absatz 3 Satz 2 des [Weingesetzes](../../laws/germany/weing_1994.md) genannten Anerkennungsvoraussetzungen unverzüglich anzuzeigen.<sup>14</sup>
 
 ### § 22  Auszeichnungen (zu § 24 Absatz 4 Nummer 1 des Weingesetzes)
 
-- Als Auszeichnung im Sinne von § 30 Absatz 2 Nummer 1 Buchstabe b der [Weinverordnung](https://www.revosax.sachsen.de/federal_laws/436/redirect) werden für jahrgangs- und sortentypische Qualitätsweine, Prädikatsweine, Qualitätsperlweine b. A. und Sekte b. A. die vom Weinbauverband Sachsen e. V. für diese Erzeugnisse verliehenen Goldenen, Silbernen und Bronzenen Preise anerkannt.
+- Als Auszeichnung im Sinne von § 30 Absatz 2 Nummer 1 Buchstabe b der [Weinverordnung](../../regulations/germany/weinv_1995.md) werden für jahrgangs- und sortentypische Qualitätsweine, Prädikatsweine, Qualitätsperlweine b. A. und Sekte b. A. die vom Weinbauverband Sachsen e. V. für diese Erzeugnisse verliehenen Goldenen, Silbernen und Bronzenen Preise anerkannt.
 
 ### § 23  Ordnungswidrigkeiten (zu § 50 Absatz 2 Nummer 4 des Weingesetzes und § 68 Absatz 1 Nummer 3 Buchstabe a des Pflanzenschutzgesetzes)
 
-- **(1)** Ordnungswidrig im Sinne von § 50 Absatz 2 Nummer 4 des [Weingesetzes](https://www.revosax.sachsen.de/federal_laws/434/redirect) handelt, wer vorsätzlich oder fahrlässig
+- **(1)** Ordnungswidrig im Sinne von § 50 Absatz 2 Nummer 4 des [Weingesetzes](../../laws/germany/weing_1994.md) handelt, wer vorsätzlich oder fahrlässig
   - **1.** entgegen § 4 Absatz 1 eine Wiederbepflanzung vornimmt,
   - **2.** entgegen § 15 die Kopien des Begleitpapiers nicht oder nicht rechtzeitig der für den Verladeort zuständigen Stelle zuleitet,
   - **3.** entgegen § 16 Absatz 1 vorgenommene Rodungen, Wiederbepflanzungen oder Neuanpflanzungen nicht, nicht rechtzeitig, nicht richtig oder nicht vollständig meldet,
   - **4.** die in § 16 Absatz 2 Satz 1 und Absatz 3 genannten Meldungen nicht, nicht richtig, nicht fristgerecht oder nicht vollständig erstattet,
   - **5.** entgegen § 16 Absatz 4 das Herbstbuch nicht nach dem Muster der Anlage 6 führt oder
   - **6.** entgegen § 18 Absatz 2 eine fällige Abgabe nicht entrichtet.
-- **(2)** Ordnungswidrig im Sinne von § 68 Absatz 1 Nummer 3 Buchstabe a des [Pflanzenschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/864/redirect) handelt, wer vorsätzlich oder fahrlässig
+- **(2)** Ordnungswidrig im Sinne von § 68 Absatz 1 Nummer 3 Buchstabe a des [Pflanzenschutzgesetzes](../../laws/germany/pflschg_2012.md) handelt, wer vorsätzlich oder fahrlässig
   - **1.** entgegen § 19 Absatz 1 Pflanzungen vornimmt,
   - **2.** ohne die Genehmigung nach § 19 Absatz 2 Pfropf- oder Wurzelreben herstellt oder in Verkehr bringt oder
   - **3.** einer vollziehbaren Anordnung nach § 19 Absatz 3 Satz 2 zuwiderhandelt.
@@ -245,18 +245,18 @@ generated_by: "pipeline/germany/saxony.py"
 - [Anlage 5](https://www.revosax.sachsen.de/attachments/26994)
 
 - [Anlage 6](https://www.revosax.sachsen.de/attachments/26995)
-  - **1** § 1 geändert durch [Verordnung vom 5. Januar 2021](https://www.revosax.sachsen.de/vorschrift/18990) (SächsGVBl. S. 155) und durch [Verordnung vom 15. Juli 2024](https://www.revosax.sachsen.de/vorschrift/20937) (SächsGVBl. S. 655)
-  - **2** § 3 geändert durch [Verordnung vom 5. Januar 2021](https://www.revosax.sachsen.de/vorschrift/18990) (SächsGVBl. S. 155) und durch [Verordnung vom 15. Juli 2024](https://www.revosax.sachsen.de/vorschrift/20937) (SächsGVBl. S. 655)
+  - **1** § 1 geändert durch [Verordnung vom 5. Januar 2021](./sn-18990-aend-saechsweinrdvo.md) (SächsGVBl. S. 155) und durch [Verordnung vom 15. Juli 2024](./sn-20937-aend-saechsweinrdvo.md) (SächsGVBl. S. 655)
+  - **2** § 3 geändert durch [Verordnung vom 5. Januar 2021](./sn-18990-aend-saechsweinrdvo.md) (SächsGVBl. S. 155) und durch [Verordnung vom 15. Juli 2024](./sn-20937-aend-saechsweinrdvo.md) (SächsGVBl. S. 655)
   - **3** § 4 geändert durch [Artikel 16 der Verordnung vom 4. November 2026](https://www.revosax.sachsen.de/vorschrift/21706#a16) (SächsGVBl. S. 379)
   - **4** § 5 geändert durch [Artikel 16 der Verordnung vom 4. November 2026](https://www.revosax.sachsen.de/vorschrift/21706#a16) (SächsGVBl. S. 379)
-  - **5** § 6 geändert durch [Verordnung vom 5. Januar 2021](https://www.revosax.sachsen.de/vorschrift/18990) (SächsGVBl. S. 155)
-  - **6** § 7 geändert durch [Verordnung vom 5. Januar 2021](https://www.revosax.sachsen.de/vorschrift/18990) (SächsGVBl. S. 155) und durch [Verordnung vom 15. Juli 2024](https://www.revosax.sachsen.de/vorschrift/20937) (SächsGVBl. S. 655)
-  - **7** § 8 geändert durch [Verordnung vom 9. August 2016](https://www.revosax.sachsen.de/vorschrift/16979) (SächsGVBl. S. 337)
-  - **8** § 9 geändert durch [Verordnung vom 5. Januar 2021](https://www.revosax.sachsen.de/vorschrift/18990) (SächsGVBl. S. 155)
-  - **9** § 10 geändert durch [Verordnung vom 5. Januar 2021](https://www.revosax.sachsen.de/vorschrift/18990) (SächsGVBl. S. 155) und durch [Artikel 16 der Verordnung vom 4. November 2026](https://www.revosax.sachsen.de/vorschrift/21706#a16) (SächsGVBl. S. 379)
-  - **10** § 11 geändert durch [Verordnung vom 5. Januar 2021](https://www.revosax.sachsen.de/vorschrift/18990) (SächsGVBl. S. 155) und durch [Artikel 16 der Verordnung vom 4. November 2026](https://www.revosax.sachsen.de/vorschrift/21706#a16) (SächsGVBl. S. 379)
-  - **11** § 12 geändert durch [Verordnung vom 15. Juli 2024](https://www.revosax.sachsen.de/vorschrift/20937) (SächsGVBl. S. 655)
-  - **12** § 16 geändert durch [Verordnung vom 5. Januar 2021](https://www.revosax.sachsen.de/vorschrift/18990) (SächsGVBl. S. 155) und durch [Verordnung vom 15. Juli 2024](https://www.revosax.sachsen.de/vorschrift/20937) (SächsGVBl. S. 655)
-  - **13** § 18 geändert durch [Verordnung vom 5. Januar 2021](https://www.revosax.sachsen.de/vorschrift/18990) (SächsGVBl. S. 155)
-  - **14** § 21a eingefügt durch [Verordnung vom 5. Januar 2021](https://www.revosax.sachsen.de/vorschrift/18990) (SächsGVBl. S. 155)
-  - **15** Anlage 2 aufgehoben durch [Verordnung vom 9. August 2016](https://www.revosax.sachsen.de/vorschrift/16979) (SächsGVBl. S. 337)
+  - **5** § 6 geändert durch [Verordnung vom 5. Januar 2021](./sn-18990-aend-saechsweinrdvo.md) (SächsGVBl. S. 155)
+  - **6** § 7 geändert durch [Verordnung vom 5. Januar 2021](./sn-18990-aend-saechsweinrdvo.md) (SächsGVBl. S. 155) und durch [Verordnung vom 15. Juli 2024](./sn-20937-aend-saechsweinrdvo.md) (SächsGVBl. S. 655)
+  - **7** § 8 geändert durch [Verordnung vom 9. August 2016](./sn-16979-aend-saechsweinrdvo.md) (SächsGVBl. S. 337)
+  - **8** § 9 geändert durch [Verordnung vom 5. Januar 2021](./sn-18990-aend-saechsweinrdvo.md) (SächsGVBl. S. 155)
+  - **9** § 10 geändert durch [Verordnung vom 5. Januar 2021](./sn-18990-aend-saechsweinrdvo.md) (SächsGVBl. S. 155) und durch [Artikel 16 der Verordnung vom 4. November 2026](https://www.revosax.sachsen.de/vorschrift/21706#a16) (SächsGVBl. S. 379)
+  - **10** § 11 geändert durch [Verordnung vom 5. Januar 2021](./sn-18990-aend-saechsweinrdvo.md) (SächsGVBl. S. 155) und durch [Artikel 16 der Verordnung vom 4. November 2026](https://www.revosax.sachsen.de/vorschrift/21706#a16) (SächsGVBl. S. 379)
+  - **11** § 12 geändert durch [Verordnung vom 15. Juli 2024](./sn-20937-aend-saechsweinrdvo.md) (SächsGVBl. S. 655)
+  - **12** § 16 geändert durch [Verordnung vom 5. Januar 2021](./sn-18990-aend-saechsweinrdvo.md) (SächsGVBl. S. 155) und durch [Verordnung vom 15. Juli 2024](./sn-20937-aend-saechsweinrdvo.md) (SächsGVBl. S. 655)
+  - **13** § 18 geändert durch [Verordnung vom 5. Januar 2021](./sn-18990-aend-saechsweinrdvo.md) (SächsGVBl. S. 155)
+  - **14** § 21a eingefügt durch [Verordnung vom 5. Januar 2021](./sn-18990-aend-saechsweinrdvo.md) (SächsGVBl. S. 155)
+  - **15** Anlage 2 aufgehoben durch [Verordnung vom 9. August 2016](./sn-16979-aend-saechsweinrdvo.md) (SächsGVBl. S. 337)

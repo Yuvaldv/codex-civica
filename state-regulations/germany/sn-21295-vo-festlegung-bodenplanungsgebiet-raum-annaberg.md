@@ -25,9 +25,9 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Diese Verordnung legt ein Gebiet im Raum Annaberg fest, in welchem flächenhaft schädliche Bodenveränderungen auftreten, und regelt gebietsbezogene Maßnahmen und Anforderungen des Bodenschutzes.
 - **(2)** Keine Anwendung findet die Verordnung auf
-  - **a)** Altlasten nach § 2 Absatz 5 des [Bundes-Bodenschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/1021/redirect) vom 17. März 1998 (BGBl. I S. 502), das zuletzt durch Artikel 7 des Gesetzes vom 25. Februar 2021 (BGBl. I S. 306) geändert worden ist,
-  - **b)** altlastenverdächtige Flächen nach § 2 Absatz 6 <br/>des [Bundes-Bodenschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/1021/redirect),
-  - **c)** Verdachtsflächen nach § 2 Absatz 4 des Bundes-Bodenschutzgesetzes und Flächen mit schädlichen Bodenveränderungen nach § 2 Absatz 3 des [Bundes-Bodenschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/1021/redirect), soweit deren Belastung nicht durch die Schadstoffe Arsen, Blei oder Cadmium hervorgerufen worden ist,
+  - **a)** Altlasten nach § 2 Absatz 5 des [Bundes-Bodenschutzgesetzes](../../laws/germany/bbodschg.md) vom 17. März 1998 (BGBl. I S. 502), das zuletzt durch Artikel 7 des Gesetzes vom 25. Februar 2021 (BGBl. I S. 306) geändert worden ist,
+  - **b)** altlastenverdächtige Flächen nach § 2 Absatz 6 <br/>des [Bundes-Bodenschutzgesetzes](../../laws/germany/bbodschg.md),
+  - **c)** Verdachtsflächen nach § 2 Absatz 4 des Bundes-Bodenschutzgesetzes und Flächen mit schädlichen Bodenveränderungen nach § 2 Absatz 3 des [Bundes-Bodenschutzgesetzes](../../laws/germany/bbodschg.md), soweit deren Belastung nicht durch die Schadstoffe Arsen, Blei oder Cadmium hervorgerufen worden ist,
   - **d)** Errichtung von technischen Bauwerken nach der Ersatzbaustoffverordnung.
 
 ### § 2 Begriffsbestimmungen
@@ -38,11 +38,11 @@ generated_by: "pipeline/germany/saxony.py"
   - **2.** Beurteilungswerte:
     - stoff- und nutzungsbezogene Werte zur Gefährdungsabschätzung im Direktpfad Boden – Mensch, in die regionalspezifisch abgeleitete statistische Kennwerte der Resorptionsverfügbarkeit eingehen;
   - **3.** Boden:
-    - die obere Schicht der Erdkruste, soweit sie Träger der in § 2 Absatz 2 des [Bundes-Bodenschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/1021/redirect) genannten Bodenfunktionen ist, einschließlich der flüssigen Bestandteile (Bodenlösung) und der gasförmigen Bestandteile (Bodenluft), ohne Grundwasser und Gewässerbetten;
+    - die obere Schicht der Erdkruste, soweit sie Träger der in § 2 Absatz 2 des [Bundes-Bodenschutzgesetzes](../../laws/germany/bbodschg.md) genannten Bodenfunktionen ist, einschließlich der flüssigen Bestandteile (Bodenlösung) und der gasförmigen Bestandteile (Bodenluft), ohne Grundwasser und Gewässerbetten;
   - **4.** Bodenmaterial:
     - Bodenmaterial im Sinne dieser Verordnung ist Material aus dem Oberboden, dem Unterboden oder dem Untergrund, das ausgehoben, abgeschoben, abgetragen wird oder wurde;
   - **5.** Empfehlungswerte:
-    - Gehalte beziehungsweise Gehaltsbereiche an Arsen, Blei und Cadmium im Boden, welche bei Unterschreitung die Einhaltung oder bei darüber liegenden Konzentrationen die Überschreitung der Höchstgehalte an Kontaminanten der Lebensmittel- beziehungsweise [Futtermittelverordnung](https://www.revosax.sachsen.de/federal_laws/188/redirect) mit hoher Wahrscheinlichkeit erwarten lassen;
+    - Gehalte beziehungsweise Gehaltsbereiche an Arsen, Blei und Cadmium im Boden, welche bei Unterschreitung die Einhaltung oder bei darüber liegenden Konzentrationen die Überschreitung der Höchstgehalte an Kontaminanten der Lebensmittel- beziehungsweise [Futtermittelverordnung](../../regulations/germany/futtmv_1981.md) mit hoher Wahrscheinlichkeit erwarten lassen;
   - **6.** Nutzgärten:
     - Hausgarten-, Kleingarten- und sonstige Gartenflächen, die zum Anbau von Nahrungspflanzen genutzt werden;
   - **7.** Industrie- und Gewerbegrundstücke:
@@ -50,7 +50,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **8.** mineralische Fremdbestandteile:
     - mineralische Bestandteile im Bodenmaterial, die keine natürlichen Bodenausgangssubstrate sind, insbesondere Beton, Ziegel, Keramik, Bauschutt, Straßenaufbruch und Schlacke;
   - **9.** Oberboden:
-    - Oberboden im Sinne dieser Verordnung ist der obere Teil des Mineralbodens, der einen der jeweiligen Bodenbildung entsprechenden Anteil an Humus und Bodenorganismen enthält und der sich meist durch dunklere Bodenfarbe vom Unterboden abhebt, in der Regel Ah-, Aa-, Al-, Ac- und Ap-Horizonte; die organischen O- und L-Horizonte zählen zum Oberboden im Sinne dieser Verordnung; bildet die oberste durchwurzelbare Bodenschicht; Mutterboden im Sinne des § 202 des [Baugesetzbuches](https://www.revosax.sachsen.de/federal_laws/77/redirect) entspricht dem Oberboden;
+    - Oberboden im Sinne dieser Verordnung ist der obere Teil des Mineralbodens, der einen der jeweiligen Bodenbildung entsprechenden Anteil an Humus und Bodenorganismen enthält und der sich meist durch dunklere Bodenfarbe vom Unterboden abhebt, in der Regel Ah-, Aa-, Al-, Ac- und Ap-Horizonte; die organischen O- und L-Horizonte zählen zum Oberboden im Sinne dieser Verordnung; bildet die oberste durchwurzelbare Bodenschicht; Mutterboden im Sinne des § 202 des [Baugesetzbuches](../../laws/germany/bbaug.md) entspricht dem Oberboden;
   - **10.** Perzentil:
     - ist eine statistische Kennzahl. Es ist der Prozentsatz der Werte einer Verteilung, der \</= einem bestimmten Wert ist;
   - **11.** Schadstoffe:
@@ -66,7 +66,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 3 Festlegung als Bodenplanungsgebiet
 
-- **(1)** Die in § 4 näher bezeichneten Flächen auf dem Gebiet des Landkreises Erzgebirgskreis werden als Bodenplanungsgebiet im Sinne von § 21 Absatz 3 des [Bundes-Bodenschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/1021/redirect) und § 14 des Sächsischen Kreislaufwirtschafts- und Bodenschutzgesetzes festgelegt.
+- **(1)** Die in § 4 näher bezeichneten Flächen auf dem Gebiet des Landkreises Erzgebirgskreis werden als Bodenplanungsgebiet im Sinne von § 21 Absatz 3 des [Bundes-Bodenschutzgesetzes](../../laws/germany/bbodschg.md) und § 14 des Sächsischen Kreislaufwirtschafts- und Bodenschutzgesetzes festgelegt.
 - **(2)** Das Bodenplanungsgebiet führt die Bezeichnung: Raum Annaberg.
 
 ### § 4 Räumlicher Bereich des Bodenplanungsgebiets
@@ -89,13 +89,13 @@ generated_by: "pipeline/germany/saxony.py"
   - **c)** Teilflächen 3 (ocker) als hinreichend bestätigt und
   - **d)** Teilflächen 4 (rot) als abschließend bestätigt.
 - Auf die Anlage 2, Tabelle 1, wird verwiesen. Innerhalb der Nutzungsarten sind Subnutzungen wie Nutzgärten oder Kinderspielflächen gesondert zu bewerten.
-- **(3)** Soweit eine standortbezogene Detailuntersuchung nach § 9 Absatz 2 des [Bundes-Bodenschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/1021/redirect) vorliegt, obliegt die Bewertung der unteren Bodenschutzbehörde, soweit keine Selbstbeteiligung nach § 2 Absatz 1 Nummer 15 der Verordnung des Sächsischen Staatsministeriums für Umwelt und Landwirtschaft über Zuständigkeiten bei der Durchführung von Vorschriften des Kreislaufwirtschafts- und Bodenschutzrechts vom 25. Juni 2019 (SächsGVBl. S. 573) gegeben ist. In diesem Fall entscheidet die obere Bodenschutzbehörde.
+- **(3)** Soweit eine standortbezogene Detailuntersuchung nach § 9 Absatz 2 des [Bundes-Bodenschutzgesetzes](../../laws/germany/bbodschg.md) vorliegt, obliegt die Bewertung der unteren Bodenschutzbehörde, soweit keine Selbstbeteiligung nach § 2 Absatz 1 Nummer 15 der Verordnung des Sächsischen Staatsministeriums für Umwelt und Landwirtschaft über Zuständigkeiten bei der Durchführung von Vorschriften des Kreislaufwirtschafts- und Bodenschutzrechts vom 25. Juni 2019 (SächsGVBl. S. 573) gegeben ist. In diesem Fall entscheidet die obere Bodenschutzbehörde.
 - **(4)** Sind Bodenversiegelung, Bodenauftrag oder Bodenaustausch oder Anpflanzung einer geschlossenen dichten, langlebigen Vegetation nicht möglich oder unzumutbar, hat der Grundstückseigentümer oder -nutzer Maßnahmen vorzunehmen, die Gefahren, erhebliche Nachteile oder erhebliche Belästigungen für den Einzelnen oder die Allgemeinheit verhindern oder vermindern, insbesondere Nutzungsanpassungen oder -änderungen in eine weniger sensible Nutzung.
 
 ### § 6 Teilflächen 4 (rot) für Maßnahmen zur Unterbrechung des Wirkungspfades Boden – Mensch
 
 - **(1)** Soweit nicht bereits erfolgt, sind zur Unterbrechung des Wirkungspfads Boden – Mensch in den Teilflächen 4 (rot) vom Grundstückseigentümer oder -nutzer Maßnahmen wie Bodenversiegelung, Bodenauftrag oder Bodenaustausch vorzunehmen. Bei künftig geplanten Nutzungen trifft diese Pflicht den Vorhabenträger.
-- **(2)** Das Erfordernis zur Durchführung von Maßnahmen kann nur durch eine standortbezogene Detailuntersuchung nach § 9 Absatz 2 des [Bundes-Bodenschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/1021/redirect) ausgeräumt werden.
+- **(2)** Das Erfordernis zur Durchführung von Maßnahmen kann nur durch eine standortbezogene Detailuntersuchung nach § 9 Absatz 2 des [Bundes-Bodenschutzgesetzes](../../laws/germany/bbodschg.md) ausgeräumt werden.
 
 ### § 7 Teilflächen 3 (ocker) für Maßnahmen zur Unterbrechung des Wirkungspfades Boden – Mensch
 
@@ -113,8 +113,8 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 10 Nutzungsbezogene Maßnahmen zur Unterbrechung des Wirkungspfades Boden – Pflanze – Mensch
 
-- **(1)** In den Karten 8.1 bis 8.6 (Grünlandnutzung) und den Karten 6.1 bis 6.6 beziehungsweise 7.1 bis 7.6 (Ackernutzung) ist eine Klassifizierung mit unterschiedlichem Untersuchungsbedarf für Lebens- und Futtermittel dargestellt. Diese erfolgt auf Grundlage der Über- oder Unterschreitung von Prüf- und Maßnahmenwerten der [Bundes-Bodenschutz- und Altlastenverordnung](https://www.revosax.sachsen.de/federal_laws/493/redirect) vom 9. Juli 2021 (BGBl. I S. 2598, 2716) sowie von Empfehlungswerten der Staatlichen Betriebsgesellschaft für Umwelt und Landwirtschaft (Anlage 2, Tabellen 5 bis 7).
-- **(2)** Für private Nutzgärten können sich aus den in Absatz 1 benannten Karten Über- beziehungsweise Unterschreitungen von Prüf- und Maßnahmenwerten der [Bundes-Bodenschutz- und Altlastenverordnung](https://www.revosax.sachsen.de/federal_laws/493/redirect) ergeben.
+- **(1)** In den Karten 8.1 bis 8.6 (Grünlandnutzung) und den Karten 6.1 bis 6.6 beziehungsweise 7.1 bis 7.6 (Ackernutzung) ist eine Klassifizierung mit unterschiedlichem Untersuchungsbedarf für Lebens- und Futtermittel dargestellt. Diese erfolgt auf Grundlage der Über- oder Unterschreitung von Prüf- und Maßnahmenwerten der [Bundes-Bodenschutz- und Altlastenverordnung](http://www.gesetze-im-internet.de/bbodschv/) vom 9. Juli 2021 (BGBl. I S. 2598, 2716) sowie von Empfehlungswerten der Staatlichen Betriebsgesellschaft für Umwelt und Landwirtschaft (Anlage 2, Tabellen 5 bis 7).
+- **(2)** Für private Nutzgärten können sich aus den in Absatz 1 benannten Karten Über- beziehungsweise Unterschreitungen von Prüf- und Maßnahmenwerten der [Bundes-Bodenschutz- und Altlastenverordnung](http://www.gesetze-im-internet.de/bbodschv/) ergeben.
 
 ### § 11 Maßnahmen zur Unterbrechung des Wirkungspfades Boden – Pflanze – Mensch in der Landwirtschaft
 
@@ -147,7 +147,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 15 Untersuchungs-, Aufzeichnungs- und Aufbewahrungspflichten
 
-- **(1)** Wer nach § 14 Absatz 1 oder Absatz 3 Satz 1 Bodenmaterial verlagert, ist von der Pflicht befreit, Untersuchungen dieses Bodenmaterials sowie des Ortes des Auf- oder Einbringens nach § 6 Absatz 5 der [Bundes-Bodenschutz- und Altlastenverordnung](https://www.revosax.sachsen.de/federal_laws/493/redirect) durchzuführen.
+- **(1)** Wer nach § 14 Absatz 1 oder Absatz 3 Satz 1 Bodenmaterial verlagert, ist von der Pflicht befreit, Untersuchungen dieses Bodenmaterials sowie des Ortes des Auf- oder Einbringens nach § 6 Absatz 5 der [Bundes-Bodenschutz- und Altlastenverordnung](http://www.gesetze-im-internet.de/bbodschv/) durchzuführen.
 - **(2)** Über die Untersuchungen nach § 14 Absatz 3 Satz 2 sowie über den Einbau des Trennelements nach § 14 Absatz 8 sind Aufzeichnungen zu führen und der unteren Bodenschutzbehörde zu Dokumentationszwecken auf Verlangen formlos mitzuteilen. Diese Mitteilung soll das Flurstück, wovon das Bodenmaterial entnommen wurde, das Flurstück, auf das es verbracht wurde, und Angaben zur Menge des verbrachten Bodenmaterials enthalten.
 
 ### § 16 Bußgeldvorschriften

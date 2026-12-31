@@ -22,7 +22,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 1
 
-- **(1)** Dem zwischen den Ländern der Bundesrepublik Deutschland abgeschlossenen [Staatsvertrag](https://www.revosax.sachsen.de/Text.link?stid=5839) über die Bestimmung aufsichtsführender Länder nach Artikel 87 Abs. 2 Satz 2 des  [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) für die Bundesrepublik Deutschland  wird zugestimmt.
+- **(1)** Dem zwischen den Ländern der Bundesrepublik Deutschland abgeschlossenen [Staatsvertrag](https://www.revosax.sachsen.de/Text.link?stid=5839) über die Bestimmung aufsichtsführender Länder nach Artikel 87 Abs. 2 Satz 2 des  [Grundgesetzes](../../laws/germany/gg.md) für die Bundesrepublik Deutschland  wird zugestimmt.
 - **(2)** Der Staatsvertrag wird nachstehend veröffentlicht.
 
 ### Artikel 2

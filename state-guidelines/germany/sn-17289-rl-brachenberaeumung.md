@@ -35,10 +35,10 @@ generated_by: "pipeline/germany/saxony.py"
 - **1.** Gefördert werden insbesondere Ausgaben für:
   - **a)** Vorbereitung der Beräumung der Brache, insbesondere Planung, etwaige Baugrunduntersuchungen sowie notwendige Aufwendungen für einen Rechtsanwalt;
   - **b)** Altlastenbehandlung, soweit
-    - **aa)** das Grundstück nicht mit einem Bescheid aus dem Altlastenfreistellungsverfahren gemäß [Umweltrahmengesetz](https://www.revosax.sachsen.de/federal_laws/406/redirect) vom 29. Juni 1990 (GBl. DDR 1990 I S. 649), das durch Artikel 12 des Gesetzes vom 22. März 1991 (BGBl. I S. 766, 1928) geändert worden ist, für die betreffende Fläche freigestellt war,
+    - **aa)** das Grundstück nicht mit einem Bescheid aus dem Altlastenfreistellungsverfahren gemäß [Umweltrahmengesetz](../../laws/germany/urag.md) vom 29. Juni 1990 (GBl. DDR 1990 I S. 649), das durch Artikel 12 des Gesetzes vom 22. März 1991 (BGBl. I S. 766, 1928) geändert worden ist, für die betreffende Fläche freigestellt war,
     - **bb)** der für die schädliche Bodenveränderung verantwortliche Verursacher nicht ermittelt oder herangezogen werden kann und
     - **cc)** der hierfür veranschlagte Ausgabenanteil deutlich unter den für die Brachenberäumung insgesamt notwendigen Ausgaben liegt.
-  - **c)** Beseitigung von Abfallablagerungen, soweit der Abfallbesitzer nicht aufgrund einer Anordnung nach § 62 des [Kreislaufwirtschaftsgesetzes](https://www.revosax.sachsen.de/federal_laws/887/redirect) vom 24. Februar 2012 (BGBl. I S. 212), das zuletzt durch Artikel 1 des Gesetzes vom 27. März 2017 (BGBl. I S. 567) geändert worden ist, in der jeweils geltenden Fassung, zur Tragung der Kosten für die Beräumung herangezogen werden kann;
+  - **c)** Beseitigung von Abfallablagerungen, soweit der Abfallbesitzer nicht aufgrund einer Anordnung nach § 62 des [Kreislaufwirtschaftsgesetzes](../../laws/germany/krwg.md) vom 24. Februar 2012 (BGBl. I S. 212), das zuletzt durch Artikel 1 des Gesetzes vom 27. März 2017 (BGBl. I S. 567) geändert worden ist, in der jeweils geltenden Fassung, zur Tragung der Kosten für die Beräumung herangezogen werden kann;
   - **d)** Abriss und Beräumung von baulichen Anlagen sowie Sicherungsmaßnahmen an Gebäuden auf benachbarten Grundstücken (Sicherungsmaßnahmen sind mit der Abbruchmaßnahme unmittelbar in Verbindung stehende dringende und unerlässliche Maßnahmen an erhaltungswürdigen Gebäuden);
   - **e)** einfache Begrünung.
 
@@ -52,11 +52,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **2.** Die Zuwendung ist zu verwenden für die Beräumung der baulichen Anlagen auf Grundstücken im Eigentum
   - **a)** der Gemeinde oder
-  - **b)** Dritter, die der Gemeinde im Rahmen des Vollzuges einer Beseitigungsduldung nach § 179 Absatz 1 Satz 1 Nummer 2 des [Baugesetzbuches](https://www.revosax.sachsen.de/federal_laws/77/redirect) in der Fassung der Bekanntmachung vom 23. September 2004 (BGBl. I S. 2414), das zuletzt durch Artikel 1 des Gesetzes vom 4. Mai 2017 (BGBl. I S. 1057) geändert worden ist, entstehen.
+  - **b)** Dritter, die der Gemeinde im Rahmen des Vollzuges einer Beseitigungsduldung nach § 179 Absatz 1 Satz 1 Nummer 2 des [Baugesetzbuches](../../laws/germany/bbaug.md) in der Fassung der Bekanntmachung vom 23. September 2004 (BGBl. I S. 2414), das zuletzt durch Artikel 1 des Gesetzes vom 4. Mai 2017 (BGBl. I S. 1057) geändert worden ist, entstehen.
 
 ## IV. Zuwendungsvoraussetzungen
 
-- **1.** Die Brache muss ihre ursprüngliche Funktion oder überwiegende Nutzung mindestens zehn Jahre vor Bewilligung verloren haben und in ihrem gegenwärtigen Zustand nicht mehr genutzt werden können. Für Brachen, die aufgrund von Hochwasserschadensereignissen entstanden sind und deren dauerhafte Beräumung der Vermeidung von künftigen Hochwasserschäden dienen und für Brachen, die aufgrund einer Duldung nach § 179 des [Baugesetzbuches](https://www.revosax.sachsen.de/federal_laws/77/redirect) beräumt werden, entfällt die Zuwendungsvoraussetzung der Nutzungsaufgabe vor mindestens zehn Jahren nach Satz 1.
+- **1.** Die Brache muss ihre ursprüngliche Funktion oder überwiegende Nutzung mindestens zehn Jahre vor Bewilligung verloren haben und in ihrem gegenwärtigen Zustand nicht mehr genutzt werden können. Für Brachen, die aufgrund von Hochwasserschadensereignissen entstanden sind und deren dauerhafte Beräumung der Vermeidung von künftigen Hochwasserschäden dienen und für Brachen, die aufgrund einer Duldung nach § 179 des [Baugesetzbuches](../../laws/germany/bbaug.md) beräumt werden, entfällt die Zuwendungsvoraussetzung der Nutzungsaufgabe vor mindestens zehn Jahren nach Satz 1.
 
 - **2.** Die zur Förderung beantragte Maßnahme muss Bestandteil eines von der Gemeinde erarbeiteten Fachteils „Brachen“ zum integrierten Stadtentwicklungskonzept oder zum integrierten gemeindlichen Entwicklungskonzept sein. Die geplante Entwicklung der Fläche muss sich daraus unmittelbar ableiten lassen.
 
@@ -67,7 +67,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **5.** Nicht zuwendungsfähig sind:
   - **a)** die Personal- und Sachausgaben der Gemeindeverwaltung;
   - **b)** Geldbeschaffungskosten und Zinsen;
-  - **c)** Umsatzsteuerbeträge, die nach § 15 des [Umsatzsteuergesetzes](https://www.revosax.sachsen.de/federal_laws/411/redirect) in der Fassung der Bekanntmachung vom 21. Februar 2005 (BGBl. I S. 386), das zuletzt durch Artikel 15 des Gesetzes vom 10. März 2017 (BGBl. I S. 420) geändert worden ist, als Vorsteuer abziehbar sind.
+  - **c)** Umsatzsteuerbeträge, die nach § 15 des [Umsatzsteuergesetzes](../../laws/germany/ustg_1980.md) in der Fassung der Bekanntmachung vom 21. Februar 2005 (BGBl. I S. 386), das zuletzt durch Artikel 15 des Gesetzes vom 10. März 2017 (BGBl. I S. 420) geändert worden ist, als Vorsteuer abziehbar sind.
 
 ## V. Art und Umfang, Höhe der Zuwendung
 
@@ -85,7 +85,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **7.** Eine Zuwendung für die Altlastenbehandlung nach Ziffer Nummer 1 Buchstabe b wird nur gewährt, wenn diese in unmittelbarem Zusammenhang mit den Maßnahmen für Abbruch, Entsiegelung oder Beräumung einer Fläche im Rahmen der Brachenberäumung stehen.
 
-- **8.** Soweit der Gemeinde zuwendungsfähige Aufwendungen im Rahmen einer Anordnung nach § 179 Absatz 1 Satz 1 Nummer 2 des [Baugesetzbuches](https://www.revosax.sachsen.de/federal_laws/77/redirect) entstehen, ist die Zuwendung unter der Auflage zu gewähren, dass die Gemeinde den vom Eigentümer zu leistenden Wertausgleich innerhalb von vier Jahren nach der Beräumung beitreibt und diesen Betrag anschließend nach Abzug von 10 Prozent (Eigenmittelanteil) an die Bewilligungsstelle abführt. Kommt die Gemeinde dem nicht nach, ist die Förderung zurückzuzahlen. Legt die Gemeinde dar, dass der Eigentümer nicht oder nicht in voller Höhe für den geschuldeten Wertausgleich aus rechtlichen oder tatsächlichen Gründen herangezogen werden konnte, verbleibt die ausgezahlte Fördersumme endgültig vollständig oder teilweise bei ihr.
+- **8.** Soweit der Gemeinde zuwendungsfähige Aufwendungen im Rahmen einer Anordnung nach § 179 Absatz 1 Satz 1 Nummer 2 des [Baugesetzbuches](../../laws/germany/bbaug.md) entstehen, ist die Zuwendung unter der Auflage zu gewähren, dass die Gemeinde den vom Eigentümer zu leistenden Wertausgleich innerhalb von vier Jahren nach der Beräumung beitreibt und diesen Betrag anschließend nach Abzug von 10 Prozent (Eigenmittelanteil) an die Bewilligungsstelle abführt. Kommt die Gemeinde dem nicht nach, ist die Förderung zurückzuzahlen. Legt die Gemeinde dar, dass der Eigentümer nicht oder nicht in voller Höhe für den geschuldeten Wertausgleich aus rechtlichen oder tatsächlichen Gründen herangezogen werden konnte, verbleibt die ausgezahlte Fördersumme endgültig vollständig oder teilweise bei ihr.
 
 ## VI. Sonstige Zuwendungsbestimmungen
 

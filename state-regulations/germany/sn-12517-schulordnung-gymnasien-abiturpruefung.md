@@ -17,7 +17,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## Verordnung des Sächsischen Staatsministeriums für Kultus über allgemeinbildende Gymnasien und die Abiturprüfung im Freistaat Sachsen (Schulordnung Gymnasien Abiturprüfung – SOGYA)
 
-- erlassen als Artikel 1 der [Verordnung<br/>des Sächsischen Staatsministeriums für Kultus<br/>zur Änderung schulrechtlicher Vorschriften über die schulische Bildung und Prüfung an allgemeinbildenden Gymnasien](https://www.revosax.sachsen.de/vorschrift/20002)
+- erlassen als Artikel 1 der [Verordnung<br/>des Sächsischen Staatsministeriums für Kultus<br/>zur Änderung schulrechtlicher Vorschriften über die schulische Bildung und Prüfung an allgemeinbildenden Gymnasien](./sn-20002-aendvo-schulrechtlicher-vorschriften.md)
 
 - Vom 30. Mai 2023
 
@@ -220,7 +220,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Schülerinnen und Schüler, die die Anforderungen nach § 6 Absatz 1 Satz 1 nicht erfüllen und die von den Eltern zur Aufnahme in die Klassenstufe 5 an einem Gymnasium angemeldet worden sind, nehmen an einer schriftlichen Leistungserhebung teil.
 - **(2)** <sup>1</sup>Die Termine für die Leistungserhebung und die Aufgaben werden jährlich landeseinheitlich von der obersten Schulaufsichtsbehörde vorgegeben. <sup>2</sup>Die Schülerinnen und Schüler legen die Leistungserhebung an den Gymnasien ab, an denen sie sich angemeldet haben. <sup>3</sup>Es ist eine schriftliche Arbeit anzufertigen, die die Fächer Deutsch, Mathematik und Sachunterricht zu gleichen Teilen berücksichtigt. <sup>4</sup>Die Arbeitszeit beträgt 60 Minuten. <sup>5</sup>An sorbischen Schulen gemäß § 4 der [Verordnung des Sächsischen Staatsministeriums für Kultus über die Arbeit an sorbischen und anderen Schulen im deutsch-sorbischen Gebiet](https://www.revosax.sachsen.de/vorschrift/3578#p4) kann die Leistungserhebung in deutscher oder sorbischer Sprache durchgeführt werden. <sup>6</sup>Die Entscheidung treffen die Eltern der Schülerin oder des Schülers.
-- **(3)** <sup>1</sup>Eine von der Schulleiterin oder dem Schulleiter bestimmte Lehrkraft des Gymnasiums korrigiert die schriftliche Arbeit nach den von der obersten Schulaufsichtsbehörde vorgegebenen Richtlinien und bewertet sie ohne Benotung. <sup>2</sup>Lehrkräfte, deren Angehörige im Sinne von § 20 Absatz 5 des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect) in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das zuletzt durch Artikel 24 Absatz 3 des Gesetzes vom 25. Juni 2021 (BGBl. I S. 2154) geändert worden ist, in der jeweils geltenden Fassung, an der Leistungserhebung teilnehmen, sind von der Durchführung der Leistungserhebung ausgeschlossen. <sup>3</sup>Das Ergebnis der Leistungserhebung wird den Eltern im Rahmen des Beratungsgespräches nach § 34 Absatz 2 Satz 2 des [Sächsischen Schulgesetzes](https://www.revosax.sachsen.de/vorschrift/4192#p34) mitgeteilt und ist die Grundlage der Empfehlung des Gymnasiums zur Fortsetzung der Ausbildung an einer Oberschule oder einem Gymnasium.
+- **(3)** <sup>1</sup>Eine von der Schulleiterin oder dem Schulleiter bestimmte Lehrkraft des Gymnasiums korrigiert die schriftliche Arbeit nach den von der obersten Schulaufsichtsbehörde vorgegebenen Richtlinien und bewertet sie ohne Benotung. <sup>2</sup>Lehrkräfte, deren Angehörige im Sinne von § 20 Absatz 5 des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md) in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das zuletzt durch Artikel 24 Absatz 3 des Gesetzes vom 25. Juni 2021 (BGBl. I S. 2154) geändert worden ist, in der jeweils geltenden Fassung, an der Leistungserhebung teilnehmen, sind von der Durchführung der Leistungserhebung ausgeschlossen. <sup>3</sup>Das Ergebnis der Leistungserhebung wird den Eltern im Rahmen des Beratungsgespräches nach § 34 Absatz 2 Satz 2 des [Sächsischen Schulgesetzes](https://www.revosax.sachsen.de/vorschrift/4192#p34) mitgeteilt und ist die Grundlage der Empfehlung des Gymnasiums zur Fortsetzung der Ausbildung an einer Oberschule oder einem Gymnasium.
 - **(4)** <sup>1</sup>Schülerinnen und Schüler, die aus wichtigem Grund an der Teilnahme an der Leistungserhebung verhindert sind, können die Leistungserhebung zu einem späteren von der obersten Schulaufsichtsbehörde bestimmten Termin nachholen. <sup>2</sup>Über das Vorliegen eines wichtigen Grundes entscheidet die Schulleiterin oder der Schulleiter.
 - **(5)** <sup>1</sup>Bei der Anmeldung am Gymnasium vereinbart dessen Schulleiterin oder Schulleiter oder eine von der Schulleiterin oder dem Schulleiter beauftragte Lehrkraft mit den Eltern schriftlich einen Termin für ein Beratungsgespräch nach § 34 Absatz 2 Satz 2 des [Sächsischen Schulgesetzes](https://www.revosax.sachsen.de/vorschrift/4192#p34). <sup>2</sup>In der schriftlichen Vereinbarung zu dem Gespräch ist auf die Folgen eines Nichterscheinens hinzuweisen. <sup>3</sup>Die Schulleiterin oder der Schulleiter oder die von ihr oder ihm bestimmte Lehrkraft erteilt im Ergebnis des Beratungsgespräches eine Empfehlung zur Fortsetzung der Ausbildung an einer Oberschule oder einem Gymnasium. <sup>4</sup>Das Ergebnis des Beratungsgespräches wird schriftlich dokumentiert.
 
@@ -375,7 +375,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(3)** Ermittlung, Beurteilung und die daraus folgende Bewertung von Leistungen liegen in der pädagogischen Verantwortung der jeweiligen Fachlehrkraft.
 - **(4)** Für Schülerinnen und Schüler,
   - **1.** die einen sonderpädagogischen Förderbedarf haben und lernzielgleich inklusiv unterrichtet werden,
-  - **2.** die im Sinne von § 2 Absatz 1 des [Neunten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect) behindert sind oder
+  - **2.** die im Sinne von § 2 Absatz 1 des [Neunten Buches Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md) behindert sind oder
   - **3.** die eine festgestellte Teilleistungsschwäche aufweisen,
 - legt die Fachlehrkraft im Einvernehmen mit der Schulleiterin oder dem Schulleiter und unter Berücksichtigung der jeweiligen Beeinträchtigung der Schülerin oder des Schülers Maßnahmen zur Organisation und Gestaltung der Leistungsermittlung fest, ohne die Anforderungen qualitativ zu verändern.
 - **(5)** Grundlage der Leistungsbewertung sind alle von der Schülerin oder dem Schüler im Zusammenhang mit dem Unterricht erbrachten schriftlichen, mündlichen und praktischen Leistungen.
@@ -814,7 +814,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **7.** Herbeiführung einer Entscheidung der Schulaufsichtsbehörde in Ausnahmesituationen, insbesondere wenn die ordnungsgemäße Durchführung der Prüfung nicht gewährleistet erscheint.
 - **(3)** Die oder der Vorsitzende des Prüfungsausschusses ist für die ordnungsgemäße Durchführung der Abiturprüfungen verantwortlich.
 - **(4)** Über die Verhandlungen des Prüfungsausschusses wird ein Protokoll geführt, das von der oder dem Vorsitzenden und dem protokollführenden Mitglied des Prüfungsausschusses unterschrieben wird.
-- **(5)** Lehrkräfte, deren Angehörige im Sinne von § 20 Absatz 5 des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect) sich der Abiturprüfung an derselben Schule unterziehen, können nicht Mitglied des Prüfungsausschusses sein.
+- **(5)** Lehrkräfte, deren Angehörige im Sinne von § 20 Absatz 5 des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md) sich der Abiturprüfung an derselben Schule unterziehen, können nicht Mitglied des Prüfungsausschusses sein.
 
 ### § 55 Fachprüfungskommissionen
 
@@ -824,7 +824,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **2.** eine Fachlehrkraft, in der Regel die den Kurs unterrichtende Fachlehrkraft, und
   - **3.** eine weitere Fachlehrkraft, zugleich als Schriftführerin oder Schriftführer.
 - <sup>2</sup>Die Mitglieder sollen die Lehrbefähigung in dem jeweils zu prüfenden Fach besitzen.
-- **(3)** Lehrkräfte, deren Angehörige im Sinne von § 20 Absatz 5 des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect) sich der Abiturprüfung an derselben Schule unterziehen, können in den betroffenen Abiturprüfungsfächern nicht Mitglied in einer Fachprüfungskommission sein.
+- **(3)** Lehrkräfte, deren Angehörige im Sinne von § 20 Absatz 5 des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md) sich der Abiturprüfung an derselben Schule unterziehen, können in den betroffenen Abiturprüfungsfächern nicht Mitglied in einer Fachprüfungskommission sein.
 
 ### § 56 Abstimmungen
 
@@ -1042,21 +1042,21 @@ generated_by: "pipeline/germany/saxony.py"
 - [Anlage 4<br/>Erwerb des Latinums, Graecums und Hebraicums](https://www.revosax.sachsen.de/attachments/37301)
 
 - [Anlage 5<br/>Prüfungsordnung zum Erwerb des französischen Bakkalaureats](https://www.revosax.sachsen.de/attachments/37302)
-  - **1** Inhaltsübersicht geändert durch [Verordnung vom 3. Juni 2024](https://www.revosax.sachsen.de/vorschrift/20885) (SächsGVBl. S. 554), durch [Verordnung vom 3. Februar 2026](https://www.revosax.sachsen.de/vorschrift/21489) (SächsGVBl. S. 65) und durch [Artikel 2 der Verordnung vom 15. Juni 2026](https://www.revosax.sachsen.de/vorschrift/21600#a2) (SächsGVBl. S. 230)
+  - **1** Inhaltsübersicht geändert durch [Verordnung vom 3. Juni 2024](./sn-20885-aend-sogya.md) (SächsGVBl. S. 554), durch [Verordnung vom 3. Februar 2026](./sn-21489-aend-sogya.md) (SächsGVBl. S. 65) und durch [Artikel 2 der Verordnung vom 15. Juni 2026](https://www.revosax.sachsen.de/vorschrift/21600#a2) (SächsGVBl. S. 230)
   - **2** § 1 geändert durch [Verordnung vom 3. Juni 2024](https://www.revosax.sachsen.de/vorschrift/208885) (SächsGVBl. S. 554)
-  - **3** § 8 geändert durch [Verordnung vom 3. Juni 2024](https://www.revosax.sachsen.de/vorschrift/20885) (SächsGVBl. S. 554)
-  - **4** § 10 geändert durch [Verordnung vom 3. Juni 2024](https://www.revosax.sachsen.de/vorschrift/20885) (SächsGVBl. S. 554)
-  - **5** § 15 geändert durch [Verordnung vom 3. Juni 2024](https://www.revosax.sachsen.de/vorschrift/20885) (SächsGVBl. S. 554)
-  - **6** § 18 geändert durch [Verordnung vom 3. Februar 2026](https://www.revosax.sachsen.de/vorschrift/21489) (SächsGVBl. S. 65)
+  - **3** § 8 geändert durch [Verordnung vom 3. Juni 2024](./sn-20885-aend-sogya.md) (SächsGVBl. S. 554)
+  - **4** § 10 geändert durch [Verordnung vom 3. Juni 2024](./sn-20885-aend-sogya.md) (SächsGVBl. S. 554)
+  - **5** § 15 geändert durch [Verordnung vom 3. Juni 2024](./sn-20885-aend-sogya.md) (SächsGVBl. S. 554)
+  - **6** § 18 geändert durch [Verordnung vom 3. Februar 2026](./sn-21489-aend-sogya.md) (SächsGVBl. S. 65)
   - **7** § 22a eingefügt durch [Artikel 2 der Verordnung vom 15. Juni 2026](https://www.revosax.sachsen.de/vorschrift/21600#a2) (SächsGVBl. S. 230)
-  - **8** § 27 geändert durch [Verordnung vom 3. Februar 2026](https://www.revosax.sachsen.de/vorschrift/21489) (SächsGVBl. S. 65)
-  - **9** § 44 geändert durch [Verordnung vom 3. Februar 2026](https://www.revosax.sachsen.de/vorschrift/21489) (SächsGVBl. S. 65)
-  - **10** § 49 geändert durch [Verordnung vom 3. Februar 2026](https://www.revosax.sachsen.de/vorschrift/21489) (SächsGVBl. S. 65)
-  - **11** § 63 geändert durch [Verordnung vom 3. Februar 2026](https://www.revosax.sachsen.de/vorschrift/21489) (SächsGVBl. S. 65)
+  - **8** § 27 geändert durch [Verordnung vom 3. Februar 2026](./sn-21489-aend-sogya.md) (SächsGVBl. S. 65)
+  - **9** § 44 geändert durch [Verordnung vom 3. Februar 2026](./sn-21489-aend-sogya.md) (SächsGVBl. S. 65)
+  - **10** § 49 geändert durch [Verordnung vom 3. Februar 2026](./sn-21489-aend-sogya.md) (SächsGVBl. S. 65)
+  - **11** § 63 geändert durch [Verordnung vom 3. Februar 2026](./sn-21489-aend-sogya.md) (SächsGVBl. S. 65)
   - **12** Europarat; Gemeinsamer europäischer Referenzrahmen für Sprachen: lernen, lehren, beurteilen. Herausgegeben und übersetzt vom Goethe-Institut u. a., Klett-Langenscheidt GmbH, München, 2013
-  - **13** Abschnitt 11 eingefügt durch [Verordnung vom 3. Juni 2024](https://www.revosax.sachsen.de/vorschrift/20885) (SächsGVBl. S. 554)
-  - **14** § 76 eingefügt durch [Verordnung vom 3. Juni 2024](https://www.revosax.sachsen.de/vorschrift/20885) (SächsGVBl. S. 554)
-  - **15** § 77 eingefügt durch [Verordnung vom 3. Juni 2024](https://www.revosax.sachsen.de/vorschrift/20885) (SächsGVBl. S. 554)
-  - **16** Abschnitt 12 aufgehoben durch [Verordnung vom 3. Februar 2026](https://www.revosax.sachsen.de/vorschrift/21489) (SächsGVBl. S. 65)
-  - **17** § 78 aufgehoben durch [Verordnung vom 3. Februar 2026](https://www.revosax.sachsen.de/vorschrift/21489) (SächsGVBl. S. 65)
-  - **18** Anlage 2 geändert durch [Verordnung vom 3. Februar 2026](https://www.revosax.sachsen.de/vorschrift/21489) (SächsGVBl. S. 65)
+  - **13** Abschnitt 11 eingefügt durch [Verordnung vom 3. Juni 2024](./sn-20885-aend-sogya.md) (SächsGVBl. S. 554)
+  - **14** § 76 eingefügt durch [Verordnung vom 3. Juni 2024](./sn-20885-aend-sogya.md) (SächsGVBl. S. 554)
+  - **15** § 77 eingefügt durch [Verordnung vom 3. Juni 2024](./sn-20885-aend-sogya.md) (SächsGVBl. S. 554)
+  - **16** Abschnitt 12 aufgehoben durch [Verordnung vom 3. Februar 2026](./sn-21489-aend-sogya.md) (SächsGVBl. S. 65)
+  - **17** § 78 aufgehoben durch [Verordnung vom 3. Februar 2026](./sn-21489-aend-sogya.md) (SächsGVBl. S. 65)
+  - **18** Anlage 2 geändert durch [Verordnung vom 3. Februar 2026](./sn-21489-aend-sogya.md) (SächsGVBl. S. 65)

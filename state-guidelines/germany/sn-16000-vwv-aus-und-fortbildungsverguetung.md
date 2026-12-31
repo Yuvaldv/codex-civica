@@ -28,7 +28,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **b)** der Betreuung und Bewertung von Diplomarbeiten an der Hochschule für öffentliche Verwaltung und Rechtspflege (FH), Fortbildungszentrum des Freistaates Sachsen (HSF Meißen) und an der Hochschule der Sächsischen Polizei (FH),
   - **c)** der Fort- und Weiterbildung sowie sonstigen dienstlich veranlassten Ausbildungsmaßnahmen an den Aus- und Fortbildungseinrichtungen des Freistaates Sachsen,
   - **d)** der Masterstudiengänge an der HSF Meißen und an der Hochschule der Sächsischen Polizei (FH) sowie
-  - **e)** der Berufsbildung nach dem [Berufsbildungsgesetz](https://www.revosax.sachsen.de/federal_laws/83/redirect) vom 23. März 2005 (BGBl. I S. 931), das zuletzt durch Artikel 22 des Gesetzes vom 25. Juli 2013 (BGBl. I S. 2749) geändert worden ist, in der jeweils geltenden Fassung, wenn kein Anspruch auf Entschädigung für Prüfungsausschusstätigkeiten nach dem  [Berufsbildungsgesetz](https://www.revosax.sachsen.de/federal_laws/83/redirect) besteht.
+  - **e)** der Berufsbildung nach dem [Berufsbildungsgesetz](../../laws/germany/bbig_2005.md) vom 23. März 2005 (BGBl. I S. 931), das zuletzt durch Artikel 22 des Gesetzes vom 25. Juli 2013 (BGBl. I S. 2749) geändert worden ist, in der jeweils geltenden Fassung, wenn kein Anspruch auf Entschädigung für Prüfungsausschusstätigkeiten nach dem  [Berufsbildungsgesetz](../../laws/germany/bbig_2005.md) besteht.
 
 - **2.** Die Verwaltungsvorschrift gilt nicht für die in der [Ausbildungs- und Prüfungsordnung für Juristen des Freistaates Sachsen](https://www.revosax.sachsen.de/Text.link?stid=3652) in der Fassung der Bekanntmachung vom 7. April 2006 (SächsGVBl. S. 105), die zuletzt durch Artikel 23 der Verordnung vom 16. September 2014 (SächsGVBl. S. 530) geändert worden ist, in der jeweils geltenden Fassung, geregelten Tatbestände und die Vergütung nebenamtlicher Tätigkeiten in der Juristenausbildung.
 
@@ -103,7 +103,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **1.** Die für die Mitwirkung in Prüfungsverfahren zu gewährenden Vergütungen ergeben sich aus Anlage 2.
 
-- **2.** In besonderen Fällen können zur Sicherstellung des rechtzeitigen Abschlusses von Prüfungsverfahren abweichend von Nummer 1 höhere Vergütungen gewährt werden. Über die Erhöhung entscheidet die Aus- und Fortbildungseinrichtung. Derartige Ausnahmen bedürfen der vorherigen Zustimmung des zuständigen Staatsministeriums. In den Fällen der Ziffer I Nummer 1 Buchstabe e tritt an die Stelle der Aus- und Fortbildungseinrichtung die zuständige Stelle nach dem [Berufsbildungsgesetz](https://www.revosax.sachsen.de/federal_laws/83/redirect).
+- **2.** In besonderen Fällen können zur Sicherstellung des rechtzeitigen Abschlusses von Prüfungsverfahren abweichend von Nummer 1 höhere Vergütungen gewährt werden. Über die Erhöhung entscheidet die Aus- und Fortbildungseinrichtung. Derartige Ausnahmen bedürfen der vorherigen Zustimmung des zuständigen Staatsministeriums. In den Fällen der Ziffer I Nummer 1 Buchstabe e tritt an die Stelle der Aus- und Fortbildungseinrichtung die zuständige Stelle nach dem [Berufsbildungsgesetz](../../laws/germany/bbig_2005.md).
 
 - **3.** Ziffer IV Nummer 5 gilt entsprechend.
 
@@ -129,7 +129,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## X. Mitteilung von Zahlungen an die Finanzbehörden nach der Mitteilungsverordnung
 
-- Bei Zahlungen nach dieser Verwaltungsvorschrift sind die Vorschriften der [Mitteilungsverordnung](https://www.revosax.sachsen.de/federal_laws/501/redirect) vom 7. September 1993 (BGBl. I S. 1554), die zuletzt durch Artikel 58 des Gesetzes vom 23. Dezember 2003 (BGBl. I S. 2848) geändert worden ist, in der jeweils geltenden Fassung, zu beachten.
+- Bei Zahlungen nach dieser Verwaltungsvorschrift sind die Vorschriften der [Mitteilungsverordnung](../../regulations/germany/mv.md) vom 7. September 1993 (BGBl. I S. 1554), die zuletzt durch Artikel 58 des Gesetzes vom 23. Dezember 2003 (BGBl. I S. 2848) geändert worden ist, in der jeweils geltenden Fassung, zu beachten.
 
 ## XI. Übergangsregelung
 

@@ -29,7 +29,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **2.** Ersatzmaßnahmen nach § 9 Abs. 3 [SächsNatSchG](https://www.revosax.sachsen.de/Text.link?stid=120),
   - **3.** Ausgleichsabgaben nach § 9 Abs. 4 [SächsNatSchG](https://www.revosax.sachsen.de/Text.link?stid=120).
 - <sup>3</sup>Die Prüfung der Rechtsfolgen ist in der Reihenfolge des Satzes 2 vorzunehmen.
-- **(2)** Soweit § 8a Abs. 1 [BNatSchG](https://www.revosax.sachsen.de/federal_laws/860/redirect) anwendbar ist, entfällt die Rechtsfolge der Ausgleichsabgabe nach Absatz 1 Nr. 3.
+- **(2)** Soweit § 8a Abs. 1 [BNatSchG](../../laws/germany/bnatschg_2009.md) anwendbar ist, entfällt die Rechtsfolge der Ausgleichsabgabe nach Absatz 1 Nr. 3.
 
 ### § 2  Ausgleichsmaßnahmen
 
@@ -148,7 +148,7 @@ generated_by: "pipeline/germany/saxony.py"
 | B4 : | Biotope, die zu ihrer Entwicklung mehr als 30 Jahre benötigt haben | 0,2 |
 | B5 : | Flächen mit hoher Bedeutung für den lokalen und regionalen Klimaschutz (etwa Luftaustauschbahnen, Kaltluftentstehungsgebiete) oder für den Schutz von natürlichen Ressourcen (zum Beispiel Oberflächenwasser, Grundwasser, Boden) | 0,2 |
 | B6 : | kulturhistorisch bedeutsame Flächen und Objekte (etwa Nieder- und Mittelwälder) | 0,2 |
-| B7 : | Dachbegrünung innerhalb der im Zusammenhang bebauten Ortsteile nach § 34 [BauGB](https://www.revosax.sachsen.de/federal_laws/77/redirect) | 0,2 |
+| B7 : | Dachbegrünung innerhalb der im Zusammenhang bebauten Ortsteile nach § 34 [BauGB](../../laws/germany/bbaug.md) | 0,2 |
 
 - Bei besonders schwerwiegenden Eingriffen, insbesondere in nach §§ 16, 17, 18 und 21 [SächsNatSchG](https://www.revosax.sachsen.de/Text.link?stid=120) besonders geschützte Gebiete, können die in der Anlage aufgeführten Wertzahlen bis zum Zweifachen erhöht werden. Wenn die Flächenfunktionen B1 bis B6 drei Vegetationsperoiden nach Beendigung des Eingriffs noch nicht wieder voll gewährleistet sind, so ist statt 0,2 eine Wertzahl von 0,1 für die Bewertung des geplanten Zustandes nach dem Eingriff zu verwenden.
   - **1** § 5 eändert durch [Artikel 3 der Verordnung vom 5. Dezember 2001](https://www.revosax.sachsen.de/Text.link?stid=3467&jabs=a3) (SächsGVBl. S. 734, 735)

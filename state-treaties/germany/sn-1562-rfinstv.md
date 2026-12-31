@@ -182,7 +182,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 16  Beschluss der Landesregierungen
 
-- **(1)** <sup>1</sup>Kommt bis zum Beginn eines Rechnungsjahres eine Vereinbarung nicht zu Stande, so werden Ausgleichsmasse, Ausgleichspflicht und Ausgleichsberechtigung durch Beschluss der Landesregierungen mit einer Mehrheit von zwei Dritteln festgelegt. <sup>2</sup>Für den Beschluss hat jede Landesregierung so viele Stimmen, wie das Land Stimmen im Bundesrat hat (Artikel 51 Abs. 2 [Grundgesetz](https://www.revosax.sachsen.de/federal_laws/215/redirect)).
+- **(1)** <sup>1</sup>Kommt bis zum Beginn eines Rechnungsjahres eine Vereinbarung nicht zu Stande, so werden Ausgleichsmasse, Ausgleichspflicht und Ausgleichsberechtigung durch Beschluss der Landesregierungen mit einer Mehrheit von zwei Dritteln festgelegt. <sup>2</sup>Für den Beschluss hat jede Landesregierung so viele Stimmen, wie das Land Stimmen im Bundesrat hat (Artikel 51 Abs. 2 [Grundgesetz](../../laws/germany/gg.md)).
 - **(2)** Bis zum Zustandekommen des Beschlusses richten sich Ausgleichsmasse, Ausgleichspflicht und Ausgleichsberechtigung nach der Vereinbarung oder dem Beschluss des Vorjahres.
 
 ## V. Abschnitt Übergangs- und Schlussvorschriften
@@ -202,7 +202,7 @@ generated_by: "pipeline/germany/saxony.py"
   - RIAS 1 als Informationsprogramm mit Sitz in Berlin,
   - DS-Kultur als Kulturprogramm mit Sitz in Berlin.
 
-- Den drei Programmen sollen die derzeit genutzten Frequenzen weiter zur Verfügung stehen. Gebührengläubiger sind ARD und ZDF. Zur Durchführung des Programmauftrags wird mindestens ein Klangkörper der Einrichtung nach Artikel 36 des [Einigungsvertrages](https://www.revosax.sachsen.de/federal_laws/146/redirect) übernommen. Bei der Veranstaltung der Programme kooperiert der Programmbetreiber mit ARD und ZDF. Sitz der Gemeinschaftseinrichtung ist Köln. Die Regierungschefs der Länder bekräftigen ihren Beschluss vom 28. Februar 1991, wonach die Fremdsprachenredaktion des Deutschlandfunks und RIAS-TV der Deutschen Welle zugeordnet werden.<br/> Die Regierungschefs beauftragen das Vorsitzland der Rundfunkkommission der Länder, die notwendigen Verhandlungen mit der Bundesregierung unverzüglich aufzunehmen.
+- Den drei Programmen sollen die derzeit genutzten Frequenzen weiter zur Verfügung stehen. Gebührengläubiger sind ARD und ZDF. Zur Durchführung des Programmauftrags wird mindestens ein Klangkörper der Einrichtung nach Artikel 36 des [Einigungsvertrages](http://www.gesetze-im-internet.de/einigvtr/) übernommen. Bei der Veranstaltung der Programme kooperiert der Programmbetreiber mit ARD und ZDF. Sitz der Gemeinschaftseinrichtung ist Köln. Die Regierungschefs der Länder bekräftigen ihren Beschluss vom 28. Februar 1991, wonach die Fremdsprachenredaktion des Deutschlandfunks und RIAS-TV der Deutschen Welle zugeordnet werden.<br/> Die Regierungschefs beauftragen das Vorsitzland der Rundfunkkommission der Länder, die notwendigen Verhandlungen mit der Bundesregierung unverzüglich aufzunehmen.
 
 - Protokollerklärung aller Länder zu Artikel 5 §§ 6 ff.:
   - **1.** Die Regierungschefs der Länder nehmen den Vorschlag des Vorsitzenden der ARD zum Finanzausgleich vom 26. Juni 1991 zur Kenntnis. Sie sehen darin einen Ausgangspunkt zur Änderung des Finanzausgleichs.

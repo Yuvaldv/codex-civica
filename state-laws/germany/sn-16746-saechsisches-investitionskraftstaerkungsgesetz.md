@@ -27,7 +27,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 1  Förderziel und Fördervolumen
 
 - <sup>1</sup>Der Freistaat Sachsen unterstützt die kreisangehörigen Gemeinden, Landkreise und Kreisfreien Städte bei der Durchführung von Investitions- und Erhaltungsmaßnahmen. <sup>2</sup>Hierfür stellt der Freistaat Sachsen aus seinem Fonds „Brücken in die Zukunft“ folgende Mittel zur Verfügung:
-  - **1.** Mittel nach Kapitel 1 des [Kommunalinvestitionsförderungsgesetzes](https://www.revosax.sachsen.de/federal_laws/1027/redirect) vom 24. Juni 2015 (BGBl. I S. 974, 975), das zuletzt durch Artikel 3 des Gesetzes vom 10. September 2021 (BGBl. I S. 4147) geändert worden ist, und
+  - **1.** Mittel nach Kapitel 1 des [Kommunalinvestitionsförderungsgesetzes](../../laws/germany/kinvfg.md) vom 24. Juni 2015 (BGBl. I S. 974, 975), das zuletzt durch Artikel 3 des Gesetzes vom 10. September 2021 (BGBl. I S. 4147) geändert worden ist, und
   - **2.** weitere Mittel in Höhe von 644 000 000 Euro.<sup>2</sup>
 
 ### § 2  Mittelverteilung
@@ -39,7 +39,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 3  Mittelverwendung und Bewilligung
 
-- **(1)** <sup>1</sup>Die Mittel des Budgets „Bund“ sind trägerneutral für investive Maßnahmen gemäß § 3 des [Kommunalinvestitionsförderungsgesetzes](https://www.revosax.sachsen.de/federal_laws/1027/redirect) einzusetzen. <sup>2</sup>Bis zu 15 600 000 Euro können im Ergebnis der Verwendungsnachweisprüfung auch über den Zeitraum nach § 4 Absatz 1 Nummer 4 hinaus oder für Maßnahmen nach Absatz 2 eingesetzt werden.
+- **(1)** <sup>1</sup>Die Mittel des Budgets „Bund“ sind trägerneutral für investive Maßnahmen gemäß § 3 des [Kommunalinvestitionsförderungsgesetzes](../../laws/germany/kinvfg.md) einzusetzen. <sup>2</sup>Bis zu 15 600 000 Euro können im Ergebnis der Verwendungsnachweisprüfung auch über den Zeitraum nach § 4 Absatz 1 Nummer 4 hinaus oder für Maßnahmen nach Absatz 2 eingesetzt werden.
 - **(2)** Die Mittel des Budgets „Sachsen“ sind trägerneutral für investive Maßnahmen zur Instandsetzung, Erneuerung und Erstellung von Einrichtungen und Anlagen in den Förderbereichen
   - **1.** Schulhausbau,
   - **2.** Bau und Ausbau von Kindertagesstätten,
@@ -89,7 +89,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 8 Förderziel und Fördervolumen
 
 - <sup>1</sup>Zur Verbesserung der Schulinfrastruktur allgemeinbildender Schulen und berufsbildender Schulen unterstützt der Freistaat Sachsen die kreisangehörigen Gemeinden, Landkreise und Kreisfreien Städte. <sup>2</sup>Hierfür stellt der Freistaat Sachsen aus seinem Fonds „Brücken in die Zukunft“ folgende Mittel (Budget „Schulhausbau“) zur Verfügung:
-  - **1.** Mittel nach Kapitel 2 des [Kommunalinvestitionsförderungsgesetzes](https://www.revosax.sachsen.de/federal_laws/1027/redirect) in Höhe von 177 908 500 Euro,
+  - **1.** Mittel nach Kapitel 2 des [Kommunalinvestitionsförderungsgesetzes](../../laws/germany/kinvfg.md) in Höhe von 177 908 500 Euro,
   - **2.** weitere Mittel in Höhe von 17 790 850 Euro.
 
 ### § 9 Mittelverteilung

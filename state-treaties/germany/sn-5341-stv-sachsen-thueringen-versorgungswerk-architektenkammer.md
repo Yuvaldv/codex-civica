@@ -50,7 +50,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### Artikel 3  Übertragbarkeit der Ansprüche, Verjährung
 
 - **(1)** Anwartschaften und Ansprüche auf satzungsmäßige Lstungen des Versorgungswerkes können von den Berechtigten an Dritte weder übertragen noch verpfändet werden, soweit die Satzung nicht etwas anderes vorsieht.
-- **(2)** <sup>1</sup>Die satzungsgemäßen Ansprüche auf Leistungen und Beiträge verjähren in vier Jahren. <sup>2</sup>Die Verjährung beginnt mit dem Ende des Jahres, in dem der Anspruch fällig wird. <sup>3</sup>Für die Hemmung, die Unterbrechung und die Wirkung der Verjährung gelten die Vorschriften des [Bürgerlichen Gesetzbuches](https://www.revosax.sachsen.de/federal_laws/94/redirect) entsprechend.
+- **(2)** <sup>1</sup>Die satzungsgemäßen Ansprüche auf Leistungen und Beiträge verjähren in vier Jahren. <sup>2</sup>Die Verjährung beginnt mit dem Ende des Jahres, in dem der Anspruch fällig wird. <sup>3</sup>Für die Hemmung, die Unterbrechung und die Wirkung der Verjährung gelten die Vorschriften des [Bürgerlichen Gesetzbuches](../../laws/germany/bgb.md) entsprechend.
 
 ### Artikel 4  Berufsständische Selbstverwaltungsgremien
 

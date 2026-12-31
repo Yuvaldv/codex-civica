@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## zuletzt geändert durch vom 22. Januar 2024 (SächsABl. S. 177) mit Wirkung vom 8. Februar 2024
 
-- Aufgrund des Beschlusses des Berufsbildungsausschusses vom 15. August 2017 erlässt die Landesdirektion Sachsen als zuständige Stelle nach § 47 Absatz 1 Satz 1, §§ 59 und 79 Absatz 4 Satz 1 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect) vom 23. März 2005 (BGBl. I S. 931), das zuletzt durch Artikel 14 des Gesetzes vom 17. Juli 2017 (BGBl. I S. 2581) geändert worden ist, folgende Prüfungsordnung für die Zwischen- und Abschlussprüfung sowie die Umschulungsprüfung in den Ausbildungsberufen der Geoinformationstechnologie:
+- Aufgrund des Beschlusses des Berufsbildungsausschusses vom 15. August 2017 erlässt die Landesdirektion Sachsen als zuständige Stelle nach § 47 Absatz 1 Satz 1, §§ 59 und 79 Absatz 4 Satz 1 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md) vom 23. März 2005 (BGBl. I S. 931), das zuletzt durch Artikel 14 des Gesetzes vom 17. Juli 2017 (BGBl. I S. 2581) geändert worden ist, folgende Prüfungsordnung für die Zwischen- und Abschlussprüfung sowie die Umschulungsprüfung in den Ausbildungsberufen der Geoinformationstechnologie:
 
 ## Inhaltsübersicht
 
@@ -89,18 +89,18 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 3  Zusammensetzung und Berufung der Prüfungsausschüsse
 
-- **(1)** Die Zusammensetzung und Berufung der Prüfungsausschüsse richtet sich nach § 40 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect).
+- **(1)** Die Zusammensetzung und Berufung der Prüfungsausschüsse richtet sich nach § 40 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md).
 - **(2)** Die Prüfungsausschüsse bestehen aus jeweils drei Mitgliedern. Der Prüfungsausschuss für gemeinsame Aufgaben besteht aus sechs Mitgliedern.
-- **(3)** Die Mitglieder und stellvertretenden Mitglieder werden von der zuständigen Stelle längstens für fünf Jahre berufen (§ 40 Absatz 3 Satz 1 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect)). Scheidet ein Mitglied oder ein stellvertretendes Mitglied aus, ist für die verbleibende Amtszeit eine neue Berufung vorzunehmen.
+- **(3)** Die Mitglieder und stellvertretenden Mitglieder werden von der zuständigen Stelle längstens für fünf Jahre berufen (§ 40 Absatz 3 Satz 1 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md)). Scheidet ein Mitglied oder ein stellvertretendes Mitglied aus, ist für die verbleibende Amtszeit eine neue Berufung vorzunehmen.
 - **(4)** Die Mitglieder und stellvertretenden Mitglieder jedes Prüfungsausschusses können von der zuständigen Stelle auch in einem anderen Prüfungsausschuss eingesetzt werden, wenn bestellte Mitglieder verhindert sind. Dies gilt nicht für die Besetzung des Prüfungsausschusses für gemeinsame Aufgaben.
-- **(5)** Die Tätigkeit im Prüfungsausschuss ist ehrenamtlich. Für bare Auslagen und für Zeitversäumnis ist, soweit eine Entschädigung nicht von anderer Seite gewährt wird, eine angemessene Entschädigung zu zahlen, deren Höhe von der zuständigen Stelle mit Zustimmung des Staatsministeriums des Innern festgesetzt wird (§ 40 Absatz 6 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect)).
+- **(5)** Die Tätigkeit im Prüfungsausschuss ist ehrenamtlich. Für bare Auslagen und für Zeitversäumnis ist, soweit eine Entschädigung nicht von anderer Seite gewährt wird, eine angemessene Entschädigung zu zahlen, deren Höhe von der zuständigen Stelle mit Zustimmung des Staatsministeriums des Innern festgesetzt wird (§ 40 Absatz 6 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md)).
 
 ### § 4  Vorsitz, Beschlussfähigkeit, Abstimmung
 
-- **(1)** Die Prüfungsausschüsse wählen aus ihrer Mitte jeweils ein Mitglied, das den Vorsitz führt und ein weiteres Mitglied, das den Vorsitz stellvertretend übernimmt. Der Vorsitzende und das ihn stellvertretende Mitglied sollen nicht derselben Mitgliedergruppe angehören (§ 41 Absatz 1 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect)).
-- **(2)** Die Prüfungsausschüsse sind beschlussfähig, wenn mindestens zwei Drittel der Mitglieder mitwirken. Sie beschließen mit der Mehrheit der abgegebenen Stimmen. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag (§ 41 Absatz 2 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect)). Bei der Bewertung von Prüfungsleistungen ist eine Stimmenthaltung unzulässig.
+- **(1)** Die Prüfungsausschüsse wählen aus ihrer Mitte jeweils ein Mitglied, das den Vorsitz führt und ein weiteres Mitglied, das den Vorsitz stellvertretend übernimmt. Der Vorsitzende und das ihn stellvertretende Mitglied sollen nicht derselben Mitgliedergruppe angehören (§ 41 Absatz 1 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md)).
+- **(2)** Die Prüfungsausschüsse sind beschlussfähig, wenn mindestens zwei Drittel der Mitglieder mitwirken. Sie beschließen mit der Mehrheit der abgegebenen Stimmen. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag (§ 41 Absatz 2 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md)). Bei der Bewertung von Prüfungsleistungen ist eine Stimmenthaltung unzulässig.
 - **(3)** Der Vorsitzende des jeweiligen Prüfungsausschusses bestimmt einen Schriftführer.
-- **(4)** Ausgeschlossene und befangene Prüfungsausschussmitglieder dürfen nicht an der Beschlussfassung mitwirken. Die §§ 20 und 21 des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect) in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das zuletzt durch Artikel 11 Absatz 2 des Gesetzes vom 18. Juli 2017 (BGBl. I S. 2745) geändert worden ist, gelten entsprechend.
+- **(4)** Ausgeschlossene und befangene Prüfungsausschussmitglieder dürfen nicht an der Beschlussfassung mitwirken. Die §§ 20 und 21 des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md) in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das zuletzt durch Artikel 11 Absatz 2 des Gesetzes vom 18. Juli 2017 (BGBl. I S. 2745) geändert worden ist, gelten entsprechend.
 - **(5)** In dringlichen Angelegenheiten können Beschlüsse auch im schriftlichen Verfahren gefasst werden. Absatz 2 gilt entsprechend.
 - **(6)** Ist ein schriftliches Verfahren nicht durchführbar, ist der Vorsitzende des Prüfungsausschusses für gemeinsame Aufgaben befugt, unaufschiebbare Entscheidungen zu treffen; hierüber hat er den jeweiligen Prüfungsausschuss in der nächsten Sitzung zu unterrichten.
 
@@ -130,7 +130,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 7  Zwischenprüfung
 
 - **(1)** Zur Ermittlung des Ausbildungsstandes führt die zuständige Stelle zum Anfang des zweiten Ausbildungsjahres eine Zwischenprüfung durch. Für die zwei Ausbildungsberufe kann eine gemeinsame Zwischenprüfung durchgeführt werden.
-- **(2)** Die Zwischenprüfung erstreckt sich auf die in den Anlagen 1 und 2 zur [Verordnung über die Berufsausbildung in der Geoinformationstechnologie](https://www.revosax.sachsen.de/federal_laws/705/redirect) vom 30. Mai 2010 (BGBl. I S. 694), in der jeweils geltenden Fassung, für das erste Ausbildungsjahr aufgeführten Fertigkeiten, Kenntnisse und Fähigkeiten sowie auf den im Berufsschulunterricht entsprechend dem Rahmenlehrplan zu vermittelnden Lehrstoff, soweit er für die Berufsausbildung wesentlich ist.
+- **(2)** Die Zwischenprüfung erstreckt sich auf die in den Anlagen 1 und 2 zur [Verordnung über die Berufsausbildung in der Geoinformationstechnologie](../../regulations/germany/geoitausbv.md) vom 30. Mai 2010 (BGBl. I S. 694), in der jeweils geltenden Fassung, für das erste Ausbildungsjahr aufgeführten Fertigkeiten, Kenntnisse und Fähigkeiten sowie auf den im Berufsschulunterricht entsprechend dem Rahmenlehrplan zu vermittelnden Lehrstoff, soweit er für die Berufsausbildung wesentlich ist.
 - **(3)** Der Prüfungsteilnehmer soll in der Prüfungszeit von 120 Minuten fallorientierte Aufgaben schriftlich bearbeiten.
 - **(4)** Auf die Durchführung der Zwischenprüfung und die Beschlussfassung der Ergebnisse finden die Regelungen über
   - **1.** die Prüfungstermine (§ 8),
@@ -154,15 +154,15 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 9  Zulassungsvoraussetzungen für Abschlussprüfungen
 
-- **(1)** Zur Abschlussprüfung ist zuzulassen (§ 43 Absatz 1 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect)),
+- **(1)** Zur Abschlussprüfung ist zuzulassen (§ 43 Absatz 1 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md)),
   - **1.** wer die Ausbildungszeit zurückgelegt hat oder wessen Ausbildungszeit nicht später als zwei Monate nach dem Prüfungstermin endet,
   - **2.** wer an der Zwischenprüfung teilgenommen hat,
-  - **3.** wer einen vom Ausbilder und Auszubildenden abgezeichneten Ausbildungsnachweis nach § 13 Satz 2 Nummer 7 [BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect) vorgelegt hat und
+  - **3.** wer einen vom Ausbilder und Auszubildenden abgezeichneten Ausbildungsnachweis nach § 13 Satz 2 Nummer 7 [BBiG](../../laws/germany/bbig_2005.md) vorgelegt hat und
   - **4.** wessen Berufsausbildungsverhältnis in das bei der zuständigen Stelle geführte Verzeichnis der Berufsausbildungsverhältnisse eingetragen oder aus einem Grund nicht eingetragen ist, den weder der Auszubildende noch dessen gesetzlicher Vertreter zu vertreten hat.
 - **(2)** Von der Voraussetzung nach Absatz 1 Nummer 2 kann abgesehen werden, wenn der Auszubildende die Zwischenprüfung aus einem wichtigen Grund nicht ablegen konnte und bis zum Beginn seiner Abschlussprüfung eine Zwischenprüfung nicht mehr stattfindet. § 23 Absatz 4 gilt entsprechend.
-- **(3)** Auszubildende können nach Anhören der Ausbildenden und der Berufsschule vor Ablauf ihrer Ausbildungszeit zur Abschlussprüfung zugelassen werden, wenn ihre Leistungen dies rechtfertigen (§ 45 Absatz 1 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect)).
-- **(4)** Behinderte Menschen sind zur Abschlussprüfung auch zuzulassen, wenn die Voraussetzungen des Absatzes 1 Nummer 2 bis 4 nicht vorliegen (§ 65 Absatz 2 Satz 2 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect)). Der Nachweis der Behinderung ist rechtzeitig unter Vorlage einer ärztlichen Bescheinigung zu erbringen. Die zuständige Stelle kann ein amtsärztliches Gutachten verlangen.
-- **(5)** Zur Abschlussprüfung ist ferner zuzulassen, wer in einer berufsbildenden Schule oder einer sonstigen Berufsbildungseinrichtung ausgebildet worden ist, wenn dieser Bildungsgang der Berufsausbildung in den Ausbildungsberufen Geomatiker/Geomatikerin oder Vermessungstechniker/Vermessungstechnikerin – Fachrichtung Vermessung oder Bergvermessung – entspricht (§ 43 Absatz 2 Satz 1 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect)).
+- **(3)** Auszubildende können nach Anhören der Ausbildenden und der Berufsschule vor Ablauf ihrer Ausbildungszeit zur Abschlussprüfung zugelassen werden, wenn ihre Leistungen dies rechtfertigen (§ 45 Absatz 1 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md)).
+- **(4)** Behinderte Menschen sind zur Abschlussprüfung auch zuzulassen, wenn die Voraussetzungen des Absatzes 1 Nummer 2 bis 4 nicht vorliegen (§ 65 Absatz 2 Satz 2 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md)). Der Nachweis der Behinderung ist rechtzeitig unter Vorlage einer ärztlichen Bescheinigung zu erbringen. Die zuständige Stelle kann ein amtsärztliches Gutachten verlangen.
+- **(5)** Zur Abschlussprüfung ist ferner zuzulassen, wer in einer berufsbildenden Schule oder einer sonstigen Berufsbildungseinrichtung ausgebildet worden ist, wenn dieser Bildungsgang der Berufsausbildung in den Ausbildungsberufen Geomatiker/Geomatikerin oder Vermessungstechniker/Vermessungstechnikerin – Fachrichtung Vermessung oder Bergvermessung – entspricht (§ 43 Absatz 2 Satz 1 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md)).
 - **(6)** Des Weiteren ist zur Abschlussprüfung zuzulassen, wer nachweist, dass er eine von der zuständigen Stelle bestätigte Umschulungsmaßnahme absolviert hat.
 
 ### § 10  Zulassungsvoraussetzungen für die Abschlussprüfung externer Teilnehmer
@@ -170,9 +170,9 @@ generated_by: "pipeline/germany/saxony.py"
 - **(1)** Zur Abschlussprüfung ist auch zuzulassen, wer
   - **1.** seine Arbeitsstätte oder, soweit kein Arbeitsverhältnis besteht, seinen Hauptwohnsitz im Freistaat Sachsen hat und
   - **2.** zum Zeitpunkt des Beginns der Prüfung (Datum der ersten Prüfungsleistung) eine mindestens viereinhalbjährige berufspraktische Tätigkeit als Geomatiker/Geomatikerin oder Vermessungstechniker/Vermessungstechnikerin – Fachrichtung Vermessung oder Bergvermessung – nachweisen kann. Als berufspraktische Tätigkeit gelten auch Ausbildungszeiten in einem anderen einschlägigen Ausbildungsberuf.
-- **(2)** Vom Nachweis der Mindestzeit nach Absatz 1 Nummer 2 kann ganz oder teilweise abgesehen werden, wenn durch Vorlage von Zeugnissen oder auf andere Weise glaubhaft gemacht wird, dass der Prüfungsbewerber die berufliche Handlungsfähigkeit erworben hat, die die Zulassung zur Prüfung rechtfertigt. Ausländische Bildungsabschlüsse und Zeiten der Berufstätigkeit im Ausland sind dabei zu berücksichtigen (§ 45 Absatz 2 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect)).
+- **(2)** Vom Nachweis der Mindestzeit nach Absatz 1 Nummer 2 kann ganz oder teilweise abgesehen werden, wenn durch Vorlage von Zeugnissen oder auf andere Weise glaubhaft gemacht wird, dass der Prüfungsbewerber die berufliche Handlungsfähigkeit erworben hat, die die Zulassung zur Prüfung rechtfertigt. Ausländische Bildungsabschlüsse und Zeiten der Berufstätigkeit im Ausland sind dabei zu berücksichtigen (§ 45 Absatz 2 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md)).
 - **(3)** Die berufspraktische Tätigkeit ist nachzuweisen. Der Tätigkeitsnachweis muss einen hinreichenden Aufschluss darüber zulassen, dass tatsächlich die Tätigkeit als Geomatiker/Geomatikerin oder Vermessungstechniker/Vermessungstechnikerin – Fachrichtung Vermessung oder Bergvermessung – ausgeübt wurde. Die zuständige Stelle kann die Verwendung besonderer Formulare verlangen.
-- **(4)** Soldaten auf Zeit und ehemalige Soldaten sind nach Absatz 2 zur Abschlussprüfung zuzulassen, wenn das Bundesministerium der Verteidigung oder die von ihm bestimmte Stelle bescheinigt, dass der Bewerber berufliche Fertigkeiten, Kenntnisse und Fähigkeiten erworben hat, welche die Zulassung zur Prüfung rechtfertigen (§ 45 Absatz 3 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect)).
+- **(4)** Soldaten auf Zeit und ehemalige Soldaten sind nach Absatz 2 zur Abschlussprüfung zuzulassen, wenn das Bundesministerium der Verteidigung oder die von ihm bestimmte Stelle bescheinigt, dass der Bewerber berufliche Fertigkeiten, Kenntnisse und Fähigkeiten erworben hat, welche die Zulassung zur Prüfung rechtfertigen (§ 45 Absatz 3 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md)).
 
 ### § 11  Anmeldung zur Abschlussprüfung
 
@@ -180,7 +180,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 12  Entscheidung über die Zulassung zur Abschlussprüfung
 
-- **(1)** Über die Zulassung zur Abschlussprüfung entscheidet die zuständige Stelle. Hält sie die Zulassungsvoraussetzungen nicht für gegeben, entscheidet der Prüfungsausschuss für gemeinsame Aufgaben (§ 46 Absatz 1 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect)).
+- **(1)** Über die Zulassung zur Abschlussprüfung entscheidet die zuständige Stelle. Hält sie die Zulassungsvoraussetzungen nicht für gegeben, entscheidet der Prüfungsausschuss für gemeinsame Aufgaben (§ 46 Absatz 1 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md)).
 - **(2)** Die Entscheidung über die Zulassung ist dem Prüfungsbewerber rechtzeitig, spätestens 14 Tage vor Prüfungsbeginn schriftlich mitzuteilen. Mit der Zulassung sollen die Prüfungstermine und -orte sowie die zugelassenen Arbeits- und Hilfsmittel mitgeteilt werden.
 - **(3)** Die Entscheidung über die Nichtzulassung ist dem Prüfungsbewerber und dem Ausbildenden schriftlich mit Begründung bekannt zu geben.
 
@@ -188,11 +188,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 13  Prüfungszweck
 
-- Durch die Abschlussprüfung ist festzustellen, ob der Prüfungsteilnehmer die berufliche Handlungsfähigkeit im Ausbildungsberuf erworben hat. In ihr soll der Prüfungsteilnehmer nachweisen, dass er die erforderlichen beruflichen Fertigkeiten beherrscht, die notwendigen beruflichen Kenntnisse und Fähigkeiten besitzt und mit dem im Berufsschulunterricht zu vermittelnden, für die Berufsausbildung wesentlichen Lehrstoff vertraut ist. Die [Verordnung über die Berufsausbildung in der Geoinformationstechnologie](https://www.revosax.sachsen.de/federal_laws/705/redirect) ist zugrunde zu legen (§ 38 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect)).
+- Durch die Abschlussprüfung ist festzustellen, ob der Prüfungsteilnehmer die berufliche Handlungsfähigkeit im Ausbildungsberuf erworben hat. In ihr soll der Prüfungsteilnehmer nachweisen, dass er die erforderlichen beruflichen Fertigkeiten beherrscht, die notwendigen beruflichen Kenntnisse und Fähigkeiten besitzt und mit dem im Berufsschulunterricht zu vermittelnden, für die Berufsausbildung wesentlichen Lehrstoff vertraut ist. Die [Verordnung über die Berufsausbildung in der Geoinformationstechnologie](../../regulations/germany/geoitausbv.md) ist zugrunde zu legen (§ 38 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md)).
 
 ### § 14  Abschlussprüfung Geomatiker/Geomatikerin
 
-- **(1)** Die Abschlussprüfung erstreckt sich auf die in der Anlage 1 zur [Verordnung über die Berufsausbildung in der Geoinformationstechnologie](https://www.revosax.sachsen.de/federal_laws/705/redirect) aufgeführten Fertigkeiten, Kenntnisse und Fähigkeiten sowie auf den im Berufsschulunterricht zu vermittelnden Lehrstoff, soweit er für die Berufsausbildung wesentlich ist.
+- **(1)** Die Abschlussprüfung erstreckt sich auf die in der Anlage 1 zur [Verordnung über die Berufsausbildung in der Geoinformationstechnologie](../../regulations/germany/geoitausbv.md) aufgeführten Fertigkeiten, Kenntnisse und Fähigkeiten sowie auf den im Berufsschulunterricht zu vermittelnden Lehrstoff, soweit er für die Berufsausbildung wesentlich ist.
 - **(2)** Die Abschlussprüfung besteht aus den Prüfungsbereichen:
   - **1.** Geodatenprozesse,
   - **2.** Geodatenpräsentation,
@@ -214,7 +214,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 15  Abschlussprüfung Vermessungstechniker/Vermessungstechnikerin – Fachrichtung Vermessung
 
-- **(1)** Die Abschlussprüfung erstreckt sich auf die in der Anlage 2 zur [Verordnung über die Berufsausbildung in der Geoinformationstechnologie](https://www.revosax.sachsen.de/federal_laws/705/redirect) aufgeführten Fertigkeiten, Kenntnisse und Fähigkeiten sowie auf den im Berufsschulunterricht zu vermittelnden Lehrstoff, soweit er für die Berufsausbildung wesentlich ist.
+- **(1)** Die Abschlussprüfung erstreckt sich auf die in der Anlage 2 zur [Verordnung über die Berufsausbildung in der Geoinformationstechnologie](../../regulations/germany/geoitausbv.md) aufgeführten Fertigkeiten, Kenntnisse und Fähigkeiten sowie auf den im Berufsschulunterricht zu vermittelnden Lehrstoff, soweit er für die Berufsausbildung wesentlich ist.
 - **(2)** Die Abschlussprüfung besteht aus den Prüfungsbereichen:
   - **1.** Vermessungstechnische Prozesse,
   - **2.** Geodatenbearbeitung,
@@ -233,7 +233,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 16  Abschlussprüfung Vermessungstechniker/Vermessungstechnikerin – Fachrichtung Bergvermessung
 
-- **(1)** Die Abschlussprüfung erstreckt sich auf die in der Anlage 2 zu § 14 der [Verordnung über die Berufsausbildung in der Geoinformationstechnologie](https://www.revosax.sachsen.de/federal_laws/705/redirect) aufgeführten Fertigkeiten, Kenntnisse und Fähigkeiten sowie auf den im Berufsschulunterricht zu vermittelnden Lehrstoff, soweit er für die Berufsausbildung wesentlich ist.
+- **(1)** Die Abschlussprüfung erstreckt sich auf die in der Anlage 2 zu § 14 der [Verordnung über die Berufsausbildung in der Geoinformationstechnologie](../../regulations/germany/geoitausbv.md) aufgeführten Fertigkeiten, Kenntnisse und Fähigkeiten sowie auf den im Berufsschulunterricht zu vermittelnden Lehrstoff, soweit er für die Berufsausbildung wesentlich ist.
 - **(2)** Die Abschlussprüfung besteht aus den Prüfungsbereichen:
   - **1.** Vermessungstechnische Prozesse,
   - **2.** Geodatenbearbeitung,
@@ -256,7 +256,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 18  Prüfungsvergünstigungen
 
-- **(1)** Die zuständige Stelle soll behinderten Prüfungsteilnehmern (§ 2 Absatz 1 Satz 1 des [Neunten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect) – Rehabilitation und Teilhabe behinderter Menschen – \[Artikel 1 des Gesetzes vom 19. Juni 2001, BGBl. I S. 1046, 1047\], das zuletzt durch Artikel 165 des Gesetzes vom 29. März 2017 \[BGBl. I S. 626\] geändert worden ist) auf schriftlichen Antrag entsprechend der Art und Schwere der nachgewiesenen Behinderung eine angemessene Prüfungsvergünstigung gewähren. Dies gilt insbesondere für die Dauer von Prüfungszeiten, die Zulassung von Arbeits- und Hilfsmitteln und die Inanspruchnahme von Hilfeleistungen Dritter, wie Gebärdensprachendolmetscher für hörbehinderte Menschen. Die fachlichen Anforderungen dürfen jedoch nicht geringer bemessen werden.
+- **(1)** Die zuständige Stelle soll behinderten Prüfungsteilnehmern (§ 2 Absatz 1 Satz 1 des [Neunten Buches Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md) – Rehabilitation und Teilhabe behinderter Menschen – \[Artikel 1 des Gesetzes vom 19. Juni 2001, BGBl. I S. 1046, 1047\], das zuletzt durch Artikel 165 des Gesetzes vom 29. März 2017 \[BGBl. I S. 626\] geändert worden ist) auf schriftlichen Antrag entsprechend der Art und Schwere der nachgewiesenen Behinderung eine angemessene Prüfungsvergünstigung gewähren. Dies gilt insbesondere für die Dauer von Prüfungszeiten, die Zulassung von Arbeits- und Hilfsmitteln und die Inanspruchnahme von Hilfeleistungen Dritter, wie Gebärdensprachendolmetscher für hörbehinderte Menschen. Die fachlichen Anforderungen dürfen jedoch nicht geringer bemessen werden.
 - **(2)** Absatz 1 gilt auch für Prüfungsteilnehmer, die wegen einer ärztlich festgestellten vorübergehenden körperlichen Behinderung bei der Fertigung der Prüfungsarbeit erheblich beeinträchtigt sind.
 - **(3)** Der Antrag ist zusammen mit der Anmeldung zur Abschlussprüfung zu stellen. Liegen die Voraussetzungen für die Gewährung von Prüfungsvergünstigungen erst zu einem späteren Zeitpunkt vor, ist der Antrag unverzüglich zu stellen. Die Prüfungsrelevanz der Behinderung ist durch eine ärztliche Bescheinigung nachzuweisen, die auch eine Empfehlung über die als notwendig erachtete Prüfungsvergünstigung enthält. Die zuständige Stelle kann ein amtsärztliches Gutachten und die Verwendung besonderer Formulare fordern.
 
@@ -310,7 +310,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Prüfungsarbeiten aus den Prüfungsbereichen mit schriftlichen Aufgaben sind von zwei Prüfern des Prüfungsausschusses (Erst- und Zweitkorrektor) selbstständig mit einer vollen Punktzahl zu bewerten. Weichen die Einzelbewertungen der Prüfer um nicht mehr als zehn Punkte voneinander ab, gilt der Durchschnitt als Endpunktzahl. Die gemittelte Bewertung ist in vollen Punktzahlen ohne Berücksichtigung der Dezimalstellen anzugeben. Bei größeren Abweichungen setzt der Prüfungsausschuss das Ergebnis im Rahmen der Bewertung der beiden Korrektoren fest. Der Prüfungsausschuss kann hierzu einen Drittkorrektor mit einem Bewertungsvorschlag beauftragen.
 - **(2)** In den Prüfungsbereichen Geodatenprozesse, Vermessungstechnische Prozesse und Geodatenpräsentation sowie in der Ergänzungsprüfung schlägt jeder Prüfer eine volle Punktzahl als Einzelbewertung vor. Das Ergebnis ist die durch die Anzahl der Prüfer geteilte Summe der Einzelbewertungen. Absatz 1 Satz 3 gilt entsprechend.
-- **(3)** Der jeweilige Prüfungsausschuss kann zur Bewertung einzelner, nicht mündlich zu erbringender Prüfungsleistungen gutachterliche Stellungnahmen Dritter, insbesondere berufsbildender Schulen, einholen. Im Rahmen der Begutachtung sind die wesentlichen Abläufe zu dokumentieren und die für die Bewertung erheblichen Tatsachen festzuhalten (§ 39 Absatz 2 und 3 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect)).
+- **(3)** Der jeweilige Prüfungsausschuss kann zur Bewertung einzelner, nicht mündlich zu erbringender Prüfungsleistungen gutachterliche Stellungnahmen Dritter, insbesondere berufsbildender Schulen, einholen. Im Rahmen der Begutachtung sind die wesentlichen Abläufe zu dokumentieren und die für die Bewertung erheblichen Tatsachen festzuhalten (§ 39 Absatz 2 und 3 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md)).
 - **(4)** Die Prüfungsleistungen sind wie folgt zu bewerten:
 - Bewertung Prüfungsleistungen
 
@@ -340,20 +340,20 @@ generated_by: "pipeline/germany/saxony.py"
   - **4.** in keinem Prüfungsbereich mit „ungenügend“ (unter 30 Punkte)
 - bewertet worden sind.
 - **(5)** Über die Feststellung der einzelnen Prüfungsergebnisse ist eine Niederschrift zu fertigen. Sie ist von den Mitgliedern des Prüfungsausschusses für gemeinsame Aufgaben zu unterzeichnen und der zuständigen Stelle unverzüglich vorzulegen.
-- **(6)** Dem Ausbildenden werden auf Verlangen die Ergebnisse der Abschlussprüfung des Auszubildenden übermittelt (§ 37 Absatz 2 Satz 2 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect)).
+- **(6)** Dem Ausbildenden werden auf Verlangen die Ergebnisse der Abschlussprüfung des Auszubildenden übermittelt (§ 37 Absatz 2 Satz 2 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md)).
 
 ### § 27  Prüfungszeugnis
 
-- **(1)** Über die bestandene Abschlussprüfung erhält der Prüfungsteilnehmer von der zuständigen Stelle unverzüglich nach dem Beschluss des Gesamtergebnisses ein Zeugnis (§ 37 Absatz 2 Satz 1 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect)).
+- **(1)** Über die bestandene Abschlussprüfung erhält der Prüfungsteilnehmer von der zuständigen Stelle unverzüglich nach dem Beschluss des Gesamtergebnisses ein Zeugnis (§ 37 Absatz 2 Satz 1 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md)).
 - **(2)** Das Prüfungszeugnis enthält mindestens
-  - **1.** die Bezeichnung „Prüfungszeugnis nach § 37 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect)“,
+  - **1.** die Bezeichnung „Prüfungszeugnis nach § 37 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md)“,
   - **2.** die Personalien des Prüfungsteilnehmers,
   - **3.** die Bezeichnung des Ausbildungsberufes mit Fachrichtung,
   - **4.** Ergebnisse der Prüfungsbereiche nach Punktzahl und das Gesamtergebnis der Abschlussprüfung nach Note und Punktzahl,
   - **5.** das Datum des Bestehens der Abschlussprüfung und der Ausfertigung des Prüfungszeugnisses,
   - **6.** die Unterschriften des Vorsitzenden des Prüfungsausschusses für gemeinsame Aufgaben und des Beauftragten der zuständigen Stelle,
   - **7.** das Siegel der zuständigen Stelle.
-- **(3)** Dem Zeugnis ist auf Antrag des Auszubildenden eine englischsprachige und eine französischsprachige Übersetzung beizufügen. Auf Antrag des Auszubildenden kann das Ergebnis berufsschulischer Leistungsfeststellungen auf dem Zeugnis ausgewiesen werden (§ 37 Absatz 3 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect)).
+- **(3)** Dem Zeugnis ist auf Antrag des Auszubildenden eine englischsprachige und eine französischsprachige Übersetzung beizufügen. Auf Antrag des Auszubildenden kann das Ergebnis berufsschulischer Leistungsfeststellungen auf dem Zeugnis ausgewiesen werden (§ 37 Absatz 3 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md)).
 
 ### § 28  Nicht bestandene Abschlussprüfung
 
@@ -363,7 +363,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 29  Wiederholung der Abschlussprüfung
 
-- **(1)** Die Abschlussprüfung kann im Falle des Nichtbestehens zweimal wiederholt werden (§ 37 Absatz 1 Satz 2 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect)), frühestens jedoch zum jeweils nächsten Prüfungstermin.
+- **(1)** Die Abschlussprüfung kann im Falle des Nichtbestehens zweimal wiederholt werden (§ 37 Absatz 1 Satz 2 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md)), frühestens jedoch zum jeweils nächsten Prüfungstermin.
 - **(2)** In der Wiederholungsprüfung ist der Prüfungsteilnehmer auf Antrag vorbehaltlich der Bestehensregelungen von Prüfungsbereichen zu befreien, wenn seine Leistungen in diesem Prüfungsbereich bei einer höchstens zwei Jahre zurückliegenden Prüfung mit mindestens der Note „ausreichend“ (50 Punkte) bewertet wurden.
 - **(3)** Es gelten die in der Wiederholungsprüfung erzielten Ergebnisse.
 
@@ -371,7 +371,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 30  Umschulung
 
-- Diese Prüfungsordnung ist mit Ausnahme der §§ 7, 9 Absatz 1 bis 5 und § 10 auf Maßnahmen der beruflichen Umschulung nach § 60 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect) entsprechend anzuwenden.
+- Diese Prüfungsordnung ist mit Ausnahme der §§ 7, 9 Absatz 1 bis 5 und § 10 auf Maßnahmen der beruflichen Umschulung nach § 60 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md) entsprechend anzuwenden.
 
 ## Abschnitt 8 Schlussbestimmungen
 

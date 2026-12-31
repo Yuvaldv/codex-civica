@@ -27,12 +27,12 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **1.** Die gemeinsame Prioritätenliste des Landkreises und seiner kreisangehörigen Gemeinden ist anhand des Formblattes in Anlagen 1, 1a und 1b zu erstellen.
 
-- **2.** Voraussetzung für die Aufnahme von Maßnahmen in die gemeinsame Prioritätenliste des Landkreises und seiner kreisangehörigen Gemeinden im Jahr 2023 ist ein Entwurf mit einem Kostenvoranschlag mindestens nach der Leistungsphase 2 und ab 2024 mindestens nach der Leistungsphase 3 der [HOAI](https://www.revosax.sachsen.de/federal_laws/240/redirect) sowie die Bestätigung des Antragstellers im Einzelmaßnahmeblatt (Anlage 1a), dass die im Antrag gemachten Angaben richtig sind. Bei Instandsetzungsmaßnahmen kann zugelassen werden, dass der Kostenvoranschlag ohne zugrundeliegende Ingenieurplanung eingereicht wird.
+- **2.** Voraussetzung für die Aufnahme von Maßnahmen in die gemeinsame Prioritätenliste des Landkreises und seiner kreisangehörigen Gemeinden im Jahr 2023 ist ein Entwurf mit einem Kostenvoranschlag mindestens nach der Leistungsphase 2 und ab 2024 mindestens nach der Leistungsphase 3 der [HOAI](../../regulations/germany/hoai_2013.md) sowie die Bestätigung des Antragstellers im Einzelmaßnahmeblatt (Anlage 1a), dass die im Antrag gemachten Angaben richtig sind. Bei Instandsetzungsmaßnahmen kann zugelassen werden, dass der Kostenvoranschlag ohne zugrundeliegende Ingenieurplanung eingereicht wird.
 
 - **3.** In der gemeinsamen Prioritätenliste sind die aufgenommenen Maßnahmen mit ihren veranschlagten Gesamtkosten, dem Betrag der zu beantragenden Zuweisung und dem Bewilligungszeitraum (vergleiche Nummer 4) auszuweisen (Anlagen 1a und 1b). Der Betrag der zu beantragenden Zuweisung berechnet sich aus den veranschlagten Gesamtkosten abzüglich eines zu erbringenden Eigenanteils. Der Eigenanteil soll 50 Prozent der veranschlagten Gesamtkosten betragen. Der Landkreis kann im Benehmen mit seinen Gemeinden einheitliche Kriterien für einen geringeren Eigenanteil festlegen. Der Eigenanteil darf jedoch 25 Prozent der veranschlagten Gesamtkosten nicht unterschreiten.
 
 - **4.** Der Landkreis legt im Benehmen mit seinen Gemeinden
-  - **–** die konkreten Voraussetzungen für die Aufnahme von Maßnahmen in die Prioritätenliste (insbesondere die erforderliche Leistungsphase nach [HOAI](https://www.revosax.sachsen.de/federal_laws/240/redirect)),
+  - **–** die konkreten Voraussetzungen für die Aufnahme von Maßnahmen in die Prioritätenliste (insbesondere die erforderliche Leistungsphase nach [HOAI](../../regulations/germany/hoai_2013.md)),
   - **–** die Höhe des Eigenanteils und
   - **–** den Zeitraum, innerhalb dessen die Maßnahmen grundsätzlich abzuschließen sind (Bewilligungszeitraum)
     - fest. Über spätere Änderungen des Bewilligungszeitraums im Einzelfall entscheidet der Landkreis im Benehmen mit der betreffenden kreisangehörigen Gemeinde. Die Festlegungen nach Satz 1 und Änderungen nach Satz 2 sind zu dokumentieren.

@@ -65,7 +65,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **Nummer 11** Begleitschreiben und Begleitbericht
   - **Nummer 12** Berichte
   - **Nummer 13** Berichtspflicht der Bewilligungsbehörde in besonderen Fällen
-  - **Nummer 13a** Berichtspflicht in Immunitätsangelegenheiten (vgl. auch § 77 Absatz 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+  - **Nummer 13a** Berichtspflicht in Immunitätsangelegenheiten (vgl. auch § 77 Absatz 2 [IRG](../../laws/germany/irg.md))
   - **Nummer 14** Übersetzungen
   - **Nummer 15** Kosten der Rechtshilfe
 
@@ -94,26 +94,26 @@ generated_by: "pipeline/germany/saxony.py"
 - Abschnitt 2<br/> Besondere Richtlinien für eingehende Ersuchen
 
 - Unterabschnitt 1<br/> Ersuchen um Auslieferung
-  - **Nummer 32** Staatsangehörigkeit der verfolgten Person (§ 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+  - **Nummer 32** Staatsangehörigkeit der verfolgten Person (§ 2 [IRG](../../laws/germany/irg.md))
   - **Nummer 33** (unbesetzt)
   - **Nummer 34** Zuständigkeit bei Gefahr im Verzug
   - **Nummer 35** Verdacht einer Auslandsstraftat
-  - **Nummer 36** Vorläufige Festnahme (§ 19 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+  - **Nummer 36** Vorläufige Festnahme (§ 19 [IRG](../../laws/germany/irg.md))
   - **Nummer 37** Vorläufige Maßnahmen der Generalstaatsanwaltschaft
   - **Nummer 38** Mitteilung der vorläufigen Festnahme an die ausländische Behörde
   - **Nummer 39** Bericht über die vorläufige Auslieferungshaft und Festnahme
-  - **Nummer 40** Amtsrichterliche Vernehmung eines nicht aufgrund eines Auslieferungshaftbefehls vorläufig Festgenommenen (§ 22 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
-  - **Nummer 41** Amtsrichterliche Vernehmung des aufgrund eines Auslieferungshaftbefehls Festgenommenen (§ 21 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+  - **Nummer 40** Amtsrichterliche Vernehmung eines nicht aufgrund eines Auslieferungshaftbefehls vorläufig Festgenommenen (§ 22 [IRG](../../laws/germany/irg.md))
+  - **Nummer 41** Amtsrichterliche Vernehmung des aufgrund eines Auslieferungshaftbefehls Festgenommenen (§ 21 [IRG](../../laws/germany/irg.md))
   - **Nummer 42** Haftfristen
   - **Nummer 43** Erste Maßnahmen nach Eingang des Auslieferungsersuchens
-  - **Nummer 44** Aufhebung des Auslieferungshaftbefehls (§ 16 Absatz 2, § 24 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+  - **Nummer 44** Aufhebung des Auslieferungshaftbefehls (§ 16 Absatz 2, § 24 [IRG](../../laws/germany/irg.md))
   - **Nummer 45** Berücksichtigung deutscher Strafansprüche
   - **Nummer 46** Verhältnis zwischen Auslieferung und Ausweisungsverfahren
   - **Nummer 47** Asylverfahren
   - **Nummer 48** Einbürgerungsverfahren
-  - **Nummer 49** Herbeiführung gerichtlicher Entscheidungen nach § 29 Absatz 2, § 42 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect), Berichtspflichten
+  - **Nummer 49** Herbeiführung gerichtlicher Entscheidungen nach § 29 Absatz 2, § 42 [IRG](../../laws/germany/irg.md), Berichtspflichten
   - **Nummer 50** Bericht nach Abschluss des Zulässigkeitsverfahrens oder bei vereinfachter Auslieferung
-  - **Nummer 51** Herausgabe von Gegenständen (§§ 38, 39 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+  - **Nummer 51** Herausgabe von Gegenständen (§§ 38, 39 [IRG](../../laws/germany/irg.md))
   - **Nummer 52** Durchführung der Auslieferung
   - **Nummer 53** Begleitpapiere für die Durchführung der Auslieferung
   - **Nummer 54** Nachträgliche Einwendungen
@@ -121,12 +121,12 @@ generated_by: "pipeline/germany/saxony.py"
   - **Nummer 56** Nachtragsersuchen
 
 - Unterabschnitt 2<br/> Ersuchen um vorübergehende Auslieferung
-  - **Nummer 57** Vorübergehende Auslieferung (§ 37 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+  - **Nummer 57** Vorübergehende Auslieferung (§ 37 [IRG](../../laws/germany/irg.md))
   - **Nummer 58** Bedingungen
   - **Nummer 59** Verzicht auf die Rücklieferung
 
 - Unterabschnitt 3<br/> Ersuchen um Durchlieferung
-  - **Nummer 60** Durchlieferung (§§ 43 ff., § 83f IRG) und unvorhergesehene Zwischenlandung (§ 47 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+  - **Nummer 60** Durchlieferung (§§ 43 ff., § 83f IRG) und unvorhergesehene Zwischenlandung (§ 47 [IRG](../../laws/germany/irg.md))
   - **Nummer 61** Deutsche Strafansprüche
   - **Nummer 62** Übernahme der verfolgten Person
   - **Nummer 63** Durchführung der Durchlieferung
@@ -136,31 +136,31 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Unterabschnitt 5<br/> Ersuchen um Rechtshilfe durch Vollstreckung (Vollstreckungshilfe)
   - **Nummer 64** Vorbereitendes Verfahren
-  - **Nummer 65** Haft zur Sicherung der Vollstreckung (§ 58 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+  - **Nummer 65** Haft zur Sicherung der Vollstreckung (§ 58 [IRG](../../laws/germany/irg.md))
   - **Nummer 66** Anhörung der verurteilten Person
   - **Nummer 67** Vorbereitung der Entscheidung der Strafvollstreckungskammer
-  - **Nummer 68** Herbeiführung der Entscheidung der Strafvollstreckungskammer (§§ 50, 54, 55 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect), §§ 78a, b [GVG](https://www.revosax.sachsen.de/federal_laws/218/redirect))
-  - **Nummer 69** Bericht nach Entscheidung der Strafvollstreckungskammer (§ 55 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
-  - **Nummer 70** Herbeiführung der Entscheidung des Oberlandesgerichts und des Bundesgerichtshofs (§ 55 Absatz 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
-  - **Nummer 71** Mitteilung an das Bundeszentralregister (§§ 55 Absatz 3, 56 Absatz 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+  - **Nummer 68** Herbeiführung der Entscheidung der Strafvollstreckungskammer (§§ 50, 54, 55 [IRG](../../laws/germany/irg.md), §§ 78a, b [GVG](../../laws/germany/gvg.md))
+  - **Nummer 69** Bericht nach Entscheidung der Strafvollstreckungskammer (§ 55 [IRG](../../laws/germany/irg.md))
+  - **Nummer 70** Herbeiführung der Entscheidung des Oberlandesgerichts und des Bundesgerichtshofs (§ 55 Absatz 2 [IRG](../../laws/germany/irg.md))
+  - **Nummer 71** Mitteilung an das Bundeszentralregister (§§ 55 Absatz 3, 56 Absatz 2 [IRG](../../laws/germany/irg.md))
   - **Nummer 72** Übernahme der verurteilten Person
   - **Nummer 73** Beachtung ausländischer Bedingungen und Belange
-  - **Nummer 74** Wegfall der Vollstreckungsvoraussetzungen (§ 57 Absatz 6 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+  - **Nummer 74** Wegfall der Vollstreckungsvoraussetzungen (§ 57 Absatz 6 [IRG](../../laws/germany/irg.md))
   - **Nummer 74a** Abschluss oder Unterbrechung der Vollstreckung
-  - **Nummer 74b** Vereinbarung über die Verwertung, Herausgabe und Aufteilung des abgeschöpften Vermögens (§ 56b [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
-  - **Nummer 74c** Belehrung des Verletzten über das Recht auf Entschädigung nach § 56a IRG (§ 57 Absatz 7 Satz 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+  - **Nummer 74b** Vereinbarung über die Verwertung, Herausgabe und Aufteilung des abgeschöpften Vermögens (§ 56b [IRG](../../laws/germany/irg.md))
+  - **Nummer 74c** Belehrung des Verletzten über das Recht auf Entschädigung nach § 56a IRG (§ 57 Absatz 7 Satz 1 [IRG](../../laws/germany/irg.md))
 
 - Unterabschnitt 6<br/> Ersuchen um sonstige Rechtshilfe
-  - **Nummer 75** Durchsuchung und Beschlagnahme (§ 67 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
-  - **Nummer 76** Herausgabe (§ 66 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+  - **Nummer 75** Durchsuchung und Beschlagnahme (§ 67 [IRG](../../laws/germany/irg.md))
+  - **Nummer 76** Herausgabe (§ 66 [IRG](../../laws/germany/irg.md))
   - **Nummer 76a** Beschlagnahme und Herausgabe von Kulturgütern
   - **Nummer 77** Vernehmung
   - **Nummer 77a** Überwachung des Telekommunikationsverkehrs
   - **Nummer 78** Zustellung
   - **Nummer 79** Gewährung eines Reisekostenvorschusses
-  - **Nummer 80** Vorübergehende Überstellung von Personen in das Ausland für ein ausländisches Verfahren (§ 62 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
-  - **Nummer 81** Vorübergehende Überstellung von Personen aus dem Ausland für ein ausländisches Verfahren (§ 63 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
-  - **Nummer 82** Durchbeförderung von Zeugen und Zeuginnen und Durchbeförderung zur Vollstreckung (§§ 64, 65 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+  - **Nummer 80** Vorübergehende Überstellung von Personen in das Ausland für ein ausländisches Verfahren (§ 62 [IRG](../../laws/germany/irg.md))
+  - **Nummer 81** Vorübergehende Überstellung von Personen aus dem Ausland für ein ausländisches Verfahren (§ 63 [IRG](../../laws/germany/irg.md))
+  - **Nummer 82** Durchbeförderung von Zeugen und Zeuginnen und Durchbeförderung zur Vollstreckung (§§ 64, 65 [IRG](../../laws/germany/irg.md))
   - **Nummer 83** Übersendung von Akten
   - **Nummer 84** Auskunft aus dem Bundeszentralregister
 
@@ -190,7 +190,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Unterabschnitt 3<br/> Ersuchen um vorübergehende Auslieferung
   - **Nummer 102** Voraussetzung und Durchführung
-  - **Nummer 103** Rücklieferung (§ 68 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+  - **Nummer 103** Rücklieferung (§ 68 [IRG](../../laws/germany/irg.md))
 
 - Unterabschnitt 4<br/> Ersuchen um Durchlieferung
   - **Nummer 104** Durchlieferung
@@ -200,13 +200,13 @@ generated_by: "pipeline/germany/saxony.py"
   - **Nummer 106** Anhörung der verurteilten Person
   - **Nummer 107** Berücksichtigung weiterer deutscher Verfahren
   - **Nummer 108** Vorbereitung der Vollstreckungshilfeunterlagen
-  - **Nummer 109** Herbeiführung der Entscheidung des Oberlandesgerichts (§ 71 Absatz 4 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+  - **Nummer 109** Herbeiführung der Entscheidung des Oberlandesgerichts (§ 71 Absatz 4 [IRG](../../laws/germany/irg.md))
   - **Nummer 110** (unbesetzt)
   - **Nummer 111** (unbesetzt)
   - **Nummer 112** Abschließender Bericht
   - **Nummer 113** Durchführung der Überstellung
-  - **Nummer 113a** Bericht vor einer Entscheidung nach § 456a [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect) oder §§ 57, 57a [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect)
-  - **Nummer 113b** Vereinbarung über die Verwertung, Herausgabe und Aufteilung des abgeschöpften Vermögens (§ 71a [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+  - **Nummer 113a** Bericht vor einer Entscheidung nach § 456a [StPO](../../laws/germany/stpo.md) oder §§ 57, 57a [StGB](../../laws/germany/stgb.md)
+  - **Nummer 113b** Vereinbarung über die Verwertung, Herausgabe und Aufteilung des abgeschöpften Vermögens (§ 71a [IRG](../../laws/germany/irg.md))
 
 - Unterabschnitt 6 Ersuchen um sonstige Rechtshilfe
   - **Nummer 114** Durchsuchung, Beschlagnahme und sonstige Maßnahmen mit Richtervorbehalt
@@ -214,8 +214,8 @@ generated_by: "pipeline/germany/saxony.py"
   - **Nummer 116** Zustellung von Ladungen (vgl. die Muster mit den Nummern 31c, 31d)
   - **Nummer 117** Vernehmung von Beschuldigten, Zeuginnen, Zeugen und Sachverständigen
   - **Nummer 118** Auskunft, Überlassung von Akten
-  - **Nummer 119** Vorübergehende Überstellung von Personen aus dem Ausland für ein deutsches Verfahren (§ 69 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
-  - **Nummer 120** Vorübergehende Überstellung von Personen in das Ausland für ein deutsches Verfahren (§ 70 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+  - **Nummer 119** Vorübergehende Überstellung von Personen aus dem Ausland für ein deutsches Verfahren (§ 69 [IRG](../../laws/germany/irg.md))
+  - **Nummer 120** Vorübergehende Überstellung von Personen in das Ausland für ein deutsches Verfahren (§ 70 [IRG](../../laws/germany/irg.md))
   - **Nummer 121** Unmittelbarer Verkehr mit Personen im Ausland
 
 - Zweiter Teil<br/> Rechtshilfeverkehr der Polizei- und Finanzbehörden
@@ -276,7 +276,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **Nummer 151** Einschaltung von EUROJUST und Europäischem Justiziellen Netz (EJN)
   - **Nummer 151a** Unterstützung durch das Europäische Polizeiamt (Europol)
   - **Nummer 151b** Zusammenarbeit mit dem Europäischen Amt für Betrugsbekämpfung (OLAF)
-  - **Nummer 152** Stufensystem des § 1 Absatz 3 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) bei eingehenden Ersuchen
+  - **Nummer 152** Stufensystem des § 1 Absatz 3 [IRG](../../laws/germany/irg.md) bei eingehenden Ersuchen
 
 - Zweiter Teil<br/> Europäischer Haftbefehl
   - **Nummer 153** Materialien und Muster zum Europäischen Haftbefehl
@@ -346,14 +346,14 @@ generated_by: "pipeline/germany/saxony.py"
   - **Nummer 168** Geschäftsverkehr mit den Mitgliedstaaten
 
 - Unterabschnitt 2<br/> Eingehende Ersuchen
-  - **Nummer 169** Verfolgbarkeit im Inland (§ 87d Nummer 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
-  - **Nummer 170** Herbeiführung der gerichtlichen Entscheidung (§§ 87g, 87i [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
-  - **Nummer 171** Gerichtliche Entscheidung nach Einspruch des Betroffenen (§ 87h IRG); Vollstreckung (§ 87n [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
-  - **Nummer 172** Gerichtliche Entscheidung auf Antrag des Bundesamts für Justiz (§ 87i IRG); Vollstreckung (§ 87n [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+  - **Nummer 169** Verfolgbarkeit im Inland (§ 87d Nummer 1 [IRG](../../laws/germany/irg.md))
+  - **Nummer 170** Herbeiführung der gerichtlichen Entscheidung (§§ 87g, 87i [IRG](../../laws/germany/irg.md))
+  - **Nummer 171** Gerichtliche Entscheidung nach Einspruch des Betroffenen (§ 87h IRG); Vollstreckung (§ 87n [IRG](../../laws/germany/irg.md))
+  - **Nummer 172** Gerichtliche Entscheidung auf Antrag des Bundesamts für Justiz (§ 87i IRG); Vollstreckung (§ 87n [IRG](../../laws/germany/irg.md))
   - **Nummer 173** Besonderheiten bei Opferentschädigungen
-  - **Nummer 174** Rechtsbeschwerde; Zulassung der Rechtsbeschwerde (§§ 87j, 87k [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+  - **Nummer 174** Rechtsbeschwerde; Zulassung der Rechtsbeschwerde (§§ 87j, 87k [IRG](../../laws/germany/irg.md))
   - **Nummer 175** Anrufung des Bundesgerichtshofes
-  - **Nummer 176** Mitteilung an das Bundeszentralregister (§ 87m Absatz 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+  - **Nummer 176** Mitteilung an das Bundeszentralregister (§ 87m Absatz 2 [IRG](../../laws/germany/irg.md))
 
 - Unterabschnitt 3<br/> Ausgehende Ersuchen
   - **Nummer 177** Nutzung des elektronischen Formulars des Bundesamts für Justiz; Übersendung der inländischen Entscheidung an das Bundesamt für Justiz
@@ -366,19 +366,19 @@ generated_by: "pipeline/germany/saxony.py"
 - Unterabschnitt 1<br/> Eingehende Ersuchen
   - **Nummer 181** Anwendungsbereich; anzuwendende Vorschriften
   - **Nummer 182** Konsultationspflichten; Ablehnung eines Ersuchens
-  - **Nummer 183** Sicherstellung; Anhörung der verurteilten Person und Dritter (§ 88d Absatz 1 Satz 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+  - **Nummer 183** Sicherstellung; Anhörung der verurteilten Person und Dritter (§ 88d Absatz 1 Satz 1 [IRG](../../laws/germany/irg.md))
   - **Nummer 184** Vorbereitung der Entscheidung der Strafvollstreckungskammer
-  - **Nummer 185** Herbeiführung der Entscheidung der Strafvollstreckungskammer (§ 88d Absatz 1 Satz 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
-  - **Nummer 186** Aufschub des Verfahrens (§ 88d Absatz 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)); Sicherstellung
+  - **Nummer 185** Herbeiführung der Entscheidung der Strafvollstreckungskammer (§ 88d Absatz 1 Satz 2 [IRG](../../laws/germany/irg.md))
+  - **Nummer 186** Aufschub des Verfahrens (§ 88d Absatz 2 [IRG](../../laws/germany/irg.md)); Sicherstellung
   - **Nummer 187** Unterrichtung des ersuchenden Mitgliedstaats über Rechtsmittel
   - **Nummer 188** Ergebnis des Verfahrens
-  - **Nummer 189** Aufteilung der Erträge; Herausgabe von Kulturgütern (§ 88f [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+  - **Nummer 189** Aufteilung der Erträge; Herausgabe von Kulturgütern (§ 88f [IRG](../../laws/germany/irg.md))
 
 - Unterabschnitt 2<br/> Ausgehende Ersuchen
   - **Nummer 190** Vollstreckungsunterlagen
   - **Nummer 191** Informationspflichten; Rücknahme des Ersuchens
-  - **Nummer 192** Vereinbarung über eine Vollstreckung des Wertersatzes (§ 90 Absatz 3 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
-  - **Nummer 193** Vereinbarung über die Verwertung, Herausgabe und Aufteilung des abgeschöpften Vermögens (§ 90 Absatz 4 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+  - **Nummer 192** Vereinbarung über eine Vollstreckung des Wertersatzes (§ 90 Absatz 3 [IRG](../../laws/germany/irg.md))
+  - **Nummer 193** Vereinbarung über die Verwertung, Herausgabe und Aufteilung des abgeschöpften Vermögens (§ 90 Absatz 4 [IRG](../../laws/germany/irg.md))
 
 - Vierter Teil<br/> Sonstiger Rechtshilfeverkehr mit den Mitgliedstaaten der Europäischen Union
 
@@ -386,7 +386,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **Nummer 194** Anwendungsbereich; anzuwendende Vorschriften
 
 - Unterabschnitt 1<br/> Eingehende Ersuchen
-  - **Nummer 195** Aufschub der Bewilligung von Maßnahmen (§ 94 Absatz 3 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+  - **Nummer 195** Aufschub der Bewilligung von Maßnahmen (§ 94 Absatz 3 [IRG](../../laws/germany/irg.md))
   - **Nummer 196** Dauer und Aufhebung von Sicherstellungsmaßnahmen
   - **Nummer 197** Ablehnung einer Sicherstellungsmaßnahme
   - **Nummer 198** Unterrichtung über das weitere Verfahren
@@ -404,9 +404,9 @@ generated_by: "pipeline/germany/saxony.py"
 - Zweiter Teil<br/> Bedeutung der Muster
 
 - Anhang I<br/> Deutsche Vorschriften
-  - **Nummer 1** [Gesetz über die internationale Rechtshilfe in Strafsachen](https://www.revosax.sachsen.de/federal_laws/251/redirect) ([IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
-  - **Nummer 2** Gesetz zur Ausführung des Übereinkommens vom 21. März 1983 über die Überstellung verurteilter Personen ([ÜAG](https://www.revosax.sachsen.de/federal_laws/1008/redirect))
-  - **Nummer 3** [Gesetz über die Konsularbeamten, ihre Aufgaben und Befugnisse](https://www.revosax.sachsen.de/federal_laws/265/redirect) (Auszug)
+  - **Nummer 1** [Gesetz über die internationale Rechtshilfe in Strafsachen](../../laws/germany/irg.md) ([IRG](../../laws/germany/irg.md))
+  - **Nummer 2** Gesetz zur Ausführung des Übereinkommens vom 21. März 1983 über die Überstellung verurteilter Personen ([ÜAG](../../laws/germany/_ag.md))
+  - **Nummer 3** [Gesetz über die Konsularbeamten, ihre Aufgaben und Befugnisse](../../laws/germany/konsg.md) (Auszug)
   - **Nummer 4** Zuständigkeitsvereinbarung 2004
   - **Nummer 5** Vereinbarung des Bundes und der Länder über die Kosten in Einlieferungssachen
   - **Nummer 6** Bekanntmachung der im internationalen Rechtshilfeverkehr in strafrechtlichen Angelegenheiten bei der Hereinschaffung und der Herausgabe von Gegenständen zu beachtenden zoll- und außenwirtschaftsrechtlichen Bestimmungen
@@ -442,13 +442,13 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Nummer 2 Internationale Rechtshilfe
 
-- Internationale Rechtshilfe im Sinne dieser Richtlinien ist jede Unterstützung, die für ein Verfahren in einer strafrechtlichen Angelegenheit (§ 1 des Gesetzes über die Internationale Rechtshilfe in Strafsachen– [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) –, abgedruckt im Anhang I unter Nummer 1) in einem anderen Staat gewährt wird, unabhängig davon, ob das Verfahren von einem Gericht oder einer anderen Behörde betrieben wird und ob die Rechtshilfe von einem Gericht oder von einer anderen Behörde zu leisten ist.
+- Internationale Rechtshilfe im Sinne dieser Richtlinien ist jede Unterstützung, die für ein Verfahren in einer strafrechtlichen Angelegenheit (§ 1 des Gesetzes über die Internationale Rechtshilfe in Strafsachen– [IRG](../../laws/germany/irg.md) –, abgedruckt im Anhang I unter Nummer 1) in einem anderen Staat gewährt wird, unabhängig davon, ob das Verfahren von einem Gericht oder einer anderen Behörde betrieben wird und ob die Rechtshilfe von einem Gericht oder von einer anderen Behörde zu leisten ist.
 
 - Nummer 3 Leistung von Rechtshilfe
 
 - **(1)** Eine Pflicht zur Rechtshilfe besteht nur, soweit sie durch eine völkerrechtliche Übereinkunft oder aufgrund eines Rahmenbeschlusses der Europäischen Union übernommen ist. Besteht keine Pflicht zur Rechtshilfe, ergibt sich aus dem Recht des ersuchten Staates, ob und inwieweit sie geleistet werden darf.
 
-- **(2)** Die einschlägigen deutschen Vorschriften enthält vor allem das [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect). Die wesentlichen völkerrechtlichen Übereinkünfte, die Rahmenbeschlüsse und Hinweise auf das ausländische Recht sind in den Anhängen II (Länderteil) und III (Rahmenbeschlüsse) angeführt.
+- **(2)** Die einschlägigen deutschen Vorschriften enthält vor allem das [IRG](../../laws/germany/irg.md). Die wesentlichen völkerrechtlichen Übereinkünfte, die Rahmenbeschlüsse und Hinweise auf das ausländische Recht sind in den Anhängen II (Länderteil) und III (Rahmenbeschlüsse) angeführt.
 
 - Nummer 4 Umfang der Rechtshilfe
 
@@ -456,7 +456,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(2)** Ausnahmsweise können schon vor Stellung eines Ersuchens vorbereitende Maßnahmen getroffen werden (z.B. Inhaftnahme zur Vorbereitung einer Auslieferung, Beschlagnahme in Erwartung eines Herausgabeersuchens, Ermittlung des Wohnorts und der Aussagebereitschaft eines Zeugen zur Vorbereitung eines Vernehmungsersuchens, nicht jedoch Einholung einer Genehmigung nach Nummer 142).
 
-- **(3)** Spontanauskünfte (§§ 61a, 92c [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)) sind auf dem diplomatischen Geschäftsweg zu übermitteln, soweit eine völkerrechtliche Übereinkunft keine abweichende Regelung für die Übermittlung personenbezogener Daten durch Gerichte oder Staatsanwaltschaften ohne Vorliegen eines Rechtshilfeersuchens enthält.
+- **(3)** Spontanauskünfte (§§ 61a, 92c [IRG](../../laws/germany/irg.md)) sind auf dem diplomatischen Geschäftsweg zu übermitteln, soweit eine völkerrechtliche Übereinkunft keine abweichende Regelung für die Übermittlung personenbezogener Daten durch Gerichte oder Staatsanwaltschaften ohne Vorliegen eines Rechtshilfeersuchens enthält.
 
 - Nummer 5 Geschäftswege
 
@@ -488,7 +488,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **c)** die Vornahmebehörde
     - **–** sie führt eingehende Ersuchen aus (vgl. Nummer 22).
 
-- **(2)** Wem die Befugnis zur Bewilligung der Rechtshilfe zusteht, ergibt sich aus § 74 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect), der Zuständigkeitsvereinbarung und ihren Ergänzungen (abgedruckt im Anhang I unter Nummer 4) sowie den hierzu ergangenen Regelungen. Die Prüfungsbehörden der Länder werden durch landesrechtliche Vorschriften bestimmt. Eine Behörde kann zugleich Bewilligungs-, Prüfungs- und Vornahmebehörde sein.
+- **(2)** Wem die Befugnis zur Bewilligung der Rechtshilfe zusteht, ergibt sich aus § 74 [IRG](../../laws/germany/irg.md), der Zuständigkeitsvereinbarung und ihren Ergänzungen (abgedruckt im Anhang I unter Nummer 4) sowie den hierzu ergangenen Regelungen. Die Prüfungsbehörden der Länder werden durch landesrechtliche Vorschriften bestimmt. Eine Behörde kann zugleich Bewilligungs-, Prüfungs- und Vornahmebehörde sein.
 
 - Nummer 8 Form der Schriftstücke
 
@@ -509,7 +509,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Nummer 9 Unterzeichnung und Beglaubigung
 
-- **(1)** Alle an ausländische Behörden gerichteten amtlichen Schreiben müssen von einer Richterin, einem Richter, einer Beamtin oder einem Beamten des höheren Dienstes und vergleichbarer Laufbahngruppen oder bei nach dem [Rechtspflegergesetz](https://www.revosax.sachsen.de/federal_laws/1014/redirect) übertragenen Aufgaben von einer Rechtspflegerin oder einem Rechtspfleger unterzeichnet werden. Mit Zustimmung der obersten Justiz- oder Verwaltungsbehörde sind Ausnahmen von Satz 1 zulässig.
+- **(1)** Alle an ausländische Behörden gerichteten amtlichen Schreiben müssen von einer Richterin, einem Richter, einer Beamtin oder einem Beamten des höheren Dienstes und vergleichbarer Laufbahngruppen oder bei nach dem [Rechtspflegergesetz](../../laws/germany/rpflg_1969.md) übertragenen Aufgaben von einer Rechtspflegerin oder einem Rechtspfleger unterzeichnet werden. Mit Zustimmung der obersten Justiz- oder Verwaltungsbehörde sind Ausnahmen von Satz 1 zulässig.
 
 - **(2)** Die Beglaubigung von Schriftstücken, die zur Verwendung im Ausland bestimmt sind, kann auch von einer Urkundsbeamtin oder einem Urkundsbeamten der Geschäftsstelle vorgenommen werden.
 
@@ -558,7 +558,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(3)** Von jeder gerichtlichen Entscheidung, die sich mit grundsätzlichen Fragen des Rechtshilferechts befasst, sind der obersten Justiz- oder Verwaltungsbehörde drei Mehrfertigungen vorzulegen.
 
-- Nummer 13a Berichtspflicht in Immunitätsangelegenheiten (vgl. auch § 77 Absatz 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 13a Berichtspflicht in Immunitätsangelegenheiten (vgl. auch § 77 Absatz 2 [IRG](../../laws/germany/irg.md))
 
 - Ist von der Erledigung eines eingehenden Ersuchens ein Abgeordneter des Deutschen Bundestages, ein Abgeordneter eines Landesparlaments oder ein Mitglied des Europäischen Parlaments aus der Bundesrepublik Deutschland betroffen oder berührt die Erledigung die Genehmigungsvorbehalte für Durchsuchung und Beschlagnahme in den Räumen eines Parlaments, so ist der obersten Justiz- oder Verwaltungsbehörde vorab zu berichten und deren Äußerung abzuwarten. Im Übrigen gelten die Nummern 191 ff. der Richtlinien für das Strafverfahren und das Bußgeldverfahren (RiStBV) entsprechend.
 
@@ -590,7 +590,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Bei eingehenden Ersuchen muss von der Bewilligungsbehörde zunächst geprüft werden, ob eine Pflicht zur Leistung der erbetenen Rechtshilfe besteht (vgl. Nummer 3).
 
-- **(2)** Besteht keine völkerrechtliche Übereinkunft zur Leistung der Rechtshilfe, kann sie nach Maßgabe des [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) bewilligt werden.
+- **(2)** Besteht keine völkerrechtliche Übereinkunft zur Leistung der Rechtshilfe, kann sie nach Maßgabe des [IRG](../../laws/germany/irg.md) bewilligt werden.
 
 - Nummer 17 Fehlerhafte Zuleitung
 
@@ -608,9 +608,9 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(2)** Hat die Bewilligungsbehörde ein Ersuchen abgelehnt, berichtet sie der obersten Justiz- oder Verwaltungsbehörde unter Beifügung einer Mehrfertigung des Ersuchens nachträglich. In besonderen Fällen im Sinne von Nummer 13 Absatz 1 ist vorab zu berichten und die Äußerung der obersten Justiz- oder Verwaltungsbehörde abzuwarten.
 
-- **(3)** Hält die Bewilligungsbehörde es für erforderlich, dass das Oberlandesgericht gemäß § 61 Absatz 1 Satz 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) über die Zulässigkeit der Rechtshilfe entscheidet, berichtet sie unter Beifügung des Ersuchens der obersten Justiz- oder Verwaltungsbehörde und wartet deren Äußerung ab.
+- **(3)** Hält die Bewilligungsbehörde es für erforderlich, dass das Oberlandesgericht gemäß § 61 Absatz 1 Satz 2 [IRG](../../laws/germany/irg.md) über die Zulässigkeit der Rechtshilfe entscheidet, berichtet sie unter Beifügung des Ersuchens der obersten Justiz- oder Verwaltungsbehörde und wartet deren Äußerung ab.
 
-- **(4)** Beschließt das Oberlandesgericht, eine Entscheidung des Bundesgerichtshofs einzuholen (§ 61 Absatz 1 Satz 4 in Verbindung mit § 42 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)), leitet die Generalstaatsanwaltschaft die Vorgänge unmittelbar dem Generalbundesanwalt zu; sie berichtet gleichzeitig ihrer vorgesetzten Behörde.
+- **(4)** Beschließt das Oberlandesgericht, eine Entscheidung des Bundesgerichtshofs einzuholen (§ 61 Absatz 1 Satz 4 in Verbindung mit § 42 [IRG](../../laws/germany/irg.md)), leitet die Generalstaatsanwaltschaft die Vorgänge unmittelbar dem Generalbundesanwalt zu; sie berichtet gleichzeitig ihrer vorgesetzten Behörde.
 
 - **(5)** Bei eingehenden Ersuchen, die Zuwiderhandlungen gegen Vorschriften über öffentlich-rechtliche Abgaben oder einen Bannbruch betreffen, stellt die Bewilligungsbehörde die Beteiligung der Steuer- bzw. Zollfahndungsdienste sicher, es sei denn, es handelt sich um ein Zustellungs- oder Vollstreckungshilfeersuchen.
 
@@ -626,13 +626,13 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Nummer 21 Bindungswirkung der Bewilligung
 
-- **(1)** Die Vornahmebehörde ist an die Entscheidung der Bewilligungsbehörde über die Zulässigkeit der Rechtshilfe gebunden. Ist die Vornahmebehörde jedoch ein Gericht, kann sie eine Entscheidung des Oberlandesgerichts herbeiführen (§§ 60, 61 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)). In diesem Fall empfiehlt es sich, die Sache dem Oberlandesgericht über die Bewilligungsbehörde vorzulegen. Diese hat die Möglichkeit der Abhilfe. Sie berichtet in diesen Fällen der obersten Justiz- oder Verwaltungsbehörde und wartet deren Äußerung ab.
+- **(1)** Die Vornahmebehörde ist an die Entscheidung der Bewilligungsbehörde über die Zulässigkeit der Rechtshilfe gebunden. Ist die Vornahmebehörde jedoch ein Gericht, kann sie eine Entscheidung des Oberlandesgerichts herbeiführen (§§ 60, 61 [IRG](../../laws/germany/irg.md)). In diesem Fall empfiehlt es sich, die Sache dem Oberlandesgericht über die Bewilligungsbehörde vorzulegen. Diese hat die Möglichkeit der Abhilfe. Sie berichtet in diesen Fällen der obersten Justiz- oder Verwaltungsbehörde und wartet deren Äußerung ab.
 
 - **(2)** Werden nachträglich Umstände bekannt, die es zweifelhaft erscheinen lassen, ob die Rechtshilfe hätte bewilligt werden dürfen, ist die Bewilligungsbehörde zu unterrichten und deren Äußerung abzuwarten.
 
 - Nummer 22 Erledigung des Ersuchens
 
-- **(1)** Hält die Bewilligungsbehörde die Voraussetzungen für die Leistung der Rechtshilfe für gegeben, so ist das Ersuchen, soweit nicht gesetzlich oder vertraglich etwas anderes bestimmt ist, von der Vornahmebehörde nach denselben Vorschriften auszuführen, die gelten würden, wenn das Ersuchen von einer deutschen Behörde gestellt worden wäre; dies gilt auch für Zwangsmaßnahmen, die bei der Erledigung des Ersuchens notwendig werden (§ 59 Absatz 3, § 77 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)). Besonderen Wünschen der ersuchenden Behörde ist zu entsprechen, soweit nicht zwingende Vorschriften entgegenstehen.
+- **(1)** Hält die Bewilligungsbehörde die Voraussetzungen für die Leistung der Rechtshilfe für gegeben, so ist das Ersuchen, soweit nicht gesetzlich oder vertraglich etwas anderes bestimmt ist, von der Vornahmebehörde nach denselben Vorschriften auszuführen, die gelten würden, wenn das Ersuchen von einer deutschen Behörde gestellt worden wäre; dies gilt auch für Zwangsmaßnahmen, die bei der Erledigung des Ersuchens notwendig werden (§ 59 Absatz 3, § 77 [IRG](../../laws/germany/irg.md)). Besonderen Wünschen der ersuchenden Behörde ist zu entsprechen, soweit nicht zwingende Vorschriften entgegenstehen.
 
 - **(2)** Das Rechtshilfegeschäft soll grundsätzlich nicht vor der Entscheidung der Bewilligungsbehörde nach Absatz 1 vorgenommen werden. Ausnahmsweise darf die Vornahmebehörde das Rechtshilfegeschäft bei Gefahr im Verzug davor ausführen, wenn gegen die Gewährung der Rechtshilfe keine Bedenken bestehen. Ist das Rechtshilfegeschäft davor vorgenommen worden, so übersendet die Vornahmebehörde das Ersuchen und die Erledigungsstücke der Bewilligungsbehörde.
 
@@ -644,7 +644,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Nummer 22a Akteneinsicht
 
-- **(1)** Für die Gewährung von Einsicht in einen Rechtshilfevorgang gelten die Vorschriften der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) ([StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect)) und der Nummern 182 bis 189 RiStBV entsprechend. Enthalten die Vorgänge Unterlagen, die außenpolitische Belange der Bundesrepublik Deutschland berühren können, so ist vor Genehmigung der Einsicht der obersten Justiz- oder Verwaltungsbehörde zu berichten und deren Entscheidung abzuwarten. Vorgänge, die die Bewilligung betreffen, unterliegen grundsätzlich nicht der Akteneinsicht.
+- **(1)** Für die Gewährung von Einsicht in einen Rechtshilfevorgang gelten die Vorschriften der [Strafprozessordnung](../../laws/germany/stpo.md) ([StPO](../../laws/germany/stpo.md)) und der Nummern 182 bis 189 RiStBV entsprechend. Enthalten die Vorgänge Unterlagen, die außenpolitische Belange der Bundesrepublik Deutschland berühren können, so ist vor Genehmigung der Einsicht der obersten Justiz- oder Verwaltungsbehörde zu berichten und deren Entscheidung abzuwarten. Vorgänge, die die Bewilligung betreffen, unterliegen grundsätzlich nicht der Akteneinsicht.
 
 - **(2)** Vor der Gewährung der beantragten Akteneinsicht ist die ersuchende Behörde auf dem vorgesehenen Geschäftsweg um Äußerung zu bitten, ob und in welchem Umfang Akteneinsicht gewährt werden kann, sofern nicht offenkundig ist, dass die Gewährung von Akteneinsicht den Zweck des Verfahrens der ersuchenden Behörde nicht gefährdet.
 
@@ -721,7 +721,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ##### Unterabschnitt 1 Ersuchen um Auslieferung
 
-- Nummer 32 Staatsangehörigkeit der verfolgten Person (§ 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 32 Staatsangehörigkeit der verfolgten Person (§ 2 [IRG](../../laws/germany/irg.md))
 
 - Bei Zweifeln über die Staatsangehörigkeit der verfolgten Person kann die zuständige Behörde mit den Behörden der inneren Verwaltung und unmittelbar mit den ausländischen diplomatischen und konsularischen Vertretungen in Verbindung treten.
 
@@ -729,17 +729,17 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Nummer 34 Zuständigkeit bei Gefahr im Verzug
 
-- Eine örtlich nicht zuständige Generalstaatsanwaltschaft hat sich den innerhalb ihres Bezirks vorzunehmenden Amtshandlungen zu unterziehen, bei denen Gefahr im Verzug ist (§ 77 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) in Verbindung mit § 143 Absatz 2 [GVG](https://www.revosax.sachsen.de/federal_laws/218/redirect)). Gleiches gilt für Untersuchungshandlungen eines örtlich nicht zuständigen Oberlandesgerichts (§ 77 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) in Verbindung mit § 21 [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect)).
+- Eine örtlich nicht zuständige Generalstaatsanwaltschaft hat sich den innerhalb ihres Bezirks vorzunehmenden Amtshandlungen zu unterziehen, bei denen Gefahr im Verzug ist (§ 77 [IRG](../../laws/germany/irg.md) in Verbindung mit § 143 Absatz 2 [GVG](../../laws/germany/gvg.md)). Gleiches gilt für Untersuchungshandlungen eines örtlich nicht zuständigen Oberlandesgerichts (§ 77 [IRG](../../laws/germany/irg.md) in Verbindung mit § 21 [StPO](../../laws/germany/stpo.md)).
 
 - Nummer 35 Verdacht einer Auslandsstraftat
 
 - **(1)** Stellt eine Behörde fest, dass eine Person, die sich in der Bundesrepublik Deutschland aufhält, in dem Verdacht steht, im Ausland eine Straftat begangen zu haben, oder dass sie im Ausland wegen einer solchen Tat zu einer Freiheitsstrafe verurteilt worden ist, die sie noch zu verbüßen hat, benachrichtigt sie unverzüglich und unmittelbar die Generalstaatsanwaltschaft, und zwar auch dann, wenn die Person nicht festgenommen wird. Vor der Entscheidung der Generalstaatsanwaltschaft dürfen keine Maßnahmen getroffen werden, die eine Auslieferung des Ausländers unmöglich machen würden.
 
-- **(2)** Falls die Generalstaatsanwaltschaft damit rechnet, dass die ausländische Behörde die Auslieferung zur Verfolgung oder Vollstreckung betreiben wird, berichtet sie ihrer vorgesetzten Behörde und wartet deren Weisung ab, sofern sie nicht selbst Bewilligungsbehörde ist. Ist sie Bewilligungsbehörde, so fragt sie bei der ausländischen Behörde an, ob um vorläufige Festnahme ersucht wird. Erfolgt die Anfrage unmittelbar, unterrichtet sie nachrichtlich das Bundeskriminalamt über das Landeskriminalamt. Unter den Voraussetzungen des § 16 Absatz 1 Nummer 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) veranlasst sie – auch ohne ein entsprechendes Ersuchen – die Festnahme der Person und beantragt die Anordnung der vorläufigen Auslieferungshaft.
+- **(2)** Falls die Generalstaatsanwaltschaft damit rechnet, dass die ausländische Behörde die Auslieferung zur Verfolgung oder Vollstreckung betreiben wird, berichtet sie ihrer vorgesetzten Behörde und wartet deren Weisung ab, sofern sie nicht selbst Bewilligungsbehörde ist. Ist sie Bewilligungsbehörde, so fragt sie bei der ausländischen Behörde an, ob um vorläufige Festnahme ersucht wird. Erfolgt die Anfrage unmittelbar, unterrichtet sie nachrichtlich das Bundeskriminalamt über das Landeskriminalamt. Unter den Voraussetzungen des § 16 Absatz 1 Nummer 2 [IRG](../../laws/germany/irg.md) veranlasst sie – auch ohne ein entsprechendes Ersuchen – die Festnahme der Person und beantragt die Anordnung der vorläufigen Auslieferungshaft.
 
-- Nummer 36 Vorläufige Festnahme (§ 19 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 36 Vorläufige Festnahme (§ 19 [IRG](../../laws/germany/irg.md))
 
-- **(1)** Jede Staatsanwaltschaft und die Beamten des Polizeidienstes sind unter den Voraussetzungen der §§ 15 und 16 IRG befugt, die verfolgte Person vorläufig festzunehmen. Anlass für die Annahme eines dringenden Tatverdachts im Sinne des § 16 Absatz 1 Nummer 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) kann z.B. eine Ausschreibung zur Festnahme in Fahndungshilfsmitteln oder das Geständnis der Person sein.
+- **(1)** Jede Staatsanwaltschaft und die Beamten des Polizeidienstes sind unter den Voraussetzungen der §§ 15 und 16 IRG befugt, die verfolgte Person vorläufig festzunehmen. Anlass für die Annahme eines dringenden Tatverdachts im Sinne des § 16 Absatz 1 Nummer 2 [IRG](../../laws/germany/irg.md) kann z.B. eine Ausschreibung zur Festnahme in Fahndungshilfsmitteln oder das Geständnis der Person sein.
 
 - **(2)** Kann ein Ersuchen um vorläufige Festnahme nicht alsbald ausgeführt werden oder bestehen gegen die Ausführung Bedenken, ist das Ersuchen der Generalstaatsanwaltschaft vorzulegen. Bis zu einer anderen Weisung ist gegebenenfalls die Fahndung fortzusetzen.
 
@@ -749,7 +749,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Nummer 37 Vorläufige Maßnahmen der Generalstaatsanwaltschaft
 
-- **(1)** Erscheint die Auslieferung nicht von vornherein unzulässig und bestehen auch sonst gegen die Ausführung eines Festnahmeersuchens keine Bedenken, trifft die Generalstaatsanwaltschaft unverzüglich die notwendigen Maßnahmen. Unter den Voraussetzungen des § 16 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) beantragt sie bei dem Oberlandesgericht die Anordnung der vorläufigen Auslieferungshaft (vgl. Muster Nummer 4). Für die Fahndung stehen ihr alle Mittel zu Gebote, die im deutschen Strafverfahren zulässig sind.
+- **(1)** Erscheint die Auslieferung nicht von vornherein unzulässig und bestehen auch sonst gegen die Ausführung eines Festnahmeersuchens keine Bedenken, trifft die Generalstaatsanwaltschaft unverzüglich die notwendigen Maßnahmen. Unter den Voraussetzungen des § 16 [IRG](../../laws/germany/irg.md) beantragt sie bei dem Oberlandesgericht die Anordnung der vorläufigen Auslieferungshaft (vgl. Muster Nummer 4). Für die Fahndung stehen ihr alle Mittel zu Gebote, die im deutschen Strafverfahren zulässig sind.
 
 - **(2)** Auch während der Fahndung ermittelt die Generalstaatsanwaltschaft, ob der Auslieferung Hindernisse entgegenstehen.
 
@@ -761,53 +761,53 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Nummer 39 Bericht über die vorläufige Auslieferungshaft und Festnahme
 
-- **(1)** In den Fällen der §§ 16 und 19 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) berichtet die Generalstaatsanwaltschaft ihrer vorgesetzten Behörde (vgl. Muster Nummer 5). Der Bericht kann entfallen, wenn sich die verfolgte Person mit der vereinfachten Auslieferung einverstanden erklärt hat und alsbald nach Nummer 50 Absatz 2 berichtet werden kann.
+- **(1)** In den Fällen der §§ 16 und 19 [IRG](../../laws/germany/irg.md) berichtet die Generalstaatsanwaltschaft ihrer vorgesetzten Behörde (vgl. Muster Nummer 5). Der Bericht kann entfallen, wenn sich die verfolgte Person mit der vereinfachten Auslieferung einverstanden erklärt hat und alsbald nach Nummer 50 Absatz 2 berichtet werden kann.
 
 - **(2)** Ist die verfolgte Person nicht aufgrund eines durch die oberste Justizbehörde übermittelten ausländischen Ersuchens festgenommen worden, sind in dem Bericht möglichst genaue Angaben über die Person zu machen; auch ist mitzuteilen, welchen Inhalt das ausländische Ersuchen hat oder welche Umstände die Festnahme veranlasst haben.
 
 - **(3)** Im Fall einer vorläufigen Festnahme gibt die Generalstaatsanwaltschaft in dem Bericht ferner an, ob die Mitteilung nach Nummer 38 gemacht worden ist und gegebenenfalls welche Antwort die ausländische Behörde erteilt hat.
 
-- Nummer 40 Amtsrichterliche Vernehmung eines nicht aufgrund eines Auslieferungshaftbefehls vorläufig Festgenommenen (§ 22 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 40 Amtsrichterliche Vernehmung eines nicht aufgrund eines Auslieferungshaftbefehls vorläufig Festgenommenen (§ 22 [IRG](../../laws/germany/irg.md))
 
-- **(1)** Das Amtsgericht führt die Vernehmung der vorläufig festgenommenen Person nach § 22 Absatz 2 IRG durch (vgl. zum Antrag Muster Nummer 6). Das Amtsgericht prüft, ob die festgenommene Person mit der gesuchten Person identisch ist, und summarisch, ob die Voraussetzungen der §§ 15 und 16 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) vorliegen . Bestehen insoweit Zweifel, sind diese mit der zuständigen Generalstaatsanwaltschaft zu erörtern. Es widerspricht nicht dem Artikel 104 [GG](https://www.revosax.sachsen.de/federal_laws/215/redirect), dass die verfolgte Person bis zur Entscheidung des Oberlandesgerichts ohne Haftbefehl festgehalten wird.
+- **(1)** Das Amtsgericht führt die Vernehmung der vorläufig festgenommenen Person nach § 22 Absatz 2 IRG durch (vgl. zum Antrag Muster Nummer 6). Das Amtsgericht prüft, ob die festgenommene Person mit der gesuchten Person identisch ist, und summarisch, ob die Voraussetzungen der §§ 15 und 16 [IRG](../../laws/germany/irg.md) vorliegen . Bestehen insoweit Zweifel, sind diese mit der zuständigen Generalstaatsanwaltschaft zu erörtern. Es widerspricht nicht dem Artikel 104 [GG](../../laws/germany/gg.md), dass die verfolgte Person bis zur Entscheidung des Oberlandesgerichts ohne Haftbefehl festgehalten wird.
 
-- **(2)** Die verfolgte Person ist über die Möglichkeit der vereinfachten Auslieferung nach § 22 Absatz 3 Satz 3, § 21 Absatz 6 IRG zu belehren. Sie soll dabei darauf hingewiesen werden, dass diese zu einer wesentlichen Verfahrensbeschleunigung führt (die Zulässigkeitsentscheidung des Oberlandesgerichts ist nicht erforderlich; darüber hinaus muss der Eingang der Auslieferungsunterlagen nicht abgewartet werden). Die verfolgte Person ist ferner darüber zu belehren, dass die vereinfachte Auslieferung mit Beachtung des Spezialitätsgrundsatzes (§ 41 Absatz 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)) erfolgen kann, welche Rechtsfolgen damit verbunden sind, sowie dass ihr Einverständnis mit der vereinfachten Auslieferung und ihre Erklärung des Spezialitätsverzichts unwiderruflich sind. Die Belehrung muss jeweils vor der Äußerung der verfolgten Person erfolgen und auch so protokolliert werden.
+- **(2)** Die verfolgte Person ist über die Möglichkeit der vereinfachten Auslieferung nach § 22 Absatz 3 Satz 3, § 21 Absatz 6 IRG zu belehren. Sie soll dabei darauf hingewiesen werden, dass diese zu einer wesentlichen Verfahrensbeschleunigung führt (die Zulässigkeitsentscheidung des Oberlandesgerichts ist nicht erforderlich; darüber hinaus muss der Eingang der Auslieferungsunterlagen nicht abgewartet werden). Die verfolgte Person ist ferner darüber zu belehren, dass die vereinfachte Auslieferung mit Beachtung des Spezialitätsgrundsatzes (§ 41 Absatz 1 [IRG](../../laws/germany/irg.md)) erfolgen kann, welche Rechtsfolgen damit verbunden sind, sowie dass ihr Einverständnis mit der vereinfachten Auslieferung und ihre Erklärung des Spezialitätsverzichts unwiderruflich sind. Die Belehrung muss jeweils vor der Äußerung der verfolgten Person erfolgen und auch so protokolliert werden.
 
-- **(3)** Ist die Auslieferung nur mit Zustimmung der verfolgten Person zulässig (§ 80 Absatz 3 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)), so soll sie bei ihrer Belehrung auch auf die Möglichkeit, dass ein Vollstreckungshilfeersuchen auch ohne ihr Einverständnis bewilligt werden kann, hingewiesen werden.
+- **(3)** Ist die Auslieferung nur mit Zustimmung der verfolgten Person zulässig (§ 80 Absatz 3 [IRG](../../laws/germany/irg.md)), so soll sie bei ihrer Belehrung auch auf die Möglichkeit, dass ein Vollstreckungshilfeersuchen auch ohne ihr Einverständnis bewilligt werden kann, hingewiesen werden.
 
-- **(4)** Das Amtsgericht hat die Freilassung oder die Festnahme anzuordnen. Wird die verfolgte Person nicht freigelassen, veranlasst das Amtsgericht die Überführung der verfolgten Person in die zuständige Untersuchungshaftanstalt. In dem Aufnahmeersuchen ist anzugeben, dass es sich um eine Festnahme nach § 19 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) handelt und die weitere Verfügung der Generalstaatsanwaltschaft zusteht. Das Amtsgericht übersendet die Vernehmungsniederschrift mit den übrigen Vorgängen unverzüglich und unmittelbar der Generalstaatsanwaltschaft. Hat sich die verfolgte Person mit der vereinfachten Auslieferung einverstanden erklärt, teilt dies das Amtsgericht zusätzlich vorab der Generalstaatsanwaltschaft fernmündlich oder per Telefax mit. Diese führt unverzüglich die Entscheidung des Oberlandesgerichts über die Anordnung der Auslieferungshaft herbei, falls sie nicht die Freilassung der festgenommenen Person verfügt.
+- **(4)** Das Amtsgericht hat die Freilassung oder die Festnahme anzuordnen. Wird die verfolgte Person nicht freigelassen, veranlasst das Amtsgericht die Überführung der verfolgten Person in die zuständige Untersuchungshaftanstalt. In dem Aufnahmeersuchen ist anzugeben, dass es sich um eine Festnahme nach § 19 [IRG](../../laws/germany/irg.md) handelt und die weitere Verfügung der Generalstaatsanwaltschaft zusteht. Das Amtsgericht übersendet die Vernehmungsniederschrift mit den übrigen Vorgängen unverzüglich und unmittelbar der Generalstaatsanwaltschaft. Hat sich die verfolgte Person mit der vereinfachten Auslieferung einverstanden erklärt, teilt dies das Amtsgericht zusätzlich vorab der Generalstaatsanwaltschaft fernmündlich oder per Telefax mit. Diese führt unverzüglich die Entscheidung des Oberlandesgerichts über die Anordnung der Auslieferungshaft herbei, falls sie nicht die Freilassung der festgenommenen Person verfügt.
 
-- Nummer 41 Amtsrichterliche Vernehmung des aufgrund eines Auslieferungshaftbefehls Festgenommenen (§ 21 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 41 Amtsrichterliche Vernehmung des aufgrund eines Auslieferungshaftbefehls Festgenommenen (§ 21 [IRG](../../laws/germany/irg.md))
 
-- Das Amtsgericht ordnet die Freilassung der festgenommenen Person nur dann an, wenn sich bei der Vernehmung ergibt, dass diese nicht die in dem Auslieferungshaftbefehl bezeichnete Person ist, der Auslieferungshaftbefehl aufgehoben ist oder der Vollzug des Auslieferungshaftbefehls ausgesetzt ist (§ 21 Absatz 3 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)). Im Übrigen gilt Nummer 40 entsprechend.
+- Das Amtsgericht ordnet die Freilassung der festgenommenen Person nur dann an, wenn sich bei der Vernehmung ergibt, dass diese nicht die in dem Auslieferungshaftbefehl bezeichnete Person ist, der Auslieferungshaftbefehl aufgehoben ist oder der Vollzug des Auslieferungshaftbefehls ausgesetzt ist (§ 21 Absatz 3 [IRG](../../laws/germany/irg.md)). Im Übrigen gilt Nummer 40 entsprechend.
 
 - Nummer 42 Haftfristen
 
-- Die vorläufige Auslieferungshaft darf zwei Monate bzw. – falls ein außereuropäischer Staat um die Festnahme ersucht hat – drei Monate nicht überschreiten (§ 16 Absatz 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)). Ist die in einer völkerrechtlichen Übereinkunft für die vorläufige Auslieferungshaft vorgesehene Frist länger oder kürzer (vgl. Länderteil), ist diese Frist maßgebend.
+- Die vorläufige Auslieferungshaft darf zwei Monate bzw. – falls ein außereuropäischer Staat um die Festnahme ersucht hat – drei Monate nicht überschreiten (§ 16 Absatz 2 [IRG](../../laws/germany/irg.md)). Ist die in einer völkerrechtlichen Übereinkunft für die vorläufige Auslieferungshaft vorgesehene Frist länger oder kürzer (vgl. Länderteil), ist diese Frist maßgebend.
 
 - Nummer 43 Erste Maßnahmen nach Eingang des Auslieferungsersuchens
 
-- Geht das Auslieferungsersuchen mit den Unterlagen ein, während sich die verfolgte Person in vorläufiger Auslieferungshaft befindet, erwirkt die Generalstaatsanwaltschaft unverzüglich eine Entscheidung des Oberlandesgerichts über die Fortdauer der Auslieferungshaft (§ 16 Absatz 3 IRG). Im Interesse der Verfahrensbeschleunigung steht eine vorherige Vernehmung der verfolgten Person zum Ersuchen (§ 28 IRG) der Pflicht zur unverzüglichen Entscheidung nicht entgegen, wenn sie dem Ziel dient, die Entscheidung über die Fortdauer der Haft mit der Entscheidung über die Zulässigkeit der Auslieferung (§ 32 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)) zu verbinden.
+- Geht das Auslieferungsersuchen mit den Unterlagen ein, während sich die verfolgte Person in vorläufiger Auslieferungshaft befindet, erwirkt die Generalstaatsanwaltschaft unverzüglich eine Entscheidung des Oberlandesgerichts über die Fortdauer der Auslieferungshaft (§ 16 Absatz 3 IRG). Im Interesse der Verfahrensbeschleunigung steht eine vorherige Vernehmung der verfolgten Person zum Ersuchen (§ 28 IRG) der Pflicht zur unverzüglichen Entscheidung nicht entgegen, wenn sie dem Ziel dient, die Entscheidung über die Fortdauer der Haft mit der Entscheidung über die Zulässigkeit der Auslieferung (§ 32 [IRG](../../laws/germany/irg.md)) zu verbinden.
 
-- Nummer 44 Aufhebung des Auslieferungshaftbefehls (§ 16 Absatz 2, § 24 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 44 Aufhebung des Auslieferungshaftbefehls (§ 16 Absatz 2, § 24 [IRG](../../laws/germany/irg.md))
 
 - Die Aufhebung des Auslieferungshaftbefehls ist insbesondere dann zu beantragen, wenn die ausländische Behörde das Festnahmeersuchen zurücknimmt oder – gegebenenfalls auf Anfrage – erklärt, dass um die Inhaftnahme oder Auslieferung nicht ersucht wird.
 
 - Nummer 45 Berücksichtigung deutscher Strafansprüche
 
-- **(1)** Die Generalstaatsanwaltschaft stellt fest, ob gegen die verfolgte Person im Hoheitsbereich der Bundesrepublik Deutschland ein Strafverfahren anhängig oder eine Freiheitsstrafe oder eine Maßregel der Besserung und Sicherung zu vollstrecken ist. Gegebenenfalls setzt sie sich möglichst bald mit der zuständigen Strafverfolgungs- oder Strafvollstreckungsbehörde in Verbindung, um die Frage der Anwendung der §§ 154b, 456a [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect) zu klären.
+- **(1)** Die Generalstaatsanwaltschaft stellt fest, ob gegen die verfolgte Person im Hoheitsbereich der Bundesrepublik Deutschland ein Strafverfahren anhängig oder eine Freiheitsstrafe oder eine Maßregel der Besserung und Sicherung zu vollstrecken ist. Gegebenenfalls setzt sie sich möglichst bald mit der zuständigen Strafverfolgungs- oder Strafvollstreckungsbehörde in Verbindung, um die Frage der Anwendung der §§ 154b, 456a [StPO](../../laws/germany/stpo.md) zu klären.
 
 - **(2)** Der Gang des Auslieferungsverfahrens wird durch einen deutschen Strafanspruch nicht gehemmt. Der Vollzug der Auslieferung kann jedoch aufgeschoben werden.
 
 - Nummer 46 Verhältnis zwischen Auslieferung und Ausweisungsverfahren
 
-- Liegt ein förmliches Auslieferungsersuchen oder ein mit der Ankündigung eines Auslieferungsersuchens verbundenes Festnahmeersuchen eines anderen Staates vor, darf die gesuchte Person bis zur Entscheidung über die Auslieferung nur mit Zustimmung der Behörde, die nach § 74 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) für die Bewilligung der Auslieferung zuständig ist, in diesen Staat abgeschoben werden (§ 60 Absatz 4 [AufenthG](https://www.revosax.sachsen.de/federal_laws/453/redirect)). Der obersten Justizbehörde ist vorab zu berichten. Die Generalstaatsanwaltschaft teilt der Ausländerbehörde die Einleitung eines Auslieferungsverfahrens mit (§ 87 Absatz 4 [AufenthG](https://www.revosax.sachsen.de/federal_laws/453/redirect)).
+- Liegt ein förmliches Auslieferungsersuchen oder ein mit der Ankündigung eines Auslieferungsersuchens verbundenes Festnahmeersuchen eines anderen Staates vor, darf die gesuchte Person bis zur Entscheidung über die Auslieferung nur mit Zustimmung der Behörde, die nach § 74 [IRG](../../laws/germany/irg.md) für die Bewilligung der Auslieferung zuständig ist, in diesen Staat abgeschoben werden (§ 60 Absatz 4 [AufenthG](../../laws/germany/aufenthg_2004.md)). Der obersten Justizbehörde ist vorab zu berichten. Die Generalstaatsanwaltschaft teilt der Ausländerbehörde die Einleitung eines Auslieferungsverfahrens mit (§ 87 Absatz 4 [AufenthG](../../laws/germany/aufenthg_2004.md)).
 
 - Nummer 47 Asylverfahren
 
-- **(1)** Die Entscheidung über einen Asylantrag hat für das Auslieferungsverfahren keine bindende Wirkung (§ 6 [AsylG](https://www.revosax.sachsen.de/federal_laws/1005/redirect)). Es besteht daher in der Regel kein Anlass, mit dem Auslieferungsverfahren bis zur Erledigung des Asylverfahrens innezuhalten. Im Auslieferungsverfahren ist die Frage der politischen Verfolgung und ihrer Auswirkung auf das Asylverfahren eigenständig zu beurteilen.
+- **(1)** Die Entscheidung über einen Asylantrag hat für das Auslieferungsverfahren keine bindende Wirkung (§ 6 [AsylG](../../laws/germany/asylvfg_1992.md)). Es besteht daher in der Regel kein Anlass, mit dem Auslieferungsverfahren bis zur Erledigung des Asylverfahrens innezuhalten. Im Auslieferungsverfahren ist die Frage der politischen Verfolgung und ihrer Auswirkung auf das Asylverfahren eigenständig zu beurteilen.
 
-- **(2)** Hat die verfolgte Person einen Asylantrag gestellt, unterrichtet die Generalstaatsanwaltschaft das Bundesamt für Migration und Flüchtlinge gemäß § 8 Absatz 2 [AsylG](https://www.revosax.sachsen.de/federal_laws/1005/redirect). Sie bittet das Bundesamt für Migration und Flüchtlinge ferner um Übermittlung der Tatsachen oder Beweismittel, die für die Frage einer politischen Verfolgung (§ 6 Absatz 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)) erheblich sein können. Neben der Generalstaatsanwaltschaft kann das Bundesamt für Justiz nach Satz 1 unterrichten, wenn es Kenntnis von den an das Bundesamt für Migration und Flüchtlinge zu übermittelnden personenbezogenen Daten erlangt. Das Bundesamt für Justiz hat zu unterrichten, wenn über ein Auslieferungsersuchen abschließend ohne Beteiligung einer Generalstaatsanwaltschaft entschieden wird.
+- **(2)** Hat die verfolgte Person einen Asylantrag gestellt, unterrichtet die Generalstaatsanwaltschaft das Bundesamt für Migration und Flüchtlinge gemäß § 8 Absatz 2 [AsylG](../../laws/germany/asylvfg_1992.md). Sie bittet das Bundesamt für Migration und Flüchtlinge ferner um Übermittlung der Tatsachen oder Beweismittel, die für die Frage einer politischen Verfolgung (§ 6 Absatz 2 [IRG](../../laws/germany/irg.md)) erheblich sein können. Neben der Generalstaatsanwaltschaft kann das Bundesamt für Justiz nach Satz 1 unterrichten, wenn es Kenntnis von den an das Bundesamt für Migration und Flüchtlinge zu übermittelnden personenbezogenen Daten erlangt. Das Bundesamt für Justiz hat zu unterrichten, wenn über ein Auslieferungsersuchen abschließend ohne Beteiligung einer Generalstaatsanwaltschaft entschieden wird.
 
 - **(3)** Für in anderen Staaten anerkannte Flüchtlinge gilt Absatz 1 entsprechend.
 
@@ -822,13 +822,13 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(2)** Die Tatsache, dass die verfolgte Person ihre Einbürgerung betreibt, rechtfertigt es grundsätzlich nicht, das Auslieferungsverfahren auszusetzen. Ausnahmsweise kann die Aussetzung angebracht sein, wenn die verfolgte Person einen Anspruch auf Einbürgerung geltend macht.
 
-- Nummer 49 Herbeiführung gerichtlicher Entscheidungen nach § 29 Absatz 2, § 42 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect), Berichtspflichten
+- Nummer 49 Herbeiführung gerichtlicher Entscheidungen nach § 29 Absatz 2, § 42 [IRG](../../laws/germany/irg.md), Berichtspflichten
 
-- **(1)** Hat sich die verfolgte Person zu Protokoll des Amtsgerichtes mit der vereinfachten Auslieferung einverstanden erklärt und beabsichtigt die Generalstaatsanwaltschaft wegen besonderer Umstände dennoch eine Entscheidung des Oberlandesgerichts über die Zulässigkeit der Auslieferung (§ 29 Absatz 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)) herbeizuführen, berichtet sie ihrer vorgesetzten Behörde und wartet deren Äußerung ab.
+- **(1)** Hat sich die verfolgte Person zu Protokoll des Amtsgerichtes mit der vereinfachten Auslieferung einverstanden erklärt und beabsichtigt die Generalstaatsanwaltschaft wegen besonderer Umstände dennoch eine Entscheidung des Oberlandesgerichts über die Zulässigkeit der Auslieferung (§ 29 Absatz 2 [IRG](../../laws/germany/irg.md)) herbeizuführen, berichtet sie ihrer vorgesetzten Behörde und wartet deren Äußerung ab.
 
-- **(2)** Im Falle des § 42 Absatz 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) leitet die Generalstaatsanwaltschaft ihre Vorgänge mit einer Stellungnahme unmittelbar dem Generalbundesanwalt zu und berichtet gleichzeitig ihrer vorgesetzten Behörde.
+- **(2)** Im Falle des § 42 Absatz 1 [IRG](../../laws/germany/irg.md) leitet die Generalstaatsanwaltschaft ihre Vorgänge mit einer Stellungnahme unmittelbar dem Generalbundesanwalt zu und berichtet gleichzeitig ihrer vorgesetzten Behörde.
 
-- **(3)** Vor Stellung eines Antrags nach § 42 Absatz 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) berichtet der Generalbundesanwalt bzw. die Generalstaatsanwaltschaft der vorgesetzten Behörde und wartet deren Äußerung ab.
+- **(3)** Vor Stellung eines Antrags nach § 42 Absatz 1 [IRG](../../laws/germany/irg.md) berichtet der Generalbundesanwalt bzw. die Generalstaatsanwaltschaft der vorgesetzten Behörde und wartet deren Äußerung ab.
 
 - Nummer 50 Bericht nach Abschluss des Zulässigkeitsverfahrens oder bei vereinfachter Auslieferung
 
@@ -838,18 +838,18 @@ generated_by: "pipeline/germany/saxony.py"
 
 - und erforderlichenfalls auch über
   - **c)** Bedenken gegen die Bewilligung der Auslieferung,
-  - **d)** die Anwendung der §§ 154b, 456a [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect) (vgl. Nummer 45) und
+  - **d)** die Anwendung der §§ 154b, 456a [StPO](../../laws/germany/stpo.md) (vgl. Nummer 45) und
   - **e)** die Notwendigkeit besonderer Sicherungsmaßnahmen.
 
 - **(2)** Die Bewilligungsbehörde entscheidet über Mitteilungen an den ersuchenden Staat zur Zulässigkeitsentscheidung.
 
 - **(3)** Hat sich die verfolgte Person zu Protokoll eines Amtsgerichts mit der vereinfachten Auslieferung einverstanden erklärt und ist eine Zulässigkeitsentscheidung des Oberlandesgerichts nicht herbeigeführt worden, unterrichtet die Generalstaatsanwaltschaft die Bewilligungsbehörde gemäß Absatz 1 Satz 3 unverzüglich und unmittelbar und fügt eine Mehrfertigung der richterlichen Vernehmungsniederschrift bei (vgl. Muster Nummer 8). Sind die Auslieferungsunterlagen noch nicht eingegangen, sind auch die Vorgänge zu übersenden. Die oberste Justizbehörde ist gleichzeitig zu unterrichten, falls sie nicht selbst Bewilligungsbehörde ist.
 
-- Nummer 51 Herausgabe von Gegenständen (§§ 38, 39 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 51 Herausgabe von Gegenständen (§§ 38, 39 [IRG](../../laws/germany/irg.md))
 
-- **(1)** Sind im Zusammenhang mit einer Auslieferung Gegenstände herauszugeben, prüft die Generalstaatsanwaltschaft, ob die Herausgabe zulässig ist. Bestehen keine Bedenken gegen die Herausgabe, sorgt sie dafür, dass die Gegenstände sichergestellt oder beschlagnahmt werden und führt gegebenenfalls die Entscheidung des zuständigen Gerichts (§ 13 Absatz 1, § 39 Absatz 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)) herbei.
+- **(1)** Sind im Zusammenhang mit einer Auslieferung Gegenstände herauszugeben, prüft die Generalstaatsanwaltschaft, ob die Herausgabe zulässig ist. Bestehen keine Bedenken gegen die Herausgabe, sorgt sie dafür, dass die Gegenstände sichergestellt oder beschlagnahmt werden und führt gegebenenfalls die Entscheidung des zuständigen Gerichts (§ 13 Absatz 1, § 39 Absatz 2 [IRG](../../laws/germany/irg.md)) herbei.
 
-- **(2)** Wurden von der Staatsanwaltschaft oder ihren Ermittlungspersonen bereits vor Eingang des Auslieferungsersuchens vorbereitende Maßnahmen getroffen (§ 39 Absatz 3 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)), sind die Vorgänge unverzüglich mit einem Bericht der für das Auslieferungsverfahren zuständigen Generalstaatsanwaltschaft vorzulegen.
+- **(2)** Wurden von der Staatsanwaltschaft oder ihren Ermittlungspersonen bereits vor Eingang des Auslieferungsersuchens vorbereitende Maßnahmen getroffen (§ 39 Absatz 3 [IRG](../../laws/germany/irg.md)), sind die Vorgänge unverzüglich mit einem Bericht der für das Auslieferungsverfahren zuständigen Generalstaatsanwaltschaft vorzulegen.
 
 - **(3)** Die Generalstaatsanwaltschaft prüft, ob und welche Bedingungen bei der Bewilligung der Herausgabe gestellt werden sollen, insbesondere ob auf die Rückgabe der Gegenstände verzichtet werden kann. Sie überwacht gegebenenfalls die Rückgabe der Gegenstände.
 
@@ -879,17 +879,17 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(2)** Die Generalstaatsanwaltschaft berichtet ihrer vorgesetzten Behörde, an welchem Ort, an welchem Tag und wem die verfolgte Person übergeben worden ist. Ferner teilt sie mit, welche Zeit sich die verfolgte Person allein wegen des Auslieferungsverfahrens in Haft befunden hat. Sie nimmt die im Zusammenhang mit der Auslieferung eingeleiteten Fahndungsmaßnahmen zurück. Ein Antrag auf Aufhebung des Auslieferungshaftbefehls ist entbehrlich.
 
-- **(3)** Die Generalstaatsanwaltschaft teilt außerdem jede vollzogene Auslieferung gemäß Nummer 6 dem Bundeskriminalamt (vgl. Muster Nummer 10), soweit dies nicht bereits durch die Übergabebehörde geschehen ist, und bei Ausländern im Sinne des § 2 Absatz 1 [AufenthG](https://www.revosax.sachsen.de/federal_laws/453/redirect), die keine Unionsbürger sind, dem Bundesverwaltungsamt – Ausländerzentralregister – in Köln mit.
+- **(3)** Die Generalstaatsanwaltschaft teilt außerdem jede vollzogene Auslieferung gemäß Nummer 6 dem Bundeskriminalamt (vgl. Muster Nummer 10), soweit dies nicht bereits durch die Übergabebehörde geschehen ist, und bei Ausländern im Sinne des § 2 Absatz 1 [AufenthG](../../laws/germany/aufenthg_2004.md), die keine Unionsbürger sind, dem Bundesverwaltungsamt – Ausländerzentralregister – in Köln mit.
 
 - **(4)** In Fällen, in denen eine Auslieferung abgelehnt worden ist oder aus sonstigen Gründen nicht durchgeführt wird, unterrichtet die Generalstaatsanwaltschaft gemäß Nummer 6 das Bundeskriminalamt über den Abschluss des Auslieferungsverfahrens.
 
 - Nummer 56 Nachtragsersuchen
 
-- Ersucht eine ausländische Behörde nach Überstellung der verfolgten Person um Zustimmung zur Verfolgung oder Vollstreckung wegen einer Tat, für welche die Auslieferung nicht bewilligt worden ist, oder zur Weiterlieferung (vgl. §§ 35, 36 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)), gelten die Richtlinien für eingehende Ersuchen um Auslieferung entsprechend.
+- Ersucht eine ausländische Behörde nach Überstellung der verfolgten Person um Zustimmung zur Verfolgung oder Vollstreckung wegen einer Tat, für welche die Auslieferung nicht bewilligt worden ist, oder zur Weiterlieferung (vgl. §§ 35, 36 [IRG](../../laws/germany/irg.md)), gelten die Richtlinien für eingehende Ersuchen um Auslieferung entsprechend.
 
 ##### Unterabschnitt 2 Ersuchen um vorübergehende Auslieferung
 
-- Nummer 57 Vorübergehende Auslieferung (§ 37 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 57 Vorübergehende Auslieferung (§ 37 [IRG](../../laws/germany/irg.md))
 
 - Ein Ersuchen um vorübergehende Auslieferung wird von den Behörden bearbeitet, die für das Ersuchen um endgültige Auslieferung zuständig sind. Für das Verfahren gelten die Nummern 50 und 52 bis 55 mit den sich aus den nachfolgenden Bestimmungen ergebenden Abweichungen.
 
@@ -903,11 +903,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 ##### Unterabschnitt 3 Ersuchen um Durchlieferung
 
-- Nummer 60 Durchlieferung (§§ 43 ff., 83f IRG) und unvorhergesehene Zwischenlandung (§ 47 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 60 Durchlieferung (§§ 43 ff., 83f IRG) und unvorhergesehene Zwischenlandung (§ 47 [IRG](../../laws/germany/irg.md))
 
 - **(1)** Soll eine verfolgte Person durch den Hoheitsbereich der Bundesrepublik Deutschland durchgeliefert werden, gelten die Nummern 44, 47, 50 und 52 bis 56 mit den sich aus den nachfolgenden Bestimmungen ergebenden Abweichungen entsprechend (vgl. auch Muster Nummern 10, 11).
 
-- **(2)** Ist die Ankündigung nach § 47 Absatz 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) unterblieben, findet im Fall der unvorhergesehenen Zwischenlandung ein Auslieferungsverfahren statt.
+- **(2)** Ist die Ankündigung nach § 47 Absatz 1 [IRG](../../laws/germany/irg.md) unterblieben, findet im Fall der unvorhergesehenen Zwischenlandung ein Auslieferungsverfahren statt.
 
 - Nummer 61 Deutsche Strafansprüche
 
@@ -929,45 +929,45 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Ist eine verfolgte Person nach Deutschland eingeliefert worden und ersucht ein Drittstaat um deren Aus- bzw. Weiterlieferung, prüft die Generalstaatsanwaltschaft, ob die Zustimmung des ursprünglich ausliefernden Staates zur Weiterlieferung erforderlich ist. Ist dessen Zustimmung erforderlich, teilt dies die Generalstaatsanwaltschaft der ersuchenden ausländischen Behörde auf dem dafür vorgesehenen Geschäftsweg unverzüglich mit. Die von der Generalstaatsanwaltschaft zu veranlassende Anhörung der verfolgten Person erfolgt vor der Unterrichtung der ausländischen Behörde nach Satz 2. Nummer 40 Absatz 2 gilt entsprechend.
 
-- **(2)** Ist eine verfolgte Person aus Deutschland ausgeliefert worden und liegt ein Ersuchen um Weiterlieferung an einen Drittstaat vor, prüft die Generalstaatsanwaltschaft, ob sich die verfolgte Person mit der vereinfachten Auslieferung unter Verzicht auf den Spezialitätsgrundsatz des § 11 IRG einverstanden erklärt hatte, oder die verfolgte Person nachträglich ihrer Weiterlieferung zugestimmt hat (§ 36 Absatz 1 IRG) oder eine Zustimmung entbehrlich ist. Falls erforderlich, führt die Generalstaatsanwaltschaft eine Entscheidung des Oberlandesgerichts über die Zulässigkeit der Weiterlieferung herbei (§ 36 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)). Die Vorschriften des ersten Unterabschnitts gelten entsprechend. Wird von einem Drittstaat um Auslieferung ersucht, nachdem die verfolgte Person bereits an den ursprünglich ersuchenden Staat überstellt wurde, ist der Drittstaat zunächst nur auf diesen Sachverhalt hinzuweisen.
+- **(2)** Ist eine verfolgte Person aus Deutschland ausgeliefert worden und liegt ein Ersuchen um Weiterlieferung an einen Drittstaat vor, prüft die Generalstaatsanwaltschaft, ob sich die verfolgte Person mit der vereinfachten Auslieferung unter Verzicht auf den Spezialitätsgrundsatz des § 11 IRG einverstanden erklärt hatte, oder die verfolgte Person nachträglich ihrer Weiterlieferung zugestimmt hat (§ 36 Absatz 1 IRG) oder eine Zustimmung entbehrlich ist. Falls erforderlich, führt die Generalstaatsanwaltschaft eine Entscheidung des Oberlandesgerichts über die Zulässigkeit der Weiterlieferung herbei (§ 36 [IRG](../../laws/germany/irg.md)). Die Vorschriften des ersten Unterabschnitts gelten entsprechend. Wird von einem Drittstaat um Auslieferung ersucht, nachdem die verfolgte Person bereits an den ursprünglich ersuchenden Staat überstellt wurde, ist der Drittstaat zunächst nur auf diesen Sachverhalt hinzuweisen.
 
 ##### Unterabschnitt 5 Ersuchen um Rechtshilfe durch Vollstreckung (Vollstreckungshilfe)
 
 - Nummer 64 Vorbereitendes Verfahren
 
-- Das Verfahren nach den §§ 50 ff. IRG beginnt erst mit dem Eingang eines förmlichen Ersuchens um Vollstreckungshilfe bei der Staatsanwaltschaft. Wird durch eine verurteilte Person oder in deren Auftrag bei einer deutschen Behörde Vollstreckungshilfe angeregt und kann diese nach § 48 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) in Betracht kommen, ist der Vorgang der obersten Justizbehörde vorzulegen. Wenn aus besonderen, insbesondere humanitären Gründen die Vollstreckung einer im Ausland verhängten Sanktion in Deutschland angezeigt erscheint, ist der obersten Justizbehörde zu berichten.
+- Das Verfahren nach den §§ 50 ff. IRG beginnt erst mit dem Eingang eines förmlichen Ersuchens um Vollstreckungshilfe bei der Staatsanwaltschaft. Wird durch eine verurteilte Person oder in deren Auftrag bei einer deutschen Behörde Vollstreckungshilfe angeregt und kann diese nach § 48 [IRG](../../laws/germany/irg.md) in Betracht kommen, ist der Vorgang der obersten Justizbehörde vorzulegen. Wenn aus besonderen, insbesondere humanitären Gründen die Vollstreckung einer im Ausland verhängten Sanktion in Deutschland angezeigt erscheint, ist der obersten Justizbehörde zu berichten.
 
-- Nummer 65 Haft zur Sicherung der Vollstreckung (§ 58 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 65 Haft zur Sicherung der Vollstreckung (§ 58 [IRG](../../laws/germany/irg.md))
 
-- **(1)** Eine vorläufige Festnahme sowie die Anordnung der Haft kommen nur unter den Voraussetzungen des § 58 Absatz 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) in Betracht.
+- **(1)** Eine vorläufige Festnahme sowie die Anordnung der Haft kommen nur unter den Voraussetzungen des § 58 Absatz 1 [IRG](../../laws/germany/irg.md) in Betracht.
 
-- **(2)** Über jede Verhaftung aufgrund einer Anordnung nach § 58 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) berichtet die Staatsanwaltschaft der obersten Justizbehörde.
+- **(2)** Über jede Verhaftung aufgrund einer Anordnung nach § 58 [IRG](../../laws/germany/irg.md) berichtet die Staatsanwaltschaft der obersten Justizbehörde.
 
-- **(3)** Zeichnet sich bei einem Ersuchen um Auslieferung zur Vollstreckung nach dem Achten Teil des IRG ab, dass die Zulässigkeit der Auslieferung an der fehlenden Zustimmung der verfolgten Person scheitern kann (§§ 80 Absatz 3, 83b Absatz 2 IRG), fragt die Generalstaatsanwaltschaft unverzüglich auf dem unmittelbaren Geschäftsweg, gegebenenfalls telefonisch, bei der zuständigen Behörde des ersuchenden Staates an, ob ein Ersuchen um Vollstreckungshilfe und ein Antrag auf Verhängung der Haft zur Sicherung der Vollstreckung gestellt wird. Wird ein Ersuchen um Inhaftnahme gestellt, wirkt sie auf die weiteren Maßnahmen nach § 58 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) unter Hinweis auf die Eilbedürftigkeit bei der zuständigen Staatsanwaltschaft hin.
+- **(3)** Zeichnet sich bei einem Ersuchen um Auslieferung zur Vollstreckung nach dem Achten Teil des IRG ab, dass die Zulässigkeit der Auslieferung an der fehlenden Zustimmung der verfolgten Person scheitern kann (§§ 80 Absatz 3, 83b Absatz 2 IRG), fragt die Generalstaatsanwaltschaft unverzüglich auf dem unmittelbaren Geschäftsweg, gegebenenfalls telefonisch, bei der zuständigen Behörde des ersuchenden Staates an, ob ein Ersuchen um Vollstreckungshilfe und ein Antrag auf Verhängung der Haft zur Sicherung der Vollstreckung gestellt wird. Wird ein Ersuchen um Inhaftnahme gestellt, wirkt sie auf die weiteren Maßnahmen nach § 58 [IRG](../../laws/germany/irg.md) unter Hinweis auf die Eilbedürftigkeit bei der zuständigen Staatsanwaltschaft hin.
 
 - Nummer 66 Anhörung der verurteilten Person
 
-- **(1)** Befindet sich die verurteilte Person im Ausland und bestehen Zweifel, ob sie sich mit der Vollstreckung einverstanden erklärt hat (§ 49 Absatz 2 IRG) oder ob ihr in ausreichendem Umfang rechtliches Gehör (§ 52 Absatz 3 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)) gewährt worden ist, berichtet die Staatsanwaltschaft der obersten Justizbehörde.
+- **(1)** Befindet sich die verurteilte Person im Ausland und bestehen Zweifel, ob sie sich mit der Vollstreckung einverstanden erklärt hat (§ 49 Absatz 2 IRG) oder ob ihr in ausreichendem Umfang rechtliches Gehör (§ 52 Absatz 3 [IRG](../../laws/germany/irg.md)) gewährt worden ist, berichtet die Staatsanwaltschaft der obersten Justizbehörde.
 
-- **(2)** Befindet sich die verurteilte Person im Hoheitsbereich der Bundesrepublik Deutschland, gibt die Staatsanwaltschaft ihr Gelegenheit, sich zu dem Ersuchen und dem ihm zugrunde liegenden Erkenntnis zu äußern (§ 52 Absatz 3 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)). Sofern die Schwierigkeit der Sach- und Rechtslage es erfordert oder zu besorgen ist, dass die verurteilte Person ihre Rechte nicht anders hinreichend wahrnehmen kann, soll eine richterliche Anhörung erfolgen (vgl. Muster Nummer 12).
+- **(2)** Befindet sich die verurteilte Person im Hoheitsbereich der Bundesrepublik Deutschland, gibt die Staatsanwaltschaft ihr Gelegenheit, sich zu dem Ersuchen und dem ihm zugrunde liegenden Erkenntnis zu äußern (§ 52 Absatz 3 [IRG](../../laws/germany/irg.md)). Sofern die Schwierigkeit der Sach- und Rechtslage es erfordert oder zu besorgen ist, dass die verurteilte Person ihre Rechte nicht anders hinreichend wahrnehmen kann, soll eine richterliche Anhörung erfolgen (vgl. Muster Nummer 12).
 
 - Nummer 67 Vorbereitung der Entscheidung der Strafvollstreckungskammer
 
-- Die Staatsanwaltschaft stellt fest, ob gegen die verurteilte Person wegen der dem ausländischen Erkenntnis zugrunde liegenden Tat ein deutsches Verfahren durch eine Entscheidung der in § 49 Absatz 1 Nummer 5, § 9 Nummer 1 IRG bezeichneten Art abgeschlossen worden ist. Ergibt sich dabei, dass ein solches Verfahren noch anhängig ist, regt sie bei der zuständigen Verfolgungsbehörde die Prüfung an, ob eine Entscheidung im Sinne des § 9 Nummer 1 IRG bis zur Entscheidung über die Vollstreckungshilfe (§ 56 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)) zurückgestellt werden kann, damit – insbesondere aus humanitären Gesichtspunkten – die Vollstreckung übernommen werden kann.
+- Die Staatsanwaltschaft stellt fest, ob gegen die verurteilte Person wegen der dem ausländischen Erkenntnis zugrunde liegenden Tat ein deutsches Verfahren durch eine Entscheidung der in § 49 Absatz 1 Nummer 5, § 9 Nummer 1 IRG bezeichneten Art abgeschlossen worden ist. Ergibt sich dabei, dass ein solches Verfahren noch anhängig ist, regt sie bei der zuständigen Verfolgungsbehörde die Prüfung an, ob eine Entscheidung im Sinne des § 9 Nummer 1 IRG bis zur Entscheidung über die Vollstreckungshilfe (§ 56 [IRG](../../laws/germany/irg.md)) zurückgestellt werden kann, damit – insbesondere aus humanitären Gesichtspunkten – die Vollstreckung übernommen werden kann.
 
-- Nummer 68 Herbeiführung der Entscheidung der Strafvollstreckungskammer (§§ 50, 54, 55 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect), §§ 78a, b [GVG](https://www.revosax.sachsen.de/federal_laws/218/redirect))
+- Nummer 68 Herbeiführung der Entscheidung der Strafvollstreckungskammer (§§ 50, 54, 55 [IRG](../../laws/germany/irg.md), §§ 78a, b [GVG](../../laws/germany/gvg.md))
 
-- Nach Prüfung der Zulässigkeitsvoraussetzungen stellt die Staatsanwaltschaft bei der Strafvollstreckungskammer den Antrag, über die Vollstreckbarkeit des ausländischen Erkenntnisses zu entscheiden. Der Antrag ist zu begründen (vgl. Muster Nummer 13). Erweist sich die Vollstreckung einer ausländischen Anordnung des Verfalls oder der Einziehung aus den in § 76 [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect) genannten Gründen als nicht ausführbar oder als unzureichend, wird die zuständige Behörde des ersuchenden Staates auf die Möglichkeit hingewiesen, ein Ersuchen gemäß § 54 Absatz 2a Satz 2 Nummer 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) zu stellen.
+- Nach Prüfung der Zulässigkeitsvoraussetzungen stellt die Staatsanwaltschaft bei der Strafvollstreckungskammer den Antrag, über die Vollstreckbarkeit des ausländischen Erkenntnisses zu entscheiden. Der Antrag ist zu begründen (vgl. Muster Nummer 13). Erweist sich die Vollstreckung einer ausländischen Anordnung des Verfalls oder der Einziehung aus den in § 76 [StGB](../../laws/germany/stgb.md) genannten Gründen als nicht ausführbar oder als unzureichend, wird die zuständige Behörde des ersuchenden Staates auf die Möglichkeit hingewiesen, ein Ersuchen gemäß § 54 Absatz 2a Satz 2 Nummer 1 [IRG](../../laws/germany/irg.md) zu stellen.
 
-- Nummer 69 Bericht nach Entscheidung der Strafvollstreckungskammer (§ 55 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 69 Bericht nach Entscheidung der Strafvollstreckungskammer (§ 55 [IRG](../../laws/germany/irg.md))
 
 - **(1)** Die Staatsanwaltschaft berichtet der obersten Justizbehörde, wenn die verurteilte Person gegen die Entscheidung der Strafvollstreckungskammer sofortige Beschwerde eingelegt hat oder die Strafvollstreckungskammer in ihrer Entscheidung von dem Antrag der Staatsanwaltschaft abgewichen ist. Im letzteren Fall legt sie den Bericht innerhalb der Beschwerdefrist vor, wenn sie keine sofortige Beschwerde beabsichtigt.
 
-- **(2)** Soweit die Strafvollstreckungskammer das ausländische Erkenntnis rechtskräftig für vollstreckbar erklärt hat, berichtet die Staatsanwaltschaft der obersten Justizbehörde. Der Bericht (vgl. Muster Nummer 14) soll alle Umstände enthalten, die bei der Bewilligung und Durchführung der Vollstreckungshilfe von Bedeutung sein können. Befindet sich die verurteilte Person im Ausland, gelten Nummer 91 Absatz 1 Buchstabe d bis g entsprechend. In dem Bericht ist auch die Dauer einer Haft nach § 58 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) anzugeben. Dem Bericht sind die Vorgänge und Mehrfertigungen gerichtlicher Entscheidungen beizufügen.
+- **(2)** Soweit die Strafvollstreckungskammer das ausländische Erkenntnis rechtskräftig für vollstreckbar erklärt hat, berichtet die Staatsanwaltschaft der obersten Justizbehörde. Der Bericht (vgl. Muster Nummer 14) soll alle Umstände enthalten, die bei der Bewilligung und Durchführung der Vollstreckungshilfe von Bedeutung sein können. Befindet sich die verurteilte Person im Ausland, gelten Nummer 91 Absatz 1 Buchstabe d bis g entsprechend. In dem Bericht ist auch die Dauer einer Haft nach § 58 [IRG](../../laws/germany/irg.md) anzugeben. Dem Bericht sind die Vorgänge und Mehrfertigungen gerichtlicher Entscheidungen beizufügen.
 
 - **(3)** Das Bundeskriminalamt und das Landeskriminalamt sind gemäß Nummer 6 über den für sie wesentlichen Inhalt des Berichts nach Absatz 2 zu unterrichten, wenn sich die verurteilte Person im Ausland in Haft befindet.
 
-- Nummer 70 Herbeiführung der Entscheidung des Oberlandesgerichts und des Bundesgerichtshofs (§ 55 Absatz 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 70 Herbeiführung der Entscheidung des Oberlandesgerichts und des Bundesgerichtshofs (§ 55 Absatz 2 [IRG](../../laws/germany/irg.md))
 
 - **(1)** Haben die verurteilte Person oder die Staatsanwaltschaft gegen die Entscheidung der Strafvollstreckungskammer sofortige Beschwerde eingelegt, führt die Generalstaatsanwaltschaft eine Entscheidung des Oberlandesgerichts herbei.
 
@@ -977,7 +977,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(4)** Soweit das Oberlandesgericht das ausländische Erkenntnis für vollstreckbar erklärt hat, verfährt die Staatsanwaltschaft nach Nummer 69 Absatz 2.
 
-- Nummer 71 Mitteilung an das Bundeszentralregister (§§ 55 Absatz 3, 56 Absatz 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 71 Mitteilung an das Bundeszentralregister (§§ 55 Absatz 3, 56 Absatz 2 [IRG](../../laws/germany/irg.md))
 
 - Die Staatsanwaltschaft teilt die rechtskräftige gerichtliche Entscheidung über die Vollstreckbarkeit sowie die Entscheidung über die Bewilligung der Rechtshilfe dem Bundesamt für Justiz – Bundeszentralregister –, Adenauerallee 99 – 103, 53113 Bonn, durch Übersendung einer beglaubigten Mehrfertigung mit (vgl. Muster Nummer 15).
 
@@ -991,7 +991,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(2)** Die Vollstreckungsbehörde berichtet der obersten Justizbehörde, wenn die Gewährung von Gnade oder Amnestie beabsichtigt ist.
 
-- Nummer 74 Wegfall der Vollstreckungsvoraussetzungen (§ 57 Absatz 6 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 74 Wegfall der Vollstreckungsvoraussetzungen (§ 57 Absatz 6 [IRG](../../laws/germany/irg.md))
 
 - Erlangt die Vollstreckungsbehörde auf einem nicht vorgesehenen Dienst- oder Geschäftsweg von Umständen Kenntnis, durch die die Voraussetzungen für die Vollstreckung entfallen sein könnten, berichtet sie unverzüglich der obersten Justizbehörde. Sie sieht von der weiteren Vollstreckung erst ab, wenn ihr eine Mitteilung einer zuständigen Stelle des ersuchenden Staates über den Wegfall der Vollstreckungsvoraussetzungen vorliegt.
 
@@ -1004,23 +1004,23 @@ generated_by: "pipeline/germany/saxony.py"
   - **d)** eine Geldstrafe oder Geldbuße ganz oder teilweise nicht vollstreckt werden kann oder
   - **e)** eine Anordnung des Verfalls oder der Einziehung nicht vollstreckt werden kann.
 
-- Nummer 74b Vereinbarung über die Verwertung, Herausgabe und Aufteilung des abgeschöpften Vermögens (§ 56b [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 74b Vereinbarung über die Verwertung, Herausgabe und Aufteilung des abgeschöpften Vermögens (§ 56b [IRG](../../laws/germany/irg.md))
 
-- **(1)** Ist die Bundesregierung für den Abschluss einer Vereinbarung über die Verwertung, Herausgabe und Aufteilung des abgeschöpften Vermögens gemäß § 56b IRG zuständig, weil die Ausübung der Befugnisse nicht gemäß § 74 Absatz 2 Satz 1 IRG in Verbindung mit Nummer 2 b) der Zuständigkeitsvereinbarung 2004 auf die Landesregierungen übertragen wurde, stellt das Bundesamt für Justiz vor Abschluss der Vereinbarung das Einvernehmen über ihren Inhalt mit der zuständigen Landesjustizverwaltung her. Wurde die Zuständigkeit übertragen, setzt sich die Bewilligungsbehörde gemäß Nummer 8 Absatz 1 der Zuständigkeitsvereinbarung 2004 mit dem Bundesamt für Justiz ins Benehmen, sobald eine Vereinbarung nach § 56b Absatz 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) in Betracht kommt.
+- **(1)** Ist die Bundesregierung für den Abschluss einer Vereinbarung über die Verwertung, Herausgabe und Aufteilung des abgeschöpften Vermögens gemäß § 56b IRG zuständig, weil die Ausübung der Befugnisse nicht gemäß § 74 Absatz 2 Satz 1 IRG in Verbindung mit Nummer 2 b) der Zuständigkeitsvereinbarung 2004 auf die Landesregierungen übertragen wurde, stellt das Bundesamt für Justiz vor Abschluss der Vereinbarung das Einvernehmen über ihren Inhalt mit der zuständigen Landesjustizverwaltung her. Wurde die Zuständigkeit übertragen, setzt sich die Bewilligungsbehörde gemäß Nummer 8 Absatz 1 der Zuständigkeitsvereinbarung 2004 mit dem Bundesamt für Justiz ins Benehmen, sobald eine Vereinbarung nach § 56b Absatz 1 [IRG](../../laws/germany/irg.md) in Betracht kommt.
 
-- **(2)** Es obliegt dem Bundesamt für Justiz, eine nach § 56b Absatz 2 Satz 1 IRG erforderliche Einwilligung des Beauftragten der Bundesregierung für Kultur und Medien einzuholen. Wird die Einwilligung verweigert, unterrichtet die oberste Justizbehörde die Vollstreckungsbehörde. Die Vollstreckungsbehörde berichtet der obersten Justizbehörde über den Ausgang eines in entsprechender Anwendung des § 16 Absatz 3 Satz 2 des Gesetzes zum Schutz deutschen Kulturgutes gegen Abwanderung durchzuführenden Verfahrens (§ 56b Absatz 2 Satz 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)).
+- **(2)** Es obliegt dem Bundesamt für Justiz, eine nach § 56b Absatz 2 Satz 1 IRG erforderliche Einwilligung des Beauftragten der Bundesregierung für Kultur und Medien einzuholen. Wird die Einwilligung verweigert, unterrichtet die oberste Justizbehörde die Vollstreckungsbehörde. Die Vollstreckungsbehörde berichtet der obersten Justizbehörde über den Ausgang eines in entsprechender Anwendung des § 16 Absatz 3 Satz 2 des Gesetzes zum Schutz deutschen Kulturgutes gegen Abwanderung durchzuführenden Verfahrens (§ 56b Absatz 2 Satz 2 [IRG](../../laws/germany/irg.md)).
 
-- Nummer 74c Belehrung des Verletzten über das Recht auf Entschädigung nach § 56a IRG (§ 57 Absatz 7 Satz 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 74c Belehrung des Verletzten über das Recht auf Entschädigung nach § 56a IRG (§ 57 Absatz 7 Satz 1 [IRG](../../laws/germany/irg.md))
 
-- Für die Belehrung nach § 57 Absatz 7 Satz 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) kann das Muster 15a verwendet werden.
+- Für die Belehrung nach § 57 Absatz 7 Satz 1 [IRG](../../laws/germany/irg.md) kann das Muster 15a verwendet werden.
 
 ##### Unterabschnitt 6 Ersuchen um sonstige Rechtshilfe
 
-- Nummer 75 Durchsuchung und Beschlagnahme (§ 67 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 75 Durchsuchung und Beschlagnahme (§ 67 [IRG](../../laws/germany/irg.md))
 
 - Wird um Durchsuchung oder Beschlagnahme ersucht, erwirkt die hierfür zuständige Staatsanwaltschaft die notwendigen richterlichen Anordnungen und sorgt sodann für die Durchführung der erbetenen Maßnahmen.
 
-- Nummer 76 Herausgabe (§ 66 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 76 Herausgabe (§ 66 [IRG](../../laws/germany/irg.md))
 
 - **(1)** Wird um Herausgabe von Gegenständen ersucht, veranlasst die zuständige Staatsanwaltschaft, dass die Gegenstände sichergestellt oder beschlagnahmt werden (vgl. Nummer 75). Sie prüft, ob und welche Bedingungen bei der Bewilligung der Herausgabe gestellt werden sollen, insbesondere, ob auf die Rückgabe der Gegenstände verzichtet werden kann. Sie überwacht gegebenenfalls die Rückgabe der Gegenstände.
 
@@ -1036,7 +1036,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Ersuchen um Vernehmung von Beschuldigten, Zeugen und Sachverständigen einschließlich solcher nach Absatz 2 sind durch Gerichte zu erledigen, soweit dies dem Ersuchen zu entnehmen ist.
 
-- **(2)** Ersuchen, die auf die Durchführung einer Vernehmung per Video-/Telefonkonferenz gerichtet sind, können sowohl vertraglos (§ 59 Absatz 1 IRG) als auch auf der Grundlage einer völkerrechtlichen Vereinbarung nach § 1 Absatz 3 IRG erledigt werden. Zulässig ist die Video-/Telefonkonferenz gemäß § 77 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) nach Maßgabe der Bestimmungen der [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect) (vgl. §§ 48 ff., 58a, 168e, 247a, 239 ff.). Soweit sich aus einer völkerrechtlichen Vereinbarung nicht etwas anderes ergibt, gelten die folgenden Regeln:
+- **(2)** Ersuchen, die auf die Durchführung einer Vernehmung per Video-/Telefonkonferenz gerichtet sind, können sowohl vertraglos (§ 59 Absatz 1 IRG) als auch auf der Grundlage einer völkerrechtlichen Vereinbarung nach § 1 Absatz 3 IRG erledigt werden. Zulässig ist die Video-/Telefonkonferenz gemäß § 77 [IRG](../../laws/germany/irg.md) nach Maßgabe der Bestimmungen der [StPO](../../laws/germany/stpo.md) (vgl. §§ 48 ff., 58a, 168e, 247a, 239 ff.). Soweit sich aus einer völkerrechtlichen Vereinbarung nicht etwas anderes ergibt, gelten die folgenden Regeln:
   - **a)** es muss das Einverständnis der zu vernehmenden Person vorliegen,
   - **b)** die Sachleitung liegt bei den deutschen Justizbehörden,
   - **c)** über die Vernehmung ist ein Protokoll, das zumindest den Gang und die Ergebnisse der Vernehmung wiedergibt und die wesentlichen Förmlichkeiten ersichtlich macht, aufzunehmen,
@@ -1045,7 +1045,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Nummer 77a Überwachung des Telekommunikationsverkehrs
 
-- **(1)** Ersuchen, die auf die Durchführung einer Überwachung des Telekommunikationsverkehrs gerichtet sind, können sowohl vertraglos (§ 59 Absatz 1 IRG) als auch auf der Grundlage einer völkerrechtlichen Vereinbarung nach § 1 Absatz 3 IRG erledigt werden. Zulässig ist die Überwachung des Telekommunikationsverkehrs gemäß § 77 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) nach Maßgabe der Bestimmungen der [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect) (§§ 100a, 100b, 101). Soweit sich aus einer Vereinbarung nicht etwas anderes ergibt oder die Stellung von Bedingungen bei Übermittlung von Erledigungsstücken nicht ausreicht, muss die ausländische Behörde zusichern, dass
+- **(1)** Ersuchen, die auf die Durchführung einer Überwachung des Telekommunikationsverkehrs gerichtet sind, können sowohl vertraglos (§ 59 Absatz 1 IRG) als auch auf der Grundlage einer völkerrechtlichen Vereinbarung nach § 1 Absatz 3 IRG erledigt werden. Zulässig ist die Überwachung des Telekommunikationsverkehrs gemäß § 77 [IRG](../../laws/germany/irg.md) nach Maßgabe der Bestimmungen der [StPO](../../laws/germany/stpo.md) (§§ 100a, 100b, 101). Soweit sich aus einer Vereinbarung nicht etwas anderes ergibt oder die Stellung von Bedingungen bei Übermittlung von Erledigungsstücken nicht ausreicht, muss die ausländische Behörde zusichern, dass
   - **a)** die Voraussetzungen der Telefonüberwachung vorlägen, wenn diese im ersuchenden Staat durchgeführt werden müsste,
   - **b)** die gewonnenen Erkenntnisse nur zur Aufklärung der in dem Ersuchen genannten Straftat(en) verwendet werden und
   - **c)** die Überwachungsprotokolle vernichtet werden, sobald sie zur Strafverfolgung nicht mehr erforderlich sind.
@@ -1054,17 +1054,17 @@ generated_by: "pipeline/germany/saxony.py"
   - **d)** die Gegenseitigkeit verbürgt ist und
   - **e)** der ersuchende Staat die Kosten der Maßnahme trägt.
 
-- Der ersuchende Staat ist darauf hinzuweisen, dass die deutsche Staatsanwaltschaft gemäß § 101 [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect) die Beteiligten von der Maßnahme zu unterrichten hat, sobald diese beendet ist und die Benachrichtigung ohne Gefährdung des Untersuchungszwecks, der öffentlichen Sicherheit und von Leib und Leben einer Person möglich ist. Der ersuchende Staat ist darauf hinzuweisen, dass nach Ablauf einer zu bestimmenden Frist davon ausgegangen wird, dass eine Benachrichtigung erfolgen kann, falls nicht entgegenstehende Tatsachen vor Fristablauf mitgeteilt werden.
+- Der ersuchende Staat ist darauf hinzuweisen, dass die deutsche Staatsanwaltschaft gemäß § 101 [StPO](../../laws/germany/stpo.md) die Beteiligten von der Maßnahme zu unterrichten hat, sobald diese beendet ist und die Benachrichtigung ohne Gefährdung des Untersuchungszwecks, der öffentlichen Sicherheit und von Leib und Leben einer Person möglich ist. Der ersuchende Staat ist darauf hinzuweisen, dass nach Ablauf einer zu bestimmenden Frist davon ausgegangen wird, dass eine Benachrichtigung erfolgen kann, falls nicht entgegenstehende Tatsachen vor Fristablauf mitgeteilt werden.
 
-- **(2)** Über die Erkenntnisse aus einer in einem deutschen Ermittlungsverfahren durchgeführten Telekommunikationsüberwachung kann unter den Voraussetzungen des § 59 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) zusammenfassend Auskunft erteilt werden, wenn die Auskünfte wegen derselben Tat oder einer anderen, in § 100a [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect) bezeichneten Straftat, erbeten werden (§§ 77 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect), 477 Absatz 2 Satz 2 [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect)).<br/> Kopien der Protokolle der Telekommunikationsüberwachung, umfassende Vermerke über den Gesprächsinhalt oder der Aufzeichnungsbänder dürfen entsprechend den Voraussetzungen des Absatzes 1 herausgegeben werden, wenn die Auskünfte wegen derselben Tat oder einer anderen, in § 100a [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect) bezeichneten Straftat, erbeten werden (§§ 77 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect), 477 Absatz 2 Satz 2 [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect)).
+- **(2)** Über die Erkenntnisse aus einer in einem deutschen Ermittlungsverfahren durchgeführten Telekommunikationsüberwachung kann unter den Voraussetzungen des § 59 [IRG](../../laws/germany/irg.md) zusammenfassend Auskunft erteilt werden, wenn die Auskünfte wegen derselben Tat oder einer anderen, in § 100a [StPO](../../laws/germany/stpo.md) bezeichneten Straftat, erbeten werden (§§ 77 [IRG](../../laws/germany/irg.md), 477 Absatz 2 Satz 2 [StPO](../../laws/germany/stpo.md)).<br/> Kopien der Protokolle der Telekommunikationsüberwachung, umfassende Vermerke über den Gesprächsinhalt oder der Aufzeichnungsbänder dürfen entsprechend den Voraussetzungen des Absatzes 1 herausgegeben werden, wenn die Auskünfte wegen derselben Tat oder einer anderen, in § 100a [StPO](../../laws/germany/stpo.md) bezeichneten Straftat, erbeten werden (§§ 77 [IRG](../../laws/germany/irg.md), 477 Absatz 2 Satz 2 [StPO](../../laws/germany/stpo.md)).
 
-- **(3)** Auskünfte über Telekommunikationsverbindungen (§§ 100g, h [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect)) können unter den Voraussetzungen des § 66 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) herausgegeben werden. Im Hinblick auf die sich aus § 101 [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect) ergebende Benachrichtigungspflicht gilt Absatz 1 entsprechend.
+- **(3)** Auskünfte über Telekommunikationsverbindungen (§§ 100g, h [StPO](../../laws/germany/stpo.md)) können unter den Voraussetzungen des § 66 [IRG](../../laws/germany/irg.md) herausgegeben werden. Im Hinblick auf die sich aus § 101 [StPO](../../laws/germany/stpo.md) ergebende Benachrichtigungspflicht gilt Absatz 1 entsprechend.
 
-- **(4)** Wird eine zuständige Behörde gemäß Artikel 20 Absatz 2 und 3 des Übereinkommens vom 29. Mai 2000 über die Rechtshilfe in Strafsachen zwischen den Mitgliedstaaten der Europäischen Union (EU-RhÜbk 2000) darüber unterrichtet, dass der ersuchende Staat Telekommunikationsverkehr einer Zielperson im Hoheitsgebiet Deutschlands überwacht, so beantragt sie unverzüglich beim Gericht festzustellen, dass die Voraussetzungen für eine Überwachung der Telekommunikation nach den §§ 100a, 100b [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect) vorliegen. Sollte über den Antrag nicht innerhalb der Frist von 96 Stunden entschieden werden, so verlangt sie eine Fristverlängerung gemäß Artikel 20 Absatz 4a iv EU-RhÜbk 2000.
+- **(4)** Wird eine zuständige Behörde gemäß Artikel 20 Absatz 2 und 3 des Übereinkommens vom 29. Mai 2000 über die Rechtshilfe in Strafsachen zwischen den Mitgliedstaaten der Europäischen Union (EU-RhÜbk 2000) darüber unterrichtet, dass der ersuchende Staat Telekommunikationsverkehr einer Zielperson im Hoheitsgebiet Deutschlands überwacht, so beantragt sie unverzüglich beim Gericht festzustellen, dass die Voraussetzungen für eine Überwachung der Telekommunikation nach den §§ 100a, 100b [StPO](../../laws/germany/stpo.md) vorliegen. Sollte über den Antrag nicht innerhalb der Frist von 96 Stunden entschieden werden, so verlangt sie eine Fristverlängerung gemäß Artikel 20 Absatz 4a iv EU-RhÜbk 2000.
 
 - Nummer 78 Zustellung
 
-- **(1)** Zustellungsersuchen sind gemäß § 77 Absatz 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect), § 37 Absatz 1 [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect) nach den einschlägigen Vorschriften der [Zivilprozessordnung](https://www.revosax.sachsen.de/federal_laws/492/redirect) ([ZPO](https://www.revosax.sachsen.de/federal_laws/492/redirect)) über die Inlandszustellung zu erledigen.
+- **(1)** Zustellungsersuchen sind gemäß § 77 Absatz 1 [IRG](../../laws/germany/irg.md), § 37 Absatz 1 [StPO](../../laws/germany/stpo.md) nach den einschlägigen Vorschriften der [Zivilprozessordnung](../../laws/germany/zpo.md) ([ZPO](../../laws/germany/zpo.md)) über die Inlandszustellung zu erledigen.
 
 - **(2)** Aufgrund der Zustellungsurkunde ist ein Zustellungszeugnis auszustellen (vgl. Muster Nummer 16, 16a).
 
@@ -1086,7 +1086,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(2)** Über die Bewilligung des Vorschusses entscheidet die Behörde, die die Rechtshilfe bewilligt hat. Sie teilt der für die Auszahlungsanordnung zuständigen Stelle ihre Entscheidung und den Rechtsgrund mit, auf dem die Zahlung des Vorschusses und die Erstattungspflicht des ausländischen Staates beruht.
 
-- **(3)** § 3 des [Justizvergütungs- und -entschädigungsgesetzes](https://www.revosax.sachsen.de/federal_laws/257/redirect) ([JVEG](https://www.revosax.sachsen.de/federal_laws/257/redirect)) gilt entsprechend. Für die Anweisung und Zahlung des Vorschusses gelten die allgemeinen Bestimmungen über Auslagen in Rechtssachen.
+- **(3)** § 3 des [Justizvergütungs- und -entschädigungsgesetzes](../../laws/germany/jveg.md) ([JVEG](../../laws/germany/jveg.md)) gilt entsprechend. Für die Anweisung und Zahlung des Vorschusses gelten die allgemeinen Bestimmungen über Auslagen in Rechtssachen.
 
 - **(4)** Wird ein Vorschuss gewährt, vermerkt die Stelle, welche die Auszahlungsanordnung erlässt, die Höhe des Vorschusses auf der Ladungsurkunde und benachrichtigt die ausländische Behörde davon. Die Benachrichtigung muss enthalten:
   - **a)** Aktenzeichen und Datum des ausländischen Ersuchens,
@@ -1098,19 +1098,19 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Wird der Vorschuss von der ausländischen Behörde nicht innerhalb von sechs Monaten erstattet, ist diese an die Begleichung zu erinnern. Ist der Vorschuss trotz Mahnung innerhalb eines Jahres nicht erstattet worden, ist der obersten Justiz- oder Verwaltungsbehörde zu berichten.
 
-- Nummer 80 Vorübergehende Überstellung von Personen in das Ausland für ein ausländisches Verfahren (§ 62 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 80 Vorübergehende Überstellung von Personen in das Ausland für ein ausländisches Verfahren (§ 62 [IRG](../../laws/germany/irg.md))
 
-- **(1)** Soll eine in Haft befindliche oder untergebrachte Person als Zeuge zu einer Beweisaufnahme in das Ausland überstellt werden und erscheint die Rechtshilfe zulässig, veranlasst die zuständige Generalstaatsanwaltschaft, dass die zu überstellende Person durch das nach § 157 Absatz 1 [GVG](https://www.revosax.sachsen.de/federal_laws/218/redirect) zuständige Amtsgericht über die ihr zustehenden Rechte belehrt und befragt wird, ob sie mit der Überstellung einverstanden ist. Die Generalstaatsanwaltschaft führt die Einwilligung der deutschen Verfolgungs- oder Vollstreckungsbehörde herbei (vgl. § 62 Absatz 1 Nummer 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)). Ist sie nicht gleichzeitig Bewilligungsbehörde, berichtet sie unter Beifügung der Vorgänge ihrer vorgesetzten Behörde.
+- **(1)** Soll eine in Haft befindliche oder untergebrachte Person als Zeuge zu einer Beweisaufnahme in das Ausland überstellt werden und erscheint die Rechtshilfe zulässig, veranlasst die zuständige Generalstaatsanwaltschaft, dass die zu überstellende Person durch das nach § 157 Absatz 1 [GVG](../../laws/germany/gvg.md) zuständige Amtsgericht über die ihr zustehenden Rechte belehrt und befragt wird, ob sie mit der Überstellung einverstanden ist. Die Generalstaatsanwaltschaft führt die Einwilligung der deutschen Verfolgungs- oder Vollstreckungsbehörde herbei (vgl. § 62 Absatz 1 Nummer 2 [IRG](../../laws/germany/irg.md)). Ist sie nicht gleichzeitig Bewilligungsbehörde, berichtet sie unter Beifügung der Vorgänge ihrer vorgesetzten Behörde.
 
 - **(2)** Nach Bewilligung der Überstellung trifft die Generalstaatsanwaltschaft die erforderlichen Maßnahmen zur Durchführung. Sie kann sich hierbei der Hilfe der Polizei bedienen. Die Generalstaatsanwaltschaft überwacht die Einhaltung der gestellten Bedingungen und die rechtzeitige Rückführung der überstellten Person.
 
-- Nummer 81 Vorübergehende Überstellung von Personen aus dem Ausland für ein ausländisches Verfahren (§ 63 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 81 Vorübergehende Überstellung von Personen aus dem Ausland für ein ausländisches Verfahren (§ 63 [IRG](../../laws/germany/irg.md))
 
 - Die Generalstaatsanwaltschaft beantragt rechtzeitig den für den Freiheitsentzug während des Aufenthalts in der Bundesrepublik Deutschland erforderlichen Haftbefehl und führt nach dessen Erlass im Benehmen mit der ersuchten Behörde die Überstellung durch. Nummer 80 Absatz 2 gilt hierbei entsprechend.
 
-- Nummer 82 Durchbeförderung von Zeugen und Zeuginnen und Durchbeförderung zur Vollstreckung (§§ 64, 65 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 82 Durchbeförderung von Zeugen und Zeuginnen und Durchbeförderung zur Vollstreckung (§§ 64, 65 [IRG](../../laws/germany/irg.md))
 
-- Die Generalstaatsanwaltschaft beantragt den erforderlichen Haftbefehl des Oberlandesgerichts (§ 44 Absatz 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)) und trifft nach Bewilligung der Rechtshilfe die weiteren Maßnahmen. Für die Durchführung gelten die Richtlinien des 3. Unterabschnitts entsprechend.
+- Die Generalstaatsanwaltschaft beantragt den erforderlichen Haftbefehl des Oberlandesgerichts (§ 44 Absatz 1 [IRG](../../laws/germany/irg.md)) und trifft nach Bewilligung der Rechtshilfe die weiteren Maßnahmen. Für die Durchführung gelten die Richtlinien des 3. Unterabschnitts entsprechend.
 
 - Nummer 83 Übersendung von Akten
 
@@ -1157,7 +1157,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **b)** dieser Staat vertraglich zur Auslieferung verpflichtet ist oder die Auslieferung nach dem Recht dieses Staates auch ohne vertragliche Verpflichtung zulässig erscheint und
   - **c)** die mit der Auslieferung für die verfolgte Person verbundenen Nachteile, insbesondere die Dauer des Auslieferungsverfahrens und die Haftverhältnisse im ausländischen Staat zu dem öffentlichen Interesse an der Strafverfolgung oder Vollstreckung nicht außer Verhältnis stehen. Bei der Abwägung können auch erhebliche Schwierigkeiten, die mit der Erstellung der Auslieferungsunterlagen verbunden sind, und vermutlich durch die Erstellung der Unterlagen und den Vollzug der Auslieferung entstehenden hohen Kosten berücksichtigt werden.
 
-- **(2)** Die Staatsanwaltschaft prüft, ob die deutsche Auslandsvertretung um passbeschränkende Maßnahmen (§§ 7, 8, 19 [Passgesetz](https://www.revosax.sachsen.de/federal_laws/461/redirect)) ersucht werden soll.
+- **(2)** Die Staatsanwaltschaft prüft, ob die deutsche Auslandsvertretung um passbeschränkende Maßnahmen (§§ 7, 8, 19 [Passgesetz](../../laws/germany/pa_g_1986.md)) ersucht werden soll.
 
 - Nummer 89 Beteiligung mehrerer Behörden
 
@@ -1240,7 +1240,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Nummer 98 Ablieferung der verfolgten Person
 
-- Nach der Übernahme wird die verfolgte Person wie eine auf dem Hoheitsgebiet der Bundesrepublik Deutschland aufgrund eines Haftbefehls ergriffene oder rechtskräftig verurteilte Person behandelt. Muss die verfolgte Person dem nächsten Amtsgericht vorgeführt werden (§§ 115 ff., 453c [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect)) und liegen der Übernahmebehörde die Haftunterlagen nicht vor, verschafft sie sich diese über das INPOL-System oder das Bundeskriminalamt.
+- Nach der Übernahme wird die verfolgte Person wie eine auf dem Hoheitsgebiet der Bundesrepublik Deutschland aufgrund eines Haftbefehls ergriffene oder rechtskräftig verurteilte Person behandelt. Muss die verfolgte Person dem nächsten Amtsgericht vorgeführt werden (§§ 115 ff., 453c [StPO](../../laws/germany/stpo.md)) und liegen der Übernahmebehörde die Haftunterlagen nicht vor, verschafft sie sich diese über das INPOL-System oder das Bundeskriminalamt.
 
 - Nummer 99 Nachricht von der Übernahme
 
@@ -1265,7 +1265,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Nummer 101 Einlieferungsvermerk in den Akten
 
-- **(1)** Damit der Grundsatz der Spezialität und etwa gestellte Bedingungen (§ 72 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)) eingehalten werden, ist in die Strafakten und in die Handakten ein Vorblatt und an auffälliger Stelle ein Merkzettel einzufügen, aus dem ersichtlich ist, dass die beschuldigte Person aus dem Ausland eingeliefert worden ist (vgl. Muster Nummer 23).
+- **(1)** Damit der Grundsatz der Spezialität und etwa gestellte Bedingungen (§ 72 [IRG](../../laws/germany/irg.md)) eingehalten werden, ist in die Strafakten und in die Handakten ein Vorblatt und an auffälliger Stelle ein Merkzettel einzufügen, aus dem ersichtlich ist, dass die beschuldigte Person aus dem Ausland eingeliefert worden ist (vgl. Muster Nummer 23).
 
 - **(2)** Die Behörde, die die Auslieferung betreibt, hat die ihr zugehende Auslieferungsbewilligung unverzüglich zu den Strafakten oder im Falle der Auslieferung zur Vollstreckung zum Vollstreckungsheft zu nehmen.
 
@@ -1273,11 +1273,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Nummer 102 Voraussetzung und Durchführung
 
-- **(1)** Steht der endgültigen Auslieferung zur Verfolgung der Umstand entgegen, dass die verfolgte Person im Aufenthaltsstaat noch längere Zeit in Gewahrsam gehalten wird, kann zur Durchführung eines gegen diese anhängigen Strafverfahrens die vorübergehende Auslieferung mit der Verpflichtung der Rücklieferung – auch eines deutschen Staatsangehörigen nach Artikel 116 des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) – herbeigeführt werden. Dies gilt in der Regel auch, wenn völkerrechtliche Übereinkünfte eine vorübergehende Auslieferung nicht vorsehen.
+- **(1)** Steht der endgültigen Auslieferung zur Verfolgung der Umstand entgegen, dass die verfolgte Person im Aufenthaltsstaat noch längere Zeit in Gewahrsam gehalten wird, kann zur Durchführung eines gegen diese anhängigen Strafverfahrens die vorübergehende Auslieferung mit der Verpflichtung der Rücklieferung – auch eines deutschen Staatsangehörigen nach Artikel 116 des [Grundgesetzes](../../laws/germany/gg.md) – herbeigeführt werden. Dies gilt in der Regel auch, wenn völkerrechtliche Übereinkünfte eine vorübergehende Auslieferung nicht vorsehen.
 
 - **(2)** Das Ersuchen setzt voraus, dass ein Ersuchen um endgültige Auslieferung bereits gestellt worden ist oder gleichzeitig gestellt wird. Die vorübergehende Auslieferung wird in derselben Weise angeregt, erbeten und durchgeführt wie eine endgültige Auslieferung. Die Beifügung gesonderter Unterlagen ist nicht erforderlich.
 
-- Nummer 103 Rücklieferung (§ 68 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 103 Rücklieferung (§ 68 [IRG](../../laws/germany/irg.md))
 
 - Die verfolgte Person ist unverzüglich zurückzuliefern, sobald sie abgeurteilt ist oder die sonstigen Verfolgungsmaßnahmen, derentwegen die vorübergehende Auslieferung bewilligt worden war, gegen sie durchgeführt sind. Die Nummern 52, 53 und 55 gelten entsprechend. Zur Sicherung der Rücklieferung ist ein Rücklieferungshaftbefehl zu erwirken (vgl. Muster Nummer 23a).
 
@@ -1295,14 +1295,14 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Nummer 105 Bericht vor Stellung eines Vollstreckungshilfeersuchens
 
-- **(1)** Die Vollstreckungsbehörde berichtet der obersten Justizbehörde, wenn ein Gesuch einer verurteilten Person vorliegt oder ein Ersuchen um Vollstreckungshilfe an einen ausländischen Staat gemäß § 71 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) oder aufgrund einer völkerrechtlichen Vereinbarung angeregt werden soll. Ein solches Ersuchen kommt nicht in Betracht, wenn
+- **(1)** Die Vollstreckungsbehörde berichtet der obersten Justizbehörde, wenn ein Gesuch einer verurteilten Person vorliegt oder ein Ersuchen um Vollstreckungshilfe an einen ausländischen Staat gemäß § 71 [IRG](../../laws/germany/irg.md) oder aufgrund einer völkerrechtlichen Vereinbarung angeregt werden soll. Ein solches Ersuchen kommt nicht in Betracht, wenn
   - **a)** der Aufenthaltsort der verurteilten Person nicht bekannt ist oder
   - **b)** der zu ersuchende ausländische Staat nicht vertraglich zu Vollstreckungshilfe verpflichtet ist und feststeht, dass er einem Ersuchen nicht entsprechen würde.
 
 - **(2)** Der Bericht (vgl. Muster Nummer 24) muss enthalten:
   - **a)** möglichst genaue Personalien der verurteilten Person (Name, Geburtsdatum, Geburtsort und Staatsangehörigkeit, letzter Wohnsitz oder gewöhnlicher Aufenthaltsort im Ausland, Familienstand, Anzahl der Kinder, Wohnsitz der Familienangehörigen),
   - **b)** das Ergebnis der Prüfung deutscher Strafansprüche (vgl. Nummer 107),
-  - **c)** die Stellungnahme der Vollstreckungsbehörde. Die Stellungnahme hat Angaben zu enthalten über Art und Dauer der Sanktion, den Stand der Vollstreckung – einschließlich Mitteilungen über Untersuchungshaft, Strafermäßigungen und alle weiteren für die Vollstreckung der Sanktion wesentlichen Umstände – sowie den Zeitpunkt, zu dem eine Aussetzung des Strafrestes zur Bewährung oder eine Entscheidung nach § 456a [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect) in Betracht käme.
+  - **c)** die Stellungnahme der Vollstreckungsbehörde. Die Stellungnahme hat Angaben zu enthalten über Art und Dauer der Sanktion, den Stand der Vollstreckung – einschließlich Mitteilungen über Untersuchungshaft, Strafermäßigungen und alle weiteren für die Vollstreckung der Sanktion wesentlichen Umstände – sowie den Zeitpunkt, zu dem eine Aussetzung des Strafrestes zur Bewährung oder eine Entscheidung nach § 456a [StPO](../../laws/germany/stpo.md) in Betracht käme.
 
 - **(3)** Dem Bericht sind beizufügen:
   - **a)** eine Stellungnahme der Justizvollzugsanstalt,
@@ -1326,17 +1326,17 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Die Vollstreckungsbehörde stellt insbesondere durch Einsicht in das Zentrale Staatsanwaltschaftliche Verfahrensregister (ZStV) und anhand des Bundeszentralregisterauszuges fest, ob gegen die verurteilte Person im Hoheitsgebiet der Bundesrepublik Deutschland weitere Strafverfahren anhängig sind oder eine Strafe oder strafrechtliche Sanktion in anderer Sache zu vollstrecken ist.
 
-- **(2)** In diesen Fällen setzt sich die Vollstreckungsbehörde mit der zuständigen Strafverfolgungs- oder Vollstreckungsbehörde in Verbindung, um zu klären, ob das weitere Verfahren einzustellen ist (z.B. nach § 154 StPO bzw. nach § 154b StPO im Falle der Ausweisung), von der Vollstreckung abzusehen ist (§ 456a [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect)) oder auch insoweit ein Vollstreckungshilfeersuchen in Betracht kommt.
+- **(2)** In diesen Fällen setzt sich die Vollstreckungsbehörde mit der zuständigen Strafverfolgungs- oder Vollstreckungsbehörde in Verbindung, um zu klären, ob das weitere Verfahren einzustellen ist (z.B. nach § 154 StPO bzw. nach § 154b StPO im Falle der Ausweisung), von der Vollstreckung abzusehen ist (§ 456a [StPO](../../laws/germany/stpo.md)) oder auch insoweit ein Vollstreckungshilfeersuchen in Betracht kommt.
 
 - Nummer 108 Vorbereitung der Vollstreckungshilfeunterlagen
 
-- **(1)** Soll nach der Entscheidung der obersten Justizbehörde ein Vollstreckungshilfeersuchen gestellt werden und muss das Einverständnis der verurteilten Person in einer besonderen Form abgegeben werden (vgl. z.B. § 71 Absatz 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect), § 3 [Überstellungsausführungsgesetz](https://www.revosax.sachsen.de/federal_laws/1008/redirect)), veranlasst die Vollstreckungsbehörde (vgl. Muster Nummer 25), dass die verurteilte Person die Erklärung vor dem zuständigen Gericht (§ 77 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect), § 157 [GVG](https://www.revosax.sachsen.de/federal_laws/218/redirect)) abgibt.
+- **(1)** Soll nach der Entscheidung der obersten Justizbehörde ein Vollstreckungshilfeersuchen gestellt werden und muss das Einverständnis der verurteilten Person in einer besonderen Form abgegeben werden (vgl. z.B. § 71 Absatz 2 [IRG](../../laws/germany/irg.md), § 3 [Überstellungsausführungsgesetz](../../laws/germany/_ag.md)), veranlasst die Vollstreckungsbehörde (vgl. Muster Nummer 25), dass die verurteilte Person die Erklärung vor dem zuständigen Gericht (§ 77 [IRG](../../laws/germany/irg.md), § 157 [GVG](../../laws/germany/gvg.md)) abgibt.
 
-- **(2)** Befindet sich die verurteilte Person im Hoheitsgebiet der Bundesrepublik Deutschland und ist ihr Einverständnis zur Überstellung nicht erforderlich (vgl. z.B. § 3 Absatz 2 [Überstellungsausführungsgesetz](https://www.revosax.sachsen.de/federal_laws/1008/redirect)), ist ihr rechtliches Gehör durch richterliche Anhörung zu gewähren.
+- **(2)** Befindet sich die verurteilte Person im Hoheitsgebiet der Bundesrepublik Deutschland und ist ihr Einverständnis zur Überstellung nicht erforderlich (vgl. z.B. § 3 Absatz 2 [Überstellungsausführungsgesetz](../../laws/germany/_ag.md)), ist ihr rechtliches Gehör durch richterliche Anhörung zu gewähren.
 
-- Nummer 109 Herbeiführung der Entscheidung des Oberlandesgerichts (§ 71 Absatz 4 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 109 Herbeiführung der Entscheidung des Oberlandesgerichts (§ 71 Absatz 4 [IRG](../../laws/germany/irg.md))
 
-- Soweit nichts Abweichendes bestimmt ist (vgl. § 2 Absatz 1 [Überstellungsausführungsgesetz](https://www.revosax.sachsen.de/federal_laws/1008/redirect)), stellt die Generalstaatsanwaltschaft den Antrag an das Oberlandesgericht, über die Zulässigkeit der Vollstreckung in dem ausländischen Staat zu entscheiden (vgl. Muster Nummer 26).
+- Soweit nichts Abweichendes bestimmt ist (vgl. § 2 Absatz 1 [Überstellungsausführungsgesetz](../../laws/germany/_ag.md)), stellt die Generalstaatsanwaltschaft den Antrag an das Oberlandesgericht, über die Zulässigkeit der Vollstreckung in dem ausländischen Staat zu entscheiden (vgl. Muster Nummer 26).
 
 - Nummer 110 (unbesetzt)
 
@@ -1360,11 +1360,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(2)** Ersucht eine Behörde des ausländischen Staates nachträglich um Zustimmung zur Verfolgung, zur Vollstreckung aus einem anderen als dem Ersuchen zugrunde liegenden Erkenntnis oder zur Auslieferung an einen anderen Staat, gelten die Vorschriften für eingehende Ersuchen um Auslieferung entsprechend.
 
-- Nummer 113a Bericht vor einer Entscheidung nach § 456a [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect) oder §§ 57, 57a [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect)
+- Nummer 113a Bericht vor einer Entscheidung nach § 456a [StPO](../../laws/germany/stpo.md) oder §§ 57, 57a [StGB](../../laws/germany/stgb.md)
 
-- Kommt in einem laufenden Vollstreckungshilfeverfahren eine Entscheidung nach § 456a [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect) oder eine Aussetzung des Strafrestes zur Bewährung in Betracht, so ist der obersten Justizbehörde rechtzeitig zu berichten, damit das Vollstreckungshilfeersuchen zuvor zurückgenommen werden kann.
+- Kommt in einem laufenden Vollstreckungshilfeverfahren eine Entscheidung nach § 456a [StPO](../../laws/germany/stpo.md) oder eine Aussetzung des Strafrestes zur Bewährung in Betracht, so ist der obersten Justizbehörde rechtzeitig zu berichten, damit das Vollstreckungshilfeersuchen zuvor zurückgenommen werden kann.
 
-- Nummer 113b Vereinbarung über die Verwertung, Herausgabe und Aufteilung des abgeschöpften Vermögens (§ 71a [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 113b Vereinbarung über die Verwertung, Herausgabe und Aufteilung des abgeschöpften Vermögens (§ 71a [IRG](../../laws/germany/irg.md))
 
 - Nummer 74b Absatz 1 gilt entsprechend.
 
@@ -1386,19 +1386,19 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Nummer 116 Zustellung von Ladungen (vgl. Muster mit den Nummern 31c, 31d)
 
-- **(1)** Enthält das zuzustellende Schriftstück eine Aufforderung zum Erscheinen, können die Rechtsfolgen, die beim Ausbleiben eintreten (vgl. z.B. § 329 Absatz 1, § 412 Satz 1 [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect)), angegeben werden. Zwangsmaßnahmen dürfen beschuldigten Personen nur angedroht werden, wenn in dem zuzustellenden Schriftstück darauf hingewiesen wird, dass diese im Hoheitsgebiet des ersuchten Staates nicht vollstreckt werden können. Dagegen dürfen als Zeugen und Sachverständige geladenen Personen Zwangsmaßnahmen (einschließlich der Festsetzung von Ordnungsmitteln für den Fall des Ausbleibens) nicht angedroht werden.
+- **(1)** Enthält das zuzustellende Schriftstück eine Aufforderung zum Erscheinen, können die Rechtsfolgen, die beim Ausbleiben eintreten (vgl. z.B. § 329 Absatz 1, § 412 Satz 1 [StPO](../../laws/germany/stpo.md)), angegeben werden. Zwangsmaßnahmen dürfen beschuldigten Personen nur angedroht werden, wenn in dem zuzustellenden Schriftstück darauf hingewiesen wird, dass diese im Hoheitsgebiet des ersuchten Staates nicht vollstreckt werden können. Dagegen dürfen als Zeugen und Sachverständige geladenen Personen Zwangsmaßnahmen (einschließlich der Festsetzung von Ordnungsmitteln für den Fall des Ausbleibens) nicht angedroht werden.
 
 - **(2)** In der Ladung eines Zeugen oder Sachverständigen/einer Zeugin oder Sachverständigen ist auch die annähernde Höhe der zu zahlenden Entschädigung und der zu erstattenden Reise- und Aufenthaltskosten anzugeben. Die Anschrift der für den Empfänger zuständigen deutschen Auslandsvertretung ist diesem mitzuteilen, falls Anhaltspunkte für eine Visumspflicht bestehen.
 
 - **(3)** Soll der ersuchte Staat einen Kostenvorschuss gewähren, ist dies in das Ersuchen besonders aufzunehmen. Wird das persönliche Erscheinen eines Zeugen oder Sachverständigen/einer Zeugin oder Sachverständigen für besonders notwendig gehalten, ist dies in dem Ersuchen zu erwähnen und die ersuchende Behörde zu bitten, den Zustellungsadressaten zum Erscheinen aufzufordern und seine Antwort bekannt zu geben.
 
-- **(4)** Besteht nach völkerrechtlichen Übereinkünften freies Geleit oder ist nach § 295 [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect) sicheres Geleit erteilt, ist der Zustellungsadressat hierauf sowie auf eine Befristung hinzuweisen.
+- **(4)** Besteht nach völkerrechtlichen Übereinkünften freies Geleit oder ist nach § 295 [StPO](../../laws/germany/stpo.md) sicheres Geleit erteilt, ist der Zustellungsadressat hierauf sowie auf eine Befristung hinzuweisen.
 
 - **(5)** Besteht gegen den Zustellungsadressaten ein Aufenthaltsverbot, ist von der ersuchenden Behörde bei der zuständigen Verwaltungsbehörde eine Ausnahmegenehmigung zu erwirken und diese der Ladung im Original oder in beglaubigter Mehrfertigung beizufügen. Wird diese nicht erteilt, ist von einer Ladung abzusehen.
 
 - **(6)** Hinsichtlich der Beifügung von Übersetzungen und der Verwendung von Mustern wird auf Nummer 14 hingewiesen.
 
-- **(7)** Die Voraussetzungen für die Erteilung eines gegebenenfalls erforderlichen Visums ergeben sich aus § 6 [Aufenthaltsgesetz](https://www.revosax.sachsen.de/federal_laws/453/redirect). Der notwendige Nachweis ausreichender Mittel zum Bestreiten des Lebensunterhaltes einschließlich der Mittel für die Rückreise kann in der Regel durch Vorlage der Ladung erbracht werden. Bestehen Zweifel an der Rückkehrbereitschaft, kann die deutsche Auslandsvertretung eine Kostenübernahmeerklärung fordern. Schließt der Zeuge oder Sachverständige/die Zeugin oder Sachverständige zur Risikoabsicherung im Krankheitsfall eine Versicherung ab, so können die dafür entstehenden Kosten im Rahmen des § 7 Absatz 1 Satz 1 [JVEG](https://www.revosax.sachsen.de/federal_laws/257/redirect) erstattet werden, wenn das Bestehen des Versicherungsschutzes Voraussetzung der Visumserteilung ist.
+- **(7)** Die Voraussetzungen für die Erteilung eines gegebenenfalls erforderlichen Visums ergeben sich aus § 6 [Aufenthaltsgesetz](../../laws/germany/aufenthg_2004.md). Der notwendige Nachweis ausreichender Mittel zum Bestreiten des Lebensunterhaltes einschließlich der Mittel für die Rückreise kann in der Regel durch Vorlage der Ladung erbracht werden. Bestehen Zweifel an der Rückkehrbereitschaft, kann die deutsche Auslandsvertretung eine Kostenübernahmeerklärung fordern. Schließt der Zeuge oder Sachverständige/die Zeugin oder Sachverständige zur Risikoabsicherung im Krankheitsfall eine Versicherung ab, so können die dafür entstehenden Kosten im Rahmen des § 7 Absatz 1 Satz 1 [JVEG](../../laws/germany/jveg.md) erstattet werden, wenn das Bestehen des Versicherungsschutzes Voraussetzung der Visumserteilung ist.
 
 - Nummer 117 Vernehmung von Beschuldigten, Zeuginnen, Zeugen und Sachverständigen
 
@@ -1421,17 +1421,17 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(4)** Strafregisterauskünfte aus Staaten, die an der Vernetzung der Strafregister von Mitgliedstaaten der Europäischen Union teilnehmen, können unmittelbar beim Bundesamt für Justiz – Bundeszentralregister – erbeten werden.
 
-- Nummer 119 Vorübergehende Überstellung von Personen aus dem Ausland für ein deutsches Verfahren (§ 69 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 119 Vorübergehende Überstellung von Personen aus dem Ausland für ein deutsches Verfahren (§ 69 [IRG](../../laws/germany/irg.md))
 
 - **(1)** Das Ersuchen um Überstellung einer Person zur Beweiserhebung für ein deutsches Verfahren muss in der Regel auch das Ersuchen um Zustellung der Ladung enthalten, es sei denn, die Ladung wäre bereits früher zugestellt worden.
 
-- **(2)** Das Ersuchen ist mit dem Haftbefehl (§ 69 Absatz 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)) der für die Durchführung der Überstellung zuständigen Generalstaatsanwaltschaft zuzuleiten. Für die Durchführung gilt Nummer 80 Absatz 2 entsprechend.
+- **(2)** Das Ersuchen ist mit dem Haftbefehl (§ 69 Absatz 2 [IRG](../../laws/germany/irg.md)) der für die Durchführung der Überstellung zuständigen Generalstaatsanwaltschaft zuzuleiten. Für die Durchführung gilt Nummer 80 Absatz 2 entsprechend.
 
 - **(3)** Die völkerrechtlichen Übereinkünfte sehen im Allgemeinen vor, dass eine als Zeuge oder Sachverständiger geladene Person nur mit ihrer Zustimmung in den ersuchenden Staat überstellt werden kann. Es empfiehlt sich daher, bereits vor der Stellung eines Zuführungsersuchens die gefangene oder untergebrachte Person – gemäß Nummer 6 über das Bundeskriminalamt, soweit nicht der unmittelbare Geschäftsweg zugelassen ist – befragen zu lassen, ob sie mit ihrer Überstellung einverstanden ist.
 
 - **(4)** Die Zuführung von Personen zu dem Zweck, sie als Beschuldigte zu vernehmen oder andere Strafverfolgungsmaßnahmen gegen sie durchzuführen, kann nur im Weg der (endgültigen oder vorübergehenden) Auslieferung erreicht werden.
 
-- Nummer 120 Vorübergehende Überstellung von Personen in das Ausland für ein deutsches Verfahren (§ 70 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 120 Vorübergehende Überstellung von Personen in das Ausland für ein deutsches Verfahren (§ 70 [IRG](../../laws/germany/irg.md))
 
 - **(1)** Soll eine Person zu einer Beweiserhebung für ein deutsches Verfahren in den ersuchten ausländischen Staat überstellt werden, veranlasst die ersuchende Behörde zunächst, dass die zu überstellende Person durch das Gericht über die ihr zustehenden Rechte belehrt und befragt wird, ob sie mit der Überstellung einverstanden ist. In das Rechtshilfeersuchen um Durchführung der Beweiserhebung ist die Bitte aufzunehmen, die vorübergehende Überstellung zu genehmigen.
 
@@ -1458,12 +1458,12 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Nummer 123 Tätigkeit des Bundeskriminalamts
 
-- **(1)** Das Bundeskriminalamt darf eingehende polizeiliche Ersuchen im Rahmen seiner originären und Auftragszuständigkeit nach dem Bundeskriminalamtsgesetz ([BKAG](https://www.revosax.sachsen.de/federal_laws/507/redirect)) erledigen, sofern dies in einer völkerrechtlichen Vereinbarung nach § 1 Absatz 3 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) oder in einem unmittelbar geltenden Rechtsakt der Europäischen Union vorgesehen ist. Zu beachten sind in diesem Bereich insbesondere bi- oder multilaterale Verträge zur grenzüberschreitenden Zusammenarbeit in polizeilichen und justiziellen Angelegenheiten (vgl. Übersicht in Anlage IV zu Anhang II). Ferner darf das Bundeskriminalamt auf ein eingegangenes Ersuchen einer ausländischen Behörde im Rahmen des innerstaatlichen Rechts eine verfolgte Person zur Festnahme oder Aufenthaltsermittlung ausschreiben, Fahndungsmaßnahmen durchführen, Personenfeststellungen treffen, Auskünfte aus Registern, Dateien und sonstigen Sammlungen sowie aus kriminalpolizeilichen Unterlagen erteilen und kriminaltechnische Gutachten erstatten. Andere Ersuchen darf das Bundeskriminalamt im Rahmen seiner Zuständigkeit (Satz 1) erledigen oder von einer anderen Polizeibehörde erledigen lassen, sofern die Bundesregierung hierzu allgemein oder für den Einzelfall die Genehmigung erteilt hat.
+- **(1)** Das Bundeskriminalamt darf eingehende polizeiliche Ersuchen im Rahmen seiner originären und Auftragszuständigkeit nach dem Bundeskriminalamtsgesetz ([BKAG](../../laws/germany/bkag_2018.md)) erledigen, sofern dies in einer völkerrechtlichen Vereinbarung nach § 1 Absatz 3 [IRG](../../laws/germany/irg.md) oder in einem unmittelbar geltenden Rechtsakt der Europäischen Union vorgesehen ist. Zu beachten sind in diesem Bereich insbesondere bi- oder multilaterale Verträge zur grenzüberschreitenden Zusammenarbeit in polizeilichen und justiziellen Angelegenheiten (vgl. Übersicht in Anlage IV zu Anhang II). Ferner darf das Bundeskriminalamt auf ein eingegangenes Ersuchen einer ausländischen Behörde im Rahmen des innerstaatlichen Rechts eine verfolgte Person zur Festnahme oder Aufenthaltsermittlung ausschreiben, Fahndungsmaßnahmen durchführen, Personenfeststellungen treffen, Auskünfte aus Registern, Dateien und sonstigen Sammlungen sowie aus kriminalpolizeilichen Unterlagen erteilen und kriminaltechnische Gutachten erstatten. Andere Ersuchen darf das Bundeskriminalamt im Rahmen seiner Zuständigkeit (Satz 1) erledigen oder von einer anderen Polizeibehörde erledigen lassen, sofern die Bundesregierung hierzu allgemein oder für den Einzelfall die Genehmigung erteilt hat.
 
 - **(2)** Das Bundeskriminalamt darf eingehende Ersuchen gemäß Nummer 6 vermitteln. In den Fällen der Nummer 6 Satz 2 teilt das Bundeskriminalamt mit, ob die Rechtshilfe bewilligt wurde oder noch der Bewilligung durch die zuständige Behörde bedarf.
 
-- **(3)** Das Bundeskriminalamt darf im Rahmen seiner originären und Auftragszuständigkeit nach dem Bundeskriminalamtsgesetz ([BKAG](https://www.revosax.sachsen.de/federal_laws/507/redirect)) Ersuchen stellen
-  - **a)** in den Fällen des § 163 Absatz 1 [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect), sofern eine Erledigung polizeilicher Ersuchen in einer völkerrechtlichen Übereinkunft vorgesehen ist,
+- **(3)** Das Bundeskriminalamt darf im Rahmen seiner originären und Auftragszuständigkeit nach dem Bundeskriminalamtsgesetz ([BKAG](../../laws/germany/bkag_2018.md)) Ersuchen stellen
+  - **a)** in den Fällen des § 163 Absatz 1 [StPO](../../laws/germany/stpo.md), sofern eine Erledigung polizeilicher Ersuchen in einer völkerrechtlichen Übereinkunft vorgesehen ist,
   - **b)** sofern es sich um Ersuchen um Durchführung von Fahndungsmaßnahmen, um Personenfeststellungen, um Erteilung von Auskünften im Sinne der Nummer 118 Absatz 2 sowie zur Vorbereitung eines ausgehenden Ersuchens – z.B. um Feststellung der Aussagebereitschaft eines Zeugen – handelt und bei der Erledigung strafprozessuale Zwangsmaßnahmen ausgeschlossen sind oder
   - **c)** sofern die Bundesregierung hierzu allgemein oder für den Einzelfall die Genehmigung erteilt hat.
 
@@ -1475,10 +1475,10 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Andere Polizeibehörden verkehren mit ausländischen Behörden über das Bundeskriminalamt gemäß Nummer 6, soweit nicht in einer völkerrechtlichen Übereinkunft der unmittelbare Geschäftsweg auf der Ebene der Polizeibehörden vorgesehen ist oder aufgrund von Vereinbarungen des Bundesministers des Innern mit den obersten Landesbehörden Ausnahmen zugelassen sind.
 
-- **(2)** Andere Polizeibehörden dürfen eingehende polizeiliche Ersuchen erledigen, sofern dies in einer völkerrechtlichen Vereinbarung nach § 1 Absatz 3 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) oder in einem unmittelbar geltenden Rechtsakt der Europäischen Union vorgesehen ist. Zu beachten sind in diesem Bereich insbesondere bi- oder multilaterale Verträge zur grenzüberschreitenden Zusammenarbeit in polizeilichen und justiziellen Angelegenheiten (vgl. Übersicht in Anlage IV zu Anhang II). Ferner dürfen sie auf ein eingegangenes Ersuchen einer ausländischen Behörde im Rahmen innerstaatlichen Rechts Fahndungsmaßnahmen durchführen, Personenfeststellungen treffen, Auskünfte aus Registern, Dateien und sonstigen Sammlungen sowie aus kriminalpolizeilichen Unterlagen erteilen und kriminaltechnische Gutachten erstatten. Bestehen gegen die Erledigung Bedenken, ist die Entscheidung der obersten Verwaltungsbehörde herbeizuführen.
+- **(2)** Andere Polizeibehörden dürfen eingehende polizeiliche Ersuchen erledigen, sofern dies in einer völkerrechtlichen Vereinbarung nach § 1 Absatz 3 [IRG](../../laws/germany/irg.md) oder in einem unmittelbar geltenden Rechtsakt der Europäischen Union vorgesehen ist. Zu beachten sind in diesem Bereich insbesondere bi- oder multilaterale Verträge zur grenzüberschreitenden Zusammenarbeit in polizeilichen und justiziellen Angelegenheiten (vgl. Übersicht in Anlage IV zu Anhang II). Ferner dürfen sie auf ein eingegangenes Ersuchen einer ausländischen Behörde im Rahmen innerstaatlichen Rechts Fahndungsmaßnahmen durchführen, Personenfeststellungen treffen, Auskünfte aus Registern, Dateien und sonstigen Sammlungen sowie aus kriminalpolizeilichen Unterlagen erteilen und kriminaltechnische Gutachten erstatten. Bestehen gegen die Erledigung Bedenken, ist die Entscheidung der obersten Verwaltungsbehörde herbeizuführen.
 
 - **(3)** Andere Polizeibehörden dürfen Ersuchen stellen
-  - **a)** in den Fällen des § 163 Absatz 1 [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect), sofern eine Erledigung polizeilicher Ersuchen in einer völkerrechtlichen Übereinkunft vorgesehen ist,
+  - **a)** in den Fällen des § 163 Absatz 1 [StPO](../../laws/germany/stpo.md), sofern eine Erledigung polizeilicher Ersuchen in einer völkerrechtlichen Übereinkunft vorgesehen ist,
   - **b)** sofern es sich um Ersuchen um Durchführung von Fahndungsmaßnahmen, um Personenfeststellungen, um Erteilung von Auskünften im Sinne der Nummer 118 Absatz 2 sowie zur Vorbereitung eines ausgehenden Ersuchens – z.B. um Feststellung der Aussagebereitschaft eines Zeugen – handelt und bei der Erledigung strafprozessuale Zwangsmaßnahmen ausgeschlossen sind.
 
 - **(4)** Andere Polizeibehörden dürfen ferner auf Anordnung der Staatsanwaltschaft Ersuchen stellen, sofern in einer völkerrechtlichen Übereinkunft eine Pflicht zur Erledigung solcher Ersuchen enthalten ist.
@@ -1495,7 +1495,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Nummer 127 Tätigkeit der Finanzbehörden
 
-- Die Finanzbehörden (§ 6 [AO](https://www.revosax.sachsen.de/federal_laws/53/redirect)) dürfen im Rahmen ihrer Zuständigkeit (vgl. auch § 74 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)) Rechtshilfeersuchen erledigen und stellen sowie kriminaltechnische Gutachten erstatten. Ist ein ausgehendes Ersuchen durch eine Justizbehörde weiterzuleiten, so leitet die Finanzbehörde dieser das Ersuchen zu. Zu beachten sind in diesem Bereich auch bi- oder multilaterale Verträge zur grenzüberschreitenden Zusammenarbeit (vgl. Übersicht in den Anlagen I und IV zu Anhang II).
+- Die Finanzbehörden (§ 6 [AO](../../laws/germany/ao_1977.md)) dürfen im Rahmen ihrer Zuständigkeit (vgl. auch § 74 [IRG](../../laws/germany/irg.md)) Rechtshilfeersuchen erledigen und stellen sowie kriminaltechnische Gutachten erstatten. Ist ein ausgehendes Ersuchen durch eine Justizbehörde weiterzuleiten, so leitet die Finanzbehörde dieser das Ersuchen zu. Zu beachten sind in diesem Bereich auch bi- oder multilaterale Verträge zur grenzüberschreitenden Zusammenarbeit (vgl. Übersicht in den Anlagen I und IV zu Anhang II).
 
 ### Dritter Teil Der Verkehr mit diplomatischen und konsularischen Vertretungen
 
@@ -1511,7 +1511,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Nummer 129 Grundsätze
 
-- **(1)** Die Zuständigkeit der deutschen Auslandsvertretungen für Amtshandlungen im Ausland und die Aufgaben der Berufskonsularbeamtinnen und -beamten ergeben sich aus dem [Konsulargesetz](https://www.revosax.sachsen.de/federal_laws/265/redirect).
+- **(1)** Die Zuständigkeit der deutschen Auslandsvertretungen für Amtshandlungen im Ausland und die Aufgaben der Berufskonsularbeamtinnen und -beamten ergeben sich aus dem [Konsulargesetz](../../laws/germany/konsg.md).
 
 - **(2)** Die Einschaltung der deutschen Auslandsvertretungen bei der Übermittlung von Rechtshilfeersuchen in strafrechtlichen Angelegenheiten richtet sich nach dem Ersten und dem Zweiten Teil.
 
@@ -1521,7 +1521,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Sofern den deutschen Auslandsvertretungen die Durchführung von konsularischen Zustellungen gestattet ist (vgl. Länderteil), können diese um entsprechende Amtshilfe in eigener Zuständigkeit ersucht werden. Hiervon sollte in der Regel allerdings abgesehen werden, soweit der unmittelbare Geschäftsweg für die Übermittlung von Rechtshilfeersuchen eröffnet ist.
 
-- **(2)** Sofern den deutschen Auslandsvertretungen auch die Befugnis zu konsularischen Vernehmungen eingeräumt ist (vgl. Länderteil), können diese nur ausnahmsweise bei Vorliegen besonderer Gründe um Amtshilfe in eigener Zuständigkeit ersucht werden. Solche Gründe liegen insbesondere dann vor, wenn der erstrebte Zweck durch ein Rechtshilfeersuchen an die Behörden des ersuchten Staates nicht oder nicht rechtzeitig erreicht werden würde oder wenn mit einem Rechtshilfeersuchen ein unzumutbarer Aufwand an Arbeit, Zeit oder Kosten verbunden wäre. Die Inanspruchnahme der deutschen Auslandsvertretung ist zu begründen. Vernehmungen, durch die eine richterliche Vernehmung ersetzt werden soll, können Berufskonsularbeamtinnen oder -beamte nur dann vornehmen, wenn sie die Befähigung zum Richteramt haben oder hierzu vom Auswärtigen Amt besonders ermächtigt sind (vgl. § 19 Absatz 1 und 2 [Konsulargesetz](https://www.revosax.sachsen.de/federal_laws/265/redirect)). Andere Vernehmungen unterliegen diesem Vorbehalt nicht. Sofern eine Vernehmung nach Satz 4 erforderlich erscheint, ist dies in dem Ersuchen anzugeben.
+- **(2)** Sofern den deutschen Auslandsvertretungen auch die Befugnis zu konsularischen Vernehmungen eingeräumt ist (vgl. Länderteil), können diese nur ausnahmsweise bei Vorliegen besonderer Gründe um Amtshilfe in eigener Zuständigkeit ersucht werden. Solche Gründe liegen insbesondere dann vor, wenn der erstrebte Zweck durch ein Rechtshilfeersuchen an die Behörden des ersuchten Staates nicht oder nicht rechtzeitig erreicht werden würde oder wenn mit einem Rechtshilfeersuchen ein unzumutbarer Aufwand an Arbeit, Zeit oder Kosten verbunden wäre. Die Inanspruchnahme der deutschen Auslandsvertretung ist zu begründen. Vernehmungen, durch die eine richterliche Vernehmung ersetzt werden soll, können Berufskonsularbeamtinnen oder -beamte nur dann vornehmen, wenn sie die Befähigung zum Richteramt haben oder hierzu vom Auswärtigen Amt besonders ermächtigt sind (vgl. § 19 Absatz 1 und 2 [Konsulargesetz](../../laws/germany/konsg.md)). Andere Vernehmungen unterliegen diesem Vorbehalt nicht. Sofern eine Vernehmung nach Satz 4 erforderlich erscheint, ist dies in dem Ersuchen anzugeben.
 
 - **(3)** Ist den deutschen Auslandsvertretungen auch die Befugnis zu weiteren Amtshilfehandlungen zugestanden (vgl. Länderteil), gilt Absatz 2 Satz 1 bis 3 entsprechend.
 
@@ -1637,7 +1637,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(4)** Die Formulierung der Errichtungsvereinbarung soll sich an den Mustern orientieren, die von der Europäischen Union (Amtsblatt der EU vom 19.03.2010, C 70) oder dem Bundesamt für Justiz zur Verfügung gestellt werden.
 
-- **(5)** Nach Maßgabe der Vereinbarung kann ein entsandtes ausländisches Mitglied der Gruppe mit der Durchführung bestimmter Ermittlungsmaßnahmen betraut werden (vgl. auch § 93 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)).
+- **(5)** Nach Maßgabe der Vereinbarung kann ein entsandtes ausländisches Mitglied der Gruppe mit der Durchführung bestimmter Ermittlungsmaßnahmen betraut werden (vgl. auch § 93 [IRG](../../laws/germany/irg.md)).
 
 - **(6)** Für die Teilnahme von deutschen Richterinnen, Richtern, Beamtinnen oder Beamten an Maßnahmen von gemeinsamen Ermittlungsgruppen im Ausland ist Nummer 142 Absatz 2 zu beachten.
 
@@ -1717,9 +1717,9 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Justizbehörden können im Rahmen der Amtshilfe mit dem Europäischen Amt für Betrugsbekämpfung (OLAF) zusammenarbeiten. OLAF hat zum Schutz der finanziellen Interessen der Europäischen Union verwaltungsrechtliche Untersuchungsbefugnisse. OLAF hat keinen Rechtsanspruch auf Übermittlung von Auskünften aus strafrechtlichen Ermittlungsverfahren.
 
-- Nummer 152 Stufensystem des § 1 Absatz 3 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) bei eingehenden Ersuchen
+- Nummer 152 Stufensystem des § 1 Absatz 3 [IRG](../../laws/germany/irg.md) bei eingehenden Ersuchen
 
-- Die Zulässigkeit der Erledigung eines Rechtshilfeersuchens folgt aus völkerrechtlichen Vereinbarungen, soweit diese unmittelbar anwendbares innerstaatliches Recht geworden sind, oder hilfsweise aus den Vorschriften des IRG zum Bereich der vertragslosen Rechtshilfe, soweit die Regelungen im Achten, Neunten oder Zehnten Teil des [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) nicht abschließend sind.
+- Die Zulässigkeit der Erledigung eines Rechtshilfeersuchens folgt aus völkerrechtlichen Vereinbarungen, soweit diese unmittelbar anwendbares innerstaatliches Recht geworden sind, oder hilfsweise aus den Vorschriften des IRG zum Bereich der vertragslosen Rechtshilfe, soweit die Regelungen im Achten, Neunten oder Zehnten Teil des [IRG](../../laws/germany/irg.md) nicht abschließend sind.
 
 ### Zweiter Teil Europäischer Haftbefehl
 
@@ -1731,13 +1731,13 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Nummer 154 Besondere Berichtspflicht
 
-- Unbeschadet der sonstigen Berichtspflichten berichtet die zuständige deutsche Behörde der obersten Justizbehörde vorab und zeitnah, wenn der Wegfall der Prüfung der beiderseitigen Strafbarkeit nach § 81 Nummer 4 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) zu Schwierigkeiten führt.
+- Unbeschadet der sonstigen Berichtspflichten berichtet die zuständige deutsche Behörde der obersten Justizbehörde vorab und zeitnah, wenn der Wegfall der Prüfung der beiderseitigen Strafbarkeit nach § 81 Nummer 4 [IRG](../../laws/germany/irg.md) zu Schwierigkeiten führt.
 
 #### Abschnitt 1 Eingehende Ersuchen
 
 - Nummer 155 Anwendungsbereich, anzuwendende Vorschriften
 
-- Dieser Abschnitt gilt für eingehende Auslieferungsersuchen aus einem Mitgliedstaat unabhängig davon, ob ein Europäischer Haftbefehl oder die in § 10 IRG genannten Unterlagen übermittelt werden. Eine in das Schengener Informationssystem (SIS II) eingestellte Ausschreibung nach Artikel 26 SIS II-Beschluss gilt als Europäischer Haftbefehl nach Maßgabe des § 83a Absatz 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect).
+- Dieser Abschnitt gilt für eingehende Auslieferungsersuchen aus einem Mitgliedstaat unabhängig davon, ob ein Europäischer Haftbefehl oder die in § 10 IRG genannten Unterlagen übermittelt werden. Eine in das Schengener Informationssystem (SIS II) eingestellte Ausschreibung nach Artikel 26 SIS II-Beschluss gilt als Europäischer Haftbefehl nach Maßgabe des § 83a Absatz 2 [IRG](../../laws/germany/irg.md).
 
 - Nummer 156 Verfahren nach Festnahme aufgrund einer SIS- oder INTERPOL-Ausschreibung
 
@@ -1755,31 +1755,31 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Hält die Generalstaatsanwaltschaft über die übermittelten Unterlagen hinaus weitere Unterlagen zur Durchführung des Auslieferungsverfahrens für erforderlich, so sind diese unter Gewährung einer angemessenen Frist auf dem unmittelbaren Geschäftsweg beim ersuchenden Mitgliedstaat anzufordern. Auf die Notwendigkeit der Beifügung von Übersetzungen ist gegebenenfalls (vgl. Länderteil) hinzuweisen. Liegt ein Europäischer Haftbefehl nur in elektronisch übermittelter Form vor und bestehen Zweifel an der Echtheit, die nicht auf andere geeignete Weise ausgeräumt werden können, soll der ersuchende Staat unverzüglich aufgefordert werden, das Original oder eine beglaubigte Abschrift zu übermitteln.
 
-- **(2)** Wird um Auslieferung zur Vollstreckung eines Abwesenheitsurteils ersucht und fehlt eine den Voraussetzungen des § 83 Nummer 3 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) genügende Erklärung, ist dem ersuchenden Staat unverzüglich und unter Gewährung einer angemessenen Frist Gelegenheit zur Vervollständigung der Auslieferungsunterlagen zu geben. Dabei soll der ersuchende Staat zu einer Darstellung der Rechtsgrundlagen für ein neues Verfahren in Anwesenheit der verfolgten Person aufgefordert werden.
+- **(2)** Wird um Auslieferung zur Vollstreckung eines Abwesenheitsurteils ersucht und fehlt eine den Voraussetzungen des § 83 Nummer 3 [IRG](../../laws/germany/irg.md) genügende Erklärung, ist dem ersuchenden Staat unverzüglich und unter Gewährung einer angemessenen Frist Gelegenheit zur Vervollständigung der Auslieferungsunterlagen zu geben. Dabei soll der ersuchende Staat zu einer Darstellung der Rechtsgrundlagen für ein neues Verfahren in Anwesenheit der verfolgten Person aufgefordert werden.
 
 - Nummer 158 Auslieferung deutscher Staatsangehöriger
 
-- **(1)** Die Entscheidung, ob die Bewilligung der Auslieferung nach § 83b Absatz 1 Buchstabe a und b [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) abgelehnt wird, ist nach denselben Grundsätzen zu treffen, die bei mehrfacher örtlicher Zuständigkeit in Deutschland gelten. Der Effektivität der Strafverfolgung kommt bei dieser Entscheidung besondere Bedeutung zu. Im Zweifel ist bei deutschen Staatsangehörigen die Bewilligung der Auslieferung zur Strafverfolgung abzulehnen und in Deutschland ein Verfahren zu führen.
+- **(1)** Die Entscheidung, ob die Bewilligung der Auslieferung nach § 83b Absatz 1 Buchstabe a und b [IRG](../../laws/germany/irg.md) abgelehnt wird, ist nach denselben Grundsätzen zu treffen, die bei mehrfacher örtlicher Zuständigkeit in Deutschland gelten. Der Effektivität der Strafverfolgung kommt bei dieser Entscheidung besondere Bedeutung zu. Im Zweifel ist bei deutschen Staatsangehörigen die Bewilligung der Auslieferung zur Strafverfolgung abzulehnen und in Deutschland ein Verfahren zu führen.
 
-- **(2)** Die nach § 80 Absatz 1 Satz 1 Nummer 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) erforderliche Sicherung der Rücküberstellung zur Vollstreckung kann dadurch gewährleistet werden, dass die Auslieferung unter der Bedingung bewilligt wird, dass der ersuchende Mitgliedstaat nach Verhängung einer rechtskräftigen Freiheitsstrafe oder sonstigen Sanktion anbietet, die verfolgte Person auf deren Wunsch in den Geltungsbereich dieses Gesetzes zurückzuüberstellen. Die verfolgte Person ist vor der Überstellung auf das Recht auf Rücküberstellung in geeigneter Form hinzuweisen.
+- **(2)** Die nach § 80 Absatz 1 Satz 1 Nummer 1 [IRG](../../laws/germany/irg.md) erforderliche Sicherung der Rücküberstellung zur Vollstreckung kann dadurch gewährleistet werden, dass die Auslieferung unter der Bedingung bewilligt wird, dass der ersuchende Mitgliedstaat nach Verhängung einer rechtskräftigen Freiheitsstrafe oder sonstigen Sanktion anbietet, die verfolgte Person auf deren Wunsch in den Geltungsbereich dieses Gesetzes zurückzuüberstellen. Die verfolgte Person ist vor der Überstellung auf das Recht auf Rücküberstellung in geeigneter Form hinzuweisen.
 
-- **(3)** Die Generalstaatsanwaltschaft prüft zu gegebener Zeit die Einhaltung der Bedingung und unterrichtet die nach § 84e Absatz 1 Satz 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) zuständige Staatsanwaltschaft, soweit eine Rücküberstellung in Betracht kommt. Die Rücküberstellung richtet sich nach den Nummern 166 ff.
+- **(3)** Die Generalstaatsanwaltschaft prüft zu gegebener Zeit die Einhaltung der Bedingung und unterrichtet die nach § 84e Absatz 1 Satz 1 [IRG](../../laws/germany/irg.md) zuständige Staatsanwaltschaft, soweit eine Rücküberstellung in Betracht kommt. Die Rücküberstellung richtet sich nach den Nummern 166 ff.
 
-- **(4)** Wurde mangels Zustimmung der verurteilten Person nach § 80 Absatz 3 IRG eine Auslieferung als unzulässig abgelehnt, unterrichtet die Generalstaatsanwaltschaft hierüber die nach § 84e Absatz 1 Satz 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) zuständige Staatsanwaltschaft.
+- **(4)** Wurde mangels Zustimmung der verurteilten Person nach § 80 Absatz 3 IRG eine Auslieferung als unzulässig abgelehnt, unterrichtet die Generalstaatsanwaltschaft hierüber die nach § 84e Absatz 1 Satz 1 [IRG](../../laws/germany/irg.md) zuständige Staatsanwaltschaft.
 
 - Nummer 159 Auslieferung ausländischer Staatsangehöriger
 
-- **(1)** In Bezug auf die Entscheidung, ob die Bewilligung der Auslieferung nach § 83b Absatz 1 Buchstabe a und b [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) abgelehnt wird, gilt Nummer 158 Absatz 1 Satz 1 und Satz 2.
+- **(1)** In Bezug auf die Entscheidung, ob die Bewilligung der Auslieferung nach § 83b Absatz 1 Buchstabe a und b [IRG](../../laws/germany/irg.md) abgelehnt wird, gilt Nummer 158 Absatz 1 Satz 1 und Satz 2.
 
-- **(2)** Bei der Auslieferung von ausländischen Staatsangehörigen, die im Inland ihren gewöhnlichen Aufenthalt haben, kann die Bewilligung ferner nach § 83b Absatz 2 IRG abgelehnt werden. Bei der Prüfung, ob sich eine Person gewöhnlich im Inland aufhält, kommen der Rechtmäßigkeit und der Dauer des Aufenthaltes sowie familiären und beruflichen Bindungen Indizwirkung zu. Erforderlichenfalls holt die Generalstaatsanwaltschaft eine Stellungnahme der zuständigen Behörde der inneren Verwaltung ein. Im Rahmen der nach § 83b Absatz 2 Buchstabe b [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) erforderlichen Ermessensausübung ist neben der Dauer des Aufenthaltes und der familiären und sozialen Bindung der verfolgten Person im Inland auch die Erreichbarkeit des mit einer Strafvollstreckung im Inland verfolgten Resozialisierungszieles zu berücksichtigen.
+- **(2)** Bei der Auslieferung von ausländischen Staatsangehörigen, die im Inland ihren gewöhnlichen Aufenthalt haben, kann die Bewilligung ferner nach § 83b Absatz 2 IRG abgelehnt werden. Bei der Prüfung, ob sich eine Person gewöhnlich im Inland aufhält, kommen der Rechtmäßigkeit und der Dauer des Aufenthaltes sowie familiären und beruflichen Bindungen Indizwirkung zu. Erforderlichenfalls holt die Generalstaatsanwaltschaft eine Stellungnahme der zuständigen Behörde der inneren Verwaltung ein. Im Rahmen der nach § 83b Absatz 2 Buchstabe b [IRG](../../laws/germany/irg.md) erforderlichen Ermessensausübung ist neben der Dauer des Aufenthaltes und der familiären und sozialen Bindung der verfolgten Person im Inland auch die Erreichbarkeit des mit einer Strafvollstreckung im Inland verfolgten Resozialisierungszieles zu berücksichtigen.
 
 - **(3)** Nummer 158 Absatz 2 und 3 gelten entsprechend.
 
-- **(4)** Wurde eine Auslieferung nach § 83b Absatz 2 Nummer 2 IRG nicht bewilligt, unterrichtet die Generalstaatsanwaltschaft hierüber die nach § 84e Absatz 1 Satz 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) zuständige Staatsanwaltschaft.
+- **(4)** Wurde eine Auslieferung nach § 83b Absatz 2 Nummer 2 IRG nicht bewilligt, unterrichtet die Generalstaatsanwaltschaft hierüber die nach § 84e Absatz 1 Satz 1 [IRG](../../laws/germany/irg.md) zuständige Staatsanwaltschaft.
 
 - Nummer 159a Anhörung der verfolgten Person
 
-- Im Auslieferungsverfahren nach dem Achten Teil des IRG erfolgt die erste Anhörung der verfolgten Person über § 22 IRG hinaus (zugleich auch) gemäß § 28 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect), soweit ein Europäischer Haftbefehl oder eine Ausschreibung im SIS vorliegt.
+- Im Auslieferungsverfahren nach dem Achten Teil des IRG erfolgt die erste Anhörung der verfolgten Person über § 22 IRG hinaus (zugleich auch) gemäß § 28 [IRG](../../laws/germany/irg.md), soweit ein Europäischer Haftbefehl oder eine Ausschreibung im SIS vorliegt.
 
 - Nummer 159b Information der verfolgten Person
 
@@ -1794,10 +1794,10 @@ generated_by: "pipeline/germany/saxony.py"
 - **(1)** Die oberste Justizbehörde ist nach Entscheidung über die Bewilligung unter Beifügung von zwei Kopien der Auslieferungsunterlagen, der Bewilligungsentscheidung sowie gegebenenfalls der gerichtlichen Zulässigkeitsentscheidung und der Angabe des Übergabedatums zu unterrichten.
 
 - **(2)** Unbeschadet der sonstigen Berichtspflichten berichtet die Generalstaatsanwaltschaft vorab und zeitnah, wenn
-  - **a)** eine Entscheidung nach § 83b Absatz 1 Nummer 3 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) getroffen werden soll,
+  - **a)** eine Entscheidung nach § 83b Absatz 1 Nummer 3 [IRG](../../laws/germany/irg.md) getroffen werden soll,
   - **b)** das Auslieferungsersuchen mit einem deutschen Strafanspruch zusammentrifft und zwischen den zuständigen deutschen Staatsanwaltschaften kein Einvernehmen über den Vorrang der Auslieferung erzielt werden kann.
 
-- **(3)** Die oberste Justizbehörde ist zu unterrichten, wenn die Fristen in § 83c Absatz 1 bis 3 und 5 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) nicht eingehalten werden können. Sie ist auch vom Ergebnis der Prüfung nach Nummer 158 Absatz 3 Satz 1 und Nummer 159 Absatz 3 zu unterrichten.
+- **(3)** Die oberste Justizbehörde ist zu unterrichten, wenn die Fristen in § 83c Absatz 1 bis 3 und 5 [IRG](../../laws/germany/irg.md) nicht eingehalten werden können. Sie ist auch vom Ergebnis der Prüfung nach Nummer 158 Absatz 3 Satz 1 und Nummer 159 Absatz 3 zu unterrichten.
 
 #### Abschnitt 2 Ausgehende Ersuchen
 
@@ -1816,15 +1816,15 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(2)** Die durch das Bundeskriminalamt von der Festnahme unterrichtete zuständige deutsche Justizbehörde erstellt das Exemplar eines Europäischen Haftbefehls, soweit noch keines ausgestellt ist. Sie übersendet eine beglaubigte Mehrfertigung des ihr vorliegenden oder nach Satz 1 hergestellten Exemplars in deutscher Sprache unverzüglich auf dem unmittelbaren Geschäftsweg der zuständigen Behörde des festnehmenden Mitgliedstaates und fügt, soweit erforderlich (vgl. Länderteil), eine von ihr gefertigte Übersetzung bei.
 
-- **(3)** Wünscht die gesuchte Person bereits vor ihrer Überstellung ihr Recht wahrzunehmen, einen Rechtsbeistand in Deutschland zu benennen, und verfügt sie nicht bereits über einen solchen, so stellt ihr die zuständige deutsche Justizbehörde nach entsprechender Unterrichtung durch den festnehmenden Mitgliedstaat unverzüglich Informationen zur Verfügung, die ihr dies erleichtern (§ 83j Absatz 5 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) in Verbindung mit §§ 142 Absatz 5, 136 Absatz 1 Satz 3 und 4 [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect)).
+- **(3)** Wünscht die gesuchte Person bereits vor ihrer Überstellung ihr Recht wahrzunehmen, einen Rechtsbeistand in Deutschland zu benennen, und verfügt sie nicht bereits über einen solchen, so stellt ihr die zuständige deutsche Justizbehörde nach entsprechender Unterrichtung durch den festnehmenden Mitgliedstaat unverzüglich Informationen zur Verfügung, die ihr dies erleichtern (§ 83j Absatz 5 [IRG](../../laws/germany/irg.md) in Verbindung mit §§ 142 Absatz 5, 136 Absatz 1 Satz 3 und 4 [StPO](../../laws/germany/stpo.md)).
 
 - Nummer 164 Zusicherung der Rücküberstellung
 
 - **(1)** Verlangt ein Mitgliedstaat bei der Auslieferung die Zusicherung, dass die verfolgte Person nach Verhängung einer rechtskräftigen Freiheitsstrafe oder sonstigen Sanktion auf deren Wunsch zur weiteren Vollstreckung zurücküberstellt wird, ist eine Erklärung folgenden Inhalts von der für das Auslieferungsverfahren zuständigen Bewilligungsbehörde abzugeben: <br/><br/> „Es wird zugesichert, dass die verfolgte Person im Falle einer rechtskräftigen Verurteilung in der Bundesrepublik Deutschland auf der Grundlage der geltenden Fassung des Rahmenbeschlusses 2008/909/JI des Rates vom 27. November 2008 über die Anwendung des Grundsatzes der gegenseitigen Anerkennung auf Urteile in Strafsachen, durch die eine freiheitsentziehende Strafe oder Maßnahme verhängt wird, für die Zwecke ihrer Vollstreckung in der Europäischen Union (ABl. L 327 vom 5.12.2008, Seite 27) zur weiteren Strafvollstreckung nach ... zurücküberstellt wird.“
 
-- **(2)** Hat der um Auslieferung ersuchte Mitgliedstaat den in Absatz 1 genannten Rahmenbeschluss noch nicht umgesetzt, oder findet dieser keine Anwendung, ist eine Erklärung folgenden Inhalts von der für das Auslieferungsverfahren zuständigen Bewilligungsbehörde abzugeben: <br/><br/> „Es wird zugesichert, dass die verfolgte Person im Falle einer rechtskräftigen Verurteilung in der Bundesrepublik Deutschland auf der Grundlage des [Übereinkommens über die Überstellung verurteilter Personen](https://www.revosax.sachsen.de/federal_laws/401/redirect) vom 21. März 1983 zur weiteren Strafvollstreckung nach ... zurücküberstellt wird.“
+- **(2)** Hat der um Auslieferung ersuchte Mitgliedstaat den in Absatz 1 genannten Rahmenbeschluss noch nicht umgesetzt, oder findet dieser keine Anwendung, ist eine Erklärung folgenden Inhalts von der für das Auslieferungsverfahren zuständigen Bewilligungsbehörde abzugeben: <br/><br/> „Es wird zugesichert, dass die verfolgte Person im Falle einer rechtskräftigen Verurteilung in der Bundesrepublik Deutschland auf der Grundlage des [Übereinkommens über die Überstellung verurteilter Personen](http://www.gesetze-im-internet.de/_vp_bk/) vom 21. März 1983 zur weiteren Strafvollstreckung nach ... zurücküberstellt wird.“
 
-- **(3)** Sofern der ersuchte Staat im Falle des Absatzes 2 eine Auslieferung ausdrücklich davon abhängig macht, dass er die gegen die verfolgte Person zu verhängende Strafe im Verfahren nach Artikel 9 Absatz 1 Buchstabe b in Verbindung mit Artikel 11 des [Übereinkommens über die Überstellung verurteilter Personen](https://www.revosax.sachsen.de/federal_laws/401/redirect) vom 21. März 1983 vollstrecken kann, kann zusätzlich folgende Zusicherung abgegeben werden: <br/><br/> „Die Überstellung erfolgt bedingungsfrei, sodass gegebenenfalls das Umwandlungsverfahren nach Artikel 11 des vorbezeichneten Übereinkommens angewendet werden kann.“
+- **(3)** Sofern der ersuchte Staat im Falle des Absatzes 2 eine Auslieferung ausdrücklich davon abhängig macht, dass er die gegen die verfolgte Person zu verhängende Strafe im Verfahren nach Artikel 9 Absatz 1 Buchstabe b in Verbindung mit Artikel 11 des [Übereinkommens über die Überstellung verurteilter Personen](http://www.gesetze-im-internet.de/_vp_bk/) vom 21. März 1983 vollstrecken kann, kann zusätzlich folgende Zusicherung abgegeben werden: <br/><br/> „Die Überstellung erfolgt bedingungsfrei, sodass gegebenenfalls das Umwandlungsverfahren nach Artikel 11 des vorbezeichneten Übereinkommens angewendet werden kann.“
 
 - Nummer 165 Besondere Berichtspflichten
 
@@ -1840,7 +1840,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Nummer 166 Allgemeines
 
-- **(1)** Sofern die Übergabe bzw. Übernahme einer freiheitsentziehenden Sanktion zur Vollstreckung innerhalb der Europäischen Union auf der Grundlage der §§ 84 ff. [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) in Umsetzung des Rahmenbeschlusses Freiheitsstrafen<sup>1</sup> folgt, finden die Vorschriften dieses Abschnitts Anwendung.
+- **(1)** Sofern die Übergabe bzw. Übernahme einer freiheitsentziehenden Sanktion zur Vollstreckung innerhalb der Europäischen Union auf der Grundlage der §§ 84 ff. [IRG](../../laws/germany/irg.md) in Umsetzung des Rahmenbeschlusses Freiheitsstrafen<sup>1</sup> folgt, finden die Vorschriften dieses Abschnitts Anwendung.
 
 - **(2)** Materialien zum Rahmenbeschluss Freiheitsstrafen, zur Anwendung in den Mitgliedstaaten der EU und zu den dort zuständigen Behörden sind im Internet unter anderem abrufbar unter www.ejn-crimjust.europa.eu.
 
@@ -1850,31 +1850,31 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(2)** Unbeschadet der sonstigen Berichtspflichten berichten die Staatsanwaltschaft bzw. die Vollstreckungsbehörde zeitnah, wenn
   - **a)** durch die ausländischen Behörden rahmenbeschlusswidrige Forderungen gestellt werden oder
-  - **b)** die in §§ 84h Absatz 4 oder 85e Absatz 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) genannten Fristen überschritten wurden.
+  - **b)** die in §§ 84h Absatz 4 oder 85e Absatz 1 [IRG](../../laws/germany/irg.md) genannten Fristen überschritten wurden.
 
 ##### Unterabschnitt 1 Vollstreckung in der Bundesrepublik Deutschland
 
 - Nummer 166b Verfahrenseinleitung von Amts wegen
 
-- Wurde mangels Zustimmung der verurteilten Person nach § 80 Absatz 3 IRG eine Auslieferung als unzulässig abgelehnt oder nach § 83b Absatz 2 Nummer 2 IRG nicht bewilligt, hat die zuständige Staatsanwaltschaft das Vollstreckungshilfeverfahren nach den §§ 84a ff. [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) von Amts wegen einzuleiten. Gleiches gilt, wenn sie gemäß Nummer 158 Absatz 3 oder Nummer 159 Absatz 3 unterrichtet wurde.
+- Wurde mangels Zustimmung der verurteilten Person nach § 80 Absatz 3 IRG eine Auslieferung als unzulässig abgelehnt oder nach § 83b Absatz 2 Nummer 2 IRG nicht bewilligt, hat die zuständige Staatsanwaltschaft das Vollstreckungshilfeverfahren nach den §§ 84a ff. [IRG](../../laws/germany/irg.md) von Amts wegen einzuleiten. Gleiches gilt, wenn sie gemäß Nummer 158 Absatz 3 oder Nummer 159 Absatz 3 unterrichtet wurde.
 
 - Nummer 166c Bewilligungsverfahren, Konsultationen, Fristen
 
-- **(1)** Zur Klärung, ob ein aufenthaltsrechtliches Verfahren gegen die Person vorliegt (§ 84a Absatz 1 Nummer 3 Buchstabe a [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)), nimmt die Staatsanwaltschaft Kontakt mit der zuständigen Ausländerbehörde auf.
+- **(1)** Zur Klärung, ob ein aufenthaltsrechtliches Verfahren gegen die Person vorliegt (§ 84a Absatz 1 Nummer 3 Buchstabe a [IRG](../../laws/germany/irg.md)), nimmt die Staatsanwaltschaft Kontakt mit der zuständigen Ausländerbehörde auf.
 
 - **(2)** Auf Anfrage des Urteilsstaates nimmt die Staatsanwaltschaft unverzüglich Stellung zu der Frage, ob die Übernahme der Vollstreckung der Sanktion in der Bundesrepublik Deutschland der Erleichterung der Resozialisierung und der erfolgreichen Wiedereingliederung der verurteilten Person in die Gesellschaft dienen würde. Eine solche Stellungnahme kann auch von Amts wegen abgegeben werden.
 
 - **(3)** Sind die Zulässigkeits-, bzw. Bewilligungsvoraussetzungen aus Gründen
-  - **–** der fehlerhaften Bescheinigung (§ 84d Nummer 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)),
-  - **–** der fehlenden persönlichen Voraussetzungen (§ 84a Absatz 1 Nummer 3 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)),
-  - **–** des Verstoßes gegen den Grundsatz „ne bis in idem“ (§ 84b Absatz 1 Nummer 3 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)),
-  - **–** der fehlenden persönlichen Anwesenheit der verurteilten Person bei der dem Erkenntnis zugrundeliegenden Verhandlung (§ 84b Absatz 1 Nummer 2 und Absatz 3 und 4 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)),
-  - **–** der mangelnden Vereinbarkeit der verhängten Maßnahme mit dem deutschen Recht (§ 84g Absatz 5 Nummer 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)) oder
-  - **–** aufgrund des Territorialitätsprinzips (§ 84d Nummer 3 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+  - **–** der fehlerhaften Bescheinigung (§ 84d Nummer 1 [IRG](../../laws/germany/irg.md)),
+  - **–** der fehlenden persönlichen Voraussetzungen (§ 84a Absatz 1 Nummer 3 [IRG](../../laws/germany/irg.md)),
+  - **–** des Verstoßes gegen den Grundsatz „ne bis in idem“ (§ 84b Absatz 1 Nummer 3 [IRG](../../laws/germany/irg.md)),
+  - **–** der fehlenden persönlichen Anwesenheit der verurteilten Person bei der dem Erkenntnis zugrundeliegenden Verhandlung (§ 84b Absatz 1 Nummer 2 und Absatz 3 und 4 [IRG](../../laws/germany/irg.md)),
+  - **–** der mangelnden Vereinbarkeit der verhängten Maßnahme mit dem deutschen Recht (§ 84g Absatz 5 Nummer 1 [IRG](../../laws/germany/irg.md)) oder
+  - **–** aufgrund des Territorialitätsprinzips (§ 84d Nummer 3 [IRG](../../laws/germany/irg.md))
 
-- nicht erfüllt, konsultiert die Staatsanwaltschaft vor einer Entscheidung unverzüglich die zuständige Behörde des Urteilsstaats und bittet diese gegebenenfalls um die kurzfristige Übermittlung aller erforderlichen zusätzlichen Angaben. Liegt eine Bescheinigung nach § 84d Absatz 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) nicht vor, ist sie unvollständig oder entspricht sie offensichtlich nicht dem ausländischen Erkenntnis, so kann die Staatsanwaltschaft eine Frist für die Vorlage, Vervollständigung oder Berichtigung setzen.
+- nicht erfüllt, konsultiert die Staatsanwaltschaft vor einer Entscheidung unverzüglich die zuständige Behörde des Urteilsstaats und bittet diese gegebenenfalls um die kurzfristige Übermittlung aller erforderlichen zusätzlichen Angaben. Liegt eine Bescheinigung nach § 84d Absatz 1 [IRG](../../laws/germany/irg.md) nicht vor, ist sie unvollständig oder entspricht sie offensichtlich nicht dem ausländischen Erkenntnis, so kann die Staatsanwaltschaft eine Frist für die Vorlage, Vervollständigung oder Berichtigung setzen.
 
-- **(4)** Ist es der Staatsanwaltschaft nicht möglich, die in § 84h Absatz 4 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) genannte Frist einzuhalten, informiert sie die zuständige Behörde des Urteilsstaats über die Gründe für die Verzögerung und die Zeit, die voraussichtlich für eine endgültige Entscheidung benötigt wird.
+- **(4)** Ist es der Staatsanwaltschaft nicht möglich, die in § 84h Absatz 4 [IRG](../../laws/germany/irg.md) genannte Frist einzuhalten, informiert sie die zuständige Behörde des Urteilsstaats über die Gründe für die Verzögerung und die Zeit, die voraussichtlich für eine endgültige Entscheidung benötigt wird.
 
 - **(5)** Die Staatsanwaltschaft teilt die rechtskräftige gerichtliche Entscheidung über die Vollstreckbarkeit dem Bundesamt für Justiz – Bundeszentralregister –, Adenauerallee 99-103, 53113 Bonn, durch Übersendung einer beglaubigten Mehrfertigung mit (vgl. Muster Nummer 47).
 
@@ -1883,7 +1883,7 @@ generated_by: "pipeline/germany/saxony.py"
 - Die Staatsanwaltschaft unterrichtet die zuständige Behörde des Urteilsstaates unverzüglich über:
   - **a)** die Unauffindbarkeit der betroffenen Person im Vollstreckungsstaat,
   - **b)** die endgültige Bewilligung oder Ablehnung der Vollstreckung,
-  - **c)** die Ermäßigung oder Umwandlung der Sanktion (§ 84g Absatz 4 oder Absatz 5 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)),
+  - **c)** die Ermäßigung oder Umwandlung der Sanktion (§ 84g Absatz 4 oder Absatz 5 [IRG](../../laws/germany/irg.md)),
   - **d)** den Beginn und den Zeitraum der Aussetzung der Vollstreckung zur Bewährung,
   - **e)** die Flucht der verurteilten Person aus der Haft und
   - **f)** den Abschluss der Vollstreckung.
@@ -1898,7 +1898,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Nummer 166f Durchbeförderung
 
-- Erhält die Generalstaatsanwaltschaft ein Ersuchen zur Durchbeförderung zur Vollstreckung gemäß §§ 84l ff. [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect), unterrichtet sie den Urteilsstaat unverzüglich, wenn die verurteilte Person anlässlich einer anderen Straftat verhaftet oder einer sonstigen Beschränkung ihrer persönlichen Freiheit unterworfen wird.
+- Erhält die Generalstaatsanwaltschaft ein Ersuchen zur Durchbeförderung zur Vollstreckung gemäß §§ 84l ff. [IRG](../../laws/germany/irg.md), unterrichtet sie den Urteilsstaat unverzüglich, wenn die verurteilte Person anlässlich einer anderen Straftat verhaftet oder einer sonstigen Beschränkung ihrer persönlichen Freiheit unterworfen wird.
 
 ##### Unterabschnitt 2 Vollstreckung im Ausland
 
@@ -1906,15 +1906,15 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Soll die Vollstreckung einer freiheitsentziehenden Sanktion einem Mitgliedstaat angetragen werden, dessen Staatsangehörigkeit die verurteilte Person nicht besitzt, konsultiert die Vollstreckungsbehörde zunächst die zuständige Behörde des in Betracht gezogenen Vollstreckungsstaates, ob einer Übermittlung der Bescheinigung zugestimmt wird. In anderen Fällen, insbesondere zu der Frage, ob die Vollstreckung der verhängten Sanktion im in Betracht gezogenen Vollstreckungsstaat der Resozialisierung der verurteilten Person dient, kann die dort zuständige Behörde konsultiert werden. Beabsichtigt die Vollstreckungsbehörde, eine verurteilte Person zur Vollstreckung an einen anderen Mitgliedstaat zu übergeben, kann sie diesen zuvor hinsichtlich der dort für eine vorzeitige oder bedingte Entlassung geltenden Bestimmungen konsultieren.
 
-- **(2)** Befindet sich die verurteilte Person in der Bundesrepublik Deutschland, veranlasst die Vollstreckungsbehörde deren Anhörung durch das zuständige Gericht (§ 85 Absatz 2 Nummer 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect), vgl. Muster Nummer 49). Befindet sich die verurteilte Person in Haft, holt die Vollstreckungsbehörde, bevor sie einem anderen Mitgliedstaat die Vollstreckung einer freiheitsentziehenden Sanktion anträgt, eine Stellungnahme der Justizvollzugsanstalt ein. Hiervon ist abzusehen, wenn die verurteilte Person nach Zusicherung der Rücküberstellung aus dem Ausland ausgeliefert wurde.
+- **(2)** Befindet sich die verurteilte Person in der Bundesrepublik Deutschland, veranlasst die Vollstreckungsbehörde deren Anhörung durch das zuständige Gericht (§ 85 Absatz 2 Nummer 1 [IRG](../../laws/germany/irg.md), vgl. Muster Nummer 49). Befindet sich die verurteilte Person in Haft, holt die Vollstreckungsbehörde, bevor sie einem anderen Mitgliedstaat die Vollstreckung einer freiheitsentziehenden Sanktion anträgt, eine Stellungnahme der Justizvollzugsanstalt ein. Hiervon ist abzusehen, wenn die verurteilte Person nach Zusicherung der Rücküberstellung aus dem Ausland ausgeliefert wurde.
 
-- **(3)** Bei der Unterrichtung der verurteilten Person nach § 85 Absatz 3 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) hat die Vollstreckungsbehörde ein dem Anhang II zum Rahmenbeschluss Freiheitsstrafen entsprechendes Formular (Vordruck Nummer 51) zu verwenden. Eine förmliche Zustellung ist nicht erforderlich.
+- **(3)** Bei der Unterrichtung der verurteilten Person nach § 85 Absatz 3 [IRG](../../laws/germany/irg.md) hat die Vollstreckungsbehörde ein dem Anhang II zum Rahmenbeschluss Freiheitsstrafen entsprechendes Formular (Vordruck Nummer 51) zu verwenden. Eine förmliche Zustellung ist nicht erforderlich.
 
-- **(4)** Die Vollstreckungsbehörde leitet den Antrag nach § 85a Absatz 1 Satz 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) dem Oberlandesgericht über die Generalstaatsanwaltschaft zu.
+- **(4)** Die Vollstreckungsbehörde leitet den Antrag nach § 85a Absatz 1 Satz 1 [IRG](../../laws/germany/irg.md) dem Oberlandesgericht über die Generalstaatsanwaltschaft zu.
 
 - Nummer 166h Weiteres Verfahren
 
-- **(1)** Zur Vollstreckungsübernahme übermittelt die Vollstreckungsbehörde dem Heimatstaat oder dem Mitgliedstaat, der bei der Konsultation nach Nummer 166g Absatz 1 Satz 1 der Übermittlung zugestimmt hat, die vollständig ausgefüllte Bescheinigung nach Anhang I des Rahmenbeschlusses Freiheitsstrafen in der jeweils gültigen Fassung (Vordruck Nummer 50) nebst Übersetzung und das rechtskräftige Erkenntnis. Im Falle einer zunächst zur Bewährung ausgesetzten Sanktion ist auch der rechtskräftige Widerrufsbeschluss nach § 56f oder § 67g [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect) bzw. § 26 [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect) beizufügen. Die nach § 85 Absatz 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) erforderliche Zustimmung und etwa vorhandene Stellungnahmen der verurteilten Person bzw. ihres gesetzlichen Vertreters sind zusammen mit dem Ersuchen zu übermitteln. Auf Verlangen der zuständigen Behörde des anderen Mitgliedstaates hat die Vollstreckungsbehörde eine Übersetzung des Erkenntnisses oder seiner wesentlichen Teile zu übersenden.
+- **(1)** Zur Vollstreckungsübernahme übermittelt die Vollstreckungsbehörde dem Heimatstaat oder dem Mitgliedstaat, der bei der Konsultation nach Nummer 166g Absatz 1 Satz 1 der Übermittlung zugestimmt hat, die vollständig ausgefüllte Bescheinigung nach Anhang I des Rahmenbeschlusses Freiheitsstrafen in der jeweils gültigen Fassung (Vordruck Nummer 50) nebst Übersetzung und das rechtskräftige Erkenntnis. Im Falle einer zunächst zur Bewährung ausgesetzten Sanktion ist auch der rechtskräftige Widerrufsbeschluss nach § 56f oder § 67g [StGB](../../laws/germany/stgb.md) bzw. § 26 [JGG](../../laws/germany/jgg.md) beizufügen. Die nach § 85 Absatz 2 [IRG](../../laws/germany/irg.md) erforderliche Zustimmung und etwa vorhandene Stellungnahmen der verurteilten Person bzw. ihres gesetzlichen Vertreters sind zusammen mit dem Ersuchen zu übermitteln. Auf Verlangen der zuständigen Behörde des anderen Mitgliedstaates hat die Vollstreckungsbehörde eine Übersetzung des Erkenntnisses oder seiner wesentlichen Teile zu übersenden.
 
 - **(2)** Die Vollstreckungsbehörde kann, etwa weil die Bestimmungen im anderen Mitgliedstaat nach ihrer Ansicht der Erfüllung des staatlichen Vollstreckungsanspruches oder dem Resozialisierungsgedanken nicht genügen, eine bereits übermittelte Bescheinigung bis zum Zeitpunkt des Vollstreckungsbeginns unter Angabe der Gründe zurückziehen.
 
@@ -1930,7 +1930,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Nummer 166j Allgemeines
 
-- **(1)** Sofern die Vollstreckungshilfe innerhalb der Europäischen Union hinsichtlich einer zur Bewährung ausgesetzten freiheitsentziehenden Sanktion auf der Grundlage der §§ 90a ff. [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) in Umsetzung des Rahmenbeschlusses Bewährungsüberwachung<sup>2</sup> erfolgt, finden die Vorschriften dieses Abschnitts Anwendung.
+- **(1)** Sofern die Vollstreckungshilfe innerhalb der Europäischen Union hinsichtlich einer zur Bewährung ausgesetzten freiheitsentziehenden Sanktion auf der Grundlage der §§ 90a ff. [IRG](../../laws/germany/irg.md) in Umsetzung des Rahmenbeschlusses Bewährungsüberwachung<sup>2</sup> erfolgt, finden die Vorschriften dieses Abschnitts Anwendung.
 
 - **(2)** Mit der Anerkennung des Erkenntnisses und der Übernahme der Überwachung der darauf beruhenden Bewährungsmaßnahmen oder alternativen Sanktionen geht auch die Zuständigkeit für alle Folgeentscheidungen, einschließlich der Zuständigkeit für die gegebenenfalls notwendige Vollstreckung der freiheitsentziehenden Sanktion, auf den übernehmenden Staat über.
 
@@ -1942,26 +1942,26 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(2)** Unbeschadet der sonstigen Berichtspflichten berichten die Staatsanwaltschaft bzw. die Vollstreckungsbehörde zeitnah, wenn
   - **a)** durch die ausländischen Behörden rahmenbeschlusswidrige Forderungen gestellt werden oder
-  - **b)** die in § 90i Absatz 2 Satz 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) genannte Frist überschritten wurde.
+  - **b)** die in § 90i Absatz 2 Satz 2 [IRG](../../laws/germany/irg.md) genannte Frist überschritten wurde.
 
 - Nummer 166l Informationspflichten, Konsultationen
 
-- **(1)** Zur Klärung, ob ein aufenthaltsrechtliches Verfahren gegen die Person vorliegt (§ 90b Absatz 1 Nummer 5 Buchstabe a [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)), nimmt die Staatsanwaltschaft Kontakt mit der zuständigen Ausländerbehörde auf.
+- **(1)** Zur Klärung, ob ein aufenthaltsrechtliches Verfahren gegen die Person vorliegt (§ 90b Absatz 1 Nummer 5 Buchstabe a [IRG](../../laws/germany/irg.md)), nimmt die Staatsanwaltschaft Kontakt mit der zuständigen Ausländerbehörde auf.
 
 - **(2)** Die Staatsanwaltschaft unterrichtet die zuständige Behörde des Ausstellungsstaats unverzüglich über ihre Entscheidung über die Bewilligung der Vollstreckung und Überwachung.
 
-- **(3)** Ist es der Staatsanwaltschaft nicht möglich, die Frist des § 90i Absatz 2 Satz 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) einzuhalten, so unterrichtet sie unverzüglich die zuständige Behörde des Ausstellungsstaats und gibt dabei die Gründe für die Verzögerung und die Zeit an, die voraussichtlich für eine endgültige Entscheidung benötigt wird.
+- **(3)** Ist es der Staatsanwaltschaft nicht möglich, die Frist des § 90i Absatz 2 Satz 2 [IRG](../../laws/germany/irg.md) einzuhalten, so unterrichtet sie unverzüglich die zuständige Behörde des Ausstellungsstaats und gibt dabei die Gründe für die Verzögerung und die Zeit an, die voraussichtlich für eine endgültige Entscheidung benötigt wird.
 
 - **(4)** Sind die Zulässigkeits- bzw. Bewilligungsvoraussetzungen aus Gründen
-  - **–** der fehlerhaften Bescheinigung (§ 90d Absatz 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)),
-  - **–** der fehlenden persönlichen Voraussetzungen (§ 90b Absatz 1 Nummer 5 Buchstabe a [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect),
-  - **–** des Verstoßes gegen den Grundsatz „ne bis in idem“ (§ 90c Absatz 1 Nummer 3 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)),
-  - **–** der fehlenden persönlichen Anwesenheit der verurteilten Person bei der dem Erkenntnis zugrunde liegenden Verhandlung (§ 90c Absatz 1 Nummer 2 und Absatz 3 und 4 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)),
-  - **–** der mangelnden Vereinbarkeit der auferlegten oder verhängten Maßnahmen mit dem deutschen Recht (§ 90b Absatz 1 Nummer 6 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)),
-  - **–** der kurzen Dauer der Bewährungsmaßnahme oder alternativen Sanktion (§ 90e Absatz 1 Nummer 4 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)) oder
-  - **–** aufgrund des Territorialitätsprinzips (§ 90e Absatz 1 Nummer 3 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)),
+  - **–** der fehlerhaften Bescheinigung (§ 90d Absatz 2 [IRG](../../laws/germany/irg.md)),
+  - **–** der fehlenden persönlichen Voraussetzungen (§ 90b Absatz 1 Nummer 5 Buchstabe a [IRG](../../laws/germany/irg.md),
+  - **–** des Verstoßes gegen den Grundsatz „ne bis in idem“ (§ 90c Absatz 1 Nummer 3 [IRG](../../laws/germany/irg.md)),
+  - **–** der fehlenden persönlichen Anwesenheit der verurteilten Person bei der dem Erkenntnis zugrunde liegenden Verhandlung (§ 90c Absatz 1 Nummer 2 und Absatz 3 und 4 [IRG](../../laws/germany/irg.md)),
+  - **–** der mangelnden Vereinbarkeit der auferlegten oder verhängten Maßnahmen mit dem deutschen Recht (§ 90b Absatz 1 Nummer 6 [IRG](../../laws/germany/irg.md)),
+  - **–** der kurzen Dauer der Bewährungsmaßnahme oder alternativen Sanktion (§ 90e Absatz 1 Nummer 4 [IRG](../../laws/germany/irg.md)) oder
+  - **–** aufgrund des Territorialitätsprinzips (§ 90e Absatz 1 Nummer 3 [IRG](../../laws/germany/irg.md)),
 
-- nicht erfüllt, konsultiert die Staatsanwaltschaft vor einer Entscheidung unverzüglich die zuständige Behörde des Ausstellungsstaats und bittet diese gegebenenfalls um die kurzfristige Übermittlung aller erforderlichen zusätzlichen Angaben. Liegt eine Bescheinigung nach § 90d Absatz 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) nicht vor, ist sie unvollständig oder entspricht sie offensichtlich nicht dem ausländischen Erkenntnis oder der Bewährungsentscheidung, so kann die Staatsanwaltschaft eine Frist für die Vorlage, Vervollständigung oder Berichtigung setzen.
+- nicht erfüllt, konsultiert die Staatsanwaltschaft vor einer Entscheidung unverzüglich die zuständige Behörde des Ausstellungsstaats und bittet diese gegebenenfalls um die kurzfristige Übermittlung aller erforderlichen zusätzlichen Angaben. Liegt eine Bescheinigung nach § 90d Absatz 1 [IRG](../../laws/germany/irg.md) nicht vor, ist sie unvollständig oder entspricht sie offensichtlich nicht dem ausländischen Erkenntnis oder der Bewährungsentscheidung, so kann die Staatsanwaltschaft eine Frist für die Vorlage, Vervollständigung oder Berichtigung setzen.
 
 - **(5)** Die Staatsanwaltschaft hat die zuständige Behörde des Ausstellungsstaats über alle Folgeentscheidungen (Änderung der Bewährungsmaßnahme oder alternativen Sanktion, Widerruf der Strafaussetzung) sowie gegebenenfalls die Vollstreckung der freiheitsentziehenden Sanktion oder den Straferlass unverzüglich zu unterrichten.
 
@@ -1973,7 +1973,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Nummer 166m Verfahrensbeginn
 
-- **(1)** Soll die Vollstreckung einer im Geltungsbereich des [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) verhängten freiheitsentziehenden Sanktion, deren Vollstreckung oder weitere Vollstreckung zur Bewährung ausgesetzt wurde, und die Überwachung der erteilten Auflagen und Weisungen einem Mitgliedstaat angetragen werden, in dem die verurteilte Person nicht ihren gewöhnlichen Aufenthalt hat, konsultiert die Vollstreckungsbehörde zunächst die zuständige Behörde des in Betracht gezogenen Vollstreckungsstaates, ob einer Übermittlung der Bescheinigung zugestimmt wird. Vor der Übertragung ist neben der verurteilten Person dem Gericht, das für die Entscheidungen nach § 453 [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect) zuständig ist, Gelegenheit zur Stellungnahme zu geben.
+- **(1)** Soll die Vollstreckung einer im Geltungsbereich des [IRG](../../laws/germany/irg.md) verhängten freiheitsentziehenden Sanktion, deren Vollstreckung oder weitere Vollstreckung zur Bewährung ausgesetzt wurde, und die Überwachung der erteilten Auflagen und Weisungen einem Mitgliedstaat angetragen werden, in dem die verurteilte Person nicht ihren gewöhnlichen Aufenthalt hat, konsultiert die Vollstreckungsbehörde zunächst die zuständige Behörde des in Betracht gezogenen Vollstreckungsstaates, ob einer Übermittlung der Bescheinigung zugestimmt wird. Vor der Übertragung ist neben der verurteilten Person dem Gericht, das für die Entscheidungen nach § 453 [StPO](../../laws/germany/stpo.md) zuständig ist, Gelegenheit zur Stellungnahme zu geben.
 
 - **(2)** Zur Übertragung der Vollstreckung und Überwachung übermittelt die Vollstreckungsbehörde dem in Betracht gezogenen Vollstreckungsstaat die vollständig ausgefüllte Bescheinigung nach Anhang I des Rahmenbeschlusses Bewährungsüberwachung in der jeweils gültigen Fassung (Vordruck Nummer 53) nebst Übersetzung und das rechtskräftige Erkenntnis, den oder die entsprechenden Beschlüsse über die Dauer der Bewährungszeit und die erteilten Auflagen und Weisungen.
 
@@ -1981,17 +1981,17 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Die Vollstreckungsbehörde hat die zuständige Behörde des Vollstreckungsstaats unverzüglich zu unterrichten, sobald sie Kenntnis über Umstände erlangt hat, die nach ihrer Auffassung eine Änderung der Bewährungsmaßnahmen, eine Änderung der Dauer der Bewährungszeit oder einen Widerruf der Vollstreckungsaussetzung zur Bewährung erfordern könnten.
 
-- **(2)** Soweit lediglich die Überwachung der Auflagen und Weisungen nach § 90l Absatz 1 Nummer 2 IRG übernommen wurde, unterrichtet die Vollstreckungsbehörde den Vollstreckungsstaat über alle im Geltungsbereich des [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) getroffenen Folgeentscheidungen (insbesondere Widerruf der Strafaussetzung, Verlängerung oder Verkürzung der Bewährungszeit, Änderung der Auflagen und Weisungen, Straferlass nach Ablauf der Bewährungszeit).
+- **(2)** Soweit lediglich die Überwachung der Auflagen und Weisungen nach § 90l Absatz 1 Nummer 2 IRG übernommen wurde, unterrichtet die Vollstreckungsbehörde den Vollstreckungsstaat über alle im Geltungsbereich des [IRG](../../laws/germany/irg.md) getroffenen Folgeentscheidungen (insbesondere Widerruf der Strafaussetzung, Verlängerung oder Verkürzung der Bewährungszeit, Änderung der Auflagen und Weisungen, Straferlass nach Ablauf der Bewährungszeit).
 
 - Nummer 166o Rückübertragung der Zuständigkeit
 
-- Ist im Geltungsbereich des [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) ein neues Strafverfahren gegen die verurteilte Person anhängig, so kann die Vollstreckungsbehörde die zuständige Behörde des Vollstreckungsstaats ersuchen, ihr wieder die Zuständigkeit für die Überwachung der Bewährungsmaßnahmen sowie für alle weiteren mit dem Urteil in Zusammenhang stehenden Entscheidungen zu übertragen.
+- Ist im Geltungsbereich des [IRG](../../laws/germany/irg.md) ein neues Strafverfahren gegen die verurteilte Person anhängig, so kann die Vollstreckungsbehörde die zuständige Behörde des Vollstreckungsstaats ersuchen, ihr wieder die Zuständigkeit für die Überwachung der Bewährungsmaßnahmen sowie für alle weiteren mit dem Urteil in Zusammenhang stehenden Entscheidungen zu übertragen.
 
 #### Abschnitt 3 Überwachungsanordnungen
 
 - Nummer 166p Allgemeines
 
-- **(1)** Sofern die Anerkennung und Umsetzung von Entscheidungen über Überwachungsmaßnahmen zur Vermeidung von Untersuchungshaft für oder an einen Mitgliedstaat auf der Grundlage der §§ 90o ff. [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) in Umsetzung des Rahmenbeschlusses Überwachungsanordnung<sup>3</sup> erfolgt, finden die folgenden Vorschriften Anwendung.
+- **(1)** Sofern die Anerkennung und Umsetzung von Entscheidungen über Überwachungsmaßnahmen zur Vermeidung von Untersuchungshaft für oder an einen Mitgliedstaat auf der Grundlage der §§ 90o ff. [IRG](../../laws/germany/irg.md) in Umsetzung des Rahmenbeschlusses Überwachungsanordnung<sup>3</sup> erfolgt, finden die folgenden Vorschriften Anwendung.
 
 - **(2)** Materialien zum Rahmenbeschluss Überwachungsanordnung, zur Anwendung in den Mitgliedstaaten der EU und zu den dort zuständigen Behörden sind im Internet unter anderem abrufbar unter www.ejn-crimjust.europa.eu.
 
@@ -2004,19 +2004,19 @@ generated_by: "pipeline/germany/saxony.py"
 - Nummer 166r Fristsetzung, Berichtspflicht
 
 - **(1)** Sind die Zulässigkeits- bzw. Bewilligungsvoraussetzungen aus Gründen
-  - **–** der fehlerhaften Bescheinigung (§ 90q Absatz 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)),
+  - **–** der fehlerhaften Bescheinigung (§ 90q Absatz 1 [IRG](../../laws/germany/irg.md)),
   - **–** der fehlenden persönlichen Voraussetzungen (§ 90p Absatz 1 Satz 2 Nummer 3 Buchstabe b),
-  - **–** des Verstoßes gegen den Grundsatz „ne bis in idem“ (§ 90p Absatz 3 Nummer 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)),
-  - **–** der mangelnden Vereinbarkeit der auferlegten oder verhängten Maßnahmen mit dem deutschen Recht (§ 90p Absatz 1 Nummer 4 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)) oder
-  - **–** der besseren Eignung eines anderen Mitgliedstaats zur Überwachung (§ 90r Nummer 4 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+  - **–** des Verstoßes gegen den Grundsatz „ne bis in idem“ (§ 90p Absatz 3 Nummer 2 [IRG](../../laws/germany/irg.md)),
+  - **–** der mangelnden Vereinbarkeit der auferlegten oder verhängten Maßnahmen mit dem deutschen Recht (§ 90p Absatz 1 Nummer 4 [IRG](../../laws/germany/irg.md)) oder
+  - **–** der besseren Eignung eines anderen Mitgliedstaats zur Überwachung (§ 90r Nummer 4 [IRG](../../laws/germany/irg.md))
 
-- nicht erfüllt, konsultiert die Staatsanwaltschaft vor einer Entscheidung unverzüglich die zuständige Behörde des Ausstellungsstaats und bittet diese gegebenenfalls um die kurzfristige Übermittlung aller erforderlichen zusätzlichen Angaben. Liegt eine Bescheinigung nach § 90q Absatz 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) nicht vor, ist sie unvollständig oder entspricht sie offensichtlich nicht der zu übernehmenden Entscheidung, kann die Staatsanwaltschaft dem anderen Mitgliedstaat eine Frist für die Vorlage, Vervollständigung oder Berichtigung setzen.
+- nicht erfüllt, konsultiert die Staatsanwaltschaft vor einer Entscheidung unverzüglich die zuständige Behörde des Ausstellungsstaats und bittet diese gegebenenfalls um die kurzfristige Übermittlung aller erforderlichen zusätzlichen Angaben. Liegt eine Bescheinigung nach § 90q Absatz 2 [IRG](../../laws/germany/irg.md) nicht vor, ist sie unvollständig oder entspricht sie offensichtlich nicht der zu übernehmenden Entscheidung, kann die Staatsanwaltschaft dem anderen Mitgliedstaat eine Frist für die Vorlage, Vervollständigung oder Berichtigung setzen.
 
-- **(2)** Die Feststellung, ob die zu überwachende Person im Falle eines Verstoßes gegen die Überwachungsmaßnahme ausgeliefert werden kann (§ 90r Nummer 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)) erfolgt durch die zuständige Staatsanwaltschaft im Einvernehmen mit der Generalstaatsanwaltschaft.
+- **(2)** Die Feststellung, ob die zu überwachende Person im Falle eines Verstoßes gegen die Überwachungsmaßnahme ausgeliefert werden kann (§ 90r Nummer 2 [IRG](../../laws/germany/irg.md)) erfolgt durch die zuständige Staatsanwaltschaft im Einvernehmen mit der Generalstaatsanwaltschaft.
 
 - Nummer 166s Unterrichtungspflichten
 
-- **(1)** Die Staatsanwaltschaft unterrichtet bei Vorliegen außergewöhnlicher Umstände, welche der Einhaltung der in § 90v Absatz 2 Satz 1 und 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) genannten Fristen entgegenstehen, die zuständige Behörde des Anordnungsstaats und gibt dabei die Gründe für die Verzögerung und die Zeit an, die voraussichtlich für eine endgültige Entscheidung benötigt wird.
+- **(1)** Die Staatsanwaltschaft unterrichtet bei Vorliegen außergewöhnlicher Umstände, welche der Einhaltung der in § 90v Absatz 2 Satz 1 und 2 [IRG](../../laws/germany/irg.md) genannten Fristen entgegenstehen, die zuständige Behörde des Anordnungsstaats und gibt dabei die Gründe für die Verzögerung und die Zeit an, die voraussichtlich für eine endgültige Entscheidung benötigt wird.
 
 - **(2)** Die Staatsanwaltschaft unterrichtet die zuständige Behörde des Anordnungsstaats unverzüglich über den Umstand, dass ein Rechtsbehelf gegen eine Entscheidung über die Anerkennung von Überwachungsmaßnahmen eingelegt wurde sowie über die endgültige Anerkennung der Überwachungsmaßnahmen.
 
@@ -2026,7 +2026,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Nummer 166t Verfahrensgang
 
-- **(1)** Das gemäß § 126 [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect) zuständige Gericht kann die zuständige Behörde des anderen Mitgliedstaats vor der Übermittlung einer Entscheidung über Überwachungsmaßnahmen konsultieren.
+- **(1)** Das gemäß § 126 [StPO](../../laws/germany/stpo.md) zuständige Gericht kann die zuständige Behörde des anderen Mitgliedstaats vor der Übermittlung einer Entscheidung über Überwachungsmaßnahmen konsultieren.
 
 - **(2)** Zur Übertragung der Überwachung übermittelt das Gericht dem anderen Mitgliedstaat die vollständig ausgefüllte Bescheinigung nach Anhang I des Rahmenbeschlusses Überwachungsanordnung in der jeweils gültigen Fassung (Vordruck Nummer 55) nebst Übersetzung, den Haftbefehl und den Außervollzugsetzungsbeschluss.
 
@@ -2040,7 +2040,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Nummer 166v Rückkehr der beschuldigten Person
 
-- **(1)** In den Fällen des § 90z Absatz 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) konsultiert das Gericht die zuständige Behörde des anderen Mitgliedstaats, um soweit wie möglich jede Unterbrechung der Überwachung zu vermeiden.
+- **(1)** In den Fällen des § 90z Absatz 2 [IRG](../../laws/germany/irg.md) konsultiert das Gericht die zuständige Behörde des anderen Mitgliedstaats, um soweit wie möglich jede Unterbrechung der Überwachung zu vermeiden.
 
 - **(2)** Etwaigen von der zuständigen Behörde des anderen Mitgliedstaats übermittelten Angaben über das Risiko, das die beschuldigte Person für die Opfer und die Allgemeinheit darstellen könnte, ist gebührend Rechnung zu tragen.
 
@@ -2050,7 +2050,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Nummer 167 Unmittelbarer Dienstweg; aktenführende Behörde
 
-- Das Bundesamt für Justiz ist die nationale Bewilligungsbehörde für ein- und ausgehende Ersuchen nach Abschnitt 2 des Neunten Teils des [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect). Zugleich ist das Bundesamt für Justiz aktenführende Behörde für eingehende Ersuchen. Zwischen dem Bundesamt für Justiz einerseits sowie den Amtsgerichten, den Staatsanwaltschaften bei den Oberlandesgerichten und bei den Landgerichten sowie den Verwaltungsbehörden des Bundes und der Länder andererseits ist zur Vereinfachung und Beschleunigung des Verfahrens der unmittelbare Dienstweg einzuhalten. Berichts- und Beteiligungspflichten bleiben unberührt. Der Kontakt mit dem Bundesamt für Justiz kann auch per E-Mail aufgenommen werden, bei eingehenden Ersuchen unter der Anschrift rb-geld-eingehend@bfj.bund.de, bei ausgehenden Ersuchen unter der Anschrift rb-geld-ausgehend@bfj.bund.de.
+- Das Bundesamt für Justiz ist die nationale Bewilligungsbehörde für ein- und ausgehende Ersuchen nach Abschnitt 2 des Neunten Teils des [IRG](../../laws/germany/irg.md). Zugleich ist das Bundesamt für Justiz aktenführende Behörde für eingehende Ersuchen. Zwischen dem Bundesamt für Justiz einerseits sowie den Amtsgerichten, den Staatsanwaltschaften bei den Oberlandesgerichten und bei den Landgerichten sowie den Verwaltungsbehörden des Bundes und der Länder andererseits ist zur Vereinfachung und Beschleunigung des Verfahrens der unmittelbare Dienstweg einzuhalten. Berichts- und Beteiligungspflichten bleiben unberührt. Der Kontakt mit dem Bundesamt für Justiz kann auch per E-Mail aufgenommen werden, bei eingehenden Ersuchen unter der Anschrift rb-geld-eingehend@bfj.bund.de, bei ausgehenden Ersuchen unter der Anschrift rb-geld-ausgehend@bfj.bund.de.
 
 - Nummer 168 Geschäftsverkehr mit den Mitgliedstaaten
 
@@ -2058,15 +2058,15 @@ generated_by: "pipeline/germany/saxony.py"
 
 ##### Unterabschnitt 2 Eingehende Ersuchen
 
-- Nummer 169 Verfolgbarkeit im Inland (§ 87d Nummer 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 169 Verfolgbarkeit im Inland (§ 87d Nummer 1 [IRG](../../laws/germany/irg.md))
 
-- **(1)** Kommt eine Ablehnung der Bewilligung eines Ersuchens nach § 87d Nummer 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) in Betracht, setzt sich das Bundesamt für Justiz mit der für den Inlandstatort oder gleichgestellten Tatort zuständigen Staatsanwaltschaft oder mit der zuständigen Verwaltungsbehörde ins Benehmen. Richtet sich die Geldsanktion gegen einen Jugendlichen oder Heranwachsenden im Sinne des [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect), wendet sich das Bundesamt für Justiz an die Staatsanwaltschaft oder an die Verwaltungsbehörde, in deren Bezirk die betroffene Person ihren Wohnsitz oder gewöhnlichen Aufenthalt hat.
+- **(1)** Kommt eine Ablehnung der Bewilligung eines Ersuchens nach § 87d Nummer 1 [IRG](../../laws/germany/irg.md) in Betracht, setzt sich das Bundesamt für Justiz mit der für den Inlandstatort oder gleichgestellten Tatort zuständigen Staatsanwaltschaft oder mit der zuständigen Verwaltungsbehörde ins Benehmen. Richtet sich die Geldsanktion gegen einen Jugendlichen oder Heranwachsenden im Sinne des [JGG](../../laws/germany/jgg.md), wendet sich das Bundesamt für Justiz an die Staatsanwaltschaft oder an die Verwaltungsbehörde, in deren Bezirk die betroffene Person ihren Wohnsitz oder gewöhnlichen Aufenthalt hat.
 
-- **(2)** Die Staatsanwaltschaft oder die Verwaltungsbehörde prüft, ob die dem Ersuchen zugrunde liegende Tat verfolgbar ist und gegebenenfalls verfolgt werden soll<sup>4</sup>. Das Ergebnis der Prüfung teilt die Staatsanwaltschaft oder die Verwaltungsbehörde dem Bundesamt für Justiz unter Angabe der wesentlichen Gründe mit, um dem Bundesamt für Justiz die Ausübung des Ermessens nach § 87d Nummer 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) zu ermöglichen.
+- **(2)** Die Staatsanwaltschaft oder die Verwaltungsbehörde prüft, ob die dem Ersuchen zugrunde liegende Tat verfolgbar ist und gegebenenfalls verfolgt werden soll<sup>4</sup>. Das Ergebnis der Prüfung teilt die Staatsanwaltschaft oder die Verwaltungsbehörde dem Bundesamt für Justiz unter Angabe der wesentlichen Gründe mit, um dem Bundesamt für Justiz die Ausübung des Ermessens nach § 87d Nummer 1 [IRG](../../laws/germany/irg.md) zu ermöglichen.
 
-- **(3)** Das Bundesamt für Justiz unterrichtet die Staatsanwaltschaft oder die Verwaltungsbehörde über seine Entscheidung nach § 87d Nummer 1 IRG und den Ausgang des Verfahrens. Nummer 170 Herbeiführung der gerichtlichen Entscheidung (§§ 87g, 87i IRG) Hilft das Bundesamt für Justiz dem Einspruch der betroffenen Person gemäß § 87g Absatz 1 Satz 2 IRG nicht ab oder stellt es den Antrag nach § 87i Absatz 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect), eine Geldsanktion für vollstreckbar zu erklären und umzuwandeln, übersendet es die Akten unmittelbar an das für die betroffene Person zuständige Amtsgericht.
+- **(3)** Das Bundesamt für Justiz unterrichtet die Staatsanwaltschaft oder die Verwaltungsbehörde über seine Entscheidung nach § 87d Nummer 1 IRG und den Ausgang des Verfahrens. Nummer 170 Herbeiführung der gerichtlichen Entscheidung (§§ 87g, 87i IRG) Hilft das Bundesamt für Justiz dem Einspruch der betroffenen Person gemäß § 87g Absatz 1 Satz 2 IRG nicht ab oder stellt es den Antrag nach § 87i Absatz 1 [IRG](../../laws/germany/irg.md), eine Geldsanktion für vollstreckbar zu erklären und umzuwandeln, übersendet es die Akten unmittelbar an das für die betroffene Person zuständige Amtsgericht.
 
-- Nummer 171 Gerichtliche Entscheidung nach Einspruch des Betroffenen (§ 87h IRG); Vollstreckung (§ 87n [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 171 Gerichtliche Entscheidung nach Einspruch des Betroffenen (§ 87h IRG); Vollstreckung (§ 87n [IRG](../../laws/germany/irg.md))
 
 - **(1)** Wird der Einspruch ganz oder teilweise rechtskräftig als unzulässig verworfen oder als unbegründet zurückgewiesen, übersendet das Amtsgericht die Akten zur Vollstreckung an die Staatsanwaltschaft oder den Jugendrichter als Vollstreckungsleiter (Vollstreckungsbehörde) und weist dabei auf Absatz 4 hin. Zeitgleich erteilt das Amtsgericht dem Bundesamt für Justiz eine Abgabenachricht mit Angabe der Anschrift und gegebenenfalls sonstiger Kontaktdaten der zuständigen Vollstreckungsbehörde.
 
@@ -2076,9 +2076,9 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(4)** Die Vollstreckungsbehörde unterrichtet das Bundesamt für Justiz über den Abschluss einer Ratenzahlungsvereinbarung. Nach Abschluss des Vollstreckungsverfahrens sendet die Vollstreckungsbehörde die Akten unverzüglich an das Bundesamt für Justiz als aktenführende Behörde zurück.
 
-- Nummer 172 Gerichtliche Entscheidung auf Antrag des Bundesamts für Justiz (§ 87i IRG); Vollstreckung (§ 87n [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 172 Gerichtliche Entscheidung auf Antrag des Bundesamts für Justiz (§ 87i IRG); Vollstreckung (§ 87n [IRG](../../laws/germany/irg.md))
 
-- **(1)** Ist die gerichtliche Entscheidung rechtskräftig oder ist die betroffene Person unbekannten Aufenthalts, sendet das Amtsgericht die Akten an das Bundesamt für Justiz zurück. Wenn die Vollstreckung nach § 87i Absatz 6 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) ganz oder teilweise durch das Bundesamt für Justiz zu bewilligen ist, stellt das Amtsgericht – erforderlichenfalls unter Beteiligung der zuständigen Vollstreckungsbehörde – sicher, dass dem Bundesamt für Justiz mit der Rücksendung der Akten zugleich eine Bankverbindung nebst Kassenzeichen mitgeteilt wird.
+- **(1)** Ist die gerichtliche Entscheidung rechtskräftig oder ist die betroffene Person unbekannten Aufenthalts, sendet das Amtsgericht die Akten an das Bundesamt für Justiz zurück. Wenn die Vollstreckung nach § 87i Absatz 6 [IRG](../../laws/germany/irg.md) ganz oder teilweise durch das Bundesamt für Justiz zu bewilligen ist, stellt das Amtsgericht – erforderlichenfalls unter Beteiligung der zuständigen Vollstreckungsbehörde – sicher, dass dem Bundesamt für Justiz mit der Rücksendung der Akten zugleich eine Bankverbindung nebst Kassenzeichen mitgeteilt wird.
 
 - **(2)** Unverzüglich nach Zustellung der Bewilligungsentscheidung übersendet das Bundesamt für Justiz der Vollstreckungsbehörde die Akten.
 
@@ -2086,11 +2086,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Nummer 173 Besonderheiten bei Opferentschädigungen
 
-- **(1)** Wenn eine rechtskräftige gerichtliche Entscheidung vorliegt, mit der eine Entscheidung nach § 87 Absatz 3 Satz 1 Nummer 3 IRG für vollstreckbar erklärt und umgewandelt wurde, teilt das Bundesamt für Justiz bei der Aktenübersendung nach Nummer 172 Absatz 2 zugleich mit, ob mit dem ersuchenden Mitgliedstaat eine Vereinbarung nach § 87n Absatz 5 Satz 4 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) getroffen wurde oder in Betracht kommt. Sobald möglich, informiert das Bundesamt für Justiz die Vollstreckungsbehörde über die vom ersuchenden Mitgliedstaat mitgeteilte Bankverbindung. Die Vollstreckungsbehörde ist nicht verpflichtet, eigene Nachforschungen im Hinblick auf die Bankverbindung zu veranlassen.
+- **(1)** Wenn eine rechtskräftige gerichtliche Entscheidung vorliegt, mit der eine Entscheidung nach § 87 Absatz 3 Satz 1 Nummer 3 IRG für vollstreckbar erklärt und umgewandelt wurde, teilt das Bundesamt für Justiz bei der Aktenübersendung nach Nummer 172 Absatz 2 zugleich mit, ob mit dem ersuchenden Mitgliedstaat eine Vereinbarung nach § 87n Absatz 5 Satz 4 [IRG](../../laws/germany/irg.md) getroffen wurde oder in Betracht kommt. Sobald möglich, informiert das Bundesamt für Justiz die Vollstreckungsbehörde über die vom ersuchenden Mitgliedstaat mitgeteilte Bankverbindung. Die Vollstreckungsbehörde ist nicht verpflichtet, eigene Nachforschungen im Hinblick auf die Bankverbindung zu veranlassen.
 
 - **(2)** Die Vollstreckungsbehörde veranlasst, dass ein Erlös auf das nach Absatz 1 Satz 2 bekannt gegebene Konto überwiesen wird.
 
-- Nummer 174 Rechtsbeschwerde; Zulassung der Rechtsbeschwerde (§§ 87j, 87k [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 174 Rechtsbeschwerde; Zulassung der Rechtsbeschwerde (§§ 87j, 87k [IRG](../../laws/germany/irg.md))
 
 - Die Generalstaatsanwaltschaft legt die vom Amtsgericht übermittelten Akten dem Oberlandesgericht vor und nimmt zu dem Antrag auf Zulassung der Rechtsbeschwerde und deren Begründung Stellung.
 
@@ -2098,7 +2098,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Hält die Generalstaatsanwaltschaft oder der Generalbundesanwalt eine Entscheidung des Bundesgerichtshofs für geboten, gilt Nummer 49 Absatz 2 und 3 entsprechend.
 
-- Nummer 176 Mitteilung an das Bundeszentralregister (§ 87m Absatz 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 176 Mitteilung an das Bundeszentralregister (§ 87m Absatz 2 [IRG](../../laws/germany/irg.md))
 
 - Eine Mitteilung an das Bundeszentralregister wird im Bundesamt für Justiz veranlasst.
 
@@ -2106,7 +2106,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Nummer 177 Nutzung des elektronischen Formulars des Bundesamts für Justiz; Übersendung der inländischen Entscheidung an das Bundesamt für Justiz
 
-- **(1)** Bei ausgehenden Ersuchen nach § 87o [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) ist die Bescheinigung zu verwenden, die im Anhang des Rahmenbeschlusses 2005/214/JI des Rates vom 24. Februar 2005 über die Anwendung des Grundsatzes der gegenseitigen Anerkennung von Geldstrafen und Geldbußen (ABl. L 76 vom 22. März 2005, S. 16) abgedruckt ist. Die aktuelle Fassung dieser Bescheinigung ist als elektronisches Formular auf der Internetseite des Bundesamts für Justiz ausfüllbar (www.bundesjustizamt.de).
+- **(1)** Bei ausgehenden Ersuchen nach § 87o [IRG](../../laws/germany/irg.md) ist die Bescheinigung zu verwenden, die im Anhang des Rahmenbeschlusses 2005/214/JI des Rates vom 24. Februar 2005 über die Anwendung des Grundsatzes der gegenseitigen Anerkennung von Geldstrafen und Geldbußen (ABl. L 76 vom 22. März 2005, S. 16) abgedruckt ist. Die aktuelle Fassung dieser Bescheinigung ist als elektronisches Formular auf der Internetseite des Bundesamts für Justiz ausfüllbar (www.bundesjustizamt.de).
 
 - **(2)** Die zuständige deutsche Behörde leitet dem Bundesamt für Justiz auf dem Postweg eine Ausfertigung oder beglaubigte Mehrfertigung der zu vollstreckenden inländischen Entscheidung und einen Ausdruck der unter Nutzung des elektronischen Formulars nach Absatz 1 Satz 2 ausgefüllten Bescheinigung zu. Nummer 1 Absatz 2 Satz 2 und 3 bleibt unberührt. Die Anordnung einer Ersatzfreiheitsstrafe im ersuchten Mitgliedstaat ist auszuschließen, indem in der Rubrik i) 1. der Bescheinigung „nein“ angekreuzt wird. Wird das elektronische Formular nach Absatz 1 Satz 2 genutzt, erfolgt der Ausschluss automatisch.
 
@@ -2120,7 +2120,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Nummer 179 Verweigerung der Vollstreckung
 
-- Über eine Verweigerung der Vollstreckung im ersuchten Mitgliedstaat unterrichtet das Bundesamt für Justiz die zuständige deutsche Behörde und weist gegebenenfalls ausdrücklich darauf hin, wenn die Vollstreckung aus dem in § 87p Satz 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) genannten Grund abgelehnt wurde.
+- Über eine Verweigerung der Vollstreckung im ersuchten Mitgliedstaat unterrichtet das Bundesamt für Justiz die zuständige deutsche Behörde und weist gegebenenfalls ausdrücklich darauf hin, wenn die Vollstreckung aus dem in § 87p Satz 2 [IRG](../../laws/germany/irg.md) genannten Grund abgelehnt wurde.
 
 - Nummer 180 Ergebnis der Vollstreckung
 
@@ -2132,56 +2132,56 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Nummer 181 Anwendungsbereich; anzuwendende Vorschriften
 
-- Dieser Unterabschnitt gilt für eingehende Ersuchen aus einem anderen Mitgliedstaat der Europäischen Union nach den §§ 88 bis 89 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect).
+- Dieser Unterabschnitt gilt für eingehende Ersuchen aus einem anderen Mitgliedstaat der Europäischen Union nach den §§ 88 bis 89 [IRG](../../laws/germany/irg.md).
 
 - Nummer 182 Konsultationspflichten; Ablehnung eines Ersuchens
 
-- **(1)** Der zuständigen Behörde des ersuchenden Mitgliedstaats ist Gelegenheit zur Äußerung zu geben, wenn die nach den §§ 50 und 51 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) zuständige Staatsanwaltschaft beabsichtigt, ein Ersuchen um Vollstreckung einer Anordnung des Verfalls oder der Einziehung mit der Begründung abzulehnen, dass
-  - **a)** die Bescheinigung nach Artikel 4 des Rahmenbeschlusses Einziehung<sup>5</sup> fehlt oder fehlerhaft ist (§§ 88b Absatz 2 Satz 1, 88c Nummer 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)),
-  - **b)** einer der in § 88a Absatz 2 Nummer 1, 2 oder 3 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) geregelten Unzulässigkeitsgründe vorliegt,
-  - **c)** die Zulässigkeitsvoraussetzung des § 88a Absatz 1 Nummer 2 Buchstabe a [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) nicht erfüllt ist, weil es bei einem Ersuchen um Vollstreckung einer dem § 73d [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect) oder dem § 74a [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect) entsprechenden Maßnahme an der beiderseitigen Strafbarkeit fehlt, oder Rechte Dritter der Anordnung entgegenstehen oder
-  - **d)** ein Bewilligungshindernis nach § 88c Nummer 2 und Nummer 3 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) geltend gemacht wird.
+- **(1)** Der zuständigen Behörde des ersuchenden Mitgliedstaats ist Gelegenheit zur Äußerung zu geben, wenn die nach den §§ 50 und 51 [IRG](../../laws/germany/irg.md) zuständige Staatsanwaltschaft beabsichtigt, ein Ersuchen um Vollstreckung einer Anordnung des Verfalls oder der Einziehung mit der Begründung abzulehnen, dass
+  - **a)** die Bescheinigung nach Artikel 4 des Rahmenbeschlusses Einziehung<sup>5</sup> fehlt oder fehlerhaft ist (§§ 88b Absatz 2 Satz 1, 88c Nummer 1 [IRG](../../laws/germany/irg.md)),
+  - **b)** einer der in § 88a Absatz 2 Nummer 1, 2 oder 3 [IRG](../../laws/germany/irg.md) geregelten Unzulässigkeitsgründe vorliegt,
+  - **c)** die Zulässigkeitsvoraussetzung des § 88a Absatz 1 Nummer 2 Buchstabe a [IRG](../../laws/germany/irg.md) nicht erfüllt ist, weil es bei einem Ersuchen um Vollstreckung einer dem § 73d [StGB](../../laws/germany/stgb.md) oder dem § 74a [StGB](../../laws/germany/stgb.md) entsprechenden Maßnahme an der beiderseitigen Strafbarkeit fehlt, oder Rechte Dritter der Anordnung entgegenstehen oder
+  - **d)** ein Bewilligungshindernis nach § 88c Nummer 2 und Nummer 3 [IRG](../../laws/germany/irg.md) geltend gemacht wird.
 
-- **(2)** Vor Ablehnung des Ersuchens aus einem anderen der in den §§ 88a, 88c [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) genannten Gründe kann die zuständige Behörde des ersuchenden Mitgliedstaats konsultiert werden.
+- **(2)** Vor Ablehnung des Ersuchens aus einem anderen der in den §§ 88a, 88c [IRG](../../laws/germany/irg.md) genannten Gründe kann die zuständige Behörde des ersuchenden Mitgliedstaats konsultiert werden.
 
 - **(3)** Absatz 1 gilt entsprechend, wenn die Staatsanwaltschaft beabsichtigt, die Vollstreckung aus tatsächlichen Gründen wegen Unmöglichkeit abzulehnen. Unmöglich ist eine Vollstreckung insbesondere, wenn
   - **a)** der Vermögensgegenstand, auf den sich das Ersuchen bezieht, bereits für verfallen erklärt oder eingezogen worden ist,
   - **b)** der Vermögensgegenstand an dem Ort, der in dem Ersuchen um Vollstreckung oder in der in Absatz 1 Satz 1 Buchstabe a) genannten Bescheinigung angegeben ist, nicht auffindbar ist oder
   - **c)** der Ort gemäß Satz 2 Buchstabe b) nicht hinreichend bestimmt ist.
 
-- Nummer 183 Sicherstellung; Anhörung der verurteilten Person und Dritter (§ 88d Absatz 1 Satz 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 183 Sicherstellung; Anhörung der verurteilten Person und Dritter (§ 88d Absatz 1 Satz 1 [IRG](../../laws/germany/irg.md))
 
-- Nach erfolgter Sicherstellung (§ 88d Absatz 1 Satz 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) in Verbindung mit den §§ 111b bis 111d [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect)) gewährt die Staatsanwaltschaft dem Verurteilten und Dritten, die den Umständen des Falles nach Rechte an dem zu vollstreckenden Gegenstand geltend machen könnten, rechtliches Gehör, und zwar unabhängig davon, ob der Betroffene seinen Wohnsitz im Inland oder im Ausland hat. Das Recht, sich zu äußern, erstreckt sich auch darauf, Umstände vorzutragen, die geeignet sind, einen Ablehnungsgrund nach § 88c [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) zu begründen.
+- Nach erfolgter Sicherstellung (§ 88d Absatz 1 Satz 1 [IRG](../../laws/germany/irg.md) in Verbindung mit den §§ 111b bis 111d [StPO](../../laws/germany/stpo.md)) gewährt die Staatsanwaltschaft dem Verurteilten und Dritten, die den Umständen des Falles nach Rechte an dem zu vollstreckenden Gegenstand geltend machen könnten, rechtliches Gehör, und zwar unabhängig davon, ob der Betroffene seinen Wohnsitz im Inland oder im Ausland hat. Das Recht, sich zu äußern, erstreckt sich auch darauf, Umstände vorzutragen, die geeignet sind, einen Ablehnungsgrund nach § 88c [IRG](../../laws/germany/irg.md) zu begründen.
 
 - Nummer 184 Vorbereitung der Entscheidung der Strafvollstreckungskammer
 
-- Nummer 67 Satz 1 findet mit der Maßgabe entsprechende Anwendung, dass festzustellen ist, ob ein Ablehnungsgrund nach § 88c Nummer 4 oder 5 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) vorliegt. Dabei ist gegebenenfalls zu prüfen, ob eine Maßnahme nach § 76a [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect) erfolgen könnte.
+- Nummer 67 Satz 1 findet mit der Maßgabe entsprechende Anwendung, dass festzustellen ist, ob ein Ablehnungsgrund nach § 88c Nummer 4 oder 5 [IRG](../../laws/germany/irg.md) vorliegt. Dabei ist gegebenenfalls zu prüfen, ob eine Maßnahme nach § 76a [StGB](../../laws/germany/stgb.md) erfolgen könnte.
 
-- Nummer 185 Herbeiführung der Entscheidung der Strafvollstreckungskammer (§ 88d Absatz 1 Satz 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 185 Herbeiführung der Entscheidung der Strafvollstreckungskammer (§ 88d Absatz 1 Satz 2 [IRG](../../laws/germany/irg.md))
 
-- Nach Prüfung der Zulässigkeitsvoraussetzungen und der Ablehnungsgründe gemäß § 88c IRG stellt die Staatsanwaltschaft bei der Strafvollstreckungskammer gemäß § 88d Absatz 1 Satz 2 IRG den Antrag, über die Vollstreckbarkeit des im ersuchenden Mitgliedstaat getroffenen Erkenntnisses zu entscheiden. Der Antrag ist zu begründen, insbesondere auch die Entscheidung, nicht von den Ablehnungsgründen nach § 88c Nummer 1 bis 3 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) Gebrauch zu machen.
+- Nach Prüfung der Zulässigkeitsvoraussetzungen und der Ablehnungsgründe gemäß § 88c IRG stellt die Staatsanwaltschaft bei der Strafvollstreckungskammer gemäß § 88d Absatz 1 Satz 2 IRG den Antrag, über die Vollstreckbarkeit des im ersuchenden Mitgliedstaat getroffenen Erkenntnisses zu entscheiden. Der Antrag ist zu begründen, insbesondere auch die Entscheidung, nicht von den Ablehnungsgründen nach § 88c Nummer 1 bis 3 [IRG](../../laws/germany/irg.md) Gebrauch zu machen.
 
-- Nummer 186 Aufschub des Verfahrens (§ 88d Absatz 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)); Sicherstellung
+- Nummer 186 Aufschub des Verfahrens (§ 88d Absatz 2 [IRG](../../laws/germany/irg.md)); Sicherstellung
 
-- **(1)** Den Aufschub des Verfahrens nach § 88d Absatz 2 IRG, der in jedem Stadium des gerichtlichen Exequaturverfahrens, des Bewilligungsverfahrens und auch des Vollstreckungsverfahrens (§ 88e Absatz 3 IRG) möglich ist, teilt die Staatsanwaltschaft der zuständigen Behörde des ersuchenden Mitgliedstaats unter Angabe von Gründen und, soweit möglich, der voraussichtlichen Dauer des Aufschubs unverzüglich mit. Wird das Verfahren nach § 88d Absatz 2 Nummer 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) aufgeschoben, regt die Staatsanwaltschaft zugleich an, dass der ersuchende Mitgliedstaat den betroffenen anderen Mitgliedstaat nach Maßgabe von Artikel 14 Absatz 3 Buchstabe a) des Rahmenbeschlusses Einziehung informiert.
+- **(1)** Den Aufschub des Verfahrens nach § 88d Absatz 2 IRG, der in jedem Stadium des gerichtlichen Exequaturverfahrens, des Bewilligungsverfahrens und auch des Vollstreckungsverfahrens (§ 88e Absatz 3 IRG) möglich ist, teilt die Staatsanwaltschaft der zuständigen Behörde des ersuchenden Mitgliedstaats unter Angabe von Gründen und, soweit möglich, der voraussichtlichen Dauer des Aufschubs unverzüglich mit. Wird das Verfahren nach § 88d Absatz 2 Nummer 1 [IRG](../../laws/germany/irg.md) aufgeschoben, regt die Staatsanwaltschaft zugleich an, dass der ersuchende Mitgliedstaat den betroffenen anderen Mitgliedstaat nach Maßgabe von Artikel 14 Absatz 3 Buchstabe a) des Rahmenbeschlusses Einziehung informiert.
 
 - **(2)** Sobald der Grund für den Aufschub nicht mehr besteht, trifft die zuständige Behörde unverzüglich die erforderlichen Maßnahmen und unterrichtet hiervon die zuständige Behörde des ersuchenden Mitgliedstaats.
 
 - Nummer 187 Unterrichtung des ersuchenden Mitgliedstaats über Rechtsmittel
 
-- Die zuständige Behörde des ersuchenden Mitgliedstaats ist über die Einlegung der sofortigen Beschwerde gegen die Entscheidung der Strafvollstreckungskammer (§ 88d Absatz 3 Satz 1 IRG) und das weitere Verfahren (§ 55 Absatz 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)) zu unterrichten.
+- Die zuständige Behörde des ersuchenden Mitgliedstaats ist über die Einlegung der sofortigen Beschwerde gegen die Entscheidung der Strafvollstreckungskammer (§ 88d Absatz 3 Satz 1 IRG) und das weitere Verfahren (§ 55 Absatz 2 [IRG](../../laws/germany/irg.md)) zu unterrichten.
 
 - Nummer 188 Ergebnis des Verfahrens
 
-- Die zuständige Behörde des ersuchenden Mitgliedstaats ist unverzüglich über das Ergebnis des Vollstreckungshilfeverfahrens und gegebenenfalls der Vollstreckung (§ 88e [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)) zu informieren.
+- Die zuständige Behörde des ersuchenden Mitgliedstaats ist unverzüglich über das Ergebnis des Vollstreckungshilfeverfahrens und gegebenenfalls der Vollstreckung (§ 88e [IRG](../../laws/germany/irg.md)) zu informieren.
 
-- Nummer 189 Aufteilung der Erträge; Herausgabe von Kulturgütern (§ 88f [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 189 Aufteilung der Erträge; Herausgabe von Kulturgütern (§ 88f [IRG](../../laws/germany/irg.md))
 
-- **(1)** Kosten, die im Regelfall der hälftigen Teilung eines über 10 000 Euro liegenden Vollstreckungserlöses nach § 88f Satz 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) ebenso wie Entschädigungsleistungen nicht vorab abgezogen werden dürfen, umfassen Gebühren und Auslagen einschließlich Vergütungs- und Entschädigungsleistungen nach dem [JVEG](https://www.revosax.sachsen.de/federal_laws/257/redirect).
+- **(1)** Kosten, die im Regelfall der hälftigen Teilung eines über 10 000 Euro liegenden Vollstreckungserlöses nach § 88f Satz 1 [IRG](../../laws/germany/irg.md) ebenso wie Entschädigungsleistungen nicht vorab abgezogen werden dürfen, umfassen Gebühren und Auslagen einschließlich Vergütungs- und Entschädigungsleistungen nach dem [JVEG](../../laws/germany/jveg.md).
 
-- **(2)** Eine Vereinbarung nach § 56b Absatz 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect), für die Nummer 74b Absatz 1 Satz 2, Absatz 2 Satz 1 entsprechend gilt, kann unter Berücksichtigung der erforderlichen Gegenseitigkeit nur ausnahmsweise bei Vorliegen besonderer sachlicher Gründe getroffen werden. Solche Gründe kommen beispielweise in Betracht bei
+- **(2)** Eine Vereinbarung nach § 56b Absatz 1 [IRG](../../laws/germany/irg.md), für die Nummer 74b Absatz 1 Satz 2, Absatz 2 Satz 1 entsprechend gilt, kann unter Berücksichtigung der erforderlichen Gegenseitigkeit nur ausnahmsweise bei Vorliegen besonderer sachlicher Gründe getroffen werden. Solche Gründe kommen beispielweise in Betracht bei
   - **a)** außergewöhnlich hohen Kosten der Vollstreckung,
-  - **b)** Entschädigungszahlungen an den Verletzten der Straftat (§ 56a [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)),
+  - **b)** Entschädigungszahlungen an den Verletzten der Straftat (§ 56a [IRG](../../laws/germany/irg.md)),
   - **c)** Kulturgütern, die nicht dem Gesetz zum Schutz deutschen Kulturgutes gegen Abwanderung unterliegen und
   - **d)** entsprechender Praxis des ersuchenden Mitgliedstaats.
 
@@ -2202,13 +2202,13 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(2)** Wurden mehrere Mitgliedstaaten um Vollstreckungshilfe ersucht, informiert die Vollstreckungsbehörde die zuständigen Behörden der anderen betroffenen Mitgliedstaaten unverzüglich, sobald sie davon Kenntnis erlangt hat, dass eine Anordnung der Einziehung oder des Verfalls in einem ersuchten Staat ganz oder teilweise vollstreckt wurde. Anzugeben ist auch, in Höhe welchen Betrages noch nicht vollstreckt wurde.
 
-- **(3)** Eine Rücknahme des Ersuchens nach § 90 Absatz 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) ist unverzüglich gegenüber der zuständigen Behörde des ersuchten Mitgliedstaats zu erklären und kommt auch in Betracht, wenn diesem die Vollstreckung aus anderen Gründen entzogen werden soll.
+- **(3)** Eine Rücknahme des Ersuchens nach § 90 Absatz 2 [IRG](../../laws/germany/irg.md) ist unverzüglich gegenüber der zuständigen Behörde des ersuchten Mitgliedstaats zu erklären und kommt auch in Betracht, wenn diesem die Vollstreckung aus anderen Gründen entzogen werden soll.
 
-- Nummer 192 Vereinbarung über eine Vollstreckung des Wertersatzes (§ 90 Absatz 3 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 192 Vereinbarung über eine Vollstreckung des Wertersatzes (§ 90 Absatz 3 [IRG](../../laws/germany/irg.md))
 
-- Die Vollstreckungsbehörde prüft erforderlichenfalls die Möglichkeit, mit der zuständigen Behörde des ersuchten Mitgliedstaats eine Einigung über eine Vollstreckung des Wertersatzes nach § 90 Absatz 3 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) zu erzielen.
+- Die Vollstreckungsbehörde prüft erforderlichenfalls die Möglichkeit, mit der zuständigen Behörde des ersuchten Mitgliedstaats eine Einigung über eine Vollstreckung des Wertersatzes nach § 90 Absatz 3 [IRG](../../laws/germany/irg.md) zu erzielen.
 
-- Nummer 193 Vereinbarung über die Verwertung, Herausgabe und Aufteilung des abgeschöpften Vermögens (§ 90 Absatz 4 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 193 Vereinbarung über die Verwertung, Herausgabe und Aufteilung des abgeschöpften Vermögens (§ 90 Absatz 4 [IRG](../../laws/germany/irg.md))
 
 - Nummer 74b Absatz 1 Satz 2 findet entsprechende Anwendung.
 
@@ -2218,25 +2218,25 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Nummer 194 Anwendungsbereich; anzuwendende Vorschriften
 
-- Dieser Unterabschnitt gilt für ein- und ausgehende Ersuchen nach Maßgabe des Rahmenbeschlusses Sicherstellung<sup>6</sup>. Anzuwenden sind die §§ 94 bis 97 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect). Ersuchen um Durchsuchung, Beschlagnahme und Herausgabe nach Nummer 114 bleiben unberührt.
+- Dieser Unterabschnitt gilt für ein- und ausgehende Ersuchen nach Maßgabe des Rahmenbeschlusses Sicherstellung<sup>6</sup>. Anzuwenden sind die §§ 94 bis 97 [IRG](../../laws/germany/irg.md). Ersuchen um Durchsuchung, Beschlagnahme und Herausgabe nach Nummer 114 bleiben unberührt.
 
 ##### Unterabschnitt 1 Eingehende Ersuchen
 
-- Nummer 195 Aufschub der Bewilligung von Maßnahmen (§ 94 Absatz 3 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- Nummer 195 Aufschub der Bewilligung von Maßnahmen (§ 94 Absatz 3 [IRG](../../laws/germany/irg.md))
 
-- **(1)** Der Aufschub der Bewilligung von Maßnahmen nach § 94 Absatz 3 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) wird der zuständigen Behörde des ersuchenden Mitgliedstaats unverzüglich unter Angabe von Gründen und, soweit möglich, der voraussichtlichen Dauer des Aufschubs mitgeteilt.
+- **(1)** Der Aufschub der Bewilligung von Maßnahmen nach § 94 Absatz 3 [IRG](../../laws/germany/irg.md) wird der zuständigen Behörde des ersuchenden Mitgliedstaats unverzüglich unter Angabe von Gründen und, soweit möglich, der voraussichtlichen Dauer des Aufschubs mitgeteilt.
 
 - **(2)** Sobald der Grund für den Aufschub nicht mehr besteht, trifft die Staatsanwaltschaft unverzüglich die erforderlichen Maßnahmen, insbesondere durch Einholung erforderlicher richterlicher Beschlüsse. Die zuständige Behörde des ersuchenden Mitgliedstaats wird hiervon unterrichtet.
 
 - Nummer 196 Dauer und Aufhebung von Sicherstellungsmaßnahmen
 
-- **(1)** Die Bewilligungsbehörde kann nach den Umständen des Einzelfalles angemessene Bedingungen festlegen, um die Dauer von Sicherstellungsmaßnahmen zu begrenzen. Zuvor ist der zuständigen Behörde des ersuchenden Mitgliedstaats gegebenenfalls unter Gewährung einer angemessenen Frist Gelegenheit zur Äußerung zu geben. Gegebenenfalls sind die Fristen des § 111b Absatz 3 [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect) zu beachten und die ersuchende Behörde um ergänzende Informationen zum Verfahrensstand und zum Tatverdacht zu bitten, damit geprüft werden kann, ob die Voraussetzungen für eine Aufrechterhaltung der Maßnahme vorliegen.
+- **(1)** Die Bewilligungsbehörde kann nach den Umständen des Einzelfalles angemessene Bedingungen festlegen, um die Dauer von Sicherstellungsmaßnahmen zu begrenzen. Zuvor ist der zuständigen Behörde des ersuchenden Mitgliedstaats gegebenenfalls unter Gewährung einer angemessenen Frist Gelegenheit zur Äußerung zu geben. Gegebenenfalls sind die Fristen des § 111b Absatz 3 [StPO](../../laws/germany/stpo.md) zu beachten und die ersuchende Behörde um ergänzende Informationen zum Verfahrensstand und zum Tatverdacht zu bitten, damit geprüft werden kann, ob die Voraussetzungen für eine Aufrechterhaltung der Maßnahme vorliegen.
 
 - **(2)** Absatz 1 Satz 2 gilt entsprechend, wenn die Aufhebung von Sicherstellungsmaßnahmen beabsichtigt ist.
 
 - Nummer 197 Ablehnung einer Sicherstellungsmaßnahme
 
-- **(1)** Wird ein Ersuchen wegen Unzulässigkeit abgelehnt (§ 96 Satz 2 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)), teilt die Bewilligungsbehörde der zuständigen Behörde des ersuchenden Mitgliedstaats die ablehnende Bewilligungsentscheidung nebst Begründung unverzüglich mit.
+- **(1)** Wird ein Ersuchen wegen Unzulässigkeit abgelehnt (§ 96 Satz 2 [IRG](../../laws/germany/irg.md)), teilt die Bewilligungsbehörde der zuständigen Behörde des ersuchenden Mitgliedstaats die ablehnende Bewilligungsentscheidung nebst Begründung unverzüglich mit.
 
 - **(2)** Absatz 1 gilt entsprechend, wenn die Sicherstellung aus tatsächlichen Gründen wegen Unmöglichkeit abgelehnt wird. Zuvor wird der zuständigen Behörde des ersuchenden Mitgliedstaats gegebenenfalls unter Gewährung einer angemessenen Frist Gelegenheit zur Äußerung gegeben. Unmöglich ist eine Sicherstellungsmaßnahme insbesondere, wenn
   - **a)** der Gegenstand an dem im Ersuchen oder in der Bescheinigung nach Artikel 9 des Rahmenbeschlusses Sicherstellung angegebenen Ort nicht auffindbar ist oder
@@ -2246,7 +2246,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Die zuständige Behörde des ersuchenden Mitgliedstaats ist über die Erledigung des Ersuchens unverzüglich zu unterrichten.
 
-- **(2)** Ferner werden ihr die Einlegung eines Rechtsmittels und die Anrufung des Oberlandesgerichts gemäß § 61 Absatz 1 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) mitgeteilt. Der zuständigen Behörde des ersuchenden Mitgliedstaats wird unter Gewährung einer angemessenen Frist Gelegenheit zur Stellungnahme gegeben. Sie wird über den Ausgang eines Verfahrens nach Satz 1 informiert.
+- **(2)** Ferner werden ihr die Einlegung eines Rechtsmittels und die Anrufung des Oberlandesgerichts gemäß § 61 Absatz 1 [IRG](../../laws/germany/irg.md) mitgeteilt. Der zuständigen Behörde des ersuchenden Mitgliedstaats wird unter Gewährung einer angemessenen Frist Gelegenheit zur Stellungnahme gegeben. Sie wird über den Ausgang eines Verfahrens nach Satz 1 informiert.
 
 ##### Unterabschnitt 2 Ausgehende Ersuchen
 
@@ -2312,7 +2312,7 @@ generated_by: "pipeline/germany/saxony.py"
 | Muster Nummer 23a | Rücklieferungshaftbefehl (zu Nummer 103) |
 | Muster Nummer 24 | Bericht vor Stellung eines Vollstreckungshilfeersuchens (zu Nummer 105) |
 | Muster Nummer 25 | Antrag auf Anhörung der verurteilten Person zu einem Vollstreckungshilfeersuchen (zu Nummer 108 Absatz 1) |
-| Muster Nummer 26 | Antrag an das Oberlandesgericht gemäß § 71 Absatz 4 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) (zu Nummer 109) |
+| Muster Nummer 26 | Antrag an das Oberlandesgericht gemäß § 71 Absatz 4 [IRG](../../laws/germany/irg.md) (zu Nummer 109) |
 | Muster Nummer 27 | Vorlage weiterer Vollstreckungshilfeunterlagen (zu Nummer 112) |
 | Muster Nummer 28 | Ersuchen um Durchsuchung, Beschlagnahme und Herausgabe (zu Nummer 114 Absatz 1) |
 | Muster Nummer 29 | Ersuchen um Herausgabe von Gegenständen (zu Nummer 114 Absatz 1) |
@@ -2349,11 +2349,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## Anhang I Deutsche Vorschriften
 
-- **Nummer 1** [Gesetz über die internationale Rechtshilfe in Strafsachen](https://www.revosax.sachsen.de/federal_laws/251/redirect) ([IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect))
+- **Nummer 1** [Gesetz über die internationale Rechtshilfe in Strafsachen](../../laws/germany/irg.md) ([IRG](../../laws/germany/irg.md))
 
-- **Nummer 2** Gesetz zur Ausführung des Übereinkommens vom 21. März 1983 über die Überstellung verurteilter Personen ([ÜAG](https://www.revosax.sachsen.de/federal_laws/1008/redirect))
+- **Nummer 2** Gesetz zur Ausführung des Übereinkommens vom 21. März 1983 über die Überstellung verurteilter Personen ([ÜAG](../../laws/germany/_ag.md))
 
-- **Nummer 3** [Gesetz über die Konsularbeamten, ihre Aufgaben und Befugnisse](https://www.revosax.sachsen.de/federal_laws/265/redirect) (Auszug)
+- **Nummer 3** [Gesetz über die Konsularbeamten, ihre Aufgaben und Befugnisse](../../laws/germany/konsg.md) (Auszug)
 
 - **Nummer 4** Zuständigkeitsvereinbarung 2004
 
@@ -2363,7 +2363,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Nummer 1
 
-- [Gesetz über die internationale Rechtshilfe in Strafsachen](https://www.revosax.sachsen.de/federal_laws/251/redirect)
+- [Gesetz über die internationale Rechtshilfe in Strafsachen](../../laws/germany/irg.md)
 
 - Inhaltsübersicht
 
@@ -2634,7 +2634,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Ein Ausländer, der in einem ausländischen Staat wegen einer Tat, die dort mit Strafe bedroht ist, verfolgt wird oder verurteilt worden ist, kann diesem Staat auf Ersuchen einer zuständigen Stelle zur Verfolgung oder zur Vollstreckung einer wegen der Tat verhängten Strafe oder sonstigen Sanktion ausgeliefert werden.
 - **(2)** Ein Ausländer, der in einem ausländischen Staat wegen einer Tat, die dort mit Strafe bedroht ist, verurteilt worden ist, kann einem anderen ausländischen Staat, der die Vollstreckung übernommen hat, auf Ersuchen einer zuständigen Stelle dieses Staates zur Vollstreckung einer wegen der Tat verhängten Strafe oder sonstigen Sanktion ausgeliefert werden.
-- **(3)** Ausländer im Sinne dieses Gesetzes sind Personen, die nicht Deutsche im Sinne des Artikels 116 Absatz 1 des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) sind.
+- **(3)** Ausländer im Sinne dieses Gesetzes sind Personen, die nicht Deutsche im Sinne des Artikels 116 Absatz 1 des [Grundgesetzes](../../laws/germany/gg.md) sind.
 
 #### § 3 Auslieferung zur Verfolgung oder zur Vollstreckung
 
@@ -2668,7 +2668,7 @@ generated_by: "pipeline/germany/saxony.py"
 #### § 9 Konkurrierende Gerichtsbarkeit
 
 - Ist für die Tat auch die deutsche Gerichtsbarkeit begründet, so ist die Auslieferung nicht zulässig, wenn
-  - **1.** ein Gericht oder eine Behörde im Geltungsbereich dieses Gesetzes gegen den Verfolgten wegen der Tat ein Urteil oder eine Entscheidung mit entsprechender Rechtswirkung erlassen, die Eröffnung des Hauptverfahrens abgelehnt (§ 204 der Strafprozeßordnung), einen Antrag auf Erhebung der öffentlichen Klage verworfen (§ 174 der Strafprozeßordnung), das Verfahren nach Erfüllung von Auflagen und Weisungen eingestellt (§ 153a der [Strafprozeßordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect)) oder nach Jugendstrafrecht von der Verfolgung abgesehen oder das Verfahren eingestellt hat (§§ 45, 47 des [Jugendgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/255/redirect)) oder
+  - **1.** ein Gericht oder eine Behörde im Geltungsbereich dieses Gesetzes gegen den Verfolgten wegen der Tat ein Urteil oder eine Entscheidung mit entsprechender Rechtswirkung erlassen, die Eröffnung des Hauptverfahrens abgelehnt (§ 204 der Strafprozeßordnung), einen Antrag auf Erhebung der öffentlichen Klage verworfen (§ 174 der Strafprozeßordnung), das Verfahren nach Erfüllung von Auflagen und Weisungen eingestellt (§ 153a der [Strafprozeßordnung](../../laws/germany/stpo.md)) oder nach Jugendstrafrecht von der Verfolgung abgesehen oder das Verfahren eingestellt hat (§§ 45, 47 des [Jugendgerichtsgesetzes](../../laws/germany/jgg.md)) oder
   - **2.** die Verfolgung oder Vollstreckung nach deutschem Recht verjährt oder auf Grund eines deutschen Straffreiheitsgesetzes ausgeschlossen ist.
 
 #### § 9a Auslieferung und Verfahren vor internationalen Strafgerichtshöfen
@@ -2741,11 +2741,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 18 Fahndungsmaßnahmen
 
-- Liegt ein Auslieferungsersuchen vor und ist der Aufenthalt des Verfolgten nicht bekannt, so können die erforderlichen Maßnahmen zur Feststellung des Aufenthaltes und zur Festnahme des Verfolgten ergriffen werden. Zur Anordnung einzelner Fahndungsmaßnahmen bedarf es keines gesonderten Ersuchens. Zuständig für die Ausschreibung zur Festnahme ist die Staatsanwaltschaft bei dem Oberlandesgericht. Die Vorschriften des Abschnitts 9a der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) sind entsprechend anwendbar.
+- Liegt ein Auslieferungsersuchen vor und ist der Aufenthalt des Verfolgten nicht bekannt, so können die erforderlichen Maßnahmen zur Feststellung des Aufenthaltes und zur Festnahme des Verfolgten ergriffen werden. Zur Anordnung einzelner Fahndungsmaßnahmen bedarf es keines gesonderten Ersuchens. Zuständig für die Ausschreibung zur Festnahme ist die Staatsanwaltschaft bei dem Oberlandesgericht. Die Vorschriften des Abschnitts 9a der [Strafprozessordnung](../../laws/germany/stpo.md) sind entsprechend anwendbar.
 
 #### § 19 Vorläufige Festnahme
 
-- Liegen die Voraussetzungen eines Auslieferungshaftbefehls vor, so sind die Staatsanwaltschaft und die Beamten des Polizeidienstes zur vorläufigen Festnahme befugt. Unter den Voraussetzungen des § 127 Abs. 1 Satz 1 der [Strafprozeßordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) ist jedermann zur vorläufigen Festnahme berechtigt.
+- Liegen die Voraussetzungen eines Auslieferungshaftbefehls vor, so sind die Staatsanwaltschaft und die Beamten des Polizeidienstes zur vorläufigen Festnahme befugt. Unter den Voraussetzungen des § 127 Abs. 1 Satz 1 der [Strafprozeßordnung](../../laws/germany/stpo.md) ist jedermann zur vorläufigen Festnahme berechtigt.
 
 #### § 20 Bekanntgabe
 
@@ -2787,16 +2787,16 @@ generated_by: "pipeline/germany/saxony.py"
 #### § 25 Aussetzung des Vollzugs des Auslieferungshaftbefehls
 
 - **(1)** Das Oberlandesgericht kann den Vollzug des Auslieferungshaftbefehls aussetzen, wenn weniger einschneidende Maßnahmen die Gewähr bieten, daß der Zweck der vorläufigen Auslieferungshaft oder der Auslieferungshaft auch durch sie erreicht wird.
-- **(2)** § 116 Abs. 1 Satz 2, Abs. 4, §§ 116a, 123 und 124 Abs. 1, Abs. 2 Satz 1, Abs. 3 der [Strafprozeßordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) sowie § 72 Abs. 1, 4 Satz 1 des [Jugendgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/255/redirect) gelten entsprechend.
+- **(2)** § 116 Abs. 1 Satz 2, Abs. 4, §§ 116a, 123 und 124 Abs. 1, Abs. 2 Satz 1, Abs. 3 der [Strafprozeßordnung](../../laws/germany/stpo.md) sowie § 72 Abs. 1, 4 Satz 1 des [Jugendgerichtsgesetzes](../../laws/germany/jgg.md) gelten entsprechend.
 
 #### § 26 Haftprüfung
 
 - **(1)** Befindet sich der Verfolgte in Auslieferungshaft, so entscheidet das Oberlandesgericht über deren Fortdauer, wenn der Verfolgte seit dem Tag der Ergreifung, der vorläufigen Festnahme oder der letzten Entscheidung über die Fortdauer der Haft insgesamt zwei Monate zum Zweck der Auslieferung in Haft ist. Die Haftprüfung wird jeweils nach zwei Monaten wiederholt. Das Oberlandesgericht kann anordnen, daß die Haftprüfung innerhalb einer kürzeren Frist vorgenommen wird.
-- **(2)** Befindet sich der Verfolgte in vorläufiger Auslieferungshaft oder in einstweiliger Unterbringung in einem Erziehungsheim (§ 71 Abs. 2 des [Jugendgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/255/redirect)), so gilt Absatz 1 entsprechend.
+- **(2)** Befindet sich der Verfolgte in vorläufiger Auslieferungshaft oder in einstweiliger Unterbringung in einem Erziehungsheim (§ 71 Abs. 2 des [Jugendgerichtsgesetzes](../../laws/germany/jgg.md)), so gilt Absatz 1 entsprechend.
 
 #### § 27 Vollzug der Haft
 
-- **(1)** Für den Vollzug der vorläufigen Auslieferungshaft, der Auslieferungshaft und der Haft auf Grund einer Anordnung des Richters beim Amtsgericht gelten die Vorschriften über den Vollzug der Untersuchungshaft sowie § 119 der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) entsprechend.
+- **(1)** Für den Vollzug der vorläufigen Auslieferungshaft, der Auslieferungshaft und der Haft auf Grund einer Anordnung des Richters beim Amtsgericht gelten die Vorschriften über den Vollzug der Untersuchungshaft sowie § 119 der [Strafprozessordnung](../../laws/germany/stpo.md) entsprechend.
 - **(2)** Die Staatsanwaltschaft bei dem Oberlandesgericht bestimmt die Anstalt, in welcher der Verfolgte zu verwahren ist.
 - **(3)** Die richterlichen Verfügungen trifft der Vorsitzende des zuständigen Senats des Oberlandesgerichts.
 
@@ -2879,7 +2879,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Gegenstände, deren Herausgabe an einen ausländischen Staat in Betracht kommt, können, auch schon vor Eingang des Auslieferungsersuchens, beschlagnahmt oder sonst sichergestellt werden. Zu diesem Zweck kann auch eine Durchsuchung vorgenommen werden.
 - **(2)** Ist noch kein Oberlandesgericht mit dem Auslieferungsverfahren befaßt, so werden die Beschlagnahme und die Durchsuchung zunächst von dem Amtsgericht angeordnet, in dessen Bezirk die Handlungen vorzunehmen sind.
-- **(3)** Bei Gefahr im Verzug sind die Staatsanwaltschaft und ihre Ermittlungspersonen (§ 152 des [Gerichtsverfassungsgesetzes](https://www.revosax.sachsen.de/federal_laws/218/redirect)) befugt, die Beschlagnahme und die Durchsuchung anzuordnen.
+- **(3)** Bei Gefahr im Verzug sind die Staatsanwaltschaft und ihre Ermittlungspersonen (§ 152 des [Gerichtsverfassungsgesetzes](../../laws/germany/gvg.md)) befugt, die Beschlagnahme und die Durchsuchung anzuordnen.
 
 #### § 40 Beistand
 
@@ -2888,7 +2888,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **1.** wegen der Schwierigkeit der Sach- oder Rechtslage die Mitwirkung eines Beistandes geboten erscheint, bei Verfahren nach Abschnitt 2 des Achten Teils insbesondere bei Zweifeln, ob die Voraussetzungen der §§ 80 und 81 Nummer 4 vorliegen,
   - **2.** ersichtlich ist, daß der Verfolgte seine Rechte nicht selbst hinreichend wahrnehmen kann, oder
   - **3.** der Verfolgte noch nicht achtzehn Jahre alt ist.
-- **(3)** Die Vorschriften des 11. Abschnittes des I. Buches der [Strafprozeßordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) mit Ausnahme der §§ 140, 141 Abs. 1 bis 3 und § 142 Abs. 2 gelten entsprechend.
+- **(3)** Die Vorschriften des 11. Abschnittes des I. Buches der [Strafprozeßordnung](../../laws/germany/stpo.md) mit Ausnahme der §§ 140, 141 Abs. 1 bis 3 und § 142 Abs. 2 gelten entsprechend.
 
 #### § 41 Vereinfachte Auslieferung
 
@@ -2964,11 +2964,11 @@ generated_by: "pipeline/germany/saxony.py"
   - **2.** das ausländische Erkenntnis in einem Verfahren ergangen ist, welches mit der Europäischen Konvention vom 4. November 1950 zum Schutz der Menschenrechte und Grundfreiheiten einschließlich ihrer Zusatzprotokolle, soweit sie für die Bundesrepublik Deutschland in Kraft getreten sind, im Einklang steht,
   - **3.** auch nach deutschem Recht, ungeachtet etwaiger Verfahrenshindernisse und gegebenenfalls nach sinngemäßer Umstellung des Sachverhalts, wegen der Tat, die dem ausländischen Erkenntnis zugrunde liegt,
     - **a)** eine Strafe, eine Maßregel der Besserung und Sicherung oder eine Geldbuße hätte verhängt werden können oder
-    - **b)** in Fällen, in denen eine Anordnung des Verfalls oder der Einziehung vollstreckt werden soll, eine derartige Anordnung, ungeachtet der Vorschrift des § 73 Absatz 1 Satz 2 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect), hätte getroffen werden können,
-  - **4.** keine Entscheidung der in § 9 Nummer 1 genannten Art ergangen ist, es sei denn, in Fällen, in denen eine Anordnung des Verfalls oder der Einziehung vollstreckt werden soll, könnte eine solche Anordnung entsprechend § 76a des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) selbständig angeordnet werden, und
+    - **b)** in Fällen, in denen eine Anordnung des Verfalls oder der Einziehung vollstreckt werden soll, eine derartige Anordnung, ungeachtet der Vorschrift des § 73 Absatz 1 Satz 2 des [Strafgesetzbuchs](../../laws/germany/stgb.md), hätte getroffen werden können,
+  - **4.** keine Entscheidung der in § 9 Nummer 1 genannten Art ergangen ist, es sei denn, in Fällen, in denen eine Anordnung des Verfalls oder der Einziehung vollstreckt werden soll, könnte eine solche Anordnung entsprechend § 76a des [Strafgesetzbuchs](../../laws/germany/stgb.md) selbständig angeordnet werden, und
   - **5.** die Vollstreckung nicht nach deutschem Recht verjährt ist oder bei sinngemäßer Umstellung des Sachverhalts verjährt wäre; ungeachtet dessen ist die Vollstreckung einer Anordnung des Verfalls oder der Einziehung zulässig, wenn
     - **a)** für die der Anordnung zugrunde liegende Tat deutsches Strafrecht nicht gilt oder
-    - **b)** eine solche Anordnung, gegebenenfalls bei sinngemäßer Umstellung des Sachverhalts, nach § 76a Absatz 2 Nummer 1 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) erfolgen könnte.
+    - **b)** eine solche Anordnung, gegebenenfalls bei sinngemäßer Umstellung des Sachverhalts, nach § 76a Absatz 2 Nummer 1 des [Strafgesetzbuchs](../../laws/germany/stgb.md) erfolgen könnte.
 - **(2)** Ist in einem ausländischen Staat eine freiheitsentziehende Sanktion verhängt worden und hält die verurteilte Person sich dort auf, so ist die Vollstreckung ferner nur zulässig, wenn sich die verurteilte Person nach Belehrung zu Protokoll eines Richters des ausländischen Staates oder eines zur Beurkundung von Willenserklärungen ermächtigten deutschen Berufskonsularbeamten damit einverstanden erklärt hat. Das Einverständnis kann nicht widerrufen werden.
 - **(3)** Die Vollstreckung einer freiheitsentziehenden Sanktion, die gegen eine Person mit deutscher Staatsangehörigkeit in einem ausländischen Staat verhängt worden ist, kann abweichend von Absatz 1 Nummer 2 bis 5 unter Beachtung der Interessen der verurteilten Person ausnahmsweise für zulässig erklärt werden, wenn die verurteilte Person dies beantragt hat. Der Antrag der verurteilten Person nach Satz 1 ist zu Protokoll eines Richters oder, wenn die verurteilte Person im Ausland festgehalten wird, zu Protokoll eines zur Beurkundung von Willenserklärungen ermächtigten deutschen Berufskonsularbeamten zu erklären. Der Antrag kann nicht zurückgenommen werden. Die verurteilte Person ist zuvor über die Rechtsfolgen ihres Antrags und darüber zu belehren, dass dieser nicht zurückgenommen werden kann. Liegen die in Absatz 1 Nummer 3 genannten Voraussetzungen nicht vor, so beträgt das Höchstmaß bei der Umwandlung der Sanktion nach § 54 Absatz 1 zwei Jahre Freiheitsentzug.
 - **(4)** Sieht das im Geltungsbereich dieses Gesetzes geltende Recht Sanktionen, die der im ausländischen Staat verhängten Sanktion ihrer Art nach entsprechen, nicht vor, so ist die Vollstreckung nicht zulässig.
@@ -2976,7 +2976,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **a)** dem Dritten wurde keine ausreichende Gelegenheit gegeben, seine Rechte geltend zu machen, oder
   - **b)** die Entscheidung ist unvereinbar mit einer im Geltungsbereich dieses Gesetzes getroffenen zivilrechtlichen Entscheidung in derselben Sache, oder
   - **c)** die Entscheidung bezieht sich auf Rechte Dritter an einem im Bundesgebiet belegenen Grundstück oder Grundstücksrecht; zu den Rechten Dritter gehören auch Vormerkungen.
-- **(6)** Der Entzug oder die Aussetzung eines Rechts, ein Verbot sowie der Verlust einer Fähigkeit werden auf den Geltungsbereich dieses Gesetzes erstreckt, wenn eine nach Artikel 59 Abs. 2 des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) durch Gesetz gebilligte völkerrechtliche Vereinbarung dies vorsieht.
+- **(6)** Der Entzug oder die Aussetzung eines Rechts, ein Verbot sowie der Verlust einer Fähigkeit werden auf den Geltungsbereich dieses Gesetzes erstreckt, wenn eine nach Artikel 59 Abs. 2 des [Grundgesetzes](../../laws/germany/gg.md) durch Gesetz gebilligte völkerrechtliche Vereinbarung dies vorsieht.
 
 #### § 50 Sachliche Zuständigkeit
 
@@ -3001,7 +3001,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **1.** wegen der Schwierigkeit der Sach- oder Rechtslage die Mitwirkung eines Beistands geboten erscheint,
   - **2.** ersichtlich ist, daß die verurteilte Person ihre Rechte nicht selbst hinreichend wahrnehmen kann, oder
   - **3.** die verurteilte Person sich außerhalb des Geltungsbereichs dieses Gesetzes in Haft befindet und Zweifel bestehen, ob sie ihre Rechte selbst hinreichend wahrnehmen kann.
-- **(3)** Die Vorschriften des 11. Abschnittes des I. Buches der [Strafprozeßordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) mit Ausnahme der §§ 140, 141 Abs. 1 bis 3 und § 142 Abs. 2 gelten entsprechend.
+- **(3)** Die Vorschriften des 11. Abschnittes des I. Buches der [Strafprozeßordnung](../../laws/germany/stpo.md) mit Ausnahme der §§ 140, 141 Abs. 1 bis 3 und § 142 Abs. 2 gelten entsprechend.
 
 #### § 54 Umwandlung der ausländischen Sanktion
 
@@ -3011,9 +3011,9 @@ generated_by: "pipeline/germany/saxony.py"
 - **(2)** Bei der Umwandlung einer Geldstrafe oder einer Geldbuße wird der in ausländischer Währung berechnete Geldbetrag nach dem im Zeitpunkt des ausländischen Erkenntnisses maßgeblichen Kurswert in Euro umgerechnet.
 - **(2a)** Soweit eine Anordnung des Verfalls oder der Einziehung, die einen bestimmten Gegenstand betrifft, umzuwandeln ist, bezieht sich die Erklärung der Vollstreckbarkeit auf diesen Gegenstand. Statt auf den bestimmten Gegenstand kann sich die Erklärung der Vollstreckbarkeit auch auf einen dem Wert des Gegenstandes entsprechenden Geldbetrag beziehen, wenn
   - **1.** der ausländische Staat darum ersucht hat und
-  - **2.** die Voraussetzungen des § 76 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) in entsprechender Anwendung vorliegen.
+  - **2.** die Voraussetzungen des § 76 des [Strafgesetzbuchs](../../laws/germany/stgb.md) in entsprechender Anwendung vorliegen.
 - Ist die Anordnung des Verfalls oder der Einziehung dem Wert nach bestimmt, ist Absatz 2 entsprechend anzuwenden.
-- **(3)** Bei der Umwandlung einer gegen einen Jugendlichen oder einen Heranwachsenden verhängten Sanktion gelten die Vorschriften des [Jugendgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/255/redirect) entsprechend.
+- **(3)** Bei der Umwandlung einer gegen einen Jugendlichen oder einen Heranwachsenden verhängten Sanktion gelten die Vorschriften des [Jugendgerichtsgesetzes](../../laws/germany/jgg.md) entsprechend.
 - **(4)** Auf die festzusetzende Sanktion sind der Teil der Sanktion, der in einem ausländischen Staat gegen die verurteilte Person wegen der Tat bereits vollstreckt worden ist, sowie nach § 58 erlittene Haft anzurechnen. Ist die Anrechnung bei der Entscheidung über die Vollstreckbarkeit unterblieben oder treten danach die Voraussetzungen für die Anrechnung ein, so ist die Entscheidung zu ergänzen.
 
 #### § 54a Vollstreckung langer freiheitsentziehender Sanktionen
@@ -3028,14 +3028,14 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Über die Vollstreckbarkeit entscheidet das Landgericht durch Beschluß. Soweit das ausländische Erkenntnis für vollstreckbar erklärt wird, sind das Erkenntnis sowie Art und Höhe der zu vollstreckenden Sanktion in der Entscheidungsformel anzugeben.
 - **(2)** Gegen den Beschluß des Landgerichts können die Staatsanwaltschaft bei dem Landgericht, die verurteilte Person und Dritte, die für den Fall der Vollstreckung von ausländischen Anordnungen des Verfalls oder der Einziehung Rechte an einem Gegenstand geltend gemacht haben, sofortige Beschwerde einlegen. Für das weitere Verfahren gilt § 42 entsprechend.
-- **(3)** Die rechtskräftigen Entscheidungen des Gerichts sind dem Bundeszentralregister durch Übersendung einer Ausfertigung mitzuteilen. Dies gilt nicht, soweit die in dem ausländischen Erkenntnis verhängte Sanktion in eine Geldbuße umgewandelt worden ist oder die rechtskräftige Entscheidung ausschließlich eine Anordnung des Verfalls oder der Einziehung zum Gegenstand hatte. Ist das ausländische Erkenntnis im Bundeszentralregister einzutragen, so ist die Entscheidung über die Vollstreckbarkeit bei der Eintragung zu vermerken. Die §§ 12 bis 16 des [Bundeszentralregistergesetzes](https://www.revosax.sachsen.de/federal_laws/123/redirect) gelten entsprechend.
+- **(3)** Die rechtskräftigen Entscheidungen des Gerichts sind dem Bundeszentralregister durch Übersendung einer Ausfertigung mitzuteilen. Dies gilt nicht, soweit die in dem ausländischen Erkenntnis verhängte Sanktion in eine Geldbuße umgewandelt worden ist oder die rechtskräftige Entscheidung ausschließlich eine Anordnung des Verfalls oder der Einziehung zum Gegenstand hatte. Ist das ausländische Erkenntnis im Bundeszentralregister einzutragen, so ist die Entscheidung über die Vollstreckbarkeit bei der Eintragung zu vermerken. Die §§ 12 bis 16 des [Bundeszentralregistergesetzes](../../laws/germany/bzrg.md) gelten entsprechend.
 
 #### § 56 Bewilligung der Rechtshilfe
 
 - **(1)** Die Rechtshilfe darf nur bewilligt werden, wenn das ausländische Erkenntnis für vollstreckbar erklärt worden ist.
 - **(2)** Die Entscheidung über die Bewilligung der Rechtshilfe ist dem Bundeszentralregister mitzuteilen. § 55 Abs. 3 Satz 2 bis 4 gilt entsprechend.
 - **(3)** Wird die Vollstreckung einer Geld- oder Freiheitsstrafe bewilligt, darf die Tat nach deutschem Recht nicht mehr verfolgt werden.
-- **(4)** Die Bewilligung der Vollstreckung einer Anordnung des Verfalls oder der Einziehung steht der rechtskräftigen Anordnung und Entscheidung im Sinne der §§ 73, 74 des [Strafgesetzbuches](https://www.revosax.sachsen.de/federal_laws/372/redirect) gleich. § 439 der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) gilt entsprechend.
+- **(4)** Die Bewilligung der Vollstreckung einer Anordnung des Verfalls oder der Einziehung steht der rechtskräftigen Anordnung und Entscheidung im Sinne der §§ 73, 74 des [Strafgesetzbuches](../../laws/germany/stgb.md) gleich. § 439 der [Strafprozessordnung](../../laws/germany/stpo.md) gilt entsprechend.
 
 #### § 56a Entschädigung der verletzten Person
 
@@ -3045,7 +3045,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **3.** die verletzte Person glaubhaft macht, dass der Vollstreckungstitel den Schadenersatz aus der der Anordnung des Verfalls zugrunde liegenden Straftat umfasst und
   - **4.** die verletzte Person glaubhaft macht, dass sie durch die Vollstreckung aus dem Titel ihre Befriedigung nicht vollständig erlangen könne.
 - Die Entschädigung ist gegen Abtretung des Anspruchs auf Schadenersatz in entsprechender Höhe zu leisten.
-- **(2)** Eine Entschädigung wird nicht gewährt, wenn die Rechte der verletzten Person gemäß § 73e Absatz 1 Satz 2 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) fortbestehen.
+- **(2)** Eine Entschädigung wird nicht gewährt, wenn die Rechte der verletzten Person gemäß § 73e Absatz 1 Satz 2 des [Strafgesetzbuchs](../../laws/germany/stgb.md) fortbestehen.
 - **(3)** Der Umfang der Entschädigung ist durch den der deutschen Staatskasse verbleibenden Erlös des aus der Anordnung des Verfalls im Inland vollstreckten Vermögenswertes begrenzt. Haben mehrere Verletzte einen Antrag gemäß Absatz 1 gestellt, so bestimmt sich deren Entschädigung nach der Reihenfolge ihrer Anträge. Gehen mehrere Anträge am gleichen Tag ein und reicht der Erlös nicht zur Entschädigung dieser Personen aus, sind sie anteilig nach der Höhe ihrer Schadenersatzansprüche zu entschädigen.
 - **(4)** Der Antrag ist an die zuständige Vollstreckungsbehörde zu richten. Er kann abgelehnt werden, wenn sechs Monate nach Beendigung der Vollstreckung in den Vermögenswert, aus dem die Entschädigung geleistet werden könnte, vergangen sind. Die Vollstreckungsbehörde kann angemessene Fristen setzen, binnen deren die verletzte Person erforderliche Unterlagen beizubringen hat.
 - **(5)** Gegen die Entscheidung der Vollstreckungsbehörde ist der Rechtsweg zu den Zivilgerichten eröffnet.
@@ -3053,13 +3053,13 @@ generated_by: "pipeline/germany/saxony.py"
 #### § 56b Vereinbarung über die Verwertung, Herausgabe und Aufteilung des abgeschöpften Vermögens
 
 - **(1)** Die für die Bewilligung zuständige Behörde kann mit der zuständigen Behörde des ausländischen Staates für den Einzelfall eine Vereinbarung über die Verwertung, Herausgabe und Aufteilung der aus der Vollstreckung einer Anordnung des Verfalls oder der Einziehung stammenden Vermögenswerte treffen, soweit die Gegenseitigkeit zugesichert ist.
-- **(2)** Vereinbarungen, die sich auf nationales Kulturgut nach § 6 Absatz 1 Nummer 1 des [Kulturgutschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/1009/redirect) vom 31. Juli 2016 (BGBl. I S. 1914) beziehen, bedürfen der Einwilligung der für Kultur und Medien zuständigen obersten Bundesbehörde.
+- **(2)** Vereinbarungen, die sich auf nationales Kulturgut nach § 6 Absatz 1 Nummer 1 des [Kulturgutschutzgesetzes](../../laws/germany/kgsg.md) vom 31. Juli 2016 (BGBl. I S. 1914) beziehen, bedürfen der Einwilligung der für Kultur und Medien zuständigen obersten Bundesbehörde.
 
 #### § 57 Vollstreckung
 
-- **(1)** Nach Bewilligung der Rechtshilfe führt die nach § 50 Satz 2 zuständige Staatsanwaltschaft als Vollstreckungsbehörde die Vollstreckung durch, soweit der ausländische Staat mit der Vollstreckung einverstanden ist. Die Zuständigkeit für die Vollstreckung einer Sanktion, die in eine nach dem [Jugendgerichtsgesetz](https://www.revosax.sachsen.de/federal_laws/255/redirect) zulässige Sanktion umgewandelt worden ist, richtet sich nach den Bestimmungen des [Jugendgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/255/redirect).
-- **(2)** Die Vollstreckung des Restes einer freiheitsentziehenden Sanktion kann zur Bewährung ausgesetzt werden. Die Vorschriften des [Strafgesetzbuches](https://www.revosax.sachsen.de/federal_laws/372/redirect) gelten entsprechend. 3Würde bei zeitiger Freiheitsstrafe der Zeitraum, nach dem zwei Drittel der Strafe verbüßt sind, mehr als 15 Jahre betragen, findet zusätzlich § 57a des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) mit Ausnahme von Absatz 1 Satz 1 Nummer 2 entsprechend Anwendung.
-- **(3)** Die Entscheidung nach Absatz 2 und die nachträglichen Entscheidungen, die sich auf eine Strafaussetzung zur Bewährung beziehen, trifft das nach § 462a Abs. 1 Satz 1 und 2 der [Strafprozeßordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) zuständige Gericht oder, falls eine Zuständigkeit nach dieser Vorschrift nicht begründet ist, das für die Entscheidung nach § 50 zuständige Gericht.
+- **(1)** Nach Bewilligung der Rechtshilfe führt die nach § 50 Satz 2 zuständige Staatsanwaltschaft als Vollstreckungsbehörde die Vollstreckung durch, soweit der ausländische Staat mit der Vollstreckung einverstanden ist. Die Zuständigkeit für die Vollstreckung einer Sanktion, die in eine nach dem [Jugendgerichtsgesetz](../../laws/germany/jgg.md) zulässige Sanktion umgewandelt worden ist, richtet sich nach den Bestimmungen des [Jugendgerichtsgesetzes](../../laws/germany/jgg.md).
+- **(2)** Die Vollstreckung des Restes einer freiheitsentziehenden Sanktion kann zur Bewährung ausgesetzt werden. Die Vorschriften des [Strafgesetzbuches](../../laws/germany/stgb.md) gelten entsprechend. 3Würde bei zeitiger Freiheitsstrafe der Zeitraum, nach dem zwei Drittel der Strafe verbüßt sind, mehr als 15 Jahre betragen, findet zusätzlich § 57a des [Strafgesetzbuchs](../../laws/germany/stgb.md) mit Ausnahme von Absatz 1 Satz 1 Nummer 2 entsprechend Anwendung.
+- **(3)** Die Entscheidung nach Absatz 2 und die nachträglichen Entscheidungen, die sich auf eine Strafaussetzung zur Bewährung beziehen, trifft das nach § 462a Abs. 1 Satz 1 und 2 der [Strafprozeßordnung](../../laws/germany/stpo.md) zuständige Gericht oder, falls eine Zuständigkeit nach dieser Vorschrift nicht begründet ist, das für die Entscheidung nach § 50 zuständige Gericht.
 - **(4)** Die Vollstreckung der umgewandelten Sanktion richtet sich nach den Vorschriften, die auf eine entsprechende in der Bundesrepublik Deutschland verhängte Sanktion anwendbar wären.
 - **(5)** Die Vollstreckung eines Geldbetrages ist einzustellen oder zu beschränken, wenn die verurteilte Person eine Urkunde vorlegt, aus der sich ergibt, dass der Geldbetrag in einem anderen Staat vollstreckt wurde oder dies der Vollstreckungsbehörde auf andere Weise bekannt wird.
 - **(6)** Von der Vollstreckung ist abzusehen, wenn eine zuständige Stelle des ausländischen Staates mitteilt, daß die Voraussetzungen für die Vollstreckung entfallen sind.
@@ -3075,7 +3075,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **1.** der Verdacht begründet ist, dass sie sich dem Verfahren über die Vollstreckbarkeit oder der Vollstreckung entziehen werde, oder
   - **2.** der dringende Verdacht begründet ist, dass sie in dem Verfahren über die Vollstreckbarkeit in unlauterer Weise die Ermittlung der Wahrheit erschweren werde.
 - **(2)** Die Haftentscheidung trifft das für die Entscheidung nach § 50 zuständige Gericht. Die §§ 17, 18, 20, 23 bis 27 gelten entsprechend. An die Stelle des Oberlandesgerichts tritt das Landgericht, an die Stelle der Staatsanwaltschaft bei dem Oberlandesgericht die Staatsanwaltschaft bei dem Landgericht. Gegen die Entscheidungen des Landgerichts ist die Beschwerde zulässig.
-- **(3)** Für den Fall der Vollstreckung einer Geldstrafe, einer Geldbuße oder einer Anordnung des Verfalls oder der Einziehung oder für den Fall, dass eine zuständige Stelle des ausländischen Staates unter Angabe der verdächtigen Person, der Zuwiderhandlung, wegen derer das Strafverfahren geführt wird, und der Zeit und des Ortes ihrer Begehung in einem solchen Fall vor Eingang des vollständigen rechtskräftigen und vollstreckbaren Erkenntnisses um eine Sicherstellungsmaßnahme nach den §§ 111b bis 111d der Strafprozessordnung ersucht, findet § 67 Absatz 1 entsprechend Anwendung. Zur Vorbereitung einer Einziehungs- oder Verfallsentscheidung im ausländischen Staat, die sich auch auf den Wertersatz beziehen kann, können unter den Voraussetzungen des § 66 Abs. 2 Nummer 1 und 2 Sicherstellungsmaßnahmen nach den §§ 111b bis 111d der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) getroffen werden.
+- **(3)** Für den Fall der Vollstreckung einer Geldstrafe, einer Geldbuße oder einer Anordnung des Verfalls oder der Einziehung oder für den Fall, dass eine zuständige Stelle des ausländischen Staates unter Angabe der verdächtigen Person, der Zuwiderhandlung, wegen derer das Strafverfahren geführt wird, und der Zeit und des Ortes ihrer Begehung in einem solchen Fall vor Eingang des vollständigen rechtskräftigen und vollstreckbaren Erkenntnisses um eine Sicherstellungsmaßnahme nach den §§ 111b bis 111d der Strafprozessordnung ersucht, findet § 67 Absatz 1 entsprechend Anwendung. Zur Vorbereitung einer Einziehungs- oder Verfallsentscheidung im ausländischen Staat, die sich auch auf den Wertersatz beziehen kann, können unter den Voraussetzungen des § 66 Abs. 2 Nummer 1 und 2 Sicherstellungsmaßnahmen nach den §§ 111b bis 111d der [Strafprozessordnung](../../laws/germany/stpo.md) getroffen werden.
 - **(4)** Die Absätze 1 und 3 gelten nicht, wenn die Vollstreckung von vornherein unzulässig erscheint.
 
 ### Fünfter Teil Sonstige Rechtshilfe
@@ -3092,7 +3092,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 61 Gerichtliche Entscheidung
 
-- **(1)** Hält ein Gericht, das für die Leistung der Rechtshilfe zuständig ist, die Voraussetzungen für die Leistung der Rechtshilfe für nicht gegeben, so begründet es seine Auffassung und holt die Entscheidung des Oberlandesgerichts ein. Das Oberlandesgericht entscheidet ferner auf Antrag der Staatsanwaltschaft bei dem Oberlandesgericht oder im Fall des § 66 auf Antrag desjenigen, der geltend macht, er würde durch die Herausgabe in seinen Rechten verletzt werden, darüber, ob die Voraussetzungen für die Leistung der Rechtshilfe gegeben sind. Für das Verfahren vor dem Oberlandesgericht gelten die §§ 30, 31 Abs. 1, 3 und 4, §§ 32, 33 Abs. 1, 2 und 4, § 38 Abs. 4 Satz 2, § 40 Abs. 1 sowie die Vorschriften des 11. Abschnittes des I. Buches der [Strafprozeßordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) mit Ausnahme der §§ 140 bis 143 entsprechend. Für das weitere Verfahren gilt § 42 entsprechend.
+- **(1)** Hält ein Gericht, das für die Leistung der Rechtshilfe zuständig ist, die Voraussetzungen für die Leistung der Rechtshilfe für nicht gegeben, so begründet es seine Auffassung und holt die Entscheidung des Oberlandesgerichts ein. Das Oberlandesgericht entscheidet ferner auf Antrag der Staatsanwaltschaft bei dem Oberlandesgericht oder im Fall des § 66 auf Antrag desjenigen, der geltend macht, er würde durch die Herausgabe in seinen Rechten verletzt werden, darüber, ob die Voraussetzungen für die Leistung der Rechtshilfe gegeben sind. Für das Verfahren vor dem Oberlandesgericht gelten die §§ 30, 31 Abs. 1, 3 und 4, §§ 32, 33 Abs. 1, 2 und 4, § 38 Abs. 4 Satz 2, § 40 Abs. 1 sowie die Vorschriften des 11. Abschnittes des I. Buches der [Strafprozeßordnung](../../laws/germany/stpo.md) mit Ausnahme der §§ 140 bis 143 entsprechend. Für das weitere Verfahren gilt § 42 entsprechend.
 - **(2)** Örtlich zuständig sind das Oberlandesgericht und die Staatsanwaltschaft bei dem Oberlandesgericht, in deren Bezirk die Rechtshilfe geleistet werden soll oder geleistet worden ist. Sind Rechtshilfehandlungen in den Bezirken verschiedener Oberlandesgerichte vorzunehmen oder vorgenommen worden, so richtet sich die Zuständigkeit danach, welches Oberlandesgericht oder, solange noch kein Oberlandesgericht befaßt ist, welche Staatsanwaltschaft bei dem Oberlandesgericht zuerst mit der Sache befaßt wurde.
 - **(3)** Die Entscheidung des Oberlandesgerichts ist für die Gerichte und Behörden, die für die Leistung der Rechtshilfe zuständig sind, bindend.
 - **(4)** Die Rechtshilfe darf nicht bewilligt werden, wenn das Oberlandesgericht entschieden hat, daß die Voraussetzungen für die Leistung der Rechtshilfe nicht vorliegen.
@@ -3173,7 +3173,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(1)** Gegenstände, deren Herausgabe an einen ausländischen Staat in Betracht kommt, können, auch schon vor Eingang des Ersuchens um Herausgabe, beschlagnahmt oder sonst sichergestellt werden. Zu diesem Zweck kann auch eine Durchsuchung vorgenommen werden.
 - **(2)** Gegenstände können unter den Voraussetzungen des § 66 Abs. 1 Nummer 1, Abs. 2 Nummer 1 auch dann beschlagnahmt oder sonst sichergestellt werden, wenn dies zur Erledigung eines nicht auf Herausgabe der Gegenstände gerichteten Ersuchens erforderlich ist. Absatz 1 Satz 2 gilt entsprechend.
 - **(3)** Die Beschlagnahme und die Durchsuchung werden von dem Amtsgericht angeordnet, in dessen Bezirk die Handlungen vorzunehmen sind. § 61 Abs. 2 Satz 2 gilt entsprechend.
-- **(4)** Bei Gefahr im Verzug sind die Staatsanwaltschaft und ihre Ermittlungspersonen (§ 152 des [Gerichtsverfassungsgesetzes](https://www.revosax.sachsen.de/federal_laws/218/redirect)) befugt, die Beschlagnahme und die Durchsuchung anzuordnen.
+- **(4)** Bei Gefahr im Verzug sind die Staatsanwaltschaft und ihre Ermittlungspersonen (§ 152 des [Gerichtsverfassungsgesetzes](../../laws/germany/gvg.md)) befugt, die Beschlagnahme und die Durchsuchung anzuordnen.
 
 #### § 67a Rechtshilfe für internationale Strafgerichtshöfe, zwischen- und überstaatliche Einrichtungen
 
@@ -3213,7 +3213,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **3.** der verurteilten Person durch die Vollstreckung in dem ausländischen Staat keine erheblichen, außerhalb des Strafzwecks liegenden Nachteile erwachsen.
 - Hält sich die verurteilte Person nicht in dem ausländischen Staat auf, so darf die Vollstreckung einer freiheitsentziehenden Sanktion ferner nur übertragen werden, wenn sich die verurteilte Person nach Belehrung zu Protokoll eines Richters oder eines zur Beurkundung von Willenserklärungen ermächtigten Berufskonsularbeamten damit einverstanden erklärt hat. Das Einverständnis kann nicht widerrufen werden.
 - **(3)** Die Vollstreckung darf nur übertragen werden, wenn gewährleistet ist, dass der ausländische Staat eine Rücknahme oder eine Beschränkung der Übertragung beachten wird.
-- **(4)** Die Vollstreckung einer freiheitsentziehenden Sanktion darf nur übertragen werden, wenn das Gericht die Vollstreckung in dem ausländischen Staat für zulässig erklärt hat. Über die Zulässigkeit entscheidet das Oberlandesgericht durch Beschluss. Die örtliche Zuständigkeit richtet sich nach dem Sitz des Gerichts, das die zu vollstreckende Strafe oder sonstige Sanktion verhängt hat, oder, wenn gegen die verurteilte Person im Geltungsbereich dieses Gesetzes eine Freiheitsstrafe vollstreckt wird, nach § 462a Absatz 1 Satz 1 und 2 der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect). § 13 Absatz 1 Satz 2, Absatz 2, § 30 Absatz 2 Satz 2 und 4, Absatz 3, § 31 Absatz 1 und 4, die §§ 33, 52 Absatz 3, § 53 gelten entsprechend. Befindet sich die verurteilte Person im Geltungsbereich dieses Gesetzes, so gelten auch § 30 Absatz 2 Satz 1, § 31 Absatz 2 und 3 entsprechend.
+- **(4)** Die Vollstreckung einer freiheitsentziehenden Sanktion darf nur übertragen werden, wenn das Gericht die Vollstreckung in dem ausländischen Staat für zulässig erklärt hat. Über die Zulässigkeit entscheidet das Oberlandesgericht durch Beschluss. Die örtliche Zuständigkeit richtet sich nach dem Sitz des Gerichts, das die zu vollstreckende Strafe oder sonstige Sanktion verhängt hat, oder, wenn gegen die verurteilte Person im Geltungsbereich dieses Gesetzes eine Freiheitsstrafe vollstreckt wird, nach § 462a Absatz 1 Satz 1 und 2 der [Strafprozessordnung](../../laws/germany/stpo.md). § 13 Absatz 1 Satz 2, Absatz 2, § 30 Absatz 2 Satz 2 und 4, Absatz 3, § 31 Absatz 1 und 4, die §§ 33, 52 Absatz 3, § 53 gelten entsprechend. Befindet sich die verurteilte Person im Geltungsbereich dieses Gesetzes, so gelten auch § 30 Absatz 2 Satz 1, § 31 Absatz 2 und 3 entsprechend.
 - **(5)** Die deutsche Vollstreckungsbehörde sieht von der Vollstreckung ab, soweit der ausländische Staat sie übernommen und durchgeführt hat. Sie kann die Vollstreckung fortsetzen, soweit der ausländische Staat sie nicht zu Ende geführt hat.
 
 #### § 71a Vereinbarung über die Verwertung, Herausgabe und Aufteilung des abgeschöpften Vermögens
@@ -3234,7 +3234,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Über ausländische Rechtshilfeersuchen und über die Stellung von Rechtshilfeersuchen an ausländische Staaten entscheidet das Bundesministerium der Justiz und für Verbraucherschutz im Einvernehmen mit dem Auswärtigen Amt und mit anderen Bundesministerien, deren Geschäftsbereich von der Rechtshilfe betroffen wird. Ist für die Leistung der Rechtshilfe eine Behörde zuständig, die dem Geschäftsbereich eines anderen Bundesministeriums angehört, so tritt dieses an die Stelle des Bundesministeriums der Justiz und für Verbraucherschutz. Die nach den Sätzen 1 und 2 zuständigen Bundesministerien können die Ausübung ihrer Befugnisse auf nachgeordnete Bundesbehörden übertragen. Über Ersuchen nach den Unterabschnitten 2 und 3 von Abschnitt 2 des Neunten Teils dieses Gesetzes entscheidet das Bundesamt für Justiz.
 - **(2)** Die Bundesregierung kann die Ausübung der Befugnis, über ausländische Rechtshilfeersuchen zu entscheiden und an ausländische Staaten Rechtshilfeersuchen zu stellen, im Wege einer Vereinbarung auf die Landesregierungen übertragen. Die Landesregierungen haben das Recht zur weiteren Übertragung.
-- **(3)** Die Befugnisse des Bundeskriminalamtes zur Datenübermittlung, Ausschreibung und Identitätsfeststellung auf ausländisches Ersuchen richten sich nach § 14 Abs. 1 Satz 1 Nummer 2 und § 15 Abs. 1 bis 3 des [Bundeskriminalamtgesetzes](https://www.revosax.sachsen.de/federal_laws/507/redirect).
+- **(3)** Die Befugnisse des Bundeskriminalamtes zur Datenübermittlung, Ausschreibung und Identitätsfeststellung auf ausländisches Ersuchen richten sich nach § 14 Abs. 1 Satz 1 Nummer 2 und § 15 Abs. 1 bis 3 des [Bundeskriminalamtgesetzes](../../laws/germany/bkag_2018.md).
 - **(4)** Als Ersuchen im Sinne der Absätze 1 und 2 gelten auch Datenübermittlungen nach den §§ 61a und 92c. Datenübermittlungen nach § 61a sind, soweit sie nicht in völkerrechtlichen Vereinbarungen nach § 1 Abs. 3 vorgesehen sind, von der Möglichkeit einer Übertragung nach Absatz 2 ausgeschlossen.
 
 #### § 74a Internationale Strafgerichtshöfe, zwischen- und überstaatliche Einrichtungen
@@ -3251,12 +3251,12 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 77 Anwendung anderer Verfahrensvorschriften
 
-- **(1)** Soweit dieses Gesetz keine besonderen Verfahrensvorschriften enthält, gelten die Vorschriften des [Gerichtsverfassungsgesetzes](https://www.revosax.sachsen.de/federal_laws/218/redirect) und seines Einführungsgesetzes, der [Strafprozeßordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect), des [Jugendgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/255/redirect), der [Abgabenordnung](https://www.revosax.sachsen.de/federal_laws/53/redirect) und des [Gesetzes über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect) sinngemäß.
+- **(1)** Soweit dieses Gesetz keine besonderen Verfahrensvorschriften enthält, gelten die Vorschriften des [Gerichtsverfassungsgesetzes](../../laws/germany/gvg.md) und seines Einführungsgesetzes, der [Strafprozeßordnung](../../laws/germany/stpo.md), des [Jugendgerichtsgesetzes](../../laws/germany/jgg.md), der [Abgabenordnung](../../laws/germany/ao_1977.md) und des [Gesetzes über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md) sinngemäß.
 - **(2)** Bei der Leistung von Rechtshilfe für ein ausländisches Verfahren finden die Vorschriften zur Immunität, zur Indemnität und die Genehmigungsvorbehalte für Durchsuchungen und Beschlagnahmen in den Räumen eines Parlaments Anwendung, welche für deutsche Straf- und Bußgeldverfahren gelten.
 
 #### § 77a Elektronische Kommunikation und Aktenführung
 
-- **(1)** Ist nach diesem Gesetz für die Leistung von Rechtshilfe die Einreichung schriftlicher Unterlagen einschließlich von Originalen oder beglaubigten Abschriften notwendig, können auch elektronische Dokumente vorgelegt werden, soweit dies durch Rechtsverordnung nach § 77b zugelassen ist. Die elektronischen Dokumente sind mit einer qualifizierten elektronischen Signatur nach dem [Signaturgesetz](https://www.revosax.sachsen.de/federal_laws/1012/redirect) zu versehen und müssen für die Bearbeitung durch eine Behörde oder ein Gericht geeignet sein. Das Gleiche gilt für Erklärungen, Anträge oder Begründungen, die nach diesem Gesetz ausdrücklich schriftlich abzufassen oder zu unterzeichnen sind.
+- **(1)** Ist nach diesem Gesetz für die Leistung von Rechtshilfe die Einreichung schriftlicher Unterlagen einschließlich von Originalen oder beglaubigten Abschriften notwendig, können auch elektronische Dokumente vorgelegt werden, soweit dies durch Rechtsverordnung nach § 77b zugelassen ist. Die elektronischen Dokumente sind mit einer qualifizierten elektronischen Signatur nach dem [Signaturgesetz](../../laws/germany/vdg.md) zu versehen und müssen für die Bearbeitung durch eine Behörde oder ein Gericht geeignet sein. Das Gleiche gilt für Erklärungen, Anträge oder Begründungen, die nach diesem Gesetz ausdrücklich schriftlich abzufassen oder zu unterzeichnen sind.
 - **(2)** Die qualifizierte elektronische Signatur kann durch ein anderes sicheres Verfahren ersetzt werden, das die Authentizität und die Integrität des übermittelten elektronischen Dokuments sicherstellt.
 - **(3)** Ein elektronisches Dokument ist eingegangen, sobald die für den Empfang bestimmte Einrichtung der Behörde oder des Gerichts es aufgezeichnet hat. Ist ein übermitteltes elektronisches Dokument zur Bearbeitung nicht geeignet, ist dies dem Absender unter Angabe der geltenden technischen Rahmenbedingungen unverzüglich mitzuteilen. Soweit nicht die elektronische Aktenführung nach Absatz 4 zugelassen ist, ist von dem elektronischen Dokument unverzüglich ein Aktenauszug zu fertigen.
 - **(4)** Die Verfahrensakten können elektronisch geführt werden, soweit dies durch Rechtsverordnung nach § 77b zugelassen ist. Schriftstücke und Gegenstände des Augenscheins (Urschriften), die zu den elektronisch geführten Akten eingereicht und für eine Übertragung geeignet sind, sind zur Ersetzung der Urschrift in ein elektronisches Dokument zu übertragen, soweit die Rechtsverordnung nach § 77b nichts anderes bestimmt. Das elektronische Dokument muss den Vermerk enthalten, wann und durch wen die Urschrift übertragen worden ist. Die Urschriften sind bis zum Abschluss des Verfahrens so aufzubewahren, dass sie auf Anforderung innerhalb von einer Woche vorgelegt werden können.
@@ -3265,7 +3265,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **1.** dass die Wiedergabe auf dem Bildschirm mit der Urschrift inhaltlich und bildlich übereinstimmt sowie
   - **2.** ob die Urschrift bei der Übertragung als Original oder in Abschrift vorgelegen hat,
 - kann die Urschrift bereits vor Abschluss des Verfahrens vernichtet werden. Verfahrensinterne Erklärungen des Betroffenen und Dritter sowie ihnen beigefügte einfache Abschriften können unter den Voraussetzungen von Satz 1 vernichtet werden.
-- **(7)** Die §§ 110c bis 110e des [Gesetzes über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect) gelten entsprechend.
+- **(7)** Die §§ 110c bis 110e des [Gesetzes über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md) gelten entsprechend.
 
 #### § 77b Verordnungsermächtigung
 
@@ -3324,7 +3324,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Die Auslieferung ist nicht zulässig, wenn
   - **1.** der Verfolgte wegen derselben Tat, die dem Ersuchen zugrunde liegt, bereits von einem anderen Mitgliedstaat rechtskräftig abgeurteilt worden ist, vorausgesetzt, dass im Fall der Verurteilung die Sanktion bereits vollstreckt worden ist, gerade vollstreckt wird oder nach dem Recht des Urteilsstaates nicht mehr vollstreckt werden kann,
-  - **2.** der Verfolgte zur Tatzeit nach § 19 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) schuldunfähig war oder
+  - **2.** der Verfolgte zur Tatzeit nach § 19 des [Strafgesetzbuchs](../../laws/germany/stgb.md) schuldunfähig war oder
   - **3.** bei Ersuchen zum Zweck der Strafvollstreckung die verurteilte Person zu der dem Urteil zugrunde liegenden Verhandlung nicht persönlich erschienen ist oder
   - **4.** die dem Ersuchen zugrunde liegende Tat nach dem Recht des ersuchenden Mitgliedstaates mit lebenslanger Freiheitsstrafe oder einer sonstigen lebenslangen freiheitsentziehenden Sanktion bedroht ist oder der Verfolgte zu einer solchen Strafe verurteilt worden war und eine Überprüfung der Vollstreckung der verhängten Strafe oder Sanktion auf Antrag oder von Amts wegen nicht spätestens nach 20 Jahren erfolgt.
 - **(2)** Die Auslieferung ist abweichend von Absatz 1 Nummer 3 jedoch zulässig, wenn
@@ -3449,7 +3449,7 @@ generated_by: "pipeline/germany/saxony.py"
 ###### § 84b Ergänzende Zulässigkeitsvoraussetzungen
 
 - **(1)** Die Vollstreckung ist nicht zulässig, wenn
-  - **1.** die verurteilte Person zum Zeitpunkt der Tat schuldunfähig nach § 19 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) oder strafrechtlich nicht verantwortlich nach § 3 des [Jugendgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/255/redirect) war,
+  - **1.** die verurteilte Person zum Zeitpunkt der Tat schuldunfähig nach § 19 des [Strafgesetzbuchs](../../laws/germany/stgb.md) oder strafrechtlich nicht verantwortlich nach § 3 des [Jugendgerichtsgesetzes](../../laws/germany/jgg.md) war,
   - **2.** die verurteilte Person zu der Verhandlung, die dem Erkenntnis zugrunde liegt, nicht persönlich erschienen ist,
   - **3.** die verurteilte Person
     - **a)** wegen derselben Tat, die dem Erkenntnis zugrunde liegt, bereits von einem anderen Mitgliedstaat als dem, in dem gegen sie das Erkenntnis ergangen ist, rechtskräftig abgeurteilt worden ist und
@@ -3480,7 +3480,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **2.** das Erkenntnis gegen eine Person mit deutscher Staatsangehörigkeit vollstreckt werden soll und
     - **a)** die Person weder ihren Lebensmittelpunkt in der Bundesrepublik Deutschland hat noch
     - **b)** der andere Mitgliedstaat durch eine zuständige Stelle rechtskräftig entschieden hat, dass die Person kein Aufenthaltsrecht in seinem Hoheitsbereich hat und sie deshalb nach der Entlassung aus dem Strafvollzug in die Bundesrepublik Deutschland ausreisepflichtig ist,
-  - **3.** die Tat zu einem wesentlichen Teil in der Bundesrepublik Deutschland oder in einem der in § 4 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) genannten Verkehrsmittel begangen wurde,
+  - **3.** die Tat zu einem wesentlichen Teil in der Bundesrepublik Deutschland oder in einem der in § 4 des [Strafgesetzbuchs](../../laws/germany/stgb.md) genannten Verkehrsmittel begangen wurde,
   - **4.** bei Eingang des Erkenntnisses weniger als sechs Monate der Sanktion zu vollstrecken sind,
   - **5.** die Staatsanwaltschaft oder das Gericht festgestellt hat, dass das ausländische Erkenntnis nur teilweise vollstreckbar ist, und wenn mit der zuständigen Behörde des anderen Mitgliedstaates keine Einigung darüber erzielt werden konnte, inwieweit das Erkenntnis vollstreckt werden soll, oder
   - **6.** der andere Mitgliedstaat seine Zustimmung dazu versagt hat, dass die verurteilte Person nach ihrer Überstellung wegen einer anderen Tat, die sie vor der Überstellung begangen hat und die nicht dem Erkenntnis zugrunde liegt, verfolgt, verurteilt oder einer freiheitsentziehenden Maßnahme unterworfen werden kann.
@@ -3489,7 +3489,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Über die Bewilligung der Vollstreckung entscheidet die nach § 50 Satz 2 und § 51 zuständige Staatsanwaltschaft. Sie gibt der verurteilten Person Gelegenheit, sich zu äußern. Hiervon kann abgesehen werden, wenn die verurteilte Person bereits im anderen Mitgliedstaat angehört wurde.
 - **(2)** Entscheidet die Staatsanwaltschaft, die Bewilligungshindernisse nach § 84d Nummer 1 bis 6 nicht geltend zu machen, begründet sie diese Entscheidung in dem Antrag auf gerichtliche Entscheidung über die Vollstreckbarkeit.
-- **(3)** Bewilligt die Staatsanwaltschaft die Vollstreckung in der Bundesrepublik Deutschland nicht, begründet sie diese Entscheidung. Die Staatsanwaltschaft stellt der verurteilten Person die Entscheidung zu, sofern die verurteilte Person sich mit der Vollstreckung in der Bundesrepublik Deutschland einverstanden erklärt hat. Die verurteilte Person kann binnen zwei Wochen nach Zustellung einen Antrag auf gerichtliche Entscheidung stellen. Die §§ 297 bis 300 und 302 Absatz 1 Satz 1, Absatz 2 der Strafprozessordnung über Rechtsmittel und die §§ 42 bis 47 der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) über Fristen und Wiedereinsetzung in den vorigen Stand gelten entsprechend.
+- **(3)** Bewilligt die Staatsanwaltschaft die Vollstreckung in der Bundesrepublik Deutschland nicht, begründet sie diese Entscheidung. Die Staatsanwaltschaft stellt der verurteilten Person die Entscheidung zu, sofern die verurteilte Person sich mit der Vollstreckung in der Bundesrepublik Deutschland einverstanden erklärt hat. Die verurteilte Person kann binnen zwei Wochen nach Zustellung einen Antrag auf gerichtliche Entscheidung stellen. Die §§ 297 bis 300 und 302 Absatz 1 Satz 1, Absatz 2 der Strafprozessordnung über Rechtsmittel und die §§ 42 bis 47 der [Strafprozessordnung](../../laws/germany/stpo.md) über Fristen und Wiedereinsetzung in den vorigen Stand gelten entsprechend.
 
 ###### § 84f Gerichtliches Verfahren
 
@@ -3510,7 +3510,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(4)** Überschreitet die durch das ausländische Erkenntnis verhängte Sanktion das Höchstmaß, das im Geltungsbereich dieses Gesetzes für die Tat angedroht ist, ermäßigt das Gericht die Sanktion auf dieses Höchstmaß. § 54 Absatz 1 Satz 4 und § 54a Absatz 1 Nummer 1, Absatz 2 und 3 gelten entsprechend.
 - **(5)** In seiner Entscheidung gemäß den Absätzen 3 und 4 wandelt das Gericht die verhängte Sanktion in die ihr im deutschen Recht am meisten entsprechende Sanktion um, wenn
   - **1.** die verhängte Sanktion ihrer Art nach keiner Sanktion entspricht, die das im Geltungsbereich dieses Gesetzes geltende Recht vorsieht, oder
-  - **2.** die verurteilte Person zur Zeit der Tat das 21. Lebensjahr noch nicht vollendet hat; insoweit gelten die Vorschriften des [Jugendgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/255/redirect) entsprechend.
+  - **2.** die verurteilte Person zur Zeit der Tat das 21. Lebensjahr noch nicht vollendet hat; insoweit gelten die Vorschriften des [Jugendgerichtsgesetzes](../../laws/germany/jgg.md) entsprechend.
 - Für die Höhe der umgewandelten Sanktion ist das ausländische Erkenntnis maßgebend; die im anderen Mitgliedstaat verhängte Sanktion darf nach Art oder Dauer durch die umgewandelte Sanktion nicht verschärft werden.
 
 ###### § 84h Bewilligung nach gerichtlicher Entscheidung
@@ -3540,7 +3540,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ###### § 84k Ergänzende Regelungen zur Vollstreckung
 
-- **(1)** Die Vollstreckung des Restes der freiheitsentziehenden Sanktion kann zur Bewährung ausgesetzt werden. Die Vorschriften des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) gelten entsprechend. Die Entscheidung über eine Aussetzung zur Bewährung ist bereits zu dem Zeitpunkt zu treffen, zu dem die verurteilte Person bei einer fortwährenden Vollstreckung in dem anderen Mitgliedstaat nach dessen Recht einen Anspruch auf Prüfung der Aussetzung zur Bewährung hätte.
+- **(1)** Die Vollstreckung des Restes der freiheitsentziehenden Sanktion kann zur Bewährung ausgesetzt werden. Die Vorschriften des [Strafgesetzbuchs](../../laws/germany/stgb.md) gelten entsprechend. Die Entscheidung über eine Aussetzung zur Bewährung ist bereits zu dem Zeitpunkt zu treffen, zu dem die verurteilte Person bei einer fortwährenden Vollstreckung in dem anderen Mitgliedstaat nach dessen Recht einen Anspruch auf Prüfung der Aussetzung zur Bewährung hätte.
 - **(2)** In Abweichung von § 57 Absatz 6 ist nach Beginn der Vollstreckung in der Bundesrepublik Deutschland von der Vollstreckung nur abzusehen, wenn eine zuständige Stelle des anderen Mitgliedstaates mitteilt, dass die Voraussetzungen für die Vollstreckung auf Grund eines Wiederaufnahmeverfahrens, einer Amnestie oder einer Gnadenentscheidung entfallen sind. Von der Vollstreckung kann ferner abgesehen werden, wenn die verurteilte Person aus der Haft in der Bundesrepublik Deutschland geflohen ist.
 
 ###### § 84l Durchbeförderung zur Vollstreckung
@@ -3572,7 +3572,7 @@ generated_by: "pipeline/germany/saxony.py"
 - Das Einverständnis der verurteilten Person nach Satz 1 Nummer 1 ist zu Protokoll eines Richters zu erklären. Das Einverständnis kann nicht widerrufen werden. Die verurteilte Person ist über die Rechtsfolgen ihres Einverständnisses und dessen Unwiderruflichkeit zu belehren.
 - **(3)** Entscheidet die Vollstreckungsbehörde, ein Ersuchen um Vollstreckung an einen anderen Mitgliedstaat zu stellen, so hat sie die verurteilte Person schriftlich davon zu unterrichten. Hält sich die verurteilte Person im Hoheitsbereich des anderen Mitgliedstaates auf, darf die Vollstreckungsbehörde dessen zuständige Behörde bitten, die Unterrichtung an die verurteilte Person weiterzuleiten. Dem Ersuchen um Vollstreckung sind die Stellungnahmen, die die verurteilte Person und ihr gesetzlicher Vertreter abgegeben haben, in schriftlicher Form beizufügen.
 - **(4)** Die Vollstreckungsbehörde kann ein Ersuchen um Vollstreckung zurücknehmen, solange der andere Mitgliedstaat mit der Vollstreckung noch nicht begonnen hat.
-- **(5)** Bewilligt die Vollstreckungsbehörde nicht, dass die freiheitsentziehende Sanktion in einem anderen Mitgliedstaat vollstreckt wird, oder nimmt sie ein Ersuchen gemäß Absatz 4 zurück, so begründet sie diese Entscheidung. Die Vollstreckungsbehörde stellt die Entscheidung der verurteilten Person zu, sofern die verurteilte Person die Vollstreckung in dem anderen Mitgliedstaat beantragt oder sie mit einer solchen Vollstreckung ihr Einverständnis erklärt hat. Die verurteilte Person kann binnen zwei Wochen nach Zustellung einen Antrag auf gerichtliche Entscheidung stellen. Die §§ 297 bis 300 und 302 Absatz 1 Satz 1, Absatz 2 der Strafprozessordnung über Rechtsmittel und die §§ 42 bis 47 der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) über Fristen und Wiedereinsetzung in den vorigen Stand gelten entsprechend.
+- **(5)** Bewilligt die Vollstreckungsbehörde nicht, dass die freiheitsentziehende Sanktion in einem anderen Mitgliedstaat vollstreckt wird, oder nimmt sie ein Ersuchen gemäß Absatz 4 zurück, so begründet sie diese Entscheidung. Die Vollstreckungsbehörde stellt die Entscheidung der verurteilten Person zu, sofern die verurteilte Person die Vollstreckung in dem anderen Mitgliedstaat beantragt oder sie mit einer solchen Vollstreckung ihr Einverständnis erklärt hat. Die verurteilte Person kann binnen zwei Wochen nach Zustellung einen Antrag auf gerichtliche Entscheidung stellen. Die §§ 297 bis 300 und 302 Absatz 1 Satz 1, Absatz 2 der Strafprozessordnung über Rechtsmittel und die §§ 42 bis 47 der [Strafprozessordnung](../../laws/germany/stpo.md) über Fristen und Wiedereinsetzung in den vorigen Stand gelten entsprechend.
 
 ###### § 85a Gerichtliches Verfahren
 
@@ -3591,7 +3591,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Auf Antrag der Vollstreckungsbehörde erklärt es das Gericht nach Maßgabe des Rahmenbeschlusses Freiheitsstrafen für zulässig, in einem anderen Mitgliedstaat eine freiheitsentziehende Sanktion gegen eine Person mit nichtdeutscher oder ohne Staatsangehörigkeit zu vollstrecken, wenn die verurteilte Person
   - **1.** die Staatsangehörigkeit dieses anderen Mitgliedstaates besitzt und dort ihren Lebensmittelpunkt hat oder
-  - **2.** gemäß § 50 des [Aufenthaltsgesetzes](https://www.revosax.sachsen.de/federal_laws/453/redirect) nach Feststellung der zuständigen Stelle zur Ausreise aus der Bundesrepublik Deutschland verpflichtet ist.
+  - **2.** gemäß § 50 des [Aufenthaltsgesetzes](../../laws/germany/aufenthg_2004.md) nach Feststellung der zuständigen Stelle zur Ausreise aus der Bundesrepublik Deutschland verpflichtet ist.
 
 ###### § 85d Bewilligung nach gerichtlicher Entscheidung
 
@@ -3609,7 +3609,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **1.** sie keinen Entlassungsschein oder kein Dokument gleichen Inhalts vorweisen kann oder
   - **2.** keine Mitteilung des anderen Mitgliedstaates vorliegt, dass die Vollstreckung abgeschlossen ist.
 - **(2)** Bereits bevor die Vollstreckung auf den anderen Mitgliedstaat übertragen wird, kann das Gericht die Festhalteanordnung und zudem die Anordnung der Ausschreibung zur Festnahme und die Anordnung der erforderlichen Fahndungsmaßnahmen erlassen. Hält sich die verurteilte Person im Geltungsbereich dieses Gesetzes auf, ist sie zu richterlichem Protokoll über die Anordnungen nach Satz 1 zu belehren. Befindet sie sich im Hoheitsgebiet des anderen Mitgliedstaates, stellt ihr das Gericht eine Belehrung zu.
-- **(3)** Die Festhalteanordnung, die Anordnung der Ausschreibung zur Festnahme und die Anordnung der erforderlichen Fahndungsmaßnahmen trifft das Gericht des ersten Rechtszuges. Wird gegen die verurteilte Person im Geltungsbereich dieses Gesetzes eine freiheitsentziehende Sanktion vollstreckt, trifft die Strafvollstreckungskammer die Anordnungen nach Satz 1. § 462a Absatz 1 Satz 1 und 2, Absatz 3 Satz 2 und 3, Absatz 6 der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) gilt entsprechend. § 6 Absatz 2 Satz 1 und 2, die §§ 7 bis 9 Absatz 1 bis 4 Satz 1 und 2, die §§ 10 bis 14 Absatz 2 des [Überstellungsausführungsgesetzes](https://www.revosax.sachsen.de/federal_laws/1008/redirect) vom 26. September 1991 (BGBl. I S. 1954; 1992 I S. 1232; 1994 I S. 1425), das zuletzt durch Artikel 5 des Gesetzes vom 29. Juli 2009 (BGBl. I S. 2274) geändert worden ist, gelten entsprechend.
+- **(3)** Die Festhalteanordnung, die Anordnung der Ausschreibung zur Festnahme und die Anordnung der erforderlichen Fahndungsmaßnahmen trifft das Gericht des ersten Rechtszuges. Wird gegen die verurteilte Person im Geltungsbereich dieses Gesetzes eine freiheitsentziehende Sanktion vollstreckt, trifft die Strafvollstreckungskammer die Anordnungen nach Satz 1. § 462a Absatz 1 Satz 1 und 2, Absatz 3 Satz 2 und 3, Absatz 6 der [Strafprozessordnung](../../laws/germany/stpo.md) gilt entsprechend. § 6 Absatz 2 Satz 1 und 2, die §§ 7 bis 9 Absatz 1 bis 4 Satz 1 und 2, die §§ 10 bis 14 Absatz 2 des [Überstellungsausführungsgesetzes](../../laws/germany/_ag.md) vom 26. September 1991 (BGBl. I S. 1954; 1992 I S. 1232; 1994 I S. 1425), das zuletzt durch Artikel 5 des Gesetzes vom 29. Juli 2009 (BGBl. I S. 2274) geändert worden ist, gelten entsprechend.
 
 #### Abschnitt 2 Geldsanktionen
 
@@ -3652,7 +3652,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **4.** die betroffene Person zu der der Entscheidung zugrunde liegenden Verhandlung nicht persönlich erschienen ist,
   - **5.** gegen den Betroffenen wegen derselben Tat, die der Entscheidung zugrunde liegt, im Inland eine Entscheidung im Sinne des § 9 Nummer 1 ergangen ist und für die Tat auch die deutsche Gerichtsbarkeit begründet ist oder wenn wegen derselben Tat, die der Entscheidung zugrunde liegt, in einem anderen Staat als dem ersuchenden Mitgliedstaat und nicht im Inland eine Entscheidung gegen den Betroffenen ergangen und vollstreckt worden ist,
   - **6.** für die der Entscheidung zugrunde liegende Tat auch die deutsche Gerichtsbarkeit begründet und die Vollstreckung nach deutschem Recht verjährt ist,
-  - **7.** der Betroffene aufgrund seines Alters zur Zeit der Tat, die der Entscheidung zugrunde liegt, nach deutschem Recht schuldunfähig war oder strafrechtlich nicht verantwortlich im Sinne von § 3 Satz 1 des [Jugendgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/255/redirect) handelte,
+  - **7.** der Betroffene aufgrund seines Alters zur Zeit der Tat, die der Entscheidung zugrunde liegt, nach deutschem Recht schuldunfähig war oder strafrechtlich nicht verantwortlich im Sinne von § 3 Satz 1 des [Jugendgerichtsgesetzes](../../laws/germany/jgg.md) handelte,
   - **8.** die der Entscheidung zugrunde liegende Tat ganz oder zum Teil im Inland oder auf einem Schiff oder in einem Luftfahrzeug begangen wurde, das berechtigt ist, die Bundesflagge oder das Staatszugehörigkeitszeichen der Bundesrepublik Deutschland zu führen, und die Tat nach deutschem Recht nicht als Straftat mit Strafe bedroht oder als Ordnungswidrigkeit mit Geldbuße bewehrt ist oder
   - **9.** die betroffene Person in dem ausländischen Verfahren keine Gelegenheit hatte einzuwenden, für die der Entscheidung zugrunde liegende Handlung nicht verantwortlich zu sein, und sie dies gegenüber der Bewilligungsbehörde geltend macht.
 - **(4)** Die Vollstreckung der Geldsanktion ist abweichend von Absatz 3 Nummer 4 jedoch zulässig, wenn
@@ -3696,12 +3696,12 @@ generated_by: "pipeline/germany/saxony.py"
 - **(3)** Soweit die Entscheidung des anderen Mitgliedstaates für vollstreckbar erklärt wird, sind die Entscheidung und die Höhe der zu vollstreckenden Geldsanktion anzugeben. Die Bewilligung ist mit Gründen zu versehen und dem Betroffenen zuzustellen. Die Bewilligung enthält
   - **1.** den Hinweis, dass die Bewilligung rechtskräftig und die Geldsanktion vollstreckbar wird, wenn kein Einspruch nach Absatz 4 eingelegt wird,
   - **2.** die Aufforderung an den Betroffenen, spätestens zwei Wochen nach Rechtskraft die Geldsanktion an die Bundeskasse zu zahlen.
-- **(4)** Der Betroffene kann gegen die Bewilligung innerhalb von zwei Wochen nach Zustellung schriftlich oder zur Niederschrift bei der Bewilligungsbehörde Einspruch einlegen. Die §§ 297 bis 300 und 302 der Strafprozessordnung über Rechtsmittel und die §§ 42 bis 47 der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) über Fristen und Wiedereinsetzung in den vorigen Stand gelten entsprechend.
+- **(4)** Der Betroffene kann gegen die Bewilligung innerhalb von zwei Wochen nach Zustellung schriftlich oder zur Niederschrift bei der Bewilligungsbehörde Einspruch einlegen. Die §§ 297 bis 300 und 302 der Strafprozessordnung über Rechtsmittel und die §§ 42 bis 47 der [Strafprozessordnung](../../laws/germany/stpo.md) über Fristen und Wiedereinsetzung in den vorigen Stand gelten entsprechend.
 
 ###### § 87g Gerichtliches Verfahren
 
-- **(1)** Gegen die Bewilligung ist der Rechtsweg zu den ordentlichen Gerichten eröffnet. Hilft die Bewilligungsbehörde dem Einspruch des Betroffenen nicht ab, so entscheidet das nach Absatz 2 zuständige Amtsgericht. Das zuständige Amtsgericht entscheidet ferner auf Antrag der Bewilligungsbehörde gemäß § 87i. § 34 Absatz 1, § 107 des [Jugendgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/255/redirect) und § 68 Absatz 2 des [Gesetzes über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect) gelten entsprechend. Die Bewilligungsbehörde bereitet die Entscheidung vor.
-- **(2)** Die örtliche Zuständigkeit richtet sich nach dem Wohnsitz des Betroffenen, wenn dieser eine natürliche Person ist. Hat der Betroffene keinen Wohnsitz im Inland, so richtet sich die Zuständigkeit nach seinem gewöhnlichen Aufenthalt oder, wenn ein solcher nicht bekannt ist, nach seinem letzten Wohnsitz. Ist der Betroffene eine juristische Person, ist das Gericht zuständig, in dessen Bezirk die juristische Person ihren Sitz hat. Maßgeblich im Falle des § 87h ist der Zeitpunkt des Eingangs des Einspruchs, im Falle des § 87i der Zeitpunkt des Eingangs des Antrags bei Gericht. Können diese Orte nicht festgestellt werden, so ist das Gericht zuständig, in dessen Bezirk sich Vermögen des Betroffenen befindet. Befindet sich Vermögen des Betroffenen in den Bezirken verschiedener Amtsgerichte, so richtet sich die Zuständigkeit danach, welches Amtsgericht zuerst mit der Sache befasst wurde. § 58 Absatz 1 des [Gerichtsverfassungsgesetzes](https://www.revosax.sachsen.de/federal_laws/218/redirect) bleibt unberührt.
+- **(1)** Gegen die Bewilligung ist der Rechtsweg zu den ordentlichen Gerichten eröffnet. Hilft die Bewilligungsbehörde dem Einspruch des Betroffenen nicht ab, so entscheidet das nach Absatz 2 zuständige Amtsgericht. Das zuständige Amtsgericht entscheidet ferner auf Antrag der Bewilligungsbehörde gemäß § 87i. § 34 Absatz 1, § 107 des [Jugendgerichtsgesetzes](../../laws/germany/jgg.md) und § 68 Absatz 2 des [Gesetzes über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md) gelten entsprechend. Die Bewilligungsbehörde bereitet die Entscheidung vor.
+- **(2)** Die örtliche Zuständigkeit richtet sich nach dem Wohnsitz des Betroffenen, wenn dieser eine natürliche Person ist. Hat der Betroffene keinen Wohnsitz im Inland, so richtet sich die Zuständigkeit nach seinem gewöhnlichen Aufenthalt oder, wenn ein solcher nicht bekannt ist, nach seinem letzten Wohnsitz. Ist der Betroffene eine juristische Person, ist das Gericht zuständig, in dessen Bezirk die juristische Person ihren Sitz hat. Maßgeblich im Falle des § 87h ist der Zeitpunkt des Eingangs des Einspruchs, im Falle des § 87i der Zeitpunkt des Eingangs des Antrags bei Gericht. Können diese Orte nicht festgestellt werden, so ist das Gericht zuständig, in dessen Bezirk sich Vermögen des Betroffenen befindet. Befindet sich Vermögen des Betroffenen in den Bezirken verschiedener Amtsgerichte, so richtet sich die Zuständigkeit danach, welches Amtsgericht zuerst mit der Sache befasst wurde. § 58 Absatz 1 des [Gerichtsverfassungsgesetzes](../../laws/germany/gvg.md) bleibt unberührt.
 - **(3)** Das Gericht übersendet dem Betroffenen die Abschrift einer Übersetzung der Entscheidung des anderen Mitgliedstaates in die deutsche Sprache, soweit dies zur Ausübung seiner Rechte erforderlich ist. Wird ein Antrag nach § 87i Absatz 1 gestellt, sind dem Betroffenen zudem Abschriften der in § 87a aufgeführten Unterlagen und der Entscheidung gemäß § 87i Absatz 2, keine Bewilligungshindernisse geltend zu machen, zuzustellen. Im Fall des Satzes 2 wird der Betroffene aufgefordert, sich innerhalb einer vom Gericht zu bestimmenden Frist zu äußern.
 - **(4)** Für die Vorbereitung der Entscheidung gilt § 52 Absatz 1 mit der Maßgabe entsprechend, dass der zuständigen Behörde im ersuchenden Mitgliedstaat auch Gelegenheit gegeben worden sein muss, ergänzende Unterlagen beizubringen, wenn die übermittelten Unterlagen nicht ausreichen, um beurteilen zu können, ob die Bewilligungsbehörde ihr Ermessen, kein Bewilligungshindernis geltend zu machen, fehlerfrei ausgeübt hat. Für die Beibringung der Unterlagen kann eine Frist gesetzt werden. Die Bewilligungsbehörde führt die nach den Sätzen 1 und 2 ergangenen Beschlüsse des Gerichtes aus. Das Gericht kann sonstige Beweise über die in § 87h Absatz 3 Satz 1 Nummer 1, 2 und 3 aufgeführten Tatbestände erheben. § 30 Absatz 2 Satz 4 und Absatz 3, § 31 Absatz 4 gelten entsprechend. Befindet sich der Betroffene im Inland, gelten § 30 Absatz 2 Satz 1 sowie § 31 Absatz 2 entsprechend. § 31 Absatz 1 Satz 1 gilt mit der Maßgabe entsprechend, dass die Bewilligungsbehörde an die Stelle der Staatsanwaltschaft tritt. Die Bewilligungsbehörde ist zur Teilnahme an der mündlichen Verhandlung nicht verpflichtet; das Gericht teilt der Bewilligungsbehörde mit, wenn es ihre Teilnahme für angemessen hält.
 
@@ -3714,18 +3714,18 @@ generated_by: "pipeline/germany/saxony.py"
   - **2.** die Bewilligungsbehörde ihr Ermessen, kein Bewilligungshindernis geltend zu machen, fehlerfrei ausgeübt hat und
   - **3.** die Geldsanktion nach § 87f Absatz 2 fehlerfrei angepasst wurde.
 - Soweit der Einspruch wegen Unzulässigkeit der Vollstreckung oder wegen fehlerhafter Ermessensausübung begründet ist, wird die Entscheidung des anderen Mitgliedstaates für nicht vollstreckbar erklärt. Soweit eine Anpassung nach § 87f Absatz 2 fehlerhaft ist oder unterlassen wurde, obwohl sie erforderlich war, passt das Gericht die Geldsanktion an und erklärt die Entscheidung für vollstreckbar. Soweit von der Bewilligungsentscheidung abgewichen wird, ist die Höhe der zu vollstreckenden Geldsanktion in der Beschlussformel anzugeben.
-- **(4)** § 77b des [Gesetzes über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect) ist entsprechend anzuwenden.
+- **(4)** § 77b des [Gesetzes über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md) ist entsprechend anzuwenden.
 
 ###### § 87i Gerichtliche Entscheidung auf Antrag der Bewilligungsbehörde; Bewilligung
 
 - **(1)** Ist die Entscheidung des anderen Mitgliedstaates
-  - **1.** eine Geldsanktion nach § 87 Absatz 2 Nummer 1 und 2, die gegen einen Jugendlichen oder einen Heranwachsenden im Sinne des [Jugendgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/255/redirect) ergangen ist,
+  - **1.** eine Geldsanktion nach § 87 Absatz 2 Nummer 1 und 2, die gegen einen Jugendlichen oder einen Heranwachsenden im Sinne des [Jugendgerichtsgesetzes](../../laws/germany/jgg.md) ergangen ist,
   - **2.** gegen eine betroffene juristische Person gerichtet, die nach dem Recht eines Mitgliedstaates der Europäischen Union gegründet wurde und ihren satzungsmäßigen Sitz, ihre Hauptverwaltung oder Hauptniederlassung innerhalb der Europäischen Union hat oder
   - **3.** zwecks Vollstreckung einer Geldsanktion nach § 87 Absatz 3 Satz 1 Nummer 3 oder Nummer 4 übermittelt worden,
 - beantragt die Bewilligungsbehörde, soweit die Vollstreckung zulässig ist, die Umwandlung der Entscheidung durch das Gericht.
 - **(2)** Mit dem Antrag auf gerichtliche Entscheidung nach Absatz 1 erklärt die Bewilligungsbehörde, dass sie keine Bewilligungshindernisse geltend macht. Die Entscheidung, keine Bewilligungshindernisse geltend zu machen, ist zu begründen.
 - **(3)** Soweit die Vollstreckung der Entscheidung des anderen Mitgliedstaates zulässig ist und die Bewilligungsbehörde ihr Ermessen, kein Bewilligungshindernis geltend zu machen, fehlerfrei ausgeübt hat, wird die Entscheidung für vollstreckbar erklärt. Die Geldsanktion ist in die ihr im deutschen Recht am meisten entsprechende Sanktion umzuwandeln. Für die Anpassung der Höhe der Geldsanktion gilt § 87f Absatz 2 entsprechend.
-- **(4)** Eine gegen einen Jugendlichen verhängte Geldsanktion nach § 87 Absatz 2 Nummer 1 und 2 ist in eine nach dem [Jugendgerichtsgesetz](https://www.revosax.sachsen.de/federal_laws/255/redirect) zulässige Sanktion umzuwandeln. Satz 1 gilt für einen Heranwachsenden entsprechend, wenn nach § 105 Absatz 1 des [Jugendgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/255/redirect) Jugendstrafrecht zur Anwendung kommt. Andernfalls wird die Entscheidung für vollstreckbar erklärt.
+- **(4)** Eine gegen einen Jugendlichen verhängte Geldsanktion nach § 87 Absatz 2 Nummer 1 und 2 ist in eine nach dem [Jugendgerichtsgesetz](../../laws/germany/jgg.md) zulässige Sanktion umzuwandeln. Satz 1 gilt für einen Heranwachsenden entsprechend, wenn nach § 105 Absatz 1 des [Jugendgerichtsgesetzes](../../laws/germany/jgg.md) Jugendstrafrecht zur Anwendung kommt. Andernfalls wird die Entscheidung für vollstreckbar erklärt.
 - **(5)** Über die Vollstreckbarkeit der Entscheidung entscheidet das Amtsgericht durch Beschluss. Soweit die Entscheidung für vollstreckbar erklärt wird, sind die Entscheidung sowie Art und Höhe der zu vollstreckenden Geldsanktion in der Beschlussformel anzugeben.
 - **(6)** Die Bewilligungsbehörde bewilligt die Vollstreckung nach Maßgabe der rechtskräftigen gerichtlichen Entscheidung. Die Bewilligungsentscheidung ist unanfechtbar. § 87f Absatz 3 Satz 1 und 2 gilt entsprechend. Die Bewilligung enthält
   - **1.** den Hinweis, dass die Bewilligung rechtskräftig und die Geldsanktion vollstreckbar geworden ist, und
@@ -3734,10 +3734,10 @@ generated_by: "pipeline/germany/saxony.py"
 ###### § 87j Rechtsbeschwerde
 
 - **(1)** Gegen den Beschluss des Amtsgerichts nach § 87h Absatz 3 und § 87i Absatz 5 ist die Rechtsbeschwerde zulässig, wenn sie zugelassen wird. Dieses Rechtsmittel steht sowohl dem Betroffenen als auch der Bewilligungsbehörde zu. Nachdem dem Beschwerdegegner Gelegenheit zur Stellungnahme gegeben worden ist, legt das Amtsgericht die Akten durch Vermittlung der Staatsanwaltschaft beim Beschwerdegericht diesem zur Entscheidung vor.
-- **(2)** Für die Rechtsbeschwerde und das weitere Verfahren gelten, soweit dieses Gesetz nichts anderes bestimmt, die Vorschriften der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) und des [Gerichtsverfassungsgesetzes](https://www.revosax.sachsen.de/federal_laws/218/redirect) über die Revision entsprechend.
+- **(2)** Für die Rechtsbeschwerde und das weitere Verfahren gelten, soweit dieses Gesetz nichts anderes bestimmt, die Vorschriften der [Strafprozessordnung](../../laws/germany/stpo.md) und des [Gerichtsverfassungsgesetzes](../../laws/germany/gvg.md) über die Revision entsprechend.
 - **(3)** Die Frist für die Einlegung der Rechtsbeschwerde beginnt mit der Zustellung des Beschlusses.
 - **(4)** Das Beschwerdegericht entscheidet durch Beschluss.
-- **(5)** Hebt das Beschwerdegericht die angefochtene Entscheidung auf, so kann es abweichend von § 354 Absatz 1 und 2 der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) in der Sache selbst entscheiden oder sie an das Amtsgericht, dessen Entscheidung aufgehoben wurde, oder an ein anderes Amtsgericht desselben Landes zurückverweisen.
+- **(5)** Hebt das Beschwerdegericht die angefochtene Entscheidung auf, so kann es abweichend von § 354 Absatz 1 und 2 der [Strafprozessordnung](../../laws/germany/stpo.md) in der Sache selbst entscheiden oder sie an das Amtsgericht, dessen Entscheidung aufgehoben wurde, oder an ein anderes Amtsgericht desselben Landes zurückverweisen.
 - **(6)** Für das weitere Verfahren gilt § 42 entsprechend.
 
 ###### § 87k Zulassung der Rechtsbeschwerde
@@ -3745,7 +3745,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(1)** Das Beschwerdegericht lässt die Rechtsbeschwerde auf Antrag des Betroffenen oder der Bewilligungsbehörde zu, wenn es geboten ist,
   - **1.** die Nachprüfung des Beschlusses zur Fortbildung des Rechts oder zur Sicherung einer einheitlichen Rechtsprechung zu ermöglichen oder
   - **2.** den Beschluss wegen Versagung des rechtlichen Gehörs aufzuheben.
-- **(2)** Für den Zulassungsantrag gelten die Vorschriften über die Einlegung der Rechtsbeschwerde entsprechend. Der Antrag gilt als vorsorglich eingelegte Rechtsbeschwerde. Die Vorschriften über die Anbringung der Beschwerdeanträge und deren Begründung (§§ 344, 345 der Strafprozessordnung) sind zu beachten. Bei der Begründung der Beschwerdeanträge soll der Antragsteller zugleich angeben, aus welchen Gründen die in Absatz 1 bezeichneten Voraussetzungen vorliegen. § 35a der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) gilt entsprechend.
+- **(2)** Für den Zulassungsantrag gelten die Vorschriften über die Einlegung der Rechtsbeschwerde entsprechend. Der Antrag gilt als vorsorglich eingelegte Rechtsbeschwerde. Die Vorschriften über die Anbringung der Beschwerdeanträge und deren Begründung (§§ 344, 345 der Strafprozessordnung) sind zu beachten. Bei der Begründung der Beschwerdeanträge soll der Antragsteller zugleich angeben, aus welchen Gründen die in Absatz 1 bezeichneten Voraussetzungen vorliegen. § 35a der [Strafprozessordnung](../../laws/germany/stpo.md) gilt entsprechend.
 - **(3)** Das Beschwerdegericht entscheidet über den Antrag durch Beschluss. Der Beschluss, durch den der Antrag verworfen wird, bedarf keiner Begründung. Wird der Antrag verworfen, so gilt die Rechtsbeschwerde als zurückgenommen.
 - **(4)** Stellt sich vor der Entscheidung über den Zulassungsantrag heraus, dass ein Verfahrenshindernis besteht, so stellt das Beschwerdegericht das Verfahren nur dann ein, wenn das Verfahrenshindernis nach Erlass des Beschlusses nach § 87h Absatz 3 oder § 87i Absatz 5 eingetreten ist.
 
@@ -3768,8 +3768,8 @@ generated_by: "pipeline/germany/saxony.py"
 
 ###### § 87n Vollstreckung
 
-- **(1)** Die Bewilligungsbehörde führt als Vollstreckungsbehörde die Vollstreckung durch. Dies gilt nicht, wenn das Gericht nach Einspruch gemäß § 87h oder auf Antrag der Bewilligungsbehörde gemäß § 87i eine Entscheidung trifft. In Fällen nach Satz 2 erfolgt die Vollstreckung durch die Staatsanwaltschaft bei dem Landgericht, in dessen Bezirk das zuständige Amtsgericht seinen Sitz hat, als Vollstreckungsbehörde. Soweit in den Fällen des Satzes 2 nach Umwandlung eine jugendstrafrechtliche Sanktion zu vollstrecken ist, erfolgt die Vollstreckung nach Maßgabe des § 82 des [Jugendgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/255/redirect).
-- **(2)** Für die Vollstreckung gelten die §§ 34, 93 bis 99 Absatz 1, die §§ 101, 102, 103 Absatz 1 Nummer 2, Absatz 2 sowie § 104 Absatz 2 und 3 Satz 1 Nummer 1 und Satz 2 des [Gesetzes über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect) sinngemäß. Die bei der Vollstreckung nach Satz 1 notwendigen gerichtlichen Entscheidungen werden vom Amtsgericht am Sitz der Vollstreckungsbehörde erlassen. In Verfahren gegen Jugendliche und Heranwachsende gelten auch § 82 Absatz 1, § 83 Absatz 2 sowie die §§ 84 und 85 Absatz 5 des [Jugendgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/255/redirect) sinngemäß. Die Vorschriften der [Justizbeitreibungsordnung](https://www.revosax.sachsen.de/federal_laws/254/redirect) sind anwendbar, soweit in diesem Gesetz nichts anderes bestimmt ist. Sofern eine Entscheidung gemäß § 87i Absatz 4 Satz 1 und 2 ergangen ist, sind die Sätze 1 bis 4 nicht anwendbar.
+- **(1)** Die Bewilligungsbehörde führt als Vollstreckungsbehörde die Vollstreckung durch. Dies gilt nicht, wenn das Gericht nach Einspruch gemäß § 87h oder auf Antrag der Bewilligungsbehörde gemäß § 87i eine Entscheidung trifft. In Fällen nach Satz 2 erfolgt die Vollstreckung durch die Staatsanwaltschaft bei dem Landgericht, in dessen Bezirk das zuständige Amtsgericht seinen Sitz hat, als Vollstreckungsbehörde. Soweit in den Fällen des Satzes 2 nach Umwandlung eine jugendstrafrechtliche Sanktion zu vollstrecken ist, erfolgt die Vollstreckung nach Maßgabe des § 82 des [Jugendgerichtsgesetzes](../../laws/germany/jgg.md).
+- **(2)** Für die Vollstreckung gelten die §§ 34, 93 bis 99 Absatz 1, die §§ 101, 102, 103 Absatz 1 Nummer 2, Absatz 2 sowie § 104 Absatz 2 und 3 Satz 1 Nummer 1 und Satz 2 des [Gesetzes über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md) sinngemäß. Die bei der Vollstreckung nach Satz 1 notwendigen gerichtlichen Entscheidungen werden vom Amtsgericht am Sitz der Vollstreckungsbehörde erlassen. In Verfahren gegen Jugendliche und Heranwachsende gelten auch § 82 Absatz 1, § 83 Absatz 2 sowie die §§ 84 und 85 Absatz 5 des [Jugendgerichtsgesetzes](../../laws/germany/jgg.md) sinngemäß. Die Vorschriften der [Justizbeitreibungsordnung](../../laws/germany/jbeitro.md) sind anwendbar, soweit in diesem Gesetz nichts anderes bestimmt ist. Sofern eine Entscheidung gemäß § 87i Absatz 4 Satz 1 und 2 ergangen ist, sind die Sätze 1 bis 4 nicht anwendbar.
 - **(3)** Bei der Vollstreckung einer Entscheidung nach § 87i Absatz 4 können freiheitsentziehende Maßnahmen nicht angeordnet werden. Das Gleiche gilt bei der Vollstreckung einer Entscheidung gegen Jugendliche und Heranwachsende nach Absatz 2.
 - **(4)** § 57 Absatz 6 gilt entsprechend.
 - **(5)** Der Erlös aus der Vollstreckung fließt in die Bundeskasse. Dies gilt nicht, wenn das Gericht nach Einspruch gemäß § 87h oder auf Antrag der Bewilligungsbehörde gemäß § 87i eine Entscheidung trifft. In Fällen nach Satz 2 fließt der Erlös aus der Vollstreckung in die Kasse des Landes, in dem das zuständige Amtsgericht seinen Sitz hat. Abweichend von den Sätzen 1 bis 3 kann mit dem ersuchenden Mitgliedstaat bei der Vollstreckung einer Entscheidung, in die eine Entscheidung nach § 87 Absatz 3 Satz 1 Nummer 3 umgewandelt worden ist, vereinbart werden, dass der Erlös aus der Vollstreckung dem Opfer zufließt.
@@ -3803,14 +3803,14 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** In Abweichung von § 49 Absatz 1 ist die Vollstreckung einer nach Maßgabe des Rahmenbeschlusses Einziehung übersandten gerichtlichen Anordnung des Verfalls oder der Einziehung, die auf einen bestimmten Geldbetrag oder Vermögensgegenstand gerichtet ist, nur zulässig, wenn
   - **1.** eine zuständige Behörde eines anderen Mitgliedstaates der Europäischen Union unter Vorlage der in § 88b genannten Unterlagen darum ersucht hat und
-  - **2.** auch nach deutschem Recht, ungeachtet etwaiger Verfahrenshindernisse und gegebenenfalls bei sinngemäßer Umstellung des Sachverhalts, wegen der Tat, die der ausländischen Anordnung des Verfalls oder der Einziehung zugrunde liegt, eine derartige Anordnung ungeachtet des § 73 Absatz 1 Satz 2 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) hätte getroffen werden können, wobei
-    - **a)** außer bei Ersuchen um Vollstreckung einer dem § 73d oder dem § 74a des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) entsprechenden Maßnahme die beiderseitige Strafbarkeit nicht zu prüfen ist, wenn die dem Ersuchen zugrunde liegende Tat nach dem Recht des ersuchenden Mitgliedstaates mit einer Freiheitsstrafe im Höchstmaß von mindestens drei Jahren bedroht ist und den in Artikel 6 Absatz 1 des Rahmenbeschlusses Einziehung aufgeführten Deliktsgruppen zugehörig ist und
+  - **2.** auch nach deutschem Recht, ungeachtet etwaiger Verfahrenshindernisse und gegebenenfalls bei sinngemäßer Umstellung des Sachverhalts, wegen der Tat, die der ausländischen Anordnung des Verfalls oder der Einziehung zugrunde liegt, eine derartige Anordnung ungeachtet des § 73 Absatz 1 Satz 2 des [Strafgesetzbuchs](../../laws/germany/stgb.md) hätte getroffen werden können, wobei
+    - **a)** außer bei Ersuchen um Vollstreckung einer dem § 73d oder dem § 74a des [Strafgesetzbuchs](../../laws/germany/stgb.md) entsprechenden Maßnahme die beiderseitige Strafbarkeit nicht zu prüfen ist, wenn die dem Ersuchen zugrunde liegende Tat nach dem Recht des ersuchenden Mitgliedstaates mit einer Freiheitsstrafe im Höchstmaß von mindestens drei Jahren bedroht ist und den in Artikel 6 Absatz 1 des Rahmenbeschlusses Einziehung aufgeführten Deliktsgruppen zugehörig ist und
     - **b)** die Vollstreckung in Steuer-, Abgaben-, Zoll- oder Währungsangelegenheiten auch zulässig ist, wenn das deutsche Recht keine gleichartigen Steuern oder Abgaben vorschreibt oder keine gleichartigen Steuer-, Abgaben-, Zoll- oder Währungsbestimmungen enthält wie das Recht des ersuchenden Mitgliedstaates.
 - **(2)** Die Vollstreckung einer nach Absatz 1 übersandten Anordnung des Verfalls oder der Einziehung ist unzulässig, wenn
-  - **1.** die Tat im Inland oder in einem der in § 4 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) genannten Verkehrsmittel begangen wurde und nach deutschem Recht nicht mit Strafe bedroht ist;
+  - **1.** die Tat im Inland oder in einem der in § 4 des [Strafgesetzbuchs](../../laws/germany/stgb.md) genannten Verkehrsmittel begangen wurde und nach deutschem Recht nicht mit Strafe bedroht ist;
   - **2.** die betroffene Person zu der der Anordnung des Verfalls oder der Einziehung zugrunde liegenden Verhandlung nicht persönlich erschienen ist;
-  - **3.** die betroffene Person wegen derselben Tat, die dem Ersuchen zugrunde liegt, bereits von einem anderen als dem ersuchenden Mitgliedstaat rechtskräftig abgeurteilt worden ist, vorausgesetzt, dass diese Sanktion bereits vollstreckt worden ist, gerade vollstreckt wird oder nach dem Recht des Urteilsstaates nicht mehr vollstreckt werden kann, es sei denn, der Verfall oder die Einziehung könnte entsprechend § 76a des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) selbständig angeordnet werden;
-  - **4.** bei Straftaten, für die das deutsche Strafrecht gilt, die Vollstreckung nach deutschem Recht verjährt ist, es sei denn, eine Anordnung des Verfalls oder der Einziehung könnte entsprechend § 76a Absatz 2 Nummer 1 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) erfolgen.
+  - **3.** die betroffene Person wegen derselben Tat, die dem Ersuchen zugrunde liegt, bereits von einem anderen als dem ersuchenden Mitgliedstaat rechtskräftig abgeurteilt worden ist, vorausgesetzt, dass diese Sanktion bereits vollstreckt worden ist, gerade vollstreckt wird oder nach dem Recht des Urteilsstaates nicht mehr vollstreckt werden kann, es sei denn, der Verfall oder die Einziehung könnte entsprechend § 76a des [Strafgesetzbuchs](../../laws/germany/stgb.md) selbständig angeordnet werden;
+  - **4.** bei Straftaten, für die das deutsche Strafrecht gilt, die Vollstreckung nach deutschem Recht verjährt ist, es sei denn, eine Anordnung des Verfalls oder der Einziehung könnte entsprechend § 76a Absatz 2 Nummer 1 des [Strafgesetzbuchs](../../laws/germany/stgb.md) erfolgen.
 - **(3)** Die Vollstreckung einer nach Absatz 1 übersandten Anordnung des Verfalls oder der Einziehung ist in Abweichung von Absatz 2 Nummer 2 jedoch zulässig, wenn
   - **1.** die betroffene Person
     - **a)** rechtzeitig
@@ -3841,22 +3841,22 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Ein nach § 88a zulässiges Ersuchen kann nur abgelehnt werden, wenn
   - **1.** die Bescheinigung gemäß Artikel 4 des Rahmenbeschlusses Einziehung durch den ersuchenden Mitgliedstaat auch nicht in einem Verfahren entsprechend § 88b Absatz 2 Satz 1 vorgelegt, vervollständigt oder berichtigt wurde;
-  - **2.** die Tat im Inland oder in einem der in § 4 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) genannten Verkehrsmittel begangen wurde;
+  - **2.** die Tat im Inland oder in einem der in § 4 des [Strafgesetzbuchs](../../laws/germany/stgb.md) genannten Verkehrsmittel begangen wurde;
   - **3.** die Tat weder im Inland noch im Hoheitsbereich des ersuchenden Mitgliedstaates begangen wurde und deutsches Strafrecht nicht gilt oder die Tat nach deutschem Recht nicht mit Strafe bedroht ist;
   - **4.** im Inland eine Anordnung des Verfalls oder der Einziehung ergangen ist, die sich auf dieselben Vermögenswerte bezieht, und aus öffentlichem Interesse der Vollstreckung dieser Anordnung Vorrang eingeräumt werden soll oder
   - **5.** ein Ersuchen um Vollstreckung einer Anordnung des Verfalls oder der Einziehung aus einem weiteren Staat eingegangen ist, das sich auf dieselben Vermögenswerte bezieht, und aus öffentlichem Interesse der Vollstreckung dieser Anordnung Vorrang eingeräumt werden soll.
 
 ##### § 88d Verfahren
 
-- **(1)** Erachtet die nach den §§ 50 und 51 zuständige Staatsanwaltschaft das Ersuchen für zulässig und beabsichtigt sie, keine Ablehnungsgründe nach § 88c geltend zu machen, leitet sie geeignete und erforderliche Maßnahmen zur einstweiligen Sicherstellung der zu vollstreckenden Vermögenswerte entsprechend den §§ 111b bis 111d der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) ein und gibt der betroffenen Person sowie Dritten, die den Umständen des Falles nach Rechte an dem zu vollstreckenden Gegenstand geltend machen könnten, Gelegenheit, sich zu äußern. Entscheidet die Staatsanwaltschaft, nicht von den Ablehnungsgründen nach § 88c Nummer 1 bis 3 Gebrauch zu machen, begründet sie diese Entscheidung in dem Antrag auf gerichtliche Entscheidung über die Vollstreckbarkeit.
+- **(1)** Erachtet die nach den §§ 50 und 51 zuständige Staatsanwaltschaft das Ersuchen für zulässig und beabsichtigt sie, keine Ablehnungsgründe nach § 88c geltend zu machen, leitet sie geeignete und erforderliche Maßnahmen zur einstweiligen Sicherstellung der zu vollstreckenden Vermögenswerte entsprechend den §§ 111b bis 111d der [Strafprozessordnung](../../laws/germany/stpo.md) ein und gibt der betroffenen Person sowie Dritten, die den Umständen des Falles nach Rechte an dem zu vollstreckenden Gegenstand geltend machen könnten, Gelegenheit, sich zu äußern. Entscheidet die Staatsanwaltschaft, nicht von den Ablehnungsgründen nach § 88c Nummer 1 bis 3 Gebrauch zu machen, begründet sie diese Entscheidung in dem Antrag auf gerichtliche Entscheidung über die Vollstreckbarkeit.
 - **(2)** Die zuständige Behörde kann das Verfahren aufschieben,
   - **1.** solange anzunehmen ist, dass die Anordnung gleichzeitig in einem anderen Mitgliedstaat vollständig vollstreckt wird oder
   - **2.** solange das Verfahren zur Anerkennung und Vollstreckung der ausländischen Anordnung laufende Straf- und Vollstreckungsverfahren beeinträchtigen könnte.
-- **(3)** In Abweichung von § 54 Absatz 1 wird die ausländische Anordnung durch das Gericht gemäß den §§ 50 und 55 für vollstreckbar erklärt, soweit deren Vollstreckung zulässig ist und die Staatsanwaltschaft ihr Ermessen, nicht von den Ablehnungsgründen nach § 88c Nummer 1 bis 3 Gebrauch zu machen, fehlerfrei ausgeübt hat. In der Beschlussformel ist auch der zu vollstreckende Geldbetrag oder Vermögensgegenstand anzugeben. § 54 Absatz 2a und 4 gilt entsprechend. Die verhängte Sanktion ist in die ihr im deutschen Recht am meisten entsprechende Sanktion umzuwandeln, wenn die Entscheidungsformel der ausländischen Anordnung nicht nach § 459g der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) vollstreckbar ist.
+- **(3)** In Abweichung von § 54 Absatz 1 wird die ausländische Anordnung durch das Gericht gemäß den §§ 50 und 55 für vollstreckbar erklärt, soweit deren Vollstreckung zulässig ist und die Staatsanwaltschaft ihr Ermessen, nicht von den Ablehnungsgründen nach § 88c Nummer 1 bis 3 Gebrauch zu machen, fehlerfrei ausgeübt hat. In der Beschlussformel ist auch der zu vollstreckende Geldbetrag oder Vermögensgegenstand anzugeben. § 54 Absatz 2a und 4 gilt entsprechend. Die verhängte Sanktion ist in die ihr im deutschen Recht am meisten entsprechende Sanktion umzuwandeln, wenn die Entscheidungsformel der ausländischen Anordnung nicht nach § 459g der [Strafprozessordnung](../../laws/germany/stpo.md) vollstreckbar ist.
 
 ##### § 88e Vollstreckung
 
-- **(1)** § 57 Absatz 1 gilt mit der Maßgabe, dass sich die Zuständigkeit für die Vollstreckung einer ausländischen Anordnung auch dann nach den Bestimmungen des [Jugendgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/255/redirect) richtet, wenn die Sanktion nicht gemäß § 88d Absatz 3 Satz 4 umgewandelt wurde und das Gericht bei der Entscheidung über die Vollstreckbarkeit das [Jugendgerichtsgesetz](https://www.revosax.sachsen.de/federal_laws/255/redirect) angewendet hat.
+- **(1)** § 57 Absatz 1 gilt mit der Maßgabe, dass sich die Zuständigkeit für die Vollstreckung einer ausländischen Anordnung auch dann nach den Bestimmungen des [Jugendgerichtsgesetzes](../../laws/germany/jgg.md) richtet, wenn die Sanktion nicht gemäß § 88d Absatz 3 Satz 4 umgewandelt wurde und das Gericht bei der Entscheidung über die Vollstreckbarkeit das [Jugendgerichtsgesetz](../../laws/germany/jgg.md) angewendet hat.
 - **(2)** § 57 Absatz 4 gilt entsprechend mit der Maßgabe, dass die Anordnung der Haft zur Abgabe einer eidesstattlichen Versicherung über das Vermögen oder über den Verbleib von Vermögensgegenständen nur mit Zustimmung der zuständigen Behörde des ersuchenden Mitgliedstaates erfolgen darf.
 - **(3)** Die Vollstreckung kann unter den Voraussetzungen des § 88d Absatz 2 einstweilen eingestellt werden.
 
@@ -3866,7 +3866,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ##### § 89 Sicherstellungsmaßnahmen
 
-- Auf Ersuchen eines Mitgliedstaates der Europäischen Union um eine Sicherstellungsmaßnahme nach den §§ 111b bis 111d der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) zur Vorbereitung einer im ersuchenden Mitgliedstaat zu treffenden Einziehungs- oder Verfallsentscheidung finden die §§ 91 und 94 bis 96 entsprechende Anwendung.
+- Auf Ersuchen eines Mitgliedstaates der Europäischen Union um eine Sicherstellungsmaßnahme nach den §§ 111b bis 111d der [Strafprozessordnung](../../laws/germany/stpo.md) zur Vorbereitung einer im ersuchenden Mitgliedstaat zu treffenden Einziehungs- oder Verfallsentscheidung finden die §§ 91 und 94 bis 96 entsprechende Anwendung.
 
 ##### § 90 Ausgehende Ersuchen
 
@@ -3874,7 +3874,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **1.** berechtigter Grund zu der Annahme besteht, dass sich ein bestimmter oder verschiedene Vermögensgegenstände, die von der zu vollstreckenden Entscheidung umfasst sind, in verschiedenen Mitgliedstaaten befinden könnten oder
   - **2.** die Vollstreckung in einen bestimmten Vermögensgegenstand oder wegen eines Geldbetrages es erfordert, das Ersuchen an mehrere Mitgliedstaaten zu richten.
 - **(2)** Noch nicht erledigte Ersuchen sind zurückzunehmen, sobald die Voraussetzungen nach Absatz 1 nicht mehr vorliegen.
-- **(3)** Bezieht sich die Anordnung des Verfalls oder der Einziehung auf einen bestimmten Gegenstand, kann die zuständige Vollstreckungsbehörde der ersatzweisen Vollstreckung eines seinem Wert entsprechenden Geldbetrages zustimmen, wenn eine Entscheidung nach § 76 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) erfolgt ist.
+- **(3)** Bezieht sich die Anordnung des Verfalls oder der Einziehung auf einen bestimmten Gegenstand, kann die zuständige Vollstreckungsbehörde der ersatzweisen Vollstreckung eines seinem Wert entsprechenden Geldbetrages zustimmen, wenn eine Entscheidung nach § 76 des [Strafgesetzbuchs](../../laws/germany/stgb.md) erfolgt ist.
 - **(4)** Aus dem Sechsten Teil dieses Gesetzes sind § 71 Absatz 5 sowie die §§ 71a und 72 anzuwenden.
 
 #### Abschnitt 4 Bewährungsmaßnahmen und alternative Sanktionen
@@ -3933,7 +3933,7 @@ generated_by: "pipeline/germany/saxony.py"
 ###### § 90c Ergänzende Zulässigkeitsvoraussetzungen
 
 - **(1)** Die Vollstreckung des Erkenntnisses und die Überwachung der darauf beruhenden Bewährungsmaßnahmen oder alternativen Sanktionen sind nicht zulässig, wenn
-  - **1.** die verurteilte Person zum Zeitpunkt der Tat schuldunfähig nach § 19 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) oder strafrechtlich nicht verantwortlich nach § 3 des [Jugendgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/255/redirect) war,
+  - **1.** die verurteilte Person zum Zeitpunkt der Tat schuldunfähig nach § 19 des [Strafgesetzbuchs](../../laws/germany/stgb.md) oder strafrechtlich nicht verantwortlich nach § 3 des [Jugendgerichtsgesetzes](../../laws/germany/jgg.md) war,
   - **2.** die verurteilte Person zu der Verhandlung, die dem Erkenntnis zugrunde liegt, nicht persönlich erschienen ist,
   - **3.** die verurteilte Person
     - **a)** wegen derselben Tat, die dem Erkenntnis zugrunde liegt, bereits von einem anderen Mitgliedstaat, als dem, in dem gegen sie das Erkenntnis ergangen ist, rechtskräftig abgeurteilt worden ist und
@@ -3965,7 +3965,7 @@ generated_by: "pipeline/germany/saxony.py"
     - **a)** ist im Hinblick auf Angaben, die im Formblatt verlangt sind, unvollständig oder entspricht offensichtlich nicht dem ausländischen Erkenntnis oder der Bewährungsentscheidung und
     - **b)** der andere Mitgliedstaat hat diese Angaben nicht vollständig oder berichtigt nachgereicht,
   - **2.** das Erkenntnis soll gegen eine Person mit deutscher Staatsangehörigkeit vollstreckt werden, die ihren gewöhnlichen Wohnsitz nicht in der Bundesrepublik Deutschland hat,
-  - **3.** die Tat wurde zu einem wesentlichen Teil in der Bundesrepublik Deutschland oder in einem der in § 4 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) genannten Verkehrsmittel begangen oder
+  - **3.** die Tat wurde zu einem wesentlichen Teil in der Bundesrepublik Deutschland oder in einem der in § 4 des [Strafgesetzbuchs](../../laws/germany/stgb.md) genannten Verkehrsmittel begangen oder
   - **4.** die Dauer der Bewährungsmaßnahme oder der alternativen Sanktion beträgt weniger als sechs Monate.
 - **(2)** Die Bewilligung einer nach den §§ 90b bis 90d zulässigen Vollstreckung eines ausländischen Erkenntnisses, nicht aber die darauf beruhende Überwachung von Bewährungsmaßnahmen oder alternativen Sanktionen, kann ferner abgelehnt werden, wenn die Staatsanwaltschaft oder das Gericht festgestellt hat, dass das ausländische Erkenntnis nur teilweise vollstreckbar ist und mit der zuständigen Behörde des anderen Mitgliedstaates keine Einigung darüber erzielen konnte, inwieweit das Erkenntnis vollstreckt werden soll.
 
@@ -3973,7 +3973,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** 1Über die Bewilligung der Vollstreckung des ausländischen Erkenntnisses und die Überwachung der darauf beruhenden Bewährungsmaßnahmen oder alternativen Sanktionen entscheidet die nach § 50 Satz 2 und § 51 zuständige Staatsanwaltschaft. Sie gibt der verurteilten Person Gelegenheit, sich zu äußern. Hiervon kann abgesehen werden, wenn bereits eine Stellungnahme der verurteilten Person vorliegt.
 - **(2)** Entscheidet die Staatsanwaltschaft, die Bewilligungshindernisse nach § 90e nicht geltend zu machen, begründet sie diese Entscheidung in dem Antrag auf gerichtliche Entscheidung über die Vollstreckbarkeit des ausländischen Erkenntnisses und die Zulässigkeit der Überwachung der Bewährungsmaßnahmen oder alternativen Sanktionen.
-- **(3)** Bewilligt die Staatsanwaltschaft die Vollstreckung des ausländischen Erkenntnisses und die Überwachung der darauf beruhenden Bewährungsmaßnahmen oder alternativen Sanktionen in der Bundesrepublik Deutschland nicht, begründet sie diese Entscheidung. Die Staatsanwaltschaft stellt der verurteilten Person die Entscheidung zu, sofern sich die verurteilte Person mit der Vollstreckung des ausländischen Erkenntnisses und der Überwachung der Bewährungsmaßnahmen oder alternativen Sanktionen in der Bundesrepublik Deutschland einverstanden erklärt hat. Die verurteilte Person kann binnen zwei Wochen nach Zustellung einen Antrag auf gerichtliche Entscheidung stellen. Die §§ 297 bis 300 und 302 Absatz 1 Satz 1, Absatz 2 der Strafprozessordnung über Rechtsmittel und die §§ 42 bis 47 der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) über Fristen und Wiedereinsetzung in den vorigen Stand gelten entsprechend.
+- **(3)** Bewilligt die Staatsanwaltschaft die Vollstreckung des ausländischen Erkenntnisses und die Überwachung der darauf beruhenden Bewährungsmaßnahmen oder alternativen Sanktionen in der Bundesrepublik Deutschland nicht, begründet sie diese Entscheidung. Die Staatsanwaltschaft stellt der verurteilten Person die Entscheidung zu, sofern sich die verurteilte Person mit der Vollstreckung des ausländischen Erkenntnisses und der Überwachung der Bewährungsmaßnahmen oder alternativen Sanktionen in der Bundesrepublik Deutschland einverstanden erklärt hat. Die verurteilte Person kann binnen zwei Wochen nach Zustellung einen Antrag auf gerichtliche Entscheidung stellen. Die §§ 297 bis 300 und 302 Absatz 1 Satz 1, Absatz 2 der Strafprozessordnung über Rechtsmittel und die §§ 42 bis 47 der [Strafprozessordnung](../../laws/germany/stpo.md) über Fristen und Wiedereinsetzung in den vorigen Stand gelten entsprechend.
 - **(4)** Statt die Überwachung der Bewährungsmaßnahmen oder alternativen Sanktionen zusammen mit der Vollstreckung des ausländischen Erkenntnisses nach Absatz 3 nicht zu bewilligen, kann die Staatsanwaltschaft auch allein die Überwachung der Bewährungsmaßnahmen oder alternativen Sanktionen bewilligen. Die Staatsanwaltschaft begründet diese Entscheidung in dem Antrag auf gerichtliche Entscheidung über die Zulässigkeit der Überwachung von Bewährungsmaßnahmen oder alternativen Sanktionen.
 
 ###### § 90g Gerichtliches Verfahren
@@ -4006,7 +4006,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **2.** die Voraussetzungen für den Erlass der Auflagen und Weisungen nach dem im Geltungsbereich dieses Gesetzes geltenden Recht nicht erfüllt sind,
   - **3.** die auferlegten Bewährungsmaßnahmen oder die verhängten alternativen Sanktionen an die Lebensführung der verurteilten Person unzumutbare Anforderungen stellen oder
   - **4.** die auferlegten Bewährungsmaßnahmen oder die verhängten alternativen Sanktionen nicht hinreichend bestimmt sind.
-- Sieht das ausländische Erkenntnis oder die Bewährungsentscheidung eine Bewährungszeit oder Führungsaufsicht von mehr als fünf Jahren vor, so senkt das Gericht die Dauer der Bewährungszeit oder Führungsaufsicht außer in den Fällen des § 68c Absatz 2 und 3 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) auf das Höchstmaß von fünf Jahren. Wäre nach deutschem Recht Jugendstrafrecht anzuwenden, gilt Satz 2 mit der Maßgabe, dass im Fall einer Bewährungszeit oder Führungsaufsicht von mehr als drei Jahren das Höchstmaß drei Jahre beträgt. § 55 Absatz 1 Satz 2 gilt mit der Maßgabe, dass in der Entscheidungsformel auch die zu überwachenden Bewährungsmaßnahmen oder alternativen Sanktionen und gegebenenfalls die Dauer der Bewährungszeit anzugeben sind.
+- Sieht das ausländische Erkenntnis oder die Bewährungsentscheidung eine Bewährungszeit oder Führungsaufsicht von mehr als fünf Jahren vor, so senkt das Gericht die Dauer der Bewährungszeit oder Führungsaufsicht außer in den Fällen des § 68c Absatz 2 und 3 des [Strafgesetzbuchs](../../laws/germany/stgb.md) auf das Höchstmaß von fünf Jahren. Wäre nach deutschem Recht Jugendstrafrecht anzuwenden, gilt Satz 2 mit der Maßgabe, dass im Fall einer Bewährungszeit oder Führungsaufsicht von mehr als drei Jahren das Höchstmaß drei Jahre beträgt. § 55 Absatz 1 Satz 2 gilt mit der Maßgabe, dass in der Entscheidungsformel auch die zu überwachenden Bewährungsmaßnahmen oder alternativen Sanktionen und gegebenenfalls die Dauer der Bewährungszeit anzugeben sind.
 
 ###### § 90i Bewilligung nach gerichtlicher Entscheidung
 
@@ -4016,14 +4016,14 @@ generated_by: "pipeline/germany/saxony.py"
 
 ###### § 90j Ergänzende Regelungen zur Vollstreckung
 
-- **(1)** Nach der Bewilligung der Vollstreckung des ausländischen Erkenntnisses und der Überwachung der darauf beruhenden Bewährungsmaßnahmen überwacht das für die Entscheidung nach § 90h zuständige Gericht während der Bewährungszeit die Lebensführung der verurteilten Person, namentlich die Erfüllung von Auflagen und Weisungen sowie von Anerbieten und Zusagen. Das Gericht trifft alle nachträglichen Entscheidungen, die sich auf eine Vollstreckungsaussetzung zur Bewährung beziehen, soweit der andere Mitgliedstaat die Überwachung ausgesetzt hat. Wurde die verhängte oder zuvor bestimmte freiheitsentziehende Sanktion gemäß § 90h Absatz 5 Satz 1 Nummer 2 in eine nach dem [Jugendgerichtsgesetz](https://www.revosax.sachsen.de/federal_laws/255/redirect) zulässige Sanktion umgewandelt, so richtet sich die Zuständigkeit für die Überwachung der Lebensführung der verurteilten Person und für alle nachträglichen Entscheidungen, die sich auf eine Vollstreckungsaussetzung zur Bewährung beziehen, nach den Bestimmungen des [Jugendgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/255/redirect).
-- **(2)** Hat ein Gericht des anderen Mitgliedstaates gegen die verurteilte Person eine oder mehrere der in § 90b Absatz 1 Satz 1 Nummer 6 genannten alternativen Sanktionen verhängt und für den Fall des Verstoßes gegen die alternativen Sanktionen eine freiheitsentziehende Sanktion bestimmt (§ 90b Absatz 1 Satz 1 Nummer 2 Buchstabe c), so gilt Absatz 1 mit der Maßgabe, dass das Gericht die Einhaltung der alternativen Sanktionen überwacht und gegebenenfalls gegen die verurteilte Person die zuvor bestimmte freiheitsentziehende Sanktion verhängt, wenn es entsprechend den §§ 56f und 67g des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) oder entsprechend § 26 des [Jugendgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/255/redirect) die Aussetzung der Vollstreckung einer freiheitsentziehenden Sanktion widerrufen würde.
+- **(1)** Nach der Bewilligung der Vollstreckung des ausländischen Erkenntnisses und der Überwachung der darauf beruhenden Bewährungsmaßnahmen überwacht das für die Entscheidung nach § 90h zuständige Gericht während der Bewährungszeit die Lebensführung der verurteilten Person, namentlich die Erfüllung von Auflagen und Weisungen sowie von Anerbieten und Zusagen. Das Gericht trifft alle nachträglichen Entscheidungen, die sich auf eine Vollstreckungsaussetzung zur Bewährung beziehen, soweit der andere Mitgliedstaat die Überwachung ausgesetzt hat. Wurde die verhängte oder zuvor bestimmte freiheitsentziehende Sanktion gemäß § 90h Absatz 5 Satz 1 Nummer 2 in eine nach dem [Jugendgerichtsgesetz](../../laws/germany/jgg.md) zulässige Sanktion umgewandelt, so richtet sich die Zuständigkeit für die Überwachung der Lebensführung der verurteilten Person und für alle nachträglichen Entscheidungen, die sich auf eine Vollstreckungsaussetzung zur Bewährung beziehen, nach den Bestimmungen des [Jugendgerichtsgesetzes](../../laws/germany/jgg.md).
+- **(2)** Hat ein Gericht des anderen Mitgliedstaates gegen die verurteilte Person eine oder mehrere der in § 90b Absatz 1 Satz 1 Nummer 6 genannten alternativen Sanktionen verhängt und für den Fall des Verstoßes gegen die alternativen Sanktionen eine freiheitsentziehende Sanktion bestimmt (§ 90b Absatz 1 Satz 1 Nummer 2 Buchstabe c), so gilt Absatz 1 mit der Maßgabe, dass das Gericht die Einhaltung der alternativen Sanktionen überwacht und gegebenenfalls gegen die verurteilte Person die zuvor bestimmte freiheitsentziehende Sanktion verhängt, wenn es entsprechend den §§ 56f und 67g des [Strafgesetzbuchs](../../laws/germany/stgb.md) oder entsprechend § 26 des [Jugendgerichtsgesetzes](../../laws/germany/jgg.md) die Aussetzung der Vollstreckung einer freiheitsentziehenden Sanktion widerrufen würde.
 - **(3)** Das Gericht belehrt die verurteilte Person über
   - **1.** die Bedeutung der Aussetzung der Strafe oder Maßregel zur Bewährung, über die Bedeutung der alternativen Sanktionen oder der Führungsaufsicht,
   - **2.** die Dauer der Bewährungszeit oder Führungsaufsicht,
   - **3.** die Bewährungsmaßnahmen und
   - **4.** die Möglichkeit, die Aussetzung zu widerrufen oder die zuvor bestimmte freiheitsentziehende Sanktion zu verhängen.
-- Hat das Gericht Auflagen und Weisungen nach § 90h Absatz 7 in Weisungen nach § 68b Absatz 1 des Strafgesetzbuchs umgewandelt, so belehrt das Gericht die verurteilte Person auch über die Möglichkeit einer Bestrafung nach § 145a des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect). Der Vorsitzende kann einen beauftragten oder ersuchten Richter mit der Belehrung betrauen.
+- Hat das Gericht Auflagen und Weisungen nach § 90h Absatz 7 in Weisungen nach § 68b Absatz 1 des Strafgesetzbuchs umgewandelt, so belehrt das Gericht die verurteilte Person auch über die Möglichkeit einer Bestrafung nach § 145a des [Strafgesetzbuchs](../../laws/germany/stgb.md). Der Vorsitzende kann einen beauftragten oder ersuchten Richter mit der Belehrung betrauen.
 - **(4)** In Abweichung von § 57 Absatz 6 ist, nachdem mit der Überwachung der Bewährungsmaßnahmen oder alternativen Sanktionen in der Bundesrepublik Deutschland begonnen worden ist, von der Vollstreckung und Überwachung nur abzusehen, wenn
   - **1.** eine zuständige Stelle des anderen Mitgliedstaates mitteilt, dass die Voraussetzungen für die Vollstreckung und Überwachung auf Grund eines Wiederaufnahmeverfahrens, einer Amnestie oder einer Gnadenentscheidung entfallen sind oder
   - **2.** die verurteilte Person aus der Bundesrepublik Deutschland geflohen ist.
@@ -4060,7 +4060,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(2)** Hält sich die verurteilte Person in der Bundesrepublik Deutschland auf, darf die Vollstreckungsbehörde die Übertragung der Vollstreckung und Überwachung nur bewilligen, wenn sich die verurteilte Person damit einverstanden erklärt hat. Das Einverständnis der verurteilten Person ist zu Protokoll eines Richters zu erklären. Es kann nicht widerrufen werden. Die verurteilte Person ist über die Rechtsfolgen ihres Einverständnisses und dessen Unwiderruflichkeit zu belehren.
 - **(3)** Die Vollstreckungsbehörde hat die verurteilte Person über die Entscheidung, ein Ersuchen um Vollstreckung und Überwachung an einen anderen Mitgliedstaat zu stellen, schriftlich zu unterrichten. Hält sich die verurteilte Person im Hoheitsbereich des anderen Mitgliedstaates auf, darf die Vollstreckungsbehörde dessen zuständige Behörde bitten, die Unterrichtung an die verurteilte Person weiterzuleiten. Dem Ersuchen um Vollstreckung sind alle abgegebenen Stellungnahmen der verurteilten Person und ihres gesetzlichen Vertreters in schriftlicher Form beizufügen.
 - **(4)** Die Vollstreckungsbehörde kann ein Ersuchen um Vollstreckung und Überwachung zurücknehmen, wenn der andere Mitgliedstaat mit der Überwachung noch nicht begonnen hat.
-- **(5)** Bewilligt die Vollstreckungsbehörde nicht, dass die Vollstreckung einer freiheitsentziehenden Sanktion nach Absatz 1 Satz 1 Nummer 1 und die Überwachung der Auflagen und Weisungen nach Absatz 1 Satz 1 Nummer 2 an einen anderen Mitgliedstaat übertragen werden, oder nimmt sie ein Ersuchen gemäß Absatz 4 zurück, so begründet sie diese Entscheidung. Die Vollstreckungsbehörde stellt die Entscheidung der verurteilten Person zu, sofern die verurteilte Person der Vollstreckung und Überwachung in dem anderen Mitgliedstaat zugestimmt hat. Die verurteilte Person kann binnen zwei Wochen nach Zustellung einen Antrag auf gerichtliche Entscheidung stellen. Die §§ 297 bis 300 und 302 Absatz 1 Satz 1, Absatz 2 der Strafprozessordnung über Rechtsmittel und die §§ 42 bis 47 der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) über Fristen und Wiedereinsetzung in den vorigen Stand gelten entsprechend.
+- **(5)** Bewilligt die Vollstreckungsbehörde nicht, dass die Vollstreckung einer freiheitsentziehenden Sanktion nach Absatz 1 Satz 1 Nummer 1 und die Überwachung der Auflagen und Weisungen nach Absatz 1 Satz 1 Nummer 2 an einen anderen Mitgliedstaat übertragen werden, oder nimmt sie ein Ersuchen gemäß Absatz 4 zurück, so begründet sie diese Entscheidung. Die Vollstreckungsbehörde stellt die Entscheidung der verurteilten Person zu, sofern die verurteilte Person der Vollstreckung und Überwachung in dem anderen Mitgliedstaat zugestimmt hat. Die verurteilte Person kann binnen zwei Wochen nach Zustellung einen Antrag auf gerichtliche Entscheidung stellen. Die §§ 297 bis 300 und 302 Absatz 1 Satz 1, Absatz 2 der Strafprozessordnung über Rechtsmittel und die §§ 42 bis 47 der [Strafprozessordnung](../../laws/germany/stpo.md) über Fristen und Wiedereinsetzung in den vorigen Stand gelten entsprechend.
 
 ###### § 90m Gerichtliches Verfahren auf Antrag der verurteilten Person
 
@@ -4075,7 +4075,7 @@ generated_by: "pipeline/germany/saxony.py"
 ###### § 90n Inländisches Vollstreckungsverfahren
 
 - **(1)** Die deutsche Vollstreckungsbehörde sieht von der Vollstreckung und Überwachung ab, soweit der andere Mitgliedstaat sie übernommen und durchgeführt hat. Sie kann die Vollstreckung und Überwachung fortsetzen, sobald der andere Mitgliedstaat ihr mitgeteilt hat, dass er von der weiteren Vollstreckung und Überwachung absieht.
-- **(2)** Hat der andere Mitgliedstaat die Auflagen und Weisungen, die der verurteilten Person für die Dauer oder für einen Teil der Bewährungszeit erteilt wurden, umgewandelt oder nachträglich geändert, so wandelt das zuständige Gericht die Auflagen und Weisungen entsprechend § 90h Absatz 7 Satz 1 um. Zuständig ist das Gericht, das für die nach § 453 der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) oder nach § 58 des [Jugendgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/255/redirect) zu treffenden Entscheidungen zuständig ist.
+- **(2)** Hat der andere Mitgliedstaat die Auflagen und Weisungen, die der verurteilten Person für die Dauer oder für einen Teil der Bewährungszeit erteilt wurden, umgewandelt oder nachträglich geändert, so wandelt das zuständige Gericht die Auflagen und Weisungen entsprechend § 90h Absatz 7 Satz 1 um. Zuständig ist das Gericht, das für die nach § 453 der [Strafprozessordnung](../../laws/germany/stpo.md) oder nach § 58 des [Jugendgerichtsgesetzes](../../laws/germany/jgg.md) zu treffenden Entscheidungen zuständig ist.
 - **(3)** Hat der andere Mitgliedstaat die Bewährungszeit um mehr als die Hälfte der zunächst bestimmten Bewährungszeit verlängert, so senkt das Gericht die Dauer der Bewährungszeit auf dieses Höchstmaß, sofern die verlängerte Bewährungszeit fünf Jahre überschreitet. War nach deutschem Recht Jugendstrafrecht anzuwenden, gilt Satz 2 mit der Maßgabe, dass das Höchstmaß vier Jahre beträgt. Die Leistungen, die die verurteilte Person zur Erfüllung von Auflagen, Anerbieten, Weisungen oder Zusagen im anderen Mitgliedstaat erbracht hat, werden angerechnet.
 
 #### Abschnitt 5 Überwachung von Maßnahmen zur Vermeidung von Untersuchungshaft
@@ -4106,7 +4106,7 @@ generated_by: "pipeline/germany/saxony.py"
     - **i)** die Verpflichtung, den Kontakt mit bestimmten Gegenständen, die mit der zur Last gelegten Straftat im Zusammenhang stehen, zu meiden.
 - **(2)** Abweichend von Absatz 1 Satz 2 Nummer 1 ist die Überwachung von Maßnahmen in Steuer-, Zoll- und Währungsangelegenheiten auch zulässig, wenn das deutsche Recht keine gleichartigen Steuer-, Zoll- und Währungsbestimmungen enthält wie das Recht des anderen Mitgliedstaates.
 - **(3)** Die Überwachung einer Maßnahme ist unzulässig, wenn
-  - **1.** die zu überwachende Person im Zeitpunkt der Tat nach § 19 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) schuldunfähig oder nach § 3 des [Jugendgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/255/redirect) strafrechtlich nicht verantwortlich war,
+  - **1.** die zu überwachende Person im Zeitpunkt der Tat nach § 19 des [Strafgesetzbuchs](../../laws/germany/stgb.md) schuldunfähig oder nach § 3 des [Jugendgerichtsgesetzes](../../laws/germany/jgg.md) strafrechtlich nicht verantwortlich war,
   - **2.** die zu überwachende Person
     - **a)** wegen derselben Tat, die der Entscheidung zugrunde liegt, bereits von einem anderen Mitgliedstaat als dem, in dem gegen sie die Entscheidung ergangen ist, rechtskräftig abgeurteilt worden ist und
     - **b)** im Falle der Verurteilung zu einer Sanktion diese bereits vollstreckt worden ist, gerade vollstreckt wird oder nach dem Recht des Urteilsstaates nicht mehr vollstreckt werden kann oder
@@ -4132,7 +4132,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(3)** Entscheidet die Staatsanwaltschaft, die Bewilligungshindernisse nach § 90r nicht geltend zu machen, begründet sie diese Entscheidung in dem Antrag auf gerichtliche Entscheidung über die Zulässigkeit der Überwachungsübernahme. Die zuständige Behörde des anderen Mitgliedstaates ist bereits vor Stellung des Antrags auf gerichtliche Entscheidung durch die Staatsanwaltschaft zu unterrichten über
   - **1.** die Gründe, warum es im Falle eines Verstoßes gegen eine Maßnahme abgelehnt werden müsste, die zu überwachende Person auszuliefern, und
   - **2.** die Nichtgeltendmachung des Bewilligungshindernisses.
-- **(4)** Bewilligt die Staatsanwaltschaft die Übernahme der Überwachung nicht, begründet sie diese Entscheidung. Die Staatsanwaltschaft stellt der zu überwachenden Person die Entscheidung zu. Die zu überwachende Person kann binnen zwei Wochen nach Zustellung der ablehnenden Bewilligungsentscheidung einen Antrag auf gerichtliche Entscheidung stellen. Die §§ 297 bis 300 und 302 Absatz 1 Satz 1, Absatz 2 der Strafprozessordnung über Rechtsmittel und die §§ 42 bis 47 der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) über Fristen und Wiedereinsetzung in den vorigen Stand gelten entsprechend.
+- **(4)** Bewilligt die Staatsanwaltschaft die Übernahme der Überwachung nicht, begründet sie diese Entscheidung. Die Staatsanwaltschaft stellt der zu überwachenden Person die Entscheidung zu. Die zu überwachende Person kann binnen zwei Wochen nach Zustellung der ablehnenden Bewilligungsentscheidung einen Antrag auf gerichtliche Entscheidung stellen. Die §§ 297 bis 300 und 302 Absatz 1 Satz 1, Absatz 2 der Strafprozessordnung über Rechtsmittel und die §§ 42 bis 47 der [Strafprozessordnung](../../laws/germany/stpo.md) über Fristen und Wiedereinsetzung in den vorigen Stand gelten entsprechend.
 
 ##### § 90t Gerichtliches Verfahren
 
@@ -4185,7 +4185,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ##### § 90y Abgabe der Überwachung
 
-- **(1)** Das gemäß § 126 der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) zuständige Gericht kann von einem deutschen Gericht erlassene Überwachungsmaßnahmen zur Vermeidung von Untersuchungshaft zur Überwachung nach Maßgabe des Rahmenbeschlusses Überwachungsanordnung an einen anderen Mitgliedstaat der Europäischen Union übertragen. Die Übertragung ist nur zulässig, wenn die zu überwachende Person
+- **(1)** Das gemäß § 126 der [Strafprozessordnung](../../laws/germany/stpo.md) zuständige Gericht kann von einem deutschen Gericht erlassene Überwachungsmaßnahmen zur Vermeidung von Untersuchungshaft zur Überwachung nach Maßgabe des Rahmenbeschlusses Überwachungsanordnung an einen anderen Mitgliedstaat der Europäischen Union übertragen. Die Übertragung ist nur zulässig, wenn die zu überwachende Person
   - **1.** in diesem Mitgliedstaat ihren rechtmäßigen gewöhnlichen Aufenthalt hat und
   - **2.** sich mit einer Rückkehr in diesen Mitgliedstaat einverstanden erklärt hat, nachdem sie über die betreffenden Maßnahmen unterrichtet wurde, oder
   - **3.** sich bereits in diesem Mitgliedstaat aufhält.
@@ -4230,7 +4230,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ##### § 92 Übermittlung von Informationen einschließlich personenbezogener Daten an Mitgliedstaaten der Europäischen Union
 
-- **(1)** Auf ein Ersuchen einer Strafverfolgungsbehörde eines Mitgliedstaates der Europäischen Union, das nach Maßgabe des Rahmenbeschlusses 2006/960/JI des Rates vom 18. Dezember 2006 über die Vereinfachung des Austauschs von Informationen und Erkenntnissen zwischen den Strafverfolgungsbehörden der Mitgliedstaaten der Europäischen Union (ABl. L 386 vom 29.12.2006, S. 89, L 75 vom 15.3.2007, S. 26) gestellt worden ist, können die zuständigen Polizeibehörden des Bundes und der Länder Informationen einschließlich personenbezogener Daten zum Zweck der Verfolgung von Straftaten übermitteln. Die Übermittlung erfolgt unter den gleichen gesetzlichen Voraussetzungen wie an eine inländische Polizeibehörde. Die Regelungen des § 3 des [Bundeskriminalamtgesetzes](https://www.revosax.sachsen.de/federal_laws/507/redirect) über den internationalen Dienstverkehr der Polizeien des Bundes und der Länder bleiben unberührt.
+- **(1)** Auf ein Ersuchen einer Strafverfolgungsbehörde eines Mitgliedstaates der Europäischen Union, das nach Maßgabe des Rahmenbeschlusses 2006/960/JI des Rates vom 18. Dezember 2006 über die Vereinfachung des Austauschs von Informationen und Erkenntnissen zwischen den Strafverfolgungsbehörden der Mitgliedstaaten der Europäischen Union (ABl. L 386 vom 29.12.2006, S. 89, L 75 vom 15.3.2007, S. 26) gestellt worden ist, können die zuständigen Polizeibehörden des Bundes und der Länder Informationen einschließlich personenbezogener Daten zum Zweck der Verfolgung von Straftaten übermitteln. Die Übermittlung erfolgt unter den gleichen gesetzlichen Voraussetzungen wie an eine inländische Polizeibehörde. Die Regelungen des § 3 des [Bundeskriminalamtgesetzes](../../laws/germany/bkag_2018.md) über den internationalen Dienstverkehr der Polizeien des Bundes und der Länder bleiben unberührt.
 - **(2)** Bei der Übermittlung nach Absatz 1 ist mitzuteilen, dass die Verwendung als Beweismittel in einem Gerichtsverfahren unzulässig ist, es sei denn, die für Entscheidungen über Ersuchen nach dem Fünften Teil zuständige Bewilligungsbehörde hat ihre Zustimmung zur Verwendung als Beweismittel erteilt. Entsprechend entscheidet die für Ersuchen nach dem Fünften Teil zuständige Behörde auch über ein Ersuchen um nachträgliche Genehmigung der Verwertbarkeit als Beweismittel.
 - **(3)** Die Übermittlung von Informationen einschließlich personenbezogener Daten nach Absatz 1 ist unzulässig, wenn
   - **1.** hierdurch wesentliche Sicherheitsinteressen des Bundes oder der Länder beeinträchtigt würden,
@@ -4280,9 +4280,9 @@ generated_by: "pipeline/germany/saxony.py"
   - **1.** die beiderseitige Strafbarkeit nicht zu prüfen ist, wenn die dem Ersuchen zugrunde liegende Tat nach dem Recht des ersuchenden Staates mit einer Freiheitsstrafe im Höchstmaß von mindestens drei Jahren bedroht ist und den in Artikel 3 Absatz 2 des Rahmenbeschlusses Sicherstellung aufgeführten Deliktsgruppen zugehörig ist,
   - **2.** ein Ersuchen in Steuer-, Abgaben-, Zoll- und Währungsangelegenheiten auch zulässig ist, wenn das deutsche Recht keine gleichartigen Steuern vorschreibt oder keine gleichartigen Steuer-, Abgaben-, Zoll- und Währungsbestimmungen enthält wie das Recht des ersuchenden Mitgliedstaates.
 - **(2)** Die Bewilligung von Ersuchen nach Absatz 1 ist unzulässig, wenn
-  - **1.** ein Beschlagnahmeverbot nach § 77 Abs. 1 in Verbindung mit § 97 der [Strafprozessordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) besteht oder
+  - **1.** ein Beschlagnahmeverbot nach § 77 Abs. 1 in Verbindung mit § 97 der [Strafprozessordnung](../../laws/germany/stpo.md) besteht oder
   - **2.** der Verfolgte wegen derselben Tat, die dem Ersuchen zu Grunde liegt, bereits von einem anderen als dem ersuchenden Mitgliedstaat rechtskräftig abgeurteilt worden ist, vorausgesetzt, dass im Fall der Verurteilung die Sanktion bereits vollstreckt worden ist, gerade vollstreckt wird oder nach dem Recht des Urteilsstaates nicht mehr vollstreckt werden kann.
-- Dies gilt nicht, wenn das Ersuchen der Vorbereitung einer Anordnung des Verfalls oder der Einziehung dient und eine solche Maßnahme entsprechend § 76a des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) selbständig angeordnet werden könnte.
+- Dies gilt nicht, wenn das Ersuchen der Vorbereitung einer Anordnung des Verfalls oder der Einziehung dient und eine solche Maßnahme entsprechend § 76a des [Strafgesetzbuchs](../../laws/germany/stgb.md) selbständig angeordnet werden könnte.
 - **(3)** Die Bewilligung von Ersuchen um Maßnahmen nach § 58 Abs. 3 und § 67 kann aufgeschoben werden, solange
   - **1.** sie laufende strafrechtliche Ermittlungen beeinträchtigen könnte und
   - **2.** die das Ersuchen betreffenden Gegenstände für ein anderes Strafverfahren beschlagnahmt oder sonst sichergestellt sind.
@@ -4322,7 +4322,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 99 Einschränkung von Grundrechten
 
-- Die Grundrechte der körperlichen Unversehrtheit (Artikel 2 Abs. 2 Satz 1 des Grundgesetzes), der Freiheit der Person (Artikel 2 Abs. 2 Satz 2 des Grundgesetzes), des Brief-, Post- und Fernmeldegeheimnisses (Artikel 10 Abs. 1 des Grundgesetzes), der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) und des Schutzes vor Auslieferung (Artikel 16 Abs. 2 Satz 1 des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect)) werden nach Maßgabe dieses Gesetzes eingeschränkt.
+- Die Grundrechte der körperlichen Unversehrtheit (Artikel 2 Abs. 2 Satz 1 des Grundgesetzes), der Freiheit der Person (Artikel 2 Abs. 2 Satz 2 des Grundgesetzes), des Brief-, Post- und Fernmeldegeheimnisses (Artikel 10 Abs. 1 des Grundgesetzes), der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) und des Schutzes vor Auslieferung (Artikel 16 Abs. 2 Satz 1 des [Grundgesetzes](../../laws/germany/gg.md)) werden nach Maßgabe dieses Gesetzes eingeschränkt.
 
 ### Nummer 2
 
@@ -4330,12 +4330,12 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 1
 
-- Dieses Gesetz gilt für Vollstreckungsersuchen nach dem Übereinkommen vom 21. März 1983 über die Überstellung verurteilter Personen (BGBl. 1991 II S. 1007) (Übereinkommen), nach dem Zusatzprotokoll vom 18. Dezember 1997 zum [Übereinkommen über die Überstellung verurteilter Personen](https://www.revosax.sachsen.de/federal_laws/401/redirect) (BGBl. 2002 II S. 2866) (Zusatzprotokoll) und nach dem Schengener Durchführungsübereinkommen vom 19. Juni 1990 (BGBl. 1993 II S. 1010).
+- Dieses Gesetz gilt für Vollstreckungsersuchen nach dem Übereinkommen vom 21. März 1983 über die Überstellung verurteilter Personen (BGBl. 1991 II S. 1007) (Übereinkommen), nach dem Zusatzprotokoll vom 18. Dezember 1997 zum [Übereinkommen über die Überstellung verurteilter Personen](http://www.gesetze-im-internet.de/_vp_bk/) (BGBl. 2002 II S. 2866) (Zusatzprotokoll) und nach dem Schengener Durchführungsübereinkommen vom 19. Juni 1990 (BGBl. 1993 II S. 1010).
 
 #### § 2
 
-- **(1)** Bei Vollstreckungsersuchen nach dem Übereinkommen, nach Artikel 2 des Zusatzprotokolls und nach den Artikeln 68 und 69 des Schengener Durchführungsübereinkommens ist § 71 Abs. 3 und 4 des [Gesetzes über die internationale Rechtshilfe in Strafsachen](https://www.revosax.sachsen.de/federal_laws/251/redirect) nicht anzuwenden.
-- **(2)** Bei Vollstreckungsersuchen nach Artikel 3 des Zusatzprotokolls ist § 71 Abs. 4 des [Gesetzes über die internationale Rechtshilfe in Strafsachen](https://www.revosax.sachsen.de/federal_laws/251/redirect) anzuwenden.
+- **(1)** Bei Vollstreckungsersuchen nach dem Übereinkommen, nach Artikel 2 des Zusatzprotokolls und nach den Artikeln 68 und 69 des Schengener Durchführungsübereinkommens ist § 71 Abs. 3 und 4 des [Gesetzes über die internationale Rechtshilfe in Strafsachen](../../laws/germany/irg.md) nicht anzuwenden.
+- **(2)** Bei Vollstreckungsersuchen nach Artikel 3 des Zusatzprotokolls ist § 71 Abs. 4 des [Gesetzes über die internationale Rechtshilfe in Strafsachen](../../laws/germany/irg.md) anzuwenden.
 
 #### § 3
 
@@ -4353,7 +4353,7 @@ generated_by: "pipeline/germany/saxony.py"
 #### § 6
 
 - **(1)** Das Gericht kann die Festhalteanordnung vor der Übergabe der verurteilten Person an die Behörden des Vollstreckungsstaates erlassen und die Ausschreibung zur Festnahme sowie die erforderlichen Fahndungsmaßnahmen anordnen. Die verurteilte Person ist zu richterlichem Protokoll zu belehren.
-- **(2)** In der Ausschreibung ist die verurteilte Person möglichst genau zu bezeichnen und soweit erforderlich zu beschreiben; eine Abbildung darf beigefügt werden. Der Strafausspruch, der Tag der Rechtskraft der Entscheidung, die zum Zeitpunkt der Überstellung noch zu verbüßende Restfreiheitsstrafe und das die Festhaltung anordnende Gericht sind anzugeben. Zuständig für den Erlaß der Festhalteanordnung ist das Gericht des ersten Rechtszuges, oder, wenn gegen den Verurteilten im Geltungsbereich dieses Gesetzes eine Freiheitsstrafe vollstreckt wird, die Strafvollstreckungskammer. § 462a Abs. 1 Satz 1 und 2, Abs. 3 und 6 der [Strafprozeßordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) gilt entsprechend.
+- **(2)** In der Ausschreibung ist die verurteilte Person möglichst genau zu bezeichnen und soweit erforderlich zu beschreiben; eine Abbildung darf beigefügt werden. Der Strafausspruch, der Tag der Rechtskraft der Entscheidung, die zum Zeitpunkt der Überstellung noch zu verbüßende Restfreiheitsstrafe und das die Festhaltung anordnende Gericht sind anzugeben. Zuständig für den Erlaß der Festhalteanordnung ist das Gericht des ersten Rechtszuges, oder, wenn gegen den Verurteilten im Geltungsbereich dieses Gesetzes eine Freiheitsstrafe vollstreckt wird, die Strafvollstreckungskammer. § 462a Abs. 1 Satz 1 und 2, Abs. 3 und 6 der [Strafprozeßordnung](../../laws/germany/stpo.md) gilt entsprechend.
 
 #### § 7
 
@@ -4382,7 +4382,7 @@ generated_by: "pipeline/germany/saxony.py"
 #### § 11
 
 - **(1)** Der Richter setzt den Vollzug einer Festhalteanordnung aus, wenn weniger einschneidende Maßnahmen die Erwartung hinreichend begründen, daß der Zweck der Festhaltung auch durch sie erreicht werden kann.
-- **(2)** § 116 Abs. 1 Satz 2 und Abs. 4, §§ 116a, 123 und 124 der [Strafprozeßordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) sowie § 72 Abs. 1, Abs. 2 Satz 1 des [Jugendgerichtsgesetzes](https://www.revosax.sachsen.de/federal_laws/255/redirect) gelten entsprechend.
+- **(2)** § 116 Abs. 1 Satz 2 und Abs. 4, §§ 116a, 123 und 124 der [Strafprozeßordnung](../../laws/germany/stpo.md) sowie § 72 Abs. 1, Abs. 2 Satz 1 des [Jugendgerichtsgesetzes](../../laws/germany/jgg.md) gelten entsprechend.
 
 #### § 12
 
@@ -4397,11 +4397,11 @@ generated_by: "pipeline/germany/saxony.py"
 #### § 14
 
 - **(1)** Geht eine Mitteilung nach Artikel 15 Buchstabe b des Übereinkommens ein oder steht sonst innerhalb der Frist des § 7 Abs. 1 Buchstabe c fest, daß die verurteilte Person vor Abschluß der Vollstreckung sich dem Vollzug der Sanktion entzogen hat, so wird die Vollstreckung der Sanktion fortgesetzt.
-- **(2)** Die aufgrund der Anordnung nach § 5 erlittene Haft sowie die im Vollstreckungsstaat erlittene Freiheitsentziehung ist auf die noch zu vollstreckende Restfreiheitsstrafe anzurechnen. § 450a Abs. 2 der [Strafprozeßordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) gilt entsprechend.
+- **(2)** Die aufgrund der Anordnung nach § 5 erlittene Haft sowie die im Vollstreckungsstaat erlittene Freiheitsentziehung ist auf die noch zu vollstreckende Restfreiheitsstrafe anzurechnen. § 450a Abs. 2 der [Strafprozeßordnung](../../laws/germany/stpo.md) gilt entsprechend.
 
 #### § 15
 
-- Das Grundrecht der Freiheit der Person (Artikel 2 Abs. 2 Satz 2 des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect)) wird nach Maßgabe dieses Gesetzes eingeschränkt.
+- Das Grundrecht der Freiheit der Person (Artikel 2 Abs. 2 Satz 2 des [Grundgesetzes](../../laws/germany/gg.md)) wird nach Maßgabe dieses Gesetzes eingeschränkt.
 
 #### § 16
 
@@ -4410,7 +4410,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Nummer 3
 
-- [Gesetz über die Konsularbeamten, ihre Aufgaben und Befugnisse](https://www.revosax.sachsen.de/federal_laws/265/redirect)<br/> ([Konsulargesetz](https://www.revosax.sachsen.de/federal_laws/265/redirect))<br/> – Auszug –
+- [Gesetz über die Konsularbeamten, ihre Aufgaben und Befugnisse](../../laws/germany/konsg.md)<br/> ([Konsulargesetz](../../laws/germany/konsg.md))<br/> – Auszug –
 
 - Eingangsformel
 
@@ -4451,7 +4451,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **1.** vor ihnen abgegebene Willenserklärungen und Versicherungen an Eides statt zu beurkunden,
   - **2.** Unterschriften, Handzeichen sowie Abschriften zu beglaubigen oder sonstige einfache Zeugnisse (z.B. Lebensbescheinigungen) auszustellen.
 - **(2)** Die von einem Konsularbeamten aufgenommenen Urkunden stehen den von einem inländischen Notar aufgenommenen gleich.
-- **(3)** Für das Verfahren bei der Beurkundung gelten die Vorschriften des [Beurkundungsgesetzes](https://www.revosax.sachsen.de/federal_laws/808/redirect) vom 28. August 1969 (Bundesgesetzbl. I S. 1513) mit folgenden Abweichungen:
+- **(3)** Für das Verfahren bei der Beurkundung gelten die Vorschriften des [Beurkundungsgesetzes](../../laws/germany/beurkg.md) vom 28. August 1969 (Bundesgesetzbl. I S. 1513) mit folgenden Abweichungen:
   - **1.** Urkunden können auf Verlangen auch in einer anderen als der deutschen Sprache errichtet werden.
   - **2.** Dolmetscher brauchen nicht vereidigt zu werden.
   - **3.** Die Abschrift einer nicht beglaubigten Abschrift soll nicht beglaubigt werden.
@@ -4511,18 +4511,18 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Vereinbarung<br/> zwischen der Bundesregierung und den Landesregierungen von Baden-Württemberg, Bayern, Berlin, Brandenburg, Bremen, Hamburg, Hessen, Mecklenburg-Vorpommern, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Saarland, Sachsen, Sachsen-Anhalt, Schleswig-Holstein und Thüringen über die Zuständigkeit im Rechtshilfeverkehr mit dem Ausland in strafrechtlichen Angelegenheiten (Zuständigkeitsvereinbarung 2004)<br/> Vom 28. April 2004
 
-- Zur Regelung der Zuständigkeit im Rechtshilfeverkehr mit dem Ausland in strafrechtlichen Angelegenheiten wird nach § 74 Abs. 2 des [Gesetzes über die internationale Rechtshilfe in Strafsachen](https://www.revosax.sachsen.de/federal_laws/251/redirect) ([IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)) vom 23. Dezember 1982 (BGBl. I S. 2071) zwischen der Regierung der Bundesrepublik Deutschland und den Regierungen der Länder folgende Vereinbarung abgeschlossen:
-  - **1.** Die Bundesregierung überträgt den Landesregierungen die Ausübung ihrer Befugnisse zur Entscheidung über eingehende und ausgehende Ersuchen in allen Angelegenheiten des [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) mit einem Mitgliedstaat der Europäischen Union. Ist das Ersuchen auf grenzüberschreitende Observation oder auf Durchlieferung gerichtet, überträgt die Bundesregierung die Ausübung ihrer Befugnisse für das gesamte Gebiet der Bundesrepublik Deutschland auf diejenige Landesregierung, in deren Gebiet die Grenze überschritten bzw. der Verfolgte zur Durchlieferung überstellt werden soll.
+- Zur Regelung der Zuständigkeit im Rechtshilfeverkehr mit dem Ausland in strafrechtlichen Angelegenheiten wird nach § 74 Abs. 2 des [Gesetzes über die internationale Rechtshilfe in Strafsachen](../../laws/germany/irg.md) ([IRG](../../laws/germany/irg.md)) vom 23. Dezember 1982 (BGBl. I S. 2071) zwischen der Regierung der Bundesrepublik Deutschland und den Regierungen der Länder folgende Vereinbarung abgeschlossen:
+  - **1.** Die Bundesregierung überträgt den Landesregierungen die Ausübung ihrer Befugnisse zur Entscheidung über eingehende und ausgehende Ersuchen in allen Angelegenheiten des [IRG](../../laws/germany/irg.md) mit einem Mitgliedstaat der Europäischen Union. Ist das Ersuchen auf grenzüberschreitende Observation oder auf Durchlieferung gerichtet, überträgt die Bundesregierung die Ausübung ihrer Befugnisse für das gesamte Gebiet der Bundesrepublik Deutschland auf diejenige Landesregierung, in deren Gebiet die Grenze überschritten bzw. der Verfolgte zur Durchlieferung überstellt werden soll.
   - **2.** Die Bundesregierung überträgt den Landesregierungen im Übrigen die Ausübung ihrer Befugnisse zur Entscheidung über eingehende Ersuchen in
-    - **a)** Angelegenheiten des Zweiten Teils des [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) (Auslieferung an das Ausland), sofern das Auslieferungsersuchen auf einer völkerrechtlichen Übereinkunft beruht und diese den Geschäftsweg zwischen einer Behörde des ausländischen Staates und der Landesregierung oder einer sonstigen Landesbehörde vorsieht;
-    - **b)** Angelegenheiten des Vierten Teils des [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) (Rechtshilfe durch Vollstreckung ausländischer Erkenntnisse), sofern das Vollstreckungshilfeersuchen auf einer völkerrechtlichen Übereinkunft beruht und diese den Geschäftsweg zwischen einer Behörde des ausländischen Staates und der Landesregierung oder einer sonstigen Landesbehörde vorsieht;
-    - **c)** Angelegenheiten des Fünften Teils des IRG (sonstige Rechtshilfe), es sei denn, dass die Durchbeförderung von Zeugen (§ 64 IRG) oder die Durchbeförderung zur Vollstreckung (§ 65 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect)) begehrt wird;
-    - **d)** Angelegenheiten des Fünften Teils des Gesetzes über die Zusammenarbeit mit dem Internationalen Strafgerichtshof ([IStGH-Gesetz](https://www.revosax.sachsen.de/federal_laws/938/redirect)) vom 21. Juni 2002 (BGBl. I S. 2144) (sonstige Rechtshilfe) nach Absprache im Einzelfall (§ 68 Abs. 1 Satz 4 IStGH- Gesetz). Nummer 1 Satz 2 gilt entsprechend.
+    - **a)** Angelegenheiten des Zweiten Teils des [IRG](../../laws/germany/irg.md) (Auslieferung an das Ausland), sofern das Auslieferungsersuchen auf einer völkerrechtlichen Übereinkunft beruht und diese den Geschäftsweg zwischen einer Behörde des ausländischen Staates und der Landesregierung oder einer sonstigen Landesbehörde vorsieht;
+    - **b)** Angelegenheiten des Vierten Teils des [IRG](../../laws/germany/irg.md) (Rechtshilfe durch Vollstreckung ausländischer Erkenntnisse), sofern das Vollstreckungshilfeersuchen auf einer völkerrechtlichen Übereinkunft beruht und diese den Geschäftsweg zwischen einer Behörde des ausländischen Staates und der Landesregierung oder einer sonstigen Landesbehörde vorsieht;
+    - **c)** Angelegenheiten des Fünften Teils des IRG (sonstige Rechtshilfe), es sei denn, dass die Durchbeförderung von Zeugen (§ 64 IRG) oder die Durchbeförderung zur Vollstreckung (§ 65 [IRG](../../laws/germany/irg.md)) begehrt wird;
+    - **d)** Angelegenheiten des Fünften Teils des Gesetzes über die Zusammenarbeit mit dem Internationalen Strafgerichtshof ([IStGH-Gesetz](../../laws/germany/istghg.md)) vom 21. Juni 2002 (BGBl. I S. 2144) (sonstige Rechtshilfe) nach Absprache im Einzelfall (§ 68 Abs. 1 Satz 4 IStGH- Gesetz). Nummer 1 Satz 2 gilt entsprechend.
   - **3.** Die Bundesregierung überträgt den Landesregierungen im Übrigen die Ausübung ihrer Befugnisse zur Stellung von ausgehenden
     - **a)** Auslieferungsersuchen und damit zusammenhängenden Ersuchen um Durchlieferung und um Herausgabe von Gegenständen in demselben Umfang wie bei eingehenden Ersuchen (Nummer 2a);
-    - **b)** Ersuchen um Vollstreckungshilfe nach § 71 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) und damit zusammenhängenden Ersuchen um Durchbeförderung in demselben Umfang wie bei eingehenden Ersuchen (Nummer 2b);
+    - **b)** Ersuchen um Vollstreckungshilfe nach § 71 [IRG](../../laws/germany/irg.md) und damit zusammenhängenden Ersuchen um Durchbeförderung in demselben Umfang wie bei eingehenden Ersuchen (Nummer 2b);
     - **c)** sonstigen Rechtshilfeersuchen an sämtliche Staaten mit Ausnahme von Ersuchen um Durchbeförderung von Zeugen und Durchbeförderung zur Vollstreckung;
-    - **d)** Rechtshilfeersuchen nach dem Sechsten Teil des IStGH-Gesetz (ausgehende Ersuchen) nach Absprache im Einzelfall (§ 68 Abs. 1 Satz 4 [IStGH-Gesetz](https://www.revosax.sachsen.de/federal_laws/938/redirect)).
+    - **d)** Rechtshilfeersuchen nach dem Sechsten Teil des IStGH-Gesetz (ausgehende Ersuchen) nach Absprache im Einzelfall (§ 68 Abs. 1 Satz 4 [IStGH-Gesetz](../../laws/germany/istghg.md)).
   - **4.** Die Landesregierungen haben in den Fällen der Nummern 1, 2 und 3 das Recht der weiteren Übertragung.
   - **5.** Ausgenommen von der Übertragung nach den Nummern 1, 2 und 3 sind Fälle, in denen
     - **a)** von mehreren ausländischen Staaten um die Auslieferung ein und desselben Verfolgten oder um die Herausgabe ein und desselben Gegenstandes ersucht wird, wenn für einen dieser Staaten die Ausübung der Befugnisse nicht der Landesregierung übertragen ist;
@@ -4532,7 +4532,7 @@ generated_by: "pipeline/germany/saxony.py"
       - **–** Gefahr im Verzug ist,
       - **–** aufgrund einer vertraglichen Pflicht eine Zustellung erfolgen soll oder
       - **–** es sich um ein Ersuchen im Rechtshilfeverkehr mit denjenigen Staaten, die das Zusatzprotokoll zum Europäischen Rechtshilfeübereinkommen ratifiziert haben, oder der Schweiz handelt;
-    - **d)** ein Bundesministerium die Ausübung seiner Befugnisse nach § 74 Abs. 1 Satz 3 [IRG](https://www.revosax.sachsen.de/federal_laws/251/redirect) auf nachgeordnete Bundesbehörden übertragen hat;
+    - **d)** ein Bundesministerium die Ausübung seiner Befugnisse nach § 74 Abs. 1 Satz 3 [IRG](../../laws/germany/irg.md) auf nachgeordnete Bundesbehörden übertragen hat;
     - **e)** für die Erledigung oder Anregung eines Rechtshilfeersuchens eine Bundesbehörde zuständig ist.
   - **6.** Im Einzelfall steht die Entscheidung der Landesregierung zu, deren Justizbehörde zur Zeit der Ausübung der übertragenen Befugnisse zuständig ist, die gerichtliche Entscheidung über die Zulässigkeit der Rechtshilfe herbeizuführen.
   - **7.** Die Landesregierungen übersenden der Bundesregierung in jedem Fall Abschriften
@@ -4585,17 +4585,17 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Für andere Sachen, insbesondere Surrogate, besteht auch im internationalen Rechtshilfeverkehr keine allgemeine Zollfreiheit. Stehen zur Zeit der Einfuhr der Waren, die im Rechtshilfeverkehr in das Inland verbracht werden, ihr Verwendungszweck, ihr endgültiger Verbleib im Inland oder andere Voraussetzungen für eine Zollfreistellung noch nicht fest, so kann ihre Abfertigung zur vorübergehenden Verwendung beantragt werden. Die Waren sind dann innerhalb einer bestimmten Frist einer Zollstelle erneut zu gestellen (zur Überwachung der Wiederausfuhr oder zu einer anderen Zollbehandlung). Bei fristgerechter Wiederausfuhr werden keine Einfuhrabgaben erhoben. Vorschriften des Außenwirtschaftsrechts
 
-- Soweit nach den §§ 12 bis 19 der Zollverordnung vom 23. Dezember 1993 (BGBl. I S. 2449) sowie nach Kapitel I der Verordnung (EWG) Nummer 918/83 des Rates vom 28. März 1983 über das gemeinschaftliche System der Zollbefreiungen (ABl. EG Nummer L 105 S. 1) in der jeweils geltenden Fassung die eingeführten Waren zollfrei sind, unterliegt ihre Einfuhr gemäß § 32 Abs. 1 Nummer 33 der [Außenwirtschaftsverordnung](https://www.revosax.sachsen.de/federal_laws/1033/redirect) in der Fassung der Bekanntmachung vom 22. November 1993 (BGBl. I S. 1934, 2493), zuletzt geändert durch die 67. Änderungsverordnung vom 7. Dezember 2004 (BAnz. S. 24 209), keinen Beschränkungen.
+- Soweit nach den §§ 12 bis 19 der Zollverordnung vom 23. Dezember 1993 (BGBl. I S. 2449) sowie nach Kapitel I der Verordnung (EWG) Nummer 918/83 des Rates vom 28. März 1983 über das gemeinschaftliche System der Zollbefreiungen (ABl. EG Nummer L 105 S. 1) in der jeweils geltenden Fassung die eingeführten Waren zollfrei sind, unterliegt ihre Einfuhr gemäß § 32 Abs. 1 Nummer 33 der [Außenwirtschaftsverordnung](../../regulations/germany/awv_2013.md) in der Fassung der Bekanntmachung vom 22. November 1993 (BGBl. I S. 1934, 2493), zuletzt geändert durch die 67. Änderungsverordnung vom 7. Dezember 2004 (BAnz. S. 24 209), keinen Beschränkungen.
 
-- Die Einfuhr von in- und ausländischen Zahlungsmitteln in das Bundesgebiet ist unbeschränkt zulässig. Gemäß § 1 Abs. 3a des [Zollverwaltungsgesetzes](https://www.revosax.sachsen.de/federal_laws/447/redirect) wird jedoch zur Verhinderung und Verfolgung der Geldwäsche nach § 261 des [Strafgesetzbuches](https://www.revosax.sachsen.de/federal_laws/372/redirect) die Einfuhr, Ausfuhr und Durchfuhr in das, aus dem und durch das Zollgebiet der Gemeinschaft sowie das sonstige Verbringen von Bargeld oder gleichgestellten Zahlungsmitteln in den, aus dem und durch den Geltungsbereich des [Zollverwaltungsgesetzes](https://www.revosax.sachsen.de/federal_laws/447/redirect) zollamtlich überwacht.
+- Die Einfuhr von in- und ausländischen Zahlungsmitteln in das Bundesgebiet ist unbeschränkt zulässig. Gemäß § 1 Abs. 3a des [Zollverwaltungsgesetzes](../../laws/germany/zollvg.md) wird jedoch zur Verhinderung und Verfolgung der Geldwäsche nach § 261 des [Strafgesetzbuches](../../laws/germany/stgb.md) die Einfuhr, Ausfuhr und Durchfuhr in das, aus dem und durch das Zollgebiet der Gemeinschaft sowie das sonstige Verbringen von Bargeld oder gleichgestellten Zahlungsmitteln in den, aus dem und durch den Geltungsbereich des [Zollverwaltungsgesetzes](../../laws/germany/zollvg.md) zollamtlich überwacht.
 
-- Marktordnungsvorschriften Für die Einfuhr von Erzeugnissen, die den gemeinsamen Marktorganisationen unterliegen sowie von Erzeugnissen, für die in Ergänzung oder zur Sicherung einer gemeinsamen Marktorganisation Regelungen des EG-Rechts getroffen sind (Marktordnungswaren), gilt das Gesetz zur Durchführung der Gemeinsamen Marktorganisationen ([MOG](https://www.revosax.sachsen.de/federal_laws/291/redirect)) in der Fassung der Bekanntmachung vom 20. September 1995 (BGBl. I S. 1146) in der jeweils geltenden Fassung, soweit sich aus unmittelbar geltenden Rechtsakten des Rates oder der Kommission nichts anderes ergibt.
+- Marktordnungsvorschriften Für die Einfuhr von Erzeugnissen, die den gemeinsamen Marktorganisationen unterliegen sowie von Erzeugnissen, für die in Ergänzung oder zur Sicherung einer gemeinsamen Marktorganisation Regelungen des EG-Rechts getroffen sind (Marktordnungswaren), gilt das Gesetz zur Durchführung der Gemeinsamen Marktorganisationen ([MOG](../../laws/germany/mog.md)) in der Fassung der Bekanntmachung vom 20. September 1995 (BGBl. I S. 1146) in der jeweils geltenden Fassung, soweit sich aus unmittelbar geltenden Rechtsakten des Rates oder der Kommission nichts anderes ergibt.
 
-- Zuständig für die Erteilung von Genehmigungen im Außenwirtschaftsverkehr im Rahmen dieses Abschnitts ist die Bundesanstalt für Landwirtschaft und Ernährung für Marktordnungswaren, für die sie nach dem MOG und den dazu ergangenen Rechtsverordnungen zuständige Marktordnungsstelle ist. Gemeinsame Marktorganisationen im Sinne des [MOG](https://www.revosax.sachsen.de/federal_laws/291/redirect) sind Regelungen zur Schaffung und Durchführung der gemeinsamen Organisation der Agrarmärkte für die in Anhang I des Vertrages zur Gründung der Europäischen Gemeinschaft ([EG-Vertrag](https://www.revosax.sachsen.de/federal_laws/143/redirect)) aufgeführten Erzeugnisse (§ 1 Abs. 1 [MOG](https://www.revosax.sachsen.de/federal_laws/291/redirect)). Marktorganisationen und Regelungen zur Ergänzung oder Sicherung Gemeinsamer Marktorganisationen bestehen zurzeit (Stand 31. Dezember 2004) für:
+- Zuständig für die Erteilung von Genehmigungen im Außenwirtschaftsverkehr im Rahmen dieses Abschnitts ist die Bundesanstalt für Landwirtschaft und Ernährung für Marktordnungswaren, für die sie nach dem MOG und den dazu ergangenen Rechtsverordnungen zuständige Marktordnungsstelle ist. Gemeinsame Marktorganisationen im Sinne des [MOG](../../laws/germany/mog.md) sind Regelungen zur Schaffung und Durchführung der gemeinsamen Organisation der Agrarmärkte für die in Anhang I des Vertrages zur Gründung der Europäischen Gemeinschaft ([EG-Vertrag](../../laws/germany/egvertrg.md)) aufgeführten Erzeugnisse (§ 1 Abs. 1 [MOG](../../laws/germany/mog.md)). Marktorganisationen und Regelungen zur Ergänzung oder Sicherung Gemeinsamer Marktorganisationen bestehen zurzeit (Stand 31. Dezember 2004) für:
 
-- Getreide, Reis, Fette, Obst und Gemüse, Wein, Saatgut, Hopfen, Rohtabak, Faserflachs und Hanf, lebende Pflanzen und Waren des Blumenhandels, Zucker, Verarbeitungserzeugnisse aus Obst und Gemüse, Rindfleisch, Schweinefleisch, Geflügelfleisch, Eier, Milch und Milcherzeugnisse, Erzeugnisse der Fischerei und der Aquakultur, Trockenfutter, Schaf- und Ziegenfleisch, Bananen, Ethylalkohol landwirtschaftlichen Ursprungs, bestimmte in Anhang I des [EG-Vertrages](https://www.revosax.sachsen.de/federal_laws/143/redirect) aufgeführte Erzeugnisse, Glukose und Laktose, Eier- und Milchalbumin, bestimmte aus landwirtschaftlichen Erzeugnissen hergestellte Waren.
+- Getreide, Reis, Fette, Obst und Gemüse, Wein, Saatgut, Hopfen, Rohtabak, Faserflachs und Hanf, lebende Pflanzen und Waren des Blumenhandels, Zucker, Verarbeitungserzeugnisse aus Obst und Gemüse, Rindfleisch, Schweinefleisch, Geflügelfleisch, Eier, Milch und Milcherzeugnisse, Erzeugnisse der Fischerei und der Aquakultur, Trockenfutter, Schaf- und Ziegenfleisch, Bananen, Ethylalkohol landwirtschaftlichen Ursprungs, bestimmte in Anhang I des [EG-Vertrages](../../laws/germany/egvertrg.md) aufgeführte Erzeugnisse, Glukose und Laktose, Eier- und Milchalbumin, bestimmte aus landwirtschaftlichen Erzeugnissen hergestellte Waren.
 
-- Für Marktordnungswaren sind im Handel mit dritten Ländern vielfach Einfuhrlizenzen erforderlich. Andere Einfuhrverbote und -beschränkungen Für die Einfuhr von Kriegswaffen ist eine Genehmigung nach dem [Gesetz über die Kontrolle von Kriegswaffen](https://www.revosax.sachsen.de/federal_laws/944/redirect) in der Fassung der Bekanntmachung vom 22. November 1990 (BGBl. I S. 2506), zuletzt geändert durch Artikel 10 der Verordnung vom 25. November 2003 (BGBl. I S. 2304), erforderlich, soweit nicht § 15 dieses Gesetzes Anwendung findet.
+- Für Marktordnungswaren sind im Handel mit dritten Ländern vielfach Einfuhrlizenzen erforderlich. Andere Einfuhrverbote und -beschränkungen Für die Einfuhr von Kriegswaffen ist eine Genehmigung nach dem [Gesetz über die Kontrolle von Kriegswaffen](../../laws/germany/krwaffkontrg.md) in der Fassung der Bekanntmachung vom 22. November 1990 (BGBl. I S. 2506), zuletzt geändert durch Artikel 10 der Verordnung vom 25. November 2003 (BGBl. I S. 2304), erforderlich, soweit nicht § 15 dieses Gesetzes Anwendung findet.
 
 - Bei der Einfuhr von Betäubungsmitteln ist an Stelle der vorgeschriebenen Einfuhrgenehmigung des Bundesinstitutes für Arzneimittel und Medizinprodukte nach § 14 der Betäubungsmittel-Außenhandelsverordnung vom 16. Dezember 1981 (BGBl. I S. 1420), zuletzt geändert durch Artikel 3 der Verordnung vom 19. Juni 2001 (BGBl. I S. 1180), auch die Vorlage einer ausländischen Ausfuhrgenehmigung oder Ausfuhrerklärung ausreichend.
 
@@ -4605,15 +4605,15 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Zollrechtliche Bestimmungen
 
-- Waren, die nicht ordnungsgemäß in das Zollgebiet der Europäischen Gemeinschaft verbracht ("geschmuggelt") worden sind, dienen als Sicherung für einen Ausfall der Einfuhrabgaben (Artikel 57 Zollkodex in Verbindung mit § 13 des [Zollverwaltungsgesetzes](https://www.revosax.sachsen.de/federal_laws/447/redirect) und § 76 der Abgabenordnung; Sachhaftung). Von der Geltendmachung dieser Haftung wird abgesehen, wenn die Waren dem Verfügungsberechtigten abhanden gekommen sind (§ 76 Abs. 5 der Abgabenordnung). Bei Geltendmachung der Haftung durch Beschlagnahme nach § 76 Abs. 3 der [Abgabenordnung](https://www.revosax.sachsen.de/federal_laws/53/redirect) oder Sicherstellung nach § 13 Abs. 1 des [Zollverwaltungsgesetzes](https://www.revosax.sachsen.de/federal_laws/447/redirect) ist eine Herausgabe erst dann möglich, wenn – gleichgültig von wem – die Einfuhrabgaben entrichtet worden sind.
+- Waren, die nicht ordnungsgemäß in das Zollgebiet der Europäischen Gemeinschaft verbracht ("geschmuggelt") worden sind, dienen als Sicherung für einen Ausfall der Einfuhrabgaben (Artikel 57 Zollkodex in Verbindung mit § 13 des [Zollverwaltungsgesetzes](../../laws/germany/zollvg.md) und § 76 der Abgabenordnung; Sachhaftung). Von der Geltendmachung dieser Haftung wird abgesehen, wenn die Waren dem Verfügungsberechtigten abhanden gekommen sind (§ 76 Abs. 5 der Abgabenordnung). Bei Geltendmachung der Haftung durch Beschlagnahme nach § 76 Abs. 3 der [Abgabenordnung](../../laws/germany/ao_1977.md) oder Sicherstellung nach § 13 Abs. 1 des [Zollverwaltungsgesetzes](../../laws/germany/zollvg.md) ist eine Herausgabe erst dann möglich, wenn – gleichgültig von wem – die Einfuhrabgaben entrichtet worden sind.
 
-- Vorschriften des Außenwirtschaftsrechts<br/> Nach § 19 Abs. 1 Nummer 7 und 8 der Außenwirtschaftsverordnung ist die Ausfuhr von Gegenständen im internationalen Amts- und Rechtshilfeverkehr sowie von Gegenständen, die Behörden und Dienststellen der Bundesrepublik Deutschland zur Erledigung dienstlicher Aufgaben, zur eigenen dienstlichen Verwendung sowie zur Lagerung oder Ausbesserung ausführen, unbeschränkt zulässig. Der Zahlungsverkehr unterliegt den Verboten und Beschränkungen, die sich aus Sanktionen nach dem Gemeinschaftsrecht ergeben. Darüber hinaus gelten für die Leistung von Zahlungen an Gebietsfremde (ausgehende Zahlungen) die Meldebestimmungen der §§ 59 bis 67 der [Außenwirtschaftsverordnung](https://www.revosax.sachsen.de/federal_laws/1033/redirect).
+- Vorschriften des Außenwirtschaftsrechts<br/> Nach § 19 Abs. 1 Nummer 7 und 8 der Außenwirtschaftsverordnung ist die Ausfuhr von Gegenständen im internationalen Amts- und Rechtshilfeverkehr sowie von Gegenständen, die Behörden und Dienststellen der Bundesrepublik Deutschland zur Erledigung dienstlicher Aufgaben, zur eigenen dienstlichen Verwendung sowie zur Lagerung oder Ausbesserung ausführen, unbeschränkt zulässig. Der Zahlungsverkehr unterliegt den Verboten und Beschränkungen, die sich aus Sanktionen nach dem Gemeinschaftsrecht ergeben. Darüber hinaus gelten für die Leistung von Zahlungen an Gebietsfremde (ausgehende Zahlungen) die Meldebestimmungen der §§ 59 bis 67 der [Außenwirtschaftsverordnung](../../regulations/germany/awv_2013.md).
 
-- Vor Herausgabe von Gegenständen ist es zweckmäßig, zunächst zu prüfen, ob diese etwa wegen Zuwiderhandlungen gegen die Bestimmungen des Außenwirtschaftsgesetzes eingezogen werden können (§ 36 des [Außenwirtschaftsgesetzes](https://www.revosax.sachsen.de/federal_laws/72/redirect)).
+- Vor Herausgabe von Gegenständen ist es zweckmäßig, zunächst zu prüfen, ob diese etwa wegen Zuwiderhandlungen gegen die Bestimmungen des Außenwirtschaftsgesetzes eingezogen werden können (§ 36 des [Außenwirtschaftsgesetzes](../../laws/germany/awg_2013.md)).
 
 - Marktordnungsvorschriften<br/> Für die Ausfuhr von Waren, die in den Marktordnungsvorschriften aufgeführt sind, gelten entsprechende Regelungen (vgl. Buchstabe A Nummer 3).
 
-- Andere Ausfuhrverbote und -beschränkungen<br/> Für die Ausfuhr von Kriegswaffen ist eine Genehmigung nach dem [Gesetz über die Kontrolle von Kriegswaffen](https://www.revosax.sachsen.de/federal_laws/944/redirect) erforderlich, soweit nicht § 15 dieses Gesetzes Anwendung findet. Für die Ausfuhr der in der Ausfuhrliste (Anlage AL) zur [Außenwirtschaftsverordnung](https://www.revosax.sachsen.de/federal_laws/1033/redirect) genannten Gegenstände gelten die Vorschriften des [Außenwirtschaftsgesetzes](https://www.revosax.sachsen.de/federal_laws/72/redirect) und der [Außenwirtschaftsverordnung](https://www.revosax.sachsen.de/federal_laws/1033/redirect); für die in Anhang I der Verordnung (EG) Nummer 1334/2000 vom 22. Juni 2000 (ABl. EG Nummer L 159 S. 1) gelisteten und die nicht gelisteten Güter und Technologien mit doppeltem Verwendungszweck (dual-use-Güter) gelten zusätzlich die Vorschriften dieser Verordnung. Bei der Ausfuhr von Betäubungsmitteln ist nach § 14 der Betäubungsmittel-Außenhandelsverordnung eine Ausfuhrerklärung nach vorgeschriebenem Formblatt vorzulegen.
+- Andere Ausfuhrverbote und -beschränkungen<br/> Für die Ausfuhr von Kriegswaffen ist eine Genehmigung nach dem [Gesetz über die Kontrolle von Kriegswaffen](../../laws/germany/krwaffkontrg.md) erforderlich, soweit nicht § 15 dieses Gesetzes Anwendung findet. Für die Ausfuhr der in der Ausfuhrliste (Anlage AL) zur [Außenwirtschaftsverordnung](../../regulations/germany/awv_2013.md) genannten Gegenstände gelten die Vorschriften des [Außenwirtschaftsgesetzes](../../laws/germany/awg_2013.md) und der [Außenwirtschaftsverordnung](../../regulations/germany/awv_2013.md); für die in Anhang I der Verordnung (EG) Nummer 1334/2000 vom 22. Juni 2000 (ABl. EG Nummer L 159 S. 1) gelisteten und die nicht gelisteten Güter und Technologien mit doppeltem Verwendungszweck (dual-use-Güter) gelten zusätzlich die Vorschriften dieser Verordnung. Bei der Ausfuhr von Betäubungsmitteln ist nach § 14 der Betäubungsmittel-Außenhandelsverordnung eine Ausfuhrerklärung nach vorgeschriebenem Formblatt vorzulegen.
 
 - Die nachstehenden Bestimmungen entsprechen dem Stand vom 31. Dezember 2004. Wegen der zu erwartenden Änderungen ist jedoch jeweils die Übereinstimmung mit dem geltenden Recht zu prüfen. Die Zusammenstellung kann die im Verkehr mit dem Ausland geltenden Bestimmungen nicht in allen Einzelheiten aufzeigen. Es empfiehlt sich daher, im Einzelfall wegen weiterer Auskünfte mit den Zollbehörden in Verbindung zu treten.
 

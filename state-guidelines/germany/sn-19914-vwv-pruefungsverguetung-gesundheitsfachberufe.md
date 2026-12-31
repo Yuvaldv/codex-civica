@@ -21,7 +21,7 @@ generated_by: "pipeline/germany/saxony.py"
 ## I. Geltungsbereich
 
 - Für die Wahrnehmung von Aufgaben im Zusammenhang mit staatlichen Prüfungen von
-  - **1.** Altenpflegerinnen und Altenpflegern nach § 58 Absatz 2 des [Pflegeberufegesetz](https://www.revosax.sachsen.de/federal_laws/1055/redirect) vom 17. Juli 2017 (BGBl. I S. 2581), das zuletzt durch Artikel 9a des Gesetzes vom 11. Juli 2021 (BGBl. I S. 2754) geändert worden ist, in der jeweils geltenden Fassung,
+  - **1.** Altenpflegerinnen und Altenpflegern nach § 58 Absatz 2 des [Pflegeberufegesetz](https://www.bgbl.de/xaver/bgbl/start.xav?start=%2F%2F*%5B%40attr_id%3D%27bgbl117s2581.pdf%27%5D#__bgbl__%2F%2F*%5B%40attr_id%3D%27bgbl117s2581.pdf%27%5D__1556801536299) vom 17. Juli 2017 (BGBl. I S. 2581), das zuletzt durch Artikel 9a des Gesetzes vom 11. Juli 2021 (BGBl. I S. 2754) geändert worden ist, in der jeweils geltenden Fassung,
   - **2.** Anästhesietechnischen Assistentinnen und Anästhesietechnischen Assistenten,
   - **3.** Diätassistentinnen und Diätassistenten,
   - **4.** Ergotherapeutinnen und Ergotherapeuten,
@@ -57,7 +57,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **a)** für das Erstellen einer Aufsichtsarbeit einschließlich Musterlösung und Bewertungsvorschlag
     - Grundbetrag: 49,00 Euro
     - zusätzlich je Bearbeiterstunde: 37,00 Euro,
-  - **b)** für Prüfungsaufsicht je Zeitstunde eine Vergütung in Höhe des Mindestlohns nach der Rechtsverordnung der Bundesregierung gemäß § 11 Absatz 1 Satz 1 des [Mindestlohngesetzes](https://www.revosax.sachsen.de/federal_laws/989/redirect) vom 11. August 2014 (BGBl. I S. 1348), das zuletzt durch Artikel 1 des Gesetzes vom 28. Juni 2022 (BGBl. I S. 969) geändert worden ist, in der jeweils geltenden Fassung,
+  - **b)** für Prüfungsaufsicht je Zeitstunde eine Vergütung in Höhe des Mindestlohns nach der Rechtsverordnung der Bundesregierung gemäß § 11 Absatz 1 Satz 1 des [Mindestlohngesetzes](../../laws/germany/milog.md) vom 11. August 2014 (BGBl. I S. 1348), das zuletzt durch Artikel 1 des Gesetzes vom 28. Juni 2022 (BGBl. I S. 969) geändert worden ist, in der jeweils geltenden Fassung,
   - **c)** für die Korrektur und Bewertung einer Aufsichtsarbeit jeweils für Erst- und Zweitkorrektur je Bearbeiterstunde: 3,00 Euro.
 
 - **2.** Für die Abnahme des mündlichen oder praktischen Teils der jeweiligen staatlichen Prüfung werden je Prüfungskandidatin oder Prüfungskandidat und angefangenen 15 Minuten Prüfungsdauer gewährt: 6,00 Euro.
@@ -78,7 +78,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **3.** Die Vergütungen nach dieser Verwaltungsvorschrift erfolgen nur im Rahmen der hierfür im Staatshaushaltsplan bewilligten Mittel.
 
-- **4.** Eine Prüfungstätigkeit in Nebentätigkeit ist in der Regel als Ausübung eines freien Berufs anzusehen (BFH vom 14.3.1958 BStBl III S. 255, vom 2.4.1958 BStBl III S. 293 und vom 29.1.1987 BStBl II S. 783 wegen nebenamtlicher Prüfungstätigkeit eines Hochschullehrers). Ein Lohnsteuerabzug ist insofern nicht vorzunehmen. Die Zahlungsempfängerin oder der Zahlungsempfänger ist jedoch auf die Einkommenssteuererklärungspflicht hinzuweisen. Die Leistungen im Rahmen dieser Prüfungstätigkeiten sind unter den Voraussetzungen des § 4 Nummer 26 Buchstabe a des [Umsatzsteuergesetzes](https://www.revosax.sachsen.de/federal_laws/411/redirect) in der Fassung der Bekanntmachung vom 21. Februar 2005 (BGBl. I S. 386), das zuletzt durch Artikel 17 des Gesetzes vom 16. Dezember 2022 (BGBl. I S. 2294) geändert worden ist, von der Umsatzsteuer befreit.
+- **4.** Eine Prüfungstätigkeit in Nebentätigkeit ist in der Regel als Ausübung eines freien Berufs anzusehen (BFH vom 14.3.1958 BStBl III S. 255, vom 2.4.1958 BStBl III S. 293 und vom 29.1.1987 BStBl II S. 783 wegen nebenamtlicher Prüfungstätigkeit eines Hochschullehrers). Ein Lohnsteuerabzug ist insofern nicht vorzunehmen. Die Zahlungsempfängerin oder der Zahlungsempfänger ist jedoch auf die Einkommenssteuererklärungspflicht hinzuweisen. Die Leistungen im Rahmen dieser Prüfungstätigkeiten sind unter den Voraussetzungen des § 4 Nummer 26 Buchstabe a des [Umsatzsteuergesetzes](../../laws/germany/ustg_1980.md) in der Fassung der Bekanntmachung vom 21. Februar 2005 (BGBl. I S. 386), das zuletzt durch Artikel 17 des Gesetzes vom 16. Dezember 2022 (BGBl. I S. 2294) geändert worden ist, von der Umsatzsteuer befreit.
 
 ## V. Inkrafttreten und Außerkrafttreten
 

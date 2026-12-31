@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Rechtsbereinigt mit Stand vom 31. Oktober 2015
 
-- Aufgrund von § 152 Abs. 2 Satz 1 des [Gerichtsverfassungsgesetzes](https://www.revosax.sachsen.de/federal_laws/218/redirect) ( [GVG](https://www.revosax.sachsen.de/federal_laws/218/redirect)) in der Fassung der Bekanntmachung vom 9. Mai 1975 (BGBl. I S. 1077), das zuletzt durch Artikel 15c des Gesetzes vom 22. März 2005 (BGBl. I S. 837, 857) geändert worden ist, in Verbindung mit § 1 Abs. 1 Nr. 18 der Verordnung der Sächsischen Staatsregierung über die Übertragung von Zuständigkeiten zum Erlass von Rechtsverordnungen im Bereich der Rechtspflege auf das Sächsische Staatsministerium der Justiz (Zuständigkeitsübertragungsverordnung Justiz – [ZustÜVJu](https://www.revosax.sachsen.de/vorschrift/9710#p1)) vom 10. Dezember 2004 (SächsGVBl. S. 582), wird verordnet:
+- Aufgrund von § 152 Abs. 2 Satz 1 des [Gerichtsverfassungsgesetzes](../../laws/germany/gvg.md) ( [GVG](../../laws/germany/gvg.md)) in der Fassung der Bekanntmachung vom 9. Mai 1975 (BGBl. I S. 1077), das zuletzt durch Artikel 15c des Gesetzes vom 22. März 2005 (BGBl. I S. 837, 857) geändert worden ist, in Verbindung mit § 1 Abs. 1 Nr. 18 der Verordnung der Sächsischen Staatsregierung über die Übertragung von Zuständigkeiten zum Erlass von Rechtsverordnungen im Bereich der Rechtspflege auf das Sächsische Staatsministerium der Justiz (Zuständigkeitsübertragungsverordnung Justiz – [ZustÜVJu](https://www.revosax.sachsen.de/vorschrift/9710#p1)) vom 10. Dezember 2004 (SächsGVBl. S. 582), wird verordnet:
 
 ### § 1  Ermittlungspersonen der Staatsanwaltschaft
 
@@ -149,4 +149,4 @@ generated_by: "pipeline/germany/saxony.py"
 - <sup>1</sup>Diese Verordnung tritt am Tage nach ihrer Verkündung in Kraft. <sup>2</sup>Gleichzeitig tritt die [Verordnung des Sächsischen Staatsministeriums der Justiz über die Hilfsbeamten der Staatsanwaltschaft](https://www.revosax.sachsen.de/Text.link?stid=566) vom 26. März 1996 (SächsGVBl. S. 158) außer Kraft.
 - Dresden, den 5. April 2005
 - Der Staatsminister der Justiz <br/> Geert Mackenroth
-  - **1** § 1 geändert durch [Verordnung vom 7. Oktober 2015](https://www.revosax.sachsen.de/vorschrift/16651) (SächsGVBl. S. 611)
+  - **1** § 1 geändert durch [Verordnung vom 7. Oktober 2015](./sn-16651-aend-voermpsta.md) (SächsGVBl. S. 611)

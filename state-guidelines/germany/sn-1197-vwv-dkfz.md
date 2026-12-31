@@ -63,7 +63,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **–** Kfz-Art und Typ,
   - **–** eine Bestätigung, dass das Fahrzeug ein Dienstkraftfahrzeug des Landes ist.
 
-- **3.3** Für Fremdschäden haftet das Land nach dem [Pflichtversicherungsgesetz](https://www.revosax.sachsen.de/federal_laws/313/redirect) wie ein Haftpflichtversicherer in der Höhe, die dem Durchschnitt der Versicherungsleistungen der zehn größten Kfz-Haftpflichtversicherungen Deutschlands entspricht. Werden diese Summen überstiegen, so haften Land und Fahrer nach den allgemeinen Vorschriften.
+- **3.3** Für Fremdschäden haftet das Land nach dem [Pflichtversicherungsgesetz](../../laws/germany/pflvg.md) wie ein Haftpflichtversicherer in der Höhe, die dem Durchschnitt der Versicherungsleistungen der zehn größten Kfz-Haftpflichtversicherungen Deutschlands entspricht. Werden diese Summen überstiegen, so haften Land und Fahrer nach den allgemeinen Vorschriften.
 
 - **3.4** Der Fahrer haftet dem Land
   - **–** für Fremdschäden bis zu dem in Nummer 3.3 bezeichneten Betrag wie ein Haftpflichtversicherter gegenüber dem Versicherer nur bei Vorsatz oder bei Verletzung bestimmter versicherungsrechtlicher Obliegenheiten,
@@ -166,7 +166,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **13.2** Als Berufskraftfahrer darf eingesetzt werden, wer vom Amtsarzt oder dem ärztlichen Dienst der betreffenden Verwaltung für die jeweilige Fahrerlaubnisklasse für fahrtauglich erklärt wird.
 
-- **13.3** Soweit die Berufskraftfahrer überwiegend im Personenreiseverkehr eingesetzt werden, gilt für die gesundheitlichen Anforderungen § 48 Abs. 4 der Verordnung über die Zulassung von Personen zum Straßenverkehr ([Fahrerlaubnis-Verordnung](https://www.revosax.sachsen.de/federal_laws/919/redirect) – [FeV](https://www.revosax.sachsen.de/federal_laws/919/redirect)) vom 18. August 1998 (BGBl. I S. 2214), die zuletzt durch Artikel 5 des Gesetzes vom 11. September 2002 (BGBl. I S. 3574, 3585) geändert worden ist, in der jeweils geltenden Fassung, entsprechend. Die Untersuchungen sind nach längerer Krankheit oder anderer längerer Dienstunterbrechung aus Gesundheitsgründen, außerdem nach einem schweren Unfall, mindestens jedoch in Zeitabständen von drei Jahren zu wiederholen.
+- **13.3** Soweit die Berufskraftfahrer überwiegend im Personenreiseverkehr eingesetzt werden, gilt für die gesundheitlichen Anforderungen § 48 Abs. 4 der Verordnung über die Zulassung von Personen zum Straßenverkehr ([Fahrerlaubnis-Verordnung](../../regulations/germany/fev_2010.md) – [FeV](../../regulations/germany/fev_2010.md)) vom 18. August 1998 (BGBl. I S. 2214), die zuletzt durch Artikel 5 des Gesetzes vom 11. September 2002 (BGBl. I S. 3574, 3585) geändert worden ist, in der jeweils geltenden Fassung, entsprechend. Die Untersuchungen sind nach längerer Krankheit oder anderer längerer Dienstunterbrechung aus Gesundheitsgründen, außerdem nach einem schweren Unfall, mindestens jedoch in Zeitabständen von drei Jahren zu wiederholen.
 
 - **13.4** Für die Personenkraftwagenfahrer des Freistaates gelten die Bestimmungen des Tarifvertrages über die Arbeitsverhältnisse und Pauschallöhne der Personenkraftwagenfahrer der Länder.
 
@@ -210,7 +210,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **18** Verkehrsunfälle
 
-- **18.1** Das Verhalten bei Verkehrsunfällen richtet sich nach § 34 [StVO](https://www.revosax.sachsen.de/federal_laws/379/redirect).
+- **18.1** Das Verhalten bei Verkehrsunfällen richtet sich nach § 34 [StVO](../../regulations/germany/stvo_2013.md).
 
 - **18.2** Verkehrsunfälle sind grundsätzlich von der Polizei aufnehmen zu lassen. Bei Verkehrsunfällen ohne Personenschäden kann auf die polizeiliche Unfallaufnahme verzichtet werden, wenn der geschätzte Sachschaden bei jedem Unfallbeteiligten unter 500 EUR liegt.
 

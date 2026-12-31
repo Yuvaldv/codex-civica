@@ -34,7 +34,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **2.** Opfer sind
   - **a)** natürliche Personen, die als direkte Folge einer Straftat eine körperliche, geistige oder seelische Schädigung oder einen wirtschaftlichen Verlust erlitten haben sowie
-  - **b)** Angehörige im Sinne des § 11 Absatz 1 Nummer 1 [Strafgesetzbuch](https://www.revosax.sachsen.de/federal_laws/372/redirect) von Personen, deren Tod direkte Folge einer Straftat ist, und die durch den Tod dieser Person eine Schädigung erlitten haben und
+  - **b)** Angehörige im Sinne des § 11 Absatz 1 Nummer 1 [Strafgesetzbuch](../../laws/germany/stgb.md) von Personen, deren Tod direkte Folge einer Straftat ist, und die durch den Tod dieser Person eine Schädigung erlitten haben und
   - **c)** in eheähnlicher Gemeinschaft mit Personen nach Buchstabe b lebende.
 
 - **3.** Betroffene sind alle natürlichen Personen, die ohne Opfer nach Nummer 2 zu sein von einem Ereignis nach Ziffer I unmittelbar oder mittelbar, physisch oder psychisch beeinträchtigt worden sind. Betroffene sind insbesondere

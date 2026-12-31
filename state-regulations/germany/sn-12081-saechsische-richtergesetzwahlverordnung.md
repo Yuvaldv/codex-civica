@@ -198,8 +198,8 @@ generated_by: "pipeline/germany/saxony.py"
 - <sup>1</sup>Diese Verordnung tritt am Tage nach ihrer Verkündung in Kraft. <sup>2</sup>Gleichzeitig tritt die [Verordnung des Sächsischen Staatsministeriums der Justiz zu den Wahlen nach dem Richtergesetz des Freistaates Sachsen (SächsRiGWahlVO)](https://www.revosax.sachsen.de/Text.link?stid=4107) vom 15. Juni 2004 (SächsGVBl. S. 229) außer Kraft.
 - Dresden, den 16. August 2011
 - Der Staatsminister der Justiz und für Europa <br/> Dr. Jürgen Martens
-  - **1** Überschrift geändert durch [Verordnung vom 25. Februar 2021](https://www.revosax.sachsen.de/vorschrift/19033) (SächsGVBl. S. 286)
-  - **2** § 3 geändert durch [Verordnung vom 25. Februar 2021](https://www.revosax.sachsen.de/vorschrift/19033) (SächsGVBl. S. 286)
-  - **3** § 4 geändert durch [Verordnung vom 25. Februar 2021](https://www.revosax.sachsen.de/vorschrift/19033) (SächsGVBl. S. 286)
-  - **4** § 12a eingefügt durch [Verordnung vom 25. Februar 2021](https://www.revosax.sachsen.de/vorschrift/19033) (SächsGVBl. S. 286)
-  - **5** § 16 geändert durch [Verordnung vom 25. Februar 2021](https://www.revosax.sachsen.de/vorschrift/19033) (SächsGVBl. S. 286)
+  - **1** Überschrift geändert durch [Verordnung vom 25. Februar 2021](./sn-19033-aend-saechsrigwahlvo.md) (SächsGVBl. S. 286)
+  - **2** § 3 geändert durch [Verordnung vom 25. Februar 2021](./sn-19033-aend-saechsrigwahlvo.md) (SächsGVBl. S. 286)
+  - **3** § 4 geändert durch [Verordnung vom 25. Februar 2021](./sn-19033-aend-saechsrigwahlvo.md) (SächsGVBl. S. 286)
+  - **4** § 12a eingefügt durch [Verordnung vom 25. Februar 2021](./sn-19033-aend-saechsrigwahlvo.md) (SächsGVBl. S. 286)
+  - **5** § 16 geändert durch [Verordnung vom 25. Februar 2021](./sn-19033-aend-saechsrigwahlvo.md) (SächsGVBl. S. 286)

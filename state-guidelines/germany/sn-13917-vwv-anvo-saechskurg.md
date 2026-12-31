@@ -7,7 +7,6 @@ this_version_from: "2014-02-07"
 status: "Verwaltungsvorschrift des Sächsischen Staatsministeriums für Wirtschaft, Arbeit und Verkehr zur Verordnung der Sächsischen Staatsregierung über die Voraussetzungen der Anerkennung als Kur- oder Erholungsort im Freistaat Sachsen (ANVO SächsKurG) vom 10. Januar 2014 (SächsABl. S. 340), zuletzt enthalten in der Verwaltungsvorschrift vom 8. Dezember 2025 (SächsABl. SDr. S. S 263)"
 classification: "230-V14.1"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "REVOSax (Sächsische Staatskanzlei)"
 source_url: "https://www.revosax.sachsen.de/vorschrift/13917-VwV-ANVO-SaechsKurG"
 source_retrieved_at: "2026-12-31"
@@ -39,7 +38,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **b)** Kurortwissenschaftliche Entwicklungskonzeption mit Kurortentwicklungsplan (inhaltlich aktuell)
   - **c)** artbezogene Fachgutachten (gemäß Tabelle)
 
-- Zur Kurortanerkennung einzureichende Fachgutachten, gegliedert nach Artbezeichnungen (nur im Original)
+- <img src="/img/germany/sachsen/26815.jpg" alt="Zur Kurortanerkennung einzureichende Fachgutachten, gegliedert nach Artbezeichnungen" />
   - **3.** Spezielle Unterlagen für die Anerkennung von Erholungsorten
     - **a)** ErhoIungsortentwicklungskonzeption (inhaltlich aktuell)
     - **b)** Klimabeurteilung (nicht älter als 10 Jahre)

@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Rechtsbereinigt mit Stand vom 29. Juni 2024
 
-- Aufgrund von § 23 Abs. 5 Satz 3 und Abs. 8 des Gesetzes zur Verhütung und Bekämpfung von Infektionskrankheiten beim Menschen ([Infektionsschutzgesetz](https://www.revosax.sachsen.de/federal_laws/476/redirect) – [IfSG](https://www.revosax.sachsen.de/federal_laws/476/redirect)) vom 20. Juli 2000 (BGBl. I S. 1045), das zuletzt durch Artikel 1 des Gesetzes vom 28. Juli 2011 (BGBl. I S. 1622) geändert worden ist, wird verordnet:
+- Aufgrund von § 23 Abs. 5 Satz 3 und Abs. 8 des Gesetzes zur Verhütung und Bekämpfung von Infektionskrankheiten beim Menschen ([Infektionsschutzgesetz](../../laws/germany/ifsg.md) – [IfSG](../../laws/germany/ifsg.md)) vom 20. Juli 2000 (BGBl. I S. 1045), das zuletzt durch Artikel 1 des Gesetzes vom 28. Juli 2011 (BGBl. I S. 1622) geändert worden ist, wird verordnet:
 
 ### § 1  Regelungsgegenstand und Geltungsbereich
 
@@ -51,9 +51,9 @@ generated_by: "pipeline/germany/saxony.py"
 - **(2)** <sup>1</sup>Die Hygienekommission kann weitere Fachkräfte als Mitglieder benennen, insbesondere beratende Mikrobiologen, den Betriebsarzt, den Krankenhausapotheker, die Leitung der hauswirtschaftlichen Bereiche, die technische Leitung sowie die Wirtschaftsleitung. <sup>2</sup>Die Hygienekommission kann zu ihrer fachlichen Beratung nach Bedarf weitere Fachkräfte hinzuziehen. <sup>3</sup>Sie kann beschließen, zur Vorbereitung von Beratungsgegenständen Arbeitsgruppen zu bilden.
 - **(3)** Die Mitglieder der Hygienekommission sind für die Wahrnehmung ihrer Aufgaben im erforderlichen Umfang freizustellen.
 - **(4)** Die Hygienekommission hat insbesondere
-  - **1.** die in den Hygieneplänen nach § 23 Abs. 5 Satz 1 [IfSG](https://www.revosax.sachsen.de/federal_laws/476/redirect) festzulegenden innerbetrieblichen Verfahrensweisen zur Infektionshygiene zu erarbeiten, an deren Fortschreibung mitzuwirken und deren Einhaltung zu überwachen,
+  - **1.** die in den Hygieneplänen nach § 23 Abs. 5 Satz 1 [IfSG](../../laws/germany/ifsg.md) festzulegenden innerbetrieblichen Verfahrensweisen zur Infektionshygiene zu erarbeiten, an deren Fortschreibung mitzuwirken und deren Einhaltung zu überwachen,
   - **2.** auf der Basis des Risikoprofils der Einrichtung den erforderlichen Bedarf an Hygienefachpersonal festzustellen,
-  - **3.** in Einrichtungen nach § 1 Abs. 2 Nr. 1 Vorgaben für die Aufzeichnung von nosokomialen Infektionen, des Auftretens von Krankheitserregern mit speziellen Resistenzen und Multiresistenzen sowie des Antibiotikaverbrauchs nach § 23 Abs. 4 [IfSG](https://www.revosax.sachsen.de/federal_laws/476/redirect) zu erarbeiten,
+  - **3.** in Einrichtungen nach § 1 Abs. 2 Nr. 1 Vorgaben für die Aufzeichnung von nosokomialen Infektionen, des Auftretens von Krankheitserregern mit speziellen Resistenzen und Multiresistenzen sowie des Antibiotikaverbrauchs nach § 23 Abs. 4 [IfSG](../../laws/germany/ifsg.md) zu erarbeiten,
   - **4.** die Aufzeichnungen nach Nummer 3 zu bewerten und sachgerechte Schlussfolgerungen hinsichtlich erforderlicher Präventionsmaßnahmen und des Einsatzes von Antibiotika zu ziehen,
   - **5.** Untersuchungen, Maßnahmen und die Dokumentation nach § 10 festzulegen,
   - **6.** bei der Planung von Baumaßnahmen, der Beschaffung von Verbrauchsmaterialien und Anlagegütern und der Änderung von Organisationsplänen mitzuwirken, soweit Belange der Krankenhaushygiene berührt sind und
@@ -66,7 +66,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 4  Ausstattung mit Fachpersonal
 
 - **(1)** In Einrichtungen nach § 1 Abs. 2 sind nach Maßgabe der §§ 5 bis 8 Krankenhaushygieniker und Hygienefachkräfte zu beschäftigen sowie hygienebeauftragte Ärzte und Hygienebeauftragte in der Pflege zu bestellen.
-- **(2)** <sup>1</sup>In Einrichtungen nach § 1 Abs. 2 Nr. 1 und 2 ist die Beratung des ärztlichen Personals zu klinisch-mikrobiologischen Fragestellungen vorrangig durch einen Facharzt für Mikrobiologie, Virologie und Infektionsepidemiologie oder durch entsprechend qualifizierte Ärzte sowie zu klinisch-pharmazeutischen Fragestellungen von entsprechend qualifizierten Apothekern zu gewährleisten. <sup>2</sup>Die benannten Personen unterstützen die Leitung der medizinischen Einrichtung auch bei der Erfüllung ihrer Pflichten nach § 23 Abs. 4 Satz 2 [IfSG](https://www.revosax.sachsen.de/federal_laws/476/redirect).
+- **(2)** <sup>1</sup>In Einrichtungen nach § 1 Abs. 2 Nr. 1 und 2 ist die Beratung des ärztlichen Personals zu klinisch-mikrobiologischen Fragestellungen vorrangig durch einen Facharzt für Mikrobiologie, Virologie und Infektionsepidemiologie oder durch entsprechend qualifizierte Ärzte sowie zu klinisch-pharmazeutischen Fragestellungen von entsprechend qualifizierten Apothekern zu gewährleisten. <sup>2</sup>Die benannten Personen unterstützen die Leitung der medizinischen Einrichtung auch bei der Erfüllung ihrer Pflichten nach § 23 Abs. 4 Satz 2 [IfSG](../../laws/germany/ifsg.md).
 - **(3)** Fachlich geeignetes Personal darf bis zum 31. Dezember 2016 auch dann als Hygienefachkraft oder Krankenhaushygieniker eingesetzt werden oder als hygienebeauftragter Arzt bestellt sein, wenn die Anforderungen an die Qualifikation nach den §§ 5 bis 7 noch nicht vollständig erfüllt sind.
 
 ### § 5  Krankenhaushygieniker
@@ -105,15 +105,15 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 10  Surveillance und Dokumentation von nosokomialen Infektionen und Antibiotikaresistenzen
 
 - **(1)** <sup>1</sup>Der Leiter einer Einrichtung nach § 1 Abs. 2 hat sicherzustellen, dass Patienten, von denen ein Risiko für nosokomiale Infektionen ausgeht, frühzeitig erkannt und Maßnahmen hin-sichtlich des Infektionsschutzes eingeleitet werden. <sup>2</sup>Die Untersuchungen und Maßnahmen sind umgehend in der Patientenakte zu dokumentieren. <sup>3</sup>Die Dokumentation muss so gestaltet sein, dass es dem zuständigen Personal möglich ist, die vorgesehenen Schutzmaßnahmen durchzuführen.
-- **(2)** Die Erfassung und Bewertung nosokomialer Infektionen und Erreger mit speziellen Resistenzen und Multiresistenzen erfolgt gemäß § 23 Abs. 4 Satz 1 [IfSG](https://www.revosax.sachsen.de/federal_laws/476/redirect) nach den Empfehlungen der Kommission für Krankenhaushygiene und Infektionsprävention.
+- **(2)** Die Erfassung und Bewertung nosokomialer Infektionen und Erreger mit speziellen Resistenzen und Multiresistenzen erfolgt gemäß § 23 Abs. 4 Satz 1 [IfSG](../../laws/germany/ifsg.md) nach den Empfehlungen der Kommission für Krankenhaushygiene und Infektionsprävention.
 - **(3)** In Einrichtungen nach § 1 Abs. 2 Nr. 1 und 2 werden die Daten zu nosokomialen Infektionen und Erregern mit speziellen Resistenzen und Multiresistenzen unter Anleitung des Krankenhaushygienikers so aufbereitet, dass Infektionsgefahren aufgezeigt und Präventionsmaßnahmen abgeleitet und in die Hygienevorschriften aufgenommen werden können.
-- **(4)** <sup>1</sup>Die Daten, die auf der Grundlage des § 23 Abs. 4 Satz 2 [IfSG](https://www.revosax.sachsen.de/federal_laws/476/redirect) zu Antibiotikaresistenzen und zu Art und Umfang des Antibiotikaverbrauchs erhoben werden, sind unter Beteiligung einer klinisch-mikrobiologischen und klinisch-pharmazeutischen Beratung zu bewerten. <sup>2</sup>Hieraus sind Konsequenzen für die Verordnung von Antibiotika abzuleiten.
+- **(4)** <sup>1</sup>Die Daten, die auf der Grundlage des § 23 Abs. 4 Satz 2 [IfSG](../../laws/germany/ifsg.md) zu Antibiotikaresistenzen und zu Art und Umfang des Antibiotikaverbrauchs erhoben werden, sind unter Beteiligung einer klinisch-mikrobiologischen und klinisch-pharmazeutischen Beratung zu bewerten. <sup>2</sup>Hieraus sind Konsequenzen für die Verordnung von Antibiotika abzuleiten.
 - **(5)** In den Einrichtungen nach § 1 Abs. 2 sind die Empfehlungen der Kommission Antiinfektiva, Resistenz und Therapie zu beachten.
 
 ### § 11  Akteneinsicht und Zutrittsrecht
 
 - **(1)** Krankenhaushygieniker, hygienebeauftragte Ärzte sowie Hygienefachkräfte haben das Recht, die Geschäfts- und Betriebsräume der Einrichtung und zur Einrichtung gehörende Anlagen zu betreten sowie in die Bücher und Unterlagen einschließlich der Patientenakten Einsicht zu nehmen, soweit dies zur Erfüllung ihrer Aufgaben nach dieser Verordnung erforderlich ist.
-- **(2)** In Einrichtungen nach § 1 Abs. 2 Nr. 1 und 2 sind die Aufzeichnungen zur Erfassung und Bewertung nosokomialer Infektionen nach § 23 Abs. 4 Satz 1 [IfSG](https://www.revosax.sachsen.de/federal_laws/476/redirect) dem Krankenhaushygieniker, dem hygienebeauftragten Arzt und der Hygienekommission in regelmäßigen Abständen, bei Gefahr im Verzug unverzüglich durch den behandelnden Arzt bekannt zu geben.
+- **(2)** In Einrichtungen nach § 1 Abs. 2 Nr. 1 und 2 sind die Aufzeichnungen zur Erfassung und Bewertung nosokomialer Infektionen nach § 23 Abs. 4 Satz 1 [IfSG](../../laws/germany/ifsg.md) dem Krankenhaushygieniker, dem hygienebeauftragten Arzt und der Hygienekommission in regelmäßigen Abständen, bei Gefahr im Verzug unverzüglich durch den behandelnden Arzt bekannt zu geben.
 
 ### § 12  Information des Personals
 
@@ -125,7 +125,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 14  Ordnungswidrigkeiten
 
-- Ordnungswidrig im Sinne des § 73 Abs. 1 Nr. 24 [IfSG](https://www.revosax.sachsen.de/federal_laws/476/redirect) handelt, wer vorsätzlich oder fahrlässig
+- Ordnungswidrig im Sinne des § 73 Abs. 1 Nr. 24 [IfSG](../../laws/germany/ifsg.md) handelt, wer vorsätzlich oder fahrlässig
   - **1.** das nach den §§ 4 bis 7 erforderliche Fachpersonal nicht beschäftigt,
   - **2.** entgegen § 10 Abs. 4 keine Bewertung der erfassten Daten zu nosokomialen Infektionen, Antibiotikaresistenzen und Antibiotikaverbrauch vornimmt oder
   - **3.** entgegen § 13 infektionsschutzrelevante Informationen nicht unverzüglich weitergibt.

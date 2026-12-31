@@ -23,7 +23,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **1.** Legalisation
 
-- Legalisation ist die Bestätigung der Echtheit einer Unterschrift auf einer öffentlichen inländischen Urkunde, der Eigenschaft, in welcher der Unterzeichner gehandelt hat und der Echtheit des Siegels, mit dem die öffentliche Urkunde versehen ist durch die Vertretung des Staates, in dem eine öffentliche Urkunde gemäß § 415 Abs. 1 der [Zivilprozessordnung](https://www.revosax.sachsen.de/federal_laws/492/redirect) verwendet werden soll. Zu den öffentlichen Urkunden gehören auch die Vermerke über die öffentliche Beglaubigung auf Privaturkunden.
+- Legalisation ist die Bestätigung der Echtheit einer Unterschrift auf einer öffentlichen inländischen Urkunde, der Eigenschaft, in welcher der Unterzeichner gehandelt hat und der Echtheit des Siegels, mit dem die öffentliche Urkunde versehen ist durch die Vertretung des Staates, in dem eine öffentliche Urkunde gemäß § 415 Abs. 1 der [Zivilprozessordnung](../../laws/germany/zpo.md) verwendet werden soll. Zu den öffentlichen Urkunden gehören auch die Vermerke über die öffentliche Beglaubigung auf Privaturkunden.
   - **2.** Apostille
 
 - Apostille ist die vereinfachte Form der Echtheitsbestätigung, die von den Behörden des Staates ausgestellt wird, in dem die Urkunde errichtet wurde. Sie tritt im Verkehr mit den Vertragsstaaten  <sup>1</sup>  des Haager Übereinkommens vom 5. Oktober 1961 zur Befreiung ausländischer Urkunden von der Legalisation (BGBl. 1965 II S. 875, 1966 II S. 106) (Apostilleübereinkommen) an die Stelle der Legalisation.
@@ -105,7 +105,7 @@ generated_by: "pipeline/germany/saxony.py"
 - Im Geschäftsbereich des Staatsministeriums des Innern wird für die Beglaubigung einer öffentlichen Urkunde und für die Erteilung einer Apostille eine Gebühr nach der laufenden Nummer 1 Tarifstelle 9 des [Kostenverzeichnisses](https://www.revosax.sachsen.de/vorschrift/12126#vwv1) zum [Verwaltungskostengesetz des Freistaates Sachsen](https://www.revosax.sachsen.de/vorschrift/1970), in der jeweils geltenden Fassung erhoben. Für die Vorbeglaubigung ist keine Gebühr zu erheben.
   - **2.** Staatsministerium der Justiz
 
-- Im Geschäftsbereich des Staatsministeriums der Justiz wird für die Beglaubigung einer öffentlichen Urkunde und für die Erteilung einer Apostille eine Gebühr gemäß § 61 des [Sächsischen Justizgesetzes](https://www.revosax.sachsen.de/vorschrift/3393#p61)  in Verbindung mit den Nummern 1310 oder 1311 der Anlage zum [Justizverwaltungskostengesetz](https://www.revosax.sachsen.de/federal_laws/840/redirect) erhoben.
+- Im Geschäftsbereich des Staatsministeriums der Justiz wird für die Beglaubigung einer öffentlichen Urkunde und für die Erteilung einer Apostille eine Gebühr gemäß § 61 des [Sächsischen Justizgesetzes](https://www.revosax.sachsen.de/vorschrift/3393#p61)  in Verbindung mit den Nummern 1310 oder 1311 der Anlage zum [Justizverwaltungskostengesetz](../../laws/germany/jvkostg.md) erhoben.
 
 ## VII. Inkrafttreten und Außerkrafttreten
 

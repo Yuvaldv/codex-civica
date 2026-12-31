@@ -39,7 +39,7 @@ generated_by: "pipeline/germany/saxony.py"
 ## 3\. Ausschreibung
 
 - **3.1** Wird ein landeseigenes Fischereiausübungsrecht erstmals oder wiederholt verpachtet, ist die Verpachtung durch den Verpächter in einem regionalen Fachblatt der Fischerei auszuschreiben, soweit nicht im Folgenden Ausnahmen geregelt sind. Für die Ausschreibung sind regelmäßig Lose durch die Fischereibehörde so zu bilden, dass fischereilich sinnvolle Einheiten entstehen. Erscheint eine Verpachtung im Wege der öffentlichen Ausschreibung nicht zweckmäßig, darf die Verpachtung auch durch beschränkte Ausschreibung erfolgen. Das trifft insbesondere zu auf
-  - **1.** Gewässer in bestehenden oder einstweilig sichergestellten Schutzgebieten gemäß §§ 23 bis 25, 28 des [Bundesnaturschutzgesetz](https://www.revosax.sachsen.de/federal_laws/860/redirect) vom 29. Juli 2009 (BGBl. I S. 2542), das zuletzt durch Artikel 8 des Gesetzes vom 13. Mai 2019 (BGBl. I S. 706) geändert worden ist, in der jeweils geltenden Fassung, und in Gebieten, die Bestandteil des europäischen ökologischen Netzes „Natura 2000“ im Sinne des § 32 des [Bundesnaturschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/860/redirect) sind,
+  - **1.** Gewässer in bestehenden oder einstweilig sichergestellten Schutzgebieten gemäß §§ 23 bis 25, 28 des [Bundesnaturschutzgesetz](../../laws/germany/bnatschg_2009.md) vom 29. Juli 2009 (BGBl. I S. 2542), das zuletzt durch Artikel 8 des Gesetzes vom 13. Mai 2019 (BGBl. I S. 706) geändert worden ist, in der jeweils geltenden Fassung, und in Gebieten, die Bestandteil des europäischen ökologischen Netzes „Natura 2000“ im Sinne des § 32 des [Bundesnaturschutzgesetzes](../../laws/germany/bnatschg_2009.md) sind,
   - **2.** Gewässer, die die Grundlage eines Fischereiunternehmens bilden,
   - **3.** unbedeutende Fischgewässer und
   - **4.** Einzelfälle, in denen der Freistaat Mitglied einer Fischereigenossenschaft ist.
@@ -98,7 +98,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **10.1** Diese Verwaltungsvorschrift gilt entsprechend auch für die Verpachtung landeseigener künstlich angelegter und ablassbarer Teiche, sonstigen Anlagen und Gehege (bewirtschaftete Anlagen) zum Zwecke der Fischzucht und Fischhaltung mit Ausnahme der Nummern 1.2, 4.4, 6, 8 und 9.
 
-- **10.2** Für die Verpachtung gilt in diesen Fällen zusätzlich das [Landpachtverkehrsgesetz](https://www.revosax.sachsen.de/federal_laws/480/redirect) vom 8. November 1985 (BGBl. I S. 2075), das zuletzt durch Artikel 15 des Gesetzes vom 13. April 2006 (BGBl. I S. 855) geändert worden ist, in der jeweils geltenden Fassung.
+- **10.2** Für die Verpachtung gilt in diesen Fällen zusätzlich das [Landpachtverkehrsgesetz](../../laws/germany/lpachtvg.md) vom 8. November 1985 (BGBl. I S. 2075), das zuletzt durch Artikel 15 des Gesetzes vom 13. April 2006 (BGBl. I S. 855) geändert worden ist, in der jeweils geltenden Fassung.
 
 ## 11\. Inkrafttreten und Außerkrafttreten
 

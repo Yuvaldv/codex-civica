@@ -30,11 +30,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Davon profitieren auch die Verwaltungen des Bundes einschließlich der bundesunmittelbaren Körperschaften, Anstalten und Stiftungen des öffentlichen Rechts sowie der Länder einschließlich der Gemeinden, Gemeindeverbände und der sonstigen der Aufsicht der Länder unterstehenden juristischen Personen des öffentlichen Rechts. Diese Vereinbarung umfasst juristische Personen des öffentlichen Rechts, soweit die Vertragsparteien die Fach- und/oder die Rechtsaufsicht haben.
 
-- Zunächst soll das Once-Only-Prinzip für Verwaltungsleistungen nach dem [Onlinezugangsgesetz](https://www.revosax.sachsen.de/federal_laws/1059/redirect) umgesetzt werden. Die weitere Nutzung des Systems wird durch den IT-Planungsrat nach Maßgabe dieses Vertrags gesteuert.
+- Zunächst soll das Once-Only-Prinzip für Verwaltungsleistungen nach dem [Onlinezugangsgesetz](../../laws/germany/ozg.md) umgesetzt werden. Die weitere Nutzung des Systems wird durch den IT-Planungsrat nach Maßgabe dieses Vertrags gesteuert.
 
-- Die Vertragsparteien treffen daher auf der Grundlage des Artikels 91c des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect)
-  - **–** zur Errichtung, Betrieb und Weiterentwicklung eines gemeinsamen informationstechnischen Systems zum automatisierten Nachweisabruf gemäß Artikel 91c Absatz 1 des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) sowie
-  - **–** zum Verfahren nach Artikel 91c Absatz 2 des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) zur Festlegung von IT-Standards und IT-Sicherheitsanforderungen, soweit es vom Regelungsgegenstand dieses Staatsvertrags erfasst ist,
+- Die Vertragsparteien treffen daher auf der Grundlage des Artikels 91c des [Grundgesetzes](../../laws/germany/gg.md)
+  - **–** zur Errichtung, Betrieb und Weiterentwicklung eines gemeinsamen informationstechnischen Systems zum automatisierten Nachweisabruf gemäß Artikel 91c Absatz 1 des [Grundgesetzes](../../laws/germany/gg.md) sowie
+  - **–** zum Verfahren nach Artikel 91c Absatz 2 des [Grundgesetzes](../../laws/germany/gg.md) zur Festlegung von IT-Standards und IT-Sicherheitsanforderungen, soweit es vom Regelungsgegenstand dieses Staatsvertrags erfasst ist,
 
 - folgende Vereinbarung:
 
@@ -80,7 +80,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 5 Anschluss und Nutzung des NOOTS
 
-- **(1)** Die Vertragsparteien verpflichten sich, zur Erbringung von Verwaltungsleistungen nach dem [Onlinezugangsgesetz](https://www.revosax.sachsen.de/federal_laws/1059/redirect)
+- **(1)** Die Vertragsparteien verpflichten sich, zur Erbringung von Verwaltungsleistungen nach dem [Onlinezugangsgesetz](../../laws/germany/ozg.md)
   - **a)** Nachweise der nachweisliefernden Stellen über das NOOTS zur Verfügung zu stellen,
   - **b)** nachweisanfordernde Stellen an das NOOTS anzuschließen und
   - **c)** das NOOTS für nachweisliefernde und nachweisanfordernde Stellen zu nutzen.
@@ -95,7 +95,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** <sup>1</sup>Das Bundesverwaltungsamt als die für den Betrieb und die Bereitstellung des NOOTS zuständige Stelle (betriebsverantwortliche Stelle) nach § 4 ist „Verantwortlicher“ im Sinne von Artikel 4 Nummer 7 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2; L 74 vom 4.3.2021, S. 35) für die Verarbeitung personenbezogener Daten im NOOTS, soweit nicht Rechtsakte der Europäischen Union entgegenstehende Bestimmungen enthalten. <sup>2</sup>Die betriebsverantwortliche Stelle trifft geeignete technische und organisatorische Maßnahmen nach den Artikeln 24, 25 und 32 der Verordnung (EU) 2016/679, um ein dem Risiko angemessenes Schutzniveau der personenbezogenen Daten zu gewährleisten.
 - **(2)** Die aufgrund anderer Rechtsvorschriften bestehende Verantwortlichkeit anderer Stellen, wie insbesondere die der nachweisanfordernden und nachweisliefernden Stellen, bleibt unberührt.
-- **(3)** <sup>1</sup>Die betriebsverantwortliche Stelle verarbeitet die zur Erreichung der in § 1 Absatz 1 genannten Ziele erforderlichen personenbezogenen Daten zum Zweck der technischen Abwicklung eines automatisierten Abrufs und der Übermittlung von Nachweisen und Daten. <sup>2</sup>Dies gilt auch für die Verarbeitung von besonderen Kategorien personenbezogener Daten im Sinne des Artikels 9 Absatz 1 der Verordnung (EU) 2016/679, soweit diese in den Nachweisen enthalten sind. <sup>3</sup>§ 22 Absatz 2 des [Bundesdatenschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/85/redirect) gilt entsprechend.
+- **(3)** <sup>1</sup>Die betriebsverantwortliche Stelle verarbeitet die zur Erreichung der in § 1 Absatz 1 genannten Ziele erforderlichen personenbezogenen Daten zum Zweck der technischen Abwicklung eines automatisierten Abrufs und der Übermittlung von Nachweisen und Daten. <sup>2</sup>Dies gilt auch für die Verarbeitung von besonderen Kategorien personenbezogener Daten im Sinne des Artikels 9 Absatz 1 der Verordnung (EU) 2016/679, soweit diese in den Nachweisen enthalten sind. <sup>3</sup>§ 22 Absatz 2 des [Bundesdatenschutzgesetzes](../../laws/germany/bdsg_2018.md) gilt entsprechend.
 - **(4)** <sup>1</sup>Bund und Länder tragen dafür Sorge, bestehende Rechtsvorschriften zu überprüfen und erforderlichenfalls anzupassen, um sicherzustellen, dass Abrufe und Übermittlungen von Nachweisen und Daten im Umfang der Anschluss- und Nutzungsverpflichtung datenschutzkonform möglich sind. <sup>2</sup>Dazu werden erforderlichenfalls Regelungen erarbeitet, die den verfassungsmäßig zuständigen Organen zur Entscheidung vorgelegt werden. <sup>3</sup>Bund und Länder beabsichtigen, sich über den Inhalt dieser Regelungen abzustimmen.
 
 ### § 8 Finanzierung
@@ -110,7 +110,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(2)** Der IT-Planungsrat beschließt nach Vorliegen der technischen Voraussetzungen für die Inbetriebnahme des NOOTS im Einvernehmen mit der jeweils zuständigen Fachministerkonferenz und dem zuständigen Vertreter des Bundes einen angemessenen Übergangszeitraum, in dem der jeweilige Anschluss und die Nutzung nach § 5 Absatz 1 und Absatz 2 zu erfolgen hat.
 - **(3)** Bei bundeseigenen Leistungen und zentral beim Bund geführten nachweisliefernden Stellen entscheidet der IT-Planungsrat in Abstimmung mit dem jeweils zuständigen Vertreter des Bundes einen angemessenen Übergangszeitraum, in dem der jeweilige Anschluss und die Nutzung nach § 5 Absatz 1 und Absatz 2 zu erfolgen hat.
 - **(4)** Der Anschluss und die Nutzung durch einzelne öffentliche Stellen nach § 5 Absatz 3 erfolgt nach Ratifikation durch die zuständige Vertragspartei durch Beschluss des IT-Planungsrats in Abstimmung mit der jeweiligen öffentlichen Stelle.
-- **(5)** <sup>1</sup>Der Anschluss und die Nutzung nach § 5 Absatz 3 zum Zwecke eines registerbasierten Zensus erfolgt abweichend von Absatz 4 nach Feststellung der fachlichen Eignung durch das Statistische Bundesamt. <sup>2</sup>§§ 16 und 20 [Bundesstatistikgesetz](https://www.revosax.sachsen.de/federal_laws/696/redirect) in der jeweils geltenden Fassung bleiben unberührt.
+- **(5)** <sup>1</sup>Der Anschluss und die Nutzung nach § 5 Absatz 3 zum Zwecke eines registerbasierten Zensus erfolgt abweichend von Absatz 4 nach Feststellung der fachlichen Eignung durch das Statistische Bundesamt. <sup>2</sup>§§ 16 und 20 [Bundesstatistikgesetz](../../laws/germany/bstatg_1987.md) in der jeweils geltenden Fassung bleiben unberührt.
 
 ### § 10 Ratifikation und Inkrafttreten
 

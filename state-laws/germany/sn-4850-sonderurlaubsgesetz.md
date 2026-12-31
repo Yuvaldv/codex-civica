@@ -30,7 +30,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **c)** zum Besuch von Tagungen der öffentlichen und freien Träger der Jugendhilfe
   - **d)** zur Wahrnehmung von Leitungsfunktionen bei Veranstaltungen des im Rahmen des Bundes- und Landesjugendplanes geförderten Auslandaustausches.
 - <sup>2</sup>Das Staatsministerium für Kultus wird ermächtigt, durch Rechtsverordnung die Voraussetzungen zu bestimmen, unter denen auch Personen, die das 16., aber noch nicht das 18. Lebensjahr vollendet haben, ein Anspruch auf Gewährung des Sonderurlaubs zusteht.
-- **(2)** Als öffentliche und freie Träger der Jugendhilfe im Sinne des Gesetzes gelten die im Sächsischen Jugendring vertretenen Mitgliedsorganisationen, die Mitglieder der Liga der Spitzenverbände der freien Wohlfahrtspflege sowie die sonstigen gemäß § 75 [SGB VIII](https://www.revosax.sachsen.de/federal_laws/355/redirect) anerkannten Organisationen der freien und öffentlichen Träger der Jugendhilfe.
+- **(2)** Als öffentliche und freie Träger der Jugendhilfe im Sinne des Gesetzes gelten die im Sächsischen Jugendring vertretenen Mitgliedsorganisationen, die Mitglieder der Liga der Spitzenverbände der freien Wohlfahrtspflege sowie die sonstigen gemäß § 75 [SGB VIII](../../laws/germany/sgb_8.md) anerkannten Organisationen der freien und öffentlichen Träger der Jugendhilfe.
 - **(3)** <sup>1</sup>Ein Anspruch auf Gewährung des Sonderurlaubs besteht nicht, soweit dieser im Einzelfall zu einer Gefährdung der wirtschaftlichen Existenz des Arbeitgebers führen würde. <sup>2</sup>Der Arbeitgeber hat dem Antragsteller die Gründe für eine mögliche Existenzgefährdung mitzuteilen.
 
 ### § 2

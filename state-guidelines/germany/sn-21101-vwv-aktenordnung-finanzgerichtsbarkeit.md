@@ -67,7 +67,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **10.** Rechtskraftzeugnisse und Vollstreckungsklauseln,
   - **11.** Kostenansatz und Mitteilungen,
   - **12.** Ablehnung von Gerichtspersonen.
-- Ein Verfahren ist auch dann nur unter einem Aktenzeichen zu registrieren, wenn es mehrere Sachgebiete, insbesondere Steuerarten, Feststellungen von Besteuerungsgrundlagen, Haftungssachen, oder mehrere Veranlagungs- oder Erhebungszeiträume (§ 43 [Finanzgerichtsordnung](https://www.revosax.sachsen.de/federal_laws/169/redirect) \[FGO\]) betrifft. Dies gilt auch im Falle der Streitgenossenschaft (§ 59 [FGO](https://www.revosax.sachsen.de/federal_laws/169/redirect) in Verbindung mit den §§ 59 und 60 [Zivilprozessordnung](https://www.revosax.sachsen.de/federal_laws/492/redirect) \[[ZPO](https://www.revosax.sachsen.de/federal_laws/492/redirect)\]). Wird ein Verfahren innerhalb des Gerichts abgegeben oder wird nach Zurückverweisung ein anderer Spruchkörper tätig, erhält es ein neues Aktenzeichen.
+- Ein Verfahren ist auch dann nur unter einem Aktenzeichen zu registrieren, wenn es mehrere Sachgebiete, insbesondere Steuerarten, Feststellungen von Besteuerungsgrundlagen, Haftungssachen, oder mehrere Veranlagungs- oder Erhebungszeiträume (§ 43 [Finanzgerichtsordnung](../../laws/germany/fgo.md) \[FGO\]) betrifft. Dies gilt auch im Falle der Streitgenossenschaft (§ 59 [FGO](../../laws/germany/fgo.md) in Verbindung mit den §§ 59 und 60 [Zivilprozessordnung](../../laws/germany/zpo.md) \[[ZPO](../../laws/germany/zpo.md)\]). Wird ein Verfahren innerhalb des Gerichts abgegeben oder wird nach Zurückverweisung ein anderer Spruchkörper tätig, erhält es ein neues Aktenzeichen.
 - **(2)** Das Aktenzeichen wird gebildet aus:
   - **1.** der Abteilungsbezeichnung, soweit mehrere Abteilungen der Geschäftsstelle bestehen, oder der Nummer des nach Geschäftsverteilungsplan zuständigen Spruchkörpers, der Güterichterin oder des Güterichters,
   - **2.** dem Registerzeichen nach der Anlage 1,
@@ -185,7 +185,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 12 Verfahren vor der Güterichterin oder dem Güterichter
 
-- **(1)** Verfahren vor der Güterichterin oder dem Güterichter nach § 155 [FGO](https://www.revosax.sachsen.de/federal_laws/169/redirect) in Verbindung mit § 278 Absatz 5 [ZPO](https://www.revosax.sachsen.de/federal_laws/492/redirect) sind unter dem Registerzeichen „S“ mit dem Zusatz „GR“ zu registrieren. Für die Jahreszahl nach § 2 Absatz 2 Nummer 4 ist das Datum des Eingangs bei der Güterichterin oder bei dem Güterichter maßgeblich.
+- **(1)** Verfahren vor der Güterichterin oder dem Güterichter nach § 155 [FGO](../../laws/germany/fgo.md) in Verbindung mit § 278 Absatz 5 [ZPO](../../laws/germany/zpo.md) sind unter dem Registerzeichen „S“ mit dem Zusatz „GR“ zu registrieren. Für die Jahreszahl nach § 2 Absatz 2 Nummer 4 ist das Datum des Eingangs bei der Güterichterin oder bei dem Güterichter maßgeblich.
 - **(2)** In den Registern und auf den Aktenumschlägen des Herkunftsverfahrens und des Verfahrens vor der Güterichterin oder dem Güterichter wird jeweils das Aktenzeichen des anderen Verfahrens vermerkt. Auf Protokollen und Vereinbarungen sind unter dem Aktenzeichen des Verfahrens vor der Güterichterin oder dem Güterichter auch das Gericht und das Aktenzeichen des Herkunftsverfahrens anzugeben.
 - **(3)** Die Akte des Verfahrens vor der Güterichterin oder dem Güterichter ist bis zu dessen Abschluss getrennt vom Herkunftsverfahren und ohne Einsichtsmöglichkeit für Dritte zu führen. Dokumente sowie sonstige Dateien und Unterlagen, die im Rahmen eines Verfahrens vor der Güterichterin oder dem Güterichter von den Parteien, den Beteiligten, der Güterichterin oder dem Güterichter als vertraulich bezeichnet werden oder die später zurückzugeben sind, werden entsprechend § 3 Absatz 7 behandelt.
 - **(4)** Nach Abschluss des Verfahrens vor der Güterichterin oder dem Güterichter sind Art und Datum der Beendigung sowie die für die Kostenberechnung erforderlichen Angaben zum Herkunftsverfahren mitzuteilen. Die als vertraulich bezeichneten Dokumente sowie sonstige Dateien und Unterlagen sind an die Einsenderin oder den Einsender zurückzugeben, zu vernichten oder zu löschen, es sei denn, die Parteien oder die Beteiligten haben eine andere Vereinbarung getroffen. Die Akte mit den verbliebenen Dokumenten und sonstigen Unterlagen ist als Heft zum Herkunftsverfahren zu nehmen.
@@ -208,9 +208,9 @@ generated_by: "pipeline/germany/saxony.py"
 - **(1)** Als Verfahren vor dem Finanzgericht sind zu registrieren
   - **1.** Klagen unter dem Registerzeichen „K“,
   - **2.** Verfahren zur Gewährung von vorläufigem oder einstweiligem Rechtsschutz unter dem Registerzeichen „V“,
-    - **a)** Anträge auf Aussetzung oder Aufhebung der Vollziehung nach § 69 Absatz 3 [FGO](https://www.revosax.sachsen.de/federal_laws/169/redirect),
-    - **b)** Anträge auf Erlass einer einstweiligen Anordnung nach § 114 [FGO](https://www.revosax.sachsen.de/federal_laws/169/redirect),
-    - **c)** Anträge auf Wiederherstellung der hemmenden Wirkung nach § 69 Absatz 5 Satz 3 [FGO](https://www.revosax.sachsen.de/federal_laws/169/redirect),
+    - **a)** Anträge auf Aussetzung oder Aufhebung der Vollziehung nach § 69 Absatz 3 [FGO](../../laws/germany/fgo.md),
+    - **b)** Anträge auf Erlass einer einstweiligen Anordnung nach § 114 [FGO](../../laws/germany/fgo.md),
+    - **c)** Anträge auf Wiederherstellung der hemmenden Wirkung nach § 69 Absatz 5 Satz 3 [FGO](../../laws/germany/fgo.md),
   - **3.** sonstige Verfahren nach § 15.
 - **(2)** Im Register sind folgende Angaben zu vermerken:
   - **1.** Aktenzeichen,
@@ -225,15 +225,15 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 15 Sonstige Verfahren
 
 - **(1)** Als sonstige Verfahren sind Anträge außerhalb eines anhängigen Verfahrens unter dem Registerzeichen „S“ zu registrieren
-  - **1.** Anträge ehrenamtlicher Richterinnen oder Richter auf Entscheidung über die Befreiung von der Übernahme des Amtes nach § 20 Absatz 2 und § 21 Absatz 3, 4 [FGO](https://www.revosax.sachsen.de/federal_laws/169/redirect),
-  - **2.** Amtsentbindungen ehrenamtlicher Richterinnen oder Richter nach § 21 Absatz 3 [FGO](https://www.revosax.sachsen.de/federal_laws/169/redirect),
-  - **3.** Abberufungen ehrenamtlicher Richterinnen oder Richter nach § 44b [Deutsches Richtergesetz](https://www.revosax.sachsen.de/federal_laws/130/redirect) ([DRiG](https://www.revosax.sachsen.de/federal_laws/130/redirect)),
-  - **4.** Ordnungsgelder gegen ehrenamtliche Richterinnen oder Richter nach § 30 [FGO](https://www.revosax.sachsen.de/federal_laws/169/redirect),
-  - **5.** Anträge auf gerichtliche Festsetzung der Entschädigung nach § 4 [Justizvergütungs- und -entschädigungsgesetz](https://www.revosax.sachsen.de/federal_laws/257/redirect) ([JVEG](https://www.revosax.sachsen.de/federal_laws/257/redirect)),
-  - **6.** Beweissicherungsverfahren (§ 155 [FGO](https://www.revosax.sachsen.de/federal_laws/169/redirect) in Verbindung mit den §§ 485 bis 494a [ZPO](https://www.revosax.sachsen.de/federal_laws/492/redirect)),
-  - **7.** eidliche Vernehmungen von Auskunftspersonen oder Beeidigung von Sachverständigen (§ 158 [FGO](https://www.revosax.sachsen.de/federal_laws/169/redirect)),
-  - **8.** Vollstreckungsanträge (§§ 151 bis 154 [FGO](https://www.revosax.sachsen.de/federal_laws/169/redirect)),
-  - **9.** Wahlanfechtungen bei Präsidiumswahl nach § 4 [FGO](https://www.revosax.sachsen.de/federal_laws/169/redirect) in Verbindung mit § 21b Absatz 6 [Gerichtsverfassungsgesetz](https://www.revosax.sachsen.de/federal_laws/218/redirect) ([GVG](https://www.revosax.sachsen.de/federal_laws/218/redirect)),
+  - **1.** Anträge ehrenamtlicher Richterinnen oder Richter auf Entscheidung über die Befreiung von der Übernahme des Amtes nach § 20 Absatz 2 und § 21 Absatz 3, 4 [FGO](../../laws/germany/fgo.md),
+  - **2.** Amtsentbindungen ehrenamtlicher Richterinnen oder Richter nach § 21 Absatz 3 [FGO](../../laws/germany/fgo.md),
+  - **3.** Abberufungen ehrenamtlicher Richterinnen oder Richter nach § 44b [Deutsches Richtergesetz](../../laws/germany/drig.md) ([DRiG](../../laws/germany/drig.md)),
+  - **4.** Ordnungsgelder gegen ehrenamtliche Richterinnen oder Richter nach § 30 [FGO](../../laws/germany/fgo.md),
+  - **5.** Anträge auf gerichtliche Festsetzung der Entschädigung nach § 4 [Justizvergütungs- und -entschädigungsgesetz](../../laws/germany/jveg.md) ([JVEG](../../laws/germany/jveg.md)),
+  - **6.** Beweissicherungsverfahren (§ 155 [FGO](../../laws/germany/fgo.md) in Verbindung mit den §§ 485 bis 494a [ZPO](../../laws/germany/zpo.md)),
+  - **7.** eidliche Vernehmungen von Auskunftspersonen oder Beeidigung von Sachverständigen (§ 158 [FGO](../../laws/germany/fgo.md)),
+  - **8.** Vollstreckungsanträge (§§ 151 bis 154 [FGO](../../laws/germany/fgo.md)),
+  - **9.** Wahlanfechtungen bei Präsidiumswahl nach § 4 [FGO](../../laws/germany/fgo.md) in Verbindung mit § 21b Absatz 6 [Gerichtsverfassungsgesetz](../../laws/germany/gvg.md) ([GVG](../../laws/germany/gvg.md)),
   - **10.** sonstige Ersuchen um Amts- und Rechtshilfe nach § 10.
 - **(2)** Im Register sind folgende Angaben zu vermerken:
   - **1.** Aktenzeichen,

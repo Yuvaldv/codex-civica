@@ -534,7 +534,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 40  Wertansätze für Sonderposten
 
-- **(1)** <sup>1</sup>Als Sonderposten sind insbesondere Zuwendungen, Zuweisungen nach § 15 des [Sächsischen Finanzausgleichsgesetzes](https://www.revosax.sachsen.de/vorschrift/5402#p15) in der Fassung der Bekanntmachung vom 21. Januar 2013 (SächsGVBl. S. 95), das zuletzt durch Artikel 2 des Gesetzes vom 14. Dezember 2018 (SächsGVBl. S. 797) geändert worden ist, in der jeweils geltenden Fassung, Beiträge nach den §§ 26 bis 32 des [Sächsischen Kommunalabgabengesetzes](../../state-laws/germany/sn-4304-saechskag.md), Beiträge nach dem [Baugesetzbuch](https://www.revosax.sachsen.de/federal_laws/77/redirect) in der Fassung der Bekanntmachung vom 3. November 2017 (BGBl. I S. 3634), in der jeweils geltenden Fassung, Kostenerstattungen und ähnliche Entgelte sowie zweckgebundene Geld- und Sachgeschenke für Investitionen auszuweisen. <sup>2</sup>Ferner sind Sonderposten für erhaltene investive Umlagen und für unentgeltliche Vermögensübertragungen auszuweisen. <sup>3</sup>Sonderposten sind mit den ursprünglichen Beträgen abzüglich der bis zum Bilanzstichtag vorzunehmenden Auflösungen anzusetzen. <sup>4</sup>Bei Zuwendungen für nicht abnutzbare Vermögensgegenstände unterbleibt eine Auflösung des Sonderpostens bis zum Abgang des Vermögensgegenstands. <sup>5</sup>Im Zusammenhang mit Vermögensveräußerungen oder außerhalb der gewöhnlichen Geschäfts- und Verwaltungstätigkeit anfallende Auflösungsbeträge sind im Sonderergebnis auszuweisen.
+- **(1)** <sup>1</sup>Als Sonderposten sind insbesondere Zuwendungen, Zuweisungen nach § 15 des [Sächsischen Finanzausgleichsgesetzes](https://www.revosax.sachsen.de/vorschrift/5402#p15) in der Fassung der Bekanntmachung vom 21. Januar 2013 (SächsGVBl. S. 95), das zuletzt durch Artikel 2 des Gesetzes vom 14. Dezember 2018 (SächsGVBl. S. 797) geändert worden ist, in der jeweils geltenden Fassung, Beiträge nach den §§ 26 bis 32 des [Sächsischen Kommunalabgabengesetzes](../../state-laws/germany/sn-4304-saechskag.md), Beiträge nach dem [Baugesetzbuch](../../laws/germany/bbaug.md) in der Fassung der Bekanntmachung vom 3. November 2017 (BGBl. I S. 3634), in der jeweils geltenden Fassung, Kostenerstattungen und ähnliche Entgelte sowie zweckgebundene Geld- und Sachgeschenke für Investitionen auszuweisen. <sup>2</sup>Ferner sind Sonderposten für erhaltene investive Umlagen und für unentgeltliche Vermögensübertragungen auszuweisen. <sup>3</sup>Sonderposten sind mit den ursprünglichen Beträgen abzüglich der bis zum Bilanzstichtag vorzunehmenden Auflösungen anzusetzen. <sup>4</sup>Bei Zuwendungen für nicht abnutzbare Vermögensgegenstände unterbleibt eine Auflösung des Sonderpostens bis zum Abgang des Vermögensgegenstands. <sup>5</sup>Im Zusammenhang mit Vermögensveräußerungen oder außerhalb der gewöhnlichen Geschäfts- und Verwaltungstätigkeit anfallende Auflösungsbeträge sind im Sonderergebnis auszuweisen.
 - **(2)** <sup>1</sup>Sonderposten nach Absatz 1 sind den damit bezuschussten Vermögensgegenständen sachgerecht zuzuordnen. <sup>2</sup>Die Auflösung nach Absatz 1 Satz 3 bemisst sich nach der Bilanzwertentwicklung des bezuschussten Vermögensgegenstands. <sup>3</sup>Abweichend von Satz 1 und 2 dürfen für die empfangenen, für Investitionen verwendeten investiven Schlüsselzuweisungen eines Haushaltsjahres Sammel-Sonderposten gebildet werden, die beginnend mit dem Haushaltsjahr der Bildung in zwanzig gleichen Jahresraten aufzulösen sind.
 - **(3)** <sup>1</sup>Kostenüberdeckungen gemäß § 10 Absatz 2 Satz 2 des [Sächsischen Kommunalabgabengesetzes](https://www.revosax.sachsen.de/vorschrift/4304#p10) sind spätestens am Ende des Bemessungszeitraums als Sonderposten für den Gebührenausgleich anzusetzen. <sup>2</sup>Dies gilt auch für gebührenersetzende privatrechtliche Entgelte.<sup>27</sup>
 
@@ -557,7 +557,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 42  Wertansätze für Verbindlichkeiten
 
 - **(1)** <sup>1</sup>Verbindlichkeiten sind zu ihrem Erfüllungsbetrag anzusetzen. <sup>2</sup>Rentenverpflichtungen, für die eine Gegenleistung nicht mehr zu erwarten ist, sind zu ihrem Barwert anzusetzen.
-- **(2)** <sup>1</sup>Die noch nicht zweckgerecht verwendeten Zuwendungen mit schwebender Rückzahlungsverpflichtung und bereits zurückgeforderten Zuwendungen sind als „sonstige Verbindlichkeiten“ auszuweisen. <sup>2</sup>Satz 1 gilt entsprechend für Vorausleistungen nach den §§ [15](https://www.revosax.sachsen.de/vorschrift/4304#p15) und 23 des [Sächsischen Kommunalabgabengesetzes](https://www.revosax.sachsen.de/vorschrift/4304#p23) und nach § 133 Absatz 3 des [Baugesetzbuchs](https://www.revosax.sachsen.de/federal_laws/77/redirect) sowie für ähnliche aufgrund gesetzlicher oder ortsrechtlicher Regelungen erhobene Vorleistungen.
+- **(2)** <sup>1</sup>Die noch nicht zweckgerecht verwendeten Zuwendungen mit schwebender Rückzahlungsverpflichtung und bereits zurückgeforderten Zuwendungen sind als „sonstige Verbindlichkeiten“ auszuweisen. <sup>2</sup>Satz 1 gilt entsprechend für Vorausleistungen nach den §§ [15](https://www.revosax.sachsen.de/vorschrift/4304#p15) und 23 des [Sächsischen Kommunalabgabengesetzes](https://www.revosax.sachsen.de/vorschrift/4304#p23) und nach § 133 Absatz 3 des [Baugesetzbuchs](../../laws/germany/bbaug.md) sowie für ähnliche aufgrund gesetzlicher oder ortsrechtlicher Regelungen erhobene Vorleistungen.
 - **(3)** Zuwendungen, die an Dritte weiterzuleiten sind, sind als „sonstige Verbindlichkeiten“ auszuweisen.<sup>29</sup>
 
 ### § 43  Bewertungsvereinfachungsverfahren
@@ -860,7 +860,7 @@ generated_by: "pipeline/germany/saxony.py"
     | b) | 12 | Sicherheit und Ordnung außer Produktgruppen 126 und 127; |
     | c) | 21 bis 24 | Schulträgeraufgaben, soweit es sich um allgemeine Schulverwaltungsangelegenheiten und die Schulnetzplanung handelt; |
     | d) | 25 bis 29 | Kultur und Wissenschaft, soweit es sich um die Verwaltung von kulturellen Angelegenheiten handelt; |
-    | e) | 31 bis 35 | Soziale Hilfen, soweit es sich um die allgemeine Sozialverwaltung, die Wahrnehmung von Aufgaben der Betreuungsbehörden, die Verwaltung der Grundsicherung für Arbeitssuchende und die Durchführung des [Asylbewerberleistungsgesetzes](https://www.revosax.sachsen.de/federal_laws/66/redirect) handelt; |
+    | e) | 31 bis 35 | Soziale Hilfen, soweit es sich um die allgemeine Sozialverwaltung, die Wahrnehmung von Aufgaben der Betreuungsbehörden, die Verwaltung der Grundsicherung für Arbeitssuchende und die Durchführung des [Asylbewerberleistungsgesetzes](../../laws/germany/asylblg.md) handelt; |
     | f) | 36 | Kinder-, Jugend- und Familienhilfe, soweit es sich um die allgemeine Verwaltung der Jugendhilfe handelt; |
     | g) | 41 | Gesundheitsdienste, soweit es sich um die Verwaltungsaufgaben des Gesundheitsschutzes, der Gesundheitspflege, der Gesundheitserziehung und der Gesundheitsberatung handelt; |
     | h) | 51 | Räumliche Planung und Entwicklung; |
@@ -920,13 +920,13 @@ generated_by: "pipeline/germany/saxony.py"
 - **(6)** <sup>1</sup>Beteiligungen und Anteile an verbundenen Unternehmen und Zweckverbänden sowie Sondervermögen gemäß § 91 Absatz 1 Nummer 1 der [Sächsischen Gemeindeordnung](https://www.revosax.sachsen.de/vorschrift/2754#p91) werden mit den Anschaffungskosten oder dem anteiligen Eigenkapital angesetzt. <sup>2</sup>Sollen die Anschaffungskosten angesetzt werden und sind diese nicht ermittelbar, darf der zum Zeitpunkt der Bewertung ermittelte Wert des anteiligen Eigenkapitals als Ersatzwert angesetzt werden. <sup>3</sup>Ist das anteilige Eigenkapital zum Zeitpunkt der Erstellung der Eröffnungsbilanz oder des Jahresabschlusses der Gemeinde verloren, muss ein Erinnerungswert in Höhe von 1 Euro angesetzt werden.
 - **(7)** Für Grund und Boden, Gebäude, Waldflächen, Verkehrsflächen und sonstige Bauten des Infrastrukturvermögens gilt für die erstmalige Bewertung mit Hilfe von Ersatzwerten nach Absatz 3 Folgendes:
   - **1.** <sup>1</sup>Für Grund und Boden ist der aktuelle Bodenrichtwert anzusetzen; hilfsweise kann der niedrigste Bodenrichtwert umliegender Grundstücke herangezogen werden. <sup>2</sup>Nutzungs-, Verfügungs- und Verwertungsbeschränkungen, die den Wert nach allgemeiner Verkehrsauffassung wesentlich mindern, sind zu berücksichtigen.
-  - **2.** <sup>1</sup>Gebäude werden nach dem in den §§ 21 bis 23 der [Immobilienwertermittlungsverordnung](https://www.revosax.sachsen.de/federal_laws/824/redirect) vom 19. Mai 2010 (BGBl. I S. 693), in der jeweils geltenden Fassung, normierten Sachwertverfahren auf der Grundlage von Normalherstellungskosten bewertet. <sup>2</sup>Der so ermittelte Herstellungswert ist unter Berücksichtigung von Absatz 4 auf den Zeitpunkt der Anschaffung oder Herstellung zurückzurechnen und sodann um Abschreibungen gemäß § 44 zu vermindern. <sup>3</sup>Soweit in Einzelfällen die Anwendung des Sachwertverfahrens unter kaufmännischen Gesichtspunkten nicht sachdienlich ist, kann das in den §§ 17 bis 20 der [Immobilienwertermittlungsverordnung](https://www.revosax.sachsen.de/federal_laws/824/redirect) normierte Verfahren angewendet werden.
+  - **2.** <sup>1</sup>Gebäude werden nach dem in den §§ 21 bis 23 der [Immobilienwertermittlungsverordnung](../../regulations/germany/immowertv_2022.md) vom 19. Mai 2010 (BGBl. I S. 693), in der jeweils geltenden Fassung, normierten Sachwertverfahren auf der Grundlage von Normalherstellungskosten bewertet. <sup>2</sup>Der so ermittelte Herstellungswert ist unter Berücksichtigung von Absatz 4 auf den Zeitpunkt der Anschaffung oder Herstellung zurückzurechnen und sodann um Abschreibungen gemäß § 44 zu vermindern. <sup>3</sup>Soweit in Einzelfällen die Anwendung des Sachwertverfahrens unter kaufmännischen Gesichtspunkten nicht sachdienlich ist, kann das in den §§ 17 bis 20 der [Immobilienwertermittlungsverordnung](../../regulations/germany/immowertv_2022.md) normierte Verfahren angewendet werden.
   - **3.** <sup>1</sup>Bewirtschaftete Waldflächen werden nach Grund und Boden sowie Aufwuchs getrennt erfasst, mit der Maßgabe, dass
     - **a)** für Grund und Boden zwischen 0,10 Euro und 0,50 Euro pro Quadratmeter und
     - **b)** für den Aufwuchs gestaffelte Werte nach Baumbestand und Bestandsalter in entsprechender Anwendung der Waldwertermittlungsrichtlinie (WaldwertR 2000) für den Freistaat Sachsen, zu beziehen über Staatsbetrieb Sachsenforst, Bonnewitzer Straße 34, 01796 Pirna OT Graupa anzusetzen sind. <sup>2</sup>Führt die Anwendung der Waldwertermittlungsrichtlinie zu einem unverhältnismäßig hohen Aufwand, so kann vereinfachend der Wert für den Aufwuchs zwischen 0,20 Euro und 0,30 Euro pro Quadratmeter angesetzt werden.
       - <sup>2</sup>Unbewirtschaftete Waldflächen werden mit 0,10 EUR bis 0,50 EUR pro Quadratmeter für Grund und Boden sowie Aufwuchs bewertet.
   - **4.** Verkehrsflächen werden nach Grund und Boden und Verkehrsflächenkörper getrennt erfasst mit der Maßgabe, dass
-    - **a)** für Grund und Boden Werte nach § 5 Absatz 1 des [Verkehrsflächenbereinigungsgesetzes](https://www.revosax.sachsen.de/federal_laws/529/redirect) vom 26. Oktober 2001 (BGBl. I S. 2716), das zuletzt durch Artikel 22 des Gesetzes vom 23. Juli 2013 (BGBl. I S. 2586, 2705) geändert worden ist, in der jeweils geltenden Fassung, und
+    - **a)** für Grund und Boden Werte nach § 5 Absatz 1 des [Verkehrsflächenbereinigungsgesetzes](http://bundesrecht.juris.de/verkflberg/) vom 26. Oktober 2001 (BGBl. I S. 2716), das zuletzt durch Artikel 22 des Gesetzes vom 23. Juli 2013 (BGBl. I S. 2586, 2705) geändert worden ist, in der jeweils geltenden Fassung, und
     - **b)** für den Verkehrsflächenkörper durchschnittliche Herstellungskosten pro Quadratmeter je nach Bauklasse nach der Richtlinie für die Standardisierung des Oberbaues von Verkehrsflächen, Ausgabe 2012 (RStO 12) in der Bekanntmachung mit Allgemeinem Rundschreiben Straßenbau Nr. 30/2012 vom 20. Dezember 2012 des Bundesministeriums für Verkehr, Bau- und Stadtentwicklung, beziehbar beim Verkehrsblatt-Verlag, Schleefstraße 14, 44287 Dortmund, Bestellnummer B 5060, in der jeweils geltenden Fassung, zu ermitteln sind; der ermittelte Wert ist um die auf der Grundlage einer Zustandsbestimmung errechneten Abschreibungen zu mindern.
   - **5.** <sup>1</sup>Bei sonstigen Bauten des Infrastrukturvermögens sind aktuelle Anschaffungs- oder Herstellungskosten von Objekten gleicher Art und Güte heranzuziehen. <sup>2</sup>Der ermittelte Wert ist auf den tatsächlichen Zeitpunkt der Anschaffung oder Herstellung zu indizieren und sodann um Abschreibungen gemäß § 44 zu vermindern.
   - **6.** Sind die Anschaffungs- oder Herstellungskosten von Betriebsvorrichtungen und Anlagen, die selbstständige Bestandteile eines Vermögensgegenstandes darstellen, nicht oder nur mit einem verhältnismäßig großen Aufwand ermittelbar, dürfen sie beim Vermögensgegenstand angesetzt werden.
@@ -979,7 +979,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **2** Inhaltsübersicht geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504)
 
-- **3** § 1 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504) und durch [Verordnung vom 30. Juli 2019](https://www.revosax.sachsen.de/vorschrift/18335) (SächsGVBl. S. 598)
+- **3** § 1 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504) und durch [Verordnung vom 30. Juli 2019](./sn-18335-aend-saechskomhvo.md) (SächsGVBl. S. 598)
 
 - **4** § 2 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504)
 
@@ -989,17 +989,17 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **7** § 5 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504)
 
-- **8** § 6 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504) und durch [Verordnung vom 30. Juli 2019](https://www.revosax.sachsen.de/vorschrift/18335) (SächsGVBl. S. 598)
+- **8** § 6 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504) und durch [Verordnung vom 30. Juli 2019](./sn-18335-aend-saechskomhvo.md) (SächsGVBl. S. 598)
 
 - **9** § 7 neu gefasst durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504)
 
 - **10** § 8 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504)
 
-- **11** § 9 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504) und durch [Verordnung vom 30. Juli 2019](https://www.revosax.sachsen.de/vorschrift/18335) (SächsGVBl. S. 598)
+- **11** § 9 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504) und durch [Verordnung vom 30. Juli 2019](./sn-18335-aend-saechskomhvo.md) (SächsGVBl. S. 598)
 
 - **12** § 10 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504)
 
-- **13** § 14 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504) und durch [Verordnung vom 30. Juli 2019](https://www.revosax.sachsen.de/vorschrift/18335) (SächsGVBl. S. 598)
+- **13** § 14 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504) und durch [Verordnung vom 30. Juli 2019](./sn-18335-aend-saechskomhvo.md) (SächsGVBl. S. 598)
 
 - **14** § 16 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504)
 
@@ -1021,13 +1021,13 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **23** § 34 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504)
 
-- **24** § 35 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504) und durch [Verordnung vom 30. Juli 2019](https://www.revosax.sachsen.de/vorschrift/18335) (SächsGVBl. S. 598)
+- **24** § 35 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504) und durch [Verordnung vom 30. Juli 2019](./sn-18335-aend-saechskomhvo.md) (SächsGVBl. S. 598)
 
 - **25** § 36 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504)
 
 - **26** § 38 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504)
 
-- **27** § 40 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504) und durch [Verordnung vom 30. Juli 2019](https://www.revosax.sachsen.de/vorschrift/18335) (SächsGVBl. S. 598)
+- **27** § 40 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504) und durch [Verordnung vom 30. Juli 2019](./sn-18335-aend-saechskomhvo.md) (SächsGVBl. S. 598)
 
 - **28** § 41 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504)
 
@@ -1047,7 +1047,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **36** § 51 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504)
 
-- **37** § 52 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504) und durch [Verordnung vom 30. Juli 2019](https://www.revosax.sachsen.de/vorschrift/18335) (SächsGVBl. S. 598)
+- **37** § 52 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504) und durch [Verordnung vom 30. Juli 2019](./sn-18335-aend-saechskomhvo.md) (SächsGVBl. S. 598)
 
 - **38** § 53 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504)
 
@@ -1055,7 +1055,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **40** § 56 neu gefasst durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504)
 
-- **41** § 57 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504) und durch [Verordnung vom 30. Juli 2019](https://www.revosax.sachsen.de/vorschrift/18335) (SächsGVBl. S. 598)
+- **41** § 57 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504) und durch [Verordnung vom 30. Juli 2019](./sn-18335-aend-saechskomhvo.md) (SächsGVBl. S. 598)
 
 - **42** § 58 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504)
 
@@ -1063,10 +1063,10 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **44** Überschrift Abschnitt 12 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504)
 
-- **45** § 61 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504) und durch [Verordnung vom 30. Juli 2019](https://www.revosax.sachsen.de/vorschrift/18335) (SächsGVBl. S. 598)
+- **45** § 61 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504) und durch [Verordnung vom 30. Juli 2019](./sn-18335-aend-saechskomhvo.md) (SächsGVBl. S. 598)
 
 - **46** § 62 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504)
 
-- **47** § 63 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504), durch [Verordnung vom 30. Juli 2019](https://www.revosax.sachsen.de/vorschrift/18335) (SächsGVBl. S. 598) und durch [Verordnung vom 18. März 2022](https://www.revosax.sachsen.de/vorschrift/19574) (SächsGVBl. S. 259)
+- **47** § 63 geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504), durch [Verordnung vom 30. Juli 2019](./sn-18335-aend-saechskomhvo.md) (SächsGVBl. S. 598) und durch [Verordnung vom 18. März 2022](./sn-19574-aend-saechskomhvo.md) (SächsGVBl. S. 259)
 
-- **48** Anlage geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504) und durch [Verordnung vom 18. März 2022](https://www.revosax.sachsen.de/vorschrift/19574) (SächsGVBl. S. 259)
+- **48** Anlage geändert durch [Artikel 1 der Verordnung vom 4. September 2017](https://www.revosax.sachsen.de/vorschrift/17395#x1) (SächsGVBl. S. 504) und durch [Verordnung vom 18. März 2022](./sn-19574-aend-saechskomhvo.md) (SächsGVBl. S. 259)

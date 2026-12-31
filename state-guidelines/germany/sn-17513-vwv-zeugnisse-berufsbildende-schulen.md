@@ -151,24 +151,24 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **1.** Zeugnisse werden in der Regel am jeweils letzten Unterrichtstag im Schul- oder Schulhalbjahr, Zeugnisse für berufsvorbereitende Bildungsmaßnahmen der Bundesagentur für Arbeit am letzten Unterrichtstag der Bildungsmaßnahme ausgegeben.
 
-- **2.** Abschluss- und Abgangszeugnisse der Berufsschule werden nicht vor dem Ende des Berufsausbildungsverhältnisses ausgegeben. Abschluss- und Abgangszeugnisse der Berufsschule und der Berufsfachschule für anerkannte Ausbildungsberufe können gemeinsam mit dem Prüfungszeugnis gemäß § 37 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect) in der Fassung der Bekanntmachung vom 4. Mai 2020 (BGBl. I S. 920), das zuletzt durch Artikel 2 des Gesetzes vom 20. Juli 2022 (BGBl. I S. 1174) geändert worden ist, oder § 31 der [Handwerksordnung](https://www.revosax.sachsen.de/federal_laws/1070/redirect) in der Fassung der Bekanntmachung vom 24. September 1998 (BGBl. I S. 3074; 2006 I S. 2095), die zuletzt durch Artikel 2 des Gesetzes vom 9. November 2022 (BGBl. I S. 2009) geändert worden ist, in der jeweils geltenden Fassung, ausgegeben werden.
+- **2.** Abschluss- und Abgangszeugnisse der Berufsschule werden nicht vor dem Ende des Berufsausbildungsverhältnisses ausgegeben. Abschluss- und Abgangszeugnisse der Berufsschule und der Berufsfachschule für anerkannte Ausbildungsberufe können gemeinsam mit dem Prüfungszeugnis gemäß § 37 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md) in der Fassung der Bekanntmachung vom 4. Mai 2020 (BGBl. I S. 920), das zuletzt durch Artikel 2 des Gesetzes vom 20. Juli 2022 (BGBl. I S. 1174) geändert worden ist, oder § 31 der [Handwerksordnung](../../laws/germany/hwo.md) in der Fassung der Bekanntmachung vom 24. September 1998 (BGBl. I S. 3074; 2006 I S. 2095), die zuletzt durch Artikel 2 des Gesetzes vom 9. November 2022 (BGBl. I S. 2009) geändert worden ist, in der jeweils geltenden Fassung, ausgegeben werden.
 
 - **3.** Der Ausgabezeitraum für Zeugnisse der Fachhochschulreife, Zeugnisse der allgemeinen Hochschulreife und Abgangszeugnisse der Fachoberschule und des Beruflichen Gymnasiums wird durch die VwV Bedarf und Schuljahresablauf bestimmt.
 
 ## VII. Zweitschriften
 
 - **1.** Zweitschriften von Abschlusszeugnissen und anderen Leistungsnachweisen, die selbstständig und unabhängig von einem Abschlusszeugnis den Erwerb von Kenntnissen, Fähigkeiten und Fertigkeiten nachweisen, werden insbesondere in folgenden Fällen ausgestellt:
-  - **a)** nach einer Änderung des Personenstandseintrags gemäß § 10 Absatz 2 Satz 1 Nummer 1 des Gesetzes über die Selbstbestimmung in Bezug auf den Geschlechtseintrag ([SBGG](https://www.revosax.sachsen.de/federal_laws/1205/redirect)) vom 19. Juni 2024 (BGBl. 2024 I Nr. 206) in der jeweils geltenden Fassung oder
+  - **a)** nach einer Änderung des Personenstandseintrags gemäß § 10 Absatz 2 Satz 1 Nummer 1 des Gesetzes über die Selbstbestimmung in Bezug auf den Geschlechtseintrag ([SBGG](../../laws/germany/sbgg.md)) vom 19. Juni 2024 (BGBl. 2024 I Nr. 206) in der jeweils geltenden Fassung oder
   - **b)** bei Verlust des Originaldokuments.
 
 - **2.** Der Anspruch auf Erstellung einer Zweitschrift setzt jeweils die Vorlage folgender Dokumente im Original voraus:
   - **a)** der durch die neue Personenstandsurkunde erbrachte Nachweis über die Personenstandsänderung bezüglich des Geschlechts und des Vornamens sowie
   - **b)** das zu ändernde Dokument.
-    - Abschriften, beglaubigte Kopien, Zweitschriften oder Ähnliches begründen keinen Anspruch auf Änderung eines Dokuments nach § 10 Absatz 2 Satz 3 [SBGG](https://www.revosax.sachsen.de/federal_laws/1205/redirect).
+    - Abschriften, beglaubigte Kopien, Zweitschriften oder Ähnliches begründen keinen Anspruch auf Änderung eines Dokuments nach § 10 Absatz 2 Satz 3 [SBGG](../../laws/germany/sbgg.md).
 
 - **3.** Der Anspruch auf Änderung eines Originaldokumentes richtet sich an die Stelle, die dieses Dokument ausgestellt hat. Dies sind in der Regel die Beruflichen Schulzentren oder staatlich anerkannte Ersatzschulen.
 
-- **4.** Kann das zu ändernde Originaldokument der ausstellenden Stelle nicht vorgelegt werden, hat die den Änderungsanspruch geltend machende Person an Eides statt zu versichern, dass sie weder im Besitz des Originaldokuments ist noch Kenntnis von dessen Verbleib hat (§ 10 Absatz 2 Satz 4 [SBGG](https://www.revosax.sachsen.de/federal_laws/1205/redirect) in Verbindung mit § 27 [VwVfG](https://www.revosax.sachsen.de/federal_laws/429/redirect) in Verbindung mit § 1 Satz 1 des [Sächsischen Verwaltungszustellungsgesetzes für den Freistaat Sachsen](https://www.revosax.sachsen.de/vorschrift/3174#p1) in den jeweils geltenden Fassungen). Für die Abnahme der Versicherung an Eides statt ist der Vordruck gemäß Anlage 3 zu verwenden.
+- **4.** Kann das zu ändernde Originaldokument der ausstellenden Stelle nicht vorgelegt werden, hat die den Änderungsanspruch geltend machende Person an Eides statt zu versichern, dass sie weder im Besitz des Originaldokuments ist noch Kenntnis von dessen Verbleib hat (§ 10 Absatz 2 Satz 4 [SBGG](../../laws/germany/sbgg.md) in Verbindung mit § 27 [VwVfG](../../laws/germany/vwvfg.md) in Verbindung mit § 1 Satz 1 des [Sächsischen Verwaltungszustellungsgesetzes für den Freistaat Sachsen](https://www.revosax.sachsen.de/vorschrift/3174#p1) in den jeweils geltenden Fassungen). Für die Abnahme der Versicherung an Eides statt ist der Vordruck gemäß Anlage 3 zu verwenden.
 
 - **5.** Sind die Voraussetzungen nach Nummer 2 erfüllt, wird das Originaldokument von der ausstellenden Stelle eingezogen und mit einem Nachtragsvermerk versehen. Der Nachtragsvermerk enthält den Hinweis auf die personenstandsrechtliche Änderung des Geschlechts und des Vornamens. Für den Nachtragsvermerk ist Anlage 1 zu verwenden. Der Nachtragsvermerk befindet sich auf einem gesonderten Blatt, das mit dem eingezogenen Originaldokument fest zu verbinden ist. Das mit dem Nachtragsvermerk versehene Originaldokument ist zu archivieren.
 
@@ -177,7 +177,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **b)** Das neu zu erstellende Dokument erhält die Überschrift „Zweitschrift“. Es wird auf den geänderten Vornamen der berechtigten Person ausgestellt. Enthält das Originaldokument eine Berufsbezeichnung oder berufsqualifizierende Berechtigung, ist auch diese im Originaldokument verwendete Berufsbezeichnung oder Berechtigung sprachlich anzupassen. Im Übrigen enthält die Zweitschrift sämtliche Angaben, die Gegenstand des Originaldokuments sind, inklusive des damaligen Ausstellungsdatums und der Unterschriften. Diese sind in Druckbuchstaben zu übertragen und mit dem Zusatz „gez.“ zu versehen.
   - **c)** Nach den übertragenen Unterschriften ist auf dem Dokument der Zweitschrift ein Beglaubigungsvermerk anzufügen. Sein Wortlaut richtet sich nach Anlage 2.
 
-- **7.** Die Ausstellung einer Zweitschrift ist gemäß § 10 Absatz 3 Satz 2 [SBGG](https://www.revosax.sachsen.de/federal_laws/1205/redirect) kostenpflichtig.
+- **7.** Die Ausstellung einer Zweitschrift ist gemäß § 10 Absatz 3 Satz 2 [SBGG](../../laws/germany/sbgg.md) kostenpflichtig.
 
 - **8.** Es gelten folgende ergänzende Regelungen:
   - **a)** Für sonstige Personenstandsänderungen, die zu einer Änderung des Vor- oder des Nachnamens führen (außer z. B. Eheschließung) finden die Ziffern 1 bis 6 entsprechende Anwendung.

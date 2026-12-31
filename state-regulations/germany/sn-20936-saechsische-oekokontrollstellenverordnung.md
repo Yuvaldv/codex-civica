@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Rechtsbereinigt mit Stand vom 21. November 2026
 
-- Auf Grund des § 2 Absatz 3 Satz 1 des [Öko-Landbaugesetzes](https://www.revosax.sachsen.de/federal_laws/695/redirect) vom 7. Dezember 2008 (BGBl. I S. 2358), der durch Artikel 1 Nummer 3 Buchstabe b des Gesetzes vom 17. August 2023 (BGBl. 2023 I Nr. 219) neu gefasst worden ist, in Verbindung mit § 1 Absatz 1 Nummer 7 der [Ermächtigungsübertragungsverordnung Land- und Forstwirtschaft sowie Verbraucherschutz](https://www.revosax.sachsen.de/vorschrift/16802#p1) vom 7. Januar 2016 (SächsGVBl. S. 5), verordnet das Staatsministerium für Energie, Klimaschutz, Umwelt und Landwirtschaft:
+- Auf Grund des § 2 Absatz 3 Satz 1 des [Öko-Landbaugesetzes](../../laws/germany/_lg_2009.md) vom 7. Dezember 2008 (BGBl. I S. 2358), der durch Artikel 1 Nummer 3 Buchstabe b des Gesetzes vom 17. August 2023 (BGBl. 2023 I Nr. 219) neu gefasst worden ist, in Verbindung mit § 1 Absatz 1 Nummer 7 der [Ermächtigungsübertragungsverordnung Land- und Forstwirtschaft sowie Verbraucherschutz](https://www.revosax.sachsen.de/vorschrift/16802#p1) vom 7. Januar 2016 (SächsGVBl. S. 5), verordnet das Staatsministerium für Energie, Klimaschutz, Umwelt und Landwirtschaft:
 
 ### § 1 Aufgabenübertragung an private Kontrollstellen
 
@@ -35,15 +35,15 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 3 Voraussetzungen und Verfahren der Aufgabenübertragung
 
-- **(1)** Die Übertragung der Aufgaben nach § 1 erfolgt nur an Kontrollstellen, die gemäß § 4 Absatz 1 in Verbindung mit Absatz 3 des [Öko-Landbaugesetzes](https://www.revosax.sachsen.de/federal_laws/695/redirect) von der Bundesanstalt für Landwirtschaft und Ernährung mit Wirkung für den Freistaat Sachsen zugelassen sind.
+- **(1)** Die Übertragung der Aufgaben nach § 1 erfolgt nur an Kontrollstellen, die gemäß § 4 Absatz 1 in Verbindung mit Absatz 3 des [Öko-Landbaugesetzes](../../laws/germany/_lg_2009.md) von der Bundesanstalt für Landwirtschaft und Ernährung mit Wirkung für den Freistaat Sachsen zugelassen sind.
 - **(2)** Die Aufgabenübertragung erfolgt auf schriftlichen oder elektronischen Antrag durch schriftlichen oder elektronischen Bescheid.
 - **(3)** Mit dem Antrag hat sich die Kontrollstelle schriftlich oder elektronisch zu verpflichten,
-  - **1.** im Rahmen der Kontrollen den Maßnahmenkatalog nach den Vorgaben der Verfahrensanweisung gemäß § 14 der [Öko-Landbaugesetz-Durchführungsverordnung](https://www.revosax.sachsen.de/federal_laws/1164/redirect) anzuwenden,
-  - **2.** die ihr übertragenen Aufgaben gewissenhaft wahrzunehmen und die Einhaltung der Verordnung (EU) 2018/848 und der auf ihrer Grundlage erlassenen Verordnungen sowie des [Öko-Landbaugesetzes](https://www.revosax.sachsen.de/federal_laws/695/redirect) und der auf seiner Grundlage erlassenen Rechtsverordnungen zu überwachen,
+  - **1.** im Rahmen der Kontrollen den Maßnahmenkatalog nach den Vorgaben der Verfahrensanweisung gemäß § 14 der [Öko-Landbaugesetz-Durchführungsverordnung](../../regulations/germany/_lg-dv.md) anzuwenden,
+  - **2.** die ihr übertragenen Aufgaben gewissenhaft wahrzunehmen und die Einhaltung der Verordnung (EU) 2018/848 und der auf ihrer Grundlage erlassenen Verordnungen sowie des [Öko-Landbaugesetzes](../../laws/germany/_lg_2009.md) und der auf seiner Grundlage erlassenen Rechtsverordnungen zu überwachen,
   - **3.** fortlaufend alle personellen, organisatorischen und finanziellen Voraussetzungen zur ordnungsgemäßen Erfüllung der übertragenen Aufgaben sicherzustellen,
   - **4.** jede Änderung der nach Absatz 2 eingereichten Unterlagen der zuständigen Behörde bekanntzugeben,
-  - **5.** die kontrollierten Unternehmen auf die Regelungen der Kennzeichnung gemäß Kapitel IV der Verordnung (EU) 2018/848 und des [Öko-Kennzeichengesetzes](https://www.revosax.sachsen.de/federal_laws/935/redirect) in der Fassung der Bekanntmachung vom 20. Januar 2009 (BGBl. I S. 78), das zuletzt durch Artikel 2 des Gesetzes vom 17. August 2023 (BGBl. 2023 I Nr. 219) geändert worden ist, in der jeweils geltenden Fassung, und der auf seiner Grundlage erlassenen Durchführungsverordnungen hinzuweisen,
-  - **6.** bei ihr eingehende An- und Abmeldungen der kontrollpflichtigen Unternehmen nach Artikel 34 Absatz 1 der Verordnung (EU) 2018/848, Mitteilungen nach § 10 Absatz 1 Satz 1, Anzeigen nach § 10 Absatz 5 Satz 1 sowie Meldungen nach § 14 Absatz 1 Satz 1 der [Bio-Außer-Haus-Verpflegung-Verordnung](https://www.revosax.sachsen.de/federal_laws/1182/redirect) vom 27. September 2023 (BGBl. 2023 I Nr. 265) unverzüglich an die zuständige Behörde weiterzuleiten,
+  - **5.** die kontrollierten Unternehmen auf die Regelungen der Kennzeichnung gemäß Kapitel IV der Verordnung (EU) 2018/848 und des [Öko-Kennzeichengesetzes](../../laws/germany/_kokennzg.md) in der Fassung der Bekanntmachung vom 20. Januar 2009 (BGBl. I S. 78), das zuletzt durch Artikel 2 des Gesetzes vom 17. August 2023 (BGBl. 2023 I Nr. 219) geändert worden ist, in der jeweils geltenden Fassung, und der auf seiner Grundlage erlassenen Durchführungsverordnungen hinzuweisen,
+  - **6.** bei ihr eingehende An- und Abmeldungen der kontrollpflichtigen Unternehmen nach Artikel 34 Absatz 1 der Verordnung (EU) 2018/848, Mitteilungen nach § 10 Absatz 1 Satz 1, Anzeigen nach § 10 Absatz 5 Satz 1 sowie Meldungen nach § 14 Absatz 1 Satz 1 der [Bio-Außer-Haus-Verpflegung-Verordnung](../../regulations/germany/bio-ahvv.md) vom 27. September 2023 (BGBl. 2023 I Nr. 265) unverzüglich an die zuständige Behörde weiterzuleiten,
   - **7.** bis zum 31. Januar eines jeden Jahres der zuständigen Behörde einen zusammenfassenden Bericht über die Kontrolltätigkeit im Vorjahr, die bis zum Vorjahresende kontrollierten Unternehmen, die aufgetretenen Verstöße und die verhängten Sanktionen vorzulegen.
 - **(4)** Die zuständige Behörde ist berechtigt,
   - **1.** eine Prüfung bei Sitz und Betriebsstätten des Antragstellers im Freistaat Sachsen durchzuführen, oder
@@ -52,14 +52,14 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 4 Voraussetzungen und Verfahren der Beleihung
 
-- **(1)** <sup>1</sup>Mit der Wahrnehmung der Aufgabe nach § 2 kann nur beliehen werden, wem die Aufgaben nach § 1 gemäß § 3 Absatz 2 übertragen sind. <sup>2</sup>Dem Antrag sind die Unterlagen gemäß § 6 der [Öko-Landbaugesetz-Durchführungsverordnung](https://www.revosax.sachsen.de/federal_laws/1164/redirect) vom 26. Juli 2023 (BGBl. 2023 I Nr. 206) beizufügen. <sup>3</sup>§ 3 Absatz 2 bis 4 gilt entsprechend.
+- **(1)** <sup>1</sup>Mit der Wahrnehmung der Aufgabe nach § 2 kann nur beliehen werden, wem die Aufgaben nach § 1 gemäß § 3 Absatz 2 übertragen sind. <sup>2</sup>Dem Antrag sind die Unterlagen gemäß § 6 der [Öko-Landbaugesetz-Durchführungsverordnung](../../regulations/germany/_lg-dv.md) vom 26. Juli 2023 (BGBl. 2023 I Nr. 206) beizufügen. <sup>3</sup>§ 3 Absatz 2 bis 4 gilt entsprechend.
 - **(2)** Die Beleihung ist zu befristen.
-- **(3)** <sup>1</sup>Nach der Beleihung werden die Leiterin oder der Leiter und die Stellvertreterin oder der Stellvertreter der beliehenen Kontrollstelle unverzüglich von der zuständigen Behörde verpflichtet gemäß § 1 des [Verpflichtungsgesetzes](https://www.revosax.sachsen.de/federal_laws/420/redirect) vom 2. März 1974 (BGBl. I S. 469, 547), das durch § 1 Nummer 4 des Gesetzes vom 15. August 1974 (BGBl. I S. 1942) geändert worden ist. <sup>2</sup>Alle übrigen Mitarbeiterinnen und Mitarbeiter, auch wenn sie nur vorübergehend oder im Einzelfall für die Kontrollstelle tätig werden, werden von der Kontrollstellenleitung verpflichtet.
+- **(3)** <sup>1</sup>Nach der Beleihung werden die Leiterin oder der Leiter und die Stellvertreterin oder der Stellvertreter der beliehenen Kontrollstelle unverzüglich von der zuständigen Behörde verpflichtet gemäß § 1 des [Verpflichtungsgesetzes](../../laws/germany/verpflg.md) vom 2. März 1974 (BGBl. I S. 469, 547), das durch § 1 Nummer 4 des Gesetzes vom 15. August 1974 (BGBl. I S. 1942) geändert worden ist. <sup>2</sup>Alle übrigen Mitarbeiterinnen und Mitarbeiter, auch wenn sie nur vorübergehend oder im Einzelfall für die Kontrollstelle tätig werden, werden von der Kontrollstellenleitung verpflichtet.
 - **(4)** <sup>1</sup>Soweit es zur Sicherung der Wahrnehmung der zu übertragenden Aufgaben erforderlich ist, kann die Zahl der beliehenen Kontrollstellen beschränkt werden. <sup>2</sup>Dabei richtet sich die Auswahl nach der Fachkunde, Zuverlässigkeit und Unabhängigkeit.
 
 ### § 5 Überwachung, Aufsicht, Widerspruchsbehörde
 
-- **(1)** Die Überwachung der Kontrollstellen im Sinne von § 4 Absatz 5 Satz 1 erster Halbsatz des [Öko-Landbaugesetzes](https://www.revosax.sachsen.de/federal_laws/695/redirect) erfolgt durch die zuständige Behörde.
+- **(1)** Die Überwachung der Kontrollstellen im Sinne von § 4 Absatz 5 Satz 1 erster Halbsatz des [Öko-Landbaugesetzes](../../laws/germany/_lg_2009.md) erfolgt durch die zuständige Behörde.
 - **(2)** <sup>1</sup>Mit der Beleihung untersteht die Kontrollstelle hinsichtlich der Wahrnehmung der Aufgaben nach § 2 der Fach- und Rechtsaufsicht der zuständigen Behörde. <sup>2</sup>Im Einzelfall kann die zuständige Behörde diese Aufgaben auch selbst wahrnehmen.
 - **(3)** Die zuständige Behörde entscheidet über Widersprüche gegen Entscheidungen der beliehenen Kontrollstellen.<sup>2</sup>
 
@@ -69,15 +69,15 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 7 Übergangsbestimmungen
 
-- <sup>1</sup>Kontrollstellen, die bei Inkrafttreten dieser Verordnung gemäß § 4 Absatz 1 in Verbindung mit Absatz 3 des Öko-Landbaugesetzes durch die Bundesanstalt für Landwirtschaft und Ernährung mit Wirkung für den Freistaat Sachsen zugelassen sind und im Freistaat Sachsen Zertifizierungen gemäß § 3 Absatz 1 Satz 1 des [Öko-Landbaugesetzes](https://www.revosax.sachsen.de/federal_laws/695/redirect) durchführen, gelten als vorläufig beauftragte Kontrollstellen im Sinne dieser Verordnung. <sup>2</sup>Unbeschadet anderer Vorschriften erlischt diese vorläufige Beauftragung
+- <sup>1</sup>Kontrollstellen, die bei Inkrafttreten dieser Verordnung gemäß § 4 Absatz 1 in Verbindung mit Absatz 3 des Öko-Landbaugesetzes durch die Bundesanstalt für Landwirtschaft und Ernährung mit Wirkung für den Freistaat Sachsen zugelassen sind und im Freistaat Sachsen Zertifizierungen gemäß § 3 Absatz 1 Satz 1 des [Öko-Landbaugesetzes](../../laws/germany/_lg_2009.md) durchführen, gelten als vorläufig beauftragte Kontrollstellen im Sinne dieser Verordnung. <sup>2</sup>Unbeschadet anderer Vorschriften erlischt diese vorläufige Beauftragung
   - **1.** wenn nicht bis zum 31. Januar 2025 die Beauftragung nach § 3 Absatz 2 beantragt wird,
   - **2.** im Falle rechtzeitiger Antragstellung mit Unanfechtbarkeit der Entscheidung über den Antrag nach § 3 Absatz 2 oder
-  - **3.** im Falle des Erlöschens der Zulassung nach § 4 [Öko-Landbaugesetzes](https://www.revosax.sachsen.de/federal_laws/695/redirect).
+  - **3.** im Falle des Erlöschens der Zulassung nach § 4 [Öko-Landbaugesetzes](../../laws/germany/_lg_2009.md).
 
 ### § 8 Inkrafttreten, Außerkrafttreten
 
 - <sup>1</sup>Diese Verordnung tritt am Tag nach der Verkündung in Kraft. <sup>2</sup>Gleichzeitig tritt die [Sächsische Öko-Beleihungsverordnung](./sn-1856-saechsische-oekokontrollstellenverordnung.md) in der Fassung der Bekanntmachung vom 7. Dezember 2010 (SächsGVBl. S. 447), die zuletzt durch die Verordnung vom 29. April 2016 (SächsGVBl. S. 180) geändert worden ist, außer Kraft.
 - Dresden, den 15. Juli 2024
 - Der Staatsminister für Energie, Klimaschutz, Umwelt und Landwirtschaft<br/>Wolfram Günther
-  - **1** § 3 geändert durch [Verordnung vom 25. November 2024](https://www.revosax.sachsen.de/vorschrift/21112) (SächsGVBl. S. 957) und durch [Artikel 17 der Verordnung vom 4. November 2026](https://www.revosax.sachsen.de/vorschrift/21706#a17) (SächsGVBl. S. 379)
-  - **2** § 5 neu gefasst durch [Verordnung vom 25. November 2024](https://www.revosax.sachsen.de/vorschrift/21112) (SächsGVBl. S. 957)
+  - **1** § 3 geändert durch [Verordnung vom 25. November 2024](./sn-21112-aend-saechsoekontrvo.md) (SächsGVBl. S. 957) und durch [Artikel 17 der Verordnung vom 4. November 2026](https://www.revosax.sachsen.de/vorschrift/21706#a17) (SächsGVBl. S. 379)
+  - **2** § 5 neu gefasst durch [Verordnung vom 25. November 2024](./sn-21112-aend-saechsoekontrvo.md) (SächsGVBl. S. 957)

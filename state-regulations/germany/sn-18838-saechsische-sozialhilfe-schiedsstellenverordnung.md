@@ -20,11 +20,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Rechtsbereinigt mit Stand vom 21. November 2026
 
-- Auf Grund des § 81 Absatz 5 des [Zwölften Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/358/redirect) – Sozialhilfe – (Artikel 1 des Gesetzes vom 27. Dezember 2003, BGBl. I S. 3022, 3023), der durch Artikel 13 des Gesetzes vom 23. Dezember 2016 (BGBl. I S. 3234) eingefügt worden ist, verordnet die Staatsregierung:
+- Auf Grund des § 81 Absatz 5 des [Zwölften Buches Sozialgesetzbuch](../../laws/germany/sgb_12.md) – Sozialhilfe – (Artikel 1 des Gesetzes vom 27. Dezember 2003, BGBl. I S. 3022, 3023), der durch Artikel 13 des Gesetzes vom 23. Dezember 2016 (BGBl. I S. 3234) eingefügt worden ist, verordnet die Staatsregierung:
 
 ### § 1 Schiedsstelle, Geschäftsstelle und Rechtsaufsicht
 
-- **(1)** Die Schiedsstelle nach § 81 des [Zwölften Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/358/redirect) – Sozialhilfe – (Artikel 1 des Gesetzes vom 27. Dezember 2003, BGBl. I S. 3022, 3023), das zuletzt durch Artikel 314 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, wird beim Staatsministerium für Soziales und Gesellschaftlichen Zusammenhalt errichtet.
+- **(1)** Die Schiedsstelle nach § 81 des [Zwölften Buches Sozialgesetzbuch](../../laws/germany/sgb_12.md) – Sozialhilfe – (Artikel 1 des Gesetzes vom 27. Dezember 2003, BGBl. I S. 3022, 3023), das zuletzt durch Artikel 314 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, wird beim Staatsministerium für Soziales und Gesellschaftlichen Zusammenhalt errichtet.
 - **(2)** <sup>1</sup>Die Geschäftsstelle der Schiedsstelle wird beim Staatsministerium für Soziales und Gesellschaftlichen Zusammenhalt eingerichtet. <sup>2</sup>Der Vorsitzende leitet die Geschäftsstelle.
 - **(3)** Die Rechtsaufsicht über die Schiedsstelle führt das Staatsministerium für Soziales und Gesellschaftlichen Zusammenhalt.
 
@@ -40,7 +40,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **2.** die örtlichen Träger der Sozialhilfe gemeinsam zwei Mitglieder.
 - **(4)** Es dürfen keine Mitglieder bestellt werden, die im Rahmen ihrer beruflichen Tätigkeit die Interessen der Leistungserbringer und der Träger der Sozialhilfe vertreten.
 - **(5)** Das Staatsministerium für Soziales und Gesellschaftlichen Zusammenhalt bestellt auf Antrag eines der Beteiligten die Mitglieder und benennt die Kandidaten für die Position des Vorsitzenden, soweit spätestens sechs Wochen nach Beginn einer Amtsperiode von den beteiligten Organisationen kein Mitglied bestellt oder kein Kandidat für das Amt des Vorsitzenden benannt wurde.
-- **(6)** Kommt eine Einigung über die Bestellung des Vorsitzenden nicht zustande, führt die Geschäftsstelle spätestens acht Wochen nach Beginn einer Amtsperiode das Losverfahren nach § 81 Absatz 3 Satz 5 des [Zwölften Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/358/redirect) durch.
+- **(6)** Kommt eine Einigung über die Bestellung des Vorsitzenden nicht zustande, führt die Geschäftsstelle spätestens acht Wochen nach Beginn einer Amtsperiode das Losverfahren nach § 81 Absatz 3 Satz 5 des [Zwölften Buches Sozialgesetzbuch](../../laws/germany/sgb_12.md) durch.
 - **(7)** Die Absätze 2 bis 6 gelten für Stellvertreter entsprechend.
 
 ### § 3 Wirksamkeit der Bestellung
@@ -114,7 +114,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 13 Entschädigung von Zeugen und Vergütung von Sachverständigen
 
-- Zeugen und Sachverständige erhalten von der Geschäftsstelle eine Entschädigung oder Vergütung nach dem [Justizvergütungs- und -entschädigungsgesetz](https://www.revosax.sachsen.de/federal_laws/257/redirect) vom 5. Mai 2004 (BGBl. I S. 718, 776), das zuletzt durch Artikel 5 Absatz 2 des Gesetzes vom 11. Oktober 2016 (BGBl. I S. 2222) geändert worden ist, in der jeweils geltenden Fassung.
+- Zeugen und Sachverständige erhalten von der Geschäftsstelle eine Entschädigung oder Vergütung nach dem [Justizvergütungs- und -entschädigungsgesetz](../../laws/germany/jveg.md) vom 5. Mai 2004 (BGBl. I S. 718, 776), das zuletzt durch Artikel 5 Absatz 2 des Gesetzes vom 11. Oktober 2016 (BGBl. I S. 2222) geändert worden ist, in der jeweils geltenden Fassung.
 
 ### § 14 Übergangsvorschriften
 

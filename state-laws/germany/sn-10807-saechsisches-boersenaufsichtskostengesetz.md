@@ -22,7 +22,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1
 
-- **(1)** Die Kosten der Aufsicht nach dem [Börsengesetz](https://www.revosax.sachsen.de/federal_laws/592/redirect) ([BörsG](https://www.revosax.sachsen.de/federal_laws/592/redirect)) vom 16. Juli 2007 (BGBl. I S. 1330, 1351), zuletzt geändert durch Artikel 3a des Gesetzes vom 20. März 2009 (BGBl. I S. 607, 620), in der jeweils geltenden Fassung, werden, soweit sie nicht durch Gebühren, auch nach § 2, gedeckt sind, von den Börsenträgern zu 90 Prozent als Umlage erhoben.
+- **(1)** Die Kosten der Aufsicht nach dem [Börsengesetz](../../laws/germany/b_rsg_2007.md) ([BörsG](../../laws/germany/b_rsg_2007.md)) vom 16. Juli 2007 (BGBl. I S. 1330, 1351), zuletzt geändert durch Artikel 3a des Gesetzes vom 20. März 2009 (BGBl. I S. 607, 620), in der jeweils geltenden Fassung, werden, soweit sie nicht durch Gebühren, auch nach § 2, gedeckt sind, von den Börsenträgern zu 90 Prozent als Umlage erhoben.
 - **(2)** Die Kosten werden anteilig auf die Börsenträger nach Maßgabe ihres Geschäftsumfangs umgelegt und von der Börsenaufsichtsbehörde nach den Vorschriften des Verwaltungsvollstreckungsgesetzes für den Freistaat Sachsen ( [SächsVwVG](https://www.revosax.sachsen.de/Text.link?stid=2309)) vom 10. September 2003 (SächsGVBl. S. 614, 913), geändert durch Artikel 25 des Gesetzes vom 29. Januar 2008 (SächsGVBl. S. 138, 160), in der jeweils geltenden Fassung, beigetrieben.
 - **(3)** <sup>1</sup>Kosten nach diesem Gesetz sind der Personal- und Sachaufwand sowie kalkulatorische Abschreibungen und Zinsen. <sup>2</sup>Zu den Kosten gehören auch die Umlagebeträge, die nicht beigetrieben werden konnten, sowie die Fehlbeträge aus der Umlage des vorhergehenden Jahres, für das Kosten zu erheben sind; ausgenommen sind die Umlage- oder Fehlbeträge, über die noch nicht unanfechtbar oder rechtskräftig entschieden ist.
 - **(4)** Das Nähere über die Erhebung der Umlage, insbesondere über den Verteilungsschlüssel und -stichtag, die Mindestveranlagung, das Umlageverfahren einschließlich eines geeigneten Schätzverfahrens, die Zahlungsfristen und die Höhe der Säumniszuschläge, bestimmt das Staatsministerium für Wirtschaft und Arbeit als Börsenaufsichtsbehörde durch Rechtsverordnung; die Rechtsverordnung kann auch Regelungen über die vorläufige Festsetzung des Umlagebetrags vorsehen.
@@ -30,10 +30,10 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 2
 
 - Die Börsenaufsichtsbehörde kann für folgende Amtshandlungen Gebühren in Höhe von 250 EUR bis 75 000 EUR erheben:
-  - **1.** Prüfung, ob eine Einrichtung eine Börse im Sinne des [Börsengesetzes](https://www.revosax.sachsen.de/federal_laws/592/redirect) ist und als solche erlaubt werden kann (§ 4 Abs. 1 bis 3 [BörsG](https://www.revosax.sachsen.de/federal_laws/592/redirect)),
-  - **2.** Übernahme der Ermittlungen der Handelsüberwachungsstelle (§ 7 Abs. 1 Satz 3 [BörsG](https://www.revosax.sachsen.de/federal_laws/592/redirect)) sowie weiterer Aufgaben der Marktaufsicht (§ 3 Abs. 4 bis 7, §§ 8 und 9 [BörsG](https://www.revosax.sachsen.de/federal_laws/592/redirect)),
-  - **3.** Heranziehung anderer Personen und Einrichtungen zur Durchführung der Aufgaben der Börsenaufsichtsbehörde (§ 3 Abs. 8 [BörsG](https://www.revosax.sachsen.de/federal_laws/592/redirect)) oder
-  - **4.** Prüfung eines börslichen Handels- oder Abwicklungssystems (§ 3 Abs. 1 und 5 Nr. 2 oder 3 in Verbindung mit § 21 [BörsG](https://www.revosax.sachsen.de/federal_laws/592/redirect)).
+  - **1.** Prüfung, ob eine Einrichtung eine Börse im Sinne des [Börsengesetzes](../../laws/germany/b_rsg_2007.md) ist und als solche erlaubt werden kann (§ 4 Abs. 1 bis 3 [BörsG](../../laws/germany/b_rsg_2007.md)),
+  - **2.** Übernahme der Ermittlungen der Handelsüberwachungsstelle (§ 7 Abs. 1 Satz 3 [BörsG](../../laws/germany/b_rsg_2007.md)) sowie weiterer Aufgaben der Marktaufsicht (§ 3 Abs. 4 bis 7, §§ 8 und 9 [BörsG](../../laws/germany/b_rsg_2007.md)),
+  - **3.** Heranziehung anderer Personen und Einrichtungen zur Durchführung der Aufgaben der Börsenaufsichtsbehörde (§ 3 Abs. 8 [BörsG](../../laws/germany/b_rsg_2007.md)) oder
+  - **4.** Prüfung eines börslichen Handels- oder Abwicklungssystems (§ 3 Abs. 1 und 5 Nr. 2 oder 3 in Verbindung mit § 21 [BörsG](../../laws/germany/b_rsg_2007.md)).
 
 ### § 3
 

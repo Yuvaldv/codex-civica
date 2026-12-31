@@ -344,13 +344,13 @@ generated_by: "pipeline/germany/saxony.py"
   - **4.2** Die Zahlungsunfähigkeit gilt als erwiesen
     - **–** bei Zahlungseinstellung;
     - **–** bei Eröffnung des Insolvenzverfahrens oder bei Ablehnung des Antrages auf Eröffnung eines solchen Verfahrens mangels Masse;
-    - **–** bei Abgabe einer eidesstattlichen Versicherung nach § 807 [ZPO](https://www.revosax.sachsen.de/federal_laws/492/redirect);
+    - **–** bei Abgabe einer eidesstattlichen Versicherung nach § 807 [ZPO](../../laws/germany/zpo.md);
     - **–** spätestens jedoch 1 Jahr nach Fälligkeit der nicht bezahlten Zinsen und/oder Tilgungsbeträge.
   - **4.3** Die SAB behält sich vor, in Abweichung von den Regelungen unter den Nummern 4.1 und 4.2
   - **4.3.1** auf die voraussichtlich zu leistende Bürgschaftsschuld Abschlagszahlungen zu entrichten. Nach erfolgter Abschlagszahlung ist der Kreditgeber verpflichtet, die Kreditforderung einschließlich aller Nebenrechte in Höhe der Abschlagszahlung unverzüglich an die SAB abzutreten.
   - **4.3.2** nach Maßgabe der im Kreditvertrag für den Fall ordnungsgemäßer Bedienung festgelegten Zins- und Tilgungstermine ihre Bürgschaftsverpflichtung zu erfüllen.
   - **4.4** Nach eingetretenem Ausfall macht der Kreditgeber seine Ansprüche aus der Bürgschaft gegen die SAB geltend. Die SAB zahlt nach Prüfung eines vom Kreditgeber zu erstellenden Ausfallberichtes den auf Grund der Bürgschaft zu leistenden Betrag. Sofern die Prüfung noch nicht termingemäß abgeschlossen werden konnte, erfolgt die Zahlung der SAB unter Vorbehalt.
-  - **4.5** Nach Befriedigung durch die SAB ist der Kreditgeber verpflichtet, die Rechte – einschließlich der Rechte aus bestellten Sicherheiten – auf die SAB zu übertragen, soweit sie nicht gemäß § 774 [BGB](https://www.revosax.sachsen.de/federal_laws/94/redirect) kraft Gesetzes auf die SAB übergehen.
+  - **4.5** Nach Befriedigung durch die SAB ist der Kreditgeber verpflichtet, die Rechte – einschließlich der Rechte aus bestellten Sicherheiten – auf die SAB zu übertragen, soweit sie nicht gemäß § 774 [BGB](../../laws/germany/bgb.md) kraft Gesetzes auf die SAB übergehen.
   - **4.6** Die auf die SAB übergegangenen oder übertragenen Rechte und Sicherheiten sind vom Kreditgeber treuhänderisch für die SAB ohne besondere Entschädigung, jedoch gegen Erstattung der Auslagen in angemessener Höhe mit der Sorgfalt eines ordentlichen Kaufmanns zu verwalten und zu verwerten.
   - **4.7** Gehen Beträge, insbesondere aus der Verwertung von Sicherheiten auf Kreditforderungen, ein, für die die SAB bereits aufgrund der Bürgschaft Zahlung geleistet hat, so überweist der Kreditgeber diese Eingänge unverzüglich an die SAB.
   - **4.8** Bei Zahlung später als eine Woche nach Eingang der Erlöse zahlt der Kreditgeber Zinsen in Höhe des für den Kredit vereinbarten Zinssatzes vom achten Tag nach dem Eingang der Beträge bis zum Tage der Zahlung an die SAB.

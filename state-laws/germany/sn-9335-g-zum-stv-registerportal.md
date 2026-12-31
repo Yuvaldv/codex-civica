@@ -22,7 +22,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 1
 
-- **(1)** Dem am 16. Januar 2007 geschlossenen Staatsvertrag zwischen dem Freistaat Sachsen und dem Land Nordrhein-Westfalen über die Übertragung von Aufgaben nach § 9 Abs. 1 und § 10 [Handelsgesetzbuch](https://www.revosax.sachsen.de/federal_laws/463/redirect) zur Errichtung und zum Betrieb eines gemeinsamen Registerportals der Länder wird zugestimmt.
+- **(1)** Dem am 16. Januar 2007 geschlossenen Staatsvertrag zwischen dem Freistaat Sachsen und dem Land Nordrhein-Westfalen über die Übertragung von Aufgaben nach § 9 Abs. 1 und § 10 [Handelsgesetzbuch](../../laws/germany/hgb.md) zur Errichtung und zum Betrieb eines gemeinsamen Registerportals der Länder wird zugestimmt.
 - **(2)** Der [Staatsvertrag](https://www.revosax.sachsen.de/Text.link?stid=10828) wird nachstehend veröffentlicht.
 
 ### Artikel 2

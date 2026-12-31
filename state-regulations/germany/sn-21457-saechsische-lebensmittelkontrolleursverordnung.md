@@ -20,9 +20,9 @@ generated_by: "pipeline/germany/saxony.py"
 - Vom 16. Dezember 2025
 
 - Die Staatsregierung verordnet aufgrund
-  - **–** des § 42 Absatz 1 Satz 3 und 4 des  [Lebensmittel- und Futtermittelgesetzbuches](https://www.revosax.sachsen.de/federal_laws/276/redirect) in der Fassung der Bekanntmachung vom 15. September 2021 (BGBl. I S. 4253, 2022 I S. 28), das zuletzt durch Artikel 11 des Gesetzes vom 6. Mai 2024 (BGBl. 2024 I Nr. 149) geändert worden ist  ,
-  - **–** des § 27a Satz 3 und 4 des [Tabakerzeugnisgesetzes](https://www.revosax.sachsen.de/federal_laws/514/redirect) vom 4. April 2016 (BGBl. I S. 569), das zuletzt durch Artikel 3 des Gesetzes vom 8. Dezember 2024 (BGBl. 2024 I Nr. 405) geändert worden ist, und
-  - **–** des § 5 der [Lebensmittelkontrolleur-Verordnung](https://www.revosax.sachsen.de/federal_laws/277/redirect) vom 17. August 2001 (BGBl. I S. 2236), die zuletzt durch Artikel 4 der Verordnung vom 27. April 2016 (BGBl. I S. 980) geändert worden ist:
+  - **–** des § 42 Absatz 1 Satz 3 und 4 des  [Lebensmittel- und Futtermittelgesetzbuches](../../laws/germany/lfgb.md) in der Fassung der Bekanntmachung vom 15. September 2021 (BGBl. I S. 4253, 2022 I S. 28), das zuletzt durch Artikel 11 des Gesetzes vom 6. Mai 2024 (BGBl. 2024 I Nr. 149) geändert worden ist  ,
+  - **–** des § 27a Satz 3 und 4 des [Tabakerzeugnisgesetzes](../../laws/germany/tabakerzg.md) vom 4. April 2016 (BGBl. I S. 569), das zuletzt durch Artikel 3 des Gesetzes vom 8. Dezember 2024 (BGBl. 2024 I Nr. 405) geändert worden ist, und
+  - **–** des § 5 der [Lebensmittelkontrolleur-Verordnung](../../regulations/germany/lkonv.md) vom 17. August 2001 (BGBl. I S. 2236), die zuletzt durch Artikel 4 der Verordnung vom 27. April 2016 (BGBl. I S. 980) geändert worden ist:
 
 ## Inhaltsübersicht
 
@@ -93,16 +93,16 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1  Geltungsbereich
 
-- Diese Verordnung regelt den Lehrgang und die Prüfung für Lebensmittelkontrolleurinnen und Lebensmittelkontrolleure nach Maßgabe der [Lebensmittelkontrolleur-Verordnung](https://www.revosax.sachsen.de/federal_laws/277/redirect) vom 17. August 2001 (BGBl. I S. 2236), die zuletzt durch Artikel 4 der Verordnung vom 27. April 2016 (BGBl. I S. 980) geändert worden ist, in der jeweils geltenden Fassung.
+- Diese Verordnung regelt den Lehrgang und die Prüfung für Lebensmittelkontrolleurinnen und Lebensmittelkontrolleure nach Maßgabe der [Lebensmittelkontrolleur-Verordnung](../../regulations/germany/lkonv.md) vom 17. August 2001 (BGBl. I S. 2236), die zuletzt durch Artikel 4 der Verordnung vom 27. April 2016 (BGBl. I S. 980) geändert worden ist, in der jeweils geltenden Fassung.
 
 ### § 2  Ziel des Lehrgangs
 
-- Ziel des Lehrgangs ist es, die nach § 1 Absatz 2 und § 3 Absatz 2 der [Lebensmittelkontrolleur-Verordnung](https://www.revosax.sachsen.de/federal_laws/277/redirect) erforderlichen Fachkenntnisse sowie die praktischen Fähigkeiten, Fertigkeiten und Methoden zu vermitteln, die die Teilnehmenden zur Erfüllung der Aufgaben in der amtlichen Lebensmittelkontrolle befähigen.
+- Ziel des Lehrgangs ist es, die nach § 1 Absatz 2 und § 3 Absatz 2 der [Lebensmittelkontrolleur-Verordnung](../../regulations/germany/lkonv.md) erforderlichen Fachkenntnisse sowie die praktischen Fähigkeiten, Fertigkeiten und Methoden zu vermitteln, die die Teilnehmenden zur Erfüllung der Aufgaben in der amtlichen Lebensmittelkontrolle befähigen.
 
 ### § 3  Zulassungsvoraussetzungen für die Teilnahme am Lehrgang
 
-- **(1)** Zur Teilnahme am Lehrgang kann von der Einstellungsbehörde zugelassen werden, wer die Anforderungen nach § 2 Absatz 1 Nummer 1 der Lebensmittelkontrolleur-Verordnung erfüllt oder nach § 2 Absatz 2 Satz 1 der [Lebensmittelkontrolleur-Verordnung](https://www.revosax.sachsen.de/federal_laws/277/redirect) gleichgestellt ist.
-- **(2)** Über die Gleichstellung nach § 2 Absatz 2 Satz 1 der Lebensmittelkontrolleur-Verordnung oder in Zweifelsfällen hinsichtlich der Erfüllung der Zulassungsvoraussetzungen nach § 2 Absatz 1 Nummer 1 der [Lebensmittelkontrolleur-Verordnung](https://www.revosax.sachsen.de/federal_laws/277/redirect) entscheidet das Staatsministerium für Soziales, Gesundheit und Gesellschaftlichen Zusammenhalt.
+- **(1)** Zur Teilnahme am Lehrgang kann von der Einstellungsbehörde zugelassen werden, wer die Anforderungen nach § 2 Absatz 1 Nummer 1 der Lebensmittelkontrolleur-Verordnung erfüllt oder nach § 2 Absatz 2 Satz 1 der [Lebensmittelkontrolleur-Verordnung](../../regulations/germany/lkonv.md) gleichgestellt ist.
+- **(2)** Über die Gleichstellung nach § 2 Absatz 2 Satz 1 der Lebensmittelkontrolleur-Verordnung oder in Zweifelsfällen hinsichtlich der Erfüllung der Zulassungsvoraussetzungen nach § 2 Absatz 1 Nummer 1 der [Lebensmittelkontrolleur-Verordnung](../../regulations/germany/lkonv.md) entscheidet das Staatsministerium für Soziales, Gesundheit und Gesellschaftlichen Zusammenhalt.
 - **(3)** <sup>1</sup>Menschen mit Behinderungen können zum Lehrgang zugelassen werden, auch wenn aufgrund der Art und Schwere der Behinderung Teile des Lehrgangs voraussichtlich nicht in vollem Umfang abgelegt werden können. <sup>2</sup>Der Nachweis über Art und Schwere der Behinderung ist vor Lehrgangsbeginn unter Vorlage einer ärztlichen Bescheinigung zu erbringen. <sup>3</sup>Die Einstellungsbehörde kann ein amtsärztliches Gutachten verlangen. <sup>4</sup>In Zweifelsfällen entscheidet das Staatsministerium für Soziales, Gesundheit und Gesellschaftlichen Zusammenhalt, ob eine Zulassung zum Lehrgang erfolgen kann.
 
 ### § 4  Einstellungsbehörde
@@ -114,12 +114,12 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 5  Lehrgangsbehörden, Lehrgangsstellen und Lehrgangsleitung
 
 - **(1)** Lehrgangsbehörde ist die jeweilige Einstellungsbehörde.
-- **(2)** Der praktische Teil des Lehrgangs nach § 3 Absatz 1 Satz 2 Nummer 2 der [Lebensmittelkontrolleur-Verordnung](https://www.revosax.sachsen.de/federal_laws/277/redirect) findet in der jeweiligen Lehrgangsbehörde und in den nachfolgenden Lehrgangsstellen statt:
+- **(2)** Der praktische Teil des Lehrgangs nach § 3 Absatz 1 Satz 2 Nummer 2 der [Lebensmittelkontrolleur-Verordnung](../../regulations/germany/lkonv.md) findet in der jeweiligen Lehrgangsbehörde und in den nachfolgenden Lehrgangsstellen statt:
   - **1.** die Landesdirektion Sachsen,
   - **2.** die Gesundheitsämter der Landkreise und Kreisfreien Städte,
   - **3.** die Landesuntersuchungsanstalt für das Gesundheits- und Veterinärwesen.
-- **(3)** Der theoretische Teil des Lehrgangs nach § 3 Absatz 1 Satz 2 Nummer 1 der [Lebensmittelkontrolleur-Verordnung](https://www.revosax.sachsen.de/federal_laws/277/redirect) findet an einer der Bildungseinrichtungen statt, die vom Staatsministerium für Soziales, Gesundheit und Gesellschaftlichen Zusammenhalt als hierfür geeignete Lehrgangsstellen benannt worden sind.
-- **(4)** <sup>1</sup>Die Lehrgangsbehörde bestimmt für jeden Lehrgangsjahrgang eine amtliche Tierärztin, einen amtlichen Tierarzt, eine staatlich geprüfte Lebensmittelchemikerin oder einen staatlich geprüften Lebensmittelchemiker mit fachlicher Eignung zur Lehrgangsleitung. <sup>2</sup>Die Lehrgangsleitung ist für die ordnungsgemäße Durchführung des Lehrgangs nach den Bestimmungen der [Lebensmittelkontrolleur-Verordnung](https://www.revosax.sachsen.de/federal_laws/277/redirect) und dieser Verordnung in der Lehrgangsbehörde verantwortlich.
+- **(3)** Der theoretische Teil des Lehrgangs nach § 3 Absatz 1 Satz 2 Nummer 1 der [Lebensmittelkontrolleur-Verordnung](../../regulations/germany/lkonv.md) findet an einer der Bildungseinrichtungen statt, die vom Staatsministerium für Soziales, Gesundheit und Gesellschaftlichen Zusammenhalt als hierfür geeignete Lehrgangsstellen benannt worden sind.
+- **(4)** <sup>1</sup>Die Lehrgangsbehörde bestimmt für jeden Lehrgangsjahrgang eine amtliche Tierärztin, einen amtlichen Tierarzt, eine staatlich geprüfte Lebensmittelchemikerin oder einen staatlich geprüften Lebensmittelchemiker mit fachlicher Eignung zur Lehrgangsleitung. <sup>2</sup>Die Lehrgangsleitung ist für die ordnungsgemäße Durchführung des Lehrgangs nach den Bestimmungen der [Lebensmittelkontrolleur-Verordnung](../../regulations/germany/lkonv.md) und dieser Verordnung in der Lehrgangsbehörde verantwortlich.
 - **(5)** <sup>1</sup>In den Lehrgangsstellen obliegt die Verantwortung für den Lehrgang im Einzelnen der Leitung oder einer von der Leitung beauftragten Person mit entsprechenden fachlichen Kenntnissen. <sup>2</sup>Die Leitung der jeweiligen Lehrgangsstelle oder die beauftragte Person ist zugleich Ansprechpartnerin oder Ansprechpartner der Lehrgangsleitung nach Absatz 4 Satz 1.
 
 ### § 6  Dauer und Gliederung
@@ -128,13 +128,13 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 7  Theoretischer Lehrgangsteil
 
-- **(1)** <sup>1</sup>Der theoretische Lehrgangsteil umfasst die in § 3 Absatz 2 der [Lebensmittelkontrolleur-Verordnung](https://www.revosax.sachsen.de/federal_laws/277/redirect) genannten Gebiete. <sup>2</sup>Die Lehrgangsinhalte bestimmen sich im Einzelnen nach den von der jeweiligen Lehrgangsstelle nach dem Lehrgangsrahmenplan gemäß Anlage 1 aufgestellten Lernzielen.
+- **(1)** <sup>1</sup>Der theoretische Lehrgangsteil umfasst die in § 3 Absatz 2 der [Lebensmittelkontrolleur-Verordnung](../../regulations/germany/lkonv.md) genannten Gebiete. <sup>2</sup>Die Lehrgangsinhalte bestimmen sich im Einzelnen nach den von der jeweiligen Lehrgangsstelle nach dem Lehrgangsrahmenplan gemäß Anlage 1 aufgestellten Lernzielen.
 - **(2)** <sup>1</sup>Die Leistungen der Teilnehmenden während des theoretischen Lehrgangsteils werden von der Bildungseinrichtung nach § 5 Absatz 3 bewertet. <sup>2</sup>Diese bescheinigt die Teilnahme am theoretischen Lehrgangsteil und stellt den Teilnehmenden eine Teilnahmebescheinigung nach Anlage 4 aus. <sup>3</sup>Die Teilnehmenden haben eine Kopie ihrer Teilnahmebescheinigung unverzüglich der Lehrgangsbehörde zu übersenden. <sup>4</sup>Diese ist zur Lehrgangsakte zu nehmen.
 
 ### § 8  Praktischer Lehrgangsteil
 
 - **(1)** <sup>1</sup>Im praktischen Lehrgangsteil sind die Kenntnisse und Fähigkeiten zu vermitteln, die nach dem Lehrgangsrahmenplan gemäß Anlage 1 zur Ausübung der Überwachungstätigkeit erforderlich sind. <sup>2</sup>Die im theoretischen Lehrgangsteil erworbenen Kenntnisse sind anzuwenden und zu vertiefen.
-- **(2)** <sup>1</sup>Die Teilnehmenden müssen alle aus der [Lebensmittelkontrolleur-Verordnung](https://www.revosax.sachsen.de/federal_laws/277/redirect) und aus dem Lehrgangsrahmenplan der Anlage 1 resultierenden Aufgaben der Lehrgangsbehörde und der Lehrgangsstellen nach § 5 Absatz 2 kennenlernen. <sup>2</sup>Dabei sind sie zur selbständigen Erledigung der Tätigkeiten nach § 1 der [Lebensmittelkontrolleur-Verordnung](https://www.revosax.sachsen.de/federal_laws/277/redirect) zu befähigen.
+- **(2)** <sup>1</sup>Die Teilnehmenden müssen alle aus der [Lebensmittelkontrolleur-Verordnung](../../regulations/germany/lkonv.md) und aus dem Lehrgangsrahmenplan der Anlage 1 resultierenden Aufgaben der Lehrgangsbehörde und der Lehrgangsstellen nach § 5 Absatz 2 kennenlernen. <sup>2</sup>Dabei sind sie zur selbständigen Erledigung der Tätigkeiten nach § 1 der [Lebensmittelkontrolleur-Verordnung](../../regulations/germany/lkonv.md) zu befähigen.
 
 ## Abschnitt 3 Errichtung, Aufgaben und Geschäftsgang der Prüfungsorgane
 
@@ -162,7 +162,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 11  Beschlussfähigkeit des Prüfungsausschusses
 
 - **(1)** <sup>1</sup>Der Prüfungsausschuss ist beschlussfähig, wenn mindestens zwei Drittel der Mitglieder, darunter das vorsitzende Mitglied beziehungsweise seine Stellvertretung, mitwirken. <sup>2</sup>Der Prüfungsausschuss beschließt mit der Mehrheit der abgegebenen Stimmen. <sup>3</sup>Bei Stimmengleichheit gibt die Stimme des vorsitzenden Mitglieds den Ausschlag, bei dessen Abwesenheit die Stimme seiner Stellvertretung. <sup>4</sup>Bei der Bewertung von Prüfungsleistungen ist eine Stimmenthaltung unzulässig.
-- **(2)** <sup>1</sup>Ausgeschlossene oder befangene Prüfungsausschussmitglieder dürfen nicht an der Beschlussfassung mitwirken. <sup>2</sup>§ 1 Satz 1 des [Gesetzes zur Regelung des Verwaltungsverfahrens- und des Verwaltungszustellungsrechts für den Freistaat Sachsen](https://www.revosax.sachsen.de/vorschrift/11377#p1) vom 19. Mai 2010 (SächsGVBl. S. 142), das zuletzt durch Artikel 8 des Gesetzes vom 31. Januar 2024 (SächsGVBl. S. 83) geändert worden ist, in Verbindung mit den §§ 20 und 21 des  [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect)  gelten entsprechend.
+- **(2)** <sup>1</sup>Ausgeschlossene oder befangene Prüfungsausschussmitglieder dürfen nicht an der Beschlussfassung mitwirken. <sup>2</sup>§ 1 Satz 1 des [Gesetzes zur Regelung des Verwaltungsverfahrens- und des Verwaltungszustellungsrechts für den Freistaat Sachsen](https://www.revosax.sachsen.de/vorschrift/11377#p1) vom 19. Mai 2010 (SächsGVBl. S. 142), das zuletzt durch Artikel 8 des Gesetzes vom 31. Januar 2024 (SächsGVBl. S. 83) geändert worden ist, in Verbindung mit den §§ 20 und 21 des  [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md)  gelten entsprechend.
 - **(3)** <sup>1</sup>In dringlichen Angelegenheiten können Beschlüsse auch im schriftlichen Verfahren gefasst werden. <sup>2</sup>Die Absätze 1 und 2 gelten entsprechend.
 - **(4)** <sup>1</sup>Ist ein schriftliches Verfahren aufgrund der Unaufschiebbarkeit der Angelegenheit nicht durchführbar, ist das vorsitzende Mitglied des Prüfungsausschusses beziehungsweise bei dessen Nichterreichbarkeit seine Stellvertretung befugt, erforderliche Entscheidungen allein zu treffen. <sup>2</sup>Hiervon hat es den Prüfungsausschuss in der nächsten Sitzung zu unterrichten.
 
@@ -203,7 +203,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(1)** Zur Lehrgangsprüfung ist zuzulassen, wer
   - **1.** einen Lehrgangsvertrag mit einer Einstellungsbehörde im Freistaat Sachsen abgeschlossen hat oder bei dieser den Lehrgang gemäß § 6 absolviert, jedoch noch nicht mit einer Prüfung abgeschlossen hat,
-  - **2.** die Anforderungen nach § 2 Absatz 1 Nummer 1 der Lebensmittelkontrolleur-Verordnung erfüllt oder nach § 2 Absatz 2 Satz 1 der [Lebensmittelkontrolleur-Verordnung](https://www.revosax.sachsen.de/federal_laws/277/redirect) gleichgestellt ist und
+  - **2.** die Anforderungen nach § 2 Absatz 1 Nummer 1 der Lebensmittelkontrolleur-Verordnung erfüllt oder nach § 2 Absatz 2 Satz 1 der [Lebensmittelkontrolleur-Verordnung](../../regulations/germany/lkonv.md) gleichgestellt ist und
   - **3.** am Lehrgang zur Lebensmittelkontrolleurin oder zum Lebensmittelkontrolleur teilgenommen hat und die im praktischen und theoretischen Teil des Lehrgangs zu erbringenden Leistungsnachweise jeweils im Durchschnitt mindestens mit der Note „ausreichend“ bewertet wurden.
 - **(2)** <sup>1</sup>Menschen mit Behinderungen sind zur Lehrgangsprüfung zuzulassen, auch wenn aufgrund der Art und Schwere der Behinderung Teile des Lehrgangs nicht in vollem Umfang abgelegt wurden. <sup>2</sup>Der Nachweis über die Art und Schwere der Behinderung nach § 3 Absatz 3 ist bei der Anmeldung zur Lehrgangsprüfung vorzulegen.
 
@@ -220,12 +220,12 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 18  Prüfungszweck
 
-- Durch die Lehrgangsprüfung ist festzustellen, ob der Prüfling die geforderten beruflichen Fertigkeiten, Kenntnisse und Fähigkeiten nach § 1 Absatz 2 und § 3 Absatz 2 der [Lebensmittelkontrolleur-Verordnung](https://www.revosax.sachsen.de/federal_laws/277/redirect) erworben hat.
+- Durch die Lehrgangsprüfung ist festzustellen, ob der Prüfling die geforderten beruflichen Fertigkeiten, Kenntnisse und Fähigkeiten nach § 1 Absatz 2 und § 3 Absatz 2 der [Lebensmittelkontrolleur-Verordnung](../../regulations/germany/lkonv.md) erworben hat.
 
 ### § 19  Gegenstand und Gliederung der Lehrgangsprüfung
 
 - **(1)** <sup>1</sup>Der Lehrgang endet mit einer nicht öffentlichen Lehrgangsprüfung. <sup>2</sup>Sie gliedert sich in einen schriftlichen, einen praktischen und einen mündlichen Teil. <sup>3</sup>Die Nichtöffentlichkeit nach Satz 1 gilt nicht für Personen, die im Rahmen der praktischen Lehrgangsprüfung als Personal oder Kundschaft des kontrollierten Betriebs anwesend sind.
-- **(2)** Die Lehrgangsprüfung erstreckt sich auf die nach § 1 Absatz 1 und § 3 Absatz 2 der [Lebensmittelkontrolleur-Verordnung](https://www.revosax.sachsen.de/federal_laws/277/redirect) im Rahmen des Lehrgangs vermittelten Fertigkeiten, Kenntnisse und Fähigkeiten.
+- **(2)** Die Lehrgangsprüfung erstreckt sich auf die nach § 1 Absatz 1 und § 3 Absatz 2 der [Lebensmittelkontrolleur-Verordnung](../../regulations/germany/lkonv.md) im Rahmen des Lehrgangs vermittelten Fertigkeiten, Kenntnisse und Fähigkeiten.
 
 ### § 20  Ausweispflicht und Belehrung
 
@@ -233,7 +233,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 21  Schriftliche Lehrgangsprüfung
 
-- <sup>1</sup>Die schriftliche Prüfung besteht aus einer unter Aufsicht anzufertigenden Arbeit. <sup>2</sup>Für diese Prüfungsarbeit stehen 180 Minuten zur Verfügung. <sup>3</sup>Es sollen mindestens 4 der in § 3 Absatz 2 der [Lebensmittelkontrolleur-Verordnung](https://www.revosax.sachsen.de/federal_laws/277/redirect) aufgeführten Gebiete geprüft werden.
+- <sup>1</sup>Die schriftliche Prüfung besteht aus einer unter Aufsicht anzufertigenden Arbeit. <sup>2</sup>Für diese Prüfungsarbeit stehen 180 Minuten zur Verfügung. <sup>3</sup>Es sollen mindestens 4 der in § 3 Absatz 2 der [Lebensmittelkontrolleur-Verordnung](../../regulations/germany/lkonv.md) aufgeführten Gebiete geprüft werden.
 
 ### § 22  Anonymitätsprinzip in der schriftlichen Lehrgangsprüfung
 
@@ -270,7 +270,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 27  Prüfungsvergünstigungen
 
-- **(1)** <sup>1</sup>Der Prüfungsausschuss soll Prüflingen mit Behinderungen (§ 2 Absatz 1 Satz 1 des [Neunten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect)) auf schriftlichen oder elektronischen Antrag entsprechend der Art und Schwere der nachgewiesenen Behinderung im Einvernehmen mit der Prüfungsbehörde eine angemessene Prüfungsvergünstigung gewähren. <sup>2</sup>Dies gilt insbesondere für die Dauer von Prüfungszeiten, die Zulassung von Arbeits- und Hilfsmitteln sowie die Inanspruchnahme von Hilfeleistungen Dritter wie Gebärdensprachdolmetscher oder Gebärdensprachdolmetscherinnen für hörbehinderte Menschen. <sup>3</sup>Die Erleichterungen dürfen nicht zur Herabsetzung der fachlichen Anforderungen führen.
+- **(1)** <sup>1</sup>Der Prüfungsausschuss soll Prüflingen mit Behinderungen (§ 2 Absatz 1 Satz 1 des [Neunten Buches Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md)) auf schriftlichen oder elektronischen Antrag entsprechend der Art und Schwere der nachgewiesenen Behinderung im Einvernehmen mit der Prüfungsbehörde eine angemessene Prüfungsvergünstigung gewähren. <sup>2</sup>Dies gilt insbesondere für die Dauer von Prüfungszeiten, die Zulassung von Arbeits- und Hilfsmitteln sowie die Inanspruchnahme von Hilfeleistungen Dritter wie Gebärdensprachdolmetscher oder Gebärdensprachdolmetscherinnen für hörbehinderte Menschen. <sup>3</sup>Die Erleichterungen dürfen nicht zur Herabsetzung der fachlichen Anforderungen führen.
 - **(2)** Absatz 1 gilt auch für Prüflinge, die wegen einer ärztlich festgestellten vorübergehenden körperlichen Einschränkung bei der Fertigung der Prüfungsarbeit erheblich beeinträchtigt sind.
 - **(3)** <sup>1</sup>Der Antrag ist zusammen mit der Anmeldung zur Lehrgangsprüfung zu stellen. <sup>2</sup>Liegen die Voraussetzungen für die Gewährung von Prüfungsvergünstigungen erst zu einem späteren Zeitpunkt vor, ist der Antrag unverzüglich nach Kenntnis zu stellen.
 - **(4)** <sup>1</sup>Die Prüfungsrelevanz der Behinderung ist durch eine ärztliche Bescheinigung nachzuweisen, die auch eine Empfehlung über die als notwendig erachtete Prüfungsvergünstigung enthält. <sup>2</sup>Der Prüfungsausschuss kann ein amtsärztliches Gutachten und die Verwendung besonderer Formulare fordern.
@@ -371,7 +371,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 39  Übertragung der Ermächtigung
 
-- Die Ermächtigung zum Erlass einer Rechtsverordnung nach § 42 Absatz 1 Satz 3 des [Lebensmittel- und Futtermittelgesetzbuches](https://www.revosax.sachsen.de/federal_laws/276/redirect) und § 27a Satz 3 des [Tabakerzeugnisgesetzes](https://www.revosax.sachsen.de/federal_laws/514/redirect) wird für Änderungen und die Aufhebung dieser Verordnung dem Staatsministerium für Soziales, Gesundheit und Gesellschaftlichen Zusammenhalt übertragen.
+- Die Ermächtigung zum Erlass einer Rechtsverordnung nach § 42 Absatz 1 Satz 3 des [Lebensmittel- und Futtermittelgesetzbuches](../../laws/germany/lfgb.md) und § 27a Satz 3 des [Tabakerzeugnisgesetzes](../../laws/germany/tabakerzg.md) wird für Änderungen und die Aufhebung dieser Verordnung dem Staatsministerium für Soziales, Gesundheit und Gesellschaftlichen Zusammenhalt übertragen.
 
 ### § 40  Inkrafttreten
 

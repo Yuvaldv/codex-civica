@@ -22,10 +22,10 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1  Jahresabschlussprüfung
 
-- <sup>1</sup>Die Prüfung des Jahresabschlusses und des Lageberichts der Sparkasse nach § 340k des [Handelsgesetzbuches](https://www.revosax.sachsen.de/federal_laws/463/redirect) wird von der Prüfungseinrichtung des Ostdeutschen Sparkassen- und Giroverbands im Auftrag der Sparkassenaufsichtsbehörde durchgeführt. <sup>2</sup>Die Sparkassenaufsichtsbehörde kann mit der Prüfung des Jahresabschlusses im Einzelfall öffentlich bestellte Wirtschaftsprüfer beauftragen und weitere Sachverständige zuziehen.
+- <sup>1</sup>Die Prüfung des Jahresabschlusses und des Lageberichts der Sparkasse nach § 340k des [Handelsgesetzbuches](../../laws/germany/hgb.md) wird von der Prüfungseinrichtung des Ostdeutschen Sparkassen- und Giroverbands im Auftrag der Sparkassenaufsichtsbehörde durchgeführt. <sup>2</sup>Die Sparkassenaufsichtsbehörde kann mit der Prüfung des Jahresabschlusses im Einzelfall öffentlich bestellte Wirtschaftsprüfer beauftragen und weitere Sachverständige zuziehen.
 
 ### § 2  Prüfung in besonderen Fällen
 
-- **(1)** Die nach § 36 Abs. 1 des Gesetzes über den Wertpapierhandel ( [Wertpapierhandelsgesetz](https://www.revosax.sachsen.de/federal_laws/617/redirect) –  [WpHG](https://www.revosax.sachsen.de/federal_laws/617/redirect)) vorgesehene Prüfung wird von der Prüfungseinrichtung des Ostdeutschen Sparkassen und Giroverbands durchgeführt.
-- **(2)** <sup>1</sup>Darüber hinaus kann die Sparkassenaufsichtsbehörde die Prüfung in besonderen Fällen anordnen. <sup>2</sup>Die von der Bundesanstalt für Finanzdienstleistungsaufsicht nach § 44 Abs. 1 Satz 2 des Gesetzes über das Kreditwesen ( [Kreditwesengesetz](https://www.revosax.sachsen.de/federal_laws/618/redirect) – [KWG](https://www.revosax.sachsen.de/federal_laws/618/redirect)) angeordneten Prüfungen gelten auch als von der Sparkassenaufsichtsbehörde angeordnete Prüfungen.
+- **(1)** Die nach § 36 Abs. 1 des Gesetzes über den Wertpapierhandel ( [Wertpapierhandelsgesetz](../../laws/germany/wphg.md) –  [WpHG](../../laws/germany/wphg.md)) vorgesehene Prüfung wird von der Prüfungseinrichtung des Ostdeutschen Sparkassen und Giroverbands durchgeführt.
+- **(2)** <sup>1</sup>Darüber hinaus kann die Sparkassenaufsichtsbehörde die Prüfung in besonderen Fällen anordnen. <sup>2</sup>Die von der Bundesanstalt für Finanzdienstleistungsaufsicht nach § 44 Abs. 1 Satz 2 des Gesetzes über das Kreditwesen ( [Kreditwesengesetz](../../laws/germany/kredwg.md) – [KWG](../../laws/germany/kredwg.md)) angeordneten Prüfungen gelten auch als von der Sparkassenaufsichtsbehörde angeordnete Prüfungen.
 - **(3)** Die Kosten der Prüfung nach § 2 trägt die Sparkasse.

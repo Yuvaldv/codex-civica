@@ -18,7 +18,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Vom 8. August 2023
 
-- Artikel 1 der [Verordnung des Sächsischen Staatsministeriums für Kultus zur Änderung schulrechtlicher Vorschriften über die schulische Bildung und Prüfung an allgemeinbildenden Gymnasien](https://www.revosax.sachsen.de/vorschrift/20002) vom 30. Mai 2023 (SächsGVBl. S. 379) wird wie folgt berichtigt:
+- Artikel 1 der [Verordnung des Sächsischen Staatsministeriums für Kultus zur Änderung schulrechtlicher Vorschriften über die schulische Bildung und Prüfung an allgemeinbildenden Gymnasien](./sn-20002-aendvo-schulrechtlicher-vorschriften.md) vom 30. Mai 2023 (SächsGVBl. S. 379) wird wie folgt berichtigt:
 
 - In § 62 Absatz 4 [Schulordnung Gymnasien Abiturprüfung](https://www.revosax.sachsen.de/vorschrift/20003#p62) werden die Wörter „bis zu“ durch die Wörter „mehr als“ ersetzt.
 

@@ -118,4 +118,4 @@ generated_by: "pipeline/germany/saxony.py"
 ## Protokollerklärung der Länder Baden-Württemberg, Brandenburg, Mecklenburg-Vorpommern, Saarland, Sachsen, Sachsen-Anhalt und Thüringen zu § 59 Abs. 4 des Medienstaatsvertrages
 
 - „Ungeachtet der Anpassung in § 59 Abs. 4 Satz 1 des Medienstaatsvertrages werden die Bemühungen um Maßnahmen zur Sicherung regionaler und lokaler Medienvielfalt und um ein zukunftsfähiges Medienkonzentrationsrecht fortgesetzt (Ziffern 3 und 5 der Protokollerklärung aller Länder zum Staatsvertrag zur Modernisierung Medienordnung in Deutschland vom 14. April 2020). Dabei sollen weiterhin auch Regelungen einbezogen werden, die insbesondere in Ländern ohne oder ohne flächendeckende regionale Fenster zur Vielfalt der lokalen und regionalen Angebote beitragen können (Protokollerklärung aller Länder zum 13. Rundfunkänderungsstaatsvertrag).“
-  - **1** In Kraft: 1. Oktober 2024 ([Bekanntmachung vom 2. Oktober 2024](https://www.revosax.sachsen.de/vorschrift/21068) \[SächsGVBl. S. 903\])
+  - **1** In Kraft: 1. Oktober 2024 ([Bekanntmachung vom 2. Oktober 2024](../../state-guidelines/germany/sn-21068-bek-ik-aend-mstv.md) \[SächsGVBl. S. 903\])

@@ -59,7 +59,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **2.** Straßen, Wege, Plätze oder sonstige Verkehrsanlagen anzulegen, Leitungen ober- oder unterirdisch zu verlegen oder Anlagen dieser Art zu verändern;
   - **3.** Handlungen vorzunehmen, die den Boden in seiner Gestalt, Struktur oder Beschaffenheit verändern;
   - **4.** Abfälle oder sonstige Materialien, Stoffe, Mittel oder Chemikalien einzubringen, anzuwenden oder zu lagern;
-  - **5.** Gewässer oder deren Ufer im Sinne von § 31 Abs. 2 des [Gesetzes zur Ordnung des Wasserhaushalts](https://www.revosax.sachsen.de/federal_laws/438/redirect) ([Wasserhaushaltsgesetz ](https://www.revosax.sachsen.de/federal_laws/438/redirect)– [WHG](https://www.revosax.sachsen.de/federal_laws/438/redirect)) in der Fassung der Bekanntmachung vom 19. August 2002 (BGBl. I S. 3245), das zuletzt durch Artikel 2 des Gesetzes vom 10. Mai 2007 (BGBl. I S. 666) geändert worden ist, herzustellen, zu beseitigen oder wesentlich umzugestalten;
+  - **5.** Gewässer oder deren Ufer im Sinne von § 31 Abs. 2 des [Gesetzes zur Ordnung des Wasserhaushalts](../../laws/germany/whg_2009.md) ([Wasserhaushaltsgesetz ](../../laws/germany/whg_2009.md)– [WHG](../../laws/germany/whg_2009.md)) in der Fassung der Bekanntmachung vom 19. August 2002 (BGBl. I S. 3245), das zuletzt durch Artikel 2 des Gesetzes vom 10. Mai 2007 (BGBl. I S. 666) geändert worden ist, herzustellen, zu beseitigen oder wesentlich umzugestalten;
   - **6.** Gewässer zu verunreinigen;
   - **7.** Entwässerungsmaßnahmen durchzuführen;
   - **8.** Tiere einzubringen, ihnen nachzustellen, sie zu beunruhigen, zu fangen, anzulocken, zu verletzen, zu töten oder Puppen, Larven, Eier oder Nester sowie sonstige Brut-, Wohn- oder Zufluchtstätten dieser Tiere zu entfernen, zu beschädigen oder zu zerstören;
@@ -106,7 +106,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **2.** entgegen § 4 Abs. 2 Nr. 2 Straßen, Wege, Plätze oder sonstige Verkehrsanlagen anlegt, Leitungen ober- oder unterirdisch verlegt oder Anlagen dieser Art verändert;
   - **3.** entgegen § 4 Abs. 2 Nr. 3 Handlungen vornimmt, die den Boden in seiner Gestalt, Struktur oder Beschaffenheit verändern;
   - **4.** entgegen § 4 Abs. 2 Nr. 4 Abfälle oder sonstige Materialien, Stoffe, Mittel oder Chemikalien einbringt, anwendet oder lagert;
-  - **5.** entgegen § 4 Abs. 2 Nr. 5 Gewässer oder deren Ufer im Sinne von § 31 Abs. 2 [WHG](https://www.revosax.sachsen.de/federal_laws/438/redirect) herstellt, beseitigt oder wesentlich umgestaltet;
+  - **5.** entgegen § 4 Abs. 2 Nr. 5 Gewässer oder deren Ufer im Sinne von § 31 Abs. 2 [WHG](../../laws/germany/whg_2009.md) herstellt, beseitigt oder wesentlich umgestaltet;
   - **6.** entgegen § 4 Abs. 2 Nr. 6 Gewässer verunreinigt;
   - **7.** entgegen § 4 Abs. 2 Nr. 7 Entwässerungsmaßnahmen durchführt;
   - **8.** entgegen § 4 Abs. 2 Nr. 8 Tiere einbringt, ihnen nachstellt, sie beunruhigt, fängt, anlockt, verletzt, tötet oder Puppen, Larven, Eier, Nester sowie sonstige Brut-, Wohn- oder Zufluchtstätten dieser Tiere entfernt, beschädigt oder zerstört;

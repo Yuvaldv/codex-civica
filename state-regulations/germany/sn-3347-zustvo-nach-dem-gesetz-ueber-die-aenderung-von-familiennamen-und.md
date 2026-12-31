@@ -21,16 +21,16 @@ generated_by: "pipeline/germany/saxony.py"
 - Rechtsbereinigt mit Stand vom 2. März 2012
 
 - Es wird verordnet aufgrund von
-  - **1.** § 13a des [Gesetzes über die Änderung von Familiennamen und Vornamen](https://www.revosax.sachsen.de/federal_laws/764/redirect) vom 5. Januar 1938 (RGBl. I S. 9), zuletzt geändert durch Artikel 7 § 30 des Gesetzes vom 12. September 1990 (BGBl. I S. 2002), und § 2 Abs. 3 der Ersten Verordnung zur Durchführung des  [Gesetzes über die Änderung von Familiennamen und Vornamen](https://www.revosax.sachsen.de/federal_laws/764/redirect) vom 7. Januar 1938 (RGBl. I S. 12), geändert durch Artikel 11 der Verordnung vom 18. April 1975 (BGBl. I S. 967), und
+  - **1.** § 13a des [Gesetzes über die Änderung von Familiennamen und Vornamen](../../laws/germany/nam_ndg.md) vom 5. Januar 1938 (RGBl. I S. 9), zuletzt geändert durch Artikel 7 § 30 des Gesetzes vom 12. September 1990 (BGBl. I S. 2002), und § 2 Abs. 3 der Ersten Verordnung zur Durchführung des  [Gesetzes über die Änderung von Familiennamen und Vornamen](../../laws/germany/nam_ndg.md) vom 7. Januar 1938 (RGBl. I S. 12), geändert durch Artikel 11 der Verordnung vom 18. April 1975 (BGBl. I S. 967), und
   - **2.** § 123 Abs. 3 der [Gemeindeordnung für den Freistaat Sachsen (SächsGemO)](https://www.revosax.sachsen.de/Text.link?stid=2443) vom 21. April 1993 (SächsGVBl. S. 301), zuletzt geändert durch Gesetz vom 14. Dezember 1995 (SächsGVBl. S. 414):
 
 ### § 1
 
-- Für den Vollzug des [Gesetzes über die Änderung von Familiennamen und Vornamen](https://www.revosax.sachsen.de/federal_laws/764/redirect) und der hierzu erlassenen Ausführungsvorschriften sind die Landratsämter und Kreisfreien Städte als untere Verwaltungsbehörden zuständig, soweit in § 2 nichts anderes bestimmt ist.
+- Für den Vollzug des [Gesetzes über die Änderung von Familiennamen und Vornamen](../../laws/germany/nam_ndg.md) und der hierzu erlassenen Ausführungsvorschriften sind die Landratsämter und Kreisfreien Städte als untere Verwaltungsbehörden zuständig, soweit in § 2 nichts anderes bestimmt ist.
 
 ### § 2
 
-- Für die verbindliche Feststellung von Familiennamen nach § 8 des [Gesetzes über die Änderung von Familiennamen und Vornamen](https://www.revosax.sachsen.de/federal_laws/764/redirect) ist die Landesdirektion Sachsen zuständig.   <sup>1</sup>
+- Für die verbindliche Feststellung von Familiennamen nach § 8 des [Gesetzes über die Änderung von Familiennamen und Vornamen](../../laws/germany/nam_ndg.md) ist die Landesdirektion Sachsen zuständig.   <sup>1</sup>
 
 ### § 3
 
@@ -42,7 +42,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 5
 
-- <sup>1</sup>Diese Verordnung tritt am 1. Oktober 1996 in Kraft. <sup>2</sup>Gleichzeitig tritt die Verordnung der Sächsischen Staatsregierung über Zuständigkeiten nach dem [Gesetz über die Änderung von Familiennamen und Vornamen](https://www.revosax.sachsen.de/federal_laws/764/redirect) vom 10. September 1991 (SächsGVBl. S. 352) außer Kraft.
+- <sup>1</sup>Diese Verordnung tritt am 1. Oktober 1996 in Kraft. <sup>2</sup>Gleichzeitig tritt die Verordnung der Sächsischen Staatsregierung über Zuständigkeiten nach dem [Gesetz über die Änderung von Familiennamen und Vornamen](../../laws/germany/nam_ndg.md) vom 10. September 1991 (SächsGVBl. S. 352) außer Kraft.
 - Dresden, den 23. Juli 1996
 - Der Ministerpräsident <br/> Prof. Dr. Kurt Biedenkopf
 - Der Staatsminister des Innern <br/> In Vertretung <br/> Hubert Wicker <br/> Staatssekretär

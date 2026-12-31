@@ -21,17 +21,17 @@ generated_by: "pipeline/germany/saxony.py"
 - Rechtsbereinigt mit Stand vom 2. März 2012
 
 - Es wird verordnet aufgrund von
-  - **1.** § 17 des Gesetzes über die Beschränkung von Grundeigentum für die militärische Verteidigung ([Schutzbereichgesetz](https://www.revosax.sachsen.de/federal_laws/344/redirect)) vom 7. Dezember 1956 (BGBl. I S. 899), zuletzt geändert durch Artikel 12 des Gesetzes vom 20. Dezember 1976 (BGBl. I S. 3574),
-  - **2.** § 8 und § 28 Abs. 1 des Gesetzes über die Landbeschaffung für Aufgaben der Verteidigung ([Landbeschaffungsgesetz](https://www.revosax.sachsen.de/federal_laws/585/redirect)) vom 23. Februar 1957 (BGBl. I S. 134), zuletzt geändert durch Artikel 12 des Gesetzes vom 9. Juni 1998 (BGBl. I S. 1242, 1254), im Benehmen mit dem Bundesminister des Innern:
+  - **1.** § 17 des Gesetzes über die Beschränkung von Grundeigentum für die militärische Verteidigung ([Schutzbereichgesetz](../../laws/germany/schberg.md)) vom 7. Dezember 1956 (BGBl. I S. 899), zuletzt geändert durch Artikel 12 des Gesetzes vom 20. Dezember 1976 (BGBl. I S. 3574),
+  - **2.** § 8 und § 28 Abs. 1 des Gesetzes über die Landbeschaffung für Aufgaben der Verteidigung ([Landbeschaffungsgesetz](../../laws/germany/lbg.md)) vom 23. Februar 1957 (BGBl. I S. 134), zuletzt geändert durch Artikel 12 des Gesetzes vom 9. Juni 1998 (BGBl. I S. 1242, 1254), im Benehmen mit dem Bundesminister des Innern:
 
 ### § 1
 
-- Festsetzungsbehörde nach § 17 des [Schutzbereichgesetzes](https://www.revosax.sachsen.de/federal_laws/344/redirect) ist die Landesdirektion Sachsen.  <sup>1</sup>
+- Festsetzungsbehörde nach § 17 des [Schutzbereichgesetzes](../../laws/germany/schberg.md) ist die Landesdirektion Sachsen.  <sup>1</sup>
 
 ### § 2
 
-- **(1)** Enteignungsbehörde nach § 28 Abs. 1 des [Landbeschaffungsgesetzes](https://www.revosax.sachsen.de/federal_laws/585/redirect) ist die Landesdirektion Sachsen.
-- **(2)** Zuständige Behörde nach §§ 4 bis 6 [Landbeschaffungsgesetz](https://www.revosax.sachsen.de/federal_laws/585/redirect) ist die Enteignungsbehörde.  <sup>2</sup>
+- **(1)** Enteignungsbehörde nach § 28 Abs. 1 des [Landbeschaffungsgesetzes](../../laws/germany/lbg.md) ist die Landesdirektion Sachsen.
+- **(2)** Zuständige Behörde nach §§ 4 bis 6 [Landbeschaffungsgesetz](../../laws/germany/lbg.md) ist die Enteignungsbehörde.  <sup>2</sup>
 
 ### § 3
 

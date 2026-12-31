@@ -76,7 +76,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(2)** <sup>1</sup>Die Amtsanwaltsprüfung findet in Nordrhein-Westfalen statt. <sup>2</sup>Von Ort und Termin sind die beteiligten Landesjustizverwaltungen zu benachrichtigen.
 - **(3)** Erzielt ein Prüfling als Ergebnis der Amtsanwaltsprüfung die Note „vollbefriedigend“ und sehen die auf diesen Prüfling anzuwendenden landesrechtlichen Vorschriften diese Note nicht vor, so erfolgt die Umrechnung dieser Note durch das abordnende Land.
 - **(4)** Die Präsidentin oder der Präsident des Landesjustizprüfungsamtes Nordrhein-Westfalen übersendet der nach den landesrechtlichen Vorschriften zuständigen Stelle gemeinsam mit den übrigen Unterlagen eine Mitteilung über das Ergebnis der Amtsanwaltsprüfung.
-- **(5)** Über einen Widerspruch gemäß § 68 der [Verwaltungsgerichtsordnung](https://www.revosax.sachsen.de/federal_laws/428/redirect) entscheidet die Präsidentin oder der Präsident des Landesjustizprüfungsamtes Nordrhein-Westfalen, bei Angriffen gegen die Beurteilung einer Prüfungsleistung auf Grundlage einer einzuholenden Stellungnahme der Personen, die an der Beurteilung beteiligt gewesen sind.
+- **(5)** Über einen Widerspruch gemäß § 68 der [Verwaltungsgerichtsordnung](../../laws/germany/vwgo.md) entscheidet die Präsidentin oder der Präsident des Landesjustizprüfungsamtes Nordrhein-Westfalen, bei Angriffen gegen die Beurteilung einer Prüfungsleistung auf Grundlage einer einzuholenden Stellungnahme der Personen, die an der Beurteilung beteiligt gewesen sind.
 
 ### § 11
 

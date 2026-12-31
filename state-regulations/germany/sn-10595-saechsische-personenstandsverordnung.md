@@ -21,8 +21,8 @@ generated_by: "pipeline/germany/saxony.py"
 - Rechtsbereinigt mit Stand vom 18. September 2024
 
 - Es wird verordnet aufgrund von
-  - **1.** § 74 Abs. 1 Nr. 1 und Nr. 2 des [Personenstandsgesetzes](https://www.revosax.sachsen.de/federal_laws/306/redirect) ([PStG](https://www.revosax.sachsen.de/federal_laws/306/redirect)) vom 19. Februar 2007 (BGBl. I S. 122), das zuletzt durch Artikel 3 des Gesetzes vom 11. Dezember 2008 (BGBl. I S. 2418, 2419) geändert worden ist,
-  - **2.** § 1316 Abs. 1 Nr. 1 Satz 2 und § 1600 Abs. 6 Satz 1 des [Bürgerlichen Gesetzbuchs](https://www.revosax.sachsen.de/federal_laws/94/redirect) ([BGB](https://www.revosax.sachsen.de/federal_laws/94/redirect)) in der Fassung der Bekanntmachung vom 2. Januar 2002 (BGBl. I S. 42, 2909; 2003 I S. 738), das zuletzt durch Artikel 7 des Gesetzes vom 30. Oktober 2008 (BGBl. I S. 2122, 2129) geändert worden ist,
+  - **1.** § 74 Abs. 1 Nr. 1 und Nr. 2 des [Personenstandsgesetzes](../../laws/germany/pstg.md) ([PStG](../../laws/germany/pstg.md)) vom 19. Februar 2007 (BGBl. I S. 122), das zuletzt durch Artikel 3 des Gesetzes vom 11. Dezember 2008 (BGBl. I S. 2418, 2419) geändert worden ist,
+  - **2.** § 1316 Abs. 1 Nr. 1 Satz 2 und § 1600 Abs. 6 Satz 1 des [Bürgerlichen Gesetzbuchs](../../laws/germany/bgb.md) ([BGB](../../laws/germany/bgb.md)) in der Fassung der Bekanntmachung vom 2. Januar 2002 (BGBl. I S. 42, 2909; 2003 I S. 738), das zuletzt durch Artikel 7 des Gesetzes vom 30. Oktober 2008 (BGBl. I S. 2122, 2129) geändert worden ist,
 
 - jeweils in Verbindung mit § 1 der [Verordnung der Sächsischen Staatsregierung zur Übertragung von Ermächtigungen zum Erlass von Rechtsverordnungen auf dem Gebiet des Personenstandswesens und des Familienrechts](https://www.revosax.sachsen.de/vorschrift/10489#p1) vom 27. Oktober 2008 (SächsGVBl. S. 627) sowie aufgrund von
   - **3.** § 6 des [Sächsischen Gesetzes zur Ausführung des Personenstandsgesetzes (SächsAGPStG)](https://www.revosax.sachsen.de/vorschrift/10567#p6) vom 11. Dezember 2008 (SächsGVBl. S. 938),
@@ -46,7 +46,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **1.** die Vornahme von Eheschließungen,
   - **2.** die damit im Zusammenhang stehenden Beurkundungen, die Beurkundung oder Beglaubigungen von Namenserklärungen anlässlich der Eheschließung und von darauf bezogenen Anschlusserklärungen sowie
   - **3.** die Erstausstellung von Eheurkunden.
-- <sup>3</sup>Zur Eheschließungsstandesbeamtin oder zum Eheschließungsstandesbeamten darf nur bestellt werden, wer an einer die Aufgabenbereiche nach Satz 2 umfassenden personenstandsrechtlichen Schulung mit Erfolg teilgenommen hat. <sup>4</sup>Im Falle einer lebensgefährlichen Erkrankung einer eheschließenden Person im Sinne von § 13 Absatz 3 Satz 1 des [Personenstandsgesetzes](https://www.revosax.sachsen.de/federal_laws/306/redirect) vom 19. Februar 2007 (BGBl. I S. 122), das zuletzt durch Artikel 2 Absatz 2 des Gesetzes vom 20. Juli 2017 (BGBl. I S. 2787) geändert worden ist, darf die Eheschließungsstandesbeamtin oder der Eheschließungsstandesbeamte keine Trauung vornehmen.
+- <sup>3</sup>Zur Eheschließungsstandesbeamtin oder zum Eheschließungsstandesbeamten darf nur bestellt werden, wer an einer die Aufgabenbereiche nach Satz 2 umfassenden personenstandsrechtlichen Schulung mit Erfolg teilgenommen hat. <sup>4</sup>Im Falle einer lebensgefährlichen Erkrankung einer eheschließenden Person im Sinne von § 13 Absatz 3 Satz 1 des [Personenstandsgesetzes](../../laws/germany/pstg.md) vom 19. Februar 2007 (BGBl. I S. 122), das zuletzt durch Artikel 2 Absatz 2 des Gesetzes vom 20. Juli 2017 (BGBl. I S. 2787) geändert worden ist, darf die Eheschließungsstandesbeamtin oder der Eheschließungsstandesbeamte keine Trauung vornehmen.
 - **(4)** <sup>1</sup>Die Standesbeamtin oder der Standesbeamte wird von der Gemeinde durch Aushändigung einer Urkunde bestellt. <sup>2</sup>Arbeiten mehrere Gemeinden im Rahmen einer Zweckvereinbarung nach den §§ 71 bis 73 des [Sächsischen Gesetzes über kommunale Zusammenarbeit](../../state-laws/germany/sn-2649-saechskomzg.md) in der Fassung der Bekanntmachung vom 15. April 2019 (SächsGVBl. S. 270), das durch Artikel 3 des Gesetzes vom 9. Februar 2022 (SächsGVBl. S. 134) geändert worden ist, in der jeweils geltenden Fassung, zusammen, obliegt die Bestellung der Körperschaft, welche die entsprechende Aufgabe übernommen hat.
 - **(5)** <sup>1</sup>Zur Aufrechterhaltung der erforderlichen Eignung ist die Standesbeamtin oder der Standesbeamte verpflichtet, regelmäßig an fachbezogenen Fortbildungen teilzunehmen. <sup>2</sup>Die Teilnahme an einer mehrtägigen fachbezogenen Fortbildung soll im Abstand von nicht mehr als drei Jahren erfolgen.<sup>2</sup>
 
@@ -67,7 +67,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 6  Anträge auf Aufhebung einer Ehe
 
-- Für die Verfahren auf Aufhebung einer Ehe ist die zuständige Verwaltungsbehörde nach § 1316 Absatz 1 Nummer 1 Satz 1 des [Bürgerlichen Gesetzbuchs](https://www.revosax.sachsen.de/federal_laws/94/redirect) die Landesdirektion Sachsen; bei einem Verstoß gegen § 1303 Satz 1 des [Bürgerlichen Gesetzbuches](https://www.revosax.sachsen.de/federal_laws/94/redirect) sind auch die Jugendämter antragsberechtigt.<sup>7</sup>
+- Für die Verfahren auf Aufhebung einer Ehe ist die zuständige Verwaltungsbehörde nach § 1316 Absatz 1 Nummer 1 Satz 1 des [Bürgerlichen Gesetzbuchs](../../laws/germany/bgb.md) die Landesdirektion Sachsen; bei einem Verstoß gegen § 1303 Satz 1 des [Bürgerlichen Gesetzbuches](../../laws/germany/bgb.md) sind auch die Jugendämter antragsberechtigt.<sup>7</sup>
 
 ### § 7  Datenübermittlung an das Bundesverwaltungsamt
 
@@ -79,10 +79,10 @@ generated_by: "pipeline/germany/saxony.py"
 - **(2)** Die §§ 3 bis 5 und die Anlage dieser Verordnung treten mit Wirkung vom 1. Januar 2009 in Kraft.
 - Dresden, den 7. Januar 2009
 - Der Staatsminister des Innern <br/> Dr. Albrecht Buttolo
-  - **1** Überschrift geändert durch [Verordnung vom 10. Oktober 2018](https://www.revosax.sachsen.de/vorschrift/17849) (SächsGVBl. S. 622)
-  - **2** § 1 neu gefasst durch [Verordnung vom 10. Oktober 2018](https://www.revosax.sachsen.de/vorschrift/17849) (SächsGVBl. S. 622) und geändert durch [Verordnung vom 2. September 2024](https://www.revosax.sachsen.de/vorschrift/21049) (SächsGVBl. S. 844)
-  - **3** § 2 neu gefasst durch [Verordnung vom 10. Oktober 2018](https://www.revosax.sachsen.de/vorschrift/17849) (SächsGVBl. S. 622) und geändert durch [Verordnung vom 2. September 2024](https://www.revosax.sachsen.de/vorschrift/21049) (SächsGVBl. S. 844)
+  - **1** Überschrift geändert durch [Verordnung vom 10. Oktober 2018](./sn-17849-aend-saechspstvo.md) (SächsGVBl. S. 622)
+  - **2** § 1 neu gefasst durch [Verordnung vom 10. Oktober 2018](./sn-17849-aend-saechspstvo.md) (SächsGVBl. S. 622) und geändert durch [Verordnung vom 2. September 2024](./sn-21049-aend-saechspstvo.md) (SächsGVBl. S. 844)
+  - **3** § 2 neu gefasst durch [Verordnung vom 10. Oktober 2018](./sn-17849-aend-saechspstvo.md) (SächsGVBl. S. 622) und geändert durch [Verordnung vom 2. September 2024](./sn-21049-aend-saechspstvo.md) (SächsGVBl. S. 844)
   - **4** § 3 sowie Anlage aufgehoben durch [Artikel 3 Absatz 3 des Gesetzes vom 5. April 2019](https://www.revosax.sachsen.de/vorschrift/18085#x3) (SächsGVBl. S. 245)
-  - **5** § 4 aufgehoben durch [Verordnung vom 10. Oktober 2018](https://www.revosax.sachsen.de/vorschrift/17849) (SächsGVBl. S. 622)
+  - **5** § 4 aufgehoben durch [Verordnung vom 10. Oktober 2018](./sn-17849-aend-saechspstvo.md) (SächsGVBl. S. 622)
   - **6** § 5 aufgehoben durch [Artikel 3 Absatz 3 des Gesetzes vom 5. April 2019](https://www.revosax.sachsen.de/vorschrift/18085#x3) (SächsGVBl. S. 245)
-  - **7** § 6 neu gefasst durch [Verordnung vom 10. Oktober 2018](https://www.revosax.sachsen.de/vorschrift/17849) (SächsGVBl. S. 622)
+  - **7** § 6 neu gefasst durch [Verordnung vom 10. Oktober 2018](./sn-17849-aend-saechspstvo.md) (SächsGVBl. S. 622)

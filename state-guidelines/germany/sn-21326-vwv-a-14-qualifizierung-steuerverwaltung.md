@@ -61,7 +61,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **e)** Modul 5 „Juristische Methodenlehre im Kontext der steuerrechtlichen Praxis“
   - **f)** Modul 6 „Vertiefung im Handels- und Gesellschaftsrecht im Zusammenspiel mit dem Steuerrecht“
   - **g)** Modul 7 „Bürgerliches Recht“
-  - **h)** Modul 8 „[Finanzgerichtsordnung](https://www.revosax.sachsen.de/federal_laws/169/redirect), Insolvenzrecht und Datenschutz“
+  - **h)** Modul 8 „[Finanzgerichtsordnung](../../laws/germany/fgo.md), Insolvenzrecht und Datenschutz“
 
 - **3.** Die Qualifizierung zur Verbesserung der personalen Kompetenz erfolgt in den Modulen:
   - **a)** Modul 9 „Übernahme von Führungsverantwortung“

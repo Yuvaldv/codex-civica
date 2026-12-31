@@ -24,10 +24,10 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **1.** Die Befugnis zur Stundung der in § 68 Abs. 1 SächsJG genannten Gerichtskosten und Ansprüche wird übertragen
   - **a)** für den Bereich der ordentlichen Gerichtsbarkeit und der Staatsanwaltschaften
-    - **aa)** auf den Generalstaatsanwalt des Freistaates Sachsen für Ansprüche, die in Strafsachen oder in gerichtlichen oder staatsanwaltlichen Verfahren nach dem [Gesetz über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect) (  [OWiG](https://www.revosax.sachsen.de/federal_laws/301/redirect)) in der Fassung der Bekanntmachung vom 19. Februar 1987 (BGBl. I S. 602), zuletzt geändert durch Artikel 3 des Gesetzes vom 25. August 1998 (BGBl. I S. 2432, 2445), entstanden sind,
+    - **aa)** auf den Generalstaatsanwalt des Freistaates Sachsen für Ansprüche, die in Strafsachen oder in gerichtlichen oder staatsanwaltlichen Verfahren nach dem [Gesetz über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md) (  [OWiG](../../laws/germany/owig_1968.md)) in der Fassung der Bekanntmachung vom 19. Februar 1987 (BGBl. I S. 602), zuletzt geändert durch Artikel 3 des Gesetzes vom 25. August 1998 (BGBl. I S. 2432, 2445), entstanden sind,
     - **bb)** auf den Präsidenten des Oberlandesgerichts, soweit nicht der Generalstaatsanwalt des Freistaates Sachsen zuständig ist;
   - **b)** für den Bereich der Verwaltungs-, Arbeits-, Sozial- und Finanzgerichtsbarkeit auf die Präsidenten der obersten Landesgerichte jeweils für ihren Geschäftsbereich;
-  - **c)** auf den Leiter der Landesjustizkasse, wenn die Landesjustizkasse nach § 2 [Justizbeitreibungsordnung](https://www.revosax.sachsen.de/federal_laws/254/redirect) Vollstreckungsbehörde ist und ihr die Ansprüche zur Einziehung überwiesen sind, soweit sie zum Zeitpunkt der Antragstellung 25 000 EUR nicht übersteigen und eine Stundung von nicht mehr als 3 Jahren bewilligt wird. Die Höhe der zugrunde liegenden Kostenschuld bestimmt sich nach dem für den Kostenschuldner zu stundenden Gesamtbetrag.
+  - **c)** auf den Leiter der Landesjustizkasse, wenn die Landesjustizkasse nach § 2 [Justizbeitreibungsordnung](../../laws/germany/jbeitro.md) Vollstreckungsbehörde ist und ihr die Ansprüche zur Einziehung überwiesen sind, soweit sie zum Zeitpunkt der Antragstellung 25 000 EUR nicht übersteigen und eine Stundung von nicht mehr als 3 Jahren bewilligt wird. Die Höhe der zugrunde liegenden Kostenschuld bestimmt sich nach dem für den Kostenschuldner zu stundenden Gesamtbetrag.
 
 - **2.** Nummer 1 Buchst. a und b gilt für einen Erlass entsprechend.
 
@@ -51,7 +51,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **2.** Die Voraussetzungen eines Gebührenerlasses nach Nummer 1 Buchst. a können durch eine Bescheinigung des Staatlichen Amtes für Landwirtschaft, des Staatlichen Amtes für Land-wirtschaft und Gartenbau oder der unteren Forstbehörde, die nach Nummer 1 Buchst. b durch eine Bescheinigung des Staatlichen Amtes für Landwirtschaft oder des Staatlichen Amtes für Landwirtschaft und Gartenbau nachgewiesen werden. Im letzteren Fall ist auch der Bewilligungsbescheid vorzulegen.
 
-- **3.** § 29 des [Reichssiedlungsgesetzes](https://www.revosax.sachsen.de/federal_laws/325/redirect) in der im Bundesgesetzblatt Teil III, Gliederungsnummer 2331 – 1, veröffentlichten bereinigten Fassung, das zuletzt durch Artikel 2 Nr. 24 des Gesetzes vom 8. Dezember 1986 (BGBl. I S. 2191, 2235) geändert worden ist, bleibt unberührt.
+- **3.** § 29 des [Reichssiedlungsgesetzes](../../laws/germany/rsiedlg.md) in der im Bundesgesetzblatt Teil III, Gliederungsnummer 2331 – 1, veröffentlichten bereinigten Fassung, das zuletzt durch Artikel 2 Nr. 24 des Gesetzes vom 8. Dezember 1986 (BGBl. I S. 2191, 2235) geändert worden ist, bleibt unberührt.
 
 ## IV. Gegenvorstellungen
 
@@ -74,13 +74,13 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **3.** Wird die Stundung beantragt, ist wie folgt zu verfahren:
   - **a)** Ein Betrag von über 2.500 EUR soll in der Regel nur gegen Sicherheit gestundet werden. Sicherheit kann geleistet werden durch
-    - **aa)** Hinterlegung von Wertpapieren (§ 234 [BGB](https://www.revosax.sachsen.de/federal_laws/94/redirect)),
-    - **bb)** Verpfändung beweglicher Sachen (§ 237 [BGB](https://www.revosax.sachsen.de/federal_laws/94/redirect)),
-    - **cc)** Bestellung von Grundpfandrechten an inländischen Grundstücken (§§ 232, 1113 ff., 1191 ff. [BGB](https://www.revosax.sachsen.de/federal_laws/94/redirect)),
-    - **dd)** Verpfändung von Forderungen, für die eine Hypothek an einem inländischen Grundstück oder an einem eingetragenen Schiff besteht (§ 238 [BGB](https://www.revosax.sachsen.de/federal_laws/94/redirect)),
-    - **ee)** Verpfändung von Grundschulden oder Rentenschulden an inländischen Grundstücken (§ 238 [BGB](https://www.revosax.sachsen.de/federal_laws/94/redirect)),
-    - **ff)** Stellung eines tauglichen Bürgen unter Verzicht auf die Einrede der Vorausklage (§ 239 [BGB](https://www.revosax.sachsen.de/federal_laws/94/redirect)),
-    - **gg)** Abtretung von Forderungen (§ 398 [BGB](https://www.revosax.sachsen.de/federal_laws/94/redirect)) oder beweglicher Sachen zur Sicherheit (§§ 929, 930 [BGB](https://www.revosax.sachsen.de/federal_laws/94/redirect)).
+    - **aa)** Hinterlegung von Wertpapieren (§ 234 [BGB](../../laws/germany/bgb.md)),
+    - **bb)** Verpfändung beweglicher Sachen (§ 237 [BGB](../../laws/germany/bgb.md)),
+    - **cc)** Bestellung von Grundpfandrechten an inländischen Grundstücken (§§ 232, 1113 ff., 1191 ff. [BGB](../../laws/germany/bgb.md)),
+    - **dd)** Verpfändung von Forderungen, für die eine Hypothek an einem inländischen Grundstück oder an einem eingetragenen Schiff besteht (§ 238 [BGB](../../laws/germany/bgb.md)),
+    - **ee)** Verpfändung von Grundschulden oder Rentenschulden an inländischen Grundstücken (§ 238 [BGB](../../laws/germany/bgb.md)),
+    - **ff)** Stellung eines tauglichen Bürgen unter Verzicht auf die Einrede der Vorausklage (§ 239 [BGB](../../laws/germany/bgb.md)),
+    - **gg)** Abtretung von Forderungen (§ 398 [BGB](../../laws/germany/bgb.md)) oder beweglicher Sachen zur Sicherheit (§§ 929, 930 [BGB](../../laws/germany/bgb.md)).
       - Sicherheiten an Grundstücken sollen nur bei längerfristigen Stundungen und bei einem angemessenen Verhältnis zwischen den Kosten und der Höhe des Anspruchs gefordert oder angenommen werden. Die Sicherheit ist zu erbringen, bevor die Stundung wirksam wird.
   - **b)** In geeigneten Fällen, insbesondere bei Stundungen über ein Jahr hinaus, hat die Landesjustizkasse zunächst die Zweitschuldner (§ 8 Abs. 1 KostVfg) durch den Kostenbeamten feststellen zu lassen und ihnen dann eine Kostenrechnung zu übersenden, die keine Zahlungsaufforderung enthält. Die Zweitschuldner sind vor der Entscheidung über die Stundung zu hören. Es ist darauf zu achten, dass ihre berechtigten Interessen nicht gefährdet werden. § 8 Abs. 2 und 3 KostVfg bleibt unberührt.
   - **c)** Wird Stundung durch Einräumung von Teilzahlung gewährt, ist in den Stundungsbescheid die Bestimmung aufzunehmen, dass die jeweilige Restforderung sofort fällig und vollstreckbar wird, wenn die Frist für die Leistung von zwei Raten um eine in dem Bescheid zu bestimmende Frist überschritten wird.

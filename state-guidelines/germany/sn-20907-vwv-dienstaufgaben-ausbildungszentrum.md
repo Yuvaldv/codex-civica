@@ -74,7 +74,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **3.** Hauptamtlichen Lehrkräften ohne ausreichende Lehr- oder Ausbildungserfahrung kann die Leiterin oder der Leiter des Ausbildungszentrums im Einvernehmen mit der jeweiligen Leiterin oder dem jeweiligen Leiter des Fachbereichs im ersten Jahr der Tätigkeit eine Ermäßigung der Regelstundenverpflichtung von bis zu 15 Prozent gewähren.
 
-- **4.** Die Regelstundenverpflichtung von schwerbehinderten Menschen und diesen gleichgestellten behinderten Menschen im Sinne des [Neunten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect), die als hauptamtliche Lehrkräfte am Ausbildungszentrum tätig sind, kann die Leiterin oder der Leiter des Ausbildungszentrums im Einvernehmen mit der jeweiligen Leiterin oder dem jeweiligen Leiter des Fachbereichs wie folgt ermäßigen:
+- **4.** Die Regelstundenverpflichtung von schwerbehinderten Menschen und diesen gleichgestellten behinderten Menschen im Sinne des [Neunten Buches Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md), die als hauptamtliche Lehrkräfte am Ausbildungszentrum tätig sind, kann die Leiterin oder der Leiter des Ausbildungszentrums im Einvernehmen mit der jeweiligen Leiterin oder dem jeweiligen Leiter des Fachbereichs wie folgt ermäßigen:
   - **a)** bei einem Grad der Behinderung von wenigstens 50 bis zu 12 Prozent,
   - **b)** bei einem Grad der Behinderung von wenigstens 70 bis zu 18 Prozent,
   - **c)** bei einem Grad der Behinderung von wenigstens 90 bis zu 25 Prozent.

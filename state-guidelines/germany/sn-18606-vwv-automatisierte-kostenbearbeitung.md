@@ -55,14 +55,14 @@ generated_by: "pipeline/germany/saxony.py"
   - **b)** die Einhaltung der Vorgaben zu den Datensätzen nach den gemäß Großbuchstabe A Ziffer I Nummer 2 veröffentlichten Beschreibungen der Schnittstellen,
   - **c)** das Erzeugen und Sichern der Datensatzübersichten und der Übermittlungsprotokolle, soweit das Erzeugen im jeweiligen Kostenberechnungsprogramm vorgesehen ist,
   - **d)** die Prüfung der sachlichen Übereinstimmung der Datensatzübersicht mit dem Übermittlungsprotokoll und Bestätigung der Übereinstimmung auf der Datensatzübersicht, soweit derartige Belege erzeugt werden,
-  - **e)** die Prüfung der vollständigen Verarbeitung der Gebührennachweise beim Grundbuchabrufverfahren nach § 133 der [Grundbuchordnung](https://www.revosax.sachsen.de/federal_laws/213/redirect),
+  - **e)** die Prüfung der vollständigen Verarbeitung der Gebührennachweise beim Grundbuchabrufverfahren nach § 133 der [Grundbuchordnung](../../laws/germany/gbo.md),
   - **f)** die Prüfung der Lückenlosigkeit und Vollständigkeit der Übermittlungsprotokolle.
 
 ### III. Kostenrechnung und Auszahlungsanordnung
 
 - **1.** Kassenanordnungen
   - Im automatisierten Kostenberechnungsverfahren erfolgen die Kassenanordnungen durch die Freigabe der Datensätze zur Übermittlung an die LJK. Für die Teilbereiche
-  - **a)** der in § 1 Absatz 1 Nummer 4 bis 9 des [Justizbeitreibungsgesetzes](https://www.revosax.sachsen.de/federal_laws/1016/redirect) genannten Beträge,
+  - **a)** der in § 1 Absatz 1 Nummer 4 bis 9 des [Justizbeitreibungsgesetzes](../../laws/germany/jbeitro.md) genannten Beträge,
   - **b)** Anforderung der Kosten ohne Sollstellung (Kostennachrichten) gemäß § 26 der [VwV Kostenverfügung](./sn-14004-vwv-kostenverfuegung.md),
   - **c)** Rückzahlung oder Löschung von Gebühren und Auslagen
     - werden Datensätze zur Übertragung an die LJK erzeugt. Die Beschreibung des Datensatzes, Hinweise zum Ausfüllen der Eingabefelder sowie Erläuterungen zu den Kennungen der Datensätze ergeben sich aus der gemäß Großbuchstabe A Ziffer I Nummer 2 veröffentlichten Beschreibung der Schnittstellen. Die elektronische Anordnung, Löschungen im Soll vorzunehmen oder Auszahlungen zu leisten, erfolgt durch Erzeugen und Freigabe eines Datensatzes der Kennungen KD 41 oder KD 42. Die elektronische Anordnung einer Kostenrechnung für die Heranziehung von Gesamtschuldnern und für die Änderung oder Erstreckung der Rechnung auf bisher nicht in Anspruch genommene Kostenschuldner gemäß §§ 7 und 8 der [VwV Kostenverfügung](./sn-14004-vwv-kostenverfuegung.md) erfolgt durch Erzeugen und Freigabe eines Datensatzes der Kennung KD 12. Die Bescheinigung der sachlichen und rechnerischen Richtigkeit ist nach Freigabe des Datensatzes auf dem Aktenausdruck anzubringen. Bei elektronischer Aktenführung gilt Ziffer I Nummer 11 der [VwV Kostenverfügung](./sn-14004-vwv-kostenverfuegung.md) entsprechend. Der unterschriebene Aktenausdruck und der freigegebene Datensatz ersetzen die Auszahlungsanordnung in Rechtssachen.

@@ -18,7 +18,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Vom 20. August 2010
 
-## \[Geändert durch [VwV vom 9. November 2010](https://www.revosax.sachsen.de/Text.link?stid=14090) (SächsABl.S. 1770), durch [VwV vom 11. Februar 2011](https://www.revosax.sachsen.de/Text.link?stid=14302) (SächsABl.S. 366) und durch [VwV vom 11. Juli 2011](https://www.revosax.sachsen.de/Text.link?stid=14729) (SächsABl. S. 1092) mit Wirkung vom 11. Juli 2011\]
+## \[Geändert durch [VwV vom 9. November 2010](./sn-14090-aend-vwv-innenrevision-smk.md) (SächsABl.S. 1770), durch [VwV vom 11. Februar 2011](https://www.revosax.sachsen.de/Text.link?stid=14302) (SächsABl.S. 366) und durch [VwV vom 11. Juli 2011](https://www.revosax.sachsen.de/Text.link?stid=14729) (SächsABl. S. 1092) mit Wirkung vom 11. Juli 2011\]
 
 ## I. Geltungsbereich
 

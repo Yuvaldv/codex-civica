@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## I.
 
-- Für die Mitteilung personenbezogener Daten an öffentliche Stellen und an Stellen der öffentlich-rechtlichen Religionsgesellschaften durch die Gerichte in Verfahren der ordentlichen streitigen Zivilgerichtsbarkeit und der freiwilligen Gerichtsbarkeit gilt die [Anordnung über Mitteilungen in Zivilsachen](https://www.revosax.sachsen.de/federal_laws/1204/redirect) in der Fassung der Bekanntmachung vom 23. Dezember 2024 (BAnz AT 23.12.2024 B4), in der jeweils geltenden Fassung.
+- Für die Mitteilung personenbezogener Daten an öffentliche Stellen und an Stellen der öffentlich-rechtlichen Religionsgesellschaften durch die Gerichte in Verfahren der ordentlichen streitigen Zivilgerichtsbarkeit und der freiwilligen Gerichtsbarkeit gilt die [Anordnung über Mitteilungen in Zivilsachen](https://www.verwaltungsvorschriften-im-internet.de/bsvwvbund_18112024_RA2143000000010004.htm) in der Fassung der Bekanntmachung vom 23. Dezember 2024 (BAnz AT 23.12.2024 B4), in der jeweils geltenden Fassung.
 
 ## II.
 

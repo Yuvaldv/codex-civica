@@ -27,7 +27,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 2
 
-- **(1)** <sup>1</sup>Die Rechte und Pflichten der Mitglieder und sonstigen Leistungsberechtigten des Versorgungswerkes nach Artikel 1 ergeben sich, soweit dieser Staatsvertrag keine abweichenden Bestimmungen enthält, aus dem Gesetz über die Versorgung der Wirtschaftsprüfer und der vereidigten Buchprüfer und der Satzung des Versorgungswerkes der Wirtschaftsprüfer und der vereidigten Buchprüfer im Lande Nordrhein-Westfalen in ihrer jeweils gültigen Fassung sowie aus den satzungsgemäß getroffenen Maßnahmen der zuständigen Organe. <sup>2</sup>Bei der Festsetzung der Beiträge findet auf Antrag § 228 a Abs. 1 Satz 1 [SGB VI](https://www.revosax.sachsen.de/federal_laws/353/redirect) entsprechende Anwendung.
+- **(1)** <sup>1</sup>Die Rechte und Pflichten der Mitglieder und sonstigen Leistungsberechtigten des Versorgungswerkes nach Artikel 1 ergeben sich, soweit dieser Staatsvertrag keine abweichenden Bestimmungen enthält, aus dem Gesetz über die Versorgung der Wirtschaftsprüfer und der vereidigten Buchprüfer und der Satzung des Versorgungswerkes der Wirtschaftsprüfer und der vereidigten Buchprüfer im Lande Nordrhein-Westfalen in ihrer jeweils gültigen Fassung sowie aus den satzungsgemäß getroffenen Maßnahmen der zuständigen Organe. <sup>2</sup>Bei der Festsetzung der Beiträge findet auf Antrag § 228 a Abs. 1 Satz 1 [SGB VI](../../laws/germany/sgb_6.md) entsprechende Anwendung.
 - **(2)** Bei der Berechnung von Antragsfristen nach dem Gesetz über die Versorgung der Wirtschaftsprüfer und der vereidigten Buchprüfer oder der Satzung des Versorgungswerkes ist für Mitglieder des Versorgungswerkes nach Artikel 1 das Inkrafttreten dieses Staatsvertrages maßgebend.
 
 ### Artikel 3

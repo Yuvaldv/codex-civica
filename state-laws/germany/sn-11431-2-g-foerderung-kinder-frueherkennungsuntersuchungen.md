@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Der Sächsische Landtag hat am 19. Mai 2010 das folgende Gesetz beschlossen:
 
-### Artikel 1  [Sächsisches Kindergesundheits- und Kinderschutzgesetz <br/> (SächsKiSchG)](https://www.revosax.sachsen.de/Text.link?stid=13936)
+### Artikel 1  [Sächsisches Kindergesundheits- und Kinderschutzgesetz <br/> (SächsKiSchG)](../../state-regulations/germany/sn-13936-aend-beglvo.md)
 
 ### Artikel 2  Änderung des Landesjugendhilfegesetzes
 

@@ -24,7 +24,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1 Zuständigkeit
 
-- <sup>1</sup>Zuständige Behörden nach den §§ 558c und 558d des [Bürgerlichen Gesetzbuchs](https://www.revosax.sachsen.de/federal_laws/94/redirect) sind die Gemeinden. <sup>2</sup>Ist eine Gemeinde erfüllende Gemeinde einer Verwaltungsgemeinschaft, erstreckt sich ihre Zuständigkeit auch auf die anderen an der Verwaltungsgemeinschaft beteiligten Gemeinden.
+- <sup>1</sup>Zuständige Behörden nach den §§ 558c und 558d des [Bürgerlichen Gesetzbuchs](../../laws/germany/bgb.md) sind die Gemeinden. <sup>2</sup>Ist eine Gemeinde erfüllende Gemeinde einer Verwaltungsgemeinschaft, erstreckt sich ihre Zuständigkeit auch auf die anderen an der Verwaltungsgemeinschaft beteiligten Gemeinden.
 
 ### § 2 Mehrbelastungsausgleich
 

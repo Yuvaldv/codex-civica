@@ -65,7 +65,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **4.** Handlungen vorzunehmen, die den Boden in seiner Gestalt, Struktur und Beschaffenheit verändern oder verändern können;
   - **5.** Abfälle oder sonstige Materialien, Stoffe, Mittel oder Chemikalien einzubringen, anzuwenden oder zu lagern;
   - **6.** Entwässerungsmaßnahmen vorzunehmen, einschließlich Meliorationssysteme anzulegen oder den Wasserhaushalt des Gebiets auf sonstige Weise wesentlich zu verändern;
-  - **7.** Gewässer oder deren Ufer im Sinne von § 31 Abs. 2 des [Gesetzes zur Ordnung des Wasserhaushalts](https://www.revosax.sachsen.de/federal_laws/438/redirect) ([Wasserhaushaltsgesetz](https://www.revosax.sachsen.de/federal_laws/438/redirect) – [WHG](https://www.revosax.sachsen.de/federal_laws/438/redirect)) in der Fassung der Bekanntmachung vom 19. August 2002 (BGBl. I S. 3245), das zuletzt durch Artikel 2 des Gesetzes vom 25. Juni 2005 (BGBl. I S. 1746, 1756) geändert worden ist, herzustellen, zu beseitigen oder wesentlich umzugestalten;
+  - **7.** Gewässer oder deren Ufer im Sinne von § 31 Abs. 2 des [Gesetzes zur Ordnung des Wasserhaushalts](../../laws/germany/whg_2009.md) ([Wasserhaushaltsgesetz](../../laws/germany/whg_2009.md) – [WHG](../../laws/germany/whg_2009.md)) in der Fassung der Bekanntmachung vom 19. August 2002 (BGBl. I S. 3245), das zuletzt durch Artikel 2 des Gesetzes vom 25. Juni 2005 (BGBl. I S. 1746, 1756) geändert worden ist, herzustellen, zu beseitigen oder wesentlich umzugestalten;
   - **8.** Plakate, Bild- oder Schrifttafeln aufzustellen oder an im Schutzgebiet befindlichen Objekten anzubringen;
   - **9.** Markierungszeichen aufzustellen oder auf im Schutzgebiet befindliche Objekte zu zeichnen;
   - **10.** Pflanzen oder Pflanzenteile einzubringen, zu entnehmen, zu beschädigen oder zu zerstören;
@@ -126,7 +126,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **4.** entgegen § 4 Abs. 2 Nr. 4 Handlungen vornimmt, die den Boden in seiner Gestalt, Struktur und Beschaffenheit verändern oder verändern können;
   - **5.** entgegen § 4 Abs. 2 Nr. 5 Abfälle oder sonstige Materialien, Stoffe, Mittel oder Chemikalien einbringt, anwendet oder lagert;
   - **6.** entgegen § 4 Abs. 2 Nr. 6 Entwässerungsmaßnahmen vornimmt, Meliorationssysteme anlegt oder den Wasserhaushalt des Gebiets auf sonstige Weise wesentlich verändert;
-  - **7.** entgegen § 4 Abs. 2 Nr. 7 Gewässer oder deren Ufer im Sinne von § 31 Abs. 2 [WHG](https://www.revosax.sachsen.de/federal_laws/438/redirect) herstellt, beseitigt oder wesentlich umgestaltet;
+  - **7.** entgegen § 4 Abs. 2 Nr. 7 Gewässer oder deren Ufer im Sinne von § 31 Abs. 2 [WHG](../../laws/germany/whg_2009.md) herstellt, beseitigt oder wesentlich umgestaltet;
   - **8.** entgegen § 4 Abs. 2 Nr. 8 Plakate, Bild- oder Schrifttafeln aufstellt oder an im Schutzgebiet befindlichen Objekten anbringt;
   - **9.** entgegen § 4 Abs. 2 Nr. 9 Markierungszeichen aufstellt oder auf im Schutzgebiet befindliche Objekte zeichnet;
   - **10.** entgegen § 4 Abs. 2 Nr. 10 Pflanzen oder Pflanzenteile einbringt, entnimmt, beschädigt oder zerstört;

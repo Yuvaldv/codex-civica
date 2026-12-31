@@ -7,7 +7,6 @@ this_version_from: "2009-08-01"
 status: "Verordnung des Sächsischen Staatsministeriums für Umwelt und Landwirtschaft zur Durchführung des Hopfengesetzes vom 11. Juli 2009 (SächsGVBl. S. 423, 426)"
 classification: "632-8/1"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "REVOSax (Sächsische Staatskanzlei)"
 source_url: "https://www.revosax.sachsen.de/vorschrift/10882-HopfenDVO"
 source_retrieved_at: "2026-12-31"
@@ -71,5 +70,5 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## Anlage 2 (zu § 3 Abs. 3 Satz 1)
 
-- Siegel (nur im Original)
+- <img src="/img/germany/sachsen/4140.gif" alt="Siegel" />
   - **1** Siehe [Bek. vom 13. Mai 2026](../../state-guidelines/germany/sn-21575-bek-zur-hopfendvo.md) (SächsABl. S. 523)

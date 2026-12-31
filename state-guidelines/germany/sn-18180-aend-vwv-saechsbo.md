@@ -1,0 +1,360 @@
+---
+title: "Verwaltungsvorschrift des Sächsischen Staatsministeriums des Innern zur Änderung der Verwaltungsvorschrift zur Sächsischen Bauordnung"
+state: "Sachsen"
+kind: "Verwaltungsvorschrift"
+publication_date: "2019-05-09"
+this_version_from: "2019-06-01"
+status: "Verwaltungsvorschrift des Sächsischen Staatsministeriums des Innern zur Änderung der Verwaltungsvorschrift zur Sächsischen Bauordnung vom 9. Mai 2019 (SächsABl. S. 782)"
+classification: "421"
+text_version: "consolidated"
+source_name: "REVOSax (Sächsische Staatskanzlei)"
+source_url: "https://www.revosax.sachsen.de/vorschrift/18180-Aend-VwV-SaechsBO"
+source_retrieved_at: "2026-12-31"
+generated_by: "pipeline/germany/saxony.py"
+---
+# Verwaltungsvorschrift des Sächsischen Staatsministeriums des Innern zur Änderung der Verwaltungsvorschrift zur Sächsischen Bauordnung
+
+## Verwaltungsvorschrift des Sächsischen Staatsministeriums des Innern zur Änderung der Verwaltungsvorschrift zur Sächsischen Bauordnung
+
+- Vom 9. Mai 2019
+
+## I.
+
+- Die [Verwaltungsvorschrift des Sächsischen Staatsministeriums des Innern zur Sächsischen Bauordnung](./sn-2374-vwvsaechsbo.md) vom 18. März 2005 (SächsABl. SDr. S. S 59; SächsABl. S. 363), die zuletzt durch die Verwaltungsvorschrift vom 20. April 2017 (SächsABl. S. 635) geändert worden ist, zuletzt enthalten in der Verwaltungsvorschrift vom 4. Dezember 2017 (SächsABl. SDr. S. S 352), wird wie folgt geändert:
+  - **1.** Im Einleitungssatz wird die Angabe „die durch Artikel 3 des Gesetzes vom 10. Februar 2017 (SächsGVBl. S. 50)“ durch die Angabe „die zuletzt durch Artikel 2 des Gesetzes vom 11. Dezember 2018 (SächsGVBl. S. 706)“ ersetzt.
+  - **2.** In Nummer 27 bis 32 wird Satz 2 aufgehoben.
+  - **3.** Nummer 28.3 wird wie folgt geändert:
+    - **a)** Nummer 28.3.2 wird aufgehoben.
+    - **b)** Nummer 28.3.3 wird Nummer 28.3.2.
+  - **4.** Nummer 33.2.2 wird wie folgt gefasst:
+    - „Die Anforderungen an einen Sicherheitstreppenraum im Sinne des Absatzes 2 Satz 3 sind erfüllt, wenn der Treppenraum den Anforderungen an Sicherheitstreppenräume nach Anlage 9 des Anhangs zu dieser Verwaltungsvorschrift entspricht.“
+  - **5.** Die Nummern 33.2.2.1 bis 33.2.2.2.5 werden aufgehoben.
+  - **6.** Die Nummern 35.3.2.4 bis 35.3.3 werden aufgehoben.
+  - **7.** Nummer 51 wird wie folgt gefasst:
+    - **„51.** Sonderbauten
+      - Weitergehende Anforderungen, als in Sonderbauvorschriften festgelegt, können nur für atypische Fälle gestellt werden; die Anordnung und Durchführung von Prüfungen im Sinne von § 51 Satz 3 Nummer 23 der Sächsischen Bauordnung bleibt davon unberührt.
+      - Die in den Sonderbaurichtlinien der Anlagen 5 bis 9 enthaltenen Betriebsvorschriften sowie Vorschriften für die Prüfung technischer Anlagen und Einrichtungen nach Bauordnungsrecht sind als Nebenbestimmung in die Baugenehmigung aufzunehmen. Bei nicht den Vorschriften einer Sonderbauverordnung oder den Sonderbaurichtlinien der Anlagen 5 bis 9 unterfallenden Sonderbauten kann eine solche Nebenbestimmung in die Baugenehmigung aufgenommen werden. Erleichterungen von den Vorschriften können im Einzelfall gestattet werden, wenn
+      - **–** es der Einhaltung einer Vorschrift offensichtlich nicht bedarf, weil das Vorhaben von dem der Vorschrift zugrunde liegenden Regelfall wesentlich abweicht,
+      - **–** die Erleichterung durch eine besondere Anforderung kompensiert wird (zum Beispiel automatische Feuerlöschanlagen bei größeren Brandabschnitten, Brandmeldeanlagen und Anlagen zur Rauchableitung bei längeren Rettungswegen).
+        - Sofern sich nicht bereits aus Sonderbauvorschriften (§ 46 Absatz 3 der Sächsischen Versammlungsstättenverordnung vom 7. September 2004 \[SächsGVBl. S. 443\], die zuletzt durch Artikel 2 der Verordnung vom 8. Oktober 2014 \[SächsGVBl. S. 647\] geändert worden ist, Nummer 3.5 der Verkaufsstättenbaurichtlinie) bestimmte Zeitabstände für die wiederkehrende Prüfung ergeben, sind die unteren Bauaufsichtsbehörden gehalten, das Erfordernis, den Prüfumfang und die Wiederholungsfrist nach pflichtgemäßem Ermessen im Einzelfall zu prüfen. Dies betrifft insbesondere Beherbergungsstätten, Einrichtungen zur Unterbringung oder Pflege von Personen, Hochhäuser, Krankenhäuser, Schulen, Tageseinrichtungen für Kinder, Menschen mit Behinderung oder alte Menschen sowie Wohnheime. Im Regelfall ist davon auszugehen, dass in angemessenen Zeitabständen (nicht länger als fünf Jahre) wiederkehrende Prüfungen durchzuführen sind. Für Hochhäuser wird auf die Hinweise des Staatsministeriums des Innern vom 11. Dezember 2018 verwiesen. Den örtlichen Brandschutzbehörden ist die Teilnahme an wiederkehrenden Prüfungen zu ermöglichen. Prüfungen können mit Brandverhütungsschauen nach § 22 des Sächsischen Gesetzes über den Brandschutz, Rettungsdienst und Katastrophenschutz vom 24. Juni 2004 (SächsGVBl. S. 245, 647), das zuletzt durch Artikel 2 Absatz 11 des Gesetzes vom 5. April 2019 (SächsGVBl. S. 245) geändert worden ist, verbunden werden. Die Bauaufsichtsbehörde hat ein Verzeichnis, in das alle Ergebnisse der Prüfungen eingetragen werden, zu führen. Die Verpflichtungen des Bauherrn oder Betreibers nach der Sächsischen Technischen Prüfverordnung vom 7. Februar 2000 (SächsGVBl. S. 127), die zuletzt durch Artikel 3 der Verordnung vom 8. Oktober 2014 (SächsGVBl. S. 647) geändert worden ist, bleiben unberührt.“
+  - **8.** Der Anhang zur Verwaltungsvorschrift zur Sächsischen Bauordnung wird wie folgt geändert:
+    - **a)** Der Inhaltsübersicht des Anhanges wird folgende Angabe angefügt:
+      - **„Anlage 9** Richtlinie des Sächsischen Staatsministeriums des Innern über den Bau und Betrieb von Hochhäusern (Sächsische Hochhausbaurichtlinie – SächsHH­BauR)“
+    - **b)** Die folgende Anlage wird angefügt:
+
+- „Anlage 9
+
+- Richtlinie<br/>des Sächsischen Staatsministeriums des Innern<br/>über den Bau und Betrieb von Hochhäusern<br/>(Sächsische Hochhausbaurichtlinie – SächsHHBauR)
+
+- Inhaltsübersicht
+  - **1.** Anwendungsbereich
+  - **2.** Zufahrten, Durchfahrten, Bewegungsflächen und Eingänge für die Feuerwehr
+  - **3.** Bauteile
+  - **3.1** Tragende und aussteifende Bauteile
+  - **3.2** Raumabschließende Bauteile
+  - **3.3** Öffnungen in raumabschließenden Bauteilen
+  - **3.3.1** Abschlüsse von Öffnungen
+  - **3.3.2** Öffnungen in Systemböden und Unterdecken
+  - **3.4** Außenwände
+  - **3.5** Dächer
+  - **3.6** Bodenbeläge, Bekleidungen, Putze, Einbauten
+  - **3.7** Estriche, Dämmschichten, Sperrschichten, Dehnungsfugen
+  - **3.8** Balkone
+  - **4.** Rettungswege
+  - **4.1** Führung von Rettungswegen
+  - **4.2** Notwendige Treppenräume, Sicherheitstreppenräume
+  - **4.3** Notwendige Flure
+  - **4.4** Türen in Rettungswegen
+  - **5.** Räume mit erhöhter Brandgefahr
+  - **6.** Sicherheitstechnische Gebäudeausrüstung
+  - **6.1** Feuerwehraufzüge, Fahrschächte von Feuerwehraufzügen und deren Vorräume
+  - **6.1.1** Feuerwehraufzüge
+  - **6.1.2** Fahrschächte von Feuerwehraufzügen
+  - **6.1.3** Vorräume der Fahrschächte von Feuerwehraufzügen
+  - **6.2** Druckbelüftungsanlagen
+  - **6.3** Feuerlöschanlagen
+  - **6.3.1** Automatische Feuerlöschanlagen
+  - **6.3.2** Steigleitungen, Wandhydranten
+  - **6.4** Brandmelde- und Alarmierungsanlagen, Brandmelder- und Alarmzentrale, Brandfallsteuerung der Aufzüge
+  - **6.5** Sicherheitsbeleuchtung
+  - **6.6** Sicherheitsstromversorgungsanlagen, Blitzschutz- und Objektfunkanlagen
+  - **6.7** Rauchableitung
+  - **7.** Technische Gebäudeausrüstung
+  - **7.1** Aufzüge
+  - **7.2** Leitungen, Installationsschächte und -kanäle, Abfallschächte
+  - **7.3** Lüftungsanlagen
+  - **7.4** Feuerstätten, Brennstofflagerung
+  - **8.** Erleichterungen für Hochhäuser mit nicht mehr als 60 m Höhe
+  - **9.** Betriebsvorschriften
+  - **9.1** Freihaltung der Rettungswege und Flächen für die Feuerwehr
+  - **9.2** Brandschutzordnung, Feuerwehrpläne, Flucht- und Rettungswegepläne
+  - **9.3** Verantwortliche Personen
+  - **9.4** Wiederkehrende Prüfungen
+  - **10.** Übergangsvorschrift
+  - **1.** Anwendungsbereich
+
+- Diese Richtlinie regelt besondere Anforderungen und Erleichterungen für den Bau und Betrieb von Hochhäusern (§ 2 Absatz 4 Nummer 1 der Sächsischen Bauordnung).
+  - **2.** Zufahrten, Durchfahrten, Bewegungsflächen und Eingänge für die Feuerwehr
+  - **2.1** Für Einsatz- und Rettungsfahrzeuge der Feuerwehr sind ausreichende Zu- oder Durchfahrten und Bewegungsflächen erforderlich. Zu- und Durchfahrten und Bewegungsflächen müssen gekennzeichnet sein.
+  - **2.2** Für die Feuerwehr bestimmte Eingänge, Zugänge zu notwendigen Treppenräumen und Feuerwehraufzügen sowie Einspeiseeinrichtungen für Löschwasser müssen unmittelbar erreichbar sein.
+  - **2.3** Die Anzeige- und Bedieneinrichtungen für die Feuerwehr müssen sich innerhalb des Gebäudes in unmittelbarer Nähe der für die Feuerwehr bestimmten Eingänge befinden.
+  - **3.** Bauteile
+  - **3.1** Tragende und aussteifende Bauteile
+  - **3.1.1** Tragende und aussteifende Bauteile müssen feuerbeständig sein und aus nichtbrennbaren Baustoffen bestehen.
+  - **3.1.2** Die Feuerwiderstandsfähigkeit tragender und aussteifender Bauteile von Gebäuden mit mehr als 60 m Höhe muss 120 Minuten betragen.
+  - **3.2** Raumabschließende Bauteile
+  - **3.2.1** Raumabschließende Bauteile müssen aus nichtbrennbaren Baustoffen bestehen.
+  - **3.2.2** Raumabschließende Bauteile sind bis an andere raumabschließende Bauteile mindestens gleicher Feuerwiderstandsfähigkeit, die Außenwand oder bis unter die Dachhaut zu führen. Die Anschlüsse an andere raumabschließende Bauteile müssen den Anforderungen an raumabschließende Bauteile genügen. Die Anschlüsse an Außenwand und Dachhaut müssen dicht sein und aus nichtbrennbaren Baustoffen bestehen.
+  - **3.2.3** Raumabschließend mit der Feuerwiderstandsfähigkeit der tragenden Bauteile müssen sein
+  - **3.2.3** Raumabschließend mit der Feuerwiderstandsfähigkeit der tragenden Bauteile müssen sein
+    - **1.** Geschossdecken,
+    - **2.** Wände von notwendigen Treppenräumen und deren Vorräumen,
+    - **3.** Wände der Fahrschächte von Feuerwehraufzügen und deren Vorräumen.
+      - Auf Satz 1 Nummer 2 und 3 ist § 35 Absatz 4 Satz 1 Nummer 1 und Satz 2 der Sächsischen Bauordnung entsprechend anzuwenden.
+  - **3.2.4** Raumabschließend feuerbeständig müssen sein
+    - **1.** Brandwände,
+    - **2.** Wände von Installationsschächten,
+    - **3.** Wände von Fahrschächten und deren Vorräumen,
+    - **4.** Trennwände von Räumen mit erhöhter Brandgefahr,
+    - **5.** Trennwände zwischen Aufenthaltsräumen und anders genutzten Räumen im Keller,
+    - **6.** Wände und Brüstungen offener Gänge.
+      - Die Anforderungen des § 30 Absatz 3 Satz 1 der Sächsischen Bauordnung an Brandwände bleiben unberührt.
+  - **3.2.5** Raumabschließend feuerhemmend müssen sein
+    - **1.** Trennwände zwischen Nutzungseinheiten,
+    - **2.** Trennwände zwischen Nutzungseinheiten und anders genutzten Räumen,
+    - **3.** Wände notwendiger Flure,
+    - **4.** durchgehende Systemböden,
+    - **5.** durchgehende Unterdecken.
+      - Systemböden oder Unterdecken dürfen unter oder über Wänden nach Satz 1 Nummer 1 bis 3 durchgehen. Durchgehende Systemböden oder Unterdecken müssen mit den Wänden nach Satz 1 Nummer 1 bis 3 auf die für die Wand erforderliche Feuerwiderstandsfähigkeit geprüft sein. Die Prüfung bezieht sich auf die raumabschließende Wirkung.
+  - **3.3** Öffnungen in raumabschließenden Bauteilen
+  - **3.3.1** Abschlüsse von Öffnungen
+    - Abschlüsse von Öffnungen in raumabschließenden Bauteilen müssen rauchdicht und selbstschließend sein und der Feuerwiderstandsfähigkeit dieser Bauteile entsprechen. Feuerhemmende, rauchdichte und selbstschließende Abschlüsse genügen für Öffnungen in Wänden zwischen
+    - **1.** notwendigen Treppenräumen und Vorräumen oder notwendigen Fluren,
+    - **2.** Vorräumen und notwendigen Fluren,
+    - **3.** notwendigen Fluren und Nutzungseinheiten,
+    - **4.** offenen Gängen und Nutzungseinheiten,
+    - **5.** Installationsschächten für Elektroleitungen und anderen Räumen.
+      - Rauchdichte und selbstschließende Abschlüsse genügen für Öffnungen in den Wänden zwischen
+    - **1.** außenliegenden Sicherheitstreppenräumen (Nummer 4.2.1 Satz 2) und offenen Gängen,
+    - **2.** innenliegenden Sicherheitstreppenräumen und Vorräumen,
+    - **3.** offenen Gängen und notwendigen Fluren.
+      - Liegen die Öffnungen in Wänden nach Satz 2 Nummer 4 und Satz 3 Nummern 1 und 3, genügen anstelle rauchdichter und selbstschließender Abschlüsse dicht- und selbstschließende.
+      - In Fahrschächten genügen Fahrschachttüren, die den Anforderungen des § 39 Absatz 2 Satz 3 der Sächsischen Bauordnung entsprechen.
+  - **3.3.2** Öffnungen in Systemböden und Unterdecken
+  - **3.3.2.1** Revisionsöffnungen in Systemböden müssen so angeordnet sein, dass eine Brandbekämpfung möglich ist und Brandmelder leicht zugänglich sind. In durchgehenden Systemböden sind andere Öffnungen nur zulässig, wenn sie auf die für die Nutzung erforderliche Zahl und Größe beschränkt sind.
+  - **3.3.2.2** Für die Abschlüsse von Öffnungen in durchgehenden Systemböden genügen dichtschließende Verschlüsse aus nichtbrennbaren Baustoffen. Für Abschlüsse von Installationsöffnungen in Systemböden mit einer Größe von nicht mehr als 0,1 m² genügen Verschlüsse aus schwerentflammbaren Baustoffen.
+  - **3.3.2.3** Für durchgehende Unterdecken gilt Nummer 3.3.2.1 entsprechend.
+  - **3.4** Außenwände
+    - Nichttragende Außenwände und nichttragende Teile tragender Außenwände müssen in allen ihren Teilen aus nichtbrennbaren Baustoffen bestehen. Dies gilt nicht für
+    - **1.** Fensterprofile,
+    - **2.** Dämmstoffe in geschlossenen, nichtbrennbaren Pfosten- und Riegel-Profilen von Fassadenkonstruktionen,
+    - **3.** Dichtstoffe zur Abdichtung der Fugen zwischen Verglasungen und Traggerippen,
+    - **4.** Kleinteile ohne tragende Funktion, die nicht zur Brandausbreitung beitragen.
+      - Die Sätze 1 und 2 gelten auch für Außenwandbekleidungen, Balkonbekleidungen und Umwehrungen.
+  - **3.5** Dächer
+    - Die Bauteile der Dächer müssen aus nichtbrennbaren Baustoffen bestehen. Die Dachhaut darf aus brennbaren Baustoffen bestehen, wenn sie mit einer mindestens 5 cm dicken Schicht aus mineralischen Baustoffen oder Bauprodukten dauerhaft bedeckt ist. Nummer 3.4 Satz 2 gilt entsprechend.
+  - **3.6** Bodenbeläge, Bekleidungen, Putze, Einbauten
+    - Bodenbeläge, Bekleidungen, Putze und Einbauten müssen nichtbrennbar sein in
+    - **1.** notwendigen Treppenräumen,
+    - **2.** Vorräumen von notwendigen Treppenräumen,
+    - **3.** Vorräumen von Feuerwehraufzugsschächten,
+    - **4.** Räumen zwischen dem notwendigen Treppenraum und dem Ausgang ins Freie.
+      - Bodenbeläge in notwendigen Fluren müssen schwerentflammbar sein.
+  - **3.7** Estriche, Dämmschichten, Sperrschichten, Dehnungsfugen, sonstige Fugen
+  - **3.7.1** Estriche, Dämmschichten und Sperrschichten müssen aus nichtbrennbaren Baustoffen bestehen. Sperrschichten aus brennbaren Baustoffen sind zulässig, wenn sie durch nichtbrennbare Baustoffe oder Bauprodukte gegen Entflammen geschützt sind.
+  - **3.7.2** Dehnungsfugen dürfen mit Ausnahme der Abdeckung nur mit nichtbrennbaren Baustoffen ausgefüllt sein.
+    - Baustoffe für Fugen zwischen raumabschließend feuerwiderstandsfähig geforderten Bauteilen müssen nichtbrennbar sein.
+  - **3.8** Balkone
+    - Für die einzelnen Bestandteile von Balkonen gelten die Anforderungen an das Brandverhalten gemäß der Nummern 3.1 und 3.4 bis 3.7 entsprechend.
+  - **4.** Rettungswege
+  - **4.1** Führung von Rettungswegen
+  - **4.1.1** Für Nutzungseinheiten und für Geschosse ohne Aufenthaltsräume müssen in jedem Geschoss mindestens zwei voneinander unabhängige bauliche Rettungswege ins Freie vorhanden sein, die zu öffentlichen Verkehrsflächen führen. Beide Rettungswege dürfen innerhalb des Geschosses über denselben notwendigen Flur führen. Die Rettungswege aus den oberirdischen Geschossen und den Kellergeschossen sind getrennt ins Freie zu führen.
+  - **4.1.2** Die lichte Breite eines jeden Teils von Rettungswegen muss mindestens 1,20 m betragen. Die lichte Breite der Türen aus Nutzungseinheiten auf notwendige Flure muss mindestens 0,90 m betragen.
+  - **4.1.3** Rettungswege müssen durch Sicherheitszeichen dauerhaft und gut sichtbar gekennzeichnet sein.
+  - **4.2** Notwendige Treppenräume, Sicherheitstreppenräume
+  - **4.2.1** In Hochhäusern mit nicht mehr als 60 m Höhe genügt anstelle von zwei notwendigen Treppenräumen ein Sicherheitstreppenraum. In Hochhäusern ohne automatische Feuerlöschanlage muss dieser Sicherheitstreppenraum außenliegend (über einen offenen Gang erreichbar) sein.
+  - **4.2.2** In Hochhäusern mit mehr als 60 m Höhe müssen alle notwendigen Treppenräume als Sicherheitstreppenräume ausgebildet sein.
+  - **4.2.3** Notwendige Treppenräume ohne Fenster von oberirdischen Geschossen und notwendige Treppenräume von Kellergeschossen mit Aufenthaltsräumen müssen als Sicherheitstreppenraum ausgebildet sein. In Hochhäusern mit nicht mehr als 30 m Höhe können zwei notwendige Treppenräume von oberirdischen Geschossen den Sicherheitstreppenraum ersetzen.
+  - **4.2.4** Notwendige Treppenräume von Kellergeschossen dürfen mit den Treppenräumen oberirdischer Geschosse nicht in Verbindung stehen. Innenliegende Sicherheitstreppenräume dürfen durchgehend sein. Nummer 4.1.1 Satz 3 bleibt unberührt.
+  - **4.2.5** Sofern der Ausgang eines notwendigen Treppenraums nicht unmittelbar ins Freie führt, muss der Raum zwischen dem notwendigen Treppenraum und dem Ausgang ins Freie
+    - **1.** ohne Öffnungen zu anderen Räumen sein,
+    - **2.** Wände haben, die die Anforderungen an die Wände des Treppenraums erfüllen.
+  - **4.2.6** Öffnungen in den Wänden notwendiger Treppenräume, die keine Sicherheitstreppenräume sind, sind zulässig
+    - **1.** zu notwendigen Fluren,
+    - **2.** ins Freie,
+    - **3.** zu Räumen nach Nummer 4.2.5,
+    - **4.** zu Vorräumen nach Nummer 4.2.9.
+  - **4.2.7** Vor den Türen außenliegender Sicherheitstreppenräume müssen offene Gänge im freien Luftstrom so angeordnet sein, dass Rauch ungehindert ins Freie abziehen kann. Dies ist als erfüllt anzusehen, wenn der offene Gang eine Breite von nicht mehr als 2 m aufweist und
+    - **1.** in voller Breite vor der anschließenden Außenwand hervortritt, die Umwehrungen an beiden Breitseiten und der Längsseite des Ganges Füllungen mit einem Öffnungsanteil von mindestens 30 Prozent aufweisen und der Abstand zwischen der Tür zum Sicherheitstreppenraum und der Tür zum notwendigen Flur mindestens 1,50 m beträgt oder
+    - **2.** nicht in voller Breite vor der anschließenden Außenwandverkleidung hervortritt, jedoch mindestens die Längsseite bündig mit dieser abschließt, die Umwehrung der verbleibenden Breitseiten sowie der Längsseite Füllungen mit einem Öffnungsanteil von mindestens 30 Prozent aufweisen und der Abstand zwischen der Tür zum Sicherheitstreppenraum und der Tür zum Vorraum mindestens 3 m beträgt.
+      - Wird ein außenliegender Sicherheitstreppenraum abgesetzt vor dem Gebäude angeordnet, darf der offene Gang an seinen offenen Seiten nur durch eine geschlossene 1,10 m hohe Brüstung eingeschränkt sein. Die Unterkante eines Sturzes oder Trägers oder Unterzuges der Tragplatte des nächst höher liegenden Geschosses muss mindestens 30 cm über der Oberkante der Türen liegen, die zum offenen Gang führen. Stürze, Tragplatten, Träger, Unterzüge und die Brüstungen offener Gänge sind feuerbeständig und aus nichtbrennbaren Baustoffen herzustellen.
+      - Öffnungen in den Wänden der Sicherheitstreppenräume sind zulässig
+    - **1.** zu offenen Gängen,
+    - **2.** ins Freie.
+      - Zur Belichtung der Sicherheitstreppenräume sind nur feste Verglasungen zulässig. Der Abstand von der Tür zum Sicherheitstreppenraum zu anderen Türen muss mindestens 3 m betragen. Er kann auf 1,50 m verringert werden, wenn die Voraussetzungen nach Nummer 4.2.7 Satz 2 Nummer 1 erfüllt sind.
+  - **4.2.8** Vor den Türen innenliegender Sicherheitstreppenräume müssen Vorräume angeordnet sein, in die Feuer und Rauch nicht eindringen kann. Öffnungen in den Wänden der Vorräume sind zulässig
+    - **1.** zum Sicherheitstreppenraum,
+    - **2.** zu notwendigen Fluren,
+    - **3.** ins Freie,
+    - **4.** zu Sicherheitsschleusen, die für Garagen erforderlich sind.
+      - Der Abstand von der Tür zum Sicherheitstreppenraum oder von festen Verglasungen des Sicherheitstreppenraumes zu anderen Türen muss mindestens 3 m betragen.
+  - **4.2.9** Vor den Türen notwendiger innenliegender Sicherheitstreppenräume von oberirdischen Geschossen und notwendiger Treppenräume von Kellergeschossen müssen Vorräume angeordnet sein. Satz 1 gilt auch für notwendige Treppenräume ohne Fenster von oberirdischen Geschossen nach Nummer 4.2.3 Satz 2. Vor den Vorräumen müssen notwendige Flure angeordnet sein. Satz 3 gilt nicht in Kellergeschossen ohne Aufenthaltsräume, die automatische Feuerlöschanlagen haben. Öffnungen in den Wänden der Vorräume sind zulässig
+    - **1.** zum notwendigen Treppenraum,
+    - **2.** zu notwendigen Fluren,
+    - **3.** ins Freie,
+    - **4.** zu Sicherheitsschleusen, die für Garagen erforderlich sind,
+    - **5.** in Kellergeschossen ohne Aufenthaltsräume, die automatische Feuerlöschanlagen haben, auch zu sonstigen Räumen.
+      - Der Abstand von der Tür zum notwendigen Treppenraum zu anderen Türen muss mindestens 3 m betragen.
+  - **4.2.10** In Treppenräumen ist in jedem Geschoss die Geschossbezeichnung deutlich erkennbar auszuschildern. Gleiches gilt für die Treppenraumbezeichnung, soweit das Gebäude mehrere Treppenräume hat.
+  - **4.3** Notwendige Flure
+  - **4.3.1** Ausgänge von Nutzungseinheiten müssen auf notwendige Flure oder ins Freie führen.
+  - **4.3.2** Von jeder Stelle eines Aufenthaltsraums sowie eines Kellergeschosses muss mindestens ein Ausgang in einen notwendigen Treppenraum, einen Vorraum eines Sicherheitstreppenraums oder ins Freie in höchstens 35 m Entfernung erreichbar sein.
+  - **4.3.3** Notwendige Flure mit nur einer Fluchtrichtung dürfen nicht länger als 15 m sein. Sie müssen zum Vorraum eines Sicherheitstreppenraums, zu einem notwendigen Flur mit zwei Fluchtrichtungen oder zu einem offenen Gang führen. Die Flure nach Satz 1 sind durch nichtabschließbare, rauchdichte und selbstschließende Abschlüsse von anderen notwendigen Fluren abzutrennen.
+  - **4.3.4** Innerhalb von Nutzungseinheiten oder Teilen von Nutzungseinheiten nach § 36 Absatz 1 Satz 2 Nummer 4 der Sächsischen Bauordnung mit nicht mehr als 400 m² Brutto-Grundfläche, die einer Büro- oder Verwaltungsnutzung dienen oder deren Nutzung hinsichtlich der Brandgefahren mit einer Büro- oder Verwaltungsnutzung vergleichbar ist, sind notwendige Flure nicht erforderlich.
+  - **4.3.5** In Nutzungseinheiten, die einer Büro- oder Verwaltungsnutzung dienen oder hinsichtlich der Brandgefahren mit einer Büro- oder Verwaltungsnutzung vergleichbar sind, müssen Räume mit mehr als 400 m² Brutto-Grundfläche
+    - **1.** gekennzeichnete Gänge mit einer Breite von mindestens 1,20 m haben, die auf möglichst geradem Weg zu entgegengesetzt liegenden Ausgängen zu notwendigen Fluren führen und
+    - **2.** Sichtverbindungen innerhalb der Räume zum nächstliegenden Ausgang haben, die nicht durch Raumteiler oder Einrichtungen beeinträchtigt werden.
+  - **4.3.6** In notwendigen Fluren sind Empfangsbereiche unzulässig. Sie sind zulässig, wenn
+    - **1.** die Rettungswegbreite nicht eingeschränkt wird,
+    - **2.** der Ausbreitung von Rauch in den notwendigen Flur vorgebeugt wird und
+    - **3.** der notwendige Flur zwei Fluchtrichtungen hat.
+  - **4.4** Türen in Rettungswegen
+  - **4.4.1** Türen von Vorräumen, notwendigen Treppenräumen, Sicherheitstreppenräumen und von Ausgängen ins Freie müssen in Fluchtrichtung aufschlagen. Sie müssen jederzeit von innen leicht und in voller Breite geöffnet werden können.
+  - **4.4.2** Schiebetüren sind im Zuge von Rettungswegen unzulässig. Dies gilt nicht für automatische Schiebetüren, die die Rettungswege nicht beeinträchtigen. Pendeltüren in Rettungswegen müssen Vorrichtungen haben, die ein Durchpendeln der Türen verhindern.
+  - **4.4.3** Türen, die selbstschließend sein müssen, dürfen offengehalten werden, wenn sie Einrichtungen haben, die bei Raucheinwirkung ein selbsttätiges Schließen der Türen bewirken; sie müssen auch von Hand geschlossen werden können.
+  - **4.4.4** Mechanische Vorrichtungen zur Vereinzelung oder Zählung von Besuchern, wie Drehtüren oder -kreuze, sind in Rettungswegen unzulässig. Dies gilt nicht für mechanische Vorrichtungen, die im Gefahrenfall von innen leicht und in voller Breite geöffnet werden können.
+  - **5.** Räume mit erhöhter Brandgefahr
+
+- Die Brutto-Grundfläche von Räumen mit erhöhter Brandgefahr darf nicht mehr als 400 m², in Hochhäusern ohne automatische Feuerlöschanlage nicht mehr als 200 m² betragen.
+  - **6.** Sicherheitstechnische Gebäudeausrüstung
+  - **6.1** Feuerwehraufzüge, Fahrschächte von Feuerwehraufzügen und deren Vorräume
+  - **6.1.1** Feuerwehraufzüge
+  - **6.1.1.1** Hochhäuser müssen Feuerwehraufzüge mit Haltestellen in jedem Geschoss haben.
+  - **6.1.1.2** Jede Stelle eines Geschosses muss von einem Feuerwehraufzug in höchstens 50 m Entfernung erreichbar sein. Die Entfernung wird in der Lauflinie gemessen.
+  - **6.1.1.3** Feuerwehraufzüge müssen eigene Fahrschächte haben, die zu lüften sein müssen.
+  - **6.1.1.4** Vor jeder Fahrschachttür muss ein Vorraum angeordnet sein, der eine Druckbelüftungsanlage hat. Der Vorraum muss in unmittelbarer Nähe zu einem notwendigen Treppenraum angeordnet sein. Ein Zugang über einen offenen Gang kann den Vorraum ersetzen; Nummer 4.2.7 gilt entsprechend.
+  - **6.1.1.5** Feuerwehraufzüge sind in allen Geschossen ausreichend zu kennzeichnen.
+  - **6.1.1.6** Fahrkörbe von Feuerwehraufzügen müssen zur Aufnahme einer Krankentrage geeignet sein.
+  - **6.1.2** Fahrschächte von Feuerwehraufzügen
+  - **6.1.2.1** Fahrschacht- und Fahrkorbtüren müssen eine fest verglaste Sichtöffnung mit einer Fläche von mindestens 600 cm² haben.
+  - **6.1.2.2** Im Fahrschacht müssen ortsfeste Leitern so angebracht sein, dass ein Übersteigen vom Fahrkorb zur Leiter und von der Leiter zu den Fahrschachttüren möglich ist. Die Fahrschachttüren müssen ohne Hilfsmittel vom Schacht aus geöffnet werden können.
+  - **6.1.3** Vorräume der Fahrschächte von Feuerwehraufzügen
+  - **6.1.3.1** Vorräume von Feuerwehraufzugsschächten müssen mindestens 6 m² Grundfläche haben und zur Aufnahme einer Krankentrage geeignet sein. Der Abstand zwischen der Fahrschachttür und der Tür zum notwendigen Flur muss mindestens 3 m betragen.
+  - **6.1.3.2** Öffnungen in den Wänden der Vorräume sind zulässig für Türen
+    - **1.** zu notwendigen Fluren,
+    - **2.** zu Fahrschächten,
+    - **3.** ins Freie,
+    - **4.** zu Sicherheitsschleusen, die für Garagen erforderlich sind.
+  - **6.1.3.3** Feuerwehraufzüge und andere Aufzüge dürfen gemeinsame Vorräume haben, wenn diese die Anforderungen an Vorräume von Feuerwehraufzugsschächten erfüllen.
+  - **6.1.3.4** In den Vorräumen müssen Geschosskennzeichnungen so angebracht sein, dass sie durch die Sichtöffnung der Fahrschacht- und Fahrkorbtür erkennbar sind.
+  - **6.1.3.5** Feuerwehraufzüge müssen eine Bedieneinrichtung für den Notbetrieb haben. Bei maschinenraumlosen Feuerwehraufzügen muss sich diese im Vorraum der Zugangsebene für die Feuerwehr befinden.
+  - **6.2** Druckbelüftungsanlagen
+  - **6.2.1** Der Eintritt von Rauch in innenliegende Sicherheitstreppenräume und deren Vorräume sowie in Feuerwehraufzugsschächte und deren Vorräume muss jeweils durch Druckbelüftungsanlagen verhindert werden; Druckbelüftungsanlagen für innenliegende Sicherheitstreppenräume und deren Vorräume müssen getrennt von Druckbelüftungsanlagen für Feuerwehraufzugsschächte und deren Vorräume ausgeführt werden. Ist nur ein innenliegender Sicherheitstreppenraum vorhanden, müssen bei Ausfall der für die Aufrechterhaltung des Überdrucks erforderlichen Geräte betriebsbereite Ersatzgeräte deren Funktion übernehmen.
+  - **6.2.2** Druckbelüftungsanlagen müssen so bemessen und beschaffen sein, dass die Luft auch bei geöffneten Türen zu dem vom Brand betroffenen Geschoss auch unter ungünstigen klimatischen Bedingungen entgegen der Fluchtrichtung strömt. Die Abströmungsgeschwindigkeit der Luft durch die geöffnete Tür des Sicherheitstreppenraums zum Vorraum und von der Tür des Vorraums zum notwendigen Flur muss mindestens 2,0 m/s betragen. Die Abströmungsgeschwindigkeit der Luft durch die geöffnete Tür des Vorraums eines Feuerwehraufzugs zum notwendigen Flur muss mindestens 0,75 m/s betragen.
+  - **6.2.3** Druckbelüftungsanlagen müssen durch die Brandmeldeanlage automatisch ausgelöst werden. Sie müssen den erforderlichen Überdruck umgehend nach Auslösung aufbauen.
+  - **6.2.4** Die maximale Türöffnungskraft an den Türen der innenliegenden Sicherheitstreppenräume und deren Vorräumen sowie an den Türen der Vorräume der Feuerwehraufzugsschächte darf, gemessen am Türgriff, höchstens 100 N betragen. Davon unberührt sind Anforderungen an Türen und deren Türöffnungskraft im Zuge der barrierefreien Erreichbarkeit von für barrierefreie Nutzungen bestimmten Nutzungseinheiten zu beachten.
+  - **6.3** Feuerlöschanlagen
+  - **6.3.1** Automatische Feuerlöschanlagen
+  - **6.3.1.1** Hochhäuser müssen automatische Feuerlöschanlagen haben, die die Brandausbreitung in den Geschossen und den Brandüberschlag von Geschoss zu Geschoss ausreichend lang verhindern. Dies gilt nicht für Hochhäuser nach Nummer 8.1.
+  - **6.3.1.2** Automatische Feuerlöschanlagen müssen zwei Steigleitungen in getrennten Schächten haben, damit bei Ausfall einer Steigleitung die Löschwasserversorgung über eine zweite Steigleitung in einem anderen Schacht gesichert ist. In Hochhäusern mit nicht mehr als 60 m Höhe genügt es, wenn die Verteilleitungen unmittelbar übereinander liegender Geschosse nicht an die gleiche Steigleitung angeschlossen sind.
+  - **6.3.1.3** Bei Ausfall der automatischen Feuerlöschanlage in einer Geschossebene darf die Wirksamkeit der Feuerlöschanlage in anderen Geschossen nicht beeinträchtigt werden.
+  - **6.3.2** Steigleitungen, Wandhydranten
+  - **6.3.2.1** Hochhäuser müssen in jedem Geschoss nasse Steigleitungen mit Wandhydranten für die Feuerwehr haben
+    - **1.** in den Vorräumen der Feuerwehraufzüge,
+    - **2.** in den Vorräumen der notwendigen Treppenräume,
+    - **3.** bei notwendigen Treppenräumen ohne Vorräume und bei Sicherheitstreppenräumen mit offenem Gang an geeigneter Stelle.
+  - **6.3.2.2** Bei gleichzeitiger Löschwasserentnahme von 200 l/min an drei Entnahmestellen darf der Fließdruck an diesen Entnahmestellen nicht weniger als 0,45 MPa und nicht mehr als 0,80 MPa betragen.
+  - **6.4** Brandmelde- und Alarmierungsanlagen, Brandmelder- und Alarmzentrale, Brandfallsteuerung der Aufzüge
+  - **6.4.1** Hochhäuser müssen Brandmeldeanlagen mit automatischen Brandmeldern haben, die alle
+    - **1.** Räume,
+    - **2.** Installationsschächte und -kanäle,
+    - **3.** Hohlräume von Systemböden,
+    - **4.** Hohlräume von Unterdecken
+      - vollständig überwachen. In Wohnungen genügen Rauchwarnmelder nach § 47 Absatz 4 der Sächsischen Bauordnung.
+  - **6.4.2** Brandmelder müssen bei Auftreten von Rauch automatisch eine Alarmierung zumindest im betroffenen Geschoss auslösen. Automatische Brandmeldeanlagen müssen durch technische Maßnahmen gegen Falschalarme gesichert sein. Brandmeldungen müssen von der Brandmelderzentrale unmittelbar und automatisch zur zuständigen Integrierten Regionalleitstelle weitergeleitet werden.
+  - **6.4.3** Hochhäuser müssen Alarmierungs- und Lautsprecheranlagen haben, mit denen im Gefahrenfall Personen alarmiert und Anweisungen erteilt werden können. Für Hochhäuser mit nicht mehr als 60 m Höhe und mit Wohn- oder Büro- und Verwaltungsnutzung sind Lautsprecheranlagen nicht erforderlich.
+  - **6.4.4** In einem für die Feuerwehr leicht zugänglichen Raum müssen zentrale Anzeige- und Bedieneinrichtungen für Rauchabzugs-, Brandmelde-, Alarmierungs- und Lautsprecheranlagen und eine zentrale Anzeigevorrichtung für Feuerlöschanlagen vorhanden sein.
+  - **6.4.5** Aufzüge müssen mit einer Brandfallsteuerung ausgestattet sein, die durch die automatische Brandmeldeanlage ausgelöst wird. Die Brandfallsteuerung muss sicherstellen, dass die Aufzüge ein Geschoss mit Ausgang ins Freie oder das diesem nächstgelegene, nicht von der Brandmeldung betroffene Geschoss unmittelbar anfahren und dort mit geöffneten Türen außer Betrieb gehen.
+  - **6.5** Sicherheitsbeleuchtung
+  - **6.5.1** In Hochhäusern muss eine Sicherheitsbeleuchtung vorhanden sein, die bei Ausfall der allgemeinen Beleuchtung selbsttätig in Betrieb geht.
+  - **6.5.2** Eine Sicherheitsbeleuchtung muss vorhanden sein
+    - **1.** in Rettungswegen,
+    - **2.** in Vorräumen von Aufzügen,
+    - **3.** für Sicherheitszeichen von Rettungswegen.
+  - **6.6** Sicherheitsstromversorgungsanlagen, Blitzschutz- und Objektfunkanlagen
+  - **6.6.1** Hochhäuser müssen Sicherheitsstromversorgungsanlagen haben, die bei Ausfall der allgemeinen Stromversorgung den Betrieb der sicherheitstechnischen Gebäudeausrüstung übernehmen, insbesondere der
+    - **1.** Sicherheitsbeleuchtung,
+    - **2.** automatischen Feuerlöschanlagen und Druckerhöhungsanlagen für die Löschwasserversorgung,
+    - **3.** Rauchabzugsanlagen,
+    - **4.** Druckbelüftungsanlagen,
+    - **5.** Brandmeldeanlagen,
+    - **6.** Alarmierungsanlagen,
+    - **7.** Aufzüge, Feuerwehraufzüge,
+    - **8.** Objektfunkanlagen für die Feuerwehr.
+  - **6.6.2** Hochhäuser müssen Blitzschutzanlagen haben, die auch die sicherheitstechnische Gebäudeausrüstung schützen (äußerer und innerer Blitzschutz).
+  - **6.6.3** Wird die Funkkommunikation der Einsatzkräfte der Feuerwehr innerhalb des Hochhauses durch die bauliche Anlage gestört, so ist das Hochhaus mit technischen Anlagen zur Unterstützung des Funkverkehrs auszustatten.
+  - **6.7** Rauchableitung
+    - Jedes Geschoss muss entraucht werden können.
+  - **7.** Technische Gebäudeausrüstung
+  - **7.1** Aufzüge
+  - **7.1.1** Jedes Geschoss mit Aufenthaltsräumen muss von mindestens zwei Aufzügen angefahren werden.
+  - **7.1.2** Vor den Fahrschachttüren der Aufzüge müssen Vorräume angeordnet sein.
+  - **7.1.3** In den Vorräumen ist auf das Verbot der Benutzung der Aufzüge im Brandfall und auf die nächste notwendige Treppe hinzuweisen. Die Vorräume sind mit Geschossnummer zu kennzeichnen.
+  - **7.2** Leitungen, Installationsschächte und -kanäle, Abfallschächte
+  - **7.2.1** Leitungen, die durch mehrere Geschosse führen, müssen in Installationsschächten angeordnet werden. Elektroleitungen müssen in eigenen Installationsschächten geführt werden; dies gilt nicht für die Leitungen, die zum Betrieb eines Installationsschachtes erforderlich sind. Brennstoffleitungen müssen in eigenen Installationsschächten und -kanälen geführt werden. Satz 1 gilt nicht für wasserführende Leitungen aus nichtbrennbaren Baustoffen.
+  - **7.2.2** Installationsschächte müssen entraucht werden können. Installationsschächte und -kanäle für Brennstoffleitungen müssen so durchlüftet werden, dass keine gefährlichen Gas-Luft-Gemische entstehen können. Installationsschächte und -kanäle müssen Revisionsöffnungen haben, die so angeordnet sind, dass eine Brandbekämpfung möglich ist und Brandmelder leicht zugänglich sind.
+  - **7.2.3** Installationsschächte für Elektroleitungen müssen in Höhe der Geschossdecken feuerhemmend abgeschottet sein. Dies gilt nicht, wenn
+    - **1.** der Schacht in Abständen von höchstens 22 m feuerbeständig abgeschottet wird,
+    - **2.** die Schachtöffnungen abweichend von Nummer 3.3.1 Satz 2 Nummer 5 feuerbeständige, rauchdichte und selbstschließende Abschlüsse erhalten und
+    - **3.** jeder Schachtabschnitt eine eigene Rauchableitung mit einem freien Querschnitt von 0,05 m² hat.
+  - **7.2.4** Abfallschächte sind unzulässig.
+  - **7.3** Lüftungsanlagen
+    - Lüftungsanlagen dürfen den ordnungsgemäßen Betrieb von Druckbelüftungsanlagen nicht beeinträchtigen. Lüftungsanlagen müssen so angeordnet oder ausgebildet sein, dass auch kalter Rauch nicht in notwendige Treppenräume, andere Geschosse und Brandabschnitte übertragen wird.
+  - **7.4** Feuerstätten, Brennstofflagerung
+  - **7.4.1** Feuerstätten sind als zentrale Anlagen auszuführen. Einzelfeuerstätten in Nutzungseinheiten sind unzulässig.
+  - **7.4.2** Feste, flüssige oder gasförmige Brennstoffe dürfen nicht in Geschossen über dem Erdgeschoss gelagert werden. Dies gilt nicht für den Tagesvorrat von Brennstoffen für den Betrieb der Sicherheitsstromversorgungsanlagen.
+  - **8.** Erleichterungen für Hochhäuser mit nicht mehr als 60 m Höhe
+  - **8.1** Für Hochhäuser mit nicht mehr als 60 m Höhe sind automatische Feuerlöschanlagen, flächendeckende Brandmeldeanlagen sowie Alarmierungsanlagen nicht erforderlich, wenn
+    - **1.** die Nutzungseinheiten untereinander, zu anders genutzten Räumen und zu notwendigen Fluren feuerbeständige Trennwände haben, die von Rohdecke zu Rohdecke gehen,
+    - **2.** die Nutzungseinheiten nicht mehr als 200 m² Brutto-Grundfläche über dem ersten Obergeschoss haben oder bei mehr als 200 m² Brutto-Grundfläche durch raumabschließende feuerbeständige Wände, die von Rohdecke zu Rohdecke gehen, in Teile von nicht mehr als 200 m² Brutto-Grundfläche unterteilt sind,
+    - **3.** der Brandüberschlag von Geschoss zu Geschoss durch eine mindestens 1 m hohe feuerbeständige Brüstung oder 1 m auskragende feuerbeständige Deckenplatte behindert wird und
+    - **4.** die automatische Auslösung der Druckbelüftungsanlagen, sofern vorhanden, und der Brandfallsteuerung der Aufzüge sichergestellt ist.
+      - Satz 1 gilt auch für Nutzungseinheiten mit Büro- und Verwaltungsnutzung, die nicht mehr als 400 m² Brutto-Grundfläche über dem ersten Obergeschoss haben, und wenn sie bei mehr als 400 m² Brutto-Grundfläche durch raumabschließende feuerbeständige Wände, die von Rohdecke zu Rohdecke gehen, in Teile von nicht mehr als 400 m² Brutto-Grundfläche unterteilt sind.
+  - **8.2** Für Hochhäuser mit nicht mehr als 60 m Höhe sind flächendeckende Brandmeldeanlagen nicht erforderlich, wenn
+    - **1.** sie automatische Feuerlöschanlagen und Alarmierungsanlagen haben,
+    - **2.** über dem ersten Obergeschoss ausschließlich Nutzungseinheiten mit Büro- und Verwaltungsnutzungen sind,
+    - **3.** die Nutzungseinheiten untereinander, zu anders genutzten Räumen und zu notwendigen Fluren feuerhemmende Trennwände haben, die von Rohdecke zu Rohdecke gehen,
+    - **4.** die Nutzungseinheiten nicht mehr als 1 600 m² Brutto-Grundfläche haben oder bei mehr als 1 600 m² Brutto-Grundfläche durch raumabschließende feuerhemmende Wände, die von Rohdecke zu Rohdecke gehen, in Teile von nicht mehr als 1 600 m² Brutto-Grundfläche unterteilt sind und
+    - **5.** die automatische Auslösung der Druckbelüftungsanlagen, sofern vorhanden, und der Brandfallsteuerung der Aufzüge auf anderem Weg erreicht wird.
+  - **8.3** In Hochhäusern mit nicht mehr als 60 m Höhe dürfen vor notwendigen Treppenräumen und Feuerwehraufzugsschächten gemeinsame Vorräume angeordnet werden, wenn sie über eine Grundfläche von mindestens 6 m² verfügen (gemeinsamer Vorraum).
+  - **8.4** In Hochhäusern mit nicht mehr als 60 m Höhe und mit automatischen Feuerlöschanlagen sind abweichend von den Nummern 4.2.8, 4.3.1 und 6.1.3.2 Öffnungen in den Wänden von Vorräumen innenliegender Sicherheitstreppenräume, von Vorräumen der Feuerwehraufzüge oder von gemeinsamen Vorräumen zu bis zu zwei Nutzungseinheiten zulässig. Die Abschlüsse der Öffnungen müssen feuerhemmend, rauchdicht und selbstschließend sein; der Abstand zu Fahrschachttüren von Feuerwehraufzügen beziehungsweise Türen zu Sicherheitstreppenräumen muss mindestens 3 m betragen.
+  - **9.** Betriebsvorschriften
+  - **9.1** Freihaltung der Rettungswege und Flächen für die Feuerwehr
+  - **9.1.1** Zufahrten und Bewegungsflächen sowie Eingänge für die Feuerwehr müssen ständig frei gehalten werden. Darauf ist dauerhaft und gut sichtbar hinzuweisen.
+  - **9.1.2** Die Rettungswege müssen ständig frei gehalten werden.
+  - **9.1.3** In Vorräumen und notwendigen Treppenräumen dürfen keine Gegenstände abgestellt werden.
+  - **9.2** Brandschutzordnung, Feuerwehrpläne, Flucht- und Rettungswegepläne
+  - **9.2.1** Im Einvernehmen mit der Brandschutzdienststelle ist eine Brandschutzordnung aufzustellen und durch Aushang bekannt zu machen. In der Brandschutzordnung sind insbesondere festzulegen
+    - **1.** die Aufgaben des Brandschutzbeauftragten, sofern nach Nummer 9.3.2 erforderlich,
+    - **2.** die Maßnahmen im Fall eines Brandes,
+    - **3.** die Regelungen über das Verhalten bei einem Brand,
+    - **4.** die Maßnahmen, die zur Rettung von Menschen mit Behinderung erforderlich sind.
+  - **9.2.2** Im Einvernehmen mit der Brandschutzdienststelle sind Feuerwehrpläne anzufertigen und der örtlichen Feuerwehr zur Verfügung zu stellen.
+  - **9.2.3** In jedem Geschoss muss der Flucht- und Rettungswegeplan des jeweiligen Geschosses an allgemein zugänglicher Stelle gut sichtbar ausgehängt werden.
+  - **9.3** Verantwortliche Personen
+  - **9.3.1** Der Eigentümer des Hochhauses ist für die Einhaltung der öffentlich-rechtlichen Vorschriften verantwortlich.
+  - **9.3.2** Der Eigentümer hat einen geeigneten und mit dem Hochhaus und dessen technischen Einrichtungen vertrauten Brandschutzbeauftragten zu bestellen und der Brandschutzdienststelle zu benennen. Der Brandschutzbeauftragte hat die Aufgabe, die Einhaltung des genehmigten Brandschutzkonzeptes und der sich daraus ergebenden Anforderungen an den betrieblichen Brandschutz zu überwachen und dem Eigentümer festgestellte Mängel zu melden. Sätze 1 und 2 gelten nicht für Hochhäuser mit nicht mehr als 30 m Höhe und mit Nutzungseinheiten mit nicht mehr als 200 m² Brutto-Grundfläche über dem ersten Obergeschoss, sofern die Hochhäuser keine Druckbelüftungsanlagen haben.
+  - **9.3.3** Der Eigentümer kann die Verpflichtungen nach Nummer 9.3.1 und 9.3.2 durch schriftliche Vereinbarung auf einen Betreiber übertragen, wenn dieser oder dessen beauftragter Betriebsleiter mit dem Hochhaus und dessen Einrichtungen vertraut ist. Die Verantwortung des Eigentümers bleibt unberührt.
+  - **9.4** Wiederkehrende Prüfungen
+    - Bei Hochhäusern sollen wiederkehrende Prüfungen durchgeführt werden.
+  - **10.** Übergangsvorschrift
+
+- Die Nummern 1 bis 9.3.3 finden keine Anwendung, wenn vor Ablauf des 31. Mai 2019 bei der zuständigen Behörde ein vollständiger Bauantrag eingegangen ist.“
+
+## II.
+
+- Diese Verwaltungsvorschrift tritt am Tag nach der Veröffentlichung in Kraft.
+
+- Dresden, den 9. Mai 2019
+
+- Der Staatsminister des Innern<br/>Prof. Dr. Roland Wöller

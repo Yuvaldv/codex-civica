@@ -25,7 +25,7 @@ generated_by: "pipeline/germany/saxony.py"
 ## II. Bildungsschwerpunkte und Aufgaben
 
 - **1.** Bildungsschwerpunkte
-  - Politische Bildungsarbeit orientiert sich an der Werteordnung des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect) für die Bundesrepublik Deutschland sowie der [Verfassung des Freistaates Sachsen](../../state-laws/germany/sn-3975-verfassung.md). Sie muss in der Lage sein, auf Veränderungen im politischen Meinungsbild der Bevölkerung schnell reagieren zu können. Zu den Schwerpunktbereichen der Tätigkeit der Sächsischen Landeszentrale für politische Bildung gehören insbesondere:
+  - Politische Bildungsarbeit orientiert sich an der Werteordnung des [Grundgesetzes](../../laws/germany/gg.md) für die Bundesrepublik Deutschland sowie der [Verfassung des Freistaates Sachsen](../../state-laws/germany/sn-3975-verfassung.md). Sie muss in der Lage sein, auf Veränderungen im politischen Meinungsbild der Bevölkerung schnell reagieren zu können. Zu den Schwerpunktbereichen der Tätigkeit der Sächsischen Landeszentrale für politische Bildung gehören insbesondere:
   - **a)** Die Vermittlung von Kenntnissen über die staatlichen und gesellschaftlichen Strukturen und über deren Funktion,
   - **b)** Informationen über gesellschaftliche Prozesse, deren Zusammenhänge und Hintergründe,
   - **c)** die Vorbereitung auf zukünftige regionale, nationale, europäische und globale Entwicklungen,

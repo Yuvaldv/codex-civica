@@ -24,7 +24,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## Präambel
 
-- Mit dem Gesetz zur Änderung des Grundgesetzes vom 28. August 2006 wurden die Gesetzgebungszuständigkeiten im Dienstrecht neu geordnet. Die Versorgungslastenteilung bei bund- und länderübergreifenden Dienstherrenwechseln kann nicht mehr bundesgesetzlich geregelt werden. Gleichwohl sind einheitliche Regelungen für eine verursachungsgerechte Verteilung der Versorgungslasten erforderlich, um im Interesse der Mobilität auch in Zukunft an der Einheitlichkeit des Beamtenverhältnisses festzuhalten und einvernehmliche Dienstherrenwechsel zu ermöglichen. Zu diesem Zweck wird dieser Staatsvertrag geschlossen. Das bislang in § 107b des  [Beamtenversorgungsgesetzes](https://www.revosax.sachsen.de/federal_laws/86/redirect) ([BeamtVG](https://www.revosax.sachsen.de/federal_laws/86/redirect) ) und in § 92b des [Soldatenversorgungsgesetzes](https://www.revosax.sachsen.de/federal_laws/361/redirect) ([SVG](https://www.revosax.sachsen.de/federal_laws/361/redirect)) geregelte Erstattungsmodell wird durch ein pauschalierendes Abfindungsmodell ersetzt, wonach die Versorgungsanwartschaften zum Zeitpunkt des Dienstherrenwechsels abgegolten werden.
+- Mit dem Gesetz zur Änderung des Grundgesetzes vom 28. August 2006 wurden die Gesetzgebungszuständigkeiten im Dienstrecht neu geordnet. Die Versorgungslastenteilung bei bund- und länderübergreifenden Dienstherrenwechseln kann nicht mehr bundesgesetzlich geregelt werden. Gleichwohl sind einheitliche Regelungen für eine verursachungsgerechte Verteilung der Versorgungslasten erforderlich, um im Interesse der Mobilität auch in Zukunft an der Einheitlichkeit des Beamtenverhältnisses festzuhalten und einvernehmliche Dienstherrenwechsel zu ermöglichen. Zu diesem Zweck wird dieser Staatsvertrag geschlossen. Das bislang in § 107b des  [Beamtenversorgungsgesetzes](../../laws/germany/beamtvg.md) ([BeamtVG](../../laws/germany/beamtvg.md) ) und in § 92b des [Soldatenversorgungsgesetzes](../../laws/germany/svg_2025.md) ([SVG](../../laws/germany/svg_2025.md)) geregelte Erstattungsmodell wird durch ein pauschalierendes Abfindungsmodell ersetzt, wonach die Versorgungsanwartschaften zum Zeitpunkt des Dienstherrenwechsels abgegolten werden.
 
 ## Abschnitt 1 Allgemeines
 
@@ -83,7 +83,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 9  Ersetzung von § 107b BeamtVG
 
-- ¹§ 107b [BeamtVG](https://www.revosax.sachsen.de/federal_laws/86/redirect) wird durch diesen Staatsvertrag ersetzt. ²Für Erstattungsansprüche, die nach dieser Vorschrift aufgrund eines Dienstherrenwechsels vor Inkrafttreten des Staatsvertrages begründet sind, gelten für die Zeit nach Inkrafttreten des Staatsvertrages ausschließlich die Regelungen der §§ 10 bis 12.
+- ¹§ 107b [BeamtVG](../../laws/germany/beamtvg.md) wird durch diesen Staatsvertrag ersetzt. ²Für Erstattungsansprüche, die nach dieser Vorschrift aufgrund eines Dienstherrenwechsels vor Inkrafttreten des Staatsvertrages begründet sind, gelten für die Zeit nach Inkrafttreten des Staatsvertrages ausschließlich die Regelungen der §§ 10 bis 12.
 
 ### § 10  Laufende Erstattungen nach § 107b BeamtVG
 
@@ -95,30 +95,30 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 11  Dienstherrenwechsel ohne laufende Erstattungen nach § 107b BeamtVG
 
-- **(1)** Ist in Fällen des § 9 der Versorgungsfall nicht vor Inkrafttreten des Staatsvertrages eingetreten, ist anstelle der Erstattung nach § 107b [BeamtVG](https://www.revosax.sachsen.de/federal_laws/86/redirect) von dem oder den zahlungspflichtigen Dienstherren jeweils eine Abfindung an den berechtigten Dienstherrn zu leisten.
+- **(1)** Ist in Fällen des § 9 der Versorgungsfall nicht vor Inkrafttreten des Staatsvertrages eingetreten, ist anstelle der Erstattung nach § 107b [BeamtVG](../../laws/germany/beamtvg.md) von dem oder den zahlungspflichtigen Dienstherren jeweils eine Abfindung an den berechtigten Dienstherrn zu leisten.
 - **(2)** Die Abfindung wird nach §§ 4 bis 6 mit folgenden Maßgaben berechnet:
   - **1.** Abweichend von § 4 Abs. 3 sind die Bezüge nach § 5 bis zum Inkrafttreten des Staatsvertrages entsprechend den linearen Anpassungen beim zahlungspflichtigen Dienstherrn zu dynamisieren.
-  - **2.** Liegen mehrere Dienstherrenwechsel vor, die die Voraussetzungen nach § 107b [BeamtVG](https://www.revosax.sachsen.de/federal_laws/86/redirect) erfüllen, sind abweichend von § 6 die Zeiten bei anderen zahlungspflichtigen Dienstherren nicht zu berücksichtigen.
-  - **3.** Dienstzeiten bei weiteren Dienstherren, die nicht nach § 107b [BeamtVG](https://www.revosax.sachsen.de/federal_laws/86/redirect) zur Erstattung verpflichtet sind, werden den zahlungspflichtigen Dienstherren und dem berechtigten Dienstherrn anteilig zugerechnet (Quotelung); die Aufteilung erfolgt nach dem Verhältnis der Zeiten, die die wechselnde Person bei den zahlungspflichtigen Dienstherren und dem berechtigten Dienstherrn abgeleistet hat; abweichend hiervon werden die Zeiten dem nachfolgenden zahlungspflichtigen Dienstherrn zugerechnet, wenn er die wechselnde Person ohne Zustimmung übernommen hat.
+  - **2.** Liegen mehrere Dienstherrenwechsel vor, die die Voraussetzungen nach § 107b [BeamtVG](../../laws/germany/beamtvg.md) erfüllen, sind abweichend von § 6 die Zeiten bei anderen zahlungspflichtigen Dienstherren nicht zu berücksichtigen.
+  - **3.** Dienstzeiten bei weiteren Dienstherren, die nicht nach § 107b [BeamtVG](../../laws/germany/beamtvg.md) zur Erstattung verpflichtet sind, werden den zahlungspflichtigen Dienstherren und dem berechtigten Dienstherrn anteilig zugerechnet (Quotelung); die Aufteilung erfolgt nach dem Verhältnis der Zeiten, die die wechselnde Person bei den zahlungspflichtigen Dienstherren und dem berechtigten Dienstherrn abgeleistet hat; abweichend hiervon werden die Zeiten dem nachfolgenden zahlungspflichtigen Dienstherrn zugerechnet, wenn er die wechselnde Person ohne Zustimmung übernommen hat.
 - **(3)** ¹Die Abfindung ist innerhalb von sechs Monaten nach Unterrichtung der zahlungspflichtigen Dienstherren über den Eintritt des Versorgungsfalles durch den berechtigten Dienstherrn an diesen zu zahlen. ²Sie kann von jedem zahlungspflichtigen Dienstherrn vor Eintritt des Versorgungsfalles geleistet werden. ³Bei Zahlung vor Eintritt des Versorgungsfalles ist im Rahmen der Quotelung für den berechtigten Dienstherrn die Zeit bis zum Erreichen der für die wechselnde Person gültigen gesetzlichen Altersgrenze nach dessen Recht anzusetzen.
 - **(4)** Der Abfindungsbetrag ist vom Zeitpunkt des Inkrafttretens des Staatsvertrages mit 4,5 % pro Jahr zu verzinsen.
 - **(5)** ¹Die beteiligten Dienstherren unterrichten sich gegenseitig über die für die Abfindung relevanten Umstände. ²§ 7 Abs. 2 sowie § 8 Abs. 1, 3 und 4 gelten entsprechend.
 
 ### § 12  Erneuter Dienstherrenwechsel nach Inkrafttreten des Staatsvertrages
 
-- ¹Erfolgt in Fällen des § 11 nach Inkrafttreten des Staatsvertrages ein weiterer Dienstherrenwechsel, der die Voraussetzungen des § 3 erfüllt, gilt für die nach § 107b [BeamtVG](https://www.revosax.sachsen.de/federal_laws/86/redirect) erstattungspflichtigen Dienstherren § 11 mit der Maßgabe, dass die Abfindung an den aufnehmenden Dienstherrn abweichend von § 11 Abs. 3 Satz 1 innerhalb von sechs Monaten nach Unterrichtung der zahlungspflichtigen Dienstherren über den letzten Dienstherrenwechsel durch den aufnehmenden Dienstherrn an diesen zu leisten ist. ²Die Berechnung der vom letzten abgebenden Dienstherrn zu leistenden Abfindung bestimmt sich nach §§ 4 bis 6 mit der Maßgabe, dass ihm abweichend von § 6 die Zeiten nicht zugerechnet werden, für die eine Abfindung nach Satz 1 geleistet wird; § 11 Abs. 2 Nr. 3 und Abs. 3 Satz 3 gilt entsprechend.
+- ¹Erfolgt in Fällen des § 11 nach Inkrafttreten des Staatsvertrages ein weiterer Dienstherrenwechsel, der die Voraussetzungen des § 3 erfüllt, gilt für die nach § 107b [BeamtVG](../../laws/germany/beamtvg.md) erstattungspflichtigen Dienstherren § 11 mit der Maßgabe, dass die Abfindung an den aufnehmenden Dienstherrn abweichend von § 11 Abs. 3 Satz 1 innerhalb von sechs Monaten nach Unterrichtung der zahlungspflichtigen Dienstherren über den letzten Dienstherrenwechsel durch den aufnehmenden Dienstherrn an diesen zu leisten ist. ²Die Berechnung der vom letzten abgebenden Dienstherrn zu leistenden Abfindung bestimmt sich nach §§ 4 bis 6 mit der Maßgabe, dass ihm abweichend von § 6 die Zeiten nicht zugerechnet werden, für die eine Abfindung nach Satz 1 geleistet wird; § 11 Abs. 2 Nr. 3 und Abs. 3 Satz 3 gilt entsprechend.
 
 ### § 13  Quotelung ohne Erstattungspflicht nach § 107b BeamtVG
 
-- ¹Haben vor Inkrafttreten des Staatsvertrages Dienstherrenwechsel stattgefunden, die die Voraussetzungen des § 107b [BeamtVG](https://www.revosax.sachsen.de/federal_laws/86/redirect) in der jeweiligen Fassung nicht erfüllen, sind abweichend von § 6 die Zeiten, die bei den nicht erstattungspflichtigen Dienstherren abgeleistet wurden, den zur Zahlung eines Abfindungsbetrages verpflichteten Dienstherren und dem berechtigten Dienstherrn entsprechend § 11 Abs. 2 Nr. 3 und Abs. 3 Satz 3 zuzurechnen; dies gilt nicht, wenn die Erstattungspflicht nach § 107b [BeamtVG](https://www.revosax.sachsen.de/federal_laws/86/redirect) an der fehlenden Zustimmung des abgebenden Dienstherrn scheiterte. ²Satz 1 gilt nur für Dienstherrenwechsel, die nach Inkrafttreten des Staatsvertrages bis zum 31. Dezember 2016 erfolgen.
+- ¹Haben vor Inkrafttreten des Staatsvertrages Dienstherrenwechsel stattgefunden, die die Voraussetzungen des § 107b [BeamtVG](../../laws/germany/beamtvg.md) in der jeweiligen Fassung nicht erfüllen, sind abweichend von § 6 die Zeiten, die bei den nicht erstattungspflichtigen Dienstherren abgeleistet wurden, den zur Zahlung eines Abfindungsbetrages verpflichteten Dienstherren und dem berechtigten Dienstherrn entsprechend § 11 Abs. 2 Nr. 3 und Abs. 3 Satz 3 zuzurechnen; dies gilt nicht, wenn die Erstattungspflicht nach § 107b [BeamtVG](../../laws/germany/beamtvg.md) an der fehlenden Zustimmung des abgebenden Dienstherrn scheiterte. ²Satz 1 gilt nur für Dienstherrenwechsel, die nach Inkrafttreten des Staatsvertrages bis zum 31. Dezember 2016 erfolgen.
 
 ### § 14  Entsprechende Anwendung auf § 92b SVG
 
-- Die Regelungen der §§ 9 bis 13 gelten entsprechend für § 92b [SVG](https://www.revosax.sachsen.de/federal_laws/361/redirect).
+- Die Regelungen der §§ 9 bis 13 gelten entsprechend für § 92b [SVG](../../laws/germany/svg_2025.md).
 
 ### § 15  Fortgeltung der § 107c BeamtVG und § 92c SVG
 
-- § 107c [BeamtVG](https://www.revosax.sachsen.de/federal_laws/86/redirect) und § 92c [SVG](https://www.revosax.sachsen.de/federal_laws/361/redirect) in der am 31. August 2006 geltenden Fassung finden weiter Anwendung.
+- § 107c [BeamtVG](../../laws/germany/beamtvg.md) und § 92c [SVG](../../laws/germany/svg_2025.md) in der am 31. August 2006 geltenden Fassung finden weiter Anwendung.
 
 ## Abschnitt 4 Schlussvorschriften
 

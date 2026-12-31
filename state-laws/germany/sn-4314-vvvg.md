@@ -128,7 +128,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 2  Stimmrecht
 
-- **(1)** Stimmberechtigt sind alle Deutschen im Sinne des Artikels 116 Abs. 1 des [Grundgesetzes](https://www.revosax.sachsen.de/federal_laws/215/redirect), die jeweils am Tag der Unterzeichnung des Volksantrages oder Volksbegehrens oder am Abstimmungstag
+- **(1)** Stimmberechtigt sind alle Deutschen im Sinne des Artikels 116 Abs. 1 des [Grundgesetzes](../../laws/germany/gg.md), die jeweils am Tag der Unterzeichnung des Volksantrages oder Volksbegehrens oder am Abstimmungstag
   - **1.** das 18. Lebensjahr vollendet haben,
   - **2.** seit mindestens drei Monaten im Gebiet des Freistaates Sachsen ihre Wohnung, bei mehreren Wohnungen ihre Hauptwohnung, haben oder sich sonst dort gewöhnlich aufhalten, falls sie keine Wohnung in einem anderen Land der Bundesrepublik Deutschland haben, und
   - **3.** nicht nach Absatz 2 vom Stimmrecht ausgeschlossen sind.
@@ -355,7 +355,7 @@ generated_by: "pipeline/germany/saxony.py"
 #### § 32  Stimmberechtigtenverzeichnis und Stimmschein
 
 - **(1)** <sup>1</sup>Zur Durchführung eines Volksentscheids stellen die Gemeinden für jeden Stimmbezirk ein Verzeichnis der Stimmberechtigten auf. <sup>2</sup>Hierfür dürfen Daten des Melderegisters genutzt werden.
-- **(2)** <sup>1</sup>Jede und jeder Stimmberechtigte hat das Recht, an den Werktagen vom 20. bis zum 16. Tag vor der Abstimmung während der allgemeinen Öffnungszeiten die Richtigkeit oder Vollständigkeit der zu ihrer oder seiner Person im Stimmberechtigtenverzeichnis eingetragenen Daten zu überprüfen. <sup>2</sup>Zur Überprüfung der Richtigkeit oder Vollständigkeit der Daten von anderen Personen haben Stimmberechtigte während dieses Zeitraumes nur dann ein Recht auf Einsicht in das Stimmberechtigtenverzeichnis, wenn sie Tatsachen glaubhaft machen, aus denen sich eine Unrichtigkeit oder Unvollständigkeit des Stimmberechtigtenverzeichnisses ergeben kann. <sup>3</sup>Das Recht zur Überprüfung gemäß Satz 2 besteht nicht hinsichtlich der Daten von Stimmberechtigten, für die im Melderegister eine Auskunftssperre gemäß § 51 Abs. 1 des [Bundesmeldegesetzes](https://www.revosax.sachsen.de/federal_laws/931/redirect) ([BMG](https://www.revosax.sachsen.de/federal_laws/931/redirect)) vom 3. Mai 2013 (BGBl. I S. 1084), in der jeweils geltenden Fassung, eingetragen ist.
+- **(2)** <sup>1</sup>Jede und jeder Stimmberechtigte hat das Recht, an den Werktagen vom 20. bis zum 16. Tag vor der Abstimmung während der allgemeinen Öffnungszeiten die Richtigkeit oder Vollständigkeit der zu ihrer oder seiner Person im Stimmberechtigtenverzeichnis eingetragenen Daten zu überprüfen. <sup>2</sup>Zur Überprüfung der Richtigkeit oder Vollständigkeit der Daten von anderen Personen haben Stimmberechtigte während dieses Zeitraumes nur dann ein Recht auf Einsicht in das Stimmberechtigtenverzeichnis, wenn sie Tatsachen glaubhaft machen, aus denen sich eine Unrichtigkeit oder Unvollständigkeit des Stimmberechtigtenverzeichnisses ergeben kann. <sup>3</sup>Das Recht zur Überprüfung gemäß Satz 2 besteht nicht hinsichtlich der Daten von Stimmberechtigten, für die im Melderegister eine Auskunftssperre gemäß § 51 Abs. 1 des [Bundesmeldegesetzes](../../laws/germany/bmg.md) ([BMG](../../laws/germany/bmg.md)) vom 3. Mai 2013 (BGBl. I S. 1084), in der jeweils geltenden Fassung, eingetragen ist.
 - **(3)** Eine Stimmberechtigte oder ein Stimmberechtigter, die oder der verhindert ist, in dem Stimmbezirk abzustimmen, in dessen Stimmberechtigtenverzeichnis sie oder er eingetragen ist, oder die oder der aus einem von ihr oder ihm nicht zu vertretenden Grund in das Stimmberechtigtenverzeichnis nicht eingetragen worden ist, erhält auf Antrag einen Stimmschein.<sup>34</sup>
 
 #### § 33  Stimmzettel
@@ -393,7 +393,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **1.** ihren oder seinen Stimmschein und
   - **2.** in dem besonders verschlossenen Abstimmungsumschlag ihren oder seinen Stimmzettel
 - so rechtzeitig zu übersenden, dass der Abstimmungsbrief spätestens am Abstimmungstag bis zum Ende der Abstimmungszeit eingeht. <sup>2</sup>§ 36 Absatz 2 und 3 findet entsprechende Anwendung.
-- **(2)** <sup>1</sup>Auf dem Stimmschein hat die oder der Abstimmende oder die Person ihres oder seines Vertrauens gegenüber der Kreisabstimmungsleiterin oder dem Kreisabstimmungsleiter an Eides Statt zu versichern, dass der Stimmzettel persönlich oder gemäß dem erklärten Willen der oder des Stimmberechtigten gekennzeichnet worden ist. <sup>2</sup>Die Kreisabstimmungsleiterin oder der Kreisabstimmungsleiter ist zur Abnahme einer solchen Versicherung an Eides Statt zuständig und gilt als Behörde im Sinne des § 156 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect).
+- **(2)** <sup>1</sup>Auf dem Stimmschein hat die oder der Abstimmende oder die Person ihres oder seines Vertrauens gegenüber der Kreisabstimmungsleiterin oder dem Kreisabstimmungsleiter an Eides Statt zu versichern, dass der Stimmzettel persönlich oder gemäß dem erklärten Willen der oder des Stimmberechtigten gekennzeichnet worden ist. <sup>2</sup>Die Kreisabstimmungsleiterin oder der Kreisabstimmungsleiter ist zur Abnahme einer solchen Versicherung an Eides Statt zuständig und gilt als Behörde im Sinne des § 156 des [Strafgesetzbuchs](../../laws/germany/stgb.md).
 - **(3)** Im Fall einer Anordnung der Kreisabstimmungsleiterin oder des Kreisabstimmungsleiters nach § 30 Absatz 2 tritt an deren oder dessen Stelle in Absatz 1 Satz 1 und Absatz 2 die Gemeinde, bei der der zuständige Briefabstimmungsvorstand bestellt ist.<sup>39</sup>
 
 ### Abschnitt 3 Ermittlung, Feststellung und Bekanntgabe des Abstimmungsergebnisses
@@ -444,7 +444,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(1)** <sup>1</sup>Die Landtagspräsidentin oder der Landtagspräsident prüft die Vorbereitung und Durchführung des Volksentscheids. <sup>2</sup>Sie oder er gibt das Ergebnis der Prüfung der Vertrauensperson, der stellvertretenden Vertrauensperson, den Mitgliedern des Landtages, der Staatsregierung und der Landesabstimmungsleiterin oder dem Landesabstimmungsleiter bekannt.
 - **(2)** Ein Volksentscheid ist insoweit für ungültig zu erklären, als sein Erfolg (§ 42) dadurch beeinflusst worden sein kann, dass
   - **1.** bei der Vorbereitung oder Durchführung des Volksentscheids zwingende Vorschriften dieses Gesetzes oder der Verordnung zu diesem Gesetz unbeachtet geblieben oder unrichtig angewendet worden sind <br/> oder
-  - **2.** in bezug auf die Volksabstimmung vollendete Vergehen im Sinne der §§ 107, 107 a, 107 b, 107 c, 108, 108 a oder 108 b in Verbindung mit 108 d oder im Sinne des § 240 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) begangen worden sind.<sup>43</sup>
+  - **2.** in bezug auf die Volksabstimmung vollendete Vergehen im Sinne der §§ 107, 107 a, 107 b, 107 c, 108, 108 a oder 108 b in Verbindung mit 108 d oder im Sinne des § 240 des [Strafgesetzbuchs](../../laws/germany/stgb.md) begangen worden sind.<sup>43</sup>
 
 #### § 44  Beschwerde zum Verfassungsgerichtshof
 
@@ -531,7 +531,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **1.** entgegen § 30c ein Ehrenamt ablehnt oder sich ohne genügende Entschuldigung den Pflichten eines solchen entzieht oder
   - **2.** entgegen § 35 Abs. 2 ein Ergebnis einer Abstimmungsbefragung veröffentlicht.
 - **(2)** Die Ordnungswidrigkeit nach Absatz 1 Nr. 1 kann mit einer Geldbuße bis zu 500 EUR, die Ordnungswidrigkeit nach Absatz 1 Nr. 2 mit einer Geldbuße bis zu 50 000 EUR geahndet werden.
-- **(3)** Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des [Gesetzes über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect) ist
+- **(3)** Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des [Gesetzes über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md) ist
   - **1.** bei Ordnungswidrigkeiten nach Absatz 1 Nummer 1
     - **a)** die Kreisabstimmungsleiterin oder der Kreisabstimmungsleiter, wenn eine Stimmberechtigte oder ein Stimmberechtigter das Amt einer Stimmbezirksvorsteherin oder eines Stimmbezirksvorstehers, einer Briefabstimmungsvorsteherin oder eines Briefabstimmungsvorstehers, einer stellvertretenden Stimmbezirksvorsteherin oder eines stellvertretenden Stimmbezirksvorstehers oder einer Beisitzerin oder eines Beisitzers im Stimmbezirksvorstand oder Kreisabstimmungsausschuss,
     - **b)** die Landesabstimmungsleiterin oder der Landesabstimmungsleiter, wenn eine Stimmberechtigte oder ein Stimmberechtigter das Amt einer Beisitzerin oder eines Beisitzers im Landesabstimmungsausschuss

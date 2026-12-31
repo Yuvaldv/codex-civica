@@ -18,15 +18,15 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Vom 5. Januar 2009
 
-- Aufgrund von § 4 Abs. 6 Satz 2, § 6 Abs. 7 Satz 2, § 13 Abs. 4 Satz 2, auch in Verbindung mit § 14 Nr. 3, und § 22 Abs. 1 Satz 3 des [Börsengesetzes](https://www.revosax.sachsen.de/federal_laws/592/redirect) ([BörsG](https://www.revosax.sachsen.de/federal_laws/592/redirect)) vom 16. Juli 2007 (BGBl. I S. 1330, 1351), das durch Artikel 11 des Gesetzes vom 21. Dezember 2007 (BGBl. I S. 3089, 3137) geändert worden ist, wird verordnet:
+- Aufgrund von § 4 Abs. 6 Satz 2, § 6 Abs. 7 Satz 2, § 13 Abs. 4 Satz 2, auch in Verbindung mit § 14 Nr. 3, und § 22 Abs. 1 Satz 3 des [Börsengesetzes](../../laws/germany/b_rsg_2007.md) ([BörsG](../../laws/germany/b_rsg_2007.md)) vom 16. Juli 2007 (BGBl. I S. 1330, 1351), das durch Artikel 11 des Gesetzes vom 21. Dezember 2007 (BGBl. I S. 3089, 3137) geändert worden ist, wird verordnet:
 
 ### § 1  Übertragung von Ermächtigungen
 
-- Die nachstehenden Ermächtigungen zum Erlass von Rechtsverordnungen werden im Umfang ihrer jeweils geltenden Fassung auf das Staatsministerium für Wirtschaft und Arbeit als Börsenaufsichtsbehörde nach § 3 Abs. 1 Satz 1 [BörsG](https://www.revosax.sachsen.de/federal_laws/592/redirect) übertragen:
-  - **1.** die Ermächtigung nach § 4 Abs. 6 Satz 1 [BörsG](https://www.revosax.sachsen.de/federal_laws/592/redirect),
-  - **2.** die Ermächtigung nach § 6 Abs. 7 Satz 1 [BörsG](https://www.revosax.sachsen.de/federal_laws/592/redirect),
-  - **3.** die Ermächtigung nach § 13 Abs. 4 Satz 1, 3 und 4, auch in Verbindung mit § 14 Nr. 3 [BörsG](https://www.revosax.sachsen.de/federal_laws/592/redirect), sowie
-  - **4.** die Ermächtigung nach § 22 Abs. 1 Satz 1 und 2 [BörsG](https://www.revosax.sachsen.de/federal_laws/592/redirect).
+- Die nachstehenden Ermächtigungen zum Erlass von Rechtsverordnungen werden im Umfang ihrer jeweils geltenden Fassung auf das Staatsministerium für Wirtschaft und Arbeit als Börsenaufsichtsbehörde nach § 3 Abs. 1 Satz 1 [BörsG](../../laws/germany/b_rsg_2007.md) übertragen:
+  - **1.** die Ermächtigung nach § 4 Abs. 6 Satz 1 [BörsG](../../laws/germany/b_rsg_2007.md),
+  - **2.** die Ermächtigung nach § 6 Abs. 7 Satz 1 [BörsG](../../laws/germany/b_rsg_2007.md),
+  - **3.** die Ermächtigung nach § 13 Abs. 4 Satz 1, 3 und 4, auch in Verbindung mit § 14 Nr. 3 [BörsG](../../laws/germany/b_rsg_2007.md), sowie
+  - **4.** die Ermächtigung nach § 22 Abs. 1 Satz 1 und 2 [BörsG](../../laws/germany/b_rsg_2007.md).
 
 ### § 2  Inkrafttreten und Außerkrafttreten
 

@@ -36,7 +36,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **(2)** Wahlen zum Sächsischen Landtag sind im Wahlprüfungsverfahren ganz oder teilweise für ungültig zu erklären, wenn die Verteilung der Abgeordnetensitze dadurch beeinflusst worden sein kann, dass
   - **a)** bei der Vorbereitung oder Durchführung der Wahl zwingende Vorschriften des Gesetzes über die Wahlen zum Sächsischen Landtag oder der Landeswahlordnung unbeachtet geblieben oder unrichtig angewendet worden sind oder
   - **b)** fehlerhafte Entscheidungen der Wahlorgane bei der Zulassung oder Zurückweisung von Wahlvorschlägen oder bei der Feststellung des Wahlergebnisses ergangen sind oder
-  - **c)** Wahlbewerberinnen, Wahlbewerber oder Dritte sich bei der Wahl eines vollendeten Vergehens im Sinne der §§ 107, 107a, 107b, 107c, 108, 108a, 108b, 108d Satz 2 oder 240 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) schuldig gemacht haben.
+  - **c)** Wahlbewerberinnen, Wahlbewerber oder Dritte sich bei der Wahl eines vollendeten Vergehens im Sinne der §§ 107, 107a, 107b, 107c, 108, 108a, 108b, 108d Satz 2 oder 240 des [Strafgesetzbuchs](../../laws/germany/stgb.md) schuldig gemacht haben.
 - **(3)** Soweit eine Wahl für ungültig erklärt wird, sind die Folgerungen festzustellen, die sich daraus ergeben.
 
 ### § 2 Einspruch, Einspruchsfrist
@@ -86,7 +86,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 8 Mündliche Verhandlung
 
-- **(1)** <sup>1</sup>Die mündliche Verhandlung findet öffentlich statt; §§ 171b, 172 des [Gerichtsverfassungsgesetzes](https://www.revosax.sachsen.de/federal_laws/218/redirect) sind entsprechend anzuwenden. <sup>2</sup>Zu Beginn der mündlichen Verhandlung trägt die Berichterstatterin oder der Berichterstatter den Sachverhalt vor und berichtet über das Ergebnis der Vorprüfung. <sup>3</sup>Sodann erhalten auf Verlangen die Einspruchsführerin oder der Einspruchsführer, die oder der Bevollmächtigte, die sonstigen Beteiligten und die oder der betroffene Abgeordnete das Wort.
+- **(1)** <sup>1</sup>Die mündliche Verhandlung findet öffentlich statt; §§ 171b, 172 des [Gerichtsverfassungsgesetzes](../../laws/germany/gvg.md) sind entsprechend anzuwenden. <sup>2</sup>Zu Beginn der mündlichen Verhandlung trägt die Berichterstatterin oder der Berichterstatter den Sachverhalt vor und berichtet über das Ergebnis der Vorprüfung. <sup>3</sup>Sodann erhalten auf Verlangen die Einspruchsführerin oder der Einspruchsführer, die oder der Bevollmächtigte, die sonstigen Beteiligten und die oder der betroffene Abgeordnete das Wort.
 - **(2)** <sup>1</sup>Geladene Zeuginnen oder Zeugen und Sachverständige sind erforderlichenfalls zu hören und, falls der Wahlprüfungsausschuss dies für geboten hält, zu vereidigen. <sup>2</sup>Als Zeuginnen oder Zeugen können auch Beteiligte vernommen werden. <sup>3</sup>Ihre Vereidung ist ausgeschlossen. <sup>4</sup>Die Beteiligten haben das Recht, Zeuginnen oder Zeugen und Sachverständigen durch die oder den Vorsitzenden sachdienliche Fragen vorlegen zu lassen. <sup>5</sup>Nach Abschluss einer etwaigen Beweisaufnahme ist den Beteiligten Gelegenheit zu Ausführungen zu geben. <sup>6</sup>Das Schlusswort gebührt der Einspruchsführerin oder dem Einspruchsführer oder deren oder dessen Bevollmächtigten.
 - **(3)** Über die mündliche Verhandlung ist eine von der oder dem Vorsitzenden zu unterzeichnende Niederschrift aufzunehmen, in der der wesentliche Inhalt der Aussagen der Zeuginnen, Zeugen und Sachverständigen wiederzugeben ist.
 

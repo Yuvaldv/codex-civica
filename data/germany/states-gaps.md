@@ -5,7 +5,7 @@ Written by pipeline/germany/states_convert.py.
 ## Bayern: 0
 
 
-## Sachsen: 1533
+## Sachsen: 2771
 
 - Änderung des Sächsisches Personalvertretungsgesetzes (https://www.revosax.sachsen.de/vorschrift/1003): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Sächsischen Gesetzes über kommunale Zusammenarbeit (https://www.revosax.sachsen.de/vorschrift/1009): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
@@ -589,17 +589,84 @@ Written by pipeline/germany/states_convert.py.
 - Änderung des Sächsischen Hochschulfreiheitsgesetzes (https://www.revosax.sachsen.de/vorschrift/13894): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Universitätsklinika-Gesetzes (https://www.revosax.sachsen.de/vorschrift/13895): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Sächsischen Frauenförderungsgesetzes (https://www.revosax.sachsen.de/vorschrift/13896): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes über kommunale Zusammenarbeit (https://www.revosax.sachsen.de/vorschrift/13911): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über kommunale Zusammenarbeit (https://www.revosax.sachsen.de/vorschrift/13912): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Verwaltungsorganisationsgesetzes (https://www.revosax.sachsen.de/vorschrift/13934): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes über den Brandschutz, Rettungsdienst und Katastrophenschutz (https://www.revosax.sachsen.de/vorschrift/13935): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Bekanntmachung des Staatsbetriebes Sachsenforst nach § 2 der Sächsischen Jagdverordnung (SächsJagdVO) (https://www.revosax.sachsen.de/vorschrift/13941-Bek-nach-2-SaechsJagdVO): außer Kraft seit Ablauf des 2019-03-31
+- Achte Richtlinie des Sächsischen Staatsministeriums für Soziales und Verbraucherschutz zur Änderung der Richtlinie zur Gewährung von Zuschüssen an die Sächsische Tierseuchenkasse (https://www.revosax.sachsen.de/vorschrift/13942-Aend-RL-Zuschuessen-an-die-Saechsische-Tierseuchenkasse): außer Kraft seit Ablauf des 2019-09-20
+- Änderung der Verordnung über den elektronischen Rechtsverkehr in Sachsen (https://www.revosax.sachsen.de/vorschrift/13948): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Verordnung über die grundbuchmäßige Behandlung von Bergwerkseigentum (https://www.revosax.sachsen.de/vorschrift/13949): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Wiederaufbaubegleitgesetz (https://www.revosax.sachsen.de/vorschrift/13958-Wiederaufbaubegleitgesetz): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
+- Änderung des Sächsischen Wassergesetzes (https://www.revosax.sachsen.de/vorschrift/13959): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Naturschutzgesetzes (https://www.revosax.sachsen.de/vorschrift/13960): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Straßengesetzes (https://www.revosax.sachsen.de/vorschrift/13961): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Denkmalschutzgesetzes (https://www.revosax.sachsen.de/vorschrift/13962): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Gemeindeordnung für den Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/13964): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Bauordnung (https://www.revosax.sachsen.de/vorschrift/13969): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Zustimmung zum Abkommen zur zweiten Änderung des Abkommens über das Deutsche Institut für Bautechnik (https://www.revosax.sachsen.de/vorschrift/13971): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Bauprodukten- und Bauartenverordnung (https://www.revosax.sachsen.de/vorschrift/13973): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Heilberufekammergesetzes (https://www.revosax.sachsen.de/vorschrift/13978): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über den öffentlichen Gesundheitsdienst (https://www.revosax.sachsen.de/vorschrift/13979): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Hebammengesetzes (https://www.revosax.sachsen.de/vorschrift/13980): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Schulgesetzes für den Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/14010): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Heilberufezuständigkeitsgesetzes (https://www.revosax.sachsen.de/vorschrift/14015): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Weiterbildungsgesetzes Gesundheitsfachberufe (https://www.revosax.sachsen.de/vorschrift/14016): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Verordnung über Öffentlich bestellte Vermessungsingenieure (https://www.revosax.sachsen.de/vorschrift/14019): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Zweiten Sächsischen Vermessungskostenverordnung (https://www.revosax.sachsen.de/vorschrift/14020): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - VwV BBiG-Entschädigung GeoSN (https://www.revosax.sachsen.de/vorschrift/14023-VwV-BBiG-Entschaedigung-GeoSN): außer Kraft seit Ablauf des 2019-10-05
+- Vierte Verordnung des Sächsischen Staatsministeriums für Wissenschaft und Kunst zur Änderung der Sächsischen Studienplatzvergabeverordnung (https://www.revosax.sachsen.de/vorschrift/14025-Aend-SaechsStudPlVergabeVO): außer Kraft seit Ablauf des 2020-06-30
+- Änderung der Sächsischen Kommunalabwasserverordnung (https://www.revosax.sachsen.de/vorschrift/14029): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Verordnung über bautechnische Prüfungen von wasserwirtschaftlichen Anlagen (https://www.revosax.sachsen.de/vorschrift/14030): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Verordnung über Schutzbestimmungen und Ausgleichsleistungen für erhöhte Aufwendungen der Land- und Forstwirtschaft in Wasserschutzgebieten (https://www.revosax.sachsen.de/vorschrift/14031): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Badegewässer-Verordnung (https://www.revosax.sachsen.de/vorschrift/14032): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Heilquellenverordnung (https://www.revosax.sachsen.de/vorschrift/14033): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Förderzuständigkeitsverordnung Umwelt/Landwirtschaft (https://www.revosax.sachsen.de/vorschrift/14034): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Dritte Bekanntmachung des Sächsischen Staatsministeriums für Soziales und Verbraucherschutz zur Änderung der Bekanntmachung zur Durchführung eines Sächsischen Arbeitsmarktprogramms zur Beschäftigungsförderung schwerbehinderter Menschen aus Mitteln der Ausgleichsabgabe des KSV Sachsen ab dem 1. Januar 2011 (https://www.revosax.sachsen.de/vorschrift/14036-Aend-Bek-Arbeitsmarktprogramm-schwerbehinderter-Menschen): außer Kraft seit Ablauf des 2019-12-31
+- Änderung des Sächsischen Privatrundfunkgesetzes (https://www.revosax.sachsen.de/vorschrift/14045): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes zur Durchführung des Staatsvertrages über den Rundfunk im vereinten Deutschland (https://www.revosax.sachsen.de/vorschrift/14046): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Sechstes Gesetz zur Änderung des Sächsischen Wahlgesetzes (https://www.revosax.sachsen.de/vorschrift/14047-Aend-SaechsWahlG): außer Kraft seit Ablauf des 2023-08-28
+- Änderung des Gesetzes über die Errichtung der Sächsischen Anstalt für kommunale Datenverarbeitung (https://www.revosax.sachsen.de/vorschrift/14050): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Ordnungswidrigkeitengesetzes (https://www.revosax.sachsen.de/vorschrift/14051): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Wahlgesetzes (https://www.revosax.sachsen.de/vorschrift/14053): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Kommunalwahlgesetzes (https://www.revosax.sachsen.de/vorschrift/14054): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über Volksantrag, Volksbegehren und Volksentscheid (https://www.revosax.sachsen.de/vorschrift/14055): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Früherkennungsdurchführungsgesetzes (https://www.revosax.sachsen.de/vorschrift/14057): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über die Errichtung der Sächsischen Anstalt für kommunale Datenverarbeitung (https://www.revosax.sachsen.de/vorschrift/14075): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Verordnung zur Beleihung privater Kontrollstellen nach dem Öko-Landbaugesetz (https://www.revosax.sachsen.de/vorschrift/14078): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Abendgymnasien- und Kollegverordnung (https://www.revosax.sachsen.de/vorschrift/14084): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Umweltinformationsgesetzes (https://www.revosax.sachsen.de/vorschrift/14085): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Gymnasien (https://www.revosax.sachsen.de/vorschrift/14086): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes über die Hilfen und die Unterbringung bei psychischen Krankheiten (https://www.revosax.sachsen.de/vorschrift/14097): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Gesetzes über den öffentlichen Gesundheitsdienst im Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/1410): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Richtlinie des Sächsischen Staatsministeriums des Innern zur Förderung der energetischen Sanierung von Wohnraum (https://www.revosax.sachsen.de/vorschrift/14121): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Richtlinie des Sächsischen Staatsministeriums des Innern zur Förderung von Wohnraumanpassungen für generationenübergreifendes Wohnen (https://www.revosax.sachsen.de/vorschrift/14122): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Verordnung des Sächsischen Staatsministeriums für Soziales und Verbraucherschutz zur Durchführung des Sächsischen Betreuungs- und Wohnqualitätsgesetzes (https://www.revosax.sachsen.de/vorschrift/14128-SaechsBeWoGDVO): außer Kraft seit Ablauf des 2025-01-10
+- Änderung der Ernennungsverordnung (https://www.revosax.sachsen.de/vorschrift/14143): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Urlaubs-, Mutterschutz- und Elternzeitverordnung (https://www.revosax.sachsen.de/vorschrift/14144): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Beurteilungsverordnung (https://www.revosax.sachsen.de/vorschrift/14145): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Verordnung des Sächsischen Staatsministeriums des Innern zur Ausgestaltung des öffentlich-rechtlichen Ausbildungsverhältnisses (https://www.revosax.sachsen.de/vorschrift/14148): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Hochschulleistungsbezügeverordnung-SMI (https://www.revosax.sachsen.de/vorschrift/14149): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Verordnung des Sächsischen Staatsministeriums des Innern über Dienstaufwandsentschädigungen für kommunale Wahlbeamte (https://www.revosax.sachsen.de/vorschrift/14150): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Jugendarbeitsschutzverordnung (https://www.revosax.sachsen.de/vorschrift/14151): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Trennungsgeldverordnung (https://www.revosax.sachsen.de/vorschrift/14152): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Generationenfonds-Zuführungsverordnung (https://www.revosax.sachsen.de/vorschrift/14155): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Ausbildungs- und Prüfungsordnung für Juristen des Freistaates Sachsen (https://www.revosax.sachsen.de/vorschrift/14158): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Hochschulleistungsbezügeverordnung (https://www.revosax.sachsen.de/vorschrift/14160): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Hochschulnebentätigkeitsverordnung (https://www.revosax.sachsen.de/vorschrift/14161): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Verordnung der Sächsischen Staatsregierung über die Schiedsstelle gemäß § 81 Abs. 2 SGB XII (https://www.revosax.sachsen.de/vorschrift/14162): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Naturschutzbeiratsverordnung (https://www.revosax.sachsen.de/vorschrift/14164): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Verordnung des Sächsischen Staatsministeriums für Umwelt und Landwirtschaft über den Naturschutzdienst (https://www.revosax.sachsen.de/vorschrift/14165): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Durchführungsverordnung zur SächsBO (https://www.revosax.sachsen.de/vorschrift/14179): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Versammlungsstättenverordnung (https://www.revosax.sachsen.de/vorschrift/14180): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Verordnung über die Prüfung technischer Anlagen und Einrichtungen nach Bauordnungsrecht (https://www.revosax.sachsen.de/vorschrift/14181): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Förderrichtlinie Ländliche Entwicklung (https://www.revosax.sachsen.de/vorschrift/14205-Foerderrichtlinie-Laendliche-Entwicklung): außer Kraft seit Ablauf des 2025-07-03
 - Förderrichtlinie LEADER (https://www.revosax.sachsen.de/vorschrift/14206-Foerderrichtlinie-LEADER): außer Kraft seit Ablauf des 2024-12-31
 - Gesetz zur Änderung des Eingliederungsgesetzes Leipzig (https://www.revosax.sachsen.de/vorschrift/1433-Aend-Eingliederungsgesetz-Leipzig): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
 - Änderung des Sächsischen Polizeifachhochschulgesetzes (https://www.revosax.sachsen.de/vorschrift/1436): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Sächsischen Integrationsgesetzes (https://www.revosax.sachsen.de/vorschrift/1444): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Sächsischen Kommunalabgabengesetzes (https://www.revosax.sachsen.de/vorschrift/1446): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Heilberufekammergesetzes (https://www.revosax.sachsen.de/vorschrift/14541): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Gesetzes über den Kommunalen Versorgungsverband Sachsen (https://www.revosax.sachsen.de/vorschrift/1456): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Rundfunkfinanzierungsstaatsvertrages (https://www.revosax.sachsen.de/vorschrift/1458): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Gesetz zur Änderung des Sächsischen Gesetzes zum Staatsvertrag über Mediendienste und zur Änderung rundfunkrechtlicher Vorschriften im Freistaat Sachsen sowie zur Änderung des Gesetzes über den privaten Rundfunk und neue Medien in Sachsen (https://www.revosax.sachsen.de/vorschrift/1461-Aend-ZustimmungsG-StV-Mediendienste-und-SaechsPRG): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
@@ -613,8 +680,10 @@ Written by pipeline/germany/states_convert.py.
 - Sächsische Archivgebührenverordnung (https://www.revosax.sachsen.de/vorschrift/1496-Saechsische-Archivgebuehrenverordnung): außer Kraft seit Ablauf des 2022-10-12
 - Gesetz zur Änderung des Sächsischen Ausführungsgesetzes zum Abwasserabgabengesetz (https://www.revosax.sachsen.de/vorschrift/1500-Aend-SaechsAbwAG): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
 - Verordnung des Sächsischen Staatsministeriums der Justiz zur Änderung der Verordnung über das maschinell geführte Grundbuch sowie der Verordnung über Einführung und Führung des maschinell geführten Handels-, Genossenschafts-, Partnerschafts- und Vereinsregisters (https://www.revosax.sachsen.de/vorschrift/1505-Verordnung-zur-Aend-der-Verordnung-ueber-maschinell-gefuehrte-Grundbuch-sowie-Verordnung-ueber-Einfuehrung-und-Fuehrung-des-m): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
+- Verwaltungsvorschrift der Sächsischen Staatsregierung zur Änderung der VwV Informationssicherheit (https://www.revosax.sachsen.de/vorschrift/15116-Aend-VwV-Informationssicherheit): außer Kraft seit Ablauf des 2019-12-31
 - Zweite Verordnung des Sächsischen Staatsministeriums der Finanzen zur Änderung der Verordnung zum Sächsischen Reisekostengesetz (https://www.revosax.sachsen.de/vorschrift/1528-2-Aend-VO-zum-Reisekostengesetz): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
 - Änderung des ZDF-Staatsvertrages (https://www.revosax.sachsen.de/vorschrift/1529-Aend-ZDF-StV): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
+- Richtlinie des Sächsischen Staatsministeriums für Wissenschaft und Kunst zur Änderung der Förderrichtlinie Kunst und Kultur (https://www.revosax.sachsen.de/vorschrift/15304-Aend-FoerdRL-K-K): außer Kraft seit Ablauf des 2019-04-04
 - Änderung des Deutschlandradio-Staatsvertrages (https://www.revosax.sachsen.de/vorschrift/1533): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung der Sächsischen Haushaltsordnung (https://www.revosax.sachsen.de/vorschrift/1536): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Sächsischen Ausführungsgesetzes zum Abwasserabgabengesetz (https://www.revosax.sachsen.de/vorschrift/1539): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
@@ -626,9 +695,45 @@ Written by pipeline/germany/states_convert.py.
 - Änderung des Sächsischen Frauenförderungsgesetzes (https://www.revosax.sachsen.de/vorschrift/1589): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Sächsischen Gesetzes zur Ausführung des Sozialgesetzbuches (https://www.revosax.sachsen.de/vorschrift/1590): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Gesetzes über den privaten Rundfunk und neue Medien in Sachsen (https://www.revosax.sachsen.de/vorschrift/1600): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes zur Ausführung des Bundesmeldegesetzes und zur Änderung weiterer Gesetze (https://www.revosax.sachsen.de/vorschrift/16012): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Finanzamts- und Rechenzentrums-Zuständigkeitsverordnung (https://www.revosax.sachsen.de/vorschrift/16016): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderung der Finanzamts- und Rechenzentrums-Zuständigkeitsverordnung (https://www.revosax.sachsen.de/vorschrift/16017): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Haushaltsordnung (https://www.revosax.sachsen.de/vorschrift/16029): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Verwaltungsorganisationsgesetzes (https://www.revosax.sachsen.de/vorschrift/16030): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Besoldungsgesetzes (https://www.revosax.sachsen.de/vorschrift/16031): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Waldgesetzes für den Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/16033): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Ganztagsangebotsgesetzes (https://www.revosax.sachsen.de/vorschrift/16034): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über Kindertageseinrichtungen (https://www.revosax.sachsen.de/vorschrift/16035): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Flüchtlingsaufnahmegesetzes (https://www.revosax.sachsen.de/vorschrift/16036): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Landeserziehungsgeldgesetzes (https://www.revosax.sachsen.de/vorschrift/16038): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Hochschulfreiheitsgesetzes (https://www.revosax.sachsen.de/vorschrift/16039): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes zur Errichtung der Sächsischen Aufbaubank – Förderbank – (https://www.revosax.sachsen.de/vorschrift/16040): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Förderfondsgesetzes (https://www.revosax.sachsen.de/vorschrift/16041): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes zur Finanzierung des Ausbildungsverkehrs im Öffentlichen Personennahverkehr (https://www.revosax.sachsen.de/vorschrift/16042): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Landesseilbahngesetzes (https://www.revosax.sachsen.de/vorschrift/16044): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Gemeindeordnung für den Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/16046): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Landkreisordnung für den Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/16047): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes über den Brandschutz, Rettungsdienst und Katastrophenschutz (https://www.revosax.sachsen.de/vorschrift/16048): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über die Rechtsverhältnisse der Mitglieder des Sächsischen Landtages (https://www.revosax.sachsen.de/vorschrift/16049): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Wassergesetzes (https://www.revosax.sachsen.de/vorschrift/16050): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes zur Durchführung des Staatsvertrages über den Rundfunk im vereinten Deutschland (https://www.revosax.sachsen.de/vorschrift/16051): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Privatrundfunkgesetzes (https://www.revosax.sachsen.de/vorschrift/16052): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes über Naturschutz und Landschaftspflege (https://www.revosax.sachsen.de/vorschrift/16053): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Verwaltungsvorschrift des Sächsischen Staatsministeriums des Innern zur Änderung der VwV Polizeiorganisation (https://www.revosax.sachsen.de/vorschrift/16056-Aend-VwV-Polizeiorganisation): außer Kraft seit Ablauf des 2020-05-31
+- Änderung des Sächsischen Besoldungsgesetzes (https://www.revosax.sachsen.de/vorschrift/16082): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderung des Sächsischen Besoldungsgesetzes (https://www.revosax.sachsen.de/vorschrift/16083): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Beamtenversorgungsgesetzes (https://www.revosax.sachsen.de/vorschrift/16084): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderung des Sächsischen Beamtenversorgungsgesetzes (https://www.revosax.sachsen.de/vorschrift/16085): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Förderzuständigkeitsverordnung SMI (https://www.revosax.sachsen.de/vorschrift/16088): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Förderzuständigkeitsverordnung SMK (https://www.revosax.sachsen.de/vorschrift/16089): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Zweite Verordnung des Sächsischen Staatsministeriums der Justiz zur Änderung der Ausbildungs- und Prüfungsordnung für Juristen des Freistaates Sachsen (https://www.revosax.sachsen.de/vorschrift/1612-Aend-SaechsJAPO): außer Kraft seit Ablauf des 2021-10-08
 - Verwaltungsvorschrift des Sächsischen Staatsministeriums des Innern zur Änderung der VwV-Zusatzleistungen (https://www.revosax.sachsen.de/vorschrift/1617-Aend-VwV-Zusatzleistungen): außer Kraft seit Ablauf des 2021-05-27
+- Sechste Verordnung des Sächsischen Staatsministeriums der Justiz zur Änderung der Ausbildungs- und Prüfungsordnung für Juristen des Freistaates Sachsen (https://www.revosax.sachsen.de/vorschrift/16222-Aend-SaechsJAPO): außer Kraft seit Ablauf des 2021-10-08
+- Änderung der Sächsischen Auslandsreisekostenverordnung (https://www.revosax.sachsen.de/vorschrift/16224): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Förderrichtlinie SchulInfra (https://www.revosax.sachsen.de/vorschrift/16235-Foerderrichtlinie-SchulInfra): außer Kraft seit Ablauf des 2020-10-16
+- Richtlinie des Sächsischen Staatsministeriums für Umwelt und Landwirtschaft zur Änderung der Förderrichtlinie LEADER (https://www.revosax.sachsen.de/vorschrift/16246-Aend-FRL-LEADER): außer Kraft seit Ablauf des 2023-08-03
+- Änderung der Verordnung über die Betreuung von Schülern an Förderschulen (https://www.revosax.sachsen.de/vorschrift/16267): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Kindertageseinrichtungen- Finanzierungsverordnung (https://www.revosax.sachsen.de/vorschrift/16268): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Gesetzes über Kindertageseinrichtungen (https://www.revosax.sachsen.de/vorschrift/1628): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Zweiten Gesetzes zur Änderung des Polizeigesetzes des Freistaates Sachsen (https://www.revosax.sachsen.de/vorschrift/1629): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Gesetzes über Kindertageseinrichtungen (https://www.revosax.sachsen.de/vorschrift/1635): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
@@ -639,199 +744,1050 @@ Written by pipeline/germany/states_convert.py.
 - Insolvenzfähigkeit (https://www.revosax.sachsen.de/vorschrift/1652): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Verordnung des Sächsischen Staatsministeriums für Umwelt und Landwirtschaft zur Änderung der Verordnung zur Übertragung der Zuständigkeit zur Durchführung von Förderprogrammen und Fördermaßnahmen und zur Änderung einer weiteren Verordnung (https://www.revosax.sachsen.de/vorschrift/1660): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung der Zuständigkeitsverordnung Atom- und Strahlenschutzrecht (https://www.revosax.sachsen.de/vorschrift/1662): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Vertretungsverordnung (https://www.revosax.sachsen.de/vorschrift/16640): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Landeswahlordnung (https://www.revosax.sachsen.de/vorschrift/16645): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Justizorganisationsverordnung (https://www.revosax.sachsen.de/vorschrift/16649): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes zur Ausführung des Betreuungsrechts (https://www.revosax.sachsen.de/vorschrift/16650): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Finanzamts- und Rechenzentrums-Zuständigkeitsverordnung (https://www.revosax.sachsen.de/vorschrift/16653): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderung der Finanzamts- und Rechenzentrums-Zuständigkeitsverordnung (https://www.revosax.sachsen.de/vorschrift/16654): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Ernennungsverordnung (https://www.revosax.sachsen.de/vorschrift/16662): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Verwaltungsvorschrift des Sächsischen Staatsministeriums des Innern zur Änderung der VwV Kostenerstattung (https://www.revosax.sachsen.de/vorschrift/16698-Aend-VwV-Kostenerstattung): außer Kraft seit Ablauf des 2021-12-31
+- Änderung der Ordnungswidrigkeiten-Zuständigkeitsverordnung (https://www.revosax.sachsen.de/vorschrift/16704): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Gesetz zum Vierzehnten Rundfunkänderungsstaatsvertrag (https://www.revosax.sachsen.de/vorschrift/16725): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Gesetz zum Siebzehnten Rundfunkänderungsstaatsvertrag (https://www.revosax.sachsen.de/vorschrift/16737): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Gesetzes über die staatliche Anerkennung von Diplom-Sozialarbeitern, Diplom-Sozialpädagogen und Diplom-Heilpädagogen im Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/1674): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des ZDF-Staatsvertrages (https://www.revosax.sachsen.de/vorschrift/16740): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Finanzausgleichsgesetzes (https://www.revosax.sachsen.de/vorschrift/16748): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Investitionspauschalengesetzes 2015/2016 (https://www.revosax.sachsen.de/vorschrift/16749): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Gesetzes über den öffentlichen Gesundheitsdienst im Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/1677): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Personalvertretungsgesetzes (https://www.revosax.sachsen.de/vorschrift/16772): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Richtergesetzes des Freistaates Sachsen (https://www.revosax.sachsen.de/vorschrift/16773): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Verwaltungsvorschrift des Sächsischen Staatsministeriums für Soziales und Verbraucherschutz zur Änderung der VwV-Vollstreckungsplan II (https://www.revosax.sachsen.de/vorschrift/16794-Aend-VwV-Vollstreckungsplan-II): außer Kraft seit Ablauf des 2023-10-05
+- Verordnung des Sächsischen Staatsministeriums für Umwelt und Landwirtschaft zur Änderung der Sächsischen Immissionsschutz-Zuständigkeitsverordnung (https://www.revosax.sachsen.de/vorschrift/16806-Aend-SaechsImSchZuVO): außer Kraft seit Ablauf des 2023-07-31
+- Änderung des Sächsischen Heilberufekammergesetzes (https://www.revosax.sachsen.de/vorschrift/16818): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Heilberufezuständigkeitsgesetzes (https://www.revosax.sachsen.de/vorschrift/16819): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Weiterbildungsgesetzes Gesundheitsfachberufe (https://www.revosax.sachsen.de/vorschrift/16820): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Zuständigkeitsverordnung Heilberufe und Pharmazie (https://www.revosax.sachsen.de/vorschrift/16821): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Zuständigkeitsverordnung Gesundheitsfachberufe (https://www.revosax.sachsen.de/vorschrift/16822): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Privatrundfunkgesetzes (https://www.revosax.sachsen.de/vorschrift/16833): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Gesetz zur Umsetzung des Gesetzes zur Einordnung des Sozialhilferechts in das Sozialgesetzbuch (https://www.revosax.sachsen.de/vorschrift/1684-Gesetz-Umsetzung-Sozialhilferecht): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
+- Verwaltungsvorschrift des Sächsischen Staatsministeriums für Kultus zur Änderung der VwV Fachleiter/Fachberater (https://www.revosax.sachsen.de/vorschrift/16840-Aend-VwV-Fachleiter-Fachberater): außer Kraft seit Ablauf des 2019-12-05
 - Gesetz zur Umsetzung der Richtlinie 2012/18/EU in das Sächsische Straßengesetz und das Landesseilbahngesetz (https://www.revosax.sachsen.de/vorschrift/16850-UmsetzungsG-RL-2012-18-EU): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
+- Änderung des Sächsischen Straßengesetzes (https://www.revosax.sachsen.de/vorschrift/16851): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Landesseilbahngesetzes (https://www.revosax.sachsen.de/vorschrift/16852): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Berufsqualifikationsfeststellungsgesetzes (https://www.revosax.sachsen.de/vorschrift/16856): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Befähigungs- Anerkennungsgesetzes Lehrer (https://www.revosax.sachsen.de/vorschrift/16857): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über den einheitlichen Ansprechpartner im Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/16858): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über die staatliche Anerkennung von Absolventen mit Diplom oder Bachelor in den Fachgebieten des Sozialwesens, der Kindheitspädagogik oder der Heilpädagogik im Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/16859): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Sozialanerkennungsverordnung (https://www.revosax.sachsen.de/vorschrift/16861): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Sächsischen Verwaltungsorganisationsgesetzes (https://www.revosax.sachsen.de/vorschrift/1687): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Zweite Verordnung des Sächsischen Staatsministeriums für Umwelt und Landwirtschaft zur Änderung der Verordnung zur Beleihung privater Kontrollstellen nach dem Öko-Landbaugesetz (https://www.revosax.sachsen.de/vorschrift/16907-Aend-SaechsOeBelVO): außer Kraft seit Ablauf des 2024-07-29
 - VwV Vorbereitung Abiturprüfung BGy 2018 (https://www.revosax.sachsen.de/vorschrift/16936-VwV-Vorbereitung-Abiturpruefung-BGy-2018): außer Kraft seit Ablauf des 2019-07-31
+- Änderung des ZDF-Staatsvertrages (https://www.revosax.sachsen.de/vorschrift/16941): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Deutschlandradio-Staatsvertrages (https://www.revosax.sachsen.de/vorschrift/16942): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Rundfunkbeitragsstaatsvertrages (https://www.revosax.sachsen.de/vorschrift/16943): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Jugendmedienschutz-Staatsvertrages (https://www.revosax.sachsen.de/vorschrift/16944): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Sächsische GAP-Anforderungenverordnung (https://www.revosax.sachsen.de/vorschrift/16947-Saechsische-GAP-Anforderungenverordnung): außer Kraft seit Ablauf des 2023-01-16
 - Maßnahmekatalog des Freistaates Sachsen zur Verbesserung der allgemeinen Erzeugungs- und Vermarktungsbedingungen für Bienenzuchterzeugnisse bis 31. Dezember 2022 (https://www.revosax.sachsen.de/vorschrift/19352-Massnahmekatalog-Bienenzuchterzeugnisse): außer Kraft seit Ablauf des 2022-12-31
+- Änderung des Sächsischen Wassergesetzes (https://www.revosax.sachsen.de/vorschrift/16958): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Verwaltungsvorschrift des Sächsischen Staatsministeriums des Innern zur Änderung der VwV Polizeiorganisation (https://www.revosax.sachsen.de/vorschrift/16970-Aend-VwV-PolOrg): außer Kraft seit Ablauf des 2020-05-31
 - FRL Meisterbonus (https://www.revosax.sachsen.de/vorschrift/18345-FRL-Meisterbonus): außer Kraft seit Ablauf des 2022-06-30
 - Änderung der Landkreisordnung für den Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/1700): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Verordnung des Sächsischen Staatsministeriums für Kultus zur Änderung der Weiterbildungsförderungsverordnung (https://www.revosax.sachsen.de/vorschrift/17006-Aend-WbFoeVO): außer Kraft seit Ablauf des 2024-05-29
+- Änderung der Lehramtsprüfungsordnung II (https://www.revosax.sachsen.de/vorschrift/17009): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Verordnung des Sächsischen Staatsministeriums für Kultus zur Änderung der Qualifikationsvoraussetzungen von pädagogischen Fachkräften (https://www.revosax.sachsen.de/vorschrift/17011-Aend-SaechsQaliVO-und-SaechsFoeSchulBetrVO): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
+- Änderung der Sächsischen Qualifikations- und Fortbildungsverordnung pädagogischer Fachkräfte (https://www.revosax.sachsen.de/vorschrift/17012): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Förderschulbetreuungsverordnung (https://www.revosax.sachsen.de/vorschrift/17013): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes zur Ausführung des Betreuungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17022): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über Zuständigkeiten auf dem Gebiet der Energieeinsparung (https://www.revosax.sachsen.de/vorschrift/17023): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Ausführungsgesetzes zum Sozialgesetzbuch Achtes Buch (SGB VIII) – Kinder- und Jugendhilfe – und anderer Gesetze zum Schutz der Jugend für den Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/17024): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Zweite Richtlinie des Sächsischen Staatsministeriums für Umwelt und Landwirtschaft zur Änderung der Förderrichtlinie LEADER (https://www.revosax.sachsen.de/vorschrift/17027-Aend-RL-LEADER-2014): außer Kraft seit Ablauf des 2023-08-03
+- Änderung des Sächsischen Verwaltungsorganisationsgesetzes (https://www.revosax.sachsen.de/vorschrift/17033): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Besoldungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17034): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Disziplinargesetzes (https://www.revosax.sachsen.de/vorschrift/17035): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Kommunalabgabengesetzes (https://www.revosax.sachsen.de/vorschrift/17037): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes zur Ausführung des Bundesmeldegesetzes (https://www.revosax.sachsen.de/vorschrift/17038): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Umweltinformationsgesetzes (https://www.revosax.sachsen.de/vorschrift/17040): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Geodateninfrastrukturgesetzes (https://www.revosax.sachsen.de/vorschrift/17041): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Landesbeauftragtengesetzes (https://www.revosax.sachsen.de/vorschrift/17043): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Verwaltungsorganisationsgesetzes (https://www.revosax.sachsen.de/vorschrift/17044): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gedenkstättenstiftungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17045): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Besoldungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17047): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Beamtenversorgungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17048): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Verwaltungsvorschrift des Sächsischen Staatsministeriums der Finanzen zur Änderung der Verwaltungsvorschrift des Sächsischen Staatsministeriums der Finanzen zur Haushaltssystematik des Freistaates Sachsen (https://www.revosax.sachsen.de/vorschrift/17057-Aend-VwV-HS-Sachsen): außer Kraft seit Ablauf des 2024-12-31
+- Erste Verordnung des Sächsischen Staatsministeriums der Justiz zur Änderung der Verordnung über die Ausbildung und Prüfung der Gerichtsvollzieher (https://www.revosax.sachsen.de/vorschrift/17060-Aend-APOGV): außer Kraft seit Ablauf des 2026-11-20
+- Änderung des Sächsischen Garantiefondsgesetzes (https://www.revosax.sachsen.de/vorschrift/17066): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Verwaltungsorganisationsgesetzes (https://www.revosax.sachsen.de/vorschrift/17067): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Besoldungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17069): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderung des Sächsischen Besoldungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17070): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Ausführungsgesetzes zum Gesetz zur Förderung der beruflichen Aufstiegsfortbildung (https://www.revosax.sachsen.de/vorschrift/17071): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Justizgesetzes (https://www.revosax.sachsen.de/vorschrift/17072): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Flüchtlingsaufnahmegesetzes (https://www.revosax.sachsen.de/vorschrift/17073): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes zur Finanzierung des Ausbildungsverkehrs im Öffentlichen Personennahverkehr (https://www.revosax.sachsen.de/vorschrift/17074): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über die Errichtung der Sächsischen Landesstiftung Natur und Umwelt (https://www.revosax.sachsen.de/vorschrift/17075): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Verordnung der Sächsischen Staatsregierung zur Durchführung des Sächsischen Ausführungsgesetzes zum Gesetz zur Förderung der beruflichen Aufstiegsfortbildung (https://www.revosax.sachsen.de/vorschrift/17076): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Denkmalschutzgesetzes (https://www.revosax.sachsen.de/vorschrift/17077): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Haushaltsordnung (https://www.revosax.sachsen.de/vorschrift/17078): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Ganztagsangebotsgesetzes (https://www.revosax.sachsen.de/vorschrift/17080): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Finanzausgleichsgesetzes (https://www.revosax.sachsen.de/vorschrift/17083): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Mehrbelastungsausgleichsgesetzes 2008 (https://www.revosax.sachsen.de/vorschrift/17084): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes zur Ausführung des Sozialgesetzbuches (https://www.revosax.sachsen.de/vorschrift/17085): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Ausführungsgesetzes zum Glücksspielstaatsvertrag (https://www.revosax.sachsen.de/vorschrift/17087): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Spielbankengesetzes (https://www.revosax.sachsen.de/vorschrift/17088): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Gemeindeordnung (https://www.revosax.sachsen.de/vorschrift/17090): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderung der Sächsischen Gemeindeordnung (https://www.revosax.sachsen.de/vorschrift/17091): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes über kommunale Zusammenarbeit (https://www.revosax.sachsen.de/vorschrift/17092): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Landkreisordnung (https://www.revosax.sachsen.de/vorschrift/17093): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über den Kommunalen Sozialverband Sachsen (https://www.revosax.sachsen.de/vorschrift/17094): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über die Errichtung der Sächsischen Anstalt für kommunale Datenverarbeitung (https://www.revosax.sachsen.de/vorschrift/17096): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Kulturraumgesetzes (https://www.revosax.sachsen.de/vorschrift/17097): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Justizgesetzes (https://www.revosax.sachsen.de/vorschrift/17099): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Richtergesetzes des Freistaates Sachsen (https://www.revosax.sachsen.de/vorschrift/17100): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Richtlinie des Sächsischen Staatsministeriums der Justiz zur Änderung der Richtlinie zur Förderung von Querschnittsaufgaben der Betreuungsvereine (https://www.revosax.sachsen.de/vorschrift/17127-Richtlinie-des-Saechsischen-Staatsministeriums-der-Justiz-zur-Aenderung-der-Richtlinie-zur-Foerderung-von-Querschnittsaufga): außer Kraft seit Ablauf des 2023-12-31
+- Änderung der Sächsischen Hochschulleistungsbezügeverordnung-SMI (https://www.revosax.sachsen.de/vorschrift/17135): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Aus- und Fortbildungsgebührenverordnung (https://www.revosax.sachsen.de/vorschrift/17136): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Verordnung des Sächsischen Staatsministeriums des Innern über die Bezeichnung der Hochschulgrade an der Fachhochschule der Sächsischen Verwaltung Meißen (https://www.revosax.sachsen.de/vorschrift/17137): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Zweite Verwaltungsvorschrift des Sächsischen Staatsministeriums für Soziales und Verbraucherschutz zur Änderung der VwV-Vollstreckungsplan II (https://www.revosax.sachsen.de/vorschrift/17146-Aend-VwV-Vollstreckungsplan-II): außer Kraft seit Ablauf des 2023-10-05
+- Änderung des Sächsischen Architektengesetzes (https://www.revosax.sachsen.de/vorschrift/17149): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Bauordnung (https://www.revosax.sachsen.de/vorschrift/17150): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über Zuständigkeiten auf dem Gebiet der Energieeinsparung (https://www.revosax.sachsen.de/vorschrift/17151): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Laufbahnverordnung (https://www.revosax.sachsen.de/vorschrift/17154): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Ausbildungs- und Prüfungsordnung für die Fachrichtung Polizei (https://www.revosax.sachsen.de/vorschrift/17155): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Grundschulen (https://www.revosax.sachsen.de/vorschrift/17157): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Gymnasien Abiturprüfung (https://www.revosax.sachsen.de/vorschrift/17158): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Mittel- und Abendmittelschulen (https://www.revosax.sachsen.de/vorschrift/17159): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Förderschulen (https://www.revosax.sachsen.de/vorschrift/17160): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Sächsischen Gesetzes zur Durchführung des Staatsvertrages über den Rundfunk im vereinten Deutschland (https://www.revosax.sachsen.de/vorschrift/1717): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Verwaltungsvorschrift des Sächsischen Staatsministeriums der Justiz zur Änderung der VwV Justizdienstkleidung (https://www.revosax.sachsen.de/vorschrift/17179-Aend-VwV-Justizdienstkleidung): außer Kraft seit Ablauf des 2024-06-06
+- Fünfte Verordnung des Sächsischen Staatsministeriums für Wissenschaft und Kunst zur Änderung der Sächsischen Studienplatzvergabeverordnung (https://www.revosax.sachsen.de/vorschrift/17189-Aend-SaechsStudPlVergabeVO): außer Kraft seit Ablauf des 2020-06-30
 - Änderung der Sächsischen Arbeitszeitverordnung (https://www.revosax.sachsen.de/vorschrift/1719): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Strahlenschutzvorsorgezuständigkeitsverordnung (https://www.revosax.sachsen.de/vorschrift/1720-Strahlenschutzvorsorgezustaendigkeitsverordnung): außer Kraft seit Ablauf des 2019-10-21
+- Änderung des Verwaltungsvollstreckungsgesetzes für den Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/17201): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Kommunalprüfungsverordnung-Doppik (https://www.revosax.sachsen.de/vorschrift/17222): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Schulgesetzes für den Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/17233): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Berufsqualifikationsfeststellungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17234): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Verwaltungsorganisationsgesetzes (https://www.revosax.sachsen.de/vorschrift/17235): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes über Schulen in freier Trägerschaft (https://www.revosax.sachsen.de/vorschrift/17236): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Universitätsklinika-Gesetzes (https://www.revosax.sachsen.de/vorschrift/17237): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Befähigungs-Anerkennungsgesetzes Lehrer (https://www.revosax.sachsen.de/vorschrift/17238): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Dritte Verordnung der Sächsischen Staatsregierung zur Änderung der Vertretungsverordnung (https://www.revosax.sachsen.de/vorschrift/17251-Aend-VertrVO): außer Kraft seit Ablauf des 2023-05-15
+- Änderung der Abendgymnasien- und Kollegverordnung (https://www.revosax.sachsen.de/vorschrift/17254): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderung der Abendgymnasien- und Kollegverordnung (https://www.revosax.sachsen.de/vorschrift/17255): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schwangerschafts- und Schwangerschaftskonfliktberatungsstellenförderverordnung (https://www.revosax.sachsen.de/vorschrift/17257): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderung der Schwangerschafts- und Schwangerschaftskonfliktberatungsstellenförderverordnung (https://www.revosax.sachsen.de/vorschrift/17258): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - VwV Bedarf und Schuljahresablauf 2017/2018 (https://www.revosax.sachsen.de/vorschrift/17264-VwV-Bedarf-und-Schuljahresablauf-2017-2018): außer Kraft seit Ablauf des 2019-06-06
+- Änderung der Sächsischen Qualifikations- und Fortbildungsverordnung pädagogischer Fachkräfte (https://www.revosax.sachsen.de/vorschrift/17288): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Personalvertretungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17297): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Hochschulzulassungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17298): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - ESF-Richtlinie Berufliche Bildung (https://www.revosax.sachsen.de/vorschrift/17302-ESF-Richtlinie-Berufliche-Bildung): außer Kraft seit Ablauf des 2023-12-31
+- Änderung des Deutschlandradio-Staatsvertrages (https://www.revosax.sachsen.de/vorschrift/17321): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Rundfunkfinanzierungsstaatsvertrages (https://www.revosax.sachsen.de/vorschrift/17322): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Besoldungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17325): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderung des Sächsischen Besoldungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17326): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Beamtenversorgungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17327): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderung des Sächsischen Beamtenversorgungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17328): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Elternmitwirkungsverordnung (https://www.revosax.sachsen.de/vorschrift/17336): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schülermitwirkungsverordnung (https://www.revosax.sachsen.de/vorschrift/17337): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulkonferenzverordnung (https://www.revosax.sachsen.de/vorschrift/17338): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Lehrerkonferenzverordnung (https://www.revosax.sachsen.de/vorschrift/17339): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Landesbildungsratsverordnung (https://www.revosax.sachsen.de/vorschrift/17340): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Lehramtsprüfungsordnung II (https://www.revosax.sachsen.de/vorschrift/17343): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Verwaltungsvorschrift des Sächsischen Staatsministeriums für Umwelt und Landwirtschaft zur Änderung der Verwaltungsvorschrift über den Staatsbetrieb Sächsische Gestütsverwaltung (https://www.revosax.sachsen.de/vorschrift/17356-Aend-VwV-SGV): außer Kraft seit Ablauf des 2022-01-13
+- Änderung der Verordnung des Sächsischen Staatsministeriums des Innern zur Ausgestaltung des öffentlich-rechtlichen Ausbildungsverhältnisses (https://www.revosax.sachsen.de/vorschrift/17362): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderung der Verordnung des Sächsischen Staatsministeriums des Innern zur Ausgestaltung des öffentlich-rechtlichen Ausbildungsverhältnisses (https://www.revosax.sachsen.de/vorschrift/17364): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Verordnung des Sächsischen Staatsministeriums des Innern zur Änderung der Sächsischen Ausbildungs- und Prüfungsordnung für die Fachrichtung Polizei (https://www.revosax.sachsen.de/vorschrift/17365-Aend-SaechsAPOPol): außer Kraft seit Ablauf des 2024-08-31
+- Änderung der Schulordnung Fachoberschule (https://www.revosax.sachsen.de/vorschrift/17370): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Gymnasien Abiturprüfung (https://www.revosax.sachsen.de/vorschrift/17371): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes über Schulen in freier Trägerschaft (https://www.revosax.sachsen.de/vorschrift/17374): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Zuschussverordnung (https://www.revosax.sachsen.de/vorschrift/17375): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Verwaltungsvorschrift des Sächsischen Staatsministeriums für Wissenschaft und Kunst zur Änderung der VwV Dienstsiegel Berufsakademie (https://www.revosax.sachsen.de/vorschrift/17390-Aend-VwV-Dienstsiegel-Berufsakademie): außer Kraft seit Ablauf des 2019-12-31
+- Änderung der Sächsischen Kommunalhaushaltsverordnung-Doppik (https://www.revosax.sachsen.de/vorschrift/17396): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Kommunalen Kassen- und Buchführungsverordnung (https://www.revosax.sachsen.de/vorschrift/17397): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Gesetz zur Änderung des Sächsischen Hochschulfreiheitsgesetzes (https://www.revosax.sachsen.de/vorschrift/17448-Aend-SaechsHSFG): außer Kraft seit Ablauf des 2023-06-21
+- Änderung der Sächsischen Eigenbetriebsverordnung (https://www.revosax.sachsen.de/vorschrift/17451): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Zweite Verordnung des Sächsischen Staatsministeriums der Justiz zur Änderung der Sächsischen Gerichtsvollzieherentschädigungsverordnung (https://www.revosax.sachsen.de/vorschrift/17467-Aend-SaechsGVEVO): außer Kraft seit Ablauf des 2024-07-31
 - Zweite Verordnung der Sächsischen Staatsregierung zur Änderung der Sächsischen Arbeitszeitverordnung (https://www.revosax.sachsen.de/vorschrift/1747-Aend-SaechsAZVO): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
+- Änderung des Sächsischen Verfassungsgerichtshofsgesetzes (https://www.revosax.sachsen.de/vorschrift/17480): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Schieds- und Gütestellengesetzes (https://www.revosax.sachsen.de/vorschrift/17481): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der VwV Bezirksrevisoren (https://www.revosax.sachsen.de/vorschrift/17488): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Verwaltungsvorschrift des Sächsischen Staatsministeriums der Justiz zur Kostenverfügung (https://www.revosax.sachsen.de/vorschrift/17489): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Gesetzes zur Ausführung des Betreuungsgesetzes (https://www.revosax.sachsen.de/vorschrift/1749): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Gemeindeordnung (https://www.revosax.sachsen.de/vorschrift/17498): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Landkreisordnung (https://www.revosax.sachsen.de/vorschrift/17499): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes über kommunale Zusammenarbeit (https://www.revosax.sachsen.de/vorschrift/17500): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Kommunalwahlgesetzes (https://www.revosax.sachsen.de/vorschrift/17501): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über den Kommunalen Versorgungsverband Sachsen (https://www.revosax.sachsen.de/vorschrift/17502): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über die Errichtung der Sächsischen Anstalt für kommunale Datenverarbeitung (https://www.revosax.sachsen.de/vorschrift/17503): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Kommunalabgabengesetzes (https://www.revosax.sachsen.de/vorschrift/17504): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes zur Ausführung und Ergänzung des Rechts der Industrie- und Handelskammern im Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/17515): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gaststättengesetzes (https://www.revosax.sachsen.de/vorschrift/17516): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Ladenöffnungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17517): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Zweite Verordnung des Sächsischen Staatsministeriums der Justiz zur Änderung der Sächsischen Dolmetscherverordnung (https://www.revosax.sachsen.de/vorschrift/17571-Aend-SaechsDolmVO): außer Kraft seit Ablauf des 2023-05-15
 - Bekanntmachung des Präsidenten des Sächsischen Landtages über die Anpassung der Kostenpauschale für die Mitglieder des Sächsischen Landtages nach § 6 Absatz 2 Satz 4 des Abgeordnetengesetzes sowie weiterer Entschädigungsleistungen und Abzugsbeträge nach dem Abgeordnetengesetz (https://www.revosax.sachsen.de/vorschrift/17572-Bek-Anpassung-nach-Abgeordnetengesetz): außer Kraft seit Ablauf des 2019-03-31
 - Berichtigung des Sächsischen Staatsministeriums für Kultus der Neufassung der Förderrichtlinie des Sächsischen Staatsministeriums für Kultus zur Förderung des Einsatzes der Informations- und Kommunikationstechnologien an Schulen und Medienstellen im Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/1758-Ber-Fr-IuK-Tech-Schul): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
+- Dritte Richtlinie des Sächsischen Staatsministeriums für Umwelt und Landwirtschaft zur Änderung der Förderrichtlinie LEADER (https://www.revosax.sachsen.de/vorschrift/17585-Aend-RL-LEADER-2014): außer Kraft seit Ablauf des 2023-08-03
+- Weitere Änderungen der Schulordnung Fachschule (https://www.revosax.sachsen.de/vorschrift/17595): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Fachoberschule (https://www.revosax.sachsen.de/vorschrift/17596): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Berichtigung der Verordnung der Sächsischen Staatsregierung über Zuständigkeiten bei der Unabkömmlichstellung vom 16. Juni 1992 (https://www.revosax.sachsen.de/vorschrift/17601-Ber-UKZuVO): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
+- Verwaltungsvorschrift des Sächsischen Staatsministeriums des Innern zur Änderung der VwV Polizeiorganisation (https://www.revosax.sachsen.de/vorschrift/17608-Aend-VwV-PolOrg): außer Kraft seit Ablauf des 2020-05-31
+- Änderung der Verordnung des Sächsischen Staatsministeriums für Wirtschaft, Arbeit und Verkehr zur Änderung der Verordnung zur Bestimmung von Zuständigkeiten nach dem Gesetz über das Aufspüren von Gewinnen aus schweren Straftaten und zur Änderung der Verordnung über Zuständigkeiten nach dem Gesetz über Ordnungswidrigkeiten (https://www.revosax.sachsen.de/vorschrift/17618): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Rundfunkbeitragsstaatsvertrages (https://www.revosax.sachsen.de/vorschrift/17628): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des ZDF-Staatsvertrages (https://www.revosax.sachsen.de/vorschrift/17629): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Deutschlandradio-Staatsvertrages (https://www.revosax.sachsen.de/vorschrift/17630): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Kulturraumgesetzes (https://www.revosax.sachsen.de/vorschrift/17634): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Finanzausgleichsgesetzes (https://www.revosax.sachsen.de/vorschrift/17635): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Bekanntmachung des Präsidenten des Sächsischen Landtages über die Anpassung der Grundentschädigung für die Mitglieder des Sächsischen Landtages nach § 5 des Abgeordnetengesetzes (https://www.revosax.sachsen.de/vorschrift/17640-Bek-Anpassung-der-Grundentschaedigung): außer Kraft seit Ablauf des 2019-07-31
+- Änderung des Gesetzes über Fördermitteldatenbanken im Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/17648): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes zur Errichtung der Sächsischen Aufbaubank – Förderbank – (https://www.revosax.sachsen.de/vorschrift/17649): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Privatrundfunkgesetzes (https://www.revosax.sachsen.de/vorschrift/17650): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes über die Presse (https://www.revosax.sachsen.de/vorschrift/17651): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Stiftungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17652): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Landesbeauftragtengesetzes (https://www.revosax.sachsen.de/vorschrift/17653): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über Volksantrag, Volksbegehren und Volksentscheid (https://www.revosax.sachsen.de/vorschrift/17654): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen E-Government-Gesetzes (https://www.revosax.sachsen.de/vorschrift/17655): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen E-Government-Gesetz-Durchführungsverordnung (https://www.revosax.sachsen.de/vorschrift/17656): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Beamtengesetzes (https://www.revosax.sachsen.de/vorschrift/17657): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Disziplinargesetzes (https://www.revosax.sachsen.de/vorschrift/17658): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Besoldungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17659): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über den öffentlichen Gesundheitsdienst im Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/17660): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Berufsordnung Pflegefachkräfte (https://www.revosax.sachsen.de/vorschrift/17661): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Bestattungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17662): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Früherkennungsdurchführungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17663): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Heilberufekammergesetzes (https://www.revosax.sachsen.de/vorschrift/17665): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Hebammengesetzes (https://www.revosax.sachsen.de/vorschrift/17666): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Verordnung Heilberufe und Pharmazie (https://www.revosax.sachsen.de/vorschrift/17667): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Härtefallkommissionsverordnung (https://www.revosax.sachsen.de/vorschrift/17668): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Flüchtlingsaufnahmegesetzes (https://www.revosax.sachsen.de/vorschrift/17669): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Spätaussiedlereingliederungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17670): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Archivgesetzes für den Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/17671): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Statistikgesetzes (https://www.revosax.sachsen.de/vorschrift/17672): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gaststättengesetzes (https://www.revosax.sachsen.de/vorschrift/17673): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Ingenieurgesetzes (https://www.revosax.sachsen.de/vorschrift/17674): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Architektengesetzes (https://www.revosax.sachsen.de/vorschrift/17675): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Umweltinformationsgesetzes (https://www.revosax.sachsen.de/vorschrift/17676): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Abfallwirtschafts- und Bodenschutzgesetzes (https://www.revosax.sachsen.de/vorschrift/17677): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Schulgesetzes (https://www.revosax.sachsen.de/vorschrift/17678): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Verordnung des Sächsischen Staatsministeriums des Innern zur Änderung und Aufhebung von Verordnungen (https://www.revosax.sachsen.de/vorschrift/1768-Aenderung-und-Aufhebung-von-Verordnungen): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
+- Änderung der Schulordnung Grundschulen (https://www.revosax.sachsen.de/vorschrift/17681): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Förderschulen (https://www.revosax.sachsen.de/vorschrift/17683): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Fachoberschule (https://www.revosax.sachsen.de/vorschrift/17684): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Berufsfachschule (https://www.revosax.sachsen.de/vorschrift/17685): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Mittel- und Abendmittelschulen (https://www.revosax.sachsen.de/vorschrift/17686): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Gymnasien Abiturprüfung (https://www.revosax.sachsen.de/vorschrift/17687): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Berufsqualifikationsfeststellungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17688): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Zweite Verordnung des Ministerpräsidenten zur Änderung der Ernennungsverordnung (https://www.revosax.sachsen.de/vorschrift/1769-2-Aend-Ernennungsverordnung): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
+- Änderung des Sächsischen Hochschulfreiheitsgesetzes (https://www.revosax.sachsen.de/vorschrift/17690): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Landesblindengeldgesetzes (https://www.revosax.sachsen.de/vorschrift/17691): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Ermächtigungsübertragungsverordnung Land- und Forstwirtschaft sowie Verbraucherschutz (https://www.revosax.sachsen.de/vorschrift/17694): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Mittel- und Abendmittelschulen (https://www.revosax.sachsen.de/vorschrift/17698): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Prüfungsverordnung Waldorfschulen (https://www.revosax.sachsen.de/vorschrift/17699): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Gymnasien Abiturprüfung (https://www.revosax.sachsen.de/vorschrift/17701): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Abendgymnasien- und Kollegverordnung (https://www.revosax.sachsen.de/vorschrift/17702): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Förderschulen (https://www.revosax.sachsen.de/vorschrift/17705): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Förderschulbetreuungsverordnung (https://www.revosax.sachsen.de/vorschrift/17706): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Erste Richtlinie des Sächsischen Staatsministeriums für Soziales und Verbraucherschutz Geschäftsbereich Gleichstellung und Integration zur Änderung der Richtlinie Integrative Maßnahmen (https://www.revosax.sachsen.de/vorschrift/17708-Aend-RL-Integrative-Massnahmen): außer Kraft seit Ablauf des 2020-03-19
+- Änderung des Sächsischen Investitionskraftstärkungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17720): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über die Errichtung eines Sondervermögens „Brücken in die Zukunft“ (https://www.revosax.sachsen.de/vorschrift/17721): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - VwV Bedarf und Schuljahresablauf 2018/2019 (https://www.revosax.sachsen.de/vorschrift/17729-VwV-Bedarf-und-Schuljahresablauf-2018-2019): außer Kraft seit Ablauf des 2020-05-07
 - Änderung des Deutschlandradio-Staatsvertrages (https://www.revosax.sachsen.de/vorschrift/1773): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - RL Soziale Betreuung Flüchtlinge (https://www.revosax.sachsen.de/vorschrift/17735-RL-Soziale-Betreuung-Fluechtlinge): außer Kraft seit Ablauf des 2024-09-17
 - Änderung des Gesetzes über das Wappen des Freistaates Sachsen (https://www.revosax.sachsen.de/vorschrift/1774): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Sächsische Zulassungszahlenverordnung 2018/2019 (https://www.revosax.sachsen.de/vorschrift/17741-Saechsische-Zulassungszahlenverordnung-2018-2019): außer Kraft seit Ablauf des 2019-07-14
 - Förderrichtlinie Gewässer/Hochwasserschutz (https://www.revosax.sachsen.de/vorschrift/17743-Foerderrichtlinie-Gewaesser-Hochwasserschutz-): außer Kraft seit Ablauf des 2024-09-19
+- Zweite Richtlinie des Sächsischen Staatsministeriums für Soziales und Verbraucherschutz, Geschäftsbereich Gleichstellung und Integration zur Änderung der Richtlinie Integrative Maßnahmen (https://www.revosax.sachsen.de/vorschrift/17750-Aend-RL-Integrative-Massnahmen-): außer Kraft seit Ablauf des 2020-03-19
+- Änderung des Sächsischen Beamtengesetzes (https://www.revosax.sachsen.de/vorschrift/17757): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Besoldungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17758): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderung des Sächsischen Besoldungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17759): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Beamtenversorgungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17760): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderung des Sächsischen Beamtenversorgungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17761): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Generationenfondsgesetzes (https://www.revosax.sachsen.de/vorschrift/17762): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Personalvertretungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17763): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes zur Errichtung der Sächsischen Aufbaubank – Förderbank – (https://www.revosax.sachsen.de/vorschrift/17764): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Folgeänderung des Gesetzes zur Anpassung der Besoldung und der Versorgungsbezüge 2017/2018 (https://www.revosax.sachsen.de/vorschrift/17765): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Gesetz über die Gewährung pauschaler Zuweisungen zur Stärkung des ländlichen Raumes im Freistaat Sachsen in den Jahren 2018 bis 2021 (https://www.revosax.sachsen.de/vorschrift/17768-Gesetz-ueber-die-Gewaehrung-pauschaler-Zuweisungen-zur-Staerkung-des-laendlichen-Raumes-im-Freistaat-Sachsen-in-den-Jahren-2): außer Kraft seit Ablauf des 2023-12-31
 - Sächsische Krebsregistereinzugsgebietsverordnung (https://www.revosax.sachsen.de/vorschrift/17774-Saechsische-Krebsregistereinzugsgebietsverordnung): außer Kraft seit Ablauf des 2024-06-28
+- Änderung des Sächsischen Ausländerrechtszuständigkeitsgesetzes (https://www.revosax.sachsen.de/vorschrift/17779): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Gesetz zu Änderung des Ersten Gesetzes zur Abfallwirtschaft und zum Bodenschutz im Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/1778): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Nichtraucherschutzgesetzes (https://www.revosax.sachsen.de/vorschrift/17780): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Beamtengesetzes (https://www.revosax.sachsen.de/vorschrift/17781): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Besoldungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17782): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Beamtenversorgungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17783): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Laufbahnverordnung (https://www.revosax.sachsen.de/vorschrift/17784): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Erschwerniszulagen- und Mehrarbeitsvergütungsverordnung (https://www.revosax.sachsen.de/vorschrift/17785): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes zur Ausführung des Sozialgesetzbuches zum 1. Januar 2020 (https://www.revosax.sachsen.de/vorschrift/17786): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes zur Ausführung des Sozialgesetzbuches (https://www.revosax.sachsen.de/vorschrift/17788): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über den Kommunalen Sozialverband Sachsen (https://www.revosax.sachsen.de/vorschrift/17789): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Landesjugendhilfegesetzes (https://www.revosax.sachsen.de/vorschrift/17790): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes zur Durchführung des Bundesversorgungsgesetzes und weiterer sozialer Entschädigungsgesetze (https://www.revosax.sachsen.de/vorschrift/17791): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Beschluss der Sächsischen Staatsregierung über die Änderung des Beschlusses über die Abgrenzung der Geschäftsbereiche der Staatsministerien (https://www.revosax.sachsen.de/vorschrift/17809-Aend-Abgrenzung-GB-Staatsministerien): außer Kraft seit Ablauf des 2019-12-31
 - Drittes Gesetz zur Änderung des Gesetzes über den privaten Rundfunk und neue Medien in Sachsen (https://www.revosax.sachsen.de/vorschrift/1781-Aend-SaechsPRG): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
 - Folgeänderung (https://www.revosax.sachsen.de/vorschrift/17814): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes über Schulen in freier Trägerschaft (https://www.revosax.sachsen.de/vorschrift/17815): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Zuschussverordnung (https://www.revosax.sachsen.de/vorschrift/17816): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Richtlinie des Sächsischen Staatsministeriums für Wirtschaft, Arbeit und Verkehr zur Änderung der Fachkräfterichtlinie (https://www.revosax.sachsen.de/vorschrift/17823-Aend-Fachkraefterichtlinie): außer Kraft seit Ablauf des 2019-05-16
 - Richtlinie Digitale Offensive Sachsen-EFRE (https://www.revosax.sachsen.de/vorschrift/17837-Richtlinie-Digitale-Offensive-Sachsen-EFRE): außer Kraft seit Ablauf des 2019-12-31
 - VwV Planvorlagen (https://www.revosax.sachsen.de/vorschrift/1784-VwV-Planvorlagen): außer Kraft seit Ablauf des 2019-04-05
 - VwV Jahresabschluss 2018 (https://www.revosax.sachsen.de/vorschrift/17840-VwV-Jahresabschluss-2018): außer Kraft seit Ablauf des 2019-12-31
+- Verwaltungsvorschrift des Sächsischen Staatsministeriums für Soziales und Verbraucherschutz zur Änderung der Verwaltungsvorschrift über die Bildung des Sächsischen Landesbeirates für die Belange von Menschen mit Behinderungen (VwV SLB) (https://www.revosax.sachsen.de/vorschrift/17842-Aend-VwV-SLB): außer Kraft seit Ablauf des 2021-05-27
+- Zweite Verordnung des Sächsischen Staatsministeriums für Umwelt und Landwirtschaft zur Änderung der Sächsischen Immissionsschutz-Zuständigkeitsverordnung (https://www.revosax.sachsen.de/vorschrift/17851-Aend-SaechsImSchZuVO): außer Kraft seit Ablauf des 2023-07-31
+- Verwaltungsvorschrift des Sächsischen Staatsministeriums für Kultus zur Änderung der VwVAbiturprüfung 2019 (https://www.revosax.sachsen.de/vorschrift/17855-Aend-VwV-Abiturpruefung-2019): außer Kraft seit Ablauf des 2019-12-31
+- Änderung des Sächsischen Justizgesetzes (https://www.revosax.sachsen.de/vorschrift/17857): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Verwaltungsorganisationsgesetzes (https://www.revosax.sachsen.de/vorschrift/17858): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Besoldungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17859): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der RL gebundener Mietwohnraum (https://www.revosax.sachsen.de/vorschrift/17867): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der RL Seniorengerecht Umbauen (https://www.revosax.sachsen.de/vorschrift/17868): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der RLWohnraumanpassung (https://www.revosax.sachsen.de/vorschrift/17869): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Siebte Verordnung des Sächsischen Staatsministeriums der Justiz zur Änderung der Ausbildungs- und Prüfungsordnung für Juristen des Freistaates Sachsen (https://www.revosax.sachsen.de/vorschrift/17889-Aend-SaechsJAPO): außer Kraft seit Ablauf des 2021-10-08
+- Änderung der VwV Zeugnisse berufsbildende Schulen (https://www.revosax.sachsen.de/vorschrift/17893): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der VwV Zertifizierung von Fremdsprachenkenntnissen (https://www.revosax.sachsen.de/vorschrift/17894): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Zweite Richtlinie des Sächsischen Staatsministeriums der Justiz zur Änderung der Richtlinie zur Förderung von Querschnittsaufgaben der Betreuungsvereine (https://www.revosax.sachsen.de/vorschrift/17904-Aend-RL-Querschnittsaufgaben-Betreuungsvereine): außer Kraft seit Ablauf des 2023-12-31
+- Änderung der Sächsischen Bauordnung (https://www.revosax.sachsen.de/vorschrift/17908): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Beamtengesetzes (https://www.revosax.sachsen.de/vorschrift/17911): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Besoldungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17912): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Beamtenversorgungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17913): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Haushaltsordnung (https://www.revosax.sachsen.de/vorschrift/17914): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Erschwerniszulagen- und Mehrarbeitsvergütungsverordnung (https://www.revosax.sachsen.de/vorschrift/17916): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Lehrkräftezulagenverordnung (https://www.revosax.sachsen.de/vorschrift/17917): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Ernennungsverordnung (https://www.revosax.sachsen.de/vorschrift/17918): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Lehramtsprüfungsordnung II (https://www.revosax.sachsen.de/vorschrift/17919): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Laufbahnverordnung (https://www.revosax.sachsen.de/vorschrift/17920): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Sächsische Düngerechtsverordnung (https://www.revosax.sachsen.de/vorschrift/17929-Saechsische-Duengerechtsverordnung-): außer Kraft seit Ablauf des 2020-12-31
 - Sechster Rundfunkänderungsstaatsvertrag (https://www.revosax.sachsen.de/vorschrift/1793-Sechster-Rundfunkaenderungsstaatsvertrag): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
+- Änderung der Sächsischen Haushaltsordnung (https://www.revosax.sachsen.de/vorschrift/17933): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Förderfondsgesetzes (https://www.revosax.sachsen.de/vorschrift/17936): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderung des Sächsischen Förderfondsgesetzes (https://www.revosax.sachsen.de/vorschrift/17937): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Hochschulfreiheitsgesetzes (https://www.revosax.sachsen.de/vorschrift/17938): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Universitätsklinika-Gesetzes (https://www.revosax.sachsen.de/vorschrift/17939): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Naturschutzgesetzes (https://www.revosax.sachsen.de/vorschrift/17940): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Landeserziehungsgeldgesetzes (https://www.revosax.sachsen.de/vorschrift/17941): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Besoldungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17943): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Erschwerniszulagen- und Mehrarbeitsvergütungsverordnung (https://www.revosax.sachsen.de/vorschrift/17944): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes zur Finanzierung des Ausbildungsverkehrs im Öffentlichen Personennahverkehr (https://www.revosax.sachsen.de/vorschrift/17945): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Schulgesetzes (https://www.revosax.sachsen.de/vorschrift/17946): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Flüchtlingsaufnahmegesetzes (https://www.revosax.sachsen.de/vorschrift/17947): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Verwaltungsorganisationsgesetzes (https://www.revosax.sachsen.de/vorschrift/17948): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes über Schulen in freier Trägerschaft (https://www.revosax.sachsen.de/vorschrift/17950): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über Fördermitteldatenbanken im Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/17951): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über die Gewährung pauschaler Zuweisungen zur Stärkung des ländlichen Raumes im Freistaat Sachsen in den Jahren 2018 bis 2020 (https://www.revosax.sachsen.de/vorschrift/17952): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Sächsisches Gewässerunterhaltungs­unterstützungsgesetz (https://www.revosax.sachsen.de/vorschrift/17953-Saechsisches-Gewaesserunterhaltungs-shy-unterstuetzungsgesetz): außer Kraft seit Ablauf des 2022-12-31
+- Änderung des Gesetzes über Kindertageseinrichtungen (https://www.revosax.sachsen.de/vorschrift/17954): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Fraktionsrechtsstellungsgesetzes (https://www.revosax.sachsen.de/vorschrift/17955): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Umweltinformationsgesetzes (https://www.revosax.sachsen.de/vorschrift/17956): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Finanzausgleichsgesetzes (https://www.revosax.sachsen.de/vorschrift/17961): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderung des Sächsischen Finanzausgleichsgesetzes (https://www.revosax.sachsen.de/vorschrift/17962): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Gesetz über die Errichtung eines Sondervermögens „Kommunaler Strukturfonds“ (https://www.revosax.sachsen.de/vorschrift/17963-Gesetz-Errichtung-Sondervermoegen-Kommunaler-Strukturfonds-): außer Kraft seit Ablauf des 2024-12-31
+- Zweite Verordnung des Sächsischen Staatsministeriums des Innern zur Änderung der Landeswahlordnung (https://www.revosax.sachsen.de/vorschrift/17985-Aend-LWO): außer Kraft seit Ablauf des 2023-05-15
+- Vierte Richtlinie des Sächsischen Staatsministeriums für Umwelt und Landwirtschaft zur Änderung der Förderrichtlinie LEADER (https://www.revosax.sachsen.de/vorschrift/17998-Aend-FRL-LEADER): außer Kraft seit Ablauf des 2023-08-03
 - Gesetz zur Änderung des Sächsischen Personalvertretungsgesetzes (https://www.revosax.sachsen.de/vorschrift/1800): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Richtlinie Regionales Wachstum (https://www.revosax.sachsen.de/vorschrift/18000-Richtlinie-Regionales-Wachstum): außer Kraft seit Ablauf des 2021-06-30
 - Verordnung der Landesdirektion Sachsen über die Festlegung des Planungsgebietes zur Sicherung der Planung für das Bauvorhaben „Stadtbahn Dresden 2020, Stadtbahn-Neubaustrecke Nossener Brücke – Nürnberger Straße (Teilstrecke 1.2)“ in der Landeshauptstadt Dresden (https://www.revosax.sachsen.de/vorschrift/18013-VO-Planung-Bauvorhaben-Stadtbahn-Dresden-2020-Teilstrecke-1-2): außer Kraft seit Ablauf des 2023-02-13
 - Bekanntmachung des Präsidenten des Sächsischen Landtages über die Anpassung der Kostenpauschale für die Mitglieder des Sächsischen Landtages nach § 6 Absatz 2 Satz 4 des Abgeordnetengesetzes sowie weiterer Entschädigungsleistungen und Abzugsbeträge nach dem Abgeordnetengesetz (https://www.revosax.sachsen.de/vorschrift/18014-Bek-nach-6-Abgeordnetengesetz): außer Kraft seit Ablauf des 2020-03-31
+- Beschluss der Sächsischen Staatsregierung über die Änderung des Beschlusses über die Abgrenzung der Geschäftsbereiche der Staatsministerien (https://www.revosax.sachsen.de/vorschrift/18015-Aend-Abgrenzung-GB-Staatsministerien): außer Kraft seit Ablauf des 2019-12-31
 - Verordnung des Sächsischen Staatsministeriums für Umwelt und Landwirtschaft zur Übertragung der Zuständigkeit zur Durchführung von Förderprogrammen und Fördermaßnahmen und zur Änderung einer weiteren Verordnung (https://www.revosax.sachsen.de/vorschrift/1802-Verordnung-zur-Uebertragung-der-Zustaendigkeit-zur-Durchfuehrung-von-Foerderprogrammen-und-Foerdermassnahmen-und-Aend-einer-Ve): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
 - Richtlinie InnoStartBonus (https://www.revosax.sachsen.de/vorschrift/18021-Richtlinie-InnoStartBonus): außer Kraft seit Ablauf des 2020-12-31
+- Zweite Verordnung des Sächsischen Staatsministeriums für Kultus zur Änderung der Weiterbildungsförderungsverordnung (https://www.revosax.sachsen.de/vorschrift/18027-Aend-WbFoeVO): außer Kraft seit Ablauf des 2024-05-29
+- Richtlinie des Sächsischen Staatsministeriums des Innern zur Änderung der RL Wohnraumanpassung (https://www.revosax.sachsen.de/vorschrift/18029-Aend-RL-Wohnraumanpassung): außer Kraft seit Ablauf des 2026-03-17
+- Änderung des Sächsischen Strafvollzugsgesetzes (https://www.revosax.sachsen.de/vorschrift/18050): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Jugendstrafvollzugsgesetzes (https://www.revosax.sachsen.de/vorschrift/18051): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Sicherungsverwahrungsvollzugsgesetzes (https://www.revosax.sachsen.de/vorschrift/18052): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Untersuchungshaftvollzugsgesetzes (https://www.revosax.sachsen.de/vorschrift/18053): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Justizvollzugssicherheitsgesetzes (https://www.revosax.sachsen.de/vorschrift/18054): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Justizgesetzes (https://www.revosax.sachsen.de/vorschrift/18055): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Richtergesetzes des Freistaates Sachsen (https://www.revosax.sachsen.de/vorschrift/18056): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Landesplanungsgesetzes (https://www.revosax.sachsen.de/vorschrift/18059): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Bekanntmachung der Anlage zu § 2 Absatz 1 des Sächsischen Wahlgesetzes (https://www.revosax.sachsen.de/vorschrift/18064-Bek-Anlage-SaechsWahlG): außer Kraft seit Ablauf des 2023-08-28
+- Änderung der Verordnung des Sächsischen Staatsministeriums für Kultus und des Sächsischen Staatsministeriums für Umwelt und Landwirtschaft zur Änderung prüfungsrechtlicher Vorschriften für Fachschulen und Fachoberschulen (https://www.revosax.sachsen.de/vorschrift/18074): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Bekanntmachung der Sächsischen Staatskanzlei über die Gegenstandslosigkeit von Staatsverträgen (https://www.revosax.sachsen.de/vorschrift/18076-Bek-Gegenstandslosigkeit-StV): außer Kraft seit Ablauf des 2019-04-06
 - Bekanntmachung des Sächsischen Staatsministeriums für Soziales und Verbraucherschutz über die Berechnungswerte für das Jahr 2019 gemäß § 8 der Pauschalförderungsverordnung (https://www.revosax.sachsen.de/vorschrift/18078-Bek-nach-8-PauschVO): außer Kraft seit Ablauf des 2019-12-31
 - Bekanntmachung des Sächsischen Staatsministeriums des Innern über die Tabelle der durchschnittlichen Rohbauwerte (https://www.revosax.sachsen.de/vorschrift/18079-Bek-Tabelle-Rohbauwerte): außer Kraft seit Ablauf des 2020-04-30
+- Gesetz zur Änderung des Sächsischen Besoldungsgesetzes (https://www.revosax.sachsen.de/vorschrift/18083-Aend-SaechsBesG): außer Kraft seit Ablauf des 2023-12-31
+- Änderung des Verwaltungsvollstreckungsgesetzes für den Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/18087): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über den Einheitlichen Ansprechpartner im Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/18088): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Kurtaxordnung (https://www.revosax.sachsen.de/vorschrift/18089): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Datenschutzdurchführungsgesetzes (https://www.revosax.sachsen.de/vorschrift/18090): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Polizeifachhochschulgesetzes (https://www.revosax.sachsen.de/vorschrift/18091): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen EGovernment-Gesetzes (https://www.revosax.sachsen.de/vorschrift/18092): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Fachhochschule-Meißen-Gesetzes (https://www.revosax.sachsen.de/vorschrift/18093): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über die Berufsbildung im öffentlichen Dienst (https://www.revosax.sachsen.de/vorschrift/18094): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes zur Ausführung des Personenstandsgesetzes (https://www.revosax.sachsen.de/vorschrift/18095): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes zur Ausführung des Bundesmeldegesetzes (https://www.revosax.sachsen.de/vorschrift/18096): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes über den Brandschutz, Rettungsdienst und Katastrophenschutz (https://www.revosax.sachsen.de/vorschrift/18097): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsische Archivgebührenverordnung (https://www.revosax.sachsen.de/vorschrift/18098): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Schieds- und Gütestellengesetzes (https://www.revosax.sachsen.de/vorschrift/18099): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Durchführungsverordnung zur SächsBO (https://www.revosax.sachsen.de/vorschrift/18100): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Zweiten Sächsischen Vermessungskostenverordnung (https://www.revosax.sachsen.de/vorschrift/18101): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Vermessungs- und Katastergesetzes (https://www.revosax.sachsen.de/vorschrift/18102): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Kommunalabgabengesetzes (https://www.revosax.sachsen.de/vorschrift/18103): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Vergabegesetzes (https://www.revosax.sachsen.de/vorschrift/18104): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Ausführungsgesetzes zum Eichgesetz und zum Einheiten- und Zeitgesetz (https://www.revosax.sachsen.de/vorschrift/18105): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Architektengesetzes (https://www.revosax.sachsen.de/vorschrift/18106): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Börsenrechtsdurchführungsverordnung (https://www.revosax.sachsen.de/vorschrift/18108): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über die Landesregulierungsbehörde (https://www.revosax.sachsen.de/vorschrift/18109): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Umweltinformationsgesetzes (https://www.revosax.sachsen.de/vorschrift/18111): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Lernmittelzulassungsverordnung (https://www.revosax.sachsen.de/vorschrift/18112): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Hochschulfreiheitsgesetzes (https://www.revosax.sachsen.de/vorschrift/18113): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Aufhebung der Benutzungsgebührenverordnung Eichwesen (https://www.revosax.sachsen.de/vorschrift/18114): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Aufhebung der LUA-Benutzungsgebührenverordnung (https://www.revosax.sachsen.de/vorschrift/18115): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Personenstandsverordnung (https://www.revosax.sachsen.de/vorschrift/18116): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Verordnung Heilberufe und Pharmazie (https://www.revosax.sachsen.de/vorschrift/18118): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Dolmetscherprüfungsverordnung (https://www.revosax.sachsen.de/vorschrift/18119): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Jagdverordnung (https://www.revosax.sachsen.de/vorschrift/18120): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Fischereiverordnung (https://www.revosax.sachsen.de/vorschrift/18121): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Aufhebung der Sächsischen Hochschulgebührenverordnung (https://www.revosax.sachsen.de/vorschrift/18122): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Ausführungsgesetzes zum Tierische Nebenprodukte-Beseitigungsgesetz und zu weiteren Vorschriften über die Verarbeitung und Beseitigung von nicht für den menschlichen Verzehr bestimmten tierischen Nebenprodukten (https://www.revosax.sachsen.de/vorschrift/18135): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Zuständigkeitsverordnung Tierische Nebenprodukte (https://www.revosax.sachsen.de/vorschrift/18137): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Finanzausgleichsgesetzes (https://www.revosax.sachsen.de/vorschrift/1814): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Verfassungsschutzgesetzes (https://www.revosax.sachsen.de/vorschrift/18156): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes zur Ausführung des Artikel 10-Gesetzes im Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/18157): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Gesetz zur Neuregelung des sächsischen Straßenverkehrsrechts (https://www.revosax.sachsen.de/vorschrift/18160-G-Neuregelung-Strassenverkehrsrecht): außer Kraft seit Ablauf des 2019-05-31
+- Änderung der Sächsischen Förderschülerbetreuungsverordnung (https://www.revosax.sachsen.de/vorschrift/18167): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Kindertageseinrichtungen-Finanzierungsverordnung (https://www.revosax.sachsen.de/vorschrift/18168): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schwangerschafts- und Schwangerschaftskonfliktberatungsstellenförderverordnung (https://www.revosax.sachsen.de/vorschrift/18170): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderung der Schwangerschafts- und Schwangerschaftskonfliktberatungs-stellenförderverordnung (https://www.revosax.sachsen.de/vorschrift/18171): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Verordnung des Sächsischen Staatsministeriums für Umwelt und Landwirtschaft zur Änderung der Sächsischen Jagdverordnung (https://www.revosax.sachsen.de/vorschrift/18174): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Verordnung der Sächsischen Staatsregierung zur Änderung der Sächsischen Waffengesetzdurchführungsverordnung (https://www.revosax.sachsen.de/vorschrift/18175): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der VwV Zeugnisse berufsbildende Schulen (https://www.revosax.sachsen.de/vorschrift/18188): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der VwV Stundentafeln berufsbildende Schulen (https://www.revosax.sachsen.de/vorschrift/18189): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Verwaltungsvorschrift des Sächsischen Staatsministeriums für Kultus zur besonderen Leistungsfeststellung in Klassenstufe 10 am Gymnasium im Schuljahr 2021/22 (https://www.revosax.sachsen.de/vorschrift/19214-VwV-BEL-2021-22): außer Kraft seit Ablauf des 2022-07-31
 - VwV Bedarf und Schuljahresablauf 2019/2020 (https://www.revosax.sachsen.de/vorschrift/18191-VwV-Bedarf-und-Schuljahresablauf-2019-2020): außer Kraft seit Ablauf des 2021-06-03
+- Änderung des Sächsischen Sicherheitswachtgesetzes (https://www.revosax.sachsen.de/vorschrift/18197): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes zum Schutz der Bevölkerung vor gefährlichen Hunden (https://www.revosax.sachsen.de/vorschrift/18198): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Versammlungsgesetzes (https://www.revosax.sachsen.de/vorschrift/18199): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes über den Brandschutz, Rettungsdienst und Katastrophenschutz (https://www.revosax.sachsen.de/vorschrift/18200): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Polizeifachhochschulgesetzes (https://www.revosax.sachsen.de/vorschrift/18201): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes zur Ausführung des Pass- und Personalausweisgesetzes im Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/18202): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Ausführungsgesetzes zum Glücksspielstaatsvertrag (https://www.revosax.sachsen.de/vorschrift/18203): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Denkmalschutzgesetzes (https://www.revosax.sachsen.de/vorschrift/18204): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes über die Presse (https://www.revosax.sachsen.de/vorschrift/18205): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Kontrollgesetzes (https://www.revosax.sachsen.de/vorschrift/18206): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Justizgesetzes (https://www.revosax.sachsen.de/vorschrift/18207): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Strafvollzugsgesetzes (https://www.revosax.sachsen.de/vorschrift/18208): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Untersuchungshaftvollzugsgesetzes (https://www.revosax.sachsen.de/vorschrift/18209): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Jugendstrafvollzugsgesetzes (https://www.revosax.sachsen.de/vorschrift/18210): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Sicherungsverwahrungsvollzugsgesetzes (https://www.revosax.sachsen.de/vorschrift/18211): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Straßengesetzes (https://www.revosax.sachsen.de/vorschrift/18212): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Waldgesetzes für den Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/18213): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes zur Ausführung strahlenschutzvorsorgerechtlicher Vorschriften (https://www.revosax.sachsen.de/vorschrift/18214): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Landesjugendhilfegesetzes (https://www.revosax.sachsen.de/vorschrift/18215): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Heilberufezuständigkeitsgesetzes (https://www.revosax.sachsen.de/vorschrift/1822): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen E-Government-Gesetzes (https://www.revosax.sachsen.de/vorschrift/18220): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Berufsqualifikationsfeststellungsgesetzes (https://www.revosax.sachsen.de/vorschrift/18221): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über die Errichtung der Sächsischen Anstalt für kommunale Datenverarbeitung (https://www.revosax.sachsen.de/vorschrift/18222): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Wahlgesetzes (https://www.revosax.sachsen.de/vorschrift/18223): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Architektengesetzes (https://www.revosax.sachsen.de/vorschrift/18224): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Ingenieurgesetzes (https://www.revosax.sachsen.de/vorschrift/18225): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Heilberufezuständigkeitsgesetzes (https://www.revosax.sachsen.de/vorschrift/18229): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Weiterbildungsgesetzes Gesundheitsfachberufe (https://www.revosax.sachsen.de/vorschrift/18230): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Sächsische Zulassungszahlenverordnung 2019/2020 (https://www.revosax.sachsen.de/vorschrift/18232-Saechsische-Zulassungszahlenverordnung-2019-2020): außer Kraft seit Ablauf des 2020-07-14
+- Änderung des Sächsischen Beamtengesetzes (https://www.revosax.sachsen.de/vorschrift/18242): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Beamtenversorgungsgesetzes (https://www.revosax.sachsen.de/vorschrift/18243): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Hochschulzulassungsgesetzes (https://www.revosax.sachsen.de/vorschrift/18245): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes zum Studienakkreditierungsstaatsvertrag (https://www.revosax.sachsen.de/vorschrift/18246): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes über Schulen in freier Trägerschaft (https://www.revosax.sachsen.de/vorschrift/18250): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Zuschussverordnung (https://www.revosax.sachsen.de/vorschrift/18251): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Besoldungsgesetzes (https://www.revosax.sachsen.de/vorschrift/18262): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Besoldungsgesetzes zum Jahr 2020 (https://www.revosax.sachsen.de/vorschrift/18263): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Besoldungsgesetzes zum Jahr 2021 (https://www.revosax.sachsen.de/vorschrift/18264): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Beamtenversorgungsgesetzes (https://www.revosax.sachsen.de/vorschrift/18265): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Beamtenversorgungsgesetzes zum Jahr 2020 (https://www.revosax.sachsen.de/vorschrift/18266): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Beamtenversorgungsgesetzes zum Jahr 2021 (https://www.revosax.sachsen.de/vorschrift/18267): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung der Verordnung der Sächsischen Staatsregierung über die Schiedsstelle für die Festsetzung der Krankenhauspflegesätze (https://www.revosax.sachsen.de/vorschrift/1827): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Erschwerniszulagen- und Mehrarbeitsvergütungsverordnung (https://www.revosax.sachsen.de/vorschrift/18271): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Heilverfahrensverordnung (https://www.revosax.sachsen.de/vorschrift/18272): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Stellenobergrenzenverordnung (https://www.revosax.sachsen.de/vorschrift/18274): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Vollstreckungsvergütungsverordnung (https://www.revosax.sachsen.de/vorschrift/18275): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Gesetz zur Änderung des Sächsischen Hochschulzulassungsgesetzes (https://www.revosax.sachsen.de/vorschrift/1828-Aend-SaechsHZG): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
+- Änderung des Landesblindengeldgesetzes (https://www.revosax.sachsen.de/vorschrift/18284): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes zur Errichtung einer „Stiftung Sächsische Behindertenselbsthilfe – Otto Perl“ (https://www.revosax.sachsen.de/vorschrift/18285): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Wahlgesetzes (https://www.revosax.sachsen.de/vorschrift/18286): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Gemeindeordnung (https://www.revosax.sachsen.de/vorschrift/18287): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Landkreisordnung (https://www.revosax.sachsen.de/vorschrift/18288): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Kommunalwahlgesetzes (https://www.revosax.sachsen.de/vorschrift/18289): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über Volksantrag, Volksbegehren und Volksentscheid (https://www.revosax.sachsen.de/vorschrift/18290): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Barrierefreie-Websites-Gesetzes (https://www.revosax.sachsen.de/vorschrift/18291): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Aufhebung der Förderzuständigkeitsverordnung SMJus (https://www.revosax.sachsen.de/vorschrift/18294): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Durchführungsverordnung zum Sächsischen Vermessungs- und Katastergesetz (https://www.revosax.sachsen.de/vorschrift/18297): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des ZDF-Staatsvertrages (https://www.revosax.sachsen.de/vorschrift/1830): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Lehramtsprüfungsordnung II (https://www.revosax.sachsen.de/vorschrift/18300): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Verordnung über Sachverständige nach § 18 BBodSchG (https://www.revosax.sachsen.de/vorschrift/18306): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Richtlinie zur Förderung von Maßnahmen zur Verbesserung des Gewässerzustandes und des präventiven Hochwasserschutzes (https://www.revosax.sachsen.de/vorschrift/18315): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Förderrichtlinie Siedlungswasserwirtschaft (https://www.revosax.sachsen.de/vorschrift/18316): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Förderrichtlinie Inwertsetzung von belasteten Flächen (https://www.revosax.sachsen.de/vorschrift/18317): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Bekanntmachung des Sächsischen Staatsministeriums der Finanzen über die Fortschreibung des Besoldungsdurchschnitts für den Bereich der Universitäten sowie für den Fachhochschulbereich gemäß § 38 Absatz 2 Satz 3 des Sächsischen Besoldungsgesetzes (https://www.revosax.sachsen.de/vorschrift/18319-Bek-Besoldungsdurchschnitt-): außer Kraft seit Ablauf des 2023-12-31
+- Verwaltungsvorschrift des Sächsischen Staatsministeriums der Finanzen zur Änderung der Verwaltungsvorschrift VwV A 14-Qualifizierung Steuerverwaltung (https://www.revosax.sachsen.de/vorschrift/18322-Aend-VwV-A-14-Qualifizierung-Steuerverwaltung): außer Kraft seit Ablauf des 2025-09-18
+- Verordnung des Regierungspräsidiums Chemnitz zur Euro-bedingten Änderung der Verordnungen über das Verbot der Prostitution zum Schutz der Jugend und des öffentlichen Anstandes der Städte Chemnitz, Zwickau und Plauen (https://www.revosax.sachsen.de/vorschrift/18324-Aend-VO-ueber-Prostitution-Chemnitz-Zwickau-und-Plauen): außer Kraft seit Ablauf des 2020-03-09
 - Änderung des Rundfunkfinanzierungsstaatsvertrages (https://www.revosax.sachsen.de/vorschrift/1833): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Dritte Verordnung des Sächsischen Staatsministeriums der Justiz zur Änderung der Sächsischen Gerichtsvollzieherentschädigungsverordnung (https://www.revosax.sachsen.de/vorschrift/18336-Aend-SaechsGVEVO): außer Kraft seit Ablauf des 2024-07-31
 - FRL Meisterbonus (https://www.revosax.sachsen.de/vorschrift/18345-FRL-Meisterbonus): außer Kraft seit Ablauf des 2022-06-30
+- Erste Richtlinie zur Änderung der Richtlinie des Sächsischen Staatsministeriums für Soziales und Verbraucherschutz, Geschäftsbereich Gleichstellung und Integration, zur Förderung von Projekten für das Landesprogramm „Weltoffenes Sachsen für Demokratie und Toleranz“ (Förderrichtlinie Weltoffenes Sachsen – FördRL WOS) (https://www.revosax.sachsen.de/vorschrift/18346-Aend-FoerdRL-WOS): außer Kraft seit Ablauf des 2020-03-19
+- Änderung des Sächsischen E-Government-Gesetzes (https://www.revosax.sachsen.de/vorschrift/18350): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Zustimmung zum Dritten Glücksspieländerungsstaatsvertrag (https://www.revosax.sachsen.de/vorschrift/18352): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Ausführungsgesetzes zum Glücksspielstaatsvertrag (https://www.revosax.sachsen.de/vorschrift/18353): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Spielbankengesetzes (https://www.revosax.sachsen.de/vorschrift/18354): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Denkmalschutzgesetzes (https://www.revosax.sachsen.de/vorschrift/18359): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Verordnung des Sächsischen Staatsministeriums des Innern zur Aufhebung der Sächsischen Denkmalschutzförderungsverordnung (https://www.revosax.sachsen.de/vorschrift/18362-Aufhebung-SaechsDSchfoeVO): außer Kraft seit Ablauf des 2019-09-01
+- Änderung der Sächsischen E-Justizverordnung (https://www.revosax.sachsen.de/vorschrift/18365): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderung der Sächsischen E-Justizverordnung (https://www.revosax.sachsen.de/vorschrift/18366): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Strafvollzugsgesetzes (https://www.revosax.sachsen.de/vorschrift/18377): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Jugendstrafvollzugsgesetzes (https://www.revosax.sachsen.de/vorschrift/18378): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Sicherungsverwahrungsvollzugsgesetzes (https://www.revosax.sachsen.de/vorschrift/18379): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Untersuchungshaftvollzugsgesetzes (https://www.revosax.sachsen.de/vorschrift/18380): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Jugendarrestvollzugsgesetzes (https://www.revosax.sachsen.de/vorschrift/18381): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Justizvollzugssicherheitsgesetzes (https://www.revosax.sachsen.de/vorschrift/18382): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes über die Hilfen und die Unterbringung bei psychischen Krankheiten (https://www.revosax.sachsen.de/vorschrift/18383): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes zur Neustrukturierung des Polizeirechtes des Freistaates Sachsen (https://www.revosax.sachsen.de/vorschrift/18385): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Datenschutz-Umsetzungsgesetzes (https://www.revosax.sachsen.de/vorschrift/18386): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gedenkstättenstiftungsgesetzes (https://www.revosax.sachsen.de/vorschrift/18388): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Besoldungsgesetzes (https://www.revosax.sachsen.de/vorschrift/18394): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Folgeänderung (https://www.revosax.sachsen.de/vorschrift/18395): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Verwaltungsvorschrift des Sächsisches Staatsministeriums für Soziales und Verbraucherschutz zur Aufhebung der Richtlinie zur Gewährung von Zuschüssen an die Sächsische Tierseuchenkasse (https://www.revosax.sachsen.de/vorschrift/18398-Aufhebung-RL-Zuschuesse-Tierseuchenkasse): außer Kraft seit Ablauf des 2019-09-21
 - Bekanntmachung des Staatsbetriebes Geobasisinformation und Vermessung Sachsen über das Außerkrafttreten einer Verwaltungsvorschrift (https://www.revosax.sachsen.de/vorschrift/18410-Bek-aK-VwV-BBiG-Entschaedigung-GeoSN): außer Kraft seit Ablauf des 2019-10-06
 - VwV Jahresabschluss 2019 (https://www.revosax.sachsen.de/vorschrift/18412-VwV-Jahresabschluss-2019): außer Kraft seit Ablauf des 2020-12-31
+- Verwaltungsvorschrift des Sächsischen Staatsministeriums der Justiz zur Änderung der VwV Geschäftsleiter (https://www.revosax.sachsen.de/vorschrift/18450-Aend-VwV-Geschaeftsleiter): außer Kraft seit Ablauf des 2023-12-31
+- Änderung der RL gebundener Mietwohnraum (https://www.revosax.sachsen.de/vorschrift/18453): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änder der RL Wohnraumanpassung (https://www.revosax.sachsen.de/vorschrift/18454): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der RL Wohneigentum ländlicher Raum (https://www.revosax.sachsen.de/vorschrift/18456): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Bekanntmachung des Sächsischen Staatsministeriums des Innern über den Stundensatz zur Honorarberechnung der Prüfsachverständigen für die Prüfung technischer Anlagen und der Prüfsachverständigen für den Erd- und Grundbau (https://www.revosax.sachsen.de/vorschrift/18457-Bek-ueber-den-Stundensatz-zur-Honorarberechnung): außer Kraft seit Ablauf des 2020-12-31
 - Bekanntmachung des Sächsischen Staatsministeriums für Wirtschaft, Arbeit und Verkehr über die Ergebnisse der Berechnungen nach § 2 Absatz 3 des Gesetzes zur Finanzierung des Ausbildungsverkehrs im Öffentlichen Personennahverkehr (https://www.revosax.sachsen.de/vorschrift/18458-Bek-nach-OePNVFinAusG): außer Kraft seit Ablauf des 2020-12-31
 - Verordnung der Landesdirektion Sachsen zur Aufhebung der Verordnung des Regierungspräsidiums Dresden über das Verbot der Prostitution zum Schutze des öffentlichen Anstandes und der Jugend in der Stadt Hoyerswerda (https://www.revosax.sachsen.de/vorschrift/18467-Aufhebung-VO-Verbot-der-Prostitution-Hoyerswerda): außer Kraft seit Ablauf des 2020-01-02
+- Verordnung der Landesdirektion Sachsen zur Aufhebung der Verordnung des Regierungspräsidiums Dresden über das Verbot der Prostitution zum Schutze des öffentlichen Anstandes und der Jugend in der Stadt Hoyerswerda (https://www.revosax.sachsen.de/vorschrift/18467-Aufhebung-VO-Verbot-der-Prostitution-Hoyerswerda): außer Kraft seit Ablauf des 2020-01-02
+- Änderung des Sächsischen Straßengesetzes (https://www.revosax.sachsen.de/vorschrift/18474): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über die Umweltverträglichkeitsprüfung im Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/18475): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Berufsordnung Pflegefachkräfte (https://www.revosax.sachsen.de/vorschrift/18479): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Weiterbildungsverordnung Gesundheitsfachberufe (https://www.revosax.sachsen.de/vorschrift/18480): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Verordnung des Sächsischen Staatsministeriums für Soziales und Verbraucherschutz zur Durchführung des Sächsischen Betreuungs- und Wohnqualitätsgesetzes (https://www.revosax.sachsen.de/vorschrift/18481): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung der Gemeindeordnung für den Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/1851): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Richtlinie gebundener Mietwohnraum (https://www.revosax.sachsen.de/vorschrift/18513): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Richtlinie Wohnraumanpassung (https://www.revosax.sachsen.de/vorschrift/18515): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Richtlinie Seniorengerecht Umbauen (https://www.revosax.sachsen.de/vorschrift/18516): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Richtlinie Wohneigentum ländlicher Raum (https://www.revosax.sachsen.de/vorschrift/18517): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Richtlinie des Sächsischen Staatsministeriums für Wirtschaft, Arbeit und Verkehr zur Änderung der Förderrichtlinie des Sächsischen Staatsministeriums für Wirtschaft, Arbeit und Verkehr zur Förderung der wirtschaftsnahen Infrastruktur im Rahmen der Gemeinschaftsaufgabe „Verbesserung der regionalen Wirtschaftsstruktur“ (https://www.revosax.sachsen.de/vorschrift/18524-Aend-GRW-Infra): außer Kraft seit Ablauf des 2022-06-30
+- Richtlinie des Sächsischen Staatsministeriums für Wirtschaft, Arbeit und Verkehr zur Änderung der Richtlinie Mikrodarlehen (https://www.revosax.sachsen.de/vorschrift/18526-Aend-RL-Mikrodarlehen): außer Kraft seit Ablauf des 2023-12-31
+- Richtlinie des Sächsischen Staatsministeriums für Wirtschaft, Arbeit und Verkehr zur Änderung der Richtlinie des Sächsischen Staatsministeriums für Wirtschaft, Arbeit und Verkehr über die Gewährung von Fördermitteln zur Verbesserung der touristischen Schifffahrt (https://www.revosax.sachsen.de/vorschrift/18531-Aend-RL-Schiff): außer Kraft seit Ablauf des 2023-12-31
+- Richtlinie des Sächsischen Staatsministeriums für Wirtschaft, Arbeit und Verkehr zur Änderung der Förderrichtlinie des Sächsischen Staatsministeriums für Wirtschaft, Arbeit und Verkehr zur Umsetzung des Landesprogramms zur Bekämpfung der Langzeitarbeitslosigkeit – Sozialer Arbeitsmarkt (https://www.revosax.sachsen.de/vorschrift/18532-Aend-FRL-Bekaempfung-der-Langzeitarbeitslosigkeit-): außer Kraft seit Ablauf des 2023-12-31
 - Abschaffung der Gewährträgerhaftung, Ersetzung der Anstaltslast (https://www.revosax.sachsen.de/vorschrift/1854): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Zweite Richtlinie des Sächsischen Staatsministeriums für Umwelt und Landwirtschaft zur Änderung der Förderrichtlinie Gewässer/Hochwasserschutz (https://www.revosax.sachsen.de/vorschrift/18548-Aend-FRL-Gewaesser-Hochwasserschutz): außer Kraft seit Ablauf des 2024-09-19
+- Richtlinie des Sächsischen Staatsministeriums des Innern zur Änderung der Förderrichtlinie Fanprojekte (https://www.revosax.sachsen.de/vorschrift/18556-Aend-FRL-Fanprojekte): außer Kraft seit Ablauf des 2023-07-06
 - VwV Trichinenerstattung Schwarzwild (https://www.revosax.sachsen.de/vorschrift/20309-VwV-Trichinenerstattung-Schwarzwild): außer Kraft seit Ablauf des 2025-12-31
+- Änderung der Sächsischen Versammlungsstättenverordnung (https://www.revosax.sachsen.de/vorschrift/18559): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Feuerungsverordnung (https://www.revosax.sachsen.de/vorschrift/18560): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Bauprodukten- und Bauartenverordnung (https://www.revosax.sachsen.de/vorschrift/18561): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Aus- und Fortbildungsgebührenverordnung (https://www.revosax.sachsen.de/vorschrift/18564): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Sächsischen Privatrundfunkgesetzes (https://www.revosax.sachsen.de/vorschrift/1857): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Dritte Richtlinie des Sächsischen Staatsministeriums der Justiz zur Änderung der Richtlinie zur Förderung von Querschnittsaufgaben der Betreuungsvereine (https://www.revosax.sachsen.de/vorschrift/18571-Aend-RL-Querschnittsaufgaben-Betreuungsvereine): außer Kraft seit Ablauf des 2023-12-31
+- Änderung der RL Digitale Schulen (https://www.revosax.sachsen.de/vorschrift/18573): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Verwaltungsvorschrift des Sächsischen Staatsministeriums für Kultus zur Finanzierung regionaler und landesweiter Projekte zur Digitalisierung des Schulwesens (https://www.revosax.sachsen.de/vorschrift/18574): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung der VwV über die Einrichtung einer Entschädigungsstelle für Opfer der SED-Unrechtsjustiz (https://www.revosax.sachsen.de/vorschrift/1861): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Verwaltungsvorschrift des Sächsischen Staatsministeriums für Kultus zur Änderung der VwV Bedarf und Schuljahresablauf 2019/2020 (https://www.revosax.sachsen.de/vorschrift/18632-Aend-VwV-Bedarf-und-Schuljahresablauf-2019-2020): außer Kraft seit Ablauf des 2021-06-03
+- Verwaltungsvorschrift des Sächsischen Staatsministeriums für Kultus zur Änderung der VwV Bedarf und Schuljahresablauf 2019/2020 (https://www.revosax.sachsen.de/vorschrift/18633-Aend-VwV-Bedarf-und-Schuljahresablauf-2019-2020): außer Kraft seit Ablauf des 2021-06-03
+- Änderung der Lehramtsprüfungsordnung II (https://www.revosax.sachsen.de/vorschrift/18649): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Lehrerausbildungszuschussverordnung (https://www.revosax.sachsen.de/vorschrift/18650): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Mittelstandsrichtlinie (https://www.revosax.sachsen.de/vorschrift/18653-Mittelstandsrichtlinie): außer Kraft seit Ablauf des 2024-06-30
 - Bekanntmachung des Sächsischen Staatsministeriums für Soziales und Gesellschaftlichen Zusammenhalt über die Berechnungswerte für das Jahr 2020 gemäß § 8 der Pauschalförderungsverordnung (https://www.revosax.sachsen.de/vorschrift/18657-Bek-nach-8-PauschVO): außer Kraft seit Ablauf des 2020-12-31
 - Nachtragshaushaltsgesetz 2019/2020 (https://www.revosax.sachsen.de/vorschrift/18659-Nachtragshaushaltsgesetz-2019-2020): außer Kraft seit Ablauf des 2020-12-31
+- Dritte Verordnung des Sächsischen Staatsministeriums für Kultus zur Änderung der Weiterbildungsförderungsverordnung (https://www.revosax.sachsen.de/vorschrift/18666-Aend-WbFoeVO): außer Kraft seit Ablauf des 2024-05-29
 - Änderung der VwV Stundentafeln berufsbildende Schulen (https://www.revosax.sachsen.de/vorschrift/18672): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - VwV Bedarf und Schuljahresablauf 2020/2021 (https://www.revosax.sachsen.de/vorschrift/18674-VwV-Bedarf-und-Schuljahresablauf-2020-2021): außer Kraft seit Ablauf des 2022-06-02
 - Richtlinie Ausbildungszuschuss (https://www.revosax.sachsen.de/vorschrift/18682-Richtlinie-Ausbildungszuschuss): außer Kraft seit Ablauf des 2020-12-31
 - Entscheidung des Sächsischen Oberverwaltungsgerichts (https://www.revosax.sachsen.de/vorschrift/18684-Entscheidung-des-Saechsischen-Oberverwaltungsgerichts): außer Kraft seit Ablauf des 2020-05-14
+- Änderung der Sächsischen Feuerwehrverordnung (https://www.revosax.sachsen.de/vorschrift/18692): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Lehramtsprüfungsordnung I (https://www.revosax.sachsen.de/vorschrift/18695): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Lehramtsprüfungsordnung II (https://www.revosax.sachsen.de/vorschrift/18696): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - RL Corona-Soforthilfe soziale Organisationen (https://www.revosax.sachsen.de/vorschrift/18700-RL-Corona-Soforthilfe-soziale-Organisationen): außer Kraft seit Ablauf des 2020-12-31
 - RL Härtefälle gemeinnützige Träger SMEKUL 2020 (https://www.revosax.sachsen.de/vorschrift/18702-RL-Haertefaelle-gemeinnuetzige-Traeger-SMEKUL-2020): außer Kraft seit Ablauf des 2020-12-31
+- Änderung der VwV Informationssicherheit SMK (https://www.revosax.sachsen.de/vorschrift/18706): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Verwaltungsvorschrift des Sächsischen Staatsministeriums für Kultus zur Änderung der VwV Bedarf und Schuljahresablauf 2019/2020 (https://www.revosax.sachsen.de/vorschrift/18709-Aend-VwV-Bedarf-und-Schuljahresablauf-2019-2020): außer Kraft seit Ablauf des 2021-06-03
 - Sächsische Kappungsgrenzen-Verordnung (https://www.revosax.sachsen.de/vorschrift/18727-Saechsische-Kappungsgrenzen-Verordnung): außer Kraft seit Ablauf des 2025-06-30
+- Änderung der Schulordnung Gymnasien Abiturprüfung (https://www.revosax.sachsen.de/vorschrift/18730): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Abendgymnasien- und Kollegverordnung (https://www.revosax.sachsen.de/vorschrift/18731): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Prüfungsverordnung Waldorfschulen (https://www.revosax.sachsen.de/vorschrift/18732): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Landesjugendhilfegesetzes (https://www.revosax.sachsen.de/vorschrift/1874): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Verwaltungsvorschrift des Sächsischen Staatsministeriums für Kultus zur Änderung der VwV Beurteilung Beamte Schuldienst (https://www.revosax.sachsen.de/vorschrift/18742-Aend-VwV-Beurteilung-Beamte-Schuldienst): außer Kraft seit Ablauf des 2020-12-31
 - Berichtigung der Sächsischen Staatskanzlei zur Geschäftsordnung der Sächsischen Staatsregierung (https://www.revosax.sachsen.de/vorschrift/18745-Ber-GeschoSReg): außer Kraft seit Ablauf des 2023-12-31
 - RL Corona-Härtefälle Kultur (https://www.revosax.sachsen.de/vorschrift/18746-RL-Corona-Haertefaelle-Kultur): außer Kraft seit Ablauf des 2022-12-31
+- Änderung des Sächsischen Gesetzes zur Durchführung des Staatsvertrages über den Rundfunk im vereinten Deutschland (https://www.revosax.sachsen.de/vorschrift/18755): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes zum Neunten Rundfunkänderungsstaatsvertrag (https://www.revosax.sachsen.de/vorschrift/18756): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - RL Erzieherumschulung (https://www.revosax.sachsen.de/vorschrift/18760-RL-Erzieherumschulung): außer Kraft seit Ablauf des 2026-03-01
 - Mobile-Endgeräte-Förderverordnung (https://www.revosax.sachsen.de/vorschrift/18768-Mobile-Endgeraete-Foerderverordnung): außer Kraft seit Ablauf des 2020-12-31
+- Verordnung des Sächsischen Staatsministeriums für Soziales und Gesellschaftlichen Zusammenhalt zur Änderung der Sächsischen Corona-Quarantäne-Verordnung (https://www.revosax.sachsen.de/vorschrift/18770-Aend-Saechsische-Corona-Quarantaene-Verordnung): außer Kraft seit Ablauf des 2020-11-01
 - Richtlinie Coronahilfe-Kinos (https://www.revosax.sachsen.de/vorschrift/18772-Richtlinie-Coronahilfe-Kinos): außer Kraft seit Ablauf des 2020-12-31
+- Änderung des Gesetzes über Volksantrag, Volksbegehren und Volksentscheid (https://www.revosax.sachsen.de/vorschrift/18781): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Heilberufekammergesetzes (https://www.revosax.sachsen.de/vorschrift/18782): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Schulgesetzes (https://www.revosax.sachsen.de/vorschrift/18784): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes über Schulen in freier Trägerschaft (https://www.revosax.sachsen.de/vorschrift/18785): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes zur Durchführung des Staatsvertrages über den Rundfunk im vereinten Deutschland (https://www.revosax.sachsen.de/vorschrift/18788): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Aufhebung des Rundfunkstaatsvertrages (https://www.revosax.sachsen.de/vorschrift/18791): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Jugendmedienschutz-Staatsvertrages (https://www.revosax.sachsen.de/vorschrift/18792): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des ARD-Staatsvertrages (https://www.revosax.sachsen.de/vorschrift/18793): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des ZDF-Staatsvertrages (https://www.revosax.sachsen.de/vorschrift/18794): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Deutschlandradio-Staatsvertrages (https://www.revosax.sachsen.de/vorschrift/18795): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Rundfunkfinanzierungsstaatsvertrages (https://www.revosax.sachsen.de/vorschrift/18796): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Rundfunkbeitragsstaatsvertrages (https://www.revosax.sachsen.de/vorschrift/18797): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Finanzausgleichsgesetzes (https://www.revosax.sachsen.de/vorschrift/18800): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Gemeindeordnung (https://www.revosax.sachsen.de/vorschrift/18801): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Investitionskraftstärkungsgesetzes (https://www.revosax.sachsen.de/vorschrift/18802): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über die Errichtung eines Sondervermögens „Brücken in die Zukunft“ (https://www.revosax.sachsen.de/vorschrift/18803): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes über Schulen in freier Trägerschaft (https://www.revosax.sachsen.de/vorschrift/18805): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Zuschussverordnung (https://www.revosax.sachsen.de/vorschrift/18806): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - RL Corona-Soforthilfe Chancengleichheit (https://www.revosax.sachsen.de/vorschrift/18811-RL-Corona-Soforthilfe-Chancengleichheit): außer Kraft seit Ablauf des 2021-06-30
+- Änderung der Ausbildungs- und Prüfungsordnung für Amtsanwälte (https://www.revosax.sachsen.de/vorschrift/18818): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Achte Verordnung des Sächsischen Staatsministeriums der Justiz und für Demokratie, Europa und Gleichstellung zur Änderung der Ausbildungs- und Prüfungsordnung für Juristen des Freistaates Sachsen (https://www.revosax.sachsen.de/vorschrift/18820-Aend-SaechsJAPO): außer Kraft seit Ablauf des 2021-10-08
+- Zweite Verordnung des Sächsischen Staatsministeriums für Soziales und Gesellschaftlichen Zusammenhalt zur Änderung der Sächsischen Corona-Quarantäne-Verordnung (https://www.revosax.sachsen.de/vorschrift/18823-Aend-SaechsCoronaQuarVO): außer Kraft seit Ablauf des 2020-11-01
+- Richtlinie des Sächsischen Staatsministeriums für Wirtschaft, Arbeit und Verkehr zur Änderung der Förderrichtlinie des Sächsischen Staatsministeriums für Wirtschaft, Arbeit und Verkehr zur Förderung der wirtschaftsnahen Infrastruktur im Rahmen der Gemeinschaftsaufgabe „Verbesserung der regionalen Wirtschaftsstruktur“ (https://www.revosax.sachsen.de/vorschrift/18824-Aend-GRW-Infra): außer Kraft seit Ablauf des 2022-06-30
+- Änderung der VwV Stundentafeln berufsbildende Schulen (https://www.revosax.sachsen.de/vorschrift/18827): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der VwV Zeugnisse berufsbildende Schulen (https://www.revosax.sachsen.de/vorschrift/18828): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Verordnung des Ministerpräsidenten zur Änderung der Verordnung über die Ernennung der Beamten des Freistaates Sachsen (https://www.revosax.sachsen.de/vorschrift/1883-Aend-Ernennungsverordnung): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
+- Änderung des Sächsischen Ausführungsgesetzes zum Glücksspielstaatsvertrag (https://www.revosax.sachsen.de/vorschrift/18836): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des ARD-Staatsvertrages (https://www.revosax.sachsen.de/vorschrift/1884): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Berufsakademie-Datenverordnung (https://www.revosax.sachsen.de/vorschrift/18840-Berufsakademie-Datenverordnung): außer Kraft seit Ablauf des 2026-05-31
+- Dritte Verordnung des Sächsischen Staatsministeriums für Soziales und Gesellschaftlichen Zusammenhalt zur Änderung der Sächsischen Corona-Quarantäne-Verordnung (https://www.revosax.sachsen.de/vorschrift/18843-Aend-SaechsCoronaQuarVO): außer Kraft seit Ablauf des 2020-11-01
 - ESF-Richtlinie Unternehmensgründungen aus der Wissenschaft (https://www.revosax.sachsen.de/vorschrift/18845-ESF-Richtlinie-Unternehmensgruendungen-aus-der-Wissenschaft): außer Kraft seit Ablauf des 2023-12-31
 - RL Corona-Billigkeitsleistungen ÖPNV (https://www.revosax.sachsen.de/vorschrift/18847-RL-Corona-Billigkeitsleistungen-OePNV): außer Kraft seit Ablauf des 2021-12-31
+- Richtlinie des Sächsischen Staatsministeriums für Wirtschaft, Arbeit und Verkehr zur Änderung des Fördererlasses zur Förderung der Einrichtung eines selbstorganisierten Sächsischen Zentrums für Kultur- und Kreativwirtschaft (Fördererlass Sächsisches Zentrum für Kultur- und Kreativwirtschaft) (https://www.revosax.sachsen.de/vorschrift/18851-Aend-Foerdererlass-Saechsisches-Zentrum-fuer-Kultur-und-Kreativwirtschaft): außer Kraft seit Ablauf des 2023-12-31
+- Verwaltungsvorschrift des Sächsischen Staatsministeriums für Kultus zur Änderung der Verwaltungsvorschrift des Sächsischen Staatsministeriums für Kultus zur Bedarfsberechnung für die Unterrichtsversorgung, die Unterrichtsorganisation und zum Ablauf des Schuljahres 2020/2021 (VwV Bedarf und Schuljahresablauf 2020/2021) (https://www.revosax.sachsen.de/vorschrift/18854-Aend-VwV-Bedarf-und-Schuljahresablauf-2020-2021): außer Kraft seit Ablauf des 2022-06-02
+- Vierte Verordnung des Sächsischen Staatsministeriums für Soziales und Gesellschaftlichen Zusammenhalt zur Änderung der Sächsischen Corona-Quarantäne-Verordnung (https://www.revosax.sachsen.de/vorschrift/18858-Aend-SaechsCoronaQuarVO): außer Kraft seit Ablauf des 2020-11-01
 - Bekanntmachung des Sächsischen Staatsministeriums für Soziales und Gesellschaftlichen Zusammenhalt über die Trägereinrichtungen der klinischen Krebsregister im Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/18859-Bek-Traegereinrichtungen-der-klinischen-Krebsregister-): außer Kraft seit Ablauf des 2024-06-28
 - VwV Jahresabschluss 2020 (https://www.revosax.sachsen.de/vorschrift/18860-VwV-Jahresabschluss-2020): außer Kraft seit Ablauf des 2021-10-21
+- Änderung der Förderrichtlinie SchulInfra (https://www.revosax.sachsen.de/vorschrift/18862): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Verordnung des Sächsischen Staatsministeriums für Soziales und Gesellschaftlichen Zusammenhalt zur Änderung der Sächsischen Corona-Schutz-Verordnung (https://www.revosax.sachsen.de/vorschrift/18866-Aend-SaechsCoronaSchVO): außer Kraft seit Ablauf des 2020-10-23
+- Änderung des Sächsischen Berufsqualifikationsfeststellungsgesetzes (https://www.revosax.sachsen.de/vorschrift/18871): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Sozialanerkennungsgesetzes (https://www.revosax.sachsen.de/vorschrift/18872): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Ingenieurgesetzes (https://www.revosax.sachsen.de/vorschrift/18874): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Architektengesetzes (https://www.revosax.sachsen.de/vorschrift/18875): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Berufsschule (https://www.revosax.sachsen.de/vorschrift/18878): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Berufsvorbereitungsjahrzuweisungsverordnung (https://www.revosax.sachsen.de/vorschrift/18881): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Berufsfachschule (https://www.revosax.sachsen.de/vorschrift/18882): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Förderrichtlinie Kinderbetreuungsfinanzierung Bund (https://www.revosax.sachsen.de/vorschrift/18887-Foerderrichtlinie-Kinderbetreuungsfinanzierung-Bund): außer Kraft seit Ablauf des 2023-12-31
+- Verwaltungsvorschrift des Sächsischen Staatsministeriums für Soziales und Gesellschaftlichen Zusammenhalt zur Aufhebung der Verwaltungsvorschrift des Staatsministeriums für Soziales und Verbraucherschutz über Gebühren für Rückstandsuntersuchungen gemäß nationalem Rückstandskontrollplan (https://www.revosax.sachsen.de/vorschrift/18895-Aufhebung-VwV-Gebuehren-fuer-Rueckstandsuntersuchungen): außer Kraft seit Ablauf des 2020-11-14
 - Bekanntmachung des Sächsischen Staatsministeriums für Regionalentwicklung über den Stundensatz zur Honorarberechnung der Prüfsachverständigen für die Prüfung technischer Anlagen und der Prüfsachverständigen für den Erd- und Grundbau (https://www.revosax.sachsen.de/vorschrift/18896-Bek-Stundensatz): außer Kraft seit Ablauf des 2021-12-31
+- Verordnung des Sächsischen Staatsministeriums für Kultus zur Änderung der Schulordnung Berufsfachschule (https://www.revosax.sachsen.de/vorschrift/18906-Aend-BFSO): außer Kraft seit Ablauf des 2021-07-31
+- Vierte Verordnung des Sächsischen Staatsministeriums für Kultus zur Änderung der Weiterbildungsförderungsverordnung (https://www.revosax.sachsen.de/vorschrift/18907-Aend-WbFoeVO): außer Kraft seit Ablauf des 2024-05-29
+- Änderung der Weiterbildungsverordnung Gesundheitsfachberufe (https://www.revosax.sachsen.de/vorschrift/18911): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Verordnung des Sächsischen Staatsministeriums für Soziales und Verbraucherschutz zur Durchführung des Sächsischen Betreuungs- und Wohnqualitätsgesetzes (https://www.revosax.sachsen.de/vorschrift/18912): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Pflegeberufegesetz-Umsetzungsverordnung (https://www.revosax.sachsen.de/vorschrift/18913): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Richtlinie des Sächsischen Staatsministeriums für Wissenschaft, Kultur und Tourismus zur Änderung der RL Corona-Härtefälle Kultur (https://www.revosax.sachsen.de/vorschrift/18915-Aend-RL-Corona-Haertefaelle-Kultur): außer Kraft seit Ablauf des 2022-12-31
+- Verwaltungsvorschrift des Sächsischen Staatsministeriums für Kultus zur Änderung der VwV Bedarf und Schuljahresablauf 2020/2021 (https://www.revosax.sachsen.de/vorschrift/18918-Aend-VwV-Bedarf-und-Schuljahresablauf-2020-2021): außer Kraft seit Ablauf des 2022-06-02
+- Änderung des Kommunalwahlgesetzes (https://www.revosax.sachsen.de/vorschrift/18941): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Gemeindeordnung (https://www.revosax.sachsen.de/vorschrift/18942): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Landkreisordnung (https://www.revosax.sachsen.de/vorschrift/18943): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Finanzausgleichsgesetzes (https://www.revosax.sachsen.de/vorschrift/18949): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Schulgesetzes (https://www.revosax.sachsen.de/vorschrift/18951): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über Kindertageseinrichtungen (https://www.revosax.sachsen.de/vorschrift/18952): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Beamtengesetzes (https://www.revosax.sachsen.de/vorschrift/18954): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Hochschulfreiheitsgesetzes (https://www.revosax.sachsen.de/vorschrift/18955): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des ARD-Staatsvertrages (https://www.revosax.sachsen.de/vorschrift/1896): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Lehramtsprüfungsordnung II (https://www.revosax.sachsen.de/vorschrift/18960): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - FRL Nachhaltig aus der Krise (https://www.revosax.sachsen.de/vorschrift/18966-FRL-Nachhaltig-aus-der-Krise): außer Kraft seit Ablauf des 2022-12-31
+- Verwaltungsvorschrift des Sächsischen Staatsministeriums der Finanzen zur Änderung der Verwaltungsvorschrift des Sächsischen Staatsministeriums der Finanzen zur Haushaltssystematik des Freistaates Sachsen (https://www.revosax.sachsen.de/vorschrift/18977-Aend-VwV-HS-Sachsen): außer Kraft seit Ablauf des 2024-12-31
 - Änderung der Gemeindeordnung für den Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/1898): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Verwaltungsvorschrift des Sächsischen Staatsministeriums für Kultus zur Änderung der VwV Bedarf und Schuljahresablauf 2020/2021 (https://www.revosax.sachsen.de/vorschrift/18982-Aend-VwV-Bedarf-und-Schuljahresablauf-2020-2021): außer Kraft seit Ablauf des 2022-06-02
 - Erstes Gesetz zur Änderung des Sächsischen Gesetzes über die Hilfen und die Unterbringung bei psychischen Krankheiten (https://www.revosax.sachsen.de/vorschrift/1899-Aend-SaechsPsychKG): außer Kraft seit Ablauf des 2024-08-16
 - Verordnung der Landesdirektion Sachsen zur Verlängerung der Geltungsdauer der Verordnung über die Festlegung des Planungsgebietes für das Bauvorhaben „Stadtbahn Dresden 2020, Stadtbahn- Neubaustrecke Nossener Brücke – Nürnberger Straße (Teilstrecke 1.2)“ in der Landeshauptstadt Dresden (https://www.revosax.sachsen.de/vorschrift/18991-Verl-VO-Planung-Stadtbahn-Dresden-2020): außer Kraft seit Ablauf des 2023-02-13
+- Verwaltungsvorschrift des Sächsischen Staatsministeriums für Kultus zur Änderung der VwV Bedarf und Schuljahresablauf 2020/2021 (https://www.revosax.sachsen.de/vorschrift/19004-Aend-VwV-Bedarf-und-Schuljahresablauf-2020-2021): außer Kraft seit Ablauf des 2022-06-02
 - Personalratswahlgesetz 2021 (https://www.revosax.sachsen.de/vorschrift/19011-Personalratswahlgesetz-2021): außer Kraft seit Ablauf des 2026-05-31
+- Änderung des Sächsischen Vermessungs- und Katastergesetzes (https://www.revosax.sachsen.de/vorschrift/19023): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Bekanntmachung des Präsidenten des Sächsischen Landtages über die Anpassung der Kostenpauschale für die Mitglieder des Sächsischen Landtages nach § 6 Absatz 2 Satz 4 des Abgeordnetengesetzes sowie weiterer Entschädigungsleistungen und Abzugsbeträge nach dem Abgeordnetengesetz (https://www.revosax.sachsen.de/vorschrift/19029-Bek-nach-6-Abgeordnetengesetzes): außer Kraft seit Ablauf des 2022-03-31
+- Verwaltungsvorschrift des Sächsischen Staatsministeriums für Kultus zur Änderung der VwV Bedarf und Schuljahresablauf 2020/2021 (https://www.revosax.sachsen.de/vorschrift/19031-Aend-VwV-Bedarf-und-Schuljahresablauf-2020-2021): außer Kraft seit Ablauf des 2022-06-02
+- Richtlinie des Sächsischen Staatsministeriums für Wirtschaft, Arbeit und Verkehr zur Änderung der Richtlinie des Sächsischen Staatsministeriums für Wirtschaft, Arbeit und Verkehr zur Unterstützung von Arbeitgebern bei den Unterbringungskosten für Einpendler und Einpendlerinnen aus der Tschechischen Republik und aus der Republik Polen sowie zur Unterstützung bei der Finanzierung der Testkosten, die nach § 3 Absatz 2 Nummer 5 der Sächsischen Corona-Quarantäne-Verordnung in der jeweils geltenden Fassung für Ein-/Auspendler und Ein-/Auspendlerinnen bezogen auf die Tschechische Republik und die Republik Polen entstehen (https://www.revosax.sachsen.de/vorschrift/19032-Aend-FoeriBePend): außer Kraft seit Ablauf des 2023-12-31
 - Prüfungsordnung der Landesdirektion Sachsen für die Fortbildungsprüfung zum Lebensmittelkontrolleur/zur Lebensmittelkontrolleurin (https://www.revosax.sachsen.de/vorschrift/19037-POLKon): außer Kraft seit Ablauf des 2026-08-28
+- Änderung des Sächsischen Verfassungsgerichtshofsgesetzes (https://www.revosax.sachsen.de/vorschrift/19044): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes zur Ausführung des Betreuungsrechts (https://www.revosax.sachsen.de/vorschrift/19045): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Beamtengesetzes (https://www.revosax.sachsen.de/vorschrift/19046): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Ausbildungs- und Prüfungsordnung für Juristen des Freistaates Sachsen (https://www.revosax.sachsen.de/vorschrift/19047): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Vierte Verordnung der Sächsischen Staatsregierung zur Änderung der Vertretungsverordnung (https://www.revosax.sachsen.de/vorschrift/19048-Aend-VertrVO): außer Kraft seit Ablauf des 2023-05-15
 - Bekanntmachung des Sächsischen Staatsministeriums des Innern über die Anpassung der Dienstaufwandsentschädigungen nach der Kommunaldienstaufwands­entschädigungsverordnung (https://www.revosax.sachsen.de/vorschrift/19053-Bek-nach-KomDAEVO): außer Kraft seit Ablauf des 2022-03-31
 - Bekanntmachung des Sächsischen Staatsministeriums des Innern über die Anpassung der Aufwandsentschädigungen nach § 155a Absatz 2 des Sächsischen Beamtengesetzes (https://www.revosax.sachsen.de/vorschrift/19054-Bek-nach-155a-SaechsBG): außer Kraft seit Ablauf des 2022-03-31
+- Verordnung des Sächsischen Staatsministeriums für Soziales und Gesellschaftlichen Zusammenhalt zur Änderung der Sächsischen Corona-Schutz-Verordnung (https://www.revosax.sachsen.de/vorschrift/19060-Aend-SaechsCoronaSchVO): außer Kraft seit Ablauf des 2021-03-31
+- Erste Verwaltungsvorschrift des Sächsischen Staatsministeriums der Justiz und für Demokratie, Europa und Gleichstellung zur Änderung der VwV Elektronische Verfahrensakte (https://www.revosax.sachsen.de/vorschrift/19065-Aend-VwVEAkte): außer Kraft seit Ablauf des 2022-04-11
+- Änderung des Sächsischen Finanzausgleichsgesetzes (https://www.revosax.sachsen.de/vorschrift/19078): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderung des Sächsischen Finanzausgleichsgesetzes (https://www.revosax.sachsen.de/vorschrift/19079): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über die Gewährung pauschaler Zuweisungen zur Stärkung des ländlichen Raumes im Freistaat Sachsen in den Jahren 2018 bis 2020 (https://www.revosax.sachsen.de/vorschrift/19081): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes zur Ausführung des Sozialgesetzbuches (https://www.revosax.sachsen.de/vorschrift/19082): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Dritte Verordnung des Sächsischen Staatsministeriums für Soziales und Gesellschaftlichen Zusammenhalt zur Änderung der Sächsischen Corona-Schutz-Verordnung (https://www.revosax.sachsen.de/vorschrift/19090--Aend-SaechsCoronaSchVO-): außer Kraft seit Ablauf des 2021-05-09
+- Änderung der VwV Stundentafeln berufsbildende Schulen (https://www.revosax.sachsen.de/vorschrift/19095): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der VwV Zeugnisse berufsbildende Schulen (https://www.revosax.sachsen.de/vorschrift/19096): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Arbeitszeitverordnung (https://www.revosax.sachsen.de/vorschrift/19104): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Urlaubs-, Mutterschutz- und Elternzeitverordnung (https://www.revosax.sachsen.de/vorschrift/19105): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Berufsfachschule (https://www.revosax.sachsen.de/vorschrift/19108): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Fachoberschule (https://www.revosax.sachsen.de/vorschrift/19110): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Verordnung des Sächsischen Staatsministeriums für Regionalentwicklung zur Änderung der Ressortbezeichnung (https://www.revosax.sachsen.de/vorschrift/19114-Aend-Ressortbezeichnung-SMR): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
+- Änderung des Gesetzes zur Durchführung der Verordnung über den Europäischen Verbund für territoriale Zusammenarbeit (https://www.revosax.sachsen.de/vorschrift/19115): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Flurbereinigungsbeisitzer-Entschädigungsverordnung (https://www.revosax.sachsen.de/vorschrift/19116): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen E-Government-Gesetzes (https://www.revosax.sachsen.de/vorschrift/19117): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Landesplanungsgesetzes (https://www.revosax.sachsen.de/vorschrift/19118): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Planzeichenverordnung (https://www.revosax.sachsen.de/vorschrift/19119): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Bauordnung (https://www.revosax.sachsen.de/vorschrift/19120): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Durchführungsverordnung zur Sächsischen Bauordnung (https://www.revosax.sachsen.de/vorschrift/19121): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Bauprodukten- und Bauartenverordnung (https://www.revosax.sachsen.de/vorschrift/19122): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Bauprodukte-Marktüberwachungsdurchführungsgesetzes (https://www.revosax.sachsen.de/vorschrift/19124): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes zur Durchführung der Zusatzförderung nach § 88e des Zweiten Wohnungsbaugesetzes (https://www.revosax.sachsen.de/vorschrift/19125): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über die Zuständigkeiten auf dem Gebiet der sozialen Wohnraumförderung (https://www.revosax.sachsen.de/vorschrift/19126): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Verordnung des Sächsischen Staatsministeriums des Innern über die Belegungsbindungen im Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/19127): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Verordnung über Öffentlich bestellte Vermessungsingenieure (https://www.revosax.sachsen.de/vorschrift/19128): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Vermessungs- und Katastergesetzes (https://www.revosax.sachsen.de/vorschrift/19129): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung der Verordnung der Sächsischen Staatsregierung über die Schiedsstelle gemäß § 94 Abs. 4 Bundessozialhilfegesetz (https://www.revosax.sachsen.de/vorschrift/1913): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Durchführungsverordnung zum Sächsischen Vermessungs- und Katastergesetz (https://www.revosax.sachsen.de/vorschrift/19130): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Vermessungskostenverordnung (https://www.revosax.sachsen.de/vorschrift/19131): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Geodateninfrastrukturgesetzes (https://www.revosax.sachsen.de/vorschrift/19132): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Geodatennutzungsverordnung (https://www.revosax.sachsen.de/vorschrift/19133): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Ausbildungs- und Prüfungsordnung Vermessungswesen und Geoinformation (https://www.revosax.sachsen.de/vorschrift/19134): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Denkmalschutzgesetzes (https://www.revosax.sachsen.de/vorschrift/19135): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Denkmalpflegeentschädigungsverordnung (https://www.revosax.sachsen.de/vorschrift/19136): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Förderfondsgesetzes (https://www.revosax.sachsen.de/vorschrift/19137): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes zur Ausführung des Flurbereinigungsgesetzes und zur Bestimmung von Zuständigkeiten nach dem Landwirtschaftsanpassungsgesetz (https://www.revosax.sachsen.de/vorschrift/19138): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - FRL Neustart Tourismus und Modellprojekte (https://www.revosax.sachsen.de/vorschrift/19140-FRL-Neustart-Tourismus-und-Modellprojekte): außer Kraft seit Ablauf des 2022-06-02
+- Verordnung des Sächsischen Staatsministeriums für Soziales und Gesellschaftlichen Zusammenhalt zur Aufhebung der Sächsischen Corona-Quarantäne-Verordnung (https://www.revosax.sachsen.de/vorschrift/19151-Aufhebung-SaechsCoronaQuarVO): außer Kraft seit Ablauf des 2021-05-23
+- Verordnung des Sächsischen Staatsministeriums für Soziales und Gesellschaftlichen Zusammenhalt zur Änderung der Sächsischen Corona-Schutz-Verordnung (https://www.revosax.sachsen.de/vorschrift/19152-Aend-SaechsCoronaSchVO): außer Kraft seit Ablauf des 2021-05-30
 - Sächsisches Kommunaleigenverantwortungs­stärkungsgesetz (https://www.revosax.sachsen.de/vorschrift/19158-Saechsisches-Kommunaleigenverantwortungs-shy-staerkungsgesetz): außer Kraft seit Ablauf des 2022-12-31
+- Richtlinie des Sächsischen Staatsministeriums für Wirtschaft, Arbeit und Verkehr zur Änderung der Mittelstandsrichtlinie (https://www.revosax.sachsen.de/vorschrift/19162-Aend-Mittelstandsrichtlinie): außer Kraft seit Ablauf des 2023-12-31
+- Änderung der Sächsischen Haushaltsordnung (https://www.revosax.sachsen.de/vorschrift/19163): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Besoldungsgesetzes (https://www.revosax.sachsen.de/vorschrift/19164): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Generationenfondsgesetzes (https://www.revosax.sachsen.de/vorschrift/19165): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes über Schulen in freier Trägerschaft (https://www.revosax.sachsen.de/vorschrift/19166): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes zur Durchführung von Förderprogrammen der Ländlichen Entwicklung (https://www.revosax.sachsen.de/vorschrift/19167): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über die Errichtung eines Sondervermögens „Breitbandfonds Sachsen“ (https://www.revosax.sachsen.de/vorschrift/19168): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes zur Finanzierung des Ausbildungsverkehrs im Öffentlichen Personennahverkehr (https://www.revosax.sachsen.de/vorschrift/19170): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Hochschulfreiheitsgesetzes (https://www.revosax.sachsen.de/vorschrift/19171): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über Kindertageseinrichtungen (https://www.revosax.sachsen.de/vorschrift/19173): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Verwaltungsorganisationsgesetzes (https://www.revosax.sachsen.de/vorschrift/19174): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Denkmalschutzgesetzes (https://www.revosax.sachsen.de/vorschrift/19175): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Universitätsklinika-Gesetzes (https://www.revosax.sachsen.de/vorschrift/19176): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Schulgesetzes (https://www.revosax.sachsen.de/vorschrift/19177): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Heilberufekammergesetzes (https://www.revosax.sachsen.de/vorschrift/19178): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Kulturraumgesetzes (https://www.revosax.sachsen.de/vorschrift/19179): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Fraktionsrechtsstellungsgesetzes (https://www.revosax.sachsen.de/vorschrift/1918): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Heilberufezuständigkeitsgesetzes (https://www.revosax.sachsen.de/vorschrift/19180): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Aufhebung des Sächsischen Garantiefondsgesetzes (https://www.revosax.sachsen.de/vorschrift/19181): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Aufhebung des Gesetzes über die Errichtung eines Sondervermögens „Asyl- und Flüchtlingshilfefonds“ (https://www.revosax.sachsen.de/vorschrift/19182): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Aufhebung des Gesetzes über die Errichtung eines Sondervermögens „Aufbauhilfefonds Sachsen 2002“ zur Beseitigung der vom Augusthochwasser 2002 verursachten Schäden (https://www.revosax.sachsen.de/vorschrift/19183): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Zweite Verwaltungsvorschrift des Sächsischen Staatsministeriums der Justiz und für Demokratie, Europa und Gleichstellung zur Änderung der VwV Elektronische Verfahrensakte (https://www.revosax.sachsen.de/vorschrift/19184-Aend-VwV-Elektronische-Verfahrensakte): außer Kraft seit Ablauf des 2022-04-11
 - VwV Bedarf und Schuljahresablauf 2021/2022 (https://www.revosax.sachsen.de/vorschrift/19185-VwV-Bedarf-und-Schuljahresablauf-2021-2022): außer Kraft seit Ablauf des 2023-06-01
+- Verwaltungsvorschrift des Sächsischen Staatsministeriums für Kultus zur Änderung der Verwaltungsvorschrift des Sächsischen Staatsministeriums für Kultus zur Vorbereitung auf die Abiturprüfungen 2022 an Beruflichen Gymnasien im Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/19186-Aend-VwV-Vorbereitung-Abiturpruefung-BGy-2022): außer Kraft seit Ablauf des 2023-12-31
 - Schul- und Kita-Coronaverordnung (https://www.revosax.sachsen.de/vorschrift/19563-Schul-und-Kita-Coronaverordnung): außer Kraft seit Ablauf des 2022-04-17
 - IT-Administrations-Förderverordnung (https://www.revosax.sachsen.de/vorschrift/19193-IT-Administrations-Foerderverordnung): außer Kraft seit Ablauf des 2026-04-29
 - Lehrer-Endgeräte-Förderverordnung (https://www.revosax.sachsen.de/vorschrift/19194-Lehrer-Endgeraete-Foerderverordnung): außer Kraft seit Ablauf des 2026-04-29
 - Gesetz zur Änderung des Sächsischen Gesetzes über die Presse (https://www.revosax.sachsen.de/vorschrift/1920-Aend-Pressegesetz): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
+- Richtlinie des Sächsischen Staatsministeriums für Wirtschaft, Arbeit und Verkehr zur Änderung der Förderrichtlinie Berufspendelnde (https://www.revosax.sachsen.de/vorschrift/19200-Aend-FRL-Berufspendelnde): außer Kraft seit Ablauf des 2023-12-31
 - Verwaltungsvorschrift des Sächsischen Staatsministeriums für Kultus zur besonderen Leistungsfeststellung in Klassenstufe 10 am Gymnasium im Schuljahr 2021/22 (https://www.revosax.sachsen.de/vorschrift/19214-VwV-BEL-2021-22): außer Kraft seit Ablauf des 2022-07-31
 - VwV Ausgleich entgangene Elternbeiträge 2021 (https://www.revosax.sachsen.de/vorschrift/19217-VwV-Ausgleich-entgangene-Elternbeitraege-2021): außer Kraft seit Ablauf des 2022-06-30
 - Änderung der Sächsischen Strahlenschutzvorsorgezuständigkeitsverordnung (https://www.revosax.sachsen.de/vorschrift/1922): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Grundschulen (https://www.revosax.sachsen.de/vorschrift/19225): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Förderschulen (https://www.revosax.sachsen.de/vorschrift/19226): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Ober- und Abendoberschulen (https://www.revosax.sachsen.de/vorschrift/19227): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Gymnasien Abiturprüfung (https://www.revosax.sachsen.de/vorschrift/19228): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Abendgymnasien- und Kollegverordnung (https://www.revosax.sachsen.de/vorschrift/19229): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Prüfungsverordnung Waldorfschulen (https://www.revosax.sachsen.de/vorschrift/19230): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Richtlinie KiTa-Qualitäts- und -Teilhabeverbesserung (https://www.revosax.sachsen.de/vorschrift/19237-Richtlinie-KiTa-Qualitaets-und-Teilhabeverbesserung): außer Kraft seit Ablauf des 2025-12-31
 - FRL Corona Weiterbildung 2021 (https://www.revosax.sachsen.de/vorschrift/19241-FRL-Corona-Weiterbildung-2021): außer Kraft seit Ablauf des 2021-12-31
+- Richtlinie des Sächsischen Staatsministeriums für Wissenschaft, Kultur und Tourismus zur Änderung der RL Corona-Härtefälle Kultur (https://www.revosax.sachsen.de/vorschrift/19242-Aend-RL-Corona-Haertefaelle-Kultur): außer Kraft seit Ablauf des 2022-12-31
+- Verordnung der Sächsischen Staatsregierung zur Änderung der Sächsischen GAP-Umsetzungsverordnung (https://www.revosax.sachsen.de/vorschrift/19259-Aend-SaechsGAPUVO): außer Kraft seit Ablauf des 2023-01-16
 - Flüchtlingsaufnahmeerstattungs­verordnung 2020 (https://www.revosax.sachsen.de/vorschrift/19260-Fluechtlingsaufnahmeerstattungs-shy-verordnung-2020): außer Kraft seit Ablauf des 2022-07-12
+- Änderung der Schwangerschafts- und Schwangerschaftskonfliktberatungs­stellenförderverordnung (https://www.revosax.sachsen.de/vorschrift/19265): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderung der Schwangerschafts- und Schwangerschaftskonfliktberatungs­stellenförderverordnung (https://www.revosax.sachsen.de/vorschrift/19266): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Prüfungsordnung der Landesdirektion Sachsen für die Zwischen- und Abschlussprüfung sowie die Umschulungsprüfung im Ausbildungsberuf Fachangestellter/Fachangestellte für Bäderbetriebe (https://www.revosax.sachsen.de/vorschrift/19272): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Prüfungsordnung der Landesdirektion Sachsen für die Zwischen- und Abschlussprüfung sowie die Umschulungsprüfung im Ausbildungsberuf Verwaltungsfachangestellter/Verwaltungsfachangestellte in der Fachrichtung Landes- und Kommunalverwaltung sowie der Prüfungsordnung der Landesdirektion Sachsen für die Zwischen- und Abschlussprüfung sowie die Umschulungsprüfung im Ausbildungsberuf Fachangestellter/Fachangestellte für Medien- und Informationsdienste (https://www.revosax.sachsen.de/vorschrift/19273): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Prüfungsordnung der Landesdirektion Sachsen für die Zwischen- und Abschlussprüfung sowie die Umschulungsprüfung im Ausbildungsberuf Straßenwärter/Straßenwärterin (https://www.revosax.sachsen.de/vorschrift/19274): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Prüfungsordnung der Landesdirektion Sachsen für die Zwischen- und Abschlussprüfung sowie die Umschulungsprüfung in den umwelttechnischen Berufen (https://www.revosax.sachsen.de/vorschrift/19275): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Prüfungsordnung der Landesdirektion Sachsen für die Zwischen- und Abschlussprüfung sowie die Umschulungsprüfung in den Ausbildungsberufen der Geoinformationstechnologie (https://www.revosax.sachsen.de/vorschrift/19277): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Prüfungsordnung der Landesdirektion Sachsen für die Zwischen- und Abschlussprüfung sowie die Umschulungsprüfung im Ausbildungsberuf Wasserbauer/Wasserbauerin (https://www.revosax.sachsen.de/vorschrift/19278): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Prüfungsordnung der Landesdirektion Sachsen für die Abschlussprüfung sowie die Umschulungsprüfung im Ausbildungsberuf Kaufmann/Kauffrau für Büromanagement (https://www.revosax.sachsen.de/vorschrift/19279): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Schul- und Kita-Coronaverordnung (https://www.revosax.sachsen.de/vorschrift/19563-Schul-und-Kita-Coronaverordnung): außer Kraft seit Ablauf des 2022-04-17
 - RL Corona-Billigkeitsleistungen ÖPNV 2021 (https://www.revosax.sachsen.de/vorschrift/19300-RL-Corona-Billigkeitsleistungen-OePNV-2021): außer Kraft seit Ablauf des 2023-06-30
 - Sächsisches Zensusausführungsgesetz (https://www.revosax.sachsen.de/vorschrift/19301-Saechsisches-Zensusausfuehrungsgesetz): außer Kraft seit Ablauf des 2025-12-31
 - Schlüsselmassenverordnung 2022 (https://www.revosax.sachsen.de/vorschrift/19302-Schluesselmassenverordnung-2022): außer Kraft seit Ablauf des 2022-12-31
+- Änderung des Sächsischen Gesetzes über Schulen in freier Trägerschaft (https://www.revosax.sachsen.de/vorschrift/19304): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Zuschussverordnung (https://www.revosax.sachsen.de/vorschrift/19305): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderung der Zuschussverordnung (https://www.revosax.sachsen.de/vorschrift/19306): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Aufholen-nach-Corona-Verordnung (https://www.revosax.sachsen.de/vorschrift/19308-Aufholen-nach-Corona-Verordnung): außer Kraft seit Ablauf des 2023-09-30
 - Dritte Verwaltungsvorschrift des Sächsischen Staatsministeriums der Finanzen zur Änderung der Verwaltungsvorschrift über die Benutzung von Dienstkraftfahrzeugen in der Sächsischen Landesverwaltung (https://www.revosax.sachsen.de/vorschrift/1931-3-AeVwV-DKfz): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
+- Richtlinie des Sächsischen Staatsministeriums für Regionalentwicklung zur Änderung der FRL preisgünstiger Mietwohnraum (https://www.revosax.sachsen.de/vorschrift/19312-Aend-FRL-preisguenstiger-Mietwohnraum): außer Kraft seit Ablauf des 2023-06-15
 - Schul- und Kita-Coronaverordnung (https://www.revosax.sachsen.de/vorschrift/19563-Schul-und-Kita-Coronaverordnung): außer Kraft seit Ablauf des 2022-04-17
+- Änderung des Sächsischen Hochschulfreiheitsgesetzes (https://www.revosax.sachsen.de/vorschrift/19337): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Verordnung der Landesdirektion Sachsen über die Festlegung des Planungsgebietes zur Sicherung der Planung für das Bauvorhaben „Stadtbahn Dresden 2020, Stadtbahn-Neubaustrecke Nürnberger Straße – Wasaplatz (Teilstrecke 1.3)“ in der Landeshauptstadt Dresden (https://www.revosax.sachsen.de/vorschrift/19344-VO-Sicherung-der-Planung-Stadtbahn-Dresden-2020): außer Kraft seit Ablauf des 2025-10-09
 - Maßnahmekatalog des Freistaates Sachsen zur Verbesserung der allgemeinen Erzeugungs- und Vermarktungsbedingungen für Bienenzuchterzeugnisse bis 31. Dezember 2022 (https://www.revosax.sachsen.de/vorschrift/19352-Massnahmekatalog-Bienenzuchterzeugnisse): außer Kraft seit Ablauf des 2022-12-31
+- Änderung der VwV Stundentafeln berufsbildende Schulen (https://www.revosax.sachsen.de/vorschrift/19355): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der VwV Zeugnisse berufsbildende Schulen (https://www.revosax.sachsen.de/vorschrift/19356): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Rundfunkfinanzierungsstaatsvertrages (https://www.revosax.sachsen.de/vorschrift/1936): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Verwaltungsvorschrift des Sächsischen Staatsministeriums des Innern zur Änderung der Verwaltungsvorschrift zur Begründung und Beendigung eines Beamtenverhältnisses (https://www.revosax.sachsen.de/vorschrift/19361-Aend-VwV-Begruendung-und-Beendigung-eines-Beamtenverhaeltnisses): außer Kraft seit Ablauf des 2024-07-04
+- Fünfte Richtlinie des Sächsischen Staatsministeriums Regionalentwicklung zur Änderung der Förderrichtlinie LEADER (https://www.revosax.sachsen.de/vorschrift/19387-Aend-RL-LEADER-2014): außer Kraft seit Ablauf des 2023-08-03
 - Bekanntmachung des Sächsischen Staatsministeriums für Regionalentwicklung über den Stundensatz zur Gebührenberechnung der Prüfingenieure und Prüfämter sowie zur Honorarberechnung der Prüfsachverständigen für die Prüfung technischer Anlagen und der Prüfsachverständigen für den Erd- und Grundbau (https://www.revosax.sachsen.de/vorschrift/19402-Bek-Stundensatz-zur-Gebuehrenberechnung-und-Honorarberechnung): außer Kraft seit Ablauf des 2022-12-31
 - Schul- und Kita-Coronaverordnung (https://www.revosax.sachsen.de/vorschrift/19563-Schul-und-Kita-Coronaverordnung): außer Kraft seit Ablauf des 2022-04-17
+- Änderung der Schulordnung Berufsfachschule (https://www.revosax.sachsen.de/vorschrift/19409): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderung der Schulordnung Berufsfachschule (https://www.revosax.sachsen.de/vorschrift/19410): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Verordnung des Sächsischen Staatsministeriums für Kultus zur Änderung der Schul- und Kita-Coronaverordnung (https://www.revosax.sachsen.de/vorschrift/19413-Aend-SchulKitaCoVO): außer Kraft seit Ablauf des 2021-12-12
+- Dritte Verwaltungsvorschrift des Sächsischen Staatsministeriums der Justiz und für Demokratie, Europa und Gleichstellung zur Änderung der VwV Elektronische Verfahrensakte (https://www.revosax.sachsen.de/vorschrift/19423-Aend-VwV-Elektronische-Verfahrensakte): außer Kraft seit Ablauf des 2022-04-11
+- Verordnung des Sächsischen Staatsministeriums für Soziales und Gesellschaftlichen Zusammenhalt zur Änderung der Sächsischen Corona-Notfall-Verordnung (https://www.revosax.sachsen.de/vorschrift/19433-Aend-SaechsCoronaNotVO): außer Kraft seit Ablauf des 2022-03-03
+- Zweite Verordnung des Sächsischen Staatsministeriums für Soziales und Gesellschaftlichen Zusammenhalt zur Änderung der Sächsischen Corona-Notfall-Verordnung (https://www.revosax.sachsen.de/vorschrift/19434-Aend-SaechsCoronaNotVO): außer Kraft seit Ablauf des 2022-03-03
+- Erste Richtlinie des Sächsischen Staatsministeriums für Kultus zur Änderung der RL Erzieherumschulung (https://www.revosax.sachsen.de/vorschrift/19436-Aend-RL-Erzieherumschulung): außer Kraft seit Ablauf des 2026-03-01
+- Verwaltungsvorschrift des Sächsischen Staatsministeriums für Kultus zur Änderung der VwV Bedarf und Schuljahresablauf 2021/2022 (https://www.revosax.sachsen.de/vorschrift/19437-Aend-VwV-Bedarf-und-Schuljahresablauf-2021-2022): außer Kraft seit Ablauf des 2023-06-01
 - Verwaltungsvorschrift des Sächsischen Staatsministeriums des Innern zur Änderung der Verwaltungsvorschrift über die Bestimmung der nach dem Gesetz über die förmliche Verpflichtung nichtbeamteter Personen zuständigen Behörde (https://www.revosax.sachsen.de/vorschrift/1944): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Dritte Verordnung des Sächsischen Staatsministeriums für Soziales und Gesellschaftlichen Zusammenhalt zur Änderung der Sächsischen Corona-Notfall-Verordnung (https://www.revosax.sachsen.de/vorschrift/19453-Aend-SaechsCoroanNotVO): außer Kraft seit Ablauf des 2022-03-03
 - Förderzuständigkeitsverordnung SMJusDEG (https://www.revosax.sachsen.de/vorschrift/19455-Foerderzustaendigkeitsverordnung-SMJusDEG): außer Kraft seit Ablauf des 2026-04-30
 - VwV Trichinenerstattung Schwarzwild (https://www.revosax.sachsen.de/vorschrift/20309-VwV-Trichinenerstattung-Schwarzwild): außer Kraft seit Ablauf des 2025-12-31
+- Änderung der VwV Notarwesen (https://www.revosax.sachsen.de/vorschrift/19464): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Besoldungsgesetzes (https://www.revosax.sachsen.de/vorschrift/19468): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes zur Finanzierung des Ausbildungsverkehrs im Öffentlichen Personennahverkehr (https://www.revosax.sachsen.de/vorschrift/19471): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Entscheidung des Sächsischen Oberverwaltungsgerichts (https://www.revosax.sachsen.de/vorschrift/19475-Entscheidung-des-Saechsischen-Oberverwaltungsgerichts): außer Kraft seit Ablauf des 2022-03-03
+- Vierte Verordnung des Sächsischen Staatsministeriums für Soziales und Gesellschaftlichen Zusammenhalt zur Änderung der Sächsischen Corona-Notfall-Verordnung (https://www.revosax.sachsen.de/vorschrift/19481-Aend-SaechsCoronaNotVO): außer Kraft seit Ablauf des 2022-03-03
+- Richtlinie des Sächsischen Staatsministeriums des Innern zur Änderung der RL Existenzsicherung Sport (https://www.revosax.sachsen.de/vorschrift/19482-Aend-RL-Existenzsicherung-Sport): außer Kraft seit Ablauf des 2023-12-31
+- Fünfte Verordnung des Sächsischen Staatsministeriums für Soziales und Gesellschaftlichen Zusammenhalt zur Änderung der Sächsischen Corona-Notfall-Verordnung (https://www.revosax.sachsen.de/vorschrift/19492-Aend-SaechsCoronaNotVO): außer Kraft seit Ablauf des 2022-03-03
+- Richtlinie des Sächsischen Staatsministeriums für Wissenschaft, Kultur und Tourismus zur Änderung der RL Corona-Härtefälle Kultur (https://www.revosax.sachsen.de/vorschrift/19494-Aend-RL-Corona-Haertefaelle-Kultur): außer Kraft seit Ablauf des 2022-12-31
+- Änderung der Lehramtsprüfungsordnung II (https://www.revosax.sachsen.de/vorschrift/19497): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Lehrer-Qualifizierungsverordnung (https://www.revosax.sachsen.de/vorschrift/19498): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Verordnung des Sächsischen Staatsministeriums für Energie, Klimaschutz, Umwelt und Landwirtschaft zur Änderung der Sächsischen GAP-Anforderungenverordnung (https://www.revosax.sachsen.de/vorschrift/19501-Aend-SaechsGAPAnfVO): außer Kraft seit Ablauf des 2023-01-16
 - Bekanntmachung des Sächsischen Staatsministeriums des Innern über die Anpassung der Dienstaufwandsentschädigungen nach der Kommunaldienstaufwands­entschädigungsverordnung (https://www.revosax.sachsen.de/vorschrift/19502-Bek-Anpassung-Dienstaufwandsentschaedigungen-): außer Kraft seit Ablauf des 2023-03-31
 - Bekanntmachung des Sächsischen Staatsministeriums des Innern über die Anpassung der Aufwandsentschädigungen nach § 155a Absatz 2 des Sächsischen Beamtengesetzes (https://www.revosax.sachsen.de/vorschrift/19503-Bek-Anpassung-Aufwandsentschaedigungen-): außer Kraft seit Ablauf des 2023-03-31
+- Sechste Verordnung des Sächsischen Staatsministeriums für Soziales und Gesellschaftlichen Zusammenhalt zur Änderung der Sächsischen Corona-Notfall-Verordnung (https://www.revosax.sachsen.de/vorschrift/19511-Aend-SaechsCoronaNotVO): außer Kraft seit Ablauf des 2022-03-03
+- Richtlinie des Sächsischen Staatsministeriums für Kultus zur Änderung der FRL mobile Luftreiniger (https://www.revosax.sachsen.de/vorschrift/19512-Aend-FRL-mobile-Luftreiniger): außer Kraft seit Ablauf des 2023-12-31
+- Richtlinie des Sächsischen Staatsministeriums für Kultus zur Änderung der Förderrichtlinie Beschleunigung Grundschulbetreuung (https://www.revosax.sachsen.de/vorschrift/19513-Aend-FoeriGrundSB): außer Kraft seit Ablauf des 2023-12-31
+- Änderung der Sächsischen Gemeindeordnung (https://www.revosax.sachsen.de/vorschrift/19516): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Landkreisordnung (https://www.revosax.sachsen.de/vorschrift/19517): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes über kommunale Zusammenarbeit (https://www.revosax.sachsen.de/vorschrift/19518): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Kommunalwahlgesetzes (https://www.revosax.sachsen.de/vorschrift/19519): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Beamtengesetzes (https://www.revosax.sachsen.de/vorschrift/19520): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Besoldungsgesetzes (https://www.revosax.sachsen.de/vorschrift/19521): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über den Kommunalen Versorgungsverband Sachsen (https://www.revosax.sachsen.de/vorschrift/19522): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über die öffentlich-rechtlichen Kreditinstitute im Freistaat Sachsen und die Sachsen-Finanzgruppe (https://www.revosax.sachsen.de/vorschrift/19523): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Sächsisches Corona-Sonderzahlungsgesetz (https://www.revosax.sachsen.de/vorschrift/19525-Saechsisches-Corona-Sonderzahlungsgesetz): außer Kraft seit Ablauf des 2022-12-31
+- Änderung des Sächsischen Beamtenversorgungsgesetzes (https://www.revosax.sachsen.de/vorschrift/19526): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Ausführungsgesetzes zum Bundes-Immissionsschutzgesetz und zum Benzinbleigesetz (https://www.revosax.sachsen.de/vorschrift/19528): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Immissionsschutz-Zuständigkeitsverordnung (https://www.revosax.sachsen.de/vorschrift/19529): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Gesetz zum Fünften Staatsvertrag zur Änderung rundfunkrechtlicher Staatsverträge und zur Änderung des Sächsischen Privatrundfunkgesetzes (https://www.revosax.sachsen.de/vorschrift/1953-G-zum-5-RundfunkaenderungsStV-und-Aend-SaechsPRG): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
+- Änderung des Sächsischen Wassergesetzes (https://www.revosax.sachsen.de/vorschrift/19530): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Wasserzuständigkeitsverordnung (https://www.revosax.sachsen.de/vorschrift/19531): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Verordnung der Sächsischen Staatsministerien für Soziales und Gesellschaftlichen Zusammenhalt sowie der Justiz und für Demokratie, Europa und Gleichstellung zur Änderung der Förderzuständigkeitsverordnung SMS (https://www.revosax.sachsen.de/vorschrift/19533-Aend-SMSFoerdZuVO): außer Kraft seit Ablauf des 2026-04-30
 - Förderrichtlinie Regionales Wachstum (https://www.revosax.sachsen.de/vorschrift/19537-Foerderrichtlinie-Regionales-Wachstum): außer Kraft seit Ablauf des 2022-12-31
+- Siebte Verordnung des Sächsischen Staatsministeriums für Soziales und Gesellschaftlichen Zusammenhalt zur Änderung der Sächsischen Corona-Notfall-Verordnung (https://www.revosax.sachsen.de/vorschrift/19539-Aend-SaechsCoronaNotVO): außer Kraft seit Ablauf des 2022-03-03
+- Verwaltungsvorschrift des Sächsischen Staatsministeriums für Kultus zur Änderung der VwV Bedarf und Schuljahresablauf 2021/2022 (https://www.revosax.sachsen.de/vorschrift/19545-Aend-VwV-Bedarf-und-Schuljahresablauf-2021-2022): außer Kraft seit Ablauf des 2023-06-01
 - Schul- und Kita-Coronaverordnung (https://www.revosax.sachsen.de/vorschrift/19563-Schul-und-Kita-Coronaverordnung): außer Kraft seit Ablauf des 2022-04-17
 - Gemeinsame Förderrichtlinie des Sächsischen Staatsministeriums für Energie, Klimaschutz, Umwelt und Landwirtschaft und des Sächsischen Staatsministeriums für Soziales und Gesellschaftlichen Zusammenhalt zur Eindämmung der Ausbreitung der Afrikanischen Schweinepest in Kleinbeständen in den ausgewiesenen Sperrzonen (https://www.revosax.sachsen.de/vorschrift/19555-FRL-ASPK-2022): außer Kraft seit Ablauf des 2022-12-31
 - Gemeinsame Förderrichtlinie des Sächsischen Staatsministeriums für Energie, Klimaschutz, Umwelt und Landwirtschaft und des Sächsischen Staatsministeriums für Soziales und Gesellschaftlichen Zusammenhalt zum teilweisen Ausgleich der Transportmehrausgaben in den infolge der Afrikanischen Schweinepest ausgewiesenen Sperrzonen II beziehungsweise III (https://www.revosax.sachsen.de/vorschrift/19556-FRL-ASPT-2022): außer Kraft seit Ablauf des 2022-12-31
+- Erste Verordnung des Sächsischen Staatsministeriums für Kultus zur Änderung der Schul- und Kita-Coronaverordnung (https://www.revosax.sachsen.de/vorschrift/19558-Aend-SchulKitaCoVO): außer Kraft seit Ablauf des 2022-04-02
+- Verordnung des Sächsischen Staatsministeriums für Soziales und Gesellschaftlichen Zusammenhalt zur Änderung der Sächsischen Corona-Schutz-Verordnung (https://www.revosax.sachsen.de/vorschrift/19559-Aend-SaechsCoronaSchVO): außer Kraft seit Ablauf des 2022-04-02
 - Schul- und Kita-Coronaverordnung (https://www.revosax.sachsen.de/vorschrift/19563-Schul-und-Kita-Coronaverordnung): außer Kraft seit Ablauf des 2022-04-17
+- Änderung des Heilberufezuständigkeitsgesetzes (https://www.revosax.sachsen.de/vorschrift/19570): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über den Kommunalen Sozialverband Sachsen (https://www.revosax.sachsen.de/vorschrift/19571): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Rohmilch-Gütedurchführungsverordnung (https://www.revosax.sachsen.de/vorschrift/19578-Rohmilch-Guetedurchfuehrungsverordnung): außer Kraft seit Ablauf des 2023-07-01
+- Änderung der Zuständigkeitsverordnung Landwirtschaft/Forsten/Gentechnik (https://www.revosax.sachsen.de/vorschrift/19579): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Bekanntmachung des Sächsischen Staatsministeriums für Soziales und Gesellschaftlichen Zusammenhalt zu § 3 Absatz 1 der Sächsischen Badegewässer-Verordnung (https://www.revosax.sachsen.de/vorschrift/19585-Bek-zu-SaechsBadegewVO): außer Kraft seit Ablauf des 2023-04-27
 - Bekanntmachung des Sächsischen Staatsministeriums für Regionalentwicklung über die Tabelle der durchschnittlichen Rohbauwerte (https://www.revosax.sachsen.de/vorschrift/19586-Bek-Tabelle-Rohbauwerte): außer Kraft seit Ablauf des 2023-04-30
+- Änderung der Sächsischen Erschwerniszulagen- und Mehrarbeitsvergütungsverordnung (https://www.revosax.sachsen.de/vorschrift/19594): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Arbeitszeitverordnung (https://www.revosax.sachsen.de/vorschrift/19595): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Aufhebung der AM15-Verordnung (https://www.revosax.sachsen.de/vorschrift/19598): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Ordnungswidrigkeiten-Zuständigkeitsverordnung (https://www.revosax.sachsen.de/vorschrift/19600): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderung der Ordnungswidrigkeiten-Zuständigkeitsverordnung (https://www.revosax.sachsen.de/vorschrift/19601): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Zweiter Medienänderungsstaatsvertrag (https://www.revosax.sachsen.de/vorschrift/19614-Zweiter-Medienaenderungsstaatsvertrag): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
+- Änderung des Medienstaatsvertrages (https://www.revosax.sachsen.de/vorschrift/19615): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Jugendmedienschutz-Staatsvertrages (https://www.revosax.sachsen.de/vorschrift/19616): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - VwV Anhörung Autobahn (https://www.revosax.sachsen.de/vorschrift/19622-VwV-Anhoerung-Autobahn): außer Kraft seit Ablauf des 2022-10-31
 - VwV Bedarf und Schuljahresablauf 2022/2023 (https://www.revosax.sachsen.de/vorschrift/19624-VwV-Bedarf-und-Schuljahresablauf-2022-2023): außer Kraft seit Ablauf des 2024-05-02
 - Verwaltungsvorschrift des Sächsischen Staatsministeriums für Kultus zur besonderen Leistungsfeststellung in Klassenstufe 10 am Gymnasium im Schuljahr 2022/23 (https://www.revosax.sachsen.de/vorschrift/19626-VwV-BEL-2022-23-): außer Kraft seit Ablauf des 2023-07-31
 - FRL Neustart Tourismus 2022 (https://www.revosax.sachsen.de/vorschrift/19632-FRL-Neustart-Tourismus-2022): außer Kraft seit Ablauf des 2023-12-31
 - FRL KulturErhalt (https://www.revosax.sachsen.de/vorschrift/19633-FRL-KulturErhalt): außer Kraft seit Ablauf des 2023-12-31
+- Zweites Gesetz zur Änderung des Sächsischen Hochschulfreiheitsgesetzes (https://www.revosax.sachsen.de/vorschrift/19638-Aend-SaechsHSFG): außer Kraft seit Ablauf des 2023-06-21
+- Richtlinie des Sächsischen Staatsministeriums für Regionalentwicklung zur Änderung der FRL Familienwohnen (https://www.revosax.sachsen.de/vorschrift/19644-Aend-FRL-Familienwohnen): außer Kraft seit Ablauf des 2025-10-09
+- Verwaltungsvorschrift des Sächsischen Staatsministeriums für Kultus zur Änderung der Verwaltungsvorschrift des Sächsischen Staatsministeriums für Kultus zur Vorbereitung auf die Abiturprüfungen 2023 an Beruflichen Gymnasien im Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/19655-Aend-der-VwV-Vorbereitung-Abiturpruefungen-BGy-2023): außer Kraft seit Ablauf des 2023-12-31
 - Sächsische Mietpreisbegrenzungsverordnung (https://www.revosax.sachsen.de/vorschrift/19656-Saechsische-Mietpreisbegrenzungsverordnung): außer Kraft seit Ablauf des 2025-12-31
 - Flüchtlingsaufnahmeerstattungs­verordnung 2021 (https://www.revosax.sachsen.de/vorschrift/19657-Fluechtlingsaufnahmeerstattungs-shy-verordnung-2021): außer Kraft seit Ablauf des 2024-03-18
 - Richtlinie Digitale Offensive Sachsen 2022 (https://www.revosax.sachsen.de/vorschrift/19663-Richtlinie-Digitale-Offensive-Sachsen-2022): außer Kraft seit Ablauf des 2023-03-31
 - RL Corona-Billigkeitsleistungen ÖPNV 2022 (https://www.revosax.sachsen.de/vorschrift/19666-RL-Corona-Billigkeitsleistungen-OePNV-2022): außer Kraft seit Ablauf des 2024-06-30
+- Änderung des Fachhochschule-Meißen-Gesetzes (https://www.revosax.sachsen.de/vorschrift/19674): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Polizeifachhochschulgesetzes (https://www.revosax.sachsen.de/vorschrift/19675): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Besoldungsgesetzes (https://www.revosax.sachsen.de/vorschrift/19677): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes über Schulen in freier Trägerschaft (https://www.revosax.sachsen.de/vorschrift/19684): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Zuschussverordnung (https://www.revosax.sachsen.de/vorschrift/19685): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderung der Zuschussverordnung (https://www.revosax.sachsen.de/vorschrift/19686): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Verwaltungsvorschrift des Sächsischen Staatsministeriums der Justiz zur Änderung der Verwaltungsvorschrift für Geschäftsprüfungen bei den Gerichten und Staatsanwaltschaften des Freistaates Sachsen (https://www.revosax.sachsen.de/vorschrift/1969-Aend-VwV-Geschaeftspruefungen): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
 - VwV Erprobung elektronische Muster Beratung und sonderpädagogischer Förderbedarf (https://www.revosax.sachsen.de/vorschrift/19695-VwV-Erprobung-elektronische-Muster-Beratung-und-sonderpaedagogischer-Foerderbedarf): außer Kraft seit Ablauf des 2023-07-31
+- Änderung des Sächsischen Normenkontrollratsgesetzes (https://www.revosax.sachsen.de/vorschrift/19700): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Zehnten Sächsischen Kostenverzeichnisses (https://www.revosax.sachsen.de/vorschrift/19701): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Archivgesetzes für den Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/19702): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Jugendstrafvollzugsgesetzes (https://www.revosax.sachsen.de/vorschrift/19703): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Untersuchungshaftvollzugsgesetzes (https://www.revosax.sachsen.de/vorschrift/19704): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Strafvollzugsgesetzes (https://www.revosax.sachsen.de/vorschrift/19705): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Sicherungsverwahrungsvollzugsgesetzes (https://www.revosax.sachsen.de/vorschrift/19706): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Jugendarrestvollzugsgesetzes (https://www.revosax.sachsen.de/vorschrift/19707): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Waldgesetzes für den Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/19708): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Umweltinformationsgesetzes (https://www.revosax.sachsen.de/vorschrift/19709): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - VwV Jahresabschluss 2022 (https://www.revosax.sachsen.de/vorschrift/19735-VwV-Jahresabschluss-2022): außer Kraft seit Ablauf des 2023-12-31
 - Dritte Verordnung der Sächsischen Staatsregierung zur Änderung der Mutterschutzverordnung (https://www.revosax.sachsen.de/vorschrift/1974-3-Aend-VO-Mutterschutzverordnung): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
+- Änderung der Zweiten Verordnung zur Änderung der Schulordnung Berufsfachschule (https://www.revosax.sachsen.de/vorschrift/19747): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Berufsfachschule (https://www.revosax.sachsen.de/vorschrift/19748): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Förderzuständigkeitsverordnung SMI (https://www.revosax.sachsen.de/vorschrift/19751): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Bekanntmachung des Sächsischen Staatsministeriums für Regionalentwicklung über den Stundensatz zur Gebührenberechnung der Prüfingenieure und Prüfämter sowie zur Honorarberechnung der Prüfsachverständigen für die Prüfung technischer Anlagen und der Prüfsachverständigen für den Erd- und Grundbau (https://www.revosax.sachsen.de/vorschrift/19756-Bek-Stundensatz-und-Honorarberechnung): außer Kraft seit Ablauf des 2023-12-31
+- Richtlinie des Sächsischen Staatsministeriums für Wissenschaft, Kultur und Tourismus zur Änderung der FRL Neustart Tourismus 2022 (https://www.revosax.sachsen.de/vorschrift/19759-Aend-FRL-Neustart-Tourismus-2022): außer Kraft seit Ablauf des 2023-12-31
+- Änderung des Gesetzes zur Ausführung des Betreuungsrechts (https://www.revosax.sachsen.de/vorschrift/19765): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Strafvollzugsgesetzes (https://www.revosax.sachsen.de/vorschrift/19766): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Jugendstrafvollzugsgesetzes (https://www.revosax.sachsen.de/vorschrift/19767): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Sicherungsverwahrungsvollzugsgesetzes (https://www.revosax.sachsen.de/vorschrift/19768): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Untersuchungshaftvollzugsgesetzes (https://www.revosax.sachsen.de/vorschrift/19769): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Justizvollzugsdatenschutzgesetzes (https://www.revosax.sachsen.de/vorschrift/19770): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Juristenausbildungsgesetzes (https://www.revosax.sachsen.de/vorschrift/19771): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Hinterlegungsgesetzes (https://www.revosax.sachsen.de/vorschrift/19772): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Justizgesetzes (https://www.revosax.sachsen.de/vorschrift/19773): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Ausbildungs- und Prüfungsordnung Bau, Maschinenwesen und Elektrotechnik sowie Straßenwesen (https://www.revosax.sachsen.de/vorschrift/19780): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Fünfte Verordnung des Sächsischen Staatsministeriums für Kultus zur Änderung der Weiterbildungsförderungsverordnung (https://www.revosax.sachsen.de/vorschrift/19782-Aend-WbFoeVO): außer Kraft seit Ablauf des 2024-05-29
+- Änderung des Sächsischen Besoldungsgesetzes (https://www.revosax.sachsen.de/vorschrift/19791): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Coronabewältigungsfondsgesetzes (https://www.revosax.sachsen.de/vorschrift/19792): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Förderfondsgesetzes (https://www.revosax.sachsen.de/vorschrift/19793): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes über Schulen in freier Trägerschaft (https://www.revosax.sachsen.de/vorschrift/19794): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Naturschutzgesetzes (https://www.revosax.sachsen.de/vorschrift/19796): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Verwaltungsorganisationsgesetzes (https://www.revosax.sachsen.de/vorschrift/19797): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes zur Finanzierung des Ausbildungsverkehrs im Öffentlichen Personennahverkehr (https://www.revosax.sachsen.de/vorschrift/19798): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Weiterbildungsgesetzes (https://www.revosax.sachsen.de/vorschrift/19799): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Beamtengesetzes (https://www.revosax.sachsen.de/vorschrift/19801): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Wassergesetzes (https://www.revosax.sachsen.de/vorschrift/19802): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Wasserzuständigkeitsverordnung (https://www.revosax.sachsen.de/vorschrift/19803): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über die Errichtung eines Sondervermögens „Fonds für digitale Teilhabe und schnelles Internet“ (https://www.revosax.sachsen.de/vorschrift/19804): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Fraktionsrechtsstellungsgesetzes (https://www.revosax.sachsen.de/vorschrift/19805): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Privatrundfunkgesetzes (https://www.revosax.sachsen.de/vorschrift/19806): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Gemeindeordnung (https://www.revosax.sachsen.de/vorschrift/19807): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Generationenfondsgesetzes (https://www.revosax.sachsen.de/vorschrift/19808): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Sorbengesetzes (https://www.revosax.sachsen.de/vorschrift/19809): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Landesblindengeldgesetzes (https://www.revosax.sachsen.de/vorschrift/19810): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Klimafondsgesetzes (https://www.revosax.sachsen.de/vorschrift/19812): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Denkmalschutzgesetzes (https://www.revosax.sachsen.de/vorschrift/19813): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Bauordnung (https://www.revosax.sachsen.de/vorschrift/19814): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Landesplanungsgesetzes (https://www.revosax.sachsen.de/vorschrift/19815): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Universitätsklinika-Gesetzes (https://www.revosax.sachsen.de/vorschrift/19816): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Kulturraumgesetzes (https://www.revosax.sachsen.de/vorschrift/19817): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Finanzausgleichsgesetzes (https://www.revosax.sachsen.de/vorschrift/19820): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes zur Ausführung des Sozialgesetzbuches (https://www.revosax.sachsen.de/vorschrift/19821): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über die Errichtung eines Sondervermögens „Fonds für digitale Teilhabe und schnelles Internet“ (https://www.revosax.sachsen.de/vorschrift/19822): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Investitionskraftstärkungsgesetzes (https://www.revosax.sachsen.de/vorschrift/19823): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über die Errichtung eines Sondervermögens „Brücken in die Zukunft“ (https://www.revosax.sachsen.de/vorschrift/19824): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Gesetz über die Errichtung eines Sondervermögens „Kommunaler Vorsorgefonds“ (https://www.revosax.sachsen.de/vorschrift/19825-EG-Sondervermoegen-Kommunaler-Vorsorgefonds-): außer Kraft seit Ablauf des 2025-12-31
+- Zweites Gesetz zur Änderung des Sächsischen Heilberufekammergesetzes (https://www.revosax.sachsen.de/vorschrift/19827-Aend-SaechsHKaG): außer Kraft seit Ablauf des 2023-07-31
+- Erstes Gesetz zur Änderung des Sächsischen Krebsregistergesetzes (https://www.revosax.sachsen.de/vorschrift/19828-Aend-SaechsKRegG): außer Kraft seit Ablauf des 2024-06-28
+- Richtlinie des Sächsischen Staatsministeriums für Regionalentwicklung zur Änderung der FRL gebundener Mietwohnraum (https://www.revosax.sachsen.de/vorschrift/19873-Aend-FRL-gebundener-Mietwohnraum): außer Kraft seit Ablauf des 2023-12-31
 - Sächsisches Energiepreispauschale-Gesetz (https://www.revosax.sachsen.de/vorschrift/19880-Saechsisches-Energiepreispauschale-Gesetz): außer Kraft seit Ablauf des 2024-12-31
+- Änderung der Sächsischen Vermessungskostenverordnung (https://www.revosax.sachsen.de/vorschrift/19884): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Durchführungsverordnung zum Sächsischen Vermessungs- und Katastergesetz (https://www.revosax.sachsen.de/vorschrift/19885): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Sächsische Studierenden-Energiepreispauschalenverordnung (https://www.revosax.sachsen.de/vorschrift/19902-Saechsische-Studierenden-Energiepreispauschalenverordnung): außer Kraft seit Ablauf des 2024-06-30
+- Verordnung des Sächsischen Staatsministeriums für Soziales und Gesellschaftlichen Zusammenhalt zur Aufhebung der Sächsischen Corona-Schutz-Verordnung (https://www.revosax.sachsen.de/vorschrift/19904-Aufhebung-SaechsCoronaSchVO): außer Kraft seit Ablauf des 2023-03-02
 - Bekanntmachung des Sächsischen Staatsministeriums für Regionalentwicklung über die Tabelle der durchschnittlichen Rohbauwerte (https://www.revosax.sachsen.de/vorschrift/19913-Bek-Tabelle-Rohbauwerte): außer Kraft seit Ablauf des 2024-04-30
+- Änderung des Sächsischen Ausführungsgesetzes zum Glücksspielstaatsvertrag (https://www.revosax.sachsen.de/vorschrift/19917): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Spielbankengesetzes (https://www.revosax.sachsen.de/vorschrift/19918): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Zehnten Sächsischen Kostenverzeichnisses (https://www.revosax.sachsen.de/vorschrift/19919): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Berufsvorbereitungsjahrzuweisungsverordnung (https://www.revosax.sachsen.de/vorschrift/19924): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Bekanntmachung des Sächsischen Staatsministeriums für Soziales und Gesellschaftlichen Zusammenhalt zu § 3 Absatz 1 der Sächsischen Badegewässer-Verordnung (https://www.revosax.sachsen.de/vorschrift/19936-Bek-zu-3-SaechsBadegewVO): außer Kraft seit Ablauf des 2024-04-25
+- Änderung der VwV Stundentafeln berufsbildende Schulen (https://www.revosax.sachsen.de/vorschrift/19940): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der VwV Zeugnisse Dolmetscher und Übersetzer (https://www.revosax.sachsen.de/vorschrift/19941): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Verwaltungsvorschrift des Sächsischen Staatsministeriums für Kultus zur besonderen Leistungsfeststellung in Klassenstufe 10 am Gymnasium im Schuljahr 2023/24 (https://www.revosax.sachsen.de/vorschrift/19964-VwV-BEL-2023-24): außer Kraft seit Ablauf des 2024-07-31
+- Änderung der Sächsischen Beihilfeverordnung (https://www.revosax.sachsen.de/vorschrift/19972): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Heilverfahrensverordnung (https://www.revosax.sachsen.de/vorschrift/19973): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderung der Sächsischen Heilverfahrensverordnung (https://www.revosax.sachsen.de/vorschrift/19974): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Hochschulzulassungsgesetzes (https://www.revosax.sachsen.de/vorschrift/19987): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Ausführungsgesetzes zum Bundesausbildungsförderungsgesetz (https://www.revosax.sachsen.de/vorschrift/19988): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Universitätsklinika-Gesetzes (https://www.revosax.sachsen.de/vorschrift/19989): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Fachhochschule-Meißen-Gesetzes (https://www.revosax.sachsen.de/vorschrift/19991): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Polizeifachhochschulgesetzes (https://www.revosax.sachsen.de/vorschrift/19992): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Personalvertretungsgesetzes (https://www.revosax.sachsen.de/vorschrift/19993): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Frauenförderungsgesetzes (https://www.revosax.sachsen.de/vorschrift/19994): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Beamtengesetzes (https://www.revosax.sachsen.de/vorschrift/19995): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Besoldungsgesetzes (https://www.revosax.sachsen.de/vorschrift/19996): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Beamtenversorgungsgesetzes (https://www.revosax.sachsen.de/vorschrift/19997): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Sozialanerkennungsgesetzes (https://www.revosax.sachsen.de/vorschrift/19998): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Informationssicherheitsgesetzes (https://www.revosax.sachsen.de/vorschrift/19999): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Verordnung der Sächsischen Staatsregierung zur Änderung der Verordnung über den Sitz und die Bezeichnung der Staatlichen Rechnungsprüfungsämter (https://www.revosax.sachsen.de/vorschrift/2000-Aend-VO-Staatliche-Rechnungspruefungsaemter): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
+- Änderung des Gesetzes zur Finanzierung des Ausbildungsverkehrs im Öffentlichen Personennahverkehr (https://www.revosax.sachsen.de/vorschrift/20000): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Abendgymnasien- und Kollegverordnung (https://www.revosax.sachsen.de/vorschrift/20004): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Prüfungsverordnung Waldorfschulen (https://www.revosax.sachsen.de/vorschrift/20005): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Gemeinschaftsschulen (https://www.revosax.sachsen.de/vorschrift/20006): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Ober- und Abendoberschulen (https://www.revosax.sachsen.de/vorschrift/20007): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Gesetz zur Änderung des Ersten Gesetzes zur Abfallwirtschaft und zum Bodenschutz im Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/2001-Aend-EGAB): außer Kraft seit Ablauf des 2019-03-21
+- Richtlinie des Sächsischen Staatsministeriums für Wissenschaft, Kultur und Tourismus zur Änderung der Förderrichtlinie Kulturelle Bildung (https://www.revosax.sachsen.de/vorschrift/20018-Aend-FRL-Kulturelle-Bildung): außer Kraft seit Ablauf des 2026-01-29
+- Dritte Richtlinie des Sächsischen Staatsministeriums für Soziales und Gesellschaftlichen Zusammenhalt zur Änderung der Richtlinie Integrative Maßnahmen (https://www.revosax.sachsen.de/vorschrift/20025-Aend-RL-Integrative-Massnahmen): außer Kraft seit Ablauf des 2023-11-23
+- Richtlinie des Sächsischen Staatsministeriums für Soziales und Gesellschaftlichen Zusammenhalt zur Änderung der RL Soziale Betreuung Flüchtlinge (https://www.revosax.sachsen.de/vorschrift/20026-Aend-RL-Soziale-Betreuung-Fluechtlinge): außer Kraft seit Ablauf des 2024-09-17
 - Änderung des ZDF-Staatsvertrages (https://www.revosax.sachsen.de/vorschrift/2004): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Beamtengesetzes (https://www.revosax.sachsen.de/vorschrift/20044): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes zur Ausführung des Sozialgesetzbuches (https://www.revosax.sachsen.de/vorschrift/20045): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Besoldungsgesetzes (https://www.revosax.sachsen.de/vorschrift/20046): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Lehrkräfte-Endgeräte-Ergänzungs-Förderverordnung (https://www.revosax.sachsen.de/vorschrift/20050-Lehrkraefte-Endgeraete-Ergaenzungs-Foerderverordnung): außer Kraft seit Ablauf des 2025-06-30
 - Sächsische Zulassungszahlenverordnung 2023/2024 (https://www.revosax.sachsen.de/vorschrift/20054-Saechsische-Zulassungszahlenverordnung-2023-2024): außer Kraft seit Ablauf des 2024-07-14
+- Änderung der Schwangerschafts- und Schwangerschaftskonfliktberatungsstellenförderverordnung (https://www.revosax.sachsen.de/vorschrift/20058): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderung der Schwangerschafts- und Schwangerschaftskonfliktberatungsstellenförderverordnung (https://www.revosax.sachsen.de/vorschrift/20059): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Richtlinie des Sächsischen Staatsministeriums für Soziales und Gesellschaftlichen Zusammenhalt zur Änderung der FRL Schulsozialarbeit (https://www.revosax.sachsen.de/vorschrift/20066-Aend-FRL-Schulsozialarbeit): außer Kraft seit Ablauf des 2024-06-14
+- Richtlinie des Sächsischen Staatsministeriums für Soziales und Gesellschaftlichen Zusammenhalt zur Änderung der FRL Präventiver Kinderschutz und Frühe Hilfen (https://www.revosax.sachsen.de/vorschrift/20067-Aend-FRL-PKFH): außer Kraft seit Ablauf des 2026-09-30
+- Richtlinie des Sächsischen Staatsministeriums für Wirtschaft, Arbeit und Verkehr zur Änderung Richtlinie GRW Infra (https://www.revosax.sachsen.de/vorschrift/20086-Aend-Richtlinie-GRW-Infra): außer Kraft seit Ablauf des 2023-12-31
+- Richtlinie des Sächsischen Staatsministeriums für Wirtschaft, Arbeit und Verkehr zur Änderung der Richtlinie GRW RIGA (https://www.revosax.sachsen.de/vorschrift/20087-Aend-Richtlinie-GRW-RIGA): außer Kraft seit Ablauf des 2023-12-31
+- Richtlinie des Sächsischen Staatsministeriums für Regionalentwicklung zur Änderung der VwV-Rückbau Wohngebäude (https://www.revosax.sachsen.de/vorschrift/20098-Aend-VwV-Rueckbau-Wohngebaeude): außer Kraft seit Ablauf des 2024-06-20
+- Änderung der RL Wohnraumanpassung (https://www.revosax.sachsen.de/vorschrift/20106): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der RL Aufzugsanlagen Mietwohngebäude (https://www.revosax.sachsen.de/vorschrift/20107): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Personalvertretungsgesetzes (https://www.revosax.sachsen.de/vorschrift/20112): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Besoldungsgesetzes (https://www.revosax.sachsen.de/vorschrift/20113): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Beamtenversorgungsgesetzes (https://www.revosax.sachsen.de/vorschrift/20114): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Dienstrechtszuständigkeitsverordnung (https://www.revosax.sachsen.de/vorschrift/20115): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Besoldungsgesetzes (https://www.revosax.sachsen.de/vorschrift/20117): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Beamtenversorgungsgesetzes (https://www.revosax.sachsen.de/vorschrift/20118): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderung des Sächsischen Besoldungsgesetzes (https://www.revosax.sachsen.de/vorschrift/20119): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung VwV Amtshaftung und Regress Justiz (https://www.revosax.sachsen.de/vorschrift/2012): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderung des Sächsischen Beamtenversorgungsgesetzes (https://www.revosax.sachsen.de/vorschrift/20120): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Beamtengesetzes (https://www.revosax.sachsen.de/vorschrift/20121): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Beamtengesetzes (https://www.revosax.sachsen.de/vorschrift/20124): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Umzugskostengesetzes (https://www.revosax.sachsen.de/vorschrift/20125): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Ministergesetzes (https://www.revosax.sachsen.de/vorschrift/20126): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Richtergesetzes (https://www.revosax.sachsen.de/vorschrift/20127): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Personalvertretungsgesetzes (https://www.revosax.sachsen.de/vorschrift/20128): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Datenschutzdurchführungsgesetzes (https://www.revosax.sachsen.de/vorschrift/20129): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Disziplinargesetzes (https://www.revosax.sachsen.de/vorschrift/20130): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Schulgesetzes (https://www.revosax.sachsen.de/vorschrift/20131): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Hochschulgesetzes (https://www.revosax.sachsen.de/vorschrift/20132): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über den Kommunalen Versorgungsverband Sachsen (https://www.revosax.sachsen.de/vorschrift/20133): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Verfassungsgerichtshofsgesetzes (https://www.revosax.sachsen.de/vorschrift/20134): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Abgeordnetengesetzes (https://www.revosax.sachsen.de/vorschrift/20135): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Richtergesetzes (https://www.revosax.sachsen.de/vorschrift/20136): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Besoldungsgesetzes zum Jahr 2025 (https://www.revosax.sachsen.de/vorschrift/20137): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Erstes Gesetz zur Änderung des Sächsischen Katastrophenschutzgesetzes (https://www.revosax.sachsen.de/vorschrift/2014-G-zur-Aend-SaechsKatG): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
+- Änderung des Weiterbildungsgesetzes Gesundheitsfachberufe (https://www.revosax.sachsen.de/vorschrift/20141): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über den Kommunalen Sozialverband Sachsen (https://www.revosax.sachsen.de/vorschrift/20142): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes über Schulen in freier Trägerschaft (https://www.revosax.sachsen.de/vorschrift/20144): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Zuschussverordnung (https://www.revosax.sachsen.de/vorschrift/20145): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderung der Zuschussverordnung (https://www.revosax.sachsen.de/vorschrift/20146): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Deutschlandticket-Finanzierungsverordnung 2023 (https://www.revosax.sachsen.de/vorschrift/20147-Deutschlandticket-Finanzierungsverordnung-2023): außer Kraft seit Ablauf des 2026-06-30
+- Dritte Richtlinie des Staatsministeriums für Energie, Klimaschutz, Umwelt und Landwirtschaft zur Änderung der Förderrichtlinie Gewässer/Hochwasserschutz (https://www.revosax.sachsen.de/vorschrift/20154-Aend-RL-GH-2018): außer Kraft seit Ablauf des 2024-09-19
+- Verwaltungsvorschrift des Sächsischen Staatsministeriums für Kultus zur Änderung der Richtlinie KiTa-Qualitäts- und -Teilhabeverbesserung (https://www.revosax.sachsen.de/vorschrift/20172-Aend-RL-KiTaQuTVerb): außer Kraft seit Ablauf des 2025-12-31
+- Änderung der Sächsischen Kindertageseinrichtungen-Finanzierungsverordnung (https://www.revosax.sachsen.de/vorschrift/20180): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Förderschülerbetreuungsverordnung (https://www.revosax.sachsen.de/vorschrift/20181): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderungen der Sächsischen Förderschülerbetreuungsverordnung (https://www.revosax.sachsen.de/vorschrift/20182): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Förderschulen (https://www.revosax.sachsen.de/vorschrift/20184): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Ober- und Abendoberschulen (https://www.revosax.sachsen.de/vorschrift/20185): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des ARD-Staatsvertrages (https://www.revosax.sachsen.de/vorschrift/2021): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Finanzausgleichsgesetzes (https://www.revosax.sachsen.de/vorschrift/20218): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Verordnung des Sächsischen Staatsministeriums für Kultus zur Änderung der IT-Administrations-Förderverordnung (https://www.revosax.sachsen.de/vorschrift/20220-Aend-ITAdminFoeVO): außer Kraft seit Ablauf des 2026-04-29
 - VwV Jahresabschluss 2023 (https://www.revosax.sachsen.de/vorschrift/20240-VwV-Jahresabschluss-2023): außer Kraft seit Ablauf des 2024-12-31
+- Änderung des Medienstaatsvertrages (https://www.revosax.sachsen.de/vorschrift/20244): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des ZDF-Staatsvertrages (https://www.revosax.sachsen.de/vorschrift/20245): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Deutschlandradio-Staatsvertrages (https://www.revosax.sachsen.de/vorschrift/20246): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Lehrer-Qualifizierungsverordnung (https://www.revosax.sachsen.de/vorschrift/20249): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Förderrichtlinie Integrative Maßnahmen (https://www.revosax.sachsen.de/vorschrift/20281-Foerderrichtlinie-Integrative-Massnahmen): außer Kraft seit Ablauf des 2026-06-30
+- Änderung des Sächsischen Beamtengesetzes (https://www.revosax.sachsen.de/vorschrift/20284): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Besoldungsgesetzes (https://www.revosax.sachsen.de/vorschrift/20285): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Personalvertretungsgesetzes (https://www.revosax.sachsen.de/vorschrift/20286): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Gemeindeordnung (https://www.revosax.sachsen.de/vorschrift/20287): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Landkreisordnung (https://www.revosax.sachsen.de/vorschrift/20288): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Schlüsselmassenverordnung 2024 (https://www.revosax.sachsen.de/vorschrift/20291-Schluesselmassenverordnung-2024): außer Kraft seit Ablauf des 2024-12-31
 - VwV Trichinenerstattung Schwarzwild (https://www.revosax.sachsen.de/vorschrift/20309-VwV-Trichinenerstattung-Schwarzwild): außer Kraft seit Ablauf des 2025-12-31
+- Änderung des Gesetzes zur Errichtung einer „Stiftung Sächsische Behindertenselbsthilfe – Otto Perl“ (https://www.revosax.sachsen.de/vorschrift/20333): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Zehnten Sächsischen Kostenverzeichnisses (https://www.revosax.sachsen.de/vorschrift/20334): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderungen zur Einführung des Stiftungsregisters (https://www.revosax.sachsen.de/vorschrift/20335): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Gemeindeordnung (https://www.revosax.sachsen.de/vorschrift/20337): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Verwaltungsvollstreckungsgesetzes für den Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/20339): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Kommunalabgabengesetzes (https://www.revosax.sachsen.de/vorschrift/20340): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes zur Regelung des Verwaltungsverfahrens- und des Verwaltungszustellungsrechts für den Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/20341): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Kirchensteuergesetzes (https://www.revosax.sachsen.de/vorschrift/20342): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes zur Gleichstellung von Frauen und Männern im öffentlichen Dienst im Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/20343): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes zur Ausführung des Sozialgesetzbuches (https://www.revosax.sachsen.de/vorschrift/20345): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über den Kommunalen Sozialverband Sachsen (https://www.revosax.sachsen.de/vorschrift/20346): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Justizgesetzes (https://www.revosax.sachsen.de/vorschrift/20347): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Beihilfeverordnung (https://www.revosax.sachsen.de/vorschrift/20351): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Heilverfahrensverordnung (https://www.revosax.sachsen.de/vorschrift/20352): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Gemeindegebietsreformgesetzes Oberes Elbtal/Osterzgebirge (https://www.revosax.sachsen.de/vorschrift/2036): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - VwV Rechnungslegung 2023 (https://www.revosax.sachsen.de/vorschrift/20364-VwV-Rechnungslegung-2023): außer Kraft seit Ablauf des 2024-12-31
+- Änderung des Gesetzes über Volksantrag, Volksbegehren und Volksentscheid (https://www.revosax.sachsen.de/vorschrift/20369): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Heilberufekammergesetzes (https://www.revosax.sachsen.de/vorschrift/20370): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Gesetzes über Zuständigkeiten auf dem Gebiet der Energieeinsparung (https://www.revosax.sachsen.de/vorschrift/2040): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Richtlinie des Sächsischen Staatsministeriums für Regionalentwicklung zur Modernisierung von preisgünstigem Mietwohnraum (RL preisgünstiger Mietwohnraum – RL pMW) (https://www.revosax.sachsen.de/vorschrift/20407): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Verwaltungsvorschrift der Sächsischen Staatskanzlei zur Änderung der Verwaltungsvorschrift zur Förderung der befristeten Aufnahme von Fach- und Führungskräften der Verwaltungen von mittel- und osteuropäischen Staaten in der sächsischen Verwaltung (https://www.revosax.sachsen.de/vorschrift/2043-Aend-VwV-zur-Foerderung-befristeter-Aufnahme-von-Fach-und-Fuehrungskraeften-der-Verwalt-): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
 - Änderung des Ausführungsgesetzes zum Bundes-Immissionsschutzgesetz und zum Benzinbleigesetz (https://www.revosax.sachsen.de/vorschrift/2046): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Verordnung des Sächsischen Staatsministeriums des Innern zur Änderung der Ausbildungs- und Prüfungsordnung für den mittleren allgemeinen Verwaltungsdienst (https://www.revosax.sachsen.de/vorschrift/2052-Aend-Ausbildungs-und-Pruefungsordnung-mittlerer-allgemeiner-Verwaltungsdienst): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
@@ -839,34 +1795,316 @@ Written by pipeline/germany/states_convert.py.
 - Änderung des Gemeindegebietsreformgesetzes Südwestsachsen (https://www.revosax.sachsen.de/vorschrift/2064): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Sächsischen Privatrundfunkgesetzes (https://www.revosax.sachsen.de/vorschrift/2065): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - VwV Nachteilsausgleich Direktzahlungen (https://www.revosax.sachsen.de/vorschrift/20693-VwV-Nachteilsausgleich-Direktzahlungen): außer Kraft seit Ablauf des 2024-12-31
+- Änderung des Sächsischen Juristenausbildungsgesetzes (https://www.revosax.sachsen.de/vorschrift/20698): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Steuerberaterversorgungsgesetzes (https://www.revosax.sachsen.de/vorschrift/20699): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Rechtsanwaltsversorgungsgesetzes (https://www.revosax.sachsen.de/vorschrift/20700): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Architektengesetzes (https://www.revosax.sachsen.de/vorschrift/20701): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Strafvollzugsgesetzes (https://www.revosax.sachsen.de/vorschrift/20703): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Untersuchungshaftvollzugsgesetzes (https://www.revosax.sachsen.de/vorschrift/20704): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Jugendstrafvollzugsgesetzes (https://www.revosax.sachsen.de/vorschrift/20705): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Sicherungsverwahrungsvollzugsgesetzes (https://www.revosax.sachsen.de/vorschrift/20706): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Jugendarrestvollzugsgesetzes (https://www.revosax.sachsen.de/vorschrift/20707): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Justizvollzugsdatenschutzgesetzes (https://www.revosax.sachsen.de/vorschrift/20708): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Hochschulgesetzes (https://www.revosax.sachsen.de/vorschrift/20711): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Besoldungsgesetzes (https://www.revosax.sachsen.de/vorschrift/20713): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Personalvertretungsgesetzes (https://www.revosax.sachsen.de/vorschrift/20714): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Sozialanerkennungsgesetzes (https://www.revosax.sachsen.de/vorschrift/20715): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über Kindertagesbetreuung (https://www.revosax.sachsen.de/vorschrift/20716): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes zur Regelung des Verwaltungsverfahrens- und des Verwaltungszustellungsrechts für den Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/20717): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Sächsischen Gesetzes über die Hilfen und die Unterbringung bei psychischen Krankheiten (https://www.revosax.sachsen.de/vorschrift/2072): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Bauordnung (https://www.revosax.sachsen.de/vorschrift/20745): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Architektengesetzes (https://www.revosax.sachsen.de/vorschrift/20746): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Ingenieurgesetzes (https://www.revosax.sachsen.de/vorschrift/20747): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Sächsischen Personalvertretungsgesetzes (https://www.revosax.sachsen.de/vorschrift/2075): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Geberbachverordnung (https://www.revosax.sachsen.de/vorschrift/20761-Geberbachverordnung): außer Kraft seit Ablauf des 2025-04-12
+- Folgeänderung (Änderung der Ordnungswidrigkeiten-Zuständigkeitsverordnung) (https://www.revosax.sachsen.de/vorschrift/20764): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über den Kommunalen Sozialverband Sachsen (https://www.revosax.sachsen.de/vorschrift/20767): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Verordnung der Landesdirektion Sachsen zur Verlängerung der Geltungsdauer der Veränderungssperre zur Sicherung der Planung für das Gewässerausbauvorhaben Umgestaltung des Geberbachs in der Landeshauptstadt Dresden (https://www.revosax.sachsen.de/vorschrift/20771-Verl-Geltungsdauer-GerberbachVO): außer Kraft seit Ablauf des 2025-04-12
+- Änderung des Sächsischen Beamtengesetzes (https://www.revosax.sachsen.de/vorschrift/20786): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Richtergesetzes (https://www.revosax.sachsen.de/vorschrift/20789): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Wahlprüfungsgesetzes (https://www.revosax.sachsen.de/vorschrift/20791): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Verfassungsgerichtshofsgesetzes (https://www.revosax.sachsen.de/vorschrift/20792): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - VwV Bedarf und Schuljahresablauf 2024/2025 (https://www.revosax.sachsen.de/vorschrift/20803-VwV-Bedarf-und-Schuljahresablauf-2024-2025): außer Kraft seit Ablauf des 2026-05-07
+- Änderung des Sächsischen Besoldungsgesetzes zum 1. Januar 2024 (https://www.revosax.sachsen.de/vorschrift/20818): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Besoldungsgesetzes zum 1. November 2024 (https://www.revosax.sachsen.de/vorschrift/20819): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Dritte Verordnung des Ministerpräsidenten zur Änderung der Ernennungsverordnung (https://www.revosax.sachsen.de/vorschrift/2082-3-VO-zur-Aend-ErnVO): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
+- Änderung des Sächsischen Besoldungsgesetzes zum 1. Februar 2025 (https://www.revosax.sachsen.de/vorschrift/20820): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Beamtenversorgungsgesetzes zum 1. Januar 2024 (https://www.revosax.sachsen.de/vorschrift/20821): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Beamtenversorgungsgesetzes zum 1. Juni 2024 (https://www.revosax.sachsen.de/vorschrift/20822): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Beamtenversorgungsgesetzes zum 1. November 2024 (https://www.revosax.sachsen.de/vorschrift/20823): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Beamtenversorgungsgesetzes zum 1. Februar 2025 (https://www.revosax.sachsen.de/vorschrift/20824): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Beamtengesetzes zum 1. Januar 2024 (https://www.revosax.sachsen.de/vorschrift/20825): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes zur Ausführung des Sozialgesetzbuches (https://www.revosax.sachsen.de/vorschrift/20827): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes zur Durchführung des Medienstaatsvertrages und des Rundfunkbeitragsstaatsvertrages (https://www.revosax.sachsen.de/vorschrift/20847): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Medienstaatsvertrages (https://www.revosax.sachsen.de/vorschrift/20849): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Jugendmedienschutz-Staatsvertrages (https://www.revosax.sachsen.de/vorschrift/20850): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Gemeindeordnung (https://www.revosax.sachsen.de/vorschrift/20856): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Landkreisordnung (https://www.revosax.sachsen.de/vorschrift/20857): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Kommunaleigenverantwortungsstärkungsgesetzes (https://www.revosax.sachsen.de/vorschrift/20858): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Landesjugendhilfegesetzes (https://www.revosax.sachsen.de/vorschrift/20861): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Landesjugendhilfegesetzes zur Einrichtung und Finanzierung von Ombudsstellen (https://www.revosax.sachsen.de/vorschrift/20862): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Landesplanungsgesetzes (https://www.revosax.sachsen.de/vorschrift/20865): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Kommunaldienstaufwandsentschädigungsverordnung (https://www.revosax.sachsen.de/vorschrift/20867): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Bezügezuständigkeitsverordnung (https://www.revosax.sachsen.de/vorschrift/20868): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Hochschulleistungsbezügeverordnung-SMI (https://www.revosax.sachsen.de/vorschrift/20869): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Nebentätigkeitsverordnung (https://www.revosax.sachsen.de/vorschrift/20870): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Vollstreckungsvergütungsverordnung (https://www.revosax.sachsen.de/vorschrift/20871): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Erschwerniszulagen- und Mehrarbeitsvergütungsverordnung (https://www.revosax.sachsen.de/vorschrift/20872): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderung der Sächsischen Erschwerniszulagen- und Mehrarbeitsvergütungsverordnung (https://www.revosax.sachsen.de/vorschrift/20873): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Jubiläumszuwendungsverordnung (https://www.revosax.sachsen.de/vorschrift/20874): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Verordnung des Sächsischen Staatsministeriums des Innern zur Ausgestaltung des öffentlichrechtlichen Ausbildungsverhältnisses (https://www.revosax.sachsen.de/vorschrift/20875): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung der Verordnung des Sächsischen Staatsministeriums der Justiz und für Demokratie, Europa und Gleichstellung über die Ausbildung und Prüfung der Juristinnen und Juristen des Freistaates Sachsen (https://www.revosax.sachsen.de/vorschrift/20876): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Infektionsschutzgesetz-Zuständigkeitsverordnung (https://www.revosax.sachsen.de/vorschrift/20879): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Verordnung der Sächsischen Staatsregierung über die Hygiene und Infektionsprävention in medizinischen Einrichtungen (https://www.revosax.sachsen.de/vorschrift/20880): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Feuerwehrverordnung (https://www.revosax.sachsen.de/vorschrift/20882): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Katastrophenschutzverordnung (https://www.revosax.sachsen.de/vorschrift/20883): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Personalvertretungsgesetzes (https://www.revosax.sachsen.de/vorschrift/20913): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderung des Sächsischen Personalvertretungsgesetzes (https://www.revosax.sachsen.de/vorschrift/20914): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Personalvertretungsgesetzes zum Jahr 2025 (https://www.revosax.sachsen.de/vorschrift/20915): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Drittes Gesetz zur Änderung des Sächsischen Verfassungsschutzgesetzes (https://www.revosax.sachsen.de/vorschrift/20916-Aend-SaechsVSG): außer Kraft seit Ablauf des 2025-08-15
+- Änderung des Sächsischen Vermessungs- und Katastergesetzes (https://www.revosax.sachsen.de/vorschrift/20920): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Geodateninfrastrukturgesetzes (https://www.revosax.sachsen.de/vorschrift/20921): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Wassergesetzes (https://www.revosax.sachsen.de/vorschrift/20922): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Gutachterausschussverordnung (https://www.revosax.sachsen.de/vorschrift/20923): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Verordnung Heilberufe und Pharmazie (https://www.revosax.sachsen.de/vorschrift/20926): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes über Schulen in freier Trägerschaft (https://www.revosax.sachsen.de/vorschrift/20930): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Zuschussverordnung (https://www.revosax.sachsen.de/vorschrift/20931): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderung der Zuschussverordnung (https://www.revosax.sachsen.de/vorschrift/20932): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Freie-Träger-Schulverordnung (https://www.revosax.sachsen.de/vorschrift/20933): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Schulnetzplanungsverordnung (https://www.revosax.sachsen.de/vorschrift/20934): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Verwaltungsvorschrift des Sächsischen Staatsministeriums für Soziales und Gesellschaftlichen Zusammenhalt zur Aufhebung der Richtlinie des Sächsischen Staatsministeriums für Soziales, Gesundheit und Familie zur Bekämpfung der Varroatose bei Honigbienen (https://www.revosax.sachsen.de/vorschrift/20948-VwV-Aufhebung-RL-Bekaempfung-der-Varroatose-bei-Honigbienen): außer Kraft seit Ablauf des 2024-12-31
+- Änderung des Gesetzes über den öffentlichen Gesundheitsdienst im Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/20951): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Schulgesetzes (https://www.revosax.sachsen.de/vorschrift/20952): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über Kindertagesbetreuung (https://www.revosax.sachsen.de/vorschrift/20953): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Schulgesundheitspflegeverordnung (https://www.revosax.sachsen.de/vorschrift/20954): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Ausführungsgesetzes zum Tierschutzgesetz und zu weiteren tierschutzrechtlichen Vorschriften (https://www.revosax.sachsen.de/vorschrift/20955): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Ausführungsgesetz zum Tiergesundheitsgesetz (https://www.revosax.sachsen.de/vorschrift/20956): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Psychisch-Kranken-Gesetzes (https://www.revosax.sachsen.de/vorschrift/20957): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Heilberufekammergesetzes (https://www.revosax.sachsen.de/vorschrift/20958): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Ausführungsgesetzes zum Schwangerschaftskonfliktgesetz (https://www.revosax.sachsen.de/vorschrift/20959): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Badegewässer-Verordnung (https://www.revosax.sachsen.de/vorschrift/20960): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Amtsarztkursverordnung (https://www.revosax.sachsen.de/vorschrift/20961): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Krankenhausgesetzes (https://www.revosax.sachsen.de/vorschrift/20965): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Wohnteilhabegesetzes (https://www.revosax.sachsen.de/vorschrift/20966): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Kommunalpauschalenverordnung (https://www.revosax.sachsen.de/vorschrift/20968): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Vollzugslockerungsverordnung (https://www.revosax.sachsen.de/vorschrift/20969): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Sächsischen Gesetzes zur Ausführung des Sozialgesetzbuches (https://www.revosax.sachsen.de/vorschrift/2097): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Sicherheitsüberprüfungsgesetzes (https://www.revosax.sachsen.de/vorschrift/20972): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Informationssicherheitsgesetzes (https://www.revosax.sachsen.de/vorschrift/20973): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Strafvollzugsgesetzes (https://www.revosax.sachsen.de/vorschrift/20974): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Jugendstrafvollzugsgesetzes (https://www.revosax.sachsen.de/vorschrift/20975): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Untersuchungshaftvollzugsgesetzes (https://www.revosax.sachsen.de/vorschrift/20976): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Abschiebungshaftvollzugsgesetzes (https://www.revosax.sachsen.de/vorschrift/20977): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Sicherungsverwahrungsvollzugsgesetzes (https://www.revosax.sachsen.de/vorschrift/20978): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Beamtengesetzes (https://www.revosax.sachsen.de/vorschrift/20979): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Polizeibehördengesetzes (https://www.revosax.sachsen.de/vorschrift/20982): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Berufsqualifikationsfeststellungsgesetzes (https://www.revosax.sachsen.de/vorschrift/20984): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Befähigungs-Anerkennungsgesetzes Lehrer (https://www.revosax.sachsen.de/vorschrift/20985): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Beamtengesetzes (https://www.revosax.sachsen.de/vorschrift/20987): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Förderzuständigkeitsverordnung SMI (https://www.revosax.sachsen.de/vorschrift/20992): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Urlaubs-, Mutterschutz- und Elternzeitverordnung (https://www.revosax.sachsen.de/vorschrift/21003): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderung der Sächsischen Urlaubs-, Mutterschutz- und Elternzeitverordnung (https://www.revosax.sachsen.de/vorschrift/21004): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Aufhebung der Verordnung des Sächsischen Staatsministeriums des Innern über die Bezeichnung der Hochschulgrade an der Hochschule der Sächsischen Polizei (FH) (https://www.revosax.sachsen.de/vorschrift/21007): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Berufsschule (https://www.revosax.sachsen.de/vorschrift/21011): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Berufsfachschule (https://www.revosax.sachsen.de/vorschrift/21012): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Dolmetscherprüfungsverordnung (https://www.revosax.sachsen.de/vorschrift/21013): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Fachschule (https://www.revosax.sachsen.de/vorschrift/21014): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der VwV Stundentafeln berufsbildende Schulen (https://www.revosax.sachsen.de/vorschrift/21032): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der VwV Zeugnisse berufsbildende Schulen (https://www.revosax.sachsen.de/vorschrift/21033): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Bekanntmachung des Sächsischen Staatsministeriums für Regionalentwicklung über den Stundensatz zur Gebührenberechnung der Prüfingenieure und Prüfämter sowie zur Honorarberechnung der Prüfsachverständigen für die Prüfung technischer Anlagen und der Prüfsachverständigen für den Erd- und Grundbau (https://www.revosax.sachsen.de/vorschrift/21037-Bek-Stundnesatz-Pruefingenieure): außer Kraft seit Ablauf des 2024-12-31
+- Änderung der Sächsischen Arbeitsschutzzuständigkeitsverordnung (https://www.revosax.sachsen.de/vorschrift/21044): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Atom- und Strahlenschutzausführungsverordnung (https://www.revosax.sachsen.de/vorschrift/21046): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Kommunalpauschalenverordnung (https://www.revosax.sachsen.de/vorschrift/21054): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Zweite Verordnung des Sächsischen Staatsministeriums für Kultus zur Änderung der IT-Administrations-Förderverordnung (https://www.revosax.sachsen.de/vorschrift/21065-Aend-IT-Administrations-Foerderverordnung): außer Kraft seit Ablauf des 2026-04-29
 - VwV Jahresabschluss 2024 (https://www.revosax.sachsen.de/vorschrift/21071-VwV-Jahresabschluss-2024-): außer Kraft seit Ablauf des 2025-12-31
+- Änderung der Sächsischen Laufbahnverordnung (https://www.revosax.sachsen.de/vorschrift/21093): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Arbeitszeitverordnung (https://www.revosax.sachsen.de/vorschrift/21094): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Flüchtlingsaufnahmeerstattungsverordnung 2023 (https://www.revosax.sachsen.de/vorschrift/21107-Fluechtlingsaufnahmeerstattungsverordnung-2023): außer Kraft seit Ablauf des 2025-10-22
 - Barrierefreiheitsstärkungs-Zuständigkeitsverordnung (https://www.revosax.sachsen.de/vorschrift/21126-Barrierefreiheitsstaerkungs-Zustaendigkeitsverordnung): außer Kraft seit Ablauf des 2025-12-31
 - Änderung des Sächsischen Gesetzes zur Durchführung des Staatsvertrags über den Rundfunk im vereinten Deutschland (https://www.revosax.sachsen.de/vorschrift/2114): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Verwaltungsvorschrift des Sächsischen Staatsministeriums für Kultus zur Änderung der VwV Bedarf und Schuljahresablauf 2024/2025 (https://www.revosax.sachsen.de/vorschrift/21147-Aend-VwV-Bedarf-und-Schuljahresablauf-2024-2025): außer Kraft seit Ablauf des 2026-05-07
 - Gesetz zur Änderung der Gemeindeordnung des Freistaates Sachsen und zur Änderung der Landkreisordnung für den Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/2116-Aend-Gesetz-Gemeindeordnung-und-Landkreisordnung): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
+- Änderung der VwV Zeugnisse berufsbildende Schulen (https://www.revosax.sachsen.de/vorschrift/21170): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der VwV Zeugnisse Dolmetscher und Übersetzer (https://www.revosax.sachsen.de/vorschrift/21171): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der VwV Zertifizierung von Fremdsprachenkenntnissen (https://www.revosax.sachsen.de/vorschrift/21172): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Bekanntmachung des Sächsischen Staatsministeriums für Soziales, Gesundheit und Gesellschaftlichen Zusammenhalt zu § 3 Absatz 1 der Sächsischen Badegewässer-Verordnung (https://www.revosax.sachsen.de/vorschrift/21188-Bek-zu-3-SaechsBadegewVO): außer Kraft seit Ablauf des 2026-04-16
 - Bekanntmachung des Sächsischen Staatsministeriums für Infrastruktur und Landesentwicklung über die Tabelle der durchschnittlichen Rohbauwerte (https://www.revosax.sachsen.de/vorschrift/21189-Bek-Tabelle-Rohbauwerte): außer Kraft seit Ablauf des 2026-04-30
+- Änderung der Schulordnung Berufsschule (https://www.revosax.sachsen.de/vorschrift/21197): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Berufliche Gymnasien (https://www.revosax.sachsen.de/vorschrift/21198): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Verwaltungsvorschrift des Sächsischen Staatsministeriums für Kultus zur besonderen Leistungsfeststellung in Klassenstufe 10 am Gymnasium und an der Gemeinschaftsschule im Schuljahr 2025/26 (https://www.revosax.sachsen.de/vorschrift/21203-VwV-BEL-2025-2026): außer Kraft seit Ablauf des 2026-07-31
+- Änderung der VwV Zeugnismuster (https://www.revosax.sachsen.de/vorschrift/21205): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der VwV Durchführung Oberstufe und Abiturprüfung (https://www.revosax.sachsen.de/vorschrift/21206): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der VwV Produktives Lernen (https://www.revosax.sachsen.de/vorschrift/21207): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der VwV Stundentafeln berufsbildende Schulen (https://www.revosax.sachsen.de/vorschrift/21217): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der VwV Zeugnisse berufsbildende Schulen (https://www.revosax.sachsen.de/vorschrift/21218): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Sächsische Zulassungszahlenverordnung 2025/2026 (https://www.revosax.sachsen.de/vorschrift/21235-Saechsische-Zulassungszahlenverordnung-2025-2026): außer Kraft seit Ablauf des 2026-07-14
 - Gesetz zum Achten Rundfunkänderungsstaatsvertrag (https://www.revosax.sachsen.de/vorschrift/2124): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Urlaubs-, Mutterschutz- und Elternzeitverordnung (https://www.revosax.sachsen.de/vorschrift/21243): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Haushaltsordnung (https://www.revosax.sachsen.de/vorschrift/21250): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Beamtengesetzes (https://www.revosax.sachsen.de/vorschrift/21251): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Weitere Änderung des Sächsischen Beamtengesetzes (https://www.revosax.sachsen.de/vorschrift/21252): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Besoldungsgesetzes (https://www.revosax.sachsen.de/vorschrift/21253): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Coronabewältigungsfondsgesetzes (https://www.revosax.sachsen.de/vorschrift/21254): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Spielbankengesetzes (https://www.revosax.sachsen.de/vorschrift/21256): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Finanzverwaltungszuständigkeitsverordnung (https://www.revosax.sachsen.de/vorschrift/21257): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Verwaltungsorganisationsgesetzes (https://www.revosax.sachsen.de/vorschrift/21258): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über das Kommunale Energie- und Klimabudget (https://www.revosax.sachsen.de/vorschrift/21261): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über Kindertagesbetreuung (https://www.revosax.sachsen.de/vorschrift/21262): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes zur Finanzierung des Ausbildungsverkehrs im Öffentlichen Personennahverkehr (https://www.revosax.sachsen.de/vorschrift/21263): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Gemeindeordnung (https://www.revosax.sachsen.de/vorschrift/21264): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Landkreisordnung (https://www.revosax.sachsen.de/vorschrift/21265): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Wassergesetzes (https://www.revosax.sachsen.de/vorschrift/21266): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Klimafondsgesetzes (https://www.revosax.sachsen.de/vorschrift/21267): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Finanzausgleichsgesetzes (https://www.revosax.sachsen.de/vorschrift/21270): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über die Errichtung eines Sondervermögens „Fonds für digitale Teilhabe und schnelles Internet“ (https://www.revosax.sachsen.de/vorschrift/21271): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über die Errichtung eines Sondervermögens „Kommunaler Vorsorgefonds“ (https://www.revosax.sachsen.de/vorschrift/21272): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung der Verordnung über die Prüfung technischer Anlagen und Einrichtungen in baulichen Anlagen und Räumen besonderer Art oder Nutzung (https://www.revosax.sachsen.de/vorschrift/2128): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Lehrkräfte-Arbeitszeitverordnung (https://www.revosax.sachsen.de/vorschrift/21287): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes über Schulen in freier Trägerschaft (https://www.revosax.sachsen.de/vorschrift/21290): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Zuschussverordnung (https://www.revosax.sachsen.de/vorschrift/21291): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Freie-Träger-Schulverordnung (https://www.revosax.sachsen.de/vorschrift/21292): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Erlasses „Geschlechtergerechte Sprache und Schreibung im Verwaltungsbereich und in den Schulen“ (https://www.revosax.sachsen.de/vorschrift/21320): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Změna přikaza „Splaham wotpowědowaca rěč a pisanje w zarjadnistwje a w šulach“ (https://www.revosax.sachsen.de/vorschrift/21324): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Landesplanungsgesetzes (https://www.revosax.sachsen.de/vorschrift/21328): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Erneuerbare-Energien-Ertragsbeteiligungsgesetzes (https://www.revosax.sachsen.de/vorschrift/21329): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Kindertagesbetreuung-Finanzierungsverordnung (https://www.revosax.sachsen.de/vorschrift/21332): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Kita-Integrationsverordnung (https://www.revosax.sachsen.de/vorschrift/21333): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Förderschülerbetreuungsverordnung (https://www.revosax.sachsen.de/vorschrift/21334): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Flüchtlingsaufnahmeerstattungsverordnung 2024 (https://www.revosax.sachsen.de/vorschrift/21347-Fluechtlingsaufnahmeerstattungsverordnung-2024): außer Kraft seit Ablauf des 2026-09-15
 - Gesetz zum Zweiten Staatsvertrag zur Änderung des Rundfunkstaatsvertrages (https://www.revosax.sachsen.de/vorschrift/2137): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Jugendmedienschutz-Staatsvertrages (https://www.revosax.sachsen.de/vorschrift/21376): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Medienstaatsvertrages (https://www.revosax.sachsen.de/vorschrift/21377): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Medienstaatsvertrages (https://www.revosax.sachsen.de/vorschrift/21380): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des ARD-Staatsvertrages (https://www.revosax.sachsen.de/vorschrift/21381): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des ZDF-Staatsvertrages (https://www.revosax.sachsen.de/vorschrift/21382): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Deutschlandradio-Staatsvertrages (https://www.revosax.sachsen.de/vorschrift/21383): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Rundfunkfinanzierungsstaatsvertrages (https://www.revosax.sachsen.de/vorschrift/21384): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Urlaubs-, Mutterschutz- und Elternzeitverordnung (https://www.revosax.sachsen.de/vorschrift/21419): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Grundschulen (https://www.revosax.sachsen.de/vorschrift/21426): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Gemeinschaftsschulen (https://www.revosax.sachsen.de/vorschrift/21427): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Förderschulen (https://www.revosax.sachsen.de/vorschrift/21428): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Medizinprodukteverordnung (https://www.revosax.sachsen.de/vorschrift/21433): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Ordnungswidrigkeiten-Zuständigkeitsverordnung (https://www.revosax.sachsen.de/vorschrift/21434): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Abgeordnetengesetzes (https://www.revosax.sachsen.de/vorschrift/2150): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Gesetzes über Kindertageseinrichtungen (https://www.revosax.sachsen.de/vorschrift/2152): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Gesetzes über Fördermitteldatenbanken im Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/2155): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Besoldungsgesetzes zum 1. April 2026 (https://www.revosax.sachsen.de/vorschrift/21551): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Beamtenversorgungsgesetzes zum 1. April 2026 (https://www.revosax.sachsen.de/vorschrift/21554): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Polizeivollzugsdienstgesetzes (https://www.revosax.sachsen.de/vorschrift/21581): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Polizeibehördengesetzes (https://www.revosax.sachsen.de/vorschrift/21583): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Kontrollgesetzes (https://www.revosax.sachsen.de/vorschrift/21584): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes zur Regelung polizeilicher Zuverlässigkeitsüberprüfungen (https://www.revosax.sachsen.de/vorschrift/21585): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Folgeänderung im Sächsischen Besoldungsgesetz (https://www.revosax.sachsen.de/vorschrift/21586): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Folgeänderung im Sächsischen Verwaltungsorganisationsgesetz (https://www.revosax.sachsen.de/vorschrift/21587): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Folgeänderung im Sächsischen Personalvertretungsgesetz (https://www.revosax.sachsen.de/vorschrift/21588): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Folgeänderungen im Sächsischen Straßenverkehrsrechtsgesetz (https://www.revosax.sachsen.de/vorschrift/21589): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Verordnung des Sächsischen Staatsministeriums für Kultus über den Vorbereitungsdienst und die Zweite Staatsprüfung für Lehrämter an Schulen im Freistaat Sachsen und zur Änderung der Vorbereitungsdienstbeschränkungsverordnung (https://www.revosax.sachsen.de/vorschrift/2159-LAPO-II-und-Aend-VDBeschrVO): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
+- Folgeänderungen in der Sächsischen Polizeiorganisationsverordnung (https://www.revosax.sachsen.de/vorschrift/21590): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Folgeänderung in der Sächsischen Waffengesetzdurchführungsverordnung (https://www.revosax.sachsen.de/vorschrift/21591): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Folgeänderung in der Sächsischen Vertretungsverordnung (https://www.revosax.sachsen.de/vorschrift/21592): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Folgeänderungen in der Sächsischen Heilfürsorgeverordnung (https://www.revosax.sachsen.de/vorschrift/21593): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Folgeänderungen in der Sächsischen Straßenverkehrsrechtsverordnung (https://www.revosax.sachsen.de/vorschrift/21594): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Ober- und Abendoberschulen (https://www.revosax.sachsen.de/vorschrift/21601): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Gymnasien Abiturprüfung (https://www.revosax.sachsen.de/vorschrift/21602): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Gemeinschaftsschulen (https://www.revosax.sachsen.de/vorschrift/21603): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Schulordnung Förderschulen (https://www.revosax.sachsen.de/vorschrift/21604): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der VwV Stundentafeln zum Schuljahr 2026/2027 (https://www.revosax.sachsen.de/vorschrift/21614): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Spätaussiedlereingliederungsgesetzes (https://www.revosax.sachsen.de/vorschrift/21625): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Eingliederungs-Zuständigkeitsverordnung (https://www.revosax.sachsen.de/vorschrift/21626): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Lehramtsprüfungsordnung I (https://www.revosax.sachsen.de/vorschrift/21633): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Lehramtsprüfungsordnung II (https://www.revosax.sachsen.de/vorschrift/21634): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Lehrer-Qualifizierungsverordnung (https://www.revosax.sachsen.de/vorschrift/21635): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Gesetzes über Schulen in freier Trägerschaft (https://www.revosax.sachsen.de/vorschrift/21637): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Zuschussverordnung (https://www.revosax.sachsen.de/vorschrift/21638): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Straßengesetzes (https://www.revosax.sachsen.de/vorschrift/21640): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über die Umweltverträglichkeitsprüfung im Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/21641): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Bekanntmachung der Landesdirektion Sachsen über die Aufhebung der Prüfungsordnung für die Fortbildungsprüfung zum Lebensmittelkontrolleur/zur Lebensmittelkontrolleurin (https://www.revosax.sachsen.de/vorschrift/21643-Bek-Aufhebung-POLKon): außer Kraft seit Ablauf des 2026-08-28
 - Änderung des ARD-Staatsvertrages (https://www.revosax.sachsen.de/vorschrift/2167): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Jagdgesetzes (https://www.revosax.sachsen.de/vorschrift/21674): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Naturschutzgesetzes (https://www.revosax.sachsen.de/vorschrift/21675): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Heilberufezuständigkeitsgesetzes (https://www.revosax.sachsen.de/vorschrift/21696): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Pflegeausbildungsfondsgesetzes (https://www.revosax.sachsen.de/vorschrift/21698): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Pflegeberufegesetz-Umsetzungsverordnung (https://www.revosax.sachsen.de/vorschrift/21702): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Pflegeberufe-Schiedsstellenverordnung (https://www.revosax.sachsen.de/vorschrift/21703): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Pflegeunterstützungsverordnung (https://www.revosax.sachsen.de/vorschrift/21707): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Schiedsstellenpflegeversicherungsverordnung (https://www.revosax.sachsen.de/vorschrift/21708): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Verordnung der Sächsischen Staatsregierung über die Schiedsstelle für die Festsetzung der Krankenhauspflegesätze (https://www.revosax.sachsen.de/vorschrift/21709): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Eingliederungshilfe-Schiedsstellenverordnung (https://www.revosax.sachsen.de/vorschrift/21710): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Landesschiedsstellenverordnung (https://www.revosax.sachsen.de/vorschrift/21711): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Sozialhilfe-Schiedsstellenverordnung (https://www.revosax.sachsen.de/vorschrift/21712): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Fachassistentenverordnung (https://www.revosax.sachsen.de/vorschrift/21713): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Verordnung der Sächsischen Staatsregierung über die Schiedsstelle in der Jugendhilfe (https://www.revosax.sachsen.de/vorschrift/21714): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Verordnung der Sächsischen Staatsregierung zur Organisation und Verfahrensweise des Landesjugendamtes (https://www.revosax.sachsen.de/vorschrift/21715): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Beurteilungsverordnung (https://www.revosax.sachsen.de/vorschrift/21716): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Arbeitszeitverordnung (https://www.revosax.sachsen.de/vorschrift/21717): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Härtefallkommissionsverordnung (https://www.revosax.sachsen.de/vorschrift/21718): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Wasserrechtsverfahrens- und Wasserbauprüfverordnung (https://www.revosax.sachsen.de/vorschrift/21719): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Kleinkläranlagenverordnung (https://www.revosax.sachsen.de/vorschrift/21720): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Fischereiverordnung (https://www.revosax.sachsen.de/vorschrift/21721): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Weinrechtsdurchführungsverordnung (https://www.revosax.sachsen.de/vorschrift/21722): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Ökokontrollstellenverordnung (https://www.revosax.sachsen.de/vorschrift/21723): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Hafenverordnung (https://www.revosax.sachsen.de/vorschrift/21724): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Verordnung des Sächsischen Staatsministeriums der Justiz zur Durchführung des Sächsischen Gesetzes zur Ausführung des Gesetzes über die psychosoziale Prozessbegleitung im Strafverfahren (https://www.revosax.sachsen.de/vorschrift/21725): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Verordnung des Sächsischen Staatsministeriums der Justiz über die Ausbildung für die Laufbahn des Justizwachtmeisterdienstes (https://www.revosax.sachsen.de/vorschrift/21726): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Amtsarztkursverordnung (https://www.revosax.sachsen.de/vorschrift/21727): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Landesschiedsstellenverordnung Rehabilitation (https://www.revosax.sachsen.de/vorschrift/21728): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Wohnteilhabeverordnung (https://www.revosax.sachsen.de/vorschrift/21729): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Tierarztweiterbildungsverordnung Öffentliches Veterinärwesen (https://www.revosax.sachsen.de/vorschrift/21730): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Weiterbildungsverordnung Gesundheitsfachberufe (https://www.revosax.sachsen.de/vorschrift/21731): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Hochschuldienstaufgabenverordnung (https://www.revosax.sachsen.de/vorschrift/21732): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Hochschulleistungsbezügeverordnung (https://www.revosax.sachsen.de/vorschrift/21733): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Landesstipendienverordnung (https://www.revosax.sachsen.de/vorschrift/21734): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Ausbildungs- und Prüfungsordnung Bergfach und Markscheidefach (https://www.revosax.sachsen.de/vorschrift/21735): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Beihilfeverordnung (https://www.revosax.sachsen.de/vorschrift/21736): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Ausbildungs- und Prüfungsordnung Archivdienst (https://www.revosax.sachsen.de/vorschrift/21737): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Kommunale Kassen- und Buchführungsverordnung (https://www.revosax.sachsen.de/vorschrift/21738): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Eigenbetriebsverordnung (https://www.revosax.sachsen.de/vorschrift/21739): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Verordnung des Sächsischen Staatsministeriums des Innern zur Durchführung des Gesetzes zum Schutze der Bevölkerung vor gefährlichen Hunden (https://www.revosax.sachsen.de/vorschrift/21740): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes zur Durchführung der Verordnung über den Europäischen Verbund für territoriale Zusammenarbeit (https://www.revosax.sachsen.de/vorschrift/21770): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Flurbereinigungsbeisitzer-Entschädigungsverordnung (https://www.revosax.sachsen.de/vorschrift/21771): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen E-Government-Gesetzes (https://www.revosax.sachsen.de/vorschrift/21772): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Ausbildungs- und Prüfungsordnung Bau, Maschinenwesen und Elektrotechnik sowie Straßenwesen (https://www.revosax.sachsen.de/vorschrift/21773): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Landesplanungsgesetzes (https://www.revosax.sachsen.de/vorschrift/21774): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Planzeichenverordnung (https://www.revosax.sachsen.de/vorschrift/21775): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Bauordnung (https://www.revosax.sachsen.de/vorschrift/21776): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Durchführungsverordnung zur SächsBO (https://www.revosax.sachsen.de/vorschrift/21777): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Feuerungsverordnung (https://www.revosax.sachsen.de/vorschrift/21778): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Technischen Prüfverordnung (https://www.revosax.sachsen.de/vorschrift/21779): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Bauprodukten- und Bauartenverordnung (https://www.revosax.sachsen.de/vorschrift/21780): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Versammlungsstättenverordnung (https://www.revosax.sachsen.de/vorschrift/21781): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Garagen- und Stellplatzverordnung (https://www.revosax.sachsen.de/vorschrift/21782): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Bauprodukte- Marktüberwachungsdurchführungsgesetzes (https://www.revosax.sachsen.de/vorschrift/21783): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Gebäudeenergieverordnung (https://www.revosax.sachsen.de/vorschrift/21784): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes zur Durchführung der Zusatzförderung nach § 88e des Zweiten Wohnungsbaugesetzes (https://www.revosax.sachsen.de/vorschrift/21785): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änd. des Gesetzes über die Zuständigkeiten auf dem Gebiet der sozialen Wohnraumförderung (https://www.revosax.sachsen.de/vorschrift/21786): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Mietspiegel-Zuständigkeitsgesetzes (https://www.revosax.sachsen.de/vorschrift/21787): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Vermessungs- und Katastergesetzes (https://www.revosax.sachsen.de/vorschrift/21788): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Durchführungsverordnung zum Sächsischen Vermessungs- und Katastergesetz (https://www.revosax.sachsen.de/vorschrift/21789): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Vermessungskostenverordnung (https://www.revosax.sachsen.de/vorschrift/21790): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Geodateninfrastrukturgesetzes (https://www.revosax.sachsen.de/vorschrift/21791): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Geodatennutzungsverordnung (https://www.revosax.sachsen.de/vorschrift/21792): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Ausbildungs- und Prüfungsordnung Vermessungswesen und Geoinformation (https://www.revosax.sachsen.de/vorschrift/21793): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Gutachterausschussverordnung (https://www.revosax.sachsen.de/vorschrift/21794): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Denkmalschutzgesetzes (https://www.revosax.sachsen.de/vorschrift/21795): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Denkmalpflegeentschädigungsverordnung (https://www.revosax.sachsen.de/vorschrift/21796): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Verordnung der Sächsischen Staatsregierung zum Vollzug des Gesetzes über Kreuzungen von Eisenbahnen und Straßen (https://www.revosax.sachsen.de/vorschrift/21797): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Straßenverkehrsrechtsgesetzes (https://www.revosax.sachsen.de/vorschrift/21798): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Straßengesetzes (https://www.revosax.sachsen.de/vorschrift/21799): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Verordnung des Sächsischen Staatsministeriums für Wirtschaft, Arbeit und Verkehr über die Straßen- und Bestandsverzeichnisse (https://www.revosax.sachsen.de/vorschrift/21800): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Straßenverkehrsrechtsverordnung (https://www.revosax.sachsen.de/vorschrift/21801): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Verordnung des Sächsischen Staatsministeriums für Wirtschaft, Arbeit und Verkehr über Zuständigkeiten bei der Beförderung gefährlicher Güter (https://www.revosax.sachsen.de/vorschrift/21803): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Verordnung der Sächsischen Staatsregierung und des Sächsischen Staatsministeriums für Wirtschaft, Arbeit und Verkehr über Zuständigkeiten nach dem Bundesfernstraßengesetz und dem Sächsischen Straßengesetz (https://www.revosax.sachsen.de/vorschrift/21804): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes über den öffentlichen Personennahverkehr im Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/21805): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Verordnung des Sächsischen Staatsministeriums für Wirtschaft, Arbeit und Verkehr über die Aufstellung von Nahverkehrsplänen für den öffentlichen Personennahverkehr (https://www.revosax.sachsen.de/vorschrift/21806): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Deutschlandticket-Finanzierungsverordnung 2024 (https://www.revosax.sachsen.de/vorschrift/21807): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Landeseisenbahngesetzes (https://www.revosax.sachsen.de/vorschrift/21808): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Landesseilbahngesetzes (https://www.revosax.sachsen.de/vorschrift/21809): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Eisenbahnplanfeststellungs-Zuständigkeitsverordnung (https://www.revosax.sachsen.de/vorschrift/21810): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Förderfondsgesetzes (https://www.revosax.sachsen.de/vorschrift/21811): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Ingenieurgesetzes (https://www.revosax.sachsen.de/vorschrift/21812): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Sächsischen Architektengesetzes (https://www.revosax.sachsen.de/vorschrift/21813): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung der Sächsischen Hafenverordnung (https://www.revosax.sachsen.de/vorschrift/21814): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
+- Änderung des Gesetzes zur Ausführung des Flurbereinigungsgesetzes und zur Bestimmung von Zuständigkeiten nach dem Landwirtschaftsanpassungsgesetz (https://www.revosax.sachsen.de/vorschrift/21815): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Deutschlandradio-Staatsvertrages (https://www.revosax.sachsen.de/vorschrift/2189): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Änderung des Gesetzes über den privaten Rundfunk und neue Medien in Sachsen (https://www.revosax.sachsen.de/vorschrift/2190): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Fünfte Verordnung des Sächsischen Staatsministeriums der Finanzen zur Änderung der Finanzamts-Zuständigkeitsverordnung (https://www.revosax.sachsen.de/vorschrift/2192-Aend-FAZustVO): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
@@ -1541,35 +2779,12 @@ Written by pipeline/germany/states_convert.py.
 - Änderung des Verwaltungsvollstreckungsgesetzes für den Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/9922): Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text
 - Verwaltungsvorschrift des Sächsischen Staatsministeriums der Finanzen zur Änderung der Verwaltungsvorschrift zum Vollzug der Sächsischen Trennungsgeldverordnung (https://www.revosax.sachsen.de/vorschrift/9950-Aend-VwV-SaechsTGV): ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie
 
-## Brandenburg: 1
+## Brandenburg: 0
 
-- Verordnung zum Führen von Charterbooten ohne Fahrerlaubnis auf ausgewählten schiffbaren Gewässern des Landes Brandenburg (LChartbootV) (https://bravors.brandenburg.de/verordnungen/lchartbootv): nicht umgewandelt: unknown tags {'input': 150}
 
-## Pictures and files that the source does not deliver: 84 texts
+## Pictures and files that the source does not deliver: 110 texts
 
 - Verordnung über das Landesentwicklungsprogramm Bayern (LEP)1 Hinweis gemäß Art. 18 Satz 1 des Bayerischen Landesplanungsgesetzes (BayLplG): Die Verordnung über das Landesentwicklungsprogramm Bayern sowie die hierzu ergangenen Änderungsverordnungen liegen ab dem Tag des Inkrafttretens bei der obersten Landesplanungsbehörde (Bayerisches Staatsministerium für Wirtschaft, Landesentwicklung und Energie, Prinzregentenstraße 28, 80538 München) während der für den Parteiverkehr festgelegten Zeiten (Montag bis Donnerstag von 08:30 bis 11:45 Uhr und von 14:00 bis 15:30 Uhr; Freitag von 08:30 bis 11:45 Uhr) zur Einsichtnahme aus. Darüber hinaus sind die Verordnungen im Internet-Auftritt der obersten Landesplanungsbehörde eingestellt.2 Hinweis gemäß Art. 23 Abs. 5 Satz 3 BayLplG: Auf die Voraussetzung für die Geltendmachung der Verletzung von Verfahrens- und Formvorschriften sowie auf die Rechtsfolgen des Art. 23 BayLplG wird hingewiesen. Unbeachtlich werden demnach in Bezug auf die Änderungen durch die Verordnung zur Änderung der Verordnung über das Landesentwicklungsprogramm Bayern1. eine nach Art. 23 Abs. 1 Nr. 1 und 2 BayLplG beachtliche Verletzung der dort bezeichneten Verfahrens- und Formvorschriften,2. nach Art. 23 Abs. 3 BayLplG beachtliche Mängel des Abwägungsvorgangs,3. eine nach Art. 23 Abs. 4 BayLplG beachtliche Verletzung der Vorschriften über die Umweltprüfung, wenn sie nicht innerhalb eines Jahres ab Bekanntmachung dieser Verordnung gegenüber der obersten Landesplanungsbehörde (Bayerisches Staatsministerium für Wirtschaft, Landesentwicklung und Energie, 80525 München) schriftlich geltend gemacht werden; der Sachverhalt, der die Verletzung begründen soll, ist darzulegen. (https://www.gesetze-bayern.de/Content/Document/BayLEP): BayLEP_Bay-110-2019-0751-anl-n1.gif
-- Verordnung des Sächsischen Staatsministeriums für Umwelt und Landwirtschaft zur Durchführung des Hopfengesetzes (https://www.revosax.sachsen.de/vorschrift/10882-HopfenDVO): /GetAttachment.link?id=4140
-- VwV Aufnahme und Verteilung jüdischer Zuwanderer (https://www.revosax.sachsen.de/vorschrift/1245-VwV-Aufnahme-und-Verteilung-juedischer-Zuwanderer): /GetAttachment.link?id=7311
-- Verwaltungsvorschrift des Sächsischen Staatsministeriums für Wirtschaft, Arbeit und Verkehr zur Verordnung der Sächsischen Staatsregierung über die Voraussetzungen der Anerkennung als Kur- oder Erholungsort im Freistaat Sachsen (ANVO SächsKurG) (https://www.revosax.sachsen.de/vorschrift/13917-VwV-ANVO-SaechsKurG): /attachments/26815
-- Sächsische Reitwegeverordnung (https://www.revosax.sachsen.de/vorschrift/16826-Saechsische-Reitwegeverordnung): /attachments/26251
-- Verwaltungsvorschrift des Sächsischen Staatsministeriums der Finanzen zum Vollzug des Sächsischen Beamtenversorgungsgesetzes (https://www.revosax.sachsen.de/vorschrift/16991-VwV-SaechsBeamtVG): /attachments/28378, /attachments/28379, /attachments/28380
-- EFRE/ESF-Rahmenrichtlinie (https://www.revosax.sachsen.de/vorschrift/18614-EFRE-ESF-Rahmenrichtlinie): /attachments/32674, /attachments/32675, /attachments/32676
-- VwV Produktives Lernen (https://www.revosax.sachsen.de/vorschrift/17795-VwV-Produktives-Lernen): /attachments/31518
-- Berichtigung des Sächsischen Staatsministeriums des Innern zur Zweiten Verordnung des Sächsischen Staatsministeriums des Innern zur Änderung der Sächsischen Feuerwehrverordnung (https://www.revosax.sachsen.de/vorschrift/18423-Ber-AeVO-SaechsFwVO): /attachments/32360
-- EFRE/ESF-Rahmenrichtlinie (https://www.revosax.sachsen.de/vorschrift/18614-EFRE-ESF-Rahmenrichtlinie): /attachments/32674, /attachments/32675, /attachments/32676
-- VwV Justizorganisation (https://www.revosax.sachsen.de/vorschrift/19215-VwV-Justizorganisation): /attachments/33125
-- EU-Rahmenrichtlinie (https://www.revosax.sachsen.de/vorschrift/19957-EU-Rahmenrichtlinie): /attachments/34286, /attachments/34287
-- EU-Rahmenrichtlinie (https://www.revosax.sachsen.de/vorschrift/19957-EU-Rahmenrichtlinie): /attachments/34286, /attachments/34287
-- Förderrichtlinie Wald und Forstwirtschaft (https://www.revosax.sachsen.de/vorschrift/20071-Foerderrichtlinie-Wald-und-Forstwirtschaft): /attachments/34334
-- Verordnung des Sächsischen Staatsministeriums des Innern zur Neuregelung von Unterstützungsleistungen im Brand- und Katastrophenschutz im Freistaat Sachsen (https://www.revosax.sachsen.de/vorschrift/20881-G-Neuregelung-Brand-und-Katastrophenschutz): /attachments/35325, /attachments/35326, /attachments/35327, /attachments/35328, /attachments/35329, /attachments/35330, /attachments/35331, /attachments/35332, /attachments/35333, /attachments/35334, /attachments/35335, /attachments/35336, /attachments/35337, /attachments/35338, /attachments/35339, /attachments/35340, /attachments/35341, /attachments/35342, /attachments/35343, /attachments/35344, /attachments/35345, /attachments/35346, /attachments/35347, /attachments/35348.jpeg, /attachments/35349, /attachments/35350, /attachments/35351, /attachments/35352, /attachments/35353, /attachments/35354, /attachments/35355, /attachments/35356, /attachments/35358, /attachments/35359, /attachments/35360, /attachments/35361, /attachments/35362, /attachments/35363, /attachments/35364, /attachments/35365, /attachments/35366, /attachments/35367, /attachments/35368, /attachments/35369, /attachments/35370, /attachments/35371, /attachments/35372, /attachments/35373, /attachments/35374, /attachments/35375, /attachments/35376, /attachments/35377, /attachments/35378, /attachments/35379, /attachments/35380, /attachments/35381
-- Schulordnung Berufliche Gymnasien (https://www.revosax.sachsen.de/vorschrift/21010-Schulordnung-Berufliche-Gymnasien): /attachments/35450
-- VwV Schulbudget (https://www.revosax.sachsen.de/vorschrift/21305-VwV-Schulbudget): /attachments/36668
-- Verwaltungsvorschriften des Sächsischen Staatsministeriums der Finanzen zur Sächsischen Haushaltsordnung (https://www.revosax.sachsen.de/vorschrift/21484-VwV-SaeHO): /attachments/37214, /attachments/37215, /attachments/37216, /attachments/37217, /attachments/37218, /attachments/37219
-- Sächsische Feuerwehrverordnung (https://www.revosax.sachsen.de/vorschrift/2215-Saechsische-Feuerwehrverordnung): /attachments/35325, /attachments/35326, /attachments/35327, /attachments/35328, /attachments/35329, /attachments/35330, /attachments/35331, /attachments/35332, /attachments/35333, /attachments/35334, /attachments/35335, /attachments/35336, /attachments/35337, /attachments/35338, /attachments/35339, /attachments/35340, /attachments/35341, /attachments/35342, /attachments/35343, /attachments/35344, /attachments/35345, /attachments/35346, /attachments/35347, /attachments/35348.jpeg, /attachments/35349, /attachments/35350, /attachments/35351, /attachments/35352, /attachments/35353, /attachments/35354, /attachments/35355, /attachments/35356, /attachments/35358, /attachments/35359, /attachments/35360, /attachments/35361, /attachments/35362, /attachments/35363, /attachments/35364, /attachments/35365, /attachments/35366, /attachments/35367, /attachments/35368, /attachments/35369, /attachments/35370, /attachments/35371, /attachments/35372, /attachments/35373, /attachments/35374, /attachments/35375, /attachments/35376, /attachments/35377, /attachments/35378, /attachments/35379, /attachments/35380, /attachments/35381
-- Verwaltungsvorschrift des Sächsischen Staatsministeriums des Innern zur Sächsischen Bauordnung (https://www.revosax.sachsen.de/vorschrift/2374-VwVSaechsBO): /attachments/29407, /attachments/29408, /attachments/29409, /attachments/29410, /attachments/29411, /attachments/29413, /attachments/29414, /attachments/29415, /attachments/29416, /attachments/29417
-- Sächsische Bauprodukten- und Bauartenverordnung (https://www.revosax.sachsen.de/vorschrift/2399-Saechsische-Bauprodukten-und-Bauartenverordnung): /GetAttachment.link?id=9247
-- Sächsische Forstdienstkleidungsverordnung (https://www.revosax.sachsen.de/vorschrift/21767-Saechsische-Forstdienstkleidungsverordnung): /attachments/38309, /attachments/38310
-- Verordnung des Sächsischen Staatsministeriums für Kultus zur Änderung der Schulordnung berufliche Gymnasien und der Schulordnung Berufsfachschule (https://www.revosax.sachsen.de/vorschrift/9559-Aend-BGySO-und-BFSO): /GetAttachment.link?id=9264
 - Verordnung über das Naturschutzgebiet „Dolgensee“ (https://bravors.brandenburg.de/verordnungen/nsgdolgensee): /fm/69/Nr.47-1.GIF
 - Verordnung über das Naturschutzgebiet „Stintgraben“ (https://bravors.brandenburg.de/verordnungen/nsgstintgraben): /fm/69/NSG-Stintgraben.72936204.jpg
 - Verordnung über das Naturschutzgebiet „Reicherskreuzer Heide und Schwansee“ (https://bravors.brandenburg.de/verordnungen/nsg_reicherskreuzer_heide): /fm/69/Reicherskreuzer%20Heide%20GVBl.II95-71.jpg
@@ -1631,3 +2846,51 @@ Written by pipeline/germany/states_convert.py.
 - Verordnung zur Änderung der Abgrenzung des Überschwemmungsgebietes der Lausitzer Neiße und der Oder im Bereich der Gemeinde Neißemünde, Ortsteil Ratzdorf (https://bravors.brandenburg.de/verordnungen/voaendabgruebge_2016): /fm/69/791-011.gif
 - Verordnung zum Befahren des Waldes mit Kraftfahrzeugen (Waldbefahrungsverordnung - WaldBefV) (https://bravors.brandenburg.de/verordnungen/waldbefv): /fm/69/790-01-1.GIF
 - Verordnung über das Naturschutzgebiet „Mittlere Oder“ (https://bravors.brandenburg.de/verordnungen/nsgmittlereoder_2015): /fm/69/791-07fx-1.GIF
+- Verordnung über das Naturschutzgebiet „Oder-Neiße“ (https://bravors.brandenburg.de/verordnungen/nsgoderneisse_2015): /fm/69/791-07fw-1.GIF
+- Verordnung über das Naturschutzgebiet „Buckowseerinne“ (https://bravors.brandenburg.de/verordnungen/nsgbuckowseerinne): /fm/69/791-07fy-1.GIF
+- Verordnung über das Naturschutzgebiet „Espenluch und Stülper See“ (https://bravors.brandenburg.de/verordnungen/nsgespenluchstuelpsee_2015): /fm/69/791-07ga-1.GIF
+- Verordnung über das Naturschutzgebiet „Klautzkesee und Waldmoore mit Kobbelke“ (https://bravors.brandenburg.de/verordnungen/nsg_klautzkesee): /fm/69/791-07gf-1.GIF
+- Verordnung über das Naturschutzgebiet „Calpenzmoor“ (https://bravors.brandenburg.de/verordnungen/nsgcalpenzmoor): /fm/69/791-07gb-1.GIF
+- Verordnung über das Naturschutzgebiet „Katzenberge“ (https://bravors.brandenburg.de/verordnungen/nsgkatzenberge): /fm/69/791-07ge-1.GIF
+- Verordnung über das Naturschutzgebiet „Lubowsee“ (https://bravors.brandenburg.de/verordnungen/nsglubowsee): /fm/69/791-07gg-1.GIF
+- Verordnung über das Naturschutzgebiet „Stepenitz“ (https://bravors.brandenburg.de/verordnungen/nsg_stepenitz): /fm/69/791-07gk-1.GIF
+- Verordnung über das Naturschutzgebiet „Drehnaer Weinberg und Stiebsdorfer See“ (https://bravors.brandenburg.de/verordnungen/nsgdrehnastiebsdsee): /fm/69/791-07gj-1.GIF
+- Verordnung über das Naturschutzgebiet „Platkowsee“ (https://bravors.brandenburg.de/verordnungen/nsg_platkowsee): /fm/69/791-07gr-1.GIF
+- Verordnung über das Naturschutzgebiet „Feuchtwiesen Atterwasch“ (https://bravors.brandenburg.de/verordnungen/nsgatterwasch): /fm/69/791-07gl-1.GIF
+- Verordnung über das Naturschutzgebiet „Krielower See“ (https://bravors.brandenburg.de/verordnungen/nsgkrielowersee): /fm/69/791-07gn-1.GIF
+- Verordnung über das Naturschutzgebiet „Schwenower Forst“ (https://bravors.brandenburg.de/verordnungen/nsg_schwenower_forst): /fm/69/791-07gp-1.GIF
+- Verordnung über das Naturschutzgebiet „Wittenberge-Rühstädter Elbniederung“ (https://bravors.brandenburg.de/verordnungen/nsg_witt_rueh_elbniederung): /fm/69/791-07gq-1.GIF
+- Verordnung über das Naturschutzgebiet „Zerweliner Koppel“ (https://bravors.brandenburg.de/verordnungen/nsg_zerweliner_koppel): /fm/69/791-07gt-1.GIF
+- Verordnung über das Naturschutzgebiet „Verlorenwasserbach Oberlauf“ (https://bravors.brandenburg.de/verordnungen/nsg_verlorenwasserbach_oberlauf): /fm/69/791-07gu-1.GIF
+- Verordnung über das Naturschutzgebiet „Belziger Landschaftswiesen“ (https://bravors.brandenburg.de/verordnungen/nsg_belziger_landschaftswiesen): /fm/69/791-07gv-1.GIF
+- Verordnung über das Naturschutzgebiet „Tornower Niederung“ (https://bravors.brandenburg.de/verordnungen/nsgtornownied_2016): /fm/69/791-07gw-1.GIF
+- Verordnung über das Naturschutzgebiet „Wilder Berg bei Seelow“ (https://bravors.brandenburg.de/verordnungen/nsgwilderbergseelow_2015): /fm/69/791-07gy-1.GIF
+- Verordnung über das Naturschutzgebiet „Hohenleipisch“ (https://bravors.brandenburg.de/verordnungen/nsghohenleipisch): /fm/69/791-07gx-1neu.GIF
+- Verordnung über das Naturschutzgebiet „Pohlitzer Mühlenfließ“ (https://bravors.brandenburg.de/verordnungen/nsgpohlmuehlfliess): /fm/69/II-8-P.M%C3%BChlenflie%C3%9F-1.GIF
+- Verordnung über das Naturschutzgebiet „Untere Pulsnitzniederung“ (https://bravors.brandenburg.de/verordnungen/nsgunterepulsnitz_2015): /fm/69/II-11-1.GIF
+- Verordnung über das Naturschutzgebiet „Koselmühlenfließ“ (https://bravors.brandenburg.de/verordnungen/nsgkoselmuehle): /fm/69/II-11-Kohselm.GIF
+- Verordnung über das Naturschutzgebiet „Schlatbach“ (https://bravors.brandenburg.de/verordnungen/nsgschlatbach_2015): /fm/69/12-Sch1.GIF
+- Verordnung über das Naturschutzgebiet „Bergbaufolgelandschaft Grünhaus“ (https://bravors.brandenburg.de/verordnungen/nsg_gruenhaus): /fm/69/28-Bergb-1.GIF
+- Verordnung über das Naturschutzgebiet „Finowtal-Pregnitzfließ“ (https://bravors.brandenburg.de/verordnungen/nsgfinowtalpregnitz): /fm/69/33-Fin-1.GIF
+- Staatsvertrag der Länder Berlin und Brandenburg über das Landesentwicklungsprogramm 2007 (LEPro 2007) und die Änderung des Landesplanungsvertrages (https://bravors.brandenburg.de/vertraege/lepro2007_stv_2008): /fm/69/17-LEP1.226870.gif, /fm/69/17-LEP2.226872.gif, /fm/69/17-LEP3.226874.gif, /fm/69/17-LEP4.226876.gif, /fm/69/17-LEP5.226878.gif, /fm/69/17-LEP6.226880.gif, /fm/69/17-LEP7.226882.gif, /fm/69/17-LEP8.226884.gif, /fm/69/17-LEP9.226886.gif
+- Verordnung über das Naturschutzgebiet „Lugkteichgebiet“ (https://bravors.brandenburg.de/verordnungen/nsglugkteichgebiet): /fm/69/Nr.%208-1.GIF
+- Verordnung über das Naturschutzgebiet „Gusower Niederheide“ (https://bravors.brandenburg.de/verordnungen/nsg_gusower_niederheide): /fm/69/Nr.%206%201.GIF
+- Verordnung über das Naturschutzgebiet „Perleberger Schießplatz“ (https://bravors.brandenburg.de/verordnungen/nsg_perleberger_schiessplatz): /fm/69/Nr.%2011-1.GIF
+- Verordnung über das Naturschutzgebiet „Oderwiesen Neurüdnitz“ (https://bravors.brandenburg.de/verordnungen/nsgoderwiesenneuruednitz_2015): /fm/69/Nr.%2013-1.GIF
+- Verordnung über das Naturschutzgebiet „Dahmetal bei Briesen“ (https://bravors.brandenburg.de/verordnungen/nsg_dahmetal_bei_briesen): /fm/69/Nr.%2020-1.GIF
+- Verordnung über das Naturschutzgebiet „Rheinsberger Rhin und Hellberge“ (https://bravors.brandenburg.de/verordnungen/nsgrhinhellberge_2015): /fm/69/Nr.%207-1.GIF
+- Verordnung über die Aufgaben des Kinder- und Jugendgesundheitsdienstes der Gesundheitsämter nach § 6 Absatz 2 des Brandenburgischen Gesundheitsdienstgesetzes (Kinder- und Jugendgesundheitsdienst-Verordnung - KJGDV) (https://bravors.brandenburg.de/verordnungen/kjgdv_2016): /fm/69/Nr.%2027-1.209209.GIF, /fm/69/Nr.%2027-10.GIF, /fm/69/Nr.%2027-11.GIF, /fm/69/Nr.%2027-12.GIF, /fm/69/Nr.%2027-13.GIF, /fm/69/Nr.%2027-14.GIF, /fm/69/Nr.%2027-2.GIF, /fm/69/Nr.%2027-3.GIF, /fm/69/Nr.%2027-4.GIF, /fm/69/Nr.%2027-5.GIF, /fm/69/Nr.%2027-6.GIF, /fm/69/Nr.%2027-7.GIF, /fm/69/Nr.%2027-8.GIF, /fm/69/Nr.%2027-9.GIF
+- Verordnung über den Bildungsgang in der gymnasialen Oberstufe und über die Abiturprüfung (Gymnasiale-Oberstufe-Verordnung - GOSTV) (https://bravors.brandenburg.de/verordnungen/gostv): /fm/69/GVBl_II_09_2018_Formel.gif
+- Verordnung über das Naturschutzgebiet „Weißer Berg bei Bahnsdorf“ (https://bravors.brandenburg.de/verordnungen/nsgweisserbergbah_2016): /fm/69/Nr.%2032-3.GIF
+- Verordnung über das Naturschutzgebiet „Urstromtal bei Golßen“ (https://bravors.brandenburg.de/verordnungen/nsgurstromtalgolssen_2015): /fm/69/Nr.%2035-2.JPG
+- Verordnung über das Naturschutzgebiet „Jungfernheide“ (https://bravors.brandenburg.de/verordnungen/nsg_jungfernheide): /fm/69/Nr.%2037-1.GIF
+- Verordnung über das Naturschutzgebiet „Brüsenwalde“ (https://bravors.brandenburg.de/verordnungen/nsg_bruesenwalde): /fm/69/Nr.%2037-2.GIF
+- Verordnung über das Naturschutzgebiet „Gülper See“ (https://bravors.brandenburg.de/verordnungen/nsg_guelper_see): /fm/69/Nr.41-1.GIF
+- Verordnung über das Naturschutzgebiet „Suckowseen“ (https://bravors.brandenburg.de/verordnungen/nsg_suckowseen): /fm/69/Nr.%2027-2.JPG
+- Verordnung über das Naturschutzgebiet „Kleine Röder“ (https://bravors.brandenburg.de/verordnungen/nsgkleineroeder): /fm/69/Nr.%2031-2.72938494.GIF
+- Verordnung über das Naturschutzgebiet „Dolgenseen-Ragollinsee“ (https://bravors.brandenburg.de/verordnungen/nsg_dolgenseen): /fm/69/Nr.36-1.GIF
+- Verordnung über das Naturschutzgebiet „Dürrenhofer Moor“ (https://bravors.brandenburg.de/verordnungen/nsg_duerrenhofer_moor): /fm/69/Nr.47-1.JPG
+- Verordnung über das Naturschutzgebiet „Thymen“ (https://bravors.brandenburg.de/verordnungen/nsgthymen_2015): /fm/69/Nr.%2073-1.GIF
+- Verordnung über das Naturschutzgebiet „Klapperberge“ (https://bravors.brandenburg.de/verordnungen/nsgklapperberge): /fm/69/Nr.82-1.GIF
+- Verordnung über das Naturschutzgebiet „Oberes Rhinluch“ (https://bravors.brandenburg.de/verordnungen/nsg_oberes_rhinluch): /fm/69/Nr.%20252.GIF
+- Verordnung über das Naturschutzgebiet „Lietzener Mühlental“ (https://bravors.brandenburg.de/verordnungen/nsg_lietzener_muehlental): /fm/69/Nr.%200001.gif

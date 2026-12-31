@@ -20,11 +20,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Rechtsbereinigt mit Stand vom 21. November 2026
 
-- Aufgrund von § 114 Abs. 5 des [Fünften Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/352/redirect) ([SGB V](https://www.revosax.sachsen.de/federal_laws/352/redirect)) – Gesetzliche Krankenversicherung – vom 20. Dezember 1988 (BGBl. I S. 2477, 2482), das zuletzt durch Artikel 4 des Gesetzes vom 27. Dezember 2003 (BGBl. I S. 3022, 3054) geändert worden ist, wird verordnet:
+- Aufgrund von § 114 Abs. 5 des [Fünften Buches Sozialgesetzbuch](../../laws/germany/sgb_5.md) ([SGB V](../../laws/germany/sgb_5.md)) – Gesetzliche Krankenversicherung – vom 20. Dezember 1988 (BGBl. I S. 2477, 2482), das zuletzt durch Artikel 4 des Gesetzes vom 27. Dezember 2003 (BGBl. I S. 3022, 3054) geändert worden ist, wird verordnet:
 
 ### § 1  Zusammensetzung
 
-- **(1)** Die für den Freistaat Sachsen zu bildende Landesschiedsstelle nach § 114 Abs. 1 [SGB V](https://www.revosax.sachsen.de/federal_laws/352/redirect) besteht aus einem unparteiischen Vorsitzenden und zwei weiteren unparteiischen Mitgliedern sowie fünf Vertretern der Landesverbände der Krankenkassen und Verbände der Ersatzkassen sowie fünf Vertretern der zugelassenen Krankenhäuser.
+- **(1)** Die für den Freistaat Sachsen zu bildende Landesschiedsstelle nach § 114 Abs. 1 [SGB V](../../laws/germany/sgb_5.md) besteht aus einem unparteiischen Vorsitzenden und zwei weiteren unparteiischen Mitgliedern sowie fünf Vertretern der Landesverbände der Krankenkassen und Verbände der Ersatzkassen sowie fünf Vertretern der zugelassenen Krankenhäuser.
 - **(2)** Zur Vertretung der Krankenkassen werden je ein Vertreter sowie zwei Stellvertreter
   - **1.** von der AOK Plus – Die Gesundheitskasse für Sachsen und Thüringen,
   - **2.** vom BKK-Landesverband Ost, Landesrepräsentanz Sachsen,
@@ -32,7 +32,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **4.** von der Landesvertretung Sachsen des Verbandes der Angestellten-Krankenkasse e.V./Verband der Arbeiterersatzkassen e.V. sowie
   - **5.** gemeinsam von der Landwirtschaftlichen Krankenkasse und der Bundesknappschaft/Verwaltungsstelle Chemnitz
 - bestellt.
-- **(3)** Der erweiterten Schiedsstelle gemäß § 115 Abs. 3 [SGB V](https://www.revosax.sachsen.de/federal_laws/352/redirect) gehören zusätzlich fünf Vertreter der Vertragsärzte an.
+- **(3)** Der erweiterten Schiedsstelle gemäß § 115 Abs. 3 [SGB V](../../laws/germany/sgb_5.md) gehören zusätzlich fünf Vertreter der Vertragsärzte an.
 - **(4)** <sup>1</sup>Der Vorsitzende und die zwei weiteren unparteiischen Mitglieder der Landesschiedsstelle haben jeweils einen Stellvertreter. <sup>2</sup>Die übrigen Mitglieder haben jeweils zwei Stellvertreter.<sup>1</sup>
 
 ### § 2  Geschäftsführung
@@ -41,17 +41,17 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 3  Zuständige Behörde
 
-- Zuständige Landesbehörde nach § 114 Abs. 2 Satz 5 und Abs. 4 [SGB V](https://www.revosax.sachsen.de/federal_laws/352/redirect) und zuständige Behörde nach dieser Verordnung ist das Staatsministerium für Soziales.
+- Zuständige Landesbehörde nach § 114 Abs. 2 Satz 5 und Abs. 4 [SGB V](../../laws/germany/sgb_5.md) und zuständige Behörde nach dieser Verordnung ist das Staatsministerium für Soziales.
 
 ### § 4  Amtsdauer
 
 - **(1)** <sup>1</sup>Die Amtsperiode der Landesschiedsstelle und der erweiterten Schiedsstelle beträgt vier Jahre. <sup>2</sup>Die nach dem In-Kraft-Treten dieser Verordnung beginnende Amtsperiode endet am 31. Dezember 2007.
-- **(2)** <sup>1</sup>Die Amtsdauer der Mitglieder der Landesschiedsstelle endet mit dem Ablauf der Amtsperiode; dies gilt entsprechend für die während einer Amtsperiode neu bestellten Mitglieder. <sup>2</sup>Die Mitglieder bleiben nach Ablauf der Amtsperiode bis zur Bestellung ihrer Nachfolger im Amt. <sup>3</sup>Die Wiederbestellung ist zulässig. <sup>4</sup>§ 114 Abs. 2 Satz 5 [SGB V](https://www.revosax.sachsen.de/federal_laws/352/redirect) bleibt unberührt.
+- **(2)** <sup>1</sup>Die Amtsdauer der Mitglieder der Landesschiedsstelle endet mit dem Ablauf der Amtsperiode; dies gilt entsprechend für die während einer Amtsperiode neu bestellten Mitglieder. <sup>2</sup>Die Mitglieder bleiben nach Ablauf der Amtsperiode bis zur Bestellung ihrer Nachfolger im Amt. <sup>3</sup>Die Wiederbestellung ist zulässig. <sup>4</sup>§ 114 Abs. 2 Satz 5 [SGB V](../../laws/germany/sgb_5.md) bleibt unberührt.
 
 ### § 5  Abberufung und Niederlegung
 
 - **(1)** <sup>1</sup>Die beteiligten Organisationen können gemeinsam den Vorsitzenden und die zwei weiteren unparteiischen Mitglieder aus wichtigem Grund abberufen. <sup>2</sup>Kommt eine Einigung nicht zustande, entscheidet auf Antrag einer der beteiligten Organisationen die zuständige Behörde nach Anhörung des Betroffenen und der beteiligten Organisationen. <sup>3</sup>Ein wichtiger Grund ist gegeben, wenn Tatsachen vorliegen, aufgrund derer der antragstellenden Organisation unter Berücksichtigung aller Umstände des Einzelfalles und unter Abwägung der Interessen der übrigen Organisationen die Fortdauer der Bestellung des Betroffenen bis zum Ablauf der Amtsperiode nicht zugemutet werden kann.
-- **(2)** <sup>1</sup>Die übrigen Mitglieder können von der entsendenden Stelle, im Falle der Bestellung nach § 114 Abs. 2 Satz 5 [SGB V](https://www.revosax.sachsen.de/federal_laws/352/redirect) durch die zuständige Behörde aus wichtigem Grund abberufen werden. <sup>2</sup>Ein wichtiger Grund ist gegeben, wenn unter Berücksichtigung aller Umstände des Einzelfalles der vertretenen Organisation die weitere Amtsführung ihres Vertreters oder Stellvertreters bis zum Ablauf der Amtsperiode nicht zugemutet werden kann. <sup>3</sup>Die Abberufung ist der Geschäftsstelle mitzuteilen; gleichzeitig soll ein Nachfolger bestellt werden. <sup>4</sup>Die Geschäftsstelle informiert hierüber die übrigen beteiligten Organisationen schriftlich oder elektronisch.
+- **(2)** <sup>1</sup>Die übrigen Mitglieder können von der entsendenden Stelle, im Falle der Bestellung nach § 114 Abs. 2 Satz 5 [SGB V](../../laws/germany/sgb_5.md) durch die zuständige Behörde aus wichtigem Grund abberufen werden. <sup>2</sup>Ein wichtiger Grund ist gegeben, wenn unter Berücksichtigung aller Umstände des Einzelfalles der vertretenen Organisation die weitere Amtsführung ihres Vertreters oder Stellvertreters bis zum Ablauf der Amtsperiode nicht zugemutet werden kann. <sup>3</sup>Die Abberufung ist der Geschäftsstelle mitzuteilen; gleichzeitig soll ein Nachfolger bestellt werden. <sup>4</sup>Die Geschäftsstelle informiert hierüber die übrigen beteiligten Organisationen schriftlich oder elektronisch.
 - **(3)** <sup>1</sup>Der Vorsitzende, die Mitglieder und ihre Stellvertreter können ihr Amt durch schriftliche oder elektronische Erklärung gegenüber der Geschäftsstelle niederlegen. <sup>2</sup>Die Niederlegung wird mit dem Eingang der Erklärung wirksam. <sup>3</sup>Die Geschäftsstelle unterrichtet die beteiligten Organisationen schriftlich oder elektronisch über die Niederlegung.<sup>3</sup>
 
 ### § 6  Amtsführung
@@ -61,7 +61,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 7  Verfahren
 
-- **(1)** <sup>1</sup>Der Antrag auf Einleitung des Schiedsverfahrens ist schriftlich oder elektronisch bei der Geschäftsstelle einzureichen. <sup>2</sup>Im Antrag sind der Sachverhalt zu erläutern, ein zusammenfassendes Ergebnis der vorangegangenen Verhandlungen darzulegen sowie die Teile zu benennen, über die eine Einigung nicht zustande gekommen ist. <sup>3</sup>In den Fällen des § 112 Abs. 2 und § 115 Abs. 3 [SGB V](https://www.revosax.sachsen.de/federal_laws/352/redirect) ist der Vertragsinhalt, der festgesetzt werden soll, anzugeben und die begehrte Festsetzung zu begründen. <sup>4</sup>Dem Antrag sind die zur Durchführung des Schiedsverfahrens erforderlichen Unterlagen beizufügen.
+- **(1)** <sup>1</sup>Der Antrag auf Einleitung des Schiedsverfahrens ist schriftlich oder elektronisch bei der Geschäftsstelle einzureichen. <sup>2</sup>Im Antrag sind der Sachverhalt zu erläutern, ein zusammenfassendes Ergebnis der vorangegangenen Verhandlungen darzulegen sowie die Teile zu benennen, über die eine Einigung nicht zustande gekommen ist. <sup>3</sup>In den Fällen des § 112 Abs. 2 und § 115 Abs. 3 [SGB V](../../laws/germany/sgb_5.md) ist der Vertragsinhalt, der festgesetzt werden soll, anzugeben und die begehrte Festsetzung zu begründen. <sup>4</sup>Dem Antrag sind die zur Durchführung des Schiedsverfahrens erforderlichen Unterlagen beizufügen.
 - **(2)** <sup>1</sup>Die Landesschiedsstelle oder die erweiterte Schiedsstelle entscheidet aufgrund mündlicher Verhandlung, zu der die Vertragsparteien zu laden sind. <sup>2</sup>Die Ladungsfrist beträgt mindestens zwei Wochen. <sup>3</sup>Erscheint für eine geladene Vertragspartei niemand zur Verhandlung, kann in deren Abwesenheit verhandelt werden, wenn in der Ladung darauf hingewiesen ist. <sup>4</sup>Die Landesschiedsstelle oder die erweiterte Schiedsstelle kann auch ohne mündliche Verhandlung entscheiden, wenn die Vertragsparteien darauf verzichtet haben.
 - **(3)** <sup>1</sup>Die Verhandlung ist nicht öffentlich. <sup>2</sup>Die zuständige Behörde kann beratend an der Sitzung teilnehmen oder Vertreter entsenden.
 - **(4)** Auf Verlangen haben die Vertragsparteien der Landesschiedsstelle und der erweiterten Schiedsstelle die für die Vorbereitung und Entscheidung erforderlichen Auskünfte zu erteilen und die notwendigen Unterlagen vorzulegen.
@@ -90,7 +90,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 10  Entschädigung von Zeugen und Vergütung von Sachverständigen
 
-- <sup>1</sup>Zeugen und Sachverständige, die von der Landesschiedsstelle oder der erweiterten Schiedsstelle hinzugezogen worden sind, erhalten eine Entschädigung oder eine Vergütung nach dem Gesetz über die Vergütung von Sachverständigen, Dolmetscherinnen, Dolmetschern, Übersetzerinnen und Übersetzern sowie die Entschädigung von ehrenamtlichen Richterinnen, ehrenamtlichen Richtern, Zeuginnen, Zeugen und Dritten ( [Justizvergütungs- und -entschädigungsgesetz](https://www.revosax.sachsen.de/federal_laws/257/redirect) – [JVEG](https://www.revosax.sachsen.de/federal_laws/257/redirect)) vom 5. Mai 2004 (BGBl. I S. 718, 776), zuletzt geändert durch Artikel 18 Abs. 4 des Gesetzes vom 12. Dezember 2007 (BGBl. I S. 2840, 2859), in der jeweils geltenden Fassung. <sup>2</sup>Der Anspruch auf Entschädigung oder Vergütung ist bei der Geschäftsstelle geltend zu machen. <sup>3</sup>Die Entschädigung oder Vergütung wird von dem Vorsitzenden festgesetzt.<sup>5</sup>
+- <sup>1</sup>Zeugen und Sachverständige, die von der Landesschiedsstelle oder der erweiterten Schiedsstelle hinzugezogen worden sind, erhalten eine Entschädigung oder eine Vergütung nach dem Gesetz über die Vergütung von Sachverständigen, Dolmetscherinnen, Dolmetschern, Übersetzerinnen und Übersetzern sowie die Entschädigung von ehrenamtlichen Richterinnen, ehrenamtlichen Richtern, Zeuginnen, Zeugen und Dritten ( [Justizvergütungs- und -entschädigungsgesetz](../../laws/germany/jveg.md) – [JVEG](../../laws/germany/jveg.md)) vom 5. Mai 2004 (BGBl. I S. 718, 776), zuletzt geändert durch Artikel 18 Abs. 4 des Gesetzes vom 12. Dezember 2007 (BGBl. I S. 2840, 2859), in der jeweils geltenden Fassung. <sup>2</sup>Der Anspruch auf Entschädigung oder Vergütung ist bei der Geschäftsstelle geltend zu machen. <sup>3</sup>Die Entschädigung oder Vergütung wird von dem Vorsitzenden festgesetzt.<sup>5</sup>
 
 ### § 11  Entschädigung der Mitglieder
 
@@ -99,7 +99,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 12  Gebühren und Kostentragungspflicht
 
-- **(1)** <sup>1</sup>Für die Festsetzung des Inhalts eines Vertrages wird eine Gebühr von 1 200 bis 4 000 EUR erhoben. <sup>2</sup>Wird das Schiedsverfahren durch einen Vermittlungsvorschlag erledigt, wird eine Gebühr von 600 bis 2 000 EUR erhoben. <sup>3</sup>Für die Bestimmung eines Prüfers nach § 113 Abs. 1 [SGB V](https://www.revosax.sachsen.de/federal_laws/352/redirect) beträgt die Gebühr 500 EUR, bei Erledigung durch einen Vermittlungsvorschlag 250 EUR. <sup>4</sup>Wird das Schiedsverfahren in anderer Weise erledigt, wird ebenfalls eine Gebühr von 500 EUR erhoben.
+- **(1)** <sup>1</sup>Für die Festsetzung des Inhalts eines Vertrages wird eine Gebühr von 1 200 bis 4 000 EUR erhoben. <sup>2</sup>Wird das Schiedsverfahren durch einen Vermittlungsvorschlag erledigt, wird eine Gebühr von 600 bis 2 000 EUR erhoben. <sup>3</sup>Für die Bestimmung eines Prüfers nach § 113 Abs. 1 [SGB V](../../laws/germany/sgb_5.md) beträgt die Gebühr 500 EUR, bei Erledigung durch einen Vermittlungsvorschlag 250 EUR. <sup>4</sup>Wird das Schiedsverfahren in anderer Weise erledigt, wird ebenfalls eine Gebühr von 500 EUR erhoben.
 - **(2)** <sup>1</sup>Der Vorsitzende setzt die Gebühr fest; er bestimmt ihre Höhe im Falle des Absatzes 1 Satz 1 und 2 nach der Bedeutung und Schwierigkeit des Falles. <sup>2</sup>Die Gebühr und die sonstigen zu erhebenden Kosten werden einen Monat nach Bekanntgabe der Festsetzung fällig oder sobald sich das Schiedsverfahren auf andere Weise erledigt hat.
 - **(3)** <sup>1</sup>Die am Verfahren beteiligten Parteien tragen die Gebühr und die Entschädigung für Zeugen und Sachverständige zu gleichen Teilen. <sup>2</sup>Die auf einer Vertragsseite beteiligten Organisationen haften als Gesamtschuldner.
 - **(4)** Die nicht nach Absatz 3 gedeckten Kosten der Landesschiedsstelle und der erweiterten Schiedsstelle einschließlich der sächlichen und persönlichen Kosten der Geschäftsstelle trägt die für den Sitz der Geschäftsstelle zuständige Organisation.

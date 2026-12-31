@@ -126,7 +126,7 @@ generated_by: "pipeline/germany/saxony.py"
     - **–** im Unterricht eingeführte Weltatlanten,
     - **–** Digitales Hilfsmittel: modulares Mathematiksystem (MMS), das bei seiner Verwendung einen Zugriff auf Netzwerke jeglicher Art nicht zulässt. Außerdem wird vorausgesetzt, dass das MMS in einen Zustand versetzt wird, in dem ein Zugriff auf Dateien und Programme, die nicht zum Lieferumfang oder zu einem Systemupdate gehören, unterbunden ist.
   - **p)** Im Fach Gemeinschaftskunde/Rechtserziehung/Wirtschaft sind zugelassen:
-    - **–** [Grundgesetz](https://www.revosax.sachsen.de/federal_laws/215/redirect) für die Bundesrepublik Deutschland,
+    - **–** [Grundgesetz](../../laws/germany/gg.md) für die Bundesrepublik Deutschland,
     - **–** [Verfassung des Freistaates Sachsen](../../state-laws/germany/sn-3975-verfassung.md) und
     - **–** im Unterricht eingeführte Weltatlanten.
   - **q)** Im Fach Geschichte ist zugelassen:

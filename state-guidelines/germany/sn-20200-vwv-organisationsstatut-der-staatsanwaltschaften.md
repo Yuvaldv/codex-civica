@@ -195,11 +195,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### 16\. Art der Zeichnung
 
-- **(1)** Alle auf der [Strafprozeßordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect) und anderen Verfahrensgesetzen beruhenden Entschließungen der Staatsanwaltschaft ergehen ausdrücklich im Namen der Staatsanwaltschaft. Die Leitende Oberstaatsanwältin oder der Leitende Oberstaatsanwalt, die Staatsanwältinnen und Staatsanwälte sowie die Amtsanwältinnen und Amtsanwälte zeichnen solche Entschließungen mit ihrem Namen sowie unter Beifügung ihrer Amtsbezeichnung. Des Hinweises auf eine Vertretungsbefugnis oder einen Auftrag bedarf es nicht.
+- **(1)** Alle auf der [Strafprozeßordnung](../../laws/germany/stpo.md) und anderen Verfahrensgesetzen beruhenden Entschließungen der Staatsanwaltschaft ergehen ausdrücklich im Namen der Staatsanwaltschaft. Die Leitende Oberstaatsanwältin oder der Leitende Oberstaatsanwalt, die Staatsanwältinnen und Staatsanwälte sowie die Amtsanwältinnen und Amtsanwälte zeichnen solche Entschließungen mit ihrem Namen sowie unter Beifügung ihrer Amtsbezeichnung. Des Hinweises auf eine Vertretungsbefugnis oder einen Auftrag bedarf es nicht.
 
 - **(2)** Alle übrigen Sachen werden ausdrücklich im Namen der Leitenden Oberstaatsanwältin oder des Leitenden Oberstaatsanwalts entschieden und berichtet. Die Vertreterin oder der Vertreter der Leitenden Oberstaatsanwältin oder des Leitenden Oberstaatsanwalts zeichnet in solchen Fällen mit dem Zusatz „In Vertretung“, die zeichnungsberechtigten übrigen Staatsanwältinnen und Staatsanwälte mit dem Zusatz „Im Auftrag“, jeweils unter Beifügung ihrer Amtsbezeichnung.
 
-- **(3)** Absatz 2 gilt auch bei Bescheiden der vorgesetzten Beamtinnen und Beamten der Staatsanwaltschaft nach § 172 Absatz 2 der [Strafprozeßordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect).
+- **(3)** Absatz 2 gilt auch bei Bescheiden der vorgesetzten Beamtinnen und Beamten der Staatsanwaltschaft nach § 172 Absatz 2 der [Strafprozeßordnung](../../laws/germany/stpo.md).
 
 ### 17\. Sitzungsdienst
 
@@ -213,7 +213,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **(5)** Hat eine Beamtin oder ein Beamter die Amtsanwaltsprüfung erfolgreich abgelegt, hat ihr oder ihm die Behördenleiterin oder der Behördenleiter die Wahrnehmung der Vertretung der Staatsanwaltschaft in der Hauptverhandlung beim Amtsgericht (Strafrichter) zu übertragen.
 
-- **(6)** Beamtinnen und Beamte, die sich in der Amtsanwaltsausbildung befinden oder die Amtsanwaltsprüfung erfolgreich abgelegt haben, bedürfen der Zustimmung der Staatsanwältin, des Staatsanwalts, der Amtsanwältin oder des Amtsanwalts, die oder der die Anklage verfasst hat, wenn sie in der Hauptverhandlung Erklärungen abgeben, die auf die Einstellung des Verfahrens abzielen (§ 153 Absatz 2, § 153a Absatz 2, § 154 Absatz 2 und § 154b Absatz 4 der [Strafprozeßordnung](https://www.revosax.sachsen.de/federal_laws/373/redirect)), die Klage zurücknehmen oder auf Rechtsmittel verzichten wollen. Ist die Verfasserin oder der Verfasser der Anklage Beamtin oder Beamter, die oder der sich in der Amtsanwaltsausbildung befindet oder die Amtsanwaltsprüfung erfolgreich abgelegt hat, ist die Zustimmung einer Abteilungsleiterin oder eines Abteilungsleiters erforderlich.
+- **(6)** Beamtinnen und Beamte, die sich in der Amtsanwaltsausbildung befinden oder die Amtsanwaltsprüfung erfolgreich abgelegt haben, bedürfen der Zustimmung der Staatsanwältin, des Staatsanwalts, der Amtsanwältin oder des Amtsanwalts, die oder der die Anklage verfasst hat, wenn sie in der Hauptverhandlung Erklärungen abgeben, die auf die Einstellung des Verfahrens abzielen (§ 153 Absatz 2, § 153a Absatz 2, § 154 Absatz 2 und § 154b Absatz 4 der [Strafprozeßordnung](../../laws/germany/stpo.md)), die Klage zurücknehmen oder auf Rechtsmittel verzichten wollen. Ist die Verfasserin oder der Verfasser der Anklage Beamtin oder Beamter, die oder der sich in der Amtsanwaltsausbildung befindet oder die Amtsanwaltsprüfung erfolgreich abgelegt hat, ist die Zustimmung einer Abteilungsleiterin oder eines Abteilungsleiters erforderlich.
 
 ### 18\. Bereitschaftsdienst
 
@@ -233,17 +233,17 @@ generated_by: "pipeline/germany/saxony.py"
   - **a)** Straftaten im Zusammenhang mit der Tätigkeit des Staatssicherheitsdienstes,
   - **b)** Straftaten von Bediensteten des Staates, insbesondere der Sicherheitsorgane, der Strafverfolgungs- und Strafvollzugsbehörden sowie der Gerichte im Zusammenhang mit ihrer dienstlichen Tätigkeit,
   - **c)** Straftaten von Funktionärinnen und Funktionären der Parteien und der Massenorganisationen sowie von Bediensteten der Kommunen, die unter Ausnutzung oder Missbrauch ihrer Stellung begangen wurden,
-  - **d)** Straftaten nach den §§ 234a und 241a des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect).
+  - **d)** Straftaten nach den §§ 234a und 241a des [Strafgesetzbuchs](../../laws/germany/stgb.md).
 
 - Die Zuständigkeit umfasst auch die Strafvollstreckung in diesen Sachen.
 
-- **(2)** Ausgenommen sind die in § 74c Absatz 1 des [Gerichtsverfassungsgesetzes](https://www.revosax.sachsen.de/federal_laws/218/redirect) genannten Straftaten.
+- **(2)** Ausgenommen sind die in § 74c Absatz 1 des [Gerichtsverfassungsgesetzes](../../laws/germany/gvg.md) genannten Straftaten.
 
 - **(3)** Die Staatsanwaltschaften geben die bei ihnen anhängigen oder anhängig werdenden Verfahren im Sinne von Absatz 1 an die Staatsanwaltschaft Dresden ab.
 
 ### 21\. Verfolgung von Wirtschaftsstrafsachen
 
-- **(1)** Für die Verfolgung von Wirtschaftsstrafsachen gemäß § 74c Absatz 1 Nummer 1 bis 3, 5, 5a und 6 des [Gerichtsverfassungsgesetzes](https://www.revosax.sachsen.de/federal_laws/218/redirect), Steuerstraftaten nach § 369 der [Abgabenordnung](https://www.revosax.sachsen.de/federal_laws/53/redirect), Steuerstraftaten gleichgestellten Taten und Ordnungswidrigkeiten, für die die Finanzbehörde nach § 36 Absatz 1 Nummer 1 des [Gesetzes über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect) die sachlich zuständige Verwaltungsbehörde ist, sowie von Straftaten nach § 266a des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) sind zuständig:
+- **(1)** Für die Verfolgung von Wirtschaftsstrafsachen gemäß § 74c Absatz 1 Nummer 1 bis 3, 5, 5a und 6 des [Gerichtsverfassungsgesetzes](../../laws/germany/gvg.md), Steuerstraftaten nach § 369 der [Abgabenordnung](../../laws/germany/ao_1977.md), Steuerstraftaten gleichgestellten Taten und Ordnungswidrigkeiten, für die die Finanzbehörde nach § 36 Absatz 1 Nummer 1 des [Gesetzes über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md) die sachlich zuständige Verwaltungsbehörde ist, sowie von Straftaten nach § 266a des [Strafgesetzbuchs](../../laws/germany/stgb.md) sind zuständig:
   - **a)** die Staatsanwaltschaft Chemnitz, soweit die Straftaten im Zuständigkeitsbereich der Staatsanwaltschaften Chemnitz oder Zwickau begangen wurden,
   - **b)** die Staatsanwaltschaften Dresden, Görlitz und Leipzig, soweit die Straftaten in ihrem Zuständigkeitsbereich begangen wurden.
 
@@ -285,57 +285,57 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### 25\. Zuständigkeit der Amtsanwältinnen und Amtsanwälte in Strafsachen
 
-- Die Behördenleiterin oder der Behördenleiter kann den Amtsanwältinnen und Amtsanwälten folgende Strafsachen, für die das Amtsgericht (Strafrichter) nach § 25 des [Gerichtsverfassungsgesetzes](https://www.revosax.sachsen.de/federal_laws/218/redirect) zuständig ist, zur Bearbeitung zuweisen:
+- Die Behördenleiterin oder der Behördenleiter kann den Amtsanwältinnen und Amtsanwälten folgende Strafsachen, für die das Amtsgericht (Strafrichter) nach § 25 des [Gerichtsverfassungsgesetzes](../../laws/germany/gvg.md) zuständig ist, zur Bearbeitung zuweisen:
   - **a)** alle Vergehen, bei denen das Höchstmaß der angedrohten Freiheitsstrafe sechs Monate beträgt,
   - **b)** die folgenden Vergehen:
-    - **aa)** Widerstand gegen Vollstreckungsbeamte (§ 113 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-    - **bb)** Hausfriedensbruch (§ 123 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-    - **cc)** Amtsanmaßung und Mißbrauch von Titeln, Berufsbezeichnungen und Abzeichen (§§ 132 und 132a des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-    - **dd)** Verwahrungsbruch (§ 133 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-    - **ee)** Verletzung amtlicher Bekanntmachungen (§ 134 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-    - **ff)** Verstrickungsbruch; Siegelbruch (§ 136 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-    - **gg)** unerlaubtes Entfernen vom Unfallort (§ 142 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)), es sei denn, dass die Tat im Zusammenhang mit einer fahrlässigen Tötung oder einer Körperverletzung steht, bei der eine der in § 226 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) bezeichneten Folgen eingetreten ist,
-    - **hh)** Mißbrauch von Notrufen und Beeinträchtigung von Unfallverhütungs- und Nothilfemitteln (§ 145 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-    - **ii)** Verstoß gegen das Berufsverbot (§ 145c des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-    - **jj)** falsche uneidliche Aussage (§ 153 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)) und falsche Versicherung an Eides Statt (§ 156 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-    - **kk)** Beleidigung, üble Nachrede und Verleumdung (§§ 185 bis 187 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)), es sei denn, dass sich die Tat gegen eine der in § 194 Absatz 4 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) bezeichneten politischen Körperschaften gerichtet hat,
-    - **ll)** Verletzung der Vertraulichkeit des Wortes (§ 201 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)), es sei denn, dass die Tat von einer der in § 201 Absatz 3 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) bezeichneten Personen begangen worden ist,
-    - **mm)** Verletzung des Briefgeheimnisses (§ 202 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-    - **nn)** Verletzung von Privatgeheimnissen (§ 203 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)) und Verwertung fremder Geheimnisse (§ 204 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)), es sei denn, dass die Tat von einer der in § 203 Absatz 2 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) bezeichneten Personen begangen worden ist,
-    - **oo)** Körperverletzung (§ 223 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)), gefährliche Körperverletzung (§ 224 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)) und fahrlässige Körperverletzung (§ 229 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)), es sei denn, dass eine der in § 226 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) bezeichneten Folgen eingetreten ist,
-    - **pp)** Freiheitsberaubung (§ 239 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-    - **qq)** Nötigung und Bedrohung (§§ 240 und 241 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-    - **rr)** unbefugter Gebrauch eines Fahrzeugs (§ 248b des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-    - **ss)** Urkundenfälschung (§ 267 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)) und Mißbrauch von Ausweispapieren (§ 281 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-    - **tt)** unbefugter Gebrauch von Pfandsachen (§ 290 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-    - **uu)** Gefährdung des Straßenverkehrs (§ 315c des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)), es sei denn, dass die Tat im Zusammenhang steht mit einer fahrlässigen Tötung oder mit einer Körperverletzung, bei der eine der in § 226 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect) bezeichneten Folgen eingetreten ist,
-    - **vv)** Trunkenheit im Verkehr (§ 316 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-    - **ww)** Vollrausch (§ 323a des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)), sofern die Amtsanwältinnen und die Amtsanwälte für die Verfolgung der im Rausch begangenen Tat zuständig wären,
-    - **xx)** Gefährdung einer Entziehungskur (§ 323b des [Strafgesetzbuches](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
+    - **aa)** Widerstand gegen Vollstreckungsbeamte (§ 113 des [Strafgesetzbuchs](../../laws/germany/stgb.md)),
+    - **bb)** Hausfriedensbruch (§ 123 des [Strafgesetzbuchs](../../laws/germany/stgb.md)),
+    - **cc)** Amtsanmaßung und Mißbrauch von Titeln, Berufsbezeichnungen und Abzeichen (§§ 132 und 132a des [Strafgesetzbuchs](../../laws/germany/stgb.md)),
+    - **dd)** Verwahrungsbruch (§ 133 des [Strafgesetzbuchs](../../laws/germany/stgb.md)),
+    - **ee)** Verletzung amtlicher Bekanntmachungen (§ 134 des [Strafgesetzbuchs](../../laws/germany/stgb.md)),
+    - **ff)** Verstrickungsbruch; Siegelbruch (§ 136 des [Strafgesetzbuchs](../../laws/germany/stgb.md)),
+    - **gg)** unerlaubtes Entfernen vom Unfallort (§ 142 des [Strafgesetzbuchs](../../laws/germany/stgb.md)), es sei denn, dass die Tat im Zusammenhang mit einer fahrlässigen Tötung oder einer Körperverletzung steht, bei der eine der in § 226 des [Strafgesetzbuchs](../../laws/germany/stgb.md) bezeichneten Folgen eingetreten ist,
+    - **hh)** Mißbrauch von Notrufen und Beeinträchtigung von Unfallverhütungs- und Nothilfemitteln (§ 145 des [Strafgesetzbuchs](../../laws/germany/stgb.md)),
+    - **ii)** Verstoß gegen das Berufsverbot (§ 145c des [Strafgesetzbuchs](../../laws/germany/stgb.md)),
+    - **jj)** falsche uneidliche Aussage (§ 153 des [Strafgesetzbuchs](../../laws/germany/stgb.md)) und falsche Versicherung an Eides Statt (§ 156 des [Strafgesetzbuchs](../../laws/germany/stgb.md)),
+    - **kk)** Beleidigung, üble Nachrede und Verleumdung (§§ 185 bis 187 des [Strafgesetzbuchs](../../laws/germany/stgb.md)), es sei denn, dass sich die Tat gegen eine der in § 194 Absatz 4 des [Strafgesetzbuchs](../../laws/germany/stgb.md) bezeichneten politischen Körperschaften gerichtet hat,
+    - **ll)** Verletzung der Vertraulichkeit des Wortes (§ 201 des [Strafgesetzbuchs](../../laws/germany/stgb.md)), es sei denn, dass die Tat von einer der in § 201 Absatz 3 des [Strafgesetzbuchs](../../laws/germany/stgb.md) bezeichneten Personen begangen worden ist,
+    - **mm)** Verletzung des Briefgeheimnisses (§ 202 des [Strafgesetzbuchs](../../laws/germany/stgb.md)),
+    - **nn)** Verletzung von Privatgeheimnissen (§ 203 des [Strafgesetzbuchs](../../laws/germany/stgb.md)) und Verwertung fremder Geheimnisse (§ 204 des [Strafgesetzbuchs](../../laws/germany/stgb.md)), es sei denn, dass die Tat von einer der in § 203 Absatz 2 des [Strafgesetzbuchs](../../laws/germany/stgb.md) bezeichneten Personen begangen worden ist,
+    - **oo)** Körperverletzung (§ 223 des [Strafgesetzbuchs](../../laws/germany/stgb.md)), gefährliche Körperverletzung (§ 224 des [Strafgesetzbuchs](../../laws/germany/stgb.md)) und fahrlässige Körperverletzung (§ 229 des [Strafgesetzbuchs](../../laws/germany/stgb.md)), es sei denn, dass eine der in § 226 des [Strafgesetzbuchs](../../laws/germany/stgb.md) bezeichneten Folgen eingetreten ist,
+    - **pp)** Freiheitsberaubung (§ 239 des [Strafgesetzbuchs](../../laws/germany/stgb.md)),
+    - **qq)** Nötigung und Bedrohung (§§ 240 und 241 des [Strafgesetzbuchs](../../laws/germany/stgb.md)),
+    - **rr)** unbefugter Gebrauch eines Fahrzeugs (§ 248b des [Strafgesetzbuchs](../../laws/germany/stgb.md)),
+    - **ss)** Urkundenfälschung (§ 267 des [Strafgesetzbuchs](../../laws/germany/stgb.md)) und Mißbrauch von Ausweispapieren (§ 281 des [Strafgesetzbuchs](../../laws/germany/stgb.md)),
+    - **tt)** unbefugter Gebrauch von Pfandsachen (§ 290 des [Strafgesetzbuchs](../../laws/germany/stgb.md)),
+    - **uu)** Gefährdung des Straßenverkehrs (§ 315c des [Strafgesetzbuchs](../../laws/germany/stgb.md)), es sei denn, dass die Tat im Zusammenhang steht mit einer fahrlässigen Tötung oder mit einer Körperverletzung, bei der eine der in § 226 des [Strafgesetzbuchs](../../laws/germany/stgb.md) bezeichneten Folgen eingetreten ist,
+    - **vv)** Trunkenheit im Verkehr (§ 316 des [Strafgesetzbuchs](../../laws/germany/stgb.md)),
+    - **ww)** Vollrausch (§ 323a des [Strafgesetzbuchs](../../laws/germany/stgb.md)), sofern die Amtsanwältinnen und die Amtsanwälte für die Verfolgung der im Rausch begangenen Tat zuständig wären,
+    - **xx)** Gefährdung einer Entziehungskur (§ 323b des [Strafgesetzbuches](../../laws/germany/stgb.md)),
   - **c)** die folgenden Vergehen, soweit der Wert der gestohlenen oder unterschlagenen Sachen oder der Schaden 1 500 Euro nicht übersteigt:
-    - **aa)** Diebstahl (§ 242 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-    - **bb)** Diebstahl in den Fällen des § 243 Absatz 1 Satz 2 Nummer 1 bis 3 und 6 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect),
-    - **cc)** Unterschlagung (§ 246 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-    - **dd)** Entziehung elektrischer Energie (§ 248c des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-    - **ee)** Betrug (§ 263 Absatz 1 und 2 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-    - **ff)** Erschleichen von Leistungen (§ 265a des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-    - **gg)** Untreue (§ 266 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-    - **hh)** Sachbeschädigung (§ 303 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-    - **ii)** gemeinschädliche Sachbeschädigung (§ 304 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-    - **jj)** Steuerhinterziehung (§ 370 Absatz 1, 2 und 4 der [Abgabenordnung](https://www.revosax.sachsen.de/federal_laws/53/redirect)), soweit es sich um die Hinterziehung von Kraftfahrzeugsteuer handelt,
+    - **aa)** Diebstahl (§ 242 des [Strafgesetzbuchs](../../laws/germany/stgb.md)),
+    - **bb)** Diebstahl in den Fällen des § 243 Absatz 1 Satz 2 Nummer 1 bis 3 und 6 des [Strafgesetzbuchs](../../laws/germany/stgb.md),
+    - **cc)** Unterschlagung (§ 246 des [Strafgesetzbuchs](../../laws/germany/stgb.md)),
+    - **dd)** Entziehung elektrischer Energie (§ 248c des [Strafgesetzbuchs](../../laws/germany/stgb.md)),
+    - **ee)** Betrug (§ 263 Absatz 1 und 2 des [Strafgesetzbuchs](../../laws/germany/stgb.md)),
+    - **ff)** Erschleichen von Leistungen (§ 265a des [Strafgesetzbuchs](../../laws/germany/stgb.md)),
+    - **gg)** Untreue (§ 266 des [Strafgesetzbuchs](../../laws/germany/stgb.md)),
+    - **hh)** Sachbeschädigung (§ 303 des [Strafgesetzbuchs](../../laws/germany/stgb.md)),
+    - **ii)** gemeinschädliche Sachbeschädigung (§ 304 des [Strafgesetzbuchs](../../laws/germany/stgb.md)),
+    - **jj)** Steuerhinterziehung (§ 370 Absatz 1, 2 und 4 der [Abgabenordnung](../../laws/germany/ao_1977.md)), soweit es sich um die Hinterziehung von Kraftfahrzeugsteuer handelt,
   - **d)** die folgenden Vergehen, soweit die Amtsanwältinnen und Amtsanwälte für die Verfolgung der diesen zu Grunde liegenden Vortat zuständig sind oder zuständig wären:
-    - **aa)** Vortäuschen einer Straftat (§ 145d des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-    - **bb)** falsche Verdächtigung (§ 164 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-    - **cc)** Begünstigung (§ 257 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-    - **dd)** Strafvereitelung (§ 258 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-    - **ee)** Hehlerei (§ 259 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect)),
-    - **ff)** fahrlässige Hehlerei von Edelmetallen und Edelsteinen (§ 148b der [Gewerbeordnung](https://www.revosax.sachsen.de/federal_laws/204/redirect)),
+    - **aa)** Vortäuschen einer Straftat (§ 145d des [Strafgesetzbuchs](../../laws/germany/stgb.md)),
+    - **bb)** falsche Verdächtigung (§ 164 des [Strafgesetzbuchs](../../laws/germany/stgb.md)),
+    - **cc)** Begünstigung (§ 257 des [Strafgesetzbuchs](../../laws/germany/stgb.md)),
+    - **dd)** Strafvereitelung (§ 258 des [Strafgesetzbuchs](../../laws/germany/stgb.md)),
+    - **ee)** Hehlerei (§ 259 des [Strafgesetzbuchs](../../laws/germany/stgb.md)),
+    - **ff)** fahrlässige Hehlerei von Edelmetallen und Edelsteinen (§ 148b der [Gewerbeordnung](../../laws/germany/gewo.md)),
   - **e)** die Vergehen nach:
-    - **aa)** § 9 des [Gesetzes über die Haftpflichtversicherung für ausländische Kraftfahrzeuge und Kraftfahrzeuganhänger](https://www.revosax.sachsen.de/federal_laws/540/redirect),
-    - **bb)** § 6 des [Pflichtversicherungsgesetzes](https://www.revosax.sachsen.de/federal_laws/313/redirect),
-    - **cc)** den §§ 21, 22 und 22a des [Straßenverkehrsgesetzes](https://www.revosax.sachsen.de/federal_laws/374/redirect),
-    - **dd)** § 95 des [Aufenthaltsgesetzes](https://www.revosax.sachsen.de/federal_laws/453/redirect),
-    - **ee)** § 85 des [Asylgesetzes](https://www.revosax.sachsen.de/federal_laws/1005/redirect).
+    - **aa)** § 9 des [Gesetzes über die Haftpflichtversicherung für ausländische Kraftfahrzeuge und Kraftfahrzeuganhänger](http://www.gesetze-im-internet.de/auslpflvg/),
+    - **bb)** § 6 des [Pflichtversicherungsgesetzes](../../laws/germany/pflvg.md),
+    - **cc)** den §§ 21, 22 und 22a des [Straßenverkehrsgesetzes](../../laws/germany/stvg.md),
+    - **dd)** § 95 des [Aufenthaltsgesetzes](../../laws/germany/aufenthg_2004.md),
+    - **ee)** § 85 des [Asylgesetzes](../../laws/germany/asylvfg_1992.md).
 
 ### 26\. Ausschluss der Zuständigkeit der Amtsanwältinnen und Amtsanwälte
 
@@ -343,7 +343,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **a)** Verfahren gegen Jugendliche und Heranwachsende wegen Straftaten,
   - **b)** Verfahren, die militärische Straftaten zum Gegenstand haben,
   - **c)** Verfahren mit politischem Hintergrund und Pressestrafsachen,
-  - **d)** Verfahren, in denen mit der Anordnung einer Maßregel der Besserung und Sicherung nach § 61 des [Strafgesetzbuchs](https://www.revosax.sachsen.de/federal_laws/372/redirect), mit Ausnahme der Entziehung der Fahrerlaubnis, zu rechnen ist,
+  - **d)** Verfahren, in denen mit der Anordnung einer Maßregel der Besserung und Sicherung nach § 61 des [Strafgesetzbuchs](../../laws/germany/stgb.md), mit Ausnahme der Entziehung der Fahrerlaubnis, zu rechnen ist,
   - **e)** Verfahren, die in tatsächlicher oder rechtlicher Hinsicht besondere Schwierigkeiten bereiten oder aus sonstigen Gründen erhebliche Bedeutung haben.
 
 - **(2)** Absatz 1 Buchstabe b und d gilt nicht für die Vertretung der Anklage in der Hauptverhandlung vor dem Amtsgericht (Strafrichter).
@@ -358,9 +358,9 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### 28\. Zuständigkeit der Amtsanwältinnen und Amtsanwälte in Bußgeldsachen
 
-- **(1)** Sind Amtsanwältinnen oder Amtsanwälte für die Bearbeitung eines Strafverfahrens zuständig, bearbeiten sie auch Ordnungswidrigkeiten, die mit der Straftat zusammenhängen (§ 42 des [Gesetzes über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect)).
+- **(1)** Sind Amtsanwältinnen oder Amtsanwälte für die Bearbeitung eines Strafverfahrens zuständig, bearbeiten sie auch Ordnungswidrigkeiten, die mit der Straftat zusammenhängen (§ 42 des [Gesetzes über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md)).
 
-- **(2)** Die Bearbeitung der Einspruchsverfahren nach den §§ 67 bis 70 des [Gesetzes über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect) kann den Amtsanwältinnen und Amtsanwälten übertragen werden. Hiervon ausgenommen sind Bußgeldsachen aus besonderen Sachgebieten, die ausschließlich von Staatsanwältinnen und Staatsanwälten bearbeitet werden.
+- **(2)** Die Bearbeitung der Einspruchsverfahren nach den §§ 67 bis 70 des [Gesetzes über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md) kann den Amtsanwältinnen und Amtsanwälten übertragen werden. Hiervon ausgenommen sind Bußgeldsachen aus besonderen Sachgebieten, die ausschließlich von Staatsanwältinnen und Staatsanwälten bearbeitet werden.
 
 - **(3)** Die Befugnis der Behördenleiterin oder des Behördenleiters, eine von dieser Regelung abweichende Zuständigkeitsanordnung zu treffen, bleibt unberührt.
 

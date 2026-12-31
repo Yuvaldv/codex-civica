@@ -26,7 +26,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **1.** einem Sockelbetrag nach § 2,
   - **2.** einem Fachrichtungsbetrag nach § 3,
   - **3.** einem Fallzahlbetrag nach § 4,
-  - **4.** Zuschlägen für tatsächlich belegte Ausbildungskapazitäten an Ausbildungsstätten gemäß § 2 Nummer 1a des [Krankenhausfinanzierungsgesetzes](https://www.revosax.sachsen.de/federal_laws/261/redirect) in der Fassung der Bekanntmachung vom 10. April 1991 (BGBl. I S. 886), das zuletzt durch Artikel 4 des Gesetzes vom 20. Dezember 2022 (BGBl. I S. 2793) geändert worden ist, in der jeweils geltenden Fassung, nach § 5 (Ausbildungszuschläge),
+  - **4.** Zuschlägen für tatsächlich belegte Ausbildungskapazitäten an Ausbildungsstätten gemäß § 2 Nummer 1a des [Krankenhausfinanzierungsgesetzes](../../laws/germany/khg.md) in der Fassung der Bekanntmachung vom 10. April 1991 (BGBl. I S. 886), das zuletzt durch Artikel 4 des Gesetzes vom 20. Dezember 2022 (BGBl. I S. 2793) geändert worden ist, in der jeweils geltenden Fassung, nach § 5 (Ausbildungszuschläge),
   - **5.** Zuschlägen für die ärztliche Weiterbildung in Regionen mit Versorgungsdefiziten nach § 6 (Weiterbildungszuschläge),
   - **6.** Zuschlägen für die Teilnahme an Qualitätsförderungssystemen nach § 7 (Qualitätsförderungszuschläge) und
   - **7.** einem Zuschlag zur Umsetzung infrastruktureller und technischer Maßnahmen zur Verbesserung der Informationssicherheit und des Digitalisierungs- und Vernetzungsgrades nach § 8 (Digitalisierungszuschlag).
@@ -54,12 +54,12 @@ generated_by: "pipeline/germany/saxony.py"
   - **3.** 1,5 für Krankenhäuser der Schwerpunktversorgung und
   - **4.** 1,5 für Krankenhäuser der Maximalversorgung.
 - <sup>3</sup>Für teilstationäre Fälle beträgt der Fallwertfaktor 0,5.
-- **(3)** <sup>1</sup>Die Anzahl der vollstationären und teilstationären Fälle bestimmt sich anhand der aktuellen Daten gemäß § 21 Absatz 3 Satz 1 Nummer 3 des [Krankenhausentgeltgesetzes](https://www.revosax.sachsen.de/federal_laws/688/redirect) vom 23. April 2002 (BGBl. I S. 1412, 1422), das zuletzt durch Artikel 2 des Gesetzes vom 20. Dezember 2022 (BGBl. I S. 2793) geändert worden ist, in der jeweils geltenden Fassung. <sup>2</sup>Interne Verlegungen werden nicht berücksichtigt. <sup>3</sup>Maßgeblich sind die vorliegenden Daten zum Ende der jeweiligen Antragsfrist nach § 10.
+- **(3)** <sup>1</sup>Die Anzahl der vollstationären und teilstationären Fälle bestimmt sich anhand der aktuellen Daten gemäß § 21 Absatz 3 Satz 1 Nummer 3 des [Krankenhausentgeltgesetzes](../../laws/germany/khentgg.md) vom 23. April 2002 (BGBl. I S. 1412, 1422), das zuletzt durch Artikel 2 des Gesetzes vom 20. Dezember 2022 (BGBl. I S. 2793) geändert worden ist, in der jeweils geltenden Fassung. <sup>2</sup>Interne Verlegungen werden nicht berücksichtigt. <sup>3</sup>Maßgeblich sind die vorliegenden Daten zum Ende der jeweiligen Antragsfrist nach § 10.
 - **(4)** Wird ein Krankenhaus erstmals in den Krankenhausplan aufgenommen, erfolgt die Berechnung des Fallzahlbetrages auf der Grundlage der vom Sächsischen Staatsministerium für Soziales und Gesellschaftlichen Zusammenhalt prognostizierten Fallzahlen.
 
 ### § 5 Ausbildungszuschläge
 
-- **(1)** Je tatsächlich belegter Ausbildungskapazität an Ausbildungsstätten nach § 2 Nummer 1a des [Krankenhausfinanzierungsgesetzes](https://www.revosax.sachsen.de/federal_laws/261/redirect) erhalten die betreffenden Krankenhäuser einen Ausbildungszuschlag in Höhe von 500 Euro.
+- **(1)** Je tatsächlich belegter Ausbildungskapazität an Ausbildungsstätten nach § 2 Nummer 1a des [Krankenhausfinanzierungsgesetzes](../../laws/germany/khg.md) erhalten die betreffenden Krankenhäuser einen Ausbildungszuschlag in Höhe von 500 Euro.
 - **(2)** <sup>1</sup>Die Anzahl der tatsächlich belegten Ausbildungskapazitäten bestimmt sich anhand der jeweils aktuellen Daten des Statistischen Landesamtes. <sup>2</sup>Maßgeblich sind die vorliegenden Daten zum Ende der jeweiligen Antragsfrist nach § 10.
 
 ### § 6 Weiterbildungszuschläge
@@ -78,7 +78,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 7 Qualitätsförderungszuschläge
 
 - **(1)** <sup>1</sup>Krankenhäuser, die eine bis vier Zertifizierungen der Deutschen Krebsgesellschaft als Organkrebszentrum nachweisen können, erhalten einen Qualitätsförderungszuschlag in Höhe von 10 000 Euro. <sup>2</sup>Krankenhäuser, die mindestens fünf Zertifizierungen der Deutschen Krebsgesellschaft als Organkrebszentrum nachweisen können, erhalten einen Qualitätsförderungszuschlag in Höhe von 15 000 Euro. <sup>3</sup>Die Zertifizierungen müssen im Zeitpunkt der Antragstellung Gültigkeit haben.
-- **(2)** <sup>1</sup>Krankenhäuser, die im Kalenderjahr vor der Antragstellung bei mindestens 20 Prozent der im Krankenhaus Verstorbenen eine Obduktion zur Qualitätssicherung vorgenommen haben (Obduktionsquote), erhalten einen Qualitätsförderungszuschlag in Höhe von 10 000 Euro. <sup>2</sup>Obduktionen zur Qualitätssicherung sind solche, die mit dem Operationen- und Prozedurenschlüssel für klinische Obduktionen und Obduktionen zur Qualitätssicherung verschlüsselt werden. <sup>3</sup>Die Grundlage für die Bestimmung der Obduktionsquote bilden die aktuellen Daten gemäß § 21 Absatz 3 Satz 1 Nummer 3 des [Krankenhausentgeltgesetzes](https://www.revosax.sachsen.de/federal_laws/688/redirect). <sup>4</sup>Maßgeblich sind die vorliegenden Daten zum Ende der jeweiligen Antragsfrist nach § 10.
+- **(2)** <sup>1</sup>Krankenhäuser, die im Kalenderjahr vor der Antragstellung bei mindestens 20 Prozent der im Krankenhaus Verstorbenen eine Obduktion zur Qualitätssicherung vorgenommen haben (Obduktionsquote), erhalten einen Qualitätsförderungszuschlag in Höhe von 10 000 Euro. <sup>2</sup>Obduktionen zur Qualitätssicherung sind solche, die mit dem Operationen- und Prozedurenschlüssel für klinische Obduktionen und Obduktionen zur Qualitätssicherung verschlüsselt werden. <sup>3</sup>Die Grundlage für die Bestimmung der Obduktionsquote bilden die aktuellen Daten gemäß § 21 Absatz 3 Satz 1 Nummer 3 des [Krankenhausentgeltgesetzes](../../laws/germany/khentgg.md). <sup>4</sup>Maßgeblich sind die vorliegenden Daten zum Ende der jeweiligen Antragsfrist nach § 10.
 
 ### § 8 Digitalisierungszuschlag
 

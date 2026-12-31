@@ -73,7 +73,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **6.** Von den Prüfungen der Innenrevision ausgenommen sind im Hinblick auf ihre Rechte und Pflichten
   - **a)** nach dem [Sächsischen Personalvertretungsgesetz](../../state-laws/germany/sn-9184-saechspersvg.md) in der Fassung der Bekanntmachung vom 29. August 2018 (SächsGVBl. S. 570) die Personalvertretungen und
-  - **b)** nach dem [Neunten Buch Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect) vom 23. Dezember 2016 (BGBl. I S. 3234), das zuletzt durch Artikel 3 Absatz 6 des Gesetzes vom 9. Oktober 2020 (BGBl. I S. 2075) geändert worden ist, die Schwerbehindertenvertretung.
+  - **b)** nach dem [Neunten Buch Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md) vom 23. Dezember 2016 (BGBl. I S. 3234), das zuletzt durch Artikel 3 Absatz 6 des Gesetzes vom 9. Oktober 2020 (BGBl. I S. 2075) geändert worden ist, die Schwerbehindertenvertretung.
 
 - **7.** Der Innenrevision SMI sind zudem nachfolgende Aufgaben mit Wirkung für das Staatsministerium des Innern und für alle dem Staatsministerium des Innern nachgeordneten Staatsbehörden übertragen:
   - **a)** Bestimmung von Standards für die Prüfungstätigkeit der Innenrevisionen;

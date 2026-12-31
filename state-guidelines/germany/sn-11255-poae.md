@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## \[geändert durch [Bek. vom 28. Juni 2012](https://www.revosax.sachsen.de/Text.link?stid=15522) (SächsABl. S. 1012) mit Wirkung vom 1. März 2012\]
 
-- Aufgrund des Beschlusses des Berufsbildungsausschusses vom 1. Dezember 2009 erlässt die Landesdirektion Leipzig als zuständige Stelle nach § 4 Abs. 5 Satz 2 der [Ausbilder-Eignungsverordnung](https://www.revosax.sachsen.de/federal_laws/494/redirect) vom 21. Januar 2009 (BGBl. I S. 88), in Verbindung mit §§ 47 und 79 Abs. 4 Satz 1 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect) ([BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect)) vom 23. März 2005 (BGBl. I S. 931), das zuletzt durch Artikel 15 Abs. 90 des Gesetzes vom 5. Februar 2009 (BGBl. I S. 160, 270) geändert worden ist, folgende Prüfungsordnung für die Fortbildungsprüfung zum Nachweis der berufs- und arbeitspädagogischen Ausbilder-Eignung:
+- Aufgrund des Beschlusses des Berufsbildungsausschusses vom 1. Dezember 2009 erlässt die Landesdirektion Leipzig als zuständige Stelle nach § 4 Abs. 5 Satz 2 der [Ausbilder-Eignungsverordnung](../../regulations/germany/ausbeignv_2009.md) vom 21. Januar 2009 (BGBl. I S. 88), in Verbindung mit §§ 47 und 79 Abs. 4 Satz 1 des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md) ([BBiG](../../laws/germany/bbig_2005.md)) vom 23. März 2005 (BGBl. I S. 931), das zuletzt durch Artikel 15 Abs. 90 des Gesetzes vom 5. Februar 2009 (BGBl. I S. 160, 270) geändert worden ist, folgende Prüfungsordnung für die Fortbildungsprüfung zum Nachweis der berufs- und arbeitspädagogischen Ausbilder-Eignung:
 
 ## Inhaltsübersicht:
 
@@ -68,7 +68,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1  Prüfungsorgane
 
-- **(1)** Die zuständige Stelle führt zum Nachweis der berufs- und arbeitspädagogischen Qualifikation nach Maßgabe der [Ausbilder-Eignungsverordnung](https://www.revosax.sachsen.de/federal_laws/494/redirect) Fortbildungsprüfungen durch.
+- **(1)** Die zuständige Stelle führt zum Nachweis der berufs- und arbeitspädagogischen Qualifikation nach Maßgabe der [Ausbilder-Eignungsverordnung](../../regulations/germany/ausbeignv_2009.md) Fortbildungsprüfungen durch.
 - **(2)** Die Prüfungsorgane sind
   - **1.** die Prüfungsausschüsse,
   - **2.** der Vorsitzende des jeweiligen Prüfungsausschusses und
@@ -80,17 +80,17 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 3  Zusammensetzung und Berufung der Prüfungsausschüsse
 
-- **(1)** Die Zusammensetzung und Berufung der Prüfungsausschüsse richtet sich nach § 4 Abs. 5 Satz 2 der [Ausbilder-Eignungsverordnung](https://www.revosax.sachsen.de/federal_laws/494/redirect) und § 40 [BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect).
+- **(1)** Die Zusammensetzung und Berufung der Prüfungsausschüsse richtet sich nach § 4 Abs. 5 Satz 2 der [Ausbilder-Eignungsverordnung](../../regulations/germany/ausbeignv_2009.md) und § 40 [BBiG](../../laws/germany/bbig_2005.md).
 - **(2)** Die Prüfungsausschüsse bestehen aus jeweils drei Mitgliedern.
 - **(3)** Die Mitglieder und stellvertretenden Mitglieder jedes Prüfungsausschusses können von der zuständigen Stelle auch in einem anderen Prüfungsausschuss eingesetzt werden, wenn die bestellten Mitglieder verhindert sind. Dies gilt nicht für den Prüfungsausschuss für gemeinsame Aufgaben.
-- **(4)** Die Tätigkeit im Prüfungsausschuss ist ehrenamtlich. Für bare Auslagen und für Zeitversäumnis ist, soweit eine Entschädigung nicht von anderer Seite gewährt wird, eine angemessene Entschädigung zu zahlen, deren Höhe von der zuständigen Stelle mit Zustimmung des Staatsministeriums des Innern festgesetzt wird (§ 40 Abs. 4 [BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect)).
+- **(4)** Die Tätigkeit im Prüfungsausschuss ist ehrenamtlich. Für bare Auslagen und für Zeitversäumnis ist, soweit eine Entschädigung nicht von anderer Seite gewährt wird, eine angemessene Entschädigung zu zahlen, deren Höhe von der zuständigen Stelle mit Zustimmung des Staatsministeriums des Innern festgesetzt wird (§ 40 Abs. 4 [BBiG](../../laws/germany/bbig_2005.md)).
 
 ### § 4  Vorsitz, Beschlussfähigkeit, Abstimmung
 
-- **(1)** Die Prüfungsausschüsse wählen aus ihrer Mitte jeweils ein Mitglied, das den Vorsitz führt und ein weiteres Mitglied, das den Vorsitz stellvertretend übernimmt. Der Vorsitzende und das ihn stellvertretende Mitglied sollen nicht derselben Mitgliedergruppe angehören (§ 41 Abs. 1 [BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect)).
-- **(2)** Die Prüfungsausschüsse sind beschlussfähig, wenn zwei Drittel der Mitglieder, mindestens drei, mitwirken. Sie beschließen mit der Mehrheit der abgegebenen Stimmen. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag (§ 41 Abs. 2 [BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect)). Bei der Bewertung von Prüfungsleistungen ist eine Stimmenthaltung unzulässig.
+- **(1)** Die Prüfungsausschüsse wählen aus ihrer Mitte jeweils ein Mitglied, das den Vorsitz führt und ein weiteres Mitglied, das den Vorsitz stellvertretend übernimmt. Der Vorsitzende und das ihn stellvertretende Mitglied sollen nicht derselben Mitgliedergruppe angehören (§ 41 Abs. 1 [BBiG](../../laws/germany/bbig_2005.md)).
+- **(2)** Die Prüfungsausschüsse sind beschlussfähig, wenn zwei Drittel der Mitglieder, mindestens drei, mitwirken. Sie beschließen mit der Mehrheit der abgegebenen Stimmen. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag (§ 41 Abs. 2 [BBiG](../../laws/germany/bbig_2005.md)). Bei der Bewertung von Prüfungsleistungen ist eine Stimmenthaltung unzulässig.
 - **(3)** Der Vorsitzende des jeweiligen Prüfungsausschusses bestimmt einen Schriftführer.
-- **(4)** Ausgeschlossene und befangene Prüfungsausschussmitglieder dürfen nicht an der Beschlussfassung mitwirken. Die §§ 20 und 21 des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect) (  [VwVfG](https://www.revosax.sachsen.de/federal_laws/429/redirect)) gelten entsprechend.
+- **(4)** Ausgeschlossene und befangene Prüfungsausschussmitglieder dürfen nicht an der Beschlussfassung mitwirken. Die §§ 20 und 21 des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md) (  [VwVfG](../../laws/germany/vwvfg.md)) gelten entsprechend.
 - **(5)** In dringlichen Angelegenheiten können Beschlüsse auch im schriftlichen Verfahren gefasst werden. Absatz 2 gilt entsprechend.
 - **(6)** Ist ein schriftliches Verfahren nicht durchführbar, ist der Vorsitzende des Prüfungsausschusses für gemeinsame Aufgaben befugt, an dessen Stelle unaufschiebbare Entscheidungen zu treffen; hiervon hat er den Prüfungsausschuss in der nächsten Sitzung zu unterrichten.
 
@@ -125,8 +125,8 @@ generated_by: "pipeline/germany/saxony.py"
 - **(1)** Zur Fortbildungsprüfung ist zuzulassen, wer
   - **1a)** seine Arbeitsstätte bei einer juristischen Person des öffentlichen Rechts oder des Privatrechts, an der eine juristische Person des öffentlichen Rechts beteiligt ist, im Freistaat Sachsen hat oder
   - **1b)** ein Studium an der Fachhochschule der Sächsischen Verwaltung Meißen absolviert <br/> und
-  - **2)** glaubhaft nachweist, dass er die erforderliche berufs- und arbeitspädagogische Qualifikation im Sinne der [Ausbilder-Eignungsverordnung](https://www.revosax.sachsen.de/federal_laws/494/redirect) durch Teilnahme an Fortbildungslehrgängen oder auf andere Weise erworben hat.
-- **(2)** Behinderte Menschen sind zur Fortbildungsprüfung auch zuzulassen, wenn die Voraussetzung des Absatzes 1 Nr. 2 nicht in vollem Umfang vorliegt, soweit Art und Schwere der Behinderung dies erfordern (§§ 67 und 65 Abs. 2 Satz 2 [BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect)). Der Nachweis ist rechtzeitig unter Vorlage einer ärztlichen Bescheinigung zu erbringen. Die zuständige Stelle kann ein amtsärztliches Gutachten verlangen.
+  - **2)** glaubhaft nachweist, dass er die erforderliche berufs- und arbeitspädagogische Qualifikation im Sinne der [Ausbilder-Eignungsverordnung](../../regulations/germany/ausbeignv_2009.md) durch Teilnahme an Fortbildungslehrgängen oder auf andere Weise erworben hat.
+- **(2)** Behinderte Menschen sind zur Fortbildungsprüfung auch zuzulassen, wenn die Voraussetzung des Absatzes 1 Nr. 2 nicht in vollem Umfang vorliegt, soweit Art und Schwere der Behinderung dies erfordern (§§ 67 und 65 Abs. 2 Satz 2 [BBiG](../../laws/germany/bbig_2005.md)). Der Nachweis ist rechtzeitig unter Vorlage einer ärztlichen Bescheinigung zu erbringen. Die zuständige Stelle kann ein amtsärztliches Gutachten verlangen.
 
 ### § 9  Anmeldung zur Fortbildungsprüfung
 
@@ -134,7 +134,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 10  Entscheidung über die Zulassung zur Fortbildungsprüfung
 
-- **(1)** Über die Zulassung zur Fortbildungsprüfung entscheidet die zuständige Stelle. Hält sie die Zulassungsvoraussetzungen nicht für gegeben, entscheidet der Prüfungsausschuss für gemeinsame Aufgaben (§ 4 Abs. 5 Satz 2 der [Ausbilder-Eignungsverordnung](https://www.revosax.sachsen.de/federal_laws/494/redirect), § 46 Abs. 1 [BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect)).
+- **(1)** Über die Zulassung zur Fortbildungsprüfung entscheidet die zuständige Stelle. Hält sie die Zulassungsvoraussetzungen nicht für gegeben, entscheidet der Prüfungsausschuss für gemeinsame Aufgaben (§ 4 Abs. 5 Satz 2 der [Ausbilder-Eignungsverordnung](../../regulations/germany/ausbeignv_2009.md), § 46 Abs. 1 [BBiG](../../laws/germany/bbig_2005.md)).
 - **(2)** Die Entscheidung über die Zulassung ist dem Prüfungsbewerber spätestens 14 Tage vor Prüfungsbeginn schriftlich mitzuteilen. Mit der Zulassung sollen die Prüfungstermine und der Prüfungsort sowie die zugelassenen Arbeits- und Hilfsmittel mitgeteilt werden.
 - **(3)** Die Entscheidung über die Nichtzulassung ist dem Prüfungsbewerber schriftlich mitzuteilen.
 
@@ -142,7 +142,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 11  Prüfungszweck
 
-- Der Prüfungsteilnehmer hat seine berufs- und arbeitspädagogische Eignung zum selbstständigen Planen, Durchführen und Kontrollieren der Berufsausbildung in den in § 2 der [Ausbilder-Eignungsverordnung](https://www.revosax.sachsen.de/federal_laws/494/redirect) genannten Handlungsfeldern nachzuweisen.
+- Der Prüfungsteilnehmer hat seine berufs- und arbeitspädagogische Eignung zum selbstständigen Planen, Durchführen und Kontrollieren der Berufsausbildung in den in § 2 der [Ausbilder-Eignungsverordnung](../../regulations/germany/ausbeignv_2009.md) genannten Handlungsfeldern nachzuweisen.
 
 ### § 12  Gliederung der Fortbildungsprüfung
 
@@ -158,11 +158,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 13  Andere Nachweise
 
-- Wer eine sonstige staatliche, staatlich anerkannte oder von einer öffentlich-rechtlichen Körperschaft abgenommenen Prüfung bestanden hat, deren Inhalt den in § 3 der [Ausbilder-Eignungsverordnung](https://www.revosax.sachsen.de/federal_laws/494/redirect) genannten Anforderungen ganz oder teilweise entspricht, kann von der zuständigen Stelle auf Antrag ganz oder teilweise von der Fortbildungsprüfung befreit werden. Die zuständige Stelle erteilt hierüber eine Bescheinigung.
+- Wer eine sonstige staatliche, staatlich anerkannte oder von einer öffentlich-rechtlichen Körperschaft abgenommenen Prüfung bestanden hat, deren Inhalt den in § 3 der [Ausbilder-Eignungsverordnung](../../regulations/germany/ausbeignv_2009.md) genannten Anforderungen ganz oder teilweise entspricht, kann von der zuständigen Stelle auf Antrag ganz oder teilweise von der Fortbildungsprüfung befreit werden. Die zuständige Stelle erteilt hierüber eine Bescheinigung.
 
 ### § 14  Prüfungsvergünstigungen
 
-- **(1)** Die zuständige Stelle soll behinderten Prüfungsteilnehmern (§ 2 Abs. 1 Satz 1 des [Neunten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect)) auf schriftlichen Antrag entsprechend der Art und Schwere der nachgewiesenen Behinderung eine angemessene Prüfungsvergünstigung gewähren. Dies gilt insbesondere für die Dauer von Prüfungszeiten, die Zulassung von Arbeits- und Hilfsmitteln und die Inanspruchnahme von Hilfeleistungen Dritter wie Gebärdensprachendolmetscher für hörbehinderte Menschen. Die fachlichen Anforderungen dürfen jedoch nicht geringer bemessen werden.
+- **(1)** Die zuständige Stelle soll behinderten Prüfungsteilnehmern (§ 2 Abs. 1 Satz 1 des [Neunten Buches Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md)) auf schriftlichen Antrag entsprechend der Art und Schwere der nachgewiesenen Behinderung eine angemessene Prüfungsvergünstigung gewähren. Dies gilt insbesondere für die Dauer von Prüfungszeiten, die Zulassung von Arbeits- und Hilfsmitteln und die Inanspruchnahme von Hilfeleistungen Dritter wie Gebärdensprachendolmetscher für hörbehinderte Menschen. Die fachlichen Anforderungen dürfen jedoch nicht geringer bemessen werden.
 - **(2)** Absatz 1 gilt auch für Prüfungsteilnehmer, die wegen einer ärztlich festgestellten vorübergehenden körperlichen Behinderung bei der Ablegung der Prüfung erheblich beeinträchtigt sind.
 - **(3)** Der Antrag ist zusammen mit der Anmeldung zur Fortbildungsprüfung zu stellen. Liegen die Voraussetzungen für die Gewährung von Prüfungsvergünstigungen erst zu einem späteren Zeitpunkt vor, ist der Antrag unverzüglich zu stellen. Die Prüfungsrelevanz der Behinderung ist durch eine ärztliche Bescheinigung nachzuweisen, die auch eine Empfehlung über die als notwendig erachtete Prüfungsvergünstigung enthält. Die zuständige Stelle kann ein amtsärztliches Gutachten und die Verwendung besonderer Formulare fordern.
 
@@ -236,7 +236,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 23  Prüfungszeugnis
 
-- Über die bestandene Fortbildungsprüfung erhält der Prüfungsteilnehmer von der zuständigen Stelle unverzüglich nach dem Beschluss der Ergebnisse ein Zeugnis gemäß Anlage 1 und ein Zeugnis gemäß Anlage 2 der [Ausbilder-Eignungsverordnung](https://www.revosax.sachsen.de/federal_laws/494/redirect).
+- Über die bestandene Fortbildungsprüfung erhält der Prüfungsteilnehmer von der zuständigen Stelle unverzüglich nach dem Beschluss der Ergebnisse ein Zeugnis gemäß Anlage 1 und ein Zeugnis gemäß Anlage 2 der [Ausbilder-Eignungsverordnung](../../regulations/germany/ausbeignv_2009.md).
 
 ### § 24  Nicht bestandene Fortbildungsprüfung
 
@@ -246,7 +246,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 25  Wiederholung der Fortbildungsprüfung
 
-- **(1)** Die Fortbildungsprüfung kann im Falle des Nichtbestehens zweimal wiederholt werden (§ 4 Abs. 1 Satz 4 der [Ausbilder-Eignungsverordnung](https://www.revosax.sachsen.de/federal_laws/494/redirect)), frühestens jedoch zum jeweils nächsten Prüfungstermin. Die Prüfung ist vollständig zu wiederholen.
+- **(1)** Die Fortbildungsprüfung kann im Falle des Nichtbestehens zweimal wiederholt werden (§ 4 Abs. 1 Satz 4 der [Ausbilder-Eignungsverordnung](../../regulations/germany/ausbeignv_2009.md)), frühestens jedoch zum jeweils nächsten Prüfungstermin. Die Prüfung ist vollständig zu wiederholen.
 - **(2)** In der Wiederholungsprüfung ist der Prüfungsteilnehmer auf Antrag vom schriftlichen oder praktischen Prüfungsteil zu befreien, wenn seine Leistungen in diesem Prüfungsteil mindestens mit der Note „ausreichend“ (50,00 Punkte) bewertet worden sind und die Wiederholungsprüfung spätestens im übernächsten Prüfungstermin abgeschlossen wird.
 
 ## Abschnitt 6 Übergangs- und Schlussbestimmungen
@@ -257,7 +257,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 27  Übergangsregelungen
 
-- **(1)** Begonnene Prüfungsverfahren können bis zum Ablauf des 31. Juli 2010 nach der [Prüfungsordnung der Landesdirektion Leipzig für die Fortbildungsprüfung zum Nachweis der berufs- und arbeitspädagogischen Ausbilder-Eignung](../../state-regulations/germany/sn-11148-aend-zustuevoju-und-bnotovo.md) vom 28. Juni 2007 (SächsABl. S. 1010), geändert am 13. Oktober 2008 (SächsABl. S. 1523), zu Ende geführt werden. Die zuständige Stelle kann auf Antrag des Prüfungsteilnehmers die Wiederholungsprüfung nach der Ausbilder-Eignungsverordnung vom 21. Januar 2009 durchführen; § 4 Absatz 1 Satz 5 der [Ausbilder-Eignungsverordnung](https://www.revosax.sachsen.de/federal_laws/494/redirect) findet in diesem Fall keine Anwendung. Im Übrigen kann bei der Anmeldung zur Prüfung bis zum Ablauf des 30. April 2010 die Anwendung der Prüfungsordnung vom 28. Juni 2007 beantragt werden.
+- **(1)** Begonnene Prüfungsverfahren können bis zum Ablauf des 31. Juli 2010 nach der [Prüfungsordnung der Landesdirektion Leipzig für die Fortbildungsprüfung zum Nachweis der berufs- und arbeitspädagogischen Ausbilder-Eignung](../../state-regulations/germany/sn-11148-aend-zustuevoju-und-bnotovo.md) vom 28. Juni 2007 (SächsABl. S. 1010), geändert am 13. Oktober 2008 (SächsABl. S. 1523), zu Ende geführt werden. Die zuständige Stelle kann auf Antrag des Prüfungsteilnehmers die Wiederholungsprüfung nach der Ausbilder-Eignungsverordnung vom 21. Januar 2009 durchführen; § 4 Absatz 1 Satz 5 der [Ausbilder-Eignungsverordnung](../../regulations/germany/ausbeignv_2009.md) findet in diesem Fall keine Anwendung. Im Übrigen kann bei der Anmeldung zur Prüfung bis zum Ablauf des 30. April 2010 die Anwendung der Prüfungsordnung vom 28. Juni 2007 beantragt werden.
 
 ### § 28  Inkrafttreten, Außerkrafttreten und Genehmigung
 

@@ -31,4 +31,4 @@ generated_by: "pipeline/germany/saxony.py"
 - Diese Verordnung tritt mit Wirkung vom 1. April 2021 in Kraft.
 - Dresden, den 29. April 2021
 - Der Staatsminister für Wissenschaft, Kultur und Tourismus<br/>Sebastian Gemkow
-  - **1** § 1 geändert durch [Verordnung vom 27. Januar 2022](https://www.revosax.sachsen.de/vorschrift/19532) (SächsGVBl. S. 146)
+  - **1** § 1 geändert durch [Verordnung vom 27. Januar 2022](./sn-19532-aend-saechsische-regelstudienzeitverordnung.md) (SächsGVBl. S. 146)

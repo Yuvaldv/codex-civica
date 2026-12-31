@@ -19,12 +19,12 @@ generated_by: "pipeline/germany/saxony.py"
 - Vom 23. Mai 1997
 
 - Es wird verordnet aufgrund von
-  - **1.** § 9 Satz 2 des Gesetzes über die Regelung der Rechtsverhältnisse bei baulichen Maßnahmen auf ehemals in Anspruch genommenen Grundstücken ([Wertausgleichsgesetz](https://www.revosax.sachsen.de/federal_laws/990/redirect)) vom 12. Oktober 1971 (BGBl. I S. 1625), zuletzt geändert durch Artikel 7 des Gesetzes vom 27. September 1994 (BGBl. I S. 2624, 2633),
+  - **1.** § 9 Satz 2 des Gesetzes über die Regelung der Rechtsverhältnisse bei baulichen Maßnahmen auf ehemals in Anspruch genommenen Grundstücken ([Wertausgleichsgesetz](../../laws/germany/wertausglg.md)) vom 12. Oktober 1971 (BGBl. I S. 1625), zuletzt geändert durch Artikel 7 des Gesetzes vom 27. September 1994 (BGBl. I S. 2624, 2633),
   - **2.** § 1 Nr. 2 des [Gesetzes zur Übertragung von Zuständigkeiten auf nachgeordnete Behörden im Freistaat Sachsen (SächsZuÜbG)](https://www.revosax.sachsen.de/vorschrift/2095) vom 17. Januar 1994 (SächsGVBl. S. 89):
 
 ### § 1  Zuständigkeit
 
-- Zuständige Behörden für Entscheidungen gemäß § 9 Satz 2 [Wertausgleichsgesetz](https://www.revosax.sachsen.de/federal_laws/990/redirect) sind die Regierungspräsidien.
+- Zuständige Behörden für Entscheidungen gemäß § 9 Satz 2 [Wertausgleichsgesetz](../../laws/germany/wertausglg.md) sind die Regierungspräsidien.
 
 ### § 2  Inkrafttreten
 

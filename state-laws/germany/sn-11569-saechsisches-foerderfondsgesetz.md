@@ -16,7 +16,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## Sächsisches Gesetz zur Errichtung von Förderfonds (Sächsisches Förderfondsgesetz – SächsFöFoG)
 
-- erlassen als Artikel 3 des Gesetzes begleitender Regelungen zum Doppelhaushalt 2011/2012 <br/> (Haushaltsbegleitgesetz 2011/2012 “ [HBG 2011/2012](https://www.revosax.sachsen.de/Text.link?stid=14125))
+- erlassen als Artikel 3 des Gesetzes begleitender Regelungen zum Doppelhaushalt 2011/2012 <br/> (Haushaltsbegleitgesetz 2011/2012 “ [HBG 2011/2012](../../state-regulations/germany/sn-14125-vo-aend-lsg-partheaue-machern.md))
 
 - Vom 15. Dezember 2010
 
@@ -121,7 +121,7 @@ generated_by: "pipeline/germany/saxony.py"
 - Der Fonds dient der Finanzierung, Ausgestaltung und Durchführung von Maßnahmen im Bereich der Altlastensanierung.
 
 - Der Mitteleinsatz ist auf folgende Zwecke beschränkt:
-  - **1.** die Finanzierungsfolgen der Altlastenfreistellung nach Artikel 1 § 4 Abs. 3 [Umweltrahmengesetz](https://www.revosax.sachsen.de/federal_laws/406/redirect) vom 29. Juni 1990 (GBl. DDR I S. 649), geändert durch Artikel 12 des Gesetzes vom 22. März 1991 (BGBl. I S. 766, 788), mit Ausnahme der Altlastenfreistellung für Unternehmen, die Braunkohle gewinnen oder Folgelandschaften sanieren,
+  - **1.** die Finanzierungsfolgen der Altlastenfreistellung nach Artikel 1 § 4 Abs. 3 [Umweltrahmengesetz](../../laws/germany/urag.md) vom 29. Juni 1990 (GBl. DDR I S. 649), geändert durch Artikel 12 des Gesetzes vom 22. März 1991 (BGBl. I S. 766, 788), mit Ausnahme der Altlastenfreistellung für Unternehmen, die Braunkohle gewinnen oder Folgelandschaften sanieren,
   - **2.** die Erfüllung aller Finanzierungsverpflichtungen des Freistaates Sachsen, die sich aus dem Generalvertrag über die abschließende Finanzierung der ökologischen Altlasten im Freistaat Sachsen zwischen dem Freistaat Sachsen und der Bundesanstalt für vereinigungsbedingte Sonderaufgaben (Generalvertrag) vom 18. August 2008, und dessen Umsetzung ergeben; dazu gehören insbesondere:
     - **a)** die bisherigen Verpflichtungen des Freistaates Sachsen, des Bundes und der Bundesanstalt für vereinigungsbedingte Sonderaufgaben aus dem Verwaltungsabkommen über die Regelung der Finanzierung der ökologischen Altlasten (VA Altlastenfinanzierung) vom 1. Dezember 1992 (BAnz. 1993 S. 2842), geändert durch das Verwaltungsabkommen vom 10. Januar 1995 (BAnz. S. 7905),
     - **b)** die vollständige Übernahme und Ablösung aller privatisierungsvertraglichen Verpflichtungen der Bundesanstalt für vereinigungsbedingte Sonderaufgaben, der Unternehmen der Bundesanstalt für vereinigungsbedingte Sonderaufgaben und der Treuhandnachfolgeeinrichtungen gegenüber Erwerberinnen und Erwerbern von Unternehmen und Grundstücken oder Teilen davon im Zusammenhang mit ökologischen Belastungen oder Schäden bei im Freistaat Sachsen belegenen Grundstücken im Umfang der im Generalvertrag getroffenen Regelungen (Übernahme der Altlastengewährleistung der Bundesanstalt für vereinigungsbedingte Sonderaufgaben durch den Freistaat Sachsen),

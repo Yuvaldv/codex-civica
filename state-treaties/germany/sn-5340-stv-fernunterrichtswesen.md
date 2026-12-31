@@ -88,9 +88,9 @@ generated_by: "pipeline/germany/saxony.py"
   - **4.** Fernlehrgänge, die auf vertraglicher Grundlage unentgeltlich durchgeführt werden und allgemeine oder berufliche Bildung vermitteln, welche Gegenstand landesrechtlicher Regelungen ist, auf Antrag des Veranstalters zu überprüfen.
 - **(2)** <sup>1</sup>Die Zentralstelle ist ferner für die Länder zuständige Behörde im Sinne
   - **1.** des Fernunterrichtsschutzgesetzes – FernUSG – vom 24. August 1976 (Bundesgesetzblatt I, Seite 2525),
-  - **2.** von § 36 Abs. 1 Nr. 1 des [Gesetzes über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect) für die Verfolgung und Ahndung von Ordnungswidrigkeiten nach § 21 FernUSG,
-  - **3.** von § 3 Abs. 2 des [Bundesausbildungsförderungsgesetzes](https://www.revosax.sachsen.de/federal_laws/75/redirect) in der Fassung vom 9. April 1976 (Bundesgesetzblatt I, S. 990),<sup>2</sup>
-  - **4.** von § 4 Nr. 21 Buchstabe b des [Umsatzsteuergesetzes](https://www.revosax.sachsen.de/federal_laws/411/redirect) in der Fassung vom 16. November 1973 (Bundesgesetzblatt I, Seite 1682), soweit diese Vorschrift Fernlehrgänge betrifft.<sup>2</sup>
+  - **2.** von § 36 Abs. 1 Nr. 1 des [Gesetzes über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md) für die Verfolgung und Ahndung von Ordnungswidrigkeiten nach § 21 FernUSG,
+  - **3.** von § 3 Abs. 2 des [Bundesausbildungsförderungsgesetzes](../../laws/germany/baf_g.md) in der Fassung vom 9. April 1976 (Bundesgesetzblatt I, S. 990),<sup>2</sup>
+  - **4.** von § 4 Nr. 21 Buchstabe b des [Umsatzsteuergesetzes](../../laws/germany/ustg_1980.md) in der Fassung vom 16. November 1973 (Bundesgesetzblatt I, Seite 1682), soweit diese Vorschrift Fernlehrgänge betrifft.<sup>2</sup>
 - <sup>2</sup>Die Absätze (1) und (2) gelten nicht im Hochschulbereich.
 
 ### Artikel 3  Organe der Zentralstelle
@@ -117,14 +117,14 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 6  Verfahren, Gebühren
 
-- **(1)** <sup>1</sup>Für die Verwaltungstätigkeit der Zentralstelle gilt das [Verwaltungsverfahrensgesetz](https://www.revosax.sachsen.de/federal_laws/429/redirect) für das Land Nordrhein-Westfalen vom 21. Dezember 1976 (Gesetz- und Verordnungsblatt für das Land Nordrhein-Westfalen, Seite 438). <sup>2</sup>Im übrigen wird das Verfahren durch Richtlinien des Verwaltungsausschusses geregelt.
+- **(1)** <sup>1</sup>Für die Verwaltungstätigkeit der Zentralstelle gilt das [Verwaltungsverfahrensgesetz](../../laws/germany/vwvfg.md) für das Land Nordrhein-Westfalen vom 21. Dezember 1976 (Gesetz- und Verordnungsblatt für das Land Nordrhein-Westfalen, Seite 438). <sup>2</sup>Im übrigen wird das Verfahren durch Richtlinien des Verwaltungsausschusses geregelt.
 - **(2)** Für die Verwaltungstätigkeit der Zentralstelle sind Gebühren zu entrichten und Auslagen zu erstatten nach Maßgabe des Gebührengesetzes für das Land Nordrhein-Westfalen vom 23. November 1971 (Gesetz- und Verordnungsblatt für das Land Nordrhein-Westfalen, Seite 354) und einer Gebührenordnung, die das Land Nordrhein-Westfalen im Benehmen mit dem Verwaltungsausschuß erläßt.
 
 ### Artikel 7  Zulassung von Fernlehrgängen
 
 - Die Zulassung eines nach § 12 Abs. 1 FernUSG zulassungspflichtigen Fernlehrgangs ist zu versagen, wenn
   - **1.** der Fernlehrgang nach Inhalt, Umfang, Dauer oder Art der Durchführung nach näherer Bestimmung des Artikels 8 nicht zum Erreichen des vom Veranstalter angegebenen Lehrgangszieles geeignet ist oder
-  - **2.** der Fernlehrgang, sofern er berufliche Bildung vermittelt, nach Inhalt, Umfang, Dauer, Ziel oder Art der Durchführung mit den Zielen der beruflichen Bildung nach den Rechtsvorschriften des Bundes, insbesondere des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect), den Rechtsvorschriften der Länder oder anderen Rechtsvorschriften der beruflichen Bildung nicht übereinstimmt oder diesen Vorschriften nicht entspricht, soweit sie eine entsprechende Anwendung auf den Fernunterricht zulassen, oder
+  - **2.** der Fernlehrgang, sofern er berufliche Bildung vermittelt, nach Inhalt, Umfang, Dauer, Ziel oder Art der Durchführung mit den Zielen der beruflichen Bildung nach den Rechtsvorschriften des Bundes, insbesondere des [Berufsbildungsgesetzes](../../laws/germany/bbig_2005.md), den Rechtsvorschriften der Länder oder anderen Rechtsvorschriften der beruflichen Bildung nicht übereinstimmt oder diesen Vorschriften nicht entspricht, soweit sie eine entsprechende Anwendung auf den Fernunterricht zulassen, oder
   - **3.** Inhalt oder Zielsetzung des Fernlehrgangs gegen die öffentliche Sicherheit oder Ordnung verstoßen (§ 12 Abs. 2 Satz 1 Nr. 2 FernUSG) oder
   - **4.** der Veranstalter nicht den Nachweis erbringt, daß eine vollständige, zutreffende und den gesetzlichen Bestimmungen entsprechende Unterrichtung des Teilnehmers nach § 16 FernUSG rechtzeitig vor Abgabe des Vertragsangebots vorgesehen ist (§ 12 Abs. 2 Satz 1 Nr. 3 FernUSG), oder
   - **5.** die Ausgestaltung der vom Veranstalter vorgesehenen Vertragsbedingungen den gesetzlichen Anforderungen nicht entspricht (§ 12 Abs. 2 Satz 1 Nr. 4 FernUSG).
@@ -218,4 +218,4 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Der Ministerpräsident <br/> des Landes Nordrhein-Westfalen <br/> Johannes Rau
   - **1** in Kraft: 1. Februar 1994 (Bek vom 9. März 1994, SächsGVBl. S. 702)
-  - **2** Anmerk. der Red.:<br/> [Bundesausbildungsförderungsgesetz](https://www.revosax.sachsen.de/federal_laws/75/redirect) gültig i.d.F. v. 6.6.1993 (BGBl. I S. 645)<br/> [Umsatzsteuergesetz](https://www.revosax.sachsen.de/federal_laws/411/redirect) gültig i.d.F. v. 26.11.1979 (BGBl. I S. 1953)
+  - **2** Anmerk. der Red.:<br/> [Bundesausbildungsförderungsgesetz](../../laws/germany/baf_g.md) gültig i.d.F. v. 6.6.1993 (BGBl. I S. 645)<br/> [Umsatzsteuergesetz](../../laws/germany/ustg_1980.md) gültig i.d.F. v. 26.11.1979 (BGBl. I S. 1953)

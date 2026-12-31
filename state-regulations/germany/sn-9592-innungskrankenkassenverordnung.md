@@ -21,8 +21,8 @@ generated_by: "pipeline/germany/saxony.py"
 - Rechtsbereinigt mit Stand vom 24. Juni 1998
 
 - Es wird verordnet aufgrund von
-  - **1.** § 160 Abs. 3 in Verbindung mit § 145 Abs. 1 des [Fünften Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/352/redirect) vom 20. Dezember 1988 (BGBl. I S. 2477, 2482), zuletzt geändert durch Artikel 1 des Gesetzes vom 24. März 1998 (BGBl. I S. 526), und
-  - **2.** § 46 Abs. 5 des [Elften Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/357/redirect)  vom 26. Mai 1994 (BGBl. I S. 1014, 1015), zuletzt geändert, durch Artikel 7 des Gesetzes vom 16. Dezember 1997 (BGBl. I S. 2998, 3025), in Verbindung mit § 145 Abs. 1 des [Fünften Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/352/redirect):
+  - **1.** § 160 Abs. 3 in Verbindung mit § 145 Abs. 1 des [Fünften Buches Sozialgesetzbuch](../../laws/germany/sgb_5.md) vom 20. Dezember 1988 (BGBl. I S. 2477, 2482), zuletzt geändert durch Artikel 1 des Gesetzes vom 24. März 1998 (BGBl. I S. 526), und
+  - **2.** § 46 Abs. 5 des [Elften Buches Sozialgesetzbuch](../../laws/germany/sgb_11.md)  vom 26. Mai 1994 (BGBl. I S. 1014, 1015), zuletzt geändert, durch Artikel 7 des Gesetzes vom 16. Dezember 1997 (BGBl. I S. 2998, 3025), in Verbindung mit § 145 Abs. 1 des [Fünften Buches Sozialgesetzbuch](../../laws/germany/sgb_5.md):
 
 ### § 1
 

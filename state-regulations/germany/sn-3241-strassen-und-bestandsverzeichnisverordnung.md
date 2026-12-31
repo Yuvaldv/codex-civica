@@ -170,6 +170,6 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **2** § 8 geändert durch [Verordnung vom 15. Januar 2009](../../state-guidelines/germany/sn-12824-vwv-aktenfuehrung.md) (SächsGVBl. S. 93)
 
-- **3** § 10 Absatz 3 aufgehoben durch [Artikel 2 der Verordnung vom 2. März 2012](https://www.revosax.sachsen.de/Text.link?stid=15154&jabs=a2) (SächsGVBl. S. 163, 164)
+- **3** § 10 Absatz 3 aufgehoben durch [Artikel 2 der Verordnung vom 2. März 2012](../../state-guidelines/germany/sn-15154-aend-vo-festsetzungen-nsg.md) (SächsGVBl. S. 163, 164)
 
-- **4** § 12 geändert durch [Verordnung vom 15. Januar 2009](../../state-guidelines/germany/sn-12824-vwv-aktenfuehrung.md) (SächsGVBl. S. 93) und durch [Artikel 2 der Verordnung vom 2. März 2012](https://www.revosax.sachsen.de/Text.link?stid=15154&jabs=a2) (SächsGVBl. S. 163, 164)
+- **4** § 12 geändert durch [Verordnung vom 15. Januar 2009](../../state-guidelines/germany/sn-12824-vwv-aktenfuehrung.md) (SächsGVBl. S. 93) und durch [Artikel 2 der Verordnung vom 2. März 2012](../../state-guidelines/germany/sn-15154-aend-vo-festsetzungen-nsg.md) (SächsGVBl. S. 163, 164)

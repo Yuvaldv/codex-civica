@@ -19,14 +19,14 @@ generated_by: "pipeline/germany/saxony.py"
 - Vom 17. März 1994
 
 - Aufgrund von
-  - **1.** § 3 Abs. 2 des Gesetzes über die Anzeige und Beanstandung von Landpachtverträgen ([Landpachtverkehrsgesetz](https://www.revosax.sachsen.de/federal_laws/480/redirect) – [LPachtVG](https://www.revosax.sachsen.de/federal_laws/480/redirect)) vom 8. November 1985 (BGBl. I S. 2075),
-  - **2.** § 4 Abs. 4 des [Reichssiedlungsgesetzes](https://www.revosax.sachsen.de/federal_laws/325/redirect) (RSG) vom 11. August 1919 in der Fassung des § 27 Nr. 2 des Gesetzes über Maßnahmen zur Verbesserung der Agrarstruktur und zur Sicherung land- und forstwirtschaftlicher Betriebe ( [Grundstückverkehrsgesetz](https://www.revosax.sachsen.de/federal_laws/211/redirect) – [GrdstVG](https://www.revosax.sachsen.de/federal_laws/211/redirect) ) vom 28. Juli 1961 (BGBl. I S. 1091), zuletzt geändert durch Artikel 2 Nr. 24 des Gesetzes über das [Baugesetzbuch](https://www.revosax.sachsen.de/federal_laws/77/redirect) vom 8. Dezember 1986 (BGBl. I S. 2191),
+  - **1.** § 3 Abs. 2 des Gesetzes über die Anzeige und Beanstandung von Landpachtverträgen ([Landpachtverkehrsgesetz](../../laws/germany/lpachtvg.md) – [LPachtVG](../../laws/germany/lpachtvg.md)) vom 8. November 1985 (BGBl. I S. 2075),
+  - **2.** § 4 Abs. 4 des [Reichssiedlungsgesetzes](../../laws/germany/rsiedlg.md) (RSG) vom 11. August 1919 in der Fassung des § 27 Nr. 2 des Gesetzes über Maßnahmen zur Verbesserung der Agrarstruktur und zur Sicherung land- und forstwirtschaftlicher Betriebe ( [Grundstückverkehrsgesetz](../../laws/germany/grdstvg.md) – [GrdstVG](../../laws/germany/grdstvg.md) ) vom 28. Juli 1961 (BGBl. I S. 1091), zuletzt geändert durch Artikel 2 Nr. 24 des Gesetzes über das [Baugesetzbuch](../../laws/germany/bbaug.md) vom 8. Dezember 1986 (BGBl. I S. 2191),
 
 - wird verordnet:
 
 ### § 1
 
-- Von der Anzeigepflicht nach § 2 Abs. 1 [LPachtVG](https://www.revosax.sachsen.de/federal_laws/480/redirect) sind Landpachtverträge über Grundstücke ausgenommen, die weder für sich noch zusammen mit anderen Grundstücken des Verpächters, mit denen sie eine zusammenhängende Fläche bilden, größer als 50 Ar sind.
+- Von der Anzeigepflicht nach § 2 Abs. 1 [LPachtVG](../../laws/germany/lpachtvg.md) sind Landpachtverträge über Grundstücke ausgenommen, die weder für sich noch zusammen mit anderen Grundstücken des Verpächters, mit denen sie eine zusammenhängende Fläche bilden, größer als 50 Ar sind.
 
 ### § 2
 

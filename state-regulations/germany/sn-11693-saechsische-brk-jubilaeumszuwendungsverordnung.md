@@ -68,9 +68,9 @@ generated_by: "pipeline/germany/saxony.py"
 - Für die Gewährung von Jubiläumszuwendungen nach § 2 Nummer 4 im Jahr 2018 ist das Vorschlagsverfahren nach § 4 Absatz 2 bis zum 26. Juli 2018 abzuschließen.<sup>6</sup>
 - Dresden, den 16. März 2011
 - Der Staatsminister des Innern <br/> Markus Ulbig
-  - **1** § 1 geändert durch [Verordnung vom 5. Juni 2018](https://www.revosax.sachsen.de/vorschrift/17739) (SächsGVBl. S. 412)
-  - **2** § 2 geändert durch [Verordnung vom 5. Juni 2018](https://www.revosax.sachsen.de/vorschrift/17739) (SächsGVBl. S. 412)
+  - **1** § 1 geändert durch [Verordnung vom 5. Juni 2018](./sn-17739-aend-saechsbrkjubzvo.md) (SächsGVBl. S. 412)
+  - **2** § 2 geändert durch [Verordnung vom 5. Juni 2018](./sn-17739-aend-saechsbrkjubzvo.md) (SächsGVBl. S. 412)
   - **3** § 4 geändert durch [Verordnung vom 21. Mai 2013](https://www.revosax.sachsen.de/Text.link?stid=15972) (SächsGVBl. S. 339)
   - **4** § 5 neu gefasst durch [Artikel 17 der Verordnung vom 1. März 2012](../../state-guidelines/germany/sn-15178-festsetzung-nsg-geisingberg.md) (SächsGVBl. S. 173, 178) und geändert durch [Verordnung vom 21. Mai 2013](https://www.revosax.sachsen.de/Text.link?stid=15972) (SächsGVBl. S. 339)
-  - **5** § 6 geändert durch [Verordnung vom 21. Mai 2013](https://www.revosax.sachsen.de/Text.link?stid=15972) (SächsGVBl. S. 339) und durch [Verordnung vom 5. Juni 2018](https://www.revosax.sachsen.de/vorschrift/17739) (SächsGVBl. S. 412)
-  - **6** § 7 neu gefasst durch [Verordnung vom 5. Juni 2018](https://www.revosax.sachsen.de/vorschrift/17739) (SächsGVBl. S. 412)
+  - **5** § 6 geändert durch [Verordnung vom 21. Mai 2013](https://www.revosax.sachsen.de/Text.link?stid=15972) (SächsGVBl. S. 339) und durch [Verordnung vom 5. Juni 2018](./sn-17739-aend-saechsbrkjubzvo.md) (SächsGVBl. S. 412)
+  - **6** § 7 neu gefasst durch [Verordnung vom 5. Juni 2018](./sn-17739-aend-saechsbrkjubzvo.md) (SächsGVBl. S. 412)

@@ -203,7 +203,7 @@ generated_by: "pipeline/germany/saxony.py"
 #### § 6 Erlass von Satzungen und Rechtsverordnungen
 
 - **(1)** Der Verwaltungsverband kann nach den für die Mitgliedsgemeinden geltenden Vorschriften für sein Aufgabengebiet Satzungen und Rechtsverordnungen erlassen.
-- **(2)** <sup>1</sup>Der Verwaltungsverband ist Verwaltungsbehörde im Sinne von § 36 Absatz 1 Nummer 1 des [Gesetzes über Ordnungswidrigkeiten](https://www.revosax.sachsen.de/federal_laws/301/redirect) in der Fassung der Bekanntmachung vom 19. Februar 1987 (BGBl. I S. 602), das zuletzt durch Artikel 5 des Gesetzes vom 27. August 2017 (BGBl. I S. 3295) geändert worden ist, in der jeweils geltenden Fassung, bei Zuwiderhandlungen gegen seine Satzungen. <sup>2</sup>§ 124 Absatz 1 bis 3 der [Sächsischen Gemeindeordnung](https://www.revosax.sachsen.de/vorschrift/2754#p124) in der Fassung der Bekanntmachung vom 3. März 2014 (SächsGVBl. S. 146), die zuletzt durch Artikel 1 des Gesetzes vom 13. Dezember 2017 (SächsGVBl. S. 626) geändert worden ist, in der jeweils geltenden Fassung, gilt entsprechend.
+- **(2)** <sup>1</sup>Der Verwaltungsverband ist Verwaltungsbehörde im Sinne von § 36 Absatz 1 Nummer 1 des [Gesetzes über Ordnungswidrigkeiten](../../laws/germany/owig_1968.md) in der Fassung der Bekanntmachung vom 19. Februar 1987 (BGBl. I S. 602), das zuletzt durch Artikel 5 des Gesetzes vom 27. August 2017 (BGBl. I S. 3295) geändert worden ist, in der jeweils geltenden Fassung, bei Zuwiderhandlungen gegen seine Satzungen. <sup>2</sup>§ 124 Absatz 1 bis 3 der [Sächsischen Gemeindeordnung](https://www.revosax.sachsen.de/vorschrift/2754#p124) in der Fassung der Bekanntmachung vom 3. März 2014 (SächsGVBl. S. 146), die zuletzt durch Artikel 1 des Gesetzes vom 13. Dezember 2017 (SächsGVBl. S. 626) geändert worden ist, in der jeweils geltenden Fassung, gilt entsprechend.
 
 ### Zweiter Abschnitt Aufgaben des Verwaltungsverbandes
 
@@ -342,7 +342,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 25 Deckung des Finanzbedarfs
 
-- **(1)** <sup>1</sup>Der Verwaltungsverband kann, soweit seine sonstigen Erträge zur Deckung seines Finanzbedarfs nicht ausreichen, von den Mitgliedsgemeinden nach Maßgabe der Verbandssatzung eine Umlage erheben. <sup>2</sup>Die Umlage soll nach dem Verhältnis der Einwohnerzahl der Mitgliedsgemeinden bemessen werden. <sup>3</sup>Die Höhe der Umlage ist in der Haushaltssatzung für jedes Haushaltsjahr festzusetzen; sie soll getrennt für den Ergebnishaushalt und den Finanzhaushalt festgesetzt werden. <sup>4</sup>Der Verwaltungsverband kann für rückständige Beträge Verzugszinsen in Höhe von zwei Prozent über dem jeweiligen Basiszinssatz nach § 247 des [Bürgerlichen Gesetzbuches](https://www.revosax.sachsen.de/federal_laws/94/redirect) verlangen.
+- **(1)** <sup>1</sup>Der Verwaltungsverband kann, soweit seine sonstigen Erträge zur Deckung seines Finanzbedarfs nicht ausreichen, von den Mitgliedsgemeinden nach Maßgabe der Verbandssatzung eine Umlage erheben. <sup>2</sup>Die Umlage soll nach dem Verhältnis der Einwohnerzahl der Mitgliedsgemeinden bemessen werden. <sup>3</sup>Die Höhe der Umlage ist in der Haushaltssatzung für jedes Haushaltsjahr festzusetzen; sie soll getrennt für den Ergebnishaushalt und den Finanzhaushalt festgesetzt werden. <sup>4</sup>Der Verwaltungsverband kann für rückständige Beträge Verzugszinsen in Höhe von zwei Prozent über dem jeweiligen Basiszinssatz nach § 247 des [Bürgerlichen Gesetzbuches](../../laws/germany/bgb.md) verlangen.
 - **(2)** Der Kostenersatz für die Wahrnehmung der von einzelnen Mitgliedsgemeinden auf den Verwaltungsverband übertragenen Aufgaben bleibt der besonderen Regelung in einem öffentlich-rechtlichen Vertrag vorbehalten.
 - **(3)** <sup>1</sup>Soweit Aufgaben auf den Verwaltungsverband übergehen (§ 7 Absatz 1) oder ihm übertragen werden (§ 7 Absatz 2), geht das Recht, Entgelte von den Benutzern einer Einrichtung zu erheben, auf den Verwaltungsverband über. <sup>2</sup>Das Recht zur Erhebung von eigenen Steuern steht dem Verwaltungsverband nicht zu.
 
@@ -401,7 +401,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 35 Abgabenfreiheit
 
-- <sup>1</sup>Für Rechtshandlungen, die wegen der Umwandlung des Verwaltungsverbandes und der Mitgliedsgemeinden notwendig werden, werden Abgaben nicht erhoben. <sup>2</sup>Dies gilt insbesondere für Kosten, die nach dem [Gerichtskostengesetz](https://www.revosax.sachsen.de/federal_laws/209/redirect), dem [Gerichts- und Notarkostengesetz](https://www.revosax.sachsen.de/federal_laws/505/redirect) sowie dem [Justizverwaltungskostengesetz](https://www.revosax.sachsen.de/federal_laws/840/redirect) erhoben werden. <sup>3</sup>Auslagen werden nicht erstattet.
+- <sup>1</sup>Für Rechtshandlungen, die wegen der Umwandlung des Verwaltungsverbandes und der Mitgliedsgemeinden notwendig werden, werden Abgaben nicht erhoben. <sup>2</sup>Dies gilt insbesondere für Kosten, die nach dem [Gerichtskostengesetz](../../laws/germany/gkg_2004.md), dem [Gerichts- und Notarkostengesetz](../../laws/germany/gnotkg.md) sowie dem [Justizverwaltungskostengesetz](../../laws/germany/jvkostg.md) erhoben werden. <sup>3</sup>Auslagen werden nicht erstattet.
 
 ## Dritter Teil Verwaltungsgemeinschaft
 
@@ -566,7 +566,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 60 Deckung des Finanzbedarfs
 
-- **(1)** <sup>1</sup>Der Zweckverband kann, soweit seine sonstigen Erträge zur Deckung seines Finanzbedarfs nicht ausreichen, von den Verbandsmitgliedern eine Umlage erheben. <sup>2</sup>Die Maßstäbe für die Umlagen für die einzelne Aufgabe sollen so bestimmt werden, dass der Aufwand entsprechend dem Nutzen aus der Aufgabenerfüllung auf die einzelnen Verbandsmitglieder verteilt wird. <sup>3</sup>Die Höhe der Umlage ist in der Haushaltssatzung für jedes Haushaltsjahr festzusetzen; sie soll getrennt für den Ergebnishaushalt und den Finanzhaushalt festgesetzt werden. <sup>4</sup>Der Zweckverband kann für rückständige Beträge Verzugszinsen in Höhe von zwei Prozent über dem jeweiligen Basiszinssatz nach § 247 des [Bürgerlichen Gesetzbuches](https://www.revosax.sachsen.de/federal_laws/94/redirect) verlangen.
+- **(1)** <sup>1</sup>Der Zweckverband kann, soweit seine sonstigen Erträge zur Deckung seines Finanzbedarfs nicht ausreichen, von den Verbandsmitgliedern eine Umlage erheben. <sup>2</sup>Die Maßstäbe für die Umlagen für die einzelne Aufgabe sollen so bestimmt werden, dass der Aufwand entsprechend dem Nutzen aus der Aufgabenerfüllung auf die einzelnen Verbandsmitglieder verteilt wird. <sup>3</sup>Die Höhe der Umlage ist in der Haushaltssatzung für jedes Haushaltsjahr festzusetzen; sie soll getrennt für den Ergebnishaushalt und den Finanzhaushalt festgesetzt werden. <sup>4</sup>Der Zweckverband kann für rückständige Beträge Verzugszinsen in Höhe von zwei Prozent über dem jeweiligen Basiszinssatz nach § 247 des [Bürgerlichen Gesetzbuches](../../laws/germany/bgb.md) verlangen.
 - **(2)** Für die Kostentragung bei einzelnen Aufgaben kann eine andere Regelung vereinbart werden.
 - **(3)** <sup>1</sup>Soweit Aufgaben auf den Zweckverband übergehen, steht das Recht, Abgaben und für die Benutzung einer Einrichtung Entgelte zu erheben, dem Zweckverband zu; die Verbandssatzung kann jedoch bestimmen, dass dieses Recht bei den Verbandsmitgliedern verbleibt. <sup>2</sup>Das Recht zur Erhebung von eigenen Steuern steht dem Zweckverband nicht zu.
 
@@ -613,7 +613,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 68 Abgabenfreiheit
 
-- <sup>1</sup>Für Rechtshandlungen, die wegen einer Vereinigung oder Eingliederung von Zweckverbänden notwendig werden, werden Abgaben nicht erhoben. <sup>2</sup>Dies gilt insbesondere für Kosten, die nach dem [Gerichtskostengesetz](https://www.revosax.sachsen.de/federal_laws/209/redirect), dem [Gerichts- und Notarkostengesetz](https://www.revosax.sachsen.de/federal_laws/505/redirect) sowie dem [Justizverwaltungskostengesetz](https://www.revosax.sachsen.de/federal_laws/840/redirect) erhoben werden. <sup>3</sup>Auslagen werden nicht erstattet.
+- <sup>1</sup>Für Rechtshandlungen, die wegen einer Vereinigung oder Eingliederung von Zweckverbänden notwendig werden, werden Abgaben nicht erhoben. <sup>2</sup>Dies gilt insbesondere für Kosten, die nach dem [Gerichtskostengesetz](../../laws/germany/gkg_2004.md), dem [Gerichts- und Notarkostengesetz](../../laws/germany/gnotkg.md) sowie dem [Justizverwaltungskostengesetz](../../laws/germany/jvkostg.md) erhoben werden. <sup>3</sup>Auslagen werden nicht erstattet.
 
 #### § 69 Ausscheiden eines Verbandsmitgliedes
 
@@ -674,8 +674,8 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 76 Planungsverbände
 
-- **(1)** Auf Planungsverbände nach § 205 Absatz 1 bis 5 des [Baugesetzbuches](https://www.revosax.sachsen.de/federal_laws/77/redirect) sind die Vorschriften dieses Gesetzes über Zweckverbände entsprechend anwendbar, soweit sich aus dem [Baugesetzbuch](https://www.revosax.sachsen.de/federal_laws/77/redirect) nichts anderes ergibt.
-- **(2)** Auf Wasser- und Bodenverbände sind die Vorschriften dieses Gesetzes über Zweckverbände entsprechend anwendbar, soweit sich aus dem [Wasserverbandsgesetz](https://www.revosax.sachsen.de/federal_laws/443/redirect) nichts anderes ergibt.
+- **(1)** Auf Planungsverbände nach § 205 Absatz 1 bis 5 des [Baugesetzbuches](../../laws/germany/bbaug.md) sind die Vorschriften dieses Gesetzes über Zweckverbände entsprechend anwendbar, soweit sich aus dem [Baugesetzbuch](../../laws/germany/bbaug.md) nichts anderes ergibt.
+- **(2)** Auf Wasser- und Bodenverbände sind die Vorschriften dieses Gesetzes über Zweckverbände entsprechend anwendbar, soweit sich aus dem [Wasserverbandsgesetz](../../laws/germany/wvg.md) nichts anderes ergibt.
 
 ### § 77 (weggefallen)
 

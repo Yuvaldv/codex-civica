@@ -22,8 +22,8 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1  Zuständigkeiten im Geschäftsbereich des Staatsministeriums für Wissenschaft, Kultur und Tourismus
 
-- Die Zuständigkeit gemäß § 6 Absatz 2 des [Kulturgutschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/969/redirect) vom 31. Juli 2016 (BGBl. I S. 1914), das zuletzt durch Artikel 1 des Gesetzes vom 17. Juli 2025 (BGBl. 2025 I Nr. 167) geändert worden ist, in der jeweils geltenden Fassung, wird bei Leih- oder Depositalverträgen des Staatsbetriebs Staatliche Kunstsammlungen Dresden auf diesen übertragen.
+- Die Zuständigkeit gemäß § 6 Absatz 2 des [Kulturgutschutzgesetzes](../../laws/germany/kgsg.md) vom 31. Juli 2016 (BGBl. I S. 1914), das zuletzt durch Artikel 1 des Gesetzes vom 17. Juli 2025 (BGBl. 2025 I Nr. 167) geändert worden ist, in der jeweils geltenden Fassung, wird bei Leih- oder Depositalverträgen des Staatsbetriebs Staatliche Kunstsammlungen Dresden auf diesen übertragen.
 
 ### § 2  Zuständigkeiten im Geschäftsbereich des Staatsministeriums des Innern
 
-- Die Zuständigkeit gemäß § 6 Absatz 2 des [Kulturgutschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/969/redirect) wird bei Leih- oder Depositalverträgen des Sächsischen Staatsarchivs auf dieses übertragen.
+- Die Zuständigkeit gemäß § 6 Absatz 2 des [Kulturgutschutzgesetzes](../../laws/germany/kgsg.md) wird bei Leih- oder Depositalverträgen des Sächsischen Staatsarchivs auf dieses übertragen.

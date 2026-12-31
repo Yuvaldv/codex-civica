@@ -109,7 +109,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 10 Menschen mit Behinderung
 
-- <sup>1</sup>Der Direktor kann die Lehrverpflichtung von Menschen mit Behinderung im Sinne des [Neunten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect) vom 23. Dezember 2016 (BGBl. I S. 3234), das zuletzt durch Artikel 4 des Gesetzes vom 18. April 2019 (BGBl. I S. 473) geändert worden ist, in der jeweils geltenden Fassung, auf Antrag ermäßigen:
+- <sup>1</sup>Der Direktor kann die Lehrverpflichtung von Menschen mit Behinderung im Sinne des [Neunten Buches Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md) vom 23. Dezember 2016 (BGBl. I S. 3234), das zuletzt durch Artikel 4 des Gesetzes vom 18. April 2019 (BGBl. I S. 473) geändert worden ist, in der jeweils geltenden Fassung, auf Antrag ermäßigen:
   - **1.** bei einem Grad der Behinderung von mindestens 50 um bis zu 12 Prozent,
   - **2.** bei einem Grad der Behinderung von mindestens 70 um bis zu 18 Prozent und
   - **3.** bei einem Grad der Behinderung von mindestens 90 um bis zu 25 Prozent.

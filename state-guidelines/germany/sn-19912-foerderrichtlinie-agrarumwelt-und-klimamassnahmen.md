@@ -33,7 +33,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **2.** Ein Anspruch der Begünstigten auf Gewährung der Zuwendung besteht nicht.
 
 - **3.** Das Integrierte Verwaltungs- und Kontrollsystem (InVeKoS) gilt gemäß Artikel 65 Absatz 2 der Verordnung (EU) 2021/2116 ebenso für die flächenbezogenen Interventionen nach Titel III Kapitel IV der Verordnung (EU) 2021/2115 und damit auch für Umwelt-, Klima- und andere Bewirtschaftungsverpflichtungen.
-  - Die Bestimmungen und Anforderungen des InVeKoS ergeben sich aus den Artikeln 65 ff. der Verordnung (EU) 2021/2116 in Verbindung mit der delegierten Verordnung (EU) 2022/1172 und der Durchführungsverordnung (EU) 2022/1173. Des Weiteren finden das [GAP-Integriertes Verwaltungs- und Kontrollsystem-Gesetz](https://www.revosax.sachsen.de/federal_laws/1146/redirect) ([GAPInVeKoSG](https://www.revosax.sachsen.de/federal_laws/1146/redirect)) und die [GAPInVeKoS-Verordnung](https://www.revosax.sachsen.de/federal_laws/1147/redirect) (GAPInVeKoSV) für Anträge auf Gewährung der in dieser Förderrichtlinie geregelten Förderung entsprechende Anwendung.
+  - Die Bestimmungen und Anforderungen des InVeKoS ergeben sich aus den Artikeln 65 ff. der Verordnung (EU) 2021/2116 in Verbindung mit der delegierten Verordnung (EU) 2022/1172 und der Durchführungsverordnung (EU) 2022/1173. Des Weiteren finden das [GAP-Integriertes Verwaltungs- und Kontrollsystem-Gesetz](../../laws/germany/gapinvekosg.md) ([GAPInVeKoSG](../../laws/germany/gapinvekosg.md)) und die [GAPInVeKoS-Verordnung](../../regulations/germany/gapinvekosv.md) (GAPInVeKoSV) für Anträge auf Gewährung der in dieser Förderrichtlinie geregelten Förderung entsprechende Anwendung.
 
 ### II. Gegenstand der Förderung
 
@@ -90,7 +90,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### III. Begünstigte
 
-- **1.** Begünstigte im Sinne dieser Förderrichtlinie sind natürliche oder juristische Personen oder Vereinigungen sowie Zusammenschlüsse natürlicher oder juristischer Personen, unabhängig von der Rechtsform, die eine landwirtschaftliche Tätigkeit im Sinne von § 3 [GAP-Direktzahlungen-Verordnung](https://www.revosax.sachsen.de/federal_laws/1148/redirect) ([GAPDZV](https://www.revosax.sachsen.de/federal_laws/1148/redirect)) ausüben.
+- **1.** Begünstigte im Sinne dieser Förderrichtlinie sind natürliche oder juristische Personen oder Vereinigungen sowie Zusammenschlüsse natürlicher oder juristischer Personen, unabhängig von der Rechtsform, die eine landwirtschaftliche Tätigkeit im Sinne von § 3 [GAP-Direktzahlungen-Verordnung](../../regulations/germany/gapdzv.md) ([GAPDZV](../../regulations/germany/gapdzv.md)) ausüben.
 
 - **2.** Unternehmen in Schwierigkeiten im Sinne von Randnummer 33 Nummer 63 des Agrarrahmens sind von einer Förderung ausgeschlossen.
 
@@ -138,9 +138,9 @@ generated_by: "pipeline/germany/saxony.py"
 - **4.1.2** AL 2 – Verzicht auf Kulturen mit hohen N-Rückständen nach der Ernte
   - Folgende Fördervoraussetzungen müssen vorliegen:
   - **a)** Mindestschlaggröße: 0,1000 ha,
-  - **b)** Maßnahme muss auf allen sächsischen Ackerflächen des Betriebes eingehalten werden, die innerhalb der Gebietskulisse Nitratgebiete liegen; das setzt voraus, dass sich der Bruttoschlag in einem Feldblock, der innerhalb der Gebietskulisse Nitratgebiete liegt (rote N-Gebiete gemäß § 13a der [Düngeverordnung](https://www.revosax.sachsen.de/federal_laws/134/redirect) vom 26. Mai 2017 \[BGBl. I S. 1305\], die zuletzt durch Artikel 32 der Verordnung vom 11. Dezember 2024 \[BGBl. 2024 I Nr. 411\] geändert worden ist, in der jeweils geltenden Fassung) oder in einem als Trockengebiet (gemäß § 13a Absatz 2 Nummer 7 der [Düngeverordnung](https://www.revosax.sachsen.de/federal_laws/134/redirect) – N-Düngung von Sommerungen in Nitrat-Gebieten) ausgewiesenen Feldblock befindet;<br/>ausgenommen sind Flächen mit den gleich- oder höherwertigen Maßnahmen AL 3, AL 4, AL 5a, AL 5b, AL 5c, AL 6a, AL 6b, AL 14 gemäß dieser Förderrichtlinie sowie sonstige nichtproduktive Flächen und
+  - **b)** Maßnahme muss auf allen sächsischen Ackerflächen des Betriebes eingehalten werden, die innerhalb der Gebietskulisse Nitratgebiete liegen; das setzt voraus, dass sich der Bruttoschlag in einem Feldblock, der innerhalb der Gebietskulisse Nitratgebiete liegt (rote N-Gebiete gemäß § 13a der [Düngeverordnung](../../regulations/germany/d_v_2017.md) vom 26. Mai 2017 \[BGBl. I S. 1305\], die zuletzt durch Artikel 32 der Verordnung vom 11. Dezember 2024 \[BGBl. 2024 I Nr. 411\] geändert worden ist, in der jeweils geltenden Fassung) oder in einem als Trockengebiet (gemäß § 13a Absatz 2 Nummer 7 der [Düngeverordnung](../../regulations/germany/d_v_2017.md) – N-Düngung von Sommerungen in Nitrat-Gebieten) ausgewiesenen Feldblock befindet;<br/>ausgenommen sind Flächen mit den gleich- oder höherwertigen Maßnahmen AL 3, AL 4, AL 5a, AL 5b, AL 5c, AL 6a, AL 6b, AL 14 gemäß dieser Förderrichtlinie sowie sonstige nichtproduktive Flächen und
     - folgende Förderverpflichtung muss von den Begünstigten eingehalten werden:
-  - **c)** kein Anbau von E-Weizen, Hartweizen, Raps und Feldgemüse auf allen betrieblichen Flächen in roten N-Gebieten gemäß § 13a der [Düngeverordnung](https://www.revosax.sachsen.de/federal_laws/134/redirect).
+  - **c)** kein Anbau von E-Weizen, Hartweizen, Raps und Feldgemüse auf allen betrieblichen Flächen in roten N-Gebieten gemäß § 13a der [Düngeverordnung](../../regulations/germany/d_v_2017.md).
 
 - **4.1.3** AL 3 – Umweltgerechte Produktionsverfahren des Ackerfutter- und Leguminosenanbaus
   - Folgende Fördervoraussetzung muss vorliegen:
@@ -177,7 +177,7 @@ generated_by: "pipeline/germany/saxony.py"
     - Sonstiges:
     - Je Bruttoschlag werden Flächen bis 10 ha gefördert.
     - Die Maßnahme darf jährlich wechselnd auf verschiedenen Bruttoschlägen durchgeführt werden (Rotation).
-    - Die Maßnahme kann auf Flächen, die nach Öko-Regelung 1a (gemäß § 20 Absatz 1 [GAP-Direktzahlungen-Gesetz](https://www.revosax.sachsen.de/federal_laws/1149/redirect) – [GAPDZG](https://www.revosax.sachsen.de/federal_laws/1149/redirect)) angemeldet sind, durchgeführt werden.
+    - Die Maßnahme kann auf Flächen, die nach Öko-Regelung 1a (gemäß § 20 Absatz 1 [GAP-Direktzahlungen-Gesetz](../../laws/germany/gapdzg.md) – [GAPDZG](../../laws/germany/gapdzg.md)) angemeldet sind, durchgeführt werden.
 
 - **4.1.6** AL 5b – Selbstbegrünte mehrjährige Brache
   - Folgende Fördervoraussetzung muss vorliegen:
@@ -191,7 +191,7 @@ generated_by: "pipeline/germany/saxony.py"
     - Sonstiges:
     - Die Maßnahme kann maximal im Umfang von drei Prozent des Ackerlandes des antragstellenden Betriebes gefördert werden.
     - Abweichend von Satz 1 ist ein Umfang von bis zu 0,5 Hektar auch dann begünstigungsfähig, wenn dies mehr als 3 Prozent des förderfähigen Ackerlandes des Betriebs ausmacht.
-    - Die Maßnahme kann auf Flächen, die nach Öko-Regelung 1a (gemäß § 20 Absatz 1 [GAPDZG](https://www.revosax.sachsen.de/federal_laws/1149/redirect)) angemeldet sind, durchgeführt werden.
+    - Die Maßnahme kann auf Flächen, die nach Öko-Regelung 1a (gemäß § 20 Absatz 1 [GAPDZG](../../laws/germany/gapdzg.md)) angemeldet sind, durchgeführt werden.
 
 - **4.1.7** AL 5c – Mehrjährige Blühfläche auf Ackerland
   - Folgende Fördervoraussetzung muss vorliegen:
@@ -212,7 +212,7 @@ generated_by: "pipeline/germany/saxony.py"
     - Je Bruttoschlag werden Flächen bis 10 ha gefördert.
     - Die Maßnahme kann maximal im Umfang von drei Prozent des Ackerlandes des antragstellenden Betriebes gefördert werden.
     - Abweichend von Satz 1 ist ein Umfang von bis zu 0,5 Hektar auch dann begünstigungsfähig, wenn dies mehr als 3 Prozent des förderfähigen Ackerlandes des Betriebs ausmacht.
-    - Die Maßnahme kann auf Flächen, die nach Öko-Regelung 1a (gemäß § 20 Absatz 1 [GAPDZG](https://www.revosax.sachsen.de/federal_laws/1149/redirect)) angemeldet sind, durchgeführt werden.
+    - Die Maßnahme kann auf Flächen, die nach Öko-Regelung 1a (gemäß § 20 Absatz 1 [GAPDZG](../../laws/germany/gapdzg.md)) angemeldet sind, durchgeführt werden.
 
 - **4.1.8** AL 6a – Naturschutzgerechte Ackerbewirtschaftung für wildkrautreiche Äcker
   - Folgende Fördervoraussetzung muss vorliegen:
@@ -268,7 +268,7 @@ generated_by: "pipeline/germany/saxony.py"
 - **4.1.12** AL 9 – Insektenschonende Ackerbewirtschaftung in speziellen Gebieten
   - Folgende Fördervoraussetzungen müssen vorliegen:
   - **a)** Mindestschlaggröße: 0,1000 ha,
-  - **b)** Maßnahme muss auf allen sächsischen Ackerflächen des Betriebes eingehalten werden, die auf Feldblöcken mit mindestens einem Prozent Überschneidung mit FFH-Gebieten liegen, sofern diese Flächen nicht gleichzeitig in der Gebietskulisse für Schutzgebiete mit Bezug auf die Regelungen der [Pflanzenschutz-Anwendungsverordnung](https://www.revosax.sachsen.de/federal_laws/309/redirect) vom 10. November 1992 (BGBl. I S. 1887), zuletzt geändert durch Artikel 3 der Verordnung vom 24. Juni 2024 (BGBl. 2024 I Nr. 216), in der jeweils geltenden Fassung, liegen;<br/>ausgenommen sind Flächen mit den gleich- oder höherwertigen Maßnahmen AL 4, AL 5a, AL 5b, AL 5c, AL 6a, AL 6b, AL 14 gemäß dieser Förderrichtlinie sowie sonstige nichtproduktive Flächen und
+  - **b)** Maßnahme muss auf allen sächsischen Ackerflächen des Betriebes eingehalten werden, die auf Feldblöcken mit mindestens einem Prozent Überschneidung mit FFH-Gebieten liegen, sofern diese Flächen nicht gleichzeitig in der Gebietskulisse für Schutzgebiete mit Bezug auf die Regelungen der [Pflanzenschutz-Anwendungsverordnung](../../regulations/germany/pflschanwv_1992.md) vom 10. November 1992 (BGBl. I S. 1887), zuletzt geändert durch Artikel 3 der Verordnung vom 24. Juni 2024 (BGBl. 2024 I Nr. 216), in der jeweils geltenden Fassung, liegen;<br/>ausgenommen sind Flächen mit den gleich- oder höherwertigen Maßnahmen AL 4, AL 5a, AL 5b, AL 5c, AL 6a, AL 6b, AL 14 gemäß dieser Förderrichtlinie sowie sonstige nichtproduktive Flächen und
     - folgende Förderverpflichtung muss von den Begünstigten eingehalten werden:
   - **c)** kein Einsatz von Herbiziden und Insektiziden, mit Ausnahme der im ökologischen Landbau zugelassenen Pflanzenschutzmittel; Ausnahmen sind nur nach Genehmigung (zum Beispiel Bekämpfung invasiver Arten) der Bewilligungsbehörde im Einvernehmen mit der Naturschutzfachbehörde und dem Pflanzenschutzdienst möglich.
 
@@ -307,7 +307,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **b)** Förderung erfolgt nur auf Flächen, die in der Förderkulisse AL 13 liegen und
     - folgende Förderverpflichtungen müssen von den Begünstigten eingehalten werden:
   - **c)** mehrjährige Selbstbegrünung eines zwei bis zehn Meter breiten Sukzessionsstreifens auf landwirtschaftlich genutzten Ackerflächen, die direkt an berichtspflichtigen Gewässern zur Umsetzung der Wasserrahmenrichtlinie (WRRL-Berichtsgewässernetz) auf beihilfefähigen Flächen gemäß Förderkulisse angrenzen,
-  - **d)** Entwicklung einer natürlichen bachbegleitenden Vegetation als relevantes Landschaftselement „Hecken“ im Sinne von § 23 Absatz 1 Nummer 1 der [GAP-Konditionalitäten-Verordnung](https://www.revosax.sachsen.de/federal_laws/1145/redirect) ([GAPKondV](https://www.revosax.sachsen.de/federal_laws/1145/redirect)) bis zum Ende des Verpflichtungszeitraumes,
+  - **d)** Entwicklung einer natürlichen bachbegleitenden Vegetation als relevantes Landschaftselement „Hecken“ im Sinne von § 23 Absatz 1 Nummer 1 der [GAP-Konditionalitäten-Verordnung](../../regulations/germany/gapkondv.md) ([GAPKondV](../../regulations/germany/gapkondv.md)) bis zum Ende des Verpflichtungszeitraumes,
   - **e)** kein Umbruch,
   - **f)** keine Brachenutzung in den ersten zwei Verpflichtungsjahren auf der angrenzenden Hauptnutzungsfläche,
   - **g)** kein Einsatz von Düngemitteln und Pflanzenschutzmitteln,
@@ -345,11 +345,11 @@ generated_by: "pipeline/germany/saxony.py"
     - folgende Förderverpflichtungen müssen von den Begünstigten eingehalten werden:
   - **c)** jährlicher Nachweis von mindestens sechs Kennarten beziehungsweise Kennartengruppen anhand der vorgegebenen Referenzliste; die Referenzliste ist unter https://www.lsnq.de/auk2023 veröffentlicht,
   - **d)** mindestens eine Nutzung durch Mahd mit Beräumung und Abtransport oder Beweidung pro Jahr,
-  - **e)** Belassen von ungenutzten Bereichen von mindestens 10 bis maximal 20 Prozent bei jedem Nutzungsdurchgang als Mahd oder Inanspruchnahme der Öko-Regelung 1d (gemäß § 20 Absatz 1 [GAPDZG](https://www.revosax.sachsen.de/federal_laws/1149/redirect)) (Altgrasstreifen oder -flächen in Dauergrünland) auf diesem Bruttoschlag sowie
+  - **e)** Belassen von ungenutzten Bereichen von mindestens 10 bis maximal 20 Prozent bei jedem Nutzungsdurchgang als Mahd oder Inanspruchnahme der Öko-Regelung 1d (gemäß § 20 Absatz 1 [GAPDZG](../../laws/germany/gapdzg.md)) (Altgrasstreifen oder -flächen in Dauergrünland) auf diesem Bruttoschlag sowie
   - **f)** ortsfeste Durchführung der Maßnahme.
     - Sonstiges:
     - Bei einer Beweidung ist das Belassen von ungenutzten Bereichen von maximal 20 Prozent der Förderfläche optional möglich.
-    - Die Maßnahme kann auf Flächen, die nach Öko-Regelung 5 (gemäß § 20 Absatz 1 [GAPDZG](https://www.revosax.sachsen.de/federal_laws/1149/redirect)) angemeldet sind, durchgeführt werden.
+    - Die Maßnahme kann auf Flächen, die nach Öko-Regelung 5 (gemäß § 20 Absatz 1 [GAPDZG](../../laws/germany/gapdzg.md)) angemeldet sind, durchgeführt werden.
 
 - **4.2.2** GL 1b – Artenreiches Grünland – Ergebnisorientierte Honorierung – acht Kennarten
   - Folgende Fördervoraussetzungen müssen vorliegen:
@@ -358,11 +358,11 @@ generated_by: "pipeline/germany/saxony.py"
     - folgende Förderverpflichtungen müssen von den Begünstigten eingehalten werden:
   - **c)** jährlicher Nachweis von mindestens acht Kennarten beziehungsweise Kennartengruppen anhand der vorgegebenen Referenzliste; die Referenzliste ist unter https://www.lsnq.de/auk2023 veröffentlicht,
   - **d)** mindestens eine Nutzung durch Mahd mit Beräumung und Abtransport oder Beweidung pro Jahr,
-  - **e)** Belassen von ungenutzten Bereichen von mindestens 10 bis maximal 20 Prozent bei jedem Nutzungsdurchgang als Mahd oder Inanspruchnahme der Öko-Regelung 1d (gemäß § 20 Absatz 1 [GAPDZG](https://www.revosax.sachsen.de/federal_laws/1149/redirect)) (Altgrasstreifen oder -flächen in Dauergrünland) auf diesem Bruttoschlag sowie
+  - **e)** Belassen von ungenutzten Bereichen von mindestens 10 bis maximal 20 Prozent bei jedem Nutzungsdurchgang als Mahd oder Inanspruchnahme der Öko-Regelung 1d (gemäß § 20 Absatz 1 [GAPDZG](../../laws/germany/gapdzg.md)) (Altgrasstreifen oder -flächen in Dauergrünland) auf diesem Bruttoschlag sowie
   - **f)** ortsfeste Durchführung der Maßnahme.
     - Sonstiges:
     - Bei einer Beweidung ist das Belassen von ungenutzten Bereichen von maximal 20 Prozent der Förderfläche optional möglich.
-    - Die Maßnahme kann auf Flächen, die nach Öko-Regelung 5 (gemäß § 20 Absatz 1 [GAPDZG](https://www.revosax.sachsen.de/federal_laws/1149/redirect)) angemeldet sind, durchgeführt werden.
+    - Die Maßnahme kann auf Flächen, die nach Öko-Regelung 5 (gemäß § 20 Absatz 1 [GAPDZG](../../laws/germany/gapdzg.md)) angemeldet sind, durchgeführt werden.
 
 - **4.2.3** GL 2a – Angepasste Grünlandnutzung in Überflutungsauen
   - Folgende Fördervoraussetzungen müssen vorliegen:
@@ -372,7 +372,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **c)** Nutzung nur durch eine den standörtlichen Bedingungen angepasste Mahd mit Beräumung und Abtransport des Mähgutes und/oder Beweidung mindestens einmal jährlich,
   - **d)** kein Einsatz von Düngemitteln; Ausnahmen nur nach Genehmigung der Bewilligungsbehörde im Einvernehmen mit der Naturschutzfachbehörde,
   - **e)** kein Einsatz von Pflanzenschutzmitteln, abweichend davon kann die Bewilligungsbehörde im Einvernehmen mit der Naturschutzfachbehörde die Bekämpfung großblättriger Ampferarten und ausbreitungsstarker Neophyten mit chemisch-synthetischen Pflanzenschutzmitteln im Einzelfall auf Antrag zulassen,
-  - **f)** Belassen von ungenutzten Bereichen von mindestens 10 bis maximal 20 Prozent bei jedem Nutzungsdurchgang als Mahd oder Inanspruchnahme der Öko-Regelung 1d (gemäß § 20 Absatz 1 [GAPDZG](https://www.revosax.sachsen.de/federal_laws/1149/redirect)) (Altgrasstreifen oder -flächen in Dauergrünland) auf diesem Bruttoschlag sowie
+  - **f)** Belassen von ungenutzten Bereichen von mindestens 10 bis maximal 20 Prozent bei jedem Nutzungsdurchgang als Mahd oder Inanspruchnahme der Öko-Regelung 1d (gemäß § 20 Absatz 1 [GAPDZG](../../laws/germany/gapdzg.md)) (Altgrasstreifen oder -flächen in Dauergrünland) auf diesem Bruttoschlag sowie
   - **g)** ortsfeste Durchführung der Maßnahme.
     - Sonstiges:
     - Bei einer Beweidung ist das Belassen von ungenutzten Bereichen von maximal 20 Prozent der Förderfläche optional möglich.
@@ -386,7 +386,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **d)** Nutzung nur durch eine den standörtlichen Bedingungen angepasste Mahd mit Beräumung und Abtransport des Mähgutes und/oder Beweidung mindestens einmal jährlich,
   - **e)** kein Einsatz von Düngemitteln; Ausnahmen nur nach Genehmigung der Bewilligungsbehörde im Einvernehmen mit der Naturschutzfachbehörde,
   - **f)** kein Einsatz von Pflanzenschutzmitteln, abweichend davon kann die Bewilligungsbehörde im Einvernehmen mit der Naturschutzfachbehörde die Bekämpfung großblättriger Ampferarten und ausbreitungsstarker Neophyten mit chemisch-synthetischen Pflanzenschutzmitteln im Einzelfall auf Antrag zulassen,
-  - **g)** Belassen von ungenutzten Bereichen von mindestens 10 bis maximal 20 Prozent bei jedem Nutzungsdurchgang als Mahd oder Inanspruchnahme der Öko-Regelung 1d (gemäß § 20 Absatz 1 [GAPDZG](https://www.revosax.sachsen.de/federal_laws/1149/redirect)) (Altgrasstreifen oder -flächen in Dauergrünland) auf diesem Bruttoschlag sowie
+  - **g)** Belassen von ungenutzten Bereichen von mindestens 10 bis maximal 20 Prozent bei jedem Nutzungsdurchgang als Mahd oder Inanspruchnahme der Öko-Regelung 1d (gemäß § 20 Absatz 1 [GAPDZG](../../laws/germany/gapdzg.md)) (Altgrasstreifen oder -flächen in Dauergrünland) auf diesem Bruttoschlag sowie
   - **h)** ortsfeste Durchführung der Maßnahme.
     - Sonstiges:
     - Bei einer Beweidung ist das Belassen von ungenutzten Bereichen von maximal 20 Prozent der Förderfläche optional möglich.
@@ -443,7 +443,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **g)** kein Einsatz von N-Düngemitteln,
   - **h)** kein Einsatz von Pflanzenschutzmitteln, abweichend davon kann die Bewilligungsbehörde im Einvernehmen mit der Naturschutzfachbehörde die Bekämpfung großblättriger Ampferarten und ausbreitungsstarker Neophyten mit chemisch-synthetischen Pflanzenschutzmitteln im Einzelfall auf Antrag zulassen,
   - **i)** keine Nach- und Übersaaten; Ausnahmen nur nach Genehmigung der Bewilligungsbehörde im Einvernehmen mit der Naturschutzfachbehörde,
-  - **j)** Belassen von ungenutzten Bereichen von mindestens 10 bis maximal 20 Prozent bei jedem Nutzungsdurchgang als Mahd oder Inanspruchnahme der Öko-Regelung 1d (gemäß § 20 Absatz 1 [GAPDZG](https://www.revosax.sachsen.de/federal_laws/1149/redirect)) (Altgrasstreifen oder -flächen in Dauergrünland) auf diesem Bruttoschlag sowie
+  - **j)** Belassen von ungenutzten Bereichen von mindestens 10 bis maximal 20 Prozent bei jedem Nutzungsdurchgang als Mahd oder Inanspruchnahme der Öko-Regelung 1d (gemäß § 20 Absatz 1 [GAPDZG](../../laws/germany/gapdzg.md)) (Altgrasstreifen oder -flächen in Dauergrünland) auf diesem Bruttoschlag sowie
   - **k)** ortsfeste Durchführung der Maßnahme.
     - Sonstiges:
     - Bei einer Beweidung ist das Belassen von ungenutzten Bereichen von maximal 20 Prozent der Förderfläche optional möglich.
@@ -470,7 +470,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **g)** kein Einsatz von N-Düngemitteln,
   - **h)** kein Einsatz von Pflanzenschutzmitteln, abweichend davon kann die Bewilligungsbehörde im Einvernehmen mit der Naturschutzfachbehörde die Bekämpfung großblättriger Ampferarten und ausbreitungsstarker Neophyten mit chemisch-synthetischen Pflanzenschutzmitteln im Einzelfall auf Antrag zulassen,
   - **i)** keine Nach- und Übersaaten; Ausnahmen nur nach Genehmigung der Bewilligungsbehörde im Einvernehmen mit der Naturschutzfachbehörde,
-  - **j)** Belassen von ungenutzten Bereichen von mindestens 10 bis maximal 20 Prozent bei jedem Nutzungsdurchgang als Mahd oder Inanspruchnahme der Öko-Regelung 1d (gemäß § 20 Absatz 1 [GAPDZG](https://www.revosax.sachsen.de/federal_laws/1149/redirect)) (Altgrasstreifen oder -flächen in Dauergrünland) auf diesem Bruttoschlag sowie
+  - **j)** Belassen von ungenutzten Bereichen von mindestens 10 bis maximal 20 Prozent bei jedem Nutzungsdurchgang als Mahd oder Inanspruchnahme der Öko-Regelung 1d (gemäß § 20 Absatz 1 [GAPDZG](../../laws/germany/gapdzg.md)) (Altgrasstreifen oder -flächen in Dauergrünland) auf diesem Bruttoschlag sowie
   - **k)** ortsfeste Durchführung der Maßnahme.
     - Sonstiges:
     - Bei einer Beweidung ist das Belassen von ungenutzten Bereichen von maximal 20 Prozent der Förderfläche optional möglich.
@@ -489,7 +489,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **h)** kein Einsatz von Pflanzenschutzmitteln, abweichend davon kann die Bewilligungsbehörde im Einvernehmen mit der Naturschutzfachbehörde die Bekämpfung großblättriger Ampferarten und ausbreitungsstarker Neophyten mit chemisch-synthetischen Pflanzenschutzmitteln im Einzelfall auf Antrag zulassen,
   - **i)** keine Nach- und Übersaaten; Ausnahmen nur nach Genehmigung der Bewilligungsbehörde im Einvernehmen mit der Naturschutzfachbehörde,
   - **j)** Vorweide nur nach Genehmigung der Bewilligungsbehörde im Einvernehmen mit der Naturschutzfachbehörde,
-  - **k)** Belassen von ungenutzten Bereichen von mindestens 10 bis maximal 20 Prozent bei jedem Nutzungsdurchgang als Mahd oder Inanspruchnahme der Öko-Regelung 1d (gemäß § 20 Absatz 1 [GAPDZG](https://www.revosax.sachsen.de/federal_laws/1149/redirect)) (Altgrasstreifen oder -flächen in Dauergrünland) auf diesem Bruttoschlag sowie
+  - **k)** Belassen von ungenutzten Bereichen von mindestens 10 bis maximal 20 Prozent bei jedem Nutzungsdurchgang als Mahd oder Inanspruchnahme der Öko-Regelung 1d (gemäß § 20 Absatz 1 [GAPDZG](../../laws/germany/gapdzg.md)) (Altgrasstreifen oder -flächen in Dauergrünland) auf diesem Bruttoschlag sowie
   - **l)** ortsfeste Durchführung der Maßnahme.
     - Sonstiges:
     - Bei einer Beweidung ist das Belassen von ungenutzten Bereichen von maximal 20 Prozent der Förderfläche optional möglich.
@@ -508,7 +508,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **h)** kein Einsatz von Pflanzenschutzmitteln, abweichend davon kann die Bewilligungsbehörde im Einvernehmen mit der Naturschutzfachbehörde die Bekämpfung großblättriger Ampferarten und ausbreitungsstarker Neophyten mit chemisch-synthetischen Pflanzenschutzmitteln im Einzelfall auf Antrag zulassen,
   - **i)** keine Nach- und Übersaaten, Ausnahmen nur nach Genehmigung der Bewilligungsbehörde im Einvernehmen mit der Naturschutzfachbehörde,
   - **j)** Vorweide nur nach Genehmigung der Bewilligungsbehörde im Einvernehmen mit der Naturschutzfachbehörde,
-  - **k)** Belassen von ungenutzten Bereichen von mindestens 10 bis maximal 20 Prozent bei jedem Nutzungsdurchgang als Mahd oder Inanspruchnahme der Öko-Regelung 1d (gemäß § 20 Absatz 1 [GAPDZG](https://www.revosax.sachsen.de/federal_laws/1149/redirect)) (Altgrasstreifen oder -flächen in Dauergrünland) auf diesem Bruttoschlag sowie
+  - **k)** Belassen von ungenutzten Bereichen von mindestens 10 bis maximal 20 Prozent bei jedem Nutzungsdurchgang als Mahd oder Inanspruchnahme der Öko-Regelung 1d (gemäß § 20 Absatz 1 [GAPDZG](../../laws/germany/gapdzg.md)) (Altgrasstreifen oder -flächen in Dauergrünland) auf diesem Bruttoschlag sowie
   - **l)** ortsfeste Durchführung der Maßnahme.
     - Sonstiges:
     - Bei einer Beweidung ist das Belassen von ungenutzten Bereichen von maximal 20 Prozent der Förderfläche optional möglich.
@@ -527,7 +527,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **f)** kein Einsatz von Pflanzenschutzmitteln, abweichend davon kann die Bewilligungsbehörde im Einvernehmen mit der Naturschutzfachbehörde die Bekämpfung großblättriger Ampferarten und ausbreitungsstarker Neophyten mit chemisch-synthetischen Pflanzenschutzmitteln im Einzelfall auf Antrag zulassen,
   - **g)** keine Nach- und Übersaaten, Ausnahmen nur nach Genehmigung der Bewilligungsbehörde im Einvernehmen mit der Naturschutzfachbehörde möglich,
   - **h)** Vorweide nur nach Genehmigung der Bewilligungsbehörde im Einvernehmen mit der Naturschutzfachbehörde,
-  - **i)** Belassen von ungenutzten Bereichen von mindestens 10 bis maximal 20 Prozent bei jedem Nutzungsdurchgang als Mahd oder Inanspruchnahme der Öko-Regelung 1d (gemäß § 20 Absatz 1 [GAPDZG](https://www.revosax.sachsen.de/federal_laws/1149/redirect)) (Altgrasstreifen oder -flächen in Dauergrünland) auf diesem Bruttoschlag sowie
+  - **i)** Belassen von ungenutzten Bereichen von mindestens 10 bis maximal 20 Prozent bei jedem Nutzungsdurchgang als Mahd oder Inanspruchnahme der Öko-Regelung 1d (gemäß § 20 Absatz 1 [GAPDZG](../../laws/germany/gapdzg.md)) (Altgrasstreifen oder -flächen in Dauergrünland) auf diesem Bruttoschlag sowie
   - **j)** ortsfeste Durchführung der Maßnahme.
     - Sonstiges:
     - Bei einer Beweidung ist das Belassen von ungenutzten Bereichen von maximal 20 Prozent der Förderfläche optional möglich.
@@ -549,7 +549,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **g)** kein Einsatz von N-Düngemitteln; Ausnahmen nur nach Genehmigung der Bewilligungsbehörde im Einvernehmen mit der Naturschutzfachbehörde,
   - **h)** kein Einsatz von Pflanzenschutzmitteln, abweichend davon kann die Bewilligungsbehörde im Einvernehmen mit der Naturschutzfachbehörde die Bekämpfung großblättriger Ampferarten und ausbreitungsstarker Neophyten mit chemisch-synthetischen Pflanzenschutzmitteln im Einzelfall auf Antrag zulassen,
   - **i)** keine Nach- und Übersaaten, Ausnahmen nur nach Genehmigung der Bewilligungsbehörde im Einvernehmen mit der Naturschutzfachbehörde,
-  - **j)** Belassen von ungenutzten Bereichen von mindestens 10 bis maximal 20 Prozent bei jedem Nutzungsdurchgang als Mahd oder Inanspruchnahme der Öko-Regelung 1d (gemäß § 20 Absatz 1 [GAPDZG](https://www.revosax.sachsen.de/federal_laws/1149/redirect)) (Altgrasstreifen oder -flächen in Dauergrünland) auf diesem Bruttoschlag sowie
+  - **j)** Belassen von ungenutzten Bereichen von mindestens 10 bis maximal 20 Prozent bei jedem Nutzungsdurchgang als Mahd oder Inanspruchnahme der Öko-Regelung 1d (gemäß § 20 Absatz 1 [GAPDZG](../../laws/germany/gapdzg.md)) (Altgrasstreifen oder -flächen in Dauergrünland) auf diesem Bruttoschlag sowie
   - **k)** ortsfeste Durchführung der Maßnahme.
     - Sonstiges:
     - Bei einer Beweidung ist das Belassen von ungenutzten Bereichen von maximal 20 Prozent der Förderfläche optional möglich.
@@ -566,7 +566,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **f)** kein Einsatz von N-Düngemitteln, Ausnahmen nur nach Genehmigung der Bewilligungsbehörde im Einvernehmen mit der Naturschutzfachbehörde,
   - **g)** kein Einsatz von Pflanzenschutzmitteln, abweichend davon kann die Bewilligungsbehörde im Einvernehmen mit der Naturschutzfachbehörde die Bekämpfung großblättriger Ampferarten und ausbreitungsstarker Neophyten mit chemisch-synthetischen Pflanzenschutzmitteln im Einzelfall auf Antrag zulassen,
   - **h)** keine Nach- und Übersaaten, Ausnahmen nur nach Genehmigung der Bewilligungsbehörde im Einvernehmen mit der Naturschutzfachbehörde,
-  - **i)** Belassen von ungenutzten Bereichen von mindestens 10 bis maximal 20 Prozent bei jedem Nutzungsdurchgang als Mahd oder Inanspruchnahme der Öko-Regelung 1d (gemäß § 20 Absatz 1 [GAPDZG](https://www.revosax.sachsen.de/federal_laws/1149/redirect)) (Altgrasstreifen oder -flächen in Dauergrünland) auf diesem Bruttoschlag sowie
+  - **i)** Belassen von ungenutzten Bereichen von mindestens 10 bis maximal 20 Prozent bei jedem Nutzungsdurchgang als Mahd oder Inanspruchnahme der Öko-Regelung 1d (gemäß § 20 Absatz 1 [GAPDZG](../../laws/germany/gapdzg.md)) (Altgrasstreifen oder -flächen in Dauergrünland) auf diesem Bruttoschlag sowie
   - **j)** ortsfeste Durchführung der Maßnahme im Verpflichtungszeitraum.
     - Sonstiges:
     - Bei einer Beweidung ist das Belassen von ungenutzten Bereichen von maximal 20 Prozent der Förderfläche optional möglich.
@@ -582,7 +582,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **e)** kein Einsatz von N-Düngemitteln,
   - **f)** kein Einsatz von Pflanzenschutzmitteln, abweichend davon kann die Bewilligungsbehörde im Einvernehmen mit der Naturschutzfachbehörde die Bekämpfung großblättriger Ampferarten und ausbreitungsstarker Neophyten mit chemisch-synthetischen Pflanzenschutzmitteln im Einzelfall auf Antrag zulassen,
   - **g)** keine Nach- und Übersaaten; Ausnahmen nur nach Genehmigung der Bewilligungsbehörde im Einvernehmen mit der Naturschutzfachbehörde,
-  - **h)** Belassen von ungenutzten Bereichen von mindestens 10 bis maximal 20 Prozent bei jedem Nutzungsdurchgang als Mahd oder Inanspruchnahme der Öko-Regelung 1d (gemäß § 20 Absatz 1 [GAPDZG](https://www.revosax.sachsen.de/federal_laws/1149/redirect)) (Altgrasstreifen oder -flächen in Dauergrünland) auf diesem Bruttoschlag sowie
+  - **h)** Belassen von ungenutzten Bereichen von mindestens 10 bis maximal 20 Prozent bei jedem Nutzungsdurchgang als Mahd oder Inanspruchnahme der Öko-Regelung 1d (gemäß § 20 Absatz 1 [GAPDZG](../../laws/germany/gapdzg.md)) (Altgrasstreifen oder -flächen in Dauergrünland) auf diesem Bruttoschlag sowie
   - **i)** ortsfeste Durchführung der Maßnahme.
     - Sonstiges:
     - Bei einer Beweidung ist das Belassen von ungenutzten Bereichen von maximal 20 Prozent der Förderfläche optional möglich.
@@ -615,7 +615,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **b)** Förderung erfolgt nur auf Flächen, die in der Förderkulisse Grünland liegen und
     - folgende Förderverpflichtungen müssen von den Begünstigten eingehalten werden:
   - **c)** Anlage eines zwei bis zehn Meter breiten Sukzessionsstreifens auf Grünlandflächen, die direkt an berichtspflichtigen Gewässern zur Umsetzung der WRRL (WRRL-Berichtsgewässernetz) auf beihilfefähigen Flächen gemäß Förderkulisse angrenzen,
-  - **d)** Entwicklung einer natürlichen bachbegleitenden Vegetation als relevantes Landschaftselement „Hecken“ im Sinne von § 23 Absatz 1 Nummer 1 [GAPKondV](https://www.revosax.sachsen.de/federal_laws/1145/redirect) bis zum Ende des Verpflichtungszeitraumes,
+  - **d)** Entwicklung einer natürlichen bachbegleitenden Vegetation als relevantes Landschaftselement „Hecken“ im Sinne von § 23 Absatz 1 Nummer 1 [GAPKondV](../../regulations/germany/gapkondv.md) bis zum Ende des Verpflichtungszeitraumes,
   - **e)** kein Einsatz von Düngemitteln und Pflanzenschutzmitteln,
   - **f)** im Falle des Vorhandenseins von Ufervegetation ist zwischen den bestehenden Gehölzen und dem Sukzessionsstreifen ein sicht- und abgrenzbarer Streifen ohne Gehölzbewuchs von zirka einem Meter Breite freizuhalten sowie
   - **g)** ortsfeste Durchführung der Maßnahme.
@@ -629,7 +629,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **d)** kein Einsatz von Herbiziden oder Insektiziden sowie
   - **e)** ortsfeste Durchführung der Maßnahme.
     - Sonstiges:
-    - Die Fläche muss in einem Vorrang- oder Vorbehaltsgebiet „Waldmehrung“ entsprechend der aktuellen Regionalplanung oder in einem festgesetzten „Hochwasserentstehungsgebiet“ gemäß § 76 Absatz 1 Satz 2 des [Sächsischen Wassergesetzes](../../state-laws/germany/sn-12868-saechswg.md), in Verbindung mit § 78d Absatz 2 Satz 3 des [Wasserhaushaltsgesetzes](https://www.revosax.sachsen.de/federal_laws/438/redirect) vom 31. Juli 2009 (BGBl. I S. 2585), das zuletzt durch Artikel 7 des Gesetzes vom 22. Dezember 2023 (BGBl. 2023 I Nr. 409) geändert worden ist, in der jeweils geltenden Fassung, liegen.
+    - Die Fläche muss in einem Vorrang- oder Vorbehaltsgebiet „Waldmehrung“ entsprechend der aktuellen Regionalplanung oder in einem festgesetzten „Hochwasserentstehungsgebiet“ gemäß § 76 Absatz 1 Satz 2 des [Sächsischen Wassergesetzes](../../state-laws/germany/sn-12868-saechswg.md), in Verbindung mit § 78d Absatz 2 Satz 3 des [Wasserhaushaltsgesetzes](../../laws/germany/whg_2009.md) vom 31. Juli 2009 (BGBl. I S. 2585), das zuletzt durch Artikel 7 des Gesetzes vom 22. Dezember 2023 (BGBl. 2023 I Nr. 409) geändert worden ist, in der jeweils geltenden Fassung, liegen.
     - Die Maßnahme wird auf der Grundlage des Agrarrahmens erbracht. Die Europäische Kommission hat die Maßnahme per Beschluss vom 21.11.2024 in dem Verfahren SA.116256 (2024/N) zum Betreff „Sachsen: Entwicklung standortgerechter und klimaresilienter Mischwälder auf vormals als Ackerland (AL 14) bzw. Grünland (GL 10) genutzten Flächen nach einer Erstaufforstung“ genehmigt. Die jeweils einschlägige beihilferechtliche Identifikationsnummer ist im Bewilligungsbescheid anzugeben.
 
 ### V. Art und Umfang, Höhe der Zuwendung
@@ -655,10 +655,10 @@ generated_by: "pipeline/germany/saxony.py"
   - Zulässige Kombinationen von Maßnahmen dieser Förderrichtlinie sind unter https://www.lsnq.de/auk2023 veröffentlicht.
 
 - **1.2** Kombination mit weiteren Förderungen
-  - Maßnahmen nach dieser Förderrichtlinie können mit Maßnahmen anderer Förderrichtlinien sowie den Öko-Regelungen (ÖR) der 1. Säule (gemäß § 20 Absatz 1 [GAPDZG](https://www.revosax.sachsen.de/federal_laws/1149/redirect)) kombiniert werden.
+  - Maßnahmen nach dieser Förderrichtlinie können mit Maßnahmen anderer Förderrichtlinien sowie den Öko-Regelungen (ÖR) der 1. Säule (gemäß § 20 Absatz 1 [GAPDZG](../../laws/germany/gapdzg.md)) kombiniert werden.
 
 - **1.2.1** Kombination mit Öko-Regelungen der 1. Säule
-  - Zulässige Kombinationen von Maßnahmen dieser Förderrichtlinie mit Öko-Regelungen gemäß [GAPDZV](https://www.revosax.sachsen.de/federal_laws/1148/redirect) sind unter https://www.lsnq.de/auk2023 veröffentlicht.
+  - Zulässige Kombinationen von Maßnahmen dieser Förderrichtlinie mit Öko-Regelungen gemäß [GAPDZV](../../regulations/germany/gapdzv.md) sind unter https://www.lsnq.de/auk2023 veröffentlicht.
 
 - **1.2.2** Kombination mit Förderrichtlinie ÖBL/2023
   - Eine Kombination von Maßnahmen dieser [Förderrichtlinie mit einer Bewirtschaftung nach der Förderrichtlinie Ökologischer/Biologischer Landbau](./sn-19908-foerderrichtlinie-oekologischer-biologischer-landbau.md) vom 4. Oktober 2022 (SächsABl. 2023, S. 334), die zuletzt durch die Richtlinie vom 6. März 2025 (SächsABl. S. 356) geändert worden ist, enthalten in der Verwaltungsvorschrift vom 4. Dezember 2023 (SächsABl. SDr. S. S 315), in der jeweils geltenden Fassung, ist möglich. Zulässige Kombinationen von Maßnahmen dieser Förderrichtlinie mit Maßnahmen der Förderrichtlinie ÖBL/2023 sind unter https://www.lsnq.de/auk2023 veröffentlicht. Die Bemessung der Zuwendungen erfolgt in Abhängigkeit der Maßnahmen.
@@ -672,7 +672,7 @@ generated_by: "pipeline/germany/saxony.py"
   - Für die nach dieser Förderrichtlinie geförderten Flächen kann in der Regel zusätzlich eine Förderung nach der [Förderrichtlinie Ausgleichszulage](https://www.revosax.sachsen.de/vorschrift/16241) vom 22. Juni 2015 (SächsABl. SDr. S. S 308), die zuletzt durch die Richtlinie vom 10. März 2025 (SächsABl. S. 358) geändert worden ist, zuletzt enthalten in der Verwaltungsvorschrift vom 4. Dezember 2023 (SächsABl. SDr. S. S 315), in der jeweils geltenden Fassung, beziehungsweise deren Nachfolgerichtlinie gewährt werden. Einzelheiten können dem entsprechenden Merkblatt unter https://www.lsnq.de/azl entnommen werden.
 
 - **2.** Förderfähige Flächen
-  - Die Zuwendung wird für landwirtschaftliche Flächen, die der Definition gemäß § 4 Absatz 1 [GAPDZV](https://www.revosax.sachsen.de/federal_laws/1148/redirect) entsprechen, gewährt. Hierzu gehören auch angrenzende oder eingeschlossene Landschaftselemente (Bruttoschlag), die zum jeweiligen Antrag auf Direktzahlungen und Agrarförderung anzugeben sind.
+  - Die Zuwendung wird für landwirtschaftliche Flächen, die der Definition gemäß § 4 Absatz 1 [GAPDZV](../../regulations/germany/gapdzv.md) entsprechen, gewährt. Hierzu gehören auch angrenzende oder eingeschlossene Landschaftselemente (Bruttoschlag), die zum jeweiligen Antrag auf Direktzahlungen und Agrarförderung anzugeben sind.
 
 - **3.** Nicht förderfähige Flächen
   - Für nachfolgende Flächen werden keine Zuwendungen nach dieser Förderrichtlinie gewährt:
@@ -681,7 +681,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **c)** Flächen, die für Freizeit- oder Erholungszwecke oder zum Sport genutzt werden und hierfür eingerichtet sind oder in einem hierfür bestimmten Zustand erhalten werden, es sei denn, die Fläche wird außerhalb der Vegetationsperiode für den Wintersport genutzt,
   - **d)** Parkanlagen, Ziergärten,
   - **e)** Flächen auf Truppenübungsplätzen, soweit die Flächen vorrangig militärisch genutzt werden,
-  - **f)** Flächen, auf denen sich Anlagen zur Nutzung von solarer Strahlungsenergie befinden, es sei denn, die antragstellende Person weist nach, dass es sich um eine Agri-Photovoltaik-Anlage gemäß § 12 Absatz 5 [GAPDZV](https://www.revosax.sachsen.de/federal_laws/1148/redirect) handelt,
+  - **f)** Flächen, auf denen sich Anlagen zur Nutzung von solarer Strahlungsenergie befinden, es sei denn, die antragstellende Person weist nach, dass es sich um eine Agri-Photovoltaik-Anlage gemäß § 12 Absatz 5 [GAPDZV](../../regulations/germany/gapdzv.md) handelt,
   - **g)** Deponien vor Ablauf der Stilllegungsphase,
   - **h)** Betriebsgelände, Gewerbegebiete, allgemein der gewerblichen Nutzung dienende Flächen,
   - **i)** Kompensationsflächen entsprechend der bau- und naturschutzrechtlichen Eingriffsregelung und
@@ -722,9 +722,9 @@ generated_by: "pipeline/germany/saxony.py"
   - **a)** Maßgabe dieser Förderrichtlinie,
   - **b)** der [Sächsischen Haushaltsordnung](../../state-regulations/germany/sn-4270-saechsische-haushaltsordnung.md) in der Fassung der Bekanntmachung vom 10. April 2001 (SächsGVBl. S. 153), die zuletzt durch Artikel 1 des Gesetzes vom 27. Juni 2025 (­SächsGVBl. S. 285) geändert worden ist, insbesondere §§ 23, 44 und 44a,
   - **c)** der [Verwaltungsvorschriften des Sächsischen Staatsministeriums der Finanzen zur Sächsischen Haushaltsordnung](https://www.revosax.sachsen.de/vorschrift/1548) vom 27. Juni 2005 (SächsABl. SDr. S. S 226), die zuletzt durch die Verwaltungsvorschrift vom 22. November 2024 (SächsABl. S. 1434) geändert worden sind, zuletzt enthalten in der Verwaltungsvorschrift vom 1. Dezember 2023 (SächsABl. SDr. S. S 253),
-  - **d)** dem [Gesetz über die Gemeinschaftsaufgabe „Verbesserung der Agrarstruktur und des Küstenschutzes“](https://www.revosax.sachsen.de/federal_laws/489/redirect) ([GAK-Gesetz](https://www.revosax.sachsen.de/federal_laws/489/redirect)) in der Fassung der Bekanntmachung vom 21. Juli 1988 (BGBl. I S. 1055), das zuletzt durch Artikel 1 des Gesetzes vom 11. Oktober 2016 (BGBl. I S. 2231) geändert worden ist,
+  - **d)** dem [Gesetz über die Gemeinschaftsaufgabe „Verbesserung der Agrarstruktur und des Küstenschutzes“](../../laws/germany/agrstruktg.md) ([GAK-Gesetz](../../laws/germany/agrstruktg.md)) in der Fassung der Bekanntmachung vom 21. Juli 1988 (BGBl. I S. 1055), das zuletzt durch Artikel 1 des Gesetzes vom 11. Oktober 2016 (BGBl. I S. 2231) geändert worden ist,
   - **e)** dem Rahmenplan der Gemeinschaftsaufgabe „Verbesserung der Agrarstruktur und des Küstenschutzes“ (GAK-Rahmenplan),
-  - **f)** dem [Gesetz zur Regelung des Verwaltungsverfahrens- und des Verwaltungszustellungsrechts für den Freistaat Sachsen](../../state-laws/germany/sn-11377-saechsvwvfzg.md) vom 19. Mai 2010 (SächsGVBl. S. 142), das durch Artikel 8 des Gesetzes vom 31. Januar 2024 (SächsGVBl. S. 83) geändert worden ist, in Verbindung mit dem [Verwaltungsverfahrensgesetz](https://www.revosax.sachsen.de/federal_laws/429/redirect) in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das zuletzt durch Artikel 2 des Gesetzes vom 15. Juli 2024 (BGBl. 2024 I Nr. 236) geändert worden ist,
+  - **f)** dem [Gesetz zur Regelung des Verwaltungsverfahrens- und des Verwaltungszustellungsrechts für den Freistaat Sachsen](../../state-laws/germany/sn-11377-saechsvwvfzg.md) vom 19. Mai 2010 (SächsGVBl. S. 142), das durch Artikel 8 des Gesetzes vom 31. Januar 2024 (SächsGVBl. S. 83) geändert worden ist, in Verbindung mit dem [Verwaltungsverfahrensgesetz](../../laws/germany/vwvfg.md) in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das zuletzt durch Artikel 2 des Gesetzes vom 15. Juli 2024 (BGBl. 2024 I Nr. 236) geändert worden ist,
   - **g)** der Rahmenregelung der Europäischen Union für staatliche Beihilfen im Agrar- und Forstsektor und in ländlichen Gebieten (2022/C 485/01) (ABl. C 458 vom 21.12.2022, S. 1) – Agrarrahmen –
     - in den jeweils geltenden Fassungen.
 
@@ -753,7 +753,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### III. Begünstigte
 
-- **1.** Begünstigte im Sinne dieser Förderrichtlinie sind natürliche oder juristische Personen oder Vereinigungen sowie Zusammenschlüsse natürlicher oder juristischer Personen, unabhängig von der Rechtsform, die eine landwirtschaftliche Tätigkeit im Sinne von § 3 [GAPDZV](https://www.revosax.sachsen.de/federal_laws/1148/redirect) ausüben.
+- **1.** Begünstigte im Sinne dieser Förderrichtlinie sind natürliche oder juristische Personen oder Vereinigungen sowie Zusammenschlüsse natürlicher oder juristischer Personen, unabhängig von der Rechtsform, die eine landwirtschaftliche Tätigkeit im Sinne von § 3 [GAPDZV](../../regulations/germany/gapdzv.md) ausüben.
 
 - **2.** Die Zuwendungen dürfen nicht an Unternehmen gewährt werden, bei denen es sich um Unternehmen in Schwierigkeiten im Sinne von Randnummer 33 Absatz 63 des Agrarrahmens handelt oder die einer Rückforderungsanordnung aufgrund eines früheren Beschlusses der Kommission zur Feststellung der Unzulässigkeit einer Beihilfe und ihrer Unvereinbarkeit mit dem Binnenmarkt nicht nachgekommen sind.
 
@@ -845,7 +845,7 @@ generated_by: "pipeline/germany/saxony.py"
   - Eine Kombination der Maßnahmen der Biotoppflegemahd mit der Maßnahme GL 7 (Staffelmahd) nach Teil A dieser Förderrichtlinie ist mit Gewährung beider Zuwendungen möglich. Darüber hinaus sind Kombinationen mit Maßnahmen nach Teil A ausgeschlossen. Zulässige Kombinationen von Maßnahmen dieser Förderrichtlinie sind unter https://www.lsnq.de/auk2023 veröffentlicht.
 
 - **1.2** Kombination mit Öko-Regelungen der 1. Säule
-  - Eine Kombination der Maßnahmen der Biotoppflegemahd ist mit der Öko-Regelung 4 (Extensivierung DGL Gesamtbetrieb) und der Öko-Regelung 7 (Natura 2000) (gemäß § 20 Absatz 1 [GAPDZG](https://www.revosax.sachsen.de/federal_laws/1149/redirect)) bei Gewährung beider Zuwendungen möglich. Darüber hinaus sind Kombinationen mit den Öko-Regelungen ausgeschlossen. Zulässige Kombinationen sind unter https://www.lsnq.de/auk2023 veröffentlicht.
+  - Eine Kombination der Maßnahmen der Biotoppflegemahd ist mit der Öko-Regelung 4 (Extensivierung DGL Gesamtbetrieb) und der Öko-Regelung 7 (Natura 2000) (gemäß § 20 Absatz 1 [GAPDZG](../../laws/germany/gapdzg.md)) bei Gewährung beider Zuwendungen möglich. Darüber hinaus sind Kombinationen mit den Öko-Regelungen ausgeschlossen. Zulässige Kombinationen sind unter https://www.lsnq.de/auk2023 veröffentlicht.
 
 - **1.3** Kombination mit Förderrichtlinie ÖBL/2023
   - Die Maßnahmen der Biotoppflegemahd sind mit der Förderrichtlinie ÖBL/2023 kombinierbar. Die Zuwendung für die Biotoppflegemahd wird um den Betrag für die Zuwendung der Maßnahme ÖBL B 2GL nach der Förderrichtlinie ÖBL/2023 gekürzt.
@@ -857,7 +857,7 @@ generated_by: "pipeline/germany/saxony.py"
   - Ab 1. Januar 2026 kann für die nach dieser Förderrichtlinie geförderten Flächen in der Regel zusätzlich eine Förderung nach der Nachfolgerichtlinie zur Förderrichtlinie Ausgleichszulage (AZL/2015) in der jeweils geltenden Fassung gewährt werden. Einzelheiten können dem entsprechenden Merkblatt unter  https://www.lsnq.de/azl  entnommen werden
 
 - **2.** Förderfähige Flächen
-  - Die Zuwendung wird für landwirtschaftliche Flächen, die der Definition gemäß § 4 Absatz 1 der [GAPDZV](https://www.revosax.sachsen.de/federal_laws/1148/redirect) entsprechen, gewährt. Hierzu gehören auch angrenzende oder eingeschlossene Landschaftselemente (Bruttoschlag), die zum jeweiligen Antrag auf Direktzahlungen und Agrarförderung anzugeben sind.
+  - Die Zuwendung wird für landwirtschaftliche Flächen, die der Definition gemäß § 4 Absatz 1 der [GAPDZV](../../regulations/germany/gapdzv.md) entsprechen, gewährt. Hierzu gehören auch angrenzende oder eingeschlossene Landschaftselemente (Bruttoschlag), die zum jeweiligen Antrag auf Direktzahlungen und Agrarförderung anzugeben sind.
 
 - **3.** Nicht förderfähige Flächen
   - Für nachfolgende Flächen werden keine Zuwendungen nach dieser Förderrichtlinie gewährt:
@@ -906,9 +906,9 @@ generated_by: "pipeline/germany/saxony.py"
   - **a)** Maßgabe dieser Förderrichtlinie,
   - **b)** der [Sächsischen Haushaltsordnung](../../state-regulations/germany/sn-4270-saechsische-haushaltsordnung.md) in der Fassung der Bekanntmachung vom 10. April 2001 (SächsGVBl. S. 153), die zuletzt durch Artikel 1 des Gesetzes vom 27. Juni 2025 (­SächsGVBl. S. 285) geändert worden ist, insbesondere §§ 23, 44 und 44a,
   - **c)** der [Verwaltungsvorschriften des Sächsischen Staatsministeriums der Finanzen zur Sächsischen Haushaltsordnung](https://www.revosax.sachsen.de/vorschrift/1548#p44) vom 27. Juni 2005 (SächsABl. SDr. S. S 226), die zuletzt durch die Verwaltungsvorschrift vom 22. November 2024 (SächsABl. S. 1434) geändert worden sind, zuletzt enthalten in der Verwaltungsvorschrift vom 1. Dezember 2023 (SächsABl. SDr. S. S 253),
-  - **d)** dem [Gesetz über die Gemeinschaftsaufgabe „Verbesserung der Agrarstruktur und des Küstenschutzes“](https://www.revosax.sachsen.de/federal_laws/489/redirect) in der Fassung der Bekanntmachung vom 21. Juli 1988 (BGBl. I S. 1055), das zuletzt durch Artikel 1 des Gesetzes vom 11. Oktober 2016 (BGBl. I S. 2231) geändert worden ist,
+  - **d)** dem [Gesetz über die Gemeinschaftsaufgabe „Verbesserung der Agrarstruktur und des Küstenschutzes“](../../laws/germany/agrstruktg.md) in der Fassung der Bekanntmachung vom 21. Juli 1988 (BGBl. I S. 1055), das zuletzt durch Artikel 1 des Gesetzes vom 11. Oktober 2016 (BGBl. I S. 2231) geändert worden ist,
   - **e)** dem Rahmenplan der Gemeinschaftsaufgabe „Verbesserung der Agrarstruktur und des Küstenschutzes“ (GAK-Rahmenplan),
-  - **f)** dem [Gesetz zur Regelung des Verwaltungsverfahrens- und des Verwaltungszustellungsrechts für den Freistaat Sachsen](../../state-laws/germany/sn-11377-saechsvwvfzg.md) vom 19. Mai 2010 (SächsGVBl. S. 142), das durch Artikel 8 des Gesetzes vom 31. Januar 2024 (SächsGVBl. S. 83) geändert worden ist, in Verbindung mit dem [Verwaltungsverfahrensgesetz](https://www.revosax.sachsen.de/federal_laws/429/redirect) in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das zuletzt durch Artikel 2 des Gesetzes vom 15. Juli 2024 (BGBl. 2024 I Nr. 236) geändert worden ist,
+  - **f)** dem [Gesetz zur Regelung des Verwaltungsverfahrens- und des Verwaltungszustellungsrechts für den Freistaat Sachsen](../../state-laws/germany/sn-11377-saechsvwvfzg.md) vom 19. Mai 2010 (SächsGVBl. S. 142), das durch Artikel 8 des Gesetzes vom 31. Januar 2024 (SächsGVBl. S. 83) geändert worden ist, in Verbindung mit dem [Verwaltungsverfahrensgesetz](../../laws/germany/vwvfg.md) in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das zuletzt durch Artikel 2 des Gesetzes vom 15. Juli 2024 (BGBl. 2024 I Nr. 236) geändert worden ist,
   - **g)** der Rahmenregelung der Europäischen Union für staatliche Beihilfen im Agrar- und Forstsektor und in ländlichen Gebieten (2022/C 485/01) (ABl. C 458 vom 21.12.2022, S. 1) – Agrarrahmen –
     - in den jeweils geltenden Fassungen.
 
@@ -918,11 +918,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### II. Gegenstand der Förderung/des Erschwernisausgleichs
 
-- Förder-/ausgleichsfähig ist der in § 4 Absatz 1 der [Pflanzenschutz-Anwendungsverordnung](https://www.revosax.sachsen.de/federal_laws/309/redirect) vom 10. November 1992 (BGBl. I S. 1887), die zuletzt durch Artikel 3 der Verordnung vom 24. Juni 2024 (BGBl. 2024 I Nr. 216) geändert worden ist, in der jeweils geltenden Fassung festgelegte Verzicht auf die Anwendung bestimmter Pflanzenschutzmittel in Naturschutzgebieten, Nationalparks, Nationalen Naturmonumenten, Naturdenkmälern und gesetzlich geschützten Biotopen im Sinne des § 30 des [Bundesnaturschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/860/redirect) vom 29. Juli 2009 (BGBl. I S. 2542), das zuletzt durch Artikel 48 des Gesetzes vom 23. Oktober 2024 (BGBl. 2024 I Nr. 323) geändert worden ist.
+- Förder-/ausgleichsfähig ist der in § 4 Absatz 1 der [Pflanzenschutz-Anwendungsverordnung](../../regulations/germany/pflschanwv_1992.md) vom 10. November 1992 (BGBl. I S. 1887), die zuletzt durch Artikel 3 der Verordnung vom 24. Juni 2024 (BGBl. 2024 I Nr. 216) geändert worden ist, in der jeweils geltenden Fassung festgelegte Verzicht auf die Anwendung bestimmter Pflanzenschutzmittel in Naturschutzgebieten, Nationalparks, Nationalen Naturmonumenten, Naturdenkmälern und gesetzlich geschützten Biotopen im Sinne des § 30 des [Bundesnaturschutzgesetzes](../../laws/germany/bnatschg_2009.md) vom 29. Juli 2009 (BGBl. I S. 2542), das zuletzt durch Artikel 48 des Gesetzes vom 23. Oktober 2024 (BGBl. 2024 I Nr. 323) geändert worden ist.
 
 ### III. Begünstigte
 
-- **1.** Begünstigte im Sinne dieser Förderrichtlinie sind natürliche oder juristische Personen oder Vereinigungen sowie Zusammenschlüsse natürlicher oder juristischer Personen, unabhängig von der Rechtsform, die eine landwirtschaftliche Tätigkeit im Sinne von § 3 der [GAP-Direktzahlungen-Verordnung](https://www.revosax.sachsen.de/federal_laws/1148/redirect) ausüben.
+- **1.** Begünstigte im Sinne dieser Förderrichtlinie sind natürliche oder juristische Personen oder Vereinigungen sowie Zusammenschlüsse natürlicher oder juristischer Personen, unabhängig von der Rechtsform, die eine landwirtschaftliche Tätigkeit im Sinne von § 3 der [GAP-Direktzahlungen-Verordnung](../../regulations/germany/gapdzv.md) ausüben.
 
 - **2.** Die Zuwendungen dürfen nicht an Unternehmen gewährt werden, bei denen es sich um Unternehmen in Schwierigkeiten im Sinne von Randnummer 33 Absatz 63 des Agrarrahmens handelt oder die einer Rückforderungsanordnung aufgrund eines früheren Beschlusses der Kommission zur Feststellung der Unzulässigkeit einer Beihilfe und ihrer Unvereinbarkeit mit dem Binnenmarkt nicht nachgekommen sind.
 
@@ -931,10 +931,10 @@ generated_by: "pipeline/germany/saxony.py"
 - **1.** Allgemeine Fördervoraussetzungen
   - **a)** Mindestschlaggröße: 0,1000 ha.
   - **b)** Die zur Förderung nach dieser Förderrichtlinie beantragten Flächen müssen im Gebiet des Freistaates Sachsen und in einem Feldblock des für Sachsen geltenden Landwirtschaftlichen Flächeninformationssystems (LPIS) liegen.
-  - **c)** Die Förderung erfolgt in Naturschutzgebieten, im Nationalpark, im Nationalen Naturmonument, in Naturdenkmälern und geschützten Biotopen im Sinne des § 30 des [Bundesnaturschutzgesetzes](https://www.revosax.sachsen.de/federal_laws/860/redirect), ausgenommen Trockenmauern im Weinbau. Die Förderung erfolgt nur für Flächen der entsprechend zulässigen Bodennutzungskategorie.
+  - **c)** Die Förderung erfolgt in Naturschutzgebieten, im Nationalpark, im Nationalen Naturmonument, in Naturdenkmälern und geschützten Biotopen im Sinne des § 30 des [Bundesnaturschutzgesetzes](../../laws/germany/bnatschg_2009.md), ausgenommen Trockenmauern im Weinbau. Die Förderung erfolgt nur für Flächen der entsprechend zulässigen Bodennutzungskategorie.
 
 - **2.** Allgemeine Förderverpflichtungen
-  - Die Begünstigten haben die Vorgaben und Einsatzverbote zur Pflanzenschutzmittelanwendung aufgrund des § 4 Absatz 1 der [Pflanzenschutz-Anwendungsverordnung](https://www.revosax.sachsen.de/federal_laws/309/redirect) in der jeweils geltenden Fassung auf den beantragten Flächen jährlich vollständig ohne Ausnahmen einzuhalten.
+  - Die Begünstigten haben die Vorgaben und Einsatzverbote zur Pflanzenschutzmittelanwendung aufgrund des § 4 Absatz 1 der [Pflanzenschutz-Anwendungsverordnung](../../regulations/germany/pflschanwv_1992.md) in der jeweils geltenden Fassung auf den beantragten Flächen jährlich vollständig ohne Ausnahmen einzuhalten.
 
 ### V. Art und Umfang, Höhe der Zuwendung
 
@@ -961,7 +961,7 @@ generated_by: "pipeline/germany/saxony.py"
   - Eine Kombination der Förderung des Erschwernisausgleichs mit den Maßnahmen AL 6a (Naturschutzgerechte Ackerbewirtschaftung für wildkrautreiche Äcker), AL 6b (Naturschutzgerechte Ackerbewirtschaftung für Vögel der Feldflur) und AL 7 (Artenreiche Ackerrandstreifen) nach Teil A dieser Förderrichtlinie ist mit um den Betrag des Erschwernisausgleichs reduzierter Zuwendung möglich. Darüber hinaus sind Kombinationen mit Maßnahmen nach Teil A und B ausgeschlossen. Zulässige Kombinationen von Maßnahmen dieser Förderrichtlinie sind unter https://www.lsnq.de/auk2023 veröffentlicht.
 
 - **2.** Kombination mit Öko-Regelungen der 1. Säule
-  - Eine Kombination der Förderung des Erschwernisausgleichs ist mit der Öko-Regelung 2 (Anbau vielfältiger Kulturen) und der Öko-Regelung 7 (Natura 2000) gemäß § 20 Absatz 1 [des GAP-Direktzahlungen-Gesetzes](https://www.revosax.sachsen.de/federal_laws/1149/redirect) bei Gewährung beider Zuwendungen möglich. Darüber hinaus sind Kombinationen mit den Öko-Regelungen ausgeschlossen. Zulässige Kombinationen sind unter https://www.lsnq.de/auk2023 veröffentlicht.
+  - Eine Kombination der Förderung des Erschwernisausgleichs ist mit der Öko-Regelung 2 (Anbau vielfältiger Kulturen) und der Öko-Regelung 7 (Natura 2000) gemäß § 20 Absatz 1 [des GAP-Direktzahlungen-Gesetzes](../../laws/germany/gapdzg.md) bei Gewährung beider Zuwendungen möglich. Darüber hinaus sind Kombinationen mit den Öko-Regelungen ausgeschlossen. Zulässige Kombinationen sind unter https://www.lsnq.de/auk2023 veröffentlicht.
 
 - **3.** Kombination mit [Förderrichtlinie ÖBL/2023](./sn-19908-foerderrichtlinie-oekologischer-biologischer-landbau.md)
   - Die Förderung des Erschwernisausgleichs und nach der [Förderrichtlinie ÖBL/2023](./sn-19908-foerderrichtlinie-oekologischer-biologischer-landbau.md) für die selbe Fläche ist ausgeschlossen.
@@ -973,7 +973,7 @@ generated_by: "pipeline/germany/saxony.py"
   - Eine Kombination der Förderung des Erschwernisausgleichs mit Maßnahmen der [Förderrichtlinie AZL/2015](https://www.revosax.sachsen.de/vorschrift/16241) ist zulässig.
 
 - **6.** Förderfähige Flächen
-  - Die Zuwendung wird für landwirtschaftliche Flächen, die der Definition gemäß § 4 Absatz 1 der [GAP-Direktzahlungen-Verordnung](https://www.revosax.sachsen.de/federal_laws/1148/redirect) entsprechen, gewährt. Hierzu gehören auch angrenzende oder eingeschlossene Landschaftselemente (Bruttoschlag), die zum jeweiligen Antrag auf Direktzahlungen und Agrarförderung anzugeben sind.
+  - Die Zuwendung wird für landwirtschaftliche Flächen, die der Definition gemäß § 4 Absatz 1 der [GAP-Direktzahlungen-Verordnung](../../regulations/germany/gapdzv.md) entsprechen, gewährt. Hierzu gehören auch angrenzende oder eingeschlossene Landschaftselemente (Bruttoschlag), die zum jeweiligen Antrag auf Direktzahlungen und Agrarförderung anzugeben sind.
 
 - **7.** Nicht förderfähige Flächen
   - Für nachfolgende Flächen werden keine Zuwendungen nach dieser Förderrichtlinie gewährt:
@@ -987,7 +987,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **h)** Betriebsgelände, Gewerbegebiete, allgemein der gewerblichen Nutzung dienende Flächen,
   - **i)** Kompensationsflächen entsprechend der bau- und naturschutzrechtlichen Eingriffsregelung,
   - **j)** Deiche, es sei denn, dass eine der Maßnahme konforme Bewirtschaftung uneingeschränkt möglich ist und
-  - **k)** Flächen, für die im Antragsjahr eine Ausnahme nach § 4 Absatz 2 der [Pflanzenschutz-Anwendungsverordnung](https://www.revosax.sachsen.de/federal_laws/309/redirect) zugelassen wird.
+  - **k)** Flächen, für die im Antragsjahr eine Ausnahme nach § 4 Absatz 2 der [Pflanzenschutz-Anwendungsverordnung](../../regulations/germany/pflschanwv_1992.md) zugelassen wird.
 
 - **8.** Transparenz
   - Die beihilferechtlichen Transparenzverpflichtungen erfordern bei Überschreiten des einschlägigen Schwellenwertes des Agrarrahmens eine Veröffentlichung von Einzelbeihilfen in der öffentlichen Beihilfetransparenzdatenbank (TAM).
@@ -1044,12 +1044,12 @@ generated_by: "pipeline/germany/saxony.py"
     - Die Feststellung der förderfähigen Flächen erfolgt im Rahmen des InVeKoS.
 
 - **4.** Ablehnung, Kürzung, Sanktionierung, Rückforderung und Verzinsung
-  - Es gelten die Vorschriften der Europäischen Union zu Ablehnungen, Rücknahmen und Sanktionen, insbesondere der Artikel 57, 59, 62, 84 f. und 88 f. der Verordnung (EU) 2021/2116 und die Artikel 7 ff. der delegierten Verordnung (EU) 2022/1172 sowie die nationalen Umsetzungsregelungen und § 1 [Gesetz zur Regelung des Verwaltungsverfahrens- und des Verwaltungszustellungsrechts für den Freistaat Sachsen](https://www.revosax.sachsen.de/vorschrift/11377#p1) in Verbindung mit den §§ 48 und 49 des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect) in der jeweils geltenden Fassung.
+  - Es gelten die Vorschriften der Europäischen Union zu Ablehnungen, Rücknahmen und Sanktionen, insbesondere der Artikel 57, 59, 62, 84 f. und 88 f. der Verordnung (EU) 2021/2116 und die Artikel 7 ff. der delegierten Verordnung (EU) 2022/1172 sowie die nationalen Umsetzungsregelungen und § 1 [Gesetz zur Regelung des Verwaltungsverfahrens- und des Verwaltungszustellungsrechts für den Freistaat Sachsen](https://www.revosax.sachsen.de/vorschrift/11377#p1) in Verbindung mit den §§ 48 und 49 des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md) in der jeweils geltenden Fassung.
   - Stellt die Bewilligungsbehörde fest, dass die Begünstigten nicht alle Flächen gemäß Artikel 8 der Durchführungsverordnung (EU) 2022/1173 angegeben haben oder liegen Übererklärungen vor, wird entsprechend §§ 43 und 44 f. GAPInVeKoSV die Auszahlung ganz oder teilweise abgelehnt oder die Förderung ganz oder teilweise zurückgenommen.
-  - Stellt die Bewilligungsbehörde fest, dass andere Fördervoraussetzungen oder Förderverpflichtungen als Größe der Fläche nicht erfüllt sind, wird auf der Grundlage des Artikels 57 Absatz 1 der Verordnung (EU) 2021/2116 die Auszahlung abgelehnt oder die Förderung ganz oder teilweise gemäß § 1 [SächsVwVfZG](https://www.revosax.sachsen.de/vorschrift/11377#p1) in Verbindung mit §§ 48 und 49 des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect) zurückgenommen. Dabei sind nach Artikel 59 Absatz 5 Unterabsatz 1 der Verordnung (EU) 2021/2116 Schwere, Ausmaß, Dauer und Häufigkeit des Verstoßes zu berücksichtigen.
-  - Ein Verstoß gegen die Grundanforderungen an die Betriebsführung (GAB) gemäß Unionsrecht und die auf nationaler Ebene aufgestellten Standards für die Erhaltung von Flächen in gutem landwirtschaftlichen und ökologischen Zustand (GLÖZ) nach Artikel 12 Absatz 1 und Artikel 13 in Verbindung mit Anhang III der Verordnung (EU) 2021/2115 oder gegen die Anforderungen bezüglich geltender Arbeits- und Beschäftigungsbedingungen oder Arbeitgeberverpflichtungen nach Artikel 14 Absatz 1 in Verbindung mit Anhang IV der Verordnung (EU) 2021/2115 aufgrund einer unmittelbar der begünstigten Person anzulastenden Handlung oder Unterlassung führt nach den Artikeln 12 Absatz 2 bzw. Artikel 14 Absatz 3 der Verordnung (EU) 2021/2115, den Artikeln 83 ff. sowie 87 ff. der Verordnung (EU) 2021/2116, der Artikel 6 ff. der delegierten Verordnung (EU) 2022/1172, den §§ 21 ff. [GAP-Konditionalitäten-Gesetz](https://www.revosax.sachsen.de/federal_laws/1144/redirect) ([GAPKondG](https://www.revosax.sachsen.de/federal_laws/1144/redirect)) und §§ 31 ff. [GAPKondV](https://www.revosax.sachsen.de/federal_laws/1145/redirect) dazu, dass der Gesamtbetrag der in dem betreffenden Kalenderjahr zu gewährenden Förderung gekürzt oder keinerlei Zahlung geleistet wird.
-  - Neben der Rückforderung von zu Unrecht gezahlten Beträgen werden Zinsen gemäß § 49 a Absatz 3 des [Verwaltungsverfahrensgesetzes](https://www.revosax.sachsen.de/federal_laws/429/redirect) erhoben.
-  - Gemäß Artikel 59 Absatz 5 Unterabsatz 2 der Verordnung (EU) 2021/2116 in Verbindung mit § 14 [GAPInVeKoSG](https://www.revosax.sachsen.de/federal_laws/1146/redirect) kann die Bewilligungsbehörde in folgenden Fällen ganz oder teilweise auf die Rückzahlung beziehungsweise Sanktion der Zuwendung verzichten:
+  - Stellt die Bewilligungsbehörde fest, dass andere Fördervoraussetzungen oder Förderverpflichtungen als Größe der Fläche nicht erfüllt sind, wird auf der Grundlage des Artikels 57 Absatz 1 der Verordnung (EU) 2021/2116 die Auszahlung abgelehnt oder die Förderung ganz oder teilweise gemäß § 1 [SächsVwVfZG](https://www.revosax.sachsen.de/vorschrift/11377#p1) in Verbindung mit §§ 48 und 49 des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md) zurückgenommen. Dabei sind nach Artikel 59 Absatz 5 Unterabsatz 1 der Verordnung (EU) 2021/2116 Schwere, Ausmaß, Dauer und Häufigkeit des Verstoßes zu berücksichtigen.
+  - Ein Verstoß gegen die Grundanforderungen an die Betriebsführung (GAB) gemäß Unionsrecht und die auf nationaler Ebene aufgestellten Standards für die Erhaltung von Flächen in gutem landwirtschaftlichen und ökologischen Zustand (GLÖZ) nach Artikel 12 Absatz 1 und Artikel 13 in Verbindung mit Anhang III der Verordnung (EU) 2021/2115 oder gegen die Anforderungen bezüglich geltender Arbeits- und Beschäftigungsbedingungen oder Arbeitgeberverpflichtungen nach Artikel 14 Absatz 1 in Verbindung mit Anhang IV der Verordnung (EU) 2021/2115 aufgrund einer unmittelbar der begünstigten Person anzulastenden Handlung oder Unterlassung führt nach den Artikeln 12 Absatz 2 bzw. Artikel 14 Absatz 3 der Verordnung (EU) 2021/2115, den Artikeln 83 ff. sowie 87 ff. der Verordnung (EU) 2021/2116, der Artikel 6 ff. der delegierten Verordnung (EU) 2022/1172, den §§ 21 ff. [GAP-Konditionalitäten-Gesetz](../../laws/germany/gapkondg.md) ([GAPKondG](../../laws/germany/gapkondg.md)) und §§ 31 ff. [GAPKondV](../../regulations/germany/gapkondv.md) dazu, dass der Gesamtbetrag der in dem betreffenden Kalenderjahr zu gewährenden Förderung gekürzt oder keinerlei Zahlung geleistet wird.
+  - Neben der Rückforderung von zu Unrecht gezahlten Beträgen werden Zinsen gemäß § 49 a Absatz 3 des [Verwaltungsverfahrensgesetzes](../../laws/germany/vwvfg.md) erhoben.
+  - Gemäß Artikel 59 Absatz 5 Unterabsatz 2 der Verordnung (EU) 2021/2116 in Verbindung mit § 14 [GAPInVeKoSG](../../laws/germany/gapinvekosg.md) kann die Bewilligungsbehörde in folgenden Fällen ganz oder teilweise auf die Rückzahlung beziehungsweise Sanktion der Zuwendung verzichten:
   - **a)** wenn der Verstoß auf höhere Gewalt oder außergewöhnliche Umstände zurückzuführen ist,
   - **b)** wenn der Verstoß auf einen Fehler der Bewilligungsbehörde oder einer anderen Behörde zurückzuführen ist und wenn der Fehler für die begünstigte Person nach vernünftiger Einschätzung nicht erkennbar war,
   - **c)** wenn die begünstigte Person die Bewilligungsbehörde davon überzeugen kann, dass sie nicht die Schuld für den Verstoß gegen die Bedingungen der Förderung trägt, oder wenn die Bewilligungsbehörde auf andere Weise zu der Überzeugung gelangt, dass die begünstigte Person keine Schuld trägt,
@@ -1091,7 +1091,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **5.** Anwendung Konditionalität (gilt nicht für Teil C)
   - Das System zur Durchführung und Kontrolle der Einhaltung verbindlicher Grundanforderungen gilt gemäß Artikel 83 Absatz 1 b) der Verordnung (EU) 2021/2116 auch für die Flächenförderung nach Artikel 70 der Verordnung (EU) 2021/2115 und daher ebenso für Umwelt-, Klima- und andere Bewirtschaftungsverpflichtungen.
-  - Damit sind durch die Begünstigten die Grundanforderungen an die Betriebsführung gemäß dem Unionsrecht und die im GAP-Strategieplan in Verbindung mit dem [GAPKondG](https://www.revosax.sachsen.de/federal_laws/1144/redirect) und der [GAPKondV](https://www.revosax.sachsen.de/federal_laws/1145/redirect) festgelegten Standards für die Erhaltung von Flächen in gutem landwirtschaftlichen und ökologischen Zustand nach Artikel 12 Absatz 1 und Artikel 13 in Verbindung mit Anhang III der Verordnung (EU) 2021/2115 einzuhalten.
+  - Damit sind durch die Begünstigten die Grundanforderungen an die Betriebsführung gemäß dem Unionsrecht und die im GAP-Strategieplan in Verbindung mit dem [GAPKondG](../../laws/germany/gapkondg.md) und der [GAPKondV](../../regulations/germany/gapkondv.md) festgelegten Standards für die Erhaltung von Flächen in gutem landwirtschaftlichen und ökologischen Zustand nach Artikel 12 Absatz 1 und Artikel 13 in Verbindung mit Anhang III der Verordnung (EU) 2021/2115 einzuhalten.
 
 - **6.** Anwendung Revisionsklausel bei Anpassungen (gilt nicht für Teil C)
   - Nach Artikel 70 Absatz 7 Unterabsatz 1 der Verordnung (EU) 2021/2115 ist in die aufgrund dieser Förderrichtlinie ergehenden Bewilligungsbescheide eine Revisionsklausel aufzunehmen, wonach bei Änderungen der einschlägigen verpflichtenden Standards, Anforderungen oder Auflagen gemäß Artikel 70 Absatz 3 der Verordnung (EU) 2021/2115 die Inhalte der Verpflichtungen dieser Förderrichtlinie so angepasst werden können, dass diese weiterhin über den Vorgaben nach Artikel 70 Absatz 3 der Verordnung (EU) 2021/2115 liegen. Wird eine solche Anpassung von den Begünstigten nicht akzeptiert, so endet die Verpflichtung, ohne dass für den tatsächlichen Verpflichtungszeitraum eine Rückzahlung der im Rahmen dieser Verpflichtung geleisteten Zahlungen gefordert wird.
@@ -1133,11 +1133,11 @@ generated_by: "pipeline/germany/saxony.py"
   - **10.** die Durchführungsverordnung (EU) 2022/129 der Kommission vom 21. Dezember 2021 mit Vorschriften für Interventionskategorien für Ölsaaten, Baumwolle und Nebenerzeugnisse der Weinbereitung gemäß der VO (EU) 2021/2115 des Europäischen Parlaments und des Rates sowie für die Anforderungen hinsichtlich Information, Öffentlichkeitsarbeit und Sichtbarkeit im Zusammenhang mit der Unterstützung der Union und den GAP-Strategieplänen (ABl. L 20 vom 31.1.2022, S. 197–205), geändert durch die Durchführungsverordnung (EU) 2024/194 der Kommission vom 8. Januar 2024 (ABl. L, 2024/194, 9.1.2024, S. 1),
   - **11.** die Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007 (ABl. L 347 vom 20.12.2013, S. 671), aktualisiert durch die Verordnung (EU) 2021/2117 des Europäischen Parlaments und des Rates vom 2. Dezember 2021 zur Änderung der Verordnungen (EU) Nr. 1308/2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse, (EU) Nr. 1151/2012 über Qualitätsregelungen für Agrarerzeugnisse und Lebensmittel, (EU) Nr. 251/2014 über die Begriffsbestimmung, Beschreibung, Aufmachung und Etikettierung von aromatisierten Weinerzeugnissen sowie den Schutz geografischer Angaben für aromatisierte Weinerzeugnisse und (EU) Nr. 228/2013 über Sondermaßnahmen im Bereich der Landwirtschaft zugunsten der Regionen in äußerster Randlage der Union (ABl. L 453 vom 6.12.2021, S. 262), zuletzt geändert durch die Verordnung (EU) 2024/1143 des Europäischen Parlaments und des Rates vom 11. April 2024 (ABl. L 1143 vom 23.4.2024, S. 1),
   - **12.** die Rahmenregelung für staatliche Beihilfen im Agrar- und Forstsektor und in ländlichen Gebieten (ABl. C 485 vom 21.12.2022, S. 1), die zuletzt durch die Mitteilung der Kommission vom 5. März 2024 (ABl. C, C/2024/1902, 5.03.2024) geändert worden ist – Agrarrahmen –,
-  - **13.** das [GAP-Integriertes Verwaltungs- und Kontrollsystem-Gesetz](https://www.revosax.sachsen.de/federal_laws/1146/redirect) ([GAPInVeKoSG](https://www.revosax.sachsen.de/federal_laws/1146/redirect)) vom 10. August 2021 (BGBl. I S. 3523; 2022 I S. 2262),
-  - **14.** die [Verordnung zur Durchführung des Integrierten Verwaltungs- und Kontrollsystems](https://www.revosax.sachsen.de/federal_laws/1147/redirect) (GAP-InVeKoS-Verordnung) vom 19. Dezember 2022 (BAnz AT 19.12.2022 V1), die durch Artikel 1 der Verordnung vom 30. April 2025 (BGBl. 2025 I Nr. 128) geändert worden ist,
-  - **15.** das [GAP-Direktzahlungen-Gesetz](https://www.revosax.sachsen.de/federal_laws/1149/redirect) ([GAPDZG](https://www.revosax.sachsen.de/federal_laws/1149/redirect)) vom 16. Juli 2021 (BGBl. I S. 3003; 2022 I S. 2262), das durch Artikel 1 des Gesetzes vom 17. Juli 2025 (BGBl. 2025 I Nr. 166) geändert worden ist,
-  - **16.** die [GAP-Direktzahlungen-Verordnung](https://www.revosax.sachsen.de/federal_laws/1148/redirect) ([GAPDZV](https://www.revosax.sachsen.de/federal_laws/1148/redirect)) vom 24. Januar 2022 (BGBl. I S. 139; 2022 I S. 2287), die zuletzt durch Artikel 1 des Gesetzes vom 4. Dezember 2024 (BGBl. 2024 I Nr. 396) geändert worden ist,
-  - **17.** das [GAP-Konditionalitäten-Gesetz](https://www.revosax.sachsen.de/federal_laws/1144/redirect) ([GAPKondG](https://www.revosax.sachsen.de/federal_laws/1144/redirect)) vom 16. Juli 2021 (BGBl. I S. 2996; 2022 I S. 2262), das durch Artikel 1 des Gesetzes vom 18. November 2024 (BGBl. 2024 I Nr. 356) geändert worden ist,
-  - **18.** die [GAP-Konditionalitäten-Verordnung](https://www.revosax.sachsen.de/federal_laws/1145/redirect) ([GAPKondV](https://www.revosax.sachsen.de/federal_laws/1145/redirect)) vom 7. Dezember 2022 (BGBl. I S. 2244), die zuletzt durch Artikel 2 der Verordnung vom 30. April 2025 (BGBl. 2025 I Nr. 128) geändert worden ist,
+  - **13.** das [GAP-Integriertes Verwaltungs- und Kontrollsystem-Gesetz](../../laws/germany/gapinvekosg.md) ([GAPInVeKoSG](../../laws/germany/gapinvekosg.md)) vom 10. August 2021 (BGBl. I S. 3523; 2022 I S. 2262),
+  - **14.** die [Verordnung zur Durchführung des Integrierten Verwaltungs- und Kontrollsystems](../../regulations/germany/gapinvekosv.md) (GAP-InVeKoS-Verordnung) vom 19. Dezember 2022 (BAnz AT 19.12.2022 V1), die durch Artikel 1 der Verordnung vom 30. April 2025 (BGBl. 2025 I Nr. 128) geändert worden ist,
+  - **15.** das [GAP-Direktzahlungen-Gesetz](../../laws/germany/gapdzg.md) ([GAPDZG](../../laws/germany/gapdzg.md)) vom 16. Juli 2021 (BGBl. I S. 3003; 2022 I S. 2262), das durch Artikel 1 des Gesetzes vom 17. Juli 2025 (BGBl. 2025 I Nr. 166) geändert worden ist,
+  - **16.** die [GAP-Direktzahlungen-Verordnung](../../regulations/germany/gapdzv.md) ([GAPDZV](../../regulations/germany/gapdzv.md)) vom 24. Januar 2022 (BGBl. I S. 139; 2022 I S. 2287), die zuletzt durch Artikel 1 des Gesetzes vom 4. Dezember 2024 (BGBl. 2024 I Nr. 396) geändert worden ist,
+  - **17.** das [GAP-Konditionalitäten-Gesetz](../../laws/germany/gapkondg.md) ([GAPKondG](../../laws/germany/gapkondg.md)) vom 16. Juli 2021 (BGBl. I S. 2996; 2022 I S. 2262), das durch Artikel 1 des Gesetzes vom 18. November 2024 (BGBl. 2024 I Nr. 356) geändert worden ist,
+  - **18.** die [GAP-Konditionalitäten-Verordnung](../../regulations/germany/gapkondv.md) ([GAPKondV](../../regulations/germany/gapkondv.md)) vom 7. Dezember 2022 (BGBl. I S. 2244), die zuletzt durch Artikel 2 der Verordnung vom 30. April 2025 (BGBl. 2025 I Nr. 128) geändert worden ist,
   - **19.** die [Sächsische GAP-Umsetzungsverordnung](../../state-regulations/germany/sn-19848-saechsische-gap-umsetzungsverordnung.md) vom 2. Januar 2023 (SächsGVBl. S. 8), die durch die Verordnung vom 26. Juni 2025 (­SächsGVBl. S. 325) geändert worden ist,
-  - **20.** das [Gesetz zur Regelung des Verwaltungsverfahrens- und des Verwaltungszustellungsrechts für den Freistaat Sachsen](../../state-laws/germany/sn-11377-saechsvwvfzg.md) vom 19. Mai 2010 (SächsGVBl. S. 142), das durch Artikel 8 des Gesetzes vom 31. Januar 2024 (SächsGVBl. S. 83) geändert worden ist, in Verbindung mit dem [Verwaltungsverfahrensgesetz](https://www.revosax.sachsen.de/federal_laws/429/redirect) in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das zuletzt durch Artikel 2 des Gesetzes vom 15. Juli 2024 (BGBl. 2024 I Nr. 236) geändert worden ist.
+  - **20.** das [Gesetz zur Regelung des Verwaltungsverfahrens- und des Verwaltungszustellungsrechts für den Freistaat Sachsen](../../state-laws/germany/sn-11377-saechsvwvfzg.md) vom 19. Mai 2010 (SächsGVBl. S. 142), das durch Artikel 8 des Gesetzes vom 31. Januar 2024 (SächsGVBl. S. 83) geändert worden ist, in Verbindung mit dem [Verwaltungsverfahrensgesetz](../../laws/germany/vwvfg.md) in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. I S. 102), das zuletzt durch Artikel 2 des Gesetzes vom 15. Juli 2024 (BGBl. 2024 I Nr. 236) geändert worden ist.

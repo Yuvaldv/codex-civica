@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Die Sächsische Staatskanzlei gibt das Inkrafttreten des folgenden Abkommens bekannt:
 
-- Das  [Abkommen zur Änderung des Abkommens über die Zentralstelle der Länder für Sicherheitstechnik](https://www.revosax.sachsen.de/vorschrift/16854)  (SächsGVBl. 2016 S. 83) ist gemäß seinem § 2 am 1. Juli 2016 in Kraft getreten.
+- Das  [Abkommen zur Änderung des Abkommens über die Zentralstelle der Länder für Sicherheitstechnik](../../state-treaties/germany/sn-16854-aend-abkommen-zls.md)  (SächsGVBl. 2016 S. 83) ist gemäß seinem § 2 am 1. Juli 2016 in Kraft getreten.
 
 - Dresden, den 12. Juli 2016
 

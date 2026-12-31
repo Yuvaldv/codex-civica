@@ -63,7 +63,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **2.** Maßgeblich für die Anwendung des jahresbezogenen Fördersatzes in den Schwerpunkten A, B und C ist der Zeitpunkt des Eingangs des vollständigen Antrages bei der Bewilligungsstelle.
 
-- **3.** Zuwendungsfähig sind Ausgaben für die Grundleistungen der Leistungsbilder Bebauungsplan und Flächennutzungsplan gemäß [HOAI](https://www.revosax.sachsen.de/federal_laws/240/redirect) und bei begründetem Bedarf zusätzliche Ausgaben für die Grundleistungen der Leistungsbilder Landschaftsplan und Grünordnungsplan gemäß [HOAI](https://www.revosax.sachsen.de/federal_laws/240/redirect). Dabei ist bei der Planung die künftige Versorgung mit erneuerbaren Energien zu berücksichtigen, die Ausgaben für baugebietsbezogene Energie- und Wärmekonzepte sind förderfähig.
+- **3.** Zuwendungsfähig sind Ausgaben für die Grundleistungen der Leistungsbilder Bebauungsplan und Flächennutzungsplan gemäß [HOAI](../../regulations/germany/hoai_2013.md) und bei begründetem Bedarf zusätzliche Ausgaben für die Grundleistungen der Leistungsbilder Landschaftsplan und Grünordnungsplan gemäß [HOAI](../../regulations/germany/hoai_2013.md). Dabei ist bei der Planung die künftige Versorgung mit erneuerbaren Energien zu berücksichtigen, die Ausgaben für baugebietsbezogene Energie- und Wärmekonzepte sind förderfähig.
 
 - **4.** Ausgaben für Planungsleistungen sind nur förderfähig, wenn sie unter Verwendung des IT-Austauschstandards (XPlanung) erfolgen.
 

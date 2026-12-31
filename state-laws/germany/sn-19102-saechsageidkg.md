@@ -22,7 +22,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 1 Zuständige Behörden
 
-- Zuständige Behörden nach § 6 Absatz 1 Nummer 1 des [eID-Karte-Gesetzes](https://www.revosax.sachsen.de/federal_laws/1115/redirect) vom 21. Juni 2019 (BGBl. I S. 846), das zuletzt durch Artikel 6 des Gesetzes vom 3. Dezember 2020 (BGBl. I S. 2744) geändert worden ist, sind die Gemeinden.
+- Zuständige Behörden nach § 6 Absatz 1 Nummer 1 des [eID-Karte-Gesetzes](../../laws/germany/eidkg.md) vom 21. Juni 2019 (BGBl. I S. 846), das zuletzt durch Artikel 6 des Gesetzes vom 3. Dezember 2020 (BGBl. I S. 2744) geändert worden ist, sind die Gemeinden.
 
 ### § 2 Inkrafttreten
 

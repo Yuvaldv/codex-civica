@@ -26,7 +26,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - 1\.
 
-- Jugendkriminalität ist oft Ausdruck eines entwicklungstypischen und episodenhaften Verhaltens, das in der weiteren personellen und sozialen Entwicklung von selbst abgelegt wird. Bei Verfehlungen Jugendlicher und Heranwachsender kann deshalb häufig von einer jugendstrafrechtlichen Reaktion durch Urteil abgesehen werden, wenn die erzieherische Einwirkung im Rahmen einer Verfahrenseinstellung gemäß §§ 45, 47 [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect) (Diversion) sicher gestellt ist. Dabei sind in besonderem Maße entwicklungsbedingte Besonderheiten, die persönliche Entwicklung, die Lebensumstände, das Alter, aber auch die näheren Umstände und Hintergründe der Tat zu beachten.
+- Jugendkriminalität ist oft Ausdruck eines entwicklungstypischen und episodenhaften Verhaltens, das in der weiteren personellen und sozialen Entwicklung von selbst abgelegt wird. Bei Verfehlungen Jugendlicher und Heranwachsender kann deshalb häufig von einer jugendstrafrechtlichen Reaktion durch Urteil abgesehen werden, wenn die erzieherische Einwirkung im Rahmen einer Verfahrenseinstellung gemäß §§ 45, 47 [JGG](../../laws/germany/jgg.md) (Diversion) sicher gestellt ist. Dabei sind in besonderem Maße entwicklungsbedingte Besonderheiten, die persönliche Entwicklung, die Lebensumstände, das Alter, aber auch die näheren Umstände und Hintergründe der Tat zu beachten.
 
 - 2\.
 
@@ -42,7 +42,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - 5\.
 
-- Die Richtlinien zum [Jugendgerichtsgesetz](https://www.revosax.sachsen.de/federal_laws/255/redirect) bleiben unberührt.
+- Die Richtlinien zum [Jugendgerichtsgesetz](../../laws/germany/jgg.md) bleiben unberührt.
 
 - II.
 
@@ -50,101 +50,101 @@ generated_by: "pipeline/germany/saxony.py"
 
 - 1\.
 
-- § 170 Abs. 2 [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect)
+- § 170 Abs. 2 [StPO](../../laws/germany/stpo.md)
 
-- Bieten die Ermittlungen für die Klageerhebung nicht genügend Anlass, ist das Verfahren nach § 170 Abs. 2 [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect)  einzustellen. Die Anwendung der §§ 45, 47 [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect) darf nicht zu einer Missachtung der Unschuldsvermutung und einer Einschränkung von Verteidigungsrechten führen. Eine Verfahrenseinstellung nach § 45   [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect) kommt erst dann in Betracht, wenn nach Aufklärung des Sachverhalts ein hinreichender Tatverdacht besteht und der Beschuldigte den Tatvorwurf nicht ernstlich bestreitet.
+- Bieten die Ermittlungen für die Klageerhebung nicht genügend Anlass, ist das Verfahren nach § 170 Abs. 2 [StPO](../../laws/germany/stpo.md)  einzustellen. Die Anwendung der §§ 45, 47 [JGG](../../laws/germany/jgg.md) darf nicht zu einer Missachtung der Unschuldsvermutung und einer Einschränkung von Verteidigungsrechten führen. Eine Verfahrenseinstellung nach § 45   [JGG](../../laws/germany/jgg.md) kommt erst dann in Betracht, wenn nach Aufklärung des Sachverhalts ein hinreichender Tatverdacht besteht und der Beschuldigte den Tatvorwurf nicht ernstlich bestreitet.
 
 - 2\.
 
-- §§ 153, 153 a, 154, 154 a [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect)
+- §§ 153, 153 a, 154, 154 a [StPO](../../laws/germany/stpo.md)
 
-- Für Heranwachsende, auf die die Anwendung des allgemeinen Strafrechts überwiegend wahrscheinlich ist, sind die §§ 153, 153 a [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect) vorrangig anzuwenden; auch sind bei Jugendlichen und Heranwachsenden die §§ 154, 154 a  [StPO](https://www.revosax.sachsen.de/federal_laws/373/redirect) vorrangig. Diese Entscheidungen führen nicht zu einer Eintragung im Erziehungsregister (vgl. § 60 Nr. 7  [BZRG](https://www.revosax.sachsen.de/federal_laws/123/redirect)).
+- Für Heranwachsende, auf die die Anwendung des allgemeinen Strafrechts überwiegend wahrscheinlich ist, sind die §§ 153, 153 a [StPO](../../laws/germany/stpo.md) vorrangig anzuwenden; auch sind bei Jugendlichen und Heranwachsenden die §§ 154, 154 a  [StPO](../../laws/germany/stpo.md) vorrangig. Diese Entscheidungen führen nicht zu einer Eintragung im Erziehungsregister (vgl. § 60 Nr. 7  [BZRG](../../laws/germany/bzrg.md)).
 
 - 3\.
 
-- § 45 Abs. 1 [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect)
+- § 45 Abs. 1 [JGG](../../laws/germany/jgg.md)
 
 - a)
 
-- Eine Einstellung nach § 45 Abs. 1 [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect) kommt bei Vergehen erstmals auffälliger Beschuldigter in Betracht, wenn es sich um jugendtypisches Fehlverhalten mit geringem Schuldgehalt und geringen Auswirkungen handelt, das über die bereits von der Entdeckung der Tat und dem Ermittlungsverfahren ausgehenden Wirkungen hinaus keine erzieherischen Maßnahmen erfordert. Bei Wiederholungstätern ist die Anwendung in der Regel ausgeschlossen.
+- Eine Einstellung nach § 45 Abs. 1 [JGG](../../laws/germany/jgg.md) kommt bei Vergehen erstmals auffälliger Beschuldigter in Betracht, wenn es sich um jugendtypisches Fehlverhalten mit geringem Schuldgehalt und geringen Auswirkungen handelt, das über die bereits von der Entdeckung der Tat und dem Ermittlungsverfahren ausgehenden Wirkungen hinaus keine erzieherischen Maßnahmen erfordert. Bei Wiederholungstätern ist die Anwendung in der Regel ausgeschlossen.
 
 - b)
 
-- Kommt bei Heranwachsenden die Verweisung auf den Privatklageweg in Betracht, soll sie einer Einstellung nach § 45 Abs. 1 [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect) vorgezogen werden, weil sie nicht zu einer Eintragung im Erziehungsregister führt (vergleiche § 60 Nr. 7  [BZRG](https://www.revosax.sachsen.de/federal_laws/123/redirect)).
+- Kommt bei Heranwachsenden die Verweisung auf den Privatklageweg in Betracht, soll sie einer Einstellung nach § 45 Abs. 1 [JGG](../../laws/germany/jgg.md) vorgezogen werden, weil sie nicht zu einer Eintragung im Erziehungsregister führt (vergleiche § 60 Nr. 7  [BZRG](../../laws/germany/bzrg.md)).
 
 - c)
 
-- § 45 Abs. 1 [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect) kann insbesondere auf folgende Straftaten angewandt werden:
+- § 45 Abs. 1 [JGG](../../laws/germany/jgg.md) kann insbesondere auf folgende Straftaten angewandt werden:
 
 - aa)
 
-- Diebstahl, Unterschlagung, Hehlerei geringwertiger Sachen und Vermögensdelikte mit einem Schaden oder Wert der Sache nicht über 25 EUR gemäß den §§ 242, 246, 248 a, 259, 263, 265 a [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect),
+- Diebstahl, Unterschlagung, Hehlerei geringwertiger Sachen und Vermögensdelikte mit einem Schaden oder Wert der Sache nicht über 25 EUR gemäß den §§ 242, 246, 248 a, 259, 263, 265 a [StGB](../../laws/germany/stgb.md),
 
 - bb)
 
-- unerlaubtes Entfernen vom Unfallort gemäß § 142 [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect), wenn der Fremdschaden nicht über 100 EUR liegt oder wenn bei Überschreitung dieses Wertes der Beschuldigte wesentlich zur Unfallaufklärung beiträgt und ein Fahrverbot wegen der Besonderheit des Einzelfalls nicht in Betracht kommt,
+- unerlaubtes Entfernen vom Unfallort gemäß § 142 [StGB](../../laws/germany/stgb.md), wenn der Fremdschaden nicht über 100 EUR liegt oder wenn bei Überschreitung dieses Wertes der Beschuldigte wesentlich zur Unfallaufklärung beiträgt und ein Fahrverbot wegen der Besonderheit des Einzelfalls nicht in Betracht kommt,
 
 - cc)
 
-- fahrlässige Körperverletzung gemäß § 229 [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect), wenn zwar Strafantrag nach § 230  [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect) gestellt, aber das besondere öffentliche Interesse an der Strafverfolgung zu verneinen ist,
+- fahrlässige Körperverletzung gemäß § 229 [StGB](../../laws/germany/stgb.md), wenn zwar Strafantrag nach § 230  [StGB](../../laws/germany/stgb.md) gestellt, aber das besondere öffentliche Interesse an der Strafverfolgung zu verneinen ist,
 
 - dd)
 
-- Fälle der Sachbeschädigung gemäß § 303 [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect), wenn zwar Strafantrag nach § 303c  [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect) gestellt, aber das besondere öffentliche Interesse an der Strafverfolgung zu verneinen ist,
+- Fälle der Sachbeschädigung gemäß § 303 [StGB](../../laws/germany/stgb.md), wenn zwar Strafantrag nach § 303c  [StGB](../../laws/germany/stgb.md) gestellt, aber das besondere öffentliche Interesse an der Strafverfolgung zu verneinen ist,
 
 - ee)
 
-- Fahren ohne Fahrerlaubnis gemäß § 21 [StVG](https://www.revosax.sachsen.de/federal_laws/374/redirect) bei einer kurzen Fahrt mit Moped oder Mofa ohne Gefährdung oder bei Fahrten mit Personenkraftwagen, insbesondere bei den typischen Übungsfahrten unter Anleitung eines Fahrerlaubnisinhabers,
+- Fahren ohne Fahrerlaubnis gemäß § 21 [StVG](../../laws/germany/stvg.md) bei einer kurzen Fahrt mit Moped oder Mofa ohne Gefährdung oder bei Fahrten mit Personenkraftwagen, insbesondere bei den typischen Übungsfahrten unter Anleitung eines Fahrerlaubnisinhabers,
 
 - ff)
 
-- Fälle des unbefugten Gebrauchs eines Fahrzeugs gemäß § 248b [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect), wenn das benutzte Fahrzeug im Eigentum von Familienangehörigen steht oder eine Fahrerlaubnis nicht erforderlich ist,
+- Fälle des unbefugten Gebrauchs eines Fahrzeugs gemäß § 248b [StGB](../../laws/germany/stgb.md), wenn das benutzte Fahrzeug im Eigentum von Familienangehörigen steht oder eine Fahrerlaubnis nicht erforderlich ist,
 
 - gg)
 
-- Fälle der Beleidigung gemäß §§ 185 ff. [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect), wenn das öffentliche Interesse zu verneinen ist,
+- Fälle der Beleidigung gemäß §§ 185 ff. [StGB](../../laws/germany/stgb.md), wenn das öffentliche Interesse zu verneinen ist,
 
 - hh)
 
-- Verstöße gegen §§ 1 und 6 [Pflichtversicherungsgesetz](https://www.revosax.sachsen.de/federal_laws/313/redirect), wenn ein Unfall oder eine Gefährdung nicht eingetreten ist,
+- Verstöße gegen §§ 1 und 6 [Pflichtversicherungsgesetz](../../laws/germany/pflvg.md), wenn ein Unfall oder eine Gefährdung nicht eingetreten ist,
 
 - ii)
 
-- Hausfriedensbruch gemäß § 123 [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect),
+- Hausfriedensbruch gemäß § 123 [StGB](../../laws/germany/stgb.md),
 
 - jj)
 
-- leichte Vergehen gemäß §§ 94, 95 [Telekommunikationsgesetz](https://www.revosax.sachsen.de/federal_laws/394/redirect),
+- leichte Vergehen gemäß §§ 94, 95 [Telekommunikationsgesetz](../../laws/germany/tkg_2021.md),
 
 - kk)
 
-- leichte Fälle des Missbrauchs von Notrufen gemäß § 145 [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect).
+- leichte Fälle des Missbrauchs von Notrufen gemäß § 145 [StGB](../../laws/germany/stgb.md).
 
 - Als jugendtypische Straftaten geringen Gewichts können neben den vorgenannten Delikten auch andere Straftaten in Betracht kommen, die nach den Gesamtumständen als geringfügig eingestuft werden.
 
 - 4\.
 
-- § 45 Abs. 2 [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect)
+- § 45 Abs. 2 [JGG](../../laws/germany/jgg.md)
 
 - a)
 
-- Erzieherische Maßnahmen im Sinne von § 45 Abs. 2 [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect) sollen geeignet sein, die Einsicht des Jugendlichen in das Unrecht der Tat und deren Folgen zu fördern. Dazu gehören Maßnahmen der Erziehungsberechtigten, der Schule, des Ausbilders und der Jugendhilfe. Ausgleichsbemühungen des Täters, auch auf Initiative Dritter, sind möglich. Erzieherische Maßnahmen aus dem sozialen Umfeld des Jugendlichen durch Eltern oder andere mit seiner Erziehung befasste Personen reichen häufig aus, um Unrechtseinsicht herbeizuführen und das künftige Verhalten zu beeinflussen.
+- Erzieherische Maßnahmen im Sinne von § 45 Abs. 2 [JGG](../../laws/germany/jgg.md) sollen geeignet sein, die Einsicht des Jugendlichen in das Unrecht der Tat und deren Folgen zu fördern. Dazu gehören Maßnahmen der Erziehungsberechtigten, der Schule, des Ausbilders und der Jugendhilfe. Ausgleichsbemühungen des Täters, auch auf Initiative Dritter, sind möglich. Erzieherische Maßnahmen aus dem sozialen Umfeld des Jugendlichen durch Eltern oder andere mit seiner Erziehung befasste Personen reichen häufig aus, um Unrechtseinsicht herbeizuführen und das künftige Verhalten zu beeinflussen.
 
 - b)
 
-- Eine Einstellung nach § 45 Abs. 2 [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect) kommt insbesondere bei folgenden Straftaten in Betracht:
+- Eine Einstellung nach § 45 Abs. 2 [JGG](../../laws/germany/jgg.md) kommt insbesondere bei folgenden Straftaten in Betracht:
 
 - aa)
 
-- unerlaubtes Entfernen vom Unfallort gemäß § 142 [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect), wenn der Fremdschaden einen Betrag von 250 EUR nicht übersteigt und ein Fahrverbot wegen der Besonderheit des Einzelfalls nicht in Betracht kommt (mögliche Rechtsfolgen: Verkehrsunterricht, Schadenswiedergutmachung),
+- unerlaubtes Entfernen vom Unfallort gemäß § 142 [StGB](../../laws/germany/stgb.md), wenn der Fremdschaden einen Betrag von 250 EUR nicht übersteigt und ein Fahrverbot wegen der Besonderheit des Einzelfalls nicht in Betracht kommt (mögliche Rechtsfolgen: Verkehrsunterricht, Schadenswiedergutmachung),
 
 - bb)
 
-- leichte Fälle der Beleidigung gemäß § 185 ff. [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect), wenn das öffentliche Interesse zu bejahen ist (mögliche Rechtsfolge: Entschuldigung),
+- leichte Fälle der Beleidigung gemäß § 185 ff. [StGB](../../laws/germany/stgb.md), wenn das öffentliche Interesse zu bejahen ist (mögliche Rechtsfolge: Entschuldigung),
 
 - cc)
 
-- leichte Fälle der fahrlässigen Körperverletzung im Straßenverkehr nach § 229 [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect), wenn das besondere öffentliche Interesse an der Strafverfolgung gemäß § 230 Abs. 1 Satz 1  [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect) zu bejahen ist (mögliche Rechtsfolge: Verkehrsunterricht),
+- leichte Fälle der fahrlässigen Körperverletzung im Straßenverkehr nach § 229 [StGB](../../laws/germany/stgb.md), wenn das besondere öffentliche Interesse an der Strafverfolgung gemäß § 230 Abs. 1 Satz 1  [StGB](../../laws/germany/stgb.md) zu bejahen ist (mögliche Rechtsfolge: Verkehrsunterricht),
 
 - dd)
 
@@ -152,31 +152,31 @@ generated_by: "pipeline/germany/saxony.py"
 
 - ee)
 
-- Fälle des unbefugten Gebrauchs von Fahrzeugen gemäß § 248b [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect), wenn das benutzte Fahrzeug nicht im Eigentum von Familienangehörigen steht und eine Fahrerlaubnis erforderlich ist,
+- Fälle des unbefugten Gebrauchs von Fahrzeugen gemäß § 248b [StGB](../../laws/germany/stgb.md), wenn das benutzte Fahrzeug nicht im Eigentum von Familienangehörigen steht und eine Fahrerlaubnis erforderlich ist,
 
 - ff)
 
-- Sachbeschädigungen gemäß § 303 [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect), wenn das besondere öffentliche Interesse an der Strafverfolgung gemäß § 303c  [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect) zu bejahen ist; mögliche Rechtsfolgen sind zum Beispiel Schadenswiedergutmachung und Täter-Opfer-Ausgleich,
+- Sachbeschädigungen gemäß § 303 [StGB](../../laws/germany/stgb.md), wenn das besondere öffentliche Interesse an der Strafverfolgung gemäß § 303c  [StGB](../../laws/germany/stgb.md) zu bejahen ist; mögliche Rechtsfolgen sind zum Beispiel Schadenswiedergutmachung und Täter-Opfer-Ausgleich,
 
 - gg)
 
-- Fahren ohne Fahrerlaubnis gemäß § 21 [StVG](https://www.revosax.sachsen.de/federal_laws/374/redirect) und Fahren ohne Pflichtversicherungsschutz gemäß §§ 1 und 6  [Pflichtversicherungsgesetz](https://www.revosax.sachsen.de/federal_laws/313/redirect), wenn dabei ein Unfall ohne schwere Folgen verursacht wurde,
+- Fahren ohne Fahrerlaubnis gemäß § 21 [StVG](../../laws/germany/stvg.md) und Fahren ohne Pflichtversicherungsschutz gemäß §§ 1 und 6  [Pflichtversicherungsgesetz](../../laws/germany/pflvg.md), wenn dabei ein Unfall ohne schwere Folgen verursacht wurde,
 
 - hh)
 
-- leichte Fälle der vorsätzlichen Körperverletzung gemäß § 223 [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect) (Angriffsintensität und Folgen gering), wenn das besondere öffentliche Interesse an der Strafverfolgung gemäß § 230 Abs. 1 Satz 1  [StGB](https://www.revosax.sachsen.de/federal_laws/372/redirect) zu bejahen ist.
+- leichte Fälle der vorsätzlichen Körperverletzung gemäß § 223 [StGB](../../laws/germany/stgb.md) (Angriffsintensität und Folgen gering), wenn das besondere öffentliche Interesse an der Strafverfolgung gemäß § 230 Abs. 1 Satz 1  [StGB](../../laws/germany/stgb.md) zu bejahen ist.
 
 - 5\.
 
-- § 45 Abs. 3 [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect)
+- § 45 Abs. 3 [JGG](../../laws/germany/jgg.md)
 
-- Für das formlose jugendrichterliche Erziehungsverfahren geeignet erscheinen alle Fälle leichter und mittlerer Kriminalität einschließlich der Wiederholungstaten, bei denen erzieherische Maßnahmen über § 45 Abs. 2 [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect) hinaus erforderlich sind, die des § 45 Abs. 3  [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect) aber auch ausreichend erscheinen. Ist das nicht mehr der Fall und kommen insbesondere weitere Maßnahmen wie eine Einziehung oder Ähnliches in Betracht, ist zu prüfen, ob ein vereinfachtes Jugendverfahren gemäß §§ 76 ff.  [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect) in Betracht kommt.
+- Für das formlose jugendrichterliche Erziehungsverfahren geeignet erscheinen alle Fälle leichter und mittlerer Kriminalität einschließlich der Wiederholungstaten, bei denen erzieherische Maßnahmen über § 45 Abs. 2 [JGG](../../laws/germany/jgg.md) hinaus erforderlich sind, die des § 45 Abs. 3  [JGG](../../laws/germany/jgg.md) aber auch ausreichend erscheinen. Ist das nicht mehr der Fall und kommen insbesondere weitere Maßnahmen wie eine Einziehung oder Ähnliches in Betracht, ist zu prüfen, ob ein vereinfachtes Jugendverfahren gemäß §§ 76 ff.  [JGG](../../laws/germany/jgg.md) in Betracht kommt.
 
 - 6\.
 
-- § 47 [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect)
+- § 47 [JGG](../../laws/germany/jgg.md)
 
-- Das Gericht kann in jedem Verfahrensstadium prüfen, ob die Durchführung oder Fortsetzung einer Hauptverhandlung erforderlich ist oder ob mit Zustimmung der Staatsanwaltschaft gemäß § 47 [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect) in Verbindung mit § 45  [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect) verfahren werden kann. Bei Vorliegen der in § 47  [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect) genannten Voraussetzungen erteilt der Staatsanwalt seine Zustimmung zur Verfahrenseinstellung. Eine Verfahrenseinstellung gemäß § 47  [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect) kann insbesondere dann in Betracht kommen, wenn inzwischen angemessene erzieherische Reaktionen im sozialen Umfeld des Jugendlichen erfolgt sind oder sich aufgrund der Einschaltung der Jugendgerichtshilfe entsprechende Möglichkeiten eröffnen.
+- Das Gericht kann in jedem Verfahrensstadium prüfen, ob die Durchführung oder Fortsetzung einer Hauptverhandlung erforderlich ist oder ob mit Zustimmung der Staatsanwaltschaft gemäß § 47 [JGG](../../laws/germany/jgg.md) in Verbindung mit § 45  [JGG](../../laws/germany/jgg.md) verfahren werden kann. Bei Vorliegen der in § 47  [JGG](../../laws/germany/jgg.md) genannten Voraussetzungen erteilt der Staatsanwalt seine Zustimmung zur Verfahrenseinstellung. Eine Verfahrenseinstellung gemäß § 47  [JGG](../../laws/germany/jgg.md) kann insbesondere dann in Betracht kommen, wenn inzwischen angemessene erzieherische Reaktionen im sozialen Umfeld des Jugendlichen erfolgt sind oder sich aufgrund der Einschaltung der Jugendgerichtshilfe entsprechende Möglichkeiten eröffnen.
 
 - III.
 
@@ -188,19 +188,19 @@ generated_by: "pipeline/germany/saxony.py"
 
 - a)
 
-- Die Polizei ermittelt sämtliche für eine Entscheidung nach §§ 45, 47 [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect) wesentlichen Informationen. Dazu kann sie auch die Jugendgerichtshilfe und in geeigneten Fällen den Ausbilder oder die Schule einschalten. Mit der Bearbeitung von Jugendsachen sind besonders geschulte Polizeibeamte zu beauftragen. Die Polizei unterrichtet das zuständige Jugendamt bereits bei der Einleitung des Verfahrens über Straftaten von Jugendlichen und regt darüber hinaus gegebenenfalls notwendige Erziehungsmaßnahmen an. Vorladungen Jugendlicher sind an die spätestens dann zu unterrichtenden Erziehungsberechtigten und die gesetzlichen Vertreter zu richten.
+- Die Polizei ermittelt sämtliche für eine Entscheidung nach §§ 45, 47 [JGG](../../laws/germany/jgg.md) wesentlichen Informationen. Dazu kann sie auch die Jugendgerichtshilfe und in geeigneten Fällen den Ausbilder oder die Schule einschalten. Mit der Bearbeitung von Jugendsachen sind besonders geschulte Polizeibeamte zu beauftragen. Die Polizei unterrichtet das zuständige Jugendamt bereits bei der Einleitung des Verfahrens über Straftaten von Jugendlichen und regt darüber hinaus gegebenenfalls notwendige Erziehungsmaßnahmen an. Vorladungen Jugendlicher sind an die spätestens dann zu unterrichtenden Erziehungsberechtigten und die gesetzlichen Vertreter zu richten.
 
 - b)
 
-- § 45 Abs. 1 [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect)
+- § 45 Abs. 1 [JGG](../../laws/germany/jgg.md)
 
-- Bei den unter Ziffer II Nr. 3 genannten Straftaten sind eingehende Ermittlungen zur Person und zum sozialen Umfeld des Beschuldigten entbehrlich, wenn eine Verfahrenseinstellung nach § 45 Abs. 1 [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect) in Betracht kommt. Sind Beschuldigte geständig oder bestreiten sie den Tatvorwurf nicht ernstlich, verdeutlicht die Polizei ihnen möglichst unverzüglich nach der Tat im ersten Vernehmungsgespräch das Unrecht ihrer Tat und fördert dadurch die Bereitschaft zu künftigem rechtstreuen Verhalten. Gleichzeitig sollen die Beschuldigten in geeigneten Fällen auf Hilfsangebote staatlicher und sozialer Organisationen, insbesondere von Trägern der Jugendhilfe, hingewiesen werden. Ferner kann auf eine sofortige Entschuldigung beim Opfer sowie eine sofortige Schadenswiedergutmachung hingewirkt werden. Anschließend leitet die Polizei die Akten unverzüglich mit einem Vermerk, der eine Anregung zur Einstellung nach § 45 Abs. 1  [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect) enthält, der Staatsanwaltschaft zu.
+- Bei den unter Ziffer II Nr. 3 genannten Straftaten sind eingehende Ermittlungen zur Person und zum sozialen Umfeld des Beschuldigten entbehrlich, wenn eine Verfahrenseinstellung nach § 45 Abs. 1 [JGG](../../laws/germany/jgg.md) in Betracht kommt. Sind Beschuldigte geständig oder bestreiten sie den Tatvorwurf nicht ernstlich, verdeutlicht die Polizei ihnen möglichst unverzüglich nach der Tat im ersten Vernehmungsgespräch das Unrecht ihrer Tat und fördert dadurch die Bereitschaft zu künftigem rechtstreuen Verhalten. Gleichzeitig sollen die Beschuldigten in geeigneten Fällen auf Hilfsangebote staatlicher und sozialer Organisationen, insbesondere von Trägern der Jugendhilfe, hingewiesen werden. Ferner kann auf eine sofortige Entschuldigung beim Opfer sowie eine sofortige Schadenswiedergutmachung hingewirkt werden. Anschließend leitet die Polizei die Akten unverzüglich mit einem Vermerk, der eine Anregung zur Einstellung nach § 45 Abs. 1  [JGG](../../laws/germany/jgg.md) enthält, der Staatsanwaltschaft zu.
 
 - c)
 
-- § 45 Abs. 2 [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect)
+- § 45 Abs. 2 [JGG](../../laws/germany/jgg.md)
 
-- Liegt eine Verfahrenseinstellung nach § 45 Abs. 2 [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect) nahe, ermittelt die Polizei umfassend zu Person und sozialem Umfeld des Beschuldigten, zum Zusammenhang zwischen Tat und Täter sowie zum Stand seiner persönlichen und sozialen Entwicklung. Sie soll insbesondere folgende, für eine Diversionsentscheidung bedeutsamen Umstände ermitteln und aktenkundig machen:
+- Liegt eine Verfahrenseinstellung nach § 45 Abs. 2 [JGG](../../laws/germany/jgg.md) nahe, ermittelt die Polizei umfassend zu Person und sozialem Umfeld des Beschuldigten, zum Zusammenhang zwischen Tat und Täter sowie zum Stand seiner persönlichen und sozialen Entwicklung. Sie soll insbesondere folgende, für eine Diversionsentscheidung bedeutsamen Umstände ermitteln und aktenkundig machen:
 
 - aa)
 
@@ -222,23 +222,23 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Soweit erforderlich, schaltet die Polizei die Jugendgerichtshilfe ein.
 
-- Anschließend leitet die Polizei die Akten unverzüglich mit einem Vermerk, der eine Anregung zur Einstellung nach § 45 Abs. 2 [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect) enthält, der Staatsanwaltschaft zu.
+- Anschließend leitet die Polizei die Akten unverzüglich mit einem Vermerk, der eine Anregung zur Einstellung nach § 45 Abs. 2 [JGG](../../laws/germany/jgg.md) enthält, der Staatsanwaltschaft zu.
 
 - 2\.
 
 - Jugendgerichtshilfe
 
-- Die Jugendgerichtshilfe als Teil der Jugendhilfe wirkt in allen Verfahrensstadien mit (§ 38 Abs. 3 [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect), § 52  [SGB VIII](https://www.revosax.sachsen.de/federal_laws/355/redirect) ). Sie berichtet über das soziale Umfeld des Beschuldigten, über bereits gewährte oder eingeleitete Erziehungsmaßnahmen, äußert sich zu Maßnahmen, die zu ergreifen sind, weist auf vorhandene pädagogische Angebote hin und entfaltet eigene erzieherische Initiativen zur Vorbereitung einer Diversionsentscheidung gemäß §§ 45, 47 [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect). Zu den Angeboten zählen beispielsweise soziale Trainingskurse, Täter-Opfer-Ausgleich, Betreutes Wohnen oder Leistungen der Jugendberufshilfe. Die Jugendhilfe hält im Rahmen des Sozialgesetzbuches Achtes Buch entsprechende geeignete Angebote, Leistungen und Dienste bereit, entwickelt solche und macht gegebenenfalls angemessene Vorschläge.
+- Die Jugendgerichtshilfe als Teil der Jugendhilfe wirkt in allen Verfahrensstadien mit (§ 38 Abs. 3 [JGG](../../laws/germany/jgg.md), § 52  [SGB VIII](../../laws/germany/sgb_8.md) ). Sie berichtet über das soziale Umfeld des Beschuldigten, über bereits gewährte oder eingeleitete Erziehungsmaßnahmen, äußert sich zu Maßnahmen, die zu ergreifen sind, weist auf vorhandene pädagogische Angebote hin und entfaltet eigene erzieherische Initiativen zur Vorbereitung einer Diversionsentscheidung gemäß §§ 45, 47 [JGG](../../laws/germany/jgg.md). Zu den Angeboten zählen beispielsweise soziale Trainingskurse, Täter-Opfer-Ausgleich, Betreutes Wohnen oder Leistungen der Jugendberufshilfe. Die Jugendhilfe hält im Rahmen des Sozialgesetzbuches Achtes Buch entsprechende geeignete Angebote, Leistungen und Dienste bereit, entwickelt solche und macht gegebenenfalls angemessene Vorschläge.
 
 - Die Jugendgerichtshilfe prüft, ob eine schnelle tatzeitnahe Schadenswiedergutmachung, ein Täter-Opfer-Ausgleich oder Ähnliches möglich ist.
 
-- Die Jugendgerichtshilfe berichtet dem Staatsanwalt jeweils beschleunigt über das Ergebnis ihrer Nachforschungen. Sie teilt dem Staatsanwalt auch mit, wenn ihr bekannt wird, dass gegen den Beschuldigten noch ein anderes Strafverfahren anhängig ist (§ 70 Satz 1 und 2 [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect), § 109 Abs. 1 Satz 2 und 3  [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect)).
+- Die Jugendgerichtshilfe berichtet dem Staatsanwalt jeweils beschleunigt über das Ergebnis ihrer Nachforschungen. Sie teilt dem Staatsanwalt auch mit, wenn ihr bekannt wird, dass gegen den Beschuldigten noch ein anderes Strafverfahren anhängig ist (§ 70 Satz 1 und 2 [JGG](../../laws/germany/jgg.md), § 109 Abs. 1 Satz 2 und 3  [JGG](../../laws/germany/jgg.md)).
 
 - 3\.
 
 - Schule
 
-- Die Schule wird in geeigneten Fällen, insbesondere bei Straftaten im Zusammenhang mit der Schule, sobald wie möglich nach Einleitung des Ermittlungsverfahrens über die Einleitung und den Fortgang eines Strafverfahrens unterrichtet (§ 70 Satz 1 und 2 [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect), § 109 Abs. 1 Satz 2 und 3  [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect)). In diesen Fällen berichtet sie dem Staatsanwalt über die von ihr getroffenen Maßnahmen, ein erzieherisches Gespräch und eventuelle Wiedergutmachungsleistungen des Beschuldigten. Sie kann dem Staatsanwalt auch weitere erzieherische Maßnahmen vorschlagen.
+- Die Schule wird in geeigneten Fällen, insbesondere bei Straftaten im Zusammenhang mit der Schule, sobald wie möglich nach Einleitung des Ermittlungsverfahrens über die Einleitung und den Fortgang eines Strafverfahrens unterrichtet (§ 70 Satz 1 und 2 [JGG](../../laws/germany/jgg.md), § 109 Abs. 1 Satz 2 und 3  [JGG](../../laws/germany/jgg.md)). In diesen Fällen berichtet sie dem Staatsanwalt über die von ihr getroffenen Maßnahmen, ein erzieherisches Gespräch und eventuelle Wiedergutmachungsleistungen des Beschuldigten. Sie kann dem Staatsanwalt auch weitere erzieherische Maßnahmen vorschlagen.
 
 - 4\.
 
@@ -246,11 +246,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 - a)
 
-- Unter den Voraussetzungen des § 45 Abs. 1 [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect) sieht der Staatsanwalt von der Verfolgung ab.
+- Unter den Voraussetzungen des § 45 Abs. 1 [JGG](../../laws/germany/jgg.md) sieht der Staatsanwalt von der Verfolgung ab.
 
 - b)
 
-- Der Staatsanwalt verfährt gemäß § 45 Abs. 2 [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect) in der Regel wie folgt:
+- Der Staatsanwalt verfährt gemäß § 45 Abs. 2 [JGG](../../laws/germany/jgg.md) in der Regel wie folgt:
 
 - aa)
 
@@ -270,13 +270,13 @@ generated_by: "pipeline/germany/saxony.py"
 
 - c)
 
-- Kommt eine Einstellung des Verfahrens nach § 45 Abs. 3 [JGG](https://www.revosax.sachsen.de/federal_laws/255/redirect) in Betracht, übersendet der Staatsanwalt die Akten dem Gericht unter Anregung einer geeigneten erzieherischen Maßnahme. Er unterrichtet die Jugendgerichtshilfe hiervon mit der Bitte, den Bericht beschleunigt zu erstatten.
+- Kommt eine Einstellung des Verfahrens nach § 45 Abs. 3 [JGG](../../laws/germany/jgg.md) in Betracht, übersendet der Staatsanwalt die Akten dem Gericht unter Anregung einer geeigneten erzieherischen Maßnahme. Er unterrichtet die Jugendgerichtshilfe hiervon mit der Bitte, den Bericht beschleunigt zu erstatten.
 
 - IV.
 
 - Zusammenarbeit
 
-- Nach § 81 [SGB VIII](https://www.revosax.sachsen.de/federal_laws/355/redirect) und § 36 Landesjugendhilfegesetz sind die Träger der öffentlichen Jugendhilfe zur Zusammenarbeit mit anderen Behörden und Stellen verpflichtet, um Beeinträchtigungen bei jungen Menschen entgegenzuwirken. Zur Förderung der Zusammenarbeit sind regelmäßige und anlassbezogene Besprechungen zwischen Staatsanwalt, Polizei, Jugendgerichtshilfe und Schulverwaltung gut geeignet. Entsprechende Gespräche sollten in regelmäßigen Abständen stattfinden. Zur Vermeidung von Jugendkriminalität sind die beteiligten Behörden bestrebt, gemeinsame Maßnahmen und Projekte auf der regionalen Ebene zu entwickeln.
+- Nach § 81 [SGB VIII](../../laws/germany/sgb_8.md) und § 36 Landesjugendhilfegesetz sind die Träger der öffentlichen Jugendhilfe zur Zusammenarbeit mit anderen Behörden und Stellen verpflichtet, um Beeinträchtigungen bei jungen Menschen entgegenzuwirken. Zur Förderung der Zusammenarbeit sind regelmäßige und anlassbezogene Besprechungen zwischen Staatsanwalt, Polizei, Jugendgerichtshilfe und Schulverwaltung gut geeignet. Entsprechende Gespräche sollten in regelmäßigen Abständen stattfinden. Zur Vermeidung von Jugendkriminalität sind die beteiligten Behörden bestrebt, gemeinsame Maßnahmen und Projekte auf der regionalen Ebene zu entwickeln.
 
 - V.
 

@@ -243,4 +243,4 @@ generated_by: "pipeline/germany/saxony.py"
 - Für das Land Schleswig-Holstein:<br/> Torsten Albig
 - Berlin – Erfurt, den 8.12.2016
 - Für den Freistaat Thüringen:<br/> Bodo Ramelow
-  - **1** in Kraft getreten entsprechend Artikel 4 Absatz 2 \[[Bek. vom 5. Oktober 2017](https://www.revosax.sachsen.de/vorschrift/17456) (SächsGVBl. S. 579)\]
+  - **1** in Kraft getreten entsprechend Artikel 4 Absatz 2 \[[Bek. vom 5. Oktober 2017](../../state-guidelines/germany/sn-17456-bek-ik-20-raendstv.md) (SächsGVBl. S. 579)\]

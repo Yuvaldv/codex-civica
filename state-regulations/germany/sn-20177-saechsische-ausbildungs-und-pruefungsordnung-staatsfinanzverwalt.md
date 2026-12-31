@@ -305,7 +305,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 #### § 28 Nachteilsausgleich
 
-- **(1)** <sup>1</sup>Schwerbehinderten Prüfungsteilnehmerinnen und Prüfungsteilnehmern sowie diesen gleichgestellten behinderten Prüfungsteilnehmerinnen und Prüfungsteilnehmern (§ 2 Absatz 2 und 3 des [Neunten Buches Sozialgesetzbuch](https://www.revosax.sachsen.de/federal_laws/351/redirect)) ist auf Antrag ein ihrer Behinderung angemessener Nachteilsausgleich zu gewähren. <sup>2</sup>Der Antrag ist beim Landesamt für Steuern und Finanzen zu stellen. <sup>3</sup>Die fachlichen Anforderungen dürfen durch die Gewährung eines Nachteilsausgleichs nicht herabgesetzt werden.
+- **(1)** <sup>1</sup>Schwerbehinderten Prüfungsteilnehmerinnen und Prüfungsteilnehmern sowie diesen gleichgestellten behinderten Prüfungsteilnehmerinnen und Prüfungsteilnehmern (§ 2 Absatz 2 und 3 des [Neunten Buches Sozialgesetzbuch](../../laws/germany/sgb_9_2018.md)) ist auf Antrag ein ihrer Behinderung angemessener Nachteilsausgleich zu gewähren. <sup>2</sup>Der Antrag ist beim Landesamt für Steuern und Finanzen zu stellen. <sup>3</sup>Die fachlichen Anforderungen dürfen durch die Gewährung eines Nachteilsausgleichs nicht herabgesetzt werden.
 - **(2)** <sup>1</sup>Absatz 1 gilt auch für Prüfungsteilnehmerinnen und Prüfungsteilnehmer, die nicht schwerbehindert oder diesen gleichgestellte behinderte Prüfungsteilnehmerinnen oder Prüfungsteilnehmer sind, aber wegen einer festgestellten, nicht nur vorübergehenden körperlichen Einschränkung bei der Fertigung der Prüfungsarbeiten erheblich beeinträchtigt sind. <sup>2</sup>Bei vorübergehender körperlicher Beeinträchtigung können Maßnahmen nach Absatz 1 in Ausnahmefällen getroffen werden, soweit dies die Chancengleichheit nicht beeinträchtigt.
 - **(3)** <sup>1</sup>Anträge auf Nachteilsausgleich sind zu Beginn der Ausbildung zu stellen, spätestens jedoch vier Wochen vor Beginn der schriftlichen oder mündlichen Prüfungen. <sup>2</sup>Liegen die Voraussetzungen für die Gewährung eines Nachteilsausgleichs erst zu einem späteren Zeitpunkt vor, ist der Antrag unverzüglich zu stellen. <sup>3</sup>In diesem Fall hat die Prüfungsteilnehmerin oder der Prüfungsteilnehmer die Unverzüglichkeit der Antragstellung darzulegen und nachzuweisen. <sup>4</sup>Der Nachweis der Prüfungseinschränkung ist durch ein amtsärztliches oder betriebsärztliches Zeugnis zu führen. <sup>5</sup>Aus diesem müssen Tatsachen, die die Prüfungseinschränkung belegen, hervorgehen. <sup>6</sup>Die Begutachtung durch eine weitere Ärztin oder einen weiteren Arzt kann angeordnet werden.<sup>8</sup>
 
@@ -500,14 +500,14 @@ generated_by: "pipeline/germany/saxony.py"
 - <sup>1</sup>Diese Verordnung tritt am Tag nach der Verkündung in Kraft. <sup>2</sup>Gleichzeitig tritt die [Sächsische Ausbildungs- und Prüfungsordnung Staatsfinanzverwaltungsdienst](./sn-17366-saechsische-ausbildungs-und-pruefungsordnung-staatsfinanzverwalt.md) vom 7. August 2017 (SächsGVBl. S. 415) außer Kraft.
 - Dresden, den 31. Juli 2023
 - Der Staatsminister der Finanzen<br/>Hartmut Vorjohann
-  - **1** § 3 geändert durch [Verordnung vom 5. März 2026](https://www.revosax.sachsen.de/vorschrift/21509) (SächsGVBl. S. 87)
-  - **2** § 5 geändert durch [Verordnung vom 12. August 2024](https://www.revosax.sachsen.de/vorschrift/21050) (SächsGVBl. S. 846)
-  - **3** § 13 geändert durch [Verordnung vom 5. März 2026](https://www.revosax.sachsen.de/vorschrift/21509) (SächsGVBl. S. 87)
-  - **4** § 16 geändert durch [Verordnung vom 5. März 2026](https://www.revosax.sachsen.de/vorschrift/21509) (SächsGVBl. S. 87)
-  - **5** § 19 geändert durch [Verordnung vom 5. März 2026](https://www.revosax.sachsen.de/vorschrift/21509) (SächsGVBl. S. 87)
-  - **6** § 21 geändert durch [Verordnung vom 5. März 2026](https://www.revosax.sachsen.de/vorschrift/21509) (SächsGVBl. S. 87)
-  - **7** § 22 geändert durch [Verordnung vom 5. März 2026](https://www.revosax.sachsen.de/vorschrift/21509) (SächsGVBl. S. 87)
-  - **8** § 28 geändert durch [Verordnung vom 12. August 2024](https://www.revosax.sachsen.de/vorschrift/21050) (SächsGVBl. S. 846) und durch [Verordnung vom 5. März 2026](https://www.revosax.sachsen.de/vorschrift/21509) (SächsGVBl. S. 87)
-  - **9** § 33 geändert durch [Verordnung vom 5. März 2026](https://www.revosax.sachsen.de/vorschrift/21509) (SächsGVBl. S. 87)
-  - **10** § 34 geändert durch [Verordnung vom 5. März 2026](https://www.revosax.sachsen.de/vorschrift/21509) (SächsGVBl. S. 87)
-  - **11** § 48 geändert durch [Verordnung vom 12. August 2024](https://www.revosax.sachsen.de/vorschrift/21050) (SächsGVBl. S. 846) und durch [Verordnung vom 5. März 2026](https://www.revosax.sachsen.de/vorschrift/21509) (SächsGVBl. S. 87)
+  - **1** § 3 geändert durch [Verordnung vom 5. März 2026](./sn-21509-aend-saechsapostf.md) (SächsGVBl. S. 87)
+  - **2** § 5 geändert durch [Verordnung vom 12. August 2024](./sn-21050-aend-saechsapostf.md) (SächsGVBl. S. 846)
+  - **3** § 13 geändert durch [Verordnung vom 5. März 2026](./sn-21509-aend-saechsapostf.md) (SächsGVBl. S. 87)
+  - **4** § 16 geändert durch [Verordnung vom 5. März 2026](./sn-21509-aend-saechsapostf.md) (SächsGVBl. S. 87)
+  - **5** § 19 geändert durch [Verordnung vom 5. März 2026](./sn-21509-aend-saechsapostf.md) (SächsGVBl. S. 87)
+  - **6** § 21 geändert durch [Verordnung vom 5. März 2026](./sn-21509-aend-saechsapostf.md) (SächsGVBl. S. 87)
+  - **7** § 22 geändert durch [Verordnung vom 5. März 2026](./sn-21509-aend-saechsapostf.md) (SächsGVBl. S. 87)
+  - **8** § 28 geändert durch [Verordnung vom 12. August 2024](./sn-21050-aend-saechsapostf.md) (SächsGVBl. S. 846) und durch [Verordnung vom 5. März 2026](./sn-21509-aend-saechsapostf.md) (SächsGVBl. S. 87)
+  - **9** § 33 geändert durch [Verordnung vom 5. März 2026](./sn-21509-aend-saechsapostf.md) (SächsGVBl. S. 87)
+  - **10** § 34 geändert durch [Verordnung vom 5. März 2026](./sn-21509-aend-saechsapostf.md) (SächsGVBl. S. 87)
+  - **11** § 48 geändert durch [Verordnung vom 12. August 2024](./sn-21050-aend-saechsapostf.md) (SächsGVBl. S. 846) und durch [Verordnung vom 5. März 2026](./sn-21509-aend-saechsapostf.md) (SächsGVBl. S. 87)
