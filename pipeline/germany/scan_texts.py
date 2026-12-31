@@ -15,15 +15,16 @@ import re
 import sys
 import urllib.request
 from collections import Counter
+from dataclasses import replace
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "pipeline"))
 
 from common.law_markdown import render_body  # noqa: E402
-from common.law_model import Law, Source  # noqa: E402
+from common.law_model import Law, Run, Source  # noqa: E402
 from germany import check  # noqa: E402
-from germany.gazette_pdf import Line, wrap  # noqa: E402
+from germany.gazette_pdf import Line, _cut, wrap  # noqa: E402
 from germany.gazette_texts import fill, squeeze, start  # noqa: E402
 from germany.orders import letters  # noqa: E402
 from germany.scan_pdf import ScanReader  # noqa: E402
@@ -33,6 +34,7 @@ RAW = ROOT / "data/raw/germany/scans"
 MEDIA = "https://media.offenegesetze.de/"
 ONE, TWO = "Bundesgesetzblatt Teil I", "Bundesgesetzblatt Teil II"
 BY, BAVARIAN = "https://www.verkuendung-bayern.de/files/gvbl/", "Bayerisches Gesetz- und Verordnungsblatt"  # 1946: German beside English
+HE, HESSIAN = "https://starweb.hessen.de/cache/GVBL/", "Gesetz- und Verordnungsblatt für Groß-Hessen"
 # id: (file, first page, last page, the first words, the first words of what follows, Fundstelle, name)
 TEXTS = {
     "laws/eheanerkg": ("bgbl1/1950/bgbl1_1950_27.pdf", 8, 8, "Gesetz über die Anerkennung", None, "BGBl. 1950 Nr. 27, S. 226", "Bundesgesetzblatt"),
@@ -50,6 +52,10 @@ TEXTS = {
     "laws/nsahndg_by": (BY + "1946/11/gvbl-1946-11.pdf", 6, 7, "Gesetz Nr. 22", "Verordnung Nr. 50", "GVBl. 1946 Nr. 11, S. 182", BAVARIAN),
     "laws/nsunrg_by_2": (BY + "1947/07/gvbl-1947-07.pdf", 5, 6, "Zweites Gesetz zur Wiedergutmachung", "Verordnung Nr. 113", "GVBl. 1947 Nr. 7, S. 81", BAVARIAN),
     "regulations/famnamv_by_3": (BY + "1948/03/gvbl-1948-03.pdf", 3, 4, "Dritte Verordnung zum Gesetz", "Verordnung Nr. 144", "GVBl. 1948 Nr. 3, S. 15", BAVARIAN),
+    "laws/nsahndgg_he": (HE + "1946/00017.pdf", 2, 2, "Gesetz zur Ahndung", "Gesetz zur Wiedergutmachung", "GVBl. 1946 Nr. 17, S. 136", HESSIAN),
+    "laws/nsunrg_he": (HE + "1946/00017.pdf", 2, 3, "Gesetz zur Wiedergutmachung", "Verordnung über die Errichtung", "GVBl. 1946 Nr. 17, S. 136", HESSIAN),
+    "laws/nsunrg_he_2": (HE + "1946/00032.pdf", 7, 7, "Zweites Gesetz zur Wiedergutmachung", "Verordnung zur Ausführung", "GVBl. 1946 Nr. 32/33, S. 223", HESSIAN),
+    "regulations/famnamv_he_3": (HE + "1948/00004.pdf", 1, 2, "Dritte Verordnung zum Gesetz", "Hessische Durchführungsverordnung", "GVBl. 1948 Nr. 4, S. 19", "Gesetz- und Verordnungsblatt für das Land Hessen"),
     "notices/reggerkl_einigvtr": ("bgbl2/1990/bgbl2_1990_35.pdf", 353, 354, "Gemeinsame Erklärung der Regierungen", None, "BGBl. 1990 II Nr. 35, S. 1237", TWO),
 }
 
@@ -58,6 +64,15 @@ SPECKS = {
     "laws/g21_by": [(4, ".", "geleistet wurde. sind nicht strafbar"), (4, ",", "die 1, Verordnung zur Durchführung"), (5, "..", "erfolgt durch Beschluß..")],
     "laws/nsahndg_by": [(7, ",", "unter den Voraus-,setzungen des Art. 1"), (7, "Staatsanwalt schaft", "auf Antrag der Staatsanwalt schaft")],
     "laws/nsunrg_by_2": [(5, "-", "seinen Sitz - hatte")],
+    "laws/nsahndgg_he": [(2, "'", "die 'Einleitung eines Strafverfahrens"), (2, "\"", "gesetzt wurde. \""), (2, "*", "gemäß § 172* StPO."), (2, "=", "finden nicht statt. =")],
+    "laws/nsunrg_he": [(3, "RGB).", "vom 24. 10. 1935 (RGB). 1253)"), (3, "(g)", "(g) dieVerordnung über außerordentliche"), (3, "ń", "nationalsozialistischen Gesetzeń"),
+                       (3, "_", "(Aufhebung ein-_zelner Bestimmungen"), (3, "\"", "\"Zuständig ist das Landgericht"), (3, ",", "zuständig, in, dessen Bezirk"), (3, "dér", "dessen Bezirk dér Verurteilte"),
+                       (3, "´", "ständigen Aufent-´halt"), (3, "..", "zu Grunde zu legen.."), (3, ".", "das Ober-.landesgericht"), (3, "=", "wegen Ver- = stoßes"),
+                       (3, "..", "Entscheidung bedarf.."), (3, "f", "eine Bescheinigung. f")],
+    "laws/nsunrg_he_2": [(7, ",", "das angemessene Maß, herabzusetzen"), (7, ",", "nicht mehr, in Betracht"), (7, "\"", "§ 2 \" Die Herabsetzung"), (7, "Ver handlung", "eine mündliche Ver handlung"),
+                         (7, ".", ".(2) Das Gericht kann"), (7, ",", "Gerichtsbarkeit mehr, besteht"), (7, ".", "seinen. Wohnsitz"), (7, "'", "seine' Hinterbliebenen"),
+                         (7, ".", "das Oberlandesgericht. entscheidet"), (7, "Groß Hessisches", "Groß Hessisches Staatsministerium")],
+    "regulations/famnamv_he_3": [(1, "'", "die folgende vom'"), (1, ".", ". Länderrat nach Anhörung"), (1, ".", "und Vornamen. vom 5. Januar"), (1, "..", "dem 18.. August 1938"), (2, "Ģ", "zum Ģesetz über die Änderung")],
 }
 
 
@@ -66,7 +81,7 @@ def address(file: str) -> str:
 
 
 def download(file: str) -> Path:
-    path = RAW / file.rsplit("/", 1)[1]
+    path = RAW / (f"gvbl-he-{'-'.join(file.split('/')[-2:])}" if file.startswith(HE) else file.rsplit("/", 1)[1])
     if not path.exists():
         RAW.mkdir(parents=True, exist_ok=True)
         with urllib.request.urlopen(urllib.request.Request(address(file), headers={"User-Agent": "Mozilla/5.0"}), timeout=300) as answer:
@@ -94,7 +109,7 @@ def gaps(nodes: list) -> list[tuple[str, str]]:
 
 def even(items: list) -> None:
     """The Bavarian gazette of the first years after the war is printed unevenly: ink that looks bold is no heading. Its title is one."""
-    title = next((k for k, x in enumerate(items[:9]) if isinstance(x, Line) and re.match(r"Vom \d", x.text.strip())), -1)
+    title = next((k for k, x in enumerate(items[:9]) if isinstance(x, Line) and re.match(r"[Vv]om \d", x.text.strip())), -1)
     for k, x in enumerate(items):
         if not isinstance(x, Line):
             continue
@@ -104,6 +119,36 @@ def even(items: list) -> None:
             x.bold = x.centre = False
             for run in x.runs:
                 run.kind = "text" if run.kind == "b" else run.kind
+
+
+def hessian(items: list, dropped: list[str]) -> list:
+    """The Hessian gazette of 1946 to 1948: the head and the number of the page, and headings that stand beside a speck or a last line."""
+    out = []
+    for x in items:
+        text = x.text.strip() if isinstance(x, Line) else ""
+        if m := re.match(r"(?:\d{2,3} )?Wiesbaden, den .*Verordnungsblatt.*Nr\. ?[\d/ ]+$|\d{2,3}$", text):
+            dropped.append(m[0])
+            continue
+        if (m := re.search(r"(?<=\.) (§\.? ?\d+)$", text)) and not re.search(r"\d\.$|des\.$", text[:m.start()]):
+            cut = len(x.text.rstrip()) - len(m[1])
+            head, left = replace(x, runs=_cut(x.runs, cut), centre=True, bold=True), cut
+            for run in x.runs:
+                run.text, left = run.text[:left], max(left - len(run.text), 0)
+            sign = max(k for k, c in enumerate(x.chars) if "§" in c["text"])
+            head.chars, x.chars = x.chars[sign:], x.chars[:sign]
+            head.x0, x.x1 = head.chars[0]["x0"], x.chars[-1]["x1"]
+            head.wide_gap = x.wide_gap = False
+            head.gap = x.gap = 0.0
+            out += [x, head]
+            continue
+        if out and re.match(r"\d{1,2}\. \d\d", text) and isinstance(out[-1], Line) and re.search(r" \d{1,2}\.$", out[-1].text.strip()):  # a date goes on in the next line
+            out[-1].runs, out[-1].chars = [*out[-1].runs, Run(" "), *x.runs], [*out[-1].chars, *x.chars]
+            continue
+        if m := re.fullmatch(r"(\W*)((?:Artikel|§\.?) ?\d+)(\W*)", text):
+            dropped.append(m[1] + m[3])
+            x.runs, x.centre, x.bold = [Run(m[2])], True, True
+        out.append(x)
+    return out
 
 
 def convert(ident: str) -> tuple[str, list[str], ScanReader, list]:
@@ -116,6 +161,8 @@ def convert(ident: str) -> tuple[str, list[str], ScanReader, list]:
     if whole != printed:
         errors.append(f"letters lost {dict((printed - whole).most_common(9))}, added {dict((whole - printed).most_common(9))}")
     at = start(reader.items, begin)
+    if file.startswith(HE) and at is not None:
+        at = start(reader.items, begin, at + 1) or at  # before it stands the table of contents
     if at is None:
         return "", [*errors, "the beginning was not found"], reader, []
     until = start(reader.items, end, at + 1) if end else None
@@ -131,8 +178,10 @@ def convert(ident: str) -> tuple[str, list[str], ScanReader, list]:
     before = letters("".join(map(_text, reader.items)))
     doubts += reader.tariff(download(file))
     dashes = lambda count: Counter({k: n for k, n in count.items() if k not in "–—·•"})  # tariff() counts them itself
-    if TEXTS[ident][6] == BAVARIAN:
+    if TEXTS[ident][0].startswith((BY, HE)):
         even(reader.items)
+    if file.startswith(HE):
+        reader.items = hessian(reader.items, reader.dropped)
     nodes = wrap(reader.nodes())
     doubts += [(0, b, f"nach „{a}“ folgt „{b}“") for a, b in gaps(nodes)]
     law = Law(ident, "germany", "de", "", "as_enacted", Source("", "", "", "", "", ""), body=nodes)
