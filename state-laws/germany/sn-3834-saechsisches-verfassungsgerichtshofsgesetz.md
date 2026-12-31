@@ -22,7 +22,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **1.** das am 5. März 1993 in Kraft getretene Gesetz vom 18. Februar 1993 (SächsGVBl. S. 177, 495),
   - **2.** den am 3. Oktober 1995 in Kraft getretenen [Artikel 1 des Gesetzes vom 27. September 1995](https://www.revosax.sachsen.de/vorschrift/3918#a1) (SächsGVBl. S. 321),
   - **3.** den am 1. Januar 2013 in Kraft getretenen [Artikel 3 des Gesetzes vom 14. Dezember 2012](https://www.revosax.sachsen.de/vorschrift/12668#a3) (SächsGVBl. S. 748),
-  - **4.** das am 14. März 2013 in Kraft getretene [Gesetz vom 14. Februar 2013](https://www.revosax.sachsen.de/vorschrift/12748) (SächsGVBl. S. 94),
+  - **4.** das am 14. März 2013 in Kraft getretene [Gesetz vom 14. Februar 2013](./sn-12748-aend-saechsverfghg.md) (SächsGVBl. S. 94),
   - **5.** den am 1. April 2014 in Kraft getretenen [Artikel 20 des Gesetzes vom 18. Dezember 2013](https://www.revosax.sachsen.de/vorschrift/13870#a20) (SächsGVBl. S. 970),
   - **6.** den teils am 9. Dezember 2017, teils am 1. Januar 2018 in Kraft getretenen [Artikel 1 des Gesetzes vom 15. November 2017](https://www.revosax.sachsen.de/vorschrift/17479#x1) (SächsGVBl. S. 598),
   - **7.** den am 17. März 2021 in Kraft getretenen [Artikel 2 des Gesetzes vom 26. Februar 2021](https://www.revosax.sachsen.de/vorschrift/19042#a2) (SächsGVBl. S. 318),

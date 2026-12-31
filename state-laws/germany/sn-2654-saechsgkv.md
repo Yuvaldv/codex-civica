@@ -23,7 +23,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **2.** den am 30. Juli 2005 in Kraft getretenen [Artikel 13 des Gesetzes vom 14. Juli 2005](https://www.revosax.sachsen.de/vorschrift/1684#a13) (SächsGVBl. S. 167),
   - **3.** den am 25. November 2007 in Kraft getretenen [Artikel 6 des Gesetzes vom 7. November 2007](https://www.revosax.sachsen.de/vorschrift/9681#a6) (SächsGVBl. S. 478),
   - **4.** den am 1. Januar 2012 in Kraft getretenen [Artikel 4 des Gesetzes vom 4. Oktober 2011](https://www.revosax.sachsen.de/vorschrift/12111#a4) (SächsGVBl. S. 380),
-  - **5.** das am 1. Januar 2013 in Kraft getretene [Gesetz vom 14. Dezember 2012](https://www.revosax.sachsen.de/vorschrift/12667) (SächsGVBl. S. 746),
+  - **5.** das am 1. Januar 2013 in Kraft getretene [Gesetz vom 14. Dezember 2012](./sn-12667-aend-saechsgkv.md) (SächsGVBl. S. 746),
   - **6.** den am 1. Januar 2014 in Kraft getretenen [Artikel 7 des Gesetzes vom 28. November 2013](https://www.revosax.sachsen.de/vorschrift/13804#a7) (SächsGVBl. S. 822),
   - **7.** den am 1. April 2014 in Kraft getretenen [Artikel 4 des Gesetzes vom 18. Dezember 2013](https://www.revosax.sachsen.de/vorschrift/13870#a4) (SächsGVBl. S. 970),
   - **8.** den teils am 1. Januar 2018, teils am 1. Januar 2019 in Kraft getretenen [Artikel 5](https://www.revosax.sachsen.de/vorschrift/17497#x5) des eingangs genannten Gesetzes.

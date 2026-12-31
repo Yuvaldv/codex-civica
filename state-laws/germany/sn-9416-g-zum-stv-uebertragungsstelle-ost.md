@@ -23,7 +23,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### Artikel 1
 
 - **(1)** Dem am 6. März 2007 von den Ländern geschlossenen Staatsvertrag zwischen dem Land Brandenburg und den Ländern Mecklenburg-Vorpommern, Sachsen-Anhalt und den Freistaaten Sachsen und Thüringen zur Errichtung der Übertragungsstelle Ost (Übertragungsstellenstaatsvertrag) wird zugestimmt.
-- **(2)** Der [Staatsvertrag](https://www.revosax.sachsen.de/Text.link?stid=10933) wird nachstehend veröffentlicht.
+- **(2)** Der [Staatsvertrag](../../state-regulations/germany/sn-10933-aend-beamtenrechtlicher-verordnungen.md) wird nachstehend veröffentlicht.
 
 ### Artikel 2
 

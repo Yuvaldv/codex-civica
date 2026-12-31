@@ -14,7 +14,7 @@ generated_by: "pipeline/germany/saxony.py"
 ---
 # Staatsvertrag zwischen dem Land Brandenburg und den Ländern Mecklenburg-Vorpommern, Sachsen-Anhalt und den Freistaaten Sachsen und Thüringen zur Errichtung der Übertragungsstelle Ost
 
-## [Zustimmungsgesetz](https://www.revosax.sachsen.de/Text.link?stid=10932)
+## [Zustimmungsgesetz](../../state-regulations/germany/sn-10932-aend-saechslrettdpvo.md)
 
 ## Staatsvertrag zwischen dem Land Brandenburg und den Ländern Mecklenburg-Vorpommern, Sachsen-Anhalt und den Freistaaten Sachsen und Thüringen zur Errichtung der Übertragungsstelle Ost (Übertragungsstellenstaatsvertrag)
 

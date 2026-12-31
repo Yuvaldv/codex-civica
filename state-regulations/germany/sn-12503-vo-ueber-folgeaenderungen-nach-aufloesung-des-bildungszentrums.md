@@ -25,7 +25,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 1  Änderung der Sächsischen Amtsarztkursverordnung
 
-- Die Verordnung des Sächsischen Staatsministeriums für Soziales zur Durchführung des Amtsarztkurses und zur Prüfung über die Qualifikation als Amtsarzt im Freistaat Sachsen (Sächsische Amtsarztkursverordnung – [SächsAAKVO](https://www.revosax.sachsen.de/Text.link?stid=12587)) vom 28. Oktober 2008 (SächsGVBl. S. 646) wird wie folgt geändert:
+- Die Verordnung des Sächsischen Staatsministeriums für Soziales zur Durchführung des Amtsarztkurses und zur Prüfung über die Qualifikation als Amtsarzt im Freistaat Sachsen (Sächsische Amtsarztkursverordnung – [SächsAAKVO](./sn-12587-vo-zur-aend-der-uebertragung-der-zustaendigkeit-zur-durchfuehrun.md)) vom 28. Oktober 2008 (SächsGVBl. S. 646) wird wie folgt geändert:
   - **1.** In der Überschrift werden nach dem Wort „Soziales“ die Wörter „und Verbraucherschutz“ eingefügt.
   - **2.** § 1 wird wie folgt geändert:
     - **a)** Die Absatzbezeichnung „(1)“ wird gestrichen und nach dem Wort „Soziales“ werden die Wörter „und Verbraucherschutz“ eingefügt.

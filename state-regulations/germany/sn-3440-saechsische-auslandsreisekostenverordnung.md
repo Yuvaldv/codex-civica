@@ -25,7 +25,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **4.** den am 1. Januar 2002 in Kraft getretenen [Artikel 1 der Verordnung vom 14. September 2001](https://www.revosax.sachsen.de/vorschrift/5073#a1) (SächsGVBl. S. 665),
   - **5.** die am 30. Juli 2005 in Kraft getretene [Verordnung vom 27. Juni 2005](https://www.revosax.sachsen.de/vorschrift/1528) (SächsGVBl. S. 186),
   - **6.** den am 1. April 2009 in Kraft getretenen [Artikel 12 § 9 des Gesetzes vom 12. Dezember 2008](https://www.revosax.sachsen.de/vorschrift/10525#a12p9) (SächsGVBl. S. 866, 881),
-  - **7.** die mit Wirkung vom 1. Januar 2010 in Kraft getretene [Verordnung vom 29. Januar 2010](https://www.revosax.sachsen.de/vorschrift/11316) (SächsGVBl. S. 61),
+  - **7.** die mit Wirkung vom 1. Januar 2010 in Kraft getretene [Verordnung vom 29. Januar 2010](./sn-11316-aend-saechsarkvo.md) (SächsGVBl. S. 61),
   - **8.** die nach ihrem [Artikel 3](https://www.revosax.sachsen.de/vorschrift/12560#a3) am 15. September 2012 in Kraft getretene eingangs genannte Verordnung.
 
 - <sup>3</sup>Die Rechtsvorschriften wurden erlassen aufgrund:

@@ -74,10 +74,10 @@ generated_by: "pipeline/germany/saxony.py"
 - Der Ministerpräsident <br/> Prof. Dr. Georg Milbradt
 - Der Staatsminister für Umwelt und Landwirtschaft <br/> Stanislaw Tillich
   - **1** § 1 geändert durch [Verordnung vom 15. Dezember 2010](https://www.revosax.sachsen.de/Text.link?stid=14210) (SächsGVBl. S. 437)
-  - **2** § 2 geändert durch [Verordnung vom 15. Juli 2008](https://www.revosax.sachsen.de/Text.link?stid=12392) (SächsGVBl. S. 500) und durch [Verordnung vom 15. Dezember 2010](https://www.revosax.sachsen.de/Text.link?stid=14210) (SächsGVBl. S. 437)
-  - **3** § 3 geändert durch [Verordnung vom 15. Juli 2008](https://www.revosax.sachsen.de/Text.link?stid=12392) (SächsGVBl. S. 500)
-  - **4** § 4 geändert durch [Verordnung vom 15. Juli 2008](https://www.revosax.sachsen.de/Text.link?stid=12392) (SächsGVBl. S. 500)
-  - **5** § 5 geändert durch [Verordnung vom 15. Juli 2008](https://www.revosax.sachsen.de/Text.link?stid=12392) (SächsGVBl. S. 500)
-  - **6** § 6 geändert durch [Verordnung vom 15. Juli 2008](https://www.revosax.sachsen.de/Text.link?stid=12392) (SächsGVBl. S. 500)
+  - **2** § 2 geändert durch [Verordnung vom 15. Juli 2008](../../state-guidelines/germany/sn-12392-vwv-des-smi-zur-aenderung-von-verwaltungsvorschriften-aufgrund-d.md) (SächsGVBl. S. 500) und durch [Verordnung vom 15. Dezember 2010](https://www.revosax.sachsen.de/Text.link?stid=14210) (SächsGVBl. S. 437)
+  - **3** § 3 geändert durch [Verordnung vom 15. Juli 2008](../../state-guidelines/germany/sn-12392-vwv-des-smi-zur-aenderung-von-verwaltungsvorschriften-aufgrund-d.md) (SächsGVBl. S. 500)
+  - **4** § 4 geändert durch [Verordnung vom 15. Juli 2008](../../state-guidelines/germany/sn-12392-vwv-des-smi-zur-aenderung-von-verwaltungsvorschriften-aufgrund-d.md) (SächsGVBl. S. 500)
+  - **5** § 5 geändert durch [Verordnung vom 15. Juli 2008](../../state-guidelines/germany/sn-12392-vwv-des-smi-zur-aenderung-von-verwaltungsvorschriften-aufgrund-d.md) (SächsGVBl. S. 500)
+  - **6** § 6 geändert durch [Verordnung vom 15. Juli 2008](../../state-guidelines/germany/sn-12392-vwv-des-smi-zur-aenderung-von-verwaltungsvorschriften-aufgrund-d.md) (SächsGVBl. S. 500)
   - **7** § 7 geändert durch [Verordnung vom 15. Dezember 2010](https://www.revosax.sachsen.de/Text.link?stid=14210) (SächsGVBl. S. 437)
   - **8** § 8 neu gefasst durch [Verordnung vom 15. Dezember 2010](https://www.revosax.sachsen.de/Text.link?stid=14210) (SächsGVBl. S. 437)

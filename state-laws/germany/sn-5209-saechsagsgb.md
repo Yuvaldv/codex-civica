@@ -28,7 +28,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **7.** den am 1. August 2008 in Kraft getretenen [Artikel 44 des Gesetzes vom 29. Januar 2008](https://www.revosax.sachsen.de/vorschrift/9842#a44) (SächsGVBl. S. 138, 174),
   - **8.** den am 1. Januar 2009 in Kraft getretenen [Artikel 1 des Gesetzes vom 12. Dezember 2008](https://www.revosax.sachsen.de/vorschrift/10525#a1) (SächsGVBl. S. 866),
   - **9.** den am 1. Januar 2011 in Kraft getretenen [Artikel 1 des Gesetzes vom 15. Dezember 2010](https://www.revosax.sachsen.de/vorschrift/11566#a1) (SächsGVBl. S. 387, 388),
-  - **10.** das am 19. Oktober 2010 in Kraft getretene [Zweite Gesetz zur Änderung des Sächsischen Gesetzes zur Ausführung des Sozialgesetzbuches](https://www.revosax.sachsen.de/vorschrift/11508) vom 23. September 2010 (SächsGVBl. S. 269),
+  - **10.** das am 19. Oktober 2010 in Kraft getretene [Zweite Gesetz zur Änderung des Sächsischen Gesetzes zur Ausführung des Sozialgesetzbuches](./sn-11508-aend-saechsagsgb.md) vom 23. September 2010 (SächsGVBl. S. 269),
   - **11.** den am 1. März 2012 in Kraft getretenen [Artikel 46 des Gesetzes vom 27. Januar 2012](https://www.revosax.sachsen.de/vorschrift/12231#a46) (SächsGVBl. S. 130, 147),
   - **12.** das teils am 1. April 2011, teils am 1. Januar 2014, teils am 1. Mai 2014 in Kraft getretene [Dritte Gesetz zur Änderung des Sächsischen Gesetzes zur Ausführung des Sozialgesetzbuches](https://www.revosax.sachsen.de/vorschrift/13957) vom 2. April 2014 (SächsGVBl. S. 230),
   - **13.** den am 1. Januar 2017 in Kraft getretenen [Artikel 4 des Gesetzes vom 15. Dezember 2016](https://www.revosax.sachsen.de/vorschrift/17081#a4) (SächsGVBl. S. 639, 645),

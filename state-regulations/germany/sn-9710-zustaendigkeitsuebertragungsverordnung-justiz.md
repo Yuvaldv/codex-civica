@@ -21,7 +21,7 @@ generated_by: "pipeline/germany/saxony.py"
 - Rechtsbereinigt mit Stand vom 4. Dezember 2026
 
 - <sup>1</sup>Aufgrund von [Artikel 2 der Dritten Verordnung der Sächsischen Staatsregierung zur Änderung der Zuständigkeitsübertragungsverordnung Justiz](https://www.revosax.sachsen.de/Text.link?stid=30414&jabs=a2) vom 16. Juni 2014 (SächsGVBl. S. 329) wird nachstehend der Wortlaut der Verordnung der Sächsischen Staatsregierung über die Übertragung von Zuständigkeiten im Bereich der Rechtspflege auf das Sächsische Staatsministerium der Justiz und für Europa (Zuständigkeitsübertragungsverordnung Justiz – ZustÜVOJu) in der ab dem 5. Juli 2014 geltenden Fassung bekannt gemacht. <sup>2</sup>Die Neufassung berücksichtigt:
-  - **I.** die Fassung der Bekanntmachung der [Verordnung](https://www.revosax.sachsen.de/Text.link?stid=11362) vom 25. März 2013 (SächsGVBl. S. 209),
+  - **I.** die Fassung der Bekanntmachung der [Verordnung](./sn-11362-aend-smkfoerdzuvo.md) vom 25. März 2013 (SächsGVBl. S. 209),
   - **II.** die am 12. Oktober 2013 in Kraft getretene [Verordnung](https://www.revosax.sachsen.de/Text.link?stid=30038) vom 11. September 2013 (SächsGVBl. S. 778),
   - **III.** die am 5. Juli 2014 nach ihrem Artikel 3 in Kraft getretene eingangs genannte [Verordnung](https://www.revosax.sachsen.de/Text.link?stid=30414).
 

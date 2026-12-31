@@ -264,7 +264,7 @@ generated_by: "pipeline/germany/saxony.py"
     - **b)** Beschränkungen bei der Leistung von Ausgaben,
     - **c)** dem Erfordernis der Einzelgenehmigung und anderen Beschränkungen bei der Kreditaufnahme,“.
 
-### Artikel 10  [Gesetz zur Bestimmung der Zuständigkeiten der unteren Verwaltungsbehörden auf dem Gebiet des Straßenverkehrswesens <br/> (Straßenverkehrszuständigkeitsgesetz – StVZustG)](https://www.revosax.sachsen.de/Text.link?stid=5462)
+### Artikel 10  [Gesetz zur Bestimmung der Zuständigkeiten der unteren Verwaltungsbehörden auf dem Gebiet des Straßenverkehrswesens <br/> (Straßenverkehrszuständigkeitsgesetz – StVZustG)](../../state-treaties/germany/sn-5462-aend-abk-zls-und-akmp.md)
 
 ### Artikel 11  Änderung des Sächsischen Denkmalschutzgesetzes
 

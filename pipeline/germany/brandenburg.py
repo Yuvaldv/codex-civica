@@ -133,6 +133,9 @@ def convert(path: Path) -> tuple[str, dict, str, list[str], dict]:
     if not found or not title:
         return path.stem, {}, "", ["no text on the page"], {}
     article = found[0]
+    for x in article.xpath(".//input"):  # a form: what a browser shows for it
+        x.tail = {"checkbox": "☐", "radio": "○"}.get(x.get("type"), "____") + (x.tail or "")
+        x.drop_tree()
     annexes = []
     for x in article.xpath('.//*[@id="att_headline"]'):  # the list of the site itself, with the size of each file
         files = x.getnext()

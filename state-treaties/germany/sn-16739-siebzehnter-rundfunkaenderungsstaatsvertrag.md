@@ -256,4 +256,4 @@ generated_by: "pipeline/germany/saxony.py"
 - **2.** Protokollerklärung der Länder Baden-Württemberg, Berlin, Brandenburg, der Freien Hansestadt Bremen, der Freien und Hansestadt Hamburg, der Länder Niedersachsen, Rheinland-Pfalz, Schleswig-Holstein und des Freistaates Thüringen:
   - Die Länder nehmen in Aussicht, abweichend von § 21 Abs. 7 des ZDF-Staatsvertrages die Zusammensetzung des Fernsehrates bereits rechtzeitig vor Ablauf der nächsten Amtsperiode dahingehend zu überprüfen, ob weiterer Optimierungsbedarf bezüglich der Pluralität dieses Gremiums besteht, dies mit Blick auf eine Berücksichtigung der Beschlussfassung von verschiedenen Landesparlamenten.
 
-- **1** in Kraft: 1. Januar 2016 (siehe [Bekanntmachung vom 6. Januar 2016](https://www.revosax.sachsen.de/vorschrift/16807) (SächsGVBl. S. 36)
+- **1** in Kraft: 1. Januar 2016 (siehe [Bekanntmachung vom 6. Januar 2016](../../state-guidelines/germany/sn-16807-ik-17-raestv.md) (SächsGVBl. S. 36)

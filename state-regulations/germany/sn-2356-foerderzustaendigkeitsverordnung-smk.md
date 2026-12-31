@@ -22,7 +22,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **1.** die am 1. April 2006 in Kraft getretene Verordnung vom 22. März 2006 (SächsGVBl. S. 83),
   - **2.** die teils am 1. August 2006, teils am 31. Dezember 2006 in Kraft getretene [Verordnung vom 25. Juli 2006](https://www.revosax.sachsen.de/vorschrift/5236) (SächsGVBl. S. 436),
   - **3.** die teils am 1. Januar 2007, teils am 31. Juli 2007 in Kraft getretene [Verordnung vom 19. Juli 2007](https://www.revosax.sachsen.de/vorschrift/9558) (SächsGVBl. S. 358),
-  - **4.** die am 15. Mai 2010 in Kraft getretene [Verordnung vom 1. April 2010](https://www.revosax.sachsen.de/vorschrift/11362) (SächsGVBl. S. 121),
+  - **4.** die am 15. Mai 2010 in Kraft getretene [Verordnung vom 1. April 2010](./sn-11362-aend-smkfoerdzuvo.md) (SächsGVBl. S. 121),
   - **5.** den teils am 1. März 2012, teils am 1. Januar 2013 in Kraft getretenen [Artikel 6 der Verordnung vom 11. Dezember 2012](https://www.revosax.sachsen.de/vorschrift/12679#a6) (SächsGVBl. S. 753, 756),
   - **6.** den am 1. Januar 2015 in Kraft getretenen [Artikel 2 der Verordnung vom 24. Juni 2015](https://www.revosax.sachsen.de/vorschrift/16087#a2) (SächsGVBl. S. 410),
   - **7.** den am 1. Oktober 2016 nach ihrem Artikel 3 in Kraft getretenen [Artikel 1](https://www.revosax.sachsen.de/vorschrift/16986#a1) der eingangs genannten Verordnung.

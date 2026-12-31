@@ -17,6 +17,7 @@ import zipfile
 from collections import Counter
 from datetime import date, datetime, timezone
 from multiprocessing import Pool
+from functools import cache
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -59,6 +60,13 @@ def saxon_kind(f: dict) -> str | None:
     return "guideline" if re.match(r"(?:Bekanntmachung|Entscheidung|Beschluss)\b", title) else None
 
 
+@cache
+def same_names() -> set[str]:
+    """Names that Brandenburg uses twice, such as for a treaty and the law that approves it."""
+    names = [line.split(" ", 1)[0].removesuffix(".html").split("__")[-1] for line in (RAW / "bb" / "list.txt").read_text().splitlines()]
+    return {name for name, n in Counter(names).items() if n > 1}
+
+
 def read(job: tuple[str, str, str]) -> dict:
     state, name, given = job
     path = RAW / state / name
@@ -82,6 +90,8 @@ def read(job: tuple[str, str, str]) -> dict:
         else:
             ident, fields, body, errors, more = brandenburg.convert(path)
             kind, new = BB_KINDS[given.strip("/").split("/")[0]], slug(path.stem.split("__")[-1])
+            if path.stem.split("__")[-1] in same_names():
+                new += "-" + slug(path.stem.split("__")[0])
             url = brandenburg.SITE + given
             more["address"] = given
         errors += check.broken_links(body) if state != "by" else []

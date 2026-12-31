@@ -22,7 +22,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Die Sächsische Staatskanzlei gibt das Inkrafttreten des folgenden Staatsvertrages bekannt:
 
-- Der  [Staatsvertrag zwischen dem Land Brandenburg und den Ländern Mecklenburg-Vorpommern, Sachsen-Anhalt und den Freistaaten Thüringen und Sachsen zur Errichtung der Übertragungsstelle Ost (Übertragungsstellenstaatsvertrag)](https://www.revosax.sachsen.de/Text.link?stid=10933)  (SächsGVBl. 2007 S. 146) tritt gemäß seinem Artikel 11 Abs. 3 am 1. Juli 2007 in Kraft.
+- Der  [Staatsvertrag zwischen dem Land Brandenburg und den Ländern Mecklenburg-Vorpommern, Sachsen-Anhalt und den Freistaaten Thüringen und Sachsen zur Errichtung der Übertragungsstelle Ost (Übertragungsstellenstaatsvertrag)](../../state-regulations/germany/sn-10933-aend-beamtenrechtlicher-verordnungen.md)  (SächsGVBl. 2007 S. 146) tritt gemäß seinem Artikel 11 Abs. 3 am 1. Juli 2007 in Kraft.
 
 - Dresden, den 19. Juni 2007
 

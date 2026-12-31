@@ -137,7 +137,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 5  Änderung der Verordnung zur Ausführung personenstandsrechtlicher und familienrechtlicher Vorschriften
 
-- § 6 der Verordnung des Sächsischen Staatsministeriums des Innern zur Ausführung personenstandsrechtlicher und familienrechtlicher Vorschriften ([SächsPStVO](https://www.revosax.sachsen.de/Text.link?stid=12737)) vom 7. Januar 2009 (SächsGVBl. S. 3) wird wie folgt gefasst:
+- § 6 der Verordnung des Sächsischen Staatsministeriums des Innern zur Ausführung personenstandsrechtlicher und familienrechtlicher Vorschriften ([SächsPStVO](../../state-laws/germany/sn-12737-aend-saechshebg.md)) vom 7. Januar 2009 (SächsGVBl. S. 3) wird wie folgt gefasst:
 
 ## „§ 6 Anträge auf Aufhebung einer Ehe; Anfechtung der Vaterschaft
 

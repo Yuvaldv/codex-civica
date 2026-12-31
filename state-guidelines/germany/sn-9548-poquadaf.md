@@ -18,7 +18,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Vom 28. Juni 2007
 
-## \[geändert durch [Bek vom 13. Oktober 2008](https://www.revosax.sachsen.de/Text.link?stid=12539) (SächsABl. S. 1523) und durch [Bek. vom 28. Juni 2012](https://www.revosax.sachsen.de/Text.link?stid=15522) (SächsABl. S. 1012) mit Wirkung vom 1. März 2012\]
+## \[geändert durch [Bek vom 13. Oktober 2008](../../state-regulations/germany/sn-12539-aend-saechsbaupavo.md) (SächsABl. S. 1523) und durch [Bek. vom 28. Juni 2012](https://www.revosax.sachsen.de/Text.link?stid=15522) (SächsABl. S. 1012) mit Wirkung vom 1. März 2012\]
 
 - Aufgrund des Beschlusses des Berufsbildungsausschusses vom 12. Juni 2007 erlässt das Regierungspräsidium Leipzig als zuständige Stelle nach §§ 54, 47 Abs. 1 Satz 1 und § 79 Abs. 4 Satz 1 des [Berufsbildungsgesetzes](https://www.revosax.sachsen.de/federal_laws/83/redirect) ([BBiG](https://www.revosax.sachsen.de/federal_laws/83/redirect)) vom 23. März 2005 (BGBl. I S. 931), das zuletzt durch Artikel 232 der Verordnung vom 31. Oktober 2006 (BGBl. I S. 2407, 2435) geändert worden ist, folgende Prüfungsordnung für die Fortbildungsprüfung zum Nachweis der berufs- und arbeits-pädagogischen Qualifikation der ausbildenden Fachkräfte:
 

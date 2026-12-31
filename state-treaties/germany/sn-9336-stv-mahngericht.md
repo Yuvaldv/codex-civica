@@ -73,4 +73,4 @@ generated_by: "pipeline/germany/saxony.py"
 - Für den Freistaat Sachsen <br/> In Vertretung des Ministerpräsidenten <br/> Der Staatsminister der Justiz <br/> Geert Mackenroth
 - Erfurt, den 11. Januar 2007
 - Für den Freistaat Thüringen <br/> In Vertretung des Ministerpräsidenten <br/> Der Justizminister <br/> Harald Schliemann
-  - **1** in Kraft: 1. Mai 2007 \[[Bek. vom 9. Mai 2007](https://www.revosax.sachsen.de/Text.link?stid=10943) (SächsGVBl. S. 186)\]
+  - **1** in Kraft: 1. Mai 2007 \[[Bek. vom 9. Mai 2007](../../state-regulations/germany/sn-10943-aend-saechsschiffvo.md) (SächsGVBl. S. 186)\]

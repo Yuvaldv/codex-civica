@@ -16,7 +16,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## Verordnung des Sächsischen Staatsministeriums für Kultus über die Anforderungen an die Qualifikation und Fortbildung der pädagogischen Fachkräfte in Kindertageseinrichtungen, der Kindertagespflegepersonen und der Fachberater (Sächsische Qualifikations- und Fortbildungsverordnung pädagogischer Fachkräfte – SächsQualiVO)<sup>1</sup>
 
-- erlassen als Artikel 1 der [ Verordnung des Sächsischen Staatsministeriums für Kultus und Sport über die Anforderungen an die Qualifikation und Fortbildung der pädagogischen Fachkräfte in Kindertageseinrichtungen, der Kindertagespflegepersonen und der Fachberater (Sächsische Qualifikations- und Fortbildungsverordnung pädagogischer Fachkräfte – SächsQualiVO) und zur Änderung der Sächsischen Integrationsverordnung ](https://www.revosax.sachsen.de/vorschrift/11516)
+- erlassen als Artikel 1 der [ Verordnung des Sächsischen Staatsministeriums für Kultus und Sport über die Anforderungen an die Qualifikation und Fortbildung der pädagogischen Fachkräfte in Kindertageseinrichtungen, der Kindertagespflegepersonen und der Fachberater (Sächsische Qualifikations- und Fortbildungsverordnung pädagogischer Fachkräfte – SächsQualiVO) und zur Änderung der Sächsischen Integrationsverordnung ](./sn-11516-saechsqualivo-und-aend-saechsintegrvo.md)
 
 - Vom 20. September 2010
 

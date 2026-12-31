@@ -21,7 +21,7 @@ generated_by: "pipeline/germany/saxony.py"
 - Aufgrund des Artikels 6 Absatz 1 des [Gesetzes vom 13. Dezember 2023](https://www.revosax.sachsen.de/vorschrift/20338#a6) (SächsGVBl. S. 876, 883) wird nachstehend der Wortlaut des Verwaltungsvollstreckungsgesetzes für den Freistaat Sachsen in der seit dem 31. Dezember 2023 geltenden Fassung bekannt gemacht. Die Neufassung berücksichtigt:
   - **1.** die Fassung der Bekanntmachung des Gesetzes vom 10. September 2003 (SächsGVBl. S. 614, 913),
   - **2.** den am 1. August 2008 in Kraft getretenen [Artikel 25 des Gesetzes vom 29. Januar 2008](https://www.revosax.sachsen.de/vorschrift/9842#a25) (SächsGVBl. S. 138, 160),
-  - **3.** das am 31. Oktober 2013 in Kraft getretene [Gesetz vom 6. Oktober 2013](https://www.revosax.sachsen.de/vorschrift/13788) (SächsGVBl. S. 802),
+  - **3.** das am 31. Oktober 2013 in Kraft getretene [Gesetz vom 6. Oktober 2013](./sn-13788-2-g-zur-aend-des-saechsvwvg.md) (SächsGVBl. S. 802),
   - **4.** den am 27. April 2019 in Kraft getretenen [Artikel 2 Absatz 1 des Gesetzes vom 5. April 2019](https://www.revosax.sachsen.de/vorschrift/18085#x2) (SächsGVBl. S. 245, 251),
   - **5.** den am 31. Dezember 2023 in Kraft getretenen [Artikel 1](https://www.revosax.sachsen.de/vorschrift/20338#a1) des eingangs genannten Gesetzes.
 

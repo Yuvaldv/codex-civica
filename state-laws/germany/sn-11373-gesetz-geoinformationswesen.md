@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Der Sächsische Landtag hat am 19. Mai 2010 das folgende Gesetz beschlossen:
 
-### Artikel 1  Gesetz über die Geodateninfrastruktur im Freistaat Sachsen (Sächsisches Geodateninfrastrukturgesetz – [SächsGDIG)](https://www.revosax.sachsen.de/Text.link?stid=13849)
+### Artikel 1  Gesetz über die Geodateninfrastruktur im Freistaat Sachsen (Sächsisches Geodateninfrastrukturgesetz – [SächsGDIG)](./sn-13849-aend-saechspolg-und-weiterer-gesetze.md)
 
 ### Artikel 2  Änderung des Sächsischen Vermessungs- und Geobasisinformationsgesetzes
 

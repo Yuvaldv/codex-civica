@@ -112,7 +112,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 5  Änderung des Gesetzes zum Neunten Rundfunkänderungsstaatsvertrag
 
-- In Absatz 2 des [Gesetzes zum Neunten Rundfunkänderungsstaatsvertrag](https://www.revosax.sachsen.de/Text.link?stid=10428) vom 24. Januar 2007 (SächsGVBl. S. 17) werden die Wörter „Das Regierungspräsidium“ durch die Wörter „Die Landesdirektion“ ersetzt.
+- In Absatz 2 des [Gesetzes zum Neunten Rundfunkänderungsstaatsvertrag](../../state-regulations/germany/sn-10428-vo-aufhebung-von-baubeschraenkungsgebieten-nach-107-abs-4-bbergg.md) vom 24. Januar 2007 (SächsGVBl. S. 17) werden die Wörter „Das Regierungspräsidium“ durch die Wörter „Die Landesdirektion“ ersetzt.
 
 ## Teil 4 Anpassungen im Bereich des Staatsministeriums des Innern
 
@@ -382,7 +382,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **2.** § 4 Abs. 1 Satz 3 wird gestrichen.
   - **3.** In § 28 Abs. 7 Satz 2 werden die Wörter „das Regierungspräsidium“ durch die Wörter „die Landesdirektion“ ersetzt.
 
-### Artikel 29  [Gesetz<br/> über die Verteilung der Lastentragungspflicht bei der Übertragung von Förderaufgaben nach den Regelungen der Europäischen Gemeinschaften vom Freistaat Sachsen auf die Landkreise und Kreisfreien Städte <br/> (Sächsisches Lastentragungsgesetz – SächsLastG)](https://www.revosax.sachsen.de/Text.link?stid=11622)
+### Artikel 29  [Gesetz<br/> über die Verteilung der Lastentragungspflicht bei der Übertragung von Förderaufgaben nach den Regelungen der Europäischen Gemeinschaften vom Freistaat Sachsen auf die Landkreise und Kreisfreien Städte <br/> (Sächsisches Lastentragungsgesetz – SächsLastG)](../../state-regulations/germany/sn-11622-aend-saechskorvo.md)
 
 ## Teil 6 Anpassungen im Bereich des Staatsministeriums der Justiz
 
@@ -525,7 +525,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 35  Änderung des Straßenverkehrszuständigkeitsgesetzes
 
-- Das Gesetz zur Bestimmung der Zuständigkeiten der unteren Verwaltungsbehörden auf dem Gebiet des Straßenverkehrswesens (Straßenverkehrszuständigkeitsgesetz – [StVZustG](https://www.revosax.sachsen.de/Text.link?stid=5462)) vom 5. Mai 2004 (SächsGVBl. S. 148, 153) wird wie folgt geändert:
+- Das Gesetz zur Bestimmung der Zuständigkeiten der unteren Verwaltungsbehörden auf dem Gebiet des Straßenverkehrswesens (Straßenverkehrszuständigkeitsgesetz – [StVZustG](../../state-treaties/germany/sn-5462-aend-abk-zls-und-akmp.md)) vom 5. Mai 2004 (SächsGVBl. S. 148, 153) wird wie folgt geändert:
   - **1.** § 1 Abs. 3 wird wie folgt geändert:
     - **a)** Die Wörter „das Autobahnamt Sachsen“ werden durch die Wörter „das Landesamt für Straßenbau“ ersetzt.
     - **b)** Die Wörter „das Regierungspräsidium“ werden durch die Wörter „die Landesdirektion“ ersetzt.
