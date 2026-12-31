@@ -107,7 +107,7 @@ async function markdown() {
 
 /** Links between the files of the repository -> links between the pages of the site. */
 const siteLinks = (html, baseUrl, folder) => html
-  .replace(/href="\.\.\/\.\.\/((?:laws|regulations)\/[a-z-]+\/[\w-]+)\.md/g, `href="${baseUrl}$1`)
+  .replace(/href="\.\.\/\.\.\/((?:laws|regulations|state-[a-z]+)\/[a-z-]+\/[\w-]+)\.md/g, `href="${baseUrl}$1`)
   .replace(/href="\.\/([\w-]+)\.md/g, `href="${baseUrl}${folder}/$1`);
 
 /** Marks the notes on provisions that start on a later day; see future-notes.js. */

@@ -96,6 +96,22 @@ def page_words(markdown: str) -> list[str]:
     return html.unescape(re.sub(r"\\(.)", r"\1", text)).split()
 
 
+def joined(source: str, markdown: str) -> list[str]:
+    """Words that stand apart in the source and run together on the page. The page must have the same signs in the same order."""
+    def signs(words: list[str]) -> tuple[str, set[int]]:
+        ends, n = set(), 0
+        for w in words:
+            n += len(w)
+            ends.add(n)
+        return "".join(words), ends
+    (a, apart), (b, ours) = signs(source.split()), signs(page_words(markdown))
+    if a != b:
+        i = next((i for i, (x, y) in enumerate(zip(a, b)) if x != y), min(len(a), len(b)))
+        return [f"order: source “{a[max(0, i - 25):i + 25]}”, page “{b[max(0, i - 25):i + 25]}”"]
+    lost = sorted(apart - ours)
+    return [f"{len(lost)} lost spaces: " + ", ".join(a[max(0, i - 12):i] + "|" + a[i:i + 12] for i in lost[:4])] if lost else []
+
+
 def compare(xml: bytes, markdown: str) -> list[str]:
     """Empty if every word of the source is on the page, in its order, and no other."""
     # "(7)¹Die": the page sets the number of a paragraph apart from what follows.

@@ -249,6 +249,142 @@
         ],
         "byName": true
       }
-    }
+    },
+      "state-laws": {
+        "type": "state-law",
+        "path": "state-laws/germany",
+        "mould": true,
+        "indexLabel": "Landesgesetze",
+        "title": "Landesgesetze",
+        "one": "Ein Landesgesetz",
+        "many": "Landesgesetze",
+        "inText": "In den Landesgesetzen",
+        "menu": {
+          "by": {
+            "state": "Land",
+            "year": "Jahr"
+          },
+          "links": {
+            "/state-laws/germany": "Alle Landesgesetze"
+          }
+        },
+        "filter": {
+          "example": "z. B. Bauordnung",
+          "fields": {
+            "state": "Land",
+            "year": "Jahr"
+          },
+          "details": [
+            "state",
+            "year"
+          ],
+          "byName": true
+        },
+        "alsoFind": [
+          "abbreviations"
+        ]
+      },
+      "state-regulations": {
+        "type": "state-regulation",
+        "path": "state-regulations/germany",
+        "mould": true,
+        "indexLabel": "Landesverordnungen",
+        "title": "Landesverordnungen",
+        "one": "Eine Landesverordnung",
+        "many": "Landesverordnungen",
+        "inText": "In den Landesverordnungen",
+        "menu": {
+          "by": {
+            "state": "Land",
+            "year": "Jahr"
+          },
+          "links": {
+            "/state-regulations/germany": "Alle Landesverordnungen"
+          }
+        },
+        "filter": {
+          "example": "z. B. Naturschutzgebiet",
+          "fields": {
+            "state": "Land",
+            "year": "Jahr"
+          },
+          "details": [
+            "state",
+            "year"
+          ],
+          "byName": true
+        },
+        "alsoFind": [
+          "abbreviations"
+        ]
+      },
+      "state-guidelines": {
+        "type": "state-guideline",
+        "path": "state-guidelines/germany",
+        "mould": true,
+        "indexLabel": "Verwaltungsvorschriften der Länder",
+        "title": "Verwaltungsvorschriften der Länder",
+        "one": "Eine Verwaltungsvorschrift eines Landes",
+        "many": "Verwaltungsvorschriften der Länder",
+        "inText": "In den Verwaltungsvorschriften der Länder",
+        "menu": {
+          "by": {
+            "state": "Land",
+            "year": "Jahr"
+          },
+          "links": {
+            "/state-guidelines/germany": "Alle Verwaltungsvorschriften der Länder"
+          }
+        },
+        "filter": {
+          "example": "z. B. Förderrichtlinie",
+          "fields": {
+            "state": "Land",
+            "year": "Jahr"
+          },
+          "details": [
+            "state",
+            "year"
+          ],
+          "byName": true
+        },
+        "alsoFind": [
+          "abbreviations"
+        ]
+      },
+      "state-treaties": {
+        "type": "state-treaty",
+        "path": "state-treaties/germany",
+        "mould": true,
+        "indexLabel": "Staatsverträge der Länder",
+        "title": "Staatsverträge der Länder",
+        "one": "Ein Staatsvertrag eines Landes",
+        "many": "Staatsverträge der Länder",
+        "inText": "In den Staatsverträgen der Länder",
+        "menu": {
+          "by": {
+            "state": "Land",
+            "year": "Jahr"
+          },
+          "links": {
+            "/state-treaties/germany": "Alle Staatsverträge der Länder"
+          }
+        },
+        "filter": {
+          "example": "z. B. Rundfunk",
+          "fields": {
+            "state": "Land",
+            "year": "Jahr"
+          },
+          "details": [
+            "state",
+            "year"
+          ],
+          "byName": true
+        },
+        "alsoFind": [
+          "abbreviations"
+        ]
+      }
   }
 }

@@ -117,6 +117,25 @@ const valuesOfOther = data => ({
 
 const collection = {describe, values, sort: (a, b) => a.name.localeCompare(b.name, 'de')};
 
+// The law of the states; see pipeline/germany/states_convert.py.
+const ofState = {
+  describe: data => ({...describe(data), state: data.state}),
+  values: data => ({
+    state: data.state,
+    issued: data.publication_date ? day(data.publication_date) : null,
+    thisVersion: data.this_version_from ? day(data.this_version_from) : null,
+    statement: data.status ?? null,
+    classification: data.classification ?? null,
+    retrieved: day(data.source_retrieved_at),
+    originalUrl: data.source_url,
+    originalName: data.source_name,
+  }),
+  // The same name in two states, or twice in one.
+  apart: [text => text.law.state, text => text.law.year && `${text.law.state}, ${text.law.year}`, text => text.data.classification],
+  apartFromLaw: 'Landesrecht',
+  sort: collection.sort,
+};
+
 // A page about a state, not a text: where its law stands and who can help. See pipeline/germany/states.py.
 const states = {
   describe: data => ({
@@ -146,4 +165,8 @@ module.exports = {
   'extension-orders': {...collection, values: valuesOfOther},
   treaties: {...collection, values: valuesOfOther},
   states,
+  'state-laws': ofState,
+  'state-regulations': ofState,
+  'state-guidelines': ofState,
+  'state-treaties': ofState,
 };

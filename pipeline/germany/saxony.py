@@ -1,15 +1,12 @@
 #!/usr/bin/env python3
-"""Law of Saxony: the pages of REVOSax -> Markdown. So far for the sample only.
-
-  python pipeline/germany/saxony.py --html FILE [--html FILE] --out FOLDER
+"""Law of Saxony: the pages of REVOSax -> Markdown. Run by states_convert.py.
 
 https://www.revosax.sachsen.de/vorschrift/<id> shows one law in <article id="lesetext">.
 A tag that is not known here is an error, and every letter of the source must be on the page.
 """
 from __future__ import annotations
 
-import argparse
-import json
+import copy
 import re
 import sys
 from collections import Counter
@@ -20,7 +17,6 @@ from lxml import html as lxml_html
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "pipeline"))
 
-from common.frontmatter import render_frontmatter  # noqa: E402
 from common.law_markdown import render_body  # noqa: E402
 from common.law_model import Law, Node, Run, Source  # noqa: E402
 from germany import check  # noqa: E402
@@ -28,7 +24,11 @@ from germany.orders import letters  # noqa: E402
 
 SITE = "https://www.revosax.sachsen.de"
 SPACE = re.compile(r"\s+")
-INLINE = {"span", "strong", "b", "em", "i", "u"}
+# "<abgebendes Land>" in a text is meant as words, but looks like a tag.
+TAGS = "a abbr acronym address area big blink cite code figcaption figure ins kbd map picture pre samp source strike var wbr article aside b base blockquote body br button caption center col colgroup dd del dfn div dl dt em fieldset font footer form h1 h2 h3 h4 h5 h6 head header hr html i iframe img input ins label legend li link main meta nav noscript object ol optgroup option p param q s script section select small span strike strong style sub sup svg path g table tbody td textarea tfoot th thead title tr tt u ul"
+WORDS = re.compile(rf"<(?=/?[A-Za-zÄÖÜäöü])(?!/?(?:{'|'.join(TAGS.split())})(?![\wäöüß.-]))")
+PICTURES = "/img/germany/sachsen"
+INLINE = {"abbr", "acronym", "small", "span", "strong", "b", "em", "i", "u"}
 GROUPS = {"header", "section", "div", "nav", "footer"}
 HEADS = {"h2", "h3", "h4", "h5", "h6"}
 MONTHS = "Januar Februar März April Mai Juni Juli August September Oktober November Dezember".split()
@@ -44,12 +44,26 @@ def day(text: str) -> str | None:
 
 
 class Page:
+    folder = PICTURES
+
+    @staticmethod
+    def link(href: str) -> str | None:  # to another law, on the official site
+        return SITE + href if href.startswith("/") else None
+
+    @staticmethod
+    def picture(address: str) -> str | None:
+        m = re.search(r"(?:GetAttachment\.link\?id=|/attachments/)(\d+)(?:\.\w+)?$", address)
+        return m and m[1]
+
     def __init__(self, article):
         self.unknown: Counter = Counter()
         self.nodes: list[Node] = []
+        self.pictures: list[str] = []
+        self.numbers: list[str] = []  # of lists that a browser numbers: not in the words of the source
         self.walk(article, 0)
 
-    def inline(self, x) -> list[Run]:
+    def inline(self, x, whole: bool = True) -> list[Run]:
+        """whole: a paragraph, whose first and last spaces do not count."""
         out = [Run(SPACE.sub(" ", x.text or ""))]
         for y in x:
             if not isinstance(y.tag, str):  # a comment
@@ -57,20 +71,31 @@ class Page:
             elif y.tag == "br":
                 out.append(Run("\n"))
             elif y.tag in ("sup", "sub"):
+                if re.match(r"\s+\S", y.text_content()):
+                    out.append(Run(" "))
                 out.append(Run(squeeze(y.text_content()), y.tag))
+                if re.search(r"\S\s+$", y.text_content()):
+                    out.append(Run(" "))
             elif y.tag == "a":
-                inner, href = self.inline(y), y.get("href") or ""
-                if href.startswith("/"):  # to another law, on the official site
-                    out.append(Run("", "link", url=SITE + href, runs=inner))
+                inner, href = self.inline(y, False), y.get("href") or ""
+                if (goal := self.link(href)) and not any(z.tag == "a" for z in y.iterancestors()):
+                    out.append(Run("", "link", url=goal, runs=inner))
                 else:
                     out += inner
             elif y.tag in INLINE:
-                out += self.inline(y)
+                out += self.inline(y, False)
+            elif y.tag == "img" and (name := self.picture(y.get("src") or "")):
+                self.pictures.append(y.get("src"))
+                out.append(Run(y.get("title") or y.get("alt") or "Abbildung", "image", url=f"{self.folder}/{name}"))
+            elif y.tag in HEADS or y.tag == "p":  # misplaced in the source: a line of its own
+                out += [Run("\n"), *self.inline(y), Run("\n")]
+            elif y.tag == "hr":
+                pass
             else:
                 self.unknown[y.tag] += 1
-                out += self.inline(y)
+                out += self.inline(y, False)
             out.append(Run(SPACE.sub(" ", y.tail or "")))
-        return self.trim(out)
+        return self.trim(out) if whole else [r for r in out if r.text or r.runs]
 
     @staticmethod
     def trim(runs: list[Run]) -> list[Run]:
@@ -117,7 +142,7 @@ class Page:
 
         for y in list(x):
             tail = y.tail
-            if y.tag in ("p", "dl", "ul", "ol", "table", "div"):
+            if y.tag in ("p", "dl", "ul", "ol", "table", "div", "dd", *HEADS):
                 close()
                 self.add(out, y)
                 line.text = tail
@@ -127,40 +152,78 @@ class Page:
         return out
 
     def add(self, out: list[Node], y) -> None:
-        if y.tag == "p":
+        if y.tag == "p" or y.tag in HEADS:
             out += self.paragraph(y)
-        elif y.tag == "div":
+        elif y.tag in ("div", "dd"):
             out += self.blocks(y)
         elif y.tag == "table":
             out += self.table(y)
         else:
             items = self.items(y)
-            if out and out[-1].kind == "paragraph":  # a list belongs to the paragraph before it
+            # A list belongs to the paragraph before it; after an entry of a list it goes on with that list.
+            goes_on = out and out[-1].number and (out[-1].number[0] != "(" or items and (items[0].number or "").startswith("("))
+            if out and out[-1].kind == "paragraph" and not goes_on:
                 out[-1].children += items
             else:
                 out += items
 
     def items(self, x) -> list[Node]:
+        """A list. In <dl> the source sets it in columns: a sign in column 2 belongs to the last sign in column 1."""
         out: list[Node] = []
-        mark = None
-        for k, y in enumerate(y for y in x if isinstance(y.tag, str)):
+        if x.tag != "dl":
+            for k, y in enumerate(y for y in x if isinstance(y.tag, str)):
+                if y.tag != "li":
+                    self.unknown[f"{x.tag}/{y.tag}"] += 1
+                number = f"{k + 1}." if x.tag == "ol" else None
+                if number:
+                    self.numbers.append(number)
+                out.append(self.entry(number, self.blocks(y)))
+            return out
+        above: list[tuple[int, Node]] = []  # the entries that are open, with their columns
+        marks: list[tuple[int, str]] = []
+
+        def put(node: Node, column: int) -> None:
+            while above and above[-1][0] >= column:
+                above.pop()
+            (above[-1][1].children if above else out).append(node)
+
+        def close(inner: list[Node]) -> None:
+            nonlocal marks
+            if not marks:
+                for node in inner:  # goes on with what stands above it
+                    put(node, 99 if above else 1)
+                return
+            for k, (column, mark) in enumerate(marks):
+                node = self.entry(mark, inner if k == len(marks) - 1 else [])
+                put(node, column)
+                above.append((column, node))
+            marks = []
+
+        column = 0
+        for y in x:
+            if not isinstance(y.tag, str):
+                continue
+            if y.tag not in ("dt", "dd"):
+                self.unknown[f"dl/{y.tag}"] += 1
+                continue
             if y.tag == "dt":
-                if mark:
-                    out.append(Node("paragraph", number=mark))
-                mark = squeeze(y.text_content())
-            elif y.tag in ("dd", "li"):
-                inner = self.blocks(y)
-                number = mark if y.tag == "dd" else f"{k + 1}." if x.tag == "ol" else None
-                first = inner.pop(0) if inner and inner[0].kind == "paragraph" and not inner[0].number else Node("paragraph")
-                node = Node("paragraph", number=number or None, runs=first.runs, children=first.children + inner)
-                if node.number or node.runs or y.tag == "li":
-                    out.append(node)
-                else:
-                    out += node.children
-                mark = None
+                if marks:
+                    close([])
+                column = 0
+            column += 1
+            if y.tag == "dt" or re.fullmatch(r"td_\d+", y.get("class") or ""):
+                if mark := squeeze(y.text_content()):
+                    marks.append((column, mark))
             else:
-                self.unknown[f"{x.tag}/{y.tag}"] += 1
-        return out + ([Node("paragraph", number=mark)] if mark else [])
+                close(self.blocks(y))
+        if marks:
+            close([])
+        return out
+
+    @staticmethod
+    def entry(number: str | None, inner: list[Node]) -> Node:
+        first = inner.pop(0) if inner and inner[0].kind == "paragraph" and not inner[0].number else Node("paragraph")
+        return Node("paragraph", number=number, runs=first.runs, children=first.children + inner)
 
     def cell(self, x) -> list[Run]:
         out: list[Run] = []
@@ -203,31 +266,90 @@ class Page:
         else:
             self.nodes.append(Node("heading", level=max(level, 1), title=self.one_line(runs)))
 
-    def walk(self, x, level: int) -> None:
+    @staticmethod
+    def lists(x) -> list:
+        """The elements of a group. Entries of a list without the list around them get one."""
+        out = []
         for y in list(x):
+            if y.tag in ("dt", "dd"):
+                if not out or out[-1].get("data-made") is None:
+                    out.append(lxml_html.Element("dl", {"data-made": ""}))
+                out[-1].append(y)
+            else:
+                out.append(y)
+        return out
+
+    def walk(self, x, level: int) -> None:
+        def words(text: str | None) -> None:  # words that stand in no paragraph
+            if (text or "").strip():
+                line = lxml_html.Element("p")
+                line.text = text
+                put(line)
+
+        def put(y) -> None:
+            last = self.nodes[-1] if self.nodes else None
+            self.add(last.children if last is not None and last.kind == "section" else self.nodes, y)
+
+        words(x.text)
+        apart = False  # whether a space stands before the element
+        for y in self.lists(x):
             if not isinstance(y.tag, str):
                 continue
             if y.tag in GROUPS:
                 self.walk(y, int(y.get("data-level") or level or 1))
+            elif y.tag in HEADS and "rechtsbereinigt" in (y.get("class") or ""):  # which changes are worked in
+                put(y)
             elif y.tag in HEADS:
                 self.heading(y, level)
             elif y.tag in ("p", "dl", "ul", "ol", "table"):
-                last = self.nodes[-1] if self.nodes else None
-                self.add(last.children if last is not None and last.kind == "section" else self.nodes, y)
-            elif y.tag == "a" and y.get("class") == "fussnote_link" and self.nodes and self.nodes[-1].title:  # the sign of a note right after its heading
-                self.nodes[-1].title += [Run(squeeze(y.text_content()), "sup")]
+                put(y)
+            elif y.tag in ("br", "hr"):
+                pass
+            elif y.tag == "a" and y.get("class") == "fussnote_link" and self.nodes and self.nodes[-1].title and not self.nodes[-1].children:  # the sign of a note right after its heading
+                self.nodes[-1].title += [Run(" ")] * apart + [Run(squeeze(y.text_content()), "sup")]
+            elif y.tag == "sup" and self.nodes and self.nodes[-1].title and not self.nodes[-1].children:  # between two such signs
+                self.nodes[-1].title.append(Run(squeeze(y.text_content()), "sup"))
+                self.nodes[-1].title.append(Run(" "))
+            elif y.tag in INLINE or y.tag in ("sup", "sub", "a", "img"):
+                line = lxml_html.Element("p")
+                line.append(copy.deepcopy(y))
+                line[0].tail = None
+                put(line)
             else:
                 self.unknown[y.tag] += 1
-            if (y.tail or "").strip():
-                self.unknown["words between the paragraphs"] += 1
+            words(y.tail)
+            apart = bool(y.tail) and not y.tail.strip()
 
 
-def convert(path: Path) -> tuple[str, str, list[str]]:
-    root = lxml_html.fromstring(path.read_text(encoding="utf-8"))
+BLOCKS = {"p", "dl", "dt", "dd", "ul", "ol", "li", "table", "tr", "td", "th", "caption", "br", *GROUPS, *HEADS}
+
+
+def printed(x) -> str:
+    """The words of the source in their order, blocks apart from each other."""
+    out = []
+
+    def read(e) -> None:
+        apart = " " if e.tag in BLOCKS else ""
+        out.append(apart + (e.text or "" if isinstance(e.tag, str) else ""))
+        for k, y in enumerate(e):
+            if e.tag == "ol" and y.tag == "li":
+                out.append(f" {k + 1}. ")
+            read(y)
+            out.append(y.tail or "")
+        out.append(apart)
+
+    read(x)
+    return "".join(out)
+
+
+def convert(path: Path) -> tuple[str, dict, str, list[str], dict]:
+    root = lxml_html.fromstring(WORDS.sub("&lt;", path.read_text(encoding="utf-8")))
     article = root.find('.//article[@id="lesetext"]')
     if article is None:
-        return path.stem, "", ["no text on the page"]
-    source = letters(article.text_content())
+        return path.stem, {"title": squeeze(root.xpath('string(//h1[@id="page-title"])'))}, "", ["no text on the page"], {}
+    heading = article_head(root)
+    source = letters(article.text_content())  # before the page is taken apart
+    words = printed(article)
     title = squeeze(root.xpath('string(//h1[@id="page-title"])'))
     ident = (root.xpath('string(//link[@rel="canonical"]/@href)') or path.stem).rsplit("/", 1)[-1]
     cite = squeeze(root.xpath('string(//p[@class="vollzitat"])')).removeprefix("Vollzitat: ")
@@ -235,33 +357,25 @@ def convert(path: Path) -> tuple[str, str, list[str]]:
     page = Page(article)
     law = Law(ident, "germany", "de", title, "consolidated", Source("", "", "", "", "", ""), body=page.nodes)
     body = render_body(law, {}, lambda run: run.url)
+    source += letters("".join(page.numbers))
     ours = letters("".join(check.page_words(body.split("\n", 1)[1])))
     errors = [f"unknown tags {dict(page.unknown)}"] if page.unknown else []
     if source != ours:
         errors.append(f"letters lost {dict((source - ours).most_common(9))}, added {dict((ours - source).most_common(9))}")
+    else:
+        errors += check.joined(words, body.split("\n", 1)[1])
+    place = squeeze(root.xpath('string(//div[@class="box"][div[contains(.,"Fundstelle")]]/div[@class="box-body"])'))
+    number = re.search(r"Fsn-Nr\.: ?(\S+)", place)
+    ended = re.search(r"außer Kraft mit Ablauf des: ?(.+)", since)
+    until = re.search(r"gültig bis: ?(.+)", since)
     fields = {
-        "title": title, "state": "Sachsen", "publication_date": day(cite), "this_version_from": day(since), "status": cite,
-        "text_version": "consolidated", "source_name": "REVOSax (Sächsische Staatskanzlei)", "source_url": f"{SITE}/vorschrift/{ident}",
-        "generated_by": "pipeline/germany/saxony.py",
+        "title": title, "publication_date": day(cite), "this_version_from": day(since.split("Vorschrift")[0].split("gültig bis")[0]), "status": cite,
+        "classification": number[1] if number else None, "gazette": place.split(" ")[0] if place else None, "heading": heading,
+        "last_day": day(ended[1]) if ended else None, "version_until": day(until[1]) if until else None,
     }
-    return ident, render_frontmatter([f"{k}: {json.dumps(v, ensure_ascii=False)}" for k, v in fields.items() if v]) + body, errors
+    return ident, fields, body, errors, {"files": page.pictures}
 
 
-def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--html", action="append", required=True, type=Path)
-    parser.add_argument("--out", required=True, type=Path)
-    args = parser.parse_args()
-    args.out.mkdir(parents=True, exist_ok=True)
-    bad = 0
-    for path in args.html:
-        ident, page, errors = convert(path)
-        bad += bool(errors)
-        if not errors:
-            (args.out / f"{ident}.md").write_text(page, encoding="utf-8", newline="\n")
-        print("FAIL" if errors else "ok", ident, len(page), "; ".join(errors)[:500])
-    return 1 if bad else 0
-
-
-if __name__ == "__main__":
-    raise SystemExit(main())
+def article_head(root) -> str:
+    head = root.find('.//article[@id="lesetext"]/header')
+    return squeeze(head.text_content())[:300] if head is not None else ""

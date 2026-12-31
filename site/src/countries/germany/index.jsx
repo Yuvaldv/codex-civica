@@ -223,8 +223,42 @@ const states = {
   ),
 };
 
+// The law of the states. The official page of each says from when this version applies.
+const ofState = {
+  Top: () => {
+    const {status, notices} = useWords();
+    return (
+      <>
+        <Bubbles>
+          <Bubble>{mark('state')}</Bubble>
+          <Bubble>{mark('kind')}</Bubble>
+          <If name="year"><Bubble>{mark('year')}</Bubble></If>
+          <If name="startsOn"><Bubble>{status.notYet}</Bubble></If>
+          <If name="ended"><EndedBadge label={mark('endedLabel')} /></If>
+        </Bubbles>
+        <If name="startsOn"><Notice title={status.notYet}><p>{say(notices.notYet, {day: mark('startsOn')})}</p></Notice></If>
+        <dl className={styles.facts}>
+          <Fact name="issued" title="Datum" />
+          <Fact name="thisVersion" title="Fassung laut Quelle gültig ab" />
+          <Fact name="statement" title="Stand laut Quelle" />
+          <Fact name="classification" title="Gliederungsnummer" />
+          <div>
+            <dt>Quelle</dt>
+            <dd><a href={mark('sourceUrl')} target="_blank" rel="noopener noreferrer">{mark('sourceName')}</a>, abgerufen am {mark('retrieved')}</dd>
+          </div>
+        </dl>
+      </>
+    );
+  },
+  Bottom,
+};
+
 export default {
   states,
+  'state-laws': ofState,
+  'state-regulations': ofState,
+  'state-guidelines': ofState,
+  'state-treaties': ofState,
   guidelines,
   'extension-orders': extensionOrders,
   treaties,

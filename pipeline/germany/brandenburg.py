@@ -1,0 +1,147 @@
+#!/usr/bin/env python3
+"""Law of Brandenburg: the pages of BRAVORS -> Markdown.
+
+https://bravors.brandenburg.de shows one text in <div class="reiterbox_innen_text">, written by hand in an editor.
+The rules are those of Saxony (saxony.py): an unknown tag is an error, and every word of the source must be on the page.
+"""
+from __future__ import annotations
+
+import re
+import sys
+from pathlib import Path
+
+from lxml import html as lxml_html
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "pipeline"))
+
+from common.law_markdown import render_body  # noqa: E402
+from common.law_model import Law, Node, Source  # noqa: E402
+from germany import check, saxony  # noqa: E402
+from germany.orders import letters  # noqa: E402
+from germany.saxony import day, squeeze  # noqa: E402
+
+SITE = "https://bravors.brandenburg.de"
+ROMAN = [(1000, "m"), (900, "cm"), (500, "d"), (400, "cd"), (100, "c"), (90, "xc"), (50, "l"), (40, "xl"), (10, "x"), (9, "ix"), (5, "v"), (4, "iv"), (1, "i")]
+STYLES = {"a": "lower-alpha", "A": "upper-alpha", "i": "lower-roman", "I": "upper-roman", "1": "decimal",
+          "lower-latin": "lower-alpha", "upper-latin": "upper-alpha"}
+BULLETS = {"disc", "circle", "square", "none"}
+
+
+def letters_of(n: int) -> str:
+    out = ""
+    while n:
+        n, k = divmod(n - 1, 26)
+        out = chr(97 + k) + out
+    return out
+
+
+def roman(n: int) -> str:
+    out = ""
+    for value, sign in ROMAN:
+        while n >= value:
+            out, n = out + sign, n - value
+    return out
+
+
+def style_of(x) -> str:
+    m = re.search(r"list-style(?:-type)?\s*:\s*([a-z-]+)", x.get("style") or "")
+    kind = m[1] if m else x.get("type") or "decimal"
+    return STYLES.get(kind, kind)
+
+
+def numbered(x) -> dict:
+    """What a browser prints before the entries of <ol>: entry -> sign."""
+    out, n, kind = {}, int(x.get("start") or 1), style_of(x)
+    for y in x:
+        if y.tag != "li":
+            continue
+        if (y.get("value") or "").isdigit():
+            n = int(y.get("value"))
+        own = style_of(y) if y.get("style") and "list-style" in y.get("style") or y.get("type") else kind
+        if own in BULLETS:
+            out[y] = None
+        elif own == "decimal":
+            out[y] = f"{n}."
+        elif own in ("lower-alpha", "upper-alpha", "lower-roman", "upper-roman"):
+            sign = letters_of(n) if "alpha" in own else roman(n)
+            out[y] = (sign.upper() if own.startswith("upper") else sign) + "."
+        else:
+            raise ValueError(f"list style {own}")
+        n += 1
+    return out
+
+
+class Page(saxony.Page):
+    folder = "/img/germany/brandenburg"
+
+    @staticmethod
+    def link(href: str) -> str | None:
+        if href.startswith("/") and not href.startswith("//"):
+            return SITE + href
+        return href if re.match(r"https?://", href) else None
+
+    @staticmethod
+    def picture(address: str) -> str | None:
+        address = address.removeprefix(SITE)
+        return re.sub(r"[^\w.-]", "_", address.strip("/").removeprefix("sixcms/media.php/")) if address.startswith("/") else None
+
+    def items(self, x) -> list[Node]:
+        if x.tag != "ol":
+            return super().items(x)
+        signs, out = numbered(x), []
+        for y in x:
+            if y.tag == "li":
+                if signs[y]:
+                    self.numbers.append(signs[y])
+                out.append(self.entry(signs[y], self.blocks(y)))
+            elif y.tag in ("ol", "ul"):  # a list right in a list belongs to the entry before it
+                inner = self.items(y)
+                if out:
+                    out[-1].children += inner
+                else:
+                    out += inner
+            elif isinstance(y.tag, str):
+                self.unknown[f"ol/{y.tag}"] += 1
+        return out
+
+
+def printed(x) -> str:
+    out = []
+
+    def read(e, sign: str | None) -> None:
+        apart = " " if e.tag in saxony.BLOCKS else ""
+        out.append(apart + (f"{sign} " if sign else "") + (e.text or "" if isinstance(e.tag, str) else ""))
+        signs = numbered(e) if e.tag == "ol" else {}
+        for y in e:
+            read(y, signs.get(y))
+            out.append(y.tail or "")
+        out.append(apart)
+
+    read(x, None)
+    return "".join(out)
+
+
+def convert(path: Path) -> tuple[str, dict, str, list[str], dict]:
+    root = lxml_html.fromstring(saxony.WORDS.sub("&lt;", path.read_text(encoding="utf-8")))
+    found = root.xpath('//div[@class="reiterbox_innen_text"]')
+    title = squeeze(root.xpath('string(//h2[@id="norm_title"])'))
+    if not found or not title:
+        return path.stem, {}, "", ["no text on the page"], {}
+    article = found[0]
+    source, words = letters(article.text_content()), printed(article)
+    head = root.xpath('//div[@class="reiterbox_innen_kopf"]')
+    state = squeeze(" ".join(t for t in head[0].itertext())) if head else ""
+    page = Page(article)
+    law = Law(path.stem, "germany", "de", title, "consolidated", Source("", "", "", "", "", ""), body=page.nodes)
+    body = render_body(law, {}, lambda run: run.url)
+    source += letters("".join(page.numbers))
+    text = body.split("\n", 1)[1]
+    ours = letters("".join(check.page_words(text)))
+    errors = [f"unknown tags {dict(page.unknown)}"] if page.unknown else []
+    if source != ours:
+        errors.append(f"letters lost {dict((source - ours).most_common(9))}, added {dict((ours - source).most_common(9))}")
+    else:
+        errors += check.joined(words, text)
+    state = state.removeprefix(title).strip()
+    return path.stem, {"title": title, "publication_date": day(state), "status": state}, body, errors, {"files": page.pictures}
