@@ -254,8 +254,9 @@ class Law:
         if not act or not act.published:
             return None, ""
         number = section.split(":")[-1].rstrip("+")
-        if number in act.sections:
-            return act.sections[number], ""
+        if number in act.sections:  # two clauses may name it, each for another part of it
+            again = any(re.search(rf"(?<![\dא-ת.(]){re.escape(number)}(?![\dא-ת])", re.split("כנוסח|ביום|בתום|מיום", c)[0].split("למעט")[0]) for c in act.unclear)
+            return act.sections[number], "unclear" if again else ""
         doubts = [c for c in act.unclear if concerns(c, section, self, key)]
         if not doubts:
             return act.day or act.published, ""
