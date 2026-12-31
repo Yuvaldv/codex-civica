@@ -133,9 +133,23 @@ def rounds(law: str, raw: dict, history: dict, same: dict | None = None, older: 
             raise SystemExit(f"{len(parts) // 2} parts of {len(shown)}")
         return {shown[int(i)]: md.strip() for i, md in zip(parts[1::2], parts[2::2])}
 
+    def some(today: dict[str, str], texts: dict[str, str], keys: list[str]) -> dict[str, str]:
+        """The old wordings of these units as markdown, without those that can't be read, such as a table that was never closed."""
+        try:
+            made = page(today | {k: texts[k] for k in keys})
+            return {k: made[k] for k in keys}
+        except (openlaw.Unsupported, SystemExit, KeyError, ValueError, IndexError):
+            if len(keys) == 1:
+                return {}
+            half = len(keys) // 2
+            return some(today, texts, keys[:half]) | some(today, texts, keys[half:])
+
     now = page(today)
     live = (convert.PAGES_DIR / f"{law}.md").read_text(encoding="utf-8")
+    live = re.sub(r" \[לפרסומים המקוריים בתחתית הדף\]\([^)]*\)", "", live)
     missing = [k for k, md in now.items() if md not in live]
+    if older is not None:  # a form that never changed isn't shown again: it may differ in its layout
+        missing = [k for k in missing if len(history.get(k, [])) > 1 or now[k].startswith("#")]
     if missing:
         raise SystemExit(f"not as on the page: {missing[:9]}")
     if older is not None:
@@ -149,10 +163,9 @@ def rounds(law: str, raw: dict, history: dict, same: dict | None = None, older: 
                 texts[key], which[key] = _EDITORS.sub("", versions[i].text), i
         if not which:
             break
-        made = page(texts)
-        for key, i in which.items():
-            out.setdefault(key, {})[i] = made[key]
-        pass
+        for key, md in (page(texts) if older is None else some(today, texts, list(which))).items():
+            if key in which:
+                out.setdefault(key, {})[which[key]] = md
     return out, list(today), order
 
 
