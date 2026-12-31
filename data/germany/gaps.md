@@ -6,18 +6,15 @@ Written by `pipeline/germany/convert.py --all`.
 
 None.
 
-## Only the heading: neither the source nor a digital gazette has the text (119)
+## Only the heading: neither the source nor a digital gazette has the text (115)
 
 - [Gesetz über den Eintritt der Freistaaten Bayern und Baden in die Biersteuergemeinschaft](../../laws/germany/bierstgemby_bag.md)
 - [Gesetz über den Eintritt des Freistaats Württemberg in die Biersteuergemeinschaft](../../laws/germany/bierstgemw_g.md)
-- [Gesetz Nr. 21 zur Wiedergutmachung nationalsozialistischen Unrechts in der Strafrechtspflege](../../laws/germany/g21_by.md)
-- [Gesetz Nr. 22 zur Ahndung nationalsozialistischer Straftaten](../../laws/germany/nsahndg_by.md)
 - [Gesetz Nr. 28 zur Ahndung nationalsozialistischer Straftaten](../../laws/germany/nsahndg_wb.md)
 - [Gesetz zur Ahndung nationalsozialistischer Straftaten](../../laws/germany/nsahndgg_br.md)
 - [Gesetz zur Ahndung nationalsozialistischer Straftaten](../../laws/germany/nsahndgg_he.md)
 - [Gesetz zur Wiedergutmachung nationalsozialistischen Unrechts in der Strafrechtspflege](../../laws/germany/nsunrg_br.md)
 - [Zweites Gesetz zur Wiedergutmachung nationalsozialistischen Unrechts in der Strafrechtspflege](../../laws/germany/nsunrg_br_2.md)
-- [Zweites Gesetz zur Wiedergutmachung nationalsozialistischen Unrechts in der Strafrechtspflege](../../laws/germany/nsunrg_by_2.md)
 - [Gesetz zur Wiedergutmachung nationalsozialistischen Unrechts in der Strafrechtspflege](../../laws/germany/nsunrg_he.md)
 - [Zweites Gesetz zur Wiedergutmachung nationalsozialistischen Unrechts in der Strafrechtspflege](../../laws/germany/nsunrg_he_2.md)
 - [Landesgesetz zur Beseitigung nationalsozialistischen Unrechts in der Strafrechtspflege](../../laws/germany/nsunrg_rp.md)
@@ -31,7 +28,6 @@ None.
 - [Verordnung über die Entgelte für die Leistungen der Binnenlotsen auf der Bundeswasserstraße Rhein zwischen den Schleusen Iffezheim und Mannheim/Ludwigshafen](../../regulations/germany/binschlotsvergv_2012.md)
 - [Verordnung über die Verwaltung und Ordnung des Seelotsreviers Elbe](../../regulations/germany/elbelotsv_2003.md)
 - [Dritte Verordnung zum Gesetz über die Änderung von Familiennamen und Vornamen (Löschung und Änderung von jüdischen Zwangsnamen)](../../regulations/germany/famnamv_br_3.md)
-- [Dritte Verordnung zum Gesetz über die Änderung von Familiennamen und Vornamen (Löschung und Änderung von jüdischen Zwangsnamen)](../../regulations/germany/famnamv_by_3.md)
 - [Dritte Verordnung zum Gesetz über die Änderung von Familiennamen und Vornamen (Löschung und Änderung von jüdischen Zwangsnamen)](../../regulations/germany/famnamv_he_3.md)
 - [Dritte Verordnung zum Gesetz über die Änderung von Familiennamen und Vornamen (Löschung und Änderung von jüdischen Zwangsnamen)](../../regulations/germany/famnamv_wb_3.md)
 - [Einhundertsechste Durchführungsverordnung zur Luftverkehrs-Ordnung (Festlegung von Flugverfahren für An- und Abflüge nach Sichtflugregeln zum und vom Flughafen Erfurt-Weimar)](../../regulations/germany/luftvodv_106.md)

@@ -58,18 +58,18 @@ worden zeitlicher zolitarifvorschriften zolltarifverordnungen zolltarifvorschrif
 zweigbetrieb zweigniederlassung öffentlicht über übereinkünfte
 """.split())
 PRINTER = re.compile(r"\W*Bundesanzeiger Verlags.{0,20}Postfach .{0,30}$|\W*Postvertriebsst.ck\b.{0,40}$")
-IMPRINT = re.compile(r"Herausgeber(?:\s?[:.]| Der Bundesminister)|Herausgegeben vom Bundesminister|Das Bundesgesetzblatt erscheint")
+IMPRINT = re.compile(r"Herausgeber(?:\s?[:.]| Der Bundesminister| D\b)|Herausgegeben vom Bundesminister|Das Bundesgesetzblatt erscheint")
 # Issues in whose imprint the words are read so badly that they look like text; each was compared with the picture of the page.
-SEEN = {"bgbl2_1967_23", "bgbl2_1969_36", "bgbl2_1969_47", "bgbl2_1970_59", "bgbl2_1975_17", "bgbl2_1975_20", "bgbl2_1975_22"}
+SEEN = {"bgbl2_1967_23", "bgbl2_1969_36", "bgbl2_1969_47", "bgbl2_1970_59", "bgbl2_1975_17", "bgbl2_1975_20", "bgbl2_1975_22", "bgbl2_1980_14"}
 # Its signs are small and thin, so "II" is read as "11", "III", "ii" or "!!", and a dash as a letter.
 HEAD = re.compile(r"(?:\W?\d+\W{0,4})?Bundesgesetzblatt\W{0,3}Jahrgang\W{0,2}\d{4}(?:\W{0,3}Teil\W{0,2}\S{0,4})?(?:\s*Nr\. ?\d+.*)?(?:\W{0,3}\d{1,5})?\W{0,3}$"
                   r"|(?:\d+\W{0,3})?Nr\W{0,3}\d+\W.{0,10}?Tag der Ausgabe.*|\d{1,4}$|Bundesgesetzblatt$|Teil II?$"
                   r"|(?:Das )?Bundesgesetzblatt im Internet: ?www\..*|(?:Verlag )?www\.bundesanzeiger\.de$"
                   r"|(?:\d+\s*)?Bayerisches Gesetz- und Verordnungsblatt Nr\. ?\d+/\d{4}(?:\s*\d+)?$")
 
-RUNNING = re.compile(r"\W?\d+\W{0,4}Bundesgesetzblatt\W{0,3}Jahrgang\W{0,2}\d{4}|(?:\d+\W{0,3})?Nr\W{0,3}\d+\W.{0,10}?Tag der Ausgabe\W{0,3}Bonn")  # also where it stands lower
-NOTICE = re.compile(r"Mitteilung an unsere Bezieher$")  # of the publisher, to the end of the page
-LEFT = re.compile(r"Vorausrechnung|Das Bundesges\w+blatt erscheint|Ausgaben sind zu richten an|unsere Bezieher|Einbanddecke")
+RUNNING = re.compile(r"\W?\d[\d ,]*\W{0,4}Bundesgesetzblatt\W{0,3}Jahrgang\W{0,2}\d{4}\W{0,3}Teil.{0,9}$|.{0,24}?Tag der Ausgabe\W{0,3}Bonn.{0,40}$")  # also where it stands lower, or its number was misread
+NOTICE = re.compile(r"Mitteilung an unsere Bezieher$|An alle Bezieher des Bundesgesetzblattes$|ORDNER$|Sofort lieferbar:$|(?:Bundesgesetzblatt-)?Einbanddecken (?:für )?(?:den )?(?:Jahrgang )?\d{4}$", re.I)  # of the publisher, to the end of the page
+LEFT = re.compile(r"Vorausrechnung|Versandgeb.hr 0|Das Bundesges\w+blatt erscheint|Ausgaben sind zu richten an|unsere Bezieher|Einbanddecke")
 
 
 BUDGET = Budget(KEPT / "pages-used.txt", PAGES)  # safe for threads, not for two processes at once
@@ -289,6 +289,7 @@ class Page:
         for a, b in zip(self.words, self.words[1:]):
             if a[6] == " " and re.fullmatch(r"[.,;:)!?]+", b[0]) and b[1] - a[3] < 0.5 * (a[4] - a[2]):
                 a[6] = ""  # Vision's own space: none is printed before these signs
+        self.margin = self._turned_head() if width > height else []  # these words are gone before the letters are counted
         scale = width / (read["w"] or 1)  # a blank page has no size
         down, across = ruled(ink, 3), ruled(ink.T, 12)
         flat = ink.T.copy()
@@ -364,6 +365,19 @@ class Page:
     def crop(self, box: tuple, strict: bool = True) -> SimpleNamespace:
         inside = [c for c in self.chars if box[0] <= c["x0"] <= box[2] and box[1] <= c["top"] <= box[3]]
         return SimpleNamespace(extract_text=lambda: "\n".join(x.text for x in _lines(inside, 0)))
+
+    def _turned_head(self) -> list[str]:
+        """The head of a page that is printed sideways runs down in the margin: it is no part of the table beside it."""
+        head = next((w for w in self.words if w[0].strip(",.:") in ("Bundesgesetzblatt", "Ausgabe") and w[4] - w[2] > 2 * (w[3] - w[1])), None)
+        if not head:
+            return []
+        x0, x1 = head[1] - 0.6 * (head[3] - head[1]), head[3] + 0.6 * (head[3] - head[1])
+        there = [w for w in self.words if x0 < w[1] and w[3] < x1]
+        said = {w[0].strip(",.:") for w in there}
+        if not ({"Bundesgesetzblatt", "Jahrgang", "Teil"} <= said or {"Tag", "Ausgabe", "Bonn"} <= said):
+            return []
+        self.words = [w for w in self.words if not any(w is t for t in there)]
+        return [w[0] for w in sorted(there, key=lambda w: w[2])]
 
     def _compare(self, layer: list[tuple], scale: float) -> None:
         """Every word of Vision beside what the text layer has in the same place."""
@@ -608,10 +622,10 @@ class ScanReader(Reader):
                 continue
             if inside == x.leaf and isinstance(x, Line) and (x.centre or x.bold or re.fullmatch(r"(?:Bekanntmachung|Gesetz|Verordnung|Abkommen|Vereinbarung|Hinweis)", text)) and re.match(r"(?:Bekanntmachung|Gesetz|Verordnung|Berichtigung|Hinweis|Abkommen|Vertrag|Vereinbarung|Übereinkommen|Protokoll|Artikel|Anlage|Anhang|§|\w+ (?:Verordnung|Gesetz))", text) and len(text) < 90 and not re.match(r"Bekanntmachungen(?:,$| sowie .*veröffentlicht)", text):  # the imprint has this word at the beginning of a line
                 inside = None
-            elif closed and not re.search(r"Bundesanzeiger|Postvertriebsst|Postfach|Gebühr bezahlt|\bZ ?\d{4,5}|[\d.,]+ ?%|[Ss]teuersatz|steuer enthalten", text):
-                inside = None
             elif IMPRINT.match(text):
                 inside, closed = x.leaf, False
+            elif closed and not re.search(r"Bundesanzeiger|Postvertriebsst|Postfach|Gebühr bezahlt|\bZ ?\d{4,5}|[\d.,]+ ?%|[Ss]teuersatz|steuer enthalten", text):
+                inside = None
             if inside == x.leaf and re.search(r"Im Bezugspreis|steuer enthalten|[Ss]teuersatz beträgt$|\d ?%\.?$", text):  # its last sentence; the end of it can stand above, next to the address
                 closed = True
             if inside != x.leaf:
@@ -625,6 +639,17 @@ class ScanReader(Reader):
             else:
                 kept.append(x)
         self.items = kept
+        for leaf in {x.leaf for x in kept if isinstance(x, Line) and x.top > 700 and LEFT.search(x.text)}:  # small print at the foot of the page, whose beginning was misread
+            small, last = [], None
+            for x in sorted((x for x in kept if isinstance(x, Line) and x.leaf == leaf and x.top > 680), key=lambda x: -x.top):
+                if last is None or last - x.top < 8.6:
+                    small.append(x)
+                    last = x.top
+                else:
+                    break
+            if any(LEFT.search(x.text) for x in small) and len(small) > 2:
+                self.dropped += [x.text.strip() for x in small]
+                kept = self.items = [x for x in kept if not any(x is y for y in small)]
         if left := next((x.text.strip() for x in kept if isinstance(x, Line) and LEFT.search(x.text)), None):
             self.notes.append(f"a line of the imprint is left: “{left[:60]}”")
         if len(strange) > 1 and self.stem not in SEEN:

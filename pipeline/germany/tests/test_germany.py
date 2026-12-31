@@ -244,7 +244,7 @@ class Missing(unittest.TestCase):
         folder = Path(__file__).resolve().parents[3] / "treaties/germany"
         pages = [t for p in folder.glob("bgbl2-*.md") if "\nmissing_text: true" in (t := p.read_text(encoding="utf-8")).split("\n---\n")[0]]
         for text in pages:
-            self.assertRegex(text, r"\*\*Das Original lesen\.\*\* \[BGBl\. \d{4} II Nr\. \d+[^]]*\]\(https://(media\.offenegesetze\.de|www\.recht\.bund\.de)/")
+            self.assertRegex(text, r"\*\*Das Original lesen\.\*\* \[BGBl\. \d{4} II Nr\. \d+[^]]*\]\(https://(media\.offenegesetze\.de|www\.bgbl\.de|www\.recht\.bund\.de)/")
             self.assertIn("+49 30 1817-2179", text)
 
 
