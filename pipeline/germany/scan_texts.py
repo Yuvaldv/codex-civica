@@ -100,7 +100,7 @@ SEEN = {
         458: [("'", "·"), ("Reichsversorgungsgeseyes", "Reichsversorgungsgesetzes"), ("Unfallfürsorgegesezes", "Unfallfürsorgegesetzes"), ("eine Rente", "„eine Rente"),
               ("Schwerettungen", "Schwe-¦rettungen"), ("verlegte", "verletzte"), ("drei .", "drei- ·")],
         459: [("Sustimmung", "Zustimmung"), ("einen Ber", "einen Ver-"), ("Berufs oder", "Berufs- oder"), ("ein Erwerbs", "ein Erwerbs-"), ("folgende Vorschriften ein", "folgende Vorschriften ein-"), ("für Bau", "für Bau-"), ("Fuhrwerfs-", "Fuhrwerks-")],
-        460: [("der Gewerbszweige", "„der Gewerbszweige"), ("Worte und Tätig", "Worte „und Tätig"), ("Worte und des", "Worte „und des"), ("Worte des", "Worte „,_des"), ("Bolfszahl", "Volkszahl"), ("Worte ,", "Worte_ „⁀"), ("be", "be-"), ("fie", "sie")],
+        460: [("der Gewerbszweige", "„der Gewerbszweige"), ("Worte und Tätig", "Worte „und Tätig-"), ("feiten", "keiten"), ("Worte und des", "Worte „und des"), ("Worte des", "Worte „,_des"), ("Bolfszahl", "Volkszahl"), ("Worte ,", "Worte_ „⁀"), ("be", "be-"), ("fie", "sie")],
         461: [("Bereinigung", "Vereinigung"), ("Ver . faffung", "Ver- · fassung")],
         },
     "regulations/uvtr_gerv": {
@@ -241,6 +241,8 @@ def reich(items: list, dropped: list[str]) -> list:
             gone |= {id(x) for x in lines if x.top >= price.top}  # who publishes it and what it costs, to the end of the page
     dropped += [x.text.strip() for x in items if id(x) in gone]
     items = [x for x in items if id(x) not in gone]
+    if len(items) > 1 and isinstance(items[1], Line) and items[1].bold and items[1].centre and items[1].text[:1].islower():
+        items[0].bold = items[0].centre = True  # the first line of a title of two
     for before, x in zip(items, items[1:]):  # the line of a title that is as wide as the page
         if isinstance(x, Line) and isinstance(before, Line) and before.centre and before.bold and x.bold and x.text[:1].islower() and x.x1 - x.x0 > before.x1 - before.x0:
             x.centre = True
