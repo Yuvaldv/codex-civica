@@ -10,7 +10,7 @@ generated_by: "pipeline/germany/states.py"
 ---
 # Landesrecht Brandenburg
 
-Die Gesetze dieses Landes stehen hier noch nicht im Volltext. Wir bereiten das vor. Bis dahin finden Sie die Vorschriften des Landes im offiziellen Portal.
+Das Recht dieses Landes steht hier im Volltext: [Landesgesetze](/state-laws/germany), [Landesverordnungen](/state-regulations/germany), [Verwaltungsvorschriften](/state-guidelines/germany) und [Staatsverträge](/state-treaties/germany). Amtlich ist nur die Fassung im offiziellen Portal.
 
 ## Offizielle Quellen
 

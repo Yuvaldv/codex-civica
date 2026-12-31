@@ -323,7 +323,7 @@
         "path": "state-guidelines/germany",
         "mould": true,
         "indexLabel": "Verwaltungsvorschriften der Länder",
-        "title": "Verwaltungsvorschriften der Länder",
+        "title": "VwV der Länder",
         "one": "Eine Verwaltungsvorschrift eines Landes",
         "many": "Verwaltungsvorschriften der Länder",
         "inText": "In den Verwaltungsvorschriften der Länder",

@@ -85,6 +85,8 @@ class Page:
                 name = y.get("href").split("/")[1]
                 self.files.append(name)
                 out.append(Run("", "link", url=f"{FILES}/{name}", runs=self.inline(y, False)))
+            elif y.tag == "a" and re.match(r"https?://[^\s()]+$", y.get("href") or ""):
+                out.append(Run("", "link", url=y.get("href"), runs=self.inline(y, False)))
             elif y.tag == "graphic" and re.fullmatch(r"[\w.-]+", y.get("FileRef") or ""):
                 self.files.append(y.get("FileRef"))
                 out.append(Run(y.get("Desc") or "Abbildung", "image", url=f"{FILES}/{y.get('FileRef')}"))

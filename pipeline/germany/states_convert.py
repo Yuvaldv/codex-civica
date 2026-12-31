@@ -126,6 +126,25 @@ CHANGES = re.compile(r"Berichtigung|[Ää]nderung|\b(?:wird|werden|ist)\b[^.]{0,
 LINK = re.compile(r"\[((?:\\.|[^\]\\])*)\]\(((?:bayern:|https?:)[^)\s]*)\)")
 
 
+def federal_abbreviations() -> dict[str, str]:
+    """Abbreviation -> page of the federal law or regulation, where only one has it. BAYERN.RECHT writes "SGB VIII", the federal site "SGB 8"."""
+    found: dict[str, set[str]] = {}
+    for folder in ("laws", "regulations"):
+        for path in (ROOT / folder / "germany").glob("*.md"):
+            head = path.read_text(encoding="utf-8").split("\n---", 1)[0]
+            if "\nlast_day:" in head or "\nmissing_text:" in head:
+                continue
+            names = set(re.findall(r'^abbreviation: "([^"]+)"', head, re.M))
+            for line in re.findall(r"^abbreviations: (\[.*\])", head, re.M):
+                names |= set(json.loads(line))
+            for name in names:
+                if m := re.fullmatch(r"SGB (\d+)", name):
+                    names = names | {"SGB " + brandenburg.roman(int(m[1])).upper()}
+            for name in names:
+                found.setdefault(name, set()).add(f"{folder}/germany/{path.stem}")
+    return {name: next(iter(pages)) for name, pages in found.items() if len(pages) == 1}
+
+
 class Links:
     """References that the source itself makes: to our page if the text is here, otherwise to the official site."""
 
@@ -135,6 +154,7 @@ class Links:
         self.brandenburg = {p["address"]: p for p in pages if p["state"] == "bb"}
         file = RAW / "sn" / "federal.json"
         self.federal = json.loads(file.read_text()) if file.exists() else {}
+        self.abbreviations = federal_abbreviations()
         self.count: Counter = Counter()
 
     def ours(self, page: dict, goal: dict, place: str = "") -> str:
@@ -145,6 +165,8 @@ class Links:
         if url.startswith("bayern:"):
             goal, _, number = url.removeprefix("bayern:").partition("#")
             found = self.pages.get(("by", goal))
+            if found is None and not number and (goal := self.abbreviations.get(goal.replace("_", " "))):
+                return f"../../{goal}.md"
             if found is None or found is page:
                 return None
             if number:

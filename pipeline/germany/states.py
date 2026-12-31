@@ -14,7 +14,8 @@ ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "states" / "germany"
 CHECKED = "2026-12-31"
 
-PLANNED = "Die Gesetze dieses Landes stehen hier noch nicht im Volltext. Wir bereiten das vor. Bis dahin finden Sie die Vorschriften des Landes im offiziellen Portal."
+HERE = ("Das Recht dieses Landes steht hier im Volltext: [Landesgesetze](/state-laws/germany), [Landesverordnungen](/state-regulations/germany), "
+        "[Verwaltungsvorschriften](/state-guidelines/germany) und [Staatsverträge](/state-treaties/germany). Amtlich ist nur die Fassung im offiziellen Portal.")
 UNREACHED = ("Die Gesetze dieses Landes stehen hier noch nicht im Volltext. Das offizielle Portal ließ sich von uns nicht automatisch abrufen. "
              "Dort finden Sie die Vorschriften des Landes.")
 RESERVED = "Der Betreiber des offiziellen Portals behält sich Rechte an den Inhalten vor. Deshalb verlinken wir nur darauf."
@@ -29,7 +30,7 @@ STATES = {
     "bayern": ("Bayern", ("BAYERN.RECHT", "https://www.gesetze-bayern.de/"),
         (GVBL, "https://www.verkuendung-bayern.de/", "Ausgaben ab 1945"),
         "Bayerische Staatskanzlei", "Franz-Josef-Strauß-Ring 1, 80539 München", "089 2165-0", "Bayern.Recht@stk.bayern.de",
-        "https://www.gesetze-bayern.de/Content/Document/Impressum", PLANNED),
+        "https://www.gesetze-bayern.de/Content/Document/Impressum", HERE),
     "berlin": ("Berlin", ("Berliner Vorschriftensystem", "https://gesetze.berlin.de/"),
         (GVBL, "https://www.berlin.de/sen/justiz/service/gesetze-und-verordnungen/artikel.261829.php", None),
         "Senatsverwaltung für Justiz und Verbraucherschutz", "Salzburger Straße 21–25, 10825 Berlin", "030 9013-0", "poststelle@senjustv.berlin.de",
@@ -37,7 +38,7 @@ STATES = {
     "brandenburg": ("Brandenburg", ("BRAVORS", "https://bravors.brandenburg.de/"),
         (GVBL, "https://www.landesrecht.brandenburg.de/", None),
         "Redaktion der Landesrechtsdatenbank Brandenburg", None, "0331 866-0", "Bravors@mdjd.brandenburg.de",
-        "https://bravors.brandenburg.de/de/kontakt", PLANNED),
+        "https://bravors.brandenburg.de/de/kontakt", HERE),
     "bremen": ("Bremen", ("Transparenzportal Bremen", "https://www.transparenz.bremen.de/"),
         ("Gesetzblatt der Freien Hansestadt Bremen", "https://www.gesetzblatt.bremen.de/", None),
         "Senatskanzlei Bremen", "Am Markt 21, 28195 Bremen", "0421 361-6132", "office@sk.bremen.de",
@@ -72,7 +73,7 @@ STATES = {
         "https://www.saarland.de/mdj/DE/services/impressum", UNREACHED),
     "sachsen": ("Sachsen", ("REVOSax", "https://www.revosax.sachsen.de/"), None,
         "Sächsische Staatskanzlei", "01095 Dresden", "0351 564-0", "info@sk.sachsen.de",
-        "https://www.revosax.sachsen.de/impressum", PLANNED),
+        "https://www.revosax.sachsen.de/impressum", HERE),
     "sachsen-anhalt": ("Sachsen-Anhalt", ("Landesrecht Sachsen-Anhalt", "https://www.landesrecht.sachsen-anhalt.de/"), None,
         "Ministerium für Justiz und Verbraucherschutz", "Domplatz 2–4, 39104 Magdeburg", "0391 567-01", "mj.poststelle@sachsen-anhalt.de",
         "https://mj.sachsen-anhalt.de/ministerium/page/kontakt-und-anfahrt-1", UNREACHED),
