@@ -391,6 +391,16 @@ class StateLaw(unittest.TestCase):
         self.assertIn("## Anlage", body)
         self.assertIn("Tabelle", body)
 
+    def test_saxon_acts_that_only_change_others(self):
+        from germany.states_convert import only_changes
+        area = "### § 1 Festsetzung als Schutzgebiet\n\n- Die in § 2 näher bezeichneten Flächen im Landkreis werden als Naturschutzgebiet festgesetzt.\n"
+        change = "### Artikel 1\n\n- § 3 wird wie folgt gefasst: „§ 3 Neues Wort“\n\n### Artikel 2\n\n- Dieses Gesetz tritt am Tage nach der Verkündung in Kraft.\n"
+        self.assertFalse(only_changes("Verordnung zur Festsetzung des Naturschutzgebiets", area + "\n### § 9 Schluss\n\n- Die alte Verordnung wird aufgehoben.\n"))
+        self.assertFalse(only_changes("Verordnung zur Änderung der Abgrenzung des Landschaftsschutzgebietes", area))
+        self.assertTrue(only_changes("Wiederaufbaubegleitgesetz", change))
+        self.assertTrue(only_changes("Gesetz zur Änderung des Schulgesetzes", change))
+        self.assertFalse(only_changes("Bekanntmachung über das Inkrafttreten von Staatsverträgen", "- Der Vertrag ist am 1. Mai in Kraft getreten.\n"))
+
     def test_a_quoted_provision_is_no_target(self):
         import tempfile
         from germany import bavaria

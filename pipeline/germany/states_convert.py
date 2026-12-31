@@ -114,15 +114,36 @@ def reason(page: dict) -> str | None:
         return "nicht umgewandelt: " + "; ".join(page["errors"])[:200]
     if f.get("last_day") and f["last_day"] < TODAY:
         return f"außer Kraft seit Ablauf des {f['last_day']}"
-    if page["state"] == "sn" and not f.get("classification") and CHANGES.search(f["title"] + " " + page["body"]):
+    if page["state"] == "sn" and not f.get("classification") and only_changes(f["title"], page["body"]):
         return "ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie"
     if page["kind"] is None:
         return "Art der Vorschrift nicht bestimmbar"
     return None
 
 
-# How an act says that it changes another one. Without such words a text without a number stays on the site.
-CHANGES = re.compile(r"Berichtigung|[Ää]nderung|\b(?:wird|werden|ist)\b[^.]{0,200}\b(?:geändert|aufgehoben|ersetzt|gestrichen|eingefügt|angefügt|gefasst)\b|Aufhebung")
+CHANGE = re.compile(r"[Ää]nderung|\bÄnd\b|Berichti|Aufhebung|Anpassung|Bereinigung")
+ORDER = re.compile(r"\b(?:wird|werden)\b[^.]{0,200}\b(?:geändert|aufgehoben|ersetzt|gestrichen|eingefügt|angefügt|gefasst)\b|\b(?:tritt|treten)\b[^.]{0,200}\baußer Kraft")
+# What comes with a change: from when it applies, that the whole is printed anew, how to go over to it.
+BESIDE = re.compile(r"(?:In|Außer)-?\s?-?Kraft|bekanntmachung|Neufassung|Übergang|Schlu(?:ss|ß)|Einschränkung|Ermächtigung|Weitergeltung", re.I)
+SHORT = re.compile(r"\b(?:tritt|treten)\b[^.]{0,300}\bin Kraft|\b(?:Wortlaut|Neufassung)\b[^.]{0,300}\bbekannt|Grundrecht")
+
+
+def only_changes(title: str, body: str) -> bool:
+    """Whether a Saxon act without a number in the register only changes or corrects others. Protected areas have no number either."""
+    text, depth = [], 0
+    for sign in body:  # without the new wording that it quotes
+        depth += sign == "„"
+        if not depth:
+            text.append(sign)
+        depth -= sign in "“”" and depth > 0
+    own = []
+    for part in re.split(r"^#{2,5} (?=Artikel|Art\.|§)", "".join(text), flags=re.M)[1:]:
+        head, _, rest = part.partition("\n")
+        if not (BESIDE.search(head) or CHANGE.search(head) or ORDER.search(rest) or len(rest) < 900 and SHORT.search(rest)) and len(re.sub(r"\W", "", rest)) > 60:
+            own.append(head)
+    if CHANGE.search(title):  # the boundary of a protected area is drawn anew in sections of its own
+        return not any(re.match(r"§ [12]\b", head) for head in own)
+    return not own and bool(ORDER.search(body))
 
 
 LINK = re.compile(r"\[((?:\\.|[^\]\\])*)\]\(((?:bayern:|https?:)[^)\s]*)\)")
