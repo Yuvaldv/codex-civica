@@ -66,6 +66,12 @@
   text-decoration: none;
 }
 
+.navbarTools {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
 .navbarBox {
   width: 15rem;
 }
@@ -73,7 +79,7 @@
 @media (max-width: 996px) {
   .navbarBox {
     position: static;
-    width: min(9.5rem, 42vw);
+    width: min(9.5rem, 36vw);
   }
 
   .navbarBox .suggestions {

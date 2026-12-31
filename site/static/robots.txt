@@ -1,5 +1,7 @@
 # Drafts of countries, pages without a text and the search page say "noindex". Crawlers must be let in to read that.
 User-agent: *
 Allow: /
+# Old wordings of the laws, for the date picker. Search engines should know only the wording of today.
+Disallow: /history/
 
 Sitemap: https://codexcivica.org/sitemap.xml

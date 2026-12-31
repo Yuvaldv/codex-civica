@@ -1,0 +1,228 @@
+"""Writes site/static/history/israel/<law>.json: every wording a law had since 2006, ready to be put in its page.
+
+The days come from history_early.py (2006-2014) and history_dates.py (2014 to today). To read old wording exactly as the
+page does, the whole page is made again with old sections in the place of the new: round 1 has the last wording
+before today's of each section, round 2 the one before it, and so on."""
+from __future__ import annotations
+
+import json
+import re
+import subprocess
+import sys
+from dataclasses import replace
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "pipeline"))
+from common.law_model import Node, Run  # noqa: E402
+from israel import convert, remarks, wikisource  # noqa: E402
+from israel import openlaw_parser as openlaw  # noqa: E402
+from israel.history import RAW, units, words  # noqa: E402
+from israel.history_dates import DATA, Version, dated, unmarked  # noqa: E402
+from israel.history_early import early  # noqa: E402
+from israel.knesset import hebrew_year  # noqa: E402
+
+OUT = ROOT / "site" / "static" / "history" / "israel"
+# Regulations that were made and powers that passed on: the source adds them to the text of today, with no day.
+_EDITORS = re.compile(r"^:*\s*\({2,3}(?:(?:פורסמ?ו?|לפי|ראו|ראה|סמכות)\s).*\){2,3}\.?\s*$", re.M)
+_SENTINEL = re.compile(r"^- \ue000(\d+)\ue000$", re.M)
+
+
+def merged(law: str) -> dict[str, list[Version]]:
+    old, new = early(law)[0], dated(law)[0]
+    out = {}
+    for key, versions in new.items():
+        if key.startswith("@ (((") or key.endswith("+") and versions[-1].text is None:
+            continue
+        before = old.get(key) or [Version("2006-07-20", None)]
+        if versions[0].text is None and before[-1].text is not None:
+            raise SystemExit(f"{key}: in the early part only")
+        line = [*before[:-1], replace(before[-1], text=versions[0].text), *versions[1:]]
+        out[key] = [line[0]]
+        for v in line[1:]:
+            last = out[key][-1]
+            if (v.text is None) == (last.text is None) and (v.text is None or _read(v.text) == _read(last.text)):
+                last.text = v.text  # nothing that is read has changed
+            else:
+                out[key].append(v)
+    return out
+
+
+def _read(text: str) -> tuple:
+    """What tells two wordings apart: the words, and the marks of the days."""
+    return tuple(words(_EDITORS.sub("", text.partition("\n")[2]))), tuple(words(re.sub(r"\((?:תיקון|תיקונים):.*", "", text.partition("\n")[0])))
+
+
+def amendments(law: str, raw: dict) -> tuple[dict[str, dict], dict[str, dict]]:
+    """The amendments by the day they were published, and by the citation that the sections use ("תשע"ד-2")."""
+    known = json.loads((DATA / f"{law}.json").read_text(encoding="utf-8"))
+    plain = lambda t: re.sub("[\"״”“]", "", t)  # noqa: E731
+    by_page, by_day, by_citation, count = {}, {}, {}, {}
+    year = None
+    for a in openlaw.parse_history(openlaw.split_page(raw["page"]["content"]).history):
+        ours = not re.match(r'ק"ת|.*בג"ץ', a.citation)
+        if m := re.search(r"תש[א-ת\"״]+", a.citation):
+            year = m[0].strip('"״')
+        pages = re.findall(r"(?<![\d-])(\d+)(?![\d-])", a.citation)
+        if not year or not pages:
+            continue
+        one = {"name": a.title, "in": f"{'ס״ח' if ours and not a.title.startswith('צו ') else 'ק״ת'} {year}, {pages[0]}", **({"url": a.url} if a.url else {})}
+        by_page[("" if ours else "קת ") + f"{plain(year)} {pages[0]}"] = one
+        by_page.setdefault(f"{plain(year)} {pages[0]}", one)
+        if ours and not a.title.startswith("צו "):
+            for _ in pages:
+                count[year] = count.get(year, 0) + 1
+                by_citation[plain(year) + (f"-{count[year]}" if count[year] > 1 else "")] = one
+        number = re.search(r"(?:^|\s)(?:תיקון מס[׳'] )(\d+)", a.title or "")
+        for r in raw["register"]:
+            if number and "התכנון והבני" in r["name"] and f"תיקון מס' {number[1]}" in r["name"] and str(r["page"]) == pages[0]:
+                by_day.setdefault(r["date"], one)
+    for day, x in known["day_names"].items():
+        entry = {**by_page[plain(x["ref"])]} if "ref" in x else {}
+        by_day[day] = {**by_day.get(day, {}), **entry, **({"what": x["what"]} if "what" in x else {})}
+    return by_day, by_citation
+
+
+def rounds(law: str, raw: dict, history: dict[str, list[Version]]) -> tuple[dict[str, dict[int, str]], list[str]]:
+    """key -> {number of the version: markdown}; and the keys of today's page in order."""
+    same = json.loads((DATA / f"{law}.json").read_text(encoding="utf-8")).get("same_section", {})
+    content = convert.corrected(law, raw["page"]["content"])
+    body = openlaw.split_page(content).body
+    today = {same.get(k, k): v for k, v in units(body).items()}
+    start = re.search(r"^[@=]", body, re.M).start()
+    if body[start:] != "".join(today.values()) and "".join(units(body).values()) != body[start:]:
+        raise SystemExit("the page isn't made of its units")
+    order = _order(law, today, history, same)
+    titles = convert.published_titles()
+    on_site = {p.stem: convert.field(convert.existing_frontmatter(p.stem), "title_he") for p in convert.PAGES_DIR.glob("[0-9]*.md")}
+    corpus = convert.corpus_of(on_site)
+    pages = {openlaw.title_key(t): url for t, url in json.loads((convert.CACHE_DIR / "_pages.json").read_text(encoding="utf-8")).items() if url}
+    out: dict[str, dict[int, str]] = {}
+    anchors: dict[str, str] = {}
+
+    def page(texts: dict[str, str]) -> dict[str, str]:
+        shown = [k for k in order if texts.get(k) is not None]
+        text = body[:start] + "".join(texts[k] if texts[k].endswith("\n") else texts[k] + "\n" for k in shown)
+        whole = re.sub(r"(?ms)^<מקור>.*", "", raw["page"]["content"]) + "<מקור>\n\n" + text
+        parsed = openlaw.parse_page(openlaw.RawPage(**{**raw["page"], "content": whole}), wikisource.page_url(raw["page"]["title"]))
+        tops = [n for n in parsed.body if n.kind in ("heading", "section")]
+        if len(tops) != len(shown):
+            raise SystemExit(f"{len(tops)} headings for {len(shown)} units")
+        for n, (key, node) in enumerate(zip(shown, tops)):
+            if not anchors.get(key) and node.kind == "heading":
+                node.anchor = f"part-old-{order.index(key)}" if anchors else node.anchor
+            elif key in anchors:
+                node.anchor = anchors[key]
+        if not anchors:
+            anchors.update({k: t.anchor or "" for k, t in zip(shown, tops)})
+        openlaw.spell_out_references(parsed)
+        openlaw.resolve_links(parsed, corpus, pages, titles, lambda i: convert.headings_on(convert.PAGES_DIR / f"{i}.md"), convert.page_on_site)
+        nodes, n = [], 0
+        for node in parsed.body:
+            if node.kind in ("heading", "section"):
+                nodes.append(Node("paragraph", runs=[Run(f"\ue000{n}\ue000")]))
+                n += 1
+            nodes.append(node)
+        parsed.body, parsed.history = nodes, []
+        link = convert.linker({law: set(filter(None, anchors.values()))})
+        parts = _SENTINEL.split(remarks.mark_versions(convert.page_body(parsed, link)))
+        if len(parts) != 2 * len(shown) + 1:
+            (convert.CACHE_DIR / "_history.md").write_text("".join(parts), encoding="utf-8")
+            raise SystemExit(f"{len(parts) // 2} parts of {len(shown)}")
+        return {shown[int(i)]: md.strip() for i, md in zip(parts[1::2], parts[2::2])}
+
+    now = page(today)
+    live = (convert.PAGES_DIR / f"{law}.md").read_text(encoding="utf-8")
+    missing = [k for k, md in now.items() if md not in live]
+    if missing:
+        raise SystemExit(f"not as on the page: {missing[:9]}")
+    for back in range(1, 60):
+        texts, which = dict(today), {}
+        for key, versions in history.items():
+            olds = [i for i, v in enumerate(versions[:-1]) if v.text is not None]
+            if len(olds) >= back:
+                i = olds[-back]
+                texts[key], which[key] = _EDITORS.sub("", versions[i].text), i
+        if not which:
+            break
+        made = page(texts)
+        for key, i in which.items():
+            out.setdefault(key, {})[i] = made[key]
+        print(f"round {back}: {len(which)}", file=sys.stderr)
+    return out, list(today), order
+
+
+def _order(law: str, today: dict, history: dict, same: dict) -> list[str]:
+    """Today's order, with each section that is gone after the one it followed."""
+    order = list(today)
+    lost = [k for k in history if k not in today]
+    for rev in reversed((DATA / f"{law}-revisions.txt").read_text().split()):
+        if not lost:
+            break
+        keys = [same.get(k, k) for k in units((RAW / f"{rev}.txt").read_text(encoding="utf-8"))]
+        for key in [k for k in keys if k in lost]:
+            before = next((k for k in reversed(keys[:keys.index(key)]) if k in order), None)
+            order.insert(order.index(before) + 1 if before else 0, key)
+            lost.remove(key)
+    if lost:
+        raise SystemExit(f"no place for {lost}")
+    return order
+
+
+def label(key: str, md: str) -> str:
+    title = re.sub(r"<[^>]*>|\\|\]\([^)]*\)|\[", "", md.split("\n", 1)[0]).strip("# ").strip()
+    schedule = re.match(r"t(\w+):", key)
+    return (f"תוספת {schedule[1]}, " if schedule and "#" not in key else "") + title
+
+
+def build(law: str) -> None:
+    raw = json.loads((convert.CACHE_DIR / f"{law}.json").read_text(encoding="utf-8"))
+    history = merged(law)
+    by_day, by_citation = amendments(law, raw)
+    markdown, today, order = rounds(law, raw, history)
+    listed, unknown = {}, set()
+    for key in order:
+        versions = history.get(key, [])
+        if len(versions) < 2:
+            continue
+        line = []
+        for i, v in enumerate(versions):
+            entry = {"from": v.start}
+            if i < len(versions) - 1:
+                entry["to"] = versions[i + 1].start
+            if i:
+                named = [by_citation[re.sub("[\"״]", "", c)] for c in v.by.split(", ") if re.sub("[\"״]", "", c) in by_citation] if v.start < "2014" else []
+                if by := named or [by_day[v.start]] if named or v.start in by_day else []:
+                    entry["by"] = by
+                elif v.why and re.search("[א-ת]", v.why):
+                    entry["by"] = [{"what": v.why}]
+                else:
+                    unknown.add(v.start)
+                if v.note:
+                    entry["note"] = v.note
+            if i == len(versions) - 1 and key in today:
+                entry["now"] = True
+            elif v.text is not None:
+                entry["md"] = markdown[key][i]
+            line.append(entry)
+        at = order.index(key)
+        listed[key] = {"title": label(key, next((e["md"] for e in reversed(line) if "md" in e), "")), "v": line}
+        if key in today:
+            listed[key]["n"] = today.index(key)
+        else:
+            listed[key]["after"] = next(today.index(k) for k in reversed(order[:at]) if k in today)
+    if unknown:
+        raise SystemExit(f"what happened on {sorted(unknown)}?")
+    depths = sorted({len(m) for m in re.findall(r"(?m)^(#{2,6}) ", (convert.PAGES_DIR / f"{law}.md").read_text(encoding="utf-8"))})
+    result = {"law": law, "revision": raw["page"]["revision"], "since": min(v[0].start for v in history.values()),
+              "folder": convert.PAGES_DIR.relative_to(ROOT).as_posix(), "depths": depths,
+              "headings": len(today), "units": list(listed.values())}
+    OUT.mkdir(parents=True, exist_ok=True)
+    draft = OUT / f"{law}.json"
+    draft.write_text(json.dumps(result, ensure_ascii=False), encoding="utf-8")
+    subprocess.run(["node", "scripts/history-html.js", str(draft)], cwd=ROOT / "site", check=True)
+    print(f"{len(listed)} sections changed, {sum(len(u['v']) - 1 for u in listed.values())} changes", file=sys.stderr)
+
+
+if __name__ == "__main__":
+    build(sys.argv[1])

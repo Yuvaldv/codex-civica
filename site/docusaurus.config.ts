@@ -78,7 +78,20 @@ const docsOf = ({files, path: route, mould}: any) => ({
   beforeDefaultRemarkPlugins: [singleH1, remarkFutureNotes, crossLinks],
 });
 
+// The laws whose earlier wordings are ready: static/history/<country>/<id>.json, made from the text that the page has now.
+const histories = Object.fromEntries(COUNTRIES.map(({key}) => {
+  const folder = path.join(__dirname, 'static/history', key);
+  const ids = fs.existsSync(folder) ? fs.readdirSync(folder).map(file => path.basename(file, '.json')) : [];
+  return [key, ids.filter(id => {
+    const {revision} = JSON.parse(fs.readFileSync(path.join(folder, `${id}.json`), 'utf8'));
+    const same = textAt(`/laws/${key}/${id}`).includes(`\nsource_revision: "${revision}"\n`);
+    if (!same) console.warn(`The history of law ${id} was made from another version of its text, so it is left out.`);
+    return same;
+  })];
+}));
+
 const config: Config = {
+  customFields: {histories},
   title: 'Codex Civica',
   tagline: 'Civic legislation, made readable.',
   favicon: 'img/favicon.png',

@@ -65,5 +65,30 @@
     "font": "Readable font", "links": "Highlight links", "headings": "Highlight headings", "gray": "Grayscale",
     "cursor": "Large cursor", "still": "Stop motion", "ruler": "Reading ruler", "mask": "Reading window", "bold": "Bold text",
     "read": "Read page aloud", "stop": "Stop reading", "readHint": "Select a passage to hear only that."
+  },
+  "date": {
+    "open": "Law on a date",
+    "today": "Today’s wording",
+    "asOf": "As of {day}",
+    "pick": "Which date?",
+    "help": "Laws whose history has been checked are shown as they stood on this day. The date stays with you from page to page.",
+    "show": "Show",
+    "back": "Back to today’s wording",
+    "title": "This is the wording of {day}, not today’s.",
+    "count": "{n} sections were different.",
+    "one": "One section was different.",
+    "same": "On that day the wording was the same as today.",
+    "since": "What has changed since",
+    "close": "Close the list",
+    "none": "Chosen date: {day}. This text has no checked history yet, so today’s wording is shown.",
+    "loading": "Loading the wording of {day}…",
+    "failed": "The wording of {day} could not be loaded. Today’s wording is shown.",
+    "until": "In force until {day}",
+    "between": "In force from {from} to {day}",
+    "seeNow": "Show today’s wording",
+    "seeThen": "Show the wording of {day}",
+    "gone": "This section is no longer in the law.",
+    "new": "Added after the chosen date",
+    "check": "Earlier wordings were put together from earlier versions of the source and the published amendments. For legal reliance, check the official publications."
   }
 }

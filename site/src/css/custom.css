@@ -377,3 +377,33 @@ html[dir='rtl'] aside.theme-doc-sidebar-container {
 .original-files a.file-web::before {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231e88e5' stroke-width='1.8'%3E%3Ccircle cx='12' cy='12' r='9.5'/%3E%3Cellipse cx='12' cy='12' rx='4.2' ry='9.5'/%3E%3Cpath d='M2.5 12h19'/%3E%3C/svg%3E");
 }
+
+/* A section as it was on the day the reader chose (src/oldWording.js) */
+.law-old {
+  margin-block: 0.5rem 1.5rem;
+  padding-inline-start: 0.9rem;
+  border-inline-start: 4px solid var(--brand-gold);
+}
+
+.law-old-now {
+  margin-bottom: 0;
+}
+
+.law-old-bar {
+  font-size: 0.88rem;
+}
+
+.law-old-bar button {
+  margin-inline-start: 0.4rem;
+  padding: 0.1rem 0.6rem;
+  border: 1px solid var(--ifm-color-emphasis-500);
+  border-radius: 6px;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.markdown [hidden] {
+  display: none !important;
+}

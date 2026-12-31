@@ -65,5 +65,30 @@
     "font": "Gut lesbare Schrift", "links": "Links hervorheben", "headings": "Überschriften hervorheben", "gray": "Graustufen",
     "cursor": "Großer Mauszeiger", "still": "Bewegung anhalten", "ruler": "Leselineal", "mask": "Lesefenster", "bold": "Fetter Text",
     "read": "Seite vorlesen", "stop": "Vorlesen beenden", "readHint": "Markieren Sie eine Stelle, um nur diese zu hören."
+  },
+  "date": {
+    "open": "Fassung nach Datum",
+    "today": "Heutige Fassung",
+    "asOf": "Stand {day}",
+    "pick": "Welches Datum?",
+    "help": "Gesetze mit geprüfter Geschichte erscheinen so, wie sie an diesem Tag galten. Das Datum bleibt beim Wechsel der Seiten erhalten.",
+    "show": "Anzeigen",
+    "back": "Zur heutigen Fassung",
+    "title": "Dies ist die Fassung vom {day}, nicht die heutige.",
+    "count": "{n} Paragrafen waren anders.",
+    "one": "Ein Paragraf war anders.",
+    "same": "An diesem Tag galt dieselbe Fassung wie heute.",
+    "since": "Was sich seitdem geändert hat",
+    "close": "Liste schließen",
+    "none": "Gewähltes Datum: {day}. Für diesen Text gibt es noch keine geprüfte Geschichte; angezeigt wird die heutige Fassung.",
+    "loading": "Die Fassung vom {day} wird geladen…",
+    "failed": "Die Fassung vom {day} konnte nicht geladen werden. Angezeigt wird die heutige Fassung.",
+    "until": "Galt bis {day}",
+    "between": "Galt vom {from} bis {day}",
+    "seeNow": "Heutige Fassung zeigen",
+    "seeThen": "Fassung vom {day} zeigen",
+    "gone": "Dieser Paragraf steht nicht mehr im Gesetz.",
+    "new": "Nach dem gewählten Datum eingefügt",
+    "check": "Frühere Fassungen wurden aus älteren Versionen der Quelle und den verkündeten Änderungen zusammengestellt. Maßgeblich sind die amtlichen Veröffentlichungen."
   }
 }

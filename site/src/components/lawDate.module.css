@@ -1,0 +1,213 @@
+.picker {
+  position: relative;
+  text-align: start;
+}
+
+.button {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 36px;
+  padding: 0.3rem 0.6rem;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 6px;
+  background: none;
+  color: #fff;
+  font: inherit;
+  font-size: 0.9rem;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.chosen {
+  border-color: var(--brand-gold);
+  background: var(--brand-gold);
+  color: var(--brand-navy);
+  font-weight: 700;
+}
+
+.button:focus-visible,
+.popup :is(button, input):focus-visible {
+  outline: 2px solid var(--brand-gold);
+  outline-offset: 2px;
+}
+
+.popup {
+  position: absolute;
+  z-index: 10;
+  top: calc(100% + 8px);
+  inset-inline-end: 0;
+  width: min(21rem, calc(100vw - 1rem));
+  padding: 1rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 8px;
+  background: var(--ifm-background-surface-color);
+  color: var(--ifm-font-color-base);
+  box-shadow: var(--ifm-global-shadow-md);
+}
+
+.popup label {
+  font-weight: 700;
+}
+
+.popup p {
+  margin: 0.7rem 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.row {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.row input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.4rem 0.6rem;
+  border: 1px solid var(--ifm-color-emphasis-500);
+  border-radius: 6px;
+  background: var(--ifm-background-color);
+  color: inherit;
+  font: inherit;
+  color-scheme: light;
+}
+
+[data-theme='dark'] .row input {
+  color-scheme: dark;
+}
+
+.row button,
+.back {
+  padding: 0.4rem 1rem;
+  border: 1px solid var(--brand-navy);
+  border-radius: 6px;
+  background: var(--brand-navy);
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.row button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.back {
+  width: 100%;
+  background: none;
+  color: var(--ifm-color-primary);
+  border-color: currentColor;
+}
+
+/* Stays in sight under the top bar for as long as the text isn't today's. */
+.bar {
+  position: sticky;
+  z-index: 190;
+  top: var(--ifm-navbar-height);
+  padding: 0.6rem 1rem;
+  border-bottom: 2px solid var(--brand-navy);
+  background: var(--brand-gold);
+  color: #122260;
+  line-height: 1.5;
+}
+
+.plain {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.3rem 1rem;
+  border-bottom-width: 1px;
+  background: #fff3cd;
+}
+
+.line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem 1rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.bar button {
+  padding: 0.25rem 0.8rem;
+  border: 1px solid #122260;
+  border-radius: 6px;
+  background: #fff;
+  color: #122260;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.bar button:focus-visible {
+  outline: 2px solid #122260;
+  outline-offset: 2px;
+}
+
+.since {
+  max-height: 55vh;
+  margin-top: 0.6rem;
+  padding: 0.8rem 1rem;
+  overflow-y: auto;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.since ul {
+  margin: 0;
+  padding-inline-start: 1.2rem;
+}
+
+.since > ul > li {
+  margin-bottom: 0.6rem;
+}
+
+.since a {
+  color: #122260;
+  text-decoration: underline;
+}
+
+.since li > button {
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: start;
+  text-decoration: underline;
+}
+
+@media (max-width: 996px) {
+  .label {
+    display: none;
+  }
+
+  .chosen .label {
+    display: inline;
+    font-size: 0.8rem;
+  }
+
+  .chosen {
+    padding-inline: 0.4rem;
+  }
+
+  .chosen svg {
+    display: none;
+  }
+
+  .popup {
+    position: fixed;
+    top: calc(var(--ifm-navbar-height) + 4px);
+    inset-inline: 0.5rem;
+    width: auto;
+  }
+}

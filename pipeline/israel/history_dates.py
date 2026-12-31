@@ -75,6 +75,56 @@ def followed(law: str, known: dict) -> dict[str, list[list]]:
     return out
 
 
+def _patches(a: str, b: str) -> list[tuple[list[str], list[str], list[str], list[str]]]:
+    """The changes from a to b below the heading, each with the words around it: (before, old, new, after)."""
+    x, y = (re.findall(r"\S+|\n", t.partition("\n")[2]) for t in (a, b))
+    ops = [o for o in difflib.SequenceMatcher(None, x, y, autojunk=False).get_opcodes() if o[0] != "equal"]
+    return [(x[max(0, i - 6):i], x[i:j], y[m:n], x[j:j + 6]) for _, i, j, m, n in ops
+            if words(" ".join(x[i:j])) != words(" ".join(y[m:n]))]
+
+
+def _patch(text: str, patch) -> str | None:
+    """The same change made in another wording, if its place there is certain."""
+    before, old, new, after = patch
+    head, _, body = text.partition("\n")
+    words_ = lambda ws: r"\s*".join(map(re.escape, ws))  # noqa: E731
+    for left, right in ((6, 6), (6, 3), (3, 6), (6, 1), (1, 6), (6, 0) if len(old) else (6, 1)):
+        a, z = before[-left:] if left else [], after[:right]
+        found = list(re.finditer(rf"({words_(a)}\s*){words_(old)}(?=\s*{words_(z)})", body))
+        if len(found) == 1:
+            m = found[0]
+            put = " ".join(new).replace(" \n ", "\n").replace("\n ", "\n").replace(" \n", "\n")
+            space = "" if put[:1] in ("", "\n") or m[1][-1:].isspace() else " "
+            tail = "" if put[-1:] in ("", "\n") or not body[m.end():][:1].strip() else " "
+            return f"{head}\n{body[:m.start()]}{m[1]}{space}{put}{tail}{body[m.end():]}"
+    return None
+
+
+def _back(versions: list[Version], a: str, b: str, start: str, by: str, why: str, own: list[dict], report: list[str], key: str) -> None:
+    """A change that the source entered late. The last wording is b; the wordings before it, from the day `start`, get it too.
+    own: changes among them that have a day of their own."""
+    versions[-1].text = b
+    for patch in _patches(a, b):
+        rule = next((r for r in own if re.search(r["words"], " ".join(patch[1] + ["→"] + patch[2]))), None)
+        since = rule["start"] if rule else start
+        if not any(v.start == since for v in versions) and since > versions[0].start:
+            n = max(i for i, v in enumerate(versions) if v.start < since)
+            versions.insert(n + 1, Version(since, versions[n].text, rule.get("by", "") if rule else by, why))
+            if rule and "edit" in rule:  # its place isn't the same in the wording of that day
+                old, new = rule["edit"]
+                if versions[n].text.count(old) != 1:
+                    raise SystemExit(f"{key}: {old}")
+                versions[n + 1].text = versions[n].text.replace(old, new)
+        for v in versions[:-1]:
+            if v.start < since or not v.text:
+                continue
+            if (text := _patch(v.text, patch)) is not None:
+                v.text = text
+                report.append(f"back to {v.start}: {key} {' '.join(patch[1])[:90]!r} → {' '.join(patch[2])[:90]!r}")
+            elif patch[1] or patch[2]:
+                report.append(f"not in {v.start}: {key} {' '.join(patch[1])[:90]!r} → {' '.join(patch[2])[:90]!r}")
+
+
 def new_citations(a: str | None, b: str | None) -> list[str]:
     before = [c for _, c in cited(a or "@")]
     after = [c for _, c in cited(b or "@")]
@@ -96,7 +146,13 @@ def dated(law: str) -> tuple[dict[str, list[Version]], list[str]]:
             what = " ; ".join(f"{p[:70]} → {q[:70]}" for p, q in hunks(a, b)[:4])
             report.append(f"{'=' if start is None else start} {seen} {key} [{why}] {what}")
             last = versions[-1]
-            if start is None or start <= last.start:  # typing, or a second step of the same change
+            if start is None and why == "typing" or start and start < last.start:
+                own = [r for r in known.get("late", []) if r["seen"] == seen and r["section"] == key]
+                if a and b and "#" not in key and key[0] != "@" and not (start and start < known["first_day"]):
+                    _back(versions, a, b, start or known["first_day"], " ".join(new_citations(a, b)), why, own, report, key)
+                last.text = b
+                last.seen.append(seen)
+            elif start is None or start <= last.start:  # a second step of the same change
                 last.text = b
                 last.seen.append(seen)
             else:

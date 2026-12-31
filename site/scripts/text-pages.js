@@ -228,3 +228,4 @@ module.exports.pagesOf = pagesOf;
 module.exports.cut = cut;
 module.exports.fill = fill;
 module.exports.markdown = markdown;
+module.exports.siteLinks = siteLinks;
