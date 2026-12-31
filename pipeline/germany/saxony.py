@@ -48,7 +48,7 @@ class Page:
 
     @staticmethod
     def link(href: str) -> str | None:  # to another law, on the official site
-        return SITE + href if href.startswith("/") else None
+        return SITE + href.replace("(", "%28").replace(")", "%29").replace(" ", "%20") if href.startswith("/") else None
 
     @staticmethod
     def picture(address: str) -> str | None:
