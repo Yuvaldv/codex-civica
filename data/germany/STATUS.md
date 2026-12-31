@@ -3,7 +3,7 @@
 **Nothing is published.** The branch waits for the owner's yes before it goes to `main`.
 
 ## Done
-- All approved scans are read: 59,588 pages of the limit of 65,000 (about $89). The answers are on the branch `ocr-germany`.
+- All approved scans are read: 59,595 pages of the limit of 65,000 (about $89). The answers are on the branch `ocr-germany`.
 - The issues of which the usual source has only the supplement come from the archive of the publisher (`archive.py`).
 - Everything that is missing has a page with the reason, the original and who can help (`missing.py`).
 - The numbers of what is there and what is missing: `gaps-more.md` and `gaps.md`.

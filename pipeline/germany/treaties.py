@@ -228,7 +228,7 @@ def convert(entry: dict, issue: list[dict], scan=None) -> tuple[str, str, dict, 
     first = entry["pdf_page"]
     # The number of pages in the index is wrong where a supplement follows, so the last entry goes to the end of the issue.
     last = after["pdf_page"] if after else length
-    if last - first > 400:
+    if last - first > 700:
         return ident, "", {}, [f"{last - first + 1} pages: not tried"]
     reader = scan(path, first, last) if scan else Reader(str(path), first, last, FRAME, columns=True)
     if reader.scanned:
