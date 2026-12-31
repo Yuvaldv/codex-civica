@@ -1,0 +1,313 @@
+"""The booklets that amended regulations, in the terms in which the booklets of laws are read, and from which day each amendment holds.
+
+A booklet of the regulations ("קובץ התקנות") holds several acts, one after the other, and each amends other regulations. acts() cuts
+it, act_for() finds the one that amends a certain regulation, and as_law() puts it in the terms of a law ("תקנה 5 לתקנות העיקריות" →
+"סעיף 5 לחוק העיקרי") so that history_effect.py and history_undo.py can read it. What stands in quotation marks is never touched.
+
+  python pipeline/israel/history_gazette.py      writes data/raw/israel/history/regulations/effect.json, in the form of history_effect.py"""
+from __future__ import annotations
+
+import datetime as dt
+import json
+import re
+import sys
+from collections import Counter, defaultdict
+from functools import cache
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from israel import openlaw_parser as openlaw  # noqa: E402
+from israel.history import RAW  # noqa: E402
+from israel.history_booklets import path_of  # noqa: E402
+from israel.history_effect import DATE, MONTHS, SETS, read  # noqa: E402
+from israel.history_undo import key_of  # noqa: E402
+from israel.knesset import _GEMATRIA, hebrew_year  # noqa: E402
+
+REGULATIONS = RAW.parent / "regulations"
+FILE = RAW / "regulations" / "effect.json"
+Q = "\"”“״"
+KINDS = r"(?:תקנות|צו|כללים|כללי|הודעה|הודעת|אכרזה|אכרזת|הכרזה|הכרזת|הוראות|מבחנים|מבחני|החלטה|החלטת|תקנון|היתר|נוהל|הנחיות|הנחיית|קביעה|קביעת|רשימה|רשימת|תנאים|תנאי|הסכם)"
+_MONTHS = ("תשרי", "חשוון", "כסלו", "טבת", "שבט", "אדר", "ניסן", "אייר", "סיוון", "תמוז", "אב", "אלול")
+_HEBREW = r"([א-ל][\"'׳״]?[א-ט]?[\"'׳״]?) ?ב?(מרחשו+ן|חשו+ן|תשרי|כסלי?ו|טבת|שבט|אדר(?: ?(?:[אב][\"'׳]?|ראשון|שני))?|ניסן|אייר|סיוו?ן|תמוז|אב|אלול) (ה?תש[א-ת\"״׳']+)"
+_SIGNED = re.compile(rf"(?:(?<=[.;:])|(?<=[.;:][{Q}]))\s+(?:\(חמ [^)]*\)\s*)?{_HEBREW} ?\([^()]*\d{{4}}\).*$", re.S)
+
+
+def _new_year(year: int) -> int:
+    """The day number of 1 Tishri."""
+    months = (235 * year - 234) // 19
+    parts = 12084 + 13753 * months
+    day = months * 29 + parts // 25920
+    return day + 1 if (3 * (day + 1)) % 7 < 3 else day
+
+
+def _first(year: int) -> int:
+    before, at, after = _new_year(year - 1), _new_year(year), _new_year(year + 1)
+    return at + (2 if after - at == 356 else 1 if at - before == 382 else 0)
+
+
+_EPOCH = dt.date(2023, 9, 16).toordinal() - _first(5784)
+
+
+def gregorian(day: int, month: str, year: int) -> str:
+    """"י"ח", "אייר", 5772 → 2012-05-10"""
+    leap = (7 * year + 1) % 19 < 7
+    length = _first(year + 1) - _first(year)
+    days = [30, 30 if length % 10 == 5 else 29, 29 if length % 10 == 3 else 30, 29, 30, *([30, 29] if leap else [29]), 30, 29, 30, 29, 30, 29]
+    month = re.sub(r"^מר", "", month).replace("וו", "ו").replace("כסליו", "כסלו")
+    name = month.split(" ")[0]
+    at = [m.replace("וו", "ו") for m in _MONTHS].index("אדר" if name.startswith("אדר") else name)
+    if leap and (at > 5 or name.startswith("אדר") and re.search("ב|שני", month[3:])):
+        at += 1
+    return dt.date.fromordinal(_EPOCH + _first(year) + sum(days[:at]) + day - 1).isoformat()
+
+
+@cache
+def blocks_of(url: str) -> tuple:
+    p = path_of(url)
+    return tuple(json.loads(p.read_text(encoding="utf-8"))) if p.exists() else ()
+
+
+@cache
+def front(url: str) -> tuple[str | None, str | None]:
+    """(the day of publication, the number of the booklet), as its first page says."""
+    top = " ".join(b["text"] for b in blocks_of(url)[:6] if b["page"] == 1)
+    m = re.search(_HEBREW + r"\D{0,40}?(\d{4,5})?(?!\d)", top)
+    if not m:
+        return None, None
+    number = m[4] or next(iter(re.findall(r"(?<![\d-])(\d{4,5})(?!\d)", top[:m.start()][-60:])), None)
+    try:
+        day = gregorian(sum(_GEMATRIA.get(c, 0) for c in m[1]), m[2], hebrew_year(m[3]) or 0)
+    except (ValueError, IndexError):
+        return None, number
+    return (day if "2005" < day < "2028" else None), number
+
+
+def is_title(b: dict) -> bool:
+    t = b["text"]
+    if b["centred"] and len(t) < 160 and re.match(r"\W*(?:הודעה|הודעות|הכרזה|אכרזה|החלטה|מינוי|הסמכה|אצילת|העברת|ביטול|היתר|הסכם|הוראות) (?:בדבר|על|לפי|ל|כללי|של|ב)", t):
+        return True  # a notice in the gazette of notices has no year in its title
+    return bool(b["centred"] and len(t) < 400 and re.search(r"ה?תש[א-ת]*[\"״”'׳]?[א-ת]?\s?[-–־ ]+\s?\d{4}", t) and
+                re.match(rf"\W*(?:תיקון טעו\S* ב?)?{KINDS}(?=[ ,])", t) and t.strip()[0] not in Q)
+
+
+def acts(url: str) -> list[list[dict]]:
+    out: list[list[dict]] = []
+    for b in blocks_of(url):
+        if is_title(b) and b["page"] > 1 or re.match(r"תיקון(?:י)? טעו(?:ת|יות)", b["text"]) and b["centred"]:
+            out.append([])
+        if out:
+            out[-1].append(b)
+    return out
+
+
+def bare(name: str) -> str:
+    """The name without its kind and its year: צו הפיקוח ... , התשפ"ו-2026."""
+    name = re.split(r",? ?ה?תש[א-ת]*[\"״”]?[א-ת](?=[-–־ ,]|$)", name)[0]
+    name = re.sub(r" הישנות$|\s*\((?:תש[א-ת\"״]+|\d{1,4})\)$", "", name)  # what the source adds, to tell old from new
+    return re.sub(rf"^\W*(?:תיקון טעו\S* )?ב?{KINDS}(?= )", "", name).strip(" ,")
+
+
+def amended(name: str) -> str:
+    """"תקנות התעבורה (תיקון מס' 7)" → "תקנות התעבורה"."""
+    return re.sub(r"\s*\((?:תיקון|תיקונים|הוראת שעה|מס[׳'])[^()]*\)", "", name)
+
+
+def act_for(url: str, name: str) -> list[dict] | None:
+    """The act of the booklet that amends this regulation (two that do are read as one): by its title, else by the opening words, else
+    the only one that names the regulation anywhere."""
+    found = acts(url)
+    full = _letters(re.sub(r"[()]", " ", bare(name)))
+    if len(full) < 10:  # "תקנות המכס": with its kind
+        full = _letters(name)
+    exact = [a for a in found if _letters(re.sub(r"[()]", " ", bare(amended(a[0]["text"])))) == full or _letters(amended(a[0]["text"])) == full]
+    if exact:
+        return [b for a in exact for b in a]
+    if not found:
+        whole = [b for b in blocks_of(url) if b["page"] > 1]
+        return whole if whole and full[-20:] in _letters(" ".join(b["text"] for b in whole)) else None
+    texts = [[_letters(" ".join(b["text"] for b in a[part])) for a in found] for part in (slice(0, 4), slice(0, None))]
+    # "לתקנות מס ערך מוסף, התשל"ו" isn't "לתקנות מס ערך מוסף (הגדלת סכומי קנסות), התשמ"ד"
+    for pattern in (re.escape(full) + "ה?תש", re.escape(full), re.escape(full[-20:]) if len(full) > 30 else None):
+        for level in texts if pattern else ():
+            inside = [a for a, t in zip(found, level) if re.search(pattern, t)]
+            if len(inside) == 1:
+                return inside[0]
+            if inside and pattern.endswith("תש"):
+                return [b for a in inside for b in a] if len(inside) == 2 else None
+    if len(found) == 1 and "טעו" not in found[0][0]["text"]:
+        return found[0]
+    # "הבלו על הדלק", "(שבח, מכירה ורכישה)": a name with a word more or less, when no other act is nearly as close
+    want = _stems(name)
+    close = sorted(((_overlap(want, _stems(amended(a[0]["text"]))), -n) for n, a in enumerate(found)), reverse=True)
+    if len(want) > 2 and close[0][0] >= .75 and (len(close) == 1 or close[1][0] < close[0][0] - .15):
+        return found[-close[0][1]]
+    return None
+
+
+def _stems(name: str) -> set[str]:
+    return {re.sub("^[והבלמ](?=...)", "", w) for w in (_letters(x) for x in re.split(r"[\s()–,-]+", bare(name))) if len(w) > 1}
+
+
+def _overlap(a: set[str], b: set[str]) -> float:
+    return len(a & b) / max(len(a | b), 1)
+
+
+def _letters(text: str) -> str:
+    return re.sub(r"[^א-ת0-9]", "", re.sub("[וי]", "", re.sub(r"<[^>]*>", "", text)))
+
+
+_TERMS = [(re.compile(p), r) for p, r in (
+    (rf"(?<![א-ת])([ובלמשכה]{{0,3}})(?:ה?{KINDS}) (?:אלה|אלו|זה|זו|זאת)(?![א-ת])", r"\1חוק זה"),
+    (rf"(?<![א-ת])([ובלמשכ]{{0,3}})ה{KINDS} העיקרי(?:ות|ים|ת)?(?![א-ת])", r"\1החוק העיקרי"),
+    (rf"(?<![א-ת])([ובלמשכ]{{0,3}}){KINDS} העיקרי(?:ות|ים|ת)?(?![א-ת])", r"\1חוק העיקרי"),
+    (r"(?<![א-ת])([ובלמשכה]{0,3})תקנת משנה", r"\1סעיף קטן"), (r"(?<![א-ת])([ובלמשכה]{0,3})תקנות משנה", r"\1סעיפים קטנים"),
+    (r"(?<![א-ת])([ובלמשכה]{0,3})(?:תקנה|כלל|מבחן)(?= \d)", r"\1סעיף"), (r"(?<![א-ת])([ובלמשכה]{0,3})(?:תקנות|כללים|מבחנים)(?= \d)", r"\1סעיפים"),
+    (r"פרסומ[ןהם](?![א-ת])", "פרסומו"),
+    (r"כנוסח[ןהם](?= בחוק זה)", "כנוסחו"),
+)]
+
+
+def _terms(text: str, own: str) -> str:
+    for pattern, new in _TERMS:
+        text = pattern.sub(new, text)
+    if own:
+        text = re.sub(rf"(?<![א-ת])([ובלמשכ]{{0,3}}){own}(?= [א-ת])(?! (?:משנה|אלה|אלו|זה|זו))", r"\1חוק", text)
+        text = re.sub(rf"(?<![א-ת])([ובל])(?:{own})(?=\s*(?:[,–;.]|-\s|$))", r"\1חוק", text)
+    return text
+
+
+def _outside(text: str, own: str) -> str:
+    """The terms of a law, but not inside quotation marks. A mark inside a word (תשע"א) isn't one."""
+    out, at, quoted = [], 0, False
+    for m in re.finditer(rf"(?<![א-ת0-9])[{Q}]+|[{Q}]+(?![א-ת0-9])", text):
+        out.append(text[at:m.start()] if quoted else _terms(text[at:m.start()], own))
+        out.append(m[0])
+        at = m.end()
+        opens = re.match(r"[א-ת0-9(]", text[at:at + 1]) and not re.search(r"[א-ת0-9).;,]$", text[:m.start()])
+        quoted = bool(opens) if m[0] in Q else quoted if len(m[0]) % 2 == 0 else not quoted
+    out.append(text[at:] if quoted else _terms(text[at:], own))
+    return "".join(out)
+
+
+_COMES = re.compile(rf"(?:יי?בוא|יבואו|יי?ווסף|יוסף|יי?קרא|יקראו)[^{Q}]{{0,12}}:?\s*$")
+
+
+def as_law(act: list[dict], name: str) -> list[dict]:
+    """The act in the terms of a law, without the signature at its end."""
+    kind = re.match(KINDS, name.strip())
+    own = "|".join(sorted({kind[0], *{"תקנות": ["תקנות"], "צו": ["צו"], "כללי": ["כללי", "כללים"], "כללים": ["כללי", "כללים"], "הודעת": ["הודעת", "הודעה"],
+                                    "אכרזת": ["אכרזת", "אכרזה"]}.get(kind[0], [])}, key=len, reverse=True)) if kind else ""
+    own = f"(?:{own})" if own else ""
+    out, opened = [], False
+    for n, b in enumerate(act):
+        text = re.sub(r"\s*<sup>[^<]*</sup>", "", b["text"])
+        text = _SIGNED.sub("", " " + text)[1:] if re.search(r"\(\d{1,2} ב", text) else text
+        if re.match(rf"\W*{_HEBREW} ?\([^()]*\d{{4}}\)", text):
+            text, opened = "", False
+        # until when it holds, and what another clause says, don't move the day on which it starts
+        text = re.sub(r"[;,]? (?:ו?תוקפ[וםןה] (?:הוא )?עד|(?:הצו|התקנות|הכללים) יעמדו? בתוקפ[וםן] עד|והוא יעמוד בתוקפו עד) [^.;]*", "", text)
+        text = re.sub(r", (?:למעט|בכפוף ל)(?: ?ה?אמור)? ?ב(?:תקנת משנה|סעיף קטן|תקנות משנה|סעיפים קטנים) [^,]{3,20},", "", text) if "תחיל" in text[:14] else text
+        title = _terms(b["title"] or "", own)
+        if opened and b["section"] and (re.match(r"(?:תיקון|הוספת|החלפת|ביטול|תחילה|תחולה|הוראת|הוראות) ?", title)):
+            opened = False  # the end of the quotation was lost in the file
+        if opened:
+            opened = not re.search(rf"[{Q}]\s*[;.,]?\s*$", text)
+        else:
+            text = _outside(text, own)
+            tail = [m for m in re.finditer(r"(?:יי?בוא|יבואו|יי?ווסף|יוסף|יי?קראו?):?", text)]
+            opened = bool(_COMES.search(text)) or bool(tail) and bool(re.match(rf"\s*[-–:]?\s*[{Q}]", text[tail[-1].end():])) and \
+                not re.search(rf"[{Q}]\s*[;.,]?\s*$", text)
+        if text.strip():
+            out.append({**b, "text": text, "title": title or b["title"]})
+    return out
+
+
+def law_name(name: str) -> str:
+    """The name of the regulation, as as_law() writes it."""
+    return "חוק " + bare(name)
+
+
+def notice(act: list[dict], published: str) -> tuple[str | None, str]:
+    """The day of a notice (new sums, by the index) that stands in its opening words: "מיום ט"ו בטבת התש"ע (1 בינואר 2010) נוסח התוספת".
+    Returns (day, the words); no day: they don't say, or say several."""
+    text = re.sub(r"\s*<sup>[^<]*</sup>", "", " ".join(b["text"] for b in act[1:6]))
+    text = _SIGNED.sub("", text)
+    text = re.split(r"(?:יבוא|יהיה|הוא|כדלקמן|כלהלן|יבואו|כמפורט)\s*:", text)[0]
+    days = {f"{int(y):04}-{MONTHS[m]:02}-{int(d):02}" for d, m, y in
+            (DATE.search(x).groups() for x in re.findall(r"(?:החל ב|ב|מ|החל מ)יום [^()]{0,40}\([^()]*\d{4}\)", text) if DATE.search(x))}
+    day = days.pop() if len(days) == 1 else None
+    if day and abs((dt.date.fromisoformat(day) - dt.date.fromisoformat(published)).days) > 800:
+        day = None  # the date of the index or of the law, not of the start
+    return day, text[:400]
+
+
+def effect(url: str, name: str, title: str = "") -> dict:
+    """{"day", "sections", "unclear", "maybe"} of one regulation in a booklet, in the form of history_effect.py."""
+    published, _ = front(url)
+    if not published:
+        return {}
+    if re.match(r"ת\"ט|תיקון טעו", title):  # a slip of the printer, mended: it moves no day
+        return {"day": published}
+    act = act_for(url, name)
+    if act is None:
+        return {"day": published, "unclear": ["?"]}
+    law = as_law(act, name)
+    record = read(law, {"x": law_name(name)}, published)["x"]
+    text = act[0]["text"]
+    sets = any(SETS.match(b["text"]) or re.search("תחיל", b["title"] or "") for b in law)
+    if re.match(r"\W*(?:הודע|אכרז|הכרז)", text) and not sets:
+        day, words = notice(act, published)
+        if day:
+            record["day"] = day
+        else:
+            record["unclear"].append(words)
+    if not sets and not record["unclear"]:
+        for b in law:  # a start that stands in another form: "תקנות אלה ייכנסו לתוקף ביום ..."
+            if re.search(r"חוק זה [^.]{0,40}(?:ייכנס|יכנס|תוקפו מיום|תחולתו מיום)|(?:ייכנסו?|יכנסו?|תיכנס) לתוקף|תוקפו של חוק זה מ", b["text"]) and '"' not in b["text"][:3]:
+                record["unclear"].append(b["text"][:400])
+    return {k: v for k, v in record.items() if v}
+
+
+def uses() -> dict[str, dict[str, tuple[str, str]]]:
+    """{url: {regulation: (its name, what it calls the amendment)}} of the amendments since 2006."""
+    out: dict[str, dict[str, tuple[str, str]]] = defaultdict(dict)
+    for p in sorted(REGULATIONS.glob("[0-9]*.json")):
+        page = json.loads(p.read_text(encoding="utf-8"))["page"]
+        try:
+            history = openlaw.parse_history(openlaw.split_page(page["content"]).history)
+        except (openlaw.Unsupported, KeyError):
+            continue
+        year = 0
+        for n, a in enumerate(history):
+            year = hebrew_year(a.citation) or year
+            if n and year >= 5766 and a.url:
+                out[a.url][p.stem] = (page["title"], a.title or "")
+    return out
+
+
+def _one(at: tuple[str, dict[str, tuple[str, str]]]) -> tuple[str, dict | None]:
+    url, names = at
+    if not blocks_of(url):
+        return url, None
+    day, number = front(url)
+    return url, {"published": day, "number": number, "at": [], "laws": {i: effect(url, *n) or None for i, n in names.items()}}
+
+
+def main() -> None:
+    from concurrent.futures import ProcessPoolExecutor
+    out, count = {}, Counter()
+    with ProcessPoolExecutor(4) as pool:
+        for url, record in pool.map(_one, uses().items(), chunksize=20):
+            if not record:
+                count["no file"] += 1
+                continue
+            out[url] = record
+            for r in record["laws"].values():
+                count["no day of publication" if not r else "act not found" if r.get("unclear") == ["?"] else "unclear" if r.get("unclear") else
+                      "sections" if r.get("sections") else "at once" if r["day"] == record["published"] else "later" if r["day"] > record["published"] else "earlier"] += 1
+    FILE.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(len(out), dict(count))
+
+
+if __name__ == "__main__":
+    main()

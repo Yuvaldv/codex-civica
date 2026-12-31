@@ -35,7 +35,7 @@ export default function LawAtDate() {
   const place = placeOf(pathname);
   const id = pathname.replace(/\/$/, '').split('/').pop();
   if (!day || !place || !/\d/.test(id)) return null;
-  const known = place.name === 'laws' && histories[place.country.key] && !histories[place.country.key].without.includes(id);
+  const known = ['laws', 'regulations'].includes(place.name) && histories[place.country.key] && !histories[place.country.key].without.includes(id);
   return known ? <Old key={`${id} ${day}`} day={day} file={`/history/${place.country.key}/${id}.json`} /> : <None day={day} />;
 }
 

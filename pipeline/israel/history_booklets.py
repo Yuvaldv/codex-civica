@@ -32,20 +32,24 @@ def path_of(url: str) -> Path:
 
 
 def wanted() -> list[str]:
-    """The files of the amendments since 2006: of regulations first, then of laws."""
-    out = {}
+    """The files of the amendments since 2006: of regulations first, then of laws; and those of new regulations."""
+    out, born = {}, {}
     for folder in (RAW.parent / "regulations", convert.CACHE_DIR):
         for p in sorted(folder.glob("[0-9]*.json")):
             try:
-                history = openlaw.parse_history(openlaw.split_page(json.loads(p.read_text(encoding="utf-8"))["page"]["content"]).history)
+                raw = json.loads(p.read_text(encoding="utf-8"))
+                history = openlaw.parse_history(openlaw.split_page(raw["page"]["content"]).history)
             except (openlaw.Unsupported, KeyError):
                 continue
             year = 0
             for n, a in enumerate(history):
                 year = hebrew_year(a.citation) or year
-                if n and year >= 5766 and (a.url or "").startswith(HOST):
-                    out[a.url] = None
-    return list(out)
+                if year >= 5766 and (a.url or "").startswith(HOST):
+                    if n:
+                        out[a.url] = None
+                    elif folder.name == "regulations" and not (raw.get("register") or {}).get("published"):
+                        born[a.url] = None  # the day on which a regulation was made isn't in the register
+    return list(out | born)
 
 
 def ask(url: str) -> bytes:
@@ -70,7 +74,7 @@ def read(url: str, data: bytes) -> str:
         with tempfile.NamedTemporaryFile(suffix=".pdf") as f:
             f.write(data)
             f.flush()
-            blocks = [{k: b[k] for k in ("page", "text", "section", "title", "centred")} for b in digital.paragraphs(digital.pages(f.name))]
+            blocks = [{k: b.get(k) for k in ("page", "text", "section", "title", "centred")} for b in digital.paragraphs(digital.pages(f.name))]
         partial = path_of(url).with_suffix(".partial")
         partial.write_text(json.dumps(blocks, ensure_ascii=False), encoding="utf-8")
         partial.replace(path_of(url))

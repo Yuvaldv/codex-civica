@@ -8,6 +8,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 RAW = Path(__file__).resolve().parents[2] / "data" / "raw" / "israel" / "history"
+KIND = "regulations" if sys.argv[1:2] == ["regulations"] else "laws"  # python pipeline/israel/history_pages.py regulations [id ...]
 HE = "א-ת"
 # What the editors of the source add beside the law: regulations that were made, slips, powers that passed to another minister.
 REMARK = re.compile(r"\({2,3}<?:?\s*(?:<[^>]*>)?(?:פורס|ראו|ראה|במקור|לפי תקנות|סמכות|בתיקון מס|כך במקור|צ\"ל|הודעות על|החוק פורסם|ספרור|כפל|מתואם|התקופה הוארכה|שר הפנים הורה)"

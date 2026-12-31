@@ -78,18 +78,20 @@ const docsOf = ({files, path: route, mould}: any) => ({
   beforeDefaultRemarkPlugins: [singleH1, remarkFutureNotes, crossLinks],
 });
 
-// The laws whose earlier wordings aren't ready, of each country that has some: a history stands in static/history/<country>/<id>.json,
+// The laws and regulations whose earlier wordings aren't ready, of each country that has some: a history stands in
+// static/history/<country>/<id>.json (the ids of the two differ),
 // and is good only for the version of the text that it was made from.
 const histories = Object.fromEntries(COUNTRIES.filter(({key}) => fs.existsSync(path.join(__dirname, 'static/history', key))).map(({key}) => {
   const folder = path.join(__dirname, 'static/history', key);
-  const ids = fs.readdirSync(path.join(__dirname, '../laws', key)).filter(file => /^\d+\.md$/.test(file)).map(file => file.slice(0, -3));
-  const without = ids.filter(id => {
+  const texts = ['laws', 'regulations'].filter(kind => fs.existsSync(path.join(__dirname, '..', kind, key))).flatMap(kind =>
+    fs.readdirSync(path.join(__dirname, '..', kind, key)).filter(file => file.endsWith('.md') && !/^(index|page)\./.test(file)).map(file => [kind, file.slice(0, -3)]));
+  const without = texts.filter(([kind, id]) => {
     const history = path.join(folder, `${id}.json`);
     if (!fs.existsSync(history)) return true;
     const revision = /"revision":\s*"(\d+)"/.exec(fs.readFileSync(history, 'utf8'))?.[1];
-    return !textAt(`/laws/${key}/${id}`).includes(`\nsource_revision: "${revision}"\n`);
-  });
-  if (without.length) console.warn(`${key}: ${without.length} laws have no history of this version of their text.`);
+    return !textAt(`/${kind}/${key}/${id}`).includes(`\nsource_revision: "${revision}"\n`);
+  }).map(([, id]) => id);
+  if (without.length) console.warn(`${key}: ${without.length} texts have no history of this version of their text.`);
   return [key, {without}];
 }));
 

@@ -10,19 +10,24 @@ import re
 import subprocess
 import sys
 from dataclasses import replace
+from functools import cache
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "pipeline"))
+from common.frontmatter import split_frontmatter  # noqa: E402
 from common.law_model import Node, Run  # noqa: E402
 from israel import convert, remarks, wikisource  # noqa: E402
+from israel import regulations as regs  # noqa: E402
 from israel import openlaw_parser as openlaw  # noqa: E402
-from israel.history import RAW, units, words  # noqa: E402
+from israel.history import KIND, RAW, units, words  # noqa: E402
 from israel.history_dates import DATA, Version, dated, unmarked  # noqa: E402
 from israel.history_early import early  # noqa: E402
 from israel.knesset import hebrew_year  # noqa: E402
 
 OUT = ROOT / "site" / "static" / "history" / "israel"
+REG = KIND == "regulations"  # their ids differ from those of the laws, so the files stand together
+PAGES = regs.PAGES_DIR if REG else convert.PAGES_DIR
 # Regulations that were made and powers that passed on: the source adds them to the text of today, with no day.
 _EDITORS = re.compile(r"^:*\s*\({2,3}(?:(?:פורסמ?ו?|לפי|ראו|ראה|סמכות)\s).*\){2,3}\.?\s*$", re.M)
 _SENTINEL = re.compile(r"^- \ue000(\d+)\ue000$", re.M)
@@ -90,9 +95,11 @@ def rounds(law: str, raw: dict, history: dict, same: dict | None = None, older: 
     older: earlier versions of the body, the last first, when they aren't in the list of data/history."""
     if same is None:
         same = json.loads((DATA / f"{law}.json").read_text(encoding="utf-8")).get("same_section", {})
-    content = convert.corrected(law, raw["page"]["content"])
+    content = convert.corrected(law, raw["page"]["content"], *([regs.CORRECTIONS] if REG else []))
     body = openlaw.split_page(content).body
     today = {same.get(k, k): v for k, v in units(body).items()}
+    # The opening words of a regulation say which law "the law" is.
+    opening = m[0] + "\n\n" if REG and (m := re.search(r"(?ms)^<(?:מבוא|הקדמה)>.*?(?=^(?:@|=|<|__|\{\|)|^-{3,}$|\Z)", content)) else ""
     start = body.index(next(iter(today.values())))
     if body[start:] != "".join(today.values()) and "".join(units(body).values()) != body[start:]:
         raise SystemExit("the page isn't made of its units")
@@ -100,6 +107,10 @@ def rounds(law: str, raw: dict, history: dict, same: dict | None = None, older: 
     titles = convert.published_titles()
     on_site = {p.stem: convert.field(convert.existing_frontmatter(p.stem), "title_he") for p in convert.PAGES_DIR.glob("[0-9]*.md")}
     corpus = convert.corpus_of(on_site)
+    headings_on = lambda i: convert.headings_on(convert.PAGES_DIR / f"{i}.md")  # noqa: E731
+    if REG:  # as regulations.convert() does it
+        corpus = _corpus()
+        titles, headings_on = titles | {regs.PREFIX + law: raw["page"]["title"]}, regs.headings_of
     pages = {openlaw.title_key(t): url for t, url in json.loads((convert.CACHE_DIR / "_pages.json").read_text(encoding="utf-8")).items() if url}
     out: dict[str, dict[int, str]] = {}
     anchors: dict[str, str] = {}
@@ -107,7 +118,7 @@ def rounds(law: str, raw: dict, history: dict, same: dict | None = None, older: 
     def page(texts: dict[str, str]) -> dict[str, str]:
         shown = [k for k in order if texts.get(k) is not None]
         text = body[:start] + "".join(texts[k] if texts[k].endswith("\n") else texts[k] + "\n" for k in shown)
-        whole = re.sub(r"(?ms)^<מקור>.*", "", raw["page"]["content"]) + "<מקור>\n\n" + text
+        whole = re.sub(r"(?ms)^<מקור>.*", "", raw["page"]["content"]) + "<מקור>\n\n" + opening + text
         parsed = openlaw.parse_page(openlaw.RawPage(**{**raw["page"], "content": whole}), wikisource.page_url(raw["page"]["title"]))
         tops = [n for n in parsed.body if n.kind in ("heading", "section")]
         if len(tops) != len(shown):
@@ -120,7 +131,7 @@ def rounds(law: str, raw: dict, history: dict, same: dict | None = None, older: 
         if not anchors:
             anchors.update({k: t.anchor or "" for k, t in zip(shown, tops)})
         openlaw.spell_out_references(parsed)
-        openlaw.resolve_links(parsed, corpus, pages, titles, lambda i: convert.headings_on(convert.PAGES_DIR / f"{i}.md"), convert.page_on_site)
+        openlaw.resolve_links(parsed, corpus, pages, titles, headings_on, convert.page_on_site)
         nodes, n = [], 0
         for node in parsed.body:
             if node.kind in ("heading", "section"):
@@ -128,8 +139,11 @@ def rounds(law: str, raw: dict, history: dict, same: dict | None = None, older: 
                 n += 1
             nodes.append(node)
         parsed.body, parsed.history = nodes, []
-        link = convert.linker({law: set(filter(None, anchors.values()))})
-        parts = _SENTINEL.split(remarks.mark_versions(convert.page_body(parsed, link)))
+        link = (regs if REG else convert).linker({law: set(filter(None, anchors.values()))})
+        made = remarks.mark_versions((regs if REG else convert).page_body(parsed, link))
+        if REG:  # the remarks on the wording stand at the end of the page
+            made = made.split(f"\n## {remarks.HEADING}\n")[0]
+        parts = _SENTINEL.split(made)
         if len(parts) != 2 * len(shown) + 1:
             (convert.CACHE_DIR / "_history.md").write_text("".join(parts), encoding="utf-8")
             raise SystemExit(f"{len(parts) // 2} parts of {len(shown)}")
@@ -147,7 +161,7 @@ def rounds(law: str, raw: dict, history: dict, same: dict | None = None, older: 
             return some(today, texts, keys[:half]) | some(today, texts, keys[half:])
 
     now = page(today)
-    live = (convert.PAGES_DIR / f"{law}.md").read_text(encoding="utf-8")
+    live = (PAGES / f"{law}.md").read_text(encoding="utf-8")
     live = re.sub(r" \[לפרסומים המקוריים בתחתית הדף\]\([^)]*\)", "", live)
     missing = [k for k, md in now.items() if md not in live]
     if older is not None:  # a form that never changed isn't shown again: it may differ in its layout
@@ -169,6 +183,14 @@ def rounds(law: str, raw: dict, history: dict, same: dict | None = None, older: 
             if key in which:
                 out.setdefault(key, {})[which[key]] = md
     return out, list(today), order
+
+
+@cache
+def _corpus() -> dict[str, str]:
+    laws = {p.stem: convert.field(convert.existing_frontmatter(p.stem), "title_he") for p in convert.PAGES_DIR.glob("[0-9]*.md")}
+    fronts = {p.stem: split_frontmatter(p.read_text(encoding="utf-8"))[0] for p in regs.PAGES_DIR.glob("[0-9]*.md")}
+    on_site = {i: convert.field(fm, "title_he") for i, fm in fronts.items() if not convert.field(fm, "missing_text")}
+    return convert.corpus_of(convert.published_titles()) | convert.corpus_of(laws | {regs.PREFIX + i: t for i, t in on_site.items()})
 
 
 def _order(law: str, today: dict, history: dict, same: dict, older: list[str] | None = None) -> list[str]:

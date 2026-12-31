@@ -1,6 +1,8 @@
 """Writes site/static/history/israel/<law>.json for every law whose history history_follow.py could follow.
 
   python pipeline/israel/history_pages.py [law ...]
+  python pipeline/israel/history_pages.py [regulations] unchanged      those that weren't amended
+  python pipeline/israel/history_pages.py regulations [id ...]
 
 The form is that of history_build.py, with one thing more: {"unknown": true} is a time in which the law said something else that
 isn't known; the site then shows the wording that came after it and says so. A law is written only if its wording of today comes
@@ -16,10 +18,12 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from israel import convert  # noqa: E402
-from israel.history import RAW, units, words  # noqa: E402
-from israel.history_build import _EDITORS, OUT, ROOT, label, rounds  # noqa: E402
+from israel import openlaw_parser as openlaw  # noqa: E402
+from israel.knesset import hebrew_year  # noqa: E402
+from israel.history import units, words  # noqa: E402
+from israel.history_build import _EDITORS, OUT, PAGES, REG, ROOT, label, regs, rounds  # noqa: E402
 from israel.history_undo import balanced  # noqa: E402
-from israel.history_follow import FLOOR, Law, acts, body_of, cites, concerns, named  # noqa: E402
+from israel.history_follow import CACHE, FLOOR, KEPT, Law, acts, body_of, cites, concerns, named  # noqa: E402
 
 BY_HAND = {"2000613"}  # history_build.py
 TODAY = "2026-12-31"
@@ -93,15 +97,15 @@ def loose(law: Law, history: dict, begin: str) -> list[dict]:
 def build(law_id: str) -> dict:
     law = Law(law_id)
     history = lines(law)
-    (RAW / "doubts").mkdir(exist_ok=True)
-    (RAW / "doubts" / f"{law_id}.json").write_text(json.dumps(doubts(law, history), ensure_ascii=False), encoding="utf-8")
-    today_body = units(body_of(convert.corrected(law_id, law.raw["page"]["content"])))
+    (KEPT / "doubts").mkdir(exist_ok=True)
+    (KEPT / "doubts" / f"{law_id}.json").write_text(json.dumps(doubts(law, history), ensure_ascii=False), encoding="utf-8")
+    today_body = units(body_of(convert.corrected(law_id, law.raw["page"]["content"], *([regs.CORRECTIONS] if REG else []))))
     history = {k: v for k, v in history.items() if k in today_body or any(w.text for w in v)}
     olders = [body_of(content) for _, content in reversed(law.pages)]
     markdown, today, order = rounds(law_id, law.raw, history, {}, olders)
     now = markdown.pop("now")
     headed = [k for k in today if now[k].startswith("#")]
-    live = (convert.PAGES_DIR / f"{law_id}.md").read_text(encoding="utf-8")
+    live = (PAGES / f"{law_id}.md").read_text(encoding="utf-8")
     if not headed or not today or today[0] != headed[0]:
         raise ValueError("the page doesn't begin with a heading")
     first = live.index(now[headed[0]])
@@ -137,8 +141,7 @@ def build(law_id: str) -> dict:
 
     listed = []
     # A law made after 2006 begins on the day it was published.
-    born = convert.field(convert.existing_frontmatter(law_id), "publication_date") or FLOOR
-    begin = max(FLOOR, str(born))
+    begin = born(law_id, law.raw)
     for key, members in blocks:
         days = sorted({begin, *(w.start for m in members for w in history.get(m, []) if w.start > begin)})
         line = []
@@ -192,14 +195,30 @@ def build(law_id: str) -> dict:
     missing = loose(law, history, begin)
     depths = sorted({len(m) for m in re.findall(r"(?m)^(#{2,6}) ", live)})
     return {"law": law_id, "revision": law.raw["page"]["revision"], "since": begin,
-            "folder": convert.PAGES_DIR.relative_to(ROOT).as_posix(), "depths": depths, "headings": len(headed), **({"loose": missing} if missing else {}), "units": listed}
+            "folder": PAGES.relative_to(ROOT).as_posix(), "depths": depths, "headings": len(headed), **({"loose": missing} if missing else {}), "units": listed}
+
+
+def born(law_id: str, raw: dict) -> str:
+    """The first day that can be shown: that of 2006, or the day on which the law was published."""
+    fm = regs.split_frontmatter((PAGES / f"{law_id}.md").read_text(encoding="utf-8"))[0]
+    if day := str(convert.field(fm, "publication_date") or ""):
+        return max(FLOOR, day)
+    if REG:
+        first = openlaw.parse_history(openlaw.split_page(raw["page"]["content"]).history)[:1]
+        year = hebrew_year(first[0].citation) or 0 if first else 0
+        if not year or year < 5766:
+            return FLOOR
+        from israel.history_gazette import front
+        if first[0].url and (day := front(first[0].url)[0]):
+            return max(FLOOR, day)
+        raise ValueError("no day of publication")
+    return FLOOR
 
 
 def unchanged(law_id: str) -> dict:
     """The history of a law that wasn't amended since the first day: there is nothing to show but the day it was made."""
-    born = convert.field(convert.existing_frontmatter(law_id), "publication_date") or FLOOR
-    raw = json.loads((convert.CACHE_DIR / f"{law_id}.json").read_text(encoding="utf-8"))
-    return {"law": law_id, "revision": str(raw["page"]["revision"]), "since": max(FLOOR, str(born)), "units": [], "lines": []}
+    raw = json.loads((CACHE / f"{law_id}.json").read_text(encoding="utf-8"))
+    return {"law": law_id, "revision": str(raw["page"]["revision"]), "since": born(law_id, raw), "units": [], "lines": []}
 
 
 def _one(law: str) -> tuple[str, str, dict]:
@@ -223,17 +242,27 @@ def _one(law: str) -> tuple[str, str, dict]:
 
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
-    if sys.argv[1:] == ["unchanged"]:
-        from israel.history_fetch import years
+    args = sys.argv[1 + REG:]
+    if args == ["unchanged"]:
+        from israel.history_fetch import amended_since
         n = 0
-        for page in sorted(convert.PAGES_DIR.glob("*.md")):
-            cached = convert.CACHE_DIR / f"{page.stem}.json"
-            if page.stem in BY_HAND or not cached.exists() or years(json.loads(cached.read_text(encoding="utf-8"))):
+        for page in sorted(PAGES.glob("[0-9]*.md")):
+            cached = CACHE / f"{page.stem}.json"
+            if page.stem in BY_HAND or not cached.exists():
                 continue
-            (OUT / f"{page.stem}.json").write_text(json.dumps(unchanged(page.stem), ensure_ascii=False), encoding="utf-8")
+            raw = json.loads(cached.read_text(encoding="utf-8"))
+            try:
+                if amended_since(raw, REG):
+                    continue
+                result = unchanged(page.stem)
+            except (openlaw.Unsupported, ValueError) as e:
+                print(page.stem, e)
+                (OUT / f"{page.stem}.json").unlink(missing_ok=True)
+                continue
+            (OUT / f"{page.stem}.json").write_text(json.dumps(result, ensure_ascii=False), encoding="utf-8")
             n += 1
         sys.exit(f"{n} laws that weren't amended")
-    laws = sys.argv[1:] or [i for p in sorted((RAW / "pages").glob("*.done")) if (i := p.stem) not in BY_HAND]
+    laws = args or [i for p in sorted((KEPT / "pages").glob("*.done")) if (i := p.stem) not in BY_HAND]
     total: dict[str, int] = {}
     with ProcessPoolExecutor(3) as pool:
         for law, error, count in pool.map(_one, laws):

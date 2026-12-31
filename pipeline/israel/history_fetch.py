@@ -43,6 +43,12 @@ def years(raw: dict) -> list[int]:
     return [y for y in out if y >= 5766]
 
 
+def amended_since(raw: dict, regulation: bool) -> list[int]:
+    """The years of the amendments. The first entry of a regulation is the regulation itself."""
+    since = years(raw)
+    return since[1:] if regulation and len(since) == len(openlaw.parse_history(openlaw.split_page(raw["page"]["content"]).history)) else since
+
+
 def _export(title: str, offset: str, until: str | None) -> tuple[bytes, bool]:
     """Up to 1000 versions, and whether there may be more, after the day `offset`; stops reading once a version is later than `until`."""
     limit = 1000
@@ -97,9 +103,7 @@ def main() -> None:
     for law in laws:
         raw = json.loads((cache / f"{law}.json").read_text(encoding="utf-8"))
         try:
-            since = years(raw)
-            if cache != convert.CACHE_DIR:  # the first entry is the regulations themselves, not an amendment
-                since = since[1:] if len(since) == len(openlaw.parse_history(openlaw.split_page(raw["page"]["content"]).history)) else since
+            since = amended_since(raw, cache != convert.CACHE_DIR)
         except openlaw.Unsupported as e:
             print(law, "not read:", e, flush=True)
             continue

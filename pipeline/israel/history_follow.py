@@ -4,7 +4,8 @@ It follows each section through all versions of the source page (history_fetch.p
 amendment that the section newly names took effect (history_effect.py). What can't be proved isn't guessed: a wording that is
 missing has text None and unknown=True, and a day that needs a person's eye has a note.
 
-  python pipeline/israel/history_follow.py [law ...]      a report; the pages are made by history_build.py"""
+  python pipeline/israel/history_follow.py [law ...]      a report; the pages are made by history_pages.py
+  python pipeline/israel/history_follow.py regulations [id ...]      the same for regulations, whose booklets history_gazette.py reads"""
 from __future__ import annotations
 
 import html
@@ -21,13 +22,16 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from israel import amendments as am  # noqa: E402
 from israel import convert  # noqa: E402
 from israel import openlaw_parser as openlaw  # noqa: E402
-from israel.history import RAW, units, words  # noqa: E402
+from israel.history import KIND, RAW, units, words  # noqa: E402
 from israel.history_dates import MARK, _patch, _patches, days_in, hunks, marks, next_day, unmarked  # noqa: E402
 from israel.history_early import typing  # noqa: E402
 from israel.knesset import hebrew_year  # noqa: E402
 
 DATA = Path(__file__).resolve().parents[2] / "data" / "history"
 FLOOR = "2006-07-20"
+REG = KIND == "regulations"
+CACHE = RAW.parent / "regulations" if REG else convert.CACHE_DIR
+KEPT = RAW / "regulations" if REG else RAW  # the versions of the source, and the days of effect
 _REVISION = re.compile(r"<revision>\s*<id>(\d+)</id>.*?<timestamp>([^<]+)</timestamp>.*?<text[^>]*?(?:/>|>(.*?)</text>)", re.S)
 
 
@@ -56,8 +60,8 @@ class Act:
 
 @cache
 def effects() -> dict:
-    out = json.loads((RAW / "effect.json").read_text(encoding="utf-8"))
-    hand = DATA / "effect-hand.json"
+    out = json.loads((KEPT / "effect.json").read_text(encoding="utf-8"))
+    hand = DATA / ("effect-hand-regulations.json" if REG else "effect-hand.json")
     for url, laws in (json.loads(hand.read_text(encoding="utf-8")) if hand.exists() else {}).items():
         for law, record in laws.items():
             for i in out[url]["laws"] if law == "*" else [law]:
@@ -83,7 +87,11 @@ def _files() -> dict[str, str]:
 
 def cites(part: str) -> list[str]:
     """The citations in the heading of a section."""
-    head = part.split("\n", 1)[0]
+    return list(_cites(part.split("\n", 1)[0]))
+
+
+@cache
+def _cites(head: str) -> list[str]:
     out = []
     for m in re.finditer(r"\((?:תיקון|תיקונים):? ((?:[^()]|\([^()]*\))*)\)", head):
         for c in re.sub(r"\(+.*?\)+", "", m[1]).split(","):
@@ -121,26 +129,28 @@ def acts(law: str, content: str) -> tuple[dict[str, str], dict[str, Act]]:
         entries = openlaw.parse_history(re.sub(r"<!--.*?-->", "", m[1], flags=re.S)) if m else []
     except openlaw.Unsupported:
         return {}, {}
-    year, series = "", 'ס"ח'
-    for a in entries:
+    year, series = "", 'ק"ת' if REG else 'ס"ח'
+    for n, a in enumerate(entries):
         if m := re.match(r'(ס"ח|ק"ת|י"פ|ע"ר|דמ"י|ח"א)', a.citation.strip()):
             series = m[1]  # the series is named once, and holds for what follows
-        gazette = series != 'ס"ח' or (a.title or "").startswith("צו ")
+        gazette = not REG and (series != 'ס"ח' or (a.title or "").startswith("צו "))
         if y := re.search(r"תש[א-ת\"״”]+", a.citation):
             year = plain_year(y[0])
         pages = re.findall(r"(?<![\d-])(\d+)(?![\d-])", re.sub(r"תש\S*", "", a.citation))
-        if not year or not pages or series not in ('ס"ח', 'ק"ת'):
+        if not year or not pages or series not in (('ק"ת', 'י"פ', 'ס"ח') if REG else ('ס"ח', 'ק"ת')):
             continue
         number = hebrew_year(year) or 0
         for page in pages:  # a list without titles names several amendments together: "תשע"ג, 35, 174, 193"
-            url = a.url or (None if gazette else _files().get(f"{number}/{page}"))
+            url = a.url or (None if gazette or REG else _files().get(f"{number}/{page}"))
             record = effects().get(url or "", {})
             mine = (record.get("laws") or {}).get(law)
             key = f"{'ק״ת ' if gazette else ''}{number}/{pages[0] if a.title or a.url else page}"
             if key not in out:
-                day = record.get("published") or (published(number, int(page), _book()) if number and not gazette else None)
-                out[key] = Act(key, a.title or "", f"{'ק״ת' if gazette else 'ס״ח'} {year[:-1]}\"{year[-1]}, {page}", url, day,
+                day = record.get("published") or (published(number, int(page), _book()) if number and not gazette and not REG else None)
+                out[key] = Act(key, a.title or "", f"{series.replace(chr(34), '״') if REG else 'ק״ת' if gazette else 'ס״ח'} {year[:-1]}\"{year[-1]}, {page}", url, day,
                                (mine or {}).get("day") or day, (mine or {}).get("sections", {}), (mine or {}).get("unclear", []) if mine else ["?"] if number >= 5766 else [], (mine or {}).get("maybe", []))
+            if n == 0 and len(entries) > 1:
+                break  # the sections count the amendments of a year without the law itself, though it was made in that year
             group = ("קת " if gazette else "") + year
             count[group] += 1
             by_citation[group + (f"-{count[group]}" if count[group] > 1 else "")] = key
@@ -161,7 +171,7 @@ def named(part: str | None, by_citation: dict[str, str]) -> set[str]:
 
 def versions(law: str, until: str) -> list[tuple[str, str]]:
     """[(day, text)] of the source page up to revision `until`: the last of each day, without those that were spoilt for a while."""
-    xml = lzma.open(RAW / "pages" / f"{law}.xml.xz").read().decode("utf-8", "ignore")
+    xml = lzma.open(KEPT / "pages" / f"{law}.xml.xz").read().decode("utf-8", "ignore")
     found = [(int(i), t[:10], re.sub(r"\{\{הערה\|[^{}]*\}\}", "", html.unescape(x or ""))) for i, t, x in _REVISION.findall(xml) if int(i) <= int(until)]
     found = [f for f in found if re.search(r"^@", f[2], re.M) and "<מקור>" in f[2]]
     last = {}
@@ -175,7 +185,7 @@ def versions(law: str, until: str) -> list[tuple[str, str]]:
 class Law:
     def __init__(self, law: str) -> None:
         self.id = law
-        self.raw = json.loads((convert.CACHE_DIR / f"{law}.json").read_text(encoding="utf-8"))
+        self.raw = json.loads((CACHE / f"{law}.json").read_text(encoding="utf-8"))
         self.report: list[tuple[str, str, str]] = []  # (what, section, words)
         self.acts: dict[str, Act] = {}
         self._parts: dict = {}
@@ -199,11 +209,11 @@ class Law:
         def touches(k: str) -> bool:
             from israel.history_undo import added
             url = self.acts[k].url
-            if not url or not _blocks(url):
+            if not url or not _blocks(url, self.id):
                 return False
             what = instructions(self, k)
             return any(i.law == self.id and (number in i.sections or i.sections == ["*"]) for i in what) or added(what, self.id, number) is not False
-        if not act.url or not _blocks(act.url) or touches(key):
+        if not act.url or not _blocks(act.url, self.id) or touches(key):
             return key
         others = [k for k in self.acts if k != key and k.split("/")[0] == key.split("/")[0] and touches(k)]
         return others[0] if len(others) == 1 else key
@@ -257,7 +267,7 @@ class Law:
                     continue
                 if key not in self.lines:
                     self.lines[key] = [Wording(FLOOR, None)]
-                if a is not None and b is not None and words(a) == words(b) and marks(a) == marks(b):
+                if a is not None and b is not None and (a == b or words(a) == words(b) and marks(a) == marks(b)):
                     self.lines[key][-1].text = b
                     # a citation that joins with no change of a word belongs to a change made before
                     cites_[key] = cites_.get(key, set()) | names
@@ -292,7 +302,7 @@ class Law:
         put = "".join(put.split()[:12])
         found = []
         for c, act in self.acts.items():
-            if act.url and act.published and FLOOR <= act.published <= seen and put in _booklet(act.url):
+            if act.url and act.published and FLOOR <= act.published <= seen and put in _booklet(act.url, self.id):
                 here = any(i.law == self.id and number in i.sections for i in instructions(self, c))
                 found.append((here, act.published, c))
         return max(found)[2] if found else None
@@ -429,19 +439,28 @@ class Law:
 
 
 @cache
-def _blocks(url: str) -> tuple:
+def _blocks(url: str, law: str) -> tuple:
+    """The booklet of an amendment; for a regulation only the act that amends it, in the terms of a law."""
+    if REG:
+        from israel.history_gazette import act_for, as_law
+        name = json.loads((CACHE / f"{law}.json").read_text(encoding="utf-8"))["page"]["title"]
+        return tuple(as_law(act_for(url, name) or [], name))
     p = am._parsed(url) if am.is_digital(url) else None
     return tuple(json.loads(p.read_text(encoding="utf-8"))) if p and p.exists() else ()
 
 
 @cache
-def _booklet(url: str) -> str:
-    return "".join(words(" ".join(b["text"] for b in _blocks(url))))
+def _booklet(url: str, law: str) -> str:
+    return "".join(words(" ".join(b["text"] for b in _blocks(url, law))))
 
 
 @cache
 def _title(law: str) -> str:
-    return json.loads((convert.CACHE_DIR / f"{law}.json").read_text(encoding="utf-8"))["page"]["title"]
+    name = json.loads((CACHE / f"{law}.json").read_text(encoding="utf-8"))["page"]["title"]
+    if REG:
+        from israel.history_gazette import law_name
+        return law_name(name)
+    return name
 
 
 def _said(clause: str, published: str) -> str | None:
@@ -513,18 +532,18 @@ def instructions(law: Law, act: str) -> list:
     """What the booklet of this amendment tells to do. (An amendment of this law is called "תיקון מס' 5"; of another, by its name.)"""
     from israel.history_undo import items
     a = law.acts[act]
-    own = re.match(r"(?:תיקון|ת\"ט)(?!.* ל(?:חוק|פקוד))", a.name)
+    own = REG or re.match(r"(?:תיקון|ת\"ט)(?!.* ל(?:חוק|פקוד))", a.name)
     at = (a.url, law.id if own else None)
     if at not in _ITEMS:
-        names = {i: _title(i) for i in effects().get(a.url, {}).get("laws", {})} | {law.id: _title(law.id)}
-        _ITEMS[at] = items(_blocks(a.url), names, at[1])
+        names = {i: _title(i) for i in ([] if REG else effects().get(a.url, {}).get("laws", {}))} | {law.id: _title(law.id)}
+        _ITEMS[at] = items(_blocks(a.url, law.id), names, at[1])
     return _ITEMS[at]
 
 
 def undone(law: Law, key: str, act: str, text: str) -> str | None:
     """The wording before an amendment: "" when the section came with it, None when the booklet doesn't tell."""
     from israel.history_undo import added, employer, undo
-    if not law.acts[act].url or not _blocks(law.acts[act].url) or ":" in key:
+    if not law.acts[act].url or not _blocks(law.acts[act].url, law.id) or ":" in key:
         return None
     number = key.rstrip("+")
     what = instructions(law, act)
@@ -553,7 +572,7 @@ def _without(head: str, law: Law, act: str) -> str:
 
 if __name__ == "__main__":
     total = Counter()
-    for i in sys.argv[1:] or sorted(p.stem.split(".")[0] for p in (RAW / "pages").glob("*.done")):
+    for i in sys.argv[1 + REG:] or sorted(p.stem.split(".")[0] for p in (KEPT / "pages").glob("*.done")):
         try:
             law = Law(i)
         except Exception as e:  # noqa: BLE001
