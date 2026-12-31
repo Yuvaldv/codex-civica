@@ -3,7 +3,8 @@
 The source hands out the whole history of a page in one answer (Special:Export). A law has two pages: the source text ("מקור:"),
 and the page that readers see, on which some laws were written before 2014; the second goes to <law>.reader.xml.xz, until 2014.
 
-  python pipeline/israel/history_fetch.py [law ...]      no law: all that were amended"""
+  python pipeline/israel/history_fetch.py [law ...]      no law: all that were amended
+  python pipeline/israel/history_fetch.py regulations [id ...]      the same for regulations, in history/regulations/pages"""
 from __future__ import annotations
 
 import http.client
@@ -87,21 +88,31 @@ def keep(title: str, path: Path, until: str | None = None) -> str | None:
 
 
 def main() -> None:
-    PAGES.mkdir(parents=True, exist_ok=True)
-    laws = sys.argv[1:] or [p.stem for p in sorted(convert.CACHE_DIR.glob("[0-9]*.json"))]
+    args, cache, pages = sys.argv[1:], convert.CACHE_DIR, PAGES
+    if args[:1] == ["regulations"]:
+        args, cache, pages = args[1:], RAW.parent / "regulations", RAW / "regulations" / "pages"
+    pages.mkdir(parents=True, exist_ok=True)
+    laws = args or [p.stem for p in sorted(cache.glob("[0-9]*.json"))]
     todo = []
     for law in laws:
-        raw = json.loads((convert.CACHE_DIR / f"{law}.json").read_text(encoding="utf-8"))
-        since = years(raw)
-        if (since or any(r["date"] >= FLOOR for r in raw.get("register") or [])) and not (PAGES / f"{law}.done").exists():
+        raw = json.loads((cache / f"{law}.json").read_text(encoding="utf-8"))
+        try:
+            since = years(raw)
+            if cache != convert.CACHE_DIR:  # the first entry is the regulations themselves, not an amendment
+                since = since[1:] if len(since) == len(openlaw.parse_history(openlaw.split_page(raw["page"]["content"]).history)) else since
+        except openlaw.Unsupported as e:
+            print(law, "not read:", e, flush=True)
+            continue
+        register = raw.get("register") if cache == convert.CACHE_DIR else None
+        if (since or any(r["date"] >= FLOOR for r in register or [])) and not (pages / f"{law}.done").exists():
             todo.append((law, raw["page"]["title"], since))
     print(len(todo), "laws", flush=True)
     for n, (law, title, since) in enumerate(todo, 1):
         try:
-            first = keep(SOURCE_NS + title, PAGES / f"{law}.xml.xz")
+            first = keep(SOURCE_NS + title, pages / f"{law}.xml.xz")
             if not first or any(y <= 3761 + int(first[:4]) for y in since) and first > FLOOR:
-                keep(title, PAGES / f"{law}.reader.xml.xz", "2015")
-            (PAGES / f"{law}.done").write_text(first or "")
+                keep(title, pages / f"{law}.reader.xml.xz", "2015")
+            (pages / f"{law}.done").write_text(first or "")
         except (RuntimeError, OSError) as e:
             print(law, e, flush=True)
         if n % 10 == 0:
