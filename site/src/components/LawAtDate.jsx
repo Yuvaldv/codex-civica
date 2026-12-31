@@ -41,7 +41,7 @@ export default function LawAtDate() {
 
 function Bar({children, plain}) {
   const {lang, dir} = usePageWords();
-  return <div className={`${styles.bar} ${plain ? styles.plain : ''}`} role="status" lang={lang} dir={dir} data-pagefind-ignore>{children}</div>;
+  return <div className={`law-date-bar ${styles.bar} ${plain ? styles.plain : ''}`} role="status" lang={lang} dir={dir} data-pagefind-ignore>{children}</div>;
 }
 
 function None({day}) {

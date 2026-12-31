@@ -407,3 +407,16 @@ html[dir='rtl'] aside.theme-doc-sidebar-container {
 .markdown [hidden] {
   display: none !important;
 }
+
+/* Jumps stop below the bar that names the day */
+html:has(.law-date-bar) .markdown :is(h2, h3, h4, h5, h6, span[id]),
+html:has(.law-date-bar) .law-old {
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 5.5rem);
+}
+
+@media (max-width: 996px) {
+  html:has(.law-date-bar) .markdown :is(h2, h3, h4, h5, h6, span[id]),
+  html:has(.law-date-bar) .law-old {
+    scroll-margin-top: calc(var(--ifm-navbar-height) + 9rem);
+  }
+}

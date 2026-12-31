@@ -20,11 +20,18 @@ effect are two dates; temporary provisions are marked; an old wording always car
 - A change without a new citation in the heading of the section is a correction of typing (it holds for all earlier days
   too), a start of effect, or the end of a temporary provision.
 
-## Next
+## How it is made
 
-1. `python3 pipeline/israel/history_fetch.py < data/history/2000613-revisions.txt` (one version for each day the page changed;
-   goes on from where it stopped).
-2. Let the parser accept headings such as `==== ((([[סעיף 76א]])))` in the versions of 2014-2016.
-3. Follow each section through the versions; give each change its kind, amendment and days.
-4. Write the 22 sections in between from the amendments, and check that they lead to the wording of 2014.
-5. The view: day picker, sign on every old wording, what changed since.
+1. `history_fetch.py`: old versions of the source page, one for each day it changed.
+2. `history_early.py`: 2006-2014. Sections with one amendment go from the 2006 wording to that of 2014; those with more are
+   written step by step in `data/history/<law>-early.json`, and the last step must be the wording of 2014.
+3. `history_dates.py`: 2014 to today. Follows each section and gives each change its day; what the rules cannot know is in
+   `data/history/<law>.json` (`changes`; `late`: words that the source added years after; `day_names`).
+4. `python3 pipeline/israel/history_build.py <law>` writes `site/static/history/israel/<law>.json`. It stops if the wording
+   of today is not word for word as in the page, or if a day has no amendment or event.
+5. In the site: `src/lawDate.js` (the day), `LawDatePicker.jsx` (top bar), `LawAtDate.jsx` (bar under it), `oldWording.js`
+   (puts the sections in the page). A history made from another version of the text is left out of the build, with a warning:
+   after an update of a law, fetch its new versions and build its history again.
+
+Known: the day of amendment ח-6 (Kinneret shores) at the start of 2009 is not certain, and the page says so. Notes such as
+"from 1.1.2016 replaced by" stand in old wordings as the source had them.

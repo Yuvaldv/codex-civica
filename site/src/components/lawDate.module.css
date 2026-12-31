@@ -191,19 +191,6 @@
     display: none;
   }
 
-  .chosen .label {
-    display: inline;
-    font-size: 0.8rem;
-  }
-
-  .chosen {
-    padding-inline: 0.4rem;
-  }
-
-  .chosen svg {
-    display: none;
-  }
-
   .popup {
     position: fixed;
     top: calc(var(--ifm-navbar-height) + 4px);
