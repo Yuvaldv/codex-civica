@@ -419,6 +419,22 @@ class StateLaw(unittest.TestCase):
             path.write_text(xml, encoding="utf-8")
             self.assertEqual(bavaria.Page(path).anchors, {"§ 1": "P_1", "§ 2": "P_2"})
 
+    def test_both_layouts_of_brandenburg(self):
+        import tempfile
+        from germany import brandenburg
+        text = "<p>Dieser Erlass gilt.</p><ul><li>a</li><ul><li>b</li></ul></ul><p>bis 50 m<sup>2<br></sup>bis 200 m</p>"
+        old = f'<div class="beitrag"><p><h1 class="center">Erlass X</h1><div class="center"><br>vom 3. Mai 2014<br>(ABl./14)</div></p><p>{text}</p></div>'
+        new = f'<h2 id="norm_title">Erlass X</h2><div class="reiterbox_innen_kopf">vom 3. Mai 2014 (ABl./14)</div><div class="reiterbox_innen_text">{text}</div>'
+        out = []
+        for page in (old, new):
+            with tempfile.TemporaryDirectory() as folder:
+                path = Path(folder) / "verwaltungsvorschriften__x.html"
+                path.write_text(f"<html><body>{page}</body></html>", encoding="utf-8")
+                out.append(brandenburg.convert(path))
+        self.assertEqual(out[0][1:4], out[1][1:4])
+        self.assertEqual((out[0][1]["title"], out[0][1]["publication_date"], out[0][3]), ("Erlass X", "2014-05-03", []))
+        self.assertIn("<sup>2</sup><br/>bis 200", out[0][2])
+
     def test_signs_of_a_list_as_a_browser_prints_them(self):
         from lxml import html
         from germany import brandenburg

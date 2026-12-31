@@ -121,6 +121,8 @@ def reason(page: dict) -> str | None:
         if page["errors"] == ["no text on the page"]:
             return "Teil einer anderen Vorschrift, in der Quelle ohne eigenen Text"
         return "nicht umgewandelt: " + "; ".join(page["errors"])[:200]
+    if page["state"] == "bb" and re.fullmatch(r"# .*\s+- Kein Text vorhanden\.\s*", page["body"]):
+        return "in der Quelle ohne Text („Kein Text vorhanden“)"
     if f.get("last_day") and f["last_day"] < TODAY:
         return f"außer Kraft seit Ablauf des {f['last_day']}"
     if page["state"] == "sn" and not f.get("classification") and only_changes(f["title"], page["body"]):

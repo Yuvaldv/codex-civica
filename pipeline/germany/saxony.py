@@ -84,7 +84,9 @@ class Page:
                 if re.match(r"\s", y.text_content()):  # also a sign that holds nothing but a space
                     out.append(Run(" "))
                 out.append(Run(squeeze(y.text_content()), y.tag))
-                if re.search(r"\S\s+$", y.text_content()):
+                if len(y) and y[-1].tag == "br" and not (y[-1].tail or "").strip():  # a line that ends in it
+                    out.append(Run("\n"))
+                elif re.search(r"\S\s+$", y.text_content()):
                     out.append(Run(" "))
             elif y.tag == "a":
                 inner, href = self.inline(y, False), y.get("href") or ""
@@ -277,7 +279,7 @@ class Page:
             cells = [z for z in row if z.tag in ("td", "th", "table")]  # a table right in a row counts as a cell
             node.rows.append([[Run("", "table", table=n) if n.kind == "table" else Run(flatten(n.runs)) for n in self.table(z)] if z.tag == "table" else self.cell(z) for z in cells])
             for k, z in enumerate(cells):
-                across, down = int(z.get("colspan") or 1), int(z.get("rowspan") or 1)
+                across, down = (int((re.match(r"\s*(\d+)", z.get(k) or "") or [0, 1])[1]) for k in ("colspan", "rowspan"))  # "3;" is 3 to a browser
                 if across > 1 or down > 1:
                     node.spans.append([i, k, across, down])
         return out + [node]

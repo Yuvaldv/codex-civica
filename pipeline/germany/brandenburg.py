@@ -89,14 +89,14 @@ class Page(saxony.Page):
         return re.sub(r"[^\w.-]", "_", address.strip("/").removeprefix("sixcms/media.php/")) if address.startswith("/") else None
 
     def items(self, x) -> list[Node]:
-        if x.tag != "ol":
+        if x.tag == "dl":
             return super().items(x)
-        signs, out = numbered(x), []
+        signs, out = numbered(x) if x.tag == "ol" else {}, []
         for y in x:
             if y.tag == "li":
-                if signs[y]:
+                if signs.get(y):
                     self.numbers.append(signs[y])
-                out.append(self.entry(signs[y], self.blocks(y)))
+                out.append(self.entry(signs.get(y), self.blocks(y)))
             elif y.tag in ("ol", "ul"):  # a list right in a list belongs to the entry before it
                 inner = self.items(y)
                 if out:
@@ -130,6 +130,15 @@ def convert(path: Path) -> tuple[str, dict, str, list[str], dict]:
     root = lxml_html.fromstring(CONTROL.sub("", saxony.WORDS.sub("&lt;", path.read_text(encoding="utf-8"))))
     found = root.xpath('//div[@class="reiterbox_innen_text"]')
     title = squeeze(root.xpath('string(//h2[@id="norm_title"])'))
+    head = root.xpath('//div[@class="reiterbox_innen_kopf"]')
+    if not found and (found := root.xpath('//div[@class="beitrag"]')):  # the other layout, of many guidelines: all in one box
+        first = found[0].find(".//h1")
+        title = squeeze(first.text_content()) if first is not None else ""
+        head = [y for y in found[0].iter("div") if y.get("class") == "center" and first is not None and y.getprevious() is first]
+        for y in ([first] if first is not None else []) + head:
+            y.drop_tree()  # its tail stays
+    for x in found[0].iter("h1") if found else ():  # the title once more, in the text itself
+        x.tag = "h2"
     if not found or not title:
         return path.stem, {}, "", ["no text on the page"], {}
     article = found[0]
@@ -143,7 +152,6 @@ def convert(path: Path) -> tuple[str, dict, str, list[str], dict]:
         files.drop_tree()
         x.drop_tree()
     source, words = letters(article.text_content()), printed(article)
-    head = root.xpath('//div[@class="reiterbox_innen_kopf"]')
     state = squeeze(" ".join(t for t in head[0].itertext())) if head else ""
     page = Page(article)
     law = Law(path.stem, "germany", "de", title, "consolidated", Source("", "", "", "", "", ""), body=page.nodes)
