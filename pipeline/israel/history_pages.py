@@ -73,6 +73,23 @@ def doubts(law: Law, history: dict) -> list[tuple[str, str, str]]:
         [("", "", w.what) for line in history.values() for w in line if "unclear" in w.note and not w.by]
 
 
+def loose(law: Law, history: dict, begin: str) -> list[dict]:
+    """The amendments that the law lists, and of which no section tells: neither a change by them, nor a wording that isn't known.
+    "until" is the day of effect, or the end of the Jewish year when the day of publication isn't known."""
+    traced = {c for line in history.values() for w in line for c in w.by}
+    out = []
+    for n, (key, act) in enumerate(acts(law.id, law.pages[-1][1])[1].items()):
+        year = int(re.search(r"\d{4}", key)[0])
+        until = act.day or act.published or f"{year - 3760}-10-01"
+        if n == 0 or key in traced or (act.published or until) <= begin or act.published and act.published <= FLOOR or until > TODAY and act.published \
+                or not act.published and year <= 5766 or re.match(r"ת\"ט|תיקון טעו", act.name):
+            continue
+        told = any(w.unknown and w.start < until for k, names in law.cited.items() if key in names for w in history.get(k, []))
+        if not told:
+            out.append({"until": until, "name": act.name or "תיקון", "in": act.where, **({"url": act.url} if act.url else {})})
+    return out
+
+
 def build(law_id: str) -> dict:
     law = Law(law_id)
     history = lines(law)
@@ -99,6 +116,8 @@ def build(law_id: str) -> dict:
         own = key in headed or key not in today and any(md.startswith("#") for md in old)
         if own or not blocks:
             blocks.append((key, [key]))
+        elif key in today:  # not to a heading that is gone, or its place in the page would be lost
+            next(members for first_, members in reversed(blocks) if first_ in headed).append(key)
         else:
             blocks[-1][1].append(key)
 
@@ -170,9 +189,10 @@ def build(law_id: str) -> dict:
             if unit["after"] is None or not any("md" in e for e in line):
                 continue
         listed.append(unit)
+    missing = loose(law, history, begin)
     depths = sorted({len(m) for m in re.findall(r"(?m)^(#{2,6}) ", live)})
     return {"law": law_id, "revision": law.raw["page"]["revision"], "since": begin,
-            "folder": convert.PAGES_DIR.relative_to(ROOT).as_posix(), "depths": depths, "headings": len(headed), "units": listed}
+            "folder": convert.PAGES_DIR.relative_to(ROOT).as_posix(), "depths": depths, "headings": len(headed), **({"loose": missing} if missing else {}), "units": listed}
 
 
 def unchanged(law_id: str) -> dict:

@@ -267,7 +267,8 @@ class Law:
                 self._change(key, seen, a, b, names - cites_.get(key, set()) if b else set(), names)
                 cites_[key] = cites_.get(key, set()) | names
             before = body
-        
+        self.cited = cites_
+
     def _renamed(self, before: dict[str, str], body: dict[str, str], cites_: dict) -> None:
         """A part that has another name now, but says the same: "schedule" that became "first schedule", an item with no number."""
         came = [k for k in body if k not in before]

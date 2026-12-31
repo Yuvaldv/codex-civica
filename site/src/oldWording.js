@@ -11,13 +11,14 @@ function on(unit, day) {
 }
 
 /** The wording that stands in for one that isn't known: the first known one after it. */
-const nearest = (unit, then) => unit.v.slice(unit.v.indexOf(then) + 1).find(v => v.html || v.now);
+const nearest = (unit, then) => unit.v.slice(unit.v.indexOf(then) + 1).find(v => v.html || v.now)
+  ?? (unit.n === undefined ? undefined : {now: true}); // not known until today
 
 /** [{unit, then, since}] the units that were different on this day, with every change since. */
 export function differences(history, day) {
   return history.units
     .map(unit => ({unit, then: on(unit, day), since: unit.v.filter(v => v.from > day)}))
-    .filter(({unit, then, since}) => since.length && (then ? !then.now : unit.n !== undefined));
+    .filter(({unit, then, since}) => (since.length || then?.unknown) && (then ? !then.now : unit.n !== undefined));
 }
 
 export const HEADINGS = 'h2,h3,h4,h5,h6';

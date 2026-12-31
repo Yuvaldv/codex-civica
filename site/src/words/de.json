@@ -92,6 +92,11 @@
     "check": "Frühere Fassungen wurden aus älteren Versionen der Quelle und den verkündeten Änderungen zusammengestellt. Maßgeblich sind die amtlichen Veröffentlichungen.",
     "unborn": "Dieses Gesetz wurde am {day} verkündet und bestand am gewählten Tag noch nicht. Gezeigt wird die heutige Fassung.",
     "unknown": "Die am gewählten Tag geltende Fassung ist uns nicht bekannt. Gezeigt wird die Fassung vom {day}.",
+    "unknownNow": "Die am gewählten Tag geltende Fassung ist uns nicht bekannt. Gezeigt wird die heutige Fassung.",
+    "looseOne": "Für dieses Gesetz ist eine weitere Änderung ab etwa dem gewählten Tag verzeichnet, die wir keinem Abschnitt zuordnen konnten. Der Wortlaut kann damals auch an einer nicht markierten Stelle anders gewesen sein.",
+    "loose": "Für dieses Gesetz sind {n} weitere Änderungen ab etwa dem gewählten Tag verzeichnet, die wir keinem Abschnitt zuordnen konnten. Der Wortlaut kann damals auch an nicht markierten Stellen anders gewesen sein.",
+    "looseTitle": "Änderungen ohne zugeordneten Abschnitt",
+    "sameSeen": "Wir haben keinen Abschnitt gefunden, dessen Wortlaut sich vom heutigen unterschied.",
     "unknowns": "Bei {n} davon ist uns die damalige Fassung nicht bekannt; sie sind gekennzeichnet."
   }
 }

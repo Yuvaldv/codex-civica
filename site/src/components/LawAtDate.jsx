@@ -66,6 +66,7 @@ function Old({day, file}) {
   const written = dayIn(day, lang);
   const unborn = data && day < data.since;
   const changed = useMemo(() => (data && !unborn ? differences(data, day) : []), [data, day, unborn]);
+  const loose = (data?.loose ?? []).filter(one => day < one.until); // listed for the law, found in no section
   const unknown = changed.filter(one => one.then?.unknown).length;
 
   useEffect(() => { // an address that can be sent to someone; the canonical address stays without the day
@@ -88,9 +89,9 @@ function Old({day, file}) {
         const line = document.createElement('p');
         line.className = 'law-old-bar';
         const from = then.from > found.since ? dayIn(then.from, lang) : null;
-        const until = dayIn(dayBefore(then.to), lang);
+        const until = then.to && dayIn(dayBefore(then.to), lang);
         if (then.unknown) {
-          line.append(say(words.unknown, {day: dayIn(shown.from, lang)}));
+          line.append(shown.from ? say(words.unknown, {day: dayIn(shown.from, lang)}) : words.unknownNow);
           if (shown.now) return line;
         } else line.append(from ? say(words.between, {from, day: until}) : say(words.until, {day: until}));
         for (const note of [then.note, then.how]) if (note) line.append(`${line.textContent.endsWith('.') ? '' : '.'} ${note}.`);
@@ -137,11 +138,12 @@ function Old({day, file}) {
       <div className={styles.line}>
         <span>
           <strong>{say(words.title, {day: written})}</strong>{' '}
-          {changed.length === 0 ? words.same : changed.length === 1 ? words.one : say(words.count, {n: changed.length})}
+          {changed.length === 0 ? (loose.length ? words.sameSeen : words.same) : changed.length === 1 ? words.one : say(words.count, {n: changed.length})}
           {unknown > 0 && ` ${say(words.unknowns, {n: unknown})}`}
+          {loose.length > 0 && ` ${loose.length === 1 ? words.looseOne : say(words.loose, {n: loose.length})}`}
         </span>
         <span className={styles.actions}>
-          {changed.length > 0 && <button type="button" aria-expanded={open} onClick={() => setOpen(!open)}>{open ? words.close : words.since}</button>}
+          {changed.length + loose.length > 0 && <button type="button" aria-expanded={open} onClick={() => setOpen(!open)}>{open ? words.close : words.since}</button>}
           <button type="button" onClick={() => choose(null)}>{words.back}</button>
         </span>
       </div>
@@ -159,6 +161,12 @@ function Old({day, file}) {
               </li>
             ))}
           </ul>
+          {loose.length > 0 && (
+            <>
+              <p><strong>{words.looseTitle}</strong></p>
+              <ul>{loose.map((one, i) => <li key={i}><By by={[one]} /></li>)}</ul>
+            </>
+          )}
         </div>
       )}
     </Bar>

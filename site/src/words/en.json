@@ -92,6 +92,11 @@
     "check": "Earlier wordings were put together from earlier versions of the source and the published amendments. For legal reliance, check the official publications.",
     "unborn": "This law was published on {day} and did not exist yet on the date you chose. Today’s wording is shown.",
     "unknown": "We do not know the wording that applied on the date you chose. The wording from {day} is shown.",
+    "unknownNow": "We do not know the wording that applied on the date you chose. Today’s wording is shown.",
+    "looseOne": "One more amendment is listed for this law, from about the chosen date or later, that we could not tie to a section. The text may have differed then in a place that is not marked.",
+    "loose": "{n} more amendments are listed for this law, from about the chosen date or later, that we could not tie to a section. The text may have differed then in places that are not marked.",
+    "looseTitle": "Amendments not tied to a section",
+    "sameSeen": "We found no section whose text differed from today's.",
     "unknowns": "For {n} of them the wording that applied then is not known to us, and they are marked."
   }
 }

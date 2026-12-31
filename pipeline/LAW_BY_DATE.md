@@ -58,3 +58,19 @@ the day can be put off and nobody checked if it was; the wording was worked out 
 
 Traps met on the way: the start clause of a whole new law that stands inside a booklet is not about the other laws there;
 numbers printed with a space ("49 כב") are one number; one entry of the list can hold several amendments.
+
+### Amendments that no section tells of
+
+An amendment can stand in the law's list and leave no trace: the source updated a sum without a mark, or entered the words in
+a way that can't be tied to a day. `loose()` in history_pages.py finds them, and the page says that they exist, with links to
+them. A law that has any never says "the wording was the same as today". Sections whose wording isn't known until today show
+today's wording under a line that says so.
+
+### Traps
+
+- One file on the Knesset's site can hold the end of one law, a whole second law and the start of a third. A clause on the
+  start of effect counts only for the laws amended by its own act.
+- A clause can begin with "subject to…" or have a second half with another day. A clause that a list follows is "unclear".
+- `data/history/effect-hand.json` holds days read by a person; they go before the rules.
+- In the planning law, the 2008 law on the Gush Katif evacuees is in the list but isn't counted in the sections' citations:
+  see "citations" in data/history/2000613.json.
