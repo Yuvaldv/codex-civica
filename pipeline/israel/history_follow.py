@@ -210,28 +210,43 @@ class Law:
         self.pages.append((self.pages[-1][0], self.raw["page"]["content"]))
         self.first = self.pages[0][0]
         self.oldest = units(body_of(self.pages[0][1]))
+        self.newest = units(body_of(self.pages[-1][1])), acts(self.id, self.pages[-1][1])[0]
         self._follow()
         for key in self.lines:
             self._before(key)
+
+    def touches(self, key: str, section: str) -> bool | None:
+        """Whether the booklet of an amendment speaks of the section; None without a booklet."""
+        from israel.history_undo import added
+        url = self.acts[key].url if key in self.acts else None
+        if not url or not _blocks(url, self.id):
+            return None
+        number, what = section.rstrip("+"), instructions(self, key)
+        return any(i.law == self.id and (number in i.sections or i.sections == ["*"]) for i in what) or added(what, self.id, number) is not False
 
     def meant(self, key: str, section: str) -> str:
         """The amendment that a heading names by its year alone, when the year had several: the only one that touches the section."""
         act = self.acts.get(key)
         if not act or ":" in section or section[0] in "@#":
             return key
-        number = section.rstrip("+")
-
-        def touches(k: str) -> bool:
-            from israel.history_undo import added
-            url = self.acts[k].url
-            if not url or not _blocks(url, self.id):
-                return False
-            what = instructions(self, k)
-            return any(i.law == self.id and (number in i.sections or i.sections == ["*"]) for i in what) or added(what, self.id, number) is not False
-        if not act.url or not _blocks(act.url, self.id) or touches(key):
+        if self.touches(key, section) is not False:
             return key
-        others = [k for k in self.acts if k != key and k.split("/")[0] == key.split("/")[0] and touches(k)]
+        others = [k for k in self.acts if k != key and k.split("/")[0] == key.split("/")[0] and self.touches(k, section)]
         return others[0] if len(others) == 1 else key
+
+    def corrected(self, section: str, names: set[str]) -> set[str]:
+        """The amendments that a heading named, where the page has mended them since: "תשע\"ב-7" → "תשע\"ב-10".
+
+        The newer name isn't always the right one, so it is taken only when the booklet of the older one doesn't touch the section."""
+        now = named(self.newest[0].get(section), self.newest[1])
+        out = set(names)
+        for c in names - now if now else ():
+            used = {k for w in self.lines.get(section, []) for k in w.by}
+            same = [k for k in now - names - used if k.split("/")[0] == c.split("/")[0] and k in self.acts]
+            if len(same) == 1 and self.touches(c, section) is False and self.touches(same[0], section) is not False:
+                out = out - {c} | {same[0]}
+                self.report.append(("mended citation", section, f"{c} → {same[0]}"))
+        return out
 
     def day(self, key: str, section: str) -> tuple[str | None, str]:
         """From when a change by this amendment holds in this section, and a note when that isn't certain."""
@@ -326,7 +341,7 @@ class Law:
         line = self.lines[key]
         last = line[-1]
         days = {}
-        new = {self.meant(c, key) for c in new}
+        new = {self.meant(c, key) for c in self.corrected(key, new)}
         for c in new:
             day, note = self.day(c, key)
             if day:
@@ -431,7 +446,7 @@ class Law:
         if text is None or "#" in key and not re.fullmatch(r"t\w+:#\+*", key) or key[0] == "@" and not REG:
             return
         first = self.pages[0][1]
-        names = {self.meant(c, key) for c in named(self.oldest.get(key), acts(self.id, first)[0])}
+        names = {self.meant(c, key) for c in self.corrected(key, named(self.oldest.get(key), acts(self.id, first)[0]))}
         steps = []
         for c in names:
             day, note = self.day(c, key)

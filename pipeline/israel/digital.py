@@ -37,13 +37,13 @@ def _logical(word: str) -> str:
 
 def _mended(chars: list[dict]) -> list[dict]:
     """Some files give the full stop and one or two digits as a letter or as nothing; their width tells what they are."""
-    widths = Counter(round((c["x1"] - c["x0"]) / c["size"], 2) for c in chars if c["text"].isdigit() and "Hadasa" in c["fontname"])
+    widths = Counter(round((c["x1"] - c["x0"]) / (c["size"] or 1), 2) for c in chars if c["text"].isdigit() and "Hadasa" in c["fontname"])
     if not widths:
         return chars
     digit = widths.most_common(1)[0][0]
     out = []
     for c in chars:
-        width = (c["x1"] - c["x0"]) / c["size"]
+        width = (c["x1"] - c["x0"]) / (c["size"] or 1)
         if "Hadasa" in c["fontname"] and (c["text"] == " " or "א" <= c["text"] <= "ת"):
             if width < 0.2 and c["text"] not in "ויןז":
                 c = {**c, "text": "."}
@@ -226,7 +226,7 @@ def paragraphs(pages: list[dict]) -> list[dict]:
                 held = level or next((b for b in starts if 0 < b["y"] - y <= 90), None) or next((b for b in reversed(starts) if b["y"] < y), None)
             above = y
             if held:
-                held["title"] = f"{held['title']} {text}".strip()
+                held["title"] = ((held.get("title") or "") + " " + text).strip()
     return out
 
 
