@@ -517,12 +517,12 @@ def concerns(clause: str, key: str, law: Law, act: str) -> bool:
         return True
     from israel.history_effect import sections_of
     subject, number = said[1], key.split(":")[-1].rstrip("+")
+    whole = re.match(r"\W*(?:ה?חוק|תיקון|פקודה|פרק|סימן|הוראות) זה", subject)
     # another law by its name: "תחילתו של חוק עובדים זרים", "פרק ח'3 לחוק ניירות ערך"
     mine = _key(_title(law.id))
     laws = [m[1] for m in re.finditer(r"(?:^|[ ל])((?:חוק|פקודת) (?!העיקרי|זה\b)[א-ת][^,()]{4,})", subject + " " + (clause[said.end(1):][:0]))]
-    if laws and not any(_key(x).startswith(mine[:18]) or mine.startswith(_key(x)[:18]) for x in laws):
+    if laws and not whole and not any(_key(x).startswith(mine[:18]) or mine.startswith(_key(x)[:18]) for x in laws):
         return False
-    whole = re.match(r"\W*(?:ה?חוק|תיקון|פקודה|פרק|סימן|הוראות) זה", subject)
     if whole and "למעט" in subject and law.acts[act].day != law.acts[act].published:
         left = subject.split("למעט", 1)[1]  # the day of the rest is known; the doubt is about these
         numbers = sections_of(left)
@@ -550,9 +550,10 @@ def concerns(clause: str, key: str, law: Law, act: str) -> bool:
     found = sections_of(numbers)
     if not found or re.search("פרק|סימן|חלק", numbers):
         return True
-    if of:
+    if of and not re.match(r"ה?(?:חוק|פקודה|תיקון) (?:זה|זו)", of) or re.match(r",? ?כנוסח\w* ב(?:סעיף|פסקה|פרט)", clause[said.end(1):]):  # "סעיף 2א, כנוסחו בסעיף 2 לחוק זה": 2א is of the law itself
         return number in found
-    own = {i.own for i in instructions(law, act) if i.law == law.id and number in i.sections and i.own}
+    into = rf'(?:^|יבוא:?)\W*{re.escape(number)}\.'  # the section itself, as it is put in: "אחרי סעיף 148 לחוק העיקרי יבוא: 148א. ..."
+    own = {i.own for i in instructions(law, act) if i.law == law.id and i.own and (number in i.sections or re.search(into, i.text, re.M))}
     return not own or bool(own & set(found))
 
 
