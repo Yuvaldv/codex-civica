@@ -65,7 +65,7 @@ class Parser:
         self.pictures: set[str] = set()
         self.footnotes: dict[str, str] = {}
         for note in self.root.iter("Footnote"):
-            self.footnotes[note.get("ID")] = "".join(note.get(k) or "" for k in ("Prefix", "FnZ", "Postfix"))
+            self.footnotes[note.get("ID")] = "".join(note.get(k) or "" for k in ("Prefix", "FnZ", "Postfix")).strip()  # a space at its end would keep it from being bold
 
     # ─── Inline ─────────────────────────────────────────────────────────────
 

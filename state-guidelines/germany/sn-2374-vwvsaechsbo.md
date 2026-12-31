@@ -119,23 +119,29 @@ generated_by: "pipeline/germany/saxony.py"
 
 - <img src="/img/germany/sachsen/29407.gif" alt="Abbildung 1" />
 
+
 - Abstandsflächen bei Dachneigungen ≥ 70°:
 
 - <img src="/img/germany/sachsen/29408.gif" alt="Abbildung 2" />
+
 
 - Die Berücksichtigung der Dachneigung bei der Ermittlung der traufseitigen Wandhöhe im Fall eines Tonnendaches entsprechend § 6 Abs. 4 Satz 4 erfolgt nach der Formel <br/> H = H <sub>1</sub> + H <sub>2</sub> + H <sub>3</sub> /3 = H <sub>1</sub> + 0,5613 R.
 
 - <img src="/img/germany/sachsen/29409.gif" alt="Abbildung 3" />
 
+
 - Abstandsflächen bei geneigter Geländeoberfläche:
 
 - <img src="/img/germany/sachsen/29410.gif" alt="Abbildung 4" />
+
 
 - Dachaufbauten wie Gauben oder Zwerchgiebel werden gedanklich wie ein selbständiges Gebäude betrachtet. Die getrennt ermittelten Abstandsflächen werden – wie in den folgenden Abbildungen dargestellt – übereinander projiziert.
 
 - <img src="/img/germany/sachsen/29411.gif" alt="Abbildung 5" />
 
+
 - <img src="/img/germany/sachsen/29417.gif" alt="Abbildung 6" />
+
 
 - Für zylindrische Baukörper sind die Abstandsflächen grundsätzlich kreisförmig um den Baukörper angeordnet.
 
@@ -143,9 +149,11 @@ generated_by: "pipeline/germany/saxony.py"
 
 - <img src="/img/germany/sachsen/29413.gif" alt="Abbildung 7" />
 
+
 - 6\.5 Die nachfolgende Abbildung verdeutlicht die Reduzierung der Abstandsflächen bei Wohngebäuden der Gebäudeklassen 1 und 2 mit nicht mehr als drei oberirdischen Geschossen.
 
 - <img src="/img/germany/sachsen/29414.gif" alt="Abbildung 8" />
+
 
 - 6\.6.1 Zu Nummer 1
 
@@ -163,6 +171,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - <img src="/img/germany/sachsen/29415.gif" alt="Abbildung 9" />
 
+
 - 6\.7.2 Zu Nummer 1
 
 - Die Wandhöhe ermittelt sich entsprechend Absatz 4 und berücksichtigt somit anzurechnende Dachhöhen. Abweichend davon ist hier jedoch die mittlere Wandhöhe maßgeblich. Sollte das realisierte Dach eine abstandsflächenrechtlich relevante Neigung aufweisen, stellt im Hinblick auf eine eventuelle zusätzliche Verschattung die Berücksichtigung der Dachneigung bei der Ermittlung der mittleren Wandhöhe das nötige Korrektiv dar. Bei giebelständigen Gebäuden (symmetrischer Giebel, ebenes Gelände) ergibt sich die mittlere Wandhöhe aus dem Mittelwert der Höhen der Eckpunkte und des Firstes. Gemittelt wird also lediglich die Giebelfläche. Bei besonderen Geländeverhältnissen oder Gebäudegestaltungen muss eine sinnvolle Aufteilung in Teilabschnitte erfolgen. <br/> Vor dem Hintergrund der Zielrichtung des Nachbarschutzes bezieht sich der Begriff der mittleren Wandhöhe von 3 m über der Geländeoberfläche nur auf die Wandhöhe der Garagenwand zur Nachbargrenze, nicht auf jede einzelne Garagenwand. <br/> Maßgeblich für die Gesamtlänge der Garage ist unter Berücksichtigung der Schutzgüter des Abstandsflächenrechts die Länge der Außenwand. Dachvorsprünge bleiben entsprechend der Wertung des Absatzes 6 bei der Bemessung der Länge unberücksichtigt. Stellt der Dachüberhang aus Sicht des Angrenzers allerdings eine Verlängerung der Außenwand dar, verliert er also seinen untergeordneten Charakter, ist dieser bei der Länge der Außenwand zu berücksichtigen. Diese Entscheidung ist im Einzelfall entsprechend der konkreten Ausführung zu treffen. <br/> Zu den abstandsflächenrechtlich privilegierten Anlagen zählen auch funktional einer Garage zugeordnete Umhausungen von Tiefgarageneinfahrten.
@@ -172,6 +181,7 @@ generated_by: "pipeline/germany/saxony.py"
 - 6\.7.4 Die Begrenzung der insgesamt zulässigen Grenzbebauung ergibt sich aus Absatz 7 Satz 2. Eine zulässige Grenzbebauung nach Absatz 1 Satz 3 bleibt unberücksichtigt.
 
 - <img src="/img/germany/sachsen/29416.gif" alt="Abbildung 10" />
+
 
 ## 7 Teilung von Grundstücken
 

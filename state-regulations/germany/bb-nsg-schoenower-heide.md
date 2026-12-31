@@ -129,6 +129,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Wolfgang Birthler
 - Anlage 1 <br/> (zu § 2 Absatz 1)
 - <img src="/img/germany/brandenburg/fm_69_Sch_C3_B6nower_20Heide_20GVBl.II00-22.jpg" alt="Kartenskizze zur Lage des Naturschutzgebietes "Schönower Heide"" />
+
 - Anlage 2 <br/> (zu § 2 Absatz 1)
 
 ## Flurstücksliste zum NSG „Schönower Heide“:

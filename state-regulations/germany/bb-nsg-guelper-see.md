@@ -197,6 +197,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Anita Tack
 - Anlage 1<br/>(zu § 2 Absatz 1)
 - <img src="/img/germany/brandenburg/fm_69_Nr.41-1.GIF" alt="Das Naturschutzgebiet "Gülper See" liegt im Amt Rhinow (Landkreis Havelland). Es umfasst Teile der Gemarkungen Gülpe, Strodehne, Wolsier und Rhinow. Das Gebit grenzt im Westen an die Gülper Havel und im Osten an die Ortslage Rhinow." />
+
 - Anlage 2<br/>(zu § 2 Absatz 2)
 
 ## 1\. Topografische Karten im Maßstab 1 : 10 000

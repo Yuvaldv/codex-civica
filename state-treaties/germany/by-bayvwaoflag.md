@@ -88,10 +88,13 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - **(1)** Die Dienstflagge des Ministerpräsidenten und seines Stellvertreters besteht aus einem Rechteck in der Größe 30 x 30 cm und enthält auf weißem, von einer 5 cm breiten blauen Borte eingefassten Tuch auf beiden Seiten in der Mitte das farbig gestickte große bayerische Staatswappen in den Abmessungen von etwa 10 x 13 cm.
   - <img src="/img/germany/bayern/BayVwAoFlag_BayVwAoFlag-P6-N1.gif" alt="Dienstflagge des Ministerpräsidenten und seines Stellvertreters" />
+
 - **(2)** Die Dienstflagge der Staatsminister und Staatssekretäre besteht aus einem Flaggentuch in den bayerischen Landesfarben (§ [1](#p_1) Abs. 2) in der Größe 25 x 25 cm und enthält in der Mitte auf beiden Seiten das farbig gestickte große bayerische Staatswappen in den Abmessungen von etwa 10 x 13 cm.
   - <img src="/img/germany/bayern/BayVwAoFlag_BayVwAoFlag-P6-N2.gif" alt="Dienstflagge der Staatsminister und Staatssekretäre" />
+
 - **(3)** <sup>1</sup>Die Dienstflagge des Bevollmächtigten des Freistaates Bayern beim Bund und der Präsidenten des Verfassungsgerichtshofs und des Obersten Rechnungshofs besteht aus einem Flaggentuch in den bayerischen Landesfarben (§ [1](#p_1) Abs. 2) in der Größe von 18 cm Höhe und 25 cm Breite. <sup>2</sup>Die Dienstflagge enthält in 5 cm Abstand von der Flaggenstange auf beiden Seiten das farbig gestickte große bayerische Staatswappen in den Abmessungen von etwa 5,5 x 7 cm.
   - <img src="/img/germany/bayern/BayVwAoFlag_BayVwAoFlag-P6-N3.gif" alt="Dienstflagge des Bevollmächtigten des Freistaates Bayern" />
+
 
 ### § 7 <span id="p_7" />
 

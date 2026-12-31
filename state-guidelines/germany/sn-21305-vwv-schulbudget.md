@@ -34,6 +34,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **2.** Das Basisbudget erhalten alle Schulen gemäß Abschnitt I. Es wird in Form einer Schülerpauschale ausgereicht, die wie folgt berechnet wird:
   - <img src="/img/germany/sachsen/36668.jpg" alt="Formel Berechnung: Schülerpauschale = für das Basisbudget zur Verfügung stehende Mittel, geteilt durch Gesamtzahl der Schülerinnen und Schüler aller Schulen" />
+
   - Das Basisbudget einer Schule wird berechnet als:
   - Basisbudget = Schülerpauschale ∙ Anzahl der Schülerinnen und Schüler der Schule.
   - Vollzeitschülerinnen und -schüler werden dabei mit dem Faktor 1,0 berücksichtigt, Teilzeitschülerinnen und -schüler werden mit dem Faktor 0,5 berücksichtigt.

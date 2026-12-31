@@ -177,6 +177,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Wolfgang Birthler
 - Anlage 1 <br/>(zu § 2 Absatz 1)
 - <img src="/img/germany/brandenburg/fm_69_791-07cn.bmp" alt="Kartenskizze zur Lage des Naturschutzgebietes "Heidehof-Golmberg"" />
+
 - Anlage 2 <br/> (zu § 2 Absatz 2)
 
 ## 1\. Übersichtskarte im Maßstab 1 : 25 000

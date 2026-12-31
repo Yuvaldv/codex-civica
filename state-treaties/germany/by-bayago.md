@@ -269,6 +269,7 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - <img src="/img/germany/bayern/BayAGO_BayAGO-A0001-N001.gif" alt="Muster Briefblatt" />
 
+
 ## Anlage 2 Erläuterungen zum Briefblatt
 
 ### Allgemeines

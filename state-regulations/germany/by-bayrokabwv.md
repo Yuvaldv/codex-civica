@@ -92,6 +92,7 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - <img src="/img/germany/bayern/BayROkAbwV_BayROkAbwV-A1-N1.gif" alt="Karte mit Darstellung der empfindlichen Gebiete" />
 
+
 ## Anlage 2 Anforderungen an Kanalisationen
 
 - Kanalisationen sollen den Anforderungen an die Abwasserbehandlung Rechnung tragen.

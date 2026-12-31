@@ -122,9 +122,11 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - <img src="/img/germany/bayern/VerschLAVerf_VerschLAVerf-AnlA-N1.gif" alt="Abbildung" />
 
+
 ## Postkarte Rückseite
 
 - <img src="/img/germany/bayern/VerschLAVerf_VerschLAVerf-AnlA-N2.gif" alt="Abbildung" />
+
 
 ## Muster
 

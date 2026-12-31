@@ -156,4 +156,5 @@ generated_by: "pipeline/germany/brandenburg.py"
 - **(2)** Mit dem In-Kraft-Treten dieser Verordnung tritt die Anordnung Nr. 1 über Naturschutzgebiete des Ministers für Landwirtschaft, Erfassung und Forstwirtschaft vom 30. März 1961 für das Naturschutzgebiet „Schlaubetal“ außer Kraft.
 - Potsdam, den 10. April 2002
 - <img src="/img/germany/brandenburg/fm_69_791-07dh1.gif" alt="Flurstücksliste zur Rechtsverordnung über das Naturschutzgebiet "Schlaubetal" vom 10. April 2002" />
+
 - <img src="/img/germany/brandenburg/fm_69_791-07dh2.gif" alt="Kartenskizze zur Lage des Naturschutzgebietes "Schlaubetal"" />

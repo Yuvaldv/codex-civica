@@ -135,6 +135,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **4.** die Bezeichnung oder das Bildzeichen der Zertifizierungsstelle, wenn die Einschaltung der Zertifizierungsstelle vorgeschrieben ist.
 - **(2)** <sup>1</sup>Die Angaben nach Absatz 1 sind auf der von dem Buchstaben „Ü“ umschlossenen Innenfläche oder in deren unmittelbarer Nähe anzubringen. <sup>2</sup>Der Buchstabe „Ü“ und die Angaben nach Absatz 1 müssen deutlich lesbar sein. <sup>3</sup>Der Buchstabe „Ü“ muss in seiner Form der folgenden Abbildung entsprechen:
 - <img src="/img/germany/sachsen/9247.gif" alt="Abbildung „Ü“" />
+
 - **(3)** Wird das Ü-Zeichen auf einem Beipackzettel, der Verpackung, dem Lieferschein oder einer Anlage zum Lieferschein angebracht, darf der Buchstabe „Ü“ ohne oder mit einem Teil der Angaben nach Absatz 1 zusätzlich auf dem Bauprodukt angebracht werden.<sup>12</sup>
 
 ## Abschnitt 4 Anforderungen an Hersteller von Bauprodukten und Anwender von Bauarten nach § 16a Absatz 6 und § 25 Absatz 1 der Sächsischen Bauordnung<sup>13</sup>

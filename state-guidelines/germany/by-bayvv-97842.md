@@ -39,6 +39,7 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - <img src="/img/germany/bayern/BayVV_97842_BayVV910I398-N1.gif" alt="Abbildung" />
 
+
 - Ab März 2006 stellen die Staatlichen Bauämter an den Staatsstraßen die Stationszeichen nach einem festgelegten Ablaufplan auf. An den Bundesstraßen erfolgt die Aufstellung im Jahr 2007. Die bisherigen Kilometertafeln bleiben während einer Übergangszeit weiter bestehen. An den Bundesautobahnen werden die Stationszeichen zu einem späteren Zeitpunkt aufgestellt.
 
 - Den Landkreisen wird empfohlen, für ihre Straßen ebenfalls die Stationszeichen als neues Ordnungssystem zu übernehmen.

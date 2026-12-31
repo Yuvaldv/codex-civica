@@ -45,6 +45,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **8.** Die Anlage wird wie folgt geändert:
     - **a)** Nummer 1.2 wird wie folgt gefasst:
       - <img src="/img/germany/sachsen/9370.gif" alt="1.2 Formular Beschäftigungsverhältnis" />
+
     - **b)** In Nummer 3 werden die Hinweise wie folgt geändert:
       - **aa)** In Absatz 3 Satz 1 wird nach den Worten „zumutbar ist“ die Angabe „(Nummer 2.2 VwV Vorschüsse)“ eingefügt.
       - **bb)** In Absatz 5 Satz 4 wird die Angabe „Satz 9“ durch die Angabe „Satz 11“ und die Angabe „2013“ durch die Angabe „2014“ ersetzt.
@@ -55,6 +56,7 @@ generated_by: "pipeline/germany/saxony.py"
     - **d)** In Nummer 5.1 Satz 2 und Satz 3 wird jeweils das Wort „Beschäftigungsverhältnisses“ durch das Wort „Arbeitsverhältnisses“ ersetzt.
     - **e)** Nummer 5.2 wird wie folgt gefasst:
       - <img src="/img/germany/sachsen/9371.gif" alt="5.2 Formular Erklärung" />
+
 
 ## II.
 

@@ -109,20 +109,28 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - <img src="/img/germany/bayern/BayWeltEngNatMon_BayWeltEngNatMon-a1-n1.gif" alt="Abbildung" />
 
+
 ## Anlage 2
 
 - <img src="/img/germany/bayern/BayWeltEngNatMon_BayWeltEngNatMon-a2-n1.gif" alt="Abbildung" />
 
+
 - <img src="/img/germany/bayern/BayWeltEngNatMon_BayWeltEngNatMon-a2-n2.gif" alt="Abbildung" />
+
 
 - <img src="/img/germany/bayern/BayWeltEngNatMon_BayWeltEngNatMon-a2-n3.gif" alt="Abbildung" />
 
+
 - <img src="/img/germany/bayern/BayWeltEngNatMon_BayWeltEngNatMon-a2-n4.gif" alt="Abbildung" />
+
 
 - <img src="/img/germany/bayern/BayWeltEngNatMon_BayWeltEngNatMon-a2-n5.gif" alt="Abbildung" />
 
+
 - <img src="/img/germany/bayern/BayWeltEngNatMon_BayWeltEngNatMon-a2-n6.gif" alt="Abbildung" />
 
+
 - <img src="/img/germany/bayern/BayWeltEngNatMon_BayWeltEngNatMon-a2-n7.gif" alt="Abbildung" />
+
 
 - <img src="/img/germany/bayern/BayWeltEngNatMon_BayWeltEngNatMon-a2-n8.gif" alt="Abbildung" />

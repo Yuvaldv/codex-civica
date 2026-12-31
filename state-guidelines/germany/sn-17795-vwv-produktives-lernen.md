@@ -72,6 +72,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - <img src="/img/germany/sachsen/31518.gif" alt="Stundentafel" />
 
+
 - \_\_\_\_\_\_\_\_\_\_\_\_\_
   - **1** Jeder Lernbereich wird in einem Trimester pro Schuljahr angeboten.
 

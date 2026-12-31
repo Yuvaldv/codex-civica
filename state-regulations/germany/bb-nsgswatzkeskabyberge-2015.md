@@ -163,8 +163,11 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - <img src="/img/germany/brandenburg/fm_69_791-07ck.GIF" alt="Kartenskizze zur Lage des Naturschutzgebietes "Swatzke- und Skabyberge" - Karte 1 -" />
 
+
 - <img src="/img/germany/brandenburg/fm_69_791-07ck-1.gif" alt="Anlage zur Änderung der Verordnung über das Naturschutzgebiet "Swatzke- und Skabyberge" - Karte 1 -" />
 
+
 - <img src="/img/germany/brandenburg/fm_69_791-07ck-2.gif" alt="Anlage zur Änderung der Verordnung über das Naturschutzgebiet "Swatzke- und Skabyberge" - Karte 2 -" />
+
 
 - <img src="/img/germany/brandenburg/fm_69_791-07ck-3.gif" alt="Anlage zur Änderung der Verordnung über das Naturschutzgebiet "Swatzke- und Skabyberge" - Karte 3 -" />

@@ -130,6 +130,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Wolfgang Birthler
 - Anlage 1<br/>(zu § 2 Absatz 1)
 - <img src="/img/germany/brandenburg/fm_69_verord25.gif" alt="Kartenskizze zur Lage des Naturschutzgebietes "Ketziner Havelinsel"" />
+
 - Anlage 2<br/>(zu § 2 Absatz 1)
 
 ## Flurstücksliste zur Verordnung über das Naturschutzgebiet „Ketziner Havelinseln“ vom 16. Dezember 2002

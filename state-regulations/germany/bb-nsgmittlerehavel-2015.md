@@ -169,4 +169,5 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - <img src="/img/germany/brandenburg/fm_69_verord26.gif" alt="Kartenskizze zur Lage des geplanten Naturschutzgebietes "Mittlere Havel"" />
 
+
 - <img src="/img/germany/brandenburg/fm_69_verord27.gif" alt="Flurkartenausschnitt zur Verordnung über das Naturschutzgebiet "Mittlere Havel"" />

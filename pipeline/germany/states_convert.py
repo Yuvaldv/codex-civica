@@ -268,6 +268,11 @@ def pictures(page: dict) -> tuple[str, list[str]]:
     return body, lost
 
 
+def pictures_apart(body: str) -> str:
+    """Markdown takes the lines after one that holds only a picture for HTML too, up to the next blank line."""
+    return re.sub(r"(?m)^(\s*- (?:<img [^>]*/>\s*?)+)\n(?=[^\n])", r"\1\n\n", body)
+
+
 # A file on the official site that a text leads to: an annex that exists only there.
 FILE = re.compile(r"\]\(https://(?:www\.gesetze-bayern\.de/Content/Resource|www\.revosax\.sachsen\.de/(?:GetAttachment|attachments/)|bravors\.brandenburg\.de/(?:fm|sixcms/media\.php)/)[^)\s]*\)")
 
@@ -313,7 +318,7 @@ def main() -> int:
                 if old.name not in ("index.md", "page.md"):
                     old.unlink()
         for page in good:
-            body = links.rewrite(page)
+            body = pictures_apart(links.rewrite(page))
             (ROOT / FOLDERS[page["kind"]] / "germany" / f"{page['id']}.md").write_text(front(page) + body, encoding="utf-8", newline="\n")
         print("links", dict(links.count))
         lines = ["# States: what is not on the site", "", "Written by pipeline/germany/states_convert.py.", ""]

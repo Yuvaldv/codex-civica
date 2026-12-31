@@ -250,6 +250,7 @@ generated_by: "pipeline/germany/bavaria.py"
 - **2.** Die Dicke der Außenhaut stählerner Fahrgastschiffe ist bei Untersuchungen nach § 14.04 Abs. 1 BSO in der jeweils geltenden Fassung wie folgt festzulegen:
   - **a)** Die Mindestdicke t<sub>min</sub> der Boden-, Kimm- und Seitenbeplattung der Außenhaut von Fahrgastschiffen bestimmt sich nach dem größeren Wert der folgenden Formeln:
     - <img src="/img/germany/bayern/BayEVBodenseeSchO_Bay-110-2014-0457-N1.gif" alt="Abbildung" />
+
     - In diesen Formeln bedeuten:
     - f = 1 + 0,0013 • (a – 500); a ≥ 400 mm.
     - a = Längs- oder Querspantabstand \[mm\].
@@ -299,6 +300,7 @@ generated_by: "pipeline/germany/bavaria.py"
   - **a)** wenn die Längsschotte mindestens 1/5 BWL von der Außenhaut in der Linie der größten Einsenkung entfernt sind und dabei mindestens 1/6 BWL aber nicht weniger als 1,5 m voneinander entfernt sind, müssen in der Leckrechnung die Abteilungen A, B und C einzeln und die Abteilungen A + B und B + C zusammen als geflutet angesehen werden (Bild 1);
   - **b)** wenn in der mittleren Abteilung B ein wasserdichtes Deck auf mehr als 0,50 m Abstand vom Schiffsboden vorhanden ist, braucht die Abteilung D über diesem Deck nicht als geflutet gerechnet zu werden (Bild 2). Dabei gelten hinsichtlich der Lage der Längsschotte die Voraussetzungen nach Buchst. a.
     - <img src="/img/germany/bayern/BayEVBodenseeSchO_Bay-110-2014-0457-N2.gif" alt="Abbildung" />
+
 
 ### § 15.02a Querschotte <span id="p_16" />
 
@@ -364,6 +366,7 @@ generated_by: "pipeline/germany/bavaria.py"
   - Bei Schiffen, deren Seitenfenster geöffnet werden können oder bei denen sonstige ungesicherte Öffnungen in der Außenhaut vorhanden sind, muss der Restsicherheitsabstand mindestens 100 mm betragen.
 - **8.** Der rechnerische Nachweis der genügenden Leckstabilität gilt als erbracht, wenn für alle Stadien des Volllaufens nach § 15.02 und für den Endzustand der Überflutung das aufrichtende Moment M<sub>a</sub> größer ist als das krängende Moment M<sub>k</sub> nach folgenden Formeln:
   - <img src="/img/germany/bayern/BayEVBodenseeSchO_Bay-110-2014-0457-N3.gif" alt="Abbildung" />
+
   - In diesen Formeln bedeuten:
   - C<sub>a</sub> Beiwert (C<sub>a</sub> = 10) \[m/s<sup>2</sup>\];
   - MG<sub>rest</sub><sub>.</sub> reduzierte metazentrische Höhe im Leckzustand in m;

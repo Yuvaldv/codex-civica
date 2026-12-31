@@ -187,6 +187,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - In Vertretung <br/>Friedhelm Schmitz-Jersch
 - Anlage 1<br/>(zu § 2 Absatz 1)
 - <img src="/img/germany/brandenburg/fm_69_verord38.gif" alt="Lage des Naturschutzgebietes "Bullenberger Bach/Klein Briesener Bach"" />
+
 - Anlage 2<br/>(zu § 2 Absatz 1)
 
 ## Flurstücksliste zur Verordnung über das Naturschutzgebiet „Bullenberger Bach/Klein Briesener Bach“ vom 23. Dezember 2002

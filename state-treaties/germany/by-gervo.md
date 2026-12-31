@@ -819,21 +819,26 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - <img src="/img/germany/bayern/GerVO_GerVO2013-GVO-2013-Anl-01.gif" alt="Muster: Pfandsiegelmarke" />
 
+
 ## Anlage 2 Muster für Pfandanzeigen:
 
 - <img src="/img/germany/bayern/GerVO_GerVO2013-GVO-2013-Anl-02.gif" alt="Muster: Pfandanzeige" />
+
 
 ## Anlage 3 Muster für die Anzeige nach § 62 Abs. 1
 
 - <img src="/img/germany/bayern/GerVO_GerVO2013-GVO-2013-Anl-03.gif" alt="Muster: Anzeige nach § 62 Abs. 1" />
 
+
 ## Anlage 4 Muster für die Anzeige nach § 62 Abs. 2
 
 - <img src="/img/germany/bayern/GerVO_GerVO2013-GVO-2013-Anl-04.gif" alt="Muster: Anzeige nach § 62 Abs. 2" />
 
+
 ## Anlage 5 Muster nach § 16 Abs. 4 Satz 4 GVGA
 
 - <img src="/img/germany/bayern/GerVO_GerVO2013-GVO-2013-Anl-05.gif" alt="Muster nach § 16 Abs. 4 Satz 4 GVGA: Hinweise des Gerichts" />
+
 
 ## Anlage Verzeichnis der Vordrucke
 

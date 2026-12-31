@@ -4803,6 +4803,7 @@ generated_by: "pipeline/germany/bavaria.py"
 - § 7 Abs. 2 [BHO](../../laws/germany/bho.md) verlangt für alle finanzwirksamen Maßnahmen die Durchführung angemessener Wirtschaftlichkeitsuntersuchungen. Je komplexer und langfristiger eine vorgesehene Maßnahme ist, umso komplexer wird auch die Wirtschaftlichkeitsuntersuchung sein.
 - Ihr Einsatz ist des Weiteren zu unterschiedlichen Zeitpunkten erforderlich.
 - <img src="/img/germany/bayern/VVBayHO_VVBayHO-7-A1-N1.gif" alt="Grafik zu Zeitpunkten für Wirtschaftlichkeitsuntersuchungen" />
+
 - Wirtschaftlichkeitsuntersuchungen sind durchzuführen, bevor Entscheidungen getroffen werden, die finanzielle Auswirkungen haben. Sie sind daher auch vor der Einleitung von Vergabeverfahren durchzuführen. Vergabeverfahren/Rahmenvereinbarungen ersetzen nicht eine vorherige Wirtschaftlichkeitsuntersuchung.
 - Wirtschaftlichkeitsuntersuchungen sollen Entscheidungen vorbereiten, können sie aber nicht ersetzen.
 - Eine Wirtschaftlichkeitsuntersuchung in der Planungsphase enthält in der Regel Aussagen zu folgenden Teilaspekten:
@@ -4822,6 +4823,7 @@ generated_by: "pipeline/germany/bavaria.py"
 - Hinzu kommt die fortlaufende gezielte Sammlung und Auswertung von Hinweisen und Daten zur ergänzenden Beurteilung der Entwicklung einer Maßnahme (laufende Beobachtungen vgl. VV Nr. 2.2 zu § 7 [BHO](../../laws/germany/bho.md)). Diese ist jedoch im Gegensatz zur begleitenden Erfolgskontrolle kein umfassendes und systematisch angelegtes Prüfverfahren.
 - Alle Maßnahmen sind nach ihrer Beendigung einer Erfolgskontrolle zur Überprüfung des erreichten Ergebnisses zu unterziehen (abschließende Erfolgskontrolle – vgl. VV Nr. 2.2 zu § 7 [BHO](../../laws/germany/bho.md)).
 - <img src="/img/germany/bayern/VVBayHO_VVBayHO-7-A1-N2.gif" alt="Grafik zum Ablauf einer Wirtschaftlichkeitsuntersuchung" />
+
 - **II.** Analyse der Ausgangslage
 - **1.** Analyse des Ist-Zustands
 - Der Ist-Zustand ist zu erfassen sowie verständlich und vollständig darzustellen. Dabei sind mit angemessenem Aufwand alle Aspekte zu ermitteln und zu dokumentieren, die im Zusammenhang mit den Zielen der finanzwirksamen Maßnahme die Höhe der derzeitigen Einnahmen und Ausgaben direkt oder indirekt beeinflussen (z.B. Personal, Material, Infrastruktur, Betrieb, Arbeitsabläufe).
@@ -4881,6 +4883,7 @@ generated_by: "pipeline/germany/bavaria.py"
 - Die Einzahlungen sollten positiv und die Auszahlungen negativ dargestellt werden.
 - Der Abzinsungsfaktor (vgl. Abschnitt F, Tabelle 1.1) ergibt sich aus der Formel:
 - <img src="/img/germany/bayern/VVBayHO_VVBayHO-7-A1-N3.gif" alt="Formel Abzinsungsfaktor" />
+
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -5001,6 +5004,7 @@ generated_by: "pipeline/germany/bavaria.py"
     - Zunächst sind Bewertungsskalen sowohl für die mögliche Eintrittswahrscheinlichkeit als auch für die potenzielle Schadenshöhe der einzelnen Risiken zu definieren, um auf einen einheitlichen Maßstab beruhende und nachvollziehbare Bewertungen sicherzustellen.
     - Beispiel einer Risiko-Matrix mit dreiteiliger Bewertungsskala (gering, mittel, hoch)
     - <img src="/img/germany/bayern/VVBayHO_VVBayHO-7-A1-N5.gif" alt="Grafik Risiko-Matrix mit dreiteiliger Bewertungsskala" />
+
   - **b.** Kategorisierung der Risiken
     - In einem nächsten Schritt sind sowohl Eintrittswahrscheinlichkeiten als auch Schadenshöhe auf Basis der zuvor festgelegten Bewertungsskalen einzuschätzen. Aus der Kombination der Bewertungen von Eintrittswahrscheinlichkeit und Schadenshöhe lässt sich die Zuordnung der Einzelrisiken zu einer der zuvor definierten Risikogruppen (z.B. C-Risiken) vornehmen; die projektspezifischen Risiken können demzufolge in bedeutende (A-Risiken) und weniger bedeutende Risiken (C-Risken) eingeteilt werden.
 - **(3)** Quantifizierung der monetär bewertbaren Risiken

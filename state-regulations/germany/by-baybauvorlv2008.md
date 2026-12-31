@@ -201,6 +201,7 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - <img src="/img/germany/bayern/BayBauVorlV2008_BayBauVorlV2008-A0001-N001.gif" alt="Abbildung: Zeichen und Farben für Bauvorlagen " />
 
+
 ## Anlage 2 Kriterienkatalog nach § 15 Abs. 3
 
 - Sind die nachfolgenden Kriterien ausnahmslos erfüllt, ist eine Prüfung des Standsicherheitsnachweises nicht erforderlich:

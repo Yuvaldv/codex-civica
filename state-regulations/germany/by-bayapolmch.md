@@ -449,21 +449,26 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - <img src="/img/germany/bayern/BayAPOLmCh_BayAPOLmCh-A5-N1.gif" alt="Muster eines Zeugnisses über den Ersten Prüfungsabschnitt" />
 
+
 ## Anlage 6 Muster eines Zeugnisses über den Zweiten Prüfungsabschnitt
 
 - <img src="/img/germany/bayern/BayAPOLmCh_BayAPOLmCh-A6-N1.gif" alt="Muster eines Zeugnisses über den Zweiten Prüfungsabschnitt" />
+
 
 ## Anlage 7 Muster eines Zeugnisses über den Dritten Prüfungsabschnitt
 
 - <img src="/img/germany/bayern/BayAPOLmCh_BayAPOLmCh-A7-N1.gif" alt="Muster eines Zeugnisses über den Dritten Prüfungsabschnitt" />
 
+
 ## Anlage 8 Muster eines Ausweises über die Befähigung als Staatlich geprüfte Lebensmittelchemikerin bzw. Staatlich geprüfter Lebensmittelchemiker
 
 - <img src="/img/germany/bayern/BayAPOLmCh_BayAPOLmCh-A8-N1.gif" alt="Muster eines Ausweises über die Befähigung als Staatlich geprüfte Lebensmittelchemikerin bzw. Staatlich geprüfter Lebensmittelchemiker" />
 
+
 ## Anlage 9 Muster eines Zeugnisses über die Gesamtnote der Prüfungsabschnitte nach § 14 Abs. 4
 
 - <img src="/img/germany/bayern/BayAPOLmCh_BayAPOLmCh-A9-N1-neu.gif" alt="Muster eines Zeugnisses über die Gesamtnote der Prüfungsabschnitte nach § 14 Abs. 4" />
+
 
 ## Anlage 10  (aufgehoben)
 

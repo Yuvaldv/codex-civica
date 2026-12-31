@@ -64,7 +64,7 @@ Converted, every letter compared with the source (`states_convert.py`; what is l
 | --- | --- | --- | --- | --- |
 | Bavaria, complete | 241 | 491 | 208 | 1,403 |
 | Saxony, complete | 784 | 1,296 | 94 | 1,530 |
-| Brandenburg, still downloading (31.12.2026) | 204 | 292 | 41 | 0 |
+| Brandenburg, still downloading (31.12.2026) | 238 | 378 | 43 | 0 |
 
 Left out of Saxony: 2,087 entries without a text of their own (parts of other acts), 385 out of force, 299 that only change or correct other acts.
 Brandenburg: run `fetch_states.py bb` until all 1,709 files are there (it goes on where it stopped), then `bb --extra` for the pictures, then

@@ -30,6 +30,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **2.** Großbuchstabe D Ziffer III Nummer 5 Buchstabe b wird wie folgt gefasst:
     - **„b)** Berufliches Gymnasium
       - <img src="/img/germany/sachsen/30159.jpg" alt="Bild Termine für Berufliches Gymnasium" />
+
   - Im Prüfungszeitraum vom 19. April bis zum 18. Mai 2018 findet für die Jahrgangsstufe 13 kein Unterricht statt.“
 
 ## II.

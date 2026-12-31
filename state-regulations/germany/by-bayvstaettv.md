@@ -528,28 +528,41 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - <img src="/img/germany/bayern/BayVStaettV_BayVStaettV-A0001-N001.gif" alt="Gastspielprüfbuch Seite 1" />
 
+
 - <img src="/img/germany/bayern/BayVStaettV_BayVStaettV-A0001-N002.gif" alt="Gastspielprüfbuch Seite 2" />
+
 
 - <img src="/img/germany/bayern/BayVStaettV_BayVStaettV-A0001-N003.gif" alt="Gastspielprüfbuch Seite 3" />
 
+
 - <img src="/img/germany/bayern/BayVStaettV_BayVStaettV-A0001-N004.gif" alt="Gastspielprüfbuch Seite 4" />
+
 
 - <img src="/img/germany/bayern/BayVStaettV_BayVStaettV-A0001-N005.gif" alt="Gastspielprüfbuch Seite 5" />
 
+
 - <img src="/img/germany/bayern/BayVStaettV_BayVStaettV-A0001-N006.gif" alt="Gastspielprüfbuch Seite 6" />
+
 
 - <img src="/img/germany/bayern/BayVStaettV_BayVStaettV-A0001-N007.gif" alt="Gastspielprüfbuch Seite 7" />
 
+
 - <img src="/img/germany/bayern/BayVStaettV_BayVStaettV-A0001-N008.gif" alt="Gastspielprüfbuch Seite 8" />
+
 
 - <img src="/img/germany/bayern/BayVStaettV_BayVStaettV-A0001-N009.gif" alt="Gastspielprüfbuch Seite 9" />
 
+
 - <img src="/img/germany/bayern/BayVStaettV_BayVStaettV-A0001-N010.gif" alt="Gastspielprüfbuch Seite 10" />
+
 
 - <img src="/img/germany/bayern/BayVStaettV_BayVStaettV-A0001-N011.gif" alt="Gastspielprüfbuch Seite 11" />
 
+
 - <img src="/img/germany/bayern/BayVStaettV_BayVStaettV-A0001-N012.gif" alt="Gastspielprüfbuch Seite 12" />
 
+
 - <img src="/img/germany/bayern/BayVStaettV_BayVStaettV-A0001-N013.gif" alt="Gastspielprüfbuch Seite 13" />
+
 
 - <img src="/img/germany/bayern/BayVStaettV_BayVStaettV-A0001-N014.gif" alt="Gastspielprüfbuch Seite 14" />

@@ -360,6 +360,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - <img src="/img/germany/sachsen/33125.jpg" alt="Bild: Wappen des Freistaates Sachsen" />
 
+
 ## Anlage 2 (zu Großbuchstabe A Ziffer VI Nummer 4 Buchstabe a)
 
 - Anordnung der Präsidentin oder des Präsidenten des Landgerichts ... (Sitz des Gerichts) über die Bestimmung des Veröffentlichungsblattes für gerichtliche Bekanntmachungen vom ... (Datum)

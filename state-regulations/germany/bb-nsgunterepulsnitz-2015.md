@@ -155,6 +155,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Der Minister für Ländliche Entwicklung, <br/> Umwelt und Verbraucherschutz<br/> Dr. Dietmar Woidke
 - <img src="/img/germany/brandenburg/fm_69_II-11-1.GIF" alt="Kartenskizze zur Lage des Naturschutzgebietes "Untere Pulsnitzniederung"" />
 
+
 ## Anlage 2
 
 - (zu § 2 Abs. 2)

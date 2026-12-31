@@ -147,6 +147,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Dr. Dietmar Woidke
 - <img src="/img/germany/brandenburg/fm_69_12-Sch1.GIF" alt="Kartenskizze zur Lage des Naturschutzgebietes "Schlatbach"" />
 
+
 ## Anlage 2
 
 - (zu § 2 Abs. 1)

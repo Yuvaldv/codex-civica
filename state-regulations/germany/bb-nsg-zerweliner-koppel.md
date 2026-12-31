@@ -146,6 +146,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Potsdam, den 8. März 2005
 - Der Minister für Ländliche Entwicklung, Umwelt und Verbraucherschutz<br/> Dr. Dietmar Woidke
 - <img src="/img/germany/brandenburg/fm_69_791-07gt-1.GIF" alt="Kartenskizze zur Lage des Naturschutzgebietes "Zerweliner Koppel"" />
+
 - Anlage 2
 
 ## Flurstücksliste zur Verordnung über das Naturschutzgebiet „Zerweliner Koppel“

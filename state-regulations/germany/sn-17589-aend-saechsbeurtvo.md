@@ -53,8 +53,10 @@ generated_by: "pipeline/germany/saxony.py"
     - „§ 12<br/> Inkrafttreten, Außerkrafttreten“.
   - **9.** Die Ziffern VIII und IX der Anlage 2 werden durch die folgenden Ziffern VIII bis X ersetzt:
     - <img src="/img/germany/sachsen/31304.jpg" alt="Bild" />
+
   - **10.** Die Ziffern VII und VIII der Anlagen 3 und 4 werden jeweils durch die folgenden Ziffern VII bis IX ersetzt:
     - <img src="/img/germany/sachsen/31305.jpg" alt="Bild" />
+
 
 ### Artikel 2  Bekanntmachungserlaubnis
 

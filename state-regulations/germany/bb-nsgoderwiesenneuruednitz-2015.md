@@ -194,6 +194,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - <img src="/img/germany/brandenburg/fm_69_Nr._2013-1.GIF" alt="Kartenskizze zur Lage des Naturschutzgebietes "Oderwiesen Neurüdnitz" - Grenze des Naturschutzgebietes" />
 
+
 - Anlage 2<br/>(zu § 2 Abs. 1)
 
 - Flurstücksliste zur Verordnung über das Naturschutzgebiet „Oderwiesen Neurüdnitz“

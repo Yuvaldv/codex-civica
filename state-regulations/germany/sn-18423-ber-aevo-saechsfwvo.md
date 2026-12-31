@@ -22,6 +22,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - <img src="/img/germany/sachsen/32360.jpg" alt="Signet Schriftzug FEUERWEHR: Ausführung der Schrift in silberfarbener Maschinenstickerei auf dunklem oder hellen Untergrund" />
 
+
 - Dresden, den 6. September 2019
 
 - Sächsisches Staatsministerium des Innern<br/>Hirth<br/>Referatsleiter

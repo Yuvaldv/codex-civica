@@ -190,6 +190,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Der Minister für Landwirtschaft, Umweltschutz und Raumordnung<br/>Wolfgang Birthler
 - Anlage 1<br/>(zu § 2 Absatz 1)
 - <img src="/img/germany/brandenburg/fm_69_Kartenskizze_20NSG_20Lieberoser_20Endmor_C3_A4e.png" alt="Kartenskizze zur Lage des Naturschutzgebietes "Lieberoser Endmoräne"" />
+
 - Anlage 2<br/>(zu § 2 Absatz 1)
 
 ## Flurstücksliste zur Verordnung über das Naturschutzgebiet "Lieberoser Endmoräne"

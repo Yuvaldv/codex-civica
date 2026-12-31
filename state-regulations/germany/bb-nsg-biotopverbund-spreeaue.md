@@ -158,6 +158,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Wolfgang Birthler
 - Anlage 1<br/>(zu § 2 Absatz 1)
 - <img src="/img/germany/brandenburg/fm_69_verord48.gif" alt="Anlage: Kartenskizze zur Lage des Naturschutzgebietes "Biotopverbund Spreeaue"" />
+
 - Anlage 3<br/>(zu § 2 Absatz 2)
 - 1\. Topografische Karten im Maßstab 1 : 10 000
 

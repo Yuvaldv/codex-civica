@@ -175,6 +175,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Der Minister für Landwirtschaft, Umweltschutz und Raumordnung<br/>Wolfgang Birthler
 - <img src="/img/germany/brandenburg/fm_69_791-07gl-1.GIF" alt="Kartenskizze zur Lage des Naturschutzgebietes "Feuchtwiesen Atterwasch"" />
 
+
 ## Anlage 2
 
 ## Flurstücksliste zur Verordnung über das Naturschutzgebiet „Feuchtwiesen Atterwasch“ vom 27. August 2004

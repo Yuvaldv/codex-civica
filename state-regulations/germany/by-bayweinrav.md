@@ -416,6 +416,7 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - <img src="/img/germany/bayern/BayWeinRAV_BayWeinRAV-a4-n1.gif" alt="Formular „Herbstbuch“" />
 
+
 | 1. | 2. | 3. | 4. | 5. | 6. | 7. | 8. | 9. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Lfd. Nr. | Datum oder Lese | Tank- oder Wein-Nr. | Herkunft des Lesegutes<br/>Gemarkung Lage | Lfd. Nr. der Rebfl. Nachw. oder Fläche | Mostgewicht<br/>Oe° | Säure<br/>g/l | Rebsorte/n | Ertragsmenge<br/>Liter oder Kilogramm |

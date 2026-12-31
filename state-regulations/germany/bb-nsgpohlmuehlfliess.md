@@ -138,6 +138,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Der Minister für Ländliche Entwicklung, Umwelt und Verbraucherschutz<br/> Dr. Dietmar Woidke
 - <img src="/img/germany/brandenburg/fm_69_II-8-P.M_C3_BChlenflie_C3_9F-1.GIF" alt="Kartenskizze zur Lage des Naturschutzgebietes "Pohlitzer Mühlenfließ"" />
 
+
 ## Anlage 2 (zu § 2 Abs. 1)
 
 ## Flurstücksliste zur Verordnung über das Naturschutzgebiet „Pohlitzer Mühlenfließ“

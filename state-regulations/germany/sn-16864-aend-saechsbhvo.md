@@ -333,11 +333,14 @@ generated_by: "pipeline/germany/saxony.py"
   - **58.** Die Anlage 8 wird wie folgt geändert:
     - **a)** In Nummer 2 wird nach der Zeile
 - <img src="/img/germany/sachsen/26294.jpg" alt="Bild1" />
+
   - **b)** In Nummer 10 wird die Zeile vor den Wörtern „Sind Sachkosten entstanden Bitte Nachweis beifügen!“ wie folgt gefasst:
 - <img src="/img/germany/sachsen/26295.jpg" alt="Bild2" />
+
   - **59.** In Anlage 9 Seite 1 Absatz Erklärung Satz 3 werden die Wörter „(Ehegatte, Lebenspartner, eigene Eltern oder Kinder sowie Eltern oder Kinder des Ehegatten/Lebenspartners)“ durch die Wörter „(Ehegatte, Lebenspartner, Eltern oder Kinder)“ ersetzt.
   - **60.** In Anlage 10 Nummer 3 wird die Zeile
 - <img src="/img/germany/sachsen/26296.jpg" alt="Bild3" />
+
   - ersetzt.
 
 ### Artikel 2  Bekanntmachungserlaubnis

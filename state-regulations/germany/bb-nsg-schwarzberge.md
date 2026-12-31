@@ -168,6 +168,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Wolfgang Birthler
 - Anlage 1 <br/> (zu § 2 Absatz 1)
 - <img src="/img/germany/brandenburg/fm_69_791-07-1.72934513.GIF" alt="Kartenskizze zur Lage des Naturschutzgebietes "Schwarzberge und Spreeniederung"" />
+
 - Anlage 2 <br/> (zu § 2 Absatz 1)
 
 ## Flurstücksliste zur Verordnung über das Naturschutzgebiet „Schwarzberge und Spreeniederung“ vom 17. Dezember 2002

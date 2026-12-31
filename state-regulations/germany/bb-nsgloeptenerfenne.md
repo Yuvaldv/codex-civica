@@ -118,6 +118,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Der Minister für Umwelt, Naturschutz und Raumordnung<br/> Matthias Platzeck
 - Anlage 1
 - <img src="/img/germany/brandenburg/fm_69_NSG-L_C3_B6ptener.Fenne.72936188.jpg" alt="Kartenskizze zur Lage des Naturschutzgebietes "Löptener Fenne-Wustrickwiesen"" />
+
 - Anlage 2 <br/>(zu § 2 Absatz 2)
 - 1\. Topografische Karten im Maßstab 1 : 10 000
 

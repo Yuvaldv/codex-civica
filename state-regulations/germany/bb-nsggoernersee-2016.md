@@ -112,6 +112,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Der Minister für Umwelt, Naturschutz und Raumordnung<br/> Matthias Platzeck
 - Anlage 1<br/> (zu § 2 Absatz 1)
 - <img src="/img/germany/brandenburg/fm_69_G_C3_B6rner_20See.jpg" alt="Lage des Naturschutzgebietes "Görner See"" />
+
 - Anlage 2<br/> (zu § 2 Absatz 2)
 - 1\. Topografische Karten Maßstab 1 : 10 000
 

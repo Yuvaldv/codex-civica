@@ -151,6 +151,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Der Minister für Landwirtschaft, <br/>Umweltschutz und Raumordnung
 - Wolfgang Birthler
 - <img src="/img/germany/brandenburg/fm_69_791-07gf-1.GIF" alt="Kartenskizze zur Lage des Naturschutzgebietes "Klautzkesee und Waldmoore mit Kobbelke"" />
+
 - Anlage 2
 
 ## Flurstücksliste zur Verordnung über das Naturschutzgebiet „Klautzkesee und Waldmoore mit Kobbelke“ vom 26. Mai 2004

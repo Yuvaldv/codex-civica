@@ -470,6 +470,7 @@ generated_by: "pipeline/germany/bavaria.py"
 - <sup>1</sup>Bei der Vorgabe ist zu beachten, dass nach der BSt einschließlich Prüfziffer ggf. zuerst der Zusatz für apl. Ausgaben oder apl. Ausgabereste und anschließend der Unterteil folgen. <sup>2</sup>Die Kennung 1 für PK an der sechsten Stelle des Titels vor der Prüfziffer ist nicht vorzugeben.
 - Beispiel:
 - <img src="/img/germany/bayern/BayVV_6322_F_998_BayVV6322F998-N1.gif" alt="Beispiel" />
+
 - **7.1.3.3**
 - Bei Forschungsprojekten ist, soweit ein Forschungsprojekt mehrere Titel berührt, bei allen Titeln der gleiche Unterteil zu verwenden.
 - **7.1.4**
@@ -542,6 +543,7 @@ generated_by: "pipeline/germany/bavaria.py"
 - **7.3.3.1**
 - Die Abschlagsnummer (sieben Stellen) ist – soweit die Abschlagszahlung als solche in der förmlichen Zahlungsanordnung gekennzeichnet wird – von der ASt zu bilden und setzt sich wie folgt zusammen:
 - <img src="/img/germany/bayern/BayVV_6322_F_998_BayVV6322F998-N2.gif" alt="Zusammensetzung Abschlagsnummer" />
+
 - **7.3.3.2**
 - <sup>1</sup>Der Eintrag der HÜL-A/E-Nr. ist mit führenden Nullen vorzunehmen (Beispiel: HÜL-A-Nr. 10 im Haushaltsjahr 2015 = „150.0010“). <sup>2</sup>Die Vorgabe ist auch erforderlich bei jeder weiteren Abschlagszahlung und bei der Schlusszahlung. <sup>3</sup>Unter der Abschlagsnummer werden alle dazugehörigen Abschlagszahlungen und die Schlusszahlung zusammengefasst und die Abwicklung überwacht. <sup>4</sup>Ist auf die Führung der HÜL-A verzichtet worden, ist anstelle der HÜL-A/E-Nr. eine fünfstellige fortlaufende Nummer zu verwenden. <sup>5</sup>Bei Umbuchungen ist die Abschlagsnummer mit fünf führenden Neunen anzugeben (zum Beispiel „9999.9150.0010“).
 - **7.3.3.3**

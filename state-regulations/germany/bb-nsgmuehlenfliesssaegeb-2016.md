@@ -117,6 +117,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Der Minister für Umwelt,<br/> Naturschutz und Raumordnung<br/> Matthias Platzeck
 - Anlage 1
 - <img src="/img/germany/brandenburg/fm_69_Muehlenfliess.jpg" alt="Lage des Naturschutzgebietes "Mühlenfließ-Sägebach"" />
+
 - Anlage 2 (zu § 2 Absatz 2)
 - 1\. Topografische Karten im Maßstab 1 : 10 000
 

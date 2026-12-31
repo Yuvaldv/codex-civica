@@ -1821,9 +1821,11 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - <img src="/img/germany/bayern/BayFluLaermVMM_BayFluLaermVMM-ANH-N1.gif" alt="Übersichtskarte Lärmschutzbereich " />
 
+
 ## Anlage 5 (zu § 1 Abs. 3) Lärmschutzbereich für den Verkehrsflughafen Memmingen
 
 - <img src="/img/germany/bayern/BayFluLaermVMM_BayFluLaermVMM-ANH-N2.gif" alt="Übersichtskarte Tag-Schutzzonen" />
+
 
 ## Anlage 6 (zu § 1 Abs. 3) Lärmschutzbereich für den Verkehrsflughafen Memmingen
 

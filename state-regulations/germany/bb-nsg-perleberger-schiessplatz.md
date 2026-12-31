@@ -140,6 +140,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Potsdam, den 15. April 2008
 - Der Minister für Ländliche Entwicklung, <br/> Umwelt und Verbraucherschutz<br/> <br/> Dr. Dietmar Woidke
 - <img src="/img/germany/brandenburg/fm_69_Nr._2011-1.GIF" alt="Kartenskizze zur Verordnung über das Naturschutzgebiet "Perleberger Schießplatz"" />
+
 - Anlage 2<br/> (zu § 2 Abs. 2 und 3)
 
 ## 1\. Topografische Karten Maßstab 1 : 10 000

@@ -576,6 +576,7 @@ generated_by: "pipeline/germany/bavaria.py"
 - <sup>3</sup>Abs. 1 regelt die Ruhegehaltfähigkeit von unbefristeten Hochschulleistungsbezügen. <sup>4</sup>Abs. 2 regelt die Ruhegehaltfähigkeit von befristeten Hochschulleistungsbezügen. <sup>5</sup>Abs. 3 regelt die Ruhegehaltfähigkeit von Funktionsleistungsbezügen für die Wahrnehmung von Aufgaben in der Hochschulselbstverwaltung (z.B. für Dekane oder Dekaninnen).
 - Übersicht: Arten der Hochschulleistungsbezüge
 - <img src="/img/germany/bayern/BayVV_2033_F_794_BayVV2033F794-N1.gif" alt="Abbildung" />
+
 - **13.0.1.2** Ermittlung der ruhegehaltfähigen Bezüge bei Zusammentreffen verschiedener ruhegehaltfähiger Hochschulleistungsbezüge nach Abs. 4
 - <sup>1</sup>Hat der Professor oder die Professorin mehrere, jeweils nach Abs. 1 bis 3 ruhegehaltfähige Hochschulleistungsbezüge bezogen, ist die Konkurrenzregelung des Abs. 4 zu beachten. <sup>2</sup>Abs. 4 enthält dabei folgende Grundsätze:
 - **a)** Nicht gleichzeitig gewährte Hochschulleistungsbezüge
@@ -598,6 +599,7 @@ generated_by: "pipeline/germany/bavaria.py"
 - <sup>1</sup>Erfüllt der Professor oder die Professorin nicht die Voraussetzungen zum Eintritt in den Ruhestand nach Art. [123](../../state-laws/germany/by-baybg.md#p_105) [BayBG](../../state-laws/germany/by-baybg.md), z.B. weil er oder sie noch keine zehn Jahre in einem Beamtenverhältnis zurückgelegt hat, erwirbt der Professor oder die Professorin keinen Versorgungsanspruch aus dem Beamtenverhältnis auf Zeit. <sup>2</sup>Nach Abs. 6 Satz 2 sind jedoch die Funktions-Leistungsbezüge aus dem Beamtenverhältnis auf Zeit im Rahmen des Beamtenverhältnisses auf Lebenszeit nach Maßgabe der Abs. 3 bis 5 zu berücksichtigen. <sup>3</sup>Dementsprechend können Funktionsleistungsbezüge nur dann mit unbefristeten oder befristeten Hochschulleistungsbezügen kumuliert werden, wenn sie gleichzeitig mindestens für die nach Abs. 3 jeweils maßgebliche Dauer bezogen wurden. <sup>4</sup>Art. [84](../../state-laws/germany/by-baybeamtvg.md#p_84) kommt in dieser Variante nicht zur Anwendung.
 - Übersicht: Funktionsleistungsbezüge für hauptberufliche Mitglieder von Hochschulleitungen
 - <img src="/img/germany/bayern/BayVV_2033_F_794_BayVV2033F794-N2.gif" alt="Abbildung" />
+
 - **13.1** Unbefristete Berufungs- und Bleibe-Leistungsbezüge (Art. 70 BayBesG) sowie unbefristete besondere Leistungsbezüge (Art. 71 BayBesG)
 - **13.1.1**
 - <sup>1</sup>Der jeweilige Leistungsbezug muss zuletzt, d.h. bei Eintritt des Versorgungsfalles zugestanden haben. <sup>2</sup>Dabei ist jeder Leistungsbezug gesondert zu betrachten. <sup>3</sup>Die Nrn. 12.7.1 und 12.7.2 gelten entsprechend.

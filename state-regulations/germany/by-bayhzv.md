@@ -686,6 +686,7 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - <img src="/img/germany/bayern/BayHZV_BayHZV-a3-n2.gif" alt="Formel" />
 
+
 - <sup>2</sup>Es wird auf eine ganze Zahl abgerundet.
 
 ## Anlage 4 (zu § 15 Abs. 2) Berechnung der Punktwerte
@@ -699,6 +700,7 @@ generated_by: "pipeline/germany/bavaria.py"
 - (2) <sup>1</sup>Die Punktzahl für das Ergebnis der fachspezifischen Studieneignungstests TMS und PHAST wird mit Hilfe einer sog. z-Transformation für Normalverteilungen wie folgt berechnet:
 
 - <img src="/img/germany/bayern/BayHZV_BayHZV-a5-n8.gif" alt="Formel" />
+
 
 - <sup>2</sup>Dabei gilt: xxxGewicht ist das Gewicht des Kriteriums „TMS“ oder „PHAST“, also die maximale Punktzahl, die in der betreffenden Quote für das jeweilige Kriterium vorgesehen ist.
 

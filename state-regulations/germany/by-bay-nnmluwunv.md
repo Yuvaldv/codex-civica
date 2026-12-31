@@ -104,10 +104,13 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - <img src="/img/germany/bayern/Bay_NNMLuWunV_Bay-NNMLuWunV-a1-n1.gif" alt="Gebietskarte des Nationalen Naturmonuments" />
 
+
 ## Anlage 2 (zu § 1) Gebietskarte des Nationalen Naturmonuments
 
 - <img src="/img/germany/bayern/Bay_NNMLuWunV_Bay-NNMLuWunV-a2-n1.gif" alt="Gebietskarte des Nationalen Naturmonuments" />
 
+
 - <img src="/img/germany/bayern/Bay_NNMLuWunV_Bay-NNMLuWunV-a2-n2.gif" alt="Gebietskarte des Nationalen Naturmonuments" />
+
 
 - <img src="/img/germany/bayern/Bay_NNMLuWunV_Bay-NNMLuWunV-a2-n3.gif" alt="Gebietskarte des Nationalen Naturmonuments" />

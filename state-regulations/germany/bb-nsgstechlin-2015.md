@@ -224,6 +224,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - <img src="/img/germany/brandenburg/fm_69_verord84.gif" alt="Kartenskizze zur Lage des Naturschutzgebietes "Stechlin"" />
 
+
 ## Anlage 2
 
 - (zu § 2 Abs. 1) - nicht beigefügt -

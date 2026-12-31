@@ -904,6 +904,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - <img src="/img/germany/sachsen/35450.jpg" alt="Formel N = 17 durch 3 minus P durch 180" />
 
+
 ## [Anlage 2<br/>(zu § 43 Absatz 8 Satz 3, § 51 Absatz 1 und § 62 Absatz 2 Satz 1 Nummer 1 bis 3)<br/>Ermittlung der Gesamtzahl für die besondere Lernleistung und für die Bildung des Prüfungsergebnisses bei zusätzlicher mündlicher Prüfung](https://www.revosax.sachsen.de/attachments/35576)<sup>10</sup>
 
 ## Anlage 3 (zu § 62 Absatz 1)

@@ -872,4 +872,5 @@ generated_by: "pipeline/germany/saxony.py"
   - **•** beim Einsatz von mineralischem Recyclingmaterial gelten die identischen Regelungen wie für Holzabfuhrwege
 
 - <img src="/img/germany/sachsen/34334.jpg" alt="Bauanforderungen" />
+
   - **1** Nach Endfestsetzung der investiven Erstaufforstung über die FRL WuF/2023 kann über die [FRL AUK/2023](./sn-19912-foerderrichtlinie-agrarumwelt-und-klimamassnahmen.md) entsprechend den dort festgelegten Kriterien eine Ertragsausfallprämie zum Ausgleich von aufforstungsbedingten Einkommensverlusten beantragt werden.

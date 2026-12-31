@@ -106,7 +106,9 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - <img src="/img/germany/bayern/BayVwV267724_BayVV2132-1I1117-N1.gif" alt="Abbildung" />
 
+
 - <img src="/img/germany/bayern/BayVwV267724_BayVV2132-1I1117-N2.gif" alt="Abbildung" />
+
 
 - Richtlinie über den Bau und Betrieb Fliegender Bauten<br/> (FlBauR)<sup>\*)</sup><br/>Fassung Juni 2010
 
@@ -254,6 +256,7 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - **2.6.2** Zahl, Art und Löschvermögen der Feuerlöscher<sup>1)</sup> und ihre Bereitstellungsplätze sind nach der Ausführungsart und Nutzung des Fliegenden Baues festzulegen. Für die Mindestzahl der bereitzuhaltenden Feuerlöscher gilt nachstehende Übersicht:
   - <img src="/img/germany/bayern/BayVwV267724_BayVV2132-1I1117-N3.gif" alt="Abbildung" />
+
 
 ### 2\.7 Anforderungen an Aufenthaltsräume
 

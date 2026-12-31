@@ -164,6 +164,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Der Minister für Ländliche Entwicklung<br/> Umwelt und Verbraucherschutz
 - Dr. Dietmar Woidke
 - <img src="/img/germany/brandenburg/fm_69_Nr._207-1.GIF" alt="Kartenskizze zur Lage des Naturschutzgebietes "Rheinsberger Rhin und Hellberge"" />
+
 - Anlage 2<br/> (zu § 2 Absatz 1)
 
 ## Flurstücksliste zur Verordnung über das Naturschutzgebiet „Rheinsberger Rhin und Hellberge“

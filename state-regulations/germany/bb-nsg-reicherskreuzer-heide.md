@@ -159,6 +159,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Der Minister für Umwelt Naturschutz und Raumordnung <br/>Matthias Platzeck
 - Anlage 1 <br/>(zu § 2 Absatz 1)
 - <img src="/img/germany/brandenburg/fm_69_Reicherskreuzer_20Heide_20GVBl.II95-71.jpg" alt="Kartenskizze zur Lage des Naturschutzgebietes "Reicherskreuzer Heide und Schwansee"" />
+
 - Anlage 2 <br/>(zu § 2 Absatz 3)
 
 ## 1\. Topografische Karte im Maßstab 1 : 25 000

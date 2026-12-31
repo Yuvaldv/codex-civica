@@ -1291,9 +1291,11 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - <img src="/img/germany/bayern/BayFluLaermVND_BayFluLaermVND-A4-N1.gif" alt="Landkarte Übersichtskarte Lärmschutzbereich" />
 
+
 ## Anlage 5 (zu § 1 Abs. 3)
 
 - <img src="/img/germany/bayern/BayFluLaermVND_BayFluLaermVND-A5-N1.gif" alt="Landkarte Übersichtskarte Tag-Schutzzonen" />
+
 
 ## Anlage 6 (zu § 1 Abs. 3)
 

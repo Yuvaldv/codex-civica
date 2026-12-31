@@ -1984,182 +1984,298 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - **Muster Nummer 1**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M1-N1.gif" alt="Muster Nummer 1" />
+
 - **Muster Nummer 2**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M2-N1.gif" alt="Muster Nummer 2" />
+
 - **Muster Nummer 2a** <sup>\*</sup>
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M2a-N1.gif" alt="Muster Nummer 2a" />
+
 - **Muster Nummer 3** <sup>\*</sup>
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M3-N1.gif" alt="Muster Nummer 3" />
+
 - **Vordruck Nummer 3a** <sup>\*</sup>
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M3a-N1.gif" alt="Vordruck Nummer 3a" />
+
 - **Muster Nummer 4**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M4-N1.gif" alt="Muster Nummer 4" />
+
 - **Muster Nummer 5**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M5-N1.gif" alt="Muster Nummer 5" />
+
 - **Muster Nummer 6**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M6-N1.gif" alt="Muster Nummer 6" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M6-N2.gif" alt="Muster Nummer 6" />
+
 - **Muster Nummer 7**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M7-N1.gif" alt="Muster Nummer 7" />
+
 - **Muster Nummer 8**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M8-N1.gif" alt="Muster Nummer 8" />
+
 - **Muster Nummer 9**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M9-N1.gif" alt="Muster Nummer 9" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M9-N2.gif" alt="Muster Nummer 9" />
+
 - **Muster Nummer 10**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M10-N1.gif" alt="Muster Nummer 10" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M10-N2.gif" alt="Muster Nummer 10" />
+
 - **Muster Nummer 11**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M11-N1.gif" alt="Muster Nummer 11" />
+
 - **Muster Nummer 12**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M12-N1.gif" alt="Muster Nummer 12" />
+
 - **Muster Nummer 13**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M13-N1.gif" alt="Muster Nummer 13" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M13-N2.gif" alt="Muster Nummer 13" />
+
 - **Muster Nummer 14**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M14-N1.gif" alt="Muster Nummer 14" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M14-N2.gif" alt="Muster Nummer 14" />
+
 - **Muster Nummer 15**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M15-N1.gif" alt="Muster Nummer 15" />
+
 - **Vordruck Nummer 15a**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M15a-N1.gif" alt="Vordruck Nummer 15a" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M15a-N2.gif" alt="Vordruck Nummer 15a" />
+
 - **Muster Nummer 16**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M16-N1.gif" alt="Muster Nummer 16" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M16-N2.gif" alt="Muster Nummer 16" />
+
 - **Muster Nummer 16a**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M16a-N1.gif" alt="Muster Nummer 16a" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M16a-N2.gif" alt="Muster Nummer 16a" />
+
 - **Muster Nummer 17**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M17-N1.gif" alt="Muster Nummer 17" />
+
 - **Muster Nummer 18**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M18-N1.gif" alt="Muster Nummer 18" />
+
 - **Muster Nummer 19**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M19-N1.gif" alt="Muster Nummer 19" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M19-N2.gif" alt="Muster Nummer 19" />
+
 - **Muster Nummer 20**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M20-N1.gif" alt="Muster Nummer 20" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M20-N2.gif" alt="Muster Nummer 20" />
+
 - **Muster Nummer 21**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M21-N1.gif" alt="Muster Nummer 21" />
+
 - **Muster Nummer 22**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M22-N1.gif" alt="Muster Nummer 22" />
+
 - **Muster Nummer 23**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M23-N1.gif" alt="Muster Nummer 23" />
+
 - **Muster Nummer 23a**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M23a-N1.gif" alt="Muster Nummer 23a" />
+
 - **Muster Nummer 24**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M24-N1.gif" alt="Muster Nummer 24" />
+
 - **Muster Nummer 25**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M25-N1.gif" alt="Muster Nummer 25" />
+
 - **Muster Nummer 26**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M26-N1.gif" alt="Muster Nummer 26" />
+
 - **Muster Nummer 27**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M27-N1.gif" alt="Muster Nummer 27" />
+
 - **Muster Nummer 28**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M28-N1.gif" alt="Muster Nummer 28" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M28-N2.gif" alt="Muster Nummer 28" />
+
 - **Muster Nummer 29**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M29-N1.gif" alt="Muster Nummer 29" />
+
 - **Muster Nummer 30**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M30-N1.gif" alt="Muster Nummer 30" />
+
 - **Muster Nummer 31**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M31-N1.gif" alt="Muster Nummer 31" />
+
 - **Muster 31a**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M31a-N1.gif" alt="Muster 31a" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M31a-N2.gif" alt="Muster 31a" />
+
 - **Muster Nummer 31b** <sup>\*</sup>
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M31b-N1.gif" alt="Muster Nummer 31b" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M31b-N2.gif" alt="Muster Nummer 31b" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M31b-N3.gif" alt="Muster Nummer 31b" />
+
 - **Muster Nummer 31c**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M31c-N1.gif" alt="Muster Nummer 31c" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M31c-N2.gif" alt="Muster Nummer 31c" />
+
 - **Muster Nummer 31d** <sup>\*</sup>
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M31d-N1.gif" alt="Muster Nummer 31d" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M31d-N2.gif" alt="Muster Nummer 31d" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M31d-N3.gif" alt="Muster Nummer 31d" />
+
 - **Muster Nummer 32**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M32-N1.gif" alt="Muster Nummer 32" />
+
 - **Muster Nummer 32a**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M32a-N1.gif" alt="Muster Nummer 32a" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M32a-N2.gif" alt="Muster Nummer 32a" />
+
 - **Muster Nummer 33**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M33-N1.gif" alt="Muster Nummer 33" />
+
 - **Muster Nummer 33a** <sup>\*</sup>
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M33a-N1.gif" alt="Muster Nummer 33a" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M33a-N2.gif" alt="Muster Nummer 33a" />
+
 - **Muster Nummer 33b** <sup>\*</sup>
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M33b-N1.gif" alt="Muster Nummer 33b" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M33b-N2.gif" alt="Muster Nummer 33b" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M33b-N3.gif" alt="Muster Nummer 33b" />
+
 - **Muster Nummer 34**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M34-N1.gif" alt="Muster Nummer 34" />
+
 - **Muster Nummer 34a**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M34a-N1.gif" alt="Muster Nummer 34a" />
+
 - **Muster Nummer 35**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M35-N1.gif" alt="Muster Nummer 35" />
+
 - **Vordruck Nummer 40** <sup>\*</sup>
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M40-N1.gif" alt="Vordruck Nummer 40" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M40-N2.gif" alt="Vordruck Nummer 40" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M40-N3.gif" alt="Vordruck Nummer 40" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M40-N4.gif" alt="Vordruck Nummer 40" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M40-N5.gif" alt="Vordruck Nummer 40" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M40-N6.gif" alt="Vordruck Nummer 40" />
+
 - **Vordruck Nummer 40a**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M40a-N1.gif" alt="Vordruck Nummer 40a" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M40a-N2.gif" alt="Vordruck Nummer 40a" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M40a-N3.gif" alt="Vordruck Nummer 40a" />
+
 - **Muster Nummer 40b**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M40b-N1.gif" alt="Muster Nummer 40b" />
+
 - **Muster Nummer 41**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M41-N1.gif" alt="Muster Nummer 41" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M41-N2.gif" alt="Muster Nummer 41" />
+
 - **Muster Nummer 42**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M42-N1.gif" alt="Muster Nummer 42" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M42-N2.gif" alt="Muster Nummer 42" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M42-N3.gif" alt="Muster Nummer 42" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M42-N4.gif" alt="Muster Nummer 42" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M42-N5.gif" alt="Muster Nummer 42" />
+
 - **Muster Nummer 43**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M43-N1.gif" alt="Muster Nummer 43" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M43-N2.gif" alt="Muster Nummer 43" />
+
 - **Vordruck Nummer 45** (zu Nummer 190 Absatz 1)
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M45-N1.gif" alt="Vordruck Nummer 45" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M45-N2.gif" alt="Vordruck Nummer 45" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M45-N3.gif" alt="Vordruck Nummer 45" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M45-N4.gif" alt="Vordruck Nummer 45" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M45-N5.gif" alt="Vordruck Nummer 45" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M45-N6.gif" alt="Vordruck Nummer 45" />
+
 - **Vordruck Nummer 46** (zu Nummer 199 Absatz 1)
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M46-N1.gif" alt="Vordruck Nummer 46" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M46-N2.gif" alt="Vordruck Nummer 46" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M46-N3.gif" alt="Vordruck Nummer 46" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M46-N4.gif" alt="Vordruck Nummer 46" />
+
 - **Muster Nummer 47**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M47-N1.gif" alt="Muster Nummer 47" />
+
 - **Muster Nummer 49**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M49-N1.gif" alt="Muster Nummer 49" />
+
 - **Vordruck Nummer 50** <sup>\*</sup>
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M50-N1.gif" alt="Vordruck Nummer 50" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M50-N2.gif" alt="Vordruck Nummer 50" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M50-N3.gif" alt="Vordruck Nummer 50" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M50-N4.gif" alt="Vordruck Nummer 50" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M50-N5.gif" alt="Vordruck Nummer 50" />
+
 - **Vordruck Nummer 51**
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M51-N1.gif" alt="Vordruck Nummer 51" />
+
 - **Vordruck Nummer 53** (zu Nummer 166m)
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M53-N1.gif" alt="Vordruck Nummer 53" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M53-N2.gif" alt="Vordruck Nummer 53" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M53-N3.gif" alt="Vordruck Nummer 53" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M53-N4.gif" alt="Vordruck Nummer 53" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M53-N5.gif" alt="Vordruck Nummer 53" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M53-N6.gif" alt="Vordruck Nummer 53" />
+
 - **Vordruck Nummer 55** (zu Nummer 166t)
 - <img src="/img/germany/bayern/RiVASt_RiVASt-M55-N1.gif" alt="Vordruck Nummer 55" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M55-N2.gif" alt="Vordruck Nummer 55" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M55-N3.gif" alt="Vordruck Nummer 55" />
+
   - <img src="/img/germany/bayern/RiVASt_RiVASt-M55-N4.gif" alt="Vordruck Nummer 55" />
+
 - **\*** Muster Nummer 2a ist in den Sprachen Bulgarisch, Englisch, Französisch, Italienisch, Kroatisch, Polnisch, Rumänisch, Russisch, Slowakisch, Slowenisch, Spanisch, Tschechisch, Ukrainisch und Ungarisch vorhanden. Die Muster werden von der obersten Justizbehörde zur Verfügung gestellt.
 - **\*** Die Beglaubigung und Legalisation inländischer Urkunden zur Verwendung im Ausland ist im jeweiligen Bundesland besonders geregelt. Soweit nichts anderes bestimmt ist, sind die Präsidentinnen und Präsidenten der Landgerichte zuständig
   - **–** für die Beglaubigung der in ihrem Bezirk ausgestellten Urkunden der Gerichte, Notarinnen und Notare, Staatsanwaltschaften und sonstigen Justizbehörden sowie

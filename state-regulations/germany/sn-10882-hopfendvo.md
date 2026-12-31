@@ -71,4 +71,5 @@ generated_by: "pipeline/germany/saxony.py"
 ## Anlage 2 (zu § 3 Abs. 3 Satz 1)
 
 - <img src="/img/germany/sachsen/4140.gif" alt="Siegel" />
+
   - **1** Siehe [Bek. vom 13. Mai 2026](../../state-guidelines/germany/sn-21575-bek-zur-hopfendvo.md) (SächsABl. S. 523)

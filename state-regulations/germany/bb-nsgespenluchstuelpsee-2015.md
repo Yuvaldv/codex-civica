@@ -136,6 +136,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Der Minister für Landwirtschaft, Umweltschutz und Raumordnung<br/> Wolfgang Birthler
 - <img src="/img/germany/brandenburg/fm_69_791-07ga-1.GIF" alt="Kartenskizze zur Lage des Naturschutzgebietes "Espenluch und Stülper See"" />
 
+
 ## Anlage 2
 
 ## Flurstücksliste zur Verordnung über das Naturschutzgebiet „Espenluch und Stülper See“ vom 25. Mai 2004

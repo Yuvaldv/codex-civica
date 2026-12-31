@@ -435,6 +435,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - <img src="/img/germany/sachsen/35358.jpg" alt="Abbildung 1" />
 
+
 - Abb. 1 Mützenabzeichen
 
 - Abbildung 2
@@ -479,6 +480,7 @@ generated_by: "pipeline/germany/saxony.py"
 | <img src="/img/germany/sachsen/35379.png" alt="Abbildung 19" /><br/>Abb. 19 Gerätewart/Gerätewartin | <img src="/img/germany/sachsen/35380.png" alt="Abbildung 20" /><br/>Abb. 20 Atemschutzträger/Atemschutzträgerin |
 
 - <img src="/img/germany/sachsen/35381.png" alt="Abbildung 21" />
+
 
 - Abb. 21
 

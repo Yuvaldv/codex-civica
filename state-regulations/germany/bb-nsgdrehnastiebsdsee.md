@@ -178,6 +178,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Der Minister für Landwirtschaft, Umweltschutz und Raumordnung<br/> In Vertretung<br/> Friedhelm Schmitz-Jersch
 - <img src="/img/germany/brandenburg/fm_69_791-07gj-1.GIF" alt="Kartenskizze zur Lage des Naturschutzgebietes "Drehnaer Weinberg und Stiebsdorfer See"" />
 
+
 ## Anlage 2
 
 ## Flurstücksliste zur Verordnung über das Naturschutzgebiet „Drehnaer Weinberg und Stiebsdorfer See“ vom 23. Juli 2004

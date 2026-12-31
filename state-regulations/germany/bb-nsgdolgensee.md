@@ -115,6 +115,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 - Anlage 1<br/> (zu § 2 Absatz 1)
 - <img src="/img/germany/brandenburg/fm_69_Nr.47-1.GIF" alt="Kartenskizze zur Orientierung über die Lage des Naturschutzgebietes "Dolgensee"" />
+
 - Anlage 2<br/> (zu § 2 Absatz 2)
 - 1\. Topografische Karten Maßstab 1 : 10 000
 

@@ -170,6 +170,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - In Vertretung <br/>Friedhelm Schmitz-Jersch
 - Anlage 1 <br/> (zu § 2 Absatz 1)
 - <img src="/img/germany/brandenburg/fm_69_verord40.gif" alt="Kartenskizze zur Lage des Naturschutzgebietes "Felchowseegebiet"" />
+
 - Anlage 2 <br/> (zu § 2 Absatz 2)
 
 ## 1\.Topografische Karten im Maßstab 1 : 10 000

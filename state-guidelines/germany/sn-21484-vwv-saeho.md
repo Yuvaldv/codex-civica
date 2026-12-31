@@ -654,6 +654,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - <img src="/img/germany/sachsen/37214.jpg" alt="Zeitpunkt für Wirtschaftlichkeitsuntersuchungen" />
 
+
 - Wirtschaftlichkeitsuntersuchungen sind durchzuführen, bevor Entscheidungen getroffen werden, die finanzielle Auswirkungen haben. Sie sind daher auch vor der Einleitung von Vergabeverfahren durchzuführen. Vergabeverfahren/Rahmenvereinbarungen ersetzen nicht eine vorherige Wirtschaftlichkeitsuntersuchung.
 
 - Wirtschaftlichkeitsuntersuchungen sollen Entscheidungen vorbereiten, können sie aber nicht ersetzen.
@@ -680,6 +681,7 @@ generated_by: "pipeline/germany/saxony.py"
 - Alle Maßnahmen sind nach ihrer Beendigung einer Erfolgskontrolle zur Überprüfung des erreichten Ergebnisses zu unterziehen (abschließende Erfolgskontrolle – vergleiche VV Nr. 2.2 zu § 7 BHO).
 
 - <img src="/img/germany/sachsen/37215.jpg" alt="Wirtschaftlichkeitsuntersuchung (Planung)" />
+
 
 #### II. Analyse der Ausgangslage
 

@@ -224,9 +224,11 @@ generated_by: "pipeline/germany/saxony.py"
     - **a)** durch die Verwendung des EU-Emblems und eines entsprechenden Hinweises auf die Union;
       - EU-Emblem und Hinweis sind gemäß nachfolgenden Abbildungen gestaltet:
       - <img src="/img/germany/sachsen/34286.jpg" alt="Bild 1" />
+
     - **b)** bei Mitfinanzierung durch den Freistaat Sachsen durch zusätzliche Verwendung eines Hinweises mit folgender Formulierung: „Diese Maßnahme wird mitfinanziert durch Steuermittel auf der Grundlage des vom Sächsischen Landtag beschlossenen Haushaltes.“ Neben dem Text ist das Landessignet des Freistaates Sachsen zu platzieren. Bei Baumaßnahmen wird das Wort „Maßnahme“ durch das Wort „Baumaßnahme“ ersetzt und der Hinweis hervorgehoben und angemessen auf dem Bauschild im Sinne von Nummer 7.3 Buchstabe c vermerkt. Schriftliche Pressemitteilungen und Informationsdrucksachen müssen das Landessignet nicht enthalten. Hinweis und Landessignet sind gemäß nachfolgender Abbildung zu gestalten:
       - „Diese Maßnahme wird mitfinanziert durch Steuermittel auf der Grundlage des vom Sächsischen Landtag beschlossenen Haushaltes“.
       - <img src="/img/germany/sachsen/34287.jpg" alt="Bild 2" />
+
       - Die Verpflichtung nach Buchstabe b entfällt, wenn es sich nicht um eine Baumaßnahme handelt und der Zuwendungsempfänger eine natürliche Person ist.
   - **7.2** Bei der Darstellung des EU-Emblems sind folgende technische Merkmale einzuhalten:
     - **a)** Das EU-Emblem wird stets deutlich sichtbar auf jedwedem Kommunikationsmaterial im Zusammenhang mit der Durchführung eines Vorhabens, wie gedruckten oder digitalen Produkten, Websites und mobilen Ansichten, angebracht.
@@ -419,9 +421,11 @@ generated_by: "pipeline/germany/saxony.py"
     - **a)** durch die Verwendung des EU-Emblems und eines entsprechenden Hinweises auf die Union;
       - EU-Emblem und Hinweis sind gemäß nachfolgenden Abbildungen gestaltet:
       - <img src="/img/germany/sachsen/34286.jpg" alt="Bild 1" />
+
     - **b)** bei Mitfinanzierung durch den Freistaat Sachsen durch zusätzliche Verwendung eines Hinweises mit folgender Formulierung: „Diese Maßnahme wird mitfinanziert durch Steuermittel auf der Grundlage des vom Sächsischen Landtag beschlossenen Haushaltes.“ Neben dem Text ist das Landessignet des Freistaates Sachsen zu platzieren. Bei Baumaßnahmen wird das Wort „Maßnahme“ durch das Wort „Baumaßnahme“ ersetzt und der Hinweis hervorgehoben und angemessen auf dem Bauschild im Sinne von Nummer 8.3 Buchstabe c vermerkt. Schriftliche Pressemitteilungen und Informationsdrucksachen müssen das Landessignet nicht enthalten. Hinweis und Landessignet sind gemäß nachfolgender Abbildung zu gestalten:
       - „Diese Maßnahme wird mitfinanziert durch Steuermittel auf der Grundlage des vom Sächsischen Landtag beschlossenen Haushaltes“.
       - <img src="/img/germany/sachsen/34287.jpg" alt="Bild 2" />
+
       - Die Verpflichtung nach Buchstabe b entfällt, wenn es sich nicht um eine Baumaßnahme handelt und der Zuwendungsempfänger eine natürliche Person ist.
   - **8.2** Bei der Darstellung des EU-Emblems sind folgende technische Merkmale einzuhalten:
     - **a)** Das EU-Emblem wird stets deutlich sichtbar auf jedwedem Kommunikationsmaterial im Zusammenhang mit der Durchführung eines Vorhabens, wie gedruckten oder digitalen Produkten, Websites und mobilen Ansichten, angebracht.

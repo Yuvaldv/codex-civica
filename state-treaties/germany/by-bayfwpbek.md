@@ -29,6 +29,7 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - <img src="/img/germany/bayern/BayFWpBek_BayFWpBek-ANL1-N1.gif" alt="Abbildung" />
 
+
 ## Anlage 2
 
 - <img src="/img/germany/bayern/BayFWpBek_BayFWpBek-ANL2-N1.gif" alt="Abbildung" />

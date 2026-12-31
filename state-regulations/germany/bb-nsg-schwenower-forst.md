@@ -164,6 +164,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Wolfgang Birthler
 - <img src="/img/germany/brandenburg/fm_69_791-07gp-1.GIF" alt="Kartenskizze zur Lage des Naturschutzgebietes "Schwenower Forst"" />
 
+
 ## Anlage 2
 
 ## Flurstücksliste zur Verordnung über das Naturschutzgebiet „Schwenower Forst“ vom 8. September 2004

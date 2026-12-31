@@ -589,8 +589,11 @@ generated_by: "pipeline/germany/saxony.py"
   - **c)** Als Steigerungssatz gilt der Steigerungssatz nach der Ruhegehaltsskala des § 15 Absatz 1.
   - **d)** Die ermittelte Zeit ist auf volle Tage aufzurunden.
     - <img src="/img/germany/sachsen/28378.jpg" alt="Tabelle Versorgungsurheber S1" />
+
     - <img src="/img/germany/sachsen/28379.jpg" alt="Tabelle Versorgungsurheber S2" />
+
     - <img src="/img/germany/sachsen/28380.jpg" alt="Tabelle Versorgungsurheber S3" />
+
 
 - **11.2.4** Verfahren
 

@@ -130,6 +130,7 @@ generated_by: "pipeline/germany/bavaria.py"
   - **4.** die Bezeichnung oder das Bildzeichen der Zertifizierungsstelle, wenn die Einschaltung einer Zertifizierungsstelle vorgeschrieben ist.
 - **(2)** <sup>1</sup>Die Angaben nach Abs. 1 sind auf der von dem Buchstaben „Ü“ umschlossenen Innenfläche oder in deren unmittelbarer Nähe anzubringen. <sup>2</sup>Der Buchstabe „Ü“ und die Angaben nach Abs. 1 müssen deutlich lesbar sein. <sup>3</sup>Der Buchstabe „Ü“ muss in seiner Form der folgenden Abbildung entsprechen:
   - <img src="/img/germany/bayern/BayBauPAV_BayBauPAV-P0002-N001.gif" alt="Übereinstimmungszeichen:Ü" />
+
 - **(3)** Wird das Ü-Zeichen auf einem Beipackzettel, der Verpackung, dem Lieferschein oder einer Anlage zum Lieferschein angebracht, so darf der Buchstabe „Ü“ ohne oder mit einem Teil der Angaben nach Abs. 1 zusätzlich auf dem Bauprodukt angebracht werden.
 
 ## Teil 3 Besondere Anforderungen an Hersteller bestimmter Bauprodukte und Anwender bestimmter Bauarten nach Art. [22](../../state-laws/germany/by-baybo.md#p_22) [BayBO](../../state-laws/germany/by-baybo.md)

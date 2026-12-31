@@ -17,7 +17,7 @@ generated_by: "pipeline/germany/convert.py"
 ---
 # Verordnung mit Durchführungsvorschriften über die Verbringung von Lebensmitteln und Futtermitteln in die Europäische Union und über die amtlichen Kontrollen der Verbringung (Lebensmittel-und-Futtermittel-Verbringungs-Verordnung - LFVV)
 
-- **\*, ** <span id="fn-f829717-01-bjnr0800b0024" /> Diese Verordnung dient der Umsetzung der Richtlinie 96/22/EG des Rates vom 29. April 1996 über das Verbot der Verwendung bestimmter Stoffe mit hormonaler bzw. thyreostatischer Wirkung und von ß-Agonisten in der tierischen Erzeugung und zur Aufhebung der Richtlinien 81/602/EWG, 88/146/EWG und 88/299/EWG (ABl. L 125 vom 23.5.1996, S. 3), die zuletzt durch die Richtlinie 2008/97/EG des Europäischen Parlaments und des Rates vom 19. November 2008 (ABl. L 318 vom 28.11.2008, S. 9) geändert worden ist.
+- **\*,** <span id="fn-f829717-01-bjnr0800b0024" /> Diese Verordnung dient der Umsetzung der Richtlinie 96/22/EG des Rates vom 29. April 1996 über das Verbot der Verwendung bestimmter Stoffe mit hormonaler bzw. thyreostatischer Wirkung und von ß-Agonisten in der tierischen Erzeugung und zur Aufhebung der Richtlinien 81/602/EWG, 88/146/EWG und 88/299/EWG (ABl. L 125 vom 23.5.1996, S. 3), die zuletzt durch die Richtlinie 2008/97/EG des Europäischen Parlaments und des Rates vom 19. November 2008 (ABl. L 318 vom 28.11.2008, S. 9) geändert worden ist.
 
 - **\*\*** <span id="fn-f829717-02-bjnr0800b0024" /> Notifiziert gemäß der Richtlinie (EU) 2015/1535 des Europäischen Parlaments und des Rates vom 9. September 2015 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft (ABl. L 241 vom 17. September 2015, S. 1).
 

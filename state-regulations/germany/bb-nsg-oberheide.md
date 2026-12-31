@@ -117,6 +117,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - In Vertretung <br/>Friedhelm Schmitz-Jersch
 - Anlage 1 <br/>(zu § 2 Absatz 1)
 - <img src="/img/germany/brandenburg/fm_69_verord38.72934500.gif" alt="Kartenskizze zur Lage des Naturschutzgebietes "Oberheide"" />
+
 - Anlage 2 <br/>(zu § 2 Absatz 1)
 
 ## Flurstücksliste zur Verordnung über das Naturschutzgebiet "Oberheide" vom 2. August 2002

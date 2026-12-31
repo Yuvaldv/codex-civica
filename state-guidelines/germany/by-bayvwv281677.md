@@ -199,11 +199,13 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - <img src="/img/germany/bayern/BayVwV281677_BayVV913I1141-N1.gif" alt="Abbildung" />
 
+
 - Der Anhang G wird um folgenden Teil B 4 „Unterschreitung des Grenzwertes für die Griffigkeit “ ergänzt:
 
 - Unterschreitet die Griffigkeit den Grenzwert zwischen 0,03 und 0,06, wird ein Abzug nach folgender Formel vorgenommen:
 
 - <img src="/img/germany/bayern/BayVwV281677_BayVV913I1141-N2.gif" alt="Abbildung" />
+
 
 <table><tbody><tr><td colSpan="2">Darin bedeuten:</td></tr><tr><td>A =</td><td>Abzug in €</td></tr><tr><td>p =</td><td>über den Grenzwert hinausgehende prozentuale Unterschreitung der geforderten Griffigkeit nach folgender Formel<br/><img src="/img/germany/bayern/BayVwV281677_BayVV913I1141-N3.gif" alt="Abbildung" /></td></tr><tr><td>EP =</td><td>der sich aus der Abrechnung nach Abschnitt 5.3.1 ergebende Einheitspreis in €/m²</td></tr><tr><td>F =</td><td>dem 100-m-Einzelwert zugehörige Einbaufläche in m²</td></tr><tr><td>f<sub>d</sub> =</td><td>Faktor für die Deckschichtart 0,75 bei Betondecken</td></tr><tr><td colSpan="2">Die Ermittlung des Abzuges wird aufgrund der Einzelwerte der 100-m-Abschnitte vorgenommen.</td></tr></tbody></table>
 

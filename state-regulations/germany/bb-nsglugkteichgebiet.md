@@ -148,6 +148,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Der Minister für Ländliche Entwicklung,<br/> Umwelt und Verbraucherschutz
 - Dr. Dietmar Woidke
 - <img src="/img/germany/brandenburg/fm_69_Nr._208-1.GIF" alt="Kartenskizze zur Lage des Naturschutzgebietes "Lugkteichgebiet"" />
+
 - Anlage 2<br/>(zu § 2 Abs. 1)
 - Flurstücksliste zur Verordnung über das Naturschutzgebiet „Lugkteichgebiet“
 - Landkreis Elbe-Elster; Gemeinde Sonnewalde:

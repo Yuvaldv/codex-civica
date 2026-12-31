@@ -328,43 +328,53 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - <img src="/img/germany/bayern/BayBoFiV_BayBoFiV-A2-N1.gif" alt="Schematische Darstellung" />
 
+
 ### Nummer 2 <br/>Benennung der einzelnen Teile eines Kiemennetzes (Maschenreihe, Maschenschenkel, Schnur) <span id="p_31" />
 
 - <img src="/img/germany/bayern/BayBoFiV_BayBoFiV-A2-N2.gif" alt="Benennung" />
+
 
 ### Nummer 3 <br/>Freitreibender Schwebsatz mit 3 Netzen <span id="p_32" />
 
 - (pro Satz sind höchstens 4 Netze zulässig)
 - <img src="/img/germany/bayern/BayBoFiV_BayBoFiV-A2-N3.gif" alt="Schwebsatz" />
 
+
 ### Nummer 4 <br/>Verankerter Schwebsatz, Spannsatz oder Großfischsatz mit drei Netzen <span id="p_33" />
 
 - (Die drei Sätze unterscheiden sich voneinander durch die Art der Netze \[Maschenweite, Länge und Höhe\] sowie die Anzahl der Netze, die pro Satz zugelassen sind)
 - <img src="/img/germany/bayern/BayBoFiV_BayBoFiV-A2-N4.gif" alt="Verankerter Schwebsatz" />
 
+
 ### Nummer 5 <br/>Bodennetze an der Halde mit Kehr <span id="p_34" />
 
 - <img src="/img/germany/bayern/BayBoFiV_BayBoFiV-A2-N5.gif" alt="Bodennetze an der Halde mit Kehr" />
+
 
 ### Nummer 5a <br/>Spiegelnetz <span id="p_35" />
 
 - <img src="/img/germany/bayern/BayBoFiV_BayBoFiV-A2-N5a.gif" alt="Spiegelnetz" />
 
+
 ### Nummer 6 <br/>Trappnetz <span id="p_36" />
 
 - <img src="/img/germany/bayern/BayBoFiV_BayBoFiV-A2-N6.gif" alt="Trappnetz" />
+
 
 ### Nummer 7 <br/>Einzelne Aalreuse mit Flügeln und Leitgarn <span id="p_37" />
 
 - <img src="/img/germany/bayern/BayBoFiV_BayBoFiV-A2-N7.gif" alt="Einzelne Aalreuse mit Flügeln und Leitgarn" />
 
+
 ### Nummer 8 <br/>Aalreusensatz <span id="p_38" />
 
 - <img src="/img/germany/bayern/BayBoFiV_BayBoFiV-A2-N8.gif" alt="Aalreusensatz" />
+
 
 ### Nummer 9 <br/>Legschnüre <span id="p_39" />
 
 - Schwebschnur auf Hechte und Aale
 - <img src="/img/germany/bayern/BayBoFiV_BayBoFiV-A2-N9a.gif" alt="Legschnüre Schwebschnur auf Hechte und Aale" />
+
 - Grundschnur auf Aale und Traschen
 - <img src="/img/germany/bayern/BayBoFiV_BayBoFiV-A2-N9b.gif" alt="Legschnüre Grundschnur auf Aale und Traschen" />

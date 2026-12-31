@@ -125,6 +125,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - In Vertretung<br/> Rainer Speer
 - Anlage 1<br/>(zu § 2 Absatz 1)
 - <img src="/img/germany/brandenburg/fm_69_Kartenskizze_20NSG_20Mahnigsee-Dahmetal.png" alt="Kartenskizze zur Lage des Naturschutzgebietes "Mahnigsee-Dahmetal"" />
+
 - Anlage 2<br/>(zu § 2 Absatz 2)
 
 ## 1\. Topografische Karte im Maßstab 1 : 10 000

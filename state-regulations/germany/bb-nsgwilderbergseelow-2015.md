@@ -141,6 +141,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Der Minister für Ländliche Entwicklung, Umwelt und Verbraucherschutz<br/> Dr. Dietmar Woidke
 - <img src="/img/germany/brandenburg/fm_69_791-07gy-1.GIF" alt="Kartenskizze zur Verordnung über das Naturschutzgebiet "Wilder Berg bei Seelow"" />
 
+
 ## Anlage 2 (zu § 2 Abs. 1)
 
 ## Flurstücksliste zur Verordnung über das Naturschutzgebiet „Wilder Berg bei Seelow“

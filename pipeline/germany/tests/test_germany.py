@@ -401,6 +401,12 @@ class StateLaw(unittest.TestCase):
         self.assertTrue(only_changes("Gesetz zur Änderung des Schulgesetzes", change))
         self.assertFalse(only_changes("Bekanntmachung über das Inkrafttreten von Staatsverträgen", "- Der Vertrag ist am 1. Mai in Kraft getreten.\n"))
 
+    def test_a_picture_alone_does_not_swallow_the_list_after_it(self):
+        from germany.states_convert import pictures_apart
+        picture = '- <img src="/a.jpg" alt="x" />'
+        self.assertEqual(pictures_apart(f"{picture}\n  - **3.** y\n"), f"{picture}\n\n  - **3.** y\n")
+        self.assertEqual(pictures_apart(f"{picture} z\n- y\n"), f"{picture} z\n- y\n")
+
     def test_a_quoted_provision_is_no_target(self):
         import tempfile
         from germany import bavaria

@@ -724,11 +724,13 @@ generated_by: "pipeline/germany/bavaria.py"
 - Bild 1
   - Regellichtraum in der Geraden und in Bögen mit Halbmessern von 250 m und mehr
   - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL2-N1.gif" alt="Abbildung" />
+
   - \*) bei Seitenrampen 1200 mm zulässig (§ [7](#p_7) Abs. 7); wenn dort Wagentüren nach außen aufschlagen, nur 1100 mm.
   - Bild 2
   - Unterer Teil der Umgrenzung des lichten Raumes
   - Maße in Millimetern
   - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL2-N2.gif" alt="Abbildung" />
+
 
 - **–** .-.- Zulässige Einschränkung auf Strecken mit Zahnstangen
   - a = 150 mm für unbewegliche Gegenstände, die nicht fest mit der Fahrschiene verbunden sind.
@@ -744,6 +746,7 @@ generated_by: "pipeline/germany/bavaria.py"
   - Begrenzung für Fahrzeuge im Stillstand bei Mittelstellung im geraden Gleis und Mindestabstände zwischen Fahrzeugbegrenzung und Umgrenzung des lichten Raumes
   - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL3-N1.gif" alt="Abbildung" />
 
+
   <table><tbody><tr><td></td><td colSpan="2">beim Grundmaß der Spurweite von</td></tr><tr><td></td><td>1000 mm</td><td>750 mm</td></tr><tr><td>A</td><td>2900</td><td>2500</td></tr><tr><td>B</td><td>3650</td><td>3400</td></tr><tr><td>C</td><td>1880</td><td>1760</td></tr></tbody></table>
 
 - **–** ---------- zugelassene größte Fahrzeugbegrenzung
@@ -754,11 +757,13 @@ generated_by: "pipeline/germany/bavaria.py"
   - Bild 2
   - Unterer Teil der Umgrenzung des lichten Raumes
   - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL3-N2.gif" alt="Abbildung" />
+
   - z = Ecken, die ausgerundet werden dürfen Maße in Millimetern
 
 ## Anlage 4 (zu § 7 Abs. 3) Umgrenzung des lichten Raumes für Schmalspur mit Rollfahrzeugbetrieb
 
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL4-N1.gif" alt="Abbildung" />
+
   - Für den raum unterhalb des dargestellten Raumes gelten die Maße der Anlage 3 Bild 2.
 
 ## Anlage 5 (zu § 7 Abs. 4) Vergrößerung der halben Breitenmaße des lichten Raumes für Regelspur
@@ -819,6 +824,7 @@ generated_by: "pipeline/germany/bavaria.py"
 ## Anlage 7 (zu § 7 Abs. 5) Raum für den Durchgang der Stromabnehmer bei Oberleitung für Regelspur<sup>\*)</sup>
 
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL7-N1.gif" alt="Abbildung" />
+
   - In den Raum für den Durchgang der Stromabnehmer darf die Fahrleitung hineinragen. Der Fahrdraht darf jedoch
   - bis 1,5 kV Nennspannung nicht niedriger als 4850 mm über SO,
   - bei 3 kV Nennspannung nicht niedriger als 4865 mm über SO,
@@ -852,39 +858,48 @@ generated_by: "pipeline/germany/bavaria.py"
 - Bild 1
   - Andreaskreuz (Zeichen 201 der StVO)
   - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL10-N1.gif" alt="Abbildung" />
+
   - In Ortschaften und bei beengten Verhältnissen sind Abweichungen vom Höchstmaß „\~ 1000“ zulässig. Ein Blitzpfeil in der Mitte des Andreaskreuzes zeigt an, daß die Strecke elektrische Fahrleitungen hat. Ein Zusatzschild mit schwarzem Pfeil zeigt an, daß das Andreaskreuz nur für den Straßenverkehr in Richtung des Pfeiles gilt.
   - Bild 2
   - Lichtzeichen
   - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL10-N2.gif" alt="Abbildung" />
+
   - Als technische Sicherung gemäß § [11](#p_11) Abs. 10 und an Bahnübergängen mit Schranken (§ [11](#p_11) Abs. 19) dürfen Lichtzeichen mit der Farbfolge Gelb-Rot verwendet werden. In Ortschaften und bei beengten Verhältnissen darf das Andreaskreuz neben oder über dem Lichtzeichen angebracht werden.
   - Bild 3
   - Lichtzeichen mit Halbschranke
   - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL10-N3.gif" alt="Abbildung" />
+
   - Zu den Bildern 2 und 3: Zusätzlich zum Lichtzeichen dürfen langsam schlagende Wecker verwendet werden.
   - Bild 4
   - Rotes Blinklicht
   - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL10-N4.gif" alt="Abbildung" />
+
   - Mehrgleisige Bahnübergänge mit schwachem Verkehr dürfen durch Blinklichter in Verbindung mit einer im Signalschirm angebrachten gelben Leuchtschrift „2 Züge“ und einem Wecker gesichert werden. Die zusätzlichen Sicherungen werden wirksam, wenn und solange der Bahnübergäng für eine weitere Fahreinheit gesperrt bleibt. Siehe auch Erläuterungen unter Bild 5.
   - Bild 5
   - Rotes Blinklicht mit Halbschranke
   - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL10-N5.gif" alt="Abbildung" />
+
   - Zu den Bildern 4 und 5: Zusätzlich zum Blinklicht dürfen im Blinkrhythmus schlagende Wecker verwendet werden. In Ortschaften und bei beengten Verhältnissen darf das Andreaskreuz um 90° gedreht (quer) über dem Blinklicht angebracht werden; vom Höhenmaß „\~ 2650“ darf abgewichen werden. Ein Blinklicht in Pfeilform zeigt an, daß es nur für den Straßenverkehr in Richtung des Pfeiles gilt. Für besondere Blinklichter an Fußwegen sind Signalschirme mit einer Höhe von 400 mm und einer Breite von 500 mm zugelassen; auf Andreaskreuze kann verzichtet werden.
 
 ## Anlage 11 (zu § 15 Abs. 1) Begrenzung für Regelspurfahrzeuge im Stillstand bei Mittelstellung im geraden Gleis
 
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL11-N1.gif" alt="Abbildung" />
 
+
 ## Anlage 12 (zu § 15 Abs. 1) Begrenzung für Stromabnehmer der Regelspurfahrzeuge bei Oberleitung
 
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL12-N1.gif" alt="Abbildung" />
+
 
 ## Anlage 13 (zu § 15 Abs. 3) Freie Räume und vorstehende Teile an den Stirnseiten der Regelspurfahrzeuge mit Seitenpuffern
 
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL13-N1.gif" alt="Abbildung" />
 
+
 ## Anlage 14 (zu § 15 Abs. 4) Freie Räume und vorstehende Teile an den Stirnseiten der Schmalspurfahrzeuge mit Mittelpuffern
 
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL14-N1.gif" alt="Abbildung" />
+
 
 ## Anlage 15 (zu § 16 Abs. 1) Radsatz und Räder für Regelspurfahrzeuge
 
@@ -894,17 +909,20 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL15-N1.gif" alt="Abbildung" />
 
+
 - Bild 2
 
 - Bereiftes Rad
 
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL15-N2.gif" alt="Abbildung" />
 
+
 - Bild 3
 
 - Vollrad
 
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL15-N3.gif" alt="Abbildung" />
+
 
 ## Anlage 16 (zu § 16 Abs. 1) Räder für Regelspurfahrzeuge mit kleinerem Meßkreisdurchmesser als 840 mm
 
@@ -918,6 +936,7 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL16-N1.gif" alt="Abbildung" />
 
+
 ## Anlage 17 (zu § 16 Abs. 1) Radsatz und Räder für Schmalspurfahrzeuge
 
 - Bild 1
@@ -926,17 +945,20 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL17-N1.gif" alt="Abbildung" />
 
+
 - Bild 2
 
 - Bereiftes Rad
 
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL17-N2.gif" alt="Abbildung" />
 
+
 - Bild 3
 
 - Vollrad
 
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL17-N3.gif" alt="Abbildung" />
+
 
 - () = Höchstmaß
 
@@ -948,13 +970,16 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL18-N1.gif" alt="Abbildung" />
 
+
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL18-N2.gif" alt="Abbildung" />
+
 
 ## Anlage 19 (zu § 19 Abs. 3) Warnungszeichen
 
 - )(= Mindestmaß Maß in Millimetern
 
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL19-N1.gif" alt="Abbildung" />
+
 
 - Dieses Zeichen muß gelb auf dunklem Grund oder rot auf hellem Grund sein.
 
@@ -978,33 +1003,41 @@ generated_by: "pipeline/germany/bavaria.py"
 - Die Überwachungssignale Bü 0/Bü 1 sowie die Signale Bü 2 und Bü 3 stehen vor Bahnübergängen mit Blinklichtern oder Lichtzeichen (mit oder ohne Halbschranken), die Signale Bü 4 und Bü 5 stehen vor Bahnübergängen ohne technische Sicherung.
 - Signal Bü 0
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL21-N1.gif" alt="Abbildung" />
+
 - Halt vor dem Bahnübergang! Weiterfahrt nach Sicherung
 - Ein gelbes Licht über einem schwarz-weiß schräg gestreiften rückstrahlenden Mastschild. Das gelbe Licht kann entfallen.
 - Signal Bü 1
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL21-N2.gif" alt="Abbildung" />
+
 - Der Bahnübergang darf befahren werden.
 - Ein blinkendes weißes Licht über einem schwarz-weiß schräg gestreiften rückstrahlenden Mastschild oder ein blinkendes weißes Licht über einem gelben Licht und einem schwarz-weiß schräg gestreiften rückstrahlenden Mastschild.
 - Die Signale stehen in der Regel in einem für das Abbremsen ausreichenden Abstand rechts neben dem Gleis. Auf Anordnung des Eisenbahnbetriebsleiters können sie auch links sowie unmittelbar vor dem Bahnübergang aufgesellt sein. Die Signale können wiederholt sein (Überwachungssignalwiederholer).
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL21-N3.gif" alt="Abbildung" />
+
 - Die Überwachungssignalwiederholer sind durch eine rückstrahlende runde weiße Scheibe auf schwarzem Grund am Mastschild kenntlich.
 - Signal Bü 2 – Rautentafel –
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL21-N4.gif" alt="Abbildung" />
+
 - Ein Überwachungssignal ist zu erwarten.
 - Eine rechteckige schwarze Tafel mit vier auf den Spitzen übereinanderstehenden Rauten.
 - Das Signal kennzeichnet den Einschaltpunkt von Blinklichtern oder Lichtzeichen mit Überwachungssignalen. Das Signal steht bei Blinklichtanlagen mindestens doppelt, bei Lichtzeichenanlagen mindestens dreimal so viele Meter vor dem Überwachungssignal, wie die dort zulässige Fahrtgeschwindigkeit in km/h beträgt.
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL21-N5.gif" alt="Abbildung" />
+
 - Bei vereinfachten fahrzeuggeschalteten Blinklicht- oder Lichtzeichenanlagen, bei denen das Überwachungssignal unmittelbar vor dem Bahnübergang steht, trägt die Raumtafel ein auf der Spitze stehendes weißes Dreieck mit schwarzem Rand.
 - Signal Bü 3- Merktafel –
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL21-N6.gif" alt="Abbildung" />
+
 - Kennzeichnung des Einschaltpunktes von Blinklichtern oder Lichtzeichen mit Fernüberwachung
 - Eine schwarz-weiß waagerecht gestreifte Tafel.
 - Das Signal steht nur vor Bahnübergängen, die durch Blinklichter oder Lichtzeichen mit Fernüberwachung gesichert sind.
 - Signal Bü 4- Pfeiftafel –
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL21-N7.gif" alt="Abbildung" />
+
 - Etwa 3 Sekunden lang pfeifen
 - Eine rechteckige weiße Tafel mit schwarzem P oder eine rechteckige schwarze Tafel mit weißem Rand und weißem P.
 - Signal Bü 5- Läutetafel –
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL21-N8.gif" alt="Abbildung" />
+
 - Es ist zu läuten.
 - Eine rechteckige weiße Tafel mit schwarzem L.
 - Die Signale Bü 4 und Bü 5 stehen vor Bahnübergängen in der Regel rechts neben dem Gleis. Das Signal Bü 4 kann ausnahmsweise auch vor anderen Stellen sehen. Der Triebfahrzeugführer muß das Pfeifsignal etwa in der Mitte zwischen Pfeiftafel und Bahnübergang wiederholen. Vom Signal Bü 5 ab ist zu läuten, bis die Spitze der Fahreinheit den Bahnübergang überquert hat. Bei geschobenen Fahreinheiten ist von dem Betriebsbediensteten an der Spitze der Fahreinheit an den Signalen Bü 4 und Bü 5 und außerdem mehrmals vor dem Befahren des Bahnübergangs mit dem Signalhorn zu blasen. Die Signale sind rückstrahlend oder beleuchtet, wenn der Betrieb es erfordert.
@@ -1015,22 +1048,27 @@ generated_by: "pipeline/germany/bavaria.py"
 - Signal Zp 1 – Achtungssignal –
 - Achtung
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL21-N9.gif" alt="Abbildung" />
+
 - Ein mäßig langer Ton
 - Signal Zp 2
 - Handbremsen mäßig anziehen
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL21-N10.gif" alt="Abbildung" />
+
 - Ein kurzer Ton
 - Signal Zp 3
 - Handbremsen stark anziehen
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL21-N11.gif" alt="Abbildung" />
+
 - Drei kurze Töne schnell nacheinander
 - Signal Zp 4
 - Handbremsen lösen
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL21-N12.gif" alt="Abbildung" />
+
 - Zwei mäßig lange Töne nacheinander
 - Signal Zp 5 – Notsignal –
 - Es ist etwas Außergewöhnliches eingetreten – Bremsen und Hilfe leisten
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL21-N13.gif" alt="Abbildung" />
+
 - Mehrmals drei kurze Töne schnell nacheinander
 
 ### III. Signale des Fahrtleiters <span id="p_48" />
@@ -1040,6 +1078,7 @@ generated_by: "pipeline/germany/bavaria.py"
 - Wegfahren
 - Mit der Mundpfeife oder dem Horn
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL21-N14.gif" alt="Abbildung" />
+
 - Ein langer Ton und mit dem Arm
 
 |  |  |
@@ -1052,6 +1091,7 @@ generated_by: "pipeline/germany/bavaria.py"
 - Herkommen
 - Mit der Mundpfeife oder dem Horn
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL21-N15.gif" alt="Abbildung" />
+
 - Zwei mäßig lange Töne und mit dem Arm
 
 |  |  |
@@ -1065,6 +1105,7 @@ generated_by: "pipeline/germany/bavaria.py"
 - Aufdrücken
 - Mit der Mundpfeife oder dem Horn
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL21-N16.gif" alt="Abbildung" />
+
 - Zwei kurze Töne schnell nacheinander und mit den Armen
 
 |  |  |
@@ -1077,6 +1118,7 @@ generated_by: "pipeline/germany/bavaria.py"
 - Abstoßen
 - Mit der Mundpfeife oder dem Horn
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL21-N17.gif" alt="Abbildung" />
+
 - Zwei lange und ein kurzer Ton und mit dem Arm
 
 |  |  |
@@ -1088,6 +1130,7 @@ generated_by: "pipeline/germany/bavaria.py"
 - Halt
 - Mit der Mundpfeife oder dem Horn
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL21-N18.gif" alt="Abbildung" />
+
 - Drei kurze Töne schnell nacheinander und mit dem Arm
 
 |  |  |
@@ -1100,6 +1143,7 @@ generated_by: "pipeline/germany/bavaria.py"
 - Mäßigung der Fahrtgeschwindigkeit
 - Mit der Mundpfeife oder dem Horn
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL21-N19.gif" alt="Abbildung" />
+
 - Ein langer Ton und mit dem Arm
 
 |  |  |
@@ -1116,8 +1160,10 @@ generated_by: "pipeline/germany/bavaria.py"
 - Nachtzeichen
 - a) Vorn am Fahrzeug, wenn dieses ein Triebfahrzeug oder Steuerwagen ist, drei weiße Lichter in Form eines A (Dreilicht-Spitzensignal)
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL21-N20.gif" alt="Abbildung" />
+
 - b) Vorn am ersten Fahrzeug, wenn dieses nicht Triebfahrzeug oder Steuerwagen ist, zwei weiße Lichter in gleicher Höhe (Zweilicht-Spitzensignal)
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL21-N21.gif" alt="Abbildung" />
+
 
 ## Anlage 22 (zu § 28 Abs. 3 und 4) Bremsberechnung, Bremstafeln und Bremslastentafeln
 
@@ -1257,5 +1303,6 @@ generated_by: "pipeline/germany/bavaria.py"
 | Nr. 6 C | (wie Zettel 6 B, aber drei senkrechte Streifen in der unteren Hälfte): | Radioaktiver Stoff in Versandstücken der Kategorie III-GELB; von Versandstücken mit der Aufschrift „FOTO“ fernhalten und sich nicht unnötig in ihrer Nähe aufhalten; bei Beschädigung der Versandstücke gesundheitsgefährdende Wirkung bei Aufnahme in den Körper, beim Einatmen und beim Berühren freigewordenen Stoffes sowie Gefahr der Strahlenwirkung auf Entfernung |
 
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL25-N1.gif" alt="Abbildung" />
+
 
 - <img src="/img/germany/bayern/BayEBOA_BayEBOA-ANL25-N2.gif" alt="Abbildung" />

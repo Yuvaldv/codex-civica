@@ -153,6 +153,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Anita Tack
 - Anlage 1<br/>(zu § 2 Absatz 1)
 - <img src="/img/germany/brandenburg/fm_69_Nr.36-1.GIF" alt="Das rund 431 Hektar große Naturschutzgebiet "Dolgensee-Ragolinsee" liegt in der Stadt Templin, Gemarkungen Herzfelde, Klosterwalde und Petznick." />
+
 - Anlage 2 <br/>(zu § 2 Absatz 1)
 
 ## Flurstücksliste zur Verordnung über das Naturschutzgebiet „Dolgenseen-Ragollinsee“

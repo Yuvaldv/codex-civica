@@ -173,6 +173,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Der Minister für Landwirtschaft, Umweltschutz und Raumordnung<br/> Wolfgang Birthler
 - Anlage 1<br/> (zu § 2 Absatz 1
 - <img src="/img/germany/brandenburg/fm_69_Nr._2056-3.GIF" alt="Kartenskizze zur Lage des Naturschutzgebietes "Kleine Schorfheide"" />
+
 - Anlage 2<br/> (zu § 2 Absatz 1)
 
 ## Flurstücksliste NSG “Kleine Schorfheide”

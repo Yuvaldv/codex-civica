@@ -17,9 +17,9 @@ generated_by: "pipeline/germany/convert.py"
 ---
 # Verordnung über Anforderungen an die Hygiene beim Herstellen, Behandeln und Inverkehrbringen von bestimmten Lebensmitteln tierischen Ursprungs (Tierische Lebensmittel-Hygieneverordnung - Tier-LMHV)
 
-- **\* ** <span id="fn-bjnr182800007-01" /> Diese Verordnung dient der Umsetzung der Richtlinie 96/23/EG des Rates vom 29. April 1996 über Kontrollmaßnahmen hinsichtlich bestimmter Stoffe und ihrer Rückstände in lebenden Tieren und tierischen Erzeugnissen und zur Aufhebung der Richtlinien 85/358/EWG und 86/469/EWG und der Entscheidungen 89/187/EWG und 91/664/EWG (ABl. L 125 vom 23.5.1996, S. 10), die zuletzt durch die Richtlinie 2013/20/EU (ABl. L 158 vom 10.6.2013, S. 234) geändert worden ist.
+- **\*** <span id="fn-bjnr182800007-01" /> Diese Verordnung dient der Umsetzung der Richtlinie 96/23/EG des Rates vom 29. April 1996 über Kontrollmaßnahmen hinsichtlich bestimmter Stoffe und ihrer Rückstände in lebenden Tieren und tierischen Erzeugnissen und zur Aufhebung der Richtlinien 85/358/EWG und 86/469/EWG und der Entscheidungen 89/187/EWG und 91/664/EWG (ABl. L 125 vom 23.5.1996, S. 10), die zuletzt durch die Richtlinie 2013/20/EU (ABl. L 158 vom 10.6.2013, S. 234) geändert worden ist.
 
-- **\*\* ** <span id="fn-bjnr182800007-02" /> Notifiziert gemäß der Richtlinie (EU) 2015/1535 des Europäischen Parlaments und des Rates vom 9. September 2015 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft (ABl. L 241 vom 17.9.2015, S. 1).
+- **\*\*** <span id="fn-bjnr182800007-02" /> Notifiziert gemäß der Richtlinie (EU) 2015/1535 des Europäischen Parlaments und des Rates vom 9. September 2015 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft (ABl. L 241 vom 17.9.2015, S. 1).
 
 - **\*\*\*** <span id="fn-bjnr182800007-03" /> Die Verpflichtung aus Artikel 10 Absatz 5 der Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 mit spezifischen Hygienevorschriften für Lebensmittel tierischen Ursprungs (ABl. L 139 vom 30.4.2004, S. 55; L 226 vom 25.6.2004, S. 22) ist beachtet worden.
 
@@ -917,7 +917,7 @@ generated_by: "pipeline/germany/convert.py"
 
   <table><tbody><tr><td>Name: .....</td><td rowSpan="3">Betriebskennnummer/Registriernummer des<br/>Betriebes nach ViehVerkehrsVO:<br/>.....</td></tr><tr><td>Anschrift: .....</td></tr><tr><td>.....</td></tr><tr><td>Tel.: .....</td><td rowSpan="2">Kennzeichnung der Tiere laut Lieferschein/Tierpass:<br/>.....</td></tr><tr><td>Fax: .....</td></tr></tbody></table>
 
-  <table><tbody><tr><td><b>Tierart:</b></td><td>⃞ Schwein</td><td>⃞ Rind</td><td>⃞ Pferd</td><td>⃞ Schaf</td><td>⃞ Ziege</td></tr><tr><td></td><td>⃞ Geflügel<sup>[\* ](#fn-f802437-13-bjnr182800007bjne003102124)</sup></td><td>⃞ Hasentiere<sup>[\* ](#fn-f802437-13-bjnr182800007bjne003102124)</sup></td><td colSpan="3">⃞ Farmwild<sup>[\* ](#fn-f802437-13-bjnr182800007bjne003102124)</sup>: .....</td></tr><tr><td colSpan="3"><b>Anzahl der zu schlachtenden Tiere:</b> .....</td><td colSpan="3"></td></tr></tbody></table>
+  <table><tbody><tr><td><b>Tierart:</b></td><td>⃞ Schwein</td><td>⃞ Rind</td><td>⃞ Pferd</td><td>⃞ Schaf</td><td>⃞ Ziege</td></tr><tr><td></td><td>⃞ Geflügel<sup>[\*](#fn-f802437-13-bjnr182800007bjne003102124)</sup></td><td>⃞ Hasentiere<sup>[\*](#fn-f802437-13-bjnr182800007bjne003102124)</sup></td><td colSpan="3">⃞ Farmwild<sup>[\*](#fn-f802437-13-bjnr182800007bjne003102124)</sup>: .....</td></tr><tr><td colSpan="3"><b>Anzahl der zu schlachtenden Tiere:</b> .....</td><td colSpan="3"></td></tr></tbody></table>
 
 - **II.** Standarderklärung
   - <b>Der Lebensmittelunternehmer, der für den Herkunftsbetrieb der oben genannten Tiere verantwortlich ist, erklärt Folgendes:</b>
@@ -943,8 +943,8 @@ generated_by: "pipeline/germany/convert.py"
 
   <table><tbody><tr><td>.....</td><td>.....</td><td>.....</td></tr><tr><td>(Ort)</td><td>(Datum)</td><td>(Unterschrift des Lebensmittelunternehmers)</td></tr></tbody></table>
 
-- <u>\_\_\_\_\_\_\_\_\_\_</u><br/><sup>[\* ](#fn-f802437-13-bjnr182800007bjne003102124)</sup>
-- **\* ** <span id="fn-f802437-13-bjnr182800007bjne003102124" /> Angabe der Tierart.<br/>\*\* Zutreffendes ankreuzen.
+- <u>\_\_\_\_\_\_\_\_\_\_</u><br/><sup>[\*](#fn-f802437-13-bjnr182800007bjne003102124)</sup>
+- **\*** <span id="fn-f802437-13-bjnr182800007bjne003102124" /> Angabe der Tierart.<br/>\*\* Zutreffendes ankreuzen.
 
 ### Anlage 8 (zu § 12) Muster <span id="anlage-8" />
 

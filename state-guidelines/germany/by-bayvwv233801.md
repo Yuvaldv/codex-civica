@@ -271,6 +271,7 @@ generated_by: "pipeline/germany/bavaria.py"
 - über die für …  <sup>1</sup>   und …  <sup>2</sup>   beantragten neuen Stellen und Stellenhebungen
 - (ohne Leerstellen, Ersatzstellen und Stellen für abgeordnete Beamte)
 - <img src="/img/germany/bayern/BayVwV233801_BayVV630F481KF001-N1.gif" alt="Schwerpunktliste" />
+
 - <sup>1</sup> Erstes Haushaltsaufstellungsjahr
 - <sup>2</sup> Zweites Haushaltsaufstellungsjahr
 - <sup>3</sup> Jeweils eine Beförderungsstufe (z.B. Hebung von BesGr A9 nach BesGr A12 entspricht 3 Hebungen)

@@ -79,6 +79,7 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - <img src="/img/germany/bayern/BayPflGerDV_BayPflGerDV-ANL2-N1.gif" alt="Abbildung" />
 
+
 ## Anlage 3 (zu § 3 Nr. 2)
 
 - Muster der Prüfplakette:

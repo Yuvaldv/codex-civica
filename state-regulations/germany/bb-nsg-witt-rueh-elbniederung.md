@@ -169,6 +169,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Der Minister für Landwirtschaft, <br/>Umweltschutz und Raumordnung
 - Wolfgang Birthler
 - <img src="/img/germany/brandenburg/fm_69_791-07gq-1.GIF" alt="Kartenskizze zur Lage des Naturschutzgebietes "Wittenberge-Rühstädter Elbniederung"" />
+
 - Anlage 3 <br/> (zu § 2 Absatz 2)
 
 ## 1\. Übersichtskarte im Maßstab 1 : 25 000

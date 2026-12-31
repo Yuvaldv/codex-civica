@@ -39,6 +39,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **c)** artbezogene Fachgutachten (gemäß Tabelle)
 
 - <img src="/img/germany/sachsen/26815.jpg" alt="Zur Kurortanerkennung einzureichende Fachgutachten, gegliedert nach Artbezeichnungen" />
+
   - **3.** Spezielle Unterlagen für die Anerkennung von Erholungsorten
     - **a)** ErhoIungsortentwicklungskonzeption (inhaltlich aktuell)
     - **b)** Klimabeurteilung (nicht älter als 10 Jahre)

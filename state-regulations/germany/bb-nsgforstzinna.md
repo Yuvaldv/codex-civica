@@ -171,6 +171,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Wolfgang Birthler
 - Anlage 1 <br/>(zu § 2 Absatz 1)
 - <img src="/img/germany/brandenburg/fm_69_791-07co-1bmp.bmp" alt="Übersichtsskizze zur Lage des Naturschutzgebietes "Forst Zinna-Jüterbog-Keilberg" />
+
 - Anlage 2<br/> (zu § 2 Absatz 2)
 
 ## 1\. Topografische Karte im Maßstab 1 : 25 000

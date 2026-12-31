@@ -375,6 +375,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - <img src="/img/germany/sachsen/9264.jpg" alt="Formel N=(17 durch 3)-(P durch 180)" />
 
+
 ## [Anlage 2](https://www.revosax.sachsen.de/GetAttachment.link?id=9265)
 
 ## [Anlage 3 <br/> ](https://www.revosax.sachsen.de/GetAttachment.link?id=9266)

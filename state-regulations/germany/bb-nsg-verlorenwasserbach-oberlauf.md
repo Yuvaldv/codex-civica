@@ -185,6 +185,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Der Minister für Ländliche Entwicklung, <br/>Umwelt und Verbraucherschutz
 - Dr. Dietmar Woidke
 - <img src="/img/germany/brandenburg/fm_69_791-07gu-1.GIF" alt="Kartenskizze zur Lage des Naturschutzgebietes "Verlorenwasserbach/Oberlauf"" />
+
 - Anlage 2
 
 ## Flurstücksliste zur Verordnung über das Naturschutzgebiet „Verlorenwasserbach Oberlauf“

@@ -12481,6 +12481,7 @@ generated_by: "pipeline/germany/bavaria.py"
 - Anlage
 - <img src="/img/germany/bayern/ZRHO_BRD-1101-2020-200618-B7-anl-n1.gif" alt="Vordruck: Vollmacht" />
 
+
 ### Vereinigte Arabische Emirate <span id="p_370" />
 
 - **I.** Rechtsgrundlagen

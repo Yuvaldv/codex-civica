@@ -630,13 +630,16 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - <img src="/img/germany/bayern/BayAbfPV_BayAbfPV-Anh1-N1.gif" alt="Karte: Thermische Behandlungsanlagen für Hausmüll und hausmüllähnliche Abfälle" />
 
+
 ## Anhang 2 (zu Abschnitt III Nr. 2.11, Abschnitt V Nr. 2) Deponien der entsorgungspflichtigen Körperschaften
 
 - <img src="/img/germany/bayern/BayAbfPV_BayAbfPV-Anh2-N1.gif" alt="Karte: Deponien der entsorgungspflichtigen Körperschaften" />
 
+
 ## Anhang 3 (zu Abschnitt IV Nr. 4.7, Abschnitt V Nr. 2) Für die Sonderabfallbeseitigung zur Verfügung stehende Anlagen
 
 - <img src="/img/germany/bayern/BayAbfPV_BayAbfPV-Anh3-N1.gif" alt="Karte: Für die Sonderabfallbeseitigung zur Verfügung stehende Anlagen" />
+
 
 ## Anhang 4 (zu Abschnitt II Nrn. 4.4 und 4.5) Zugelassene Verbringungen
 
