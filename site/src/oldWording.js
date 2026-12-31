@@ -25,7 +25,7 @@ export const HEADINGS = 'h2,h3,h4,h5,h6';
 
 /** The headings of the law in the page, or null when the page isn't the one that the history was made from. */
 export function headingsOf(history) {
-  const text = document.querySelector('article .markdown');
+  const text = document.getElementById('page-text') ?? document.querySelector('article .markdown'); // regulations: TextPage.jsx
   const all = text ? [...text.querySelectorAll(HEADINGS)].filter(h => h.parentElement === text) : [];
   return all.length >= history.headings ? all : null;
 }
