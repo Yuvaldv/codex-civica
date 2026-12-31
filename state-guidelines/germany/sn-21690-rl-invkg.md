@@ -25,7 +25,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **b)** der Bund-Länder-Vereinbarung zur Durchführung des [Investitionsgesetzes Kohleregionen](https://www.revosax.sachsen.de/federal_laws/1072/redirect) (BLV-[InvKG](https://www.revosax.sachsen.de/federal_laws/1072/redirect)) vom 27. August 2020 in der jeweils geltenden Fassung,
   - **c)** des von der Staatsregierung beschlossenen Handlungsprogramms zur Umsetzung des Strukturstärkungsgesetzes des Bundes in den sächsischen Braunkohlerevieren einschließlich der hierzu erlassenen Nachträge in der jeweils geltenden Fassung,
   - **d)** von §§ 23, 44 und 44 a der [Sächsischen Haushaltsordnung](https://www.revosax.sachsen.de/vorschrift/4270#p23) in der Fassung der Bekanntmachung vom 10. April 2001 (SächsGVBl. S. 153), die zuletzt durch Artikel 1 des Gesetzes vom 27. Juni 2025 (SächsGVBl. S. 285) geändert worden ist in der jeweils geltenden Fassung,
-  - **e)** den dazu erlassenen [Verwaltungsvorschriften des Sächsischen Staatsministeriums der Finanzen zur Sächsischen Haushaltsordnung](https://www.revosax.sachsen.de/vorschrift/21484) vom 11. Dezember 2025 (SächsABl. SDr. 2026 S. S 230), in den jeweils geltenden Fassungen,
+  - **e)** den dazu erlassenen [Verwaltungsvorschriften des Sächsischen Staatsministeriums der Finanzen zur Sächsischen Haushaltsordnung](./sn-21484-vwv-saeho.md) vom 11. Dezember 2025 (SächsABl. SDr. 2026 S. S 230), in den jeweils geltenden Fassungen,
   - **f)** nach Maßgabe dieser Richtlinie und
   - **g)** der beihilferechtlichen Bestimmungen gemäß Anlage,
     - Zuwendungen für Investitionen (Projekte), die der Bewältigung des Strukturwandels und der Sicherung der Beschäftigung im Zuge des Ausstiegs aus dem Braunkohleabbau und der Verstromung von Braunkohle dienen.

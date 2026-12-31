@@ -93,7 +93,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 8 Änderung des Sächsischen Hinterlegungsgesetzes
 
-- In § 32 des [Sächsischen Hinterlegungsgesetzes](https://www.revosax.sachsen.de/vorschrift/11414 ) vom 11. Juni 2010 (SächsGVBl. S. 154) wird die Angabe „Teils 7“ durch die Angabe „Teils 9“ ersetzt.
+- In § 32 des [Sächsischen Hinterlegungsgesetzes](./sn-11414-saechsisches-hinterlegungsgesetz.md) vom 11. Juni 2010 (SächsGVBl. S. 154) wird die Angabe „Teils 7“ durch die Angabe „Teils 9“ ersetzt.
 
 ### Artikel 9 Änderung des Sächsischen Justizgesetzes
 

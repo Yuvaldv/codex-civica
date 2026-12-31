@@ -143,88 +143,103 @@ const say = (text, values) => text.replace(/\{(\w+)\}/g, (_, name) => values[nam
 
 // ─── The plugin ─────────────────────────────────────────────────────────────
 
-module.exports = function textPages({siteConfig, baseUrl}) {
+// The pages are written by `node scripts/text-pages.js` (postbuild), when Docusaurus has ended: it holds more
+// than 10 GB until then, and both together do not fit in the 16 GB of a build machine.
+const HANDOVER = path.resolve(__dirname, '../.docusaurus/text-pages.json');
+
+module.exports = function textPages({siteConfig: {title, url}, baseUrl}) {
   return {
     name: 'text-pages',
-    async postBuild({outDir}) {
-      const toHtml = await markdown();
-      for (const {name: collection, folder, files, country, describe, editText, takeRemarks, values, sameAs = {}, ...about} of COLLECTIONS) {
-        const day = dayIn(country);
-        const {lists} = require('./generate-law-index');
-        const names = new Map(lists(country).laws.map(({id, name}) => [id, name]));
-        const homes = country.ready && !country.noindex ? require('./groups').homesOf(country, collection) : new Map();
-        const {indexLabel} = country.collections[collection];
-        const texts = idsIn(files).map(id => {
-          const {data, content} = matter(fs.readFileSync(path.join(ROOT, files, `${id}.md`), 'utf8'));
-          return {id, data, content, law: describe(data, content)};
-        });
-        const titles = titlesOf(texts.filter(({id, data}) => !data.missing_text && !sameAs[id]).map(text => ({...text, name: text.law.name})), about, new Set(names.values()));
-        const mouldFile = path.join(outDir, folder, ':id.html');
-        // The minifier takes the quotes off a value without spaces, as a mark is; what comes in its place needs them.
-        const {root, pieces} = cut(fs.readFileSync(mouldFile, 'utf8').replace(/=(@@[\w.]+@@)(?=[\s>])/g, '="$1"'));
-        fs.unlinkSync(mouldFile);
-        for (const {id, data, content: whole, law} of texts) {
-          // Remarks at the end of the file that the page shows below the text.
-          const {text: content, list, count: remarksCount} = takeRemarks?.(whole) ?? {text: whole};
-          const {ended} = law;
-          const enabling = (law.enabling ?? []).filter(i => names.has(i)).map(i => ({id: i, name: names.get(i)}));
-          const text = siteLinks(toHtml(editText ? editText(content, data) : content), baseUrl, folder);
-          const blank = Object.fromEntries(['kind', 'category', 'status', 'notYet', 'temporary'].map(key => [key, null]));
-          const missing = Boolean(data.missing_text);
-          const title = titles.get(id) ?? law.name;
-          // Texts of one name are told apart in the description too.
-          const description = law.description.replace(law.name, () => title);
-          const address = `${siteConfig.url}${baseUrl}${folder}/${id}`;
-          const legislation = (about.jsonLd ?? lawJsonLd)({law: {...law, description}, frontMatter: data, id, country, url: address});
-          const home = homes.get(id) ?? null;
-          const own = `${baseUrl}${folder}/`;
-          const canonical = sameAs[id] ? `${siteConfig.url}${own}${sameAs[id]}` : null;
-          const trail = [{name: siteConfig.title, path: baseUrl}, {name: indexLabel, path: `${baseUrl}${folder}`}, ...(home ? [home] : []), {name: law.name, path: own + id}];
-          const pageValues = {
-            ...blank, ...law, missing, found: !missing, id, enabling, enabled: enabling.length > 0,
-            endedLabel: ended?.label, endedOn: ended?.on, endedDay: day(ended?.on),
-            endedNote: ended?.note ?? '', unchecked: !ended,
-            repealed: ended?.kind === 'repealed', lapsed: ended?.kind === 'expired' && !ended.on,
-            startsOn: day(law.notYet?.from), partly: law.notYet?.partly,
-            temporaryOnly: law.temporary && !ended,
-            sourceUrl: data.source_url, sourceName: data.source_name, revision: data.source_revision ?? null,
-            licence: data.source_licence ?? null, licenceUrl: country.licenceUrl ?? null,
-            updatedOn: day(data.source_revised_at),
-            consolidated: data.text_version === 'consolidated',
-            ...values?.(data, id, content),
-            remarks: list ? siteLinks(toHtml(list), baseUrl, folder) : null, remarksCount,
-            restPath: null,
-            html: closeGaps(pieces.notYet ? futureNotes(text, fill(pieces.notYet, {})) : text),
-            title: withSite(title, siteConfig.title), home, homeName: home?.name ?? null, homePath: home?.path ?? null,
-            data: inScript({id, name: law.name, title, description, jsonLd: legislation, ...(home && {home}), ...(canonical && {canonical})}),
-            crumbs: inScript(breadcrumbs(siteConfig.url, trail)),
-            description, jsonLd: inScript(legislation),
-          };
-          let page = canonical ? fill(root, pageValues).replace(/(<link\b[^>]*rel="?canonical"? href=)(?:"[^"]*"|[^\s>]+)/, `$1"${canonical}"`) : fill(root, pageValues);
-          const words = require(`../src/words/${country.lang}.json`).longText;
-          const rest = !country.noindex && restOf(page, pageValues.html, {name: law.name, address: own + id, words});
-          if (rest) {
-            const second = `${id}-2`;
-            if (fs.existsSync(path.join(ROOT, files, `${second}.md`))) throw new Error(`text-pages: ${second} is a text of its own`);
-            const restTitle = say(words.restTitle, {name: title});
-            const about = say(words.restDescription, {name: law.name});
-            page = fill(root, {...pageValues, restPath: own + second});
-            fs.writeFileSync(path.join(outDir, folder, `${second}.html`), fill(root, {
-              ...pageValues, id: second, html: rest, title: withSite(restTitle, siteConfig.title), description: about,
-              data: inScript({id: second, name: law.name, title: restTitle, description: about, jsonLd: legislation, ...(home && {home})}),
-              crumbs: inScript(breadcrumbs(siteConfig.url, [...trail, {name: restTitle, path: own + second}])),
-            }).replace(NOT_SEARCHED, ''));
-          }
-          // A page that only says that the text is missing is kept from search engines and from the search here.
-          fs.writeFileSync(path.join(outDir, folder, `${id}.html`), missing
-            ? page.replace('</head>', '<meta name="robots" content="noindex"></head>').replace(NOT_SEARCHED, '') : page);
-        }
-      }
+    postBuild({outDir}) {
+      fs.writeFileSync(HANDOVER, JSON.stringify({siteConfig: {title, url}, baseUrl, outDir}));
     },
   };
 };
+
+async function writePages({siteConfig, baseUrl, outDir}) {
+  const toHtml = await markdown();
+  for (const {name: collection, folder, files, country, describe, editText, takeRemarks, values, sameAs = {}, ...about} of COLLECTIONS) {
+    const day = dayIn(country);
+    const {lists} = require('./generate-law-index');
+    const names = new Map(lists(country).laws.map(({id, name}) => [id, name]));
+    const homes = country.ready && !country.noindex ? require('./groups').homesOf(country, collection) : new Map();
+    const {indexLabel} = country.collections[collection];
+    const texts = idsIn(files).map(id => {
+      const {data, content} = matter(fs.readFileSync(path.join(ROOT, files, `${id}.md`), 'utf8'));
+      return {id, data, content, law: describe(data, content)};
+    });
+    const titles = titlesOf(texts.filter(({id, data}) => !data.missing_text && !sameAs[id]).map(text => ({...text, name: text.law.name})), about, new Set(names.values()));
+    const mouldFile = path.join(outDir, folder, ':id.html');
+    // The minifier takes the quotes off a value without spaces, as a mark is; what comes in its place needs them.
+    const {root, pieces} = cut(fs.readFileSync(mouldFile, 'utf8').replace(/=(@@[\w.]+@@)(?=[\s>])/g, '="$1"'));
+    fs.unlinkSync(mouldFile);
+    for (const {id, data, content: whole, law} of texts) {
+      // Remarks at the end of the file that the page shows below the text.
+      const {text: content, list, count: remarksCount} = takeRemarks?.(whole) ?? {text: whole};
+      const {ended} = law;
+      const enabling = (law.enabling ?? []).filter(i => names.has(i)).map(i => ({id: i, name: names.get(i)}));
+      const text = siteLinks(toHtml(editText ? editText(content, data) : content), baseUrl, folder);
+      const blank = Object.fromEntries(['kind', 'category', 'status', 'notYet', 'temporary'].map(key => [key, null]));
+      const missing = Boolean(data.missing_text);
+      const title = titles.get(id) ?? law.name;
+      // Texts of one name are told apart in the description too.
+      const description = law.description.replace(law.name, () => title);
+      const address = `${siteConfig.url}${baseUrl}${folder}/${id}`;
+      const legislation = (about.jsonLd ?? lawJsonLd)({law: {...law, description}, frontMatter: data, id, country, url: address});
+      const home = homes.get(id) ?? null;
+      const own = `${baseUrl}${folder}/`;
+      const canonical = sameAs[id] ? `${siteConfig.url}${own}${sameAs[id]}` : null;
+      const trail = [{name: siteConfig.title, path: baseUrl}, {name: indexLabel, path: `${baseUrl}${folder}`}, ...(home ? [home] : []), {name: law.name, path: own + id}];
+      const pageValues = {
+        ...blank, ...law, missing, found: !missing, id, enabling, enabled: enabling.length > 0,
+        endedLabel: ended?.label, endedOn: ended?.on, endedDay: day(ended?.on),
+        endedNote: ended?.note ?? '', unchecked: !ended,
+        repealed: ended?.kind === 'repealed', lapsed: ended?.kind === 'expired' && !ended.on,
+        startsOn: day(law.notYet?.from), partly: law.notYet?.partly,
+        temporaryOnly: law.temporary && !ended,
+        sourceUrl: data.source_url, sourceName: data.source_name, revision: data.source_revision ?? null,
+        licence: data.source_licence ?? null, licenceUrl: country.licenceUrl ?? null,
+        updatedOn: day(data.source_revised_at),
+        consolidated: data.text_version === 'consolidated',
+        ...values?.(data, id, content),
+        remarks: list ? siteLinks(toHtml(list), baseUrl, folder) : null, remarksCount,
+        restPath: null,
+        html: closeGaps(pieces.notYet ? futureNotes(text, fill(pieces.notYet, {})) : text),
+        title: withSite(title, siteConfig.title), home, homeName: home?.name ?? null, homePath: home?.path ?? null,
+        data: inScript({id, name: law.name, title, description, jsonLd: legislation, ...(home && {home}), ...(canonical && {canonical})}),
+        crumbs: inScript(breadcrumbs(siteConfig.url, trail)),
+        description, jsonLd: inScript(legislation),
+      };
+      let page = canonical ? fill(root, pageValues).replace(/(<link\b[^>]*rel="?canonical"? href=)(?:"[^"]*"|[^\s>]+)/, `$1"${canonical}"`) : fill(root, pageValues);
+      const words = require(`../src/words/${country.lang}.json`).longText;
+      const rest = !country.noindex && restOf(page, pageValues.html, {name: law.name, address: own + id, words});
+      if (rest) {
+        const second = `${id}-2`;
+        if (fs.existsSync(path.join(ROOT, files, `${second}.md`))) throw new Error(`text-pages: ${second} is a text of its own`);
+        const restTitle = say(words.restTitle, {name: title});
+        const about = say(words.restDescription, {name: law.name});
+        page = fill(root, {...pageValues, restPath: own + second});
+        fs.writeFileSync(path.join(outDir, folder, `${second}.html`), fill(root, {
+          ...pageValues, id: second, html: rest, title: withSite(restTitle, siteConfig.title), description: about,
+          data: inScript({id: second, name: law.name, title: restTitle, description: about, jsonLd: legislation, ...(home && {home})}),
+          crumbs: inScript(breadcrumbs(siteConfig.url, [...trail, {name: restTitle, path: own + second}])),
+        }).replace(NOT_SEARCHED, ''));
+      }
+      // A page that only says that the text is missing is kept from search engines and from the search here.
+      fs.writeFileSync(path.join(outDir, folder, `${id}.html`), missing
+        ? page.replace('</head>', '<meta name="robots" content="noindex"></head>').replace(NOT_SEARCHED, '') : page);
+    }
+  }
+}
 module.exports.COLLECTIONS = COLLECTIONS;
 module.exports.pagesOf = pagesOf;
 module.exports.cut = cut;
 module.exports.fill = fill;
 module.exports.markdown = markdown;
+
+if (require.main === module) {
+  writePages(JSON.parse(fs.readFileSync(HANDOVER, 'utf8'))).catch(error => {
+    console.error(error);
+    process.exit(1);
+  });
+}

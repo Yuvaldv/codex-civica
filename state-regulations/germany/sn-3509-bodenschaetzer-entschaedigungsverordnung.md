@@ -38,4 +38,4 @@ generated_by: "pipeline/germany/saxony.py"
 - Dresden, den 19. Dezember 1995
 - Der Staatsminister der Finanzen <br/> Prof. Dr. Georg Milbradt
   - **1** § 1 geändert durch [Verordnung vom 4. April 2016](https://www.revosax.sachsen.de/vorschrift/16886) (SächsGVBl. S. 116)
-  - **2** § 2 geändert durch [Verordnung vom 21. Februar 2002](https://www.revosax.sachsen.de/Text.link?stid=5416&jabs=a1) (SächsGVBl. S. 116), durch [Verordnung vom 4. April 2016](https://www.revosax.sachsen.de/vorschrift/16886) (SächsGVBl. S. 116) und durch [Verordnung vom 30. April 2024](https://www.revosax.sachsen.de/vorschrift/20828) (SächsGVBl. S. 471)
+  - **2** § 2 geändert durch [Verordnung vom 21. Februar 2002](../../state-treaties/germany/sn-5416-aend-abk-zlg.md) (SächsGVBl. S. 116), durch [Verordnung vom 4. April 2016](https://www.revosax.sachsen.de/vorschrift/16886) (SächsGVBl. S. 116) und durch [Verordnung vom 30. April 2024](https://www.revosax.sachsen.de/vorschrift/20828) (SächsGVBl. S. 471)

@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - Auf Grund des [Artikels 2 des Gesetzes vom 16. Dezember 2015](https://www.revosax.sachsen.de/vorschrift/16770#a2) (SächsGVBl. S. 670; 2016 S. 38) wird nachstehend der Wortlaut der Sächsischen Bauordnung in der seit 1. Januar 2016 geltenden Fassung bekannt gemacht. Die Neufassung berücksichtigt:
   - **1.** den teils am 26. Juni 2004, teils am 1. Oktober 2004 und teils am 1. Juli 2005 in Kraft getretenen Artikel 1 des Gesetzes vom 28. Mai 2004(SächsGVBl. S. 200),
-  - **2.** den am 1. August 2008 in Kraft getretenen [Artikel 8 des Gesetzes vom 29. Januar 2008](https://www.revosax.sachsen.de/vorschrift/9824) (SächsGVBl. S. 102),
+  - **2.** den am 1. August 2008 in Kraft getretenen [Artikel 8 des Gesetzes vom 29. Januar 2008](../../state-laws/germany/sn-9824-g-zur-neugliederung-des-gebietes-der-landkreise-und-aend-anderer.md) (SächsGVBl. S. 102),
   - **3.** den am 28. Dezember 2009 in Kraft getretenen [Artikel 2 des Gesetzes vom 13. August 2009](../../state-laws/germany/sn-10904-saechsisches-dienstleistungsrichtliniengesetz.md) (SächsGVBl. S. 438),
   - **4.** den am 5. Juni 2010 in Kraft getretenen [Artikel 2 Absatz 8 des Gesetzes vom 19. Mai 2010](https://www.revosax.sachsen.de/vorschrift/11376) (SächsGVBl. S. 142),
   - **5.** das am 29. Oktober 2011 in Kraft getretene [Gesetz vom 4. Oktober 2011](https://www.revosax.sachsen.de/vorschrift/12109) (SächsGVBl. S. 377),

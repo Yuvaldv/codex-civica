@@ -32,7 +32,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **1.2.2** §§ 23, 44 und 44a der [Sächsischen Haushaltsordnung](https://www.revosax.sachsen.de/vorschrift/4270#p23) in der Fassung der Bekanntmachung vom 10. April 2001 (SächsGVBl. S. 153), die zuletzt durch Artikel 1 des Gesetzes vom 27. Juni 2025 (SächsGVBl. S. 285) geändert worden ist, in der jeweils geltenden Fassung,
 
-- **1.2.3** der hierzu erlassenen [Verwaltungsvorschriften des Sächsischen Staatsministeriums der Finanzen zur Sächsischen Haushaltsordnung](https://www.revosax.sachsen.de/vorschrift/21484) vom 11. Dezember 2025 (SächsABl. SDr. 2026 S. S 230), in der jeweils geltenden Fassung,
+- **1.2.3** der hierzu erlassenen [Verwaltungsvorschriften des Sächsischen Staatsministeriums der Finanzen zur Sächsischen Haushaltsordnung](./sn-21484-vwv-saeho.md) vom 11. Dezember 2025 (SächsABl. SDr. 2026 S. S 230), in der jeweils geltenden Fassung,
 
 - **1.2.4** den Bestimmungen der [Richtlinie des Sächsischen Staatsministeriums für Wirtschaft, Arbeit und Verkehr mit allgemeinen Bestimmungen zur Förderung von aus dem Europäischen Fonds für regionale Entwicklung (EFRE), dem Fonds für einen gerechten Übergang (JTF) sowie dem Europäischen Sozialfonds Plus (ESF Plus) mitfinanzierten Vorhaben in der Förderperiode 2021 bis 2027 im Freistaat Sachsen (EU-Rahmenrichtlinie)](./sn-19957-eu-rahmenrichtlinie.md) vom 9. Mai 2023 (SächsABl. S. 576), in der jeweils geltenden Fassung, soweit in dieser Förderrichtlinie keine abweichenden Regelungen getroffen werden,
 

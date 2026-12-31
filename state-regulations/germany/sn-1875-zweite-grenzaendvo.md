@@ -29,6 +29,6 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 2  Inkrafttreten und Außerkrafttreten
 
-- Diese Verordnung tritt mit Wirkung vom 30. April 1994 in Kraft; zugleich treten § 1 Nr. 23 und 25 sowie die Anlagen 22 und 23 der Verordnung des Sächsischen Staatsministeriums des Innern zur Änderung von Gemeindegrenzen ([GrenzÄndVO](https://www.revosax.sachsen.de/vorschrift/9515)) vom 20. April 1994 (SächsGVBl. S. 705, ber. S. 1238) außer Kraft.
+- Diese Verordnung tritt mit Wirkung vom 30. April 1994 in Kraft; zugleich treten § 1 Nr. 23 und 25 sowie die Anlagen 22 und 23 der Verordnung des Sächsischen Staatsministeriums des Innern zur Änderung von Gemeindegrenzen ([GrenzÄndVO](./sn-9515-grenzaendvo.md)) vom 20. April 1994 (SächsGVBl. S. 705, ber. S. 1238) außer Kraft.
 - Dresden, den 8. Januar 1998
 - Der Staatsminister des Innern <br/> Klaus Hardrath

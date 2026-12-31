@@ -26,7 +26,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **2.** Rechtsgrundlagen: <br/> Die Zuwendungen werden nach Maßgabe und unter Einhaltung der Voraussetzungen der folgenden Bestimmungen oder deren Nachfolgebestimmungen in der jeweils geltenden Fassung gewährt:
   - **–** §§ 23, 44 und 44a der [Sächsischen Haushaltsordnung](https://www.revosax.sachsen.de/vorschrift/4270#p23) in der Fassung der Bekanntmachung vom 10. April 2001 (SächsGVBl. S. 153), die zuletzt durch Artikel 1 des Gesetzes vom 27. Juni 2025 (SächsGVBl. S. 285) geändert worden ist;
-  - **–** [Verwaltungsvorschriften des Sächsischen Staatsministeriums der Finanzen zur Sächsischen Haushaltsordnung](https://www.revosax.sachsen.de/vorschrift/21484) vom 11. Dezember 2025 (SächsABl. SDr. 2026 S. S 230).
+  - **–** [Verwaltungsvorschriften des Sächsischen Staatsministeriums der Finanzen zur Sächsischen Haushaltsordnung](./sn-21484-vwv-saeho.md) vom 11. Dezember 2025 (SächsABl. SDr. 2026 S. S 230).
 
 - **3.** Ein Anspruch des Antragsstellers auf die Gewährung der Zuwendung besteht nicht. Vielmehr entscheidet die Bewilligungsstelle auf Grund ihres pflichtgemäßen Ermessens im Rahmen der verfügbaren Haushaltsmittel.
 

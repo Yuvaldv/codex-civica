@@ -143,7 +143,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **1.** Die Zuwendungen werden im Rahmen einer Projektförderung als Anteilfinanzierung in Form eines Zuschusses für Vorhaben gemäß Ziffer II gewährt.
 
-- **2.** Kosten im Sinne dieser Richtlinie sind Ausgaben im Sinne der [Verwaltungsvorschriften zu § 44 der Sächsischen Haushaltsordnung](https://www.revosax.sachsen.de/vorschrift/21484).
+- **2.** Kosten im Sinne dieser Richtlinie sind Ausgaben im Sinne der [Verwaltungsvorschriften zu § 44 der Sächsischen Haushaltsordnung](./sn-21484-vwv-saeho.md).
 
 - **3.** Förderfähig sind Kosten dann, wenn sie zur Durchführung des Vorhabens notwendig sind. Investitionshilfen können in Form von sachkapitalbezogenen oder lohnkostenbezogenen Zuschüssen gewährt werden.
 

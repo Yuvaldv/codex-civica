@@ -208,40 +208,40 @@ generated_by: "pipeline/germany/saxony.py"
 
 - **1** Überschrift geändert durch [Artikel 4 der Verordnung vom 2. März 2012](https://www.revosax.sachsen.de/Text.link?stid=15154&jabs=a4) (SächsGVBl. S. 163, 164) und durch [Artikel 1 der Verordnung vom 17. September 2026](https://www.revosax.sachsen.de/vorschrift/21684#a1) (SächsGVBl. S. 352)
 
-- **2** Inhaltsübersicht geändert durch [Artikel 6 der Verordnung vom 4. Dezember 2001](https://www.revosax.sachsen.de/Text.link?stid=4019&jabs=a6) (SächsGVBl. 2002 S. 178) und durch [Verordnung vom 9. September 2004](https://www.revosax.sachsen.de/Text.link?stid=4976) (SächsGVBl. S. 469)
+- **2** Inhaltsübersicht geändert durch [Artikel 6 der Verordnung vom 4. Dezember 2001](https://www.revosax.sachsen.de/Text.link?stid=4019&jabs=a6) (SächsGVBl. 2002 S. 178) und durch [Verordnung vom 9. September 2004](./sn-4976-aend-vo-zonierung-naturpark-erzgebirge-vogtland-marienberg.md) (SächsGVBl. S. 469)
 
-- **3** § 1 geändert durch [Verordnung vom 9. September 2004](https://www.revosax.sachsen.de/Text.link?stid=4976) (SächsGVBl. S. 469)
+- **3** § 1 geändert durch [Verordnung vom 9. September 2004](./sn-4976-aend-vo-zonierung-naturpark-erzgebirge-vogtland-marienberg.md) (SächsGVBl. S. 469)
 
-- **4** § 2 geändert durch [Verordnung vom 9. September 2004](https://www.revosax.sachsen.de/Text.link?stid=4976) (SächsGVBl. S. 469), durch [Verordnung vom 2. Februar 2009](../../state-guidelines/germany/sn-12826-vwv-zumutbarkeit-des-denkmalerhalts.md) (SächsGVBl. S. 94), durch [Artikel 4 der Verordnung vom 2. März 2012](https://www.revosax.sachsen.de/Text.link?stid=15154&jabs=a4) (SächsGVBl. S. 163, 164) und durch [Artikel 1 der Verordnung vom 17. September 2026](https://www.revosax.sachsen.de/vorschrift/21684#a1) (SächsGVBl. S. 352)
+- **4** § 2 geändert durch [Verordnung vom 9. September 2004](./sn-4976-aend-vo-zonierung-naturpark-erzgebirge-vogtland-marienberg.md) (SächsGVBl. S. 469), durch [Verordnung vom 2. Februar 2009](../../state-guidelines/germany/sn-12826-vwv-zumutbarkeit-des-denkmalerhalts.md) (SächsGVBl. S. 94), durch [Artikel 4 der Verordnung vom 2. März 2012](https://www.revosax.sachsen.de/Text.link?stid=15154&jabs=a4) (SächsGVBl. S. 163, 164) und durch [Artikel 1 der Verordnung vom 17. September 2026](https://www.revosax.sachsen.de/vorschrift/21684#a1) (SächsGVBl. S. 352)
 
-- **5** § 3 geändert durch [Verordnung vom 9. September 2004](https://www.revosax.sachsen.de/Text.link?stid=4976) (SächsGVBl. S. 469)
+- **5** § 3 geändert durch [Verordnung vom 9. September 2004](./sn-4976-aend-vo-zonierung-naturpark-erzgebirge-vogtland-marienberg.md) (SächsGVBl. S. 469)
 
-- **6** § 4 geändert durch [Verordnung vom 9. September 2004](https://www.revosax.sachsen.de/Text.link?stid=4976) (SächsGVBl. S. 469), durch [Artikel 4 der Verordnung vom 2. März 2012](https://www.revosax.sachsen.de/Text.link?stid=15154&jabs=a4) (SächsGVBl. S. 163, 164) und durch [Artikel 1 der Verordnung vom 17. September 2026](https://www.revosax.sachsen.de/vorschrift/21684#a1) (SächsGVBl. S. 352)
+- **6** § 4 geändert durch [Verordnung vom 9. September 2004](./sn-4976-aend-vo-zonierung-naturpark-erzgebirge-vogtland-marienberg.md) (SächsGVBl. S. 469), durch [Artikel 4 der Verordnung vom 2. März 2012](https://www.revosax.sachsen.de/Text.link?stid=15154&jabs=a4) (SächsGVBl. S. 163, 164) und durch [Artikel 1 der Verordnung vom 17. September 2026](https://www.revosax.sachsen.de/vorschrift/21684#a1) (SächsGVBl. S. 352)
 
-- **7** § 5 geändert durch [Verordnung vom 9. September 2004](https://www.revosax.sachsen.de/Text.link?stid=4976) (SächsGVBl. S. 469), durch [Verordnung vom 2. Februar 2009](../../state-guidelines/germany/sn-12826-vwv-zumutbarkeit-des-denkmalerhalts.md) (SächsGVBl. S. 94), durch [Artikel 4 der Verordnung vom 2. März 2012](https://www.revosax.sachsen.de/Text.link?stid=15154&jabs=a4) (SächsGVBl. S. 163, 164) und durch [Artikel 1 der Verordnung vom 17. September 2026](https://www.revosax.sachsen.de/vorschrift/21684#a1) (SächsGVBl. S. 352)
+- **7** § 5 geändert durch [Verordnung vom 9. September 2004](./sn-4976-aend-vo-zonierung-naturpark-erzgebirge-vogtland-marienberg.md) (SächsGVBl. S. 469), durch [Verordnung vom 2. Februar 2009](../../state-guidelines/germany/sn-12826-vwv-zumutbarkeit-des-denkmalerhalts.md) (SächsGVBl. S. 94), durch [Artikel 4 der Verordnung vom 2. März 2012](https://www.revosax.sachsen.de/Text.link?stid=15154&jabs=a4) (SächsGVBl. S. 163, 164) und durch [Artikel 1 der Verordnung vom 17. September 2026](https://www.revosax.sachsen.de/vorschrift/21684#a1) (SächsGVBl. S. 352)
 
-- **8** § 6 geändert durch [Verordnung vom 9. September 2004](https://www.revosax.sachsen.de/Text.link?stid=4976) (SächsGVBl. S. 469), durch [Verordnung vom 2. Februar 2009](../../state-guidelines/germany/sn-12826-vwv-zumutbarkeit-des-denkmalerhalts.md) (SächsGVBl. S. 94) und durch [Artikel 4 der Verordnung vom 2. März 2012](https://www.revosax.sachsen.de/Text.link?stid=15154&jabs=a4) (SächsGVBl. S. 163, 164)
+- **8** § 6 geändert durch [Verordnung vom 9. September 2004](./sn-4976-aend-vo-zonierung-naturpark-erzgebirge-vogtland-marienberg.md) (SächsGVBl. S. 469), durch [Verordnung vom 2. Februar 2009](../../state-guidelines/germany/sn-12826-vwv-zumutbarkeit-des-denkmalerhalts.md) (SächsGVBl. S. 94) und durch [Artikel 4 der Verordnung vom 2. März 2012](https://www.revosax.sachsen.de/Text.link?stid=15154&jabs=a4) (SächsGVBl. S. 163, 164)
 
-- **9** Überschrift 2. Abschnitt geändert durch [Verordnung vom 9. September 2004](https://www.revosax.sachsen.de/Text.link?stid=4976) (SächsGVBl. S. 469)
+- **9** Überschrift 2. Abschnitt geändert durch [Verordnung vom 9. September 2004](./sn-4976-aend-vo-zonierung-naturpark-erzgebirge-vogtland-marienberg.md) (SächsGVBl. S. 469)
 
-- **10** § 7 geändert durch [Verordnung vom 9. September 2004](https://www.revosax.sachsen.de/Text.link?stid=4976) (SächsGVBl. S. 469)
+- **10** § 7 geändert durch [Verordnung vom 9. September 2004](./sn-4976-aend-vo-zonierung-naturpark-erzgebirge-vogtland-marienberg.md) (SächsGVBl. S. 469)
 
 - **11** § 8 geändert durch [Artikel 1 der Verordnung vom 17. September 2026](https://www.revosax.sachsen.de/vorschrift/21684#a1) (SächsGVBl. S. 352)
 
-- **12** § 9 neu gefasst durch [Verordnung vom 9. September 2004](https://www.revosax.sachsen.de/Text.link?stid=4976) (SächsGVBl. S. 469)
+- **12** § 9 neu gefasst durch [Verordnung vom 9. September 2004](./sn-4976-aend-vo-zonierung-naturpark-erzgebirge-vogtland-marienberg.md) (SächsGVBl. S. 469)
 
-- **13** § 10 geändert durch [Verordnung vom 9. September 2004](https://www.revosax.sachsen.de/Text.link?stid=4976) (SächsGVBl. S. 469) und durch [Artikel 1 der Verordnung vom 17. September 2026](https://www.revosax.sachsen.de/vorschrift/21684#a1) (SächsGVBl. S. 352)
+- **13** § 10 geändert durch [Verordnung vom 9. September 2004](./sn-4976-aend-vo-zonierung-naturpark-erzgebirge-vogtland-marienberg.md) (SächsGVBl. S. 469) und durch [Artikel 1 der Verordnung vom 17. September 2026](https://www.revosax.sachsen.de/vorschrift/21684#a1) (SächsGVBl. S. 352)
 
-- **14** § 11 geändert durch [Verordnung vom 9. September 2004](https://www.revosax.sachsen.de/Text.link?stid=4976) (SächsGVBl. S. 469), durch [Artikel 4 der Verordnung vom 2. März 2012](https://www.revosax.sachsen.de/Text.link?stid=15154&jabs=a4) (SächsGVBl. S. 163, 164) und durch [Artikel 1 der Verordnung vom 17. September 2026](https://www.revosax.sachsen.de/vorschrift/21684#a1) (SächsGVBl. S. 352)
+- **14** § 11 geändert durch [Verordnung vom 9. September 2004](./sn-4976-aend-vo-zonierung-naturpark-erzgebirge-vogtland-marienberg.md) (SächsGVBl. S. 469), durch [Artikel 4 der Verordnung vom 2. März 2012](https://www.revosax.sachsen.de/Text.link?stid=15154&jabs=a4) (SächsGVBl. S. 163, 164) und durch [Artikel 1 der Verordnung vom 17. September 2026](https://www.revosax.sachsen.de/vorschrift/21684#a1) (SächsGVBl. S. 352)
 
-- **15** § 12 geändert durch [Verordnung vom 9. September 2004](https://www.revosax.sachsen.de/Text.link?stid=4976) (SächsGVBl. S. 469), durch [Artikel 4 der Verordnung vom 2. März 2012](https://www.revosax.sachsen.de/Text.link?stid=15154&jabs=a4) (SächsGVBl. S. 163, 164) und durch [Artikel 1 der Verordnung vom 17. September 2026](https://www.revosax.sachsen.de/vorschrift/21684#a1) (SächsGVBl. S. 352)
+- **15** § 12 geändert durch [Verordnung vom 9. September 2004](./sn-4976-aend-vo-zonierung-naturpark-erzgebirge-vogtland-marienberg.md) (SächsGVBl. S. 469), durch [Artikel 4 der Verordnung vom 2. März 2012](https://www.revosax.sachsen.de/Text.link?stid=15154&jabs=a4) (SächsGVBl. S. 163, 164) und durch [Artikel 1 der Verordnung vom 17. September 2026](https://www.revosax.sachsen.de/vorschrift/21684#a1) (SächsGVBl. S. 352)
 
 - **16** § 14 neu gefasst durch [Artikel 1 der Verordnung vom 17. September 2026](https://www.revosax.sachsen.de/vorschrift/21684#a1) (SächsGVBl. S. 352)
 
-- **17** § 15 aufgehoben durch [Verordnung vom 9. September 2004](https://www.revosax.sachsen.de/Text.link?stid=4976) (SächsGVBl. S. 469)
+- **17** § 15 aufgehoben durch [Verordnung vom 9. September 2004](./sn-4976-aend-vo-zonierung-naturpark-erzgebirge-vogtland-marienberg.md) (SächsGVBl. S. 469)
 
 - **18** § 16 aufgehoben durch [Artikel 6 der Verordnung vom 4. Dezember 2001](https://www.revosax.sachsen.de/Text.link?stid=4019&jabs=a6) (SächsGVBl. 2002 S. 178)
 
-- **19** Anlage (ursprüngl. Anl. 1) neu gefasst durch [Verordnung vom 9. September 2004](https://www.revosax.sachsen.de/Text.link?stid=4976) (SächsGVBl. S. 469) und geändert durch [Artikel 1 der Verordnung vom 17. September 2026](https://www.revosax.sachsen.de/vorschrift/21684#a1) (SächsGVBl. S. 352)
+- **19** Anlage (ursprüngl. Anl. 1) neu gefasst durch [Verordnung vom 9. September 2004](./sn-4976-aend-vo-zonierung-naturpark-erzgebirge-vogtland-marienberg.md) (SächsGVBl. S. 469) und geändert durch [Artikel 1 der Verordnung vom 17. September 2026](https://www.revosax.sachsen.de/vorschrift/21684#a1) (SächsGVBl. S. 352)
 
 - **20** Anlage 2 aufgehoben durch [Artikel 1 der Verordnung vom 17. September 2026](https://www.revosax.sachsen.de/vorschrift/21684#a1) (SächsGVBl. S. 352)

@@ -51,7 +51,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 7  In-Kraft-Treten und Außer-Kraft-Treten
 
-- Dieses Gesetz tritt am 1. Juli 2002 in Kraft. Gleichzeitig treten die Artikel 7 bis 9 des [Ersten Gesetzes zur Euro-bedingten Änderung des sächsischen Landesrechts](https://www.revosax.sachsen.de/Text.link?stid=5367) vom 19. Oktober 1998 (SächsGVBl. S. 505), das durch Artikel 6 des Gesetzes vom 25. Juni 1999 (SächsGVBl. S. 398, 399) geändert worden ist, außer Kraft.
+- Dieses Gesetz tritt am 1. Juli 2002 in Kraft. Gleichzeitig treten die Artikel 7 bis 9 des [Ersten Gesetzes zur Euro-bedingten Änderung des sächsischen Landesrechts](../../state-treaties/germany/sn-5367-stv-brandenburg-sachsen-aenderung-der-gemeinsamen-landesgrenze.md) vom 19. Oktober 1998 (SächsGVBl. S. 505), das durch Artikel 6 des Gesetzes vom 25. Juni 1999 (SächsGVBl. S. 398, 399) geändert worden ist, außer Kraft.
 - Das vorstehende Gesetz wird hiermit ausgefertigt und ist zu verkünden.
 - Dresden, den 28. Juni 2002
 - Der Landtagspräsident <br/> Erich Iltgen
