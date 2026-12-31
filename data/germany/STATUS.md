@@ -21,6 +21,12 @@
 - About 200 treaties that are printed in several languages still have some lines in English or French; nothing German is lost by that.
 - `regulations/germany/elektrostoffv.md` has the head of a page in its text. It stands so in the source of the government.
 
+- Seven treaties have the head of a page once or twice in the text, misread in a way no rule catches: `bgbl2-1952-4-1`, `-1960-13-1`,
+  `-1987-3-11`, `-1990-3-4`, `-1990-44-2`, `-1991-34-14`, `-1996-41-15`.
+
+## Last checks (31 December 2026)
+Tests, full build and `check_site.py` passed: 532,159 links, none broken, every German page noindex. 245 pages were opened at 1280 and 375 pixels.
+
 ## Next steps
 1. The owner decides about publishing.
 2. State laws of all 16 states: report on the sources and their terms and a sample first. Then municipal laws.
