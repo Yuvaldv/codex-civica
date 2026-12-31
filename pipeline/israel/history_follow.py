@@ -110,25 +110,30 @@ def acts(law: str, content: str) -> tuple[dict[str, str], dict[str, Act]]:
         entries = openlaw.parse_history(re.sub(r"<!--.*?-->", "", m[1], flags=re.S)) if m else []
     except openlaw.Unsupported:
         return {}, {}
-    year = ""
+    year, series = "", 'ס"ח'
     for a in entries:
-        gazette = a.citation.startswith('ק"ת') or (a.title or "").startswith("צו ")
+        if m := re.match(r'(ס"ח|ק"ת|י"פ|ע"ר|דמ"י|ח"א)', a.citation.strip()):
+            series = m[1]  # the series is named once, and holds for what follows
+        gazette = series != 'ס"ח' or (a.title or "").startswith("צו ")
         if y := re.search(r"תש[א-ת\"״”]+", a.citation):
             year = plain_year(y[0])
         pages = re.findall(r"(?<![\d-])(\d+)(?![\d-])", re.sub(r"תש\S*", "", a.citation))
-        if not year or not pages:
+        if not year or not pages or series not in ('ס"ח', 'ק"ת'):
             continue
         number = hebrew_year(year) or 0
-        key = f"{'ק״ת ' if gazette else ''}{number}/{pages[0]}"
         record = effects().get(a.url or "", {})
         mine = (record.get("laws") or {}).get(law)
-        day = record.get("published") or (published(number, int(pages[0]), _book()) if number and not gazette else None)
-        out[key] = Act(key, a.title or "", f"{'ק״ת' if gazette else 'ס״ח'} {year[:-1]}\"{year[-1]}, {pages[0]}", a.url, day,
-                       (mine or {}).get("day") or day, (mine or {}).get("sections", {}), (mine or {}).get("unclear", []) if mine else ["?"] if number >= 5766 else [])
-        for _ in pages if not gazette else pages[:1]:
+        for page in pages:  # a list without titles names several amendments together: "תשע"ג, 35, 174, 193"
+            key = f"{'ק״ת ' if gazette else ''}{number}/{pages[0] if a.title or a.url else page}"
+            if key not in out:
+                day = record.get("published") or (published(number, int(page), _book()) if number and not gazette else None)
+                out[key] = Act(key, a.title or "", f"{'ק״ת' if gazette else 'ס״ח'} {year[:-1]}\"{year[-1]}, {page}", a.url, day,
+                               (mine or {}).get("day") or day, (mine or {}).get("sections", {}), (mine or {}).get("unclear", []) if mine else ["?"] if number >= 5766 else [])
             group = ("קת " if gazette else "") + year
             count[group] += 1
             by_citation[group + (f"-{count[group]}" if count[group] > 1 else "")] = key
+            if gazette and (a.title or a.url):
+                break
     return by_citation, out
 
 
@@ -171,6 +176,25 @@ class Law:
         for key in self.lines:
             self._before(key)
 
+    def meant(self, key: str, section: str) -> str:
+        """The amendment that a heading names by its year alone, when the year had several: the only one that touches the section."""
+        act = self.acts.get(key)
+        if not act or ":" in section or section[0] in "@#":
+            return key
+        number = section.rstrip("+")
+
+        def touches(k: str) -> bool:
+            from israel.history_undo import added
+            url = self.acts[k].url
+            if not url or not _blocks(url):
+                return False
+            what = instructions(self, k)
+            return any(i.law == self.id and (number in i.sections or i.sections == ["*"]) for i in what) or added(what, self.id, number) is not False
+        if not act.url or not _blocks(act.url) or touches(key):
+            return key
+        others = [k for k in self.acts if k != key and k.split("/")[0] == key.split("/")[0] and touches(k)]
+        return others[0] if len(others) == 1 else key
+
     def day(self, key: str, section: str) -> tuple[str | None, str]:
         """From when a change by this amendment holds in this section, and a note when that isn't certain."""
         act = self.acts.get(key)
@@ -179,14 +203,15 @@ class Law:
         number = section.split(":")[-1].rstrip("+")
         if number in act.sections:
             return act.sections[number], ""
-        return act.day or act.published, "unclear" if act.unclear else ""
+        return act.day or act.published, "unclear" if any(concerns(c, section, self, key) for c in act.unclear) else ""
 
     def _follow(self) -> None:
         before: dict[str, str] = {}
         cites_: dict[str, set[str]] = {}
+        latest = acts(self.id, self.pages[-1][1])[1]  # an older list may lack the link to the booklet
         for n, (seen, content) in enumerate(self.pages):
             by_citation, found = acts(self.id, content)
-            self.acts.update(found)
+            self.acts.update(found | {k: a for k, a in latest.items() if k in found or n == 0})
             body = units(body_of(content))
             self._renamed(before, body, cites_)
             for key in dict.fromkeys([*before, *body]):
@@ -241,6 +266,7 @@ class Law:
         line = self.lines[key]
         last = line[-1]
         days = {}
+        new = {self.meant(c, key) for c in new}
         for c in new:
             day, note = self.day(c, key)
             if day:
@@ -344,7 +370,7 @@ class Law:
         if text is None or "#" in key or key[0] == "@":
             return
         first = self.pages[0][1]
-        names = named(units(body_of(first)).get(key), acts(self.id, first)[0])
+        names = {self.meant(c, key) for c in named(units(body_of(first)).get(key), acts(self.id, first)[0])}
         steps = []
         for c in names:
             day, note = self.day(c, key)
@@ -381,6 +407,32 @@ def _booklet(url: str) -> str:
 @cache
 def _title(law: str) -> str:
     return json.loads((convert.CACHE_DIR / f"{law}.json").read_text(encoding="utf-8"))["page"]["title"]
+
+
+def concerns(clause: str, key: str, law: Law, act: str) -> bool:
+    """Whether a clause about the start of effect, whose day can't be told, may be about this section."""
+    if "תיקון הטעות" in clause:
+        return False
+    said = re.search(r"תחילת[וםןה] (?:של )?(.*?)(?:,? (?:כנוסח|כאמור|יהיה|תהיה|יהיו|ביום|בתום|במועד|לעניין|חודש|שנה|שנתיים|שלוש|ארבע|חמי?ש|שי?שה?|\d+ (?:ימים|חודשים))|$)", clause, re.S)
+    if not said or re.match(r"\W*(?:ה?חוק|תיקון|פקודה|פרק|סימן|הוראות) זה", said[1]) or "למעט" in said[1]:
+        return True
+    from israel.history_effect import sections_of
+    subject, number = said[1], key.split(":")[-1].rstrip("+")
+    if re.match(r"(?:פרט|פרטים|ה?תוספת)\b", subject):
+        return ":" in key
+    places = re.match(r"(?:הוראות |ביטול |הוספת |תיקון )?סעי(?:ף|פים) (?!קט)(.*)", subject, re.S)
+    if not places:
+        return True
+    numbers, _, of = places[1].partition(" ל")
+    found = sections_of(numbers)
+    if not found:
+        return True
+    if of:
+        other = next((i for i in effects().get(law.acts[act].url, {}).get("laws", {})
+                      if i != law.id and am.norm(of).startswith(am.norm(re.split(r",? ?ה?תש", _title(i))[0]))), None)
+        return not other and number in found
+    own = {i.own for i in instructions(law, act) if i.law == law.id and number in i.sections and i.own}
+    return not own or bool(own & set(found))
 
 
 _ITEMS: dict = {}

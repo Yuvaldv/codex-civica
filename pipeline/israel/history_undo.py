@@ -4,6 +4,7 @@ An instruction says what goes and what comes ("במקום "א" יבוא "ב"", "
 words, and its place in the new wording; if either is missing or the place is in doubt the answer is None, never a guess."""
 from __future__ import annotations
 
+import difflib
 import re
 import sys
 from dataclasses import dataclass
@@ -27,6 +28,7 @@ class Item:
     sections: list[str]  # of the law that is amended; ["*"] = in every place
     text: str
     page: int
+    own: str = ""  # the section of the booklet's law that says it
 
 
 def key_of(name: str) -> str:
@@ -57,7 +59,7 @@ def items(blocks: tuple, names: dict[str, str], sole: str | None) -> list[Item]:
     out: list[Item] = []
     law, main, section = sole, sole, []
     opened = False
-    title = ""
+    title = own = ""
     for b in blocks:
         t = clean(b["text"]).strip()
         number = b["section"]
@@ -66,6 +68,9 @@ def items(blocks: tuple, names: dict[str, str], sole: str | None) -> list[Item]:
         if _SIGNED.search(t) and len(t) < 260:
             opened = False
             continue
+        if opened and number and (re.match(r"(?:תיקון|הוספת|החלפת|ביטול) ", b["title"] or "") or
+                                  re.match(r"(?:ב(?:חוק|פקודת) |(?:ב|אחרי |במקום |לפני )סעי(?:ף|פים) \S+(?: \S+){0,4} ל(?:חוק העיקרי|פקודה))", t)):
+            opened = False  # a new instruction: the end of the quotation was lost in the scan
         if opened:
             out[-1].text += "\n" + t
             opened = not re.search(rf"[{Q}]\s*[;.,]?\s*$", t)
@@ -75,7 +80,7 @@ def items(blocks: tuple, names: dict[str, str], sole: str | None) -> list[Item]:
             opened = not re.search(rf"[{Q}]\s*[;.,]?\s*$", t)
             continue
         if number:
-            section, title = [], b["title"] or ""
+            section, title, own = [], b["title"] or "", number
         head = COMES.split(t)[0][:260]
         if m := re.match(r"\W*(?:\(\S{1,4}\)\s*)*ב?((?:חוק|פקודת|פקודה)[ :\-–־].*)", head):
             found = law_in(m[1])
@@ -100,8 +105,8 @@ def items(blocks: tuple, names: dict[str, str], sole: str | None) -> list[Item]:
             section = sections_of(re.sub(r"(?:, | ו[-–־]?| עד | או )?\([^)]{1,4}\)\d?", "", ref[1]))
         elif number and (m := re.search(r"(?:תיקון|הוספת|החלפת|ביטול) סעי(?:ף|פים) (.*)", title)):
             section = sections_of(m[1])
-        out.append(Item(law, section, t, b["page"]))
-        opened = _unquoted(t)
+        out.append(Item(law, section, t, b["page"], own))
+        opened = _unquoted(t) or bool(re.search(rf"(?:יבוא|יבואו|ייבוא):?\s*[{Q}]?(?:פרק|סימן|חלק) [^\n]{{1,90}}$", t))
         if number and title and not ref and not section and re.search("בכל מקום", head):
             out[-1].sections = ["*"]
     return out
@@ -130,7 +135,22 @@ def places(needle: str, text: str) -> list[tuple[int, int]]:
     comments = [(m.start(), m.end()) for m in re.finditer(r"<!--.*?-->|<[^>]*>|\({2,3}.*?\){2,3}", text, re.S)]
     have = [t for t in _tokens(text) if not any(a <= t[1] < b for a, b in hidden + comments)]
     n = len(want)
-    return [(have[i][1], have[i + n - 1][2]) for i in range(len(have) - n + 1) if all(have[i + j][0] == want[j] for j in range(n))]
+    found = [(have[i][1], have[i + n - 1][2]) for i in range(len(have) - n + 1) if all(have[i + j][0] == want[j] for j in range(n))]
+    return found or _nearly(want, have)
+
+
+def _nearly(want: list[str], have: list) -> list[tuple[int, int]]:
+    """A long passage with a word or two spelled in another way: one place, with the same first and last words."""
+    n = len(want)
+    if n < 10:
+        return []
+    blocks = [b for b in difflib.SequenceMatcher(None, want, [h[0] for h in have], False).get_matching_blocks() if b.size > 1]
+    if not blocks or sum(b.size for b in blocks) < .9 * n:
+        return []
+    a, z = blocks[0].b - blocks[0].a, blocks[-1].b + n - blocks[-1].a
+    if a < 0 or z > len(have) or abs(z - a - n) > .1 * n or have[a][0] != want[0] or have[z - 1][0] != want[-1]:
+        return []
+    return [(have[a][1], have[z - 1][2])]
 
 
 def _scope(text: str, path: list[str]) -> tuple[int, int] | None:
@@ -187,6 +207,8 @@ def added(all_items: list[Item], law: str, number: str) -> bool | None:
             return None  # another wording stood under this number
         m = gone or _ADDS_SECTION.search(it.text) or re.search(rf"(?:אחרי|לפני) (?:פרק|סימן|חלק|סעיף)[^:]{{0,60}}?(?:יבוא|ייבוא|יבואו):?\s*(.*)$", it.text, re.S)
         if m and re.search(rf"(?:^|[\s{Q}]){re.escape(number)}\s?\.(?!\d)", m[1]):
+            if gone and re.search(r"במקום סעי(?:ף|פים) (?!קט)", it.text[:m.start(1)]) and it.sections and not edited:
+                return True  # "in place of sections 9 and 10: 8א, 8ב, 9, 10" - 8א is new
             return None if gone or re.match("במקום", m[0]) or re.search(r"במקום (?:סעי|פרק|סימן|חלק)", it.text[:m.start(1)]) or edited else True
     return False
 
