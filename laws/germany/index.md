@@ -9,7 +9,7 @@ slug: /
 
 import CollectionIndex from '@site/src/components/CollectionIndex';
 
-Gesetze werden vom Deutschen Bundestag beschlossen, meist unter Mitwirkung des Bundesrates. Hier stehen auch ältere Gesetze, die als Bundesrecht dokumentiert sind. Landesrecht und kommunales Recht sind nicht enthalten.
+Gesetze werden vom Deutschen Bundestag beschlossen, meist unter Mitwirkung des Bundesrates. Hier stehen auch ältere Gesetze, die als Bundesrecht dokumentiert sind. Landesrecht und kommunales Recht sind nicht enthalten; zu den Portalen der 16 Länder führt die Seite [Landesrecht](/states/germany).
 
 Die Texte stammen von [Gesetze im Internet](https://www.gesetze-im-internet.de/), dem Angebot des Bundesministeriums der Justiz und für Verbraucherschutz und des Bundesamts für Justiz. Sie sind unverändert übernommen; jede Seite nennt den Stand, den die Quelle angibt, und verlinkt auf sie.
 

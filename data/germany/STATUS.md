@@ -54,6 +54,10 @@ A search result says that Bremen's portal shows its law of 1947 (`nsahndgg_br`) 
 | Bremen | www.transparenz.bremen.de | refused (403) | not read |
 | the other 11 | juris portals and recht.nrw.de | allowed by our network, but the connection is cut before any answer; the cause is not known | not read |
 
+A page for each state (`states/germany`, written by `pipeline/germany/states.py`): portal, gazette, contact and why the law is not here. The owner
+wants links for the states whose portal cannot be read or reserves rights. The gazettes and contacts come from official pages, most of them read
+through a web search only. No free gazette found for Saxony and Saxony-Anhalt. Converting Bavaria, Saxony and Brandenburg waits for the owner.
+
 Sample, not on the site: 7 texts of Bavaria (`bavaria.py`) and 6 of Saxony (`saxony.py`), every letter compared with the source, looked at
 at 1280 and 375 pixels in a preview. Brandenburg has no converter yet. To do when all are converted: shorter names for Bavaria's guidelines, whose
 titles contain the whole reference; collections of their own; pictures and annexes, which the sample did not have.

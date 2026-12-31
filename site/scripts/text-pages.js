@@ -175,7 +175,7 @@ module.exports = function textPages({siteConfig, baseUrl}) {
           // Texts of one name are told apart in the description too.
           const description = law.description.replace(law.name, () => title);
           const address = `${siteConfig.url}${baseUrl}${folder}/${id}`;
-          const legislation = lawJsonLd({law: {...law, description}, frontMatter: data, id, country, url: address});
+          const legislation = (about.jsonLd ?? lawJsonLd)({law: {...law, description}, frontMatter: data, id, country, url: address});
           const home = homes.get(id) ?? null;
           const own = `${baseUrl}${folder}/`;
           const canonical = sameAs[id] ? `${siteConfig.url}${own}${sameAs[id]}` : null;

@@ -212,7 +212,19 @@ const treaties = {
   Bottom: bottomOf('Zum Original im Bundesgesetzblatt (PDF)'),
 };
 
+// A page about a state: links and a contact, no text of a law.
+const states = {
+  Top: () => <Bubbles><Bubble>{mark('kind')}</Bubble></Bubbles>,
+  Bottom: () => (
+    <p className={styles.original}>
+      <a href={mark('sourceUrl')} target="_blank" rel="noopener noreferrer">Zum offiziellen Portal: {mark('sourceName')}</a>
+      {' '}<small>Links und Kontaktdaten zuletzt zusammengestellt am {mark('checked')}</small>
+    </p>
+  ),
+};
+
 export default {
+  states,
   guidelines,
   'extension-orders': extensionOrders,
   treaties,

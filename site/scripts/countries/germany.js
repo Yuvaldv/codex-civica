@@ -117,6 +117,21 @@ const valuesOfOther = data => ({
 
 const collection = {describe, values, sort: (a, b) => a.name.localeCompare(b.name, 'de')};
 
+// A page about a state, not a text: where its law stands and who can help. See pipeline/germany/states.py.
+const states = {
+  describe: data => ({
+    name: data.title,
+    kind: data.kind,
+    description: `${data.title}: Link zum offiziellen Portal und zum Verkündungsblatt, dazu die Stelle, die weiterhilft.`,
+  }),
+  values: data => ({checked: day(data.source_retrieved_at)}),
+  jsonLd: ({law, country, url}) => ({
+    '@context': 'https://schema.org', '@type': 'WebPage', name: law.name, description: law.description, url,
+    inLanguage: country.lang, isAccessibleForFree: true,
+  }),
+  sort: (a, b) => a.name.localeCompare(b.name, 'de'),
+};
+
 module.exports = {
   laws: {
     ...collection,
@@ -130,4 +145,5 @@ module.exports = {
   guidelines: {...collection, values: valuesOfOther, describe: data => ({...describe(data), category: data.issuer ?? 'Ohne Angabe'})},
   'extension-orders': {...collection, values: valuesOfOther},
   treaties: {...collection, values: valuesOfOther},
+  states,
 };

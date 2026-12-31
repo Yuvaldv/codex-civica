@@ -221,6 +221,34 @@
         ],
         "byName": true
       }
+    },
+    "states": {
+      "type": "state",
+      "path": "states/germany",
+      "mould": true,
+      "indexLabel": "Landesrecht",
+      "title": "Landesrecht",
+      "one": "Ein Land",
+      "many": "Länder",
+      "inText": "Auf den Seiten der Länder",
+      "menu": {
+        "by": {
+          "kind": "Art"
+        },
+        "links": {
+          "/states/germany": "Alle 16 Länder"
+        }
+      },
+      "filter": {
+        "example": "z. B. Bayern",
+        "fields": {
+          "kind": "Art"
+        },
+        "details": [
+          "kind"
+        ],
+        "byName": true
+      }
     }
   }
 }

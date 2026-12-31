@@ -339,5 +339,16 @@ class Names(unittest.TestCase):
         self.assertEqual(lost.lists, [3])
 
 
+class States(unittest.TestCase):
+    def test_every_state_has_a_portal_a_contact_and_a_reason(self):
+        from germany import states
+        self.assertEqual(len(states.STATES), 16)
+        for ident, (name, portal, gazette, office, _, phone, mail, contact_page, note) in states.STATES.items():
+            self.assertTrue(phone or mail, ident)
+            self.assertTrue(all(x.startswith("https://") for x in (portal[1], contact_page, *(gazette[1:2] if gazette else ()))), ident)
+            self.assertIn(note, states.page(ident))
+            self.assertEqual((states.OUT / f"{ident}.md").read_text(encoding="utf-8"), states.page(ident))
+
+
 if __name__ == "__main__":
     unittest.main()
