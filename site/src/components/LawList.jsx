@@ -22,14 +22,6 @@ export default function LawList({onNavigate}) {
         const {regions} = place.country; // states and the like: their texts are in one section
         if (regions && name in regions.parts) return null;
         if (name === regions?.pages) return <RegionSection key={name} country={place.country} place={place.name} current={current} onNavigate={onNavigate} />;
-        if (collection.soon) { // no texts yet, only the page that says so
-          return (
-            <details key={name} className="law-list__section" name="law-list" open={name === place.name}>
-              <summary>{collection.title}</summary>
-              {Object.entries(collection.menu.links).map(([to, text]) => <Link key={to} to={to} className="menu__link" onClick={onNavigate}>{text}</Link>)}
-            </details>
-          );
-        }
         return (
           <Section key={collection.path} country={place.country} name={name} collection={collection} open={name === place.name}
             current={name === place.name ? current : null} onNavigate={onNavigate} />
@@ -47,7 +39,7 @@ function Loaded({country, name, children}) {
 
 // The list is loaded, and its groups are drawn, only once the section is open.
 function Section({country, name, collection, open, current, onNavigate}) {
-  const {title, type, menu: {by: groupings, find, links}} = collection;
+  const {title, type, menu: {by: groupings, within = {}, find, links}} = collection;
   const {list: words} = wordsFor(country);
   const store = `${type}-group`;
   const [by, setBy] = useState(Object.keys(groupings)[0]);
@@ -85,27 +77,30 @@ function Section({country, name, collection, open, current, onNavigate}) {
       )}
       {(opened || open) && (
         <Loaded country={country} name={name}>
-          {laws => <Groups country={country} laws={laws} by={by} query={query} current={current} onNavigate={onNavigate} />}
+          {laws => <Groups country={country} laws={laws} by={by} within={within[by]} query={query} current={current} onNavigate={onNavigate} />}
         </Loaded>
       )}
     </details>
   );
 }
 
-function Groups({country, laws, by, query, current, onNavigate}) {
+/** within: what each group is divided by once more, such as the districts of a state */
+function Groups({country, laws, by, within, query, current, onNavigate}) {
   const every = useMemo(() => groupLaws(laws, by, country), [laws, by, country]);
   const groups = query?.trim() ? every.filter(([label]) => matchText(label, query)) : every;
   if (laws.length && !groups.length) return <p className="law-list__by">{wordsFor(country).list.notFound}</p>;
   return groups.map(([label, list]) => (
     <Group key={by + label} label={label} laws={list} current={current} onNavigate={onNavigate}
-      open={groups.length === 1 || list.some(l => l.id === current)} />
+      open={groups.length === 1 || list.some(l => l.id === current)}>
+      {within && <Groups country={country} laws={list} by={within} current={current} onNavigate={onNavigate} />}
+    </Group>
   ));
 }
 
-/** bare: the list alone, without a line to open it */
-export function Group({label, laws, open, current, onNavigate, bare}) {
+/** bare: the list alone, without a line to open it; children: groups in place of the list */
+export function Group({label, laws, open, current, onNavigate, bare, children}) {
   const [opened, setOpened] = useState(open);
-  const list = (opened || open) && (
+  const list = (opened || open) && (children || (
     <ul className="menu__list">
       {laws.map(law => (
         <li key={law.id} className="menu__list-item">
@@ -119,10 +114,10 @@ export function Group({label, laws, open, current, onNavigate, bare}) {
         </li>
       ))}
     </ul>
-  );
+  ));
   if (bare) return list;
   return (
-    <details open={open} onToggle={e => e.currentTarget.open && setOpened(true)}>
+    <details open={open} onToggle={e => { if (e.target === e.currentTarget && e.currentTarget.open) setOpened(true); }}>
       <summary>{label} <small>{laws.length}</small></summary>
       {list}
     </details>

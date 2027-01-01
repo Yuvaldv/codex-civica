@@ -152,6 +152,19 @@ const states = {
   sort: (a, b) => a.name.localeCompare(b.name, 'de'),
 };
 
+// A page about a municipality: its own website, and who can help. See pipeline/germany/municipalities.py.
+const municipal = {
+  ...states,
+  describe: data => ({
+    name: data.name, state: data.state, district: data.district, kind: data.kind, key: data.key,
+    description: `${data.name}: Links zu Ortsrecht, Satzungen und Bekanntmachungen, soweit wir sie gefunden haben, dazu Anschrift und Kontakt der Verwaltung.`,
+  }),
+  values: data => ({...states.values(data), website: Boolean(data.website)}),
+  inTitle: name => `Ortsrecht ${name}`,
+  apart: [text => text.law.state, text => text.law.district, text => `${text.law.district}, ${text.law.state}`, text => text.law.key],
+  sort: (a, b) => a.name.localeCompare(b.name, 'de'),
+};
+
 module.exports = {
   laws: {
     ...collection,
@@ -170,5 +183,5 @@ module.exports = {
   'state-regulations': ofState,
   'state-guidelines': ofState,
   'state-treaties': ofState,
-  municipal: collection, // no texts yet
+  municipal,
 };

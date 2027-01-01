@@ -119,7 +119,7 @@ export default function Search() {
   }, [search]);
 
   const {search: words, list} = wordsFor(country);
-  const names = Object.keys(country.collections).filter(name => !country.collections[name].soon);
+  const names = Object.keys(country.collections);
   const kept = names.filter(name => shown === 'all' || shown === name);
   const choose = ([key, label]) => (
     <button key={key} type="button" aria-pressed={shown === key} onClick={() => setShown(key)}>{label}</button>

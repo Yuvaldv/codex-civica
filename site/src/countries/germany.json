@@ -411,28 +411,37 @@
       "type": "municipal",
       "path": "municipal/germany",
       "mould": true,
-      "soon": true,
+      "searchIndex": "municipal",
       "indexLabel": "Städte und Gemeinden",
       "title": "Städte und Gemeinden",
-      "one": "Eine Satzung",
-      "many": "Satzungen",
-      "inText": "In den Satzungen",
+      "one": "Eine Gemeinde",
+      "many": "Gemeinden",
+      "inText": "Auf den Seiten der Gemeinden",
       "menu": {
         "by": {
-          "year": "Jahr"
+          "state": "Land",
+          "district": "Landkreis"
+        },
+        "within": {
+          "state": "district"
         },
         "links": {
-          "/municipal/germany": "Folgt demnächst"
+          "/municipal/germany": "Gemeinde suchen"
         }
       },
       "filter": {
-        "example": "z. B. Hunde",
+        "example": "z. B. Heidelberg",
         "fields": {
-          "year": "Jahr"
+          "state": "Land",
+          "district": "Landkreis",
+          "kind": "Art"
         },
         "details": [
-          "year"
-        ]
+          "state",
+          "district",
+          "kind"
+        ],
+        "byName": true
       }
     }
   }

@@ -181,7 +181,7 @@ async function writePages({siteConfig, baseUrl, outDir}) {
       const text = siteLinks(toHtml(editText ? editText(content, data) : content), baseUrl, folder);
       const blank = Object.fromEntries(['kind', 'category', 'status', 'notYet', 'temporary'].map(key => [key, null]));
       const missing = Boolean(data.missing_text);
-      const title = titles.get(id) ?? law.name;
+      const title = (about.inTitle ?? (name => name))(titles.get(id) ?? law.name);
       // Texts of one name are told apart in the description too.
       const description = law.description.replace(law.name, () => title);
       const address = `${siteConfig.url}${baseUrl}${folder}/${id}`;

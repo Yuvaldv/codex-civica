@@ -460,6 +460,22 @@ class StateLaw(unittest.TestCase):
                     here.add(next(line for line in file if line.startswith("state:"))[8:-2])
         self.assertEqual(sorted(regions["full"]), sorted(here))
 
+    def test_a_municipality_gets_only_links_that_are_certain(self):
+        from germany import municipalities as m
+        row = ("09", "Bayern", 60, "64", "Kreisangehörige Gemeinde", "091755137137", "09175137", "Egmating", "Gemeinde Egmating", "Schloßstraße 22",
+               "85658", "Egmating", "gemeinde@egmating.de", 1, 2)
+        def site(text, *links):
+            return m.reduce({"error": None, "read": "2027-01-01", "pages": [
+                {"asked": "https://www.egmating.de/", "url": "https://www.egmating.de/", "status": 200, "title": "Start", "text": text, "links": [list(x) for x in links]}]})
+        found = site("Schloßstraße 22\n85658 Egmating\nTel. 08095 355-0\nFax 08095 2045", ("Satzungen", "https://www.egmating.de/#"),
+                     ("Friedhofssatzung 2024", "https://www.egmating.de/friedhof.pdf"), ("Ortsrecht", "https://www.egmating.de/ortsrecht?utm_source=x"),
+                     ("Amtsblatt", "https://www.egmating.de/amtsblatt_17.pdf"))
+        self.assertEqual(found["law"], ("Ortsrecht", "https://www.egmating.de/ortsrecht"))
+        self.assertNotIn("gazette", found)
+        self.assertEqual(m.site_of(row, {"egmating.de": found})["phone"], "08095 355-0")
+        self.assertIsNone(m.site_of(row, {"egmating.de": site("12345 Anderswo")}))  # another place's postcode
+        self.assertIsNone(m.number("0171 1234567"))
+
 
 if __name__ == "__main__":
     unittest.main()

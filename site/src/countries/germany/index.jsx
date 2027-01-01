@@ -223,6 +223,17 @@ const states = {
   ),
 };
 
+// A page about a municipality: links and a contact, no text of a law.
+const municipal = {
+  Top: () => <Bubbles><Bubble>{mark('state')}</Bubble><Bubble>{mark('district')}</Bubble><Bubble>{mark('kind')}</Bubble></Bubbles>,
+  Bottom: () => (
+    <p className={styles.original}>
+      Name, Anschrift, E-Mail und Einwohnerzahl: <a href={mark('sourceUrl')} target="_blank" rel="noopener noreferrer">{mark('sourceName')}</a>, Stand 31.1.2026.
+      {' '}<small><If name="website">Links und Telefon stammen von den Websites der Verwaltungen, automatisch gelesen am {mark('checked')}. </If>Dies ist keine amtliche Seite.</small>
+    </p>
+  ),
+};
+
 // The law of the states. The official page of each says from when this version applies.
 const ofState = {
   Top: () => {
@@ -258,6 +269,7 @@ const ofState = {
 
 export default {
   states,
+  municipal,
   'state-laws': ofState,
   'state-regulations': ofState,
   'state-guidelines': ofState,
