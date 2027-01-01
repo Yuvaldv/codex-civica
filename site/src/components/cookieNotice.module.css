@@ -20,6 +20,11 @@
   box-shadow: 0 4px 18px rgba(0, 0, 0, 0.3);
 }
 
+html[lang|='de'] .notice {
+  right: 80px;
+  left: 16px;
+}
+
 .notice p {
   margin: 0;
   font-size: 0.95rem;

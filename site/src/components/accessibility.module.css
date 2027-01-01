@@ -34,6 +34,10 @@
   line-height: 1.4;
 }
 
+/* Germany: on the right, where the button does not cover the menu. */
+html[lang|='de'] :is(.launcher, .panel) { right: 16px; left: auto; }
+html[lang|='de'] :global(.theme-back-to-top-button) { bottom: 76px; }
+
 [data-theme='light'] .panel { background: #fff; }
 
 .widget :is(button, a, [tabindex]):focus-visible {
