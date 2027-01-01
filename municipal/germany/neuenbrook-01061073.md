@@ -1,0 +1,47 @@
+---
+title: "Ortsrecht Neuenbrook"
+name: "Neuenbrook"
+official_name: "Neuenbrook"
+state: "Schleswig-Holstein"
+district: "Kreis Steinburg"
+kind: "Gemeinde"
+key: "01061073"
+population: 711
+website: "https://www.amt-krempermarsch.de/"
+source_name: "Anschriftenverzeichnis der Statistischen Ämter des Bundes und der Länder"
+source_url: "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Publikationen/Downloads/anschriftenverzeichnis-5119101.html"
+source_retrieved_at: "2027-01-01"
+generated_by: "pipeline/germany/municipalities.py"
+---
+# Ortsrecht Neuenbrook
+
+Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltext. Die folgenden Links führen zu den Seiten der Verwaltung.
+
+## Offizielle Seiten
+
+- **Website (Amt Krempermarsch):** [amt-krempermarsch.de](https://www.amt-krempermarsch.de/)
+
+Eine eigene Seite mit den Satzungen haben wir auf der Website nicht gefunden. Suchen Sie dort nach „Ortsrecht“ oder „Satzungen“, oder fragen Sie bei der Verwaltung nach.
+
+## Wer hilft weiter?
+
+- **Amt Krempermarsch**
+- Anschrift: Birkenweg 29, 25361 Krempe
+- Telefon: [(04824) 38900](tel:+49482438900)
+- E-Mail: [info@amt-krempermarsch.de](mailto:info@amt-krempermarsch.de)
+- [Impressum](https://www.amt-krempermarsch.de/impressum/index.php) auf der Website
+
+## Kreis
+
+Neuenbrook gehört zu: [Kreis Steinburg](https://www.steinburg.de/).
+
+## Was Ortsrecht regelt
+
+Gemeinden erlassen eigene Satzungen, zum Beispiel über Gebühren, Straßenreinigung, Friedhöfe oder Bebauungspläne. Daneben gilt das [Recht des Landes](/states/germany/schleswig-holstein) und das [Recht des Bundes](/laws/germany).
+
+## Angaben zur Gemeinde
+
+- Amtlicher Name: Neuenbrook
+- Art: Gemeinde
+- Amtlicher Gemeindeschlüssel: 01061073
+- Einwohner am 31.12.2024: 711

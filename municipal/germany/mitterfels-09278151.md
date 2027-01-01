@@ -1,0 +1,48 @@
+---
+title: "Ortsrecht Mitterfels"
+name: "Mitterfels"
+official_name: "Mitterfels, M"
+state: "Bayern"
+district: "Landkreis Straubing-Bogen"
+kind: "Markt"
+key: "09278151"
+population: 2760
+website: "https://www.mitterfels.de/"
+law_page: "https://www.mitterfels.de/index.php/component/jdownloads/category/31-ortsrecht-mitterfels?Itemid=1126"
+source_name: "Anschriftenverzeichnis der Statistischen Ämter des Bundes und der Länder"
+source_url: "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Publikationen/Downloads/anschriftenverzeichnis-5119101.html"
+source_retrieved_at: "2027-01-01"
+generated_by: "pipeline/germany/municipalities.py"
+---
+# Ortsrecht Mitterfels
+
+Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltext. Die folgenden Links führen zu den Seiten der Verwaltung.
+
+## Offizielle Seiten
+
+- **Website:** [mitterfels.de](https://www.mitterfels.de/)
+- **Ortsrecht und Satzungen:** [Ortsrecht Mitterfels](https://www.mitterfels.de/index.php/component/jdownloads/category/31-ortsrecht-mitterfels?Itemid=1126)
+- **Bekanntmachungen:** [Amtliche Bekanntmachungen](https://www.mitterfels.de/index.php/buergerinformation/335-raeum-und-streuplan-fuer-die-wintersaison-2023-2024)
+
+## Wer hilft weiter?
+
+- **Verwaltungsgemeinschaft Mitterfels**
+- Anschrift: Burgstraße 1, 94360 Mitterfels
+- Telefon: [09961 / 9400-0](tel:+49996194000)
+- E-Mail: [Poststelle@mitterfels.de](mailto:Poststelle@mitterfels.de)
+- [Impressum](https://www.mitterfels.de/index.php/impressum) auf der Website
+
+## Landkreis
+
+Mitterfels gehört zu: [Landkreis Straubing-Bogen](https://www.landkreis-straubing-bogen.de/). Amtsblatt des Kreises: [Amtsblatt](https://www.landkreis-straubing-bogen.de/politik-verwaltung/amtsblatt/).
+
+## Was Ortsrecht regelt
+
+Gemeinden erlassen eigene Satzungen, zum Beispiel über Gebühren, Straßenreinigung, Friedhöfe oder Bebauungspläne. Daneben gilt das [Recht des Landes](/states/germany/bayern) und das [Recht des Bundes](/laws/germany).
+
+## Angaben zur Gemeinde
+
+- Amtlicher Name: Mitterfels, M
+- Art: Markt
+- Amtlicher Gemeindeschlüssel: 09278151
+- Einwohner am 31.12.2024: 2.760

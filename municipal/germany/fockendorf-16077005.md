@@ -1,0 +1,47 @@
+---
+title: "Ortsrecht Fockendorf"
+name: "Fockendorf"
+official_name: "Fockendorf"
+state: "Thüringen"
+district: "Landkreis Altenburger Land"
+kind: "Gemeinde"
+key: "16077005"
+population: 752
+website: "https://www.vg-pleissenaue.de/"
+law_page: "https://www.vg-pleissenaue.de/verwaltung/satzungen.html"
+source_name: "Anschriftenverzeichnis der Statistischen Ämter des Bundes und der Länder"
+source_url: "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Publikationen/Downloads/anschriftenverzeichnis-5119101.html"
+source_retrieved_at: "2027-01-01"
+generated_by: "pipeline/germany/municipalities.py"
+---
+# Ortsrecht Fockendorf
+
+Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltext. Die folgenden Links führen zu den Seiten der Verwaltung.
+
+## Offizielle Seiten
+
+- **Website (VG Pleißenaue):** [vg-pleissenaue.de](https://www.vg-pleissenaue.de/)
+- **Ortsrecht und Satzungen (VG Pleißenaue):** [Satzungen](https://www.vg-pleissenaue.de/verwaltung/satzungen.html)
+
+## Wer hilft weiter?
+
+- **VG Pleißenaue**
+- Anschrift: Breite Straße 2, 04617 Treben
+- Telefon: [034343 703-0](tel:+49343437030)
+- E-Mail: [info@vg-pleissenaue.de](mailto:info@vg-pleissenaue.de)
+- [Impressum](https://www.vg-pleissenaue.de/verwaltung/impressum.html) auf der Website
+
+## Landkreis
+
+Fockendorf gehört zu: [Landkreis Altenburger Land](https://www.altenburgerland.de/).
+
+## Was Ortsrecht regelt
+
+Gemeinden erlassen eigene Satzungen, zum Beispiel über Gebühren, Straßenreinigung, Friedhöfe oder Bebauungspläne. Daneben gilt das [Recht des Landes](/states/germany/thueringen) und das [Recht des Bundes](/laws/germany).
+
+## Angaben zur Gemeinde
+
+- Amtlicher Name: Fockendorf
+- Art: Gemeinde
+- Amtlicher Gemeindeschlüssel: 16077005
+- Einwohner am 31.12.2024: 752

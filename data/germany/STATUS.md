@@ -71,6 +71,18 @@ force, 299 that only change or correct other acts. Brandenburg 51 whose page say
 75 texts of Bavaria and Saxony and 7 of Brandenburg ended on 31.12.2026: read again at the source on 1.1.2027, none was extended. To refresh, fetch
 the lists of the portals again: Brandenburg takes an ended text off its list and writes "Außer Kraft getreten am" on its page.
 
+## A page for each municipality (1.1.2027)
+
+10,749 pages in `municipal/germany`, like those of the 13 states: no law yet, but links and contacts. Made by `pipeline/germany/municipal_fetch.py`
+(reads each official website: a few pages, one a second, as robots.txt allows) and `municipalities.py` (keeps only what is certain).
+
+- Name, address, e-mail, population: the "Anschriftenverzeichnis" of the statistical offices (31.1.2026), free to use. It lacks telephones and websites.
+- A website counts if it shows the postcode of the official address, or if the title of the site at the official e-mail domain names the place.
+  An address that was only guessed has to show postcode and street. Links are taken by their words ("Ortsrecht", "Satzungen", "Amtsblatt").
+- Found: 9,976 websites, 8,288 links to the local law, 8,265 telephones. Not found: 773 pages say that no website could be matched for certain;
+  197 link only to the first page, because the site refuses automatic readers or did not answer. Nobody has checked every link by hand.
+- What was read is in `municipal-sites.json`. To renew: new list, new reading, then `municipalities.py <list> <folder>`.
+
 ## Municipal law: survey of 1.1.2027, on hold
 
 The owner wants every city, town and municipality, and paused this until the week of 4.1.2027. Nothing is converted.

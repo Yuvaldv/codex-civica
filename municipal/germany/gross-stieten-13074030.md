@@ -1,0 +1,48 @@
+---
+title: "Ortsrecht Groß Stieten"
+name: "Groß Stieten"
+official_name: "Groß Stieten"
+state: "Mecklenburg-Vorpommern"
+district: "Landkreis Nordwestmecklenburg"
+kind: "Gemeinde"
+key: "13074030"
+population: 566
+website: "https://www.amt-dorfmecklenburg-badkleinen.de/"
+law_page: "https://www.amt-dorfmecklenburg-badkleinen.de/bekanntmachungen/"
+source_name: "Anschriftenverzeichnis der Statistischen Ämter des Bundes und der Länder"
+source_url: "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Publikationen/Downloads/anschriftenverzeichnis-5119101.html"
+source_retrieved_at: "2027-01-01"
+generated_by: "pipeline/germany/municipalities.py"
+---
+# Ortsrecht Groß Stieten
+
+Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltext. Die folgenden Links führen zu den Seiten der Verwaltung.
+
+## Offizielle Seiten
+
+- **Website (Amt Dorf Mecklenburg-Bad Kleinen):** [amt-dorfmecklenburg-badkleinen.de](https://www.amt-dorfmecklenburg-badkleinen.de/)
+- **Ortsrecht und Satzungen (Amt Dorf Mecklenburg-Bad Kleinen):** [SATZUNGEN](https://www.amt-dorfmecklenburg-badkleinen.de/bekanntmachungen/)
+- **Bekanntmachungen (Amt Dorf Mecklenburg-Bad Kleinen):** [BEKANNTMACHUNGEN](https://www.amt-dorfmecklenburg-badkleinen.de/bekanntmachungen/)
+
+## Wer hilft weiter?
+
+- **Amt Dorf Mecklenburg-Bad Kleinen**
+- Anschrift: Am Wehberg 17, 23972 Dorf Mecklenburg
+- Telefon: [03841 798 - 0](tel:+4938417980)
+- E-Mail: [info@amt-dorfmecklenburg-badkleinen.de](mailto:info@amt-dorfmecklenburg-badkleinen.de)
+- [Impressum](https://www.amt-dorfmecklenburg-badkleinen.de/impressum/) auf der Website
+
+## Landkreis
+
+Groß Stieten gehört zu: Landkreis Nordwestmecklenburg.
+
+## Was Ortsrecht regelt
+
+Gemeinden erlassen eigene Satzungen, zum Beispiel über Gebühren, Straßenreinigung, Friedhöfe oder Bebauungspläne. Daneben gilt das [Recht des Landes](/states/germany/mecklenburg-vorpommern) und das [Recht des Bundes](/laws/germany).
+
+## Angaben zur Gemeinde
+
+- Amtlicher Name: Groß Stieten
+- Art: Gemeinde
+- Amtlicher Gemeindeschlüssel: 13074030
+- Einwohner am 31.12.2024: 566

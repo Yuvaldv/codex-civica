@@ -1,0 +1,47 @@
+---
+title: "Ortsrecht Gstadt a.Chiemsee"
+name: "Gstadt a.Chiemsee"
+official_name: "Gstadt a.Chiemsee"
+state: "Bayern"
+district: "Landkreis Rosenheim"
+kind: "Gemeinde"
+key: "09187138"
+population: 1157
+website: "https://www.vg-breitbrunn.de/"
+law_page: "https://www.vg-breitbrunn.de/vg-ortsrecht"
+source_name: "Anschriftenverzeichnis der Statistischen Ämter des Bundes und der Länder"
+source_url: "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Publikationen/Downloads/anschriftenverzeichnis-5119101.html"
+source_retrieved_at: "2027-01-01"
+generated_by: "pipeline/germany/municipalities.py"
+---
+# Ortsrecht Gstadt a.Chiemsee
+
+Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltext. Die folgenden Links führen zu den Seiten der Verwaltung.
+
+## Offizielle Seiten
+
+- **Website (Verwaltungsgemeinschaft Breitbrunn a.Chiemsee):** [vg-breitbrunn.de](https://www.vg-breitbrunn.de/)
+- **Ortsrecht und Satzungen (Verwaltungsgemeinschaft Breitbrunn a.Chiemsee):** [Ortsrecht](https://www.vg-breitbrunn.de/vg-ortsrecht)
+
+## Wer hilft weiter?
+
+- **Verwaltungsgemeinschaft Breitbrunn a.Chiemsee**
+- Anschrift: Gollenshausener Str. 1, 83254 Breitbrunn a.Chiemsee
+- Telefon: [08054 9039-0](tel:+49805490390)
+- E-Mail: [poststelle@vg-breitbrunn.de](mailto:poststelle@vg-breitbrunn.de)
+- [Kontakt](https://www.vg-breitbrunn.de/impressum/) auf der Website
+
+## Landkreis
+
+Gstadt a.Chiemsee gehört zu: [Landkreis Rosenheim](https://www.landkreis-rosenheim.de/). Amtsblatt des Kreises: [Amtsblatt](https://www.landkreis-rosenheim.de/aktuelles/).
+
+## Was Ortsrecht regelt
+
+Gemeinden erlassen eigene Satzungen, zum Beispiel über Gebühren, Straßenreinigung, Friedhöfe oder Bebauungspläne. Daneben gilt das [Recht des Landes](/states/germany/bayern) und das [Recht des Bundes](/laws/germany).
+
+## Angaben zur Gemeinde
+
+- Amtlicher Name: Gstadt a.Chiemsee
+- Art: Gemeinde
+- Amtlicher Gemeindeschlüssel: 09187138
+- Einwohner am 31.12.2024: 1.157

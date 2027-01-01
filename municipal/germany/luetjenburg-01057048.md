@@ -1,0 +1,47 @@
+---
+title: "Ortsrecht Lütjenburg"
+name: "Lütjenburg"
+official_name: "Lütjenburg, Stadt"
+state: "Schleswig-Holstein"
+district: "Kreis Plön"
+kind: "Stadt"
+key: "01057048"
+population: 5424
+website: "https://www.amt-luetjenburg.de/"
+source_name: "Anschriftenverzeichnis der Statistischen Ämter des Bundes und der Länder"
+source_url: "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Publikationen/Downloads/anschriftenverzeichnis-5119101.html"
+source_retrieved_at: "2027-01-01"
+generated_by: "pipeline/germany/municipalities.py"
+---
+# Ortsrecht Lütjenburg
+
+Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltext. Die folgenden Links führen zu den Seiten der Verwaltung.
+
+## Offizielle Seiten
+
+- **Website:** [amt-luetjenburg.de](https://www.amt-luetjenburg.de/)
+
+Eine eigene Seite mit den Satzungen haben wir auf der Website nicht gefunden. Suchen Sie dort nach „Ortsrecht“ oder „Satzungen“, oder fragen Sie bei der Verwaltung nach.
+
+## Wer hilft weiter?
+
+- **Amt Lütjenburg**
+- Anschrift: Neverstorfer Straße 7, 24321 Lütjenburg
+- Telefon: [04381-9006-0](tel:+49438190060)
+- E-Mail: [verwaltung@amt-luetjenburg.de](mailto:verwaltung@amt-luetjenburg.de)
+- [Kontakt](https://www.amt-luetjenburg.de/Service/Kontakt/) auf der Website
+
+## Kreis
+
+Lütjenburg gehört zu: [Kreis Plön](https://www.kreis-ploen.de/).
+
+## Was Ortsrecht regelt
+
+Gemeinden erlassen eigene Satzungen, zum Beispiel über Gebühren, Straßenreinigung, Friedhöfe oder Bebauungspläne. Daneben gilt das [Recht des Landes](/states/germany/schleswig-holstein) und das [Recht des Bundes](/laws/germany).
+
+## Angaben zur Gemeinde
+
+- Amtlicher Name: Lütjenburg, Stadt
+- Art: Stadt
+- Amtlicher Gemeindeschlüssel: 01057048
+- Einwohner am 31.12.2024: 5.424

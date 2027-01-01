@@ -40,10 +40,10 @@ LAW = [r"^(unser |das )?(ortsrecht|stadtrecht|gemeinderecht|dorfrecht|ortsgesetz
 GAZETTE = [r"^(das |unser )?(amtsblatt|amtsblätter|amtliches mitteilungsblatt|amtliches bekanntmachungsblatt)$", r"^.{0,25}\b(amtsblatt|amtsblätter)\b.{0,25}$",
            r"^(amtliches )?(mitteilungsblatt|mitteilungsblätter)$"]
 NOTICES = [r"^(amtliche|öffentliche|ortsübliche|aktuelle)( und (amtliche|öffentliche))? (bekanntmachung(en)?|bekanntgaben?)$", r"^bekanntmachung(en)?$"]
-NOT = re.compile(r"\d{4}|entwurf|verein|archiv|abonn|bestell|newsletter|anzeige|jagd|stiftung|weiterlesen|mehr|download", re.I)
+NOT = re.compile(r"\d{4}|entwurf|verein|archiv|abonn|bestell|newsletter|anzeige|jagd|stiftung|weiterlesen|mehr|download|städtebau|bauleit|sonstige", re.I)
 NOT_THERE = re.compile(r"verein|/bad|hallenbad|freibad|abfall|friedhof|abwasser|wasserversorg|bebauung|bauleit|steuer|kita|kinder|schule|feuerwehr|gewerbe|sanierung|stiftung|zweckverband|partei|\.(pdf|docx?|zip|jpe?g)$", re.I)
 # One notice or one issue, not the place where they all stand.
-ONE_ONLY = re.compile(r"\.(pdf|docx?|zip|jpe?g)($|\?)|item=article|/20\d\d/\d|wahl", re.I)
+ONE_ONLY = re.compile(r"\.(pdf|docx?|zip|jpe?g)($|\?)|item=article|/20\d\d/\d|wahl|action(%5D|\])=detail", re.I)
 PHONE = re.compile(r"(?:Tel(?:efon)?(?:nummer|zentrale)?|Fon|☎)\b[\s.:/|]*(?:Nr\.?|Zentrale)?[\s:/|]*((?:\+49|0049|\(?0)[\d\s()/.–-]{5,22}\d)")
 
 
@@ -51,11 +51,12 @@ def pick(pages, patterns, avoid):
     """The best link of a site with its words, or None."""
     best = None
     count = collections.Counter(re.sub(r"[?&]utm_[^#]*", "", href.split("#")[0]) for page in pages for _, href in page["links"])
+    gone = {address for page in pages for address in (page["asked"], page["url"]) if page["status"] >= 400}
     homes = {re.sub(r"^https?://(www\.)?|/$", "", address) for page in pages[:1] for address in (page["asked"], page["url"])}
     for page in pages:
         for text, href in page["links"]:
             href = re.sub(r"[?&]utm_[^#]*", "", href.split("#")[0])
-            if re.sub(r"^https?://(www\.)?|/$", "", href) in homes:
+            if re.sub(r"^https?://(www\.)?|/$", "", href) in homes or href in gone:
                 continue  # an entry that only opens a menu
             text = re.sub(r"\s+", " ", re.sub(r"[\u200b\xad»«›‹≫≪>→➔•]", "", text)).strip(" -–|:·")
             if not re.match(r"https?://[\w.-]+\.\w", href) or NOT.search(text) or ONE_ONLY.search(href) or (avoid and NOT_THERE.search(href)):
@@ -67,7 +68,7 @@ def pick(pages, patterns, avoid):
 
 
 def number(raw):
-    digits = re.sub(r"\D", "", re.sub(r"^(\+49|0049)\s*(\(0\))?", "0", raw.strip()))
+    digits = re.sub(r"\D", "", re.sub(r"^(\+49|0049)[\s.-]*(\(0\))?", "0", raw.strip()))
     # Mobile numbers belong to a person, and 0800 and the like say nothing about the office.
     return digits if 6 <= len(digits) <= 14 and digits[0] == "0" and digits[1] not in "01" and not digits.startswith(("015", "016", "017")) else None
 
@@ -96,7 +97,7 @@ def reduce(site):
     out = {"url": f"{parts.scheme}://{parts.netloc}/" if re.search(r"index|start|home|\?", parts.path + "?" * bool(parts.query), re.I) else home,
            "title": pages[0]["title"], "read": site["read"], "codes": codes}
     for key, patterns, avoid in (("law", LAW, True), ("gazette", GAZETTE, False), ("notices", NOTICES, False)):
-        if found := pick(pages, patterns, avoid):
+        if found := pick(site["pages"], patterns, avoid):
             out[key] = found
     if contact := pick(pages, [r"^kontakt$", r"^impressum$"], False):
         out["contact"] = contact
@@ -118,7 +119,16 @@ def slug(name):
 
 
 def street_of(row):
-    return plain(re.split(r"[\s.-]|str", (row[9] or "").lower())[0])
+    """The longest word of the street, without "straße", which is written in several ways."""
+    return max(re.split(r"[^a-z]+", re.sub(r"str(asse|\.|\b).*", "", plain((row[9] or "").lower()))), key=len)
+
+
+# Larger towns whose e-mail domain is not that of their website, or whose site could not be read: looked up on 1.1.2027.
+KNOWN = {"02000000": "www.hamburg.de", "04011000": "www.bremen.de", "04012000": "www.bremerhaven.de", "05120000": "www.remscheid.de", "05122000": "www.solingen.de",
+         "05124000": "www.wuppertal.de", "05314000": "www.bonn.de", "05334002": "www.aachen.de", "06412000": "frankfurt.de", "05914000": "www.hagen.de",
+         "07314000": "www.ludwigshafen.de", "09562000": "erlangen.de", "12054000": "www.potsdam.de", "16051000": "www.erfurt.de", "16055000": "stadt.weimar.de",
+         "05334012": "www.eschweiler.de", "05562004": "www.castrop-rauxel.de", "05562014": "www.gladbeck.de", "05562032": "www.recklinghausen.de", "05954036": "www.witten.de",
+         "08317096": "www.offenburg.de", "08136065": "www.schwaebisch-gmuend.de", "08421000": "www.ulm.de"}
 
 
 def refused(site):
@@ -140,6 +150,11 @@ def site_of(row, sites):
         own = plain(re.split(r"[,(/]", re.sub(r"^(Amt|Samtgemeinde|Verbandsgemeinde|VG|Verwaltungsgemeinschaft|Stadt|Gemeinde|Gemeindeverwaltung) ", "", row[8] or row[7]))[0].lower().strip())
         if certain and len(own) > 3 and (own in plain(site["title"].lower()) or (len(place) > 3 and place in plain(site["title"].lower()))):
             return {**site, "phone": None}
+    # The official domain answers, but not to an automatic reader: its first page can be named, nothing more.
+    if row[2] == 60 and KNOWN.get(row[6]):
+        return {"url": f"https://{KNOWN[row[6]]}/", "phone": None, "unread": True}
+    if own_domain and refused(sites.get(own_domain, {})):
+        return {"url": f"https://www.{own_domain}/", "phone": None, "unread": True}
     return None
 
 
@@ -160,8 +175,8 @@ def office(row, site, title):
     lines = [f"- **{md(title)}**", f"- Anschrift: {md(', '.join(filter(None, [row[9], f'{row[10]} {row[11]}'])))}"]
     if site and site["phone"]:
         lines.append(f"- Telefon: [{site['phone']}](tel:+49{number(site['phone'])[1:]})")
-    if row[12]:
-        mail = re.split(r"[\s;,]+", row[12].strip())[0]
+    mail = re.split(r"[\s;,]+", re.sub(r"\s*(\(at\)|\(@\))\s*", "@", (row[12] or "").strip()))[0]
+    if re.fullmatch(r"[\w.+-]+@[\w.-]+\.\w+", mail):  # the list has a few entries that are no address
         lines.append(f"- E-Mail: [{mail}](mailto:{mail})")
     if site and "contact" in site:
         lines.append(f"- {link(site['contact'][0].capitalize(), site['contact'][1])} auf der Website")
@@ -190,6 +205,8 @@ def page(own, union, district, state, sites):
     missing = []
     if not lines:
         missing = ["Die Website der Verwaltung konnten wir nicht sicher zuordnen oder nicht automatisch abrufen. Bitte fragen Sie bei der Verwaltung nach; die Kontaktdaten stehen unten.", ""]
+    elif all("unread" in s for s in (site, other) if s):
+        missing = ["Diese Website ließ sich von uns nicht automatisch lesen. Suchen Sie dort nach „Ortsrecht“ oder „Satzungen“, oder fragen Sie bei der Verwaltung nach.", ""]
     elif not any("law" in s for s in (site, other) if s):
         missing = ["Eine eigene Seite mit den Satzungen haben wir auf der Website nicht gefunden. Suchen Sie dort nach „Ortsrecht“ oder „Satzungen“, oder fragen Sie bei der Verwaltung nach.", ""]
     contact = office(own, site, administration if not alone else re.sub(r", (Stadt|M|St|GKSt)$", "", administration))
@@ -201,7 +218,7 @@ def page(own, union, district, state, sites):
         region = ["## Landkreis" if "Kreis" != district[4] else "## Kreis", "",
                   f"{name} gehört zu: " + (link(district_of(district), where["url"]) if where else district_of(district)) + "."
                   + (f" Amtsblatt des Kreises: {link(*where['gazette'])}." if where and "gazette" in where else ""), ""]
-    read = max((s["read"] for s in (site, other) if s), default=None)
+    read = max((s["read"] for s in (site, other) if s and "read" in s), default=None)
     fields = {
         "title": f"Ortsrecht {name}", "name": name, "official_name": full, "state": state, "district": district_of(district) if district is not None else "Kreisfreie Städte",
         "kind": town, "key": own[6], "population": own[14], "website": (site or other or {}).get("url"), "law_page": next((s["law"][1] for s in (site, other) if s and "law" in s), None),
@@ -212,6 +229,7 @@ def page(own, union, district, state, sites):
         "---", *(f"{k}: {json.dumps(v, ensure_ascii=False)}" for k, v in fields.items() if v is not None), "---",
         f"# Ortsrecht {name}", "",
         "Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltext. Die folgenden Links führen zu den Seiten der Verwaltung.", "",
+        *([f"{name} ist zugleich ein Land. Sein Recht ist Landesrecht; siehe [Landesrecht {name}](/states/germany/{STATES[own[0]]}).", ""] if town == "Stadtstaat" else []),
         "## Offizielle Seiten", "", *lines, *([""] if lines else []), *missing,
         "## Wer hilft weiter?", "", *contact, "", *region,
         "## Was Ortsrecht regelt", "",
