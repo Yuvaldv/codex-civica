@@ -337,6 +337,6 @@ generated_by: "pipeline/germany/saxony.py"
 - Dresden, den 25. November 2021
 - Der Ministerpräsident<br/>Michael Kretschmer
 - Die Staatsministerin für Soziales und Gesellschaftlichen Zusammenhalt<br/>Petra Köpping
-  - **1** Anpassung der Entgelthöhe:<br/> ab Januar 2023 siehe [Bekanntmachung vom 10. November 2022](https://www.revosax.sachsen.de/vorschrift/21751) (SächsABl. S. 1408)<br/> ab Januar 2025 siehe [Bekanntmachung vom 5. Dezember 2024](../../state-guidelines/germany/sn-21750-bek-anpassung-entgelthoehe-fuer-angebote-zur-unterstuetzung-im-a.md) (SächsABl. S. 1477)<br/> ab Januar 2027 siehe [Bekanntmachung vom 9. November 2026](https://www.revosax.sachsen.de/vorschrift/21749) (SächsABl. S. 898)
+  - **1** Anpassung der Entgelthöhe:<br/> ab Januar 2023 siehe [Bekanntmachung vom 10. November 2022](https://www.revosax.sachsen.de/vorschrift/21751) (SächsABl. S. 1408)<br/> ab Januar 2025 siehe [Bekanntmachung vom 5. Dezember 2024](https://www.revosax.sachsen.de/vorschrift/21750) (SächsABl. S. 1477)<br/> ab Januar 2027 siehe [Bekanntmachung vom 9. November 2026](https://www.revosax.sachsen.de/vorschrift/21749) (SächsABl. S. 898)
   - **2** § 10 geändert durch [Artikel 1 der Verordnung vom 4. November 2026](https://www.revosax.sachsen.de/vorschrift/21706#a1) (SächsGVBl. S. 379)
   - **3** § 24 geändert durch [ Verordnung vom 24. November 2022](./sn-19776-aend-saechspfluvo.md) (SächsGVBl. S. 633)

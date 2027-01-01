@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## I. Änderung der Förderrichtlinie KitaBau
 
-- Die [Förderrichtlinie KitaBau](./sn-18888-foerderrichtlinie-kitabau.md) vom 8. Oktober 2020 (SächsABl. S. 1258), die zuletzt durch die Richtlinie vom 13. März 2024 (SächsABl. S. 360) geändert worden ist, zuletzt enthalten in der Verwaltungsvorschrift vom 1. Dezember 2023 (SächsABl. SDr. S. S 287), wird wie folgt geändert:
+- Die [Förderrichtlinie KitaBau](https://www.revosax.sachsen.de/vorschrift/18888) vom 8. Oktober 2020 (SächsABl. S. 1258), die zuletzt durch die Richtlinie vom 13. März 2024 (SächsABl. S. 360) geändert worden ist, zuletzt enthalten in der Verwaltungsvorschrift vom 1. Dezember 2023 (SächsABl. SDr. S. S 287), wird wie folgt geändert:
 
 - In Ziffer IX Nummer 1 wird die Angabe „31. Dezember 2025“ durch die Angabe „31. Dezember 2026“ ersetzt.
 

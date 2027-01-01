@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2006-10-14"
 status: "vom 14. Oktober 2006 ( GVBl.II/06, [Nr. 28] , S.466) zuletzt geändert durch Artikel 19 der Verordnung vom 8. Dezember 2017 ( GVBl.II/17, [Nr. 70] )"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsg_gruenhaus"
 source_retrieved_at: "2026-12-31"

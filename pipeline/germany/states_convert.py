@@ -125,6 +125,8 @@ def reason(page: dict) -> str | None:
         return "in der Quelle ohne Text („Kein Text vorhanden“)"
     if f.get("last_day") and f["last_day"] < TODAY:
         return f"außer Kraft seit Ablauf des {f['last_day']}"
+    if page["state"] == "bb" and (ended := re.search(r"Außer Kraft getreten am (\d+\. \w+ \d{4})", f.get("status") or "")):
+        return f"außer Kraft seit: {ended[1]}"
     if page["state"] == "sn" and not f.get("classification") and only_changes(f["title"], page["body"]):
         return "ohne Nummer im systematischen Verzeichnis des Landes: ändert nur andere Vorschriften oder berichtigt sie"
     if page["kind"] is None:

@@ -101,7 +101,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## 8\. Inkrafttreten und Außerkrafttreten
 
-- Diese Verwaltungsvorschrift tritt mit der Verkündung des [Haushaltsgesetzes 2025/2026](../../state-laws/germany/sn-21248-haushaltsgesetz-2025-2026.md) in Kraft, soweit in Satz 2 nichts anderes bestimmt ist. Die Regelungen zum Vollzug des Haushaltsjahres 2026 treten am 1. Januar 2026 in Kraft.
+- Diese Verwaltungsvorschrift tritt mit der Verkündung des [Haushaltsgesetzes 2025/2026](https://www.revosax.sachsen.de/vorschrift/21248) in Kraft, soweit in Satz 2 nichts anderes bestimmt ist. Die Regelungen zum Vollzug des Haushaltsjahres 2026 treten am 1. Januar 2026 in Kraft.
 
 - Gleichzeitig tritt die [Verwaltungsvorschrift des Sächsischen Staatsministeriums der Finanzen zur vorläufigen Haushalt- und Wirtschaftsführung 2025](https://www.revosax.sachsen.de/vorschrift/21183) vom 27. März 2025 (SächsABl. S. 403) außer Kraft.
 

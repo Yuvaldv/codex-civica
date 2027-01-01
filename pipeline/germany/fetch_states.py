@@ -31,7 +31,8 @@ def extra(state: str) -> int:
     (folder / "files").mkdir(exist_ok=True)
     for path in folder.glob("*.html"):
         text = path.read_text(encoding="utf-8")
-        body = text[text.find('id="lesetext"' if state == "sn" else "reiterbox_innen_text"):]
+        start = text.find('id="lesetext"' if state == "sn" else "reiterbox_innen_text")
+        body = text[start if start >= 0 else text.find('class="beitrag"'):]  # Brandenburg has a second layout
         sources |= {html.unescape(s) for s in re.findall(r'<img[^>]*? src="([^"]+)"', body) if page.picture(html.unescape(s))}
         laws |= set(re.findall(r"/federal_laws/(\d+)/redirect", body)) if state == "sn" else set()
     print(len(sources), "pictures,", len(laws), "federal laws", flush=True)

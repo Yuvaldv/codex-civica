@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## I.
 
-- Die [RL Landes-Technologieförderung](./sn-17309-rl-landes-technologiefoerderung.md) vom 27. Juni 2017 (SächsABl. S. 956) wird wie folgt geändert:
+- Die [RL Landes-Technologieförderung](https://www.revosax.sachsen.de/vorschrift/17309) vom 27. Juni 2017 (SächsABl. S. 956) wird wie folgt geändert:
   - **1.** Ziffer I Nummer 1 Satz 2 wird wie folgt neu gefasst:<br/> „Die Förderung soll insbesondere dazu beitragen, die Aussichten auf eine erfolgreiche Beteiligung von kleinen und mittleren Unternehmen (KMU)<sup>1</sup> an HORIZON 2020 zu erhöhen, Innovation und Internationalisierung von KMU zu unterstützen, Informationen über geistige Eigentumsrechte besser zugänglich zu machen, die wirtschaftliche Verwertung von Patenten aus der öffentlichen Forschung zu stärken, die Kooperation und den Erfahrungsaustausch von Unternehmen untereinander sowie mit Hochschulen und Forschungseinrichtungen auszuweiten, gemeinnützige externe Industrieforschungseinrichtungen bei Investitionen in ihre Infrastruktur zu unterstützen, KMU an die Zusammenarbeit mit Hochschulen und Forschungseinrichtungen heranzuführen, mehr technologisches Wissen in KMU zu bringen und Forschungsergebnisse schneller in erfolgreiche Innovationen umzusetzen.“
   - **2.** In Ziffer II Satz 1 wird nach dem Gliederungspunkt „F. Sonstige innovationsunterstützende Maßnahmen“ ein neuer Gliederungspunkt „G. Investitionen gemeinnütziger externer Industrieforschungseinrichtungen“ eingefügt.
   - **3.** In Ziffer II wird nach Abschnitt F Nummer 7 folgender neuer Abschnitt G eingefügt:

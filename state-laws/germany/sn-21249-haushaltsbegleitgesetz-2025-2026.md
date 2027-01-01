@@ -279,7 +279,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 12 Änderung des Gesetzes über das Kommunale Energie- und Klimabudget
 
-- In § 4 Absatz 1 des [Gesetzes über das Kommunale Energie- und Klimabudget](./sn-19811-komekg.md) vom 20. Dezember 2022 (SächsGVBl. S. 705, 737) wird die Angabe „31. Dezember 2025“ durch die Angabe „31. Dezember 2026“ ersetzt.
+- In § 4 Absatz 1 des [Gesetzes über das Kommunale Energie- und Klimabudget](https://www.revosax.sachsen.de/vorschrift/19811) vom 20. Dezember 2022 (SächsGVBl. S. 705, 737) wird die Angabe „31. Dezember 2025“ durch die Angabe „31. Dezember 2026“ ersetzt.
 
 ### Artikel 13 Änderung des Gesetzes über Kindertagesbetreuung
 

@@ -1563,7 +1563,7 @@ generated_by: "pipeline/germany/saxony.py"
   - **2.** § 2 Absatz 4 wird wie folgt gefasst:
     - „(4) Taubblinde im Sinne dieses Gesetzes erhalten zusätzlich monatlich 320 Euro.“
 
-### Artikel 21 [Gesetz über das Kommunale Energie- und Klimabudget (KomEKG)](./sn-19811-komekg.md)
+### Artikel 21 [Gesetz über das Kommunale Energie- und Klimabudget (KomEKG)](https://www.revosax.sachsen.de/vorschrift/19811)
 
 ### Artikel 22 Änderung des Sächsischen Klimafondsgesetzes
 

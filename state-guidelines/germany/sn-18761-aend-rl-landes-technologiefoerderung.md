@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## I.
 
-- Die [RL Landes-Technologieförderung](./sn-17309-rl-landes-technologiefoerderung.md) vom 27. Juni 2017 (SächsABl. S. 956), die zuletzt durch die Richtlinie vom 12. Dezember 2019 (SächsABl. SDr. 2020 S. S 18) geändert worden ist, zuletzt enthalten in der Verwaltungsvorschrift vom 29. November 2019 (SächsABl. SDr. S. S 398), wird wie folgt geändert:
+- Die [RL Landes-Technologieförderung](https://www.revosax.sachsen.de/vorschrift/17309) vom 27. Juni 2017 (SächsABl. S. 956), die zuletzt durch die Richtlinie vom 12. Dezember 2019 (SächsABl. SDr. 2020 S. S 18) geändert worden ist, zuletzt enthalten in der Verwaltungsvorschrift vom 29. November 2019 (SächsABl. SDr. S. S 398), wird wie folgt geändert:
   - **1.** Ziffer II Abschnitt D Nummer 1 Satz 1 wird wie folgt geändert:
     - **a)** Nach dem Wort „Nummer“ wird die Angabe „2.1.1 und“ eingefügt.
     - **b)** Die Angabe „20. November 2015 (BAnz AT 27.11.2015 B1)“ wird durch die Angabe „16. Dezember 2019 (BAnz AT 17.01.2020 B1)“ ersetzt.

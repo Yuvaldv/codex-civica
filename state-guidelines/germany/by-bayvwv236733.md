@@ -52,7 +52,7 @@ generated_by: "pipeline/germany/bavaria.py"
 
 - **1.6.1** Im Rahmen der Nr. [RiVASt](./by-rivast.md) prüft die Staatsanwaltschaft anhand eines aktuellen BZR-Auszugs und der Mitteilung aus dem staatsanwaltschaftlichen Verfahrensregister, ob gegen die verfolgte Person noch von anderen deutschen Behörden eine Strafverfolgung oder Strafvollstreckung betrieben wird. Sie benachrichtigt die betreffenden Staatsanwaltschaften vom laufenden Auslieferungsverfahren, auch in den Fällen, in denen Freiheitsstrafen zur Bewährung ausgesetzt sind, und bei Freiheitsstrafen ohne Bewährung, bei denen zwar kein Suchvermerk im Register, aber auch kein Hinweis auf Verbüßung eingetragen ist.
 
-- **1.6.2** Nach erfolgter Auslieferung ist auf dem Aufnahmeersuchen an die Justizvollzugsanstalt gemäß Nr. 4 [ErgStVollstrO](./by-bayvwv153841.md) der Vermerk „Festnahme im Ausland“ anzubringen.
+- **1.6.2** Nach erfolgter Auslieferung ist auf dem Aufnahmeersuchen an die Justizvollzugsanstalt gemäß Nr. 4 ErgStVollstrO der Vermerk „Festnahme im Ausland“ anzubringen.
 
 - **1.6.3** Die Einweisungsbehörde ist durch die Justizvollzugsanstalt zu unterrichten, wenn sich aus nach Nr. 35 Abs. 1 VGO beigezogenen Personalakten ergibt, dass die gefangene Person in einem früheren Verfahren aus dem Ausland eingeliefert wurde (Vermerk „Festnahme im Ausland“). In Eilfällen sind die Informationen vorab telefonisch zu übermitteln.
 

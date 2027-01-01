@@ -5,7 +5,6 @@ kind: "Staatsvertrag"
 publication_date: "2007-10-10"
 status: "vom 10. Oktober 2007 ( GVBl.I/07, [Nr. 17] , S.235, 236)"
 text_version: "consolidated"
-pictures_missing: 9
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/vertraege/lepro2007_stv_2008"
 source_retrieved_at: "2026-12-31"
@@ -111,7 +110,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - zu (5) Eine leistungsfähige Vernetzung der Hauptstadtregion mit allen Verkehrsträgern dient der Stärkung der Metropolfunktionen, der Intensivierung der Austauschbeziehungen und der Schaffung von Wertschöpfungsketten. Wachsende Verflechtungen im Netz der europäischen Metropolen und auf dem Arbeitsmarkt sowie die Intensivierung des Warenaustauschs, des Wissens- und Kulturtransfers stellen hohe Anforderungen an die Funktion als europäischer Verkehrsknotenpunkt (Gatewayfunktionen).
 
-- Die Verbesserung der internationalen Erreichbarkeit durch den Ausbau attraktiver und hochwertiger infrastruktureller Schnittstellen und Verbindungen insbesondere über Rostock, Sassnitz und Stettin nach Skandinavien, Polen, in die baltischen Staaten und nach Russland (über Frankfurt \Oder\]) sowie über Cottbus in Richtung Breslau und Südpolen und über Dresden in die Tschechische Republik ist erforderlich. Dies schließt nach innen eine konsequente hochwertige Anbindung der regionalen Siedlungs- und Verkehrsknoten an die Metropole ein. Eine hohe Priorität haben die Schaffung eines leistungsfähigen Luftverkehrsanschlusses für die Fernerreichbarkeit der Hauptstadtregion und die Verbesserung der Angebote im Schienenpersonenfernverkehr. Die Logistikfunktion der Region soll durch geeignete Infrastruktur-, Verkehrs- und Dienstleistungsangebote gestärkt werden, um die wachsenden Transitverkehre besser nutzen zu können. Die bestehenden Güterverkehrszentren (GVZ) im Umland der Metropole Berlin dienen dabei als Knotenpunkte für den Güterverkehr. Ihre Funktionalität sollte weiter gestärkt werden.
+- Die Verbesserung der internationalen Erreichbarkeit durch den Ausbau attraktiver und hochwertiger infrastruktureller Schnittstellen und Verbindungen insbesondere über Rostock, Sassnitz und Stettin nach Skandinavien, Polen, in die baltischen Staaten und nach Russland (über Frankfurt \[Oder\]) sowie über Cottbus in Richtung Breslau und Südpolen und über Dresden in die Tschechische Republik ist erforderlich. Dies schließt nach innen eine konsequente hochwertige Anbindung der regionalen Siedlungs- und Verkehrsknoten an die Metropole ein. Eine hohe Priorität haben die Schaffung eines leistungsfähigen Luftverkehrsanschlusses für die Fernerreichbarkeit der Hauptstadtregion und die Verbesserung der Angebote im Schienenpersonenfernverkehr. Die Logistikfunktion der Region soll durch geeignete Infrastruktur-, Verkehrs- und Dienstleistungsangebote gestärkt werden, um die wachsenden Transitverkehre besser nutzen zu können. Die bestehenden Güterverkehrszentren (GVZ) im Umland der Metropole Berlin dienen dabei als Knotenpunkte für den Güterverkehr. Ihre Funktionalität sollte weiter gestärkt werden.
 
 ## zu § 2 Wirtschaftliche Entwicklung
 
@@ -371,23 +370,32 @@ generated_by: "pipeline/germany/brandenburg.py"
     - Energiestrategie 2010. Der energiepolitische Handlungsrahmen des Landes Brandenburg bis zum Jahre 2010, Bericht der Landesregierung Brandenburg, Juni 2002
     - Lokale Agenda 21 – Berlin zukunftsfähig gestalten, Beschluss des Abgeordnetenhauses von Berlin vom 8. Juni 2006, Drs. 15/3245
 
-- [Einschätzung der Umweltauswirkungen der Festlegungen des LEPro 2007 auf die für die Strategische Umweltprüfung relevanten Schutzgüter (SUP-Checkliste) - Seite 1 - (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_17-LEP1.226870.gif" alt="Einschätzung der Umweltauswirkungen der Festlegungen des LEPro 2007 auf die für die Strategische Umweltprüfung relevanten Schutzgüter (SUP-Checkliste) - Seite 1 -" />
 
-- Einschätzung der Umweltauswirkungen der Festlegungen des LEPro 2007 auf die für die Strategische Umweltprüfung relevanten Schutzgüter (SUP-Checkliste) - Seite 2 - (nur im Original)
 
-- Einschätzung der Umweltauswirkungen der Festlegungen des LEPro 2007 auf die für die Strategische Umweltprüfung relevanten Schutzgüter (SUP-Checkliste) - Seite 3 - (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_17-LEP2.226872.gif" alt="Einschätzung der Umweltauswirkungen der Festlegungen des LEPro 2007 auf die für die Strategische Umweltprüfung relevanten Schutzgüter (SUP-Checkliste) - Seite 2 -" />
 
-- Einschätzung der Umweltauswirkungen der Festlegungen des LEPro 2007 auf die für die Strategische Umweltprüfung relevanten Schutzgüter (SUP-Checkliste) - Seite 4 - (nur im Original)
 
-- Einschätzung der Umweltauswirkungen der Festlegungen des LEPro 2007 auf die für die Strategische Umweltprüfung relevanten Schutzgüter (SUP-Checkliste) - Seite 5 - (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_17-LEP3.226874.gif" alt="Einschätzung der Umweltauswirkungen der Festlegungen des LEPro 2007 auf die für die Strategische Umweltprüfung relevanten Schutzgüter (SUP-Checkliste) - Seite 3 -" />
 
-- Einschätzung der Umweltauswirkungen der Festlegungen des LEPro 2007 auf die für die Strategische Umweltprüfung relevanten Schutzgüter (SUP-Checkliste) - Seite 6 - (nur im Original)
 
-- Einschätzung der Umweltauswirkungen der Festlegungen des LEPro 2007 auf die für die Strategische Umweltprüfung relevanten Schutzgüter (SUP-Checkliste) - Seite 7 - (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_17-LEP4.226876.gif" alt="Einschätzung der Umweltauswirkungen der Festlegungen des LEPro 2007 auf die für die Strategische Umweltprüfung relevanten Schutzgüter (SUP-Checkliste) - Seite 4 -" />
 
-- Einschätzung der Umweltauswirkungen der Festlegungen des LEPro 2007 auf die für die Strategische Umweltprüfung relevanten Schutzgüter (SUP-Checkliste) - Seite 8 - (nur im Original)
 
-- Einschätzung der Umweltauswirkungen der Festlegungen des LEPro 2007 auf die für die Strategische Umweltprüfung relevanten Schutzgüter (SUP-Checkliste) - Seite 9 - (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_17-LEP5.226878.gif" alt="Einschätzung der Umweltauswirkungen der Festlegungen des LEPro 2007 auf die für die Strategische Umweltprüfung relevanten Schutzgüter (SUP-Checkliste) - Seite 5 -" />
+
+
+- <img src="/img/germany/brandenburg/fm_69_17-LEP6.226880.gif" alt="Einschätzung der Umweltauswirkungen der Festlegungen des LEPro 2007 auf die für die Strategische Umweltprüfung relevanten Schutzgüter (SUP-Checkliste) - Seite 6 -" />
+
+
+- <img src="/img/germany/brandenburg/fm_69_17-LEP7.226882.gif" alt="Einschätzung der Umweltauswirkungen der Festlegungen des LEPro 2007 auf die für die Strategische Umweltprüfung relevanten Schutzgüter (SUP-Checkliste) - Seite 7 -" />
+
+
+- <img src="/img/germany/brandenburg/fm_69_17-LEP8.226884.gif" alt="Einschätzung der Umweltauswirkungen der Festlegungen des LEPro 2007 auf die für die Strategische Umweltprüfung relevanten Schutzgüter (SUP-Checkliste) - Seite 8 -" />
+
+
+- <img src="/img/germany/brandenburg/fm_69_17-LEP9.226886.gif" alt="Einschätzung der Umweltauswirkungen der Festlegungen des LEPro 2007 auf die für die Strategische Umweltprüfung relevanten Schutzgüter (SUP-Checkliste) - Seite 9 -" />
+
 
 ## Zusammenfassende Erklärung
 

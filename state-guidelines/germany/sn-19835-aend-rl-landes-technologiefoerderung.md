@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## I.
 
-- Die [RL Landes-Technologieförderung](./sn-17309-rl-landes-technologiefoerderung.md) vom 27. Juni 2017 (SächsABl. S. 956), die zuletzt durch die Richtlinie vom 21. Dezember 2021 (SächsABl. 2022 S. 45) geändert worden ist, zuletzt enthalten in der Verwaltungsvorschrift vom 28. November 2021 (SächsABl. SDr. S. S 224), wird wie folgt geändert:
+- Die [RL Landes-Technologieförderung](https://www.revosax.sachsen.de/vorschrift/17309) vom 27. Juni 2017 (SächsABl. S. 956), die zuletzt durch die Richtlinie vom 21. Dezember 2021 (SächsABl. 2022 S. 45) geändert worden ist, zuletzt enthalten in der Verwaltungsvorschrift vom 28. November 2021 (SächsABl. SDr. S. S 224), wird wie folgt geändert:
 
 - In Ziffer III Satz 1 wird die Angabe „2022“ durch die Angabe „2024“ ersetzt.
 

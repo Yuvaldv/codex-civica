@@ -3,7 +3,7 @@ title: "Richtlinien für die Vergabe von Zuwendungen zur Durchführung von Ausst
 state: "Bayern"
 kind: "Verwaltungsvorschrift"
 publication_date: "2026-10-21"
-text_from: "2027-01-01"
+this_version_from: "2027-01-01"
 last_day: "2029-12-31"
 ending_kind: "expired"
 status: "Bekanntmachung des Bayerischen Staatsministeriums für Wissenschaft und Kunst über die Richtlinien für die Vergabe von Zuwendungen zur Durchführung von Ausstellungen vom 21. Oktober 2026 (BayMBl. Nr. 466)"

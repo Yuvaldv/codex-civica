@@ -96,7 +96,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## VIII. Inkrafttreten und Außerkrafttreten
 
-- Diese Verwaltungsvorschrift tritt am Tag nach der Veröffentlichung in Kraft. Die [VwV Jahresabschluss 2025](./sn-21339-vwv-jahresabschluss-2025.md) vom 15. September 2025 (SächsABl. S. 978), enthalten in der Verwaltungsvorschrift vom 2. Dezember 2025 (SächsABl. SDr. S. S 222), tritt am 31. Dezember 2026 außer Kraft.
+- Diese Verwaltungsvorschrift tritt am Tag nach der Veröffentlichung in Kraft. Die [VwV Jahresabschluss 2025](https://www.revosax.sachsen.de/vorschrift/21339) vom 15. September 2025 (SächsABl. S. 978), enthalten in der Verwaltungsvorschrift vom 2. Dezember 2025 (SächsABl. SDr. S. S 222), tritt am 31. Dezember 2026 außer Kraft.
 
 - Dresden, den 1. Oktober 2026
 

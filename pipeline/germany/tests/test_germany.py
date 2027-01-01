@@ -440,6 +440,15 @@ class StateLaw(unittest.TestCase):
         from germany import brandenburg
         lists = html.fromstring('<div><ol type="a" start="26"><li>x</li><li>y</li></ol><ol style="list-style-type: upper-roman"><li>x</li><li value="4">y</li></ol></div>')
         self.assertEqual([list(brandenburg.numbered(x).values()) for x in lists], [["z.", "aa."], ["I.", "IV."]])
+        odd = html.fromstring('<ol type="aa" start="2"><li>x</li></ol>')  # no such type: a browser shows a number
+        self.assertEqual(list(brandenburg.numbered(odd).values()), ["2."])
+
+    def test_brandenburg_says_what_has_ended(self):
+        from germany import states_convert
+        page = {"state": "bb", "kind": "guideline", "errors": [], "body": "# X\n\n- Wortlaut\n"}
+        ended = {"title": "X", "status": "vom 4. Juli 2025 (ABl./25) Außer Kraft getreten am 31. Dezember 2026 (ABl./25)"}
+        self.assertEqual(states_convert.reason(page | {"fields": ended}), "außer Kraft seit: 31. Dezember 2026")
+        self.assertIsNone(states_convert.reason(page | {"fields": {"title": "X", "status": "vom 4. Juli 2025"}}))
 
 
 if __name__ == "__main__":

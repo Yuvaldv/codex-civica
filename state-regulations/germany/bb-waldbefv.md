@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2004-05-03"
 status: "vom 3. Mai 2004 ( GVBl.II/04, [Nr. 12] , S.323) zuletzt geändert durch Artikel 129 des Gesetzes vom 5. März 2024 ( GVBl.I/24, [Nr. 9] , S.48)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/waldbefv"
 source_retrieved_at: "2026-12-31"
@@ -48,4 +47,4 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 - Potsdam, den 3. Mai 2004
 - Der Minister für Landwirtschaft, Umweltschutz und Raumordnung<br/>Wolfgang Birthler
-- Anlage: Gestattungsmuster  (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_790-01-1.GIF" alt="Anlage: Gestattungsmuster " />

@@ -25,7 +25,7 @@ generated_by: "pipeline/germany/saxony.py"
 ### § 1  Begriffsbestimmung und Anwendungsbereich
 
 - **(1)** Gefährliche Hunde im Sinne dieses Gesetzes sind Hunde, deren Gefährlichkeit vermutet oder im Einzelfall festgestellt wird.
-- **(2)** <sup>1</sup>Das Staatsministerium des Innern bestimmt im Einvernehmen mit dem Staatsministerium für Soziales durch [Rechtsverordnung](../../state-regulations/germany/sn-2372-saechsische-foerdermitteldatenbankverordnung.md), bei welchen Hunden die Gefährlichkeit vermutet wird. <sup>2</sup>Hierunter fallen Hundegruppen, bei denen durch eine Zuchtauswahl eine besondere Angriffsbereitschaft, ein Beißverhalten ohne Hemmung und eine herabgesetzte Empfindlichkeit gegen Angriffe des Gegners gefördert worden ist und denen wegen ihrer Beißkraft eine abstrakte Gefährlichkeit zugesprochen werden muss.
+- **(2)** <sup>1</sup>Das Staatsministerium des Innern bestimmt im Einvernehmen mit dem Staatsministerium für Soziales durch [Rechtsverordnung](https://www.revosax.sachsen.de/Text.link?stid=2372), bei welchen Hunden die Gefährlichkeit vermutet wird. <sup>2</sup>Hierunter fallen Hundegruppen, bei denen durch eine Zuchtauswahl eine besondere Angriffsbereitschaft, ein Beißverhalten ohne Hemmung und eine herabgesetzte Empfindlichkeit gegen Angriffe des Gegners gefördert worden ist und denen wegen ihrer Beißkraft eine abstrakte Gefährlichkeit zugesprochen werden muss.
 - **(3)** <sup>1</sup>Im Einzelfall gefährliche Hunde sind insbesondere Hunde,
   - **1.** die sich gegenüber Menschen oder Tieren als aggressiv erwiesen haben,
   - **2.** die zum Hetzen oder Reißen von Wild oder Nutztieren neigen oder
@@ -75,7 +75,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### § 8  Sachkunde
 
-- <sup>1</sup>Der Nachweis der erforderlichen Sachkunde (§ 5 Abs. 1 Nr. 2) umfasst theoretische Kenntnisse und praktische Fähigkeiten zu Haltung und Umgang mit der betreffenden Tierart. <sup>2</sup>Hierzu zählen insbesondere Kenntnisse über die natürlichen Bedürfnisse und das Verhalten von Hunden und der vorausschauende und einfühlsame Umgang mit dem Individuum. <sup>3</sup>Das Nähere regelt eine [Rechtsverordnung](../../state-regulations/germany/sn-2372-saechsische-foerdermitteldatenbankverordnung.md) des Staatsministeriums des Innern im Einvernehmen mit dem Staatsministerium für Soziales.<sup>2</sup>
+- <sup>1</sup>Der Nachweis der erforderlichen Sachkunde (§ 5 Abs. 1 Nr. 2) umfasst theoretische Kenntnisse und praktische Fähigkeiten zu Haltung und Umgang mit der betreffenden Tierart. <sup>2</sup>Hierzu zählen insbesondere Kenntnisse über die natürlichen Bedürfnisse und das Verhalten von Hunden und der vorausschauende und einfühlsame Umgang mit dem Individuum. <sup>3</sup>Das Nähere regelt eine [Rechtsverordnung](https://www.revosax.sachsen.de/Text.link?stid=2372) des Staatsministeriums des Innern im Einvernehmen mit dem Staatsministerium für Soziales.<sup>2</sup>
 
 ### § 9  Zuverlässigkeit
 

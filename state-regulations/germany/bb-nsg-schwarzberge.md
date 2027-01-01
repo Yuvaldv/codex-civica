@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2002-12-17"
 status: "vom 17. Dezember 2002 ( GVBl.II/03, [Nr. 13] , S.262) geändert durch Artikel 9 der Verordnung vom 11. Dezember 2018 ( GVBl.II/19, [Nr. 5] , S.6)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsg_schwarzberge"
 source_retrieved_at: "2026-12-31"

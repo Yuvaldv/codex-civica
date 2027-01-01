@@ -14,7 +14,7 @@ generated_by: "pipeline/germany/bavaria.py"
 ---
 # 3101-J Ergänzungsvorschriften zur Gerichtsvollzieherordnung (ErgGVO) Bekanntmachung des Bayerischen Staatsministeriums der Justiz vom 7. März 1980, Az. 2344 - V - 76/80 (JMBl. S. 43)
 
-- Zur Ergänzung der [Gerichtsvollzieherordnung (GVO)](./by-bayvv-3101-j-562.md) vom 6. August 2013 (JMBl S. 95) werden folgende Bestimmungen erlassen:
+- Zur Ergänzung der Gerichtsvollzieherordnung (GVO) vom 6. August 2013 (JMBl S. 95) werden folgende Bestimmungen erlassen:
 
 ## Teil 1  (noch nicht in Kraft)
 

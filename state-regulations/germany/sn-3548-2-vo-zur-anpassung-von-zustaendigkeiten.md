@@ -169,7 +169,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ### Artikel 33  Änderung der Verordnung zur Durchführung des Gesetzes zum Schutzes der Bevölkerung vor gefährlichen Hunden
 
-- § 4 der Verordnung des Sächsischen Staatsministeriums des Innern zur Durchführung des Gesetzes zum Schutze der Bevölkerung vor gefährlichen Hunden ([DVOGefHundG](./sn-2372-saechsische-foerdermitteldatenbankverordnung.md)) vom 1. November 2000 (SächsGVBl. S. 467) wird wie folgt geändert:
+- § 4 der Verordnung des Sächsischen Staatsministeriums des Innern zur Durchführung des Gesetzes zum Schutze der Bevölkerung vor gefährlichen Hunden ([DVOGefHundG](https://www.revosax.sachsen.de/Text.link?stid=2372)) vom 1. November 2000 (SächsGVBl. S. 467) wird wie folgt geändert:
   - **1.** In Absatz 1 Satz 2 wird die Angabe „Staatsministerium für Soziales, Gesundheit, Jugend und Familie“ durch die Worte „Staatsministerium für Soziales“ ersetzt.
   - **2.** In Absatz 6 Satz 2 wird die Angabe „Staatsministerium für Soziales, Gesundheit, Jugend und Familie“ durch die Worte „Staatsministerium für Soziales“ ersetzt.
 

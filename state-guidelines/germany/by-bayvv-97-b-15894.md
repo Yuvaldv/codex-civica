@@ -3,7 +3,7 @@ title: "Richtlinie zum FörderprogrammErgänzender Nahverkehrsangebote zur Verbe
 state: "Bayern"
 kind: "Verwaltungsvorschrift"
 publication_date: "2026-10-02"
-text_from: "2027-01-01"
+this_version_from: "2027-01-01"
 last_day: "2030-12-31"
 ending_kind: "expired"
 status: "Bekanntmachung des Bayerischen Staatsministeriums für Wohnen, Bau und Verkehr über die Richtlinie zum Förderprogramm Ergänzender Nahverkehrsangebote zur Verbesserung der Mobilität im ländlichen Raum (ErNa) vom 2. Oktober 2026 (BayMBl. Nr. 475)"
@@ -169,7 +169,7 @@ generated_by: "pipeline/germany/bavaria.py"
 
 ## 12\. Inkrafttreten, Außerkrafttreten
 
-- <sup>1</sup>Diese Bekanntmachung tritt am 1. Januar 2027 in Kraft und mit Ablauf des 31. Dezember 2030 außer Kraft. <sup>2</sup>Mit Ablauf des 31. Dezember 2026 tritt die [Bekanntmachung des Bayerischen Staatsministerium für Wohnen, Bau und Verkehr vom 16. Mai 2023](./by-bayvv-97-b-13808.md) (BayMBl. Nr. 275) außer Kraft.
+- <sup>1</sup>Diese Bekanntmachung tritt am 1. Januar 2027 in Kraft und mit Ablauf des 31. Dezember 2030 außer Kraft. <sup>2</sup>Mit Ablauf des 31. Dezember 2026 tritt die Bekanntmachung des Bayerischen Staatsministerium für Wohnen, Bau und Verkehr vom 16. Mai 2023 (BayMBl. Nr. 275) außer Kraft.
 
 ## Schlussformel
 

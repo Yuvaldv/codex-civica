@@ -21,7 +21,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## \[zuletzt geändert durch VwV vom 9. Oktober 2025 (SächsABl. S. 1034) mit Wirkung ab 31. Oktober 2025\]
 
-- Auf Grund des [Gesetzes über das Kommunale Energie- und Klimabudget](../../state-laws/germany/sn-19811-komekg.md) vom 20. Dezember 2022 (SächsGVBl. S. 705, 737), zuletzt geändert durch Artikel 12 des Gesetzes vom 27. Juni 2025 (SächsGVBl. S. 285), wird folgende Verwaltungsvorschrift erlassen:
+- Auf Grund des [Gesetzes über das Kommunale Energie- und Klimabudget](https://www.revosax.sachsen.de/vorschrift/19811) vom 20. Dezember 2022 (SächsGVBl. S. 705, 737), zuletzt geändert durch Artikel 12 des Gesetzes vom 27. Juni 2025 (SächsGVBl. S. 285), wird folgende Verwaltungsvorschrift erlassen:
 
 ## Inhaltsübersicht
 
@@ -54,7 +54,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## I. Allgemeine Grundsätze
 
-- Vor dem Hintergrund der zunehmend spürbaren Auswirkungen des Klimawandels beschreibt das Energie- und Klimaprogramm Sachsen 2021 die strategische Ausrichtung der Energie- und Klimapolitik für Sachsen bis 2030 und stellt die notwendigen Handlungsansätze für Klimaschutz, Energiewende und Klimaanpassung dar. Die kommunale Ebene ist dabei ein wesentlicher Akteur, da sich die damit verbundenen Herausforderungen dort vielfältig niederschlagen. Daher erhalten die Kommunen mit dem [Gesetz über das Kommunale Energie- und Klimabudget](../../state-laws/germany/sn-19811-komekg.md) unter Berücksichtigung der kommunalen Selbstverwaltung zweckgebundene Zuweisungen für Investitionen und Maßnahmen insbesondere mit dem Ziel einer klimafreundlichen Sicherstellung der Daseinsvorsorge in kommunaler Zuständigkeit.
+- Vor dem Hintergrund der zunehmend spürbaren Auswirkungen des Klimawandels beschreibt das Energie- und Klimaprogramm Sachsen 2021 die strategische Ausrichtung der Energie- und Klimapolitik für Sachsen bis 2030 und stellt die notwendigen Handlungsansätze für Klimaschutz, Energiewende und Klimaanpassung dar. Die kommunale Ebene ist dabei ein wesentlicher Akteur, da sich die damit verbundenen Herausforderungen dort vielfältig niederschlagen. Daher erhalten die Kommunen mit dem [Gesetz über das Kommunale Energie- und Klimabudget](https://www.revosax.sachsen.de/vorschrift/19811) unter Berücksichtigung der kommunalen Selbstverwaltung zweckgebundene Zuweisungen für Investitionen und Maßnahmen insbesondere mit dem Ziel einer klimafreundlichen Sicherstellung der Daseinsvorsorge in kommunaler Zuständigkeit.
 
 ## II. Verwendungszweck
 
@@ -78,7 +78,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## IV. Weiterreichen der Zuweisungen
 
-- Die Zuweisungsempfangenden können die Zuweisungen an Letztempfangende zur Verwirklichung von Investitionen und Maßnahmen nach Ziffer II weiterreichen. Ein Anspruch auf Weiterreichung besteht nicht. Bei einer Weiterreichung durch die Zuweisungsempfangenden sind alle maßgebenden Bestimmungen des [Gesetzes über das Kommunale Energie- und Klimabudget](../../state-laws/germany/sn-19811-komekg.md) und dieser Verwaltungsvorschrift den Letztempfangenden aufzuerlegen. Dies betrifft insbesondere die zweckentsprechende Verwendung für eine konkrete Investition oder Maßnahme, die Höhe der Zuweisung und den Verwendungsnachweis. In diesen Fällen haben die Zuweisungsempfangenden den Letztempfangenden auch ein Prüfungsrecht für die Zuweisungsempfangenden, die Landesdirektion Sachsen, das Staatsministerium für Wirtschaft, Arbeit, Energie und Klimaschutz sowie für den Sächsischen Rechnungshof aufzuerlegen.
+- Die Zuweisungsempfangenden können die Zuweisungen an Letztempfangende zur Verwirklichung von Investitionen und Maßnahmen nach Ziffer II weiterreichen. Ein Anspruch auf Weiterreichung besteht nicht. Bei einer Weiterreichung durch die Zuweisungsempfangenden sind alle maßgebenden Bestimmungen des [Gesetzes über das Kommunale Energie- und Klimabudget](https://www.revosax.sachsen.de/vorschrift/19811) und dieser Verwaltungsvorschrift den Letztempfangenden aufzuerlegen. Dies betrifft insbesondere die zweckentsprechende Verwendung für eine konkrete Investition oder Maßnahme, die Höhe der Zuweisung und den Verwendungsnachweis. In diesen Fällen haben die Zuweisungsempfangenden den Letztempfangenden auch ein Prüfungsrecht für die Zuweisungsempfangenden, die Landesdirektion Sachsen, das Staatsministerium für Wirtschaft, Arbeit, Energie und Klimaschutz sowie für den Sächsischen Rechnungshof aufzuerlegen.
 
 ## V. Berechnung, Festsetzung und Zahlung
 

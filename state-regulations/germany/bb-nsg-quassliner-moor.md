@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "1999-10-11"
 status: "vom 11. Oktober 1999 (GVBl.II/99, [Nr. 29], S.594) geändert durch Artikel 7 der Verordnung vom 11. Dezember 2018 ( GVBl.II/19, [Nr. 5] , S.5)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsg_quassliner_moor"
 source_retrieved_at: "2026-12-31"

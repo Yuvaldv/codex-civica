@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## I.
 
-- Die [RL Landes-Technologieförderung](./sn-17309-rl-landes-technologiefoerderung.md) vom 27. Juni 2017 (SächsABl. S. 956), die zuletzt durch die Richtlinie vom 26. Juni 2020 (SächsABl. S. 796) geändert worden ist, zuletzt enthalten in der Verwaltungsvorschrift vom 28. November 2021 (SächsABl. SDr. S. S 224), wird wie folgt geändert:
+- Die [RL Landes-Technologieförderung](https://www.revosax.sachsen.de/vorschrift/17309) vom 27. Juni 2017 (SächsABl. S. 956), die zuletzt durch die Richtlinie vom 26. Juni 2020 (SächsABl. S. 796) geändert worden ist, zuletzt enthalten in der Verwaltungsvorschrift vom 28. November 2021 (SächsABl. SDr. S. S 224), wird wie folgt geändert:
   - **1.** In Ziffer I Nummer 1 Satz 2 wird die Angabe „2020“ durch das Wort „EUROPE“ ersetzt.
   - **2.** In Ziffer I Nummer 2 werden die Wörter „Artikel 13 des Gesetzes vom 15. Dezember 2016 (SächsGVBl. S. 630)“ durch die Wörter „Artikel 1 des Gesetzes vom 21. Mai 2021 (SächsGVBl. S. 578)“ ersetzt.
   - **3.** Ziffer I Nummer 3 wird wie folgt geändert:

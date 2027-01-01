@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2003-11-12"
 status: "vom 12. November 2003 ( GVBl.II/03, [Nr. 31] , S.692) geändert durch Artikel 9 der Verordnung vom 10. November 2016 ( GVBl.II/16, [Nr. 63] )"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsg_ostufer_stossdorfer_see"
 source_retrieved_at: "2026-12-31"

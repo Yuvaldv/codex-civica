@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2006-12-06"
 status: "vom 6. Dezember 2006 ( GVBl.II/06, [Nr. 33] , S.550) zuletzt geändert durch Artikel 133 Absatz 4 des Gesetzes vom 5. März 2024 ( GVBl.I/24, [Nr. 9] , S.49)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsgfinowtalpregnitz"
 source_retrieved_at: "2026-12-31"
@@ -166,7 +165,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Potsdam, den 6. Dezember 2006
 - Der Minister für Ländliche Entwicklung, <br/>Umwelt und Verbraucherschutz
 - Dr. Dietmar Woidke
-- Kartenskizze zur Verordnung über das Naturschutzgebiet „Finowtal-Pregnitzfließ“ (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_33-Fin-1.GIF" alt="Kartenskizze zur Verordnung über das Naturschutzgebiet „Finowtal-Pregnitzfließ“" />
+
 - Anlage 3<br/>(zu § 2 Abs. 2)
 
 ## 1\. Topografische Karte Maßstab 1 : 25 000

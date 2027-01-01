@@ -148,7 +148,7 @@ generated_by: "pipeline/germany/saxony.py"
     - **dd)** bei Hinterlegungen aufgrund von § 117 Absatz 2 sowie der §§ 120, 121, 124, 126, 135 bis 144 und 157 des Gesetzes über die Zwangsversteigerung und die Zwangsverwaltung.
 
 - **4.** Anwendung der Aktenordnung
-  - **a)** Soweit vorstehend nichts anders bestimmt, ist auf die Hinterlegungssachen die [VwV Aktenordnung](./sn-21452-vwv-aktenordnung.md) entsprechend anzuwenden.
+  - **a)** Soweit vorstehend nichts anders bestimmt, ist auf die Hinterlegungssachen die [VwV Aktenordnung](https://www.revosax.sachsen.de/vorschrift/21452) entsprechend anzuwenden.
   - **b)** Die Aufbewahrungsfrist beginnt mit dem auf das Jahr der Weglegung folgenden Jahr. Als Jahr der Weglegung gilt bei Hinterlegungen das Jahr, in dem die Hinterlegung beendet wurde oder die Fristen der §§ 27 und 28 [SächsHintG](https://www.revosax.sachsen.de/Text.link?stid=13912) abgelaufen sind.
 
 ## VI. Übergangs- und Schlussbestimmungen

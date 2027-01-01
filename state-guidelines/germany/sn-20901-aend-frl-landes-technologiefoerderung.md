@@ -20,7 +20,7 @@ generated_by: "pipeline/germany/saxony.py"
 
 ## I.
 
-- Die [Richtlinie Landes-Technologieförderung](./sn-17309-rl-landes-technologiefoerderung.md) vom 27. Juni 2017 (SächsABl. S. 956), die zuletzt durch die Richtlinie vom 30. Juni 2023 (SächsABl. S. 988) geändert worden ist, zuletzt enthalten in der Verwaltungsvorschrift vom 21. November 2023 (SächsABl. SDr. S. S 300), wird wie folgt geändert:
+- Die [Richtlinie Landes-Technologieförderung](https://www.revosax.sachsen.de/vorschrift/17309) vom 27. Juni 2017 (SächsABl. S. 956), die zuletzt durch die Richtlinie vom 30. Juni 2023 (SächsABl. S. 988) geändert worden ist, zuletzt enthalten in der Verwaltungsvorschrift vom 21. November 2023 (SächsABl. SDr. S. S 300), wird wie folgt geändert:
   - **1.** In Ziffer I Nummer 2 wird die Angabe „§§ 23 und 44 der Sächsischen Haushaltsordnung“ durch die Angabe „§§ 23, 44 und 44a der Sächsischen Haushaltsordnung“ ersetzt.
   - **2.** Ziffer I Nummer 3 wird wie folgt geändert:
     - **a)** In Buchstabe a wird die Angabe „vom 26.6.2014, S. 1, L 283 vom 27.9.2014, S. 65), die zuletzt durch die Verordnung (EU) Nr. 2021/1237 der Kommission vom 23. Juli 2021 (ABl. L 270 vom 29.7.2021, S. 39) geändert worden ist“ durch die Angabe „vom 26.6.2014, S. 1) in der Fassung der Verordnung (EU) Nr. 2023/1315 der Kommission vom 23. Juni 2023 (ABl. L 167 vom 30.6.2023, S. 1)“ ersetzt.

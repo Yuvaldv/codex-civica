@@ -3,7 +3,7 @@ title: "Prüfungsordnung der Landesdirektion Sachsen für die Fortbildungsprüfu
 state: "Sachsen"
 kind: "Verwaltungsvorschrift"
 publication_date: "2026-09-16"
-text_from: "2027-01-01"
+this_version_from: "2027-01-01"
 status: "Prüfungsordnung der Landesdirektion Sachsen für die Fortbildungsprüfung zum anerkannten Abschluss Geprüfte Fachkraft zur Arbeits- und Berufsförderung vom 16. September 2026 (SächsABl. S. 823)"
 classification: "245"
 text_version: "consolidated"

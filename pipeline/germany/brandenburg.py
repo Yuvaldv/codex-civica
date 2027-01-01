@@ -48,8 +48,10 @@ def roman(n: int) -> str:
 
 def style_of(x) -> str:
     m = re.search(r"list-style(?:-type)?\s*:\s*([a-z-]+)", x.get("style") or "")
-    kind = m[1] if m else x.get("type") or "decimal"
-    return STYLES.get(kind, kind)
+    if m:
+        return STYLES.get(m[1], m[1])
+    kind = x.get("type") or "decimal"
+    return STYLES.get(kind, "decimal" if kind not in BULLETS else kind)  # type="aa" is no type: a browser counts 1, 2, 3
 
 
 def numbered(x) -> dict:
@@ -144,6 +146,8 @@ def convert(path: Path) -> tuple[str, dict, str, list[str], dict]:
     article = found[0]
     for x in article.xpath(".//input"):  # a form: what a browser shows for it
         x.tail = {"checkbox": "☐", "radio": "○"}.get(x.get("type"), "____") + (x.tail or "")
+        x.drop_tree()
+    for x in article.xpath('.//img[@src=""]'):  # the template's own place for a picture, unused
         x.drop_tree()
     annexes = []
     for x in article.xpath('.//*[@id="att_headline"]'):  # the list of the site itself, with the size of each file
