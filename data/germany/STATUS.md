@@ -70,3 +70,17 @@ All three complete, 1.1.2027. Left out: Bavaria 58 out of force. Saxony 2,087 en
 force, 299 that only change or correct other acts. Brandenburg 51 whose page says "Kein Text vorhanden", 7 out of force.
 75 texts of Bavaria and Saxony and 7 of Brandenburg ended on 31.12.2026: read again at the source on 1.1.2027, none was extended. To refresh, fetch
 the lists of the portals again: Brandenburg takes an ended text off its list and writes "Außer Kraft getreten am" on its page.
+
+## Municipal law: survey of 1.1.2027, on hold
+
+The owner wants every city, town and municipality, and paused this until the week of 4.1.2027. Nothing is converted.
+
+- List of all: "Anschriftenverzeichnis" of destatis.de (xlsx, sheet Anschriften_31_01_2026): about 10,750 municipalities with population and e-mail, whose
+  domain usually shows the website: about 5,200 domains. Rows repeat: count by the eight-digit key (AGS).
+- No shared database found. Each place publishes its own, mostly PDF. Web searches only, so one may exist.
+- Opened: Munich (about 350 entries, web pages and PDF), Cologne, Stuttgart, Düsseldorf, Leipzig, Dortmund, Dresden (about 220), Hanover, Nuremberg, Münster, Wiesbaden,
+  Saarbrücken, Heidelberg (about 260; robots.txt asks for 30 s), Heilbronn. Dresden asks for 5 s. Frankfurt answered 403 for a guessed address; Freiburg's
+  address was wrong (404). Terms of use not read yet.
+- Suggested order: about 80 cities over 100,000 people, then places over 20,000, then the rest.
+- Before the rest: the site must be built differently (several hundred thousand texts expected; the build already needs most of 16 GB; the network
+  allows all public websites since 1.1.2027).
