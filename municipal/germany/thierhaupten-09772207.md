@@ -31,7 +31,7 @@ Eine eigene Seite mit den Satzungen haben wir auf der Website nicht gefunden. Su
 - Anschrift: Marktplatz 1, 86672 Thierhaupten
 - Telefon: [08271 8057-14](tel:+498271805714)
 - E-Mail: [poststelle@thierhaupten.de](mailto:poststelle@thierhaupten.de)
-- [Kontakt](https://www.thierhaupten.de/bekanntmachungen/) auf der Website
+- [Impressum](https://www.thierhaupten.de/impressum/) auf der Website
 
 ## Landkreis
 

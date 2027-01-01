@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - **Stadt Ludwigsstadt**
 - Anschrift: Postfach 5, 96333 Ludwigsstadt
 - E-Mail: [info@ludwigsstadt.de](mailto:info@ludwigsstadt.de)
-- [Kontakt](https://www.ludwigsstadt.de/satzungen-und-verordnungen/) auf der Website
+- [Kontakt](https://www.ludwigsstadt.de/kontakt/) auf der Website
 
 ## Landkreis
 

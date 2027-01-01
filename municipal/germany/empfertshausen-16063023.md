@@ -23,6 +23,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - **Website (EG Dermbach):** [dermbach.de](https://www.dermbach.de/)
 - **Ortsrecht und Satzungen (EG Dermbach):** [Satzungen und Ortsrecht](https://www.dermbach.de/gemeinde/satzungen-und-ortsrecht)
 - **Amtsblatt oder Mitteilungsblatt (EG Dermbach):** [Amtsblatt](https://www.dermbach.de/gemeinde/oeffentliche-bekanntmachungen/amtsblatt)
+- **Bekanntmachungen (EG Dermbach):** [Öffentliche Bekanntmachungen](https://www.dermbach.de/gemeinde/oeffentliche-bekanntmachungen)
 
 ## Wer hilft weiter?
 

@@ -32,7 +32,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - **Gemeinde Gebenbach**
 - Anschrift: Herbert-Falk-Straße 5, 92256 Hahnbach
 - E-Mail: [gemeinde@gebenbach.de](mailto:gemeinde@gebenbach.de)
-- [Kontakt](https://www.gebenbach.de/aktuelles/bekanntmachung-von-manoevern-16-11-18-11-2026/) auf der Website
+- [Impressum](https://www.gebenbach.de/impressum/) auf der Website
 
 Die Gemeinde gehört außerdem zu dieser Verwaltung:
 
@@ -40,7 +40,7 @@ Die Gemeinde gehört außerdem zu dieser Verwaltung:
 - Anschrift: Herbert-Falk-Straße 5, 92256 Hahnbach
 - Telefon: [09664 / 91340](tel:+49966491340)
 - E-Mail: [vg@hahnbach.de](mailto:vg@hahnbach.de)
-- [Kontakt](https://www.hahnbach.de/impressum/) auf der Website
+- [Impressum](https://www.hahnbach.de/impressum) auf der Website
 
 ## Landkreis
 

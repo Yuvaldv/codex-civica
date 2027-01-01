@@ -39,7 +39,7 @@ Die Gemeinde gehört außerdem zu dieser Verwaltung:
 - **Verwaltungsgemeinschaft Zschopau**
 - Anschrift: Altmarkt 2, 09405 Zschopau
 - E-Mail: [stadtmarketing@zschopau.de](mailto:stadtmarketing@zschopau.de)
-- [Kontakt](https://www.zschopau.de/aktuelles-bekanntmachungen) auf der Website
+- [Impressum](https://www.zschopau.de/impressum) auf der Website
 
 ## Landkreis
 

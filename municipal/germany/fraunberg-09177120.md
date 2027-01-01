@@ -8,7 +8,7 @@ kind: "Gemeinde"
 key: "09177120"
 population: 3914
 website: "https://www.fraunberg.de/"
-law_page: "https://www.fraunberg.de/satzungen/"
+law_page: "https://www.fraunberg.de/satzungen"
 source_name: "Anschriftenverzeichnis der Statistischen Ämter des Bundes und der Länder"
 source_url: "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Publikationen/Downloads/anschriftenverzeichnis-5119101.html"
 source_retrieved_at: "2027-01-01"
@@ -21,7 +21,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 ## Offizielle Seiten
 
 - **Website:** [fraunberg.de](https://www.fraunberg.de/)
-- **Ortsrecht und Satzungen:** [Satzungen und Verordnungen](https://www.fraunberg.de/satzungen/)
+- **Ortsrecht und Satzungen:** [Satzungen und Verordnungen](https://www.fraunberg.de/satzungen)
 - **Amtsblatt oder Mitteilungsblatt:** [Mitteilungsblatt](https://www.fraunberg.de/mitteilungsblatt/)
 - **Bekanntmachungen:** [Amtliche Bekanntmachungen](https://www.fraunberg.de/amtliche-bekanntmachungen)
 
@@ -31,7 +31,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Rathausplatz 1, 85447 Fraunberg
 - Telefon: [08762/7320-0](tel:+49876273200)
 - E-Mail: [info@fraunberg.de](mailto:info@fraunberg.de)
-- [Kontakt](https://www.fraunberg.de/impressum/) auf der Website
+- [Kontakt](https://www.fraunberg.de/kontakt) auf der Website
 
 ## Landkreis
 

@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Nördl. Hauptstraße 18, 86517 Wehringen
 - Telefon: [0 82 34 / 96 11 0](tel:+49823496110)
 - E-Mail: [rathaus@wehringen.de](mailto:rathaus@wehringen.de)
-- [Impressum](https://www.wehringen.de/gemeinde/ortsrecht/) auf der Website
+- [Impressum](https://www.wehringen.de/impressum/) auf der Website
 
 ## Landkreis
 

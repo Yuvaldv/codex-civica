@@ -39,7 +39,7 @@ Die Gemeinde gehört außerdem zu dieser Verwaltung:
 - **Verwaltungsgemeinschaft Allershausen**
 - Anschrift: Postfach 1143, 85387 Allershausen
 - E-Mail: [gemeinde@allershausen.de](mailto:gemeinde@allershausen.de)
-- [Kontakt](https://www.allershausen.de/aktuelles/) auf der Website
+- [Kontakt](https://www.allershausen.de/aktuelles) auf der Website
 
 ## Landkreis
 

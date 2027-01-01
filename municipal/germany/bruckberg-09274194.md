@@ -31,7 +31,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Rathausplatz 1, 84079 Bruckberg
 - Telefon: [08765 9301-0](tel:+49876593010)
 - E-Mail: [info@bruckberg.org](mailto:info@bruckberg.org)
-- [Kontakt](https://www.bruckberg.org/oeffentliche-bekanntmachungen/) auf der Website
+- [Impressum](https://www.bruckberg.org/impressum) auf der Website
 
 ## Landkreis
 

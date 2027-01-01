@@ -31,7 +31,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Eichacher Straße 17, 74639 Zweiflingen
 - Telefon: [07948 / 9419-0](tel:+49794894190)
 - E-Mail: [info@gemeinde-zweiflingen.de](mailto:info@gemeinde-zweiflingen.de)
-- [Kontakt](https://www.zweiflingen.de/impressum/) auf der Website
+- [Impressum](https://www.zweiflingen.de/impressum/) auf der Website
 
 Die Gemeinde gehört außerdem zu dieser Verwaltung:
 

@@ -22,7 +22,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 
 - **Website:** [bammental.de](https://www.bammental.de/)
 - **Ortsrecht und Satzungen:** [Satzungen](https://www.bammental.de/verwaltung-gemeinderat/rathaus-service/satzungen)
-- **Amtsblatt oder Mitteilungsblatt:** [Amtsblatt](https://www.bammental.de/verwaltung-gemeinderat/amtsblatt/mitteilungsblatt)
+- **Amtsblatt oder Mitteilungsblatt:** [Mitteilungsblatt](https://www.bammental.de/verwaltung-gemeinderat/amtsblatt/mitteilungsblatt)
 - **Bekanntmachungen:** [Öffentliche Bekanntmachungen](https://www.bammental.de/verwaltung-gemeinderat/oeffentliche-bekanntmachungen/oeffentliche-bekanntmachungen)
 
 ## Wer hilft weiter?

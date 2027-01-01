@@ -33,7 +33,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Hauptstraße 41, 08144 Hirschfeld
 - Telefon: [037607/5209](tel:+49376075209)
 - E-Mail: [verwaltung@hirschfeld-sachsen.de](mailto:verwaltung@hirschfeld-sachsen.de)
-- [Kontakt](https://www.hirschfeld-sachsen.de/inhalt/gemeinde_hirschfeld/_inhalt/startseite/@@getlink?id=2093775668) auf der Website
+- [Kontakt](https://www.hirschfeld-sachsen.de/inhalt/gemeinde_hirschfeld/_inhalt/startseite/%40%40getlink?id=2093775668) auf der Website
 
 Die Gemeinde gehört außerdem zu dieser Verwaltung:
 

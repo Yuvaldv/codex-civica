@@ -32,7 +32,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - **Gemeinde Urspringen**
 - Anschrift: Petzoltstraße 21, 97828 Marktheidenfeld
 - E-Mail: [info@urspringen.de](mailto:info@urspringen.de)
-- [Kontakt](https://www.urspringen.de/impressum/) auf der Website
+- [Kontakt](https://www.urspringen.de/kontakt) auf der Website
 
 Die Gemeinde gehört außerdem zu dieser Verwaltung:
 
@@ -40,7 +40,7 @@ Die Gemeinde gehört außerdem zu dieser Verwaltung:
 - Anschrift: Petzoltstraße 21, 97828 Marktheidenfeld
 - Telefon: [09391 6007-0](tel:+49939160070)
 - E-Mail: [info@vgem-marktheidenfeld.de](mailto:info@vgem-marktheidenfeld.de)
-- [Kontakt](https://www.vgem-marktheidenfeld.de/amtsblatt/) auf der Website
+- [Impressum](https://www.vgem-marktheidenfeld.de/impressum/) auf der Website
 
 ## Landkreis
 

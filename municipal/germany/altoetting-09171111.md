@@ -29,7 +29,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Kapellplatz 2a, 84503 Altötting
 - Telefon: [+49 (0) 8671 50620](tel:+49867150620)
 - E-Mail: [info@altoetting.de](mailto:info@altoetting.de)
-- [Kontakt](https://www.altoetting.de/leben-in-altoetting/buergerservice/) auf der Website
+- [Impressum](https://www.altoetting.de/impressum/) auf der Website
 
 ## Landkreis
 

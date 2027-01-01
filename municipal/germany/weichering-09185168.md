@@ -31,7 +31,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Kapellenplatz 3, 86706 Weichering
 - Telefon: [0 84 54 / 94 97 0](tel:+49845494970)
 - E-Mail: [info@weichering.de](mailto:info@weichering.de)
-- [Kontakt](https://www.weichering.de/rathaus/ortsrecht) auf der Website
+- [Kontakt](https://www.weichering.de/kontakt) auf der Website
 
 ## Landkreis
 

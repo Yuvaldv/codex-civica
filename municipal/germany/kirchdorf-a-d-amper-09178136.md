@@ -28,7 +28,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - **Gemeinde Kirchdorf a.d.Amper**
 - Anschrift: Rathausplatz 1, 85414 Kirchdorf a. d. Amper
 - E-Mail: [poststelle@kirchdorf-amper.de](mailto:poststelle@kirchdorf-amper.de)
-- [Kontakt](https://www.kirchdorf-amper.de/impressum/) auf der Website
+- [Impressum](https://www.kirchdorf-amper.de/impressum) auf der Website
 
 ## Landkreis
 

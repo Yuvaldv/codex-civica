@@ -8,7 +8,7 @@ kind: "Gemeinde"
 key: "08315043"
 population: 3156
 website: "http://www.gottenheim.de/"
-law_page: "http://www.gottenheim.de/Rathaus/Planung/"
+law_page: "http://www.gottenheim.de/Rathaus/Satzungen/"
 source_name: "Anschriftenverzeichnis der Statistischen Ämter des Bundes und der Länder"
 source_url: "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Publikationen/Downloads/anschriftenverzeichnis-5119101.html"
 source_retrieved_at: "2027-01-01"
@@ -21,7 +21,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 ## Offizielle Seiten
 
 - **Website:** [gottenheim.de](http://www.gottenheim.de/)
-- **Ortsrecht und Satzungen:** [Satzungen zur Bebauung](http://www.gottenheim.de/Rathaus/Planung/)
+- **Ortsrecht und Satzungen:** [Satzungen (Ortsrecht)](http://www.gottenheim.de/Rathaus/Satzungen/)
 
 ## Wer hilft weiter?
 

@@ -22,7 +22,6 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 
 - **Website:** [ebersbach-musbach.de](https://www.ebersbach-musbach.de/)
 - **Ortsrecht und Satzungen:** [Satzungen, Gebühren, Verordnungen](https://www.ebersbach-musbach.de/service/satzungen-gebuehren-verordnungen)
-- **Bekanntmachungen:** [amtliche Bekanntmachungen](https://www.ebersbach-musbach.de/amtliche-bekanntmachungen/aenderungssatzung-ueber-den-anschluss-an-die-oeffentliche-wasserversorungsanlage)
 - **Website (Gemeindeverwaltungsverband Altshausen):** [gvv-altshausen.de](https://www.gvv-altshausen.de/)
 - **Bekanntmachungen (Gemeindeverwaltungsverband Altshausen):** [Bekanntmachungen](https://www.gvv-altshausen.de/de/bekanntmachungen/)
 

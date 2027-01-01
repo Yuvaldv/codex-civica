@@ -21,7 +21,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 ## Offizielle Seiten
 
 - **Website:** [illertissen.de](https://www.illertissen.de/)
-- **Ortsrecht und Satzungen:** [Ortsrecht](https://www.illertissen.de/rathaus-und-service/ortsrecht/satzungen-und-verordnungen)
+- **Ortsrecht und Satzungen:** [Satzungen und Verordnungen](https://www.illertissen.de/rathaus-und-service/ortsrecht/satzungen-und-verordnungen)
 - **Amtsblatt oder Mitteilungsblatt:** [Amtsblatt](https://www.illertissen.de/stadt-und-politik/amtsblatt)
 - **Bekanntmachungen:** [Öffentliche Bekanntmachungen](https://www.illertissen.de/wirtschaft-und-bauen/planen-und-bauen/stadtplanung/oeffentliche-bekanntmachungen)
 

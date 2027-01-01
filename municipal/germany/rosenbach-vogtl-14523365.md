@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Bernsgrüner Str. 18, 08539 Rosenbach/Vogtl.
 - Telefon: [037431 / 869 - 0](tel:+49374318690)
 - E-Mail: [post@rosenbach.de](mailto:post@rosenbach.de)
-- [Kontakt](https://www.rosenbach.de/inhalte/rosenbach/_inhalt/gemeinde/startseite/grusswort/@@getlink?id=264593841) auf der Website
+- [Kontakt](https://www.rosenbach.de/inhalte/rosenbach/_inhalt/gemeinde/startseite/grusswort/%40%40getlink?id=264593841) auf der Website
 
 ## Landkreis
 

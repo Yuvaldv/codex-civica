@@ -21,7 +21,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 ## Offizielle Seiten
 
 - **Website:** [gnarrenburg.de](https://www.gnarrenburg.de/)
-- **Ortsrecht und Satzungen:** [Ortsrecht der Gemeinde Gnarrenburg zuklappen](https://www.gnarrenburg.de/rathaus-buergerservice/politik/satzungen-verordnungen/)
+- **Ortsrecht und Satzungen:** [Satzungen / Verordnungen](https://www.gnarrenburg.de/rathaus-buergerservice/politik/satzungen-verordnungen/)
 - **Bekanntmachungen:** [Amtliche Bekanntmachungen](https://www.gnarrenburg.de/rathaus-buergerservice/bekanntmachungen/amtliche-bekanntmachungen/)
 
 ## Wer hilft weiter?

@@ -31,7 +31,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - **Gemeinde Schwifting**
 - Anschrift: Weilheimer Straße 2, 86932 Pürgen
 - E-Mail: [buergermeister@schwifting.de](mailto:buergermeister@schwifting.de)
-- [Kontakt](https://gemeinde-schwifting.de/impressum/) auf der Website
+- [Impressum](https://gemeinde-schwifting.de/impressum/) auf der Website
 
 Die Gemeinde gehört außerdem zu dieser Verwaltung:
 

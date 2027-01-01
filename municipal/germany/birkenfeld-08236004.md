@@ -23,7 +23,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - **Website:** [birkenfeld-enzkreis.de](https://www.birkenfeld-enzkreis.de/)
 - **Ortsrecht und Satzungen:** [Ortsrecht, Satzungen](https://www.birkenfeld-enzkreis.de/ortsrecht/)
 - **Amtsblatt oder Mitteilungsblatt:** [Mitteilungsblatt](https://www.birkenfeld-enzkreis.de/mitteilungsblatt/)
-- **Bekanntmachungen:** [Öffentliche Bekanntmachung](https://www.birkenfeld-enzkreis.de/ortsrecht/)
+- **Bekanntmachungen:** [Bekanntmachungen](https://www.birkenfeld-enzkreis.de/rathausnachrichten/)
 
 ## Wer hilft weiter?
 

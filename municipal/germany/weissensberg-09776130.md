@@ -31,7 +31,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Hauptstraße 28, 88138 Sigmarszell
 - Telefon: [08389/278](tel:+498389278)
 - E-Mail: [gemeinde@weissensberg.de](mailto:gemeinde@weissensberg.de)
-- [Kontakt](https://www.weissensberg.de/impressum/) auf der Website
+- [Kontakt](https://www.weissensberg.de/kontakt) auf der Website
 
 Die Gemeinde gehört außerdem zu dieser Verwaltung:
 
@@ -39,7 +39,7 @@ Die Gemeinde gehört außerdem zu dieser Verwaltung:
 - Anschrift: Hauptstraße 28, 88138 Sigmarszell
 - Telefon: [08389/9203-0](tel:+49838992030)
 - E-Mail: [post@vg-sigmarszell.de](mailto:post@vg-sigmarszell.de)
-- [Kontakt](https://www.vg-sigmarszell.de/aktuelles-bekanntmachungen/) auf der Website
+- [Impressum](https://www.vg-sigmarszell.de/impressum/) auf der Website
 
 ## Landkreis
 

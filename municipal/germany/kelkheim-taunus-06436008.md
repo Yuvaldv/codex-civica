@@ -22,7 +22,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 
 - **Website:** [kelkheim.de](https://kelkheim.de/)
 - **Ortsrecht und Satzungen:** [Satzungen und Geschäftsordnung](https://kelkheim.de/_rubric/index.php?rubric=DE+Buergerservice+Service+Satzungen)
-- **Amtsblatt oder Mitteilungsblatt:** [Amtsblatt](https://kelkheim.de/_rubric/index.php?rubric=DE+Amtsblatt)
+- **Amtsblatt oder Mitteilungsblatt:** [Amtsblatt](https://www.kelkheim.de/_rubric/index.php?rubric=DE+Amtsblatt)
 
 ## Wer hilft weiter?
 
@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Gagernring 6, 65779 Kelkheim (Taunus)
 - Telefon: [06195/803-0](tel:+4961958030)
 - E-Mail: [rathaus@kelkheim.de](mailto:rathaus@kelkheim.de)
-- [Kontakt](https://kelkheim.de/_rubric/index.php?rubric=DE+Kontakt) auf der Website
+- [Kontakt](https://www.kelkheim.de/_rubric/index.php?rubric=DE+Kontakt) auf der Website
 
 ## Landkreis
 

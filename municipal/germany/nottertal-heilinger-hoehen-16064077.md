@@ -23,7 +23,6 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - **Website:** [nottertal-heilingerhoehen.de](https://www.nottertal-heilingerhoehen.de)
 - **Ortsrecht und Satzungen:** [Ortsrecht / Satzungen](https://www.nottertal-heilingerhoehen.de/buerger/ortsrecht-satzungen/)
 - **Amtsblatt oder Mitteilungsblatt:** [Amtsblatt](https://www.nottertal-heilingerhoehen.de/downloads-kategorie/amtsblatt/)
-- **Bekanntmachungen:** [Bekanntmachungen](https://www.nottertal-heilingerhoehen.de/buerger/ortsrecht-satzungen/)
 
 ## Wer hilft weiter?
 

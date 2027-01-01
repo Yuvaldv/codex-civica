@@ -28,7 +28,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 
 - **Gemeinde Eschenlohe**
 - Anschrift: Murnauer Straße 1, 82438 Eschenlohe
-- Telefon: [08824 221](tel:+498824221)
+- Telefon: [+49-(0)88 24 / 2 21](tel:+498824221)
 - E-Mail: [rathaus@eschenlohe.de](mailto:rathaus@eschenlohe.de)
 - [Impressum](https://www.eschenlohe.de/impressum) auf der Website
 

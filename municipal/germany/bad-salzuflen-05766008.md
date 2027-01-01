@@ -29,7 +29,7 @@ Eine eigene Seite mit den Satzungen haben wir auf der Website nicht gefunden. Su
 - Anschrift: Rudolph-Brandes-Allee 19, 32105 Bad Salzuflen
 - Telefon: [05222 952-0](tel:+4952229520)
 - E-Mail: [stadt@bad-salzuflen.de](mailto:stadt@bad-salzuflen.de)
-- [Kontakt](https://www.stadt-bad-salzuflen.de/a-buergerservice) auf der Website
+- [Kontakt](https://www.stadt-bad-salzuflen.de/kontakt-stadt) auf der Website
 
 ## Kreis
 

@@ -29,7 +29,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Freiherr-vom-Stein-Straße 1, 61197 Florstadt
 - Telefon: [06035-9699-0](tel:+49603596990)
 - E-Mail: [info@florstadt.de](mailto:info@florstadt.de)
-- [Kontakt](https://www.florstadt.de/grusswort-des-buergermeister/) auf der Website
+- [Impressum](https://www.florstadt.de/impressum) auf der Website
 
 ## Landkreis
 

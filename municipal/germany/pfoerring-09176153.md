@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Marktplatz 1, 85104 Pförring
 - Telefon: [08403/9292-0](tel:+49840392920)
 - E-Mail: [poststelle@vg-pfoerring.de](mailto:poststelle@vg-pfoerring.de)
-- [Kontakt](https://www.pfoerring.de/ansprechpartner/) auf der Website
+- [Kontakt](https://pfoerring.de/ansprechpartner/) auf der Website
 
 ## Landkreis
 

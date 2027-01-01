@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Petzoltstraße 21, 97828 Marktheidenfeld
 - Telefon: [09391 6007-0](tel:+49939160070)
 - E-Mail: [info@vgem-marktheidenfeld.de](mailto:info@vgem-marktheidenfeld.de)
-- [Kontakt](https://www.vgem-marktheidenfeld.de/amtsblatt/) auf der Website
+- [Impressum](https://www.vgem-marktheidenfeld.de/impressum/) auf der Website
 
 ## Landkreis
 

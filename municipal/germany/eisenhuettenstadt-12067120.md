@@ -31,7 +31,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Zentraler Platz 1, 15890 Eisenhüttenstadt
 - Telefon: [+49 (0) 3364 566 255](tel:+493364566255)
 - E-Mail: [info@eisenhuettenstadt.de](mailto:info@eisenhuettenstadt.de)
-- [Kontakt](https://www.eisenhuettenstadt.de/Kurzmen%C3%BC/Impressum/) auf der Website
+- [Impressum](https://www.eisenhuettenstadt.de/Kurzmen%C3%BC/Impressum/) auf der Website
 
 ## Landkreis
 

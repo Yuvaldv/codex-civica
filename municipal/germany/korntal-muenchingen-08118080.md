@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Saalplatz 4, 70825 Korntal-Münchingen
 - Telefon: [0711/8367-0](tel:+4971183670)
 - E-Mail: [stadt@korntal-muenchingen.de](mailto:stadt@korntal-muenchingen.de)
-- [Kontakt](https://www.korntal-muenchingen.de/de/Aktuelles/Amtsblatt) auf der Website
+- [Kontakt](https://www.korntal-muenchingen.de/de/kontakt) auf der Website
 
 ## Landkreis
 

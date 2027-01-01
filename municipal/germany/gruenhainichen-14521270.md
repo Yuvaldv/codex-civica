@@ -29,7 +29,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - **Verwaltungsverband Wildenstein**
 - Anschrift: Chemnitzer Str. 41, 09579 Grünhainichen
 - E-Mail: [info@wildenstein.ws](mailto:info@wildenstein.ws)
-- [Kontakt](https://vv-wildenstein.com/impressum/) auf der Website
+- [Impressum](https://vv-wildenstein.com/impressum) auf der Website
 
 ## Landkreis
 

@@ -31,7 +31,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Lange Straße 2, 91086 Aurachtal
 - Telefon: [+49 (0) 9132 / 775 0](tel:+4991327750)
 - E-Mail: [gemeinde@aurachtal.de](mailto:gemeinde@aurachtal.de)
-- [Kontakt](https://www.aurachtal.de/impressum/) auf der Website
+- [Impressum](https://www.aurachtal.de/impressum/) auf der Website
 
 Die Gemeinde gehört außerdem zu dieser Verwaltung:
 

@@ -468,12 +468,16 @@ class StateLaw(unittest.TestCase):
             return m.reduce({"error": None, "read": "2027-01-01", "pages": [
                 {"asked": "https://www.egmating.de/", "url": "https://www.egmating.de/", "status": 200, "title": "Start", "text": text, "links": [list(x) for x in links]}]})
         found = site("Schloßstraße 22\n85658 Egmating\nTel. 08095 355-0\nFax 08095 2045", ("Satzungen", "https://www.egmating.de/#"),
-                     ("Friedhofssatzung 2024", "https://www.egmating.de/friedhof.pdf"), ("Ortsrecht", "https://www.egmating.de/ortsrecht?utm_source=x"),
+                     ("Satzungen", "https://www.egmating.de/"), ("Friedhofssatzung 2024", "https://www.egmating.de/friedhof.pdf"), ("Ortsrecht", "https://www.egmating.de/ortsrecht?utm_source=x"),
                      ("Amtsblatt", "https://www.egmating.de/amtsblatt_17.pdf"))
         self.assertEqual(found["law"], ("Ortsrecht", "https://www.egmating.de/ortsrecht"))
         self.assertNotIn("gazette", found)
         self.assertEqual(m.site_of(row, {"egmating.de": found})["phone"], "08095 355-0")
         self.assertIsNone(m.site_of(row, {"egmating.de": site("12345 Anderswo")}))  # another place's postcode
+        notice = {"asked": "https://a.de/", "url": "https://a.de/", "status": 200, "links": []}, {
+            "asked": "https://a.de/impressum", "url": "https://a.de/impressum", "status": 200, "links": [["Satzungen", "https://a.de/impressum#menu"]]}
+        self.assertIsNone(m.pick(notice, m.LAW, True))  # opens a menu, no page of its own
+        self.assertEqual(m.link("a", "https://a.de/@@x"), "[a](https://a.de/%40%40x)")
         self.assertIsNone(m.number("0171 1234567"))
 
 

@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Obertorstraße 5, 35792 Löhnberg
 - Telefon: [06471 9866-0](tel:+49647198660)
 - E-Mail: [Info@loehnberg.de](mailto:Info@loehnberg.de)
-- [Kontakt](https://gemeinde-loehnberg.de/rathaus-politik-buergerservice/rathaus/amtliche-bekanntmachung) auf der Website
+- [Impressum](https://gemeinde-loehnberg.de/impressum) auf der Website
 
 ## Landkreis
 

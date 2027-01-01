@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Schloss 1, 36269 Philippsthal (Werra)
 - Telefon: [+49 6620 9210-0](tel:+49662092100)
 - E-Mail: [info@philippsthal.de](mailto:info@philippsthal.de)
-- [Kontakt](https://www.philippsthal.de/buergerservice/satzungen.html) auf der Website
+- [Impressum](https://www.philippsthal.de/impressum.html) auf der Website
 
 ## Landkreis
 

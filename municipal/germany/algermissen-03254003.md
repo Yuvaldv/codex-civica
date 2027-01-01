@@ -8,7 +8,7 @@ kind: "Gemeinde"
 key: "03254003"
 population: 7658
 website: "https://www.algermissen.de/"
-law_page: "https://www.algermissen.de/Startseite/Impressum/"
+law_page: "https://www.algermissen.de/Rathaus-Politik/Gemeinderecht/Satzungen/"
 source_name: "Anschriftenverzeichnis der Statistischen Ämter des Bundes und der Länder"
 source_url: "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Publikationen/Downloads/anschriftenverzeichnis-5119101.html"
 source_retrieved_at: "2027-01-01"
@@ -21,7 +21,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 ## Offizielle Seiten
 
 - **Website:** [algermissen.de](https://www.algermissen.de/)
-- **Ortsrecht und Satzungen:** [Gemeinderecht](https://www.algermissen.de/Startseite/Impressum/)
+- **Ortsrecht und Satzungen:** [Satzungen](https://www.algermissen.de/Rathaus-Politik/Gemeinderecht/Satzungen/)
 - **Bekanntmachungen:** [Bekanntmachungen](https://www.algermissen.de/Rathaus-Politik/Bekanntmachungen/)
 
 ## Wer hilft weiter?

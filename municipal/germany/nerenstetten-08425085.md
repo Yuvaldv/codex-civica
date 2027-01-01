@@ -29,7 +29,7 @@ Eine eigene Seite mit den Satzungen haben wir auf der Website nicht gefunden. Su
 - Anschrift: Schulstraße 8, 89129 Nerenstetten
 - Telefon: [07345 919240](tel:+497345919240)
 - E-Mail: [info@nerenstetten.de](mailto:info@nerenstetten.de)
-- [Kontakt](https://nerenstetten.de/rathaus/) auf der Website
+- [Impressum](https://nerenstetten.de/impressum) auf der Website
 
 Die Gemeinde gehört außerdem zu dieser Verwaltung:
 

@@ -8,7 +8,7 @@ kind: "Gemeinde"
 key: "13074082"
 population: 735
 website: "https://www.amt-dorfmecklenburg-badkleinen.de/"
-law_page: "https://www.amt-dorfmecklenburg-badkleinen.de/bekanntmachungen/"
+law_page: "https://www.amt-dorfmecklenburg-badkleinen.de/satzungen-bad-kleinen/"
 source_name: "Anschriftenverzeichnis der Statistischen Ämter des Bundes und der Länder"
 source_url: "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Publikationen/Downloads/anschriftenverzeichnis-5119101.html"
 source_retrieved_at: "2027-01-01"
@@ -21,7 +21,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 ## Offizielle Seiten
 
 - **Website (Amt Dorf Mecklenburg-Bad Kleinen):** [amt-dorfmecklenburg-badkleinen.de](https://www.amt-dorfmecklenburg-badkleinen.de/)
-- **Ortsrecht und Satzungen (Amt Dorf Mecklenburg-Bad Kleinen):** [SATZUNGEN](https://www.amt-dorfmecklenburg-badkleinen.de/bekanntmachungen/)
+- **Ortsrecht und Satzungen (Amt Dorf Mecklenburg-Bad Kleinen):** [Satzungen Bad Kleinen](https://www.amt-dorfmecklenburg-badkleinen.de/satzungen-bad-kleinen/)
 - **Bekanntmachungen (Amt Dorf Mecklenburg-Bad Kleinen):** [BEKANNTMACHUNGEN](https://www.amt-dorfmecklenburg-badkleinen.de/bekanntmachungen/)
 
 ## Wer hilft weiter?

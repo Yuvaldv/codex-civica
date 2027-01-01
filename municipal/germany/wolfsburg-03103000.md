@@ -31,7 +31,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Porschestraße 49, 38440 Wolfsburg
 - Telefon: [05361 28-1234](tel:+495361281234)
 - E-Mail: [servicecenter@stadt.wolfsburg.de](mailto:servicecenter@stadt.wolfsburg.de)
-- [Kontakt](https://www.wolfsburg.de/rathaus/bekanntmachungen/ortsrecht) auf der Website
+- [Kontakt](https://www.wolfsburg-erleben.de/kontakt) auf der Website
 
 ## Was Ortsrecht regelt
 

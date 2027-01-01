@@ -22,7 +22,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 
 - **Website:** [buchen.de](https://www.buchen.de/)
 - **Ortsrecht und Satzungen:** [Satzungen & Verordnungen](https://www.buchen.de/buergerservice/satzungen-verordnungen.html)
-- **Bekanntmachungen:** [Öffentliche Bekanntmachung](https://www.buchen.de/buergerservice/satzungen-verordnungen.html)
+- **Bekanntmachungen:** [Öffentliche Bekanntmachungen](https://www.buchen.de/buergerservice/oeffentliche-bekanntmachungen.html)
 
 ## Wer hilft weiter?
 

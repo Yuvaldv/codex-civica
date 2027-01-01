@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - **Verwaltungsgemeinschaft der Stadt Grünsfeld**
 - Anschrift: Hauptstraße 12, 97947 Grünsfeld
 - Telefon: [09346 9211-0](tel:+49934692110)
-- [Kontakt](https://www.gruensfeld.de/unsere-stadt/impressum-service/impressum) auf der Website
+- [Impressum](https://www.gruensfeld.de/unsere-stadt/impressum-service/impressum) auf der Website
 
 ## Landkreis
 

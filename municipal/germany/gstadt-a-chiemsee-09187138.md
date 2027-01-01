@@ -29,7 +29,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Gollenshausener Str. 1, 83254 Breitbrunn a.Chiemsee
 - Telefon: [08054 9039-0](tel:+49805490390)
 - E-Mail: [poststelle@vg-breitbrunn.de](mailto:poststelle@vg-breitbrunn.de)
-- [Kontakt](https://www.vg-breitbrunn.de/impressum/) auf der Website
+- [Impressum](https://www.vg-breitbrunn.de/impressum) auf der Website
 
 ## Landkreis
 

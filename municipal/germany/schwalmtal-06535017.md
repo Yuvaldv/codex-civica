@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Alsfelder Straße 72, 36318 Schwalmtal
 - Telefon: [+49 (0) 66 38 - 91 85 0](tel:+49663891850)
 - E-Mail: [rathaus@schwalmtal-hessen.de](mailto:rathaus@schwalmtal-hessen.de)
-- [Kontakt](https://schwalmtal-hessen.de/impressum/) auf der Website
+- [Kontakt](https://schwalmtal-hessen.de/rathaus/kontakt/) auf der Website
 
 ## Landkreis
 

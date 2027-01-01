@@ -29,7 +29,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - **Große Kreisstadt Neumarkt i.d.OPf.**
 - Anschrift: Postfach 1540, 92305 Neumarkt i.d.OPf.
 - E-Mail: [info@neumarkt.de](mailto:info@neumarkt.de)
-- [Kontakt](https://www.neumarkt.de/amtliche-bekanntmachungen/) auf der Website
+- [Impressum](https://www.neumarkt.de/impressum/) auf der Website
 
 ## Landkreis
 

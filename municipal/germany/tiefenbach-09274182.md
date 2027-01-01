@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Hauptstr. 42, 84184 Tiefenbach
 - Telefon: [08709-9211-0](tel:+49870992110)
 - E-Mail: [gemeindetiefenbach@tiefenbach-gemeinde.de](mailto:gemeindetiefenbach@tiefenbach-gemeinde.de)
-- [Kontakt](https://www.tiefenbach-gemeinde.de/impressum/) auf der Website
+- [Impressum](https://www.tiefenbach-gemeinde.de/impressum/) auf der Website
 
 ## Landkreis
 

@@ -30,7 +30,7 @@ Eine eigene Seite mit den Satzungen haben wir auf der Website nicht gefunden. Su
 - Anschrift: Am Rathaus 6, 84095 Furth
 - Telefon: [08704/9119-0](tel:+49870491190)
 - E-Mail: [info@vg-furth.de](mailto:info@vg-furth.de)
-- [Kontakt](https://www.vg-furth.de/amtliche-bekanntmachungen/) auf der Website
+- [Impressum](https://www.vg-furth.de/impressum) auf der Website
 
 ## Landkreis
 

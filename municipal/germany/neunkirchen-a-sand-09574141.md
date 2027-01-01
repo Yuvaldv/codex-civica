@@ -31,7 +31,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Hirtenweg 2-4, 91233 Neunkirchen a.Sand
 - Telefon: [09123 9717-0](tel:+49912397170)
 - E-Mail: [info@neunkirchen-am-sand.de](mailto:info@neunkirchen-am-sand.de)
-- [Kontakt](https://www.neunkirchen-am-sand.de/satzungen-und-verordnungen/) auf der Website
+- [Impressum](https://www.neunkirchen-am-sand.de/impressum/) auf der Website
 
 ## Landkreis
 

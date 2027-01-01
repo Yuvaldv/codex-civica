@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Obere Hofmark 7, 84543 Winhöring
 - Telefon: [+49 8671 9987 0](tel:+49867199870)
 - E-Mail: [rathaus@gemeinde-winhoering.de](mailto:rathaus@gemeinde-winhoering.de)
-- [Kontakt](https://www.winhoering.de/bekanntmachungen/) auf der Website
+- [Impressum](https://www.winhoering.de/impressum/) auf der Website
 
 ## Landkreis
 

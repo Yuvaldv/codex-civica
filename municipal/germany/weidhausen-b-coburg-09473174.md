@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Werkstraße 1, 96279 Weidhausen b.Coburg
 - Telefon: [09562/98320](tel:+49956298320)
 - E-Mail: [info@weidhausen.de](mailto:info@weidhausen.de)
-- [Kontakt](https://www.weidhausen.de/ortsrecht/) auf der Website
+- [Impressum](https://www.weidhausen.de/impressum/) auf der Website
 
 ## Landkreis
 

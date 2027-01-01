@@ -30,7 +30,7 @@ Eine eigene Seite mit den Satzungen haben wir auf der Website nicht gefunden. Su
 - Anschrift: Sebastianusstr. 1, 41352 Korschenbroich
 - Telefon: [+49 (0)2161 613-0](tel:+4921616130)
 - E-Mail: [stadt@korschenbroich.de](mailto:stadt@korschenbroich.de)
-- [Kontakt](https://korschenbroich.de/heimat-leben/buergermeister.html) auf der Website
+- [Kontakt](https://korschenbroich.de/kontakt.html) auf der Website
 
 ## Kreis
 

@@ -21,7 +21,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 ## Offizielle Seiten
 
 - **Website (Samtgemeinde Fintel):** [sgfintel.de](https://www.sgfintel.de/)
-- **Ortsrecht und Satzungen (Samtgemeinde Fintel):** [Ortsrecht der Mitgliedsgemeinde Fintel aufklappen](https://www.sgfintel.de/verwaltung-politik/politik/satzungen-ortsrecht/)
+- **Ortsrecht und Satzungen (Samtgemeinde Fintel):** [Satzungen/Ortsrecht](https://www.sgfintel.de/verwaltung-politik/politik/satzungen-ortsrecht/)
 - **Bekanntmachungen (Samtgemeinde Fintel):** [Amtliche Bekanntmachungen](https://www.sgfintel.de/verwaltung-politik/verwaltung/amtliche-bekanntmachungen/)
 
 ## Wer hilft weiter?

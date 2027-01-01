@@ -40,11 +40,17 @@ LAW = [r"^(unser |das )?(ortsrecht|stadtrecht|gemeinderecht|dorfrecht|ortsgesetz
 GAZETTE = [r"^(das |unser )?(amtsblatt|amtsblätter|amtliches mitteilungsblatt|amtliches bekanntmachungsblatt)$", r"^.{0,25}\b(amtsblatt|amtsblätter)\b.{0,25}$",
            r"^(amtliches )?(mitteilungsblatt|mitteilungsblätter)$"]
 NOTICES = [r"^(amtliche|öffentliche|ortsübliche|aktuelle)( und (amtliche|öffentliche))? (bekanntmachung(en)?|bekanntgaben?)$", r"^bekanntmachung(en)?$"]
-NOT = re.compile(r"\d{4}|entwurf|verein|archiv|abonn|bestell|newsletter|anzeige|jagd|stiftung|weiterlesen|mehr|download|städtebau|bauleit|sonstige", re.I)
-NOT_THERE = re.compile(r"verein|/bad|hallenbad|freibad|abfall|friedhof|abwasser|wasserversorg|bebauung|bauleit|steuer|kita|kinder|schule|feuerwehr|gewerbe|sanierung|stiftung|zweckverband|partei|\.(pdf|docx?|zip|jpe?g)$", re.I)
+NOT = re.compile(r"\d{4}|@|entwurf|verein|archiv|abonn|bestell|newsletter|anzeige|jagd|stiftung|weiterlesen|mehr|download|städtebau|bauleit|sonstige|bebauung", re.I)
+NOT_THERE = re.compile(r"verein|/bad|hallenbad|freibad|abfall|friedhof|abwasser|wasserversorg|bebauung|bauleit|steuer|kita|kinder|schule|feuerwehr|gewerbe|sanierung|stiftung|zweckverband|partei|beirat|impressum|jugend|\.(pdf|docx?|zip|jpe?g)$", re.I)
 # One notice or one issue, not the place where they all stand.
 ONE_ONLY = re.compile(r"\.(pdf|docx?|zip|jpe?g)($|\?)|item=article|/20\d\d/\d|wahl|action(%5D|\])=detail", re.I)
 PHONE = re.compile(r"(?:Tel(?:efon)?(?:nummer|zentrale)?|Fon|☎)\b[\s.:/|]*(?:Nr\.?|Zentrale)?[\s:/|]*((?:\+49|0049|\(?0)[\d\s()/.–-]{5,22}\d)")
+
+
+def names(href, text):
+    """Whether the end of an address has the longest word of the link, as …/bekanntmachungen for "Öffentliche Bekanntmachungen"."""
+    word = plain(max(re.split(r"\W+", text.lower()), key=len))[:9]
+    return len(word) > 6 and word in plain(urlsplit(href).path.rstrip("/").split("/")[-1].lower())
 
 
 def pick(pages, patterns, avoid):
@@ -56,8 +62,8 @@ def pick(pages, patterns, avoid):
     for page in pages:
         for text, href in page["links"]:
             href = re.sub(r"[?&]utm_[^#]*", "", href.split("#")[0])
-            if re.sub(r"^https?://(www\.)?|/$", "", href) in homes or href in gone:
-                continue  # an entry that only opens a menu
+            if re.sub(r"^https?://(www\.)?|/$", "", href) in homes or href in gone or (href in (page["asked"], page["url"]) and not names(href, text)):
+                continue  # an entry that only opens a menu points at the page it is on
             text = re.sub(r"\s+", " ", re.sub(r"[\u200b\xad»«›‹≫≪>→➔•]", "", text)).strip(" -–|:·")
             if not re.match(r"https?://[\w.-]+\.\w", href) or NOT.search(text) or ONE_ONLY.search(href) or (avoid and NOT_THERE.search(href)):
                 continue
@@ -168,7 +174,7 @@ def md(text):
 
 
 def link(text, address):
-    return f"[{md(text)}]({quote(address, safe=':/?&=%#+,;@!$~.-_')})"
+    return f"[{md(text)}]({quote(address, safe=':/?&=%#+,;@!$~.-_').replace('@@', '%40%40')})"
 
 
 def office(row, site, title):

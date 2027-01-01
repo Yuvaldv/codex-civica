@@ -20,7 +20,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 ## Offizielle Seiten
 
 - **Website:** [gemeinde-lauterach.de](https://gemeinde-lauterach.de/)
-- **Amtsblatt oder Mitteilungsblatt:** [Mitteilungsblatt](https://gemeinde-lauterach.de/buergerservice/)
+- **Amtsblatt oder Mitteilungsblatt:** [Mitteilungsblatt](https://gemeinde-lauterach.de/buergerservice/mitteilungsblatt/)
 
 Eine eigene Seite mit den Satzungen haben wir auf der Website nicht gefunden. Suchen Sie dort nach „Ortsrecht“ oder „Satzungen“, oder fragen Sie bei der Verwaltung nach.
 

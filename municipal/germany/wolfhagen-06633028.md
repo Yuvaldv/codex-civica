@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Burgstraße 33 - 35, 34466 Wolfhagen
 - Telefon: [05692 602-0](tel:+4956926020)
 - E-Mail: [stadtverwaltung@wolfhagen.de](mailto:stadtverwaltung@wolfhagen.de)
-- [Kontakt](https://www.wolfhagen.de/mitteilungsblatt/friedhofsgebuehrensatzung-der-stadt-wolfhagen-vom-24-11-2026/) auf der Website
+- [Kontakt](https://www.wolfhagen.de/kontakt/) auf der Website
 
 ## Landkreis
 

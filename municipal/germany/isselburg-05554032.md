@@ -22,7 +22,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 
 - **Website:** [isselburg.de](https://www.isselburg.de/)
 - **Ortsrecht und Satzungen:** [Ortsrecht](https://www.isselburg.de/de/ortsrecht/)
-- **Amtsblatt oder Mitteilungsblatt:** [Amtsblätter](https://www.isselburg.de/de/bekanntmachungen/)
+- **Bekanntmachungen:** [Öffentliche Bekanntmachungen](https://www.isselburg.de/de/bekanntmachungen/)
 
 ## Wer hilft weiter?
 

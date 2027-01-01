@@ -29,7 +29,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 
 - **Gemeindeverwaltungsverband Dreisamtal**
 - Anschrift: Talvogteistraße 12, 79199 Kirchzarten
-- Telefon: [07661 - 393-0](tel:+4976613930)
+- Telefon: [+49 - (0)7661/393-0](tel:+4976613930)
 - [Kontakt](https://www.kirchzarten.de/de/kontakt/) auf der Website
 
 ## Landkreis

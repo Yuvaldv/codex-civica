@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Untere Hauptstraße 2, 84072 Au i. d. Hallertau
 - Telefon: [08752 178-0](tel:+4987521780)
 - E-Mail: [info@markt-au.de](mailto:info@markt-au.de)
-- [Kontakt](https://www.markt-au.de/ortsrecht-satzungen/) auf der Website
+- [Impressum](https://www.markt-au.de/impressum) auf der Website
 
 ## Landkreis
 

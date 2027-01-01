@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Oberer Stadtplatz 1, 94405 Landau a.d.Isar
 - Telefon: [09951 941-0](tel:+4999519410)
 - E-Mail: [stadt.landau@landau-isar.de](mailto:stadt.landau@landau-isar.de)
-- [Kontakt](https://www.landau-isar.de/amtliche-bekanntmachungen/) auf der Website
+- [Impressum](https://www.landau-isar.de/impressum/) auf der Website
 
 ## Landkreis
 

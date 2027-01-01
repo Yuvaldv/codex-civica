@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - **Stadt Karlstadt**
 - Anschrift: Postfach 1163, 97747 Karlstadt
 - E-Mail: [poststelle@karlstadt.de](mailto:poststelle@karlstadt.de)
-- [Kontakt](https://www.karlstadt.de/satzungen-ortsrecht/) auf der Website
+- [Impressum](https://www.karlstadt.de/impressum/) auf der Website
 
 ## Landkreis
 

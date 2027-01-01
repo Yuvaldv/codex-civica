@@ -21,7 +21,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 ## Offizielle Seiten
 
 - **Website:** [kutzenhausen.de](https://www.kutzenhausen.de/)
-- **Ortsrecht und Satzungen:** [Satzungen/Gebührenregelung](https://www.kutzenhausen.de/formulare-satzungen/)
+- **Ortsrecht und Satzungen:** [Formulare / Satzungen](https://www.kutzenhausen.de/formulare-satzungen/)
 - **Amtsblatt oder Mitteilungsblatt:** [AMTSBLÄTTER](https://www.wittich.de/produkte/zeitungen/archiv/2038-ueber-den-zaun)
 - **Bekanntmachungen:** [Amtliche Bekanntmachungen](https://www.kutzenhausen.de/amtliche-bekanntmachungen/)
 

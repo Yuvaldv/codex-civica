@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Postfach 1144, 88168 Weiler-Simmerberg
 - Telefon: [08387 391-0](tel:+4983873910)
 - E-Mail: [info@weiler-simmerberg.de](mailto:info@weiler-simmerberg.de)
-- [Kontakt](https://www.weiler-simmerberg.de/rathaus-buergerservice/service-impressum/impressum) auf der Website
+- [Impressum](https://www.weiler-simmerberg.de/rathaus-buergerservice/service-impressum/impressum) auf der Website
 
 ## Landkreis
 

@@ -28,7 +28,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - **Gemeinde Leidersbach**
 - Anschrift: Hauptstr. 123, 63849 Leidersbach
 - E-Mail: [poststelle@leidersbach.de](mailto:poststelle@leidersbach.de)
-- [Kontakt](https://www.leidersbach.de/amts-und-mitteilungsblatt/) auf der Website
+- [Kontakt](https://www.leidersbach.de/kontakt) auf der Website
 
 ## Landkreis
 

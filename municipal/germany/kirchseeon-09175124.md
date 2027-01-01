@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Rathausstraße 1, 85614 Kirchseeon
 - Telefon: [08091 552 0](tel:+4980915520)
 - E-Mail: [info@kirchseeon.de](mailto:info@kirchseeon.de)
-- [Kontakt](https://www.kirchseeon.de/impressum/) auf der Website
+- [Kontakt](https://www.meldooplus.de/ticketV3/270/f0cffc47e91285a38caf684cccb2571a) auf der Website
 
 ## Landkreis
 

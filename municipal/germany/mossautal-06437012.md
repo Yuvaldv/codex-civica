@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Ortsstraße 124, 64756 Mossautal
 - Telefon: [06062-9199-0](tel:+49606291990)
 - E-Mail: [rathaus@mossautal.de](mailto:rathaus@mossautal.de)
-- [Kontakt](https://mossautal.de/bekanntmachungen/) auf der Website
+- [Impressum](https://mossautal.de/impressum-2/) auf der Website
 
 ## Landkreis
 

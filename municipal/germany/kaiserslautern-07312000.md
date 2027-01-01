@@ -31,7 +31,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Willy-Brandt-Platz 1, 67657 Kaiserslautern
 - Telefon: [+49 631 365-0](tel:+496313650)
 - E-Mail: [stadt@kaiserslautern.de](mailto:stadt@kaiserslautern.de)
-- [Kontakt](https://www.kaiserslautern.de/buerger_rathaus_politik/stadtverwaltung/ortsrecht/index.html.de) auf der Website
+- [Kontakt](https://www.kaiserslautern.de/sozial_leben_wohnen/gesundheit/betreuung/gesetzlich/kontakt/index.html.de) auf der Website
 
 ## Was Ortsrecht regelt
 

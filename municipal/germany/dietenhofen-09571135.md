@@ -8,7 +8,7 @@ kind: "Markt"
 key: "09571135"
 population: 5771
 website: "https://www.dietenhofen.de/"
-law_page: "https://www.dietenhofen.de/rathaus-service/ortsrecht/verordnungen"
+law_page: "https://www.dietenhofen.de/rathaus-service/ortsrecht/satzungen"
 source_name: "Anschriftenverzeichnis der Statistischen Ämter des Bundes und der Länder"
 source_url: "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Publikationen/Downloads/anschriftenverzeichnis-5119101.html"
 source_retrieved_at: "2027-01-01"
@@ -21,7 +21,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 ## Offizielle Seiten
 
 - **Website:** [dietenhofen.de](https://www.dietenhofen.de/)
-- **Ortsrecht und Satzungen:** [Ortsrecht](https://www.dietenhofen.de/rathaus-service/ortsrecht/verordnungen)
+- **Ortsrecht und Satzungen:** [Satzungen](https://www.dietenhofen.de/rathaus-service/ortsrecht/satzungen)
 - **Amtsblatt oder Mitteilungsblatt:** [Amtsblatt](https://www.dietenhofen.de/rathaus-service/amtsblatt/ausgaben)
 
 ## Wer hilft weiter?

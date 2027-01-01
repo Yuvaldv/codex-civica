@@ -8,7 +8,7 @@ kind: "Gemeinde"
 key: "03357021"
 population: 4868
 website: "https://www.zeven.de/"
-law_page: "https://www.zeven.de/Rathaus/Raete/Seniorenbeirat/Kontakt.htm?waid=2"
+law_page: "https://www.zeven.de/Rathaus/Veroeffentlichungen/-Satzungen/Satzung-Samtgemeinde-Zeven.htm?waid=2"
 source_name: "Anschriftenverzeichnis der Statistischen Ämter des Bundes und der Länder"
 source_url: "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Publikationen/Downloads/anschriftenverzeichnis-5119101.html"
 source_retrieved_at: "2027-01-01"
@@ -21,7 +21,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 ## Offizielle Seiten
 
 - **Website (Samtgemeinde Zeven):** [zeven.de](https://www.zeven.de/)
-- **Ortsrecht und Satzungen (Samtgemeinde Zeven):** [Ortsrecht / Satzungen](https://www.zeven.de/Rathaus/Raete/Seniorenbeirat/Kontakt.htm?waid=2)
+- **Ortsrecht und Satzungen (Samtgemeinde Zeven):** [Ortsrecht/Satzungen](https://www.zeven.de/Rathaus/Veroeffentlichungen/-Satzungen/Satzung-Samtgemeinde-Zeven.htm?waid=2)
 - **Bekanntmachungen (Samtgemeinde Zeven):** [Bekanntmachungen](https://www.zeven.de/Rathaus/Veroeffentlichungen/Bekanntmachungen.htm?waid=2)
 
 ## Wer hilft weiter?

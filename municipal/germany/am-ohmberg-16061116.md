@@ -22,7 +22,6 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 
 - **Website:** [am-ohmberg.de](https://am-ohmberg.de/)
 - **Ortsrecht und Satzungen:** [Satzungen/ Verordnungen](https://am-ohmberg.de/index.php/buergerservice/satzungen-verordnungen)
-- **Bekanntmachungen:** [Öffentliche Bekanntmachungen](https://am-ohmberg.de/index.php/kontakt)
 
 ## Wer hilft weiter?
 

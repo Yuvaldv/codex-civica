@@ -33,7 +33,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Josef-Haas-Straße 2, 86747 Maihingen
 - Telefon: [(0 90 87) 3 10](tel:+499087310)
 - E-Mail: [info@maihingen.de](mailto:info@maihingen.de)
-- [Kontakt](https://maihingen.de/index.php/impressum) auf der Website
+- [Impressum](https://maihingen.de/index.php/impressum) auf der Website
 
 Die Gemeinde gehört außerdem zu dieser Verwaltung:
 

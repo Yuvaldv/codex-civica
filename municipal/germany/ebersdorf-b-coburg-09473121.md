@@ -29,7 +29,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - **Gemeinde Ebersdorf b.Coburg**
 - Anschrift: Postfach 1230, 96234 Ebersdorf b.Coburg
 - E-Mail: [info@ebersdorf.de](mailto:info@ebersdorf.de)
-- [Kontakt](https://ebersdorf.de/amtliche-bekanntmachungen/) auf der Website
+- [Impressum](https://ebersdorf.de/impressum) auf der Website
 
 ## Landkreis
 

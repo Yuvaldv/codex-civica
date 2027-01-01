@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - **Verwaltungsgemeinschaft Kötz**
 - Anschrift: Obere Dorfstraße 3a, 89359 Kötz
 - E-Mail: [info@vg-koetz.de](mailto:info@vg-koetz.de)
-- [Kontakt](https://www.gemeinde-koetz.de/bekanntmachungen/) auf der Website
+- [Impressum](https://www.gemeinde-koetz.de/impressum/) auf der Website
 
 ## Landkreis
 

@@ -30,7 +30,7 @@ Eine eigene Seite mit den Satzungen haben wir auf der Website nicht gefunden. Su
 - Anschrift: Hauptstraße 4, 97638 Mellrichstadt
 - Telefon: [09776 608-0](tel:+4997766080)
 - E-Mail: [mail@vg-mellrichstadt.de](mailto:mail@vg-mellrichstadt.de)
-- [Kontakt](https://www.vg-mellrichstadt.de/impressum) auf der Website
+- [Impressum](https://www.vg-mellrichstadt.de/impressum) auf der Website
 
 ## Landkreis
 

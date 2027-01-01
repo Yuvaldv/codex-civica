@@ -35,7 +35,6 @@ Die Gemeinde gehört außerdem zu dieser Verwaltung:
 - **Verwaltungsgemeinschaft Kraiburg a.Inn**
 - Anschrift: Marktplatz 1, 84559 Kraiburg a.Inn
 - E-Mail: [poststelle-pki@vg-kraiburg.de](mailto:poststelle-pki@vg-kraiburg.de)
-- [Kontakt](https://www.vg-kraiburg.de/bekanntmachungen/) auf der Website
 
 ## Landkreis
 

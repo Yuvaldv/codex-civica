@@ -29,7 +29,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Tassilostraße 20, 85126 Münchsmünster
 - Telefon: [08402 9399-0](tel:+49840293990)
 - E-Mail: [gemeinde@muenchsmuenster.bayern.de](mailto:gemeinde@muenchsmuenster.bayern.de)
-- [Kontakt](https://www.muenchsmuenster.de/aktuelles/bekanntmachung-ueber-die-aenderung-der-satzung-ueber-die-herstellung-von-stellplaetzen-und-deren-abloesung/) auf der Website
+- [Impressum](https://www.muenchsmuenster.de/impressum/) auf der Website
 
 ## Landkreis
 

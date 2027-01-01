@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Hauptstr. 11, 96178 Pommersfelden
 - Telefon: [09548 9220-0](tel:+49954892200)
 - E-Mail: [info@pommersfelden.de](mailto:info@pommersfelden.de)
-- [Kontakt](https://www.pommersfelden.de/satzungen-verordnungen/) auf der Website
+- [Impressum](https://www.pommersfelden.de/impressum/) auf der Website
 
 ## Landkreis
 

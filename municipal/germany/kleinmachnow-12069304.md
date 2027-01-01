@@ -22,7 +22,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 
 - **Website:** [kleinmachnow.de](https://www.kleinmachnow.de/)
 - **Ortsrecht und Satzungen:** [Ortsrecht](https://www.kleinmachnow.de/Kleinmachnow/%C3%9Cber-uns/Ortsrecht/)
-- **Amtsblatt oder Mitteilungsblatt:** [Amtsblatt](https://www.kleinmachnow.de/Kleinmachnow/%C3%9Cber-uns/Ortsrecht/)
+- **Amtsblatt oder Mitteilungsblatt:** [Amtsblatt Kleinmachnow](https://www.kleinmachnow.de/Politik-Verwaltung/Amtliche-Informationen/Amtsblatt-Kleinmachnow/)
 
 ## Wer hilft weiter?
 

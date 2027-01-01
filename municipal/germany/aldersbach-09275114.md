@@ -29,7 +29,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Klosterplatz 1, 94501 Aldersbach
 - Telefon: [08543/9610-0](tel:+49854396100)
 - E-Mail: [info@aldersbach.de](mailto:info@aldersbach.de)
-- [Kontakt](https://www.aldersbach.de/impressum/) auf der Website
+- [Impressum](https://www.aldersbach.de/impressum/) auf der Website
 
 ## Landkreis
 

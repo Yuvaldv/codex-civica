@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Ritterstraße 5 - 9, 35279 Neustadt (Hessen)
 - Telefon: [+49 6692 89-0](tel:+496692890)
 - E-Mail: [magistrat@neustadt-hessen.de](mailto:magistrat@neustadt-hessen.de)
-- [Kontakt](https://www.neustadt-hessen.de/rathaus-politik/rathaus-stadt-neustadt/ortsrecht-und-satzungen.html) auf der Website
+- [Kontakt](https://www.neustadt-hessen.de/kontakte-mobil.html) auf der Website
 
 ## Landkreis
 

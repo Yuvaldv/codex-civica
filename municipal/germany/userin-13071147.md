@@ -30,7 +30,7 @@ Eine eigene Seite mit den Satzungen haben wir auf der Website nicht gefunden. Su
 - Anschrift: Marienstraße 5, 17235 Neustrelitz
 - Telefon: [(03981) 45 75 0](tel:+49398145750)
 - E-Mail: [info@amtneustrelitz-land.de](mailto:info@amtneustrelitz-land.de)
-- [Kontakt](https://www.amtneustrelitz-land.de/aktuelles/) auf der Website
+- [Kontakt](https://www.amtneustrelitz-land.de/kontakt.html) auf der Website
 
 ## Landkreis
 

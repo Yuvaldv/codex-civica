@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Marktplatz 8, 85456 Wartenberg
 - Telefon: [08762/7309-0](tel:+49876273090)
 - E-Mail: [info@langenpreising.de](mailto:info@langenpreising.de)
-- [Kontakt](https://www.wartenberg.de/mitteilungsblatt/) auf der Website
+- [Kontakt](https://www.langenpreising.de/kontakt) auf der Website
 
 Die Gemeinde gehört außerdem zu dieser Verwaltung:
 

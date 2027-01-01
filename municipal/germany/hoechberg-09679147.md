@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Hauptstr. 58, 97204 Höchberg
 - Telefon: [0931 49707-0](tel:+49931497070)
 - E-Mail: [poststelle@hoechberg.de](mailto:poststelle@hoechberg.de)
-- [Kontakt](https://www.hoechberg.de/mitteilungsblaetter/) auf der Website
+- [Impressum](https://www.hoechberg.de/impressum) auf der Website
 
 ## Landkreis
 

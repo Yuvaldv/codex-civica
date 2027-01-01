@@ -29,7 +29,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - **Große Kreisstadt Schwandorf**
 - Anschrift: Postfach 1880, 92409 Schwandorf
 - E-Mail: [info@schwandorf.de](mailto:info@schwandorf.de)
-- [Kontakt](https://www.schwandorf.de/willkommen/) auf der Website
+- [Impressum](https://www.schwandorf.de/impressum) auf der Website
 
 ## Landkreis
 

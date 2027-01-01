@@ -8,7 +8,6 @@ kind: "Stadt"
 key: "09183148"
 population: 25737
 website: "https://www.waldkraiburg.de/"
-law_page: "https://www.waldkraiburg.de/stadt-verwaltung/rathaus/bekanntmachungen"
 source_name: "Anschriftenverzeichnis der Statistischen Ämter des Bundes und der Länder"
 source_url: "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Publikationen/Downloads/anschriftenverzeichnis-5119101.html"
 source_retrieved_at: "2027-01-01"
@@ -21,8 +20,9 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 ## Offizielle Seiten
 
 - **Website:** [waldkraiburg.de](https://www.waldkraiburg.de/)
-- **Ortsrecht und Satzungen:** [Stadtrecht & Wahlen](https://www.waldkraiburg.de/stadt-verwaltung/rathaus/bekanntmachungen)
 - **Bekanntmachungen:** [Bekanntmachungen](https://www.waldkraiburg.de/stadt-verwaltung/rathaus/bekanntmachungen)
+
+Eine eigene Seite mit den Satzungen haben wir auf der Website nicht gefunden. Suchen Sie dort nach „Ortsrecht“ oder „Satzungen“, oder fragen Sie bei der Verwaltung nach.
 
 ## Wer hilft weiter?
 

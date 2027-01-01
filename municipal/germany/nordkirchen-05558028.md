@@ -23,7 +23,6 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - **Website:** [nordkirchen.de](https://www.nordkirchen.de/)
 - **Ortsrecht und Satzungen:** [Ortsrecht & Satzungen](https://www.nordkirchen.de/startseite/rathaus/bekanntmachungen/ortsrecht)
 - **Amtsblatt oder Mitteilungsblatt:** [Amtsblatt](https://www.nordkirchen.de/startseite/rathaus/bekanntmachungen/amtsblatt)
-- **Bekanntmachungen:** [Bekanntmachungen](https://www.nordkirchen.de/startseite/rathaus/bekanntmachungen/ortsrecht)
 
 ## Wer hilft weiter?
 

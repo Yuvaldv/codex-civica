@@ -31,7 +31,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Marktplatz 1, 38855 Wernigerode
 - Telefon: [+49 3943 654 0](tel:+4939436540)
 - E-Mail: [info@wernigerode.de](mailto:info@wernigerode.de)
-- [Kontakt](https://www.wernigerode.de/B%C3%BCrgerservice/Ortsrecht/) auf der Website
+- [Kontakt](https://www.wernigerode.de/Kurzmen%C3%BC/Kontakt/) auf der Website
 
 ## Landkreis
 

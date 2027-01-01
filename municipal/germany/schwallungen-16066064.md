@@ -21,7 +21,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 ## Offizielle Seiten
 
 - **Website (VG Wasungen-Amt Sand):** [vg-wasungen.de](https://www.vg-wasungen.de/)
-- **Ortsrecht und Satzungen (VG Wasungen-Amt Sand):** [Satzungen / Bebauungspläne](https://www.vg-wasungen.de/rechtsgrundlagen/1/satzungen.html)
+- **Ortsrecht und Satzungen (VG Wasungen-Amt Sand):** [Satzungen](https://www.vg-wasungen.de/rechtsgrundlagen/1/satzungen.html)
 - **Amtsblatt oder Mitteilungsblatt (VG Wasungen-Amt Sand):** [Amtsblatt](https://www.vg-wasungen.de/amtsblatt/index.php)
 - **Bekanntmachungen (VG Wasungen-Amt Sand):** [Bekanntmachung](https://www.vg-wasungen.de/bekanntmachungen/index.php)
 

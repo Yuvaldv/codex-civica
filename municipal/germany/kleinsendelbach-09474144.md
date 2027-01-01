@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Sebalder Straße 12, 91077 Dormitz
 - Telefon: [(09134) 9969-0](tel:+49913499690)
 - E-Mail: [post@vgdormitz.de](mailto:post@vgdormitz.de)
-- [Kontakt](https://www.vgdormitz.de/satzungen-verordnungen/) auf der Website
+- [Impressum](https://www.vgdormitz.de/impressum/) auf der Website
 
 ## Landkreis
 

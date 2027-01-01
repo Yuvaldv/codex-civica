@@ -29,7 +29,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - **Verwaltungsgemeinschaft Saal a.d.Donau**
 - Anschrift: Postfach 43, 93340 Saal a.d.Donau
 - E-Mail: [info@saal-donau.de](mailto:info@saal-donau.de)
-- [Kontakt](https://www.saal-donau.de/bekanntmachungen/) auf der Website
+- [Impressum](https://www.saal-donau.de/impressum/) auf der Website
 
 ## Landkreis
 

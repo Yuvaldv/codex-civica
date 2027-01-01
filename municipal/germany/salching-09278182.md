@@ -29,7 +29,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Straubinger Straße 4, 94330 Aiterhofen
 - Telefon: [09421 / 9969-0](tel:+49942199690)
 - E-Mail: [vorzimmer@aiterhofen.de](mailto:vorzimmer@aiterhofen.de)
-- [Kontakt](https://www.aiterhofen.de/impressum/) auf der Website
+- [Kontakt](https://www.aiterhofen.de/kontakt) auf der Website
 
 ## Landkreis
 

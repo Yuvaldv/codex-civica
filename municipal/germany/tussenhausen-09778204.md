@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Marktplatz 9, 86874 Tussenhausen
 - Telefon: [+49 8268/9091-0](tel:+49826890910)
 - E-Mail: [info@tussenhausen.de](mailto:info@tussenhausen.de)
-- [Kontakt](https://www.tussenhausen.de/news/mitteilungsblatt-nr-13-2026/) auf der Website
+- [Impressum](https://www.tussenhausen.de/impressum/) auf der Website
 
 ## Landkreis
 

@@ -29,7 +29,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - **Verwaltungsgemeinschaft Aub**
 - Anschrift: Marktplatz 1, 97239 Aub
 - E-Mail: [info@vgem-aub.bayern.de](mailto:info@vgem-aub.bayern.de)
-- [Kontakt](https://www.gelchsheim.de/aktuelles/bekanntgabe-von-flurneuordnungen/) auf der Website
+- [Impressum](https://www.gelchsheim.de/impressum/) auf der Website
 
 ## Landkreis
 

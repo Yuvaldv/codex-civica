@@ -8,7 +8,7 @@ kind: "Stadt"
 key: "08136038"
 population: 4857
 website: "https://www.lauchheim.de/"
-law_page: "https://www.lauchheim.de/stadt-daten/impressum-hinweis/impressum"
+law_page: "https://www.lauchheim.de/rathaus-service/ortsrecht-finanzen/satzungen-verordnungen"
 source_name: "Anschriftenverzeichnis der Statistischen Ämter des Bundes und der Länder"
 source_url: "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Publikationen/Downloads/anschriftenverzeichnis-5119101.html"
 source_retrieved_at: "2027-01-01"
@@ -21,7 +21,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 ## Offizielle Seiten
 
 - **Website:** [lauchheim.de](https://www.lauchheim.de/)
-- **Ortsrecht und Satzungen:** [Ortsrecht & Finanzen](https://www.lauchheim.de/stadt-daten/impressum-hinweis/impressum)
+- **Ortsrecht und Satzungen:** [Satzungen & Verordnungen](https://www.lauchheim.de/rathaus-service/ortsrecht-finanzen/satzungen-verordnungen)
 - **Bekanntmachungen:** [Öffentliche Bekanntmachungen](https://www.lauchheim.de/rathaus-service/ausschreibungen-bekanntmachungen/oeffentliche-bekanntmachungen)
 - **Website (Gemeindeverwaltungsverband Kapfenburg):** [westhausen.de](https://www.westhausen.de/)
 - **Amtsblatt oder Mitteilungsblatt (Gemeindeverwaltungsverband Kapfenburg):** [Amtsblatt](https://www.westhausen.de/rathaus-service/amtsblatt)

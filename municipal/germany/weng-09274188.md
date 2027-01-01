@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Am Kellerberg 2a, 84109 Wörth a.d.Isar
 - Telefon: [08702 9401-0](tel:+49870294010)
 - E-Mail: [info@vg.woerth-isar.de](mailto:info@vg.woerth-isar.de)
-- [Kontakt](https://www.vg.woerth-isar.de/bekanntmachungen-vg/) auf der Website
+- [Impressum](https://www.vg.woerth-isar.de/impressum/) auf der Website
 
 ## Landkreis
 

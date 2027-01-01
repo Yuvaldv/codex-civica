@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Postfach 1453, 86609 Donauwörth
 - Telefon: [(0906) 789-0](tel:+499067890)
 - E-Mail: [stadt@donauwoerth.de](mailto:stadt@donauwoerth.de)
-- [Kontakt](https://www.donauwoerth.de/stadtrecht/) auf der Website
+- [Impressum](https://www.donauwoerth.de/impressum/) auf der Website
 
 ## Landkreis
 

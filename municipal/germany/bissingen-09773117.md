@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Am Hofgarten 1, 86657 Bissingen
 - Telefon: [09084/9697-0](tel:+49908496970)
 - E-Mail: [markt@bissingen.de](mailto:markt@bissingen.de)
-- [Kontakt](https://www.bissingen.de/ortsrecht-und-satzungen/) auf der Website
+- [Impressum](https://www.bissingen.de/impressum/) auf der Website
 
 ## Landkreis
 

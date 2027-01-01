@@ -8,7 +8,7 @@ kind: "Stadt"
 key: "09172118"
 population: 17619
 website: "https://www.freilassing.de/"
-law_page: "https://www.freilassing.de/impressum/"
+law_page: "https://www.freilassing.de/satzungen-verordnungen/"
 source_name: "Anschriftenverzeichnis der Statistischen Ämter des Bundes und der Länder"
 source_url: "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Publikationen/Downloads/anschriftenverzeichnis-5119101.html"
 source_retrieved_at: "2027-01-01"
@@ -21,7 +21,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 ## Offizielle Seiten
 
 - **Website:** [freilassing.de](https://www.freilassing.de/)
-- **Ortsrecht und Satzungen:** [Ortsrecht](https://www.freilassing.de/impressum/)
+- **Ortsrecht und Satzungen:** [Satzungen & Verordnungen](https://www.freilassing.de/satzungen-verordnungen/)
 - **Bekanntmachungen:** [Bekanntmachungen](https://www.freilassing.de/bekanntmachungen/)
 
 ## Wer hilft weiter?

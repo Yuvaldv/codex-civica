@@ -31,7 +31,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Schulweg 1, 85256 Vierkirchen
 - Telefon: [08139 / 93 14 - 0](tel:+49813993140)
 - E-Mail: [info@vierkirchen.de](mailto:info@vierkirchen.de)
-- [Kontakt](https://www.vierkirchen.de/bekanntmachungen/) auf der Website
+- [Impressum](https://www.vierkirchen.de/impressum) auf der Website
 
 ## Landkreis
 

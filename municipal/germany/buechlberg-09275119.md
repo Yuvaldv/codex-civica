@@ -29,7 +29,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - **Gemeinde Büchlberg**
 - Anschrift: Hauptstr. 5, 94124 Büchlberg
 - E-Mail: [info@buechlberg.de](mailto:info@buechlberg.de)
-- [Kontakt](https://www.buechlberg.de/aktuelles/schulbusfahrplan-ab-15-09-2026/) auf der Website
+- [Impressum](https://www.buechlberg.de/impressum/) auf der Website
 
 ## Landkreis
 

@@ -27,7 +27,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 
 - **VG Pleißenaue**
 - Anschrift: Breite Straße 2, 04617 Treben
-- Telefon: [034343 703-0](tel:+49343437030)
+- Telefon: [+49-(0)-34343-7030](tel:+49343437030)
 - E-Mail: [info@vg-pleissenaue.de](mailto:info@vg-pleissenaue.de)
 - [Impressum](https://www.vg-pleissenaue.de/verwaltung/impressum.html) auf der Website
 

@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Kirchweg 1, 91094 Langensendelbach
 - Telefon: [09133 77488-0](tel:+499133774880)
 - E-Mail: [verwaltung@langensendelbach.de](mailto:verwaltung@langensendelbach.de)
-- [Kontakt](https://www.langensendelbach.de/aktuelles/bekanntmachung-satzungsbeschluss-bebauungsplan-frankenstrasse/) auf der Website
+- [Impressum](https://www.langensendelbach.de/impressum/) auf der Website
 
 ## Landkreis
 

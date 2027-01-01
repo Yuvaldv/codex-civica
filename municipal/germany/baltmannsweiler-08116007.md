@@ -8,7 +8,7 @@ kind: "Gemeinde"
 key: "08116007"
 population: 5525
 website: "https://www.baltmannsweiler.de/"
-law_page: "https://www.baltmannsweiler.de/unsere-gemeinde/impressum-service/inhaltsverzeichnis"
+law_page: "https://www.baltmannsweiler.de/rathaus-service/ortsrecht/satzungen-verordnungen"
 source_name: "Anschriftenverzeichnis der Statistischen Ämter des Bundes und der Länder"
 source_url: "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Publikationen/Downloads/anschriftenverzeichnis-5119101.html"
 source_retrieved_at: "2027-01-01"
@@ -21,7 +21,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 ## Offizielle Seiten
 
 - **Website:** [baltmannsweiler.de](https://www.baltmannsweiler.de/)
-- **Ortsrecht und Satzungen:** [Ortsrecht](https://www.baltmannsweiler.de/unsere-gemeinde/impressum-service/inhaltsverzeichnis)
+- **Ortsrecht und Satzungen:** [Ortsrecht](https://www.baltmannsweiler.de/rathaus-service/ortsrecht/satzungen-verordnungen)
 
 ## Wer hilft weiter?
 

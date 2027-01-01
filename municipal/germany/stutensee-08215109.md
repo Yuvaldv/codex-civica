@@ -31,7 +31,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Rathausstraße 3, 76297 Stutensee
 - Telefon: [07244 969-10 00](tel:+4972449691000)
 - E-Mail: [rathaus@stutensee.de](mailto:rathaus@stutensee.de)
-- [Kontakt](https://www.stutensee.de/Ortsrecht) auf der Website
+- [Impressum](https://www.stutensee.de/impressum) auf der Website
 
 ## Landkreis
 

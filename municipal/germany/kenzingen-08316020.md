@@ -8,7 +8,7 @@ kind: "Stadt"
 key: "08316020"
 population: 10748
 website: "https://www.kenzingen.de/"
-law_page: "https://www.kenzingen.de/stadtleben/jugend-kontakt/"
+law_page: "https://www.kenzingen.de/kenzingen/stadtrecht/"
 source_name: "Anschriftenverzeichnis der Statistischen Ämter des Bundes und der Länder"
 source_url: "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Publikationen/Downloads/anschriftenverzeichnis-5119101.html"
 source_retrieved_at: "2027-01-01"
@@ -21,7 +21,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 ## Offizielle Seiten
 
 - **Website:** [kenzingen.de](https://www.kenzingen.de/)
-- **Ortsrecht und Satzungen:** [Stadtrecht](https://www.kenzingen.de/stadtleben/jugend-kontakt/)
+- **Ortsrecht und Satzungen:** [Stadtrecht](https://www.kenzingen.de/kenzingen/stadtrecht/)
 - **Amtsblatt oder Mitteilungsblatt:** [Amtsblatt](https://www.kenzingen.de/rathaus/amtsblatt/)
 - **Bekanntmachungen:** [Öffentliche Bekanntmachungen](https://www.kenzingen.de/rathaus/rathausnachrichten/)
 

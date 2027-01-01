@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Aachstraße 4, 88690 Uhldingen-Mühlhofen
 - Telefon: [+49 (0) 7556717-0](tel:+4975567170)
 - E-Mail: [rathaus@uhldingen-muehlhofen.de](mailto:rathaus@uhldingen-muehlhofen.de)
-- [Kontakt](https://www.uhldingen-muehlhofen.de/Mitteilungsblatt) auf der Website
+- [Impressum](https://www.uhldingen-muehlhofen.de/impressum) auf der Website
 
 Die Gemeinde gehört außerdem zu dieser Verwaltung:
 

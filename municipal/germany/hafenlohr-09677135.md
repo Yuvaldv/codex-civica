@@ -33,7 +33,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - **Gemeinde Hafenlohr**
 - Anschrift: Petzoltstraße 21, 97828 Marktheidenfeld
 - E-Mail: [info@hafenlohr.de](mailto:info@hafenlohr.de)
-- [Kontakt](https://www.hafenlohr.de/impressum/) auf der Website
+- [Impressum](https://www.hafenlohr.de/impressum/) auf der Website
 
 Die Gemeinde gehört außerdem zu dieser Verwaltung:
 
@@ -41,7 +41,7 @@ Die Gemeinde gehört außerdem zu dieser Verwaltung:
 - Anschrift: Petzoltstraße 21, 97828 Marktheidenfeld
 - Telefon: [09391 6007-0](tel:+49939160070)
 - E-Mail: [info@vgem-marktheidenfeld.de](mailto:info@vgem-marktheidenfeld.de)
-- [Kontakt](https://www.vgem-marktheidenfeld.de/amtsblatt/) auf der Website
+- [Impressum](https://www.vgem-marktheidenfeld.de/impressum/) auf der Website
 
 ## Landkreis
 

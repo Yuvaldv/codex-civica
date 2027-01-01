@@ -31,7 +31,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Kemnather Str. 42, 95505 Immenreuth
 - Telefon: [09642/9216-0](tel:+49964292160)
 - E-Mail: [gemeinde@immenreuth.de](mailto:gemeinde@immenreuth.de)
-- [Kontakt](https://www.immenreuth.de/impressum/) auf der Website
+- [Impressum](https://www.immenreuth.de/impressum) auf der Website
 
 ## Landkreis
 

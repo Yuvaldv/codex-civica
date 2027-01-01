@@ -79,7 +79,7 @@ the lists of the portals again: Brandenburg takes an ended text off its list and
 - Name, address, e-mail, population: the "Anschriftenverzeichnis" of the statistical offices (31.1.2026), free to use. It lacks telephones and websites.
 - A website counts if it shows the postcode of the official address, or if the title of the site at the official e-mail domain names the place.
   An address that was only guessed has to show postcode and street. Links are taken by their words ("Ortsrecht", "Satzungen", "Amtsblatt").
-- Found: 9,976 websites, 8,288 links to the local law, 8,265 telephones. Not found: 773 pages say that no website could be matched for certain;
+- Found: 9,976 websites, 8,281 links to the local law, 8,267 telephones. Not found: 773 pages say that no website could be matched for certain;
   197 link only to the first page, because the site refuses automatic readers or did not answer. Nobody has checked every link by hand.
 - What was read is in `municipal-sites.json`. To renew: new list, new reading, then `municipalities.py <list> <folder>`.
 

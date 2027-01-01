@@ -8,7 +8,7 @@ kind: "Gemeinde"
 key: "01055001"
 population: 8092
 website: "https://www.ahrensboek.de/"
-law_page: "https://www.ahrensboek.de/Impressum.htm"
+law_page: "https://www.ahrensboek.de/Aktuelles-und-Service/Ortsrecht.htm"
 source_name: "Anschriftenverzeichnis der Statistischen Ämter des Bundes und der Länder"
 source_url: "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Publikationen/Downloads/anschriftenverzeichnis-5119101.html"
 source_retrieved_at: "2027-01-01"
@@ -21,7 +21,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 ## Offizielle Seiten
 
 - **Website:** [ahrensboek.de](https://www.ahrensboek.de/)
-- **Ortsrecht und Satzungen:** [Ortsrecht](https://www.ahrensboek.de/Impressum.htm)
+- **Ortsrecht und Satzungen:** [Ortsrecht](https://www.ahrensboek.de/Aktuelles-und-Service/Ortsrecht.htm)
 - **Bekanntmachungen:** [Amtliche Bekanntmachungen](https://www.ahrensboek.de/Aktuelles-und-Service/Bekanntmachungen/Amtliche-Bekanntmachungen.htm)
 
 ## Wer hilft weiter?

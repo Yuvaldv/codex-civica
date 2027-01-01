@@ -22,7 +22,6 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 
 - **Website (Amt Löcknitz-Penkun):** [amt-loecknitz-penkun.de](https://www.amt-loecknitz-penkun.de/)
 - **Ortsrecht und Satzungen (Amt Löcknitz-Penkun):** [Aushang - Satzungen](https://www.amt-loecknitz-penkun.de/ALP/Bekanntmachungen/loecknitz-penkun.php)
-- **Amtsblatt oder Mitteilungsblatt (Amt Löcknitz-Penkun):** [Amtsblatt](https://www.amt-loecknitz-penkun.de/ALP/Bekanntmachungen/loecknitz-penkun.php)
 
 ## Wer hilft weiter?
 

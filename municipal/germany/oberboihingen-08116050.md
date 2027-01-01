@@ -8,7 +8,7 @@ kind: "Gemeinde"
 key: "08116050"
 population: 5644
 website: "https://www.oberboihingen.de/"
-law_page: "https://www.oberboihingen.de/rathaus-service/oeffentliche-bekanntmachungen"
+law_page: "https://www.oberboihingen.de/rathaus-service/ortsrecht"
 source_name: "Anschriftenverzeichnis der Statistischen Ämter des Bundes und der Länder"
 source_url: "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Publikationen/Downloads/anschriftenverzeichnis-5119101.html"
 source_retrieved_at: "2027-01-01"
@@ -21,7 +21,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 ## Offizielle Seiten
 
 - **Website:** [oberboihingen.de](https://www.oberboihingen.de/)
-- **Ortsrecht und Satzungen:** [Ortsrecht](https://www.oberboihingen.de/rathaus-service/oeffentliche-bekanntmachungen)
+- **Ortsrecht und Satzungen:** [Ortsrecht](https://www.oberboihingen.de/rathaus-service/ortsrecht)
 - **Bekanntmachungen:** [Öffentliche Bekanntmachungen](https://www.oberboihingen.de/rathaus-service/oeffentliche-bekanntmachungen)
 
 ## Wer hilft weiter?

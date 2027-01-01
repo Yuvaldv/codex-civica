@@ -23,7 +23,6 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - **Website:** [mohlsdorf-teichwolframsdorf.de](https://www.mohlsdorf-teichwolframsdorf.de/)
 - **Ortsrecht und Satzungen:** [Satzungsrecht/Bekanntmachungen](https://www.mohlsdorf-teichwolframsdorf.de/verwaltung/satzungsrecht/)
 - **Amtsblatt oder Mitteilungsblatt:** [Amtsblatt/Nachrichtenblatt](https://www.mohlsdorf-teichwolframsdorf.de/verwaltung/amtsblatt/)
-- **Bekanntmachungen:** [Bekanntmachungen](https://www.mohlsdorf-teichwolframsdorf.de/verwaltung/satzungsrecht/)
 
 ## Wer hilft weiter?
 

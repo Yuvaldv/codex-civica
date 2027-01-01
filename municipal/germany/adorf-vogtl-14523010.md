@@ -29,7 +29,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Markt 1, 08626 Adorf/Vogtl.
 - Telefon: [037423 / 575-0](tel:+49374235750)
 - E-Mail: [rathaus@adorf-vogtland.de](mailto:rathaus@adorf-vogtland.de)
-- [Kontakt](https://www.adorf-vogtland.de/inhalte/adorf/_inhalt/unsere_stadt/rathaus/rathaus/@@getlink?id=325245690) auf der Website
+- [Kontakt](https://www.adorf-vogtland.de/inhalte/adorf/_inhalt/unsere_stadt/rathaus/rathaus/%40%40getlink?id=325245690) auf der Website
 
 ## Landkreis
 

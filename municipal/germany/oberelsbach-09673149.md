@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Marktplatz 3, 97656 Oberelsbach
 - Telefon: [09774 9191-0](tel:+49977491910)
 - E-Mail: [rathaus@oberelsbach.de](mailto:rathaus@oberelsbach.de)
-- [Kontakt](https://www.oberelsbach.de/impressum/) auf der Website
+- [Impressum](https://www.oberelsbach.de/impressum) auf der Website
 
 ## Landkreis
 

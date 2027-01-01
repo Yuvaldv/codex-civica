@@ -22,14 +22,14 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 
 - **Website:** [maselheim.de](https://www.maselheim.de/)
 - **Ortsrecht und Satzungen:** [Ortsrecht](https://www.maselheim.de/verwaltung-service/auf-einen-blick/ortsrecht)
-- **Amtsblatt oder Mitteilungsblatt:** [Mitteilungsblatt](https://www.maselheim.de/verwaltung-service/auf-einen-blick/ortsrecht)
+- **Amtsblatt oder Mitteilungsblatt:** [Mitteilungsblatt](https://www.maselheim.de/verwaltung-service/mitteilungsblatt/epaper)
 
 ## Wer hilft weiter?
 
 - **Gemeindeverwaltung Maselheim**
 - Anschrift: Wennedacher Straße 5, 88437 Maselheim
 - E-Mail: [info@maselheim.de](mailto:info@maselheim.de)
-- [Impressum](https://www.maselheim.de/verwaltung-service/auf-einen-blick/ortsrecht) auf der Website
+- [Impressum](https://www.maselheim.de/gemeinde-politik/impressum/impressum) auf der Website
 
 Die Gemeinde gehört außerdem zu dieser Verwaltung:
 

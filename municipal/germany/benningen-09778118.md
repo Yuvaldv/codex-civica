@@ -31,7 +31,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - **Gemeinde Benningen**
 - Anschrift: Postfach 1160, 87766 Memmingerberg
 - E-Mail: [poststelle@benningen-allgaeu.de](mailto:poststelle@benningen-allgaeu.de)
-- [Kontakt](https://www.benningen-allgaeu.de/de/waermeversorgung/) auf der Website
+- [Kontakt](https://www.benningen-allgaeu.de/de/waermeversorgung/?navid=314446314446) auf der Website
 
 Die Gemeinde gehört außerdem zu dieser Verwaltung:
 

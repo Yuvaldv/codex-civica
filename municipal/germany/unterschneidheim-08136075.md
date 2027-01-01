@@ -22,7 +22,6 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 
 - **Website:** [unterschneidheim.de](https://www.unterschneidheim.de/)
 - **Ortsrecht und Satzungen:** [Satzungen der Gemeinde](https://www.unterschneidheim.de/rathaus-gemeinderat/satzungen-der-gemeinde)
-- **Amtsblatt oder Mitteilungsblatt:** [Amtsblatt](https://www.unterschneidheim.de/rathaus-gemeinderat/gemeindeverwaltung/kontakt-oeffnungszeiten)
 
 ## Wer hilft weiter?
 

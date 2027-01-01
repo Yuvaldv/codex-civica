@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Rathausplatz 1, 91224 Pommelsbrunn
 - Telefon: [09154 9198-0](tel:+49915491980)
 - E-Mail: [info@pommelsbrunn.de](mailto:info@pommelsbrunn.de)
-- [Kontakt](https://www.pommelsbrunn.de/amtliche-bekanntmachungen/) auf der Website
+- [Impressum](https://www.pommelsbrunn.de/impressum/) auf der Website
 
 ## Landkreis
 

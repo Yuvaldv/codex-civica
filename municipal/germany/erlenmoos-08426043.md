@@ -8,7 +8,7 @@ kind: "Gemeinde"
 key: "08426043"
 population: 1790
 website: "https://www.erlenmoos.de/"
-law_page: "https://www.erlenmoos.de/rathaus/auf-einen-blick/amtliche-bekanntmachungen-der-gemeinde-erlenmoos"
+law_page: "https://www.erlenmoos.de/ortsrecht/satzungen-und-verordnungen"
 source_name: "Anschriftenverzeichnis der Statistischen Ämter des Bundes und der Länder"
 source_url: "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Publikationen/Downloads/anschriftenverzeichnis-5119101.html"
 source_retrieved_at: "2027-01-01"
@@ -21,7 +21,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 ## Offizielle Seiten
 
 - **Website:** [erlenmoos.de](https://www.erlenmoos.de/)
-- **Ortsrecht und Satzungen:** [Ortsrecht](https://www.erlenmoos.de/rathaus/auf-einen-blick/amtliche-bekanntmachungen-der-gemeinde-erlenmoos)
+- **Ortsrecht und Satzungen:** [Satzungen und Verordnungen](https://www.erlenmoos.de/ortsrecht/satzungen-und-verordnungen)
 - **Amtsblatt oder Mitteilungsblatt:** [Mitteilungsblatt](https://www.erlenmoos.de/rathaus/mitteilungsblatt/bestellung-preis)
 
 ## Wer hilft weiter?

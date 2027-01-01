@@ -30,7 +30,7 @@ Eine eigene Seite mit den Satzungen haben wir auf der Website nicht gefunden. Su
 - Anschrift: Bahnhofstraße 18, 91315 Höchstadt a.d.Aisch
 - Telefon: [09193 8255](tel:+4991938255)
 - E-Mail: [poststelle@vg-hoechstadt.de](mailto:poststelle@vg-hoechstadt.de)
-- [Kontakt](https://www.vg-hoechstadt.de/digitales-amtsblatt/) auf der Website
+- [Impressum](https://www.vg-hoechstadt.de/impressum/) auf der Website
 
 ## Landkreis
 

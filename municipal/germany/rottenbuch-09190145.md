@@ -8,7 +8,7 @@ kind: "Gemeinde"
 key: "09190145"
 population: 1833
 website: "https://www.rottenbuch.de/"
-law_page: "https://www.rottenbuch.de/verwaltung/uebersicht/"
+law_page: "https://www.rottenbuch.de/satzungen-und-verordnungen-boebing/"
 source_name: "Anschriftenverzeichnis der Statistischen Ämter des Bundes und der Länder"
 source_url: "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Publikationen/Downloads/anschriftenverzeichnis-5119101.html"
 source_retrieved_at: "2027-01-01"
@@ -21,7 +21,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 ## Offizielle Seiten
 
 - **Website:** [rottenbuch.de](https://www.rottenbuch.de/)
-- **Ortsrecht und Satzungen:** [Satzungen und Verordnungen](https://www.rottenbuch.de/verwaltung/uebersicht/)
+- **Ortsrecht und Satzungen:** [Satzungen und Verordnungen Böbing](https://www.rottenbuch.de/satzungen-und-verordnungen-boebing/)
 
 ## Wer hilft weiter?
 

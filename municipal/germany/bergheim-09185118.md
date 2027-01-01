@@ -20,7 +20,6 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 ## Offizielle Seiten
 
 - **Website (Verwaltungsgemeinschaft Neuburg a.d.Donau):** [vg-neuburg.de](https://www.vg-neuburg.de/)
-- **Amtsblatt oder Mitteilungsblatt (Verwaltungsgemeinschaft Neuburg a.d.Donau):** [Mitteilungsblatt](https://www.vg-neuburg.de/verwaltungsgemeinschaft/mit-der-maus-ins-rathaus.html)
 
 Eine eigene Seite mit den Satzungen haben wir auf der Website nicht gefunden. Suchen Sie dort nach „Ortsrecht“ oder „Satzungen“, oder fragen Sie bei der Verwaltung nach.
 

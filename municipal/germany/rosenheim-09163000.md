@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - **Stadt Rosenheim**
 - Anschrift: Postfach 1209, 83013 Rosenheim
 - E-Mail: [poststelle@rosenheim.de](mailto:poststelle@rosenheim.de)
-- [Kontakt](https://www.rosenheim.de/impressum/) auf der Website
+- [Impressum](https://www.rosenheim.de/impressum/) auf der Website
 
 ## Was Ortsrecht regelt
 

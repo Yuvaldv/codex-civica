@@ -22,7 +22,6 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 
 - **Website:** [grossrosseln.de](https://www.grossrosseln.de/)
 - **Ortsrecht und Satzungen:** [Ortsrecht](https://www.grossrosseln.de/ortsrecht/)
-- **Bekanntmachungen:** [Amtliche Bekanntmachungen](https://www.grossrosseln.de/ortsrecht/)
 
 ## Wer hilft weiter?
 

@@ -8,7 +8,7 @@ kind: "Gemeinde"
 key: "12072017"
 population: 29129
 website: "https://www.blankenfelde-mahlow.de/"
-law_page: "https://www.blankenfelde-mahlow.de/rathaus/veroeffentlichungen/bekanntmachungen/"
+law_page: "https://www.blankenfelde-mahlow.de/rathaus/buergerservice/richtlinien-satzungen/"
 source_name: "Anschriftenverzeichnis der Statistischen Ämter des Bundes und der Länder"
 source_url: "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Publikationen/Downloads/anschriftenverzeichnis-5119101.html"
 source_retrieved_at: "2027-01-01"
@@ -21,15 +21,16 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 ## Offizielle Seiten
 
 - **Website:** [blankenfelde-mahlow.de](https://www.blankenfelde-mahlow.de/)
-- **Ortsrecht und Satzungen:** [Satzungen und Ordnungsrechtliche Vorschiften](https://www.blankenfelde-mahlow.de/rathaus/veroeffentlichungen/bekanntmachungen/)
-- **Amtsblatt oder Mitteilungsblatt:** [Amtsblätter](https://www.blankenfelde-mahlow.de/rathaus/veroeffentlichungen/bekanntmachungen/)
+- **Ortsrecht und Satzungen:** [Richtlinien & Satzungen](https://www.blankenfelde-mahlow.de/rathaus/buergerservice/richtlinien-satzungen/)
+- **Amtsblatt oder Mitteilungsblatt:** [Amtsblatt-Übersicht](https://www.blankenfelde-mahlow.de/rathaus/veroeffentlichungen/bekanntmachungen/amtsblatt/)
+- **Bekanntmachungen:** [Bekanntmachungen](https://www.blankenfelde-mahlow.de/rathaus/veroeffentlichungen/bekanntmachungen/)
 
 ## Wer hilft weiter?
 
 - **Gemeinde Blankenfelde-Mahlow**
 - Anschrift: Karl-Marx-Straße 4, 15827 Blankenfelde-Mahlow OT Blankenfelde
 - E-Mail: [verwaltung@blankenfelde-mahlow.de](mailto:verwaltung@blankenfelde-mahlow.de)
-- [Kontakt](https://www.blankenfelde-mahlow.de/rathaus/veroeffentlichungen/bekanntmachungen/) auf der Website
+- [Kontakt](https://www.blankenfelde-mahlow.de/kontakt/) auf der Website
 
 ## Landkreis
 

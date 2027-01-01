@@ -28,7 +28,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 
 - **Gemeindeverwaltung Buchenbach**
 - Anschrift: Hauptstraße 20, 79256 Buchenbach
-- Telefon: [07661-39650](tel:+49766139650)
+- Telefon: [+49 - (0)7661 3965-0](tel:+49766139650)
 - E-Mail: [gemeinde@buchenbach.de](mailto:gemeinde@buchenbach.de)
 - [Kontakt](https://www.buchenbach.de/de/kontakt/) auf der Website
 

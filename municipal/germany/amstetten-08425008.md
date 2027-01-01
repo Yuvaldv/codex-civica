@@ -23,7 +23,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - **Website:** [amstetten.de](https://www.amstetten.de/)
 - **Ortsrecht und Satzungen:** [Ortsrecht](https://www.amstetten.de/aktuell/oeffentliche-bekanntmachungen/ortsrecht)
 - **Amtsblatt oder Mitteilungsblatt:** [Amtsblatt](https://www.amstetten.de/aktuell/amtsblatt)
-- **Bekanntmachungen:** [Öffentliche Bekanntmachungen](https://www.amstetten.de/verwaltung/das-rathaus/kontakt-oeffnungszeiten)
+- **Bekanntmachungen:** [Öffentliche Bekanntmachungen](https://www.amstetten.de/aktuell/oeffentliche-bekanntmachungen/bekanntmachungen-des-gemeindeverwaltungsverbandes)
 
 ## Wer hilft weiter?
 

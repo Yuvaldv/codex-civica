@@ -29,7 +29,7 @@ Eine eigene Seite mit den Satzungen haben wir auf der Website nicht gefunden. Su
 - **Gemeinde Sielenbach**
 - Anschrift: Postfach 64, 86451 Dasing
 - E-Mail: [sielenbach@vg-dasing.de](mailto:sielenbach@vg-dasing.de)
-- [Kontakt](https://www.vg-dasing.de/impressum/) auf der Website
+- [Impressum](https://www.vg-dasing.de/impressum) auf der Website
 
 Die Gemeinde gehört außerdem zu dieser Verwaltung:
 

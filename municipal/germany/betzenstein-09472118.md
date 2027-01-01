@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Nürnberger Straße 5, 91282 Betzenstein
 - Telefon: [+49 9244 9852-0](tel:+49924498520)
 - E-Mail: [poststelle@vgem-betzenstein.bayern.de](mailto:poststelle@vgem-betzenstein.bayern.de)
-- [Kontakt](https://www.betzenstein.de/impressum/) auf der Website
+- [Impressum](https://www.betzenstein.de/impressum) auf der Website
 
 ## Landkreis
 

@@ -29,7 +29,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Marktstr. 2, 07927 Hirschberg/Saale
 - Telefon: [(036644) 4300](tel:+49366444300)
 - E-Mail: [info@stadt-hirschberg-saale.de](mailto:info@stadt-hirschberg-saale.de)
-- [Kontakt](https://stadt-hirschberg-saale.de/inhalte/stadt_hirschberg/_inhalt/kontakt/kontakt/@@index.html) auf der Website
+- [Kontakt](https://stadt-hirschberg-saale.de/inhalte/stadt_hirschberg/_inhalt/kontakt/kontakt/%40%40index.html) auf der Website
 
 ## Landkreis
 

@@ -8,7 +8,7 @@ kind: "Große Kreisstadt"
 key: "08317065"
 population: 50775
 website: "https://www.lahr.de/"
-law_page: "https://www.lahr.de/kontakt.4511.htm"
+law_page: "https://www.lahr.de/stadtrecht.3408.htm"
 source_name: "Anschriftenverzeichnis der Statistischen Ämter des Bundes und der Länder"
 source_url: "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Publikationen/Downloads/anschriftenverzeichnis-5119101.html"
 source_retrieved_at: "2027-01-01"
@@ -21,7 +21,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 ## Offizielle Seiten
 
 - **Website:** [lahr.de](https://www.lahr.de/)
-- **Ortsrecht und Satzungen:** [Stadtrecht](https://www.lahr.de/kontakt.4511.htm)
+- **Ortsrecht und Satzungen:** [Stadtrecht](https://www.lahr.de/stadtrecht.3408.htm)
 - **Bekanntmachungen:** [Öffentliche Bekanntmachungen](https://www.lahr.de/oeffentliche-bekanntmachungen.221113.htm)
 
 ## Wer hilft weiter?

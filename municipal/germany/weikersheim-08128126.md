@@ -31,7 +31,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Marktplatz 7, 97990 Weikersheim
 - Telefon: [(0 79 34) 1 02-0](tel:+4979341020)
 - E-Mail: [info@weikersheim.de](mailto:info@weikersheim.de)
-- [Kontakt](https://www.weikersheim.de/3489621) auf der Website
+- [Impressum](https://www.weikersheim.de/3489621) auf der Website
 
 ## Landkreis
 

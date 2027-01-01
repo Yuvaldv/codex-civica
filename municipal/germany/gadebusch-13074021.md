@@ -8,7 +8,7 @@ kind: "Stadt"
 key: "13074021"
 population: 5087
 website: "https://www.gadebusch.de/"
-law_page: "https://www.gadebusch.de/amt-gemeinden/amt-gadebusch/oeffentliche-bekanntmachungen/"
+law_page: "https://www.gadebusch.de/amt-gemeinden/dragun/ortsrecht/"
 source_name: "Anschriftenverzeichnis der Statistischen Ämter des Bundes und der Länder"
 source_url: "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Publikationen/Downloads/anschriftenverzeichnis-5119101.html"
 source_retrieved_at: "2027-01-01"
@@ -21,7 +21,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 ## Offizielle Seiten
 
 - **Website:** [gadebusch.de](https://www.gadebusch.de/)
-- **Ortsrecht und Satzungen:** [Ortsrecht](https://www.gadebusch.de/amt-gemeinden/amt-gadebusch/oeffentliche-bekanntmachungen/)
+- **Ortsrecht und Satzungen:** [Ortsrecht](https://www.gadebusch.de/amt-gemeinden/dragun/ortsrecht/)
 - **Bekanntmachungen:** [Öffentliche Bekanntmachungen](https://www.gadebusch.de/amt-gemeinden/amt-gadebusch/oeffentliche-bekanntmachungen/)
 
 ## Wer hilft weiter?

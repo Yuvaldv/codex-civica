@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - **Gemeinde Strullendorf**
 - Anschrift: Postfach 45, 96127 Strullendorf
 - E-Mail: [info@strullendorf.de](mailto:info@strullendorf.de)
-- [Kontakt](https://www.strullendorf.de/impressum/) auf der Website
+- [Kontakt](https://www.strullendorf.de/kontakt) auf der Website
 
 ## Landkreis
 

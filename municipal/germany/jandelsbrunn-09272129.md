@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Hauptstr. 31, 94118 Jandelsbrunn
 - Telefon: [08583/9600-0](tel:+49858396000)
 - E-Mail: [info@jandelsbrunn.de](mailto:info@jandelsbrunn.de)
-- [Kontakt](https://www.jandelsbrunn.de/amtliche-bekanntmachungen/) auf der Website
+- [Impressum](https://www.jandelsbrunn.de/impressum) auf der Website
 
 ## Landkreis
 

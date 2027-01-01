@@ -29,7 +29,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - **Stadt Feuchtwangen**
 - Anschrift: Postfach 1257, 91552 Feuchtwangen
 - E-Mail: [poststelle@feuchtwangen.de](mailto:poststelle@feuchtwangen.de)
-- [Kontakt](https://www.feuchtwangen.de/satzungen-verordnungen/) auf der Website
+- [Impressum](https://www.feuchtwangen.de/impressum/) auf der Website
 
 ## Landkreis
 

@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Hauptstr. 93, 86568 Hollenbach
 - Telefon: [08257 9996-0](tel:+49825799960)
 - E-Mail: [info@gemeinde-hollenbach.de](mailto:info@gemeinde-hollenbach.de)
-- [Kontakt](https://www.gemeinde-hollenbach.de/satzungen-und-verordnungen/) auf der Website
+- [Kontakt](https://www.gemeinde-hollenbach.de/kontakt) auf der Website
 
 ## Landkreis
 

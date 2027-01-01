@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Poststraße 2a, 84048 Mainburg
 - Telefon: [08751/8634-0](tel:+49875186340)
 - E-Mail: [vg@vg-mainburg.de](mailto:vg@vg-mainburg.de)
-- [Kontakt](https://www.vg-mainburg.de/satzungen-und-verordnungen/) auf der Website
+- [Impressum](https://www.vg-mainburg.de/impressum/) auf der Website
 
 ## Landkreis
 

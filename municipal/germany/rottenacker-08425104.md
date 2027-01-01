@@ -29,7 +29,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - **Gemeindeverwaltung Rottenacker**
 - Anschrift: Bühlstraße 7, 89616 Rottenacker
 - E-Mail: [info@rottenacker.de](mailto:info@rottenacker.de)
-- [Kontakt](https://www.rottenacker.de/ortsrecht/) auf der Website
+- [Kontakt](https://www.rottenacker.de/kontakt) auf der Website
 
 Die Gemeinde gehört außerdem zu dieser Verwaltung:
 

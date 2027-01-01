@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - **Verwaltungsgemeinschaft Ihrlerstein**
 - Anschrift: Hauptstraße 15, 93346 Ihrlerstein
 - E-Mail: [poststelle@ihrlerstein.de](mailto:poststelle@ihrlerstein.de)
-- [Kontakt](https://www.ihrlerstein.de/mitteilungsblatt/) auf der Website
+- [Kontakt](https://www.ihrlerstein.de/kontakt/) auf der Website
 
 ## Landkreis
 

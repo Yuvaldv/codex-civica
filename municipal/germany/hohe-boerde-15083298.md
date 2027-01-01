@@ -22,7 +22,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 
 - **Website:** [hoheboerde.de](https://www.hoheboerde.de/)
 - **Ortsrecht und Satzungen:** [Satzungen](https://www.hoheboerde.de/schulung/die-satzungen-der-gemeinde-hohe-boerde)
-- **Amtsblatt oder Mitteilungsblatt:** [Amtsblatt](https://www.hoheboerde.de/veroeffentlichungen/amtliche-bekanntmachungen)
+- **Bekanntmachungen:** [Amtliche Bekanntmachungen](https://www.hoheboerde.de/veroeffentlichungen/amtliche-bekanntmachungen)
 
 ## Wer hilft weiter?
 

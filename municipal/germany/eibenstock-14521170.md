@@ -21,7 +21,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 ## Offizielle Seiten
 
 - **Website:** [eibenstock.de](https://www.eibenstock.de/deutsch/das)
-- **Ortsrecht und Satzungen:** [Ortsrecht & Planung](https://www.eibenstock.de/deutsch/buerger/ortsrecht-planung/satzungen)
+- **Ortsrecht und Satzungen:** [Satzungen](https://www.eibenstock.de/deutsch/buerger/ortsrecht-planung/satzungen)
 - **Amtsblatt oder Mitteilungsblatt:** [Amtsblatt](https://www.eibenstock.de/deutsch/buerger/buergerservice/amtsblatt)
 - **Bekanntmachungen:** [Öffentliche Bekanntmachungen](https://www.eibenstock.de/deutsch/buerger/buergerservice/oeffentliche-bekanntmachungen)
 

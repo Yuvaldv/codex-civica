@@ -31,7 +31,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Rathausplatz 8, 97299 Zell a.Main
 - Telefon: [0931 46878 - 0](tel:+49931468780)
 - E-Mail: [rathaus@zell-main.de](mailto:rathaus@zell-main.de)
-- [Kontakt](https://www.zell-main.de/ortsrecht/) auf der Website
+- [Kontakt](https://www.zell-main.de/jubilaeum-kontakt/) auf der Website
 
 ## Landkreis
 

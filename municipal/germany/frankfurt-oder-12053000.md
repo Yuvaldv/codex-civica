@@ -31,7 +31,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Logenstraße 8, 15230 Frankfurt (Oder)
 - Telefon: [0335 552-0](tel:+493355520)
 - E-Mail: [stadt@frankfurt-oder.de](mailto:stadt@frankfurt-oder.de)
-- [Kontakt](https://www.frankfurt-oder.de/Verwaltung-Stadtpolitik/Stadtpolitik/Amtsblatt-f%C3%BCr-die-Stadt-Frankfurt-Oder-/) auf der Website
+- [Impressum](https://www.frankfurt-oder.de/Schnellnavigation/Impressum/) auf der Website
 
 ## Was Ortsrecht regelt
 

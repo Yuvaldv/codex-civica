@@ -23,7 +23,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - **Website:** [hirschberg-bergstrasse.de](https://www.hirschberg-bergstrasse.de/)
 - **Ortsrecht und Satzungen:** [Kommunalpolitik & Ortsrecht](https://hirschberg-sitzungsdienst.komm.one/bi/info.asp)
 - **Amtsblatt oder Mitteilungsblatt:** [Mitteilungsblatt](https://www.hirschberg-bergstrasse.de/rathaus/amtliche-bekanntmachungen/mitteilungsblatt)
-- **Bekanntmachungen:** [Amtliche Bekanntmachungen](https://www.hirschberg-bergstrasse.de/rathaus/verwaltung/kontakt-oeffnungszeiten)
+- **Bekanntmachungen:** [Amtliche Bekanntmachungen](https://www.hirschberg-bergstrasse.de/rathaus/amtliche-bekanntmachungen)
 
 ## Wer hilft weiter?
 

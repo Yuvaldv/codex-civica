@@ -20,7 +20,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 ## Offizielle Seiten
 
 - **Website (Samtgemeinde Lathen):** [lathen.de](https://www.lathen.de/)
-- **Bekanntmachungen (Samtgemeinde Lathen):** [Bekanntmachungen](https://www.lathen.de/politik-rathaus/)
+- **Bekanntmachungen (Samtgemeinde Lathen):** [Bekanntmachungen](https://www.lathen.de/category/bekanntmachungen/)
 
 Eine eigene Seite mit den Satzungen haben wir auf der Website nicht gefunden. Suchen Sie dort nach „Ortsrecht“ oder „Satzungen“, oder fragen Sie bei der Verwaltung nach.
 
@@ -29,7 +29,6 @@ Eine eigene Seite mit den Satzungen haben wir auf der Website nicht gefunden. Su
 - **Samtgemeinde Lathen**
 - Anschrift: Erna-de-Vries-Platz 7, 49762 Lathen
 - E-Mail: [info@lathen.de](mailto:info@lathen.de)
-- [Kontakt](https://www.lathen.de/politik-rathaus/) auf der Website
 
 ## Landkreis
 

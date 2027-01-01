@@ -8,7 +8,7 @@ kind: "Gemeinde"
 key: "13072033"
 population: 412
 website: "https://www.amt-guestrow-land.de/"
-law_page: "https://www.amt-guestrow-land.de/impressum.html"
+law_page: "https://www.amt-guestrow-land.de/ortsrecht/ortsrecht-und-satzungen.html"
 source_name: "Anschriftenverzeichnis der Statistischen Ämter des Bundes und der Länder"
 source_url: "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Publikationen/Downloads/anschriftenverzeichnis-5119101.html"
 source_retrieved_at: "2027-01-01"
@@ -21,7 +21,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 ## Offizielle Seiten
 
 - **Website (Amt Güstrow-Land):** [amt-guestrow-land.de](https://www.amt-guestrow-land.de/)
-- **Ortsrecht und Satzungen (Amt Güstrow-Land):** [Ortsrecht](https://www.amt-guestrow-land.de/impressum.html)
+- **Ortsrecht und Satzungen (Amt Güstrow-Land):** [Ortsrecht und Satzungen (O)](https://www.amt-guestrow-land.de/ortsrecht/ortsrecht-und-satzungen.html)
 - **Bekanntmachungen (Amt Güstrow-Land):** [Öffentliche Bekanntmachungen](https://www.amt-guestrow-land.de/bekanntmachungen/oeffentliche-bekanntmachungen/oeffentliche-bekanntmachungen.html)
 
 ## Wer hilft weiter?

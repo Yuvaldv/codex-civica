@@ -21,7 +21,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 ## Offizielle Seiten
 
 - **Website:** [waldmuenchen.de](https://www.waldmuenchen.de/)
-- **Ortsrecht und Satzungen:** [Satzungen & Verordnungen](https://www.waldmuenchen.de/rathaus-buergerservice/satzungen-verordnungen/uebersicht-satzungen)
+- **Ortsrecht und Satzungen:** [Übersicht Satzungen](https://www.waldmuenchen.de/rathaus-buergerservice/satzungen-verordnungen/uebersicht-satzungen)
 - **Bekanntmachungen:** [Bekanntmachungen](https://www.waldmuenchen.de/rathaus-buergerservice/aktuelles/bekanntmachungen)
 
 ## Wer hilft weiter?

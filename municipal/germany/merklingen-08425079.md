@@ -22,7 +22,8 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 
 - **Website:** [merklingen.de](https://www.merklingen.de/)
 - **Ortsrecht und Satzungen:** [Ortsrecht & Satzungen](https://www.merklingen.de/rathaus-service/ortsrecht-satzungen)
-- **Amtsblatt oder Mitteilungsblatt:** [Mitteilungsblatt](https://www.merklingen.de/rathaus-service/bekanntmachungen)
+- **Amtsblatt oder Mitteilungsblatt:** [Mitteilungsblatt](https://www.merklingen.de/rathaus-service/mitteilungsblatt/redaktion-abo)
+- **Bekanntmachungen:** [Bekanntmachungen](https://www.merklingen.de/rathaus-service/bekanntmachungen)
 
 ## Wer hilft weiter?
 
@@ -30,7 +31,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Hauptstraße 31, 89188 Merklingen
 - Telefon: [07337 9620-0](tel:+49733796200)
 - E-Mail: [info@merklingen.de](mailto:info@merklingen.de)
-- [Impressum](https://www.merklingen.de/rathaus-service/bekanntmachungen) auf der Website
+- [Impressum](https://www.merklingen.de/gemeinde-merklingen/impressum/impressum) auf der Website
 
 Die Gemeinde gehört außerdem zu dieser Verwaltung:
 

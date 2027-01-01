@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Hauptstraße 36, 08606 Tirpersdorf
 - Telefon: [03 74 63 - 226 - 0](tel:+49374632260)
 - E-Mail: [gemeinde-tirpersdorf@jaegerswald.de](mailto:gemeinde-tirpersdorf@jaegerswald.de)
-- [Impressum](https://www.jaegerswald.de/inhalte/jaegerswald/_inhalt/unser_verband/unser_verband/@@getlink?id=454135102) auf der Website
+- [Impressum](https://www.jaegerswald.de/inhalte/jaegerswald/_inhalt/unser_verband/unser_verband/%40%40getlink?id=454135102) auf der Website
 
 Die Gemeinde gehört außerdem zu dieser Verwaltung:
 

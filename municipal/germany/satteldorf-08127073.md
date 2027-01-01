@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Satteldorfer Hauptstraße 50, 74589 Satteldorf
 - Telefon: [07951 4700-0](tel:+49795147000)
 - E-Mail: [gemeinde@satteldorf.de](mailto:gemeinde@satteldorf.de)
-- [Kontakt](https://www.satteldorf.de/gemeinde/amtliche-bekanntmachungen) auf der Website
+- [Impressum](https://www.satteldorf.de/service/impressum) auf der Website
 
 Die Gemeinde gehört außerdem zu dieser Verwaltung:
 

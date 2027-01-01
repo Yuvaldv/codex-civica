@@ -8,7 +8,6 @@ kind: "Gemeinde"
 key: "09571183"
 population: 1628
 website: "https://www.oberdachstetten.de/"
-law_page: "https://www.oberdachstetten.de/rathaus/downloads.html"
 source_name: "Anschriftenverzeichnis der Statistischen Ämter des Bundes und der Länder"
 source_url: "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Publikationen/Downloads/anschriftenverzeichnis-5119101.html"
 source_retrieved_at: "2027-01-01"
@@ -21,8 +20,10 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 ## Offizielle Seiten
 
 - **Website:** [oberdachstetten.de](https://www.oberdachstetten.de/)
-- **Ortsrecht und Satzungen:** [Satzungen & Verordnungen](https://www.oberdachstetten.de/rathaus/downloads.html)
 - **Amtsblatt oder Mitteilungsblatt:** [Mitteilungsblatt](https://www.oberdachstetten.de/rathaus/downloads.html)
+- **Bekanntmachungen:** [Bekanntmachungen](https://www.oberdachstetten.de/aktuelles/bekanntmachungen.html)
+
+Eine eigene Seite mit den Satzungen haben wir auf der Website nicht gefunden. Suchen Sie dort nach „Ortsrecht“ oder „Satzungen“, oder fragen Sie bei der Verwaltung nach.
 
 ## Wer hilft weiter?
 

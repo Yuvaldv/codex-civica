@@ -30,7 +30,7 @@ Die Satzungen und Verordnungen dieser Gemeinde stehen hier noch nicht im Volltex
 - Anschrift: Kaulberg 1, 96158 Frensdorf
 - Telefon: [09502 9449-0](tel:+49950294490)
 - E-Mail: [gemeinde@frensdorf.de](mailto:gemeinde@frensdorf.de)
-- [Kontakt](https://www.frensdorf.de/satzungen-verordnungen/) auf der Website
+- [Impressum](https://www.frensdorf.de/impressum/) auf der Website
 
 ## Landkreis
 
