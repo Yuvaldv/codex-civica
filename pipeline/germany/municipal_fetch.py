@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Reads the own websites of the German municipalities: a few pages of each, slowly, and as its robots.txt allows.
 
-  python pipeline/germany/municipal_fetch.py <anschriftenverzeichnis.xlsx> <folder> [how many | share, as 1/4 | domain ...]
+  python pipeline/germany/municipal_fetch.py <anschriftenverzeichnis.xlsx> <folder> [guess] [how many | share, as 1/4 | domain ...]
 
 The list of all municipalities is the "Anschriftenverzeichnis" of the statistical offices (destatis.de, free to use). It has no
 websites; the domain of the official e-mail address shows where to look. What is kept in <folder>, one file for each domain, are the
@@ -43,12 +43,22 @@ def domain(mail):
     return None if not found or found[1] in MAIL else found[1]
 
 
-def guess(name):
-    """A likely address, only for those without an e-mail domain of their own; the legal notice has to confirm it."""
-    word = re.split(r"[,(/]", name.lower())[0].strip()
+def guesses(row):
+    """Likely addresses for an office whose e-mail domain has no website: the domain above it, and the name. The site has to show the official address."""
+    found = []
+    own = domain(row[12])
+    if own and own.count(".") > 1:
+        found.append(".".join(own.split(".")[-2:]))
+    word = re.split(r"[,(/]", row[7].lower())[0].strip()
     for a, b in (("ä", "ae"), ("ö", "oe"), ("ü", "ue"), ("ß", "ss"), (" ", "-"), (".", "")):
         word = word.replace(a, b)
-    return f"{word}.de" if re.fullmatch(r"[a-z0-9-]{3,}", word) else None
+    if re.fullmatch(r"[a-z0-9-]{3,}", word) and row[2] == 60:
+        found += [f"{word}.de", f"gemeinde-{word}.de", f"stadt-{word}.de"]
+    return [f for f in dict.fromkeys(found) if f != own and f not in MAIL | SHARED]
+
+
+# The state's or a provider's domain, with many offices below it.
+SHARED = {"bayern.de", "brandenburg.de", "thueringen.de", "sachsen.de", "hessen.de", "rlp.de", "saarland.de", "kdrs.de", "de-mail.de", "landsh.de", "kivbf.de"}
 
 
 class Site:
@@ -149,8 +159,17 @@ def main():
     folder.mkdir(parents=True, exist_ok=True)
     entries = [r for r in rows(source) if r[2] in (40, 50, 60)]
     names = {d for r in entries if (d := domain(r[12]))}
-    with_domain = {r[6] for r in entries if r[2] == 60 and domain(r[12])}
-    names |= {g for r in entries if r[2] == 60 and r[6] not in with_domain and (g := guess(r[7]))}
+    if only[:1] == ["guess"]:  # the second round, after the first: only where the domain gave no answer at all
+        only = only[1:]
+
+        def silent(name):
+            path = folder / f"{name}.json.gz"
+            error = json.loads(gzip.decompress(path.read_bytes()))["error"] if path.exists() else "unread"
+            return error in ("ConnectionError", "SSLError", "ProxyError", "ReadTimeout", "ConnectTimeout", "status 404")
+
+        mute = {n for n in names if silent(n)}
+        named = {r[6] for r in entries if r[2] == 60 and domain(r[12]) and domain(r[12]) not in mute}
+        names = {g for r in entries if (r[2] != 60 or r[6] not in named) and (domain(r[12]) in mute or not domain(r[12])) for g in guesses(r)}
     names = sorted(names)
     if only and re.fullmatch(r"\d/\d", only[0]):  # a share of them, for several processes side by side
         names = names[int(only[0][0]) - 1 :: int(only[0][2])]

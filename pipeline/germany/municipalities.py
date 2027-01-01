@@ -14,13 +14,14 @@ import gzip
 import json
 import re
 import sys
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 from urllib.parse import quote, urlsplit
 
 try:
-    from municipal_fetch import domain, guess, rows
+    from municipal_fetch import domain, guesses, rows
 except ModuleNotFoundError:  # read as part of the package, by the tests
-    from germany.municipal_fetch import domain, guess, rows
+    from germany.municipal_fetch import domain, guesses, rows
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "municipal" / "germany"
@@ -102,6 +103,10 @@ def reduce(site):
     return out
 
 
+def reduce_file(path):
+    return reduce(json.loads(gzip.decompress(path.read_bytes())))
+
+
 def plain(text):
     for a, b in (("ä", "ae"), ("ö", "oe"), ("ü", "ue"), ("ß", "ss")):
         text = text.replace(a, b)
@@ -116,9 +121,14 @@ def street_of(row):
     return plain(re.split(r"[\s.-]|str", (row[9] or "").lower())[0])
 
 
-def site_of(row, sites, sure=True):
+def refused(site):
+    return bool(re.match(r"robots|status (4(?!04)|5|9)", site.get("error") or ""))
+
+
+def site_of(row, sites):
     """The website of the administration in this row, if the site shows that it is."""
-    for name, certain in ((domain(row[12]), True), (None if domain(row[12]) else guess(row[7]), False)):
+    own_domain = domain(row[12])
+    for name, certain in ((own_domain, True), *((g, False) for g in guesses(row) if "url" not in sites.get(own_domain or "", {}) and not refused(sites.get(own_domain or "", {})))):
         site = sites.get(name or "")
         if not site or "url" not in site:
             continue
@@ -216,12 +226,14 @@ def main():
     source, *folder = sys.argv[1:]
     if folder:
         found = {}
-        for path in sorted(Path(folder[0]).glob("*.json.gz")):
-            found[path.name[:-8]] = reduce(json.loads(gzip.decompress(path.read_bytes())))
+        paths = sorted(Path(folder[0]).glob("*.json.gz"))
+        with ProcessPoolExecutor() as pool:
+            for path, site in zip(paths, pool.map(reduce_file, paths, chunksize=40)):
+                found[path.name[:-8]] = site
         entries = rows(source)
         codes = collections.defaultdict(set)
         for r in entries:
-            for name in (domain(r[12]), guess(r[7])):
+            for name in (domain(r[12]), *guesses(r)):
                 codes[name].add(str(r[10]))
         for name, site in found.items():  # keep only the postcodes that somebody asks for
             if "codes" in site:
