@@ -24,6 +24,7 @@ Siehe auch: [Landesgesetze](/state-laws/germany), [Landesverordnungen](/state-re
 - **Die übrigen 13 Länder:** Ihre Gesetze stehen hier noch nicht. Zu jedem Land führt die Seite [Landesrecht](/states/germany) zum offiziellen Portal.
 - **Vorschriften, die nur andere Vorschriften ändern:** Bei Sachsen sind sie nicht aufgenommen, wenn sie im systematischen Verzeichnis des Landes keine eigene Nummer haben. Die Änderungen stehen in den geänderten Texten.
 - **Außer Kraft getretene Vorschriften** sind nicht aufgenommen.
+- **Einträge ohne eigenen Text:** Bei Sachsen sind Vorschriften, die nur Teil einer anderen Vorschrift sind und in der Quelle keinen eigenen Text haben, nicht einzeln aufgenommen.
 - **Wer hilft weiter?** Die Kontakte stehen auf den Seiten der Länder: [Bayern](/states/germany/bayern), [Sachsen](/states/germany/sachsen), [Brandenburg](/states/germany/brandenburg).
 
 Haben Sie einen fehlenden Text oder einen Fehler gefunden? Schreiben Sie uns: [contact@justsocial.io](mailto:contact@justsocial.io).
