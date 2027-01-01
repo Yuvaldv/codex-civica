@@ -22,6 +22,14 @@ export default function LawList({onNavigate}) {
         const {regions} = place.country; // states and the like: their texts are in one section
         if (regions && name in regions.parts) return null;
         if (name === regions?.pages) return <RegionSection key={name} country={place.country} place={place.name} current={current} onNavigate={onNavigate} />;
+        if (collection.soon) { // no texts yet, only the page that says so
+          return (
+            <details key={name} className="law-list__section" name="law-list" open={name === place.name}>
+              <summary>{collection.title}</summary>
+              {Object.entries(collection.menu.links).map(([to, text]) => <Link key={to} to={to} className="menu__link" onClick={onNavigate}>{text}</Link>)}
+            </details>
+          );
+        }
         return (
           <Section key={collection.path} country={place.country} name={name} collection={collection} open={name === place.name}
             current={name === place.name ? current : null} onNavigate={onNavigate} />

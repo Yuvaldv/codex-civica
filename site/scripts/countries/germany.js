@@ -170,4 +170,5 @@ module.exports = {
   'state-regulations': ofState,
   'state-guidelines': ofState,
   'state-treaties': ofState,
+  municipal: collection, // no texts yet
 };

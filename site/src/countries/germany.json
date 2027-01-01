@@ -406,6 +406,34 @@
         "alsoFind": [
           "abbreviations"
         ]
+      },
+    "municipal": {
+      "type": "municipal",
+      "path": "municipal/germany",
+      "mould": true,
+      "soon": true,
+      "indexLabel": "Städte und Gemeinden",
+      "title": "Städte und Gemeinden",
+      "one": "Eine Satzung",
+      "many": "Satzungen",
+      "inText": "In den Satzungen",
+      "menu": {
+        "by": {
+          "year": "Jahr"
+        },
+        "links": {
+          "/municipal/germany": "Folgt demnächst"
+        }
+      },
+      "filter": {
+        "example": "z. B. Hunde",
+        "fields": {
+          "year": "Jahr"
+        },
+        "details": [
+          "year"
+        ]
       }
+    }
   }
 }

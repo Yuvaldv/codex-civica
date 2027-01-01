@@ -13,7 +13,7 @@ bad, n, ids, marks, listed, raw = {}, 0, {}, [], [], []
 def idsof(p):
     if p not in ids: ids[p]=set(re.findall(r'\bid="?([^"\s>]+)',p.read_text('utf-8')))
     return ids[p]
-for c in ('laws','regulations','notices','guidelines','extension-orders','treaties','states','state-laws','state-regulations','state-guidelines','state-treaties'):
+for c in ('laws','regulations','notices','guidelines','extension-orders','treaties','states','state-laws','state-regulations','state-guidelines','state-treaties','municipal'):
     for f in (B/c/'germany').glob('*.html'):
         t=f.read_text('utf-8')
         if '@@' in t: marks.append(f.name)
