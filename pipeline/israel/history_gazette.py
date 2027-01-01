@@ -19,7 +19,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from israel import openlaw_parser as openlaw  # noqa: E402
 from israel.history import RAW  # noqa: E402
 from israel.history_booklets import path_of  # noqa: E402
-from israel.history_effect import DATE, MONTHS, SETS, plus, read  # noqa: E402
+from israel.history_effect import DATE, MONTHS, SETS, day_of, plus, read  # noqa: E402
 from israel.history_undo import key_of  # noqa: E402
 from israel.knesset import _GEMATRIA, hebrew_year  # noqa: E402
 
@@ -284,6 +284,9 @@ def _outside(text: str, own: str) -> str:
 _COMES = re.compile(rf"(?:יי?בוא|יבואו|יי?ווסף|יוסף|יי?קרא|יקראו)[^{Q}]{{0,12}}:?\s*$")
 
 
+_STARTS = re.compile(rf"\W*(?:\d+\. ?)?(?:\([א-ת\d]\) ?)?תחילת[ןםוה]? של (?:ה?{KINDS}) (?:אלה|אלו|זה|זו|זאת)(?![א-ת])")
+
+
 def as_law(act: list[dict], name: str) -> list[dict]:
     """The act in the terms of a law, without the signature at its end."""
     kind = re.match(KINDS, name.strip())
@@ -302,6 +305,8 @@ def as_law(act: list[dict], name: str) -> list[dict]:
         title = _terms(b["title"] or "", own)
         if opened and b["section"] and (re.match(r"(?:תיקון|הוספת|החלפת|ביטול|תחילה|תחולה|הוראת|הוראות) ?", title)):
             opened = False  # the end of the quotation was lost in the file
+        if opened and n and _STARTS.match(text) and not _COMES.search(act[n - 1]["text"]) and not re.search(rf"[{Q}]\s*[;.,]?\s*$", text):
+            opened = False  # so here: this is how the act itself ends
         if opened:
             opened = not re.search(rf"[{Q}]\s*[;.,]?\s*$", text)
         else:
@@ -372,6 +377,14 @@ def _start(act: list[dict], name: str, published: str) -> dict:
             record["day"] = day
         else:
             record["unclear"].append(words)
+    own = [t for b in law if (t := re.sub(r"^\W*(?:תחילה(?: ותחולה)? )?(?:\d+\. ?)?(?:\(א\) ?)?", "", b["text"])) and re.match(r"תחיל[תה][ןםוה]? של חוק זה", t)]
+    if own and record["day"] == published and not record["sections"] and not record["unclear"]:
+        # read() passed it over, as a part of something quoted or of another act printed along
+        days = {None if "למעט" in t else day_of(t, published) for t in own}
+        if len(days) == 1 and None not in days:
+            record["day"] = days.pop()
+        else:
+            record["unclear"] += [t[:400] for t in own]
     if not sets and not record["unclear"]:
         for b in law:  # a start that stands in another form: "תקנות אלה ייכנסו לתוקף ביום ..."
             if re.search(r"חוק זה [^.]{0,40}(?:ייכנס|יכנס|תוקפו מיום|תחולתו מיום)|(?:ייכנסו?|יכנסו?|תיכנס) לתוקף|תוקפו של חוק זה מ", b["text"]) and '"' not in b["text"][:3]:
