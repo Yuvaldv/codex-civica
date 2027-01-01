@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2008-06-09"
 status: "vom 9. Juni 2008 ( GVBl.II/08, [Nr. 13] , S.175) zuletzt geändert durch Artikel 133 Absatz 14 des Gesetzes vom 5. März 2024 ( GVBl.I/24, [Nr. 9] , S.50)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsgoderwiesenneuruednitz_2015"
 source_retrieved_at: "2026-12-31"

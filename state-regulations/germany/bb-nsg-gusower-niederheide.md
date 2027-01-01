@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2008-02-13"
 status: "vom 13. Februar 2008 ( GVBl.II/08, [Nr. 6] , S.90) geändert durch Artikel 3 der Verordnung vom 19. Januar 2021 ( GVBl.II/21, [Nr. 6] , S.2)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsg_gusower_niederheide"
 source_retrieved_at: "2026-12-31"

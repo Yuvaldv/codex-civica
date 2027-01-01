@@ -7,7 +7,7 @@ status: "vom 19. Dezember 2008 ( GVBl.I/08, [Nr. 18] , S.361) zuletzt geändert 
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/gesetze/bbgvfg"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Gesetz zur Errichtung eines Versorgungsfonds des Landes Brandenburg (Brandenburgisches Versorgungsfondsgesetz - BbgVfG)

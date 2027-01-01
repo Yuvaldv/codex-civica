@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2012-08-16"
 status: "vom 16. August 2012 ( GVBl.II/12, [Nr. 73] ) zuletzt geändert durch Artikel 133 Absatz 16 des Gesetzes vom 5. März 2024 ( GVBl.I/24, [Nr. 9] , S.50)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsgthymen_2015"
 source_retrieved_at: "2026-12-31"
@@ -167,7 +166,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - (zu § 2 Absatz 1)
 
-- Das Naturschutzgebiet Thymen hat eine Größe von rund 809 Hektar und liegt im Landkreis Oberhavel im Bereich der Stadt Fürstenberg/Havel und umfasst Bereiche der Gemarkungen Altthymen und Fürstenberg/Havel.  (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Nr._2073-1.GIF" alt="Das Naturschutzgebiet Thymen hat eine Größe von rund 809 Hektar und liegt im Landkreis Oberhavel im Bereich der Stadt Fürstenberg/Havel und umfasst Bereiche der Gemarkungen Altthymen und Fürstenberg/Havel. " />
+
 
 ## Anlage 2
 

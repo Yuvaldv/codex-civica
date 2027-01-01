@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2002-11-15"
 status: "vom 15. November 2002 ( GVBl.II/02, [Nr. 29] , S.646) zuletzt geändert durch Artikel 9 der Verordnung vom 9. November 2015 ( GVBl.II/15, [Nr. 56] )"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsgstechlin_2015"
 source_retrieved_at: "2026-12-31"

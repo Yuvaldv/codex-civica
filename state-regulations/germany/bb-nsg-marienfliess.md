@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "1999-07-29"
 status: "vom 29. Juli 1999 (GVBl.II/99, [Nr. 24], S.494) geändert durch Verordnung vom 23. Mai 2017 ( GVBl.II/17, [Nr. 31] )"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsg_marienfliess"
 source_retrieved_at: "2026-12-31"

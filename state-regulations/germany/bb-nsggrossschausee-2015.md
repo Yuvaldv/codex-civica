@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2000-02-21"
 status: "vom 21. Februar 2000 (GVBl.II/00, [Nr. 8], S.94) zuletzt geändert durch Artikel 11 der Verordnung vom 9. November 2015 ( GVBl.II/15, [Nr. 56] )"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsggrossschausee_2015"
 source_retrieved_at: "2026-12-31"
@@ -154,7 +153,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Potsdam, den 21. Februar 2000
 - Der Minister für Landwirtschaft, Umweltschutz und Raumordnung<br/> Wolfgang Birthler
 - Anlage 1<br/> (zu § 2 Absatz 1)
-- Abbildung (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Nr.46-2.209500.GIF" alt="Abbildung" />
+
 - Anlage 2<br/> (zu § 2 Absatz 2)
 
 <table><tbody><tr><td colSpan="2">1. Topografische Karten Maßstab 1 : 10 000</td></tr><tr><td colSpan="2">Titel: Topografische Karte zur Verordnung über das Naturschutzgebiet „Groß Schauener Seenkette“</td></tr><tr><td>Blattnummer</td><td>Unterzeichnung</td></tr><tr><td>1</td><td>unterzeichnet von der Siegelverwahrerin und gesiegelt mit dem Siegel des Ministeriums für Landwirtschaft, Umweltschutz und Raumordnung (MLUR), Siegelnummer 39, am 12. April 2000</td></tr><tr><td>2</td><td>unterzeichnet von der Siegelverwahrerin und gesiegelt mit dem Siegel des MLUR, Siegelnummer 39, am 12. April 2000</td></tr><tr><td>3</td><td>unterzeichnet von der Siegelverwahrerin und gesiegelt mit dem Siegel des MLUR, Siegelnummer 39, am 12. April 2000</td></tr><tr><td>4</td><td>unterzeichnet von der Siegelverwahrerin und gesiegelt mit dem Siegel des MLUR, Siegelnummer 39, am 12. April 2000</td></tr><tr><td>5</td><td>unterzeichnet von der Siegelverwahrerin und gesiegelt mit dem Siegel des MLUR, Siegelnummer 39, am 12. April 2000</td></tr></tbody></table>

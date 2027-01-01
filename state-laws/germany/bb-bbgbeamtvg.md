@@ -7,7 +7,7 @@ status: "vom 20. November 2013 ( GVBl.I/13, [Nr. 32] , S.77) zuletzt geändert d
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/gesetze/bbgbeamtvg"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Beamtenversorgungsgesetz für das Land Brandenburg (Brandenburgisches Beamtenversorgungsgesetz - BbgBeamtVG)

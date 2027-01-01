@@ -7,7 +7,7 @@ status: "vom 6. März 2018 ( GVBl.II/18, [Nr. 22] ) geändert durch Artikel 4 de
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/hochschulzv"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Verordnung zur Übertragung von Aufgaben und Befugnissen einer obersten Dienstbehörde sowie Rechten und Pflichten eines Arbeitgebers und Ausbilders auf die Hochschulen (Hochschulpersonalzuständigkeitsverordnung - HochschulZV)

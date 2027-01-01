@@ -7,7 +7,7 @@ status: "1) vom 15. März 2016 ( GVBl.I/16, [Nr. 11] ) zuletzt geändert durch G
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/gesetze/laufng"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Gesetz über die Aufnahme von Flüchtlingen, spätausgesiedelten und weiteren aus dem Ausland zugewanderten Personen im Land Brandenburg sowie zur Durchführung des Asylbewerberleistungsgesetzes (Landesaufnahmegesetz - LAufnG)

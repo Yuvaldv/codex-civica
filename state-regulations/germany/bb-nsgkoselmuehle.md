@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2006-05-05"
 status: "vom 5. Mai 2006 ( GVBl.II/06, [Nr. 11] , S.121) zuletzt geändert durch Artikel 6 der Verordnung vom 20. Juni 2023 ( GVBl.II/23, [Nr. 40] , S.4)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsgkoselmuehle"
 source_retrieved_at: "2026-12-31"

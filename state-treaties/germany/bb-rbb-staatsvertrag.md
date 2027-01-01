@@ -7,7 +7,7 @@ status: "vom 17. November 2023 ( GVBl.I/23, [Nr. 27] , S.1, GVBl.I/23, [Nr. 27] 
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/vertraege/rbb_staatsvertrag"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Staatsvertrag über den Rundfunk Berlin-Brandenburg (rbb-Staatsvertrag)

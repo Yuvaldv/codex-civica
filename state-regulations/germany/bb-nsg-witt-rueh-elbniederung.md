@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2004-10-06"
 status: "vom 6. Oktober 2004 ( GVBl.II/04, [Nr. 32] , S.827) geändert durch Artikel 4 der Verordnung vom 4. November 2019 ( GVBl.II/19, [Nr. 91] , S.7)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsg_witt_rueh_elbniederung"
 source_retrieved_at: "2026-12-31"

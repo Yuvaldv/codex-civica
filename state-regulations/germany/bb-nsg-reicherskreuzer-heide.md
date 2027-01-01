@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "1995-11-23"
 status: "vom 23. November 1995 (GVBl.II/95, [Nr. 71], S.678) zuletzt geändert durch Artikel 13 der Verordnung vom 20. Juni 2023 ( GVBl.II/23, [Nr. 40] , S.9)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsg_reicherskreuzer_heide"
 source_retrieved_at: "2026-12-31"

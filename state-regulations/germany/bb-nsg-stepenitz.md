@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2004-07-23"
 status: "vom 23. Juli 2004 ( GVBl.II/04, [Nr. 26] , S.678) zuletzt geändert durch Artikel 133 Absatz 15 des Gesetzes vom 5. März 2024 ( GVBl.I/24, [Nr. 9] , S.50)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsg_stepenitz"
 source_retrieved_at: "2026-12-31"

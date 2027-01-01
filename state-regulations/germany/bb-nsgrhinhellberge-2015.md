@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2009-02-10"
 status: "vom 10. Februar 2009 ( GVBl.II/09, [Nr. 07] , S.90) geändert durch Artikel 2 der Verordnung vom 19. August 2015 ( GVBl.II/15, [Nr. 41] )"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsgrhinhellberge_2015"
 source_retrieved_at: "2026-12-31"

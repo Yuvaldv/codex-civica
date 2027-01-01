@@ -8,7 +8,7 @@ text_version: "consolidated"
 annex_files: 3
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/mksbeih2025v"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Verordnung für Beihilfen wegen Schäden durch den Ausbruch der Maul- und Klauenseuche für bestimmte Tierhalter im Land Brandenburg im Jahr 2025 (MKS-Beihilfen-Verordnung-2025 - MKSBeih2025V)

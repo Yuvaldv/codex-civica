@@ -5,7 +5,6 @@ kind: "Verwaltungsvorschrift"
 publication_date: "2025-03-07"
 status: "vom 7. März 2025 ( ABl./25, [Nr. 14] , S.247)"
 text_version: "consolidated"
-pictures_missing: 21
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verwaltungsvorschriften/rili_hinwz_2025"
 source_retrieved_at: "2027-01-01"
@@ -164,27 +163,33 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Bild 1a: Hinweiszeichen mit einem Piktogrammsymbol
 
-- Abbildung (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Bild_201a.png" alt="Abbildung" />
+
 
 - Bild 1b: Hinweiszeichen mit zwei Piktogrammsymbolen
 
-- Abbildung (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Bild_201b.png" alt="Abbildung" />
+
 
 - Bild 2a: Vorankündigung Hinweiszeichen, einzeilige Schreibweise
 
-- Abbildung (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Bild_202a.png" alt="Abbildung" />
+
 
 - Bild 2b: Vorankündigung Hinweiszeichen, zweizeilige Schreibweise
 
-- Abbildung (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Bild_202b.png" alt="Abbildung" />
+
 
 - Bild 3: Piktogrammhinweiszeichen
 
-- Abbildung (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Bild_203.72940215.png" alt="Abbildung" />
+
 
 - Bild 4: Vorankündigung Piktogrammhinweiszeichen
 
-- Abbildung (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Bild_204.72940217.png" alt="Abbildung" />
+
 
 - Anlage 2
 
@@ -194,88 +199,102 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - zum Beispiel für gastronomischen Betrieb
 
-- Abbildung (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Symbol_201.png" alt="Abbildung" />
+
 
 - Symbol 2
 
 - zum Beispiel für Pension, Beherbergungseinrichtung
 
-- Abbildung (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Symbol_202.png" alt="Abbildung" />
+
 
 - Symbol 3
 
 - zum Beispiel für Café, Imbiss
 
-- Abbildung (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Symbol_203.png" alt="Abbildung" />
+
 
 - Symbol 4
 
 - zum Beispiel für Zeltplatz
 
-- Abbildung (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Symbol_204.png" alt="Abbildung" />
+
 
 - Symbol 5
 
 - zum Beispiel für Rastplatz
 
-- Abbildung (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Symbol_205.png" alt="Abbildung" />
+
 
 - Symbol 6
 
 - zum Beispiel für Badeplatz, Freibad
 
-- Abbildung (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Symbol_206.png" alt="Abbildung" />
+
 
 - Symbol 7
 
 - zum Beispiel für Wohnwagenplatz, Caravanstellplatz
 
-- Abbildung (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Symbol_207.png" alt="Abbildung" />
+
 
 - Symbol 8
 
 - zum Beispiel für Reiterhof, Reitsportanlage
 
-- Abbildung (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Symbol_208.png" alt="Abbildung" />
+
 
 - Symbol 9
 
 - zum Beispiel für Fischgaststätte, Fischräucherei, Angelplatz
 
-- Abbildung (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Symbol_209.png" alt="Abbildung" />
+
 
 - Symbol 10
 
 - zum Beispiel für Bootsverleih
 
-- Abbildung (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Symbol_2010.png" alt="Abbildung" />
+
 
 - Symbol 11
 
 - zum Beispiel für Hafen, Wasserwanderplatz
 
-- Abbildung (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Symbol_2011.png" alt="Abbildung" />
+
 
 - Symbol 12
 
 - zum Beispiel für Golfanlagen
 
-- Abbildung (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Symbol_2012.png" alt="Abbildung" />
+
 
 - Symbol 13
 
 - zum Beispiel für Ab-Hof-Verkaufsstellen von gärtnerischen Produkten (Obst, Gemüse und Pflanzen)
 
-- Abbildung (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Symbol_2013.png" alt="Abbildung" />
+
 
 - Symbol 14
 
 - zum Beispiel für Ab-Hof-Verkauf von landwirtschaftlichen Produkten
 
-- Abbildung (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Symbol_2014.png" alt="Abbildung" />
+
 
 - Symbol 15
 
 - zum Beispiel Direktvermarktung von Milch
 
-- Abbildung (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Symbol_2015.png" alt="Abbildung" />

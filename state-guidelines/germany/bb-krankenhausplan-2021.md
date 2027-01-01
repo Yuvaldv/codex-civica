@@ -6,7 +6,6 @@ publication_date: "2021-06-22"
 status: "vom 22. Juni 2021 ( ABl./21, [Nr. 28S] , S.620_2)"
 text_version: "consolidated"
 annex_files: 1
-pictures_missing: 7
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verwaltungsvorschriften/krankenhausplan_2021"
 source_retrieved_at: "2026-12-31"
@@ -313,7 +312,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Das Grundlagenpapier für die Gemeinsame Krankenhausplanung Berlin-Brandenburg 2020 wurde am 2. April 2019 parallel in die Kabinettsitzung des Landes Brandenburg und im Senat des Landes Berlin eingebracht. Mit Vorlage des Grundlagen­papiers informierten die Gesundheitsressorts der beiden Länder ihre jeweilige Landesregierung inhaltsgleich über den erfolgreichen Abschluss des Abstimmungsprozesses zum Grund­lagenpapier. Die Regierungen der beiden Länder nahmen das Grundlagenpapier zur Kenntnis und gaben für den weiteren Prozess auf, im Rahmen der Kabinettbefassungen mit den neuen Krankenhausplänen jeweils darüber informiert zu werden, ­inwieweit der vom jeweiligen Land vorgelegte Entwurf des ­eigenen Krankenhausplanes dem Grundlagenpapier Rechnung trägt. Der hierfür gegründete Gemeinsame Regionalausschuss begleitet die beiden Länder hinsichtlich ihrer Krankenhauspläne mit dem Ziel, dass die Planungsgrundsätze und Versorgungsziele der Gemeinsamen Krankenhausplanung in den jeweiligen Krankenhausplänen Berücksichtigung finden. Im Folgenden wird das von beiden Länderkabinetten abgestimmte Grund­lagenpapier im Wortlaut wiedergegeben.
 
-- Eine Karte von Berlin und Brandenburg zeigt die Krankenhausstandorte der Länder unter der Überschrift „Zwei Länder - eine Gesundheitsregion“. In einer Nebenkarte wird der Ausschnitt der Karte, die Berlin und seine Krankenhausstandorte zeigt, vergrößert dargestellt. Die Karten entsprechen dem Stand 2018. Die Grafik dient als Titelbild des Grundlagenpapiers, welches im Vierten Krankenhausplan im Wortlaut wiedergegeben wird. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Bild_201.72936897.PNG" alt="Eine Karte von Berlin und Brandenburg zeigt die Krankenhausstandorte der Länder unter der Überschrift „Zwei Länder - eine Gesundheitsregion“. In einer Nebenkarte wird der Ausschnitt der Karte, die Berlin und seine Krankenhausstandorte zeigt, vergrößert dargestellt. Die Karten entsprechen dem Stand 2018. Die Grafik dient als Titelbild des Grundlagenpapiers, welches im Vierten Krankenhausplan im Wortlaut wiedergegeben wird." />
+
 
 - \- 3 -
 
@@ -393,7 +393,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - 4\. Masterplan zur Entwicklung der Gesundheitsregion Berlin-Brandenburg
 
-- Die Entwicklung der Gesundheitswirtschaft der Länder Berlin und Brandenburg ist zudem mit dem länderübergreifenden Masterplan zur Entwicklung der Gesundheitsregion Berlin-Brandenburg verbunden.\1\] Zurückzuführen ist dieser zum einen auf die traditionell enge Zusammenarbeit der beiden Länder, aber auch auf bereits etablierte Kooperationen. Die Gesundheitswirtschaft ist ein zentraler Impulsgeber für Innovationen und Wertschöpfung in der Region und Bestandteil der Gemeinsamen Innovationsstrategie der Länder Berlin und Brandenburg.\[2\]
+- Die Entwicklung der Gesundheitswirtschaft der Länder Berlin und Brandenburg ist zudem mit dem länderübergreifenden Masterplan zur Entwicklung der Gesundheitsregion Berlin-Brandenburg verbunden.\[1\] Zurückzuführen ist dieser zum einen auf die traditionell enge Zusammenarbeit der beiden Länder, aber auch auf bereits etablierte Kooperationen. Die Gesundheitswirtschaft ist ein zentraler Impulsgeber für Innovationen und Wertschöpfung in der Region und Bestandteil der Gemeinsamen Innovationsstrategie der Länder Berlin und Brandenburg.\[2\]
 
 - Als Ergebnis der Evaluation des Masterplans wurde zum 1. Januar 2013 ein eigenständiges Handlungsfeld „Neue Versorgungsformen und Rehabilitation“ eingeführt, das Gegenstand enger Abstimmung zwischen den Länderverwaltungen ist. Aus diesem Handlungsfeld heraus werden seit dem Jahr 2014 einmal jährlich sogenannte Zukunftswerkstätten durchgeführt\[3\]. Im Fokus dieser Zukunftswerkstätten steht die Entwicklung neuer Lösungsansätze für eine hochwertige Versorgung der Bürgerinnen und Bürger unter Berücksichtigung der unterschiedlichen Ausgangssituationen in der Metropolenregion sowie des ländlichen Raumes in Brandenburg. Die Schwerpunktsetzung der Zukunftswerkstätten erfolgte vor allem auch mit dem Ziel, für besonders wichtige und dynamische Versorgungsbereiche Erkenntnisse für die Weiterentwicklung des stationären Angebotes zu gewinnen und daraus Grundsätze für die Gemeinsame Krankenhausplanung abzuleiten (vgl. hierzu im Einzelnen Abschnitt II.3 Gemeinsame Planungsgrundsätze).
 
@@ -450,7 +450,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Organisiert und koordiniert wird die „Zukunftswerkstatt Innovative Versorgung“ durch das Management des Handlungsfeldes „Neue Versorgungsformen und Rehabilitation“. In diesen Diskussionen wurde bereits auf die Überschneidung zu den Gemeinsamen Landesgremien für sektorübergreifende Versorgung (90a-Gremien) und auf die Verbindungslinien zur zukünftigen Krankenhausplanung hingewiesen. Abbildung 1 zeigt, von welchen „Inputs“ die Zukunftswerkstatt Innovative Versorgung gespeist wird und wie die Erkenntnisse der Zukunftswerkstätten in die Gremien der Krankenhausplanung und des 90a-Gremiums getragen werden. Für die Themenfindung sollen sowohl die Expertinnen und Experten des Handlungsfeldes 3 befragt als auch über die Länderverwaltungen die Vorschläge der 90a-Gremien eingeholt werden. Dabei bleibt die Unabhängigkeit des Handlungsfeldes und der 90a-Gremien selbstverständlich gewahrt. Es bietet sich außerdem an, Themen, die längerfristig mit der Krankenhausplanung zusammenhängen, mit den inhaltlichen Schwerpunkten der jeweiligen Zukunftswerkstatt zu verbinden.
 
-- [Die Abbildung zeigt die Gremienstruktur des länderübergreifenden Austausches von Berlin und Brandenburg zur Gemeinsamen Krankenhausplanung und zur Entwicklung innovativer Versorgungsstrategien und Versorgungsketten. Die Verbindungen zwischen den Gremien sind mittels Pfeilen verdeutlicht. Neben dem Gesundheitsministerium Brandenburg und der Berliner Senatsverwaltung sind die jeweiligen Gremien der an der Krankenhausplanung unmittelbar Beteiligten aufgeführt: Die Landeskonferenz für Krankenhausplanung Brandenburg und der Krankenhausbeirat in Berlin sowie der Gemeinsame Regionalausschuss beider Länder. Des Weiteren werden das Handlungsfeld 3 „Neue Versorgungsformen und Rehabilitation“ aufgeführt und deren Zukunftsstätten Innovative Versorgung 2014-2019 sowie die Einbeziehung des Gremiums nach § 90a SGB V dargestellt. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Bild_202.72936899.PNG" alt="Die Abbildung zeigt die Gremienstruktur des länderübergreifenden Austausches von Berlin und Brandenburg zur Gemeinsamen Krankenhausplanung und zur Entwicklung innovativer Versorgungsstrategien und Versorgungsketten. Die Verbindungen zwischen den Gremien sind mittels Pfeilen verdeutlicht. Neben dem Gesundheitsministerium Brandenburg und der Berliner Senatsverwaltung sind die jeweiligen Gremien der an der Krankenhausplanung unmittelbar Beteiligten aufgeführt: Die Landeskonferenz für Krankenhausplanung Brandenburg und der Krankenhausbeirat in Berlin sowie der Gemeinsame Regionalausschuss beider Länder. Des Weiteren werden das Handlungsfeld 3 „Neue Versorgungsformen und Rehabilitation“ aufgeführt und deren Zukunftsstätten Innovative Versorgung 2014-2019 sowie die Einbeziehung des Gremiums nach § 90a SGB V dargestellt." />
+
 
 - d. Nutzung der Impulse der Zukunftswerkstätten
 
@@ -609,7 +610,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Die Vertretungen in beiden Gremien wurden gebeten, die sie vertretenen Mitglieder für den gemeinsamen Regionalausschuss zu benennen.
 
-- \Auf die Nennung der Namen der Vertretungen wurde verzichtet.\]
+- \[Auf die Nennung der Namen der Vertretungen wurde verzichtet.\]
 
 - \- 19 -
 
@@ -631,7 +632,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - -20-
 
-- [Das Grundlagenpapier schließt mit zwei nebeneinander dargestellten Karten unter dem Titel „Zwei Länder - eine Gesundheitsregion“ ab. Die linke Karte zeigt das Land Berlin mit seinen Krankenhausstandorten in den Bezirken. Die rechte Karte zeigt das Land Brandenburg mit seinen Krankenhausstandorten in den Landkreisen und kreisfreien Städten. Die Karten entsprechen dem Stand 2018. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Bild_203.72936901.PNG" alt="Das Grundlagenpapier schließt mit zwei nebeneinander dargestellten Karten unter dem Titel „Zwei Länder - eine Gesundheitsregion“ ab. Die linke Karte zeigt das Land Berlin mit seinen Krankenhausstandorten in den Bezirken. Die rechte Karte zeigt das Land Brandenburg mit seinen Krankenhausstandorten in den Landkreisen und kreisfreien Städten. Die Karten entsprechen dem Stand 2018." />
+
 
 - 6 Beteiligung des Parlaments
 
@@ -663,7 +665,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Neben der absoluten Fallzahl und deren Entwicklung ist für die Ermittlung von Entwicklungstrends eine Analyse der Alters­anteile der in den Krankenhäusern behandelten Patientinnen und Patienten vor dem Hintergrund demografischer Vorausberechnungen von Bedeutung. Aus einer entsprechenden Auswertung aller Fälle des Jahres 2017 im Land Brandenburg wurde folgende Altersverteilung der Patientinnen und Patienten in Brandenburger Krankenhäuser festgestellt:
 
-- Die Abbildung zeigt ein Balkendiagramm, welches den Anteil der Fälle im Land Brandenburg nach Alter im Jahr 2017 grafisch darstellt. Der Anteil der Fälle ist in Prozent angegeben. Das Alter in Jahren ist in Altersgruppen dargestellt, welche zumeist 5 Jahre umfassen. Der Anteil der Fälle steigt mit Schwankungen bis zum höchsten Anteil der Fälle der Altersgruppe der 75- bis 80-Jährigen mit 13,36 Prozent. Danach sinkt der Anteil der Fälle bis zum geringsten Wert der Altersgruppe der 95-Jährigen und Älteren, die 0,51 Prozent der Fälle im Land Brandenburg ausmachen. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Bild_204.72936903.PNG" alt="Die Abbildung zeigt ein Balkendiagramm, welches den Anteil der Fälle im Land Brandenburg nach Alter im Jahr 2017 grafisch darstellt. Der Anteil der Fälle ist in Prozent angegeben. Das Alter in Jahren ist in Altersgruppen dargestellt, welche zumeist 5 Jahre umfassen. Der Anteil der Fälle steigt mit Schwankungen bis zum höchsten Anteil der Fälle der Altersgruppe der 75- bis 80-Jährigen mit 13,36 Prozent. Danach sinkt der Anteil der Fälle bis zum geringsten Wert der Altersgruppe der 95-Jährigen und Älteren, die 0,51 Prozent der Fälle im Land Brandenburg ausmachen." />
+
 
 - 8\.1.2 Auslastung
 
@@ -702,7 +705,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Nach der Vorausberechnung wird der Anteil älterer und hochaltriger Menschen zunehmen. Auch das Land Brandenburg steht vor einer deutlichen Verschiebung der Altersanteile in der Bevölkerung zulasten der jüngeren und mittleren Bevölkerungsgruppen. Dies lässt sich an der Veränderung des „Altersbaumes“ deutlich ablesen.
 
-- Die gegenwärtige und künftige Altersstruktur ist hier grafisch dargestellt. Zurzeit ähnelt der Lebensbaum eher einem Laubbaum mit dickem Stamm und schmaler Krone, zukünftig wird es eher in Richtung eines Nadelbaumes mit einem schmalen Stamm (geringe Kinderzahl) und einer großen Krone (viele ältere und hochbetagte Menschen) gehen. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Bild_205.PNG" alt="Die gegenwärtige und künftige Altersstruktur ist hier grafisch dargestellt. Zurzeit ähnelt der Lebensbaum eher einem Laubbaum mit dickem Stamm und schmaler Krone, zukünftig wird es eher in Richtung eines Nadelbaumes mit einem schmalen Stamm (geringe Kinderzahl) und einer großen Krone (viele ältere und hochbetagte Menschen) gehen." />
+
 
 - In der Krankenhausplanung müssen die Versorgungsprofile der Krankenhäuser an die sich wandelnden Anforderungen angepasst werden. Das Behandlungsangebot der Krankenhäuser muss sich insbesondere auf die steigende Zahl an alten Menschen einrichten.
 
@@ -724,7 +728,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Der Weitere Metropolenraum ist der Teil des Landes Brandenburg, der nicht zum Berliner Umland gehört.
 
-- Darstellung der Bereiche Berliner Umland, Land Brandenburg und Weiterer Metropolenraum.  Im Land Brandenburg wird mit einem moderaten Bevölkerungsrückgang gerechnet.  Im Berliner Umland ist von 2016 bis 2030 mit einem Bevölkerungswachstum von circa 10 Prozent zu rechnen. Im Weiteren Metropolenraum ist im gleichen Zeitraum mit einem Bevölkerungsrückgang von circa 10 Prozent zu rechnen, der sich verschärfen wird. Die Bevölkerungsproportionen verschieben sich zwischen beiden Analyseräumen deutlich zugunsten des Berliner Umlandes. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Bild_206.PNG" alt="Darstellung der Bereiche Berliner Umland, Land Brandenburg und Weiterer Metropolenraum.  Im Land Brandenburg wird mit einem moderaten Bevölkerungsrückgang gerechnet.  Im Berliner Umland ist von 2016 bis 2030 mit einem Bevölkerungswachstum von circa 10 Prozent zu rechnen. Im Weiteren Metropolenraum ist im gleichen Zeitraum mit einem Bevölkerungsrückgang von circa 10 Prozent zu rechnen, der sich verschärfen wird. Die Bevölkerungsproportionen verschieben sich zwischen beiden Analyseräumen deutlich zugunsten des Berliner Umlandes." />
+
 
 - Im Weiteren Metropolenraum kommt es nach der amtlichen Bevölkerungsvorausberechnung ab dem Jahr 2018 zu einem Bevölkerungsrückgang, der sich zunehmend verschärfen soll, wenn die nur noch dünn besetzten Altersjahrgänge, die nach der Wende geboren wurden, in die Familienbildungsphase kommen und weniger Nachwuchs als die Jahrgänge zuvor haben werden. Gleichzeitig nimmt in beiden Teilräumen die Zahl der Gestorbenen im Zeitverlauf zu, da die oberen Altersjahrgänge, die ein höheres Sterberisiko haben, immer stärker besetzt sind. Im Weiteren Metropolenraum wird nach der amtlichen Vorausberechnung von einem deutlichen Bevölkerungsrückgang in Höhe von 8,3 Prozent (rund 127.000 Personen) bis 2030 ausgegangen, der ausschließlich aus dem Geburtendefizit resultieren soll, da Wanderungsgewinne gegenüber Berlin und dem Ausland angenommen werden. Bis zum vorgesehenen Ende der Geltungsdauer des Krankenhausplanes im Jahr 2025 verringert sich die Bevölkerung im Weiteren Metropolenraum prognostisch um 3,9 Prozent (rund 60.000 Personen weniger).
 
@@ -830,7 +835,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - (vergleiche nachfolgende Skizze „Strukturräume Berlin und Berliner Umland“)
 
-- Die Abbildung zeigt eine Karte mit den Strukturräumen Berlin und Berliner Umland. Das Berliner Umland umfasst 51 Städte und Gemeinden. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Bild_207.PNG" alt="Die Abbildung zeigt eine Karte mit den Strukturräumen Berlin und Berliner Umland. Das Berliner Umland umfasst 51 Städte und Gemeinden." />
+
 
 - Weiterer Metropolenraum
 

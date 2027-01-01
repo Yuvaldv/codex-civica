@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2003-05-21"
 status: "vom 21. Mai 2003 ( GVBl.II/03, [Nr. 15] , S.323) zuletzt geändert durch Artikel 1 der Verordnung vom 20. Juni 2023 ( GVBl.II/23, [Nr. 40] )"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsg_biotopverbund_spreeaue"
 source_retrieved_at: "2026-12-31"

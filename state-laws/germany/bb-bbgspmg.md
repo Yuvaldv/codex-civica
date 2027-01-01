@@ -7,7 +7,7 @@ status: "vom 16. Dezember 2022 ( GVBl.I/22, [Nr. 30] ) geändert durch Gesetz vo
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/gesetze/bbgspmg"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Gesetz über die Ermächtigung von Übersetzerinnen und Übersetzern sowie die allgemeine Beeidigung der nicht vom Gerichtsdolmetschergesetz erfassten Dolmetscherinnen und Dolmetscher (Brandenburgisches Sprachmittlergesetz - BbgSpMG)

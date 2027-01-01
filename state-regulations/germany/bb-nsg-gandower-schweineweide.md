@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2002-12-20"
 status: "vom 20. Dezember 2002 ( GVBl.II/03, [Nr. 04] , S.70) geändert durch Artikel 4 der Verordnung vom 8. Dezember 2017 ( GVBl.II/17, [Nr. 70] )"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsg_gandower_schweineweide"
 source_retrieved_at: "2026-12-31"

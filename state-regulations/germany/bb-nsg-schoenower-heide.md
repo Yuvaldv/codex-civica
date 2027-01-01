@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2000-10-10"
 status: "vom 10. Oktober 2000 (GVBl.II/00, [Nr. 22], S.382) geändert durch Artikel 11 der Verordnung vom 8. Dezember 2017 ( GVBl.II/17, [Nr. 70] )"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsg_schoenower_heide"
 source_retrieved_at: "2026-12-31"

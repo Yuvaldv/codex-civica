@@ -7,7 +7,7 @@ status: "In der Fassung der Bekanntmachung vom 27. Juni 2004 ( GVBl.I/04, [Nr. 1
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/gesetze/kitag"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Zweites Gesetz zur Ausführung des Achten Buches des Sozialgesetzbuches - Kinder- und Jugendhilfe - (Kindertagesstättengesetz - KitaG)

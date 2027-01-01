@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "1999-11-18"
 status: "vom 18. November 1999 (GVBl.II/99, [Nr. 33], S.658) zuletzt geändert durch Artikel 2 der Verordnung vom 4. November 2019 ( GVBl.II/19, [Nr. 91] , S.2)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsgheidehofgolmberg"
 source_retrieved_at: "2026-12-31"

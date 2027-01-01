@@ -7,7 +7,7 @@ status: "vom 27. Mai 2009 ( GVBl.I/09, [Nr. 08] , S.166) zuletzt geändert durch
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/gesetze/bbgvermg"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Gesetz über das amtliche Vermessungswesen im Land Brandenburg (Brandenburgisches Vermessungsgesetz - BbgVermG)

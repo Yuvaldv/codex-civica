@@ -7,7 +7,7 @@ status: "vom 12. Mai 2023 ( ABl./23, [Nr. 21] , S.508)"
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verwaltungsvorschriften/integration_armutsbedrohte_2023"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Richtlinie des Ministeriums für Soziales, Gesundheit, Integration und Verbraucherschutz zum Förderprogramm „Stark vor Ort: Soziale Integration von armutsbedrohten Kindern und ihren Familien“ in der EU-Förderperiode 2021 - 2027

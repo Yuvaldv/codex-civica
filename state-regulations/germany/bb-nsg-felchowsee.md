@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2002-12-23"
 status: "vom 23. Dezember 2002 ( GVBl.II/03, [Nr. 13] , S.275) zuletzt geändert durch Artikel 16 der Verordnung vom 8. Dezember 2017 ( GVBl.II/17, [Nr. 70] )"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsg_felchowsee"
 source_retrieved_at: "2026-12-31"

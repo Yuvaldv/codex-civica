@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2002-04-10"
 status: "vom 10. April 2002 ( GVBl.II/02, [Nr. 9] , S.201) geändert durch Artikel 4 der Verordnung vom 9. November 2015 ( GVBl.II/15, [Nr. 56] )"
 text_version: "consolidated"
-pictures_missing: 2
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsgschlaubetal_2015"
 source_retrieved_at: "2026-12-31"

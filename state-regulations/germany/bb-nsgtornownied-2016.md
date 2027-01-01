@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2005-07-11"
 status: "vom 11. Juli 2005 ( GVBl.II/05, [Nr. 24] , S.434) zuletzt geändert durch Artikel 2 Absatz 21 des Gesetzes vom 25. Januar 2016 ( GVBl.I/16, [Nr. 5] )"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsgtornownied_2016"
 source_retrieved_at: "2026-12-31"

@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2002-12-06"
 status: "vom 6. Dezember 2002 ( GVBl.II/03, [Nr. 06] , S.106) geändert durch Artikel 17 der Verordnung vom 19. August 2015 ( GVBl.II/15, [Nr. 41] )"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsgklplessowersee"
 source_retrieved_at: "2026-12-31"

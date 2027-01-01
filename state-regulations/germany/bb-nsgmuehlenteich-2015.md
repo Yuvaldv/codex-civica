@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2002-07-24"
 status: "vom 24. Juli 2002 ( GVBl.II/02, [Nr. 23] , S.506) geändert durch Artikel 2 der Verordnung vom 9. November 2015 ( GVBl.II/15, [Nr. 56] )"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsgmuehlenteich_2015"
 source_retrieved_at: "2026-12-31"

@@ -7,7 +7,7 @@ status: "vom 9. April 2024 ( GVBl.I/24, [Nr. 12] ) zuletzt geändert durch Artik
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/gesetze/bbghg"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Brandenburgisches Hochschulgesetz (BbgHG)

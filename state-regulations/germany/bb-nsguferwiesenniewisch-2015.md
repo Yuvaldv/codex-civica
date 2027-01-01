@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "1999-10-11"
 status: "vom 11. Oktober 1999 (GVBl.II/99, [Nr. 29], S.603) geändert durch Artikel 19 der Verordnung vom 9. November 2015 ( GVBl.II/15, [Nr. 56] )"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsguferwiesenniewisch_2015"
 source_retrieved_at: "2026-12-31"

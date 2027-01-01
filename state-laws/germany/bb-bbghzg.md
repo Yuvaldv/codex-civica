@@ -7,7 +7,7 @@ status: "vom 1. Juli 2015 ( GVBl.I/15, [Nr. 18] ) zuletzt geändert durch Artike
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/gesetze/bbghzg"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Gesetz über die Hochschulzulassung im Land Brandenburg (Brandenburgisches Hochschulzulassungsgesetz - BbgHZG)

@@ -7,7 +7,7 @@ status: "vom 26. November 2026 ( GVBl.I/26, [Nr. 32] )"
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/gesetze/lgberg"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Gesetz zur Errichtung der Landesoberbehörde Landesvermessung und Geobasisinformation Brandenburg (LGB-Errichtungsgesetz - LGBErG)

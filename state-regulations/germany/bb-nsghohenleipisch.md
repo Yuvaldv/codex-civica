@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2005-11-24"
 status: "vom 24. November 2005 ( GVBl.II/05, [Nr. 31] , S.530, ber. 2006 S.40) geändert durch Artikel 14 der Verordnung vom 19. August 2015 ( GVBl.II/15, [Nr. 40] )"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsghohenleipisch"
 source_retrieved_at: "2026-12-31"

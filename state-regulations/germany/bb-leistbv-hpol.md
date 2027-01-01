@@ -7,7 +7,7 @@ status: "vom 21. Dezember 2026 ( GVBl.II/26, [Nr. 62] )"
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/leistbv_hpol"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Verordnung über Leistungsbezüge sowie Forschungs- und Lehrzulagen an der Hochschule der Polizei des Landes Brandenburg (Leistungsbezügeverordnung HPol - LeistBV HPol)

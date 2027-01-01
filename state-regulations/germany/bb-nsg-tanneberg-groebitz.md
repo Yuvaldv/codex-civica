@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2003-01-21"
 status: "vom 21. Januar 2003 ( GVBl.II/03, [Nr. 7] , S.135) geändert durch Artikel 11 der Verordnung vom 11. Dezember 2018 ( GVBl.II/19, [Nr. 5] , S.9)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsg_tanneberg_groebitz"
 source_retrieved_at: "2026-12-31"

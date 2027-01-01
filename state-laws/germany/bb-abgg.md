@@ -7,7 +7,7 @@ status: "In der Fassung der Bekanntmachung vom 2. Dezember 2019 ( GVBl.I/19, [Nr
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/gesetze/abgg"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Gesetz über die Rechtsverhältnisse der Mitglieder des Landtags Brandenburg (Abgeordnetengesetz - AbgG)

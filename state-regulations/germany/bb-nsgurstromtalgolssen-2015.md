@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2009-09-22"
 status: "vom 22. September 2009 ( GVBl.II/09, [Nr. 35] , S.730) zuletzt geändert durch Artikel 133 Absatz 18 des Gesetzes vom 5. März 2024 ( GVBl.I/24, [Nr. 9] , S.50)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsgurstromtalgolssen_2015"
 source_retrieved_at: "2026-12-31"

@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2003-02-06"
 status: "vom 6. Februar 2003 ( GVBl.II/03, [Nr. 13] , S.281) geändert durch Artikel 9 der Verordnung vom 19. August 2015 ( GVBl.II/15, [Nr. 41] )"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsgcharlottenhoehe"
 source_retrieved_at: "2026-12-31"

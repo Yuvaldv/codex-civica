@@ -7,7 +7,7 @@ status: "vom 28. Mai 2026 ( GVBl.II/26, [Nr. 22] )"
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/bbgkjg_mbav"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Verordnung über die Gewährung eines Mehrbelastungsausgleichs nach dem Brandenburgischen Gesetz zur Förderung und zum Schutz junger Menschen und für Aufgaben der örtlichen Träger der öffentlichen Jugendhilfe (Brandenburgische Kinder- und Jugendgesetz-Mehrbelastungsausgleichsverordnung - BbgKJG-MBAV)

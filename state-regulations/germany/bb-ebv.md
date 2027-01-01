@@ -7,7 +7,7 @@ status: "vom 16. März 2026 ( GVBl.II/26, [Nr. 14] )"
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/ebv"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Verordnung zur Grundversorgung und Förderung nach dem Brandenburgischen Erwachsenenbildungsgesetz (Erwachsenenbildungsverordnung - EBV)

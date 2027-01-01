@@ -5,7 +5,6 @@ kind: "Verwaltungsvorschrift"
 publication_date: "2024-07-15"
 status: "vom 15. Juli 2024 ( ABl./24, [Nr. 31] , S.667)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verwaltungsvorschriften/gehoelzerlass_2024"
 source_retrieved_at: "2027-01-01"
@@ -309,7 +308,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Einteilung der Vorkommensgebiete in Brandenburg
 
-- Abbildung (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Anlage_202.jpg" alt="Abbildung" />
+
 
 - Bezeichnung der Vorkommensgebiete nach Nummer 3.5 dieses Erlasses:<br/>1 Norddeutsches Tiefland<br/>1.2 Nordostdeutsches Tiefland<br/>2 Mittel- und Ostdeutsches Tief- und Hügelland<br/>2.1 Ostdeutsches Tiefland<br/>2.2 Mitteldeutsches Tief- und Hügelland
 

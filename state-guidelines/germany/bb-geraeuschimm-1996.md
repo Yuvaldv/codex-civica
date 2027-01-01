@@ -5,7 +5,6 @@ kind: "Verwaltungsvorschrift"
 publication_date: "1996-08-12"
 status: "vom 12. August 1996 (ABl./96, [Nr. 38], S.878) geändert durch Richtlinie des MLUK vom 15. Juni 2020 ( ABl./20, [Nr. 26] , S.573)"
 text_version: "consolidated"
-pictures_missing: 2
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verwaltungsvorschriften/geraeuschimm_1996"
 source_retrieved_at: "2026-12-31"
@@ -433,7 +432,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Bei der Ermittlung des Beurteilungspegels L<sub>r</sub> ist grundsätzlich vom Mittelungspegel L<sub>Aeq</sub> gemäß Gleichung
 
-- Formel\_Geräuschimmission (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Bild_202.PNG" alt="Formel\_Geräuschimmission" />
+
 
 - auszugehen. Bei der Berücksichtigung
   - der Impulshaltigkeit und/oder der auffälligen Pegeländerungen,
@@ -460,7 +460,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Die hier genannten Zuschläge sind so zusammenzufassen, daß der Gesamtzuschlag auf max. 6 dB(A) begrenzt bleibt.
 
-- Formel\_Geräuschimmission (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Bild_203.PNG" alt="Formel\_Geräuschimmission" />
+
 
 - 3\.3 Schutz ruhebedürftiger Zeiten und der Sonn- und Feiertage
 

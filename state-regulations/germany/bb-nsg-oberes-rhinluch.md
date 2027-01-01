@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2013-03-20"
 status: "vom 20. März 2013 ( GVBl.II/13, [Nr. 25] ) geändert durch Artikel 3 der Verordnung vom 4. November 2019 ( GVBl.II/19, [Nr. 91] , S.6)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsg_oberes_rhinluch"
 source_retrieved_at: "2026-12-31"
@@ -229,7 +228,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Die Ministerin für Umwelt, <br/> Gesundheit und Verbraucherschutz
 - Anita Tack
 - Anlage 1<br/> (zu § 2 Absatz 1)
-- Das Naturschutzgebiet Oberes Rhinluch hat eine Größe von rund 2764 Hektar. Es umfasst folgende Flächen: Im Landkreis Ostprignitz-Ruppin im Bereich der Stadt Neuruppin in den Gemarkungen Karwe und Redernluch, im Bereich der Gemeinde Fehrbellin in den Gemarkungen Altfriesack, Hakenberg, Langen, Linum, Tarmow, Wall und Wustrau. Im Landkreis Oberhavel im Bereich der Stadt Kremmen in den Gemarkungen Beetz, Flatow, Linumhorst, Staffelde 1 und Staffelde. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Nr._20252.GIF" alt="Das Naturschutzgebiet Oberes Rhinluch hat eine Größe von rund 2764 Hektar. Es umfasst folgende Flächen: Im Landkreis Ostprignitz-Ruppin im Bereich der Stadt Neuruppin in den Gemarkungen Karwe und Redernluch, im Bereich der Gemeinde Fehrbellin in den Gemarkungen Altfriesack, Hakenberg, Langen, Linum, Tarmow, Wall und Wustrau. Im Landkreis Oberhavel im Bereich der Stadt Kremmen in den Gemarkungen Beetz, Flatow, Linumhorst, Staffelde 1 und Staffelde." />
+
 - Anlage 2<br/> (zu § 2 Absatz 2)
 
 ## 1\. Übersichtskarten im Maßstab 1 : 25 000

@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2002-12-20"
 status: "vom 20. Dezember 2002 ( GVBl.II/03, [Nr. 05] , S.94) geändert durch Artikel 11 der Verordnung vom 19. August 2015 ( GVBl.II/15, [Nr. 41] )"
 text_version: "consolidated"
-pictures_missing: 2
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsgmittlerehavel_2015"
 source_retrieved_at: "2026-12-31"

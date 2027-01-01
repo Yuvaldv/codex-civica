@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2003-06-30"
 status: "vom 30. Juni 2003 ( GVBl.II/03, [Nr. 25] , S.566) zuletzt geändert durch Artikel 10 der Verordnung vom 20. Juni 2023 ( GVBl.II/23, [Nr. 40] , S.6)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsgpastlingsee_2015"
 source_retrieved_at: "2026-12-31"

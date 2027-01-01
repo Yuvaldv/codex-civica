@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "1998-01-06"
 status: "vom 6. Januar 1998 (GVBl.II/98, [Nr. 05], S.94) zuletzt geändert durch Artikel 8 der Verordnung vom 19. Januar 2021 ( GVBl.II/21, [Nr. 6] , S.3)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsg_mahnigsee_dahmetal"
 source_retrieved_at: "2026-12-31"

@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "1998-07-21"
 status: "vom 21. Juli 1998 (GVBl.II/98, [Nr. 24], S.563) geändert durch Artikel 17 der Verordnung vom 10. Juni 2016 ( GVBl.II/16, [Nr. 28] )"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsgskabyertorfgr_2016"
 source_retrieved_at: "2026-12-31"

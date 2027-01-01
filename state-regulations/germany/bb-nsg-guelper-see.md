@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2010-07-01"
 status: "vom 1. Juli 2010 ( GVBl.II/10, [Nr. 41] ) zuletzt geändert durch Artikel 133 Absatz 5 des Gesetzes vom 5. März 2024 ( GVBl.I/24, [Nr. 9] , S.49)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsg_guelper_see"
 source_retrieved_at: "2026-12-31"

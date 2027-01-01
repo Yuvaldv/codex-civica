@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2011-06-01"
 status: "vom 1. Juni 2011 ( GVBl.II/11, [Nr. 31] ) zuletzt geändert durch Artikel 133 Absatz 9 des Gesetzes vom 5. März 2024 ( GVBl.I/24, [Nr. 9] , S.49)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsgkleineroeder"
 source_retrieved_at: "2026-12-31"
@@ -170,7 +169,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Die Ministerin für Umwelt, <br/>Gesundheit und Verbraucherschutz
 - Anita Tack
 - Anlage 1<br/>(zu § 2 Absatz 1)
-- Das Naturschutzgebiet Kleine Röder im Landkreis Elbe-Elster liegt im Bereich der Stadt Bad Liebenwerda und umfasst Teile der Gemarkungen Kosilenzien, Kröbeln, Oschätzchen, Prieschka und Zobersdorf.  (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Nr._2031-2.72938494.GIF" alt="Das Naturschutzgebiet Kleine Röder im Landkreis Elbe-Elster liegt im Bereich der Stadt Bad Liebenwerda und umfasst Teile der Gemarkungen Kosilenzien, Kröbeln, Oschätzchen, Prieschka und Zobersdorf. " />
+
 - Anlage 2 <br/>(zu § 2 Absatz 2)
 - 1\. Topografische Karten Maßstab 1 : 10 000
 

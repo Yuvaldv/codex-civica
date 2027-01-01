@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2003-03-17"
 status: "vom 17. März 2003 ( GVBl.II/03, [Nr. 14] , S.290) geändert durch Artikel 6 der Verordnung vom 19. August 2015 ( GVBl.II/15, [Nr. 41] )"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsgzuetzenerbusch_2015"
 source_retrieved_at: "2026-12-31"

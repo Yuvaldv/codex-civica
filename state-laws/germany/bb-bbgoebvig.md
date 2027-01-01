@@ -7,7 +7,7 @@ status: "vom 28. November 2016 ( GVBl.I/16, [Nr. 27] ) zuletzt geändert durch A
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/gesetze/bbgoebvig"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Gesetz über die Öffentlich bestellten Vermessungsingenieurinnen und Öffentlich bestellten Vermessungsingenieure im Land Brandenburg (Brandenburgisches ÖbVI-Gesetz - BbgÖbVIG)

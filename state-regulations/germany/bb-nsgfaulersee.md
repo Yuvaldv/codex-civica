@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2002-12-20"
 status: "vom 20. Dezember 2002 ( GVBl.II/03, [Nr. 08] , S.150) zuletzt geändert durch Artikel 2 der Verordnung vom 19. Januar 2021 ( GVBl.II/21, [Nr. 6] )"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsgfaulersee"
 source_retrieved_at: "2026-12-31"

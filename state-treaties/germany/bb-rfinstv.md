@@ -7,7 +7,7 @@ status: "vom 11. September 1996 (GVBl.I/96, [Nr. 29], S.398, 414) zuletzt geänd
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/vertraege/rfinstv"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Rundfunkfinanzierungsstaatsvertrag (RFinStV)

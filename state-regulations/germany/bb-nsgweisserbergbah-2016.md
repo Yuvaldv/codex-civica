@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2009-09-07"
 status: "vom 7. September 2009 ( GVBl.II/09, [Nr. 32] , S.677) zuletzt geändert durch Artikel 2 Absatz 22 des Gesetzes vom 25. Januar 2016 ( GVBl.I/16, [Nr. 5] , S.6)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsgweisserbergbah_2016"
 source_retrieved_at: "2026-12-31"

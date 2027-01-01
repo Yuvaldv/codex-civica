@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2003-02-24"
 status: "vom 24. Februar 2003 ( GVBl.II/03, [Nr. 19] , S.422) geändert durch Artikel 7 der Verordnung vom 19. August 2015 ( GVBl.II/15, [Nr. 41] )"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsggohrischeheide"
 source_retrieved_at: "2026-12-31"

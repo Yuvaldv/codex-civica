@@ -7,7 +7,7 @@ status: "vom 5. März 2024 ( GVBl.I/24, [Nr. 10] , S.80) geändert durch Artikel
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/gesetze/2_jabg"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Zweites Gesetz zur Beschleunigung der Aufstellung und Prüfung kommunaler Jahresabschlüsse (2. Jahresabschlussbeschleunigungsgesetz - JABG)

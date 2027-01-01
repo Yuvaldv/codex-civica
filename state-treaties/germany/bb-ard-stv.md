@@ -7,7 +7,7 @@ status: "vom 31. August 1991 (GVBl.I/91, [Nr. 42], S.593) zuletzt geändert durc
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/vertraege/ard_stv"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # ARD-Staatsvertrag (ARD-StV)

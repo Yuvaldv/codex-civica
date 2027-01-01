@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2004-05-28"
 status: "vom 28. Mai 2004 ( GVBl.II/04, [Nr. 15] , S.422) zuletzt geändert durch Artikel 4 der Verordnung vom 19. Januar 2021 ( GVBl.II/21, [Nr. 6] , S.2)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsgkatzenberge"
 source_retrieved_at: "2026-12-31"

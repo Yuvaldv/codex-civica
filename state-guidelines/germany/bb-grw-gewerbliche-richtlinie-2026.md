@@ -5,7 +5,6 @@ kind: "Verwaltungsvorschrift"
 publication_date: "2026-08-26"
 status: "vom 26. August 2026 ( ABl./26, [Nr. 36] , S.791)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verwaltungsvorschriften/grw_gewerbliche_richtlinie_2026"
 source_retrieved_at: "2027-01-01"
@@ -293,7 +292,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 | 5 | C | 20.51 | Herstellung von flüssigen Biokraftstoffen |
 | 6 | C | 24 | Eisen- und Stahlindustrie<sup>29</sup> |
 | 7 | D |  | Energieversorgung |
-| 8 | E |  | Wasserversorgung, Abwasser- und Abfallentsorgung (außer 38.21.2 \Verwertung von Werkstoffen\] und 39 \[Beseitigung von Umweltverschmutzungen\]) |
+| 8 | E |  | Wasserversorgung, Abwasser- und Abfallentsorgung (außer 38.21.2 \[Verwertung von Werkstoffen\] und 39 \[Beseitigung von Umweltverschmutzungen\]) |
 | 9 | F |  | Baugewerbe |
 | 10 | G |  | Handel<br/>(außer 46.2: Großhandel mit landwirtschaftlichen Grundstoffen und lebenden Tieren;<br/>46.3: Großhandel mit Nahrungs- und Genussmitteln, Getränken und Tabakwaren;<br/>46.4: Großhandel mit Gebrauchs- und Verbrauchsgütern;<br/>46.5: Großhandel mit Geräten der Informations- und Kommunikationstechnik;<br/>46.6: Großhandel mit sonstigen Maschinen, Ausrüstungen und Zubehör;<br/>46.8: Sonstiger Großhandel und<br/>46.9: Großhandel ohne ausgeprägten Schwerpunkt) |
 | 11 | H |  | Verkehr<sup>30</sup> und Lagerei<br/>(außer 52.25: Erbringung von Logistikdienstleistungen und<br/>49.34: Personenbeförderung mit Seilbahnen und Skiliften, sofern diese touristischen Zwecken dienen) |
@@ -379,7 +378,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Anlage 5
 
-- [Bevölkerungsentwicklung der 15- bis unter 65-Jährigen 2040 gegenüber 2023 für die amtsfreien Gemeinden, Ämter und Verbandsgemeinde, mittlere Variante (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Anlage_205.png" alt="Bevölkerungsentwicklung der 15- bis unter 65-Jährigen 2040 gegenüber 2023 für die amtsfreien Gemeinden, Ämter und Verbandsgemeinde, mittlere Variante" />
+
 
 - Anlage 6
 

@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2003-08-18"
 status: "vom 18. August 2003 ( GVBl.II/03, [Nr. 29] , S.652) zuletzt geändert durch Artikel 4 der Verordnung vom 19. August 2015 ( GVBl.II/15, [Nr. 41] )"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsgsalveytal_2015"
 source_retrieved_at: "2026-12-31"

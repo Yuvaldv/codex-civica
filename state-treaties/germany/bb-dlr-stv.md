@@ -7,7 +7,7 @@ status: "vom 17. Juni 1993 (GVBl.I/93, [Nr. 24], S.474) zuletzt geändert durch 
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/vertraege/dlr_stv"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Staatsvertrag über die Körperschaft des öffentlichen Rechts "Deutschlandradio" (Deutschlandradio-Staatsvertrag - DLR-StV)

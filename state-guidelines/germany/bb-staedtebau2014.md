@@ -6,7 +6,6 @@ publication_date: "2014-12-16"
 status: "vom 16. Dezember 2014 ( ABl./15, [Nr. 11] , S.251)"
 text_version: "consolidated"
 annex_files: 1
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verwaltungsvorschriften/staedtebau2014"
 source_retrieved_at: "2026-12-31"
@@ -161,7 +160,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 ## 2\.4 Begründungsanforderungen bei der Umwandlung von landwirtschaftlich oder als Wald genutzten Flächen (§ 1a Absatz 2 Satz 4)
 
-- Nach dem neuen Satz 4 des § 1a Absatz 2 soll die Inanspruchnahme von landwirtschaftlichen oder als Wald genutzten Flächen begründet werden. Diese Regelung steht im inhaltlichen Zusammenhang mit der sogenannten Umwidmungssperrklausel des § 1a Absatz 2 Satz 2, nach der landwirtschaftlich (vgl. § 201) und als Wald (vgl. §2 Absatz 2 des Bundeswaldgesetzes \BWaldG\]) genutzte Flächen nur im notwendigen Umfang umgenutzt, also vor allem für bauliche Zwecke in Anspruch genommen werden sollen.
+- Nach dem neuen Satz 4 des § 1a Absatz 2 soll die Inanspruchnahme von landwirtschaftlichen oder als Wald genutzten Flächen begründet werden. Diese Regelung steht im inhaltlichen Zusammenhang mit der sogenannten Umwidmungssperrklausel des § 1a Absatz 2 Satz 2, nach der landwirtschaftlich (vgl. § 201) und als Wald (vgl. §2 Absatz 2 des Bundeswaldgesetzes \[BWaldG\]) genutzte Flächen nur im notwendigen Umfang umgenutzt, also vor allem für bauliche Zwecke in Anspruch genommen werden sollen.
 
 - § 1a Absatz 2 Satz 4 erster Halbsatz beinhaltet die Pflicht zur Begründung der Bauleitpläne nach § 2a und ergänzt sie um eine besondere Begründungsanforderung bei Inanspruchnahme von bislang landwirtschaftlich oder als Wald genutzten Flächen, die im Wesentlichen den von Bebauung freizuhaltenden Außenbereich bilden. Gemäß dem zweiten Halbsatz des § 1a Absatz 2 Satz 4 soll sich die Begründung nicht nur auf die Erläuterung beschränken, warum das Planungsziel nicht auch ohne Neuinanspruchnahme von land- oder forstwirtschaftlich nutzbaren Flächen erreicht werden kann. Vielmehr geht es auch um die Frage, ob auch eine Neuinanspruchnahme in geringerem Umfang dadurch möglich ist, dass zum Beispiel kleinere Grundstücksgrößen, platzsparende Bauweisen oder einfachere Erschließungssysteme vorgesehen werden. Ebenso können Flächenpotenziale für Kompensationsmaßnahmen im siedlungsnahen Bereich definiert werden, etwa zur Schaffung eines Biotopverbunds auf Gewerbe- und Verkehrsbrachen oder auf Rückbauflächen des Stadtumbaus. Dabei ist es eine Frage ordnungsgemäßer Abwägung unter Berücksichtigung der Entwicklungsbedürfnisse und Entwicklungsziele einer Gemeinde, sich für eine sachgerechte Lösung zu entscheiden.
 
@@ -371,7 +370,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Beispiel:<br/>(Anlage zur Intensivtierhaltung oder -aufzucht von Tieren in gemischten Beständen, Nummer 7.1.3)
 
-- [Übersicht  (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_ABl._2011_15_20_28S._20264_29.JPG" alt="Übersicht " />
+
 
 - 3\.4.3 Kumulierende Vorhaben
 

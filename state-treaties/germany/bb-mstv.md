@@ -7,7 +7,7 @@ status: "vom 28. April 2020 ( GVBl.I/20, [Nr. 19] , S.1, GVBl.I/20, [Nr. 19] , S
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/vertraege/mstv"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Medienstaatsvertrag (MStV)

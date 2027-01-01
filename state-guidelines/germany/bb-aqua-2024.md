@@ -5,7 +5,6 @@ kind: "Verwaltungsvorschrift"
 publication_date: "2024-05-07"
 status: "vom 7. Mai 2024 ( ABl./24, [Nr. 21] , S.406)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verwaltungsvorschriften/aqua_2024"
 source_retrieved_at: "2027-01-01"
@@ -356,7 +355,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 | M 12 | keine organische Düngung | Verzicht auf organische Düngung | 66 |
 | M 13 | Pflege fischereilich<br/>nicht genutzter Teiche | Pflege und Erhaltung von Teichen, die im jeweiligen Verpflichtungsjahr nicht fischereilich genutzt werden | 367 |
 
-- Abbildung (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Anlage_Kombinationsmatrix.jpg" alt="Abbildung" />
+
 
 - <sup>1</sup> Eine GAK-Förderung erfolgt im Rahmen der Umsetzung des Fördergegenstandes 2.2.3.2 (Arten- und Biotopschutzmaßnahmen).
 

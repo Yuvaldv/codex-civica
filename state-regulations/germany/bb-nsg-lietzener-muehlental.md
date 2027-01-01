@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2014-06-10"
 status: "vom 10. Juni 2014 ( GVBl.II/14, [Nr. 38] , S.ber. GVBl.II/17 [Nr. 13] )"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsg_lietzener_muehlental"
 source_retrieved_at: "2026-12-31"
@@ -43,7 +42,7 @@ generated_by: "pipeline/germany/brandenburg.py"
   - **5.** die Erhaltung der besonderen Eigenart und hervorragenden Schönheit der Landschaft der eiszeitlichen Rinne, die durch vegetationsreiche Stillgewässer, naturnahe Röhrichte, Riede und Feuchtwälder sowie weitläufige artenreiche Grünlandflächen und strukturreiche Laubmischwälder der Hang- und Kuppenbereiche gekennzeichnet ist;
   - **6.** die Erhaltung und Entwicklung des Gebietes als wesentlicher Teil des regionalen Gewässer- und Feuchtgebiets-verbundes entlang des Platkower Mühlenfließes und seiner Zuläufe bis in das Odertal.
 - **(2)** Die Unterschutzstellung dient der Erhaltung und Entwicklung des Gebietes von gemeinschaftlicher Bedeutung „Lietzener Mühlental“ (§ 7 Absatz 1 Nummer 6 des Bundesnaturschutzgesetzes ) mit seinen Vorkommen von
-  - **1.** Natürlichen eutrophen Seen mit einer Vegetation des Magnopotamions oder Hydrocharitions, Flüssen der planaren Stufe mit Vegetation des Ranunculion fluitantis und des Callitricho-Batrachion, Mageren Flachland-Mähwiesen (Alopecurus pratensis, Sanguisorba officinalis) sowie Subatlantischem oder mitteleuropäischem Stieleichenwald oder Hainbuchenwald (Carpinion betuli) \Stellario-Carpinetum\] als Biotope von gemeinschaftlichem Interesse („natürliche Lebensraumtypen“ im Sinne des Anhangs I der Richtlinie 92/43/EWG);
+  - **1.** Natürlichen eutrophen Seen mit einer Vegetation des Magnopotamions oder Hydrocharitions, Flüssen der planaren Stufe mit Vegetation des Ranunculion fluitantis und des Callitricho-Batrachion, Mageren Flachland-Mähwiesen (Alopecurus pratensis, Sanguisorba officinalis) sowie Subatlantischem oder mitteleuropäischem Stieleichenwald oder Hainbuchenwald (Carpinion betuli) \[Stellario-Carpinetum\] als Biotope von gemeinschaftlichem Interesse („natürliche Lebensraumtypen“ im Sinne des Anhangs I der Richtlinie 92/43/EWG);
   - **2.** Trockenen, kalkreichen Sandrasen, Subpannonischen Steppen-Trockenrasen, Auen-Wäldern mit Alnus glutinosa und Fraxinus excelsior (Alno-Padion) als prioritäre Biotope („prioritäre Lebensraumtypen“ im Sinne des Anhangs der Richtlinie 92/43/EWG);
   - **3.** Fischotter (Lutra lutra), Elbe-Biber (Castor fiber albicus), Rotbauchunke (Bombina bombina), Kamm-Molch (Triturus cristatus), Steinbeißer (Cobitis taenia), Bitterling (Rhodeus sericeus amarus) und Schlammpeitzger (Misgurnus fossilis) als Tierarten von gemeinschaftlichem Interesse im Sinne des Anhangs II der Richtlinie 92/43/EWG, einschließlich ihrer für Fortpflanzung, Ernährung, Wanderung und Überwinterung wichtigen Lebensräume.
 
@@ -164,7 +163,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - (zu § 2 Absatz 1)
 
-- [Das Naturschutzgebiet Lietzener Mühlental im Landkreis Märkisch-Oderland liegt im Bereich der Gemeinde Lietzen, Gemarkung Lietzen, Flure 4, 5 und 6 sowie der Gemeinde Falkenhagen (Mark), Gemarkung Falkenhagen, Flur 2. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Nr._200001.gif" alt="Das Naturschutzgebiet Lietzener Mühlental im Landkreis Märkisch-Oderland liegt im Bereich der Gemeinde Lietzen, Gemarkung Lietzen, Flure 4, 5 und 6 sowie der Gemeinde Falkenhagen (Mark), Gemarkung Falkenhagen, Flur 2." />
+
 
 ## Anlage 2
 

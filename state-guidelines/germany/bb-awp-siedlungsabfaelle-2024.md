@@ -5,7 +5,6 @@ kind: "Verwaltungsvorschrift"
 publication_date: "2024-05-21"
 status: "vom 21. Mai 2024 ( ABl./24, [Nr. 31] , S.594)"
 text_version: "consolidated"
-pictures_missing: 6
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verwaltungsvorschriften/awp_siedlungsabfaelle_2024"
 source_retrieved_at: "2027-01-01"
@@ -117,7 +116,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 | 10.6.1.7 | Maßnahmen und Ziele für die getrennte Sammlung und Verwertung von Sperrmüll |
 | 10.6.1.8 | Maßnahmen und Ziele für die getrennte Sammlung und Verwertung von Elektro- und Elektronik-Altgeräten |
 | 10.6.1.9 | Getrennte Sammlung und Verwertung von gewerblichen Siedlungsabfällen |
-| 10.6.1.10 | Maßnahmen zur Erreichung der Zielvorgaben entsprechend Artikel 5 Absatz 3a der Richtlinie 1999/31/EG \11\] |
+| 10.6.1.10 | Maßnahmen zur Erreichung der Zielvorgaben entsprechend Artikel 5 Absatz 3a der Richtlinie 1999/31/EG \[11\] |
 | 10.6.2 | Maßnahmen und Ziele für die getrennte Sammlung und Entsorgung von haushaltsüblichen Schadstoffen |
 | 10.6.3 | Maßnahmen und Ziele für die sonstige Verwertung und die Beseitigung |
 | 10.7 | Maßnahmen zur Bekämpfung und Verhinderung jeglicher Form von Vermüllung sowie zur Reinigung der Umwelt von Abfällen jeder Art |
@@ -539,7 +538,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Das Land Brandenburg umfasst eine Fläche von insgesamt 29.654 Quadratkilometer (km<sup>2</sup>). Es ist in 14 Landkreise sowie vier kreisfreie Städte untergliedert. Die 14 Landkreise unterteilen sich in 74 Städte, 52 Ämter, 64 Gemeinden und eine Verbandsgemeinde.
 
-- [Abbildung 5-1: Verwaltungsgliederung des Landes Brandenburg, Abbildung der Landkarte von Brandenburg mit den einzelnen Landkreisen und kreisfreien Städten. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_5_1.png" alt="Abbildung 5-1: Verwaltungsgliederung des Landes Brandenburg, Abbildung der Landkarte von Brandenburg mit den einzelnen Landkreisen und kreisfreien Städten." />
+
 
 - Abbildung 5-1: Verwaltungsgliederung des Landes Brandenburg
 
@@ -549,7 +549,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 |  |  |  |
 | --- | --- | --- |
-| Nutzungstyp | Fläche \ha\] | Anteil \[%\] |
+| Nutzungstyp | Fläche \[ha\] | Anteil \[%\] |
 | Siedlung | 203.677 | 6,9 % |
 | Verkehr | 109.981 | 3,7 % |
 | Landwirtschaft | 1.442.613 | 48,6 % |
@@ -604,13 +604,14 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Quelle: Amt für Statistik Berlin-Brandenburg \[57\] und LfU
 
-- [Abbildung 6-1: Abbildung der Landkarte von Brandenburg mit den Gebieten der öffentlich-rechtlichen Entsorgungsträger und Abfallzweckverbänden und deren Einwohnerzahlen (Stand 31.12.2019). (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_6-1.png" alt="Abbildung 6-1: Abbildung der Landkarte von Brandenburg mit den Gebieten der öffentlich-rechtlichen Entsorgungsträger und Abfallzweckverbänden und deren Einwohnerzahlen (Stand 31.12.2019)." />
+
 
 - Abbildung 6-1: Gebiete der öffentlich-rechtlichen Entsorgungsträger und Abfallzweckverbände im Land Brandenburg und deren Einwohnerzahlen (Stand 31.12.2019)
 
 ## 6\.2 Abfallwirtschaftliche Pflichten und Leistungen der öffentlich-rechtlichen Entsorgungsträger
 
-- Nach § 20 KrWG \21\] haben die öffentlich-rechtlichen Entsorgungsträger die Pflicht, die in ihren Gebieten angefallenen und ihnen überlassenen Abfälle aus privaten Haushaltungen und Abfälle zur Beseitigung aus anderen Herkunftsbereichen entsprechend den Vorgaben des KrWG \[21\] zu verwerten oder zu beseitigen.
+- Nach § 20 KrWG \[21\] haben die öffentlich-rechtlichen Entsorgungsträger die Pflicht, die in ihren Gebieten angefallenen und ihnen überlassenen Abfälle aus privaten Haushaltungen und Abfälle zur Beseitigung aus anderen Herkunftsbereichen entsprechend den Vorgaben des KrWG \[21\] zu verwerten oder zu beseitigen.
 
 - Im Rahmen ihrer Pflichten gewährleisten die öffentlich-rechtlichen Entsorgungsträger die Organisation und die Durchführung der Sammlung und der Entsorgung der ihnen nach § 17 Absatz 1 KrWG \[21\] zu überlassenden Abfälle. Sofern nicht vorrangig Andere verpflichtet sind, erfassen und entsorgen sie auch die herrenlosen Abfälle. Im Rahmen der Mitwirkungspflichten sammeln sie Abfälle nach dem ElektroG \[25\] und dem BattG \[27\]. Auf Grundlage von § 22 Absatz 4 VerpackG \[22\] werden die Altpapiererfassungssysteme der öffentlich-rechtlichen Entsorgungsträger durch die Systembetreiber mitgenutzt.
 
@@ -1093,11 +1094,13 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Die Abbildung 9-1 und Abbildung 9-2 widerspiegeln das Aufkommen und die Entsorgungswege der durch die öffentlich-rechtlichen Entsorgungsträger entsorgten Abfälle im Land Brandenburg zum Zeitpunkt der Planerstellung.
 
-- [Abbildung 9-1: Sankey-Diagramm mit dem Aufkommen und den Entsorgungswegen der 2019 durch die öffentlich-rechtlichen Entsorgungsträger entsorgten Abfälle: Die Mengenflüsse feste Siedlungsabfälle mit 554 Tausend Tonnen, Wertstoffe (ohne Mengen der dualen Systeme) mit 371 Tausend Tonnen, Bauabfälle mit 147 Tausend Tonnen, sonstige Abfälle mit 20 Tausend Tonnen, Sekundärabfälle mit 57 Tausend Tonnen und Problemstoffe mit 2 Tausend Tonnen bilden das Gesamtaufkommen von 1.151 Tausend Tonnen. Hiervon gehen folgende Mengenflüsse ab: 245 Tausend Tonnen zur mechanisch beziehungsweise mechanisch-biologischen Restabfallbehandlung, 317 Tausend Tonnen zur thermischen Siedlungsabfallverwertung, 39 Tausend Tonnen zur übrigen energetischen Verwertung, 199 Tausend Tonnen zur Kompostierung, 35 Tausend Tonnen zum Deponiebau, 106 Tausend Tonnen zur Deponierung, 189 Tausend Tonnen zur sonstigen Verwertung, 2 Tausend Tonnen zur thermischen Behandlung, 19 Tausend Tonnen zur sonstigen Beseitigung, 1 Tausend Tonnen zur Zwischenlagerung. Aus der mechanisch beziehungsweise mechanisch-biologischen Restabfallbehandlung wiederum gehen Mengenflüsse zur Deponierung mit 18 Tausend Tonnen, zur energetischen Verwertung mit 179 Tausend Tonnen und zur weiteren externen Behandlung mit 19 Tausend Tonnen. Darüber hinaus ist ein Mengenfluss mit 27 Tausend Tonnen als Rotteverlust dargestellt. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_9-1.png" alt="Abbildung 9-1: Sankey-Diagramm mit dem Aufkommen und den Entsorgungswegen der 2019 durch die öffentlich-rechtlichen Entsorgungsträger entsorgten Abfälle: Die Mengenflüsse feste Siedlungsabfälle mit 554 Tausend Tonnen, Wertstoffe (ohne Mengen der dualen Systeme) mit 371 Tausend Tonnen, Bauabfälle mit 147 Tausend Tonnen, sonstige Abfälle mit 20 Tausend Tonnen, Sekundärabfälle mit 57 Tausend Tonnen und Problemstoffe mit 2 Tausend Tonnen bilden das Gesamtaufkommen von 1.151 Tausend Tonnen. Hiervon gehen folgende Mengenflüsse ab: 245 Tausend Tonnen zur mechanisch beziehungsweise mechanisch-biologischen Restabfallbehandlung, 317 Tausend Tonnen zur thermischen Siedlungsabfallverwertung, 39 Tausend Tonnen zur übrigen energetischen Verwertung, 199 Tausend Tonnen zur Kompostierung, 35 Tausend Tonnen zum Deponiebau, 106 Tausend Tonnen zur Deponierung, 189 Tausend Tonnen zur sonstigen Verwertung, 2 Tausend Tonnen zur thermischen Behandlung, 19 Tausend Tonnen zur sonstigen Beseitigung, 1 Tausend Tonnen zur Zwischenlagerung. Aus der mechanisch beziehungsweise mechanisch-biologischen Restabfallbehandlung wiederum gehen Mengenflüsse zur Deponierung mit 18 Tausend Tonnen, zur energetischen Verwertung mit 179 Tausend Tonnen und zur weiteren externen Behandlung mit 19 Tausend Tonnen. Darüber hinaus ist ein Mengenfluss mit 27 Tausend Tonnen als Rotteverlust dargestellt." />
+
 
 - Abbildung 9-1: Aufkommen und Entsorgungswege der 2019 durch die öffentlich-rechtlichen Entsorgungsträger entsorgten Abfälle
 
-- Abbildung 9-2: Abbildung der Landkarte von Brandenburg mit den Gebieten der öffentlich-rechtlichen Entsorgungsträger und Abfallzweckverbände und Darstellung der Entsorgungswege der Restabfälle im Jahr 2019. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_9-2.png" alt="Abbildung 9-2: Abbildung der Landkarte von Brandenburg mit den Gebieten der öffentlich-rechtlichen Entsorgungsträger und Abfallzweckverbände und Darstellung der Entsorgungswege der Restabfälle im Jahr 2019." />
+
 
 - Abbildung 9-2: Entsorgungswege der Restabfälle im Jahr 2019<sup>1</sup><br/><br/>\* EBS: Ersatzbrennstoff, MHKW: Müllheizkraftwerk, HMV: Hausmüllverbrennung
 
@@ -1119,7 +1122,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
-| Nummer <br/>laut Anhang | Anlagenbezeichnung | Behandlungs-<br/>verfahren | Kapazität<br/>\t/a\] | Bemerkungen |
+| Nummer <br/>laut Anhang | Anlagenbezeichnung | Behandlungs-<br/>verfahren | Kapazität<br/>\[t/a\] | Bemerkungen |
 | 1 | MBA Nauen-Schwanebeck | MBA | 65.000 | zusätzlich 10.000 t für Behandlung von Grünabfall |
 | 2 | MBS Niederlehme | MBS | 150.000 |  |
 | 9 | MA Recon-T Schwedt/Oder | MA | 75.000 |  |
@@ -1162,11 +1165,12 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Insgesamt wurden im Land Brandenburg im Jahr 2019 rund 200.000 t Bioabfälle erfasst (siehe Abbildung 9-3). Die spezifische Erfassungsmenge ist damit von 58 Kilogramm je Einwohner (kg/E) im Jahr 2015 auf rund 80 kg/E im Jahr 2019 gestiegen. Im bundesweiten Vergleich lag damit 2019 die im Land Brandenburg getrennt erfasste Bioabfallmenge noch erheblich unter dem bundesweiten Mittelwert von 122 kg/E \[58\].
 
-- [Abbildung 9-3: Balkendiagramm und Liniendiagramm zur Darstellung des Aufkommens an getrennt erfasstem Biogut und Grünabfällen im Zeitraum von 2015 bis 2019, spezifische Erfassungsmenge ist von 58 Kilogramm pro Einwohner im Jahr 2015 auf rund 80 Kilogramm pro Einwohner im Jahr 2019 gestiegen. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_9-3.png" alt="Abbildung 9-3: Balkendiagramm und Liniendiagramm zur Darstellung des Aufkommens an getrennt erfasstem Biogut und Grünabfällen im Zeitraum von 2015 bis 2019, spezifische Erfassungsmenge ist von 58 Kilogramm pro Einwohner im Jahr 2015 auf rund 80 Kilogramm pro Einwohner im Jahr 2019 gestiegen." />
+
 
 - Abbildung 9-3: Aufkommen an getrennt erfassten Bioabfällen im Zeitraum von 2015 bis 2019
 
-- Im Jahr 2019 wurden landesweit 21 kg/E Biogut über die Biotonne erfasst. Gegenüber 2015 entspricht dies einer Steigerung von 18 kg/E, die maßgeblich durch die Umsetzung der landesweiten Bioabfallstrategie \48\] erreicht wurde (siehe Abbildung 9-3). Insbesondere wurden den Bürgerinnen und Bürgern in einer zunehmenden Anzahl von Entsorgungsgebieten Biotonnen zur getrennten Erfassung angeboten und von diesen auch angenommen (siehe Tabelle 7-1).
+- Im Jahr 2019 wurden landesweit 21 kg/E Biogut über die Biotonne erfasst. Gegenüber 2015 entspricht dies einer Steigerung von 18 kg/E, die maßgeblich durch die Umsetzung der landesweiten Bioabfallstrategie \[48\] erreicht wurde (siehe Abbildung 9-3). Insbesondere wurden den Bürgerinnen und Bürgern in einer zunehmenden Anzahl von Entsorgungsgebieten Biotonnen zur getrennten Erfassung angeboten und von diesen auch angenommen (siehe Tabelle 7-1).
 
 - Die über die getrennte Sammlung von den öffentlich-rechtlichen Entsorgungsträgern erfassten Grünabfallmengen unterliegen saisonalen und witterungsbedingten Schwankungen. Aus diesem Grund variieren die Grünabfallmengen in den Jahren 2015 bis 2019 zwischen 54 kg/E (2015) und 68 kg/E (2017). Der starke Rückgang der Sammelwerte im Jahr 2018 ist unter anderem darauf zurückzuführen, dass es durch einen vergleichsweise trockenen Sommer geprägt war, in welchem entsprechend weniger Gartenabfälle zur Entsorgung anfielen. Innerhalb des Landes schwanken die Mengen jedoch auch aufgrund der unterschiedlichen Siedlungs- und Erfassungsstrukturen. So variierten die Grünabfallmengen im Jahr 2019 zwischen 175 kg/E im Landkreis Uckermark und 6 kg/E im Landkreis Havelland (siehe Abbildung 9-4).
 
@@ -1174,7 +1178,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Die Zielvorgabe der Bioabfallstrategie des Landes \[48\], 30 kg/E\*a bis zum Jahr 2020 an Biogut zu sammeln, wurde 2019 nur von vier öffentlich-rechtlichen Entsorgungsträgern erfüllt. Auffallend ist, dass mit den kreisfreien Städten Brandenburg an der Havel, Frankfurt (Oder) und Potsdam alle öffentlich-rechtlichen Entsorgungsträger, die eine Pflichtbiotonne beschlossen haben (siehe Tabelle 7-1), die Vorgabe erfüllten. Im Unterschied zur Biogutsammlung erreichten 2019 bereits zehn öffentlich-rechtliche Entsorgungsträger die Vorgabe von 70 kg/E\*a für die Sammlung von Bioabfällen. Aufgrund der relativ hohen Grüngutsammelmengen einzelner öffentlich-rechtlicher Entsorgungsträger, insbesondere der Landkreise Barnim und Uckermark, wurde diese strategische Vorgabe für das Land Brandenburg in der Summe bereits 2017 und 2019 erfüllt (siehe Abbildung 9-3).
 
-- [Abbildung 9-4: Balkendiagramm zur Darstellung des einwohnerspezifischen Aufkommens an getrennt erfasstem Biogut und Grünabfall in den einzelnen öffentlich-rechtlichen Entsorgungsträgern im Jahr 2019, höchstes Gesamtaufkommen mit 218 Kilogramm pro Einwohner und Jahr im Landkreis Barnim, geringstes Gesamtaufkommen mit 16 Kilogramm pro Einwohner und Jahr im Landkreis Prignitz.  (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_9-4.png" alt="Abbildung 9-4: Balkendiagramm zur Darstellung des einwohnerspezifischen Aufkommens an getrennt erfasstem Biogut und Grünabfall in den einzelnen öffentlich-rechtlichen Entsorgungsträgern im Jahr 2019, höchstes Gesamtaufkommen mit 218 Kilogramm pro Einwohner und Jahr im Landkreis Barnim, geringstes Gesamtaufkommen mit 16 Kilogramm pro Einwohner und Jahr im Landkreis Prignitz. " />
+
 
 - Abbildung 9-4: Einwohnerspezifisches Aufkommen an getrennt erfasstem Biogut und Grünabfall in den einzelnen Gebieten der öffentlich-rechtlichen Entsorgungsträger im Jahr 2019
 

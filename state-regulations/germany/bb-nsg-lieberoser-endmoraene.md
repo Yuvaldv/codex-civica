@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "1999-12-08"
 status: "vom 8. Dezember 1999 (GVBl.II/00, [Nr. 01], S.2) zuletzt geändert durch Artikel 8 der Verordnung vom 20. Juni 2023 ( GVBl.II/23, [Nr. 40] , S.5)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsg_lieberoser_endmoraene"
 source_retrieved_at: "2026-12-31"

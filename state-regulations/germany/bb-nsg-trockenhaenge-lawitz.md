@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2003-11-26"
 status: "vom 26. November 2003 ( GVBl.II/03, [Nr. 31] , S.699) geändert durch Artikel 13 der Verordnung vom 11. Dezember 2018 ( GVBl.II/19, [Nr. 5] , S.10)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsg_trockenhaenge_lawitz"
 source_retrieved_at: "2026-12-31"

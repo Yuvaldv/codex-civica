@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2011-05-18"
 status: "vom 18. Mai 2011 ( GVBl.II/11, [Nr. 27] ) geändert durch Artikel 12 der Verordnung vom 8. Dezember 2017 ( GVBl.II/17, [Nr. 70] )"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsg_suckowseen"
 source_retrieved_at: "2026-12-31"
@@ -41,7 +40,7 @@ generated_by: "pipeline/germany/brandenburg.py"
   - **4.** die Erhaltung der besonderen Eigenart und hervorragenden Schönheit eines unzerschnittenen, störungsarmen und reich gegliederten Gebietes, geprägt von der Seenkette der Suckowseen mit angrenzenden Wäldern, Offenland, Gebüschen und Feld- und Obstgehölzen;
   - **5.** die Erhaltung und Entwicklung des Gebietes als wesentlicher Teil des überregionalen Biotopverbundes zwischen den Lychener Gewässern und dem Boitzenburger Strom.
 - **(2)** Die Unterschutzstellung dient der Erhaltung und Entwicklung
-  - **1.** eines Teils des Europäischen Vogelschutzgebietes „Uckermärkische Seenlandschaft“ (§ 7 Absatz 1 Nummer 7 des Bundesnaturschutzgesetzes) in seiner Funktion als Lebensraum von Arten nach Anhang I der Richtlinie 2009/147/EG, insbesondere Seeadler (Haliaeetus albicilla), Fischadler (Pandion haliaetus), Rohrweihe (Circus aeruginosus), Schwarzstorch (Ciconia nigra), Kranich (Grus grus), Große Rohrdommel (Botaurus stellaris), Schellente (Bucephhala clangula), Schwarzspecht (Dryocopus martius), Mittelspecht (Dendrocopus medius) und Zwergschnäpper (Ficedula parva) einschließlich ihrer Brut- und Nahrungsbiotope; Auen-Wälder mit Alnus glutinosa (Schwarzerle) und Fraxinus excelsior (\Gewöhnliche Esche\] \[Alno-Padion, Alnion incanae, Salicion albae\]) als prioritärer Biotop („prioritärer Lebensraumtyp“ im Sinne des Anhangs I der Richtlinie 92/43/EWG);
+  - **1.** eines Teils des Europäischen Vogelschutzgebietes „Uckermärkische Seenlandschaft“ (§ 7 Absatz 1 Nummer 7 des Bundesnaturschutzgesetzes) in seiner Funktion als Lebensraum von Arten nach Anhang I der Richtlinie 2009/147/EG, insbesondere Seeadler (Haliaeetus albicilla), Fischadler (Pandion haliaetus), Rohrweihe (Circus aeruginosus), Schwarzstorch (Ciconia nigra), Kranich (Grus grus), Große Rohrdommel (Botaurus stellaris), Schellente (Bucephhala clangula), Schwarzspecht (Dryocopus martius), Mittelspecht (Dendrocopus medius) und Zwergschnäpper (Ficedula parva) einschließlich ihrer Brut- und Nahrungsbiotope; Auen-Wälder mit Alnus glutinosa (Schwarzerle) und Fraxinus excelsior (\[Gewöhnliche Esche\] \[Alno-Padion, Alnion incanae, Salicion albae\]) als prioritärer Biotop („prioritärer Lebensraumtyp“ im Sinne des Anhangs I der Richtlinie 92/43/EWG);
   - **2.** des Gebietes von gemeinschaftlicher Bedeutung „Suckowseen“ (§ 7 Absatz 1 Nummer 6 des Bundesnaturschutzgesetzes), das ehemals einen Teil des Gebietes von gemeinschaftlicher Bedeutung „Stromgewässer“ umfasste, mit seinen Vorkommen von
     - **a.** natürlichen eutrophen Seen mit einer Vegetation des Magnopotamions oder Hydrocharitions, Hainsimsen-Buchenwäldern (Luzulo-Fagetum) und Waldmeister-Buchenwäldern (Asperulo-Fagetum) als Biotope von gemeinschaftlichem Interesse („natürliche Lebensraumtypen“ im Sinne des Anhangs I der Richtlinie 92/43/EWG),
     - **b.** Fischotter (Lutra lutra), Biber (Castor fiber), Rotbauchunke (Bombina bombina), Kammmolch (Triturus cristatus) als Tierarten von gemeinschaftlichem Interesse (im Sinne des Anhangs II der Richtlinie 92/43/EWG), einschließlich ihrer für Fortpflanzung, Ernährung, Wanderung und Überwinterung wichtigen Lebensräume.
@@ -153,7 +152,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Die Ministerin für Umwelt, <br/> Gesundheit und Verbraucherschutz
 - Anita Tack
 - Anlage 1 <br/> (zu § 2 Absatz 1)
-- [Das Naturschutzgebiet Suckowseen befindet sich im Landkreis Uckermark in der Gemeinde Boitzenburger Land und umfasst Teile der Gemarkungen Boitzenburg, Klaushagen und Wichmannsdorf. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Nr._2027-2.JPG" alt="Das Naturschutzgebiet Suckowseen befindet sich im Landkreis Uckermark in der Gemeinde Boitzenburger Land und umfasst Teile der Gemarkungen Boitzenburg, Klaushagen und Wichmannsdorf." />
+
 - Anlage 2 <br/> (zu § 2 Absatz 2)
 
 ## 1\. Topografische Karten Maßstab 1 : 10 000

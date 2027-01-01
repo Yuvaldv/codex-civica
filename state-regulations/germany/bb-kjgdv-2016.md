@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2009-08-18"
 status: "vom 18. August 2009 ( GVBl.II/09, [Nr. 27] , S.541) zuletzt geändert durch Artikel 2 Absatz 11 des Gesetzes vom 25. Januar 2016 ( GVBl.I/16, [Nr. 5] )"
 text_version: "consolidated"
-pictures_missing: 14
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/kjgdv_2016"
 source_retrieved_at: "2026-12-31"
@@ -51,17 +50,30 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Potsdam, den 18. August 2009
 - Die Ministerin für Arbeit, <br/> Soziales, Gesundheit und Familie
 - In Vertretung<br/> Winfrid Alber
-- Muster eines Ärztlichen Dokumentationsbogens für Kinder und Jugendliche (Stand: 20.07.2009) (nur im Original)
-- Muster eines Ärztlichen Dokumentationsbogens für Kinder und Jugendliche (Stand: 20.07.2009) - Seite 2 - (nur im Original)
-- Muster eines Ärztlichen Dokumentationsbogens (Angaben zur kinderärztlichen Untersuchung Ihres Kindes - Kita) (Stand: 20.07.2009) (nur im Original)
-- Muster eines Ärztlichen Dokumentationsbogens (Angaben zur kinderärztlichen Untersuchung Ihres Kindes - Kita) (Stand: 20.07.2009) - Seite 2 - (nur im Original)
-- Muster eines Ärztlichen Dokumentationsbogens (Angaben zur kinderärztlichen Untersuchung Ihres Kindes - Einschulung) (Stand: 20.07.2009) (nur im Original)
-- Muster eines Ärztlichen Dokumentationsbogens (Angaben zur kinderärztlichen Untersuchung Ihres Kindes - Einschulung) (Stand: 20.07.2009) - Seite 2 - (nur im Original)
-- Muster eines Ärztlichen Dokumentationsbogens (Angaben zur kinderärztlichen Untersuchung Ihres Kindes - Einschulung) (Stand: 20.07.2009) - Seite 3 - (nur im Original)
-- Muster eines Ärztlichen Dokumentationsbogens (Angaben zur kinderärztlichen Untersuchung Ihres Kindes - 6. Klasse) (Stand: 20.07.2009) (nur im Original)
-- Muster eines Ärztlichen Dokumentationsbogens (Angaben zur kinderärztlichen Untersuchung Ihres Kindes - 6. Klasse) (Stand: 20.07.2009) - Seite 2 - (nur im Original)
-- Muster eines Ärztlichen Dokumentationsbogens (Angaben zur kinderärztlichen Untersuchung Ihres Kindes - 6. Klasse) (Stand: 20.07.2009) - Seite 3 - (nur im Original)
-- Muster eines Ärztlichen Dokumentationsbogens (Angaben zur ärztlichen Untersuchung von Jugendlichen - 10. Klasse) (Stand: 20.07.2009) (nur im Original)
-- Muster eines Ärztlichen Dokumentationsbogens (Angaben zur ärztlichen Untersuchung von Jugendlichen - 10. Klasse) (Stand: 20.07.2009) - Seite 2 - (nur im Original)
-- Muster eines Ärztlichen Dokumentationsbogens (Angaben zur ärztlichen Untersuchung von Jugendlichen - 10. Klasse) (Stand: 20.07.2009) - Seite 3 - (nur im Original)
-- Datenbestand (Stand: 20.07.2009) (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Nr._2027-1.209209.GIF" alt="Muster eines Ärztlichen Dokumentationsbogens für Kinder und Jugendliche (Stand: 20.07.2009)" />
+
+- <img src="/img/germany/brandenburg/fm_69_Nr._2027-2.GIF" alt="Muster eines Ärztlichen Dokumentationsbogens für Kinder und Jugendliche (Stand: 20.07.2009) - Seite 2 -" />
+
+- <img src="/img/germany/brandenburg/fm_69_Nr._2027-3.GIF" alt="Muster eines Ärztlichen Dokumentationsbogens (Angaben zur kinderärztlichen Untersuchung Ihres Kindes - Kita) (Stand: 20.07.2009)" />
+
+- <img src="/img/germany/brandenburg/fm_69_Nr._2027-4.GIF" alt="Muster eines Ärztlichen Dokumentationsbogens (Angaben zur kinderärztlichen Untersuchung Ihres Kindes - Kita) (Stand: 20.07.2009) - Seite 2 -" />
+
+- <img src="/img/germany/brandenburg/fm_69_Nr._2027-5.GIF" alt="Muster eines Ärztlichen Dokumentationsbogens (Angaben zur kinderärztlichen Untersuchung Ihres Kindes - Einschulung) (Stand: 20.07.2009)" />
+
+- <img src="/img/germany/brandenburg/fm_69_Nr._2027-6.GIF" alt="Muster eines Ärztlichen Dokumentationsbogens (Angaben zur kinderärztlichen Untersuchung Ihres Kindes - Einschulung) (Stand: 20.07.2009) - Seite 2 -" />
+
+- <img src="/img/germany/brandenburg/fm_69_Nr._2027-7.GIF" alt="Muster eines Ärztlichen Dokumentationsbogens (Angaben zur kinderärztlichen Untersuchung Ihres Kindes - Einschulung) (Stand: 20.07.2009) - Seite 3 -" />
+
+- <img src="/img/germany/brandenburg/fm_69_Nr._2027-8.GIF" alt="Muster eines Ärztlichen Dokumentationsbogens (Angaben zur kinderärztlichen Untersuchung Ihres Kindes - 6. Klasse) (Stand: 20.07.2009)" />
+
+- <img src="/img/germany/brandenburg/fm_69_Nr._2027-9.GIF" alt="Muster eines Ärztlichen Dokumentationsbogens (Angaben zur kinderärztlichen Untersuchung Ihres Kindes - 6. Klasse) (Stand: 20.07.2009) - Seite 2 -" />
+
+- <img src="/img/germany/brandenburg/fm_69_Nr._2027-10.GIF" alt="Muster eines Ärztlichen Dokumentationsbogens (Angaben zur kinderärztlichen Untersuchung Ihres Kindes - 6. Klasse) (Stand: 20.07.2009) - Seite 3 -" />
+
+- <img src="/img/germany/brandenburg/fm_69_Nr._2027-11.GIF" alt="Muster eines Ärztlichen Dokumentationsbogens (Angaben zur ärztlichen Untersuchung von Jugendlichen - 10. Klasse) (Stand: 20.07.2009)" />
+
+- <img src="/img/germany/brandenburg/fm_69_Nr._2027-12.GIF" alt="Muster eines Ärztlichen Dokumentationsbogens (Angaben zur ärztlichen Untersuchung von Jugendlichen - 10. Klasse) (Stand: 20.07.2009) - Seite 2 -" />
+
+- <img src="/img/germany/brandenburg/fm_69_Nr._2027-13.GIF" alt="Muster eines Ärztlichen Dokumentationsbogens (Angaben zur ärztlichen Untersuchung von Jugendlichen - 10. Klasse) (Stand: 20.07.2009) - Seite 3 -" />
+
+- <img src="/img/germany/brandenburg/fm_69_Nr._2027-14.GIF" alt="Datenbestand (Stand: 20.07.2009)" />

@@ -62,10 +62,11 @@ Converted, every letter compared with the source (`states_convert.py`; what is l
 
 | | Laws | Regulations | Treaties | Guidelines |
 | --- | --- | --- | --- | --- |
-| Bavaria, complete | 241 | 491 | 208 | 1,403 |
-| Saxony, complete | 784 | 1,296 | 94 | 1,530 |
-| Brandenburg, still downloading (31.12.2026) | 329 | 621 | 55 | 0 |
+| Bavaria | 241 | 491 | 208 | 1,345 |
+| Saxony | 782 | 1,292 | 94 | 1,519 |
+| Brandenburg | 336 | 644 | 55 | 619 |
 
-Left out of Saxony: 2,087 entries without a text of their own (parts of other acts), 385 out of force, 299 that only change or correct other acts.
-Brandenburg: run `fetch_states.py bb` until all 1,709 files are there (it goes on where it stopped), then `bb --extra` for the pictures, then
-`states_convert.py`. Its guidelines come last in the list.
+All three complete, 1.1.2027. Left out: Bavaria 58 out of force. Saxony 2,087 entries without a text of their own (parts of other acts), 402 out of
+force, 299 that only change or correct other acts. Brandenburg 51 whose page says "Kein Text vorhanden", 7 out of force.
+75 texts of Bavaria and Saxony and 7 of Brandenburg ended on 31.12.2026: read again at the source on 1.1.2027, none was extended. To refresh, fetch
+the lists of the portals again: Brandenburg takes an ended text off its list and writes "Außer Kraft getreten am" on its page.

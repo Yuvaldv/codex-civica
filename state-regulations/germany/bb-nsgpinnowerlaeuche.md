@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2002-12-06"
 status: "vom 6. Dezember 2002 ( GVBl.II/03, [Nr. 1] , S.7, ber. S. 160) zuletzt geändert durch Artikel 11 der Verordnung vom 20. Juni 2023 ( GVBl.II/23, [Nr. 40] , S.7)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsgpinnowerlaeuche"
 source_retrieved_at: "2026-12-31"

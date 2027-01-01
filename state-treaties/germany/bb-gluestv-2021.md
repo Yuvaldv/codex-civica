@@ -7,7 +7,7 @@ status: "1 vom 29. Oktober 2020 ( GVBl.I/21, [Nr. 6] , S.1, GVBl.I/21 [Nr. 6] S.
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/vertraege/gluestv_2021"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Staatsvertrag zur Neuregulierung des Glücksspielwesens in Deutschland (Glücksspielstaatsvertrag 2021 - GlüStV 2021)

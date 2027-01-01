@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2008-04-15"
 status: "vom 15. April 2008 ( GVBl.II/08, [Nr. 11] , S.154) geändert durch Artikel 6 der Verordnung vom 11. Dezember 2018 ( GVBl.II/19, [Nr. 5] , S.5)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsg_perleberger_schiessplatz"
 source_retrieved_at: "2026-12-31"

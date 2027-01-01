@@ -5,7 +5,6 @@ kind: "Verwaltungsvorschrift"
 publication_date: "1994-03-16"
 status: "vom 16. März 1994 (ABl./94, [Nr. 25], S.378)"
 text_version: "consolidated"
-pictures_missing: 6
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verwaltungsvorschriften/aend_vv_preisangabenv_1993"
 source_retrieved_at: "2026-12-31"
@@ -406,7 +405,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Bei Zugrundelegung der mathematischen Durchschnittsrate (Nr. 2.4.2) und des Laufzeitbeginns 30 Tage vor Fälligkeit der ersten Rate (Nr. 2.4.3 Buchst. a) kann der effektive Jahreszins folgender Gleichung entnommen werden:
 
-- Formel (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Formel_20Nr._204.2a.226989.JPG" alt="Formel" />
+
 
 - e = Gesuchter Effektivzinssatz in % p.a. (= 100 x i)
 
@@ -432,7 +432,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Bei Zugrundelegung des Beginns der Verzinsung zu Beginn der Abrechnungsperiode (Nr. 2.4.3 Buchst. b) kann der effektive Jahreszins für den konkreten Fall folgender Gleichung entnommen werden:
 
-- Formel (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Formel_20Nr._204.2b.226991.JPG" alt="Formel" />
+
 
 - e = Gesuchter Effektivzinssatz in % p.a. (= 100 x i)
 
@@ -458,7 +459,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Bei Zugrundelegung des Beginns der Verzinsung zu Beginn der Abrechnungsperiode (Nr. 2.4.3 Buchst. b) kann der anfängliche effektive Jahreszins für den konkreten Fall folgender Gleichung entnommen werden:
 
-- Formel (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Formel_20Nr._204.2c.226993.JPG" alt="Formel" />
+
 
 - e = Gesuchter Effektivzinssatz in % p.a. (= 100 x i)
 
@@ -611,17 +613,18 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - <sup>3</sup>Unter Heranziehung der genannten Modalitäten und bei gleichzeitiger Berücksichtigung der im deutschen Kreditgewerbe üblichen nominellen Zinsrechnungsmethoden (360 Zinstage p. a., während der Zinsabrechnungsperiode lineare Zinsermittlung, bei jedem Zinstermin saldowirksame Kapitalisierung des Zinsbetrags auf dem Konto wird die Quartalsrate nach folgender Formel errechnet:
 
-- Formel (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Formel_20Fu_C3_9Fnote_203.226995.JPG" alt="Formel" />
+
 
 - R = Quartalsrate<br/>K<sub>nom</sub> = Nominaler Kreditbetrag (Rückzahlungsbetrag)<br/>Z = Nominalzins in % p. a.<br/>r = Anzahl der Raten pro Jahr<br/>N = Anzahl der vereinbarten Quartalsraten
 
 - <sup>4</sup> Als Abgeltung des Kredits zwischen Auszahlung (17.04.80) und Beginn der Laufzeit (30.04.80) hat der Kreditnehmer außerdem den Betrag von 46,97 DM
 
-- Formel (nur im Original) als "Anlaufzinsen" zusätzlich zu erbringen (vgl. Nr. 2.4.3 Buchst. a).
+- <img src="/img/germany/brandenburg/fm_69_Formel_20Fu_C3_9Fnote_204.226997.JPG" alt="Formel" /> als "Anlaufzinsen" zusätzlich zu erbringen (vgl. Nr. 2.4.3 Buchst. a).
 
 - <sup>5</sup> Zur Bereinigung für die Zeit zwischen Beginn der Laufzeit (30.03.80) und Auszahlung (17.04.80) erhält der Kreditnehmer außerdem den Betrag von 30,22 DM
 
-- Formel (nur im Original) zusätzlich gutgeschrieben (vgl. Nr. 2.4.3 Buchst. b).
+- <img src="/img/germany/brandenburg/fm_69_Formel_20Fu_C3_9Fnote_205.226999.JPG" alt="Formel" /> zusätzlich gutgeschrieben (vgl. Nr. 2.4.3 Buchst. b).
 
 - <sup>6</sup> Bezüglich der Abgeltung des Kredits zwischen Auszahlung (17.04.80) und Beginn der Laufzeit (30.04.80) ist in jedem Fall die Übereinstimmung zwischen (wirklichem) Kreditkonto und Vergleichskredit gegeben, weil die "Anlaufzinsen" auf der Basis des effektiven Jahreszinses berechnet werden (vgl. Nr. 2.4.3 Buchst. a).
 

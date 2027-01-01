@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2004-09-08"
 status: "vom 8. September 2004 ( GVBl.II/04, [Nr. 29] , S.779) geändert durch Artikel 11 der Verordnung vom 10. November 2016 ( GVBl.II/16, [Nr. 63] )"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsg_schwenower_forst"
 source_retrieved_at: "2026-12-31"

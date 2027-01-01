@@ -7,7 +7,7 @@ status: "In der Fassung der Bekanntmachung vom 8. Februar 2012 ( GVBl.I/12, [Nr.
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/gesetze/regbkplg"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Gesetz zur Regionalplanung und zur Braunkohlen- und Sanierungsplanung (RegBkPlG)

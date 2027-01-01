@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2009-08-21"
 status: "vom 21. August 2009 ( GVBl.II/09, [Nr. 28] ) zuletzt geändert durch Verordnung vom 16. Juni 2025 ( GVBl.II/25, [Nr. 41] , S., ber. GVB.II/25 [Nr. 48] )"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/gostv"
 source_retrieved_at: "2026-12-31"
@@ -125,7 +124,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - **(1)** Die Fächer werden folgenden Aufgabenfeldern zugeordnet:
   - **1.** sprachlich-literarisch-künstlerisches Aufgabenfeld (Aufgabenfeld I) mit Deutsch, Fremdsprachen, Kunst, Musik und Darstellendes Spiel,
-  - **2.** gesellschaftswissenschaftliches Aufgabenfeld (Aufgabenfeld II) mit Geografie, Pädagogik, Pädagogik (berufsorientiert \b.\]), Geschichte, Philosophie, Politische Bildung, Psychologie, Psychologie (b.), Rechnungswesen, Recht, Wirtschaftswissenschaft und Wirtschaftswissenschaft (b.),
+  - **2.** gesellschaftswissenschaftliches Aufgabenfeld (Aufgabenfeld II) mit Geografie, Pädagogik, Pädagogik (berufsorientiert \[b.\]), Geschichte, Philosophie, Politische Bildung, Psychologie, Psychologie (b.), Rechnungswesen, Recht, Wirtschaftswissenschaft und Wirtschaftswissenschaft (b.),
   - **3.** mathematisch-naturwissenschaftlich-technisches Aufgabenfeld (Aufgabenfeld III) mit Mathematik, Biologie, Chemie, Physik, Informatik, Technik, Bautechnik, Chemietechnik, Elektrotechnik, Gestaltungs- und Medientechnik, Maschinentechnik und Wirtschaftsinformatik.
 - Das Fach Sport ist keinem Aufgabenfeld zugeordnet. Der Intensivierungskurs und der Seminarkurs sind keinem Aufgabenfeld zugeordnet.
 - **(2)** Mit Genehmigung des staatlichen Schulamtes können weitere Fächer angeboten werden.
@@ -513,7 +512,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Die erreichte Punktzahl für den schulischen Teil der Fachhochschulreife wird wie folgt ermittelt:
 
-- [Formel zur Berechnung der Punktzahl für den schulischen Teil der Fachhochschulreife (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_GVBl_II_09_2018_Formel.gif" alt="Formel zur Berechnung der Punktzahl für den schulischen Teil der Fachhochschulreife" />
+
 
 - Dabei sind:
 

@@ -7,7 +7,7 @@ status: "vom 19. Juni 2019 ( GVBl.I/19, [Nr. 28] ) geändert durch Gesetz vom 20
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/gesetze/bbghoefeog"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Gesetz über die Höfeordnung für das Land Brandenburg (BbgHöfeOG)

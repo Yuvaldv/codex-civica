@@ -7,7 +7,7 @@ status: "vom 4. Dezember 2023 ( GVBl.II/23, [Nr. 75] ) zuletzt geändert durch V
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/bbgtierskbv"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Verordnung über die Erhebung von Tierseuchenkassenbeiträgen im Land Brandenburg (Brandenburgische Tierseuchenkassenbeitragsverordnung - BbgTierskBV)

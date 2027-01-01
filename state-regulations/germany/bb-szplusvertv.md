@@ -7,7 +7,7 @@ status: "vom 6. März 2023 ( GVBl.II/23, [Nr. 15] ) Am 31. Dezember 2026 ( GVBl.
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/szplusvertv"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Verordnung zur Verteilung der Schlüsselzuweisung Plus gemäß § 5 Absatz 4 des Brandenburgischen Finanzausgleichsgesetzes (Schlüsselzuweisung Plus-Verteilverordnung - SzPlusVertV)

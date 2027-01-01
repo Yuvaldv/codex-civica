@@ -7,7 +7,7 @@ status: "[1] In der Fassung der Bekanntmachung vom 2. März 2012 ( GVBl.I/12, [N
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/gesetze/bbgwg"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Brandenburgisches Wassergesetz (BbgWG)

@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2004-05-26"
 status: "vom 26. Mai 2004 ( GVBl.II/04, [Nr. 15] , S.406) geändert durch Artikel 3 der Verordnung vom 11. Dezember 2018 ( GVBl.II/19, [Nr. 5] , S.3)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsg_klautzkesee"
 source_retrieved_at: "2026-12-31"

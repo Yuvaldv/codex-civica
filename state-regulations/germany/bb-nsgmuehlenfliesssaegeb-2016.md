@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "1997-12-22"
 status: "vom 22. Dezember 1997 (GVBl.II/98, [Nr. 4], S.74) geändert durch Artikel 12 der Verordnung vom 10. Juni 2016 ( GVBl.II/16, [Nr. 28] )"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsgmuehlenfliesssaegeb_2016"
 source_retrieved_at: "2026-12-31"

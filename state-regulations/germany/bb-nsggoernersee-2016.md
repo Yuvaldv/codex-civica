@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "1996-04-16"
 status: "vom 16. April 1996 (GVBl.II/96, [Nr. 35], S.726) zuletzt geändert durch Artikel 3 der Verordnung vom 10. Juni 2016 ( GVBl.II/16, [Nr. 28] )"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsggoernersee_2016"
 source_retrieved_at: "2026-12-31"

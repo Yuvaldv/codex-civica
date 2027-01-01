@@ -5,7 +5,6 @@ kind: "Verwaltungsvorschrift"
 publication_date: "2024-07-08"
 status: "vom 8. Juli 2024 ( ABl./24, [Nr. 38] , S.806)"
 text_version: "consolidated"
-pictures_missing: 62
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verwaltungsvorschriften/awp_gefaehrliche_abfaelle_2024"
 source_retrieved_at: "2027-01-01"
@@ -165,7 +164,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 ## 1 Aufgaben und Ziele der Abfallwirtschaftsplanung
 
-- Die Länder sind nach § 30 Absatz 1 des Kreislaufwirtschaftsgesetzes (KrWG) \25\] verpflichtet, Abfallwirtschaftspläne für ihre Gebiete aufzustellen. Sie werten diese Pläne mindestens alle sechs Jahre aus und schreiben sie bei Bedarf fort. Die Fortschreibung des Abfallwirtschaftsplans (AWP) aus dem Jahr 2012 wird insbesondere aus den folgenden Gründen erforderlich:
+- Die Länder sind nach § 30 Absatz 1 des Kreislaufwirtschaftsgesetzes (KrWG) \[25\] verpflichtet, Abfallwirtschaftspläne für ihre Gebiete aufzustellen. Sie werten diese Pläne mindestens alle sechs Jahre aus und schreiben sie bei Bedarf fort. Die Fortschreibung des Abfallwirtschaftsplans (AWP) aus dem Jahr 2012 wird insbesondere aus den folgenden Gründen erforderlich:
   - die Berücksichtigung der sich aus der Umsetzung des Legislativpakets der Europäischen Union zur Kreislaufwirtschaft in nationales Recht ergebenden Maßgaben auf Landesebene und die sich daraus ergebende Notwendigkeit der Weiterentwicklung des Bereiches der Siedlungsabfälle,
   - die Weiterentwicklung des Bereiches gefährliche Abfälle,
   - die aktuellen Anforderungen an die Gewährleistung der Entsorgungssicherheit von mineralischen Abfällen insbesondere an die Deckung des Bedarfs an Deponiekapazitäten.
@@ -667,7 +666,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Zu Prognosezwecken werden als Bezugszeitraum die Jahre 2010 bis 2019 zugrunde gelegt. Angegeben werden Bruttoabfallmengen. Damit umfasst das Abfallaufkommen auch Abfallströme aus Abfallentsorgungsanlagen in weitere Abfallentsorgungsanlagen, zum Beispiel von einem Zwischenlager (Entsorgungsverfahren D 15 oder R 13) in eine Endentsorgungsanlage.
 
-- [Säulendiagramm mit der Entwicklung des Aufkommens gefährlicher Abfälle im Land Brandenburg in den Jahren 2002 bis 2019 mit 0,77 Millionen Tausend Tonnen im Jahr 2002 und 1,01 Millionen Tausend Tonnen im Jahr 2019 (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_1.png" alt="Säulendiagramm mit der Entwicklung des Aufkommens gefährlicher Abfälle im Land Brandenburg in den Jahren 2002 bis 2019 mit 0,77 Millionen Tausend Tonnen im Jahr 2002 und 1,01 Millionen Tausend Tonnen im Jahr 2019" />
+
 
 - Abbildung 4-1: Aufkommen gefährlicher Abfälle im Land Brandenburg in den Jahren 2002 bis 2019
 
@@ -681,7 +681,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Mit rund 135.000 t entfielen auf diesen Bereich 13 Prozent der Gesamtmenge des Abfallaufkommens. Weitere für das Aufkommen von gefährlichen Abfällen wichtige Wirtschaftszweige waren die chemische Industrie mit 12 Prozent und die Energieversorgung mit 11 Prozent. Der Anteil des Baugewerbes betrug nur 7 Prozent. Eine Übersicht über die im Jahr 2019 auf die jeweiligen Wirtschaftszweige entfallenden Mengenanteile befindet sich in Abbildung 4-2.
 
-- Tortendiagramm mit den Anteilen der im Land Brandenburg 2019 angefallenen gefährlichen Abfälle nach Wirtschaftszweigen; der Bereich Wasserversorgung/Abwasser- und Abfallentsorgung hatte im Jahr 2019 mit 29 Prozent den größten Anteil am Aufkommen gefährlicher Abfälle; den kleinsten Anteil hatten die Bereiche Land- und Forstwirtschaft, Batterierücknahme, verarbeitendes Gewerbe, freiwillige Rücknahme und Kraftfahrzeuggewerbe mit weniger als 1 Prozent. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_2.png" alt="Tortendiagramm mit den Anteilen der im Land Brandenburg 2019 angefallenen gefährlichen Abfälle nach Wirtschaftszweigen; der Bereich Wasserversorgung/Abwasser- und Abfallentsorgung hatte im Jahr 2019 mit 29 Prozent den größten Anteil am Aufkommen gefährlicher Abfälle; den kleinsten Anteil hatten die Bereiche Land- und Forstwirtschaft, Batterierücknahme, verarbeitendes Gewerbe, freiwillige Rücknahme und Kraftfahrzeuggewerbe mit weniger als 1 Prozent." />
+
 
 - Abbildung 4-2: Anteile der im Land Brandenburg 2019 angefallenen gefährlichen Abfälle nach Wirtschaftszweigen
 
@@ -689,7 +690,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Tabelle 4-1: Im Land Brandenburg 2019 angefallene gefährliche Abfälle nach Wirtschaftszweigen
 
-<table><thead><tr><th rowSpan="3">Lfd.-Nr.</th><th rowSpan="3">Wirtschaftszweig (Kurzbezeichnung)</th><th colSpan="3">Aufkommen \t\]</th></tr><tr><th rowSpan="2">Gesamt</th><th colSpan="2">davon</th></tr><tr><th>Beseitigung</th><th>Verwertung</th></tr></thead><tbody><tr><td>1</td><td>Wasserversorgung/Abwasser- und Abfall-<br/>entsorgung</td><td>294.170</td><td>161.481</td><td>132.689</td></tr><tr><td>2</td><td>Dienstleistung</td><td>135.020</td><td>91.160</td><td>43.859</td></tr><tr><td>3</td><td>Chemische Industrie</td><td>121.799</td><td>82.378</td><td>39.422</td></tr><tr><td>4</td><td>Energieversorgung</td><td>106.917</td><td>55.403</td><td>51.514</td></tr><tr><td>5</td><td>Baugewerbe</td><td>69.048</td><td>50.383</td><td>18.665</td></tr><tr><td>6</td><td>Sammelentsorgung</td><td>68.295</td><td>35.284</td><td>33.012</td></tr><tr><td>7</td><td>Metallurgie</td><td>64.742</td><td>19.447</td><td>45.295</td></tr><tr><td>8</td><td>Öffentliche Verwaltung</td><td>61.978</td><td>57.597</td><td>4.382</td></tr><tr><td>9</td><td>Erfassung durch örE</td><td>60.929</td><td>38.374</td><td>22.556</td></tr><tr><td>10</td><td>Bergbau</td><td>8.614</td><td>5.239</td><td>3.374</td></tr><tr><td>11</td><td>Maschinenbau</td><td>6.978</td><td>6.250</td><td>729</td></tr><tr><td>12</td><td>Land- und Forstwirtschaft</td><td>2.788</td><td>2.419</td><td>369</td></tr><tr><td>13</td><td>Verarbeitendes Gewerbe</td><td>2.182</td><td>1.207</td><td>975</td></tr><tr><td>14</td><td>Freiwillige Rücknahme</td><td>1.792</td><td>1.069</td><td>723</td></tr><tr><td>15</td><td>Kfz-Gewerbe</td><td>1.377</td><td>1.263</td><td>114</td></tr><tr><td>16</td><td>Batterierücknahme</td><td>35</td><td>-</td><td>35</td></tr><tr><td colSpan="2">Summe</td><td>1.006.665</td><td>608.952</td><td>397.713</td></tr></tbody></table>
+<table><thead><tr><th rowSpan="3">Lfd.-Nr.</th><th rowSpan="3">Wirtschaftszweig (Kurzbezeichnung)</th><th colSpan="3">Aufkommen \[t\]</th></tr><tr><th rowSpan="2">Gesamt</th><th colSpan="2">davon</th></tr><tr><th>Beseitigung</th><th>Verwertung</th></tr></thead><tbody><tr><td>1</td><td>Wasserversorgung/Abwasser- und Abfall-<br/>entsorgung</td><td>294.170</td><td>161.481</td><td>132.689</td></tr><tr><td>2</td><td>Dienstleistung</td><td>135.020</td><td>91.160</td><td>43.859</td></tr><tr><td>3</td><td>Chemische Industrie</td><td>121.799</td><td>82.378</td><td>39.422</td></tr><tr><td>4</td><td>Energieversorgung</td><td>106.917</td><td>55.403</td><td>51.514</td></tr><tr><td>5</td><td>Baugewerbe</td><td>69.048</td><td>50.383</td><td>18.665</td></tr><tr><td>6</td><td>Sammelentsorgung</td><td>68.295</td><td>35.284</td><td>33.012</td></tr><tr><td>7</td><td>Metallurgie</td><td>64.742</td><td>19.447</td><td>45.295</td></tr><tr><td>8</td><td>Öffentliche Verwaltung</td><td>61.978</td><td>57.597</td><td>4.382</td></tr><tr><td>9</td><td>Erfassung durch örE</td><td>60.929</td><td>38.374</td><td>22.556</td></tr><tr><td>10</td><td>Bergbau</td><td>8.614</td><td>5.239</td><td>3.374</td></tr><tr><td>11</td><td>Maschinenbau</td><td>6.978</td><td>6.250</td><td>729</td></tr><tr><td>12</td><td>Land- und Forstwirtschaft</td><td>2.788</td><td>2.419</td><td>369</td></tr><tr><td>13</td><td>Verarbeitendes Gewerbe</td><td>2.182</td><td>1.207</td><td>975</td></tr><tr><td>14</td><td>Freiwillige Rücknahme</td><td>1.792</td><td>1.069</td><td>723</td></tr><tr><td>15</td><td>Kfz-Gewerbe</td><td>1.377</td><td>1.263</td><td>114</td></tr><tr><td>16</td><td>Batterierücknahme</td><td>35</td><td>-</td><td>35</td></tr><tr><td colSpan="2">Summe</td><td>1.006.665</td><td>608.952</td><td>397.713</td></tr></tbody></table>
 
 - „-“: Es wurde keine Menge festgestellt.
 
@@ -697,7 +698,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Das größte Aufkommen an gefährlichen Abfällen entfiel im Jahr 2019 auf die Kategorien Mineralische Abfälle (Hochbau) und Mineralische Abfälle (Tiefbau) mit insgesamt 37 Prozent sowie Abfälle aus der Abfallbehandlung mit 21 Prozent an der Gesamtmenge. Die übrigen 42 Prozent verteilten sich auf die verbleibenden 16 Kategorien.
 
-- [Tortendiagramm mit den Anteilen der im Land Brandenburg im Jahr 2019 angefallenen gefährlichen Abfälle an der Gesamtmenge unterteilt nach Abfallkategorien: Die Kategorie Mineralische Abfälle (Hochbau) hatte mit 25 Prozent das größte Aufkommen und die Kategorien Gemischte und sonstige Abfälle sowie medizinische Abfälle mit weniger als 1 Prozent das geringste Aufkommen. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_3.png" alt="Tortendiagramm mit den Anteilen der im Land Brandenburg im Jahr 2019 angefallenen gefährlichen Abfälle an der Gesamtmenge unterteilt nach Abfallkategorien: Die Kategorie Mineralische Abfälle (Hochbau) hatte mit 25 Prozent das größte Aufkommen und die Kategorien Gemischte und sonstige Abfälle sowie medizinische Abfälle mit weniger als 1 Prozent das geringste Aufkommen." />
+
 
 - Abbildung 4-3: Anteile der im Land Brandenburg im Jahr 2019 angefallenen gefährlichen Abfälle an der Gesamtmenge unterteilt nach Abfallkategorien
 
@@ -705,7 +707,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Tabelle 4-2: Aufkommen gefährlicher Abfälle im Land Brandenburg im Jahr 2019 nach Kategorien sowie Beseitigungs- und Verwertungsverfahren
 
-<table><tbody><tr><td rowSpan="3">Lfd.-Nr.</td><td rowSpan="3">Abfallkategorie</td><td colSpan="3">Aufkommen \t\]</td></tr><tr><td rowSpan="2">Gesamt</td><td colSpan="2">davon</td></tr><tr><td>Beseitigung</td><td>Verwertung</td></tr><tr><td>1</td><td>Lösemittel</td><td>65.754</td><td>46.549</td><td>19.204</td></tr><tr><td>2</td><td>Anorganische Abfälle</td><td>6.066</td><td>4.113</td><td>1.953</td></tr><tr><td>3</td><td>Altöle</td><td>26.665</td><td>10.415</td><td>16.250</td></tr><tr><td>4</td><td>Chemische Abfälle</td><td>59.764</td><td>51.227</td><td>8.537</td></tr><tr><td>5</td><td>Schlämme von Industrieabwässern</td><td>62.760</td><td>45.459</td><td>17.301</td></tr><tr><td>6</td><td>Schlämme aus der Abfallbehandlung</td><td>9.216</td><td>9.175</td><td>41</td></tr><tr><td>7</td><td>Medizinische Abfälle</td><td>359</td><td>359</td><td>-</td></tr><tr><td>8</td><td>Altglas</td><td>18</td><td>18</td><td>-</td></tr><tr><td>9</td><td>Altholz</td><td>66.326</td><td>380</td><td>65.946</td></tr><tr><td>10</td><td>PCB-haltige Abfälle</td><td>74</td><td>74</td><td>-</td></tr><tr><td>11</td><td>Elektro- und Elektronik-Altgeräte</td><td>17.419</td><td>256</td><td>17.162</td></tr><tr><td>12</td><td>Altfahrzeuge</td><td>7.881</td><td>-</td><td>7.881</td></tr><tr><td>13</td><td>Batterien</td><td>12.008</td><td>39</td><td>11.969</td></tr><tr><td>14</td><td>Gemischte und sonstige Abfälle</td><td>4.855</td><td>2.681</td><td>2.174</td></tr><tr><td>15</td><td>Sortierrückstände</td><td>24.479</td><td>10.065</td><td>14.414</td></tr><tr><td>16</td><td>Mineralische Abfälle (Hochbau)</td><td>255.424</td><td>193.698</td><td>61.726</td></tr><tr><td>17</td><td>Verbrennungsrückstände</td><td>51.303</td><td>11.345</td><td>39.958</td></tr><tr><td>18</td><td>Mineralische Abfälle (Tiefbau)</td><td>121.723</td><td>118.017</td><td>3.706</td></tr><tr><td>19</td><td>Abfälle aus der Abfallbehandlung</td><td>214.571</td><td>105.082</td><td>109.489</td></tr><tr><td colSpan="2">Summe</td><td>1.006.665</td><td>608.952</td><td>397.713</td></tr></tbody></table>
+<table><tbody><tr><td rowSpan="3">Lfd.-Nr.</td><td rowSpan="3">Abfallkategorie</td><td colSpan="3">Aufkommen \[t\]</td></tr><tr><td rowSpan="2">Gesamt</td><td colSpan="2">davon</td></tr><tr><td>Beseitigung</td><td>Verwertung</td></tr><tr><td>1</td><td>Lösemittel</td><td>65.754</td><td>46.549</td><td>19.204</td></tr><tr><td>2</td><td>Anorganische Abfälle</td><td>6.066</td><td>4.113</td><td>1.953</td></tr><tr><td>3</td><td>Altöle</td><td>26.665</td><td>10.415</td><td>16.250</td></tr><tr><td>4</td><td>Chemische Abfälle</td><td>59.764</td><td>51.227</td><td>8.537</td></tr><tr><td>5</td><td>Schlämme von Industrieabwässern</td><td>62.760</td><td>45.459</td><td>17.301</td></tr><tr><td>6</td><td>Schlämme aus der Abfallbehandlung</td><td>9.216</td><td>9.175</td><td>41</td></tr><tr><td>7</td><td>Medizinische Abfälle</td><td>359</td><td>359</td><td>-</td></tr><tr><td>8</td><td>Altglas</td><td>18</td><td>18</td><td>-</td></tr><tr><td>9</td><td>Altholz</td><td>66.326</td><td>380</td><td>65.946</td></tr><tr><td>10</td><td>PCB-haltige Abfälle</td><td>74</td><td>74</td><td>-</td></tr><tr><td>11</td><td>Elektro- und Elektronik-Altgeräte</td><td>17.419</td><td>256</td><td>17.162</td></tr><tr><td>12</td><td>Altfahrzeuge</td><td>7.881</td><td>-</td><td>7.881</td></tr><tr><td>13</td><td>Batterien</td><td>12.008</td><td>39</td><td>11.969</td></tr><tr><td>14</td><td>Gemischte und sonstige Abfälle</td><td>4.855</td><td>2.681</td><td>2.174</td></tr><tr><td>15</td><td>Sortierrückstände</td><td>24.479</td><td>10.065</td><td>14.414</td></tr><tr><td>16</td><td>Mineralische Abfälle (Hochbau)</td><td>255.424</td><td>193.698</td><td>61.726</td></tr><tr><td>17</td><td>Verbrennungsrückstände</td><td>51.303</td><td>11.345</td><td>39.958</td></tr><tr><td>18</td><td>Mineralische Abfälle (Tiefbau)</td><td>121.723</td><td>118.017</td><td>3.706</td></tr><tr><td>19</td><td>Abfälle aus der Abfallbehandlung</td><td>214.571</td><td>105.082</td><td>109.489</td></tr><tr><td colSpan="2">Summe</td><td>1.006.665</td><td>608.952</td><td>397.713</td></tr></tbody></table>
 
 - „-“: Es wurde keine Menge festgestellt.
 
@@ -715,7 +717,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Die Anteile der Abfallmengen der Kategorien Lösemittel, Chemische Abfälle, Schlämme von Industrieabwässern sowie Altholz an der Gesamtmenge beliefen sich in den Jahren 2010 bis 2019 pro Kategorie und Jahr zwischen circa 6 Prozent und 8 Prozent. Der Anteil der Kategorie Verbrennungsrückstände lag in der Größenordnung von 5 Prozent.
 
-- [Säulendiagramm mit dem Aufkommen von gefährlichen Abfällen im Land Brandenburg nach Kategorien in den Jahren 2010 bis 2019:  2010: 17 Prozent Abfälle aus der Abfallbehandlung, 26 Prozent Mineralische Abfälle (Hochbau), 21 Prozent Mineralische Abfälle (Tiefbau), 6 Prozent Altholz, 5 Prozent Lösemittel, 5 Prozent Schlämme von Industrieabwässern, 6 Prozent Chemische Abfälle, 4 Prozent Verbrennungsrückstände, 2 Prozent Altöle und 8 Prozent sonstige Abfälle;  2019: 21 Prozent Abfälle aus der Abfallbehandlung, 25 Prozent Mineralische Abfälle (Hochbau), 12 Prozent Mineralische Abfälle (Tiefbau), 7 Prozent Altholz, 7 Prozent Lösemittel, 6 Prozent Schlämme von Industrieabwässern, 6 Prozent Chemische Abfälle, 5 Prozent Verbrennungsrückstände, 3 Prozent Altöle und 8 Prozent sonstige Abfälle (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_4.png" alt="Säulendiagramm mit dem Aufkommen von gefährlichen Abfällen im Land Brandenburg nach Kategorien in den Jahren 2010 bis 2019:  2010: 17 Prozent Abfälle aus der Abfallbehandlung, 26 Prozent Mineralische Abfälle (Hochbau), 21 Prozent Mineralische Abfälle (Tiefbau), 6 Prozent Altholz, 5 Prozent Lösemittel, 5 Prozent Schlämme von Industrieabwässern, 6 Prozent Chemische Abfälle, 4 Prozent Verbrennungsrückstände, 2 Prozent Altöle und 8 Prozent sonstige Abfälle;  2019: 21 Prozent Abfälle aus der Abfallbehandlung, 25 Prozent Mineralische Abfälle (Hochbau), 12 Prozent Mineralische Abfälle (Tiefbau), 7 Prozent Altholz, 7 Prozent Lösemittel, 6 Prozent Schlämme von Industrieabwässern, 6 Prozent Chemische Abfälle, 5 Prozent Verbrennungsrückstände, 3 Prozent Altöle und 8 Prozent sonstige Abfälle" />
+
 
 - Abbildung 4-4: Aufkommen von gefährlichen Abfällen im Land Brandenburg nach Kategorien in den Jahren 2010 bis 2019
 
@@ -745,7 +748,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Abfälle der Kategorie Lösemittel stellten im Jahr 2019 rund 7 Prozent aller angefallenen gefährlichen Abfälle. Ausgehend von rund 45.000 t in 2010 stieg das Aufkommen der der Kategorie Lösemittel zuzuordnenden Abfälle bis 2013 auf circa 59.000 t an. Dieses Niveau hielt sich bis zum Jahr 2015. Das Aufkommen stieg im Jahr 2016 abermals um etwa 8.000 t an und änderte sich in den Folgejahren nur leicht. Im Jahr 2019 betrug es etwa 65.750 t (vergleiche Abbildung 4-5).
 
-- Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Lösemittel in den Jahren 2010 bis 2019: 2010 sind 39 Tausend Tonnen in die Beseitigung und 7 Tausend Tonnen in die Verwertung gegangen; 2019 sind 47 Tausend Tonnen in die Beseitigung und 19 Tausend Tonnen in die Verwertung gegangen. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_5.png" alt="Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Lösemittel in den Jahren 2010 bis 2019: 2010 sind 39 Tausend Tonnen in die Beseitigung und 7 Tausend Tonnen in die Verwertung gegangen; 2019 sind 47 Tausend Tonnen in die Beseitigung und 19 Tausend Tonnen in die Verwertung gegangen." />
+
 
 - Abbildung 4-5: Entwicklung des Abfallaufkommens der Kategorie Lösemittel in den Jahren 2010 bis 2019
 
@@ -765,19 +769,21 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Zwischen circa 56 Prozent und 69 Prozent der im Land Brandenburg angefallenen Abfälle der Kategorie Lösemittel wurden auch im Land Brandenburg entsorgt. Lösemittelabfälle wurden weit überwiegend einer Verbrennung (Beseitigungsverfahren D 10) zugeführt oder als Brennstoff oder als andere Mittel der Energieerzeugung (Verwertungsverfahren R 1) verwendet. Die den Vorbehandlungsverfahren (Beseitigungsverfahren D 13 und D 14) zugeführten sowie über Zwischenlager (Beseitigungsverfahren D 15) entsorgten Mengen wurden final ebenfalls verbrannt. Der Anteil der einer Verbrennung oder energetischen Nutzung zugeführten Lösemittelabfälle belief sich im Betrachtungszeitraum jährlich auf mehr als 90 Prozent.
 
-- Säulendiagramm mit der Verteilung der Abfälle der Kategorie Lösemittel im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 42 Prozent Abfälle in Brandenburg und 29 Prozent Abfälle außerhalb Brandenburgs beseitigt und 15,6 Prozent Abfälle in Brandenburg und 13,1 Prozent Abfälle außerhalb Brandenburgs verwertet. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_6.png" alt="Säulendiagramm mit der Verteilung der Abfälle der Kategorie Lösemittel im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 42 Prozent Abfälle in Brandenburg und 29 Prozent Abfälle außerhalb Brandenburgs beseitigt und 15,6 Prozent Abfälle in Brandenburg und 13,1 Prozent Abfälle außerhalb Brandenburgs verwertet." />
+
 
 - Abbildung 4-6: Verteilung der Abfälle der Kategorie Lösemittel im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren
 
 - Rückgewinnung und stoffliche Verwertung von Lösemitteln haben bisher nur eine untergeordnete Bedeutung.
 
-- Die Situation für die im Land Brandenburg entsorgten Mengen der Kategorie Lösemittel war im Jahr 2019 wie folgt. Die Abfallmenge betrug rund 37.800 t beziehungsweise rund 58 Prozent der Gesamtmenge der Kategorie. Die einem Beseitigungsverfahren nach Anhang 1 KrWG \25\] zugeführten Mengen dieser Abfälle betrugen rund 26.200 t für das Beseitigungsverfahren Verbrennung (D 10) und etwa 1.200 t für die vorläufigen Beseitigungsverfahren (D 13 bis D 15). Circa 10.100 t wurden energetisch verwertet (Verfahren R 1), 120 t Lösemittel wurden der Rückgewinnung und Regenerierung von Lösemitteln zugeführt (Verfahren R 2), 280 t wurden in Vorbehandlungsanlagen (Verfahren R 12) beziehungsweise Zwischenlagern (Verfahren R 13) mit anschließender Verwertung entsorgt.
+- Die Situation für die im Land Brandenburg entsorgten Mengen der Kategorie Lösemittel war im Jahr 2019 wie folgt. Die Abfallmenge betrug rund 37.800 t beziehungsweise rund 58 Prozent der Gesamtmenge der Kategorie. Die einem Beseitigungsverfahren nach Anhang 1 KrWG \[25\] zugeführten Mengen dieser Abfälle betrugen rund 26.200 t für das Beseitigungsverfahren Verbrennung (D 10) und etwa 1.200 t für die vorläufigen Beseitigungsverfahren (D 13 bis D 15). Circa 10.100 t wurden energetisch verwertet (Verfahren R 1), 120 t Lösemittel wurden der Rückgewinnung und Regenerierung von Lösemitteln zugeführt (Verfahren R 2), 280 t wurden in Vorbehandlungsanlagen (Verfahren R 12) beziehungsweise Zwischenlagern (Verfahren R 13) mit anschließender Verwertung entsorgt.
 
 ## 4\.8.2 Anorganische Abfälle
 
 - Auf die Kategorie Anorganische Abfälle entfiel im Jahr 2019 ein Anteil von rund 1 Prozent des Gesamtaufkommens gefährlicher Abfälle. Das Abfallaufkommen in der Kategorie Anorganische Abfälle war im Betrachtungszeitraum von einem starken Rückgang in den Bereichen Freiwillige Rücknahme und Metallurgie geprägt (vergleiche Abbildung 4-7). Nach einem hohen Anfangswert von 12.500 t im Jahr 2010 hielten sich die Abfallmengen in den Jahren 2012 bis 2015 auf einem Niveau von rund 10.000 t und verringerten sich im Jahr 2016 gegenüber 2015 um rund 30 Prozent auf 7.500 t. Bis 2019 verringerten sich die Abfallmengen weiter auf 6.100 t.
 
-- [Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Anorganische Abfälle in den Jahren 2010 bis 2019: 2010 sind 5 Tausend Tonnen in die Beseitigung und 7,5 Tausend Tonnen in die Verwertung gegangen; 2019 sind 4,1 Tausend Tonnen in die Beseitigung und 2 Tausend Tonnen in die Verwertung gegangen (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_7.png" alt="Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Anorganische Abfälle in den Jahren 2010 bis 2019: 2010 sind 5 Tausend Tonnen in die Beseitigung und 7,5 Tausend Tonnen in die Verwertung gegangen; 2019 sind 4,1 Tausend Tonnen in die Beseitigung und 2 Tausend Tonnen in die Verwertung gegangen" />
+
 
 - Abbildung 4-7: Entwicklung des Abfallaufkommens der Kategorie Anorganische Abfälle in den Jahren 2010 bis 2019
 
@@ -799,13 +805,15 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Die Abfälle der Kategorie Anorganische Abfälle wurden mit einem Anteil in Höhe von 43 Prozent zum größten Teil in chemisch-physikalischen Behandlungsanlagen nach dem Beseitigungsverfahren D 9 entsorgt.
 
-- Säulendiagramm mit der Verteilung der Abfälle der Kategorie Anorganische Abfälle im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 21 Prozent Abfälle in Brandenburg und 48,02 Prozent Abfälle außerhalb Brandenburgs beseitigt und circa 4,6 Prozent Abfälle in Brandenburg und 27,9 Prozent Abfälle außerhalb Brandenburgs verwertet. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_8.png" alt="Säulendiagramm mit der Verteilung der Abfälle der Kategorie Anorganische Abfälle im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 21 Prozent Abfälle in Brandenburg und 48,02 Prozent Abfälle außerhalb Brandenburgs beseitigt und circa 4,6 Prozent Abfälle in Brandenburg und 27,9 Prozent Abfälle außerhalb Brandenburgs verwertet." />
+
 
 - Abbildung 4-8: Verteilung der Abfälle der Kategorie Anorganische Abfälle im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren
 
 - Daneben wurden die im Rahmen der freiwilligen Rücknahme gesammelten Abfälle zur Regenerierung von Säuren und Basen (Verwertungsverfahren R 6) genutzt. Die diesem Verfahren zugeführten Mengen nahmen mit den Jahren kontinuierlich von rund 5.100 t in 2010 auf etwas weniger als 600 t in 2019 ab. Neben der Entsorgung in chemisch-physikalischen Behandlungsanlagen (Beseitigungsverfahren D 9) wurden die in der Metallurgie erzeugten anorganischen Abfälle auch zum Recycling und zur Rückgewinnung von anorganischen Stoffen (Verwertungsverfahren R 5) eingesetzt. Diese Mengen verringerten sich jedoch von 1.500 t in 2010 auf 900 t in 2019. Ab dem Jahr 2017 kam es zu einer fortschreitenden Verschiebung der Verteilung der entsorgten Mengen zu Lasten der Verwertungs- und zu Gunsten der Beseitigungsverfahren (vergleiche Abbildung 4-9).
 
-- Gruppiertes Säulen- und Liniendiagramm mit der Änderung der Anteile der Verwertungs- und Beseitigungsverfahren zugeführten Abfälle und Verringerung des Aufkommens von Abfällen der Kategorie Anorganische Abfälle in den Jahren 2010 bis 2019:  2010: 12.504 Tonnen, wovon 40 Prozent beseitigt und 60 Prozent verwertet wurden;  2019: 6.066 Tonnen, wovon 68 Prozent beseitigt und 32 Prozent verwertet wurden (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abbildung_204-9.png" alt="Gruppiertes Säulen- und Liniendiagramm mit der Änderung der Anteile der Verwertungs- und Beseitigungsverfahren zugeführten Abfälle und Verringerung des Aufkommens von Abfällen der Kategorie Anorganische Abfälle in den Jahren 2010 bis 2019:  2010: 12.504 Tonnen, wovon 40 Prozent beseitigt und 60 Prozent verwertet wurden;  2019: 6.066 Tonnen, wovon 68 Prozent beseitigt und 32 Prozent verwertet wurden" />
+
 
 - Abbildung 4-9: Änderung der Anteile der den R- und D-Verfahren zugeführten Abfälle und Verringerung des Aufkommens von Abfällen der Kategorie Anorganische Abfälle in den Jahren 2010 bis 2019
 
@@ -817,13 +825,14 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Abfälle der Kategorie Altöle stellten im Jahr 2019 rund 3 Prozent des Aufkommens gefährlicher Abfälle. Die jährlich anfallenden Abfallmengen in der Kategorie Altöle lagen in den Jahren 2010 bis 2019 in der Größenordnung von rund 23.000 t bis 28.000 t. In 2019 betrug das Abfallaufkommen in dieser Kategorie 26.700 t.
 
-- Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Altöle in den Jahren 2010 bis 2019: 2010 sind 8,5 Tausend Tonnen in die Beseitigung und 14,3 Tausend Tonnen in die Verwertung gegangen; 2019 sind 10,4 Tausend Tonnen in die Beseitigung und 16,3 Tausend Tonnen in die Verwertung gegangen. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_10.png" alt="Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Altöle in den Jahren 2010 bis 2019: 2010 sind 8,5 Tausend Tonnen in die Beseitigung und 14,3 Tausend Tonnen in die Verwertung gegangen; 2019 sind 10,4 Tausend Tonnen in die Beseitigung und 16,3 Tausend Tonnen in die Verwertung gegangen." />
+
 
 - Abbildung 4-10: Entwicklung des Abfallaufkommens der Kategorie Altöle in den Jahren 2010 bis 2019
 
 - Die im Jahr 2019 der Kategorie Altöle zuzuordnende angefallene Abfallmenge setzt sich hauptsächlich aus den vier in Tabelle 4-6 bezeichneten Abfallarten zusammen.
 
-- Tabelle 4-6: Anteile der Abfallarten nach AVV \40\] am Aufkommen von Abfällen der Kategorie Altöle im Jahr 2019
+- Tabelle 4-6: Anteile der Abfallarten nach AVV \[40\] am Aufkommen von Abfällen der Kategorie Altöle im Jahr 2019
 
 |  |  |  |
 | --- | --- | --- |
@@ -839,11 +848,12 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Die Altöle der Sammelkategorie 1 wurden nahezu vollständig verwertet. Dabei erfolgte die Entsorgung dieser Abfälle zunächst überwiegend in in den Ländern Brandenburg, Berlin, Sachsen und Mecklenburg-Vorpommern gelegenen Zwischenlagern. Diese führten zu einem Teil die Abfälle einer Anlage zur erneuten Ölraffination zu oder gaben sie zwecks weiterer Mengenbündelung an andere Zwischenlager ab. Deshalb wurden lediglich 24 Prozent der Altöle der Sammelkategorie 1, die im Land Brandenburg angefallen sind, direkt entsprechend der erneuten Ölraffination oder anderen Wiederverwendungen von Öl (Verwertungsverfahren R 9) verwertet.
 
-- [Balkendiagramm der Beseitigungs- und Verwertungsmengen von Abfällen der Kategorie Altöle in 2019: Altöle der Sammelkategorie 1 der Altölverordnung mit 100 Tonnen Abfälle zur Beseitigung und 15.871 Tonnen zur Verwertung, halogenfreie Bearbeitungsemulsionen und -lösungen mit 8.135 Tonnen Abfälle zur Beseitigung, ölhaltige Metallschlämme (Schleif-, Hon- und Läppschlämme) mit 671 Tonnen Abfälle zur Beseitigung und 329 Tonnen zur Verwertung und Bodenschlämme aus Tanks mit 808 Tonnen Abfälle zur Beseitigung und andere Abfallarten mit 702 Tonnen Abfälle zur Beseitigung und 50 Tonnen zur Verwertung (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_11.png" alt="Balkendiagramm der Beseitigungs- und Verwertungsmengen von Abfällen der Kategorie Altöle in 2019: Altöle der Sammelkategorie 1 der Altölverordnung mit 100 Tonnen Abfälle zur Beseitigung und 15.871 Tonnen zur Verwertung, halogenfreie Bearbeitungsemulsionen und -lösungen mit 8.135 Tonnen Abfälle zur Beseitigung, ölhaltige Metallschlämme (Schleif-, Hon- und Läppschlämme) mit 671 Tonnen Abfälle zur Beseitigung und 329 Tonnen zur Verwertung und Bodenschlämme aus Tanks mit 808 Tonnen Abfälle zur Beseitigung und andere Abfallarten mit 702 Tonnen Abfälle zur Beseitigung und 50 Tonnen zur Verwertung" />
+
 
 - Abbildung 4-11: Beseitigungs- und Verwertungsmengen von Abfällen der Kategorie Altöle in 2019
 
-- Der mit rund einem Drittel größte Mengenanteil der Abfälle der Kategorie Altöle wurde mittels Sammelentsorgung entsprechend § 9 NachwV \42\] entsorgt. Das bedeutet, dass diese Abfälle bei Erzeugern von Kleinmengen von weniger als 20 t je AVV-Schlüssel und Jahr anfielen. Die Mengenanteile aus den Bereichen Wasserversorgung/Abwasser- und Abfallentsorgung, Maschinenbau, Chemische Industrie und Dienstleistungen waren jeweils geringer (vergleiche Tabelle 4-7).
+- Der mit rund einem Drittel größte Mengenanteil der Abfälle der Kategorie Altöle wurde mittels Sammelentsorgung entsprechend § 9 NachwV \[42\] entsorgt. Das bedeutet, dass diese Abfälle bei Erzeugern von Kleinmengen von weniger als 20 t je AVV-Schlüssel und Jahr anfielen. Die Mengenanteile aus den Bereichen Wasserversorgung/Abwasser- und Abfallentsorgung, Maschinenbau, Chemische Industrie und Dienstleistungen waren jeweils geringer (vergleiche Tabelle 4-7).
 
 - Tabelle 4-7: Anteile der Wirtschaftszweige am Aufkommen von Abfällen der Kategorie Altöle im Jahr 2019
 
@@ -861,11 +871,12 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Das Mengenaufkommen von Abfällen dieser Kategorie, die auch im Land Brandenburg entsorgt wurden, beträgt für das Jahr 2019 rund 12.850 t. Das waren rund 48 Prozent der Gesamtmenge von Abfällen dieser Kategorie.
 
-- [Säulendiagramm mit der Verteilung der Abfälle der Kategorie Altöle im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 34 Prozent Abfälle in Brandenburg und 6 Prozent Abfälle außerhalb Brandenburgs beseitigt und circa 15,02 Prozent Abfälle in Brandenburg und 46,3 Prozent Abfälle außerhalb Brandenburgs verwertet. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_12.png" alt="Säulendiagramm mit der Verteilung der Abfälle der Kategorie Altöle im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 34 Prozent Abfälle in Brandenburg und 6 Prozent Abfälle außerhalb Brandenburgs beseitigt und circa 15,02 Prozent Abfälle in Brandenburg und 46,3 Prozent Abfälle außerhalb Brandenburgs verwertet." />
+
 
 - Abbildung 4-12: Verteilung der Abfälle der Kategorie Altöle im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren
 
-- Davon wurden rund 8.900 t einem Beseitigungsverfahren nach Anlage 1 KrWG \25\] zugeführt. Es entfielen circa 5.800 t Abfälle auf die chemisch-physikalische Behandlung (Verfahren D 9) sowie rund 1.400 t auf die Verbrennung (Verfahren D 10). Rund 1.500 t dieser Abfälle wurden in Vorbehandlungsanlagen (Verfahren D 13, D 14) und 230 t in Zwischenlagern (Verfahren D 15) entsorgt. Circa 4.000 t wurden Verwertungsverfahren, insbesondere dem Vorbehandlungsverfahren R 12, zugeführt.
+- Davon wurden rund 8.900 t einem Beseitigungsverfahren nach Anlage 1 KrWG \[25\] zugeführt. Es entfielen circa 5.800 t Abfälle auf die chemisch-physikalische Behandlung (Verfahren D 9) sowie rund 1.400 t auf die Verbrennung (Verfahren D 10). Rund 1.500 t dieser Abfälle wurden in Vorbehandlungsanlagen (Verfahren D 13, D 14) und 230 t in Zwischenlagern (Verfahren D 15) entsorgt. Circa 4.000 t wurden Verwertungsverfahren, insbesondere dem Vorbehandlungsverfahren R 12, zugeführt.
 
 ## 4\.8.4 Chemische Abfälle
 
@@ -880,11 +891,12 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - mit Zuwächsen zwischen 1.100 t/a und rund 1.800 t/a im Zeitraum zwischen 2010 bis 2019. Diese Zuwächse wurden teilweise durch Verringerung der Abfallmengen anderer Abfallarten kompensiert.
 
-- [Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Chemische Abfälle in den Jahren 2010 bis 2019: 2010 sind 46 Tausend Tonnen in die Beseitigung und 5 Tausend Tonnen in die Verwertung gegangen; 2019 sind 51 Tausend Tonnen in die Beseitigung und 9 Tausend Tonnen in die Verwertung gegangen. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_13.png" alt="Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Chemische Abfälle in den Jahren 2010 bis 2019: 2010 sind 46 Tausend Tonnen in die Beseitigung und 5 Tausend Tonnen in die Verwertung gegangen; 2019 sind 51 Tausend Tonnen in die Beseitigung und 9 Tausend Tonnen in die Verwertung gegangen." />
+
 
 - Abbildung 4-13: Entwicklung des Abfallaufkommens der Kategorie Chemische Abfälle in den Jahren 2010 bis 2019
 
-- Der größte Anteil der Abfälle entfiel im Jahr 2019 mit circa 27 Prozent auf die chemische Industrie. Der zweitgrößte Anteil betrug rund 25 Prozent und wurde mittels Sammelentsorgung nach § 9 NachwV \42\] erfasst. Darauf folgte der Bereich Wasserversorgung/Abwasser- und Abfallentsorgung mit rund 20 Prozent sowie der Bereich Metallurgie und der Dienstleistungssektor mit jeweils circa 6 Prozent. Die übrigen Anteile entfielen auf eine Reihe verschiedener anderer Wirtschaftszweige.
+- Der größte Anteil der Abfälle entfiel im Jahr 2019 mit circa 27 Prozent auf die chemische Industrie. Der zweitgrößte Anteil betrug rund 25 Prozent und wurde mittels Sammelentsorgung nach § 9 NachwV \[42\] erfasst. Darauf folgte der Bereich Wasserversorgung/Abwasser- und Abfallentsorgung mit rund 20 Prozent sowie der Bereich Metallurgie und der Dienstleistungssektor mit jeweils circa 6 Prozent. Die übrigen Anteile entfielen auf eine Reihe verschiedener anderer Wirtschaftszweige.
 
 - Tabelle 4-8: Anteile der Wirtschaftszweige am Aufkommen von Abfällen der Kategorie Chemische Abfälle im Jahr 2019
 
@@ -902,7 +914,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Die Abfälle der Kategorie Chemische Abfälle wurden einer Vielzahl von Entsorgungsverfahren zugeführt. Mit etwa 35 Prozent des Gesamtaufkommens entfiel in 2019 der größte Anteil auf die chemisch-physikalische Behandlung (Beseitigungsverfahren D 9), gefolgt von der Sonderabfallverbrennung (Beseitigungsverfahren D 10) mit 27 Prozent und dem Vorbehandlungsverfahren (Beseitigungsverfahren D 13) mit 18 Prozent.
 
-- [Säulendiagramm mit der Verteilung der Abfälle der Kategorie Chemische Abfälle im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 54 Prozent Abfälle in Brandenburg und 31,01 Prozent Abfälle außerhalb Brandenburgs beseitigt und 4,1 Prozent Abfälle in Brandenburg und 9,4 Prozent Abfälle außerhalb Brandenburgs verwertet. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_14.png" alt="Säulendiagramm mit der Verteilung der Abfälle der Kategorie Chemische Abfälle im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 54 Prozent Abfälle in Brandenburg und 31,01 Prozent Abfälle außerhalb Brandenburgs beseitigt und 4,1 Prozent Abfälle in Brandenburg und 9,4 Prozent Abfälle außerhalb Brandenburgs verwertet." />
+
 
 - Abbildung 4-14: Verteilung der Abfälle der Kategorie Chemische Abfälle im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren
 
@@ -912,7 +925,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Im Jahr 2019 betrug der Anteil der Abfälle dieser Kategorie rund 6 Prozent am Gesamtaufkommen gefährlicher Abfälle. Vom Ausgangswert im Jahr 2010 in Höhe von 47.000 t stieg das Aufkommen in einem zyklischen Verlauf bis zum Jahr 2018 um circa 25.000 t auf 72.500 t an und verringerte sich in 2019 gegenüber dem Vorjahr um etwa 10.000 t (vergleiche Abbildung 4-15).
 
-- Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Schlämme von Industrieabwässern in den Jahren 2010 bis 2019: 2010 sind 45 Tausend Tonnen in die Beseitigung und 2 Tausend Tonnen in die Verwertung gegangen; 2019 sind 45 Tausend Tonnen in die Beseitigung und 17 Tausend Tonnen in die Verwertung gegangen. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_15.png" alt="Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Schlämme von Industrieabwässern in den Jahren 2010 bis 2019: 2010 sind 45 Tausend Tonnen in die Beseitigung und 2 Tausend Tonnen in die Verwertung gegangen; 2019 sind 45 Tausend Tonnen in die Beseitigung und 17 Tausend Tonnen in die Verwertung gegangen." />
+
 
 - Abbildung 4-15: Entwicklung des Abfallaufkommens der Kategorie Schlämme von Industrieabwässern in den Jahren 2010 bis 2019
 
@@ -930,7 +944,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Beginnend mit dem Jahr 2017 wurden Abfälle dieser Kategorie in erheblich größerem Umfang Verwertungsverfahren, insbesondere dem Austausch von Abfällen, zugeführt, um sie einem der in R 1 bis R 11 aufgeführten Verfahren zu unterziehen (vorbereitendes Verwertungsverfahren R 12) und dem Recycling und der Rückgewinnung von anderen anorganischen Stoffen (Verwertungsverfahren R 5).
 
-- Säulendiagramm mit der Verteilung der Abfälle der Kategorie Schlämme von Industrieabwässern im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 20 Prozent Abfälle in Brandenburg und 52,5 Prozent Abfälle außerhalb Brandenburgs beseitigt und 27 Prozent Abfälle außerhalb Brandenburgs verwertet. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_16.png" alt="Säulendiagramm mit der Verteilung der Abfälle der Kategorie Schlämme von Industrieabwässern im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 20 Prozent Abfälle in Brandenburg und 52,5 Prozent Abfälle außerhalb Brandenburgs beseitigt und 27 Prozent Abfälle außerhalb Brandenburgs verwertet." />
+
 
 - Abbildung 4-16: Verteilung der Abfälle der Kategorie Schlämme von Industrieabwässern im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren
 
@@ -940,7 +955,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Nach einem volatilen Verlauf in den Jahren 2010 bis 2013 mit einem teilweise stärkeren Aufkommen entwickelten sich die Abfallmengen der Kategorie Schlämme aus der Abfallbehandlung ab dem Jahr 2014 rückläufig. Die angefallene Abfallmenge verringerte sich seitdem kontinuierlich auf 9.200 t im Jahr 2019. Das entspricht einer Verringerung gegenüber dem Maximalwert in 2021 um 57 Prozent. Im Jahr 2019 entfiel auf die Abfälle dieser Kategorie ein Anteil in Höhe von 1 Prozent der Gesamtmenge gefährlicher Abfälle.
 
-- Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Schlämme aus der Abfallbehandlung in den Jahren 2010 bis 2019: 2010 sind 14,4 Tausend Tonnen in die Beseitigung und 0,37 Tausend Tonnen in die Verwertung gegangen;  2019 sind 9,2 Tausend Tonnen in die Beseitigung und 0,04 Tausend Tonnen in die Verwertung gegangen. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_17.png" alt="Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Schlämme aus der Abfallbehandlung in den Jahren 2010 bis 2019: 2010 sind 14,4 Tausend Tonnen in die Beseitigung und 0,37 Tausend Tonnen in die Verwertung gegangen;  2019 sind 9,2 Tausend Tonnen in die Beseitigung und 0,04 Tausend Tonnen in die Verwertung gegangen." />
+
 
 - Abbildung 4-17: Entwicklung des Abfallaufkommens der Kategorie Schlämme aus der Abfallbehandlung in den Jahren 2010 bis 2019
 
@@ -955,7 +971,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Der größte Teil der Abfälle stammt aus den Sickerwassererfassungssystemen der Deponien (AVV-Schlüssel 190702\*). Der zweitgrößte Teil dieser Abfälle fiel bei der chemisch-physikalischen Behandlung von Abfällen an (AVV-Schlüssel 190205\*), gefolgt von Abfällen des AVV-Schlüssels 190208\*.
 
-- Säulendiagramm mit den Anteilen der der Kategorie Schlämme aus der Abfallbehandlung zugeordneten Abfallarten in den Jahren 2010 bis 2019 nach Mengenaufkommen: 2010: 11 Tausend Tonnen Deponiesickerwasser, das gefährliche Stoffe enthält; 4,0 Tausend Tonnen Schlämme aus der physikalisch-chemischen Behandlung, die gefährliche Stoffe enthalten; 0,1 Tausend Tonnen flüssige brennbare Abfälle, die gefährliche Stoffe enthalten; 0,2 Tausend Tonnen sonstige Abfälle, die gefährliche Stoffe enthalten, und Schlämme aus der betriebseigenen Abwasserbehandlung, die gefährliche Stoffe enthalten;  2019: 6 Tausend Tonnen Deponiesickerwasser, das gefährliche Stoffe enthält; 2,4 Tausend Tonnen Schlämme aus der physikalisch-chemischen Behandlung, die gefährliche Stoffe enthalten; 0,6 Tausend Tonnen flüssige brennbare Abfälle, die gefährliche Stoffe enthalten; 0,1 Tausend Tonnen sonstige Abfälle, die gefährliche Stoffe enthalten, und Schlämme aus der betriebseigenen Abwasserbehandlung, die gefährliche Stoffe enthalten (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_18.png" alt="Säulendiagramm mit den Anteilen der der Kategorie Schlämme aus der Abfallbehandlung zugeordneten Abfallarten in den Jahren 2010 bis 2019 nach Mengenaufkommen: 2010: 11 Tausend Tonnen Deponiesickerwasser, das gefährliche Stoffe enthält; 4,0 Tausend Tonnen Schlämme aus der physikalisch-chemischen Behandlung, die gefährliche Stoffe enthalten; 0,1 Tausend Tonnen flüssige brennbare Abfälle, die gefährliche Stoffe enthalten; 0,2 Tausend Tonnen sonstige Abfälle, die gefährliche Stoffe enthalten, und Schlämme aus der betriebseigenen Abwasserbehandlung, die gefährliche Stoffe enthalten;  2019: 6 Tausend Tonnen Deponiesickerwasser, das gefährliche Stoffe enthält; 2,4 Tausend Tonnen Schlämme aus der physikalisch-chemischen Behandlung, die gefährliche Stoffe enthalten; 0,6 Tausend Tonnen flüssige brennbare Abfälle, die gefährliche Stoffe enthalten; 0,1 Tausend Tonnen sonstige Abfälle, die gefährliche Stoffe enthalten, und Schlämme aus der betriebseigenen Abwasserbehandlung, die gefährliche Stoffe enthalten" />
+
 
 - Abbildung 4-18: Anteile der der Kategorie Schlämme aus der Abfallbehandlung zugeordneten Abfallarten in den Jahren 2010 bis 2019 nach Mengenaufkommen
 
@@ -971,7 +988,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Deponiesickerwasser wurde ausschließlich in chemisch-physikalische Behandlungsanlagen nach dem Beseitigungsverfahren D 9 entsorgt. Die Entsorgung der übrigen Mengen erfolgte nach verschiedenen anderen Entsorgungsverfahren (vergleiche Abbildung 4-19). Die genutzten Entsorgungsanlagen waren insbesondere in den Ländern Sachsen-Anhalt und Berlin gelegen. 9 Prozent der Abfallmenge wurden im Land Brandenburg entsorgt.
 
-- Säulendiagramm mit der Verteilung der Abfälle der Kategorie Schlämme aus der Abfallbehandlung im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 9 Prozent Abfälle in Brandenburg und 91,1 Prozent Abfälle außerhalb Brandenburgs beseitigt und 0,4 Prozent Abfälle in Brandenburg verwertet. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_19.png" alt="Säulendiagramm mit der Verteilung der Abfälle der Kategorie Schlämme aus der Abfallbehandlung im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 9 Prozent Abfälle in Brandenburg und 91,1 Prozent Abfälle außerhalb Brandenburgs beseitigt und 0,4 Prozent Abfälle in Brandenburg verwertet." />
+
 
 - Abbildung 4-19: Verteilung der Abfälle der Kategorie Schlämme aus der Abfallbehandlung im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren
 
@@ -979,13 +997,15 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Im Zeitraum von 2010 bis 2019 stieg das Aufkommen an Abfällen der Kategorie Medizinische Abfälle von 241 t auf 359 t (vergleiche Abbildung 4-20). In den Jahren 2017 bis 2019 änderte sich das Aufkommen kaum noch. Im Jahr 2019 entsprach die Menge dieser Abfälle einem Anteil von 0,04 Prozent an der Gesamtmenge der angefallenen gefährlichen Abfälle.
 
-- Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Medizinische Abfälle in den Jahren 2010 bis 2019:  2010 sind 241 Tonnen und  2019 sind 359 Tonnen in die Beseitigung gegangen. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_20.png" alt="Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Medizinische Abfälle in den Jahren 2010 bis 2019:  2010 sind 241 Tonnen und  2019 sind 359 Tonnen in die Beseitigung gegangen." />
+
 
 - Abbildung 4-20: Entwicklung des Abfallaufkommens der Kategorie Medizinische Abfälle in den Jahren 2010 bis 2019
 
 - Die Abfälle dieser Kategorie wurden überwiegend über ein im Bundesland Berlin gelegenes Zwischenlager nach dem Beseitigungsverfahren D 15 entsorgt. Ein Teil der Abfälle wurde direkt der Sonderabfallverbrennung (Beseitigungsverfahren D 10) zugeführt.
 
-- Säulendiagramm mit der Verteilung der Abfälle der Kategorie Schlämme aus der Abfallbehandlung im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 4 Prozent Abfälle in Brandenburg und 96 Prozent Abfälle außerhalb Brandenburgs beseitigt. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_21.png" alt="Säulendiagramm mit der Verteilung der Abfälle der Kategorie Schlämme aus der Abfallbehandlung im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 4 Prozent Abfälle in Brandenburg und 96 Prozent Abfälle außerhalb Brandenburgs beseitigt." />
+
 
 - Abbildung 4-21: Verteilung der Abfälle der Kategorie Schlämme aus der Abfallbehandlung im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren
 
@@ -993,7 +1013,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Das Aufkommen der Abfälle der Kategorie Altglas verringerte sich in den Jahren 2010 bis 2019 bedeutend. Im Jahr 2011 fielen noch mehr als 1.400 t Abfälle dieser Kategorie an. In den Folgejahren nahm die Menge auf 18 t im Jahr 2019 ab. Das entspricht einem Anteil von rund 0,002 Prozent am Gesamtaufkommen gefährlicher Abfälle in diesem Jahr.
 
-- Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Altglas in den Jahren 2010 bis 2019: 2010 sind 390 Tonnen in die Beseitigung und 508 Tonnen in die Verwertung gegangen; 2019 sind 18 Tonnen in die Beseitigung gegangen. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_22.png" alt="Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Altglas in den Jahren 2010 bis 2019: 2010 sind 390 Tonnen in die Beseitigung und 508 Tonnen in die Verwertung gegangen; 2019 sind 18 Tonnen in die Beseitigung gegangen." />
+
 
 - Abbildung 4-22: Entwicklung des Abfallaufkommens der Kategorie Altglas in den Jahren 2010 bis 2019
 
@@ -1008,7 +1029,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Sie werden teilweise mit vorbereitender Behandlung (Beseitigungsverfahren D 13) abschließend unter Tage deponiert (Beseitigungsverfahren D 12).
 
-- Säulendiagramm für die Verteilung der Abfälle der Kategorie Altglas im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 25 Prozent Abfälle in Brandenburg und 75 Prozent Abfälle außerhalb Brandenburgs beseitigt (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_23.png" alt="Säulendiagramm für die Verteilung der Abfälle der Kategorie Altglas im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 25 Prozent Abfälle in Brandenburg und 75 Prozent Abfälle außerhalb Brandenburgs beseitigt" />
+
 
 - Abbildung 4-23: Verteilung der Abfälle der Kategorie Altglas im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren
 
@@ -1016,7 +1038,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Abfälle der Kategorie Altholz zeichnen sich durch ein größeres Mengenaufkommen aus. Im Jahr 2019 betrug der Anteil dieser Abfälle an der Gesamtmenge der angefallenen gefährlichen Abfälle rund 7 Prozent. Beginnend mit einem Aufkommen von 54.200 t im Jahr 2010 stieg die Abfallmenge in den folgenden zwei Jahren auf 72.800 t/a und den Maximalwert in der Dekade von 74.600 t/a. Danach verringerten sich die Altholzmengen bis zum Jahr 2015 wieder auf circa 48.700 t/a. Nach einem erheblichen Anstieg um fast ein Drittel liegt das Aufkommen der Abfälle in der Kategorie Altholz seit 2016 relativ konstant im Bereich von circa 65.000 t/a (vergleiche Abbildung 4-24).
 
-- Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Altholz in den Jahren 2010 bis 2019: 2010 sind 0,2 Tausend Tonnen in die Beseitigung und 54 Tausend Tonnen in die Verwertung gegangen; 2019 sind 0,4 Tausend Tonnen in die Beseitigung und 65,9 Tausend Tonnen in die Verwertung gegangen. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_24.png" alt="Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Altholz in den Jahren 2010 bis 2019: 2010 sind 0,2 Tausend Tonnen in die Beseitigung und 54 Tausend Tonnen in die Verwertung gegangen; 2019 sind 0,4 Tausend Tonnen in die Beseitigung und 65,9 Tausend Tonnen in die Verwertung gegangen." />
+
 
 - Abbildung 4-24: Entwicklung des Abfallaufkommens der Kategorie Altholz in den Jahren 2010 bis 2019
 
@@ -1037,7 +1060,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Rund 86 Prozent der Abfälle der Kategorie Altholz wurden im Land Brandenburg entsorgt (vergleiche Abbildung 4-25).
 
-- Säulendiagramm mit der Verteilung der Abfälle der Kategorie Altholz im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 1 Prozent Abfälle in Brandenburg und 0,04 Prozent Abfälle außerhalb Brandenburgs beseitigt und 86 Prozent Abfälle in Brandenburg und 14 Prozent Abfälle außerhalb Brandenburgs verwertet. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_25.png" alt="Säulendiagramm mit der Verteilung der Abfälle der Kategorie Altholz im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 1 Prozent Abfälle in Brandenburg und 0,04 Prozent Abfälle außerhalb Brandenburgs beseitigt und 86 Prozent Abfälle in Brandenburg und 14 Prozent Abfälle außerhalb Brandenburgs verwertet." />
+
 
 - Abbildung 4-25: Verteilung der Abfälle der Kategorie Altholz im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren
 
@@ -1047,7 +1071,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Polychlorierte Biphenyle (PCB) fanden vielfältige Anwendung in der Bau-, Elektro- und Kunststoffindustrie, zum Beispiel in Transformatoren, elektrischen Kondensatoren, in Hydraulikanlagen als Hydraulikflüssigkeit sowie als Weichmacher in Kunststoffen, Lacken und Isoliermitteln. Sie fanden ab circa 1955 Anwendung als Bestandteil von Dichtmassen im Bauwesen (nicht in der DDR). Der Hauptverwendungszeitraum für PCB-haltige Bauprodukte lag in den 1960er und 1970er Jahren. Im Jahr 1978 erfolgte das Verbot der offenen Anwendung (Dichtmassen, Lacke). Seit 1989 existiert ein vollständiges Verkehrs- und Anwendungsverbot. Das Aufkommen PCB-haltiger Abfälle bewegte sich in den Jahren 2010 bis 2013 zwischen 97 t/a und 246 t/a. Bis zum Jahr 2019 verringerte sich das Aufkommen auf 74 t/a (vergleiche Abbildung 4-26).
 
-- Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie PCB-haltige Abfälle in den Jahren 2010 bis 2019:  2010 sind 97 Tonnen und  2019 sind 74 Tonnen in die Beseitigung gegangen. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_26.png" alt="Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie PCB-haltige Abfälle in den Jahren 2010 bis 2019:  2010 sind 97 Tonnen und  2019 sind 74 Tonnen in die Beseitigung gegangen." />
+
 
 - Abbildung 4-26: Entwicklung des Abfallaufkommens der Kategorie PCB-haltige Abfälle in den Jahren 2010 bis 2019
 
@@ -1068,7 +1093,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - PCB-haltige Abfälle wurden entweder direkt oder mit Anlieferung über Zwischenlager Verbrennungsanlagen zugeführt. Davon ausgenommen sind Großkondensatoren und Transformatoren.
 
-- Säulendiagramm mit der Verteilung der Abfälle der Kategorie PCB-haltige Abfälle im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 99 Prozent Abfälle in Brandenburg und 0,3 Prozent Abfälle außerhalb Brandenburgs beseitigt. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_27.png" alt="Säulendiagramm mit der Verteilung der Abfälle der Kategorie PCB-haltige Abfälle im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 99 Prozent Abfälle in Brandenburg und 0,3 Prozent Abfälle außerhalb Brandenburgs beseitigt." />
+
 
 - Abbildung 4-27: Verteilung der Abfälle der Kategorie PCB-haltige Abfälle im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren
 
@@ -1078,11 +1104,12 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Die auf die Kategorie Elektro- und Elektronik-Altgeräte entfallenden Abfallmengen lagen in den Jahren 2010 bis 2019 in der Größenordnung von 15.000 t/a bis 18.000 t/a. In diesem Zeitraum erreichte das Aufkommen mit 17.600 t/a in den Jahren 2011 und 2012 sein Maximum. Die geringste Menge in der Abfallkategorie Elektro- und Elektronik-Altgeräte fiel mit 15.200 t/a im Jahr 2013 an. Mit 17.400 t/a wurde in 2019 annähernd ein den Jahren 2011 bis 2012 entsprechendes Niveau erreicht. In 2019 entfiel auf diese Kategorie ein Anteil von rund 2 Prozent der insgesamt angefallenen gefährlichen Abfälle.
 
-- Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Elektro- und Elektronik-Altgeräte in den Jahren 2010 bis 2019: 2010 sind 0,02 Tausend Tonnen in die Beseitigung und 16,5 Tausend Tonnen in die Verwertung gegangen; 2019 sind 0,26 Tausend Tonnen in die Beseitigung und 17,2 Tausend Tonnen in die Verwertung gegangen. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_28.png" alt="Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Elektro- und Elektronik-Altgeräte in den Jahren 2010 bis 2019: 2010 sind 0,02 Tausend Tonnen in die Beseitigung und 16,5 Tausend Tonnen in die Verwertung gegangen; 2019 sind 0,26 Tausend Tonnen in die Beseitigung und 17,2 Tausend Tonnen in die Verwertung gegangen." />
+
 
 - Abbildung 4-28: Entwicklung des Abfallaufkommens der Kategorie Elektro- und Elektronik-Altgeräte in den Jahren 2010 bis 2019
 
-- Die größte Menge an Abfällen der Kategorie Elektro- und Elektronik-Altgeräte in Höhe von circa 15.000 t (89 Prozent) stammte im Jahr 2019 aus der Sammlung von Altgeräten aus privaten Haushalten durch die örE nach § 13 ElektroG \29\]. Ein geringer Teil in Höhe von 440 t (3 Prozent) wurde mittels Sammelentsorgung nach § 9 NachwV \[42\] erfasst. Zudem entfielen rund 1.500 t (9 Prozent) dieser Abfälle auf verschiedene Wirtschaftszweige (vergleiche Tabelle 4-14).
+- Die größte Menge an Abfällen der Kategorie Elektro- und Elektronik-Altgeräte in Höhe von circa 15.000 t (89 Prozent) stammte im Jahr 2019 aus der Sammlung von Altgeräten aus privaten Haushalten durch die örE nach § 13 ElektroG \[29\]. Ein geringer Teil in Höhe von 440 t (3 Prozent) wurde mittels Sammelentsorgung nach § 9 NachwV \[42\] erfasst. Zudem entfielen rund 1.500 t (9 Prozent) dieser Abfälle auf verschiedene Wirtschaftszweige (vergleiche Tabelle 4-14).
 
 - Tabelle 4-14: Anteile der Wirtschaftszweige am Aufkommen von Abfällen der Kategorie Elektro- und Elektronik-Altgeräte im Jahr 2019
 
@@ -1099,7 +1126,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Die Abfälle in der Kategorie Elektro- und Elektronik-Altgeräte wurden im Wesentlichen in Behandlungsanlagen zur Rückgewinnung bestimmter Stoffe, wie zum Beispiel Metalle, entsorgt. Lediglich ein kleiner Teil wurde Beseitigungsverfahren zugeführt. Im Jahr 2019 betrug das Aufkommen an Abfällen, die in Brandenburger Entsorgungsanlagen entsorgt wurden, circa 3.400 t beziehungsweise rund 20 Prozent der Gesamtmenge an Abfällen dieser Kategorie (vergleiche Abbildung 4-29).
 
-- [Säulendiagramm mit der Verteilung der Abfälle der Kategorie Elektro- und Elektronik-Altgeräte im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 1,01 Prozent Abfälle in Brandenburg und 0,15 Prozent Abfälle außerhalb Brandenburgs beseitigt und 18,3 Prozent Abfälle in Brandenburg und 79,4 Prozent Abfälle außerhalb Brandenburgs verwertet. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_29.png" alt="Säulendiagramm mit der Verteilung der Abfälle der Kategorie Elektro- und Elektronik-Altgeräte im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 1,01 Prozent Abfälle in Brandenburg und 0,15 Prozent Abfälle außerhalb Brandenburgs beseitigt und 18,3 Prozent Abfälle in Brandenburg und 79,4 Prozent Abfälle außerhalb Brandenburgs verwertet." />
+
 
 - Abbildung 4-29: Verteilung der Abfälle der Kategorie Elektro- und Elektronik-Altgeräte im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren
 
@@ -1107,7 +1135,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - In den Jahren 2010 bis 2019 unterlag das Aufkommen an Abfällen der Kategorie Altfahrzeuge ausgeprägten Änderungen. Die der Kategorie Altfahrzeuge zuzuordnenden Abfallmengen beliefen sich in den Jahren 2010 bis 2019 in der Größenordnung von 7.900 t/a bis 18.300 t/a. Der Maximalwert wurde in 2013 mit 18.271 t erreicht. Im Jahr 2019 wurde der Minimalwert mit 7.881 t festgestellt (vergleiche Abbildung 4-30). Das entspricht einem Anteil von rund 1 Prozent der in diesem Jahr insgesamt angefallenen gefährlichen Abfälle.
 
-- Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Altfahrzeuge in den Jahren 2010 bis 2019:  2010 sind 10,3 Tausend Tonnen in die Verwertung gegangen; 2019 sind 7,9 Tausend Tonnen in die Verwertung gegangen. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_30.png" alt="Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Altfahrzeuge in den Jahren 2010 bis 2019:  2010 sind 10,3 Tausend Tonnen in die Verwertung gegangen; 2019 sind 7,9 Tausend Tonnen in die Verwertung gegangen." />
+
 
 - Abbildung 4-30: Entwicklung des Abfallaufkommens der Kategorie Altfahrzeuge in den Jahren 2010 bis 2019
 
@@ -1124,7 +1153,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Altfahrzeuge wurden in 2019 ganz überwiegend in im Bundesland Brandenburg gelegenen Anlagen zur Metallrückgewinnung verwertet (vergleiche Abbildung 4-31).
 
-- Säulendiagramm mit der Verteilung der Abfälle der Kategorie Altfahrzeuge im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren in Prozent: Insgesamt wurden 99,98 Prozent in Brandenburg und 0,02 Prozent außerhalb Brandenburgs verwertet. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_31.png" alt="Säulendiagramm mit der Verteilung der Abfälle der Kategorie Altfahrzeuge im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren in Prozent: Insgesamt wurden 99,98 Prozent in Brandenburg und 0,02 Prozent außerhalb Brandenburgs verwertet." />
+
 
 - Abbildung 4-31: Verteilung der Abfälle der Kategorie Altfahrzeuge im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren in Prozent
 
@@ -1132,13 +1162,14 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Im Zeitraum von 2011 bis 2017 lag das Abfallaufkommen in der Kategorie Batterien relativ konstant bei rund 10.000 t/a. In den Jahren 2018 und 2019 stiegen die Mengen auf zuletzt 12.000 t/a an (vergleiche Abbildung 4-32). Das entspricht rund 1 Prozent des Aufkommens an gefährlichen Abfällen im Jahr 2019.
 
-- Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Batterien in den Jahren 2010 bis 2019: 2010 sind 0,03 Tausend Tonnen in die Beseitigung und 8,1 Tausend Tonnen in die Verwertung gegangen; 2019 sind 0,04 Tausend Tonnen in die Beseitigung und 12 Tausend Tonnen in die Verwertung gegangen. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_32.png" alt="Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Batterien in den Jahren 2010 bis 2019: 2010 sind 0,03 Tausend Tonnen in die Beseitigung und 8,1 Tausend Tonnen in die Verwertung gegangen; 2019 sind 0,04 Tausend Tonnen in die Beseitigung und 12 Tausend Tonnen in die Verwertung gegangen." />
+
 
 - Abbildung 4-32: Entwicklung des Abfallaufkommens der Kategorie Batterien in den Jahren 2010 bis 2019
 
 - Der Anteil an Bleibatterien (AVV-Schlüssel 160601\*) an der Gesamtmenge betrug in den Jahren 2010 bis 2019 rund 99 Prozent. Bei den übrigen Batterien handelte es sich um Nickel-Cadmium-Batterien (AVV-Schlüssel 160602\*) und um Batteriemischungen (AVV-Schlüssel 200133\*).
 
-- Die Rückgabe und Rücknahme von Batterien und Akkumulatoren unterliegt den Bestimmungen des BattG \26\]. Bei Vorliegen bestimmter Voraussetzungen (§ 11 Absatz 3 und 4 BattG \[26\]) können Fahrzeug- und Industriebatterien auch gewerblichen Entsorgern überlassen werden. Die Anteile der Wirtschaftszweige am Abfallaufkommen sind in Tabelle 4-16 dargestellt. Mehr als die Hälfte der Abfälle wurde mittels Sammelentsorgung erfasst.
+- Die Rückgabe und Rücknahme von Batterien und Akkumulatoren unterliegt den Bestimmungen des BattG \[26\]. Bei Vorliegen bestimmter Voraussetzungen (§ 11 Absatz 3 und 4 BattG \[26\]) können Fahrzeug- und Industriebatterien auch gewerblichen Entsorgern überlassen werden. Die Anteile der Wirtschaftszweige am Abfallaufkommen sind in Tabelle 4-16 dargestellt. Mehr als die Hälfte der Abfälle wurde mittels Sammelentsorgung erfasst.
 
 - Tabelle 4-16: Anteile der Wirtschaftszweige am Aufkommen von Abfällen der Kategorie Batterien im Jahr 2019
 
@@ -1155,7 +1186,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Altbatterien werden weit überwiegend in Entsorgungsanlagen zur Rückgewinnung von Metallen außerhalb des Landes Brandenburg zugeführt (vergleiche Abbildung 4-33). Teilweise wurden Zwischenlager genutzt.
 
-- [Säulendiagramm mit der Verteilung der Abfälle der Kategorie Batterien im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 0,08 Prozent Abfälle in Brandenburg und 0,03 Prozent Abfälle außerhalb Brandenburgs beseitigt und 13,1 Prozent Abfälle in Brandenburg und 87 Prozent Abfälle außerhalb Brandenburgs verwertet. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_33.png" alt="Säulendiagramm mit der Verteilung der Abfälle der Kategorie Batterien im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 0,08 Prozent Abfälle in Brandenburg und 0,03 Prozent Abfälle außerhalb Brandenburgs beseitigt und 13,1 Prozent Abfälle in Brandenburg und 87 Prozent Abfälle außerhalb Brandenburgs verwertet." />
+
 
 - Abbildung 4-33: Verteilung der Abfälle der Kategorie Batterien im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren
 
@@ -1163,7 +1195,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Im Jahr 2019 betrug der Anteil von Abfällen der Kategorie Gemischte und sonstige Abfälle am Gesamtaufkommen gefährlicher Abfälle circa 0,5 Prozent. Unter der Kategorie Gemischte und sonstige Abfälle wurden unterschiedliche metallhaltige Abfallarten sowie Fehlchargen und ungebrauchte Erzeugnisse, die anderen Kategorien nicht statistisch aussagekräftiger zugeordnet werden können, zusammengefasst.
 
-- Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Gemischte und sonstige Abfälle in den Jahren 2010 bis 2019: 2010 sind 0,2 Tausend Tonnen in die Beseitigung und 2,6 Tausend Tonnen in die Verwertung gegangen; 2019 sind 2,7 Tausend Tonnen in die Beseitigung und 2,2 Tausend Tonnen in die Verwertung gegangen. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_34.png" alt="Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Gemischte und sonstige Abfälle in den Jahren 2010 bis 2019: 2010 sind 0,2 Tausend Tonnen in die Beseitigung und 2,6 Tausend Tonnen in die Verwertung gegangen; 2019 sind 2,7 Tausend Tonnen in die Beseitigung und 2,2 Tausend Tonnen in die Verwertung gegangen." />
+
 
 - Abbildung 4-34: Entwicklung des Abfallaufkommens der Kategorie Gemischte und sonstige Abfälle in den Jahren 2010 bis 2019
 
@@ -1197,7 +1230,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Das Aufkommen von Abfällen der Kategorie Gemischte und sonstige Abfälle unterlag in den Jahren 2010 bis 2019 starken Veränderungen (vergleiche Tabelle 4-34). Im Jahr 2010 lag es in dieser Kategorie bei 2.700 t, fiel im Jahr 2015 auf ein Minimum von rund 1.000 t und stieg erneut bis zum Jahr 2019 auf über 4.900 t an. Das Aufkommen erreichte in 2019 den Maximalwert im Betrachtungszeitraum.
 
-- Säulendiagramm mit der Zusammensetzung der Kategorie Gemischte und sonstige Abfälle nach Abfallarten in den Jahren 2010 bis 2019: 2010: 0,1 Tausend Tonnen organische Abfälle, die gefährliche Stoffe enthalten; 0,4 Tausend Tonnen Metallabfälle, die durch gefährliche Stoffe verunreinigt sind; 2,2 Tausend Tonnen Kabel, die Öl, Kohlenteer oder andere gefährliche Stoffe enthalten; weniger als 0,1 Tonnen Amalgamabfälle aus der Zahnmedizin;  2019: weniger als 0,1 Tausend Tonnen anorganische Abfälle, die gefährliche Stoffe enthalten; 3,1 Tausend Tonnen organische Abfälle, die gefährliche Stoffe enthalten; unwesentliche Menge metallisches Quecksilber; 0,2 Tausend Tonnen Metallabfälle, die durch gefährliche Stoffe verunreinigt sind; 1,6 Tausend Tonnen Kabel, die Öl, Kohlenteer oder andere gefährliche Stoffe enthalten; weniger als 0,1 Tonnen Amalgamabfälle aus der Zahnmedizin (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_35.png" alt="Säulendiagramm mit der Zusammensetzung der Kategorie Gemischte und sonstige Abfälle nach Abfallarten in den Jahren 2010 bis 2019: 2010: 0,1 Tausend Tonnen organische Abfälle, die gefährliche Stoffe enthalten; 0,4 Tausend Tonnen Metallabfälle, die durch gefährliche Stoffe verunreinigt sind; 2,2 Tausend Tonnen Kabel, die Öl, Kohlenteer oder andere gefährliche Stoffe enthalten; weniger als 0,1 Tonnen Amalgamabfälle aus der Zahnmedizin;  2019: weniger als 0,1 Tausend Tonnen anorganische Abfälle, die gefährliche Stoffe enthalten; 3,1 Tausend Tonnen organische Abfälle, die gefährliche Stoffe enthalten; unwesentliche Menge metallisches Quecksilber; 0,2 Tausend Tonnen Metallabfälle, die durch gefährliche Stoffe verunreinigt sind; 1,6 Tausend Tonnen Kabel, die Öl, Kohlenteer oder andere gefährliche Stoffe enthalten; weniger als 0,1 Tonnen Amalgamabfälle aus der Zahnmedizin" />
+
 
 - Abbildung 4-35: Zusammensetzung der Kategorie Gemischte und sonstige Abfälle nach Abfallarten in den Jahren 2010 bis 2019 (Werte kleiner 0,1 Tsd. t sind in den Säulen nicht gesondert aufgeführt)
 
@@ -1205,7 +1239,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Organische Abfälle der Kategorie Gemischte und sonstige Abfälle wurden überwiegend in Sonderabfallverbrennungsanlagen (SAV) verbrannt (Verfahren D 10). Anorganische Abfälle dieser Kategorie wurden überwiegend auf Deponien beseitigt (Verfahren D 1). Die Metalle der Kategorie Gemischte und sonstige Abfälle wurden zumeist direkt einer Metallrückgewinnung zugeführt (Verfahren R 4). Teilweise wurden die Abfälle vor der Anwendung weiterer Verwertungsverfahren vorbehandelt (Verfahren R 12).
 
-- Säulendiagramm mit der Verteilung der Abfälle der Kategorie Gemischte und sonstige Abfälle im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 4,2 Prozent Abfälle in Brandenburg und 52 Prozent Abfälle außerhalb Brandenburgs beseitigt und 7 Prozent Abfälle in Brandenburg und 37 Prozent Abfälle außerhalb Brandenburgs verwertet. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_36.png" alt="Säulendiagramm mit der Verteilung der Abfälle der Kategorie Gemischte und sonstige Abfälle im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 4,2 Prozent Abfälle in Brandenburg und 52 Prozent Abfälle außerhalb Brandenburgs beseitigt und 7 Prozent Abfälle in Brandenburg und 37 Prozent Abfälle außerhalb Brandenburgs verwertet." />
+
 
 - Abbildung 4-36: Verteilung der Abfälle der Kategorie Gemischte und sonstige Abfälle im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren
 
@@ -1229,7 +1264,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Zum Maximalwert des Aufkommens im Jahr 2017 trugen etwa 10.600 t Abfälle des AVV-Schlüssels 191211\* aus der mechanischen Behandlung von Abfällen bei dem Sanierungsprojekt „Erneuerung der L153 bei Alt Daber“ bei.
 
-- Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Sortierrückstände in den Jahren 2010 bis 2019: 2010 sind 10,1 Tausend Tonnen in die Beseitigung und 0,5 Tausend Tonnen in die Verwertung gegangen; 2019 sind 10,1 Tausend Tonnen in die Beseitigung und 14,4 Tausend Tonnen in die Verwertung gegangen. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_37.png" alt="Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Sortierrückstände in den Jahren 2010 bis 2019: 2010 sind 10,1 Tausend Tonnen in die Beseitigung und 0,5 Tausend Tonnen in die Verwertung gegangen; 2019 sind 10,1 Tausend Tonnen in die Beseitigung und 14,4 Tausend Tonnen in die Verwertung gegangen." />
+
 
 - Abbildung 4-37: Entwicklung des Abfallaufkommens der Kategorie Sortierrückstände in den Jahren 2010 bis 2019
 
@@ -1246,7 +1282,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Die Abfallart Schredderleichtfraktionen und Staub aus dem Schreddern von metallhaltigen Abfällen hatte das geringste Mengenaufkommen der vier in Tabelle 4-19 bezeichneten Abfallarten. In den letzten Jahren wurde sie vorrangig nach dem Verfahren Recycling und Rückgewinnung von Metallen und Metallverbindungen (R 4) entsorgt. Die Abfälle der AVV-Schlüssel 190204\* und 190209\* fallen bei der physikalisch-chemischen Behandlung von Abfällen an.
 
-- Säulendiagramm mit der Verteilung der Abfallmenge der Kategorie Sortierrückstände im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 28,02 Prozent Abfälle in Brandenburg und circa 12,3 Prozent Abfälle außerhalb Brandenburgs beseitigt und 41 Prozent Abfälle in Brandenburg und 17,4 Prozent Abfälle außerhalb Brandenburgs verwertet. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_38.png" alt="Säulendiagramm mit der Verteilung der Abfallmenge der Kategorie Sortierrückstände im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 28,02 Prozent Abfälle in Brandenburg und circa 12,3 Prozent Abfälle außerhalb Brandenburgs beseitigt und 41 Prozent Abfälle in Brandenburg und 17,4 Prozent Abfälle außerhalb Brandenburgs verwertet." />
+
 
 - Abbildung 4-38: Verteilung der Abfallmenge der Kategorie Sortierrückstände im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren
 
@@ -1264,7 +1301,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Das Aufkommen der Kategorie Mineralische Abfälle (Hochbau) hatte einen zyklischen Verlauf und unterlag dabei im Zeitraum von 2010 bis 2019 starken Schwankungen (vergleiche Abbildung 4-39). Die Änderungen von einem Jahr zum Folgejahr betrugen bis zu rund +/- 45.000 t. Ausgehend von 240.000 t in 2010 war in 2012 zunächst ein leichter Anstieg von 6 Prozent zu verzeichnen. Im darauffolgenden Jahr ging das Abfallaufkommen im Vergleich zum Vorjahr um rund 17 Prozent auf 205.000 t zurück und stieg bis zum Jahr 2015 auf den Maximalwert in Höhe von 272.000 t. Danach verringerte sich das Aufkommen bis zum Jahr 2017 auf 214.000 t und nahm in den letzten zwei Jahren wieder stetig zu.
 
-- Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Mineralische Abfälle (Hochbau) in den Jahren 2010 bis 2019: 2010 sind 217 Tausend Tonnen in die Beseitigung und 22 Tausend Tonnen in die Verwertung gegangen; 2019 sind 194 Tausend Tonnen in die Beseitigung und 62 Tausend Tonnen in die Verwertung gegangen. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_39.png" alt="Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Mineralische Abfälle (Hochbau) in den Jahren 2010 bis 2019: 2010 sind 217 Tausend Tonnen in die Beseitigung und 22 Tausend Tonnen in die Verwertung gegangen; 2019 sind 194 Tausend Tonnen in die Beseitigung und 62 Tausend Tonnen in die Verwertung gegangen." />
+
 
 - Abbildung 4-39: Entwicklung des Abfallaufkommens der Kategorie Mineralische Abfälle (Hochbau) in den Jahren 2010 bis 2019
 
@@ -1287,7 +1325,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Der Anteil der dem Baugewerbe zuzuordnenden Abfälle dieser Kategorie betrug im Jahr 2019 nur 16 Prozent. In anderen Jahren lag dieser Anteil teilweise bei über 30 Prozent. Der hohe Anteil des Baugewerbes erklärt sich daraus, dass die Abfälle vor allem bei Auftragsarbeiten von Infrastrukturdienstleistern für Schiene und Straße angefallen sind.
 
-- Säulendiagramm mit der Verteilung der Abfälle der Kategorie Mineralische Abfälle (Hochbau) im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 63,5 Prozent Abfälle in Brandenburg und circa 13,4 Prozent Abfälle außerhalb Brandenburgs beseitigt und 16,1 Prozent Abfälle in Brandenburg und 8,4 Prozent Abfälle außerhalb Brandenburgs verwertet. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_40.png" alt="Säulendiagramm mit der Verteilung der Abfälle der Kategorie Mineralische Abfälle (Hochbau) im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 63,5 Prozent Abfälle in Brandenburg und circa 13,4 Prozent Abfälle außerhalb Brandenburgs beseitigt und 16,1 Prozent Abfälle in Brandenburg und 8,4 Prozent Abfälle außerhalb Brandenburgs verwertet." />
+
 
 - Abbildung 4-40: Verteilung der Abfälle der Kategorie Mineralische Abfälle (Hochbau) im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren
 
@@ -1302,7 +1341,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Besondere Bedeutung kommt den Abfallarten zu, die in einer Bodenwaschanlage behandelbar sind. Dazu zählen insbesondere die Abfallarten 170106\* (Gemische aus oder getrennte Fraktionen von Beton, Ziegeln, Fliesen und Keramik, die gefährliche Stoffe enthalten) sowie 170507\* (Gleisschotter, der gefährliche Stoffe enthält). Bei diesen Abfallarten zeigt sich in den Jahren 2010 bis 2019 ein Trend der Zunahme der Deponierung und Verringerung der der Bodenwäsche zugeführten Mengen (vergleiche Abbildung 4-41).
 
-- Liniendiagramm mit den Mengenanteilen der Entsorgungswege Deponierung und Bodenwäsche an in Bodenwaschanlagen grundsätzlich behandelbaren Abfallarten der Kategorie Mineralische Abfälle (Hochbau) in den Jahren 2010 bis 2019:  2010 wurden 5 Prozent der Abfälle deponiert und 79 Prozent der Abfälle wurden in Bodenwaschanlagen behandelt; 2019 wurden 59 Prozent der Abfälle deponiert und 30 Prozent der Abfälle wurden in Bodenwaschanlagen behandelt.  (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_41.png" alt="Liniendiagramm mit den Mengenanteilen der Entsorgungswege Deponierung und Bodenwäsche an in Bodenwaschanlagen grundsätzlich behandelbaren Abfallarten der Kategorie Mineralische Abfälle (Hochbau) in den Jahren 2010 bis 2019:  2010 wurden 5 Prozent der Abfälle deponiert und 79 Prozent der Abfälle wurden in Bodenwaschanlagen behandelt; 2019 wurden 59 Prozent der Abfälle deponiert und 30 Prozent der Abfälle wurden in Bodenwaschanlagen behandelt. " />
+
 
 - Abbildung 4-41: Mengenanteile der Entsorgungswege Deponierung und Bodenwäsche an in Bodenwaschanlagen grundsätzlich behandelbaren Abfallarten der Kategorie Mineralische Abfälle (Hochbau) in den Jahren 2010 bis 2019
 
@@ -1329,7 +1369,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Der weit überwiegende Anteil des Abfallaufkommens entfiel im Jahr 2019 auf Abfälle des AVV-Schlüssels 170503\*, gefolgt von Abfällen des AVV-Schlüssels 191301\*. Das geringste Aufkommen war bei den Abfällen des AVV-Schlüssels 170505\* zu verzeichnen.
 
-- Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Mineralische Abfälle (Tiefbau) in den Jahren 2010 bis 2019:  2010 sind 191 Tausend Tonnen in die Beseitigung gegangen;  2019 sind 118 Tausend Tonnen in die Beseitigung und 4 Tausend Tonnen in die Verwertung gegangen. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_42.png" alt="Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Mineralische Abfälle (Tiefbau) in den Jahren 2010 bis 2019:  2010 sind 191 Tausend Tonnen in die Beseitigung gegangen;  2019 sind 118 Tausend Tonnen in die Beseitigung und 4 Tausend Tonnen in die Verwertung gegangen." />
+
 
 - Abbildung 4-42: Entwicklung des Abfallaufkommens der Kategorie Mineralische Abfälle (Tiefbau) in den Jahren 2010 bis 2019
 
@@ -1356,23 +1397,26 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Die im Land Brandenburg angefallene und auch entsorgte Abfallmenge betrug im Jahr 2019 insgesamt 93.000 t. Davon entfielen auf Bodenwaschanlagen rund 13.800 t (10.400 t auf das Verfahren D 9 und 3.400 t auf das Verfahren R 5), auf Deponien 40.800 t (Verfahren D 1), auf mikrobiologische Behandlungsanlagen 10.500 t (Verfahren D 8) und auf Anlagen zur thermischen Beseitigung 400 t (Verfahren D 10) sowie 27.300 t auf Zwischenlager (Verfahren D 15).
 
-- Säulendiagramm mit der Verteilung der Abfälle der Kategorie Mineralische Abfälle (Tiefbau) im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 74,3 Prozent Abfälle in Brandenburg und 24 Prozent Abfälle außerhalb Brandenburgs beseitigt und 3 Prozent Abfälle in Brandenburg und 0,3 Prozent Abfälle außerhalb Brandenburgs verwertet. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_43.png" alt="Säulendiagramm mit der Verteilung der Abfälle der Kategorie Mineralische Abfälle (Tiefbau) im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 74,3 Prozent Abfälle in Brandenburg und 24 Prozent Abfälle außerhalb Brandenburgs beseitigt und 3 Prozent Abfälle in Brandenburg und 0,3 Prozent Abfälle außerhalb Brandenburgs verwertet." />
+
 
 - Abbildung 4-43: Verteilung der Abfälle der Kategorie Mineralische Abfälle (Tiefbau) im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren
 
 - Besondere Bedeutung kommt den Entsorgungsverfahren der Abfallarten zu, die in Bodenwaschanlagen behandelbar sind und damit hochwertig beseitigt beziehungsweise verwertet werden können. Dazu zählen die Abfallarten der AVV-Schlüssel 170503\* und 170505\*. Bei der Entsorgung von Abfällen dieser Abfallarten zeigte sich in den Jahren 2010 bis 2019 ein aus abfallwirtschaftlicher Sicht negativer Trend zur Zunahme der Mengen zur Deponierung und Verringerung der Mengen, die der Bodenwäsche zugeführt wurden (vergleiche Abbildung 4-44).
 
-- Liniendiagramm mit den Mengenanteilen der Entsorgungswege Deponierung und Bodenwäsche an in Bodenwaschanlagen grundsätzlich behandelbaren Abfallarten der Kategorie Mineralische Abfälle (Tiefbau) in den Jahren 2010 bis 2019:  2010 wurden 8 Prozent der Abfälle deponiert und 54 Prozent der Abfälle wurden in Bodenwaschanlagen behandelt; 2019 wurden 36 Prozent der Abfälle deponiert und 28 Prozent der Abfälle wurden in Bodenwaschanlagen behandelt.  (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_44.png" alt="Liniendiagramm mit den Mengenanteilen der Entsorgungswege Deponierung und Bodenwäsche an in Bodenwaschanlagen grundsätzlich behandelbaren Abfallarten der Kategorie Mineralische Abfälle (Tiefbau) in den Jahren 2010 bis 2019:  2010 wurden 8 Prozent der Abfälle deponiert und 54 Prozent der Abfälle wurden in Bodenwaschanlagen behandelt; 2019 wurden 36 Prozent der Abfälle deponiert und 28 Prozent der Abfälle wurden in Bodenwaschanlagen behandelt. " />
+
 
 - Abbildung 4-44: Mengenanteile der Entsorgungswege Deponierung und Bodenwäsche an in Bodenwaschanlagen grundsätzlich behandelbaren Abfallarten der Kategorie Mineralische Abfälle (Tiefbau) in den Jahren 2010 bis 2019
 
 ## 4\.8.18 Kontaminierte mineralische Bauabfälle
 
-- Der Begriff der kontaminierten mineralischen Bauabfälle stammt aus der Zeit vor der am 29. Dezember 2002 in Kraft getretenen EU-Abfallstatistikverordnung \16\], mit der das Abfallaufkommen in 45 Abfallkategorien eingeteilt wird. Menge und Zusammensetzung der kontaminierten mineralischen Bauabfälle ergeben sich seit 2002 aus der Summe und Abfallarten der Mineralischen Abfälle (Hochbau) und der Mineralischen Abfälle (Tiefbau).
+- Der Begriff der kontaminierten mineralischen Bauabfälle stammt aus der Zeit vor der am 29. Dezember 2002 in Kraft getretenen EU-Abfallstatistikverordnung \[16\], mit der das Abfallaufkommen in 45 Abfallkategorien eingeteilt wird. Menge und Zusammensetzung der kontaminierten mineralischen Bauabfälle ergeben sich seit 2002 aus der Summe und Abfallarten der Mineralischen Abfälle (Hochbau) und der Mineralischen Abfälle (Tiefbau).
 
 - Aus Gründen der Anschaulichkeit und Vergleichbarkeit wurde jedoch seitdem in den Landesabfallbilanzen und Abfallwirtschaftsplänen Brandenburgs an dem Begriff der kontaminierten mineralischen Bauabfälle als Zusammenschluss von Abfallarten verschiedener Abfallkategorien festgehalten (vergleiche Kapitel 3.2.1). Die Entwicklung des Aufkommens an kontaminierten mineralischen Bauabfällen von 2010 bis 2019 ist in Abbildung 4-45 dargestellt.
 
-- [Säulendiagramm mit dem Aufkommen an kontaminierten mineralischen Bauabfällen im Land Brandenburg in den Jahren 2010 bis 2019: 2010 sind 240 Tausend Tonnen in die Beseitigung und 191 Tausend Tonnen in die Verwertung gegangen; 2019 sind 255 Tausend Tonnen in die Beseitigung und 122 Tausend Tonnen in die Verwertung gegangen. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_45.png" alt="Säulendiagramm mit dem Aufkommen an kontaminierten mineralischen Bauabfällen im Land Brandenburg in den Jahren 2010 bis 2019: 2010 sind 240 Tausend Tonnen in die Beseitigung und 191 Tausend Tonnen in die Verwertung gegangen; 2019 sind 255 Tausend Tonnen in die Beseitigung und 122 Tausend Tonnen in die Verwertung gegangen." />
+
 
 - Abbildung 4-45: Aufkommen an kontaminierten mineralischen Bauabfällen im Land Brandenburg in den Jahren 2010 bis 2019
 
@@ -1380,7 +1424,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Das Aufkommen von Abfällen, die der Kategorie Verbrennungsrückstände zuzuordnen sind, belief sich in den Jahren 2010 bis 2014 auf 36.400 bis 41.000 t. Ab dem Jahr 2015 bis zum Jahr 2018 stieg es auf 52.100 t und hält sich mit 51.300 t auch im Jahr 2019 auf diesem Niveau. Das Aufkommen von Abfällen dieser Kategorie betrug in 2019 rund 5 Prozent am Gesamtaufkommen gefährlicher Abfälle.
 
-- Säulendiagramm mit der Entwicklung des Abfallaufkommens in der Kategorie Verbrennungsrückstände in den Jahren 2010 bis 2019: 2010 sind 0,2 Tausend Tonnen in die Beseitigung und 36,2 Tausend Tonnen in die Verwertung gegangen; 2019 sind 11,3 Tausend Tonnen in die Beseitigung und 40 Tausend Tonnen in die Verwertung gegangen. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_46.png" alt="Säulendiagramm mit der Entwicklung des Abfallaufkommens in der Kategorie Verbrennungsrückstände in den Jahren 2010 bis 2019: 2010 sind 0,2 Tausend Tonnen in die Beseitigung und 36,2 Tausend Tonnen in die Verwertung gegangen; 2019 sind 11,3 Tausend Tonnen in die Beseitigung und 40 Tausend Tonnen in die Verwertung gegangen." />
+
 
 - Abbildung 4-46: Entwicklung des Abfallaufkommens in der Kategorie Verbrennungsrückstände in den Jahren 2010 bis 2019
 
@@ -1398,7 +1443,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Noch bis 2015 wurden über 90 Prozent der Verbrennungsabfälle in der Verhüttung (Verfahren R 4) verwertet. Seit 2016 sank dieser Anteil zu Gunsten der Ablagerung auf Deponien auf rund 74 Prozent. Die Abfälle der Kategorie Verbrennungsrückstände wurden im Jahr 2019 zu 23 Prozent im Land Brandenburg entsorgt. Der größte Anteil der zur Verhüttung vorgesehenen Abfälle in Höhe von 23.000 t wurde 2019 nach Polen verbracht. Weitere 14.000 t gelangten zur Verhüttung nach Sachsen.
 
-- Säulendiagramm mit der Verteilung der Abfälle der Kategorie Verbrennungsrückstände im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 21 Prozent Abfälle in Brandenburg und 2,1 Prozent Abfälle außerhalb Brandenburgs beseitigt und 3 Prozent Abfälle in Brandenburg und 76 Prozent Abfälle außerhalb Brandenburgs verwertet. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_47.png" alt="Säulendiagramm mit der Verteilung der Abfälle der Kategorie Verbrennungsrückstände im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 21 Prozent Abfälle in Brandenburg und 2,1 Prozent Abfälle außerhalb Brandenburgs beseitigt und 3 Prozent Abfälle in Brandenburg und 76 Prozent Abfälle außerhalb Brandenburgs verwertet." />
+
 
 - Abbildung 4-47: Verteilung der Abfälle der Kategorie Verbrennungsrückstände im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren
 
@@ -1406,9 +1452,10 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 ## 4\.8.20 Abfälle aus der Abfallbehandlung
 
-- Die Kategorie feste Abfälle aus der Abfallbehandlung wurde mit der Verordnung (EU) Nr. 849/2010 \16\] eingeführt und erstmals für die Statistik des Jahres 2010 berechnet. Die Mengen an Abfällen aus Abfallverbrennungsanlagen werden in dieser Kategorie berücksichtigt. Im Unterschied dazu sind die Abfälle der Mitverbrennungsanlagen der Kategorie Verbrennungsrückstände zuzuordnen.
+- Die Kategorie feste Abfälle aus der Abfallbehandlung wurde mit der Verordnung (EU) Nr. 849/2010 \[16\] eingeführt und erstmals für die Statistik des Jahres 2010 berechnet. Die Mengen an Abfällen aus Abfallverbrennungsanlagen werden in dieser Kategorie berücksichtigt. Im Unterschied dazu sind die Abfälle der Mitverbrennungsanlagen der Kategorie Verbrennungsrückstände zuzuordnen.
 
-- [Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Abfälle aus der Abfallbehandlung in den Jahren 2010 bis 2019: 2010 sind 89 Tausend Tonnen in die Beseitigung und 68 Tausend Tonnen in die Verwertung gegangen; 2019 sind 105 Tausend Tonnen in die Beseitigung und 109 Tausend Tonnen in die Verwertung gegangen. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_48.png" alt="Säulendiagramm mit der Entwicklung des Abfallaufkommens der Kategorie Abfälle aus der Abfallbehandlung in den Jahren 2010 bis 2019: 2010 sind 89 Tausend Tonnen in die Beseitigung und 68 Tausend Tonnen in die Verwertung gegangen; 2019 sind 105 Tausend Tonnen in die Beseitigung und 109 Tausend Tonnen in die Verwertung gegangen." />
+
 
 - Abbildung 4-48: Entwicklung des Abfallaufkommens der Kategorie Abfälle aus der Abfallbehandlung in den Jahren 2010 bis 2019
 
@@ -1418,7 +1465,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| AVV-Schlüssel | Abfallbezeichnung | Menge \t\] | Anteil |
+| AVV-Schlüssel | Abfallbezeichnung | Menge \[t\] | Anteil |
 | 190111\* | Rost- und Kesselaschen sowie Schlacken, die gefährliche Stoffe enthalten | 88.099 | 41 % |
 | 190107\* | feste Abfälle aus der Abgasbehandlung | 63.166 | 29 % |
 | 190113\* | Filterstaub, der gefährliche Stoffe enthält | 48.361 | 23 % |
@@ -1442,7 +1489,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Der größte Teil der Abfälle aus dieser Kategorie wurde mit einem Anteil von 80 Prozent außerhalb des Landes Brandenburg entsorgt. Im Wesentlichen verblieben lediglich die Abfälle zur Deponierung auf Deponien der Deponieklasse I (DK I) und der Deponieklasse II (DK II) im Bundesland Brandenburg (vergleiche Abbildung 4-49).
 
-- [Säulendiagramm mit der Verteilung der Abfälle der Kategorie Abfälle aus der Abfallbehandlung im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 19,2 Prozent Abfälle in Brandenburg und 28,5 Prozent Abfälle außerhalb Brandenburgs beseitigt und 0,01 Prozent Abfälle in Brandenburg und 51,03 Prozent Abfälle außerhalb Brandenburgs verwertet. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_49.png" alt="Säulendiagramm mit der Verteilung der Abfälle der Kategorie Abfälle aus der Abfallbehandlung im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren: Insgesamt wurden 19,2 Prozent Abfälle in Brandenburg und 28,5 Prozent Abfälle außerhalb Brandenburgs beseitigt und 0,01 Prozent Abfälle in Brandenburg und 51,03 Prozent Abfälle außerhalb Brandenburgs verwertet." />
+
 
 - Abbildung 4-49: Verteilung der Abfälle der Kategorie Abfälle aus der Abfallbehandlung im Jahr 2019 nach Entsorgungsregion und Verwertungs- beziehungsweise Beseitigungsverfahren
 
@@ -1454,7 +1502,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Die Mengen gefährlicher Abfälle zur Entsorgung, die im Jahr 2019 in das Land Brandenburg hinein- und aus dem Land Brandenburg hinaustransportiert wurden, sind in Abbildung 4-50 dargestellt.
 
-- Geografische Darstellung der Ströme gefährlicher Abfälle im Jahr 2019 zwischen dem Bundesland Brandenburg und den anderen Bundesländern sowie dem Ausland. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_50.png" alt="Geografische Darstellung der Ströme gefährlicher Abfälle im Jahr 2019 zwischen dem Bundesland Brandenburg und den anderen Bundesländern sowie dem Ausland." />
+
 
 - Abbildung 4-50: Ströme gefährlicher Abfälle im Jahr 2019 zwischen dem Bundesland Brandenburg und den anderen Bundesländern sowie dem Ausland
 
@@ -1466,7 +1515,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Tabelle 4-28: Herkunftsregionen von in den Jahren 2010 bis 2019 im Land Brandenburg entsorgten gefährlichen Abfällen nach Massenanteilen
 
-<table><tbody><tr><td>Jahr</td><td>2010</td><td>2011</td><td>2012</td><td>2013</td><td>2014</td><td>2015</td><td>2016</td><td>2017</td><td>2018</td><td>2019</td><td>Gesamt</td></tr><tr><td>In Brandenburg entsorgte Menge \Tsd. t\]</td><td>1.126</td><td>1.264</td><td>1.326</td><td>1.111</td><td>1.166</td><td>1.276</td><td>1.351</td><td>1.353</td><td>1.310</td><td>1.214</td><td>12.496</td></tr><tr><td>Davon nicht aus Brandenburg \[Tsd. t\]</td><td>636</td><td>730</td><td>773</td><td>648</td><td>728</td><td>839</td><td>796</td><td>787</td><td>749</td><td>676</td><td>7.361</td></tr><tr><td colSpan="12">Auf die Herkunftsgebiete entfallende Anteile der im Land Brandenburg entsorgten Menge:</td></tr><tr><td>Berlin</td><td>26 %</td><td>30 %</td><td>37 %</td><td>32 %</td><td>41 %</td><td>46 %</td><td>38 %</td><td>35 %</td><td>32 %</td><td>30 %</td><td>35 %</td></tr><tr><td>Sachsen-Anhalt</td><td>10 %</td><td>10 %</td><td>10 %</td><td>11 %</td><td>8 %</td><td>9 %</td><td>8 %</td><td>9 %</td><td>9 %</td><td>9 %</td><td>9 %</td></tr><tr><td>Ausland</td><td>8 %</td><td>7 %</td><td>7 %</td><td>7 %</td><td>6 %</td><td>5 %</td><td>6 %</td><td>8 %</td><td>9 %</td><td>8 %</td><td>7 %</td></tr><tr><td>Sachsen</td><td>5 %</td><td>3 %</td><td>1 %</td><td>2 %</td><td>3 %</td><td>3 %</td><td>2 %</td><td>2 %</td><td>2 %</td><td>2 %</td><td>2 %</td></tr><tr><td>Sonstige <br/>Bundesländer</td><td>8 %</td><td>8 %</td><td>4 %</td><td>6 %</td><td>4 %</td><td>3 %</td><td>5 %</td><td>4 %</td><td>5 %</td><td>5 %</td><td>5 %</td></tr><tr><td>Zwischensumme</td><td>57 %</td><td>58 %</td><td>58 %</td><td>58 %</td><td>62 %</td><td>66 %</td><td>59 %</td><td>58 %</td><td>57 %</td><td>55 %</td><td>59 %</td></tr><tr><td>Brandenburg</td><td>43 %</td><td>42 %</td><td>42 %</td><td>42 %</td><td>38 %</td><td>34 %</td><td>41 %</td><td>42 %</td><td>43 %</td><td>44 %</td><td>41 %</td></tr><tr><td>Summe</td><td>100 %</td><td>100 %</td><td>100 %</td><td>100 %</td><td>100 %</td><td>100 %</td><td>100 %</td><td>100 %</td><td>100 %</td><td>100 %</td><td>100 %</td></tr></tbody></table>
+<table><tbody><tr><td>Jahr</td><td>2010</td><td>2011</td><td>2012</td><td>2013</td><td>2014</td><td>2015</td><td>2016</td><td>2017</td><td>2018</td><td>2019</td><td>Gesamt</td></tr><tr><td>In Brandenburg entsorgte Menge \[Tsd. t\]</td><td>1.126</td><td>1.264</td><td>1.326</td><td>1.111</td><td>1.166</td><td>1.276</td><td>1.351</td><td>1.353</td><td>1.310</td><td>1.214</td><td>12.496</td></tr><tr><td>Davon nicht aus Brandenburg \[Tsd. t\]</td><td>636</td><td>730</td><td>773</td><td>648</td><td>728</td><td>839</td><td>796</td><td>787</td><td>749</td><td>676</td><td>7.361</td></tr><tr><td colSpan="12">Auf die Herkunftsgebiete entfallende Anteile der im Land Brandenburg entsorgten Menge:</td></tr><tr><td>Berlin</td><td>26 %</td><td>30 %</td><td>37 %</td><td>32 %</td><td>41 %</td><td>46 %</td><td>38 %</td><td>35 %</td><td>32 %</td><td>30 %</td><td>35 %</td></tr><tr><td>Sachsen-Anhalt</td><td>10 %</td><td>10 %</td><td>10 %</td><td>11 %</td><td>8 %</td><td>9 %</td><td>8 %</td><td>9 %</td><td>9 %</td><td>9 %</td><td>9 %</td></tr><tr><td>Ausland</td><td>8 %</td><td>7 %</td><td>7 %</td><td>7 %</td><td>6 %</td><td>5 %</td><td>6 %</td><td>8 %</td><td>9 %</td><td>8 %</td><td>7 %</td></tr><tr><td>Sachsen</td><td>5 %</td><td>3 %</td><td>1 %</td><td>2 %</td><td>3 %</td><td>3 %</td><td>2 %</td><td>2 %</td><td>2 %</td><td>2 %</td><td>2 %</td></tr><tr><td>Sonstige <br/>Bundesländer</td><td>8 %</td><td>8 %</td><td>4 %</td><td>6 %</td><td>4 %</td><td>3 %</td><td>5 %</td><td>4 %</td><td>5 %</td><td>5 %</td><td>5 %</td></tr><tr><td>Zwischensumme</td><td>57 %</td><td>58 %</td><td>58 %</td><td>58 %</td><td>62 %</td><td>66 %</td><td>59 %</td><td>58 %</td><td>57 %</td><td>55 %</td><td>59 %</td></tr><tr><td>Brandenburg</td><td>43 %</td><td>42 %</td><td>42 %</td><td>42 %</td><td>38 %</td><td>34 %</td><td>41 %</td><td>42 %</td><td>43 %</td><td>44 %</td><td>41 %</td></tr><tr><td>Summe</td><td>100 %</td><td>100 %</td><td>100 %</td><td>100 %</td><td>100 %</td><td>100 %</td><td>100 %</td><td>100 %</td><td>100 %</td><td>100 %</td><td>100 %</td></tr></tbody></table>
 
 - Eine vergleichbare Situation lag auch im Jahr 2019 vor. In Tabelle 4-29 sind die im Jahr 2019 im Land Brandenburg entsorgten Mengen gefährlicher Abfälle differenziert nach Verwertungs- und Beseitigungsverfahren dargestellt.
 
@@ -1550,7 +1599,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Einen Überblick über die Anteile der im Land Brandenburg jährlich entsorgten Mengen gefährlicher Abfälle nach Verwertungs- und Beseitigungsverfahren findet sich in Abbildung 4-51. Die Beseitigungsverfahren-Anteile liegen im Betrachtungszeitraum um den 60-Prozent-Wert. Mit Ausnahme des Jahres 2013 werden etwas mehr als 60 Prozent der im Land Brandenburg jährlich entsorgten Abfallmengen Beseitigungsverfahren zugeführt.
 
-- [Säulendiagramm der Verteilung der im Land Brandenburg jährlich entsorgten Mengen gefährlicher Abfälle nach Verwertungs- und Beseitigungsverfahren in den Jahren 2010 bis 2019: 2010 wurden 682 Tausend Tonnen beseitigt und 444 Tausend Tonnen verwertet; 2019 wurden 744 Tausend Tonnen beseitigt und 469 Tausend Tonnen verwertet. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_51.png" alt="Säulendiagramm der Verteilung der im Land Brandenburg jährlich entsorgten Mengen gefährlicher Abfälle nach Verwertungs- und Beseitigungsverfahren in den Jahren 2010 bis 2019: 2010 wurden 682 Tausend Tonnen beseitigt und 444 Tausend Tonnen verwertet; 2019 wurden 744 Tausend Tonnen beseitigt und 469 Tausend Tonnen verwertet." />
+
 
 - Abbildung 4-51: Verteilung der im Land Brandenburg jährlich entsorgten Mengen gefährlicher Abfälle nach Verwertungs- und Beseitigungsverfahren in den Jahren 2010 bis 2019
 
@@ -1562,7 +1612,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Die dritte Gruppe umfasst Abfälle, die weit überwiegend Beseitigungsverfahren zugeführt werden. Dies sind die Abfälle der Kategorien Mineralische Abfälle (Tiefbau), Schlämme aus der Abfallbehandlung, Schlämme von Industrieabwässern, mineralische Abfälle aus der Abfallbehandlung, Medizinische Abfälle, Altglas und PCB-haltige Abfälle.
 
-- Balkendiagramm mit den Anteilen der 2019 im Land Brandenburg beseitigten und verwerteten gefährlichen Abfälle nach Abfallkategorien: Altfahrzeuge, Batterien und Altholz 100 Prozent verwertet; Gemischte Abfälle 16 Prozent beseitigt und 84 Prozent verwertet; Elektro-Altgeräte 18 Prozent beseitigt und 82 Prozent verwertet; Sortierrückstände 33 Prozent beseitigt und 67 Prozent verwertet; Lösemittel 72 Prozent beseitigt und 28 Prozent verwertet; Altöle 73 Prozent beseitigt und 27 Prozent verwertet; Mineralische Abfälle (Hochbau) 82 Prozent beseitigt und 18 Prozent verwertet; Anorganische Abfälle 82 Prozent beseitigt und 18 Prozent verwertet; Chemische Abfälle 91 Prozent beseitigt und 9 Prozent verwertet; Mineralische Abfälle (Tiefbau) 96 Prozent beseitigt und 4 Prozent verwertet; Schlämme aus der Abfallbehandlung 96 Prozent beseitigt und 4 Prozent verwertet; Schlämme von Industrieabwässern, Abfälle aus der Abfallbehandlung, PCB-haltige Abfälle, Medizinische Abfälle und Altglas 100 Prozent beseitigt. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_52.png" alt="Balkendiagramm mit den Anteilen der 2019 im Land Brandenburg beseitigten und verwerteten gefährlichen Abfälle nach Abfallkategorien: Altfahrzeuge, Batterien und Altholz 100 Prozent verwertet; Gemischte Abfälle 16 Prozent beseitigt und 84 Prozent verwertet; Elektro-Altgeräte 18 Prozent beseitigt und 82 Prozent verwertet; Sortierrückstände 33 Prozent beseitigt und 67 Prozent verwertet; Lösemittel 72 Prozent beseitigt und 28 Prozent verwertet; Altöle 73 Prozent beseitigt und 27 Prozent verwertet; Mineralische Abfälle (Hochbau) 82 Prozent beseitigt und 18 Prozent verwertet; Anorganische Abfälle 82 Prozent beseitigt und 18 Prozent verwertet; Chemische Abfälle 91 Prozent beseitigt und 9 Prozent verwertet; Mineralische Abfälle (Tiefbau) 96 Prozent beseitigt und 4 Prozent verwertet; Schlämme aus der Abfallbehandlung 96 Prozent beseitigt und 4 Prozent verwertet; Schlämme von Industrieabwässern, Abfälle aus der Abfallbehandlung, PCB-haltige Abfälle, Medizinische Abfälle und Altglas 100 Prozent beseitigt." />
+
 
 - Abbildung 4-52: Anteile der 2019 im Land Brandenburg beseitigten und verwerteten gefährlichen Abfälle nach Abfallkategorien
 
@@ -1570,7 +1621,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Tabelle 4-33: Mengen der im Land Brandenburg 2019 entsorgten gefährlichen Abfälle nach Entsorgungsverfahren
 
-<table><thead><tr><th>Kürzel</th><th>Bezeichnung</th><th>Menge \t\]</th><th>Anteil</th></tr></thead><tbody><tr><td>D 1</td><td>Ablagerungen in oder auf dem Boden (zum Beispiel Deponien)</td><td>466.939</td><td>38 %</td></tr><tr><td>D 8</td><td>Biologische Behandlung, die nicht an anderer Stelle in dieser Anlage beschrieben ist und durch die Endverbindungen oder Gemische entstehen, die mit einem der in D 1 bis D 12 aufgeführten Verfahren entsorgt werden</td><td>14.674</td><td>1 %</td></tr><tr><td>D 9</td><td>Chemisch-physikalische Behandlung, die nicht an anderer Stelle in dieser Anlage beschrieben ist und durch die Endverbindungen oder Gemische entstehen, die mit einem der in D 1 bis D 12 aufgeführten Verfahren entsorgt werden (zum Beispiel Verdampfen, Trocknen, Kalzinieren)</td><td>73.840</td><td>6 %</td></tr><tr><td>D 10</td><td>Verbrennung an Land</td><td>102.406</td><td>8 %</td></tr><tr><td>D 13</td><td>Vermengung oder Vermischung vor Anwendung eines der in D 1 bis D 12 aufgeführten Verfahren</td><td>29.727</td><td>2 %</td></tr><tr><td>D 14</td><td>Neuverpacken vor Anwendung eines der in D 1 bis D 13 aufgeführten Verfahren</td><td>2.480</td><td>0 %</td></tr><tr><td>D 15</td><td>Lagerung bis zur Anwendung eines der in D 1 bis D 14 aufgeführten Verfahren (ausgenommen zeitweilige Lagerung bis zur Sammlung auf dem Gelände der Entstehung der Abfälle)</td><td>54.231</td><td>4 %</td></tr><tr><td>R 1</td><td>Hauptverwendung als Brennstoff oder als anderes Mittel der Energieerzeugung</td><td>315.212</td><td>26 %</td></tr><tr><td>R 2</td><td>Rückgewinnung und Regenerierung von Lösemitteln</td><td>1.354</td><td>0 %</td></tr><tr><td>R 3</td><td>Recycling und Rückgewinnung organischer Stoffe, die nicht als Lösemittel verwendet werden (einschließlich der Kompostierung und sonstiger biologischer Umwandlungsverfahren)</td><td>424</td><td>0 %</td></tr><tr><td>R 4</td><td>Recycling und Rückgewinnung von Metallen und Metallverbindungen</td><td>19.136</td><td>2 %</td></tr><tr><td>R 5</td><td>Recycling und Rückgewinnung von anderen anorganischen Stoffen</td><td>68.422</td><td>6 %</td></tr><tr><td>R 7</td><td>Wiedergewinnung von Bestandteilen, die der Bekämpfung von Verunreinigungen dienen</td><td>91</td><td>0 %</td></tr><tr><td>R 9</td><td>Erneute Ölraffination oder andere Wiederverwendungen von Öl</td><td>1</td><td>0 %</td></tr><tr><td>R 12</td><td>Austausch von Abfällen, um sie einem der in R 1 bis R 11 aufgeführten Verfahren zu unterziehen</td><td>41.982</td><td>3 %</td></tr><tr><td>R 13</td><td>Lagerung von Abfällen bis zur Anwendung eines der in R 1 bis R 12 aufgeführten Verfahren (ausgenommen zeitweilige Lagerung bis zur Sammlung auf dem Gelände der Entstehung der Abfälle)</td><td>22.802</td><td>2 %</td></tr><tr><td></td><td>Keine Angabe</td><td>1</td><td>0 %</td></tr><tr><td colSpan="2">Summe</td><td>1.213.720 t</td><td>100 %</td></tr><tr><td colSpan="2">davon Beseitigung</td><td>744.296 t</td><td>61 %</td></tr><tr><td colSpan="2">davon Verwertung</td><td>469.424 t</td><td>39 %</td></tr></tbody></table>
+<table><thead><tr><th>Kürzel</th><th>Bezeichnung</th><th>Menge \[t\]</th><th>Anteil</th></tr></thead><tbody><tr><td>D 1</td><td>Ablagerungen in oder auf dem Boden (zum Beispiel Deponien)</td><td>466.939</td><td>38 %</td></tr><tr><td>D 8</td><td>Biologische Behandlung, die nicht an anderer Stelle in dieser Anlage beschrieben ist und durch die Endverbindungen oder Gemische entstehen, die mit einem der in D 1 bis D 12 aufgeführten Verfahren entsorgt werden</td><td>14.674</td><td>1 %</td></tr><tr><td>D 9</td><td>Chemisch-physikalische Behandlung, die nicht an anderer Stelle in dieser Anlage beschrieben ist und durch die Endverbindungen oder Gemische entstehen, die mit einem der in D 1 bis D 12 aufgeführten Verfahren entsorgt werden (zum Beispiel Verdampfen, Trocknen, Kalzinieren)</td><td>73.840</td><td>6 %</td></tr><tr><td>D 10</td><td>Verbrennung an Land</td><td>102.406</td><td>8 %</td></tr><tr><td>D 13</td><td>Vermengung oder Vermischung vor Anwendung eines der in D 1 bis D 12 aufgeführten Verfahren</td><td>29.727</td><td>2 %</td></tr><tr><td>D 14</td><td>Neuverpacken vor Anwendung eines der in D 1 bis D 13 aufgeführten Verfahren</td><td>2.480</td><td>0 %</td></tr><tr><td>D 15</td><td>Lagerung bis zur Anwendung eines der in D 1 bis D 14 aufgeführten Verfahren (ausgenommen zeitweilige Lagerung bis zur Sammlung auf dem Gelände der Entstehung der Abfälle)</td><td>54.231</td><td>4 %</td></tr><tr><td>R 1</td><td>Hauptverwendung als Brennstoff oder als anderes Mittel der Energieerzeugung</td><td>315.212</td><td>26 %</td></tr><tr><td>R 2</td><td>Rückgewinnung und Regenerierung von Lösemitteln</td><td>1.354</td><td>0 %</td></tr><tr><td>R 3</td><td>Recycling und Rückgewinnung organischer Stoffe, die nicht als Lösemittel verwendet werden (einschließlich der Kompostierung und sonstiger biologischer Umwandlungsverfahren)</td><td>424</td><td>0 %</td></tr><tr><td>R 4</td><td>Recycling und Rückgewinnung von Metallen und Metallverbindungen</td><td>19.136</td><td>2 %</td></tr><tr><td>R 5</td><td>Recycling und Rückgewinnung von anderen anorganischen Stoffen</td><td>68.422</td><td>6 %</td></tr><tr><td>R 7</td><td>Wiedergewinnung von Bestandteilen, die der Bekämpfung von Verunreinigungen dienen</td><td>91</td><td>0 %</td></tr><tr><td>R 9</td><td>Erneute Ölraffination oder andere Wiederverwendungen von Öl</td><td>1</td><td>0 %</td></tr><tr><td>R 12</td><td>Austausch von Abfällen, um sie einem der in R 1 bis R 11 aufgeführten Verfahren zu unterziehen</td><td>41.982</td><td>3 %</td></tr><tr><td>R 13</td><td>Lagerung von Abfällen bis zur Anwendung eines der in R 1 bis R 12 aufgeführten Verfahren (ausgenommen zeitweilige Lagerung bis zur Sammlung auf dem Gelände der Entstehung der Abfälle)</td><td>22.802</td><td>2 %</td></tr><tr><td></td><td>Keine Angabe</td><td>1</td><td>0 %</td></tr><tr><td colSpan="2">Summe</td><td>1.213.720 t</td><td>100 %</td></tr><tr><td colSpan="2">davon Beseitigung</td><td>744.296 t</td><td>61 %</td></tr><tr><td colSpan="2">davon Verwertung</td><td>469.424 t</td><td>39 %</td></tr></tbody></table>
 
 - „0 %“: Wert \< 0,5 %
 
@@ -1680,19 +1731,21 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Die Verteilung der im Land Brandenburg angefallenen und außerhalb des Landes Brandenburg jährlich entsorgten Mengen gefährlicher Abfälle nach Verwertungs- und Beseitigungsverfahren ist in Abbildung 4-53 dargestellt. Es zeigt sich für den Betrachtungszeitraum ein schwacher ansteigender Trend der verwerteten Mengen. Seit dem Jahr 2016 werden mehr als die Hälfte der im Land Brandenburg angefallenen und außerhalb des Landes entsorgten Abfälle verwertet.
 
-- [Säulendiagramm der Verteilung der außerhalb des Landes Brandenburg jährlich entsorgten Mengen gefährlicher Abfälle auf Verwertungs- und Beseitigungsverfahren in den Jahren 2010 bis 2019: 2010 wurden 255 Tausend Tonnen beseitigt und 178 Tausend Tonnen verwertet; 2019 wurden 214 Tausend Tonnen beseitigt und 255 Tausend Tonnen verwertet. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_53.png" alt="Säulendiagramm der Verteilung der außerhalb des Landes Brandenburg jährlich entsorgten Mengen gefährlicher Abfälle auf Verwertungs- und Beseitigungsverfahren in den Jahren 2010 bis 2019: 2010 wurden 255 Tausend Tonnen beseitigt und 178 Tausend Tonnen verwertet; 2019 wurden 214 Tausend Tonnen beseitigt und 255 Tausend Tonnen verwertet." />
+
 
 - Abbildung 4-53: Verteilung der außerhalb des Landes Brandenburg jährlich entsorgten Mengen gefährlicher Abfälle auf Verwertungs- und Beseitigungsverfahren in den Jahren 2010 bis 2019
 
 - Eine Darstellung der Verteilung der in den einzelnen Kategorien angefallenen Abfallmengen in 2019 auf Beseitigungs- und Verwertungsverfahren befindet sich in Abbildung 4-54. Es zeigt sich, dass Abfälle für die gesetzliche Rücknahme- und Rückgabepflichten gelten, vollständig oder fast vollständig verwertet werden. Das sind Abfälle der Kategorien Altfahrzeuge, Elektro- und Elektronik-Altgeräte und Batterien. Daran schließen sich die Abfälle der Kategorien Altholz, die überwiegend energetisch verwertet werden, sowie Verbrennungsrückstände an. Abfälle der Kategorie Verbrennungsrückstände werden weit überwiegend dem Recycling und der Rückgewinnung von Metallen und Metallverbindungen (Verwertungsverfahren R 4) zugeführt.
 
-- Balkendiagramm der Anteile der 2019 im Land Brandenburg angefallenen und außerhalb des Landes beseitigten und verwerteten gefährlichen Abfälle nach Abfallkategorien: Altfahrzeuge, Elektro-Altgeräte, Batterien und Altholz 100 Prozent verwertet; Verbrennungsrückstände 2 Prozent beseitigt und 98 Prozent verwertet; Altöle 11 Prozent beseitigt und 89 Prozent verwertet; Abfälle aus der Abfallbehandlung 36 Prozent beseitigt und 64 Prozent verwertet; Sortierrückstände 42 Prozent beseitigt und 58 Prozent verwertet; Gemischte Abfälle 58 Prozent beseitigt und 42 Prozent verwertet; Mineralische Abfälle (Hochbau) 61 Prozent beseitigt und 39 Prozent verwertet; Anorganische Abfälle 63 Prozent beseitigt und 37 Prozent verwertet; Schlämme von Industrieabwässern 65 Prozent beseitigt und 35 Prozent verwertet; Lösemittel 69 Prozent beseitigt und 31 Prozent verwertet; Chemische Abfälle 75 Prozent beseitigt und 25 Prozent verwertet; Mineralische Abfälle (Tiefbau) 99 Prozent beseitigt und 1 Prozent verwertet; Schlämme aus der Abfallbehandlung, PCB-haltige Abfälle, Medizinische Abfälle und Altglas 100 Prozent beseitigt. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_204_54.png" alt="Balkendiagramm der Anteile der 2019 im Land Brandenburg angefallenen und außerhalb des Landes beseitigten und verwerteten gefährlichen Abfälle nach Abfallkategorien: Altfahrzeuge, Elektro-Altgeräte, Batterien und Altholz 100 Prozent verwertet; Verbrennungsrückstände 2 Prozent beseitigt und 98 Prozent verwertet; Altöle 11 Prozent beseitigt und 89 Prozent verwertet; Abfälle aus der Abfallbehandlung 36 Prozent beseitigt und 64 Prozent verwertet; Sortierrückstände 42 Prozent beseitigt und 58 Prozent verwertet; Gemischte Abfälle 58 Prozent beseitigt und 42 Prozent verwertet; Mineralische Abfälle (Hochbau) 61 Prozent beseitigt und 39 Prozent verwertet; Anorganische Abfälle 63 Prozent beseitigt und 37 Prozent verwertet; Schlämme von Industrieabwässern 65 Prozent beseitigt und 35 Prozent verwertet; Lösemittel 69 Prozent beseitigt und 31 Prozent verwertet; Chemische Abfälle 75 Prozent beseitigt und 25 Prozent verwertet; Mineralische Abfälle (Tiefbau) 99 Prozent beseitigt und 1 Prozent verwertet; Schlämme aus der Abfallbehandlung, PCB-haltige Abfälle, Medizinische Abfälle und Altglas 100 Prozent beseitigt." />
+
 
 - Abbildung 4-54: Anteile der 2019 im Land Brandenburg angefallenen und außerhalb des Landes beseitigten und verwerteten gefährlichen Abfälle nach Abfallkategorien
 
 - Darauf folgt die Gruppe der Abfälle, die verwertet, aber auch mit einem zunehmenden Anteil Beseitigungsverfahren zugeführt werden (Kategorien Altöle bis Chemische Abfälle).
 
-- Abfälle der Kategorie Altöle werden entsprechend der AltölV \33\] größtenteils verwertet. Es gibt aber auch Altöle, die nicht zur aufbereitungspflichtigen Sammelkategorie 1 der AltölV \[33\] gehören und Beseitigungsverfahren zugeführt werden.
+- Abfälle der Kategorie Altöle werden entsprechend der AltölV \[33\] größtenteils verwertet. Es gibt aber auch Altöle, die nicht zur aufbereitungspflichtigen Sammelkategorie 1 der AltölV \[33\] gehören und Beseitigungsverfahren zugeführt werden.
 
 - Abfälle der Kategorie Abfälle aus der Abfallbehandlung stammen aus der Verbrennung oder Pyrolyse von Abfällen. Die größten Mengenanteile dieser Abfälle werden dem Bergversatz zugeführt (Verwertungsverfahren R 5) oder auf DK III-Deponien abgelagert (Beseitigungsverfahren D 1).
 
@@ -1861,19 +1914,21 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - In Abbildung 5-1 sind für die Jahre 2015 bis 2020 für den in Brandenburg angefallenen gefährlichen teerhaltigen Straßenaufbruch die jeweils vorgesehenen Endentsorgungsverfahren zugeordnet. Für die Auswertung wurden alle Abfälle, die in vorläufigen Verfahren (vorbereitende Verfahren, Zwischenlagerung) entsorgt wurden, dem anschließend vorgesehenen Endentsorgungsverfahren zugeordnet. Entsorgungen aus vorläufigen Verfahren wurden nicht berücksichtigt.
 
-- [Säulendiagramm der Endentsorgungswege für gefährlichen teerhaltigen Straßenaufbruch, Abfallverzeichnisverordnungs-Schlüssel 170301\*, aus Brandenburg in den Jahren 2015 bis 2020:  2015 25 Prozent Deponierung, 4 Prozent Sonderabfallverbrennung und thermische Bodenreinigung, 5 Prozent Verwertung im Zementwerk und 11 Prozent Thermische Behandlung und Recycling in den Niederlanden; 2020 23 Prozent Deponierung, 0 Prozent Sonderabfallverbrennung und thermische Bodenreinigung, 9 Prozent Verwertung im Zementwerk und 12 Prozent Thermische Behandlung und Recycling in den Niederlanden. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_205_1.png" alt="Säulendiagramm der Endentsorgungswege für gefährlichen teerhaltigen Straßenaufbruch, Abfallverzeichnisverordnungs-Schlüssel 170301\*, aus Brandenburg in den Jahren 2015 bis 2020:  2015 25 Prozent Deponierung, 4 Prozent Sonderabfallverbrennung und thermische Bodenreinigung, 5 Prozent Verwertung im Zementwerk und 11 Prozent Thermische Behandlung und Recycling in den Niederlanden; 2020 23 Prozent Deponierung, 0 Prozent Sonderabfallverbrennung und thermische Bodenreinigung, 9 Prozent Verwertung im Zementwerk und 12 Prozent Thermische Behandlung und Recycling in den Niederlanden." />
+
 
 - Abbildung 5-1: Endentsorgungswege für gefährlichen teerhaltigen Straßenaufbruch, AVV-Schlüssel 170301\*, aus Brandenburg in den Jahren 2015 bis 2020
 
 - Die insgesamt zur Entsorgung anfallenden Mengen sind maßgeblich abhängig von Umfang und Art der Sanierungsmaßnahmen im Straßen- und Wegebau.
 
-- Obgleich Verfahren mit Schadstoffentfrachtung und stofflicher Verwertung aus Umweltgesichtspunkten die nach der Abfallhierarchie gemäß § 6 KrWG \25\] vorzuziehende Entsorgungsoption darstellen und Anlagenkonzepte hierfür prinzipiell bestehen, reichen die verfügbaren Kapazitäten zum Zeitpunkt der Planerstellung nicht aus, um den Abfallstrom insgesamt einer solchen hochwertigen Verwertung zuzuführen.
+- Obgleich Verfahren mit Schadstoffentfrachtung und stofflicher Verwertung aus Umweltgesichtspunkten die nach der Abfallhierarchie gemäß § 6 KrWG \[25\] vorzuziehende Entsorgungsoption darstellen und Anlagenkonzepte hierfür prinzipiell bestehen, reichen die verfügbaren Kapazitäten zum Zeitpunkt der Planerstellung nicht aus, um den Abfallstrom insgesamt einer solchen hochwertigen Verwertung zuzuführen.
 
 - Zwischen 2015 und 2020 wurden insgesamt circa 100.000 t gefährlicher teerhaltiger Straßenaufbruch aus Brandenburg einer Beseitigung zugeführt. Zukünftig könnte der gesamte Abfallstrom verwertet werden. Voraussetzung dafür ist der Aufbau von weiteren möglichst ortsnahen Kapazitäten zur stofflichen Verwertung von teerhaltigem Straßenaufbruch. Darüber hinaus könnte auch nicht gefährlicher teerhaltiger Straßenaufbruch, der wegen erhöhter Schadstoffgehalte ebenfalls nicht für einen unmittelbaren Wiedereinbau geeignet ist, in solchen Anlagen behandelt werden. Gezielte Förderungen können zur Umsetzung entsprechender Anlagenkonzepte beitragen. So lange Kapazitäten zur stofflichen Verwertung allerdings nur beschränkt zur Verfügung stehen, soll nach Möglichkeit darauf hingewirkt werden, dass vorrangig höher belasteter teerhaltiger Straßenaufbruch oder solcher mit einem höheren Gefährdungspotential einer thermischen Verwertung zugeführt wird, der andernfalls auf Deponien der Klassen II und III abgelagert werden müsste.
 
 - Kohlenteerhaltige Bitumengemische machten in 2020 den fünftgrößten Abfallstrom der im Land Brandenburg erzeugten gefährlichen Abfälle aus. Prognostisch ist im Zeitraum 2020 bis 2030 im Mittel mit einer leichten Zunahme der jährlich zu entsorgenden Abfallmenge auf etwa 60.000 t/a zu rechnen (siehe Abbildung 5-2). Maßnahmen, die zur Steigerung der thermischen Behandlung und anschließendem Recycling von teerhaltigem Straßenaufbruch beitragen, sind daher sehr gut zur Zielerreichung geeignet.
 
-- [Liniendiagramm der jährlichen Entsorgungsmengen der Abfallart 170301\* kohlenteerhaltige Bitumengemische aus Brandenburg zwischen 2010 und 2020 sowie Abfallmengenprognose bis 2030: Der Istwert für 2010 betrug 5 Tausend Tonnen und für 2020 57 Tausend Tonnen. Der Prognosewert für 2030 beträgt 62 Tausend Tonnen. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_205_2.png" alt="Liniendiagramm der jährlichen Entsorgungsmengen der Abfallart 170301\* kohlenteerhaltige Bitumengemische aus Brandenburg zwischen 2010 und 2020 sowie Abfallmengenprognose bis 2030: Der Istwert für 2010 betrug 5 Tausend Tonnen und für 2020 57 Tausend Tonnen. Der Prognosewert für 2030 beträgt 62 Tausend Tonnen." />
+
 
 - Abbildung 5-2: Jährliche Entsorgungsmengen der Abfallart 170301\* „kohlenteerhaltige Bitumengemische“ aus Brandenburg zwischen 2010 und 2020 sowie Abfallmengenprognose bis 2030
 
@@ -1885,7 +1940,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Durch Auswertung der Begleitscheine für Bodenwaschanlagen in Brandenburg kann die Reduzierung des Aufkommens an gefährlichen Abfällen im Zuge der Behandlung abgeschätzt werden. Im Zeitraum 2010 bis 2019 lag der Massenanteil des gefährlichen Abfalls, der die Anlagen nach der Behandlung verlässt, gemessen an der insgesamt zugeführten Masse gefährlichen Abfalls rein rechnerisch bei etwa 6 Prozent. Dabei variieren die Werte je nach eingesetzter Technik, Materialbeschaffenheit und Schadstofffracht bis zu 12 Prozent.
 
-- Die gewaschenen, ungefährlichen Abfälle erreichten Z 2-Zuordnungswerte oder besser, in der Regel Z 1.2 nach den Zuordnungswerten der LAGA-Mitteilung 20 \69\], und waren somit für eine Verwertung in bestimmten Maßnahmen grundsätzlich geeignet. Soweit im Rahmen der Nachweisführung keine ausreichenden Belege über eine Zuführung zur Verwertung im Anschluss an die Bodenreinigung vorgelegt werden, erfolgt allerdings formal eine Einstufung als Abfall zur Beseitigung, auch wenn der Abfall tatsächlich einer Verwertung zugeführt wurde. Auf Grundlage von Registerauswertungen und Brancheninformationen ist anzunehmen, dass etwa 80 Prozent bis 90 Prozent der die Bodenbehandlungsanlagen verlassenden ungefährlichen Abfälle tatsächlich stofflich verwertet werden, vornehmlich in der Sanierung von Altablagerungen und bei der Profilierung von Deponien, zu einem geringeren Anteil auch im Tiefbau.
+- Die gewaschenen, ungefährlichen Abfälle erreichten Z 2-Zuordnungswerte oder besser, in der Regel Z 1.2 nach den Zuordnungswerten der LAGA-Mitteilung 20 \[69\], und waren somit für eine Verwertung in bestimmten Maßnahmen grundsätzlich geeignet. Soweit im Rahmen der Nachweisführung keine ausreichenden Belege über eine Zuführung zur Verwertung im Anschluss an die Bodenreinigung vorgelegt werden, erfolgt allerdings formal eine Einstufung als Abfall zur Beseitigung, auch wenn der Abfall tatsächlich einer Verwertung zugeführt wurde. Auf Grundlage von Registerauswertungen und Brancheninformationen ist anzunehmen, dass etwa 80 Prozent bis 90 Prozent der die Bodenbehandlungsanlagen verlassenden ungefährlichen Abfälle tatsächlich stofflich verwertet werden, vornehmlich in der Sanierung von Altablagerungen und bei der Profilierung von Deponien, zu einem geringeren Anteil auch im Tiefbau.
 
 - Zur weiteren Reduzierung von zu beseitigenden gefährlichen mineralischen Abfällen auf Deponien und zur Steigerung der Verwertung soll zukünftig eine konsequente Steuerung von hierfür geeigneten Abfällen in Bodenreinigungsanlagen erfolgen. Die unmittelbare Beseitigung auf Deponien von gefährlichen mineralischen Abfällen, die sich grundsätzlich für eine Behandlung eignen, soll damit unterbunden werden. Diese Maßnahme dient der Umsetzung der Abfallhierarchie nach KrWG und wird für Abfälle aus Berlin bereits im Rahmen der Vorabkontrolle durch die SBB praktiziert.
 
@@ -1893,7 +1948,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Das Potential für die Steigerung der Menge verwertbarer mineralischer Abfälle durch eine konsequente Umsteuerung dieser Abfälle in Bodenreinigungsanlagen lässt sich auf der Grundlage der bisher auf Deponien entsorgten Mengen in etwa abschätzen. Da es im Einzelfall vorkommt, dass wegen spezieller Abfalleigenschaften (zum Beispiel Asbestbelastung, hoher Feinkornanteil) oder Kapazitätsengpässen eine Behandlung der Abfälle nicht möglich ist, erfolgte die Potentialermittlung unter der Annahme, dass 10 Prozent der Abfälle weiterhin ohne Vorbehandlung deponiert werden müssen. Auf der Grundlage der Prognose für das Jahr 2029 liegt das Potential für die zukünftig zusätzlich in Bodenwaschanlagen steuerbare Abfallmenge bei etwa 92.000 t/a (vergleiche Abbildung 5-3). Auf der Grundlage der Entsorgungsdaten von Brandenburger Bodenreinigungsanlagen ist davon auszugehen, dass im Ergebnis der Behandlung potentiell 94 Prozent dieser Menge als gewaschene ungefährliche Abfälle anfallen. In der Praxis ist davon auszugehen, dass 80 Prozent bis 90 Prozent dieses Potentials tatsächlich einer Verwertung zugeführt werden. Mithin ist im Jahr 2029 durch eine konsequente Zuweisung geeigneter Abfälle in Bodenwaschanlagen eine Steigerung der verwerteten Abfallmengen um circa 71.000 t/a bis 79.000 t/a möglich. Damit ist bei der Umsetzung einer entsprechenden Steuerungspraxis bei der Zuweisung von Abfällen von einer sehr guten Eignung zur Zielerreichung auszugehen.
 
-- [Säulendiagramm mit der Potentialermittlung für die Umsteuerung von Bauschuttgemischen (Abfallverzeichnisverordnungs-Schlüssel 170106\*) und belasteten Böden (Abfallverzeichnisverordnungs-Schlüssel 170503\*) aus Brandenburg von der Deponierung in eine Behandlung durch Bodenwäsche: Durchschnittliche Jahresentsorgungsmengen im Zeitraum 2015 bis 2020: Deponie 75 Tausend Tonnen pro Jahr, Bodenwäsche 79 Tausend Tonnen pro Jahr, Sonstige Verfahren 39 Tausend Tonnen pro Jahr; Prognostizierte Entsorgungsmengen im Jahr 2029 ohne Steuerung (Steuerung durch Zuweisung von geeigneten Abfällen in Bodenwaschanlagen): Deponie 102 Tausend Tonnen pro Jahr, Bodenwäsche 52 Tausend Tonnen pro Jahr, Sonstige Verfahren 27 Tausend Tonnen pro Jahr; Prognostizierte Entsorgungsmengen im Jahr 2029 mit Steuerung: Deponie 10 Tausend Tonnen pro Jahr, Bodenwäsche 144 Tausend Tonnen pro Jahr (Potential: 92 Tausend Tonnen pro Jahr), Sonstige Verfahren 27 Tausend Tonnen pro Jahr. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_205_3.png" alt="Säulendiagramm mit der Potentialermittlung für die Umsteuerung von Bauschuttgemischen (Abfallverzeichnisverordnungs-Schlüssel 170106\*) und belasteten Böden (Abfallverzeichnisverordnungs-Schlüssel 170503\*) aus Brandenburg von der Deponierung in eine Behandlung durch Bodenwäsche: Durchschnittliche Jahresentsorgungsmengen im Zeitraum 2015 bis 2020: Deponie 75 Tausend Tonnen pro Jahr, Bodenwäsche 79 Tausend Tonnen pro Jahr, Sonstige Verfahren 39 Tausend Tonnen pro Jahr; Prognostizierte Entsorgungsmengen im Jahr 2029 ohne Steuerung (Steuerung durch Zuweisung von geeigneten Abfällen in Bodenwaschanlagen): Deponie 102 Tausend Tonnen pro Jahr, Bodenwäsche 52 Tausend Tonnen pro Jahr, Sonstige Verfahren 27 Tausend Tonnen pro Jahr; Prognostizierte Entsorgungsmengen im Jahr 2029 mit Steuerung: Deponie 10 Tausend Tonnen pro Jahr, Bodenwäsche 144 Tausend Tonnen pro Jahr (Potential: 92 Tausend Tonnen pro Jahr), Sonstige Verfahren 27 Tausend Tonnen pro Jahr." />
+
 
 - Abbildung 5-3: Potentialermittlung für die Umsteuerung von Bauschuttgemischen (170106\*) und belasteten Böden (170503\*) aus Brandenburg von der Deponierung in eine Behandlung durch Bodenwäsche
 
@@ -1901,7 +1957,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Abfälle, die beim Abriss oder bei der Sanierung von Gebäuden und anderen baulichen Anlagen entstehen (Abfälle aus dem Hochbau), gehören zu den mengenmäßig bedeutendsten Abfallkategorien. Wegen des insgesamt enthaltenen Wertstoffpotentials hat der Abfallstrom eine hohe Relevanz für die Ressourcenschonung. Allerdings befinden sich in der Bausubstanz auch zahlreiche Schadstoffe, für viele bestehen inzwischen Verwendungsverbote. Zu den am häufigsten vorkommenden Schadstoffen gehören Asbest, künstliche Mineralfaser (KMF), polyzyklische aromatische Kohlenwasserstoffe (PAK), PCB, Wirkstoffe in Holzschutzmitteln (wie Pentachlorphenol, Lindan, DDT) und Schwermetalle.
 
-- Um bei Abriss oder Sanierung Kontaminationen von verwertbaren Bestandteilen zu vermeiden und das Aufkommen an gefährlichen Abfällen zu minimieren, kommt der Erkundung der Bausubstanz bereits vor dem Abriss und dem konsequenten separaten Ausbau schadstoffhaltiger Baustoffe und Bauprodukte eine besondere Bedeutung zu. Ein besonderes Augenmerk liegt dabei auf asbesthaltigen Baustoffen wegen der weiten Verbreitung in der Bausubstanz und seiner gesundheitsschädlichen Wirkung. Bei Bauwerken, mit dessen Errichtung vor dem 31. Oktober 1993 begonnen wurde, kann die Verwendung von asbesthaltigen Bauprodukten in der Regel nicht ausgeschlossen werden. Daher ist in diesen Fällen eine anlassbezogene Erkundung auf Schadstoffe bereits vor einem Rückbau oder einer Sanierung regelmäßig erforderlich. Auf dieser Grundlage sind gefährliche Abfälle separat auszubauen und getrennt zu entsorgen. Hinweise zur praktischen Umsetzung zur Schadstoffausschleusung beim Rückbau von Gebäuden enthalten der Brandenburger Leitfaden für den Rückbau von Gebäuden \55\] sowie die LAGA-Mitteilung 23 \[70\]. Eine Konkretisierung der Vorgaben zur Vorerkundung und Ausschleusung von Schadstoffen bei Rückbau und Sanierung sowie eine verstärkte Durchsetzung der Anforderungen kann dazu führen, dass Querkontaminationen vermieden und die Menge der zu entsorgenden gefährlichen Abfälle reduziert wird.
+- Um bei Abriss oder Sanierung Kontaminationen von verwertbaren Bestandteilen zu vermeiden und das Aufkommen an gefährlichen Abfällen zu minimieren, kommt der Erkundung der Bausubstanz bereits vor dem Abriss und dem konsequenten separaten Ausbau schadstoffhaltiger Baustoffe und Bauprodukte eine besondere Bedeutung zu. Ein besonderes Augenmerk liegt dabei auf asbesthaltigen Baustoffen wegen der weiten Verbreitung in der Bausubstanz und seiner gesundheitsschädlichen Wirkung. Bei Bauwerken, mit dessen Errichtung vor dem 31. Oktober 1993 begonnen wurde, kann die Verwendung von asbesthaltigen Bauprodukten in der Regel nicht ausgeschlossen werden. Daher ist in diesen Fällen eine anlassbezogene Erkundung auf Schadstoffe bereits vor einem Rückbau oder einer Sanierung regelmäßig erforderlich. Auf dieser Grundlage sind gefährliche Abfälle separat auszubauen und getrennt zu entsorgen. Hinweise zur praktischen Umsetzung zur Schadstoffausschleusung beim Rückbau von Gebäuden enthalten der Brandenburger Leitfaden für den Rückbau von Gebäuden \[55\] sowie die LAGA-Mitteilung 23 \[70\]. Eine Konkretisierung der Vorgaben zur Vorerkundung und Ausschleusung von Schadstoffen bei Rückbau und Sanierung sowie eine verstärkte Durchsetzung der Anforderungen kann dazu führen, dass Querkontaminationen vermieden und die Menge der zu entsorgenden gefährlichen Abfälle reduziert wird.
 
 ## 5\.3 Ziele und Maßnahmen der Abfallbeseitigung
 
@@ -1958,7 +2014,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Es wurde festgestellt, dass etwas mehr als ein Drittel der als gefährlich eingestuften brandenburgischen Teer- oder Bitumenpappenabfälle asbesthaltig waren (vergleiche Abbildung 5-4).
 
-- [Säulen- und Liniendiagramm mit dem Aufkommen an asbesthaltiger Teer- oder Bitumenpappe und nicht asbest-, aber teerhaltigen Dichtungsbahnen (zum Beispiel Dachpappe) im Land Brandenburg in den Jahren 2019 bis 2022:  2019 6 Tausend Tonnen teerhaltige Dichtungsbahnen, zum Beispiel Dachpappe und 2,3 Tausend Tonnen asbesthaltige Teer- oder Bitumenpappe;  2022 4,8 Tausend Tonnen teerhaltige Dichtungsbahnen, zum Beispiel Dachpappe und 2,7 Tausend Tonnen asbesthaltige Teer- oder Bitumenpappe; Steigerung von 28 Prozent auf 36 Prozent asbesthaltiger Teer- und Bitumenpappe. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_205_4.png" alt="Säulen- und Liniendiagramm mit dem Aufkommen an asbesthaltiger Teer- oder Bitumenpappe und nicht asbest-, aber teerhaltigen Dichtungsbahnen (zum Beispiel Dachpappe) im Land Brandenburg in den Jahren 2019 bis 2022:  2019 6 Tausend Tonnen teerhaltige Dichtungsbahnen, zum Beispiel Dachpappe und 2,3 Tausend Tonnen asbesthaltige Teer- oder Bitumenpappe;  2022 4,8 Tausend Tonnen teerhaltige Dichtungsbahnen, zum Beispiel Dachpappe und 2,7 Tausend Tonnen asbesthaltige Teer- oder Bitumenpappe; Steigerung von 28 Prozent auf 36 Prozent asbesthaltiger Teer- und Bitumenpappe." />
+
 
 - Abbildung 5-4: Aufkommen an asbesthaltiger Teer- oder Bitumenpappe und nicht asbest-, aber teerhaltigen Dichtungsbahnen (zum Beispiel Dachpappe) im Land Brandenburg in den Jahren 2019 bis 2022
 
@@ -1990,13 +2047,14 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Asbesthaltige Abfälle sind separat von den asbestfreien Teer- oder Bitumenpappen zu erfassen, einzusammeln, zu transportieren, zu lagern und zu entsorgen. Wenn Asbest oder sonstige karzinogene Fasern im Abfall festgestellt wurden, ist eine thermische Abfallbehandlung/Verbrennung sowie eine Vorbehandlung unzulässig.
 
-- Säulendiagramm der Entsorgungswege der im Entsorgungsraum Berlin und Brandenburg angefallenen asbesthaltigen Abfälle aus Dichtungsbahnen in den Jahren 2019 bis 2022:  2019 wurden 2,2 Tausend Tonnen Abfälle auf Deponien der Klasse 3, 3 Tausend Tonnen Abfälle auf Deponien der Klasse 2 und 1,6 Tausend Tonnen in Untertagedeponien entsorgt. 2022 wurden 2,1 Tausend Tonnen Abfälle auf Deponien der Klasse 3, 2,1 Tausend Tonnen Abfälle auf Deponien der Klasse 2 und 1,2 Tausend Tonnen Abfälle in Untertagedeponien entsorgt. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_205_5.png" alt="Säulendiagramm der Entsorgungswege der im Entsorgungsraum Berlin und Brandenburg angefallenen asbesthaltigen Abfälle aus Dichtungsbahnen in den Jahren 2019 bis 2022:  2019 wurden 2,2 Tausend Tonnen Abfälle auf Deponien der Klasse 3, 3 Tausend Tonnen Abfälle auf Deponien der Klasse 2 und 1,6 Tausend Tonnen in Untertagedeponien entsorgt. 2022 wurden 2,1 Tausend Tonnen Abfälle auf Deponien der Klasse 3, 2,1 Tausend Tonnen Abfälle auf Deponien der Klasse 2 und 1,2 Tausend Tonnen Abfälle in Untertagedeponien entsorgt." />
+
 
 - Abbildung 5-5: Entsorgungswege der im Entsorgungsraum Berlin und Brandenburg angefallenen asbesthaltigen Abfälle aus Dichtungsbahnen in den Jahren 2019 bis 2022
 
 - Aufgrund der hohen organischen Anteile durch das enthaltene Bitumen oder Teer ist Teer- oder Bitumenpappe grundsätzlich nicht deponierbar. Wegen des Energiegehaltes wird üblicherweise die thermische Entsorgung/Verbrennung genutzt. Wegen der unkontrollierten Freisetzung von karzinogenen Fasern bei der thermischen Entsorgung/Verbrennung asbesthaltiger Abfälle ist dieser Entsorgungsweg - wie bereits erwähnt - aber nur für asbestfaserfreie Abfälle zulässig.
 
-- Die Entsorgung von asbesthaltiger Teer- oder Bitumenpappe erfolgt in Abhängigkeit von der Höhe des Gehaltes an PAK ausschließlich auf Deponien der Klassen DK II und DK III sowie in Untertagedeponien. Voraussetzung dafür ist eine Ausnahmegenehmigung auf Grundlage der DepV \37\] durch die für die Deponie zuständige Behörde.
+- Die Entsorgung von asbesthaltiger Teer- oder Bitumenpappe erfolgt in Abhängigkeit von der Höhe des Gehaltes an PAK ausschließlich auf Deponien der Klassen DK II und DK III sowie in Untertagedeponien. Voraussetzung dafür ist eine Ausnahmegenehmigung auf Grundlage der DepV \[37\] durch die für die Deponie zuständige Behörde.
 
 - Die Entsorgungswege asbesthaltiger Teer- oder Bitumenpappen aus den Ländern Berlin und Brandenburg in den Jahren 2019 bis 2022 sind in Abbildung 5-5 dargestellt.
 
@@ -2100,7 +2158,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Im landesweiten Altlastenkataster sind mit Stand Juni 2021 rund 29.900 Flächen erfasst. Mittlerweile sind 16 Prozent dieser Flächen saniert. Bei 67 Prozent der Flächen ist die Gefahrenermittlung beziehungsweise Bearbeitung und Sanierung noch nicht abgeschlossen. Auf 17 Prozent der Flächen hat sich der Anfangsverdacht nicht bestätigt und sie wurden archiviert \[54\].
 
-- [Tortendiagramm zur Darstellung der Altlastensituation in Brandenburg (Stand 06/2021): 18.650 Verdachtsflächen, 1.410 Altlasten und stoffliche schädliche Bodenveränderungen, 5.083 archivierte Flächen, 39 Flächen ohne Einstufung und 4.740 sanierte Flächen. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_206_1.png" alt="Tortendiagramm zur Darstellung der Altlastensituation in Brandenburg (Stand 06/2021): 18.650 Verdachtsflächen, 1.410 Altlasten und stoffliche schädliche Bodenveränderungen, 5.083 archivierte Flächen, 39 Flächen ohne Einstufung und 4.740 sanierte Flächen." />
+
 
 - Abbildung 6-1: Altlastensituation in Brandenburg, Stand 06/2021
 
@@ -2110,11 +2169,12 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Ein großer Anteil der in Brandenburg entsorgten Abfälle stammt aus dem Land Berlin. Im Durchschnitt betrug der Anteil der Berliner Abfälle in den Jahren 2002 bis 2019 rund 31 Prozent, mit einem Minimum im Jahr 2003 von etwas unter 20 Prozent und einem Maximum im Jahr 2015 von circa 46 Prozent. Im Jahr 2019 lag er etwas über 30 Prozent. Ein Vergleich der Menge der Berliner Abfälle und deren Anteil an der im Land Brandenburg entsorgten Gesamtabfallmenge zeigt deutlich, dass die in den Jahren 2011 bis 2016 erhöhten Mengen der in Brandenburg entsorgten Abfälle auf Berliner Abfallentsorgungen zurückzuführen sind, wohingegen der starke Anstieg der Jahre 2003 und 2004 nicht mit Abfällen aus dem Land Berlin begründet werden konnte.
 
-- Säulen- und Liniendiagramm zur Darstellung der Mengen an im Land Brandenburg entsorgten gefährlichen Abfällen aus dem Land Berlin und aus übrigen Herkunftsregionen sowie Anteile der Abfälle aus dem Land Berlin an der Gesamtmenge in den Jahren 2002 bis 2019:  2002: 361 Tausend Tonnen Abfälle aus dem Land Berlin, 662 Tausend Tonnen Abfälle aus übrigen Herkunftsregionen, 35 Prozent der Abfälle aus dem Land Berlin; 2019: 367 Tausend Tonnen Abfälle aus dem Land Berlin, 838 Tausend Tonnen Abfälle aus übrigen Herkunftsregionen, 30 Prozent der Abfälle aus dem Land Berlin. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_206_2.png" alt="Säulen- und Liniendiagramm zur Darstellung der Mengen an im Land Brandenburg entsorgten gefährlichen Abfällen aus dem Land Berlin und aus übrigen Herkunftsregionen sowie Anteile der Abfälle aus dem Land Berlin an der Gesamtmenge in den Jahren 2002 bis 2019:  2002: 361 Tausend Tonnen Abfälle aus dem Land Berlin, 662 Tausend Tonnen Abfälle aus übrigen Herkunftsregionen, 35 Prozent der Abfälle aus dem Land Berlin; 2019: 367 Tausend Tonnen Abfälle aus dem Land Berlin, 838 Tausend Tonnen Abfälle aus übrigen Herkunftsregionen, 30 Prozent der Abfälle aus dem Land Berlin." />
+
 
 - Abbildung 6-2: Mengen an im Land Brandenburg entsorgten gefährlichen Abfällen aus dem Land Berlin und aus übrigen Herkunftsregionen sowie Anteile der Abfälle aus dem Land Berlin an der Gesamtmenge in den Jahren 2002 bis 2019
 
-- Nach den Angaben im AWP des Landes Berlin \57\] ist im Zeitraum bis 2027 nicht zu erwarten, dass sich die aus dem Land Berlin in das Land Brandenburg verbrachten Abfallmengen ändern werden. Die Mengen der in Brandenburg beseitigten Berliner Abfälle waren in den Jahren 2010 bis 2019 starken Schwankungen unterworfen. Für den Zeitraum nach 2027 gibt es im AWP des Landes Berlin keine Angaben. Für die Aufstellung des vorliegenden AWP Teilplan „Gefährliche Abfälle“ wird für das Jahr 2029 von den in Tabelle 6-1 angegebenen Abfallmengen aus dem Land Berlin, die im Land Brandenburg beseitigt werden, ausgegangen.
+- Nach den Angaben im AWP des Landes Berlin \[57\] ist im Zeitraum bis 2027 nicht zu erwarten, dass sich die aus dem Land Berlin in das Land Brandenburg verbrachten Abfallmengen ändern werden. Die Mengen der in Brandenburg beseitigten Berliner Abfälle waren in den Jahren 2010 bis 2019 starken Schwankungen unterworfen. Für den Zeitraum nach 2027 gibt es im AWP des Landes Berlin keine Angaben. Für die Aufstellung des vorliegenden AWP Teilplan „Gefährliche Abfälle“ wird für das Jahr 2029 von den in Tabelle 6-1 angegebenen Abfallmengen aus dem Land Berlin, die im Land Brandenburg beseitigt werden, ausgegangen.
 
 - Tabelle 6-1: Für das Jahr 2029 prognostizierte Abfallmengen aus dem Land Berlin zur Beseitigung im Land Brandenburg
 
@@ -2136,7 +2196,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Die Prognose der zukünftigen Entwicklung der Abfallmengen an gefährlichen Abfällen basiert auf dem Aufkommen gefährlicher Abfälle in den Jahren 2010 bis 2019 und der Fortschreibung der Aufkommensentwicklung bis zum Jahr 2029. In Abbildung 6-3 sind Werte des Bezugszeitraums sowie die Prognosewerte für das Jahr 2029 dargestellt.
 
-- [Säulendiagramm zur Darstellung des Aufkommens an gefährlichen Abfällen im Land Brandenburg in den Jahren 2010 bis 2019 und Prognose für das Jahr 2029: 2010: 0,92 Millionen Tonnen; 2019: 1,01 Millionen Tonnen; Prognose für das Jahr 2029: 1,06 Millionen Tonnen. (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Abb_206_3.png" alt="Säulendiagramm zur Darstellung des Aufkommens an gefährlichen Abfällen im Land Brandenburg in den Jahren 2010 bis 2019 und Prognose für das Jahr 2029: 2010: 0,92 Millionen Tonnen; 2019: 1,01 Millionen Tonnen; Prognose für das Jahr 2029: 1,06 Millionen Tonnen." />
+
 
 - Abbildung 6-3: Aufkommen an gefährlichen Abfällen im Land Brandenburg in den Jahren 2010 bis 2019 und Prognose für das Jahr 2029
 

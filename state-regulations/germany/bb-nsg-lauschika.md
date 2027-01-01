@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2003-09-08"
 status: "vom 8. September 2003 ( GVBl.II/03, [Nr. 30] , S.671) geändert durch Artikel 4 der Verordnung vom 11. Dezember 2018 ( GVBl.II/19, [Nr. 5] , S.3)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsg_lauschika"
 source_retrieved_at: "2026-12-31"

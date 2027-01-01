@@ -7,7 +7,7 @@ status: "vom 17. Februar 2016 ( GVBl.II/16, [Nr. 6] ) zuletzt geändert durch Ar
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/hzv"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Verordnung über die Zulassung zu Studienplätzen in zulassungsbeschränkten Studiengängen durch die Hochschulen des Landes Brandenburg (Hochschulzulassungsverordnung - HZV)

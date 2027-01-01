@@ -5,7 +5,6 @@ kind: "Verwaltungsvorschrift"
 publication_date: "2021-04-30"
 status: "vom 30. April 2021 ( ABl./21, [Nr. 22] , S.502)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verwaltungsvorschriften/adh_tgv_2021"
 source_retrieved_at: "2026-12-31"
@@ -80,7 +79,7 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Die Verlegung der Beschäftigungsbehörde steht der Versetzung aus dienstlichen Gründen gleich. Das Gleiche gilt für die Umbildung von Körperschaften, Anstalten und Stiftungen des öffentlichen Rechts. Bei der Verlegung der Beschäftigungsbehörde behalten die Berechtigten ihr bisheriges Amt bei; es handelt sich hier nicht um eine Versetzung.
 
-- Von der Verlegung der Beschäftigungsbehörde zu unterscheiden ist deren Auflösung oder Eingliederung im Rahmen einer Körperschaftsumbildung. In diesem Fall erhalten die Berechtigten ein neues - anderes - Amt bei einer anderen Behörde und werden dorthin aus dienstlichen Gründen versetzt (vergleiche § 30 Absatz 1 und 3 sowie § 31 Absatz 1 LBG), soweit der Übergang nicht bereits gesetzlich geregelt ist (vergleiche §§ 16 bis 19 des Beamtenstatusgesetzes <br/>\BeamtStG\], § 31 LBG, Spezialgesetz wie zum Beispiel das Verbandsgemeinde- und Mitverwaltungsgesetz).
+- Von der Verlegung der Beschäftigungsbehörde zu unterscheiden ist deren Auflösung oder Eingliederung im Rahmen einer Körperschaftsumbildung. In diesem Fall erhalten die Berechtigten ein neues - anderes - Amt bei einer anderen Behörde und werden dorthin aus dienstlichen Gründen versetzt (vergleiche § 30 Absatz 1 und 3 sowie § 31 Absatz 1 LBG), soweit der Übergang nicht bereits gesetzlich geregelt ist (vergleiche §§ 16 bis 19 des Beamtenstatusgesetzes <br/>\[BeamtStG\], § 31 LBG, Spezialgesetz wie zum Beispiel das Verbandsgemeinde- und Mitverwaltungsgesetz).
 
 - Auf die Bestimmungen in § 3a BbgTGV (Trennungsgeld bei Maßnahmen des Verwaltungsumbaus) wird hingewiesen.
 
@@ -460,7 +459,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Beispiel:
 
-- [Abbildung (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_grafik_Amtsblatt_2022_2021.jpg" alt="Abbildung" />
+
 
 - 4\.1.3 Bei (Heimfahrt-)Reisen an den bisherigen Wohnort während des Bezuges von Trennungsreisegeld sind für die Bemessung des hierin enthaltenen Tagegeldes die Textziffern 3.1.3 und 3.1.4 zu beachten.
 

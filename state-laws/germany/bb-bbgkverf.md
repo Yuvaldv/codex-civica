@@ -7,7 +7,7 @@ status: "vom 5. März 2024 ( GVBl.I/24, [Nr. 10] , S., ber. [Nr. 38] ) zuletzt g
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/gesetze/bbgkverf"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Kommunalverfassung des Landes Brandenburg (Brandenburgische Kommunalverfassung - BbgKVerf)

@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "1995-06-09"
 status: "vom 9. Juni 1995 (GVBl.II/95, [Nr. 43], S.431) zuletzt geändert durch Artikel 11 der Verordnung vom 19. Januar 2021 ( GVBl.II/21, [Nr. 6] , S.4)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsgstintgraben"
 source_retrieved_at: "2026-12-31"

@@ -7,7 +7,7 @@ status: "vom 27. April 1993 (GVBl.II/93, [Nr. 30], S.212) zuletzt geändert durc
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/kitapersv"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Verordnung über die Anzahl und Qualifikation des notwendigen pädagogischen Personals in Kindertagesstätten (Kita-Personalverordnung - KitaPersV)

@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2002-09-05"
 status: "vom 5. September 2002 ( GVBl.II/02, [Nr. 29] , S.638) zuletzt geändert durch Artikel 1 der Verordnung vom 9. November 2015 ( GVBl.II/15, [Nr. 56] )"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsgtegelerfliesstal_2015"
 source_retrieved_at: "2026-12-31"

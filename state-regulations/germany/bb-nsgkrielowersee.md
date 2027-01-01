@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2004-08-31"
 status: "vom 31. August 2004 ( GVBl.II/04, [Nr. 29] , S.763) geändert durch Artikel 16 der Verordnung vom 19. August 2015 ( GVBl.II/15, [Nr. 40] )"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsgkrielowersee"
 source_retrieved_at: "2026-12-31"

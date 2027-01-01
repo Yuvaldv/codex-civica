@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2002-03-13"
 status: "vom 13. März 2002 ( GVBl.II/02, [Nr. 13] , S.258) geändert durch Artikel 10 der Verordnung vom 11. Dezember 2018 ( GVBl.II/19, [Nr. 5] , S.8)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsg_schwarzwasser_bei_lipsa"
 source_retrieved_at: "2026-12-31"

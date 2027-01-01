@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2004-08-27"
 status: "vom 27. August 2004 ( GVBl.II/04, [Nr. 29] , S.750) zuletzt geändert durch Artikel 3 der Verordnung vom 21. Juni 2023 ( GVBl.II/23, [Nr. 40] , S.2)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsgatterwasch"
 source_retrieved_at: "2026-12-31"

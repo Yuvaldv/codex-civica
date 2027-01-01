@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2012-06-20"
 status: "vom 20. Juni 2012 ( GVBl.II/12, [Nr. 47] ) geändert durch Artikel 1 der Verordnung vom 11. Dezember 2018 ( GVBl.II/19, [Nr. 5] )"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsg_duerrenhofer_moor"
 source_retrieved_at: "2026-12-31"
@@ -144,4 +143,4 @@ generated_by: "pipeline/germany/brandenburg.py"
 - Die Ministerin für Umwelt, <br/> Gesundheit und Verbraucherschutz
 - Anita Tack
 - Anlage<br/> (zu § 2 Absatz 1)
-- Das Naturschutzgebiet Dürrenhofer Moor liegt im Landkreis Dahme-Spreewald im Bereich der Gemeinde Märkische Heide und umfasst die Flurstücke 73, 75/1 teilweise, 76, 77 und 118 teilweise der Flur 1 in der Gemarkung Dürrenhofe.  (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Nr.47-1.JPG" alt="Das Naturschutzgebiet Dürrenhofer Moor liegt im Landkreis Dahme-Spreewald im Bereich der Gemeinde Märkische Heide und umfasst die Flurstücke 73, 75/1 teilweise, 76, 77 und 118 teilweise der Flur 1 in der Gemarkung Dürrenhofe. " />

@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2012-09-27"
 status: "vom 27. September 2012 ( GVBl.II/12, [Nr. 82] ) zuletzt geändert durch Artikel 133 Absatz 8 des Gesetzes vom 5. März 2024 ( GVBl.I/24, [Nr. 9] , S.49)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsgklapperberge"
 source_retrieved_at: "2026-12-31"
@@ -156,7 +155,8 @@ generated_by: "pipeline/germany/brandenburg.py"
     - Die Ministerin für Umwelt, <br/>Gesundheit und Verbraucherschutz
     - Anita Tack
     - Anlage 1 <br/>(zu § 2 Absatz 1)
-    - Das Naturschutzgebiet hat eine Größe von rund 1560 Hektar und liegt im Landkreis Uckermark in der Stadt Lychen. Es umfasst Flächen der Gemarkungen Lychen, Retzow und Rutenberg. (nur im Original)
+    - <img src="/img/germany/brandenburg/fm_69_Nr.82-1.GIF" alt="Das Naturschutzgebiet hat eine Größe von rund 1560 Hektar und liegt im Landkreis Uckermark in der Stadt Lychen. Es umfasst Flächen der Gemarkungen Lychen, Retzow und Rutenberg." />
+
     - Anlage 2<br/>(zu § 2 Absatz 2)
     - 1\. Übersichtskarte Maßstab 1 : 25 000
 

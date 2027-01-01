@@ -7,7 +7,7 @@ status: "vom 5. Oktober 2026 ( GVBl.II/26, [Nr. 44] )"
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/tsk_ergbv_2026"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Verordnung über die ergänzende Erhebung von Tierseuchenkassenbeiträgen im Land Brandenburg (TSK-Ergänzungsbeiträgeverordnung 2026 - TSK-ErgBV 2026)

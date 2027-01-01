@@ -7,7 +7,7 @@ status: "vom 30. November 2026 ( GVBl.II/26, [Nr. 54] )"
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/bbgbaugebo"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Verordnung über die Gebühren in bauordnungsrechtlichen Angelegenheiten im Land Brandenburg (Brandenburgische Baugebührenordnung - BbgBauGebO)

@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "1999-11-24"
 status: "vom 24. November 1999 (GVBl.II/99, [Nr. 33], S.664) zuletzt geändert durch Artikel 1 der Verordnung vom 4. November 2019 ( GVBl.II/19, [Nr. 91] )"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsgforstzinna"
 source_retrieved_at: "2026-12-31"

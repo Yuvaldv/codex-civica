@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "1999-10-11"
 status: "vom 11. Oktober 1999 (GVBl.II/99, [Nr. 29], S.598) zuletzt geändert durch Artikel 16 der Verordnung vom 9. November 2015 ( GVBl.II/15, [Nr. 56] )"
 text_version: "consolidated"
-pictures_missing: 4
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsgswatzkeskabyberge_2015"
 source_retrieved_at: "2026-12-31"

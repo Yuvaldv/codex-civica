@@ -5,7 +5,6 @@ kind: "Verwaltungsvorschrift"
 publication_date: "2026-11-10"
 status: "vom 10. November 2026 ( ABl./26, [Nr. 48] , S.975)"
 text_version: "consolidated"
-pictures_missing: 4
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verwaltungsvorschriften/alleenerlass_2026"
 source_retrieved_at: "2027-01-01"
@@ -116,13 +115,17 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - Prinzipskizzen Alleen/Baumreihen
 
-- Prinzipskizzen Alleen/Baumreihen (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Anlage_201_1.png" alt="Prinzipskizzen Alleen/Baumreihen" />
 
-- Prinzipskizzen Alleen/Baumreihen (nur im Original)
 
-- Prinzipskizzen Alleen/Baumreihen (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Anlage_201_2.png" alt="Prinzipskizzen Alleen/Baumreihen" />
 
-- Prinzipskizzen Alleen/Baumreihen (nur im Original)
+
+- <img src="/img/germany/brandenburg/fm_69_Anlage_201_3.png" alt="Prinzipskizzen Alleen/Baumreihen" />
+
+
+- <img src="/img/germany/brandenburg/fm_69_Anlage_201_4.png" alt="Prinzipskizzen Alleen/Baumreihen" />
+
 
 - Anlage 2
 

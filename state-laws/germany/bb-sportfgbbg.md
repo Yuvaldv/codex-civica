@@ -7,7 +7,7 @@ status: "vom 10. Dezember 1992 (GVBl.I/92, [Nr. 26], S.498) zuletzt geändert du
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/gesetze/sportfgbbg"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Gesetz über die Sportförderung im Land Brandenburg (Sportförderungsgesetz - SportFGBbg)

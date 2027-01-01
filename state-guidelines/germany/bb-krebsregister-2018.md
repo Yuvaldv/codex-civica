@@ -6,7 +6,6 @@ publication_date: "2018-03-12"
 status: "vom 12. März 2018 ( ABl./18, [Nr. 19] , S.423)"
 text_version: "consolidated"
 annex_files: 1
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verwaltungsvorschriften/krebsregister_2018"
 source_retrieved_at: "2026-12-31"
@@ -49,7 +48,8 @@ generated_by: "pipeline/germany/brandenburg.py"
 
 - 4\.1 Die Meldung ist nach Maßgabe der jeweils geltenden bundes- und landesrechtlichen Regelungen entweder über das für die/den Meldenden zuständige klinische Krebsregister oder direkt an die Vertrauensstelle des Gemeinsamen Krebsregisters zu übermitteln.
 
-- Übersicht Meldeweg (nur im Original)
+- <img src="/img/germany/brandenburg/fm_69_Bild_201.72933776.JPG" alt="Übersicht Meldeweg" />
+
 
 - 4\.2 Bei direkter Meldung ist der GKR-Meldebogen für Direktmelder in der jeweiligen aktualisierten Auflage zu verwenden. Elektronische Direktmeldungen sind nach vom Gemeinsamen Krebsregister vorgegebener Datenstruktur zu übermitteln. Die Meldungen sind an die Vertrauensstelle des Gemeinsamen Krebsregisters zu senden. Meldungen über ein klinisches Krebsregister sind elektronisch über eine vom Gemeinsamen Krebsregister festgelegte Schnittstelle an die Vertrauensstelle zu senden.
 

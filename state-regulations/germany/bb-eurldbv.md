@@ -7,7 +7,7 @@ status: "vom 16. September 2009 ( GVBl.II/09, [Nr. 30] , S.618) zuletzt geänder
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/eurldbv"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Verordnung über Erholungsurlaub und Dienstbefreiung der Beamtinnen, Beamten, Richterinnen und Richter im Land Brandenburg (Erholungsurlaubs- und Dienstbefreiungsverordnung - EUrlDbV)

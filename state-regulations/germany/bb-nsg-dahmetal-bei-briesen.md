@@ -5,7 +5,6 @@ kind: "Rechtsverordnung"
 publication_date: "2008-07-30"
 status: "vom 30. Juli 2008 ( GVBl.II/08, [Nr. 20] , S.318) zuletzt geändert durch Artikel 8 der Verordnung vom 4. November 2019 ( GVBl.II/19, [Nr. 91] , S.11)"
 text_version: "consolidated"
-pictures_missing: 1
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/nsg_dahmetal_bei_briesen"
 source_retrieved_at: "2026-12-31"

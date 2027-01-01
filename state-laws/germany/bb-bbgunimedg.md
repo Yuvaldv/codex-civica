@@ -8,7 +8,7 @@ text_version: "consolidated"
 annex_files: 5
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/gesetze/bbgunimedg"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Gesetz zur Errichtung und Betrieb der Medizinischen Universität in der Lausitz (Brandenburgisches Universitätsmedizingesetz - BbgUniMedG)

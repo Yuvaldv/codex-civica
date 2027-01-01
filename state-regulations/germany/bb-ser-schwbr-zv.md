@@ -7,7 +7,7 @@ status: "vom 26. September 2023 ( GVBl.II/23, [Nr. 62] ) zuletzt geändert durch
 text_version: "consolidated"
 source_name: "BRAVORS (Land Brandenburg)"
 source_url: "https://bravors.brandenburg.de/verordnungen/ser_schwbr_zv"
-source_retrieved_at: "2026-12-31"
+source_retrieved_at: "2027-01-01"
 generated_by: "pipeline/germany/brandenburg.py"
 ---
 # Verordnung über die Zuständigkeiten im Sozialen Entschädigungsrecht und im Schwerbehindertenrecht für das Land Brandenburg (Entschädigungsrechts- und Schwerbehindertenrechtszuständigkeitsverordnung - SER-SchwbR-ZV)
