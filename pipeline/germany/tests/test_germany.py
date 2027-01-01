@@ -450,6 +450,16 @@ class StateLaw(unittest.TestCase):
         self.assertEqual(states_convert.reason(page | {"fields": ended}), "außer Kraft seit: 31. Dezember 2026")
         self.assertIsNone(states_convert.reason(page | {"fields": {"title": "X", "status": "vom 4. Juli 2025"}}))
 
+    def test_the_menu_puts_the_states_first_whose_law_is_here(self):
+        import json
+        regions = json.loads((Path(__file__).resolve().parents[3] / "site/src/countries/germany.json").read_text(encoding="utf-8"))["regions"]
+        here = set()
+        for part in regions["parts"]:
+            for path in (Path(__file__).resolve().parents[3] / part / "germany").glob("*-*.md"):
+                with path.open(encoding="utf-8") as file:
+                    here.add(next(line for line in file if line.startswith("state:"))[8:-2])
+        self.assertEqual(sorted(regions["full"]), sorted(here))
+
 
 if __name__ == "__main__":
     unittest.main()

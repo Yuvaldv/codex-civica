@@ -5,6 +5,7 @@ import {placeOf} from '../countryConfig';
 import {say, wordsFor} from '../words';
 import {LawBadge} from './ForceStatus';
 import {groupLaws, loadCollection, matchText} from '../lawIndex';
+import RegionSection from './RegionSection';
 
 // The sidebar. Its lists are loaded once and shared, instead of being repeated in every page.
 export default function LawList({onNavigate}) {
@@ -17,10 +18,15 @@ export default function LawList({onNavigate}) {
     <li className="law-list">
       {/* As at the top of the main menu; see navbar in docusaurus.config.ts. */}
       <Link to="https://justsocial.io" className="menu__link by-justsocial" dir="ltr">by JustSocial</Link>
-      {Object.entries(place.country.collections).map(([name, collection]) => (
-        <Section key={collection.path} country={place.country} name={name} collection={collection} open={name === place.name}
-          current={name === place.name ? current : null} onNavigate={onNavigate} />
-      ))}
+      {Object.entries(place.country.collections).map(([name, collection]) => {
+        const {regions} = place.country; // states and the like: their texts are in one section
+        if (regions && name in regions.parts) return null;
+        if (name === regions?.pages) return <RegionSection key={name} country={place.country} place={place.name} current={current} onNavigate={onNavigate} />;
+        return (
+          <Section key={collection.path} country={place.country} name={name} collection={collection} open={name === place.name}
+            current={name === place.name ? current : null} onNavigate={onNavigate} />
+        );
+      })}
     </li>
   );
 }
@@ -88,26 +94,29 @@ function Groups({country, laws, by, query, current, onNavigate}) {
   ));
 }
 
-function Group({label, laws, open, current, onNavigate}) {
+/** bare: the list alone, without a line to open it */
+export function Group({label, laws, open, current, onNavigate, bare}) {
   const [opened, setOpened] = useState(open);
+  const list = (opened || open) && (
+    <ul className="menu__list">
+      {laws.map(law => (
+        <li key={law.id} className="menu__list-item">
+          <Link
+            to={law.path}
+            className={`menu__link${law.id === current ? ' menu__link--active' : ''}`}
+            aria-current={law.id === current ? 'page' : undefined}
+            onClick={onNavigate}>
+            <span>{law.name} <LawBadge law={law} /></span>
+          </Link>
+        </li>
+      ))}
+    </ul>
+  );
+  if (bare) return list;
   return (
     <details open={open} onToggle={e => e.currentTarget.open && setOpened(true)}>
       <summary>{label} <small>{laws.length}</small></summary>
-      {(opened || open) && (
-        <ul className="menu__list">
-          {laws.map(law => (
-            <li key={law.id} className="menu__list-item">
-              <Link
-                to={law.path}
-                className={`menu__link${law.id === current ? ' menu__link--active' : ''}`}
-                aria-current={law.id === current ? 'page' : undefined}
-                onClick={onNavigate}>
-                <span>{law.name} <LawBadge law={law} /></span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      )}
+      {list}
     </details>
   );
 }

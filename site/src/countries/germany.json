@@ -13,6 +13,22 @@
       "wordsOf": "Wörter aus Titel oder Abkürzung"
     }
   },
+  "regions": {
+    "title": "Länder",
+    "pages": "states",
+    "prefix": "Landesrecht ",
+    "full": ["Bayern", "Brandenburg", "Sachsen"],
+    "parts": {
+      "state-laws": "Gesetze",
+      "state-regulations": "Verordnungen",
+      "state-guidelines": "Verwaltungsvorschriften",
+      "state-treaties": "Staatsverträge"
+    },
+    "all": "Alle 16 Länder",
+    "filter": "Durchsuchen und filtern",
+    "about": "Portal und Kontakt: {name}",
+    "elsewhere": "Noch nicht im Volltext, nur mit Link zum offiziellen Portal:"
+  },
   "collections": {
     "laws": {
       "type": "law",

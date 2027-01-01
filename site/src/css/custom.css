@@ -260,7 +260,7 @@ html[dir='rtl'] .law-list .by-justsocial {
   font-weight: 700;
 }
 
-.law-list__section > details {
+.law-list__section details {
   padding-inline-start: 0.75rem;
 }
 
