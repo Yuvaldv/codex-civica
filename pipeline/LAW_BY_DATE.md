@@ -100,6 +100,14 @@ What isn't as with the laws:
   made for laws can read it. Quoted text is never touched.
 - **Notices of new sums** ("הודעה") have no clause about the start. Their day stands in the opening words ("מיום ... (1 בינואר 2010)"), and
   often is before the publication. A heading that says "(תיקון: [הודעות])" is changed by every notice.
+- **A booklet may amend the same regulation twice**, each time with another day of start. They are told apart by what the source calls them,
+  else by their order; a notice of new sums is looked for among the notices. When they can't be told apart, only a day they share counts.
+- **The act's own start clause** is read even when a quotation before it was never closed in the file.
+- **A regulation that the source renamed** is found by the subject in its brackets, or by `RENAMED` in `history_gazette.py`.
 - **The day a regulation was made** isn't in the register for hundreds of the new ones; it is read from their own booklet.
 - A regulation whose page begins without a heading gets no history.
 
+Numbers (1 January 2027): 4,879 regulations have a history; 3,209 of them weren't amended since 2006, 1,670 were, with 17,629 sections that
+changed 25,952 times. 8,629 wordings are said to be unknown (nearly always the oldest one, before the first amendment the source recorded),
+and 4,332 changes carry the note that their exact day wasn't verified. 45 amended regulations have no history: 22 whose day of making isn't
+known, 16 whose page begins without a heading, and 7 others.
