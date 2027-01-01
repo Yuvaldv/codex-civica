@@ -147,7 +147,7 @@ def acts(url: str) -> list[list[dict]]:
 
 def bare(name: str) -> str:
     """The name without its kind and its year: צו הפיקוח ... , התשפ"ו-2026."""
-    name = re.split(r",? ?ה?תש[א-ת]*[\"״”]?[א-ת](?=[-–־ ,]|$)", name)[0]
+    name = re.split(r",? ?(?<![א-ת])ה?תש(?:[א-ת]{0,2}[\"״”׳']+[א-ת]|[א-ת]{1,3}(?=[-–־]\d{4}))(?=[-–־ ,]|$)", name)[0]  # not "תשלומים"
     name = re.sub(r" הישנות$|\s*\((?:תש[א-ת\"״]+|\d{1,4})\)$", "", name)  # what the source adds, to tell old from new
     return re.sub(rf"^\W*(?:תיקון טעו\S* )?ב?{KINDS}(?= )", "", name).strip(" ,")
 
@@ -157,16 +157,52 @@ def amended(name: str) -> str:
     return re.sub(r"\s*\((?:תיקון|תיקונים|הוראת שעה|מס[׳'])[^()]*\)", "", name)
 
 
-def act_for(url: str, name: str) -> list[dict] | None:
-    """The act of the booklet that amends this regulation (two that do are read as one): by its title, else by the opening words, else
-    the only one that names the regulation anywhere."""
+RENAMED = {  # the source changed the name since, by more than act_for() can tell: {its name there: its name in the booklets}
+    "תקנות ניירות ערך (פרטי התשקיף וטיוטת תשקיף – מבנה וצורה)": "תקנות ניירות ערך (פרטי התשקיף, מבנהו וצורתו)",
+    "תקנות ביטוח בריאות ממלכתי (תשלומים לחברת הדואר)": "תקנות ביטוח בריאות ממלכתי (תשלומים לבנק הדואר)",
+}
+_NOTICE = re.compile(r"\W*(?:הודע|עדכון|תיאום)")
+
+
+def _plain(title: str) -> str:
+    """A title without its years: what tells two amendments of one regulation from each other."""
+    return _letters(re.sub(r"\[[^\]]*\]|,? ?(?<![א-ת])ה?תש[א-ת]{0,2}[\"״”׳']+[א-ת](?:[-–־]\d{4})?", "", title))
+
+
+def _one_of(same: list[list[dict]], name: str, title: str, titles: tuple[str, ...]) -> list[dict]:
+    """A booklet may hold several amendments of one regulation, each with its own day: the one that the source calls `title`, by what the
+    act calls itself, else by its place among them. When it can't be told, they are read as one."""
+    if len(same) > 1 and title and titles.count(title) < 2:
+        called = [a for a in same if _plain(a[0]["text"]).endswith(_plain(title)) and
+                  _plain(a[0]["text"]).removesuffix(_plain(title))[-12:] == _plain(name)[-12:]]
+        if len(called) == 1:
+            return called[0]
+        if len(same) == len(titles) and title in titles:
+            return same[titles.index(title)]
+    return [b for a in same for b in a]
+
+
+def act_for(url: str, name: str, title: str = "", titles: tuple[str, ...] = ()) -> list[dict] | None:
+    """The act of the booklet that amends this regulation: by its title, else by the opening words, else the only one that names the
+    regulation anywhere. `title` is what the source calls the amendment, `titles` all those of this regulation in the booklet."""
     found = acts(url)
+    if re.match(KINDS, title) and len(title) > 30 and len(whole := [a for a in found if _plain(a[0]["text"]) == _plain(title)]) == 1:
+        return whole[0]  # the source gives the whole name of the act
+    name = name if name not in RENAMED or any(_overlap(_stems(name), _stems(amended(a[0]["text"]))) > .9 for a in found) else RENAMED[name]
+    if len(titles) > 1 and len(found) > 1 and len({bool(_NOTICE.match(t)) for t in titles}) == 2 and title:
+        # a notice of new sums beside an amendment of the same regulation: each is looked for among its own kind
+        found = [a for a in found if bool(re.match(r"\W*(?:הודע|עדכון)", a[0]["text"])) == bool(_NOTICE.match(title))]
+        if not found:
+            return None
+        titles = tuple(t for t in titles if bool(_NOTICE.match(t)) == bool(_NOTICE.match(title)))
     full = _letters(re.sub(r"[()]", " ", bare(name)))
     if len(full) < 10:  # "תקנות המכס": with its kind
         full = _letters(name)
     exact = [a for a in found if _letters(re.sub(r"[()]", " ", bare(amended(a[0]["text"])))) == full or _letters(amended(a[0]["text"])) == full]
+    if strict := [a for a in found if _letters(amended(re.split(r",? ?(?<![א-ת])ה?תש[א-ת]{0,2}[\"״”]", a[0]["text"])[0])) == _letters(name)]:
+        exact = strict
     if exact:
-        return [b for a in exact for b in a]
+        return _one_of(exact, name, title, titles)
     if not found:
         whole = [b for b in blocks_of(url) if b["page"] > 1]
         return whole if whole and full[-20:] in _letters(" ".join(b["text"] for b in whole)) else None
@@ -178,7 +214,7 @@ def act_for(url: str, name: str) -> list[dict] | None:
             if len(inside) == 1:
                 return inside[0]
             if inside and pattern.endswith("תש"):
-                return [b for a in inside for b in a] if len(inside) == 2 else None
+                return _one_of(inside, name, title, titles) if len(inside) == 2 else None
     if len(found) == 1 and "טעו" not in found[0][0]["text"]:
         return found[0]
     # "הבלו על הדלק", "(שבח, מכירה ורכישה)": a name with a word more or less, when no other act is nearly as close
@@ -297,16 +333,35 @@ def notice(act: list[dict], published: str) -> tuple[str | None, str]:
     return day, text[:400]
 
 
-def effect(url: str, name: str, title: str = "") -> dict:
-    """{"day", "sections", "unclear", "maybe"} of one regulation in a booklet, in the form of history_effect.py."""
+def effect(url: str, name: str, titles: tuple[str, ...] = ()) -> dict:
+    """{"day", "sections", "unclear", "maybe"} of one regulation in a booklet, in the form of history_effect.py. When the booklet amends it
+    several times, "each" has them by title, and what holds for an amendment that goes by another title is known only if they agree."""
+    if len(titles) < 2:
+        return _effect(url, name, *titles)
+    each = {t: _effect(url, name, t, titles) for t in titles}
+    records = list(each.values())
+    if all(r == records[0] for r in records):
+        return records[0]
+    return {"day": records[0]["day"], "unclear": ["?"], "each": each}
+
+
+def _effect(url: str, name: str, title: str = "", titles: tuple[str, ...] = ()) -> dict:
     published = SLIPS.get(url) or front(url)[0]
     if not published:
         return {}
     if re.match(r"ת\"ט|תיקון טעו", title):  # a slip of the printer, mended: it moves no day
         return {"day": published}
-    act = act_for(url, name)
+    act = act_for(url, name, title, titles)
     if act is None:
         return {"day": published, "unclear": ["?"]}
+    parts = [a for a in acts(url) if any(a[0] is b for b in act)]
+    if len(parts) > 1:  # several that couldn't be told apart: only a day they share is known
+        days = [_start(a, name, published) for a in parts]
+        return days[0] if all(d == days[0] for d in days) else {"day": published, "unclear": ["?"]}
+    return _start(act, name, published)
+
+
+def _start(act: list[dict], name: str, published: str) -> dict:
     law = as_law(act, name)
     record = read(law, {"x": law_name(name)}, published)["x"]
     text = act[0]["text"]
@@ -324,24 +379,33 @@ def effect(url: str, name: str, title: str = "") -> dict:
     return {k: v for k, v in record.items() if v}
 
 
-def uses() -> dict[str, dict[str, tuple[str, str]]]:
-    """{url: {regulation: (its name, what it calls the amendment)}} of the amendments since 2006."""
-    out: dict[str, dict[str, tuple[str, str]]] = defaultdict(dict)
+@cache
+def entries(regulation: str) -> tuple[str, dict[str, tuple[str, ...]]]:
+    """(its name, {url: what the source calls its amendments in that booklet}), of the amendments since 2006."""
+    page = json.loads((REGULATIONS / f"{regulation}.json").read_text(encoding="utf-8"))["page"]
+    try:
+        history = openlaw.parse_history(openlaw.split_page(page["content"]).history)
+    except (openlaw.Unsupported, KeyError):
+        return page["title"], {}
+    year, out = 0, {}
+    for n, a in enumerate(history):
+        year = hebrew_year(a.citation) or year
+        if n and year >= 5766 and a.url:
+            out[a.url] = (*out.get(a.url, ()), a.title or "")
+    return page["title"], out
+
+
+def uses() -> dict[str, dict[str, tuple[str, tuple[str, ...]]]]:
+    """{url: {regulation: (its name, what it calls the amendments)}} of the amendments since 2006."""
+    out: dict[str, dict[str, tuple[str, tuple[str, ...]]]] = defaultdict(dict)
     for p in sorted(REGULATIONS.glob("[0-9]*.json")):
-        page = json.loads(p.read_text(encoding="utf-8"))["page"]
-        try:
-            history = openlaw.parse_history(openlaw.split_page(page["content"]).history)
-        except (openlaw.Unsupported, KeyError):
-            continue
-        year = 0
-        for n, a in enumerate(history):
-            year = hebrew_year(a.citation) or year
-            if n and year >= 5766 and a.url:
-                out[a.url][p.stem] = (page["title"], a.title or "")
+        name, files = entries(p.stem)
+        for url, titles in files.items():
+            out[url][p.stem] = (name, titles)
     return out
 
 
-def _one(at: tuple[str, dict[str, tuple[str, str]]]) -> tuple[str, dict | None]:
+def _one(at: tuple[str, dict[str, tuple[str, tuple[str, ...]]]]) -> tuple[str, dict | None]:
     url, names = at
     if not blocks_of(url):
         return url, None
@@ -360,7 +424,7 @@ def main() -> None:
                 count["no file"] += 1
                 continue
             out[url] = record
-            for r in record["laws"].values():
+            for r in (x for r in record["laws"].values() for x in ((r or {}).get("each") or {"": r}).values()):
                 count["no day of publication" if not r else "act not found" if r.get("unclear") == ["?"] else "unclear" if r.get("unclear") else
                       "sections" if r.get("sections") else "at once" if r["day"] == record["published"] else "later" if r["day"] > record["published"] else "earlier"] += 1
     FILE.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")

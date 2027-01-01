@@ -150,7 +150,10 @@ def acts(law: str, content: str) -> tuple[dict[str, str], dict[str, Act]]:
             url = a.url or (None if gazette or REG else _files().get(f"{number}/{page}"))
             record = effects().get(url or "", {})
             mine = (record.get("laws") or {}).get(law)
+            mine = ((mine or {}).get("each") or {}).get(a.title or "", mine)
             key = f"{'ק״ת ' if gazette else ''}{number}/{pages[0] if a.title or a.url else page}"
+            if REG and key in out and a.url and out[key].name != (a.title or ""):  # two amendments on one page
+                key += "b" if f"{key}b" not in out else "c"
             if key not in out:
                 day = record.get("published") or (published(number, int(page), _book()) if number and not gazette and not REG else None)
                 if n and re.match("הודע", a.title or ""):
@@ -219,7 +222,7 @@ class Law:
         """Whether the booklet of an amendment speaks of the section; None without a booklet."""
         from israel.history_undo import added
         url = self.acts[key].url if key in self.acts else None
-        if not url or not _blocks(url, self.id):
+        if not url or not _blocks(url, self.id, self.acts[key].name):
             return None
         number, what = section.rstrip("+"), instructions(self, key)
         return any(i.law == self.id and (number in i.sections or i.sections == ["*"]) for i in what) or added(what, self.id, number) is not False
@@ -333,7 +336,7 @@ class Law:
         put = "".join(put.split()[:12])
         found = []
         for c, act in self.acts.items():
-            if act.url and act.published and FLOOR <= act.published <= seen and put in _booklet(act.url, self.id):
+            if act.url and act.published and FLOOR <= act.published <= seen and put in _booklet(act.url, self.id, act.name):
                 here = any(i.law == self.id and number in i.sections for i in instructions(self, c))
                 found.append((here, act.published, c))
         return max(found)[2] if found else None
@@ -471,19 +474,20 @@ class Law:
 
 
 @cache
-def _blocks(url: str, law: str) -> tuple:
+def _blocks(url: str, law: str, title: str = "") -> tuple:
     """The booklet of an amendment; for a regulation only the act that amends it, in the terms of a law."""
     if REG:
-        from israel.history_gazette import act_for, as_law
-        name = json.loads((CACHE / f"{law}.json").read_text(encoding="utf-8"))["page"]["title"]
-        return tuple(as_law(act_for(url, name) or [], name))
+        from israel.history_gazette import act_for, as_law, entries
+        name, files = entries(law)
+        titles = files.get(url, ())
+        return tuple(as_law(act_for(url, name, title if title in titles else "", titles) or [], name))
     p = am._parsed(url) if am.is_digital(url) else None
     return tuple(json.loads(p.read_text(encoding="utf-8"))) if p and p.exists() else ()
 
 
 @cache
-def _booklet(url: str, law: str) -> str:
-    return "".join(words(" ".join(b["text"] for b in _blocks(url, law))))
+def _booklet(url: str, law: str, title: str = "") -> str:
+    return "".join(words(" ".join(b["text"] for b in _blocks(url, law, title))))
 
 
 @cache
@@ -593,17 +597,17 @@ def instructions(law: Law, act: str) -> list:
     from israel.history_undo import items
     a = law.acts[act]
     own = REG or re.match(r"(?:תיקון|ת\"ט)(?!.* ל(?:חוק|פקוד))", a.name)
-    at = (a.url, law.id if own else None)
+    at = (a.url, law.id if own else None, a.name if REG else "")
     if at not in _ITEMS:
         names = {i: _title(i) for i in ([] if REG else effects().get(a.url, {}).get("laws", {}))} | {law.id: _title(law.id)}
-        _ITEMS[at] = items(_blocks(a.url, law.id), names, at[1])
+        _ITEMS[at] = items(_blocks(a.url, law.id, a.name), names, at[1])
     return _ITEMS[at]
 
 
 def undone(law: Law, key: str, act: str, text: str) -> str | None:
     """The wording before an amendment: "" when the section came with it, None when the booklet doesn't tell."""
     from israel.history_undo import added, employer, undo
-    if not law.acts[act].url or not _blocks(law.acts[act].url, law.id) or ":" in key:
+    if not law.acts[act].url or not _blocks(law.acts[act].url, law.id, law.acts[act].name) or ":" in key:
         return None
     number = key.rstrip("+")
     what = instructions(law, act)
